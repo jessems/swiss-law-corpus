@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331"
 title: "Règlement du doctorat en faculté des sciences économiques"
 lang: "fr"
-version: "2011-09-20"
-source: "https://www.lexfind.ch/tolv/62962/fr"
+version: "2012-09-18"
+source: "https://www.lexfind.ch/tolv/62965/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11970"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 du doctorat en faculté des sciences économiques
 
 Etat au
-20 septembre 2011
+18 septembre 2012
 
 Le Conseil de faculté,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du
@@ -130,11 +130,11 @@ autre doctorat, tel que prévu à l'article premier du présent règlement.
 Avant de prononcer une élimination au sens des lettres a, b, d, e, f et g cidessus, le décanat entend le candidat.
 Directeur de thèse
 
-Art. 6 Le directeur de thèse doit être choisi parmi les professeurs ordinaires,
+Art. 65) Le directeur de thèse doit être choisi parmi les professeurs ordinaires,
 les professeurs extraordinaires, les professeurs assistants ou les directeurs de
-recherches de la faculté. Le Conseil des professeurs, sur préavis du décanat,
-peut autoriser une personne n’appartenant pas à l’une de ces catégories à
-fonctionner comme co-directeur de thèse.
+recherches de l’Université de Neuchâtel. Le Conseil des professeurs, sur
+préavis du décanat, peut autoriser une personne n’appartenant pas à l’une de
+ces catégories à fonctionner comme directeur ou co-directeur de thèse.
 
 Langue de la
 thèse
@@ -145,17 +145,21 @@ autres langues officielles suisses (allemand ou italien) ou en anglais.
 
 4)
 
+5)
+
 2
 
 Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007 et A du
 24 février 2009 (FO 2009 N° 23)
+Teneur selon A du 29 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
+27 septembre 2012 (FO 2012 N° 51) avec effet rétroactif au 18 septembre 2012
 
 416.331
 Remise du
 manuscrit et jury
 de thèse
 
-Art. 85) 1Dans un délai maximum de cinq ans à partir de son immatriculation,
+Art. 86) 1Dans un délai maximum de cinq ans à partir de son immatriculation,
 le doctorant doit remettre au directeur de thèse un manuscrit qui peut être ou
 bien un texte entièrement original, ou bien un résumé de résultats de ses
 travaux de recherche, accompagné dans ce cas d’articles déjà publiés ou
@@ -224,7 +228,7 @@ au secrétariat de faculté et à l'institut dont il dépend.
 
 Sur proposition du directeur de thèse, le doyen fixe la date de la présentation
 publique, présidée par lui-même ou par un membre du décanat.
-5)
+6)
 
 Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007, A du 24
 février 2009 (FO 2009 N° 23) et A du 24 mars 2011 (FO 2011 N° 40) avec effet au 20
@@ -235,7 +239,7 @@ septembre 2011
 416.331
 Imprimatur
 
-Art. 116) 1A l’issue de la soutenance, le jury préavise l’attribution d’une
+Art. 117) 1A l’issue de la soutenance, le jury préavise l’attribution d’une
 mention et octroie l’imprimatur, puis il adresse un bref rapport écrit au Conseil
 des professeurs pour décision.
 2
@@ -263,7 +267,7 @@ responsable du choix des articles.
 Les tirés à part sont réunis dans un dossier qui porte le titre, le nom de
 l'auteur et une note mentionnant qu'il s'agit d'une forme réduite de la thèse
 pour l'obtention du grade de docteur de l'Université de Neuchâtel.
-Art. 12bis7) Le diplôme de doctorat est conféré après le dépôt de la thèse
+Art. 12bis8) Le diplôme de doctorat est conféré après le dépôt de la thèse
 selon les modalités en vigueur. Il porte la date de l’imprimatur.
 Doctorat en
 cotutelle
@@ -276,13 +280,13 @@ Art. 14 Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours au rectorat, conformément à l'article 80 de la loi sur
 l'Université, du 5 novembre 2002.
 
-Entrée en vigueur, Art. 158) 1Le présent règlement entre en vigueur le 1er juillet 2006.
+Entrée en vigueur, Art. 159) 1Le présent règlement entre en vigueur le 1er juillet 2006.
 abrogation du droit
 2
 en vigueur,
 Le présent règlement abroge les articles 44 à 47 du règlement des examens
 dispositions
-de la faculté de droit et des sciences économiques, du 1er juillet 19999).
+de la faculté de droit et des sciences économiques, du 1er juillet 199910).
 transitoires et
 3
 publication
@@ -300,19 +304,18 @@ lequel ils étaient inscrits (doctorat en psychologie du travail) ou le nouveau 
 conformément à l’article 1, alinéa 1, lettre e. Ils doivent informer la faculté de
 leur choix au plus tard à la date de la soutenance de thèse.
 
-6)
 7)
-8)
-
-9)
-
-4
 
 Teneur selon A du 24 février 2009 (FO 2009 N° 23)
 Introduit par A du 24 février 2009 (FO 2009 N° 23)
+9)
 Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007 et A du
 24 mars 2011 (FO 2011 N° 40) avec effet au 20 septembre 2011
+10)
 FO 1999 N° 85
+8)
+
+4
 
 416.331
 4
