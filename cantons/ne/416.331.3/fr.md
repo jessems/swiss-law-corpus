@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "416.331.3"
-title: "Règlement d'études et d'examens de la maîtrise universitaire en journalisme (Master of Arts in Journalism)"
+title: "Règlement d'études et d'examens du Master of Arts en Journalisme (Master of Arts in Journalism)"
 lang: "fr"
-version: "2011-09-20"
-source: "https://www.lexfind.ch/tolv/63472/fr"
+version: "2012-09-18"
+source: "https://www.lexfind.ch/tolv/63473/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12097"
 format: "pdf"
 ---
@@ -15,15 +15,15 @@ septembre
 2007
 
 Règlement
-d'études et d'examens de la maîtrise universitaire
-en journalisme (Master of Arts in Journalism)
+d'études et d'examens du Master of Arts en Journalisme
+(Master of Arts in Journalism)1)
 
 Etat au
-20 septembre 2011
+18 septembre 2012
 
 Le Conseil de la faculté des sciences économiques,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l'Université (LU), du
-5 novembre 20021);
+5 novembre 20022);
 arrête:
 
 CHAPITRE PREMIER
@@ -31,10 +31,9 @@ Dispositions générales
 Champs
 d'application
 
-Article premier Le présent règlement s'applique aux étudiants qui
-s'inscrivent à la maîtrise universitaire en journalisme (Master of Arts in
-Journalism, ci-après: MAJ) de l'Académie de journalisme et des médias (ciaprès: AJM) de la faculté des sciences économiques de l'Université de
-Neuchâtel.
+Article premier3) Le présent règlement s'applique aux étudiants qui
+s'inscrivent au Master of Arts en journalisme (Master of Arts in Journalism, ciaprès : MAJ) de l'Académie de journalisme et des médias (ci-après : AJM) de
+la Faculté des sciences économiques de l'Université de Neuchâtel.
 
 Objet
 
@@ -44,7 +43,7 @@ du MAJ.
 Conditions
 d'admission
 
-Art. 32) 1Le MAJ est un Master spécialisé (non consécutif), auquel aucun
+Art. 34) 1Le MAJ est un Master spécialisé (non consécutif), auquel aucun
 Bachelor universitaire ne donne automatiquement l'accès.
 2
 
@@ -61,7 +60,7 @@ Bachelor d’un autre type de haute école.
 3
 
 Le candidat doit établir qu’il dispose de connaissances linguistiques
-suffisantes en français et soit en allemand, soit en anglais.
+suffisantes en français et en anglais.
 4
 
 En outre, le dossier transmis par le candidat contient:
@@ -69,19 +68,25 @@ En outre, le dossier transmis par le candidat contient:
 a) une lettre de motivation (maximum 2 pages format A4);
 b) un curriculum vitae;
 c) la rédaction d’un article sur un sujet imposé (voir directive);
-d) le cas échéant une demande d'équivalence, accompagnée des pièces
-justificatives;
-o
 
-FO 2008 N 8
 1)
-RSN 416.10
+
+Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) avec effet au 18 septembre 2012
+o
+FO 2008 N 8
 2)
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
+RSN 416.10
+3)
+Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) avec effet au 18 septembre 2012
+4)
+Teneur selon A du 28 avril 2009 (FO 2009 N° 33) et A du 7 septembre 2012 (FO 2012 N° 51)
+avec effet au 18 septembre 2012
 
 1
 
 416.331.3
+d) le cas échéant une demande d'équivalence, accompagnée des pièces
+justificatives;
 e) tout autre document que le candidat juge utile à sa demande d'admission.
 5
 
@@ -91,7 +96,7 @@ décanat, les dossiers d'inscription qui sont transmis à l'institut.
 
 Le cas échéant, la commission convoque le candidat à un entretien.
 
-Art. 3bis3) 1Le MAJ est une formation professionnalisante au sens du décret
+Art. 3bis5) 1Le MAJ est une formation professionnalisante au sens du décret
 du Grand Conseil concernant l’admission des candidats à des formations
 professionnalisantes à l’Université de Neuchâtel, du 27 mai 2008.
 2
@@ -105,7 +110,7 @@ prestations
 d'études et calcul
 des crédits ECTS
 
-Art. 44) 1Toutes les prestations d'études sont exprimées en crédits ECTS
+Art. 46) 1Toutes les prestations d'études sont exprimées en crédits ECTS
 (European Credit Transfer System) et doivent être validées par l'un des modes
 d'évaluation prévus à l'article 10.
 2
@@ -138,7 +143,7 @@ Plan d'études et organisation
 Programme et
 durée d'études
 
-Art. 65) 1Le MAJ comporte 120 crédits ECTS répartis entre des cours,
+Art. 67) 1Le MAJ comporte 120 crédits ECTS répartis entre des cours,
 séminaires et ateliers rédactionnels, deux périodes de stages de huit semaines
 et un mémoire obligatoire.
 2
@@ -148,13 +153,9 @@ motifs, le doyen peut, sur demande motivée et sur préavis de la commission
 d'admission et des stages, autoriser des études à temps partiel. Les modalités
 sont réglées dans un contrat pédagogique entre le décanat et l’étudiant
 concerné.
-3
-
-Sauf cas de force majeure, la durée maximale des études, y compris pour les
-étudiants à temps partiel, est de 8 semestres.
-3)
-4)
 5)
+6)
+7)
 
 2
 
@@ -163,6 +164,10 @@ Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
 Teneur selon A du 24 mars 2011 (FO 2011 N° 28) avec effet au 20 septembre 2011
 
 416.331.3
+3
+
+Sauf cas de force majeure, la durée maximale des études, y compris pour les
+étudiants à temps partiel, est de 8 semestres.
 Plan d'études
 
 Art. 7 1Sur proposition du Conseil d'institut, le Conseil de faculté adopte un
@@ -253,7 +258,7 @@ dénoncés au rectorat.
 Le plagiat est considéré comme un cas de fraude. Des sanctions
 supplémentaires allant jusqu’à l’exclusion du candidat du programme peuvent
 être proposées par la faculté et décidées par le rectorat (cf. art. 12 du
-règlement général de l'Université (RGU), du 10 septembre 19976)).
+règlement général de l'Université (RGU), du 10 septembre 19978)).
 Sessions
 d'examens et
 inscription aux
@@ -306,7 +311,7 @@ du cas de justes motifs, accompagnée des justificatifs nécessaires.
 Le doyen décide dans les 3 jours, mais au plus tard la veille du premier
 examen de la personne concernée, si le retrait est admis ou non.
 
-6)
+8)
 
 4
 
@@ -383,7 +388,7 @@ membre du corps professoral d'une autre université.
 Conditions de
 réussite
 
-Art. 187) 1Une épreuve est considérée comme réussie si le candidat obtient
+Art. 189) 1Une épreuve est considérée comme réussie si le candidat obtient
 une note égale ou supérieure à 4. Dans ce cas, la note et le nombre de crédits
 correspondant sont acquis.
 2
@@ -394,10 +399,10 @@ Abrogé
 
 Pour chaque épreuve dont les crédits ne sont pas acquis, le candidat a droit à
 une seconde et dernière tentative.
+9)
 
-7)
-
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
+Teneur selon A du 28 avril 2009 (FO 2009 N° 33) et A du 7 septembre 2012 (FO 2012 N° 51)
+avec effet au 18 septembre 2012
 
 5
 
@@ -405,21 +410,31 @@ Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
 4
 
 Dans le cas d’une note inférieure à 4 mais égale ou supérieure à 3, l’étudiant
-peut conserver sa note et la compenser par le résultat d’une autre épreuve.
-L’étudiant qui désire se prévaloir de cette disposition doit communiquer sa
-décision au doyen dans les vingt jours qui suivent la communication des
-résultats. Ce choix est irréversible et l’examen correspondant ne peut pas être
-passé à nouveau.
+peut conserver sa note.
+4bis
+
+Lorsqu’une évaluation est répétée, la dernière note obtenue est prise en
+compte.
 5
 
 Le nombre total de crédits obtenus avec des examens dont le résultat est
 inférieur à 4 mais supérieur ou égal à 3 ne doit pas excéder 12 crédits ECTS
-pour l’ensemble du programme MAJ.
+pour l’ensemble du programme MAJ..
+6
+
+La moyenne de l’ensemble des notes du Master, calculée au centième, et
+pondérée par les crédits ECTS, doit être égale ou supérieure à 4. Les
+éventuelles équivalences accordées, si elles sont notées, entrent dans le
+calcul de la moyenne.
+7
+
+Les crédits supplémentaires acquis, non requis pour l’obtention du titre, ne
+comptent pas pour le calcul de la moyenne
 Stages
 
-Art. 19 1Les étudiants doivent accomplir deux stages de huit semaines dans
-des entreprises de médias. Chacun des stages représente 15 crédits ECTS. Il
-fait l’objet d’un contrat entre les partenaires.
+Art. 1910) 1Les étudiants doivent accomplir deux stages de huit semaines
+dans des entreprises de médias. Chacun des stages fait l’objet d’un contrat
+entre les partenaires.
 2
 
 La commission d'admission et des stages coordonne l’attribution des places
@@ -458,17 +473,27 @@ Procédure
 d’évaluation
 spéciale
 
-Art. 21 1A la fin de chaque session d'examens, le doyen organise une
+Art. 2111) 1A la fin de chaque session d'examens, le doyen organise une
 consultation afin d'apprécier, sur la base de l'ensemble des notes, les cas
 limites pour les personnes qui se trouvent en situation éliminatoire.
 2
 
 Le doyen convoque au besoin les membres du corps professoral concernés
 qui doivent se tenir à disposition.
+
+10)
+11)
+
+6
+
+Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) avec effet au 18 septembre 2012
+Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) avec effet au 18 septembre 2012
+
+416.331.3
 3
 
-Avec l'accord du jury de l'examen concerné, le doyen peut corriger le résultat
-en faveur de l’étudiant.
+Après consultation du jury de l'examen concerné, le décanat peut corriger le
+résultat en faveur de l’étudiant.
 4
 
 Les membres du corps professoral n'ont aucune compétence pour modifier de
@@ -478,12 +503,8 @@ des résultats,
 procès-verbal
 d’examens
 
-6
-
 Art. 22 1Les résultats des examens ne sont pas communiqués avant la fin de
 la session.
-
-416.331.3
 2
 
 Chaque étudiant reçoit communication de ses résultats par voie électronique.
@@ -511,7 +532,7 @@ c) qui a obtenu, à une évaluation, une note inférieure à 3.
 
 Echec définitif
 
-Art. 258) Subit un échec définitif le candidat:
+Art. 2512) Subit un échec définitif le candidat:
 a) Abrogée
 b) qui a échoué deux fois à un enseignement obligatoire selon le plan
 d'études;
@@ -535,15 +556,9 @@ Les procès-verbaux d’examens valent décision dans tous les cas.
 3
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19799).
-Voies de recours
-
-Art. 27 Les décisions prises en application du présent règlement peuvent
-faire l’objet d’un recours auprès du rectorat conformément à l’article 80 de la loi
-sur l’Université (LU), du 5 novembre 2002.
-
-8)
-9)
+et la juridiction administratives (LPJA), du 27 juin 197913).
+12)
+13)
 
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
 RSN 152.130
@@ -551,6 +566,12 @@ RSN 152.130
 7
 
 416.331.3
+Voies de recours
+
+Art. 27 Les décisions prises en application du présent règlement peuvent
+faire l’objet d’un recours auprès du rectorat conformément à l’article 80 de la loi
+sur l’Université (LU), du 5 novembre 2002.
+
 CHAPITRE 5
 Dispositions finales
 Entrée en vigueur
