@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2011-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20111223/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20111223-it-pdf-a.pdf"
+version: "2012-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20120921/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20120921-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 23 dicembre 2011)
+del 30 marzo 2011 (Stato 21 settembre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -83,8 +83,7 @@ Blocco degli averi e delle risorse economiche
 
 a.
 
-delle persone fisiche menzionate nell’allegato 2 parte A e nell’allegato 3
-parte A;
+delle persone fisiche menzionate nell’allegato 2 parte A e nell’allegato 3 parte A;
 
 b.
 
@@ -142,15 +141,14 @@ a.
 
 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
 dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
-diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari;
-Nuovo testo giusta il n. I dell'O del 26 ott. 2011, in vigore dal 27 ott. 2011
+diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; acNuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 27 ott. 2011
 (RU 2011 4857).
 
 Provvedimenti nei confronti della Libia
 
 946.231.149.82
 
-accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+crediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
 b.
 
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
@@ -220,7 +218,7 @@ c.
 persone fisiche, imprese e organizzazioni che operano su incarico o a favore
 di persone, imprese e organizzazioni di cui alle lettere a e b.
 
-Abrogato dal n. I dell'O del 26 ott. 2011, con effetto dal 27 ott. 2011 (RU 2011 4857).
+Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 27 ott. 2011 (RU 2011 4857).
 [RU 2011 869 961 1195]
 
 3
@@ -238,15 +236,14 @@ Controllo ed esecuzione
 2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 4.
-3 ... 5
-4 Il
+3 …5
+4 Il controllo al confine è di competenza dell’Amministrazione federale delle doga-
 
-controllo al confine è di competenza dell’Amministrazione federale delle
-dogane.
+ne.
+5 Su indicazione della SECO, le autorità competenti adottano i provvedimenti neces-
 
-5 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
+sari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
 beni di lusso.
-
 Art. 8
 
 Dichiarazioni obbligatorie
@@ -289,8 +286,8 @@ talune persone originarie della Libia è abrogata.
 
 4
 
-Abrogato dal n. I dell'O del 26 ott. 2011, con effetto dal 27 ott. 2011 (RU 2011 4857).
-Nuovo testo giusta il n. I dell'O del 26 ott. 2011, in vigore dal 27 ott. 2011
+Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 27 ott. 2011 (RU 2011 4857).
+Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 27 ott. 2011
 (RU 2011 4857).
 [RU 2011 869 961 1195]
 
@@ -407,9 +404,8 @@ informatici appositamente progettati.
 
 6
 
-Apparecchiature per la visione notturna e la registrazione di immagini
-termiche e amplificatori d’immagine diversi da quelli menzionati dagli
-allegati 3 e 5 OBDI.
+Apparecchiature per la visione notturna e la registrazione di immagini termiche e amplificatori d’immagine diversi da quelli menzionati dagli allegati 3 e
+5 OBDI.
 
 7
 
@@ -447,10 +443,8 @@ Merci destinate alla contenzione degli esseri umani:
 11.1 sedie e tavoli di contenzione. Sono escluse le sedie di contenzione
 per disabili;
 11.2 ceppi, catene e manette o bracciali individuali. Sono escluse le
-manette aventi una dimensione totale massima in posizione
-allacciata (catene incluse) compresa tra 150 e 280 mm, misurata dal
-bordo esterno di un bracciale al bordo esterno dell’altro, e che non
-presentano modifiche atte a causare dolore o sofferenze fisiche;
+manette aventi una dimensione totale massima in posizione allacciata (catene incluse) compresa tra 150 e 280 mm, misurata dal bordo
+esterno di un bracciale al bordo esterno dell’altro, e che non presentano modifiche atte a causare dolore o sofferenze fisiche;
 11.3 serrapollici e viti schiacciapollici, compresi i serrapollici chiodati.
 
 12
@@ -496,8 +490,8 @@ Provvedimenti nei confronti della Libia
 Allegato 211
 (art. 2 cpv. 1)
 
-Persone fisiche, imprese e organizzazioni alle quali si applicano i
-provvedimenti di cui all’articolo 2
+Persone fisiche, imprese e organizzazioni alle quali si applicano
+i provvedimenti di cui all’articolo 2
 A. Persone fisiche
 Nome (ed eventuali
 pseudonimi)
@@ -526,65 +520,59 @@ Hannibal Muammar
 GHEDDAFI,
 Khamis Muammar
 
-Anno di nascita: 1978
-Luogo di nascita: Tripoli,
-Libia
-Data di nascita: 20.9.1975
-Passaporto n.: B/002210
-Luogo di nascita: Tripoli,
-Libia
-Anno di nascita: 1978
-Luogo di nascita: Tripoli,
-Libia
-
 4.
 
 GHEDDAFI,
-Muammar
-Mohammed Abu
+Muammar Mohammed Abu
 Minyar
-
-Anno di nascita: 1942
-Luogo di nascita: Sirte,
-Libia
 
 5.
 
 GHEDDAFI,
 Mutassim
 
-Anno di nascita: 1976
-Luogo di nascita: Tripoli,
-Libia
-
 6.
 
 GHEDDAFI, Saif
 al-Islam
 
+Anno di nascita: 1978
+Luogo di nascita: Tripoli,
+Libia
+Presunto domicilio:
+Algeria
+Data di nascita: 20.9.1975
+Passaporto n.: B/002210
+Luogo di nascita: Tripoli,
+Libia
+Presunto domicilio:
+Algeria
+Anno di nascita: 1978
+Luogo di nascita: Tripoli,
+Libia
+Presunto stato:
+deceduto
+Anno di nascita: 1942
+Luogo di nascita: Sirte,
+Libia
+Presunto stato:
+deceduto
+Anno di nascita: 1976
+Luogo di nascita: Tripoli,
+Libia
+Presunto stato:
+deceduto
 Data di nascita: 25.6.1972
 Passaporto n.: B014995
 Luogo di nascita: Tripoli,
 Libia
-
-7.
-
-DORDA, Abu Zayd
-Umar
-
-8.
-
-JABIR, Abu Bakr
-Yunis
+Presunto domicilio:
+in detenzione in Libia
 
 11
 
-Nuovo testo giusta il n. I dell'O del DFE del 22 dic. 2011, in vigore dal 23 dic. 2011
-(RU 2012 91).
-
-Anno di nascita: 1952
-Luogo di nascita: Jalo,
-Libia
+Nuovo testo giusta il n. I cpv. 1 dell’O del DFE del 19 set. 2012, in vigore dal
+21 set. 2012 (RU 2012 5323).
 
 Figlio di Muammar GHEDDAFI.
 Associazione stretta con il regime.
@@ -606,6 +594,85 @@ Associazione stretta con il regime.
 Dichiarazioni pubbliche incendiarie
 che incitano alla violenza contro i
 dimostranti.
+
+9
+
+946.231.149.82
+
+Nome (ed eventuali
+pseudonimi)
+
+7.
+
+DORDA, Abu Zayd
+Umar
+
+8.
+
+JABIR, Abu Bakr
+Yunis
+
+9.
+
+MATUQ, Matuq
+Mohammed
+
+10. GHEDDAFI,
+Mohammed
+Muammar
+
+11. GHEDDAFI, Saadi
+
+12. GHEDDAFI, Saif
+al-Arab
+
+13. AL-SENUSSI,
+Abdullah
+
+10
+
+Commercio con l’estero
+
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità)
+
+Anno di nascita: 1952
+Luogo di nascita: Jalo,
+Libia
+Presunto stato:
+deceduto
+Anno di nascita: 1956
+Luogo di nascita: Khoms,
+Libia
+Presunto stato/domicilio:
+sconosciuti, probabilmente
+detenuto
+Anno di nascita: 1970
+Luogo di nascita: Tripoli,
+Libia
+Presunto domicilio:
+Algeria
+Passaporto n.:
+a) 014797
+b) 524521
+Data di nascita:
+a) 27.5.1973
+b) 01.01.1975
+Luogo di nascita: Tripoli,
+Libia
+Presunto domicilio:
+Niger
+Anno di nascita: 1982
+Luogo di nascita: Tripoli,
+Libia
+Presunto stato:
+deceduto
+Anno di nascita: 1949
+Luogo di nascita: Sudan
+
+Funzione o motivi
+
 Direttore dell’Organizzazione per
 la sicurezza esterna. Fedele al
 regime. Capo dell’agenzia di
@@ -614,73 +681,23 @@ Maggiore generale
 Ministro della difesa. Responsabile
 di tutte le azioni delle forze armate.
 
-9
-
-946.231.149.82
-
-9.
-
-Commercio con l’estero
-
-Nome (ed eventuali
-pseudonimi)
-
-Informazioni sull’identità
-(data e luogo di nascita, numero
-di passaporto/carta d’identità)
-
-Funzione o motivi
-
-MATUQ, Matuq
-Mohammed
-
-Anno di nascita: 1956
-Luogo di nascita: Khoms
-
 Segretario per i servizi di approvvigionamento. Membro di alto
 livello del regime. Coinvolgimento
 nei comitati rivoluzionari. Già in
 passato è stato coinvolto nella
 repressione del dissenso e delle
 violenze.
-Presidente della Società generale
-libica delle Poste e Telecomunicazioni.
 Figlio di Muammar GHEDDAFI.
 Associazione stretta con il regime.
+
 Comandante delle forze speciali.
 Figlio di Muammar GHEDDAFI.
 Associazione stretta con il regime.
 Comando di unità militari coinvolte
 nella repressione delle manifestazioni.
+
 Figlio di Muammar GHEDDAFI.
 Associazione stretta con il regime.
-
-10. GHEDDAFI,
-Mohammed
-Muammar
-
-Anno di nascita: 1970
-Luogo di nascita: Tripoli,
-Libia
-
-11. GHEDDAFI, Saadi
-
-Passaporto n.: 014797
-Data di nascita: 25.5.1973
-Luogo di nascita: Tripoli,
-Libia
-
-12. GHEDDAFI, Saif
-al-Arab
-
-Anno di nascita: 1982
-Luogo di nascita: Tripoli,
-Libia
-Anno di nascita: 1949
-Luogo di nascita: Sudan
-
-13. AL-SENUSSI,
-Abdullah
 
 Colonnello
 Direttore dell’intelligence militare.
@@ -694,12 +711,60 @@ per l’attentato dinamitardo al volo
 UTA. Cognato di Muammar
 GHEDDAFI.
 
+946.231.149.82
+
+Provvedimenti nei confronti della Libia
+
+Nome (ed eventuali
+pseudonimi)
+
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità)
+
+Funzione o motivi
+
+14. AL-BARASSI,
+Safia Farkash
+
+Anno di nascita: 1952
+Luogo di nascita:
+Al Bayda, Libyen
+Presunto domicilio:
+Algeria
+
+15. ZLITNI,
+Abdelhaziz
+
+Anno di nascita: 1935
+
+Moglie di Muammar GHEDDAFI
+dal 1970
+Notevole patrimonio personale che
+avrebbe potuto essere utilizzato per
+conseguire scopi del regime. La
+sorella Fatima FARKASH coniugata con ABDALLAH SANUSSI,
+direttore dell’intelligence militare.
+Ministro della programmazione e
+delle finanze del governo del
+colonnello GHEDDAFI; coinvolto
+nella repressione dei manifestanti.
+Segretario del Comitato popolare
+generale della programmazione e
+delle finanze. Attualmente ZLITNI
+è direttore della Banca centrale
+della Libia. Precedentemente era
+stato presidente della Società
+petrolifera nazionale.
+Apparentemente, tramite donazioni, prova ad aumentare i mezzi
+della Banca centrale che sono stati
+utilizzati per l’attuale campagna
+militare.
+
 B. Imprese e organizzazioni
 2.
 
 4.
-
-10
 
 Nome
 
@@ -710,11 +775,11 @@ Motivi
 Libyan Investment
 Authority (LIA,
 altrimenti detta
-Libyan Arab
-Foreign Investment
+Libyan Arab Foreign Investment
 Company
-(LAFICO)) (Autorità libica per gli
-investimenti)
+(LAFICO))
+(Autorità libica per
+gli investimenti)
 Portafoglio di
 investimenti Libia
 Africa
@@ -738,9 +803,11 @@ GHEDDAFI e dalla sua famiglia e
 potenziale fonte di finanziamento
 del suo regime.
 
+11
+
 946.231.149.82
 
-Provvedimenti nei confronti della Libia
+Commercio con l’estero
 
 Allegato 312
 (art. 2 cpv. 1)
@@ -759,8 +826,7 @@ Mas’ud
 2.
 
 ABDUSSALAM,
-Abdussalam
-Mohammed
+Abdussalam Mohammed
 
 3.
 
@@ -817,7 +883,6 @@ dell’esercito incaricato della
 sicurezza personale di Gheddafi e
 che svolga un ruolo chiave
 nell’Organizzazione per la sicurezza esterna. È stato coinvolto nella
-pianificazione delle operazioni
 
 6.
 
@@ -848,12 +913,15 @@ Luogo di nascita: Egitto
 
 12
 
-Nuovo testo giusta il n. I dell'O del DFE del 21 set. 2011, in vigore dal 23 set. 2011
-(RU 2011 4473).
+Nuovo testo giusta il n. I dell’O del DFE del 21 set. 2011 (RU 2011 4473). Aggiornato
+dal n. I cpv. 2 dell’O del DFE del 19 set. 2012, in vigore dal 21 set. 2012
+(RU 2012 5323).
 
-11
+12
 
 946.231.149.82
+
+Provvedimenti nei confronti della Libia
 
 Nome (ed eventuali
 pseudonimi)
@@ -864,15 +932,10 @@ QADHAF
 AL-DAM, Sayyid
 Mohammed
 
-10. AL-BARASSI,
-Safia Farkash
+10. …
 11. SALEH, Bachir
 12. TOHAMI, Khaled
-13. FARKASH,
-Mohammed
-Boucharaya
-
-Commercio con l’estero
+13. FARKASH, Mohammed Boucharaya
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -882,9 +945,6 @@ Anno di nascita: 1948
 Luogo di nascita: Sirte,
 Libia
 
-Anno di nascita: 1952
-Luogo di nascita: Al
-Bayda, Libia
 Anno di nascita: 1946
 Luogo di nascita: Traghen
 Anno di nascita: 1946
@@ -894,35 +954,15 @@ Data di nascita:
 Luogo di nascita:
 Al Bayda
 
-14. EL-KASSIM
-ZOUAI, Mohamed
-Abou
-15. AL-MAHMOUDI,
-Baghdadi
 16. HIJAZI, Mohamad
 Mahmoud
-17. ZLITNI,
-Abdelhaziz
-
-Anno di nascita: 1935
-
-18. HOUEJ, Mohamad
-Ali
-
-Anno di nascita: 1949
-Luogo di nascita:
-Al-Azizia
-(vicino a Tripoli)
 
 19. AL-GAOUD,
 Abdelmajid
+20. AL-CHARIF,
+Ibrahim Zarroug
 
-Anno di nascita: 1943
-
-12
-
-Funzione o motivi
-
+pianificazione delle operazioni
 contro i dissidenti libici all’estero e
 ha partecipato direttamente ad
 attività terroristiche.
@@ -934,16 +974,13 @@ responsabile di diverse morti in
 Europa. È inoltre sospettato di
 essere stato coinvolto
 nell’approvvigionamento di armi.
-Moglie di Muammar GHEDDAFI.
-Associazione stretta con il regime.
 Capo del gabinetto del Leader.
 Associazione stretta con il regime.
 Generale. Direttore dell’Ufficio per
 la sicurezza interna. Associazione
 stretta con il regime.
 Direttore dell’intelligence
-nell’Ufficio per la sicurezza
-esterna. Associazione stretta con il
+nell’Ufficio per la sicurezza esterna. Associazione stretta con il
 regime.
 Segretario generale del Congresso
 generale del popolo. Coinvolto
@@ -955,10 +992,25 @@ Ministro della sanità e
 dell’ambiente del governo del
 colonnello GHEDDAFI; coinvolto
 nella repressione dei manifestanti.
-Ministro della programmazione e
-delle finanze del governo del
-colonnello GHEDDAFI; coinvolto
-nella repressione dei manifestanti.
+
+14. EL-KASSIM
+ZOUAI, Mohamed
+Abou
+15. AL-MAHMOUDI,
+Baghdadi
+
+17. …
+18. HOUEJ, Mohamad
+Ali
+
+Funzione o motivi
+
+Anno di nascita: 1949
+Luogo di nascita:
+Al-Azizia
+(vicino a Tripoli)
+Anno di nascita: 1943
+
 Ministro dell’industria,
 dell’economia e del commercio del
 governo del colonnello
@@ -968,20 +1020,26 @@ Ministro dell’agricoltura e delle
 risorse animali e marittime del
 governo del colonnello
 GHEDDAFI.
+Ministro degli affari sociali del
+governo del colonnello
+GHEDDAFI; coinvolto nella
+repressione dei manifestanti.
+
+13
 
 946.231.149.82
 
-Provvedimenti nei confronti della Libia
-
 Nome (ed eventuali
 pseudonimi)
+
+Commercio con l’estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
 di passaporto/carta d’identità)
 
-20. AL-CHARIF,
-Ibrahim Zarroug
+Funzione o motivi
+
 21. FAKHIRI, Abdelkebir Mohamad
 
 Data di nascita: 4.5.1963
@@ -989,8 +1047,7 @@ N. di passaporto:
 B/014965 (scadenza: fine
 2013)
 
-22. ZIDANE,
-Mohamad Ali
+22. ZIDANE, Mohamad Ali
 
 Anno di nascita: 1958
 N. di passaporto:
@@ -1000,6 +1057,16 @@ Data di nascita: 8.7.1954
 N. di passaporto:
 B/014924 (scadenza: fine
 2013)
+
+Ministro dell’istruzione,
+dell’insegnamento superiore e della
+ricerca del governo del colonnello
+GHEDDAFI; coinvolto nella
+repressione dei manifestanti.
+Ministro dei trasporti del governo
+del colonnello GHEDDAFI;
+coinvolto nella repressione dei
+manifestanti.
 
 23. MANSOUR,
 Abdallah
@@ -1012,21 +1079,8 @@ Husain
 
 26. JUWADI, Taher
 
-Funzione o motivi
+14
 
-Ministro degli affari sociali del
-governo del colonnello
-GHEDDAFI; coinvolto nella
-repressione dei manifestanti.
-Ministro dell’istruzione,
-dell’insegnamento superiore e della
-ricerca del governo del colonnello
-GHEDDAFI; coinvolto nella
-repressione dei manifestanti.
-Ministro dei trasporti del governo
-del colonnello GHEDDAFI;
-coinvolto nella repressione dei
-manifestanti.
 Stretto collaboratore del colonnello
 GHEDDAFI, ruolo di primo piano
 nei servizi di sicurezza ed ex
@@ -1047,11 +1101,9 @@ della Guardia rivoluzionaria.
 Membro di spicco del regime di
 Gheddafi.
 
-13
-
 946.231.149.82
 
-Commercio con l’estero
+Provvedimenti nei confronti della Libia
 
 B. Imprese e organizzazioni
 Nome
@@ -1086,8 +1138,7 @@ Foundation
 
 5.
 
-Fondazione
-Waatassimou
+Fondazione Waatassimou
 
 Tajora, Tripoli, Libia, Atto
 legislativo n.: 60/2006
@@ -1127,8 +1178,17 @@ Corporation)
 
 Corpo delle guardie
 rivoluzionarie
+Libyan Agricultural
+Bank (altrimenti
+detta Agricultural
+Bank; altrimenti
+detta Al Masraf Al
+Zirae Agricultural
+Bank; altrimenti
+detta Al Masraf Al
+Zirae)
 
-14
+16.
 
 Recapito:
 Tel.: (+218) 21 444 59 26;
@@ -1136,6 +1196,19 @@ Tel.: (+218) 21 444 59 26;
 Fax: (+218) 21 340 21 07
 http://www.ljbc.net;
 e-mail: info@ljbc.net
+
+El Ghayran Area, Ganzor
+El Sharqya, P.O. Box
+1100, Tripoli, Libia;
+Al Jumhouria Street,
+East Junzour, Al Gheran,
+Tripoli, Libia
+e-mail:
+agbank@agribankly.org;
+SWIFT/BIC AGRULYLT
+(Libia)
+Tel.: (+218) 214870586
+Tel.: (+218) 214870714
 
 Sotto il controllo del regime di
 Muammar GHEDDAFI e fonte
@@ -1156,41 +1229,21 @@ alla violenza mediante la partecipazione a campagne di disinformazione relative 
 manifestanti.
 Coinvolto nella repressione dei
 manifestanti.
+Succursale libica della Central
+Bank of Libya.
+
+15
 
 946.231.149.82
 
-Provvedimenti nei confronti della Libia
-
 Nome
+
+Commercio con l’estero
 
 Informazioni identificative
 
 Motivi
 
-16.
-
-Libyan Agricultural
-Bank (altrimenti
-detta Agricultural
-Bank; altrimenti
-detta Al Masraf Al
-Zirae Agricultural
-Bank; altrimenti
-detta Al Masraf Al
-Zirae)
-
-El Ghayran Area, Ganzor
-El Sharqya, P.O. Box
-1100, Tripoli, Libia;
-Al Jumhouria Street,
-East Junzour, Al Gheran,
-Tripoli, Libia
-e-mail:
-agbank@agribankly.org;
-SWIFT/BIC AGRULYLT
-(Libia)
-Tel.: (+218) 214870586
-Tel.: (+218) 214870714
 Tel.: (+218) 214870745
 Tel.: (+218) 213338366
 Tel.: (+218) 213331533
@@ -1203,11 +1256,23 @@ Fax: (+218) 214870767
 Fax: (+218) 214870777
 Fax: (+218) 213330927
 Fax: (+218) 213333545
-
-Succursale libica della Central
-Bank of Libya.
-
 18.
+19.
+20.
+
+21.
+
+22.
+
+24.
+
+33.
+
+34.
+
+35.
+
+16
 
 Al-Inma Holding
 Co. for Services
@@ -1220,27 +1285,6 @@ Company for
 Tourism
 Investment
 
-19.
-20.
-
-21.
-
-22.
-
-24.
-
-Libyan Holding
-Company for
-Development and
-Investment
-Al-Inma Holding
-Co. for Construction and Real Estate
-Developments
-LAP Green
-Networks (altrimenti detta LAP
-Green Holding
-Company)
-
 Succursale libica dell’Economic &
 Social Development Fund.
 Succursale libica dell’Economic &
@@ -1251,6 +1295,36 @@ Tel.: (+218) 213345187
 Fax: (+218).21.334.5188
 e-mail: info@ethic.ly
 
+Libyan Holding
+Company for
+Development and
+Investment
+Al-Inma Holding
+Co. for Construction and Real Estate
+Developments
+LAP Green Networks (altrimenti
+detta LAP Green
+Holding Company)
+Sabtina Ltd
+530-532 Elder Gate, Elder
+House, Milton Keynes,
+UK
+Per informazioni:
+Reg. n. 01794877 (UK)
+Dalia Advisory
+11 Upper Brook Street,
+Limited (LIA sub)
+London, UK
+Per informazioni:
+Reg. n. 06962288 (UK)
+Ashton Global
+Woodbourne Hall, PO Box
+Investments Limi3162, Road Town, Tortola,
+ted
+Isole Vergini britanniche
+Per informazioni:
+Reg. n. 1510484 (BVI)
+
 Succursale libica dell’Economic &
 Social Development Fund.
 
@@ -1260,12 +1334,20 @@ Succursale libica dell’Economic &
 Social Development Fund.
 Succursale libica della Libyan
 Africa Investment Portfolio.
+Succursale, registrata nel Regno
+Unito, della Libyan Investment
+Authority.
 
-15
+Succursale, registrata nel Regno
+Unito, della Libyan Investment
+Authority.
+Succursale, registrata nelle Isole
+Vergini britanniche, della Libyan
+Investment Authority.
 
 946.231.149.82
 
-Commercio con l’estero
+Provvedimenti nei confronti della Libia
 
 Nome
 
@@ -1273,28 +1355,14 @@ Informazioni identificative
 
 Motivi
 
-33.
-
-Sabtina Ltd
-
-Succursale, registrata nel Regno
-Unito, della Libyan Investment
-Authority.
-
-34.
-
-Dalia Advisory
-Limited (LIA sub)
-
-35.
-
-Ashton Global
-Investments Limited
-
 36.
 
 Capitana Seas
 Limited
+
+Organizzazione, registrata nelle
+Isole Vergini britanniche, di
+proprietà di Saadi Gheddafi.
 
 37.
 
@@ -1312,20 +1380,6 @@ Development of
 Administrative
 Centres (ODAC)
 
-530-532 Elder Gate, Elder
-House, Milton Keynes,
-UK
-Per informazioni:
-Reg. n. 01794877 (UK)
-11 Upper Brook Street,
-London, UK
-Per informazioni:
-Reg. n. 06962288 (UK)
-Woodbourne Hall, PO Box
-3162, Road Town, Tortola,
-Isole Vergini britanniche
-Per informazioni:
-Reg. n. 1510484 (BVI)
 c/o Trident Trust Company
 (BVI) Ltd, Trident Chambers, PO Box 146, Road
 Town, Tortola, Isole
@@ -1345,19 +1399,6 @@ Per informazioni:
 Reg. n. 59058C (IOM)
 www.odac-libya.com
 
-16
-
-Succursale, registrata nel Regno
-Unito, della Libyan Investment
-Authority.
-Succursale, registrata nelle Isole
-Vergini britanniche, della Libyan
-Investment Authority.
-
-Organizzazione, registrata nelle
-Isole Vergini britanniche, di
-proprietà di Saadi Gheddafi.
-
 Succursale, registrata nelle Isole
 Vergini britanniche, della Libyan
 Investment Authority.
@@ -1373,11 +1414,13 @@ L’ODAC ha facilitato migliaia di
 progetti per infrastrutture finanziate
 dal governo.
 
+17
+
 946.231.149.82
 
-Provvedimenti nei confronti della Libia
+Commercio con l’estero
 
-Allegato 4
+Allegato 413
 (art. 4)
 
 Persone fisiche interessate dai provvedimenti di cui all’articolo 4
@@ -1396,14 +1439,19 @@ AL-BAGHDADI,
 Dr. Abdulqader
 Mohammed
 
-Data di nascita: 1.7.1950
-Passaporto n.: B010574
+Capo dell’Ufficio di collegamento
+dei comitati rivoluzionari. I comitati rivoluzionari sono coinvolti
+nelle violenze contro i dimostranti.
 
 2.
 
 DIBRI, Abdulqader
 Yusef
 
+Data di nascita: 1.7.1950
+Passaporto n.: B010574
+Presunto domicilio:
+detenuto in Tunisia
 Anno di nascita: 1946
 Luogo di nascita: Houn,
 Libia
@@ -1423,12 +1471,6 @@ Yunis
 MATUQ, Matuq
 Mohammed
 
-Anno di nascita: 1952
-Luogo di nascita: Jalo,
-Libia
-Anno di nascita: 1956
-Luogo di nascita: Khoms
-
 6.
 
 QADHAF
@@ -1444,30 +1486,31 @@ Libia
 GHEDDAFI, Aisha
 Muammar
 
-8.
-
-GHEDDAFI,
-Hannibal Muammar
-
-9.
-
-GHEDDAFI,
-Khamis Muammar
-
 Anno di nascita: 1978
 Luogo di nascita: Tripoli,
 Libia
-Data di nascita: 20.9.1975
-Passaporto n.: B/002210
-Luogo di nascita: Tripoli,
-Libia
-Anno di nascita: 1978
-Luogo di nascita: Tripoli,
-Libia
+Presunto domicilio:
+Algeria
 
-Capo dell’Ufficio di collegamento
-dei comitati rivoluzionari. I comitati rivoluzionari sono coinvolti nelle
-violenze contro i dimostranti.
+13
+
+Nuovo testo giusta il n. I cpv. 1 dell’O del DFE del 19 set. 2012, in vigore dal
+21 set. 2012 (RU 2012 5323).
+
+18
+
+Anno di nascita: 1952
+Luogo di nascita: Jalo,
+Libia
+Presunto stato:
+deceduto
+Anno di nascita: 1956
+Luogo di nascita: Khoms,
+Libia
+Presunto stato/domicilio:
+sconosciuti, probabilmente
+detenuto
+
 Capo della sicurezza personale di
 Muammar GHEDDAFI. Responsabile della sicurezza del regime.
 Già in passato ha diretto azioni
@@ -1478,6 +1521,7 @@ dell’agenzia di intelligence esterna.
 Maggiore generale
 Ministro della difesa. Responsabile
 di tutte le azioni delle forze armate.
+
 Segretario per i servizi di approvvigionamento. Membro di alto
 livello del regime. Coinvolgimento
 nei comitati rivoluzionari. Già in
@@ -1494,30 +1538,13 @@ essere stato coinvolto
 nell’approvvigionamento di armi.
 Figlia di Muammar GHEDDAFI.
 Associazione stretta con il regime.
-Figlio di Muammar GHEDDAFI.
-Associazione stretta con il regime.
-
-Figlio di Muammar GHEDDAFI.
-Associazione stretta con il regime.
-Comando di unità militari coinvolte
-nella repressione delle manifestazioni.
-
-17
 
 946.231.149.82
 
+Provvedimenti nei confronti della Libia
+
 Nome (ed eventuali
 pseudonimi)
-
-10. GHEDDAFI,
-Mohammed
-Muammar
-11. GHEDDAFI,
-Muammar
-Mohammed Abu
-Minyar
-
-Commercio con l’estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -1525,57 +1552,83 @@ di passaporto/carta d’identità, …)
 
 Funzione o motivi
 
-Anno di nascita: 1970
-Luogo di nascita: Tripoli,
-Libia
-Anno di nascita: 1942
-Luogo di nascita: Sirte,
-Libia
+8.
+
+GHEDDAFI,
+Hannibal Muammar
 
 Figlio di Muammar GHEDDAFI.
 Associazione stretta con il regime.
 
-12. GHEDDAFI,
-Mutassim
+9.
 
+GHEDDAFI,
+Khamis Muammar
+
+Data di nascita: 20.9.1975
+Passaporto n.: B/002210
+Luogo di nascita: Tripoli,
+Libia
+Presunto domicilio:
+Algeria
+Anno di nascita: 1978
+Luogo di nascita: Tripoli,
+Libia
+Presunto stato:
+deceduto
+Anno di nascita: 1970
+Luogo di nascita: Tripoli,
+Libia
+Presunto domicilio:
+Algeria
+Anno di nascita: 1942
+Luogo di nascita: Sirte,
+Libia
+Presunto stato:
+deceduto
 Anno di nascita: 1976
 Luogo di nascita: Tripoli,
 Libia
-
-13. GHEDDAFI, Saadi
-
-Passaporto n.: 014797
-Data di nascita: 25.5.1973
+Presunto stato:
+deceduto
+Passaporto n.:
+a) 014797
+b) b) 524521
+Data di nascita:
+a) 27.5.1973
+b) 01.01.1975
 Luogo di nascita: Tripoli,
 Libia
+Presunto domicilio:
+Niger
+Anno di nascita: 1982
+Luogo di nascita: Tripoli,
+Libia
+Presunto stato:
+deceduto
+
+10. GHEDDAFI,
+Mohammed
+Muammar
+
+11. GHEDDAFI,
+Muammar
+Mohammed Abu
+Minyar
+12. GHEDDAFI,
+Mutassim
+
+13. GHEDDAFI, Saadi
 
 14. GHEDDAFI, Saif
 al-Arab
 
-Anno di nascita: 1982
-Luogo di nascita: Tripoli,
-Libia
-Data di nascita: 25.6.1972
-Passaporto n.: B014995
-Luogo di nascita: Tripoli,
-Libia
-
-15. GHEDDAFI, Saif
-al-Islam
-
-16. AL-SENUSSI,
-Abdullah
-
-17. GHEDDAFI, Quren
-Salih Quren
-
-18. AL KUNI, Amid
-Husain
-
-18
-
-Anno di nascita: 1949
-Luogo di nascita: Sudan
+Figlio di Muammar GHEDDAFI.
+Associazione stretta con il regime.
+Comando di unità militari coinvolte
+nella repressione delle manifestazioni.
+Figlio di Muammar GHEDDAFI.
+Associazione stretta con il regime.
 
 Leader della Rivoluzione, comandante supremo delle Forze Armate.
 Responsabile di aver ordinato la
@@ -1589,12 +1642,70 @@ Figlio di Muammar GHEDDAFI.
 Associazione stretta con il regime.
 Comando di unità militari coinvolte
 nella repressione delle manifestazioni.
+
 Figlio di Muammar GHEDDAFI.
 Associazione stretta con il regime.
+
+19
+
+946.231.149.82
+
+Nome (ed eventuali
+pseudonimi)
+
+15. GHEDDAFI, Saif
+al-Islam
+
+16. AL-SENUSSI,
+Abdullah
+
+Commercio con l’estero
+
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità, …)
+
+Funzione o motivi
+
+Data di nascita: 25.6.1972
+Passaporto n.: B014995
+Luogo di nascita: Tripoli,
+Libia
+Presunto domicilio:
+detenuto in Libia
+Anno di nascita: 1949
+Luogo di nascita: Sudan
+
 Direttore della Fondazione Gheddafi. Figlio di Muammar
 GHEDDAFI. Associazione stretta
 con il regime. Dichiarazioni pubbliche incendiarie che incitano alla
 violenza contro i dimostranti.
+
+17. GHEDDAFI, Quren
+Salih Quren
+
+18. AL KUNI, Amid
+Husain
+
+Presunto domicilio:
+Sud della Libia
+
+19. AL-BARASSI,
+Safia Farkash
+
+Anno di nascita: 1952
+Luogo di nascita: Al
+Bayda, Libyen
+Presunto domicilio:
+Algeria
+
+20. ZLITNI,
+Abdelhaziz
+
+Anno di nascita: 1935
+
+20
+
 Colonnello
 Direttore dell’intelligence militare.
 Coinvolgimento dell’intelligence
@@ -1614,12 +1725,34 @@ mercenari per il regime.
 Colonnello
 Governatore di Ghat (Libia meridionale). Direttamente coinvolto
 nel reclutamento di mercenari.
+Moglie di Muammar GHEDDAFI
+dal 1970.
+Notevole patrimonio personale che
+avrebbe potuto essere utilizzato per
+conseguire scopi del regime. La
+sorella Fatima FARKASH coniugata con ABDALLAH SANUSSI,
+direttore dell’intelligence militare.
+Ministro della programmazione e
+delle finanze del governo del
+colonnello GHEDDAFI; coinvolto
+nella repressione dei manifestanti.
+Segretario del Comitato popolare
+generale della programmazione e
+delle finanze. Attualmente ZLITNI
+è direttore della Banca centrale
+della Libia. Precedentemente era
+stato presidente della Società
+petrolifera nazionale.
+Apparentemente, tramite donazioni, prova ad aumentare i mezzi
+della Banca centrale che sono stati
+utilizzati per l’attuale campagna
+militare.
 
 946.231.149.82
 
 Provvedimenti nei confronti della Libia
 
-Allegato 513
+Allegato 514
 (art. 4)
 
 Persone fisiche interessate dai provvedimenti di cui all’articolo 4
@@ -1634,8 +1767,7 @@ Mas’ud
 2.
 
 ABDUSSALAM,
-Abdussalam
-Mohammed
+Abdussalam Mohammed
 
 3.
 
@@ -1659,6 +1791,8 @@ Libia
 
 Luogo di nascita: Sirte,
 Libia
+Anno di nascita: 1952
+Luogo di nascita: Egitto
 
 Funzione o motivi
 
@@ -1687,8 +1821,6 @@ che svolga un ruolo chiave
 nell’Organizzazione per la sicurezza esterna. È stato coinvolto
 nella pianificazione delle operazioni contro i dissidenti libici
 all’estero e ha partecipato direttamente ad attività terroristiche.
-Moglie di Muammar GHEDDAFI.
-Associazione stretta con il regime.
 
 6.
 
@@ -1696,34 +1828,26 @@ QADHAF
 AL-DAM, Ahmed
 Mohammed
 
-Anno di nascita: 1952
-Luogo di nascita: Egitto
-
 7.
-
-AL-BARASSI,
-Safia Farkash
-
 8.
 
+…
 SALEH, Bachir
 
 9.
 
 TOHAMI, Khaled
 
-Anno di nascita: 1952
-Luogo di nascita:
-Al Bayda, Libia
+14
+
+Nuovo testo giusta il n. I dell’O del DFE del 22 giu. 2011 (RU 2011 3163). Aggiornato
+dal n. I cpv. 2 dell’O del DFE del 19 set. 2012, in vigore dal 21 set. 2012
+(RU 2012 5323).
+
 Anno di nascita: 1946
 Luogo di nascita: Traghen
 Anno di nascita: 1946
 Luogo di nascita: Genzur
-
-13
-
-Nuovo testo giusta il n. I dell'O del DFE del 22 giu. 2011, in vigore dal 24 giu. 2011
-(RU 2011 3163).
 
 Capo del gabinetto del Leader.
 Associazione stretta con il regime.
@@ -1731,7 +1855,7 @@ Generale. Direttore dell’Ufficio per
 la sicurezza interna. Associazione
 stretta con il regime.
 
-19
+21
 
 946.231.149.82
 
@@ -1739,8 +1863,7 @@ Nome (ed eventuali
 pseudonimi)
 
 10. FARKASH,
-Mohammed
-Boucharaya
+Mohammed Boucharaya
 
 Commercio con l’estero
 
@@ -1756,9 +1879,18 @@ Luogo di nascita:
 Al Bayda
 
 Direttore dell’intelligence
-nell’Ufficio per la sicurezza
-esterna. Associazione stretta con il
+nell’Ufficio per la sicurezza esterna. Associazione stretta con il
 regime.
+Segretario generale del Congresso
+generale del popolo. Coinvolto
+nella repressione dei manifestanti.
+Primo ministro del governo del
+colonnello GHEDDAFI; coinvolto
+nella repressione dei manifestanti.
+Ministro della sanità e
+dell’ambiente del governo del
+colonnello GHEDDAFI; coinvolto
+nella repressione dei manifestanti.
 
 11. EL-KASSIM
 ZOUAI, Mohamed
@@ -1767,21 +1899,17 @@ Abou
 Baghdadi
 13. HIJAZI, Mohamad
 Mahmoud
-14. ZLITNI,
-Abdelhaziz
-
-Anno di nascita: 1935
-
+14. …
 15. HOUEJ, Mohamad
 Ali
+
+16. AL-GAOUD,
+Abdelmajid
 
 Anno di nascita: 1949
 Luogo di nascita:
 Al-Azizia (vicino a
 Tripoli)
-
-16. AL-GAOUD,
-Abdelmajid
 
 Anno di nascita: 1943
 
@@ -1809,22 +1937,10 @@ B/014924 (scadenza: fine
 20. MANSOUR,
 Abdallah
 
-20
+21. JUWADI, Taher
 
-Segretario generale del Congresso
-generale del popolo. Coinvolto
-nella repressione dei manifestanti.
-Primo ministro del governo del
-colonnello GHEDDAFI; coinvolto
-nella repressione dei manifestanti.
-Ministro della sanità e
-dell’ambiente del governo del
-colonnello GHEDDAFI; coinvolto
-nella repressione dei manifestanti.
-Ministro della programmazione e
-delle finanze del governo del
-colonnello GHEDDAFI; coinvolto
-nella repressione dei manifestanti.
+22
+
 Ministro dell’industria,
 dell’economia e del commercio del
 governo del colonnello
@@ -1853,32 +1969,8 @@ nei servizi di sicurezza ed ex
 direttore della Radio-Televisione;
 coinvolto nella repressione dei
 manifestanti.
-
-946.231.149.82
-
-Provvedimenti nei confronti della Libia
-
-Nome (ed eventuali
-pseudonimi)
-
-21. JUWADI, Taher
-
-Informazioni sull’identità
-(data e luogo di nascita, numero
-di passaporto/carta d’identità, …)
-
-Funzione o motivi
-
 Colonello
 Quarto nella catena di comando
 della Guardia rivoluzionaria.
 Membro chiave del regime di
 Gheddafi.
-
-21
-
-946.231.149.82
-
-22
-
-Commercio con l’estero
