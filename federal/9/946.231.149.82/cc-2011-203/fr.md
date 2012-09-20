@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2011-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20111223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20111223-fr-pdf-a.pdf"
+version: "2012-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20120921/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20120921-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 23 décembre 2011)
+du 30 mars 2011 (Etat le 21 septembre 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -144,20 +144,18 @@ a.
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
-paiement, les dépôts, les créances et reconnaissances de dette, les titres et
-titres de dette, les certificats de titres, les obligations, les titres de créances,
-les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 27 oct. 2011
+paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
+options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
+ou autres revenus ou plus-values engendrés par des biens en capital; les créNouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 27 oct. 2011
 (RO 2011 4857).
 
 Mesures à l’encontre de la Libye
 
 946.231.149.82
 
-les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les
-connaissements, les contrats d’assurance, les documents de titrisation de
-parts à des fonds ou à d’autres ressources financières et tout autre instrument
-de financement des exportations;
+dits, les droits à des compensations, les cautions, les garanties d’exécution
+de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
+fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 b.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
@@ -490,8 +488,7 @@ Agents utilisés à des fins de lutte contre les émeutes ou d’autoprotection 
 d’autoprotection par l’administration ou la projection d’un agent
 chimique incapacitant autres que ceux cités au ch. 1 de l’annexe 5
 de l’OCB;
-ce point ne s’applique pas aux dispositifs portatifs individuels
-lorsqu’ils accompagnent leur utilisateur à des fins de protection
+ce point ne s’applique pas aux dispositifs portatifs individuels lorsqu’ils accompagnent leur utilisateur à des fins de protection
 de celui-ci, même s’ils renferment un agent chimique;
 13.2 vanillylamide de l’acide pélargonique (PAVA) (CAS 2444-46-4);
 13.3 capsicum oléorésine (OC) (CAS 8023-77-6).
@@ -548,15 +545,18 @@ Mouammar
 Année de naissance: 1978
 Lieu de naissance: Tripoli
 (Libye)
-Date de naissance: 20
-septembre 1975
+Lieu présumé: Algérie
+Date de naissance:
+20 septembre 1975
 Numéro de passeport:
 B/002210
 Lieu de naissance: Tripoli
 (Libye)
+Lieu présumé: Algérie
 Année de naissance: 1978
 Lieu de naissance: Tripoli
 (Libye)
+Etat présumé: décédé
 
 4.
 
@@ -568,6 +568,7 @@ Minyar
 Année de naissance: 1942
 Lieu de naissance: Syrte
 (Libye)
+Etat présumé: décédé
 
 5.
 
@@ -576,23 +577,7 @@ KADHAFI, Mutassim
 Année de naissance: 1976
 Lieu de naissance: Tripoli
 (Libye)
-
-6.
-
-KADHAFI, Saif
-al-Islam
-
-Date de naissance: 25 juin
-1972
-Numéro de passeport:
-B014995
-Lieu de naissance: Tripoli
-(Libye)
-
-7.
-
-DORDA, Abu Zayd
-Umar
+Etat présumé: décédé
 
 11
 
@@ -616,20 +601,9 @@ Conseiller pour la sécurité
 nationale. Fils de Mouammar
 KADHAFI. Association
 étroite avec le régime.
-Directeur de la Fondation
-Kadhafi. Fils de Mouammar
-KADHAFI. Association
-étroite avec le régime.
-Déclarations publiques
-incendiaires incitant à la
-violence envers les manifestants.
-Directeur de l’Organisation
-de la sécurité extérieure.
-Fidèle du régime. Chef de
-l’organisme de renseignement extérieur.
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 22 déc. 2011, en vigueur depuis le
-23 déc. 2011 (RO 2012 91).
+Nouvelle teneur selon le ch. I al. 1 de l’O du DFE du 19 sept. 2012, en vigueur depuis le
+21 sept. 2012 (RO 2012 5323).
 
 9
 
@@ -645,6 +619,33 @@ de passeport /carte d’identité)
 
 Fonction resp. motifs
 
+6.
+
+KADHAFI, Saif
+al-Islam
+
+Date de naissance: 25 juin
+1972
+Numéro de passeport:
+B014995
+Lieu de naissance: Tripoli
+(Libye)
+Etat présumé: en détention
+en Libye
+
+Directeur de la Fondation
+Kadhafi. Fils de Mouammar
+KADHAFI. Association
+étroite avec le régime.
+Déclarations publiques
+incendiaires incitant à la
+violence envers les manifestants.
+
+7.
+
+DORDA, Abu Zayd
+Umar
+
 8.
 
 JABIR, Abu Bakr
@@ -653,6 +654,7 @@ Yunis
 Année de naissance: 1952
 Lieu de naissance: Jalo
 (Libye)
+Etat présumé: décédé
 
 9.
 
@@ -661,6 +663,9 @@ Mohammed
 
 Année de naissance: 1956
 Lieu de naissance: Khoms
+(Libye)
+Etat présumé: indéterminé,
+présumé capturé
 
 10.
 
@@ -668,20 +673,9 @@ KADHAFI,
 Mohammed
 Mouammar
 
-Année de naissance: 1970
-Lieu de naissance: Tripoli
-(Libye)
-
 11.
 
 KADHAFI, Saadi
-
-Date de naissance: 25 mai
-1973
-Numéro de passeport:
-014797
-Lieu de naissance: Tripoli
-(Libye)
 
 12.
 
@@ -693,12 +687,32 @@ al-Arab
 AL-SENUSSI,
 Abdullah
 
+Année de naissance: 1970
+Lieu de naissance: Tripoli
+(Libye)
+Lieu présumé: Algérie
+Date de naissance:
+a) 27 mai 1973
+b) 1er janvier 1975
+Numéro de passeport:
+a) 014797
+b) 524521
+Lieu de naissance: Tripoli
+(Libye)
+Lieu présumé: Niger
 Année de naissance: 1982
 Lieu de naissance: Tripoli
 (Libye)
+Etat présumé: décédé
 Année de naissance: 1949
 Lieu de naissance: Soudan
 
+10
+
+Directeur de l’Organisation
+de la sécurité extérieure.
+Fidèle du régime. Chef de
+l’organisme de renseignement extérieur.
 Général de division.
 Ministre de la défense.
 Responsable de l’ensemble
@@ -710,8 +724,6 @@ révolutionnaires. A, par le
 passé, été chargé de mettre
 fin à la dissidence et à la
 violence.
-Directeur de la Compagnie
-générale des postes et télécommunications de Libye.
 Fils de Mouammar
 KADHAFI. Association
 étroite avec le régime.
@@ -725,29 +737,81 @@ répression des manifestations.
 Fils de Mouammar
 KADHAFI. Association
 étroite avec le régime.
-
-10
-
 Colonel
 Directeur du renseignement
 militaire. Participation du
 renseignement militaire à la
-répression des manifestations. Soupçonné d’avoir, par
-le passé, participé au massacre de la prison d’Abou
-Salim. Condamné par
-contumace pour le bombardement du vol UTA.
-Beau-frère de Mouammar
-KADHAFI.
+répression des manifesta-
 
 946.231.149.82
 
 Mesures à l’encontre de la Libye
+
+Nom (et alias éventuels)
+
+14.
+
+AL-BARASSI, Safia
+Farkash
+
+15.
+
+ZLITNI,
+Abdelhaziz
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport /carte d’identité)
+
+Fonction resp. motifs
+
+tions. Soupçonné d’avoir, par
+le passé, participé au massacre de la prison d’Abou
+Salim. Condamné par
+contumace pour l’attentat à la
+bombe du vol UTA.
+Beau-frère de Mouammar
+KADHAFI.
+Année de naissance: 1952
+Mariée à
+Lieu de naissance: Al Bayda Mouammar Kadhafi depuis
+1970. Vaste fortune person(Libye)
+nelle, qui pourrait servir aux
+Lieu présumé: Algérie
+besoins du régime. Sa sœur,
+Fatima FARKASH, est
+mariée à ABDALLAH
+SANUSSI, Chef du renseignement militaire libyen.
+Année de naissance: 1935
+Ministre du plan et des
+finances dans le Gouvernement du colonel Kadhafi;
+impliqué dans la violence
+contre les manifestants.
+Secrétaire du Comité populaire général des finances et
+du plan. Zlitni dirige à titre
+intérimaire la Banque centrale de Libye. Il était auparavant Président de la Compagnie pétrolière nationale
+libyenne.
+Selon les informations dont
+nous disposons, il serait
+occupé à tenter de récolter
+des fonds pour reconstituer
+les réserves de la Banque
+centrale qui ont servi à
+soutenir la campagne militaire actuelle.
+
+11
+
+946.231.149.82
+
+Commerce extérieur
 
 B. Entreprises et entités
 
 2.
 
 4.
+
+12
 
 Nom
 
@@ -782,11 +846,9 @@ famille, et source potentielle
 de financement de son
 régime.
 
-11
-
 946.231.149.82
 
-Commerce extérieur
+Mesures à l’encontre de la Libye
 
 Annexe 312
 (art. 2, al. 1)
@@ -837,17 +899,6 @@ Date de naissance:
 Numéro de passeport:
 B010574
 
-7.
-
-DIBRI, Abdulqader
-Yusef
-
-Année de naissance: 1946
-Lieu de naissance: Houn
-(Libye)
-
-12
-
 12
 
 Année de naissance: 1952
@@ -884,23 +935,33 @@ des comités révolutionnaires.
 Les comités révolutionnaires
 sont impliqués dans la
 violence contre les manifestants.
-Chef de la sécurité personnelle de Mouammar
-KADHAFI. Responsable de
-la sécurité du régime. A, par
-le passé, orchestré la violence contre les dissidents.
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 21 sept. 2011, en vigueur depuis le
-23 sept. 2011 (RO 2011 4473).
+Nouvelle teneur selon le ch. I de l’O du DFE du 21 sept. 2011 (RO 2011 4473). Mise à
+jour selon le ch. I al. 2 de l’O du DFE du 19 sept. 2012, en vigueur depuis le
+21 sept. 2012 (RO 2012 5323).
+
+13
 
 946.231.149.82
 
-Mesures à l’encontre de la Libye
+Commerce extérieur
 
 Nom (et alias éventuels)
 
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport /carte d’identité)
+
+Fonction resp. motifs
+
+7.
+
+DIBRI, Abdulqader
+Yusef
+
+Année de naissance: 1946
+Lieu de naissance: Houn
+(Libye)
 
 8.
 
@@ -915,17 +976,42 @@ Lieu de naissance: Egypte
 QADHAF AL-DAM,
 Sayyid Mohammed
 
+Année de naissance: 1948
+Lieu de naissance: Syrte
+(Libye)
+
+Chef de la sécurité personnelle de Mouammar
+KADHAFI. Responsable de
+la sécurité du régime. A, par
+le passé, orchestré la violence contre les dissidents.
+Cousin de Mouammar
+KADHAFI. Soupçonné
+depuis 1995 d’avoir commandé une unité d’élite de
+l’armée chargée de la sécurité personnelle de Kadhafi et
+de jouer un rôle clé dans
+l’Organisation de la sécurité
+extérieure. A participé à la
+planification d’opérations
+dirigées contre des dissidents
+libyens à l’étranger et a pris
+part directement à des
+activités terroristes.
+Cousin de Mouammar
+KADHAFI. Dans les années
+80, Sayyid a été impliqué
+dans une campagne
+d’assassinats de dissidents et
+aurait été responsable de
+plusieurs morts en Europe.
+On pense qu’il aurait été
+impliqué aussi dans l’achat
+d’armements.
+
 10.
-
-AL-BARASSI, Safia
-Farkash
-
 11.
 
+…
 SALEH, Bachir
-
-Année de naissance: 1946
-Lieu de naissance: Traghen
 
 12.
 
@@ -955,38 +1041,11 @@ Mohamed Abou
 AL-MAHMOUDI,
 Baghdadi
 
-Fonction resp. motifs
+14
 
-Cousin de Mouammar
-KADHAFI. Soupçonné
-depuis 1995 d’avoir commandé une unité d’élite de
-l’armée chargée de la sécurité personnelle de Kadhafi et
-de jouer un rôle clé dans
-l’Organisation de la sécurité
-extérieure. A participé à la
-planification d’opérations
-dirigées contre des dissidents
-libyens à l’étranger et a pris
-part directement à des
-activités terroristes.
-Année de naissance: 1948
-Cousin de Mouammar
-KADHAFI. Dans les années
-Lieu de naissance: Syrte
-80, Sayyid a été impliqué
-(Libye)
-dans une campagne
-d’assassinats de dissidents et
-aurait été responsable de
-plusieurs morts en Europe.
-On pense qu’il aurait été
-impliqué aussi dans l’achat
-d’armements.
-Année de naissance: 1952
-Épouse de Mouammar
-Lieu de naissance: Al Bayda KADHAFI. Association
-étroite avec le régime.
-(Libye)
+Année de naissance: 1946
+Lieu de naissance: Traghen
+
 Chef de cabinet du Guide de
 la révolution. Association
 étroite avec le régime.
@@ -1005,17 +1064,11 @@ KADHAFI; implication dans
 la répression contre les
 manifestants.
 
-13
-
 946.231.149.82
 
-Commerce extérieur
+Mesures à l’encontre de la Libye
 
 Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport /carte d’identité)
 
 16.
 
@@ -1023,11 +1076,9 @@ HIJAZI, Mohamad
 Mahmoud
 
 17.
-
-ZLITNI, Abdelhaziz
-
 18.
 
+…
 HOUEJ, Mohamad Ali
 
 19.
@@ -1059,16 +1110,17 @@ MANSOUR, Abdallah
 KADHAFI, Quren
 Salih Quren
 
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport /carte d’identité)
+
+Fonction resp. motifs
+
 Ministre de la santé et de
 l’environnement du gouvernement du colonel
 KADHAFI; implication dans
 la répression contre les
 manifestants.
-Année de naissance: 1935
-Ministre du plan et des
-finances du gouvernement du
-colonel KADHAFI; implication dans la répression contre
-les manifestants.
 Année de naissance: 1949
 Ministre de l’industrie, de
 l’économie et du commerce
@@ -1115,13 +1167,9 @@ pour Sabha. Directement
 impliqué dans le recrutement
 et la coordination des mercenaires pour le régime.
 
-14
-
-Fonction resp. motifs
+15
 
 946.231.149.82
-
-Mesures à l’encontre de la Libye
 
 Nom (et alias éventuels)
 
@@ -1133,6 +1181,8 @@ Husain
 26.
 
 JUWADI, Taher
+
+Commerce extérieur
 
 Informations d’identification
 (date et lieu de naissance, numéro
@@ -1212,9 +1262,7 @@ Fax (+218) 214778766;
 Courriel: info@gicdf.org
 Basée à Tripoli.
 
-Sous le contrôle du régime
-de Mouammar KADHAFI et
-source potentielle de financement pour ce dernier.
+16
 
 Sous le contrôle du régime
 de Mouammar KADHAFI et
@@ -1224,11 +1272,13 @@ Sous le contrôle du régime
 de Mouammar KADHAFI et
 source potentielle de financement pour ce dernier.
 
-15
+Sous le contrôle du régime
+de Mouammar KADHAFI et
+source potentielle de financement pour ce dernier.
 
 946.231.149.82
 
-Commerce extérieur
+Mesures à l’encontre de la Libye
 
 Nom
 
@@ -1276,8 +1326,6 @@ Al Masraf Al Zirae)
 20.
 
 21.
-
-16
 
 Al-Inma Holding Co.
 for Services Investments
@@ -1339,9 +1387,9 @@ Filiale libyenne du Fonds de
 développement économique
 et social.
 
-946.231.149.82
+17
 
-Mesures à l’encontre de la Libye
+946.231.149.82
 
 Nom
 
@@ -1363,6 +1411,8 @@ Nom
 
 49.
 
+18
+
 Al-Inma Holding Co.
 for Construction and
 Real Estate Developments
@@ -1371,6 +1421,8 @@ LAP Green Networks
 sous le nom de LAP
 Green Holding Company)
 Sabtina Ltd
+
+Commerce extérieur
 
 Informations d’identification
 
@@ -1457,13 +1509,11 @@ milliers de projets
 d’infrastructure financés par
 l’État.
 
-17
-
 946.231.149.82
 
-Commerce extérieur
+Mesures à l’encontre de la Libye
 
-Annexe 4
+Annexe 413
 (art. 4)
 
 Personnes physiques soumises aux mesures prévues à l’art. 4
@@ -1481,16 +1531,23 @@ AL-BAGHDADI,
 Dr Abdulqader
 Mohammed
 
-Date de naissance:
-1er juillet 1950
-Numéro de passeport:
-B010574
+Chef du Bureau de liaison
+des comités révolutionnaires.
+Les Comités révolutionnaires
+sont impliqués dans la
+violence contre les manifestants.
 
 2.
 
 DIBRI, Abdulqader
 Yusef
 
+Date de naissance:
+1er juillet 1950
+Numéro de passeport:
+B010574
+Lieu présumé: en prison en
+Tunisie
 Année de naissance: 1946
 Lieu de naissance: Houn
 (Libye)
@@ -1508,6 +1565,7 @@ Yunis
 Année de naissance: 1952
 Lieu de naissance: Jalo
 (Libye)
+Etat présumé: décédé
 
 5.
 
@@ -1516,6 +1574,9 @@ Mohammed
 
 Année de naissance: 1956
 Lieu de naissance: Khoms
+(Libye)
+Etat présumé: indéterminé,
+présumé capturé
 
 6.
 
@@ -1526,20 +1587,8 @@ Année de naissance: 1948
 Lieu de naissance: Syrte
 (Libye)
 
-7.
+13
 
-KADHAFI, Aïcha
-Mouammar
-
-Année de naissance: 1978
-Lieu de naissance: Tripoli
-(Libye)
-
-Chef du Bureau de liaison
-des comités révolutionnaires.
-Les Comités révolutionnaires
-sont impliqués dans la
-violence contre les manifestants.
 Chef de la sécurité personnelle de Mouammar
 KADHAFI. Responsable de
 la sécurité du régime. A, par
@@ -1568,15 +1617,15 @@ plusieurs morts en Europe.
 On pense qu’il aurait été
 impliqué aussi dans l’achat
 d’armements.
-Fille de Mouammar
-KADHAFI. Association
-étroite avec le régime.
 
-18
+Nouvelle teneur selon le ch. I al. 1 de l’O du DFE du 19 sept. 2012, en vigueur depuis le
+21 sept. 2012 (RO 2012 5323).
+
+19
 
 946.231.149.82
 
-Mesures à l’encontre de la Libye
+Commerce extérieur
 
 Nom (et alias éventuels)
 
@@ -1586,29 +1635,40 @@ de passeport /carte d’identité)
 
 Fonction resp. motifs
 
+7.
+
+KADHAFI, Aïcha
+Mouammar
+
+Fille de Mouammar
+KADHAFI. Association
+étroite avec le régime.
+
 8.
 
 KADHAFI, Hannibal
 Mouammar
-
-Fils de Mouammar
-KADHAFI. Association
-étroite avec le régime.
 
 9.
 
 KADHAFI, Khamis
 Mouammar
 
+Année de naissance: 1978
+Lieu de naissance: Tripoli
+(Libye)
+Lieu présumé: Algérie
 Date de naissance: 20
 septembre 1975
 Numéro de passeport:
 B/002210
 Lieu de naissance: Tripoli
 (Libye)
+Lieu présumé: Algérie
 Année de naissance: 1978
 Lieu de naissance: Tripoli
 (Libye)
+Etat présumé: décédé
 
 10.
 
@@ -1627,47 +1687,46 @@ Minyar
 
 KADHAFI, Mutassim
 
-Année de naissance: 1976
-Lieu de naissance: Tripoli
-(Libye)
-
 13.
 
 KADHAFI, Saadi
-
-Date de naissance: 25 mai
-1973
-Numéro de passeport:
-014797
-Lieu de naissance: Tripoli
-(Libye)
 
 14.
 
 KADHAFI, Saif
 al-Arab
 
-15.
-
-KADHAFI, Saif
-al-Islam
-
-Année de naissance: 1982
-Lieu de naissance: Tripoli
-(Libye)
-Date de naissance: 25 juin
-1972
-Numéro de passeport:
-B014995
-Lieu de naissance: Tripoli
-(Libye)
+20
 
 Année de naissance: 1970
 Lieu de naissance: Tripoli
 (Libye)
+Lieu présumé: Algérie
 Année de naissance: 1942
 Lieu de naissance: Syrte
 (Libye)
+Etat présumé: décédé
+Année de naissance: 1976
+Lieu de naissance: Tripoli
+(Libye)
+Etat présumé: décédé
+Date de naissance:
+a) 27 mai 1973
+b) 1er janvier 1975
+Numéro de passeport:
+a) 014797
+b) 524521
+Lieu de naissance: Tripoli
+(Libye)
+Lieu présumé: Niger
+Année de naissance: 1982
+Lieu de naissance: Tripoli
+(Libye)
+Etat présumé: décédé
+
+Fils de Mouammar
+KADHAFI. Association
+étroite avec le régime.
 
 Fils de Mouammar
 KADHAFI. Association
@@ -1698,19 +1757,10 @@ répression des manifestations.
 Fils de Mouammar
 KADHAFI. Association
 étroite avec le régime.
-Directeur de la Fondation
-Kadhafi. Fils de Mouammar
-KADHAFI. Association
-étroite avec le régime.
-Déclarations publiques
-incendiaires incitant à la
-violence envers les manifestants.
-
-19
 
 946.231.149.82
 
-Commerce extérieur
+Mesures à l’encontre de la Libye
 
 Nom (et alias éventuels)
 
@@ -1720,11 +1770,32 @@ de passeport /carte d’identité)
 
 Fonction resp. motifs
 
+15.
+
+KADHAFI, Saif
+al-Islam
+
+Directeur de la Fondation
+Kadhafi. Fils de Mouammar
+KADHAFI. Association
+étroite avec le régime.
+Déclarations publiques
+incendiaires incitant à la
+violence envers les manifestants.
+
 16.
 
 AL-SENUSSI,
 Abdullah
 
+Date de naissance: 25 juin
+1972
+Numéro de passeport:
+B014995
+Lieu de naissance: Tripoli
+(Libye)
+Etat présumé: en détention
+en Libye
 Année de naissance: 1949
 Lieu de naissance: Soudan
 
@@ -1738,36 +1809,90 @@ Salih Quren
 AL KUNI, Amid
 Husain
 
+19.
+
+AL-BARASSI, Safia
+Farkash
+
 Colonel
 Directeur du renseignement
 militaire. Participation du
 renseignement militaire à la
 répression des manifestations. Soupçonné d’avoir,
 dans le passé, participé au
-massacre de la prison
-d’Abou Salim. Condamné
-par contumace pour le
-bombardement du vol UTA.
-Beau-frère de Mouammar
+massacre de la prison d’Abou
+Salim. Condamné par
+contumace pour l’attentat à la
+bombe du vol UTA. Beaufrère de Mouammar
 KADHAFI.
 Ambassadeur libyen au
 Tchad. A quitté le Tchad
 pour Sabha. Directement
 impliqué dans le recrutement
 et la coordination des mercenaires pour le régime.
+Lieu présumé: sud de la
 Colonel
+Libye
 Gouverneur de Ghat (sud de
 la Libye). Directement
 impliqué dans le recrutement
 de mercenaires.
+Date de naissance: 1952
+Mariée à
+Lieu de naissance: Al Bayda Mouammar Kadhafi
+depuis 1970. Vaste fortune
+(Libye)
+personnelle, qui pourrait
+Lieu présumé: Algérie
+servir aux besoins du régime.
+Sa sœur, Fatima FARKASH,
+est mariée à ABDALLAH
+SANUSSI, Chef du renseignement militaire libyen.
 
-20
+21
+
+946.231.149.82
+
+20.
+
+22
+
+Commerce extérieur
+
+Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport /carte d’identité)
+
+Fonction resp. motifs
+
+ZLITNI,
+Abdelhaziz
+
+Date de naissance: 1935
+
+Ministre du plan et des
+finances dans le Gouvernement du colonel Kadhafi;
+impliqué dans la violence
+contre les manifestants.
+Secrétaire du Comité populaire général des finances et
+du plan. Zlitni dirige à titre
+intérimaire la Banque centrale de Libye. Il était auparavant Président de la Compagnie pétrolière nationale
+libyenne.
+Selon les informations dont
+nous disposons, il serait
+occupé à tenter de récolter
+des fonds pour reconstituer
+les réserves de la Banque
+centrale qui ont servi à
+soutenir la campagne militaire actuelle.
 
 946.231.149.82
 
 Mesures à l’encontre de la Libye
 
-Annexe 513
+Annexe 514
 (art. 4)
 
 Personnes physiques soumises aux mesures prévues à l’art. 4
@@ -1800,27 +1925,37 @@ ASHKAL, Al-Barrani
 
 ASHKAL, Omar
 
+Lieu de naissance: Syrte
+(Libye)
+
 6.
 
 QADHAF AL-DAM,
 Ahmed Mohammed
 
+Année de naissance: 1952
+Lieu de naissance: Egypte
+
 7.
 
-AL-BARASSI, Safia
-Farkash
+…
+
+14
+
+Année de naissance: 1952
+Lieu de naissance: Tripoli
+(Libye)
+
+Fonction resp. motifs
 
 Colonel
 Troisième dans la chaîne de
 commandement des Forces
 armées. Rôle important dans
 le renseignement militaire.
-Année de naissance: 1952
 Chef de la lutte contre le
 terrorisme, Organisation de
-Lieu de naissance: Tripoli
 la sécurité extérieure.
-(Libye)
 Membre de premier plan du
 comité révolutionnaire.
 Association étroite avec
@@ -1833,15 +1968,11 @@ Beau-frère de Mouammar
 KADHAFI.
 Directeur adjoint du renseignement militaire. Membre
 de premier plan du régime.
-Lieu de naissance: Syrte
-Chef des comités révolution(Libye)
-naires. Les comités révolutionnaires sont impliqués
+Chef des comités révolutionnaires. Les comités révolutionnaires sont impliqués
 dans la violence contre les
 manifestants.
-Année de naissance: 1952
 Cousin de Mouammar
 KADHAFI. Soupçonné
-Lieu de naissance: Egypte
 depuis 1995 d’avoir commandé une unité d’élite de
 l’armée chargée de la sécurité personnelle de Kadhafi et
 de jouer un rôle clé dans
@@ -1852,20 +1983,12 @@ dirigées contre des dissidents
 libyens à l’étranger et a pris
 part directement à des
 activités terroristes.
-Année de naissance: 1952
-Epouse de Mouammar
-Lieu de naissance: Al Bayda KADHAFI. Association
-étroite avec le régime.
-(Libye)
 
-13
+Nouvelle teneur selon le ch. I de l’O du DFE du 22 juin 2011 (RO 2011 3163). Mise à
+jour selon le ch. I al. 2 de l’O du DFE du 19 sept. 2012, en vigueur depuis le
+21 sept. 2012 (RO 2012 5323).
 
-Fonction resp. motifs
-
-Nouvelle teneur selon le ch. I de l’O du DFE du 22 juin 2011, en vigueur depuis le
-24 juin 2011 (RO 2011 3163).
-
-21
+23
 
 946.231.149.82
 
@@ -1927,11 +2050,9 @@ HIJAZI, Mohamad
 Mahmoud
 
 14.
-
-ZLITNI, Abdelhaziz
-
 15.
 
+…
 HOUEJ, Mohamad Ali
 
 16.
@@ -1943,6 +2064,13 @@ Abdelmajid
 
 AL-CHARIF, Ibrahim
 Zarroug
+
+18.
+
+FAKHIRI, Abdelkebir
+Mohamad
+
+24
 
 Secrétaire général du
 Congrès général du peuple;
@@ -1956,11 +2084,6 @@ l’environnement du gouvernement du colonel
 KADHAFI; implication dans
 la répression contre les
 manifestants.
-Année de naissance: 1935
-Ministre du plan et des
-finances du gouvernement du
-colonel KADHAFI; implication dans la répression contre
-les manifestants.
 Année de naissance: 1949
 Ministre de l’industrie, de
 l’économie et du commerce
@@ -1979,8 +2102,15 @@ du gouvernement du colonel
 KADHAFI; implication dans
 la répression contre les
 manifestants.
-
-22
+Date de naissance: 4 mai
+Ministre de l’éducation, de
+1963
+l’enseignement supérieur et
+de la recherche du gouverNuméro de passeport:
+B/014965 (expire fin 2013) nement du colonel
+KADHAFI; implication dans
+la répression contre les
+manifestants.
 
 946.231.149.82
 
@@ -1992,15 +2122,7 @@ Informations d’identification
 (date et lieu de naissance, numéro
 de passeport /carte d’identité)
 
-18.
-
-FAKHIRI, Abdelkebir
-Mohamad
-
-Date de naissance: 4 mai
-1963
-Numéro de passeport:
-B/014965 (expire fin 2013)
+Fonction resp. motifs
 
 19.
 
@@ -2015,14 +2137,6 @@ MANSOUR, Abdallah
 
 JUWADI, Taher
 
-Fonction resp. motifs
-
-Ministre de l’éducation, de
-l’enseignement supérieur et
-de la recherche du gouvernement du colonel
-KADHAFI; implication dans
-la répression contre les
-manifestants.
 Année de naissance: 1958
 Ministre des transports du
 gouvernement du colonel
@@ -2043,10 +2157,10 @@ la Garde révolutionnaire.
 Membre haut placé du
 régime de Kadhafi.
 
-23
+25
 
 946.231.149.82
 
-24
+26
 
 Commerce extérieur

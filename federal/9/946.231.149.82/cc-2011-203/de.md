@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2011-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20111223/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20111223-de-pdf-a.pdf"
+version: "2012-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20120921/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20120921-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 23. Dezember 2011)
+vom 30. März 2011 (Stand am 21. September 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -104,11 +104,8 @@ Absatz 1 Buchstaben a und c Gelder zu überweisen oder Gelder und wirtschaftlich
 Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 3 In Ausnahmefällen kann das SECO nach Rücksprache mit den zuständigen Stellen
 
-des EDA und des Eidgenössischen Finanzdepartements (EFD) sowie, soweit
-anwendbar, nach Meldung an das zuständige Komitee des UNO-Sicherheitsrates
-und in Übereinstimmung mit den Beschlüssen dieses Komitees, Zahlungen aus
-gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe
-gesperrter wirtschaftlicher Ressourcen bewilligen zur:
+des EDA und des Eidgenössischen Finanzdepartements (EFD) sowie, soweit anwendbar, nach Meldung an das zuständige Komitee des UNO-Sicherheitsrates und
+in Übereinstimmung mit den Beschlüssen dieses Komitees, Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen bewilligen zur:
 a.
 
 Vermeidung von Härtefällen;
@@ -246,7 +243,7 @@ Kontrolle und Vollzug
 
 und 6.
 2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
-3 ... 5
+3 …5
 4 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 5 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
@@ -510,6 +507,8 @@ Name
 
 3.
 
+4.
+
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
 GADDAFI, Aisha
@@ -518,20 +517,40 @@ Moammar
 Geburtsjahr: 1978
 Geburtsort: Tripolis,
 Libyen
+Vermuteter Aufenthaltsort:
+Algerien
 GADDAFI,
 Geburtsdatum: 20.9.1975
 Hannibal Moammar Reisepass-Nr.: B/002210
 Geburtsort: Tripolis,
 Libyen
+Vermuteter Aufenthaltsort:
+Algerien
 GADDAFI, Khamis Geburtsjahr: 1978
 Moammar
 Geburtsort: Tripolis,
 Libyen
+Vermuteter Status:
+verstorben
+GADDAFI,
+Geburtsjahr: 1942
+Moammar
+Geburtsort: Sirte, Libyen
+Mohammed Abu
+Vermuteter Status:
+Minyar
+verstorben
+Geburtsjahr: 1976
+Geburtsort: Tripolis,
+Libyen
+Vermuteter Status:
+verstorben
 
 Funktion bzw. Gründe
 
 Tochter von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
+
 Sohn von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
 
@@ -546,33 +565,48 @@ Nationaler Sicherheitsberater. Sohn
 von Moammar GADDAFI. Eng
 mit dem Regime verbunden.
 
-4.
-
-GADDAFI,
-Moammar
-Mohammed Abu
-Minyar
-
-Geburtsjahr: 1942
-Geburtsort: Sirte, Libyen
-
 5.
 
 GADDAFI,
 Mutassim
+
+11
+
+Fassung gemäss Ziff. I Abs. 1 der V des EVD vom 19. Sept. 2012, in Kraft seit
+21. Sept. 2012 (AS 2012 5323).
+
+9
+
+946.231.149.82
+
+Aussenhandel
+
+Name
+(und ggf. Aliasname)
+
+Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
+
+Funktion bzw. Gründe
 
 6.
 
 GADDAFI, Saif
 al-Islam
 
-Geburtsjahr: 1976
-Geburtsort: Tripolis,
-Libyen
 Geburtsdatum: 25.6.1972
 Reisepass-Nr.: B014995
 Geburtsort: Tripolis,
 Libyen
+Vermuteter Aufenthaltsort:
+in Gefangenschaft in
+Libyen
+
+Direktor, Gaddafi-Stiftung. Sohn
+von Moammar GADDAFI. Eng
+mit dem Regime verbunden.
+Öffentliche Erklärungen, mit denen
+zu Gewalt gegen Demonstranten
+aufgestachelt wird.
 
 7.
 
@@ -584,97 +618,130 @@ Umar
 JABIR, Abu Bakr
 Yunis
 
-11
+9.
 
-Fassung gemäss Ziff. I der V des EVD vom 22. Dez. 2011, in Kraft seit 23. Dez. 2011
-(AS 2012 91).
+MATUQ, Matuq
+Mohammed
+
+10. GADDAFI,
+Mohammed
+Moammar
+
+11. GADDAFI, Saadi
+
+12. GADDAFI, Saif
+al-Arab
+
+13. AL-SENUSSI,
+Abdullah
+
+10
 
 Geburtsjahr: 1952
 Geburtsort: Jalo, Libyen
+Vermuteter Status:
+verstorben
+Geburtsjahr: 1956
+Geburtsort: Khoms,
+Libyen
+Vermuteter Status/Aufenthaltsort:
+unbekannt, angenommen
+gefangen
+Geburtsjahr: 1970
+Geburtsort: Tripolis,
+Libyen
+Vermuteter Aufenthaltsort:
+Algerien
+Reisepass-Nr.:
+a) 014797
+b) 524521
+Geburtsdatum:
+a) 27.5.1973
+b) 01.01.1975
+Geburtsort: Tripolis,
+Libyen
+Vermuteter Aufenthaltsort:
+Niger
+Geburtsjahr: 1982
+Geburtsort: Tripolis,
+Libyen
+Vermuteter Status:
+verstorben
+Geburtsjahr: 1949
+Geburtsort: Sudan
 
-Direktor, Gaddafi-Stiftung. Sohn
-von Moammar GADDAFI. Eng
-mit dem Regime verbunden.
-Öffentliche Erklärungen, mit denen
-zu Gewalt gegen Demonstranten
-aufgestachelt wird.
 Direktor, Organisation für äussere
 Sicherheit. Regimetreu. Chef der
 Agentur für äussere Sicherheit.
 Generalmajor
 Verteidigungsminister. Gesamtverantwortung für das Vorgehen der
 Streitkräfte.
-
-9
-
-946.231.149.82
-
-9.
-
-Aussenhandel
-
-Name
-(und ggf. Aliasname)
-
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-Funktion bzw. Gründe
-
-MATUQ, Matuq
-Mohammed
-
-Geburtsjahr: 1956
-Geburtsort: Khoms
-
 Sekretär für Versorgungseinrichtungen. Ranghoher Angehöriger
 des Regimes. Beteiligung an
 Revolutionskomitees. Bereits in der
 Vergangenheit an Repressionsmassnahmen gegen Dissidenten
 und Gewalt beteiligt.
-Vorsitzender der Allgemeinen
-Post- und Telekommunikationsgesellschaft Libyens
 Sohn von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
+
 Oberbefehlshaber von Sondereinheiten. Sohn von Moammar
 GADDAFI. Eng mit dem Regime
 verbunden. Kommandiert Militäreinheiten, die an der Niederschlagung von Demonstrationen beteiligt sind.
+
 Sohn von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
-
-10. GADDAFI,
-Mohammed
-Moammar
-
-Geburtsjahr: 1970
-Geburtsort: Tripolis,
-Libyen
-
-11. GADDAFI, Saadi
-
-Reisepass-Nr.: 014797
-Geburtsdatum: 25.5.1973
-Geburtsort: Tripolis,
-Libyen
-
-12. GADDAFI, Saif
-al-Arab
-
-Geburtsjahr: 1982
-Geburtsort: Tripolis,
-Libyen
-Geburtsjahr: 1949
-Geburtsort: Sudan
-
-13. AL-SENUSSI,
-Abdullah
 
 Oberst
 Direktor des Militärgeheimdienstes. Beteiligung des Militärgeheimdienstes an der Niederschlagung
 von Demonstrationen. Verdacht der
-Beteiligung am Massaker im AbuSelim-Gefängnis. In Abwesenheit
+Beteiligung am Massaker im Abu-
+
+946.231.149.82
+
+Massnahmen gegenüber Libyen
+
+Name
+(und ggf. Aliasname)
+
+14. AL-BARASSI,
+Safia Farkash
+
+15. ZLITNI,
+Abdelhaziz
+
+Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+Selim-Gefängnis. In Abwesenheit
 wegen des Bombenanschlags auf
 den UTA-Flug verurteilt. Schwager
 von Moammar GADDAFI.
+Geburtsjahr: 1952
+Seit 1970 mit Moammar
+GADDAFI verheiratet.
+Geburtsort: Al Bayda,
+Libyen
+Erheblicher persönlicher Reichtum,
+Vermuteter Aufenthaltsort: welcher für Regimezwecke genutzt
+werden könnte. Ihre Schwester
+Algerien
+Fatima FARKASH ist mit
+ABDALLAH SANUSSI, Direktor
+des Militärgeheimdienstes verheiratet.
+Geburtsjahr: 1935
+Minister für Planung und Finanzen
+der Regierung von Oberst
+GADDAFI; Beteiligung an der
+Repression gegen Demonstranten.
+Sekretär des allgemeinen Volkskomitees für Finanzen und Planung. ZLITNI ist momentan Leiter
+der Zentralbank von Libyen.
+Vorher war er Vorsitzender der
+nationalen Ölgesellschaft.
+Offenbar versucht er mit Spenden
+die Mittel der Zentralbank zu
+erhöhen, welche für den aktuellen
+Feldzug ausgegeben wurden.
 
 B. Unternehmen und Organisationen
 
@@ -682,11 +749,9 @@ B. Unternehmen und Organisationen
 
 4.
 
-10
-
 Name
 
-der Identifizierung dienende
+Der Identifizierung dienende
 Angaben
 
 Gründe
@@ -718,9 +783,11 @@ Wird von Moammar GADDAFI
 und seiner Familie kontrolliert und
 ist eine potenzielle Finanzierungsquelle für sein Regime.
 
+11
+
 946.231.149.82
 
-Massnahmen gegenüber Libyen
+Aussenhandel
 
 Anhang 312
 (Art. 2 Abs. 1)
@@ -733,8 +800,6 @@ Name
 (und ggf. Aliasname)
 
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-Funktion bzw. Gründe
 
 1.
 
@@ -771,12 +836,6 @@ Mohammed
 DIBRI, Abdulqader
 Yusef
 
-8.
-
-QADHAF
-AL-DAM, Ahmed
-Mohammed
-
 Oberst
 Dritter Befehlshaber der Streitkräfte. Wichtige Rolle im Militärgeheimdienst.
 Geburtsjahr: 1952
@@ -800,26 +859,36 @@ Chef der persönlichen SicherheitsGeburtsort: Houn, Libyen garde von Moammar GAD
 Verantwortlich für die Sicherheit
 des Regimes. Bereits in der Vergangenheit verantwortlich für
 Gewalt gegen Dissidenten.
-Geburtsjahr: 1952
-Cousin von Moammar GADDAFI.
-Es wird angenommen, dass er seit
-Geburtsort: Ägypten
-1995 Befehlshaber eines für
-Gaddafis persönliche Sicherheit
-zuständigen Elitebataillons ist und
-eine Schlüsselstellung in der
 
 12
 
-Fassung gemäss Ziff. I der V des EVD vom 21. Sept. 2011, in Kraft seit 23. Sept. 2011
-(AS 2011 4473).
+Fassung gemäss Ziff. I der V des EVD vom 21. Sept. 2011 (AS 2011 4473). Bereinigt
+gemäss Ziff. I Abs. 2 der V des EVD vom 19. Sept. 2012, in Kraft seit 21. Sept. 2012
+(AS 2012 5323).
 
-11
+12
+
+Funktion bzw. Gründe
 
 946.231.149.82
 
+Massnahmen gegenüber Libyen
+
 Name
 (und ggf. Aliasname)
+
+Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+8.
+
+QADHAF
+AL-DAM, Ahmed
+Mohammed
+
+Geburtsjahr: 1952
+Geburtsort: Ägypten
 
 9.
 
@@ -827,45 +896,15 @@ QADHAF
 AL-DAM, Sayyid
 Mohammed
 
-10. AL-BARASSI,
-Safia Farkash
-11. SALEH, Bachir
-12. TOHAMI, Khaled
-13. FARKASH,
-Mohammed
-Boucharaya
-14. EL-KASSIM
-ZOUAI, Mohamed
-Abou
-15. AL-MAHMOUDI,
-Baghdadi
-16. HIJAZI, Mohamad
-Mahmoud
-17. ZLITNI,
-Abdelhaziz
-18. HOUEJ, Mohamad
-Ali
-
-19. AL-GAOUD,
-Abdelmajid
-
-12
-
-Aussenhandel
-
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
 Geburtsjahr: 1948
 Geburtsort: Sirte, Libyen
 
-Geburtsjahr: 1952
-Geburtsort: Al Bayda,
-Libyen
-Geburtsjahr: 1946
-Geburtsort: Traghen
-
-Funktion bzw. Gründe
-
+Cousin von Moammar GADDAFI.
+Es wird angenommen, dass er seit
+1995 Befehlshaber eines für
+Gaddafis persönliche Sicherheit
+zuständigen Elitebataillons ist und
+eine Schlüsselstellung in der
 Organisation für äussere Sicherheit
 innehat. Er war an der Planung von
 Operationen gegen libysche Dissidenten im Ausland beteiligt und hat
@@ -880,8 +919,26 @@ in Europa verantwortlich. Es wird
 davon ausgegangen, dass er auch
 an Waffenbeschaffungen beteiligt
 war.
-Ehefrau von Moammar GADDAFI.
-Eng mit dem Regime verbunden.
+
+10. …
+11. SALEH, Bachir
+12. TOHAMI, Khaled
+13. FARKASH,
+Mohammed
+Boucharaya
+14. EL-KASSIM
+ZOUAI, Mohamed
+Abou
+15. AL-MAHMOUDI,
+Baghdadi
+16. HIJAZI, Mohamad
+Mahmoud
+17. …
+18. HOUEJ, Mohamad
+Ali
+
+Geburtsjahr: 1946
+Geburtsort: Traghen
 
 Chef des Kabinetts des Revolutionsführers. Eng mit dem Regime
 verbunden.
@@ -904,29 +961,24 @@ Minister für Gesundheit und
 Umwelt der Regierung von Oberst
 GADDAFI; Beteiligung an der
 Repression gegen Demonstranten.
-Geburtsjahr: 1935
-Minister für Planung und Finanzen
-der Regierung von Oberst
-GADDAFI; Beteiligung an der
-Repression gegen Demonstranten.
 Geburtsjahr: 1949
+Geburtsort: Al-Azizia
+(nahe Tripolis)
+
 Minister für Industrie, Wirtschaft
 und Handel der Regierung von
-Geburtsort: Al-Azizia
 Oberst GADDAFI; Beteiligung an
-(nahe Tripolis)
 der Repression gegen Demonstranten.
-Geburtsjahr: 1943
-Minister für Landwirtschaft,
-Tierressourcen und Meeresressour-
+
+13
 
 946.231.149.82
-
-Massnahmen gegenüber Libyen
 
 Name
 (und ggf. Aliasname)
 
+19. AL-GAOUD,
+Abdelmajid
 20. AL-CHARIF,
 Ibrahim Zarroug
 21. FAKHIRI,
@@ -945,11 +997,18 @@ Husain
 
 26. JUWADI, Taher
 
+14
+
+Aussenhandel
+
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
+
+Geburtsjahr: 1943
 
 Funktion bzw. Gründe
 
-cen der Regierung von Oberst
+Minister für Landwirtschaft,
+Tierressourcen und Meeresressourcen der Regierung von Oberst
 GADDAFI.
 Minister für Soziales der Regierung
 von Oberst GADDAFI; Beteiligung an der Repression gegen
@@ -988,10 +1047,22 @@ Vierter innerhalb der Befehlskette
 der Revolutionsgarde. Führendes
 Mitglied des Gaddafi-Regimes.
 
+946.231.149.82
+
+Massnahmen gegenüber Libyen
+
 B. Unternehmen und Organisationen
 Name
 
 1.
+
+3.
+
+4.
+
+5.
+
+6.
 
 der Identifizierung dienende
 Angaben
@@ -1003,51 +1074,12 @@ Infrastructure Board Nr. des Rechtsakts: 60/
 Tel.: +218 21 369 1840,
 Fax: +218 21 369 6447
 http://www.hib.org.ly
-
-Gründe
-
-Wird von Moammar GADDAFI
-und seiner Familie kontrolliert und
-ist eine potenzielle Finanzierungsquelle für sein Regime.
-
-13
-
-946.231.149.82
-
-Aussenhandel
-
-Name
-
-der Identifizierung dienende
-Angaben
-
-Gründe
-
-3.
-
-Libyan Arab African Investment
-Company
-(LAAICO)
-
-Untersteht der Kontrolle des
-Regimes von Moammar
-GADDAFI und ist potenzielle
-Finanzierungsquelle von Gaddafi.
-
-4.
-
-Gaddafi International Charity and
-Development
-Foundation
-
-5.
-
-Waatassimou
-Foundation
-
-Website:
+Libyan Arab AfriWebsite:
+can Investment
 http://www.laaico.com
+Company
 Unternehmen 1981
+(LAAICO)
 gegründet
 76351 Janzour-Libyen
 81370 Tripolis-Libyen
@@ -1056,17 +1088,19 @@ Tel.: + 218 (21) 4890146 –
 Fax: + 218 (21) 4893800 –
 4891867
 E-Mail: info@laaico.com
-Verwaltungsanschrift:
+Gaddafi Internatio- Verwaltungsanschrift:
+nal Charity and
 Hay Alandalus – Jian St. –
+Development
 Tripolis – P.O. Box 1101 –
+Foundation
 Libyen
 Tel.: +218 214778301 –
 Fax: +218 214778766
 E-Mail: info@gicdf.org
+Waatassimou
 Sitz in Tripolis
-
-6.
-
+Foundation
 Zentrale der libyschen Rundfunkund Fernsehanstalt
 (Libyan Jamahirya
 Broadcasting
@@ -1092,8 +1126,6 @@ E-Mail: info@ljbc.net
 
 7.
 
-14
-
 El Ghayran Area, Ganzor
 El Sharqya, P.O. Box
 1100, Tripolis, Libyen; Al
@@ -1104,17 +1136,17 @@ E-Mail:
 agbank@agribankly.org;
 SWIFT/BIC AGRULYLT
 (Libya)
-Tel.: +218 214870586;
-Tel.: +218 214870714;
-Tel.: +218 214870745;
-Tel.: +218 213338366;
-Tel.: +218 213331533;
-Tel.: +218 213333541;
-Tel.: +218 213333544;
-Tel.: +218 213333543;
-Tel.: +218 213333542;
-Fax: +218 214870747;
-Fax: +218 214870767;
+
+Gründe
+
+Wird von Moammar GADDAFI
+und seiner Familie kontrolliert und
+ist eine potenzielle Finanzierungsquelle für sein Regime.
+
+Untersteht der Kontrolle des
+Regimes von Moammar
+GADDAFI und ist potenzielle
+Finanzierungsquelle von Gaddafi.
 
 Untersteht der Kontrolle des
 Regimes von Moammar
@@ -1135,17 +1167,30 @@ gegen Demonstranten.
 Libysche Tochtergesellschaft der
 Zentralbank Libyens
 
+15
+
 946.231.149.82
 
-Massnahmen gegenüber Libyen
-
 Name
+
+Aussenhandel
 
 der Identifizierung dienende
 Angaben
 
 Gründe
 
+Tel.: +218 214870586;
+Tel.: +218 214870714;
+Tel.: +218 214870745;
+Tel.: +218 213338366;
+Tel.: +218 213331533;
+Tel.: +218 213333541;
+Tel.: +218 213333544;
+Tel.: +218 213333543;
+Tel.: +218 213333542;
+Fax: +218 214870747;
+Fax: +218 214870767;
 Fax: +218 214870777;
 Fax: +218 213330927;
 Fax: +218 213333545
@@ -1174,11 +1219,7 @@ Company)
 34. Dalia Advisory
 Limited (LIA sub)
 
-35. Ashton Global
-Investments Limited
-
-36. Capitana Seas
-Limited
+16
 
 Hasan al-Mashay Street
 (off al-Zawiyah Street)
@@ -1214,6 +1255,40 @@ Reg. Nr. 01794877 (UK)
 London, UK
 Weitere Informationen:
 Reg. Nr. 06962288 (UK)
+
+Tochtergesellschaft der Libyan
+Investment Authority in Grossbritannien
+
+Tochtergesellschaft der Libyan
+Investment Authority in Grossbritannien
+
+946.231.149.82
+
+Massnahmen gegenüber Libyen
+
+Name
+
+35. Ashton Global
+Investments Limited
+
+36. Capitana Seas
+Limited
+
+37. Kinloss Property
+Limited
+
+38. Baroque Investments Limited
+
+49. Organisation for
+Development of
+Administrative
+Centres (ODAC)
+
+der Identifizierung dienende
+Angaben
+
+Gründe
+
 Woodbourne Hall, P.O.
 Box 3162, Road Town,
 Tortola, British Virgin
@@ -1226,45 +1301,6 @@ Town, Tortola, British
 Virgin Islands
 Weitere Informationen:
 Reg. Nr: 1526359 (BVI)
-
-Tochtergesellschaft der Libyan
-Investment Authority in Grossbritannien
-
-Tochtergesellschaft der Libyan
-Investment Authority in Grossbritannien
-Tochtergesellschaft der Libyan
-Investment Authority auf den
-British Virgin Islands
-
-Organisation im Besitz von Saadi
-Gaddafi mit Sitz auf den British
-Virgin Islands
-
-15
-
-946.231.149.82
-
-Name
-
-37. Kinloss Property
-Limited
-
-38. Baroque Investments Limited
-
-49. Organisation for
-Development of
-Administrative
-Centres (ODAC)
-
-16
-
-Aussenhandel
-
-der Identifizierung dienende
-Angaben
-
-Gründe
-
 Woodbourne Hall, PO Box
 3162, Road Town, Tortola,
 British Virgin Islands
@@ -1281,6 +1317,14 @@ Tochtergesellschaft der Libyan
 Investment Authority auf den
 British Virgin Islands
 
+Organisation im Besitz von Saadi
+Gaddafi mit Sitz auf den British
+Virgin Islands
+
+Tochtergesellschaft der Libyan
+Investment Authority auf den
+British Virgin Islands
+
 Tochtergesellschaft der Libyan
 Investment Authority auf der Isle
 of Man
@@ -1289,11 +1333,13 @@ Handelt im Namen oder auf Weisung des Gaddafi-Regimes und ist
 eine potenzielle Finanzierungsquelle des Regimes. Hat Tausende von
 Infrastrukturprojekten der Regierung in die Wege geleitet.
 
+17
+
 946.231.149.82
 
-Massnahmen gegenüber Libyen
+Aussenhandel
 
-Anhang 4
+Anhang 413
 (Art. 4)
 
 Natürliche Personen, gegen die sich die Massnahmen nach
@@ -1311,14 +1357,19 @@ AL-BAGHDADI,
 Dr. Abdulqader
 Mohammed
 
-Geburtsdatum: 1.7.1950
-Reisepass-Nr.: B010574
+Chef des Verbindungsbüros der
+Revolutionskomitees. Die Revolutionskomitees sind an Gewalt
+gegen Demonstranten beteiligt.
 
 2.
 
 DIBRI, Abdulqader
 Yusef
 
+Geburtsdatum: 1.7.1950
+Reisepass-Nr.: B010574
+Vermuteter Aufenthaltsort:
+Gefängnis in Tunesien
 Geburtsjahr: 1946
 Geburtsort: Houn, Libyen
 
@@ -1332,16 +1383,10 @@ Umar
 JABIR, Abu Bakr
 Yunis
 
-Geburtsjahr: 1952
-Geburtsort: Jalo, Libyen
-
 5.
 
 MATUQ, Matuq
 Mohammed
-
-Geburtsjahr: 1956
-Geburtsort: Khoms
 
 6.
 
@@ -1349,17 +1394,37 @@ QADHAF
 AL-DAM, Sayyid
 Mohammed
 
-Geburtsjahr: 1948
-Geburtsort: Sirte, Libyen
-
 7.
 
 GADDAFI, Aisha
 Moammar
 
-Chef des Verbindungsbüros der
-Revolutionskomitees. Die Revolutionskomitees sind an Gewalt
-gegen Demonstranten beteiligt.
+13
+
+Fassung gemäss Ziff. I Abs. 1 der V des EVD vom 19. Sept. 2012, in Kraft seit
+21. Sept. 2012 (AS 2012 5323).
+
+18
+
+Geburtsjahr: 1952
+Geburtsort: Jalo, Libyen
+Vermuteter Status:
+verstorben
+Geburtsjahr: 1956
+Geburtsort: Khoms,
+Libyen
+Vermuteter Status/Aufenthaltsort:
+unbekannt, angenommen
+gefangen
+Geburtsjahr: 1948
+Geburtsort: Sirte, Libyen
+
+Geburtsjahr: 1978
+Geburtsort: Tripolis,
+Libyen
+Vermuteter Aufenthaltsort:
+Algerien
+
 Chef der persönlichen Sicherheitsgarde von Moammar GADDAFI.
 Verantwortlich für die Sicherheit
 des Regimes. Bereits in der Vergangenheit verantwortlich für
@@ -1378,28 +1443,87 @@ und Gewalt beteiligt.
 Cousin von Moammar GADDAFI.
 In den Achtzigerjahren war Sayyid
 an der Kampagne zur Ermordung
-von Dissidenten beteiligt und mutmasslich für mehrere Tötungen in
-Europa verantwortlich. Es wird davon ausgegangen, dass er auch an
-Waffenbeschaffungen beteiligt war.
+von Dissidenten beteiligt und
+mutmasslich für mehrere Tötungen
+in Europa verantwortlich. Es wird
+davon ausgegangen, dass er auch
+an Waffenbeschaffungen beteiligt
+war.
 Tochter von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
 
+946.231.149.82
+
+Massnahmen gegenüber Libyen
+
+Name
+(und ggf. Aliasname)
+
 8.
 
-9.
+Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
-Geburtsjahr: 1978
-Geburtsort: Tripolis,
-Libyen
 GADDAFI,
+Hannibal Moammar
+
 Geburtsdatum: 20.9.1975
-Hannibal Moammar Reisepass-Nr.: B/002210
+Reisepass-Nr.: B/002210
 Geburtsort: Tripolis,
 Libyen
-GADDAFI, Khamis Geburtsjahr: 1978
+Vermuteter Aufenthaltsort:
+Algerien
+9. GADDAFI, Khamis Geburtsjahr: 1978
 Moammar
 Geburtsort: Tripolis,
 Libyen
+Vermuteter Status:
+verstorben
+10. GADDAFI,
+Geburtsjahr: 1970
+Mohammed
+Geburtsort: Tripolis,
+Moammar
+Libyen
+Vermuteter Aufenthaltsort:
+Algerien
+11. GADDAFI,
+Geburtsjahr: 1942
+Moammar
+Geburtsort: Sirte, Libyen
+Mohammed Abu
+Vermuteter Status:
+Minyar
+verstorben
+12. GADDAFI,
+Mutassim
+
+13. GADDAFI, Saadi
+
+14. GADDAFI, Saif
+al-Arab
+
+Geburtsjahr: 1976
+Geburtsort: Tripolis,
+Libyen
+Vermuteter Status:
+verstorben
+Reisepass-Nr.:
+a) 014797
+b) 524521
+Geburtsdatum:
+a) 27.5.1973
+b) 01.01.1975
+Geburtsort: Tripolis,
+Libyen
+Vermuteter Aufenthaltsort:
+Niger
+Geburtsjahr: 1982
+Geburtsort: Tripolis,
+Libyen
+Vermuteter Status:
+verstorben
+
+Funktion bzw. Gründe
 
 Sohn von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
@@ -1407,29 +1531,56 @@ Eng mit dem Regime verbunden.
 Sohn von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
 Kommandiert Militäreinheiten, die
+an der Niederschlagung von
+Demonstrationen beteiligt sind.
+Sohn von Moammar GADDAFI.
+Eng mit dem Regime verbunden.
 
-17
+Revolutionsführer, Oberkommandierender der Streitkräfte. Verantwortlich für die Anordnung der
+Niederschlagung von Demonstrationen und für Menschenrechtsverletzungen.
+Nationaler Sicherheitsberater. Sohn
+von Moammar GADDAFI. Eng
+mit dem Regime verbunden.
+
+Oberbefehlshaber von Sondereinheiten. Sohn von Moammar
+GADDAFI. Eng mit dem Regime
+verbunden. Kommandiert Militäreinheiten, die an der Niederschlagung von Demonstrationen beteiligt sind.
+
+Sohn von Moammar GADDAFI.
+Eng mit dem Regime verbunden.
+
+19
 
 946.231.149.82
+
+Aussenhandel
 
 Name
 (und ggf. Aliasname)
 
-10. GADDAFI,
-Mohammed
-Moammar
-11. GADDAFI,
-Moammar
-Mohammed Abu
-Minyar
-12. GADDAFI,
-Mutassim
-13. GADDAFI, Saadi
+Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
-14. GADDAFI, Saif
-al-Arab
+Funktion bzw. Gründe
+
 15. GADDAFI, Saif
 al-Islam
+
+Geburtsdatum: 25.6.1972
+Reisepass-Nr.: B014995
+Geburtsort: Tripolis,
+Libyen
+Vermuteter Aufenthaltsort:
+in Gefangenschaft in
+Libyen
+Geburtsjahr: 1949
+Geburtsort: Sudan
+
+Direktor der Gaddafi-Stiftung.
+Sohn von Moammar GADDAFI.
+Eng mit dem Regime verbunden.
+Öffentliche Erklärungen, mit denen
+zu Gewalt gegen Demonstranten
+aufgestachelt wird.
 
 16. AL-SENUSSI,
 Abdullah
@@ -1440,58 +1591,14 @@ Salih Quren
 18. AL KUNI, Amid
 Husain
 
-18
+19. AL-BARASSI,
+Safia Farkash
 
-Aussenhandel
+20. ZLITNI,
+Abdelhaziz
 
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
+20
 
-Geburtsjahr: 1970
-Geburtsort: Tripolis,
-Libyen
-Geburtsjahr: 1942
-Geburtsort: Sirte, Libyen
-
-Geburtsjahr: 1976
-Geburtsort: Tripolis,
-Libyen
-Reisepass-Nr.: 014797
-Geburtsdatum: 25.5.1973
-Geburtsort: Tripolis,
-Libyen
-
-Geburtsjahr: 1982
-Geburtsort: Tripolis,
-Libyen
-Geburtsdatum: 25.6.1972
-Reisepass-Nr.: B014995
-Geburtsort: Tripolis,
-Libyen
-Geburtsjahr: 1949
-Geburtsort: Sudan
-
-Funktion bzw. Gründe
-
-an der Niederschlagung von
-Demonstrationen beteiligt sind.
-Sohn von Moammar GADDAFI.
-Eng mit dem Regime verbunden.
-Revolutionsführer, Oberkommadierender der Streitkräfte. Verantwortlich für die Anordnung der Niederschlagung von Demonstrationen
-und für Menschenrechtsverletzungen.
-Nationaler Sicherheitsberater. Sohn
-von Moammar GADDAFI. Eng
-mit dem Regime verbunden.
-Oberbefehlshaber von Sondereinheiten. Sohn von Moammar
-GADDAFI. Eng mit dem Regime
-verbunden. Kommandiert Militäreinheiten, die an der Niederschlagung von Demonstrationen beteiligt sind.
-Sohn von Moammar GADDAFI.
-Eng mit dem Regime verbunden.
-Direktor der Gaddafi-Stiftung.
-Sohn von Moammar GADDAFI.
-Eng mit dem Regime verbunden.
-Öffentliche Erklärungen, mit denen
-zu Gewalt gegen Demonstranten
-aufgestachelt wird.
 Oberst
 Direktor des Militärgeheimdienstes. Beteiligung des Militärgeheimdienstes an der Niederschlagung
 von Demonstrationen. Verdacht der
@@ -1505,16 +1612,42 @@ nun in Sabha auf. Unmittelbar an
 der Anwerbung und Koordinierung
 von Söldnern für das Regime
 beteiligt.
-Oberst
+Vermuteter Aufenthaltsort: Oberst
+Süd Libyen
 Gouverneur von Ghat (Südlibyen).
 Unmittelbar an der Anwerbung von
 Söldnern beteiligt.
+Geburtsjahr: 1952
+Seit 1970 mit Moammar
+GADDAFI verheiratet.
+Geburtsort: Al Bayda,
+Libyen
+Erheblicher persönlicher Reichtum,
+Vermuteter Aufenthaltsort: welcher für Regimezwecke genutzt
+werden könnte. Ihre Schwester
+Algerien
+Fatima FARKASH ist mit
+ABDALLAH SANUSSI, Direktor
+des Militärgeheimdienstes verheiratet.
+Geburtsjahr: 1935
+Minister für Planung und Finanzen
+der Regierung von Oberst
+GADDAFI; Beteiligung an der
+Repression gegen Demonstranten.
+Sekretär des allgemeinen Volkskomitees für Finanzen und Planung. ZLITNI ist momentan Leiter
+der Zentralbank von Libyen.
+Vorher war er Vorsitzender der
+nationalen Ölgesellschaft.
+Offenbar versucht er mit Spenden
+die Mittel der Zentralbank zu
+erhöhen, welche für den aktuellen
+Feldzug ausgegeben wurden.
 
 946.231.149.82
 
 Massnahmen gegenüber Libyen
 
-Anhang 513
+Anhang 514
 (Art. 4)
 
 Natürliche Personen, gegen die sich die Massnahmen nach
@@ -1562,28 +1695,23 @@ Geburtsjahr: 1952
 Geburtsort: Ägypten
 
 7.
-
-AL-BARASSI,
-Safia Farkash
-
 8.
 
+…
 SALEH, Bachir
 
-Geburtsjahr: 1952
-Geburtsort: Al Bayda,
-Libyen
-Geburtsjahr: 1946
-Geburtsort: Traghen
+14
 
-13
-
-Fassung gemäss Ziff. I der V des EVD vom 22. Juni 2011, in Kraft seit 24. Juni 2011
-(AS 2011 3163).
+Fassung gemäss Ziff. I der V des EVD vom 22. Juni 2011 (AS 2011 3163). Bereinigt
+gemäss Ziff. I Abs. 2 der V des EVD vom 19. Sept. 2012, in Kraft seit 21. Sept. 2012
+(AS 2012 5323).
 
 Geburtsjahr: 1952
 Geburtsort: Tripolis,
 Libyen
+
+Geburtsjahr: 1946
+Geburtsort: Traghen
 
 Oberst
 Dritter Befehlshaber der Streitkräfte. Wichtige Rolle im Militärgeheimdienst.
@@ -1606,12 +1734,10 @@ innehat. Er war an der Planung von
 Operationen gegen libysche Dissidenten im Ausland beteiligt und hat
 direkt an terroristischen Aktivitäten
 teilgenommen.
-Ehefrau von Moammar GADDAFI.
-Eng mit dem Regime verbunden.
 Chef des Kabinetts des Revolutionsführers. Eng mit dem Regime
 verbunden.
 
-19
+21
 
 946.231.149.82
 
@@ -1637,8 +1763,7 @@ Abou
 Baghdadi
 13. HIJAZI, Mohamad
 Mahmoud
-14. ZLITNI,
-Abdelhaziz
+14. …
 15. HOUEJ, Mohamad
 Ali
 
@@ -1651,8 +1776,10 @@ Abdelkebir
 Mohamad
 19. ZIDANE,
 Mohamad Ali
+20. MANSOUR,
+Abdallah
 
-20
+22
 
 Aussenhandel
 
@@ -1675,17 +1802,13 @@ Minister für Gesundheit und
 Umwelt der Regierung von Oberst
 GADDAFI; Beteiligung an der
 Repression gegen Demonstranten.
-Geburtsjahr: 1935
-Minister für Planung und Finanzen
-der Regierung von Oberst
-GADDAFI; Beteiligung an der
-Repression gegen Demonstranten.
 Geburtsjahr: 1949
+Geburtsort: Al-Azizia
+(nahe Tripolis)
+
 Minister für Industrie, Wirtschaft
 und Handel der Regierung von
-Geburtsort: Al-Azizia
 Oberst GADDAFI; Beteiligung an
-(nahe Tripolis)
 der Repression gegen Demonstranten.
 Geburtsjahr: 1943
 Minister für Landwirtschaft,
@@ -1707,6 +1830,13 @@ von Oberst GADDAFI; BeteiliReisepass-Nr. B/0105075
 gung an der Repression gegen
 (läuft Ende 2013 ab)
 Demonstranten.
+Geburtsdatum: 8. Juli 1954 Enger Mitarbeiter von Oberst
+GADDAFI, herausragende Rolle
+Reisepass-Nr. B/014924
+in den Sicherheitsdiensten und
+(läuft Ende 2013 ab)
+ehemaliger Direktor der Rundfunkund Fernsehanstalt; Beteiligung an
+der Repression gegen Demonstranten.
 
 946.231.149.82
 
@@ -1715,31 +1845,21 @@ Massnahmen gegenüber Libyen
 Name
 (und ggf. Aliasname)
 
-20. MANSOUR,
-Abdallah
-
 21. JUWADI, Taher
 
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
 Funktion bzw. Gründe
 
-Geburtsdatum: 8. Juli 1954 Enger Mitarbeiter von Oberst
-GADDAFI, herausragende Rolle
-Reisepass-Nr. B/014924
-in den Sicherheitsdiensten und
-(läuft Ende 2013 ab)
-ehemaliger Direktor der Rundfunkund Fernsehanstalt; Beteiligung an
-der Repression gegen Demonstranten.
 Oberst
 Vierter innerhalb der Befehlskette
 der Revolutionsgarde. Führendes
 Mitglied des Gaddafi-Regimes.
 
-21
+23
 
 946.231.149.82
 
-22
+24
 
 Aussenhandel
