@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/122/de"
+version: "2012-09-23"
+source: "https://www.lexfind.ch/tolv/123/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Aargau
-Vom 25. Juni 1980 (Stand 1. August 2012)
+Vom 25. Juni 1980 (Stand 23. September 2012)
 
 Das Aargauer Volk,
 in der Absicht,
@@ -238,7 +238,6 @@ Gemeinwesen vollen Ersatz des Schadens und allenfalls Genugtuung.
 § 24
 p) Verbot rückwirkender Erlasse
 Die Rückwirkung von Erlassen ist unzulässig, wenn sie zu einer unverhältnismässigen Belastung führt.
-
 1
 
 3. Die öffentlichen Aufgaben
@@ -575,7 +574,8 @@ der Salzverkauf,
 e)
 die Fassung und Nutzung von öffentlichen Gewässern, Heilquellen und Thermalwasser,
 f)
-die Gebäudefeuerversicherung.
+die Gebäudefeuerversicherung,
+g) * die Nutzung des tiefen Untergrunds.
 2
 Der Kanton kann diese Befugnisse selber ausüben oder durch Gesetz oder Konzession auf Dritte übertragen. Bestehende Privatrechte an Regalgütern bleiben vorbehalten.
 1
@@ -1391,16 +1391,16 @@ Bedingungen und Auflagen geknüpft werden.
 § 121 1. Freie Revisionsmöglichkeit
 1
 Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
+§ 122 2. Teilrevisionen
+Die Teilrevisionen der Verfassung werden auf dem Wege der Gesetzgebung mit
+obligatorischer Volksabstimmung vorgenommen.
+1
 
 27
 
 110.000
-
-§ 122 2. Teilrevisionen
-1
-Die Teilrevisionen der Verfassung werden auf dem Wege der Gesetzgebung mit
-obligatorischer Volksabstimmung vorgenommen.
 2
+
 Gegenstand einer Teilrevision können sein:
 a)
 eine einzelne Verfassungsbestimmung oder
@@ -1439,6 +1439,11 @@ beziehen sich auf beide Geschlechter.
 
 1
 
+§ 127 Aufhebung bisherigen Rechts
+Bestimmungen im bisherigen Recht, welche dieser Verfassung widersprechen, sind
+aufgehoben. Vorbehalten bleiben besondere Bestimmungen dieser Übergangsordnung.
+1
+
 1)
 2)
 
@@ -1448,10 +1453,6 @@ Inkrafttreten: 1. Januar 1982
 AGS Bd. 1 S. 1; Bd. 5 S. 325; Bd. 7 S. 107, 197, 681, 804; Bd. 9 S. 248, 487; Bd. 10 S. 167
 
 110.000
-§ 127 Aufhebung bisherigen Rechts
-1
-Bestimmungen im bisherigen Recht, welche dieser Verfassung widersprechen, sind
-aufgehoben. Vorbehalten bleiben besondere Bestimmungen dieser Übergangsordnung.
 § 128 Beschränkte Weitergeltung bisherigen Rechts
 1
 Erlasse, die in einem nach dieser Verfassung nicht mehr vorgesehenen Verfahren
@@ -1522,9 +1523,8 @@ f)
 Die Stimmrechtsbescheinigung muss in Worten oder Ziffern die Zahl der
 bescheinigten Unterschriften angeben, datiert sein, die eigenhändige Unterschrift des Gemeindeschreibers sowie den Stempel des Bescheinigenden aufweisen.
 g)
-Die Stimmrechtsbescheinigung wird verweigert, wenn und soweit die in litera
-c und d dieses Paragrafen genannten Voraussetzungen nicht erfüllt sind. Der
-Verweigerungsgrund ist auf der Unterschriftenliste anzugeben. Hat der
+Die Stimmrechtsbescheinigung wird verweigert, wenn und soweit die in litera c und d dieses Paragrafen genannten Voraussetzungen nicht erfüllt sind.
+Der Verweigerungsgrund ist auf der Unterschriftenliste anzugeben. Hat der
 Stimmberechtigte mehrfach unterschrieben, so wird nur eine Unterschrift bescheinigt.
 h)
 Das Referendumsbegehren ist innerhalb der Referendumsfrist der Staatskanzlei einzureichen.
@@ -1909,6 +1909,7 @@ Beschluss
 03.05.2011
 03.05.2011
 03.05.2011
+19.06.2011
 13.12.2011
 13.12.2011
 13.12.2011
@@ -1923,6 +1924,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+23.09.2012
 01.08.2012
 01.08.2012
 01.08.2012
@@ -1937,6 +1939,7 @@ Element
 § 132 Abs. 3
 § 132 Abs. 4
 § 132 Abs. 5
+§ 55 Abs. 1, lit. g)
 § 51
 § 51 Abs. 1
 § 51 Abs. 1, lit. a)
@@ -1949,6 +1952,7 @@ Element
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 Titel geändert
@@ -1965,6 +1969,7 @@ AGS 2011/6-3
 AGS 2011/6-3
 AGS 2011/6-3
 AGS 2011/6-3
+AGS 2012/7-7
 AGS 2012/4-2
 AGS 2012/4-2
 AGS 2012/4-2
@@ -1993,6 +1998,7 @@ Element
 § 51 Abs. 1, lit. d)
 § 51 Abs. 1, lit. e)
 § 54 Abs. 2
+§ 55 Abs. 1, lit. g)
 § 55bis
 § 59 Abs. 1
 § 61 Abs. 2
@@ -2040,7 +2046,6 @@ Element
 § 98 Abs. 1, lit. cbis)
 § 98 Abs. 2
 § 99 Abs. 1, lit. a)
-§ 99 Abs. 1, lit. abis)
 
 34
 
@@ -2059,6 +2064,7 @@ Beschluss
 13.12.2011
 13.12.2011
 23.06.1998
+19.06.2011
 20.06.2000
 26.03.1991
 18.09.2007
@@ -2106,7 +2112,6 @@ Beschluss
 23.03.2010
 23.03.2010
 16.03.2010
-25.06.2002
 
 Inkrafttreten
 01.03.2011
@@ -2123,6 +2128,7 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.09.1999
+23.09.2012
 01.07.2002
 10.10.1991
 01.07.2008
@@ -2170,7 +2176,6 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2003
 
 Änderung
 geändert
@@ -2188,6 +2193,7 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2234,7 +2240,6 @@ geändert
 eingefügt
 geändert
 geändert
-eingefügt
 
 AGS Fundstelle
 AGS 2011/1-2
@@ -2251,6 +2256,7 @@ AGS 2012/4-2
 AGS 2012/4-2
 AGS 2012/4-2
 AGS 1999 S. 165
+AGS 2012/7-7
 AGS 2002 S. 140
 AGS Bd. 13 S. 621
 AGS 2008 S. 69
@@ -2298,10 +2304,10 @@ AGS 2010/5-6
 AGS 2010/5-6
 AGS 2010/5-6
 AGS 2010/5-6
-AGS 2002 S. 353
 
 110.000
 Element
+§ 99 Abs. 1, lit. abis)
 § 99 Abs. 3
 § 100 Abs. 3
 § 103 Abs. 2
@@ -2316,6 +2322,7 @@ Element
 § 132 Abs. 5
 
 Beschluss
+25.06.2002
 22.12.1998
 24.03.2009
 21.09.2010
@@ -2330,6 +2337,7 @@ Beschluss
 03.05.2011
 
 Inkrafttreten
+01.01.2003
 01.01.2001
 01.03.2010
 01.07.2011
@@ -2346,6 +2354,7 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -2358,6 +2367,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2002 S. 353
 AGS 2000 S. 279
 AGS 2010 S. 9
 AGS 2011/3-3
