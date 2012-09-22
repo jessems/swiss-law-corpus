@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2012-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/1464/show_as_json"
+version: "2012-09-23"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/1678/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Aargau
 
-Vom 25.06.1980 (Stand 01.08.2012)
+Vom 25.06.1980 (Stand 23.09.2012)
 
 Das Aargauer Volk,
 
@@ -412,7 +412,8 @@ gibt sich nachstehende Verfassung:
 - c) die Gewinnung von Bodenschätzen,
 - d) der Salzverkauf,
 - e) die Fassung und Nutzung von öffentlichen Gewässern, Heilquellen und Thermalwasser,
-- f) die Gebäudefeuerversicherung.
+- f) die Gebäudefeuerversicherung,
+- g) \* die Nutzung des tiefen Untergrunds.
 
 <sup>2</sup> Der Kanton kann diese Befugnisse selber ausüben oder durch Gesetz oder Konzession auf Dritte übertragen. Bestehende Privatrechte an Regalgütern bleiben vorbehalten.
 
@@ -1164,6 +1165,7 @@ Bd. 10 S. 561
 | 03.05.2011 | 01.01.2012 | § 132 Abs. 3 | aufgehoben | 2011/6-03 |
 | 03.05.2011 | 01.01.2012 | § 132 Abs. 4 | eingefügt | 2011/6-03 |
 | 03.05.2011 | 01.01.2012 | § 132 Abs. 5 | eingefügt | 2011/6-03 |
+| 19.06.2011 | 23.09.2012 | § 55 Abs. 1, lit. g) | eingefügt | 2012/7-07 |
 | 13.12.2011 | 01.08.2012 | § 51 | Titel geändert | 2012/4-02 |
 | 13.12.2011 | 01.08.2012 | § 51 Abs. 1 | geändert | 2012/4-02 |
 | 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. a) | geändert | 2012/4-02 |
@@ -1191,6 +1193,7 @@ Bd. 10 S. 561
 | § 51 Abs. 1, lit. d) | 13.12.2011 | 01.08.2012 | aufgehoben | 2012/4-02 |
 | § 51 Abs. 1, lit. e) | 13.12.2011 | 01.08.2012 | aufgehoben | 2012/4-02 |
 | § 54 Abs. 2 | 23.06.1998 | 01.09.1999 | eingefügt | 1999 S. 165 |
+| § 55 Abs. 1, lit. g) | 19.06.2011 | 23.09.2012 | eingefügt | 2012/7-07 |
 | § 55<sup>bis</sup> | 20.06.2000 | 01.07.2002 | eingefügt | 2002 S. 140 |
 | § 59 Abs. 1 | 26.03.1991 | 10.10.1991 | geändert | Bd. 13 S. 621 |
 | § 61 Abs. 2 | 18.09.2007 | 01.07.2008 | geändert | 2008 S. 69 |
