@@ -4,8 +4,8 @@ sr: "0.351.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/429_429_429"
 title: "Convention internationale du 17 décembre 1979 contre la prise d'otages"
 lang: "fr"
-version: "2010-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20100719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20100719-fr-pdf-a.pdf"
+version: "2012-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20120924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20120924-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,7 @@ Approuvée par l’Assemblée fédérale le 29 novembre 19841
 Instrument de ratification déposé par la Suisse le 5 mars 1985
 Entrée en vigueur pour la Suisse le 4 avril 1985
 
-(Etat le 19
-
-juillet 2010)
+(Etat le 24 septembre 2012)
 
 Les Etats parties à la présente Convention,
 Ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2
@@ -336,7 +334,7 @@ York le 18 décembre 1979.
 
 Entraide judiciaire
 
-Champ d’application le 19 juillet 20105
+Champ d’application le 24 septembre 20125
 Etats parties
 
 Ratification
@@ -525,7 +523,7 @@ Macaob
 1999
 
 RO 1985 436, 1986 325, 1987 771, 1989 129, 1990 879, 2004 3605, 2005 4763, 2007
-1381, 2008 659 et 2010 3983.
+1381, 2008 659, 2010 3983 et 2012 5381.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -556,7 +554,7 @@ Egypte
 El Salvador*
 Emirats arabes unis
 Equateur
-Espagne
+Espagne**
 Estonie
 Etats-Unis
 Ethiopie*
@@ -1012,12 +1010,15 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas*
-Antilles néerlandaises
-Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
-Portugal
+Portugal**
+Qatar*
 République centrafricaine
 République dominicaine
 République tchèque
@@ -1034,6 +1035,7 @@ Sénégal
 Serbie*
 Seychelles
 Sierra Leone
+Singapour*
 Slovaquie
 Slovénie
 Soudan
@@ -1047,73 +1049,81 @@ Thaïlande*
 Tanzanie
 Tchad
 Togo
-Tonga
-Trinité-et-Tobago
-Tunisie*
-Turkménistan
 
 14 novembre
 19 août
 30 septembre
 22 septembre
+
+2001 A
+1982
+2003 A
+2004 A
+
+14 décembre
+3 juin
+30 octobre
+22 octobre
+
+2001
+1983
+2003
+2004
+
 6 décembre
+
+1988
+
+5 janvier
+
+1989
+
 6 décembre
 6 décembre
 6 juillet
 14 octobre
 25 mai
 6 juillet
+11 septembre
 9 juillet
 3 octobre
 22 février
 17 mai
 22 décembre
 
-2001 A
-1982
-2003 A
-2004 A
-1988
 1988
 1988
 2001 A
 1980
 2000 A
 1984
+2012 A
 2007 A
 2007
 1993 S
 1990 A
 1982
 
-14 décembre
-3 juin
-30 octobre
-22 octobre
-5 janvier
 5 janvier
 5 janvier
 5 août
 3 juin
 24 juin
 5 août
+11 octobre
 8 août
 2 novembre
 1er janvier
 16 juin
 3 juin
 
-2001
-1983
-2003
-2004
-1989
 1989
 1989
 2001
 1983
 2000
 1984
+2012
 2007
 2007
 1993
@@ -1130,6 +1140,7 @@ Turkménistan
 12 mars
 12 novembre
 26 septembre
+22 octobre
 28 mai
 6 juillet
 19 juin
@@ -1143,10 +1154,6 @@ Turkménistan
 22 janvier
 1er novembre
 25 juillet
-9 décembre
-1er avril
-18 juin
-25 juin
 
 1982
 1987 A
@@ -1158,6 +1165,7 @@ Turkménistan
 2001 S
 2003 A
 2003 A
+2010 A
 1993 S
 1992 S
 1990 A
@@ -1171,10 +1179,6 @@ Turkménistan
 2003 A
 2006 A
 1986
-2002 A
-1981 A
-1997 A
-1999 A
 
 3 juin
 11 juillet
@@ -1186,6 +1190,7 @@ Turkménistan
 27 avril
 12 décembre
 26 octobre
+21 novembre
 1er janvier
 25 juin
 19 juillet
@@ -1199,10 +1204,6 @@ Turkménistan
 21 février
 1er décembre
 24 août
-8 janvier
-3 juin
-18 juillet
-25 juillet
 
 1983
 1987
@@ -1214,6 +1215,7 @@ Turkménistan
 1992
 2003
 2003
+2010
 1993
 1991
 1990
@@ -1227,10 +1229,6 @@ Turkménistan
 2003
 2006
 1986
-2003
-1983
-1997
-1999
 11
 
 0.351.4
@@ -1244,12 +1242,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tonga
+Trinité-et-Tobago
+Tunisie*
+Turkménistan
 Turquie*
 Ukraine*
 Uruguay
 Venezuela*
 Yémen
 
+9 décembre
+1er avril
+18 juin
+25 juin
 15 août
 19 juin
 4 mars
@@ -1265,18 +1271,30 @@ b
 
 Entrée en vigueur
 
+2002 A
+1981 A
+1997 A
+1999 A
 1989 A
 1987 A
 2003 A
 1988 A
 2000 A
 
+8 janvier
+3 juin
+18 juillet
+25 juillet
 14 septembre
 19 juillet
 3 avril
 12 janvier
 13 août
 
+2003
+1983
+1997
+1999
 1989
 1987
 2003

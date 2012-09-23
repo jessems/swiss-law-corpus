@@ -4,8 +4,8 @@ sr: "0.351.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/429_429_429"
 title: "Convenzione internazionale del 17 dicembre 1979 contro la presa d'ostaggi"
 lang: "it"
-version: "2010-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20100719/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20100719-it-pdf-a.pdf"
+version: "2012-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20120924/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20120924-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 29 novembre 19842
 Istrumento di ratificazione depositato dalla Svizzera il 5 marzo 1985
 Entrata in vigore per la Svizzera il 4 aprile 1985
 
-(Stato 19 luglio 2010)
+(Stato 24 settembre 2012)
 
 Gli Stati contraenti la presente Convenzione,
 Avendo presenti gli scopi e i principi della Carta delle Nazioni Unite3 concernenti il
@@ -37,7 +37,7 @@ comunità internazionale e che, conformemente alle disposizioni della presente C
 estradato;
 Convinti della necessità di sviluppare urgentemente una cooperazione internazionale
 tra gli Stati per quanto concerne l’elaborazione e l’adozione di misure efficaci destinate a prevenire, reprimere e punire tutti gli atti di presa d’ostaggi in quanto manifestazione del terrorismo internazionale;
-Hanno convenuto quanto segue:
+hanno convenuto quanto segue:
 Art. 1
 1. Commette il reato di presa d’ostaggi ai sensi della presente Convenzione chiunque s’impadronisce di una persona (in seguito denominata «ostaggio») o comunque
 la detiene e minaccia di ucciderla, di ferirla o di continuare a detenerla al fine di costringere un terzo, segnatamente uno Stato, un’organizzazione internazionale intergovernativa, una persona fisica o giuridica oppure un gruppo di persone, a compiere
@@ -169,23 +169,22 @@ a tutti gli altri Stati interessati.
 
 3. Ogni persona nei cui confronti vengono prese le misure previste al paragrafo 1
 del presente articolo ha il diritto:
-
 a)
 
 di comunicare senza indugio con il più vicino rappresentante competente
 dello Stato di cui ha la cittadinanza o che è in altro modo abilitato a stabilire
+questo contatto oppure, se si tratta di una persona apolide, dello Stato sul cui
+territorio essa ha la dimora abituale;
+
+b)
+
+di ricevere la visita di un rappresentante di detto Stato.
 
 3
 
 0.351.4
 
 Assistenza giudiziaria
-
-questo contatto oppure, se si tratta di una persona apolide, dello Stato sul cui
-territorio essa ha la dimora abituale;
-b)
-
-di ricevere la visita di un rappresentante di detto Stato.
 
 4. I diritti enunciati al paragrafo 3 del presente articolo devono essere esercitati
 nell’ambito delle leggi e dei regolamenti dello Stato sul cui territorio si trova il presunto autore del reato, fermo restando che queste leggi e regolamenti devono tuttavia
@@ -218,24 +217,29 @@ dello Stato sul cui territorio essa si trova.
 Art. 9
 1. Una domanda d’estradizione concernente il presunto autore del reato presentata
 in virtù della presente Convenzione verrà respinta se lo Stato richiesto ha validi motivi per ritenere:
-a)
 
 4
 
+a)
+
 che la domanda d’estradizione relativa a un reato previsto all’articolo 1 è stata presentata allo scopo di perseguire o punire una persona in considerazione
-
-Presa d’ostaggi
-
-0.351.4
-
 della sua razza, religione, nazionalità, origine etnica o delle sue opinioni
 politiche, oppure
+
 b)
 
 che la posizione di questa persona rischia di essere aggavata:
-i) per una qualsiasi delle ragioni enunciate al capoverso a) del presente
+
+Presa d’ostaggi
+
+i)
+ii)
+
+0.351.4
+
+per una qualsiasi delle ragioni enunciate al capoverso a) del presente
 paragrafo, oppure
-ii) a causa del fatto che le competenti autorità dello Stato abilitato a esercitare i diritti di protezione non possono comunicare con questa
+a causa del fatto che le competenti autorità dello Stato abilitato a esercitare i diritti di protezione non possono comunicare con questa
 persona.
 
 2. Per quanto concerne i reati definiti nella presente Convenzione, le disposizioni di
@@ -261,6 +265,15 @@ ogni procedimento penale relativo ai reati previsti all’articolo 1, anche per 
 concerne la comunicazione di tutti gli elementi di prova di cui dispongono e che
 sono necessari ai fini del procedimento.
 2. Le disposizioni del paragrafo 1 del presente articolo non pregiudicano gli obblighi relativi all’assistenza giudiziaria previsti da qualsiasi altro trattato.
+Art. 12
+Nella misura in cui le Convenzioni di Ginevra del 19494 per la protezione delle
+vittime della guerra o i Protocolli aggiuntivi5 a queste convenzioni sono applicabili a
+un determinato atto di presa d’ostaggi, e nella misura in cui gli Stati contraenti la
+4
+5
+
+RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
+RS 0.518.521, 0.518.522
 
 5
 
@@ -268,10 +281,6 @@ sono necessari ai fini del procedimento.
 
 Assistenza giudiziaria
 
-Art. 12
-Nella misura in cui le Convenzioni di Ginevra del 19494 per la protezione delle
-vittime della guerra o i Protocolli aggiuntivi5 a queste convenzioni sono applicabili a
-un determinato atto di presa d’ostaggi, e nella misura in cui gli Stati contraenti la
 presente Convenzione sono tenuti, in virtù di dette convenzioni, a perseguire o a
 consegnare l’autore della presa d’ostaggi, la presente Convenzione non si applica a
 un atto di presa d’ostaggi commesso nel corso di un conflitto armato ai sensi delle
@@ -300,26 +309,25 @@ Art. 16
 all’applicazione della presente Convenzione che non sia risolta da negoziati è sottoposta all’arbitrato, a richiesta di uno di questi Stati. Se nei sei mesi che seguono la
 data della domanda d’arbitrato le parti non riescono a pervenire ad un accordo
 sull’organizzazione dell’arbitrato, qualsiasi parte può sottoporre il caso alla Corte
-4
-5
+internazionale di Giustizia, depositando una domanda conformemente allo Statuto
+della Corte8.
+2. Ogni Stato potrà, al momento della firma, della ratificazione o dell’adesione,
+dichiarare che non si considera vincolato dalle disposizioni del paragrafo 1 del
+
 6
 7
+8
 
 6
 
-RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
-RS 0.518.521, 0.518.522
 RS 0.120
 RS 0.120
+RS 0.193.501
 
 Presa d’ostaggi
 
 0.351.4
 
-internazionale di Giustizia, depositando una domanda conformemente allo Statuto
-della Corte8.
-2. Ogni Stato potrà, al momento della firma, della ratificazione o dell’adesione,
-dichiarare che non si considera vincolato dalle disposizioni del paragrafo 1 del
 presente articolo. Gli altri Stati contraenti non saranno vincolati da dette disposizioni
 nei confronti di uno Stato contraente che abbia formulato tale riserva.
 3. Ogni Stato contraente che abbia formulato una riserva conformemente alle disposizioni del paragrafo 2 del presente articolo potrà in ogni momento ritirare questa
@@ -345,10 +353,10 @@ Art. 19
 Unite.
 2. La denunzia produrrà effetto un anno dopo la data in cui la notificazione sarà
 ricevuta dal Segretario generale dell’Organizzazione delle Nazioni Unite.
-
-8
-
-RS 0.193.501
+Art. 20
+L’originale della Presente Convenzione, i cui testi arabo, cinese, francese, inglese,
+russo e spagnolo fanno ugualmente fede, sarà depositato presso il Segretario generale dell’Organizzazione delle Nazioni Unite, che ne farà pervenire copia certificata
+conforme a tutti gli Stati.
 
 7
 
@@ -356,10 +364,6 @@ RS 0.193.501
 
 Assistenza giudiziaria
 
-Art. 20
-L’originale della Presente Convenzione, i cui testi arabo, cinese, francese, inglese,
-russo e spagnolo fanno ugualmente fede, sarà depositato presso il Segretario generale dell’Organizzazione delle Nazioni Unite, che ne farà pervenire copia certificata
-conforme a tutti gli Stati.
 In fede di che i sottoscritti, debitamente autorizzati dai loro governi rispettivi, hanno
 firmato la presente Convenzione, aperta alla firma a Nuova York il 18 dicembre
 1979.
@@ -372,7 +376,7 @@ firmato la presente Convenzione, aperta alla firma a Nuova York il 18 dicembre
 
 Presa d’ostaggi
 
-Campo d’applicazione il 19 luglio 20109
+Campo d’applicazione il 24 settembre 20129
 Stati partecipanti
 
 Ratifica
@@ -575,7 +579,7 @@ Entrata in vigore
 1997
 
 RU 1985 436, 1986 325, 1987 771, 1989 129, 1990 879, 2004 3605, 2005 4763,
-2007 1381, 2008 659 e 2010 3983.
+2007 1381, 2008 659, 2010 3983, 2012 5381.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -832,6 +836,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
 Isole Marshall
 Italia* **
 Kazakstan
@@ -875,7 +881,7 @@ Nuova Zelanda
 Isole Cook
 Oman
 Paesi Bassi*
-Antille olandesi
+Curaçao
 
 27 gennaio
 20 marzo
@@ -919,10 +925,6 @@ Antille olandesi
 12 novembre
 12 novembre
 22 luglio
-6 dicembre
-6 dicembre
-
-Entrata in vigore
 
 2003 A
 1986
@@ -966,8 +968,6 @@ Entrata in vigore
 1985
 1985
 1988 A
-1988
-1988
 
 26 febbraio
 2003
@@ -1041,9 +1041,13 @@ Entrata in vigore
 12 dicembre 1985
 21 agosto
 1988
+
+6 dicembre
+
+1988
+
 5 gennaio
-1989
-5 gennaio
+
 1989
 11
 
@@ -1058,7 +1062,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Aruba
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+6 dicembre
+Sint Maarten
 6 dicembre
 Pakistan
 8 settembre
@@ -1074,8 +1081,10 @@ Perù
 6 luglio
 Polonia
 25 maggio
-Portogallo
+Portogallo**
 6 luglio
+Qatar*
+11 settembre
 Regno Unito
 22 dicembre
 Territori sotto la sovranità territoriale del Regno Unito
@@ -1100,11 +1109,13 @@ Serbia*
 12 marzo
 Sierra Leone
 26 settembre
+Singapore*
+22 ottobre
 Slovacchia
 28 maggio
 Slovenia
 6 luglio
-Spagna
+Spagna**
 26 marzo
 Sri Lanka
 8 settembre
@@ -1136,18 +1147,11 @@ Trinidad e Tobago
 1° aprile
 Tunisia*
 18 giugno
-Turchia*
-15 agosto
-Turkmenistan
-25 giugno
-Ucraina*
-19 giugno
-Uganda
-5 novembre
 12
 
 Entrata in vigore
 
+1988
 1988
 2000 A
 2001 A
@@ -1157,8 +1161,10 @@ Entrata in vigore
 2001 A
 2000 A
 1984
+2012 A
 1982
 
+5 gennaio
 5 gennaio
 8 ottobre
 14 dicembre
@@ -1168,8 +1174,10 @@ Entrata in vigore
 5 agosto
 24 giugno
 5 agosto
+11 ottobre
 3 giugno
 
+1989
 1989
 2000
 2001
@@ -1179,6 +1187,7 @@ Entrata in vigore
 2001
 2000
 1984
+2012
 1983
 
 1982
@@ -1192,6 +1201,7 @@ Entrata in vigore
 1987
 2001 S
 2003 A
+2010 A
 1993 S
 1992 S
 1984 A
@@ -1210,10 +1220,6 @@ Entrata in vigore
 2002 A
 1981 A
 1997 A
-1989 A
-1999 A
-1987 A
-2003
 
 3 giugno
 16 giugno
@@ -1226,6 +1232,7 @@ Entrata in vigore
 9 aprile
 27 aprile
 26 ottobre
+21 novembre
 1° gennaio
 25 giugno
 25 aprile
@@ -1244,10 +1251,6 @@ Entrata in vigore
 8 gennaio
 3 giugno
 18 luglio
-14 settembre
-25 luglio
-19 luglio
-5 dicembre
 
 1983
 1990
@@ -1260,6 +1263,7 @@ Entrata in vigore
 1987
 1992
 2003
+2010
 1993
 1991
 1984
@@ -1278,10 +1282,6 @@ Entrata in vigore
 2003
 1983
 1997
-1989
-1999
-1987
-2003
 
 0.351.4
 
@@ -1294,12 +1294,20 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turchia*
+Turkmenistan
+Ucraina*
+Uganda
 Ungheria
 Uruguay
 Uzbekistan
 Venezuela*
 Yemen
 
+15 agosto
+25 giugno
+19 giugno
+5 novembre
 2 settembre
 4 marzo
 19 gennaio
@@ -1308,18 +1316,30 @@ Yemen
 
 Entrata in vigore
 
+1989 A
+1999 A
+1987 A
+2003
 1987 A
 2003 A
 1998 A
 1988 A
 2000 A
 
+14 settembre
+25 luglio
+19 luglio
+5 dicembre
 2 ottobre
 3 aprile
 18 febbraio
 12 gennaio
 13 agosto
 
+1989
+1999
+1987
+2003
 1987
 2003
 1998
