@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/175.2-071.html"
+version: "2012-09-26"
+source: "https://zh.odat.ch/cc/175.2-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -587,7 +587,7 @@ Die Beschwerde ist unzulässig gegen
   - 5. über das Recht anderer religiöser Gemeinschaften auf Angaben aus dem Einwohnerregister nach § 39 a Abs. 2 GG,
   - 6. bei Ausnahmebewilligungen nach § 88 a Abs. 3 GG,
   - 7. bei der Vereinigung von Friedensrichterkreisen nach § 100 a Abs. 1 GG,
-  - 8. bei der Festlegung der Zivilstandskreise und der Betreibungskreise,
+  - 8. [^33] bei der Festlegung der Zivilstands-, der Betreibungs- sowie der Kindes- und Erwachsenenschutzkreise,
 - e. gegen Anordnungen des Verkehrsrates über die Ausgestaltung der Grundversorgung und die Festlegung der übrigen Verkehrsangebote,
 - f. im Gesundheitsbereich gegen
   - 1. Leistungsaufträge des Regierungsrates für das Universitätsspital Zürich und das Kantonsspital Winterthur,
@@ -662,7 +662,7 @@ Die Vorinstanz und die am Verfahren Beteiligten erhalten Gelegenheit zur schrift
 
 ###### § 60 e. Beweiserhebungen
 
-Die zur Abklärung des Sachverhaltes erforderlichen Beweise werden von Amtes wegen erhoben. Die Durchführung des Beweisverfahrens kann ganz oder teilweise einer Abordnung oder einem Mitglied des Gerichtes übertragen werden. Die Bestimmungen der Zivilprozessordnung[^33] über das Beweisverfahren sind sinngemäss anzuwenden.
+Die zur Abklärung des Sachverhaltes erforderlichen Beweise werden von Amtes wegen erhoben. Die Durchführung des Beweisverfahrens kann ganz oder teilweise einer Abordnung oder einem Mitglied des Gerichtes übertragen werden. Die Bestimmungen der Zivilprozessordnung[^34] über das Beweisverfahren sind sinngemäss anzuwenden.
 
 ###### § 61 f. Schlussverhandlung
 
@@ -700,7 +700,7 @@ Sind Beweise erhoben worden, so erhalten die am Beschwerdeverfahren Beteiligten 
 
 <sup>3</sup> Der Entscheid kann vor der schriftlichen Mitteilung mündlich oder durch Zustellung des Dispositives eröffnet werden.
 
-###### § 65a[^34] d. Kosten
+###### § 65a[^35] d. Kosten
 
 <sup>1</sup> Das Verwaltungsgericht legt die Gerichtsgebühr nach seinem Zeitaufwand, nach der Schwierigkeit des Falls und nach dem Streitwert oder dem tatsächlichen Streitinteresse fest. Die Gebühr beträgt in der Regel Fr. 500 bis Fr. 50 000.
 
@@ -720,17 +720,17 @@ Soweit keine besonderen Bestimmungen für das Verfahren bestehen, sind die Vorsc
 
 ###### § 71[^20] b. Zivilprozessordnung
 
-Die Vorschriften der ZPO[^33] betreffend die Prozessleitung, das prozessuale Handeln und die Fristen (1. Teil, 9. Titel) sowie die für den Zivilprozess geltenden Verfahrensbestimmungen des GOG[^21] (6. Teil, 1. und 2. Abschnitt) finden ergänzend Anwendung.
+Die Vorschriften der ZPO[^34] betreffend die Prozessleitung, das prozessuale Handeln und die Fristen (1. Teil, 9. Titel) sowie die für den Zivilprozess geltenden Verfahrensbestimmungen des GOG[^21] (6. Teil, 1. und 2. Abschnitt) finden ergänzend Anwendung.
 
 ## C. Rekurs und Beschwerde in Steuersachen[^7]
 
 ###### § 72 Zuständigkeit
 
-Das Verwaltungsgericht ist in Steuersachen letzte Rekurs- und Beschwerdeinstanz nach den besonderen Bestimmungen der Steuergesetzgebung[^35].
+Das Verwaltungsgericht ist in Steuersachen letzte Rekurs- und Beschwerdeinstanz nach den besonderen Bestimmungen der Steuergesetzgebung[^36].
 
 ###### § 73[^3] Verfahren
 
-Für Beschwerde, Rekurs und Revision sowie für deren Wirkung, Verfahren und Entscheid gelten die Bestimmungen des Steuergesetzes[^35].
+Für Beschwerde, Rekurs und Revision sowie für deren Wirkung, Verfahren und Entscheid gelten die Bestimmungen des Steuergesetzes[^36].
 
 §§ 74–80 d.[^15]
 
@@ -803,15 +803,15 @@ Die Revision erfolgt, indem die Behörde die fragliche Anordnung aufhebt und ein
 
 <sup>2</sup> Ersatzleute amten nur, wenn die Ombudsperson[^22] ihre Obliegenheiten nicht rechtzeitig erfüllen kann.
 
-<sup>3</sup> ...[^36]
+<sup>3</sup> ...[^37]
 
-###### § 87a[^37] Controlling und Rechnungslegung, Ausgabenbewilligung
+###### § 87a[^38] Controlling und Rechnungslegung, Ausgabenbewilligung
 
-<sup>1</sup> Die Ombudsperson ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^38] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Die Ombudsperson ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^39] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
 <sup>2</sup> Sie führt eine eigene Rechnung. Sie unterbreitet dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Einschluss einer Rechnung.
 
-<sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^38] gelten sinngemäss.
+<sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^39] gelten sinngemäss.
 
 ###### § 88 Sitz und Organisation
 
@@ -819,24 +819,24 @@ Die Revision erfolgt, indem die Behörde die fragliche Anordnung aufhebt und ein
 
 <sup>2</sup> Die Ombudsperson[^22] bestellt ihre Kanzlei im Rahmen des vom Kantonsrat festzulegenden Stellenplans. Auf das Personal finden die Vorschriften für das Kanzleipersonal des Verwaltungsgerichts entsprechende Anwendung.
 
-<sup>3</sup> Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4 KV[^8] in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.[^39]
+<sup>3</sup> Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4 KV[^8] in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.[^40]
 
 ###### § 88a[^10] Personalrechtliche und administrative Belange
 
 Gegen Anordnungen der Ombudsperson in eigenen personalrechtlichen oder administrativen Belangen kann bei der Verwaltungskommission der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
 
-###### § 89[^40] Aufgabenbereich – a. Grundsatz
+###### § 89[^41] Aufgabenbereich – a. Grundsatz
 
 <sup>1</sup> Die Ombudsperson[^22] prüft, ob die Behörden nach Recht und Billigkeit verfahren.
 
-<sup>2</sup> Als Behörden gelten[^41]
+<sup>2</sup> Als Behörden gelten[^42]
 
 - a. alle Behörden und Ämter des Kantons und der Bezirke, einschliesslich der Vorsorgeeinrichtung für das Staatspersonal sowie der unselbstständigen und der selbstständigen kantonalen Anstalten und Körperschaften, ausgenommen die Zürcher Kantonalbank und die Elektrizitätswerke des Kantons Zürich,
 - b. alle Behörden und Ämter einer Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.
 
 ###### § 90 b. Ausnahmen
 
-Der Überprüfung durch die Ombudsperson[^22] sind entzogen: a.[^41]
+Der Überprüfung durch die Ombudsperson[^22] sind entzogen: a.[^42]
 
 der Kantonsrat und die Kirchensynoden;
 
@@ -873,11 +873,11 @@ Die Ombudsperson[^22] ist nicht befugt, Anordnungen zu treffen. Aufgrund ihrer �
 
 <sup>1</sup> Die Inanspruchnahme der Ombudsperson[^22] ist unentgeltlich.
 
-<sup>2</sup> Eine Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht, beteiligt sich an den Kosten der Ombudsstelle.[^39]
+<sup>2</sup> Eine Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht, beteiligt sich an den Kosten der Ombudsstelle.[^40]
 
-<sup>3</sup> Die Höhe der jährlichen Beteiligung beträgt Fr. 1 bis Fr. 4 pro Einwohner und wird auf Antrag der Ombudsperson vom Kantonsrat festgelegt. Dieser berücksichtigt dabei die Anzahl Einwohner aller Gemeinden, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.[^39]
+<sup>3</sup> Die Höhe der jährlichen Beteiligung beträgt Fr. 1 bis Fr. 4 pro Einwohner und wird auf Antrag der Ombudsperson vom Kantonsrat festgelegt. Dieser berücksichtigt dabei die Anzahl Einwohner aller Gemeinden, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.[^40]
 
-<sup>4</sup> Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung bestehen.[^39]
+<sup>4</sup> Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung bestehen.[^40]
 
 ###### § 94a e. Schweigepflicht
 
@@ -902,11 +902,11 @@ Das Gesetz über die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831 sowie d
 
 ###### § 97 c. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^42]
+Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^43]
 
 ###### § 98 d. Armenfürsorgegesetz
 
-Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^42]
+Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^43]
 
 ###### § 99 e. Steuergesetze
 
@@ -916,7 +916,7 @@ Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeänd
 
 ###### § 100 f. Verschiedene Gesetze
 
-Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^42]
+Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^43]
 
 ###### § 101 Übergangsbestimmungen – a. Anhängige Verfahren
 
@@ -978,25 +978,26 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^30]: SR 142.20.
 [^31]: LS 551.19.
 [^32]: LS 131.1.
-[^33]: SR 272.
-[^34]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-[^35]: LS 631.1; LS 632.1.
-[^36]: Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^37]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^38]: LS 611.
-[^39]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
-[^40]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
-[^41]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
-[^42]: Text siehe OS 40, 566 ff.
-[^43]: Inkrafttreten: 1. Mai 1960 (OS 40, 593).
-[^44]: LS 151.
-[^45]: LS 230.
-[^46]: LS 413.30.
-[^47]: LS 700.1.
-[^48]: LS 711.1.
-[^49]: LS 712.1.
-[^50]: LS 732.1.
-[^51]: SR 721.80.
-[^52]: SR 832.10.
-[^53]: Eingefügt durch Gesetz über die Offenlegung von Interessenbindungen von Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit 1. Januar 2000 (OS 55, 496).
-[^54]: Formale Anpassung der Marginalien gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^33]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September 2012.
+[^34]: SR 272.
+[^35]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^36]: LS 631.1; LS 632.1.
+[^37]: Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^38]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^39]: LS 611.
+[^40]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^41]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^42]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+[^43]: Text siehe OS 40, 566 ff.
+[^44]: Inkrafttreten: 1. Mai 1960 (OS 40, 593).
+[^45]: LS 151.
+[^46]: LS 230.
+[^47]: LS 413.30.
+[^48]: LS 700.1.
+[^49]: LS 711.1.
+[^50]: LS 712.1.
+[^51]: LS 732.1.
+[^52]: SR 721.80.
+[^53]: SR 832.10.
+[^54]: Eingefügt durch Gesetz über die Offenlegung von Interessenbindungen von Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit 1. Januar 2000 (OS 55, 496).
+[^55]: Formale Anpassung der Marginalien gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
