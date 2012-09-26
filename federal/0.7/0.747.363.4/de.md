@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Internationales Übereinkommen von 1989 über Bergung vom 28. April 1989"
 lang: "de"
-version: "2008-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20081126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20081126-de-pdf-a.pdf"
+version: "2012-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20120927/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20120927-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 28. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 Inkrafttreten für die Schweiz am 14. Juli 1996
 
-(Stand am 26. November 2008)
+(Stand am 27. September 2012)
 
 Die Vertragsstaaten dieses Übereinkommens –
 in der Erkenntnis, dass es wünschenswert ist, durch eine Übereinkunft einheitliche
@@ -594,7 +594,8 @@ Depositar
 2. Der Generalsekretär
 a)
 
-unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind, sowie alle Mitglieder der Organisation
+unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben
+oder ihm beigetreten sind, sowie alle Mitglieder der Organisation
 i) von jeder weiteren Unterzeichnung oder Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde unter Angabe
 des Zeitpunkts;
 ii) vom Zeitpunkt des Inkrafttretens dieses Übereinkommens;
@@ -631,7 +632,7 @@ SR 0.120
 
 Seeschifffahrt
 
-Geltungsbereich des Übereinkommens am 26. November 20085
+Geltungsbereich am 27. September 20125
 Vertragsstaaten
 
 Ratifikation
@@ -639,9 +640,11 @@ Beitritt (B)
 
 Ägypten
 Albanien
+Algerien
 Aserbaidschan
 Australien*
 Belgien
+Brasilien
 Bulgarien*
 China*
 Hongkong* a
@@ -661,6 +664,7 @@ Iran*
 Irland*
 Island
 Italien
+Jemen
 Jordanien
 Kanada*
 Kenia
@@ -670,19 +674,14 @@ Kroatien*
 Lettland
 Liberia
 Litauen*
-Marshallinseln
-Mauritius
-Mexiko*
-Neuseeland*
-Tokelau
-Niederlande* b
-Nigeria
 
 14. März
 14. Juni
+26. März
 12. Juni
 8. Januar
 30. Juni
+29. Juli
 14. März
 30. März
 5. Juni
@@ -702,6 +701,7 @@ Nigeria
 6. Januar
 21. März
 14. Juli
+23. September
 3. Oktober
 14. November
 21. Juli
@@ -711,13 +711,6 @@ Nigeria
 17. März
 18. September
 15. November
-16. Oktober
-17. Dezember
-10. Oktober
-16. Oktober
-16. Oktober
-10. Dezember
-11. Oktober
 
 5
 
@@ -727,9 +720,11 @@ Inkrafttreten
 
 1991 B
 2006 B
+2012 B
 2006 B
 1997 B
 2004 B
+2009 B
 2005 B
 1994 B
 1997
@@ -749,6 +744,7 @@ Inkrafttreten
 1995
 2002 B
 1995
+2008 B
 1995 B
 1994
 1999 B
@@ -758,19 +754,14 @@ Inkrafttreten
 1999 B
 2008 B
 1999 B
-1995 B
-2002 B
-1991
-2002 B
-2002 B
-1997
-1990
 
 14. Juli
 14. Juni
+26. März
 12. Juni
 8. Januar
 30. Juni
+29. Juli
 14. März
 14. Juli
 1. Juli
@@ -790,6 +781,7 @@ Inkrafttreten
 14. Juli
 21. März
 14. Juli
+23. September
 3. Oktober
 14. Juli
 21. Juli
@@ -799,19 +791,14 @@ Inkrafttreten
 17. März
 18. September
 15. November
-16. Oktober
-17. Dezember
-14. Juli
-16. Oktober
-16. Oktober
-10. Dezember
-14. Juli
 
 1996
 2007
+2012
 2007
 1998
 2005
+2010
 2006
 1996
 1997
@@ -831,6 +818,7 @@ Inkrafttreten
 1996
 2003
 1996
+2009
 1996
 1996
 2000
@@ -840,16 +828,10 @@ Inkrafttreten
 2000
 2009
 2000
-1996
-2003
-1996
-2003
-2003
-1998
-1996
 
+AS 1996 1635, 2005 1317, 2008 99, 2009 617 und 2012 5793.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.747.363.4
 
@@ -860,68 +842,121 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Inkrafttreten
-
+Marshallinseln
+16. Oktober
+Mauritius
+17. Dezember
+Mexiko*
+10. Oktober
+Montenegro
+19. April
+Neuseeland*
+16. Oktober
+Tokelau
+16. Oktober
+Niederlande* b
+10. Dezember
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+10. Oktober
+Nigeria
+11. Oktober
+Niue
+27. Juni
 Norwegen*
+3. Dezember
 Oman
+14. Oktober
+Palau
+29. September
 Polen
+16. Dezember
 Rumänien
+18. Mai
 Russland*
+25. Mai
 Saudi-Arabien*
+16. Dezember
 Schweden*
+19. Dezember
 Schweiz
+12. März
 Sierra Leone
+26. Juli
 Slowenien
+23. Dezember
 Spanien
+27. Januar
 St. Kitts und Nevis
+7. Oktober
 Syrien*
+19. März
 Tonga
+18. September
 Tunesien*
+5. Mai
 Vanuatu
-Vereinigte Arabische Emirate
+18. Februar
+Vereinigte Arabische Emirate 4. Oktober
 Vereinigte Staaten
+27. März
 Vereinigtes Königreich*
+29. September
 Anguilla*
+22. Juli
 Britische Jungferninseln*
+22. Juli
 Britisches AntarktisTerritorium*
+22. Juli
 Britisches Territorium im
 Indischen Ozean*
+22. Juli
 Falkland-Inseln und
-abhängige Gebiete (Südgeorgien und Südliche
+abhängige Gebiete
+(Südgeorgien und Südliche
 Sandwich-Inseln)*
-Guernsey
-Insel Man*
-Jersey*
-Kaimaninseln*
-Montserrat*
-Pitcairn-Inseln (Ducie,
-Oeno, Henderson und
-Pitcairn)*
-
-3. Dezember
-14. Oktober
-16. Dezember
-18. Mai
-25. Mai
-16. Dezember
-19. Dezember
-12. März
-26. Juli
-23. Dezember
-27. Januar
-7. Oktober
-19. März
-18. September
-5. Mai
-18. Februar
-4. Oktober
-27. März
 29. September
+Guernsey
+14. September
+Insel Man*
+29. September
+Jersey*
+29. September
+Kaimaninseln*
 22. Juli
-22. Juli
+
+Inkrafttreten
+
+1995 B
+2002 B
+1991
+2012 B
+2002 B
+2002 B
+1997
+
+16. Oktober
+17. Dezember
+14. Juli
+19. April
+16. Oktober
+16. Oktober
+10. Dezember
 
 1996
+2003
+1996
+2013
+2003
+2003
+1998
+
+2010
+1990
+2012 B
+1996
 1991 B
+2011 B
 2005
 2001 B
 1999
@@ -942,8 +977,12 @@ Pitcairn)*
 1998
 1998
 
+1. Oktober
+14. Juli
+27. Juni
 3. Dezember
 14. Juli
+29. September
 16. Dezember
 18. Mai
 25. Mai
@@ -964,8 +1003,12 @@ Pitcairn)*
 22. Juli
 22. Juli
 
+2010
+1996
+2013
 1997
 1996
+2012
 2006
 2002
 2000
@@ -986,58 +1029,35 @@ Pitcairn)*
 1998
 1998
 
-22. Juli
-
 1998
 
 22. Juli
 
 1998
 
-22. Juli
-
 1998
 
 22. Juli
 
 1998
-
-29. September
-14. September
-29. September
-29. September
-22. Juli
-29. September
 
 1994
 2001
 1994
 1994
 1998
-1994
 
 14. Juli
 14. September
 14. Juli
 14. Juli
 22. Juli
-14. Juli
 
 1996
 2001
 1996
 1996
 1998
-1996
-
-22. Juli
-
-1998
-
-22. Juli
-
-1998
-
 13
 
 0.747.363.4
@@ -1049,6 +1069,12 @@ Seeschifffahrt
 Ratifikation
 Beitritt (B)
 
+Montserrat*
+29. September
+Pitcairn-Inseln (Ducie,
+Oeno, Henderson und
+Pitcairn)*
+22. Juli
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)*
@@ -1063,6 +1089,18 @@ b
 14
 
 Inkrafttreten
+
+1994
+
+14. Juli
+
+1996
+
+1998
+
+22. Juli
+
+1998
 
 1998
 1998

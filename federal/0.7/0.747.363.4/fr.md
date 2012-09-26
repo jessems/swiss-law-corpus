@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Convention internationale de 1989 sur l'assistance, du 28 avril 1989"
 lang: "fr"
-version: "2008-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20081126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20081126-fr-pdf-a.pdf"
+version: "2012-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20120927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20120927-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 28 septembre 19921
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entrée en vigueur pour la Suisse le 14 juillet 1996
 
-(Etat le 26 novembre 2008)
+(Etat le 27 septembre 2012)
 
 Les Etats Parties à la présente Convention,
 reconnaissant qu’il est souhaitable de fixer par voie de convention des règles internationales uniformes concernant les opérations d’assistance,
@@ -623,18 +623,20 @@ Fait à Londres ce vingt-huit avril mil neuf cent quatre-vingt-neuf.
 
 Navigation
 
-Champ d’application le 26 novembre 20084
+Champ d’application le 27 septembre 20124
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Albanie
+Algérie
 Allemagne*
 Arabie Saoudite*
 Australie*
 Azerbaïdjan
 Belgique
+Brésil
 Bulgarie*
 Canada*
 Chine*
@@ -666,16 +668,15 @@ Kenya
 Kiribati
 Lettonie
 Libéria
-Lituanie*
-Maurice
-Mexique*
 
 14 juin
+26 mars
 8 octobre
 16 décembre
 8 janvier
 12 juin
 30 juin
+29 juillet
 14 mars
 14 novembre
 30 mars
@@ -707,9 +708,6 @@ Mexique*
 5 février
 17 mars
 18 septembre
-15 novembre
-17 décembre
-10 octobre
 
 4
 
@@ -718,11 +716,13 @@ Mexique*
 Entrée en vigueur
 
 2006 A
+2012 A
 2001
 1991 A
 1997 A
 2006 A
 2004 A
+2009 A
 2005 A
 1994
 1994 A
@@ -754,16 +754,15 @@ Entrée en vigueur
 2007 A
 1999 A
 2008 A
-1999 A
-2002 A
-1991
 
 14 juin
+26 mars
 8 octobre
 14 juillet
 8 janvier
 12 juin
 30 juin
+29 juillet
 14 mars
 14 juillet
 14 juillet
@@ -795,16 +794,15 @@ Entrée en vigueur
 5 février
 17 mars
 18 septembre
-15 novembre
-17 décembre
-14 juillet
 
 2007
+2012
 2002
 1996
 1998
 2007
 2005
+2010
 2006
 1996
 1996
@@ -837,12 +835,10 @@ Entrée en vigueur
 2008
 2000
 2009
-2000
-2003
-1996
 
+RO 1996 1635, 2005 1317, 2008 99, 2009 617 et 2012 5793.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-http://www.dfae.admin.ch/traites.
+(www.dfae.admin.ch/traites).
 
 0.747.363.4
 
@@ -853,8 +849,18 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Lituanie*
+15 novembre
+Maurice
+17 décembre
+Mexique*
+10 octobre
+Monténégro
+19 avril
 Nigéria
 11 octobre
+Nioué
+27 juin
 Norvège*
 3 décembre
 Nouvelle-Zélande*
@@ -863,8 +869,13 @@ Tokelau
 16 octobre
 Oman
 14 octobre
+Palaos
+29 septembre
 Pays-Bas* b
 10 décembre
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+10 octobre
 Pologne
 16 décembre
 Roumanie
@@ -918,12 +929,46 @@ Syrie*
 
 Entrée en vigueur
 
+1999 A
+2002 A
+1991
+2012 A
 1990
+2012 A
 1996
 2002 A
 2002 A
 1991 A
+2011 A
 1997
+
+15 novembre
+17 décembre
+14 juillet
+19 avril
+14 juillet
+27 juin
+3 décembre
+16 octobre
+16 octobre
+14 juillet
+29 septembre
+10 décembre
+
+2000
+2003
+1996
+2013
+1996
+2013
+1997
+2003
+2003
+1996
+2012
+1998
+
+2010
 2005
 2001 A
 1994
@@ -932,12 +977,7 @@ Entrée en vigueur
 1994
 1998
 
-14 juillet
-3 décembre
-16 octobre
-16 octobre
-14 juillet
-10 décembre
+1er octobre
 16 décembre
 18 mai
 14 juillet
@@ -946,12 +986,7 @@ Entrée en vigueur
 14 juillet
 22 juillet
 
-1996
-1997
-2003
-2003
-1996
-1998
+2010
 2006
 2002
 1996
@@ -1037,10 +1072,12 @@ Adhésion (A)
 Tonga
 Tunisie*
 Vanuatu
+Yémen
 
 18 septembre
 5 mai
 18 février
+23 septembre
 
 *
 
@@ -1055,20 +1092,23 @@ Entrée en vigueur
 2003 A
 1999 A
 1999 A
+2008 A
 
 18 septembre
 5 mai
 18 février
+23 septembre
 
 2004
 2000
 2000
+2009
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet de l’Organisation maritime internationale
-(OMI): http://www.imo.org/ ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
+consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
+www.imo.org/ ou obtenus à la Direction du droit international public (DDIP), Section des
+traités internationaux, 3003 Berne.
 Du 29 mai 1997 au 30 juin 1997 la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
