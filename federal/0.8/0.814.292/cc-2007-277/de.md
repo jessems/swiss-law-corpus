@@ -4,8 +4,8 @@ sr: "0.814.292"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/277"
 title: "Internationales Übereinkommen von 1992 vom 27. November 1992 über die Errichtung eines Internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden (Fondsübereinkommen von 1992)"
 lang: "de"
-version: "2009-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20090609/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20090609-de-pdf-a.pdf"
+version: "2012-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20120927/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20120927-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 11. Dezember 19952
 Ratifikationsurkunde von der Schweiz hinterlegt am 10. Oktober 2005
 In Kraft getreten für die Schweiz am 10. Oktober 2006
 
-(Stand am 9. Juni 2009)
+(Stand am 27. September 2012)
 
 Allgemeine Bestimmungen
 Art. 1
@@ -42,18 +42,12 @@ a)
 «Rohöl» bedeutet jedes natürlich in der Erde vorkommende flüssige Kohlenwasserstoffgemisch, gleichviel ob es für Beförderungszwecke behandelt
 worden ist oder nicht. Dazu gehören auch Rohöle, aus denen bestimmte
 Destillatsteile entfernt worden sind (gelegentlich als leicht destillierte Rohöle
-bezeichnet) oder denen bestimmte Destillatsteile zugesetzt worden sind
-(gelegentlich als «versetzte» oder «aufbereitete Rohöle» bezeichnet).
-
-b)
-
-«Heizöl» bedeutet schwere Destillate oder Rückstände von Rohöl oder
-Gemische solcher Stoffe, die zur Verwendung als Heizmaterial für die
-Erzeugung von Wärme oder Energie bestimmt sind und deren Qualität der
+bezeichnet) oder denen bestimmte Destillatsteile zugesetzt worden sind (gelegentlich als «versetzte» oder «aufbereitete Rohöle» bezeichnet).
 
 AS 2007 1913; BBl 1995 IV 241
 1
-Übersetzung des französischen Originaltextes (RO 2007 1913).
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden
+Ausgabe dieser Sammlung.
 2
 Art. 1 Abs. 1 Bst. b des BB vom 11. Dez. 1995 (AS 1998 1015)
 3
@@ -64,11 +58,13 @@ SR 0.814.291.2
 1
 
 0.814.292
+b)
 
 Schutz des ökologischen Gleichgewichts
 
-Spezifikation der «American Society for Testing and Materials» für Nummer
-vier Heizöl (Bezeichnung D 396-69) entspricht oder schwerer ist als dieses.
+«Heizöl» bedeutet schwere Destillate oder Rückstände von Rohöl oder Gemische solcher Stoffe, die zur Verwendung als Heizmaterial für die Erzeugung von Wärme oder Energie bestimmt sind und deren Qualität der Spezifikation der «American Society for Testing and Materials» für Nummer vier
+Heizöl (Bezeichnung D 396-69) entspricht oder schwerer ist als dieses.
+
 4. «Rechnungseinheit» hat dieselbe Bedeutung wie in Artikel V Absatz 9 des Haftungsübereinkommens von 1992.
 5. «Raumgehalt des Schiffes» hat dieselbe Bedeutung wie in Artikel V Absatz 10 des
 Haftungsübereinkommens von 1992.
@@ -108,14 +104,15 @@ i) im Hoheitsgebiet einschliesslich des Küstenmeers eines Vertragsstaates,
 und
 ii) in der nach Völkerrecht festgelegten ausschliesslichen Wirtschaftszone
 eines Vertragsstaats oder, wenn ein Vertragsstaat eine solche Zone nicht
-festgelegt hat, in einem jenseits des Küstenmeers dieses Staates gelegenen, an diesen angrenzenden Gebiet, das von diesem Staat nach Völkerrecht festgelegt wird und sich nicht weiter als 200 Seemeilen von den
-Basislinien erstreckt, von denen aus die Breite seines Küstenmeers gemessen wird;
+festgelegt hat, in einem jenseits des Küstenmeers dieses Staates gelegenen, an diesen angrenzenden Gebiet, das von diesem Staat nach Völker-
 
 Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
-b)
-
 0.814.292
+
+recht festgelegt wird und sich nicht weiter als 200 Seemeilen von den
+Basislinien erstreckt, von denen aus die Breite seines Küstenmeers gemessen wird;
+b)
 
 für Schutzmassnahmen zur Verhütung oder Einschränkung dieser Schäden,
 gleichviel wo sie getroffen worden sind.
@@ -142,8 +139,7 @@ erlangen;
 
 c)
 
-weil der Schaden die Haftung des Eigentümers übersteigt, wie sie durch
-Artikel V Absatz 1 des Haftungsübereinkommens von 1992 oder durch eine
+weil der Schaden die Haftung des Eigentümers übersteigt, wie sie durch Artikel V Absatz 1 des Haftungsübereinkommens von 1992 oder durch eine
 andere, zum Zeitpunkt des vorliegenden Übereinkommens in Kraft befindliche oder zur Unterzeichnung, zur Ratifikation oder zum Beitritt aufgelegte
 internationale Übereinkunft beschränkt wird.
 
@@ -157,16 +153,15 @@ verursacht wurde, das aus einem Kriegsschiff oder einem anderen Schiff
 ausgeflossen ist oder abgelassen wurde, das einem Staat gehört oder von
 diesem betrieben wird und zur Zeit des Ereignisses ausschliesslich im nichtgewerblichen staatlichen Dienst eingesetzt war; oder
 
-b)
-
-wenn der Antragsteller nicht beweisen kann, dass der Schaden die Folge eines
-Ereignisses ist, in das ein oder mehrere Schiffe verwickelt waren.
-
 3
 
 0.814.292
+b)
 
 Schutz des ökologischen Gleichgewichts
+
+wenn der Antragsteller nicht beweisen kann, dass der Schaden die Folge eines
+Ereignisses ist, in das ein oder mehrere Schiffe verwickelt waren.
 
 3. Beweist der Fonds, dass die Verschmutzungsschäden ganz oder teilweise entweder
 auf eine in Schädigungsabsicht begangene Handlung oder Unterlassung der geschädigten Person oder auf deren Fahrlässigkeit zurückzuführen sind, so kann er von
@@ -208,14 +203,14 @@ stehende Betrag so aufgeteilt, dass jeweils das Verhältnis zwischen dem festges
 Anspruch und dem Entschädigungsbetrag, den der Geschädigte nach diesem Übereinkommen tatsächlich erhalten hat, für alle Geschädigten dasselbe ist.
 6. Die Versammlung des Fonds kann beschliessen, dass in Ausnahmefällen eine
 Entschädigung nach diesem Übereinkommen auch dann gezahlt werden kann, wenn
-der Eigentümer des Schiffes keinen Fonds nach Artikel V Absatz 3 des Haftungsübereinkommens von 1992 errichtet hat. In diesem Fall findet Absatz 4 Buchstabe e
-des vorliegenden Artikels entsprechend Anwendung.
 4
 
 Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
 0.814.292
 
+der Eigentümer des Schiffes keinen Fonds nach Artikel V Absatz 3 des Haftungsübereinkommens von 1992 errichtet hat. In diesem Fall findet Absatz 4 Buchstabe e
+des vorliegenden Artikels entsprechend Anwendung.
 7. Auf Antrag eines Vertragsstaats verwendet sich der Fonds dafür, diesem Staat
 nach Bedarf bei der baldigen Beschaffung des Personals und Materials sowie der
 Dienstleistungen zu helfen, die der Staat benötigt, um Massnahmen zur Verhütung
@@ -241,8 +236,7 @@ einem Gericht anhängig gemacht werden, das nach Artikel IX des Haftungsüberein
 Verschmutzungsschäden, die durch das betreffende Ereignis verursacht wurden,
 haftbar ist oder gewesen wäre, wenn die Vorschriften des Artikels III Absatz 2 des
 letztgenannten Übereinkommens nicht bestünden.
-2. Jeder Vertragsstaat trägt dafür Sorge, dass seine Gerichte die erforderliche
-Zuständigkeit haben, um über die in Absatz 1 genannten Klagen gegen den Fonds zu
+2. Jeder Vertragsstaat trägt dafür Sorge, dass seine Gerichte die erforderliche Zuständigkeit haben, um über die in Absatz 1 genannten Klagen gegen den Fonds zu
 erkennen.
 3. Ist bei einem nach Artikel IX des Haftungsübereinkommens von 1992 zuständigen
 Gericht eine Klage auf Entschädigung für Verschmutzungsschäden gegen den Eigentümer eines Schiffes oder seinen Sicherheitsgeber anhängig gemacht worden, so
@@ -250,16 +244,16 @@ ist dieses Gericht ausschliesslich zuständig für alle Klagen gegen den Fonds a
 Entschädigung nach Artikel 4 des vorliegenden Übereinkommens wegen dieser
 Schäden. Ist jedoch eine Klage auf Entschädigung für Verschmutzungsschäden nach
 dem Haftungsübereinkommen von 1992 bei einem Gericht eines Staates anhängig
-gemacht worden, der Vertragspartei des Haftungsübereinkommens von 1992, nicht
-jedoch des vorliegenden Übereinkommens ist, so steht es dem Kläger frei, eine Klage
-gegen den Fonds nach Artikel 4 des vorliegenden Übereinkommens entweder bei
-einem Gericht des Staates, in dem der Fonds seinen Sitz hat, oder bei einem nach
 5
 
 0.814.292
 
 Schutz des ökologischen Gleichgewichts
 
+gemacht worden, der Vertragspartei des Haftungsübereinkommens von 1992, nicht
+jedoch des vorliegenden Übereinkommens ist, so steht es dem Kläger frei, eine Klage
+gegen den Fonds nach Artikel 4 des vorliegenden Übereinkommens entweder bei
+einem Gericht des Staates, in dem der Fonds seinen Sitz hat, oder bei einem nach
 Artikel IX des Haftungsübereinkommens von 1992 zuständigen Gericht eines Vertragsstaats des vorliegenden Übereinkommens anhängig zu machen.
 4. Jeder Vertragsstaat trägt dafür Sorge, dass der Fonds das Recht hat, jedem
 Rechtsstreit, der nach Artikel IX des Haftungsübereinkommens von 1992 bei einem
@@ -289,15 +283,14 @@ sind, in die dem Empfänger der Entschädigung gegenüber dem Eigentümer oder
 seinem Sicherheitsgeber nach dem Haftungsübereinkommen von 1992 zustehenden
 Rechte ein.
 2. Dieses Übereinkommen beeinträchtigt nicht etwaige Rückgriffs- oder Eintrittsrechte des Fonds gegenüber anderen als den in Absatz 1 genannten Personen. In
-jedem Fall ist das Recht des Fonds, in Rechte gegen solche Personen einzutreten,
-nicht geringer als das eines Versicherers des Empfängers einer Entschädigung.
-
 6
 
 Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
 0.814.292
 
+jedem Fall ist das Recht des Fonds, in Rechte gegen solche Personen einzutreten,
+nicht geringer als das eines Versicherers des Empfängers einer Entschädigung.
 3. Unbeschadet etwaiger anderer Eintritts- oder Rückgriffsrechte gegen den Fonds
 treten Vertragsstaaten oder deren Stellen, die nach innerstaatlichem Recht Entschädigung für Verschmutzungsschäden gezahlt haben, in die Rechte ein, die dem Entschädigungsempfänger nach diesem Übereinkommen zugestanden hätten.
 
@@ -307,8 +300,7 @@ Art. 10
 erbracht, die in dem in Artikel 12 Absatz 2 Buchstabe a oder b erwähnten Kalenderjahr insgesamt mehr als 150 000 Tonnen:
 a)
 
-beitragspflichtiges Öl in Häfen oder Umschlagplätzen im Hoheitsgebiet dieses Staates erhalten haben, das auf dem Seeweg zu diesen Häfen oder
-Umschlagplätzen befördert worden ist; und
+beitragspflichtiges Öl in Häfen oder Umschlagplätzen im Hoheitsgebiet dieses Staates erhalten haben, das auf dem Seeweg zu diesen Häfen oder Umschlagplätzen befördert worden ist; und
 
 b)
 
@@ -336,30 +328,24 @@ Art. 12
 1. Zur Ermittlung des gegebenenfalls zu zahlenden Jahresbeitrags erstellt die Versammlung unter Berücksichtigung der Tatsache, dass stets ausreichend flüssige Mittel
 vorhanden sein müssen, für jedes Kalenderjahr einen Voranschlag in Form eines
 Haushaltsplans über:
-i) Ausgaben:
-a) Unkosten und Ausgaben für die Verwaltung des Fonds im betreffenden
-Jahr sowie etwaige Fehlbeträge aus den vorangegangenen Jahren,
+
 7
 
 0.814.292
 
 Schutz des ökologischen Gleichgewichts
 
-b)
-
-Zahlungen des Fonds im betreffenden Jahr zur Befriedigung von
-Ansprüchen gegen den Fonds nach Artikel 4, soweit die Gesamtsumme
+i) Ausgaben:
+a) Unkosten und Ausgaben für die Verwaltung des Fonds im betreffenden
+Jahr sowie etwaige Fehlbeträge aus den vorangegangenen Jahren,
+b) Zahlungen des Fonds im betreffenden Jahr zur Befriedigung von Ansprüchen gegen den Fonds nach Artikel 4, soweit die Gesamtsumme
 solcher Ansprüche bezüglich jedes einzelnen Ereignisses vier Millionen
 Rechnungseinheiten nicht überschreitet, einschliesslich Rückzahlungen
 auf Darlehen, die der Fonds zur Befriedigung solcher Ansprüche aufgenommen hatte,
-Zahlungen des Fonds im betreffenden Jahr zur Befriedigung von
-Ansprüchen gegen den Fonds nach Artikel 4, soweit die Gesamtsumme
+c) Zahlungen des Fonds im betreffenden Jahr zur Befriedigung von Ansprüchen gegen den Fonds nach Artikel 4, soweit die Gesamtsumme
 solcher Ansprüche bezüglich jedes einzelnen Ereignisses vier Millionen
 Rechnungseinheiten überschreitet, einschliesslich Rückzahlungen auf
 Darlehen, die der Fonds zur Befriedigung solcher Ansprüche aufgenommen hatte;
-
-c)
-
 ii) Einnahmen:
 a) Überschüsse aus der Tätigkeit vorangegangener Jahre, einschliesslich
 etwaiger Zinsen,
@@ -376,8 +362,7 @@ und
 
 b)
 
-soweit der Beitrag der Befriedigung der in Absatz 1 Ziffer i Buchstabe c
-genannten Verpflichtungen dient, unter Zugrundelegung eines festen Betrags
+soweit der Beitrag der Befriedigung der in Absatz 1 Ziffer i Buchstabe c genannten Verpflichtungen dient, unter Zugrundelegung eines festen Betrags
 für jede Tonne beitragspflichtigen Öls, das eine solche Person während des
 Kalenderjahrs erhalten hat, das dem Jahr, in dem sich das fragliche Ereignis
 zugetragen hat, vorangegangen ist, sofern der Staat zur Zeit des Ereignisses
@@ -391,7 +376,6 @@ Termin fällig. Die Versammlung kann einen anderen Zahlungstermin festsetzen.
 5. Die Versammlung kann unter Voraussetzungen, die in der Finanzordnung des
 Fonds festzulegen sind, beschliessen, zwischen den nach Artikel 12 Absatz 2 Buchstabe a und den nach Artikel 12 Absatz 2 Buchstabe b eingenommenen Beträgen
 Übertragungen vorzunehmen.
-
 8
 
 Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
@@ -399,9 +383,8 @@ Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 0.814.292
 
 Art. 13
-1. Nach Artikel 12 fällige rückständige Beiträge werden mit einem nach der
-Geschäftsordnung des Fonds zu bestimmenden Zinssatz mit der Massgabe verzinst,
-dass je nach den Umständen verschiedene Zinssätze festgesetzt werden können.
+1. Nach Artikel 12 fällige rückständige Beiträge werden mit einem nach der Geschäftsordnung des Fonds zu bestimmenden Zinssatz mit der Massgabe verzinst, dass
+je nach den Umständen verschiedene Zinssätze festgesetzt werden können.
 2. Jeder Vertragsstaat trägt dafür Sorge, dass eine Verpflichtung nach diesem Übereinkommen, für im Hoheitsgebiet dieses Staates erhaltenes Öl einen Beitrag an den
 Fonds zu zahlen, erfüllt wird; er trifft die geeigneten gesetzlichen Massnahmen,
 einschliesslich der Auferlegung der ihm zur wirksamen Erfüllung dieser Verpflichtungen erforderlich erscheinenden Sanktionen, wobei sich jedoch diese Massnahmen
@@ -417,8 +400,7 @@ dass gegen den Beitragspflichtigen keine Massnahmen getroffen oder fortgesetzt
 werden.
 Art. 14
 1. Jeder Vertragsstaat kann bei Hinterlegung seiner Ratifikations- oder Beitrittsurkunde oder jederzeit danach erklären, dass er Verpflichtungen eines Beitragspflichtigen nach Artikel 10 Absatz 1 in Bezug auf Öl, das jener im Hoheitsgebiet dieses
-Staates erhalten hat, selbst übernimmt. Eine solche Erklärung ist schriftlich
-abzugeben und hat die übernommenen Verpflichtungen im Einzelnen aufzuführen.
+Staates erhalten hat, selbst übernimmt. Eine solche Erklärung ist schriftlich abzugeben und hat die übernommenen Verpflichtungen im Einzelnen aufzuführen.
 2. Wird eine Erklärung nach Absatz 1 vor dem Inkrafttreten dieses Übereinkommens
 nach Artikel 40 abgegeben, so wird sie beim Generalsekretär der Organisation
 hinterlegt, der sie nach Inkrafttreten des Übereinkommens dem Direktor mitteilt.
@@ -481,8 +463,7 @@ Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 0.814.292
 
 7. sie genehmigt die Regelung von Ansprüchen gegen den Fonds, beschliesst über
-die Verteilung des zur Verfügung stehenden Entschädigungsbetrags unter die
-Geschädigten entsprechend Artikel 4 Absatz 5 und bestimmt die Bedingungen, nach
+die Verteilung des zur Verfügung stehenden Entschädigungsbetrags unter die Geschädigten entsprechend Artikel 4 Absatz 5 und bestimmt die Bedingungen, nach
 denen vorläufige Zahlungen und Ansprüche geleistet werden, um sicherzustellen,
 dass von Verschmutzungsschäden Betroffene so schnell wie möglich entschädigt
 werden;
@@ -554,8 +535,7 @@ nimmt er die Hilfe von Rechts-, Finanz- und anderen Sachverständigen in Anspruc
 
 e)
 
-er trifft alle geeigneten Massnahmen zur Regelung von gegen den Fonds geltend gemachten Ansprüchen nach Massgabe der Geschäftsordnung, einschliesslich der endgültigen Regelung von Ansprüchen ohne vorherige
-Genehmigung der Versammlung, sofern die Geschäftsordnung dies vorsieht;
+er trifft alle geeigneten Massnahmen zur Regelung von gegen den Fonds geltend gemachten Ansprüchen nach Massgabe der Geschäftsordnung, einschliesslich der endgültigen Regelung von Ansprüchen ohne vorherige Genehmigung der Versammlung, sofern die Geschäftsordnung dies vorsieht;
 
 f)
 
@@ -563,8 +543,7 @@ er erstellt für jedes Kalenderjahr den Finanzbericht und die Haushaltsvoranschl
 
 g)
 
-er erstellt im Benehmen mit dem Vorsitzenden der Versammlung einen
-Bericht über die Tätigkeit des Fonds im vorangegangenen Kalenderjahr und
+er erstellt im Benehmen mit dem Vorsitzenden der Versammlung einen Bericht über die Tätigkeit des Fonds im vorangegangenen Kalenderjahr und
 veröffentlicht ihn;
 
 h)
@@ -649,8 +628,7 @@ geeignete Massnahmen zum Erlass oder zur Erstattung dieser Abgaben.
 3. Eine Befreiung wird nicht gewährt bei Steuern, Gebühren und sonstigen Abgaben,
 die lediglich eine Vergütung für Dienstleistungen öffentlicher Versorgungsbetriebe
 darstellen.
-4. Der Fonds geniesst Befreiung von allen Zöllen, Steuern und anderen damit
-zusammenhängenden Abgaben auf Waren, die von ihm oder in seinem Namen für
+4. Der Fonds geniesst Befreiung von allen Zöllen, Steuern und anderen damit zusammenhängenden Abgaben auf Waren, die von ihm oder in seinem Namen für
 seinen amtlichen Gebrauch ein- oder ausgeführt werden. Auf diese Weise eingeführte
 Waren dürfen weder gegen Bezahlung noch unentgeltlich im Hoheitsgebiet des
 Staates, in den sie eingeführt worden sind, abgegeben werden, es sei denn zu Bedingungen, denen die Regierung des betreffenden Staates zugestimmt hat.
@@ -787,8 +765,7 @@ f)
 
 0.814.292
 
-Der Fonds erstattet dem Fonds von 1971 alle Kosten und Auslagen für Verwaltungsdienstleistungen, die der Fonds von 1971 im Namen des Fonds
-erbracht hat.
+Der Fonds erstattet dem Fonds von 1971 alle Kosten und Auslagen für Verwaltungsdienstleistungen, die der Fonds von 1971 im Namen des Fonds erbracht hat.
 
 Schlussbestimmungen
 Art. 36quinquies
@@ -804,7 +781,7 @@ des Protokolls.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 9. Juni 20097
+Geltungsbereich am 27. September 20127
 Vertragsstaaten
 
 Ratifikation
@@ -822,6 +799,7 @@ Bahrain
 Barbados
 Belgien
 Belize
+Benin
 Brunei
 Bulgarien
 China*
@@ -848,6 +826,7 @@ Iran
 Irland*
 Island
 Israel
+Italien
 
 30. Juni
 11. Juni
@@ -861,6 +840,7 @@ Israel
 7. Februar
 6. Oktober
 27. November
+5. Februar
 31. Januar
 18. November
 
@@ -876,6 +856,7 @@ Israel
 1998 B
 1998 B
 1998 B
+2010
 2002 B
 2005 B
 
@@ -891,6 +872,7 @@ Israel
 7. Februar
 6. Oktober
 27. November
+5. Februar
 31. Januar
 18. November
 
@@ -906,6 +888,7 @@ Israel
 1999
 1999
 1999
+2011
 2003
 2006
 
@@ -932,6 +915,7 @@ Israel
 15. Mai
 13. November
 21. Oktober
+16. September
 
 1999
 2007 B
@@ -956,6 +940,7 @@ Israel
 1997 B
 1998 B
 2004 B
+1999 B
 
 5. Januar
 12. März
@@ -980,6 +965,7 @@ Israel
 16. Mai
 13. November
 21. Oktober
+16. September
 
 2000
 2008
@@ -1004,6 +990,7 @@ Israel
 1998
 1999
 2005
+2000
 
 7
 
@@ -1011,8 +998,7 @@ Israel
 
 Inkrafttreten
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2007 1913, 2009 3729 und 2012 5795. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
@@ -1021,97 +1007,100 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Italien
 Jamaika
-Japan
-Kambodscha
-Kamerun
-Kanada*
-Kap Verde
-Katar
-Kenia
-Kiribati
-Kolumbien
-Komoren
-Kongo (Brazzaville)
-Korea (Süd-)*
-Kroatien
-Lettland
-Liberia
-Litauen
-Luxemburg
-Madagaskar
-Malaysia
-Malediven
-Malta
-Marokko
-Marshallinseln
-Mauritius*
-Mexiko
-Monaco
-Mosambik
-Namibia
-Neuseeland*
-Niederlande
-Niederländische Antillen
-Nigeria
-Norwegen
-Oman
-Panama
-Papua-Neuguinea
-Philippinen
-Polen
-Portugal
-Russland
-
-16. September
 24. Juni
+Japan
 24. August
+Kambodscha
 8. Juni
+Kamerun
 15. Oktober
+Kanada*
 29. Mai
+Kap Verde
 4. Juli
+Katar
 20. November
+Kenia
 2. Februar
+Kiribati
 5. Februar
+Kolumbien
 19. November
+Komoren
 5. Januar
+Kongo (Brazzaville)
 7. August
+Korea (Süd-)*
 7. März
+Kroatien
 12. Januar
+Lettland
 6. April
+Liberia
 5. Oktober
+Litauen
 27. Juni
+Luxemburg
 21. November
+Madagaskar
 21. Mai
+Malaysia
 9. Juni
+Malediven
 20. Mai
+Malta
 6. Januar
+Marokko
 22. August
+Marshallinseln
 16. Oktober
+Mauretanien
+4. Mai
+Mauritius*
 6. Dezember
+Mexiko
 13. Mai
+Monaco
 8. November
+Montenegro
+29. November
+Mosambik
 26. April
+Namibia
 18. Dezember
+Neuseeland*
 25. Juni
+Niederlande
 15. November
+Aruba
+12. April
+Curaçao
 21. Dezember
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+21. Dezember
+Sint Maarten
+21. Dezember
+Nigeria
 24. Mai
+Niue
+27. Juni
+Norwegen
 3. April
+Oman
 8. Juli
+Palau
+29. September
+Panama
 18. März
+Papua-Neuguinea
 23. Januar
-7. Juli
-21. Dezember
-13. November
-20. März
 
 0.814.292
 
 Inkrafttreten
 
-1999 B
 1997 B
 1994 B
 2001 B
@@ -1136,25 +1125,18 @@ Inkrafttreten
 2000 B
 2000
 1995 B
+2012 B
 1999 B
 1994 B
 1996
+2011 B
 2002 B
 2002 B
 1998 B
 1996 B
+2006
 2005
-2002 B
-1995
-1994 B
-1999 B
-2001 B
-1997 B
-1999
-2001 B
-2000 B
 
-16. September
 24. Juni
 30. Mai
 8. Juni
@@ -1179,25 +1161,18 @@ Inkrafttreten
 6. Januar
 22. August
 16. Oktober
+4. Mai
 6. Dezember
 30. Mai
 8. November
+29. November
 26. April
 18. Dezember
 25. Juni
 15. November
+12. April
 21. Dezember
-24. Mai
-30. Mai
-30. Mai
-18. März
-23. Januar
-7. Juli
-21. Dezember
-13. November
-20. März
 
-2000
 1997
 1996
 2002
@@ -1222,24 +1197,47 @@ Inkrafttreten
 2001
 2001
 1996
+2012
 2000
 1996
 1997
+2012
 2003
 2003
 1999
 1997
+2006
+2005
+
+2005
+2005
+2002 B
+2012 B
+1995
+1994 B
+2011 B
+1999 B
+2001 B
+
+21. Dezember
+21. Dezember
+24. Mai
+27. Juni
+30. Mai
+30. Mai
+29. September
+18. März
+23. Januar
+
+2005
 2005
 2003
+2013
 1996
 1996
+2012
 2000
 2002
-1998
-2000
-2002
-2001
-
 19
 
 0.814.292
@@ -1251,12 +1249,22 @@ Schutz des ökologischen Gleichgewichts
 Ratifikation
 Beitritt (B)
 
+Philippinen
+7. Juli
+Polen
+21. Dezember
+Portugal
+13. November
+Russland
+20. März
 Samoa
 1. Februar
 Schweden
 25. Mai
 Schweiz
 10. Oktober
+Senegal
+2. August
 Seychellen
 23. Juli
 Sierra Leone
@@ -1299,14 +1307,41 @@ Vanuatu
 Venezuela
 22. Juli
 Vereinigte Arabische Emirate 19. November
-
+Vereinigtes Königreich
+29. September
+Akrotiri und Dhekelia
+20. Februar
+Anguilla
+20. Februar
+Bermudas
+20. Februar
+Britische Jungferninseln
+20. Februar
+Britisches AntartisTerritorium
+20. Februar
+Britisches Territorium im
+Indischen Ozean
+20. Februar
+Falkland-Inseln und
+abhängige Gebiete (Südgeorgien und Südliche
+Sandwich-Inseln)
+29. September
+Gibraltar
+15. Mai
+Guernsey
+20. Februar
 20
 
 Inkrafttreten
 
+1997 B
+1999
+2001 B
+2000 B
 2002 B
 1995
 2005 B
+2011
 1999 B
 2001 B
 1997 B
@@ -1329,10 +1364,20 @@ Inkrafttreten
 1999 B
 1998 B
 1997 B
+1994 B
+1998
+1998
+1998
+1998
 
+7. Juli
+21. Dezember
+13. November
+20. März
 1. Februar
 30. Mai
 10. Oktober
+2. August
 23. Juli
 4. Juni
 31. Dezember
@@ -1355,10 +1400,20 @@ Inkrafttreten
 18. Februar
 22. Juli
 19. November
+30. Mai
+20. Februar
+20. Februar
+20. Februar
+20. Februar
 
+1998
+2000
+2002
+2001
 2003
 1996
 2006
+2012
 2000
 2002
 1998
@@ -1381,6 +1436,35 @@ Inkrafttreten
 2000
 1999
 1998
+1996
+1998
+1998
+1998
+1998
+
+1998
+
+20. Februar
+
+1998
+
+1998
+
+20. Februar
+
+1998
+
+1994
+1998
+1998
+
+30. Mai
+15. Mai
+20. Februar
+
+1996
+1998
+1998
 
 Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
@@ -1389,28 +1473,6 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Vereinigtes Königreich
-29. September
-Akrotiri und Dhekelia
-20. Februar
-Anguilla
-20. Februar
-Bermudas
-20. Februar
-Britische Jungferninseln
-20. Februar
-Britisches AntartisTerritorium
-20. Februar
-Britisches Territorium im
-Indischen Ozean
-20. Februar
-Falkland-Inseln und abhängige Gebiete (Südgeorgien
-und Südliche Sandwich-Inseln)
-29. September
-Gibraltar
-15. Mai
-Guernsey
-20. Februar
 Insel Man
 29. September
 Jersey
@@ -1420,10 +1482,10 @@ Kaimaninseln
 Montserrat
 29. September
 Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn) 20. Februar
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
+Henderson und Pitcairn)
+20. Februar
+St. Helena und Nebengebiete (Ascension und
+Tristan da Cunha)
 15. Mai
 Turks- und Caicosinseln
 20. Februar
@@ -1435,55 +1497,16 @@ Zypern
 
 Inkrafttreten
 
-1994 B
-1998
-1998
-1998
-1998
-
-30. Mai
-20. Februar
-20. Februar
-20. Februar
-20. Februar
-
-1996
-1998
-1998
-1998
-1998
-
-1998
-
-20. Februar
-
-1998
-
-1998
-
-20. Februar
-
-1998
-
-1994
-1998
-1998
 1994
 1994
 1998
 1994
 
-30. Mai
-15. Mai
-20. Februar
 30. Mai
 30. Mai
 15. Mai
 30. Mai
 
-1996
-1998
-1998
 1996
 1996
 1998
@@ -1510,7 +1533,7 @@ Inkrafttreten
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI):
-http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 21
 

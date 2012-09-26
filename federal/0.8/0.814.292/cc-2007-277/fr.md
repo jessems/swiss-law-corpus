@@ -4,8 +4,8 @@ sr: "0.814.292"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/277"
 title: "Convention Internationale de 1992 du 27 novembre 1992 portant création d'un Fonds international d'indemnisation pour les dommages dus à la pollution par les hydrocarbures (Convention de 1992 portant création du Fonds)"
 lang: "fr"
-version: "2009-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20090609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20090609-fr-pdf-a.pdf"
+version: "2012-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20120927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20120927-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 11 décembre 19951
 Instrument de ratification déposé par la Suisse le 10 octobre 2005
 Entrée en vigueur pour la Suisse le 10 octobre 2006
 
-(Etat le 9 juin 2009)
+(Etat le 27 septembre 2012)
 
 Dispositions générales
 Art. 1
@@ -57,7 +57,7 @@ RS 0.814.291.2
 0.814.292
 b)
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 «Fuel oil» désigne les distillats lourds ou résidus de pétrole brut ou mélanges
 de ces produits destinés à être utilisés comme carburants pour la production
@@ -107,7 +107,7 @@ conformément au droit international ou, si un Etat contractant n’a pas
 établi cette zone, dans une zone située au-delà de la mer territoriale de
 
 Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures - conv.
+pour les dommages dus à la pollution par les hydrocarbures. Conv.
 
 0.814.292
 
@@ -163,7 +163,7 @@ au moment de l’événement, à un service non commercial d’Etat; ou
 0.814.292
 b)
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 si le demandeur ne peut pas prouver que le dommage est dû à un événement
 mettant en cause un ou plusieurs navires.
@@ -221,7 +221,7 @@ dispositions de l’al. e) du par. 4 du présent article s’appliquent.
 4
 
 Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures - conv.
+pour les dommages dus à la pollution par les hydrocarbures. Conv.
 
 0.814.292
 
@@ -267,7 +267,7 @@ de l’art. IX de la Convention de 1992 sur la responsabilité.
 
 0.814.292
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 4. Chaque Etat contractant est tenu de prendre toutes dispositions nécessaires pour
 que le Fonds puisse se porter partie intervenante dans toute procédure judiciaire
@@ -307,7 +307,7 @@ aux droits que la personne indemnisée aurait eus en vertu de la présente Conve
 6
 
 Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures - conv.
+pour les dommages dus à la pollution par les hydrocarbures. Conv.
 
 0.814.292
 
@@ -359,7 +359,7 @@ opérations des années précédentes,
 
 0.814.292
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 b)
 
@@ -422,7 +422,7 @@ dispositions de l’art. 12, par. 2, al. a) et des fonds reçus conformément au
 8
 
 Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures - conv.
+pour les dommages dus à la pollution par les hydrocarbures. Conv.
 
 0.814.292
 
@@ -464,7 +464,7 @@ qu’il aurait pu invoquer.
 
 0.814.292
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Art. 15
 1. Chaque Etat contractant s’assure que toute personne qui reçoit, sur son territoire,
@@ -504,7 +504,7 @@ prévu par la présente Convention;
 10
 
 Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures - conv.
+pour les dommages dus à la pollution par les hydrocarbures. Conv.
 
 0.814.292
 
@@ -544,7 +544,7 @@ Président de l’Assemblée. Les membres sont informés de ces sessions par l�
 
 0.814.292
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Art. 20
 La majorité des membres de l’Assemblée constitue le quorum requis pour ses réunions.
@@ -603,7 +603,7 @@ comptes rendus et renseignements requis pour les travaux de l’Assemblée et
 des organes subsidiaires.
 
 Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures - conv.
+pour les dommages dus à la pollution par les hydrocarbures. Conv.
 
 0.814.292
 
@@ -647,7 +647,7 @@ comme ne votant pas.
 
 0.814.292
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Art. 33
 Les décisions suivantes de l’Assemblée exigent une majorité des deux tiers:
@@ -692,7 +692,7 @@ indemnités payées par le Fonds.
 14
 
 Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures - conv.
+pour les dommages dus à la pollution par les hydrocarbures. Conv.
 
 0.814.292
 
@@ -744,7 +744,7 @@ RS 0.814.291.1
 
 0.814.292
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 c)
 
@@ -790,7 +790,7 @@ deux en vigueur;
 16
 
 Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures - conv.
+pour les dommages dus à la pollution par les hydrocarbures. Conv.
 
 0.814.292
 
@@ -843,9 +843,9 @@ références aux Etats contractants à ce protocole.
 
 0.814.292
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
-Champ d’application le 9 juin 20096
+Champ d’application le 27 septembre 20126
 Etats parties
 
 Ratification
@@ -865,6 +865,7 @@ Bahreïn
 Barbade
 Belgique
 Belize
+Bénin
 Brunéi
 Bulgarie
 Cambodge
@@ -889,7 +890,6 @@ Estonie
 Fidji
 Finlande
 France
-Gabon
 
 1er octobre
 30 juin
@@ -905,6 +905,7 @@ Gabon
 7 février
 6 octobre
 27 novembre
+5 février
 31 janvier
 18 novembre
 8 juin
@@ -926,6 +927,7 @@ Gabon
 1998 A
 1998 A
 1998 A
+2010
 2002 A
 2005 A
 2001 A
@@ -947,6 +949,7 @@ Gabon
 7 février
 6 octobre
 27 novembre
+5 février
 31 janvier
 18 novembre
 8 juin
@@ -968,6 +971,7 @@ Gabon
 1999
 1999
 1999
+2011
 2003
 2006
 2002
@@ -992,7 +996,6 @@ Gabon
 30 novembre
 24 novembre
 29 septembre
-31 mai
 
 1999
 1997 A
@@ -1011,7 +1014,6 @@ Gabon
 1999 A
 1995
 1994
-2002 A
 
 5 janvier
 12 mai
@@ -1030,7 +1032,6 @@ Gabon
 30 novembre
 24 novembre
 30 mai
-31 mai
 
 2000
 1998
@@ -1049,7 +1050,6 @@ Gabon
 2000
 1996
 1996
-2003
 
 6
 
@@ -1057,19 +1057,21 @@ Gabon
 
 Entrée en vigueur
 
+RO 2007 1913, 2009 3729 et 2012 5795.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.814.292
 
 Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures - conv.
+pour les dommages dus à la pollution par les hydrocarbures. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Gabon
 Géorgie
 Ghana
 Grèce
@@ -1098,22 +1100,22 @@ Maldives
 Malte
 Maroc
 Maurice*
+Mauritanie
 Mexique
 Monaco
+Monténégro
 Mozambique
 Namibie
 Nigéria
+Nioué
 Norvège
 Nouvelle-Zélande*
 Oman
+Palaos
 Panama
 Papouasie-Nouvelle-Guinée
-Pays-Bas
-Antilles néerlandaises
-Philippines
-Pologne
-Portugal
 
+31 mai
 18 avril
 3 février
 9 octobre
@@ -1142,24 +1144,24 @@ Portugal
 6 janvier
 22 août
 6 décembre
+4 mai
 13 mai
 8 novembre
+29 novembre
 26 avril
 18 décembre
 24 mai
+27 juin
 3 avril
 25 juin
 8 juillet
+29 septembre
 18 mars
 23 janvier
-15 novembre
-21 décembre
-7 juillet
-21 décembre
-13 novembre
 
 Entrée en vigueur
 
+2002 A
 2000 A
 2003 A
 1995
@@ -1188,22 +1190,22 @@ Entrée en vigueur
 2000 A
 2000
 1999 A
+2012 A
 1994 A
 1996
+2011 A
 2002 A
 2002 A
 2002 A
+2012 A
 1995
 1998 A
 1994 A
+2011 A
 1999 A
 2001 A
-1996 A
-2005
-1997 A
-1999
-2001 A
 
+31 mai
 18 avril
 3 février
 9 octobre
@@ -1232,22 +1234,22 @@ Entrée en vigueur
 6 janvier
 22 août
 6 décembre
+4 mai
 30 mai
 8 novembre
+29 novembre
 26 avril
 18 décembre
 24 mai
+27 juin
 30 mai
 25 juin
 30 mai
+29 septembre
 18 mars
 23 janvier
-15 novembre
-21 décembre
-7 juillet
-21 décembre
-13 novembre
 
+2003
 2001
 2004
 1996
@@ -1276,19 +1278,18 @@ Entrée en vigueur
 2001
 2001
 2000
+2012
 1996
 1997
+2012
 2003
 2003
 2003
+2013
 1996
 1999
 1996
-2000
-2002
-1997
-2005
-1998
+2012
 2000
 2002
 
@@ -1298,11 +1299,28 @@ Entrée en vigueur
 
 Etats parties
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Ratification
 Adhésion (A)
 
+Pays-Bas
+15 novembre
+Aruba
+12 avril
+Curaçao
+21 décembre
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+21 décembre
+Sint Maarten
+21 décembre
+Philippines
+7 juillet
+Pologne
+21 décembre
+Portugal
+13 novembre
 Qatar
 20 novembre
 République dominicaine
@@ -1356,6 +1374,8 @@ Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines 9 octobre
 Samoa
 1er février
+Sénégal
+2 août
 Seychelles
 23 juillet
 Sierra Leone
@@ -1364,29 +1384,27 @@ Singapour
 31 décembre
 Slovénie
 19 juillet
-Sri Lanka
-22 janvier
-Suède
-25 mai
-Suisse
-10 octobre
-Syrie
-24 avril
-Tanzanie
-19 novembre
-Tonga
-10 décembre
-Trinité-et-Tobago
-6 mars
-Tunisie
-29 janvier
-Turquie*
-17 août
-
 20
 
 Entrée en vigueur
 
+1996 A
+2006
+2005
+
+15 novembre
+12 avril
+21 décembre
+
+1997
+2006
+2005
+
+2005
+2005
+1997 A
+1999
+2001 A
 2001 A
 1999 A
 1994 A
@@ -1398,6 +1416,11 @@ Entrée en vigueur
 1994
 1998
 
+21 décembre
+21 décembre
+7 juillet
+21 décembre
+13 novembre
 20 novembre
 24 juin
 30 mai
@@ -1409,6 +1432,11 @@ Entrée en vigueur
 30 mai
 15 mai
 
+2005
+2005
+1998
+2000
+2002
 2002
 2000
 1996
@@ -1462,19 +1490,11 @@ Entrée en vigueur
 2005 A
 2001 A
 2002 A
+2011
 1999 A
 2001 A
 1997 A
 2000 A
-1999 A
-1995
-2005 A
-2009 A
-2002 A
-1999 A
-2000 A
-1997 A
-2001 A
 
 20 février
 20 mars
@@ -1482,19 +1502,11 @@ Entrée en vigueur
 2 mars
 9 octobre
 1er février
+2 août
 23 juillet
 4 juin
 31 décembre
 19 juillet
-22 janvier
-30 mai
-10 octobre
-24 avril
-19 novembre
-10 décembre
-6 mars
-29 janvier
-17 août
 
 1998
 2001
@@ -1502,35 +1514,45 @@ Entrée en vigueur
 2006
 2002
 2003
+2012
 2000
 2002
 1998
 2001
-2000
-1996
-2006
-2010
-2003
-2000
-2001
-1998
-2002
 
 0.814.292
 
 Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures - conv.
+pour les dommages dus à la pollution par les hydrocarbures. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Sri Lanka
+Suède
+Suisse
+Syrie
+Tanzanie
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turquie*
 Tuvalu
 Uruguay
 Vanuatu
 Venezuela
 
+22 janvier
+25 mai
+10 octobre
+24 avril
+19 novembre
+10 décembre
+6 mars
+29 janvier
+17 août
 30 juin
 9 juillet
 18 février
@@ -1540,25 +1562,52 @@ Venezuela
 
 Entrée en vigueur
 
+1999 A
+1995
+2005 A
+2009 A
+2002 A
+1999 A
+2000 A
+1997 A
+2001 A
 2004 A
 1997 A
 1999 A
 1998 A
 
+22 janvier
+30 mai
+10 octobre
+24 avril
+19 novembre
+10 décembre
+6 mars
+29 janvier
+17 août
 30 juin
 9 juillet
 18 février
 22 juillet
 
+2000
+1996
+2006
+2010
+2003
+2000
+2001
+1998
+2002
 2005
 1998
 2000
 1999
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront être
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
 consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
-http://www.imo.org/Conventions/mainframe.asp?topic_id=248 ou obtenus à la Direction
+www.imo.org/Conventions/mainframe.asp?topic_id=248 ou obtenus à la Direction
 du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 21
@@ -1567,4 +1616,4 @@ du droit international public (DDIP), Section des traités internationaux, 3003 
 
 22
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
