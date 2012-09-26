@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Convenzione internazionale del 1989 sull'assistenza, del 28 aprile 1989"
 lang: "it"
-version: "2008-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20081126/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20081126-it-pdf-a.pdf"
+version: "2012-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20120927/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20120927-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,6 +19,8 @@ Conclusa a Londra il 28 aprile 1989
 Approvata dall’Assemblea federale il 28 settembre 19922
 Istrumento di ratificazione depositato dalla Svizzera il 12 marzo 1993
 Entrata in vigore per la Svizzera il 14 luglio 1996
+
+(Stato 27 settembre 2012)
 
 Gli Stati Parte della presente Convenzione,
 riconoscendo che è auspicabile stabilire per mezzo di una convenzione regole internazionali unificate concernenti le operazioni di assistenza,
@@ -623,17 +625,19 @@ RS 0.120
 
 Navigazione
 
-Campo d’applicazione il 26 novembre 20085
+Campo d’applicazione il 27 settembre 20125
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
+Algeria
 Arabia Saudita*
 Australia*
 Azerbaigian
 Belgio
+Brasile
 Bulgaria*
 Canada*
 Cina*
@@ -666,10 +670,12 @@ Lettonia
 Liberia
 
 14 giugno
+26 marzo
 16 dicembre
 8 gennaio
 12 giugno
 30 giugno
+29 luglio
 14 marzo
 14 novembre
 30 marzo
@@ -701,11 +707,19 @@ Liberia
 17 marzo
 18 settembre
 
+5
+
+12
+
+Entrata in vigore
+
 2006 A
+2012 A
 1991 A
 1997 A
 2006 A
 2000 A
+2009 A
 2005 A
 1994
 1994 A
@@ -738,10 +752,12 @@ Liberia
 2008 A
 
 14 giugno
+26 marzo
 14 luglio
 8 gennaio
 12 giugno
 30 giugno
+29 luglio
 14 marzo
 14 luglio
 14 luglio
@@ -773,11 +789,17 @@ Liberia
 17 marzo
 18 settembre
 
+RU 1996 1635, 2005 1317, 2008 99, 2009 617 e 2012 5793.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 2007
+2012
 1996
 1998
 2007
 2000
+2010
 2006
 1996
 1996
@@ -809,25 +831,6 @@ Liberia
 2000
 2009
 
-Lituania*
-
-15 novembre
-
-1999 A
-
-15 novembre
-
-2000
-
-5
-
-12
-
-Entrata in vigore
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
 0.747.363.4
 
 Assistenza. Conv. internazionale
@@ -837,55 +840,67 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Lituania*
+15 novembre
 Maurizio
 17 dicembre
-10 ottobre
 Messico*
+10 ottobre
+Montenegro
+19 aprile
 Nigeria
 11 ottobre
+Niue
+27 giugno
 Norvegia*
 3 dicembre
-16 ottobre
 Nuova Zelanda*
+16 ottobre
 Tokelau
 16 ottobre
 Oman
 14 ottobre
 Paesi Bassi* b
 10 dicembre
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+10 ottobre
+Palau
+29 settembre
 Polonia
 16 dicembre
 Regno Unito*
 29 settembre
-22 luglio
 Anguilla*
-gruppo Pitcairn (Ducie, Oeno,
 22 luglio
-Henderson e Pitcairn)*
-Guernesey
+Guernesey*
 14 settembre
-29 settembre
 Isola di Man*
+29 settembre
 Isole Caimane*
 22 luglio
-Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
-del Sud)*
+Isole Falkland e dipendenze
+(Georgia del Sud e Isole
+Sandwich del Sud)*
 29 settembre
-22 luglio
 Isole Turche e Caicos*
+22 luglio
 Isole Vergini britanniche*
 22 luglio
 Jersey*
 29 settembre
-29 settembre
 Montserrat*
-Sant’Elena e dipendenze (Ascen22 luglio
-sion e Tristan da Cunha)*
+29 settembre
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha)* 22 luglio
 Terra antartica britannica*
 22 luglio
-Territorio britannico dell’Oceano
-22 luglio
+Territorio britannico dell'Oceano
 Indiano*
+22 luglio
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)*
+22 luglio
 Romania
 18 maggio
 Russia*
@@ -904,63 +919,67 @@ Stati Uniti
 27 marzo
 Svezia*
 19 dicembre
-Svizzera
-12 marzo
-Tonga
-18 settembre
-
-Tunisia*
-
-5 maggio
 
 Entrata in vigore
 
+1999 A
 2002 A
 1991
+2012 A
 1990
+2012 A
 1996
 2002 A
 2002 A
 1991 A
 1997
-2005
-1994
-1998
 
+15 novembre
 17 dicembre
 14 luglio
+19 aprile
 14 luglio
+27 giugno
 3 dicembre
 16 ottobre
 16 ottobre
 14 luglio
 10 dicembre
-16 dicembre
-14 luglio
-22 luglio
 
+2000
 2003
 1996
+2013
 1996
+2013
 1997
 2003
 2003
 1996
 1998
-2006
-1996
-1998
 
+2010
+2011 A
+2005
+1994
 1998
 2001
 1994
 1998
 
+1° ottobre
+29 settembre
+16 dicembre
+14 luglio
 22 luglio
 14 settembre
 14 luglio
 22 luglio
 
+2010
+2012
+2006
+1996
 1998
 2001
 1996
@@ -991,6 +1010,12 @@ Entrata in vigore
 22 luglio
 
 1998
+1998
+
+1998
+
+22 luglio
+
 1998
 
 1998
@@ -1003,8 +1028,6 @@ Entrata in vigore
 2005
 1992
 1995
-1993
-2003 A
 
 22 luglio
 18 maggio
@@ -1016,8 +1039,6 @@ Entrata in vigore
 27 gennaio
 14 luglio
 19 dicembre
-14 luglio
-18 settembre
 
 1998
 2002
@@ -1029,14 +1050,7 @@ Entrata in vigore
 2006
 1996
 1996
-1996
-2004
 
-1999 A
-
-5 maggio
-
-2000
 13
 
 0.747.363.4
@@ -1048,9 +1062,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Svizzera
+Tonga
+Tunisia*
 Vanuatu
+Yemen
 
+12 marzo
+18 settembre
+5 maggio
 18 febbraio
+23 settembre
 
 *
 
@@ -1062,18 +1084,31 @@ b
 
 Entrata in vigore
 
+1993
+2003 A
 1999 A
+1999 A
+2008 A
 
+14 luglio
+18 settembre
+5 maggio
 18 febbraio
+23 settembre
 
+1996
+2004
 2000
+2000
+2009
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazione non sono pubblicate nella RU. Il testo inglese può essere
-consultato sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): http://www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+consultato sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 Dal 29 mag. 1997 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese de 5 giu. 1997, la Conv. è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
-La Conv. vale per il Regno in Europa.
+Per il Regno in Europa.
