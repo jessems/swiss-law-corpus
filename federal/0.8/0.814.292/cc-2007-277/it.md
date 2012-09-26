@@ -4,8 +4,8 @@ sr: "0.814.292"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/277"
 title: "Convenzione internazionale del 1992 del 27 novembre 1992 sull'istituzione di un Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento da idrocarburi (Convenzione del 1992 sull'istituzione del Fondo)"
 lang: "it"
-version: "2009-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20090609/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20090609-it-pdf-a.pdf"
+version: "2012-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20120927/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20120927-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvata dall’Assemblea federale l’11 dicembre 19952
 Ratificata dalla Svizzera con strumento depositato il 10 ottobre 2005
 Entrata in vigore per la Svizzera il 10 ottobre 2006
 
-(Stato 9 giugno 2009)
+(Stato 27 settembre 2012)
 
 Disposizioni generali
 Art. 1
@@ -824,7 +824,7 @@ riferimenti agli Stati contraenti di quel Protocollo.
 
 Protezione dell'equilibrio ecologico
 
-Campo d'applicazione il 9 giugno 20097
+Campo d'applicazione il 27 settembre 20127
 Stati partecipanti
 
 Ratifica
@@ -842,6 +842,7 @@ Bahrein
 Barbados
 Belgio
 Belize
+Benin
 Brunei
 Bulgaria
 Cambogia
@@ -881,6 +882,7 @@ Georgia
 7 febbraio
 6 ottobre
 27 novembre
+5 febbraio
 31 gennaio
 18 novembre
 8 giugno
@@ -900,6 +902,7 @@ Georgia
 1998 A
 1998 A
 1998 A
+2010
 2002 A
 2005 A
 2001 A
@@ -919,6 +922,7 @@ Georgia
 7 febbraio
 6 ottobre
 27 novembre
+5 febbraio
 31 gennaio
 18 novembre
 8 giugno
@@ -938,6 +942,7 @@ Georgia
 1999
 1999
 1999
+2011
 2003
 2006
 2002
@@ -1031,16 +1036,21 @@ Georgia
 
 Entrata in vigore
 
+RU 2007 1913, 2009 3729 e 2012 5795.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
 da idrocarburi. Conv.
+
+0.814.292
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+
+Entrata in vigore
 
 Germania*
 Ghana
@@ -1069,21 +1079,23 @@ Malaysia
 Maldive
 Malta
 Marocco
+Mauritania
 Maurizio*
 Messico
 Monaco
+Montenegro
 Mozambico
 Namibia
 Nigeria
+Niue
 Norvegia
 Nuova Zelanda*
 Oman
 Paesi Bassi
-Antille olandesi
-Panama
-Papua Nuova Guinea
-Polonia
-Portogallo
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 
 29 settembre
 3 febbraio
@@ -1112,25 +1124,21 @@ Portogallo
 20 maggio
 6 gennaio
 22 agosto
+4 maggio
 6 dicembre
 13 maggio
 8 novembre
+29 novembre
 26 aprile
 18 dicembre
 24 maggio
+27 giugno
 3 aprile
 25 giugno
 8 luglio
 15 novembre
+12 aprile
 21 dicembre
-18 marzo
-23 gennaio
-21 dicembre
-13 novembre
-
-0.814.292
-
-Entrata in vigore
 
 1994
 2003 A
@@ -1159,21 +1167,21 @@ Entrata in vigore
 2005 A
 2000 A
 2000
+2012 A
 1999 A
 1994 A
 1996
+2011 A
 2002 A
 2002 A
 2002 A
+2012 A
 1995
 1998 A
 1994 A
 1996 A
+2006
 2005
-1999 A
-2001 A
-1999
-2001 A
 
 30 maggio
 3 febbraio
@@ -1202,21 +1210,21 @@ Entrata in vigore
 20 maggio
 6 gennaio
 22 agosto
+4 maggio
 6 dicembre
 30 maggio
 8 novembre
+29 novembre
 26 aprile
 18 dicembre
 24 maggio
+27 giugno
 30 maggio
 25 giugno
 30 maggio
 15 novembre
+12 aprile
 21 dicembre
-18 marzo
-23 gennaio
-21 dicembre
-13 novembre
 
 1996
 2004
@@ -1245,22 +1253,29 @@ Entrata in vigore
 2006
 2001
 2001
+2012
 2000
 1996
 1997
+2012
 2003
 2003
 2003
+2013
 1996
 1999
 1996
 1997
+2006
 2005
-2000
-2002
-2000
-2002
 
+21 dicembre
+
+2005
+
+21 dicembre
+
+2005
 19
 
 0.814.292
@@ -1272,6 +1287,18 @@ Protezione dell'equilibrio ecologico
 Ratifica
 Adesione (A)
 
+Sint Maarten
+21 dicembre
+Palau
+29 settembre
+Panama
+18 marzo
+Papua Nuova Guinea
+23 gennaio
+Polonia
+21 dicembre
+Portogallo
+13 novembre
 Qatar
 20 novembre
 Regno Unito
@@ -1293,8 +1320,9 @@ Isola di Man
 29 settembre
 Isole Caimane
 15 maggio
-Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
-del Sud)
+Isole Falkland e dipendenze
+(Georgia del Sud e Isole
+Sandwich del Sud)
 29 settembre
 Isole Turche e Caicos
 20 febbraio
@@ -1304,8 +1332,8 @@ Jersey
 29 settembre
 Montserrat
 29 settembre
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-15 maggio
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha) 15 maggio
 Terra antartica britannica
 20 febbraio
 Territorio britannico dell'Oceano
@@ -1323,6 +1351,8 @@ Samoa
 1° febbraio
 Seicelle
 23 luglio
+Senegal
+2 agosto
 Sierra Leone
 4 giugno
 Singapore
@@ -1341,21 +1371,16 @@ Svezia
 25 maggio
 Svizzera
 10 ottobre
-Tanzania
-19 novembre
-Tonga
-10 dicembre
-Trinidad e Tobago
-6 marzo
-Tunisia
-29 gennaio
-Turchia*
-17 agosto
-
 20
 
 Entrata in vigore
 
+2005
+2011 A
+1999 A
+2001 A
+1999
+2001 A
 2001 A
 1994 A
 1998
@@ -1363,6 +1388,12 @@ Entrata in vigore
 1998
 1998
 
+21 dicembre
+29 settembre
+18 marzo
+23 gennaio
+21 dicembre
+13 novembre
 20 novembre
 30 maggio
 20 febbraio
@@ -1370,6 +1401,12 @@ Entrata in vigore
 20 febbraio
 15 maggio
 
+2005
+2012
+2000
+2002
+2000
+2002
 2002
 1996
 1998
@@ -1426,6 +1463,7 @@ Entrata in vigore
 2001 A
 2002 A
 1999 A
+2011
 2001 A
 1997 A
 2009 A
@@ -1435,11 +1473,6 @@ Entrata in vigore
 2004 A
 1995
 2005 A
-2002 A
-1999 A
-2000 A
-1997 A
-2001 A
 
 20 febbraio
 20 marzo
@@ -1448,6 +1481,7 @@ Entrata in vigore
 9 ottobre
 1° febbraio
 23 luglio
+2 agosto
 4 giugno
 31 dicembre
 24 aprile
@@ -1457,11 +1491,6 @@ Entrata in vigore
 1° ottobre
 30 maggio
 10 ottobre
-19 novembre
-10 dicembre
-6 marzo
-29 gennaio
-17 agosto
 
 1998
 2001
@@ -1470,6 +1499,7 @@ Entrata in vigore
 2002
 2003
 2000
+2012
 2002
 1998
 2010
@@ -1479,11 +1509,6 @@ Entrata in vigore
 2005
 1996
 2006
-2003
-2000
-2001
-1998
-2002
 
 Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
 da idrocarburi. Conv.
@@ -1493,12 +1518,22 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Tanzania
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia*
 Tuvalu
 Ungheria
 Uruguay
 Vanuatu
 Venezuela
 
+19 novembre
+10 dicembre
+6 marzo
+29 gennaio
+17 agosto
 30 giugno
 30 marzo
 9 luglio
@@ -1511,18 +1546,33 @@ Venezuela
 
 Entrata in vigore
 
+2002 A
+1999 A
+2000 A
+1997 A
+2001 A
 2004 A
 2007 A
 1997 A
 1999 A
 1998 A
 
+19 novembre
+10 dicembre
+6 marzo
+29 gennaio
+17 agosto
 30 giugno
 30 marzo
 9 luglio
 18 febbraio
 22 luglio
 
+2003
+2000
+2001
+1998
+2002
 2005
 2008
 1998
@@ -1532,9 +1582,7 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere
 consultati sul sito Internet dell’Organizzazione marittima internazionale (IMO):
-http://www.imo.org/Conventions/mainframe.asp?topic_id=248 oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
+www.imo.org/Conventions/mainframe.asp?topic_id=248 oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 21
 
