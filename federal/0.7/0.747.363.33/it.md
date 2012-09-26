@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Convenzione internazionale del 1<sup>o</sup> novembre 1974 per la salvaguardia della vita umana in mare"
 lang: "it"
-version: "2004-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20041118/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20041118-it-pdf-a.pdf"
+version: "2012-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20120927/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20120927-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 9 giugno 19812
 Ratificata con strumenti scambiati dalla Svizzera il 1o ottobre 1981
 Entrata in vigore per la Svizzera il 1o gennaio 1982
 
-(Stato 15 marzo 2005)
+(Stato 27 settembre 2012)
 
 I Governi contraenti,
 Desiderosi di stabilire di comune accordo dei principi e delle norme uniformi dirette
@@ -56,8 +56,9 @@ RU 1982 125
 3
 RS 0.747.363.32
 4
-Il testo di questo allegato non è pubblicato nella RU. Si possono ottenere degli esemplari
-a parte, l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna.
+Il testo di questo all. non è pubblicato nella RU. Si possono ottenere degli esemplari a
+parte, l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni
+federali, 3003 Berna.
 
 1
 
@@ -121,7 +122,7 @@ a) La presente Convenzione sostituisce ed annulla tra i Governi Contraenti la Co
 
 2
 
-Salvaguardia della vita umana in mare - Conv. internazionale del 1974
+Salvaguardia della vita umana in mare. Conv. internazionale del 1974
 
 0.747.363.33
 
@@ -166,8 +167,7 @@ essa venga esaminata;
 ii)
 
 qualunque modifica proposta e comunicata secondo la precedente procedura
-viene sottoposta all’esame del Comitato della sicurezza marittima
-dell’Organizzazione;
+viene sottoposta all’esame del Comitato della sicurezza marittima dell’Organizzazione;
 
 iii) i Governi contraenti degli Stati membri o non membri dell’Organizzazione,
 sono autorizzati a partecipare alle deliberazioni del Comitato della Sicurezza
@@ -202,7 +202,8 @@ una modifica all’Allegato, fatta eccezione per il capitolo I, viene considerat
 aa) alla scadenza di un periodo di due anni dalla data in cui viene
 comunicata ai Governi contraenti per l’accettazione; o
 bb) alla scadenza di qualsiasi altro periodo, che non potrà tuttavia
-essere inferiore ad un anno, se viene così stabilito al momento della sua accettazione dalla maggioranza dei due terzi dei Governi
+essere inferiore ad un anno, se viene così stabilito al momento
+della sua accettazione dalla maggioranza dei due terzi dei Governi
 contraenti presenti e votanti in seno al Comitato della Sicurezza
 marittima allargato.
 Tuttavia, se durante il periodo cosi specificato, più di un terzo dei
@@ -234,7 +235,7 @@ su richiesta di un Governo contraente appoggiata da almeno un terzo dei
 Governi contraenti, l’organizzazione convoca una conferenza dei Governi
 contraenti per esaminare le modifiche alla presente Convenzione;
 
-Salvaguardia della vita umana in mare - Conv. internazionale del 1974
+Salvaguardia della vita umana in mare. Conv. internazionale del 1974
 
 ii)
 
@@ -270,9 +271,7 @@ e) Salva disposizione espressa contraria, qualsiasi modifica alla presente Conve
 nave è applicabile solo alle navi la cui chiglia è stata impostata o che si trovano in
 equivalente stato di avanzamento al momento dell’entrata in vigore di detta modifica, o dopo tale data.
 f) Le dichiarazioni di accettazione o di obiezione relative ad una modifica o le
-notificazioni comunicate in virtù del sotto comma vii) 2) del paragrafo b) del presente articolo devono essere comunicate per iscritto al Segretario Generale
-dell’Organizzazione. Quest’ultimo informerà tutti i Governi contraenti di detta
-comunicazione e della data della sua ricezione.
+notificazioni comunicate in virtù del sotto comma vii) 2) del paragrafo b) del presente articolo devono essere comunicate per iscritto al Segretario Generale dell’Organizzazione. Quest’ultimo informerà tutti i Governi contraenti di detta comunicazione e della data della sua ricezione.
 g) Il Segretario Generale dell’Organizzazione informerà tutti i Governi contraenti
 delle modifiche che entreranno in vigore in virtù del presente articolo nonché della
 data della loro entrata in vigore.
@@ -342,7 +341,7 @@ dell’Organizzazione degli Stati Uniti per la registrazione e la pubblicazione 
 
 RS 0.120
 
-Salvaguardia della vita umana in mare - Conv. internazionale del 1974
+Salvaguardia della vita umana in mare. Conv. internazionale del 1974
 
 Art. XIII
 
@@ -364,15 +363,15 @@ Fatto a Londra il primo novembre millenovecentosettantaquattro.
 
 Navigazione
 
-Campo d'applicazione della convenzione 1i 18 novembre 2004
+Campo d’applicazione il 27 settembre 20126
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
 Albania
 Algeria
@@ -399,6 +398,7 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Cile
 Cina
 Hong Konga
@@ -407,13 +407,8 @@ Cipro
 Colombia
 Comore
 Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Nord)
-Corea (Sud)
-Croazia
-Cuba
-Côte d'Ivoire
-Danimarca
-Dominica
 
 7 giugno
 3 novembre
@@ -440,6 +435,7 @@ Dominica
 14 maggio
 8 maggio
 28 aprile
+19 ottobre
 28 marzo
 7 gennaio
 5 giugno
@@ -448,13 +444,10 @@ Dominica
 31 ottobre
 22 novembre
 10 settembre
+17 dicembre
 1° maggio
-31 dicembre
-27 luglio
-19 giugno
-5 ottobre
-8 marzo
-21 giugno
+
+6
 
 8
 
@@ -485,6 +478,7 @@ Entrata in vigore
 1984 A
 1978 A
 1977 A
+1993 S
 1980
 1980
 1997
@@ -493,13 +487,8 @@ Entrata in vigore
 1980 A
 2000 A
 1985
+2004 A
 1985 A
-1980
-1992 S
-1992 A
-1987 A
-1978
-2000 A
 
 7 settembre
 3 febbraio
@@ -526,6 +515,7 @@ Entrata in vigore
 14 agosto
 25 maggio
 25 maggio
+1° gennaio
 25 maggio
 25 maggio
 1° luglio
@@ -534,13 +524,8 @@ Entrata in vigore
 31 gennaio
 22 febbraio
 10 dicembre
+17 marzo
 1° agosto
-31 marzo
-8 ottobre
-19 settembre
-5 gennaio
-25 maggio
-21 settembre
 
 2004
 1984
@@ -567,6 +552,7 @@ Entrata in vigore
 1984
 1980
 1980
+1993
 1980
 1980
 1997
@@ -575,15 +561,15 @@ Entrata in vigore
 1981
 2001
 1985
+2005
 1985
-1981
-1991
-1992
-1988
-1980
-2000
 
-Salvaguardia della vita umana in mare - Conv. internazionale del 1974
+RU 1982 128 1562, 1984 255, 1985 231, 1986 871, 1987 1153, 1989 841, 1990 1869,
+1997 463, 2005 1313 e 2012 5791.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+Salvaguardia della vita umana in mare. Conv. internazionale del 1974
 
 Stati partecipanti
 
@@ -591,9 +577,17 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
+Croazia
+Cuba
+Danimarca
+Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 Emirati Arabi Uniti
@@ -628,15 +622,15 @@ Iraq
 Irlanda
 Islanda
 Isole Cook
-Isole Marshall
-Israele
-Italia
-Kazakstan
-Kenya
-Kuwait
-Lettonia
-Libano
 
+31 dicembre
+6 giugno
+5 ottobre
+27 luglio
+19 giugno
+8 marzo
+21 giugno
+10 aprile
 28 maggio
 4 settembre
 15 dicembre
@@ -671,19 +665,19 @@ Libano
 29 novembre
 6 luglio
 30 giugno
-26 aprile
-15 maggio
-11 giugno
-7 marzo
-21 luglio
-29 giugno
-20 maggio
-29 novembre
 
 0.747.363.33
 
 Entrata in vigore
 
+1980
+2011 A
+1987 A
+1992 S
+1992 A
+1978
+2000 A
+1980 A
 1982 A
 1981
 1983 A
@@ -718,15 +712,15 @@ Entrata in vigore
 1983 A
 1983
 2003 A
-1988 A
-1979
-1980 A
-1994 A
-1999 A
-1979 A
-1992 A
-1983 A
 
+31 marzo
+6 settembre
+5 gennaio
+8 ottobre
+19 settembre
+25 maggio
+21 settembre
+25 maggio
 28 agosto
 4 dicembre
 15 marzo
@@ -761,15 +755,15 @@ Entrata in vigore
 29 febbraio
 6 ottobre
 30 settembre
-26 luglio
-25 maggio
-11 settembre
-7 giugno
-21 ottobre
-25 maggio
-20 agosto
-29 febbraio
 
+1981
+2011
+1988
+1991
+1992
+1980
+2000
+1980
 1982
 1981
 1984
@@ -804,14 +798,6 @@ Entrata in vigore
 1984
 1983
 2003
-1988
-1980
-1980
-1994
-1999
-1980
-1992
-1984
 9
 
 0.747.363.33
@@ -824,9 +810,18 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Isole Marshall
+Israele
+Italia
+Kazakstan
+Kenya
+Kiribati
+Kuwait
+Lettonia
+Libano
 Liberia
 Libia
 Lituania
@@ -840,19 +835,215 @@ Marocco
 Mauritania
 Maurizio
 Messico
+Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
+Nicaragua
 Nigeria
+Niue
 Norvegia
-Nuova Zelanda*
+Nuova Zelandac
 Oman
-Paesi Bassi
-Antille olandesi
+Paesi Bassid
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
+
+26 aprile
+15 maggio
+11 giugno
+7 marzo
+21 luglio
+5 febbraio
+29 giugno
+20 maggio
+29 novembre
+14 novembre
+2 luglio
+4 dicembre
+14 febbraio
+7 marzo
+9 marzo
+19 ottobre
+14 gennaio
+8 agosto
+28 giugno
+24 novembre
+1° febbraio
+28 marzo
+11 ottobre
+1° novembre
+26 giugno
+10 febbraio
+23 dicembre
+11 novembre
+27 novembre
+17 dicembre
+7 maggio
+27 giugno
+15 febbraio
+23 febbraio
+25 aprile
+10 luglio
+24 dicembre
+10 luglio
+
+1988 A
+1979
+1980 A
+1994 A
+1999 A
+2007 A
+1979 A
+1992 A
+1983 A
+1977
+1981 A
+1991 A
+1991 A
+1996 A
+1993 A
+1983 A
+1981 A
+1986 A
+1990 A
+1997 A
+1988 A
+1977
+2005 A
+1974 F
+2002 A
+2009 S
+1996 A
+1987 A
+2000 A
+2004 A
+1981 A
+2012 A
+1977
+1990 A
+1985 A
+1978 A
+1995
+1978
+
+26 luglio
+25 maggio
+11 settembre
+7 giugno
+21 ottobre
+5 maggio
+25 maggio
+20 agosto
+29 febbraio
+25 maggio
+2 ottobre
+4 marzo
+14 maggio
+7 giugno
+9 giugno
+19 gennaio
+14 aprile
+8 novembre
+28 settembre
+24 febbraio
+1° maggio
+25 maggio
+11 gennaio
+25 maggio
+26 settembre
+3 giugno
+23 marzo
+11 febbraio
+27 febbraio
+17 marzo
+7 agosto
+27 settembre
+25 maggio
+23 maggio
+25 luglio
+25 maggio
+1° gennaio
+25 maggio
+
+1988
+1980
+1980
+1994
+1999
+2007
+1980
+1992
+1984
+1980
+1981
+1992
+1991
+1996
+1993
+1984
+1981
+1986
+1990
+1998
+1988
+1980
+2006
+1980
+2002
+2006
+1997
+1988
+2001
+2005
+1981
+2012
+1980
+1990
+1985
+1980
+1986
+1980
+
+10 luglio
+10 luglio
+10 aprile
+
+1978
+1978
+1985 A
+
+25 maggio
+25 maggio
+10 luglio
+
+1980
+1980
+1985
+
+10
+
+Entrata in vigore
+
+Salvaguardia della vita umana in mare. Conv. internazionale del 1974
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Palau
 Panama
 Papua Nuova Guinea
 Paraguay
@@ -869,33 +1060,33 @@ Guernesey
 Isola di Man
 Isole Caimane
 Isole Falkland
+Isole Turche e Caicos
+Isole Vergini britanniche
+Jersey
+Montserrat
+Sant’Elena
+Romania
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Singapore
+Siria
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+Stati Uniti
+Sudafrica
 
-14 novembre
-2 luglio
-4 dicembre
-14 febbraio
-7 marzo
-9 marzo
-19 ottobre
-14 gennaio
-8 agosto
-28 giugno
-24 novembre
-1° febbraio
-28 marzo
-1° novembre
-26 giugno
-23 dicembre
-11 novembre
-27 novembre
-7 maggio
-15 febbraio
-23 febbraio
-25 aprile
-10 luglio
-10 luglio
-24 dicembre
-10 aprile
+29 settembre
 9 marzo
 12 novembre
 15 giugno
@@ -912,201 +1103,11 @@ Isole Falkland
 9 aprile
 9 maggio
 30 gennaio
-
-10
-
-Entrata in vigore
-
-1977
-1981 A
-1991 A
-1991 A
-1996 A
-1993 A
-1983 A
-1981 A
-1986 A
-1990 A
-1997 A
-1988 A
-1977
-1974 F
-2002 A
-1996 A
-1987 A
-2000 A
-1981 A
-1977
-1990 A
-1985 A
-1978 A
-1978
-1995
-1985 A
-1978 A
-1980 A
-2004 A
-1979 A
-1984
-1983
-1980 A
-1977
-2004
-2004
-1988
-1988
-2004
-1985
-1988
-2004
-
-25 maggio
-2 ottobre
-4 marzo
-14 maggio
-7 giugno
-9 giugno
-19 gennaio
-14 aprile
-8 novembre
-28 settembre
-24 febbraio
-1° maggio
-25 maggio
-25 maggio
-26 settembre
-23 marzo
-11 febbraio
-27 febbraio
-7 agosto
-25 maggio
-23 maggio
-25 luglio
-25 maggio
-25 maggio
-1° gennaio
-10 luglio
-25 maggio
-12 febbraio
-15 settembre
-25 maggio
-15 giugno
-7 febbraio
-22 marzo
-25 maggio
-19 maggio
-19 maggio
-23 giugno
-1° dicembre
-30 gennaio
-1° luglio
-23 giugno
-30 gennaio
-
-1980
-1981
-1992
-1991
-1996
-1993
-1984
-1981
-1986
-1990
-1998
-1988
-1980
-1980
-2002
-1997
-1988
-2001
-1981
-1980
-1990
-1985
-1980
-1980
-1986
-1985
-1980
-1981
-2004
-1980
-1984
-1984
-1981
-1980
-2004
-2004
-1988
-1988
-2004
-1985
-1988
-2004
-
-Salvaguardia della vita umana in mare - Conv. internazionale del 1974
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-Firmato senza riserva di
-ratificazione (F)
-
-Isole Turche e Caicos
-Isole Vergini britanniche
-Jersey
-Montserrat
-Sant'Elena
-Repubblica Ceca
-Repubblica Dominicana
-Romania
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
-Samoa
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia e Montenegro
-Sierra Leone
-Singapore
-Siria
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan
-Suriname
-Svezia
-Svizzera
-Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Tuvalu
-Ucraina
-Ungheria
-Uruguay
-
 7 luglio
 10 giugno
 30 gennaio
 19 maggio
 10 giugno
-19 ottobre
-10 aprile
 24 maggio
 9 gennaio
 11 giugno
@@ -1127,33 +1128,33 @@ Uruguay
 30 agosto
 7 settembre
 23 maggio
-15 maggio
-4 novembre
-7 luglio
-1° ottobre
-28 marzo
-18 dicembre
-19 luglio
-12 aprile
-15 febbraio
-6 agosto
-31 luglio
-22 agosto
-1° novembre
-9 gennaio
-30 aprile
 
 0.747.363.33
 
 Entrata in vigore
 
-2004
-2004
-2004
-2004
-2004
-1993 S
+2011
+1978 A
 1980 A
+2004 A
+1979 A
+1984
+1983
+1980 A
+1977
+2004
+2004
+1988
+1988
+2004
+1985
+1988
+2004
+2004
+2004
+2004
+2004
+2004
 1979 A
 1980
 2004 A
@@ -1174,29 +1175,29 @@ Entrata in vigore
 1983 A
 1978
 1980 A
-1990 A
-1988 A
-1978
-1981
-2001 A
-1984 A
-1989 A
-1977 A
-1979 A
-1980 A
-1980 A
-1985 A
-1974 F
-1980
-1979 A
 
+29 dicembre
+25 maggio
+12 febbraio
+15 settembre
+25 maggio
+15 giugno
+7 febbraio
+22 marzo
+25 maggio
+19 maggio
+19 maggio
+23 giugno
+1° dicembre
+30 gennaio
+1° luglio
+23 giugno
+30 gennaio
 7 luglio
 10 giugno
 30 gennaio
 19 maggio
 10 giugno
-1° gennaio
-25 maggio
 25 maggio
 25 maggio
 11 settembre
@@ -1217,29 +1218,29 @@ Entrata in vigore
 30 novembre
 25 maggio
 25 maggio
-15 agosto
-4 febbraio
-25 maggio
-1° gennaio
-28 giugno
-18 marzo
-19 ottobre
-25 maggio
-25 maggio
-6 novembre
-31 ottobre
-22 novembre
-25 maggio
-25 maggio
-25 maggio
 
-2004
-2004
-2004
-2004
-2004
-1993
+2011
 1980
+1981
+2004
+1980
+1984
+1984
+1981
+1980
+2004
+2004
+1988
+1988
+2004
+1985
+1988
+2004
+2004
+2004
+2004
+2004
+2004
 1980
 1980
 2004
@@ -1260,21 +1261,6 @@ Entrata in vigore
 1983
 1980
 1980
-1990
-1989
-1980
-1982
-2001
-1985
-1989
-1980
-1980
-1980
-1980
-1985
-1980
-1980
-1980
 11
 
 0.747.363.33
@@ -1287,14 +1273,46 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Sudan
+Suriname
+Svezia
+Svizzera
+Tanzania
+Thailandia
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
+Ungheria
+Uruguay
 Vanuatu
 Venezuela
 Vietnam
 Yemen
 
+15 maggio
+4 novembre
+7 luglio
+1° ottobre
+28 marzo
+18 dicembre
+19 luglio
+12 aprile
+15 febbraio
+6 agosto
+31 luglio
+4 febbraio
+22 agosto
+1° novembre
+9 gennaio
+30 aprile
 28 luglio
 29 marzo
 18 dicembre
@@ -1305,18 +1323,69 @@ a
 
 b
 
+c
+d
+
 Entrata in vigore
 
+1990 A
+1988 A
+1978
+1981
+2001 A
+1984 A
+1989 A
+1977 A
+1979 A
+1980 A
+1980 A
+2009 A
+1985 A
+1974 F
+1980
+1979 A
 1982 A
 1983
 1990 A
 1979 A
 
+15 agosto
+4 febbraio
+25 maggio
+1° gennaio
+28 giugno
+18 marzo
+19 ottobre
+25 maggio
+25 maggio
+6 novembre
+31 ottobre
+4 maggio
+22 novembre
+25 maggio
+25 maggio
+25 maggio
 28 ottobre
 29 giugno
 18 marzo
 25 maggio
 
+1990
+1989
+1980
+1982
+2001
+1985
+1989
+1980
+1980
+1980
+1980
+2009
+1985
+1980
+1980
+1980
 1982
 1983
 1991
@@ -1325,20 +1394,21 @@ Entrata in vigore
 Riserve e dichiarazioni, vedi qui appresso.
 Dal 25 mag. 1980 al 30 giu. 1997, la Convenzione era applicabile a Hong Kong in base a
 una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong
-è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese de 5 giu. 1997, la Convenzione è applicabile anche
-alla RAS Hong Kong dal 1° lug. 1997.
+è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
+Cinese. In virtù della dichiarazione cinese de 5 giu. 1997, la Convenzione è applicabile
+anche alla RAS Hong Kong dal 1° lug. 1997.
 Dal 24 ago. 1999 al 19 dic. 1999, la Convenzione era applicabile a Macao in base a una
 dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
 della dichiarazione cinese del 10 dic. 1999, la Convenzione è applicabile anche alla RAS
 Macao dal 20 dic. 1999.
+La Convenzione non si applica a Tokelau
+Per il Regno in Europa
 
 Riserve e dichiarazioni
 Francia
 Il governo francese formula una riserva sull’articolo VIII paragrafo d)i) e dichiara
 che non riconoscerà alcun riferimento a questa disposizione per quanto riguarda le
 sue navi, in quanto la stessa è contraria al diritto internazionale.
-Nuova Zelanda
-La convenzione non si applica a Tokelau
 
 12

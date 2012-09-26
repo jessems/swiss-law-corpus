@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Internationales Übereinkommen vom 1. November 1974 zum Schutz des menschlichen Lebens auf See"
 lang: "de"
-version: "2004-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20041118/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20041118-de-pdf-a.pdf"
+version: "2012-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20120927/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20120927-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 9. Juni 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Oktober 1981
 In Kraft getreten für die Schweiz am 1. Januar 1982
 
-(Stand am 15. März 2005)
+(Stand am 27. September 2012)
 
 Die Vertragsregierungen
 In dem Wunsch, im gegenseitigen Einvernehmen einheitliche Grundsätze und entsprechende Vorschriften zum Schutz des menschlichen Lebens auf See aufzustellen,
@@ -74,8 +74,7 @@ bezeichnet) folgendes zu übermitteln und bei ihm zu hinterlegen:
 a)
 
 eine Liste der nichtstaatlichen Stellen, die befugt sind im Namen der Vertragsregierung Massnahmen zum Schutz des menschlichen Lebens auf See
-zu treffen; diese Liste ist zur Weitergabe an die Vertragsregierungen zur
-Unterrichtung ihrer Bediensteten bestimmt;
+zu treffen; diese Liste ist zur Weitergabe an die Vertragsregierungen zur Unterrichtung ihrer Bediensteten bestimmt;
 
 b)
 
@@ -118,14 +117,14 @@ zwischen den Vertragsregierungen abgelöst und aufgehoben.
 
 2
 
-Schutz des menschlichen Lebens auf See – Übereink. 1974
+Schutz des menschlichen Lebens auf See. Übereink. 1974
 
 0.747.363.33
 
 b) Alle anderen Verträge, Übereinkommen und Vereinbarungen über den Schutz
-des menschlichen Lebens auf See oder damit zusammenhängende Fragen, die
-gegenwärtig zwischen den Vertragsregierungen des vorliegenden Übereinkommens
-in Kraft sind, bleiben während ihrer jeweiligen Geltungsdauer unbeschränkt wirksam für
+des menschlichen Lebens auf See oder damit zusammenhängende Fragen, die gegenwärtig zwischen den Vertragsregierungen des vorliegenden Übereinkommens in
+Kraft sind, bleiben während ihrer jeweiligen Geltungsdauer unbeschränkt wirksam
+für
 i)
 
 Schiffe, auf die dieses Übereinkommen nicht anwendbar ist;
@@ -228,7 +227,7 @@ und abstimmenden Vertragsregierungen beschlossene Änderung wird vom
 Generalsekretär der Organisation allen Vertragsregierungen zur Annahme
 übermittelt.
 
-Schutz des menschlichen Lebens auf See – Übereink. 1974
+Schutz des menschlichen Lebens auf See. Übereink. 1974
 
 0.747.363.33
 
@@ -249,8 +248,8 @@ betreffenden Änderung sind.
 ii)
 
 Eine Vertragsregierung, die eine in Kraft getretene Änderung des Anhangs
-angenommen hat, muss die Vergünstigung dieses Übereinkommens für Zeugnisse gewähren, die einem Schiff ausgestellt worden sind, das die Flagge
-eines Staates zu führen berechtigt ist, dessen Regierung nach Buchstabe b
+angenommen hat, muss die Vergünstigung dieses Übereinkommens für
+Zeugnisse gewähren, die einem Schiff ausgestellt worden sind, das die Flagge eines Staates zu führen berechtigt ist, dessen Regierung nach Buchstabe b
 Ziffer vii Nummer 2 dem Generalsekretär der Organisation notifiziert hat,
 dass sie die Änderung nicht anwenden wird.
 
@@ -291,8 +290,7 @@ Seeschifffahrt
 
 c) Der Generalsekretär der Organisation unterrichtet die Regierungen aller Staaten,
 die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind, von jeder
-Unterzeichnung oder von jeder Hinterlegung einer Ratifikations-, Annahme-,
-Genehmigungs- oder Beitrittsurkunde und vom Tag dieser Hinterlegung.
+Unterzeichnung oder von jeder Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde und vom Tag dieser Hinterlegung.
 Art. X
 
 Inkrafttreten
@@ -331,7 +329,7 @@ Organisation dem Generalsekretär der Vereinten Nationen den Wortlaut zur Regist
 
 SR 0.120
 
-Schutz des menschlichen Lebens auf See – Übereink. 1974
+Schutz des menschlichen Lebens auf See. Übereink. 1974
 
 Art. XIII
 
@@ -351,15 +349,16 @@ Geschehen zu London am 1. November 1974
 
 Seeschifffahrt
 
-Geltungsbereich des Übereinkommens am 18. November 2004
+Geltungsbereich am 27. September 20126
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -388,189 +387,145 @@ China
 Hongkonga
 Macaub
 Cook-Inseln
-Côte d'Ivoire
+Costa Rica
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador
-Eritrea
-Estland
-Fidschi
-Finnland
-Frankreich*
-Gabun
 
-4. September
+4. September 1981
 7. Juni
-3. November
+2004 B
+3. November 1983 B
 3. Oktober
+1991 B
 9. Februar
+1987 B
 24. April
-5. Dezember
+1996 B
+5. Dezember 1979
 1. Juli
+1997 B
 18. Juli
+1985 B
 17. August
+1983 B
 16. Februar
+1979 B
 21. Oktober
-6. November
-1. September
+1985 B
+6. November 1981 B
+1. September 1982 B
 7. Januar
-24. September
+1994 B
+24. September 1979
 2. April
-1. November
+1991 B
+1. November 1985 B
 4. Juni
+1999 B
 22. Mai
+1980 B
 23. Oktober
-2. November
+1986 B
+2. November 1983
 28. März
+1980
 7. Januar
+1980
 5. Juni
-10. Dezember
+1997
+10. Dezember 1999
 30. Juni
+2003 B
+6. Juni
+2011 B
 5. Oktober
+1987 B
 8. März
+1978
 26. März
+1979
 21. Juni
+2000 B
 10. April
+1980 B
 1. März
-28. Mai
-22. April
-16. Dezember
-4. März
-21. November
+1984 B
+
+4. Dezember 1981
+7. September 2004
+3. Februar
+1984
+3. Januar
+1992
+9. Mai
+1987
+24. Juli
+1996
 25. Mai
+1980
+1. Oktober
+1997
+18. Oktober
+1985
+17. November 1983
+25. Mai
+1980
 21. Januar
+1986
+6. Februar
+1982
+1. Dezember 1982
+7. April
+1994
+25. Mai
+1980
+2. Juli
+1991
+1. Februar
+1986
+4. September 1999
+25. Mai
+1980
+23. Januar
+1987
+2. Februar
+1984
+25. Mai
+1980
+25. Mai
+1980
+1. Juli
+1997
+20. Dezember 1999
+30. September 2003
+6. September 2011
+5. Januar
+1988
+25. Mai
+1980
+25. Mai
+1980
+21. September 2000
+25. Mai
+1980
+1. Juni
+1984
+
+6
 
 8
 
-In-Kraft-Treten
+AS 1982 128 1562, 1984 255, 1985 231, 1986 871, 1987 1153, 1989 841, 1990 1869,
+1997 463, 2005 1313 und 2012 5791. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
-1981
-2004 B
-1983 B
-1991 B
-1987 B
-1996 B
-1979
-1997 B
-1985 B
-1983 B
-1979 B
-1985 B
-1981 B
-1982 B
-1994 B
-1979
-1991 B
-1985 B
-1999 B
-1980 B
-1986 B
-1983
-1980
-1980
-1997
-1999
-2003 B
-1987 B
-1978
-1979
-2000 B
-1980 B
-1984 B
-1982 B
-1996 B
-1991 B
-1983 B
-1980 B
-1977
-1982 B
+Schutz des menschlichen Lebens auf See. Übereink. 1974
 
-4. Dezember
-7. September
-3. Februar
-3. Januar
-9. Mai
-24. Juli
-25. Mai
-1. Oktober
-18. Oktober
-17. November
-25. Mai
-21. Januar
-6. Februar
-1. Dezember
-7. April
-25. Mai
-2. Juli
-1. Februar
-4. September
-25. Mai
-23. Januar
-2. Februar
-25. Mai
-25. Mai
-1. Juli
-20. Dezember
-30. September
-5. Januar
-25. Mai
-25. Mai
-21. September
-25. Mai
-1. Juni
-28. August
-22. Juli
-16. März
-4. Juni
-21. Februar
-25. Mai
-21. April
-
-1981
-2004
-1984
-1992
-1987
-1996
-1980
-1997
-1985
-1983
-1980
-1986
-1982
-1982
-1994
-1980
-1991
-1986
-1999
-1980
-1987
-1984
-1980
-1980
-1997
-1999
-2003
-1988
-1980
-1980
-2000
-1980
-1984
-1982
-1996
-1992
-1983
-1981
-1980
-1982
-
-Schutz des menschlichen Lebens auf See – Übereink. 1974
+0.747.363.33
 
 Vertragsstaaten
 
@@ -578,9 +533,17 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
+Ecuador
+Eritrea
+Estland
+Fidschi
+Finnland
+Frankreich*
+Gabun
 Gambia
 Georgien
 Ghana
@@ -610,10 +573,181 @@ Kap Verde
 Kasachstan
 Katar
 Kenia
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
+Kongo (Kinshasa)
 Korea (Nord-)
+
+28. Mai
+1982 B
+22. April
+1996 B
+16. Dezember 1991 B
+4. März
+1983 B
+21. November 1980 B
+25. Mai
+1977
+21. Januar
+1982 B
+1. November 1991 B
+19. April
+1994 B
+19. Mai
+1983
+28. Juni
+2004
+12. Mai
+1980
+20. Oktober
+1982 B
+19. Januar
+1981 B
+10. Dezember 1997 B
+6. April
+1989 B
+24. September 1985 B
+16. Juni
+1976 B
+17. Februar
+1981
+14. Dezember 1990 B
+17. Oktober
+1994
+29. November 1983 B
+6. Juli
+1983
+15. Mai
+1979
+11. Juni
+1980 B
+14. Oktober
+1983 B
+15. Mai
+1980 B
+6. März
+1979 B
+7. August
+1985 B
+28. November 1994 B
+14. Mai
+1984 B
+8. Mai
+1978 B
+28. April
+1977 B
+7. März
+1994 B
+22. Dezember 1980 B
+21. Juli
+1999 B
+5. Februar
+2007 B
+31. Oktober
+1980 B
+22. November 2000 B
+10. September 1985
+17. Dezember 2004 B
+1. Mai
+1985 B
+
+28. August
+1982
+22. Juli
+1996
+16. März
+1992
+4. Juni
+1983
+21. Februar
+1981
+25. Mai
+1980
+21. April
+1982
+1. Februar
+1992
+19. Juli
+1994
+19. August
+1983
+28. September 2004
+25. Mai
+1980
+20. Januar
+1983
+19. April
+1981
+10. März
+1998
+6. Juli
+1989
+24. Dezember 1985
+25. Mai
+1980
+17. Mai
+1981
+14. März
+1991
+17. Januar
+1995
+29. Februar
+1984
+6. Oktober
+1983
+25. Mai
+1980
+11. September 1980
+14. Januar
+1984
+25. Mai
+1980
+25. Mai
+1980
+7. November 1985
+28. Februar
+1995
+14. August
+1984
+25. Mai
+1980
+25. Mai
+1980
+7. Juni
+1994
+22. März
+1981
+21. Oktober
+1999
+5. Mai
+2007
+31. Januar
+1981
+22. Februar
+2001
+10. Dezember 1985
+17. März
+2005
+1. August
+1985
+9
+
+0.747.363.33
+
+Seeschifffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
 Korea (Süd-)
 Kroatien
 Kuba
@@ -623,414 +757,195 @@ Libanon
 Liberia
 Libyen
 Litauen
-
-1. November
-19. April
-19. Mai
-28. Juni
-12. Mai
-20. Oktober
-19. Januar
-10. Dezember
-6. April
-24. September
-16. Juni
-17. Februar
-14. Dezember
-17. Oktober
-29. November
-6. Juli
-15. Mai
-11. Juni
-14. Oktober
-15. Mai
-6. März
-7. August
-28. November
-14. Mai
-8. Mai
-28. April
-7. März
-22. Dezember
-21. Juli
-31. Oktober
-22. November
-10. September
-1. Mai
-31. Dezember
-27. Juli
-19. Juni
-29. Juni
-20. Mai
-29. November
-14. November
-2. Juli
-4. Dezember
-
-0.747.363.33
-
-In-Kraft-Treten
-
-1991 B
-1994 B
-1983
-2004
-1980
-1982 B
-1981 B
-1997 B
-1989 B
-1985 B
-1976 B
-1981
-1990 B
-1994
-1983 B
-1983
-1979
-1980 B
-1983 B
-1980 B
-1979 B
-1985 B
-1994 B
-1984 B
-1978 B
-1977 B
-1994 B
-1980 B
-1999 B
-1980 B
-2000 B
-1985
-1985 B
-1980
-1992 N
-1992 B
-1979 B
-1992 B
-1983 B
-1977
-1981 B
-1991 B
-
-1. Februar
-19. Juli
-19. August
-28. September
-25. Mai
-20. Januar
-19. April
-10. März
-6. Juli
-24. Dezember
-25. Mai
-17. Mai
-14. März
-17. Januar
-29. Februar
-6. Oktober
-25. Mai
-11. September
-14. Januar
-25. Mai
-25. Mai
-7. November
-28. Februar
-14. August
-25. Mai
-25. Mai
-7. Juni
-22. März
-21. Oktober
-31. Januar
-22. Februar
-10. Dezember
-1. August
-31. März
-8. Oktober
-19. September
-25. Mai
-20. August
-29. Februar
-25. Mai
-2. Oktober
-4. März
-
-1992
-1994
-1983
-2004
-1980
-1983
-1981
-1998
-1989
-1985
-1980
-1981
-1991
-1995
-1984
-1983
-1980
-1980
-1984
-1980
-1980
-1985
-1995
-1984
-1980
-1980
-1994
-1981
-1999
-1981
-2001
-1985
-1985
-1981
-1991
-1992
-1980
-1992
-1984
-1980
-1981
-1992
-9
-
-0.747.363.33
-
-Vertragsstaaten
-
-Seeschifffahrt
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
-
 Luxemburg
-14. Februar
 Madagaskar
-7. März
 Malawi
-9. März
 Malaysia
-19. Oktober
 Malediven
-14. Januar
 Malta
-8. August
 Marokko
-28. Juni
 Marshallinseln
-26. April
 Mauretanien
-24. November
 Mauritius
-1. Februar
 Mexiko
-28. März
+Moldau
 Monaco
-1. November
 Mongolei
-26. Juni
+Montenegro
 Mosambik
-23. Dezember
 Myanmar
-11. November
 Namibia
-27. November
-Neuseeland*
-23. Februar
-10. Juli
-Niederlande*
+Neuseelandc
+Nicaragua
+Niederlanded
 Aruba
-24. Dezember
-Niederländische Antillen
-10. Juli
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Nigeria
-7. Mai
+Niue
 Norwegen
-15. Februar
 Oman
-25. April
 Österreich
-27. Mai
 Pakistan
-10. April
-Panama
-9. März
-Papua-Neuguinea
-12. November
-Paraguay
-15. Juni
-Peru
-4. Dezember
-Philippinen
-15. Dezember
-Polen
-15. März
-Portugal*
-7. November
-Rumänien
-24. Mai
-Russland
-9. Januar
-Salomoninseln
-30. Juni
-Samoa
-14. März
-St. Kitts und Nevis
-11. Juni
-St. Lucia
+Palau
+
+31. Dezember 1980
+27. Juli
+1992 N
+19. Juni
+1992 B
+29. Juni
+1979 B
 20. Mai
-St. Vincent und die Grenadinen 28. Oktober
-São Tomé und Príncipe
-29. Oktober
-Saudi-Arabien
-24. April
-Schweden
-7. Juli
+1992 B
+29. November 1983 B
+14. November 1977
+2. Juli
+1981 B
+4. Dezember 1991 B
+14. Februar
+1991 B
+7. März
+1996 B
+9. März
+1993 B
+19. Oktober
+1983 B
+14. Januar
+1981 B
+8. August
+1986 B
+28. Juni
+1990 B
+26. April
+1988 B
+24. November 1997 B
+1. Februar
+1988 B
+28. März
+1977
+11. Oktober
+2005 B
+1. November 1974 U
+26. Juni
+2002 B
+10. Februar
+2009 N
+23. Dezember 1996 B
+11. November 1987 B
+27. November 2000 B
+23. Februar
+1990 B
+17. Dezember 2004 B
+10. Juli
+1978 B
+24. Dezember 1995
+10. Juli
+1978
+
+31. März
+1981
+8. Oktober
+1991
+19. September 1992
+25. Mai
+1980
+20. August
+1992
+29. Februar
+1984
+25. Mai
+1980
+2. Oktober
+1981
+4. März
+1992
+14. Mai
+1991
+7. Juni
+1996
+9. Juni
+1993
+19. Januar
+1984
+14. April
+1981
+8. November 1986
+28. September 1990
+26. Juli
+1988
+24. Februar
+1998
+1. Mai
+1988
+25. Mai
+1980
+11. Januar
+2006
+25. Mai
+1980
+26. September 2002
+3. Juni
+2006
+23. März
+1997
+11. Februar
+1988
+27. Februar
+2001
+23. Mai
+1990
+17. März
+2005
+25. Mai
+1980
+1. Januar
+1986
+25. Mai
+1980
+
+10. Juli
+1978
+10. Juli
+1978
+7. Mai
+1981 B
+27. Juni
+2012 B
+15. Februar
+1977
+25. April
+1985 B
+27. Mai
+1988 B
+10. April
+1985 B
+29. September 2011
+
+25. Mai
+1980
+25. Mai
+1980
+7. August
+1981
+27. September 2012
+25. Mai
+1980
+25. Juli
+1985
+27. August
+1988
+10. Juli
+1985
+29. Dezember 2011
+
 10
 
-In-Kraft-Treten
+Schutz des menschlichen Lebens auf See. Übereink. 1974
 
-1991 B
-1996 B
-1993 B
-1983 B
-1981 B
-1986 B
-1990 B
-1988 B
-1997 B
-1988 B
-1977
-1974 U
-2002 B
-1996 B
-1987 B
-2000 B
-1990 B
-1978 B
-1995
-1978
-1981 B
-1977
-1985 B
-1988 B
-1985 B
-1978 B
-1980 B
-2004 B
-1979 B
-1981 B
-1984
-1983
-1979 B
-1980
-2004 B
-1997 B
-2004 B
-2004 B
-1983 B
-1998 B
-1985 B
-1978
-
-14. Mai
-7. Juni
-9. Juni
-19. Januar
-14. April
-8. November
-28. September
-26. Juli
-24. Februar
-1. Mai
-25. Mai
-25. Mai
-26. September
-23. März
-11. Februar
-27. Februar
-23. Mai
-25. Mai
-1. Januar
-25. Mai
-7. August
-25. Mai
-25. Juli
-27. August
-10. Juli
-25. Mai
-12. Februar
-15. September
-25. Mai
-15. März
-15. Juni
-7. Februar
-25. Mai
-25. Mai
-30. September
-14. Juni
-11. September
-20. August
-28. Januar
-29. Januar
-24. Juli
-25. Mai
-
-1991
-1996
-1993
-1984
-1981
-1986
-1990
-1988
-1998
-1988
-1980
-1980
-2002
-1997
-1988
-2001
-1990
-1980
-1986
-1980
-1981
-1980
-1985
-1988
-1985
-1980
-1981
-2004
-1980
-1982
-1984
-1984
-1980
-1980
-2004
-1997
-2004
-2004
-1984
-1999
-1985
-1980
-
-Schutz des menschlichen Lebens auf See – Übereink. 1974
+0.747.363.33
 
 Vertragsstaaten
 
@@ -1038,12 +953,27 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Rumänien
+Russland
+Salomoninseln
+Samoa
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Singapur
@@ -1051,6 +981,9 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Sudan
 Südafrika
 Suriname
@@ -1064,7 +997,178 @@ Tschechische Republik
 Tunesien
 Tuvalu
 Türkei
+Turkmenistan
 Ukraine
+
+9. März
+1978 B
+12. November 1980 B
+15. Juni
+2004 B
+4. Dezember 1979 B
+15. Dezember 1981 B
+15. März
+1984
+7. November 1983
+24. Mai
+1979 B
+9. Januar
+1980
+30. Juni
+2004 B
+14. März
+1997 B
+29. Oktober
+1998 B
+24. April
+1985 B
+7. Juli
+1978
+1. Oktober
+1981
+16. Januar
+1997 B
+11. Juni
+1979
+10. Mai
+1988 B
+13. August
+1993 B
+16. März
+1981 B
+30. Januar
+1995 N
+12. November 1992 N
+5. September 1978
+30. August
+1983 B
+11. Juni
+2004 B
+20. Mai
+2004 B
+28. Oktober
+1983 B
+15. Mai
+1990 B
+23. Mai
+1980 B
+4. November 1988 B
+20. Juli
+2001 B
+28. März
+2001 B
+18. Dezember 1984 B
+19. Juli
+1989 B
+12. April
+1977 B
+15. Februar
+1979 B
+19. Oktober
+1993 N
+6. August
+1980 B
+22. August
+1985 B
+31. Juli
+1980 B
+4. Februar
+2009 B
+1. November 1974 U
+
+25. Mai
+1980
+12. Februar
+1981
+15. September 2004
+25. Mai
+1980
+15. März
+1982
+15. Juni
+1984
+7. Februar
+1984
+25. Mai
+1980
+25. Mai
+1980
+30. September 2004
+14. Juni
+1997
+29. Januar
+1999
+24. Juli
+1985
+25. Mai
+1980
+1. Januar
+1982
+16. April
+1997
+25. Mai
+1980
+10. August
+1988
+13. November 1993
+16. Juni
+1981
+1. Januar
+1993
+25. Juni
+1991
+25. Mai
+1980
+30. November 1983
+11. September 2004
+20. August
+2004
+28. Januar
+1984
+15. August
+1990
+25. Mai
+1980
+4. Februar
+1989
+20. Oktober
+2001
+28. Juni
+2001
+18. März
+1985
+19. Oktober
+1989
+25. Mai
+1980
+25. Mai
+1980
+1. Januar
+1993
+6. November 1980
+22. November 1985
+31. Oktober
+1980
+4. Mai
+2009
+25. Mai
+1980
+11
+
+0.747.363.33
+
+Seeschifffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
 Ungarn
 Uruguay
 Vanuatu
@@ -1083,228 +1187,103 @@ Insel Man
 Jersey
 Kaimaninseln
 Montserrat
-
-1. Oktober
-16. Januar
-11. Juni
-10. Mai
-13. August
-16. März
-30. Januar
-12. November
-5. September
-30. August
-15. Mai
-23. Mai
-4. November
-20. Juli
-28. März
-18. Dezember
-19. Juli
-12. April
-15. Februar
-19. Oktober
-6. August
-22. August
-31. Juli
-1. November
-9. Januar
-30. April
-28. Juli
-29. März
-15. Dezember
-7. September
-7. Oktober
-19. Mai
-19. Mai
-8. Juni
-10. Juni
-30. Januar
-1. November
-30. Januar
-9. April
-30. Januar
-9. Mai
-19. Mai
-
-0.747.363.33
-
-In-Kraft-Treten
-
-1981
-1997 B
-1979
-1988 B
-1993 B
-1981 B
-1995 N
-1992 N
-1978
-1983 B
-1990 B
-1980 B
-1988 B
-2001 B
-2001 B
-1984 B
-1989 B
-1977 B
-1979 B
-1993 N
-1980 B
-1985 B
-1980 B
-1974 U
-1980
-1979 B
-1982 B
-1983
-1983 B
-1978
-1977
-2004
-2004
-1988
-2004
-2004
-1988
-2004
-1985
-2004
-1988
-2004
-
-1. Januar
-16. April
-25. Mai
-10. August
-13. November
-16. Juni
-1. Januar
-25. Juni
-25. Mai
-30. November
-15. August
-25. Mai
-4. Februar
-20. Oktober
-28. Juni
-18. März
-19. Oktober
-25. Mai
-25. Mai
-1. Januar
-6. November
-22. November
-31. Oktober
-25. Mai
-25. Mai
-25. Mai
-28. Oktober
-29. Juni
-15. März
-25. Mai
-25. Mai
-19. Mai
-19. Mai
-23. Juni
-10. Juni
-30. Januar
-1. Dezember
-30. Januar
-1. Juli
-30. Januar
-23. Juni
-19. Mai
-
-1982
-1997
-1980
-1988
-1993
-1981
-1993
-1991
-1980
-1983
-1990
-1980
-1989
-2001
-2001
-1985
-1989
-1980
-1980
-1993
-1980
-1985
-1980
-1980
-1980
-1980
-1982
-1983
-1984
-1980
-1980
-2004
-2004
-1988
-2004
-2004
-1988
-2004
-1985
-2004
-1988
-2004
-11
-
-0.747.363.33
-
-Seeschifffahrt
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
-
 St. Helena
 Turks- und Caicosinseln
 Vietnam
 Zypern
 
+9. Januar
+1980
+30. April
+1979 B
+28. Juli
+1982 B
+29. März
+1983
+15. Dezember 1983 B
+7. September 1978
+7. Oktober
+1977
+19. Mai
+2004
+19. Mai
+2004
+8. Juni
+1988
 10. Juni
+2004
+30. Januar
+2004
+1. November 1988
+30. Januar
+2004
+9. April
+1985
+30. Januar
+2004
+9. Mai
+1988
+19. Mai
+2004
+10. Juni
+2004
 7. Juli
-18. Dezember
+2004
+18. Dezember 1990 B
 11. Oktober
+1985 B
+
+25. Mai
+1980
+25. Mai
+1980
+28. Oktober
+1982
+29. Juni
+1983
+15. März
+1984
+25. Mai
+1980
+25. Mai
+1980
+19. Mai
+2004
+19. Mai
+2004
+23. Juni
+1988
+10. Juni
+2004
+30. Januar
+2004
+1. Dezember 1988
+30. Januar
+2004
+1. Juli
+1985
+30. Januar
+2004
+23. Juni
+1988
+19. Mai
+2004
+10. Juni
+2004
+7. Juli
+2004
+18. März
+1991
+11. Januar
+1986
 
 *
 a
 
 b
 
-In-Kraft-Treten
-
-2004
-2004
-1990 B
-1985 B
-
-10. Juni
-7. Juli
-18. März
-11. Januar
-
-2004
-2004
-1991
-1986
+c
+d
 
 Vorbehalte und Erklärungen siehe hiernach.
 Vom 25. Mai 1980 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
@@ -1316,11 +1295,10 @@ Vom 24. Aug. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausde
 eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
 chinesischen Erklärung vom 10. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch
 in der SAR Macau anwendbar.
+Das Übereinkommen gilt nicht für Tokelau.
+Für das Königreich in Europa.
 
 Vorbehalte und Erklärungen
 Frankreich
 Die französische Regierung bringt einen Vorbehalt betreffend Artikel VIII Buchstabe d Ziffer i an, wonach sie keine Anrufung dieser Bestimmung gegen ihre eigenen Schiffe anerkennen wird, da diese Bestimmung dem Völkerrecht nicht entspricht.
-Neuseeland
-Das Übereinkommen gilt nicht für Tokelau.
-
 12
