@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convention du 10 décembre 1984 contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2011-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20111026/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20111026-fr-pdf-a.pdf"
+version: "2012-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20120928/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20120928-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,33 +21,35 @@ Approuvée par l’Assemblée fédérale le 6 octobre 19861
 Instrument de ratification déposé par la Suisse le 2 décembre 1986
 Entrée en vigueur pour la Suisse le 26 juin 1987
 
-(Etat le 26 octobre 2011)
+(Etat le 28
+
+septembre 2012)
 
 Les Etats parties à la présente Convention,
-Considérant que, conformément aux principes proclamés dans la Charte des Nations
+considérant que, conformément aux principes proclamés dans la Charte des Nations
 Unies2, la reconnaissance des droits égaux et inaliénables de tous les membres de la
 famille humaine est le fondement de la liberté, de la justice et de la paix dans le
 monde,
-Reconnaissant que ces droits procèdent de la dignité inhérente à la personne
-humaine,
-Considérant que les Etats sont tenus, en vertu de la Charte, en particulier de l’art. 55,
+reconnaissant que ces droits procèdent de la dignité inhérente à la personne humaine,
+considérant que les Etats sont tenus, en vertu de la Charte, en particulier de l’art. 55,
 d’encourager le respect universel et effectif des droits de l’homme et des libertés
 fondamentales,
-Tenant compte de l’art. 5 de la Déclaration universelle des droits de l’homme et de
+renant compte de l’art. 5 de la Déclaration universelle des droits de l’homme et de
 l’art. 7 du Pacte international relatif aux droits civils et politiques qui prescrivent
 tous deux que nul ne sera soumis à la torture, ni à des peines ou traitements cruels,
 inhumains ou dégradants,
-Tenant compte également de la Déclaration sur la protection de toutes les personnes
+tenant compte également de la Déclaration sur la protection de toutes les personnes
 contre la torture et autres peines ou traitements cruels, inhumains ou dégradants,
 adoptée par l’Assemblée générale le 9 décembre 1975,
-Désireux d’accroître l’efficacité de la lutte contre la torture et les autres peines ou
+désireux d’accroître l’efficacité de la lutte contre la torture et les autres peines ou
 traitements cruels, inhumains ou dégradants dans le monde entier,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 Première partie
 Art. 1
 1. Aux fins de la présente Convention, le terme «torture» désigne tout acte par
 lequel une douleur ou des souffrances aiguës, physiques ou mentales, sont intentionnellement infligées à une personne aux fins notamment d’obtenir d’elle ou d’une
+tierce personne des renseignements ou des aveux, de la punir d’un acte qu’elle ou
 RO 1987 1307; FF 1985 III 273
 1
 Art. 1 al. 1 de l’AF du 6 oct. 1986 (RO 1987 1306)
@@ -60,7 +62,6 @@ RS 0.120
 
 Droits de l’homme et libertés fondamentales
 
-tierce personne des renseignements ou des aveux, de la punir d’un acte qu’elle ou
 une tierce personne a commis ou est soupçonnée d’avoir commis, de l’intimider ou
 de faire pression sur elle ou d’intimider ou de faire pression sur une tierce personne,
 ou pour tout autre motif fondé sur une forme de discrimination quelle qu’elle soit,
@@ -591,7 +592,7 @@ certifiée conforme de la présente Convention à tous les Etats.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 26 octobre 20113
+Champ d’application le 28 septembre 20123
 Etats parties
 
 Ratification
@@ -637,7 +638,6 @@ Chine*
 Hong Konga
 Macaob
 Chypre
-Colombie
 
 1er avril
 10 décembre
@@ -674,7 +674,6 @@ Colombie
 6 juin
 13 décembre
 18 juillet
-8 décembre
 
 3
 
@@ -717,7 +716,6 @@ Entrée en vigueur
 1997
 1999
 1991
-1987
 
 26 juin
 9 janvier
@@ -754,7 +752,6 @@ Entrée en vigueur
 1er juillet
 20 décembre
 17 août
-7 janvier
 
 1987
 1999
@@ -791,11 +788,11 @@ Entrée en vigueur
 1997
 1999
 1991
-1988
 
 RO 1987 1321, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647, 2011 509 et 6529. Une version du champ d’application
-mise à jour est publiée sur le site web du DFAE (http://www.dfae.admin.ch/traites).
+2005 1907, 2006 2967, 2008 647, 2011 509 6529 et 2012 5507.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.105
 
@@ -811,6 +808,7 @@ Signature sans
 réserve de
 ratification (Si)
 
+Colombie
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
@@ -822,6 +820,7 @@ Danemark**
 Djibouti
 Egypte
 El Salvador
+Emirats arabes unis*
 Equateur*
 Espagne**
 Estonie
@@ -851,9 +850,8 @@ Kazakhstan
 Kenya
 Kirghizistan
 Koweït*
-Lesotho
-Lettonie**
 
+8 décembre
 30 juillet
 18 mars
 9 janvier
@@ -865,6 +863,7 @@ Lettonie**
 5 novembre
 25 juin
 17 juin
+19 juillet
 30 mars
 21 octobre
 21 octobre
@@ -894,11 +893,10 @@ Lettonie**
 21 février
 5 septembre
 8 mars
-12 novembre
-14 avril
 
 Entrée en vigueur
 
+1987
 2003 A
 1996 A
 1995 A
@@ -910,6 +908,7 @@ Entrée en vigueur
 2002 A
 1986 A
 1996 A
+2012 A
 1988
 1987
 1991 A
@@ -939,9 +938,8 @@ Entrée en vigueur
 1997 A
 1997 A
 1996 A
-2001 Si
-1992 A
 
+7 janvier
 29 août
 17 avril
 8 février
@@ -953,6 +951,7 @@ Entrée en vigueur
 5 décembre
 26 juin
 17 juillet
+18 août
 29 avril
 20 novembre
 20 novembre
@@ -982,9 +981,8 @@ Entrée en vigueur
 23 mars
 5 octobre
 7 avril
-12 décembre
-14 mai
 
+1988
 2003
 1996
 1995
@@ -996,6 +994,7 @@ Entrée en vigueur
 2002
 1987
 1996
+2012
 1988
 1987
 1991
@@ -1025,8 +1024,6 @@ Entrée en vigueur
 1997
 1997
 1996
-2001
-1992
 15
 
 0.105
@@ -1043,6 +1040,9 @@ Signature sans
 réserve de
 ratification (Si)
 
+Laos*
+Lesotho
+Lettonie**
 Liban
 Libéria
 Libye
@@ -1082,10 +1082,10 @@ Aruba
 Curaçao
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
-Sint Maarten
-Pérou
-Philippines
 
+26 septembre
+12 novembre
+14 avril
 5 octobre
 22 septembre
 16 mai
@@ -1108,7 +1108,7 @@ Philippines
 23 octobre
 14 septembre
 28 novembre
-12 novembre
+26 septembre
 14 mai
 5 juillet
 5 octobre
@@ -1124,6 +1124,9 @@ Philippines
 21 décembre
 21 décembre
 
+2012
+2001 Si
+1992 A
 2000
 2004 A
 1989 A
@@ -1146,7 +1149,7 @@ Philippines
 2006 S
 1999 A
 1994 A
-2001
+2012
 1991 A
 2005
 1998 A
@@ -1162,6 +1165,9 @@ Philippines
 1988
 1988
 
+26 octobre
+12 décembre
+14 mai
 4 novembre
 22 octobre
 15 juin
@@ -1184,7 +1190,7 @@ Philippines
 3 juin
 14 octobre
 28 décembre
-11 décembre
+26 octobre
 13 juin
 4 août
 4 novembre
@@ -1200,6 +1206,9 @@ Philippines
 20 janvier
 20 janvier
 
+2012
+2001
+1992
 2000
 2004
 1989
@@ -1222,7 +1231,7 @@ Philippines
 2006
 1999
 1994
-2001
+2012
 1991
 2005
 1998
@@ -1239,24 +1248,12 @@ Philippines
 1989
 
 21 décembre
-21 décembre
-7 juillet
-18 juin
 
 1988
-1988
-1988
-1986 A
 
 20 janvier
-20 janvier
-6 août
-26 juin
 
 1989
-1989
-1988
-1987
 
 16
 
@@ -1278,9 +1275,13 @@ ratification (Si)
 
 Entrée en vigueur
 
+Sint Maarten
+Pérou
+Philippines
 Pologne**
 Portugal**
 Qatar*
+République dominicaine
 République tchèque**
 Roumanie
 Royaume-Uni* **
@@ -1316,14 +1317,14 @@ Sri Lanka
 Suède**
 Suisse**
 Swaziland
-Syrie*
-Tadjikistan
-Tchad
-Thaïlande*
 
+21 décembre
+7 juillet
+18 juin
 26 juillet
 9 février
 11 janvier
+24 janvier
 22 février
 18 décembre
 8 décembre
@@ -1335,9 +1336,13 @@ Thaïlande*
 8 décembre
 8 décembre
 
+1988
+1988
+1986 A
 1989
 1989
 2000 A
+2012
 1993 S
 1990 A
 1988
@@ -1349,9 +1354,13 @@ Thaïlande*
 1988
 1988
 
+20 janvier
+6 août
+26 juin
 25 août
 11 mars
 10 février
+23 février
 1er janvier
 17 janvier
 7 janvier
@@ -1364,8 +1373,12 @@ Thaïlande*
 7 janvier
 
 1989
+1988
+1987
+1989
 1989
 2000
+2012
 1993
 1991
 1989
@@ -1418,10 +1431,6 @@ Thaïlande*
 8 janvier
 2 décembre
 26 mars
-19 août
-11 janvier
-9 juin
-2 octobre
 
 1988
 1987
@@ -1440,10 +1449,6 @@ Thaïlande*
 1986
 1986
 2004 A
-2004 A
-1995 A
-1995 A
-2007 A
 
 7 janvier
 26 juin
@@ -1462,10 +1467,6 @@ Thaïlande*
 26 juin
 26 juin
 25 avril
-18 septembre
-10 février
-9 juillet
-1er novembre
 
 1989
 1987
@@ -1484,10 +1485,6 @@ Thaïlande*
 1987
 1987
 2004
-2004
-1995
-1995
-2007
 17
 
 0.105
@@ -1504,6 +1501,10 @@ Signature sans
 réserve de
 ratification (Si)
 
+Syrie*
+Tadjikistan
+Tchad
+Thaïlande*
 Timor-Leste
 Togo*
 Tunisie*
@@ -1516,6 +1517,10 @@ Venezuela
 Yémen
 Zambie
 
+19 août
+11 janvier
+9 juin
+2 octobre
 16 avril
 18 novembre
 23 septembre
@@ -1541,6 +1546,10 @@ c
 
 Entrée en vigueur
 
+2004 A
+1995 A
+1995 A
+2007 A
 2003 A
 1987
 1988
@@ -1553,6 +1562,10 @@ Entrée en vigueur
 1991 A
 1998 A
 
+18 septembre
+10 février
+9 juillet
+1er novembre
 16 mai
 18 décembre
 23 octobre
@@ -1565,6 +1578,10 @@ Entrée en vigueur
 5 décembre
 6 novembre
 
+2004
+1995
+1995
+2007
 2003
 1987
 1988
@@ -1580,8 +1597,8 @@ Entrée en vigueur
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Du 8 déc. 1992 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,

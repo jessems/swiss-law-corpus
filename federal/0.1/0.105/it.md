@@ -4,13 +4,14 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convenzione del 10 dicembre 1984 contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2011-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20111026/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20111026-it-pdf-a.pdf"
+version: "2012-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20120928/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20120928-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.105
 Traduzione1
+
+0.105
 
 Convenzione
 contro la tortura ed altre pene
@@ -20,7 +21,7 @@ Approvata dall’Assemblea federale il 6 ottobre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 2 dicembre 1986
 Entrata in vigore per la Svizzera il 26 giugno 1987
 
-(Stato 26 ottobre 2011)
+(Stato 28 settembre 2012)
 
 Gli Stati Parte della presente Convenzione,
 considerato che, conformemente ai principi proclamati nella Carta delle Nazioni
@@ -595,7 +596,7 @@ copia certificata conforme a tutti gli Stati.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 26 ottobre 20114
+Campo d’applicazione il 28 settembre 20124
 Stati partecipanti
 
 Ratifica
@@ -787,7 +788,7 @@ Entrata in vigore
 1999
 
 RU 1987 1321, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647, 2011 509 e 6529
+2005 1907, 2006 2967, 2008 647, 2011 509 6529 e 2012 5507.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -810,13 +811,15 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba*
 Danimarca**
+Dominicana, Repubblica
 Ecuador*
 Egitto
 El Salvador
+Emirati Arabi Uniti*
 Estonia
 Etiopia
 Filippine
@@ -844,8 +847,6 @@ Italia**
 Kazakstan
 Kenya
 Kirghizistan
-Kuwait*
-Lesotho
 
 18 luglio
 8 dicembre
@@ -857,9 +858,11 @@ Lesotho
 12 ottobre
 17 maggio
 27 maggio
+24 gennaio
 30 marzo
 25 giugno
 17 giugno
+19 luglio
 21 ottobre
 14 marzo
 18 giugno
@@ -887,8 +890,6 @@ Lesotho
 26 agosto
 21 febbraio
 5 settembre
-8 marzo
-12 novembre
 
 Entrata in vigore
 
@@ -902,9 +903,11 @@ Entrata in vigore
 1992 S
 1995
 1987
+2012
 1988
 1986 A
 1996 A
+2012 A
 1991 A
 1994 A
 1986 A
@@ -932,8 +935,6 @@ Entrata in vigore
 1998 A
 1997 A
 1997 A
-1996 A
-2001 F
 
 17 agosto
 7 gennaio
@@ -945,9 +946,11 @@ Entrata in vigore
 8 ottobre
 16 giugno
 26 giugno
+23 febbraio
 29 aprile
 26 giugno
 17 luglio
+18 agosto
 20 novembre
 13 aprile
 26 giugno
@@ -975,8 +978,6 @@ Entrata in vigore
 25 ottobre
 23 marzo
 5 ottobre
-7 aprile
-12 dicembre
 
 1991
 1988
@@ -988,9 +989,11 @@ Entrata in vigore
 1991
 1995
 1987
+2012
 1988
 1987
 1996
+2012
 1991
 1994
 1987
@@ -1018,8 +1021,6 @@ Entrata in vigore
 1998
 1997
 1997
-1996
-2001
 15
 
 0.105
@@ -1035,6 +1036,9 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Kuwait*
+Laos*
+Lesotho
 Lettonia**
 Libano
 Liberia
@@ -1074,10 +1078,10 @@ Sint Maarten
 Pakistan*
 Panama*
 Paraguay
-Perù
-Polonia**
-Portogallo**
 
+8 marzo
+26 settembre
+12 novembre
 14 aprile
 5 ottobre
 22 settembre
@@ -1101,7 +1105,7 @@ Portogallo**
 23 ottobre
 14 settembre
 28 novembre
-12 novembre
+26 settembre
 14 maggio
 5 luglio
 5 ottobre
@@ -1112,6 +1116,9 @@ Portogallo**
 21 dicembre
 21 dicembre
 
+1996 A
+2012
+2001 F
 1992 A
 2000
 2004 A
@@ -1135,7 +1142,7 @@ Portogallo**
 2006 S
 1999 A
 1994 A
-2001
+2012
 1991 A
 2005
 1998 A
@@ -1146,6 +1153,9 @@ Portogallo**
 1988
 1988
 
+7 aprile
+26 ottobre
+12 dicembre
 14 maggio
 4 novembre
 22 ottobre
@@ -1169,7 +1179,7 @@ Portogallo**
 3 giugno
 14 ottobre
 28 dicembre
-11 dicembre
+26 ottobre
 13 giugno
 4 agosto
 4 novembre
@@ -1180,6 +1190,9 @@ Portogallo**
 20 gennaio
 20 gennaio
 
+1996
+2012
+2001
 1992
 2000
 2004
@@ -1203,7 +1216,7 @@ Portogallo**
 2006
 1999
 1994
-2001
+2012
 1991
 2005
 1998
@@ -1219,36 +1232,24 @@ Portogallo**
 23 giugno
 24 agosto
 12 marzo
-7 luglio
-26 luglio
-9 febbraio
 
 1988
 1988
 2010
 1987
 1990
-1988
-1989
-1989
 
 20 gennaio
 20 gennaio
 23 luglio
 23 settembre
 11 aprile
-6 agosto
-25 agosto
-11 marzo
 
 1989
 1989
 2010
 1987
 1990
-1988
-1989
-1989
 
 16
 
@@ -1267,108 +1268,97 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Qatar*
-11 gennaio
-Regno Unito* **
-8 dicembre
-Anguilla
-8 dicembre
-Bermuda
-8 dicembre
-Gibilterra
-8 dicembre
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)*
-8 dicembre
-Guernesey
-8 dicembre
-Isola di Man
-8 dicembre
-Isole Caimane
-8 dicembre
-Isole Falkland
-8 dicembre
-Isole Turche e Caicos
-8 dicembre
-Isole Vergini britanniche*
-8 dicembre
-Jersey
-8 dicembre
-Montserrat
-8 dicembre
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)*
-8 dicembre
-Romania
-18 dicembre
-Ruanda
-15 dicembre
-Russia
-3 marzo
-Saint Vincent e Grenadine
-1° agosto
-San Marino
-27 novembre
-Santa Sede*
-26 giugno
-Seicelle*
-5 maggio
-Senegal
-21 agosto
-Serbia
-12 marzo
-Sierra Leone
-25 aprile
-Siria*
-19 agosto
-Slovacchia**
-28 maggio
-Slovenia
-16 luglio
-Somalia
-24 gennaio
-Spagna**
-21 ottobre
-Sri Lanka
-3 gennaio
-Stati Uniti d’America* **
-21 ottobre
-Sudafrica*
-10 dicembre
-Svezia**
-8 gennaio
-Svizzera**
-2 dicembre
-Swaziland
-26 marzo
-Tagikistan
-11 gennaio
-Thailandia*
-2 ottobre
-Timor-Leste
-16 aprile
-Togo*
-18 novembre
-
 Entrata in vigore
 
+Perù
+Polonia**
+Portogallo**
+Qatar*
+Regno Unito* **
+Anguilla
+Bermuda
+Gibilterra
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)*
+Guernesey
+Isola di Man
+Isole Caimane
+Isole Falkland
+Isole Turche e Caicos
+Isole Vergini britanniche*
+Jersey
+Montserrat
+Sant’Elena e dipendenze
+(Ascension e Tristan da
+Cunha)*
+Romania
+Ruanda
+Russia
+Saint Vincent e Grenadine
+San Marino
+Santa Sede*
+Seicelle*
+Senegal
+Serbia
+Sierra Leone
+Siria*
+Slovacchia**
+Slovenia
+Somalia
+Spagna**
+Sri Lanka
+Stati Uniti d’America* **
+Sudafrica*
+Svezia**
+Svizzera**
+Swaziland
+
+7 luglio
+26 luglio
+9 febbraio
+11 gennaio
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
+
+1988
+1989
+1989
 2000 A
 1988
 1988
 1992
 1988
 
+6 agosto
+25 agosto
+11 marzo
 10 febbraio
 7 gennaio
 7 gennaio
 8 dicembre
 7 gennaio
 
+1988
+1989
+1989
 2000
 1989
 1989
 1992
 1989
 
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
+
 1988
 1992
 1988
@@ -1398,6 +1388,29 @@ Entrata in vigore
 1989
 1992
 1989
+
+8 dicembre
+18 dicembre
+15 dicembre
+3 marzo
+1° agosto
+27 novembre
+26 giugno
+5 maggio
+21 agosto
+12 marzo
+25 aprile
+19 agosto
+28 maggio
+16 luglio
+24 gennaio
+21 ottobre
+3 gennaio
+21 ottobre
+10 dicembre
+8 gennaio
+2 dicembre
+26 marzo
 
 1988
 1990 A
@@ -1421,56 +1434,52 @@ Entrata in vigore
 1986
 1986
 2004 A
-1995 A
-2007 A
-2003 A
-1987
 
 7 gennaio
-1989
 17 gennaio
-1991
 14 gennaio
-2009
 26 giugno
-1987
 31 agosto
-2001
-27 dicembre 2006
+27 dicembre
 26 luglio
-2002
 4 giugno
-1992
 26 giugno
-1987
 27 aprile
-1992
 25 maggio
-2001
-18 settembre 2004
-1° gennaio 1993
+18 settembre
+1° gennaio
 15 agosto
-1993
 23 febbraio
-1990
-20 novembre 1987
+20 novembre
 2 febbraio
-1994
-20 novembre 1994
+20 novembre
 9 gennaio
-1999
 26 giugno
-1987
 26 giugno
-1987
 25 aprile
+
+1989
+1991
+2009
+1987
+2001
+2006
+2002
+1992
+1987
+1992
+2001
 2004
-10 febbraio
-1995
-1° novembre 2007
-16 maggio
-2003
-18 dicembre 1987
+1993
+1993
+1990
+1987
+1994
+1994
+1999
+1987
+1987
+2004
 17
 
 0.105
@@ -1486,6 +1495,10 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Tagikistan
+Thailandia*
+Timor-Leste
+Togo*
 Tunisia*
 Turchia*
 Turkmenistan
@@ -1499,6 +1512,10 @@ Venezuela
 Yemen
 Zambia
 
+11 gennaio
+2 ottobre
+16 aprile
+18 novembre
 23 settembre
 2 agosto
 25 giugno
@@ -1525,6 +1542,10 @@ c
 
 Entrata in vigore
 
+1995 A
+2007 A
+2003 A
+1987
 1988
 1988
 1999 A
@@ -1538,38 +1559,40 @@ Entrata in vigore
 1991 A
 1998 A
 
-23 ottobre
-1° settembre
-25 luglio
-26 giugno
-26 giugno
-26 giugno
-26 giugno
-28 ottobre
-11 agosto
-28 agosto
-5 dicembre
-6 novembre
-
-1988
-1988
-1999
-1987
-1987
-1987
-1987
+10 febbraio
 1995
+1° novembre 2007
+16 maggio
+2003
+18 dicembre 1987
+23 ottobre
+1988
+1° settembre 1988
+25 luglio
+1999
+26 giugno
+1987
+26 giugno
+1987
+26 giugno
+1987
+26 giugno
+1987
+28 ottobre
+1995
+11 agosto
 2011
+28 agosto
 1991
-1991
-1998
+5 dicembre 1991
+6 novembre 1998
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo,
-in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle
-Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dall’8 ott. 1992 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a
 una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong
 è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
