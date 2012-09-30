@@ -5,952 +5,488 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/585"
 title: "Postgesetz vom 17. Dezember 2010 (PG)"
 short: "PG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-585-20120101-de-pdf-a.pdf"
-format: "pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20121001/de/xml/fedlex-data-admin-ch-eli-cc-2012-585-20121001-de-xml-2.xml"
+format: "akn"
 ---
 
 783.0
 
 Postgesetz
+
 (PG)
+
 vom 17. Dezember 2010 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 92 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 20. Mai 20092,
+
+gestützt auf Artikel 92 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 20. Mai 2009[^2],
+
 beschliesst:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand und Zweck
+###### Art. 1 Gegenstand und Zweck
 
-1 Dieses Gesetz regelt:
+<sup>1</sup>
 
-a.
+Dieses Gesetz regelt:
 
-das gewerbsmässige Erbringen von Postdiensten;
+- a. das gewerbsmässige Erbringen von Postdiensten;
+- b. die Grundversorgung mit Dienstleistungen des Zahlungsverkehrs durch die Schweizerische Post (Post).
 
-b.
+<sup>2</sup> Es bezweckt, dass der Bevölkerung und der Wirtschaft vielfältige, preiswerte und qualitativ hochstehende Postdienste sowie die Grundversorgung mit Dienstleistungen des Zahlungsverkehrs angeboten werden.
 
-die Grundversorgung mit Dienstleistungen des Zahlungsverkehrs durch die
-Schweizerische Post (Post).
+<sup>3</sup>
 
-2 Es bezweckt, dass der Bevölkerung und der Wirtschaft vielfältige, preiswerte und
+Es soll insbesondere:
 
-qualitativ hochstehende Postdienste sowie die Grundversorgung mit Dienstleistungen des Zahlungsverkehrs angeboten werden.
-3 Es soll insbesondere:
+- a.
+  für alle Bevölkerungsgruppen in allen Landesteilen eine ausreichende und preiswerte Grundversorgung gewährleisten mit:
+  - 1. Postdiensten,
+  - 2. Dienstleistungen des Zahlungsverkehrs;
+- b. die Rahmenbedingungen für einen wirksamen Wettbewerb beim Erbringen der Postdienste schaffen.
 
-a.
-
-für alle Bevölkerungsgruppen in allen Landesteilen eine ausreichende und
-preiswerte Grundversorgung gewährleisten mit:
-1. Postdiensten,
-2. Dienstleistungen des Zahlungsverkehrs;
-
-b.
-
-die Rahmenbedingungen für einen wirksamen Wettbewerb beim Erbringen
-der Postdienste schaffen.
-
-Art. 2
-
-Begriffe
+###### Art. 2 Begriffe
 
 In diesem Gesetz bedeuten:
-a.
 
-Postdienste: das Annehmen, Abholen, Sortieren, Transportieren und Zustellen von Postsendungen;
+- a. *Postdienste*: das Annehmen, Abholen, Sortieren, Transportieren und Zustellen von Postsendungen;
+- b. *Postsendungen*: adressierte Sendungen in der endgültigen Form, in der sie von einer Anbieterin von Postdiensten übernommen werden, namentlich von Briefen, Paketen sowie Zeitungen und Zeitschriften;
+- c. *Briefe*: Postsendungen von maximal 2 cm Dicke und maximal 2 kg Gewicht;
+- d. *Pakete*: Postsendungen von mehr als 2 cm Dicke bis zu einem Gewicht von 30 kg;
+- e. *Zeitungen und Zeitschriften*: regelmässig erscheinende Publikationen in Papierform, welche einer breiten Leserschaft zugestellt werden;
+- f. *Dienstleistungen des Zahlungsverkehrs*: Einzahlungen, Auszahlungen und Überweisungen.
 
-b.
+###### Art. 3 Evaluationsbericht
 
-Postsendungen: adressierte Sendungen in der endgültigen Form, in der sie
-von einer Anbieterin von Postdiensten übernommen werden, namentlich von
-Briefen, Paketen sowie Zeitungen und Zeitschriften;
+<sup>1</sup>
 
-c.
+Der Bundesrat überprüft periodisch die Wirksamkeit dieses Gesetzes. Er prüft insbesondere:
 
-Briefe: Postsendungen von maximal 2 cm Dicke und maximal 2 kg Gewicht;
+- a. die Zweckmässigkeit, die Wirksamkeit und die Wirtschaftlichkeit der Grundversorgung mit Postdiensten und mit Dienstleistungen des Zahlungsverkehrs;
+- b. die Zweckmässigkeit, Wirksamkeit und Wirtschaftlichkeit der Aufgaben der Postkommission (PostCom).
 
-AS 2012 4993
-1
-SR 101
-2
-BBl 2009 5181
+<sup>2</sup> Er erstattet der Bundesversammlung alle vier Jahre Bericht. Falls erforderlich, schlägt er im Bericht Anpassungen vor.
 
-1
+# 2. Kapitel: Postdienste
 
-783.0
+## 1. Abschnitt: Gemeinsame Bestimmungen
 
-Post
+###### Art. 4 Meldepflicht
 
-d.
+<sup>1</sup> Wer Kundinnen und Kunden im eigenen Namen gewerbsmässig Postdienste anbietet, muss dies der PostCom melden. Die PostCom registriert die Anbieterinnen von Postdiensten.
 
-Pakete: Postsendungen von mehr als 2 cm Dicke bis zu einem Gewicht von
-30 kg;
+<sup>2</sup> Der Bundesrat kann insbesondere Unternehmen, die mit Postdiensten einen Umsatz von geringer wirtschaftlicher Bedeutung erzielen, von den mit der Meldepflicht verbundenen Rechten und Pflichten entbinden.
 
-e.
+<sup>3</sup>
 
-Zeitungen und Zeitschriften: regelmässig erscheinende Publikationen in
-Papierform, welche einer breiten Leserschaft zugestellt werden;
+Wer der Meldepflicht unterliegt, muss:
 
-f.
+- a. die Informationspflichten gemäss Artikel 9 und die Auskunftspflichten nach Artikel 23 Absatz 2 erfüllen.
+- b. die Einhaltung der branchenüblichen Arbeitsbedingungen gewährleisten;
+- c. mit den Personalverbänden Verhandlungen über einen Gesamtarbeitsvertrag führen;
+- d. einen Sitz, einen Wohnsitz oder eine Niederlassung in der Schweiz haben.
 
-Dienstleistungen des Zahlungsverkehrs: Einzahlungen, Auszahlungen und
-Überweisungen.
-
-Art. 3
-
-Evaluationsbericht
-
-1 Der Bundesrat überprüft periodisch die Wirksamkeit dieses Gesetzes. Er prüft
-
-insbesondere:
-a.
-
-die Zweckmässigkeit, die Wirksamkeit und die Wirtschaftlichkeit der
-Grundversorgung mit Postdiensten und mit Dienstleistungen des Zahlungsverkehrs;
-
-b.
-
-die Zweckmässigkeit, Wirksamkeit und Wirtschaftlichkeit der Aufgaben der
-Postkommission (PostCom).
-
-2 Er erstattet der Bundesversammlung alle vier Jahre Bericht. Falls erforderlich,
-
-schlägt er im Bericht Anpassungen vor.
-
-2. Kapitel: Postdienste
-1. Abschnitt: Gemeinsame Bestimmungen
-Art. 4
-
-Meldepflicht
-
-1 Wer Kundinnen und Kunden im eigenen Namen gewerbsmässig Postdienste anbie-
-
-tet, muss dies der PostCom melden. Die PostCom registriert die Anbieterinnen von
-Postdiensten.
-2 Der Bundesrat kann insbesondere Unternehmen, die mit Postdiensten einen Um-
-
-satz von geringer wirtschaftlicher Bedeutung erzielen, von den mit der Meldepflicht
-verbundenen Rechten und Pflichten entbinden.
-3 Wer der Meldepflicht unterliegt, muss:
-
-a.
-
-die Informationspflichten gemäss Artikel 9 und die Auskunftspflichten nach
-Artikel 23 Absatz 2 erfüllen.
-
-b.
-
-die Einhaltung der branchenüblichen Arbeitsbedingungen gewährleisten;
-
-c.
-
-mit den Personalverbänden Verhandlungen über einen Gesamtarbeitsvertrag
-führen;
-
-d.
-
-einen Sitz, einen Wohnsitz oder eine Niederlassung in der Schweiz haben.
-
-Art. 5
-
-Zugang zu den Teilleistungen
+###### Art. 5 Zugang zu den Teilleistungen
 
 Die Anbieterinnen von Postdiensten regeln den diskriminierungsfreien, transparenten und zeitgerechten Zugang zu ihren Teilleistungen durch Vereinbarung.
-2
 
-783.0
+###### Art. 6 Zugang zu Postfachanlagen
 
-Postgesetz
+<sup>1</sup> Die Anbieterinnen von Postfachanlagen müssen anderen Anbieterinnen von Postdiensten gegen Entgelt entweder einen Zustellservice zu ihren Postfachanlagen anbieten oder auf andere Weise den Zugang zu den Postfachanlagen gestatten.
 
-Art. 6
+<sup>2</sup> Die beteiligen Parteien regeln die Bedingungen für den Zugang in einer Vereinbarung. Sie stellen der PostCom eine Kopie der Vereinbarung zu.
 
-Zugang zu Postfachanlagen
+<sup>3</sup> Kommt unter den betroffenen Parteien innerhalb von sechs Monaten nach Eingang einer ersten Aufforderung zur Offertstellung keine Zugangsvereinbarung zustande, so verfügt die PostCom auf Gesuch einer Partei den Vertragsabschluss. Dabei berücksichtigt sie die Erfordernisse für die Finanzierung der Grundversorgung und das Funktionieren des Postmarktes.
 
-1 Die Anbieterinnen von Postfachanlagen müssen anderen Anbieterinnen von Post-
+<sup>4</sup> Die PostCom entscheidet innert sieben Monaten nach Gesuchseingang. Auf Gesuch einer Partei kann sie vorsorgliche Massnahmen treffen, wobei die antragstellende Partei für Investitionen, die aufgrund ihrer Begehren zu tätigen sind, entsprechende Sicherheit zu leisten hat. Die Beschwerde gegen den Entscheid und die Massnahmen hat keine aufschiebende Wirkung.
 
-diensten gegen Entgelt entweder einen Zustellservice zu ihren Postfachanlagen
-anbieten oder auf andere Weise den Zugang zu den Postfachanlagen gestatten.
-2 Die beteiligen Parteien regeln die Bedingungen für den Zugang in einer Vereinba-
+<sup>5</sup> Der Bundesrat konkretisiert die Bedingungen für den Zugang zu den Postfachanlagen, insbesondere bezüglich der Preisgestaltung.
 
-rung. Sie stellen der PostCom eine Kopie der Vereinbarung zu.
-3 Kommt unter den betroffenen Parteien innerhalb von sechs Monaten nach Eingang
+###### Art. 7 Austausch von Adressdaten
 
-einer ersten Aufforderung zur Offertstellung keine Zugangsvereinbarung zustande,
-so verfügt die PostCom auf Gesuch einer Partei den Vertragsabschluss. Dabei
-berücksichtigt sie die Erfordernisse für die Finanzierung der Grundversorgung und
-das Funktionieren des Postmarktes.
-4 Die PostCom entscheidet innert sieben Monaten nach Gesuchseingang. Auf
-Gesuch einer Partei kann sie vorsorgliche Massnahmen treffen, wobei die antragstellende Partei für Investitionen, die aufgrund ihrer Begehren zu tätigen sind, entsprechende Sicherheit zu leisten hat. Die Beschwerde gegen den Entscheid und die
-Massnahmen hat keine aufschiebende Wirkung.
-5 Der Bundesrat konkretisiert die Bedingungen für den Zugang zu den Postfach-
+<sup>1</sup> Adressdaten dürfen für eine ordnungsgemässe Zustellung von Postsendungen bearbeitet werden.
 
-anlagen, insbesondere bezüglich der Preisgestaltung.
-Art. 7
+<sup>2</sup> Bearbeiten Anbieterinnen von Postdiensten Adressdaten für das Nachsenden, das Umleiten und das Rückbehalten von Postsendungen, so müssen sie diese Daten unverzüglich mit anderen Anbieterinnen von Postdiensten gegen Entgelt zur Bearbeitung austauschen.
 
-Austausch von Adressdaten
+<sup>3</sup> Adressdaten dürfen an Dritte nur weitergegeben werden, wenn die betreffende Person einwilligt.
 
-1 Adressdaten
+<sup>4</sup> Für Vereinbarungen und Verfügungen über den Austausch von Adressdaten gelten die Bestimmungen von Artikel 6 Absätze 2–4.
 
-dürfen für eine ordnungsgemässe Zustellung von Postsendungen
-bearbeitet werden.
+<sup>5</sup> Der Bundesrat konkretisiert die Bedingungen für den Austausch, insbesondere bezüglich der Preisgestaltung.
 
-2 Bearbeiten Anbieterinnen von Postdiensten Adressdaten für das Nachsenden, das
+<sup>6</sup> Die Zulässigkeit der Weitergabe von Adressdaten gemäss Registerharmonisierungsgesetz vom 23. Juni 2006[^3] bleibt vorbehalten.
 
-Umleiten und das Rückbehalten von Postsendungen, so müssen sie diese Daten
-unverzüglich mit anderen Anbieterinnen von Postdiensten gegen Entgelt zur Bearbeitung austauschen.
-3 Adressdaten dürfen an Dritte nur weitergegeben werden, wenn die betreffende
+###### Art. 8 Streitigkeiten
 
-Person einwilligt.
-4 Für Vereinbarungen und Verfügungen über den Austausch von Adressdaten gelten
+Streitigkeiten aus Vereinbarungen über den Zugang zu Postfachanlagen oder die Überlassung von Adressdaten werden durch die Zivilgerichte beurteilt.
 
-die Bestimmungen von Artikel 6 Absätze 2–4.
-5 Der Bundesrat konkretisiert die Bedingungen für den Austausch, insbesondere
+###### Art. 9 Informationspflichten
 
-bezüglich der Preisgestaltung.
-6 Die
+<sup>1</sup>
 
-Zulässigkeit der Weitergabe von Adressdaten gemäss Registerharmonisierungsgesetz vom 23. Juni 20063 bleibt vorbehalten.
+Die Anbieterinnen von Postdiensten müssen:
 
-Art. 8
+- a. die Transparenz der Preise für die Kundinnen und Kunden gewährleisten;
+- b. für die Kundinnen und Kunden als Anbieterinnen von Postdiensten erkennbar sein;
+- c. die Kundinnen und Kunden angemessen über ihre Rechte und Pflichten informieren, insbesondere über den Umgang mit ihren Daten sowie über ihre Einwilligungsrechte.
 
-Streitigkeiten
+<sup>2</sup> Die Anbieterinnen sind verpflichtet, Informationen über die Qualität ihrer Postdienste sowie über die ökologischen Auswirkungen und die sozialverträgliche Leistungserbringung zu veröffentlichen. Der Bundesrat regelt Inhalt und Form der Veröffentlichung.
 
-Streitigkeiten aus Vereinbarungen über den Zugang zu Postfachanlagen oder die
-Überlassung von Adressdaten werden durch die Zivilgerichte beurteilt.
+###### Art. 10 Hausbriefkästen und Zustellanlagen
 
-3
+Der Bundesrat regelt die Bedingungen für Hausbriefkästen und Zustellanlagen am Domizil der Empfängerin oder des Empfängers.
 
-SR 431.02
+###### Art. 11 Haftung
 
-3
+Anbieterinnen von Postdiensten können in ihren allgemeinen Geschäftsbedingungen die Haftung für uneingeschriebene Postsendungen beschränken oder ausschliessen.
 
-783.0
+###### Art. 12 Postverkehr in ausserordentlichen Lagen
 
-Post
+<sup>1</sup> Der Bundesrat bestimmt die Ereignisse, in denen das Erbringen von Postdiensten eingeschränkt oder untersagt werden kann und die meldepflichtigen Anbieterinnen von Postdiensten zur Leistungserbringung beigezogen werden können. Er regelt die Abgeltung und trägt dabei dem Eigeninteresse der Anbieterinnen angemessen Rechnung.
 
-Art. 9
+<sup>2</sup> Erfordert es eine ausserordentliche Lage, so kann der Bundesrat das notwendige Personal zum Dienst verpflichten.
 
-Informationspflichten
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Verfügungsgewalt des Generals nach Artikel 91 des Militärgesetzes vom 3. Februar 1995[^4].
 
-1 Die Anbieterinnen von Postdiensten müssen:
+## 2. Abschnitt: Grundversorgung
 
-a.
+###### Art. 13 Auftrag der Post
 
-die Transparenz der Preise für die Kundinnen und Kunden gewährleisten;
+<sup>1</sup> Die Post gewährleistet die Grundversorgung mit Postdiensten nach den Artikeln 14–17.
 
-b.
+<sup>2</sup> Sie umschreibt im Rahmen der Vorgaben des Bundesrats in ihren allgemeinen Geschäftsbedingungen, welche Dienstleistungen sie aus Gründen der Gefahrenabwehr, der Hygiene oder des Schutzes berechtigter Interessen nicht oder nur unter bestimmten Voraussetzungen erbringt.
 
-für die Kundinnen und Kunden als Anbieterinnen von Postdiensten erkennbar sein;
+###### Art. 14 Umfang
 
-c.
+<sup>1</sup> Die Post stellt die Beförderung von Briefen, Paketen, Zeitungen und Zeitschriften sicher.
 
-die Kundinnen und Kunden angemessen über ihre Rechte und Pflichten
-informieren, insbesondere über den Umgang mit ihren Daten sowie über ihre
-Einwilligungsrechte.
+<sup>2</sup>
 
-2 Die Anbieterinnen sind verpflichtet, Informationen über die Qualität ihrer Post-
+Sie nimmt an ihren Zugangspunkten die folgenden Sendungen entgegen:
 
-dienste sowie über die ökologischen Auswirkungen und die sozialverträgliche Leistungserbringung zu veröffentlichen. Der Bundesrat regelt Inhalt und Form der Veröffentlichung.
-Art. 10
+- a. Briefe ins In- und ins Ausland;
+- b. Pakete ins In- und ins Ausland.
 
-Hausbriefkästen und Zustellanlagen
+<sup>3</sup> Sie stellt alle Postsendungen nach Absatz 1 an mindestens fünf Wochentagen zu. Abonnierte Tageszeitungen werden an sechs Wochentagen zugestellt. Die Hauszustellung erfolgt in allen ganzjährig bewohnten Siedlungen. Für einzelne Haushalte, die nur mit unverhältnismässigen Schwierigkeiten erreichbar sind, kann der Bundesrat Ausnahmen vorsehen.
 
-Der Bundesrat regelt die Bedingungen für Hausbriefkästen und Zustellanlagen am
-Domizil der Empfängerin oder des Empfängers.
-Art. 11
+<sup>4</sup> Der Bundesrat kann zusätzlich auch alternative Zustellformen vorsehen. Erfolgt die Zustellung mittels alternativer Formen, gewährleistet die Post auch in diesem Falle die Vertraulichkeit und Sicherheit ihrer Dienstleistungen.
 
-Haftung
+<sup>5</sup>
 
-Anbieterinnen von Postdiensten können in ihren allgemeinen Geschäftsbedingungen
-die Haftung für uneingeschriebene Postsendungen beschränken oder ausschliessen.
-Art. 12
+Die Post stellt landesweit ein flächendeckendes Netz von Zugangspunkten sicher. Dieses umfasst:
 
-Postverkehr in ausserordentlichen Lagen
+- a. ein landesweit flächendeckendes Poststellen- und Postagenturennetz, das sicherstellt, dass die Grundversorgung für alle Bevölkerungsgruppen in allen Regionen in angemessener Distanz zugänglich ist;
+- b. öffentliche Briefeinwürfe in ausreichender Zahl, mindestens aber einen pro Ortschaft.
 
-1 Der Bundesrat bestimmt die Ereignisse, in denen das Erbringen von Postdiensten
+<sup>6</sup> Vor der Schliessung oder Verlegung eines bedienten Zugangspunktes hört die Post die Behörden der betroffenen Gemeinden an. Sie strebt eine einvernehmliche Lösung an. Die betroffene Gemeinde kann die PostCom anrufen. Der Bundesrat sieht dafür ein Schlichtungsverfahren vor.
 
-eingeschränkt oder untersagt werden kann und die meldepflichtigen Anbieterinnen
-von Postdiensten zur Leistungserbringung beigezogen werden können. Er regelt die
-Abgeltung und trägt dabei dem Eigeninteresse der Anbieterinnen angemessen Rechnung.
-2 Erfordert es eine ausserordentliche Lage, so kann der Bundesrat das notwendige
+<sup>7</sup>
 
-Personal zum Dienst verpflichten.
-3 Vorbehalten bleiben die Bestimmungen über die Verfügungsgewalt des Generals
+Die Postdienste müssen so angeboten werden, dass Menschen mit Behinderungen sie in qualitativer, quantitativer und wirtschaftlicher Hinsicht unter vergleichbaren Bedingungen wie Menschen ohne Behinderungen beanspruchen können. Insbesondere müssen:
 
-nach Artikel 91 des Militärgesetzes vom 3. Februar 19954.
+- a. die Zugangspunkte den Bedürfnissen von Kundinnen und Kunden mit sensorischen oder Bewegungsbehinderungen entsprechen;
+- b. Sendungen von und für Menschen mit Sehbehinderungen portofrei versandt werden können.
 
-2. Abschnitt: Grundversorgung
-Art. 13
-1 Die
+<sup>8</sup> Der Bundesrat bestimmt die Postdienste im Einzelnen und legt die Vorgaben zum Zugang nach Rücksprache mit den Kantonen und Gemeinden fest.
 
-Auftrag der Post
+###### Art. 15 Qualität
 
-Post gewährleistet die Grundversorgung mit Postdiensten nach den Artikeln 14–17.
+Die Postdienste der Grundversorgung müssen landesweit in guter Qualität erhältlich sein. Der Bundesrat legt die Qualitätskriterien fest und bestimmt das Verfahren zur Prüfung der Qualität.
 
-4
+###### Art. 16 Preise
 
-4
+<sup>1</sup> Die Preise sind nach wirtschaftlichen Grundsätzen festzulegen. Die Überprüfung der Einhaltung dieses Grundsatzes erfolgt nach dem Preisüberwachungsgesetz vom 20. Dezember 1985[^5].
 
-SR 510.10
+<sup>2</sup> Für Briefe und Pakete der Grundversorgung im Inland sind die Preise distanzunabhängig und nach einheitlichen Grundsätzen festzulegen. Die PostCom überprüft periodisch die Einhaltung der Distanzunabhängigkeit.
 
-783.0
+<sup>3</sup> Die Preise für die Zustellung abonnierter Zeitungen und Zeitschriften sind distanzunabhängig. Sie entsprechen den in den grösseren Agglomerationen üblichen Preisen.
 
-Postgesetz
+<sup>4</sup>
 
-2 Sie umschreibt im Rahmen der Vorgaben des Bundesrats in ihren allgemeinen
+Ermässigungen werden gewährt für die Zustellung von:
 
-Geschäftsbedingungen, welche Dienstleistungen sie aus Gründen der Gefahrenabwehr, der Hygiene oder des Schutzes berechtigter Interessen nicht oder nur unter
-bestimmten Voraussetzungen erbringt.
-Art. 14
+- a. abonnierten Tages- und Wochenzeitungen der Regional- und Lokalpresse;
+- b. Zeitungen und Zeitschriften von nicht gewinnorientierten Organisationen an ihre Abonnenten, Mitglieder oder Spender (Mitgliedschafts- und Stiftungspresse) in der Tageszustellung.
 
-Umfang
+<sup>5</sup> Von Ermässigungen ausgeschlossen sind Titel, die zu einem Kopfblattverbund mit über 100 000 Exemplaren beglaubigter Gesamtauflage gehören. Der Bundesrat kann weitere Kriterien vorsehen; solche können insbesondere sein: das Verbreitungsgebiet, die Erscheinungshäufigkeit, der redaktionelle Anteil sowie das Verbot von überwiegender Bewerbung von Produkten und Dienstleistungen.
 
-1 Die Post stellt die Beförderung von Briefen, Paketen, Zeitungen und Zeitschriften
+<sup>6</sup> Der Bundesrat genehmigt die ermässigten Preise.
 
-sicher.
-2 Sie nimmt an ihren Zugangspunkten die folgenden Sendungen entgegen:
+<sup>7</sup>
 
-a.
+Der Bund leistet zur Gewährung dieser Ermässigung jährlich folgende Beiträge:
 
-Briefe ins In- und ins Ausland;
+- a. 30 Millionen Franken für die Regional- und Lokalpresse;
+- b. 20 Millionen Franken für die Mitgliedschafts- und Stiftungspresse.[^6]
 
-b.
+<sup>8</sup> Der Bundesrat kann für die Grundversorgung oder für Teile davon Preisobergrenzen festlegen. Diese Obergrenzen gelten einheitlich und richten sich nach den Entwicklungen des Marktes. Der Bundesrat kann den Erlass sowie den Vollzug von technischen und administrativen Vorschriften an die PostCom übertragen.
 
-Pakete ins In- und ins Ausland.
+###### Art. 17 Weitere Rechte und Pflichten der Post
 
-3 Sie stellt alle Postsendungen nach Absatz 1 an mindestens fünf Wochentagen zu.
+<sup>1</sup> Die Post gibt Postwertzeichen heraus; sie hat das alleinige Recht, auf den Postwertzeichen den Aufdruck «Helvetia» zu verwenden. Der Bundesrat kann festlegen, dass Postwertzeichen mit einem Zuschlag herausgegeben werden.
 
-Abonnierte Tageszeitungen werden an sechs Wochentagen zugestellt. Die Hauszustellung erfolgt in allen ganzjährig bewohnten Siedlungen. Für einzelne Haushalte,
-die nur mit unverhältnismässigen Schwierigkeiten erreichbar sind, kann der Bundesrat Ausnahmen vorsehen.
-4 Der Bundesrat kann zusätzlich auch alternative Zustellformen vorsehen. Erfolgt
-die Zustellung mittels alternativer Formen, gewährleistet die Post auch in diesem
-Falle die Vertraulichkeit und Sicherheit ihrer Dienstleistungen.
-5 Die Post stellt landesweit ein flächendeckendes Netz von Zugangspunkten sicher.
+<sup>2</sup> Die Post kann für das Aufstellen öffentlicher Briefeinwürfe und anderer für die Grundversorgung erforderlicher Einrichtungen den im Gemeingebrauch stehenden Boden unentgeltlich nutzen.
 
-Dieses umfasst:
-a.
+<sup>3</sup> Sie kann in den allgemeinen Geschäftsbedingungen ihre Haftung für leichtes Verschulden beschränken oder ausschliessen.
 
-ein landesweit flächendeckendes Poststellen- und Postagenturennetz, das
-sicherstellt, dass die Grundversorgung für alle Bevölkerungsgruppen in allen
-Regionen in angemessener Distanz zugänglich ist;
+<sup>4</sup> Bei der Organisation ihres Unternehmens trägt sie den Anliegen der Kantone Rechnung.
 
-b.
+## 3. Abschnitt: Finanzierung der Grundversorgung
 
-öffentliche Briefeinwürfe in ausreichender Zahl, mindestens aber einen pro
-Ortschaft.
+###### Art. 18 Reservierter Dienst
 
-6 Vor der Schliessung oder Verlegung eines bedienten Zugangspunktes hört die Post
+<sup>1</sup> Die Post hat das ausschliessliche Recht, Briefe bis 50 Gramm zu befördern (reservierter Dienst).
 
-die Behörden der betroffenen Gemeinden an. Sie strebt eine einvernehmliche
-Lösung an. Die betroffene Gemeinde kann die PostCom anrufen. Der Bundesrat
-sieht dafür ein Schlichtungsverfahren vor.
-7 Die Postdienste müssen so angeboten werden, dass Menschen mit Behinderungen
+<sup>2</sup>
 
-sie in qualitativer, quantitativer und wirtschaftlicher Hinsicht unter vergleichbaren
-Bedingungen wie Menschen ohne Behinderungen beanspruchen können. Insbesondere müssen:
-a.
+Vom reservierten Dienst ausgenommen sind:
 
-die Zugangspunkte den Bedürfnissen von Kundinnen und Kunden mit sensorischen oder Bewegungsbehinderungen entsprechen;
+- a. Briefe, für die das Zweieinhalbfache des Preises der Post für Briefe der schnellsten Kategorie der ersten Gewichts- und Formatstufe bezahlt wird; und
+- b. abgehende Briefe im internationalen Verkehr.
 
-b.
+<sup>3</sup> Die Post legt die Preise für Briefe des reservierten Dienstes im Inland distanzunabhängig, kostendeckend, angemessen und nach einheitlichen Grundsätzen fest; sie kann mit Absendern von Massensendungen Preise vereinbaren, die sich vorwiegend nach den entstehenden Kosten richten. Der Bundesrat legt Preisobergrenzen fest. Er richtet sich dabei nach den Entwicklungen des Marktes.
 
-Sendungen von und für Menschen mit Sehbehinderungen portofrei versandt
-werden können.
+###### Art. 19 Finanzierung, Quersubventionierung und Rechnungslegung
 
-8 Der Bundesrat bestimmt die Postdienste im Einzelnen und legt die Vorgaben zum
-Zugang nach Rücksprache mit den Kantonen und Gemeinden fest.
+<sup>1</sup> Die Post darf die Erträge aus dem reservierten Dienst nur zur Deckung der Kosten aus der Grundversorgung nach den Artikeln 13–17 und den Artikeln 32 und 33 verwenden, hingegen nicht zur Verbilligung von Dienstleistungen ausserhalb der beiden Grundversorgungsaufträge (Quersubventionierungsverbot).
 
-5
+<sup>2</sup> Sie muss ihr Rechnungswesen so ausgestalten, dass Kosten und Erlöse der einzelnen Dienstleistungen ausgewiesen werden können.
 
-783.0
-Art. 15
+<sup>3</sup> Die Post weist jährlich die Einhaltung von Absatz 1 nach. Die PostCom kann auf Anzeige hin oder von Amtes wegen die Post verpflichten, den Nachweis im Einzelfall zu erbringen.
 
-Post
+<sup>4</sup> Der Bundesrat regelt die Einzelheiten und überträgt der PostCom den Erlass der notwendigen administrativen und technischen Vorschriften.
 
-Qualität
+## 4. Abschnitt: Die Postkommission
 
-Die Postdienste der Grundversorgung müssen landesweit in guter Qualität erhältlich
-sein. Der Bundesrat legt die Qualitätskriterien fest und bestimmt das Verfahren zur
-Prüfung der Qualität.
-Art. 16
+###### Art. 20 Organisation
 
-Preise
+<sup>1</sup> Der Bundesrat wählt die aus fünf bis sieben Mitgliedern bestehende PostCom und bezeichnet die Präsidentin oder den Präsidenten sowie die Vizepräsidentin oder den Vizepräsidenten. Die Mitglieder müssen unabhängige Sachverständige sein; sie dürfen weder Organen von juristischen Personen angehören, die Tätigkeiten im Bereich des Postmarktes ausüben, noch in einem Dienstleistungsverhältnis zu solchen juristischen Personen stehen.
 
-1 Die Preise sind nach wirtschaftlichen Grundsätzen festzulegen. Die Überprüfung
+<sup>2</sup> Die PostCom ist unabhängig und untersteht in ihren Entscheiden keinen Weisungen des Bundesrates oder von Verwaltungsbehörden.
 
-der Einhaltung dieses Grundsatzes erfolgt nach dem Preisüberwachungsgesetz vom
-20. Dezember 19855.
-2 Für Briefe und Pakete der Grundversorgung im Inland sind die Preise distanz-
+<sup>3</sup> Sie erlässt ein Reglement über ihre Organisation und Geschäftsführung und unterbreitet es dem Bundesrat zur Genehmigung.
 
-unabhängig und nach einheitlichen Grundsätzen festzulegen. Die PostCom überprüft periodisch die Einhaltung der Distanzunabhängigkeit.
-3 Die Preise für die Zustellung abonnierter Zeitungen und Zeitschriften sind distanz-
+<sup>4</sup> Sie erlässt strategische Ziele und unterbreitet diese dem Bundesrat zur Kenntnis.
 
-unabhängig. Sie entsprechen den in den grösseren Agglomerationen üblichen Preisen.
-4 Ermässigungen werden gewährt für die Zustellung von:
+###### Art. 21 Fachsekretariat
 
-a.
+<sup>1</sup> Die PostCom verfügt über ein Fachsekretariat. Dieses bereitet die Geschäfte der PostCom vor, führt die Untersuchungen durch und erlässt die notwendigen verfahrensleitenden Verfügungen in Absprache mit dem Präsidium. Es stellt der PostCom Antrag und vollzieht ihre Entscheide. Es verkehrt mit Beteiligten, Dritten und Behörden direkt.
 
-abonnierten Tages- und Wochenzeitungen der Regional- und Lokalpresse;
+<sup>2</sup> Der Bundesrat kann dem Fachsekretariat im Bereich der Marktaufsicht, des Zugangs nach den Artikeln 6 und 7, der Grundversorgung und der Rechnungslegung weitere Aufgaben übertragen.
 
-b.
+###### Art. 22 Aufgaben
 
-Zeitungen und Zeitschriften von nicht gewinnorientierten Organisationen an
-ihre Abonnenten, Mitglieder oder Spender (Mitgliedschafts- und Stiftungspresse) in der Tageszustellung.
+<sup>1</sup> Die PostCom trifft die Entscheide und erlässt die Verfügungen, die nach diesem Gesetz und den Ausführungsbestimmungen in ihrer Kompetenz liegen.
 
-5 Von Ermässigungen ausgeschlossen sind Titel, die zu einem Kopfblattverbund mit
+<sup>2</sup>
 
-über 100 000 Exemplaren beglaubigter Gesamtauflage gehören. Der Bundesrat kann
-weitere Kriterien vorsehen; solche können insbesondere sein: das Verbreitungsgebiet, die Erscheinungshäufigkeit, der redaktionelle Anteil sowie das Verbot von
-überwiegender Bewerbung von Produkten und Dienstleistungen.
-6 Der Bundesrat genehmigt die ermässigten Preise.
-7 Der Bund leistet zur Gewährung dieser Ermässigung jährlich folgende Beiträge:
+Sie hat folgende Aufgaben:
 
-a.
+- a. Sie registriert die Anbieterinnen (Art. 4 Abs. 1);
+- b. Sie überwacht, ob die branchenüblichen Arbeitsbedingungen eingehalten werden und ob Verhandlungen über einen Gesamtarbeitsvertrag geführt werden. (Art. 4 Abs. 3 Bst. b und c).
+- c. Sie entscheidet bei Streitigkeiten über den Zugang zu Postfachanlagen und über das Bearbeiten von Adressdaten (Art. 6 und 7).
+- d. Sie überwacht die Einhaltung der Informations- und Auskunftspflichten (Art. 9 und 23).
+- e. Sie beaufsichtigt die Einhaltung des gesetzlichen Auftrages zur Grundversorgung (Art. 13–17).
+- f. Sie macht Empfehlungen im Falle von geplanten Schliessungen und Verlegungen bedienter Zugangspunkte (Art. 14 Abs. 6).
+- g. Sie stellt die Qualitätsprüfung der Grundversorgung mit Postdiensten sicher (Art. 15).
+- h. Sie überwacht die Einhaltung der rechtlichen Vorgaben zu den Preisen in der Grundversorgung (Art. 92 Abs. 2 zweiter Satz der Bundesverfassung sowie Art. 16 Abs. 2 und 18 Abs. 3).
+- i. Sie überwacht die Einhaltung des Quersubventionierungsverbotes (Art. 19).
+- j. Sie sorgt für die Einrichtung der Schlichtungsstelle (Art. 29).
+- k. Sie verfolgt und beurteilt Übertretungen (Art. 31).
+- l. Sie beobachtet die Entwicklungen des Postmarktes im Hinblick auf eine vielfältige, preiswerte und qualitativ hochstehende Versorgung aller Landesteile.
+- m. Sie schlägt dem Bundesrat gegebenenfalls geeignete Massnahmen zur Sicherstellung der Grundversorgung vor.
 
-30 Millionen Franken für die Regional- und Lokalpresse;
+<sup>3</sup> Sie orientiert die Öffentlichkeit über ihre Tätigkeit und unterbreitet dem Bundesrat jährlich einen Tätigkeitsbericht.
 
-b.
+###### Art. 23 Auskunftspflichten
 
-20 Millionen Franken für die Mitgliedschafts- und Stiftungspresse.6
+<sup>1</sup> Wer diesem Gesetz unterstellt ist, muss der PostCom und dem Fachsekretariat die Auskünfte erteilen, die diese für die Erfüllung ihrer Aufgaben benötigen.
 
-8 Der Bundesrat kann für die Grundversorgung oder für Teile davon Preisober-
+<sup>2</sup> Die Anbieterinnen von Postdiensten müssen der PostCom und dem Fachsekretariat jährlich die Unterlagen einreichen, die erforderlich sind, um die Erfüllung der gesetzlichen Anforderungen zu überprüfen und eine Statistik über Postdienste zu erstellen.
 
-grenzen festlegen. Diese Obergrenzen gelten einheitlich und richten sich nach den
-Entwicklungen des Marktes. Der Bundesrat kann den Erlass sowie den Vollzug von
-technischen und administrativen Vorschriften an die PostCom übertragen.
-Art. 17
+<sup>3</sup> Die Post muss der PostCom und dem Fachsekretariat insbesondere diejenigen Auskünfte erteilen, die für die Prüfung der Einhaltung des gesetzlichen Grundversorgungsauftrages und der Qualitätsvorgaben sowie für die Überwachung der Einhaltung des Quersubventionierungsverbotes nach Artikel 19 notwendig sind.
 
-Weitere Rechte und Pflichten der Post
+###### Art. 24 Aufsicht und Massnahmen
 
-1 Die Post gibt Postwertzeichen heraus; sie hat das alleinige Recht, auf den Post-
+<sup>1</sup> Die PostCom wacht im Rahmen ihrer Aufgaben darüber, dass das internationale Recht, dieses Gesetz und die Ausführungsbestimmungen eingehalten werden.
 
-wertzeichen den Aufdruck «Helvetia» zu verwenden. Der Bundesrat kann festlegen,
-dass Postwertzeichen mit einem Zuschlag herausgegeben werden.
-5
-6
+<sup>2</sup>
 
-6
+Stellt sie eine Rechtsverletzung fest, so kann sie:
 
-SR 942.20
-Abs. in Kraft seit 1. Jan. 2012.
+- a. von der für die Verletzung verantwortlichen Anbieterin von Postdiensten verlangen, den Mangel zu beheben oder Massnahmen zu treffen, damit die Verletzung sich nicht wiederholt;
+- b. die Feststellung der Verletzung in geeigneter Form veröffentlichen;
+- c. die notwendigen Massnahmen für die Erfüllung des gesetzlichen Grundversorgungsauftrages anordnen;
+- d. die Tätigkeit der für die Verletzung verantwortlichen Anbieterin durch Auflagen ergänzen, einschränken, suspendieren oder ganz verbieten;
+- e. die Gewinne, die bei der Rechtsverletzung erzielt worden sind, einziehen.
 
-783.0
+<sup>3</sup> In Fällen nach Absatz 2 Buchstabe a muss die für die Verletzung verantwortliche Anbieterin der PostCom mitteilen, was sie unternommen hat.
 
-Postgesetz
+###### Art. 25 Verwaltungssanktionen
 
-2 Die Post kann für das Aufstellen öffentlicher Briefeinwürfe und anderer für die
+<sup>1</sup> Verstösst eine Anbieterin gegen dieses Gesetz, die Ausführungsbestimmungen oder eine rechtskräftige Verfügung gestützt auf dieses Gesetz, so kann sie mit einem Betrag von bis zu 10 Prozent des in den letzten drei Geschäftsjahren durchschnittlich in der Schweiz mit Postdiensten erzielten Umsatzes belastet werden.
 
-Grundversorgung erforderlicher Einrichtungen den im Gemeingebrauch stehenden
-Boden unentgeltlich nutzen.
-3 Sie
+<sup>2</sup> Verstösse werden von der PostCom untersucht und beurteilt. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^7].
 
-kann in den allgemeinen Geschäftsbedingungen ihre Haftung für leichtes
-Verschulden beschränken oder ausschliessen.
+<sup>3</sup> Bei der Bemessung der Sanktion berücksichtigt die PostCom insbesondere die Schwere des Verstosses und die finanziellen Verhältnisse der Anbieterin.
 
-4 Bei
+###### Art. 26 Amtshilfe
 
-der Organisation ihres Unternehmens trägt sie den Anliegen der Kantone
-Rechnung.
+<sup>1</sup> Die PostCom sowie weitere mit dem Vollzug dieses Gesetzes betraute Behörden übermitteln anderen Behörden des Bundes und der Kantone diejenigen Daten, die diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. Dazu gehören auch die in Verwaltungs- oder Verwaltungsstrafverfahren beschafften besonders schützenswerten Personendaten sowie Persönlichkeitsprofile.
 
-3. Abschnitt: Finanzierung der Grundversorgung
-Art. 18
+<sup>2</sup>
 
-Reservierter Dienst
+Unter Vorbehalt anders lautender internationaler Vereinbarungen darf die PostCom ausländischen Aufsichtsbehörden im Postbereich Daten, einschliesslich in Verwaltungs- oder Verwaltungsstrafverfahren beschaffter besonders schützenswerter Personendaten und Persönlichkeitsprofile, nur übermitteln, sofern diese Behörden:
 
-1 Die Post hat das ausschliessliche Recht, Briefe bis 50 Gramm zu befördern (reser-
+- a. die Daten ausschliesslich zur Ausübung der Aufsicht über Anbieterinnen von Postdiensten und zur Marktbeobachtung verwenden;
+- b. an das Amts- oder Berufsgeheimnis gebunden sind;
+- c. die Daten nur mit vorgängiger Zustimmung der PostCom an Behörden und Organe weiterleiten, die mit im öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind, es sei denn es liege eine generelle Ermächtigung in einem Staatsvertrag vor.
 
-vierter Dienst).
-2 Vom reservierten Dienst ausgenommen sind:
+<sup>3</sup> Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der PostCom mitzuwirken und die notwendigen Unterlagen zur Verfügung zu stellen. Dazu gehören auch die in Verwaltungs- oder Verwaltungsstrafverfahren beschafften besonders schützenswerten Personendaten und Persönlichkeitsprofile.
 
-a.
-
-Briefe, für die das Zweieinhalbfache des Preises der Post für Briefe der
-schnellsten Kategorie der ersten Gewichts- und Formatstufe bezahlt wird;
-und
-
-b.
-
-abgehende Briefe im internationalen Verkehr.
-
-3 Die Post legt die Preise für Briefe des reservierten Dienstes im Inland distanzun-
-
-abhängig, kostendeckend, angemessen und nach einheitlichen Grundsätzen fest; sie
-kann mit Absendern von Massensendungen Preise vereinbaren, die sich vorwiegend
-nach den entstehenden Kosten richten. Der Bundesrat legt Preisobergrenzen fest. Er
-richtet sich dabei nach den Entwicklungen des Marktes.
-Art. 19
-
-Finanzierung, Quersubventionierung und Rechnungslegung
-
-1 Die Post darf die Erträge aus dem reservierten Dienst nur zur Deckung der Kosten
-
-aus der Grundversorgung nach den Artikeln 13–17 und den Artikeln 32 und 33
-verwenden, hingegen nicht zur Verbilligung von Dienstleistungen ausserhalb der
-beiden Grundversorgungsaufträge (Quersubventionierungsverbot).
-2 Sie muss ihr Rechnungswesen so ausgestalten, dass Kosten und Erlöse der einzel-
-
-nen Dienstleistungen ausgewiesen werden können.
-3 Die Post weist jährlich die Einhaltung von Absatz 1 nach. Die PostCom kann auf
-
-Anzeige hin oder von Amtes wegen die Post verpflichten, den Nachweis im Einzelfall zu erbringen.
-4 Der Bundesrat regelt die Einzelheiten und überträgt der PostCom den Erlass der
-
-notwendigen administrativen und technischen Vorschriften.
-
-7
-
-783.0
-
-Post
-
-4. Abschnitt: Die Postkommission
-Art. 20
-
-Organisation
-
-1 Der Bundesrat wählt die aus fünf bis sieben Mitgliedern bestehende PostCom und
-
-bezeichnet die Präsidentin oder den Präsidenten sowie die Vizepräsidentin oder den
-Vizepräsidenten. Die Mitglieder müssen unabhängige Sachverständige sein; sie
-dürfen weder Organen von juristischen Personen angehören, die Tätigkeiten im
-Bereich des Postmarktes ausüben, noch in einem Dienstleistungsverhältnis zu solchen juristischen Personen stehen.
-2 Die PostCom ist unabhängig und untersteht in ihren Entscheiden keinen Weisun-
-
-gen des Bundesrates oder von Verwaltungsbehörden.
-3 Sie erlässt ein Reglement über ihre Organisation und Geschäftsführung und unter-
-
-breitet es dem Bundesrat zur Genehmigung.
-4 Sie erlässt strategische Ziele und unterbreitet diese dem Bundesrat zur Kenntnis.
-
-Art. 21
-
-Fachsekretariat
-
-1 Die PostCom verfügt über ein Fachsekretariat. Dieses bereitet die Geschäfte der
-
-PostCom vor, führt die Untersuchungen durch und erlässt die notwendigen verfahrensleitenden Verfügungen in Absprache mit dem Präsidium. Es stellt der PostCom
-Antrag und vollzieht ihre Entscheide. Es verkehrt mit Beteiligten, Dritten und
-Behörden direkt.
-2 Der
-
-Bundesrat kann dem Fachsekretariat im Bereich der Marktaufsicht, des
-Zugangs nach den Artikeln 6 und 7, der Grundversorgung und der Rechnungslegung
-weitere Aufgaben übertragen.
-Art. 22
-
-Aufgaben
-
-1 Die PostCom trifft die Entscheide und erlässt die Verfügungen, die nach diesem
-
-Gesetz und den Ausführungsbestimmungen in ihrer Kompetenz liegen.
-2 Sie hat folgende Aufgaben:
-
-8
-
-a.
-
-Sie registriert die Anbieterinnen (Art. 4 Abs. 1);
-
-b.
-
-Sie überwacht, ob die branchenüblichen Arbeitsbedingungen eingehalten
-werden und ob Verhandlungen über einen Gesamtarbeitsvertrag geführt
-werden. (Art. 4 Abs. 3 Bst. b und c).
-
-c.
-
-Sie entscheidet bei Streitigkeiten über den Zugang zu Postfachanlagen und
-über das Bearbeiten von Adressdaten (Art. 6 und 7).
-
-d.
-
-Sie überwacht die Einhaltung der Informations- und Auskunftspflichten
-(Art. 9 und 23).
-
-e.
-
-Sie beaufsichtigt die Einhaltung des gesetzlichen Auftrages zur Grundversorgung (Art. 13–17).
-
-783.0
-
-Postgesetz
-
-f.
-
-Sie macht Empfehlungen im Falle von geplanten Schliessungen und Verlegungen bedienter Zugangspunkte (Art. 14 Abs. 6).
-
-g.
-
-Sie stellt die Qualitätsprüfung der Grundversorgung mit Postdiensten sicher
-(Art. 15).
-
-h.
-
-Sie überwacht die Einhaltung der rechtlichen Vorgaben zu den Preisen in der
-Grundversorgung (Art. 92 Abs. 2 zweiter Satz der Bundesverfassung sowie
-Art. 16 Abs. 2 und 18 Abs. 3).
-
-i.
-
-Sie überwacht die Einhaltung des Quersubventionierungsverbotes (Art. 19).
-
-j.
-
-Sie sorgt für die Einrichtung der Schlichtungsstelle (Art. 29).
-
-k.
-
-Sie verfolgt und beurteilt Übertretungen (Art. 31).
-
-l.
-
-Sie beobachtet die Entwicklungen des Postmarktes im Hinblick auf eine
-vielfältige, preiswerte und qualitativ hochstehende Versorgung aller Landesteile.
-
-m. Sie schlägt dem Bundesrat gegebenenfalls geeignete Massnahmen zur
-Sicherstellung der Grundversorgung vor.
-3 Sie orientiert die Öffentlichkeit über ihre Tätigkeit und unterbreitet dem Bundesrat
-
-jährlich einen Tätigkeitsbericht.
-Art. 23
-
-Auskunftspflichten
-
-1 Wer diesem Gesetz unterstellt ist, muss der PostCom und dem Fachsekretariat die
-
-Auskünfte erteilen, die diese für die Erfüllung ihrer Aufgaben benötigen.
-2 Die Anbieterinnen von Postdiensten müssen der PostCom und dem Fachsekretariat
-
-jährlich die Unterlagen einreichen, die erforderlich sind, um die Erfüllung der
-gesetzlichen Anforderungen zu überprüfen und eine Statistik über Postdienste zu
-erstellen.
-3 Die Post muss der PostCom und dem Fachsekretariat insbesondere diejenigen
-
-Auskünfte erteilen, die für die Prüfung der Einhaltung des gesetzlichen Grundversorgungsauftrages und der Qualitätsvorgaben sowie für die Überwachung der Einhaltung des Quersubventionierungsverbotes nach Artikel 19 notwendig sind.
-Art. 24
-
-Aufsicht und Massnahmen
-
-1 Die PostCom wacht im Rahmen ihrer Aufgaben darüber, dass das internationale
-
-Recht, dieses Gesetz und die Ausführungsbestimmungen eingehalten werden.
-2 Stellt sie eine Rechtsverletzung fest, so kann sie:
-
-a.
-
-von der für die Verletzung verantwortlichen Anbieterin von Postdiensten
-verlangen, den Mangel zu beheben oder Massnahmen zu treffen, damit die
-Verletzung sich nicht wiederholt;
-
-b.
-
-die Feststellung der Verletzung in geeigneter Form veröffentlichen;
-
-c.
-
-die notwendigen Massnahmen für die Erfüllung des gesetzlichen Grundversorgungsauftrages anordnen;
-9
-
-783.0
-
-Post
-
-d.
-
-die Tätigkeit der für die Verletzung verantwortlichen Anbieterin durch Auflagen ergänzen, einschränken, suspendieren oder ganz verbieten;
-
-e.
-
-die Gewinne, die bei der Rechtsverletzung erzielt worden sind, einziehen.
-
-3 In Fällen nach Absatz 2 Buchstabe a muss die für die Verletzung verantwortliche
-
-Anbieterin der PostCom mitteilen, was sie unternommen hat.
-Art. 25
-
-Verwaltungssanktionen
-
-1 Verstösst
-
-eine Anbieterin gegen dieses Gesetz, die Ausführungsbestimmungen
-oder eine rechtskräftige Verfügung gestützt auf dieses Gesetz, so kann sie mit einem
-Betrag von bis zu 10 Prozent des in den letzten drei Geschäftsjahren durchschnittlich
-in der Schweiz mit Postdiensten erzielten Umsatzes belastet werden.
-
-2 Verstösse werden von der PostCom untersucht und beurteilt. Das Verfahren richtet
-
-sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 19687.
-3 Bei der Bemessung der Sanktion berücksichtigt die PostCom insbesondere die
-
-Schwere des Verstosses und die finanziellen Verhältnisse der Anbieterin.
-Art. 26
-
-Amtshilfe
-
-1 Die PostCom sowie weitere mit dem Vollzug dieses Gesetzes betraute Behörden
-
-übermitteln anderen Behörden des Bundes und der Kantone diejenigen Daten, die
-diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. Dazu gehören auch die
-in Verwaltungs- oder Verwaltungsstrafverfahren beschafften besonders schützenswerten Personendaten sowie Persönlichkeitsprofile.
-2 Unter Vorbehalt anders lautender internationaler Vereinbarungen darf die PostCom
-
-ausländischen Aufsichtsbehörden im Postbereich Daten, einschliesslich in Verwaltungs- oder Verwaltungsstrafverfahren beschaffter besonders schützenswerter Personendaten und Persönlichkeitsprofile, nur übermitteln, sofern diese Behörden:
-a.
-
-die Daten ausschliesslich zur Ausübung der Aufsicht über Anbieterinnen
-von Postdiensten und zur Marktbeobachtung verwenden;
-
-b.
-
-an das Amts- oder Berufsgeheimnis gebunden sind;
-
-c.
-
-die Daten nur mit vorgängiger Zustimmung der PostCom an Behörden und
-Organe weiterleiten, die mit im öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind, es sei denn es liege eine generelle Ermächtigung in
-einem Staatsvertrag vor.
-
-3 Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der
-
-PostCom mitzuwirken und die notwendigen Unterlagen zur Verfügung zu stellen.
-Dazu gehören auch die in Verwaltungs- oder Verwaltungsstrafverfahren beschafften
-besonders schützenswerten Personendaten und Persönlichkeitsprofile.
-
-7
-
-10
-
-SR 172.021
-
-783.0
-
-Postgesetz
-
-Art. 27
-
-Geschäfts- und Berufsgeheimnis
+###### Art. 27 Geschäfts- und Berufsgeheimnis
 
 Die PostCom darf keine Geschäfts- und Berufsgeheimnisse preisgeben.
-Art. 28
 
-Bearbeitung von Personendaten
+###### Art. 28 Bearbeitung von Personendaten
 
-Die PostCom sowie die Schlichtungsstelle dürfen zur Erfüllung ihrer gesetzlichen
-Aufgaben Persönlichkeitsprofile und Personendaten, einschliesslich besonders
-schützenswerter Personendaten, über strafrechtliche Verfolgungen und Sanktionen
-bearbeiten.
+Die PostCom sowie die Schlichtungsstelle dürfen zur Erfüllung ihrer gesetzlichen Aufgaben Persönlichkeitsprofile und Personendaten, einschliesslich besonders schützenswerter Personendaten, über strafrechtliche Verfolgungen und Sanktionen bearbeiten.
 
-5. Abschnitt: Schlichtungsstelle
-Art. 29
-1 Die PostCom richtet eine Schlichtungsstelle ein oder beauftragt Dritte damit.
-2 Bei Streitigkeiten zwischen Kundinnen oder Kunden und Anbieterinnen von Post-
+## 5. Abschnitt: Schlichtungsstelle
 
-diensten kann jede Partei die Schlichtungsstelle anrufen.
-3 Wer die Schlichtungsstelle anruft, zahlt eine Behandlungsgebühr. Die Anbieterin
+###### Art. 29
 
-von Postdiensten trägt die Verfahrenskosten abzüglich der Behandlungsgebühr.
-Erfolgt der Schlichtungsentscheid zugunsten der Kundin oder des Kunden, erhält sie
-oder er die Behandlungsgebühr von der Anbieterin von Postdiensten zurückerstattet.
-4 Die Parteien sind durch den Schlichtungsentscheid nicht gebunden.
+<sup>1</sup> Die PostCom richtet eine Schlichtungsstelle ein oder beauftragt Dritte damit.
 
-6. Abschnitt: Gebühren und Aufsichtsabgaben
-Art. 30
-1 Die PostCom erhebt kostendeckende Verwaltungsgebühren für ihre Verfügungen
+<sup>2</sup> Bei Streitigkeiten zwischen Kundinnen oder Kunden und Anbieterinnen von Postdiensten kann jede Partei die Schlichtungsstelle anrufen.
 
-und Dienstleistungen. Zudem erhebt sie von den Beaufsichtigten jährlich eine Abgabe für die Aufsichtskosten, die durch die Gebühren nicht gedeckt sind.
-2 Die Aufsichtsabgabe wird aufgrund der Aufsichtskosten des Vorjahres erhoben.
+<sup>3</sup> Wer die Schlichtungsstelle anruft, zahlt eine Behandlungsgebühr. Die Anbieterin von Postdiensten trägt die Verfahrenskosten abzüglich der Behandlungsgebühr. Erfolgt der Schlichtungsentscheid zugunsten der Kundin oder des Kunden, erhält sie oder er die Behandlungsgebühr von der Anbieterin von Postdiensten zurückerstattet.
 
-Deren Bemessung richtet sich nach dem Umfang der erbrachten Postdienste, insbesondere nach der Anzahl Postsendungen.
-3 Der
+<sup>4</sup> Die Parteien sind durch den Schlichtungsentscheid nicht gebunden.
 
-Bundesrat regelt die Einzelheiten. Er kann die Festlegung von Gebühren
-untergeordneter Bedeutung der zuständigen Behörde übertragen.
+## 6. Abschnitt: Gebühren und Aufsichtsabgaben
 
-7. Abschnitt: Übertretungen
-Art. 31
-1 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
+###### Art. 30
 
-a.
+<sup>1</sup> Die PostCom erhebt kostendeckende Verwaltungsgebühren für ihre Verfügungen und Dienstleistungen. Zudem erhebt sie von den Beaufsichtigten jährlich eine Abgabe für die Aufsichtskosten, die durch die Gebühren nicht gedeckt sind.
 
-die Meldepflicht nach Artikel 4 Absatz 1 verletzt;
-11
+<sup>2</sup> Die Aufsichtsabgabe wird aufgrund der Aufsichtskosten des Vorjahres erhoben. Deren Bemessung richtet sich nach dem Umfang der erbrachten Postdienste, insbesondere nach der Anzahl Postsendungen.
 
-783.0
-b.
+<sup>3</sup> Der Bundesrat regelt die Einzelheiten. Er kann die Festlegung von Gebühren untergeordneter Bedeutung der zuständigen Behörde übertragen.
 
-Post
+## 7. Abschnitt: Übertretungen
 
-Postsendungen im Bereich des reservierten Dienstes unbefugt befördert.
+###### Art. 31
 
-2 Wird die Tat fahrlässig begangen, so beträgt die Busse bis zu 20 000 Franken.
-3 Der Bundesrat kann Widerhandlungen gegen die Ausführungsvorschriften mit
-Busse bis zu 10 000 Franken bedrohen.
-4 Die Übertretungen werden von der PostCom nach den Bestimmungen des Verwal-
+<sup>1</sup>
 
-tungsstrafrechtsgesetzes vom 22. März 19748 verfolgt und beurteilt.
+Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
-3. Kapitel:
-Grundversorgung mit Dienstleistungen des Zahlungsverkehrs
-Art. 32
+- a. die Meldepflicht nach Artikel 4 Absatz 1 verletzt;
+- b. Postsendungen im Bereich des reservierten Dienstes unbefugt befördert.
 
-Grundversorgung
+<sup>2</sup> Wird die Tat fahrlässig begangen, so beträgt die Busse bis zu 20 000 Franken.
 
-1 Die Post stellt eine landesweite Grundversorgung mit Dienstleistungen des Zah-
+<sup>3</sup> Der Bundesrat kann Widerhandlungen gegen die Ausführungsvorschriften mit Busse bis zu 10 000 Franken bedrohen.
 
-lungsverkehrs sicher.
-2 Sie umschreibt im Rahmen der Vorgaben des Bundesrats in ihren allgemeinen
+<sup>4</sup> Die Übertretungen werden von der PostCom nach den Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^8] verfolgt und beurteilt.
 
-Geschäftsbedingungen, welche Dienstleistungen sie aus Gründen der Gefahrenabwehr oder des Schutzes berechtigter Interessen nicht oder nur unter bestimmten
-Voraussetzungen erbringt.
-3 Die Dienstleistungen müssen für alle Bevölkerungsgruppen in allen Regionen in
+# 3. Kapitel: Grundversorgung mit Dienstleistungen des Zahlungsverkehrs
 
-angemessener Weise zugänglich sein. Bei der Ausgestaltung des Zugangs richtet
-sich die Post nach den Bedürfnissen der Bevölkerung. Für Menschen mit Behinderungen stellt die Post den barrierefreien Zugang zum elektronischen Zahlungsverkehr sicher.
-4 Der Bundesrat bestimmt diese Dienstleistungen im Einzelnen und legt die Vorga-
+###### Art. 32 Grundversorgung
 
-ben zum Zugang nach Rücksprache mit den Kantonen und Gemeinden fest.
-Art. 33
+<sup>1</sup> Die Post stellt eine landesweite Grundversorgung mit Dienstleistungen des Zahlungsverkehrs sicher.
 
-Berichterstattung
+<sup>2</sup> Sie umschreibt im Rahmen der Vorgaben des Bundesrats in ihren allgemeinen Geschäftsbedingungen, welche Dienstleistungen sie aus Gründen der Gefahrenabwehr oder des Schutzes berechtigter Interessen nicht oder nur unter bestimmten Voraussetzungen erbringt.
+
+<sup>3</sup> Die Dienstleistungen müssen für alle Bevölkerungsgruppen in allen Regionen in angemessener Weise zugänglich sein. Bei der Ausgestaltung des Zugangs richtet sich die Post nach den Bedürfnissen der Bevölkerung. Für Menschen mit Behinderungen stellt die Post den barrierefreien Zugang zum elektronischen Zahlungsverkehr sicher.
+
+<sup>4</sup> Der Bundesrat bestimmt diese Dienstleistungen im Einzelnen und legt die Vorgaben zum Zugang nach Rücksprache mit den Kantonen und Gemeinden fest.
+
+###### Art. 33 Berichterstattung
 
 Die Post erstattet dem Bundesrat periodisch Bericht über die Einhaltung der gesetzlichen Verpflichtungen.
 
-4. Kapitel: Schlussbestimmungen
-Art. 34
+# 4. Kapitel: Schlussbestimmungen
 
-Vollzug
+###### Art. 34 Vollzug
 
-1 Der Bundesrat vollzieht dieses Gesetz.
-2 Er kann den Erlass der notwendigen administrativen und technischen Vorschriften
+<sup>1</sup> Der Bundesrat vollzieht dieses Gesetz.
 
-der zuständigen Behörde übertragen.
+<sup>2</sup> Er kann den Erlass der notwendigen administrativen und technischen Vorschriften der zuständigen Behörde übertragen.
 
-8
+###### Art. 35 Evaluation und Berichterstattung
 
-12
+<sup>1</sup> Der Bundesrat evaluiert die Auswirkungen der Marktöffnung bis 50 g in der Schweiz und der vollständigen Marktöffnung in Europa.
 
-SR 313.0
+<sup>2</sup> Er unterbreitet der Bundesversammlung bis spätestens drei Jahre nach Inkrafttreten dieses Gesetzes einen Bericht mit Vorschlägen für das weitere Vorgehen.
 
-783.0
+###### Art. 36 Internationale Vereinbarungen
 
-Postgesetz
+<sup>1</sup> Der Bundesrat kann internationale Vereinbarungen abschliessen, die in den Anwendungsbereich dieses Gesetzes fallen.
 
-Art. 35
+<sup>2</sup>
 
-Evaluation und Berichterstattung
+Für Vereinbarungen technischen und administrativen Inhalts kann er die Befugnis zum Abschluss übertragen auf:
 
-1 Der
+- a. die zuständige Behörde; oder
+- b. eine von ihm zu bezeichnende Anbieterin von Grundversorgungsdiensten, soweit es um den Bereich der Grundversorgung mit Postdiensten sowie mit Dienstleistungen des Zahlungsverkehrs geht.
 
-Bundesrat evaluiert die Auswirkungen der Marktöffnung bis 50 g in der
-Schweiz und der vollständigen Marktöffnung in Europa.
+<sup>3</sup> Der Bundesrat kann eine Anbieterin von Grundversorgungsdiensten beauftragen, die schweizerischen Interessen in internationalen Organisationen des Postwesens oder des Zahlungsverkehrs sowie in deren Gremien zu vertreten.
 
-2 Er unterbreitet der Bundesversammlung bis spätestens drei Jahre nach Inkrafttreten
+###### Art. 37 Altrechtliche Konzessionen
 
-dieses Gesetzes einen Bericht mit Vorschlägen für das weitere Vorgehen.
-Art. 36
+<sup>1</sup> Konzessionen, welche der Bundesrat gestützt auf Artikel 5 des Postgesetzes vom 30. April 1997[^9] erteilt hat, bleiben bis zum Ablauf ihrer Dauer gültig.
 
-Internationale Vereinbarungen
+<sup>2</sup> Die Vorschriften dieses Gesetzes sind auf altrechtliche Konzessionen anwendbar, soweit sie ihnen nicht widersprechen.
 
-1 Der Bundesrat kann internationale Vereinbarungen abschliessen, die in den An-
+###### Art. 38 Hängige Verfahren
 
-wendungsbereich dieses Gesetzes fallen.
-2 Für Vereinbarungen technischen und administrativen Inhalts kann er die Befugnis
+Die zum Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Verfahren werden nach neuem Recht beurteilt.
 
-zum Abschluss übertragen auf:
-a.
-
-die zuständige Behörde; oder
-
-b.
-
-eine von ihm zu bezeichnende Anbieterin von Grundversorgungsdiensten,
-soweit es um den Bereich der Grundversorgung mit Postdiensten sowie mit
-Dienstleistungen des Zahlungsverkehrs geht.
-
-3 Der Bundesrat kann eine Anbieterin von Grundversorgungsdiensten beauftragen,
-
-die schweizerischen Interessen in internationalen Organisationen des Postwesens
-oder des Zahlungsverkehrs sowie in deren Gremien zu vertreten.
-Art. 37
-
-Altrechtliche Konzessionen
-
-1 Konzessionen, welche der Bundesrat gestützt auf Artikel 5 des Postgesetzes vom
-
-30. April 19979 erteilt hat, bleiben bis zum Ablauf ihrer Dauer gültig.
-2 Die Vorschriften dieses Gesetzes sind auf altrechtliche Konzessionen anwendbar,
-
-soweit sie ihnen nicht widersprechen.
-Art. 38
-
-Hängige Verfahren
-
-Die zum Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Verfahren werden
-nach neuem Recht beurteilt.
-Art. 39
-
-Aufhebung und Änderung bisherigen Rechts
+###### Art. 39 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
-Art. 40
 
-Koordinationsbestimmung
+###### Art. 40 Koordinationsbestimmung
 
 Die Koordinationsbestimmung findet sich im Anhang Ziffer II Ziffer 5.
 
-9
+###### Art. 41 Referendum und Inkrafttreten
 
-[AS 1997 2452, 2003 4297]
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-13
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-783.0
-Art. 41
+Datum des Inkrafttretens: 1. Oktober 2012[^10]<br>Artikel 16 Absatz 7 tritt rückwirkend per 1. Januar 2012 in Kraft.
 
-Post
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Oktober 201210
-Artikel 16 Absatz 7 tritt rückwirkend per 1. Januar 2012 in Kraft.
-
-10
-
-14
-
-BRB vom 29. Aug. 2012
-
-Postgesetz
-
-783.0
 Anhang
+
 (Art. 39)
 
-Aufhebung und Änderung bisherigen Rechts
+# Aufhebung und Änderung bisherigen Rechts
+
 I
-Das Postgesetz vom 30. April 199711 wird aufgehoben.
+
+Das Postgesetz vom 30. April 1997[^11] wird aufgehoben.
+
 II
+
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…12
 
-11
-12
+…[^12]
 
-[AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85,
-2007 5645]
-Die Änderungen können unter AS 2012 4993 konsultiert werden.
-
-15
-
-783.0
-
-16
-
-Post
+[^1]: SR 101
+[^2]: BBl 2009 5181
+[^3]: SR 431.02
+[^4]: SR 510.10
+[^5]: SR 942.20
+[^6]: Abs. in Kraft seit 1. Jan. 2012.
+[^7]: SR 172.021
+[^8]: SR 313.0
+[^9]: [AS 1997 2452, 2003 4297]
+[^10]: BRB vom 29. Aug. 2012
+[^11]: [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85, 2007 5645]
+[^12]: Die Änderungen können unter AS 2012 4993 konsultiert werden.
