@@ -3,211 +3,96 @@ jurisdiction: "GR"
 number: "170.700"
 title: "Verordnung über die Deckung des Bürobedarfs in der kantonalen Verwaltung"
 lang: "rm"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/49689/rm"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/263104/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9390"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-170.700
+Ordinaziun davart il provediment da material da biro tar l'administraziun chantunala
 
-Ordinaziun per cuvrir ils custs per material da biro
-en l'administraziun chantunala
-sa basond sin l'art. 1 al. 1 da l'urden da gestiun per la regenza 1)
-relaschada da la regenza ils 28 d'avrigl 1997
+dals 28-08-2012 (versiun dals 01-10-2012)
 
-I.
+sa basond sin l'art. 45 al. 1 da la constituziun chantunala[^1]
 
-Disposiziuns generalas
+relaschada da la regenza ils 28 d'avust 2012
 
-Art. 1
-1
-Questa ordinaziun regla la cuvrida dals custs per material da biro en l'ad- Intent
-ministraziun chantunala.
-2
-Al material da biro appartegnan cunzunt stampats, scrittiras stampadas,
-artitgels da biro, material da diever per l'instrucziun en scola, maschinas
-da biro ed apparats da copiar inclusiv il mantegniment.
-Art. 2
-1
-Questa ordinaziun vala per la cuvrida dals custs per material da biro da Champ
-la regenza, da la chanzlia chantunala, dals departaments, dals posts da ser- d'applicaziun
-vetsch e dals instituts dependents.
-2
-Ella vegn applitgada confurm al senn tar ulteriuras acquistadras e tar ulteriurs acquistaders sco las dretgiras chantunalas ed autras instituziuns e
-persunas che stattan en ina relaziun cun il chantun.
+# 1. Disposiziuns generalas
 
-II.
+###### Art. 1 Object e champ d'applicaziun
 
-Princips administrativs
+<sup>1</sup> Questa ordinaziun regla il provediment da material da biro tar l'administraziun chantunala.
 
-Art. 3
-1
-Il material da biro sto vegnir acquistà e duvrà tenor ils princips da la Rentabilitad
-spargnusadad e da la rentabilitad.
-2
-Ils custs totals per il material da biro da l'administraziun chantunala ston
-vegnir sbassads permanentamain e realmain per almain 10 pertschient.
-3 2)
-La grondezza da referiment per sbassar ils custs è la media da las
-bilantschas dals onns 1993, 1994, 1995 e 1996. Ella vegn mintgamai
-adattada a la chareschia.
+<sup>2</sup> Ella vegn applitgada confurm al senn per ulteriuras acquistadras e per ulteriurs acquistaders sco las dretgiras chantunalas ed autras instituziuns e persunas che han ina relaziun cun il chantun.
 
-1) ussa art. 1 al. 1 da la lescha davart l'organisaziun da la regenza e da l'admini-
+<sup>3</sup> Il material da biro cumpiglia cunzunt artitgels da biro, material da diever per l'instrucziun en scola, maschinas da biro ed apparats da copiar inclusiv il mantegniment sco er stampats.
 
-straziun (LORA), DG 170.300
-2) versiun tenor CR dals 25 da settember 2001
+# 2. Princips administrativs
 
-1-7-2008
+###### Art. 2 Acquisiziun e diever
 
-1
+<sup>1</sup> Il material da biro sto vegnir acquistà e duvrà tenor ils princips da la spargnusadad, da la rentabilitad e da l'ecologia.
 
-170.700
+###### Art. 3 Responsabladad dals custs
 
-Responsabladad
-dals custs
+<sup>1</sup> La responsabladad dals custs per il provediment da material da biro è chaussa dals posts da servetsch.
 
-Material da biro en l'administraziun chantunala
+<sup>2</sup> Mintga post da servetsch maina in agen conto da quint.
 
-Art. 4
-1
-La responsabladad dals custs per cuvrir ils custs dal material da biro è
-tar ils posts da servetsch.
-2
-Mintga post da servetsch maina in agen conto da quint.
-3
-Per singuls secturs e per singulas prestaziuns, sco oravant tut per il mantegniment, po vegnir endrizzà in conto collectiv tar la centrala chantunala
-per stampats e material.
-4 1)
-L'administraziun da finanzas s'engascha cun dar instrucziuns areguard
-il preventiv, per che la finamira da sbassar ils custs tenor l'artitgel 3
-vegnia observada dals posts da servetsch tar la budgetaziun.
-Art.
+###### Art. 4 Concepziun da stampats
 
-Concepziun da
-stampats e da
-scrittiras stampadas
+<sup>1</sup> Per la concepuziun da stampats applitgescha l'administraziun chantunala in maletg unitar («corporate design»).
 
-Acquisiziun
+<sup>2</sup> Standardisads vegnan cunzunt stampats da massa sco cuvertas en furma da cuvertas unitaras, cartas da visita, etichettas d'adressas, formulars e broschuras.
 
-1
+<sup>3</sup> Al maletg unitar appartegna il diever cuminaivel da las designaziuns tudestgas, rumantschas e talianas.
 
-nistraziun chantunala per in maletg unitar.
-Standardisads vegnan cunzunt stampats en grond dumber sco cuvertas,
-palpiri da brevs, formulars e broschuras.
-3
-Per il maletg unitar ston vegnir duvradas communablamain denominaziuns tudestgas, rumantschas e talianas.
-4 3)
-La concepziun en detagl vegn fixada da la centrala chantunala per
-stampats e material.
-2
+<sup>4</sup> La concepziun en il cas singul vegn prescritta da la centrala per stampats e material en ina directiva davart il «corporate design».
 
-Art. 6
-Tar l'acquisiziun da material da biro vegn da princip resguardada
-l'offerta la pli favuraivla.
-2
-En mintga cas sto vegnir pretendida in'offerta da la centrala chantunala
-per stampats e material.
-3
-Sch'ils products giavischads e sche las prestaziuns giavischadas na vegnan betg offridas u na vegnan betg offridas il pli favuraivel da la centrala
-chantunala per stampats e material, po l'acquistadra u l'acquistader cumprar sin il martgà liber.
-1
+<sup>5</sup> Responsabels per observar las prescripziuns tenor la directiva davart il «corporate design» èn ils posts da servetsch.
 
-III.
+###### Art. 5 Acquisiziun
 
-Integraziun
+<sup>1</sup> Tar l'acquisiziun da material da biro vegn da princip resguardada l'offerta la pli favuraivla.
 
-5
+<sup>2</sup> En mintga cas sto vegnir pretendida in'offerta da la centrala per stampats e material.
 
-2)Tar la concepziun da stampats e da scrittiras stampadas guarda l'admi-
+<sup>3</sup> Sche la centrala per stampats e material n'offrescha betg ils products e las prestaziuns giavischadas u sche sia offerta n'è betg la pli favuraivla, po l'acquistadra u l'acquistader cumprar ils products u las prestaziuns sin il martgà liber.
 
-Organisaziun da la centrala chantunala per stampats e
-material
+# 3. Organisaziun da la centrala per stampats e material
 
-Art. 7
-La centrala chantunala per stampats e material è ina partiziun da la chanzlia chantunala.
-1) integraziun tenor CR dals 25 da settember 2001
-2) versiun tenor CR dals 25 da settember 2001
-3) integraziun tenor CR dals 25 da settember 2001
+###### Art. 6 Incumbensas
 
-2
+<sup>1</sup> La centrala per stampats e material sustegna l'acquisiziun da material da biro tar l'administraziun chantunala.
 
-1-7-2008
+<sup>2</sup> Ella metta a disposiziun ina butia online, nua che tut il material da biro vegn empustà.
 
-Material da biro en l'administraziun chantunala
+<sup>3</sup> L'intermediaziun d'incaricas da stampa e l'organisaziun dals fatgs da copiar èn concepidas sco andaments standardisads.
 
-170.700
+###### Art. 7 Surdada d'incumbensas
 
-Art. 8
-1
-La centrala chantunala per stampats e material ademplescha la funcziun Incumbensas
-d'in center da cumpra e da cussegliaziun per l'administraziun chantunala.
-2
-Ella offrescha products e prestaziuns d'auta qualitad per pretschs
-favuraivels, e quai ubain sezza ubain cun intermediar incumbensas a
-terzas persunas.
-3
-Sia offerta cuvra il basegn fundamental da l'administraziun chantunala.
-Art. 9
-1
-La centrala chantunala per stampats e material sto cuntanscher in Finamira da
-rendita
-gudogn tenor il quint da manaschi intern.
-2
-Il gudogn va al chantun.
-Art. 10
-1
-Il quint da manaschi intern da la centrala chantunala per stampats e ma- Quint integral
-dals custs
-terial è in quint integral dals custs.
-2
-Custs che resultan tras incumbensas da l'administraziun, che na sa laschan dentant betg metter a quint cun prestaziuns e cun products, vegnan
-mess a quint a l'incumbensadra u a l'incumbensader en moda adequata.
-Art. 11
-1
-Per la surdada d'incumbensas tras la centrala chantunala per stampats e Surdada
-d'incumbensas
-material valan las disposiziuns dal dretg da submissiun.
-2
-Cun definir incumbensas collectivas ed annualas ston vegnir publitgadas
-uffizialmain uschè bleras furniziuns e prestaziuns da servetsch sco pussaivel.
+<sup>1</sup> Per incumbensas che vegnan surdadas da la centrala per stampats e material valan las disposiziuns dal dretg da submissiun.
 
-IV.
+# 4. Disposiziuns finalas
 
-Disposiziuns finalas
+###### Art. 8 Aboliziun da relaschs
 
-Art.
+<sup>1</sup> Cun l'entrada en vigur da questa ordinaziun vegn abolida l'ordinaziun per cuvrir ils custs per material da biro en l'administraziun chantunala dals 28 d'avrigl 1997.
 
-12 1)
+###### Art. 9 Entrada en vigur
 
-Art. 13
-Cun l'entrada en vigur da questa ordinaziun èn abolidas tut las disposi- Aboliziun
-ziuns che stattan en cuntradicziun cun ella, en spezial l'ordinaziun davart da relaschs
-la centralisaziun da stampats e material tar l'administraziun chantunala
-dals 25 d'october 1937 2).
+<sup>1</sup> Questa ordinaziun entra en vigur il 1. d'october 2012.
 
-1) abolì tenor CR dals 25 da settember 2001
-2) betg en il DG
+Tabella da las modificaziuns - tenor conclus
 
-1-7-2008
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 28-08-2012 | 01-10-2012 | relasch | emprima versiun | - |
 
-3
+Tabella da las modificaziuns - tenor element
 
-170.700
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 28-08-2012 | 01-10-2012 | emprima versiun | - |
 
-Material da biro en l'administraziun chantunala
-
-Art.
-
-Entrada en vigur
-
-14 1)
-
-Art. 15
-Questa ordinaziun entra en vigur il 1. da schaner 1998.
-
-1) abolì tenor CR dals 25 da settember 2001
-
-4
-
-1-7-2008
+[^1]: DG 110.100
