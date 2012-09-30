@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.61"
 title: "Rahmenverordnung für die zweisprachigen Joint Degree Masterstudiengänge in Rechtswissenschaft der Rechts- und Kriminalwissenschaftlichen Fakultät der Universität Lausanne und der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/133612/de"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/133614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23825"
 format: "pdf"
 ---
@@ -33,16 +33,14 @@ Zürich (nachfolgend «Zürcher Fakultät» genannt). Die beiden Fakultäten wer
 den Studierenden die Möglichkeit, ihr Masterstudium gleichzeitig an
 beiden Partnerfakultäten zu absolvieren und dadurch ihre Kenntnisse
 des schweizerischen und des internationalen Rechts sowie der deutschen respektive der französischen Rechtssprache universitätsübergreifend anzuwenden und zu vertiefen.
-§ 3. 1 Die beiden Partnerfakultäten verleihen für einen erfolgreich Akademischer
-absolvierten zweisprachigen Joint Degree Masterstudiengang den aka- Grad
-demischen Grad eines «Master of Law UZH UNIL (M Law UZH
-UNIL)».
-2 Der zweisprachige Joint Degree Masterstudiengang kann entweder
-ohne oder mit einer der folgenden Spezifikationen abgelegt werden:
-– Business Law (Droit du commerce),
-– Public Law (Droit public).
+§ 3. 1 Die Rechtswissenschaftliche Fakultät der Universität Zürich Akademischer
+und die Universität Lausanne, auf Vorschlag ihrer Rechts- und Krimi- Titel
+nalwissenschaftlichen Fakultät, verleihen für einen erfolgreich absolvierten zweisprachigen Joint Degree Masterstudiengang den akademischen Titel «Master of Law der Universitäten Zürich und Lausanne».
+Die englische Übersetzung lautet «Master of Law of the Universities
+of Zurich and Lausanne», die französische «Maîtrise universitaire en
+Droit des Universités de Zurich et de Lausanne».4
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 1
 
@@ -50,6 +48,10 @@ ohne oder mit einer der folgenden Spezifikationen abgelegt werden:
 
 Joint Degree Masterstudiengänge in Rechtswissenschaft
 
+2 Der zweisprachige Joint Degree Masterstudiengang kann entweder
+ohne oder mit einer der folgenden Spezifikationen abgelegt werden:
+– Business Law (Droit du commerce),
+– Public Law (Droit public).
 3 Da es sich um einen Joint Degree Masterstudiengang handelt,
 beinhaltet das Diplom die Logos der beiden Universitäten und die
 Unterschriften beider Rektoren und beider Dekane.
@@ -87,10 +89,6 @@ Ausschuss
 mit mindestens je zwei Vertreterinnen oder Vertretern der beiden Partnerfakultäten ein, der die Studienprogramme koordiniert.
 2 Die Vertreterinnen oder Vertreter im gemeinsamen Ausschuss
 werden durch die ordentlichen Organe der Partnerfakultäten gewählt.
-3 Der gemeinsame Ausschuss nimmt insbesondere folgende Aufgaben wahr:
-– Beaufsichtigung der Studiengänge und Koordination der Studienprogramme,
-– regelmässige Information zuhanden der zuständigen Organe der
-Partnerfakultäten,
 
 2
 
@@ -98,9 +96,11 @@ Joint Degree Masterstudiengänge in Rechtswissenschaft
 
 415.415.61
 
-–
-
-Regelung der Qualitätssicherung und der Evaluation der Joint
+3 Der gemeinsame Ausschuss nimmt insbesondere folgende Aufgaben wahr:
+– Beaufsichtigung der Studiengänge und Koordination der Studienprogramme,
+– regelmässige Information zuhanden der zuständigen Organe der
+Partnerfakultäten,
+– Regelung der Qualitätssicherung und der Evaluation der Joint
 Degree Masterstudiengänge zuhanden der Fakultätsversammlungen der Partnerfakultäten,
 – Koordination des Verfahrens zur Erteilung des gemeinsamen Diploms.
 4 Er befasst sich zudem mit Fragen, die nicht in die ausschliessliche
@@ -108,6 +108,7 @@ Zuständigkeit einer der beiden Partnerfakultäten fallen und die nicht
 einem anderen Organ übertragen sind.
 5 Der Vorsitz wechselt jährlich. In den Jahren mit gerader Jahreszahl (2012, 2014 usw.) führt ein Vertreter der Zürcher Fakultät, in jenen
 mit ungerader Jahreszahl (2011, 2013 usw.) ein Vertreter der Lausanner Fakultät den Vorsitz.
+
 § 8. Jede Partnerfakultät richtet eine Koordinationsstelle ein, die Koordinationsfür die administrativen Belange sowie für die Betreuung der Teilneh- stellen
 merinnen und Teilnehmer der zweisprachigen Joint Degree Masterstudiengänge an ihrer Fakultät zuständig ist. Die Koordinationsstellen
 unterstützen zudem die Vertreterinnen oder Vertreter ihrer Fakultät
@@ -125,12 +126,8 @@ den geltenden Bestimmungen derjenigen Universität, an welcher die Studium
 Immatrikulation erfolgt, an der Universität Zürich insbesondere nach
 der Verordnung über die Zulassung zum Studium an der Universität
 Zürich3.
-2 Studierende, welche über einen an einer Schweizer Universität
-erworbenen Bachelor of Law verfügen, werden bei der Zulassung zum
-zweisprachigen Joint Degree Masterstudiengang gleich behandelt wie
-die Studierenden der eigenen Universität.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 3
 
@@ -138,6 +135,10 @@ die Studierenden der eigenen Universität.
 
 Joint Degree Masterstudiengänge in Rechtswissenschaft
 
+2 Studierende, welche über einen an einer Schweizer Universität
+erworbenen Bachelor of Law verfügen, werden bei der Zulassung zum
+zweisprachigen Joint Degree Masterstudiengang gleich behandelt wie
+die Studierenden der eigenen Universität.
 3 Die Zulassungsvoraussetzungen für andere Studierende richten
 sich nach den Bestimmungen derjenigen Universität, an welcher die
 Immatrikulation erfolgt.
@@ -175,16 +176,14 @@ angeboten:
 – Master of Law UZH UNIL (Public Law).
 3 Bei der Einschreibung wählen die Studierenden einen zweisprachigen Joint Degree Masterstudiengang gemäss Absatz 2.
 
-Sprache
-
-§ 14. Veranstaltungen und Leistungsnachweise finden an der Zürcher Fakultät vorwiegend in deutscher und englischer, an der Lausanner Fakultät vorwiegend in französischer Sprache statt.
-
 4
 
 Joint Degree Masterstudiengänge in Rechtswissenschaft
 
 415.415.61
 
+§ 14. Veranstaltungen und Leistungsnachweise finden an der Zür- Sprache
+cher Fakultät vorwiegend in deutscher und englischer, an der Lausanner Fakultät vorwiegend in französischer Sprache statt.
 § 15. 1 Für jedes Modul ist ein Leistungsnachweis zu erbringen. Leistungs2 Das Erbringen von Leistungsnachweisen und damit verbunden nachweise
 die Anzahl erlaubter Fehlversuche richten sich nach den Bestimmungen jener Partnerfakultät, welche die Leistungsnachweise durchführt.
 § 16. 1 Der Master of Law UZH UNIL wird verliehen, wenn nach StudienMassgabe der Studienordnung insgesamt 90 ECTS Credits erworben abschluss
@@ -212,7 +211,7 @@ andere Module des gleichen Wahlpflichtpools substituiert werden.
 unter Einhaltung der Anzahl zulässiger Fehlversuche durch andere
 Wahlmodule substituiert werden.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 5
 
@@ -278,8 +277,10 @@ einer Rechtsmittelbelehrung versehen zu eröffnen.
 OS 66, 547; Begründung siehe ABl 2011, 1985.
 Inkrafttreten: 1. Oktober 2011.
 3 LS 415.31.
+4 Fassung gemäss URB vom 25. Juni 2012 (OS 67, 319; ABl 2012-07-06). In
+Kraft seit 1. Oktober 2012.
 2
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 7
