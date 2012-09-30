@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.290"
 title: "Verordnung über den Vorkurs für die Zulassung zum Studium an der Pädagogischen Hochschule"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/46909/de"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/46911/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8816"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 Verordnung über den Vorkurs für die Zulassung
 zum Studium an der Pädagogischen Hochschule
 (VorkursVO) 1)
-2)Gestützt auf Art. 45 der Kantonsverfassung 3) und Art. 3 Abs. 3 des
-Gesetzes über die Pädagogische Hochschule vom 8. Dezember 2004 4)
+2)Gestützt auf Art. 45 der Kantonsverfassung 3)
 
 von der Regierung erlassen am 4. Juli 2006
 
@@ -31,75 +30,76 @@ vor.
 2
 Er vermittelt jene Allgemeinbildung, welche für ein erfolgreiches Studium an der Pädagogischen Hochschule erforderlich ist.
 Art. 2
-Der Kurs richtet sich an Inhaberinnen und Inhaber von Berufsmaturitä- Aufnahme
-Ohne
-ten, von anerkannten Fachmittelschulausweisen, von Diplomen einer drei- 1.
-Aufnahmejährigen Diplommittelschule oder einer anerkannten Handelsmittelschule prüfung
-sowie an Berufsleute mit einer abgeschlossenen dreijährigen anerkannten
-Lehre und zusätzlich mindestens dreijähriger Berufserfahrung.
-2
-Personen, deren Ausbildungsabschluss weniger als zwei Jahre zurückliegt, werden ohne Aufnahmeprüfung in den Kurs aufgenommen.
-3
-Mit den Kandidatinnen und Kandidaten führt die Pädagogische Hochschule ein Standortgespräch.
-1
-
-Art. 3
-1
-Wer die Voraussetzungen für die prüfungsfreie Aufnahme in den Kurs 2. Mit Aufnahmenicht erfüllt, hat an der Evangelischen Mittelschule Schiers eine schriftli- prüfung
-che Aufnahmeprüfung abzulegen.
+1 5)
+Die Zulassung zum Kurs setzt eine genügende schulische und sprachli- Zulassung 4)
+che Vorbildung voraus.
+2 6)
+Als Nachweis der schulischen Vorbildung dienen in der Regel die anerkannten Ausweise einer Berufsmaturität, einer Fachmittelschule, einer
+dreijährigen Diplommittelschule, einer Handelsmittelschule oder das
+eidgenössische Fähigkeitszeugnis einer beruflichen Grundbildung mit
+mindestens dreijähriger Berufserfahrung im Anschluss an die berufliche
+Grundbildung.
+3 7)
+Als Nachweis der Vorbildung in der Zweitsprache dient ein
+anerkanntes Sprachdiplom mit mindestens Niveau B1.
 
 1) Fassung gemäss RB vom 2. September 2008, am 1. September 2008 in Kraft
 
 getreten.
-2) Fassung gemäss RB vom 2. September 2008, am 1. September 2008 in Kraft
-
-getreten.
+2) Fassung gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft getreten.
 3) BR 110.100
-4) BR 427.200
+4) Fassung gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft getreten.
+5) Fassung gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft getreten.
+6) Fassung gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft getreten.
+7) Fassung gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft getreten.
 
-1.01.2009
+01.10.2012
 
 1
 
 427.290
 
+Aufnahmeprüfung 1)
+
 Vorbereitungskursverordnung
-Diese umfasst die Fächer Erstsprache, eine zweite Sprache sowie Mathematik und dauert je neunzig Minuten pro Fach. Die Prüfungsaufgaben
-richten sich nach den Vorgaben des Lehrplans für die dritte Sekundarklasse.
-3
-Die Bewertung der Prüfungsfächer erfolgt mit ganzen und halben Noten
-von 1.0 bis 6.0. Für die Zulassung zum Vorbereitungskurs ist in jeder Prüfung mindestens die Note 4.0 zu erreichen.
-2
+
+Art. 3
+1 2)
+Eine Aufnahmeprüfung ist zu bestehen, wenn die schulische Vorbildung drei oder mehr Jahre zurückliegt.
+2 3)
+Die Aufnahmeprüfung ist schriftlich und umfasst die Fächer Erstsprache und Mathematik. Sie dauert neunzig Minuten pro Fach.
+3 4)
+Die Bewertung der Prüfungsfächer erfolgt mit ganzen und halben
+Noten von 1.0 bis 6.0. Für die Zulassung zum Kurs ist in jeder Prüfung
+mindestens die Note 4.0 zu erreichen.
 
 II.
 Organisation
 
 Unterrichtsprogramm
 
-Organisation und Durchführung 1)
+Kursdauer und
+Dispensation
+
+Organisation und Durchführung 5)
 
 Art. 4
-1
-Der Kurs wird von der Evangelischen Mittelschule Schiers durchgeführt.
-Diese regelt die Details der Organisation.
+1 6)
+Die Aufnahmeprüfung und der Kurs werden von der Evangelischen
+Mittelschule Schiers durchgeführt.
 2
 Die Pädagogische Hochschule legt nach Rücksprache mit der Evangelischen Mittelschule Schiers die Anmeldetermine fest. Die Anmeldetermine
 werden veröffentlicht.
 Art. 5
-1
-Der Kurs ist modular aufgebaut und umfasst die Fächer Erstsprache,
-zweite Kantonssprache, Mathematik, Naturwissenschaften (Biologie,
-Chemie, Physik), Geistes- und Sozialwissenschaften (Geschichte, Geographie), Bildnerisches Gestalten und Musik.
+1 7)
+Der Kurs umfasst die Fächer Erstsprache, eine zweite Kantonssprache
+oder Englisch, Mathematik, Naturwissenschaften (Biologie, Chemie,
+Physik), Geistes- und Sozialwissenschaften (Geschichte, Geographie),
+Bildnerisches Gestalten und Musik.
 2
-Inhaberinnen und Inhaber eines Fachmittelschulausweises mit Berufsfeld
-Pädagogik oder eines entsprechenden Diploms einer Diplommittelschule
-sind vom Besuch der Fächer Bildnerisches Gestalten und Musik dispensiert.
+... 8)
 3
 Der Lehrplan wird von der Regierung auf Antrag des Hochschulrates genehmigt.
-
-Kursdauer und
-Dispensation
-
 Art. 6
 1
 Der Kurs dauert höchstens ein Schuljahr.
@@ -107,29 +107,40 @@ Der Kurs dauert höchstens ein Schuljahr.
 Die Evangelische Mittelschule Schiers kann Studierende vom Besuch
 des Unterrichts in einzelnen Modulen dispensieren.
 
-Kursgeld
+1) Fassung gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft getreten.
+2) Fassung gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft getreten.
+3) Fassung gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft getreten.
+4) Fassung gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft getreten.
+5) Fassung gemäss RB vom 2. September 2008, am 1. September 2008 in Kraft
 
-Art. 7
-Das Kursgeld entspricht dem jährlichen Schulgeld für die Schülerschaft
-der Bündner Kantonsschule.
-
-1) Fassung gemäss RB vom 2. September 2008, am 1. September 2008 in Kraft
+getreten.
+6) Fassung gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft getreten.
+7) Fassung gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft getreten.
+8) Aufgehoben gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft
 
 getreten.
 
 2
 
-1.01.2009
+01.10.2012
 
 Vorbereitungskursverordnung
 
-III.
-
 427.290
+
+3 1)
+
+Die Kurssprache ist Deutsch.
+
+Art. 7
+Das Kursgeld entspricht dem jährlichen Schulgeld für die Schülerschaft Kursgeld
+der Bündner Kantonsschule.
+
+III.
 
 Leistungsnachweis und Bestehensnormen
 
-Art. 8 1)
+Art. 8 2)
 1
 Am Semesterende finden in allen Fächern des Vorkurses Prüfungen statt. Prüfung
 Die einzelnen Prüfungsfächer werden mit einer auf halbe Noten gerundeten Fachnote zwischen 1 und 6 bewertet. Personen, welche vom Besuch
@@ -142,7 +153,7 @@ und –experten.
 Schülerinnen und Schüler des Vorkurses haben ein vorgegebenes Thema,
 das innerhalb eines vorgängig festgelegten Zeitraumes vorzubereiten ist,
 mündlich zu präsentieren. Die Leistungsbeurteilung der mündlichen Präsentation ergibt eine weitere Fachnote
-Art. 9 2)
+Art. 9 3)
 1
 Für die Zulassung zur Pädagogischen Hochschule ist ein nicht gerunde- Bestehensnormen
 ter Fachnotendurchschnitt von 4.0 erforderlich. Es sind höchstens drei
@@ -154,28 +165,20 @@ wiederholt werden. Prüfungen in Fächern, in denen beim ersten Versuch
 eine genügende Note erzielt wurde, müssen nicht wiederholt werden.
 Art. 10
 Der Rechtsweg richtet sich nach den Bestimmungen des Mittelschulgeset- Rechtsweg
-zes 3).
+zes 4).
 
-IV.
+1) Einfügung gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft
 
-Schlussbestimmungen
-
-Art. 11
-1
-Für den Vorbereitungskurs 2006/07 gilt der Lehrplan vom 25. April Befristete Weitergeltung des bis2002.
-herigen Lehrplans
-2
-Dieser Lehrplan tritt am 31. Juli 2007 ausser Kraft.
-
-1) Fassung gemäss RB vom 2. September 2008; am 1. September 2008 in Kraft
-
-getreten
+getreten.
 2) Fassung gemäss RB vom 2. September 2008; am 1. September 2008 in Kraft
 
 getreten
-3) BR 425.000
+3) Fassung gemäss RB vom 2. September 2008; am 1. September 2008 in Kraft
 
-1.01.2009
+getreten
+4) BR 425.000
+
+01.10.2012
 
 3
 
@@ -186,12 +189,23 @@ In-Kraft-Treten
 
 Vorbereitungskursverordnung
 
+IV.
+
+Schlussbestimmungen
+
+Art.
+
+11 1)
+
 Art. 12
 Diese Verordnung tritt am 1. August 2006 in Kraft. Sie ersetzt die Verordnung über den Vorbereitungskurs für die Zulassung zum Studium an der
-Pädagogischen Fachhochschule vom 23. April 2002 1).
+Pädagogischen Fachhochschule vom 23. April 2002 2).
 
-1) AGS 2004, 2549, 2776 und 2002, 1474
+1) Aufgehoben gemäss RB vom 16. April 2012, am 1. Oktober 2012 in Kraft
+
+getreten.
+2) AGS 2004, 2549, 2776 und 2002, 1474
 
 4
 
-1.01.2009
+01.10.2012

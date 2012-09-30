@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.290"
 title: "Verordnung über den Vorkurs für die Zulassung zum Studium an der Pädagogischen Hochschule"
 lang: "rm"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/46909/rm"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/46911/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8816"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 Ordinaziun davart il curs preliminar per
 l'admissiun al studi a la scola auta da pedagogia
 (ordinaziun davart il curs preliminar) 1)
-2)sa basond sin l'art. 45 da la constituziun chantunala 3) e sin l'art. 3 al. 3
-da la lescha davart la scola auta da pedagogia dals 8 da december 2004 4)
+2)sa basond sin l'art. 45 da la constituziun chantunala 3)
 
 relaschada da la regenza ils 4 da fanadur 2006
 
@@ -31,53 +30,52 @@ in'admissiun directa al studi, per il studi a la scola auta da pedagogia.
 El intermediescha quella furmaziun generala ch'è necessaria per absolver
 cun success il studi a la scola auta da pedagogia.
 Art. 2
-Il curs sa drizza a titularas ed a titulars da maturitads professiunalas, da Admissiun
-senza examen
-certificats d'ina scola media professiunala renconuschida, da diploms d'ina 1.
-d'admissiun
-scola media da diplom da 3 onns u d'ina scola media commerziala
-renconuschida sco er a glieud da professiun che han fatg in emprendissadi
-renconuschì da 3 onns e che han supplementarmain in'experientscha
-professiunala d'almain 3 onns.
-2
-Persunas che han fatg cun success lur certificat da scolaziun avant main
-che 2 onns vegnan admessas al curs senza in examen d'admissiun.
-3
-Cun las candidatas e cun ils candidats fa la scola auta da pedagogia in
-discurs davart la situaziun actuala.
+5)L'admissiun al curs premetta ina furmaziun preliminara ch'è suffizienta Admissiun 4)
+en quai che concerna la scola e la lingua.
+2 6)
+Sco cumprova da la furmaziun preliminara da scola servan per regla ils
+diploms renconuschids d'ina maturitad professiunala, d'ina scola media
+spezialisada, d'ina scola media da diplom da 3 onns, d'ina scola media
+commerziala u l'attestat federal da qualificaziun d'ina furmaziun
+fundamentala professiunala cun in'experientscha professiunala d'almain 3
+onns suenter la furmaziun fundamentala professiunala.
+3 7)
+Sco cumprova da la furmaziun preliminara en la segunda lingua serva
+in diplom da lingua renconuschì almain dal nivel B1.
 1
-
-Art. 3
-1
-Tgi che n'ademplescha betg las premissas per vegnir admess senza 2. cun examen
-examen d'admissiun al curs, sto far in examen d'admissiun en scrit en la d'admissiun
-scola media evangelica da Schiers.
 
 1) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. da settember
 
 2008
-2) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. da settember
-
-2008
+2) versiun tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
 3) DG 110.100
-4) DG 427.200
+4) versiun tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
+5) versiun tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
+6) versiun tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
+7) versiun tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
 
-1-1-2009
+01-10-2012
 
 1
 
 427.290
 
+Examen
+d'admissiun 1)
+
 Ordinaziun davart il curs preliminar
-2
-Quest examen cumpiglia ils roms emprima lingua, ina segunda lingua
-sco er matematica e dura mintgamai 90 minutas per rom. Las dumondas
-d'examen sa drizzan tenor las prescripziuns dal plan d'instrucziun da la
-terza classa secundara.
-3
-La valitaziun dals roms d'examen vegn fatga cun notas entiras e cun
-mesas notas dad 1.0 fin 6.0. Per l'admissiun al curs preparatoric sto vegnir
-cuntanschida en mintga examen almain la nota 4.0.
+
+Art. 3
+1 2)
+In examen d'admissiun sto vegnir fatg, sche la furmaziun preliminara
+da scola è vegnida terminada avant 3 u dapli onns.
+2 3)
+L'examen d'admissiun vegn fatg en scrit e cumpiglia ils roms emprima
+emprima lingua e matematica. El dura 90 minutas per rom.
+3 4)
+Ils roms d'examen vegnan valitads cun notas entiras e cun mesas notas
+notas dad 1.0 fin 6.0. Per l'admissiun al curs sto vegnir cuntanschida en
+mintga examen almain la nota 4.0.
 
 II.
 Organisaziun
@@ -85,64 +83,70 @@ Organisaziun
 Program
 d'instrucziun
 
-Organisaziun e realisaziun 1)
+Durada dal curs e
+dispensaziun
+
+Organisaziun e realisaziun 5)
 
 Art. 4
-1
-Il curs vegn realisà da la scola media evangelica da Schiers. Quella regla
-ils detagls da l'organisaziun.
+1 6)
+L'examen d'admissiun ed il curs vegnan realisads da la scola media
+evangelica da Schiers.
 2
 La scola auta da pedagogia fixescha ils termins d'annunzia suenter avair
 consultà la scola media evangelica da Schiers. Ils termins d'annunzia
 vegnan publitgads.
 Art. 5
-1
-Il curs ha ina structura modulara e cumpiglia ils roms emprima lingua,
-segunda lingua chantunala, matematica, scienzas natiralas (biologia,
-chemia, fisica), scienzas umanas e socialas (istorgia, geografia), furmar
-creativ, musica.
+7)Il curs cumpiglia ils roms emprima lingua, ina segunda lingua
+chantunala u englais, matematica, scienzas natiralas (biologia, chemia,
+fisica), scienzas umanas e socialas (istorgia, geografia), furmaziun
+creativa e musica.
 2
-Titularas e titulars d'in certificat d'ina scola media professiunala cun il
-champ da professiun pedagogia u d'in diplom correspundent d'ina scola
-media da diplom èn dispensadas e dispensads da frequentar ils roms
-furmar creativ e musica.
+... 8)
 3
 Sin proposta dal cussegl da la scola auta vegn il plan d'instrucziun
 approvà da la regenza.
-
-Durada dal curs e
-dispensaziun
+1
 
 Art. 6
-1
 Il curs dura maximalmain 1 onn da scola.
 2
 La scola media evangelica da Schiers po dispensar studentas e students
 da frequentar l'instrucziun en singuls moduls.
+1
 
-Daner da curs
-
-Art. 7
-Il daner da curs correspunda al daner da scola per las scolaras e per ils
-scolars da la scola chantunala grischuna.
-
-1) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. da settember
+1) versiun tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
+2) versiun tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
+3) versiun tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
+4) versiun tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
+5) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. da settember
 
 2008
+6) versiun tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
+7) versiun tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
+8) abolì tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
 
 2
 
-1-1-2009
+01-10-2012
 
 Ordinaziun davart il curs preliminar
 
-III.
+3
 
 427.290
 
+1)La lingua dal curs è tudestg.
+
+Art. 7
+Il daner da curs correspunda al daner da scola annual per las scolaras e per Daner da curs
+ils scolars da la scola chantunala grischuna.
+
+III.
+
 Cumprova da prestaziun e normas da reussida
 
-Art. 8 1)
+Art. 8 2)
 1
 La fin dal semester han lieu examens en tut ils roms dal curs preliminar. Examen
 Ils singuls roms d'examen vegnan valitads cun ina nota dal rom tranter 1 e
@@ -153,47 +157,34 @@ roms.
 Ils examens vegnan organisads e realisads da la scola media evangelica
 da Schiers. L'uffizi determinescha las expertas ed ils experts d'examen.
 3
-Las scolaras ed ils scolars dal curs preliminar han da preschentar a bucca
-in tema prescrit, che sto vegnir preparà entaifer in temp che vegn definì
+Las scolaras ed ils scolars dal curs preliminar ston preschentar a bucca in
+tema prescrit, che sto vegnir preparà entaifer in temp che vegn definì
 ordavant. Il giudicament da las prestaziuns da la preschentaziun a bucca
 dat in'ulteriura nota dal rom.
-Art. 9 2)
+Art. 9 3)
 1
 Per vegnir admess a la scola auta da pedagogia è necessaria ina media da Normas da
-4.0 da las notas dal rom betg arrundadas. Admessas èn maximalmain duas reussida
-notas dal rom sut 4.0 e la summa da las divergenzas vers engiu da las
-notas cun la nota 4.0 dastga importar maximalmain 1.5 notas.
+4.0 da las notas dal rom betg arrundadas. Admessas èn maximalmain trais reussida
+notas dal rom sut 4.0 e la summa da las divergenzas vers engiu cun la nota
+4.0 dastga importar maximalmain 1.5 notas.
 2
-Sch'ils examens na vegnan betg reussids, pon els vegnir repetids ina
-giada cun il proxim curs. Examens en roms, en ils quals è vegnida
-cuntanschida ina nota suffizienta tar l'emprima emprova na ston betg
-vegnir repetids.
+En cas d'ina nunreussida pon ils examens vegnir repetids ina giada cun il
+proxim curs. Examens en ils roms, en ils quals è vegnida cuntanschida ina
+nota suffizienta tar l'emprima emprova na ston betg vegnir repetids.
 Art. 10
 La via giudiziala sa drizza tenor las disposiziuns da la lescha davart las Via giudiziala
-scolas medias 3).
+scolas medias 4).
 
-IV.
-
-Disposiziuns finalas
-
-Art. 11
-1
-Per il curs preparatoric 2006/07 vala il plan d'instrucziun dals 25 d'avrigl Valaivladad limitada dal plan
-2002.
-d'instrucziun
-2
-vertent
-Quest plan d'instrucziun vegn mess ord vigur ils 31 da fanadur 2007.
-
-1) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. da settember
-
-2008
+1) integrà tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
 2) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. da settember
 
 2008
-3) DG 425.000
+3) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. da settember
 
-1-1-2009
+2008
+4) DG 425.000
+
+01-10-2012
 
 3
 
@@ -205,13 +196,22 @@ entrada en vigur
 
 Ordinaziun davart il curs preliminar
 
+IV.
+
+Disposiziuns finalas
+
+Art.
+
+11 1)
+
 Art. 12
 Questa ordinaziun entra en vigur il 1. d'avust 2006. Ella remplazza
 l'ordinaziun davart il curs preparatoric per l'admissiun al studi a la scola
-auta professiunala da pedagogia dals 23 d'avrigl 2002 1).
+auta professiunala da pedagogia dals 23 d'avrigl 2002 2).
 
-1) CUL 2004, 2549, 2776 e 2002, 1474
+1) abolì tenor CR dals 16 d'avrigl 2012; entrà en vigur il 1. d'october 2012
+2) CUL 2004, 2549, 2776 e 2002, 1474
 
 4
 
-1-1-2009
+01-10-2012
