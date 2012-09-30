@@ -4,8 +4,8 @@ sr: "0.192.110.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/702_702_702"
 title: "Troisième Protocole additionnel du 6 mars 1959 à l'Accord général sur les privilèges et immunités du Conseil de l'Europe (avec statut du Fonds de réétablissement et annexe)"
 lang: "fr"
-version: "2007-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/702_702_702/20070219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-702_702_702-20070219-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/702_702_702/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-702_702_702-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,21 +20,22 @@ Conclu à Strasbourg le 6 mars 1959
 Approuvé par l’Assemblée fédérale le 27 septembre 19731
 Instrument d’adhésion déposé par la Suisse le 13 décembre 1973
 Entré en vigueur pour la Suisse le 1er janvier 1974
-
-(Etat le 19 février 2007)
+(Etat le 1er octobre 2012)
 
 Les Gouvernements signataires, Membres du Conseil de l’Europe, signataires de
-l’Accord général sur les privilèges et immunités du Conseil de l’Europe2 ou Parties à
-cet Accord et, en même temps, Membres du Fonds de Réétablissement du Conseil
+l’Accord général sur les privilèges et immunités du Conseil de l’Europe2 ou Parties
+à cet Accord et, en même temps, Membres du Fonds de Réétablissement du Conseil
 de l’Europe pour les réfugiés nationaux et les excédents de population;
-Vu les dispositions des art. 1 et 9 (g) du Statut dudit Fonds3;
-Vu l’art. 40 du Statut du Conseil de l’Europe4;
-Désireux de préciser le régime juridique des biens, avoirs et opérations, ainsi que le
+vu les dispositions des art. 1 et 9 (g) du Statut dudit Fonds3;
+vu l’art. 40 du Statut du Conseil de l’Europe4;
+désireux de préciser le régime juridique des biens, avoirs et opérations, ainsi que le
 statut juridique des organes et des agents du Fonds de Réétablissement;
-Considérant que, à ce sujet, il est nécessaire que la réalisation des objectifs statutaires du Fonds soit facilitée par la réduction aussi large que possible des charges fiscales qui pèsent directement ou indirectement sur les opérations du Fonds et qui
-retombent en définitive sur les bénéficiaires des prêts accordés par le Fonds;
-Désireux de compléter, en ce qui concerne le Fonds de Réétablissement, les dispositions de l’Accord général sur les privilèges et immunités du Conseil de l’Europe,
-Sont convenus de ce qui suit:
+considérant que, à ce sujet, il est nécessaire que la réalisation des objectifs statutaires
+du Fonds soit facilitée par la réduction aussi large que possible des charges fiscales
+qui pèsent directement ou indirectement sur les opérations du Fonds et qui retombent
+en définitive sur les bénéficiaires des prêts accordés par le Fonds;
+désireux de compléter, en ce qui concerne le Fonds de Réétablissement, les dispositions de l’Accord général sur les privilèges et immunités du Conseil de l’Europe,
+sont convenus de ce qui suit:
 
 Titre 1
 Statut, personnalité et capacité
@@ -43,7 +44,6 @@ Le Statut du Fonds de Réétablissement du Conseil de l’Europe, approuvé par 
 Résolution (56) 9 du Comité des Ministres, ou amendé, soit par celui-ci, soit par le
 Comité de Direction, ce dernier agissant dans les limites de l’art. 9 (h) dudit Statut,
 fait partie intégrante du présent Protocole.
-
 RO 1974 702; FF 1973 I 317
 1
 Art. 2 al. 1 de l’AF du 27 sept. 1973 (RO 1974 700)
@@ -102,7 +102,7 @@ suivant les voies de droit en vigueur dans chacun de ces Etats et après qu’au
 apposée – sans autre contrôle que celui de la vérification de l’authenticité de ces
 2
 
-Privilèges et immunités du Conseil de l’Europe – Troisième prot. add.
+Privilèges et immunités du Conseil de l’Europe. Troisième prot. add.
 
 0.192.110.33
 
@@ -136,10 +136,9 @@ Art. 7
 Le Fonds de Réétablissement, ses avoirs, revenus et autres biens, sont exonérés de
 tous impôts directs.
 Le Fonds de Réétablissement est exonéré de tous impôts dans les Etats membres du
-Fonds sur les transactions et opérations relatives aux emprunts que le Fonds
-contracte pour en affecter le produit, conformément à son objet, aux besoins des
-réfugiés et des excédents de population et aux prêts qu’il consent ou qu’il garantit
-dans les conditions statutairement prévues.
+Fonds sur les transactions et opérations relatives aux emprunts que le Fonds contracte pour en affecter le produit, conformément à son objet, aux besoins des réfugiés et
+des excédents de population et aux prêts qu’il consent ou qu’il garantit dans les
+conditions statutairement prévues.
 Aucune exonération n’est accordée au Fonds en ce qui concerne les impôts, taxes et
 droits qui ne constituent que la simple rémunération de services d’utilité publique.
 3
@@ -183,7 +182,7 @@ Surveillance jouissent de l’immunité de juridiction pour les actes accomplis 
 y compris leurs paroles et écrits, en leur qualité officielle et dans les limites de leurs
 4
 
-Privilèges et immunités du Conseil de l’Europe – Troisième prot. add.
+Privilèges et immunités du Conseil de l’Europe. Troisième prot. add.
 
 0.192.110.33
 
@@ -260,7 +259,7 @@ entrée.
 
 6
 
-Privilèges et immunités du Conseil de l’Europe – Troisième prot. add.
+Privilèges et immunités du Conseil de l’Europe. Troisième prot. add.
 
 0.192.110.33
 
@@ -279,7 +278,7 @@ de l’Europe. Le Secrétaire Général en communiquera des copies certifiées c
 
 Organisations internationales
 
-Champ d'application du protocole le 19 février 20075
+Champ d'application du protocole le 1er octobre 20125
 Etats parties
 
 Ratification
@@ -288,12 +287,14 @@ Adhésion (A)
 Allemagne*
 Belgique
 Bosnie et Herzégovine
+Bulgarie
 Chypre
 Croatie
 Danemark
 Espagne*
 Estonie*
 France
+Géorgie
 Grèce
 Hongrie
 Islande
@@ -313,12 +314,14 @@ Turquie
 8 août
 26 octobre
 17 novembre
+31 octobre
 30 novembre
 11 octobre
 5 octobre
 16 décembre
 17 décembre
 10 mars
+25 mars
 29 mai
 2 septembre
 16 février
@@ -340,12 +343,14 @@ Entrée en vigueur
 1963
 1962
 2005 A
+2008 A
 1967 A
 1997 A
 1989 A
 1996 A
 1998 A
 1978
+2008 A
 1961
 2004 A
 1971
@@ -365,12 +370,14 @@ Entrée en vigueur
 8 août
 15 mars
 17 novembre
+31 octobre
 30 novembre
 11 octobre
 5 octobre
 16 décembre
 17 décembre
 10 mars
+25 mars
 15 mars
 2 septembre
 16 février
@@ -390,12 +397,14 @@ Entrée en vigueur
 1963
 1963
 2005
+2008
 1967
 1997
 1989
 1996
 1998
 1978
+2008
 1963
 2004
 1971
@@ -417,18 +426,19 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 5
 
+RO 1974 702, 1977 38, 1977 1457, 1982 1288, 1990 536, 1994 1088, 2004 3453,
+2007 1173 et 2012 5599.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
 
 8
 
-Privilèges et immunités du Conseil de l’Europe – Troisième prot. add.
+Privilèges et immunités du Conseil de l’Europe. Troisième prot. add.
 
 0.192.110.33
 
@@ -496,7 +506,7 @@ de l’art. 4, section 2 (a) (ii).
 
 Art. 1 al. 1 de l’AF du 27 sept. 1973 (RO 1974 700)
 
-Privilèges et immunités du Conseil de l’Europe – Troisième prot. add.
+Privilèges et immunités du Conseil de l’Europe. Troisième prot. add.
 
 Art. 4
 
@@ -591,7 +601,7 @@ emprunteurs.
 
 12
 
-Privilèges et immunités du Conseil de l’Europe – Troisième prot. add.
+Privilèges et immunités du Conseil de l’Europe. Troisième prot. add.
 
 0.192.110.33
 
@@ -694,7 +704,7 @@ leurs réunions.
 
 14
 
-Privilèges et immunités du Conseil de l’Europe – Troisième prot. add.
+Privilèges et immunités du Conseil de l’Europe. Troisième prot. add.
 
 Art. 10
 
@@ -747,9 +757,8 @@ Gouverneur
 
 Section 1 – Fonctions du Gouverneur
 Le Gouverneur assure l’administration courante du Fonds, conformément aux directives du Conseil d’administration et sous sa surveillance.
-Il représente le Fonds dans toutes les transactions que celui-ci effectue. Il ne
-contracte aucune obligation financière, conformément aux dispositions des art. 5 et 6
-du statut, sans autorisation expresse du Conseil d’administration.
+Il représente le Fonds dans toutes les transactions que celui-ci effectue. Il ne contracte aucune obligation financière, conformément aux dispositions des art. 5 et 6 du
+statut, sans autorisation expresse du Conseil d’administration.
 Il engage les dépenses d’administration dans la limite des crédits budgétaires qui lui
 sont alloués.
 Il prend toutes dispositions utiles pour maintenir ces dépenses au strict minimum. En
@@ -779,7 +788,7 @@ les écritures et qu’ils reflètent exactement et honnêtement l’état des o
 Fonds à la fin de chaque exercice financier.
 16
 
-Privilèges et immunités du Conseil de l’Europe – Troisième prot. add.
+Privilèges et immunités du Conseil de l’Europe. Troisième prot. add.
 
 Art. 13
 
@@ -840,8 +849,7 @@ Le Gouverneur notifiera aux Membres du Fonds la date à laquelle celui-ci sera p
 commencer ses opérations.
 Section 3 – Adhésion
 (a) Tout Membre du Conseil de l’Europe qui n’est pas Membre du Fonds peut
-adhérer à celui-ci par une déclaration adressée au Comité des Ministres.
-Cette déclaration doit contenir l’acceptation du présent statut par le Gouvernement adhérent et la souscription de la part de ce gouvernement du nombre
+adhérer à celui-ci par une déclaration adressée au Comité des Ministres. Cette déclaration doit contenir l’acceptation du présent statut par le Gouvernement adhérent et la souscription de la part de ce gouvernement du nombre
 de titres de participation fixé en accord avec le Comité de Direction,
 conformément à l’art. 4 du présent statut.
 (b) Tout gouvernement non membre du Conseil de l’Europe qui, conformément
@@ -866,7 +874,7 @@ membre du Conseil ayant adhéré au Fonds.
 
 18
 
-Privilèges et immunités du Conseil de l’Europe – Troisième prot. add.
+Privilèges et immunités du Conseil de l’Europe. Troisième prot. add.
 
 0.192.110.33
 
@@ -891,24 +899,11 @@ Turquie
 Royaume-Uni
 Total
 
-Pourcentage
-de répartition
-(1955)
-
-Nombre de
-titres à raison
-de 1 par
-1000 dollars
-
 Taux de change
 (1. 1. 1955)
 
 Contributions en
 monnaies nationales
-
-3,3
-1,8
-18,4
 
 330
 180
@@ -978,13 +973,26 @@ monnaies nationales
 
 10 000
 
+Pourcentage
+de répartition
+(1955)
+
+Nombre de
+titres à raison
+de 1 par
+1000 dollars
+
+3,3
+1,8
+18,4
+
 Le pourcentage de répartition est celui adopté pour les contributions au budget du
 Conseil de l’Europe.
 
 8
 
-La Suisse a souscrit des titres de participation pour un montant capitalisé
-de 180 000 dollars E.U. (art. 1 de l’AF du 28 sept. 1978 – RS 192.11).
+La Suisse a souscrit des titres de participation pour un montant capitalisé de 180 000
+dollars E.U. (art. 1 de l’AF du 28 sept. 1978; RS 192.11).
 
 19
 
@@ -993,7 +1001,7 @@ de 180 000 dollars E.U. (art. 1 de l’AF du 28 sept. 1978 – RS 192.11).
 Organisations internationales
 
 Champ d’application du statut du Fonds de réétablissement
-le 19 février 2007
+le 1er octobre 20129
 Membres du fonds
 
 dès le
@@ -1023,6 +1031,7 @@ Luxembourg
 Macédoine
 Malte
 Moldova
+Monténégro
 Norvège
 Pays-Bas
 Pologne
@@ -1035,8 +1044,6 @@ Serbie
 Slovaquie
 Slovénie
 Suède
-Suisse
-Turquie
 
 24 juin
 16 avril
@@ -1063,6 +1070,7 @@ Turquie
 15 décembre
 1er mars
 4 mai
+19 novembre
 1er janvier
 1er janvier
 17 août
@@ -1075,14 +1083,12 @@ Turquie
 22 décembre
 1er février
 1er juillet
-1er janvier
-16 avril
 
-*
+9
 
 20
 
-Membre associé.
+RO 1977 39, 1978 1488, 1990 537, 2004 3454, 2007 1173 et 2012 5599.
 
 1999
 1956
@@ -1109,6 +1115,7 @@ Membre associé.
 1997
 1973
 1998
+2007
 1978
 1978
 1998
@@ -1121,5 +1128,28 @@ Membre associé.
 1998
 1994
 1977
+
+Privilèges et immunités du Conseil de l’Europe. Troisième prot. add.
+
+Membres du fonds
+
+dès le
+
+Suisse
+Turquie
+
+1er janvier
+16 avril
+
+0.192.110.33
+
 1974
 1956
+
+21
+
+0.192.110.33
+
+22
+
+Organisations internationales

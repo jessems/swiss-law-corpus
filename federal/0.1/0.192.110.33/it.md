@@ -4,8 +4,8 @@ sr: "0.192.110.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/702_702_702"
 title: "Terzo protocollo addizionale del 6 marzo 1959 all'Accordo generale su i privilegi e le immunità del Consiglio d'Europa (con Statuto del Fondo di ristabilimento e Allegato)"
 lang: "it"
-version: "2007-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/702_702_702/20070219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-702_702_702-20070219-it-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/702_702_702/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-702_702_702-20121001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,18 +21,19 @@ Approvato dall’Assemblea federale il 27 settembre 19732
 Istrumento d’adesione depositato dalla Svizzera il 13 dicembre 1973
 Entrato in vigore per la Svizzera il lo gennaio 1974
 
-(Stato 19 febbraio 2007)
+(Stato 1° ottobre 2012)
 
 I Governi firmatari, Membri del Consiglio d’Europa, firmatari dell’Accordo generale su i privilegi e le immunità del Consiglio d’Europa3 o Parti di questo Accordo e
 nel contempo Membri del Fondo di ristabilimento del Consiglio d’Europa per i
 rifugiati nazionali e gli eccedenti di popolazione;
-Considerate le disposizioni degli articoli I e IX (g) dello Statuto di detto Fondo4;
-Considerato l’articolo 40 dello Statuto dei Consiglio d’Europa5;
-Desiderosi di precisare il regime giuridico dei beni, averi e operazioni e lo statuto
+considerate le disposizioni degli articoli I e IX (g) dello Statuto di detto Fondo4;
+considerato l’articolo 40 dello Statuto dei Consiglio d’Europa5;
+desiderosi di precisare il regime giuridico dei beni, averi e operazioni e lo statuto
 giuridico degli organi e degli agenti del Fondo di Ristabilimento;
-Considerato che, a tal proposito, è necessario che la realizzazione degli scopi statutari del Fondo sia facilitata dalla riduzione più ampia possibile degli aggravi fiscali
-che pesano direttamente o indirettamente sulle operazioni del Fondo e che, definitivamente ricadono sui beneficiari dei prestiti accordati dal Fondo;
-Desiderosi di completare le disposizioni dell’Accordo generale su i privilegi e le
+considerato che, a tal proposito, è necessario che la realizzazione degli scopi statutari
+del Fondo sia facilitata dalla riduzione più ampia possibile degli aggravi fiscali che
+pesano direttamente o indirettamente sulle operazioni del Fondo e che, definitivamente ricadono sui beneficiari dei prestiti accordati dal Fondo;
+desiderosi di completare le disposizioni dell’Accordo generale su i privilegi e le
 immunità del Consiglio d’Europa per quel che concerne il Fondo di Ristabilimento,
 hanno convenuto quanto segue:
 
@@ -105,7 +106,7 @@ pronunciate in seguito a una delle procedure arbitrali previste all’articolo 2
 sarà stata apposta – senz’altro controllo di quello della verifica dell’autenticità di
 2
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
+Privilegi e immunità del Consiglio d’Europa. Terzo Prot. addizionale
 
 0.192.110.33
 
@@ -184,7 +185,7 @@ I membri del Comitato di Direzione, del Consiglio d’Amministrazione e dei Comi
 stessi, compresi le parole e gli scritti, nella loro qualità ufficiale e nel limite delle
 loro competenze. Tale immunità continuerà a essere loro accordata anche a espira4
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
+Privilegi e immunità del Consiglio d’Europa. Terzo Prot. addizionale
 
 0.192.110.33
 
@@ -265,7 +266,7 @@ dei Protocollo, lo applicherà subito, temporaneamente, nella misura compatibile
 le proprie regole costituzionali.
 6
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
+Privilegi e immunità del Consiglio d’Europa. Terzo Prot. addizionale
 
 0.192.110.33
 
@@ -276,13 +277,21 @@ Il Segretario Generale ne comunicherà copie, certificate conformi, a tutti i Go
 firmatari o aderenti.
 (Seguono le firme)
 
+Campo d’applicazione del Protocollo il 1° ottobre 20126
+
+6
+
+RU 1974 702, 1977 38 1457, 1982 1288, 1990 536, 1994 1088, 2004 3453, 2007 1173 e
+2012 5599.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 7
 
 0.192.110.33
 
 Organizzazioni internazionali
 
-Campo d’applicazione del Protocollo il 19 febbraio 20076
 Stati partecipanti
 
 Ratifica
@@ -290,12 +299,14 @@ Adesione (A)
 
 Belgio
 Bosnia e Erzegovina
+Bulgaria
 Ceca, Repubblica*
 Cipro
 Croazia
 Danimarca
 Estonia*
 Francia
+Georgia
 Germania*
 Grecia
 Islanda
@@ -315,12 +326,14 @@ Ungheria
 
 26 ottobre
 17 novembre
+31 ottobre
 9 febbraio
 30 novembre
 11 ottobre
 5 ottobre
 17 dicembre
 10 marzo
+25 marzo
 8 agosto
 29 maggio
 16 febbraio
@@ -338,16 +351,22 @@ Ungheria
 16 gennaio
 2 settembre
 
+*
+
+8
+
 Entrata in vigore
 
 1962
 2005 A
+2008 A
 2001 A
 1967 A
 1997 A
 1989 A
 1998 A
 1978
+2008 A
 1963
 1961
 1971
@@ -367,12 +386,14 @@ Entrata in vigore
 
 15 marzo
 17 novembre
+31 ottobre
 9 febbraio
 30 novembre
 11 ottobre
 5 ottobre
 17 dicembre
 10 marzo
+25 marzo
 8 agosto
 15 marzo
 16 febbraio
@@ -392,12 +413,14 @@ Entrata in vigore
 
 1963
 2005
+2008
 2001
 1967
 1997
 1989
 1998
 1978
+2008
 1963
 1963
 1971
@@ -415,23 +438,13 @@ Entrata in vigore
 1975
 2004
 
-*
-
 Riserve e dichiarazioni.
 Le riserve e dichiarazione, ad eccezione di quella della Svizzera, non sono pubblicate
 nella RU. I testi in francese e in inglese possono essere consultati sul sito Internet del
-Consiglio d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure
-ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+Consiglio d’Europa: http://conventions.coe.int oppure ottenuti presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
-6
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
-
-8
-
-Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
+Privilegi e immunità del Consiglio d’Europa. Terzo Prot. addizionale
 
 0.192.110.33
 
@@ -500,7 +513,7 @@ sezione 2 (a) (ii).
 
 Art. 1 cpv. 1 del DF del 27 set. 1973 (RU 1974 700).
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
+Privilegi e immunità del Consiglio d’Europa. Terzo Prot. addizionale
 
 Art. 4
 
@@ -589,7 +602,7 @@ assuntori del mutuo.
 
 Risoluzione Il (1957) del Comitato di direzione.
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
+Privilegi e immunità del Consiglio d’Europa. Terzo Prot. addizionale
 
 0.192.110.33
 
@@ -701,7 +714,7 @@ dell’articolo 7, sezione 2;
 
 14
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
+Privilegi e immunità del Consiglio d’Europa. Terzo Prot. addizionale
 
 0.192.110.33
 
@@ -789,7 +802,7 @@ fissata dal Consiglio d’amministrazione.
 
 16
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
+Privilegi e immunità del Consiglio d’Europa. Terzo Prot. addizionale
 
 Art. 14
 
@@ -873,7 +886,7 @@ membro del Consiglio che ha aderito al Fondo.
 
 18
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
+Privilegi e immunità del Consiglio d’Europa. Terzo Prot. addizionale
 
 0.192.110.33
 Allegato
@@ -995,7 +1008,7 @@ di 180 000 dollari (art. 1 del DF del 28 set. 1978 – RS 192.11).
 
 Organizzazioni internazionali
 
-Campo d’applicazione dello Statuto il 19 febbraio 2007
+Campo d’applicazione dello Statuto il 1° ottobre 201211
 Membri del Fondo
 
 dal:
@@ -1024,6 +1037,7 @@ Lussemburgo
 Macedonia
 Malta
 Moldova
+Montenegro
 Norvegia
 Olanda
 Polonia
@@ -1064,6 +1078,7 @@ Ungheria
 15 dicembre
 1° marzo
 4 maggio
+19 novembre
 1° gennaio
 1° gennaio
 17 agosto
@@ -1080,11 +1095,9 @@ Ungheria
 16 aprile
 10 marzo
 
-*
+11
 
 20
-
-Membro associato.
 
 1999
 1956
@@ -1110,6 +1123,7 @@ Membro associato.
 1997
 1973
 1998
+2007
 1978
 1978
 1998
@@ -1125,3 +1139,5 @@ Membro associato.
 1974
 1956
 1998
+
+RU 1977 39, 1978 1488, 1990 537, 2004 3454, 2007 1173 e 2012 5599
