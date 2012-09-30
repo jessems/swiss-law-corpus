@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordonnance du 7 mars 2003 sur l'organisation du Département fédéral de la défense, de la protection de la population et des sports (Org-DDPS)"
 short: "Org-DDPS"
 lang: "fr"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20111001-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’organisation du Département fédéral de la défense,
 de la protection de la population et des sports
 (Org-DDPS)
-du 7 mars 2003 (Etat le 1er octobre 2011)
+du 7 mars 2003 (Etat le 1er octobre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2 et 3, et 47, al. 2, de la loi fédérale du 21 mars 1997
@@ -58,6 +58,7 @@ il veille, avec les autres départements fédéraux compétents, les cantons, le
 communes et les services extérieurs à l’administration, à ce que la Confédération mène une politique de sécurité souple et globale;
 
 e.4 il garantit le service de renseignement civil de la Confédération.
+
 RO 2003 1808
 1
 RS 172.010
@@ -65,8 +66,7 @@ RS 172.010
 RS 172.010.1
 3
 Nouvelle expression selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6405). Il a été tenu compte de cette mod. dans tout le présent
-texte.
+1er janv. 2009 (RO 2008 6405). Il a été tenu compte de cette mod. dans tout le texte.
 4
 Introduite par le ch. II 10 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 
@@ -520,15 +520,19 @@ les tâches prévues par l’ordonnance du 9 juin 2006 sur les contrôles de sé
 28
 29
 30
+
 31
 
-Introduite par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257).
+Introduite par le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO
+2004 5257).
 Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257). Nouvelle teneur selon le
 ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5965).
 RS 814.01
 RS 513.61
 RS 510.411
-RS 120.4
+[RO 2002 377, 2005 4571, 2006 4177 art. 13 4705 ch. II 1, 2008 4943 ch. I 3 5747
+annexe ch. 2, 2009 6937 annexe 4 ch. II 2. RO 2011 1031 art. 31 al. 1]. Voir actuellement
+l’O du 4 mars 2011 (RS 120.4).
 RS 732.143.3
 
 7
@@ -595,7 +599,8 @@ phases de planification, d’utilisation et de mise hors service;
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5257).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5257).
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6405).
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
@@ -702,43 +707,94 @@ Section 8
 
 Office fédéral du sport
 
-Art. 15
-1 L’Office
+Art. 1540
+1 L’Office fédéral du sport est le centre de compétences de la Confédération en
 
-fédéral du sport favorise, conformément aux directives politiques, le
-développement diversifié et durable du sport pour la jeunesse, les adultes et les
-aînés.
-
-2 Dans ce cadre, il exerce les fonctions suivantes:
+matière de sport. Il encourage, conformément aux directives politiques, le développement durable du sport et de l’activité physique en tant qu’éléments des capacités
+physiques, de la santé, de la formation, de l’intégration sociale et de la cohésion
+sociale.
+2 Dans ce cadre, il assume notamment les tâches suivantes:
 
 38
 39
+40
 
 10
 
 a.
 
-il développe des objectifs et des stratégies en faveur de la promotion du
-sport, et en évalue les conséquences;
+il développe des objectifs et des stratégies en faveur de l’encouragement du
+sport et de l’activité physique et en évalue les conséquences;
 
 b.
 
-il élabore les bases nécessaires à la promotion du sport, en collaboration
-avec les cantons et les organisations sportives;
+il délimite les responsabilités dans les domaines de la santé et de l’activité
+physique au quotidien en fonction de celles des autres unités administratives
+fédérales compétentes en la matière;
+
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5257).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5257).
+Nouvelle teneur selon l’art. 82 ch. 2 de l’O du 23 mai 2012 sur l’encouragement du sport,
+en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
+
+Organisation du DDPS
+
+172.214.1
 
 c.
 
-il pourvoit à la recherche et au développement nécessaires à la promotion du
-sport, et dirige les centres nationaux de formation de Macolin et de Tenero;
+il mène et soutient des programmes et des projets d’encouragement du sport
+et de l’activité physique pour l’ensemble de la population, en particulier
+pour les enfants et les jeunes;
 
 d.
 
-il fournit des prestations sociales annexes dans son domaine.
+il publie des manuels et des documents didactiques visant à soutenir ses
+activités d’encouragement et les distribue gratuitement ou contre paiement;
 
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5257).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5257).
+e.
 
-Organisation du DDPS
+il encourage et soutient, en collaboration avec les fédérations nationales, le
+sport d’élite et la relève dans le sport de compétition, ainsi que l’organisation
+de manifestations sportives internationales en Suisse;
+
+f.
+
+il soutient la planification et la construction d’installations sportives
+d’importance nationale;
+
+g.
+
+il gère la Haute école fédérale de sport de Macolin, qui dispense un enseignement, effectue des travaux de recherche et fournit des prestations;
+
+h.
+
+il gère des centres de cours et de sport à Macolin et à Tenero, ainsi qu’à
+d’autres endroits si nécessaire;
+
+i.
+
+il prend des mesures visant à encourager l’éthique et la sécurité dans le
+sport;
+
+j.
+
+il fournit des prestations en faveur du sport dans l’armée;
+
+k.
+
+il acquiert le matériel de sport de la Confédération;
+
+l.
+
+il gère un centre de documentation dans le domaine du sport;
+
+m. il fournit des prestations commerciales dans son domaine d’activité;
+n.
+
+il accorde ses mesures avec celles des cantons, des communes et des organisations sportives et collabore avec eux.
 
 Chapitre 3
 
@@ -748,8 +804,6 @@ Art. 16
 
 Règlement d’organisation
 
-172.214.1
-
 Le DDPS édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
 Art. 17
 
@@ -757,7 +811,7 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 13 décembre 1999 sur l’organisation du Département fédéral de
 
-la défense, de la protection de la population et des sports40 est abrogée.
+la défense, de la protection de la population et des sports41 est abrogée.
 2 La modification du droit actuel figure dans l’annexe.
 
 Art. 18
@@ -766,7 +820,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-40
+41
 
 [RO 2000 330, 2001 124 art. 12 al. 1, 2002 723 appendice 2 ch. 1 1453, 2003 237]
 
@@ -780,9 +834,9 @@ Annexe
 (art. 17, al. 2)
 
 Modification du droit en vigueur
-…41
+…42
 
-41
+42
 
 12
 
