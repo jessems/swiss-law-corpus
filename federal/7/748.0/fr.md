@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Loi fédérale du 21 décembre 1948 sur l'aviation (LA)"
 short: "LA"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20120601-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aviation
 748.0
 
 (LA)1 2
-du 21 décembre 1948 (Etat le 1er juin 2012)
+du 21 décembre 1948 (Etat le 1er octobre 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 87 et 92 de la Constitution3,4
@@ -3406,8 +3406,7 @@ police à appliquer ces mesures.
 
 au moyen d’envois postaux ou de fret aériens, le commandant de
 police mentionné à l’al. 1 est en droit d’ordonner un contrôle et, au
-besoin, la fouille des envois postaux et du fret en cause. La Poste
-208
+besoin, la fouille des envois postaux et du fret en cause. Les prestatai208
 209
 210
 211
@@ -3435,8 +3434,8 @@ Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv.
 
 Aviation. LF
 
-Suisse et ses agents sont tenus de remettre les envois postaux suspects
-à la police cantonale.215
+res de services postaux et leurs agents sont tenus de remettre les envois
+postaux suspects à la police cantonale.215 216
 3 Lorsqu’il existe des soupçons qu’un attentat pourrait être commis à
 bord d’un aéronef en vol, le commandant de police mentionné à l’al. 1
 est en droit d’ordonner la fouille des passagers et des bagages à main,
@@ -3450,8 +3449,8 @@ intérêts du trafic aérien seront aussi pris en considération. Le traitement 
 
 contrôle est réglée par les dispositions de la loi fédérale du 14 mars
 1958 sur la responsabilité de la Confédération, des membres de ses
-autorités et de ses fonctionnaires216.
-Art. 100ter 217
+autorités et de ses fonctionnaires217.
+Art. 100ter 218
 VI. Constatation 1 Les membres de l’équipage de conduite seront soumis à un examen
 de l’ébriété et
 d’états analogues approprié lorsque des indices permettent de conclure qu’ils sont pris de
@@ -3470,10 +3469,12 @@ route sont applicables par analogie.
 
 215
 
-Nouvelle teneur selon le ch. 18 de l’appendice à la loi du 30 avril 1997 sur l’organisation
+Nouvelle teneur de la 2e phrase selon le ch. II 4 de l’annexe à la LF du 17 déc. 2010 sur la
+poste, en vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
+216 Nouvelle teneur selon le ch. 18 de l’appendice à la loi du 30 avril 1997 sur l’organisation
 de la poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
-216 RS 170.32
-217 Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974
+217 RS 170.32
+218 Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974
 (RO 1973 1738; FF 1971 I 287).
 
 49
@@ -3483,24 +3484,24 @@ de la poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260
 Aviation
 
 Troisième partie: Développement de l’aviation
-Art. 101218
+Art. 101219
 I. Prestations de
 la Confédération
 1. Aux entreprises de
-ligne219
+ligne220
 
 1 La Confédération peut allouer des subventions ou des prêts à l’avia-
 
 2. ...
 
-Art. 101a221
+Art. 101a222
 
-tion pour l’exploitation des lignes aériennes régulières.220
+tion pour l’exploitation des lignes aériennes régulières.221
 2 Dans tous les cas, il sera tenu compte de la situation financière du
 
 bénéficiaire.
 
-Art. 101b222
+Art. 101b223
 3. Aux prestataires de services
 de navigation
 aérienne
@@ -3514,17 +3515,17 @@ d’indemnisation avec l’Etat concerné.
 
 Confédération doit continuer de supporter ces pertes de recettes. Celleci les supporte pendant neuf ans au plus à compter de l’entrée en
 vigueur de la modification du 1er octobre 2010 de la présente loi.
-Art. 102223
+Art. 102224
 II. Participations
 
-218
-
 219
+
 220
 221
-
 222
+
 223
+224
 
 50
 
@@ -3550,7 +3551,7 @@ Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le
 
 Aviation. LF
 
-Art. 103224
+Art. 103225
 III. Examen de
 la compatibilité
 des aides d’Etat
@@ -3558,8 +3559,8 @@ des aides d’Etat
 1 La Commission de la concurrence examine la compatibilité avec
 
 l’art. 13 de l’Accord du 21 juin 1999 entre la Confédération suisse et la
-Communauté européenne sur le transport aérien225:
-a.226 des projets de décisions du Conseil fédéral favorisant certaines
+Communauté européenne sur le transport aérien226:
+a.227 des projets de décisions du Conseil fédéral favorisant certaines
 entreprises ou la production de certains produits entrant dans le
 champ d’application de l’accord, notamment des prestations et
 des participations prévues aux art. 101 et 102 de la présente
@@ -3579,7 +3580,7 @@ ral et de l’administration lors de l’examen.
 3 Les autorités chargées de prendre une décision tiennent compte du
 
 résultat de l’examen.
-Art. 103a227
+Art. 103a228
 IV. Formation et
 perfectionnement aéronautiques
 
@@ -3595,15 +3596,15 @@ détails sont réglés par contrat.
 
 concilier les intérêts des services concernés.
 
-224
+225
 
 Nouvelle teneur selon le ch. I de la LF du 19 mars 2004, en vigueur depuis
 le 1er sept. 2004 (RO 2004 3867; FF 2003 5688).
-225 RS 0.748.127.192.68
-226 Nouvelle teneur selon le ch. II 21 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+226 RS 0.748.127.192.68
+227 Nouvelle teneur selon le ch. II 21 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-227 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
+228 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
 (RO 1994 3010; FF 1992 I 587).
 
 51
@@ -3612,7 +3613,7 @@ vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 Aviation
 
-Art. 103b228
+Art. 103b229
 V. Formation et
 perfectionnement, recherche
 et développement
@@ -3620,11 +3621,11 @@ et développement
 La Confédération encourage la formation et le perfectionnement ainsi
 que la recherche et le développement de nouvelles technologies dans
 les différents domaines de l’aviation.
-Art. 103c et 103d229
+Art. 103c et 103d230
 
 Quatrième partie:
 Champ d’application et dispositions finales
-Art. 104230
+Art. 104231
 I. Réserve de la
 législation sur le
 télécommunications
@@ -3661,7 +3662,7 @@ circulation et
 ordonnance sur
 les signaux
 
-228
+229
 
 Le service compétent du DDPS prendra, d’entente avec l’OFAC, les
 mesures nécessaires pour que les règles édictées dans l’intérêt de la
@@ -3671,10 +3672,10 @@ observées lors de l’usage militaire d’aéronefs. Si ces règles sont fixée
 Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle
 teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avril 2011
 (RO 2011 1119; FF 2009 4405).
-229 Introduits par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587).
+230 Introduits par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587).
 Abrogés par le ch. I de la LF du 1er oct. 2010, avec effet au 1er avril 2011
 (RO 2011 1119; FF 2009 4405).
-230 Nouvelle teneur selon le ch. 18 de l’appendice à la loi du 30 avril 1997 sur l’organisation
+231 Nouvelle teneur selon le ch. 18 de l’appendice à la loi du 30 avril 1997 sur l’organisation
 de la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 
 52
@@ -3685,7 +3686,7 @@ Aviation. LF
 
 par des accords internationaux conclus par la Suisse, elles s’appliquent
 de plein droit à cet usage militaire.
-Art. 107a231
+Art. 107a232
 IIIa. Protection
 des données
 1. Traitement de
@@ -3749,7 +3750,7 @@ Conseil fédéral règle les responsabilités en ce qui concerne la collecte
 des données, les procédures d’évaluation, les destinataires, la durée de
 conservation et les mesures de protection techniques et organisationnelles.
 
-231
+232
 
 Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision (RO 1999 3071; FF 1998 2221). Nouvelle teneur selon le
@@ -3767,7 +3768,7 @@ Aviation
 les données peuvent communiquer des données personnelles, y compris des données sensibles et des profils de la personnalité, aux autorités suisses et étrangères chargées de tâches correspondantes, ainsi qu’à
 des organisations internationales, pour autant qu’elles assurent une
 protection adéquate des données transmises.
-Art. 107b232
+Art. 107b233
 2. Droits d’accès
 
 1 Les données personnelles contenues dans le registre matricule suisse
@@ -3800,14 +3801,14 @@ les aéronefs à moteur sans occupant;
 d.
 
 les aéronefs à moteur avec occupants et dont le poids ou la
-charge alaire sont minimes.233
+charge alaire sont minimes.234
 
 2 Il peut, le cas échéant, établir des règles spéciales pour ces catégories
 
 d’aéronefs. Les mesures du Conseil fédéral ne peuvent cependant pas
 déroger aux dispositions sur la responsabilité civile et aux dispositions
 pénales contenues dans la présente loi.
-Art. 108a234
+Art. 108a235
 IVa. Exigences
 techniques
 fondamentales
@@ -3823,13 +3824,13 @@ compte de l’état de la technique et de l’impact économique.
 
 aux exigences essentielles de sécurité.
 
-232
+233
 
 Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avril 2011
 (RO 2011 1119; FF 2009 4405).
-233 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+234 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 1er janv. 1995 (RO 1994 3010; FF 1992 I 587).
-234 Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avril 2011
+235 Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er avril 2011
 (RO 2011 1119; FF 2009 4405).
 
 54
@@ -3873,13 +3874,13 @@ abrogatoire
 Sont abrogées dès l’entrée en vigueur de la présente loi toutes les dispositions contraires, notamment:
 a.
 
-l’arrêté du Conseil fédéral du 27 janvier 1920235 concernant la
+l’arrêté du Conseil fédéral du 27 janvier 1920236 concernant la
 réglementation de la circulation aérienne en Suisse et les prescriptions d’exécution édictées par le Département fédéral de
 l’environnement, des transports, de l’énergie et de la communication et l’Office aérien;
 
 b.
 
-les prescriptions du Conseil fédéral du 24 janvier 1921236 concernant la circulation des aéronefs au-dessus des eaux et sur les
+les prescriptions du Conseil fédéral du 24 janvier 1921237 concernant la circulation des aéronefs au-dessus des eaux et sur les
 eaux.
 
 Art. 111
@@ -3889,11 +3890,11 @@ exécution
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi;
 il est chargé de son exécution.
-Date de l’entrée en vigueur: 15 juin 1950237
+Date de l’entrée en vigueur: 15 juin 1950238
 
-235
 236
 237
+238
 
 [RO 36 177]
 [RO 37 77]
@@ -3906,7 +3907,7 @@ ACF du 5 juin 1950
 Aviation
 
 Dispositions finales de la modification
-du 17 décembre 1971238
+du 17 décembre 1971239
 1 Lors de l’application de l’art. 44, il y a lieu de tenir également comp-
 
 te des installations qui ont été aménagées après le 1er janvier 1971 à
@@ -3914,11 +3915,11 @@ proximité des aérodromes existants, eu égard à la constitution de zones
 de sécurité ou de zones de bruit.
 2 Les procédures au sens de l’art. 44 qui sont engagées selon le droit
 
-cantonal lors de l’entrée en vigueur de la présente loi239, aux fins de
+cantonal lors de l’entrée en vigueur de la présente loi240, aux fins de
 créer des zones de bruit, seront menées à chef selon le droit cantonal.
-IV et V240
+IV et V241
 
-Dispositions finales de la modification du 26 juin 1998241
+Dispositions finales de la modification du 26 juin 1998242
 1 Les autorisations d’exploitation délivrées selon le droit en vigueur
 
 demeurent valables jusqu’à leur échéance. Elles ne peuvent plus être
@@ -3930,7 +3931,7 @@ vigueur de la présente modification. Ils sont repris dans les concessions de ro
 ultérieurs ne donnera droit à aucun dédommagement par la Confédération. Les droits concédés existants peuvent être retirés ou limités,
 sous réserve d’un éventuel dédommagement.
 
-Dispositions finales de la modification du 18 juin 1999242
+Dispositions finales de la modification du 18 juin 1999243
 1 Les demandes de concession et d’autorisation de construire en cours
 
 d’examen à l’entrée en vigueur de la présente modification sont régies
@@ -3940,16 +3941,16 @@ procédure d’opposition doit être au besoin mise en œuvre a posteriori.
 
 dure.
 
-238
 239
+240
 
 RO 1973 1738; FF 1971 I 287
 Cette loi est entrée en vigueur le 1er janv. 1974, sauf l’art. 34 qui est entré en vigueur le
 23 nov. 1973 (RO 1973 1750).
-240 Abrogés par le ch. I de la LF du 18 juin 1993, avec effet au 1er janv. 1995 (RO 1994 3010;
+241 Abrogés par le ch. I de la LF du 18 juin 1993, avec effet au 1er janv. 1995 (RO 1994 3010;
 FF 1992 I 587).
-241 RO 1998 2566; FF 1997 III 1058
-242 RO 1999 3071; FF 1998 2221
+242 RO 1998 2566; FF 1997 III 1058
+243 RO 1999 3071; FF 1998 2221
 
 56
 
@@ -3958,10 +3959,10 @@ FF 1992 I 587).
 Aviation. LF
 
 Dispositions transitoires de la modification du
-1er octobre 2010243
+1er octobre 2010244
 1 Les procédures en suspens auprès de la Commission fédérale sur les
 
-accidents d’aviation (commission; art. 26, al. 1, de l’ancien droit244) à
+accidents d’aviation (commission; art. 26, al. 1, de l’ancien droit245) à
 l’entrée en vigueur de la modification du 1er octobre 2010 seront
 achevées selon l’ancien droit. La commission restera en fonction
 jusqu’à la fin de la dernière procédure.
@@ -3978,8 +3979,8 @@ catégories d’aérodromes.
 catégories d’aérodrome contributrices et les catégories d’aérodrome
 bénéficiaires.
 
-243
 244
+245
 
 RO 2011 1119; FF 2009 4405
 RO 1994 3010
