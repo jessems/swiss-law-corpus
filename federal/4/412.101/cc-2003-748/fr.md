@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)"
 short: "OFPr"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20120101-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la formation professionnelle
 412.101
 
 (OFPr)
-du 19 novembre 2003 (Etat le 1er janvier 2012)
+du 19 novembre 2003 (Etat le 1er octobre 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 65, al. 1, de la loi du 13 décembre 2002 sur la formation professionnelle
@@ -361,16 +361,11 @@ du 13 mars 1964 sur le travail4 doivent avoir été approuvées par le Secrétar
 
 Ces dernières prennent en compte la formation à la pratique professionnelle et la
 formation scolaire.
-5 L’enseignement
-
-du sport est régi par l’ordonnance du 14 juin 1976 sur
-l’enseignement de la gymnastique et des sports dans les écoles professionnelles5 et
-par l’ordonnance du DFE du 1er juin 1978 concernant l’éducation physique dans les
-écoles professionnelles6.
+5 …5
 6 Les prescriptions sur la formation en radioprotection, visant l’acquisition des
 qualifications techniques ou de la qualité d’expert conformément à l’ordonnance du
-22 juin 1994 sur la radioprotection7 doivent être approuvées par l’Office fédéral de
-la santé publique (OFSP).8
+22 juin 1994 sur la radioprotection6 doivent être approuvées par l’Office fédéral de
+la santé publique (OFSP).7
 
 Art. 13
 
@@ -384,13 +379,16 @@ l’édiction d’une ordonnance sur la formation.
 3 L’élaboration et la mise en vigueur des ordonnances sur la formation par l’office
 
 présupposent la collaboration des cantons et des organisations du monde du travail.
+4 L’office assure la coordination avec les milieux intéressés et les cantons et entre les
+
+milieux intéressés et les cantons. Si aucun accord n’aboutit, il se prononce en tenant
+
 2
 3
 4
 5
 6
 7
-8
 
 6
 
@@ -399,8 +397,8 @@ extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
 Nouvelle teneur selon le ch. I 6.3 de l’O du 9 nov. 2007 (Réexamen des commissions
 extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
 RS 822.11
-RS 415.022
-RS 415.022.1
+Abrogé par l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, avec effet
+au 1er oct. 2012 (RO 2012 3967).
 RS 814.501
 Introduit par le ch. II 1 de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5651).
@@ -409,9 +407,6 @@ Introduit par le ch. II 1 de l’O du 24 oct. 2007, en vigueur depuis le 1er jan
 
 Ordonnance
 
-4 L’office assure la coordination avec les milieux intéressés et les cantons et entre les
-
-milieux intéressés et les cantons. Si aucun accord n’aboutit, il se prononce en tenant
 compte de l’utilité générale pour la formation professionnelle et des éventuels
 accords conclus par les partenaires sociaux.
 
@@ -559,11 +554,11 @@ Section 6
 
 Maturité professionnelle fédérale
 
-Art. 229
+Art. 228
 (art. 25 LFPr)
 
 La maturité professionnelle fédérale est régie par l’ordonnance du 24 juin 2009 sur
-la maturité professionnelle fédérale10.
+la maturité professionnelle fédérale9.
 
 Chapitre 3
 Art. 23
@@ -577,10 +572,10 @@ Dispositions générales
 rieur sont proposés dans un même domaine professionnel, l’examen professionnel
 fédéral supérieur se différencie de l’examen professionnel fédéral par des exigences
 plus élevées.
+8
 9
-10
 
-Nouvelle teneur selon l'art. 35 al. 2 de l'O du 24 juin 2009 sur la maturité professionnelle
+Nouvelle teneur selon l’art. 35 al. 2 de l’O du 24 juin 2009 sur la maturité professionnelle
 fédérale, en vigueur depuis le 1er août 2009 (RO 2009 3447).
 RS 412.103.1
 
@@ -700,7 +695,7 @@ ou dans une ou plusieurs régions linguistiques, la coordination, la qualité et
 2 Les structures et les offres de la formation professionnelle financées par les pou-
 
 voirs publics sont, si possible, mises au service des mesures relatives au marché du
-travail instituées par la loi du 25 juin 1982 sur l’assurance-chômage11.
+travail instituées par la loi du 25 juin 1982 sur l’assurance-chômage10.
 
 Chapitre 5
 Art. 30
@@ -711,7 +706,7 @@ Conditions relatives aux procédures de qualification
 
 1 Les procédures de qualification doivent répondre aux exigences suivantes:
 
-11
+10
 
 a.
 
@@ -883,7 +878,7 @@ l’échelle internationale.
 2 Sur demande du titulaire, l’office fournit à ce dernier un document décrivant en
 
 anglais le contenu de la formation ou de la qualification spécifique qu’il a acquise.
-…12
+…11
 Art. 39
 
 Participation aux frais
@@ -905,7 +900,7 @@ des examens professionnels fédéraux supérieurs ne doivent pas dépasser la to
 des coûts incombant aux organes responsables, calculés sur une moyenne de six ans,
 compte tenu de la constitution d’une réserve appropriée.
 
-12
+11
 
 14
 
@@ -1075,24 +1070,23 @@ une formation à la pédagogie professionnelle de:
 1. 1800 heures de formation s’il exerce son activité à titre principal;
 2. 300 heures de formation s’il exerce son activité à titre accessoire.
 
-3 Pour enseigner la culture générale ou des branches qui demandent des études du
+3 Pour enseigner la culture générale, le sport ou des branches qui demandent des
 
-niveau d’une haute école, l’enseignant doit:
+études du niveau d’une haute école, l’enseignant doit:
 a.
 
-être autorisé à enseigner à l’école obligatoire et avoir suivi en plus une formation complémentaire pour enseigner la culture générale selon le plan
-d’études correspondant et une formation à la pédagogie professionnelle de
-300 heures de formation; ou
+être autorisé à enseigner à l’école obligatoire et avoir suivi en plus une formation complémentaire pour enseigner la culture générale ou le sport selon
+le plan d’études correspondant et une formation à la pédagogie professionnelle de 300 heures de formation;
 
 b.
 
 être autorisé à enseigner au gymnase et avoir suivi en plus une formation à la
-pédagogie professionnelle de 300 heures de formation;
+pédagogie professionnelle de 300 heures de formation; ou
 
 c.
 
-avoir fait des études du niveau d’une haute école dans le domaine correspondant et avoir suivi en plus une formation à la pédagogie professionnelle de
-1800 heures de formation.
+avoir fait des études du niveau d’une haute école dans le domaine correspondant et avoir suivi en plus une formation à la pédagogie professionnelle
+de 1800 heures de formation.12
 
 Art. 47
 
@@ -1121,18 +1115,22 @@ La formation à la pédagogie professionnelle des responsables de la formation p
 travail. Elle comprend les aspects suivants:
 a.
 
+12
+
 la formation professionnelle et son contexte: le système de formation professionnelle, les bases légales et les offres en matière de conseil;
-
-b.
-
-les personnes en formation: la socialisation professionnelle des jeunes et des
-adultes dans le cadre de l’entreprise, de l’école et de la société;
+Nouvelle teneur selon l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport,
+en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
 
 17
 
 412.101
 
 Formation professionnelle
+
+b.
+
+les personnes en formation: la socialisation professionnelle des jeunes et des
+adultes dans le cadre de l’entreprise, de l’école et de la société;
 
 c.
 
@@ -1701,7 +1699,7 @@ e.
 la délimitation des prestations par rapport à d’autres fonds en faveur de la
 formation professionnelle.
 
-Introduit par le ch. I de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 6005).
 
 25
@@ -1763,11 +1761,11 @@ remis à l’office pour information.
 
 26
 
-Abrogés par le ch. I de l'O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 6005).
-Introduit par le ch. I de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+Abrogés par le ch. I de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 6005).
+Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 6005).
 RS 281.1
-Introduit par le ch. I de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011.
+Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011.
 Les al. 5 à 7 de l’art. 68, avant révision, deviennent les al. 1 à 3 du présent art.
 RS 220
 
@@ -2007,6 +2005,13 @@ et décide des éventuelles qualifications complémentaires.
 4 Les qualifications complémentaires doivent être acquises dans un délai de cinq ans
 
 après la date de la décision de l’office.
+Art. 76a28
+
+Diplômes habilitant à enseigner le sport
+
+Le diplôme fédéral de maître d’éducation physique I et II, le diplôme de «maître de
+sport HES/maîtresse de sport HES» ainsi que le diplôme de bachelor en sport de la
+Haute école fédérale de Macolin décernés selon l’ancien droit sont également considérés comme des diplômes habilitant à enseigner le sport au sens de l’art. 46, al. 3.
 Art. 77
 
 Forfaits
@@ -2019,40 +2024,39 @@ ordonnance à partir de la cinquième année qui suit l’entrée en vigueur de 
 2 Pendant les quatre premières années qui suivent l’entrée en vigueur de la LFPr, les
 
 réglementations suivantes sont applicables:
+a.
 
 28
-
 29
+
 30
 31
 
 30
 
-a.
-
 les tâches visées à l’art. 53, al. 2, LFPr pour lesquelles la Confédération a
 alloué des subventions en vertu d’une des bases légales citées ci-après continuent à être subventionnées selon ces bases légales:
-1. la loi fédérale du 19 avril 1978 sur la formation professionnelle28;
-2. la loi fédérale du 29 avril 1998 sur l’agriculture29;
-3. la loi fédérale du 4 octobre 1991 sur les forêts30;
-4. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social31.
-
-b.
-
-les autres tâches visées à l’art. 53, al. 2, LFPr sont encouragées par la
-Confédération dans la limite des moyens financiers disponibles, conformément à l’art. 53, al. 1, LFPr.
-
+1. la loi fédérale du 19 avril 1978 sur la formation professionnelle29;
+2. la loi fédérale du 29 avril 1998 sur l’agriculture30;
+3. la loi fédérale du 4 octobre 1991 sur les forêts31;
+4. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social32.
+Introduit par l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, en
+vigueur depuis le 1er oct. 2012 (RO 2012 3967).
 [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557
 annexe ch. I 1]
 RS 910.1
 RS 921.0
-[RO 1992 1973. RO 2003 4557 annexe ch. I 2]
 
 412.101
 
 Ordonnance
+
+b.
+
+les autres tâches visées à l’art. 53, al. 2, LFPr sont encouragées par la
+Confédération dans la limite des moyens financiers disponibles, conformément à l’art. 53, al. 1, LFPr.
 
 Art. 78
 
@@ -2090,6 +2094,10 @@ Entrée en vigueur
 Art. 79
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
+32
+
+[RO 1992 1973. RO 2003 4557 annexe ch. I 2]
+
 31
 
 412.101
@@ -2101,14 +2109,14 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)32 est
+L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)33 est
 abrogée.
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...33
+...34
 
-32
 33
+34
 
 32
 
