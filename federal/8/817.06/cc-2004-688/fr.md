@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/688"
 title: "Ordonnance du 27 octobre 2004 sur les produits du tabac et les produits contenant des succédanés de tabac destinés à être fumés (Ordonnance sur le tabac, OTab)"
 short: "OTab"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20090101-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,20 +17,24 @@ des succédanés de tabac destinés à être fumés
 817.06
 
 (Ordonnance sur le tabac, OTab)
-du 27 octobre 2004 (Etat le 1er janvier 2009)
+du 27 octobre 2004 (Etat le 1er octobre 2012)
 
 Le Conseil fédéral suisse,
-vu les art. 21, al. 2, et 37, de la loi fédérale du 9 octobre 1992
+vu les art. 21, al. 1 et 2, 37 et 38, al. 2, de la loi fédérale du 9 octobre 1992
 sur les denrées alimentaires1,
+vu les art. 4, al. 1, 7, 9 et 14, al. 1, de la loi du 12 juin 2009 sur la sécurité
+des produits (LSPro)2,
+en application de la loi fédérale du 6 octobre 1995 sur les entraves techniques
+au commerce (LETC)3,4
 arrête:
 
 Section 1
 
 Dispositions générales
 
-Art. 12
+Art. 15
 
-Objet et autre droit applicable3
+Objet et autre droit applicable6
 
 1 La présente ordonnance s’applique aux produits du tabac et aux produits contenant
 
@@ -50,7 +54,36 @@ la publicité et la remise aux consommateurs.
 2 A moins que la présente ordonnance n’en dispose autrement, les produits du tabac
 
 et les produits contenant des succédanés de tabac destinés à être fumés sont également régis par l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les
-objets usuels (ODAlOUs)4 et par les ordonnances du DFI afférentes, avec les restrictions de l’art. 1, al. 3, ODAlOUs.5
+objets usuels (ODAlOUs)7 et par les ordonnances du DFI afférentes, avec les restrictions de l’art. 1, al. 3, ODAlOUs.8
+
+RO 2004 4533
+1
+RS 817.0
+2
+RS 930.11
+3
+RS 946.51
+4
+Nouvelle teneur selon le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+5
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
+alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RO 2005 5451).
+6
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5161).
+7
+RS 817.02
+8
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5161).
+
+1
+
+817.06
+
+Denrées alimentaires et objets usuels
+
 Art. 2
 
 Définitions
@@ -60,27 +93,6 @@ a.
 
 tabac: les feuilles ou les parties de feuilles ou de côtes des plantes Nicotiana
 tabacum L. et Nicotiana rustica L.;
-
-RO 2004 4533
-1
-RS 817.0
-2
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
-alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
-3
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5161).
-4
-RS 817.02
-5
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5161).
-
-1
-
-817.06
-
-Police des denrées alimentaires et de divers objets usuels
 
 b.
 
@@ -108,9 +120,9 @@ fumées.
 
 Section 2
 
-Succédanés de tabac et produits interdits6
+Succédanés de tabac et produits interdits9
 
-Art. 37
+Art. 310
 
 Succédanés de tabac
 
@@ -133,8 +145,8 @@ ne doivent avoir aucun effet psychotrope.
 
 de la santé publique (OFSP), avant la mise sur le marché du produit:
 
-6
-7
+9
+10
 
 2
 
@@ -162,7 +174,6 @@ une unité de conditionnement;
 f.
 
 un échantillon du produit.
-
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6141).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
@@ -172,7 +183,7 @@ Ordonnance sur le tabac
 
 817.06
 
-Art. 48
+Art. 411
 Art. 5
 
 Produits interdits
@@ -187,7 +198,7 @@ sachets portions, en sachets poreux ou sous toute autre forme. Sont exceptés le
 
 Section 3
 
-Fabrication9
+Fabrication12
 
 Art. 6
 
@@ -197,24 +208,24 @@ Substances utilisées pour la fabrication des produits du tabac
 
 brut, ne contiennent que les substances suivantes, et ce dans la limite des pourcentages indiqués (les proportions se rapportent à la matière sèche du produit fini, à
 l’exclusion d’éventuelles enveloppes en matériaux étrangers au tabac):
-a.10 ingrédients sapides: en quantité totale ne dépassant pas 15 % masse, s’il
+a.13 ingrédients sapides: en quantité totale ne dépassant pas 15 % masse, s’il
 s’agit de tabac coupé ou roulé, 20 % masse, s’il s’agit de tabac pour pipe à
 eau, 70 % masse; sont définis comme tels:
 1. les arômes au sens de l’annexe 3, ch. 24, de l’ordonnance du DFI du
-23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires (OEDAl)11,
+23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires (OEDAl)14,
 2. la Folia liatris; la teneur totale en coumarine ne peut dépasser 0,1 %
 masse,
 3. les sucres, le miel et les épices, ainsi que toute autre partie inoffensive
 des plantes et leurs extraits,
 4. les édulcorants au sens de l’annexe 1, section c, ch. 1, de l’ordonnance
-du DFI du 23 novembre 2005 sur les additifs (OAdd)12, à l’exception
+du DFI du 23 novembre 2005 sur les additifs (OAdd)15, à l’exception
 du sucralose E955 et du sel d’aspartame-acésulfame E962;
 
-8
-9
-10
 11
 12
+13
+14
+15
 
 Abrogé par le ch. I de l’O du 26 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6141).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
@@ -229,15 +240,15 @@ RS 817.022.21
 
 817.06
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et objets usuels
 
-b.13 agents humectants: en quantité totale ne dépassant pas 10 % masse, et 60 %
+b.16 agents humectants: en quantité totale ne dépassant pas 10 % masse, et 60 %
 masse s’il s’agit de tabac pour pipe à eau; les agents humectants autorisés
 sont: glycérol, sorbitol, 1,2-propylèneglycol, 1,3-butylèneglycol, triéthylèneglycol, acide orthophosphorique et acide alphaglycérophosphorique et leurs
 sels de sodium, de potassium, de calcium et de magnésium;
 
-13
-14
+16
+17
 
 4
 
@@ -267,7 +278,7 @@ ester éthylique ou propylique de l’acide parahydroxybenzoïque et
 ses sels de sodium, jusqu’à 5 g par kilogramme chacun
 – 2(thiazolyl-4-)-2-benzimidazole et acide formique, jusqu’à 1,5 g
 par kilogramme chacun,
-3.14 pour le tabac pour pipe à eau:
+3.17 pour le tabac pour pipe à eau:
 – acide propionique jusqu’à 5 g par kilogramme;
 
 e.
@@ -276,7 +287,8 @@ adhésifs et liants: les agents gélifiants et épaississants conformément à
 l’annexe 3 OAdd, ainsi que gélatine, gomme laque, collodion, éthylcellulose, acétylcellulose, hydroxyéthylcellulose, hydroxyéthylméthylcellulose,
 hydroxypropylguar et glyoxal; en outre, pour les colles d’enveloppes: dispersions aqueuses d’acétate de polyvinyle et copolymères d’acétate de polyvinyle.
 
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1187).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1187).
 Introduit par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 5161).
 
@@ -289,10 +301,11 @@ Ordonnance sur le tabac
 sèche du produit fini, ne peut dépasser 25 % masse dans les cigarettes, les cigares et
 les articles similaires pour fumeurs, 80 % masse dans le tabac pour pipe à eau et
 30 % masse dans les autres produits du tabac; les enveloppes en matériaux étrangers
-au tabac ne sont pas prises en compte.15
+au tabac ne sont pas prises en compte.18
 3 Sur demande motivée, l’OFSP peut autoriser d’autres substances. L’autorisation
 
-est limitée dans le temps et publiée dans la Feuille officielle suisse du commerce.
+est limitée dans le temps et publiée dans la Feuille officielle suisse du commerce et
+sur Internet.19
 Art. 7
 
 Apprêt des cigares
@@ -304,7 +317,7 @@ de petites quantités d’extrait de bois de campêche, de bois jaune, de baies 
 2 En
 
 outre, les colorants admis dans les denrées alimentaires conformément à
-l’annexe 1, section a, de l’ordonnance du 27 mars 2002 sur les additifs (OAdd)16,
+l’annexe 1, section a, de l’ordonnance du 27 mars 2002 sur les additifs (OAdd)20,
 peuvent être utilisés pour égaliser la coloration.
 Art. 8
 
@@ -325,21 +338,64 @@ c.
 
 10 mg pour le monoxyde de carbone.
 
+Art. 8a21
+
+Propension à l’inflammation des cigarettes
+
+La propension à l’inflammation des cigarettes distribuées en Suisse doit être réduite
+de manière à ce que, sur un échantillon de cigarettes à tester, au maximum 25 % des
+cigarettes se consument sur toute leur longueur lorsqu’on ne tire pas de bouffée.
+
+18
+19
+20
+21
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5161).
+Nouvelle teneur selon le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+[RO 2002 1201, 2004 1843 3039, 2005 1065. RO 2005 6191 art. 7]. Voir actuellement
+l’O du 23 nov. 2005 sur les additifs (RS 817.022.31).
+Introduit par le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+
+5
+
+817.06
+
+Denrées alimentaires et objets usuels
+
+Art. 8b22
+
+Conformité aux exigences selon les art. 8 et 8a
+
+1 Quiconque met des cigarettes sur le marché doit être en mesure d’apporter la
+
+preuve qu’elles sont conformes aux exigences selon les art. 8 et 8a.
+2 Des cigarettes conformes aux normes techniques visées à l’art. 9, al. 4, sont présu-
+
+mées satisfaire aux exigences selon les art. 8 et 8a.
+3 Quiconque met sur le marché des cigarettes qui ne satisfont pas aux normes tech-
+
+niques visées à l’art. 9, al. 4, doit être en mesure d’apporter la preuve qu’elles satisfont d’une autre manière aux exigences selon les art. 8 et 8a.
 Art. 9
 
-Laboratoire d’essais et méthodes de mesure
+Laboratoire d’essai, méthodes de mesure et tests de propension
+à l’inflammation23
 
-1 Les mesures des teneurs en goudron, en nicotine et en monoxyde de carbone des
+1 Les mesures des teneurs en goudron, en nicotine et en monoxyde de carbone et les
 
-cigarettes doivent être réalisées par un laboratoire d’essais:
+tests de propension à l’inflammation des cigarettes doivent être réalisés par un
+laboratoire d’essais:24
 a.
 
 accrédité en Suisse selon les dispositions de l’ordonnance du 17 juin 1996
-sur l’accréditation et la désignation17;
+sur l’accréditation et la désignation25;
 
 b.
 
-reconnu par la Suisse dans le cadre d’un accord international, ou
+reconnu par la Suisse dans le cadre d’un accord international; ou
 
 c.
 
@@ -349,40 +405,52 @@ habilité ou reconnu d’une autre manière, conformément au droit suisse.
 
 qui n’est pas reconnu en vertu de l’al. 1 n’a valeur probante que s’il peut être rendu
 vraisemblable:
-
-15
-16
-17
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5161).
-[RO 2002 1201, 2004 1843 3039, 2005 1065. RO 2005 6191 art. 7]. Voir actuellement
-l’O du 23 nov. 2005 sur les additifs (RS 817.022.31).
-RS 946.512
-
-5
-
-817.06
-
-Police des denrées alimentaires et de divers objets usuels
-
 a.
 
 que les procédures d’essais ou d’évaluation de la conformité qui ont été
-appliquées satisfont aux exigences suisses, et
+appliquées satisfont aux exigences suisses; et
 
 b.
 
 que l’organisme étranger dispose de qualifications équivalentes à celles exigées en Suisse.
 
-3 Les mesures sont réalisées conformément aux règles scientifiques et techniques
+3 Les mesures et tests sont réalisés conformément à l’état des connaissances et de la
 
-reconnues.
-4 L’OFSP publie dans la Feuille fédérale et dans le manuel des denrées alimentaires
+technique.26
+4 Les annexes 1 et 2 de la présente ordonnance désignent les normes techniques
 
-une liste des normes techniques susceptibles de concrétiser les exigences relatives au
-processus de mesures, avec leurs titres et la référence ou l’adresse à laquelle il est
-possible de se les procurer.
+susceptibles de concrétiser les exigences relatives aux processus de mesures et de
+tests.27
+5 L’OFSP met à jour les annexes 1 et 2 de la présente ordonnance d’entente avec le
+
+Secrétariat d’Etat à l’économie (SECO). Lorsqu’il désigne les normes techniques,
+22
+23
+24
+25
+26
+27
+
+6
+
+Introduit par le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+Nouvelle teneur selon le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+Nouvelle teneur selon le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+RS 946.512
+Nouvelle teneur selon le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+Nouvelle teneur selon le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+
+Ordonnance sur le tabac
+
+817.06
+
+l’OFSP veille à ce que celles-ci soient, dans la mesure du possible, harmonisées au
+niveau international.28
 Art. 10
 
 Obligation de déclarer
@@ -420,29 +488,40 @@ cigarette.
 3 Les indications doivent être adressées à l’OFSP dans toutes les langues officielles
 
 et sous une forme électronique se prêtant à la publication, une fois par année, au plus
-tard le 30 septembre.
+tard le 31 décembre.29
 4 L’OFSP rend publiques les données.
-
-6
-
-Ordonnance sur le tabac
 
 Section 4
 
-Etiquetage18
+Etiquetage30
 
 Art. 11
 
 Etiquetage
 
+Lors de la remise au consommateur, toute unité de conditionnement de produits du
+tabac ou de succédanés de tabac doit porter les indications suivantes:31
+28
+29
+30
+
+Introduit par le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+Nouvelle teneur selon le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6141).
+
+7
+
 817.06
 
-Lors de la remise au consommateur, toute unité de conditionnement de produits du
-tabac ou de succédanés de tabac doit porter les indications suivantes: 19
-a.20 la dénomination spécifique visée à l’art. 2, al. 1, let. a, OEDAl21;
+Denrées alimentaires et objets usuels
+
+a.32 la dénomination spécifique visée à l’art. 2, al. 1, let. a, OEDAl33;
 b.
 
-la raison sociale du fabricant au sens de l’art. 16, al. 1, let. b, de la loi fédérale du 21 mars 1969 sur l’imposition du tabac22 ou le numéro de revers
+la raison sociale du fabricant au sens de l’art. 16, al. 1, let. b, de la loi fédérale du 21 mars 1969 sur l’imposition du tabac34 ou le numéro de revers
 attribué par la Direction générale des douanes;
 
 c.
@@ -459,11 +538,8 @@ e.
 pour les cigarettes: les teneurs en goudron, en nicotine et en monoxyde de
 carbone;
 
-f.
-
-les mises en garde générales et complémentaires.
-
-Art. 11a23
+f.35 les mises en garde au sens de l’art. 12.
+Art. 11a36
 
 Dénominations spécifiques pour les succédanés de tabac
 
@@ -500,29 +576,14 @@ b.
 
 3 Les mises en garde complémentaires sont les suivantes:
 
-18
-19
-20
-21
-22
-23
+31
+32
+33
+34
+35
+36
 
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6141).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6141).
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
-alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
-RS 817.022.21
-RS 641.31
-Introduit par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6141).
-
-7
-
-817.06
-
-Police des denrées alimentaires et de divers objets usuels
+8
 
 a.
 
@@ -540,6 +601,21 @@ c.
 d.
 
 «Fumer pendant la grossesse nuit à la santé de votre enfant.»;
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6141).
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
+alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RO 2005 5451).
+RS 817.022.21
+RS 641.31
+Nouvelle teneur selon le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+Introduit par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6141).
+
+Ordonnance sur le tabac
+
+817.06
 
 e.
 
@@ -597,20 +673,8 @@ dépendance.».
 7 Toute unité de conditionnement de produits contenant des succédanés de tabac et
 
 destinés à être fumés doit comporter les mises en garde visées aux al. 2 et 3,
-exception faite de celle visée à l’al. 3, let. g: «Fumer crée une forte dépendance.».24
-
-24
-
-8
-
-Introduit par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6141).
-
-Ordonnance sur le tabac
-
-Art. 1325
-
-817.06
+exception faite de celle visée à l’al. 3, let. g: «Fumer crée une forte dépendance.».37
+Art. 1338
 
 Emplacement, forme et langue des indications
 
@@ -623,7 +687,20 @@ d’étiquettes adhésives ne pouvant pas être enlevées.
 
 langue officielle et les indications visées à l’art. 11, let. e et f, dans toutes les langues
 officielles et selon cet ordre: allemand, français et italien.
+37
+38
+
+Introduit par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6141).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6141).
+
+9
+
+817.06
 Art. 14
+
+Denrées alimentaires et objets usuels
 
 Emplacement et taille des indications relatives aux
 substances nocives
@@ -668,9 +745,6 @@ des mises en garde
 1 Le texte des indications des teneurs en goudron, en nicotine et en monoxyde de
 
 carbone et des mises en garde apparaît comme suit:
-
-25
-
 a.
 
 en caractères gras Helvetica, noirs sur fond blanc, en minuscules, sauf pour
@@ -681,26 +755,29 @@ b.
 centré sur la surface sur laquelle le texte doit être imprimé, parallèlement au
 bord supérieur du paquet;
 
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6141).
-
-9
-
-817.06
 c.
-
-Police des denrées alimentaires et de divers objets usuels
 
 séparé, de manière visuelle, des autres langues officielles;
 
-d.26 entouré d’un cadre noir, d’une épaisseur de 3 mm au minimum et de 4 mm
+d.39
+
+entouré d’un cadre noir, d’une épaisseur de 3 mm au minimum et de 4 mm
 au maximum, n’interférant en aucune façon avec le texte de la mise en garde
 ou de l’information donnée; aucun cadre ne doit figurer sur les produits du
 tabac selon l’art. 12, al. 6.
+
 2 Pour la combinaison des mises en garde complémentaires et des illustrations, le
 
 DFI peut s’écarter des exigences de présentation au niveau de la couleur de l’écriture
 et de l’alignement du texte si cette mesure permet d’obtenir une présentation optimale du texte et de l’image.
+39
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1187).
+
+Ordonnance sur le tabac
 
 Section 5
 
@@ -709,6 +786,8 @@ Protection contre la tromperie, publicité, remise
 Art. 17
 
 Protection contre la tromperie
+
+817.06
 
 1 Les dénominations, les indications et les illustrations figurant sur l’emballage ou
 
@@ -727,11 +806,6 @@ Publicité s’adressant aux jeunes
 
 Est interdite, pour les produits du tabac et pour les produits contenant des succédanés de tabac et destinés à être fumés, toute publicité qui s’adresse spécialement aux
 jeunes de moins de 18 ans (jeunes), notamment:
-
-26
-
-10
-
 a.
 
 dans les lieux fréquentés principalement par les jeunes;
@@ -759,13 +833,7 @@ f.
 par la distribution gratuite, aux jeunes, de produits du tabac et de produits
 contenant des succédanés de tabac et destinés à être fumés;
 
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1187).
-
-Ordonnance sur le tabac
-
 g.
-
-817.06
 
 lors de manifestations culturelles, sportives ou autres, fréquentées principalement par des jeunes.
 
@@ -776,6 +844,12 @@ Remise de cigarettes
 Les cigarettes sont préemballées et remises aux consommateurs dans des emballages
 de 20 cigarettes minimum.
 
+11
+
+817.06
+
+Denrées alimentaires et objets usuels
+
 Section 6
 
 Dispositions finales
@@ -784,12 +858,9 @@ Art. 20
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 1er mars 1995 sur le tabac27 est abrogée.
-2 L’ordonnance du 1er mars 1995 concernant les émoluments perçus pour le contrôle
-des denrées alimentaires28 est modifiée comme suit:
+1 L’ordonnance du 1er mars 1995 sur le tabac40 est abrogée.
+2 ...41
 
-Annexe, let. B. ch. 4
-...
 Art. 21
 
 Dispositions transitoires
@@ -812,22 +883,102 @@ mière fois d’ici au 30 septembre 2005.
 produits destinés à être fumés et contenant des succédanés de tabac doivent faire
 l’objet d’une demande de renouvellement à déposer d’ici au 31 octobre 2005. Jusqu’à ce que la décision soit prise quant à cette autorisation, ces produits peuvent être
 remis aux consommateurs conformément au droit en vigueur jusqu’ici.
+Art. 21a42
+
+Disposition transitoire relative à la modification du 22 août 2012
+
+Les cigarettes qui sont destinées à être distribuées en Suisse et qui ne correspondent
+pas aux exigences de l’art. 8a peuvent encore être importées et fabriquées selon
+l’ancien droit jusqu’au 1er avril 2013. Elles peuvent être, selon l’ancien droit, remises au consommateur jusqu’à épuisement des stocks.
 Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 2004.
 
-27
-28
-
-[RO 1995 1659, 1998 148]
-[RO 1995 1759, 2002 679 ch. I et II, 2004 1115. RO 2005 5451 annexe 2 ch. I 8]
-
-11
-
-817.06
+40
+41
+42
 
 12
 
-Police des denrées alimentaires et de divers objets usuels
+[RO 1995 1659, 1998 148]
+Cette mod. peut être consultée au RO 2004 4533.
+Introduit par le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+
+817.06
+
+Ordonnance sur le tabac
+
+Annexe 143
+(art. 9, al. 4 et 5)
+
+Normes techniques pour mesurer la teneur en goudron,
+en nicotine et en monoxyde de carbone dans le courant
+principal de la fumée de cigarette44
+Numéro
+
+Titre
+
+ISO 4387:2011
+
+Cigarettes – Détermination de la matière particulaire totale et
+de la matière particulaire anhydre et exempte de nicotine au moyen
+d’une machine à fumer analytique de routine (ISO
+4387:2000+Amd 1:2008)
+Cigarettes – Dosage de la nicotine dans les condensats de fumée –
+Méthode par chromatographie en phase gazeuse
+Cigarettes – Dosage de la nicotine dans les condensats de fumée –
+Méthode par chromatographie en phase gazeuse; modification 1
+Cigarettes – Dosage du monoxyde de carbone dans la phase
+gazeuse de fumée de cigarette – Méthode IRND (ISO 8454:2007)
+Cigarettes – Dosage du monoxyde de carbone dans la phase
+gazeuse de la fumée de cigarette – Méthode IRND; modification 1
+Cigarettes – Echantillonnage
+
+ISO 10315:2000
+ISO 10315 Amd 1: 2011
+ISO 8454:2009
+ISO 8454 Amd 1
+ISO 8243:2006
+
+43
+44
+
+Introduite par le ch. II de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+Les normes mentionnées peuvent être obtenues et consultées auprès de la SNV Association Suisse de Normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+
+13
+
+817.06
+
+Denrées alimentaires et objets usuels
+
+Annexe 245
+(art. 9, al. 4 et 5)
+
+Norme technique pour la détermination de la combustibilité
+des cigarettes46
+Numéro
+
+Titre
+
+SN EN ISO 12863:2010
+
+Méthode d’essai normalisée pour évaluer le potentiel incendiaire
+des cigarettes (ISO 12863:2010)
+Cigarettes – Evaluation du potentiel incendiaire – Prescription
+de sécurité
+
+SN EN 16156:2011
+
+45
+46
+
+14
+
+Introduite par le ch. II de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4857).
+Les normes mentionnées peuvent être obtenues et consultées auprès de la SNV Association Suisse de Normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
