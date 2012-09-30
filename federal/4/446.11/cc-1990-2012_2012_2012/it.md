@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/2012_2012_2012"
 title: "Ordinanza del 10 dicembre 1990 per la promozione delle attività giovanili extrascolastiche (Ordinanza sulle attività giovanili, OAG)"
 short: "OAG"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2012_2012_2012/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2012_2012_2012-20040101-it-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2012_2012_2012/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2012_2012_2012-20121001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ extrascolastiche
 446.11
 
 (Ordinanza sulle attività giovanili, OAG)
-del 10 dicembre 1990 (Stato 18 novembre 2003)
+del 10 dicembre 1990 (Stato 1° ottobre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 12 capoverso 1 della legge federale del 6 ottobre 19891 sulla promozione delle attività giovanili extrascolastiche (legge sulle attività giovanili – LAG),
@@ -57,18 +57,20 @@ RU 1990 2012
 1
 RS 446.1
 2
-Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 179).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2002 179).
 
 1
 
 446.11
 Art. 4
 
-Lingue. Arti. Cultura
+Attività giovanili extrascolastiche
 
 Campo d’attività
 
-Il campo d’attività dell’istituzione responsabile comprende segnatamente l’allestimento di manifestazioni, compresi lo scambio di giovani, l’informazione e la documentazione, il coordinamento e la cooperazione su piano nazionale ed internazionale.
+Il campo d’attività dell’istituzione responsabile comprende segnatamente l’allestimento di manifestazioni, compresi lo scambio di giovani, l’informazione e la
+documentazione, il coordinamento e la cooperazione su piano nazionale ed internazionale.
 Art. 5
 
 Strutture
@@ -80,7 +82,7 @@ namento interno, la grandezza, la diffusione geografica, il plurilinguismo, la p
 
 si dedicano esclusivamente alle attività giovanili, che concedono ai giovani autonomia e diritto di codecisione e che favoriscono la parità dei sessi e la partecipazione di
 stranieri.
-3 ...3
+3 …3
 
 Art. 6
 
@@ -92,10 +94,10 @@ espressa con un numero di punti.
 2 I crediti destinati agli importi globali annui sono ripartiti tra le istituzioni responsa-
 
 bili in modo proporzionale al punteggio loro assegnato.4
-3 L’ufficio federale della cultura (UFC) può assegnare gli importi globali annui in
+3 L’ufficio federale delle assicurazioni sociali (UFAS)5 può assegnare gli importi
 
-base a convenzioni in materia di prestazioni piuttosto che in funzione del punteggio.
-Le convenzioni in materia di prestazioni possono essere concluse con istituzioni responsabili:
+globali annui in base a convenzioni in materia di prestazioni piuttosto che in funzione del punteggio. Le convenzioni in materia di prestazioni possono essere concluse
+con istituzioni responsabili:
 a.
 
 che rappresentano a livello nazionale, in qualità di associazione mantello, di
@@ -105,35 +107,45 @@ lettere a–c LAG;
 b.
 
 che forniscono a livello nazionale prestazioni notevoli a favore delle attività
-giovanili extrascolastiche.5
+giovanili extrascolastiche.6
 
 Art. 7
 
 Formazione dei responsabili d’attività giovanili
 
-1 Per formazione dei responsabili d’attività giovanili s’intende le manifestazioni in-
+1 Per
 
-dette per i giovani dalle istituzioni responsabili (corsi, seminari, cicli di formazione,
-ecc.). Questa formazione deve distinguersi chiaramente dalle attività statutarie ordinarie, curare il perfezionamento o la formazione continua dei partecipanti destinati a
-funzioni direttive e di consulenza, nonché migliorare le loro conoscenze e capacità.
+formazione dei responsabili d’attività giovanili s’intende le manifestazioni
+indette per i giovani dalle istituzioni responsabili (corsi, seminari, cicli di forma-
+
 3
 4
 5
 
+6
+
 2
 
-Abrogato dal n. I dell’O del 7 dic. 2001 (RU 2002 179).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 179).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 179).
+Abrogato dal n. I dell’O del 7 dic. 2001, con effetto dal 1° gen. 2002 (RU 2002 179).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2002 179).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è stato tenuto
+conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 7 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2002 179).
 
-Promozione delle attività giovanili extrascolastiche – O
+Ordinanza sulle attività giovanili
 
 446.11
 
-2 L’UFC conviene con le istituzioni responsabili i requisiti riguardanti la formazione
+zione, ecc.). Questa formazione deve distinguersi chiaramente dalle attività statutarie
+ordinarie, curare il perfezionamento o la formazione continua dei partecipanti destinati a funzioni direttive e di consulenza, nonché migliorare le loro conoscenze e
+capacità.
+2 L’UFAS conviene con le istituzioni responsabili i requisiti riguardanti la forma-
 
-dei responsabili di attività giovanili.6
-Art. 87
+zione dei responsabili di attività giovanili.7
+Art. 88
 
 Calcolo delle indennità assegnate per la formazione dei responsabili
 di attività giovanili
@@ -144,7 +156,8 @@ formazione dei responsabili di attività giovanili è indennizzata una volta
 all’anno.
 
 2 Le prestazioni delle istituzioni responsabili sono valutate secondo un sistema di
-punteggi che tiene conto in particolare del numero di giorni di formazione, del numero dei partecipanti e dell’importanza regionale o nazionale dei corsi.
+punteggi che tiene conto in particolare del numero di giorni di formazione, del
+numero dei partecipanti e dell’importanza regionale o nazionale dei corsi.
 3 Le istituzioni responsabili ricevono un’indennità calcolata in funzione del numero
 
 di punti a loro attribuiti. È fatto salvo l’articolo 6 capoverso 1 della legge sulle attività giovanili.
@@ -181,30 +194,33 @@ Spese computabili
 1 Si considerano spese computabili nel senso dell’articolo 6 capoverso 1 della LAG
 
 le spese d’esercizio dovute alla preparazione ed all’attuazione delle attività statutarie
+
+7
+8
+
+Nuovo testo giusta il n. I dell’O del 7 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2002 179).
+Nuovo testo giusta il n. I dell’O del 22 dic. 1993, in vigore dal 1° gen. 1994
+(RU 1994 18).
+
+3
+
+446.11
+
+Attività giovanili extrascolastiche
+
 ordinarie dell’istituzione responsabile (importi globali annui) o all’attuazione di un
 progetto (sussidi a progetti particolari).
 2 Non sono computabili le spese per investimenti straordinari nonché quelle cagio-
 
 nate per colpa dell’istituzione responsabile (multe, ammortamenti di prestiti, indennità, ecc.). Tali spese non sono sussidiabili.
-
-6
-7
-
-Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 179).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1993 (RU 1994 18).
-
-3
-
-446.11
 Art. 12
-
-Lingue. Arti. Cultura
 
 Determinazione e versamento dei sussidi
 
-1 L’UFC è competente per la determinazione e il pagamento dei sussidi. Il Consiglio
+1 L’UFAS è competente per la determinazione e il pagamento dei sussidi. Il Consi-
 
-svizzero delle attività giovanili partecipa al calcolo degli importi globali annui.
+glio svizzero delle attività giovanili partecipa al calcolo degli importi globali annui.
 2 Le persone e gli organi consultati delle associazioni mantello che si occupano delle
 
 attività giovanili devono trattare in modo confidenziale le informazioni di cui sono
@@ -216,120 +232,125 @@ Presentazione delle domande
 1 Le
 
 domande inerenti all’ottenimento di importi globali annui vanno presentate
-all’UFC entro la fine di marzo, corredate del conto dei risultati e del bilancio dell’esercizio decorso, nonché del programma e del preventivo dell’anno corrente.
-L’UFC notifica le sue decisioni e conclude le convenzioni in materia di prestazioni al
-più tardi entro il 1° luglio.8
+all’UFAS entro la fine di marzo, corredate del conto dei risultati e del bilancio dell’esercizio decorso, nonché del programma e del preventivo dell’anno corrente.
+L’UFAS notifica le sue decisioni e conclude le convenzioni in materia di prestazioni
+al più tardi entro il 1° luglio.9
 2 Le domande d’indennità per la formazione dei responsabili delle attività giovanili
 
-vanno presentate all’UFC, corredate del conteggio delle spese, al più tardi alle seguenti scadenze: 31 maggio per il 1° trimestre, 31 agosto per il 2° trimestre, 30 novembre per il 3° trimestre, 28 febbraio per il 4° trimestre. L’UFC decide al più tardi
-alla fine di aprile dell’anno seguente.9
-3 Le domande di sussidio inerenti a determinati progetti vanno presentate all’UFC
-prima dell’attuazione del progetto. L’UFC decide in merito il 31 marzo, 30 giugno,
+vanno presentate all’UFAS, corredate del conteggio delle spese, al più tardi alle
+seguenti scadenze: 31 maggio per il 1° trimestre, 31 agosto per il 2° trimestre,
+30 novembre per il 3° trimestre, 28 febbraio per il 4° trimestre. L’UFAS decide al
+più tardi alla fine di aprile dell’anno seguente.10
+3 Le domande di sussidio inerenti a determinati progetti vanno presentate all’UFAS
+
+prima dell’attuazione del progetto. L’UFAS decide in merito il 31 marzo, 30 giugno,
 30 settembre e 31 dicembre.
-4 L’UFC fornisce i moduli per le domande.
+4 L’UFAS fornisce i moduli per le domande.
+
+9
+10
+
+4
+
+Nuovo testo giusta il n. I dell’O del 7 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2002 179).
+Nuovo testo giusta il n. I dell’O del 22 dic. 1993, in vigore dal 1° gen. 1994
+(RU 1994 18).
+
+Ordinanza sulle attività giovanili
+
+446.11
 
 Capitolo 2: Altre prestazioni
-Art. 1410
+Art. 1411
 Art. 15
 
 Consegna gratuita di stampati federali
 
 1 Le istituzioni sussidiabili giusta la LAG possono ottenere gratuitamente dall’Uffi-
 
-cio centrale federale degli stampati e del materiale (UCFSM)11 gli stampati federali
+cio centrale federale degli stampati e del materiale (UCFSM)12 gli stampati federali
 occorrenti per le loro attività.
-2 D’intensa con la Cancelleria federale e con gli Uffici interessati, l’UFC allestisce
+2 D’intensa con la Cancelleria federale e con gli Uffici interessati, l’UFAS allestisce
+
 ogni anno in casi giustificati, anche più spesso - un elenco degli stampati ottenibili
 gratuitamente.
 3 Presupposto
 
 per la consegna gratuita è la presentazione di un’attestazione
-dell’UFC, che va presentata all’UFCMS.
-
-8
-9
-10
-11
-
-4
-
-Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 179).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1993 (RU 1994 18).
-Abrogato dal n. I dell’O del 22 dic. 1993 (RU 1994 18).
-Ora: Ufficio federale delle costruzioni e della logistica, Diffusione delle pubblicazioni.
-
-Promozione delle attività giovanili extrascolastiche – O
-
+dell’UFAS, che va presentata all’UFASMS.
 Art. 16
-
-446.11
 
 Materiale dell’esercito e materiale sportivo
 
-1 Per la formazione dei responsabili d’attività giovanili è prestato gratuitamente ma-
+1 Per
 
-teriale dell’esercito e materiale sportivo.
+la formazione dei responsabili d’attività giovanili è prestato gratuitamente
+materiale dell’esercito e materiale sportivo.
+
 2 La Scuola federale dello sport di Macolin (SFSM) è competente per la consegna del
 
 materiale.
 3 Presupposto per il prestito gratuito del materiale è la presentazione di un’attesta-
 
-zione dell’UFC, che va presentata alla SFSM.
+zione dell’UFAS, che va presentata alla SFSM.
 
 Capitolo 3: Altre disposizioni
-Art. 17
+Art. 1713
 
 Coordinamento con la promozione della ginnastica e dello sport
 
-1 Una
+1 Una medesima attività non può essere promossa simultaneamente in virtù della
 
-medesima attività non può esser promossa simultaneamente in virtù della
-legge federale, del 17 marzo 197212, che promuove la ginnastica e lo sport, e della
-LAG.
-2 Se è fatto valere un riconoscimento nel senso dell’articolo l9 dell’ordinanza del DFI
+legge del 17 giugno 201114 sulla promozione dello sport e della LAG.
+2 Se per la formazione di responsabili delle attività giovanili è fatto valere un ricono-
 
-del 10 novembre 198013 concernente Gioventù e Sport (OG + S) per la formazione di
-responsabili delle attività giovanili la procedura è disciplinata dal capitolo 3 della
-OG + S. Il riconoscimento va chiesto direttamente alla SFSM.
-3 L’UFC non rilascia riconoscimenti a chi abbia compiuto una formazione di respon-
+scimento ai sensi delle disposizioni del programma «Gioventù+Sport», la procedura
+è disciplinata dall’ordinanza del 23 maggio 201215 sulla promozione dello sport.
+3 L’UFAS non rilascia riconoscimenti ai partecipanti alla formazione dei quadri di
 
-sabile di attività giovanili.
-4 L’UFC e la SFSM coordinano l’esecuzione delle due leggi federali.
+Gioventù+Sport.
+4 L’UFAS e l’UFSPO coordinano l’esecuzione delle due leggi federali.
 
+11
+12
+13
+14
+15
+
+Abrogato dal n. I dell’O del 22 dic. 1993, con effetto dal 1° gen. 1994 (RU 1994 18).
+Ora: Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni federali,
+3003 Berna.
+Nuovo testo giusta l’art. 82 n. 4 dell’O del 23 mag. 2012 sulla promozione dello sport,
+in vigore dal 1° ott. 2012 (RU 2012 3967).
+RS 415.0
+RS 415.01
+
+5
+
+446.11
 Art. 18
+
+Attività giovanili extrascolastiche
 
 Collaborazione con le associazioni mantello che si occupano
 d’attività giovanili
 
-L’UFC indice almeno una volta all’anno una seduta di coordinamento con le associazioni mantello che si occupano d’attività giovanili.
-Art. 1914
+L’UFAS indice almeno una volta all’anno una seduta di coordinamento con le associazioni mantello che si occupano d’attività giovanili.
+Art. 1916
 
 Commissione federale per l’infanzia e la gioventù
 
 La Commissione federale per l’infanzia e la gioventù elabora il proprio regolamento
 che deve essere approvato dal DFI.
 
-12
-13
-
-14
-
-RS 415.0
-[RU 1980 1749, 1981 398, 1983 385 1055 , 1984 1021, 1986 20, 1987 30, 1988 52,
-1989 302, 1990 1079, 1991 2574, 1993 12 3185, 1994 101 1462, 1995 1402 4842,
-1996 3115, 1997 1381, 2000 2974. RU 2002 4040 art. 55]. Vedi ora l'O del DDPS del 7
-nov. 2002 concernente Gioventù e Sport (RS 415.31).
-Nuovo testo giusta il n. I dell'O del 26 set. 2003, in vigore dal 1° gen. 2004 (RU 2003
-3993).
-
-5
-
-446.11
-
 Capitolo 4: Entrata in vigore
 Art. 20
 La presente ordinanza entra in vigore il 1° gennaio 1991.
 
+16
+
 6
 
-Lingue. Arti. Cultura
+Nuovo testo giusta il n. I dell’O del 26 set. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3993).
