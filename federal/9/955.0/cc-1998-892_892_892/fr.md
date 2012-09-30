@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Loi fédérale du 10 octobre 1997 concernant la lutte contre le blanchiment d'argent et le financement du terrorisme (Loi sur le blanchiment d'argent, LBA)"
 short: "LBA"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20100101-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale
 concernant la lutte contre le blanchiment d’argent
 et le financement du terrorisme dans le secteur financier
 (Loi sur le blanchiment d’argent, LBA)1
-du 10 octobre 1997 (Etat le 1er janvier 2010)
+du 10 octobre 1997 (Etat le 1er octobre 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 2, 31quater, 34, al. 2, et 64bis de la constitution2,
@@ -52,23 +52,23 @@ RO 1998 892
 1
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 2
-[RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 95, 98, 103 et
-123 de la Constitution du 18 avril 1999 (RS 101).
+[RS 1 3]. Aux disp. mentionnées correspondent actuellement les art. 95, 98, 103 et 123 de
+la Cst. du 18 avril 1999 (RS 101).
 3
 FF 1996 III 1057
 4
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 5
 RS 311.0
 6
 RS 952.0
 7
 Nouvelle teneur selon le ch. II 9 de l’annexe à la loi du 23 juin 2006 sur les placements
-collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
+collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 
 1
 
@@ -142,17 +142,17 @@ g.
 conservent ou gèrent des valeurs mobilières.
 
 Introduite par le ch. II 9 de l’annexe à la loi du 23 juin 2006 sur les placements collectifs,
-en vigueur depuis le 1er janv. 2007 (RS 951.31).
+en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 RS 951.31
 Nouvelle teneur selon le ch. II 9 de l’annexe à la loi du 23 juin 2006 sur les placements
-collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
+collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 379; FF 2005 5993).
 RS 961.01
 RS 954.1
 Introduite par le ch. 4 de l’annexe à la loi du 18 déc. 1998 sur les maisons de jeu,
-en vigueur depuis le 1er avril 2000 (RS 935.52).
+en vigueur depuis le 1er avril 2000 (RO 2000 677; FF 1997 III 137).
 RS 935.52
 Abrogée par le ch. II 8 de l’annexe à la loi du 17 déc. 2004 sur la surveillance des
-assurances, avec effet au 1er janv. 2006 (RS 961.01).
+assurances, avec effet au 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
 
 955.0
 
@@ -218,12 +218,12 @@ besoin, les adaptent.18
 
 Phrase introduite par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 3
 
@@ -300,7 +300,7 @@ pouvoir de disposition sur ces valeurs ou que celles-ci servent au financement d
 
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 RS 311.0
 
 955.0
@@ -363,10 +363,10 @@ ch. 1, ou 305bis CP23,´
 
 Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 RS 311.0
 
 5
@@ -434,19 +434,19 @@ mesure de le faire.
 
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 Abrogé par selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, avec effet au 1er fév. 2009
-(RO 2009 361 367; FF 2007 5919).
+(RO 2009 361; FF 2007 5919).
 Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 
 955.0
 
@@ -519,10 +519,10 @@ organisme d’autorégulation reconnu.
 
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 RS 311.0
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 7
 
@@ -582,19 +582,19 @@ CP38 a été commise;
 8
 
 Abrogé par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Abrogé par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 RS 311.0
 
 955.0
@@ -667,15 +667,15 @@ règlements;
 
 Introduite par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis
-le 1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+le 1er fév. 2009 (RO 2009 361; FF 2007 5919).
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Introduit par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 9
 
@@ -738,15 +738,15 @@ irrégularités, elle le consigne dans son rapport.
 10
 
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Introduit par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Abrogé par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Introduit par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 955.0
 
@@ -803,16 +803,16 @@ suite pénale compétente lorsque des soupçons fondés permettent de présumer:
 55
 
 Introduit par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 RS 221.302
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 RS 956.1
 Abrogés par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
+de cette mod. dans tout le texte.
 RS 360
 
 11
@@ -850,7 +850,7 @@ Reconnaissance
 
 1 Les organismes d’autorégulation doivent satisfaire aux exigences suivantes pour
 
-être reconnues comme tels:
+être reconnus comme tels:
 a.
 
 disposer d’un règlement au sens de l’art. 25;
@@ -867,10 +867,9 @@ garantir que les personnes et les organes de révision chargés du contrôle:
 2. présentent toutes garanties quant à une activité de contrôle irréprochable,
 3. sont indépendantes de la direction et de l’administration des intermédiaires financiers qu’ils doivent contrôler.
 
-2 L’organisme d’autorégulation de La Poste Suisse au sens de la loi du 30 avril 1997
+2 Les organismes d’autorégulation des entreprises de transport concessionnaires au
 
-sur l’organisation de La Poste58 et celui des entreprises de transport concessionnaires
-au sens de la loi du 20 mars 2009 sur le transport de voyageurs59 doivent être indépendants de la direction.60
+sens de la loi du 20 mars 2009 sur le transport de voyageurs58 doivent être indépendants de la direction.59
 Art. 25
 
 Règlement
@@ -880,30 +879,27 @@ Règlement
 
 sont affiliés les obligations de diligence définies au chap. 2 et règlent les modalités
 d’application.
+3 Ils définissent en outre dans ce règlement:
+
 56
 57
 
 58
 59
-60
 
 12
 
 RS 311.0
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
-RS 783.1
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 RS 745.1
-Nouvelle teneur selon le ch. II 22 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+Nouvelle teneur selon le ch. II 3 de l’annexe à la loi du 17 déc. 2010 sur l’organisation de
+la Poste, en vigueur depuis le 1er oct. 2012 (RO 2012 5043; FF 2009 4731).
 
 955.0
 
 Loi
-
-3 Ils définissent en outre dans ce règlement:
 
 a.
 
@@ -926,8 +922,8 @@ Listes
 liés et celle des personnes auxquelles ils refusent l’affiliation.
 2 Ils communiquent ces listes et toutes les modifications qui y sont apportées à la
 
-FINMA.61
-Art. 2762
+FINMA.60
+Art. 2761
 
 Echange d’informations et obligation de dénoncer
 
@@ -958,17 +954,10 @@ qu’ils exercent dans le cadre de la présente loi et lui communiquent une list
 décisions de sanction rendues pendant la période faisant l’objet du rapport.
 4 Les organisations d’autorégulation dénoncent immédiatement le cas au bureau de
 
-communication lorsque des soupçons fondés permettent de présumer:63
-
-61
-62
-63
-
-64
-
+communication lorsque des soupçons fondés permettent de présumer:62
 a.
 
-qu’une infraction au sens des art. 260ter, ch. 1, ou 305bis du code pénal64 a
+qu’une infraction au sens des art. 260ter, ch. 1, ou 305bis du code pénal63 a
 été commise;
 
 b.
@@ -980,13 +969,22 @@ c.
 que des valeurs patrimoniales sont soumises au pouvoir de disposition d’une
 organisation criminelle; ou
 
+d.64 que des valeurs patrimoniales servent au financement du terrorisme
+(art. 260quinquies, al. 1, CP).
+
+60
+61
+62
+
+63
+
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 RS 311.0
 
 13
@@ -995,18 +993,16 @@ RS 311.0
 
 Blanchiment d’argent
 
-d.65 que des valeurs patrimoniales servent au financement du terrorisme
-(art. 260quinquies, al. 1, CP).
 5 Les organismes d’autorégulation sont dispensés de l’obligation d’informer au sens
 
 de l’al. 4 si un intermédiaire financier qui leur est affilié y a déjà satisfait.
-Art. 2866
+Art. 2865
 
 Retrait de la reconnaissance
 
 1 La FINMA ne retire la reconnaissance d’un organisme d’autorégulation en vertu de
 
-l’art. 37 de la loi du 22 juin 2007 sur la surveillance des marchés financiers67
+l’art. 37 de la loi du 22 juin 2007 sur la surveillance des marchés financiers66
 qu’après sommation préalable.
 2 Lorsque la reconnaissance est retirée à un organisme d’autorégulation, les inter-
 
@@ -1027,56 +1023,59 @@ Collaboration entre les autorités suisses
 
 Art. 29
 
-Echange d'informations entre les autorités68
+Echange d'informations entre les autorités67
 
 1 La FINMA, la Commission fédérale des maisons de jeu et le bureau de communi-
 
 cation peuvent échanger tous les renseignements et documents nécessaires à
-l’application de la présente loi.69
-2 …70
+l’application de la présente loi.68
+2 …69
+3 Le bureau de communication informe la FINMA et la Commission fédérale des
+
+maisons de jeu des décisions rendues par les autorités cantonales de poursuite
+pénale.70
+64
 
 65
-
 66
 67
-68
 
+68
 69
+
 70
 
 14
 
 Introduite par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 RS 956.1
 Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Abrogé par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, avec effet au 1er fév. 2009
-(RO 2009 361 367; FF 2007 5919).
+(RO 2009 361; FF 2007 5919).
+Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 955.0
 
 Loi
 
-3 Le bureau de communication informe la FINMA et la Commission fédérale des
-
-maisons de jeu des décisions rendues par les autorités cantonales de poursuite
-pénale.71
-Art. 29a72
+Art. 29a71
 
 Autorités pénales
 
 1 Les autorités pénales annoncent sans délai au bureau de communication toutes les
 
 procédures pendantes en rapport avec les art. 260ter, ch. 1, 260quinquies, al. 1, 305bis et
-305ter, al. 1, CP73. Elles lui font parvenir sans délai les jugements et les décisions de
+305ter, al. 1, CP72. Elles lui font parvenir sans délai les jugements et les décisions de
 non-lieu correspondants, y compris leur motivation.
 2 De plus, elles annoncent sans délai au bureau de communication les décisions
 
@@ -1096,52 +1095,54 @@ Section 2
 
 Collaboration avec les autorités étrangères
 
-Art. 30 et 3174
+Art. 30 et 3173
 Art. 32
 
-…75
+…74
 
 1 La collaboration du bureau de communication avec les autorités étrangères de
 
 poursuite pénale est régie par l’art. 13, al. 2, de la loi fédérale du 7 octobre 1994 sur
-les Offices centraux de police criminelle de la Confédération76.
+les Offices centraux de police criminelle de la Confédération75.
 2 Le bureau de communication peut en outre transmettre des données personnelles à
 
 des autorités étrangères analogues lorsqu’une loi ou un traité international le prévoit
 ou:
-
+a.76 que l’information est requise exclusivement pour lutter contre le blanchiment d’argent ou le financement du terrorisme (art. 260quinquies, al. 1, CP77);
+b.
 71
-72
 
+72
 73
 74
-75
 
+75
 76
 
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+77
+
+qu’une demande suisse de renseignement doit être motivée;
+
 Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
 RS 311.0
 Abrogés par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Abrogé par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, avec effet au 1er fév. 2009
-(RO 2009 361 367; FF 2007 5919).
+(RO 2009 361; FF 2007 5919).
 RS 360
+Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
+recommandations révisées du Groupe d’action financière, en vigueur depuis le
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
+RS 311.0
 
 15
 
 955.0
 
 Blanchiment d’argent
-
-a.77 que l’information est requise exclusivement pour lutter contre le blanchiment d’argent ou le financement du terrorisme (art. 260quinquies, al. 1, CP78);
-b.
-
-qu’une demande suisse de renseignement doit être motivée;
 
 c.
 
@@ -1152,7 +1153,7 @@ consentement.
 
 res de poursuite pénale au sens de l’al. 1 ou aux autorités étrangères au sens de
 l’al. 2 le nom de l’intermédiaire financier dont il a reçu une communication au sens
-de l’art. 9 ni celui de ses employés.79
+de l’art. 9 ni celui de ses employés.78
 
 Chapitre 5
 
@@ -1163,7 +1164,7 @@ Art. 33
 Principe
 
 Le traitement des données personnelles est régi par la loi fédérale du 19 juin 1992
-sur la protection des données80.
+sur la protection des données79.
 Art. 34
 
 Fichiers en rapport avec l’obligation de communiquer
@@ -1174,42 +1175,14 @@ ments se rapportant aux communications.
 2 Ils ne peuvent transmettre des données de ces fichiers qu’à la FINMA, à la Com-
 
 mission fédérale des maisons de jeu, aux organismes d’autorégulation, au bureau de
-communication et aux autorités de poursuite pénale.81
+communication et aux autorités de poursuite pénale.80
 3 Tant que dure le blocage des avoirs prévu à l’art. 10, al. 1 et 2, les personnes
 
 concernées n’ont pas de droit d’accès au sens de l’art. 8 de la loi fédérale du 19 juin
-1992 sur la protection des données82.
+1992 sur la protection des données81.
 4 Les données doivent être détruites cinq ans après avoir été communiquées aux
 
 autorités compétentes.
-
-77
-
-78
-79
-
-80
-81
-82
-
-16
-
-Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
-RS 311.0
-Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
-RS 235.1
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-RS 235.1
-
-955.0
-
-Loi
-
 Art. 35
 
 Traitement des données par le bureau de communication
@@ -1217,14 +1190,39 @@ Traitement des données par le bureau de communication
 1 Le traitement des données personnelles par le bureau de communication est régi
 
 par la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de
-la Confédération83. Le droit des particuliers d’obtenir des renseignements est régi
+la Confédération82. Le droit des particuliers d’obtenir des renseignements est régi
 par l’art. 8 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de
-police de la Confédération84.85
+police de la Confédération83.84
+
+78
+
+79
+80
+81
+82
+83
+
+16
+
+Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
+recommandations révisées du Groupe d’action financière, en vigueur depuis le
+1er fév. 2009 (RO 2009 361; FF 2007 5919).
+RS 235.1
+Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+RS 235.1
+RS 360
+RS 361
+
+955.0
+
+Loi
+
 2 Le bureau de communication, la FINMA, la Commission fédérale des maisons de
 
 jeu et les autorités de poursuite pénale peuvent échanger des informations au moyen
-d’une procédure d’appel.86
-Art. 35a87
+d’une procédure d’appel.85
+Art. 35a86
 
 Vérification
 
@@ -1261,34 +1259,39 @@ Chapitre 6
 
 Dispositions pénales et voies de droit
 
-Art. 3688
-Art. 3789
+Art. 3687
+Art. 3788
 
 Violation de l’obligation de communiquer
 
 1 Est puni d’une amende de 500 000 francs au plus celui qui, intentionnellement,
 
 enfreint l’obligation de communiquer prévue à l’art. 9.
-83
+2 Si l’auteur agit par négligence, il est puni d’une amende de 150 000 francs au plus.
+3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force,
+
+l’amende est de 10 000 francs au moins.
+
 84
+
 85
 86
+
 87
 88
-89
 
-RS 360
-RS 361
 Nouvelle teneur selon le ch. 9 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes
-d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
+d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008
+(RO 2008 4989; FF 2006 4819).
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Introduit par le ch. 9 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information
-de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
+de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006
+4819).
 Abrogé par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 17
 
@@ -1296,17 +1299,13 @@ marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 
 Blanchiment d’argent
 
-2 Si l’auteur agit par négligence, il est puni d’une amende de 150 000 francs au plus.
-3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force,
-
-l’amende est de 10 000 francs au moins.
-Art. 38 à 4090
+Art. 38 à 4089
 
 Chapitre 7
 
 Dispositions finales
 
-Art. 4191
+Art. 4190
 
 Mise en œuvre
 
@@ -1338,31 +1337,27 @@ ils devront déposer une demande d’autorisation (art. 14).
 
 s’affilier à un organisme d’autorégulation dans les deux ans qui suivent l’entrée en
 vigueur de la présente loi.
-Art. 43
 
-Modification du droit en vigueur
-
-Le code pénal92 est modifié comme suit:
-Art. 305bis, titre marginal
-…
+89
 90
-91
-
-92
 
 18
 
 Abrogés par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
 1er janv. 2010 (RO 2009 361 6401; FF 2007 5919).
-RS 311.0. La modification mentionnée ci-dessous est insérée dans ledit code.
 
 955.0
 
 Loi
 
+Art. 43
+
+Modification du droit en vigueur
+
+…91
 Art. 44
 
 Référendum et entrée en vigueur
@@ -1370,11 +1365,13 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 199893
+Date de l’entrée en vigueur: 1er avril 199892
 
-93
+91
+92
 
-ACF du 16 mars 1998 (RO 1998 904)
+La mod. peut être consultée au RO 1998 892.
+ACF du 16 mars 1998
 
 19
 
