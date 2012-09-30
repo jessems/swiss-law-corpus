@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2012-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120901-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er septembre 2012)
+du 4 avril 2007 (Etat le 1er octobre 2012)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -504,8 +504,8 @@ chandise ne fasse l’objet d’un emploi différent et dans un délai de trois 
 
 10
 
-Nouvelle teneur selon le ch. I de l’O du DFF du 17 juillet 2009, en vigueur depuis le
-1er juillet 2009 (RO 2009 3731).
+Nouvelle teneur selon le ch. I de l’O du DFF du 17 juil. 2009, en vigueur depuis le
+1er juil. 2009 (RO 2009 3731).
 
 7
 
@@ -740,18 +740,18 @@ brut
 
 Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DGD du
 6 juin 2007 (RO 2007 2883), du DFF du 29 juin 2007 (RO 2007 3413), de la DGD du
-30 juin 2007 (RO 2007 3415), du 24 juillet 2007 (RO 2007 3721), du 31 août 2007
+30 juin 2007 (RO 2007 3415), du 24 juil. 2007 (RO 2007 3721), du 31 août 2007
 (RO 2007 4311), du DFF du 27 sept. 2007 (RO 2007 4643), de la DGD du 28 sept. 2007
 (RO 2007 4645), du 31 oct. 2007 (RO 2007 5257), du DFF du 17 déc. 2007 (RO 2008 3),
 de la DGD du 27 fév. 2008 (RO 2008 687), du 29 mai 2008 (RO 2008 2625), du DFF du
 30 juin 2008 (RO 2008 3157), de la DGD du 30 juin 2008, (RO 2008 3219), du
-28 juillet 2008 (RO 2008 3677), du 29 août 2008 (RO 2008 4147), du 30 sept. 2008
+28 juil. 2008 (RO 2008 3677), du 29 août 2008 (RO 2008 4147), du 30 sept. 2008
 (RO 2008 4693), du 29 oct. 2008 (RO 2008 5161), du 26 nov. 2008 (RO 2008 5991), du
 DFF du 19 déc. 2008 (RO 2009 87), de la DGD du 23 déc. 2008 (RO 2009 89), du
 30 janv. 2009 (RO 2009 579), du 27 fév. 2009 (RO 2009 1021), du 25 mars 2009
 (RO 2009 1507), du 29 avril 2009 (RO 2009 1837), du 27 mai 2009 (RO 2009 2619), du
-28 juin 2009 (RO 2009 3549), le ch. II de l’O du DFF du 17 juillet 2009 (RO 2009 3731),
-le ch. I des O de la DGD du 29 juillet 2009 (RO 2009 3945), du 28 août 2009
+28 juin 2009 (RO 2009 3549), le ch. II de l’O du DFF du 17 juil. 2009 (RO 2009 3731),
+le ch. I des O de la DGD du 29 juil. 2009 (RO 2009 3945), du 28 août 2009
 (RO 2009 4551), du 30 sept. 2009 (RO 2009 5175), du 29 oct. 2009 (RO 2009 5691), du
 25 nov. 2009 (RO 2009 6509), du 23 déc. 2009 (RO 2010 67), du 29 janv. 2010
 (RO 2010 531), du 23 fév. 2010 (RO 2010 881), du 30 mars 2010, (RO 2010 1497), du
@@ -761,14 +761,15 @@ ch. I des O de la DGD du 30 août 2010 (RO 2010 3979), du 28 sept. 2010
 (RO 2010 4479), du DFF du 14 oct. 2010 (RO 2010 4607), de la DGD du 28 oct. 2010
 (RO 2010 5015), du 26 nov. 2010 (RO 2010 5831), du DFF du 13 déc. 2010
 (RO 2010 6389), de la DGD du 29 déc. 2010 (RO 2011 111), du 31 janv. 2011
-(RO 2011 489), du 27 mai 2011 (RO 2011 2353), du 27 juillet 2011 (RO 2011 3717), du
-DFF du 11 août 2011 (RO 2011 3895), du DFF du 26 oct. 2011 (RO 2011 5017), du
-28 nov. 2011 (RO 2011 5917), de la DGD du 28 nov. 2011 (RO 2011 5921), du
-21 déc. 2011 (RO 2012 349), du 30 janv. 2012 (RO 2012 701), du 29 fév. 2012
+(RO 2011 489), du 27 mai 2011 (RO 2011 2353), du 27 juil. 2011 (RO 2011 3717),
+du DFF du 11 août 2011 (RO 2011 3895), du DFF du 26 oct. 2011 (RO 2011 5017),
+du 28 nov. 2011 (RO 2011 5917), de la DGD du 28 nov. 2011 (RO 2011 5921),
+du 21 déc. 2011 (RO 2012 349), du 30 janv. 2012 (RO 2012 701), du 29 fév. 2012
 (RO 2012 953), du 27 mars 2012 (RO 2012 1603), de la DGD du 25 avril 2012
 (RO 2012 2395), du DFF du 27 avril 2012 (RO 2012 2581), de la DGD du 29 mai 2012,
-(RO 2012 3135), du 26 juin 2012 (RO 2012 3779), du 27 juillet 2012 (RO 2012 4171) et
-du 27 août 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4581).
+(RO 2012 3135), du 26 juin 2012 (RO 2012 3779), du 27 juil. 2012 (RO 2012 4171), du
+27 août 2012 (RO 2012 4581), du DFF du 21 sept. 2012 (RO 2012 5273) et de la DGD du
+26 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5419).
 RS 632.10 annexe
 
 11
@@ -838,9 +839,8 @@ brut
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
-(Sont considérés comme
-animaux de rente: les
-animaux des espèces
+(Sont considérés comme animaux de rente:
+les animaux des espèces
 chevaline, bovine,
 porcine, ovine et
 caprine, ainsi que les
@@ -1106,8 +1106,9 @@ récipients plus petits n’est pas réputé
 mise en œuvre au sens de
 l’ordonnance.
 0811.
-Autres fruits, non cuits ou cuits à l’eau
-90 90 ou à la vapeur, congelés, non additionnés de sucre ou d’autres édulcorants
+Autres fruits, non cuits ou cuits à
+90 90 l’eau
+ou à la vapeur, congelés, non additionnés de sucre ou d’autres édulcorants
 1001.
 Froment (blé) dur
 19 29 Remarque:
@@ -1234,9 +1235,10 @@ d’amidon
 2.—
 
 pour la fabrication, par
-extrusion, de succédanés de chapelure soufflés ou de liant/farce du
-numéro du tarif
-1904.1090
+extrusion, de succédanés de chapelure
+soufflés ou de
+liant/farce du numéro
+du tarif 1904.1090
 pour la fabrication
 de produits par soufflage ou grillage
 destiné à être fauché
@@ -1338,7 +1340,7 @@ pour l’affouragement
 
 1008.
 
-1108.
+1008.
 
 1102.
 1102.
@@ -1409,15 +1411,15 @@ brut
 
 exempt
 
-4.—
+3.—
 
-4.––
+3.––
 
-4.––
+3.––
 
-4.50
+3.––
 
-4.––
+3.––
 
 20.—
 20.—
@@ -1456,8 +1458,8 @@ triticale
 1104.
 
 20 99 – – d’autres céréales
-Grains de céréales autrement travaillés
-(mondés, aplatis, en flocons, perlés,
+Grains de céréales autrement travaillés (mondés, aplatis, en flocons,
+perlés,
 tranchés ou concassés, par exemple),
 à l’exception du riz du no 1006;
 germes de céréales, entiers, aplatis, en
@@ -1510,33 +1512,33 @@ pour usages techniques
 
 pour usages techniques
 pour usages techniques
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-pour usages techniques
 
 40.—
 40.—
-10.—
 
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-
-10.—
-
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
 pour usages techniques
 
 10.—
+10.—
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
 
 10.—
 
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+
+10.—
 10.—
 10.—
 
@@ -1655,7 +1657,7 @@ pour usages techniques
 —.20
 
 10.—
-9.—
+7.80
 
 10.—
 10.—
@@ -2784,16 +2786,16 @@ préparées
 Graisses et huiles animales ou végéta10 91 les et leurs fractions, autres que les
 20 93 huiles de coco et de palmiste, partiellement ou totalement hydrogénées,
 interestérifiées, réestérifiées ou
-élaïdinisées, même raffinées, mais non
-autrement préparées
+élaïdinisées, même raffinées, mais
+non autrement préparées
 
 1516.
 
 Graisses et huiles animales ou végéta10 99 les et leurs fractions, autres que les
 20 98 huiles de coco et de palmiste, partiellement ou totalement hydrogénées,
 interestérifiées, réestérifiées ou
-élaïdinisées, même raffinées, mais non
-autrement préparées
+élaïdinisées, même raffinées, mais
+non autrement préparées
 
 30
 
@@ -2875,8 +2877,7 @@ dans des récipients plus petits ou dans
 des formes déterminées pour la vente
 au détail ne suffit pas.
 1517.
-Mélanges ou préparations alimentaires
-90 62/ de graisses ou d’huile animales ou
+Mélanges ou préparations alimentai90 62/ res de graisses ou d’huile animales ou
 90 99 végétales ou de fractions de différentes graisses ou huiles, à l’état liquide
 1518.
 Mélanges d’huiles végétales non
@@ -3024,7 +3025,7 @@ exempt
 
 pour usages techniques
 
-1.60
+2.—
 
 utilisé comme substance
 nutritive pour les
@@ -3035,7 +3036,7 @@ pour la fabrication de
 corn flakes et produits
 similaires
 
-––.20
+––.30
 
 pour la mise en œuvre
 industrielle
@@ -3114,6 +3115,7 @@ Jus de raisin, non concentré, non
 61 11 fermenté, sans addition d’alcool, en
 récipients d’une contenance
 excédant 3 l
+
 2009.
 
 Jus autres que de fruits tropicaux,
@@ -3352,10 +3354,9 @@ Préparations d’aliments pour animaux
 90 81 sans valeur nutritive
 90 82 Remarque:
 90 89
-Indiquer dans la déclaration en douane
-d’importation le nom du produit selon
-l’autorisation de la Station de recherche Agroscope Liebefeld-Posieux
-ALP.
+Indiquer dans la déclaration en douane d’importation le nom du produit
+selon l’autorisation de la Station de
+recherche Agroscope LiebefeldPosieux ALP.
 2903.
 Chloroforme (trichlorométhane),
 13 00 technique
@@ -3383,9 +3384,10 @@ butadiène-acrylonitrile
 3920.
 Masse fibreuse formée de fibrilles
 10 00 en polyéthylène, sous forme de
-plaques rectangulaires, imbibées d’eau
-Autres plaques, feuilles et pellicules
+plaques rectangulaires, imbibées
+d’eau
 3920.
+Autres plaques, feuilles et pellicules
 10 00/ en matières plastiques non alvéolaires,
 73 00 autres qu’en fibre vulcanisée, non
 79 90/ renforcées ni stratifiées ni pareille99 00 ment
@@ -3493,8 +3495,9 @@ mécanique (CTMP = Chemical
 Thermo-Mecanical Pulp)
 4802.
 Papiers et cartons Kraft, apprêtés ou
-55 19 frictionnés, présentés en rouleaux dont
-58 10 la largeur excède 36 cm, dont 80 % au
+55 19 frictionnés, présentés en rouleaux
+58 10 dont
+la largeur excède 36 cm, dont 80 % au
 moins en poids de la composition
 fibreuse totale sont constitués par des
 fibres de bois obtenues par le procédé
@@ -3517,10 +3520,10 @@ Papiers et cartons Kraft
 Papiers et cartons Kraft
 
 Papiers Kraft, dont 80 % au moins en
-21 00 poids de la composition fibreuse totale
-sont constitués par des fibres de bois
-obtenues par le procédé chimique au
-sulfate ou à la soude, d’un poids au
+21 00 poids de la composition fibreuse
+totale sont constitués par des fibres de
+bois obtenues par le procédé chimique
+au sulfate ou à la soude, d’un poids au
 m2
 de 115 g et d’une résistance minimale
 à l’éclatement Mullen de 393 kPa
@@ -3699,8 +3702,6 @@ broderie chimique
 
 ––.10
 
-25.—
-
 tissus de fond pour la
 broderie chimique
 
@@ -3720,6 +3721,8 @@ fils, ficelles et cordages
 du numéro du tarif 5607
 
 ––.10
+
+25.—
 
 ––.10
 
@@ -3742,8 +3745,9 @@ pas 60 g par m2
 5208.
 Batiste, calicot, cambric, mousseline,
 11 00/ nansouk, percale et voile, tissées, de
-19 00 coton, écrus, d’un poids supérieur à 60
-g par m2, mais n’excédant pas 120 g
+19 00 coton, écrus, d’un poids supérieur à
+60 g par m2, mais n’excédant pas 120
+g
 par m2
 5208.
 Tissus de coton, écrus ou crémés sur
@@ -3899,8 +3903,8 @@ Fils à haute ténacité en rayonne
 5404.
 
 Monofilaments (élastomères) en
-11 00 polyuréthane, écrus, blanchis ou matés
-en blanc
+11 00 polyuréthane, écrus, blanchis ou
+matés en blanc
 5404.
 Monofilaments synthétiques, d’une
 11 00/ longueur maximale de 1,5 m, même
@@ -3977,10 +3981,10 @@ Tissus de fils de filaments en alcool
 91 00
 92 00
 5408.
-Tissus de fils de filaments artificiels, y
-21 00 compris les tissus obtenus à partir des
-31 00 produits du no 5405, écrus, blanchis
-ou matés en blanc
+Tissus de fils de filaments artificiels,
+21 00 y compris les tissus obtenus à partir
+31 00 des produits du no 5405, écrus,
+blanchis ou matés en blanc
 5509.
 Fils de fibres synthétiques disconti21 00 nues
 99 10
@@ -4116,12 +4120,12 @@ Rubans en tissu de fibres synthétiques
 Bonneterie de jute, imprégnée de
 91 00 caoutchouc naturel par immersion, en
 pièces
-5911.
 Etoffes pour cardes, avec intercalation
+5911.
 10 00 ou recouvrement de caoutchouc ou de
 matières similaires
-6006.
 Autres étoffes de bonneterie de coton
+6006.
 21 00
 23 00
 
@@ -4225,6 +4229,7 @@ Argent, sous formes mi-ouvrées
 7108.
 7110.
 7110.
+7113.
 
 13 00
 
@@ -4237,17 +4242,23 @@ Platine, sous formes brutes ou en
 
 Palladium
 
+Articles de bijouterie ou de joaillerie
+11 00 et leurs parties, en argent
+
 7113.
 
 Articles de bijouterie ou de joaillerie
 19 00 et leurs parties, en autres métaux
 précieux
 7114.
-Articles d’orfèvrerie et leurs parties,
-19 90 en autres métaux précieux
+Articles d'orfèvrerie et leurs parties,
+11 90 en argent
+7114.
 7115.
 7204.
 
+Articles d’orfèvrerie et leurs parties,
+19 90 en autres métaux précieux
 90 20
 
 Autres ouvrages en or ou en platine
@@ -4257,13 +4268,6 @@ Véhicules automobiles, usagés, en fer
 7217.
 Fils en fer ou en aciers non alliés
 10 10
-7225.
-Tôles magnétiques en acier au sili11 11/ cium,
-19 90 en feuilles ou en bandes, sans égard à
-la largeur
-7226.
-11 11/
-19 90
 
 42
 
@@ -4309,8 +4313,12 @@ pour la fonte et la
 récupération des métaux
 précieux
 pour la fonte et la
+récupération des métaux précieux
+pour la fonte et la
 récupération des métaux
 précieux
+pour la fonte et la
+récupération des métaux précieux
 pour la fonte et la
 récupération des métaux
 précieux
@@ -4321,9 +4329,6 @@ pour découpage au
 shredder
 pour la fabrication de
 pointes en fil de fer
-construction de parties
-électriques de machines
-et d’appareils
 
 8.––
 
@@ -4335,9 +4340,10 @@ et d’appareils
 8.––
 8.––
 8.––
+8.––
+8.––
 exempt
 ––.10
-—.20
 
 631.012
 
@@ -4345,21 +4351,32 @@ Ordonnance sur les allégements douaniers
 
 No du tarif
 
+7225.
+
+7226.
+7601.
+7605.
+
 Désignation de la marchandise
+
+Tôles magnétiques en acier au sili11 11/ cium,
+19 90 en feuilles ou en bandes, sans égard à
+la largeur
 
 Emploi
 
-7601.
+Taux du droit
+Fr. par 100 kg
+brut
 
-Aluminium sous forme brute
+construction de parties
+électriques de machines
+et d’appareils
+
+—.20
 
 pour matriçage,
 laminage ou étirage
-
-10.—
-
-Fils en aluminium
-
 pour l’étirage et pour
 la mise en œuvre
 industrielle
@@ -4368,22 +4385,34 @@ des chariots de transport
 à moteur pour
 l’agriculture de la
 position du tarif 8704
+pour le montage dans
+des machines, appareils
+et engins mécaniques
+du chap. 84
 
-—.60
+10.—
 
-7605.
-8408.
-
+11 11/
+19 90
 20 00
-
 21 00
+
+Aluminium sous forme brute
+Fils en aluminium
+
+8408.
 
 Moteurs à piston, à allumage par
 20 10 compression (moteur diesel)
 
-Taux du droit
-Fr. par 100 kg
-brut
+8408.
+
+Moteurs diesel ou semi-diesel
+20 90 des types utilisés pour la propulsion
+de véhicules du chap. 87
+
+—.60
+21.––
 
 21.––
 
