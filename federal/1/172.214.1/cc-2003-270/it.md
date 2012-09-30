@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordinanza del 7 marzo 2003 sull'organizzazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (OOrg-DDPS)"
 short: "OOrg-DDPS"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20111001-it-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20121001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sull’organizzazione del Dipartimento federale della difesa,
 della protezione della popolazione e dello sport
 (OOrg-DDPS)
-del 7 marzo 2003 (Stato 1° ottobre 2011)
+del 7 marzo 2003 (Stato 1° ottobre 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 e 47 capoverso 2 della legge federale del
@@ -117,8 +117,7 @@ di partecipazione delle imprese d’armamento della Confederazione.
 DDPS emana prescrizioni per la tutela del segreto militare e per garantire
 l’equipaggiamento dell’esercito.6
 
-Capitolo 2:
-Aggruppamenti, uffici e altre unità amministrative
+Capitolo 2: Aggruppamenti, uffici e altre unità amministrative
 Sezione 1: La Segreteria generale
 Art. 5
 
@@ -126,12 +125,15 @@ Obiettivi e funzioni
 
 La Segreteria generale esercita le funzioni di cui all’articolo 42 LOGA e assume a
 livello dipartimentale le funzioni principali seguenti:
+a.
 
 5
 6
 
 2
 
+assiste il capodipartimento nel suo ruolo di membro del Consiglio federale e
+nella direzione del DDPS;
 Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6401).
 Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5257). Nuovo testo giusta il n. I dell’O
@@ -139,15 +141,10 @@ del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5965).
 
 Organizzazione del DDPS
 
-a.
-
 172.214.1
 
-assiste il capodipartimento nel suo ruolo di membro del Consiglio federale e
-nella direzione del DDPS;
-
 b.7 è incaricata della strategia e della revisione interna;
-bbis. 8 avvia, pianifica, coordina e controlla gli affari del Dipartimento e segue in
+bbis.8 avvia, pianifica, coordina e controlla gli affari del Dipartimento e segue in
 particolare i principali affari sovradipartimentali;
 c.
 
@@ -173,7 +170,7 @@ provvede alla legislazione, all’applicazione del diritto e alla consulenza giu
 
 h.
 
-...11
+…11
 
 Art. 5a12
 
@@ -216,7 +213,7 @@ Introdotto dal n. I dell’O del 12 dic. 2008 (RU 2008 6405). Abrogato dal n. I 
 
 Cancelleria federale e Dipartimenti federali
 
-Sezione 2:15 ...
+Sezione 2:15 …
 Art. 7
 
 Sezione 3:16 Servizio informazioni civile
@@ -373,11 +370,11 @@ Cancelleria federale e Dipartimenti federali
 
 a.
 
-valuta la situazione rilevante sul piano militare,
+valuta la situazione rilevante sul piano militare;
 
 b.
 
-assicura una prontezza di base dell’esercito adeguata alla situazione,
+assicura una prontezza di base dell’esercito adeguata alla situazione;
 
 c.
 
@@ -414,7 +411,7 @@ a.21 lo Stato maggiore dell’esercito:
 
 b.
 
-... 23
+… 23
 
 c.
 
@@ -501,25 +498,26 @@ Obiettivi e funzioni
 1 In quanto centro per i sistemi militari e civili, l’Aggruppamento armasuisse assicura
 
 all’esercito, al DDPS e a terzi, conformemente alle opzioni politiche, un approvvigionamento, tempestivo e fondato su principi economici, con prodotti e prestazioni
-nei settori dei sistemi d’arma, dei sistemi informatici, del materiale e delle costruzioni.31
+
 24
 25
 26
 27
 28
 29
-30
-31
 
-Introdotta dal n. I dell’O del 10 dic. 2004 (RU 2004 5257).
+30
+
+Introdotta dal n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5257).
 Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5257). Nuovo testo giusta il n. I dell’O
 del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5965).
 RS 814.01
 RS 513.61
 RS 510.411
-RS 120.4
+[RU 2002 377, 2005 4571, 2006 4177 art. 13 4705 n. II 1, 2008 4943 n. I 3 5747 all. n. 2,
+2009 6937 all. 4 n. II 2. RU 2011 1031 art. 31 cpv. 1]. Vedi ora l’O del 4 mar. 2011
+(RS 120.4).
 RS 732.143.3
-Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5257).
 
 7
 
@@ -527,6 +525,7 @@ Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5257).
 
 Cancelleria federale e Dipartimenti federali
 
+nei settori dei sistemi d’arma, dei sistemi informatici, del materiale e delle costruzioni.31
 2 Per
 
 perseguire l’obiettivo di cui al capoverso 1, l’Aggruppamento armasuisse
@@ -574,15 +573,11 @@ c.
 
 il settore di competenza armasuisse Immobili:
 assume il ruolo di organo della costruzione e degli immobili per il portafoglio
-immobiliare del DDPS giusta l’ordinanza del 14 dicembre 199835 sulla gestione immobiliare e la logistica della Confederazione;
+immobiliare del DDPS giusta l’ordinanza del 14 dicembre 1998 35 sulla
+gestione immobiliare e la logistica della Confederazione;
 
 d.
-
-il settore di competenza Scienza e tecnologia:
-assicura il supporto tecnologico per armasuisse e, nell’ambito di reti e
-cooperazioni con partner svizzeri ed esteri, copre le esigenze del DDPS in
-campo scientifico e tecnologico;
-
+31
 32
 33
 34
@@ -590,6 +585,10 @@ campo scientifico e tecnologico;
 
 8
 
+il settore di competenza Scienza e tecnologia:
+
+Nuovo testo giusta il n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005
+(RU 2004 5257).
 Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6405).
 RS 172.056.15
@@ -601,9 +600,12 @@ RU 2008 6279 art 42]. Vedi ora l’O del 5 dic. 2008 (RS 172.010.21).
 
 Organizzazione del DDPS
 
-e.
-
 172.214.1
+
+assicura il supporto tecnologico per armasuisse e, nell’ambito di reti e
+cooperazioni con partner svizzeri ed esteri, copre le esigenze del DDPS in
+campo scientifico e tecnologico;
+e.
 
 l’Ufficio federale di topografia (swisstopo):
 esegue la misurazione geodetica, topografica e cartografica nazionale, allestisce le carte nazionali, esercita la direzione generale e l’alta vigilanza sulla
@@ -655,45 +657,101 @@ d.
 sorveglia l’esecuzione da parte dei Cantoni delle prescrizioni federali concernenti la protezione civile e fornisce loro assistenza nell’istruzione e
 nell’impiego delle organizzazioni della protezione della popolazione;
 
-e.36 rende possibile la diffusione di informazioni in situazioni straordinarie mettendo a disposizione le infrastrutture tecniche necessarie nel caso di mancato
-funzionamento dei mezzi civili ordinari.
-
-36
-
-Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5257).
-
 9
 
 172.214.1
 
 Cancelleria federale e Dipartimenti federali
 
-Sezione 8: Ufficio federale dello sport
-Art. 15
-1 L’Ufficio federale dello sport promuove, conformemente alle opzioni politiche, uno
+e.36 rende possibile la diffusione di informazioni in situazioni straordinarie mettendo a disposizione le infrastrutture tecniche necessarie nel caso di mancato
+funzionamento dei mezzi civili ordinari.
 
-sviluppo multiforme e duraturo dello sport giovanile, dello sport per gli adulti e dello
-sport per gli anziani.
-2 Per perseguire gli obiettivi di cui al capoverso 1, l’Ufficio federale dello sport
-assume le funzioni seguenti:
+Sezione 8: Ufficio federale dello sport
+Art. 1537
+1 L’Ufficio federale dello sport è il centro nazionale di competenza della Confe-
+
+derazione per le questioni inerenti allo sport. Promuove, conformemente alle opzioni
+politiche, uno sviluppo duraturo dello sport e dell’attività fisica come elementi delle
+attitudini fisiche, della salute, dell’istruzione, dell’integrazione e della coesione
+sociali.
+2 Per perseguire tali obiettivi l’Ufficio federale dello sport assume in particolare le
+funzioni seguenti:
+
+36
+37
+
+10
 
 a.
 
-sviluppa obiettivi e strategie per promuovere lo sport e ne valuta le conseguenze;
+sviluppa obiettivi e strategie per promuovere lo sport e l’attività fisica e ne
+valuta gli effetti;
 
 b.
 
-elabora le basi per promuovere lo sport in collaborazione con i Cantoni e le
-organizzazioni sportive;
+delimita le competenze nel campo della salute e dell’attività fisica quotidiana
+con le altre unità amministrative federali competenti in tale ambito;
 
 c.
 
-provvede alla formazione, alla ricerca e allo sviluppo necessari al promovimento dello sport e gestisce i centri nazionali di formazione di Macolin e di
-Tenero;
+gestisce e sostiene programmi e progetti volti alla promozione dello sport e
+dell’attività fisica destinati a tutta la popolazione, segnatamente ai bambini e
+ai giovani;
 
 d.
 
-fornisce prestazioni commerciali accessorie nel suo settore specifico.
+per sostenere la propria attività di promozione pubblica manuali e documentazione che può distribuire gratuitamente o a pagamento;
+
+e.
+
+in collaborazione con le federazioni sportive nazionali promuove e sostiene lo
+sport giovanile di competizione e lo sport di punta nonché l’organizzazione di
+manifestazioni sportive internazionali in Svizzera;
+
+f.
+
+sostiene la progettazione e la costruzione di impianti sportivi di importanza
+nazionale;
+
+g.
+
+gestisce la Scuola universitaria federale dello sport di Macolin che si occupa
+di insegnamento, ricerca e servizi;
+
+h.
+
+gestisce i centri di formazione nel campo dello sport di Macolin e di Tenero, e
+se necessario in altre località;
+
+i.
+
+adotta misure per promuovere la correttezza e la sicurezza nello sport;
+
+j.
+
+fornisce prestazioni per lo sport nell’esercito;
+
+k.
+
+acquista il materiale sportivo per la Confederazione;
+
+l.
+
+gestisce un centro di documentazione nel campo dello sport;
+Nuovo testo giusta il n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005
+(RU 2004 5257).
+Nuovo testo giusta l’art. 82 n. 2 dell’O del 23 mag. 2012 sulla promozione dello sport, in
+vigore dal 1° ott. 2012 (RU 2012 3967).
+
+Organizzazione del DDPS
+
+172.214.1
+
+m. fornisce prestazioni commerciali nel suo settore d’attività;
+n.
+
+coordina le proprie misure con quelle di Cantoni, Comuni e organizzazioni
+sportive e collabora con essi.
 
 Capitolo 3: Disposizioni finali
 Art. 16
@@ -705,7 +763,7 @@ Art. 17
 
 Diritto previgente: abrogazione e modifica
 
-1 L’ordinanza del 13 dicembre 199937 sull’organizzazione del DDPS è abrogata.
+1 L’ordinanza del 13 dicembre 199938 sull’organizzazione del DDPS è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
 
 Art. 18
@@ -714,29 +772,24 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-37
-
-10
-
-[RU 2000 330, 2001 124 art. 12 cpv. 1, 2002 723 all. 2 n. 1 1453, 2003 237]
-
-Organizzazione del DDPS
-
-172.214.1
-Allegato
-(art. 17 cpv. 2)
-
-Modifica del diritto vigente
-…38
-
 38
 
-La mod. può essere consultata alla RU 2003 1808.
+[RU 2000 330, 2001 124 art. 12 cpv. 1, 2002 723 all. 2 n. 1 1453, 2003 237]
 
 11
 
 172.214.1
 
+Cancelleria federale e Dipartimenti federali
+
+Allegato
+(art. 17 cpv. 2)
+
+Modifica del diritto vigente
+…39
+
+39
+
 12
 
-Cancelleria federale e Dipartimenti federali
+La mod. può essere consultata alla RU 2003 1808.
