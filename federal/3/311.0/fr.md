@@ -5,15 +5,15 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 lang: "fr"
-version: "2012-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20120716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20120716-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 311.0
 
 Code pénal suisse
-du 21 décembre 1937 (Etat le 16 juillet 2012)
+du 21 décembre 1937 (Etat le 1er octobre 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 123, al. 1 et 3, de la Constitution1,2
@@ -4524,7 +4524,7 @@ La plainte devra être portée dans les trois mois à partir du jour où
 l’acte de défaut de biens a été délivré.
 Le créancier qui aura entraîné le débiteur à contracter des dettes à la
 légère, à faire des dépenses exagérées, à se livrer à des spéculations
-hasardées, ou qui l’aura exploité usurairement n’aura pas le droit de
+hasardeuses, ou qui l’aura exploité usurairement n’aura pas le droit de
 porter plainte.
 Art. 166
 
@@ -6787,7 +6787,7 @@ visés aux titres 12bis et 12ter ou dans le but d’opprimer ou de
 dominer systématiquement un groupe racial;
 
 j. Autres actes
-humains
+inhumains
 
 j.
 
@@ -8469,7 +8469,7 @@ domaines de la médecine ou de la santé publique sera puni en vertu de
 l’art. 321.
 
 RS 220
-Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 20 mars 2009 sur les conseils en
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 20 mars 2009 sur les conseils en
 brevets, en vigueur depuis le 1er juillet 2011 (RO 2011 2259; FF 2008 327).
 285 Introduit par le ch. 4 de l’annexe à la LF du 19 juin 1992 sur le protection des données,
 en vigueur depuis le 1er juillet 1993 (RO 1993 1945; FF 1988 II 421).
@@ -9962,10 +9962,14 @@ ou un militaire, le service chargé du casier judiciaire transmet les
 données relatives aux peines prononcées.381
 2quater La communication et le constat visés à l’al. 2ter peuvent être
 effectués par une interface entre le SIPA et le casier judiciaire.382
+2quinquies L’Office fédéral du sport peut consulter, sur demande écrite,
+
+les données personnelles relatives à des condamnations afin d’examiner la réputation d’une personne avant de lui attribuer ou de lui retirer
+un certificat de cadre «Jeunesse et sport».383
 3 Le Conseil fédéral peut, si le nombre des demandes de renseigne-
 
 ment le justifie, et après consultation du Préposé fédéral à la protection
-des données et à la transparence383, étendre le droit d’accès visé à
+des données et à la transparence384, étendre le droit d’accès visé à
 l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
 4 Les
 
@@ -9974,12 +9978,7 @@ casier judiciaire déposées dans le cadre d’enquêtes pénales en cours ne
 peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e.
 
 4bis L’autorité visée à l’al. 2, let. j, peut demander par écrit, avec le
-consentement de la personne concernée, à consulter les données personnelles de celle-ci concernant des enquêtes pénales en cours afin
-d’accomplir la tâche visée à l’art. 365, al. 2, let. m.384
-5 Chaque canton désigne un service de coordination pour le traitement
-
-des données enregistrées dans le casier judiciaire.
-378
+consentement de la personne concernée, à consulter les données per378
 379
 380
 381
@@ -9999,15 +9998,25 @@ Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d
 l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
 Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de
 l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
+Introduit par l’art. 34 ch. 1 d’annexe à la LF du 17 juin 2011, en vigueur depuis le 1er oct.
+2012 (RO 2012 3953; FF 2009 7401).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Introduit par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093; FF 2008 2379).
 
 311.0
 
 Code pénal suisse
 
+sonnelles de celle-ci concernant des enquêtes pénales en cours afin
+d’accomplir la tâche visée à l’art. 365, al. 2, let. m.385
+4ter L’Office fédéral du sport peut consulter, sur demande écrite, les
+
+données personnelles concernant des enquêtes pénales en cours afin
+d’examiner la réputation d’une personne avant de lui attribuer un
+certificat de cadre «Jeunesse et sport» ou de le suspendre.386
+5 Chaque canton désigne un service de coordination pour le traitement
+
+des données enregistrées dans le casier judiciaire.
 6 Le Conseil fédéral fixe les modalités, notamment en ce qui concerne:
 
 a.
@@ -10062,11 +10071,26 @@ l’inscription
 1 Les jugements qui prononcent une peine privative de liberté sont
 
 éliminés d’office lorsqu’il s’est écoulé, dès la fin de la durée de la
-peine fixée par le jugement:385
+peine fixée par le jugement:387
 a.
 
 20 ans en cas de peine privative de liberté de cinq ans au
 moins;
+
+385
+
+Introduit par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
+(RO 2009 1093; FF 2008 2379).
+386 Introduit par l’art. 34 ch. 1 de l’annexe à la LF du 17 juin 2011, en vigueur depuis le 1er
+oct. 2012 (RO 2012 3953; FF 2009 7401).
+387 Nouvelle teneur selon l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en
+vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
+
+151
+
+311.0
+
+Code pénal suisse
 
 b.
 
@@ -10077,27 +10101,13 @@ c.
 
 dix ans en cas de peine privative de liberté de moins d’un an;
 
-d.386 dix ans en cas de privation de liberté selon l’art. 25 DPMin387.
+d.388 dix ans en cas de privation de liberté selon l’art. 25 DPMin389.
 2 Les délais fixés à l’al. 1 sont augmentés d’une fois la durée d’une
 
 peine privative de liberté déjà inscrite.
 3 Les jugements qui prononcent une peine privative de liberté avec
 
 sursis, une peine pécuniaire, un travail d’intérêt général ou une amende comme peine principale sont éliminés d’office après dix ans.
-385
-
-Nouvelle teneur selon l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en
-vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
-386 Introduite par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis
-le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
-387 RS 311.1
-
-151
-
-311.0
-
-Code pénal suisse
-
 4 Les
 
 jugements qui prononcent soit une mesure institutionnelle
@@ -10110,28 +10120,56 @@ art. 59 à 61 et 64;
 b.
 
 après dix ans en cas de placement en établissement fermé au
-sens de l’art. 15, al. 2, DPMin.388
+sens de l’art. 15, al. 2, DPMin.390
 
-4bis Les jugements qui prononcent exclusivement un traitement ambulatoire au sens de l’art. 63 sont éliminés d’office après dix ans.389
+4bis Les jugements qui prononcent exclusivement un traitement ambulatoire au sens de l’art. 63 sont éliminés d’office après dix ans.391
 4ter Les jugements qui prononcent exclusivement une mesure au sens
 
 des art. 66 à 67b ou 48, 50 et 50a du code pénal militaire du 13 juin
-1927390, dans sa version du 21 mars 2003391 sont éliminés d’office
-après dix ans.392
+1927392, dans sa version du 21 mars 2003393 sont éliminés d’office
+après dix ans.394
 5 Les délais fixés à l’al. 4 sont augmentés de la durée du solde de la
 peine.
 6 Le délai court:
 
 a.
 
+388
+389
+390
+
+391
+392
+393
+394
+
+152
+
 à compter du jour où le jugement est exécutoire, pour les
 jugements visés aux al. 1, 3 et 4ter;
+
+Introduite par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis
+le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
+RS 311.1
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
+sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
+FF 2005 4425).
+Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
+casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+RS 321.0
+RO 2006 3389
+Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
+casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+
+311.0
+
+Code pénal suisse
 
 b.
 
 à compter du jour de la levée de la mesure ou de la libération
 définitive de la personne concernée, pour les jugements visés
-aux al. 4 et 4bis.393
+aux al. 4 et 4bis.395
 
 7 L’inscription ne doit pas pouvoir être reconstituée après son élimi-
 
@@ -10148,33 +10186,6 @@ consultation
 tion qui la concerne.
 2 Aucune copie ne peut être délivrée.
 
-388
-
-389
-390
-391
-392
-393
-
-152
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
-sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
-FF 2005 4425).
-Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
-casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-RS 321.0
-RO 2006 3389
-Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
-casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
-sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539;
-FF 2005 4425).
-
-Code pénal suisse
-
-311.0
-
 Art. 371
 Extraits du casier 1 Toute personne peut demander au casier judiciaire central suisse un
 judiciaire
@@ -10183,7 +10194,7 @@ destinés à des
 particuliers
 jugements pour crime et pour délit, ainsi que les jugements pour
 
-contravention dans la mesure où une interdiction d’exercer une profession (art. 67) a été prononcée.394
+contravention dans la mesure où une interdiction d’exercer une profession (art. 67) a été prononcée.396
 2 Les jugements concernant les mineurs sont mentionnés dans l’extrait
 
 du casier judiciaire uniquement si le mineur a été condamné comme
@@ -10194,7 +10205,7 @@ casier judiciaire lorsque les deux tiers de la durée déterminante pour
 l’élimination de l’inscription en vertu de l’art. 369 sont écoulés.
 3bis Un jugement qui prononce une peine avec sursis ou sursis partiel
 n’apparaît plus dans l’extrait du casier judiciaire lorsque le condamné
-a subi la mise à l’épreuve avec succès.395
+a subi la mise à l’épreuve avec succès.397
 4 Le jugement qui prononce soit une mesure accompagnant une peine
 
 soit une mesure exclusivement ne figure plus sur l’extrait du casier
@@ -10204,6 +10215,22 @@ de l’inscription en vertu de l’art. 369 est écoulée.
 
 mentionné sur l’extrait du casier judiciaire si cet extrait contient un
 autre jugement pour lequel ce délai n’est pas encore expiré.
+395
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
+sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539;
+FF 2005 4425).
+396 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
+sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539;
+FF 2005 4425).
+397 Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
+casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+
+153
+
+311.0
+
+Code pénal suisse
 
 Titre 7
 Exécution des peines et des mesures, assistance
@@ -10221,27 +10248,13 @@ pénaux en vertu du présent code. Ils sont tenus, contre remboursement
 des frais, d’exécuter les jugements rendus par les autorités pénales de
 la Confédération.
 
-394
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
-sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539;
-FF 2005 4425).
-395 Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
-casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-
-153
-
-311.0
-
-Code pénal suisse
-
 2 Sont
 
 assimilées aux jugements les décisions rendues en matière
 pénale par l’autorité de police ou par toute autre autorité compétente,
 ainsi que les ordonnances des autorités de mise en accusation.
 
-3 Les cantons garantissent l’exécution uniforme des sanctions.396
+3 Les cantons garantissent l’exécution uniforme des sanctions.398
 
 Art. 373
 2. Peines
@@ -10267,12 +10280,28 @@ appartient à la Confédération.
 3 L’allocation octroyée au lésé en vertu de l’art. 73 est réservée.
 4 Les dispositions de la loi fédérale du 19 mars 2004 sur le partage des
 
-valeurs patrimoniales confisquées397 sont réservées.398
+valeurs patrimoniales confisquées399 sont réservées.400
 Art. 375
 3. Travail
 d’intérêt général
 
+398
+
 1 L’exécution du travail d’intérêt général incombe aux cantons.
+
+Introduit par le ch. II 2 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+399 RS 312.4
+400 Introduit par le ch. 1 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs
+patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503;
+FF 2002 423).
+
+154
+
+311.0
+
+Code pénal suisse
+
 2 L’autorité
 
 compétente détermine la nature et la forme du travail
@@ -10292,22 +10321,6 @@ cette tâche à des associations privées.
 2 L’assistance de probation incombe en règle générale au canton dans
 
 lequel la personne prise en charge a son domicile.
-
-396
-
-Introduit par le ch. II 2 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-397 RS 312.4
-398 Introduit par le ch. 1 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs
-patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503;
-FF 2002 423).
-
-154
-
-311.0
-
-Code pénal suisse
-
 Art. 377
 5. Etablissements
 d’exécution des
@@ -10360,6 +10373,13 @@ tation conjointes d’établissements d’exécution des peines et des mesures o
 2 Les cantons s’informent réciproquement des particularités de leurs
 
 établissements, notamment des possibilités de prise en charge, de
+
+155
+
+311.0
+
+Code pénal suisse
+
 traitement et de travail qu’ils offrent; ils collaborent pour la répartition
 des détenus.
 Art. 379
@@ -10381,13 +10401,6 @@ Frais
 1 Les frais d’exécution des peines et des mesures sont à la charge des
 
 cantons.
-
-155
-
-311.0
-
-Code pénal suisse
-
 2 Le condamné est astreint à participer aux frais de l’exécution dans
 
 une mesure appropriée:
@@ -10411,7 +10424,7 @@ du travail et logement externe.
 
 de la participation du condamné aux frais.
 
-Titre 7a399
+Titre 7a401
 Responsabilité en cas de levée de l’internement à vie
 Art. 380a
 1 Lorsqu’une
@@ -10421,11 +10434,23 @@ contre une personne ou de mettre en liberté conditionnelle une personne intern�
 crimes visés à l’art. 64, al. 1bis, la collectivité publique dont relève
 l’autorité répond du dommage qui en résulte.
 
-2 Les dispositions du code des obligations400 sur les actes illicites
+401
+
+156
+
+Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants
+extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961;
+FF 2006 869).
+
+311.0
+
+Code pénal suisse
+
+2 Les dispositions du code des obligations402 sur les actes illicites
 s’appliquent au recours contre l’auteur du crime ainsi qu’à la prescription de l’action en dommages-intérêts ou en réparation du tort moral.
 3 L’action récursoire contre les membres de l’autorité est régie par le
 
-droit cantonal ou par la loi du 14 mars 1958 sur la responsabilité401.
+droit cantonal ou par la loi du 14 mars 1958 sur la responsabilité403.
 
 Titre 8
 
@@ -10439,22 +10464,8 @@ Pour les jugements rendus en vertu du présent code ou d’une autre loi
 fédérale, le droit de grâce sera exercé:
 a.
 
-399
-
 par l’Assemblée fédérale, dans les causes jugées par la Cour
 des affaires pénales ou une autorité administrative fédérale;
-
-Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants
-extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961;
-FF 2006 869).
-400 RS 220
-401 RS 170.32
-
-156
-
-311.0
-
-Code pénal suisse
 
 b.
 
@@ -10464,7 +10475,7 @@ les autorités cantonales.
 Art. 382
 Recours en grâce 1 Le recours en grâce peut être formé par le condamné, par son repré-
 
-sentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.402
+sentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.404
 2 En matière de crimes ou délits politiques et d’infractions connexes
 
 avec un crime ou un délit politiques, le Conseil fédéral ou le gouvernement cantonal peut, en outre, ouvrir d’office une procédure en
@@ -10485,23 +10496,12 @@ commuées en des peines plus douces.
 Art. 384
 2. Amnistie
 
-1 L’Assemblée fédérale peut accorder l’amnistie dans les affaires péna-
-
-les auxquelles le présent code ou une autre loi fédérale s’appliquent.
-2 L’amnistie exclut la poursuite de certaines infractions ou de certaines
-
-catégories d’auteurs et entraîne la remise des peines correspondantes.
-Art. 385
-3. Révision
-
 402
+403
+404
 
-Les cantons sont tenus de prévoir un recours en révision en faveur du
-condamné contre les jugements rendus en vertu du présent code ou
-d’une autre loi fédérale, quand des faits ou des moyens de preuve
-sérieux et dont le juge n’avait pas eu connaissance lors du premier
-procès viennent à être invoqués.
-
+RS 220
+RS 170.32
 Nouvelle teneur selon le ch. 18 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en
 vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
@@ -10511,10 +10511,23 @@ vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
 Code pénal suisse
 
+1 L’Assemblée fédérale peut accorder l’amnistie dans les affaires pénales auxquelles le présent code ou une autre loi fédérale s’appliquent.
+2 L’amnistie exclut la poursuite de certaines infractions ou de certaines
+
+catégories d’auteurs et entraîne la remise des peines correspondantes.
+Art. 385
+3. Révision
+
+Les cantons sont tenus de prévoir un recours en révision en faveur du
+condamné contre les jugements rendus en vertu du présent code ou
+d’une autre loi fédérale, quand des faits ou des moyens de preuve
+sérieux et dont le juge n’avait pas eu connaissance lors du premier
+procès viennent à être invoqués.
+
 Titre 9
 Mesures préventives, dispositions complémentaires et
 dispositions transitoires générales
-Art. 386403
+Art. 386405
 1. Mesures
 préventives
 
@@ -10536,6 +10549,10 @@ Art. 387
 complémentaires
 édictées par le
 Conseil fédéral
+
+405
+
+158
 
 1 Après consultation des cantons, le Conseil fédéral peut édicter des
 
@@ -10559,6 +10576,12 @@ d.
 l’exécution, dans les conditions visées à l’art. 80, des peines et
 des mesures prononcées à l’encontre de femmes;
 
+En vigueur depuis le 1er janv. 2006 selon l’O du 2 déc. 2005 (RO 2005 5723).
+
+311.0
+
+Code pénal suisse
+
 e.
 
 la rémunération du travail du détenu visée à l’art. 83.
@@ -10566,26 +10589,11 @@ la rémunération du travail du détenu visée à l’art. 83.
 1bis Le Conseil fédéral édicte les dispositions relatives à la commission
 
 chargée de juger les possibilités de traiter les personnes internées à vie
-(art. 64c, al. 1), notamment la nomination des membres et leur rémunération, ainsi que la procédure et l’organisation.404
+(art. 64c, al. 1), notamment la nomination des membres et leur rémunération, ainsi que la procédure et l’organisation.406
 2 Le Conseil fédéral peut édicter des dispositions spéciales sur la sépa-
 
 ration des établissements du canton du Tessin sur proposition de
 l’autorité cantonale compétente.
-
-403
-404
-
-158
-
-En vigueur depuis le 1er janv. 2006 selon l’O du 2 déc. 2005 (RO 2005 5723).
-Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants
-extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961;
-FF 2006 869).
-
-311.0
-
-Code pénal suisse
-
 3 Il peut prévoir que des données éliminées du casier judiciaire peu-
 
 vent être conservées à des fins de recherche si la protection de la personnalité est garantie et que les principes de la protection des données
@@ -10630,6 +10638,19 @@ l’ancien droit n’est plus exécutée.
 
 des peines et des mesures et des droits et obligations du détenu
 s’appliquent aussi aux auteurs condamnés en vertu de l’ancien droit.
+
+406
+
+Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants
+extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961;
+FF 2006 869).
+
+159
+
+311.0
+
+Code pénal suisse
+
 Art. 389
 Prescription
 
@@ -10641,13 +10662,6 @@ de l’ancien droit.
 2 Il est tenu compte du temps pendant lequel la prescription a couru
 
 avant l’entrée en vigueur du nouveau droit.
-
-159
-
-311.0
-
-Code pénal suisse
-
 Art. 390
 Infractions
 punies sur
@@ -10690,9 +10704,9 @@ Le présent code entre en vigueur le 1er janvier 1942.
 
 Code pénal suisse
 
-Dispositions finales de la modification du 18 mars 1971405
+Dispositions finales de la modification du 18 mars 1971407
 Dispositions finales de la modification du
-13 décembre 2002406
+13 décembre 2002408
 1. Exécution des peines
 1 L’art. 46 est applicable à la révocation du sursis accordé par un
 
@@ -10701,30 +10715,30 @@ en lieu et place de la peine privative de liberté, une peine pécuniaire
 (art. 34 à 36) ou un travail d’intérêt général (art. 37 à 39).
 2 Les peines accessoires que sont l’incapacité d’exercer une charge ou
 
-une fonction (art. 51 ancien407), la déchéance de la puissance paternelle ou de la tutelle (art. 53 ancien408), l’expulsion en vertu d’un
-jugement pénal (art. 55 ancien409), l’interdiction des débits de boisson
-(art. 56 ancien410) sont supprimées par le fait de l’entrée en vigueur du
+une fonction (art. 51 ancien409), la déchéance de la puissance paternelle ou de la tutelle (art. 53 ancien410), l’expulsion en vertu d’un
+jugement pénal (art. 55 ancien411), l’interdiction des débits de boisson
+(art. 56 ancien412) sont supprimées par le fait de l’entrée en vigueur du
 nouveau droit si elles ont été prononcées en vertu de l’ancien droit.
 3 Les dispositions du nouveau droit relatives à l’exécution des peines
 
 privatives de liberté (art. 74 à 85, 91 et 92), à l’assistance de probation, aux règles de conduite et à l’assistance sociale facultative (art. 93
 à 96) s’appliquent aussi aux auteurs condamnés en vertu de l’ancien
 droit.
-2.411 Prononcé et exécution des mesures
+2.413 Prononcé et exécution des mesures
 1 Les dispositions du nouveau droit relatives aux mesures (art. 56 à 65)
 
 et à leur exécution (art. 90) s’appliquent aussi aux auteurs d’actes
 commis ou jugés avant leur entrée en vigueur. Cependant:
 a.
 
-405
-
-406
 407
+
 408
 409
 410
 411
+412
+413
 
 le prononcé ultérieur de l’internement au sens de l’art. 65,
 al. 2, n’est admissible que si l’internement aurait également
@@ -10752,7 +10766,7 @@ Code pénal suisse
 
 b.
 
-le placement des jeunes adultes en maison d’éducation au travail (art. 100bis dans sa version du 18 mars 1971412) et les
+le placement des jeunes adultes en maison d’éducation au travail (art. 100bis dans sa version du 18 mars 1971414) et les
 mesures applicables aux jeunes adultes (art. 61) ne doivent pas
 durer plus de quatre ans.
 
@@ -10777,7 +10791,7 @@ concernant:
 a.
 
 les mesures éducatives (art. 91 dans sa version du 18 mars
-1971413), à l’exception de celles qui ont été prononcées en vertu de l’art. 91, ch. 2, dans sa version du 18 mars 1971;
+1971415), à l’exception de celles qui ont été prononcées en vertu de l’art. 91, ch. 2, dans sa version du 18 mars 1971;
 
 b.
 
@@ -10787,26 +10801,26 @@ les traitements spéciaux (art. 92, dans sa version du 18 mars
 c.
 
 les astreintes au travail (art. 95, dans sa version du 18 mars
-1971).414
+1971).416
 
 3 Les inscriptions radiées en vertu de l’ancien droit n’apparaissent plus
 
-dans les extraits du casier judiciaire destinés aux particuliers.415
+dans les extraits du casier judiciaire destinés aux particuliers.417
 4. Etablissements d’exécution des mesures
 Les cantons doivent créer des établissements pour l’exécution des
 mesures visées aux art. 59, al. 3, et 64, al. 3, dans les dix ans qui
 suivent l’entrée en vigueur des présentes modifications.
 
-412
-413
 414
+415
+416
 
 RO 1971 777
 RO 1971 777
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
 sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539;
 FF 2005 4425).
-415 Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
+417 Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
 casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
 
 162
