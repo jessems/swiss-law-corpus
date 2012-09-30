@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.111"
 title: "Verordnung über die kantonalen Naturschutzgebiete"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/14903/de"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/14904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3541"
 format: "pdf"
 ---
@@ -34,12 +34,12 @@ Erlass-Datum
 
 In Kraft seit
 
-Verordnung Naturschutzgebiete
+12. März 2001
 
 Inkrafttreten der
 letzten Änderung
 
-1. Juli 2012
+1. Oktober 2012
 
 790.111
 
@@ -72,7 +72,7 @@ Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil
 GS 27.460 vom 1. April 1980
 Regierungsratsverordnung über 2 Naturschutzgebiete in Buus
 
-89 - 1.9.2012
+90 - 1.1.2013
 
 2
 
@@ -161,7 +161,7 @@ Verordnung über das Naturschutzgebiet "Stellihübel-Furtboden", Seltisberg
 Fassung vom 12. Juni 2012 (GS 37.962), in Kraft seit 1. Juli 2012.
 Fassung vom 12. Juni 2012 (GS 37.962), in Kraft seit 1. Juli 2012.
 
-89 - 1.9.2012
+90 - 1.1.2013
 
 4
 
@@ -252,28 +252,31 @@ GS 34.892 vom 25. März 2003
 Verordnung über das Naturschutzgebiet "Sonnenberg", Maisprach
 GS 34.896 vom 25. März 2003
 Verordnung über das Naturschutzgebiet "Allschwiler W ald", Allschwil
-89 - 1.9.2012
+90 - 1.1.2013
 
 6
 
 790.111
 
-GS 35.495 vom 15. März 2005
-Verordnung über das Naturschutzgebiet "Schleipfet", Gemeinde Oltingen
-GS 35.588 vom 5. Juli 2005
-Verordnung über das Naturschutzgebiet "Looch", Ramlinsburg
-GS 35.1016 vom 31. Oktober 2006
-Verordnung über das Naturschutzgebiet “Ermitage-Chilchholz”, Arlesheim
-
 7
 
 790.111
 
-GS 36.931 vom 27. Januar 2009
+GS 35.495 vom 15. März 2005
+Verordnung über das Naturschutzgebiet "Schleipfet", Gemeinde Oltingen
+
 Verordnung über das Naturschutzgebiet "Dittinger W eide und Dittinger W ald",
 Dittingen
+
+GS 35.588 vom 5. Juli 2005
+Verordnung über das Naturschutzgebiet "Looch", Ramlinsburg
+
 GS 36.966 vom 10. März 2009
 Verordnung über das Naturschutzgebiet "Bogental-Gleitenberg", Lauwil
+
+GS 35.1016 vom 31. Oktober 2006
+Verordnung über das Naturschutzgebiet “Ermitage-Chilchholz”, Arlesheim
+
 GS 36.1133 vom 16. Juni 2009
 Verordnung über das Naturschutzgebiet "Neuligen", Anwil
 
@@ -286,83 +289,61 @@ Verordnung über das Naturschutzgebiet "Kleinfegg", Pfeffingen
 
 GS 35.1036 vom 28. November 2006
 Verordnung über das Naturschutzgebiet "Farnsberg", Rickenbach und Ormalingen
+GS 36.52 vom 20. März 2007
+Verordnung über das Naturschutzgebiet “Rumpel-Chlapfen”, Oltingen
+GS 36.436 vom 11. Dezember 2007
+Verordnung über das Naturschutzgebiet "Chrindel ", Rünenberg, Rümlingen und
+Häfelfingen
+GS 36.440 vom 11. Dezember 2007
+Verordnung über das Naturschutzgebiet "Scheidegg", Rünenberg
+GS 36.444 vom 11. Dezember 2007
+Verordnung über das Naturschutzgebiet "Blauenweide", Blauen
+GS 36.891 vom 13. Januar 2009
+Verordnung über das Naturschutzgebiet "Farnsberg", Buus
+GS 36.895 vom 13. Januar 2009
+Verordnung über das Naturschutzgebiet "Rugen", Buus
+GS 36.899 vom 13. Januar 2009
+Verordnung über das Naturschutzgebiet "Schönenberg", Buus und Maisprach
+GS 36.903 vom 13. Januar 2009
+Verordnung über das Naturschutzgebiet "Allmetgraben", Buus
+GS 36.908 vom 20. Januar 2009
+Verordnung über das Naturschutzgebiet "Tannenboden-Allmet", Lampenberg
+GS 36.931 vom 27. Januar 2009
 
 GS 36.1260 vom 1. Dezember 2009
 Verordnung über das Naturschutzgebiet "Eital-Summerholden", Tecknau und
 W enslingen
-
-GS 36.52 vom 20. März 2007
-Verordnung über das Naturschutzgebiet “Rumpel-Chlapfen”, Oltingen
-
 GS 36.1277 vom 8. Dezember 2009
 Verordnung über das Naturschutzgebiet "Martiswald", Roggenburg
-
-GS 36.436 vom 11. Dezember 2007
-Verordnung über das Naturschutzgebiet "Chrindel ", Rünenberg, Rümlingen und
-Häfelfingen
-
 GS 36.1284 vom 15. Dezember 2009
 Verordnung über das Naturschutzgebiet “Studenweid”, Liedertswil
-
-GS 36.440 vom 11. Dezember 2007
-Verordnung über das Naturschutzgebiet "Scheidegg", Rünenberg
-
 GS 37.123 vom 15. Juni 2010
 Verordnung über das Naturschutzgebiet "Landschachen-Huppergruben", Bubendorf und Lausen
-
-GS 36.444 vom 11. Dezember 2007
-Verordnung über das Naturschutzgebiet "Blauenweide", Blauen
-
 GS 37.128 vom 15. Juni 2010
 Verordnung über das Naturschutzgebiet "Gipsgrube Zeglingen", Zeglingen
-
-GS 36.891 vom 13. Januar 2009
-Verordnung über das Naturschutzgebiet "Farnsberg", Buus
-
 GS 37.300 vom 14. Dezember 2010
 Verordnung über das Naturschutzgebiet "Zinggibrunn", Muttenz
-
-GS 36.895 vom 13. Januar 2009
-Verordnung über das Naturschutzgebiet "Rugen", Buus
-
 GS 37.303 vom 14. Dezember 2010
 Verordnung über das Naturschutzgebiet "Strickrain", Sissach
-
-GS 36.899 vom 13. Januar 2009
-Verordnung über das Naturschutzgebiet "Schönenberg", Buus und Maisprach
-
 GS 37.307 vom 14. Dezember 2010
 Verordnung über das Naturschutzgebiet "Bitzenhalde", Läufelfingen
-
-GS 36.903 vom 13. Januar 2009
-Verordnung über das Naturschutzgebiet "Allmetgraben", Buus
-
 GS 37.311 vom 14. Dezember 2010
 Verordnung über das Naturschutzgebiet "Vorderer W isenberg", Läufelfingen
-
-GS 36.908 vom 20. Januar 2009
-Verordnung über das Naturschutzgebiet "Tannenboden-Allmet", Lampenberg
-
 GS 37.423 vom 1. März 2011
 Verordnung über das Naturschutzgebiet "Löffelberg-Baanholz", Liesberg
-
-89 - 1.9.2012
+GS 37.428 vom 1. März 2011
+Verordnung über das Naturschutzgebiet "Falkeflue", Duggingen
+90 - 1.1.2013
 
 8
 
 790.111
 
-GS 37.428 vom 1. März 2011
-Verordnung über das Naturschutzgebiet "Falkeflue", Duggingen
+9
+
 GS 37.433 vom 1. März 2011
 Verordnung über das Naturschutzgebiet "Breiten", Läufelfingen
 
-9
-
-790.111
-
-GS 37.942 vom 12. Juni 2012
-Verordnung über das Naturschutzgebiet "Zwischenflüe", Niederdorf und Lampenberg
 GS 37.946 vom 12. Juni 2012
 Verordnung über das Naturschutzgebiet "Gugger", Niederdorf
 
@@ -374,6 +355,8 @@ Verordnung über das Naturschutzgebiet "Leisenberg", Oberdorf
 
 GS 37.581 vom 28. Juni 2011
 Verordnung über das Naturschutzgebiet "Gebstelli", Roggenburg
+
+790.111
 
 GS 37.954 vom 12. Juni 2012
 Verordnung über das Naturschutzgebiet "Thommeten", Oberdorf
@@ -387,10 +370,22 @@ Niederdorf
 
 GS 37.589 vom 28. Juni 2011
 Verordnung über das Naturschutzgebiet "Chlini Asp", Roggenburg
+
+GS 37.1019 vom 21. August 2012
+Verordnung über das Naturschutzgebiet "Uf Geren", Laufen
+
 GS 37.593 vom 28. Juni 2011
 Verordnung über das Naturschutzgebiet "Ziegelei Oberwil", Oberwil
+
+GS 37.1023 vom 21. August 2012
+Verordnung über das Naturschutzgebiet "Mittler Stürmen", Laufen
+
 GS 37.728 vom 13. Dezember 2011
 Verordnung über das Naturschutzgebiet "Büttenenloch-Stapflen", Ettingen
+
+GS 37.1027 vom 21. August 2012
+Verordnung über das Naturschutzgebiet "Hüttenboden", Laufen
+
 GS 37.733 vom 13. Dezember 2011
 Verordnung über das Naturschutzgebiet "Amselfels", Ettingen
 GS 37.737 vom 13. Dezember 2011
@@ -405,4 +400,6 @@ GS 37.792 vom 20. Dezember 2011
 Verordnung über das Naturschutzgebiet "Brunnhollen", Röschenz
 GS 37.796 vom 20. Dezember 2011
 Verordnung über das Naturschutzgebiet "Forstweid", Röschenz
-89 - 1.9.2012
+GS 37.942 vom 12. Juni 2012
+Verordnung über das Naturschutzgebiet "Zwischenflüe", Niederdorf und Lampenberg
+90 - 1.1.2013
