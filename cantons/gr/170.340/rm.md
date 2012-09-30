@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.340"
 title: "Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen"
 lang: "rm"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/50068/rm"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/50073/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9456"
 format: "pdf"
 ---
@@ -43,13 +43,15 @@ Ils posts da servetsch pon reducir, stritgar u sistir il 13avel salari
 mensil suenter avair tadlà il UPO. Las incaricas per preparar las
 decisiuns ston vegnir inoltradas al UPO fin la fin da settember.
 Art. 57a
-Il departament decida davart la surpigliada dals custs per in'assi- Surpigliada dals
-custs per in'assistenza giuridica tenor l'artitgel 47 LP.
-stenza giuridica
+Il departament decida davart la surpigliada dals custs per in'assi- Surpigliada
+dals custs per
+stenza giuridica tenor l'artitgel 47 LP.
+in'assistenza
+giuridica
 
 1) DG 170.300
 
-1-1-2011
+1-10-2012
 
 1
 
@@ -102,14 +104,15 @@ L'uffizi po delegar experts als examens finals. Il rectur da la scola auta po fa
 
 2
 
-1-1-2011
+1-10-2012
 
 Delegaziun da cumpetenzas als departaments ed als posts da servetsch
 
 170.340
 
-Ils plans dals examens ston vegnir preschentads a l'uffizi per regla 3 mais avant il termin da l'examen.
 2
+
+Ils plans dals examens ston vegnir preschentads a l'uffizi per regla 3 mais avant il termin da l'examen.
 
 6.
 
@@ -150,7 +153,7 @@ surpiglia – cunter indemnisaziun – incumbensas per ellas en il servetschs
 terzas persunas
 rom da ses champ d'incumbensas.
 
-1-1-2011
+1-10-2012
 
 3
 
@@ -201,7 +204,7 @@ Art. 4a
 Il departament reparta il credit global per il servetsch da salvament, per l'instrucziun e per la perscrutaziun sco er per il servetsch
 da pichet sin ils ospitals.
 
-1-1-2011
+1-10-2012
 
 Delegaziun da cumpetenzas als departaments ed als posts da servetsch
 
@@ -253,7 +256,7 @@ Il post da servetsch po admonir vischnancas che surpassan lur
 obligaziuns legalas. El sto er far las propostas correspundentas al
 departament tenor l'alinea 1.
 
-1-1-2011
+1-10-2012
 
 5
 
@@ -272,13 +275,13 @@ Art. 17a
 La cumpetenza da decider davart dispitas pervia da l'appartegnientscha a la cassa en il senn da l'artitgel 23 alinea 1 da la lescha vegn
 surdada al departament.
 
-Dispitas pervia da
-l'appartegnientscha a la cassa
+Dispitas pervia
+da l'appartegnientscha a la cassa
 
 13.
 
-Disposiziuns executivas tar la lescha davart l'agid
-en cas da catastrofas (DG 630.120)
+Disposiziuns executivas tar la lescha davart l'agid en cas
+da catastrofas (DG 630.120)
 Art. 3a
 1
 Il departament fixescha la structura da direcziun dal stab directiv
@@ -313,7 +316,7 @@ da quai èn ils rendaquints ch'èn vegnids approvads da la confede-
 
 6
 
-1-1-2011
+1-10-2012
 
 Delegaziun da cumpetenzas als departaments ed als posts da servetsch
 
@@ -322,35 +325,35 @@ Delegaziun da cumpetenzas als departaments ed als posts da servetsch
 raziun. Quels rendaquints ston vegnir approvads dal departament
 da finanzas e vischnancas.
 Art. 45 al. 2
+2
 Sch'i n'existan naginas disposiziuns legalas davart las cumpeten- Cumpetenzas
 zas da concessiun u sche – sin fundament da la legislaziun speziala – il chantun è cumpetent per conceder contribuziuns, sa drizzan
 las cumpetenzas tenor l'artitgel 51 (delegaziun da cumpetenzas
 d'expensas). Sche – sin fundament da la legislaziun speziala – la
-regenza è cumpetenta per conceder contribuziuns, vegn questa
-cumpetenza surdada als departaments ed als posts da servetsch sco
-suonda:
-a) per contribuziuns unicas fin 5 000 francs per cas singul ils
-posts da servetsch e fin 50 000 francs per cas singul ils departaments;
+regenza è cumpetenta expressivamain per conceder contribuziuns,
+vegn questa cumpetenza surdada als departaments ed als posts da
+servetsch sco suonda:
+a) per contribuziuns unicas fin 5 000 francs per cas singul als
+posts da servetsch e fin 50 000 francs per cas singul als departaments;
 b) per contribuziuns periodicas annualas fin 20 000 francs per
-cas singul ils departaments.
-2
-
+cas singul als departaments.
 Art. 47 al. 4
 4
 El è cumpetent per conceder plainpudairs ad advocatas ed ad advocats che substitueschan il chantun en fatgs da pretensiuns.
 Art. 51 al. 2
-2
 Ils departaments concludan expensas unicas (obligaziuns u pajaments) fin 300 000 francs per unitad. Els pon surpigliar obligaziuns regularas fin 100 000 francs per unitad ed onn. Expensas
-che vegnan fatgas a favur da la defensiun cunter donns pon ils
-departaments concluder senza limitas d'import.
+che vegnan fatgas a favur da la defensiun cunter donns pon ils departaments concluder senza limitas d'import.
+
+2
+
 Art. 52 al. 1 lit. c ed f ed al. 2
-1
 Las cumpetenzas d'expensas valan per:
 c) concluder contracts da fittanza, da locaziun e da leasing sco
 er contracts d'assicuranza che chaschunan custs per il chantun;
 f) acquistar participaziuns en la facultad administrativa e surpigliar obligaziuns eventualas.
 2
 abolì
+1
 
 15.
 
@@ -360,16 +363,17 @@ Art. 10 al. 1 e 2
 Davart il pajament da contribuziuns fin 25 000 francs decida il
 departament.
 
-1-1-2011
+1-10-2012
 
 7
 
 170.340
 
 Delegaziun da cumpetenzas als departaments ed als posts da servetsch
+2
+
 Davart il pajament da las contribuziuns pauschalas annualas e da
 contribuziuns da passa 25 000 francs decida la regenza sin proposta da la cumissiun per promover il sport.
-2
 
 16.
 
@@ -382,17 +386,19 @@ francs conceda il departament.
 2
 Per conceder contribuziuns che surpassan quella summa è cumpetenta la regenza.
 Art. 13 al. 2
-2
 En il singul cas po il departament conceder contribuziuns fin
 10 000 francs.
 
+2
+
 17.
 
-Ordinaziun davart las immobiglias dal chantun
-(OIm; DG 800.110)
+Ordinaziun davart las immobiglias dal chantun (OIm;
+DG 800.110)
 Art. 5 al. 1
 1
-Tar projects gronds fixescha il departament sin proposta da l'uffizi da construcziun auta l'organisaziun dal project per manar in project da construcziun davent da la planisaziun fin a la fin da la realisaziun. El decida spezialmain davart la furmaziun, davart la nominaziun e davart la schliaziun d'ina cumissiun da planisaziun e
+Tar projects gronds fixescha il departament sin proposta da l'uffizi da construcziun auta l'organisaziun dal project per manar in project da construcziun davent da la planisaziun fin a la fin da la realisaziun. El decida spezialmain davart la furmaziun, davart la
+nominaziun e davart la schliaziun d'ina cumissiun da planisaziun e
 da construcziun.
 
 18.
@@ -406,7 +412,7 @@ singul traject, po il chantun er pajar contribuziuns als custs da projectaziun, 
 
 8
 
-1-1-2011
+1-10-2012
 
 Delegaziun da cumpetenzas als departaments ed als posts da servetsch
 
@@ -460,7 +466,7 @@ b) plant sin nunvalaivladad da la lètg (art. 106 al. 1 CCS);
 c) plant sin nunvalaivladad dal partenadi registrà (art. 9 al. 2 LPart);
 d) permissiun da maridar per persunas estras (art. 43 al. 2 e 3 LDIP).
 
-1-1-2011
+1-10-2012
 
 9
 
@@ -472,11 +478,27 @@ d'introducziun
 (art. 5 OCRF;
 DG 217.100)
 
-4. metter en vigur
-il register funsil
-federal
+4. metter en
+vigur il register
+funsil federal
 (art. 20 OCRF;
 DG 217.100)
+
+5. elecziun da
+l'administratura u
+da l'administratur
+dal register da
+commerzi e da
+sia substituziun
+(art. 2 da l'ordinaziun executiva
+davart il register
+da commerzi;
+DG 219.600)
+6. designaziun
+dals meds d'instrucziun obligatorics e permess
+(art. 22 da la
+lescha da scola;
+DG 421.000)
 
 Delegaziun da cumpetenzas als departaments ed als posts da servetsch
 
@@ -489,30 +511,9 @@ La cumpetenza tenor l'artitgel 20 alinea 2 da l'ordinaziun davart il register
 funsil en il chantun Grischun, numnadamain da metter en vigur il register
 funsil federal sin dumonda da l'autoritad da surveglianza, vegn delegada
 al departament.
-
 Art. 6 1)
-5. elecziun da
 La cumpetenza d'eleger l'administratura u l'administratur dal register da
-l'administratura u
-da l'administratur commerzi sco er sia substituta u ses substitut tenor l'artitgel 2 da l'ordinadal register da
-ziun executiva davart il register da commerzi vegn delegada al departacommerzi e da sia ment, nun che la lescha dal persunal surdettia la cumpetenza a la regenza.
-substituziun
-(art. 2 da l'ordinaziun executiva
-davart il register
-da commerzi;
-DG 219.600)
-
-6. designaziun
-dals meds d'instrucziun obligatorics e permess
-(art. 22 da la
-lescha da scola;
-DG 421.000)
-
-7. permissiun excepziunala per ils
-dumbers maximals e minimals
-en scolas primaras (art. 29 da la
-lescha da scola;
-DG 421.000)
+commerzi sco er sia substituta u ses substitut tenor l'artitgel 2 da l'ordinaziun executiva davart il register da commerzi vegn delegada al departament, nun che la lescha dal persunal surdettia la cumpetenza a la regenza.
 
 Art. 7
 La cumpetenza da designar ils meds d'instrucziun tenor l'artitgel 22 da la
@@ -520,9 +521,24 @@ lescha davart las scolas popularas dal chantun Grischun vegn delegada al
 departament.
 
 Art. 8
+7. permissiun
 La cumpetenza da conceder ina permissiun excepziunala limitada tenor
-l'artitgel 29 da la lescha davart las scolas popularas dal chantun Grischun
-vegn delegada a l'uffizi.
+excepziunala per l'artitgel 29 da la lescha davart las scolas popularas dal chantun Grischun
+ils dumbers maxivegn delegada a l'uffizi.
+mals e minimals
+en scolas primaras (art. 29 da la
+lescha da scola;
+DG 421.000)
+
+8. cumissiun
+da cussegliaziun
+(art. 47 da la
+lescha da scola;
+DG 421.000)
+
+Art. 9
+La cumpetenza da numnar cumissiuns da cussegliaziun tenor l'artitgel 47
+da la lescha davart las scolas popularas dal chantun Grischun vegn delegada al departament.
 
 1) tras CCG dals 16 da favrer 2010, PCG 2009/2010, 413, è vegnida abolida l'ordi-
 
@@ -530,26 +546,18 @@ naziun executiva davart il register da commerzi; entrà en vigur il 1. da settem
 
 10
 
-1-1-2011
+1-10-2012
 
 Delegaziun da cumpetenzas als departaments ed als posts da servetsch
 
 170.340
 
-Art. 9
-La cumpetenza da numnar cumissiuns da cussegliaziun tenor l'artitgel 47 8. cumissiun da
-da la lescha davart las scolas popularas dal chantun Grischun vegn delega- cussegliaziun
-(art. 47 da la
-da al departament.
-lescha da scola;
-DG 421.000)
-
 Art. 10
 La cumpetenza da conceder ina permissiun excepziunala tenor l'artitgel 9. permissiun exper ils
 15bis alinea 3 da l'ordinaziun executiva tar la lescha da scola vegn delega- cepziunala
 roms d'elecziun
-obligatorics (art.
 da al departament.
+obligatorics (art.
 
 15bis da l'ordinaziun executiva tar
 la lescha da scola;
@@ -559,9 +567,9 @@ Art. 11
 La cumpetenza d'eleger l'inspectur da charn tenor l'artitgel 5 alinea 1 da 10. elecziun da
 l'inspectur da
 l'ordinaziun davart l'igiena da charn vegn delegada al departament.
-charn (art. 5 al. 1
+charn (art. 5 al.
 
-da l'ordinaziun
+1 da l'ordinaziun
 chantunala davart
 l'igiena da charn;
 DG 507.400)
@@ -570,12 +578,12 @@ Art. 12
 La cumpetenza d'approvar posts regiunals per intermediaziun da lavur che 11. posts regiuper intermevegnan endrizzads da vischnancas u da corporaziuns da vischnancas tenor nals
 diaziun da lavur
 l'artitgel 3 alinea 4 da l'ordinaziun executiva tar la lescha federala davart (art. 3 al. 4 da
-exel'intermediaziun da lavur e l'emprest da persunal, vegn delegada al depar- l'ordinaziun
-cutiva tar la letament.
-scha federala da-
-
-vart l'intermediaziun da lavur e
-l'emprest da
+l'intermediaziun da lavur e l'emprest da persunal, vegn delegada al depar- l'ordinaziun
+executiva tar la
+tament.
+lescha federala
+davart l'intermediaziun da lavur
+e l'emprest da
 persunal;
 DG 545.100)
 
@@ -584,38 +592,41 @@ La cumpetenza da permetter – en cas singuls – contribuziuns fin 50 000 12. a
 (art. 3
 francs per agids en cas spezials tenor l'artitgel 3 da l'ordinaziun executiva spezials
 da l'ordinaziun
-executiva tar la
 tar la lescha chantunala da sustegn vegn delegada al departament.
+executiva tar
 
-lescha chantunala
-da sustegn;
+la lescha chantunala da sustegn;
 DG 546.260)
 
-1-1-2011
+Art. 14
+1
+La cumpetenza da renconuscher ils posts privats da cussegliaziun per du- 13. posts privats
+cussegliaziun
+mondas da gravidanza e da concluder las cunvegnas correspundentas te- da
+per dumondas da
+nor l'artitgel 2 alinea 1 da l'ordinaziun executiva tar la lescha federala da- gravidanza (art. 2
+vart ils posts da consultaziun per dumondas da gravidanza vegn delegada al. 1 e 4 da l'ordinaziun executiva
+al departament.
+tar la lescha fe2
+davart ils
+La cumpetenza tenor l'artitgel 2 alinea 4 da l'ordinaziun executiva tar la derala
+posts da consultalescha federala davart ils posts da consultaziun per dumondas da gravi- ziun per dumondanza, numnadamain da retrair la renconuschientscha, sche las premissas das da gravidanza; DG 545.500)
+da renconuschientscha n'èn betg pli dadas, e quai fixond in termin adequat, vegn delegada al departament.
+
+1-10-2012
 
 11
 
 170.340
 
-Delegaziun da cumpetenzas als departaments ed als posts da servetsch
-
-13. posts privats
-da cussegliaziun
-per dumondas da
-gravidanza (art. 2
-al. 1 e 4 da l'ordinaziun executiva
-tar la lescha federala davart ils
-posts da consultaziun per dumondas da gravidanza; DG 545.500)
-
-Art. 14
-1
-La cumpetenza da renconuscher ils posts privats da cussegliaziun per dumondas da gravidanza e da concluder las cunvegnas correspundentas
-tenor l'artitgel 2 alinea 1 da l'ordinaziun executiva tar la lescha federala
-davart ils posts da consultaziun per dumondas da gravidanza vegn delegada al departament.
-2
-La cumpetenza tenor l'artitgel 2 alinea 4 da l'ordinaziun executiva tar la
-lescha federala davart ils posts da consultaziun per dumondas da gravidanza, numnadamain da retrair la renconuschientscha, sche las premissas
-da renconuschientscha n'èn betg pli dadas, e quai fixond in termin adequat, vegn delegada al departament.
+13a. promoziun
+da fusiuns da
+vischnancas
+(art. 19a al. 2 da
+la lescha davart
+la gulivaziun
+da finanzas;
+DG 730.200)
 
 14. cumpetenza
 da dar permissiuns dal dretg
@@ -631,6 +642,13 @@ dretg vertent
 
 Entrada en vigur
 
+Delegaziun da cumpetenzas als departaments ed als posts da servetsch
+
+Art. 14a 1)
+La cumpetenza da pajar contribuziuns da promoziun per projects e per
+studis tenor l'artitgel 19a alineas 2 e 3 da la lescha davart la gulivaziun da
+finanzas intercommunala vegn delegada al departament.
+
 Art. 15
 La cumpetenza da permetter excepziuns dal princip tenor l'artitgel 5 litera b da l'ordinaziun chantunala davart la protecziun da las auas, numnadamain da construir en zonas surbajegiadas dustanzas e correcziuns d'auas
 currentas en moda natirala, vegn delegada al departament.
@@ -639,12 +657,13 @@ Art. 16
 La chanzlia chantunala decida davart la concessiun d'agid umanitar fin ad
 ina summa da 50 000 francs.
 Art. 17
-L'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als uffizis dals 22 da december 1969 1) vegn abolida.
+L'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als uffizis dals 22 da december 1969 2) vegn abolida.
 Art. 18
 Questa ordinaziun entra en vigur il 1. da schaner 2009.
 
-1) CUL 1969, 542 e midadas tenor il register da la collecziun uffiziala da leschas
+1) integrà tenor CR dals 21 d'avust 2012; entrà en vigur il 1. d'october 2012
+2) CUL 1969, 542 e midadas tenor il register da la collecziun uffiziala da leschas
 
 12
 
-1-1-2011
+1-10-2012

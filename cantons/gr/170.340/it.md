@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.340"
 title: "Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/50068/it"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/50073/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9456"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ stenza giudiziaria
 
 1) CSC 170.300
 
-1.1.2011
+1.10.2012
 
 1
 
@@ -112,7 +112,7 @@ della data d'esame.
 
 2
 
-1.1.2011
+1.10.2012
 
 O sulla delega di competenze del Governo ai dipartimenti e ai servizi
 
@@ -161,7 +161,7 @@ essere versate solamente per il periodo a decorrere dal momento dell'inoltro fin
 mese intero. Il periodo sussidiabile deve essere di almeno tre mesi. In casi
 motivati il Servizio può derogare a questa regola.
 
-1.1.2011
+1.10.2012
 
 3
 
@@ -225,15 +225,16 @@ ospedalizzazione
 
 4
 
-1.1.2011
+1.10.2012
 
 O sulla delega di competenze del Governo ai dipartimenti e ai servizi
 
 170.340
 
 Art. 22 cpv. 3
-3
 Il Dipartimento stabilisce i sussidi alle prestazioni.
+
+3
 
 10.
 
@@ -284,7 +285,7 @@ Il Dipartimento stabilisce la struttura direzionale dello Stato maggiore di Nomi
 dello
 direzione cantonale e nomina il Capo di stato maggiore e il suo supplente. istruzione
 Stato maggiore
-1.1.2011
+1.10.2012
 
 5
 
@@ -342,7 +343,7 @@ I Dipartimenti decidono spese uniche (impegni o pagamenti) fino a
 
 6
 
-1.1.2011
+1.10.2012
 
 O sulla delega di competenze del Governo ai dipartimenti e ai servizi
 
@@ -351,13 +352,13 @@ O sulla delega di competenze del Governo ai dipartimenti e ai servizi
 100 000 franchi per unità e anno. I Dipartimenti possono decidere spese
 per tutela da danni senza limiti di importo.
 Art. 52 cpv. 1 lett. c e f, nonché cpv. 2
-1
 Le competenze di spesa sono valide per:
 c) la stipulazione di contratti di locazione, d'affitto, di leasing e di contratti di assicurazione con effetti sui costi per il Cantone;
 f) l'acquisto di partecipazioni nei beni amministrativi e l'assunzione di
 impegni individuali.
 2
 Abrogato
+1
 
 15.
 
@@ -398,7 +399,7 @@ CSC 800.110)
 
 Art. 5 cpv. 1
 1
-In caso di grandi progetti il Dipartimento designa, su richiesta dell'Ufficio edile, l'organizzazione del progetto per dirigere un progetto di costru1.1.2011
+In caso di grandi progetti il Dipartimento designa, su richiesta dell'Ufficio edile, l'organizzazione del progetto per dirigere un progetto di costru1.10.2012
 
 7
 
@@ -461,7 +462,7 @@ La competenza per l'approvazione di emanazioni e modifiche di statuti dei
 comuni patriziali secondo l'articolo 77 capoverso 4 della legge sui comuni
 viene delegata al Dipartimento.
 
-1.1.2011
+1.10.2012
 
 O sulla delega di competenze del Governo ai dipartimenti e ai servizi
 
@@ -527,7 +528,7 @@ CSC 421.000)
 1) Con DGC del 16 febbraio 2010, PGC 2009/2010, 413, è stata abrogata l'OE
 
 concernente il registro di commercio; entrata in vigore il 1° settembre 2010
-1.1.2011
+1.10.2012
 
 9
 
@@ -593,7 +594,7 @@ dell'ordinanza d'esecuzione della legge federale sul collocamento e il personale
 
 10
 
-1.1.2011
+1.10.2012
 
 O sulla delega di competenze del Governo ai dipartimenti e ai servizi
 
@@ -628,6 +629,18 @@ gravidanza;
 adeguato, ove i presupposti di riconoscimento non siano più dati secondo CSC 546.500)
 l'articolo 2 capoverso 4 dell'ordinanza d'esecuzione della legge federale
 sui consultori di gravidanza viene delegata al Dipartimento.
+Art. 14a 1)
+La competenza per il versamento di contributi a progetti e studi secondo 13a. Promozione
+aggregazioni di
+l'articolo 19a capoversi 2 e 3 della legge sul conguaglio finanziario inter- di
+comuni (art. 19a
+comunale viene delegata al Dipartimento.
+cpv. 2 legge sul
+conguaglio
+finanziario
+intercomunale;
+CSC 730.200)
+
 Art. 15
 La competenza per l'autorizzazione di deroghe al principio secondo cui 14. Competenza
 il rilascio di
@@ -645,18 +658,32 @@ Art. 16
 La Cancelleria dello Stato decide sulla concessione dell'aiuto umanitario 15. Aiuto
 umanitario
 fino a un importo di 50 000 franchi.
-Art. 17
-L'ordinanza sulla delega di competenze del Governo ai Dipartimenti e agli Abrogazione del
+
+1) Introduzione giusta DG del 21 agosto 2012; entrata in vigore il 1° ottobre 2012
+
+1.10.2012
+
+11
+
+170.340
+
+Abrogazione del
 diritto previgente
+
+Entrata in vigore
+
+O sulla delega di competenze del Governo ai dipartimenti e ai servizi
+
+Art. 17
+L'ordinanza sulla delega di competenze del Governo ai Dipartimenti e agli
 uffici del 22 dicembre 1969 1) è abrogata.
 Art. 18
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-Entrata in vigore
-
 1) AGS 1969, 542 e modifiche secondo indice della Collezione ufficiale delle
 
 leggi cantonali
-1.1.2011
 
-11
+12
+
+1.10.2012
