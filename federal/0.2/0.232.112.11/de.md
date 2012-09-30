@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Markenrechtsvertrag von Singapur vom 27. März 2006 (mit Ausführungsordnung)"
 lang: "de"
-version: "2011-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20110421/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20110421-de-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20121001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Abgeschlossen in Singapur am 27. März 2006
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Juli 2007
 In Kraft getreten für die Schweiz am 16. März 2009
 
-(Stand am 21. April 2011)
+(Stand am 1. Oktober 2012)
 
 Verzeichnis der Artikel
 Artikel
@@ -5614,7 +5614,7 @@ die Gesamtzahl dieser Blätter ist anzugeben:
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 21. April 201187
+Geltungsbereich am 1. Oktober 201287
 Vertragsstaaten
 
 Ratifikation
@@ -5627,7 +5627,9 @@ Bulgarien*
 Dänemarka
 Estland
 Frankreich
+Island
 Italien
+Kasachstan
 Kirgisistan
 Kroatien
 Lettland
@@ -5636,19 +5638,21 @@ Mali
 Mazedonien
 Moldau
 Mongolei
+Neuseeland
 Niederlande
 Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Sint Maarten
 Polen
 Rumänien
 Russland
+Schweden
 Schweiz
 Serbien
 Singapur
 Slowakei
 Spanien*
-Ukraine
-Vereinigte Staaten
 
 16. Dezember 2008
 21. Januar
@@ -5659,8 +5663,11 @@ Vereinigte Staaten
 2009
 28. August
 2009
+14. September 2012
 21. Juni
 2010
+5. Juni
+2012 B
 12. September 2008
 13. Januar
 2011
@@ -5671,6 +5678,7 @@ Vereinigte Staaten
 2010
 16. Dezember 2008
 3. Dezember 2010 B
+10. September 2012
 
 16. März
 2009
@@ -5681,7 +5689,9 @@ Vereinigte Staaten
 14. August
 2009
 28. November 2009
+14. Dezember 2012
 21. September 2010
+5. September 2012
 16. März
 2009
 13. April
@@ -5697,6 +5707,17 @@ Vereinigte Staaten
 2009
 3. März
 2011
+10. Dezember 2012
+
+2. Oktober
+
+2. Januar
+
+87
+
+90
+
+2009
 
 2. Oktober
 2009
@@ -5707,6 +5728,7 @@ Vereinigte Staaten
 25. März
 2008
 18. September 2009
+16. September 2011 B
 6. Juli
 2007
 19. August
@@ -5717,10 +5739,8 @@ Vereinigte Staaten
 2010 B
 18. Februar
 2009
-24. Februar
+
 2010
-1. Oktober
-2008
 
 2. Januar
 2010
@@ -5731,6 +5751,7 @@ Vereinigte Staaten
 16. März
 2009
 18. Dezember 2009
+16. Dezember 2011
 16. März
 2009
 19. November 2010
@@ -5740,24 +5761,57 @@ Vereinigte Staaten
 2010
 18. Mai
 2009
-24. Mai
-2010
-16. März
-2009
+
+AS 2009 887, 2010 81, 2011 2289 und 2012 5603.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
+
+0.232.112.11
+
+Markenrechtsvertrag von Singapur
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Ukraine
+Vereinigtes Königreich
+Vereinigte Staaten
+
+24. Februar
+21. März
+1. Oktober
 
 *
 
 a
 
-87
+Inkrafttreten
 
-90
+2010
+2012
+2008
+
+24. Mai
+21. Juni
+16. März
+
+2010
+2012
+2009
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Weltorganisation für geistiges
-Eigentum: http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Eigentum: www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Der Vertrag gilt nicht für die Färöer und Grönland.
 
-AS 2009 975, 2010 81 und 2011 2289. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+91
+
+0.232.112.11
+
+92
+
+Gewerblicher Rechtsschutz

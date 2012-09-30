@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Trattato di Singapore sul diritto dei marchi del 27 marzo 2006 (con RE)"
 lang: "it"
-version: "2011-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20110421/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20110421-it-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20121001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Concluso a Singapore il 27 marzo 2006
 Ratificato dalla Svizzera con strumento depositato il 6 luglio 2007
 Entrato in vigore per la Svizzera il 16 marzo 2009
 
-(Stato 21 aprile 2011)
+(Stato 1° ottobre 2012)
 
 Elenco degli articoli
 Art. 1
@@ -2197,6 +2197,12 @@ Registrazione(i) nel Paese (ufficio) d’origine13
  Il certificato o i certificati di registrazione nel Paese (ufficio) d’origine
 sono allegati.
 
+(Modulo n. 1, pag. 4)
+7.
+
+Protezione risultante dalla presentazione a un’esposizione
+ Barrare questa casella se il depositante desidera beneficiare di una
+
 11
 
 12
@@ -2217,14 +2223,8 @@ Diritto dei marchi. Trattato di Singapore
 
 0.232.112.11
 
-(Modulo n. 1, pag. 4)
-7.
-
-Protezione risultante dalla presentazione a un’esposizione
- Barrare questa casella se il depositante desidera beneficiare di una
 protezione risultante dalla presentazione a un’esposizione di prodotti o
 servizi. In tal caso, fornire precisazioni su un foglio supplementare.
-
 8.
 
 Rappresentazione del marchio
@@ -5526,7 +5526,7 @@ nei punti 8.1 a 8.4 devono essere fornite su un foglio supplementare.
 
 Proprietà industriale
 
-Campo d'applicazione il 21 aprile 201187
+Campo d'applicazione il 1° ottobre 201287
 Stati partecipanti
 
 Ratifica
@@ -5538,7 +5538,9 @@ Croazia
 Danimarcaa
 Estonia
 Francia
+Islanda
 Italia
+Kazakistan
 Kirghizistan
 Lettonia
 Liechtenstein
@@ -5546,10 +5548,14 @@ Macedonia
 Mali
 Moldova
 Mongolia
+Nuova Zelanda
 Paesi Bassi
 Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
 Polonia
+Regno Unito
 Romania
 Russia
 Serbia
@@ -5557,8 +5563,7 @@ Singapore
 Slovacchia
 Spagna*
 Stati Uniti
-Svizzera
-Ucraina
+Svezia
 
 16 dicembre
 21 gennaio
@@ -5566,7 +5571,9 @@ Ucraina
 24 giugno
 14 maggio
 28 agosto
+14 settembre
 21 giugno
+5 giugno
 12 settembre
 9 settembre
 3 dicembre
@@ -5574,21 +5581,9 @@ Ucraina
 1° settembre
 16 dicembre
 3 dicembre
+10 settembre
 2 ottobre
 2 ottobre
-2 ottobre
-2 aprile
-25 marzo
-18 settembre
-19 agosto
-26 marzo
-16 febbraio
-18 febbraio
-1° ottobre
-6 luglio
-24 febbraio
-
-Entrata in vigore
 
 2008
 2008 A
@@ -5596,7 +5591,9 @@ Entrata in vigore
 2008
 2009
 2009
+2012
 2010
+2012 A
 2008
 2008
 2009 A
@@ -5604,19 +5601,9 @@ Entrata in vigore
 2009
 2008
 2010 A
+2012
 2009 A
 2009
-2009
-2009 A
-2008
-2009
-2010 A
-2007
-2010 A
-2009
-2008
-2007
-2010
 
 16 marzo
 16 marzo
@@ -5624,7 +5611,9 @@ Entrata in vigore
 16 marzo
 14 agosto
 28 novembre
+14 dicembre
 21 settembre
+5 settembre
 16 marzo
 16 marzo
 3 marzo
@@ -5632,6 +5621,7 @@ Entrata in vigore
 1° dicembre
 16 marzo
 3 marzo
+10 dicembre
 
 2009
 2009
@@ -5639,7 +5629,9 @@ Entrata in vigore
 2009
 2009
 2009
+2012
 2010
+2012
 2009
 2009
 2010
@@ -5647,10 +5639,42 @@ Entrata in vigore
 2009
 2009
 2011
+2012
+
+2 gennaio
+
+2010
+
+2 ottobre
+2 ottobre
+2 aprile
+21 marzo
+25 marzo
+18 settembre
+19 agosto
+26 marzo
+16 febbraio
+18 febbraio
+1° ottobre
+16 settembre
+
+2009
+2009
+2009 A
+2012
+2008
+2009
+2010 A
+2007
+2010 A
+2009
+2008
+2011 A
 
 2 gennaio
 2 gennaio
 2 luglio
+21 giugno
 16 marzo
 18 dicembre
 19 novembre
@@ -5658,12 +5682,12 @@ Entrata in vigore
 16 maggio
 18 maggio
 16 marzo
-16 marzo
-24 maggio
+16 dicembre
 
 2010
 2010
 2009
+2012
 2009
 2009
 2010
@@ -5671,6 +5695,41 @@ Entrata in vigore
 2010
 2009
 2009
+2011
+
+87
+
+88
+
+Entrata in vigore
+
+RU 2009 887, 2010 81, 2011 2289 e 2012 5603.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
+
+0.232.112.11
+
+Diritto dei marchi. Trattato di Singapore
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Svizzera
+Ucraina
+
+6 luglio
+24 febbraio
+
+Entrata in vigore
+
+2007
+2010
+
+16 marzo
+24 maggio
+
 2009
 2010
 
@@ -5678,14 +5737,14 @@ Entrata in vigore
 
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
 essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale:
-http://www.wipo.int/treaties/fr/ oppure ottenuto presso la Direzione del diritto internazionale
+www.wipo.int/treaties/fr oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Il trattato non si applica né alle isole Féroé né alla Groenlandia.
 
-87
+89
 
-88
+0.232.112.11
 
-RU 2009 974, 2010 81 e 2011 2289.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+90
+
+Proprietà industriale
