@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "925.161"
 title: "Verordnung über den Entschädigungsfonds für Tierverluste"
 lang: "de"
-version: "1999-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/925.161/versions/438/show_as_json"
+version: "2012-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/925.161/versions/1046/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20970"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Entschädigungsfonds für Tierverluste[^1]
 
-Vom 22. September 1998 (Stand 1. Januar 1999)
+Vom 22. September 1998 (Stand 1. Oktober 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -52,6 +52,32 @@ beschliesst:
 <sup>3</sup> Bei Verlusten von Nutztieren der Rindergattung (ohne Masttiere), die auf die Anordnung einer Massnahme durch den Kanton zur Verhütung und Bekämpfung einer vom Bundesrecht nicht erfassten Tierkrankheit zurückzuführen sind, werden Entschädigungen von 90 % des amtlichen Schätzungswertes geleistet.
 
 <sup>4</sup> Die Anwendung von Art. 34 TSG[^6] bleibt vorbehalten.
+
+###### § 4a \* Entschädigungen bei unmittelbaren Folgen von angeordneten Präventionsmassnahmen
+
+<sup>1</sup> Bei Aborten ist ein Entschädigungsanspruch gegeben, wenn folgende Voraussetzungen kumulativ erfüllt sind:
+
+- a) der Abort tritt maximal 14 Tage nach der angeordneten Präventionsmassnahme ein;
+- b) es liegt ein tierärztliches Zeugnis für Abort und Präventionsmassnahme vor;
+- c) die Trächtigkeitsdauer beträgt mindestens: bei Rindern 3 Monate, bei kleinen Wiederkäuern 2 Monate;
+- d) andere Abortursachen wie Brucellose, Coxiellose, IBR, Chlamydiose, Neospora, Leptospirose, BVD sind durch Laborbericht ausgeschlossen.
+
+Die Entschädigungsansätze richten sich nach Anhang 1.
+
+<sup>2</sup> Bei tierärztlich zu behandelnden Sofortreaktionen ist ein Entschädigungsanspruch gegeben, wenn folgende Voraussetzungen kumulativ erfüllt sind:
+
+- a) die Sofortreaktion tritt spätestens 3 Tage nach der angeordneten Präventionsmassnahme ein;
+- b) es liegt ein tierärztliches Zeugnis für Präventionsmassnahme und Sofortreaktion vor.
+
+Die Entschädigungsansätze richten sich nach Anhang 1.
+
+<sup>3</sup> Bei Tierverlusten ist ein Entschädigungsanspruch gegeben, wenn folgende Voraussetzungen kumulativ erfüllt sind:
+
+- a) der Todesfall tritt spätestens 3 Tage nach der angeordneten Präventionsmassnahme ein;
+- b) es liegt ein tierärztliches Zeugnis für Präventionsmassnahme und Todesfall vor;
+- c) andere Todesursachen sind ausgeschlossen.
+
+Die Entschädigungsansätze richten sich nach § 4.
 
 ###### § 5 Verfahren der Entschädigung
 
@@ -93,6 +119,7 @@ GS 26, 115
 | 22.12.1998 | 01.01.1999 | § 5 Abs. 2 | geändert | GS 26, 191 |
 | 22.12.1998 | 01.01.1999 | § 5 Abs. 3 | geändert | GS 26, 191 |
 | 22.12.1998 | 01.01.1999 | § 7 Abs. 1 | geändert | GS 26, 191 |
+| 18.09.2012 | 01.10.2012 | § 4a | eingefügt | GS 31, 621 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -103,6 +130,7 @@ GS 26, 115
 | § 2 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 3 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 3 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 4a | 18.09.2012 | 01.10.2012 | eingefügt | GS 31, 621 |
 | § 5 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 5 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 7 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
