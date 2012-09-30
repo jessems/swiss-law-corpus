@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Ordinanza del 7 novembre 2007 sulle strade nazionali (OSN)"
 short: "OSN"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20110101-it-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20121001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle strade nazionali
 725.111
 
 (OSN)
-del 7 novembre 2007 (Stato 1° gennaio 2011)
+del 7 novembre 2007 (Stato 1° ottobre 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 7 capoverso 2, 21 capoverso 3, 41 capoverso 2, 44 capoverso 2, 49a
@@ -140,7 +140,7 @@ la sistemazione, la manutenzione e l’esercizio delle strade nazionali sono aut
 
 2
 
-Introdotto dal il n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+Introdotto dal il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
 
 Strade nazionali. O
 
@@ -210,6 +210,35 @@ Lavori pubblici
 
 6 Lungo la carreggiata continua è vietato collocare cartelli che segnalano le possibilità di ristoro.
 
+Art. 7a5
+
+Interessi della protezione della natura e del paesaggio
+
+1 La Confederazione chiarisce in sede di pianificazione e progettazione se sono
+
+necessari provvedimenti a tutela degli interessi di cui all’articolo 3 capoverso 1 della
+legge federale del 1° luglio 19666 sulla protezione della natura e del paesaggio. Essa
+partecipa ai costi dei lavori di esecuzione dei provvedimenti che rientrano
+nell’ambito di competenza dei Cantoni.
+2 I provvedimenti e la partecipazione ai costi sono definiti nell’ambito del progetto
+
+esecutivo.
+3 L’esecuzione dei provvedimenti e la partecipazione definitiva ai costi da parte
+
+della Confederazione sono disciplinati in una convenzione sulle prestazioni tra il
+Cantone compente e l’USTRA.
+4 Se durante la fase di costruzione si rendono necessari provvedimenti non previsti,
+
+segnatamente per reperti archeologici trovati casualmente, il Cantone competente e
+l’USTRA stipulano una convenzione sulle prestazioni. Essa disciplina in particolare
+i provvedimenti come anche la partecipazione ai costi da parte della Confederazione.
+5 Se nei casi di cui ai capoversi 3 e 4 non è stipulata una convenzione, il DATEC
+
+decide sulla partecipazione ai costi da parte della Confederazione.
+6 Dopo aver consultato i servizi cantonali, l’USTRA coordina i lavori nell’area
+
+permanentemente o temporaneamente necessaria per la costruzione di strade nazionali.
+
 Capitolo 2: Costruzione, sistemazione e utilizzazione delle strade
 nazionali
 Sezione 1: Piano di sistemazione e progettazione
@@ -218,6 +247,11 @@ Art. 8
 Portata del piano di sistemazione
 
 1 I piani di sistemazione devono comprendere:
+
+5
+6
+
+4
 
 a.
 
@@ -238,6 +272,13 @@ il rapporto tecnico;
 e.
 
 la stima dei costi.
+
+Introdotto dal n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4603).
+RS 451
+
+Strade nazionali. O
+
+725.111
 
 2 Durante l’elaborazione del piano di sistemazione deve essere verificato l’impatto
 
@@ -277,15 +318,10 @@ Stesura definitiva e approvazione del progetto generale
 1 I documenti del progetto generale devono comprendere:
 
 a.
-4
 
 il piano della situazione in scala 1:5000;
 
-Strade nazionali. O
-
 b.
-
-725.111
 
 il profilo longitudinale in scala 1:5000 per le lunghezze e 1:500 per le
 altezze;
@@ -319,6 +355,13 @@ protezione della natura e del paesaggio e della tutela degli interessi archeolog
 
 nove mesi dalla stesura definitiva dei documenti ricevuti, concordata con il Cantone
 interessato.
+
+5
+
+725.111
+
+Lavori pubblici
+
 3 Il Consiglio federale decide circa le controversie sorte nell’ambito dell’approva-
 
 zione.
@@ -380,16 +423,13 @@ k.
 
 il piano di espropriazione;
 
-5
-
-725.111
 l.
-
-Lavori pubblici
 
 la tabella dei fondi;
 
-m. i documenti relativi ad altre autorizzazioni di competenza della Confederazione.
+m. i documenti relativi ad altre autorizzazioni di competenza della Confederazione;
+n.7 eventuale piano di protezione e scavo per il luogo di ritrovamento di reperti
+archeologici e paleontologici.
 2 Il DATEC esamina entro dieci giorni se l’incartamento è completo e lo trasmette al
 
 Cantone per parere e pubblicazione.
@@ -397,12 +437,20 @@ Cantone per parere e pubblicazione.
 
 procedura d’istruzione. Esso informa le parti della conclusione della procedura
 d’istruzione.
+
+7
+
+6
+
+Introdotta dal n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4603).
+
+Strade nazionali. O
+
+725.111
+
 Art. 13
-
 Distanze degli allineamenti
-
 1 Le distanze degli allineamenti dagli assi stradali sono:
-
 a.
 
 per le strade nazionali di prima classe
@@ -465,21 +513,25 @@ Procedura da seguire in caso di modifiche sostanziali del progetto
 Se il progetto iniziale subisce considerevoli modifiche nel corso della procedura di
 approvazione dei piani, il progetto modificato deve essere sottoposto nuovamente
 agli interessati per parere e, all’occorrenza, pubblicato.
-
-6
-
-Strade nazionali. O
-
 Art. 16
-
-725.111
 
 Esame di impatto ambientale e collaudo ecologico
 
 1 Durante l’elaborazione del piano di sistemazione e la progettazione delle strade
 
-nazionali si deve procedere a un esame plurifase dell’impatto ambientale in conformità al numero 11.1 dell’allegato all’ordinanza del 19 ottobre 19885 concernente
+nazionali si deve procedere a un esame plurifase dell’impatto ambientale in conformità al numero 11.1 dell’allegato all’ordinanza del 19 ottobre 19888 concernente
 l’esame dell’impatto sull’ambiente.
+
+8
+
+RS 814.011
+
+7
+
+725.111
+
+Lavori pubblici
+
 2 In ogni fase del progetto occorre verificare le basi tecniche e l’impatto sull’am-
 
 biente in quanto questi elementi siano indispensabili per decidere delle singole tappe
@@ -512,7 +564,7 @@ Esame dei progetti dettagliati
 
 L’esame dei progetti dettagliati può essere affidato a un ingegnere verificatore.
 Questo esame non costituisce una consegna dell’opera e non esime l’ingegnere
-incaricato del progetto dalle sue responsabilità.6
+incaricato del progetto dalle sue responsabilità.9
 Art. 19
 
 Annuncio all’autorità di sorveglianza sulla misurazione ufficiale
@@ -520,19 +572,6 @@ Annuncio all’autorità di sorveglianza sulla misurazione ufficiale
 Le autorità competenti informano entro un termine di 30 giorni il servizio cantonale
 responsabile della sorveglianza sulla misurazione ufficiale circa i cambiamenti che
 rendono necessario un aggiornamento della misurazione ufficiale.
-
-5
-6
-
-RS 814.011
-Nuovo testo del per. giusta il n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011
-(RU 2010 4281).
-
-7
-
-725.111
-
-Lavori pubblici
 
 Sezione 2: Acquisto del terreno
 Art. 20
@@ -543,7 +582,18 @@ L’acquisto a trattativa privata è ammissibile se il terreno può essere acqui
 prezzo che corrisponde al massimo al suo valore venale. Nel determinare questo
 valore va tenuto adeguatamente conto dei prezzi nella regione considerata, della
 situazione e della possibilità d’impiego del fondo.
+9
+
+8
+
+Nuovo testo del per. giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4281).
+
+Strade nazionali. O
+
 Art. 21
+
+725.111
 
 Acquisto del terreno nella procedura di rilottizzazione
 
@@ -567,7 +617,7 @@ Stima del valore venale e indennità
 Per la stima del valore venale del terreno che deve essere ceduto per la costruzione
 stradale nella procedura di rilottizzazione o per la stima degli inconvenienti non
 rimunerabili in virtù della nuova ripartizione, i Cantoni possono prescrivere, nelle
-loro disposizioni d’esecuzione, l’applicazione della LEspr7.
+loro disposizioni d’esecuzione, l’applicazione della LEspr10.
 Art. 24
 
 Eccezioni al divieto di cambiare la destinazione dei fondi e
@@ -575,39 +625,40 @@ all’obbligo di restituire i contributi
 
 Per le eccezioni al divieto di cambiare la destinazione dei fondi e di frazionamento
 nonché all’obbligo di restituire i contributi si applicano gli articoli 36 lettera d e 37
-capoverso 3 dell’ordinanza del 7 dicembre 19988 sui miglioramenti strutturali.
+capoverso 3 dell’ordinanza del 7 dicembre 199811 sui miglioramenti strutturali.
 Art. 25
 
 Eccezioni nella procedura di rilottizzazione
 
 Laddove la procedura di rilottizzazione non basta manifestamente a soddisfare le
 pretese legittime di risarcimento del proprietario di un determinato fondo, va esperita, su domanda del proprietario o d’ufficio, la procedura d’espropriazione.
-
-7
-8
-
-8
-
-RS 711
-RS 913.1
-
-Strade nazionali. O
-
 Art. 26
-
-725.111
 
 Espropriazione
 
 1 Se l’acquisto del terreno avviene per espropriazione, il DATEC trasmette al presi-
 
 dente della Commissione di stima competente i piani approvati. Questi valgono
-come piano dell’opera secondo l’articolo 27 capoverso 1 LEspr9. Al presidente della
-Commissione di stima devono anche essere inviati il piano d’espropriazione e le
-tabelle dei fondi conformemente all’articolo 27 capoverso 2 LEspr.
+come piano dell’opera secondo l’articolo 27 capoverso 1 LEspr12. Al presidente
+della Commissione di stima devono anche essere inviati il piano d’espropriazione e
+le tabelle dei fondi conformemente all’articolo 27 capoverso 2 LEspr.
 2 La procedura di deposito dei piani prevista dal diritto sull’espropriazione è intesa
 
 esclusivamente a permettere agli espropriati di notificare le pretese d’indennità.
+10
+11
+12
+
+RS 711
+RS 913.1
+RS 711
+
+9
+
+725.111
+
+Lavori pubblici
+
 3 Se,
 
 dopo il deposito dei piani previsto dal diritto sull’espropriazione, occorre
@@ -623,7 +674,7 @@ Tasse
 
 zione nel perimetro di una strada nazionale, possono essere riscosse tasse secondo le
 aliquote corrispondenti delle tariffe cantonali del registro fondiario. Non è tuttavia
-riscossa alcuna tassa per le iscrizioni in questo registro (art. 954 Codice civile10),
+riscossa alcuna tassa per le iscrizioni in questo registro (art. 954 Codice civile13),
 tranne quando la loro causa risiede esclusivamente nella costruzione stradale oppure
 quando riguardano aziende non agricole.
 2 Le
@@ -648,19 +699,6 @@ nazionali
 1 L’utilizzazione da parte di terzi delle aree appartenenti alle strade nazionali è
 
 soggetta all’autorizzazione dell’USTRA.
-
-9
-10
-
-RS 711
-RS 210
-
-9
-
-725.111
-
-Lavori pubblici
-
 2 L’utilizzazione
 
 è soggetta al versamento di un’indennità. L’indennità deve di
@@ -678,6 +716,17 @@ Progetti di costruzione di terzi nel settore delle strade nazionali
 1 L’USTRA rilascia i permessi per i progetti di costruzione all’interno degli allinea-
 
 menti conformemente all’articolo 44 LSN.
+
+13
+
+10
+
+RS 210
+
+Strade nazionali. O
+
+725.111
+
 2 I progetti di costruzione non devono pregiudicare la sicurezza del traffico, la desti-
 
 nazione dell’opera né un’eventuale futura sistemazione della strada. Ciò vale segnatamente per:
@@ -718,14 +767,7 @@ Acquisto del terreno nel quadro del completamento della rete delle
 strade nazionali approvata
 
 Il DATEC disciplina i dettagli dell’acquisto del terreno al momento del completamento della rete delle strade nazionali approvata.
-
-10
-
-Strade nazionali. O
-
 Art. 34
-
-725.111
 
 Progettazione e costruzione nelle zone urbane
 
@@ -733,6 +775,12 @@ I Cantoni possono affidare ai Comuni urbani, interamente o in parte, la progetta
 urbani devono adempiere i compiti che la legge sulle strade nazionali e la presente
 ordinanza conferiscono al Cantone; essi devono collaborare costantemente e strettamente con il Cantone e, per il tramite di quest’ultimo, con l’USTRA e con gli altri
 servizi federali interessati.
+
+11
+
+725.111
+
+Lavori pubblici
 
 Sezione 2: Piano di sistemazione e progettazione
 Art. 35
@@ -781,26 +829,37 @@ a.
 
 le commesse edili a partire da 2 milioni di franchi;
 
-11
+b.14
 
-725.111
+le commesse per forniture e servizi a partire da 350 000 franchi.
 
-Lavori pubblici
-
-b.11 le commesse per forniture e servizi a partire da 350 000 franchi.
 2 Possono essere deliberate su invito e, se possibile, sulla base di tre offerte almeno:
 
 a.
 
 le commesse edili a partire da 500 000 franchi;
 
-b.12 le commesse per forniture e servizi a partire da 230 000 franchi.
+b.15 le commesse per forniture e servizi a partire da 230 000 franchi.
 3 Le altre commesse possono essere deliberate mediante trattative private.
+14
+15
+
+12
+
+Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4281).
+Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4281).
+
+Strade nazionali. O
+
+725.111
+
 4 L’offerta più conveniente dal profilo economico ottiene l’appalto.
 5 D’intesa con il Dipartimento federale dell’economia e il Dipartimento federale
 
 delle finanze, il DATEC adegua i valori soglia alle disposizioni dell’Accordo del
-15 aprile 199413 sugli appalti pubblici (Accordo GATT).14
+15 aprile 199416 sugli appalti pubblici (Accordo GATT).17
 Art. 39
 
 Diritto applicabile
@@ -818,7 +877,10 @@ a.
 
 le commesse edili a partire da 2 milioni di franchi;
 
-b.15 le commesse per forniture e servizi a partire da 230 000 franchi.
+b.18
+
+le commesse per forniture e servizi a partire da 230 000 franchi.
+
 2 L’USTRA decide dell’approvazione entro un mese.
 3 Le altre commesse devono essere rese note all’USTRA prima dell’inizio dei lavori
 
@@ -826,7 +888,7 @@ di costruzione oppure prima della fornitura o della prestazione di servizi.
 4 Il
 
 DATEC adegua i valori del capoverso 1 alle disposizioni dell’Accordo
-GATT16.17
+GATT19.20
 
 Sezione 4: Esecuzione
 Art. 41
@@ -836,32 +898,6 @@ Inizio e svolgimento dei lavori di costruzione
 1 I lavori di costruzione non possono essere cominciati prima che l’USTRA abbia
 
 approvato il progetto, compresi gli eventuali contratti con terzi, e la delibera.
-
-11
-12
-13
-14
-15
-16
-17
-
-12
-
-Nuovo testo giusta il n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011
-(RU 2010 4281).
-Nuovo testo giusta il n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011
-(RU 2010 4281).
-RS 0.632.231.422
-Introdotto dal n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-Nuovo testo giusta il n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011
-(RU 2010 4281).
-RS 0.632.231.422
-Introdotto dal n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-
-Strade nazionali. O
-
-725.111
-
 2 I Cantoni informano periodicamente l’USTRA sullo stato dei lavori. Quest’ultimo
 
 può stabilire forma e contenuto del rapporto mediante istruzioni.
@@ -876,6 +912,26 @@ Sorpasso del preventivo
 
 vanti dal profilo tecnico, che si rendono necessarie prima o durante la costruzione,
 oppure per le modifiche che provocano una spesa supplementare superiore a
+
+16
+17
+18
+19
+20
+
+RS 0.632.231.422
+Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4281).
+RS 0.632.231.422
+Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+
+13
+
+725.111
+
+Lavori pubblici
+
 500 000 franchi. Ciò vale anche quando si prevedono notevoli sorpassi del preventivo.
 2 Il consenso dell’USTRA va ottenuto per tempo prima dell’inizio dei lavori.
 3 Il cambiamento dei piani o il superamento del preventivo devono essere annunciati
@@ -894,7 +950,7 @@ Documentazione
 
 Al momento della consegna devono essere disponibili i documenti necessari
 all’esercizio, alla sorveglianza e alla manutenzione di tutte le opere e le installazioni
-tecniche.18 Essi vanno consegnati all’USTRA.
+tecniche.21 Essi vanno consegnati all’USTRA.
 
 Sezione 5: Trasmissione della proprietà
 Art. 45
@@ -908,19 +964,22 @@ regolare le operazioni d’acquisto fondiario non ancora concluse.
 3 Con la conclusione del progetto, gli impegni vincolati alla costruzione sono tra-
 
 smessi alla Confederazione per successione universale. Il progetto è considerato
-concluso non appena terminata la consegna dell’opera senza che siano state riscon18
+concluso non appena terminata la consegna dell’opera senza che siano state riscontrate importanti manchevolezze.22 La Confederazione è legittimata a far valere
+pretese da contratti d’opera e mandati conferiti a imprese, ingegneri e architetti.
 
-Nuovo testo giusta il n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011
+21
+22
+
+14
+
+Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4281).
+Nuovo testo del per. giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
 (RU 2010 4281).
 
-13
+Strade nazionali. O
 
 725.111
-
-Lavori pubblici
-
-trate importanti manchevolezze.19 La Confederazione è legittimata a far valere
-pretese da contratti d’opera e mandati conferiti a imprese, ingegneri e architetti.
 
 Capitolo 4: Manutenzione delle strade nazionali
 Art. 46
@@ -963,28 +1022,22 @@ gnarlo quale gestore.
 interventi di manutenzione edile esenti da progettazione per un’unità territoriale, si
 applica il diritto federale sugli acquisti pubblici. L’USTRA esegue la procedura e
 procede all’aggiudicazione.
-
-19
-
-14
-
-Nuovo testo del per. giusta il n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011
-(RU 2010 4281).
-
-Strade nazionali. O
-
-725.111
-
 3 Nella misura in cui singole unità territoriali, o parti di esse, sono gestite dalla
 
 Confederazione stessa, la manutenzione corrente e gli interventi di manutenzione
 edile esenti da progettazione sono di competenza dell’USTRA.
 
+15
+
+725.111
+
+Lavori pubblici
+
 Sezione 2: Sicurezza nelle gallerie
 Art. 50
 1 Il DATEC emana istruzioni sulla sicurezza nelle gallerie. A tal fine si attiene alla
 
-direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 200420,
+direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 200423,
 relativa ai requisiti minimi di sicurezza per le gallerie della Rete stradale transeuropea, o a una regolamentazione successiva.
 
 Sezione 3: Gestione del traffico
@@ -1020,22 +1073,23 @@ dell’USTRA e li sottopongono alla sua approvazione.
 4 I Cantoni eseguono le misure previste nei piani di gestione del traffico approvati
 dall’USTRA.
 
-20
-
-GU L 167 del 30.04.2004, pag. 39.
-
-15
-
-725.111
 Art. 53
-
-Lavori pubblici
 
 Ordini della polizia alla centrale di gestione del traffico
 
 La centrale di gestione del traffico attua le misure ordinate dalla polizia nei casi di
 cui all’articolo 3 capoverso 6 LCStr per la gestione operativa o la regolazione del
 traffico sulle strade nazionali.
+
+23
+
+16
+
+GU L 167 del 30.04.2004, pag. 39.
+
+Strade nazionali. O
+
+725.111
 
 Capitolo 6: Disposizioni finali
 Art. 54
@@ -1060,7 +1114,7 @@ limitati;
 
 c.
 
-locazione e affitto.21
+locazione e affitto.24
 
 Art. 55
 
@@ -1089,22 +1143,22 @@ conservare.
 
 d’intervento della polizia di cui i Cantoni necessitano per l’adempimento dei loro
 compiti sulle strade nazionali.
-21
-
-16
-
-Introdotto dal n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-
-Strade nazionali. O
-
-725.111
-
 5 Se
 
 sono ancora in corso operazioni d’acquisto fondiario concernenti le strade
 nazionali già aperte al traffico al momento dell’entrata in vigore della presente
 ordinanza, la proprietà è trasmessa alla Confederazione soltanto dopo regolamento
 delle procedure.
+
+24
+
+Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+
+17
+
+725.111
+
+Lavori pubblici
 
 6 In caso di domande d’approvazione dei piani pendenti nel quadro di progetti di
 
@@ -1116,11 +1170,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-17
+18
 
 725.111
 
-Lavori pubblici
+Strade nazionali. O
 
 Allegato 1
 (art. 32)
@@ -1233,8 +1287,6 @@ N04
 N02
 N20
 
-18
-
 Obwalden
 Loppertunnel/
 Verbindungstunnel N8 an N2
@@ -1320,9 +1372,11 @@ Flankierende Massnahmen
 
 2
 
+19
+
 725.111
 
-Strade nazionali. O
+Lavori pubblici
 
 N
 
@@ -1550,17 +1604,17 @@ Areuse–Frontière VD
 
 13.3
 
+20
+
 Uri
 Neue Axenstrasse Ktgr. SZ–Flüelen
 (Umfahrung Flüelen)
 Obwalden
 Umfahrung Giswil
 
-19
-
 725.111
 
-Lavori pubblici
+Strade nazionali. O
 
 N
 
@@ -1786,17 +1840,17 @@ N28
 
 6.6
 
-20
-
 Graubünden
 Landquart–Klosters Selfranga (Umfahrung
 Küblis und Anschluss Jenaz–Küblis)
 
 G
 
+21
+
 725.111
 
-Strade nazionali. O
+Lavori pubblici
 
 N
 
@@ -1825,6 +1879,8 @@ N05
 
 04
 
+22
+
 Neuchâtel
 Serrières–Areuse (Contournement
 de Serrières)
@@ -1844,11 +1900,9 @@ Lunghezza
 
 1.9
 
-21
-
 725.111
 
-Lavori pubblici
+Strade nazionali. O
 
 Allegato 2
 (art. 47)
@@ -1956,11 +2010,11 @@ N2: Portale sud della galleria San Gottardo
 N2: Anschluss Beckenried
 N4: Anschluss Küssnacht
 
-22
+23
 
 725.111
 
-Strade nazionali. O
+Lavori pubblici
 
 Allegato 3
 (art. 52)
@@ -2071,14 +2125,6 @@ Lyss
 Jegenstorf
 Lyss
 
-Belp, Seftigen
-Münsingen, Thun
-Kandersteg
-Interlaken
-Niederwangen
-Mühleberg
-Moutier
-
 Anschluss Emmen-Nord
 Luzern
 Emmen
@@ -2088,8 +2134,8 @@ Emmen, Seeplatz
 
 Nottwil, Dagmarsellen Kantonsgrenze Aargau
 Anschluss Emmen-Nord
-Anschluss Emmen-Süd
 Seeplatz
+Anschluss Emmen-Süd
 Triengen
 Kantonsgrenze Aargau
 Ebikon
@@ -2161,6 +2207,8 @@ LU
 LU
 LU
 
+24
+
 2
 2
 24
@@ -2177,6 +2225,13 @@ Andelfingen
 
 Muri
 Ins
+Belp, Seftigen
+Münsingen, Thun
+Kandersteg
+Interlaken
+Niederwangen
+Mühleberg
+Moutier
 
 Anschluss Kirchberg
 Kantonsgrenze Aargau
@@ -2197,11 +2252,9 @@ Kantonsgrenze Freiburg
 Kantonsgrenze Freiburg
 Limite cantonale Jura
 
-23
-
 725.111
 
-Lavori pubblici
+Strade nazionali. O
 
 Cantone Strada da
 
@@ -2422,8 +2475,6 @@ BL
 BL
 BL
 
-24
-
 5
 22
 12
@@ -2458,9 +2509,11 @@ Kantonsgrenze Basel
 Stadt
 Anschluss Diegten
 
+25
+
 725.111
 
-Strade nazionali. O
+Lavori pubblici
 
 Cantone Strada da
 
@@ -2558,11 +2611,6 @@ TG
 1
 14
 
-Tiefencastel,
-Lenzerheide
-Reichenau, Chur,
-Zizers
-
 Maienfeld
 Anschluss Chur-Süd
 Kantonsgrenze St. Gallen
@@ -2571,19 +2619,6 @@ Kantonsgrenze Bern
 
 Brugg
 Anschluss Baden
-
-Furttal
-Wohlen, Lenzburg,
-Oftrigen
-Zofingen
-Aarau
-Schöftland
-Wettingen
-Spreitenbach, Brugg,
-Frick
-Othmarsingen
-Mellingen
-
 Autobahnende Arbon-West
 Kantonsgrenze St. Gallen
 Wängi
@@ -2613,8 +2648,6 @@ Anschluss Aarau-West
 Anschluss Baden
 Kantonsgrenze Zürich
 
-TI
-
 2
 
 Airolo
@@ -2627,23 +2660,6 @@ TI
 
 Raccordo Bellinzona Nord
 Mendrisio
-
-TI
-
-Kantonsgrenze
-Graubünden
-Walenstadt
-Kantonsgrenze Glarus
-St. Margrethen
-Rorschach
-Rorschach
-Tübach
-Kantonsgrenze Thurgau
-Oberbüren, Wil
-Kantonsgrenze Thurgau
-Uznach, Schmerikon Kantonsgrenze Zürich
-Seedamm Rapperswil Kantonsgrenze Schwyz
-
 Mendrisio
 
 TI
@@ -2671,6 +2687,42 @@ Jonction Rolle
 Jonction Cossonay
 Bussy-Chardonney
 
+26
+
+Tiefencastel,
+Lenzerheide
+Reichenau, Chur,
+Zizers
+Furttal
+Wohlen, Lenzburg,
+Oftrigen
+Zofingen
+Aarau
+Schöftland
+Wettingen
+Spreitenbach, Brugg,
+Frick
+Othmarsingen
+Mellingen
+
+TI
+
+TI
+
+Kantonsgrenze
+Graubünden
+Walenstadt
+Kantonsgrenze Glarus
+St. Margrethen
+Rorschach
+Rorschach
+Tübach
+Kantonsgrenze Thurgau
+Oberbüren, Wil
+Kantonsgrenze Thurgau
+Uznach, Schmerikon Kantonsgrenze Zürich
+Seedamm Rapperswil Kantonsgrenze Schwyz
+
 Kantonsgrenze Solothurn
 Kantonsgrenze Solothurn
 Kantonsgrenze Luzern
@@ -2693,7 +2745,6 @@ Confine cantonale con i
 Grigioni
 Rolle
 Montreux
-
 Crassier
 Vinzel
 Bussy-Chardonney
@@ -2706,11 +2757,9 @@ Jonction Nyon
 Jonction Rolle
 Jonction Morges-Ouest
 
-25
-
 725.111
 
-Lavori pubblici
+Strade nazionali. O
 
 Cantone Strada da
 
@@ -2800,6 +2849,8 @@ VS
 
 21
 
+Sembrancher
+
 VS
 VS
 VS
@@ -2814,7 +2865,6 @@ Brig
 Martigny
 Jonctions Gampel/Steg
 
-Sion
 Goppenstein
 
 Frontière, Tunnel du
@@ -2857,13 +2907,14 @@ Delémont
 
 Limite cantonale Berne
 
-26
+Sion
 
-Sembrancher
-
-Strade nazionali. O
+27
 
 725.111
+
+Lavori pubblici
+
 Allegato 4
 (art. 55)
 
@@ -2872,30 +2923,24 @@ I
 Sono abrogati i seguenti atti normativi:
 1.
 
-ordinanza del 18 dicembre 199522 sulle strade nazionali;
+ordinanza del 18 dicembre 199525 sulle strade nazionali;
 
 2.
 
-decreto del Consiglio federale del 18 settembre 196123 concernente le spese
+decreto del Consiglio federale del 18 settembre 196126 concernente le spese
 per l’adattamento di opere militari cagionate dalla costruzione delle strade
 nazionali.
 
 II
 Le seguenti ordinanze sono modificate come segue:
-...24
+...27
 
-22
-23
-24
-
-[RU 1996 250, 1997 557, 2000 345 703 n. II 3, 2002 1177, 2004 5051]
-[RU 1961 796, 2000 762]
-Le modifiche possono essere consultate alla RU 2007 5957.
-
+25
+26
 27
-
-725.111
 
 28
 
-Lavori pubblici
+[RU 1996 250, 1997 557, 2000 345 703 n. II 3, 2002 1177, 2004 5051]
+[RU 1961 796, 2000 762]
+Le mod. possono essere consultate alla RU 2007 5957.
