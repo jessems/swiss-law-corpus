@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Ordinanza del 6 dicembre 1999 sull'organizzazione del Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni (Org-DATEC)"
 short: "Org-DATEC"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20120101-it-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20121001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e delle comunicazioni
 172.217.1
 
 (Org-DATEC)
-del 6 dicembre 1999 (Stato 1° gennaio 2012)
+del 6 dicembre 1999 (Stato 1° ottobre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 43 capoverso 2 della legge federale del 21 marzo 19971
@@ -138,8 +138,9 @@ colo 42 LOGA e assume le seguenti funzioni centrali:
 
 Nuovo testo giusta il n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5441).
-Introdotta dal n. I dell’O del 18 ott. 2000 (RU 2000 2611).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2611).
+Introdotta dal n. I dell’O del 18 ott. 2000, in vigore dal 1° nov. 2000 (RU 2000 2611).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° nov. 2000
+(RU 2000 2611).
 
 Organizzazione del DATEC
 
@@ -165,24 +166,10 @@ e.
 
 applicazione del diritto, giurisprudenza, consulenza giuridica e accompagnamento dei lavori legislativi effettuati in seno al Dipartimento.
 
-2 Essa svolge inoltre i seguenti compiti:
+2 Nei settori di competenza del Dipartimento, inoltre, la Segreteria tutela gli interessi
 
-a.
-
-…7
-
-b.
-
-assume i compiti sovrani conformemente alla legge del 30 aprile 19978 sulle
-poste e alla legge del 30 aprile 19979 sull’organizzazione delle poste;
-
-c.
-
-nei settori di competenza del Dipartimento, tutela gli interessi del proprietario nei confronti delle imprese pubbliche o delle imprese a economia mista;
-
-d.
-
-…10
+del proprietario nei confronti delle imprese pubbliche o delle imprese a economia
+mista.7
 
 Sezione 2: Uffici
 Art. 6
@@ -195,12 +182,6 @@ sporti pubblici terrestri.
 2 Conformemente al suo mandato politico, esso persegue in particolare i seguenti
 
 obiettivi:
-
-7
-8
-9
-10
-
 a.
 
 aumentare la quota dei trasporti pubblici terrestri nel trasporto nazionale di
@@ -229,10 +210,17 @@ garantire la sicurezza dei trasporti ferroviari, funiviari, stradali, fluviali e
 lacustri subordinati a una concessione o a un’autorizzazione federale, soprattutto esercitando la sorveglianza sull’esercizio, sugli impianti e sui veicoli
 delle imprese dei trasporti pubblici;
 
-Abrogata dal n. I dell’O del 18 ott. 2000 (RU 2000 2611).
-RS 783.0
-RS 783.1
-Abrogata dal n. I dell’O del 22 ago. 2007 (RU 2007 3967).
+g.8 nell’ambito della cooperazione internazionale, garantire l’armonizzazione
+delle norme tecniche e delle norme di sicurezza relative alla navigazione sul
+Reno.
+3 Per conseguire tali obiettivi, l’UFT svolge le seguenti funzioni:
+
+7
+8
+
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O del 29 ago. 2012 sulle poste, in vigore dal
+1° ott. 2012 (RU 2012 5009).
+Introdotta dal n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006 (RU 2005 5441).
 
 3
 
@@ -240,13 +228,8 @@ Abrogata dal n. I dell’O del 22 ago. 2007 (RU 2007 3967).
 
 Cancelleria federale e dipartimenti federali
 
-g.11 nell’ambito della cooperazione internazionale, garantire l’armonizzazione
-delle norme tecniche e delle norme di sicurezza relative alla navigazione sul
-Reno.
-3 Per conseguire tali obiettivi, l’UFT svolge le seguenti funzioni:
-
-a.12 prepara e applica le decisioni per una politica coerente nel settore dei trasporti pubblici, fatte salve l’aviazione e la costruzione delle strade;
-abis.13 prepara e applica le decisioni per una politica coerente nel settore delle
+a.9 prepara e applica le decisioni per una politica coerente nel settore dei trasporti pubblici, fatte salve l’aviazione e la costruzione delle strade;
+abis.10 prepara e applica le decisioni per una politica coerente nel settore delle
 idrovie interne e della navigazione a grande tonnellaggio in collegamento
 con il mare;
 b.
@@ -290,9 +273,8 @@ aereo internazionale.
 
 3 Per conseguire tali obiettivi, l’UFAC svolge le seguenti funzioni:
 
-11
-12
-13
+9
+10
 
 4
 
@@ -313,21 +295,20 @@ d.
 negozia ed esegue trattati internazionali atti a garantire diritti di trasporto nel
 traffico aereo internazionale;
 
-Introdotta dal n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006 (RU 2005 5441).
+e.
+
+ordina e controlla misure di sicurezza intese a prevenire gli attentati contro
+l’aviazione civile.
+
 Nuovo testo giusta il n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5441).
 Introdotta dal n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006 (RU 2005 5441).
 
 Organizzazione del DATEC
 
-e.
-
 172.217.1
 
-ordina e controlla misure di sicurezza intese a prevenire gli attentati contro
-l’aviazione civile.
-
-Art. 814
+Art. 811
 Art. 9
 
 Ufficio federale dell’energia
@@ -347,7 +328,7 @@ b.
 aumentare l’efficacia dell’uso dell’energia e la quota delle fonti energetiche
 rinnovabili nel consumo totale di energia;
 
-c.15 garantire un livello di sicurezza elevato nell’impiego dell’energia nucleare,
+c.12 garantire un livello di sicurezza elevato nell’impiego dell’energia nucleare,
 nel settore degli impianti di accumulazione, nel trasporto e nella distribuzione di elettricità e di combustibili e carburanti in forma gassosa e liquida;
 d.
 
@@ -362,7 +343,7 @@ prepara e applica le decisioni per una politica energetica coerente. Questo
 implica in particolare la preparazione e l’esecuzione di atti normativi e di
 programmi in materia di politica energetica;
 
-abis.16 prepara e applica le decisioni per una politica coerente nel settore
+abis.13 prepara e applica le decisioni per una politica coerente nel settore
 dell’utilizzazione della forza idrica, compresa l’accumulazione con impianti
 di pompaggio;
 b.
@@ -374,15 +355,26 @@ c.
 
 esamina questioni inerenti all’economia e alla tecnica energetiche;
 
-d.17 prepara e rilascia le autorizzazioni;
+d.14
+
+prepara e rilascia le autorizzazioni;
+
 e.
 
+autorizza gli impianti di trasporto in condotta e ne assicura la sorveglianza;
+
+f.
+
+autorizza gli impianti elettrici, nella misura in cui non sono di competenza
+dell’Ispettorato federale degli impianti a corrente forte;
+
+g.15 esercita la vigilanza sulla sicurezza degli impianti di accumulazione.
+
+11
+12
+13
 14
 15
-16
-17
-
-autorizza gli impianti di trasporto in condotta e ne assicura la sorveglianza;
 
 Abrogato dal n. I dell’O del 26 ott. 2005, con effetto dal 1° gen. 2006 (RU 2005 5441).
 Nuovo testo giusta il n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006
@@ -390,19 +382,14 @@ Nuovo testo giusta il n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 200
 Introdotta dal n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006 (RU 2005 5441).
 Nuovo testo giusta il n. 5 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+Introdotta dal n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006 (RU 2005 5441).
 
 5
 
 172.217.1
-f.
+Art. 10
 
 Cancelleria federale e dipartimenti federali
-
-autorizza gli impianti elettrici, nella misura in cui non sono di competenza
-dell’Ispettorato federale degli impianti a corrente forte;
-
-g.18 esercita la vigilanza sulla sicurezza degli impianti di accumulazione.
-Art. 10
 
 Ufficio federale delle strade
 
@@ -445,42 +432,49 @@ minerali destinata al traffico stradale, le esigenze imposte ai veicoli e alle
 persone nel traffico stradale, il comportamento nel traffico stradale, i percorsi pedonali e i sentieri, le piste ciclabili e le vie di comunicazione storiche
 (traffico lento);
 
-b.19 costruisce, mantiene e gestisce le strade nazionali ed esercita l’alta vigilanza
+b.16 costruisce, mantiene e gestisce le strade nazionali ed esercita l’alta vigilanza
 sul completamento della rete delle strade nazionali approvata come anche
 sulle strade d’importanza nazionale.
 c.
 
+…17
+
+4 L’USTRA è autorizzato a presentare ricorso davanti al Tribunale federale contro
+
+disposizioni cantonali di ultima istanza che riguardano la legislazione sulla circolazione stradale. Le autorità cantonali devono notificare queste disposizioni
+all’USTRA. Nel suo ambito di competenza, l’USTRA è legittimato a ricorrere anche
+contro decisioni del Tribunale amministrativo federale in materia di appalti pubblici.18 19
+
+16
+17
+
 18
 19
-20
 
 6
 
-…20
-
-Introdotta dal n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006 (RU 2005 5441).
 Nuovo testo giusta il n. II 2 dell’all. 4 dell’O del 7 nov. 2007 sulle strade nazionali, in
 vigore dal 1° gen. 2008 (RU 2007 5957).
 Abrogata dal n. II 12 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
 Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
 effetto dal 1° gen. 2007 (RU 2006 4705).
+Per. introdotto dal n. II 2 dell’all. 4 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore
+dal 1° gen. 2008 (RU 2007 5957).
+Introdotto dal n. II 12 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in
+vigore dal 1° gen. 2007 (RU 2006 4705).
 
 Organizzazione del DATEC
 
-172.217.1
-
-4 L’USTRA è autorizzato a presentare ricorso davanti al Tribunale federale contro
-disposizioni cantonali di ultima istanza che riguardano la legislazione sulla circolazione stradale. Le autorità cantonali devono notificare queste disposizioni
-all’USTRA. Nel suo ambito di competenza, l’USTRA è legittimato a ricorrere anche
-contro decisioni del Tribunale amministrativo federale in materia di appalti pubblici.21 22
-
 Art. 11
+
+172.217.1
 
 Ufficio federale delle comunicazioni
 
 1 L’Ufficio federale delle comunicazioni (UFCOM) è l’autorità competente in mate-
 
-ria di telecomunicazioni e di comunicazione elettronica di massa e individuale.
+ria di telecomunicazioni, di comunicazione elettronica di massa e individuale, nonché del settore postale.20
 2 Conformemente al suo mandato politico, esso persegue in particolare i seguenti
 
 obiettivi:
@@ -491,12 +485,11 @@ garantire a livello nazionale un servizio universale che tenga conto delle esige
 b.
 
 consentire una concorrenza efficace che comporti servizi di comunicazione
-competitivi.
+competitivi;
 
+c.21 garantire a livello nazionale il servizio universale nel settore del traffico dei
+pagamenti.
 3 Per conseguire tali obiettivi, l’UFCOM svolge le seguenti funzioni:
-
-21
-22
 
 a.
 
@@ -525,11 +518,19 @@ prepara le decisioni all’attenzione della Commissione delle comunicazioni
 (art. 16), in particolare per quanto riguarda i piani di attribuzione delle frequenze, l’assegnazione degli elementi di indirizzo, la portabilità dei numeri,
 il rilascio di concessioni a fornitori di servizi di telecomunicazione, la Carrier Selection e l’interconnessione;
 
-Per. introdotto dal n. II 2 dell’all. 4 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore
-dal 1° gen. 2008 (RU 2007 5957).
-Introdotto dal n. II 12 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
-del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in
-vigore dal 1° gen. 2007 (RU 2006 4705).
+e.22 assicura la conformità degli apparecchi elettrici e degli impianti fissi alle
+prescrizioni sulla compatibilità elettromagnetica ed esercita la sorveglianza
+del mercato in questo settore;
+
+20
+21
+22
+
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O del 29 ago. 2012 sulle poste, in vigore dal
+1° ott. 2012 (RU 2012 5009).
+Introdotta dal n. II 3 dell’all. 2 all’O del 29 ago. 2012 sulle poste, in vigore dal
+1° ott. 2012 (RU 2012 5009).
+Introdotta dal n. II 1 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
 
 7
 
@@ -537,10 +538,10 @@ vigore dal 1° gen. 2007 (RU 2006 4705).
 
 Cancelleria federale e dipartimenti federali
 
-e.23 assicura la conformità degli apparecchi elettrici e degli impianti fissi alle
-prescrizioni sulla compatibilità elettromagnetica ed esercita la sorveglianza
-del mercato in questo settore.
-Art. 1224
+f.23 prepara le decisioni per una politica coerente nel settore dei servizi postali;
+g.24 svolge i compiti assegnatigli nell’ambito della promozione indiretta della
+stampa.
+Art. 1225
 
 Ufficio federale dell’ambiente
 
@@ -580,7 +581,7 @@ quale base per la gestione delle risorse esegue un monitoraggio ambientale,
 informando sullo stato dell’ambiente e sulle possibilità di utilizzare le risorse
 naturali in modo equilibrato e di tutelarle.
 
-Art. 12a25
+Art. 12a26
 
 Ufficio federale dello sviluppo territoriale
 
@@ -592,19 +593,21 @@ dello sviluppo sostenibile.
 
 obiettivi:
 a.
-
 23
 24
 25
+26
 
 8
 
 promuovere lo sviluppo sostenibile;
-
-Introdotta dal n. II 1 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
+Introdotta dal n. II 3 dell’all. 2 all’O del 29 ago. 2012 sulle poste, in vigore dal
+1° ott. 2012 (RU 2012 5009).
+Introdotta dal n. II 3 dell’all. 2 all’O del 29 ago. 2012 sulle poste, in vigore dal
+1° ott. 2012 (RU 2012 5009).
 Nuovo testo giusta il n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5441).
-Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2611).
+Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° nov. 2000 (RU 2000 2611).
 
 Organizzazione del DATEC
 
@@ -677,8 +680,7 @@ provvede con i Cantoni a un’esecuzione corretta del diritto in materia di pian
 Cancelleria federale e dipartimenti federali
 
 Capitolo 3: Unità amministrative dell’Amministrazione federale
-decentralizzata26
-… 27
+decentralizzata27
 Art. 1328
 
 Servizio d’inchiesta svizzero sugli infortuni
@@ -687,83 +689,79 @@ Il Servizio d’inchiesta svizzero sugli infortuni (O del 23 mar. 201129 sull’
 Art. 13a30
 Art. 1431
 
-Autorità di regolazione postale
+Commissione delle poste
 
-L’autorità di regolazione postale (art. 40 dell’O del 26 nov. 200332 sulle poste) è
-aggregata amministrativamente alla Segreteria generale.
+Sul piano amministrativo, la Commissione delle poste (art. 20 della L del
+17 dic. 201032 sulle poste) è aggregata alla Segreteria generale.
 Art. 14a33
 
 Ispettorato federale della sicurezza nucleare
 
 L’Ispettorato federale della sicurezza nucleare è amministrativamente subordinato
 alla Segreteria generale.
-… 34
-Art. 1535
+Art. 1534
 
 Autorità indipendente di ricorso in materia radiotelevisiva
 
 L’Autorità indipendente di ricorso in materia radiotelevisiva (art. 82–85 della LF del
-24 mar. 200636 sulla radiotelevisione) è aggregata amministrativamente alla Segreteria generale.
+24 mar. 200635 sulla radiotelevisione) è aggregata amministrativamente alla Segreteria generale.
+Art. 1636
 
-26
+Commissione dell’energia elettrica
+
+La Commissione dell’energia elettrica (art. 21 della L del 23 mar. 200737
+sull’approvvigionamento elettrico) è aggregata amministrativamente alla Segreteria
+generale.
+
 27
 28
 29
 30
-
 31
 32
 33
 34
 35
 36
+37
 
 10
 
 Nuovo testo giusta il n. 6 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
-Abrogato dal n. 6 dell’all. 3 dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010
-(RU 2010 3175).
 Nuovo testo giusta il n. 2 dell’all. all’O del 23 mar. 2011 sull’organizzazione del SISI,
 in vigore dal 1° nov. 2011 (RU 2011 4589).
 RS 172.217.3
-Introdotto dall’art. 46 dell’O del 26 nov. 2003 sulle poste, in vigore dal 1° gen. 2004
-(RU 2003 4753). Abrogato dal n. 6 dell’all. 3 dell’O del 30 giu. 2010, con effetto dal
-1° ago. 2010 (RU 2010 3175).
-Nuovo testo giusta il n. 6 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
-RS 783.01
-Introdotto dal n. 5 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza
-nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-Abrogato dal n. 6 dell’all. 3 dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010
-(RU 2010 3175).
+Introdotto dall’art. 46 dell’O del 26 nov. 2003 sulle poste (RU 2003 4753). Abrogato dal
+n. 6 dell’all. 3 dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O del 29 ago. 2012 sulle poste, in vigore dal
+1° ott. 2012 (RU 2012 5009).
+RS 783.0
+Introdotta dal n. II 3 dell’all. 2 all’O del 29 ago. 2012 sulle poste, in vigore dal
+1° ott. 2012 (RU 2012 5009).
 Nuovo testo giusta il n. 6 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 RS 784.40
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6107).
+RS 734.7
 
 Organizzazione del DATEC
 
-Art. 1637
+Art. 1738
 
 172.217.1
 
-Commissione dell’energia elettrica
-
-La Commissione dell’energia elettrica (art. 21 della L del 23 mar. 200738
-sull’approvvigionamento elettrico) è aggregata amministrativamente alla Segreteria
-generale.
-Art. 1739
-
 Commissione delle comunicazioni
 
-La Commissione delle comunicazioni (art. 56 della LF del 30 apr. 199740 sulle
+La Commissione delle comunicazioni (art. 56 della LF del 30 apr. 199739 sulle
 telecomunicazioni) è aggregata amministrativamente alla Segreteria generale.
-Art. 17a41
+Art. 17a40
 
 Commissione di arbitrato in materia ferroviaria
 
 La Commissione di arbitrato in materia ferroviaria (art. 40a della LF del 20 dic.
-195742 sulle ferrovie) è aggregata amministrativamente alla Segreteria generale.
+195741 sulle ferrovie) è aggregata amministrativamente alla Segreteria generale.
 
 Capitolo 4: Disposizioni finali
 Art. 18
@@ -777,16 +775,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-37
 38
 39
 40
 41
-42
 
-Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
-(RU 2011 6107).
-RS 734.7
 Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6107).
 RS 784.10
@@ -805,12 +798,12 @@ Allegato
 
 Diritto vigente: abrogazione e modifica
 1. L’ordinanza del Dipartimento federale dell’interno del
-12 giugno 199543 sul Servizio idrologico e geologico nazionale
+12 giugno 199542 sul Servizio idrologico e geologico nazionale
 è abrogata
-2. a 13. …44
+2. a 13. …43
 
+42
 43
-44
 
 12
 
