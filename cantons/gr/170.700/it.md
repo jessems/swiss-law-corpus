@@ -3,208 +3,96 @@ jurisdiction: "GR"
 number: "170.700"
 title: "Verordnung über die Deckung des Bürobedarfs in der kantonalen Verwaltung"
 lang: "it"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/49689/it"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/263104/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9390"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-170.700
+Ordinanza sulla copertura del fabbisogno d'ufficio nell'Amministrazione cantonale
 
-Ordinanza sulla copertura del fabbisogno d'ufficio
-nell'Amministrazione cantonale
-emanata dal Governo il 28 aprile 1997
-in virtù dell’art. 1 cpv. 1 del regolamento organico del Governo 1)
+del 28 agosto 2012 (stato 1 ottobre 2012)
 
-I.
+emanata dal Governo il 28 agosto 2012
 
-Disposizioni generali
+visto l'art. 45 cpv. 1 della Costituzione cantonale[^1]
 
-Art. 1
-1
-La presente ordinanza disciplina la copertura del fabbisogno d'ufficio Scopo
-nell'Amministrazione cantonale.
-2
-Fanno parte del fabbisogno d’ufficio in particolare stampati, materiali
-d’ufficio, materiale di cancelleria per l’insegnamento scolastico, apparecchiature d’ufficio e fotocopiatrici compresa la manutenzione.
-Art. 2
-L’ordinanza si applica per la copertura del fabbisogno d’ufficio del Campo di
-Governo, della Cancelleria dello Stato, dei Dipartimenti, dei servizi e applicazione
-delle istituzioni dipendenti.
-2
-Essa trova applicazione per analogia ad altri utenti come i tribunali
-cantonali e altre istituzioni e persone che si trovano in relazione con il
-Cantone.
-1
+# 1. Disposizioni generali
 
-II.
+###### Art. 1 Oggetto e campo d'applicazione
 
-Principi di gestione
+<sup>1</sup> La presente ordinanza disciplina la copertura del fabbisogno d'ufficio nell'Amministrazione cantonale.
 
-Art. 3
-1
-Il fabbisogno d’ufficio deve essere procurato e utilizzato secondo i prin- Economicità
-cipi della parsimonia e dell’economicità.
-2
-I costi complessivi per il fabbisogno d’ufficio dell’Amministrazione cantonale devono costantemente e realmente venire ridotti di almeno il 10
-percento.
-3 2)
-L’unità di riferimento per la riduzione dei costi è rappresentata dalla
-media dei risultati contabili 1993, 1994, 1995 e 1996. Essa viene costantemente adeguata al rincaro.
-1) Ora art. 1 cpv. 1 legge sull'organizzazione del Governo e dell'Amministrazione
+<sup>2</sup> Essa trova applicazione per analogia ad altri utenti come i tribunali cantonali e altre istituzioni e persone che si trovano in relazione con il Cantone.
 
-(LCOGA), CSC 170.300
-2) Testo giusta DG del 25 set. 2001
+<sup>3</sup> Fanno parte del fabbisogno d'ufficio in particolare materiali d'ufficio, materiale di cancelleria per l'insegnamento scolastico, apparecchiature d'ufficio e fotocopiatrici compresa la manutenzione, nonché stampati.
 
-1.7.2008
+# 2. Principi di gestione
 
-1
+###### Art. 2 Acquisto e utilizzazione
 
-170.700
+<sup>1</sup> Il fabbisogno d'ufficio deve essere acquistato e utilizzato secondo i principi della parsimonia, dell'economicità e dell'ecologia.
 
-Responsabilità
-dei costi
+###### Art. 3 Responsabilità dei costi
 
-Fabbisogno d'ufficio nell'Amministrazione cantonale
+<sup>1</sup> La responsabilità dei costi per la copertura del fabbisogno d'ufficio compete ai servizi.
 
-Art. 4
-1
-La responsabilità dei costi per la copertura del fabbisogno d’ufficio compete ai servizi.
-2
-Ogni servizio tiene una propria contabilità.
-3
-Per singoli settori e prestazioni, come in particolare la manutenzione,
-può venire allestito un conto collettivo presso la Centrale cantonale stampati e materiale d’ufficio.
-4 1)
-Tramite direttive di preventivo, l’Amministrazione delle finanze fa in
-modo che l’obiettivo di riduzione dei costi ai sensi dell’articolo 3 venga
-rispettato dai servizi nell’allestimento del preventivo.
-Art.
+<sup>2</sup> Ogni servizio tiene una propria contabilità.
 
-5
+###### Art. 4 Configurazione di stampati
 
-2)Nella
+<sup>1</sup> Nella configurazione di stampati l'Amministrazione cantonale cura una presentazione unitaria (Corporate Design).
 
-Configurazione
-di stampati
+<sup>2</sup> Vengono standardizzati in particolare gli stampati destinati alla grande distribuzione come buste quali buste unitarie, biglietti da visita, etichette, moduli e opuscoli.
 
-configurazione di stampati l’Amministrazione cantonale cura
-una presentazione unitaria.
-2
-Vengono standardizzati in particolare gli stampati destinati alla grande
-distribuzione come buste, carta intestata, moduli e opuscoli.
-3
-Fanno parte della presentazione unitaria l’uso comune delle denominazioni in lingua tedesca, romancia e italiana.
-4 3)
-La configurazione di dettaglio viene prescritta dalla Centrale cantonale stampati e materiale d’ufficio.
+<sup>3</sup> Fanno parte della presentazione unitaria l'uso comune delle denominazioni in lingua tedesca, romancia e italiana.
 
-Acquisto
+<sup>4</sup> La configurazione di dettaglio viene prescritta dalla Centrale cantonale stampati e materiale d'ufficio nella linea guida "Corporte Design".
 
-1
+<sup>5</sup> I servizi sono competenti per il rispetto delle direttive secondo la linea guida "Corporate Design".
 
-1
+###### Art. 5 Acquisto
 
-Art. 6
-Nell’acquisto del fabbisogno d’ufficio si tiene di regola in considerazione l’offerta più vantaggiosa.
-2
-In ogni caso si deve richiedere un’offerta alla Centrale cantonale stampati e materiale d’ufficio.
-3
-Se la Centrale stampati e materiale d’ufficio non offre gli articoli e le
-prestazioni desiderate o non fa l’offerta più vantaggiosa, l’acquirente può
-comperare sul libero mercato.
+<sup>1</sup> Nell'acquisto del fabbisogno d'ufficio si tiene di regola in considerazione l'offerta più vantaggiosa.
 
-III.
+<sup>2</sup> In ogni caso si deve richiedere un'offerta alla Centrale cantonale stampati e materiale d'ufficio.
 
-Integrazione
+<sup>3</sup> Se la Centrale cantonale stampati e materiale d'ufficio non offre gli articoli e le prestazioni desiderate o non fa l'offerta più vantaggiosa, l'acquirente può comperare sul libero mercato.
 
-Organizzazione della Centrale cantonale stampati e
-materiale d’ufficio
+# 3. Organizzazione della Centrale cantonale stampati e materiale d'ufficio
 
-Art. 7
-La Centrale cantonale stampati e materiale d’ufficio è una sezione della
-Cancelleria dello Stato.
+###### Art. 6 Compiti
 
-1) Introduzione giusta DG del 25 set. 2001
-2) Testo giusta DG del 25 set. 2001
-3) Introduzione giusta DG del 25 set. 2001
+<sup>1</sup> La Centrale cantonale stampati e materiale d'ufficio fornisce sostegno nell'acquisto del fabbisogno d'ufficio nell'Amministrazione cantonale.
 
-2
+<sup>2</sup> Essa mette a disposizione un online-shop attraverso il quale vengono effettuate tutte le ordinazioni di materiale d'ufficio.
 
-1.7.2008
+<sup>3</sup> Gli incarichi di stampa delegati a terzi e l'organizzazione delle riproduzioni avvengono secondo processi standardizzati.
 
-Fabbisogno d'ufficio nell'Amministrazione cantonale
+###### Art. 7 Aggiudicazione di incarichi
 
-170.700
+<sup>1</sup> Per l'aggiudicazione di incarichi da parte della Centrale cantonale stampati e materiale d'ufficio fanno stato le disposizioni del diritto in materia di appalti pubblici.
 
-Art. 8
-1
-La Centrale cantonale stampati e materiale d’ufficio assolve la funzione Compiti
-di centro di acquisto e di consulenza per l’Amministrazione cantonale.
-2
-Essa offre, direttamente o tramite assegnazione di incarichi a terzi, prodotti e prestazioni di alta qualità a prezzi vantaggiosi.
-3
-La sua offerta copre il fabbisogno di base dell’Amministrazione cantonale.
-Art. 9
-1
-La Centrale cantonale stampati e materiale d'ufficio deve produrre un Orientamento
-all’utile
-utile secondo il conto d’esercizio interno.
-2
-L’utile spetta al Cantone.
-Art. 10
-1
-Il conto d’esercizio interno della Centrale stampati e materiale d’ufficio Calcolo dei costi
-complessivi
-rappresenta un calcolo dei costi complessivi.
-2
-Costi risultanti da incarichi dell’Amministrazione che non possono
-essere fatturati tramite prestazioni e prodotti, vengono addebitati in forma
-adeguata al committente.
-Art. 11
-1
-Per l’aggiudicazione di incarichi da parte della Centrale cantonale stam- Aggiudicazione
-pati e materiale d’ufficio fanno stato le disposizioni del diritto in materia di incarichi
-di appalti pubblici.
-2
-Con la definizione di incarichi collettivi e annuali deve essere pubblicato
-il maggior numero possibile di forniture e prestazioni.
+# 4. Disposizioni finali
 
-IV.
+###### Art. 8 Abrogazione di atti normativi
 
-Disposizioni finali
+<sup>1</sup> Con l'entrata in vigore della presente ordinanza viene abrogata l'ordinanza sulla copertura del fabbisogno d'ufficio nell'Amministrazione cantonale del 28 aprile 1997.
 
-Art.
+###### Art. 9 Entrata in vigore
 
-12 1)
+<sup>1</sup> La presente ordinanza entra in vigore il 1° ottobre 2012.
 
-Art. 13
-Con l’entrata in vigore della presente ordinanza sono abrogate tutte le Abrogazioni
-disposizioni in contraddizione con essa, in particolare l’ordinanza sulla
-centralizzazione degli stampati e del materiale presso l’Amministrazione
-cantonale del 25 ottobre 1937 2).
+Tabella modifiche - Secondo decisione
 
-1) Abrogazione giusta DG del 25 set. 2001
-2) Non contenuta nella CSC
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 28.08.2012 | 01.10.2012 | atto normativo | prima versione | - |
 
-1.7.2008
+Tabella modifiche - Secondo articolo
 
-3
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 28.08.2012 | 01.10.2012 | prima versione | - |
 
-170.700
-
-Fabbisogno d'ufficio nell'Amministrazione cantonale
-
-Art.
-
-Entrata in vigore
-
-14 1)
-
-Art. 15
-La presente ordinanza entra in vigore il 1° gennaio 1998.
-
-1) Abrogazione giusta DG del 25 set. 2001
-
-4
-
-1.7.2008
+[^1]: CSC 110.100
