@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.340"
 title: "Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/50068/de"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/50073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9456"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Rechtsbeistand
 Rechtsbeistand gemäss Artikel 47 PG.
 1) BR 170.300
 
-1.01.2011
+1.10.2012
 
 1
 
@@ -109,7 +109,7 @@ Die Prüfungspläne sind dem Amt in der Regel drei Monate vor dem Prüfungstermi
 
 2
 
-1.01.2011
+1.10.2012
 
 Übertragung von Befugnisse auf Departemente und Dienststellen
 
@@ -155,7 +155,7 @@ Fachstelle von dieser Regel abweichen.
 
 3
 
-1.01.2011
+1.10.2012
 
 3
 
@@ -221,7 +221,7 @@ Art. 22 Abs. 3
 Das Departement legt die Leistungsbeiträge fest.
 4
 
-1.01.2011
+1.10.2012
 
 Übertragung von Befugnisse auf Departemente und Dienststellen
 
@@ -280,7 +280,7 @@ entscheidet über den Einsatz der vorhandenen Mittel und Organisationen.
 3
 Das Amt für Militär und Zivilschutz sorgt für die Ausbildung der Stabsangehörigen.
 
-1.01.2011
+1.10.2012
 
 5
 
@@ -329,7 +329,7 @@ betragliche Limiten beschliessen.
 
 6
 
-1.01.2011
+1.10.2012
 
 Übertragung von Befugnisse auf Departemente und Dienststellen
 
@@ -371,8 +371,8 @@ Franken gewährt das Departement.
 2
 Die Gewährung darüber hinausgehender Beiträge fällt in die Zuständigkeit der Regierung.
 Art. 13 Abs. 2
-Das Departement kann im Einzelfall Beiträge bis 10 000 Franken gewähren.
 2
+Das Departement kann im Einzelfall Beiträge bis 10 000 Franken gewähren.
 
 17.
 
@@ -385,7 +385,7 @@ Das Departement bestimmt bei Grossprojekten auf Antrag des Hochbauamtes die Proj
 der Planung bis zum Abschluss der Realisierung. Es entscheidet insbesondere über die Bildung, Einsetzung und Auflösung einer Planungs- und
 Baukommission.
 
-1.01.2011
+1.10.2012
 
 7
 
@@ -449,7 +449,7 @@ Die Befugnis zur Genehmigung von Erlass und Änderung von Statuten
 der Bürgergemeinden gemäss Artikel 77 Absatz 4 des Gemeindegesetzes
 wird an das Departement delegiert.
 
-1.01.2011
+1.10.2012
 
 Übertragung von Befugnisse auf Departemente und Dienststellen
 
@@ -506,7 +506,7 @@ BR 421.000)
 1) Mit GRB vom 16. Februar 2010, GRP 2009/2010, 413, ist die VV über das
 
 Handelsregister aufgehoben worden; am 1. September 2010 in Kraft getreten.
-1.01.2011
+1.10.2012
 
 9
 
@@ -574,13 +574,14 @@ Die Befugnis zur Bewilligung von Beiträgen bis 50 000 Franken im Einzelfall fü
 
 10
 
-1.01.2011
+1.10.2012
 
 Übertragung von Befugnisse auf Departemente und Dienststellen
 
 170.340
 
 Art. 14
+1
 Die Befugnis zur Anerkennung privater Schwangerschaftsberatungsstel- 13. Private
 len und zum Abschluss entsprechender Vereinbarungen gemäss Artikel 2 SchwangerschaftsberatungsAbsatz 1 der Vollziehungsverordnung zum Bundesgesetz über die stellen (Art. 2
 Abs. 1 und 4
@@ -591,7 +592,15 @@ die Schwanzum Bundesgesetz über die Schwangerschaftsberatungsstellen, die Aner-
 gerschaftsberakennung unter Ansetzung einer angemessenen Frist zu entziehen, sofern tungsstellen;
 die Voraussetzungen zur Anerkennung nicht mehr gegeben sind, wird an BR 546.500)
 das Departement delegiert.
-1
+Art. 14a 1)
+Die Befugnis gemäss Artikel 19a Absatz 2 und 3 des Gesetzes über den 13a. Förderung
+Gemeindeinterkommunalen Finanzausgleich, Beiträge an Projekte und Studien von
+zusammenauszurichten, wird an das Departement delegiert.
+schlüssen
+
+(Art. 19a Abs. 2
+Finanzausgleichsgesetz;
+BR 730.200)
 
 Art. 15
 Die Befugnis zur Bewilligung für Ausnahmen vom Gebot gemäss Artikel 14. Zuständigkeit
@@ -606,15 +615,18 @@ Hilfe
 Hilfe bis zu einem Betrag von 50 000 Franken.
 Art. 17
 Die Verordnung betreffend die Übertragung von Befugnissen der Regie- Aufhebung
-rung auf die Departemente und Ämter vom 22. Dezember 1969 1) wird bisherigen Rechts
+rung auf die Departemente und Ämter vom 22. Dezember 1969 2) wird bisherigen Rechts
 aufgehoben.
 Art. 18
 Diese Verordnung tritt auf den 1. Januar 2009 in Kraft.
 
 Inkrafttreten
 
-1) AGS 1969, 542 und Änderungen gemäss Register Amtliche Gesetzessammlung
+1) Einfügung gemäss RB vom 21. August 2012; am 1. Oktober 2012 in Kraft
 
-1.01.2011
+getreten.
+2) AGS 1969, 542 und Änderungen gemäss Register Amtliche Gesetzessammlung
+
+1.10.2012
 
 11
