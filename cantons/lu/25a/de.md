@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/62211/de"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/62213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 25a
 Verordnung
 zum Registergesetz (Registerverordnung)
-vom 27. November 2009* (Stand 1. Januar 2012)
+vom 27. November 2009* (Stand 1. Oktober 2012)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -155,12 +155,9 @@ Der Staatsschreiber: Markus Hodel
 4
 
 Nr. 25a
+1
 
-Nr. 25a
-
-5
-
-Anhang 11
+Anhang
 Zugriffsberechtigungen kantonale Einwohnerplattform
 (§ 9 Registergesetz; § 4 Registerverordnung)
 A1-1 Merkmalsgruppen
@@ -179,8 +176,6 @@ M5
 
 M6
 
-M7
-
 Gemeindenummer und -name des Bundesamts für Statistik
 
 X
@@ -195,6 +190,7 @@ X
 
 X
 
+M7
 X
 
 Amtlicher Name (Nachname)
@@ -404,10 +400,9 @@ X
 X
 
 X
+X
 
 Staatsangehörigkeit
-
-X
 
 X
 
@@ -647,15 +642,13 @@ X
 
 – = keine Berechtigung
 
-1
-
 X = Berechtigung
 
-Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 362).
-
-6
+1 Fassung gemäss Änderung vom 18. September 2012, in Kraft seit dem 1. Oktober 2012 (G 2012 235).
 
 Nr. 25a
+
+5
 
 A1-2 Ereignisgruppen
 Ereignisgruppen
@@ -720,9 +713,9 @@ F
 Sorgerecht,
 zivilrechtliche Handlungsfähigkeit
 
-Vormundschaftliche Massnahme
-Aufhebung vormundschaftliche Massnahme
-Wechsel vormundschaftliche Massnahme
+Anordnung Massnahme Kindes- und Erwachsenenschutz
+Aufhebung Massnahme Kindes- und Erwachsenenschutz
+Wechsel Massnahme Kindes- und Erwachsenenschutz
 Änderung Sorgerecht
 
 G
@@ -731,16 +724,12 @@ Spezial
 
 Konfessionswechsel
 
-Nr. 25a
+6
 
-7
+Nr. 25a
 
 A1-3 Zugriffsberechtigung Stellen
 Merkmalsgruppe
-
-Stellen
-Lustat Statistik Luzern
-Zentrale Statistikstelle und registerführende Stelle
 
 Ereignisgruppen
 
@@ -748,7 +737,6 @@ Raum
 
 (1)
 
-Identifikatoren
 (2)
 
 (3)
@@ -783,6 +771,8 @@ X
 
 X
 
+Einwohnerkontrolle
+
 M1
 
 X
@@ -801,6 +791,31 @@ X
 
 X
 
+Kindes- und Erwachsenenschutzbehörden
+
+M2
+
+–
+
+–
+
+–
+
+–
+
+KT
+
+–
+
+X
+
+X
+
+Stellen
+Lustat Statistik Luzern
+Zentrale Statistikstelle und registerführende Stelle
+
+Identifikatoren
 AHVN EGID EWID
 
 Historie Export
@@ -808,7 +823,6 @@ Historie Export
 Abo
 
 Gemeinden
-Einwohnerkontrolle
 
 Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
 Bau-, Umwelt- und Wirtschaftsdepartement
@@ -992,6 +1006,8 @@ KT
 
 –
 
+–
+
 DS Wirtschaft und Arbeit (wira): Arbeitsämter (RAV)
 
 M4
@@ -1132,6 +1148,9 @@ X
 
 X
 
+Gesundheits- und Sozialdepartement
+
+Justiz- und Sicherheitsdepartement
 Luzerner Polizei
 
 M2
@@ -1143,8 +1162,6 @@ X
 X
 
 A, B, E
-
-KT
 
 X
 
@@ -1183,6 +1200,8 @@ X
 X
 
 B bis E
+
+KT
 
 KT
 
@@ -1452,12 +1471,6 @@ KT
 
 –
 
-Gesundheits- und Sozialdepartement
-
-–
-
-Justiz- und Sicherheitsdepartement
-
 Gerichte
 
 – = keine Berechtigung
@@ -1473,6 +1486,10 @@ X = Berechtigung
 (7) Historie: Berechtigung, bisherige Verläufe einer Person auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
 (8) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 (9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
+
+Nr. 25a
+
+7
 
 8
 
