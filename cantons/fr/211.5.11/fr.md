@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.5.11"
 title: "Verordnung über die Aufsicht über die Stiftungen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/20075/fr"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/20079/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4620"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Ordonnance
 du 20 décembre 2011
 
 concernant la surveillance des fondations
-
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 80 et suivants du code civil suisse du 10 décembre 1907
 (CC) ;
@@ -26,8 +25,10 @@ Arrête :
 Art. 1
 Autorité compétente
 1 La surveillance des fondations de droit privé et de droit public est exercée
-par le Secrétariat général de la Direction de la sécurité et de la justice (ciaprès : l’autorité de surveillance) (art. 84ss CC).
+par le Service de la justice (ci-après : l’autorité de surveillance) (art. 84ss
+CC).
 2 L’autorité de surveillance est également compétente pour :
+
 a) modifier l’organisation et le but des fondations (art. 85 et 86a CC) ;
 b) prononcer la dissolution d’une fondation et veiller à ce que la fortune
 restante soit affectée conformément aux dispositions statutaires y
@@ -42,9 +43,9 @@ a) En général
 1 L’autorité de surveillance s’assure que les fondations sont administrées
 conformément à la loi ainsi qu’à leurs statuts et règlements.
 2 Elle dispose, à cet effet, notamment des moyens suivants :
+
 a) examen des documents fournis conformément à l’article 3 ;
 b) contrôles occasionnels ;
-
 1
 
 Surveillance des fondations – O
@@ -77,9 +78,13 @@ société peuvent être requis.
 indications, rapports et documents ou à consulter ceux-ci au siège de la
 fondation.
 Art. 4
+
 Mesures administratives
+
 1 L’autorité de surveillance peut en tout temps donner des directives aux
+
 fondations.
+
 2 Elle peut prendre notamment les mesures suivantes :
 
 a) l’envoi de rappels ;
@@ -106,24 +111,28 @@ Fr.
 a) assujettissement de la fondation à la surveillance
 b) approbation de modifications d’actes de fondation
 et de statuts
+
+200.– à 1000.–
+100.– à 3000.–
+
 c) approbation des règlements et de leur modification
+
+100.– à 1000.–
+
 d) examen des comptes, des bilans et des rapports
 e) autres décisions (sommations, avertissements,
 dissolution, radiation, dispense de l’obligation
 de désigner un organe de révision, transfert
 de patrimoine, fusion, …)
-2 Les débours (frais d’expertises, …) sont facturés en sus.
-Art. 6
 
-200.– à 1000.–
-100.– à 3000.–
-100.– à 1000.–
 100.– à 3000.–
 
 50.– à 3000.–
 
-Abrogation
+2 Les débours (frais d’expertises, …) sont facturés en sus.
 
+Art. 6
+Abrogation
 Le règlement du 1er décembre 1944 sur la surveillance des fondations de
 droit privé (RSF 211.5.11) est abrogé.
 Art. 7
@@ -140,7 +149,9 @@ Le tarif du 9 janvier 1968 des émoluments administratifs (RSF 126.21) est
 modifié comme il suit :
 ...
 Art. 9
+
 Entrée en vigueur
+
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
 3
