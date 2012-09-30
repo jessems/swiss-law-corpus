@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Ordonnance du 7 novembre 2007 régissant les émoluments de l'Office fédéral des routes (Ordonnance sur les émoluments de l'OFROU, OEmol-OFROU)"
 short: "OEmol-OFRO"
 lang: "fr"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20111001-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des routes
 172.047.40
 
 (Ordonnance sur les émoluments de l’OFROU, OEmol-OFROU)
-du 7 novembre 2007 (Etat le 1er octobre 2011)
+du 7 novembre 2007 (Etat le 1er octobre 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -201,7 +201,8 @@ Autorisation durable
 
 2
 
-Octroi ou refus d’autorisations pour les véhicules en circulation internationale le dimanche ou la nuit (art. 92, al. 2, OCR)
+Octroi ou refus d’autorisations pour les véhicules de circuler
+le dimanche ou la nuit (art. 92, al. 4, OCR)
 
 2.1
 
@@ -273,8 +274,8 @@ d’évaluation sur support de données électronique
 
 400
 
-Mise à jour selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 3893).
+Mise à jour selon le ch. II 2 de l’annexe 2 à l’O du 29 août 2012 sur la poste, en vigueur
+depuis le 1er oct. 2012 (RO 2012 5009).
 RS 741.11
 
 Ordonnance sur les émoluments de l’OFROU

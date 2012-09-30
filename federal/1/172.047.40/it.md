@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Ordinanza del 7 novembre 2007 concernente gli emolumenti dell'Ufficio federale delle strade (Ordinanza sugli emolumenti USTRA, OEmo-USTRA)"
 short: "OEmo-USTRA"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20111001-it-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20121001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle strade
 172.047.40
 
 (Ordinanza sugli emolumenti USTRA, OEmo-USTRA)
-del 7 novembre 2007 (Stato 1° ottobre 2011)
+del 7 novembre 2007 (Stato 1° ottobre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46a della legge del 21 marzo 19971 sull’organizzazione del Governo
@@ -186,22 +186,19 @@ limiti dell’art. 79 cpv. 2 e 3 ONC
 tassa di base
 più accertamenti necessari, quali verifiche sui tratti
 
+80
+
+200
+secondo il
+dispendio
+
 1.2
 
 Permesso duraturo
 
 2
 
-Conferimento o diniego di autorizzazioni per corse
-effettuate la notte e la domenica nel traffico internazionale
-(art. 92 cpv. 2 ONC)
-
-80
-
-200
-secondo il
-dispendio
-400
+Conferimento o diniego di autorizzazioni per corse effettuate la notte e la domenica (art. 92 cpv. 4 ONC)
 
 2.1
 
@@ -260,24 +257,27 @@ manchevolezza
 
 2500
 
-7
-8
-
-4
-
-Aggiornato dal n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3893).
-RS 741.11
-
-Ordinanza sugli emolumenti USTRA
-
-172.047.40
-
 3.7
 
 Valutazione standard da banca dati delle valutazioni su
 supporto elettronico (dati generici), per valutazione
 
 2100
+
+7
+8
+
+4
+
+400
+
+Aggiornato dal n. I dell’O del 29 giu. 2011 (RU 2011 3893) et dal n. II 2 dell'all. 2 all'O
+del 29 agosto 2012 sulle poste, in vigore dal 1° ott. 2011 (RU 2012 5009).
+RS 741.11
+
+Ordinanza sugli emolumenti USTRA
+
+172.047.40
 
 3.8
 
@@ -371,10 +371,16 @@ nazionali, OSN)
 
 Permessi conformemente agli articoli 29 e 30 OSN:
 secondo il dispendio
+Altre decisioni nell’ambito della legislazione sulla
+circolazione stradale: secondo il dispendio
 
 fino a 5000
 
+6
+
 9
+
+fino a 5000
 
 RS 725.111
 
