@@ -3,91 +3,87 @@ jurisdiction: "SO"
 number: "832.15"
 title: "Verordnung über die Akut- und Übergangspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/81191/de"
+version: "2012-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/832.15/versions/4021/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16435"
-format: "pdf"
+format: "lexwork"
 ---
 
 832.15
-Verordnung über die Akut- und
-Übergangspflege (AüP)
-Vom 29. Juni 2010 (Stand 1. Januar 2011)
+
+Verordnung über die Akut- und Übergangspflege
+
+(AüP)
+
+Vom 29.06.2010 (Stand 01.10.2012)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf §§ 64 und 173 des Sozialgesetzes (SG) vom 31. Januar 2007 1)
-beschliesst:
-§ 1
-Definition der Akut- und Übergangspflege
-1
-Akut- und Übergangspflege gemäss Artikel 25a Absatz 2 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 2) kann vom
-Spitalarzt oder der Spitalärztin verordnet werden, wenn folgende Bedingungen kumulativ erfüllt sind:
-a)
-Die akuten gesundheitlichen Probleme sind bekannt und stabilisiert.
-Diagnostische und therapeutische Leistungen in einem Akutspital
-sind nicht mehr nötig.
-b)
-Der Patient oder die Patientin benötigt vorübergehend eine qualifizierte fachliche Betreuung, insbesondere durch Pflegepersonal.
-c)
-Ein Aufenthalt in einer Rehabilitationsklinik oder einer geriatrischen
-Abteilung eines Spitals ist nicht indiziert. Die Akut- und Übergangspflege ist nicht als Wartezeit für einen Eintritt in eine Rehabilitationsklinik oder in ein Heim vorgesehen.
-d)
-Die Akut- und Übergangspflege hat die Erhöhung der Selbstpflegekompetenz zum Ziel, so dass der Patient oder die Patientin die vor
-dem Spitalaufenthalt vorhandenen Fähigkeiten und Möglichkeiten
-wieder in der gewohnten Umgebung nutzen kann.
-e)
-Es wird ein Pflegeplan mit den Massnahmen zur Erreichung der Ziele
-nach Buchstabe d aufgestellt.
-2
-Soweit ebenfalls medizinische, therapeutische und psychosoziale Betreuung oder Behandlung notwendig sind, können diese ambulant oder im
-Pflegeheim als Einzelleistungen erbracht werden. Sie sind nicht Bestandteil
-der Akut- und Übergangspflege.
-§ 2
-Leistungsaufträge
-1
-Das Departement erteilt der Solothurner Spitäler AG einen Leistungsauftrag zur Organisation und zum Vollzug der Akut- und Übergangspflege.
-2
-Die Solothurner Spitäler AG kann einzelnen Leistungserbringern Leistungsaufträge zur Durchführung der Akut- und Übergangspflege erteilen.
-§ 3
-Leistungserbringer
-1
-Leistungen der Akut- und Übergangspflege können erbracht werden:
-a)
-durch Pflegefachfrauen und Pflegefachmänner;
-1)
-2)
 
-BGS 831.1.
-SR 832.10.
+gestützt auf §§ 64 und 173 des Sozialgesetzes (SG) vom 31. Januar 2007[^1]
+
+beschliesst:
+
+###### § 1 Definition der Akut- und Übergangspflege
+
+<sup>1</sup> Akut- und Übergangspflege gemäss Artikel 25a Absatz 2 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^2] kann vom Spitalarzt oder der Spitalärztin verordnet werden, wenn folgende Bedingungen kumulativ erfüllt sind:
+
+- a) Die akuten gesundheitlichen Probleme sind bekannt und stabilisiert. Diagnostische und therapeutische Leistungen in einem Akutspital sind nicht mehr nötig.
+- b) Der Patient oder die Patientin benötigt vorübergehend eine qualifizierte fachliche Betreuung, insbesondere durch Pflegepersonal.
+- c) Ein Aufenthalt in einer Rehabilitationsklinik oder einer geriatrischen Abteilung eines Spitals ist nicht indiziert. Die Akut- und Übergangspflege ist nicht als Wartezeit für einen Eintritt in eine Rehabilitationsklinik oder in ein Heim vorgesehen.
+- d) Die Akut- und Übergangspflege hat die Erhöhung der Selbstpflegekompetenz zum Ziel, so dass der Patient oder die Patientin die vor dem Spitalaufenthalt vorhandenen Fähigkeiten und Möglichkeiten wieder in der gewohnten Umgebung nutzen kann.
+- e) Es wird ein Pflegeplan mit den Massnahmen zur Erreichung der Ziele nach Buchstabe d aufgestellt.
+
+<sup>2</sup> Soweit ebenfalls medizinische, therapeutische und psychosoziale Betreuung oder Behandlung notwendig sind, können diese ambulant oder im Pflegeheim als Einzelleistungen erbracht werden. Sie sind nicht Bestandteil der Akut- und Übergangspflege.
+
+###### § 2 Leistungsaufträge
+
+<sup>1</sup> Das Departement erteilt der Solothurner Spitäler AG einen Leistungsauftrag zur Organisation und zum Vollzug der Akut- und Übergangspflege.
+
+<sup>2</sup> Die Solothurner Spitäler AG kann einzelnen im Kanton Solothurn tätigen Leistungserbringern Leistungsaufträge zur Durchführung der Akut- und Übergangspflege erteilen.\*
+
+###### § 3 Leistungserbringer
+
+<sup>1</sup> Leistungen der Akut- und Übergangspflege können erbracht werden:
+
+- a) durch Pflegefachfrauen und Pflegefachmänner;
+- b) durch Organisationen der Krankenpflege und Hilfe zu Hause;
+- c) durch Pflegeheime.
+
+<sup>2</sup> Voraussetzungen für die im Kanton Solothurn tätigen Leistungserbringer sind die Betriebs- oder Berufsausübungsbewilligung durch das Departement sowie ein Leistungsauftrag für die Akut- und Übergangspflege durch die Solothurner Spitäler AG.\*
+
+###### § 4\* …
+
+###### § 5\* …
+
+###### § 6 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+
+Die Einspruchsfrist ist am 16. September 2010 unbenutzt abgelaufen.
+
+Publiziert im Amtsblatt vom 1. Oktober 2010.
 
 GS 105, 120
 
-1
+# \* Änderungstabelle - Nach Beschluss
 
-832.15
-b)
-durch Organisationen der Krankenpflege und Hilfe zu Hause;
-c)
-durch Pflegeheime.
-2
-Voraussetzungen sind die Betriebs- oder Berufsausübungsbewilligung
-durch das Departement sowie ein Leistungsauftrag für die Akut- und Übergangspflege durch die Solothurner Spitäler AG.
-§ 4
-Zuweisung der Patienten und Patientinnen
-1
-Die Zuweisung aller solothurnischen Patienten und Patientinnen, denen
-eine Akut- und Übergangspflege verordnet wurde, an einen Leistungserbringer erfolgt durch die Solothurner Spitäler AG.
-§ 5
-Abrechnung
-1
-Die Abrechnung aller Leistungen für die Akut- und Übergangspflege erfolgt durch die Solothurner Spitäler AG. Diese vergütet den Leistungserbringern die Kosten für ihre Leistungen und stellt dem Kanton und den
-Versicherern ihre Anteile in Rechnung.
-§ 6
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2011 in Kraft. Vorbehalten bleibt das
-Einspruchsrecht des Kantonsrates.
-Die Einspruchsfrist ist am 16. September 2010 unbenutzt abgelaufen.
-Publiziert im Amtsblatt vom 1. Oktober 2010.
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 29.06.2010 | 01.01.2011 | Erlass | Erstfassung | GS 105, 120 |
+| 18.06.2012 | 01.10.2012 | § 2 Abs. 2 | geändert | GS 2012, 37 |
+| 18.06.2012 | 01.10.2012 | § 3 Abs. 2 | geändert | GS 2012, 37 |
+| 18.06.2012 | 01.10.2012 | § 4 | aufgehoben | GS 2012, 37 |
+| 18.06.2012 | 01.10.2012 | § 5 | aufgehoben | GS 2012, 37 |
 
-2
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.06.2010 | 01.01.2011 | Erstfassung | GS 105, 120 |
+| § 2 Abs. 2 | 18.06.2012 | 01.10.2012 | geändert | GS 2012, 37 |
+| § 3 Abs. 2 | 18.06.2012 | 01.10.2012 | geändert | GS 2012, 37 |
+| § 4 | 18.06.2012 | 01.10.2012 | aufgehoben | GS 2012, 37 |
+| § 5 | 18.06.2012 | 01.10.2012 | aufgehoben | GS 2012, 37 |
+
+[^1]: BGS 831.1.
+[^2]: SR 832.10.
