@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.11"
 title: "Universitätsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/415.11-069.html"
+version: "2012-10-01"
+source: "https://zh.odat.ch/cc/415.11-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22064"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -176,13 +176,17 @@ Das administrative und technische Personal setzt sich aus den Personen zusammen,
 
 <sup>2</sup> Wer schwer oder wiederholt gegen die Disziplinarordnung verstösst, kann von der Universität ausgeschlossen werden.
 
-###### § 17 Organisation der Studierenden
+###### § 17[^8] Organisation der Studierenden
 
-<sup>1</sup> Die immatrikulierten Studierenden der Universität werden durch den Studierendenrat vertreten.
+<sup>1</sup> Die immatrikulierten Studierenden der Universität bilden eine öffentlich-rechtliche Körperschaft des kantonalen Rechts. Bei der Einschreibung kann jede Studierende und jeder Studierende gegenüber der Körperschaft den Austritt erklären. Von der Mitgliedschaft in der Körperschaft unberührt ist der Bestand der privatrechtlichen Organisationen der Studierenden.
 
-<sup>2</sup> Der Studierendenrat wählt die studentischen Vertreterinnen und Vertreter in die gesamtuniversitären Organe, in welchen den Studierenden eine Vertretung zukommt.
+<sup>2</sup> Die Körperschaft nimmt ohne allgemeines politisches Mandat die studentischen Interessen ihrer Mitglieder wahr und vertritt sie in hochschulpolitischen Angelegenheiten. Sie arbeitet mit den Fachvereinen zusammen. Diese nehmen insbesondere die Interessen der Studierenden auf Instituts- und Fakultätsebene wahr.
 
-<sup>3</sup> Der Studierendenrat gibt sich eine Geschäftsordnung. Diese unterliegt der Genehmigung durch die Erweiterte Universitätsleitung.
+<sup>3</sup> Die Körperschaft regelt in den Statuten insbesondere ihre Organisation und Aufgaben. Die Statuten unterliegen der Genehmigung durch den Universitätsrat.
+
+<sup>4</sup> Zur Erfüllung ihrer Aufgaben kann die Körperschaft in den Statuten Mitgliederbeiträge festlegen. Diese betragen höchstens 2% der Semestergebühren. Die Universität erhebt die Mitgliederbeiträge.
+
+<sup>5</sup> Anordnungen der Körperschaft können mit Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden.
 
 ###### § 18 Rechtsstellung der Studierenden
 
@@ -204,7 +208,7 @@ Der Universitätsrat regelt die Rechte und Pflichten der Studierenden sowie der 
 
 <sup>2</sup> Die Universität strebt eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und Gremien an.
 
-###### § 21[^8] Soziale, kulturelle und sportliche Einrichtungen
+###### § 21[^9] Soziale, kulturelle und sportliche Einrichtungen
 
 Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtungen sowie Einrichtungen des Hochschulsports führen oder unterstützen.
 
@@ -241,7 +245,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 <sup>2</sup> Ihm obliegen:
 
 - 1. Beschluss über das Globalbudget sowie Bewilligung der weiteren Staatsleistungen,
-- 2. [^8] Genehmigung des Rechenschaftsberichts,
+- 2. [^9] Genehmigung des Rechenschaftsberichts,
 - 3. Genehmigung der Vereinbarungen über Hochschulbeiträge und weiterer Konkordate.
 
 ###### § 26 Regierungsrat
@@ -251,7 +255,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 <sup>2</sup> Er hat zuhanden des Kantonsrates folgende Aufgaben:
 
 - 1. Verabschiedung des Globalbudgets sowie Antragstellung zu den weiteren Staatsleistungen,
-- 2. [^8] Verabschiedung des Rechenschaftsberichts,
+- 2. [^9] Verabschiedung des Rechenschaftsberichts,
 - 3. Abschluss der Vereinbarungen über Hochschulbeiträge und weiterer Konkordate.
 
 <sup>3</sup> Er ist in eigener Kompetenz zuständig für:[^1]
@@ -261,7 +265,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 - 3. Wahl des Universitätsrates,
 - 4. Anordnung von Zulassungsbeschränkungen.
 
-###### § 27[^9]
+###### § 27[^10]
 
 # 5. Teil: Die Organe der Universität
 
@@ -271,7 +275,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>1</sup> Dem Universitätsrat gehören sieben bis neun Mitglieder an:
 
-- 1. [^10] von Amtes wegen: das für das Bildungswesen zuständige Mitglied des Regierungsrates;
+- 1. [^11] von Amtes wegen: das für das Bildungswesen zuständige Mitglied des Regierungsrates;
 - 2. durch den Regierungsrat gewählt: Persönlichkeiten aus Wissenschaft, Kultur, Wirtschaft und Politik.
 
 <sup>2</sup> Der Regierungsrat kann im Rahmen von Vereinbarungen den Universitätsrat durch Vertreterinnen oder Vertreter anderer Kantone erweitern.
@@ -280,9 +284,9 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>4</sup> Die Amtsdauer der gewählten Mitglieder beträgt vier Jahre. Wiederwahl ist höchstens zweimal möglich.
 
-<sup>5</sup> An den Sitzungen des Universitätsrates nehmen eine Vertreterin oder ein Vertreter der für das Gesundheitswesen zuständigen Direktion und ein Mitglied des Spitalrates des Universitätsspitals Zürich sowie die Universitätsleitung mit beratender Stimme teil und haben das Antragsrecht. Die Universitätsleitung regelt den Beizug weiterer Vertreterinnen oder Vertreter der Professorenschaft und der Stände mit beratender Stimme.[^11]
+<sup>5</sup> An den Sitzungen des Universitätsrates nehmen eine Vertreterin oder ein Vertreter der für das Gesundheitswesen zuständigen Direktion und ein Mitglied des Spitalrates des Universitätsspitals Zürich sowie die Universitätsleitung mit beratender Stimme teil und haben das Antragsrecht. Die Universitätsleitung regelt den Beizug weiterer Vertreterinnen oder Vertreter der Professorenschaft und der Stände mit beratender Stimme.[^12]
 
-###### § 29[^8] Funktion und Aufgaben
+###### § 29[^9] Funktion und Aufgaben
 
 <sup>1</sup> Der Universitätsrat ist das oberste Organ der Universität.
 
@@ -343,13 +347,13 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 - 3. Führung des Finanzhaushalts,
 - 4. Erlass der Institutsordnungen unter Vorbehalt der Genehmigung durch den Universitätsrat,
 - 5. Führung der Berufungsverhandlungen und Antragstellung auf Ernennung und Beförderung von Professorinnen und Professoren zuhanden des Universitätsrates,
-- 6. [^8] Erstellung des Rechenschaftsberichts zuhanden des Universitätsrates.
+- 6. [^9] Erstellung des Rechenschaftsberichts zuhanden des Universitätsrates.
 
 <sup>4</sup> Sie ist für alle universitären Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
 
 <sup>5</sup> Die Rektorin oder der Rektor führt den Vorsitz in der Universitätsleitung und in der Erweiterten Universitätsleitung. Sie oder er vertritt die Universität gegen aussen.
 
-###### § 32[^8] Erweiterte Universitätsleitung
+###### § 32[^9] Erweiterte Universitätsleitung
 
 <sup>1</sup> Die Erweiterte Universitätsleitung setzt sich zusammen aus:
 
@@ -379,7 +383,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>2</sup> Die Fakultäten können einen Fakultätsausschuss einsetzen.
 
-###### § 34[^12] Fakultätsversammlung
+###### § 34[^13] Fakultätsversammlung
 
 <sup>1</sup> Die Fakultätsversammlung setzt sich aus den Professorinnen und Professoren sowie den Delegierten der Stände zusammen. Für einzelne Geschäfte können weitere Personen beigezogen werden.
 
@@ -390,12 +394,12 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 <sup>4</sup> Sie hat insbesondere folgende Aufgaben:
 
 - 1. Antragstellung auf Erlass der Prüfungs- und Promotionsordnungen zuhanden der Erweiterten Universitätsleitung,
-- 2. Verabschiedung des Organisationsreglements[^13] der Fakultät unter Vorbehalt der Genehmigung durch die Erweiterte Universitätsleitung,
+- 2. Verabschiedung des Organisationsreglements der Fakultät unter Vorbehalt der Genehmigung durch die Erweiterte Universitätsleitung,
 - 3. Wahl der Dekanin oder des Dekans,
 - 4. Antragstellung auf Erteilung der venia legendi sowie Verleihung von akademischen Titeln zuhanden der Erweiterten Universitätsleitung,
 - 5. Verleihung des Doktortitels und anderer akademischer Grade.
 
-<sup>5</sup> Das Organisationsreglement4 regelt die Organisation der Fakultät und die Vertretung der Stände und des administrativen und technischen Personals.
+<sup>5</sup> Das Organisationsreglement regelt die Organisation der Fakultät und die Vertretung der Stände und des administrativen und technischen Personals.
 
 ###### § 34a[^14] Fakultätskommission
 
@@ -552,16 +556,17 @@ Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. 
 [^5]: Eingefügt durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. September 2003 (OS 58, 192).
 [^6]: Teilinkraftsetzung vom 6. Mai 1998 auf den 8. Mai 1998 (OS 54, 555).
 [^7]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
-[^8]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. September 2003 (OS 58, 192).
-[^9]: Aufgehoben durch Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^10]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Juli 2003 (OS 58, 166).
-[^11]: Fassung gemäss G über das Universitätsspital Zürich (USZG) vom 19. September 2005 (OS 61, 426; ABl 2003, 126). In Kraft seit 1. Januar 2007.
-[^12]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Januar 2006 (OS 60, 447).
-[^13]: LS 415.111.1.
+[^8]: Fassung gemäss G vom 29. August 2011 (OS 67, 478; ABl 2011, 1418). In Kraft seit 1. Oktober 2012.
+[^9]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. September 2003 (OS 58, 192).
+[^10]: Aufgehoben durch Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^11]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Juli 2003 (OS 58, 166).
+[^12]: Fassung gemäss G über das Universitätsspital Zürich (USZG) vom 19. September 2005 (OS 61, 426; ABl 2003, 126). In Kraft seit 1. Januar 2007.
+[^13]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Januar 2006 (OS 60, 447).
 [^14]: Eingefügt durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Januar 2006 (OS 60, 447).
 [^15]: LS 175.2.
 [^16]: LS 410.1.
 [^17]: Text siehe OS 54, 502.
 [^18]: In Kraft seit 1. Oktober 1998 (OS 54, 672).
-[^19]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^20]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
+[^19]: Obsolet.
+[^20]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^21]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
