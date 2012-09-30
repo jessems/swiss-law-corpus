@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2012-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20120801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20120801-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er août 2012)
+du 25 novembre 1998 (Etat le 1er octobre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47 et 57g, al. 1, de la loi du 21 mars 1997 sur l’organisation
@@ -2797,7 +2797,6 @@ Commission fédérale des produits de construction
 DFI
 
 Commission d’experts pour l’analyse génétique humaine
-Commission des produits radiopharmaceutiques
 
 73
 
@@ -2806,10 +2805,11 @@ de l’O du 30 juin 2010 (RO 2010 3175). Voir aussi les disp. trans. de la mod. 
 Mise à jour selon le ch. I des O du 20 oct. 2010 (RO 2010 4961), du 20 avril 2011
 (RO 2011 1941), du 10 juin 2011 (RO 2011 3319), le ch. 1 de l’annexe à l’O du
 23 mars 2011 sur l’organisation du SESA (RO 2011 4589), le ch. I 8.1 de l’O du
-9 nov. 2011 (Réexamen des commissions extraparlementaires (RO 2011 5227), le ch.II 1
+9 nov. 2011 (Réexamen des commissions extraparlementaires (RO 2011 5227), le ch. II 1
 de l’annexe 2 à l’O du 16 nov. 2011 (Formation dans le secteur vétérinaire public;
-RO 2011 5803) et le ch. I de l’O du 18 avril 2012, en vigueur depuis le 1er mai 2012
-(RO 2012 1775).
+RO 2011 5803), le ch. I de l’O du 18 avril 2012 (RO 2012 1775) et le ch. II 1 de
+l’annexe 2 à l’O du 29 août 2012 sur la poste, en vigueur depuis le 1er oct. 2012
+(RO 2012 5009).
 
 45
 
@@ -2822,6 +2822,7 @@ Organisation de l’administration fédérale
 
 Commission
 
+Commission des produits radiopharmaceutiques
 Commission des professions médicales
 Commission des professions de la psychologie
 Commission fédérale d’experts du secret professionnel
@@ -2873,7 +2874,6 @@ Commission d’examen de chiropratique
 Commission d’examen de médecine dentaire
 Commission d’examen de médecine humaine
 Commission d’examen de médecine vétérinaire
-Commission d’examen de pharmacie
 
 74
 
@@ -2884,9 +2884,10 @@ l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 Organisation du gouvernement et de l’administration. O
 
-1.3
-
 172.010.1
+
+Commission d’examen de pharmacie
+1.3
 
 Type S1; indemnité journalière: 200 francs
 
@@ -2937,8 +2938,6 @@ Commission fédérale de maturité professionnelle
 Commission fédérale des appellations d’origine
 et des indications géographiques
 Commission fédérale des écoles supérieures
-Commission fédérale des hautes écoles spécialisées
-Commission fédérale du logement
 
 75
 
@@ -2956,6 +2955,8 @@ Organisation de l’administration fédérale
 
 Commission
 
+Commission fédérale des hautes écoles spécialisées
+Commission fédérale du logement
 Commission fédérale du travail
 Commission fédérale pour les affaires relatives à
 la Convention sur la conservation des espèces
@@ -2997,8 +2998,6 @@ et invalidité
 Commission fédérale de la fondation Gottfried Keller
 Commission fédérale de la prévoyance professionnelle
 Commission fédérale des analyses, moyens et appareils
-Commission fédérale des beaux-arts
-Commission fédérale des bourses pour étudiants étrangers
 
 48
 
@@ -3011,6 +3010,8 @@ compétent
 
 Commission
 
+Commission fédérale des beaux-arts
+Commission fédérale des bourses pour étudiants étrangers
 Commission fédérale des médicaments
 Commission fédérale des prestations générales et
 des principes
@@ -3051,14 +3052,13 @@ en francs
 
 Vice-président Membre
 (100 %)
-(100%)
+(100 %)
 en francs
 en francs
 
 DFE
 
-Commission
-de la concurrence
+Commission de la concurrence
 
 M3
 
@@ -3074,8 +3074,6 @@ Commission fédérale
 de la communication
 Commission fédérale
 de l’électricité
-Commission de haute surveillance
-de la prévoyance professionnelle
 
 M2/A
 
@@ -3086,7 +3084,6 @@ M2/A
 150 000
 
 DETEC
-DFI
 
 49
 
@@ -3105,9 +3102,18 @@ en francs
 
 Vice-président Membre
 (100 %)
-(100%)
+(100 %)
 en francs
 en francs
+
+DETEC
+
+Commission fédérale de la poste
+
+DFI
+
+Commission de haute surveillance
+de la prévoyance professionnelle
 
 DFE
 
@@ -3128,7 +3134,6 @@ Autorité indépendante d’examen
 des plaintes en matière de radiotélévision
 Commission d’arbitrage
 dans le domaine des chemins de fer
-Commission Offices de poste
 Commission arbitrale fédérale
 pour la gestion de droits d’auteurs
 et de droits voisins
@@ -3143,7 +3148,6 @@ M1
 
 120 000
 
-DETEC
 DETEC
 DFJP
 DFJP

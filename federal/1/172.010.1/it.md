@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2012-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20120801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20120801-it-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20121001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° agosto 2012)
+del 25 novembre 1998 (Stato 1° ottobre 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
@@ -2688,10 +2688,11 @@ dell’O del 30 giu. 2010 (RU 2010 3175). Vedi anche la disp. trans. della mod. 
 30 giu. 2010 qui avanti. Aggiornato dai n. I delle O del 20 nov. 2010 (RU 2010 4961), del
 20 apr. 2011 (RU 2011 1941) e del 10 giu. 2011(RU 2011 3319), dal n. 1 dell’all. all’O
 del 23 mar. 2011 sull’organizzazione del SISI (RU 2011 4589), dal n. I 8.1 dell’O del 9
-nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU
-2011 5227), dal n. II 1 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico
-(RU 2011 5803) e dal n. I dell’O del 18 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012
-1775).
+nov. 2011 (Verifica delle commissioni extraparlamentari) (RU 2011 5227), dal n. II 1
+dell’all. 2 all’O del 16 nov. 2011 concernente la formazione, il perfezionamento e
+l’aggiornamento delle persone impiegate nel settore veterinario pubblico (RU 2011 5803),
+dal n. I dell’O del 18 apr. 2012 (RU 2012 1775) e dall'all 2 n. II 1 dell'O del 29 ago. 2012
+sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -2899,7 +2900,7 @@ Commissione federale del servizio militare non armato per motivi di
 coscienza76
 
 2. Commissioni di vigilanza sul mercato: categoria di indennizzo,
-importo forfetario e attribuzione ai dipartimenti
+importo forfetario e attribuzione ai dipartimenti.
 Dipartimento Commissione extraparlamentare
 competente
 
@@ -2929,12 +2930,13 @@ M3
 
 DFI
 
-Commissione di alta vigilanza
-della previdenza professionale
-Commissione federale
-delle comunicazioni
+Commissione di alta vigilanza della
+previdenza professionale
+Commissione federale delle
+comunicazioni
 Commissione federale
 dell’energia elettrica
+Commissione federale delle poste
 
 M2/A
 
@@ -2944,8 +2946,8 @@ M2/A
 
 150 000
 
-Commissione per la
-tecnologia e l’innovazione
+Commissione per la tecnologia e
+l’innovazione
 
 M2/B
 
@@ -2955,6 +2957,7 @@ M2/B
 
 135 000
 
+DATEC
 DATEC
 DATEC
 DFE
@@ -2987,10 +2990,13 @@ in franchi
 
 DFGP
 
-Commissione arbitrale
-federale per la gestione
-dei diritti d’autore e dei
-diritti affini
+M1
+
+200 000
+
+140 000
+
+120 000
 
 M1
 
@@ -3000,23 +3006,19 @@ M1
 
 120 000
 
+DFGP
+DATEC
 DATEC
 
-Commissione d’arbitrato
-in materia ferroviaria
-Commissione Uffici
-postali
-Autorità indipendente
-di ricorso in materia
-radiotelevisiva
-
-M1
-
-200 000
-
-140 000
-
-120 000
+Commissione arbitrale federale
+per la gestione dei diritti d’autore e
+dei diritti affini
+Commissione federale delle case
+da gioco
+Commissione d’arbitrato in materia
+ferroviaria
+Autorità indipendente di ricorso in
+materia radiotelevisiva
 
 49
 
