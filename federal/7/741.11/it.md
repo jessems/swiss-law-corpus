@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordinanza del 13 novembre 1962 sulle norme della circolazione stradale (ONC)"
 short: "ONC"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20120701-it-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20121001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle norme della circolazione stradale
 741.11
 
 (ONC)1
-del 13 novembre 1962 (Stato 1° luglio 2012)
+del 13 novembre 1962 (Stato 1° ottobre 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 55 capoversi 6bis e 7 lettera a, 57 e 106 capoverso 1 della legge
@@ -56,8 +56,8 @@ RS 814.01
 Nuovo testo giusta il n. I 2 dell’O del 4 nov. 2009 (prima fase della Riforma delle
 ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
 5
-Giusta il n. I dell’O del 15 mag. 2002, i titoli marginali sono stati sostituiti da titoli
-mediani (RU 2002 1931).
+Giusta il n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002, i titoli marginali sono
+stati sostituiti da titoli mediani (RU 2002 1931).
 6
 Abbreviazione introdotta dal n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 410). Di tale mod. è tenuto conto in tutto il presente testo.
@@ -299,7 +299,7 @@ Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 200
 (RU 2005 4109).
 Introdotto dal n. I dell’O del 10 mar. 1975 (RU 1975 541). Nuovo testo giusta il n. I
 dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
-Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
 (RU 2009 5701).
 RS 741.41
 
@@ -361,19 +361,19 @@ ne omologato.
 33
 34
 
-Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
 (RU 2009 5701).
 Introdotto dal n. I dell’O del 20 mag. 1981 (RU 1981 507). Nuovo testo giusta il n. I
 dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
 RS 741.41, all. 2
-Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
 (RU 2009 5701).
-Nuovo testo giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° lug. 2012
 (RU 2012 1821).
 Introdotta dal n. I dell’O del 2 mar. 2012, in vigore dal 1° lug. 2012 (RU 2012 1821).
 Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 Introdotta dal n. I dell’O del 28 mar. 2007 (RU 2007 2101). Nuovo testo giusta il n. I
-dell'O del 2 mar. 2012, in vigore dal 1° lug. 2012 (RU 2012 1821).
+dell’O del 2 mar. 2012, in vigore dal 1° lug. 2012 (RU 2012 1821).
 Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 5
@@ -458,7 +458,7 @@ c.
 
 100 km/h sulle semiautostrade;
 RS 741.41
-Nuovo testo giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° lug. 2012
 (RU 2012 1821).
 Introdotta dal n. I dell’O del 2 mar. 2012, in vigore dal 1° lug. 2012 (RU 2012 1821).
 Introdotto dal n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
@@ -600,14 +600,14 @@ trova già sul passaggio pedonale o che attende davanti ad esso e che visibilmen
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2883).
-Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
 (RU 2009 5701).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2883).
 Introdotto dal n. II 4 dell’all. 1 dell’O del 19 giu. 1995 concernente le esigenze tecniche
 per i veicoli stradali (RU 1995 4425). Abrogato dal n. I dell’O del 15 nov. 2000, con
 effetto dal 1° gen. 2001 (RU 2000 2883).
-Nuovo testo giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° lug. 2012
 (RU 2012 1821).
 Nuovo testo giusta il n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002
 (RU 2002 1931).
@@ -1179,7 +1179,7 @@ Nuovo testo giusta il n. I dell’O del 22 dic. 1976, in vigore dal 1° gen. 197
 Abrogato dal n. I dell’O del 17 ago. 2005, con effetto dal 1° mar. 2006 (RU 2005 4487).
 Introdotto dal n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
 RS 741.21
-Nuovo testo giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° lug. 2012
 (RU 2012 1821).
 
 Norme di circolazione. O
@@ -1242,9 +1242,9 @@ avvertire gli altri utenti della strada.
 90
 91
 
-Nuovo testo giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° lug. 2012
 (RU 2012 1821).
-Nuovo testo giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° lug. 2012
 (RU 2012 1821).
 
 17
@@ -2774,9 +2774,9 @@ su un elemento rimorchiato ai sensi dell’articolo 210 capoverso 5 OETV193
 collegato a un velocipede a uno o due posti: un fanciullo, se è in grado di
 pedalare restando seduto, o una persona disabile in una carrozzella per invalidi;
 
-Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
 (RU 2009 5701).
-Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
 (RU 2009 5701).
 Abrogato dal n. I dell’O del 17 ago. 2005, con effetto dal 1° mar. 2006 (RU 2005 4487).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
@@ -3103,7 +3103,7 @@ k.220 per un asse triplo con uno passo superiore a 1,40 m
 27,00
 
 Introdotto dal n. I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-Nuovo testo giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° lug. 2012
 (RU 2012 1821).
 RS 741.41
 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005
@@ -3173,7 +3173,7 @@ coli, così anche i monoassi agricoli se l’asse del primo rimorchio è mosso d
 
 Nuovo testo giusta il n. 1 dell’all. 1 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
 (RU 1998 2352).
-222 Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+222 Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
 (RU 2009 5701).
 223 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 3519).
@@ -3437,7 +3437,7 @@ trasporto decente e igienicamente irreprensibile.
 
 248
 
-Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
 (RU 2009 5701).
 Nuovo testo giusta l’art. 72 n. 2 dell’O del 27 mag. 1981 sulla protezione degli animali,
 in vigore dal 1° lug. 1981 (RU 1981 572).
@@ -3447,7 +3447,7 @@ tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [RU 1967 2100, 1971 371, 1974 840 1130, 1976 1136, 1977 1194 art. 84 cpv. 1,
 1978 325, 1980 1064, 1981 572 art. 72 n. 4, 1982 1300, 1984 1039, 1985 1346,
 1988 206 800 art. 89 n. 4, 1990 375, 1991 370 all. n. 22 1333, 1993 920 art. 29
-n. 4 3373]. Vedi ora l'O del 27 giu. 1995 (RS 916.401).
+n. 4 3373]. Vedi ora l’O del 27 giu. 1995 (RS 916.401).
 [RU 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 all. n. 1 2063,
 2006 1427 5217 all. n. 2, 2007 1847 all. 3 n. 1. RU 2008 2985 all. 6 n. I]. Vedi ora l’O del
 23 apr. 2008 (RS 455.1).
@@ -3799,7 +3799,7 @@ la lunghezza massima legale degli autotreni.
 
 Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° giu. 1994
 (RU 1994 816).
-Introdotta dal n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5701).
+Introdotta dal n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5701).
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 410).
 Nuovo testo giusta il n. I dell’O del 3 dic. 1990, in vigore dal 1° feb. 1991
@@ -4042,14 +4042,10 @@ applicabile per analogia l’articolo 3 capoverso 2 dell’ordinanza del 20 nove
 all’Ufficio federale per gli uffici federali interessati.
 
 Parte quinta: Disposizioni varie
-Capo primo: Divieto di circolare la notte e la domenica*
+Capo primo: Divieto di circolare la notte e la domenica
 (art. 2 cpv. 2 LCStr)
 
-...303
-
-*
-
-Art. 91304
+Art. 91303
 
 Norma
 
@@ -4063,7 +4059,7 @@ parte di esso, una di queste feste non è osservata, il divieto di circolare non
 
 a.
 
-gli autoveicoli pesanti (art. 10 cpv. 2 OETV305);
+gli autoveicoli pesanti (art. 10 cpv. 2 OETV304);
 
 b.
 
@@ -4079,7 +4075,7 @@ d.
 i veicoli che trainano un rimorchio con un peso totale autorizzato (art. 7
 cpv. 4 OETV) superiore a 3,5 t.
 
-Art. 91a306
+Art. 91a305
 
 Eccezioni al divieto
 
@@ -4087,12 +4083,6 @@ Eccezioni al divieto
 
 301
 302
-303
-304
-305
-306
-
-58
 
 a.
 
@@ -4106,38 +4096,39 @@ c.
 
 i veicoli che trainano un semirimorchio il cui interno è adibito ad abitazione;
 
-RS 741.31
-Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
-(RU 2005 4487).
-Abrogata dal n. I dell’O del 7 mar. 1994, con effetto dal 1° giu. 1994 (RU 1994 816).
-Nuovo testo giusta il n. I dell'O del 1° ott. 2010, in vigore dal 1° gen. 2011
-(RU 2010 4569).
-RS 741.41
-Introdotto dal n. I dell'O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
-
-Norme di circolazione. O
-
-741.11
-
 d.
 
 i viaggi effettuati dal servizio antincendio, dai servizi della protezione civile,
 dal servizio sanitario, dalla polizia e dall’esercito, nonché i viaggi per azioni
 di soccorso in caso di catastrofe;
 
+RS 741.31
+Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+(RU 2005 4487).
+303 Nuovo testo giusta il n. I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4569).
+304 RS 741.41
+305 Introdotto dal n. I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
+
+58
+
+Norme di circolazione. O
+
 e.
+
+741.11
 
 i trattori industriali, i carri con motore e i carri di lavoro, come anche i loro
 rimorchi, nella misura in cui i veicoli siano utilizzati esclusivamente per trasporti agricoli (art. 86–90) durante le ore di divieto di circolare;
 
-f.
-
-i viaggi effettuati dalla Posta Svizzera nell’ambito del servizio universale
-che le incombe (art. 2 della L del 30 apr. 1997307 sulle poste, LPO);
-
+f.306 i viaggi effettuati dalla Posta Svizzera SA e dalle società del gruppo Posta
+secondo l’articolo 1 lettera e dell’ordinanza del 29 agosto 2012307 sulle poste
+(OPO) nell’ambito dell’obbligo a carico della Posta Svizzera SA di fornire il
+servizio universale nel settore dei servizi postali (art. 13 della L del
+17 dic. 2010308 sulle poste);
 g.
 
-i trasporti di derrate alimentari (art. 3 della L del 9 ott. 1992308 sulle derrate
+i trasporti di derrate alimentari (art. 3 della L del 9 ott. 1992309 sulle derrate
 alimentari, LDerr) che non sono surgelate, riscaldate a temperatura ultra alta
 o sterilizzate e la cui data di consumo non supera i 30 giorni;
 
@@ -4166,7 +4157,7 @@ all’articolo 92 capoverso 1.
 4 Nel caso dei viaggi effettuati durante il divieto di circolare la notte o la domenica è
 
 necessario evitare qualsiasi turbamento del riposo.
-Art. 92309
+Art. 92310
 
 Trasporti con permessi
 
@@ -4176,31 +4167,36 @@ altri provvedimenti organizzativi o altri mezzi di locomozione sono rilasciati p
 lungo la via più corta e per un viaggio a vuoto, se questo è indispensabile.
 2 I permessi sono rilasciati per le seguenti corse:
 
-a.
-
-per il trasporto di invii postali su mandato della Posta Svizzera e nell’ambito
-del servizio universale che le incombe (art. 2 LPO310);
-
-b.
-
-per il trasporto di materiale da circo, materiale per fiere e mercati, strumenti
-d’orchestra, scenari di teatro e simili;
-
+306
 307
 308
 309
+310
 
+Nuovo testo giusta il n. II 4 dell’all. 2 all’O del 29 ago. 2012 sulle poste, in vigore dal
+1° ott. 2012 (RU 2012 5009).
+RS 783.01
 RS 783.0
 RS 817.0
-Nuovo testo giusta il n. I dell'O del 1° ott. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 4569).
-310 RS 783.0
 
 59
 
 741.11
 
 Circolazione stradale
+
+a.311 per il trasporto di invii postali da parte di subappaltatori secondo l’articolo 1
+lettera b OPO312 nell’ambito dell’obbligo a carico della Posta Svizzera SA di
+fornire il servizio universale nel settore dei servizi postali;
+abis.313per il trasporto di invii postali da parte di fornitori secondo gli articoli 3
+capoverso 1 e 8 capoverso 1 OPO oppure di subappaltatori secondo l’articolo 1 lettera b OPO, in quanto tale trasporto sia incluso nell’offerta del servizio universale nel settore dei servizi postali (art. 13 della L del 17 dic.
+2010314 sulle poste);
+b.
+
+per il trasporto di materiale da circo, materiale per fiere e mercati, strumenti
+d’orchestra, scenari di teatro e simili;
 
 c.
 
@@ -4219,11 +4215,14 @@ bevande.
 
 mente con il consenso dell’USTRA. Se vi è urgenza, il Cantone può permettere, da
 sé, un viaggio indispensabile, informandone l’USTRA.
-4 Il Cantone di stanza oppure quello nel quale il viaggio assoggettato al permesso
+4 Il
 
-inizia rilascia il permesso, che è valido in tutta la Svizzera. La competenza del
-Cantone di stanza decade se il viaggio non tocca il suo territorio. Per i veicoli della
-Confederazione, il permesso è rilasciato dall’USTRA.
+Cantone di stanza oppure quello nel quale inizia il viaggio assoggettato al
+permesso rilascia il permesso, che è valido in tutta la Svizzera. La competenza del
+Cantone di stanza decade se il viaggio non tocca il suo territorio. Per i veicoli
+della Confederazione e per le corse di cui al capoverso 2 lettera abis il permesso è
+rilasciato dall’USTRA.315
+
 5 Per ciascun trasporto autorizzato, un quarto del volume di carico del veicolo può
 
 essere occupato da altre merci.
@@ -4234,8 +4233,32 @@ Procedura
 1 Possono essere rilasciati permessi unici per uno o più viaggi determinati e permessi
 
 duraturi per un numero indeterminato di viaggi. I permessi duraturi devono essere
-limitati al massimo a 12 mesi.311
+limitati al massimo a 12 mesi.316
 2 Il permesso deve contenere le seguenti indicazioni:
+
+311
+312
+313
+314
+315
+316
+
+60
+
+Nuovo testo giusta il n. II 4 dell’all. 2 all’O del 29 ago. 2012 sulle poste, in vigore dal
+1° ott. 2012 (RU 2012 5009).
+RS 783.01
+Introdotta dal n. II 4 dell’all. 2 all’O del 29 ago. 2012 sulle poste, in vigore dal
+1° ott. 2012 (RU 2012 5009).
+RS 783.0
+Nuovo testo giusta il n. II 4 dell’all. 2 all’O del 29 ago. 2012 sulle poste, in vigore dal
+1° ott. 2012 (RU 2012 5009).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2101).
+
+Norme di circolazione. O
+
+741.11
 
 a.
 
@@ -4245,28 +4268,12 @@ trasporto e l’itinerario;
 b.
 
 nel caso dei permessi duraturi: la natura della merce trasportata, la regione
-interessata e i giorni dei trasporti.312
+interessata e i giorni dei trasporti.317
 
-3 ...313
+3 ...318
 4 Il permesso può essere revocato in ogni momento, segnatamente in caso di abuso o
 
 se il motivo, per il quale è stato rilasciato, decade.
-
-311
-
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2101).
-312 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2101).
-313 Abrogato dal n. II 62 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-
-60
-
-Norme di circolazione. O
-
-741.11
 
 Capo secondo: Manifestazioni sportive
 (art. 52 LCStr)
@@ -4286,7 +4293,7 @@ le gare d’inseguimento degli aerostati con classificazione in base al tempo im
 3 L’autorità cantonale può, tuttavia, permettere le gare di velocità con motoveicoli su
 
 prato, le gare d’abilità su terreno accidentato, le gare di velocità con veicoli speciali
-di 250 cm3 di cilindrata al massimo (ad es. go-kart) e gli slalom automobilistici.314
+di 250 cm3 di cilindrata al massimo (ad es. go-kart) e gli slalom automobilistici.319
 Art. 95
 
 Permessi
@@ -4303,6 +4310,22 @@ esso deve essere, inoltre, rifiutato se l’esercizio della pista, non assoggett
 3 Il permesso di organizzare «rally-papier», corse d’orientamento e simili è rilasciato
 
 solo se la classificazione non è fondata sul tempo impiegato. Le prove di velocità
+317
+
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2101).
+318 Abrogato dal n. II 62 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+319 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+(RU 2005 4487).
+
+61
+
+741.11
+
+Circolazione stradale
+
 con veicoli a motore, come le corse in salita, sono permesse solo su strade chiuse al
 traffico.
 4 Se il regolamento di gara prevede delle velocità medie, gli organizzatori devono
@@ -4313,23 +4336,12 @@ approntare controlli segreti; eccessi di velocità devono essere adeguatamente c
 Circa l’attestato di assicurazione, cfr. art. 30 e 31 dell’O del 20 nov. 1959
 sull’assicurazione dei veicoli (RS 741.31).
 
-314
-
-Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
-(RU 2005 4487).
-
-61
-
-741.11
-
-Circolazione stradale
-
 Capo terzo: Disposizioni penali
 Art. 96
 
 (art. 103 cpv. 1 LCStr)
 
-Chiunque viola le disposizioni della presente ordinanza è punito con la multa315, se
+Chiunque viola le disposizioni della presente ordinanza è punito con la multa320, se
 non è applicabile alcun’altra disposizione penale.
 
 Capo quarto: Disposizioni transitorie e finali
@@ -4341,37 +4353,24 @@ Permessi
 1 Il DATEC può regolamentare dettagli tecnici e emanare istruzioni concernenti
 
 l’esecuzione della presente ordinanza. In casi speciali, l’USTRA può permettere
-deroghe alle singole disposizioni, segnatamente circa l’uso dei veicoli.316 317
+deroghe alle singole disposizioni, segnatamente circa l’uso dei veicoli.321 322
 2 Sono riservate le prescrizioni speciali concernenti la circolazione dei veicoli mili-
 
 tari.
-Art. 98318
+Art. 98323
 
 Disposizione transitoria della modifica del 15 maggio 2002
 
 I veicoli già in circolazione che corrispondono alla definizione vigente prima del
-1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV319 e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali
+1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV324 e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali
 fino al 31 dicembre 2003 se provvisti di un contrassegno per velocipedi.
-Art. 99
 
-Entrata in vigore; abrogazioni
-(art. 107 cpv. 1 e 3 LCStr)
-
-1 La presente ordinanza entra in vigore il 1° gennaio 1963.
-2 Alla stessa data entrano in vigore le disposizioni non ancora applicabili della LCStr
-
-e la legge federale del 23 giugno 1961320 che modifica quella sulla circolazione
-stradale. L’articolo 12 della LCStr, è, tuttavia, applicabile ai veicoli a motore e ai
-rimorchi solamente da quando il Consiglio federale avrà emanato le necessarie
-prescrizioni esecutive.
-
-315
-316
-
-317
-318
-319
 320
+321
+
+322
+323
+324
 
 62
 
@@ -4385,51 +4384,54 @@ Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° giu. 1994
 Abrogato dal n. I dell’O del 10 lug. 1972 (RU 1972 1777). Nuovo testo giusta il n. I
 dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
 RS 741.41
-RS 741.01 art. 33 cpv. 1. e 2 e 49 cpv. 2.
 
 Norme di circolazione. O
 
+Art. 99
+
 741.11
 
-3 Sono abrogati: la legge federale del 15 marzo 1932321 sulla circolazione degli
+Entrata in vigore; abrogazioni
+(art. 107 cpv. 1 e 3 LCStr)
+
+1 La presente ordinanza entra in vigore il 1° gennaio 1963.
+2 Alla stessa data entrano in vigore le disposizioni non ancora applicabili della LCStr
+
+e la legge federale del 23 giugno 1961325 che modifica quella sulla circolazione
+stradale. L’articolo 12 della LCStr, è, tuttavia, applicabile ai veicoli a motore e ai
+rimorchi solamente da quando il Consiglio federale avrà emanato le necessarie
+prescrizioni esecutive.
+3 Sono abrogati: la legge federale del 15 marzo 1932326 sulla circolazione degli
 
 autoveicoli e dei velocipedi, tutte le norme della circolazione sinora vigenti e il
-decreto del Consiglio federale del 14 febbraio 1939322 concernente gli autoveicoli
+decreto del Consiglio federale del 14 febbraio 1939327 concernente gli autoveicoli
 impiegati pel trasporto di animali vivi.
 4 Le ordinanze ed i decreti emanati dal Consiglio federale in esecuzione della legge
 
-federale del 15 marzo 1932323 sulla circolazione degli autoveicoli e dei velocipedi
+federale del 15 marzo 1932328 sulla circolazione degli autoveicoli e dei velocipedi
 restano in vigore, eccettuate le norme di circolazione ivi contenute, se non sono
 contrarie alla LCStr o alle sue prescrizioni d’esecuzione. Il DATEC allestisce un
 elenco delle disposizioni ancora in vigore.
 
-Disposizioni finali della modifica del 25 gennaio 1989324
+Disposizioni finali della modifica del 25 gennaio 1989329
 Ad art. 3b cpv. 3
 L’obbligo per i ciclomotoristi di portare il casco vige a contare dal 1° gennaio 1990.
 Ad art. 41 cpv. 1 e 1bis
 L’articolo 41 capoversi 1 e 1bis è applicabile dal 1° luglio 1989
 
-Disposizioni finali della modifica del 22 dicembre 1993325
+Disposizioni finali della modifica del 22 dicembre 1993330
 Ad art. 59a
 1 Il detentore di ogni autoveicolo immatricolato innanzi il 1° luglio 1994 ed equipaggiato di un motore ad accensione per compressione (esclusi gli autoveicoli di
 lavoro e gli autoveicoli agricoli) deve procurarsi un documento di manutenzione del
-sistema antinquinamento e fare effettuare il primo servizio di manutenzione del
-sistema antinquinamento entro il 1° marzo 1995.
-2 Il detentore di ogni autoveicolo di lavoro o autoveicolo agricolo immatricolato
 
-innanzi il 1° luglio 1994 ed equipaggiato di un motore ad accensione per compressione deve procurarsi un documento di manutenzione del sistema antinquinamento e
-fare effettuare il primo servizio di manutenzione del sistema antinquinamento entro
-il 1° luglio 1995.
-3 Per i veicoli esonerati dall’omologazione e immatricolati innanzi il 1° marzo 1995
-
-in virtù dell’esame singolo, la misurazione del fumo può essere effettuata conforme-
-
-321
-322
-323
-324
 325
+326
+327
+328
+329
+330
 
+RS 741.01 art. 33 cpv. 1. e 2 e 49 cpv. 2.
 [CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3,
 1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
 [CS 9 363]
@@ -4444,33 +4446,42 @@ RU 1994 167
 
 Circolazione stradale
 
-mente all’allegato 3 dell’O del 27 agosto 1969 concernente la costruzione e
-l’equipaggiamento dei veicoli stradali326 previgente.
+sistema antinquinamento e fare effettuare il primo servizio di manutenzione del
+sistema antinquinamento entro il 1° marzo 1995.
+2 Il detentore di ogni autoveicolo di lavoro o autoveicolo agricolo immatricolato
+
+innanzi il 1° luglio 1994 ed equipaggiato di un motore ad accensione per compressione deve procurarsi un documento di manutenzione del sistema antinquinamento e
+fare effettuare il primo servizio di manutenzione del sistema antinquinamento entro
+il 1° luglio 1995.
+3 Per i veicoli esonerati dall’omologazione e immatricolati innanzi il 1° marzo 1995
+
+in virtù dell’esame singolo, la misurazione del fumo può essere effettuata conformemente all’allegato 3 dell’O del 27 agosto 1969 concernente la costruzione e
+l’equipaggiamento dei veicoli stradali331 previgente.
 4 Per i veicoli messi in circolazione la prima volta tra il 1° luglio 1994 e il 28 feb-
 
 braio 1995 è possibile rinunciare a una misurazione del fumo in occasione dei controlli successivi dei gas di scarico innanzi la prima messa in circolazione.
 
-Disposizione finale della modifica del 22 ottobre 1997327
+Disposizione finale della modifica del 22 ottobre 1997332
 Gli abiti, giusta l’articolo 48 capoverso 3 ONC, che non sono conformi alla norma
 svizzera SN 640 710 possono ancora essere usati fino al 31 dicembre 2000.
 
-326
+331
 
 [RU 1969 839, 1972 1781, 1975 541 n. II 2, 1976 2611 2867, 1979 1922,
 1981 572 art. 72 n. 3, 1982 495 531 n. II 1107, 1983 627 art. 88 n. 1, 1984 1338,
 1985 608 620 art. 36 cpv. 1, 1986 1833, 1988 876, 1989 410 n. II 2 1195, 1991 78 n. III,
 1992 536, 1993 2062, 1994 167 n. II 214 n. I, II 816 n. II 3 1326. RU 1995 4425 all. 1 n. I
 lett. a]. Vedi ora l’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RS 741.41).
-327 RU 1997 2404
+332 RU 1997 2404
 
 64
 
 Norme di circolazione. O
 
 741.11
-Allegato I328
+Allegato I333
 
-328
+333
 
 Abrogato dal n. I dell’O del 7 mar. 1994, con effetto dal 1° giu. 1994 (RU 1994 816).
 
@@ -4480,9 +4491,9 @@ Abrogato dal n. I dell’O del 7 mar. 1994, con effetto dal 1° giu. 1994 (RU 19
 
 Circolazione stradale
 
-Allegato II329
+Allegato II334
 
-329
+334
 
 66
 
