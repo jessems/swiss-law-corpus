@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2012-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120901-de-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20121001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. September 2012)
+vom 4. April 2007 (Stand am 1. Oktober 2012)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -724,8 +724,9 @@ OZD vom 28. Nov. 2011 (AS 2011 5921), vom 21. Dez. 2011 (AS 2012 349), vom 30.
 Jan. 2012 (AS 2012 701), vom 29. Febr. 2012 (AS 2012 953), vom 27. März 2012
 (AS 2012 1603), vom 25. April 2012 (AS 2012 2395), der V des EFD vom 27. April 2012
 (AS 2012 2581), der V der OZD vom 29. Mai 2012 (AS 2012 3135), vom 26. Juni 2012
-(AS 2012 3779), vom 27. Juli 2012 (AS 2012 4171) und vom 27. Aug. 2012, in Kraft seit
-1. Sept. 2012 (AS 2012 4581).
+(AS 2012 3779), vom 27. Juli 2012 (AS 2012 4171), vom 27. Aug. 2012, in Kraft seit 1.
+Sept. 2012 (AS 2012 4581), der V des EFD vom 21. Sept. 2012 (AS 2012 5273) und der
+V der OZD vom 26. Sept. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 5419).
 SR 632.10 Anhang
 
 631.012
@@ -1204,8 +1205,8 @@ frei
 ––.60
 2.50
 frei
-4.––
-4.––
+3.––
+3.––
 
 631.012
 
@@ -1308,9 +1309,9 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-4.––
-4.50
-4.––
+3.––
+3.––
+3.––
 20.—
 20.—
 20.—
@@ -1528,7 +1529,7 @@ Zwecken
 40.—
 10.—
 1.—
-9.00
+7.80
 10.—
 10.—
 10.—
@@ -2340,7 +2341,7 @@ Fraktionen von Sonnenblumenöl oder
 modifiziert, mit einem Schmelzpunkt,
 der über demjenigen des Sonnenblumen- oder Safloröls liegt, raffiniert
 Bemerkung:
-Die Zollbegünstigung wird nur ge-
+Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
 
 Verwendung
 
@@ -2401,7 +2402,6 @@ Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
-währt, wenn die Fraktionen durch
 Vermischen mit andern Rohstoffen
 und Materialien einen Fabrikationsprozess durchmachen. Das blosse
 Umschmelzen in kleinere Behältnisse
@@ -2749,6 +2749,9 @@ oder Öle
 1518.
 Nicht geniessbare Mischungen
 00 19 pflanzlicher Öle
+1518.
+Nichtgeniessbare Mischungen
+00 97 von tierischen Fetten
 
 Verwendung
 
@@ -2784,8 +2787,11 @@ Zwecken
 
 zu technischen
 Zwecken
+zu technischen
+Zwecken
 
 1.—
+1.––
 
 29
 
@@ -2797,11 +2803,8 @@ Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
-1518.
-
-Nichtgeniessbare Mischungen
-00 97 von tierischen Fetten
 1602.
+
 Rindfleisch, gekocht und gefroren, in
 50 99 Würfeln mit einer Kantenlänge von
 ungefähr 2 cm
@@ -2853,6 +2856,7 @@ von mehr als 5 kg, mit einem Gehalt
 an Trockensubstanz von 25 Gewichtsprozent oder mehr, aus Tomaten und
 Wasser bestehend, auch mit Salz oder
 anderen Würzzusätzen
+
 15
 
 30
@@ -2861,22 +2865,21 @@ SR 632.319
 
 Verwendung
 
-zu technischen
-Zwecken
+Zollansatz
+Fr. je 100 kg
+brutto
+
 zur Herstellung von
 Gulaschsuppe
+
+––.10
+
 zur Herstellung von
 Produkten der Tarifnummer 2103.9000
 zur Herstellung von
 Mannit, Sorbit, deren
 Ester und Gluconsäure
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
-1.––
-––.10
 ––.10
 frei
 
@@ -2887,7 +2890,7 @@ frei
 zu technischen
 Zwecken
 
-1.60
+2.––
 
 als Nährstoff für Bakterien bei der Herstellung
 pharmazeutischer
@@ -2896,7 +2899,7 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-–.20
+––.30
 
 zur industriellen
 Weiterverarbeitung
@@ -2912,9 +2915,10 @@ mehr als 5 kg sowie zur
 industriellen Herstellung
 von Tomatenpulver
 
+3.—
+
 6.—
 
-3.—
 3.—
 3.—
 frei
@@ -3115,6 +3119,7 @@ der Rindvieh-, Schaf-,
 Ziegen-, Schweine- und
 Pferdegattung
 sowie für Kaninchen
+und Hausgeflügel
 
 4.—
 
@@ -3191,6 +3196,7 @@ Tierfutterzubereitungen ohne
 In der Einfuhrzollanmeldung ist der
 Produktename gemäss Bewilligung
 der Forschungsanstalt Agroscope
+Liebefeld-Posieux ALP anzugeben.
 
 ––.10
 
@@ -3219,7 +3225,6 @@ Tarifnummer
 
 Warenbezeichnung
 
-Liebefeld-Posieux ALP anzugeben.
 Chloroform (Trichlormethan),
 13 00 technisches
 
@@ -3255,7 +3260,6 @@ Nasse an- oder vorgegerbte Leder, mit
 11 00 mehr als 50 Gewichtsprozent Wasser
 19 00
 
-und Hausgeflügel
 zur Verwendung als
 Lösungsmittel, zur
 Raffination und
@@ -3365,8 +3369,8 @@ einem Quadratmetergewicht von 115 g
 oder mehr und einer minimalen
 Berstfestigkeit nach Mullen entsprechend den Werten in der Übersicht in
 UnternummernAnmerkung 1 zu Kapitel 48
-Kraftpapier und Kraftpappe
 4804.
+Kraftpapier und Kraftpappe
 11 00
 4804.
 
@@ -3394,16 +3398,18 @@ Karton aus Zellulose, in Rollen,
 von mehr als 150 g
 4810.
 
+4810.
+
+34
+
 Papier, glatt, unbedruckt, gebleicht,
 13 10 ohne mechanisch aufbereitete Fasern,
 14 10 einseitig mit Kaolin bestrichen, in
 19 00 Rollen oder Bogen, mit einem Quadratmetergewicht von mehr als 150 g
 
-4810.
+39 10
 
 Kraftpappe, einseitig gestrichen
-
-34
 
 Verwendung
 
@@ -3445,6 +3451,7 @@ den Displaymarkt oder
 als Standbaumaterial
 für Messen
 zur Herstellung von
+Verpackungen
 
 6.—
 
@@ -3460,7 +3467,6 @@ Tarifnummer
 
 Warenbezeichnung
 
-39 10
 5007.
 
 Gewebe aus Seide oder aus Abfällen
@@ -3512,7 +3518,6 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-Verpackungen
 gewerbsmässige
 Stickerei
 
@@ -4080,8 +4085,18 @@ Palladium
 
 7113.
 
+Bijouterie- und Juwelierwaren
+11 00 und Teile davon, aus Silber
+
+7113.
+
 Bijouterie- und Juwelierwaren und
 19 00 Teile davon, aus anderen Edelmetallen
+
+7114.
+
+Gold- und Silberschmiedewaren
+11 90 und Teile davon, aus Silber
 
 7114.
 
@@ -4089,10 +4104,9 @@ Gold- und Silberschmiedwaren und
 19 90 Teile davon, aus anderen Edelmetallen
 
 7115.
+7204.
 
 90 20
-
-7204.
 
 Andere Waren aus Gold oder Platin
 
@@ -4101,16 +4115,8 @@ Gebrauchte Automobile aus Eisen
 7217.
 Draht aus Eisen oder nicht legiertem
 10 10 Stahl
-7225.
-Elektrobleche aus Siliciumstahl, in
-11 11/ Tafeln oder Bändern, ohne Rücksicht
-19 90 auf die Breite
-7226.
 
 40
-
-11 11/
-19 90
 
 Verwendung
 
@@ -4162,16 +4168,18 @@ von Edelmetallen
 zum Einschmelzen und
 zur Wiedergewinnung
 von Edelmetallen
+zum Einschmelzen und
+zur Wiedergewinnung
+von Edelmetallen
+zum Einschmelzen und
+zur Wiedergewinnung
+von Edelmetallen
 zum Shreddern
 
 8.––
 
 zur Herstellung
 von Drahtstiften
-zum Bau des
-elektrischen Teiles
-von Maschinen und
-Apparaten
 
 ––.10
 
@@ -4183,9 +4191,9 @@ Apparaten
 8.––
 8.––
 8.––
+8.––
+8.––
 frei
-
-—.20
 
 631.012
 
@@ -4193,13 +4201,30 @@ Zollerleichterungsverordnung
 
 Tarifnummer
 
+7225.
+
+7226.
+7601.
+7605.
+
 Warenbezeichnung
+
+Elektrobleche aus Siliciumstahl, in
+11 11/ Tafeln oder Bändern, ohne Rücksicht
+19 90 auf die Breite
 
 Verwendung
 
-7601.
+Zollansatz
+Fr. je 100 kg
+brutto
 
-Aluminium in Rohform
+zum Bau des
+elektrischen Teiles
+von Maschinen und
+Apparaten
+
+—.20
 
 zum Pressen, Walzen
 oder Ziehen
@@ -4209,23 +4234,34 @@ Weiterverarbeitung
 zum Einbau in Motortransportkarren für die
 Landwirtschaft der
 Tarifnummer 8704
+zum Einbau in
+Maschinen, Apparate
+und mechanische Geräte
+des Kapitels 84
 
-7605.
-8408.
+10.—
 
+11 11/
+19 90
 20 00
 21 00
 
+Aluminium in Rohform
 Draht aus Aluminium
+
+8408.
 
 Kolbenmotoren mit Kompressions20 10 zündung (Dieselmotoren)
 
-Zollansatz
-Fr. je 100 kg
-brutto
+8408.
 
-10.—
+Diesel- oder Halbdieselmotoren
+20 90 der zum Antrieb von Fahrzeugen
+des Kapitels 87 verwendeten Art
+
 —.60
+21.––
+
 21.––
 
 41
