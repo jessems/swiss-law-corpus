@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Ordonnance du 7 décembre 1998 sur l'énergie (OEne)"
 short: "OEne"
 lang: "fr"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20120301-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance sur l’énergie
 730.01
 
 (OEne)
-du 7 décembre 1998 (Etat le 1er mars 2012)
+du 7 décembre 1998 (Etat le 1er octobre 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 16, al. 1, de la loi du 26 juin 1998 sur l’énergie (loi, LEne)1,
@@ -190,7 +190,7 @@ Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 4067).
 Nouvelle expression selon le ch. I de l’O du 17 août 2011, en vigueur depuis le
-1er oct. 2011 (RO 2011 4067). Il a été tenu compte de cette mod. dans tout le présent
+1er oct. 2011 (RO 2011 4067). Il a été tenu compte de cette mod. dans tout le
 texte.
 
 3
@@ -341,7 +341,7 @@ visées à l’art. 1d, al. 3, sous une forme générale et anonyme.
 18
 
 Nouvelle expression selon le ch. I de l’O du 17 août 2011, en vigueur depuis le
-1er oct. 2011 (RO 2011 4067). Il a été tenu compte de cette mod. dans tout le présent
+1er oct. 2011 (RO 2011 4067). Il a été tenu compte de cette mod. dans tout le
 texte.
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
@@ -1449,7 +1449,6 @@ les contrôles incombant aux autorités cantonales et fédérales.
 l’adresse du requérant.
 Art. 861
 Art. 962
-
 58
 
 59
@@ -1460,7 +1459,8 @@ Art. 962
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité (RO 2008 1223). Abrogé par le ch. I de l’O du 17 août 2011, avec effet au
 1er janv. 2012 (RO 2011 4067).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 181).
 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4709).
 Abrogé par le ch. I de l’O du 10 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 4709).
@@ -1512,6 +1512,15 @@ l’information sur le filtre à particules et les propriétés des appareils
 
 appareils soumis à la procédure d’expertise énergétique en vertu de l’art. 7, al. 1,
 doit en indiquer la consommation d’énergie. Doivent être indiqués en outre:67
+
+63
+64
+65
+66
+67
+
+22
+
 a.
 
 les émissions de CO2 pour les automobiles et la présence ou non d’un filtre à
@@ -1532,23 +1541,14 @@ d.
 pour les machines lavantes-séchantes domestiques combinées, l’efficacité de
 lavage;
 
-e.68 pour les lampes, les informations relatives au comportement à l’usage et aux
-substances contenues.
-63
-64
-65
-66
-67
-
-22
-
 Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4799).
 Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4799).
 Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4799).
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2411).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2411).
 Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4799).
 
@@ -1556,6 +1556,8 @@ Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1e
 
 Ordonnance
 
+e.68 pour les lampes, les informations relatives au comportement à l’usage et aux
+substances contenues.
 2 Les
 
 indications doivent renseigner de façon uniforme et comparable sur la
@@ -1586,6 +1588,10 @@ conformément à la loi sur le CO2, l’OFEN réalise les audits et le monitorin
 4 Sont en particulier réputées rénovations d’envergure au sens de l’art. 9, al. 3, let. d,
 
 de la loi:
+
+68
+69
+
 a.
 
 l’assainissement complet des systèmes de chauffage et d’eau chaude;
@@ -1594,6 +1600,17 @@ b.
 
 l’assainissement énergétique de bâtiments avec chauffage à distance, lorsque
 le décompte est effectué par bâtiment et que l’enveloppe d’un ou de plusieurs bâtiments est assainie à plus de 75 %.
+
+Introduite par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4799).
+Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+
+23
+
+730.01
+
+Energie
 
 Chapitre 4
 Promotion, couverture des risques et indemnisation de mesures
@@ -1607,23 +1624,6 @@ Information et conseils
 1 Les cantons, les communes et des organisations privées bénéficient d’un soutien
 
 lorsqu’ils organisent des manifestations et élaborent des publications dans un but
-68
-69
-70
-
-Introduite par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4799).
-Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
-1er juin 2011 (RO 2011 1955).
-
-23
-
-730.01
-
-Energie
-
 d’information et de conseil. Ce soutien implique que les efforts s’inscrivent dans la
 ligne de la politique énergétique de la Confédération et des cantons.
 Conjointement avec les cantons et les organisations privées concernées, l’OFEN
@@ -1678,6 +1678,21 @@ mise au point et entretien d’un système d’information.
 3 Le soutien de la formation et du perfectionnement à titre individuel (p. ex. par des
 
 bourses) est exclu.
+
+70
+71
+
+24
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
+1er juin 2011 (RO 2011 1955).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
+en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+
+730.01
+
+Ordonnance
+
 Art. 14
 
 Recherche, développement et démonstration
@@ -1690,20 +1705,8 @@ développement initial de nouvelles technologies dans le cadre de programmes plu
 démonstration dans le domaine de l’énergie bénéficient, après consultation du canton concerné, d’un soutien:
 a.
 
-71
-72
-
-24
-
 lorsqu’ils favorisent l’utilisation économe et rationnelle de l’énergie ou le
 recours aux énergies renouvelables;
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
-RS 420.1
-
-730.01
-
-Ordonnance
 
 b.
 
@@ -1765,17 +1768,10 @@ n’est pas rentable sans soutien.
 
 hydrauliques ayant une puissance théorique moyenne mécanique allant jusqu’à 10
 MW.73
-4 L’utilisation de bois à des fins énergétiques fait l’objet d’un soutien à la prépara-
-
-tion, au stockage et à l’exploitation du bois des forêts, des déchets de bois, du bois
-de récupération et du bois des prairies.
-5 Les mesures de récupération de la chaleur produite par des procédés chimiques
-
-font l’objet d’un soutien financier pour toutes les installations techniques nécessaires, mais non pour les éléments de système ou d’installation requis par les procédés
-eux-mêmes.
-
+72
 73
 
+RS 420.1
 Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 4067).
 
@@ -1784,6 +1780,15 @@ Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1
 730.01
 
 Energie
+
+4 L’utilisation de bois à des fins énergétiques fait l’objet d’un soutien à la prépara-
+
+tion, au stockage et à l’exploitation du bois des forêts, des déchets de bois, du bois
+de récupération et du bois des prairies.
+5 Les mesures de récupération de la chaleur produite par des procédés chimiques
+
+font l’objet d’un soutien financier pour toutes les installations techniques nécessaires, mais non pour les éléments de système ou d’installation requis par les procédés
+eux-mêmes.
 
 Section 2
 
@@ -1854,8 +1859,6 @@ tionnels.
 contributions globales sont également accordées aux programmes réalisés
 conjointement par plusieurs cantons.
 
-5 Les contributions globales ne peuvent dépasser le crédit libéré par le canton.
-
 74
 
 26
@@ -1866,6 +1869,8 @@ Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 
 730.01
 
 Ordonnance
+
+5 Les contributions globales ne peuvent dépasser le crédit libéré par le canton.
 
 Art. 16b75
 
@@ -1924,31 +1929,33 @@ conjointement par plusieurs cantons.78
 
 relatif à l’exécution de leur programme, qui donne des renseignements appropriés
 sur:79
-a.
-
 75
 76
 77
 78
 79
 
-les économies d’énergie attendues et réalisées grâce au programme ainsi que
-la part des énergies renouvelables et de la récupération de chaleur dans la
-consommation d’énergie;
 Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 4067).
 Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 4067).
-Abrogé par le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
+Abrogé par le ch. I de l’O du 7 déc. 2001, avec effet au 1er janv. 2002 (RO 2002 181).
 Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 4067).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 181).
 
 27
 
 730.01
 
 Energie
+
+a.
+
+les économies d’énergie attendues et réalisées grâce au programme ainsi que
+la part des énergies renouvelables et de la récupération de chaleur dans la
+consommation d’énergie;
 
 b.
 
@@ -2195,14 +2202,12 @@ Art. 21
 Exécution
 
 1 Les cantons exécutent l’art. 11a avec l’assistance de l’OFEN.90
-2
+2 L’OFEN exécute les autres dispositions de la présente ordonnance. Dans la mesure
 
-L’OFEN exécute les autres dispositions de la présente ordonnance. Dans la mesure
 du possible, l’exécution des art. 7 à 11 est intégrée aux procédures d’expertise et aux
 mesures exigées pour la commercialisation des installations, des véhicules et des
 appareils. Ce sont en particulier les dispositions relatives aux gaz d’échappement des
 installations et des véhicules.
-
 3 Les cantons et l’OFEN coordonnent l’exécution.
 
 89
@@ -2401,7 +2406,6 @@ d’énergie,
 2. pour les automobiles, en sus du ch. 1, les émissions de CO2 et les données concernant le filtre à particules pour le carburant diesel,
 3. pour les appareils mentionnés à l’art. 11, al. 1, let. b à d, en sus du ch. 1,
 les effets qui y sont mentionnés;
-c.103 négligé de remplir l’obligation de marquage (art. 1a);
 95
 
 Abrogé par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
@@ -2413,7 +2417,8 @@ l’OFEN, en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
 Abrogé par le ch. 2 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de l’OFEN,
 avec effet au 1er janv. 2007 (RO 2006 4889).
 98
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 181).
 99
 Abrogé par le ch. 2 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de l’OFEN,
 avec effet au 1er janv. 2007 (RO 2006 4889).
@@ -2421,7 +2426,8 @@ avec effet au 1er janv. 2007 (RO 2006 4889).
 en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 101 Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4799).
-102 Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2411).
+102 Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2411).
 
 34
 
@@ -2429,6 +2435,7 @@ en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 
 Ordonnance
 
+c.103 négligé de remplir l’obligation de marquage (art. 1a);
 d.104 négligé de remplir l’obligation d’information (art. 1b);
 e.105 violé les prescriptions relatives à la garantie d’origine106 (art. 1d);
 f.107 fourni, lors de la procédure d’annonce ou de décision, des indications incorrectes ou incomplètes qui étaient essentielles pour l’évaluation du projet
@@ -2463,7 +2470,6 @@ surcoûts visés à l’art. 5a, al. 1, de l’ordonnance sur l’énergie, dans
 104
 105
 106
-
 107
 108
 109
@@ -2479,8 +2485,7 @@ Introduite par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv.
 Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 Nouvelle expression selon le ch. I de l’O du 17 août 2011, en vigueur depuis le
-1er oct. 2011 (RO 2011 4067). Il a été tenu compte de cette mod. dans tout le présent
-texte.
+1er oct. 2011 (RO 2011 4067). Il a été tenu compte de cette mod. dans tout le texte.
 Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
@@ -2855,6 +2860,11 @@ k. catégorie de producteur.
 Communication de l’avancement du projet
 Quatre ans au plus tard après la notification de la décision positive, l’avancement du projet doit faire l’objet d’une communication. Celle-ci comprend
 au minimum les éléments suivants:
+a. permis de construire, concession;
+b. prise de position du gestionnaire de réseau concernant l’annonce visée à
+l’art. 3i;
+c. modifications éventuelles par rapport au ch. 5.1;
+d. date prévue de mise en service.
 
 5.3
 
@@ -2863,19 +2873,19 @@ L’avis de mise en service est transmis au plus tard six ans après la notifica
 a. date de mise en service;
 b. modifications éventuelles par rapport au ch. 5.1.
 
+41
+
+730.01
+
 6
+
+Energie
 
 Données d’exploitation
 
 L’exploitant de l’installation est tenu de donner à l’OFEN, sur demande, la possibilité de consulter les données d’exploitation de l’installation.
 
-41
-
-730.01
-
 7
-
-Energie
 
 Disposition transitoire concernant la modification
 du 2 février 2010
@@ -2939,8 +2949,9 @@ fonction, par exemple modules photovoltaïques substitués à des tuiles ou des
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du DETEC
 du 2 fév. 2010 (RO 2010 809). Mise à jour selon le ch. II des O du 10 déc. 2010
-(RO 2010 6125), du 17 août 2011 (RO 2011 4067) et le ch. I de l’O du DETEC du
-27 janv. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 607).
+(RO 2010 6125), du 17 août 2011 (RO 2011 4067) le ch. I des O du DETEC du
+27 janv. 2012 (RO 2012 607) et du 17 août 2012, en vigueur depuisle 1er oct. 2012
+(RO 2012 4555).
 
 43
 
@@ -2956,22 +2967,17 @@ Pour les nouvelles installations, la rétribution est calculée comme suit:
 Catégorie
 d’installation
 
-Classe de puissance
+Classe de
+puissance
 
 Taux de rétribution
 (ct./kWh)
 Mise en service
 jusqu’au
-31.12.2009
-
-1.1.2010–
-31.12.2010
-
-1.1.2011–
-29.2.2012123
+1.1.2010– 1.1.2011– 1.3.201231.12.2009 31.12.2010 29.2.2012123 30.9.2012
 
 à partir du
-1.3.2012
+1.10.2012
 
 Isolée
 
@@ -3005,6 +3011,12 @@ Isolée
 29
 28,1
 
+33,1
+27,0
+24,8
+23,1
+21,6
+
 Ajoutée
 
 ≤10 kW
@@ -3036,6 +3048,12 @@ Ajoutée
 34,9
 31,7
 30,7
+
+36,1
+29,4
+26,9
+25,1
+23,5
 
 Intégrée
 
@@ -3069,6 +3087,12 @@ Intégrée
 34,9
 33,4
 
+42,8
+36,5
+33,2
+31,5
+28,9
+
 3.2
 
 S’agissant des installations d’une puissance nominale >10 kW, la rétribution
@@ -3093,12 +3117,6 @@ Les taux de rétribution pour 2009 s’appliquent aussi aux installations pour
 lesquelles les exploitants ont reçu une décision positive avant le 1er février
 2009. Par ailleurs, le taux de réduction selon le ch. 4.1 s’applique.
 
-3.6
-
-Les taux de rétribution pour 2010 s’appliquent aussi aux installations pour
-lesquelles les exploitants ont reçu une décision positive avant le 1er février
-2010. Par ailleurs, le taux de réduction selon le ch. 4.1 s’applique.
-
 123
 
 44
@@ -3109,6 +3127,18 @@ Le taux de réduction selon le ch. 4.1 s’applique en cas de mise en service en
 730.01
 
 Ordonnance
+
+3.6
+
+Les taux de rétribution pour 2010 s’appliquent aussi aux installations pour
+lesquelles les exploitants ont reçu une décision positive avant le 1er février
+2010. Par ailleurs, le taux de réduction selon le ch. 4.1 s’applique.
+
+3.7
+
+Les taux de rétribution déterminants au moment de la décision s’appliquent
+aux installations pour lesquelles les exploitants ont reçu une décision positive avant le 1er octobre 2012. Par ailleurs, le taux de réduction selon le
+ch. 4.1 s’applique.
 
 4
 
@@ -3142,6 +3172,10 @@ Communication de l’avancement du projet
 Douze mois au plus tard après la notification de la décision positive,
 l’avancement du projet doit faire l’objet d’une communication. Celle-ci
 comprend au minimum les éléments suivants:
+a. permis de construire, si nécessaire;
+b. prise de position du gestionnaire de réseau concernant l’annonce visée à
+l’art. 3i;
+c. modifications éventuelles par rapport au ch. 5.1.
 
 5.3
 
@@ -3152,23 +3186,25 @@ les éléments suivants:
 a. date de mise en service;
 b. procès-verbal de reprise, comprenant un descriptif technique détaillé;
 c. modifications éventuelles par rapport au ch. 5.1;
-d. pour les installations intégrées: photos du générateur solaire sur lesquelles, d’une part, la surface globale et, d’autre part, les bordures latérales
-sont visibles.
+45
+
+730.01
+
+Energie
+
+d.
 
 6
+
+pour les installations intégrées: photos du générateur solaire sur lesquelles, d’une part, la surface globale et, d’autre part, les bordures latérales
+sont visibles.
 
 Données d’exploitation
 
 L’exploitant de l’installation doit fournir à l’OFEN, sur demande, la possibilité de
 consulter les données d’exploitation de l’installation.
 
-45
-
-730.01
-
 7
-
-Energie
 
 Disposition transitoire concernant la modification
 du 2 février 2010
@@ -3274,7 +3310,7 @@ b. si le rendement effectif est inférieur à A % du rendement de référence,
 la rétribution selon le ch. 3.2 est prolongée de C mois par tranche de
 D % de l’écart entre le rendement effectif et A % du rendement de référence. Le taux de rétribution est ensuite de B ct./kWh jusqu’à la fin de
 la durée de rétribution.
-Suivant la date de mise en service, les valeurs suivantes s'appliquent à A, B,
+Suivant la date de mise en service, les valeurs suivantes s’appliquent à A, B,
 C et D:
 
 3.4
@@ -6949,7 +6985,7 @@ pour le producteur ou pour son représentant domicilié en Suisse.
 
 Introduit par le ch. III de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4799).
-209 Règlement (CE) no 642/2009 de la Commission du 22 juillet 2009 mettant en œuvre la
+209 Règlement (CE) no 642/2009 de la Commission du 22 juil. 2009 mettant en œuvre la
 directive 2005/32/CE du Parlement européen et du Conseil en ce qui concerne les exigences relatives à l’écoconception des téléviseurs, JO L 191 du 23.7.2009, p. 42.
 210 Voir note de bas de page relative au ch. 1.
 211 Voir note de bas de page relative au ch. 1.
