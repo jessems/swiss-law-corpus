@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.530"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Gas"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/15488/de"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/15492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3635"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gas: Gebührentarif
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend
 Gas 1)
-Vom 6. September 2010 (Stand 1. Januar 2012)
+Vom 6. September 2010 (Stand 1. Oktober 2012)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes
 über die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar
@@ -54,11 +54,10 @@ folgenden Absätze 2 und 3. Vorbehalten bleibt die Verrechnung nach
 2
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem Grundpreis, der sich nach der Netzbelastung
 der angeschlossenen Apparate richtet. Es gilt:
-a) 4) Einheitspreis = 6.80 Rp./kWh, zuzüglich der jeweils geltenden
+a) 4) Einheitspreis = 6.50 Rp./kWh, zuzüglich der jeweils geltenden
 CO₂-Abgabe gemäss Bundesgesetz über die Reduktion der
 CO₂-Emissionen vom 8. Oktober 1999.
-b)
-Grundpreis = CHF 12/kW/Jahr, im Minimum CHF 144/Jahr.
+b) 5) Grundpreis = CHF 15/kW/Jahr, im Minimum CHF 180/Jahr.
 1
 
 1)
@@ -67,11 +66,9 @@ Grundpreis = CHF 12/kW/Jahr, im Minimum CHF 144/Jahr.
 
 Vom Regierungsrat genehmigt am 26. 10. 2010.
 SG 772.300.
-§ 1 Abs. 2 lit. a in der Fassung des Beschlusses des Verwaltungsrates der
-IWB vom 28. 11. 2011 (wirksam seit 1. 1. 2012). Ziff. II dieses Beschlusses
-enthält folgende Übergangsbestimmung: Dieser Tarif ist beginnend mit der
-Abrechnungsperiode, die auf den Rechnungsmonat Dezember 2011 folgt,
-anzuwenden.
+§ 1 Abs. 2 lit. a in der Fassung des VR-Beschlusses der IWB vom 28. 11. 2011
+(wirksam seit 1. 1. 2012). Ziff. II dieses Beschlusses enthält folgende Übergangsbestimmung: Dieser Tarif ist beginnend mit der Abrechnungsperiode,
+die auf den Rechnungsmonat Dezember 2011 folgt, anzuwenden.
 
 1
 
@@ -109,21 +106,217 @@ Der Grundpreis ist auch für die Zeit zu bezahlen, in der kein Gas bezogen wird.
 Ab 1. Januar 2008 wird auf fossilen Energieträgern die CO ₂-Abgabe
 gemäss Bundesgesetz über die Reduktion der CO₂-Emissionen vom
 8. Oktober 1999 erhoben.
+5
+Die Netzentgelte als Teil des Gebührentarifs werden gemäss Branchenvereinbarung festgelegt und sind im Anhang ausgewiesen. 6)
 1
 
 Übergangs- und Schlussbestimmungen
 Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den
 Rechnungsmonat September 2010 folgt, anzuwenden.
 Der Gebührentarif ist zu publizieren. Er wird per 1. Oktober 2010
-wirksam. 5)
+wirksam. 7)
 
-§ 2 Abs. 2 lit. a in der Fassung des Beschlusses des Verwaltungsrates der
-IWB vom 28. 11. 2011 (wirksam seit 1. 1. 2012). Ziff. II dieses Beschlusses
-enthält folgende Übergangsbestimmung: Dieser Tarif ist beginnend mit der
-Abrechnungsperiode, die auf den Rechnungsmonat Dezember 2011 folgt,
-anzuwenden.
+§ 2 Abs. 2 lit. a in der Fassung des VR-Beschlusses der IWB vom 31. 8. 2012
+(wirksam seit 1. 10. 2012, publiziert am 3. 11. 2012). Ziff. II dieses Beschlus ses enthält folgende Übergangsbestimmung: Dieser Tarif ist beginnend mit
+der Abrechnungsperiode, die auf den Rechnungsmonat September 2012
+folgt, anzuwenden.
 5)
+§ 2 Abs. 2 lit. b in der Fassung des VR-Beschlusses der IWB vom 31. 8. 2012
+(wirksam seit 1. 10. 2012, publiziert am 3. 11. 2012). Ziff. II dieses Beschlus ses enthält folgende Übergangsbestimmung: Dieser Tarif ist beginnend mit
+der Abrechnungsperiode, die auf den Rechnungsmonat September 2012
+folgt, anzuwenden.
+6)
+§ 4 Abs. 5 beigefügt durch VR-Beschluss der IWB vom 31. 8. 2012 (wirksam
+seit 1. 10. 2012, publiziert am 3. 11. 2012).
+7)
 Publiziert am 30. 10. 2010.
 4)
 
 2
+
+Gas: Gebührentarif
+
+772.530
+
+Anhang
+
+Anhang 1)
+Gebührentarif der IWB Industrielle Werke Basel betreffend
+Gas
+Es gelten folgende Netzentgelte:
+
+1. Netzentgelte für Kunden ohne Leistungsmessung:
+Zone
+
+Jahresarbeit
+von [kWh]
+
+bis [kWh]
+
+Grundpreis
+CHF/a
+
+Arbeitspreis
+Rp./kWh
+
+1
+
+1
+
+5’000
+
+122
+
+3.43
+
+2
+
+5’001
+
+100’000
+
+219
+
+1.49
+
+3
+
+100’001
+
+1'000’000
+
+1’095
+
+0,61
+
+2. Netzentgelte für Kunden mit Leistungsmessung:
+Zone
+
+Leistung
+von [kWh]
+
+bis [kWh]
+
+Zonenpreis
+CHF/kW
+
+Vorzonenentgelt
+CHF/a
+
+1
+
+0,001
+
+550
+
+16,00
+
+0
+
+2
+
+551
+
+1’500
+
+12,70
+
+8’800
+
+3
+
+1’501
+
+5’000
+
+9,40
+
+20’865
+
+4
+
+5’001
+
+25’000
+
+6,20
+
+53’765
+
+5
+
+25’001
+
+200’000
+
+4,90
+
+177’765
+
+Zone
+1
+
+Jahresarbeit
+von [kWh]
+
+bis [kWh]
+
+Zonenpreis
+Rp./kWh
+
+Vorzonenentgelt
+CHF/a
+
+1
+
+1'000’000
+
+0,42
+
+0
+
+2
+
+1'000’001
+
+3'000’000
+
+0,34
+
+4’200
+
+3
+
+3'000’001
+
+10'000’000
+
+0,27
+
+11’000
+
+4
+
+10'000’001
+
+50'000’000
+
+0,19
+
+29’900
+
+5
+
+50'000’001
+
+500'000’000
+
+0,14
+
+105’900
+
+1)
+
+Anhang in der Fassung des VR-Beschlusses der IWB vom 31. 8. 2012 (wirksam
+seit 1. 10. 2012, publiziert am 3. 11. 2012).
+1
