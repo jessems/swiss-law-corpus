@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Ordinanza sull'energia del 7 dicembre 1998 (OEn)"
 short: "OEn"
 lang: "it"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20120301-it-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20121001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza sull’energia
 730.01
 
 (OEn)
-del 7 dicembre 1998 (Stato 1° marzo 2012)
+del 7 dicembre 1998 (Stato 1° ottobre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 16 capoverso 1 della legge del 26 giugno 19981 sull’energia
@@ -666,11 +666,10 @@ un effetto pregiudiziale per le procedure di autorizzazione e di concessione nec
 4 Se è prevedibile che la somma delle rimunerazioni raggiunga la quantità aggiuntiva
 o la somma massima dei supplementi, l’UFE comunica alla società nazionale di rete
 che non è più autorizzata a emettere decisioni.
-5
+5 Determinante ai fini della presa in considerazione di un progetto è la data di notifi-
 
-Determinante ai fini della presa in considerazione di un progetto è la data di notifica. Se non tutti i progetti notificati uno stesso giorno possono essere presi in considerazione, la società nazionale di rete prende dapprima in considerazione i progetti
+ca. Se non tutti i progetti notificati uno stesso giorno possono essere presi in considerazione, la società nazionale di rete prende dapprima in considerazione i progetti
 degli impianti di maggiore potenza.
-
 6 I progetti non presi in considerazione sono inseriti in una lista di attesa sulla base
 della data di notifica.
 
@@ -688,9 +687,8 @@ Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 201
 
 Ordinanza
 
-7
+7 Se l’UFE ha stabilito una nuova quantità aggiuntiva o se il prezzo di mercato
 
-Se l’UFE ha stabilito una nuova quantità aggiuntiva o se il prezzo di mercato
 subisce variazioni, la società nazionale di rete prende in considerazione i progetti
 sulla lista di attesa tenendo conto della data di notifica.
 Art. 3h31
@@ -896,8 +894,7 @@ Energia
 a.
 
 per il fotovoltaico: secondo il valore medio, ponderato in base alla potenza,
-dei tassi di rimunerazione determinanti al momento della prima messa in
-esercizio e della messa in esercizio dell’ampliamento o del rinnovo;
+dei tassi di rimunerazione determinanti al momento della prima messa in esercizio e della messa in esercizio dell’ampliamento o del rinnovo;
 
 b.
 
@@ -1033,9 +1030,8 @@ Energia
 revisione ordinaria ai sensi dell’articolo 727 capoverso 1 numero 1 del Codice delle
 obbligazioni44 possono calcolare il plusvalore lordo sulla base delle dichiarazioni
 per l’imposta sul valore aggiunto dell’ultimo anno contabile completo. L’attestazione da parte di un perito revisore abilitato non è necessaria.
-4 La domanda di rimborso deve essere presentata all’UFE entro sei mesi dalla conc-
+4 La domanda di rimborso deve essere presentata all’UFE entro sei mesi dalla conclusione dell’anno contabile corrispondente.45
 
-lusione dell’anno contabile corrispondente.45
 Art. 3m
 
 Plusvalore lordo, costi dell’elettricità
@@ -1388,7 +1384,8 @@ all’attenzione del richiedente.
 Introdotto dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
 (RU 2008 1223). Abrogato dal n. I dell’O del 17 ago. 2011, con effetto dal 1° gen. 2012
 (RU 2011 4067).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 181).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2002 181).
 Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4709).
 
@@ -1454,9 +1451,6 @@ b.
 
 per le lavatrici domestiche: l’effetto pulente e l’effetto di centrifugazione;
 
-c.
-
-per le lavastoviglie domestiche: l’effetto pulente e l’effetto di asciugatura;
 Abrogato dal n. I dell’O del 10 nov. 2004, con effetto dal 1° gen. 2005 (RU 2004 4709).
 Abrogato n. I dell’O del 24 giu. 2009, con effetto dal 1° gen. 2010 (RU 2009 3473).
 Nuovo testo gisuta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
@@ -1465,16 +1459,22 @@ Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 201
 (RU 2011 4799).
 Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
 (RU 2011 4799).
-Nuovo testo giusta il n. I dell’O del 9 giu. 2006 (RU 2006 2411).
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° lug. 2006
+(RU 2006 2411).
 Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
 (RU 2011 4799).
 
 21
 
 730.01
-d.
 
 Energia
+
+c.
+
+per le lavastoviglie domestiche: l’effetto pulente e l’effetto di asciugatura;
+
+d.
 
 per le lavasciugatrici domestiche; l’effetto pulente;
 
@@ -1844,10 +1844,11 @@ gli investimenti sperati e avviati grazie al programma, prendendo in considerazi
 Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
 (RU 2011 4067).
-Abrogato dal n. I dell’O del 7 dic. 2001 (RU 2002 181).
+Abrogato dal n. I dell’O del 7 dic. 2001, con effetto dal 1° gen. 2002 (RU 2002 181).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
 (RU 2011 4067).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 181).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2002 181).
 
 730.01
 
@@ -2309,12 +2310,14 @@ Nuovo testo giusta il n. 2 dell’all. 2 all’O del 22 nov. 2006 sugli emolumen
 di vigilanza dell’Ufficio federale dell’energia, in vigore dal 1° gen. 2007 (RU 2006 4889).
 Abrogato dal n. 2 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
 vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 181).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2002 181).
 Abrogata dal n. 1 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
 vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
 Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
 (RU 2011 4799).
-Nuovo testo giusta il n. I dell’O del 9 giu. 2006 (RU 2006 2411).
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° lug. 2006
+(RU 2006 2411).
 Introdotta dal n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4709).
 Introdotta dal n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4709).
 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico,
@@ -2374,9 +2377,8 @@ b.
 una quantità aggiuntiva per gli impianti per i quali si presume che possa
 essere emessa una decisione positiva entro il 31 dicembre 2008.
 
-5
+5 L’UFE fissa il supplemento sui costi di trasporto delle reti ad alta tensione secondo
 
-L’UFE fissa il supplemento sui costi di trasporto delle reti ad alta tensione secondo
 l’articolo 3j capoverso 1, l’articolo 5 capoverso 1 e l’articolo 17c capoverso 1 per la
 prima volta nel primo semestre del 2008.
 
@@ -2506,6 +2508,7 @@ civile per le seconde.
 2
 
 Categorie
+
 Le categorie sono integrate nel calcolo in base al numero 3.
 
 3
@@ -2520,7 +2523,7 @@ bonus. Possono essere applicati più bonus.
 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
 (RU 2008 1223). Nuovo testo giusta il n. I dell’O del DATEC del 2 feb. 2010 (RU 2010
 809). Aggiornata dal n. 2 dell’all. all’O del 4 mag. 2011 (RU 2011 1955), dal n. II dell’O
-del 17 ago. 2011 (RU 2011 4067) e dal n. I dell'O del DATEC del 27 gen. 2012, in vigore
+del 17 ago. 2011 (RU 2011 4067) e dal n. I dell’O del DATEC del 27 gen. 2012, in vigore
 dal 1° mar. 2012 (RU 2012 607).
 116 RS 814.20
 117 RS 923.0
@@ -2798,8 +2801,8 @@ moduli integrati in pareti insonorizzanti.
 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
 (RU 2008 1223). Nuovo testo giusta il n. I dell’O del DATEC del 2 feb. 2010
 (RU 2010 809). Aggiornata dai n. II delle O del 10 dic. 2010 (RU 2010 6125), del
-17 ago. 2011 (RU 2011 4067) e dal n. I dell'O del DATEC del 27 gen. 2012, in vigore dal
-1° mar. 2012 (RU 2012 607).
+17 ago. 2011 (RU 2011 4067) e dai n. I delle O del DATEC del 27 gen. 2012
+(RU 2012 607) e del 17 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4555).
 
 41
 
@@ -2815,21 +2818,17 @@ La rimunerazione per gli impianti nuovi è calcolata come segue:
 Categoria
 di impianto
 
-Classe di potenza
+Classe
+di potenza
 
 Tasso di rimunerazione
 (cent./kWh)
 Messa in esercizio
 fino al
-31.12.2009
+1.1.2010– 1.1.2011– 1.3.201231.12.2009 31.12.2010 29.2.2012119 30.9.2012
 
-1.1.2010–
-31.12.2010
-
-1.1.2011–
-29.2.2012119
-
-dal 1.3.2012
+dal
+1.10.2012
 
 Impianti
 isolati
@@ -2864,6 +2863,12 @@ isolati
 29
 28,1
 
+33,1
+27,0
+24,8
+23,1
+21,6
+
 Impianti
 annessi
 
@@ -2896,6 +2901,12 @@ annessi
 34,9
 31,7
 30,7
+
+36,1
+29,4
+26,9
+25,1
+23,5
 
 Impianti
 integrati
@@ -2930,6 +2941,12 @@ integrati
 34,9
 33,4
 
+42,8
+36,5
+33,2
+31,5
+28,9
+
 3.2
 
 La rimunerazione per gli impianti con potenza nominale >10 kW è calcolata
@@ -2952,12 +2969,6 @@ Agli impianti per i quali i gestori hanno ricevuto una decisione positiva
 prima del 1° febbraio 2009 si applicano i tassi di rimunerazione dell’anno
 2009. Si applica inoltre il tasso di riduzione di cui al numero 4.1.
 
-3.6
-
-Agli impianti per i quali i gestori hanno ricevuto una decisione positiva
-prima del 1° febbraio 2010 si applicano i tassi di rimunerazione dell’anno
-2010. Si applica inoltre il tasso di riduzione di cui al numero 4.1.
-
 119
 
 42
@@ -2968,6 +2979,19 @@ di cui al numero 4.1.
 730.01
 
 Ordinanza
+
+3.6
+
+Agli impianti per i quali i gestori hanno ricevuto una decisione positiva
+prima del 1° febbraio 2010 si applicano i tassi di rimunerazione dell’anno
+2010. Si applica inoltre il tasso di riduzione di cui al numero 4.1.
+
+3.7
+
+Agli impianti per i quali i gestori hanno ricevuto una decisione positiva
+prima del 1° ottobre 2012 si applicano i tassi di rimunerazione determinanti
+al momento della decisione. Si applica inoltre il tasso di riduzione di cui al
+numero 4.1.
 
 4
 
@@ -3015,24 +3039,27 @@ deve contenere almeno le seguenti indicazioni:
 a. data di messa in esercizio;
 b. verbale di collaudo con descrizione tecnica dettagliata;
 c. eventuali modifiche dei dati di cui al numero 5.1;
-d. per impianti integrati: foto del generatore solare, sulle quali risultino
-visibili, da un lato, la superficie complessiva e, dall’altro, i margini
-esterni.
+
+43
+
+730.01
+
+Energia
+
+d.
 
 6
+
+per impianti integrati: foto del generatore solare, sulle quali risultino
+visibili, da un lato, la superficie complessiva e, dall’altro, i margini
+esterni.
 
 Dati d’esercizio
 
 Se l’UFE lo richiede, il gestore dell’impianto deve consentirgli di prendere visione
 dei dati d’esercizio.
 
-43
-
-730.01
-
 7
-
-Energia
 
 Disposizione transitoria relativa alla modifica del
 2 febbraio 2010
@@ -3101,7 +3128,7 @@ Tasso di rimunerazione (cent./kWh)
 
 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
 (RU 2008 1223). Nuovo testo giusta il n. I dell’O del DATEC del 2 feb. 2010 (RU 2010
-809). Aggiornata dal n. II dell’O del 17 ago. 2011 (RU 2011 4067) e dal n. I dell'O del
+809). Aggiornata dal n. II dell’O del 17 ago. 2011 (RU 2011 4067) e dal n. I dell’O del
 DATEC del 27 gen. 2012, in vigore dal 1° mar. 2012 (RU 2012 607).
 
 45
@@ -3517,7 +3544,7 @@ impianti per la produzione di energia a partire dalla biomassa si basa su proces
 
 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
 (RU 2008 1223). Nuovo testo giusta il n. I dell’O del DATEC del 2 feb. 2010 (RU 2010
-809). Aggiornata dal n. II dell’O del 17 ago. 2011 (RU 2011 4067) e dal n. I dell'O del
+809). Aggiornata dal n. II dell’O del 17 ago. 2011 (RU 2011 4067) e dal n. I dell’O del
 DATEC del 27 gen. 2012, in vigore dal 1° mar. 2012 (RU 2012 607).
 123 RS 814.600
 
