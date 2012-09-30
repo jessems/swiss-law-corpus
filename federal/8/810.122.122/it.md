@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/133"
 title: "Ordinanza del DFI del 14 febbraio 2007 sugli esami genetici sull'essere umano (OEGU-DFI)"
 short: "OEGU-DFI"
 lang: "it"
-version: "2010-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20100915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20100915-it-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20121001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli esami genetici sull’essere umano
 810.122.122
 
 (OEGU-DFI)
-del 14 febbraio 2007 (Stato 15 settembre 2010)
+del 14 febbraio 2007 (Stato 1° ottobre 2012)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 11 capoverso 2 dell’ordinanza del 14 febbraio 20071
@@ -74,15 +74,36 @@ C
 H
 
 Atassia telangiectasia (sindrome di LouisBar); analisi diretta o indiretta delle mutazioni
+Deficit congenito dell’inibitore dell’attivatore
+del plasminogeno, tipo 1 (PAI-1)
 
 2
 
 2
+
+I
+
+P
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 
 Deficit di metilentetraidrofolatoreduttasi
 (MTHFR), omocisteinemia
 
 x
+
+Deficit familiare di apolipoproteina B-100
+(ApoB)
 
 x
 
@@ -108,23 +129,6 @@ insipido, deficit della glicerolo-chinasi, deficit
 della idrossilasi-21, morbo di Wilson, deficit
 della ornitina-transcarbamilasi, porfirie,
 femminizzazione testicolare, deficit di
-steriodi-solfatase, deficit dell’ormone
-della crescita
-
-x
-
-x
-
-Emocromatosi familiare; analisi diretta della
-mutazione
-
-x
-
-x
-
-I
-
-P
 
 x
 
@@ -142,12 +146,8 @@ x
 
 x
 
-x
-
-x
-
-Aggiornato dai n. I delle O del DFI del 15 giu. 2009 (RU 2009 2803) e del 18 ago. 2010,
-in vigore dal 15 set. 2010 (RU 2010 3833).
+Aggiornato dai n. I delle O del DFI del 15 giu. 2009 (RU 2009 2803), del 18 ago. 2010
+(RU 2010 3833) e del 23 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 5081).
 
 810.122.122
 
@@ -158,20 +158,33 @@ Esame
 Autorizzato per
 C
 
-Emoglobinopatie; analisi diretta o indiretta
-delle mutazioni in caso di talassemie, anemia
-drepanocitica
-
 H
+
+x
 
 I
 
-x
-
 P
 
+MP
+
 x
 
+x
+
+x
+
+x
+
+x
+
+steriodi-solfatase, deficit dell’ormone
+della crescita
+Emocromatosi familiare; analisi diretta della
+mutazione
+Emoglobinopatie; analisi diretta o indiretta
+delle mutazioni in caso di talassemie, anemia
+drepanocitica
 Esami farmacogenetici per determinare
 l’effetto di una terapia prevista
 
@@ -222,10 +235,6 @@ analisi diretta o indiretta delle mutazioni in
 caso di intolleranza al fruttosio, galattosemia,
 intolleranza al glucosio
 
-Morbo di Crohn (predisposizione)
-
-x
-
 x
 x
 
@@ -235,10 +244,6 @@ di granulomatosi cronica, SCID, sindrome
 di Wiskott-Aldrich
 Malattie ossee; analisi diretta o indiretta delle
 mutazioni in caso di Acondroplasia, Ipocondroplasia, Sindrome di Pfeiffer, Sindrome di
-Jackson-Weis, Sindrome di Apert, Sindrome
-di Crouzon, nanismo tanatoforo
-
-MP
 
 x
 
@@ -265,8 +270,6 @@ Medicina e dignità umana
 Autorizzato per
 C
 
-4
-
 H
 
 I
@@ -274,6 +277,15 @@ I
 P
 
 MP
+
+Jackson-Weis, Sindrome di Apert, Sindrome
+di Crouzon, nanismo tanatoforo
+
+4
+
+Morbo di Crohn (predisposizione)
+
+x
 
 Morbo di Hirschsprung
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/133"
 title: "Ordonnance du DFI du 14 février 2007 sur l'analyse génétique humaine (OAGH-DFI)"
 short: "OAGH-DFI"
 lang: "fr"
-version: "2010-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20100915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20100915-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’analyse génétique humaine
 810.122.122
 
 (OAGH-DFI)
-du 14 février 2007 (Etat le 15 septembre 2010)
+du 14 février 2007 (Etat le 1er octobre 2012)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 11, al. 2, de l’ordonnance du 14 février 2007 sur l’analyse génétique
@@ -108,30 +108,68 @@ x
 Ataxie télangiectasie (syndrome de Louis-Bar);
 recherche d’une mutation ou d’un polymorphisme
 lié
-Maladies des tissus connectifs (Ostéogenèse
-imparfaite, Ehlers Danlos, Ichthyose, syndrome
-de Marfan); recherche d’une mutation ou d’un
-polymorphisme lié
+Déficience familiale en apolipoprotéine B-100
+(ApoB)
 
 x
+
+Déficit congénital en inhibiteur 1 de l’activateur
+du plasminogène (PAI-1)
+Déficit de la méthylène tétrahydrofolate-réductase
+(MTHFR); homocystéinémie
+Déficits immunitaires, héréditaires; recherche
+d’une mutation ou d’un polymorphisme lié lors
+de maladie granulomateuse chronique, SCID,
+syndrome de Wiskott-Aldrich
+2
 
 2
 
 x
-
-x
-
-Maladie de Creuzfeldt-Jakob; Insomnie fatale
-familiale; Syndrome de Gerstmann-Sträussler
-
-2
 
 PM
 
 x
 
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Mise à jour selon le ch. I des O du DFI du 15 juin 2009 (RO 2009 2803), du 18 août 2010
+(RO 2010 3833) et du 23 août 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5051).
+
+810.122.122
+
+Analyse génétique humaine - O du DFI
+
+Analyse
+
+Est autorisé à l’effectuer
+C
+
+H
+
+I
+
+P
+
 Détermination du sexe, utilisation lors de
 maladies héréditaires liées au chromosome X
+
+x
+
+x
 
 x
 
@@ -146,67 +184,63 @@ x
 
 x
 
-Mise à jour selon le ch. I des O du DFI du 15 juin 2009 (RO 2009 2803) et du
-18 août 2010, en vigueur depuis le 15 sept. 2010 (RO 2010 3833).
-
-x
 x
 
 x
-
-810.122.122
-
-Analyse génétique humaine - O du DFI
-
-Analyse
-
-Est autorisé à l’effectuer
-C
 
 Hémoglobinopathies; recherche d’une mutation
 ou d’un polymorphisme lié lors de thalassémie,
 anémie falciforme
+
+PM
+
+x
+
+Maladie de Creuzfeldt-Jakob; Insomnie fatale
+familiale; Syndrome de Gerstmann-Sträussler
+
+x
+
+Maladie de Crohn (prédisposition)
+
+x
+
+Maladie de Hirschsprung
+
+x
+
 Maladies d’hémostase; recherche d’une mutation
 ou d’un polymorphisme lié lors d’hémophilies A
 et B, troubles du facteur II et du facteur V
 
 x
 
-Déficits immunitaires, héréditaires; recherche
-d’une mutation ou d’un polymorphisme lié lors
-de maladie granulomateuse chronique, SCID,
-syndrome de Wiskott-Aldrich
-
-H
-
-I
-
-P
-
 x
 
 x
 
-x
+Maladies des tissus connectifs (Ostéogenèse
+imparfaite, Ehlers Danlos, Ichthyose, syndrome
+de Marfan); recherche d’une mutation ou d’un
+polymorphisme lié
 
 x
-
-x
-
-x
-
-x
-
-x
-
-Déficit de la méthylène tétrahydrofolate-réductase
-(MTHFR); homocystéinémie
 
 x
 
 Maladies du métabolisme des hydrates de
 carbone; recherche d’une mutation ou d’un polymorphisme lié dans les cas suivants: intolérance
 au fructose, galactosémie, intolérance au glucosegalactose, glycogénose, mucopolysacharidose
+
+x
+
+x
+
+Maladies du squelette; recherche d’une mutation
+ou d’un polymorphisme lié lors d’achondroplasie,
+hypochondroplasie, syndrome de Pfeiffer, de
+Jackson-Weis, d’Apert, de Crouzon, nanisme
+thanatophorique
 
 x
 
@@ -222,36 +256,6 @@ x
 
 x
 
-x
-
-Syndrome de McCune-Albright, dysplasie fibreuse
-Troubles métaboliques et endocriniens; recherche
-d’une mutation ou d’un polymorphisme lié lors de
-déficit en alpha 1-antitrypsine, déficit en acyl-CoA
-(medium chain)-dehydrogenase, diabète insipide,
-déficit en glycerolkinase, déficit en 21-hydroxylase,
-maladie de Wilson, déficit en ornithinetranscarbamylase, porphyrines, testicule féminisant, déficit en
-stéroïde sulfatase, déficit en hormone de croissance
-
-PM
-
-x
-x
-
-x
-
-x
-
-x
-
-Maladie de Hirschsprung
-
-x
-
-Maladie de Crohn (prédisposition)
-
-x
-
 3
 
 810.122.122
@@ -263,26 +267,37 @@ Médecine et dignité humaine
 Est autorisé à l’effectuer
 C
 
-Maladies du squelette; recherche d’une mutation
-ou d’un polymorphisme lié lors d’achondroplasie,
-hypochondroplasie, syndrome de Pfeiffer, de
-Jackson-Weis, d’Apert, de Crouzon, nanisme
-thanatophorique
-Syndromes cancéreux familiaux; analyse de
-mutation directe ou indirecte en cas de prédisposition au développement d’un carcinome, sarcome,
-lymphome, d’une leucémie, d’une tumeur nerveuse, mélanocytaire ou embryonnaire
-
-4
-
-x
-
-H
-
 I
 
 P
 
 PM
+
+Syndromes cancéreux familiaux; analyse de
+mutation directe ou indirecte en cas de prédisposition au développement d’un carcinome, sarcome,
+lymphome, d’une leucémie, d’une tumeur nerveuse, mélanocytaire ou embryonnaire
+
+x
+
+Syndrome de McCune-Albright, dysplasie fibreuse
+
+x
+
+Troubles métaboliques et endocriniens; recherche
+d’une mutation ou d’un polymorphisme lié lors de
+déficit en alpha 1-antitrypsine, déficit en acyl-CoA
+(medium chain)-dehydrogenase, diabète insipide,
+déficit en glycerolkinase, déficit en 21-hydroxylase,
+maladie de Wilson, déficit en ornithinetranscarbamylase, porphyrines, testicule féminisant, déficit en
+stéroïde sulfatase, déficit en hormone de croissance
+
+4
+
+H
+
+x
+
+x
 
 x
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/133"
 title: "Verordnung des EDI vom 14. Februar 2007 über genetische Untersuchungen beim Menschen (GUMV-EDI)"
 short: "GUMV-EDI"
 lang: "de"
-version: "2010-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20100915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20100915-de-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20121001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EDI
 über genetische Untersuchungen beim Menschen
 (GUMV-EDI)
-vom 14. Februar 2007 (Stand am 15. September 2010)
+vom 14. Februar 2007 (Stand am 1. Oktober 2012)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 11 Absatz 2 der Verordnung vom 14. Februar 20071
@@ -78,10 +78,6 @@ imperfecta, Ehlers Danlos, Ichthyosis,
 Marfan-Syndrom); direkte oder indirekte
 Mutationsanalyse
 
-2
-
-2
-
 I
 
 P
@@ -92,32 +88,58 @@ x
 
 x
 
-MP
-
 x
 
 Creutzfeldt-Jakob-Krankheiten, fatale familiäre
 Insomnie, Gerstmann-Sträussler-Krankheit
+Familiär defektes Apolipoprotein B-100 (ApoB)
+
+x
+x
 
 x
 
 Familiäre Krebssyndrome; direkte oder indirekte
 Mutationsanalyse bei Prädispositionen für Karzinome, Sarkome, Lymphome, Leukämien, neurogene, melanozytäre oder embryonale Tumore
-
-x
-
 Genetische Untersuchungen zur Typisierung von
 Blutgruppen sowie Blut- und Gewebemerkmalen
 im Rahmen der Abklärung einer Erbkrankheit
 oder einer Krankheitsveranlagung
 
-x
+2
+
+2
+
+MP
 
 x
 
 x
 
 x
+
+x
+
+x
+
+Bereinigt gemäss Ziff. I der V des EDI vom 15. Juni 2009 (AS 2009 2803), vom
+18. Aug. 2010 (AS 2010 3833) und vom 23. Aug. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 5051).
+
+810.122.122
+
+Genetische Untersuchungen beim Menschen - V des EDI
+
+Untersuchung
+
+Zugelassen für
+C
+
+H
+
+I
+
+P
 
 Geschlechtsbestimmung bei X-chromosomal
 vererbten Krankheiten
@@ -130,21 +152,19 @@ x
 
 x
 
-Bereinigt gemäss Ziff. I der V des EDI vom 15. Juni 2009 (AS 2009 2803) und vom
-18. Aug. 2010, in Kraft seit 15. Sept. 2010 (AS 2010 3833).
-
-810.122.122
-
-Genetische Untersuchungen beim Menschen - V des EDI
-
-Untersuchung
-
 Hämochromatose, familiäre; direkte Mutationsanalyse
 
-Zugelassen für
-C
+x
 
-H
+x
+
+x
+
+x
+
+x
+
+x
 
 x
 
@@ -160,27 +180,11 @@ Immunmangelkrankheiten, erbliche; direkte oder
 indirekte Mutationsanalyse bei chronischer
 Granulomatose, SCID, Wiskott-Aldrich-Syndrom
 
-P
+x
+
+x
 
 MP
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-I
 
 x
 
@@ -232,14 +236,6 @@ x
 
 x
 
-Morbus Crohn (Prädisposition)
-
-x
-
-Morbus Hirschsprung
-
-x
-
 3
 
 810.122.122
@@ -251,7 +247,28 @@ Medizin und Menschenwürde
 Zugelassen für
 C
 
+I
+
+P
+
+MP
+
+Morbus Crohn (Prädisposition)
+
+x
+
+Morbus Hirschsprung
+
+x
+
+Plasminogen-Aktivator-Inhibitor-1-Mangel,
+kongenitaler (PAI-1)
+
 4
+
+H
+
+x
 
 Skeletterkrankungen; direkte oder indirekte
 Mutationsanalyse bei Achondroplasie, Hypochondroplasie, Pfeiffer-Syndrom, Jackson-WeisSyndrom, Apert-Syndrom, Crouzon-Syndrom,
@@ -263,14 +280,7 @@ Pharmakogenetische Untersuchungen zur Abklärung der Wirkung einer geplanten The
 
 x
 
-H
-
-I
-
-P
-
-MP
-
+x
 x
 
 x
