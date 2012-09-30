@@ -3,183 +3,96 @@ jurisdiction: "GR"
 number: "170.700"
 title: "Verordnung über die Deckung des Bürobedarfs in der kantonalen Verwaltung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/49689/de"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/263104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9390"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-170.700
+Verordnung über die Deckung des Bürobedarfs in der kantonalen Verwaltung
 
-Verordnung über die Deckung des Bürobedarfs in
-der kantonalen Verwaltung
-Gestützt auf Art. 1 Abs. 1 der Geschäftsordnung für die Regierung 1)
-von der Regierung erlassen am 28. April 1997
+Vom 28. August 2012 (Stand 1. Oktober 2012)
 
-I.
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung[^1]
 
-Allgemeine Bestimmungen
+von der Regierung erlassen am 28. August 2012
 
-Art. 1
-Diese Verordnung regelt die Deckung des Bürobedarfs in der kantonalen Zweck
-Verwaltung.
-Zum Bürobedarf gehören insbesondere Drucksachen, Druckschriften, Büromaterialien, Gebrauchsmaterialien für den Schulunterricht, Büromaschinen und Kopiergeräte samt Unterhalt.
-Art. 2
-1
-Die Verordnung gilt für die Deckung des Bürobedarfs der Regierung, der Geltungsbereich
-Standeskanzlei, der Departemente, Dienststellen und unselbständigen Anstalten.
-2
-Sie findet sinngemäss Anwendung auf weitere Bezüger wie die kantonalen Gerichte und andere in einer Beziehung zum Kanton stehende Institutionen und Personen.
+# 1. Allgemeine Bestimmungen
 
-II.
+###### Art. 1 Gegenstand und Geltungsbereich
 
-Bewirtschaftungsgrundsätze
+<sup>1</sup> Diese Verordnung regelt die Deckung des Bürobedarfs in der kantonalen Verwaltung.
 
-Art. 3
-1
-Bürobedarf ist nach den Grundsätzen der Sparsamkeit und Wirtschaft- Wirtschaftlichkeit
-lichkeit zu beschaffen und zu verwenden.
-2
-Die Gesamtkosten für Bürobedarf der kantonalen Verwaltung sind dauernd und real um mindestens 10 Prozent zu senken.
-3 2)
-Bezugsgrösse für die Kostensenkung bildet der Durchschnitt der Rechnungsergebnisse 1993, 1994, 1995 und 1996. Sie wird jeweils der Teuerung angepasst.
-1) Nunmehr
+<sup>2</sup> Sie findet sinngemäss Anwendung auf weitere Bezüger wie die kantonalen Gerichte und andere in einer Beziehung zum Kanton stehende Institutionen und Personen.
 
-Art. 1 Abs. 1 Regierungs- und Verwaltungsorganisationsgesetz
-(RVOG), BR 170.300
-2) Fassung gemäss RB vom 25. September 2001
-1.07.2008
+<sup>3</sup> Zum Bürobedarf gehören insbesondere Büromaterialien, Gebrauchsmaterialien für den Schulunterricht, Büromaschinen und Kopiergeräte samt Unterhalt sowie Drucksachen.
 
-1
+# 2. Bewirtschaftungsgrundsätze
 
-170.700
+###### Art. 2 Beschaffung und Verwendung
 
-Kostenverantwortung
+<sup>1</sup> Bürobedarf ist nach den Grundsätzen der Sparsamkeit, der Wirtschaftlichkeit und der Ökologie zu beschaffen und zu verwenden.
 
-Bürobedarf in der kantonalen Verwaltung
+###### Art. 3 Kostenverantwortung
 
-Art. 4
-1
-Die Kostenverantwortung für die Deckung des Bürobedarfs liegt bei den
-Dienststellen.
-2
-Jede Dienststelle führt ein eigenes Rechnungskonto.
-3
-Für einzelne Bereiche und Leistungen wie insbesondere den Unterhalt
-kann ein Sammelkonto bei der Drucksachen- und Materialzentrale eingerichtet werden.
-4 1)
-Die Finanzverwaltung wirkt mittels Budgetweisungen darauf hin, dass
-das Kostensenkungsziel gemäss Artikel 3 von den Dienststellen bei der
-Budgetierung eingehalten wird.
-Art.
+<sup>1</sup> Die Kostenverantwortung für die Deckung des Bürobedarfs liegt bei den Dienststellen.
 
-Gestaltung von
-Drucksachen und
-Druckschriften
+<sup>2</sup> Jede Dienststelle führt ein eigenes Rechnungskonto.
 
-Beschaffung
+###### Art. 4 Gestaltung von Drucksachen
 
-Art. 6
-Bei der Beschaffung von Bürobedarf wird grundsätzlich das günstigste
-Angebot berücksichtigt.
-In jedem Fall ist eine Offerte der Drucksachen- und Materialzentrale einzuholen.
-Werden die gewünschten Produkte und Leistungen von der Drucksachenund Materialzentrale nicht oder nicht am günstigsten angeboten, kann der
-Bezüger auf dem freien Markt einkaufen.
+<sup>1</sup> Bei der Gestaltung von Drucksachen pflegt die kantonale Verwaltung ein einheitliches Erscheinungsbild (Corporate Design).
 
-III.
-Eingliederung
+<sup>2</sup> Standardisiert werden insbesondere Massendrucksachen wie Kuverts als Einheitskuverts, Visitenkarten, Adressetiketten, Formulare und Broschüren.
 
-5
+<sup>3</sup> Zum einheitlichen Auftreten gehört die gemeinsame Verwendung deutscher, romanischer und italienischer Bezeichnungen.
 
-2)Bei
+<sup>4</sup> Die Gestaltung im Einzelnen wird von der Drucksachen- und Materialzentrale in einer Richtlinie „Corporate Design“ vorgegeben.
 
-der Gestaltung von Drucksachen und Druckschriften pflegt die
-kantonale Verwaltung ein einheitliches Erscheinungsbild.
-2
-Standardisiert werden insbesondere Massendrucksachen wie Kuverts,
-Briefpapier, Formulare und Broschüren.
-3
-Zum einheitlichen Auftreten gehört die gemeinsame Verwendung deutscher, romanischer und italienischer Bezeichnungen.
-4 3)
-Die Gestaltung im Einzelnen wird von der Drucksachen- und Materialzentrale vorgegeben.
-1
+<sup>5</sup> Für die Einhaltung der Vorgaben gemäss der Richtlinie „Corporate Design“ sind die Dienststellen verantwortlich.
 
-Organisation der Drucksachen- und Materialzentrale
+###### Art. 5 Beschaffung
 
-Art. 7
-Die Drucksachen- und Materialzentrale ist eine Abteilung der Standeskanzlei.
+<sup>1</sup> Bei der Beschaffung von Bürobedarf wird grundsätzlich das günstigste Angebot berücksichtigt.
 
-1) Einfügung gemäss RB vom 25. September 2001
-2) Fassung gemäss RB vom 25. September 2001
-3) Einfügung gemäss RB vom 25. September 2001
+<sup>2</sup> In jedem Fall ist eine Offerte der Drucksachen- und Materialzentrale einzuholen.
 
-2
+<sup>3</sup> Werden die gewünschten Produkte und Leistungen von der Drucksachen- und Materialzentrale nicht oder nicht am günstigsten angeboten, kann der Bezüger auf dem freien Markt einkaufen.
 
-1.07.2008
+# 3. Organisation der Drucksachen- und Materialzentrale
 
-Bürobedarf in der kantonalen Verwaltung
+###### Art. 6 Aufgaben
 
-170.700
+<sup>1</sup> Die Drucksachen- und Materialzentrale unterstützt die Beschaffung des Bürobedarfs in der kantonalen Verwaltung.
 
-Art. 8
-Die Drucksachen- und Materialzentrale erfüllt die Funktion eines Ein- Aufgaben
-kaufs- und Beratungszentrums für die kantonale Verwaltung.
-Sie bietet qualitativ hochwertige Produkte und Leistungen zu günstigen
-Preisen entweder selber oder durch Vermittlung von Aufträgen an Dritte
-an.
-Ihr Angebot deckt den Grundbedarf der kantonalen Verwaltung.
-Art. 9
-Die Drucksachen- und Materialzentrale hat gemäss interner Betriebsrech- Gewinnorientierung
-nung einen Gewinn zu erwirtschaften.
-Der Gewinn fällt an den Kanton.
-Art. 10
-Die interne Betriebsrechnung der Drucksachen- und Materialzentrale ist Vollkostenrechnung
-eine Vollkostenrechnung.
-Kosten, welche aus Aufträgen der Verwaltung resultieren, sich aber nicht
-über Leistungen und Produkte verrechnen lassen, werden dem Auftraggeber in geeigneter Weise belastet.
+<sup>2</sup> Sie stellt einen Online-Shop zur Verfügung, über den sämtliche Bestellungen von Büromaterial erfolgen.
 
-Art. 11
-Für die Vergabe von Aufträgen durch die Drucksachen- und Materialzen- Vergabe von
-Aufträgen
-trale gelten die Bestimmungen des Submissionsrechts.
-Durch die Definition von Sammel- und Jahresaufträgen sind möglichst
-viele Lieferungen und Dienstleistungen öffentlich auszuschreiben.
+<sup>3</sup> Die Vermittlung von Druckaufträgen und die Organisation des Kopierwesens sind als standardisierte Abläufe ausgestaltet.
 
-IV.
+###### Art. 7 Vergabe von Aufträgen
 
-Schlussbestimmungen
+<sup>1</sup> Für die Vergabe von Aufträgen durch die Drucksachen- und Materialzentrale gelten die Bestimmungen des Submissionsrechts.
 
-Art.
+# 4. Schlussbestimmungen
 
-12 1)
+###### Art. 8 Aufhebung von Erlassen
 
-Art. 13
-Mit dem Inkrafttreten der vorliegenden Verordnung sind alle damit in Wi- Aufhebung von
-derspruch stehenden Bestimmungen aufgehoben, insbesondere die Ver- Erlassen
-ordnung über die Drucksachen- und Materialzentralisierung bei der kantonalen Verwaltung vom 25. Oktober 1937 2).
+<sup>1</sup> Mit dem Inkrafttreten der vorliegenden Verordnung wird die Verordnung über die Drucksachen- und Materialzentralisierung bei der kantonalen Verwaltung vom 28. April 1997 aufgehoben.
 
-1) Aufgehoben gemäss RB vom 25. September 2001
-2) Nicht im BR
+###### Art. 9 Inkrafttreten
 
-1.07.2008
+<sup>1</sup> Diese Verordnung tritt auf den 1. Oktober 2012 in Kraft.
 
-3
+Änderungstabelle - Nach Beschluss
 
-170.700
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 28.08.2012 | 01.10.2012 | Erlass | Erstfassung | - |
 
-Bürobedarf in der kantonalen Verwaltung
+Änderungstabelle - Nach Artikel
 
-Art.
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.08.2012 | 01.10.2012 | Erstfassung | - |
 
-Inkrafttreten
-
-14 1)
-
-Art. 15
-Diese Verordnung tritt auf den 1. Januar 1998 in Kraft.
-
-1) Aufgehoben gemäss RB vom 25. September 2001
-
-4
-
-1.07.2008
+[^1]: BR 110.100
