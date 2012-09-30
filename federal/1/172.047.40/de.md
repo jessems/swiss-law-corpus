@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Verordnung vom 7. November 2007 über die Gebühren des Bundesamtes für Strassen (Gebührenverordnung ASTRA, GebV-ASTRA)"
 short: "GebV-ASTRA"
 lang: "de"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20111001-de-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20121001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren des Bundesamtes für Strassen
 (Gebührenverordnung ASTRA, GebV-ASTRA)
-vom 7. November 2007 (Stand am 1. Oktober 2011)
+vom 7. November 2007 (Stand am 1. Oktober 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -177,8 +177,8 @@ Dauerbewilligung
 
 2
 
-Erteilung oder Verweigerung von Bewilligungen für Sonntags- und Nachtfahrten im grenzüberschreitenden Verkehr
-(Art. 92 Abs. 2 VRV)
+Erteilung oder Verweigerung von Bewilligungen für
+Sonntags- und Nachtfahrten (Art. 92 Abs. 4 VRV)
 
 2.1
 
@@ -201,7 +201,7 @@ Auskünfte aus Strassenverkehrsregistern
 Halterangaben im Ordnungsbussenverfahren,
 pro Adressangabe
 
-3.2
+2
 
 Datenauskunft ab Datenbank, pro Fahrzeug oder Fahrzeugführer/Fahrzeugführerin
 
@@ -220,27 +220,30 @@ pro Fahrzeug
 
 50
 
+3.5
+
 Auskunft über die Geschichte von Fahrzeugen ab Mikrofilm,
 pro Fahrzeug
 
 100
 
+3.6
+
 Fahrzeugrückruf aus Sicherheitsgründen, pro Sicherheitsmangel
 
 2500
 
-3.5
-3.6
+3.2
 
 7
+
 8
 
 400
 
-2
-
-Bereinigt gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3893).
+Bereinigt gemäss Ziff. I der V vom 29. Juni 2011 (AS 2011 3893) und gemäss
+Anhang 2 Ziff. II 2 der Postverordnung vom 29. Aug. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 5009).
 SR 741.11
 
 3
