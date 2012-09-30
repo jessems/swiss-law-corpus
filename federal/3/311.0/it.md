@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 lang: "it"
-version: "2012-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20120716/it/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20120716-it-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20121001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Codice penale svizzero
 
 311.0
 
-del 21 dicembre 1937 (Stato 16 luglio 2012)
+del 21 dicembre 1937 (Stato 1° ottobre 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 123 capoversi 1 e 3 della Costituzione federale1,2
@@ -1186,7 +1186,7 @@ abbia l’esercizio dei diritti civili, il suo rappresentante legale revoca il
 suo consenso, per scritto o verbalmente, entro sei mesi dalla sospensione.23
 3 Qualora il consenso non sia revocato, il pubblico ministero e il giu-
 
-dice dispongono l’abbandono del procedimento. 24
+dice dispongono l’abbandono del procedimento.24
 4 …25
 
 Capo secondo: Delle misure
@@ -3823,7 +3823,7 @@ cinque anni o con una pena pecuniaria.
 2 L’acquisizione illecita di dati a danno di un congiunto o di un mem-
 
 bro della comunione domestica è punita soltanto a querela di parte.
-Art. 143bis106
+Art. 143bis 106
 Accesso indebito 1 Chiunque si introduce indebitamente, per mezzo di un dispositivo di
 a un sistema per
 trasmissione dei dati, in un sistema altrui per l’elaborazione di dati
@@ -7146,6 +7146,10 @@ chiunque incita una persona obbligata al servizio militare a commettere un reato
 2. La pena è una pena detentiva o pecuniaria se il colpevole ha provocato o incitato alla sedizione o al concerto per la sedizione.
 
 231
+232
+233
+234
+235
 
 Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951
 (RU 1951 1 16; FF 1949 613).
@@ -7153,11 +7157,8 @@ RS 101
 RS 131.211/.235
 Introdotto dal n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16;
 FF 1949 613).
-235 Introdotto dal n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16;
+Introdotto dal n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16;
 FF 1949 613).
-232
-233
-234
 
 109
 
@@ -7349,7 +7350,7 @@ del 20 marzo 2009248 sul trasporto di viaggiatori, della legge del
 19 dicembre 2008249 sul trasporto di merci, come pure gli impiegati
 delle organizzazioni incaricate ai sensi della legge federale del
 18 giugno 2010250 sugli organi di sicurezza delle imprese di trasporto
-pubblico e autorizzate dall’Ufficio federale dei trasporti. 251
+pubblico e autorizzate dall’Ufficio federale dei trasporti.251
 Art. 287
 Usurpazione
 di funzioni
@@ -7741,7 +7742,8 @@ di pene
 
 304, 306 e 307 rettifica spontaneamente la sua falsa denuncia o falsa
 dichiarazione prima che ne sia risultato un pregiudizio dei diritti altrui,
-il giudice può attenuare la pena (art. 48a) o prescindere da ogni pena.271
+il giudice può attenuare la pena (art. 48a) o prescindere da ogni
+pena.271
 2 Se l’autore d’un crimine o d’un delitto previsto negli articoli 306 e
 
 307 ha fatto una falsa dichiarazione perché, manifestando il vero,
@@ -9482,10 +9484,16 @@ penali.381
 2quater La comunicazione e la constatazione di cui al capoverso 2ter
 possono essere effettuate mediante un’interfaccia elettronica tra il
 PISA e il casellario.382
+2quinquies Per
+
+verificare la reputazione in vista del rilascio o della
+revoca di un riconoscimento di quadro Gioventù e Sport, l’Ufficio
+federale dello sport può consultare, su domanda scritta, i dati personali
+relativi alle sentenze.383
 3 Qualora il numero delle domande d’informazione lo giustifichi e
 
 previa consultazione dell’Incaricato federale della protezione dei dati
-e della trasparenza383, il Consiglio federale può estendere il diritto
+e della trasparenza384, il Consiglio federale può estendere il diritto
 d’accesso di cui al capoverso 2 ad altre autorità giudiziarie e amministrative della Confederazione e dei Cantoni sino all’entrata in vigore
 di una base legale in senso formale.
 4 I dati personali concernenti richieste di estratti del casellario giudiziale
@@ -9494,19 +9502,43 @@ registrate in relazione a procedimenti penali pendenti possono essere
 trattati soltanto dalle autorità di cui al capoverso 2 lettere a–e.
 4bis Per adempiere il compito secondo l’articolo 365 capoverso 2 lettera m, l’autorità di cui al capoverso 2 lettera j può, previa domanda
 scritta e con il consenso dell’interessato, consultare i dati personali
-concernenti procedimenti penali pendenti.384
-5 Ogni Cantone designa un servizio di coordinamento per il tratta-
+concernenti procedimenti penali pendenti.385
+4ter Per verificare la reputazione in vista del rilascio o della sospen-
 
-mento dei dati nel casellario.
-6 Il Consiglio federale fissa le modalità, segnatamente:
+sione di un riconoscimento di quadro Gioventù e Sport, l’Ufficio
 
 380
 381
 382
 383
 384
+385
 
 144
+
+Introdotto dal n. 1 dell’all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in
+vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
+Introdotto dal n. 1 dell’all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in
+vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
+Introdotto dal n. 1 della LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore
+dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
+Introdotto dal art. 34 n. 1 dell’all. alla L del 17 giu. 2011 sulla promozione dello sport, in
+vigore dal 1° ott. 2012 (RU 2012 3953; FF 2009 7113).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Introdotto dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+
+311.0
+
+Codice penale svizzero
+
+federale dello sport può consultare, su domanda scritta, i dati personali
+concernenti procedimenti penali pendenti. 386
+5 Ogni Cantone designa un servizio di coordinamento per il tratta-
+
+mento dei dati nel casellario.
+6 Il Consiglio federale fissa le modalità, segnatamente:
 
 a.
 
@@ -9523,21 +9555,6 @@ la collaborazione con le autorità interessate;
 d.
 
 i compiti dei servizi di coordinamento;
-
-Introdotto dal n. 1 dell’all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in
-vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
-Introdotto dal n. 1 dell’all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in
-vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
-Introdotto dal n. 1 dell’all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in
-vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-Introdotto dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
-FF 2008 2255).
-
-311.0
-
-Codice penale svizzero
 
 e.
 
@@ -9586,10 +9603,24 @@ c.
 
 dieci anni in caso di pena detentiva inferiore a un anno;
 
-d.385 dieci anni in caso di privazione della libertà secondo l’articolo 25 DPMin386.
+d.387 dieci anni in caso di privazione della libertà secondo l’articolo 25 DPMin388.
 2 I termini di cui al capoverso 1 sono protratti della durata di una pena
 
 detentiva già iscritta.
+386
+
+Introdotto dal art. 34 n. 1 dell’all. alla L del 17 giu. 2011 sulla promozione dello sport, in
+vigore dal 1° ott. 2012 (RU 2012 3953; FF 2009 7113).
+387 Introdotta dall’art. 44 n. 1 del diritto penale minorile del 20 giu. 2003, in vigore dal
+1° gen. 2007 (RU 2006 3545; FF 1999 1669).
+388 RS 311.1
+
+145
+
+311.0
+
+Codice penale svizzero
+
 3 Le sentenze che contengono come pena principale una pena detentiva
 
 con la condizionale, una pena pecuniaria, un lavoro di pubblica utilità o
@@ -9605,29 +9636,14 @@ b.
 
 dieci anni in caso di collocamento in un istituto chiuso ai sensi
 dell’articolo 15 capoverso 2 della legge federale del 20 giugno
-2003387 sul diritto penale minorile.388
-
-385
-
-Introdotta dall’art. 44 n. 1 del diritto penale minorile del 20 giu. 2003, in vigore dal
-1° gen. 2007 (RU 2006 3545; FF 1999 1669).
-386 RS 311.1
-387 RS 311.1
-388 Nuovo testo giusta il n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
-di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
-
-145
-
-311.0
-
-Codice penale svizzero
+2003389 sul diritto penale minorile.390
 
 4bis Le condanne unicamente a un trattamento ambulatoriale ai sensi
-dell’articolo 63 sono eliminate d’ufficio dopo dieci anni.389
+dell’articolo 63 sono eliminate d’ufficio dopo dieci anni.391
 4ter Le condanne unicamente a una misura secondo gli articoli 66–67b
 o gli articoli 48, 50 e 50a del Codice penale militare del 13 giugno
-1927390, nella versione del 21 marzo 2003391, sono eliminate d’ufficio
-dopo dieci anni.392
+1927392, nella versione del 21 marzo 2003393, sono eliminate d’ufficio
+dopo dieci anni.394
 5 I termini di cui al capoverso 4 sono protratti della durata di una pena
 
 residua.
@@ -9642,7 +9658,7 @@ b.
 
 in caso di condanne secondo i capoversi 4 e 4bis, dal giorno
 della soppressione della misura o della liberazione definitiva
-dalla misura.393
+dalla misura.395
 
 7 Le iscrizioni eliminate non devono poter essere ricostruite. La sen-
 
@@ -9658,6 +9674,32 @@ consultazione
 concernono.
 2 Non si rilasciano copie.
 
+389
+390
+391
+392
+393
+394
+395
+
+146
+
+RS 311.1
+Nuovo testo giusta il n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
+di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
+Introdotto dal n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
+di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
+RS 321.0
+RU 2006 3389
+Introdotto dal n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
+di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
+Nuovo testo giusta il n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
+di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
+
+Codice penale svizzero
+
+311.0
+
 Art. 371
 Estratti del
 casellario
@@ -9667,36 +9709,11 @@ privati
 1 Ognuno può chiedere al Casellario giudiziale centrale svizzero un
 
 estratto scritto delle iscrizioni che lo concernono. Nell’estratto figurano le sentenze pronunciate per crimini e delitti; le condanne per contravvenzioni vi figurano soltanto se è stata pronunciata un’interdizione
-dall’esercizio di una professione secondo l’articolo 67.394
+dall’esercizio di una professione secondo l’articolo 67.396
 2 Le sentenze pronunciate per reati commessi nell’adolescenza sono
 
 riportate nell’estratto soltanto se vi figurano anche altri reati per i quali
 l’interessato è stato condannato in età adulta.
-
-389
-390
-391
-392
-393
-394
-
-146
-
-Introdotto dal n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
-di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
-RS 321.0
-RU 2006 3389
-Introdotto dal n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
-di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
-Nuovo testo giusta il n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
-di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
-Nuovo testo giusta il n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
-di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
-
-Codice penale svizzero
-
-311.0
-
 3 Le
 
 sentenze che contengono una pena non vengono riportate
@@ -9704,7 +9721,7 @@ nell’estratto se sono trascorsi due terzi della durata determinante per
 l’eliminazione secondo l’articolo 369.
 
 3bis Le sentenze che contengono una pena con la condizionale, totale o
-parziale, non vengono riportate nell’estratto se il condannato ha superato con successo il periodo di prova.395
+parziale, non vengono riportate nell’estratto se il condannato ha superato con successo il periodo di prova.397
 4 Le condanne a una pena cumulata con una misura o a una misura
 
 soltanto non vengono riportate nell’estratto se è trascorsa la metà della
@@ -9734,10 +9751,25 @@ parificate alle sentenze le decisioni in materia penale delle
 autorità di polizia o di altre autorità competenti ed i decreti delle
 autorità di accusa.
 
-3 I Cantoni garantiscono un’esecuzione uniforme delle sanzioni pena-
+396
 
-li.396
+Nuovo testo giusta il n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
+di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
+397 Introdotto dal n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
+di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
+
+147
+
+311.0
+
+Codice penale svizzero
+
+3I
+
+Cantoni garantiscono un’esecuzione uniforme delle sanzioni
+penali.398
 Art. 373
+
 2. Pene
 pecuniarie,
 multe, spese e
@@ -9748,26 +9780,12 @@ Le decisioni passate in giudicato e pronunciate in applicazione del
 diritto penale federale o cantonale sono esecutive in tutta la Svizzera
 per quanto concerne le pene pecuniarie, le multe, le spese e le confische.
 
-395
-
-Introdotto dal n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
-di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
-396 Introdotto dal n. II 2 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-
-147
-
-311.0
-
-Codice penale svizzero
-
-Art. 374
 Diritto di
 disposizione
 
 1 I Cantoni dispongono circa il ricavo delle pene pecuniarie, delle
 
+Art. 374
 multe e delle confische pronunciate in applicazione del presente
 Codice.
 2 Nelle cause giudicate dalla Corte penale del Tribunale penale fede-
@@ -9778,8 +9796,8 @@ rale dispone invece la Confederazione.
 salvo l’impiego a favore del danneggiato secondo l’arti-
 
 colo 73.
-4 Sono salve le disposizioni della legge federale del 19 marzo 2004397
-sulla ripartizione dei valori patrimoniali confiscati.398
+4 Sono salve le disposizioni della legge federale del 19 marzo 2004399
+sulla ripartizione dei valori patrimoniali confiscati.400
 
 Art. 375
 3. Lavoro di
@@ -9807,6 +9825,21 @@ questo compito ad associazioni private.
 
 2 L’assistenza è prestata di regola dal Cantone di domicilio dell’assistito.
 
+398
+
+Introdotto dal n. II 2 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
+1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+399 RS 312.4
+400 Introdotto dal n. 1 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
+patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
+
+148
+
+311.0
+
+Codice penale svizzero
+
 Art. 377
 5. Penitenziari e 1 I Cantoni istituiscono e gestiscono i penitenziari e i reparti di peniistituzioni.
 tenziario per detenuti che scontano la pena in regime chiuso e aperto,
@@ -9817,12 +9850,6 @@ istituirli e gestirli
 2 Possono inoltre gestire reparti per speciali gruppi di detenuti, in
 
 particolare per:
-
-397
-398
-
-148
-
 a.
 
 donne;
@@ -9835,14 +9862,6 @@ c.
 
 detenuti che devono espiare pene di assai lunga o assai breve
 durata;
-
-RS 312.4
-Introdotto dal n. 1 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
-patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
-
-311.0
-
-Codice penale svizzero
 
 d.
 
@@ -9891,6 +9910,11 @@ esecuzione:
 a.
 
 mediante compensazione con il lavoro da lui prestato nell’ambito dell’esecuzione di pene e misure;
+149
+
+311.0
+
+Codice penale svizzero
 
 b.
 
@@ -9906,13 +9930,7 @@ tramite di un’attività nell’ambito della semiprigionia, del lavoro esterno 
 
 spese da parte dei condannati.
 
-149
-
-311.0
-
-Codice penale svizzero
-
-Titolo settimo a:399
+Titolo settimo a:401
 Responsabilità in caso di soppressione dell’internamento a
 vita
 Art. 380a
@@ -9924,16 +9942,18 @@ ne risulta è assunta dall’ente pubblico competente.
 2 Al diritto di regresso contro l’autore e alla prescrizione dell’azione di
 
 risarcimento del danno o di riparazione si applicano le disposizioni del
-Codice delle obbligazioni400 in materia di atti illeciti.
+Codice delle obbligazioni402 in materia di atti illeciti.
 3 Al diritto di regresso contro i membri dell’autorità disponente si
 
-applica il diritto cantonale o la legge del 14 marzo 1958401 sulla
+applica il diritto cantonale o la legge del 14 marzo 1958403 sulla
 responsabilità.
 
 Titolo ottavo: Della grazia, dell’amnistia e della revisione
 Art. 381
 1. Grazia.
 Competenza
+
+401
 
 Per le sentenze pronunciate in applicazione del presente Codice o di
 altre leggi federali, il diritto di grazia spetta:
@@ -9947,26 +9967,10 @@ b.
 all’autorità competente dei Cantoni, nelle cause giudicate dalle
 autorità cantonali.
 
-Art. 382
-Domanda
-di grazia
-
-1 La domanda di grazia può essere presentata dal condannato, dal suo
-rappresentante legale e, col consenso del condannato, dal difensore,
-dal coniuge o dal partner registrato.402
-2 Per crimini o delitti politici e per reati connessi con un crimine o un
-
-delitto politico, il Consiglio federale od il governo cantonale può
-inoltre promuovere d’ufficio la procedura per la grazia.
-
-399
-
 Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali
 estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961; FF 2006 807).
-400 RS 220
-401 RS 170.32
-402 Nuovo testo giusta il n. 18 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+402 RS 220
+403 RS 170.32
 
 150
 
@@ -9974,6 +9978,17 @@ Codice penale svizzero
 
 311.0
 
+Art. 382
+Domanda
+di grazia
+
+1 La domanda di grazia può essere presentata dal condannato, dal suo
+rappresentante legale e, col consenso del condannato, dal difensore,
+dal coniuge o dal partner registrato.404
+2 Per crimini o delitti politici e per reati connessi con un crimine o un
+
+delitto politico, il Consiglio federale od il governo cantonale può
+inoltre promuovere d’ufficio la procedura per la grazia.
 3 L’autorità che pronuncia sulla grazia può decidere che una domanda
 
 respinta non deve essere ripresentata prima che sia trascorso un termine determinato.
@@ -10006,7 +10021,7 @@ rilevanti che non erano noti al tribunale nel primo processo.
 Titolo nono:
 Misure preventive, disposizioni completive e disposizioni
 generali transitorie
-Art. 386403
+Art. 386405
 1. Misure
 preventive
 
@@ -10014,16 +10029,12 @@ preventive
 
 zione o altre misure intese a evitare i reati e a prevenire la criminalità.
 2 Può sostenere progetti che perseguono gli obiettivi del capoverso 1.
-3 Può partecipare a organizzazioni che eseguono misure ai sensi del
 
-capoverso 1 oppure istituire e sostenere simili organizzazioni.
-4 Il Consiglio federale disciplina il contenuto, gli obiettivi e il genere
+404
 
-delle misure preventive.
-
-403
-
-In vigore dal 1° gen. 2006 giusta l’O del 2 dic. 2005 (RU 2005 5723).
+Nuovo testo giusta il n. 18 dell’all. alla L del 18 giu. 2004 sull’unione domestica
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+405 In vigore dal 1° gen. 2006 giusta l’O del 2 dic. 2005 (RU 2005 5723).
 
 151
 
@@ -10031,6 +10042,12 @@ In vigore dal 1° gen. 2006 giusta l’O del 2 dic. 2005 (RU 2005 5723).
 
 Codice penale svizzero
 
+3 Può partecipare a organizzazioni che eseguono misure ai sensi del
+
+capoverso 1 oppure istituire e sostenere simili organizzazioni.
+4 Il Consiglio federale disciplina il contenuto, gli obiettivi e il genere
+
+delle misure preventive.
 Art. 387
 2. Disposizioni
 completive del
@@ -10069,7 +10086,7 @@ la retribuzione del lavoro del detenuto secondo l’articolo 83.
 
 l’idoneità alla terapia dei criminali internati a vita (art. 64c cpv. 1), il
 Consiglio federale emana le disposizioni necessarie concernenti la
-scelta dei membri e la loro retribuzione, nonché la procedura e l’organizzazione interna. 404
+scelta dei membri e la loro retribuzione, nonché la procedura e l’organizzazione interna.406
 2 Il Consiglio federale, su proposta dell’autorità cantonale competente,
 
 può emanare disposizioni speciali circa la separazione degli stabilimenti del Cantone Ticino.
@@ -10081,6 +10098,11 @@ protezione dei dati.
 4 Il Consiglio federale può, in via sperimentale e per un tempo deter-
 
 minato:
+
+406
+
+152
+
 a.
 
 introdurre o permettere nuove pene e misure nonché nuove
@@ -10093,17 +10115,6 @@ disporre o permettere che l’esecuzione di pene detentive sia
 affidata a stabilimenti gestiti da privati e rispondenti alle esigenze del presente Codice in materia di esecuzione delle pene
 (art. 74–85, 91 e 92). Questi stabilimenti sottostanno alla vigilanza dei Cantoni.
 
-5 Le
-
-disposizioni cantonali d’attuazione per la sperimentazione di
-nuove sanzioni e forme d’esecuzione e per l’esecuzione delle pene
-sotto gestione privata (cpv. 4) sottostanno all’approvazione della
-Confederazione.
-
-404
-
-152
-
 Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali
 estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961; FF 2006 807).
 
@@ -10111,7 +10122,14 @@ Codice penale svizzero
 
 311.0
 
+5 Le
+
+disposizioni cantonali d’attuazione per la sperimentazione di
+nuove sanzioni e forme d’esecuzione e per l’esecuzione delle pene
+sotto gestione privata (cpv. 4) sottostanno all’approvazione della
+Confederazione.
 Art. 388
+
 3. Disposizioni
 transitorie
 generali.
@@ -10168,12 +10186,6 @@ d’applicazione
 
 I Cantoni comunicano alla Confederazione le necessarie disposizioni
 di applicazione del presente Codice.
-Art. 392
-
-5. Entrata
-in vigore
-
-Il presente Codice entra in vigore il 1° gennaio 1942.
 
 153
 
@@ -10181,8 +10193,14 @@ Il presente Codice entra in vigore il 1° gennaio 1942.
 
 Codice penale svizzero
 
-Disposizioni finali della modifica del 18 marzo 1971405
-Disposizioni finali della modifica del 13 dicembre 2002406
+Art. 392
+5. Entrata
+in vigore
+
+Il presente Codice entra in vigore il 1° gennaio 1942.
+
+Disposizioni finali della modifica del 18 marzo 1971407
+Disposizioni finali della modifica del 13 dicembre 2002408
 1. Esecuzione delle pene
 1 L’articolo 46 è applicabile alla revoca della sospensione condizio-
 
@@ -10192,47 +10210,38 @@ invece della pena detentiva, pronunciare una pena pecuniaria (art. 34–
 2 Le seguenti pene accessorie, pronunciate secondo il diritto anteriore,
 
 sono soppresse con l’entrata in vigore del nuovo diritto: incapacità ad
-esercitare una carica o un ufficio (ex art. 51407), privazione della
-potestà dei genitori e della tutela (ex art. 53408), espulsione in base a
-una sentenza penale (ex art. 55409) e divieto di frequentare osterie (ex
-art. 56410).
+esercitare una carica o un ufficio (ex art. 51409), privazione della
+potestà dei genitori e della tutela (ex art. 53410), espulsione in base a
+una sentenza penale (ex art. 55411) e divieto di frequentare osterie (ex
+art. 56412).
 3 Le disposizioni del nuovo diritto concernenti l’esecuzione delle pene
 detentive (art. 74–85, 91 e 92) nonché l’assistenza riabilitativa, le
 norme di condotta e l’assistenza sociale volontaria (art. 93–96) sono
 applicabili anche a chi è stato condannato secondo il diritto anteriore.
 
-2.411 Misure: decisione e esecuzione
+2.413 Misure: decisione e esecuzione
 1 Le disposizioni del nuovo diritto in materia di misure (art. 56–65) e
 
 di esecuzione delle misure (art. 90) si applicano anche quando il fatto
 è stato commesso o l’autore condannato prima dell’entrata in vigore
 del nuovo diritto. Tuttavia:
+a.
 
-405
-
-406
 407
+
 408
 409
 410
 411
 412
+413
 
 154
-
-a.
 
 il giudice può ordinare l’internamento a posteriori secondo
 l’articolo 65 capoverso 2 soltanto se l’internamento avrebbe
 potuto essere ordinato anche sulla base degli articoli 42 o 43
 numero 1 secondo comma del diritto anteriore;
-
-b.
-
-il collocamento di giovani adulti in una casa d’educazione al
-lavoro (art. 100bis nel tenore del 18 mar. 1971412) e le misure
-pronunciate nei loro confronti (art. 61) non possono protrarsi
-al di là dei quattro anni.
 
 DF del 18 mar. 1971 (RS 1971 777 808; FF 1965 I 474) e per gli art. 49 n. 4 cpv. 2, 82–
 99, 370, 372, 373, 379 n. 1 cpv. 2, 385 e 391 (RU 1973 1840). Abrogate dal n. IV della
@@ -10244,11 +10253,17 @@ RU 1951 1
 CS 3 187
 Nuovo testo giusta il n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
 di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
-RU 1971 777
 
 311.0
 
 Codice penale svizzero
+
+b.
+
+il collocamento di giovani adulti in una casa d’educazione al
+lavoro (art. 100bis nel tenore del 18 mar. 1971414) e le misure
+pronunciate nei loro confronti (art. 61) non possono protrarsi
+al di là dei quattro anni.
 
 2 Al più tardi dodici mesi dopo l’entrata in vigore del nuovo diritto, il
 
@@ -10265,7 +10280,7 @@ al diritto anteriore.
 l’autorità competente elimina d’ufficio le iscrizioni concernenti:
 a.
 
-le misure educative (art. 91 nel tenore del 18 mar. 1971413),
+le misure educative (art. 91 nel tenore del 18 mar. 1971415),
 eccetto quelle ordinate in virtù dell’articolo 91 numero 2 nel
 tenore del 18 marzo 1971;
 
@@ -10276,23 +10291,25 @@ il trattamento speciale (art. 92 nel tenore del 18 mar. 1971);
 c.
 
 l’obbligo di prestare un lavoro (art. 95 nel tenore del 18 mar.
-1971).414
+1971).416
 
 3 Le iscrizioni cancellate secondo il diritto previgente non figurano più
 
-su estratti del casellario giudiziale rilasciati a privati.415
+su estratti del casellario giudiziale rilasciati a privati.417
 4. Istituzioni per l’esecuzione delle misure
 Al più tardi dieci anni dopo l’entrata in vigore del nuovo diritto i
 Cantoni istituiscono le istituzioni per l’esecuzione delle misure di cui
 agli articoli 59 capoverso 3 e 64 capoverso 3.
 
-413
 414
+415
+416
 
+RU 1971 777
 RU 1971 777
 Nuovo testo giusta il n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
 di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
-415 Introdotto dal n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
+417 Introdotto dal n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e
 di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
 
 155
