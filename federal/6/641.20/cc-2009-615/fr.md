@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Loi fédérale du 12 juin 2009 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA)"
 short: "LTVA"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20120101-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ régissant la taxe sur la valeur ajoutée
 641.20
 
 (Loi sur la TVA, LTVA)
-du 12 juin 2009 (Etat le 1er janvier 2012)
+du 12 juin 2009 (Etat le 1er octobre 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 130 de la Constitution (Cst.)1,
@@ -617,10 +617,9 @@ d’empaquetage sont imposées comme la prestation principale.
 9
 
 641.20
+Art. 20
 
 Impôts
-
-Art. 20
 
 Attribution des prestations
 
@@ -688,7 +687,9 @@ la livraison d’organes humains par des institutions médicales reconnues ou
 des hôpitaux, ainsi que la livraison de sang humain complet par les titulaires
 de l’autorisation exigée à cette fin;
 
-RS 783.0
+[RO 1997 2452, 2000 2355 annexe ch. 23, 2003 4297, 2006 2197 annexe ch. 85,
+2007 5645. RO 2012 4993 annexe ch. I]. Voir actuellement (RO 2012 4993): l’art. 18 de
+la LF sur la poste du 17 déc. 2010 (RS 783.0).
 
 Loi sur la TVA
 
