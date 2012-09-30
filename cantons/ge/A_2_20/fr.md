@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20"
 title: "Loi sur les commissions officielles"
 lang: "fr"
-version: "2012-02-29"
-source: "https://www.lexfind.ch/tolv/169529/fr"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/169530/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30862"
 format: "pdf"
 ---
@@ -161,6 +161,12 @@ Modification du 23 septembre 2011
 Modification du 24 février 2012
 
 5 Le délai visé à l’alinéa 4 est prorogé à l’entrée en vigueur de la loi 10679, mais au plus tard au 30 septembre 2012. (5)
+Modification du 13 septembre 2012
+
+6 Les organes des entités dont le mandat a été prorogé en application des alinéas 3 à 5 sont renouvelés. Le mandat issu de ce renouvellement dure du 1 er octobre 2012 au 31 mai
+2014. Le mandat du conseil de la Fondation genevoise pour l'animation socioculturelle (FASe) et du conseil de la Fondation en faveur de la formation professionnelle et continue dure
+jusqu'au 31 mai 2014.(6)
+7 L'alinéa 6 prime toute disposition légale contraire. (6)
 
 RSG
 
@@ -183,12 +189,14 @@ Entrée en vigueur
 27.05.2011
 23.09.2011
 24.02.2012
+13.09.2012
 
 31.08.2010
 01.01.2011
 27.09.2011
 22.11.2011
 29.02.2012
+01.10.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (14/4)
@@ -196,3 +204,4 @@ Modifications :
 3. n.t. : 8/1a, 11/5
 4. n. : 23/4
 5. n. : 23/5
+6. n. : 23/6, 23/7
