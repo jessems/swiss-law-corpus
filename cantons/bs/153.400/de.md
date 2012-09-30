@@ -1,164 +1,124 @@
 ---
 jurisdiction: "BS"
 number: "153.400"
-title: "Verordnung betreffend das Gleichstellungsbüro und den Frauenrat Basel-Stadt"
+title: "Verordnung betreffend die Abteilung Gleichstellung von Frauen und Männern und die Gleichstellungskommission Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/11479/de"
+version: "2012-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.400/versions/3982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2978"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gleichstellungsbüro Basel-Stadt: V
-
 153.400
 
-Verordnung betreffend das Gleichstellungsbüro
-und den Frauenrat Basel-Stadt1)
-Vom 11. Juni 1991
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 29 Abs. 1
-des Organisationsgesetzes2), beschliesst:
+Verordnung betreffend die Abteilung Gleichstellung von Frauen und Männern und die Gleichstellungskommission Basel-Stadt
 
-i. ingress und organisation
-§ 1.3)
-1. Zur Verwirklichung der Gleichstellung von Frau und Mann im Sinne
-von Art. 8 Abs. 3 der Bundesverfassung und § 9 der Kantonsverfassung wird ein Büro für Gleichstellung von Frau und Mann BaselStadt (Gleichstellungsbüro Basel-Stadt) als Fachstelle für Gleichstellungsfragen geschaffen.
-2. Es ist eine Abteilung des Präsidialdepartements. Im Rahmen der regierungsrätlichen Weisungsbefugnis arbeitet es fachlich selbständig.
-3. Die Beauftragten des Gleichstellungsbüros werden vom Regierungsrat nach Anhörung der Frauenkommission (§§ 5 und 6) gewählt.
+Vom 25. September 2012 (Stand 1. Oktober 2012)
 
-ii. aufgaben
-§ 2.
-1. Das Gleichstellungsbüro setzt sich für die tatsächliche Gleichstellung von Frau und Mann in allen Lebensbereichen ein.
-2. Es hat namentlich folgende Aufgaben:
-a) Es erarbeitet zuhanden des Regierungsrates Vorschläge zur
-Durchsetzung der Gleichstellung von Frau und Mann und beantragt ihm entsprechende Erlasse und Massnahmen.
-b) Es überprüft kantonale Erlasse und Massnahmen auf ihre Vereinbarkeit mit Art. 8 Abs. 3 der Bundesverfassung und § 9 der Kantonsverfassung. Zu diesem Zwecke wird es von den Departementen über alle Sachgeschäfte, Gesetzes- und Verordnungsvorlagen,
-die gleichstellungsrelevant und in Ausarbeitung sind, informiert.4)
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1)
+gestützt auf §§ 22 und 23 des Einführungsgesetzes zum Bundesgesetz über die Gleichstellung von Frau und Mann (EG GlG) vom 26. Juni 1996[^1],
 
-Titel in der Fassung des RRB vom 23. 1. 1996 (wirksam seit 1. 1. 1996, publiziert
-am 13. 3. 1996).
-SG 153.100.
-3)
-§ 1 Ziff. 1 und 2 in der Fassung von § 3 Ziff. 8 der ZuständigkeitsV vom 9. 12.
-2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-4)
-§ 2 Ziff. 2 lit. b in der Fassung von § 3 Ziff. 8 der ZuständigkeitsV vom 9. 12.
-2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-2)
+beschliesst:
 
-1
-1. 1. 2009 81
+# I. Ingress und Organisation
 
-153.400
+###### § 1
 
-Regierung und Verwaltung
+<sup>1</sup> Zur Verwirklichung der Gleichstellung von Frauen und Männern im Sinne von Art. 8 Abs. 3 der Bundesverfassung und § 9 der Kantonsverfassung wird eine Fachstelle für Gleichstellungsfragen geschaffen.
 
-c) Es berät Regierung und Behörden in gleichstellungsrelevanten
-Fragen, erarbeitet entsprechende Stellungnahmen und Projekte
-und legt namentlich Massnahmenprogramme zur beruflichen Förderung von Frauen innerhalb der Verwaltung vor.
-d) Es berät Private und Institutionen ausserhalb der Verwaltung in
-gleichstellungsrelevanten Fragen, vermittelt und stellt insbesondere im Kontakt mit privaten Arbeitgebenden seine Sachkompetenz zur Erarbeitung zweckdienlicher Gleichstellungsmassnahmen, namentlich Förderungsprogramme für Frauen, zur Verfügung.
-e) Es leistet die ihm sachdienlich erscheinende Öffentlichkeitsarbeit.
-f) Stellt es im öffentlichen oder privaten Bereich die Gleichstellung
-hindernde Praktiken fest, so vermittelt es und sucht auf geeignetem Wege für Abhilfe.
-g) Im Gerichts- und Verwaltungsverfahren steht es zur Erstellung
-von Expertisen zur Verfügung.
+<sup>2</sup> Sie ist eine Abteilung des Präsidialdepartements (Abteilung Gleichstellung von Frauen und Männern). Im Rahmen der regierungsrätlichen Weisungsbefugnis arbeitet sie fachlich selbständig.
 
-iii. arbeitsmittel und finanzen
-§ 3.
-1. Zur Erfüllung seiner Aufgaben stützt sich das Gleichstellungsbüro
-unter anderem auf die von ihm zu erstellende und fortzuführende
-Dokumentation über gleichstellungsrelevante Daten. Es kann unter
-Beachtung von § 4 ihm sachdienlich erscheinende Untersuchungen
-und Gutachten in Auftrag geben.
-2. Das Gleichstellungsbüro ist befugt, unter Einhaltung des Dienstweges, von allen Verwaltungsstellen und regierungsrätlichen Kommissionen die sachdienlichen und rechtlich möglichen Auskünfte und
-die ihm nicht vorliegenden Akten zu verlangen.5)
-3. Es kann beantragen, Einsitz in Kommissionen zu nehmen.
-4. Es arbeitet mit anderen bestehenden Frauenstellen, mit Frauenorganisationen und der Frauenkommission zusammen und baut Arbeitskontakte zwischen den Mitarbeiterinnen der öffentlichen Verwaltung auf. Es koordiniert, unterstützt und nutzt die bestehenden
-Organisationsstrukturen sowie Institutionen im jeweiligen Sachbereich.
-§ 4. Zur Erfüllung seiner Aufgaben verfügt das Gleichstellungsbüro
-über ein eigenes Budget. Dieses ist Bestandteil des allgemeinen Staatsbudgets und beinhaltet insbesondere die laufenden Ausgaben wie Personal-, Sach- und Dokumentationskosten.
+<sup>3</sup> Die Leitung der Abteilung Gleichstellung von Frauen und Männern wird vom Regierungsrat nach Anhörung der Gleichstellungskommission (§§ 5 und 6) gewählt.
 
-5)
+# II. Aufgaben
 
-2
+###### § 2
 
-§ 3 Ziff. 2 in der Fassung des RRB vom 23. 1. 1996 (wirksam seit 1. 1. 1996, publiziert am 13. 3. 1996).
+<sup>1</sup> Die Abteilung Gleichstellung von Frauen und Männern setzt sich für die tatsächliche Gleichstellung von Frauen und Männern in allen Lebensbereichen ein.
 
-Gleichstellungsbüro Basel-Stadt: V
+<sup>2</sup> Sie hat namentlich folgende Aufgaben:
 
-153.400
+- a) Sie entwickelt Massnahmen und Projekte zur Förderung der tatsächlichen Gleichstellung von Frauen und Männern im Kanton Basel-Stadt und erarbeitet Vorschläge zuhanden des Regierungsrates und beantragt ihm entsprechende Erlasse.
+- b) Sie überprüft kantonale Erlasse und Massnahmen auf ihre Vereinbarkeit mit Art. 8 Abs. 3 der Bundesverfassung und § 9 der Kantonsverfassung. Zu diesem Zwecke wird sie von den Departementen über alle Sachgeschäfte, Gesetzes- und Verordnungsvorlagen, die gleichstellungsrelevant und in Ausarbeitung sind, informiert.
+- c) Sie fördert den Miteinbezug der Gleichstellungsperspektive in alle Politikbereiche der Verwaltung und unterstützt die zuständigen Stellen bei der Vorbereitung und Umsetzung von gleichstellungsrelevanten Massnahmen, Projekten und Erlassen.
+- d) Sie berät Private und Institutionen ausserhalb der Verwaltung in gleichstellungsrelevanten Fragen, vermittelt und stellt insbesondere im Kontakt mit privaten Arbeitgebenden ihre Sachkompetenz zur Erarbeitung zweckdienlicher Gleichstellungsmassnahmen zur Verfügung.
+- e) Sie leistet die ihr sachdienlich erscheinende Öffentlichkeitsarbeit.
+- f) Stellt sie im öffentlichen oder privaten Bereich die Gleichstellung hindernde Praktiken fest, so vermittelt sie und versucht auf geeignetem Wege Abhilfe zu schaffen.
+- g) Im Gerichts- und Verwaltungsverfahren steht sie zur Erstellung von Expertisen zur Verfügung.
 
-iv. frauenrat6)
-Zielsetzung7)
-§ 5.7) Zum Voranbringen der tatsächlichen Chancengleichheit von
-Frau und Mann in allen Lebensbereichen setzt der Regierungsrat den
-Frauenrat Basel-Stadt ein.
-Aufgaben8)
-§ 6.8) Der Frauenrat steht dem kantonalen Gleichstellungsbüro bei
-dessen Aufgabenerfüllung mit seinem Fachwissen zur Seite.
-2
-Er greift gleichstellungsrelevante Anliegen auf.
-3
-Er fördert private Aktivitäten im Bereich der Chancengleichheit von
-Frau und Mann.
-4
-Er leistet Öffentlichkeitsarbeit zur Sensibilisierung in Gleichstellungsfragen.
-5
-Der Frauenrat kann Publikationen erstellen, Informationsveranstaltungen durchführen und Expertisen in Auftrag geben. Er koordiniert
-sich dabei mit dem kantonalen Gleichstellungsbüro.
-Organisation9)
-§ 7.9) Der Frauenrat konstituiert sich selbst.
-Wahl und Kooptation10)
-§ 8.10) Der Regierungsrat wählt die 18 Mitglieder des Frauenrates
-sowie 9 Ersatzmitglieder, aus denen sich der Frauenrat im Falle des vorzeitigen Ausscheidens eines Mitgliedes durch Kooptation selbständig
-ergänzt. Bei der Zusammensetzung wird darauf geachtet, dass sich die
-Mitglieder hinsichtlich beruflicher Fachausrichtung ergänzen und über
-Sachkompetenz in Gleichstellungsfragen verfügen. Die jeweiligen Ergänzungen des Frauenrates durch Kooptation werden dem Regierungsrat zur Kenntnis gebracht.
-2
-Vor jeder neuen Amtsperiode werden die Sitze des Frauenrates öffentlich ausgeschrieben.
+# III. Arbeitsmittel und Finanzen
 
-6)
+###### § 3
 
-Titel IV. und §§ 5 und 6 samt Titel in der Fassung des RRB vom 23. 1. 1996
-(wirksam seit 1. 1. 1996, publiziert am 13. 3. 1996).
-7)
-§ 5 samt Titel: Siehe Fussnote 6.
-8)
-§ 6 samt Titel: Siehe Fussnote 6.
-9)
-§§ 7, 9 und 10 samt Titel in der Fassung des RRB vom 23. 1. 1996 (wirksam seit
-1. 1. 1996, publiziert am 13. 3. 1996).
-10)
-§ 8: Titel und Abs. 1 in der Fassung des RRB vom 10. 2. 2004 (wirksam seit 1. 7.
-2005); Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Die
-Wahl für die Amtsperiode 2005–2009 erfolgt bereits nach der geänderten Bestimmung; Abs. 2 in der Fassung des RRB vom 23. 1. 1996 (wirksam seit 13. 3.
-1996).
+<sup>1</sup> Zur Erfüllung ihrer Aufgaben stützt sich die Abteilung Gleichstellung von Frauen und Männern unter anderem auf die von ihr zu erstellende und fortzuführende Dokumentation über gleichstellungsrelevante Daten. Sie kann unter Beachtung von § 4 ihr sachdienlich erscheinende Untersuchungen und Gutachten in Auftrag geben.
 
-3
-1. 1. 2009 81
+<sup>2</sup> Die Abteilung Gleichstellung von Frauen und Männern ist befugt, unter Einhaltung des Dienstweges, von allen Verwaltungsstellen und regierungsrätlichen Kommissionen die sachdienlichen und rechtlich möglichen Auskünfte und die ihr nicht vorliegenden Akten zu verlangen.
 
-153.400
+<sup>3</sup> Sie kann beantragen, Einsitz in Kommissionen zu nehmen.
 
-Regierung und Verwaltung
+<sup>4</sup> Sie arbeitet mit anderen Fachstellen für Gleichstellungsfragen, Gleichstellungsorganisationen und der kantonalen Gleichstellungskommission zusammen. Sie koordiniert, unterstützt und nutzt die bestehenden Organisationsstrukturen sowie Institutionen im jeweiligen Sachbereich.
 
-Administrative Angliederung11)
-§ 9.11) Der Frauenrat ist administrativ dem Gleichstellungsbüro angegliedert.
-2
-Die Sekretariatsarbeiten des Frauenrates werden durch das Sekretariat des Gleichstellungsbüros erledigt.
-Zusammenarbeit mit dem Gleichstellungsbüro12)
-§ 10.12) Frauenrat und Gleichstellungsbüro unterstützen einander gegenseitig bei der Erfüllung ihrer Aufgabe.
-2
-Die Leitung des Gleichstellungsbüros nimmt mit beratender Stimme
-an den Sitzungen des Frauenrates teil.
-Diese Verordnung ist zu publizieren; sie wird am 1. Juli 1991 wirksam.
+###### § 4
 
-11)
-12)
+<sup>1</sup> Zur Erfüllung ihrer Aufgaben verfügt die Abteilung Gleichstellung von Frauen und Männern über ein eigenes Budget. Dieses ist Bestandteil des allgemeinen Staatsbudgets und beinhaltet insbesondere die laufenden Ausgaben wie Personal- und Sachkosten.
 
-4
+# IV. Gleichstellungskommission
 
-§ 9 samt Titel: Siehe Fussnote 9.
-§ 10 samt Titel: Siehe Fussnote 9.
+###### § 5 Zielsetzung
+
+<sup>1</sup> Zum Voranbringen der tatsächlichen Chancengleichheit von Frauen und Männern in allen Lebensbereichen setzt der Regierungsrat die Gleichstellungskommission Basel-Stadt ein.
+
+###### § 6 Aufgaben
+
+<sup>1</sup> Die Gleichstellungskommission steht der Abteilung Gleichstellung von Frauen und Männern bei deren Aufgabenerfüllung mit ihrem Fachwissen zur Seite.
+
+<sup>2</sup> Sie greift gleichstellungsrelevante Anliegen auf.
+
+<sup>3</sup> Sie fördert private Aktivitäten im Bereich der Chancengleichheit von Frauen und Männern.
+
+<sup>4</sup> Sie leistet Öffentlichkeitsarbeit zur Sensibilisierung in Gleichstellungsfragen.
+
+<sup>5</sup> Die Gleichstellungskommission kann Publikationen erstellen, Informationsveranstaltungen durchführen und Expertisen in Auftrag geben. Sie koordiniert sich dabei mit der Abteilung Gleichstellung von Frauen und Männern.
+
+###### § 7 Organisation
+
+<sup>1</sup> Die Gleichstellungskommission konstituiert sich selbst.
+
+###### § 8 Wahl und Kooptation
+
+<sup>1</sup> Der Regierungsrat wählt die 18 Mitglieder der Gleichstellungskommission sowie 9 Ersatzmitglieder, aus denen sich die Gleichstellungskommission im Falle des vorzeitigen Ausscheidens eines Mitgliedes durch Kooptation selbständig ergänzt. Bei der Zusammensetzung wird darauf geachtet, dass sich die Mitglieder hinsichtlich beruflicher Fachausrichtung ergänzen und über Sachkompetenz in Gleichstellungsfragen verfügen. Die jeweiligen Ergänzungen der Gleichstellungskommission durch Kooptation werden dem Regierungsrat zur Kenntnis gebracht.
+
+<sup>2</sup> Vor jeder neuen Amtsperiode werden die Sitze der Gleichstellungskommission öffentlich ausgeschrieben.
+
+###### § 9 Administrative Angliederung
+
+<sup>1</sup> Die Gleichstellungskommission ist administrativ der Abteilung Gleichstellung von Frauen und Männern angegliedert.
+
+<sup>2</sup> Die Sekretariatsarbeiten der Gleichstellungskommission werden durch das Sekretariat der Abteilung Gleichstellung von Frauen und Männern erledigt.
+
+###### § 10 Zusammenarbeit mit der Abteilung Gleichstellung von Frauen und Männern
+
+<sup>1</sup> Gleichstellungskommission und Abteilung Gleichstellung von Frauen und Männern unterstützen einander gegenseitig bei der Erfüllung ihrer Aufgabe.
+
+<sup>2</sup> Die Leitung der Abteilung Gleichstellung von Frauen und Männern nimmt mit beratender Stimme an den Sitzungen der Gleichstellungskommission teil.
+
+Schlussbestimmung
+
+Diese Verordnung ist zu publizieren. Sie wird am 1. Oktober 2012 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung betreffend das Gleichstellungsbüro und den Frauenrat Basel-Stadt vom 11. Juni 1991 aufgehoben.
+
+KB 29.09.2012
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.09.2012 | 01.10.2012 | Erlass | Erstfassung | KB 29.09.2012 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.09.2012 | 01.10.2012 | Erstfassung | KB 29.09.2012 |
+
+[^1]: SG 140.100.
