@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/182.10-067.html"
+version: "2012-10-01"
+source: "https://zh.odat.ch/cc/182.10-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -630,7 +630,7 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 |---|---|
 | Adliswil | Adliswil |
 | Affoltern a. A. | Aeugst a. A., Affoltern a. A., Hedingen, Obfelden, Ottenbach |
-| Andelfingen | Adlikon, Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Humlikon, Kleinandelfingen, Laufen-Uhwiesen Marthalen, Oberstammheim, Ossingen, Trüllikon, Truttikon, Unterstammheim, Waltalingen |
+| Andelfingen-Feuerthalen<sup>[^10]</sup> | Adlikon, Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Humlikon, Kleinandelfingen, Laufen-Uhwiesen Marthalen, Oberstammheim, Ossingen, Trüllikon, Truttikon, Unterstammheim, Waltalingen |
 | Bauma | Bäretswil, Bauma, Fischenthal, Sternenberg |
 | Birmensdorf | Aesch, Birmensdorf, Uitikon |
 | Bonstetten | Bonstetten, Stallikon, Wettswil a. A. |
@@ -682,7 +682,7 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Winterthur | Winterthur |
 | Zell | Kyburg, Schlatt, Weisslingen, Zell |
 
-| Zollikon | Zollikon, Zumikon |
+| Zollikon-Zumikon<sup>[^11]</sup> | Zollikon, Zumikon |
 |---|---|
 | Zürich-Allerheiligen | Zürich (Teile der Quartiere Affoltern, Seebach, Oerlikon und Unterstrass) |
 | Zürich-Bruder Klaus | Zürich (Teile der Quartiere Oberstrass und Unterstrass) |
@@ -717,3 +717,5 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 [^7]: LS 131.1.
 [^8]: Vom Regierungsrat genehmigt am 25. November 2009.
 [^9]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
+[^10]: Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
+[^11]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
