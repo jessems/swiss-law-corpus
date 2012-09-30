@@ -4,26 +4,25 @@ sr: "831.192.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/3442_3442_3442"
 title: "Ordonnance du 2 décembre 1996 concernant l'administration des fonds de compensation de l'assurance-vieillesse et survivants, de l'assurance-invalidité et du régime des allocations pour perte de gain (Ordonnance concernant l'administration des fonds de compensation de l'AVS, de l'AI et des APG)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3442_3442_3442/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3442_3442_3442-20110101-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3442_3442_3442/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3442_3442_3442-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 831.192.1
 Ordonnance
 concernant l’administration des fonds de compensation de
-l’assurance-vieillesse et survivants, de l’assurance-invalidité
-et du régime des allocations pour perte de gain
+l’assurance-vieillesse et survivants, de l’assuranceinvalidité et du régime des allocations pour perte de gain
 (Ordonnance concernant l’administration des fonds de compensation
 de l’AVS, de l’AI et des APG)1
-du 2 décembre 1996 (Etat le 1er janvier 2011)
+du 2 décembre 1996 (Etat le 1er octobre 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 109, al. 2, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse
 (LAVS)2,
 vu l’art. 79a de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)3,
 vu l’art. 28, al. 4, de la loi du 25 septembre 1952 sur les allocations pour perte de
-gain (LAPG)4, 5
+gain (LAPG)4,5
 arrête:
 
 Chapitre 1
@@ -34,15 +33,16 @@ Conseil d’administration
 
 Art. 1
 
-Nomination
+Nomination et composition6
 
-1 Le
+1 Le Conseil fédéral nomme, sur proposition de la Commission fédérale de l’assu-
 
-Conseil fédéral nomme, sur proposition de la Commission fédérale de
-l’assurance-vieillesse, survivants et invalidité, le Conseil d’administration commun
-pour les fonds de compensation de l’assurance-vieillesse et survivants, de
-l’assurance-invalidité et du régime des allocations pour perte de gain (Conseil
-d’administration). La durée de son mandat est de quatre ans. 6
+rance-vieillesse, survivants et invalidité, le Conseil d’administration commun pour
+les fonds de compensation de l’assurance-vieillesse et survivants, de l’assuranceinvalidité et du régime des allocations pour perte de gain (Conseil d’administration).
+Un mandat dure quatre ans; la nomination peut être renouvelée7.
+1bis Le Conseil fédéral peut résilier le mandat des membres du Conseil d’administration pour de justes motifs8.
+2 Le Conseil d’administration compte onze membres9. Le Conseil fédéral en désigne
+le président et le vice-président.
 
 RO 1996 3442
 1
@@ -58,8 +58,14 @@ RS 834.1
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5089).
 6
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5089).
+Nouvelle teneur selon le ch. I de l’O du 29 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 5055).
+7
+Nouvelle teneur selon le ch. I de l’O du 29 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 5055).
+8
+Introduit par le ch. I de l’O du 29 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 5055).
 
 1
 
@@ -67,13 +73,10 @@ Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1e
 
 Assurance-vieillesse et survivants
 
-2 Le Conseil d’administration compte onze membres.7 Le Conseil fédéral en désigne
-le président et le vice-président.
-3 Deux représentants de l’Office fédéral des assurances sociales et un représentant de
+3 Un représentant de l’Office fédéral des assurances sociales (OFAS) et un représen-
 
-l’Administration fédérale des finances prennent part avec voix consultative aux
-séances du Conseil d’administration. 8
-Art. 29
+tant de l’Administration fédérale des finances (AFF) prennent part avec voix consultative aux séances du Conseil d’administration10.
+Art. 211
 
 Tâches
 
@@ -88,7 +91,7 @@ b.
 
 au Fonds de compensation de l’assurance-invalidité (Fonds de compensation
 de l’AI; art. 79 LAI et art. 1 de la LF du 13 juin 2008 sur l’assainissement de
-l’assurance-invalidité10);
+l’assurance-invalidité12);
 
 c.
 
@@ -96,14 +99,6 @@ au Fonds de compensation du régime des allocations pour perte de gain
 (Fonds de compensation des APG; art. 28 LAPG).
 
 2 Le Conseil d’administration:
-
-7
-
-8
-9
-10
-
-2
 
 a.
 
@@ -143,43 +138,53 @@ i.
 
 établit le rapport et les comptes annuels des fonds de compensation;
 
-j.
-
-renseigne, conjointement avec l’Office fédéral des assurances sociales
-(OFAS), l’opinion publique sur la situation financière des fonds de compensation.
-
-Nouvelle teneur selon le ch. II 10 de l’O du 12 sept. 2007 concernant l’abrogation et
-l’adaptation d’ordonnances dans le cadre de la réorganisation des commissions extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5089).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5089).
-RS 831.27
-
-Administration du Fonds de compensation
-
-831.192.1
-
+j.13 renseigne, conjointement avec l’OFAS, l’opinion publique sur la situation
+financière des fonds de compensation.
 3 Il définit les objectifs, les principes, la réalisation et la surveillance du placement
 de la fortune de manière à assumer pleinement son rôle d’autorité dirigeante et à
 remplir les exigences requises en matière de sécurité, de rentabilité et de liquidité du
 portefeuille.
 
+9
+
+10
+11
+12
+13
+
+2
+
+Nouvelle teneur selon le ch. II 10 de l’O du 12 sept. 2007 concernant l’abrogation et
+l’adaptation d’ordonnances dans le cadre de la réorganisation des commissions extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
+Nouvelle teneur selon le ch. I de l’O du 29 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 5055).
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5089).
+RS 831.27
+Nouvelle teneur selon le ch. I de l’O du 29 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 5055).
+
+Administration du Fonds de compensation
+
 Art. 3
+
+831.192.1
 
 Procédure
 
 1 Le président convoque le Conseil d’administration lorsque les affaires l’exigent ou
 
 que trois membres au moins en font la demande.
-2 Le Conseil d’administration délibère valablement lorsque sept membres au moins
+2 Le
 
-sont présents.11 Les décisions sont prises à la majorité absolue. Le président vote; en
-cas d’égalité des voix, il les départage.
+Conseil d’administration délibère valablement lorsque la majorité de ses
+membres est présente. Les décisions sont prises à la majorité absolue. Le président
+vote; en cas d’égalité des voix, il les départage14.
+
 3 Dans les cas urgents, le président peut faire voter par écrit ou par téléphone. Les
 
-décisions prises ainsi seront consignées dans le procès-verbal de la prochaine séance.
-L’al. 2 s’applique par analogie.
+décisions prises ainsi seront consignées dans le procès-verbal de la prochaine
+séance. L’al. 2 s’applique par analogie.
 
 Section 2
 
@@ -192,10 +197,9 @@ Composition
 1 Le Comité du Conseil d’administration est composé du président, du vice-président
 
 et de trois membres au moins du Conseil d’administration.
-2 Deux représentants de l’Office fédéral des assurances sociales et un représentant de
+2 Un représentant de l’OFAS et un représentant de l’AFF prennent part avec voix
 
-l’Administration fédérale des finances prennent part avec voix consultative aux
-séances du Comité du Conseil d’administration. 12
+consultative aux séances du Comité du Conseil d’administration15.
 Art. 5
 
 Tâches
@@ -206,21 +210,7 @@ ministration.
 2 Il prend les décisions nécessaires à la gestion des affaires courantes.
 3 Ses tâches et attributions sont fixées dans le détail par le Conseil d’administration.
 
-11
-
-12
-
-Nouvelle teneur selon le ch. II 10 de l’O du 12 sept. 2007 concernant l’abrogation et
-l’adaptation d’ordonnances dans le cadre de la réorganisation des commissions extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5089).
-
-3
-
-831.192.1
 Art. 6
-
-Assurance-vieillesse et survivants
 
 Procédure
 
@@ -230,27 +220,41 @@ Procédure
 des membres est présente.
 3 Il prend ses décisions selon la même procédure que le Conseil d’administration.
 
+14
+15
+
+Nouvelle teneur selon le ch. I de l’O du 29 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 5055).
+Nouvelle teneur selon le ch. I de l’O du 29 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 5055).
+
+3
+
+831.192.1
+
+Assurance-vieillesse et survivants
+
 Section 3
 
 Office de gestion
 
-Art. 713
+Art. 716
 
 Statut
 
 L’Office de gestion est subordonné au Conseil d’administration.
-Art. 7a14
+Art. 7a17
 
 Personnel
 
 1 Le Conseil d’administration est compétent pour conclure, modifier et résilier les
 
 rapports de travail du directeur, de son remplaçant et des autres membres de la
-direction. 15
+direction18.
 2 Le directeur et le membre de la direction responsable en l’espèce sont compétents
 
 pour conclure, modifier et résilier les rapports de travail des autres membres du
-personnel. 16
+personnel19.
 3 Les rapports de service du personnel de l’Office de gestion sont régis par la légis-
 
 lation applicable au personnel de la Confédération.
@@ -259,66 +263,22 @@ lation applicable au personnel de la Confédération.
 ministration peut, avec l’accord du Département fédéral des finances, s’écarter de la
 classification d’un poste et statuer librement sur la promotion et le salaire initial de
 certaines personnes, pour autant que la situation du marché de l’emploi l’exige.
-
-13
-14
-15
-16
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juillet 2001
-(RO 2001 1580).
-Introduit par le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juillet 2001
-(RO 2001 1580).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5089).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5089).
-
-Administration du Fonds de compensation
-
 Art. 8
 
-831.192.1
-
-Tâches du directeur17
+Tâches du directeur20
 
 1 Le directeur:
 
-a.18 dirige l’Office de gestion, en collaboration avec les autres membres de la
-direction, selon un cahier des charges édicté par le Conseil d’administration;
+a.21 dirige l’Office de gestion, en collaboration avec les autres membres de la direction, selon un cahier des charges édicté par le Conseil d’administration;
 b.
 
-prépare avec le président les affaires du Conseil d’administration et du
-Comité du Conseil d’administration;
+prépare avec le président les affaires du Conseil d’administration et du Comité du Conseil d’administration;
 
-bbis.19 établit avec le président le budget des dépenses de fonctionnement des
-Fonds de compensation20;
-c.
+bbis.22 établit avec le président le budget des dépenses de fonctionnement des
+Fonds de compensation23;
 
-répond de l’exécution des décisions du Conseil d’administration et du
-Comité du Conseil d’administration;
-
-d.21 assume les relations extérieures des fonds de compensation, d’entente avec
-le président du Conseil d’administration.
-1bis Le directeur administre les affaires conformément aux instructions du Conseil
-
-d’administration et du Comité du Conseil d’administration.22
-2 Le directeur dispose d’une voix consultative lors des séances du Conseil d’ad-
-
-ministration et du Comité du Conseil d’administration.
-
-Section 4
-
-Organe de révision23
-
-Art. 9
-1 L’organe de révision est le Contrôle fédéral des finances.24 Il peut charger
-l’inspectorat interne de la Centrale de compensation d’effectuer certaines révisions.
-
+16
 17
-
 18
 19
 20
@@ -326,32 +286,52 @@ l’inspectorat interne de la Centrale de compensation d’effectuer certaines r
 21
 22
 23
-24
 
-Nouvelle expression selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5089). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5089).
-Introduite par le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juillet 2001
+4
+
+Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juil. 2001
 (RO 2001 1580).
-Nouvelle expression selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5089). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5089).
-Introduit par le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juillet 2001
+Introduit par le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juil. 2001
 (RO 2001 1580).
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5089).
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5089).
+Nouvelle expression selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv.
+2011 (RO 2010 5089). Il a été tenu compte de cette modification dans tout le présent
+texte.
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5089).
+Introduite par le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juil. 2001
+(RO 2001 1580).
+Nouvelle expression selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv.
+2011 (RO 2010 5089). Il a été tenu compte de cette mod. dans tout le texte.
 
-5
+Administration du Fonds de compensation
+
+c.
 
 831.192.1
 
-Assurance-vieillesse et survivants
+répond de l’exécution des décisions du Conseil d’administration et du Comité du Conseil d’administration;
+
+d.24 assume les relations extérieures des fonds de compensation, d’entente avec
+le président du Conseil d’administration.
+1bis Le directeur administre les affaires conformément aux instructions du Conseil
+d’administration et du Comité du Conseil d’administration25.
+2 Le directeur dispose d’une voix consultative lors des séances du Conseil d’ad-
+
+ministration et du Comité du Conseil d’administration.
+
+Section 4
+
+Organe de révision26
+
+Art. 9
+1 L’organe
+
+de révision est le Contrôle fédéral des finances27. Il peut charger
+l’inspectorat interne de la Centrale de compensation d’effectuer certaines révisions.
 
 2 Il fournit un rapport au Conseil fédéral et au Conseil d’administration sur les
 
@@ -365,7 +345,7 @@ Art. 10
 Le Conseil d’administration peut constituer des commissions d’experts et avoir
 recours à des spécialistes externes.
 
-Section 625
+Section 628
 
 Pouvoirs de représentation
 
@@ -374,12 +354,34 @@ En règle générale, les organes des fonds de compensation agissent envers des 
 pour le compte des trois fonds de compensation ensemble. Lorsque les circonstances
 l’exigent, les organes peuvent aussi agir pour le compte d’un seul, voire de deux
 fonds de compensation.
+24
+25
+26
+27
+28
+
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5089).
+Introduit par le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juil. 2001
+(RO 2001 1580).
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5089).
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5089).
+Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5089).
+
+5
+
+831.192.1
+
+Assurance-vieillesse et survivants
 
 Chapitre 2
 
-Comptabilité
+Administration et comptabilité29
 
-Art. 1126
+Art. 1130
 
 Tenue des comptes
 
@@ -395,38 +397,98 @@ comptes d’exploitation. Aucun financement croisé n’est admis entre les fond
 compensation, à l’exception des flux financiers à court terme dans la trésorerie.
 4 Le Conseil d’administration peut créer une réserve d’évaluation.
 
-25
-26
+Art. 1231
+
+Transfert d’avoirs dans une société d’investissement à
+capital variable
+
+1 Le Conseil d’administration peut créer une ou plusieurs sociétés d’investissement à
+
+capital variable (SICAV) au sens l’art. 8, al. 1, de la loi du 23 juin 2006 sur les
+placements collectifs (LPCC)32 sous la forme d’un autre fonds en investissements
+traditionnels au sens de l’art. 70 LPCC et transférer tout ou partie de la fortune des
+fonds de compensation dans cette ou ces SICAV.
+2 Seuls les fonds de compensation peuvent être entrepreneurs ou investisseurs ac-
+
+tionnaires des SICAV.
+3 Le Conseil d’administration des fonds de compensation s’assure que les statuts des
+
+SICAV comportent notamment les points suivants:
+
+29
+30
+31
+32
+33
 
 6
 
-Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5089).
+a.
+
+les représentants du Conseil d’administration des fonds de compensation
+sont majoritaires au Conseil d’administration de la SICAV; deux de ces représentants doivent être proposés à l’assemblée générale de la SICAV pour
+l’élection à la présidence et à la vice-présidence du Conseil d’administration;
+
+b.
+
+les conditions d’embauche du personnel s’inspirent du droit du personnel de
+la Confédération;
+
+c.
+
+l’art. 6a, al. 1 à 4, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)33 s’applique par analogie aux membres des organes directeurs
+et aux autres membres du personnel qui perçoivent une rémunération comparable.
+Nouvelle teneur selon le ch. I de l’O du 29 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 5055).
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5089).
+Nouvelle teneur selon le ch. I de l’O du 29 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 5055).
+RS 951.31
+RS 172.220.1
 
 Administration du Fonds de compensation
 
 831.192.1
 
-Art. 1227
-Art. 1328
+4 La
+
+SICAV assure son personnel contre les risques de vieillesse, de décès et
+d’invalidité auprès de l’institution de prévoyance PUBLICA.
+
+5 La SICAV fait office d’employeur pour les rentiers:
+
+a.
+
+qui relèvent d’elle et dont les rentes de vieillesse, d’invalidité ou de survivants de la prévoyance professionnelle ont commencé à être versées par la
+Caisse fédérale de pensions PUBLICA avant la fondation de la SICAV;
+
+b.
+
+dont la rente d’invalidité a commencé à être versée après la fondation de la
+SICAV, alors que l’incapacité de travail dont la cause est à l’origine de
+l’invalidité est survenue avant la transformation des rapports de travail.
+
+6 Les art. 14, al. 1, let. d, et 22a LPers s’appliquent par analogie.
+
+Art. 1334
 
 Comptes mensuels
 
 A la fin de chaque mois, un compte d’exploitation et un bilan séparés sont établis
 pour les fonds de compensation.
-Art. 1429
+Art. 1435
 
 Rapport et comptes annuels
 
-1 Le rapport annuel du Conseil d’administration est arrêté à la fin de l’année civile.
+1 Le rapport annuel du Conseil d’administration des fonds de compensations est
+
+arrêté à la fin de l’année civile36.
 2 Il contient:
 
 a.
 
-les comptes annuels (bilans et comptes d’exploitation) des fonds de
-compensation;
+les comptes annuels (bilans et comptes d’exploitation) des fonds de compensation;
 
 b.
 
@@ -442,13 +504,29 @@ le rapport de l’organe de révision;
 
 e.
 
-toute autre information indispensable à la surveillance exercée par la
-Confédération et à l’activité des organes des fonds de compensation.
+toute autre information indispensable à la surveillance exercée par la Confédération et à l’activité des organes des fonds de compensation.
 
 3 Le Conseil d’administration détermine la structure des comptes annuels de concert
 
 avec l’OFAS et la Centrale de compensation.
 4 Les comptes annuels renseignent sur la valeur vénale des placements.
+
+34
+35
+36
+
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5089).
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5089).
+Nouvelle teneur selon le ch. I de l’O du 29 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 5055).
+
+7
+
+831.192.1
+
+Assurance-vieillesse et survivants
 
 Chapitre 3
 
@@ -466,39 +544,50 @@ Signature
 1 Le président et le directeur et, en cas d’empêchement, leurs remplaçants, signent
 
 collectivement pour le Conseil d’administration et le Comité du Conseil d’administration.
-
-27
-28
-29
-
-Abrogé par le ch. I de l’O du 27 oct. 2010, avec effet au 1er janv. 2011 (RO 2010 5089).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5089).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5089).
-
-7
-
-831.192.1
-
-Assurance-vieillesse et survivants
-
 2 Le Conseil d’administration détermine les cas où le droit de signature peut être
 
-délégué. 30
-3 …31
+délégué 37.
+3 …38
 
-Art. 1732
+Art. 1739
 Art. 18
 
-Indemnités
+Indemnités et conditions du contrat40
 
-1 Le Département fédéral des finances fixe les indemnités auxquelles ont droit les
+1 Le Conseil fédéral fixe les indemnités des membres du Conseil d’administration et
 
-membres du Conseil d’administration et ceux du Comité du Conseil d’administration.
+de ceux du Comité du Conseil d’administration, ainsi que les autres conditions
+contractuelles, et l’indemnisation des membres du Conseil d’administration de la
+SICAV. L’art. 6a, al. 1 à 4, LPers41 s’applique par analogie aux honoraires (prestations accessoires incluses) des membres du Conseil d’administration des fonds de
+compensation et de ceux du Conseil d’administration de la SICAV, ainsi qu’aux
+autres conditions contractuelles convenues avec ces personnes42.
 2 Le Conseil d’administration décide de l’attribution des indemnités aux membres
 
-des commissions d’experts et aux spécialistes externes.33
+des commissions d’experts et aux spécialistes externes43.
+
+37
+38
+39
+40
+41
+42
+43
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5089).
+Abrogé par le ch. I de l’O du 23 mai 2001, avec effet au 1er juil. 2001 (RO 2001 1580).
+Abrogé par le ch. I de l’O du 27 oct. 2010, avec effet au 1er janv. 2011 (RO 2010 5089).
+Nouvelle teneur selon le ch. I de l’O du 29 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 5055).
+RS 172.220.1
+Nouvelle teneur selon le ch. I de l’O du 29 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 5055).
+Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juil. 2001
+(RO 2001 1580).
+
+Administration du Fonds de compensation
 
 Chapitre 4
 
@@ -508,7 +597,9 @@ Art. 19
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 27 septembre 198234 concernant l’administration du Fonds de
+831.192.1
+
+L’ordonnance du 27 septembre 198244 concernant l’administration du Fonds de
 compensation de l’assurance-vieillesse et survivants est abrogée.
 Art. 20
 
@@ -516,24 +607,19 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1997.
 
-Disposition transitoire de la modification du 27 octobre 201035
-Le crédit existant entre l’AVS et l’AI à l’entrée en vigueur de la présente
-modification est rémunéré par un intérêt conforme aux conditions du marché.
+Disposition transitoire de la modification du 27 octobre 201045
+Le crédit existant entre l’AVS et l’AI à l’entrée en vigueur de la présente modification est rémunéré par un intérêt conforme aux conditions du marché.
 
-30
-31
-32
-33
-34
-35
+44
+45
 
-8
-
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5089).
-Abrogé par le ch. I de l’O du 23 mai 2001 (RO 2001 1580).
-Abrogé par le ch. I de l’O du 27 oct. 2010, avec effet au 1er janv. 2011 (RO 2010 5089).
-Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juillet 2001
-(RO 2001 1580).
 [RO 1982 1888]
 RO 2010 5089
+
+9
+
+831.192.1
+
+10
+
+Assurance-vieillesse et survivants
