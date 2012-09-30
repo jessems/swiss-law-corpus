@@ -4,15 +4,15 @@ sr: "817.025.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/814"
 title: "Ordonnance du DFI du 23 novembre 2005 sur l'exécution de la législation sur les denrées alimentaires"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/814/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-814-20120101-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/814/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-814-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.025.21
 Ordonnance du DFI
 sur l’exécution de la législation sur les denrées alimentaires
-du 23 novembre 2005 (Etat le 1er janvier 2012)
+du 23 novembre 2005 (Etat le 1er octobre 2012)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 59, al. 2, 66 et 70, de l’ordonnance du 23 novembre 2005 sur les denrées
@@ -146,9 +146,8 @@ toute autre activité ou information nécessaire à l’exécution efficace des
 contrôles officiels.
 
 [RO 1995 1744, 2005 5493 annexe ch. II 1. RO 2007 561 art. 21]. Voir actuellement l’O
-du 24 janv. 2007 concernant la formation de base, la formation qualifiante
-et la formation continue des personnes travaillant dans le Service vétérinaire public
-(RS 916.402).
+du 16 nov. 2011 concernant la formation de base, la formation qualifiante et la formation
+continue des personnes travaillant dans le secteur vétérinaire public (RS 916.402).
 Abrogés par le ch. I de l’O du DFI du 22 nov. 2011, avec effet au 1er janv. 2012
 (RO 2011 5657).
 Abrogés par le ch. I de l’O du DFI du 13 oct. 2010, avec effet au 1er nov. 2010
@@ -224,7 +223,8 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 1er janv. 2007 (RO 2006 5151).
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4783).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1181).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 1181).
 
 3
 
@@ -481,11 +481,6 @@ Contrôle des procédures HACCP
 
 Le contrôle des procédures HACCP vise à vérifier que lesdites procédures sont appliquées de manière permanente et conformément aux prescriptions. Il y a lieu de
 s’assurer en particulier que les denrées alimentaires d’origine animale:
-
-20
-21
-22
-
 a.
 
 sont conformes aux critères microbiologiques fixés dans l’ordonnance du
@@ -495,22 +490,113 @@ b.
 
 sont conformes aux dispositions de l’ordonnance du 26 juin 1995 sur les
 substances étrangères et les composants22 et qu’elles ne contiennent pas de
-substances interdites, et
+substances interdites; et
 
 c.
 
 ne présentent aucun risque physique notamment, du fait de corps étrangers.
 
+Section 323
+
+Contrôles supplémentaires concernant les jouets
+
+Art. 61a
+
+Instructions aux organismes d’évaluation de la conformité
+
+1 Les autorités cantonales d’exécution peuvent demander à un organisme d’évalua-
+
+tion de la conformité au sens de l’art. 17 de l’ordonnance du 15 août 2012 sur les
+jouets (OSJo)24 de fournir des informations concernant toute attestation d’examen de
+type selon l’art. 13 OSJo qu’il a délivrée ou retirée, ou concernant tout refus de
+20
+21
+22
+23
+24
+
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
 RS 817.024.1
 RS 817.021.23
+Introduite par le ch. I de l’O du DFI du 15 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4855).
+RS 817.023.11
 
 7
 
 817.025.21
 
 Denrées alimentaires et objets usuels
+
+délivrer une telle attestation, y compris les rapports d’essais et la documentation
+technique.
+2 Si
+
+nécessaire, elles ordonnent à l’organisme d’évaluation de la conformité de
+revoir l’attestation d’examen de type.
+
+3 Lorsque l’autorité cantonale d’exécution constate qu’un jouet ne satisfait pas aux
+
+exigences de sécurité générales définies à l’art. 43, al. 2 à 4, ODAlOUs et aux exigences de sécurité particulières définies à l’annexe 2 OSJo, elle ordonne le cas
+échéant à l’organisme d’évaluation de la conformité de retirer l’attestation d’examen
+de type concernant le jouet en question.
+Art. 61b
+
+Communication à l’organisme d’évaluation de la conformité
+des mesures ordonnées
+
+Les autorités cantonales d’exécution communiquent à l’organisme d’évaluation de la
+conformité compétent les mesures prises à l’encontre du fabricant, de son mandataire, de l’importateur ou du distributeur en cas de non-conformité d’un jouet.
+Art. 61c
+
+Déclaration obligatoire à l’OFSP
+
+En cas de contestation, les autorités cantonales d’exécution déclarent à l’OFSP
+notamment ce qui suit:
+
+25
+
+8
+
+a.
+
+les données nécessaires pour identifier le jouet non conforme;
+
+b.
+
+l’origine du jouet;
+
+c.
+
+dans quelle mesure le jouet ne satisfait pas aux exigences de sécurité et quels
+sont les dangers qui en découlent;
+
+d.
+
+la nature et la durée des mesures adoptées;
+
+e.
+
+les arguments soulevés par le fabricant, son mandataire, l’importateur ou le
+distributeur;
+
+f.
+
+si elles jugent que la non-conformité est liée à des lacunes dans les normes
+techniques, normes dont le respect confère une présomption de conformité
+au sens de l’art. 8 OSJo25;
+
+g.
+
+le cas échéant, leurs soupçons ou leur certitude que la non-conformité n’est
+pas limitée au territoire suisse.
+
+RS 817.023.11
+
+Exécution de la législation
+
+817.025.21
 
 Chapitre 3
 Section 1
@@ -565,26 +651,25 @@ Contrôle des marchandises
 sur un site pourvu des équipements de contrôles adéquats qui permette de procéder
 aux examens dans les règles de l’art, de prélever un nombre d’échantillons adapté à
 la gestion des risques et d’utiliser des denrées alimentaires dans des conditions
-d’hygiène irréprochables.23
+d’hygiène irréprochables.26
 4 Les échantillons doivent être manipulés de manière à en garantir à la fois la validi-
 
-té juridique et la validité analytique.24
+té juridique et la validité analytique.27
 
-23
-24
-
-8
+26
+27
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
 
-Exécution de la législation
-
-Art. 66
+9
 
 817.025.21
+Art. 66
+
+Denrées alimentaires et objets usuels
 
 Contrôle des denrées alimentaires à l’importation
 
@@ -598,7 +683,7 @@ Prélèvement d’échantillons
 1 Les bureaux de douane peuvent prélever des échantillons.
 2 L’OFSP peut, après entente avec la Direction générale des douanes, demander le
 
-prélèvement d’échantillons de certaines marchandises.25
+prélèvement d’échantillons de certaines marchandises.28
 3 Le prélèvement d’échantillons est régi par les art. 75 à 87.
 4 Pour chaque prélèvement d’échantillons, les bureaux de douane établissent un for-
 
@@ -623,7 +708,7 @@ motifs de contestation et les mesures prises.
 3 En cas de contestation, l’autorité cantonale d’exécution peut percevoir directement
 
 auprès de l’importateur les émoluments visé à l’art. 45, al. 2, let. c, de la loi du
-9 octobre 1992 sur les denrées alimentaires (LDAl)26.
+9 octobre 1992 sur les denrées alimentaires (LDAl)29.
 Art. 69
 
 Mesures
@@ -632,8 +717,10 @@ Mesures
 
 a.
 
-25
-26
+28
+29
+
+10
 
 transmettre les marchandises contestées, pour examen approfondi, à l’autorité cantonale d’exécution compétente; ils invitent par écrit l’assujetti à
 acheminer les marchandises au laboratoire cantonal désigné, sans les modifier, dans un délai déterminé, à leurs risques et à leurs propres frais;
@@ -642,11 +729,9 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 1er janv. 2007 (RO 2006 5151).
 RS 817.0
 
-9
+Exécution de la législation
 
 817.025.21
-
-Denrées alimentaires et objets usuels
 
 b.
 
@@ -666,7 +751,7 @@ fixé par le bureau de douane concerné;
 
 d.
 
-prendre d’autres mesures en vertu de l’art. 28 LDAl27 sur mandat de l’autorité cantonale d’exécution compétente.
+prendre d’autres mesures en vertu de l’art. 28 LDAl30 sur mandat de l’autorité cantonale d’exécution compétente.
 
 2 Lorsque des marchandises contestées sont transmises pour contrôle approfondi à
 
@@ -707,13 +792,15 @@ Le contrôle des denrées alimentaires provenant de pays n’appartenant pas à 
 européenne (UE) qui transitent par la Suisse à destination de l’UE est régi par les
 dispositions relatives à l’importation.
 
-27
-
-10
+30
 
 RS 817.0
 
-Exécution de la législation
+11
+
+817.025.21
+
+Denrées alimentaires et objets usuels
 
 Section 4
 
@@ -723,9 +810,7 @@ Art. 73
 
 Attestations officielles
 
-817.025.21
-
-1 L’autorité cantonale d’exécution compétente vérifie et atteste sur demande:28
+1 L’autorité cantonale d’exécution compétente vérifie et atteste sur demande:31
 
 a.
 
@@ -735,7 +820,7 @@ b.
 
 que les marchandises destinées à l’exportation sont propres à la consommation ou à l’utilisation;
 
-c.29 qu’un établissement du secteur alimentaire est soumis à son contrôle.30
+c.32 qu’un établissement du secteur alimentaire est soumis à son contrôle.33
 2 Elle peut lier les attestations de l’al. 1, let. a ou b, à la présentation:
 
 a.
@@ -744,7 +829,7 @@ des prescriptions légales déterminantes du pays de destination pour les marcha
 
 b.
 
-d’une expertise ou d’un rapport d’analyse établi par un organe accrédité.31
+d’une expertise ou d’un rapport d’analyse établi par un organe accrédité.34
 
 Art. 74
 
@@ -772,23 +857,27 @@ marchandise ou de son représentant.
 seignements nécessaires et présenter, le cas échéant, les justificatifs et autres documents requis en fonction du but de l’analyse. Au besoin, il peut être appelé par
 l’organe de contrôle à collaborer au prélèvement des échantillons.
 
-28
-29
-30
 31
+32
+33
+34
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1181).
-Introduite par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1181).
+12
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 1181).
+Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 1181).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1181).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 1181).
 
-11
+Exécution de la législation
 
-817.025.21
 Art. 77
 
-Denrées alimentaires et objets usuels
+817.025.21
 
 Modalités
 
@@ -797,7 +886,7 @@ Modalités
 échantillons.
 2 L’organe de contrôle procède conformément au Manuel suisse des denrées ali-
 
-mentaires32 ou les directives de l’office fédéral compétent.
+mentaires35 ou les directives de l’office fédéral compétent.
 3 A défaut de toute disposition ou directive précisant les modalités à appliquer pour
 parvenir à un but d’analyse donné, l’organe de contrôle applique une méthode reconnue sur les plans scientifique et technique.
 4 En cas de doute, les autorités compétentes cantonales ou fédérales émettent les di-
@@ -831,28 +920,27 @@ a.
 
 s’il y a lieu de supposer que le produit n’est pas conforme, en tout ou en partie, à la législation sur les denrées alimentaires;
 
-b.33 si le but de l’analyse ne peut pas être atteint par un prélèvement isolé.
+b.36 si le but de l’analyse ne peut pas être atteint par un prélèvement isolé.
 Art. 80
 
 Remplissage et emballage
 
 Si les échantillons ne peuvent pas être prélevés dans leurs emballages originaux
 intacts, ils sont transvasés ou emballés dans des récipients ou du matériel d’emballage qui n’influencent pas les résultats d’analyse.
-32
-33
+35
+36
 
-12
-
-Non publié au RO; disponible auprès de l’OFCL, Vente des publications fédérales,
-3003 Berne
+Non publié au RO. Disponible auprès de l’OFCL, Vente des publications fédérales,
+3003 Berne. www.publicationsfederales.ch.
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
 
-Exécution de la législation
-
-Art. 81
+13
 
 817.025.21
+Art. 81
+
+Denrées alimentaires et objets usuels
 
 Etiquetage
 
@@ -880,7 +968,7 @@ d.
 
 l’identification de l’échantillon;
 
-e.34 le conditionnement de l’échantillon (emballage d’origine, emballage cacheté
+e.37 le conditionnement de l’échantillon (emballage d’origine, emballage cacheté
 ou emballage plombé);
 f.
 
@@ -922,35 +1010,35 @@ les éventuelles publicités relatives à la marchandise prélevée.
 3 Pour certains prélèvements, par exemple dans le cas de l’eau, on peut établir des
 
 rapports de prélèvement simplifiés. Si plusieurs échantillons sont prélevés au même
-endroit (centre collecteur, entrepôt, centre de distribution), un rapport de prélèvement collectif peut être établi.35
+endroit (centre collecteur, entrepôt, centre de distribution), un rapport de prélèvement collectif peut être établi.38
 4 L’organe de contrôle et, s’il est présent, le propriétaire de la marchandise ou son
 
 représentant signent le rapport de prélèvement.
 
-34
-35
+37
+38
+
+14
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
 
-13
+Exécution de la législation
 
 817.025.21
-
-Denrées alimentaires et objets usuels
 
 5 L’organe
 
 de contrôle atteste par sa signature que l’échantillon a été prélevé
 conformément aux prescriptions, qu’aucune confusion ne s’est produite et que le
-rapport de prélèvement est conforme à la réalité.36
+rapport de prélèvement est conforme à la réalité.39
 
 6 Par sa signature, le propriétaire de la marchandise ou son représentant confirme
 l’exactitude du rapport de prélèvement. S’il refuse de signer, l’organe de contrôle
 consigne le refus dans le rapport de prélèvement, en indiquant éventuellement les
-motifs invoqués.37
+motifs invoqués.40
 
 Art. 83
 
@@ -973,7 +1061,7 @@ un récépissé sur lequel sont indiqués les échantillons prélevés et leur v
 copie du rapport de prélèvement peut aussi tenir lieu de récépissé.
 2 Lors du prélèvement en série d’échantillons de lait au centre collecteur, une copie
 
-du rapport de prélèvement collectif est affichée à un endroit bien visible; cet affichage tient lieu de récépissé.38
+du rapport de prélèvement collectif est affichée à un endroit bien visible; cet affichage tient lieu de récépissé.41
 Art. 85
 
 Transport
@@ -991,11 +1079,9 @@ Renseignements particuliers
 L’organe de contrôle informe le laboratoire de toutes les circonstances qui peuvent
 avoir une importance pour l’analyse, notamment des motifs qui ont dicté le prélèvement.
 
-36
-37
-38
-
-14
+39
+40
+41
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
@@ -1004,11 +1090,12 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
 
-Exécution de la législation
-
-Art. 87
+15
 
 817.025.21
+Art. 87
+
+Denrées alimentaires et objets usuels
 
 Indemnisation
 
@@ -1027,7 +1114,7 @@ Art. 88
 1 Les
 
 contrôles officiels sont effectués autant que possible selon les méthodes
-d’analyse définies par le Manuel suisse des denrées alimentaires39 (art. 61 ODAlOUs) ou selon les règles et protocoles internationalement reconnus (p.ex. ISO, CEN
+d’analyse définies par le Manuel suisse des denrées alimentaires42 (art. 61 ODAlOUs) ou selon les règles et protocoles internationalement reconnus (p.ex. ISO, CEN
 ou Codex Alimentarius).
 
 2 A défaut, ils doivent être effectués en priorité selon des méthodes dont la fiabilité
@@ -1055,16 +1142,16 @@ qui fabriquent ou vendent des produits d’origine animale.
 
 tion à l’Office vétérinaire fédéral.
 
-39
+42
 
-Non publié au RO; disponible auprès de l’OFCL, Vente des publications fédérales,
-3003 Berne
+16
 
-15
+Non publié au RO. Disponible auprès de l’OFCL, Vente des publications fédérales,
+3003 Berne. www.publicationsfederales.ch.
 
 817.025.21
 
-Denrées alimentaires et objets usuels
+Exécution de la législation
 
 Titre sixième
 
@@ -1090,14 +1177,14 @@ Formations régies par l’ancien droit
 1 Les personnes qui ont commencé la formation de chimiste des denrées alimentaires
 
 avant le 1er mai 2002 peuvent poursuivre cette formation selon le droit en vigueur
-jusqu’à la modification du 27 mars 200240 de l’ordonnance du 17 avril 1991 concernant le diplôme fédéral de chimiste en denrées alimentaires41.
+jusqu’à la modification du 27 mars 200243 de l’ordonnance du 17 avril 1991 concernant le diplôme fédéral de chimiste en denrées alimentaires44.
 2 Les cantons peuvent reconnaître en qualité de contrôleur des denrées alimentaires
 
 les experts locaux qui ont été formés selon l’ancien droit avant l’entrée en vigueur
 de l’ordonnance du 1er mars 1995 sur les conditions minimales que doivent remplir
-les contrôleurs des denrées alimentaires42, à condition que lesdits experts aient suivi
+les contrôleurs des denrées alimentaires45, à condition que lesdits experts aient suivi
 une formation portant sur la nouvelle législation et qu’ils aient réussi l’examen correspondant.
-Art. 92a43
+Art. 92a46
 
 Dispositions transitoires de la modification du 13 octobre 2010
 
@@ -1111,12 +1198,10 @@ les examens dans les quatre années suivant l’entrée en vigueur de la présen
 des membres supplémentaires au sein de la CE-ChDAl et des commissions
 d’examen régionales afin de garantir le bon déroulement des examens.
 
-40
-41
-42
 43
-
-16
+44
+45
+46
 
 [RO 2002 681]
 [RO 1991 1096, 1995 1765]
@@ -1124,9 +1209,11 @@ d’examen régionales afin de garantir le bon déroulement des examens.
 Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
 (RO 2010 4783).
 
-Exécution de la législation
+17
 
 817.025.21
+
+Denrées alimentaires et objets usuels
 
 3 Les diplômes délivrés selon le droit actuel sont équivalents à ceux délivrés selon le
 
@@ -1141,13 +1228,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-17
+18
 
 817.025.21
 
-Denrées alimentaires et objets usuels
+Exécution de la législation
 
-Annexe44
+Annexe47
 (art. 88, al. 2)
 
 Critères de fiabilité applicables aux méthodes d’analyse
@@ -1200,9 +1287,9 @@ autres critères selon les cas.
 2. Pour obtenir les données de validation visées au ch. 1, let. a, on procédera:
 a.
 
-conformément aux directives du Manuel suisse des denrées alimentaires45 ou
+conformément aux directives du Manuel suisse des denrées alimentaires48 ou
 suivant un protocole internationalement reconnu (p.ex. ISO 5725:1994 ou
-protocole international harmonisé de l’UICPA46); ou
+protocole international harmonisé de l’UICPA49); ou
 
 b.
 
@@ -1213,14 +1300,20 @@ critères.
 3. Les résultats des essais de validation et de comparaison doivent être publiés ou
 mis librement à disposition.
 
-44
-45
-46
-
-18
+47
+48
+49
 
 Mise à jour selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
-Non publié au RO; disponible auprès de l’OFCL, Vente des publications fédérales,
-3003 Berne
+Non publié au RO. Disponible auprès de l’OFCL, Vente des publications fédérales,
+3003 Berne. www.publicationsfederales.ch.
 Union internationale de chimie pure et appliquée
+
+19
+
+817.025.21
+
+20
+
+Denrées alimentaires et objets usuels
