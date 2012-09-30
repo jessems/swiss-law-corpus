@@ -1,1238 +1,1372 @@
 ---
 jurisdiction: "VD"
 number: "818.41.1"
-title: "RÈGLEMENT sur les inhumations, les incinérations et les interventions médicales pratiquées sur des cadavres"
+title: "RÈGLEMENT sur les décès, les sépultures et les pompes funèbres"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/105758/fr"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/105768/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20169"
 format: "pdf"
 ---
 
-Adopté le 05.12.1986, entrée en vigueur le 05.12.1986 - Etat au 01.10.2012 (en vigueur)
+Adopté le 12.09.2012, entrée en vigueur le 01.10.2012 - Etat au 01.10.2012 (en vigueur)
 
 RÈGLEMENT
+sur les décès, les sépultures et les pompes funèbres
+(RDSPF)
+
 818.41.1
-sur les inhumations, les incinérations et les interventions médicales pratiquées sur des
-cadavres
-(RIMC)
-du 5 décembre 1986
 
-LE CONSEIL D'ETAT DU CANTON DE VAUD
+du 12 septembre 2012
 
-vu l'ordonnance fédérale sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport
-des cadavres en provenance ou à destination de l'étranger, du 17 juin 1974 (ci-après : l'ordonnance fédérale) A
-vu la loi du 29 mai 1985 sur la santé publique (ci-après : LSP) B
-vu le préavis du Département de l'intérieur et de la santé publique C(ci-après : le département)
+LE CONSEIL D’ÉTAT DU CANTON DE VAUD
+
+vu la loi fédérale du 8 octobre 2004 sur la transplantation d’organes, de tissus et de cellules (loi sur la transplantation) A
+vu l’ordonnance fédérale du 16 mars 2007 sur la transplantation d’organes, de tissus et de cellules (ordonnance sur la
+transplantation) B
+vu l’ordonnance fédérale du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion
+ainsi que le transport des cadavres en provenance ou à destination de l’étranger (ordonnance sur le transport de cadavres) C
+vu l’ordonnance fédérale du 28 avril 2004 sur l’état civil D
+vu la loi du 29 mai 1985 sur la santé publique (LSP) E
+vu le préavis du Département de la santé et de l’action sociale
 arrête
 
 Chapitre I
 
-Vérification et annonce des décès
+Dispositions générales
 
 Art. 1
-Constatation des décès
+Buts et terminologie
 1
-Tout décès doit être constaté par un médecin diplômé, autorisé à pratiquer dans le canton. Ce médecin ne peut être ni
-parent, ni allié du défunt jusqu'au troisième degré inclusivement.
+Le présent règlement a pour but de régler la procédure de constatation et d’annonce de décès, les interventions médicales
+pouvant être pratiquées sur des cadavres, le transport des personnes décédées et de préciser les règles et principes
+applicables aux sépultures, aux cimetières et aux entreprises de pompes funèbres, conformément aux dispositions fédérales
+et cantonales en la matière.
 2
-
-Le médecin établit un certificat, sur une formule officielle, en trois exemplaires, qui sont destinés respectivement à
-l'autorité communale, à l'officier de l'état civil et aux archives du médecin. Ce dernier exemplaire doit être conservé par le
-médecin durant 10 ans. Sont réservés les certificats qui peuvent être demandés au médecin dans le cas des articles 3 et 4 du
-présent règlement.
-3
-
-Le certificat médical destiné à l'autorité communale lui est transmis sans délai par la personne à qui incombe l'obligation
-d'annoncer le décès.
+Toute désignation de personne, de statut ou de fonction dans le présent règlement vise indifféremment un homme ou une
+femme.
 Art. 2
+Définitions
 1
-
-Les communes peuvent désigner un ou des médecins chargés de constater le décès lorsqu'un autre praticien n'a pas été
-appelé à intervenir.
-Art. 3
-Décès ensuite de mort médicalement inexpliquée, violente ou suspecte 3
-1
-Dans tous les cas où la cause du décès n'est pas clairement établie, le médecin doit prendre l'avis du médecin-délégué ou
-de l'Institut de médecine légale avant de délivrer son certificat. En cas de divergence de vues, l'avis du médecin officiel
-prévaut. Ce dernier contresigne le certificat.
-2
-
-En cas de mort violente (notamment par suicide ou par accident), ou lorsque la mort ne paraît pas due à une cause
-naturelle, le médecin traitant ou appelé à constater le décès alerte le juge instructeur.
-3
-
-Lorsqu'il découle du certificat médical que la mort est violente ou n'est pas due à une cause naturelle, l'officier de l'état
-civil ne délivre l'attestation prévue à l'article 8 que sur avis écrit donné par le juge instructeur aussitôt que l'état de l'enquête
-le permet.
-Art. 4
-1
-
-Lorsque le médecin traitant ou appelé à constater le décès établit que celui-ci est dû à une maladie faisant l'objet d'une
-déclaration obligatoire à l'autorité sanitaire cantonale, il doit signaler le décès à cette autorité.
-2
-
-Le médecin lui signale également tout décès dû à des intoxications chimiques ou alimentaires.
-
-3
-
-Dans tous les cas où l'intérêt de la santé publique l'exige et notamment en cas d'épidémie, le médecin cantonal peut
-demander au médecin un rapport sur la cause exacte de tous les décès que celui-ci est amené à constater.
-Art. 5 4
-1
-
-L'obligation d'annoncer le décès incombe au chef de famille, au conjoint ou au partenaire enregistré survivant, ou à la
-personne qui faisait ménage commun avec le défunt, aux enfants et à leur conjoint, puis subsidiairement, au plus proche
-parent du défunt dans la localité, au chef de ménage dans lequel le décès a eu lieu, ou au détenteur du local dans lequel le
-corps a été trouvé, enfin à toute autre personne qui a eu directement connaissance du décès.
-2
-
-Si le décès a eu lieu dans un établissement soumis à la loi sur les auberges et débits de boissons A, dans un établissement
-sanitaire (hôpital, clinique, établissement médico-social, établissement pour malades mentaux, pour toxicomanes, etc.),
-d'éducation ou de détention, l'obligation d'annoncer incombe au directeur.
-
-818.41.1
-
-R. inhumations et incinérations
-
-Art. 6
-Annonce des décès à l'autorité communale
-1
-Tout décès doit être annoncé à l'autorité communale dans les douze heures ou, au plus tard, à l'ouverture des bureaux.
-2
-
-Celle-ci en informe immédiatement le juge de paix.
-
-Art. 7
-Annonce du décès à l'état civil 4
-1
-Dans les deux jours au plus tard qui suivent le décès ou la découverte du corps, la personne responsable au sens de l'article
-5 procède à la déclaration du décès à l'officier de l'état civil de l'arrondissement compétent en lui remettant un exemplaire
-du certificat médical et en produisant, si possible, toute pièce justificative utile pour constater l'état civil exact du défunt, à
-savoir:
-– pour l'inscription du décès d'un célibataire, le certificat de famille des parents du défunt ou le certificat
-individuel d'état civil du défunt, ou l'acte de naissance du défunt si celui-ci est étranger;
-– pour l'inscription du décès d'un marié ou d'un partenaire enregistré, l'acte de mariage ou le certificat de famille
-du défunt, l'acte de partenariat ou le certificat de partenariat du défunt, le livret de famille ou l'acte de mariage
-du défunt;
-– la pièce concernant le changement de l'état civil, du nom ou de la bourgeoisie du défunt si ce changement ne
-ressort pas de l'acte produit;
-– à leur défaut, toute autre pièce d'état civil (ancien livret de famille, livret de famille étranger, etc.) et d'identité.
-Art. 8 3
-1
-
-L'officier de l'état civil atteste que le décès lui a été déclaré pour permettre à l'autorité communale d'autoriser
-l'inhumation, l'incinération ou le transport du corps.
-Art. 9
-1
-
-Les cadavres de foetus âgés de moins de 24 semaines peuvent être enterrés ou incinérés sans que les formalités
-mentionnées aux articles premier à 8 du présent règlement soient remplies. Les débris humains peuvent être également
-inhumés ou incinérés sans ces formalités, sous réserve que la découverte soit annoncée à la police.
-Art. 10
-Plan ORCA
-1
-En cas d'accident entraînant un nombre élevé de décès, en particulier lorsque le plan ORCA est déclenché, il peut être
-provisoirement dérogé aux dispositions du présent règlement concernant l'annonce des décès et le transport des cadavres
-(art. 6, 7, 8, 30, 62, al. 2 et 67, al. 1 et 2) si les circonstances imposent le transport rapide des corps dans une morgue
-aménagée à cet effet.
-2
-
-La personne désignée en qualité de chef de la morgue dans le cadre du plan ORCA devient de ce fait responsable de
-l'observation des annonces et formalités de décès prévues aux articles 1, 6, 7 et 8. Le chef de la morgue veille également,
-dans la mesure du possible, à l'application des articles 62 et 63 concernant le transport de cadavres.
+Dans le présent règlement, on entend par :
+a. la personne responsable : la personne chargée par la législation fédérale Aet cantonale Ben matière d’état civil de
+l’annonce des décès auprès de l’état civil et de l’administration communale ;
+b. le préposé aux sépultures (ci-après : le préposé) : la personne compétente pour délivrer le permis d’inhumer ou
+d’incinérer, organiser ou veiller au bon déroulement des cérémonies funèbres et exécuter les autres tâches qui lui
+sont attribuées par le règlement communal ou que l’autorité communale lui confie ;
+c. la thanatopraxie : l’ensemble des procédés médicaux à caractère invasif, visant à restaurer l’aspect de la personne
+décédée ou à retarder la décomposition du corps en remplaçant le sang par des produits chimiques de conservation ;
+d. les soins mortuaires : la toilette prodiguée à la personne décédée et les autres soins à caractère non invasif, destinés à
+lui assurer une présentation conforme aux attentes des proches ;
+e. le transport : tout déplacement d’une personne décédée pouvant intervenir entre le moment de son décès et celui de
+sa sépulture ;
+f. le convoi funèbre : l’ultime transport de la personne décédée jusqu’au cimetière ou au lieu d’incinération ;
+g. la sépulture : l’inhumation ou l’incinération d’une personne décédée ;
+h. l’exploitant d’une entreprise de pompes funèbres : la personne physique ou morale qui se charge
+professionnellement de tout ou partie des opérations ayant trait, directement ou indirectement, aux inhumations ou
+incinérations, soit notamment aux soins mortuaires, à la mise en bière et au transport des personnes décédées, à la
+fourniture du personnel et du matériel nécessaire pour les convois et cérémonies funèbres, ainsi qu’aux formalités
+administratives en rapport avec le décès.
 
 Chapitre II
+SECTION I
 
-Interventions médicales pratiquées sur des cadavres
+Constatation et annonce des décès
+CONSTATATION
 
-Art. 11
+Art. 3
+Constat de décès
 1
+Tout décès doit être constaté par un médecin autorisé à pratiquer dans le canton.
 
-En application des articles 26 et 27 LSP A, les interventions médicales qui peuvent être pratiquées sur des cadavres sont :
-1. les autopsies médico-légales ordonnées par le juge d'instruction cantonal ou les juges instructeurs lorsqu'une
-enquête pénale le justifie. Ces autopsies font l'objet de dispositions légales particulières;
-2. les autopsies ordonnées par le médecin cantonal (art. 12);
-3. les autopsies cliniques (art. 13 et 14);
-4. les autopsies requises à titre privé (art. 15);
-5. les prélèvements faits dans un but scientifique (art. 19);
-6. les prélèvements faits dans un but thérapeutique (art. 20);
-7. la dissection (art. 21);
-8. l'embaumement (art. 22).
+818.41.1
 
-Art. 12
-Autopsies
+R. décès, sépultures et pompes funébres
+
+2
+
+Ce médecin ne peut être ni parent, ni allié de la personne décédée jusqu’au troisième degré inclusivement.
+Lorsqu’aucun médecin n’a été appelé à intervenir, le médecin de garde doit être avisé afin de constater le décès.
+4
+Le médecin établit un certificat sur un formulaire officiel, en trois exemplaires, destinés respectivement au préposé, à
+l’office de l’état civil et à ses propres archives ; il le conservera durant 10 ans.
+5
+Les articles 5 et 6 du présent règlement, ainsi que la législation fédérale en matière de transplantation d’organes, de tissus
+et de cellules Asont réservés.
+3
+
+Art. 4
+Frais de constat
 1
-Lorsque l'intérêt de la santé publique le justifie, le médecin cantonal peut ordonner une autopsie conformément à l'article
-26 LSP. Il agit soit d'office, soit sur requête du médecin traitant ou appelé à constater le décès, du médecin-délégué ou de
-toute autre personne justifiant d'un intérêt suffisant. Dans toute la mesure du possible, il communique sa décision aux
-proches du défunt (art. 14) avant l'intervention.
-Art. 13
+L’indemnité due au médecin qui constate le décès et délivre le certificat prévu à l’article 3 est à la charge de la commune
+du lieu du décès.
+2
+Lorsque l’intervention du médecin n’aura comporté que l’établissement du constat de décès, les vacations éventuelles
+pour intervention de nuit, le samedi, le dimanche ou un jour férié, ainsi que l’indemnité de déplacement sont également à la
+charge de la commune du lieu du décès.
+3
+Dans les autres cas, notamment lorsque des soins auront été prodigués immédiatement avant le décès, seule l’indemnité
+relative au constat est à la charge de la commune.
+4
+Le tarif applicable est celui prévu par le règlement du 9 août 2006 fixant les indemnités pour les prestations et expertises
+médico-légales requises par les autorités judiciaires et administratives (Ri-EML) A.
+5
+Le remboursement de cette indemnité peut être réclamé par la commune du lieu du décès selon la procédure prévue à
+l’article 49.
+Art. 5
+Décès ensuite de mort inexpliquée ou violente
 1
+Dans tous les cas où la cause du décès n’est pas clairement établie, le médecin doit, avant de délivrer son certificat,
+prendre l’avis du Centre universitaire romand de médecine légale (ci-après : CURML).
+2
+Le certificat est contresigné par le médecin du CURML, dont l’avis prévaut en cas de divergences de vue.
+3
+En cas de mort violente, notamment par suicide ou par accident ,le médecin appelé à constater le décès est tenu d’alerter
+la police ou le ministère public de l’arrondissement du lieu du décès ou de la découverte du corps.
+4
+La même obligation lui incombe lorsqu’un tiers ou un fait extérieur semble impliqué dans le processus de décès.
+5
+Dans les cas visés aux alinéas 3 et 4, l’office de l’état civil ne délivre l’attestation prévue à l’article 9 que sur avis écrit
+donné par le ministère public, aussitôt que l’état de l’enquête le permet.
+6
+Les dispositions pénales relatives à la découverte de personnes décédées dont l’identité n’est pas connue sont réservées.
+Art. 6
+Avis à l’autorité sanitaire cantonale
+1
+Lorsque le médecin appelé à constater le décès établit ou suspecte que celui-ci est dû à une maladie faisant l’objet d’une
+déclaration obligatoire, il doit le signaler au médecin cantonal.
+2
+Le médecin lui signale également tout décès dû à des intoxications chimiques ou alimentaires.
+3
+Dans tous les cas où l’intérêt de la santé publique l’exige et notamment en cas d’épidémie, le médecin cantonal peut
+demander au médecin un rapport sur la cause exacte de tous les décès que celui-ci est amené à constater.
 
-Lorsqu'un intérêt scientifique le justifie, les autopsies cliniques peuvent être pratiquées pour autant que le patient de son
-vivant ou les proches après son décès ne s'y sont pas opposés.
+SECTION II
+
+ANNONCES AUX AUTORITÉS
+
+Art. 7
+Annonce à l’autorité communale
+1
+Dans les douze heures, ou au plus tard à l’ouverture des bureaux, la personne responsable ou son représentant annonce le
+décès au préposé du lieu du décès ou de la découverte du corps, et lui transmet l’exemplaire du certificat médical qui lui est
+destiné.
+2
+L’autorité communale informe immédiatement le juge de paix.
+Art. 8
+Annonce à l’état civil
+1
+Dans les deux jours au plus tard qui suivent le décès ou la découverte du corps, et pour autant que l’identité du défunt soit
+connue, la personne responsable ou son représentant annonce le décès ou la découverte du corps à l’office de l’état civil du
+canton de Vaud, en lui remettant un exemplaire du constat de décès établi par le médecin qui l’a constaté. L’annonce du
+décès ou de la découverte du corps d’une personne inconnue doit se faire dans un délai de dix jours (art. 35 al. 1 de
+l’Ordonnance fédérale sur l’état civil du 28 avril 2004 ; OEC).
+2
+Si le décès ou la découverte du corps a été annoncé à l’autorité communale par une institution (hôpital, établissement
+médico-social, direction d’un établissement), par le conjoint ou le partenaire survivant, les proches parents ou les personnes
+vivant sous le même toit, ainsi que par toute personne qui a assisté au décès ou qui a découvert le corps et par toute autorité
+qui en a connaissance, l’autorité communale peut transmettre directement à l’office de l’état civil du canton de Vaud
+l’annonce signée par son auteur, accompagnée d’un constat médical (art. 34a et 35 al. 4 et 5 OEC).
+3
+Les dispositions de la législation fédérale Aet cantonale Bsur l’état civil sont applicables pour le surplus.
 
 Police mortuaire, cimetières
-2
 
 818.41.1
 
-Sont seuls habilités à ordonner des autopsies cliniques:
-1. dans les établissements hospitaliers cantonaux, les médecins-chefs de service, de division autonome, de
-département ou leurs remplaçants;
-2. dans les établissements sanitaires d'intérêt public, reconnus comme tels par le département, les médecins
-responsables et les médecins-chefs de service;
-3. dans les autres établissements, le médecin responsable.
-
+Art. 9
+Autorisation de transport et de sépulture
+1
+En règle générale, l’autorité communale autorise le transport (chapitre IV) et la sépulture (chapitre V) de la personne
+décédée sur présentation de l’attestation d’annonce du décès délivrée par l’office de l’état civil du canton de Vaud.
+2
+Le transport du corps peut toutefois s’effectuer dès la délivrance du certificat médical prévu à l’article 3 si les
+circonstances l’exigent, notamment afin de garantir le respect de la dignité de la personne décédée.
 3
+Dans des cas exceptionnels, l’autorité communale peut autoriser le transport et la sépulture de la personne décédée avant
+la délivrance de l’attestation par l’état civil. Elle annonce alors sans délai le décès à l’office de l’état civil compétent.
+4
+En cas d’urgence sanitaire attestée par le médecin cantonal, le transport et la sépulture peuvent avoir lieu avant l’annonce
+à l’office de l’état civil du canton de Vaud et sans l’autorisation de l’autorité communale. L’enregistrement du décès ne
+peut alors être effectué qu’avec l’autorisation de l’autorité cantonale de surveillance de l’état civil (art. 36 al. 3 OEC).
+5
+Les cas visés par l’article 5, ainsi que la procédure relative aux corps non identifiés, sont réservés.
 
-Lorsque la direction de l'établissement dans lequel le patient est décédé constate que les proches ne pourront être atteints
-que dans un délai qui priverait l'autopsie de son intérêt scientifique, l'autopsie peut être effectuée sur ordre des médecins
-précités, à condition qu'elle offre un intérêt médical exceptionnel, confirmé par un autre médecin. Ce dernier ne doit pas
-avoir soigné le patient durant son hospitalisation et doit être d'un rang au moins équivalent à celui des médecins qui
-ordonnent l'autopsie.
-Art. 14 4
+SECTION III
+
+EXCEPTIONS
+
+Art. 10
+Enfants mort-nés
 1
-
-Les proches du défunt, seuls fondés à s'opposer à l'autopsie, sont:
-– le conjoint, le partenaire enregistré ou la personne qui faisait ménage commun avec le défunt au moment du
-décès;
-– à son défaut, les enfants majeurs;
-– à leur défaut, les père et mère;
-– à leur défaut, les frères et soeurs.
-
+Un enfant est désigné en tant que mort-né s’il ne manifeste aucun signe de vie à la naissance et si son poids est d’au
+moins 500 grammes ou si la gestation a duré au moins 22 semaines entières.
 2
-
-Pour être prise en considération, l'opposition des proches doit être formulée dans un délai de deux heures à partir du
-moment où l'ayant droit est informé du décès et de la décision d'autopsie.
-Art. 15
-1
-
-Les autopsies peuvent également être faites à la demande des proches du défunt ou conformément à l'autorisation de
-celui-ci avant sa mort.
-Art. 16
-1
-
-Sont seuls qualifiés pour pratiquer une autopsie:
-1. le directeur de l'Institut de médecine légale ou ses suppléants;
-2. le directeur de l'Institut de pathologie du Centre hospitalier universitaire vaudois ou ses suppléants,
-spécialement dans les cas prévus à l'article 13.
-
-2
-
-Le département peut, en cas de nécessité, désigner d'autres médecins.
-
+La naissance d’un enfant mort-né doit être annoncée à l’état civil, qui l’enregistre. Les articles 3 et 7 à 9 sont applicables.
 3
-
-Sont réservées les dispositions particulières applicables aux autopsies médico-légales (art. 11, chiffre 1).
-
-Art. 17
+Les cadavres de fœtus, qui ne remplissent pas les critères énoncés à l’alinéa 1 ci-dessus, peuvent être inhumés ou
+incinérés sans que les formalités mentionnées aux articles 3 et 7 à 9 soient remplies.
+4
+…
+Art. 11
+Fragments de corps
 1
-
-L'autopsie doit être pratiquée avec tous les égards dus au défunt et aux survivants. Elle est limitée aux investigations
-absolument indispensables et tout doit être mis en oeuvre pour que le corps soit ensuite rendu à la famille dans un état
-d'intégrité apparente.
-Art. 18
+Les fragments de corps ou ossements humains peuvent être inhumés ou incinérés sans que les formalités mentionnées aux
+articles 3 et 7 à 9 soient remplies, sous réserve que leur découverte soit annoncée à la police ou au ministère public.
+Art. 12
+Plan ORCA
 1
-
-Le paiement des frais résultant des autopsies prévues à l'article 11, chiffre 1, y compris les frais de transport, est réglé par
-la procédure pénale A.
+En cas d’accident entraînant un nombre élevé de décès, en particulier lorsque le plan ORCA est déclenché, il peut être
+provisoirement dérogé aux dispositions du présent règlement concernant l’annonce des décès et le transport des personnes
+décédées, si les circonstances imposent le transport rapide des corps dans une morgue aménagée à cet effet.
 2
-
-Dans les autres cas, ces frais sont payés par:
-– le département, Service de la santé publique et de la planification sanitaire, pour les autopsies prévues à l'article
-11, chiffre 2;
-– les établissements requérants, pour les autopsies prévues à l'article 11, chiffre 3;
-– les personnes qui ont requis les autopsies prévues à l'article 11, chiffre 4.
-
-Art. 19
-Prélèvements sur des cadavres
-1
-Lorsqu'un prélèvement sur un cadavre est justifié par un intérêt scientifique, les dispositions des articles 13, 14 et 20, 3e
-alinéa, sont applicables.
-Art. 20
-1
-
-En cas de prélèvement d'organe à but thérapeutique, selon l'article 27 LSP A, le médecin s'assure que le dossier ne
-comporte pas de mention d'une opposition de la personne décédée à ce genre d'intervention sur son corps.
-2
-
-Le médecin doit, en outre, obtenir l'accord préalable du médecin cantonal ou de son remplaçant. Le médecin cantonal peut
-établir une liste de médecins habilités à donner leur accord en son nom. L'accord préalable ne peut être valablement donné
-par le médecin qui effectuera le prélèvement ou la transplantation.
+La personne désignée en qualité de chef de la morgue dans le cadre du plan ORCA devient de ce fait responsable de
+l’observation des annonces et formalités de décès prévues aux articles 3 et 7 à 9.
 3
-
-Les traces de prélèvement doivent être aussitôt effacées ou atténuées dans toute la mesure du possible.
-
-818.41.1
-
-R. inhumations et incinérations
-
-Art. 21
-Dissection
-1
-La dissection de cadavres ou de parties de cadavres n'est autorisée que pour l'enseignement à la Faculté de médecine de
-l'Université de Lausanne, dans les locaux aménagés à cet effet.
-2
-
-Les dispositions nécessaires concernant ces opérations sont prises par le département et par le Département de
-l'instruction publique et des cultes A.
-Art. 22
-Embaumement
-1
-L'embaumement ne peut être effectué que par un médecin qualifié et agréé par le département.
-2
-
-Ce médecin devra dans les 48 heures dès le décès annoncer le cas au département, qui ordonnera, dans chaque cas
-particulier, les mesures propres à la sauvegarde de l'hygiène et de l'ordre public.
-3
-
-Le département fournit aux communes la liste des médecins autorisés à effectuer l'embaumement.
+Elle veille également, dans la mesure du possible, à l’application des dispositions relatives au transport de personnes
+décédées.
 
 Chapitre III
 
-Convois funèbres, inhumations, incinérations
+Interventions médicales autorisées
+
+Art. 13
+Catégories
+1
+En application des dispositions de la LSP Aen la matière, les interventions médicales qui peuvent être pratiquées sur des
+personnes décédées sont :
+a. les autopsies (section I) ;
+b. les prélèvements et l’utilisation dans l’enseignement (section II) ;
+c. la thanatopraxie (section III).
+2
+La législation fédérale et cantonale en matière de recherche est réservée.
+
+SECTION I
+
+AUTOPSIES
+
+Art. 14
+Règles générales
+1
+L’autopsie doit être pratiquée avec tous les égards dus à la personne décédée et à ses proches, et dans le respect de son
+appartenance culturelle et religieuse.
+2
+Elle est limitée aux investigations indispensables et tout doit être mis en oeuvre pour que le corps soit remis à la
+disposition des proches le plus rapidement possible et dans un état d’intégrité apparente.
+3
+Les autopsies cliniques et privées ne peuvent être pratiquées que si la personne décédée ou ses proches y ont
+expressément consenti, sur la base d’une information adéquate.
+4
+Les proches peuvent obtenir et se faire expliquer le résultat de l’autopsie, sauf si la personne décédée s’y était opposée.
+5
+Dans le cas visé à l’alinéa 4, le médecin ayant effectué l’autopsie peut demander la levée du secret médical au Conseil de
+santé, s’il constate l’existence d’un intérêt public ou privé prépondérant à la communication des résultats aux proches.
+6
+Les dispositions prises par la personne décédée en matière de don d’organes, de tissus ou de cellules sont réservées.
+7
+Les autopsies médico-légales ordonnées par les autorités pénales lorsqu’une enquête le justifie sont également réservées et
+demeurent régies par la législation pénale.
+
+818.41.1
+
+R. décès, sépultures et pompes funébres
+
+Art. 15
+Médecin cantonal
+1
+Conformément à la LSP A, lorsque l’intérêt de la santé publique le justifie, le médecin cantonal peut ordonner une
+autopsie sans le consentement de la personne décédée ou de ses proches.
+2
+Le médecin cantonal agit d’office ou sur requête.
+3
+Dans toute la mesure du possible, il informe de sa décision les proches de la personne décédée avant l’intervention.
+4
+Les proches peuvent dans tous les cas obtenir des renseignements sur les résultats de l’autopsie.
+Art. 16
+Autopsies cliniques
+1
+Lorsqu’un intérêt scientifique le justifie, sont habilités à demander une autopsie clinique :
+a. dans les établissements hospitaliers cantonaux : les médecins chefs de département, les médecins chefs de service, le
+médecin cadre référent, ou leurs remplaçants ;
+b. dans les établissements sanitaires reconnus d’intérêt public : les médecins responsables au sens de la LSP Aet les
+médecins chefs de service ;
+c. dans les autres établissements : le médecin responsable au sens de la LSP.
+Art. 17
+Autopsies privées
+1
+Une autopsie peut être faite à la demande des proches de la personne décédée s’ils justifient d’un intérêt légitime.
+2
+La volonté présumée de la personne décédée prime sur celle des proches.
+3
+En cas de litige, la requête est transmise au médecin cantonal pour décision.
+Art. 18
+Qualification
+1
+Sont seuls qualifiés pour pratiquer une autopsie :
+a. le directeur du CURML ou ses suppléants ;
+b. le directeur de l’Institut universitaire de pathologie de Lausanne ou ses suppléants.
+2
+Le département en charge de la santé (ci-après : le département) peut, en cas de nécessité, désigner d’autres médecins.
+3
+Sont réservées les dispositions particulières applicables aux autopsies médico-légales (art. 14, al. 7).
+Art. 19
+Frais
+1
+Le paiement des frais résultant des autopsies ordonnées par les autorités pénales, y compris les frais de transport, est réglé
+par la procédure pénale.
+2
+Dans les autres cas, ces frais sont payés par :
+a. le département, pour les autopsies prévues à l’article 15 ;
+b. l’établissement requérant pour les autopsies prévues à l’article 16 ;
+c. les personnes qui ont requis les autopsies prévues à l’article 17.
+
+SECTION II
+
+PRÉLÈVEMENTS ET ENSEIGNEMENT
+
+Art. 20
+Prélèvements sur des personnes décédées
+1
+Les prélèvements sur des personnes décédées sont régis par la législation fédérale en matière de transplantation d’organes,
+de tissus et de cellules A.
+2
+La législation pénale demeure réservée.
+Art. 21
+Prélèvements en vue de sépulture
+1
+Tout dispositif biomédical susceptible de provoquer un risque de pollution ou un autre risque pour les installations
+crématoires, notamment les stimulateurs cardiaques, doit être retiré du corps de la personne décédée préalablement à sa
+sépulture.
+2
+Seul un médecin ou un thanatopracteur agréé par le département est habilité à pratiquer ce type de prélèvements.
+3
+La législation fédérale et cantonale en matière de gestion des déchets spéciaux est applicable s’agissant de l’élimination
+de ces dispositifs.
+Art. 22
+Utilisation dans l’enseignement
+1
+L’utilisation de corps ou de parties de corps de personnes décédées n’est autorisée que pour l’enseignement à la Faculté
+de biologie et de médecine de l’Université de Lausanne, dans les locaux aménagés à cet effet, et conformément aux
+exigences de l’éthique biomédicale et de la législation applicable en la matière.
+2
+Les dispositions nécessaires concernant cette utilisation sont prises conjointement par les départements en charge de la
+santé Aet de la formation B.
+
+SECTION III
+
+THANATOPRAXIE
 
 Art. 23
+Règles générales
 1
-
-Est réputé convoi funèbre, au sens du présent règlement, le transport du corps du défunt, avec suite, aux fins d'inhumation
-ou d'incinération, du domicile mortuaire ou du lieu de la cérémonie funèbre au cimetière.
-Art. 24 3
-1
-
-Aucune inhumation ou incinération ni aucun transport de cadavre ne peuvent avoir lieu sans la permission de l'autorité
-communale et avant que le décès ait été déclaré à l'état civil.
+La thanatopraxie ne peut être pratiquée que par un médecin ou un thanatopracteur agréés par le département.
 2
-
-Dans des cas exceptionnels, l'autorité communale peut autoriser l'inhumation, l'incinération ou le transport du corps avant
-la déclaration à l'état civil; elle pourvoit alors à ce que celle-ci ait lieu le plus tôt possible.
-3
-
-L'article 9 est réservé.
-
-Art. 25
-Attributions des autorités communales
-1
-L'organisation et la police des convois funèbres, des inhumations et des incinérations sont du ressort des autorités
-communales. Celles-ci édictent les règlements nécessaires, qui sont soumis à l'approbation du Conseil d'Etat.
-2
-
-Les municipalités prennent toutes les mesures d'exécution propres à assurer la réalisation de ces tâches. Elles veillent
-notamment au maintien de l'ordre et de la bienséance dans les convois et à la libre célébration des cérémonies funèbres
-dans la mesure compatible avec l'ordre public.
-Art. 26
-Prestations communales
-1
-Les prestations relatives aux convois funèbres et aux inhumations sont à la charge de la commune si le décès a eu lieu sur
-son territoire ou si le corps d'une personne qui y est domiciliée a été ramené dans la commune.
-2
-
-Ces prestations comprennent au minimum:
-1. le convoi funèbre (art. 23) ou, le cas échéant, le transfert sans suite du corps du défunt du domicile mortuaire
-ou du lieu de la cérémonie funèbre au cimetière communal ou intercommunal (art. 44) ou au crématoire si ce
-dernier est situé dans la commune;
-2. la fourniture d'une tombe à la ligne;
-3. le creusage et le comblement de la fosse;
-4. la fourniture et la pose d'un piquet de tombe (art. 46);
-5. tout ce qui est nécessaire à un ensevelissement décent lorsque le défunt est dans l'indigence ou lorsqu'il n'a
-laissé en Suisse ou à l'étranger ni parents, ni connaissances qui se chargent des formalités et frais consécutifs au
-décès.
-
-3
-
-Les frais des prestations visées à l'alinéa précédent peuvent être réclamés par la commune du lieu du décès à celle de
-domicile du défunt, pour autant qu'il s'agisse d'une commune du canton. Si tel n'est pas le cas, ces frais peuvent être
-réclamés au département.
-4
-
-Les contestations entre communes sont tranchées par le département, le cas échéant sur préavis du Service de justice et
-législation.
-5
-
-Si le défunt était domicilié dans un autre canton, ces frais sont pris en charge par le département ; en tant que la législation
-fédérale Aet les conventions intercantonales le permettent, le département en réclame le remboursement, selon les cas, soit
-directement aux héritiers intéressés, soit à l'autorité compétente du canton de domicile ou d'origine.
-6
-
-Les décisions du département ont force exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la
-faillite B.
+Le département fournit aux communes la liste des médecins et des thanatopracteurs autorisés à pratiquer.
 
 Police mortuaire, cimetières
 
 818.41.1
 
-Art. 27
-1
-
-Chaque commune doit pourvoir à l'inhumation:
-1. de toutes les personnes décédées sur son territoire, qu'elles y soient domiciliées ou non, à moins que les proches
-du défunt n'établissent avoir obtenu d'une autre commune ou d'un état étranger l'autorisation d'y faire inhumer
-ou incinérer le corps;
-2. si les proches du défunt en font la demande et établissent que l'autorité sanitaire du lieu du décès ne s'oppose
-pas au transport du corps:
-– des personnes domiciliées dans la commune mais décédées hors de son territoire;
-– des personnes domiciliées et décédées hors de la commune mais pour la sépulture desquelles une
-concession de tombe a été accordée dans le cimetière communal.
-
-Art. 28
-1
-
-Tout transfert de cadavre en dehors du territoire communal est à la charge des intéressés, à moins qu'il ne soit ordonné
-d'office par l'autorité compétente.
-Art. 29
-1
-
-Les communes peuvent se réserver le monopole des convois funèbres et des transports des corps mentionnés à l'article 26,
-alinéa 2, chiffre 1, ainsi que des inhumations au cimetière communal et des incinérations.
-2
-
-Elles peuvent également concéder tout ou partie de la gestion de ce service public à une ou plusieurs entreprises privées.
-
 3
 
-L'acte de concession, qui n'entre en vigueur qu'après avoir reçu l'approbation du département, fixe de façon précise
-l'étendue des droits et obligations du concessionnaire. Il met notamment à la charge de ce dernier des prestations
-équivalentes à celles qui incombent à la commune en vertu du présent règlement.
+La thanatopraxie peut exclusivement être pratiquée dans des locaux adaptés, notamment un institut médico-légal.
+Le département est compétent pour édicter des directives en matière de locaux adaptés.
+5
+Si la personne décédée présente un danger de contagion, la thanatopraxie ne pourra être pratiquée que par le CURML et
+avec l’autorisation du médecin cantonal.
+6
+Lorsque la personne décédée doit être incinérée, la thanatopraxie à but de conservation avec usage de produits chimiques
+n’est en principe pas autorisée, sous réserve de la production d’une attestation délivrée par les services techniques du lieu
+d’incinération, confirmant le respect des normes techniques et environnementales en matière de pollution.
 4
 
-L'exploitation des services publics concernant les convois funèbres, les inhumations et les incinérations peut faire l'objet
-de conventions intercommunales au sens de la loi vaudoise sur les communes A.
-Art. 30
-Délais
+Art. 24
+Autorisation d’exercer
 1
-Toute inhumation ou incinération doit avoir lieu dans un délai compris entre 48 et 96 heures après le décès. L'autorité
-communale pourra toutefois autoriser des dérogations sur le vu d'une déclaration médicale constatant qu'aucun motif
-d'hygiène ou de santé publique ne s'y oppose.
+L’exercice de la thanatopraxie est soumis à l’autorisation préalable du département, après consultation du directeur du
+CURML ou du directeur de l’Institut universitaire de pathologie de Lausanne, ou de leurs suppléants respectifs. Une telle
+autorisation n’est pas nécessaire pour les médecins du CURML.
 2
-
-Le délai maximum peut être porté à 120 heures, sans qu'il y ait besoin d'une déclaration médicale, lorsque le corps est
-placé dans une chambre réfrigérée. Le jour et l'heure de l'inhumation ou de l'incinération sont fixés par l'autorité
-communale. A moins de circonstances exceptionnelles, le décès le moins récent a la priorité pour l'inhumation ou
-l'incinération.
+Peuvent seuls être autorisés à exercer les médecins et les porteurs d’un diplôme ou d’une formation reconnue par le
+département. Ce dernier peut également soumettre les demandeurs à une validation d’acquis par le CURML.
 3
-
-Sont réservées les dispositions du titre VII du présent règlement.
-
-Art. 31
-Préposé aux inhumations 4
+Les dispositions de la LSP Aen matière d’octroi et de retrait de l’autorisation de pratiquer sont applicables par analogie.
+Art. 25
+Procédure
 1
-Les communes nomment un préposé aux inhumations et aux incinérations. Celui-ci
-1. délivre le permis d'inhumer ou d'incinérer après production du certificat d'inscription du décès établi par l'office
-de l'état civil;
-2. organise les cérémonies funèbres et assume leur direction, ces deux fonctions pouvant être confiées, sous sa
-surveillance, à un ou plusieurs maîtres de cérémonies;
-3. exécute les tâches qui lui sont attribuées par le règlement communal ou que la municipalité lui confie.
+Les demandes de thanatopraxie sont adressées au département, qui vérifie dans chaque cas qu’aucun obstacle d’ordre
+médico-légal ne s’y oppose et que le thanatopracteur est au bénéfice d’une autorisation.
 2
-
-Le préposé aux inhumations et, lorsqu'ils sont désignés par elle, les maîtres de cérémonies sont assermentés et rétribués
-par la commune. Ils ne peuvent avoir d'intérêts directs ou indirects dans une entreprise de pompes funèbres; il en va de
-même pour leurs conjoints ou leurs partenaires enregistrés.
-Art. 32
-1
-
-Le préposé aux inhumations tient à jour la liste des inhumations et des incinérations, dans la forme requise par le
-département, Service de la santé publique et de la planification sanitaire A; ce dernier remet aux communes qui en font la
-demande le registre nécessaire aux inscriptions.
-2
-
-Lorsque plusieurs communes ont un cimetière en commun (art. 44), l'inscription se fait à la fois dans le registre de la
-commune où le décès a eu lieu et dans celui de la commune où est situé le cimetière.
-3
-
-Les registres des inhumations et des incinérations sont visés chaque année à l'occasion de l'inspection des bureaux
-communaux par le préfet du district, lequel fait rapport au département.
-Art. 33
-Registre des décès
-1
-Tous les décès survenus dans la commune sont inscrits au registre des inhumations et des incinérations. Lorsque
-l'inhumation ou l'incinération est prévue dans une autre commune, le préposé de la commune où le décès est survenu fait
-mention du transfert et de sa destination. Il remet aux intéressés le permis d'inhumer ou d'incinérer.
-
-818.41.1
-
-R. inhumations et incinérations
-
-Art. 34
-1
-
-Les autorités communales sont tenues de conserver dans leurs archives les pièces relatives aux inhumations et aux
-incinérations pendant trente ans au minimum. Le sort ultérieur de ces archives est réglé par le directeur des Archives
-cantonales.
-Art. 35
-Incinérations
-1
-Aucun four crématoire ne peut être construit ni mis en usage sans l'autorisation du département.
-2
-
-Les incinérations ne peuvent avoir lieu que dans les crématoires officiellement autorisés.
-
-Art. 36
-1
-
-Les cendres restent à la disposition des proches: leur transfert est libre. Les cendres peuvent être inhumées à la ligne.
-
-2
-
-Les communes qui possèdent un four crématoire sont tenues en outre de créer dans leur cimetière un emplacement spécial
-pour le dépôt gratuit des cendres de toute personne domiciliée ou décédée sur leur territoire, et qui n'ont pas été réclamées
-par la famille du défunt. L'article 26, alinéa 3, est pour le surplus applicable.
-Art. 37
-1
-
-Les cendres peuvent être inhumées dans une tombe avec l'autorisation du préposé aux inhumations et l'accord des proches
-du défunt inhumé.
-Art. 38
-Exhumations
-1
-Sous réserve des cas d'enquête judiciaire, aucun cadavre ne peut être exhumé sans l'autorisation du département. Les
-demandes d'exhumation sont adressées à cette autorité par l'intermédiaire des préfets.
-Art. 39
-1
-
-L'exhumation a lieu en présence du médecin-délégué ou d'un médecin désigné par le département ainsi que, s'il y a lieu,
-d'un représentant des autorités communales.
-2
-
-Lorsque le directeur de l'Institut de médecine légale ou l'un de ses suppléants assistent à l'exhumation, la présence du
-médecin-délégué n'est pas requise.
+Un émolument est perçu pour la procédure de demande d’autorisation.
 
 Chapitre IV
+SECTION I
 
-Cimetières
+Transport de personnes décédées
+DISPOSITIONS GÉNÉRALES
 
-Art. 40
+Art. 26
+Conditions
 1
-
-Aucune inhumation de corps ne peut être faite en dehors d'un cimetière communal sans une autorisation spéciale du
-département.
-Art. 41
-Administration et police
-1
-L'administration et la police des cimetières ressortissent à la compétence des autorités communales, sous la haute
-surveillance du département.
-Règlement communal
+Les formalités d’annonce nécessaires à tout transport de personne décédée sont fixées aux articles 7 à 9.
 2
-
-Un règlement communal, soumis à l'approbation du Conseil d'Etat, régit l'administration et la police des cimetières et le
-régime des concessions de tombes, des concessions cinéraires et des caveaux.
+Le transport à l’intérieur de l’établissement sanitaire au sein duquel est survenu le décès est autorisé sans que les
+formalités susmentionnées ne soient remplies.
 3
-
-Les cimetières font partie du domaine public communal. Ils sont utilisés exclusivement pour les inhumations, la
-conservation des ossements humains et le dépôt des cendres.
-Art. 42
+Le transport des cendres est libre.
+Art. 27
+Réserves
 1
-
-Les communes veillent à ce que les cimetières soient entretenus, aménagés et clôturés d'une façon convenable. Elles en
-établissent le plan dont un double est envoyé au département.
-Art. 43
-Création et modifications 1
-1
-Toute commune qui décide de créer, d'agrandir ou de modifier un cimetière doit se conformer à la procédure de mise à
-l'enquête prévue par la loi sur l'aménagement du territoire et les constructions A.
+Les dispositions relatives au transport de personnes décédées présentant un risque de contagion prévues aux articles 37 et
+suivants sont réservées.
 2
-
-Le département se prononce sur le projet en application de l'article 120 de cette loi (autorisation spéciale).
-
-Art. 44
-1
-
-Le département peut autoriser des communes voisines à avoir un cimetière commun, lequel est administré par les
-communes intéressées, conformément à la loi sur les communes A.
-
-Police mortuaire, cimetières
-
-818.41.1
-
-Art. 45
-Dispositions applicables à toutes les tombes
-1
-Le plan d'aménagement détermine la succession des cercueils qui doivent être placés à une distance de 30 cm au moins les
-uns des autres.
-2
-
-La profondeur de la fosse doit être dans tous les cas de 1 m 20.
-
-3
-
-La superposition de plusieurs cercueils dans la même fosse n'est possible que si le règlement communal le permet. Les
-règles suivantes doivent être observées:
-1. dans les tombes à la ligne, cette superposition n'est possible que pour l'inhumation simultanée de plusieurs
-cercueils;
-2. le cercueil placé le plus haut doit être inhumé à une profondeur minimum de 1 m 20. Sont réservées les
-dispositions admises pour les caveaux.
-Art. 46
-1
-
-Les fosses sont comblées immédiatement après l'inhumation et pourvues d'un piquet portant un numéro correspondant à
-l'inscription faite au registre des inhumations et des incinérations.
-Art. 47
-1
-
-Chaque cercueil ne doit contenir qu'un cadavre, sauf en cas d'inhumation ou d'incinération simultanée d'une mère avec son
-ou ses nouveau-nés.
-Art. 48 2
-1
-
-L'entretien et l'ornementation des tombes, ainsi que l'installation et l'enlèvement des monuments funéraires font l'objet de
-prescriptions détaillées du règlement communal de cimetière.
-2
-
-L'autorisation d'installer un monument funéraire est donnée par écrit au propriétaire de celui-ci.
-
-3
-
-Cette autorisation doit notamment lui prescrire:
-1. que ledit monument devra être enlevé de la tombe, par lui ou par ses héritiers, dans les six mois qui suivent la
-publication officielle de la décision de désaffectation ou l'avis prévu à l'article 49 du présent règlement;
-2. que, faute par lui ou par ses héritiers de procéder à cette opération ou de formuler une revendication expresse,
-les ayants droit seront réputés avoir fait abandon de leur droit de propriété sur leur monument au profit de la
-commune, et que dès lors celle-ci pourra en disposer librement comme d'une chose sans maître.
-
-4
-
-Le refus d'autorisation doit être motivé.
-
-5
-
-…
-
-Art. 49
-Désaffectation du cimetière
-1
-La désaffectation totale ou partielle d'un cimetière est du ressort des autorités communales, sous réserve des conditions
-ci-après:
-1.
-Tombes à la ligne: lorsqu'il s'est écoulé moins de trente ans depuis la dernière inhumation, la désaffectation ne
-peut être ordonnée sans l'autorisation du département, qui prend l'avis préalable du Conseil de santé.
-La désaffectation est portée à la connaissance du public au moins six mois à l'avance par des avis insérés dans la
-«Feuille des avis officiels» et la presse locale.
-Ces avis mentionnent que les objets et monuments garnissant les tombes devront être repris par les intéressés
-dans le délai fixé, faute de quoi ils pourront être enlevés d'office par l'autorité municipale.
-Sont en outre avisées par écrit de la désaffectation les personnes qui, en qualité de propriétaire, ont fait installer
-un monument funéraire ou, en cas de prédécès de celles-ci, leurs héritiers qui se sont fait connaître comme tels.
-2.
-Concessions: la désaffectation des concessions ne peut être faite qu'à leur échéance ou à celle de leurs
-renouvellements. Les proches du défunt ou, en cas de prédécès de ceux-ci, leurs héritiers connus, en sont
-informés. Les précisions stipulées sous chiffre 1, 3e alinéa du présent article, leur sont communiquées. L'article
-57 est réservé.
-3.
-Les tombes ou niches cinéraires ne faisant pas l'objet d'une concession peuvent être désaffectées après quinze
-ans. Pour le surplus, le chiffre 1 est applicable.
-Art. 50
-1
-
-A l'expiration du délai prévu à l'article précédent, l'autorité municipale dispose librement des objets garnissant les tombes.
-Toutefois, si une revendication expresse de ceux-ci a été formulée en temps utile, cette autorité impartit aux intéressés un
-ultime délai pour procéder à leur enlèvement.
-
-818.41.1
-
-R. inhumations et incinérations
-
-Art. 51
-1
-
-Le sort des ossements humains, au moment de la désaffectation des tombes prévue à l'article 49, est réglé selon l'une des
-trois solutions suivantes:
-1.
-Si les proches le demandent, les ossements peuvent être transférés dans une concession de tombe.
-A l'expiration de la concession, si celle-ci n'est pas renouvelée, les ossements doivent être ou incinérés selon le
-chiffre 2, ou inhumés selon le chiffre 3.
-2.
-Les ossements peuvent être remis aux proches, sur leur demande, exclusivement aux fins d'incinération. La
-preuve de cette opération doit être fournie à l'autorité municipale dans le plus bref délai. Dans ce cas, la
-commune n'est pas tenue de fournir une tombe à la ligne pour le dépôt des cendres.
-3.
-S'il n'est pas fait application des chiffres 1 et 2, la commune conserve ces ossements en terre, les dépose dans un
-ossuaire, ou les incinère.
-2
-
-Les frais des opérations prévues sous chiffres 1 et 2 sont à la charge des requérants. Ceux résultant du chiffre 3 sont
-supportés par la commune.
-Art. 52
-Entretien des tombes 4
-1
-A défaut de dispositions de dernière volonté du défunt, le droit de pourvoir à l'aménagement et à l'entretien de sa tombe
-appartient en premier lieu au conjoint survivant ou au partenaire enregistré s'il faisait ménage commun avec lui à l'époque
-du décès, puis aux autres héritiers légaux selon leur ordre de succession.
-2
-
-Toute contestation entre les intéressés est tranchée, les parties si possibles entendues, par l'autorité municipale. Celle-ci
-s'inspire autant que possible de la volonté présumée du défunt. Elle peut déroger à la règle de l'alinéa précédent si des
-circonstances spéciales le justifient.
-Art. 53
-1
-
-Lorsqu'une tombe est laissée à l'abandon pendant plus d'une année, la commune fixe aux ayants droit (art. 52) un délai
-pour pourvoir à son entretien. Passé ce délai, la commune procède aux aménagements nécessaires, de manière simple et
-décente, à ses frais. Dans ce cas, toute modification ultérieure de l'aménagement de la tombe est soumise à une autorisation
-communale.
-Art. 54
-Dispositions particulières aux tombes à la ligne
-1
-Les fosses sont creusées à la suite les unes des autres, d'une manière continue, sans distinction de confession, de famille
-ou de sexe; sont réservées les dispositions adoptées pour séparer les adultes des enfants, ainsi que celles relatives aux
-concessions.
-Art. 55
-Dispositions particulières aux concessions
-1
-Sous réserve des exigences de l'ordre public, une zone réservée aux concessions de tombes doit être prévue dans le plan
-d'aménagement du cimetière.
-2
-
-L'autorité municipale est compétente pour accorder de telles concessions. Celles-ci ne peuvent être délivrées pour une
-durée inférieure à trente ans ou supérieure à nonante neuf ans. Elles sont renouvelables à moins que des motifs d'ordre
-public ne s'y opposent.
-3
-
-Des concessions peuvent être accordées de façon collective à des communautés religieuses. La réglementation cantonale
-et communale est applicable à toutes les parcelles concessionnées, dans la mesure où elles concernent l'ordre et l'hygiène
-publics.
-Art. 56
-1
-
-La création de caveaux destinés à des inhumations collectives (caveaux de famille, de communautés religieuses, etc.) est
-soumise à l'approbation préalable du département. Chaque demande doit être accompagnée des plans détaillés de la
-construction et de toutes les précisions nécessaires concernant l'utilisation du caveau.
-Art. 57
-1
-
-En cas de désaffectation de tout ou partie du cimetière, le cas échéant avec création d'un nouveau cimetière, le droit
-concédé sur l'ancien terrain s'éteint et est remplacé par un droit identique sur le nouveau terrain.
-2
-
-Il en est de même lorsque le cimetière fait l'objet d'un nouvel aménagement qui entraîne le déplacement, provisoire ou
-définitif, d'une zone réservée aux concessions.
-3
-
-Pendant la durée de la concession, le transfert de la sépulture, monument compris, est à la charge de la commune.
-
-Police mortuaire, cimetières
-
-Chapitre V
-
-818.41.1
-
-Entreprises de pompes funèbres
-
-Art. 58
-Définition
-1
-Est considérée comme exploitant une entreprise de pompes funèbres, au sens du présent règlement, toute personne
-physique ou morale qui se charge professionnellement de tout ou partie des opérations ayant trait, directement ou
-indirectement, aux inhumations ou incinérations, soit notamment:
-1. à la mise en bière et au transport des cadavres;
-2. à la fourniture du personnel et du matériel nécessaire pour les convois et cérémonies funèbres;
-3. aux formalités administratives en rapport avec le décès.
-Art. 59
-Autorisation d'exploiter
-1
-L'exploitation d'une entreprise de pompes funèbres est soumise à l'autorisation du département, lequel demande le préavis
-de la commune où l'entreprise entend exercer son activité et, le cas échéant, celui de l'association professionnelle intéressée.
-2
-
-Le responsable de l'entreprise doit être au bénéfice d'une expérience professionnelle jugée suffisante par le département.
-
-3
-
-L'autorisation peut être refusée si le requérant:
-1. a fait l'objet d'une condamnation pour un crime ou un délit;
-2. a fait l'objet d'un acte de défaut de biens.
-
-4
-
-Les exigences minimales concernant les locaux, le matériel et les véhicules dont l'entreprise doit disposer sont fixées par
-le département, sur préavis de l'association professionnelle.
-5
-
-Lorsque la même personne physique ou morale exploite plusieurs entreprises, elle doit obtenir une autorisation distincte
-pour chacune d'entre elles. L'ouverture d'une succursale doit être annoncée au département. Elle n'est pas soumise à
-autorisation.
-Art. 60
-Règles et usages professionnels
-1
-Les règles et usages professionnels sont établis par le Conseil d'Etat A, après consultation des milieux professionnels.
-2
-
-Les infractions aux règles et usages professionnels peuvent faire l'objet des sanctions disciplinaires prévues à l'article 191
-LSP B. L'instruction est conduite conformément au règlement sur la procédure en matière de retrait d'autorisation de
-pratiquer et de mesures disciplinaires C.
-Art. 61
-Libre choix de l'entreprise
-1
-Il est interdit aux entreprises de pompes funèbres, aux membres de leur personnel et à leurs représentants de solliciter à
-domicile les proches du défunt sans avoir été invités par ces derniers à présenter des offres, comme de rechercher ou de
-solliciter la clientèle sur la voie publique et en particulier à l'intérieur ou dans le voisinage des établissements sanitaires et
-des bureaux officiels. Ces derniers, de leur côté, assurent aux proches le libre choix de l'entreprise de pompes funèbres aux
-services de laquelle ils désirent recourir.
-2
-
-Les membres du personnel des entreprises de pompes funèbres, ainsi que leurs représentants ne peuvent pas faire partie du
-personnel communal ou cantonal.
-
-Chapitre VI
-
-Transport de cadavres
-
-Art. 62
-Transport à l'intérieur du canton
-1
-Aucun transport de cadavre à l'intérieur du canton, ni aucune introduction sur territoire vaudois de cadavre en provenance
-d'un autre canton ne peut avoir lieu avant que le syndic de la commune du lieu de destination ou le fonctionnaire désigné
-par l'autorité communale n'ait donné son accord pour l'inhumation. Fait exception le transfert d'un défunt dans sa commune
-de domicile.
-2
-
-Le transport d'un cadavre en dehors de la commune où a eu lieu le décès est subordonné à l'octroi par la municipalité ou le
-fonctionnaire qu'elle aura désigné d'un permis d'inhumer ou d'incinérer. Toutefois, lorsque celui-ci ne peut être obtenu à
-temps en raison des horaires d'ouverture des bureaux, le transport du corps jusqu'à une morgue, un centre funéraire ou au
-domicile mortuaire peut être effectué nonobstant l'absence de permis à condition que celui-ci soit obtenu au plus tard dans
-les 24 heures ou dès que l'ouverture des bureaux de l'état civil et de l'office communal le permet.
-3
-
-L'établissement d'un laissez-passer n'est pas nécessaire pour le transport d'un cadavre à l'intérieur du canton. Sont
-toutefois réservées les dispositions de l'article 68.
-Art. 63
-Transport d'un cadavre à l'étranger
-1
-L'autorisation de transférer un cadavre à l'étranger doit être demandée au préfet du district dans lequel est survenu le
-décès.
-2
-
-Toutefois, lorsque le corps d'une personne décédée dans un autre canton a été transféré dans le canton en vue de son
-transport à l'étranger, le préfet du lieu de dépôt est habilité à délivrer l'autorisation si celle-ci ne l'a pas été par l'autorité
-compétente du lieu du décès.
-
-818.41.1
-
-R. inhumations et incinérations
-
-Art. 64
-1
-
-Le préfet ne peut délivrer le laissez-passer que sur le vu d'un certificat médical attestant qu'aucun motif d'ordre sanitaire
-ne s'oppose au transfert du cadavre, ainsi que sur le vu du certificat d'inscription du décès.
-2
-
-Il doit en outre prendre l'avis de l'autorité douanière pour le passage de la frontière. Pour le surplus, les dispositions de
-l'article 16 de l'ordonnance fédérale Asont réservées.
-3
-
-Le préfet veille à ce que le transfert soit effectué dans les délais les plus brefs; au besoin, il signale le cas au département.
-
-Art. 65
-Cadavre en provenance de l'étranger
-1
-L'autorisation d'introduire dans le canton un cadavre provenant de l'étranger est donnée conformément à l'article 15 de
-l'ordonnance fédérale.
-Art. 66
-Transport d'un cadavre exhumé
-1
-En cas de transport d'un cadavre exhumé, le médecin qui a assisté à l'exhumation (article 39) veille à l'observation des
-dispositions de l'ordonnance fédérale.
-Art. 67
+Les dispositions spéciales concernant le transport ferroviaire et aéronautique sont réservées.
+Art. 28
 Véhicules
 1
-Les véhicules servant au transport de cadavres sur le territoire du canton doivent être spécialement aménagés à cet effet
-(fourgon, corbillard); des exceptions peuvent être tolérées par l'autorité municipale lorsqu'il s'agit de transporter des
-cadavres d'enfants de moins d'une année. Le médecin cantonal peut autoriser à titre exceptionnel d'autres dérogations.
+Les véhicules servant au transport de personnes décédées sur le territoire du canton doivent être spécialement aménagés à
+cet effet, selon les prescriptions du service cantonal en charge des automobiles A.
+2
+Des exceptions peuvent être admises par l’autorité communale uniquement pour le transport d’enfants décédés avant l’âge
+d’une année. Le médecin cantonal peut autoriser à titre exceptionnel d’autres dérogations.
+3
+Il est interdit d’affecter, même temporairement, ces véhicules à une autre destination.
+4
+La législation en matière de circulation routière Aest applicable pour le surplus.
+Art. 29
+Frais
+1
+Le sort des frais liés au transport de la personne décédée est réglé par les articles 49 et 50 du présent règlement.
+2
+Tout transport de personne décédée hors du territoire communal est à la charge des personnes qui l’ont requis, à moins
+qu’il n’ait été ordonné d’office par une autorité.
+
+SECTION II
+
+DOCUMENTS NÉCESSAIRES
+
+Art. 30
+Dans la commune
+1
+Lorsque le lieu de sépulture se situe dans la commune où s’est produit le décès, le préposé peut renoncer à l’établissement
+formel d’un permis d’inhumer ou d’incinérer.
+Art. 31
+Dans une autre commune
+1
+Le transport de la personne décédée dans une autre commune du canton nécessite :
+a. l’établissement d’un permis d’inhumer ou d’incinérer par le préposé de la commune du lieu du décès, et
+b. l’accord écrit ou oral du préposé de la commune du lieu de destination.
+Art. 32
+Dans un autre canton
+1
+Le transport de la personne décédée dans un autre canton nécessite :
+a. l’établissement d’un permis d’inhumer ou d’incinérer et d’un laissez-passer par le préposé de la commune du lieu du
+
+818.41.1
+
+R. décès, sépultures et pompes funébres
+
+décès, et
+b. l’accord écrit ou oral du fonctionnaire désigné par la législation du canton de destination.
+Art. 33
+A l’étranger
+1
+Les conditions du transport à l’étranger des personnes décédées en Suisse, à l’exclusion de celui de leurs cendres, sont
+fixées par la législation fédérale et les conventions internationales auxquelles la Suisse a adhéré.
+2
+Lorsque le lieu de sépulture se situe à l’étranger, le transport de la personne décédée nécessite :
+a. le laissez-passer du préfet du district dans lequel est survenu le décès, et
+b. l’établissement d’un procès-verbal de mise en bière par la commune du lieu du décès.
+3
+Les documents visés par l’alinéa 2 indiquent avec précision le lieu de destination de la personne décédée.
+4
+Le préfet ne peut délivrer le laissez-passer que sur le vu d’un certificat médical attestant qu’aucun motif d’ordre sanitaire
+ne s’oppose au transfert, ainsi que sur le vu du certificat d’inscription du décès à l’état civil.
+5
+Il doit en outre prendre l’avis de l’autorité douanière pour le passage de la frontière. Pour le surplus, les dispositions de
+l’ordonnance fédérale sur le transport de cadavres sont réservées.
+6
+Lorsque le corps d’une personne décédée dans un autre canton a été transféré sur territoire vaudois en vue de son transport
+à l’étranger, le préfet du lieu de dépôt est habilité à délivrer le laissez-passer si celui-ci ne l’a pas été par l’autorité
+compétente du lieu du décès.
+7
+Le préfet veille à ce que le transfert soit effectué dans les délais les plus brefs.
+Art. 34
+Transport d’un cadavre exhumé
+1
+En cas de transport d’un cadavre exhumé, le médecin qui a assisté à l’exhumation en vertu de l’article 55 veille à
+l’observation des dispositions de l’ordonnance fédérale sur le transport de cadavres A.
+Art. 35
+En provenance d’un autre canton
+1
+L’entrée sur territoire vaudois d’une personne décédée en provenance d’un autre canton nécessite que le préposé du lieu
+de destination ait donné son accord écrit ou oral pour la sépulture.
+Art. 36
+En provenance de l’étranger
+1
+L’autorisation d’introduire dans le canton une personne décédée provenant de l’étranger est donnée conformément aux
+dispositions de l’ordonnance fédérale sur le transport de cadavres A.
+
+SECTION III
+
+CONTAGION
+
+Art. 37
+Annonce
+1
+Les cas des personnes décédées présentant un danger de contagion sont annoncés sans délai au médecin cantonal ou au
+médecin cantonal adjoint.
+Art. 38
+Transport
+1
+Le transport d’une personne décédée présentant un danger de contagion est soumis aux dispositions de l’ordonnance
+fédérale sur le transport de cadavres A.
+Art. 39
+Mesures et isolement
+1
+Le médecin appelé à constater le décès doit prescrire immédiatement les mesures nécessaires pour éviter tout danger de
+contagion.
+2
+La personne décédée est isolée ; si l’isolement ne peut avoir lieu au domicile mortuaire, elle est immédiatement conduite
+dans un endroit approprié désigné et fourni gratuitement par l’autorité communale.
+Art. 40
+Mise en bière
+1
+La mise en bière est faite conformément aux prescriptions de l’ordonnance fédérale sur le transport de cadavres A.
+
+Chapitre V
+SECTION I
+
+Sépultures
+DISPOSITIONS GÉNÉRALES
+
+Art. 41
+Délais
+1
+La sépulture de toute personne décédée doit avoir lieu dans un délai compris entre 48 et 96 heures après le décès.
+2
+Le délai maximum peut être porté à 120 heures, sans qu’il y ait besoin d’une déclaration médicale, lorsque le corps est
+placé dans une chambre réfrigérée dont la température est conforme à la pratique en la matière.
+3
+Des dérogations à ces délais peuvent être autorisées par l’autorité communale sur la base d’une déclaration médicale
+constatant qu’aucun motif de santé publique ou d’hygiène ne s’y oppose.
+4
+Le jour et l’heure de la sépulture sont fixés par le préposé, qui tient compte dans la mesure du possible des demandes des
+familles et des disponibilités des célébrants des cérémonies religieuses.
+5
+Les dispositions relatives aux personnes décédées présentant un risque de contagion sont réservées.
+
+Police mortuaire, cimetières
+
+818.41.1
+
+Art. 42
+Lieux de conservation et de recueillement
+1
+Le département, après consultation des milieux intéressés, peut en outre édicter des directives fixant les conditions à
+remplir pour les lieux de conservation des personnes décédées jusqu’à leur sépulture, ainsi que pour les lieux de
+recueillement destinés aux visites des familles ou des proches.
+
+SECTION II
+
+AUTORITÉS COMMUNALES
+
+Art. 43
+Attributions
+1
+L’organisation et la police des convois funèbres et des sépultures sont du ressort des autorités communales.
+2
+Les communes prennent toutes les mesures d’exécution propres à assurer la réalisation de ces tâches. Elles édictent les
+règlements nécessaires, qui sont soumis à l’approbation du département.
+Art. 44
+Préposé
+1
+Les communes nomment le préposé.
+2
+Le préposé peut s’adjoindre si nécessaire des maîtres de cérémonies, qui sont assermentés et rétribués par la commune.
+3
+Le préposé et les maîtres de cérémonies, ainsi que leurs conjoints ou leurs partenaires enregistrés ne peuvent avoir
+d’intérêts directs ou indirects dans une entreprise de pompes funèbres.
+Art. 45
+Registre
+1
+Tous les décès survenus dans la commune sont inscrits au registre des inhumations et des incinérations, dans la
+forme requise par le département.
+2
+Le département remet le registre nécessaire aux inscriptions aux communes qui en font la demande.
+3
+Le préposé tient à jour le registre, en y portant les indications requises par le département.
+4
+Lorsque la sépulture est prévue dans une autre commune, le préposé de la commune où le décès est survenu indique le
+transfert de la personne décédée et sa destination.
+5
+Lorsque plusieurs communes ont un cimetière en commun (art. 58), l’inscription se fait à la fois dans le registre de la
+commune où le décès a eu lieu et dans celui de la commune où est situé le cimetière.
+6
+Les registres des inhumations et des incinérations sont visés chaque année à l’occasion de l’inspection des bureaux
+communaux par le préfet du district, lequel signale au département toute irrégularité.
+Art. 46
+Archives
+1
+Les autorités communales sont tenues de conserver dans leurs archives les pièces relatives aux inhumations et aux
+incinérations pendant trente ans au minimum.
+2
+Le sort ultérieur de ces archives est réglé par les Archives cantonales vaudoises.
+
+SECTION III
+
+INHUMATIONS
+
+Art. 47
+Obligations communales
+1
+Chaque commune doit pourvoir à l’inhumation de toute personne décédée sur son territoire, qu’elle y soit domiciliée ou
+non, à moins que ses proches n’établissent avoir obtenu d’une autre commune ou d’un Etat étranger l’autorisation d’y faire
+inhumer ou incinérer le corps.
+2
+Si les proches de la personne décédée en font la demande et établissent que l’autorité sanitaire du lieu du décès ne
+s’oppose pas au transport du corps, l’obligation communale de pourvoir à l’inhumation s’étend :
+a. aux personnes domiciliées dans la commune mais décédées hors de son territoire ;
+b. aux personnes domiciliées et décédées hors de la commune mais titulaires d’une concession de tombe dans le
+cimetière communal.
+Art. 48
+Prestations
+1
+Les prestations relatives aux convois funèbres et aux inhumations sont fournies par la commune si le décès a eu lieu sur
+son territoire ou si le corps d’une personne qui y est domiciliée y a été ramené.
+2
+Ces prestations comprennent :
+a. le convoi funèbre ;
+b. la fourniture d’une tombe à la ligne ;
+c. le creusage et le comblement de la fosse ;
+d. la fourniture et la pose d’un piquet de tombe.
+3
+Lorsque la personne décédée n’a laissé en Suisse ou à l’étranger ni parents, ni connaissances qui se chargent des
+formalités consécutives au décès, la commune fournit en outre ce qu’elle estime nécessaire à un ensevelissement décent ; le
+préposé est alors autorisé à mandater une entreprise de pompes funèbres.
+
+818.41.1
+
+R. décès, sépultures et pompes funébres
+
+Art. 49
+Frais d’inhumation
+1
+Les frais des prestations énumérées à l’article 48, alinéa 2 du présent règlement sont à la charge de la commune du lieu du
+dernier domicile fiscal de la personne décédée, à laquelle la commune du lieu de sépulture adresse sa facture, pour autant
+qu’il s’agisse d’une commune du canton.
+2
+Les contestations entre communes sont tranchées par le département.
+3
+Si la personne décédée était domiciliée dans un autre canton ou à l’étranger, la commune du lieu de sépulture adresse sa
+facture au département.
+4
+Si la personne décédée était domiciliée dans un autre canton et que la législation de ce dernier le permet, le département
+en réclame le remboursement aux héritiers ou à l’autorité compétente du canton du dernier domicile fiscal de la personne
+décédée.
+5
+Les décisions du département ont force exécutoire au sens de l’article 80 de la loi fédérale du 11 avril 1889 sur la
+poursuite pour dettes et la faillite (LP) A.
+Art. 50
+Frais d’obsèques
+1
+Les frais des prestations fournies en application de l’article 48, alinéa 3 incombent aux héritiers de la personne décédée,
+pour autant que ceux-ci puissent être retrouvés par l’autorité chargée de la succession.
+2
+Lorsque les héritiers de la personne décédée, en Suisse ou à l’étranger, sont insolvables et que la succession ne comporte
+aucun actif, la facture de ces frais est adressée au département après avoir été produite par le créancier dans la faillite.
+3
+Le département en réclame le remboursement à l’autorité compétente du canton du dernier domicile fiscal de la personne
+décédée lorsque la législation de ce dernier le permet.
+4
+Les décisions du département ont force exécutoire au sens de l’article 80 LP A.
+Art. 51
+Monopole
+1
+Les communes peuvent se réserver le monopole des convois funèbres, des inhumations au cimetière communal et des
+incinérations.
+2
+Elles peuvent également concéder tout ou partie de la gestion de ce service public à une ou plusieurs entreprises privées,
+selon les dispositions fédérales Aet cantonales Brelatives aux marchés publics.
+3
+L’exploitation des services publics concernant les convois funèbres et les sépultures peut faire l’objet de conventions
+intercommunales au sens de la loi du 28 février 1956 sur les communes C.
+
+SECTION IV
+
+INCINÉRATIONS
+
+Art. 52
+Installations
+1
+Aucune installation de crémation ne peut être construite ni mise en service sans l’autorisation du département en charge
+de la sécurité et de l’environnement.
+2
+Les incinérations ne peuvent avoir lieu que dans les installations officiellement autorisées.
+Art. 53
+Cendres
+1
+Les cendres restent à la disposition des proches et leur transport est libre.
+2
+Les communes qui possèdent une installation de crémation sont tenues de créer dans leur cimetière un emplacement
+spécial pour le dépôt gratuit des cendres de toute personne domiciliée ou décédée sur leur territoire qui n’ont pas été
+réclamées.
+3
+Les dispositions relatives à l’inhumation des cendres figurent à l’article 63.
+
+SECTION V
+
+EXHUMATIONS
+
+Art. 54
+Autorisation
+1
+Sous réserve des cas d’enquête judiciaire et de l’alinéa 5 ci-après, toute exhumation nécessite l’autorisation du
+département.
+2
+Les demandes d’exhumation sont adressées à cette autorité par l’intermédiaire des préfets.
+3
+Il incombe aux préfets de vérifier la qualité d’ayant-droit de l’auteur de la demande et de transmettre au département un
+préavis motivé.
+4
+La demande est transmise au département pour décision.
+5
+L’exhumation d’une urne cinéraire est en principe soumise à autorisation du préposé qui décide après avoir vérifié la
+qualité d’ayant droit de l’auteur de la demande.
+6
+En cas de doute ou de conflits d’intérêts, le préposé doit transmettre la demande au préfet, la procédure prévue aux
+alinéas 3 et 4 étant alors applicable.
+Art. 55
+Procédure
+1
+L’exhumation d’un corps inhumé depuis moins de vingt-cinq ans a lieu en présence du médecin-délégué ou d’un médecin
+désigné par le département, ainsi que d’un représentant des autorités communales.
+
+Police mortuaire, cimetières
+
+818.41.1
+
 2
 
-Il est interdit d'affecter, même temporairement, ces véhicules à une autre destination.
-
+La présence d’un médecin n’est pas obligatoire lorsque l’inhumation remonte à plus de vingt-cinq ans ou s’il s’agit d’une
+urne cinéraire.
 3
+Les frais d’exhumation et de transport, ainsi que l’indemnité due au médecin fixée par le Ri-EML A, sont à la charge de la
+personne ou de l’autorité qui a requis cette opération.
+4
+Les dispositions pénales s’appliquent aux frais des exhumations motivées par une enquête judiciaire.
 
-Sous réserve des dispositions de la loi fédérale sur la circulation routière Aet de ses textes d'application B, les autorités
-municipales sont compétentes pour agréer des véhicules appartenant aux entreprises de pompes funèbres et exerçant leur
-activité sur le territoire communal.
+Chapitre VI
+SECTION I
+
+Cimetières
+ORGANISATION
+
+Art. 56
+Réglementation
+1
+L’administration et la police des cimetières sont de la compétence des autorités communales, sous la surveillance du
+département.
+2
+Un règlement communal, soumis à l’approbation du chef du département, régit l’administration et la police des
+cimetières, ainsi que le régime des tombes de corps et cinéraires, des concessions de tombes, des concessions cinéraires et
+des caveaux.
+3
+Les cimetières font partie du domaine public communal.
+4
+Ils sont utilisés exclusivement pour les inhumations, la conservation des ossements humains et le dépôt des cendres.
+5
+Les communes en établissent le plan d’aménagement, dont un double est envoyé au département.
+6
+Aucune inhumation ne peut être faite en dehors d’un cimetière communal sans une autorisation spéciale du département.
+Art. 57
+Création et modification
+1
+Toute commune qui décide de créer, d’agrandir ou de modifier un cimetière doit se conformer à la procédure de mise à
+l’enquête prévue par la loi du 4 décembre 1985 sur l’aménagement du territoire et les constructions A.
+Art. 58
+Cimetière intercommunal
+1
+Le département peut autoriser des communes voisines à avoir un cimetière commun, lequel est administré par les
+communes intéressées dans le cadre d’une forme de collaboration intercommunale conforme aux dispositions de la loi
+du 28 février 1956 sur les communes A.
+
+SECTION II
+
+DISPOSITIONS GÉNÉRALES
+
+Art. 59
+Dispositions applicables à toutes les tombes
+1
+Le plan d’aménagement détermine la succession des tombes qui doivent être placées à une distance de 30 cm au moins les
+unes des autres.
+2
+La profondeur de la fosse doit être de 1 m 20 à l’exception des tombes cinéraires.
+3
+La superposition de plusieurs cercueils dans la même fosse n’est possible que si le règlement communal le permet.
+4
+Les règles suivantes doivent être observées lors de la superposition de plusieurs cercueils :
+a. dans les tombes à la ligne, cette superposition n’est possible que pour l’inhumation simultanée de plusieurs
+cercueils ;
+b. le cercueil placé le plus haut doit être inhumé à une profondeur minimum de 1 m 20.
+5
+Sont réservées les dispositions admises pour les caveaux.
+Art. 60
+Fosses
+1
+Les fosses sont comblées immédiatement après l’inhumation et pourvues d’un piquet portant un numéro correspondant à
+l’inscription faite au registre des inhumations et des incinérations.
+Art. 61
+Cercueils
+1
+Chaque cercueil ne doit contenir qu’une personne décédée, sauf en cas d’inhumation ou d’incinération simultanée d’une
+mère avec son ou ses nouveaux-nés.
+2
+Le département peut édicter des directives concernant les matériaux à utiliser pour les cercueils.
+Art. 62
+Tombes à la ligne
+1
+Les fosses sont creusées à la suite les unes des autres, d’une manière continue, sans distinction de confession, de famille
+ou de sexe.
+2
+Les dispositions adoptées pour séparer les adultes des enfants, ainsi que celles relatives aux concessions sont réservées.
+Art. 63
+Inhumation de cendres
+1
+Les cendres contenues dans une urne peuvent être inhumées dans une tombe à la ligne ou une concession préexistantes,
+avec l’autorisation du préposé et l’accord des ayants droit.
+2
+L’inhumation d’une ou plusieurs urnes cinéraires dans une tombe à la ligne ou dans une concession préexistantes n’a pas
+pour effet de prolonger l’échéance des délais de désaffectation prévus à l’article 71.
+
+818.41.1
+
+R. décès, sépultures et pompes funébres
+
+Art. 64
+Concessions
+1
+Sous réserve des exigences de l’ordre public, une zone réservée aux concessions de tombes doit être prévue dans le plan
+d’aménagement du cimetière.
+2
+L’autorité communale est compétente pour accorder de telles concessions.
+3
+Les concessions ne peuvent être délivrées pour une durée inférieure à trente ans ou supérieure à nonante-neuf ans.
+4
+Elles sont renouvelables, à moins que des motifs d’ordre public ne s’y opposent.
+5
+Elles peuvent être accordées de façon collective à des communautés religieuses.
+6
+La réglementation cantonale et communale est applicable à toutes les parcelles faisant l’objet d’une concession, dans la
+mesure où elle concerne l’ordre et l’hygiène publics.
+Art. 65
+Caveaux
+1
+La création de caveaux destinés à des inhumations collectives (caveaux de famille, de communautés religieuses, etc.) est
+soumise à l’approbation préalable du département.
+2
+Chaque demande doit être accompagnée des plans détaillés de la construction et de toutes les précisions nécessaires
+concernant l’utilisation du caveau.
+
+SECTION III
+
+ENTRETIEN
+
+Art. 66
+Règles générales
+1
+Les communes veillent à ce que les cimetières soient entretenus, aménagés et clôturés.
+2
+L’entretien et l’ornementation des tombes, ainsi que l’installation et l’enlèvement des monuments funéraires font l’objet
+de prescriptions détaillées du règlement communal de cimetière.
+Art. 67
+Monuments funéraires
+1
+L’autorisation d’installer un monument funéraire est donnée par écrit au propriétaire de celui-ci.
+2
+Cette autorisation doit notamment indiquer les règles applicables en cas de désaffectation.
+3
+Le refus d’autorisation doit être motivé.
+Art. 68
+Droit d’entretien
+1
+A défaut de dispositions de dernière volonté de la personne décédée, le droit de pourvoir à l’aménagement et à l’entretien
+de sa tombe appartient en premier lieu au conjoint survivant ou au partenaire enregistré, puis aux autres héritiers légaux
+selon leur ordre de succession.
+2
+L’autorité communale entend les parties avant de trancher toute contestation entre les intéressés.
+3
+Elle s’inspire de la volonté présumée de la personne décédée.
+4
+Elle peut déroger à la règle de l’alinéa 1 si des circonstances spéciales le justifient.
+Art. 69
+Défaut d’entretien
+1
+Lorsqu’une tombe est laissée à l’abandon pendant plus d’une année, la commune fixe aux ayants droit un délai pour
+pourvoir à son entretien.
+2
+Passé ce délai, la commune procède aux aménagements nécessaires, de manière simple et décente, à ses frais.
+3
+Dans ce cas, toute modification ultérieure de l’aménagement de la tombe est soumise à une autorisation communale.
+
+SECTION IV
+
+DÉSAFFECTATION
+
+Art. 70
+Procédure
+1
+La désaffectation totale ou partielle d’un cimetière est du ressort des autorités communales.
+2
+La désaffectation est portée à la connaissance du public au moins six mois à l’avance par des avis insérés dans la "Feuille
+des avis officiels" et la presse locale, ainsi que, cas échéant, sur le site internet de la commune.
+3
+Ces avis mentionnent que les objets et monuments garnissant les tombes devront être repris par les intéressés dans le délai
+fixé, faute de quoi ils pourront être enlevés d’office par l’autorité communale.
+4
+Les personnes qui, en qualité de propriétaire, ont fait installer un monument funéraire ou, en cas de prédécès de celles-ci,
+leurs héritiers ou proches qui se sont fait connaître auprès de la commune, sont en outre avisées par écrit de la
+désaffectation dans la mesure du possible.
+Art. 71
+Délais
+1
+La désaffectation des tombes à la ligne peut être librement ordonnée par la commune lorsqu’il s’est écoulé plus de
+vingt-cinq ans depuis la dernière inhumation de corps.
+2
+La désaffectation des tombes à la ligne est exclue lorsqu’il s’est écoulé moins de vingt-cinq ans depuis la dernière
+inhumation de corps, sous réserve des dérogations pouvant être autorisées par le médecin cantonal dans des cas particuliers.
+3
+La désaffectation des concessions ne peut être faite qu’à leur échéance ou à celle de leur renouvellement. L’article 73 est
+réservé.
+
+Police mortuaire, cimetières
+
+818.41.1
+
 4
 
-Sont réservées les dispositions spéciales concernant le transport de cadavres par chemin de fer C.
+Les proches de la personne décédée ou, en cas de prédécès de ceux-ci, les héritiers qui se sont fait connaître avant la
+désaffectation de la concession en sont informés et les indications figurant à l’article 70 leur sont communiquées.
+5
+Les tombes ou niches cinéraires ne faisant pas l’objet d’une concession peuvent être désaffectées après quinze ans, selon
+la procédure prévue à l’article 70.
+6
+Les tombes d’enfants mort-nés au sens de l’article 10 peuvent être désaffectées après un délai de quinze ans, selon la
+procédure prévue à l’article 70.
+Art. 72
+Objets
+1
+A l’expiration du délai fixé selon l’article 70, alinéa 3, l’autorité communale dispose librement des objets garnissant les
+tombes.
+2
+Si une revendication expresse des intéressés a été formulée en temps utile, l’autorité leur impartit un ultime délai pour
+procéder à leur enlèvement.
+Art. 73
+Concessions
+1
+En cas de désaffectation de tout ou partie du cimetière, le cas échéant avec création d’un nouveau cimetière, le droit
+concédé sur l’ancien terrain s’éteint et est remplacé par un droit identique sur le nouveau terrain.
+2
+Il en est de même lorsque le cimetière fait l’objet d’un nouvel aménagement qui entraîne le déplacement, provisoire ou
+définitif, d’une zone réservée aux concessions.
+3
+Pendant la durée de la concession, le transfert de la sépulture, monument compris, est à la charge de la commune.
+Art. 74
+Ossements
+1
+Le sort des ossements humains au moment de la désaffectation des tombes est réglé selon l’une des trois solutions
+suivantes :
+a. si les proches le demandent, les ossements peuvent être transférés dans une concession de tombe dans le
+même cimetière ; à l’expiration de la concession, si celle-ci n’est pas renouvelée, les ossements doivent être inhumés
+selon la lettre b) ou incinérés selon la lettre c) ;
+b. le transport des ossements, sur demande des proches, en vue d’inhumation dans un cimetière ou un ossuaire situés
+dans une autre commune, un autre canton ou à l’étranger, peut être autorisé par la commune sur le vu d’une
+attestation écrite donnée par le lieu de destination ;
+c. les ossements peuvent être incinérés et les cendres remises aux proches sur leur demande. Dans ce cas, la commune
+n’est pas tenue de fournir une tombe à la ligne pour le dépôt des cendres.
+2
+Si aucun proche ne s’est manifesté dans le délai imparti selon la procédure de l’article 71, et qu’il n’est pas fait application
+de l’alinéa 1 ci-dessus, la commune conserve ces ossements en terre, les dépose dans un ossuaire, ou les incinère.
+3
+Les frais des opérations prévues à l’alinéa premier sont supportés par les requérants, ceux résultant de l’alinéa 2 par la
+commune.
 
 Chapitre VII
 
-Transport et sépulture de cadavres présentant un danger de contagion
+Entreprises de pompes funèbres
 
-Art. 68
+Art. 75
+Autorisation d’exploiter
 1
+L’exploitation d’une entreprise de pompes funèbres est soumise à l’autorisation du département.
+2
+Lorsque la même personne physique ou morale exploite plusieurs entreprises, elle doit obtenir une autorisation distincte
+pour chacune d’entre elles.
+3
+Le responsable de l’entreprise doit remplir les conditions prévues par la LSP A.
+4
+Le département, après consultation de l’association professionnelle, peut édicter des directives fixant les exigences
+minimales en matière :
+a. de formation et d’expérience professionnelles ;
+b. de locaux ;
+c. de matériel.
+5
+Dans tous les cas où l’intérêt de la santé publique l’exige, le responsable de l’entreprise est tenu de fournir au médecin
+cantonal, dans les délais fixés, tous renseignements ou informations chiffrées que celui-ci estime utiles.
+Art. 76
+Succursales
+1
+L’ouverture d’une succursale doit être annoncée au département.
+2
+Elle n’est pas soumise à autorisation si le siège principal se trouve sur territoire vaudois.
+3
+La succursale est tenue de disposer de ses propres locaux et de personnel sur place, notamment pour l’accueil des
+familles.
+Art. 77
+Ethique professionnelle
+1
+Les entreprises et leurs employés sont soumis au devoir de discrétion et à la législation sur la protection des données.
+2
+En toute circonstance, ils observent une conduite conforme à la décence et au respect dus aux morts.
 
-Le transport, l'inhumation, l'incinération et l'exhumation d'un cadavre présentant un danger de contagion sont soumis aux
-dispositions des articles 2 à 13 de l'ordonnance fédérale A. Les cas sont annoncés sans délai au médecin cantonal ou au
-médecin-adjoint désigné par lui.
-Art. 69
-1
+818.41.1
 
-Le médecin traitant ou appelé à constater le décès doit prescrire immédiatement les mesures nécessaires pour éviter tout
-danger de contagion.
-Art. 70
-Morgue
-1
-Le cadavre sera isolé; si l'isolement ne peut avoir lieu dans la maison mortuaire, le cadavre sera immédiatement conduit
-dans un endroit approprié désigné et fourni gratuitement par l'autorité communale.
-Art. 71
-1
+R. décès, sépultures et pompes funébres
 
-La mise en bière sera faite conformément aux prescriptions de l'ordonnance fédérale.
+3
+
+Dans leurs contacts avec les familles en deuil, ils font preuve de la discrétion et des égards exigés par les circonstances, et
+respectent leurs traditions culturelles et religieuses.
+4
+Au cours des services, cérémonies et convois funèbres, ils respectent les consignes qui leur sont données par le personnel
+communal.
+5
+Ils s’abstiennent de formuler toute contestation ou critique à l’égard d’entreprises concurrentes ou des autorités, et suivent
+les voies légales pour faire valoir leurs griefs éventuels.
+Art. 78
+Soins mortuaires
+1
+Les soins mortuaires peuvent être effectués par les employés des entreprises de pompes funèbres, qui veillent à les
+accomplir dans le respect de la dignité de la personne décédée et en adéquation avec ses traditions culturelles et religieuses.
+Art. 79
+Libre choix de l’entreprise
+1
+Les entreprises de pompes funèbres, les membres de leur personnel et leurs représentants ne sont pas autorisés à :
+a. rechercher ou solliciter la clientèle sur la voie publique, en particulier aux abords et à l’intérieur des établissements
+sanitaires et des bureaux administratifs ;
+b. chercher à influencer par quelque moyen que ce soit le personnel d’un établissement sanitaire ou d’une commune en
+vue d’obtenir des avantages qui limiteraient le libre choix de l’entreprise dont doivent bénéficier les familles des
+personnes décédées.
+2
+Les établissements sanitaires et les autorités garantissent à tout moment, aux proches des personnes décédées, le libre
+choix de l’entreprise de pompes funèbres aux services de laquelle ils désirent recourir, et tiennent à leur disposition la liste
+des entreprises de pompes funèbres du canton que leur transmet régulièrement le département.
+3
+Les membres du personnel des entreprises de pompes funèbres, ainsi que leurs représentants ne peuvent pas avoir une
+activité au sein de l’administration communale ou cantonale susceptible d’engendrer des conflits d’intérêts.
+4
+Le cas des entreprises communales créées en application de l’article 51 est réservé.
+Art. 80
+Prévoyance funéraire
+1
+Les entreprises de pompes funèbres qui proposent la conclusion de contrats de prévoyance funéraire sont tenues de
+garantir la fourniture des prestations convenues en cas de cessation d’activité, ou, à défaut, le remboursement intégral des
+montants qui lui ont été versés à l’avance pour ces prestations.
+2
+Il leur incombe par conséquent de justifier d’un fonds de garantie économiquement et juridiquement indépendant de leur
+propre entreprise.
+Art. 81
+Publicité
+1
+Les entreprises de pompes funèbres peuvent rendre publiques, par voie de presse, médias électroniques ou autres supports
+similaires, les informations objectives et véridiques se rapportant à leur activité, notamment :
+a. la nature de leurs prestations ;
+b. leur parcours professionnel ;
+c. leurs horaires d’ouverture.
+2
+Les procédés suivants sont interdits :
+a. les envois de publicité au domicile des proches d’une personne décédée, sous quelque forme que ce soit, à moins
+d’avoir été sollicités par les intéressés ;
+b. la diffusion à large échelle et de façon systématique ou l’envoi indistinct de feuilles publicitaires sur format papier
+ou électronique ;
+c. les indications pouvant induire le public en erreur quant aux services fournis ou au statut de l’entreprise ;
+d. l’utilisation de la mention "officiel" par une entreprise privée ;
+e. toute mention susceptible de porter atteinte à la réputation d’une entreprise concurrente ;
+f. toute forme de publicité qui, par son aspect, ses dimensions ou son contenu présente un caractère manifestement
+excessif ou choquant ; est réputée excessive toute publicité tapageuse qui se manifeste par des superlatifs ou prend
+des formes exagérées, notamment liées à des rabais ou à des comparaisons de prix.
+3
+Lorsque la publicité d’une entreprise de prévoyance funéraire fait apparaître que celle-ci est associée ou liée par contrat ou
+convention avec une ou des entreprises de pompes funèbres, sa publicité est soumise aux règles prévues aux
+alinéas 1 et 2 ci-dessus.
 
 Chapitre VIII
 
 Dispositions finales
 
-Art. 72
-Emoluments
+Art. 82
+Sanctions ou retrait d’autorisation
 1
-Les émoluments exigibles conformément au présent règlement sont fixés par le Conseil d'Etat A.
-Art. 73
-1
-
-L'indemnité due au médecin-délégué pour sa vacation dans le cadre du présent règlement est à la charge:
-1. en cas d'exhumation et de transport de cadavres, de la personne qui a requis ces opérations;
-2. dans les cas prévus à l'article 3, de l'Etat;
-3. dans tous les autres cas, de l'autorité requérante.
-
-Art. 74
-1
-
-L'indemnité due au médecin qui constate le décès et délivre le certificat prévu à l'article premier est à la charge de la
-commune.
+La procédure prévue au titre VI du règlement du 26 janvier 2011 sur l’exercice des professions de la santé As’applique par
+analogie.
 
 Police mortuaire, cimetières
 
 818.41.1
 
+Art. 83
+Voies de droit
+1
+Sous réserve de dispositions spéciales, les décisions prises en application du présent règlement sont susceptibles d’un
+recours devant la Cour de droit administratif et public du Tribunal cantonal.
 2
-
-Lorsque l'intervention du médecin n'aura comporté que l'établissement du constat de décès, les vacations éventuelles pour
-intervention de nuit, le samedi, le dimanche, ou un jour férié, ainsi que l'indemnité de déplacement sont également à la
-charge de la commune. Dans les autres cas, notamment lorsque des soins auront été prodigués immédiatement avant le
-décès, seul le constat est à la charge de la commune.
-3
-
-Le tarif applicable est celui prévu par le règlement du Conseil d'Etat fixant les indemnités pour les prestations et
-expertises médico-légales requises par les autorités judiciaires pénales et par les autorités administratives A.
-4
-
-Cette indemnité peut être réclamée par la commune du lieu du décès à la commune de domicile du défunt. L'article 26,
-alinéas 3 à 6, ci-dessus est applicable par analogie.
-Art. 75 2
-
-…
-
-Art. 76
-Sanctions pénales
+La loi du 28 octobre 2008 sur la procédure administrative Aest applicable.
+Art. 84
+Abrogation
 1
-Les infractions au présent règlement sont poursuivies conformément à la loi sur les contraventions Aet sont passibles d'une
-amende de Fr. 50.- à Fr. 20 000.-.
-Art. 77
+Le règlement du 5 décembre 1986 sur les inhumations, les incinérations et les interventions médicales pratiquées sur des
+cadavres et le règlement du 12 mars 1986 sur les règles et usages professionnels pour les entreprises de pompes funèbres du
+Canton de Vaud sont abrogés.
+Art. 85
+Exécution
 1
-
-L'arrêté du 16 juillet 1975 sur les inhumations, les incinérations et les interventions médicales pratiquées sur des cadavres
-est abrogé.
-Art. 78
-1
-
-Le Département de l'intérieur et de la santé publique Aet, pour ce qui concerne les autorités judiciaires et l'état civil, le
-Département de la justice, de la police et des affaires militaires Bsont chargés de l'exécution du présent règlement qui entre
-immédiatement en vigueur.
-
-Tableau des modifications ( RIMC )
-
-818.41.1
+Le Département de la santé et de l’action sociale est chargé de l’exécution du présent règlement qui entre en vigueur
+le 1er octobre 2012.
 
 en vigueur
 Etat au 01.10.2012
 
-Règlement sur les inhumations, les incinérations et les
-interventions médicales pratiquées sur des cadavres (RIMC)
-
-818.41.1-01
-
-du 05.12.1986
-
-(RA/FAO 1986 474)
-
-ev le 05.12.1986
-
-(RA/FAO 1986 474)
-
-modif. en
-
-(RA/FAO 1990 552)
-
-ev le 24.10.1990
-
-(RA/FAO 1990 552)
-
-bloc le 24.10.1990
-Art.
-43
-
-Alinéa(s)
-
-818.41.1-02
-
-En vigueur le
-
-Etat
-Modification
-
-(RA/FAO 1991 253)
-
-modif. en
-
-historique
-
-ev le 01.07.1991
-
-(RA/FAO 1991 253)
-
-bloc le 21.06.1991
-Art.
-48
-75
-
-Alinéa(s)
-5
-
-818.41.1-03
-
-En vigueur le
-
-Etat
-Abrogation
-Abrogation
-
-(RA/FAO 1991 362)
-
-modif. en
-
-historique
-historique
-
-ev le 10.07.1991
-
-(RA/FAO 1991 362)
-
-bloc le 10.07.1991
-Art.
-3
-8
-24
-
-Alinéa(s)
-3
-
-818.41.1-04
-
-En vigueur le
-
-Etat
-Modification
-Modification
-Modification
-
-(RA/FAO 01.05.2007)
-
-modif. en
-
-historique
-historique
-historique
-
-ev le 01.01.2007
-
-(RA/FAO 01.05.2007)
-
-bloc le 18.04.2007
-Actes liés
-Art.
-5
-7
-14
-31
-52
-
-Alinéa(s)
-1
-1 tt1-2,tt4
-1 tt1
-2
-1
-
-818.41.1-99
-
-En vigueur le
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-
-(RA/FAO 25.09.2012)
-
-acte
-
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.10.2012
-
-abrogé le 12.09.2012
-Art.
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-
-(RA/FAO 25.09.2012)
+Tableau des modifications ( RDSPF )
 
 818.41.1
 
-Tableau des commentaires (RIMC)
+Règlement sur les décès, les sépultures et les pompes
+funèbres (RDSPF)
+
+818.41.1-01
+
+du 12.09.2012
+
+(RA/FAO 25.09.2012)
+
+ev le 01.10.2012
+
+(RA/FAO 25.09.2012)
+
+modif. en
+bloc le 27.09.2017
+
+(RA/FAO 15.12.2017)
+
+ev le 01.01.2018
+
+(RA/FAO 15.12.2017)
+Actes liés
+
+Art.
+8
+
+Alinéa(s)
+1,2
+
+9
+10
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+1,4
+
+Modification
+
+historique
+
+4
+
+Abrogation
+
+historique
+
+818.41.1
+
+Tableau des commentaires (RDSPF)
 
 en vigueur
 
 lien vers acte en vigueur
 
-Règlement sur les inhumations, les incinérations et les interventions médicales
-pratiquées sur des cadavres (RIMC)
-du 05.12.1986
+Règlement sur les décès, les sépultures et les pompes funèbres (RDSPF)
+du 12.09.2012
+
 Préambule
-Comm. A : Ordonnance du 17.06.1974 sur le transport et la sépulture de cadavres présentant un danger
+Comm. A : Loi fédérale du 08.10.2004 sur la transplantation d'organes, de tissus et de cellule d'origine
+humaine (RS 810.21)
+Comm. B : Ordonnance du 16.03.2007 sur la transplantation d'organes, de tissus et de cellules d'origine
+humaine (RS 810.211)
+Comm. C : Ordonnance du 17.06.1974 sur le transport et la sépulture de cadavres présentant un danger
 de contagion ainsi que le transport de cadavres en provenance ou à destination de l’étranger
 (RS 818.61)
-Comm. B : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
-Comm. C : Actuellement Département de la santé et de l'action sociale
+Comm. D : Ordonnance du 28.04.2004 sur l’état civil (RS 211.112.2)
+Comm. E : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
-Art. 5
+Art. 2
 
 lien vers article
 
-Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
+Comm. A : RS section 211.112
+Comm. B : Règlement du 10.01.2007 d'application de la loi du 25.11.1987 sur l'état civil ( RSV 211.11.1)
 
-Art. 11
+Art. 3
+
+lien vers article
+
+Comm. A : RS section 810.2
+
+Art. 4
+
+lien vers article
+
+Comm. A : Règlement du 09.08.2006 ﬁxant les indemnités pour les prestations et expertises médicolégales requises par les autorités judiciaires et administratives (RSV 312.25.1)
+
+Art. 8
+
+lien vers article
+
+Comm. A : RS section 211.112
+Comm. B : RSV section 211.100
+
+Art. 13
 
 lien vers article
 
 Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
-Art. 18
+Art. 15
 
 lien vers article
 
-Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse
-(RSV 312.01)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
+
+Art. 16
+
+lien vers article
+
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
 Art. 20
 
 lien vers article
 
+Comm. A : RS section 810.2
+
+Art. 22
+
+lien vers article
+
+Comm. A : Département de la santé et de l'action sociale
+Comm. B : Département de la formation, de la jeunesse, et de la culture
+
+Art. 24
+
+lien vers article
+
 Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
-Art. 21
+Art. 28
 
 lien vers article
 
-Comm. A : Actuellement Département de l'intérieur
+Comm. A : Actuellement Service des automobiles et de la navigation
+Comm. A : RSV section 741
 
-Art. 26
-
-lien vers article
-
-Comm. A : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
-Comm. B : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-
-Art. 29
+Art. 34
 
 lien vers article
 
-Comm. A : Loi du 28.02.1956 sur les communes (RSV 175.11)
+Comm. A : Ordonnance du 17.06.1974 sur le transport et la sépulture de cadavres présentant un danger
+de contagion ainsi que le transport de cadavres en provenance ou à destination de l'étranger
+(RS 818.61)
 
-Art. 32
+Art. 36
 
 lien vers article
 
-Comm. A : Actuellement Service de la santé publique
+Comm. A : Ordonnance du 17.06.1974 sur le transport et la sépulture de cadavres présentant un danger
+de contagion ainsi que le transport de cadavres en provenance ou à destination de l'étranger
+(RS 818.61)
 
-Art. 43
+Art. 38
+
+lien vers article
+
+Comm. A : Ordonnance du 17.06.1974 sur le transport et la sépulture de cadavres présentant un danger
+de contagion ainsi que le transport de cadavres en provenance ou à destination de l'étranger
+(RS 818.61)
+
+Art. 40
+
+lien vers article
+
+Comm. A : Ordonnance du 17.06.1974 sur le transport et la sépulture de cadavres présentant un danger
+de contagion ainsi que le transport de cadavres en provenance ou à destination de l'étranger
+(RS 818.61)
+
+Art. 49
+
+lien vers article
+
+Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+
+Art. 50
+
+lien vers article
+
+Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+
+Art. 51
+
+lien vers article
+
+Comm. A : Loi fédérale du 16.12.1994 sur les marchés publics (RS 172.056.1)
+Comm. B : Loi du 24.06.1996 sur les marchés publics (RSV 726.01)
+Comm. C : Loi du 28.02.1958 sur les communes (RSV 175.11)
+
+Art. 55
+
+lien vers article
+
+Comm. A : Règlement du 09.08.2006 ﬁxant les indemnités pour les prestations et expertises médicolégales requises par les autorités judiciaires et administratives (RSV 312.25.1)
+
+Art. 57
 
 lien vers article
 
 Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
-Art. 44
+Art. 58
 
 lien vers article
 
 Comm. A : Loi du 28.02.1956 sur les communes (RSV 175.11)
 
-Art. 60
+Art. 75
 
 lien vers article
 
-Comm. A : Règlement du 12.03.1986 sur les règles et usages professionnels pour les entreprises de
-pompes funèbres du Canton de Vaud (RSV 818.41.2)
-Comm. B : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
-Comm. C : Actuellement règlement du 17.03.2004 sur le médiateur, sur l’organisation des Commissions
-d’examen des plaintes de patients, sur le fonctionnement du Conseil de santé et sur la
-procédure en matière de sanctions et de retrait d’autorisation (RSV 811.03.1)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
-Art. 64
+Art. 82
 
 lien vers article
 
-Comm. A : Ordonnance du 17.06.1974 sur le transport et la sépulture de cadavres présentant un danger
-de contagion ainsi que le transport de cadavres en provenance ou à destination de l’étranger
-(RS 818.61)
+Comm. A : Règlement du 26.01.2011 sur l'exercice des professions de la santé ( RSV 811.01.1)
 
-Art. 67
+Art. 83
 
 lien vers article
 
-Comm. A : Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-Comm. B : Loi du 25.11.1974 sur la circulation routière (RSV 741.01)
-Comm. C : Ordonnance du 17.06.1974 sur le transport et la sépulture de cadavres présentant un danger
-de contagion ainsi que le transport de cadavres en provenance ou à destination de l’étranger
-(RS 818.61)
-
-Art. 68
-
-lien vers article
-
-Comm. A : Ordonnance du 17.06.1974 sur le transport et la sépulture de cadavres présentant un danger
-de contagion ainsi que le transport de cadavres en provenance ou à destination de l’étranger
-(RS 818.61)
-
-Art. 72
-
-lien vers article
-
-Comm. A : Règlement du 09.08.2006 ﬁxant les indemnités pour les prestations et expertises médicolégales requises par les autorités judiciaires et administratives (RSV 312.25.1)
-
-Art. 74
-
-lien vers article
-
-Comm. A : Règlement du 09.08.2006 ﬁxant les indemnités pour les prestations et expertises médicolégales requises par les autorités judiciaires et administratives (RSV 312.25.1)
-
-Art. 76
-
-lien vers article
-
-Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
-
-Art. 78
-
-lien vers article
-
-Comm. A : Actuellement Département de la santé et de l'action sociale
-Comm. B : Actuellement Département de l'intérieur
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
