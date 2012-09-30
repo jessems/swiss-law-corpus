@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2012-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20120901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20120901-de-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20121001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. September 2012)
+vom 26. Oktober 2011 (Stand am 1. Oktober 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -77,7 +77,8 @@ druck der Übermittlungszeit auf dem Fax beziehungsweise die Eingangszeit der
 Interneteingabe.
 3 Sind Gesuche, Meldungen und Steigerungsgebote nicht korrekt ausgefüllt oder
 
-unvollständig übermittelt worden, so räumt das BLW eine Nachfrist von drei Arbeitstagen zur Verbesserung ein.
+unvollständig übermittelt worden, so räumt das BLW eine Nachfrist von drei
+Arbeitstagen zur Verbesserung ein.
 
 2. Kapitel:
 Zollansätze, die vom Generaltarif abweichen, und Schwellenpreise
@@ -1072,8 +1073,8 @@ in der TZV geregelt.
 
 17
 
-Bereinigt gemäss Ziff. I der V des EVD vom 19. Juni 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3565).
+Bereinigt gemäss Ziff. I der V des EVD vom 17. Sept. 2012 (AS 2012 5059) und vom
+18. Sept. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 5063).
 
 17
 
@@ -6977,29 +6978,29 @@ Zollansatz je
 1103.1919
 
 1.00
-19.30
-19.30
+15.20
+15.20
 Anhang 2
 Anhang 2
 Anhang 2
-19.30
-19.30
-19.30
-19.30
-19.30
-19.30
-19.30
-63.80
-50.70
-23.60
-50.70
-50.70
+15.20
+15.20
+15.20
+15.20
+15.20
+15.20
+15.20
+56.00
+45.20
+22.90
+45.20
+45.20
 25.60
-50.70
+45.20
 23.40
-50.70
-25.00
-50.70
+45.20
+24.00
+45.20
 
 50
 
@@ -7141,34 +7142,34 @@ Zollansatz je
 1207.5099
 1207.6091
 
-21.80
+20.00
 26.10
-50.70
-50.70
-50.70
-50.70
-50.70
-21.80
-50.70
-25.90
-50.70
-50.70
-21.70
-26.90
-52.90
-50.70
-50.70
-25.90
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
+45.20
+45.20
+45.20
+45.20
+45.20
+20.00
+45.20
+22.30
+45.20
+45.20
+20.00
+25.60
+47.00
+45.20
+45.20
+22.30
+45.20
+45.20
+45.20
+45.20
+45.20
+45.20
+45.20
+45.20
+45.20
+45.20
 0.10
 0.10
 0.10
@@ -7756,21 +7757,21 @@ Zollansatz je 100 kg brutto
 1702.9034
 1702.9038
 
-0.00
-0.00
-0.00
+1.00
+1.00
+1.00
 18.70
 18.70
+1.00
+3.90
+5.20
+10.90
+6.40
+10.90
 0.00
-3.20
-4.30
-9.00
-6.10
-9.00
+1.00
 0.00
-0.00
-0.00
-4.30
+5.20
 18.70
 18.70
 0.00
@@ -7954,8 +7955,8 @@ Landwirtschaft
 Anhang 218
 (Art. 4 und 28)
 
-Zollansätze der Marktordnungen Saatgetreide,
-Futtermittel und Ölsaaten
+Zollansätze der Marktordnungen Saatgetreide, Futtermittel und
+Ölsaaten
 Tarifnummer
 
 0505.9011
@@ -8012,45 +8013,45 @@ brutto
 
 6.00
 5.00
-2.00
+0.00 *
 4.85
-2.00
+0.00 *
 0.35
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 1.25
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 0.35
-0.20
+0.00 *
 0.00
 0.00
 2.00
 2.00
 5.00
 0.00
-8.00
-9.00
+6.00 *
+6.00 *
 28.35
 51.50
-1.60 *
-1.05 *
+1.15 *
+0.75 *
 45.90
 43.00
-9.00
-9.00
+6.00 *
+6.00 *
 0.00
 3.35
-9.00
-9.00
-9.00
-9.00
-9.00
-9.00
+6.00 *
+6.00 *
+6.00 *
+6.00 *
+6.00 *
+6.00 *
 28.35
 
 0508.0091
@@ -8103,21 +8104,21 @@ brutto
 [1]
 
 6.00
-1.00
-0.20
-2.00
+0.00 *
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 1.25
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 1.25
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-2.00
+0.00 *
 0.35
 0.00
 0.00
@@ -8125,25 +8126,25 @@ brutto
 0.00
 5.00
 11.90
-0.80
-8.00
-9.00
+0.60 *
+6.00 *
+6.00 *
 0.95
 51.00
 42.00
-9.00
+6.00 *
 0.85
-8.00
+6.00 *
 0.00
 3.35
-9.00
+6.00 *
 3.00
 5.00
 0.00
-8.00
-8.00
-8.00
-9.00
+6.00 *
+6.00 *
+6.00 *
+6.00 *
 
 0511.9110
 0709.9991
@@ -8195,22 +8196,22 @@ brutto
 [1]
 
 0.00
-8.00
+6.00 *
 1.25
-0.20
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 1.25
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 0.35
-0.10
-2.00
+0.00 *
+0.00 *
 4.85
-2.00
+0.00 *
 0.00
 0.00
 0.00
@@ -8218,24 +8219,24 @@ brutto
 0.00
 3.35
 40.00
-0.80
-7.00
-3.50 *
-9.00
+0.60 *
+5.00 *
+2.50 *
+6.00 *
 0.95
 0.00
-2.00
-0.80
+1.50 *
+0.60 *
 0.95
-9.00
+6.00 *
 0.00
 0.10
 0.15
 0.00
-0.25
-0.25
-0.25
-9.00
+0.20 *
+0.20 *
+0.20 *
+6.00 *
 
 0511.9911
 0712.9070
@@ -8287,38 +8288,38 @@ brutto
 [1]
 
 5.00
-8.00
-2.00
+6.00 *
+0.00 *
 0.35
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 1.25
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 0.35
-0.20
-2.00
+0.00 *
+0.00 *
 4.85
 0.00
 0.00
 0.00
 0.00
 5.00
-9.00
+6.00 *
 28.35
 55.00
-0.70
-0.20 *
-7.00 *
+0.50 *
+0.15 *
+5.00 *
 0.00
 0.00
 45.90
 0.95
-9.00
+6.00 *
 0.00
 0.95
 0.95
@@ -8327,10 +8328,10 @@ brutto
 0.95
 0.95
 57.00
-0.90
+0.60 *
 
-Fassung gemäss Ziff. I der V des BLW vom 20. Aug. 2012, in Kraft seit 1. Sept. 2012
-(AS 2012 4487).
+Fassung gemäss Ziff. I der V des BLW vom 18. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 5065).
 
 916.01
 
@@ -8400,8 +8401,8 @@ brutto
 [1]
 
 0.95
-13.00
-12.00
+11.00 *
+10.00 *
 4.85
 4.85
 10.35
@@ -8515,19 +8516,19 @@ brutto
 (CHF)
 [1]
 
+6.00 *
+8.00 *
+8.00 *
+11.00 *
+11.00 *
 9.00
-10.00
-10.00
-13.00
-13.00
-9.00
-15.00
-13.00
+13.00 *
+11.00 *
 12.00
-15.00 *
+13.00 *
 12.00
-12.00
-15.00 *
+10.00 *
+13.00 *
 4.00
 12.00
 0.00
@@ -8631,8 +8632,8 @@ brutto
 (CHF)
 [1]
 
-8.00
-10.00
+6.00 *
+8.00 *
 3.00
 38.00
 38.00
@@ -8645,7 +8646,7 @@ brutto
 10.35
 10.35
 10.35
-5.00
+1.00 *
 3.00
 5.00
 0.00
@@ -8747,19 +8748,19 @@ brutto
 (CHF)
 [1]
 
-0.25
-12.00
-13.00
-13.00
-13.00
+0.20 *
+9.00 *
+11.00 *
+11.00 *
+11.00 *
 1.00
-13.00
-15.00
-13.00
-19.00
+11.00 *
+13.00 *
+11.00 *
+17.00 *
 11.00
 2.00
-18.00
+16.00 *
 0.00
 1.00
 0.00
@@ -8873,15 +8874,15 @@ brutto
 0.00
 3.00
 0.00
-19.00
-6.00
-9.00
-0.00
-0.00
 0.00 *
+6.00
+7.00 *
 0.00
-4.65 *
-4.65 *
+0.00
+0.00
+0.00
+3.20 *
+3.20 *
 0.00
 
 1209.9991
@@ -9000,7 +9001,7 @@ brutto
 
 4.00
 11.00
-2.00
+0.00 *
 0.00
 0.00
 0.00
@@ -9028,7 +9029,7 @@ brutto
 0.00
 2.00
 10.00
-162.15
+162.00 *
 13.00
 0.00
 
@@ -9073,7 +9074,7 @@ brutto
 
 7.00
 0.00
-4.00 *
+4.00
 0.00
 12.00
 0.00
@@ -9093,7 +9094,7 @@ brutto
 0.00
 0.00
 0.00
-17.00
+0.00 *
 2.00
 0.00
 0.00
@@ -9101,7 +9102,7 @@ brutto
 0.00
 4.00
 0.00
-4.65 *
+3.20 *
 19.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind

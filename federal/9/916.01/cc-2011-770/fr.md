@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2012-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20120901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20120901-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er septembre 2012)
+du 26 octobre 2011 (Etat le 1er octobre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -1114,8 +1114,8 @@ sur l’élevage (RS 916.310)
 
 17
 
-Mise à jour selon le ch. I de l’O du DFE du 19 juin 2012, en vigueur depuis le
-1er juil. 2012 (RO 2012 3565).
+Mise à jour selon le ch. I des O du DFE du 17 sept. 2012 (RO 2012 5059) et du
+18 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5063).
 
 17
 
@@ -1365,13 +1365,6 @@ tarifaire (partiel) complémentaires
 ex 0201.1091
 0201.1099
 0201.2011
-
-0
-20
-109.00 0
-
-05.712
-
 ex 0201.2011
 ex 0201.2011
 ex 0201.2011
@@ -1423,19 +1416,10 @@ ex 0202.2091
 ex 0202.2091
 ex 0202.2091
 ex 0202.2091
+ex 0202.2091
+0202.2099
 
 0
-0
-0
-0
-20
-0
-0
-0
-0
-0
-0
-0
 20
 0
 0
@@ -1462,6 +1446,14 @@ ex 0202.2091
 0
 0
 0
+0
+0
+20
+0
+0
+0
+0
+0
 20
 0
 0
@@ -1474,14 +1466,21 @@ ex 0202.2091
 0
 0
 0
+20
 0
+0
+0
+0
+0
+0
+0
+20
 
-05.3
-05.5
-05.7
 05.712
 
 20
+
+109.00
 
 159.00
 
@@ -1496,15 +1495,6 @@ ex 0202.2091
 159.00
 
 05
-
-05
-05.3
-05.5
-05.7
-05.711
-05.712
-05.713
-05
 05.3
 05.5
 05.7
@@ -1525,6 +1515,18 @@ ex 0202.2091
 05.3
 05.5
 05.7
+05.711
+05.712
+05.713
+05
+05.3
+05.5
+05.7
+05.712
+05
+05.3
+05.5
+05.7
 05.712
 05
 05.3
@@ -1537,6 +1539,7 @@ ex 0202.2091
 05.7
 05.711
 05.712
+05.713
 
 916.01
 
@@ -1545,8 +1548,6 @@ Ordonnance sur les importations agricoles
 Numéro tarifaire Droit de douane
 [1] (CHF)
 
-ex 0202.2091
-0202.2099
 0202.3011
 ex 0202.3011
 ex 0202.3011
@@ -1601,12 +1602,12 @@ ex 0204.2310
 0204.2390
 0204.3010
 ex 0204.3010
+ex 0204.3010
+ex 0204.3010
 
 Nombre de têtes /kg
 brut non soumises au régime du PGI
 
-0
-20
 109.00 0
 0
 0
@@ -1659,13 +1660,14 @@ brut non soumises au régime du PGI
 0
 0
 20
+0
+0
 0
 0
 
 No du contingent Informations
 tarifaire (partiel) complémentaires
 
-05.713
 05
 05.3
 05.5
@@ -1706,6 +1708,8 @@ tarifaire (partiel) complémentaires
 05.72
 05
 05.4
+05.6
+05.7
 
 21
 
@@ -1716,8 +1720,6 @@ Agriculture
 Numéro tarifaire Droit de douane
 [1] (CHF)
 
-ex 0204.3010
-ex 0204.3010
 ex 0204.3010
 0204.3090
 0204.4110
@@ -1772,14 +1774,14 @@ ex 0206.2210
 0206.2910
 ex 0206.2910
 ex 0206.2910
+ex 0206.2910
+0206.2990
 
 22
 
 Nombre de têtes /kg
 brut non soumises au régime du PGI
 
-0
-0
 0
 20
 0
@@ -1834,12 +1836,12 @@ brut non soumises au régime du PGI
 0
 0
 0
+0
+20
 
 No du contingent Informations
 tarifaire (partiel) complémentaires
 
-05.6
-05.7
 05.72
 05
 05.4
@@ -1883,6 +1885,7 @@ tarifaire (partiel) complémentaires
 05
 05.3
 05.5
+05.7
 
 916.01
 
@@ -1897,8 +1900,6 @@ brut non soumises au régime du PGI
 No du contingent Informations
 tarifaire (partiel) complémentaires
 
-ex 0206.2910
-0206.2990
 0206.3091
 0206.3099
 0206.4191
@@ -1953,9 +1954,9 @@ ex 0206.9010
 0207.5110
 0207.5190
 0207.5210
+0207.5290
+0207.5411
 
-0
-20
 0
 20
 0
@@ -2010,6 +2011,8 @@ non soumis au régime du PGI
 0
 20
 0
+20
+0
 
 05.7
 
@@ -2037,8 +2040,8 @@ non soumis au régime du PGI
 30.00
 30.00
 30.00
+30.00
 
-05.7
 05.7
 05.7
 05
@@ -2071,6 +2074,7 @@ non soumis au régime du PGI
 
 06.4
 06.4
+06.4
 
 23
 
@@ -2081,8 +2085,6 @@ Agriculture
 Numéro tarifaire Droit de douane
 [1] (CHF)
 
-0207.5290
-0207.5411
 0207.5419
 0207.5491
 0207.5499
@@ -2137,14 +2139,14 @@ ex 0210.2010
 1601.0031
 1601.0039
 1602.1010
+1602.2071
+1602.2079
 
 24
 
 Nombre de têtes /kg
 brut non soumises au régime du PGI
 
-20
-30.00 0
 20
 30.00 0
 20
@@ -2199,11 +2201,12 @@ brut non soumises au régime du PGI
 75.00 0
 20
 85.00 non soumis au régime du PGI
+0
+20
 
 No du contingent Informations
 tarifaire (partiel) complémentaires
 
-06.4
 06.4
 06.4
 
@@ -2249,6 +2252,7 @@ tarifaire (partiel) complémentaires
 
 06.4
 05.7
+05.7
 
 [3-5]
 
@@ -2259,14 +2263,6 @@ Ordonnance sur les importations agricoles
 Numéro tarifaire Droit de douane
 [1] (CHF)
 
-Nombre de têtes /kg
-brut non soumises au régime du PGI
-
-No du contingent Informations
-tarifaire (partiel) complémentaires
-
-1602.2071
-1602.2079
 1602.3110
 1602.3190
 1602.3210
@@ -2294,45 +2290,38 @@ ex 1602.5091
 1602.9011
 1602.9019
 
-0
+Nombre de têtes /kg
+brut non soumises au régime du PGI
+
+50.00 0
+20
+50.00 0
+20
+50.00 0
+20
+115.00 0
 20
 0
 20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-0
-0
-20
-0
+100.00 0
 0
 0
 20
 0
+0
+0
 20
 0
+20
+140.00 0
 0
 0
 20
 0
 20
 
-05.7
-
-50.00
-50.00
-50.00
-115.00
-
-100.00
-
-140.00
+No du contingent Informations
+tarifaire (partiel) complémentaires
 
 06.4
 06.4
@@ -2387,6 +2376,7 @@ douane applicables.
 concernant les éléments mobiles applicables à l’importation de produits agricoles transformés (RS 632.111.722.1).
 [4-2] Importé sous contingent tarifaire spécial («contingent de fontal»), au tarif de
 50 francs par 100 kg brut.
+
 25
 
 916.01
@@ -4805,9 +4795,6 @@ pour l’alimentation des animaux)
 1003.9059 (orge, pour l’alimentation des animaux)
 1201.9010 (fèves de soja, pour l’alimentation
 des animaux)
-
-39.00
-
 1214.1010 (farine et agglomérés sous forme de pellets,
 de luzerne, pour l’alimentation des animaux)
 1501.1011 (saindoux de porc bruts, pour l’alimentation
@@ -4818,25 +4805,21 @@ pour l’alimentation des animaux)
 animaux)
 2303.1011 (protéines de pommes de terre, pour
 l’alimentation des animaux)
-
-32.00
-
 2304.0010 (tourteaux [pression et extraction] de soja,
 pour l’alimentation des animaux)
 3505.1010 (dextrine et autres amidons modifiés,
 pour l’alimentation des animaux)
 
-45.00
-
+39.00
 78.00
 36.00
 50.00
-
+32.00
 60.00
 40.00
 49.00
 59.00
-
+45.00
 41.00
 
 Lorsqu’un numéro tarifaire correspond à l’un de ces groupes de produits, il est
@@ -6950,12 +6933,12 @@ par 100 kg brut
 [1] (CHF)
 
 1.00
-19.30
-19.30
+15.20
+15.20
 Annexe 2
 Annexe 2
 Annexe 2
-19.30
+15.20
 
 Nombre de kg brut non soumis au
 régime du PGI
@@ -7061,51 +7044,51 @@ Droit de douane
 par 100 kg brut
 [1] (CHF)
 
-19.30
-19.30
-19.30
-19.30
-19.30
-19.30
-63.80
-50.70
-23.60
-50.70
-50.70
+15.20
+15.20
+15.20
+15.20
+15.20
+15.20
+56.00
+45.20
+22.90
+45.20
+45.20
 25.60
-50.70
+45.20
 23.40
-50.70
-25.00
-50.70
-21.80
+45.20
+24.00
+45.20
+20.00
 26.10
-50.70
-50.70
-50.70
-50.70
-50.70
-21.80
-50.70
-25.90
-50.70
-50.70
-21.70
-26.90
-52.90
-50.70
-50.70
-25.90
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
+45.20
+45.20
+45.20
+45.20
+45.20
+20.00
+45.20
+22.30
+45.20
+45.20
+20.00
+25.60
+47.00
+45.20
+45.20
+22.30
+45.20
+45.20
+45.20
+45.20
+45.20
+45.20
+45.20
+45.20
+45.20
+45.20
 0.10
 0.10
 0.10
@@ -7731,15 +7714,15 @@ Numéro tarifaire
 Droit de douane par 100 kg brut
 [1] (CHF)
 
-0.00
-0.00
-0.00
+1.00
+1.00
+1.00
 18.70
 18.70
-0.00
-3.20
-4.30
-9.00
+1.00
+3.90
+5.20
+10.90
 
 Informations complémentaires
 
@@ -7775,12 +7758,12 @@ Droit de douane par 100 kg brut
 1702.9034
 1702.9038
 
-6.10
-9.00
+6.40
+10.90
 0.00
+1.00
 0.00
-0.00
-4.30
+5.20
 18.70
 18.70
 0.00
@@ -8020,45 +8003,45 @@ douane par tarifaire
 
 6.00
 5.00
-2.00
+0.00 *
 4.85
-2.00
+0.00 *
 0.35
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 1.25
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 0.35
-0.20
+0.00 *
 0.00
 0.00
 2.00
 2.00
 5.00
 0.00
-8.00
-9.00
+6.00 *
+6.00 *
 28.35
 51.50
-1.60 *
-1.05 *
+1.15 *
+0.75 *
 45.90
 43.00
-9.00
-9.00
+6.00 *
+6.00 *
 0.00
 3.35
-9.00
-9.00
-9.00
-9.00
-9.00
-9.00
+6.00 *
+6.00 *
+6.00 *
+6.00 *
+6.00 *
+6.00 *
 28.35
 
 0508.0091
@@ -8111,21 +8094,21 @@ douane par tarifaire
 [1]
 
 6.00
-1.00
-0.20
-2.00
+0.00 *
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 1.25
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 1.25
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-2.00
+0.00 *
 0.35
 0.00
 0.00
@@ -8133,25 +8116,25 @@ douane par tarifaire
 0.00
 5.00
 11.90
-0.80
-8.00
-9.00
+0.60 *
+6.00 *
+6.00 *
 0.95
 51.00
 42.00
-9.00
+6.00 *
 0.85
-8.00
+6.00 *
 0.00
 3.35
-9.00
+6.00 *
 3.00
 5.00
 0.00
-8.00
-8.00
-8.00
-9.00
+6.00 *
+6.00 *
+6.00 *
+6.00 *
 
 0511.9110
 0709.9991
@@ -8203,22 +8186,22 @@ douane par tarifaire
 [1]
 
 0.00
-8.00
+6.00 *
 1.25
-0.20
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 1.25
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 0.35
-0.10
-2.00
+0.00 *
+0.00 *
 4.85
-2.00
+0.00 *
 0.00
 0.00
 0.00
@@ -8226,24 +8209,24 @@ douane par tarifaire
 0.00
 3.35
 40.00
-0.80
-7.00
-3.50 *
-9.00
+0.60 *
+5.00 *
+2.50 *
+6.00 *
 0.95
 0.00
-2.00
-0.80
+1.50 *
+0.60 *
 0.95
-9.00
+6.00 *
 0.00
 0.10
 0.15
 0.00
-0.25
-0.25
-0.25
-9.00
+0.20 *
+0.20 *
+0.20 *
+6.00 *
 
 0511.9911
 0712.9070
@@ -8295,38 +8278,38 @@ douane par
 [1]
 
 5.00
-8.00
-2.00
+6.00 *
+0.00 *
 0.35
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 1.25
-0.10
-1.00
+0.00 *
+0.00 *
 4.85
-1.00
+0.00 *
 0.35
-0.20
-2.00
+0.00 *
+0.00 *
 4.85
 0.00
 0.00
 0.00
 0.00
 5.00
-9.00
+6.00 *
 28.35
 55.00
-0.70
-0.20 *
-7.00 *
+0.50 *
+0.15 *
+5.00 *
 0.00
 0.00
 45.90
 0.95
-9.00
+6.00 *
 0.00
 0.95
 0.95
@@ -8335,10 +8318,10 @@ douane par
 0.95
 0.95
 57.00
-0.90
+0.60 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 20 août 2012, en vigueur depuis le
-1er sept. 2012 (RO 2012 4487).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 sept. 2012, en vigueur depuis le
+1er oct. 2012 (RO 2012 5065).
 
 59
 
@@ -8412,8 +8395,8 @@ douane par tarifaire
 [1]
 
 0.95
-13.00
-12.00
+11.00 *
+10.00 *
 4.85
 4.85
 10.35
@@ -8525,19 +8508,19 @@ douane par tarifaire
 (CHF)
 [1]
 
+6.00 *
+8.00 *
+8.00 *
+11.00 *
+11.00 *
 9.00
-10.00
-10.00
-13.00
-13.00
-9.00
-15.00
-13.00
+13.00 *
+11.00 *
 12.00
-15.00 *
+13.00 *
 12.00
-12.00
-15.00 *
+10.00 *
+13.00 *
 4.00
 12.00
 0.00
@@ -8639,8 +8622,8 @@ douane par tarifaire
 (CHF)
 [1]
 
-8.00
-10.00
+6.00 *
+8.00 *
 3.00
 38.00
 38.00
@@ -8653,7 +8636,7 @@ douane par tarifaire
 10.35
 10.35
 10.35
-5.00
+1.00 *
 3.00
 5.00
 0.00
@@ -8753,19 +8736,19 @@ douane par
 (CHF)
 [1]
 
-0.25
-12.00
-13.00
-13.00
-13.00
+0.20 *
+9.00 *
+11.00 *
+11.00 *
+11.00 *
 1.00
-13.00
-15.00
-13.00
-19.00
+11.00 *
+13.00 *
+11.00 *
+17.00 *
 11.00
 2.00
-18.00
+16.00 *
 0.00
 1.00
 0.00
@@ -8848,6 +8831,7 @@ tarifaire
 2309.9011
 2309.9089
 3823.1110
+[1]
 
 Droit de Numéro
 douane par tarifaire
@@ -8879,15 +8863,15 @@ douane par tarifaire
 0.00
 3.00
 0.00
-19.00
-6.00
-9.00
-0.00
-0.00
 0.00 *
+6.00
+7.00 *
 0.00
-4.65 *
-4.65 *
+0.00
+0.00
+0.00
+3.20 *
+3.20 *
 0.00
 
 1209.2911
@@ -9010,7 +8994,7 @@ douane par tarifaire
 0.80
 4.00
 11.00
-2.00
+0.00 *
 0.00
 0.00
 0.00
@@ -9038,7 +9022,7 @@ douane par tarifaire
 0.00
 2.00
 10.00
-162.15
+162.00 *
 13.00
 0.00
 
@@ -9085,7 +9069,7 @@ douane par
 15.00
 7.00
 0.00
-4.00 *
+4.00
 0.00
 12.00
 0.00
@@ -9105,7 +9089,7 @@ douane par
 0.00
 0.00
 0.00
-17.00
+0.00 *
 2.00
 0.00
 0.00
@@ -9113,10 +9097,10 @@ douane par
 0.00
 4.00
 0.00
-4.65 *
+3.20 *
 19.00
 
-[1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
+Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
 sont signalés par un astérisque («*»).
 
 61
