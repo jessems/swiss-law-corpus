@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Ordonnance du 7 novembre 2007 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière (OUMin)"
 short: "OUMin"
 lang: "fr"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20110801-fr-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20121001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ le trafic routier1
 725.116.21
 
 (OUMin)
-du 7 novembre 2007 (Etat le 1er août 2011)
+du 7 novembre 2007 (Etat le 1er octobre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 48, 49a, al. 3, 60 et 62a, al. 3, de la loi fédérale du 8 mars 1960
@@ -74,17 +74,14 @@ Détermination des frais de construction et d’aménagement
 
 Les frais de construction et d’aménagement imputables en totalité ou en partie sont
 définis dans le projet définitif.
-Art. 3
+Art. 35
 
-Frais liés aux fouilles archéologiques
+Intérêts de la protection de la nature et du paysage
 
-1 Les dépenses liées aux fouilles, aux travaux de mise en sûreté ou aux relevés
-
-scientifiques (photographies, esquisses, mensuration) se rapportant à des découvertes historiques sur le tracé des routes nationales sont considérées comme des frais de
-construction et d’aménagement.
-2 Le financement des frais de conservation, de traitement et d’entreposage desdites
-
-découvertes est à la charge des cantons.
+Les dépenses occasionnées par l’accomplissement des tâches de protection des
+intérêts visées à l’art. 3, al. 1, de la loi fédérale du 1er juillet 1966 sur la protection de
+la nature et du paysage6 sont considérées comme des frais de construction et
+d’aménagement.
 Art. 4
 
 Répartition des frais de l’adaptation d’ouvrages militaires
@@ -121,10 +118,17 @@ Taux de contribution
 Lors de l’achèvement du réseau des routes nationales tel qu’il a été décidé, la participation de la Confédération aux coûts de construction imputables se détermine en
 fonction des taux de contribution figurant à l’annexe 1.
 
+5
+6
+
 2
 
+Nouvelle teneur selon le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4605).
+RS 451
+
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
+dans le trafic routier. O
 
 Art. 6
 
@@ -157,7 +161,7 @@ Art. 8
 
 a.
 
-aux parties intégrantes des routes nationales énumérées à l’art. 2 de l’ordonnance du 7 novembre 2007 sur les routes nationales (ORN)5, à l’exception
+aux parties intégrantes des routes nationales énumérées à l’art. 2 de l’ordonnance du 7 novembre 2007 sur les routes nationales (ORN)7, à l’exception
 des installations annexes;
 
 b.
@@ -177,7 +181,7 @@ participation fédérale aux coûts en fonction des intérêts de la route natio
 let. b, et 3 que si les tiers effectuant des travaux d’entretien sur lesdites installations
 ont reçu l’autorisation de l’OFROU avant la planification et l’exécution.
 
-5
+7
 
 RS 725.111
 
@@ -201,7 +205,7 @@ d’un projet
 faisant pas l’objet d’un projet les dépenses inhérentes:
 a.
 
-aux parties intégrantes des routes nationales énumérées à l’art. 2 ORN6, à
+aux parties intégrantes des routes nationales énumérées à l’art. 2 ORN8, à
 l’exception de la chaussée d’un passage supérieur ou inférieur, des installations annexes, des moyens d’exploitation engagés par la police pour les centres de contrôle du trafic lourd ainsi que des équipements pour les autres
 contrôles de la circulation;
 
@@ -224,7 +228,7 @@ Frais de détermination des immissions
 
 1 Les frais découlant de la détermination des immissions au sens de l’art. 27 de
 
-l’ordonnance du 16 décembre 1985 sur la protection de l’air7 sont imputables proportionnellement à la pollution de l’air générée par le trafic routier sur les routes
+l’ordonnance du 16 décembre 1985 sur la protection de l’air9 sont imputables proportionnellement à la pollution de l’air générée par le trafic routier sur les routes
 nationales.
 2 L’OFROU peut conclure des accords sur les prestations avec les cantons. Ces
 
@@ -239,9 +243,15 @@ sont indemnisées.
 2 L’OFROU peut facturer ces charges sous forme de montants forfaitaires. Il peut
 
 conclure des contrats sur les prestations avec les cantons.
+Art. 12
 
-6
-7
+Versement
+
+1 Le versement des contributions liées à l’entretien courant et aux travaux d’entretien
+
+ne faisant pas l’objet d’un projet doit être réglé dans l’accord sur les prestations.
+8
+9
 
 4
 
@@ -249,17 +259,10 @@ RS 725.111
 RS 814.318.142.1
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
-
-Art. 12
+dans le trafic routier. O
 
 725.116.21
 
-Versement
-
-1 Le versement des contributions liées à l’entretien courant et aux travaux d’entretien
-
-ne faisant pas l’objet d’un projet doit être réglé dans l’accord sur les prestations.
 2 Lorsqu’il n’existe pas d’accord sur les prestations pour les services de protection
 
 ou que ce dernier ne contient aucune disposition contraire, les contributions sont
@@ -372,7 +375,7 @@ ville ou d’une agglomération, pour autant que le bénéfice en revienne essen
 6
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
+dans le trafic routier. O
 
 Art. 20
 
@@ -466,14 +469,14 @@ viaires et de transports publics.
 avec l’organisme responsable, dans la convention de financement, les modalités de
 paiement pour les mesures de construction prêtes à être réalisées. Il peut convenir
 avec l’organisme responsable que celui-ci réalise les mesures et que la contribution
-fédérale sera versée ultérieurement (préfinancement par l’organisme responsable).8
+fédérale sera versée ultérieurement (préfinancement par l’organisme responsable).10
 5 Si la contribution est versée à une entreprise au sens de loi du 20 décembre 1957
 
-sur les chemins de fer9, il est possible d’octroyer des prêts sans intérêts et remboursables sous certaines conditions.
+sur les chemins de fer11, il est possible d’octroyer des prêts sans intérêts et remboursables sous certaines conditions.
 6 L’Office fédéral du développement territorial examine périodiquement le respect
 
 des accords sur les prestations.
-Art. 24a10
+Art. 24a12
 
 Préfinancement par l’organisme responsable
 
@@ -517,9 +520,9 @@ Compétence en matière de projets urgents
 1 L’Office fédéral des transports est responsable du suivi et du contrôle financier des
 
 projets ferroviaires et de transports publics urgents.
-8
-9
 10
+11
+12
 
 8
 
@@ -530,11 +533,11 @@ Introduit par le ch. I de l’O du 12 janv. 2011, en vigueur depuis le 1er mars 
 (RO 2011 491).
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
+dans le trafic routier. O
 
 725.116.21
 
-2 L’es contributions et les modalités de paiement pour les projets urgents visés à
+2 Les contributions et les modalités de paiement pour les projets urgents visés à
 
 l’art. 7, al. 1, LFInfr sont déterminées par l’office fédéral compétent, qui rend une
 décision s’il s’agit de projets de transports routiers, ou conclut un accord s’il s’agit
@@ -612,7 +615,7 @@ Charges routières
 
 cantons pour les routes principales et cantonales ainsi que pour les autres routes
 ouvertes aux véhicules à moteur, de même que les dépenses des cantons figurant à
-l’annexe 1 ORN11 pour l’achèvement du réseau des routes nationales tel qu’il a été
+l’annexe 1 ORN13 pour l’achèvement du réseau des routes nationales tel qu’il a été
 décidé. Les chiffres déterminants sont ceux des trois dernières années pour lesquelles il existe des données statistiques.
 2 Les
 
@@ -677,14 +680,14 @@ Exécution
 1 En l’absence de disposition contraire, l’OFROU exécute la présente ordonnance en
 
 accord avec l’Administration fédérale des finances.
-11
+13
 
 10
 
 RS 725.111
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
+dans le trafic routier. O
 
 725.116.21
 
@@ -706,7 +709,7 @@ Dispositions transitoires
 
 1 En ce qui concerne l’indemnisation relative aux terrains et ouvrages d’art qui n’ont
 
-pas changé de propriétaire au sens de l’art 56, al. 3 et 4, ORN12, la réglementation
+pas changé de propriétaire au sens de l’art 56, al. 3 et 4, ORN14, la réglementation
 suivante est applicable:
 a.
 
@@ -745,7 +748,7 @@ Alpes doivent rétroactivement être pris en charge par la Confédération.
 des frais des cantons, toutefois au maximum à 50 % du salaire annuel de base par
 personne concernée. La participation maximale s’élève au maximum à 50 % du
 
-12
+14
 
 RS 725.111
 
@@ -763,44 +766,44 @@ Abrogation du droit en vigueur
 Les ordonnances ci-après sont abrogées:
 1.
 
-ordonnance du 9 novembre 1965 concernant la surveillance de la construction et de l’entretien des routes nationales13;
+ordonnance du 9 novembre 1965 concernant la surveillance de la construction et de l’entretien des routes nationales15;
 
 2.
 
-ordonnance du 8 avril 1987 sur les routes principales14;
+ordonnance du 8 avril 1987 sur les routes principales16;
 
 3.
 
 ordonnance du 25 avril 1990 concernant les contributions aux frais des
 mesures nécessitées par le trafic routier et prises en vertu de l’ordonnance
-sur la protection de l’air15;
+sur la protection de l’air17;
 
 4.
 
 ordonnance du 9 décembre 1985 concernant la répartition des parts du produit de l’impôt sur les huiles minérales destinées au financement de mesures
-autres que techniques16;
+autres que techniques18;
 
 5.
 
-ordonnance du 6 novembre 1991 sur la séparation des courants de trafic17.
+ordonnance du 6 novembre 1991 sur la séparation des courants de trafic19.
 
 Art. 35
 
 Modification du droit en vigueur
 
-...18
+...20
 Art. 36
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-13
-14
 15
 16
 17
 18
+19
+20
 
 12
 
@@ -812,7 +815,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2008.
 La mod. peut être consultée au RO 2007 5987.
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
+dans le trafic routier. O
 
 725.116.21
 
@@ -902,7 +905,7 @@ Annexe 2
 Réseau des routes principales en faveur duquel la Confédération
 octroie des contributions globales
 Numérotation et désignation des tronçons selon l’annexe 2 de l’ordonnance du
-18 décembre 1991 concernant les routes de grand transit19
+18 décembre 1991 concernant les routes de grand transit21
 Légende:
 N
 =
@@ -948,7 +951,7 @@ BE
 
 11
 
-19
+21
 
 14
 
@@ -1064,7 +1067,7 @@ pondéré
 725.116.21
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
+dans le trafic routier. O
 
 Canton
 
@@ -1503,7 +1506,7 @@ pondéré
 725.116.21
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
+dans le trafic routier. O
 
 Canton
 
@@ -1582,6 +1585,7 @@ Ktsgr. Appenzell i. Rh.–Anschluss
 H 447 (Gais)
 Anschluss H 448 Urnäsch–Anschluss
 H 8 Waldstatt
+Part en pour-cent
 
 Longueur g (D/T)
 en km
@@ -1725,24 +1729,18 @@ pondéré
 42,95
 
 426,23
+1.64
 
 17
 
 725.116.21
 
-Canton
-
 Travaux publics
+
+Canton
 
 No de route Tronçon
 
-Longueur g (D/T)
-en km
-
-4xg
-(A/M)
-
-Part en pour-cent
 AI
 
 448
@@ -1820,19 +1818,25 @@ del Bernina–Poschiavo–Campocologno
 –Confine nazionale
 Anschluss H 19 Disentis–Lukmanierpass–Ktsgr. Tessin
 
-Total km
-pondéré
+Longueur g (D/T)
+en km
 
-1.64
 13,25
 
 2,00
 
+4xg
+(A/M)
+
+Total km
+pondéré
+
 7,00
+
+119,25
 
 13,25
 
-119,25
 119,25
 0.46
 
@@ -1948,7 +1952,7 @@ pondéré
 725.116.21
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
+dans le trafic routier. O
 
 Canton
 
@@ -2024,6 +2028,7 @@ Quartino)–Locarno–Brissago–Confine
 nazionale Valmara
 Confine nazionale Gaggiolo–Stabio Est
 Confine nazionale Ponte Tresa–
+raccordo H 399 Agno
 
 Longueur g (D/T)
 en km
@@ -2142,23 +2147,27 @@ pondéré
 
 98,43
 
-22,03
-3,20
-4,88
-
 626,51
 2.40
 
+22,03
+3,20
+
 3,87
 2,54
-4,89
 
 13,14
 4,07
-5,69
 
 374,79
 21,11
+
+4,88
+
+4,89
+
+5,69
+
 51,64
 
 19
@@ -2177,7 +2186,6 @@ No de route Tronçon
 416
 560
 
-raccordo H 399 Agno
 Raccordo H 398 Agno–raccordo N 2
 Lugano Nord–Lugano (Cassarate)3
 Confine nazionale–Dirinella–Gerra–
@@ -2251,6 +2259,7 @@ Jonction H 21 Martigny–La Forclaz–
 Trient–frontière nationale
 Déviation Sion Est–La Muraz
 Anschluss N 9 Visp-West–
+Stalden/Illas–Saas Grund
 
 Longueur g (D/T)
 en km
@@ -2401,39 +2410,33 @@ pondéré
 
 21,54
 3,80
-24,04
 
 2,00
 2,71
-2,00
 
 13,26
 11,76
-14,20
 
 328,77
 55,00
+
+24,04
+
+2,00
+
+14,20
+
 389,37
 
 725.116.21
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
+dans le trafic routier. O
 
 Canton
 
 No de route Tronçon
 
-Longueur g (D/T)
-en km
-
-4xg
-(A/M)
-
-Total km
-pondéré
-
-Stalden/Illas–Saas Grund
 213
 509
 
@@ -2496,6 +2499,15 @@ CH
 3
 
 Total
+
+Longueur g (D/T)
+en km
+
+4xg
+(A/M)
+
+Total km
+pondéré
 
 21,09
 
@@ -2635,7 +2647,7 @@ Jura
 22
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
+dans le trafic routier. O
 
 725.116.21
 
@@ -2710,7 +2722,7 @@ Grolley, Marly, Matran, Neyruz (FR), Le Mouret, Rossens (FR), Senèdes, Villars-
 24
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
+dans le trafic routier. O
 
 725.116.21
 
@@ -2787,7 +2799,7 @@ Communes: Baden, Birmenstorf (AG), Ennetbaden, Fislisbach, Freienwil, Gebenstorf
 26
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
+dans le trafic routier. O
 
 725.116.21
 
@@ -2862,7 +2874,7 @@ Communes: Aigle, Collombey-Muraz, Monthey, Troistorrents, Massongex
 28
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier - O
+dans le trafic routier. O
 
 725.116.21
 

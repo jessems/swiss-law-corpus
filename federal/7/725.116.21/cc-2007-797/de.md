@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Verordnung vom 7. November 2007 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV)"
 short: "MinVV"
 lang: "de"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20110801-de-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20121001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Verwendung der
 zweckgebundenen Mineralölsteuer im Strassenverkehr1
 (MinVV)
-vom 7. November 2007 (Stand am 1. August 2011)
+vom 7. November 2007 (Stand am 1. Oktober 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 48, 49a Absatz 3, 60 und 62a Absatz 3 des Bundesgesetzes
@@ -23,8 +23,8 @@ vom 8. März 19602 über die Nationalstrassen (NSG),
 die Artikel 12 Absatz 1, 13 Absatz 3, 17b Absatz 2 und 38 des
 Bundesgesetzes vom 22. März 19853 über die Verwendung der zweckgebundenen
 Mineralölsteuer (MinVG)
-sowie die Artikel 8 Absatz 2 und 16 des Infrastrukturfondsgesetzes vom 6. Oktober
-20064 (IFG),
+sowie die Artikel 8 Absatz 2 und 16 des Infrastrukturfondsgesetzes vom
+6. Oktober 20064 (IFG),
 verordnet:
 
 1. Kapitel: Gegenstand
@@ -64,16 +64,12 @@ Festlegung der Bau- und Ausbaukosten
 
 Im Ausführungsprojekt wird festgelegt, welche Aufwendungen ganz oder teilweise
 als Bau- und Ausbaukosten gelten.
-Art. 3
+Art. 35
 
-Kosten für archäologische Ausgrabungen
+Interessen des Natur- und Heimatschutzes
 
-1 Die Aufwendungen für die Ausgrabung, die Bergung und die wissenschaftliche
-
-Aufnahme (Fotos, Skizzen, Vermessung) historischer Funde im Trassee der Nationalstrassen gelten als Bau- und Ausbaukosten.
-2 Die Finanzierung der Aufwendungen für die Konservierung, die Bearbeitung und
-
-die Aufbewahrung der Funde ist von den Kantonen zu tragen.
+Die Aufwendungen für die Erfüllung von Aufgaben zum Schutz von Interessen nach
+Artikel 3 Absatz 1 des Bundesgesetzes vom 1. Juli 19666 über den Natur- und Heimatschutz gelten als Bau- und Ausbaukosten.
 Art. 4
 
 Verteilung der Kosten von Anpassungen an militärischen
@@ -115,7 +111,14 @@ Bei der Fertigstellung des beschlossenen Nationalstrassennetzes richtet sich die
 Beteiligung des Bundes an den anrechenbaren Baukosten nach den in Anhang 1
 festgelegten Beitragssätzen.
 
+5
+6
+
 2
+
+Fassung gemäss Ziff. I der V vom 22. Aug. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4605).
+SR 451
 
 Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
 
@@ -146,7 +149,7 @@ Art. 8
 
 a.
 
-die Bestandteile der Nationalstrassen nach Artikel 2 der Nationalstrassenverordnung vom 7. November 20075 (NSV), ausgenommen Nebenanlagen;
+die Bestandteile der Nationalstrassen nach Artikel 2 der Nationalstrassenverordnung vom 7. November 20077 (NSV), ausgenommen Nebenanlagen;
 
 b.
 
@@ -174,7 +177,7 @@ Betrieblicher und projektfreier baulicher Unterhalt
 
 Aufwendungen für:
 
-5
+7
 
 SR 725.111
 
@@ -186,7 +189,7 @@ SR 725.111
 
 a.
 
-die Bestandteile der Nationalstrassen nach Artikel 2 NSV6, ausgenommen
+die Bestandteile der Nationalstrassen nach Artikel 2 NSV8, ausgenommen
 die Fahrbahn eines unter- oder überführenden Verkehrsweges, die Nebenanlagen, die polizeilichen Betriebsmittel der Zentren für Schwerverkehrskontrollen sowie die Einrichtungen für die anderen Verkehrskontrollen;
 
 b.
@@ -208,7 +211,7 @@ Kosten für die Ermittlung der Immissionen
 
 1 Die Kosten für die Ermittlung der Immissionen nach Artikel 27 der Luftreinhalte-
 
-Verordnung vom 16. Dezember 19857 werden gemäss dem Anteil vergütet, den der
+Verordnung vom 16. Dezember 19859 werden gemäss dem Anteil vergütet, den der
 Strassenverkehr auf den Nationalstrassen an der Luftverunreinigung hat.
 2 Das ASTRA kann mit den Kantonen Leistungsvereinbarungen abschliessen. In der
 
@@ -240,8 +243,8 @@ Finanzkontrolle durch die Kantone
 
 1 Bei der Fertigstellung des beschlossenen Nationalstrassennetzes haben die Kantone
 
-ihre die Nationalstrassen betreffenden Tätigkeiten, soweit sie vom Bund mitfinan6
-7
+ihre die Nationalstrassen betreffenden Tätigkeiten, soweit sie vom Bund mitfinan8
+9
 
 4
 
@@ -421,25 +424,25 @@ des öffentlichen Verkehrs ist das Bundesamt für Verkehr zuständig.
 
 der Trägerschaft für die baureifen Massnahmen die Auszahlungsmodalitäten in der
 Finanzierungsvereinbarung. Es kann mit der Trägerschaft vereinbaren, dass diese die
-Massnahmen realisiert und der Bundesbeitrag später ausgerichtet wird (Vorfinanzierung durch die Trägerschaft).8
+Massnahmen realisiert und der Bundesbeitrag später ausgerichtet wird (Vorfinanzierung durch die Trägerschaft).10
 5 Geht
 
 die Zahlung an ein Unternehmen im Sinne des Eisenbahngesetzes vom
-20. Dezember 19579, so können bedingt rückzahlbare, zinslose Darlehen gewährt
+20. Dezember 195711, so können bedingt rückzahlbare, zinslose Darlehen gewährt
 werden.
 
 6 Das Bundesamt für Raumentwicklung überprüft die Einhaltung der Leistungsver-
 
 einbarungen periodisch.
-Art. 24a10
+Art. 24a12
 
 Vorfinanzierung durch die Trägerschaft
 
 1 Die Vorfinanzierung durch die Trägerschaft kann vereinbart werden, wenn:
 
-8
-9
 10
+11
+12
 
 Fassung gemäss Ziff. I der V vom 12. Jan. 2011, in Kraft seit 1. März 2011
 (AS 2011 491).
@@ -520,21 +523,20 @@ Verteilschlüssel für die allgemeinen Beiträge
 1 Die für allgemeine Beiträge im Strassenwesen verfügbaren Mittel werden wie folgt
 
 auf die Kantone verteilt:
-a.
-8
 
-60 Prozent nach der Strassenlänge, und zwar:
+8
 
 Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
 
-1.
-2.
-b.
-
 725.116.21
 
-30 Prozent nach der Länge der Hauptstrassen,
-30 Prozent nach der Länge der Kantons- und der übrigen dem Motorfahrzeugverkehr geöffneten Strassen;
+a.
+
+60 Prozent nach der Strassenlänge, und zwar:
+1. 30 Prozent nach der Länge der Hauptstrassen,
+2. 30 Prozent nach der Länge der Kantons- und der übrigen dem Motorfahrzeugverkehr geöffneten Strassen;
+
+b.
 
 40 Prozent nach den Strassenlasten.
 
@@ -562,7 +564,7 @@ Strassenlasten
 1 Als Strassenlasten gelten die Ausgaben der Kantone für die Haupt- und Kantons-
 
 strassen und für die übrigen dem Motorfahrzeugverkehr geöffneten Strassen sowie
-die Ausgaben der Kantone nach Anhang 1 NSV11 für die Fertigstellung des beschlossenen Nationalstrassennetzes. Massgebend sind die letzten drei Jahre, für die
+die Ausgaben der Kantone nach Anhang 1 NSV13 für die Fertigstellung des beschlossenen Nationalstrassennetzes. Massgebend sind die letzten drei Jahre, für die
 statistische Daten verfügbar sind.
 2 Als Ausgaben gelten die gemäss Strassenrechnung geleisteten Aufwendungen für
 
@@ -594,18 +596,21 @@ Beiträge an Kantone ohne Nationalstrassen
 nerrhoden.
 2 Der Anteil für Beiträge an Kantone ohne Nationalstrassen wird wie folgt verteilt:
 
-a.
-11
+13
 
-60 Prozent nach den Strassenlängen der Kantone;
 SR 725.111
 
 9
 
 725.116.21
-b.
 
 Öffentliche Werke
+
+a.
+
+60 Prozent nach den Strassenlängen der Kantone;
+
+b.
 
 40 Prozent nach den Strassenlasten der Kantone.
 
@@ -639,7 +644,7 @@ Art. 33
 
 1 Bei nicht übertragenen Grundstücken und Bauwerken nach Artikel 56 Absätze 3
 
-und 4 NSV12 gilt bezüglich Entschädigung folgende Regelung:
+und 4 NSV14 gilt bezüglich Entschädigung folgende Regelung:
 a.
 
 Bei Grundstücken ist der Bund in der Höhe seines Anteils beim Erwerb des
@@ -663,8 +668,7 @@ Absatz 1 zu beteiligen. Die Entschädigungen nach Absatz 1 werden angerechnet.
 Kantone anteilsmässig aufgrund des seinerzeitigen Anteils an den Erwerbs- und
 Baukosten zu entschädigen. Die Entschädigungspflicht erlischt 15 Jahre nach der
 Eigentumsübertragung auf den Bund.
-4 Bei gemischt genutzten Gebäuden gelten die Absätze 1 und 2 sinngemäss.
-12
+14
 
 10
 
@@ -674,6 +678,7 @@ Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
 
 725.116.21
 
+4 Bei gemischt genutzten Gebäuden gelten die Absätze 1 und 2 sinngemäss.
 5 Ist die Entschädigung streitig, so erlässt das ASTRA eine Verfügung.
 6 Das UVEK bestimmt, ob und in welchem Umfang die Kosten für Infrastrukturen,
 
@@ -692,43 +697,43 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 9. November 196513 betreffend die Aufsicht über Bau und
+Verordnung vom 9. November 196515 betreffend die Aufsicht über Bau und
 Unterhalt der Nationalstrassen;
 
 2.
 
-Verordnung vom 8. April 198714 über die Hauptstrassen;
+Verordnung vom 8. April 198716 über die Hauptstrassen;
 
 3.
 
-Verordnung vom 25. April 199015 über Beiträge an strassenverkehrsbedingte
+Verordnung vom 25. April 199017 über Beiträge an strassenverkehrsbedingte
 Massnahmen gemäss Luftreinhalte-Verordnung;
 
 4.
 
-Verordnung vom 9. Dezember 198516 über die Verteilung der nicht werkgebundenen Mineralölsteueranteile;
+Verordnung vom 9. Dezember 198518 über die Verteilung der nicht werkgebundenen Mineralölsteueranteile;
 
 5.
 
-Verkehrstrennungsverordnung vom 6. November 199117.
+Verkehrstrennungsverordnung vom 6. November 199119.
 
 Art. 35
 
 Änderung bisherigen Rechts
 
-…18
+…20
 Art. 36
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-13
-14
 15
 16
 17
 18
+19
+20
 
 [AS 1965 1009]
 [AS 1987 725 1278, 1996 2243 3393 Anhang Ziff. 6 Bst. a, 1999 2204 Ziff. II 2387
@@ -827,7 +832,7 @@ Anhang 2
 (Art. 16 und 17)
 
 Hauptstrassennetz, für das der Bund Globalbeiträge gewährt
-Nummerierung und Streckenbezeichnung nach Anhang 2 der Durchgangsstrassenverordnung vom 18. Dezember 199119
+Nummerierung und Streckenbezeichnung nach Anhang 2 der Durchgangsstrassenverordnung vom 18. Dezember 199121
 Legende:
 N
 SN
@@ -877,7 +882,7 @@ BE
 
 219
 
-19
+21
 
 Anschluss N 1 Kirchberg–Langenthal–
 Aegerten–Ktsgr. Aargau
