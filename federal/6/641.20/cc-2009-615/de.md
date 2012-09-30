@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG)"
 short: "MWSTG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20120101-de-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20121001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 641.20
 
 (Mehrwertsteuergesetz, MWSTG)
-vom 12. Juni 2009 (Stand am 1. Januar 2012)
+vom 12. Juni 2009 (Stand am 1. Oktober 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 130 der Bundesverfassung1,
@@ -222,15 +222,15 @@ die Beförderung oder Versendung des Gegenstandes zum Abnehmer oder
 zur Abnehmerin oder in dessen oder deren Auftrag zu einer Drittperson
 beginnt.
 
+2 Als Ort der Lieferung von Elektrizität und Erdgas in Leitungen gilt der Ort, an dem
+
+der Empfänger oder die Empfängerin der Lieferung den Sitz der wirtschaftlichen
 3
 
 641.20
 
 Steuern
 
-2 Als Ort der Lieferung von Elektrizität und Erdgas in Leitungen gilt der Ort, an dem
-
-der Empfänger oder die Empfängerin der Lieferung den Sitz der wirtschaftlichen
 Tätigkeit oder eine Betriebsstätte hat, für welche die Lieferung erbracht wird, oder
 in Ermangelung eines solchen Sitzes oder einer solchen Betriebsstätte der Wohnort
 oder der Ort, von dem aus er oder sie tätig wird.
@@ -285,12 +285,13 @@ f.
 bei Dienstleistungen im Zusammenhang mit einem Grundstück: der Ort, an
 dem das Grundstück gelegen ist; als solche Dienstleistungen gelten namentlich: Vermittlung, Verwaltung, Begutachtung und Schätzung des Grundstückes, Dienstleistungen im Zusammenhang mit dem Erwerb oder der
 Bestellung von dinglichen Rechten am Grundstück, Dienstleistungen im
+Zusammenhang mit der Vorbereitung oder der Koordinierung von Bau-
 
 Mehrwertsteuergesetz
 
 641.20
 
-Zusammenhang mit der Vorbereitung oder der Koordinierung von Bauleistungen wie Architektur-, Ingenieur- und Bauaufsichtsleistungen, Überwachung von Grundstücken und Gebäuden sowie Beherbergungsleistungen;
+leistungen wie Architektur-, Ingenieur- und Bauaufsichtsleistungen, Überwachung von Grundstücken und Gebäuden sowie Beherbergungsleistungen;
 g.
 
 bei Dienstleistungen im Bereich der internationalen Entwicklungszusammenarbeit und der humanitären Hilfe: der Ort, für den die Dienstleistung bestimmt ist.
@@ -348,6 +349,7 @@ vereinbarten Entgelten ohne die Steuer.
 3 Der Sitz im Inland sowie alle inländischen Betriebsstätten bilden zusammen ein
 
 Steuersubjekt.
+
 5
 
 641.20
@@ -409,8 +411,6 @@ von der Steuerpflicht
 1 Die Steuerpflicht beginnt mit der Aufnahme der unternehmerischen Tätigkeit.
 2 Die Steuerpflicht endet:
 
-6
-
 a.
 
 mit der Beendigung der unternehmerischen Tätigkeit;
@@ -419,18 +419,20 @@ b.
 
 bei Vermögensliquidation: mit dem Abschluss des Liquidationsverfahrens.
 
-Mehrwertsteuergesetz
-
-641.20
-
 3 Die
 
 Befreiung von der Steuerpflicht endet, sobald das Total der im letzten
 Geschäftsjahr erzielten Umsätze die Grenze von Artikel 10 Absatz 2 Buchstabe a
+
+6
+
+Mehrwertsteuergesetz
+
+641.20
+
 oder c oder 12 Absatz 3 erreicht hat oder absehbar ist, dass diese Grenze innerhalb
 von 12 Monaten nach der Aufnahme oder Ausweitung der unternehmerischen
 Tätigkeit überschritten wird.
-
 4 Der Verzicht auf die Befreiung von der Steuerpflicht kann frühestens auf den
 
 Beginn der laufenden Steuerperiode erklärt werden.
@@ -550,15 +552,15 @@ c.
 
 Beiträge aus kantonalen Wasser-, Abwasser- oder Abfallfonds an Entsorgungsanstalten oder Wasserwerke;
 
+d.
+
+Spenden;
+
 SR 313.0
 
 Mehrwertsteuergesetz
 
 641.20
-
-d.
-
-Spenden;
 
 e.
 
@@ -634,15 +636,15 @@ das Bestehen eines Stellvertretungsverhältnisses dem Leistungsempfänger
 oder der Leistungsempfängerin ausdrücklich bekannt gibt oder sich dieses
 aus den Umständen ergibt.
 
-9
+3 Findet Absatz 1 in einem Dreiparteienverhältnis Anwendung, so wird das Leis-
+
+tungsverhältnis zwischen der nach aussen auftretenden Person und der die eigent9
 
 641.20
 
 Steuern
 
-3 Findet Absatz 1 in einem Dreiparteienverhältnis Anwendung, so wird das Leis-
-
-tungsverhältnis zwischen der nach aussen auftretenden Person und der die eigentliche Leistung erbringenden Person gleich qualifiziert wie das Leistungsverhältnis
+liche Leistung erbringenden Person gleich qualifiziert wie das Leistungsverhältnis
 zwischen der nach aussen auftretenden Person und der leistungsempfangenden
 Person.
 Art. 21
@@ -697,18 +699,20 @@ in Ziffer 3 aufgeführten Berufe sind, soweit diese Dienstleistungen anteilsmäs
 die Beförderung von kranken oder verletzten Personen oder Personen mit
 Behinderungen in dafür besonders eingerichteten Transportmitteln;
 
-SR 783.0
+8.
+
+Leistungen, die von Einrichtungen der Sozialhilfe und der sozialen Sicherheit erzielt werden, Leistungen von gemeinnützigen Organisationen der
+
+[AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85,
+2007 5645. AS 2012 4993 Anhang Ziff. I]. Siehe heute (AS 2012 4993): Art. 18 des
+Postgesetzes vom 17. Dez. 2010 (SR 783.0).
 
 Mehrwertsteuergesetz
 
 641.20
 
-8.
-
-Leistungen, die von Einrichtungen der Sozialhilfe und der sozialen Sicherheit erzielt werden, Leistungen von gemeinnützigen Organisationen der
 Krankenpflege und der Hilfe zu Hause (Spitex) und von Alters-, Wohn- und
 Pflegeheimen;
-
 9.
 
 die mit der Kinder- und Jugendbetreuung verbundenen Leistungen durch dafür eingerichtete Institutionen;
@@ -734,6 +738,8 @@ der Erziehung und Bildung sowie für kirchliche, karitative und gemeinnützige Z
 festgesetzten Beitrag erbringen;
 14. dem Publikum unmittelbar erbrachte kulturelle Dienstleistungen der nachstehend aufgeführten Arten, sofern hiefür ein besonderes Entgelt verlangt
 wird:
+a. Theater-, musikalische und choreographische Aufführungen sowie
+Filmvorführungen,
 
 11
 
@@ -741,14 +747,11 @@ wird:
 
 Steuern
 
-a.
 b.
 
 c.
 d.
 
-Theater-, musikalische und choreographische Aufführungen sowie
-Filmvorführungen,
 Darbietungen von Schauspielern und Schauspielerinnen, Musikern und
 Musikerinnen, Tänzern und Tänzerinnen und anderen ausübenden
 Künstlern und Künstlerinnen sowie Schaustellern und Schaustellerinnen, einschliesslich Geschicklichkeitsspiele,
@@ -779,6 +782,8 @@ b. die Vermittlung und die Übernahme von Verbindlichkeiten, Bürgschaften und a
 Kreditsicherheiten durch die Kreditgeber und Kreditgeberinnen,
 c. die Umsätze, einschliesslich Vermittlung, im Einlagengeschäft und
 Kontokorrentverkehr, im Zahlungs- und Überweisungsverkehr, im Geschäft mit Geldforderungen, Checks und anderen Handelspapieren;
+steuerbar ist jedoch die Einziehung von Forderungen im Auftrag des
+Gläubigers (Inkassogeschäft),
 12
 
 Mehrwertsteuergesetz
@@ -791,8 +796,6 @@ f.
 
 641.20
 
-steuerbar ist jedoch die Einziehung von Forderungen im Auftrag des
-Gläubigers (Inkassogeschäft),
 die Umsätze, einschliesslich Vermittlung, die sich auf gesetzliche Zahlungsmittel (in- und ausländische Valuten wie Devisen, Banknoten,
 Münzen) beziehen; steuerbar sind jedoch Sammlerstücke (Banknoten
 und Münzen), die normalerweise nicht als gesetzliches Zahlungsmittel
@@ -823,6 +826,7 @@ und Maschinen, die zu einer Betriebsanlage, nicht jedoch zu einer
 Sportanlage gehören,
 e. die Vermietung von Schliessfächern,
 f. die Vermietung von Messestandflächen und einzelner Räume in Messeund Kongressgebäuden;
+22. die Lieferung von im Inland gültigen Postwertzeichen und sonstigen amtlichen Wertzeichen höchstens zum aufgedruckten Wert;
 7
 
 SR 951.31
@@ -833,7 +837,6 @@ SR 951.31
 
 Steuern
 
-22. die Lieferung von im Inland gültigen Postwertzeichen und sonstigen amtlichen Wertzeichen höchstens zum aufgedruckten Wert;
 23. die Umsätze bei Wetten, Lotterien und sonstigen Glücksspielen mit Geldeinsatz, soweit sie einer Sondersteuer oder sonstigen Abgaben unterliegen;
 24. die Lieferung gebrauchter beweglicher Gegenstände, die ausschliesslich zur
 Erbringung von nach diesem Artikel von der Steuer ausgenommenen Leistungen verwendet wurden;
@@ -869,24 +872,23 @@ Leistungen
 1 Die steuerpflichtige Person kann unter Vorbehalt von Absatz 2 durch offenen Aus-
 
 weis der Steuer jede von der Steuer ausgenommene Leistung versteuern (Option).
+2 Die Option ist ausgeschlossen für:
+
+a.
 
 8
 
 14
 
+Leistungen nach Artikel 21 Absatz 2 Ziffern 18, 19 und 23;
+
 SR 831.10
 
 Mehrwertsteuergesetz
 
-641.20
-
-2 Die Option ist ausgeschlossen für:
-
-a.
-
-Leistungen nach Artikel 21 Absatz 2 Ziffern 18, 19 und 23;
-
 b.
+
+641.20
 
 Leistungen nach Artikel 21 Absatz 2 Ziffern 20 und 21, wenn der Gegenstand vom Empfänger oder von der Empfängerin ausschliesslich für private
 Zwecke genutzt wird.
@@ -944,6 +946,12 @@ alle damit zusammenhängenden Leistungen;
 
 das Erbringen von Beförderungsleistungen und Nebentätigkeiten des Logistikgewerbes, wie Beladen, Entladen, Umschlagen, Abfertigen oder Zwischenlagern, im Ausland oder im Zusammenhang mit Gegenständen, die unter Zollüberwachung stehen;
 
+8.
+
+die Lieferung von Luftfahrzeugen an Luftverkehrsunternehmen, die gewerbsmässige Luftfahrt im Beförderungs- oder Charterverkehr betreiben und
+deren Umsätze aus internationalen Flügen jene aus dem Binnenluftverkehr
+übertreffen; Umbauten, Instandsetzungen und Wartungen an Luftfahrzeugen, die solche Luftverkehrsunternehmen im Rahmen einer Lieferung erworben haben; Lieferungen, Instandsetzungen und Wartungen der in diese
+
 SR 631.0
 
 15
@@ -952,14 +960,8 @@ SR 631.0
 
 Steuern
 
-8.
-
-die Lieferung von Luftfahrzeugen an Luftverkehrsunternehmen, die gewerbsmässige Luftfahrt im Beförderungs- oder Charterverkehr betreiben und
-deren Umsätze aus internationalen Flügen jene aus dem Binnenluftverkehr
-übertreffen; Umbauten, Instandsetzungen und Wartungen an Luftfahrzeugen, die solche Luftverkehrsunternehmen im Rahmen einer Lieferung erworben haben; Lieferungen, Instandsetzungen und Wartungen der in diese
 Luftfahrzeuge eingebauten Gegenstände oder der Gegenstände für ihren Betrieb; Lieferungen von Gegenständen zur Versorgung dieser Luftfahrzeuge
 sowie Dienstleistungen, die für den unmittelbaren Bedarf dieser Luftfahrzeuge und ihrer Ladungen bestimmt sind;
-
 9.
 
 die Dienstleistungen von ausdrücklich in fremdem Namen und für fremde
@@ -987,6 +989,16 @@ Eidgenössische Finanzdepartement (EFD) regelt die Bedingungen, unter
 denen Inlandlieferungen zwecks Ausfuhr im Reiseverkehr von der Steuer befreit
 sind, und legt die hierfür erforderlichen Nachweise fest.
 
+3. Kapitel: Bemessungsgrundlage und Steuersätze
+Art. 24
+
+Bemessungsgrundlage
+
+1 Die Steuer wird vom tatsächlich empfangenen Entgelt berechnet. Zum Entgelt
+
+gehören namentlich auch der Ersatz aller Kosten, selbst wenn diese gesondert in
+Rechnung gestellt werden, sowie die von der steuerpflichtigen Person geschuldeten
+öffentlich-rechtlichen Abgaben. Die Absätze 2 und 6 bleiben vorbehalten.
 10
 
 16
@@ -999,16 +1011,6 @@ Mehrwertsteuergesetz
 
 641.20
 
-3. Kapitel: Bemessungsgrundlage und Steuersätze
-Art. 24
-
-Bemessungsgrundlage
-
-1 Die Steuer wird vom tatsächlich empfangenen Entgelt berechnet. Zum Entgelt
-
-gehören namentlich auch der Ersatz aller Kosten, selbst wenn diese gesondert in
-Rechnung gestellt werden, sowie die von der steuerpflichtigen Person geschuldeten
-öffentlich-rechtlichen Abgaben. Die Absätze 2 und 6 bleiben vorbehalten.
 2 Bei Leistungen an eng verbundene Personen (Art. 3 Bst. h) gilt als Entgelt der
 
 Wert, der unter unabhängigen Dritten vereinbart würde.
@@ -1061,13 +1063,22 @@ a.
 
 12
 
+13
+
 auf der Lieferung folgender Gegenstände:
 1. Wasser in Leitungen,
-Fassung des ersten Teilsatzes gemäss Ziff. I der V vom 21. April 2010 über die Anhebung
+2. Nahrungsmittel und Zusatzstoffe nach dem Lebensmittelgesetz vom
+9. Oktober 199213,
+3. Vieh, Geflügel, Fische,
+4. Getreide,
+5. Sämereien, Setzknollen und -zwiebeln, lebende Pflanzen, Stecklinge,
+Pfropfreiser sowie Schnittblumen und Zweige, auch zu Arrangements,
+Sträussen, Kränzen und dergleichen veredelt; gesonderte RechnungsFassung des ersten Teilsatzes gemäss Ziff. I der V vom 21. April 2010 über die Anhebung
 der Mehrwertsteuersätze zur befristeten Zusatzfinanzierung der Invalidenversicherung, in
 Kraft von 1. Jan. 2011 bis 31. Dez. 2017 (AS 2010 2055).
 Fassung gemäss Ziff. I der V vom 21. April 2010 über die Anhebung der Mehrwertsteuersätze zur befristeten Zusatzfinanzierung der Invalidenversicherung, in Kraft von
 1. Jan. 2011 bis 31. Dez. 2017 (AS 2010 2055).
+SR 817.0
 
 17
 
@@ -1075,23 +1086,12 @@ Fassung gemäss Ziff. I der V vom 21. April 2010 über die Anhebung der Mehrwert
 
 Steuern
 
-2.
-3.
-4.
-5.
-
 6.
 7.
 8.
 9.
 
-Nahrungsmittel und Zusatzstoffe nach dem Lebensmittelgesetz vom
-9. Oktober 199213,
-Vieh, Geflügel, Fische,
-Getreide,
-Sämereien, Setzknollen und -zwiebeln, lebende Pflanzen, Stecklinge,
-Pfropfreiser sowie Schnittblumen und Zweige, auch zu Arrangements,
-Sträussen, Kränzen und dergleichen veredelt; gesonderte Rechnungsstellung vorausgesetzt, unterliegt die Lieferung dieser Gegenstände
+stellung vorausgesetzt, unterliegt die Lieferung dieser Gegenstände
 auch dann dem reduzierten Steuersatz, wenn sie in Kombination mit einer zum Normalsatz steuerbaren Leistung erbracht wird,
 Futtermittel, Silagesäuren, Streumittel für Tiere,
 Dünger, Pflanzenschutzmittel, Mulch und anderes pflanzliches Abdeckmaterial,
@@ -1131,19 +1131,6 @@ berechnet wird.
 
 tungen näher; dabei beachtet er das Gebot der Wettbewerbsneutralität.
 
-13
-14
-
-18
-
-SR 817.0
-Fassung gemäss Ziff. I der V vom 21. April 2010 über die Anhebung der Mehrwertsteuersätze zur befristeten Zusatzfinanzierung der Invalidenversicherung, in Kraft von
-1. Jan. 2011 bis 31. Dez. 2017 (AS 2010 2055).
-
-Mehrwertsteuergesetz
-
-641.20
-
 4. Kapitel: Rechnungsstellung und Steuerausweis
 Art. 26
 
@@ -1153,6 +1140,18 @@ Rechnung
 
 oder der Leistungsempfängerin auf Verlangen eine Rechnung auszustellen, die den
 Anforderungen nach den Absätzen 2 und 3 genügt.
+
+14
+
+18
+
+Fassung gemäss Ziff. I der V vom 21. April 2010 über die Anhebung der Mehrwertsteuersätze zur befristeten Zusatzfinanzierung der Invalidenversicherung, in Kraft von
+1. Jan. 2011 bis 31. Dez. 2017 (AS 2010 2055).
+
+Mehrwertsteuergesetz
+
+641.20
+
 2 Die Rechnung muss den Leistungserbringer oder die Leistungserbringerin, den
 
 Leistungsempfänger oder die Leistungsempfängerin und die Art der Leistung eindeutig identifizieren und in der Regel folgende Elemente enthalten:
@@ -1196,9 +1195,6 @@ hinweisen.
 
 berechtigt ist, oder wer für eine Leistung eine zu hohe Steuer ausweist, schuldet die
 ausgewiesene Steuer, es sei denn:
-
-15
-
 a.
 
 es erfolgt eine Korrektur der Rechnung nach Absatz 4; oder
@@ -1210,14 +1206,6 @@ Steuerausfall entsteht namentlich, wenn der Rechnungsempfänger oder die
 Rechnungsempfängerin keinen Vorsteuerabzug vorgenommen hat oder die
 geltend gemachte Vorsteuer dem Bund zurückerstattet worden ist.
 
-Fassung gemäss Anhang Ziff. 2 des BG vom 18. Juni 2010 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
-
-19
-
-641.20
-
-Steuern
-
 3 Die
 
 Rechtsfolgen von Absatz 2 treten auch bei Gutschriften ein, soweit der
@@ -1227,6 +1215,15 @@ nicht schriftlich widerspricht.
 4 Die nachträgliche Korrektur einer Rechnung kann innerhalb des handelsrechtlich
 
 Zulässigen durch ein empfangsbedürftiges Dokument erfolgen, das auf die ursprüngliche Rechnung verweist und diese widerruft.
+15
+
+Fassung gemäss Anhang Ziff. 2 des BG vom 18. Juni 2010 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
+
+19
+
+641.20
+
+Steuern
 
 5. Kapitel: Vorsteuerabzug
 Art. 28
@@ -1268,17 +1265,6 @@ Ausschluss des Anspruchs auf Vorsteuerabzug
 1 Kein Anspruch auf Vorsteuerabzug besteht bei Leistungen und bei der Einfuhr von
 
 Gegenständen, die für die Erbringung von Leistungen, die von der Steuer ausgenommen sind und für deren Versteuerung nicht optiert wurde, verwendet werden.
-16
-
-20
-
-Fassung gemäss Ziff. I der V vom 21. April 2010 über die Anhebung der Mehrwertsteuersätze zur befristeten Zusatzfinanzierung der Invalidenversicherung, in Kraft von
-1. Jan. 2011 bis 31. Dez. 2017 (AS 2010 2055).
-
-Mehrwertsteuergesetz
-
-641.20
-
 2 Ungeachtet von Absatz 1 besteht ein Anspruch auf Vorsteuerabzug im Rahmen der
 
 zum Vorsteuerabzug berechtigenden unternehmerischen Tätigkeit für das Erwerben,
@@ -1288,6 +1274,20 @@ von Artikel 19 oder 61 DBG17.
 
 dauernder Anlage gehalten werden und einen massgeblichen Einfluss vermitteln.
 Anteile von mindestens 10 Prozent am Kapital gelten als Beteiligung.
+16
+
+17
+
+20
+
+Fassung gemäss Ziff. I der V vom 21. April 2010 über die Anhebung der Mehrwertsteuersätze zur befristeten Zusatzfinanzierung der Invalidenversicherung, in Kraft von
+1. Jan. 2011 bis 31. Dez. 2017 (AS 2010 2055).
+SR 642.11
+
+Mehrwertsteuergesetz
+
+641.20
+
 4 Bei Holdinggesellschaften kann auf die zum Vorsteuerabzug berechtigende unter-
 
 nehmerische Tätigkeit der von ihnen gehaltenen Unternehmen abgestellt werden.
@@ -1318,8 +1318,6 @@ zurückerstattet werden.
 Unternehmen Gegenstände oder Dienstleistungen dauernd oder vorübergehend
 entnimmt, sofern sie beim Bezug oder der Einlage des Ganzen oder seiner Bestandteile einen Vorsteuerabzug vorgenommen hat oder die Gegenstände oder Dienstleistungen im Rahmen des Meldeverfahrens nach Artikel 38 bezogen hat, und die:
 
-17
-
 a.
 
 sie ausserhalb ihrer unternehmerischen Tätigkeit, insbesondere für private
@@ -1338,14 +1336,6 @@ d.
 
 sich bei Wegfall der Steuerpflicht noch in ihrer Verfügungsmacht befinden.
 
-SR 642.11
-
-21
-
-641.20
-
-Steuern
-
 3 Wurde der Gegenstand oder die Dienstleistung in der Zeit zwischen dem Empfang
 
 der Leistung und dem Wegfall der Voraussetzungen für den Vorsteuerabzug in
@@ -1354,6 +1344,12 @@ Gegenstandes oder der Dienstleistung zu korrigieren. Zur Ermittlung des Zeitwert
 wird der Vorsteuerbetrag linear für jedes abgelaufene Jahr bei beweglichen Gegenständen und bei Dienstleistungen um einen Fünftel, bei unbeweglichen Gegenständen um einen Zwanzigstel reduziert. Die buchmässige Behandlung ist nicht von
 Bedeutung. Der Bundesrat kann in begründeten Fällen Abweichungen von den
 Abschreibungsvorschriften festlegen.
+21
+
+641.20
+
+Steuern
+
 4 Wird ein Gegenstand nur vorübergehend ausserhalb der unternehmerischen Tätig-
 
 keit oder für eine nicht zum Vorsteuerabzug berechtigende unternehmerische Tätigkeit verwendet, so ist der Vorsteuerabzug im Umfang der Steuer, die auf einer einer
@@ -1393,12 +1389,6 @@ von Absatz 2 zu keiner Kürzung des Vorsteuerabzugs.
 
 wenn sie Gelder nach Artikel 18 Absatz 2 Buchstaben a–c erhält.
 
-22
-
-Mehrwertsteuergesetz
-
-641.20
-
 6. Kapitel:
 Ermittlung, Entstehung und Verjährung der Steuerforderung
 1. Abschnitt: Zeitliche Bemessung
@@ -1408,6 +1398,13 @@ Steuerperiode
 
 1 Die Steuer wird je Steuerperiode erhoben.
 2 Als Steuerperiode gilt das Kalenderjahr.
+
+22
+
+Mehrwertsteuergesetz
+
+641.20
+
 3 Die ESTV gestattet der steuerpflichtigen Person auf Antrag, das Geschäftsjahr als
 
 Steuerperiode heranzuziehen.18
@@ -1453,6 +1450,18 @@ Abrechnung nach Saldo- und nach Pauschalsteuersätzen
 
 aus steuerbaren Leistungen erzielt und im gleichen Zeitraum nicht mehr als
 109 000 Franken Steuern, berechnet nach dem für sie massgebenden Saldosteuersatz, zu bezahlen hat, kann nach der Saldosteuersatzmethode abrechnen.19
+2 Bei
+
+Anwendung der Saldosteuersatzmethode wird die Steuerforderung durch
+Multiplikation des Totals aller in einer Abrechnungsperiode erzielten steuerbaren
+Entgelte, einschliesslich Steuer, mit dem von der ESTV bewilligten Saldosteuersatz
+ermittelt.
+
+3 Die
+
+Saldosteuersätze berücksichtigen die branchenübliche Vorsteuerquote. Sie
+werden von der ESTV nach Konsultation der betroffenen Branchenverbände festgelegt; die Eidgenössische Finanzkontrolle überprüft die Saldosteuersätze regelmässig
+auf ihre Angemessenheit.
 
 18
 19
@@ -1466,19 +1475,6 @@ Fassung gemäss Ziff. I der V vom 21. April 2010 über die Anhebung der Mehrwert
 641.20
 
 Steuern
-
-2 Bei
-
-Anwendung der Saldosteuersatzmethode wird die Steuerforderung durch
-Multiplikation des Totals aller in einer Abrechnungsperiode erzielten steuerbaren
-Entgelte, einschliesslich Steuer, mit dem von der ESTV bewilligten Saldosteuersatz
-ermittelt.
-
-3 Die
-
-Saldosteuersätze berücksichtigen die branchenübliche Vorsteuerquote. Sie
-werden von der ESTV nach Konsultation der betroffenen Branchenverbände festgelegt; die Eidgenössische Finanzkontrolle überprüft die Saldosteuersätze regelmässig
-auf ihre Angemessenheit.
 
 4 Die Abrechnung nach der Saldosteuersatzmethode ist bei der ESTV zu beantragen
 
@@ -1523,6 +1519,16 @@ der Veräussererin.
 die Steuerforderung gesichert, so kann das Meldeverfahren nicht mehr angeordnet
 werden.
 
+3. Abschnitt:
+Entstehung, Änderung und Verjährung der Steuerforderung
+Art. 39
+
+Abrechnungsart
+
+1 Über die Steuer wird nach vereinbarten Entgelten abgerechnet.
+2 Die ESTV gestattet der steuerpflichtigen Person auf Antrag, über die Steuer nach
+
+vereinnahmten Entgelten abzurechnen.
 20
 21
 
@@ -1535,16 +1541,6 @@ Mehrwertsteuergesetz
 
 641.20
 
-3. Abschnitt:
-Entstehung, Änderung und Verjährung der Steuerforderung
-Art. 39
-
-Abrechnungsart
-
-1 Über die Steuer wird nach vereinbarten Entgelten abgerechnet.
-2 Die ESTV gestattet der steuerpflichtigen Person auf Antrag, über die Steuer nach
-
-vereinnahmten Entgelten abzurechnen.
 3 Die
 
 gewählte Abrechnungsart muss während mindestens einer Steuerperiode
@@ -1603,12 +1599,6 @@ des Vorsteuerabzugs
 
 mit ihm oder ihr vereinbarte Entgelt korrigiert, so ist im Zeitpunkt, in dem die Korrektur verbucht oder das korrigierte Entgelt vereinnahmt wird, eine Anpassung der
 Umsatzsteuerschuld vorzunehmen.
-25
-
-641.20
-
-Steuern
-
 2 Wird das von der steuerpflichtigen Person aufgewendete Entgelt korrigiert, so ist
 
 im Zeitpunkt, in dem die Korrektur verbucht oder das korrigierte Entgelt bezahlt
@@ -1620,6 +1610,12 @@ Festsetzungsverjährung
 1 Das Recht, eine Steuerforderung festzusetzen, verjährt fünf Jahre nach Ablauf der
 
 Steuerperiode, in der die Steuerforderung entstanden ist.
+25
+
+641.20
+
+Steuern
+
 2 Die Verjährung wird durch eine auf Festsetzung oder Korrektur der Steuerforde-
 
 rung gerichtete empfangsbedürftige schriftliche Erklärung, eine Verfügung, einen
@@ -1669,18 +1665,14 @@ Zivilrechts abtreten und verpfänden.
 
 zur Steuersicherung, bleiben durch die Abtretung oder Verpfändung unberührt.
 
-26
-
-Mehrwertsteuergesetz
-
-641.20
-
 3. Titel: Bezugsteuer
 Art. 45
 
 Bezugsteuerpflicht
 
 1 Der Bezugsteuer unterliegen:
+
+26
 
 a.
 
@@ -1692,7 +1684,11 @@ b.
 die Einfuhr von Datenträgern ohne Marktwert mit den darin enthaltenen
 Dienstleistungen und Rechten (Art. 52 Abs. 2);
 
+Mehrwertsteuergesetz
+
 c.
+
+641.20
 
 Lieferungen im Inland durch Unternehmen mit Sitz im Ausland, die nicht im
 Register der steuerpflichtigen Personen eingetragen sind, sofern diese Lieferungen nicht der Einfuhrsteuer unterliegen.
@@ -1746,12 +1742,7 @@ der Zahlung des Entgelts.
 
 2 Festsetzungsverjährung und Rechtskraft richten sich nach den Artikeln 42 und 43.
 
-27
-
-641.20
 Art. 49
-
-Steuern
 
 Mithaftung, Steuernachfolge und Substitution
 
@@ -1764,7 +1755,12 @@ Anwendbares Recht
 
 Für die Steuer auf der Einfuhr von Gegenständen gilt die Zollgesetzgebung, soweit
 die nachfolgenden Bestimmungen nichts anderes anordnen.
+27
+
+641.20
 Art. 51
+
+Steuern
 
 Steuerpflicht
 
@@ -1797,12 +1793,6 @@ Steuerobjekt
 
 1 Der Steuer unterliegen:
 
-22
-23
-24
-
-28
-
 a.
 
 die Einfuhr von Gegenständen einschliesslich der darin enthaltenen Dienstleistungen und Rechte;
@@ -1812,16 +1802,6 @@ b.
 das Überführen von Gegenständen nach Artikel 17 Absatz 1bis ZG23 in den
 zollrechtlich freien Verkehr durch Reisende, die im Flugverkehr aus dem
 Ausland ankommen.24
-
-SR 631.0
-SR 631.0
-Fassung gemäss Ziff. I 2 des BG vom 17. Dez. 2010 über den Einkauf von Waren in
-Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743;
-BBl 2010 2169).
-
-Mehrwertsteuergesetz
-
-641.20
 
 2 Lässt sich bei der Einfuhr von Datenträgern kein Marktwert feststellen, so ist
 
@@ -1835,7 +1815,11 @@ Steuerbefreite Einfuhren
 
 1 Von der Steuer befreit ist die Einfuhr von:
 
-25
+22
+23
+24
+
+28
 
 a.
 
@@ -1849,8 +1833,16 @@ c.
 
 Kunstwerken, die von Kunstmalern und Kunstmalerinnen oder Bildhauern
 und Bildhauerinnen persönlich geschaffen wurden und von ihnen selbst oder
-in ihrem Auftrag ins Inland verbracht werden, unter Vorbehalt von Artikel 54 Absatz 1 Buchstabe c;
+SR 631.0
+SR 631.0
+Fassung gemäss Ziff. I 2 des BG vom 17. Dez. 2010 über den Einkauf von Waren in
+Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
 
+Mehrwertsteuergesetz
+
+641.20
+
+in ihrem Auftrag ins Inland verbracht werden, unter Vorbehalt von Artikel 54 Absatz 1 Buchstabe c;
 d.
 
 Gegenständen, die nach Artikel 8 Absatz 2 Buchstaben b–d, g und i–l ZG25
@@ -1884,14 +1876,6 @@ Verwendung oder nach den Artikeln 12 und 59 ZG zur aktiven Veredelung
 nach dem Verfahren mit Rückerstattungsanspruch ins Inland eingeführt
 werden, unter Vorbehalt von Artikel 54 Absatz 1 Buchstabe d;
 
-SR 631.0
-
-29
-
-641.20
-
-Steuern
-
 j.
 
 Gegenständen, die zur Lohnveredelung im Rahmen eines Werkvertrags von
@@ -1920,10 +1904,15 @@ Art. 54
 Berechnung der Steuer
 
 1 Die Steuer wird berechnet:
+25
 
-26
+SR 631.0
 
-30
+29
+
+641.20
+
+Steuern
 
 a.
 
@@ -1954,12 +1943,6 @@ auf dem Entgelt für die im Ausland besorgten Arbeiten an Gegenständen
 Lohnveredelung im Rahmen eines Werkvertrags ausgeführt wurden und an
 den Absender oder die Absenderin im Inland zurückgesandt werden;
 
-SR 631.0
-
-Mehrwertsteuergesetz
-
-641.20
-
 f.
 
 auf dem Entgelt für die im Ausland besorgten Arbeiten an Gegenständen
@@ -1983,10 +1966,19 @@ gilt Artikel 41 sinngemäss.
 halten:
 a.
 
+26
+
+30
+
 die ausserhalb des Inlands sowie aufgrund der Einfuhr geschuldeten Steuern,
 Zölle und sonstigen Abgaben, mit Ausnahme der zu erhebenden Mehrwertsteuer;
+SR 631.0
+
+Mehrwertsteuergesetz
 
 b.
+
+641.20
 
 die Kosten für das Befördern oder Versenden und alle damit zusammenhängenden Leistungen bis zum Bestimmungsort im Inland, an den die Gegenstände zum Zeitpunkt der Entstehung der Einfuhrsteuerschuld nach Artikel 56 zu befördern sind; ist dieser Ort unbekannt, so gilt als Bestimmungsort der Ort, an dem das Umladen nach Entstehung der Einfuhrsteuerschuld im Inland erfolgt.
 
@@ -2008,17 +2000,6 @@ Absatz 2.
 2 Auf der Einfuhr von Gegenständen nach Artikel 25 Absatz 2 Buchstabe a beträgt
 
 die Steuer 2,5 Prozent.
-27
-
-Fassung gemäss Ziff. I der V vom 21. April 2010 über die Anhebung der Mehrwertsteuersätze zur befristeten Zusatzfinanzierung der Invalidenversicherung, in Kraft von
-1. Jan. 2011 bis 31. Dez. 2017 (AS 2010 2055).
-
-31
-
-641.20
-
-Steuern
-
 Art. 56
 
 Entstehung, Verjährung und Entrichtung der Einfuhrsteuerschuld
@@ -2044,6 +2025,20 @@ durchgeführt wird und der zahlungspflichtigen Person dies mitgeteilt worden ist
 
 namentlich aufgrund von Vertragsänderungen oder wegen Preisanpassungen zwischen verbundenen Unternehmen aufgrund anerkannter Richtlinien, so muss die zu
 niedrig bemessene Steuer innert 30 Tagen nach dieser Anpassung der EZV angezeigt werden. Die Meldung sowie die Anpassung der Steuerveranlagung können
+27
+
+28
+
+Fassung gemäss Ziff. I der V vom 21. April 2010 über die Anhebung der Mehrwertsteuersätze zur befristeten Zusatzfinanzierung der Invalidenversicherung, in Kraft von
+1. Jan. 2011 bis 31. Dez. 2017 (AS 2010 2055).
+SR 631.0
+
+31
+
+641.20
+
+Steuern
+
 unterbleiben, wenn die nachzuentrichtende Steuer als Vorsteuer nach Artikel 28
 abgezogen werden könnte.
 Art. 57
@@ -2081,15 +2076,9 @@ Ausnahmen von der Verzugszinspflicht
 
 Kein Verzugszins wird erhoben, wenn:
 
-28
+29
 
 32
-
-SR 631.0
-
-Mehrwertsteuergesetz
-
-641.20
 
 a.
 
@@ -2121,8 +2110,13 @@ die Gegenstände periodisch zum Zollveranlagungsverfahren anzumelden
 sind (Art. 42 Abs. 1 Bst. c ZG) oder aufgrund eines vereinfachten Zollveranlagungsverfahrens nachträglich veranlagt werden (Art. 42 Abs. 2 ZG) und
 der Importeur oder die Importeurin im Zeitpunkt der Einfuhr im Inland als
 steuerpflichtige Person eingetragen war.
+SR 631.0
+
+Mehrwertsteuergesetz
 
 Art. 59
+
+641.20
 
 Anspruch auf Steuerrückerstattung und Verjährung
 
@@ -2150,19 +2144,6 @@ fahren hängig ist.
 6 Der Anspruch auf Rückerstattung zu viel erhobener oder nicht geschuldeter Steu-
 
 ern verjährt in jedem Fall 15 Jahre nach Ablauf des Kalenderjahres, in dem er entstanden ist.
-
-29
-30
-
-SR 631.0
-SR 631.0
-
-33
-
-641.20
-
-Steuern
-
 Art. 60
 
 Rückerstattung wegen Wiederausfuhr
@@ -2198,6 +2179,16 @@ nachgewiesen ist.
 3 Die Rückerstattung kann im Einzelfall von der ordnungsgemässen Anmeldung im
 
 Einfuhrland abhängig gemacht werden.
+30
+
+SR 631.0
+
+33
+
+641.20
+
+Steuern
+
 4 Die Anträge auf Rückerstattung sind bei der Anmeldung zum Ausfuhrverfahren zu
 
 stellen. Nachträgliche Rückerstattungsanträge können berücksichtigt werden, wenn
@@ -2225,18 +2216,6 @@ bei Verfahren mit bedingter Zahlungspflicht (Art. 49, 51, 58 und 59 ZG32):
 ab dem 61. Tag nach ordnungsgemässem Abschluss des Verfahrens.
 
 2 Die zinslose Frist von 60 Tagen beginnt erst zu laufen, wenn:
-
-31
-32
-
-34
-
-SR 631.0
-SR 631.0
-
-Mehrwertsteuergesetz
-
-641.20
 
 a.
 
@@ -2273,6 +2252,20 @@ Verlagerung der Steuerentrichtung
 1 Bei der ESTV registrierte und nach der effektiven Methode abrechnende steuer-
 
 pflichtige Importeure und Importeurinnen können die auf der Einfuhr von Gegenständen geschuldete Steuer, statt sie der EZV zu entrichten, in der periodischen
+31
+32
+33
+
+34
+
+SR 631.0
+SR 631.0
+SR 172.021
+
+Mehrwertsteuergesetz
+
+641.20
+
 Steuerabrechnung mit der ESTV deklarieren (Verlagerungsverfahren), sofern sie
 regelmässig Gegenstände ein- und ausführen und sich daraus regelmässig beachtliche Vorsteuerüberschüsse ergeben.
 2 Werden die im Verlagerungsverfahren eingeführten Gegenstände nach der Einfuhr
@@ -2289,21 +2282,9 @@ Steuererlass
 
 a.
 
-33
-34
-
 im Gewahrsam der EZV stehende oder in ein Transitverfahren (Art. 49
 ZG34), ein Zolllagerverfahren (Art. 50–57 ZG), ein Verfahren der vorübergehenden Verwendung (Art. 58 ZG) oder ein Verfahren der aktiven Veredelung (Art. 59 ZG) übergeführte Gegenstände durch Zufall, höhere Gewalt
 oder mit amtlicher Einwilligung ganz oder teilweise vernichtet werden;
-
-SR 172.021
-SR 631.0
-
-35
-
-641.20
-
-Steuern
 
 b.
 
@@ -2327,6 +2308,8 @@ gefährdet erscheint.
 nötigen Nachweisen belegtes Gesuch.
 3 Die Frist für die Einreichung eines Gesuchs beträgt:
 
+34
+
 a.
 
 bei Veranlagung mit unbedingter Einfuhrsteuerschuld: ein Jahr seit der Ausstellung des Einfuhrdokuments, mit dem die Einfuhrsteuer veranlagt wurde;
@@ -2335,6 +2318,14 @@ b.
 
 bei Veranlagung mit bedingter Einfuhrsteuerschuld: ein Jahr seit Abschluss
 des gewählten Zollverfahrens.
+
+SR 631.0
+
+35
+
+641.20
+
+Steuern
 
 5. Titel: Verfahrensrecht für die Inland- und die Bezugsteuer
 1. Kapitel: Allgemeine Verfahrensbestimmungen
@@ -2355,12 +2346,6 @@ schliesslich verwaltungsinternen Charakter haben.
 
 steuerpflichtige Person darf durch die Steuererhebung nur soweit belastet
 werden, als dies für die Durchsetzung dieses Gesetzes zwingend erforderlich ist.
-
-36
-
-Mehrwertsteuergesetz
-
-641.20
 
 2. Kapitel: Rechte und Pflichten der steuerpflichtigen Person
 Art. 66
@@ -2389,6 +2374,20 @@ Steuervertretung
 
 Erfüllung ihrer Verfahrenspflichten eine Vertretung zu bestimmen, die im Inland
 Wohn- oder Geschäftssitz hat.
+35
+36
+
+36
+
+SR 431.03
+Fassung des zweiten Satzes gemäss Anhang Ziff. 2 des BG vom 18. Juni 2010 über die
+Unternehmens-Identifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989;
+BBl 2009 7855).
+
+Mehrwertsteuergesetz
+
+641.20
+
 2 Bei Gruppenbesteuerung (Art. 13) muss die Mehrwertsteuergruppe für die Erfül-
 
 lung ihrer Verfahrenspflichten eine Vertretung mit Wohn- oder Geschäftssitz in der
@@ -2408,21 +2407,6 @@ Wissen und Gewissen Auskunft zu erteilen und die erforderlichen Unterlagen einzu
 
 rinnen des Berufsgeheimnisses sind zur Vorlage der Bücher oder Aufzeichnungen
 verpflichtet, dürfen aber Namen und Adresse, nicht jedoch den Wohnsitz oder den
-
-35
-36
-
-SR 431.03
-Fassung des zweiten Satzes gemäss Anhang Ziff. 2 des BG vom 18. Juni 2010 über die
-Unternehmens-Identifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989;
-BBl 2009 7855).
-
-37
-
-641.20
-
-Steuern
-
 Sitz der Klienten und Klientinnen abdecken oder durch Codes ersetzen. In Zweifelsfällen werden auf Antrag der ESTV oder der steuerpflichtigen Person vom Präsidenten oder der Präsidentin der zuständigen Kammer des Bundesverwaltungsgerichts
 ernannte neutrale Sachverständige als Kontrollorgane eingesetzt.
 Art. 69
@@ -2453,6 +2437,16 @@ werden, sind während 20 Jahren aufzubewahren (Art. 31 Abs. 3 und 32 Abs. 2).
 4 Der Bundesrat regelt die Voraussetzungen, unter welchen Belege, die nach diesem
 
 Gesetz für die Durchführung der Steuer nötig sind, papierlos übermittelt und aufbewahrt werden können.
+37
+
+SR 220
+
+37
+
+641.20
+
+Steuern
+
 Art. 71
 
 Einreichung der Abrechnung
@@ -2471,17 +2465,6 @@ Korrektur von Mängeln in der Abrechnung
 
 Mängel in ihren Steuerabrechnungen fest, so muss sie diese spätestens in der Abrechnung über jene Abrechnungsperiode korrigieren, in die der 180. Tag seit Ende
 des betreffenden Geschäftsjahres fällt.
-
-37
-
-38
-
-SR 220
-
-Mehrwertsteuergesetz
-
-641.20
-
 2 Die steuerpflichtige Person ist verpflichtet, erkannte Mängel in Abrechnungen über
 
 zurückliegende Steuerperioden nachträglich zu korrigieren, soweit die Steuerforderungen dieser Steuerperioden nicht in Rechtskraft erwachsen oder verjährt sind.
@@ -2526,6 +2509,12 @@ an einer Gesellschaft, die der Gruppenbesteuerung unterliegt, eine massgebende B
 
 3 Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
 
+38
+
+Mehrwertsteuergesetz
+
+641.20
+
 4. Kapitel: Rechte und Pflichten der Behörden
 Art. 74
 
@@ -2541,12 +2530,6 @@ a.
 
 bei Leistung von Amtshilfe nach Artikel 75 und bei Erfüllung einer Pflicht
 zur Anzeige strafbarer Handlungen;
-
-39
-
-641.20
-
-Steuern
 
 b.
 
@@ -2582,6 +2565,17 @@ Interessen entgegenstehen oder die Auskunft die angefragte Behörde in der Durch
 4 Über Streitigkeiten betreffend die Auskunftspflicht von Verwaltungsbehörden des
 
 Bundes entscheidet der Bundesrat. Über Streitigkeiten betreffend die Auskunftspflicht von Behörden der Kantone, Bezirke, Kreise und Gemeinden entscheidet das
+
+38
+
+Fassung gemäss Anhang Ziff. 2 des BG vom 18. Juni 2010 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
+
+39
+
+641.20
+
+Steuern
+
 Bundesgericht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 200539), sofern
 die kantonale Regierung das Auskunftsbegehren abgelehnt hat.
 5 Die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen haben im Rah-
@@ -2594,21 +2588,7 @@ Automatisierte Verarbeitung und Aufbewahrung von Daten
 
 1 Die ESTV ist zur Bearbeitung derjenigen Daten und Informationen befugt, die zur
 
-Steuererhebung und zum Steuereinzug erforderlich sind; dazu gehören auch Angaben über administrative und strafrechtliche Verfolgungen und Sanktionen. Zu die-
-
-38
-39
-
-40
-
-Fassung gemäss Anhang Ziff. 2 des BG vom 18. Juni 2010 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
-SR 173.110
-
-Mehrwertsteuergesetz
-
-641.20
-
-sem Zweck unterhält sie die dazu notwendigen Datensammlungen und die Mittel zur
+Steuererhebung und zum Steuereinzug erforderlich sind; dazu gehören auch Angaben über administrative und strafrechtliche Verfolgungen und Sanktionen. Zu diesem Zweck unterhält sie die dazu notwendigen Datensammlungen und die Mittel zur
 Bearbeitung und Aufbewahrung.
 2 Der Bundesrat erlässt die nötigen Bestimmungen über Organisation, Bearbeitung
 
@@ -2645,6 +2625,17 @@ Kontrolle ist schriftlich anzukündigen. In begründeten Fällen kann ausnahmswe
 
 4 Die steuerpflichtige Person kann mittels begründeten Gesuchs die Durchführung
 einer Kontrolle verlangen. Die Kontrolle ist innerhalb von zwei Jahren durchzuführen.
+
+39
+
+40
+
+SR 173.110
+
+Mehrwertsteuergesetz
+
+641.20
+
 5 Die Kontrolle ist innert 360 Tagen seit Ankündigung mit einer Einschätzungsmit-
 
 teilung abzuschliessen; diese hält den Umfang der Steuerforderung in der kontrollierten Periode fest.
@@ -2655,19 +2646,6 @@ Nationalbank oder bei einer Pfandbriefzentrale oder bei einer Börse, einem Effe
 24. März 199541 gemachten Feststellungen betreffend Dritte dürfen ausschliesslich für
 die Durchführung der Mehrwertsteuer verwendet werden. Das Bankgeheimnis und das
 Berufsgeheimnis des Börsengesetzes vom 24. März 1995 sind zu wahren.
-
-40
-41
-
-SR 952.0
-SR 954.1
-
-41
-
-641.20
-
-Steuern
-
 Art. 79
 
 Ermessenseinschätzung
@@ -2707,10 +2685,19 @@ Verfügungen der ESTV
 1 Die ESTV trifft von Amtes wegen oder auf Verlangen der steuerpflichtigen Person
 
 alle für die Steuererhebung erforderlichen Verfügungen, insbesondere wenn:
-
+40
+41
 42
 
-42
+SR 952.0
+SR 954.1
+SR 172.021
+
+41
+
+641.20
+
+Steuern
 
 a.
 
@@ -2735,16 +2722,9 @@ sonstige Pflichten nicht anerkannt oder nicht erfüllt werden, die sich aus dies
 
 f.
 
-für einen bestimmten Fall vorsorglich die amtliche Feststellung der Steuerpflicht, der Steuerforderung, der Grundlagen der Steuerbemessung, des an-
-
-SR 172.021
-
-Mehrwertsteuergesetz
-
-641.20
-
-wendbaren Steuersatzes oder der Mithaftung beantragt wird oder als geboten
+für einen bestimmten Fall vorsorglich die amtliche Feststellung der Steuerpflicht, der Steuerforderung, der Grundlagen der Steuerbemessung, des anwendbaren Steuersatzes oder der Mithaftung beantragt wird oder als geboten
 erscheint.
+
 2 Verfügungen werden der steuerpflichtigen Person schriftlich eröffnet. Sie müssen
 
 eine Rechtsmittelbelehrung sowie eine angemessene Begründung enthalten.
@@ -2785,23 +2765,19 @@ erhoben. Es werden keine Parteientschädigungen ausgerichtet.
 2 Ohne Rücksicht auf den Ausgang des Verfahrens können die Verfahrenskosten
 
 derjenigen Person oder Behörde auferlegt werden, die sie schuldhaft verursacht hat.
+42
+
+Mehrwertsteuergesetz
+
 Art. 85
+
+641.20
 
 Revision, Erläuterung und Berichtigung
 
 Auf die Revision, Erläuterung und Berichtigung von Einschätzungsmitteilungen,
 Verfügungen und Einspracheentscheiden der ESTV sind die Artikel 66–69 VwVG43
 anwendbar.
-
-43
-
-SR 172.021
-
-43
-
-641.20
-
-Steuern
 
 6. Kapitel: Bezug
 Art. 86
@@ -2852,21 +2828,24 @@ Art. 87
 Verzugszins
 
 1 Bei verspäteter Zahlung wird ohne Mahnung ein Verzugszins geschuldet.
+
+43
+44
+
+SR 172.021
+SR 281.1
+
+43
+
+641.20
+
+Steuern
+
 2 Kein Verzugszins ist geschuldet bei einer Nachbelastung, wenn diese auf einem
 Fehler beruht, der bei richtiger Abwicklung beim Bund zu keinem Steuerausfall
 geführt hätte.
 
-44
-
-44
-
-SR 281.1
-
-Mehrwertsteuergesetz
-
 Art. 88
-
-641.20
 
 Vergütungen an die steuerpflichtige Person
 
@@ -2921,20 +2900,20 @@ auf Rechnungsrufe eingegeben wird.
 6 Die im Rahmen von Zwangsvollstreckungsverfahren anfallenden Steuern stellen
 
 Verwertungskosten dar.
-7 Die ESTV kann in begründeten Fällen auf den Einzug der Steuer verzichten, wenn
-
-die Durchführung eines Betreibungsverfahrens keinen Erfolg bringen würde.
 
 45
+
+44
 
 SR 281.1
 
-45
-
 641.20
 
-Steuern
+Mehrwertsteuergesetz
 
+7 Die ESTV kann in begründeten Fällen auf den Einzug der Steuer verzichten, wenn
+
+die Durchführung eines Betreibungsverfahrens keinen Erfolg bringen würde.
 Art. 90
 
 Zahlungserleichterungen
@@ -2989,8 +2968,6 @@ wenn die steuerpflichtige Person:
 
 46
 
-46
-
 a.
 
 die Steuer aus einem entschuldbaren Grund nicht in Rechnung gestellt und
@@ -3001,15 +2978,17 @@ b.
 
 die Steuer einzig aufgrund der Nichteinhaltung von formellen Vorschriften
 oder aufgrund von Abwicklungsfehlern schuldet und erkennbar ist oder die
-steuerpflichtige Person nachweist, dass für den Bund kein Steuerausfall entstanden ist; oder
 
 SR 281.1
 
-Mehrwertsteuergesetz
-
-c.
+45
 
 641.20
+
+Steuern
+
+steuerpflichtige Person nachweist, dass für den Bund kein Steuerausfall entstanden ist; oder
+c.
 
 aus einem entschuldbaren Grund ihren Veranlagungspflichten nicht nachkommen konnte, nachträglich aber nachweisen oder glaubhaft machen kann,
 dass die durch die ESTV vorgenommene Ermessenseinschätzung zu hoch
@@ -3073,17 +3052,15 @@ die steuerpflichtige Person auf die Befreiung von der Steuerpflicht
 (Art. 22), so kann die ESTV von ihr die Leistung von Sicherheiten gemäss Absatz 7
 verlangen.
 
-3 Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicher-
+46
 
-zustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, an-
-
-47
+Mehrwertsteuergesetz
 
 641.20
 
-Steuern
+3 Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicher-
 
-zugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 SchKG47. Die Einsprache gegen die Sicherstellungsverfügung ist ausgeschlossen.
+zustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 SchKG47. Die Einsprache gegen die Sicherstellungsverfügung ist ausgeschlossen.
 4 Gegen die Verfügung kann beim Bundesverwaltungsgericht Beschwerde geführt
 
 werden.
@@ -3134,17 +3111,18 @@ Löschung im Handelsregister
 
 Eine juristische Person oder eine Betriebsstätte eines ausländischen Unternehmens
 darf im schweizerischen Handelsregister erst dann gelöscht werden, wenn die ESTV
-dem für die Führung des Registers zuständigen Amt angezeigt hat, dass die geschuldete Steuer bezahlt oder sichergestellt ist.
 
 47
 
-48
-
 SR 281.1
 
-Mehrwertsteuergesetz
+47
 
 641.20
+
+Steuern
+
+dem für die Führung des Registers zuständigen Amt angezeigt hat, dass die geschuldete Steuer bezahlt oder sichergestellt ist.
 
 6. Titel: Strafbestimmungen
 Art. 96
@@ -3195,7 +3173,14 @@ unvollständige Angaben macht.
 
 Steuerhinterziehung erst strafbar, wenn die Frist zur Korrektur von Mängeln in der
 Abrechnung (Art. 72 Abs. 1) abgelaufen ist und der Fehler nicht korrigiert wurde.
+
+48
+
+Mehrwertsteuergesetz
+
 Art. 97
+
+641.20
 
 Strafzumessung und qualifizierte Steuerhinterziehung
 
@@ -3203,17 +3188,6 @@ Strafzumessung und qualifizierte Steuerhinterziehung
 
 (StGB) bemessen; dabei kann Artikel 34 StGB sinngemäss herangezogen werden.
 Sofern der durch die Tat erzielte Steuervorteil höher ist als die Strafdrohung, kann
-
-48
-
-SR 311.0
-
-49
-
-641.20
-
-Steuern
-
 die Busse bei vorsätzlicher Begehung bis zum Doppelten des Steuervorteils erhöht
 werden.
 2 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um
@@ -3281,14 +3255,17 @@ Wer Gegenstände, von denen er weiss oder annehmen muss, dass die darauf geschul
 lässt, zu Pfand oder sonst wie in Gewahrsam nimmt, verheimlicht, absetzen hilft
 oder in Verkehr bringt, wird nach der Strafandrohung, die auf den Täter oder die
 Täterin Anwendung findet, bestraft.
+48
 
-50
+SR 311.0
 
-Mehrwertsteuergesetz
-
-Art. 100
+49
 
 641.20
+
+Steuern
+
+Art. 100
 
 Widerhandlung im Geschäftsbetrieb
 
@@ -3346,17 +3323,17 @@ Organe oder der Vertreter und Vertreterinnen wird aufgehoben und von einer Straf
 50
 51
 
+50
+
 SR 313.0
 SR 313.0
 SR 313.0
 
-51
-
-641.20
-
-Steuern
+Mehrwertsteuergesetz
 
 Art. 103
+
+641.20
 
 Strafverfolgung
 
@@ -3407,8 +3384,6 @@ Verfolgungsverjährung
 52
 53
 
-52
-
 a.
 
 bei Verletzung von Verfahrenspflichten: im Zeitpunkt der Rechtskraft der
@@ -3430,9 +3405,11 @@ bei allen Hinterziehungen der Einfuhrsteuer: in sieben Jahren;
 SR 313.0
 SR 311.0
 
-Mehrwertsteuergesetz
+51
 
 641.20
+
+Steuern
 
 bei Straftaten nach Artikel 99 und nach den Artikeln 14–17 VStrR54: sieben
 Jahre nach Ablauf der betreffenden Steuerperiode.
@@ -3498,17 +3475,17 @@ Besteuerung der Umsätze und der Einfuhr von Münz- und Feingold erlassen.
 55
 56
 
+52
+
 SR 313.0
 SR 311.0
 SR 192.12
 
-53
-
-641.20
-
-Steuern
+Mehrwertsteuergesetz
 
 Art. 108
+
+641.20
 
 Eidgenössisches Finanzdepartement
 
@@ -3553,20 +3530,6 @@ Art. 111
 
 …58
 
-57
-
-58
-
-54
-
-[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
-Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5]
-Die Änderungen können unter AS 2009 5203 konsultiert werden.
-
-Mehrwertsteuergesetz
-
-641.20
-
 3. Kapitel: Übergangsbestimmungen
 Art. 112
 
@@ -3578,6 +3541,20 @@ Vorschriften bleiben, unter Vorbehalt von Artikel 113, weiterhin auf alle währe
 ihrer Geltungsdauer eingetretenen Tatsachen und entstandenen Rechtsverhältnisse
 anwendbar. Die Verjährung richtet sich weiterhin nach den Artikeln 49 und 50 des
 bisherigen Rechts.
+57
+
+58
+
+[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5]
+Die Änderungen können unter AS 2009 5203 konsultiert werden.
+
+53
+
+641.20
+
+Steuern
+
 2 Für Leistungen, die vor Inkrafttreten dieses Gesetzes erbracht worden sind, sowie
 
 für Einfuhren von Gegenständen, bei denen die Einfuhrsteuerschuld vor Inkrafttreten dieses Gesetzes entstanden ist, gilt das bisherige Recht.
@@ -3623,16 +3600,16 @@ Art. 115
 einer Änderung der Steuersätze gelten die Übergangsbestimmungen sinngemäss. Der Bundesrat passt die in Artikel 37 Absatz 1 festgelegten Höchstbeträge
 angemessen an.
 
-55
-
-641.20
-
-Steuern
-
 2 Für die Abrechnung der Steuerbeträge mit den bisherigen Sätzen sind den steuer-
 
 pflichtigen Personen genügend lange Fristen einzuräumen, die sich nach der Natur
 der Liefer- und Dienstleistungsverträge richten.
+
+54
+
+Mehrwertsteuergesetz
+
+641.20
 
 4. Kapitel: Referendum und Inkrafttreten
 Art. 116
@@ -3655,9 +3632,15 @@ Weiterbildung dienen.
 60
 61
 
-56
-
 Die Referendumsfrist für dieses Gesetz ist am 1. Oktober 2009 unbenützt abgelaufen
 (BBl 2009 4407).
 Art. 78 Abs. 4 tritt am 1. Jan. 2012 in Kraft (AS 2011 4737).
 AS 2011 1167; BBl 2008 7733
+
+55
+
+641.20
+
+56
+
+Steuern
