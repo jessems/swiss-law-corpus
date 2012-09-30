@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.11"
 title: "Universitätsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/122271/de"
+version: "2012-10-01"
+source: "https://www.lexfind.ch/tolv/122277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22064"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ abschliessen.
 § 6. 1 Die Universität schliesst mit dem Kanton und den vom ZusammenRegierungsrat bezeichneten Trägerschaften Verträge ab über die For- arbeit im
 schungs- und Lehrleistungen, welche im Gesundheitsbereich erbracht Gesundheitsbereich
 werden.
-1. 7. 10 - 69
+1. 10. 12 - 78
 
 1
 
@@ -135,7 +135,7 @@ am Gewinn zu beteiligen.
 3 Erzielt das Universitätspersonal aus der Nutzung von urheberrechtlich geschützten Werken, die es in Ausübung seiner dienstlichen
 Tätigkeit geschaffen hat, einen erheblichen Gewinn, kann es verpflichtet werden, die Universität angemessen daran zu beteiligen.
 
-1. 7. 10 - 69
+1. 10. 12 - 78
 
 3
 
@@ -175,28 +175,37 @@ Aufnahme des Studiums durch Eignungsverfahren und nach Studienbeginn durch Vorpr
 den gleichen Bedingungen zuzulassen wie zürcherische Studierende.
 7 Der Regierungsrat kann die Zahl der ausländischen Studierenden, die zum Zeitpunkt der Erlangung des Hochschulzulassungsausweises ihren gesetzlichen Wohnsitz im Ausland hatten, beschränken.19
 
+Studiendauer
+
+§ 15. 1 Der Universitätsrat legt die Normalstudiendauer fest und
+kann die Dauer des Studiums und der einzelnen Studienabschnitte beschränken. Für besondere Fälle sind Fristverlängerungen vorzusehen.
+
 4
 
 Universitätsgesetz (UniG)
 
 415.11
 
-§ 15. 1 Der Universitätsrat legt die Normalstudiendauer fest und Studiendauer
-kann die Dauer des Studiums und der einzelnen Studienabschnitte beschränken. Für besondere Fälle sind Fristverlängerungen vorzusehen.
 2 Die Studiengänge sind so auszugestalten, dass die Studierenden
 ihr Studium grundsätzlich in der Normalstudiendauer abschliessen
 können.
+
 § 16. 1 Zur Gewährleistung des geordneten Universitätsbetriebs Disziplinarordnung
 erlässt der Universitätsrat eine Disziplinarordnung.
 2 Wer schwer oder wiederholt gegen die Disziplinarordnung verstösst, kann von der Universität ausgeschlossen werden.
-§ 17. 1 Die immatrikulierten Studierenden der Universität wer- Organisation
-der
-den durch den Studierendenrat vertreten.
-Studierenden
-2 Der Studierendenrat wählt die studentischen Vertreterinnen und
-Vertreter in die gesamtuniversitären Organe, in welchen den Studierenden eine Vertretung zukommt.
-3 Der Studierendenrat gibt sich eine Geschäftsordnung. Diese
-unterliegt der Genehmigung durch die Erweiterte Universitätsleitung.
+§ 17.21 1 Die immatrikulierten Studierenden der Universität bilden Organisation der
+eine öffentlich-rechtliche Körperschaft des kantonalen Rechts. Bei der Studierenden
+Einschreibung kann jede Studierende und jeder Studierende gegenüber der Körperschaft den Austritt erklären. Von der Mitgliedschaft
+in der Körperschaft unberührt ist der Bestand der privatrechtlichen
+Organisationen der Studierenden.
+2 Die Körperschaft nimmt ohne allgemeines politisches Mandat die
+studentischen Interessen ihrer Mitglieder wahr und vertritt sie in hochschulpolitischen Angelegenheiten. Sie arbeitet mit den Fachvereinen
+zusammen. Diese nehmen insbesondere die Interessen der Studierenden auf Instituts- und Fakultätsebene wahr.
+3 Die Körperschaft regelt in den Statuten insbesondere ihre Organisation und Aufgaben. Die Statuten unterliegen der Genehmigung
+durch den Universitätsrat.
+4 Zur Erfüllung ihrer Aufgaben kann die Körperschaft in den Statuten Mitgliederbeiträge festlegen. Diese betragen höchstens 2% der
+Semestergebühren. Die Universität erhebt die Mitgliederbeiträge.
+5 Anordnungen der Körperschaft können mit Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden.
 § 18. Der Universitätsrat regelt die Rechte und Pflichten der Rechtsstellung
 der
 Studierenden sowie der Auditorinnen und Auditoren.
@@ -211,19 +220,21 @@ des Mittelbaus sowie die Studierenden bilden die Stände.
 Frauen und Männern.
 2 Die Universität strebt eine ausgewogene Vertretung beider
 Geschlechter in allen Funktionen und Gremien an.
-§ 21.12 Die Universität kann für ihre Angehörigen soziale und Soziale,
-kulturelle Einrichtungen sowie Einrichtungen des Hochschulsports kulturelle
-und sportliche
-führen oder unterstützen.
-Einrichtungen
-
-1. 7. 10 - 69
+1. 10. 12 - 78
 
 5
 
 415.11
+Soziale,
+kulturelle
+und sportliche
+Einrichtungen
 
 Universitätsgesetz (UniG)
+
+§ 21.12 Die Universität kann für ihre Angehörigen soziale und
+kulturelle Einrichtungen sowie Einrichtungen des Hochschulsports
+führen oder unterstützen.
 
 3. Teil: Gliederung der Universität
 Fakultäten
@@ -264,35 +275,33 @@ Regierungsrat
 
 § 26. 1 Dem Regierungsrat obliegt die allgemeine Aufsicht über
 die Universität.
-2 Er hat zuhanden des Kantonsrates folgende Aufgaben:
-1. Verabschiedung des Globalbudgets sowie Antragstellung zu den
-weiteren Staatsleistungen,
-2.12 Verabschiedung des Rechenschaftsberichts,
-3. Abschluss der Vereinbarungen über Hochschulbeiträge und weiterer Konkordate.
+
 6
 
 Universitätsgesetz (UniG)
 
 415.11
 
-3
+2
 
+Er hat zuhanden des Kantonsrates folgende Aufgaben:
+Verabschiedung des Globalbudgets sowie Antragstellung zu den
+weiteren Staatsleistungen,
+2.12 Verabschiedung des Rechenschaftsberichts,
+3. Abschluss der Vereinbarungen über Hochschulbeiträge und weiterer Konkordate.
+3 Er ist in eigener Kompetenz zuständig für:20
+1. Erlass der Verordnung über die Zusammenarbeit im Gesundheitsbereich,
+2. Genehmigung der Personalverordnung und des Finanzreglements,
+3. Wahl des Universitätsrates,
+4. Anordnung von Zulassungsbeschränkungen.
 1.
-2.
-3.
-4.
 
-Er ist in eigener Kompetenz zuständig für:20
-Erlass der Verordnung über die Zusammenarbeit im Gesundheitsbereich,
-Genehmigung der Personalverordnung und des Finanzreglements,
-Wahl des Universitätsrates,
-Anordnung von Zulassungsbeschränkungen.
 § 27.9
 
 5. Teil: Die Organe der Universität
 A. Universitätsrat
 § 28. 1 Dem Universitätsrat gehören sieben bis neun Mitglieder an: Zusammensetzung
-1.10 von Amtes wegen:
+1. von Amtes wegen:
 und Wahl
 das für das Bildungswesen zuständige Mitglied des Regierungsrates;
 2. durch den Regierungsrat gewählt:
@@ -310,20 +319,24 @@ sowie die Universitätsleitung mit beratender Stimme teil und haben
 das Antragsrecht. Die Universitätsleitung regelt den Beizug weiterer
 Vertreterinnen oder Vertreter der Professorenschaft und der Stände
 mit beratender Stimme.17
-§ 29.12 1 Der Universitätsrat ist das oberste Organ der Universität. Funktion und
-2 Dem Universitätsrat obliegen zuhanden des Regierungsrates die Aufgaben
-folgenden Aufgaben:
-1. Antragstellung zum Globalbudget sowie zu den weiteren Staatsleistungen,
-2. Antragstellung auf Genehmigung der Personalverordnung und des
-Finanzreglements,
-1. 7. 10 - 69
+10
+
+1. 10. 12 - 78
 
 7
 
 415.11
+Funktion und
+Aufgaben
 
 Universitätsgesetz (UniG)
 
+§ 29.12 1 Der Universitätsrat ist das oberste Organ der Universität.
+2 Dem Universitätsrat obliegen zuhanden des Regierungsrates die
+folgenden Aufgaben:
+1. Antragstellung zum Globalbudget sowie zu den weiteren Staatsleistungen,
+2. Antragstellung auf Genehmigung der Personalverordnung und des
+Finanzreglements,
 3. Antragstellung betreffend Zulassungsbeschränkungen,
 4. Verabschiedung des Rechenschaftsberichts.
 3 Für die Antragstellung gilt das Organisationsrecht des Regierungsrates.
@@ -351,24 +364,21 @@ Professoren sowie der Leiterin oder des Leiters der Evaluationsstelle,
 6 Vorbehalten bleibt für die Medizinische Fakultät betreffend
 Ziff. 10, 12 und 14 die Regelung gemäss § 6.
 
-B. Senat, Universitätsleitung, Erweiterte Universitätsleitung
-Senat
-
-§ 30. 1 Der Senat setzt sich zusammen aus den Professorinnen
-und Professoren, den Delegierten der Stände sowie − mit beratender
-Stimme − den emeritierten Professorinnen und Professoren.
-2 Er stellt zuhanden des Universitätsrates Antrag auf Wahl und
-Entlassung der Rektorin oder des Rektors sowie der Prorektorinnen
-und Prorektoren.
 8
 
 Universitätsgesetz (UniG)
 
 415.11
 
+B. Senat, Universitätsleitung, Erweiterte Universitätsleitung
+§ 30. 1 Der Senat setzt sich zusammen aus den Professorinnen Senat
+und Professoren, den Delegierten der Stände sowie − mit beratender
+Stimme − den emeritierten Professorinnen und Professoren.
+2 Er stellt zuhanden des Universitätsrates Antrag auf Wahl und
+Entlassung der Rektorin oder des Rektors sowie der Prorektorinnen
+und Prorektoren.
 3 Er kann zu Fragen von gesamtuniversitärer Bedeutung Stellung
 nehmen.
-
 § 31. 1 Die Universitätsleitung setzt sich zusammen aus:
 Universitätsleitung
 1. der Rektorin oder dem Rektor,
@@ -394,13 +404,8 @@ leitung
 1. der Universitätsleitung,
 2. den Dekaninnen und Dekanen der Fakultäten,
 3. den Delegierten der Stände.
-2 An den Sitzungen der Erweiterten Universitätsleitung nehmen
-die Delegierten des administrativen und technischen Personals sowie
-die Präsidentin oder der Präsident der Gleichstellungskommission mit
-beratender Stimme teil.
-3 Die Erweiterte Universitätsleitung ist das oberste Organ im akademischen Bereich.
 
-1. 7. 10 - 69
+1. 10. 12 - 78
 
 9
 
@@ -408,9 +413,12 @@ beratender Stimme teil.
 
 Universitätsgesetz (UniG)
 
-4
-
-Sie hat insbesondere die folgenden Aufgaben:
+2 An den Sitzungen der Erweiterten Universitätsleitung nehmen
+die Delegierten des administrativen und technischen Personals sowie
+die Präsidentin oder der Präsident der Gleichstellungskommission mit
+beratender Stimme teil.
+3 Die Erweiterte Universitätsleitung ist das oberste Organ im akademischen Bereich.
+4 Sie hat insbesondere die folgenden Aufgaben:
 1. Verabschiedung des Leitbilds der Universität unter Vorbehalt der
 Genehmigung durch den Universitätsrat,
 2. Verabschiedung des Entwicklungs- und Finanzplans zuhanden des
@@ -440,21 +448,20 @@ Stimme teil.
 3 Die Fakultätsversammlung ist das oberste Organ der Fakultät.
 4 Sie hat insbesondere folgende Aufgaben:
 1. Antragstellung auf Erlass der Prüfungs- und Promotionsordnungen zuhanden der Erweiterten Universitätsleitung,
-2. Verabschiedung des Organisationsreglements4 der Fakultät unter
+2. Verabschiedung des Organisationsreglements der Fakultät unter
 Vorbehalt der Genehmigung durch die Erweiterte Universitätsleitung,
 3. Wahl der Dekanin oder des Dekans,
-4. Antragstellung auf Erteilung der venia legendi sowie Verleihung
-von akademischen Titeln zuhanden der Erweiterten Universitätsleitung,
-5. Verleihung des Doktortitels und anderer akademischer Grade.
-
 10
 
 Universitätsgesetz (UniG)
 
 415.11
 
-5 Das Organisationsreglement4 regelt die Organisation der Fakultät und die Vertretung der Stände und des administrativen und technischen Personals.
-
+4. Antragstellung auf Erteilung der venia legendi sowie Verleihung
+von akademischen Titeln zuhanden der Erweiterten Universitätsleitung,
+5. Verleihung des Doktortitels und anderer akademischer Grade.
+5 Das Organisationsreglement regelt die Organisation der Fakultät
+und die Vertretung der Stände und des administrativen und technischen Personals.
 § 34 a.15 Die Antragstellung auf Berufung und Beförderung von FakultätsProfessorinnen und Professoren zuhanden der Universitätsleitung er- kommission
 folgt durch eine Kommission der Fakultät. Bei Berufungen gehören ihr
 mindestens zwei externe Expertinnen und Experten an.
@@ -480,18 +487,20 @@ Entwicklungs- und Finanzplans (KEF) des Regierungsrates gebunden.
 B. Mittel der Universität
 § 39. 1 Der Kanton bewilligt mit einem Globalbudget die Kosten- Staatsmittel
 beiträge für den Betrieb der Universität.
-2 Der Kanton stellt der Universität die Bauten gegen Verrechnung
-der Kapitalkosten zur Verfügung. Er erstellt die Neu-, Um- und
-Erweiterungsbauten. Der Regierungsrat regelt die Zuständigkeiten
-der Baufachorgane.
-3 Der Kanton haftet subsidiär für die Verbindlichkeiten der Universität.
-1. 7. 10 - 69
+
+1. 10. 12 - 78
 
 11
 
 415.11
 
 Universitätsgesetz (UniG)
+
+2 Der Kanton stellt der Universität die Bauten gegen Verrechnung
+der Kapitalkosten zur Verfügung. Er erstellt die Neu-, Um- und
+Erweiterungsbauten. Der Regierungsrat regelt die Zuständigkeiten
+der Baufachorgane.
+3 Der Kanton haftet subsidiär für die Verbindlichkeiten der Universität.
 
 Drittmittel
 und Dienstleistungen
@@ -529,17 +538,18 @@ bauliche Investitionen sowie ein Anteil für Forschung und Standortvorteile abzu
 2 Massgebender Wohnsitz ist in der Regel der Ort, an welchem die
 Studierenden zum Zeitpunkt der Erlangung des Hochschulzulassungsausweises ihren gesetzlichen Wohnsitz hatten. Im Rahmen einer Vereinbarung über Hochschulbeiträge kann ein anderer massgebender
 Wohnsitz bestimmt werden.
-3 Die zusätzliche Gebühr wird ganz oder teilweise erlassen, wenn
-der entsprechende Wohnsitzkanton, der Bund oder ein ausländischer
-Staat direkt oder im Rahmen einer allgemeinen Vereinbarung einen
-Beitrag leistet, der die anteilmässigen Nettokosten deckt.
-4 In Bezug auf Studierende mit massgebendem Wohnsitz im Ausland kann berücksichtigt werden, wie der Zugang von Schweizer Studierenden an Universitäten des betreffenden Staates geregelt ist.
 
 12
 
 Universitätsgesetz (UniG)
 
 415.11
+
+3 Die zusätzliche Gebühr wird ganz oder teilweise erlassen, wenn
+der entsprechende Wohnsitzkanton, der Bund oder ein ausländischer
+Staat direkt oder im Rahmen einer allgemeinen Vereinbarung einen
+Beitrag leistet, der die anteilmässigen Nettokosten deckt.
+4 In Bezug auf Studierende mit massgebendem Wohnsitz im Ausland kann berücksichtigt werden, wie der Zugang von Schweizer Studierenden an Universitäten des betreffenden Staates geregelt ist.
 
 § 42 a.11 Nachdiplomstudien und berufsbegleitende Weiterbil- Gebühren für
 dungsveranstaltungen sind kostendeckend in Rechnung zu stellen. Der Weiterbildungsveranstaltungen
@@ -569,12 +579,7 @@ Kostenrechnung
 § 46. 1 Anordnungen des Universitätsrates können gemäss Ver- Rechtspflege
 waltungsrechtspflegegesetz vom 24. Mai 19592 mit Beschwerde beim
 Verwaltungsgericht angefochten werden.20
-2 Anordnungen der übrigen Organe der Universität können mit
-Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden. Vorbehalten bleiben die Bestimmungen der eidgenössischen Medizinalgesetzgebung.20
-3 Der Universitätsrat regelt Zusammensetzung und Verfahren der
-Rekurskommission.
-
-1. 7. 10 - 69
+1. 10. 12 - 78
 
 13
 
@@ -582,6 +587,10 @@ Rekurskommission.
 
 Universitätsgesetz (UniG)
 
+2 Anordnungen der übrigen Organe der Universität können mit
+Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden. Vorbehalten bleiben die Bestimmungen der eidgenössischen Medizinalgesetzgebung.20
+3 Der Universitätsrat regelt Zusammensetzung und Verfahren der
+Rekurskommission.
 4 Angefochtene Verfügungen über das Ergebnis von Prüfungen
 und Promotionen werden auf Rechtsverletzungen und Verletzungen
 von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
@@ -621,16 +630,15 @@ Aufhebung bisherigen Rechts
 § 51. Mit dem Inkrafttreten dieses Gesetzes werden die §§ 124 bis
 164 des Unterrichtsgesetzes vom 23. Dezember 18593 aufgehoben.
 
-Änderung bisherigen Rechts
-
-§ 52. Die nachfolgenden Gesetze werden wie folgt geändert: . . .6
-§ 53. Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens7.
-
 14
 
 Universitätsgesetz (UniG)
 
 415.11
+
+§ 52. Die nachfolgenden Gesetze werden wie folgt geändert: . . .6 Änderung bisherigen Rechts
+
+§ 53. Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens7.
 
 Übergangsbestimmung zur Änderung vom 2. April 2007 (OS 62, 202)
 Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 gelten die Vorschriften des Finanzhaushaltsgesetzes vom 2. September 1979 und die Ausführungserlasse
@@ -641,7 +649,7 @@ des Regierungsrates zu diesem Gesetz.
 OS 54, 502.
 LS 175.2.
 3 LS 410.1.
-4 LS 415.111.1.
+4 Obsolet.
 5 Teilinkraftsetzung vom 6. Mai 1998 auf den 8. Mai 1998 (OS 54, 555).
 6 Text siehe OS 54, 502.
 7 In Kraft seit 1. Oktober 1998 (OS 54, 672).
@@ -661,7 +669,19 @@ Kraft seit 1. September 2003 (OS 58, 192).
 Kraft seit 1. Januar 2004 (OS 58, 271).
 15 Eingefügt durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft
 seit 1. Januar 2006 (OS 60, 447).
-16 Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft
+2
+
+1. 10. 12 - 78
+
+15
+
+415.11
+
+16
+
+Universitätsgesetz (UniG)
+
+Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft
 seit 1. Januar 2006 (OS 60, 447).
 17 Fassung gemäss G über das Universitätsspital Zürich (USZG) vom 19. September 2005 (OS 61, 426; ABl 2003, 126). In Kraft seit 1. Januar 2007.
 18 Eingefügt durch Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl
@@ -670,8 +690,7 @@ seit 1. Januar 2006 (OS 60, 447).
 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
 20 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-2
+21 Fassung gemäss G vom 29. August 2011 (OS 67, 478; ABl 2011, 1418). In Kraft
+seit 1. Oktober 2012.
 
-1. 7. 10 - 69
-
-15
+16
