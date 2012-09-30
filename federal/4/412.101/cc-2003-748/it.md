@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr)"
 short: "OFPr"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20120101-it-pdf-a.pdf"
+version: "2012-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20121001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.101
 
 (OFPr)
-del 19 novembre 2003 (Stato 1° gennaio 2012)
+del 19 novembre 2003 (Stato 1° ottobre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 65 capoverso 1 della legge del 13 dicembre 20021
@@ -328,16 +328,17 @@ con la formazione scolastica.
 1bis Esse disciplinano inoltre la composizione e i compiti delle commissioni svizzere
 per lo sviluppo professionale e la qualità nelle professioni interessate. Le commissioni devono essere composte in modo che:
 
+5
+
+412.101
+
+Istruzione professionale
+
 a.
 
 sia garantita una rappresentanza della Confederazione;
 
-5
-
-412.101
 b.
-
-Istruzione professionale
 
 le regioni linguistiche siano equamente rappresentate.2
 
@@ -355,14 +356,11 @@ di Stato dell’economia (SECO)5.
 
 Queste tengono conto della formazione professionale pratica e della formazione
 scolastica.
-5 L’insegnamento dello sport è oggetto dell’ordinanza del 14 giugno 19766 sull’edu-
-
-cazione fisica nelle scuole professionali e dell’ordinanza dell’UFFT del 1° giugno
-19787 sull’educazione fisica nelle scuole professionali.
+5 …6
 6 Le prescrizioni concernenti le formazioni in radioprotezione volte ad acquisire la
 
-competenza o la perizia giusta l’ordinanza del 22 giugno 19948 sulla radioprotezione
-necessitano del consenso dell’Ufficio federale della sanità pubblica (UFSP).9
+competenza o la perizia giusta l’ordinanza del 22 giugno 19947 sulla radioprotezione
+necessitano del consenso dell’Ufficio federale della sanità pubblica (UFSP).8
 Art. 13
 
 Richiesta ed emanazione
@@ -390,7 +388,6 @@ delle parti sociali.
 6
 7
 8
-9
 
 6
 
@@ -400,8 +397,8 @@ RS 822.11
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
 mod. è tenuto conto in tutto il presente testo.
-RS 415.022
-RS 415.022.1
+Abrogato dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, con
+effetto dal 1° ott. 2012 (RU 2012 3967).
 RS 814.501
 Introdotto dal n. II 1 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
 
@@ -551,8 +548,8 @@ formazione equivalenti non può superare i costi integrali.
 persone in formazione ai corsi interaziendali e ad altri luoghi di formazione equivalenti.
 
 Sezione 6: Maturità professionale federale
-Art. 2210
-La maturità professionale federale è disciplinata dall’ordinanza del 24 giugno 200911
+Art. 229
+La maturità professionale federale è disciplinata dall’ordinanza del 24 giugno 200910
 sulla maturità professionale.
 
 Capitolo 3: Formazione professionale superiore
@@ -581,10 +578,10 @@ professionale superiore federale.
 
 federale di professione e dell’esame professionale federale superiore.
 
+9
 10
-11
 
-Nuovo testo giusta l'art. 35 cpv. 2 dell'O del 24 giu. 2009 sulla maturità professionale,
+Nuovo testo giusta l’art. 35 cpv. 2 dell’O del 24 giu. 2009 sulla maturità professionale,
 in vigore dal 1° ago. 2009 (RU 2009 3447).
 RS 412.103.1
 
@@ -692,7 +689,7 @@ formazione continua utile a fini professionali.
 2 Le strutture e le offerte di formazione professionale finanziate dall’ente pubblico
 
 sono disponibili, per quanto possibile, per provvedimenti inerenti al mercato del
-lavoro conformemente alla legge federale del 25 giugno 198212 sull’assicurazione
+lavoro conformemente alla legge federale del 25 giugno 198211 sull’assicurazione
 obbligatoria contro la disoccupazione e l’indennità per insolvenza (LADI).
 
 Capitolo 5: Procedure di qualificazione, certificati e titoli
@@ -731,7 +728,7 @@ Altre procedure di qualificazione
 sono definite in atti normativi in materia di formazione ma sono idonee ad accertare
 le qualifiche richieste.
 
-12
+11
 
 RS 837.0
 
@@ -878,7 +875,7 @@ Istruzione professionale
 
 2 Su richiesta del titolare, l’Ufficio federale rilascia un documento contenente la
 descrizione in inglese del contenuto della formazione o della qualifica specifica.
-…13
+…12
 
 Art. 39
 
@@ -930,7 +927,7 @@ attività ha cinque anni di tempo per conseguire le qualifiche corrispondenti.
 professionale decide l’autorità cantonale previa consultazione degli operatori della
 formazione corrispondente.
 
-13
+12
 
 14
 
@@ -1062,23 +1059,25 @@ una formazione pedagogico-professionale di:
 1. 1800 ore di studio in caso di attività principale,
 2. 300 ore di studio in caso di attività accessoria.
 
-3 Per insegnare la cultura generale o materie che richiedono studi a livello universi-
+3 Per insegnare la cultura generale, l’educazione fisica o materie che richiedono
 
-tario sono necessari:
+studi a livello universitario sono necessari:
 a.
 
 un’abilitazione all’insegnamento nella scuola obbligatoria completata da una
-qualifica supplementare per l’insegnamento della cultura generale conformemente al programma d’insegnamento corrispondente nonché una formazione pedagogico-professionale di 300 ore di studio;
+qualifica supplementare per l’insegnamento della cultura generale e
+dell’educazione fisica conformemente al programma d’insegnamento corrispondente nonché una formazione pedagogico-professionale di 300 ore di
+studio;
 
 b.
 
-un’abilitazione all’insegnamento liceale, completata da una formazione
-pedagogico-professionale di 300 ore di studio; oppure
+una corrispondente abilitazione all’insegnamento liceale, completata da una
+formazione pedagogico-professionale di 300 ore di studio; oppure
 
 c.
 
 studi corrispondenti di livello universitario completati da una formazione
-pedagogico-professionale di 1800 ore di studio.
+pedagogico-professionale di 1800 ore di studio.13
 
 Art. 47
 
@@ -1088,16 +1087,20 @@ Attività di formazione a titolo accessorio
 1 Esercitano un’attività di formazione a titolo accessorio le persone che lo fanno in
 
 aggiunta alla loro attività professionale nel rispettivo settore d’attività.
-2 L’attività professionale principale occupa almeno la metà dell’orario di lavoro
-
-settimanale.
+13
 
 16
+
+Nuovo testo giusta l’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in
+vigore dal 1° ott. 2012 (RU 2012 3967).
 
 Formazione professionale. O
 
 412.101
 
+2 L’attività professionale principale occupa almeno la metà dell’orario di lavoro
+
+settimanale.
 3 Chi insegna mediamente meno di quattro ore settimanali non è soggetto alle pre-
 
 scrizioni di cui agli articoli 45 lettera c e 46 capoverso 2 lettera b numero 2.
@@ -1428,19 +1431,17 @@ nell’anno precedente.
 cui all’articolo 53 capoverso 2 LFPr. I costi delle formazioni di base ad impostazione scolastica devono essere presentati separatamente.
 3 L’Ufficio federale può, mediante istruzioni, prevedere un’altra articolazione.
 
+21
+
+412.101
 Art. 61
+
+Istruzione professionale
 
 Ripartizione della quota della Confederazione
 (art. 52 cpv. 2 LFPr)
 
 La quota della Confederazione è suddivisa nel modo seguente:
-
-21
-
-412.101
-
-Istruzione professionale
-
 a.
 
 prestazioni della Confederazione ai sensi degli articoli 4 capoverso 2 e 48
@@ -1493,8 +1494,6 @@ Contributi per lo sviluppo della formazione professionale
 1 I contributi federali per progetti di sviluppo della formazione professionale ai sensi
 
 dell’articolo 54 LFPr coprono al massimo il 60 per cento dei costi. In caso di eccezioni motivate possono raggiungere l’80 per cento.
-2 I contributi sono calcolati:
-
 15
 
 22
@@ -1506,6 +1505,8 @@ finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con 
 Formazione professionale. O
 
 412.101
+
+2 I contributi sono calcolati:
 
 a.
 
@@ -1579,16 +1580,18 @@ Procedura di concessione dei contributi
 1 L’Ufficio federale emana direttive sulla presentazione della richiesta, sul preven-
 
 tivo e sul rendiconto di progetti ai sensi degli articoli 54–56 LFPr.
-2 Esso
 
-sottopone le richieste alla valutazione della Commissione federale della
-formazione professionale. I progetti di cui all’articolo 54 LFPr sono sottoposti alla
-Commissione se i loro costi superano i 250 000 franchi.
 23
 
 412.101
 
 Istruzione professionale
+
+2 Esso
+
+sottopone le richieste alla valutazione della Commissione federale della
+formazione professionale. I progetti di cui all’articolo 54 LFPr sono sottoposti alla
+Commissione se i loro costi superano i 250 000 franchi.
 
 3 Nella decisione relativa alla concessione di un contributo a un progetto ai sensi
 
@@ -1654,14 +1657,17 @@ del ramo della loro regione.
 2 La domanda è presentata per scritto all’Ufficio federale e contiene segnatamente le
 
 seguenti indicazioni:
-
+a.
 16
 
 24
 
-a.
-
 i provvedimenti da incoraggiare;
+Introdotta dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
+
+Formazione professionale. O
+
+412.101
 
 b.
 
@@ -1675,13 +1681,7 @@ d.
 
 se del caso, la delimitazione regionale;
 
-Introdotta dal n. I dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
-
-Formazione professionale. O
-
 e.
-
-412.101
 
 la delimitazione delle prestazioni in rapporto ad altri fondi per la formazione
 professionale.
@@ -1693,7 +1693,7 @@ dell’articolo 60 capoverso 4 lettera b LFPr, se propone direttamente un’offe
 occupa prevalentemente di formazione e di formazione continua nel ramo o se
 partecipa a una simile offerta.
 
-4 a 7 ...17
+4 a 7 …17
 
 Art. 68a18
 
@@ -1735,11 +1735,11 @@ trasmessi per conoscenza all’Ufficio federale.
 20
 21
 
-Abrogati dal n. I dell'O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 6005).
-Introdotto dal n. I dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
+Abrogati dal n. I dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 6005).
+Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
 RS 281.1
-Introdotto dal n. I dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
-I cpv. 5–7 dell’art. 68 diventano cpv. 1–3 dell'art. 68b.
+Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
+I cpv. 5–7 dell’art. 68 diventano cpv. 1–3 dell’art. 68b.
 RS 220
 
 25
@@ -1944,9 +1944,9 @@ l’equipollenza delle qualifiche dei seguenti responsabili della formazione pro
 
 28
 
-[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4,
-1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2,
-1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
+[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all.
+n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374 n. I
+2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
 [RU 1979 1687]
 
 Formazione professionale. O
@@ -1968,6 +1968,13 @@ alle eventuali qualificazioni complementari.
 4 Eventuali qualificazioni complementari devono avvenire entro cinque anni dalla
 
 decisione dell’Ufficio federale.
+Art 76a29
+
+Abilitazione all’insegnamento dell’educazione fisica
+
+Il diploma di maestro di ginnastica e sport I o II ottenuto secondo il diritto anteriore,
+il diploma di «maestro di sport SUP» e il titolo di bachelor in sport della Scuola
+universitaria federale dello sport Macolin sono considerati abilitazioni all’insegnamento ai sensi dell’articolo 46 capoverso 3.
 Art. 77
 
 Contributi forfettari
@@ -1979,13 +1986,20 @@ cui all’articolo 53 capoverso 2 LFPr sono interamente cofinanziati dalla Confe
 2 Durante i primi quattro anni dall’entrata in vigore della LFPr si applica il seguente
 
 disciplinamento:
+
+29
+30
+31
+32
+33
+
 a.
 
 i compiti di cui all’articolo 53 capoverso 2 LFPr per i quali finora la Confederazione ha versato contributi in base a una delle seguenti leggi sono sostenuti anche in seguito in base a tali leggi:
-1. legge federale del 19 aprile 197829 sulla formazione professionale,
-2. legge del 29 aprile 199830 sull’agricoltura,
-3. legge forestale del 4 ottobre 199131,
-4. legge federale del 19 giugno 199232 sugli aiuti finanziari alle scuole
+1. legge federale del 19 aprile 197830 sulla formazione professionale,
+2. legge del 29 aprile 199831 sull’agricoltura,
+3. legge forestale del 4 ottobre 199132,
+4. legge federale del 19 giugno 199233 sugli aiuti finanziari alle scuole
 superiori di lavoro sociale;
 
 b.
@@ -1994,7 +2008,19 @@ gli altri compiti di cui all’articolo 53 capoverso 2 LFPr sono sostenuti dalla
 Confederazione nei limiti dei mezzi a disposizione secondo l’articolo 53
 capoverso 1.
 
+Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore
+dal 1° ott. 2012 (RU 2012 3967).
+[RU 1979 1687]
+RS 910.1
+RS 921.0
+[RU 1992 1973. RU 2003 4557 all. I 2]
+
+29
+
+412.101
 Art. 78
+
+Istruzione professionale
 
 Progetti di costruzione e locazioni
 (art. 73 cpv. 3 LFPr)
@@ -2007,22 +2033,6 @@ preliminare o un progetto di costruzione.
 2 Se è presentato un programma dei locali con piano d’occupazione o un progetto
 
 preliminare, i sussidi sono concessi conformemente al diritto anteriore soltanto se un
-29
-30
-31
-32
-
-[RU 1979 1687]
-RS 910.1
-RS 921.0
-[RU 1992 1973. RU 2003 4557 all. I 2]
-
-29
-
-412.101
-
-Istruzione professionale
-
 progetto di costruzione è presentato entro quattro anni dall’entrata in vigore della
 LFPr.
 3 Se è stato assegnato un sussidio per un progetto di costruzione, il conteggio finale
@@ -2054,14 +2064,14 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 7 novembre 197933 sulla formazione professionale (OFP) è
+L’ordinanza del 7 novembre 197934 sulla formazione professionale (OFP) è
 abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-...34
+…35
 
-33
 34
+35
 
 [RU 1979 1712, 1985 670 n. I 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26,
 2001 979 n. II].
