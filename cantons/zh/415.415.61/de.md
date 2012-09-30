@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.61"
 title: "Rahmenverordnung für die zweisprachigen Joint Degree Masterstudiengänge in Rechtswissenschaft der Rechts- und Kriminalwissenschaftlichen Fakultät der Universität Lausanne und der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2011-10-01"
-source: "https://zh.odat.ch/cc/415.415.61-075.html"
+version: "2012-10-01"
+source: "https://zh.odat.ch/cc/415.415.61-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23825"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,9 +26,9 @@ Basierend auf der Vereinbarung für die zweisprachigen Joint Degree Masterstudie
 
 Die zweisprachigen Joint Degree Masterstudiengänge bieten den Studierenden die Möglichkeit, ihr Masterstudium gleichzeitig an beiden Partnerfakultäten zu absolvieren und dadurch ihre Kenntnisse des schweizerischen und des internationalen Rechts sowie der deutschen respektive der französischen Rechtssprache universitätsübergreifend anzuwenden und zu vertiefen.
 
-###### § 3 Akademischer Grad
+###### § 3 Akademischer Titel
 
-<sup>1</sup> Die beiden Partnerfakultäten verleihen für einen erfolgreich absolvierten zweisprachigen Joint Degree Masterstudiengang den akademischen Grad eines «Master of Law UZH UNIL (M Law UZH UNIL)».
+<sup>1</sup> Die Rechtswissenschaftliche Fakultät der Universität Zürich und die Universität Lausanne, auf Vorschlag ihrer Rechts- und Kriminalwissenschaftlichen Fakultät, verleihen für einen erfolgreich absolvierten zweisprachigen Joint Degree Masterstudiengang den akademischen Titel «Master of Law der Universitäten Zürich und Lausanne». Die englische Übersetzung lautet «Master of Law of the Universities of Zurich and Lausanne», die französische «Maîtrise universitaire en Droit des Universités de Zurich et de Lausanne».[^3]
 
 <sup>2</sup> Der zweisprachige Joint Degree Masterstudiengang kann entweder ohne oder mit einer der folgenden Spezifikationen abgelegt werden:
 
@@ -88,7 +88,7 @@ Jede Partnerfakultät richtet eine Koordinationsstelle ein, die für die adminis
 
 ###### § 10 Zulassung zum Studium
 
-<sup>1</sup> Die Zulassung zum Studium richtet sich grundsätzlich nach den geltenden Bestimmungen derjenigen Universität, an welcher die Immatrikulation erfolgt, an der Universität Zürich insbesondere nach der Verordnung über die Zulassung zum Studium an der Universität Zürich[^3].
+<sup>1</sup> Die Zulassung zum Studium richtet sich grundsätzlich nach den geltenden Bestimmungen derjenigen Universität, an welcher die Immatrikulation erfolgt, an der Universität Zürich insbesondere nach der Verordnung über die Zulassung zum Studium an der Universität Zürich[^4].
 
 <sup>2</sup> Studierende, welche über einen an einer Schweizer Universität erworbenen Bachelor of Law verfügen, werden bei der Zulassung zum zweisprachigen Joint Degree Masterstudiengang gleich behandelt wie die Studierenden der eigenen Universität.
 
@@ -186,4 +186,5 @@ Ein Wechsel im Rahmen der drei Joint Degree Masterstudiengänge ist möglich.
 
 [^1]: OS 66, 547; Begründung siehe ABl 2011, 1985.
 [^2]: Inkrafttreten: 1. Oktober 2011.
-[^3]: LS 415.31.
+[^3]: Fassung gemäss URB vom 25. Juni 2012 (OS 67, 319; ABl 2012-07-06). In Kraft seit 1. Oktober 2012.
+[^4]: LS 415.31.
