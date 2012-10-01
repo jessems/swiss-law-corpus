@@ -4,13 +4,14 @@ sr: "0.131.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076"
 title: "Convenzione quadro europea del 21 maggio 1980 sulla cooperazione transfrontaliera delle collettività o autorità territoriali (con. All.)"
 lang: "it"
-version: "2009-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076/20090309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1076_1076_1076-20090309-it-pdf-a.pdf"
+version: "2012-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076/20121002/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1076_1076_1076-20121002-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.131.1
 Traduzione1
+
+0.131.1
 
 Convenzione-quadro europea sulla cooperazione
 transfrontaliera delle collettività o autorità territoriali
@@ -19,7 +20,7 @@ Approvata dall’Assemblea federale il 3 dicembre 19812
 Istrumenti di ratificazione depositati dalla Svizzera il 3 marzo 1982
 Entrata in vigore per la Svizzera il 4 giugno 1982
 
-(Stato 9 marzo 2009)
+(Stato 2 ottobre 2012)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -44,7 +45,9 @@ popoli europei,
 Hanno stabilito quanto segue:
 Art. 1
 Ogni Parte contraente s’impegna ad agevolare e a promuovere la cooperazione
-transfrontaliera tra le collettività o autorità territoriali che dipendono dalla sua giuriRU 1982 1076; FF 1981 II 801
+transfrontaliera tra le collettività o autorità territoriali che dipendono dalla sua giurisdizione e le collettività o autorità territoriali dipendenti dalla competenza di altre
+Parti contraenti. Essa s’adopererà a promuovere la conclusione degli accordi e intese
+RU 1982 1076; FF 1981 II 801
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
@@ -59,8 +62,6 @@ RS 0.192.030
 
 Cooperazione transfrontaliera
 
-sdizione e le collettività o autorità territoriali dipendenti dalla competenza di altre
-Parti contraenti. Essa s’adopererà a promuovere la conclusione degli accordi e intese
 che si renderanno necessari a tal fine, nel rispetto delle norme costituzionali proprie di
 ciascuna Parte.
 Art. 2
@@ -95,7 +96,9 @@ possibilità di agire le collettività e autorità territoriali interessate alla
 transfrontaliera. Ogni accordo può parimenti definire le collettività o organismi ai
 quali si applica.
 3. Le disposizioni che precedono non intaccano la facoltà delle Parti contraenti di
-ricorrere di comune accordo ad altre forme di cooperazione transfrontaliera. Ugual4
+ricorrere di comune accordo ad altre forme di cooperazione transfrontaliera. Ugualmente, le disposizioni della presente Convenzione non possono essere interpretate tali
+da rendere privi d’effetto gli accordi di cooperazione già esistenti.
+4
 
 2
 
@@ -105,8 +108,6 @@ Conv.-quadro europea
 
 0.131.1
 
-mente, le disposizioni della presente Convenzione non possono essere interpretate tali
-da rendere privi d’effetto gli accordi di cooperazione già esistenti.
 4. Gli accordi e le intese saranno conclusi nel rispetto delle competenze previste dal
 diritto interno di ogni Parte contraente in materia di relazioni internazionali e di
 orientamento politico generale, come pure nel rispetto delle norme di controllo o di
@@ -216,7 +217,7 @@ Stato invitato ad aderire alla presente Convenzione.
 
 Cooperazione transfrontaliera
 
-Campo d’applicazione il 9 marzo 20095
+Campo d’applicazione il 2 ottobre 20125
 Stati partecipanti
 
 Ratifica
@@ -246,6 +247,7 @@ Lituania
 Lussemburgo
 Moldova
 Monaco*
+Montenegro
 Norvegia
 Paesi Bassi
 Polonia
@@ -257,6 +259,7 @@ Slovenia
 Spagna*
 Svezia*
 Svizzera
+Turchia*
 
 7 novembre
 31 ottobre
@@ -282,6 +285,7 @@ Svizzera
 30 marzo
 30 novembre
 18 settembre
+8 dicembre
 12 agosto
 26 ottobre
 19 marzo
@@ -293,6 +297,7 @@ Svizzera
 24 agosto
 23 aprile
 3 marzo
+11 luglio
 
 5
 
@@ -324,6 +329,7 @@ Entrata in vigore
 1983
 1999
 2007
+2010
 1980
 1981
 1993
@@ -335,6 +341,7 @@ Entrata in vigore
 1990
 1981
 1982
+2001
 
 8 febbraio
 1° febbraio
@@ -360,6 +367,7 @@ Entrata in vigore
 1° luglio
 1° febbraio
 19 dicembre
+9 marzo
 22 dicembre
 27 gennaio
 20 giugno
@@ -371,6 +379,7 @@ Entrata in vigore
 25 novembre
 22 dicembre
 4 giugno
+12 ottobre
 
 2002
 2004
@@ -396,6 +405,7 @@ Entrata in vigore
 1983
 2000
 2007
+2011
 1981
 1982
 1993
@@ -407,9 +417,12 @@ Entrata in vigore
 1990
 1981
 1982
+2001
 
+RU 1982 1076, 1984 195 1534, 1985 1320, 1989 2432, 1991 816, 2003 3312, 2005 3563,
+2009 1653 e 2012 5597.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 0.131.1
 
@@ -420,11 +433,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Turchia*
 Ucraina
 Ungheria*
 
-11 luglio
 21 settembre
 21 marzo
 
@@ -432,15 +443,12 @@ Ungheria*
 
 Entrata in vigore
 
-2001
 1993 A
 1994
 
-12 ottobre
 22 dicembre
 22 giugno
 
-2001
 1993
 1994
 

@@ -4,8 +4,8 @@ sr: "0.131.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076"
 title: "Convention-cadre européenne du 21 mai 1980 sur la coopération transfrontalière des collectivités ou autorités territoriales (avec annexe)"
 lang: "fr"
-version: "2009-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076/20090309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1076_1076_1076-20090309-fr-pdf-a.pdf"
+version: "2012-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076/20121002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1076_1076_1076-20121002-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,33 +21,33 @@ Approuvée par l’Assemblée fédérale le 3 décembre 19811
 Instrument de ratification déposé par la Suisse le 3 mars 1982
 Entrée en vigueur pour la Suisse le 4 juin 1982
 
-(Etat le 9
+(Etat le 2
 
-mars 2009)
+octobre 2012)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
-Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres et de promouvoir la coopération entre ceux-ci;
-Considérant qu’aux termes de l’art. 1 du Statut du Conseil de l’Europe2, ce but sera
+considérant qu’aux termes de l’art. 1 du Statut du Conseil de l’Europe2, ce but sera
 poursuivi notamment par la conclusion d’accords dans le domaine administratif;
-Considérant que le Conseil de l’Europe tend à assurer la participation des collectivités ou autorités territoriales de l’Europe à la réalisation de son but;
-Considérant l’importance que peut revêtir pour la poursuite de cet objectif, la coopération des collectivités ou autorités territoriales frontalières dans des matières telles
+considérant que le Conseil de l’Europe tend à assurer la participation des collectivités ou autorités territoriales de l’Europe à la réalisation de son but;
+considérant l’importance que peut revêtir pour la poursuite de cet objectif, la coopération des collectivités ou autorités territoriales frontalières dans des matières telles
 que le développement régional, urbain et rural, la protection de l’environnement,
 l’amélioration des infrastructures et des services offerts aux citoyens et l’entraide en
 cas de sinistre;
-Considérant qu’il découle de l’expérience acquise que la coopération des pouvoirs
+considérant qu’il découle de l’expérience acquise que la coopération des pouvoirs
 locaux et régionaux de l’Europe est de nature à permettre une meilleure exécution de
 leur mission, qu’elle est susceptible en particulier de contribuer à la mise en valeur
 et au développement des régions frontalières;
-Résolus à favoriser autant que possible cette coopération et à contribuer ainsi au
+résolus à favoriser autant que possible cette coopération et à contribuer ainsi au
 progrès économique et social des régions frontalières et à la solidarité qui unit les
 peuples européens,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 Art. 1
 Chaque Partie contractante s’engage à faciliter et à promouvoir la coopération transfrontalière entre les collectivités ou autorités territoriales relevant de sa juridiction et
 les collectivités ou autorités territoriales relevant de la compétence d’autres Parties
-contractantes. Elle s’efforcera de promouvoir la conclusion des accords et arrangeRO 1982 1076; FF 1981 II 801
+RO 1982 1076; FF 1981 II 801
 1
 RO 1982 1075
 2
@@ -59,7 +59,7 @@ RS 0.192.030
 
 Coopération transfrontalière
 
-ments qui s’avéreront nécessaires à cette fin dans le respect des dispositions constitutionnelles propres à chaque Partie.
+contractantes. Elle s’efforcera de promouvoir la conclusion des accords et arrangements qui s’avéreront nécessaires à cette fin dans le respect des dispositions constitutionnelles propres à chaque Partie.
 Art. 2
 1. Est considérée comme coopération transfrontalière, au sens de la présente Convention, toute concertation visant à renforcer et à développer les rapports de voisinage entre collectivités ou autorités territoriales relevant de deux ou plusieurs Parties
 contractantes, ainsi que la conclusion des accords et des arrangements utiles à cette
@@ -89,13 +89,15 @@ n’ont pas de valeur conventionnelle.
 accords interétatiques, ceux-ci peuvent notamment fixer le cadre, les formes et les
 limites dans lesquelles ont la possibilité d’agir les collectivités et autorités territoriales concernées par la coopération transfrontalière. Chaque accord peut également
 déterminer les collectivités ou organismes auxquels il s’applique.
-3. Les dispositions qui précèdent n’affectent pas la faculté pour les Parties contractantes de recourir d’un commun accord à d’autres formes de coopération transfrontalière. De même, les dispositions de la présente Convention ne sauraient être interprétées comme rendant caducs des accords de coopération déjà existants.
+3. Les dispositions qui précèdent n’affectent pas la faculté pour les Parties contractantes de recourir d’un commun accord à d’autres formes de coopération transfron-
+
 2
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 0.131.1
 
+talière. De même, les dispositions de la présente Convention ne sauraient être interprétées comme rendant caducs des accords de coopération déjà existants.
 4. Les accords et arrangements seront conclus dans le respect des compétences prévues par le droit interne de chaque Partie contractante en matière de relations internationales et d’orientation politique générale, ainsi que dans le respect des règles de
 contrôle ou de tutelle auxquelles sont soumises les collectivités ou autorités territoriales.
 5. A cet effet, chaque Partie contractante peut, au moment de la signature de la présente Convention ou par voie de communication ultérieure au Secrétaire Général du
@@ -120,15 +122,14 @@ Art. 8
 1. Les Parties contractantes transmettront au Secrétaire Général toute information
 appropriée relative aux accords et aux arrangements visés à l’art. 3.
 2. Toute proposition faite par l’une ou plusieurs Parties contractantes en vue de
-compléter ou de développer la Convention ou les modèles d’accords et d’arrangements sera transmise au Secrétaire Général du Conseil de l’Europe. Celui-ci la soumettra au Comité des Ministres du Conseil de l’Europe qui décidera des suites à
-donner.
-
-3
+compléter ou de développer la Convention ou les modèles d’accords et d’arrangements sera transmise au Secrétaire Général du Conseil de l’Europe. Celui-ci la sou3
 
 0.131.1
 
 Coopération transfrontalière
 
+mettra au Comité des Ministres du Conseil de l’Europe qui décidera des suites à
+donner.
 Art. 9
 1. La présente Convention est ouverte à la signature des Etats membres du Conseil
 de l’Europe. Elle sera ratifiée, acceptée ou approuvée. Les instruments de ratification, d’acceptation ou d’approbation seront déposés auprès du Secrétaire Général du
@@ -175,14 +176,14 @@ d.
 toute déclaration reçue en application des dispositions du par. 2 de l’art. 2 ou
 du par. 5 de l’art. 3;
 
+Conv.-cadre européenne
+
 e.
+
+0.131.1
 
 toute notification reçue en application des dispositions de l’art. 11 et la date
 à laquelle la dénonciation prendra effet.
-
-Convention-cadre européenne
-
-0.131.1
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
@@ -198,7 +199,7 @@ invité à adhérer à la présente Convention.
 
 Coopération transfrontalière
 
-Champ d’application le 9 mars 20093
+Champ d’application le 2 octobre 20123
 Etats parties
 
 Ratification
@@ -229,6 +230,7 @@ Lituanie
 Luxembourg
 Moldova
 Monaco*
+Monténégro
 Norvège
 Pays-Bas
 Pologne
@@ -266,6 +268,7 @@ Suisse
 30 mars
 30 novembre
 18 septembre
+8 décembre
 12 août
 26 octobre
 19 mars
@@ -309,6 +312,7 @@ Entrée en vigueur
 1983
 1999
 2007
+2010
 1980
 1981
 1993
@@ -346,6 +350,7 @@ Entrée en vigueur
 1er juillet
 1er février
 19 décembre
+9 mars
 22 décembre
 27 janvier
 20 juin
@@ -383,6 +388,7 @@ Entrée en vigueur
 1983
 2000
 2007
+2011
 1981
 1982
 1993
@@ -395,12 +401,13 @@ Entrée en vigueur
 1981
 1982
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 1982 1076, 1984 195 1534, 1985 1320, 1989 2432, 1991 816, 2003 3312, 2005 3563,
+2009 1653 et 2012 5597. Une version du champ d’application mise à jour est publiée sur
+le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.131.1
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 Etats parties
 
@@ -510,7 +517,7 @@ conventionnelle.
 
 0.131.1
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 1.5 Modèle d’accord interétatique
 concernant les organismes
@@ -609,7 +616,7 @@ du présent accord.
 
 Ce paragraphe 2 est supprimé pour les modèles d’accord 1.3, 1.4 et 1.5.
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 0.131.1
 
@@ -682,7 +689,7 @@ nécessaire à la réussite des actions de collaboration transfrontalière.
 
 12
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 0.131.1
 
@@ -801,7 +808,7 @@ Elle ne peut être interprétée comme modifiant les compétences des différent
 territoriales d’après le droit interne. En effet, au sein de la Commission sont représentées
 aussi bien les autorités centrales que régionales.
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 0.131.1
 
@@ -887,7 +894,7 @@ la coopération transfrontalière.
 
 16
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 0.131.1
 
@@ -964,7 +971,7 @@ du tribunal qui les a rendues.
 
 La cohérence de l’accord subsisterait même si cet alinéa n’y était pas inclus.
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 0.131.1
 
@@ -1037,7 +1044,7 @@ adoptés et les procès-verbaux des réunions des organes de l’association ou 
 les comptes annuels, ainsi que le projet de budget, s’il existe, dès lors que le droit
 20
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 0.131.1
 
@@ -1114,7 +1121,7 @@ moyens d’instaurer la participation du public pourrait être le recours à une
 
 22
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 0.131.1
 
@@ -1186,7 +1193,7 @@ doyen d’âge.
 
 24
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 0.131.1
 
@@ -1257,7 +1264,7 @@ leurs attributions, les mesures nécessaires à la réalisation des objectifs vi
 
 les Parties s’engagent à ne rien faire qui puisse aller à l’encontre des objectifs communs visés par le présent accord.
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 0.131.1
 
@@ -1376,7 +1383,7 @@ des contrats type «droit privé» est plus ou moins admis selon les législatio
 pratiques nationales, et la distinction entre contrats types de «droit privé» et de
 28
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 0.131.1
 
@@ -1475,7 +1482,7 @@ matière de pollution: une collectivité pourrait offrir un concours financier �
 pour que cette dernière réalise certains travaux relevant de sa compétence,
 mais présentant un certain intérêt pour la première.
 
-Convention-cadre européenne
+Conv.-cadre européenne
 
 0.131.1
 
