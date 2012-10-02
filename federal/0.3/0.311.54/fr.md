@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2012-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20120302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20120302-fr-pdf-a.pdf"
+version: "2012-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20121003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20121003-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,11 +20,11 @@ Approuvée par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entrée en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 2
+(Etat le 3
 
 Art. 1
 
-mars 2012)
+octobre 2012)
 
 Objet
 
@@ -146,7 +146,7 @@ d)
 Elle est commise dans un Etat mais a des effets substantiels dans un autre
 Etat.
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 Art. 4
 
@@ -261,7 +261,7 @@ Chaque Etat partie remet au Secrétaire général de l’Organisation des Nation
 Unies une copie de ses lois qui donnent effet au présent article ainsi qu’une
 copie de toute modification ultérieurement apportée à ces lois ou une description de ces lois et modifications ultérieures;
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 0.311.54
 
@@ -366,7 +366,7 @@ infractions établies conformément aux art. 5, 6, 8 et 23 de la présente Conve
 
 6
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 0.311.54
 
@@ -466,7 +466,7 @@ a)
 Transmet la demande à ses autorités compétentes en vue de faire prononcer
 une décision de confiscation et, si celle-ci intervient, la faire exécuter; ou
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 b)
 
@@ -584,7 +584,7 @@ b)
 
 Lorsque l’infraction est commise par un de ses ressortissants ou par une personne apatride résidant habituellement sur son territoire; ou
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 c)
 
@@ -679,7 +679,7 @@ procès ou de la procédure à l’origine de la demande d’extradition ou de r
 lorsque cet Etat partie et l’Etat partie requérant s’accordent sur cette option et
 12
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 0.311.54
 
@@ -796,7 +796,7 @@ l’Etat partie qui les communique.
 
 14
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 0.311.54
 
@@ -919,7 +919,7 @@ f)
 
 Le but dans lequel le témoignage, les informations ou les mesures sont demandés.
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 0.311.54
 
@@ -1029,7 +1029,7 @@ ou des arrangements bilatéraux ou multilatéraux qui servent les objectifs et l
 dispositions du présent article, leur donnent un effet pratique ou les renforcent.
 18
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 Art. 19
 
@@ -1138,7 +1138,7 @@ manière qui garantisse leur sécurité, notamment à les autoriser à déposer 
 recourant à des techniques de communication telles que les liaisons vidéo ou
 à d’autres moyens adéquats.
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 0.311.54
 
@@ -1246,7 +1246,7 @@ f)
 Echanger des informations et coordonner les mesures administratives et autres prises, comme il convient, pour détecter au plus tôt les infractions visées
 par la présente Convention.
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 0.311.54
 
@@ -1368,7 +1368,7 @@ internationales:
 
 24
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 0.311.54
 
@@ -1474,7 +1474,7 @@ exemple en agissant sur les facteurs qui rendent les groupes socialement margina
 
 26
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 Art. 32
 
@@ -1587,7 +1587,7 @@ l’Organisation des Nations Unies.
 
 28
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 Art. 36
 
@@ -1684,7 +1684,7 @@ article entraîne la dénonciation de tout protocole y relatif.
 
 30
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 Art. 41
 
@@ -1699,7 +1699,7 @@ espagnol, français et russe font également foi, sera déposé auprès du Secr�
 général de l’Organisation des Nations Unies.
 En foi de quoi, les plénipotentiaires soussignés, à ce dûment autorisés par leurs
 gouvernements respectifs, ont signé la présente Convention.
-(suivent les signatures)
+(Suivent les signatures)
 
 31
 
@@ -1707,7 +1707,7 @@ gouvernements respectifs, ont signé la présente Convention.
 
 Répression de certains délits
 
-Champ d’application le 2 mars 20122
+Champ d’application le 3 octobre 20122
 Etats parties
 
 Ratification
@@ -1742,6 +1742,7 @@ Brésil
 Brunéi
 Bulgarie
 Burkina Faso
+Burundi
 Cambodge
 Cameroun
 Canada
@@ -1752,7 +1753,6 @@ Hong Kong
 Macao
 Chypre
 Colombie*
-Comores
 
 24 septembre
 20 février
@@ -1781,6 +1781,7 @@ Comores
 25 mars
 5 décembre
 15 mai
+24 mai
 12 décembre
 6 février
 13 mai
@@ -1791,7 +1792,6 @@ Comores
 23 septembre
 22 avril
 4 août
-25 septembre
 
 2
 
@@ -1826,6 +1826,7 @@ Entrée en vigueur
 2008 A
 2001
 2002
+2012
 2005
 2006
 2002
@@ -1836,7 +1837,6 @@ Entrée en vigueur
 2003
 2003
 2004
-2003 A
 
 24 octobre
 21 mars
@@ -1865,6 +1865,7 @@ Entrée en vigueur
 24 avril
 29 septembre
 29 septembre
+23 juin
 11 janvier
 8 mars
 29 septembre
@@ -1875,7 +1876,6 @@ Entrée en vigueur
 23 octobre
 29 septembre
 3 septembre
-25 octobre
 
 2003
 2004
@@ -1904,6 +1904,7 @@ Entrée en vigueur
 2008
 2003
 2003
+2012
 2006
 2006
 2003
@@ -1914,15 +1915,14 @@ Entrée en vigueur
 2003
 2003
 2004
-2003
 
-RO 2006 5892, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309 et 2012 1495.
+RO 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.311.54
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 Etats parties
 
@@ -1931,6 +1931,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Comores
 Congo (Kinshasa)
 Costa Rica
 Croatie
@@ -1950,6 +1951,7 @@ France
 Gabon
 Gambie
 Géorgie
+Ghana
 Grèce*
 Grenade
 Guatemala
@@ -1960,7 +1962,8 @@ Guyana
 Haïti
 Honduras
 Hongrie
-îles Marshall
+Iles Cook
+Iles Marshall
 Inde*
 Indonésie*
 Iraq
@@ -1971,8 +1974,8 @@ Italie
 Jamaïque
 Jordanie
 Kazakhstan
-Kenya
 
+25 septembre
 28 octobre
 24 juillet
 24 janvier
@@ -1992,6 +1995,7 @@ Kenya
 15 décembre
 5 mai
 5 septembre
+21 août
 11 janvier
 21 mai
 25 septembre
@@ -2002,6 +2006,7 @@ Kenya
 19 avril
 2 décembre
 22 décembre
+4 mars
 5 novembre
 5 mai
 20 avril
@@ -2013,10 +2018,10 @@ Kenya
 29 septembre
 22 mai
 31 juillet
-16 juin
 
 Entrée en vigueur
 
+2003 A
 2005 A
 2003
 2003
@@ -2036,6 +2041,7 @@ Entrée en vigueur
 2004 A
 2003
 2006
+2012 A
 2011
 2004 A
 2003
@@ -2046,6 +2052,7 @@ Entrée en vigueur
 2011
 2003
 2006
+2004 A
 2010 A
 2011
 2009
@@ -2057,8 +2064,8 @@ Entrée en vigueur
 2003
 2009
 2008
-2004 A
 
+25 octobre
 27 novembre
 29 septembre
 29 septembre
@@ -2078,6 +2085,7 @@ Entrée en vigueur
 14 janvier
 29 septembre
 5 octobre
+20 septembre
 10 février
 20 juin
 25 octobre
@@ -2088,6 +2096,7 @@ Entrée en vigueur
 19 mai
 1er janvier
 21 janvier
+3 avril
 5 décembre
 4 juin
 20 mai
@@ -2099,8 +2108,8 @@ Entrée en vigueur
 29 octobre
 21 juin
 30 août
-16 juillet
 
+2003
 2005
 2003
 2003
@@ -2120,6 +2129,7 @@ Entrée en vigueur
 2005
 2003
 2006
+2012
 2011
 2004
 2003
@@ -2130,6 +2140,7 @@ Entrée en vigueur
 2011
 2004
 2007
+2004
 2010
 2011
 2009
@@ -2141,7 +2152,6 @@ Entrée en vigueur
 2003
 2009
 2008
-2004
 
 33
 
@@ -2156,6 +2166,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kenya
 Kirghizistan
 Kiribati
 Koweït
@@ -2186,20 +2197,20 @@ Monténégro
 Mozambique
 Myanmar*
 Namibie
+Nauru
 Nicaragua
 Niger
 Nigéria
+Nioué
 Norvège
 Nouvelle-Zélandeb
-Iles Cook
 Oman
 Ouganda
 Ouzbékistan*
 Pakistan*
 Panama*
-Paraguay
-Pays-Basc
 
+16 juin
 2 octobre
 15 septembre
 12 mai
@@ -2230,24 +2241,24 @@ Pays-Basc
 20 septembre
 30 mars
 16 août
+12 juillet
 9 septembre
 30 septembre
 28 juin
+16 juillet
 23 septembre
 19 juillet
-4 mars
 13 mai
 9 mars
 9 décembre
 13 janvier
 18 août
-22 septembre
-26 mai
 
 34
 
 Entrée en vigueur
 
+2004 A
 2003
 2005 A
 2006
@@ -2278,20 +2289,20 @@ Entrée en vigueur
 2006
 2004 A
 2002
+2012
 2002
 2004
 2001
+2012 A
 2003
 2002
-2004 A
 2005 A
 2005
 2003
 2010
 2004
-2004
-2004
 
+16 juillet
 1er novembre
 15 octobre
 11 juin
@@ -2322,20 +2333,20 @@ Entrée en vigueur
 20 octobre
 29 avril
 29 septembre
+11 août
 29 septembre
 30 octobre
 29 septembre
+15 août
 23 octobre
 29 septembre
-3 avril
 12 juin
 8 avril
 8 janvier
 12 février
 17 septembre
-22 octobre
-25 juin
 
+2004
 2003
 2005
 2006
@@ -2366,23 +2377,22 @@ Entrée en vigueur
 2006
 2004
 2003
+2012
 2003
 2004
 2003
+2012
 2003
 2003
-2004
 2005
 2005
 2004
 2010
 2004
-2004
-2004
 
 0.311.54
 
-Criminalité transnationale organisée - conv.
+Criminalité transnationale organisée. Conv.
 
 Etats parties
 
@@ -2393,6 +2403,8 @@ succession (S)
 
 Entrée en vigueur
 
+Paraguay
+Pays-Basc
 Aruba
 Curaçao
 Partie caraïbe (Bonaire, Sint
@@ -2409,6 +2421,9 @@ Roumanie
 Royaume-Uni
 Gibraltar
 Iles Falkland
+Ile de Man
+Iles Cayman
+Iles Vierges britanniques
 Russie*
 Rwanda
 Saint-Kitts-et-Nevis
@@ -2427,23 +2442,30 @@ Sri Lanka
 Suède
 Suisse
 Suriname
+Swaziland
 Syrie*
 Tadjikistan
 Tanzanie
-Tchad
-Timor-Leste
-Togo
-Trinité-et-Tobago
-Tunisie*
-Turkménistan
 
+22 septembre
+26 mai
 18 janvier
-2007
-9 septembre 2010
+9 septembre
 
-18 janvier
+2004
+2004
 2007
-9 septembre 2010
+2010
+
+22 octobre
+25 juin
+18 janvier
+9 septembre
+
+2004
+2004
+2007
+2010
 
 9 septembre
 9 septembre
@@ -2458,6 +2480,9 @@ Turkménistan
 9 février
 27 novembre
 11 janvier
+1er juin
+17 mai
+17 mai
 26 mai
 26 septembre
 21 mai
@@ -2476,56 +2501,10 @@ Turkménistan
 30 avril
 27 octobre
 25 mai
+24 septembre
 8 avril
 8 juillet
 24 mai
-18 août
-9 novembre
-2 juillet
-6 novembre
-19 juin
-28 mars
-
-9 septembre
-9 septembre
-29 septembre
-29 septembre
-29 septembre
-9 juin
-9 avril
-14 octobre
-25 novembre
-29 septembre
-11 mars
-27 novembre
-11 janvier
-25 juin
-26 octobre
-20 juin
-19 août
-24 février
-28 novembre
-12 mai
-26 novembre
-29 septembre
-29 septembre
-27 septembre
-2 janvier
-20 juin
-9 janvier
-22 octobre
-30 mai
-26 novembre
-24 juin
-8 mai
-29 septembre
-23 juin
-17 septembre
-9 décembre
-1er août
-6 décembre
-29 septembre
-27 avril
 
 2010
 2010
@@ -2540,6 +2519,9 @@ Turkménistan
 2006
 2007
 2007
+2012
+2012
+2012
 2004
 2003
 2004
@@ -2558,15 +2540,49 @@ Turkménistan
 2004
 2006
 2007 A
+2012
 2009
 2002
 2006
-2009 A
-2009 A
-2004
-2007
-2003
-2005 A
+
+9 septembre
+9 septembre
+29 septembre
+29 septembre
+29 septembre
+9 juin
+9 avril
+14 octobre
+25 novembre
+29 septembre
+11 mars
+27 novembre
+11 janvier
+1er juillet
+16 juin
+16 juin
+25 juin
+26 octobre
+20 juin
+19 août
+24 février
+28 novembre
+12 mai
+26 novembre
+29 septembre
+29 septembre
+27 septembre
+2 janvier
+20 juin
+9 janvier
+22 octobre
+30 mai
+26 novembre
+24 juin
+24 octobre
+8 mai
+29 septembre
+23 juin
 
 2010
 2010
@@ -2581,6 +2597,9 @@ Turkménistan
 2006
 2007
 2007
+2012
+2012
+2012
 2004
 2003
 2004
@@ -2599,15 +2618,10 @@ Turkménistan
 2004
 2006
 2007
+2012
 2009
 2003
 2006
-2009
-2009
-2004
-2007
-2003
-2005
 
 35
 
@@ -2622,22 +2636,36 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tchad
+Timor-Leste
+Togo
+Trinité-et-Tobago
+Tunisie*
+Turkménistan
 Turquie
 Ukraine*
-Union européenne
+Union européenne*
 Uruguay
 Vanuatu
 Venezuela*
+Vietnam*
 Yémen*
 Zambie
 Zimbabwe
 
+18 août
+9 novembre
+2 juillet
+6 novembre
+19 juin
+28 mars
 25 mars
 21 mai
 21 mai
 4 mars
 4 janvier
 13 mai
+8 juin
 8 février
 24 avril
 12 décembre
@@ -2650,32 +2678,53 @@ c
 
 Entrée en vigueur
 
+2009 A
+2009 A
+2004
+2007
+2003
+2005 A
 2003
 2004
 2004
 2005
 2006 A
 2002
+2012
 2010
 2005 A
 2007
 
+17 septembre
+9 décembre
+1er août
+6 décembre
+29 septembre
+27 avril
 29 septembre
 20 juin
 20 juin
 3 avril
 3 février
 29 septembre
+8 juillet
 10 mars
 24 mai
 11 janvier
 
+2009
+2009
+2004
+2007
+2003
+2005
 2003
 2004
 2004
 2005
 2006
 2003
+2012
 2010
 2005
 2008
