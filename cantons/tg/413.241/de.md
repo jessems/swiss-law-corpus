@@ -3,243 +3,162 @@ jurisdiction: "TG"
 number: "413.241"
 title: "Verordnung des Regierungsrates über die Ausbildung an der Handelsmittelschule der Kantonsschule Frauenfeld"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/86575/de"
+version: "2012-10-06"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.241/versions/580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17602"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.241
 
-Verordnung des Regierungsrates über die
-Ausbildung an der Handelsmittelschule der
-Kantonsschule Frauenfeld
-vom 3. Mai 2011
+Verordnung des Regierungsrates über die Ausbildung an der Handelsmittelschule der Kantonsschule Frauenfeld
 
-I. Allgemeines
-§ 1
-An der Handelsmittelschule der Kantonsschule Frauenfeld können das
-eidgenössische Fähigkeitszeugnis Kaufmann oder Kauffrau erweiterte
-Grundbildung (EFZ E-Profil) und die kaufmännische Berufsmatura (BM)
-erworben werden.
-§ 2
-1
-Die Ausbildung erfolgt nach dem Modell 3 + 1. Sie setzt sich aus einer
-dreijährigen schulischen und einer einjährigen praktischen Ausbildung zusammen.
-2
-Die zu unterrichtenden Fächer richten sich nach einer durch den Regierungsrat zu erlassenden Stundentafel.
-§ 3
-Die Ausbildung, das Qualifikationsverfahren für den Erwerb des EFZ und
-die Prüfung für den Erwerb der BM richten sich nach den Vorschriften des
-Bundes.
-§ 4
-Die Aufnahmevoraussetzungen richten sich nach der Verordnung des Regierungsrates über die Aufnahme in die Maturitätsschulen sowie in die
-Fach- und Handelsmittelschule 1).
+vom 03.05.2011 (Stand 06.10.2012)
 
-Abschluss
+# 1. Allgemeines
 
-Ausbildungsmodell
+###### § 1 Abschluss
 
-Bundesrecht
+<sup>1</sup> An der Handelsmittelschule der Kantonsschule Frauenfeld können das eidgenössische Fähigkeitszeugnis Kaufmann oder Kauffrau erweiterte Grundbildung (EFZ E-Profil) und die kaufmännische Berufsmatura (BM) erworben werden.
 
-Aufnahme
+###### § 2 Ausbildungsmodell
 
-1) 413.223
+<sup>1</sup> Die Ausbildung erfolgt nach dem Modell 3 + 1. Sie setzt sich aus einer dreijährigen schulischen und einer einjährigen praktischen Ausbildung zusammen.
 
-2/2011
+<sup>2</sup> Die zu unterrichtenden Fächer richten sich nach einer durch den Regierungsrat zu erlassenden Stundentafel.
 
-1
+###### § 3 Bundesrecht
 
-413.241
+<sup>1</sup> Die Ausbildung, das Qualifikationsverfahren für den Erwerb des EFZ und die Prüfung für den Erwerb der BM richten sich nach den Vorschriften des Bundes.
 
-Handelsmittelschule der Kantonschule Frauenfeld - RRV
+###### § 4 Aufnahme
 
-II. Bildung in beruflicher Praxis
-Kurzpraktika und
-Sonderaktivitäten
+<sup>1</sup> Die Aufnahmevoraussetzungen richten sich nach der Verordnung des Regierungsrates über die Aufnahme in die Maturitätsschulen sowie in die Fach- und Handelsmittelschule[^1].
 
-Koordination mit
-Praktikumsbetrieben
+###### § 4a \* Provisorische Beförderung
 
-Überbetriebliche
-Kurse
+<sup>1</sup> Wer die Promotionsvoraussetzungen gemäss übergeordnetem Bundesrecht nicht erfüllt, wird provisorisch befördert. Während der gesamten Ausbildungsdauer kann die Schülerin oder der Schüler einmal provisorisch befördert werden.
 
-§ 5
-Die Schülerinnen und Schüler können zu Kurzpraktika und Sonderaktivitäten verpflichtet werden. Ein Teil davon kann während der Ferien absolviert werden.
-§ 6
-Die Schule koordiniert den einjährigen Praktikumseinsatz mit den Praktikumsbetrieben, insbesondere schliesst sie den Praktikumsvertrag mit dem
-Ausbildungsbetrieb ab.
-§ 7
-Die Organisation und Durchführung der überbetrieblichen Kurse obliegt
-der zuständigen Organisation der Arbeitswelt in Zusammenarbeit mit der
-Schule.
+<sup>2</sup> Werden die Promotionsbedingungen im Verlaufe der Ausbildung ein zweites Mal nicht erfüllt, besteht die Möglichkeit, die letzten beiden Semester einmal zu wiederholen.
 
-III. Berufsmaturitätsprüfung und Qualifikationsverfahren EFZ
-Berufsmaturitätsprüfungen
+###### § 4b \* Ausnahmsweise Promotion
 
-Zulassung zu den
-Prüfungen
+<sup>1</sup> Ausnahmsweise kann der Konvent aus wichtigen Gründen zugunsten der Schülerin oder des Schülers von den Promotionsbestimmungen abweichen.
 
-Anerkannte
-Sprachdiplome
+# 2. Bildung in beruflicher Praxis
 
-2
+###### § 5 Kurzpraktika und Sonderaktivitäten
 
-§ 8
-1
-Die Prüfungen finden am Ende des dritten Schuljahres statt. Sie werden
-von der Schulleitung organisiert.
-2
-Höchstens drei Fächer können zu einem vorgezogenen Zeitpunkt geprüft
-werden. Die Schulleitung legt fest, welche Prüfungen vorgezogen werden.
-§ 9
-Zur erstmaligen Prüfung zugelassen werden Kandidatinnen und Kandidaten, welche gesamthaft drei Jahreskurse an einer vergleichbaren, vom
-Bundesamt für Berufsbildung und Technologie anerkannten Schule
-besucht haben, wovon die letzten zwei Semester an der Handelsmittelschule der Kantonsschule Frauenfeld.
-§ 10
-Bei Fremdsprachen kann die Schulleitung anstelle der Schulprüfungen die
-Ergebnisse von internationalen Prüfungen gemäss den Bestimmungen der
-Eidgenössischen Berufsmaturitätskommission berücksichtigen.
+<sup>1</sup> Die Schülerinnen und Schüler können zu Kurzpraktika und Sonderaktivitäten verpflichtet werden. Ein Teil davon kann während der Ferien absolviert werden.
 
-2/2011
+###### § 6 Koordination mit Praktikumsbetrieben
 
-Handelsmittelschule der Kantonschule Frauenfeld - RRV
+<sup>1</sup> Die Schule koordiniert den einjährigen Praktikumseinsatz mit den Praktikumsbetrieben, insbesondere schliesst sie den Praktikumsvertrag mit dem Ausbildungsbetrieb ab.
 
-§ 11
-Die Prüfungen für die Berufsmatura werden in der Regel von den Lehrpersonen abgenommen, welche die Kandidatinnen und Kandidaten in den
-Prüfungsfächern unterrichtet haben.
-§ 12
-Die Schulleitung bezeichnet die erlaubten Hilfsmittel.
-§ 13
-1
-Die Expertinnen und Experten für die Berufsmaturitätsprüfungen werden
-auf Vorschlag der Schulleitung vom Amt für Mittel- und Hochschulen
-ernannt.
-2
-Sie überwachen die mündlichen Prüfungen und wirken bei der Notengebung mit.
-§ 14
-Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte
-Vorteile verschafft, hat die Prüfung nicht bestanden.
-§ 15
-Die Prüfungskommission setzt sich aus den beteiligten Lehrpersonen
-und den Expertinnen und Experten gemäss § 13 zusammen. Den Vorsitz
-führt ein Mitglied der Schulleitung.
-2
-Die Prüfungskommission hält die Prüfungsergebnisse fest und entscheidet über das Bestehen der Prüfung. Sie kann unter Würdigung aller Umstände eine Berufsmaturanote verändern.
-1
+###### § 7 Überbetriebliche Kurse
 
-413.241
+<sup>1</sup> Die Organisation und Durchführung der überbetrieblichen Kurse obliegt der zuständigen Organisation der Arbeitswelt in Zusammenarbeit mit der Schule.
 
-Examinatorinnen;
-Examinatoren
+# 3. Berufsmaturitätsprüfung und Qualifikationsverfahren EFZ
 
-Hilfsmittel
+###### § 8 Berufsmaturitätsprüfungen
 
-Expertinnen;
-Experten
+<sup>1</sup> Die Prüfungen finden am Ende des dritten Schuljahres statt. Sie werden von der Schulleitung organisiert.
 
-Verstösse gegen
-die Prüfungsordnung
+<sup>2</sup> Höchstens drei Fächer können zu einem vorgezogenen Zeitpunkt geprüft werden. Die Schulleitung legt fest, welche Prüfungen vorgezogen werden.
 
-Prüfungskommission für die
-Berufsmaturitätsprüfung
+###### § 9 Zulassung zu den Prüfungen
 
-§ 16
-Die Resultate vorgezogener Prüfungen werden vom Konvent so schnell
-als möglich genehmigt und anschliessend den Schülerinnen und Schülern
-mitgeteilt.
+<sup>1</sup> Zur erstmaligen Prüfung zugelassen werden Kandidatinnen und Kandidaten, welche gesamthaft drei Jahreskurse an einer vergleichbaren, vom Bundesamt für Berufsbildung und Technologie anerkannten Schule besucht haben, wovon die letzten zwei Semester an der Handelsmittelschule der Kantonsschule Frauenfeld.
 
-Resultatmitteilung
+###### § 10 Anerkannte Sprachdiplome
 
-§ 17
-Die Schülerinnen und Schüler haben das Recht, nach Bekanntgabe der
-Prüfungsergebnisse in ihre Prüfungsarbeiten Einsicht zu nehmen.
+<sup>1</sup> Bei Fremdsprachen kann die Schulleitung anstelle der Schulprüfungen die Ergebnisse von internationalen Prüfungen gemäss den Bestimmungen der Eidgenössischen Berufsmaturitätskommission berücksichtigen.
 
-Einsichtsrecht
+###### § 11 Examinatorinnen; Examinatoren
 
-2/2011
+<sup>1</sup> Die Prüfungen für die Berufsmatura werden in der Regel von den Lehrpersonen abgenommen, welche die Kandidatinnen und Kandidaten in den Prüfungsfächern unterrichtet haben.
 
-3
+###### § 12 Hilfsmittel
 
-413.241
+<sup>1</sup> Die Schulleitung bezeichnet die erlaubten Hilfsmittel.
 
-Folgen des
-Nichtbestehens
+###### § 13 Expertinnen; Experten
 
-Rechtsmittel
+<sup>1</sup> Die Expertinnen und Experten für die Berufsmaturitätsprüfungen werden auf Vorschlag der Schulleitung vom Amt für Mittel- und Hochschulen ernannt.
 
-Notenmitteilung
-für EFZ
+<sup>2</sup> Sie überwachen die mündlichen Prüfungen und wirken bei der Notengebung mit.
 
-Prüfungskommission Kaufleute
+###### § 14 Verstösse gegen die Prüfungsordnung
 
-Fähigkeitszeugnis; Notenausweis
+<sup>1</sup> Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile verschafft, hat die Prüfung nicht bestanden.
 
-Handelsmittelschule der Kantonschule Frauenfeld - RRV
+###### § 15 Prüfungskommission für die Berufsmaturitätsprüfung
 
-§ 18
-Die Schulleitung regelt den Umfang und die Durchführung notwendiger
-Ersatzprüfungen und legt die Bestimmungen für besondere Verhältnisse
-fest.
-2
-Eine Wiederholung der schulischen Prüfung hat innerhalb von zwei
-Jahren zu erfolgen.
-1
+<sup>1</sup> Die Prüfungskommission setzt sich aus den beteiligten Lehrpersonen und den Expertinnen und Experten gemäss § 13 zusammen. Den Vorsitz führt ein Mitglied der Schulleitung.
 
-§ 19
-Die Anfechtbarkeit von Entscheiden richtet sich nach § 44 des Gesetzes
-über die Berufsbildung und die Mittelschulen (Sekundarstufe II) 1).
-§ 20
-1
-Die Schule teilt die für das EFZ notwendigen Prüfungsergebnisse über
-den schulischen Teil der Prüfungskommission Kaufleute mit.
-2
-Die Prüfungskommission Kaufleute meldet unmittelbar nach Abschluss
-der Prüfungen dem Amt für Berufsbildung und Berufsberatung die Prüfungsresultate.
-§ 21
-Die Aufgaben und Befugnisse der Prüfungskommission Kaufleute richten
-sich nach § 42 der Verordnung des Regierungsrates über die Berufsbildung 2).
-§ 22
-Das Fähigkeitszeugnis wird vom Amt für Berufsbildung und Berufsberatung, der Notenausweis von der Prüfungskommission Kaufleute ausgestellt.
+<sup>2</sup> Die Prüfungskommission hält die Prüfungsergebnisse fest und entscheidet über das Bestehen der Prüfung. Sie kann unter Würdigung aller Umstände eine Berufsmaturanote verändern.
 
-1) 413.11
-2) 412.211
+###### § 16 Resultatmitteilung
 
-4
+<sup>1</sup> Die Resultate vorgezogener Prüfungen werden vom Konvent so schnell als möglich genehmigt und anschliessend den Schülerinnen und Schülern mitgeteilt.
 
-2/2011
+###### § 17 Einsichtsrecht
 
-Handelsmittelschule der Kantonschule Frauenfeld - RRV
+<sup>1</sup> Die Schülerinnen und Schüler haben das Recht, nach Bekanntgabe der Prüfungsergebnisse in ihre Prüfungsarbeiten Einsicht zu nehmen.
 
-413.241
+###### § 18 Folgen des Nichtbestehens
 
-IV. Schlussbestimmungen
-§ 23
-1
-Schülerinnen und Schüler, die vor Inkrafttreten dieser Verordnung die
-Ausbildung begonnen haben, beenden sie nach bisherigem Recht.
-2
-Die Wiederholung der Handelsdiplomprüfung findet letztmals 2014 nach
-bisherigem Recht statt.
-3
-Die Wiederholung der Berufsmaturitätsprüfung findet letztmals 2015
-nach bisherigem Recht statt.
+<sup>1</sup> Die Schulleitung regelt den Umfang und die Durchführung notwendiger Ersatzprüfungen und legt die Bestimmungen für besondere Verhältnisse fest.
 
-Übergangsrecht
+<sup>2</sup> Eine Wiederholung der schulischen Prüfung hat innerhalb von zwei Jahren zu erfolgen.
 
-§ 24
-Die Verordnung des Regierungsrates über die Handelsmittelschule der
-Kantonsschule Frauenfeld vom 15. April 2003 wird aufgehoben.
+###### § 19 Rechtsmittel
 
-Aufhebung
-bisherigen
-Rechtes
+<sup>1</sup> Die Anfechtbarkeit von Entscheiden richtet sich nach § 44 des Gesetzes über die Berufsbildung und die Mittelschulen (Sekundarstufe II)[^2].
 
-§ 25
-Diese Verordnung tritt am 1. Mai 2011 in Kraft.
+###### § 20 Notenmitteilung für EFZ
 
-Inkrafttreten
+<sup>1</sup> Die Schule teilt die für das EFZ notwendigen Prüfungsergebnisse über den schulischen Teil der Prüfungskommission Kaufleute mit.
 
-2/2011
+<sup>2</sup> Die Prüfungskommission Kaufleute meldet unmittelbar nach Abschluss der Prüfungen dem Amt für Berufsbildung und Berufsberatung die Prüfungsresultate.
 
-5
+###### § 21 Prüfungskommission Kaufleute
+
+<sup>1</sup> Die Aufgaben und Befugnisse der Prüfungskommission Kaufleute richten sich nach § 42 der Verordnung des Regierungsrates über die Berufsbildung[^3].
+
+###### § 22 Fähigkeitszeugnis; Notenausweis
+
+<sup>1</sup> Das Fähigkeitszeugnis wird vom Amt für Berufsbildung und Berufsberatung, der Notenausweis von der Prüfungskommission Kaufleute ausgestellt.
+
+# 4. Schlussbestimmungen
+
+###### § 23 Übergangsrecht
+
+<sup>1</sup> Schülerinnen und Schüler, die vor Inkrafttreten dieser Verordnung die Ausbildung begonnen haben, beenden sie nach bisherigem Recht.
+
+<sup>2</sup> Die Wiederholung der Handelsdiplomprüfung findet letztmals 2014 nach bisherigem Recht statt.
+
+<sup>3</sup> Die Wiederholung der Berufsmaturitätsprüfung findet letztmals 2015 nach bisherigem Recht statt.
+
+###### § 24 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Verordnung des Regierungsrates über die Handelsmittelschule der Kantonsschule Frauenfeld vom 15. April 2003 wird aufgehoben.
+
+###### § 25 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Mai 2011 in Kraft.
+
+ABl. 18/2011
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 03.05.2011 | 01.05.2011 | Erstfassung | ABl. 18/2011 |
+| § 4a | 02.10.2012 | 06.10.2012 | eingefügt | 40/2012 |
+| § 4b | 02.10.2012 | 06.10.2012 | eingefügt | 40/2012 |
+
+[^1]: 413.223
+[^2]: 413.11
+[^3]: 412.211
