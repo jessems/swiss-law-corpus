@@ -4,8 +4,8 @@ sr: "0.211.213.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620"
 title: "Convenzione del 2 ottobre 1973 sulla legge applicabile alle obbligazioni alimentari"
 lang: "it"
-version: "2004-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620/20040318/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1620_1620_1620-20040318-it-pdf-a.pdf"
+version: "2012-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620/20121008/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1620_1620_1620-20121008-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,10 +20,11 @@ Approvata dall’Assemblea federale il 4 marzo 19762
 Istrumento di ratificazione depositato dalla Svizzera il 18 maggio 1976
 Entrata in vigore per la Svizzera il 1° ottobre 1977
 
-(Stato 6 luglio 2004)
+(Stato 8 ottobre 2012)
 
 Gli Stati firmatari della presente Convenzione,
-Desiderosi di stabilire disposizioni comuni concernenti la legge applicabile alle obbligazioni alimentari verso gli adulti,
+Desiderosi di stabilire disposizioni comuni concernenti la legge applicabile alle
+obbligazioni alimentari verso gli adulti,
 Desiderosi di coordinare queste disposizioni e quelle della Convenzione del 24 ottobre 19563 sulla legge applicabile alle obbligazioni alimentari verso i figli,
 hanno deciso di concludere una Convenzione a tal fine e hanno convenuto le
 seguenti disposizioni:
@@ -45,7 +46,7 @@ RU 1977 1620; FF 1975 II 1365
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Art. 1 cpv. 1 del DF del 4 mar. 1976 (RS 292.021.11).
+Art. 1 cpv. 1 del DF del 4 mar. 1976 (RU 1976 1557).
 3
 RS 0.211.221.431
 
@@ -103,8 +104,7 @@ fornito alimenti al creditore domandi il rimborso della sua prestazione.
 Art. 11
 L’applicazione della legge designata dalla Convenzione può essere omessa soltanto
 se manifestamente incompatibile con l’ordine pubblico.
-Tuttavia, anche se la legge applicabile dispone altrimenti, nella determinazione
-dell’ammontare della prestazione alimentare deve essere tenuto conto dei bisogni del
+Tuttavia, anche se la legge applicabile dispone altrimenti, nella determinazione dell’ammontare della prestazione alimentare deve essere tenuto conto dei bisogni del
 creditore e delle risorse del debitore.
 
 Capitolo III
@@ -140,7 +140,8 @@ tra coniugi divorziati o separati o il cui matrimonio è stato dichiarato nullo 
 annullato, qualora la decisione di divorzio, di separazione, di nullità o d’annullamento sia stata resa in contumacia in uno Stato in cui la parte contumace non aveva la sua dimora abituale.
 
 Art. 15
-Qualsiasi Stato contraente può, conformemente all’articolo 24, fare una riserva secondo cui le proprie autorità applicheranno la legge interna qualora il creditore e il
+Qualsiasi Stato contraente può, conformemente all’articolo 24, fare una riserva
+secondo cui le proprie autorità applicheranno la legge interna qualora il creditore e il
 debitore abbiano la cittadinanza di questo Stato e il debitore vi dimori abitualmente.
 
 3
@@ -152,8 +153,8 @@ Diritto delle persone, di famiglia e successorio. Diritti reali
 Art. 16
 Se deve essere tenuto conto della legge di uno Stato che, in materia d’obbligazioni
 alimentari, prevede due o più sistemi di diritto d’applicazione territoriale o personale
-- come in caso di riferimento alla legge della dimora abituale del creditore o del
-debitore o alla legge nazionale comune - occorre applicare il sistema designato dalle
+– come in caso di riferimento alla legge della dimora abituale del creditore o del
+debitore o alla legge nazionale comune – occorre applicare il sistema designato dalle
 norme in vigore in questo Stato o, in via subordinata, il sistema con cui gli interessati hanno legami più stretti.
 Art. 17
 Lo Stato contraente in cui diverse unità territoriali hanno loro proprie norme di
@@ -175,9 +176,8 @@ La Convenzione è aperta alla firma degli Stati Membri della Conferenza dell’A
 diritto internazionale privato al momento della sua Dodicesima sessione.
 Essa sarà ratificata, accettata o approvata e gli strumenti di ratificazione, accettazione o approvazione saranno depositati presso il Ministero degli Affari Esteri dei
 Paesi Bassi.
-Art. 21
-Qualsiasi Stato divenuto Membro della Conferenza soltanto dopo la Dodicesima
-sessione o appartenente all’Organizzazione delle Nazioni Unite o a una sua istitu4
+
+4
 
 4
 
@@ -187,9 +187,10 @@ Legge applicabile alle obbligazioni alimentari
 
 0.211.213.01
 
-zione specializzata, ovvero partecipe dello Statuto della Corte internazionale di
-Giustizia5, può aderire alla presente Convenzione dopo ch’essa sarà entrata in vigore
-in virtù dell’articolo 25 alinea 1.
+Art. 21
+Qualsiasi Stato divenuto Membro della Conferenza soltanto dopo la Dodicesima
+sessione o appartenente all’Organizzazione delle Nazioni Unite o a una sua istituzione specializzata, ovvero partecipe dello Statuto della Corte internazionale di Giustizia5, può aderire alla presente Convenzione dopo ch’essa sarà entrata in vigore in
+virtù dell’articolo 25 alinea 1.
 Lo strumento d’adesione sarà depositato presso il Ministero degli Affari Esteri dei
 Paesi Bassi.
 Art. 22
@@ -306,12 +307,16 @@ momento della sua Dodicesima sessione.
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-Campo d'applicazione della convenzione il 17 marzo 2004
+Campo d’applicazione l’8 ottobre 20126
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Albania
+Andorra*
 Estonia
 Francia
 Germania*
@@ -321,14 +326,19 @@ Italia*
 Lituania*
 Lussemburgo*
 Paesi Bassi*
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Polonia*
 Portogallo*
 Spagna*
 Svizzera*
 Turchia*
 
+29 agosto
+6 aprile
 22 ottobre
 19 luglio
 28 gennaio
@@ -340,16 +350,9 @@ Turchia*
 12 dicembre
 12 dicembre
 12 dicembre
-13 febbraio
-17 dicembre
-4 luglio
-18 maggio
-23 agosto
 
-*
-
-Entrata in vigore
-
+2011
+2011 A
 2001 A
 1977
 1987
@@ -361,12 +364,9 @@ Entrata in vigore
 1980
 1980
 1980
-1996 A
-1975
-1986
-1976
-1983
 
+1° dicembre
+1° luglio
 1° gennaio
 1° ottobre
 1° aprile
@@ -378,12 +378,39 @@ Entrata in vigore
 1° marzo
 1° marzo
 1° marzo
-1° maggio
-1° ottobre
-1° ottobre
-1° ottobre
-1° novembre
 
+12 dicembre
+12 dicembre
+13 febbraio
+17 dicembre
+4 luglio
+18 maggio
+23 agosto
+
+1980
+1980
+1996 A
+1975
+1986
+1976
+1983
+
+1° marzo
+1981
+1° marzo
+1981
+1° maggio
+16
+1° ottobre
+1977
+1° ottobre
+1986
+1° ottobre
+1977
+1° novembre 1983
+
+2012
+2012
 2002
 1977
 1987
@@ -395,28 +422,29 @@ Entrata in vigore
 1981
 1981
 1981
-1996
-1977
-1986
-1977
-1983
 
-Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e le dichiarazioni, ad eccezione della riserva della Svizzera, non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet della
-Conferenza dell’Aja: www.hccch.net/f/status oppure ottenuti presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
+dell’Aja: www.hcch.net/index_fr.php ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserva
-Svizzera6
-1. ...7
+Svizzera7
+1. ...8
 2. La Svizzera si riserva inoltre il diritto previsto nell’articolo 15 di applicare la
 legge svizzera alle obbligazioni alimentari qualora il creditore e il debitore siano
 cittadini svizzeri e il debitore dimori abitualmente in Svizzera.
 
 6
+
 7
+8
 
 8
 
-Art. 1 cpv. 1 del DF del 4 mar. 1976 (RS 292.021.11).
+RU 1977 1627, 1982 666, 1983 1435, 1987 428 836, 1993 2436, 2004 3221 e 2012 5601.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+Art. 1 cpv. 1 del DF del 4 mar. 1976 (RU 1976 1557).
 Art. 1 cpv. 1 del DF del 17 dic. 1992 (RU 1993 2434).
