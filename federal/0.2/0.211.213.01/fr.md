@@ -4,8 +4,8 @@ sr: "0.211.213.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620"
 title: "Convention du 2 octobre 1973 sur la loi applicable aux obligations alimentaires"
 lang: "fr"
-version: "2004-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620/20040318/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1620_1620_1620-20040318-fr-pdf-a.pdf"
+version: "2012-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620/20121008/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1620_1620_1620-20121008-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,13 +20,13 @@ Approuvée par l’Assemblée fédérale le 4 mars 19761
 Instrument de ratification déposé par la Suisse le 18 mai 1976
 Entrée en vigueur pour la Suisse le 1er octobre 1977
 
-(Etat le 6 juillet 2004)
+(Etat le 8 octobre 2012)
 
 Les Etats signataires de la présente Convention,
-Désirant établir des dispositions communes concernant la loi applicable aux obligations alimentaires envers les adultes,
-Désirant coordonner ces dispositions et celles de la Convention du 24 octobre 1956
+désirant établir des dispositions communes concernant la loi applicable aux obligations alimentaires envers les adultes,
+désirant coordonner ces dispositions et celles de la Convention du 24 octobre 1956
 sur la loi applicable aux obligations alimentaires envers les enfants2,
-Ont résolu de conclure une Convention à cet effet et sont convenus des dispositions
+ont résolu de conclure une Convention à cet effet et sont convenus des dispositions
 suivantes:
 
 Chapitre I
@@ -40,9 +40,9 @@ Art. 3
 La loi désignée par la Convention s’applique indépendamment de toute condition de
 réciprocité, même s’il s’agit de la loi d’un Etat non contractant.
 
-RO 1977 1620 ; FF 1975 II 1405
+RO 1977 1620; FF 1975 II 1405
 1
-Art. 1 al. 1 de l’AF du 4 mars 1976 (RS 292.021.11)
+Art. 1 al. 1 de l’AF du 4 mars 1976 (RO 1976 1557)
 2
 RS 0.211.221.431
 
@@ -67,9 +67,10 @@ Art. 6
 La loi interne de l’autorité saisie s’applique lorsque le créancier ne peut obtenir
 d’aliments du débiteur en vertu des lois visées aux art. 4 et 5.
 Art. 7
-Dans les relations alimentaires entre collatéraux et entre alliés, le débiteur peut opposer à la prétention du créancier l’absence d’obligation à son égard suivant leur loi
-nationale commune ou, à défaut de nationalité commune, suivant la loi interne de sa
-résidence habituelle.
+Dans les relations alimentaires entre collatéraux et entre alliés, le débiteur peut
+opposer à la prétention du créancier l’absence d’obligation à son égard suivant leur
+loi nationale commune ou, à défaut de nationalité commune, suivant la loi interne de
+sa résidence habituelle.
 Art. 8
 Par dérogation aux art. 4 à 6, la loi appliquée au divorce régit, dans l’Etat contractant
 où celui-ci est prononcé ou reconnu, les obligations alimentaires entre époux divorcés et la révision des décisions relatives à ces obligations.
@@ -103,7 +104,8 @@ Art. 11
 L’application de la loi désignée par la Convention ne peut être écartée que si elle est
 manifestement incompatible avec l’ordre public.
 Toutefois, même si la loi applicable en dispose autrement, il doit être tenu compte
-des besoins du créancier et des ressources du débiteur dans la détermination du montant de la prestation alimentaire.
+des besoins du créancier et des ressources du débiteur dans la détermination du
+montant de la prestation alimentaire.
 
 Chapitre III
 Dispositions diverses
@@ -119,7 +121,8 @@ entre époux et ex-époux;
 
 2.
 
-envers une personne âgée de moins de vingt et un ans et qui n’a pas été mariée.
+envers une personne âgée de moins de vingt et un ans et qui n’a pas été
+mariée.
 
 Art. 14
 Tout Etat contractant pourra, conformément à l’art. 24, se réserver le droit de ne pas
@@ -154,7 +157,9 @@ créancier ou du débiteur ou à la loi nationale commune –, il y a lieu d’a
 système désigné par les règles en vigueur dans cet Etat ou, à défaut, le système avec
 lequel les intéressés ont les liens les plus étroits.
 Art. 17
-Un Etat contractant dans lequel différentes unités territoriales ont leurs propres règles de droit en matière d’obligations alimentaires n’est pas tenu d’appliquer la Convention aux conflits de lois intéressant uniquement ses unités territoriales.
+Un Etat contractant dans lequel différentes unités territoriales ont leurs propres
+règles de droit en matière d’obligations alimentaires n’est pas tenu d’appliquer la
+Convention aux conflits de lois intéressant uniquement ses unités territoriales.
 Art. 18
 La Convention remplace, dans les rapports entre les Etats qui y sont Parties, la Convention sur la loi applicable aux obligations alimentaires envers les enfants, conclue
 à La Haye, le 24 octobre 19563.
@@ -240,9 +245,12 @@ l’art. 22, le premier jour du troisième mois du calendrier après la notifica
 visée dans cet article.
 
 Art. 26
-La Convention aura une durée de cinq ans à partir de la date de son entrée en vigueur conformément à l’art. 25, al. 1, même pour les Etats qui l’auront postérieurement ratifiée, acceptée ou approuvée ou qui y auront adhéré.
+La Convention aura une durée de cinq ans à partir de la date de son entrée en
+vigueur conformément à l’art. 25, al. 1, même pour les Etats qui l’auront postérieurement ratifiée, acceptée ou approuvée ou qui y auront adhéré.
 La Convention sera renouvelée tacitement de cinq ans en cinq ans, sauf dénonciation.
-La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans, notifiée au Ministère des Affaires Etrangères des Pays-Bas. Elle pourra se limiter à certains territoires auxquels s’applique la Convention.
+La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans,
+notifiée au Ministère des Affaires Etrangères des Pays-Bas. Elle pourra se limiter à
+certains territoires auxquels s’applique la Convention.
 La dénonciation n’aura d’effet qu’à l’égard de l’Etat qui l’aura notifiée. La Convention restera en vigueur pour les autres Etats contractants.
 
 6
@@ -299,13 +307,15 @@ international privé lors de sa Douzième session.
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Champ d’application de la convention le 18 mars 2004
+Champ d’application de la convention le 8 octobre 20125
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Albanie
 Allemagne*
+Andorre*
 Espagne*
 Estonie
 France
@@ -315,14 +325,19 @@ Japon
 Lituanie*
 Luxembourg*
 Pays-Bas*
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pologne*
 Portugal*
 Suisse*
 Turquie*
 
+29 août
 28 janvier
+6 avril
 4 juillet
 22 octobre
 19 juillet
@@ -334,17 +349,10 @@ Turquie*
 12 décembre
 12 décembre
 12 décembre
-13 février
-17 décembre
-18 mai
-23 août
 
-*
-*
-
-Entrée en vigueur
-
+2011
 1987
+2011 A
 1986
 2001 A
 1977
@@ -356,12 +364,10 @@ Entrée en vigueur
 1980
 1980
 1980
-1996 A
-1975
-1976
-1983
 
+1er décembre
 1er avril
+1er juillet
 1er octobre
 1er janvier
 1er octobre
@@ -373,12 +379,10 @@ Entrée en vigueur
 1er mars
 1er mars
 1er mars
-1er mai
-1er octobre
-1er octobre
-1er novembre
 
+2012
 1987
+2012
 1986
 2002
 1977
@@ -390,27 +394,61 @@ Entrée en vigueur
 1981
 1981
 1981
+
+12 décembre
+12 décembre
+13 février
+17 décembre
+18 mai
+23 août
+
+1980
+1980
+1996 A
+1975
+1976
+1983
+
+1er mars
+1er mars
+1er mai
+1er octobre
+1er octobre
+1er novembre
+
+1981
+1981
 1996
 1977
 1977
 1983
 
+*
+
+Entrée en vigueur
+
 Réserves et déclarations, voir ci-après.
-Les réserves et déclarations, à l'exception de la réserve de la Suisse ne sont pas publiées
-au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye: www.hcch.net/f/status ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations, à l’exception de la réserve de la Suisse ne sont pas publiées
+au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site
+Internet de la Conférence de la Haye: www.hcch.net/index_fr.php ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 
 Réserve
-Suisse5
-1. ... 6
+Suisse6
+1. ... 7
 2. La Suisse se réserve en outre le droit prévu par l’art. 15 d’appliquer la loi suisse
 aux obligations alimentaires lorsque le créancier et le débiteur ont la nationalité
 suisse et que le débiteur a sa résidence habituelle en Suisse.
-
 5
+
 6
+7
 
 8
 
-Art. 1 al. 1 de l’AF du 4 mars 1976 (RS 292.021.11)
+RO 1977 1627, 1982 666, 1983 1435, 1987 428 836, 1993 2436, 2004 3221 et 2012 5601.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+Art. 1 al. 1 de l’AF du 4 mars 1976 (RO 1976 1557)
 Art. 1 al. 1 de l’AF du 17 déc. 1992 (RO 1993 2434)
