@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.04"
 title: "Règlement d’application de l’article 16 de la loi sur l’instruction publique"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174373/fr"
+version: "2012-10-10"
+source: "https://www.lexfind.ch/tolv/174374/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31325"
 format: "pdf"
 ---
@@ -102,7 +102,7 @@ Art. 10 Durée
 Chapitre IV Veille stratégique et coordination
 Art. 11 Commission cantonale pour l'éducation et l'enseignement artistiques
 1 Dans l'accomplissement de ses tâches dans le secteur concerné, le Conseil d'Etat est assisté par une commission consultative et de préavis.
-2 La commission se compose de 19 membres. (1)
+2 La commission se compose de 20 membres. (3)
 3 En font partie :
 a) la conseillère ou le conseiller d'Etat chargé du département ou son représentant, qui la préside;
 b) 1 membre de la direction du service cantonal de la culture;
@@ -110,7 +110,7 @@ c) 4 membres des organismes accrédités, représentant les différents domaines
 d) 2 représentants de l'Association du personnel enseignant, administratif et technique de la Confédération des écoles genevoises de musique; (1)
 e) 2 représentants de l'Association des parents d'élèves et des élèves majeurs des écoles genevoises de musique;
 f) 1 représentant de la section cantonale de l'Association suisse des écoles de musique;
-g) 2 représentants de la commission de liaison musique des degrés d'enseignement;
+g) 1 représentant du degré primaire, 1 représentant du degré secondaire I et 1 représentant du degré secondaire II désignés par leur direction générale; (3)
 h) 1 représentant de la Haute école de musique;
 i) 1 représentant de l'Institut universitaire de formation des enseignants;
 j) 2 représentants des milieux de la petite enfance (commission cantonale et programme d'éveil culturel et artistique de la petite enfance);
@@ -177,10 +177,13 @@ Entrée en vigueur
 
 15.09.2010
 01.01.2011
+03.10.2012
 
 23.09.2010
 01.01.2011
+10.10.2012
 
 Modifications :
 1. n.t. : 11/2, 11/3d
 2. n.t. : rectification selon 7C/1, B 2 05 (2/6)
+3. n.t. : 11/2, 11/3g
