@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2012-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120808/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120808-de-pdf-a.pdf"
+version: "2012-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20121016/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20121016-de-pdf-a.pdf"
 format: "pdf"
 ---
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2012-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120808-fr-pdf-a.pdf"
+version: "2012-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20121016/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20121016-fr-pdf-a.pdf"
 format: "pdf"
 ---
 

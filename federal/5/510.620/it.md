@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2012-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120808-it-pdf-a.pdf"
+version: "2012-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20121016/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20121016-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1505,8 +1505,8 @@ all’accesso
 
 Catalogo dei geodati di base del diritto federale
 
-Nuovo testo giusta il n. II dell’O del 28 mar. 2012 (RU 2012 1791). Aggiornato dal n. II 2
-dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683 4169).
+Nuovo testo giusta il n. II dell’O del 28 mar. 2012 (RU 2012 1791 5523). Aggiornato dal
+n. II 2 dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683 4169).
 
 19
 
@@ -4462,8 +4462,8 @@ Inventario cantonale dei
 beni culturali d’importanza regionale e locale
 Inventario cantonale dei
 prati e pascoli secchi
-d’importanza regionale e
-locale
+d’importanza nazionale,
+regionale e locale
 Spazio riservato alle
 acque
 
