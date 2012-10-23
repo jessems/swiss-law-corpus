@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "440.6"
 title: "Gesetz über den Beitritt zur interkantonalen Kulturlastenvereinbarung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/133121/de"
+version: "2012-10-24"
+source: "https://www.lexfind.ch/tolv/133122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23717"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ eine professionelle künstlerische Nutzung bestimmt ist.
 – Im Stammhaus treten regelmässig ein eigenes professionelles
 Ensemble oder international anerkannte ausländische Ensembles
 auf.
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 1
 
@@ -131,7 +131,7 @@ die Kultureinrichtung der vorangegangenen zehn Jahre. Die Abschreibung und Verzi
 jeweils ab einer neuen Abgeltungsperiode anzurechnen.
 6 Die Standortkantone haben über die anzurechnenden Investitionen und ihre Abschreibung anhand einer Anlagebuchhaltung Aufschluss
 zu geben.
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 3
 
@@ -214,7 +214,7 @@ Kultur- und Kongresszentrum Luzern (KKL)
 Luzerner Theater
 Luzerner Sinfonieorchester
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 5
 
@@ -262,6 +262,22 @@ Reduktion neu verhandelt.
 der ersten Abgeltungsperiode an den Zürcher Kulturinstitutionen mit
 maximal Fr. 85 000 pro Jahr zu beteiligen hat.
 
+Anhang 56
+Zusatzprotokoll der Kantone Zürich und Schwyz
+Die Kantone Zürich und Schwyz erklären zu Art. 11 Folgendes:
+1 Aufgrund des Kulturangebots des Kantons Schwyz, das auch von
+Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um 7,3%.
+2 Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
+Reduktion neu verhandelt.
+
+1. 4. 13 - 80
+
+7
+
+440.6
+
+Interkantonale Kulturlastenvereinbarung
+
 § 2. Der Regierungsrat regelt die Einzelheiten über den Vollzug
 der Vereinbarung.
 § 3. 1 Ab Inkrafttreten der Vereinbarung richtet der Kanton der
@@ -279,8 +295,7 @@ ABl 2004, 595.
 3 LS 615.
 4 Eingefügt durch RRB vom 25. Februar 2009 (OS 66, 982).
 5 Eingefügt durch RRB vom 27. Mai 2009 (OS 66, 983).
+6 Eingefügt durch RRB vom 24. Oktober 2012 (OS 68, 61).
 2
 
-1. 1. 12 - 75
-
-7
+8
