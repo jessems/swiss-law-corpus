@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "440.6"
 title: "Gesetz über den Beitritt zur interkantonalen Kulturlastenvereinbarung"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/440.6-075.html"
+version: "2012-10-24"
+source: "https://zh.odat.ch/cc/440.6-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23717"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -210,6 +210,14 @@ Die Kantone Zürich und Uri erklären zu Art. 11 Folgendes:
 
 <sup>3</sup> Die Kantone Zürich und Uri vereinbaren weiter, dass sich Uri in der ersten Abgeltungsperiode an den Zürcher Kulturinstitutionen mit maximal Fr. 85 000 pro Jahr zu beteiligen hat.
 
+# Anhang 5[^6] Zusatzprotokoll der Kantone Zürich und Schwyz
+
+Die Kantone Zürich und Schwyz erklären zu Art. 11 Folgendes:
+
+<sup>1</sup> Aufgrund des Kulturangebots des Kantons Schwyz, das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um 7,3%.
+
+<sup>2</sup> Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+
 ###### § 2
 
 Der Regierungsrat regelt die Einzelheiten über den Vollzug der Vereinbarung.
@@ -227,3 +235,4 @@ Der Regierungsrat regelt die Einzelheiten über den Vollzug der Vereinbarung.
 [^3]: LS 615.
 [^4]: Eingefügt durch RRB vom 25. Februar 2009 (OS 66, 982).
 [^5]: Eingefügt durch RRB vom 27. Mai 2009 (OS 66, 983).
+[^6]: Eingefügt durch RRB vom 24. Oktober 2012 (OS 68, 61).
