@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2012-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121006/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121006-de-pdf-a.pdf"
+version: "2012-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121027/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121027-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 6. Oktober 2012)
+vom 16. Mai 2007 (Stand am 27. Oktober 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -249,11 +249,11 @@ Fassung gemäss Ziff. I Abs. 1 der V des BVET vom 9. Nov. 2010 (AS 2010 5097). B
 Okt. 2011 (AS 2011 4597), vom 10. Nov. 2011 (AS 2011 5041), vom 29. Dez. 2011 (AS
 2012 375), vom 16. Jan. 2012 (AS 2012 461), Ziff. II der V des EVD vom 13. Febr. 2012
 (AS 2012 807), Ziff. I der V des BVET vom 28. Febr. 2012 (AS 2012 961), vom 29.
-März 2012 (AS 2012 1607), vom 26. April 2012 (AS 2012 2413), vom 16. Mai 2012 (AS
-2012 2857), vom 11. Juni 2012 (AS 2012 3469), vom 27. Juni 2012 (AS 2012 3795), vom
-21. Aug. 2012 (AS 2012 4491), vom 27. Aug. 2012 (AS 2012 4557), vom 13. Aug. 2012
-(AS 2012 4349), vom 3. Sept. 2012 (AS 2012 4609) und vom 4. Okt. 2012, in Kraft seit
-6. Okt. 2012 (AS 2012 5429).
+März 2012 (AS 2012 1607), vom 16. Mai 2012 (AS 2012 2857), vom 11. Juni 2012 (AS
+2012 3469), vom 27. Juni 2012 (AS 2012 3795), vom 21. Aug. 2012 (AS 2012 4491),
+vom 27. Aug. 2012 (AS 2012 4557), vom 13. Aug. 2012 (AS 2012 4349), vom 3. Sept.
+2012 (AS 2012 4609), vom 4. Okt. 2012 (AS 2012 5429) und vom 24. Okt. 2012, in Kraft
+seit 27. Okt. 2012 (AS 2012 5831).
 
 916.443.106
 
@@ -512,8 +512,8 @@ Manteltiere und Meeresschnecken zum menschlichen Verzehr
 Entscheidung 2006/766/EG der Kommission vom
 6. November 2006 zur Aufstellung der Listen der Drittländer
 und Gebiete, aus denen die Einfuhr von Muscheln, Stachelhäutern, Manteltieren und Meeresschnecken sowie Fischereierzeugnissen zulässig ist, ABl. L 320 vom 18.11.2006, S. 53;
-zuletzt geändert durch Durchführungsbeschluss 2012/203/EU,
-ABl. L 109 vom 21.4.2012, S. 24.
+zuletzt geändert durch Durchführungsbeschluss 2012/650/EU,
+ABl. L 288 vom 19.10.2012, S. 13.
 
 17. Hunde, Katzen und
 Frettchen
