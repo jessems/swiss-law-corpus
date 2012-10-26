@@ -4,15 +4,15 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia"
 lang: "it"
-version: "2012-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20120815/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20120815-it-pdf-a.pdf"
+version: "2012-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20121027/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20121027-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.16
 Ordinanza
 che istituisce provvedimenti nei confronti della Liberia
-del 19 gennaio 2005 (Stato 15 agosto 2012)
+del 19 gennaio 2005 (Stato 27 ottobre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -236,8 +236,8 @@ La presente ordinanza entra in vigore il 20 gennaio 2005.
 
 4
 
-Nuovo testo giusta il n. I dell’O del 30 mag. 2007, in vigore dal 5 giu. 2007 (RU 2007
-2425).
+Nuovo testo giusta il n. I dell’O del 30 mag. 2007, in vigore dal 5 giu. 2007
+(RU 2007 2425).
 [RU 2001 1686, 2002 3964, 2003 2185 2186]
 
 946.231.16
@@ -309,8 +309,6 @@ Suite 210 Richardson, Texas
 
 5
 
-Nuovo testo giusta il n. I dell’O del DFE del 13 ago. 2012, in vigore dal 15 ago. 2012 (RU 2012 4355).
-
 A Syrian-born US citizen who
 has been an employee/
 associate of Viktor Bout for
@@ -327,6 +325,9 @@ experience. Richard
 Chichakli is an officer of San
 Air General Trading.
 
+Nuovo testo giusta il n. I dell’O del DFE del 13 ago. 2012 (RU 2012 4355). Aggiornato n. I dell’O del DFE del 25 ott. 2012, in vigore dal 27 ott. 2012
+(RU 2012 5837).
+
 946.231.16
 
 Commercio con l’estero
@@ -341,17 +342,25 @@ Baba
 
 KIIA TAI
 WONG
-RUPRAH
 
 Joseph Wong
 Joseph Kiia
 Sanjivan Singh
 
-SALAME
-(SALAMI)
+RUPRAH
 
-Mohamed
-Ahmad
+TAYLOR
+
+Charles
+«Chuckie»
+(Junior)
+
+TAYLOR
+
+Charles
+Ghankay
+(Charles
+MacArthur)
 
 6
 
@@ -388,80 +397,6 @@ Businessman. Former Deputy
 Commissioner of the Bureau
 of Maritime Affairs.
 
-Ameri AL JAWAD
-Jawad AL AMERI
-Moustapha SALAMI
-Moustapha A SALAMI
-
-22 SEP 1961
-18 OCT 1963
-Abengourou,
-Côte d’Ivoire
-Ganta, Nimba
-County, Liberia
-
-D-001829-00
-D-002081-00
-Passport of United Kingdom
-of Great Britain and
-Northern Ireland, 790015037,
-issued 10 JUL 1998,
-valid until 10 JUL 2008
-Nationality: Lebanon
-Lebanese passport: 2210697,
-issued 14 DEC 2010,
-valid until 14 DEC 2011
-Ordinary Lebanese Passport:
-1622263
-valid 24/04/01–23/04/06
-Togolese Diplomatic Passport:
-004296/00409/00
-valid 21/08/02–23/08/07
-Liberian Diplomatic Passport:
-000275
-valid 11/01/98–10/01/00
-2nd Liberian Diplomatic Pass-
-
-Owner, Mohamed and
-Company Logging
-Company.
-Informal diplomatic representative of former Liberian
-President Charles Taylor.
-Ambassador Plenipotentiary
-to Chairman G. Bryant of
-Liberia since 2003, having
-previously held the same post
-under former President
-Taylor.
-
-946.231.16
-
-Provvedimenti nei confronti della Liberia
-
-LAST NAME
-
-FIRST NAME
-
-TAYLOR
-
-Charles
-«Chuckie»
-(Junior)
-
-TAYLOR
-
-Charles
-Ghankay
-(Charles
-MacArthur)
-Benoni
-
-UREY
-
-7
-
-ALIAS
-
 Chuckie
 Charles
 McArthur
@@ -472,23 +407,15 @@ Charles Taylor II
 Jean-Paul Some
 Jean-Paul Sone
 
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
 12 FEB 1978
 
-PASSPORT/IDENTIFYING
-INFORMATION
-
-port: 002414
-valid 20/06/01–19/06/03
-Ivorian Passport:
-no details available
-Liberian Diplomatic Passport:
-D/001217
-Liberian Passport No:
-Diplomatic – 2781
+D-001829-00
+D-002081-00
+Passport of United Kingdom
+of Great Britain and
+Northern Ireland, 790015037,
+issued 10 JUL 1998,
+valid until 10 JUL 2008
 Sentenced to ninety-seven years
 in prison in January 2009 by a
 federal judge in the United States
@@ -496,9 +423,6 @@ of America.
 
 01 SEP 1947
 (28 JAN 1948)
-22 JUN 1957
-
-DESIGNATION/JUSTIFICATION
 
 Adviser and son of former
 Liberian President Charles
@@ -507,26 +431,27 @@ Taylor.
 Former President of Liberia.
 Currently on trial in The
 Hague.
-Liberian Diplomatic Passport:
-D-00148399
-Commissioner of Maritime
-Affairs Passport:
-D/002356
-
-Ex-Commissioner of
-Maritime Affairs of Liberia.
-He was the direct superior of
-Mr. Ruprah.
 
 946.231.16
 
-Commercio con l’estero
+Provvedimenti nei confronti della Liberia
 
 LAST NAME
 
 FIRST NAME
 
+UREY
+
+Benoni
+
+YEATEN
+(YEATON)
+
+Benjamin D.
+
 ALIAS
+
+James Diah
 
 DATE OF
 BIRTH/PLACE OF
@@ -537,33 +462,37 @@ INFORMATION
 
 DESIGNATION/JUSTIFICATION
 
-YEATEN
-(YEATON)
+22 JUN 1957
 
-Benjamin D.
-
-James Diah
-
-28 FEB 1969
-
+Liberian Diplomatic Passport:
+D-00148399
+Commissioner of Maritime
+Affairs Passport:
+D/002356
 Liberian Diplomatic Passport:
 D00123299
 valid 10/02/99–09/02/01
+
+Ex-Commissioner of
+Maritime Affairs of Liberia.
+He was the direct superior of
+Mr. Ruprah.
+
+28 FEB 1969
+(29 FEB 1969)
+Tiaplay, Nimba
+County, Liberia
+
+7
 
 Former head of the Special
 Security Unit in Liberia.
 Ex-Director, Special Security
 Services.
 
-(29 FEB 1969)
-Tiaplay, Nimba
-County, Liberia
-
-8
-
 946.231.16
 
-Provvedimenti nei confronti della Liberia
+Commercio con l’estero
 
 Imprese e organizzazioni alle quali si applicano le misure di cui all’articolo 2
 COMPANY NAME
@@ -598,7 +527,7 @@ Air Bass
 Airbas Transportation, Inc.
 Aviabas
 
-9
+8
 
 ADDRESS
 
@@ -650,9 +579,9 @@ Bout company.
 
 946.231.16
 
-COMPANY NAME
+Provvedimenti nei confronti della Liberia
 
-Commercio con l’estero
+COMPANY NAME
 
 ALIAS
 
@@ -666,7 +595,7 @@ BUSINESS AIR SERVICES
 
 CENTRAFRICAN AIRLINES
 
-10
+9
 
 ADDRESS
 
@@ -715,9 +644,9 @@ Ras-al-Khaimah, UAE
 
 946.231.16
 
-Provvedimenti nei confronti della Liberia
-
 COMPANY NAME
+
+Commercio con l’estero
 
 ALIAS
 
@@ -735,7 +664,7 @@ EDUCATION, INC.
 
 DAYTONA POOLS, INC.
 
-11
+10
 
 Gulf Motor Sales
 
@@ -790,9 +719,9 @@ Vice-President. The company is
 
 946.231.16
 
-COMPANY NAME
+Provvedimenti nei confronti della Liberia
 
-Commercio con l’estero
+COMPANY NAME
 
 ALIAS
 
@@ -821,7 +750,7 @@ IRBIS AIR COMPANY
 UL Furmanova 65, Office 317,
 Almaty, Khazakhstan 48004
 
-12
+11
 
 DESIGNATION/JUSTIFICATION
 
@@ -859,9 +788,9 @@ owned by Viktor Bout.
 
 946.231.16
 
-Provvedimenti nei confronti della Liberia
-
 COMPANY NAME
+
+Commercio con l’estero
 
 ALIAS
 
@@ -913,11 +842,11 @@ Okapi Air
 
 Entebbe, Uganda
 
-13
+12
 
 946.231.16
 
-Commercio con l’estero
+Provvedimenti nei confronti della Liberia
 
 COMPANY NAME
 
@@ -981,7 +910,7 @@ Rokman EOOD
 
 SAN AIR GENERAL TRADING FZE San Air General Trading, LLC
 
-14
+13
 
 9 Fredrick J. Curie Street, Sofia,
 Bulgaria 1113
@@ -993,9 +922,9 @@ Richardson, Texas 75080, USA
 
 946.231.16
 
-Provvedimenti nei confronti della Liberia
-
 COMPANY NAME
+
+Commercio con l’estero
 
 ALIAS
 
@@ -1019,7 +948,7 @@ GROUP, INC.
 811 S. Central Expressway, Suite 210,
 Richardson, Texas 75080, USA
 
-15
+14
 
 DESIGNATION/JUSTIFICATION
 
@@ -1052,7 +981,7 @@ Richard Chichakli’s accounting firm.
 
 946.231.16
 
-Commercio con l’estero
+Provvedimenti nei confronti della Liberia
 
 COMPANY NAME
 
@@ -1105,11 +1034,11 @@ principal shareholders were Westbound, Southbound, and ATC Ltd., all
 of Gibraltar. Accordingly, Westbound
 is indirectly controlled by Viktor Bout.
 
-16
+15
 
 946.231.16
 
-Provvedimenti nei confronti della Liberia
+Commercio con l’estero
 
 Allegato 214
 (art. 6 cpv. 1)
@@ -1150,7 +1079,7 @@ CHICHAKLI
 
 14
 
-17
+16
 
 ALIAS
 
@@ -1192,15 +1121,12 @@ Place,Richardson, Texas
 75081, USA
 811 South Central
 Expressway
-Suite 210 Richardson,
 
 Businessman.
 
 29 MAR 1959
 POB: Syria
 Citizenship: US
-
-Nuovo testo giusta il n. I dell’O del DFE del 13 ago. 2012, in vigore dal 15 ago. 2012 (RU 2012 4355).
 
 A Syrian-born US citizen who
 has been an employee/associate
@@ -1210,13 +1136,15 @@ Richard Chichakli as Viktor
 Bout’s Chief Financial Manager.
 Senior positions with several
 Bout-controlled companies. A
-certified public accountant and
+
+Nuovo testo giusta il n. I dell’O del DFE del 13 ago. 2012 (RU 2012 4355). Aggiornato n. I dell’O del DFE del 25 ott. 2012, in vigore dal 27 ott. 2012
+(RU 2012 5837).
 
 946.231.16
 
-LAST NAME
+Provvedimenti nei confronti della Liberia
 
-Commercio con l’estero
+LAST NAME
 
 FIRST NAME
 
@@ -1259,7 +1187,7 @@ Momo
 
 Momoh GIBBA
 
-18
+17
 
 Alexander
 GALLEY
@@ -1275,8 +1203,10 @@ IDENTIFYING INFORMATION
 
 DESIGNATION/JUSTIFICATION
 
+Suite 210 Richardson,
 Texas 75080, USA
 
+certified public accountant and
 certified fraud examiner with
 more than 12 years of
 experience. Richard Chichakli is
@@ -1330,7 +1260,7 @@ ex-President Taylor.
 
 946.231.16
 
-Provvedimenti nei confronti della Liberia
+Commercio con l’estero
 
 LAST NAME
 
@@ -1354,7 +1284,7 @@ NASSOUR
 OSSAILY
 ROSENBLUM
 
-19
+18
 
 Samih
 Simon
@@ -1414,7 +1344,7 @@ ongoing ties to him.
 
 946.231.16
 
-Commercio con l’estero
+Provvedimenti nei confronti della Liberia
 
 LAST NAME
 
@@ -1444,25 +1374,29 @@ Businessman.
 Former Deputy Commissioner of
 the Bureau of Maritime Affairs.
 
-SALAME
-(SALAMI)
+TAYLOR
 
-Mohamed
-Ahmad
+Charles
+«Chuckie»
+(Junior)
 
-Ameri AL JAWAD
-Jawad AL AMERI
-Moustapha
-SALAMI
-Moustapha A
-SALAMI
+12 FEB 1978
 
-22 SEP 1961
-18 OCT 1963
-Abengourou, Côte
-d’Ivoire
-Ganta, Nimba
-Conty, Liberia
+TAYLOR
+
+Charles Ghankay
+(Charles
+MacArthur)
+D. Benjamin (Jr.)
+
+Chuckie
+Charles McArthur
+Emmanuel
+Roy M. Belfast,
+Junior
+Charles Taylor II
+Jean-Paul Some
+Jean-Paul Sone
 
 D-001829-00
 D-002081-00
@@ -1471,61 +1405,10 @@ Northern Ireland,
 790015037, issued 10 JUL
 1998, valid until 10 JUL
 2008
-Nationality: Lebanon
-Lebanese passport:
-2210697,
-issued 14 DEC 2010,
-valid until
-14 DEC 2011
-Ordinary Lebanese Passport: 1622263
-valid 24/04/01–23/04/06
-Togolese Diplomatic
-Passport: 004296/00409/00
-valid 21/08/02–23/08/07
-Liberian Diplomatic
-Passport: 000275
-valid
-11/01/98–10/01/00
-2nd Liberian Diplomatic
-Passport: 002414
-valid 20/06/01–19/06/03
-Ivorian Passport:
-no details available
-Liberian Diplomatic
-
-20
-
-Owner, Mohamed and Company
-Logging company. Informal
-diplomatic representative of
-former Liberian President
-Charles Taylor. Ambassador
-Plenipotentiary to Chairman G.
-Bryant of Liberia since 2003,
-having previously held the same
-post under former President
-Taylor.
-
-946.231.16
-
-Provvedimenti nei confronti della Liberia
-
-LAST NAME
-
-FIRST NAME
-
-TAYLOR
-
-Charles
-«Chuckie»
-(Junior)
-
-TAYLOR
-
-Charles Ghankay
-(Charles
-MacArthur)
-D. Benjamin (Jr.)
+Sentenced to ninety-seven
+years in prison in January
+2009 by a federal judge in
+the United States of America.
 
 TAYLOR
 
@@ -1540,45 +1423,13 @@ TUAH
 Joseph
 (Joachim)
 
-21
-
-ALIAS
-
-Chuckie
-Charles McArthur
-Emmanuel
-Roy M. Belfast,
-Junior
-Charles Taylor II
-Jean-Paul Some
-Jean-Paul Sone
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
-PASSPORT/
-IDENTIFYING INFORMATION
-
-12 FEB 1978
-
-Passport: D/001217
-Liberian Passport No:
-Diplomatic – 2781
-Sentenced to ninety-seven
-years in prison in January
-2009 by a federal judge in
-the United States of America.
+19
 
 01 SEP 1947
 (28 JAN 1948)
 
 Darlington
 J. TOWAH
-
-Adviser and son of former
-Liberian President Charles
-Taylor.
 
 Former President of Liberia.
 Currently on trial in The Hague.
@@ -1589,7 +1440,9 @@ Liberia
 Kiseljak, Bosnia
 and Herzegovina
 
-DESIGNATION/JUSTIFICATION
+Adviser and son of former
+Liberian President Charles
+Taylor.
 
 Serbian passport
 N006312941, issued 13
@@ -1625,7 +1478,7 @@ YEATEN
 
 Benjamin D.
 
-22
+20
 
 ALIAS
 

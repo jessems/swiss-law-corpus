@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia"
 lang: "de"
-version: "2012-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20120815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20120815-de-pdf-a.pdf"
+version: "2012-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20121027/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20121027-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.16
 
-vom 19. Januar 2005 (Stand am 15. August 2012)
+vom 19. Januar 2005 (Stand am 27. Oktober 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -310,8 +310,6 @@ Suite 210 Richardson, Texas
 
 5
 
-Fassung gemäss Ziff. I der V des EVD vom 13. Aug. 2012, in Kraft seit 15. Aug. 2012 (AS 2012 4355).
-
 A Syrian-born US citizen
 who has been an employee/
 associate of Viktor Bout for
@@ -324,8 +322,9 @@ A certified public accountant
 and certified fraud examiner
 with more than 12 years of
 experience. Richard
-Chichakli is an officer of San
-Air General Trading.
+
+Fassung gemäss Ziff. I der V des EVD vom 13. Aug. 2012 (AS 2012 4355). Bereinigt gemäss Ziff. I der V des EVD vom 25. Okt. 2012, in Kraft seit
+27. Okt. 2012 (AS 2012 5837).
 
 946.231.16
 
@@ -341,19 +340,20 @@ Baba
 
 KIIA TAI
 WONG
-RUPRAH
 
 Joseph Wong
 Joseph Kiia
 Sanjivan Singh
 
-SALAME
-(SALAMI)
+RUPRAH
 
-Mohamed
-Ahmad
+TAYLOR
 
 6
+
+Charles
+«Chuckie»
+(Junior)
 
 ALIAS
 
@@ -364,41 +364,24 @@ BIRTH
 PASSPORT/IDENTIFYING
 INFORMATION
 
-DESIGNATION/JUSTIFICATION
-
 1959
 
 Nationality: The Gambia
-
-Former Director of
-the Gambia New Millenium
-Air Company. Former
-member of Parliament of
-the Gambia.
-In prison in the Gambia.
-Executive of the Oriental
-Timber Company.
 
 Samir NASR
 
 09 AUG 1966
 Kisumu, Kenya
 
-Businessman. Former Deputy
-Commissioner of the Bureau
-of Maritime Affairs.
+Chuckie
+Charles
+McArthur
+Emmanuel
+Roy M. Belfast,
+Junior
+Charles Taylor II
 
-Ameri AL JAWAD
-Jawad AL AMERI
-Moustapha SALAMI
-Moustapha A SALAMI
-
-22 SEP 1961
-18 OCT 1963
-Abengourou,
-Côte d’Ivoire
-Ganta, Nimba
-County, Liberia
+12 FEB 1978
 
 D-001829-00
 D-002081-00
@@ -407,30 +390,29 @@ of Great Britain and
 Northern Ireland, 790015037,
 issued 10 JUL 1998,
 valid until 10 JUL 2008
-Nationality: Lebanon
-Lebanese passport: 2210697,
-issued 14 DEC 2010,
-valid until 14 DEC 2011
-Ordinary Lebanese Passport:
-1622263
-valid 24/04/01–23/04/06
-Togolese Diplomatic Passport:
-004296/00409/00
-valid 21/08/02–23/08/07
-Liberian Diplomatic Passport:
-000275
-valid 11/01/98–10/01/00
+Sentenced to ninety-seven years
+in prison in January 2009 by a
+federal judge in the United
+States of America.
 
-Owner, Mohamed and
-Company Logging
-Company.
-Informal diplomatic representative of former Liberian
-President Charles Taylor.
-Ambassador Plenipotentiary
-to Chairman G. Bryant of
-Liberia since 2003, having
-previously held the same post
-under former President
+DESIGNATION/JUSTIFICATION
+
+Chichakli is an officer of San
+Air General Trading.
+Former Director of
+the Gambia New Millenium
+Air Company. Former
+member of Parliament of
+the Gambia.
+In prison in the Gambia.
+Executive of the Oriental
+Timber Company.
+Businessman. Former Deputy
+Commissioner of the Bureau
+of Maritime Affairs.
+
+Adviser and son of former
+Liberian President Charles
 Taylor.
 
 946.231.16
@@ -441,11 +423,11 @@ LAST NAME
 
 FIRST NAME
 
-TAYLOR
+ALIAS
 
-Charles
-«Chuckie»
-(Junior)
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
 TAYLOR
 
@@ -455,53 +437,34 @@ Ghankay
 MacArthur)
 Benoni
 
-UREY
-
-7
-
-ALIAS
-
-Chuckie
-Charles
-McArthur
-Emmanuel
-Roy M. Belfast,
-Junior
-Charles Taylor II
 Jean-Paul Some
 Jean-Paul Sone
 
-DATE OF
-BIRTH/PLACE OF
-BIRTH
+01 SEP 1947
+(28 JAN 1948)
 
-12 FEB 1978
+Benjamin D.
+
+James Diah
+
+UREY
+
+YEATEN
+(YEATON)
+
+22 JUN 1957
+
+28 FEB 1969
+(29 FEB 1969)
+Tiaplay, Nimba
+County, Liberia
+
+7
 
 PASSPORT/IDENTIFYING
 INFORMATION
 
-2nd Liberian Diplomatic Passport: 002414
-valid 20/06/01–19/06/03
-Ivorian Passport:
-no details available
-Liberian Diplomatic Passport:
-D/001217
-Liberian Passport No:
-Diplomatic – 2781
-Sentenced to ninety-seven years
-in prison in January 2009 by a
-federal judge in the United
-States of America.
-
-01 SEP 1947
-(28 JAN 1948)
-22 JUN 1957
-
 DESIGNATION/JUSTIFICATION
-
-Adviser and son of former
-Liberian President Charles
-Taylor.
 
 Former President of Liberia.
 Currently on trial in The
@@ -511,58 +474,22 @@ D-00148399
 Commissioner of Maritime
 Affairs Passport:
 D/002356
+Liberian Diplomatic Passport:
+D00123299
+valid 10/02/99–09/02/01
 
 Ex-Commissioner of
 Maritime Affairs of Liberia.
 He was the direct superior of
 Mr. Ruprah.
-
-946.231.16
-
-Aussenhandel
-
-LAST NAME
-
-FIRST NAME
-
-ALIAS
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
-PASSPORT/IDENTIFYING
-INFORMATION
-
-DESIGNATION/JUSTIFICATION
-
-YEATEN
-(YEATON)
-
-Benjamin D.
-
-James Diah
-
-28 FEB 1969
-
-Liberian Diplomatic Passport:
-D00123299
-valid 10/02/99–09/02/01
-
 Former head of the Special
 Security Unit in Liberia.
 Ex-Director, Special Security
 Services.
 
-(29 FEB 1969)
-Tiaplay, Nimba
-County, Liberia
-
-8
-
 946.231.16
 
-Massnahmen gegenüber Liberia
+Aussenhandel
 
 Unternehmen und Organisationen, gegen die sich die Massnahmen nach Artikel 2 richten
 COMPANY NAME
@@ -597,7 +524,7 @@ Air Bass
 Airbas Transportation, Inc.
 Aviabas
 
-9
+8
 
 ADDRESS
 
@@ -649,7 +576,7 @@ Viktor Bout company.
 
 946.231.16
 
-Aussenhandel
+Massnahmen gegenüber Liberia
 
 COMPANY NAME
 
@@ -699,7 +626,7 @@ documents, for the company.
 
 CENTRAFRICAN AIRLINES
 
-10
+9
 
 ALIAS
 
@@ -718,7 +645,7 @@ Ras-al-Khaimah, UAE
 
 946.231.16
 
-Massnahmen gegenüber Liberia
+Aussenhandel
 
 COMPANY NAME
 
@@ -765,7 +692,7 @@ Richardson, Texas 75080, USA
 
 DAYTONA POOLS, INC.
 
-11
+10
 
 225 Syracuse Place, Richardson,
 Texas 75081, USA
@@ -801,7 +728,7 @@ the President, and Gloria Chichakli
 
 946.231.16
 
-Aussenhandel
+Massnahmen gegenüber Liberia
 
 COMPANY NAME
 
@@ -832,7 +759,7 @@ IRBIS AIR COMPANY
 UL Furmanova 65, Office 317,
 Almaty, Khazakhstan 48004
 
-12
+11
 
 DESIGNATION/JUSTIFICATION
 
@@ -871,7 +798,7 @@ owned by Viktor Bout.
 
 946.231.16
 
-Massnahmen gegenüber Liberia
+Aussenhandel
 
 COMPANY NAME
 
@@ -940,11 +867,11 @@ Orient Star Aviation
 811 S. Central Expressway, Suite 210,
 Richardson, Texas 75080, USA
 
-13
+12
 
 946.231.16
 
-Aussenhandel
+Massnahmen gegenüber Liberia
 
 COMPANY NAME
 
@@ -963,7 +890,7 @@ Rokman EOOD
 
 SAN AIR GENERAL TRADING FZE San Air General Trading, LLC
 
-14
+13
 
 ADDRESS
 
@@ -1013,7 +940,7 @@ Denissenko and Richard Chichakli.
 
 946.231.16
 
-Massnahmen gegenüber Liberia
+Aussenhandel
 
 COMPANY NAME
 
@@ -1066,7 +993,7 @@ appeared in Belgium in 1995).
 
 TRANSAVIA NETWORK
 
-15
+14
 
 ALIAS
 
@@ -1084,7 +1011,7 @@ Ostende Airport, Belgium
 
 946.231.16
 
-Aussenhandel
+Massnahmen gegenüber Liberia
 
 COMPANY NAME
 
@@ -1119,13 +1046,13 @@ Ltd., all of Gibraltar. Accordingly,
 Westbound is indirectly controlled by
 Viktor Bout.
 
-16
+15
 
 ALIAS
 
 946.231.16
 
-Massnahmen gegenüber Liberia
+Aussenhandel
 
 Anhang 214
 (Art. 6 Abs. 1)
@@ -1159,7 +1086,7 @@ Vitali
 
 14
 
-17
+16
 
 ALIAS
 
@@ -1197,11 +1124,12 @@ awaiting trial.
 
 Businessman.
 
-Fassung gemäss Ziff. I der V des EVD vom 13. Aug. 2012, in Kraft seit 15. Aug. 2012 (AS 2012 4355).
+Fassung gemäss Ziff. I der V des EVD vom 13. Aug. 2012 (AS 2012 4355). Bereinigt gemäss Ziff. I der V des EVD vom 25. Okt. 2012, in Kraft seit
+27. Okt. 2012 (AS 2012 5837).
 
 946.231.16
 
-Aussenhandel
+Massnahmen gegenüber Liberia
 
 LAST NAME
 
@@ -1300,7 +1228,7 @@ EGLI
 
 Duane
 
-18
+17
 
 15 MAR 1948
 (15 MAR 1941)
@@ -1318,7 +1246,7 @@ Ducor World Airlines.
 
 946.231.16
 
-Massnahmen gegenüber Liberia
+Aussenhandel
 
 LAST NAME
 
@@ -1349,7 +1277,7 @@ NASSOUR
 (NASR)
 OSSAILY
 
-19
+18
 
 Baba
 
@@ -1409,7 +1337,7 @@ Diplomatic-AE35CW09
 
 946.231.16
 
-Aussenhandel
+Massnahmen gegenüber Liberia
 
 LAST NAME
 
@@ -1447,25 +1375,28 @@ Samir NASR
 09 AUG 1966
 Kisumu, Kenya
 
-SALAME
-(SALAMI)
+TAYLOR
 
-Mohamed
-Ahmad
+Charles
+«Chuckie»
+(Junior)
 
-Ameri AL JAWAD
-Jawad AL AMERI
-Moustapha
-SALAMI
-Moustapha A
-SALAMI
+12 FEB 1978
 
-22 SEP 1961
-18 OCT 1963
-Abengourou, Côte
-d’Ivoire
-Ganta, Nimba
-Conty, Liberia
+TAYLOR
+
+Charles Ghankay
+(Charles
+MacArthur)
+
+Chuckie
+Charles McArthur
+Emmanuel
+Roy M. Belfast,
+Junior
+Charles Taylor II
+Jean-Paul Some
+Jean-Paul Sone
 
 Brazilian passport CV
 547502, issued 17 JUL
@@ -1483,104 +1414,19 @@ Northern Ireland,
 790015037, issued 10 JUL
 1998, valid until 10 JUL
 2008
-Nationality: Lebanon
-Lebanese passport:
-2210697,
-issued 14 DEC 2010,
-valid until
-14 DEC 2011
-Ordinary Lebanese Passport: 1622263
-valid 24/04/01–23/04/06
-Togolese Diplomatic
-Passport: 004296/00409/00
-valid 21/08/02–23/08/07
-
-20
-
-Businessman.
-Former Deputy Commissioner of
-the Bureau of Maritime Affairs.
-
-Owner, Mohamed and Company
-Logging company. Informal
-diplomatic representative of
-former Liberian President
-Charles Taylor. Ambassador
-Plenipotentiary to Chairman G.
-Bryant of Liberia since 2003,
-having previously held the same
-post under former President
-Taylor.
-
-946.231.16
-
-Massnahmen gegenüber Liberia
-
-LAST NAME
-
-FIRST NAME
-
-TAYLOR
-
-Charles
-«Chuckie»
-(Junior)
-
-TAYLOR
-
-Charles Ghankay
-(Charles
-MacArthur)
-D. Benjamin (Jr.)
-
-TAYLOR
-
-21
-
-ALIAS
-
-Chuckie
-Charles McArthur
-Emmanuel
-Roy M. Belfast,
-Junior
-Charles Taylor II
-Jean-Paul Some
-Jean-Paul Sone
-Darlington
-J. TOWAH
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
-12 FEB 1978
-
-PASSPORT/
-IDENTIFYING INFORMATION
-
-Liberian Diplomatic
-Passport: 000275
-valid
-11/01/98–10/01/00
-2nd Liberian Diplomatic
-Passport: 002414
-valid 20/06/01–19/06/03
-Ivorian Passport:
-no details available
-Liberian Diplomatic
-Passport: D/001217
-Liberian Passport No:
-Diplomatic – 2781
 Sentenced to ninety-seven
 years in prison in January
 2009 by a federal judge in
 the United States of America.
 
+19
+
 01 SEP 1947
 (28 JAN 1948)
 
-DESIGNATION/JUSTIFICATION
+Businessman.
+Former Deputy Commissioner of
+the Bureau of Maritime Affairs.
 
 Adviser and son of former
 Liberian President Charles
@@ -1588,13 +1434,6 @@ Taylor.
 
 Former President of Liberia.
 Currently on trial in The Hague.
-Nationality:
-Liberia
-
-Director of Passports and Visas
-at the Ministry of Foreign
-Affairs in Liberia. MODEL’s
-former Chief of Staff.
 
 946.231.16
 
@@ -1603,6 +1442,15 @@ Aussenhandel
 LAST NAME
 
 FIRST NAME
+
+ALIAS
+
+TAYLOR
+
+D. Benjamin (Jr.)
+
+Darlington
+J. TOWAH
 
 TEŠIC
 (TEZIC)
@@ -1624,40 +1472,36 @@ YEATEN
 
 Benjamin D.
 
-22
-
-ALIAS
+20
 
 DATE OF
 BIRTH/PLACE OF
 BIRTH
+
+21 DEC 1958
+Kiseljak, Bosnia
+and Herzegovina
 
 PASSPORT/
 IDENTIFYING INFORMATION
 
 DESIGNATION/JUSTIFICATION
 
-21 DEC 1958
-Kiseljak, Bosnia
-and Herzegovina
+Nationality:
+Liberia
+
+Director of Passports and Visas
+at the Ministry of Foreign
+Affairs in Liberia. MODEL’s
+former Chief of Staff.
+Serbian national, director of the
+society «TEMEX», Belgrade.
 
 Serbian passport
 N006312941, issued 13
 MAY 2008
-
-Serbian national, director of the
-society «TEMEX», Belgrade.
-
 Liberian Diplomatic
 Passport: #D00353
-
-Former deputy of Benjamin
-Yeaten.
-Former Assistent Director of
-Special Security Service.
-Ex-Commissioner of Maritime
-Affairs of Liberia. He was the
-direct superior of Mr. Ruprah.
 
 22 JUN 1957
 
@@ -1678,6 +1522,14 @@ Liberian Diplomatic
 Passport:
 D00123299
 valid 10/02/99–09/02/01
+
+Former deputy of Benjamin
+Yeaten.
+Former Assistent Director of
+Special Security Service.
+Ex-Commissioner of Maritime
+Affairs of Liberia. He was the
+direct superior of Mr. Ruprah.
 
 Former head of the Special
 Security Unit in Liberia.
