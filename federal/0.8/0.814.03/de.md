@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2011-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20111110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20111110-de-pdf-a.pdf"
+version: "2012-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20121027/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20121027-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 10. November 2011)
+(Stand am 27. Oktober 2012)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass persistente organische Schadstoffe toxische Eigenschaften
@@ -1462,7 +1462,7 @@ Chemikalie
 
 Tätigkeit
 
-Spezifische Ausnahmeregelung
+Spezifische Ausnahmeregelung7
 
 Aldrin*
 CAS-Nr.: 309-00-2
@@ -1509,6 +1509,7 @@ Chlordecon*
 CAS-Nr.: 143-50-0
 
 6
+7
 
 Produktion
 Verwendung
@@ -1516,13 +1517,12 @@ Verwendung
 keine
 keine
 
-Bereinigt gemäss den Beschlüssen Nr. SC-4/10 bis SC-4/18 der Konferenz der Vertragsparteien vom 8. Mai 2009 (AS 2011 4405).
-Die Änd. sind für alle Vertragsparteien am 26. Aug. 2010 in Kraft getreten, gemäss Bst. c
-Abs. 3 des Art. 22 des Übereink. Ausgenommen davon sind Kanada und Spanien, für
-welche die Änderungen am 4. April 2011 und 14. Nov. 2011, gemäss Abs. 4 des Art. 22
-des Übereink., in Kraft treten. Neuseeland hat beim Depositar eine Notifikation gemäss
-Bst. b und c Abs. 3 und 4 des Art. 22 des Übereink. hinterlegt. Die Änderungen sind für
-diese Vertragspartei nicht in Kraft getreten.
+Fassung gemäss Beschluss Nr. SC-5/3 der Konferenz der Vertragsparteien vom
+19. April 2011, in Kraft getreten für die Schweiz am 27. Oktober 2012 (AS 2012 6039).
+Am 17. Mai 2009 war keine einzige Vertragspartei für die in Anlage A aufgeführten
+spezifischen Ausnahmeregelungen für Aldrin, Chlordan, Dieldrin, Heptachlor, Hexachlorbenzol und Mirex registriert. Gemäss Art. 4 Abs. 9 des Übereink. sind somit keine
+neuen Registrierungen für diese Ausnahmeregelungen mehr zulässig, welche in
+der Tabelle in kursiver Schrift gedruckt sind.
 
 27
 
@@ -1545,6 +1545,22 @@ Verwendung
 keine
 bei landwirtschaftlichen
 Massnahmen
+
+Produktion
+Technisches
+Endosulfan*
+(CAS-Nr.: 115-29-7) Verwendung
+und
+Endosulfan-Isomere*
+(CAS-Nr.: 959-98-8
+und
+CAS-Nr. 33213-65-9)
+
+zugelassen für die in das Register
+aufgenommenen Vertragsparteien
+Kombinationen von Kulturen und
+Schädlingen nach Massgabe von Teil
+VI dieser Anlage
 
 Endrin*
 CAS-Nr.: 72-20-8
@@ -1580,12 +1596,24 @@ keine
 Hexabromdiphenylether* und
 Heptabromdiphenylether*
 
-Produktion
-Verwendung
-
 keine
 Produkte und Erzeugnisse nach
 Massgabe von Teil IV dieser Anlage
+
+28
+
+Produktion
+Verwendung
+
+0.814.03
+
+POP-Konvention
+
+Chemikalie
+
+Tätigkeit
+
+Spezifische Ausnahmeregelung
 
 Hexachlorbenzol
 CAS-Nr.: 118-74-1
@@ -1598,37 +1626,18 @@ Zwischenprodukt
 Lösungsmittel in Pflanzenschutz- und
 Schädlingsbekämpfungsmitteln
 Zwischenprodukt in geschlossenen
-Systemen an bestimmten Standorten7
+Systemen an bestimmten Standorten8
 
 Verwendung
 
 Lindan*
 CAS Nr: 58-89-9
 
-7
-
-28
-
 Produktion
 Verwendung
 
 keine
 Humanarzneimittel zur Kopflausund Krätzebehandlung als Zweitlinientherapie
-
-Obwohl die spezifische Ausnahmeregelung für die Verwendung von Hexachlorbenzol
-als Zwischenprodukt in geschlossenen Systemen an bestimmten Standorten erloschen ist,
-ist dieser Verwendungszweck in Übereinstimmung mit Anmerkung iii von Teil I dieser
-Anlage nach wie vor möglich.
-
-0.814.03
-
-POP-Konvention
-
-Chemikalie
-
-Tätigkeit
-
-Spezifische Ausnahmeregelung
 
 Mirex*
 CAS-Nr.: 2385-85-5
@@ -1659,11 +1668,9 @@ Verwendung
 keine
 nach Teil II dieser Anlage verwendete Produkte und Erzeugnisse
 
-Tetrabromdiphenylether* und
-Pentabromdiphenylether*
-
-Produktion
-Verwendung
+Tetrabromdiphenyl- Produktion
+ether* und Pentabrom- Verwendung
+diphenylether*
 
 keine
 Produkte und Erzeugnisse nach
@@ -1672,13 +1679,16 @@ Massgabe von Teil V dieser Anlage
 Toxaphen*
 CAS-Nr.: 8001-35-2
 
+keine
+keine
+
 Produktion
 Verwendung
 
-keine
-keine
-
 Anmerkungen:
+
+8
+
 i)
 
 Sofern in diesem Übereinkommen nichts anderes festgelegt ist, gelten Mengen von Chemikalien, die als unbeabsichtigte Spurenverunreinigungen in
@@ -1687,77 +1697,79 @@ Produkten und Erzeugnissen auftreten, nicht als in diese Anlage aufgenommen.
 ii)
 
 Diese Anmerkung gilt nicht als produktions- und verwendungsspezifische
-Ausnahmeregelung im Sinne des Artikels 3 Absatz 2. Mengen einer Chemikalie, die Bestandteil von Produkten und Erzeugnissen sind, die bereits vor
-oder an dem Tag hergestellt oder verwendet wurden, an dem die betreffende
-Verpflichtung hinsichtlich dieser Chemikalie wirksam geworden ist, gelten
-nicht als in diese Anlage aufgenommen, sofern die jeweilige Vertragspartei
-dem Sekretariat notifiziert hat, dass ein bestimmter Typ eines Produkts oder
-Erzeugnisses bei dieser Vertragspartei weiterhin verwendet wird. Das Sekretariat macht derartige Notifikationen bekannt.
+Ausnahmeregelung im Sinne des Artikels 3 Absatz 2. Mengen einer Chemi-
 
-iii) Diese Anmerkung, die nicht für Chemikalien gilt, deren Name in der Spalte
-«Chemikalie» in Teil I dieser Anlage mit einem Sternchen versehen ist, gilt
-nicht als produktions- und verwendungsspezifische Ausnahmeregelung im
-Sinne des Artikels 3 Absatz 2. Da im Verlauf der Produktion und Verwendung eines auf geschlossene Systeme an bestimmten Standorten begrenzten Zwischenprodukts keine beträchtlichen Mengen der Chemikalie
-den Menschen und die Umwelt erreichen dürften, kann eine Vertragspartei
-nach Notifikation an das Sekretariat die Produktion und Verwendung von
-Mengen einer Chemikalie gestatten, welche in diese Anlage als auf ge29
+Obwohl die spezifische Ausnahmeregelung für die Verwendung von Hexachlorbenzol
+als Zwischenprodukt in geschlossenen Systemen an bestimmten Standorten erloschen ist,
+ist dieser Verwendungszweck in Übereinstimmung mit Anmerkung iii von Teil I dieser
+Anlage nach wie vor möglich.
+
+29
 
 0.814.03
 
 Schutz des ökologischen Gleichgewichts
 
-schlossene Systeme an bestimmten Standorten begrenzte Zwischenprodukte
-aufgenommen wurde, die im Verlauf der Herstellung anderer Chemikalien
-chemisch umgewandelt wird, welche unter Berücksichtigung der Kriterien
-der Anlage D Absatz 1 nicht die Eigenschaften von persistenten organischen
-Schadstoffen aufweisen. Diese Notifikation enthält Angaben zum Gesamtumfang von Produktion und Verwendung dieser Chemikalie oder eine realistische Schätzung dieser Daten sowie Angaben zur Art des auf geschlossene
-Systeme an bestimmten Standorten begrenzten Verfahrens, darunter auch
-zum Umfang einer etwaigen unbeabsichtigten Spurenverunreinigung des
-Endprodukts durch nicht umgewandeltes, einen persistenten organischen
-Schadstoff bildendes Ausgangsmaterial. Dieses Verfahren findet Anwendung, soweit in dieser Anlage nichts anderes angegeben ist. Das Sekretariat
-gibt diese Notifikationen der Konferenz der Vertragsparteien und der Öffentlichkeit bekannt. Eine derartige Produktion oder Verwendung gilt nicht als
-produktions- oder verwendungsspezifische Ausnahmeregelung. Eine derartige Produktion oder Verwendung wird nach Ablauf eines Zeitraums von
-zehn Jahren eingestellt, sofern die betroffene Vertragspartei dem Sekretariat
-nicht erneut eine Notifikation vorlegt; in diesem Fall wird der Zeitraum
-um weitere zehn Jahre verlängert, sofern die Konferenz der Vertragsparteien nach Überprüfung der Produktion und Verwendung nichts anderes beschliesst. Das Notifikationsverfahren kann wiederholt werden.
+kalie, die Bestandteil von Produkten und Erzeugnissen sind, die bereits vor
+oder an dem Tag hergestellt oder verwendet wurden, an dem die betreffende
+Verpflichtung hinsichtlich dieser Chemikalie wirksam geworden ist, gelten
+nicht als in diese Anlage aufgenommen, sofern die jeweilige Vertragspartei
+dem Sekretariat notifiziert hat, dass ein bestimmter Typ eines Produkts oder
+Erzeugnisses bei dieser Vertragspartei weiterhin verwendet wird. Das Sekretariat macht derartige Notifikationen bekannt.
+iii) Diese Anmerkung, die nicht für Chemikalien gilt, deren Name in der Spalte
+«Chemikalie» in Teil I dieser Anlage mit einem Sternchen versehen ist, gilt
+nicht als produktions- und verwendungsspezifische Ausnahmeregelung im
+Sinne des Artikels 3 Absatz 2. Da im Verlauf der Produktion und Verwendung eines auf geschlossene Systeme an bestimmten Standorten begrenzten
+Zwischenprodukts keine beträchtlichen Mengen der Chemikalie den Menschen und die Umwelt erreichen dürften, kann eine Vertragspartei nach Notifikation an das Sekretariat die Produktion und Verwendung von Mengen
+einer Chemikalie gestatten, welche in diese Anlage als auf geschlossene Systeme an bestimmten Standorten begrenzte Zwischenprodukte aufgenommen
+wurde, die im Verlauf der Herstellung anderer Chemikalien chemisch umgewandelt wird, welche unter Berücksichtigung der Kriterien der Anlage D
+Absatz 1 nicht die Eigenschaften von persistenten organischen Schadstoffen
+aufweisen. Diese Notifikation enthält Angaben zum Gesamtumfang von
+Produktion und Verwendung dieser Chemikalie oder eine realistische Schätzung dieser Daten sowie Angaben zur Art des auf geschlossene Systeme an
+bestimmten Standorten begrenzten Verfahrens, darunter auch zum Umfang
+einer etwaigen unbeabsichtigten Spurenverunreinigung des Endprodukts
+durch nicht umgewandeltes, einen persistenten organischen Schadstoff bildendes Ausgangsmaterial. Dieses Verfahren findet Anwendung, soweit in
+dieser Anlage nichts anderes angegeben ist. Das Sekretariat gibt diese Notifikationen der Konferenz der Vertragsparteien und der Öffentlichkeit bekannt. Eine derartige Produktion oder Verwendung gilt nicht als produktions- oder verwendungsspezifische Ausnahmeregelung. Eine derartige
+Produktion oder Verwendung wird nach Ablauf eines Zeitraums von zehn
+Jahren eingestellt, sofern die betroffene Vertragspartei dem Sekretariat nicht
+erneut eine Notifikation vorlegt; in diesem Fall wird der Zeitraum um weitere zehn Jahre verlängert, sofern die Konferenz der Vertragsparteien nach
+Überprüfung der Produktion und Verwendung nichts anderes beschliesst.
+Das Notifikationsverfahren kann wiederholt werden.
 iv) Alle spezifischen Ausnahmeregelungen in dieser Anlage können von Vertragsparteien in Anspruch genommen werden, die für sich Ausnahmeregelungen nach Artikel 4 haben registrieren lassen, mit Ausnahme der Verwendung polychlorierter Biphenyle in Produkten und Erzeugnissen, die nach
 Teil II dieser Anlage verwendet werden, bei denen eine Inanspruchnahme
 durch alle Vertragsparteien zulässig ist, und der Verwendung von Hexabromdiphenylether und Heptabromdiphenylether, die nach Teil IV dieser
 Anlage verwendet werden und der Verwendung von Tetrabromdiphenylether und Pentabromdiphenylether, die nach Teil V dieser Anlage verwendet werden.
-
-Teil II
-Polychlorierte Biphenyle
-Jede Vertragspartei ist verpflichtet,
-a.
-
 30
-
-im Hinblick auf die bis 2025 vorgesehene Einstellung der Verwendung polychlorierter Biphenyle in technischen Einrichtungen (z.B. Transformatoren,
-Kondensatoren oder sonstigen Behältnissen, die Flüssigkeiten enthalten),
-vorbehaltlich der Überprüfung durch die Konferenz der Vertragsparteien,
-nach Massgabe der folgenden Prioritäten Massnahmen zu ergreifen und dabei
 
 POP-Konvention
 
 0.814.03
 
-i)
+Teil II
+Polychlorierte Biphenyle
+Jede Vertragspartei ist verpflichtet:
+a.
 
-entschlossene Anstrengungen zu unternehmen, um technische Einrichtungen, die mehr als 10 v.H. polychlorierte Biphenyle und mehr als
+im Hinblick auf die bis 2025 vorgesehene Einstellung der Verwendung polychlorierter Biphenyle in technischen Einrichtungen (z.B. Transformatoren,
+Kondensatoren oder sonstigen Behältnissen, die Flüssigkeiten enthalten),
+vorbehaltlich der Überprüfung durch die Konferenz der Vertragsparteien,
+nach Massgabe der folgenden Prioritäten Massnahmen zu ergreifen und dabei:
+i) entschlossene Anstrengungen zu unternehmen, um technische Einrichtungen, die mehr als 10 v.H. polychlorierte Biphenyle und mehr als
 5 Liter enthalten, festzustellen, zu kennzeichnen und aus dem Verkehr
-zu ziehen;
+zu ziehen,
 ii) entschlossene Anstrengungen zu unternehmen, um technische Einrichtungen, die mehr als 0,05 v.H. polychlorierte Biphenyle und mehr als
 5 Liter enthalten, festzustellen, zu kennzeichnen und aus dem Verkehr
-zu ziehen;
+zu ziehen,
 iii) sich zu bemühen, technische Einrichtungen, die mehr als 0,005 v.H. polychlorierte Biphenyle und mehr als 0,05 Liter enthalten, festzustellen
 und aus dem Verkehr zu ziehen;
+
 b.
 
 im Einklang mit den Prioritäten nach Buchstabe a folgende Massnahmen zur
 Verringerung der Exposition und Gefährdung zu fördern, um die Verwendung polychlorierter Biphenyle zu begrenzen:
 i) ausschliessliche Verwendung in intakten und dichten technischen Einrichtungen und nur in Bereichen, in denen die Gefahr einer Freisetzung
-in die Umwelt so gering wie möglich gehalten werden kann und gegebenenfalls rasche Abhilfe möglich ist;
-ii) keine Verwendung in technischen Einrichtungen in Bereichen, bei denen ein Zusammenhang mit der Produktion oder Verarbeitung von Lebens- oder Futtermitteln besteht;
+in die Umwelt so gering wie möglich gehalten werden kann und gegebenenfalls rasche Abhilfe möglich ist,
+ii) keine Verwendung in technischen Einrichtungen in Bereichen, bei denen ein Zusammenhang mit der Produktion oder Verarbeitung von Lebens- oder Futtermitteln besteht,
 iii) Ergreifung aller zumutbaren Massnahmen bei einer Verwendung in
 bewohnten Gebieten, wozu auch Gebiete mit Schulen und Krankenhäusern zu zählen sind, um elektrotechnische Störfälle zu verhindern, die
 zu einem Brand führen könnten, sowie regelmässige Überprüfung der
@@ -1773,6 +1785,11 @@ d.
 die Wiedergewinnung von Flüssigkeiten mit einem Gehalt von mehr als
 0,005 v.H. polychlorierter Biphenyle zum Zwecke der Wiederverwendung in
 anderen technischen Einrichtungen nur für Instandhaltungs- und Servicebetriebe zu gestatten;
+31
+
+0.814.03
+
+Schutz des ökologischen Gleichgewichts
 
 e.
 
@@ -1783,12 +1800,6 @@ von Flüssigkeiten zu unternehmen, die polychlorierte Biphenyle enthalten,
 sowie von technischen Einrichtungen, die mit polychlorierten Biphenylen
 verunreinigt sind, wenn der Gehalt polychlorierter Biphenyle über 0,005
 v.H. liegt;
-
-31
-
-0.814.03
-
-Schutz des ökologischen Gleichgewichts
 
 f.
 
@@ -1808,7 +1819,10 @@ gegebenenfalls anderen Zeitabständen.
 
 Teil III
 Begriffsbestimmungen
-Im Sinne dieser Anlage
+Im Sinne dieser Anlage:
+
+32
+
 a.
 
 bedeutet «Hexabromdiphenylether» und «Heptabromdiphenylether»
@@ -1824,6 +1838,10 @@ bedeutet «Tetrabromdiphenylether» und «Pentabromdiphenylether»
 2,2',4,4'-Tetrabromdiphenylether (BDE-47, CAS-Nr. 5436-43-1) und
 2,2',4,4',5-Pentabromdiphenylether (BDE-99, CAS-Nr. 60348-60-9) und andere in handelsüblichem Pentabromdiphenylether enthaltene Tetra- und Pentabromdiphenylether.
 
+POP-Konvention
+
+0.814.03
+
 Teil IV
 Hexabromdiphenylether und Heptabromdiphenylether
 1 Eine Vertragspartei kann die Verwertung von Hexabromdiphenylether und Hep-
@@ -1834,14 +1852,8 @@ Erzeugnissen, die aus Hexabromdiphenylether und Heptabromdiphenylether enthalten
 gestatten, sofern:
 a.
 
-32
-
 die Verwertung und endgültige Entsorgung auf umweltgerechte Weise erfolgt und nicht zu einer Wiedergewinnung von Hexabromdiphenylether und
 Heptabromdiphenylether zum Zwecke ihrer Wiederverwendung führt;
-
-POP-Konvention
-
-0.814.03
 
 b.
 
@@ -1877,8 +1889,14 @@ b.
 
 die Vertragspartei Schritte zur Verhinderung der Ausfuhr von Produkten und
 Erzeugnissen ergreift, die Tetrabromdiphenylether und Pentabromdiphenylether in höheren Konzentrationen als den für den Verkauf, die Verwendung
-oder die Herstellung solcher Produkte und Erzeugnisse innerhalb des Hoheitsgebiets der Vertragspartei zulässigen enthalten; und
 
+33
+
+0.814.03
+
+Schutz des ökologischen Gleichgewichts
+
+oder die Herstellung solcher Produkte und Erzeugnisse innerhalb des Hoheitsgebiets der Vertragspartei zulässigen enthalten; und
 c.
 
 die Vertragspartei dem Sekretariat ihre Absicht notifiziert hat, von dieser
@@ -1890,13 +1908,108 @@ danach bewertet die Konferenz der Vertragsparteien die von den Vertragsparteien
 erzielten Fortschritte bei der Erreichung ihres endgültigen Ziels eines Verzichts auf
 in Produkten und Erzeugnissen enthaltenem Tetrabromdiphenylether und Pentabromdiphenylether und überprüft das Erfordernis einer Fortsetzung dieser spezifischen Ausnahmeregelung. Diese Ausnahmeregelung erlischt in jedem Fall spätestens 2030.
 
-33
+Teil VI
+Technisches Endosulfan und seine Isomere (Endosulfan)
+Die Produktion und die Verwendung von Endosulfan werden eingestellt, vorbehaltlich für diejenigen Vertragsparteien, die dem Sekretariat ihre Absicht notifiziert
+haben, die Produktion und/oder die Verwendung von Endosulfan im Sinne von
+Artikel 4 des Übereinkommens zu gestatten. Für die folgenden Kombinationen von
+Kulturen und Schädlingen können spezifische Ausnahmeregelungen gestattet werden:
+Kultur
+
+Schädling
+
+Apfel
+
+Blattläuse
+
+Toor (Erbsen)
+
+Blattläuse, Raupen, Sojabohnen-Eule, BaumwollKapseleule
+
+Bohne, Augenbohne
+
+Blattläuse, Minierer, Weisse Fliegen
+
+Chili, Zwiebel, Kartoffel
+
+Blattläuse, Zwergzikaden
+
+Kaffee
+
+Kaffeekirschenkäfer, Kaffeestängelborer
+
+Baumwolle
+
+Blattläuse, Baumwoll-Kapseleule, Zwergzikaden,
+Baumwollroller, Roter Baumwollkapselwurm,
+Thripse, Weisse Fliegen
+
+Aubergine, Okra
+
+Blattläuse, Kohlschabe, Zwergzikaden, Trieb- und
+Fruchtbohrer
+
+Erdnuss
+
+Blattläuse
+
+34
+
+0.814.03
+
+POP-Konvention
+
+Kultur
+
+Schädling
+
+Jute
+
+Spilosoma obliqua, Breitmilbe
+
+Mais
+
+Blattläuse, Stängelbohrer (Sesamia cretica , Sesamia calamistis), Stängelbohrer (Busseola fusca)
+
+Mango
+
+Fruchtfliegen, Mango-Zwergzikaden
+
+Senf
+
+Blattläuse, Gallmücken
+
+Reis
+
+Gallmücken, Asiatisches Reisigelkäferchen, Reishalmbohrer , Weisse Zwergzikade
+
+Tee
+
+Blattläuse, Raupen, Teetriebspitzenwickler,
+Schmierläuse, Schildläuse, Hellgrüne Zwergzikade,
+Spanner (Megabiston plumosaria), Teewanze,
+Thripse
+
+Tabak
+
+Blattläuse, Orientalischer Tabakkapselwurm
+
+Tomate
+
+Blattläuse, Kohlschabe, Zwergzikaden, Minierer,
+Trieb- und Fruchtbohrer, Weisse Fliegen
+
+Weizen
+
+Blattläuse, Stängelbohrer, Termiten
+
+35
 
 0.814.03
 
 Schutz des ökologischen Gleichgewichts
 
-Anlage B8
+Anlage B9
 
 Beschränkung
 Teil I
@@ -1905,7 +2018,7 @@ Chemikalie
 Tätigkeit
 
 Akzeptabler Zweck oder
-spezifische Ausnahmeregelung9
+spezifische Ausnahmeregelung10
 
 DDT
 
@@ -1932,11 +2045,11 @@ Spezifische Ausnahmeregelungen:
 Produktion von Dicofol
 Zwischenprodukt
 
-8
-
 9
 
-34
+10
+
+36
 
 Bereinigt gemäss den Beschlüssen Nr. SC-4/10 bis SC-4/18 der Konferenz der Vertragsparteien vom 8. Mai 2009 (AS 2011 4405).
 Die Änd. sind für alle Vertragsparteien am 26. Aug. 2010 in Kraft getreten, gemäss Bst. c
@@ -2014,7 +2127,7 @@ In-vitro-Diagnostik und CCDFarbfilter)
 von Blattschneiderameisen der
 Gattungen Atta spp. und Acromyrmex spp
 Spezifische Ausnahmeregelung:
-Für die folgenden spezifischen Verwendungen oder als Zwischenprodukt bei der Produktion von Chemi35
+Für die folgenden spezifischen Verwendungen oder als Zwischenprodukt bei der Produktion von Chemi37
 
 0.814.03
 
@@ -2062,7 +2175,7 @@ Ausnahmeregelung im Sinne des Artikels 3 Absatz 2. Da im Verlauf der
 Produktion und Verwendung eines auf geschlossene Systeme an bestimmten
 Standorten begrenzten Zwischenprodukts keine beträchtlichen Mengen der
 Chemikalie den Menschen und die Umwelt erreichen dürften, kann eine
-36
+38
 
 POP-Konvention
 
@@ -2103,7 +2216,7 @@ stehen.
 Schluss, dass sie DDT zur Bekämpfung von Krankheitsüberträgern benötigt, so
 notifiziert sie dies dem Sekretariat so bald wie möglich, um ihren Namen unverzüg-
 
-37
+39
 
 0.814.03
 
@@ -2145,7 +2258,7 @@ sind auf der Grundlage der bei den betreffenden Vertragsparteien herrschenden Be
 Konferenz der Vertragsparteien in Abstimmung mit der Weltgesundheitsorganisation, ob DDT nach den verfügbaren wissenschaftlichen, technischen, umweltbezogenen und wirtschaftlichen Erkenntnissen auch weiterhin zur Bekämpfung von
 Krankheitsüberträgern erforderlich ist, was Folgendes umfasst:
 
-38
+40
 
 a.
 
@@ -2214,7 +2327,7 @@ chemischer, für die Bedingungen dieser Vertragsparteien relevanter Produkte und
 Chemikalien verwenden, zu fördern. Die bei der Prüfung von Alternativen
 oder Kombinationen von Alternativen zu fördernden Faktoren umfassen
 auch die sich aus diesen Alternativen ergebenden Gefahren für die menschliche Gesundheit und die Folgen für die Umwelt.
-39
+41
 
 0.814.03
 
@@ -2255,12 +2368,12 @@ ermutigt, das Sekretariat so bald wie möglich darüber zu informieren.
 ihren Namen aus dem Register der akzeptablen Zwecke streichen lassen. Die Streichung wird an dem in der Notifikation genannten Tag wirksam.
 9 Anlage B Teil I Anmerkung iii) findet keine Anwendung auf diese Chemikalien.
 
-40
+42
 
 POP-Konvention
 
 0.814.03
-Anlage C10
+Anlage C11
 
 Unerwünschte Nebenprodukte
 Teil I
@@ -2283,7 +2396,7 @@ Hexachlorbenzol, Pentachlorbenzol polychlorierte Biphenyle und polychlorierte
 Dibenzo-p-dioxine und Dibenzofurane werden unbeabsichtigt bei thermischen
 Prozessen unter Beteiligung von organischen Stoffen und Chlor infolge unvollständiger Verbrennungsvorgänge oder chemischer Reaktionen gebildet und freigesetzt. Folgende industrielle Quellkategorien weisen das Potential für eine vergleichsweise starke Bildung dieser Chemikalien und deren Freisetzung in die Umwelt auf:
 
-10
+11
 
 a.
 
@@ -2302,7 +2415,7 @@ des Übereink., in Kraft treten. Neuseeland hat beim Depositar eine Notifikation
 Bst. b und c Abs. 3 und 4 des Art. 22 des Übereink. hinterlegt. Die Änderungen sind für
 diese Vertragspartei nicht in Kraft getreten.
 
-41
+43
 
 0.814.03
 
@@ -2379,7 +2492,7 @@ Kupferkabelverschwelung;
 
 m. Altölaufbereitungsanlagen.
 
-42
+44
 
 POP-Konvention
 
@@ -2433,7 +2546,7 @@ c.
 die Förderung der Wiedergewinnung und Verwertung von Abfall und von
 Stoffen, die in einem Prozess gewonnen und verwendet werden;
 
-43
+45
 
 0.814.03
 d.
@@ -2472,7 +2585,7 @@ voraussichtlichen Nutzens einer Massnahme sowie der Überlegungen zur Vorsorge
 und Vermeidung:
 a.
 
-44
+46
 
 allgemeine Überlegungen:
 i) Art, Auswirkungen und Umfang der betreffenden Freisetzungen: Die
@@ -2516,7 +2629,7 @@ Chemikalien zu verhindern.
 C. Beste Umweltschutzpraktiken
 Die Konferenz der Vertragsparteien kann Leitlinien zu besten Umweltschutzpraktiken erarbeiten.
 
-45
+47
 
 0.814.03
 
@@ -2530,7 +2643,7 @@ Erforderliche Informationen und Prüfkriterien
 Anlagen A, B und/oder C vorlegt, beschreibt die Chemikalie in der unter Buchstabe a dargestellten Weise und stellt die Informationen zu der Chemikalie und
 gegebenenfalls zu deren Umwandlungsprodukten in Bezug auf die unter den Buchstaben b bis e festgelegten Prüfkriterien zur Verfügung:
 
-46
+48
 
 a.
 
@@ -2600,7 +2713,7 @@ Berücksichtigung ihrer Kapazitäten zusätzliche Informationen zur Überprüfun
 in Artikel 8 Absatz 6 genannten Vorschlags zur Verfügung. Bei der Erarbeitung
 eines derartigen Vorschlags kann eine Vertragspartei auf den technischen Sachverstand jeglicher Herkunft zurückgreifen.
 
-47
+49
 
 0.814.03
 
@@ -2615,7 +2728,7 @@ weltweite Massnahmen gerechtfertigt sind. Zu diesem Zweck ist ein Risikoprofil z
 entwickeln, bei dem die Informationen in Anlage D weiter ausgeführt und bewertet
 werden und das so weit wie möglich folgende Arten von Angaben enthält:
 
-48
+50
 
 a.
 
@@ -2707,11 +2820,11 @@ e.
 
 Zugang zu Informationen und Aufklärung für die Öffentlichkeit;
 
-49
+51
 
 0.814.03
 
-50
+52
 
 Schutz des ökologischen Gleichgewichts
 
@@ -2726,7 +2839,7 @@ etwaige nationale oder regionale Kontrollmassnahmen, darunter Informationen zu A
 POP-Konvention
 
 0.814.03
-Anlage G11
+Anlage G12
 
 Beilegung von Streitigkeiten
 I. Schiedsverfahren
@@ -2754,12 +2867,12 @@ besetzt.
 5. Ergibt sich zwischen den Parteien vor der Ernennung des Vorsitzenden des
 Schiedsgerichts keine Einigung über den Streitgegenstand, so wird der Streitgegenstand durch das Schiedsgericht festgelegt.
 
-11
+12
 
 Eingefügt durch Beschluss Nr. SC-1/2 der Vertragsparteienkonferenz vom 6. Mai 2005,
 in Kraft getreten für die Schweiz am 27. März 2007 (AS 2007 3715).
 
-51
+53
 
 0.814.03
 
@@ -2794,7 +2907,7 @@ Sofern das Schiedsgericht nicht wegen der besonderen Umstände des Einzelfalls
 etwas anderes beschliesst, werden die Kosten des Gerichts von den Streitparteien zu
 gleichen Teilen getragen. Das Gericht verzeichnet alle seine Kosten und legt den
 Streitparteien eine Schlussabrechnung vor.
-52
+54
 
 POP-Konvention
 
@@ -2832,7 +2945,7 @@ auf Interessen bezieht, derentwegen sich die betreffenden Vertragsparteien am
 Verfahren beteiligt haben. Der Schiedsspruch ist unanfechtbar, es sei denn, die
 Streitparteien haben sich vorgängig auf ein Berufungsverfahren geeinigt.
 
-53
+55
 
 0.814.03
 
@@ -2869,7 +2982,7 @@ binnen einer weiteren Frist von zwei Monaten.
 Art. 5
 1. Sofern die Streitparteien nichts anderes vereinbaren, legt die Vergleichskommission ihre Verfahrensordnung selbst fest.
 
-54
+56
 
 POP-Konvention
 
@@ -2891,13 +3004,13 @@ Die Kosten der Vergleichskommission werden von den Streitparteien zu zwischen
 ihnen vereinbarten Teilen getragen. Die Kommission verzeichnet alle ihre Kosten
 und legt den Streitparteien eine Schlussabrechnung vor.
 
-55
+57
 
 0.814.03
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 10. November 201112
+Geltungsbereich am 10. November 201113
 Vertragsstaaten
 
 Ratifikation
@@ -3080,9 +3193,9 @@ Dschibuti
 9. Juni
 2004
 
-12
+13
 
-56
+58
 
 AS 2004 2842 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725, 2010 2299 und
 2012 435. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
@@ -3303,7 +3416,7 @@ Kuwait
 20. März
 2008
 10. September 2006
-57
+59
 
 0.814.03
 
@@ -3527,7 +3640,7 @@ Philippinen
 27. Mai
 2004
 
-58
+60
 
 0.814.03
 
@@ -3750,7 +3863,7 @@ Vanuatu*
 17. Mai
 2004
 15. Dezember 2005
-59
+61
 
 0.814.03
 
@@ -3781,7 +3894,7 @@ a
 b
 c
 
-60
+62
 
 Inkrafttreten
 
