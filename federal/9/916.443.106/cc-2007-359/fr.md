@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121006/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121006-fr-pdf-a.pdf"
+version: "2012-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121027-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 6 octobre 2012)
+du 16 mai 2007 (Etat le 27 octobre 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -259,10 +259,10 @@ Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010
 du 19 oct. 2011 (RO 2011 4597), du 10 nov. 2011 (RO 2011 5041), du 29 déc. 2011
 (RO 2012 375), du 16 janv. 2012 (RO 2012 461), le ch. II de l’O du DFE du 13 fév. 2012
 (RO 2012 807), le ch. I des O de l’OVF du 28 fév. 2012 (RO 2012 961), du 29 mars 2012
-(RO 2012 1607), du 26 avril 2012 (RO 2012 2413), du 16 mai 2012 (RO 2012 2857),
-du 11 juin 2012 (RO 2012 3469), du 27 juin 2012 (RO 2012 3795), du 21 août 2012
-(RO 2012 4491), , du 27 août 2012 (RO 2012 4557), du 3 sept. 2012 (RO 2012 4609) et
-du 4 oct. 2012, en vigueur depuis le 6 oct. 2012 (RO 2012 5429).
+(RO 2012 1607), du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469),
+du 27 juin 2012 (RO 2012 3795), du 21 août 2012 (RO 2012 4491), du 27 août 2012
+(RO 2012 4557), du 3 sept. 2012 (RO 2012 4609), du 4 oct. 2012 (RO 2012 5429) et du
+24 oct. 2012, en vigueur depuis le 27 oct. 2012 (RO 2012 5831).
 
 Ordonnance sur les contrôles OITE
 
@@ -534,7 +534,7 @@ Décision 2006/766/CE de la Commission du 6 novembre 2006
 desquels l’importation de mollusques bivalves, d’échinodermes, de tuniciers, de gastéropodes marins et de produits de
 la pêche est autorisée, JO L 320 du 18.11.2006, p. 53;
 modifiée en dernier lieu par la décision d’exécution
-2012/203/UE, JO L 109 du 21.4.2012, p. 24.
+2012/650/UE, JO L 288 du 19.10.2012, p. 13.
 
 17. chiens, chats et furets
 

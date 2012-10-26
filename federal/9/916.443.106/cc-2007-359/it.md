@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2012-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121006/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121006-it-pdf-a.pdf"
+version: "2012-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121027/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121027-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 6 ottobre 2012)
+del 16 maggio 2007 (Stato 27 ottobre 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -257,10 +257,10 @@ Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 25 m
 del 19 ott. 2011 (RU 2011 4597), del 10 nov. 2011 (RU 2011 5041), del 29 dic. 2011
 (RU 2012 375), del 16 gen. 2012 (RU 2012 461), dal n. II dell’O del DFE del 13 feb.
 2012 (RU 2012 807), dai n. I delle O dell’UFV del 28 feb. 2012 (RU 2012 961), del 29
-mar. 2012 (RU 2012 1607), del 26 apr. 2012 (RU 2012 2413), del 16 mag. 2012
-(RU 2012 2857), dell’11 giu. 2012 (RU 2012 3469), del 27 giu. 2012 (RU 2012 3795),
-del 21 ago. 2012 (RU 2012 4491), del 27 ago. 2012 (RU 2012 4557), del 3 set. 2012
-(RU 2012 4609) e del 4 ott. 2012, in vigore dal 6 ott. 2012 (RU 2012 5429).
+mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11 giu. 2012 (RU
+2012 3469), del 27 giu. 2012 (RU 2012 3795), del 21 ago. 2012 (RU 2012 4491),
+del 27 ago. 2012 (RU 2012 4557), del 3 set. 2012 (RU 2012 4609), del 4 ott. 2012
+(RU 2012 5429) e del 24 ott. 2012, in vigore dal 27 ott. 2012 (RU 2012 5831).
 
 916.443.106
 
@@ -406,10 +406,6 @@ fini dell’importazione nella Comunità, o del transito sul suo
 territorio, della carne dei leporidi selvatici, di alcuni mammiferi
 terrestri selvatici e dei conigli d’allevamento, GU L 39 del
 10.2.2009, pag. 12.
-Decisione 2011/163/UE della Commissione, del
-16 marzo 2011, relativa all’approvazione dei piani presentati
-da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
-del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 
 6
 
@@ -421,6 +417,10 @@ Categoria
 
 Testo normativo dell’UE
 
+Decisione 2011/163/UE della Commissione, del
+16 marzo 2011, relativa all’approvazione dei piani presentati
+da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
+del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
 2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
 12. lumache, cosce di rana,
@@ -478,9 +478,6 @@ nell’Unione europea di latte crudo e prodotti a base di latte
 destinati al consumo umano, GU L 175 del 10.7.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 914/2011, GU L 237 del 14.9.2011, pag. 1.
-Decisione 2011/163/UE della Commissione, del
-16 marzo 2011, relativa all’approvazione dei piani presentati
-da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 
 7
 
@@ -492,6 +489,9 @@ Agricoltura
 
 Testo normativo dell’UE
 
+Decisione 2011/163/UE della Commissione, del
+16 marzo 2011, relativa all’approvazione dei piani presentati
+da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
 2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
@@ -524,12 +524,12 @@ marini destinati al consumo
 umano
 
 Decisione 2006/766/CE della Commissione, del 6 novembre
-2006, che stabilisce gli elenchi dei paesi terzi e dei territori da
-cui sono autorizzate le importazioni di molluschi bivalvi,
+2006, che stabilisce gli elenchi dei paesi terzi e dei territori
+da cui sono autorizzate le importazioni di molluschi bivalvi,
 echinodermi, tunicati, gasteropodi marini e prodotti della
 pesca, GU L 320 del 18.11.2006, pag. 53;
 modificata in ultimo dalla decisione di esecuzione
-2012/203/UE, GU L 109 del 21.4.2012, pag. 24.
+2012/650/UE, GU L 288 del 19.10.2012, pag. 13.
 
 17. cani, gatti e furetti
 
@@ -1124,13 +1124,6 @@ destinati al consumo umano, GU L 175 del 10.7.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 914/2011, GU L 237 del 14.9.2011, pag. 1.
 
-20. involucri di origine
-animale
-
-Regolamento (CE) n. 999/2001 del Parlamento europeo e del
-Consiglio, del 22 maggio 2001, recante disposizioni per la
-prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1;
-
 16
 
 916.443.106
@@ -1141,6 +1134,12 @@ Categoria
 
 Testo normativo dell’UE
 
+20. involucri di origine
+animale
+
+Regolamento (CE) n. 999/2001 del Parlamento europeo e del
+Consiglio, del 22 maggio 2001, recante disposizioni per la
+prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1;
 modificato in ultimo dal regolamento (UE) n. 189/2011,
 GU L 53 del 26.2.2011, pag. 56.
 Decisione 2003/779/CE della Commissione, del 31 ottobre
@@ -1156,6 +1155,7 @@ sulla base del loro rischio di BSE, GU L 172 del 30.6.2007,
 pag. 84;
 modificata in ultimo dalla decisione di esecuzione
 2012/489/UE, GU L 231 del 28.8.2012, pag. 13.
+
 21. sottoprodotti di origine
 animale
 
@@ -1192,10 +1192,6 @@ Commissione, dell’11 aprile 2011, che modifica il regolamento
 all’immissione sul mercato di partite di ostriche giapponesi
 destinate agli Stati membri, o parti degli stessi, che applicano
 misure nazionali in relazione all’Ostreid herpesvirus 1 μνar
-(OsHV-1 μνar) approvate a norma della decisione
-2010/221/UE, GU L 97 del 12.4.2011, pag. 9.
-Decisione 2008/946/CE della Commissione, del 12 dicembre
-2008, recante modalità di applicazione della direttiva
 
 17
 
@@ -1207,6 +1203,10 @@ Agricoltura
 
 Testo normativo dell’UE
 
+(OsHV-1 μνar) approvate a norma della decisione
+2010/221/UE, GU L 97 del 12.4.2011, pag. 9.
+Decisione 2008/946/CE della Commissione, del 12 dicembre
+2008, recante modalità di applicazione della direttiva
 2006/88/CE del Consiglio per quanto riguarda le prescrizioni in
 materia di quarantena degli animali d’acquacoltura, versione
 della GU L 337 del 16.12.2008, pag. 94.
@@ -1270,8 +1270,6 @@ deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
 n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005,
 pag. 27;
-modificato in ultimo dal regolamento di esecuzione (UE)
-n. 809/2011, GU L 207 del 12.8.2011, pag. 1.
 
 18
 
@@ -1283,6 +1281,8 @@ Categoria
 
 Testo normativo dell’UE
 
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 809/2011, GU L 207 del 12.8.2011, pag. 1.
 27. derrate alimentari
 contenenti prodotti trasformati sia di origine
 animale sia di origine
@@ -1407,10 +1407,6 @@ bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
 pag. 9;
 modificata in ultimo dalla decisione di esecuzione
 2011/723/UE, GU L 288 del 5.11.2011, pag. 26.
-Decisione 2010/220/UE della Commissione, del
-16 aprile 2010, relativa a misure d’emergenza che si applicano
-alle partite di prodotti della pesca d’allevamento importati
-dall’Indonesia e destinati al consumo umano, versione della
 
 20
 
@@ -1422,6 +1418,10 @@ Categoria
 
 Testo normativo dell’UE
 
+Decisione 2010/220/UE della Commissione, del
+16 aprile 2010, relativa a misure d’emergenza che si applicano
+alle partite di prodotti della pesca d’allevamento importati
+dall’Indonesia e destinati al consumo umano, versione della
 GU L 97 del 17.4.2010, pag. 17.
 Decisione 2010/381/UE della Commissione, dell’8 luglio 2010,
 relativa a misure urgenti da applicare alle partite di prodotti
