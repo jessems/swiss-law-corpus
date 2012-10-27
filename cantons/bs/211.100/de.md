@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.100"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/16396/de"
+version: "2012-10-28"
+source: "https://www.lexfind.ch/tolv/16398/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3807"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum ZGB
 
 Gesetz betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches 1)
-Vom 27. April 1911 (Stand 1. September 2012)
+Vom 27. April 1911 (Stand 28. Oktober 2012)
 Der Grosse Rat des Kantons Basel-Stadt
 hat zur Einführung des Schweizerischen Zivilgesetzbuches vom 10.
 Dezember 1907 2) unter Anschluss an dessen Anordnung und Reihenfolge
@@ -773,19 +773,20 @@ Ergänzungserlasse zum Bundeszivilrecht
 
 Kommt ein Elternteil seiner Unterhaltspflicht gegenüber seinem unmündigen Kind nicht nach, so werden diesem auf Gesuch des obhutberechtigten Elternteils unentgeltliche Inkassohilfe und Vorschüsse gewährt, wenn das Kind Wohnsitz im
 Kanton hat und es sich dauernd in der Schweiz aufhält.
-Vorschüsse werden auch gewährt, wenn die Höhe der Unterhaltsbeiträgenoch nicht gerichtlich oder vertraglich festgesetzt
-ist und der unterhaltspflichtige Elternteil unbekannt abwesend ist oder wenn der unterhaltspflichtige Elternteil nach
+Vorschüsse werden auch gewährt, wenn die Höhe der Unterhaltsbeiträgenoch nicht gerichtlich oder vertraglich festgesetzt ist und der unterhaltspflichtige Elternteil unbekannt abwesend ist oder wenn der unterhaltspflichtige Elternteil nach
 durchgeführtem Vaterschaftsprozess nicht festgestellt werden
 konnte, soweit eine entsprechende, vorsorgliche richterliche
 Verfügung vorliegt.
-Kommt ein geschiedener oder getrennt lebender Ehegatte seiner Unterhaltspflicht gegenüber dem anderen Ehegatten nicht
-nach, so wird diesem auf Gesuch unentgeltliche Inkassohilfe
-gewährt, wenn die unterhaltsberechtigte Person Wohnsitz im
-Kanton hat und sich dauernd in der Schweiz aufhält.
+Kommt ein geschiedener oder getrennt lebender Ehegatte
+seiner Unterhaltspflicht gegenüber dem anderen Ehegatten
+nicht nach, so wird diesem auf Gesuch unentgeltliche Inkassohilfe gewährt, wenn die unterhaltsberechtigte Person
+Wohnsitz im Kanton hat und sich dauernd in der Schweiz
+aufhält.
 Die Bevorschussung erfolgt bis zu einem durch Verordnung
 festzusetzenden Höchstbetrag.
 Vorschüsse werden nur ausgerichtet, sofern Einkommen und
-Vermögen des unterhaltsberechtigten Kindes, des obhutberechtigten Elternteils oder eines Stiefelternteils die durch Verordnung festzulegenden Beträge nicht übersteigt.
+Vermögen des unterhaltsberechtigten Kindes, des obhutberechtigten Elternteils oder eines Stiefelternteils die durch
+Verordnung festzulegenden Beträge nicht übersteigt.
 Die Vorschüsse werden unabhängig von der Einbringlichkeit
 der Forderung ausgerichtet.
 
@@ -817,18 +818,17 @@ Einführungsgesetz zum ZGB
 
 Inkassohilfe und Vorschüsse werden durch das vom Regierungsrat als zuständig bezeichnete Departement geleistet.
 2
-Betreut oder unterstützt die Sozialhilfe die in der Einwohnergemeinde Riehen oder Bettingen wohnhafte Familie des unterhaltsberechtigten Kindes oder dieses selber, werden die Inkassohilfe und Vorschüsse durch die zuständige Gemeindebehörde geleistet. Der Regierungsrat kann jedoch auch in diesen
-Fällen die Zuständigkeit gemäss Abs. 1 87) festlegen.
+Betreut oder unterstützt die Sozialhilfe die in der Einwohnergemeinde Riehen oder Bettingen wohnhafte Familie des unterhaltsberechtigten Kindes oder dieses selber, werden die
+Inkassohilfe und Vorschüsse durch die zuständige Gemeindebehörde geleistet. Der Regierungsrat kann jedoch auch in
+diesen Fällen die Zuständigkeit gemäss Abs. 1 87) festlegen.
 3
 Betreut oder unterstützt die Sozialhilfe die in der Stadt Basel
 wohnhafte Familie des unterhaltsberechtigten Kindes oder
 dieses selber, kann der Regierungsrat die Sozialhilfe für die
 Leistung der Inkassohilfe und Vorschüsse für zuständig erklären.
 4
-Der Regierungsrat kann im Kanton tätige private oder öffentlich-rechtliche Organisationen ermächtigen, Inkassohilfe und
-Vorschüsse zu gewähren. Die ermächtigten Organisationen
-stehen unter der Aufsicht des zuständigen Departements. In
-Beschwerdefällen ist es erste Instanz.
+Der Regierungsrat kann im Kanton tätige private oder öffentlich-rechtliche Organisationen ermächtigen, Inkassohilfe
+und Vorschüsse zu gewähren. Die ermächtigten Organisationen stehen unter der Aufsicht des zuständigen Departements. In Beschwerdefällen ist es erste Instanz.
 4
 4. Für Unterhaltsbeiträge, die vor dem 1. Januar 1996 bis zur Mündigkeit festgelegt worden sind, können dem bisher obhutberechtigten
 Elternteil bis zur Vollendung des 20. Altersjahres des Mündigen weiterhin unentgeltliche Inkassohilfe und Vorschüsse gewährt werden,
@@ -1311,16 +1311,16 @@ Fehlt einem Vermögen die nötige Verwaltung, so sind zur Anzeige
 der Sachlage an die Vormundschaftsbehörde verpflichtet:
 1.
 bei längerer Abwesenheit einer Person mit unbekanntem
-Aufenthalt sowie bei Unfähigkeit einer Person, die Verwaltung ihres Vermögens selbst zu besorgen oder einen Vertreter
-zu bestellen: der Ehegatte, die Eltern, die Nachkommen, die
-Geschwister dieser Person, sowie die Verwaltungs- und Gerichtsbehörden, die in ihrer Amtstätigkeit von der Sachlage
-Kenntnis erhalten;
+Aufenthalt sowie bei Unfähigkeit einer Person, die Verwaltung ihres Vermögens selbst zu besorgen oder einen Vertreter zu bestellen: der Ehegatte, die Eltern, die Nachkommen,
+die Geschwister dieser Person, sowie die Verwaltungs- und
+Gerichtsbehörden, die in ihrer Amtstätigkeit von der Sachlage Kenntnis erhalten;
 2.
-bei Ungewissheit der Erbfolge und zur Wahrung der Interessen des Kindes vor der Geburt: die in Ziff. 1 bezeichneten Behörden und Verwandten des Erblassers und des Kindes;
+bei Ungewissheit der Erbfolge und zur Wahrung der Interessen des Kindes vor der Geburt: die in Ziff. 1 bezeichneten
+Behörden und Verwandten des Erblassers und des Kindes;
 3.
-bei einer Körperschaft oder Stiftung, solange die ordentlichen
-Organe mangeln und nicht auf andere Weise für die Verwaltung gesorgt ist: die letzten Organspersonen sowie die in Ziff.
-1 bezeichneten Behörden;
+bei einer Körperschaft oder Stiftung, solange die ordentlichen Organe mangeln und nicht auf andere Weise für die
+Verwaltung gesorgt ist: die letzten Organspersonen sowie die
+in Ziff. 1 bezeichneten Behörden;
 4.
 bei öffentlicher Sammlung von Geldern für wohltätige oder
 andere dem öffentlichen Wohl dienende Zwecke, solange für
@@ -2681,7 +2681,8 @@ Einführungsgesetz zum ZGB
 
 8.
 
-Abgaben nach Überschreitung der Jahresfahrtenzahl unter einem Fahrtenmodell.
+Abgaben nach Überschreitung der Jahresfahrtenzahl unter
+einem Fahrtenmodell.
 2
 Die Grundlasten umfassen auch Verzugszinsen und Betreibungskosten. Sie gehen den im Grundbuch eingetragenen Belastungen vor.
 3
@@ -2892,7 +2893,8 @@ im Verordnungswege vorzuschreiben, dass die nicht im Privateigentum stehenden un
 dienenden Grundstücke ins Grundbuch aufgenommen werden;
 2
 besondere Vorschriften über die Eintragungen der dem
-kantonalen Rechte unterstellten dinglichen Rechte an Grundstücken aufzustellen.
+kantonalen Rechte unterstellten dinglichen Rechte an
+Grundstücken aufzustellen.
 
 25.II. Grundbuchorganisation
 § 205. 200)
@@ -3376,10 +3378,9 @@ oder einer seiner Substituten zuständig.
 Für die Beurkundung von Rechtsänderungen, die infolge Erbgangs
 eingetreten sind, ist auch der Vorsteher des Erbschaftsamtes zuständig, wenn das Erbschaftsamt die Erbschaft liquidiert oder geteilt hat.
 4
-Für die amtliche Beglaubigung von Unterschriften oder Handzeichen sind zuständig: Die Notare, die Staatskanzlei sowie die Gemeindekanzleien von Riehen und Bettingen; für die Unterschrift der
-Einwohner einer Landgemeinde des Kantons Basel-Stadt auch der
-Präsident dieser Einwohnergemeinde oder der Gemeindeschreiber;
-endlich für im Handelsregister eingetragene Personen auch der Handelsregisterführer oder dessen Substituten bezüglich der im Handelsregister eingetragenen Unterschriften. 240)
+Für die amtliche Beglaubigung von Unterschriften oder Handzeichen sind zuständig: Die Notare, das Justiz- und Sicherheitsdepartement sowie die Gemeindekanzleien von Riehen und Bettingen; für
+die Unterschrift der Einwohner einer Landgemeinde des Kantons Basel- Stadt auch der Präsident dieser Einwohnergemeinde oder der Gemeindeschreiber; endlich für im Handelsregister eingetragene Personen auch der Handelsregisterführer oder dessen Substituten bezüglich
+der im Handelsregister eingetragenen Unterschriften. 240)
 1
 
 § 231. 241)
@@ -3389,8 +3390,8 @@ endlich für im Handelsregister eingetragene Personen auch der Handelsregisterf�
 § 232. 242)
 § 233. 243)
 
-§ 230 Abs. 4 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1.
-2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
+§ 230 Abs. 4 in der Fassung des GRB vom 12. 9. 2012 (wirksam seit 28. 10.
+2012; Geschäftsnr. 12.0697).
 § 231 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
 242)
 § 232 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
