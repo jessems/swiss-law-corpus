@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "781.200"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/781.200/versions/979/show_as_json"
+version: "2012-10-29"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/781.200/versions/1617/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1384"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewäs
 
 (EG Umweltrecht, EG UWR)
 
-Vom 04.09.2007 (Stand 01.01.2011)
+Vom 04.09.2007 (Stand 29.10.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -323,6 +323,8 @@ beschliesst:
 
 <sup>2</sup> Kommt eine Busse über Fr. 2'000.– in Frage, erstattet die Behörde Strafanzeige bei der Staatsanwaltschaft für die Bezirke. \*
 
+<sup>3</sup> Kanton und Gemeinden haben in den Strafverfahren die Rechte einer Partei und können sich durch ihre Organe vertreten lassen. \*
+
 # 14. Übergangs- und Schlussbestimmungen
 
 ###### § 40 Ausführungsbestimmungen
@@ -339,7 +341,7 @@ beschliesst:
 
 ###### § 43 Kostenbeteiligung des Kantons gemäss § 9
 
-<sup>1</sup> Kantonsbeiträge gemäss § 9 an die Sanierung von belasteten Standorten, auf denen zu einem wesentlichen Teil Siedlungsabfälle abgelagert wurden, werden nur ausbezahlt, wenn die Sanierungsbedürftigkeit des Standortes bis zum Jahr 2010 abgeklärt oder die Sanierung spätestens 2012 in Angriff genommen wird.
+<sup>1</sup> Kantonsbeiträge an die Sanierung von belasteten Standorten, auf denen zu einem wesentlichen Teil Siedlungsabfälle abgelagert wurden, werden nur ausbezahlt, wenn die Sanierung spätestens 2017 in Angriff genommen wird. \*
 
 ###### § 44 Abwasserkataster gemäss § 22
 
@@ -381,6 +383,8 @@ Schmid
 |---|---|---|---|---|
 | 04.09.2007 | 01.09.2008 | Erlass | Erstfassung | 2008 S. 187 |
 | 16.03.2010 | 01.01.2011 | § 39 Abs. 2 | geändert | 2010/5-03 |
+| 13.02.2012 | 29.10.2012 | § 39 Abs. 3 | eingefügt | 2012/6-06 |
+| 13.02.2012 | 29.10.2012 | § 43 Abs. 1 | geändert | 2012/6-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -388,6 +392,8 @@ Schmid
 |---|---|---|---|---|
 | Erlass | 04.09.2007 | 01.09.2008 | Erstfassung | 2008 S. 187 |
 | § 39 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
+| § 39 Abs. 3 | 13.02.2012 | 29.10.2012 | eingefügt | 2012/6-06 |
+| § 43 Abs. 1 | 13.02.2012 | 29.10.2012 | geändert | 2012/6-06 |
 
 [^1]: SR 814.01
 [^2]: SR 814.20
