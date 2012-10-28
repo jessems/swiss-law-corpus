@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "781.211"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5126/de"
+version: "2012-10-29"
+source: "https://www.lexfind.ch/tolv/5128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1387"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Einführungsgesetz zur Bundesgesetzgebung über den
 Schutz von Umwelt und Gewässer (V EG UWR)
-Vom 14. Mai 2008 (Stand 1. Januar 2011)
+Vom 14. Mai 2008 (Stand 29. Oktober 2012)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 40 des Einführungsgesetzes zur Bundesgesetzgebung über den Schutz
@@ -398,35 +398,29 @@ Meldepflicht.
 3
 Die Fachstelle führt ein Verzeichnis der gemeldeten sowie der bewilligten Lageranlagen mit wassergefährdenden Flüssigkeiten.
 § 29
-Besondere Vorschriften im Spezialgebiet Hallwilersee
-Auf den landwirtschaftlichen Nutzflächen im Spezialgebiet Hallwilersee darf betriebsfremder Hof- und Recyclingdünger nur ausgebracht werden, wenn in der Nährstoffbilanz des Abnehmerbetriebs die folgenden Werte des Phosphorbedarfs nicht
-überschritten werden: 1) *
-a)
-Böden der Versorgungsklassen A, B und C: maximal 100 % des Phosphorbedarfs,
-b)
-Böden der Versorgungsklassen D und E: maximal 80 % des Phosphorbedarfs.
+Besondere Vorschriften im Spezialgebiet Hallwilersee-Sanierung *
+Innerhalb des Spezialgebiets Hallwilersee-Sanierung gilt für alle Parzellen, die zur
+düngbaren Fläche eines Landwirtschaftsbetriebs gehören, bezüglich der Berechnung
+der Nährstoffbilanz eine Phosphatbedarfsdeckung von maximal 100 Prozent. *
+a) * …
+b) * …
 2
-Die Bodenproben sind mindestens alle 5 Jahre zu erheben und zu analysieren. Die
-Analysen müssen durch ein vom Bundesamt für Landwirtschaft anerkanntes Labor
-nach anerkannten Methoden ausgeführt werden. 1) *
+Bei Betrieben mit düngbaren Flächen innerhalb und ausserhalb des Spezialgebiets
+wird eine Flächengewichtung bezüglich der Phosphatbedarfsdeckung vorgenommen. Bei wesentlichen Änderungen der düngbaren Fläche eines Betriebs muss die
+Phosphatbedarfsdeckung neu festgesetzt werden. *
 3
-Ausgenommen von den Bestimmungen in den Absätzen 1 und 2 sind Betriebe, bei
-denen 1) *
-a)
-sich das Betriebszentrum, aber weniger als ein Drittel der landwirtschaftlichen
-Nutzfläche innerhalb des Spezialgebiets befindet,
-b)
-sich das Betriebszentrum und mehr als die Hälfte der landwirtschaftlichen
-Nutzfläche ausserhalb des Spezialgebiets befindet.
+Die kantonale Fachstelle kann geringfügige oder durch die Vorschriften unverhältnismässig eingeschränkte Nutzungen von den Vorschriften gemäss den Absätzen 1
+und 2 befreien. *
+a) * …
+b) * …
 4
-Das Spezialgebiet Hallwilersee wird im kantonalen Richtplan festgesetzt. 1) *
+Die zuständigen Fachstellen des Kantons überwachen die Wirksamkeit der Massnahmen und stellen dem Regierungsrat gegebenenfalls Antrag auf Anpassung der
+besonderen Vorschriften im Spezialgebiet Hallwilersee-Sanierung. *
+5
+Das Spezialgebiet Hallwilersee-Sanierung wird im kantonalen Richtplan festgesetzt. *
 1
 
-1)
-
 8
-
-Inkrafttreten: 1. Januar 2011
 
 781.211
 6. Rohstoffe und Boden
@@ -722,7 +716,8 @@ Emissionsbegrenzung für Baustellen und Abbaustellen
 Für Baustellen sind die Emissionsbegrenzungen nach der entsprechenden Bundesrichtlinie verbindlich.
 2
 Bei bestehenden Abbaustellen sind die eingesetzten Maschinen und Geräte mit
-einer Leistung von mehr als 37 kW bezüglich Partikelemissionen bis zum 31. Dezember 2010 zu sanieren.
+einer Leistung von mehr als 37 kW bezüglich Partikelemissionen bis zum
+31. Dezember 2010 zu sanieren.
 3
 Für in Betrieb stehende Maschinen nach Absatz 2 mit Baujahr 1995 oder früher
 kann die Fachstelle auf Antrag Erleichterungen gewähren.
@@ -736,7 +731,8 @@ wenn Angebote für die Verwertung solcher Abfälle zur Verfügung stehen.
 
 § 53
 Sanierungsfristen für Feuerungsanlagen
-Für Anlagen, die nach den Änderungen vom 4. Juli 2007 der LRV sanierungspflichtig werden, gewährt die Behörde eine Sanierungsfrist von maximal fünf Jahren.
+Für Anlagen, die nach den Änderungen vom 4. Juli 2007 der LRV sanierungspflichtig werden, gewährt die Behörde eine Sanierungsfrist von maximal fünf
+Jahren.
 2
 Für Feuerungsanlagen, die gemäss § 30 Abs. 3 lit. b des Gesetzes der Aufsicht und
 Kontrolle durch die Gemeinde unterstehen, legt die Fachstelle die Sanierungsfristen
@@ -805,7 +801,8 @@ Das für die Anwendung der Vorschriften über den Umwelt- und den Gewässerschut
 Kantonale Fachstelle
 1
 Kantonale Fachstelle im Sinne des Bundesrechts ist die Abteilung für Umwelt des
-Departements Bau, Verkehr und Umwelt.
+Departements Bau, Verkehr und Umwelt, soweit Anhang 4 die Zuständigkeit nicht
+anders regelt. *
 § 59
 Aufgaben der Fachstelle
 Die Fachstelle nimmt beim Vollzug des Umweltrechts Aufgaben der Koordination,
@@ -850,17 +847,19 @@ Der Entscheid des zuständigen Departements kann beim Verwaltungsgericht angefoc
 Bemessung der Sicherheitsleistung
 Die Höhe der Sicherheitsleistung richtet sich nach den Kosten für die Behebung
 eines möglichen Schadenereignisses sowie für die Finanzierung allfälliger Entsorgungskosten oder einer Ersatzvornahme.
-2
-Die Sicherheitsleistung kann mit Rückstellungen, einer Bankgarantie oder einer
-entsprechenden Versicherung erbracht werden.
+
 1
 
 16
 
 781.211
+2
+
+Die Sicherheitsleistung kann mit Rückstellungen, einer Bankgarantie oder einer
+entsprechenden Versicherung erbracht werden.
+
 § 64
 UVP im Nutzungsplanverfahren
-1
 Wird für die nachfolgend aufgeführten UVP-pflichtigen Vorhaben eine Nutzungsoder Sondernutzungsplanung durchgeführt, ist die UVP bereits auf dieser Stufe vorzunehmen:
 a)
 Abbauvorhaben für Rohmaterialien wie Sand, Kies, Mergel, Ton,
@@ -875,6 +874,7 @@ Ist die vollständige Prüfung in der Nutzungsplanung nicht möglich, ist auf de
 Stufe des Baubewilligungsverfahrens die Umweltverträglichkeit nur noch für jene
 Punkte zu prüfen, welche in der Nutzungsplanung noch nicht vollständig geprüft
 werden konnten.
+1
 
 12. Übergangs- und Schlussbestimmungen
 § 65
@@ -931,6 +931,17 @@ Beschluss
 08.04.2009
 08.04.2009
 08.04.2009
+22.08.2012
+22.08.2012
+22.08.2012
+22.08.2012
+22.08.2012
+22.08.2012
+22.08.2012
+22.08.2012
+22.08.2012
+22.08.2012
+22.08.2012
 
 Inkrafttreten
 01.07.2009
@@ -938,6 +949,17 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+29.10.2012
+29.10.2012
+29.10.2012
+29.10.2012
+29.10.2012
+29.10.2012
+29.10.2012
+29.10.2012
+29.10.2012
+29.10.2012
+29.10.2012
 
 Element
 § 8 Abs. 3
@@ -945,12 +967,34 @@ Element
 § 29 Abs. 2
 § 29 Abs. 3
 § 29 Abs. 4
+§ 29
+§ 29 Abs. 1
+§ 29 Abs. 1, lit. a)
+§ 29 Abs. 1, lit. b)
+§ 29 Abs. 2
+§ 29 Abs. 3
+§ 29 Abs. 3, lit. a)
+§ 29 Abs. 3, lit. b)
+§ 29 Abs. 4
+§ 29 Abs. 5
+§ 58 Abs. 1
 
 Änderung
 aufgehoben
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
 geändert
 
 AGS Fundstelle
@@ -959,6 +1003,17 @@ AGS 2008 S. 256
 AGS 2008 S. 256
 AGS 2008 S. 256
 AGS 2008 S. 256
+AGS 2012/6-11
+AGS 2012/6-11
+AGS 2012/6-11
+AGS 2012/6-11
+AGS 2012/6-11
+AGS 2012/6-11
+AGS 2012/6-11
+AGS 2012/6-11
+AGS 2012/6-11
+AGS 2012/6-11
+AGS 2012/6-11
 
 19
 
@@ -967,40 +1022,95 @@ AGS 2008 S. 256
 Änderungstabelle - Nach Paragraph
 Element
 § 8 Abs. 3
+§ 29
 § 29 Abs. 1
+§ 29 Abs. 1
+§ 29 Abs. 1, lit. a)
+§ 29 Abs. 1, lit. b)
+§ 29 Abs. 2
 § 29 Abs. 2
 § 29 Abs. 3
+§ 29 Abs. 3
+§ 29 Abs. 3, lit. a)
+§ 29 Abs. 3, lit. b)
 § 29 Abs. 4
+§ 29 Abs. 4
+§ 29 Abs. 5
+§ 58 Abs. 1
 
 20
 
 Beschluss
 08.04.2009
+22.08.2012
 08.04.2009
+22.08.2012
+22.08.2012
+22.08.2012
 08.04.2009
+22.08.2012
 08.04.2009
+22.08.2012
+22.08.2012
+22.08.2012
 08.04.2009
+22.08.2012
+22.08.2012
+22.08.2012
 
 Inkrafttreten
 01.07.2009
+29.10.2012
 01.01.2011
+29.10.2012
+29.10.2012
+29.10.2012
 01.01.2011
+29.10.2012
 01.01.2011
+29.10.2012
+29.10.2012
+29.10.2012
 01.01.2011
+29.10.2012
+29.10.2012
+29.10.2012
 
 Änderung
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
 
 AGS Fundstelle
 AGS 2009 S. 137
+AGS 2012/6-11
 AGS 2008 S. 256
+AGS 2012/6-11
+AGS 2012/6-11
+AGS 2012/6-11
 AGS 2008 S. 256
+AGS 2012/6-11
 AGS 2008 S. 256
+AGS 2012/6-11
+AGS 2012/6-11
+AGS 2012/6-11
 AGS 2008 S. 256
+AGS 2012/6-11
+AGS 2012/6-11
+AGS 2012/6-11
 
 781.211
 
@@ -1240,3 +1350,78 @@ Als Gebiet mit übermässigen Immissionen von Ozon gilt das ganze Kantonsgebiet.
 2
 
 Anhang 3
+
+781.211
+Anhang 4 1 (Stand 29. Oktober 2012)
+
+1
+
+2
+3
+4
+5
+6
+7
+
+Fachbereich (Bundesverordnung)
+
+Zuständige Fachstelle
+
+1. Verordnung über den Schutz vor
+Störfällen (Störfallverordnung,
+StFV) vom 27. Februar 1991 2
+
+Amt für Verbraucherschutz,
+Departement Gesundheit und Soziales
+
+2. Gewässerschutzverordnung
+(GSchV) vom 28. Oktober 1998 3
+6. und 7. Kapitel
+
+Abteilung Landschaft und Gewässer,
+Departement Bau, Verkehr und Umwelt
+
+3. Verordnung über
+Getränkeverpackungen (VGV) vom
+5. Juli 2000 4
+
+Amt für Verbraucherschutz,
+Departement Gesundheit und Soziales
+
+4. Verordnung zur Reduktion von
+Risiken beim Umgang mit
+bestimmten besonders gefährlichen
+Stoffen, Zubereitungen und
+Gegenständen (ChemikalienRisikoreduktions-Verordnung,
+ChemRRV) vom 18. Mai 2005 5
+
+Amt für Verbraucherschutz,
+Departement Gesundheit und Soziales
+
+5. Verordnung über den Umgang mit
+Organismen in der Umwelt
+(Freisetzungsverordnung, FrSV)
+vom 10. September 2008 6
+
+Amt für Verbraucherschutz,
+Departement Gesundheit und Soziales
+
+6. Verordnung über den Umgang mit
+Organismen in geschlossenen
+Systemen
+(Einschliessungsverordnung, ESV)
+vom 9. Mai 2012 7
+
+Amt für Verbraucherschutz,
+Departement Gesundheit und Soziales
+
+Anhang 4 zur Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den
+Schutz von Umwelt und Gewässer (V EG UWR) vom 14. Mai 2008 (SAR 781.211)
+SR 814.012
+SR 814.201
+SR 814.621
+SR 814.81
+SR 814.911
+SR 814.912
+
+1
