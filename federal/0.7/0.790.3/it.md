@@ -4,8 +4,8 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Convenzione del 12 novembre 1974 sull'immatricolazione degli oggetti lanciati nello spazio extra-atmosferico"
 lang: "it"
-version: "2012-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20120404/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20120404-it-pdf-a.pdf"
+version: "2012-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20121031/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20121031-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 5 dicembre 19772
 Ratificata con strumento depositato dalla Svizzera il 15 febbraio 1978
 Entrata in vigore per la Svizzera il 15 febbraio 1978
 
-(Stato 4 aprile 2012)
+(Stato 31 ottobre 2012)
 
 Gli Stati partecipi della presente Convenzione,
 Riconoscendo che è interesse comune dell’umanità favorire l’esplorazione e l’impiego dello spazio extra-atmosferico per scopi pacifici,
@@ -249,7 +249,7 @@ hanno firmato la presente Convenzione, aperta alla firma in Nuova York il quatto
 
 Diritto spaziale
 
-Campo d'applicazione il 4 aprile 20126
+Campo d'applicazione il 31 ottobre 20126
 Stati partecipanti
 
 Ratifica
@@ -260,6 +260,7 @@ successione (S)
 Agenzia Spaziale Europea (ESA)
 Algeria
 Antigua e Barbuda
+Arabia Saudita
 Argentina
 Australia
 Austria
@@ -291,14 +292,14 @@ Kazakstan
 Libano
 Libia
 Liechtenstein
+Marocco
 Messico
 Mongolia
-Montenegro
-Niger
 
 2 gennaio
 9 marzo
 13 dicembre
+18 luglio
 5 maggio
 11 marzo
 6 marzo
@@ -330,10 +331,9 @@ Niger
 12 aprile
 8 gennaio
 26 febbraio
+19 settembre
 1° marzo
 10 aprile
-23 ottobre
-22 dicembre
 
 6
 
@@ -344,6 +344,7 @@ Entrata in vigore
 1979
 2007 A
 1988 S
+2012 A
 1993
 1986 A
 1980
@@ -375,16 +376,17 @@ Entrata in vigore
 2006 A
 2010 A
 1999 A
+2012 A
 1977
 1985
-2006 S
-1976
 
 2 gennaio
 1979
 9 marzo
 2007
 1° novembre 1981
+18 luglio
+2012
 5 maggio
 1993
 11 marzo
@@ -439,16 +441,16 @@ Entrata in vigore
 2010
 26 febbraio
 1999
+19 settembre 2012
 1° marzo
 1977
 10 aprile
 1985
-3 giugno
-2006
-22 dicembre 1976
 
-RU 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115, 2007 5197 e
-2012 2007. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 1978 240, 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115,
+2007 5197, 2012 2027 e 6037.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.790.3
 
@@ -461,6 +463,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Montenegro
+Niger
 Nigeria
 Norvegia
 Paesi Bassib
@@ -492,28 +496,36 @@ Ucraina
 Ungheria
 Uruguay
 
+23 ottobre
+22 dicembre
 6 luglio
 28 giugno
 
+2006 S
+1976
 2009 A
 1995 A
 
+3 giugno
+22 dicembre
 6 luglio
 28 giugno
 
+2006
+1976
 2009
 1995
 
-24 dicembre
+26 gennaio
 26 gennaio
 
-1985
+1981
 1981
 
-1° gennaio
+26 gennaio
 26 gennaio
 
-1986
+1981
 1981
 
 26 gennaio
@@ -629,8 +641,7 @@ Riserve e dichiarazioni.
 Obiezioni.
 Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi originali
 possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 30 mar. 1978 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.

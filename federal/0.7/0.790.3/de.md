@@ -4,8 +4,8 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Übereinkommen vom 12. November 1974 über die Registrierung von in den Weltraum gestarteten Gegenständen"
 lang: "de"
-version: "2012-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20120404/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20120404-de-pdf-a.pdf"
+version: "2012-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20121031/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20121031-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Dezember 19772
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Februar 1978
 In Kraft getreten für die Schweiz am 15. Februar 1978
 
-(Stand am 4. April 2012)
+(Stand am 31. Oktober 2012)
 
 Die Vertragsstaaten,
 In Anerkennung des gemeinsamen Interesses der gesamten Menschheit an der Förderung der Erforschung und Nutzung des Weltraums zu friedlichen Zwecken,
@@ -245,13 +245,12 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 
 Weltraumrecht
 
-Geltungsbereich am 4. April 20128
+Geltungsbereich am 31. Oktober 20128
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -286,11 +285,10 @@ Kuba
 Libanon
 Libyen
 Liechtenstein
+Marokko
 Mexiko
 Mongolei
 Montenegro
-Niederlandeb
-Aruba
 
 9. März
 2007 B
@@ -377,6 +375,7 @@ Aruba
 2010 B
 26. Februar
 1999 B
+19. September 2012 B
 1. März
 1977
 10. April
@@ -413,6 +412,7 @@ Aruba
 2010
 26. Februar
 1999
+19. September 2012
 1. März
 1977
 10. April
@@ -420,20 +420,13 @@ Aruba
 3. Juni
 2006
 
-24. Dezember 1985
-
-1. Januar
-
 8
 
 6
 
-1986
-
-AS 1978 245, 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115,
-2007 5197 und 2012 2027. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA
-www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1978 240, 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115,
+2007 5197, 2012 2027 6037. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.790.3
 
@@ -441,14 +434,11 @@ Registrierung von in den Weltraum gestarteten Gegenständen
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
+Niederlandeb
+Aruba
 Curaçao
 Karibische Gebiete (Bonaire,
-Sint Eustatius und Saba
+Sint Eustatius und Saba)
 Sint Maarten
 Niger
 Nigeria
@@ -458,6 +448,7 @@ Pakistan
 Peru
 Polen
 Russland
+Saudi-Arabien
 Schweden
 Schweiz
 Serbien
@@ -478,23 +469,23 @@ Anguilla
 Gebiete unter territorialer
 Souveränität des Vereinigten
 Königreichs
-Zypern**
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
 
 26. Januar
-
-*
-**
-
-a
-
-b
+26. Januar
 
 Inkrafttreten
 
 1981
+1981
 
 26. Januar
+26. Januar
 
+1981
 1981
 
 26. Januar
@@ -515,6 +506,8 @@ Inkrafttreten
 22. November 1978
 13. Januar
 1978
+18. Juli
+2012 B
 9. Juni
 1976
 15. Februar
@@ -563,6 +556,8 @@ Inkrafttreten
 22. November 1978
 13. Januar
 1978
+18. Juli
+2012
 15. September 1976
 15. Februar
 1978
@@ -593,31 +588,52 @@ Inkrafttreten
 1978
 
 30. März
-6. Juli
 
 30. März
-6. Juli
 
 1978
-1978 B
 
 1978
-1978
-
-Vorbehalte und Erklärungen
-Einwendungen
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die Originaltexte können unter: www.untreaty.un.org/ eingesehen oder bei der DV/EDA,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
-Vom 30. März 1978 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong.
-Für das Königreich in Europa.
 
 7
 
 0.790.3
 
+Weltraumrecht
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zypern**
+
+6. Juli
+
+*
+**
+
+a
+
+b
+
 8
 
-Weltraumrecht
+Inkrafttreten
+
+1978 B
+
+6. Juli
+
+1978
+
+Vorbehalte und Erklärungen
+Einwendungen
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die Originaltexte können unter: http://treaties.un.org/ eingesehen oder bei der DV/EDA,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
+Vom 30. März 1978 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong.
+Für das Königreich in Europa.

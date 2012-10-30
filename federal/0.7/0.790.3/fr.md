@@ -4,8 +4,8 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Convention du 12 novembre 1974 sur l'immatriculation des objets lancés dans l'espace extra-atmosphérique"
 lang: "fr"
-version: "2012-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20120404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20120404-fr-pdf-a.pdf"
+version: "2012-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20121031/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20121031-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 5 décembre 19771
 Instrument de ratification déposé par la Suisse le 15 février 1978
 Entrée en vigueur pour la Suisse le 15 février 1978
 
-(Etat le 4 avril 2012)
+(Etat le 31 octobre 2012)
 
 Les Etats parties à la présente Convention,
 Reconnaissant qu’il est de l’intérêt commun de l’humanité tout entière de favoriser
@@ -260,7 +260,7 @@ Suivent les signatures
 
 Droit spatial
 
-Champ d'application le 4 avril 20125
+Champ d’application le 31 octobre 20125
 Etats parties
 
 Ratification
@@ -273,6 +273,7 @@ Agence spatiale européenne (ASE)
 Algérie
 Allemagne
 Antigua-et-Barbuda
+Arabie Saoudite
 Argentine
 Australie
 Autriche
@@ -298,20 +299,13 @@ France
 Grèce
 Hongrie
 Inde
-Indonésie
-Italie
-Japon
-Kazakhstan
-Liban
-Libye
-Liechtenstein
-Mexique
 
 27 janvier
 2 janvier
 9 mars
 16 octobre
 13 décembre
+18 juillet
 5 mai
 11 mars
 6 mars
@@ -337,14 +331,6 @@ Mexique
 27 mai
 26 octobre
 18 janvier
-16 juillet
-8 décembre
-20 juin
-11 janvier
-12 avril
-8 janvier
-26 février
-1er mars
 
 5
 
@@ -357,6 +343,7 @@ Entrée en vigueur
 2007 A
 1979
 1988 S
+2012 A
 1993
 1986 A
 1980
@@ -382,14 +369,6 @@ Entrée en vigueur
 2003
 1977
 1982 A
-1997 A
-2005 A
-1983 A
-2001 A
-2006 A
-2010 A
-1999 A
-1977
 
 27 janvier
 2012
@@ -400,6 +379,8 @@ Entrée en vigueur
 16 octobre
 1979
 1er novembre 1981
+18 juillet
+2012
 5 mai
 1993
 11 mars
@@ -442,25 +423,11 @@ Entrée en vigueur
 1977
 18 janvier
 1982
-16 juillet
-1997
-8 décembre 2005
-20 juin
-1983
-11 janvier
-2001
-12 avril
-2006
-8 janvier
-2010
-26 février
-1999
-1er mars
-1977
 
 RO 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115, 2007 5197 et
-2012 2027. Une version du champ d’application mise à jour est publiée sur le site web du
-DFAE (www.dfae.admin.ch/traites).
+2012 2027 6037.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.790.3
 
@@ -473,6 +440,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Indonésie
+Italie
+Japon
+Kazakhstan
+Liban
+Libye
+Liechtenstein
+Maroc
+Mexique
 Mongolie
 Monténégro
 Niger
@@ -502,9 +480,16 @@ Slovaquie
 Suède
 Suisse
 Turquie*
-Ukraine
-Uruguay
 
+16 juillet
+8 décembre
+20 juin
+11 janvier
+12 avril
+8 janvier
+26 février
+19 septembre
+1er mars
 10 avril
 23 octobre
 22 décembre
@@ -513,9 +498,18 @@ Uruguay
 27 février
 26 janvier
 26 janvier
-24 décembre
+26 janvier
 26 janvier
 
+1997 A
+2005 A
+1983 A
+2001 A
+2006 A
+2010 A
+1999 A
+2012 A
+1977
 1985
 2006 S
 1976
@@ -524,9 +518,18 @@ Uruguay
 1986
 1981 A
 1981
-1985
+1981
 1981
 
+16 juillet
+8 décembre
+20 juin
+11 janvier
+12 avril
+8 janvier
+26 février
+19 septembre
+1er mars
 10 avril
 3 juin
 22 décembre
@@ -535,9 +538,18 @@ Uruguay
 27 février
 26 janvier
 26 janvier
-1er janvier
+26 janvier
 26 janvier
 
+1997
+2005
+1983
+2001
+2006
+2010
+1999
+2012
+1977
 1985
 2006
 1976
@@ -546,7 +558,7 @@ Uruguay
 1986
 1981
 1981
-1986
+1981
 1981
 
 26 janvier
@@ -594,8 +606,6 @@ Uruguay
 9 juin
 15 février
 21 juin
-14 septembre
-18 août
 
 1978
 1978
@@ -606,8 +616,6 @@ Uruguay
 1976
 1978
 2006 A
-1977
-1977 A
 
 30 mars
 13 janvier
@@ -618,8 +626,6 @@ Uruguay
 15 septembre
 15 février
 21 juin
-14 septembre
-18 août
 
 1978
 1978
@@ -630,7 +636,31 @@ Uruguay
 1976
 1978
 2006
-1977
+
+7
+
+0.790.3
+
+Droit spatial
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Ukraine
+Uruguay
+
+14 septembre 1977
+18 août
+1977 A
+
+14 septembre 1977
+18 août
 1977
 
 *
@@ -640,12 +670,12 @@ a
 
 b
 
-Entrée en vigueur
+8
 
 Réserves et déclarations
 Objections
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes originaux
-peuvent être consultés sous: www.untreaty.un.org/ ou obtenus à la DDIP/DFAE, Section
+peuvent être consultés sous: http://treaties.un.org/ ou obtenus à la DDIP/DFAE, Section
 des traités internationaux, 3003 Berne.
 Du 30 mars 1978 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
@@ -653,5 +683,3 @@ Hong Kong est devenue une Région administrative spéciale (RAS) de la Républiq
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997
 Pour le Royaume en Europe
-
-7
