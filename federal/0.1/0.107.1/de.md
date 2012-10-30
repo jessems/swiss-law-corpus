@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2012-01-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20120104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20120104-de-pdf-a.pdf"
+version: "2012-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20121031/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20121031-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 4. Januar 2012)
+(Stand am 31. Oktober 2012)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
@@ -289,7 +289,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 4. Januar 20128
+Geltungsbereich am 31. Oktober 20128
 Vertragsstaaten
 
 Ratifikation
@@ -311,7 +311,7 @@ Australien*
 Bahrain*
 Bangladesch*
 Belarus*
-Belgien* a
+Belgien*
 Belize*
 Benin*
 Bolivien*
@@ -327,6 +327,7 @@ China*
 Hongkong
 Macau
 Costa Rica*
+Côte d’Ivoire*
 Dänemark*
 Färöer
 Grönland
@@ -335,7 +336,6 @@ Dominica*
 Dschibuti*
 Ecuador*
 El Salvador*
-Eritrea*
 
 24. September 2003 B
 6. Februar
@@ -385,6 +385,8 @@ Eritrea*
 2008
 24. Januar
 2003
+12. März
+2012 B
 27. August
 2002
 23. Oktober
@@ -399,8 +401,6 @@ Eritrea*
 2004
 18. April
 2002
-16. Februar
-2005 B
 
 24. Oktober
 2003
@@ -457,6 +457,8 @@ Eritrea*
 2008
 24. Februar
 2003
+12. April
+2012
 27. September 2002
 23. November 2004
 23. November 2004
@@ -470,16 +472,13 @@ Eritrea*
 2004
 18. Mai
 2002
-16. März
-2005
 
 8
 
 8
 
 AS 2002 3585, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291, 2010 4523 und 2012 405. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2009 1291, 2010 4523, 2012 405 und 2012 6031. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.107.1
 
@@ -494,16 +493,19 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Eritrea*
 Finnland* **
 Frankreich*
 Gabun*
 Georgien*
+Grenada*
 Griechenland*
 Guatemala*
 Guyana*
 Heiliger Stuhl*
 Honduras*
 Indien*
+Indonesien*
 Irak*
 Irland*
 Island*
@@ -534,10 +536,9 @@ Libyen*
 Liechtenstein*
 Litauen*
 Luxemburg*
-Madagaskar*
-Malawi*
-Malediven*
 
+16. Februar
+2005 B
 10. April
 2002
 5. Februar
@@ -545,6 +546,8 @@ Malediven*
 21. September 2010
 3. August
 2010 B
+6. Februar
+2012 B
 22. Oktober
 2003
 9. Mai
@@ -556,6 +559,7 @@ Malediven*
 14. August
 2002 B
 30. November 2005
+24. September 2012
 24. Juni
 2008 B
 18. November 2002
@@ -608,10 +612,9 @@ Malediven*
 2003
 4. August
 2004
-22. September 2004
-21. September 2010
-29. Dezember 2004
 
+16. März
+2005
 10. Mai
 2002
 5. März
@@ -619,6 +622,8 @@ Malediven*
 21. Oktober
 2010
 3. September 2010
+6. März
+2012
 22. November 2003
 9. Juni
 2002
@@ -627,6 +632,8 @@ Malediven*
 2002
 14. September 2002
 30. Dezember 2005
+24. Oktober
+2012
 24. Juli
 2008
 18. Dezember 2002
@@ -680,12 +687,6 @@ Malediven*
 20. März
 2003
 4. September 2004
-22. Oktober
-2004
-21. Oktober
-2010
-29. Januar
-2005
 9
 
 0.107.1
@@ -700,6 +701,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Madagaskar*
+Malawi*
+Malaysia*
+Malediven*
 Mali*
 Malta*
 Marokko*
@@ -716,6 +721,8 @@ Nepal*
 Neuseeland* b
 Nicaragua*
 Niederlande*
+Niger*
+Nigeria*
 Norwegen* **
 Oman*
 Österreich*
@@ -737,13 +744,12 @@ Serbien*
 Seychellen*
 Sierra Leone*
 Singapur*
-Slowakei*
-Slowenien*
-Spanien* **
-Sri Lanka*
-St. Vincent und die Grenadinen*
-Sudan*
 
+22. September 2004
+21. September 2010
+12. April
+2012 B
+29. Dezember 2004
 16. Mai
 2002
 9. Mai
@@ -773,6 +779,9 @@ Sudan*
 17. März
 2005 B
 24. September 2009
+13. März
+2012 B
+25. September 2012
 23. September 2003
 17. September 2004 B
 1. Februar
@@ -808,17 +817,15 @@ Sudan*
 15. Mai
 2002
 11. Dezember 2008
-7. Juli
-2006
-23. September 2004
-8. März
-2002
-8. September 2000
-29. März
-2011 B
-26. Juli
-2005
 
+22. Oktober
+2004
+21. Oktober
+2010
+12. Mai
+2012
+29. Januar
+2005
 16. Juni
 2002
 9. Juni
@@ -849,6 +856,10 @@ Sudan*
 2005
 24. Oktober
 2009
+13. April
+2012
+25. Oktober
+2012
 23. Oktober
 2003
 17. Oktober
@@ -884,22 +895,10 @@ Sudan*
 28. Februar
 2003
 10. September 2010
-5. Juni
+15. Juni
 2002
 11. Januar
 2009
-7. August
-2006
-23. Oktober
-2004
-8. April
-2002
-12. Februar
-2002
-29. April
-2011
-26. August
-2005
 
 10
 
@@ -916,7 +915,14 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Slowakei*
+Slowenien*
+Spanien* **
+Sri Lanka*
+St. Vincent und die Grenadinen*
+Sudan*
 Südafrika*
+Swasiland*
 Syrien*
 Tadschikistan*
 Tansania*
@@ -940,7 +946,18 @@ Vereinigtes Königreich* **
 Vietnam*
 Zypern* **
 
+7. Juli
+2006
+23. September 2004
+8. März
+2002
+8. September 2000
+29. März
+2011 B
+26. Juli
+2005
 24. September 2009
+24. September 2012 B
 17. Oktober
 2003 B
 5. August
@@ -977,8 +994,22 @@ Zypern* **
 2. Juli
 2010
 
+7. August
+2006
+23. Oktober
+2004
+8. April
+2002
+12. Februar
+2002
+29. April
+2011
+26. August
+2005
 24. Oktober
 2009
+24. Oktober
+2012
 17. November 2003
 5. September 2002
 11. Dezember 2004
@@ -1030,20 +1061,12 @@ Einwendungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet
 gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige
 Gemeinschaft.
 Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung
 beim Depositar eine diesbezügliche Erklärung hinterlegt hat.
-
-Vorbehalte und Erklärungen
-Schweiz9
-Die schweizerische Regierung erklärt in Übereinstimmung mit Art. 3 Abs. 2 des
-Fakultativprotokolls, dass das Mindestalter für die Rekrutierung von Freiwilligen in
-9
-
-Art. 1 Abs. 3 des BB vom 12. Juni 2002 (AS 2002 3578)
 
 11
 
@@ -1051,7 +1074,15 @@ Art. 1 Abs. 3 des BB vom 12. Juni 2002 (AS 2002 3578)
 
 Menschenrechte und Grundfreiheiten
 
+Vorbehalte und Erklärungen
+Schweiz9
+Die schweizerische Regierung erklärt in Übereinstimmung mit Art. 3 Abs. 2 des
+Fakultativprotokolls, dass das Mindestalter für die Rekrutierung von Freiwilligen in
 ihre nationalen Streitkräfte 18 Jahre beträgt. Die schweizerische Rechtsordnung
 sieht dieses Alter vor.
 
+9
+
 12
+
+Art. 1 Abs. 3 des BB vom 12. Juni 2002 (AS 2002 3578)

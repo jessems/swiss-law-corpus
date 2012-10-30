@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés"
 lang: "fr"
-version: "2012-01-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20120104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20120104-fr-pdf-a.pdf"
+version: "2012-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20121031/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20121031-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 12 juin 20021
 Instrument de ratification déposé par la Suisse le 26 juin 2002
 Entré en vigueur pour la Suisse le 26 juillet 2002
 
-(Etat le 4 janvier 2012)
+(Etat le 31 octobre 2012)
 
 Les Etats Parties au présent Protocole,
 encouragés par l’appui considérable recueilli par la Convention relative aux droits de
@@ -273,7 +273,7 @@ tous les Etats qui ont signé la Convention.
 Implication d’enfants dans les conflits armés.
 Prot. facultatif à la conv. relative aux droits de l’enfant
 
-Champ d'application le 4 janvier 20126
+Champ d'application le 31 octobre 20126
 Etats parties
 
 Ratification
@@ -317,7 +317,6 @@ Chine*
 Hong Kong
 Macao
 Chypre* **
-Colombie*
 
 24 septembre
 24 septembre
@@ -355,7 +354,6 @@ Colombie*
 20 février
 20 février
 2 juillet
-25 mai
 
 6
 
@@ -397,7 +395,6 @@ Entrée en vigueur
 2008
 2008
 2010
-2005
 
 24 octobre
 24 octobre
@@ -435,7 +432,6 @@ Entrée en vigueur
 20 mars
 20 mars
 2 août
-25 juin
 
 2003
 2009
@@ -473,11 +469,11 @@ Entrée en vigueur
 2008
 2008
 2010
-2005
 
 RO 2002 3585, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291, 2010 4523 et 2012 405. Une version du champ d’application mise à jour est
-publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+2009 1291, 2010 4523, 2012 405 6031.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 7
 
@@ -492,10 +488,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Colombie*
 Congo (Brazzaville)*
 Congo (Kinshasa)*
 Corée (Sud)*
 Costa Rica*
+Côte d’Ivoire*
 Croatie*
 Cuba*
 Danemark*
@@ -514,11 +512,13 @@ France*
 Gabon*
 Géorgie*
 Grèce*
+Grenade*
 Guatemala*
 Guyana*
 Honduras*
 Hongrie* **
 Inde*
+Indonésie*
 Iraq*
 Irlande*
 Islande*
@@ -531,15 +531,13 @@ Kazakhstan*
 Kenya*
 Kirghizistan*
 Koweït*
-Laos*
-Lesotho*
-Lettonie*
-Libye*
 
+25 mai
 24 septembre
 11 novembre
 24 septembre
 24 janvier
+12 mars
 1er novembre
 9 février
 27 août
@@ -558,11 +556,13 @@ Libye*
 21 septembre
 3 août
 22 octobre
+6 février
 9 mai
 11 août
 14 août
 24 février
 30 novembre
+24 septembre
 24 juin
 18 novembre
 1er octobre
@@ -575,19 +575,17 @@ Libye*
 28 janvier
 13 août
 26 août
-20 septembre
-24 septembre
-19 décembre
-29 octobre
 
 8
 
 Entrée en vigueur
 
+2005
 2010 A
 2001
 2004
 2003
+2012 A
 2002
 2007
 2002
@@ -606,11 +604,13 @@ Entrée en vigueur
 2010
 2010 A
 2003
+2012 A
 2002
 2010 A
 2002 A
 2010
 2005
+2012
 2008 A
 2002
 2001
@@ -623,15 +623,13 @@ Entrée en vigueur
 2002
 2003 A
 2004 A
-2006 A
-2003
-2005
-2004 A
 
+25 juin
 24 octobre
 12 février
 24 octobre
 24 février
+12 avril
 1er décembre
 9 mars
 27 septembre
@@ -650,11 +648,13 @@ Entrée en vigueur
 21 octobre
 3 septembre
 22 novembre
+6 mars
 9 juin
 11 septembre
 14 septembre
 24 mars
 30 décembre
+24 octobre
 24 juillet
 18 décembre
 12 février
@@ -667,15 +667,13 @@ Entrée en vigueur
 12 février
 13 septembre
 26 septembre
-20 octobre
-24 octobre
-19 janvier
-28 novembre
 
+2005
 2010
 2002
 2004
 2003
+2012
 2002
 2007
 2002
@@ -694,11 +692,13 @@ Entrée en vigueur
 2010
 2010
 2003
+2012
 2002
 2010
 2002
 2010
 2005
+2012
 2008
 2002
 2002
@@ -710,10 +710,6 @@ Entrée en vigueur
 2003
 2002
 2003
-2004
-2006
-2003
-2006
 2004
 
 0.107.1
@@ -728,11 +724,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Laos*
+Lesotho*
+Lettonie*
+Libye*
 Liechtenstein*
 Lituanie*
 Luxembourg*
 Macédoine*
 Madagascar*
+Malaisie*
 Maldives*
 Mali*
 Malte*
@@ -747,6 +748,8 @@ Mozambique*
 Namibie*
 Népal*
 Nicaragua*
+Niger*
+Nigéria*
 Norvège* **
 Nouvelle-Zélande* b
 Oman*
@@ -764,19 +767,17 @@ République tchèque*
 Roumanie*
 Royaume-Uni* **
 Russie*
-Rwanda*
-Saint-Marin*
-Saint-Siège*
-Saint-Vincent-et-les Grenadines*
-Sénégal*
-Serbie*
-Seychelles*
 
+20 septembre
+24 septembre
+19 décembre
+29 octobre
 4 février
 20 février
 4 août
 12 janvier
 22 septembre
+12 avril
 29 décembre
 16 mai
 9 mai
@@ -791,6 +792,8 @@ Seychelles*
 16 avril
 3 janvier
 17 mars
+13 mars
+25 septembre
 23 septembre
 12 novembre
 17 septembre
@@ -808,21 +811,19 @@ Seychelles*
 10 novembre
 24 juin
 24 septembre
-23 avril
-26 septembre
-24 octobre
-29 mars
-3 mars
-31 janvier
-10 août
 
 Entrée en vigueur
 
+2006 A
+2003
+2005
+2004 A
 2005
 2003
 2004
 2004
 2004
+2012 A
 2004
 2002
 2002
@@ -837,6 +838,8 @@ Entrée en vigueur
 2002
 2007
 2005 A
+2012 A
+2012
 2003
 2001
 2004 A
@@ -854,19 +857,17 @@ Entrée en vigueur
 2001
 2003
 2008
-2002 A
-2011
-2001
-2011 A
-2004
-2003
-2010
 
+20 octobre
+24 octobre
+19 janvier
+28 novembre
 4 mars
 20 mars
 4 septembre
 12 février
 22 octobre
+12 mai
 29 janvier
 16 juin
 9 juin
@@ -881,6 +882,8 @@ Entrée en vigueur
 16 mai
 3 février
 17 avril
+13 avril
+25 octobre
 23 octobre
 12 février
 17 octobre
@@ -898,19 +901,17 @@ Entrée en vigueur
 12 février
 24 juillet
 24 octobre
-23 mai
-26 octobre
-12 février
-29 avril
-3 avril
-28 février
-10 septembre
 
+2006
+2003
+2006
+2004
 2005
 2003
 2004
 2004
 2004
+2012
 2005
 2002
 2002
@@ -925,6 +926,8 @@ Entrée en vigueur
 2002
 2007
 2005
+2012
+2012
 2003
 2002
 2004
@@ -942,13 +945,6 @@ Entrée en vigueur
 2002
 2003
 2008
-2002
-2011
-2002
-2011
-2004
-2003
-2010
 9
 
 0.107.1
@@ -962,6 +958,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Rwanda*
+Saint-Marin*
+Saint-Siège*
+Saint-Vincent-et-les Grenadines*
+Sénégal*
+Serbie*
+Seychelles*
 Sierra Leone*
 Singapour*
 Slovaquie*
@@ -970,6 +973,7 @@ Soudan*
 Sri Lanka*
 Suède* **
 Suisse*
+Swaziland*
 Syrie*
 Tadjikistan*
 Tanzanie*
@@ -987,6 +991,13 @@ Venezuela*
 Vietnam*
 Yémen*
 
+23 avril
+26 septembre
+24 octobre
+29 mars
+3 mars
+31 janvier
+10 août
 15 mai
 11 décembre
 7 juillet
@@ -995,6 +1006,7 @@ Yémen*
 8 septembre
 20 février
 26 juin
+24 septembre
 17 octobre
 5 août
 11 novembre
@@ -1022,6 +1034,13 @@ b
 
 Entrée en vigueur
 
+2002 A
+2011
+2001
+2011 A
+2004
+2003
+2010
 2002
 2008
 2006
@@ -1030,6 +1049,7 @@ Entrée en vigueur
 2000
 2003
 2002
+2012 A
 2003 A
 2002 A
 2004 A
@@ -1047,7 +1067,14 @@ Entrée en vigueur
 2001
 2007 A
 
-5 juin
+23 mai
+26 octobre
+12 février
+29 avril
+3 avril
+28 février
+10 septembre
+15 juin
 11 janvier
 7 août
 23 octobre
@@ -1055,6 +1082,7 @@ Entrée en vigueur
 12 février
 20 mars
 26 juillet
+24 octobre
 17 novembre
 5 septembre
 11 décembre
@@ -1073,6 +1101,13 @@ Entrée en vigueur
 2 avril
 
 2002
+2011
+2002
+2011
+2004
+2003
+2010
+2002
 2009
 2006
 2004
@@ -1080,6 +1115,7 @@ Entrée en vigueur
 2002
 2003
 2002
+2012
 2003
 2002
 2004
@@ -1100,7 +1136,7 @@ Entrée en vigueur
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
 site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 Cette signature est effectuée pour le Royaume de Belgique; elle engage également la
