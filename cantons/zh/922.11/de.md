@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/127314/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/127317/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22743"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ angestellt werden.
 § 8.10 Der Revierpächter- und der Jagdaufseherpass berechtigen Revierpächter-,
 den Inhaber, als Jagdgast an der Jagd in anderen Revieren des Kantons Jagdaufseherpass
 teilzunehmen.
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 1
 
@@ -151,7 +151,7 @@ d.
 e.
 f.
 g. Für Wildschweine vom 1. Juli bis 31. Januar.
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 3
 
@@ -254,7 +254,7 @@ Abschussplan eingehalten wird.
 2 Der Abschussplan ist vom Einzelpächter oder vom Bevollmächtigten einer Jagdgesellschaft bis spätestens 15. Mai jedes Jahres der
 Fischerei- und Jagdverwaltung einzureichen.
 3 Das ALN erlässt die Richtlinien über die Erstellung der Abschusspläne. Es ist ermächtigt, die eingereichten Pläne unter Berücksichtigung der verschiedenen Interessen abzuändern.
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 5
 
@@ -332,7 +332,7 @@ Hunde zugelassen.
 2 Schweiss-, Vorsteh- und Apportierhunde dürfen für die abgerichtete Arbeit das ganze Jahr, laut jagende Hunde (Bracken) bis zu einer
 Risthöhe von 36 cm, Spaniel und Terrier dagegen nur vom 1. Oktober
 bis 31. Januar verwendet werden.
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 7
 
@@ -426,7 +426,7 @@ mit Spezialfallen befristete Bewilligungen unter sichernden Bedingungen zu ertei
 oder nicht durchführbar sind.
 § 43.9
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 9
 
@@ -478,18 +478,22 @@ Fortbildungskurse
 § 49. Jagdaufseher und Wildhüter sind verpflichtet, auf Einladung
 der Fischerei- und Jagdverwaltung an Fortbildungskursen teilzunehmen.
 
+V. Schongebiete
+Allgemeines
+
+§ 50. 1 In Wildschongebieten ist jede jagdliche Tätigkeit verboten;
+unter dieses Verbot fallen insbesondere das Erlegen von jagdbaren
+und geschützten Tieren, das Tragen von Jagdwaffen und das Jagenlassen von Hunden.
+
 10
 
 Jagdverordnung
 
 922.11
 
-V. Schongebiete
-§ 50. 1 In Wildschongebieten ist jede jagdliche Tätigkeit verboten; Allgemeines
-unter dieses Verbot fallen insbesondere das Erlegen von jagdbaren
-und geschützten Tieren, das Tragen von Jagdwaffen und das Jagenlassen von Hunden.
 2 In Vogelschutzgebieten und Naturschutzreservaten ist mit Ausnahme der Raben-, Nebel- und Saatkrähen sowie Elstern und Eichelhäher auch das Erlegen von jagdbaren Vögeln untersagt.
 3 Zur Verhinderung von Wildschäden und zur Erhaltung einer natürlichen Population kann das ALN12 den Abschuss einer bestimmten Anzahl Tiere der betreffenden Wildart anordnen.
+
 § 51. 1 In den kantonalen12 Wildschongebieten, Vogelschutzgebie- Befugnisse
 ten und Naturschutzreservaten behalten die Grundeigentümer, Päch- der Grundter und Verwalter von Gutsbetrieben die Abwehrbefugnisse gemäss eigentümer
 §§ 41 und 42 des Jagdgesetzes2.
@@ -510,9 +514,10 @@ Tiere Auskunft zu geben. Das Ausstopfen von unerlaubt erlegten Tieren von Tieren
 ist nur mit Bewilligung des ALN12 zulässig.
 § 56. Die Jagdberechtigten sind verpflichtet, die an erlegten Beringte Vögel
 Vögeln aufgefundenen Ringe unter Angabe von Ort und Zeit des Fundes sofort der Schweizerischen Vogelwarte in Sempach einzusenden.
-§ 57.13
+§ 57.14 Soweit nichts anderes bestimmt ist, obliegt der Vollzug der Vollzug
+Jagdgesetzgebung dem ALN.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 11
 
@@ -546,6 +551,8 @@ LS 922.1.
 Kraft seit 1. November 2011.
 13 Aufgehoben durch RRB vom 24. August 2011 (OS 66, 639; ABl 2011, 2320).
 In Kraft seit 1. November 2011.
+14 Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 394; ABl 2012-07-20). In
+Kraft seit 1. November 2012.
 2
 
 12
