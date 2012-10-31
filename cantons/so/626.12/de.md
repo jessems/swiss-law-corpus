@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "626.12"
 title: "Vollzugsverordnung zum Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/77788/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/77793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15632"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 Vollzugsverordnung zum Gesetz über die
 Jagd und den Schutz wildlebender
 Säugetiere und Vögel
-Vom 24. April 1989 (Stand 1. August 2006)
+Vom 24. April 1989 (Stand 1. November 2012)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 43 des Gesetzes über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel vom 25. September 1988 (JG)1)
+Säugetiere und Vögel (Kantonales Jagdgesetz) vom 25. September 1988 1)*
 beschliesst:
 
 1. Reviere
@@ -106,7 +106,7 @@ Verpachtung, Ausfall an Pachtzins usw.).
 Jägerprüfung und Jagdausweise
 (§ 10 JG)
 1
-Die Bestimmungen für die Jägerprüfung richten sich nach der Verordnung über die Jägerprüfung vom 24. April 19891).
+Die Bestimmungen für die Jagdprüfung richten sich nach der Jagdprüfungsverordnung vom 11. Juni 20121).*
 2
 Jagdpässe und Jagdkarten enthalten die Personalien des Inhabers und die
 Angaben über Ort und Dauer der Gültigkeit. Auf den Jagdkarten ist zu
@@ -121,7 +121,7 @@ Für nicht oder nur teilweise benützte Jagdausweise besteht kein Anspruch auf R
 
 2
 
-GS 91, 309.
+BGS 626.15.
 
 626.12
 § 7
@@ -147,7 +147,7 @@ Grundsätze
 Die Pachtgesellschaften und die Jagdberechtigten sind gehalten, durch
 jagdliche Eingriffe und hegerische Massnahmen zum Schutz ausreichender
 Lebensräume von Wildtieren und Vögeln, zum Schutz bedrohter Tierarten
-und zur Erhaltung der Artenvielfalt der einheimischen Tier- und Pflanzenwelt beizutragen. Dazu gehören insbesondere: 1)
+und zur Erhaltung der Artenvielfalt der einheimischen Tier- und Pflanzenwelt beizutragen. Dazu gehören insbesondere:1)
 a)
 die möglichst exakte Erfassung der Wildbestände in den Revieren;
 b)
@@ -230,7 +230,7 @@ Rehbock, Schmalreh und nicht laktierende Rehgeiss: 1. Januar 30. April. (Vom 1. 
 darf die Jagd nur mit der Kugel und auf Ansitz und Pirsch ausgeübt
 werden);
 d)
-Rehgeiss und Rehkitz: 1. Januar - 30. September. (Vom 16.-31. De zember darf die Jagd nur mit der Kugel und auf Ansitz und Pirsch
+Rehgeiss und Rehkitz: 1. Januar - 30. September. (Vom 16.-31. Dezember darf die Jagd nur mit der Kugel und auf Ansitz und Pirsch
 ausgeübt werden);
 e)*
 Gamswild: 1. Januar - 31. Juli. (Die Jagd darf nur mit der Kugel und
@@ -255,8 +255,7 @@ Fasanenhähne: 1. Februar – 31. August;
 n)*
 
 Stockente, Reiherente, Tafelente, Blässhuhn und Kormoran: 1. Januar - 31. August. (Die Verwendung von Bleischrot für die Wasservogeljagd ist verboten).
-o)*
-…
+o)* …
 2
 Während des ganzen Jahres dürfen gejagt werden:*
 a)
@@ -284,9 +283,6 @@ Gamswild
 1500
 Rehwild
 1000
-
-bei Distanz in m
-
 Feldhase, Wildkanin450
 chen, Fuchs, Dachs,
 Waschbär, Marderhund
@@ -294,10 +290,10 @@ und verwilderte Hauskatze
 Übrige jagdbare Tiere
 100
 
-100
-
+bei Distanz in m
 200
 150
+100
 100
 
 50
@@ -553,8 +549,8 @@ Beiträge aus dem Jagdfonds gemäss § 40 Absatz 3 JG werden einzig im
 nachstehenden Verfahren gewährt.
 § 25bis* Beitragsgesuche
 1
-Leistungen aus dem Jagdfonds werden nur auf Gesuch hin bewilligt. Beitragsgesuche haben mindestens Angaben zu Zweck und Budget des Projektes zu enthalten, für welches Leistungen aus dem Jagdfonds beantragt
-werden.
+Leistungen aus dem Jagdfonds werden nur auf Gesuch hin bewilligt. Beitragsgesuche haben mindestens Angaben zu Zweck und Budget des
+Projektes zu enthalten, für welches Leistungen aus dem Jagdfonds beantragt werden.
 2
 Das zuständige Departement kann für die Beitragsgesuche Richtlinien erarbeiten.
 3
@@ -571,8 +567,9 @@ Kann einem Gesuch nicht entsprochen werden, so verfügt das zuständige
 Departement die Ablehnung mit summarischer Begründung.
 § 25quater* Beitragszahlungen
 1
-Wer eine Beitragszusicherung erhalten hat, muss bis 1. Dezember des laufenden Rechnungsjahres dem zuständigen Departement einen Rechenschaftsbericht und die Schlussabrechnung des beitragsberechtigten Projektes einreichen. Werden diese Unterlagen nicht eingereicht, verwirkt die
-Beitragszusicherung nach einmaliger Anmahnung.
+Wer eine Beitragszusicherung erhalten hat, muss bis 1. Dezember des laufenden Rechnungsjahres dem zuständigen Departement einen Rechenschaftsbericht und die Schlussabrechnung des beitragsberechtigten
+Projektes einreichen. Werden diese Unterlagen nicht eingereicht, verwirkt
+die Beitragszusicherung nach einmaliger Anmahnung.
 2
 Die Auszahlung der zugesicherten Beiträge aus dem Jagdfonds erfolgt sofort nach Prüfung der Unterlagen gemäss Absatz 1 durch das zuständige
 Departement.*
@@ -892,6 +889,8 @@ Beschluss
 18.01.2005
 06.06.2006
 06.06.2006
+11.06.2012
+11.06.2012
 
 14
 
@@ -900,28 +899,37 @@ Inkrafttreten
 01.05.2005
 01.08.2006
 01.08.2006
+01.11.2012
+01.11.2012
 
 Element
 § 29 Abs. 4, e)
 § 13 Abs. 1
 § 12 Abs. 4
 § 20ter
+Ingress
+§ 6 Abs. 1
 
 Änderung
 eingefügt
 geändert
 geändert
 totalrevidiert
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2012, 35
+GS 2012, 35
 
 626.12
 * Änderungstabelle - Nach Artikel
 Element
+Ingress
 § 1 Abs. 2
 § 2 Abs. 2
 § 3 Abs. 1
+§ 6 Abs. 1
 § 7 Abs. 2
 § 8 Abs. 1, d)
 § 10 Abs. 1
@@ -967,13 +975,13 @@ Titel 9.
 § 25quater
 § 25quater Abs. 2
 Titel 10.
-Titel 11.
-§ 27
 
 Beschluss
+11.06.2012
 17.09.2002
 17.09.2002
 17.09.2002
+11.06.2012
 17.09.2002
 17.09.2002
 17.09.2002
@@ -1004,9 +1012,11 @@ Beschluss
 17.09.2002
 
 Inkrafttreten
+01.11.2012
 01.01.2003
 01.01.2003
 01.01.2003
+01.11.2012
 01.01.2003
 01.01.2003
 01.01.2003
@@ -1048,6 +1058,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1070,6 +1082,8 @@ eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2012, 35
+GS 2012, 35
 -
 
 17.09.2002
@@ -1088,8 +1102,6 @@ GS Fundstelle
 25.05.1999
 26.10.1999
 17.09.2002
-17.09.2002
-17.09.2002
 
 01.01.2003
 01.01.2003
@@ -1107,8 +1119,6 @@ GS Fundstelle
 01.08.1999
 01.01.2000
 01.01.2003
-01.01.2003
-01.01.2003
 
 totalrevidiert
 eingefügt
@@ -1126,8 +1136,6 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
-totalrevidiert
 
 -
 
@@ -1135,6 +1143,8 @@ totalrevidiert
 
 626.12
 Element
+Titel 11.
+§ 27
 § 28 Abs. 2
 Titel 12.
 § 29 Abs. 4, d)
@@ -1147,14 +1157,20 @@ Beschluss
 17.09.2002
 17.09.2002
 17.09.2002
+17.09.2002
+17.09.2002
 
 Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2003
 01.01.2003
+01.01.2003
+01.01.2003
 
 Änderung
+geändert
+totalrevidiert
 geändert
 geändert
 eingefügt
@@ -1318,19 +1334,15 @@ aufgehoben am 17. August 2004.
 
 1
 
-Anhang 2
-
 626.12
-
+Anhang 2
 Jagdbanngebiete (§ 22 JG)
 Zu Reservationen werden die folgenden Gebiete erklärt:
-1. Die Aare bei Solothurn, vom Einlauf des Hohbergbaches bis zur Ein­
-mündung des St.Katharinenbaches.
+1. Die Aare bei Solothurn, vom Einlauf des Hohbergbaches bis zur Einmündung des St.Katharinenbaches.
 2. Die Aare bei Olten von der Eisenbahnbrücke der Gäuer Linie bis zum
 Stauwehr des Elektrizitätswerkes Olten-Gösgen.
 3. Das Massiv der Balmflühe (Balmfluh und Balmköpfli) für die Vogelwelt.
-4. Das Gebiet zwischen Strackbach, Gewerbekanal und Weiher in Gerla­
-fingen.
+4. Das Gebiet zwischen Strackbach, Gewerbekanal und Weiher in Gerlafingen.
 5. Das Gebiet des Aeschisees (die ganze Wasserfläche) mit Einschluss des
 Erlenwaldes und dem anschliessenden Feld nördlich des Waldes bis
 zum nächsten Wassergraben sowie das Burgmoos, das Gebiet ist mit
@@ -1339,9 +1351,8 @@ Pfählen markiert.
 7. Pfaffenweiher, Sumpfgebiet im Wald nordöstlich von Subingen. Das
 Gebiet ist mit Pfählen markiert.
 8. Das Gebiet des Emmenschachens bei Luterbach, wie folgt:
-b) der Schachenstreifen zwischen Emme und Emmenkanal von der Ei­
-senbahnlinie Solothurn-Luterbach an nordwärts bis zur Aare;
-c) der Schachenstreifen östlich des Emmenkanals, wobei die Grenzen
+a) der Schachenstreifen zwischen Emme und Emmenkanal von der Eisenbahnlinie Solothurn-Luterbach an nordwärts bis zur Aare;
+b) der Schachenstreifen östlich des Emmenkanals, wobei die Grenzen
 wie folgt festgesetzt werden:
 Westen:
 der Emmenkanal
@@ -1350,34 +1361,27 @@ die Strasse Luterbach-Solothurn
 Osten:
 die Schützenstrasse Luterbach bis zur Nordgrenze des
 Fussballplatzes, der Nordgrenze desselben entlang bis
-zum Schachenwaldrand, demselben entlang nach Nor­
-den bis zu dem der AEK gehörenden Stauwehr beim
+zum Schachenwaldrand, demselben entlang nach Norden bis zu dem der AEK gehörenden Stauwehr beim
 Einlauf des Aarekanals.
 9. Das Erlenwäldli in der Gemeinde Härkingen.
-10. Das Gebiet des Basler Weihers in der Gemeinde Seewen im Süden be­
-ginnend bei der äusseren Säge (Brücke über den Seebach), dem
-Westrande der Strasse Bretzwil-Seewen entlang bis zur markierten
-Stelle 56,5 m nördlich des Weiherendes, von hier im rechten Winkel
-nach Westen abbiegend bis zum linksufrigen Mauerwerk des Überlauf­
-kanals, dieser Mauer entlang zurück zu dem Weg, der von Seewen her
+10. Das Gebiet des Basler Weihers in der Gemeinde Seewen im Süden beginnend bei der äusseren Säge (Brücke über den Seebach), dem Westrande der Strasse Bretzwil-Seewen entlang bis zur markierten Stelle
+56,5 m nördlich des Weiherendes, von hier im rechten Winkel nach
+Westen abbiegend bis zum linksufrigen Mauerwerk des Überlaufkanals, dieser Mauer entlang zurück zu dem Weg, der von Seewen her
 dem Westufer des Weihers entlang führt, dem Ostrande dieses Weges
 folgend bis zur obgenannten Brücke bei der äussern Säge .
-11. Das Gebiet der Aktiengrube in Dornach, welches durch rot-weisse Mar­
-kierungen an den Bäumen begrenzt ist.
+11. Das Gebiet der Aktiengrube in Dornach, welches durch rot-weisse
+Markierungen an den Bäumen begrenzt ist.
 12. Die rechte Hälfte der Verenaschlucht, vom unteren bis zum oberen
 Schluchtweg, und der südöstliche Teil des Wohnquartiers SteingrubenRüttenen sowie die öffentlichen Anlagen Wengistein und Kreuzen in
 der Gemeinde Rüttenen.
-13. Das Schachen-Gebiet zwischen Kanal und Aare, zwischen der Staatss­
-trasse Obergösgen-Dulliken und dem Mülidorf bei Niedergösgen.
-14. Das ganze Gebiet der Einwohnergemeinde Stadt Solothurn.
+13. Das Schachen-Gebiet zwischen Kanal und Aare, zwischen der Staatsstrasse Obergösgen-Dulliken und dem Mülidorf bei Niedergösgen.
 1
 
 626.12
-
+14. Das ganze Gebiet der Einwohnergemeinde Stadt Solothurn.
 15. Das besiedelte eingezonte Gebiet der Einwohnergemeinden Grenchen
 und Olten.
-16. Die Aare und das anschliessende Ufer mit den Bestockungen der Aare­
-strecke vom Werk Flumenthal bis auf die Höhe des Schützenhauses von
+16. Die Aare und das anschliessende Ufer mit den Bestockungen der Aarestrecke vom Werk Flumenthal bis auf die Höhe des Schützenhauses von
 Feldbrunnen.
 17. Das eingezonte Gebiet der Städte Olten, Solothurn und Grenchen.
 
