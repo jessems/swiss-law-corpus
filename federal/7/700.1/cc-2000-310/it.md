@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT)"
 short: "OPT"
 lang: "it"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20090901-it-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20121101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pianificazione del territorio
 700.1
 
 (OPT)
-del 28 giugno 2000 (Stato 1° settembre 2009)
+del 28 giugno 2000 (Stato 1° novembre 2012)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 22 giugno 19791 sulla pianificazione del territorio (LPT),
@@ -436,7 +436,7 @@ popolazione.
 
 6
 
-Nuovo testo giusta il n. II 1 dell'O del 24 giu. 2009, in vigore dal 1° set. 2009
+Nuovo testo giusta il n. II 1 dell’O del 24 giu. 2009, in vigore dal 1° set. 2009
 (RU 2009 3507).
 
 Pianificazione del territorio. O
@@ -500,8 +500,7 @@ rilevanti sul territorio e l’ambiente.3
 
 3
 
-Introdotto dal n. II 1 dell'O del 24 giu. 2009, in vigore dal 1° set. 2009
-(RU 2009 3507).
+Introdotto dal n. II 1 dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
 
 7
 
@@ -758,8 +757,7 @@ b.
 
 la produzione di elettricità con recupero di calore dai combustibili o dai carburanti ottenuti;
 
-Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
-(RU 2007 3641).
+Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
 
 11
 
@@ -769,8 +767,7 @@ Sistemazione nazionale, regionale e locale del territorio
 
 c.
 
-la produzione di calore dai combustibili o dai carburanti ottenuti se gli edifici e gli impianti necessari si trovano all’interno del nucleo dell’azienda agricola e se il calore serve all’approvvigionamento degli edifici e degli impianti
-che, unitamente al nucleo dell’azienda, formano un gruppo di edifici;
+...5
 
 d.
 
@@ -781,6 +778,18 @@ residue della produzione di energia;
 e.
 
 il trattamento della biomassa fornita e delle sostanze residue della produzione di energia.
+
+1bis Sono inoltre ammessi edifici e impianti necessari per la produzione di calore a
+partire da biomassa legnosa e la distribuzione di detto calore, se:
+
+a.
+
+le installazioni necessarie sono sistemate in edifici esistenti che non sono più
+necessari a scopo agricolo e sono collocati all’interno del nucleo dell’azienda agricola; e
+
+b.
+
+le singole parti degli impianti soddisfano gli standard attuali di elevata efficienza energetica.6
 
 2 I sostrati trattati devono provenire per oltre la metà della loro massa dall’azienda di
 
@@ -799,8 +808,15 @@ Art. 35
 Costruzioni di stalle in comune
 
 Gli edifici e gli impianti per la tenuta di animali, di proprietà esclusiva di una persona fisica, possono essere costruiti in comune per più aziende se:
-a.5 le aziende costituiscono una comunità aziendale o una comunità aziendale
+a.7 le aziende costituiscono una comunità aziendale o una comunità aziendale
 settoriale riconosciuta dal servizio cantonale competente;
+
+5
+6
+7
+
+12
+
 b.
 
 alla domanda è accluso il contratto che istituisce la comunità firmata da tutti
@@ -811,19 +827,22 @@ c.
 il contratto che istituisce la comunità al momento dell’autorizzazione a
 costruire è ancora valido per almeno dieci anni.
 
+Abrogata dal n. I dell’O del 10 ott. 2012, con effetto dal 1° nov. 2012 (RU 2012 5537).
+Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
+Nuovo testo giusta il n. III dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
+
+Pianificazione del territorio. O
+
 Art. 36
+
+700.1
 
 Ampliamenti interni nell’ambito della tenuta di animali
 
 1 È considerata ampliamento interno (art. 16a cpv. 2 LPT) la costruzione di edifici e
 
-impianti per la tenuta di animali non dipendente dal suolo se:6
-
-5
-6
-
-12
-
+impianti per la tenuta di animali non dipendente dal suolo se:8
 a.
 
 il contributo di copertura della produzione non dipendente dal suolo è inferiore a quello della produzione dipendente dal suolo;
@@ -832,15 +851,6 @@ b.
 
 il potenziale di sostanza secca derivante dalla coltivazione vegetale corrisponde a una quota di almeno 70 per cento del fabbisogno di sostanza secca
 dell’effettivo di animali.
-
-Nuovo testo giusta il n. III dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4873).
-Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
-(RU 2007 3641).
-
-Pianificazione del territorio. O
-
-700.1
 
 2 La comparazione secondo il contributo di copertura e quella secondo la sostanza
 
@@ -861,7 +871,7 @@ produttivo
 impianti per l’orticoltura e il giardinaggio non dipendenti dal suolo, se la superficie
 coltivata in modo indipendente dal suolo non supera il 35 per cento della superficie
 coltivata destinata all’orticoltura e al giardinaggio dell’azienda e non è superiore a
-5000 m2.7
+5000 m2.9
 2 La produzione è considerata non dipendente dal suolo se non sussiste una relazione
 
 sufficientemente stretta con il suolo naturale.
@@ -874,6 +884,20 @@ osservati in caso di delimitazione di zone secondo l’articolo 16a capoverso 3 
 tale riguardo sono applicabili gli obiettivi e i principi ai sensi degli articoli 1 e 3
 LPT.
 
+8
+9
+
+Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
+(RU 2007 3641).
+Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
+(RU 2007 3641).
+
+13
+
+700.1
+
+Sistemazione nazionale, regionale e locale del territorio
+
 Sezione 4: Eccezioni per edifici e impianti fuori delle zone edificabili
 Art. 39
 
@@ -884,9 +908,6 @@ del paesaggio
 
 cantonale, e nei quali l’insediamento duraturo dev’essere rafforzato in vista dello
 sviluppo auspicabile del territorio, i Cantoni possono autorizzare, siccome d’ubicazione vincolata (art. 24 lett. a LPT):
-
-7
-
 a.
 
 la modifica dell’utilizzazione di edifici esistenti che comprendono abitazioni, per scopi abitativi extra–agricoli, se dopo la modifica gli edifici sono
@@ -898,18 +919,9 @@ la modifica dell’utilizzazione di edifici o complessi di edifici esistenti che
 comprendono abitazioni, per scopi del piccolo commercio locale (p. es.
 caseifici, aziende di lavorazione del legno, officine meccaniche, officine da
 fabbro ferraio, negozi di commercio al dettaglio, locande); la parte riservata
-
-Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
-(RU 2007 3641).
-
-13
-
-700.1
-
-Sistemazione nazionale, regionale e locale del territorio
-
 all’esercizio del commercio non deve occupare di norma più della metà
 dell’edificio o del complesso di edifici esistenti.
+
 2 I Cantoni possono autorizzare, siccome d’ubicazione vincolata, la modifica
 dell’utilizzazione di edifici esistenti, protetti perché elementi tipici del paesaggio, se:
 
@@ -930,41 +942,19 @@ d.
 
 il piano direttore cantonale contiene i criteri secondo cui va valutato il carattere degno di protezione dei paesaggi e degli edifici.
 
-3 Le autorizzazioni secondo il presente articolo possono essere rilasciate soltanto se:
+3 Le autorizzazioni secondo il presente articolo possono essere rilasciate soltanto se
+l’aspetto esterno e la struttura edilizia basilare restano sostanzialmente immutati.10
 
-a.
-
-l’edificio non è più necessario all’utilizzazione anteriore;
-
-b.
-
-il cambiamento di destinazione non comporta un edificio sostitutivo che non
-sia necessario;
-
-c.
-
-l’aspetto esterno e la struttura edilizia basilare restano sostanzialmente
-immutati;
-
-d.
-
-è necessaria tutt’al più una leggera estensione dell’urbanizzazione esistente e
-tutti i costi d’infrastruttura, causati dal cambiamento completo di destinazione, sono ribaltati sul proprietario;
-
-e.
-
-la coltivazione agricola delle rimanenti superfici e delle particelle limitrofe
-non è minacciata;
-
-f.
-
-non vi si oppongono interessi preponderanti (art. 24 lett. b LPT).
-
-Art. 408
+Art. 4011
 
 Aziende accessorie non agricole (art. 24b LPT)
 
 1 L’autorizzazione per un’azienda accessoria non agricola presuppone che:
+
+10
+11
+
+14
 
 a.
 
@@ -979,28 +969,23 @@ c.
 
 il carattere di azienda agricola rimanga essenzialmente immutato;
 
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5537).
+Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
+(RU 2007 3641).
+
+Pianificazione del territorio. O
+
 d.
 
+700.1
+
 l’azienda agricola di ubicazione sia un’azienda ai sensi dell’articolo 5 o 7
-della legge federale del 4 ottobre 19919 sul diritto fondiario rurale.
+della legge federale del 4 ottobre 199112 sul diritto fondiario rurale.
 
 2 La necessità di un reddito supplementare (art. 24b cpv. 1 LPT) dev’essere compro-
 
 vata mediante un piano aziendale.
-
-8
-9
-
-14
-
-Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
-(RU 2007 3641).
-RS 211.412.11
-
-Pianificazione del territorio. O
-
-700.1
-
 3 Sono
 
 considerate aziende accessorie con uno stretto legame materiale con
@@ -1026,46 +1011,42 @@ l’articolo 24b LPT non sono più adempiute. L’autorità competente lo stabil
 mediante decisione. Su richiesta, occorre decidere, nell’ambito di una nuova procedura di autorizzazione, se l’azienda accessoria non agricola può essere autorizzata ai
 sensi di un’altra disposizione.
 
-Art. 41
+Art. 4113
 
 Campo d’applicazione dell’articolo 24c LPT
 
-L’articolo 24c LPT è applicabile a edifici e impianti, costruiti o trasformati a suo
-tempo in conformità al diritto materiale, ma che per effetto di modifiche posteriori di
-atti legislativi o piani sono divenuti non conformi alla destinazione della zona.
+1 L’articolo 24c LPT è applicabile a edifici e impianti costruiti o trasformati legal-
+
+mente prima che il fondo in questione diventasse parte della zona non edificabile ai
+sensi del diritto federale (edifici e impianti secondo il diritto anteriore).
+2 Esso non è applicabile a edifici e impianti agricoli isolati non abitati.
+
 Art. 42
 
-Trasformazioni a edifici e impianti divenuti non conformi
-alla destinazione della zona
+Trasformazione di edifici e impianti secondo il diritto anteriore14
 
-1 Trasformazioni a edifici e impianti, a cui è applicabile l’articolo 24c LPT, sono
-ammesse, nella misura in cui l’identità dell’edificio o dell’impianto unitamente ai
-dintorni rimanga conservata nei tratti essenziali. Sono ammessi miglioramenti volti a
-cambiare l’aspetto esterno.
+1 Una trasformazione è considerata parziale e un ampliamento è considerato mode-
+
+rato se l’identità dell’edificio o dell’impianto unitamente ai dintorni rimane conservata nei tratti essenziali. Sono ammessi miglioramenti volti a cambiare l’aspetto
+esterno.15
 2 Stato di riferimento determinante per la valutazione dell’identità è lo stato in cui si
 
-trovava l’edificio o l’impianto al momento della modifica legislativa o dei piani.
-3 Il quesito se l’identità dell’edificio o dell’impianto rimanga sostanzialmente immu-
+trovava l’edificio o l’impianto al momento dell’assegnazione a una zona non edificabile.16
+12
+13
+14
+15
+16
 
-tata va valutato tenendo conto di tutte le circostanze. In ogni caso valgono le seguenti regole:
-
-10
-
-a.
-
-all’interno del volume esistente dell’edificio la superficie utile lorda computabile non può essere ampliata oltre il 60 per cento;
-
-b.
-
-se non è possibile o accettabile un ampliamento all’interno del volume
-dell’edificio, si può procedere ad un ampliamento esterno; in questo caso,
-l’ampliamento totale non deve superare i 100 m2 o il 30 per cento della
-superficie utilizzata in modo non conforme alla destinazione della zona; gli
-ampliamenti all’interno del volume esistente dell’edificio sono computati
-solo per metà.10
-
-Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
-(RU 2007 3641).
+RS 211.412.11
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5537).
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5537).
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5537).
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5537).
 
 15
 
@@ -1073,30 +1054,74 @@ Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
 
 Sistemazione nazionale, regionale e locale del territorio
 
+3 Il quesito se l’identità dell’edificio o dell’impianto rimanga sostanzialmente immu-
+
+tata va valutato tenendo conto di tutte le circostanze. In ogni caso valgono le seguenti regole:
+a.
+
+all’interno del volume esistente dell’edificio la superficie utile lorda computabile non può essere ampliata oltre il 60 per cento, fermo restando che la
+posa di un’isolazione esterna è considerata quale ampliamento all’interno del
+volume esistente dell’edificio;
+
+b.
+
+si può procedere ad un ampliamento esterno se sono rispettate le condizioni
+di cui all’articolo 24c capoverso 4 LPT; in questo caso, l’ampliamento totale, sia in relazione alla superficie utile lorda computabile, sia in relazione
+alla superficie totale (somma della superficie utile lorda computabile e della
+superficie accessoria lorda) non deve superare il 30 per cento o i 100 m2; gli
+ampliamenti all’interno del volume esistente dell’edificio sono computati
+solo per metà;
+
+c.
+
+i lavori di trasformazione non devono consentire una modifica rilevante
+dell’utilizzazione di edifici abitati in origine solo temporaneamente.17
+
 4 Un edificio o un impianto può essere ricostruito soltanto se al momento della
 
 distruzione o della demolizione era ancora utilizzabile secondo la destinazione e vi
 era ancora un interesse alla sua utilizzazione. Il volume dell’edificio può essere
 ricostruito entro i limiti necessari per realizzare la superficie ammessa ai sensi del
 capoverso 3. Il capoverso 3 lettera a non è applicabile. Ove risulti indicato dal profilo oggettivo, l’ubicazione dell’edificio o dell’impianto sostitutivo può divergere in
-misura minima da quella dell’edificio o dell’impianto preesistente.11
-Art. 42a12
+misura minima da quella dell’edificio o dell’impianto preesistente.18
+Art. 42a19
 
-Trasformazione di edifici abitativi agricoli in vista di
-un’utilizzazione a scopi abitativi extra–agricoli (art. 24d cpv. 1 LPT)
+Trasformazione di edifici abitativi agricoli costruiti secondo il
+nuovo diritto (art. 24d cpv. 1 LPT)20
 
 1 Nel quadro dell’articolo 24d capoversi 1 e 3 LPT, sono ammessi gli ampliamenti
 
 indispensabili per un’utilizzazione a scopo abitativo al passo con i tempi.
-2 Per gli edifici abitativi agricoli costruiti legalmente prima che il fondo in questione
+2 ...21
+3 La ricostruzione degli edifici distrutti per cause di forza maggiore può essere
 
-diventasse parte della zona non edificabile ai sensi del diritto federale, possono
-essere ammessi ampliamenti all’interno del volume esistente dell’edificio entro i
-limiti definiti nell’articolo 42 capoverso 3.13
-3 In entrambi i casi può essere ammessa la ricostruzione degli edifici distrutti per
-cause di forza maggiore.
+autorizzata.22
 
-Art. 42b14
+17
+18
+19
+20
+21
+22
+
+16
+
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5537).
+Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
+(RU 2007 3641).
+Introdotto dal n. I dell’O del 21 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1489).
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5537).
+Abrogato dal n. I dell’O del 10 ott. 2012, con effetto dal 1° nov. 2012 (RU 2012 5537).
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5537).
+
+Pianificazione del territorio. O
+
+Art. 42b23
+
+700.1
 
 Trasformazione di edifici o di parti di edificio disabitati per la tenuta
 di animali a scopo di hobby (art. 24d cpv. 1bis LPT)
@@ -1106,8 +1131,8 @@ di animali a scopo di hobby (art. 24d cpv. 1bis LPT)
 zione a scopo abitativo dell’abitazione situata nelle vicinanze.
 2 Essa è computata nelle possibilità di ampliamento dell’edificio abitativo secondo
 
-gli articoli 42 capoverso 3 o 42a capoverso 2.
-Art. 42c15
+l’articolo 42 capoverso 3.24
+Art. 42c25
 
 Tenuta particolarmente rispettosa degli animali
 (art. 24d cpv. 1bis LPT)
@@ -1115,43 +1140,16 @@ Tenuta particolarmente rispettosa degli animali
 1 Se il diritto federale fissa criteri supplementari rispetto a quelli definiti dalla legi-
 
 slazione sulla protezione degli animali per una tenuta particolarmente rispettosa
-degli animali16, le installazioni per la tenuta di animali a scopo di hobby negli edifici
+degli animali26, le installazioni per la tenuta di animali a scopo di hobby negli edifici
 e negli impianti esistenti devono soddisfare tali criteri.
-
-11
-12
-13
-14
-15
-16
-
-16
-
-Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
-(RU 2007 3641).
-Introdotto dal n. I dell’O del 21 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1489).
-Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
-(RU 2007 3641).
-Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
-(RU 2007 3641).
-Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
-(RU 2007 3641).
-Secondo il diritto vigente, in particolare l’O del DFE del 25 giu. 2008 concernente i
-programmi etologici (RS 910.132.4).
-
-Pianificazione del territorio. O
-
-700.1
-
 2 Se il diritto federale non stabilisce criteri supplementari, l’autorità preposta all’au-
 
 torizzazione stabilisce per ogni singolo caso i requisiti minimi che garantiscono una
 tenuta particolarmente rispettosa degli animali.
 Art. 43
 
-Edifici e impianti aziendali divenuti non conformi alla destinazione
-della zona (art. 37a LPT)
+Edifici e impianti usati a scopi commerciali costruiti secondo
+il diritto anteriore (art. 37a LPT)27
 
 1 Cambiamenti di destinazione e ampliamenti di edifici e impianti usati a scopo
 commerciale divenuti non conformi alla destinazione della zona possono essere
@@ -1168,21 +1166,9 @@ non insorgono nuove implicazioni rilevanti su territorio e ambiente;
 c.
 
 la nuova utilizzazione non è inammissibile secondo un altro atto legislativo
-federale;
+federale.
 
-d.
-
-è necessaria tutt’al più una leggera estensione dell’urbanizzazione esistente;
-
-e.
-
-tutti i costi d’infrastruttura, causati dal cambiamento di destinazione degli
-edifici e impianti, sono assunti dal proprietario;
-
-f.
-
-non vi si oppongono interessi importanti della pianificazione del territorio.
-
+d. a f. ...28
 2 La superficie utilizzata in modo non conforme alla destinazione della zona può
 
 essere ampliata del 30 per cento; gli ampliamenti all’interno del volume esistente
@@ -1191,6 +1177,59 @@ dell’edificio sono computati soltanto per la metà.
 
 essere ampliata fuori del volume esistente dell’edificio per più di 100 m2, tale
 ampliamento può essere autorizzato soltanto se necessario al proseguimento dell’azienda.
+
+23
+24
+25
+26
+27
+28
+
+Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5537).
+Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
+Secondo il diritto vigente, in particolare l’O del DFE del 25 giu. 2008 concernente i
+programmi etologici (RS 910.132.4).
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5537).
+Abrogate dal n. I dell’O del 10 ott. 2012, con effetto dal 1° nov. 2012 (RU 2012 5537).
+
+17
+
+700.1
+
+Sistemazione nazionale, regionale e locale del territorio
+
+Art. 43a29
+
+Disposizioni comuni
+
+Le autorizzazioni secondo la presente sezione possono essere rilasciate solo se:
+a.
+
+gli edifici non sono più necessari ai fini dell’anteriore destinazione conforme
+alla zona o vincolata all’ubicazione oppure se viene assicurato che gli edifici
+vengono mantenuti per tale scopo;
+
+b.
+
+la nuova utilizzazione non comporta un edificio sostitutivo che non sia
+necessario;
+
+c.
+
+è necessaria tutt’al più una leggera estensione dell’urbanizzazione esistente e
+tutti i costi d’infrastruttura in relazione all’utilizzazione autorizzata sono a
+carico del proprietario;
+
+d.
+
+la coltivazione agricola dei terreni circostanti non è minacciata;
+
+e.
+
+non vi si oppongono interessi preponderanti.
 
 Sezione 5: Menzione nel registro fondiario
 Art. 44
@@ -1213,13 +1252,6 @@ gli obblighi di ripristinare lo stato legale.
 
 tamente restrizioni d’utilizzazione e della facoltà di disporre nonché condizioni e
 oneri.
-
-17
-
-700.1
-
-Sistemazione nazionale, regionale e locale del territorio
-
 3 L’Ufficio del registro fondiario cancella d’ufficio la menzione se il terreno è inse-
 
 rito in una zona edificabile con decisione cresciuta in giudicato. Negli altri casi
@@ -1236,7 +1268,17 @@ Osservazione del territorio
 gio dell’applicazione delle disposizioni sull’edificazione fuori delle zone edificabili.
 2 I Cantoni forniscono all’Ufficio federale le informazioni necessarie a tal fine.
 
+29
+
+18
+
+Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
+
+Pianificazione del territorio. O
+
 Art. 46
+
+700.1
 
 Comunicazioni dei Cantoni in merito alle modifiche dei piani
 d’utilizzazione
@@ -1273,19 +1315,12 @@ razione.
 
 della Confederazione, per la collaborazione con i Cantoni e per il promovimento
 della pianificazione del territorio nei Cantoni.
-
-18
-
-Pianificazione del territorio. O
-
-700.1
-
 3 Esso dirige l’organo di coordinamento interno all’amministrazione istituito dal
 
 Consiglio federale.
 4 Esso è autorizzato, nell’ambito della pianificazione territoriale, a presentare ricorso
 
-secondo le disposizioni generali concernenti l’organizzazione giudiziaria.17
+secondo le disposizioni generali concernenti l’organizzazione giudiziaria.30
 Art. 49
 
 Coordinazione della procedura
@@ -1293,9 +1328,24 @@ Coordinazione della procedura
 L’obbligo di coordinazione della procedura da parte dell’autorità cantonale a cui
 compete decidere sui progetti edilizi fuori della zona edificabile (art. 25 cpv. 2 LPT)
 si applica per analogia in conformità dell’articolo 4a dell’ordinanza del 4 ottobre
-199318 sul diritto fondiario rurale, se non è possibile escludere che sia necessaria
+199331 sul diritto fondiario rurale, se non è possibile escludere che sia necessaria
+30
+
+31
+
+Nuovo testo giusta il n. II 57 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+RS 211.412.110
+
+19
+
+700.1
+
+Sistemazione nazionale, regionale e locale del territorio
+
 l’autorizzazione di una eccezione ai divieti di divisione materiale e di frazionamento
-giusta l’articolo 60 della legge federale del 4 ottobre 199119 sul diritto fondiario
+giusta l’articolo 60 della legge federale del 4 ottobre 199132 sul diritto fondiario
 rurale o se occorre emanare una decisione d’accertamento secondo cui il fondo in
 questione non soggiace al campo d’applicazione della legge federale sul diritto
 fondiario rurale.
@@ -1303,49 +1353,19 @@ Art. 50
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 2 ottobre 198920 sulla pianificazione del territorio è abrogata.
+L’ordinanza del 2 ottobre 198933 sulla pianificazione del territorio è abrogata.
 Art. 51
 
 Modifica del diritto vigente
 
-L’ordinanza del 4 ottobre 199321 sul diritto fondiario rurale è modificata come
-segue:
-Titolo prima dell’articolo 4a
-…
-Art. 4a
-…
-Titolo prima dell’articolo 5
-Abrogato
-Art. 5, titolo
-…
-
-17
-
-18
-19
-20
-21
-
-Nuovo testo giusta il n. II 57 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-RS 211.412.110
-RS 211.412.11
-[RU 1989 1985, 1996 1534]
-RS 211.412.110. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-19
-
-700.1
+...34
 Art. 52
-
-Sistemazione nazionale, regionale e locale del territorio
 
 Disposizioni transitorie
 
 1 Le procedure pendenti al momento dell’entrata in vigore della presente ordinanza e
 
-della modifica della LPT del 20 marzo 199822 sono giudicate secondo il nuovo
+della modifica della LPT del 20 marzo 199835 sono giudicate secondo il nuovo
 diritto.
 2 Procedure ricorsuali pendenti sono portate a termine secondo il diritto vigente nella
 
@@ -1356,8 +1376,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2000
 
-22
+32
+33
+34
+35
 
 20
 
+RS 211.412.11
+[RU 1989 1985, 1996 1534]
+Le mod. possono essere consultate alla RU 2000 2047.
 RU 2000 2042
