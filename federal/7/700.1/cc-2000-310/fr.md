@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT)"
 short: "OAT"
 lang: "fr"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20090901-fr-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20121101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20121101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aménagement du territoire
 700.1
 
 (OAT)
-du 28 juin 2000 (Etat le 1er septembre 2009)
+du 28 juin 2000 (Etat le 1er novembre 2012)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)1;
@@ -205,10 +205,6 @@ est établie à l’échelle 1:50 000.
 
 gences à respecter lors de la poursuite des travaux en ce qui concerne les conditions
 spatiales, l’échelonnement dans le temps et l’organisation à mettre en place; il fournit en outre des indications sur les instruments d’aménagement et les moyens financiers.
-4 Pour faciliter la compréhension du plan directeur, la carte et le texte montrent les
-
-relations spatiales et fonctionnelles entre les mesures proposées et l’utilisation
-actuelle du sol (données de base), en faisant apparaître notamment:
 
 3
 
@@ -216,6 +212,10 @@ actuelle du sol (données de base), en faisant apparaître notamment:
 
 Aménagement national, régional et local du territoire
 
+4 Pour faciliter la compréhension du plan directeur, la carte et le texte montrent les
+
+relations spatiales et fonctionnelles entre les mesures proposées et l’utilisation
+actuelle du sol (données de base), en faisant apparaître notamment:
 a.
 
 les constructions et installations existantes;
@@ -336,10 +336,6 @@ But et contenu
 
 coordonner celles de ses activités qui ont des effets importants sur le territoire et
 l’environnement.
-2 Dans ses conceptions et dans ses plans sectoriels, la Confédération montre com-
-
-ment elle entend faire usage de sa liberté d’appréciation en matière d’aménagement;
-elle définit notamment:
 
 5
 
@@ -347,6 +343,10 @@ elle définit notamment:
 
 Aménagement national, régional et local du territoire
 
+2 Dans ses conceptions et dans ses plans sectoriels, la Confédération montre com-
+
+ment elle entend faire usage de sa liberté d’appréciation en matière d’aménagement;
+elle définit notamment:
 a.
 
 les objectifs visés dans le domaine en question et comment elle entend les
@@ -418,10 +418,6 @@ Elaboration et adaptation
 
 adaptations et les études de base nécessaires en étroite collaboration avec l’office
 fédéral. Ce faisant, il tient compte de la planification directrice des cantons.
-2 L’office fédéral prête ses bons offices en cas de divergences de vues entre les ser-
-
-vices fédéraux ou entre la Confédération et les cantons. Il établit à l’intention du
-département qui présente la proposition si les conditions sont réunies pour que la
 
 6
 
@@ -429,6 +425,10 @@ département qui présente la proposition si les conditions sont réunies pour q
 
 Ordonnance
 
+2 L’office fédéral prête ses bons offices en cas de divergences de vues entre les ser-
+
+vices fédéraux ou entre la Confédération et les cantons. Il établit à l’intention du
+département qui présente la proposition si les conditions sont réunies pour que la
 planification en question puisse être adoptée en tant que conception ou plan sectoriel
 au sens de l’art. 13 LAT.
 3 Le service fédéral compétent et l’office fédéral mettent conjointement à disposition
@@ -478,11 +478,7 @@ adéquate de la population soit assurée.
 3 Les frais d’annonces dans les organes officiels sont à la charge du service fédéral
 
 compétent.
-4 Le projet de conception ou de plan sectoriel fait l’objet d’un dépôt public pendant
 
-20 jours au moins. La procédure de consultation dure en principe trois mois. En cas
-d’adaptations de conceptions ou de plans sectoriels, ce délai est réduit de façon
-appropriée.
 2
 
 Nouvelle teneur selon le ch. II 1 de l'O du 24 juin 2009, en vigueur depuis le 1er sept.
@@ -494,6 +490,11 @@ Nouvelle teneur selon le ch. II 1 de l'O du 24 juin 2009, en vigueur depuis le 1
 
 Aménagement national, régional et local du territoire
 
+4 Le projet de conception ou de plan sectoriel fait l’objet d’un dépôt public pendant
+
+20 jours au moins. La procédure de consultation dure en principe trois mois. En cas
+d’adaptations de conceptions ou de plans sectoriels, ce délai est réduit de façon
+appropriée.
 Art. 20
 
 Conciliation
@@ -550,12 +551,6 @@ Force obligatoire
 
 public ou de droit privé qui n’appartiennent pas à l’administration, lorsqu’elles
 assument des tâches publiques.
-3 Les autorités sont liées par un projet particulier classé en catégorie «coordination
-
-réglée» pour autant que les incidences sur le territoire et l’environnement aient pu
-être appréciées correctement compte tenu des études de base du plan sectoriel et des
-plans de la Confédération et des cantons disponibles au moment du classement dans
-ladite catégorie.
 3
 
 8
@@ -567,6 +562,12 @@ Introduit par le ch. II 1 de l’O du 24 juin 2009, en vigueur depuis le 1er sep
 
 Ordonnance
 
+3 Les autorités sont liées par un projet particulier classé en catégorie «coordination
+
+réglée» pour autant que les incidences sur le territoire et l’environnement aient pu
+être appréciées correctement compte tenu des études de base du plan sectoriel et des
+plans de la Confédération et des cantons disponibles au moment du classement dans
+ladite catégorie.
 Art. 23
 
 Relations entre les plans sectoriels et les plans directeurs cantonaux
@@ -620,16 +621,16 @@ arables. Elles sont garanties par des mesures d’aménagement du territoire.
 (période de végétation, précipitations), des caractéristiques du sol (possibilités de
 labourer, degrés de fertilité et d’humidité) ainsi que de la configuration du terrain
 (déclivité, possibilité d’exploitation mécanisée). La nécessité d’assurer une compensation écologique doit également être prise en considération.
-3 Une surface totale minimale d’assolement a pour but d’assurer au pays une base
-
-d’approvisionnement suffisante, comme l’exige le plan alimentaire, dans l’hypothèse où le ravitaillement serait perturbé.
-
 9
 
 700.1
-Art. 27
 
 Aménagement national, régional et local du territoire
+
+3 Une surface totale minimale d’assolement a pour but d’assurer au pays une base
+
+d’approvisionnement suffisante, comme l’exige le plan alimentaire, dans l’hypothèse où le ravitaillement serait perturbé.
+Art. 27
 
 Fixation de chiffres indicatifs par la Confédération
 
@@ -811,6 +812,7 @@ Constructions et installations nécessaires à la production d’énergie
 1 Sont admissibles les constructions et les installations nécessaires pour:
 
 4
+5
 
 12
 
@@ -825,15 +827,7 @@ du combustible généré;
 
 c.
 
-la production de chaleur à partir du carburant ou du combustible généré si
-les constructions et installations nécessaires sont situées dans les bâtiments
-centraux de l’exploitation agricole et si la chaleur est destinée à des constructions et installations qui forment un ensemble avec le groupe de bâtiments centraux de l’exploitation agricole;
-Introduit par le ch. I de l’O du 4 juillet 2007, en vigueur depuis le 1er sept. 2007
-(RO 2007 3641).
-
-700.1
-
-Ordonnance
+…5
 
 d.
 
@@ -841,10 +835,32 @@ les conduites destinées au transport de l’énergie produite vers les utilisat
 adéquats, ainsi qu’à l’acheminement de la biomasse et à l’évacuation des
 résidus de la production d’énergie;
 
+Introduit par le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007
+(RO 2007 3641).
+Abrogée par le ch. I de l’O du 10 oct. 2012, avec effet au 1er nov. 2012 (RO 2012 5537).
+
+700.1
+
+Ordonnance
+
 e.
 
 le traitement de la biomasse acheminée et des résidus de la production
 d’énergie.
+
+1bis Sont également admissibles les constructions et les installations nécessaires pour
+la production de chaleur à partir de biomasse ligneuse et la distribution de la chaleur
+produite si:
+
+a.
+
+les installations nécessaires sont placées dans des bâtiments centraux existant à l’intérieur de l’exploitation agricole et qui ne sont plus utilisés pour
+l’agriculture; et
+
+b.
+
+les parties constitutives de ces installations répondent aux normes actuelles
+de haute efficacité énergétique.6
 
 2 Les substrats utilisés doivent provenir à raison de la moitié au moins de leur masse
 
@@ -866,7 +882,11 @@ d’animaux de rente
 
 Une construction ou une installation destinée à la garde d’animaux de rente et dont
 une seule personne physique est propriétaire peut être érigée pour plusieurs exploitations:
-a.5 si les exploitations constituent une communauté d’exploitation ou une communauté partielle d’exploitation reconnue par l’autorité cantonale compétente;
+a.7 si les exploitations constituent une communauté d’exploitation ou une communauté partielle d’exploitation reconnue par l’autorité cantonale compétente;
+
+6
+7
+
 b.
 
 si le contrat signé par tous les membres de la communauté est joint à la
@@ -877,7 +897,17 @@ c.
 si la durée minimale du contrat est de dix ans au moment de l’octroi de
 l’autorisation de construire.
 
+Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5537).
+Nouvelle teneur selon le ch. III de l’O du 26 nov. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4873).
+
+13
+
+700.1
 Art. 36
+
+Aménagement national, régional et local du territoire
 
 Développement interne dans le domaine de la garde d’animaux de
 rente
@@ -885,11 +915,7 @@ rente
 1 Est considérée comme un développement interne (art. 16a, al. 2, LAT) l’édification
 
 de constructions et installations destinées à la garde d’animaux de rente selon un
-mode de production indépendant du sol lorsque: 6
-
-5
-6
-
+mode de production indépendant du sol lorsque: 8
 a.
 
 que la marge brute du secteur de production indépendante du sol est inférieure à celle de la production dépendante du sol; ou
@@ -898,17 +924,6 @@ b.
 
 que le potentiel en matières sèches de la culture végétale représente au
 moins 70 % des besoins en matières sèches des animaux de rente.
-
-Nouvelle teneur selon le ch. III de l’O du 26 nov. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4873).
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007, en vigueur depuis le 1er sept. 2007
-(RO 2007 3641).
-
-13
-
-700.1
-
-Aménagement national, régional et local du territoire
 
 2 La comparaison des marges brutes et des matières sèches doit être effectuée en
 
@@ -926,7 +941,7 @@ de l’horticulture productrice
 1 L’édification de constructions et installations destinées à la culture maraîchère et à
 
 l’horticulture selon un mode de production indépendant du sol est réputée développement interne (art. 16a, al. 2, LAT) si la surface de production indépendante du sol
-n’excède pas 35 % de la surface maraîchère ou horticole cultivée et n’est pas supérieure à 5000 m2.7
+n’excède pas 35 % de la surface maraîchère ou horticole cultivée et n’est pas supérieure à 5000 m2.9
 2 La production est réputée indépendante du sol s’il n’y a pas de lien suffisamment
 
 étroit avec le sol.
@@ -939,6 +954,20 @@ Les cantons déterminent, dans le cadre de l’élaboration de leur plan directe
 voie législative, les exigences à respecter lors de la délimitation de zones au sens de
 l’art. 16a, al. 3, LAT; à cet égard, les buts et les principes énoncés aux art. 1 et 3
 LAT sont déterminants.
+
+8
+9
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007
+(RO 2007 3641).
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007
+(RO 2007 3641).
+
+700.1
+
+Ordonnance
 
 Section 4
 Exceptions pour les constructions et installations hors de la zone à bâtir
@@ -955,20 +984,9 @@ constructions dont l’implantation est imposée par leur destination (art. 24, 
 LAT):
 a.
 
-7
-
-14
-
 les changements d’affectation, à des fins d’habitation sans rapport avec
 l’agriculture, de constructions existantes comportant des logements, si la
 construction après transformation est habitée à l’année;
-
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007, en vigueur depuis le 1er sept. 2007
-(RO 2007 3641).
-
-700.1
-
-Ordonnance
 
 b.
 
@@ -997,42 +1015,26 @@ d.
 
 si le plan directeur cantonal définit les critères permettant de juger si les paysages et les constructions sont dignes de protection.
 
-3 Des autorisations ne peuvent être délivrées sur la base du présent art. que:
+3 Des autorisations ne peuvent être délivrées sur la base du présent article que si
 
-a.
+l’aspect extérieur et la structure architecturale de la construction demeurent inchangés pour l’essentiel.10
 
-si la construction n’est plus nécessaire à son usage antérieur;
+10
 
-b.
+Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5537).
 
-si le changement d’affectation n’implique pas une construction de remplacement que n’imposerait aucune nécessité;
+15
 
-c.
+700.1
 
-si l’aspect extérieur et la structure architecturale de la construction demeurent inchangés pour l’essentiel;
+Aménagement national, régional et local du territoire
 
-d.
-
-si tout au plus une légère extension des équipements existants est nécessaire
-et si tous les coûts supplémentaires d’infrastructure occasionnés par le changement complet d’affectation de la construction ou de l’installation sont à la
-charge du propriétaire;
-
-e.
-
-si l’exploitation agricole de la surface restante et des parcelles limitrophes
-n’est pas menacée;
-
-f.
-
-si aucun intérêt prépondérant ne s’y oppose (art. 24, let. b, LAT).
-
-Art. 408
+Art. 4011
 
 Activités accessoires non agricoles (art. 24b LAT)
 
 1 L’autorisation d’une activité accessoire non agricole présuppose:
-
-8
 
 a.
 
@@ -1045,19 +1047,11 @@ que celle-ci soit conçue de telle façon que l’exploitation de l’entreprise
 c.
 
 que le caractère agricole de la ferme reste pour l’essentiel inchangé;
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007, en vigueur depuis le 1er sept. 2007
-(RO 2007 3641).
-
-15
-
-700.1
-
-Aménagement national, régional et local du territoire
 
 d.
 
 qu’on soit en présence d’une entreprise agricole au sens de l’art. 5 ou 7 de la
-loi fédérale du 4 octobre 1991 sur le droit foncier rural9.
+loi fédérale du 4 octobre 1991 sur le droit foncier rural12.
 
 2 La
 
@@ -1087,73 +1081,112 @@ remplies, l’autorisation devient caduque. L’autorité compétente le constat
 décision. Sur requête, il sera décidé dans le cadre d’une nouvelle procédure
 d’autorisation si l’activité accessoire non agricole peut être autorisée en vertu d’une
 autre disposition.
-Art. 41
+Art. 4113
 
 Champ d’application de l’art. 24c LAT
 
-L’art. 24c LAT est applicable aux constructions et installations qui ont été érigées ou
-transformées conformément au droit matériel en vigueur à l’époque, mais qui sont
-devenues contraires à l’affectation de la zone à la suite d’une modification de la
-législation ou des plans d’aménagement.
-Art. 42
+1 L’art. 24c LAT est applicable aux constructions et installations qui ont été érigées
 
-Modifications apportées aux constructions et installations devenues
-contraires à l’affectation de la zone
+ou transformées légalement avant l’attribution du bien-fonds à un territoire non
+constructible au sens du droit fédéral (constructions et installations érigées selon
+l’ancien droit).
+2 Il n’est pas applicable aux constructions et installations agricoles isolées et inha-
 
-1 Les constructions et installations pour lesquelles l’art. 24c LAT est applicable peuvent faire l’objet de modifications si l’identité de la construction ou de l’installation
-et de ses abords est respectée pour l’essentiel. Sont admises les améliorations de
-nature esthétique.
-2 Le moment déterminant pour l’appréciation du respect de l’identité est l’état de la
+bitées.
 
-construction ou de l’installation au moment de la modification de la législation ou
-des plans d’aménagement.
-3 La question de savoir si l’identité de la construction ou de l’installation est respectée pour l’essentiel est à examiner en fonction de l’ensemble des circonstances. Les
-règles suivantes doivent en tout cas être respectées:
-
-9
+11
+12
+13
 
 16
 
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007
+(RO 2007 3641).
 RS 211.412.11
-
-700.1
+Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5537).
 
 Ordonnance
+
+Art. 42
+
+700.1
+Modifications apportées aux constructions et installations érigées
+selon l’ancien droit14
+
+1 Une transformation est considérée comme partielle et un agrandissement est consi-
+
+déré comme mesuré lorsque l’identité de la construction ou de l’installation et de ses
+abords est respectée pour l’essentiel. Sont admises les améliorations de nature esthétique.15
+2 Le moment déterminant pour l’appréciation du respect de l’identité est l’état de la
+
+construction ou de l’installation au moment de l’attribution du bien-fonds à un
+territoire non constructible.16
+3 La question de savoir si l’identité de la construction ou de l’installation est respectée pour l’essentiel est à examiner en fonction de l’ensemble des circonstances. Les
+règles suivantes doivent en tout cas être respectées:
 
 a.
 
 à l’intérieur du volume bâti existant, la surface brute de plancher imputable
-ne peut pas être agrandie de plus de 60 %;
+ne peut pas être agrandie de plus de 60 % , la pose d’une isolation extérieure
+étant considérée comme un agrandissement à l’intérieur du volume bâti existant;
 
 b.
 
-lorsqu’un agrandissement n’est pas possible ou ne peut pas être exigé à
-l’intérieur du volume bâti existant, il peut être réalisé à l’extérieur; l’agrandissement total ne peut alors excéder ni 30 % de la surface utilisée pour un
-usage non conforme à l’affectation de la zone ni 100 m2; les agrandissements effectués à l’intérieur du volume bâti existant ne comptent que pour
-moitié.10
+un agrandissement peut être réalisé à l’extérieur du volume bâti existant si
+les conditions de l’art. 24c, al. 4, LAT sont remplies; l’agrandissement total
+ne peut alors excéder ni 30 % ni 100 m2, qu’il s’agisse de la surface brute de
+plancher imputable ou de la surface totale (somme de la surface brute de
+plancher imputable et des surfaces brutes annexes),; les agrandissements
+effectués à l’intérieur du volume bâti existant ne comptent que pour moitié;
+
+c.
+
+les travaux de transformation ne doivent pas permettre une modification
+importante de l’utilisation de bâtiments habités initialement de manière temporaire.17
 
 4 Ne peut être reconstruite que la construction ou l’installation qui pouvait être
 
 utilisée conformément à sa destination au moment de sa destruction ou de sa démolition et dont l’utilisation répond toujours à un besoin. Le volume bâti ne peut être
 reconstruit que dans la mesure correspondant à la surface admissible au sens de
 l’al. 3. L’al. 3, let. a n’est pas applicable. Si des raisons objectives l’exigent,
-l’implantation de la construction ou de l’installation de remplacement peut légèrement différer de celle de la construction ou de l’installation antérieure.11
-Art. 42a12
+l’implantation de la construction ou de l’installation de remplacement peut légèrement différer de celle de la construction ou de l’installation antérieure.18
 
-Transformation de bâtiments d’habitation agricoles à des fins
-d’habitation sans rapport avec l’agriculture (art. 24d, al. 1, LAT)
+14
+15
+16
+17
+18
+
+Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5537).
+Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5537).
+Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5537).
+Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5537).
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007
+(RO 2007 3641).
+
+17
+
+700.1
+Art. 42a19
+
+Aménagement national, régional et local du territoire
+
+Transformation de bâtiments d’habitation agricoles érigés selon
+le nouveau droit (art. 24d, al. 1, LAT)20
 
 1 Un agrandissement peut être admis conformément à l’art. 24d, al. 1 et 3, LAT s’il
 
 est indispensable pour un usage d’habitation répondant aux normes usuelles.
-2 Pour des bâtiments d’habitation agricoles édifiés légalement avant l’attribution du
+2 …21
+3 La reconstruction peut être admise si la destruction était due à un cas de force
 
-bien-fonds à un territoire non constructible au sens du droit fédéral, des agrandissements peuvent être admis à l’intérieur du volume bâti existant dans les limites fixées
-à l’art. 42, al. 3.13
-3 Dans les deux cas, la reconstruction peut être admise si la destruction était due à
-
-une force majeure.
-Art. 42b14
+majeure.22
+Art. 42b23
 
 Transformation de bâtiments ou de parties de bâtiments inhabités en
 vue de la détention d’animaux à titre de loisir (art. 24d, al. 1bis, LAT)
@@ -1164,31 +1197,8 @@ un agrandissement de l’utilisation à des fins d’habitation du bâtiment d�
 situé à proximité.
 2 Elle est imputée aux possibilités d’agrandissement des bâtiments d’habitation au
 
-sens de l’art. 42, al. 3, ou de l’art. 42a, al. 2.
-10
-11
-12
-13
-14
-
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007, en vigueur depuis le 1er sept. 2007
-(RO 2007 3641).
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007, en vigueur depuis le 1er sept. 2007
-(RO 2007 3641).
-Introduit par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er juillet 2003
-(RO 2003 1489).
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007, en vigueur depuis le 1er sept. 2007
-(RO 2007 3641).
-Introduit par le ch. I de l’O du 4 juillet 2007, en vigueur depuis le 1er sept. 2007
-(RO 2007 3641).
-
-17
-
-700.1
-
-Aménagement national, régional et local du territoire
-
-Art. 42c15
+sens de l’art. 42, al. 3.24
+Art. 42c25
 
 Conditions de détention d’animaux particulièrement respectueuses
 (art. 24d, al. 1bis, LAT)
@@ -1196,16 +1206,48 @@ Conditions de détention d’animaux particulièrement respectueuses
 1 Lorsque le droit fédéral fixe des critères plus sévères que la législation sur la
 
 protection des animaux pour des conditions particulièrement respectueuses des
-animaux16, les installations réalisées à l’intérieur des constructions et installations
+animaux26, les installations réalisées à l’intérieur des constructions et installations
 existantes pour la garde d’animaux à titre de loisir doivent respecter ces exigences.
 2 Lorsque le droit fédéral ne fixe pas de tels critères, l’autorité compétente pour les
 
 autorisations décide dans chaque cas particulier des conditions minimales assurant
 une détention particulièrement respectueuse des animaux.
+
+19
+20
+21
+22
+23
+24
+25
+26
+
+18
+
+Introduit par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1489).
+Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5537).
+Abrogé par le ch. I de l’O du 10 oct. 2012, avec effet au 1er nov. 2012 (RO 2012 5537).
+Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5537).
+Introduit par le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007
+(RO 2007 3641).
+Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5537).
+Introduit par le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007
+(RO 2007 3641).
+Selon le droit en vigueur, notamment dans l’O du DFE du 25 juin 2008 sur les
+programmes éthologiques (RS 910.132.4).
+
+700.1
+
+Ordonnance
+
 Art. 43
 
-Constructions et installations à usage commercial devenues
-contraires à l’affectation de la zone (art. 37a LAT)
+Constructions et installations à usage commercial érigées selon
+l’ancien droit (art. 37a LAT)27
 
 1 Les changements d’affectation et les agrandissements de constructions et instal-
 
@@ -1223,20 +1265,7 @@ c.
 
 si la nouvelle utilisation ne contrevient à aucune autre loi fédérale;
 
-d.
-
-si tout au plus une légère extension des équipements existants est nécessaire;
-
-e.
-
-si tous les coûts supplémentaires d’infrastructure occasionnés par le changement d’affectation de la construction ou de l’installation sont à la charge
-du propriétaire;
-
-f.
-
-si les exigences majeures de l’aménagement du territoire ne s’y opposent
-pas.
-
+d. à f. …28
 2 La surface utilisée pour un usage non conforme à l’affectation de la zone peut être
 
 agrandie de 30 %, les agrandissements effectués à l’intérieur du volume bâti existant
@@ -1245,20 +1274,53 @@ comptant pour moitié.
 
 tation de la zone en dehors du volume bâti existant excède 100 m2, il ne pourra être
 autorisé que s’il est indispensable au maintien de l’entreprise.
+Art. 43a29
 
-15
-16
+Dispositions communes
 
-18
+Des autorisations ne peuvent être délivrées sur la base de la présente section que si
+les conditions suivantes sont remplies:
 
-Introduit par le ch. I de l’O du 4 juillet 2007, en vigueur depuis le 1er sept. 2007
-(RO 2007 3641).
-Selon le droit en vigueur, notamment dans l’O du DFE du 25 juin 2008 sur les
-programmes éthologiques (RS 910.132.4).
+27
+28
+29
+
+a.
+
+la construction n’est plus nécessaire à l’utilisation antérieure conforme à
+l’affectation de la zone ou imposée par sa destination ou le maintien de cette
+utilisation est assuré;
+
+b.
+
+le changement d’affectation n’implique pas une construction de remplacement que n’imposerait aucune nécessité;
+
+c.
+
+tout au plus une légère extension des équipements existants est nécessaire et
+tous les coûts supplémentaires d’infrastructure occasionnés par l’utilisation
+autorisée sont à la charge du propriétaire;
+
+d.
+
+l’exploitation agricole des terrains environnants n’est pas menacée;
+
+e.
+
+aucun intérêt prépondérant ne s’y oppose.
+
+Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5537).
+Abrogées par le ch. I de l’O du 10 oct. 2012, avec effet au 1er nov. 2012
+(RO 2012 5537).
+Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5537).
+
+19
 
 700.1
 
-Ordonnance
+Aménagement national, régional et local du territoire
 
 Section 5
 
@@ -1323,11 +1385,11 @@ la prise en considération adéquate des observations émanant de la population 
 al. 2, LAT), des conceptions et des plans sectoriels de la Confédération (art. 13
 LAT), du plan directeur (art. 8 LAT) et des exigences découlant des autres disposi-
 
-19
+20
 
 700.1
 
-Aménagement national, régional et local du territoire
+Ordonnance
 
 tions du droit fédéral, notamment de la législation sur la protection de l’environnement.
 2 Elle présente en particulier les réserves subsistant dans les territoires déjà large-
@@ -1354,29 +1416,33 @@ territoire dans les cantons.
 fédéral.
 4 Il a qualité pour recourir devant le Tribunal fédéral en matière d’aménagement du
 
-territoire conformément aux dispositions générales de la procédure fédérale.17
+territoire conformément aux dispositions générales de la procédure fédérale.30
 Art. 49
 
 Coordination des procédures
 
 L’obligation de coordonner les procédures découlant de l’art. 4a de l’ordonnance du
-4 octobre 1993 sur le droit foncier rural18 incombe par analogie à l’autorité cantonale compétente en matière de construction hors de la zone à bâtir (art. 25, al. 2, LAT)
+4 octobre 1993 sur le droit foncier rural31 incombe par analogie à l’autorité cantonale compétente en matière de construction hors de la zone à bâtir (art. 25, al. 2, LAT)
 lorsque celle-ci ne peut exclure la nécessité d’une exception à l’interdiction de partage matériel ou de morcellement au sens de l’art. 60 de la loi fédérale du 4 octobre
-1991 sur le droit foncier rural19 ou d’une décision constatant la non-soumission du
+1991 sur le droit foncier rural32 ou d’une décision constatant la non-soumission du
 bien-fonds concerné à cette loi.
 Art. 50
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 2 octobre 1989 sur l’aménagement du territoire20 est abrogée.
+L’ordonnance du 2 octobre 1989 sur l’aménagement du territoire33 est abrogée.
+Art. 51
 
-17
+Modification du droit en vigueur
 
-18
-19
-20
+…34
 
-20
+30
+
+31
+32
+33
+34
 
 Nouvelle teneur selon le ch. II 57 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
@@ -1384,31 +1450,20 @@ du Conseil fédéral à la révision totale de la procédure fédérale, en vigu
 RS 211.412.110
 RS 211.412.11
 [RO 1989 1985, 1996 1534]
+Les mod. peuvent être consultées au RO 2000 2047.
+
+21
 
 700.1
-
-Ordonnance
-
-Art. 51
-
-Modification du droit en vigueur
-
-L’ordonnance du 4 octobre 1993 sur le droit foncier rural21 est modifiée comme suit:
-Titre précédant l’art. 4a
-…
-Art. 4a
-…
-Titre précédant l’art. 5
-Abrogé
-Art. 5, titre médian
-…
 Art. 52
+
+Aménagement national, régional et local du territoire
 
 Dispositions transitoires
 
 1 Les procédures en cours au moment de l’entrée en vigueur de la présente ordon-
 
-nance et de la modification du 20 mars 199822 de la loi fédérale sur l’aménagement
+nance et de la modification du 20 mars 199835 de la loi fédérale sur l’aménagement
 du territoire sont soumises au nouveau droit.
 2 Les procédures de recours pendantes sont régies par l’ancien droit, sauf si le nou-
 
@@ -1419,17 +1474,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 2000.
 
-21
+35
+
 22
 
-RS 211.412.110. Les dispositions mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
 RO 2000 2042
-
-21
-
-700.1
-
-22
-
-Aménagement national, régional et local du territoire
