@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/680"
 title: "Ordinanza del 23 settembre 2011 sugli atti pubblici in forma elettronica (OAPuE)"
 short: "OAPuE"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/680/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-680-20120101-it-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/680/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-680-20121101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli atti pubblici in forma elettronica
 943.033
 
 (OAPuE)
-del 23 settembre 2011 (Stato 1° gennaio 2012)
+del 23 settembre 2011 (Stato 1° novembre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 55a capoverso 4 del titolo finale del Codice civile1;
@@ -91,13 +91,10 @@ d.
 firma il documento con una firma elettronica qualificata, basata su un certificato qualificato rilasciato da un prestatore di servizi di certificazione riconosciuto ai sensi della FiEle e vi appone la prova dell’abilitazione a redigere
 atti pubblici e un marcatempo riconosciuto.
 
-2 Il Dipartimento federale di giustizia e polizia stabilisce in un’ordinanza i formati
-
-elettronici riconosciuti.
-3 La prova dell’abilitazione a redigere atti pubblici è fornita mediante una conferma
-
+2 La prova dell’abilitazione a redigere atti pubblici è fornita mediante una conferma
 di ammissione separata tratta dal registro dei pubblici ufficiali rogatori per l’atto
 pubblico in questione e contenente le seguenti informazioni:
+
 a.
 
 l’attestazione che il titolare è abilitato a redigere atti pubblici;
@@ -108,8 +105,11 @@ la designazione della professione o della funzione secondo il diritto cantonale,
 
 c.
 
-il rinvio all’iscrizione nel registro.
+il rinvio all’iscrizione nel registro.3
 
+3 Il Dipartimento federale di giustizia e polizia (DFGP) stabilisce in un’ordinanza i
+
+formati elettronici riconosciuti e disciplina le prescrizioni tecniche e organizzative.4
 Art. 4
 
 Obbligo di diligenza dei pubblici ufficiali rogatori
@@ -140,7 +140,15 @@ elettroniche destinate all’estero possono essere realizzate in base ai requisi
 validi, sempreché questi offrano garanzie comparabili in materia di integrità, di
 autenticità e di sicurezza.
 
+3
+4
+
 2
+
+Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5433).
+Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5433).
 
 Atti pubblici in forma elettronica
 
@@ -189,7 +197,7 @@ la designazione della professione o della funzione secondo il diritto cantonale 
 d.
 
 il numero d’identificazione delle imprese (IDI) secondo la legge federale del
-18 giugno 20103 sul numero d’identificazione delle imprese ed eventualmente il numero del pubblico ufficiale rogatore nel Cantone;
+18 giugno 20105 sul numero d’identificazione delle imprese ed eventualmente il numero del pubblico ufficiale rogatore nel Cantone;
 
 e.
 
@@ -215,7 +223,7 @@ cancellate.
 sempreché ciò si fondi su una base legale.
 5 Fatti salvi i dati di cui al capoverso 4, quelli del registro sono pubblici.
 
-3
+5
 
 RS 431.03
 
@@ -342,9 +350,28 @@ b.
 
 capoverso 1.
 
-Sezione 4: Entrata in vigore
+Sezione 4: Disposizioni finali6
+Art. 14a7
+
+Disposizione transitoria della modifica del 21 settembre 2012
+
+Fino all’allestimento del registro ai sensi dell’articolo 7, il DFGP può emanare
+disposizioni su come può essere fornita la prova dell’abilitazione a redigere atti
+pubblici, senza richiamo della conferma di ammissione ai sensi dell’articolo 3 capoverso 2. Queste disposizioni sono valevoli non oltre il 31 dicembre 2013.
 Art. 15
+
+Entrata in vigore8
+
 La presente ordinanza entra in vigore il 1° gennaio 2012.
+
+6
+7
+8
+
+Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5433).
+Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° nov. 2012 (RU 2012 5433).
+Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° nov. 2012 (RU 2012 5433).
 
 5
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/680"
 title: "Verordnung vom 23. September 2011 über die elektronische öffentliche Beurkundung (EÖBV)"
 short: "EÖBV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/680/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-680-20120101-de-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/680/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-680-20121101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 943.033
 
 (EÖBV)
-vom 23. September 2011 (Stand am 1. Januar 2012)
+vom 23. September 2011 (Stand am 1. November 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 55a Absatz 4 des Schlusstitels des Zivilgesetzbuches1
@@ -67,6 +67,10 @@ a.
 Sie erstellt das elektronische Dokument in den Fällen nach den Artikeln 10,
 11 und 13.
 
+b.
+
+Sie speichert das Dokument in einem anerkannten elektronischen Format.
+
 AS 2011 4779
 1
 SR 210
@@ -79,10 +83,6 @@ SR 943.03
 
 Ausübung des Handels
 
-b.
-
-Sie speichert das Dokument in einem anerkannten elektronischen Format.
-
 c.
 
 Sie fügt dem gespeicherten Dokument die erforderliche Bestätigung (Verbal) bei.
@@ -93,10 +93,7 @@ Sie signiert das Dokument mit einer qualifizierten elektronischen Signatur,
 die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten nach ZertES beruht, zusammen mit dem Nachweis der
 Berechtigung zur Beurkundung und einem anerkannten Zeitstempel.
 
-2 Das Eidgenössische Justiz- und Polizeidepartement bezeichnet die anerkannten
-
-elektronischen Formate in einer Verordnung.
-3 Der Nachweis der Berechtigung zur Beurkundung wird erbracht durch eine sepa-
+2 Der Nachweis der Berechtigung zur Beurkundung wird erbracht durch eine sepa-
 
 rate, für die jeweilige Beurkundung aus dem Register der Urkundspersonen abgerufene Zulassungsbestätigung, die folgende Angaben enthält:
 a.
@@ -111,8 +108,12 @@ Abkürzung des zulassenden Kantons;
 
 c.
 
-den Verweis auf den Eintrag im Register.
+den Verweis auf den Eintrag im Register.3
 
+3 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) bezeichnet die aner-
+
+kannten elektronischen Formate in einer Verordnung und regelt die technischen und
+organisatorischen Vorgaben.4
 Art. 4
 
 Sorgfaltspflicht der Urkundspersonen
@@ -141,8 +142,15 @@ Anwendbarkeit ausländischen Rechts
 
 Ist eine elektronische Ausfertigung oder Beglaubigung für die Verwendung im
 Ausland bestimmt, so kann sie in Abweichung von den Vorschriften dieser Verordnung nach den dort gültigen Anforderungen erstellt werden, sofern diese eine vergleichbare Integrität, Authentizität und Sicherheit bieten.
+3
+4
 
 2
+
+Fassung gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5433).
+Fassung gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5433).
 
 Elektronische öffentliche Beurkundung
 
@@ -191,7 +199,7 @@ Berufs- oder Funktionsbezeichnung nach kantonalem Recht sowie Abkürzung des zul
 d.
 
 Unternehmens-Identifikationsnummer (UID) nach dem Bundesgesetz vom
-18. Juni 20103 über die Unternehmens-Identifikationsnummer und gegebenenfalls im Kanton verwendete Nummer der Urkundsperson;
+18. Juni 20105 über die Unternehmens-Identifikationsnummer und gegebenenfalls im Kanton verwendete Nummer der Urkundsperson;
 
 e.
 
@@ -218,7 +226,7 @@ sofern dafür eine gesetzliche Grundlage besteht.
 
 5 Die Daten des Registers, ausgenommen diejenigen nach Absatz 4, sind öffentlich.
 
-3
+5
 
 SR 431.03
 
@@ -345,14 +353,37 @@ als selber vorgenommene elektronische Signatur anerkannt wurde.
 
 Absatz 1.
 
-4. Abschnitt: Inkrafttreten
-Art. 15
-Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+4. Abschnitt: Schlussbestimmungen6
+Art. 14a7
+
+Übergangsbestimmung zur Änderung vom 21. September 2012
+
+Das EJPD kann bis zur Bereitstellung des Registers nach Artikel 7 Bestimmungen
+erlassen, wie der Nachweis der Berechtigung zur Beurkundung ohne Abruf der
+Zulassungsbestätigung nach Artikel 3 Absatz 2 erbracht werden kann. Diese Bestimmungen gelten längstens bis 31. Dezember 2013.
+
+6
+7
+
+Fassung gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5433).
+Eingefügt durch Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5433).
 
 5
 
 943.033
+Art. 15
+
+Ausübung des Handels
+
+Inkrafttreten8
+
+Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+
+8
 
 6
 
-Ausübung des Handels
+Eingefügt durch Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5433).
