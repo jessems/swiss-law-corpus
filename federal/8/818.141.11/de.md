@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Verordnung des EDI vom 13. Januar 1999 über Arzt- und Labormeldungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20110101-de-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20121101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 818.141.11
 
-vom 13. Januar 1999 (Stand am 1. Januar 2011)
+vom 13. Januar 1999 (Stand am 1. November 2012)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 3 Absatz 3 der Melde-Verordnung vom 13. Januar 19992,
@@ -54,24 +54,33 @@ Art. 4a3
 Für alle Ärztinnen und Ärzte sowie die Laboratorien gilt bis zum 30. September
 2006 hinsichtlich derjenigen Beobachtungen, die gemäss den Anhängen 2 und 3
 innert zwei Stunden zu melden sind, eine Meldefrist von einem Tag.
-Art. 5
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. März 1999 in Kraft.
 AS 1999 1100
 1
-Fassung gemäss Ziff. I der V des EDI vom 15. Dez. 2003 (AS 2003 5205).
+Fassung gemäss Ziff. I der V des EDI vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5205).
 2
 SR 818.141.1
 3
-Eingefügt durch Ziff. I der V des EDI vom 16. Jan. 2006 (AS 2006 105).
+Eingefügt durch Ziff. I der V des EDI vom 16. Jan. 2006, in Kraft seit 1. Febr. 2006
+(AS 2006 105).
 
 1
 
 818.141.11
+Art. 5
 
 Krankheitsbekämpfung
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. März 1999 in Kraft.
+
+2
+
+818.141.11
+
+Arzt- und Labormeldungen
 
 Anhang 14
 (Art. 1)
@@ -146,16 +155,16 @@ Fieber/Gelbfieber
 
 4
 
-2
-
 Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5515).
 
+3
+
 818.141.11
 
-Arzt- und Labormeldungen
-
 Arzt-Erstmeldung
+
+Krankheitsbekämpfung
 
 Labormeldung
 
@@ -169,13 +178,13 @@ Labormeldung
 – West-Nile-Virus
 a
 
-ohne die erstmals im April 2009 aufgetretene Influenza A (H1N1)
+4
 
-3
+ohne die erstmals im April 2009 aufgetretene Influenza A (H1N1)
 
 818.141.11
 
-Krankheitsbekämpfung
+Arzt- und Labormeldungen
 
 Anhang 25
 (Art. 2)
@@ -237,8 +246,6 @@ b
 
 5
 
-4
-
 mit einer Kollegin / einem Kollegen mit einem FMH-Facharzttitel in Infektiologie
 (oder Tropen- und Reisemedizin)
 ohne die erstmals im April 2009 aufgetretene Influenza A (H1N1)
@@ -246,9 +253,11 @@ ohne die erstmals im April 2009 aufgetretene Influenza A (H1N1)
 Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5515).
 
+5
+
 818.141.11
 
-Arzt- und Labormeldungen
+Krankheitsbekämpfung
 
 Liste der Beobachtungen, die Ärztinnen oder Ärzte von sich aus den zuständigen
 Kantonsärztinnen oder Kantonsärzten melden müssen.
@@ -323,11 +332,11 @@ Antituberkulotika oder kultureller Nachweis
 von Mykobakterien des M. tuberculosis-Komplexes
 (präventive Chemotherapie oder positive Tuberkulinreaktion nicht melden).
 
-5
+6
 
 818.141.11
 
-Krankheitsbekämpfung
+Arzt- und Labormeldungen
 
 Anhang 36
 (Art. 3)
@@ -411,18 +420,19 @@ Entnahmedatum, Material.
 
 6
 
-6
-
 Entnahmedatum, Material, Typ; Proben
 sind an das vom BAG bezeichnete
 Referenzzentrum zu senden.
 
-Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5515).
+Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010 (AS 2010 5515). Bereinigt
+gemäss Ziff. I der V des EDI vom 22. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5827).
+
+7
 
 818.141.11
 
-Arzt- und Labormeldungen
+Krankheitsbekämpfung
 
 Methodea
 
@@ -497,6 +507,8 @@ Verotoxin-pos. EHEC
 
 C G
 
+8
+
 Entnahmedatum, Material.
 S
 
@@ -523,11 +535,9 @@ Material.
 Entnahmedatum, Methode, Serotyp,
 Toxintyp.
 
-7
-
 818.141.11
 
-Krankheitsbekämpfung
+Arzt- und Labormeldungen
 
 Methodea
 
@@ -547,12 +557,13 @@ C
 
 Entnahmedatum, Species.
 
+C. burnetii
+
+G
+
 C. trachomatis
 
 C GA
-
-Nur von Genitaltrakt; Entnahmedatum,
-Material, Methode.
 
 Chikungunya-Virus
 
@@ -561,6 +572,15 @@ C G
 H. influenzae
 
 C
+
+S
+
+Nur akute Infektionen (bei S nur spezifische IgG und IgM gegen Antigene der
+Phase II);
+Entnahmedatum, Material, Methode,
+nachgewiesene Antikörper.
+Nur von Genitaltrakt; Entnahmedatum,
+Material, Methode.
 
 S
 
@@ -614,9 +634,20 @@ bestätigt positiver Tests. Statistik über
 diagnostische Tests (ohne Blutspende)
 und Tests im Rahmen der Blutspende
 getrennt aufführen.
+
+9
+
+818.141.11
+
+Krankheitsbekämpfung
+
+Methodea
+
 Influenzaviren (saisonale, C G A
 nicht-pandemische Typen
 und Subtypen)
+
+Kommentar und benötigte Zusatzangaben
 
 S
 
@@ -625,19 +656,9 @@ Typ/Subtyp;
 Negative Testresultate Subtypenunspezifischer Influenza-Nachweise
 (exklusive Antigen-Schnelltest): wöchentliches Total melden.
 
-8
-
-818.141.11
-
-Arzt- und Labormeldungen
-
-Methodea
-
 Legionella
 
 C GA
-
-Kommentar und benötigte Zusatzangaben
 
 S
 
@@ -690,17 +711,13 @@ Shigella
 
 C
 
+Entnahmedatum, Species.
+
 T. pallidum
 
-Entnahmedatum, Species.
-G
-
 Trichinella spiralis
-West-Nile-Virus (WNV)
 
-Zeckenenzephalitisvirus
-a
-b
+10
 
 G
 
@@ -718,6 +735,22 @@ MS
 
 Entnahmedatum, Material.
 
+818.141.11
+
+Arzt- und Labormeldungen
+
+Methodea
+
+West-Nile-Virus (WNV)
+
+Zeckenenzephalitisvirus
+a
+b
+
+G
+
+Kommentar und benötigte Zusatzangaben
+
 S
 
 PCR; gegebenenfalls: Unterscheidung
@@ -734,7 +767,7 @@ C=Kultur/Isolat; G=Genom (DNA/RNA); A=Antigen; E=Elektronenmikroskopie;
 M=Mikroskopie, S=serologische Antikörpernachweise.
 ohne die erstmals im April 2009 aufgetretene Influenza A (H1N1)
 
-9
+11
 
 818.141.11
 
@@ -815,7 +848,7 @@ Fieber/Gelbfieber
 
 7
 
-10
+12
 
 Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5515).
@@ -869,10 +902,10 @@ Im Fall von HIV schicken die Bestätigungslaboratorien das Ergänzungsformular
 an die auftraggebende Ärztin oder den auftraggebenden Arzt.
 ohne die erstmals im April 2009 aufgetretene Influenza A (H1N1)
 
-11
+13
 
 818.141.11
 
-12
+14
 
 Krankheitsbekämpfung

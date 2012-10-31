@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Ordinanza del DFI del 13 gennaio 1999 concernente le dichiarazioni di medici e laboratori"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20110101-it-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20121101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di medici e laboratori1
 
 818.141.11
 
-del 13 gennaio 1999 (Stato 1° gennaio 2011)
+del 13 gennaio 1999 (Stato 1° novembre 2012)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 3 capoverso 3 dell’ordinanza del 13 gennaio 19992
@@ -56,14 +56,15 @@ Disposizione transitoria della modifica del 16 gennaio 2006
 Per tutti i medici e laboratori vale fino al 30 settembre 2006 un termine di denuncia
 di un giorno riguardo alle osservazioni che devono essere dichiarate entro due ore
 secondo agli allegati 2 e 3.
-
 RU 1999 1100
 1
-Nuovo testo giusta il n. I dell’O del DFI del 15 dic. 2003 (RU 2003 5205).
+Nuovo testo giusta il n. I dell’O del DFI del 15 dic. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5205).
 2
 RS 818.141.1
 3
-Introdotto dal n. I dell’O del DFI del 16 gen. 2006 (RU 2006 105).
+Introdotto dal n. I dell’O del DFI del 16 gen. 2006, in vigore dal 1° feb. 2006
+(RU 2006 105).
 
 1
 
@@ -427,8 +428,8 @@ S
 data del prelievo, materiale, metodo sierologico, IgM, aumento del titolo IgG  4 o
 sieroconversione.
 
-Nuovo testo giusta il n. I dell’O del DFI del 16 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5515).
+Nuovo testo giusta il n. I dell'O del DFI del 16 nov. 2010 (RU 2010 5515). Aggiornato dal
+n. I dell'O del DFI del 22 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5827).
 
 7
 
@@ -494,13 +495,6 @@ N. meningitidis
 
 C G
 
-data del prelievo, materiale.
-M
-
-soltanto da luogo normalmente sterile,
-diplococchi Gram negativi nel liquor,
-data del prelievo, materiale, sierogruppo.
-
 V. cholerae
 
 C
@@ -524,11 +518,6 @@ S
 aumento del titolo  4, sieroconversione,
 data del prelievo.
 
-S
-
-data del prelievo, materiale, metodo sierologico (IgM, aumento significativo del
-titolo anticorpale, sieroconversione, avidità-IgG, persistenza di IgG nel neonato).
-
 Virus della rabbia
 
 C
@@ -537,7 +526,19 @@ Virus della rosolia
 
 C G
 
+S
+
+data del prelievo, materiale, metodo sierologico (IgM, aumento significativo del
+titolo anticorpale, sieroconversione, avidità-IgG, persistenza di IgG nel neonato).
+
 8
+
+data del prelievo, materiale.
+M
+
+soltanto da luogo normalmente sterile,
+diplococchi Gram negativi nel liquor,
+data del prelievo, materiale, sierogruppo.
 
 818.141.11
 
@@ -568,6 +569,17 @@ C
 data del prelievo, materiale, specie, messa
 in evidenza dei bacilli acidoresistenti nello
 sputum, esame della resistenza.
+
+C. burnetii
+
+G
+
+S
+
+Solo infezioni acute (S=solo IgG e IgM
+specifici contro antigeni della fase II);
+data del prelievo, materiale, metodo,
+anticorpi individuati.
 
 C. trachomatis
 
@@ -609,12 +621,6 @@ Legionella
 
 C G A
 
-N. gonorrhoeae
-
-C G
-
-Plasmodium
-
 S
 
 data del prelievo, materiale, metodo sierologico, titolo degli anticorpi, specie, PCR.
@@ -623,19 +629,27 @@ dell’anno successivo: numero complessivo
 di test eseguiti durante l’anno (secondo il
 metodo e il materiale prelevato) e numero
 di test positivi.
-data del prelievo.
-data del prelievo, specie, metodo
-(microscopico, test rapido).
 
 9
 
 818.141.11
+
+N. gonorrhoeae
 
 Lotta contro le malattie
 
 Metodoa
 
 Commento e altri dati necessari
+
+C G
+
+data del prelievo.
+
+Plasmodium
+
+data del prelievo, specie, metodo
+(microscopico, test rapido).
 
 Prioni
 
@@ -670,10 +684,13 @@ Trichinella spiralis
 Virus della
 chikungunya
 
-MS
+C G
+
+Virus dell’encefalite
+da zecche
+Virus dell’epatite A
 
 MS
-C G
 
 data del prelievo, materiale, titolo degli
 anticorpi, metodo sierologico
@@ -682,21 +699,19 @@ Un test positivo non specifico VDRL/RPR
 solo o combinato con un test negativo
 specifico [TPHA/TPPA, FTA-Abs] non
 deve essere dichiarato.
+
+MS
+
 data del prelievo, materiale.
 
 S
 
 data del prelievo, IgM.
 
-Virus dell’encefalite
-da zecche
-
 S
 
 data del prelievo, metodo, risultato, IgM,
 aumento del titolo  4, sieroconversione.
-
-Virus dell’epatite A
 
 S
 
@@ -734,18 +749,27 @@ risultati positivi (test rapido antigene
 esclusivo): data del prelievo, materiale,
 tipo/sottotipo;
 
+10
+
+rislultati negativi di test d’influenza, non
+sottotipo specifici (test rapido antigene
+esclusivo): numero totale di test a settimana.
+
+818.141.11
+
+Dichiarazioni di medici e laboratori
+
+Metodoa
+
 Virus del Nilo
 occidentale
 (VNO)
 a
 b
 
-10
-
-rislultati negativi di test d’influenza, non
-sottotipo specifici (test rapido antigene
-esclusivo): numero totale di test a settimana.
 G
+
+Commento e altri dati necessari
 
 S
 
@@ -756,9 +780,11 @@ C=coltura/isolato; G=genoma (DNA/RNA); A=antigene; E=microscopia elettronica;
 M =microscopia; S=sierologia.
 senza influenza A(H1N1), apparsa per la prima volta in aprile 2009
 
+11
+
 818.141.11
 
-Dichiarazioni di medici e laboratori
+Lotta contro le malattie
 
 Allegato 47
 (art. 4)
@@ -840,16 +866,16 @@ Acuta Severa)
 
 7
 
+12
+
 Nuovo testo giusta il n. I dell’O del DFI del 16 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5515).
 
-11
-
 818.141.11
 
-Dopo la prima dichiarazione del medico
+Dichiarazioni di medici e laboratori
 
-Lotta contro le malattie
+Dopo la prima dichiarazione del medico
 
 Dopo la dichiarazione di laboratorio
 
@@ -893,8 +919,14 @@ tuberculosis
 a
 b
 
-12
-
 In caso di HIV i laboratori di conferma inviano il modulo complementare al medico
 committente.
 senza Influenza A(H1N1), apparsa per la prima volta in aprile 2009.
+
+13
+
+818.141.11
+
+14
+
+Lotta contro le malattie
