@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20121001-de-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20121101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 9. Januar 2012 (Stand am 1. Oktober 2012)
+vom 9. Januar 2012 (Stand am 1. November 2012)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 6 Absätze 2–4 und 7 Absatz 1 der
@@ -159,21 +159,21 @@ MMP
 VMP
 BUT
 
-142.20
-292.80
-706.85
+109.40
+264.50
+671.65
 
-140.05
-318.15
-737.10
+115.45
+308.05
+726.95
 
-142.20
-292.80
-706.85
+109.40
+264.50
+671.65
 
-140.05
-318.15
-737.10
+115.45
+308.05
+726.95
 
 EU
 
@@ -217,14 +217,14 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-733.60
+716.80
 
 =
 
-408.30
+312.50
 
-Bereinigt gemäss Ziff. I der V des EFD vom 8. Okt. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 5421).
+Bereinigt gemäss Ziff. I der V des EFD vom 8. Okt. 2012 (AS 2012 5421) und vom
+26. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5809).
 SR 632.10 Anhang
 
 Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe
@@ -260,11 +260,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-838.10
+868.80
 
 =
 
-400.90
+328.70
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -297,11 +297,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-858.60
+816.50
 
 =
 
-278.20
+208.80
 
 Andere Ausfuhren6
 
@@ -329,11 +329,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-894.70
+882.70
 
 =
 
-342.10
+314.20
 
 5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert,
 und das Resultat wird um 45 Prozent gekürzt.
@@ -404,24 +404,24 @@ nach EU-Mitgliedstaaten
 Für Ausfuhren
 nach anderen Ländern
 
-21.90a
-21.90a
-21.90a
-21.90a
-21.90a
-21.90a
-21.90a
-21.90°
+21.20a
+21.20a
+21.20a
+21.20a
+21.20a
+21.20a
+21.20a
+21.20°
 15.80c
 
-19.60b
-19.60b
-19.60b
-19.60b
-19.60b
-19.60b
-19.60b
-19.60b
+19.90b
+19.90b
+19.90b
+19.90b
+19.90b
+19.90b
+19.90b
+19.90b
 15.80c
 
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
