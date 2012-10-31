@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/62_62_62"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 21 octobre 1996 sur les banques étrangères en Suisse (Ordonnance de la FINMA sur les banques étrangères, OBE-FINMA)"
 short: "OBE-FINMA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/62_62_62/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-62_62_62-20090101-fr-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/62_62_62/20121101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-62_62_62-20121101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 de l’Autorité fédérale de surveillance
 des marchés financiers sur les banques étrangères en Suisse
 (Ordonnance de la FINMA sur les banques étrangères, OBE-FINMA)1
-du 21 octobre 1996 (Etat le 1er janvier 2009)
+du 21 octobre 1996 (Etat le 1er novembre 2012)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA), 2
 vu l’art. 2, al. 2, de la loi fédérale du 8 novembre 1934 sur les banques (LB)3, 4
@@ -76,7 +76,7 @@ RS 952.02
 952.111
 Art. 2
 
-Banques et caisses d'épargne
+Banques et caisses d’épargne
 
 Activités soumises à une autorisation
 
@@ -101,7 +101,7 @@ FINMA pour ouvrir un comptoir qui n’est pas inscrit au registre du commerce
 (agence).
 3 Lorsque la FINMA a connaissance d’autres activités transfrontalières, elle peut en
 
-informer, aux conditions de l’article 23sexies LB, les autorités de surveillance étrangères compétentes.
+informer, aux conditions de l’article 23sexies LB7, les autorités de surveillance étrangères compétentes.
 Art. 3
 
 Droit applicable
@@ -109,12 +109,36 @@ Droit applicable
 1 Sauf dispositions contraires de la présente ordonnance, la LB, à l’exception des
 
 prescriptions sur les fonds propres (art. 4) et la répartition des risques (art. 4bis), ainsi
-que l’ordonnance du 17 mai 19727 sur les banques, sont applicables.
+que l’ordonnance du 17 mai 19728 sur les banques, sont applicables.
 2 La FINMA peut soumettre entièrement les banques étrangères aux dispositions
 
 applicables aux banques suisses lorsque le droit en vigueur au lieu du siège de la
 banque étrangère ne prévoit pas d’assouplissements équivalents pour les banques
 suisses et qu’aucun traité international ne s’y oppose.
+3 Les dispositions de la LB sur les mesures en cas de risque d’insolvabilité et sur la
+
+faillite bancaire (art. 25 à 37g) ne s’appliquent pas aux représentations des banques
+étrangères. La FINMA peut cependant les déclarer applicables en présence d’un
+motif d’intérêt public suffisant.9
+
+6
+
+7
+8
+9
+
+2
+
+Nouvelle expression selon le ch. I 2 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613). Il a été tenu compte de cette modification dans tout le présent texte.
+Cet article est abrogé. Voir actuellement l’art. 42 de la loi du 22 juin 2007 sur la
+surveillance des marchés financiers (RS 956.1).
+RS 952.02
+Introduit par l’art. 60 al. 2 I de l’O de la FINMA du 30 août 2012 sur l’insolvabilité
+bancaire, en vigueur depuis le 1er nov. 2012 (RO 2012 5573).
+
+Ordonnance de la FINMA sur les banques étrangères
 
 Section 2
 
@@ -124,13 +148,9 @@ Art. 4
 
 Conditions d’octroi de l’autorisation
 
+952.111
+
 1 La FINMA autorise une banque étrangère à ouvrir une succursale lorsque:
-
-6
-
-7
-
-2
 
 a.
 
@@ -141,15 +161,6 @@ b.
 
 la banque étrangère est soumise à une surveillance appropriée qui englobe la
 succursale;
-
-Nouvelle expression selon le ch. I 2 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
-d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
-(RO 2008 5613). Il a été tenu compte de cette modification dans tout le présent texte.
-RS 952.02
-
-Ordonnance de la FINMA sur les banques étrangères
-
-952.111
 
 c.
 
@@ -167,8 +178,7 @@ les autorités de surveillance étrangères compétentes sont en mesure de fourn
 
 f.
 
-les conditions d’autorisation fixées à l’article 3bis, 1er alinéa, LB sont
-remplies;
+les conditions d’autorisation fixées à l’article 3bis, 1er alinéa, LB sont remplies;
 
 g.
 
@@ -200,29 +210,20 @@ a.
 
 requérir une autorisation pour chacune d’entre elles;
 
+3
+
+952.111
 b.
+
+Banques et caisses d’épargne
 
 désigner la succursale responsable des contacts avec la FINMA.
 
 2 Les succursales doivent respecter collectivement les prescriptions de la LB, de
 
-l’ordonnance du 17 mai 19728 sur les banques et de la présente ordonnance. Un seul
-rapport d’audit9 suffit.
-
-8
-9
-
-RS 952.02
-Nouvelle expression selon le ch. I 2 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
-d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
-(RO 2008 5613). Il a été tenu compte de cette modification dans tout le présent texte.
-
-3
-
-952.111
+l’ordonnance du 17 mai 197210 sur les banques et de la présente ordonnance. Un
+seul rapport d’audit11 suffit.
 Art. 7
-
-Banques et caisses d'épargne
 
 Sûretés
 
@@ -265,30 +266,32 @@ de gestion de la banque étrangère et en remet un exemplaire à la FINMA.
 2 Le rapport de gestion de la banque étrangère doit être rédigé dans une langue
 
 officielle suisse ou en anglais.
+
+10
+11
+
+4
+
+RS 952.02
+Nouvelle expression selon le ch. I 2 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613). Il a été tenu compte de cette mod. dans tout le texte.
+
+Ordonnance de la FINMA sur les banques étrangères
+
 Art. 10
+
+952.111
 
 Rapport d’audit
 
-1 La société d’audit10 rédige son rapport dans une langue officielle suisse et le remet
+1 La société d’audit12 rédige son rapport dans une langue officielle suisse et le remet
 
 au gérant responsable de la succursale et à la FINMA.
 2 La succursale transmet le rapport d’audit à l’organe de la banque étrangère respon-
 
 sable de l’activité de la succursale.
-
-10
-
-4
-
-Nouvelle expression selon le ch. I 2 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
-d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
-(RO 2008 5613).
-
-Ordonnance de la FINMA sur les banques étrangères
-
 Art. 11
-
-952.111
 
 Dissolution d’une succursale
 
@@ -308,8 +311,7 @@ Conditions d’octroi de l’autorisation
 agence lorsque:
 a.
 
-les conditions d’autorisation fixées à l’article 3bis, 1er alinéa, LB sont
-remplies;
+les conditions d’autorisation fixées à l’article 3bis, 1er alinéa, LB sont remplies;
 
 b.
 
@@ -335,12 +337,21 @@ Art. 14
 Conditions d’octroi de l’autorisation
 
 La FINMA autorise une banque étrangère à ouvrir une représentation lorsque:
-
-11
-
 a.
 
+12
+
 la banque étrangère est soumise dans son pays à une surveillance appropriée;
+
+Nouvelle expression selon le ch. I 2 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+
+5
+
+952.111
+
+Banques et caisses d’épargne
 
 b.
 
@@ -349,7 +360,7 @@ les autorités étrangères de surveillance compétentes ne formulent aucune obj
 c.
 
 la réciprocité au sens de l’article 5, 2e alinéa, de l’ordonnance du 17 mai
-197211 sur les banques est garantie, sous réserve des dispositions divergentes
+197213 sur les banques est garantie, sous réserve des dispositions divergentes
 d’engagements internationaux, et que
 
 d.
@@ -357,14 +368,7 @@ d.
 les personnes chargées de la direction de la représentation présentent toutes
 garanties d’une activité irréprochable de représentant.
 
-RS 952.02
-
-5
-
-952.111
 Art. 15
-
-Banques et caisses d'épargne
 
 Représentations multiples
 
@@ -398,7 +402,7 @@ Art. 18
 
 Abrogation du droit en vigueur
 
-L’ordonnance de la commission des banques du 22 mars 198412 concernant les
+L’ordonnance de la commission des banques du 22 mars 198414 concernant les
 banques étrangères en Suisse est abrogée.
 Art. 19
 
@@ -408,8 +412,10 @@ Entrée en vigueur
 2 Les comptes annuels peuvent être dressés selon la présente ordonnance pour la
 première fois le 31 décembre 1996.
 
-12
+13
+14
 
 6
 
+RS 952.02
 [RO 1984 604]
