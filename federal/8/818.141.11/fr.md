@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Ordonnance du DFI du 13 janvier 1999 sur les déclarations de médecin et de laboratoire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20110101-fr-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20121101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20121101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les déclarations de médecin et de laboratoire1
 
 818.141.11
 
-du 13 janvier 1999 (Etat le 1er janvier 2011)
+du 13 janvier 1999 (Etat le 1er novembre 2012)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 3, al. 3, de l’ordonnance du 13 janvier 1999 sur la déclaration2,
@@ -54,25 +54,33 @@ Disposition transitoire concernant la modification du 16 janvier 2006
 En ce qui concerne les observations qui doivent être déclarées dans un délai de deux
 heures, conformément aux annexes 2 et 3, un délai imparti d’un jour est applicable
 jusqu’au 30 septembre 2006 à tous les médecins et les laboratoires.
+
+RO 1999 1100
+1
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 déc. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 5205).
+2
+RS 818.141.1
+3
+Introduit par le ch. I de l’O du DFI du 16 janv. 2006, en vigueur depuis le 1er fév. 2006
+(RO 2006 105).
+
+1
+
+818.141.11
 Art. 5
+
+Lutte contre les maladies
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 1999.
 
-RO 1999 1100
-1
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 déc. 2003 (RO 2003 5205).
 2
-RS 818.141.1
-3
-Introduit par le ch. I de l’O du DFI du 16 janv. 2006 (RO 2006 105).
-
-1
 
 818.141.11
 
-Lutte contre les maladies
+Déclarations de médecin et de laboratoire
 
 Annexe 14
 (art. 1)
@@ -155,16 +163,16 @@ tuberculosis
 
 4
 
-2
-
 Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5515).
 
+3
+
 818.141.11
 
-Déclarations de médecin et de laboratoire
-
 Déclaration initiale de médecin
+
+Lutte contre les maladies
 
 Déclaration de laboratoire
 
@@ -178,14 +186,13 @@ Déclaration de laboratoire
 – Virus de la rubéole
 a
 
+4
+
 sans Influenza A(H1N1), apparu pour la première fois en avril 2009
 
-3
+Déclarations de médecin et de laboratoire
 
 818.141.11
-
-Lutte contre les maladies
-
 Annexe 25
 (art. 2)
 
@@ -246,8 +253,6 @@ b
 
 5
 
-4
-
 d’un collègue avec titre FMH de spécialiste en infectiologie (ou en médecine tropicale et
 médecine de voyages)
 sans Influenza A(H1N1), apparu pour la première fois en avril 2009
@@ -255,9 +260,11 @@ sans Influenza A(H1N1), apparu pour la première fois en avril 2009
 Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5515).
 
-Déclarations de médecin et de laboratoire
+5
 
 818.141.11
+
+Lutte contre les maladies
 
 Liste des observations que les médecins doivent déclarer de leur propre initiative aux
 médecins cantonaux.
@@ -333,11 +340,11 @@ début du traitement avec  3 antituberculeux différents
 ou mise en évidence par culture des mycobactéries
 du complexe M. tuberculosis (ne pas déclarer chimiothérapie préventive ou test de Mantoux positif)
 
-5
+6
 
 818.141.11
 
-Lutte contre les maladies
+Déclarations de médecin et de laboratoire
 
 Annexe 36
 (art. 3)
@@ -427,14 +434,15 @@ date du prélèvement, matériel
 
 6
 
-6
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010 (RO 2010 5515). Mise à
+jour selon le ch. I de l’O du DFI du 22 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5827).
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5515).
+7
 
 818.141.11
 
-Déclarations de médecin et de laboratoire
+Lutte contre les maladies
 
 Méthodea
 
@@ -531,17 +539,17 @@ significative du titre, séroconversion,
 avidité des IgG, persistance des IgG chez
 le nouveau-né)
 
+8
+
 C G
 
 date du prélèvement, matériel
 
 S
 
-7
-
 818.141.11
 
-Lutte contre les maladies
+Déclarations de médecin et de laboratoire
 
 Méthodea
 
@@ -552,8 +560,16 @@ Brucella
 
 C
 
+C. burnetii
+
 date du prélèvement, espèce, matériel,
 résultat
+G
+
+S
+
+seulement infections aiguës (sous S seulement des IgG et IgM spécifiques contre des
+antigènes de la phase II); date du prélèvement, matériel, méthode, anticorps dépistés.
 
 C. trachomatis
 
@@ -616,9 +632,6 @@ S. pneumoniae
 
 C G
 
-seulement du matériel normalement stérile;
-date du prélèvement, matériel, type
-
 Salmonella
 
 C
@@ -633,11 +646,10 @@ date du prélèvement, espèce
 
 T. pallidum
 
-Trichinella spiralis
-
-8
-
 G
+
+seulement du matériel normalement stérile;
+date du prélèvement, matériel, type
 
 MS
 
@@ -649,21 +661,25 @@ ou accompagné d’un test spécifique négatif
 [TPHA/TPPA, FTA-Abs] ne doit pas être
 déclaré
 
-MS
-
-date du prélèvement, matériel
+9
 
 818.141.11
 
-Déclarations de médecin et de laboratoire
-
-VIH
+Lutte contre les maladies
 
 Méthodea
 
+Trichinella spiralis
+
+VIH
+
 Commentaire et compléments nécessaires
 
+MS
+
 C G A S
+
+date du prélèvement, matériel
 
 Laboratoires de confirmation: selon le
 concept de test VIH (Bull. OFSP 2006;
@@ -686,16 +702,15 @@ sang
 
 Virus du
 chikungunya
+Virus de
+l’encéphalite
+à tiques
 
 C G
 
 S
 
 IgM; date du prélèvement
-
-Virus de
-l’encéphalite
-à tiques
 
 S
 
@@ -705,8 +720,6 @@ IgM, augmentation du titre  4, séroconversion
 Virus de l’hépatite A
 
 S
-
-IgM anti-HA; date du prélèvement
 
 Virus de l’hépatite B
 
@@ -733,16 +746,19 @@ C G A S
 résultats positifs (à l’exclusion d’un test
 rapide antigène): date du prélèvement,
 matériel, type/sous-type;
+
+10
+
+IgM anti-HA; date du prélèvement
+
 résultats négatifs des tests d’influenza non
 spécifiques aux sous-types: nombre total
 des tests par semaine (à l’exclusion d’un
 test rapide antigène)
 
-9
-
 818.141.11
 
-Lutte contre les maladies
+Déclarations de médecin et de laboratoire
 
 Méthodea
 
@@ -750,8 +766,6 @@ Virus du Nil
 occidental (VNO)
 a
 b
-
-10
 
 G
 
@@ -767,9 +781,11 @@ C=culture/isolat, G=génome (ADN/ARN), A=antigène, E=microscopie électronique,
 M=microscopie, S=méthodes sérologiques pour anticorps;.
 sans Influenza A(H1N1), apparu pour la première fois en avril 2009
 
+11
+
 818.141.11
 
-Déclarations de médecin et de laboratoire
+Lutte contre les maladies
 
 Annexe 47
 (art. 4)
@@ -847,16 +863,16 @@ Aigu Sévère)
 
 7
 
+12
+
 Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5515).
 
-11
-
 818.141.11
 
-Après déclaration initiale
+Déclarations de médecin et de laboratoire
 
-Lutte contre les maladies
+Après déclaration initiale
 
 Après déclaration du laboratoire
 
@@ -899,8 +915,14 @@ tuberculosis
 a
 b
 
-12
-
 Pour les cas de VIH, les laboratoires de confirmation envoient eux-mêmes le formulaire
 de déclaration complémentaire au médecin qui a demandé la sérologie.
 sans Influenza A(H1N1), apparu pour la première fois en avril 2009
+
+13
+
+818.141.11
+
+14
+
+Lutte contre les maladies
