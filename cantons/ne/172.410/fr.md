@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.410"
 title: "Règlement d'application de la loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2007-04-23"
-source: "https://www.lexfind.ch/tolv/59145/fr"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/59146/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11193"
 format: "pdf"
 ---
@@ -18,10 +18,10 @@ Règlement d'application
 de la loi sur le fonds d'aide aux communes (RALFAC)
 
 Etat au
-23 avril 2007
+1er novembre 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le fonds d'aide aux communes (LFAC), du 3 décembre 20011);
+vu la loi sur le fonds d'aide aux communes (LFAC), du 3 décembre 2001 1);
 sur la proposition de la conseillère d'Etat, cheffe du Département des finances
 et des affaires sociales,
 arrête:
@@ -144,9 +144,6 @@ Demande et
 formes de l'aide
 
 Art. 12
-
-2
-
 2
 
 1
@@ -155,6 +152,8 @@ Les articles 5 à 7 du présent règlement s'appliquent par analogie.
 
 L'aide est accordée en principe sous forme d'un subside, le prêt sans intérêt
 intervenant à titre complémentaire.
+
+2
 
 172.410
 IV. Aides d'encouragement
@@ -302,24 +301,31 @@ soumise au référendum facultatif.
 Versement du
 subside
 
-Art. 22 Le subside d'aide à la fusion est versé dans l'année qui suit l'entrée
-en vigueur de la fusion.
+Art. 225) 1Le subside d'aide à la fusion est versé en 3 tranches successives,
+le premier tiers étant versé l'année de l'entrée en vigueur de la fusion.
+2
+
+L'Etat peut, selon ses disponibilités, verser des acomptes annuels supérieurs
+à ceux prévus à l'alinéa 1er et diminuer ainsi l'échelonnement des versements.
 
 4)
+5)
 
 4
 
 Teneur selon A du 23 avril 2007 (FO 2007 N° 30)
+Teneur selon A du 24 octobre 2012 (FO 2012 N° 44) avec effet au 1er novembre 2012
 
 172.410
+
 V. Dispositions finales
 Abrogation
 
 Art. 23 Sont abrogés:
 – le règlement d'exécution de la loi concernant la création et l'utilisation du
 fonds de compensation destiné à venir en aide aux communes dont la
-situation financière est difficile, du 8 février 19525),
-– l'arrêté provisoire d'exécution de la LFAC, du 30 janvier 20026).
+situation financière est difficile, du 8 février 19526),
+– l'arrêté provisoire d'exécution de la LFAC, du 30 janvier 2002 7).
 
 Exécution
 
@@ -338,8 +344,8 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
 6)
+7)
 
 RLN II 354
 Non publié
