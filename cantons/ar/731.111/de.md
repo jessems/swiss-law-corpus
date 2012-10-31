@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "731.111"
 title: "Strassenverordnung"
 lang: "de"
-version: "2010-02-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/731.111/versions/364/show_as_json"
+version: "2012-11-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/731.111/versions/770/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2016"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassenverordnung
 
 (StrV)
 
-vom 19.01.2010 (Stand 01.02.2010)
+vom 19.01.2010 (Stand 01.11.2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -96,9 +96,7 @@ beschliesst:
 - b) Trottoirs, Geh- und Radwege entlang von Kantonsstrassen;
 - c) bestehende oder geplante Strassen privater Eigentümer, die von der Gemeinde zu Eigentum übernommen werden.
 
-###### Art. 8 Strassennamen und Hausnummern
-
-<sup>1</sup> Die Bezeichnung der Namen der Strassen und der zugehörigen Hausnummern ist Sache der Gemeinden.
+###### Art. 8 \* …
 
 # (2.) II. Strassenbenützung
 
@@ -398,12 +396,14 @@ Lf. Nr. / Abl. 1133
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 19.01.2010 | 01.02.2010 | Erlass | Erstfassung | 1133 |
+| 23.10.2012 | 01.11.2012 | Art. 8 | aufgehoben | 1234 / 2012, S. 1254 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 19.01.2010 | 01.02.2010 | Erstfassung | 1133 |
+| Art. 8 | 23.10.2012 | 01.11.2012 | aufgehoben | 1234 / 2012, S. 1254 |
 
 [^1]: StrG (bGS 731.11)
 [^2]: SN 640041
