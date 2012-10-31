@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Ordinanza del 4 marzo 2011 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2012-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20120716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20120716-it-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20121101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli di sicurezza relativi alle persone
 120.4
 
 (OCSP)
-del 4 marzo 2011 (Stato 16 luglio 2012)
+del 4 marzo 2011 (Stato 1° novembre 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoversi 1, 3 e 4, 21 capoversi 1, 4 e 5 nonché 30 della legge
@@ -132,8 +132,8 @@ a.
 le persone soggette all’obbligo di leva e i militari previsti per assumere una
 delle funzioni di cui all’allegato 2;
 
-Abrogato dal n. I dell'O del 15 giu. 2012, con effetto dal 16 lug. 2012 (RU 2012 3765).
-Nuovo testo giusta il n. I dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012
+Abrogato dal n. I dell’O del 15 giu. 2012, con effetto dal 16 lug. 2012 (RU 2012 3765).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2012, in vigore dal 1° apr. 2012
 (RU 2012 1153).
 
 Controlli di sicurezza relativi alle persone
@@ -432,9 +432,9 @@ sono nominate dal Consiglio federale, eccettuati:
 1. i vicecancellieri della Confederazione,
 
 RS 361.4
-Nuovo testo giusta il n. I dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012
+Nuovo testo giusta il n. I dell’O del 9 mar. 2012, in vigore dal 1° apr. 2012
 (RU 2012 1153).
-Nuovo testo giusta il n. I dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012
+Nuovo testo giusta il n. I dell’O del 9 mar. 2012, in vigore dal 1° apr. 2012
 (RU 2012 1153).
 
 Controlli di sicurezza relativi alle persone
@@ -496,7 +496,7 @@ a.
 per gli agenti della Confederazione: l’autorità competente per la preparazione dell’assunzione o per l’attribuzione dei compiti;
 
 RU 2012 397
-Introdotto dal n. I dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
+Introdotto dal n. I dell’O del 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
 
 7
 
@@ -518,8 +518,9 @@ bbis.17 per i militi della protezione civile: l’ufficio cantonale responsabile
 protezione civile;
 c.
 
-per i terzi che partecipano a progetti classificati a partire dal livello di classificazione CONFIDENZIALE: l’autorità che conferisce il mandato e le imprese titolari di un valido attestato di sicurezza nel quadro della procedura di
-tutela del segreto;
+per i terzi che partecipano a progetti classificati a partire dal livello di classificazione CONFIDENZIALE: l’autorità che conferisce il mandato e le
+imprese titolari di un valido attestato di sicurezza nel quadro della procedura
+di tutela del segreto;
 
 d.
 
@@ -633,7 +634,7 @@ del controllo.
 
 18
 
-Nuovo testo giusta il n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
+Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012
 (RU 2012 3765).
 
 9
@@ -982,13 +983,17 @@ Portavoce
 Uscieri del Consiglio federale
 Autisti del Consiglio federale
 Membri degli stati maggiori per le situazioni straordinarie
-Membri dell’Organo direttivo in materia di sicurezza e loro supplenti permanenti
-Direttori degli aggruppamenti e degli Uffici nonché loro supplenti
+Membri del Comitato ristretto Sicurezza
+Membri dell’Autorità di controllo indipendente per l’esplorazione radio e della sua
+segreteria
+Direttori degli aggruppamenti e degli Uffici nonché i loro supplenti
 Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 
 27
 
-Aggiornato n. II dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
+Aggiornato n. II dell’O del 9 mar. 2012 (RU 2012 1153) e dall’art. 15 n. 1 dell’O del
+17 ott. 2012 sulla condotta della guerra elettronica e sull’esplorazione radio, in vigore dal
+1° nov. 2012 (RU 2012 5527).
 
 15
 
@@ -1933,7 +1938,7 @@ Tutte
 
 28
 
-Aggiornato dal n. III 1 dell’O del 30 nov. 2011 (RU 2011 5903) e dal n. II dell'O del
+Aggiornato dal n. III 1 dell’O del 30 nov. 2011 (RU 2011 5903) e dal n. II dell’O del
 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
 
 120.4
