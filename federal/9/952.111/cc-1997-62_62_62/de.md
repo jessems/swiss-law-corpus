@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/62_62_62"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 21. Oktober 1996 über die ausländischen Banken in der Schweiz (Auslandbankenverordnung-FINMA, ABV-FINMA)"
 short: "ABV-FINMA"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/62_62_62/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-62_62_62-20090101-de-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/62_62_62/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-62_62_62-20121101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Eidgenössischen Finanzmarktaufsicht
 952.111
 
 (Auslandbankenverordnung-FINMA, ABV-FINMA)1
-vom 21. Oktober 1996 (Stand am 1. Januar 2009)
+vom 21. Oktober 1996 (Stand am 1. November 2012)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),2
 gestützt auf Artikel 2 Absatz 2 des Bankengesetzes vom 8. November 19343
@@ -63,7 +63,7 @@ von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Ja
 SR 952.0
 4
 Fassung gemäss Ziff. I 2 der V der FINMA vom 20. Nov. 2008 über die Anpassung
-von Behördenver-ordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
 (AS 2009 5613).
 5
 SR 952.02
@@ -98,7 +98,7 @@ Errichtung einer Geschäftsstelle, die nicht im Handelsregister eingetragen ist 
 
 3 Erhält die FINMA Kenntnis von anderen grenzüberschreitenden Tätigkeiten, so
 
-kann sie die zuständigen ausländischen Aufsichtsbehörden unter den Voraussetzungen von Artikel 23sexies des BankG informieren.
+kann sie die zuständigen ausländischen Aufsichtsbehörden unter den Voraussetzungen von Artikel 23sexies des BankG7 informieren.
 Art. 3
 
 Anwendbares Recht
@@ -106,11 +106,16 @@ Anwendbares Recht
 1 Soweit diese Verordnung nichts anderes vorschreibt, gelten das BankG, mit Aus-
 
 nahme der Vorschriften über die eigenen Mittel (Art. 4) und die Risikoverteilung
-(Art. 4bis), sowie die BankV7.
+(Art. 4bis), sowie die BankV8.
 2 Die FINMA kann ausländische Banken vollständig den Bestimmungen für inländi-
 
 sche Banken unterstellen, sofern das Recht am Ort des Hauptsitzes der ausländischen Bank den schweizerischen Banken keine gleichwertigen Erleichterungen
 gewährt und kein Staatsvertrag entgegensteht.
+3 Auf Vertretungen von ausländischen Banken finden die Bestimmungen des BankG
+
+über die Massnahmen bei Insolvenzgefahr und den Bankenkonkurs (Art. 25–37g)
+keine Anwendung. Die FINMA kann sie jedoch dann für anwendbar erklären, wenn
+ein hinreichendes öffentliches Interesse vorliegt.9
 
 2. Abschnitt: Zweigniederlassungen
 Art. 4
@@ -120,12 +125,26 @@ Bewilligungsvoraussetzungen
 1 Die FINMA erteilt der ausländischen Bank eine Bewilligung zur Errichtung einer
 
 Zweigniederlassung, wenn:
-
 6
 
 7
+8
+9
 
 2
+
+Fassung gemäss Ziff. I 2 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Dieser Art. ist aufgehoben. Siehe heute: Art. 42 des Finanzmarktaufsichtsgesetzes vom
+22. Juni 2007 (SR 956.1).
+SR 952.02
+Eingefügt durch Art. 60 Abs. 2 der Bankeninsolvenzverordnung-FINMA vom
+30. Aug. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5573).
+
+Auslandbankenverordnung-FINMA
+
+952.111
 
 a.
 
@@ -141,19 +160,12 @@ c.
 
 die zuständigen ausländischen Aufsichtsbehörden keine Einwände gegen die
 Errichtung einer Zweigniederlassung erheben;
-Fassung gemäss Ziff. I 2 der V der FINMA vom 20. Nov. 2008 über die Anpassung
-von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
-(AS 2008 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-SR 952.02
-
-Auslandbankenverordnung-FINMA
-
-952.111
 
 d.
 
 die zuständigen ausländischen Aufsichtsbehörden sich verpflichten, die
-FINMA en unverzüglich zu benachrichtigen, wenn Umstände eintreten, welche die Interessen der Gläubiger ernsthaft gefährden könnten;
+FINMA unverzüglich zu benachrichtigen, wenn Umstände eintreten, welche
+die Interessen der Gläubiger ernsthaft gefährden könnten;
 
 e.
 
@@ -202,29 +214,24 @@ unter ihnen eine bezeichnen, die für die Beziehungen zur FINMA verantwortlich i
 2 Diese
 
 Zweigniederlassungen müssen die Voraussetzungen des BankG, der
-BankV8 und dieser Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht9.
+BankV10 und dieser Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht11.
 
+10
+
+SR 952.02
+
+3
+
+952.111
 Art. 7
+
+Banken und Sparkassen
 
 Sicherheiten
 
 Die FINMA kann die Zweigniederlassung zur Leistung einer Sicherheit verpflichten,
 wenn der Schutz der Gläubiger es erfordert.
-
-8
-9
-
-SR 952.02
-Ausdruck gemäss Ziff. I 2 der V der FINMA vom 20. Nov. 2008 über die Anpassung
-von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
-(AS 2009 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-
-3
-
-952.111
 Art. 8
-
-Banken und Sparkassen
 
 Erstellen der Jahresrechnung und der Zwischenabschlüsse der
 Zweigniederlassung
@@ -266,30 +273,36 @@ Art. 10
 
 Prüfbericht
 
-1 Die Prüfgesellschaft10 fasst ihren Bericht in einer schweizerischen Amtssprache ab
+1 Die Prüfgesellschaft12 fasst ihren Bericht in einer schweizerischen Amtssprache ab
 
 und stellt ihn dem verantwortlichen Leiter der Zweigniederlassung und der FINMA
 zu.
 2 Die Zweigniederlassung übermittelt den Prüfbericht an diejenige Stelle der auslän-
 
 dischen Bank, die für die Geschäftstätigkeit der Zweigniederlassung zuständig ist.
-Art. 11
 
-Aufhebung einer Zweigniederlassung
+11
 
-Die ausländische Bank holt vor der Aufhebung einer Zweigniederlassung die Genehmigung der FINMA ein.
-
-10
+12
 
 4
 
+Ausdruck gemäss Ziff. I 2 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2009 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Ausdruck gemäss Ziff. I 2 der V vom 20. November über die Anpassung von
 Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
 (AS 2009 5613).
 
 Auslandbankenverordnung-FINMA
 
+Art. 11
+
 952.111
+
+Aufhebung einer Zweigniederlassung
+
+Die ausländische Bank holt vor der Aufhebung einer Zweigniederlassung die Genehmigung der FINMA ein.
 
 3. Abschnitt: Agenturen
 Art. 12
@@ -324,6 +337,9 @@ Bewilligungsvoraussetzungen
 
 Die FINMA erteilt der ausländischen Bank eine Bewilligung zur Errichtung einer
 Vertretung, wenn:
+
+13
+
 a.
 
 die ausländische Bank einer angemessenen Aufsicht untersteht;
@@ -335,21 +351,25 @@ Errichtung der Vertretung erheben;
 
 c.
 
-das Gegenrecht im Sinne von Artikel 5 Absatz 2 der BankV11 gewährleistet
+das Gegenrecht im Sinne von Artikel 5 Absatz 2 der BankV13 gewährleistet
 ist; anderslautende internationale Verpflichtungen bleiben vorbehalten; und
 
 d.
 
 die mit ihrer Leitung betrauten Personen Gewähr für eine einwandfreie Vertretungstätigkeit bieten.
 
+SR 952.02
+
+5
+
+952.111
 Art. 15
+
+Banken und Sparkassen
 
 Mehrere Vertretungen
 
 Errichtet eine ausländische Bank mehrere Vertretungen in der Schweiz, so muss sie:
-
-11
-
 a.
 
 für jede eine Bewilligung einholen;
@@ -358,14 +378,7 @@ b.
 
 unter ihnen eine bezeichnen, die für die Beziehungen zur FINMA verantwortlich ist.
 
-SR 952.02
-
-5
-
-952.111
 Art. 16
-
-Banken und Sparkassen
 
 Geschäftsbericht
 
@@ -382,7 +395,7 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Auslandbankenverordnung vom 22. März 198412 wird aufgehoben.
+Die Auslandbankenverordnung vom 22. März 198414 wird aufgehoben.
 Art. 19
 
 Inkrafttreten
@@ -392,7 +405,7 @@ Inkrafttreten
 
 ordnung erstellt werden.
 
-12
+14
 
 6
 
