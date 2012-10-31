@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/179022/fr"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/179023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31759"
 format: "pdf"
 ---
@@ -41,9 +41,10 @@ b) prestations financières;
 c) insertion professionnelle. (6)
 Art. 3 Organes d'exécution
 1 L'Hospice général est l'organe d'exécution de la présente loi sous la surveillance du département de la solidarité et de l'emploi (ci-après : département).
-2 Le service des prestations complémentaires (2) gère et verse, pour le compte de l'Hospice général, les prestations d'aide sociale pour les personnes en âge AVS ou au bénéfice d’une
-rente AI qui séjournent durablement dans un établissement médico-social ou dans un établissement accueillant des personnes handicapées. Les modalités de la gestion et les
-conditions spécifiques de l’aide financière font l’objet d’un règlement du Conseil d’Etat.
+2 Le service des prestations complémentaires gère et verse les prestations d'aide sociale pour les personnes :
+a) en âge AVS;
+b) au bénéfice d'une rente de l'assurance-invalidité, au sens de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959;
+c) au bénéfice de prestations complémentaires familiales. (7)
 3 Le département peut désigner d’autres organes d’exécution.
 Art. 4 Collaboration interinstitutionnelle
 1 L'Hospice général collabore avec d’autres organismes publics et privés pour atteindre les buts de la présente loi.
@@ -164,7 +165,7 @@ b) les délais dans lesquels ces objectifs doivent être atteints;
 c) les moyens à mettre en œuvre à cet effet, en précisant à qui ils incombent.
 2 Une évaluation doit être effectuée :
 a) à l’échéance des délais fixés à l’alinéa 1, lettre b, du présent article; ou
-b) six mois au plus tard après le dépôt de la demande au sens de l’article 31 de la présente loi, si les délais fixés à l’alinéa 1, lettre b, du présent article, dépassent cette durée.
+b) 6 mois au plus tard après le dépôt de la demande au sens de l’article 31 de la présente loi, si les délais fixés à l’alinéa 1, lettre b, du présent article, dépassent cette durée.
 3 Le contrat est réadapté en fonction de l’évolution de la situation, et doit tenir compte des objectifs atteints.
 Art. 19(6)
 Art. 20 Collaboration du bénéficiaire
@@ -180,9 +181,9 @@ ne dépasse pas les limites fixées par règlement du Conseil d'Etat.
 a) le forfait pour l'entretien fixé par règlement du Conseil d'Etat;
 b) le loyer ainsi que les charges ou, si le demandeur est propriétaire de sa demeure permanente, les intérêts hypothécaires, dans les limites fixées par règlement du Conseil
 d'Etat;
+
 c) la prime d'assurance-maladie obligatoire des soins, mais au maximum le montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l'intérieur,
 sous réserve des exceptions temporaires prévues par règlement du Conseil d'Etat pour les nouvelles personnes présentant une demande d'aide sociale et dont la prime
-
 d'assurance-maladie obligatoire dépasse la prime moyenne cantonale;
 d) les prestations circonstancielles destinées à prendre en charge d'autres frais, définies par règlement du Conseil d'Etat.
 3 Le Conseil d'Etat définit par règlement les suppléments d'intégration pris en compte, en dérogation à l'article 25, alinéa 1, lettre a, dans le calcul du droit aux prestations d'aide
@@ -264,6 +265,7 @@ s'applique à tous les legs ou donations.
 3 Ces obligations valent pour tous les membres du groupe familial.
 Art. 34 Examen médical
 L’Hospice général peut demander au bénéficiaire de se soumettre à l’examen de son médecin-conseil lorsqu'il est en incapacité de travail et que l’Hospice général ne peut, sur la base
+
 des données médicales en sa possession, se déterminer sur l’ouverture ou le maintien du droit aux prestations d’aide sociale.
 
 Section 7 Réduction, refus, suspension et suppression des prestations d'aide financière
@@ -348,9 +350,9 @@ Art. 42B(6) Stage d'évaluation à l'emploi
 peut être considéré comme une évaluation définitive de la capacité des bénéficiaires à se réinsérer sur le marché de l’emploi. Le stage d’évaluation précède l'octroi de toute mesure
 d'insertion professionnelle.
 2 En cas d’évolution significative de sa situation, une personne au bénéfice de l’aide sociale peut demander ou se voir proposer la participation à un nouveau stage. Les modalités et la
+
 durée de ce dernier tiennent compte de ce qui a été précédemment effectué et évalué.
 3 Pour toute personne venant d'épuiser ses droits en matière d'assurance-chômage fédérale ou cantonale, le stage d'évaluation à l'emploi est prescrit dès l'ouverture du droit aux
-
 prestations d'aide financière.
 4 Pour toute autre personne nouvellement bénéficiaire de prestations d'aide financière, une décision quant à l'octroi du stage d'évaluation à l'emploi est prise dans un délai de 4
 semaines dès l'ouverture du droit.
@@ -434,9 +436,9 @@ général sur demande écrite et motivée, les renseignements qui lui sont néce
 a) fixer ou modifier des prestations;
 b) réclamer le remboursement de prestations;
 c) prévenir des versements indus.
+
 2 Dans la mesure où aucun intérêt prépondérant ne s’y oppose, l'Hospice général fournit, sur demande écrite et motivée, des renseignements aux organismes chargés d'appliquer les
 législations fédérale et cantonale en matière de sécurité sociale et d'aide sociale lorsqu’ils sont nécessaires pour :
-
 a) fixer ou modifier les prestations;
 b) réclamer le remboursement de prestations;
 c) prévenir des versements indus.
@@ -549,6 +551,7 @@ n.t. : 22, 25 (note), 25/1
 60/3, 60/4, 60/5, 60/6, 60/7, 60/8, 60/9, 60/10, 60/11, 60/12;
 n.t. : intitulé de la loi, 12/1, 15/b, 15/c, 22/3, 23/3, 56/2;
 a. : 19
+7. n.t. : 3/2
 
 26.06.2008
 11.11.2008
@@ -562,3 +565,5 @@ a. : 19
 
 01.01.2011 01.01.2011
 11.02.2011 01.02.2012
+
+11.02.2011 01.11.2012
