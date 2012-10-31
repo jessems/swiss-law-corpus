@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/50838/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/50839/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ den Regierungsmitgliedern sowie der Kanzleidirektorin oder dem Kanzleidirektor z
 1) BR 110.100
 2) BR 170.300
 
-1.01.2012
+01.11.2012
 
 1
 
@@ -115,7 +115,7 @@ b) Departement für Justiz, Sicherheit und Gesundheit
 c) Erziehungs-, Kultur- und Umweltschutzdepartement
 d) Departement für Finanzen und Gemeinden
 e) Bau-, Verkehrs- und Forstdepartement
-1.01.2012
+01.11.2012
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 f)
@@ -153,14 +153,13 @@ Sie können für bestimmte Sachbereiche weitere Unterschriftsberechtigungen fest
 1
 
 Art. 14
+1
 Die Delegation der Unterschriftsberechtigung hat in Form einer generel- 3. Form der
 Unterschriftslen Umschreibung zu erfolgen.
 delegation,
 2
 Auf Verlangen ist Aussenstehenden Einsicht in die Grundlagen der Un- Öffentlichkeit
 terschriftsdelegation zu geben.
-1
-
 Art. 15
 1
 Einzelverfügungen und Beschwerdeentscheide sind in der Regel eigen- Unterzeichnungsformen
@@ -169,7 +168,7 @@ händig zu unterzeichnen.
 In besonderen Fällen, namentlich bei zeitlicher Dringlichkeit oder wenn fügungen und
 Einzelverfügungen in grösserer Zahl erlassen werden, kann die Unter- Beschwerdeentscheide
 zeichnung mit Faksimile-Stempel oder elektronischer Vorlage erfolgen.
-1.01.2012
+01.11.2012
 
 3
 
@@ -213,7 +212,7 @@ Diese Verordnung tritt zusammen mit dem Regierungs- und Verwaltungsorganisations
 
 4
 
-1.01.2012
+01.11.2012
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
@@ -267,7 +266,7 @@ g) Raumentwicklung
 – Bauen ausserhalb der Bauzonen
 h) Wohnungsbau und Mietwesen
 
-1.01.2012
+01.11.2012
 
 5
 
@@ -327,7 +326,7 @@ a) Kantonspolizei
 
 6
 
-1.01.2012
+01.11.2012
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
@@ -395,7 +394,7 @@ h) Krankenversicherung
 1) Fassung gemäss Art. 49 Ziff. 1 VO zum Einführungsgesetz zur Ausländer- und
 
 Asylgesetzgebung; BR 618.110; am 1. August 2009 in Kraft getreten.
-1.01.2012
+01.11.2012
 
 7
 
@@ -465,7 +464,7 @@ Wasser und Abwasser
 Abfall und Kies
 Luft, Lärm, Strahlen
 
-1.01.2012
+01.11.2012
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
@@ -519,7 +518,7 @@ c) Hochbau
 1) Fassung gemäss Anhang Ziffer 1 RVzEGzZPO, KA 2010, S. 4824; am 1. Januar
 
 2011 in Kraft getreten.
-1.01.2012
+01.11.2012
 
 9
 
@@ -603,7 +602,7 @@ k) Protokolldienst für Anlässe der Regierung
 
 10
 
-1.01.2012
+01.11.2012
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
@@ -642,7 +641,7 @@ folgt:
 a) Departementssekretariat
 b) Amt für Justizvollzug
 c) Kantonspolizei
-d) Amt für Polizeiwesen und Zivilrecht
+d) 3)Amt für Migration und Zivilrecht
 e) Strassenverkehrsamt
 f) Amt für Militär und Zivilschutz
 g) Gesundheitsamt
@@ -653,8 +652,10 @@ b) Gebäudeversicherungsanstalt
 
 1) Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 2) Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+3) Fassung gemäss RB vom 25. September 2012; am 1. November 2012 in Kraft
 
-1.01.2012
+getreten.
+01.11.2012
 
 11
 
@@ -711,7 +712,7 @@ c) Amt für Energie und Verkehr
 
 12
 
-1.01.2012
+01.11.2012
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
@@ -738,6 +739,6 @@ Der Standeskanzlei ist zugewiesen:
 1) Fassung gemäss RB vom 14. Februar 2011; am 1. August 2011 in Kraft getreten.
 2) Fassung gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 
-1.01.2012
+01.11.2012
 
 13
