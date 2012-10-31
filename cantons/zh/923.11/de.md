@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "923.11"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/923.11-063.html"
+version: "2012-11-01"
+source: "https://zh.odat.ch/cc/923.11-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22332"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -36,7 +36,7 @@ Das Pachtjahr dauert für alle Reviere von Anfang März bis Ende Februar.
 
 ###### § 3 Jugendfischerei
 
-<sup>1</sup> Jugendliche können ab dem Kalenderjahr, in dem sie das 10. Alterjahr vollenden, eine Fischereiberechtigung erwerben. Sie müssen im Besitz eines Sachkundenachweises sein.
+<sup>1</sup> Jugendliche können ab dem Kalenderjahr, in dem sie das 10. Altersjahr vollenden, eine Fischereiberechtigung erwerben. Sie müssen im Besitz eines Sachkundenachweises sein.
 
 <sup>2</sup> Bis zum vollendeten 14. Altersjahr darf die Fischerei vom Boot aus nur in Begleitung einer mindestens 18 Jahre alten, fischereiberechtigten Person erfolgen.
 
@@ -99,12 +99,15 @@ Das ALN kann für Untersuchungen, Laichfischfänge und Hegemassnahmen Abweichung
 
 ###### § 12 Vollzug
 
-Die Baudirektion erlässt die erforderlichen ergänzenden Bestimmungen.
+<sup>1</sup> Die Baudirektion erlässt die erforderlichen ergänzenden Bestimmungen.
+
+<sup>2</sup> Soweit nichts anderes bestimmt ist, obliegt der Vollzug der Fischereigesetzgebung dem ALN.[^3]
 
 ###### § 13 Inkrafttreten
 
-Diese Verordnung tritt nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^3] auf den 1. Januar 2009 in Kraft.
+Diese Verordnung tritt nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^4] auf den 1. Januar 2009 in Kraft.
 
 [^1]: OS 63, 609; Begründung siehe ABl 2008, 2038.
 [^2]: LS 923.1.
-[^3]: Vom UVEK genehmigt am 3. Dezember 2008.
+[^3]: Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 395; ABl 2012-07-20). In Kraft seit 1. November 2012.
+[^4]: Vom UVEK genehmigt am 3. Dezember 2008.
