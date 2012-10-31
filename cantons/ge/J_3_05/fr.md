@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2012-02-15"
-source: "https://www.lexfind.ch/tolv/178392/fr"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/178393/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -89,11 +89,11 @@ rapport de l’organe de révision.
 3 A la demande du service de l’assurance-maladie, les assureurs sont tenus de fournir tous autres renseignements utiles, y compris d’ordre statistique, sur leurs activités dans le
 canton.
 
-Section 5(26) Contentieux résultant du non-paiement des primes et des participations aux coûts
-Art. 10(26) Principe
+Section 5(27) Contentieux résultant du non-paiement des primes et des participations aux coûts
+Art. 10(27) Principe
 Les assurés sont tenus de payer régulièrement leurs primes et participations aux coûts de l’assurance obligatoire des soins.
 
-Art. 10A(26) Non-paiement des primes et des participations aux coûts
+Art. 10A(27) Non-paiement des primes et des participations aux coûts
 1 Le service de l’assurance-maladie est compétent pour la prise en charge du contentieux des assurés insolvables prévu par l’article 64a, alinéa 4, LAMal.
 2 Les assureurs lui annoncent :
 a) à sa demande, les personnes soumises à l’assurance obligatoire des soins, domiciliées dans le canton, qui font l’objet de poursuites;
@@ -108,7 +108,7 @@ c) dresse la liste des décisions et titres considérés comme équivalents à u
 4 Le service de l’assurance-maladie est habilité à conclure avec les assureurs des conventions précisant les aspects de la gestion du contentieux de l’assurance obligatoire des soins
 qui ne sont pas précisés par le droit fédéral ou, à défaut de telles conventions, à édicter des directives administratives nécessaires à cet effet.
 5 Les créances irrécouvrables remboursées aux assureurs sont imputées sur le budget global des subsides cantonaux et fédéraux, au sens de l’article 66 LAMal.
-Art. 11(26) Rétrocession de l’assureur au canton
+Art. 11(27) Rétrocession de l’assureur au canton
 1 Conformément à l’article 64a, alinéa 5, LAMal, l’assureur rétrocède au service de l’assurance-maladie 50% du montant recouvré de la dette de l’assuré dès le paiement de tout ou
 partie de cette dernière à l’assureur.
 2 La sous-traitance du recouvrement des créances est interdite aux assureurs.
@@ -138,15 +138,15 @@ vigueur.
 3 Lorsqu’une convention tarifaire avec une ou plusieurs associations de médecins a expiré, la protection tarifaire est garantie au tarif de base du tarif-cadre.
 4 Seuls les assurés soumis à la LAMal bénéficient de la protection tarifaire. Dans les autres cas, le fournisseur de prestations peut appliquer un tarif privé.
 
-Chapitre IVA(25) Planification et financement des établissements hospitaliers
-Art. 16A(25) Principes
+Chapitre IVA(26) Planification et financement des établissements hospitaliers
+Art. 16A(26) Principes
 1 La planification hospitalière cantonale vise à couvrir les besoins en soins hospitaliers des habitants du canton, indépendamment de leur couverture d’assurance en la matière. Elle est
 réexaminée régulièrement.
 2 Pour déterminer ces besoins, le département chargé de la santé se fondenotamment sur des statistiques médicales, des éventuels déséquilibres existant entre l'offre et la demande
 de prestations hospitalières, des scénarios démographiques et sur toute autre donnée utile.
 3 Dans ce cadre, il peut faire appel à la commission consultative en matière de planification hospitalière. Cette dernière émet des recommandations concernant les besoins en soins
 hospitaliers des habitants du canton et la mise en œuvre de ladite planification.
-Art. 16B(25) Liste hospitalière
+Art. 16B(26) Liste hospitalière
 1 Le Conseil d'Etat établit la liste hospitalière conformément à la législation fédérale et cantonale.
 2 Tout établissement hospitalier, qu’il soit public ou privé, y compris les maisons de naissance, remplissant les exigences posées par l’article 39, alinéa 1, lettres a à c, LAMal, est
 susceptible d’être pris en considération lors de l’établissement de la liste hospitalière.
@@ -165,7 +165,7 @@ médicale;
 d) assurer le caractère économique et l'efficience des prestations qu'il fournit;
 e) assurer la sécurité des patients;
 f) conclure avec l'Etat un mandat de prestations.
-Art. 16C(25) Mandats de prestations
+Art. 16C(26) Mandats de prestations
 1 Le Conseil d'Etat conclut des mandats de prestations avec les établissements sélectionnés pour figurer sur la liste hospitalière.
 2 Ces mandats fixent les engagements de l'Etat et ceux des établissements répertoriés. Ils mentionnent notamment le nombre de cas par établissement et les modalités de révision des
 mandats.
@@ -183,7 +183,7 @@ du salaire, de l'horaire de travail ou des prestations sociales;
 
 h) former du personnel de santé en fonction de ses capacités;
 i) disposer d'un outil de surveillance de la qualité.
-Art. 16D(25) Contrôles et sanctions
+Art. 16D(26) Contrôles et sanctions
 1 Les établissements au bénéfice d'un mandat de prestations font l'objet de contrôles par le département chargé de la santé portant notamment sur le respect de la planification et de
 l'affectation de la participation cantonale.
 2 Sur proposition du département chargé de la santé, le Conseil d'Etat peut résilier le mandat de prestations, réduire le montant de la participation financière octroyée et/ou en exiger la
@@ -191,22 +191,22 @@ restitution totale ou partielle lorsque :
 a) la participation financière n'est pas utilisée en conformité au mandat de prestations;
 b) l'établissement ne remplit pas ou remplit incorrectement son mandat;
 c) la participation financière a été indûment versée notamment sur la base d'un état de fait inexact ou incomplet.
-Art. 16E (25) Coûts d'utilisation des immobilisations et investissements
+Art. 16E (26) Coûts d'utilisation des immobilisations et investissements
 1 La part des forfaits dévolue au financement des coûts d'utilisation des immobilisations doit faire l'objet d'un décompte détaillé.
 2 Les éventuels montants mis en réserve en vue de l'acquisition d'investissements futurs doivent apparaître séparément au bilan. Ils ne peuvent être utilisés par l'établissement que pour
 financer des équipements conformes au but et aux objectifs visés par le mandat de prestations.
 3 Tout investissement structurel et/ou lié à l’acquisition de grands appareils, projeté et qui est en rapport avec l'activité définie par les mandats de prestations, doit préalablement faire
 l'objet d’un rapport soumis au département chargé de la santé pour approbation de la prise en compte de cet investissement dans le calcul du coût de la prestation.
-Art. 16F(25) Prise en charge des coûts
+Art. 16F(26) Prise en charge des coûts
 1 Les prestations hospitalières faisant l'objet d'un mandat de prestations sont rémunérées selon les structures tarifaires uniformes instaurées à l'échelon national.
 2 Le canton cofinance les prestations réalisées. A cette fin, le Conseil d'Etat fixe, au plus tard 9 mois avant le début de l'année civile, la part cantonale de financement au sens de
 l'article 49a LAMal.
-Art. 16G(25) Prestations d'intérêt général
+Art. 16G(26) Prestations d'intérêt général
 1 Pour des raisons de santé publique, le Conseil d'Etat peut confier à certains établissements l'exécution de prestations relevant de l'intérêt général et non couvertes par une assurance
 en application de la législation fédérale, comme notamment la formation universitaire, la recherche, le service d'urgence, ou encore le maintien de capacités hospitalières pour des
 raisons de politique régionale.
 2 Il détermine sa participation en fonction notamment du coût des prestations concernées et d'autres sources de financement.
-Art. 16H(25) Evaluation intermédiaire
+Art. 16H(26) Evaluation intermédiaire
 Une évaluation intermédiaire de la planification hospitalière est effectuée une première fois 2 ans après l’entrée en vigueur de la présente loi.
 
 Chapitre V Conventions tarifaires
@@ -226,16 +226,17 @@ Art. 19(15) Réduction des primes par les subsides cantonaux
 couverture totale ou partielle des primes de l’assurance-maladie.
 2 La participation du canton à la réduction des primes est inscrite au budget de l’Etat.
 3 Le service de l’assurance-maladie est chargé du versement des subsides destinés à la réduction des primes. Il est également compétent pour l’échange des données avec les
-assureurs selon l’article 65, alinéa 2, LAMal.(26)
+assureurs selon l’article 65, alinéa 2, LAMal.(27)
 Art. 20 Ayants droit
 1 Sous réserve des exceptions prévues par l’article 27, les subsides sont destinés :
 a) aux assurés de condition économique modeste;
-b) aux assurés bénéficiaires des prestations complémentaires à l’AVS/AI accordées par le service des prestations complémentaires (19) (ci-après : service (19)).(11)
+b) aux assurés bénéficiaires des prestations complémentaires à l'AVS/AI ou de prestations complémentaires familiales accordées par le service des prestations complémentaires
+(ci-après : service).(25)
 2 Les assurés qui disposent d'une fortune brute ou d'un revenu annuel brut importants sont présumés n'étant pas de condition économique modeste, à moins qu'ils ne prouvent que leur
 situation justifie l'octroi de subsides. Le Conseil d'Etat détermine les montants considérés comme importants.(7)
 3 Sont également présumés ne pas être de condition économique modeste, à moins qu'ils ne prouvent que leur situation justifie l'octroi de subsides :
 a) les assurés majeurs dont le revenu déterminant n'atteint pas la limite fixée par le Conseil d'Etat, mais qui ne sont pas au bénéfice de prestations d'aide sociale;
-b) les assurés ayant atteint leur majorité avant le 1er janvier de l'année civile et jusqu'à 25 ans révolus. (17)
+b) les assurés ayant atteint leur majorité avant le 1 er janvier de l'année civile et jusqu'à 25 ans révolus. (17)
 4 Le Conseil d'Etat détermine les conditions d'application des alinéas 2 et 3. (17)
 Art. 21 Limites de revenu
 1 Sous réserve des assurés visés par l’article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les limites fixées par le Conseil
@@ -250,33 +251,37 @@ Art. 22 Montant des subsides
 3 L’état civil de l’assuré ne peut être un critère d’attribution.
 4 Plusieurs paliers progressifs sont constitués. (18)
 5 Le montant des subsides ne peut être supérieur à la prime de l’assurance obligatoire des soins.
-6 Les bénéficiaires des prestations du service (19) ont droit à un subside égal au montant de leur prime d’assurance obligatoire des soins, mais au maximum au montant correspondant
-à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur.(11)
-7 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des
-départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.
+6 Les bénéficiaires de prestations complémentaires à l'AVS/AI ont droit à un subside égal au montant de leur prime d'assurance obligatoire des soins, mais au maximum au montant
+correspondant à la prime moyenne cantonale fixée par le département fédéral de l'intérieur.(25)
+7 Les bénéficiaires de prestations complémentaires familiales ont droit à un subside dont le montant est déterminé par le service. Il correspond à l'excédent des dépenses, mais au
+maximum à la prime moyenne cantonale incluse dans les dépenses reconnues pour le calcul des prestations complémentaires familiales.(25)
+8 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des
+départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.(25)
 Art. 23(7) Procédure d'attribution des subsides et attestation
 1 L'administration fiscale cantonale transmet au service de l'assurance-maladie, sur support informatique, une liste des contribuables dont les ressources sont comprises dans les
 limites de revenu fixées conformément à l'article 21. Cette liste est établie sur la base de la dernière taxation.
+
 2 Le droit aux subsides est ouvert pour l'année civile à venir. (14)
 3 Le service de l'assurance-maladie établit le fichier des ayants droit. Il fait parvenir à chaque assureur la liste de ses assurés bénéficiaires d'un subside à déduire sur le montant de
 leurs primes.
-
 4 Il adresse une attestation à chaque bénéficiaire. Cette attestation présente le montant du subside accordé, la date à partir de laquelle le droit au subside prend naissance et le nom
 de l'assureur. Ce document doit être conservé par le bénéficiaire.
 5 S’agissant des assurés visés par l’article 20, alinéas 2 et 3, lorsque leur situation économique justifie l’octroi de subsides, ils peuvent présenter une demande dûment motivée,
 accompagnée des pièces justificatives, au service de l’assurance-maladie.(10)
 6 Il en va de même pour les assurés qui font l'objet d'une remise d'impôts. (17)
 7 Le non-respect des délais fixés par le Conseil d'Etat entraîne la péremption du droit aux subsides pour l'année concernée. (17)
-Art. 23A(11) Bénéficiaires des prestations du service (19)
-1 Le service (19) communique régulièrement au service de l’assurance-maladie le nom des bénéficiaires de prestations complémentaires à l’AVS/AI, la date d’ouverture du droit aux
-subsides et, cas échéant, la date de fin du droit aux subsides.
-2 Lorsqu’un subside est octroyé en cours d’année à un bénéficiaire des prestations complémentaires à l’AVS/AI, il peut exceptionnellement couvrir la prime effective facturée par
-l’assureur jusqu’au prochain terme de résiliation du contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le
-Département fédéral de l’intérieur.
-3 Lorsqu’un subside est octroyé à un bénéficiaire des prestations complémentaires à l’AVS/AI avec effet rétroactif, le montant du subside rétroactif couvre la prime effective facturée par
-l’assureur.
-4 Le service de l’assurance-maladie transmet régulièrement à chaque assureur par fichier informatique la liste de ses assurés bénéficiaires d’un subside à déduire sur le montant de
+Art. 23A(25) Bénéficiaires des prestations du service (19)
+1 Le service communique régulièrement au service de l'assurance-maladie le nom des bénéficiaires de ses prestations, la date d'ouverture du droit aux subsides et, cas échéant, le
+montant, ainsi que la date de fin du droit aux subsides.
+2 Lorsqu'un subside est octroyé en cours d'année à un bénéficiaire des prestations du service, il peut exceptionnellement couvrir la prime effective facturée par l'assureur jusqu'au
+prochain terme de résiliation du contrat d'assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de
+l'intérieur.
+3 Lorsqu'un subside est octroyé avec effet rétroactif, le montant du subside rétroactif couvre la prime effective facturée par l'assureur.
+4 Le service de l'assurance-maladie transmet régulièrement à chaque assureur par fichier informatique la liste de ses assurés bénéficiaires d'un subside à déduire sur le montant de
 leurs primes.
+5 En cas de remboursement de l'arriéré de primes par l'Etat, conformément à l'article 10, alinéas 4 et 5, l'assureur, dont l'assuré est bénéficiaire des prestations du service et qui est en
+demeure pour le paiement de la différence entre la prime moyenne cantonale déterminée par le Département fédéral de l'intérieur et la prime effectivement versée, ne peut pas
+prétendre au remboursement de cette différence.
 Art. 24(8) Assuré imposé à la source domicilié en Suisse
 1 L'assuré imposé à la source de condition économique modeste doit présenter une requête dûment motivée au service de l'assurance-maladie, accompagnée des documents justifiant
 de sa situation de revenus et de sa fortune.
@@ -314,7 +319,7 @@ Art. 29 Paiement des subsides
 1 Les subsides sont versés directement aux assureurs pour être intégralement déduits des primes des ayants droit. (1)
 2 Le Conseil d'Etat fixe par règlement les modalités de paiement. (7)
 Art. 30(7)
-Art. 31(26) Conditions de paiement
+Art. 31(27) Conditions de paiement
 1 Pour recevoir les subsides, les assureurs doivent exécuter leurs tâches conformément au droit fédéral.
 2 Le Conseil d’Etat fixe par règlement :
 a) les délais concernant les différentes annonces à effectuer en application du droit fédéral dans le cadre de l’attribution des subsides;
@@ -329,18 +334,18 @@ Art. 33(14) Subsides indûment touchés
 2 Lorsque des subsides ont été indûment touchés par un bénéficiaire des prestations du service (19), ce service peut en demander la restitution au nom et pour le compte du service de
 l'assurance-maladie.
 3 Lorsque les subsides ont été indûment touchés par un bénéficiaire des prestations de l’Hospice général, cet établissement peut en demander la restitution au nom et pour le compte
-du service de l’assurance-maladie. (26)
+du service de l’assurance-maladie. (27)
 Art. 34(7) Incitation
 Les assurés, en particulier ceux recevant des subsides, sont incités à choisir les assureurs proposant dans le canton les primes les plus modiques.
 
 Chapitre VII Voies de droit
 Section 1(9) Opposition, recours, révision et reconsidération
+
 Art. 35(5) Opposition
 1 Les décisions prises par les organes d'exécution de la LAMal et de la présente loi peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès
 de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure.
 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. (9)
 3 La procédure d'opposition est gratuite. (9)
-
 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut
 être formé recours.(9)
 Art. 36(24) Recours
@@ -418,12 +423,12 @@ l’article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi
 Art. 46 Frais
 1 Les frais du tribunal et de son greffe sont à la charge des parties. Ils comprennent les débours divers (notamment indemnités de témoins, frais d’expertise, port, émoluments
 d’écriture), ainsi qu’un émolument global n'excédant pas 15 000 F. (21)
+
 2 Dans le jugement ou dans le procès-verbal de conciliation, le tribunal fixe le montant des frais et décide quelle partie doit les supporter.
 3 Lorsque le tribunal est saisi d’un litige, il peut ordonner aux parties de faire les avances de frais nécessaires.
 
 Chapitre VIII Sanctions
 Art. 47 Amende administrative
-
 1 Le département peut infliger une amende de 100 F à 50 000 F à toute personne qui a contrevenu intentionnellement ou par négligence à la présente loi et à ses dispositions
 d’exécution.
 2 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les
@@ -458,13 +463,13 @@ leur situation économique justifie l'octroi de subsides, ils peuvent présenter
 Modification du 23 septembre 2011
 
 5 Dans le cadre du financement hospitalier et afin d'assurer une couverture suffisante des besoins, le Conseil d'Etat peut inscrire en tout temps sur la liste, à partir de l'entrée en vigueur
-de la modification du 23 septembre 2011 et jusqu'au 31 décembre 2014 au plus tard, un établissement hospitalier qui n'aurait pas été pris en compte lors de la planification.(25)
+de la modification du 23 septembre 2011 et jusqu'au 31 décembre 2014 au plus tard, un établissement hospitalier qui n'aurait pas été pris en compte lors de la planification.(26)
 6 Dans l'attente des structures tarifaires communes à l'échelon national pour la psychiatrie, la réadaptation et la gériatrie, les prestations sont rémunérées selon le mode de
-financement valable à l'entrée en vigueur de la modification du 23 septembre 2011.(25)
+financement valable à l'entrée en vigueur de la modification du 23 septembre 2011.(26)
 Modification du 15 décembre 2011
 
 7 L’Etat a une action récursoire contre les assurés à raison des primes, participations aux coûts, frais de poursuite et intérêts moratoires payés par le service de l’assurance-maladie en
-rachat d’actes de défaut de biens délivrés avant l’entrée en vigueur de la modification du 19 mars 2010 de l’article 64a LAMal.(26)
+rachat d’actes de défaut de biens délivrés avant l’entrée en vigueur de la modification du 19 mars 2010 de l’article 64a LAMal.(27)
 
 RSG
 
@@ -535,8 +540,7 @@ Entrée en vigueur
 07.05.2010
 02.07.2010
 26.09.2010
-23.09.2011
-15.12.2011
+11.02.2011
 
 01.01.2009
 11.11.2008
@@ -545,6 +549,11 @@ Entrée en vigueur
 06.07.2010
 31.08.2010
 01.01.2011
+01.11.2012
+
+23.09.2011
+15.12.2011
+
 01.01.2012
 15.02.2012
 
@@ -582,7 +591,9 @@ n.t. : 20/3, 23/6, 23/7, 37/c
 22. a. : 3/2b
 23. a. : 40/2 phr. 2
 24. n.t. : 36, 38/3, 40/1a, 45/1
-25. n. : chap. IVA, 16A, 16B, 16C, 16D, 16E, 16F, 16G, 16H, 51/5, 51/6
-26. n. : 10A, 19/3, 33/3, 51/7;
+25. n. : (d. : 22/7 >> 22/8) 22/7;
+n.t. : 20/1b, 22/6, 23A
+26. n. : chap. IVA, 16A, 16B, 16C, 16D, 16E, 16F, 16G, 16H, 51/5, 51/6
+27. n. : 10A, 19/3, 33/3, 51/7;
 n.t. : section 5 du chap. III, 10, 11, 31;
 a. : 23A/5
