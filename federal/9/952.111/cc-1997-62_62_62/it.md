@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/62_62_62"
 title: "Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 21 ottobre 1996 sulle banche estere in Svizzera (Ordinanza FINMA sulle banche estere, OBE-FINMA)"
 short: "OBE-FINMA"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/62_62_62/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-62_62_62-20090101-it-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/62_62_62/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-62_62_62-20121101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 dell’Autorità federale di vigilanza sui mercati finanziari
 sulle banche estere in Svizzera
 (Ordinanza FINMA sulle banche estere, OBE-FINMA)1
-del 21 ottobre 1996 (Stato 1° gennaio 2009)
+del 21 ottobre 1996 (Stato 1° novembre 2012)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),2
 visto l’articolo 2 capoverso 2 della legge dell’8 novembre 19343 sulle banche
@@ -51,17 +51,17 @@ banche svizzere.
 
 RU 1997 62
 1
-Nuovo testo giusta il n. I 2 dell'O della FINMA del 20 nov. 2008 che adegua alcune
+Nuovo testo giusta il n. I 2 dell’O della FINMA del 20 nov. 2008 che adegua alcune
 ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
 dal 1° gen. 2009 (RU 2008 5613).
 2
-Nuovo testo giusta il n. I 2 dell'O della FINMA del 20 nov. 2008 che adegua alcune
+Nuovo testo giusta il n. I 2 dell’O della FINMA del 20 nov. 2008 che adegua alcune
 ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
 dal 1° gen. 2009 (RU 2008 5613).
 3
 RS 952.0
 4
-Nuovo testo giusta il n. I 2 dell'O della FINMA del 20 nov. 2008 che adegua alcune
+Nuovo testo giusta il n. I 2 dell’O della FINMA del 20 nov. 2008 che adegua alcune
 ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
 dal 1° gen. 2009 (RU 2008 5613).
 5
@@ -87,8 +87,7 @@ concludono affari, tengono conti clienti o la impegnano giuridicamente (succursa
 
 b.
 
-sono attive diversamente dalla lettera a, segnatamente trasmettendole mandati di clienti o rappresentandola a scopi di pubblicità o per altri scopi
-(rappresentanza).
+sono attive diversamente dalla lettera a, segnatamente trasmettendole mandati di clienti o rappresentandola a scopi di pubblicità o per altri scopi (rappresentanza).
 
 2 Per l’istituzione di un ufficio bancario che non è iscritto nel registro di commercio
 
@@ -97,7 +96,7 @@ della FINMA.
 3 Se la FINMA ha conoscenza di altre attività transfrontaliere, può trasmettere in-
 
 formazioni alle competenti autorità estere di vigilanza alle condizioni dell’articolo
-23sexies LBCR.
+23sexies LBCR7.
 Art. 3
 
 Diritto applicabile
@@ -105,12 +104,39 @@ Diritto applicabile
 1 Salvo disposizioni contrarie della presente ordinanza, sono applicabili la LBCR, ad
 
 eccezione delle prescrizioni sui fondi propri (art. 4) e sulla ripartizione dei rischi
-(art 4bis) come pure l’ordinanza del 17 maggio 19727 sulle banche.
+(art 4bis) come pure l’ordinanza del 17 maggio 19728 sulle banche.
 2 La FINMA può assoggettare completamente le banche estere alle disposizioni per
 
 le banche svizzere, sempre che il diritto applicabile alla sede principale della banca
 estera non garantisca alle banche svizzere agevolazioni equivalenti e nessun trattato
 internazionale vi si opponga.
+3 Le disposizioni della LBCR sulle misure in caso di rischio di insolvenza e sul
+
+fallimento di banche (art. 25–37g) non si applicano alle rappresentanze di banche
+estere. La FINMA può tuttavia dichiararle applicabili in presenza di un interesse
+pubblico sufficiente.9
+
+6
+
+7
+8
+9
+
+2
+
+Nuova espr. giusta il n. I 2 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5613). Di detta mod. è tenuto conto in tutto il
+presente testo.
+Quest’art. è abrogato. Vedi ora: l’art. 42 della L del 22 giu. 2007 sulla vigilanza dei
+mercati finanziari (RS 956.1).
+RS 952.02
+Introdotto dall’art. 60 cpv. 2 dell’O FINMA del 30 ago. 2012 sull’insolvenza bancaria,
+in vigore dal 1° nov. 2012 (RU 2012 5573).
+
+Ordinanza FINMA sulle banche estere
+
+952.111
 
 Sezione 2: Succursali
 Art. 4
@@ -120,13 +146,6 @@ Condizioni d’autorizzazione
 1 La FINMA accorda alla banca estera un’autorizzazione per l’istituzione di una
 
 succursale se:
-
-6
-
-7
-
-2
-
 a.
 
 la banca estera dispone di un’organizzazione appropriata, di sufficienti mezzi finanziari e di personale qualificato per gestire una succursale in Svizzera;
@@ -139,15 +158,6 @@ c.
 
 le competenti autorità estere di vigilanza non sollevano obiezioni quanto
 all’apertura di una succursale;
-
-Nuova espressione giusta il n. I 2 dell'O della FINMAdel 20 nov. 2008 che adegua alcune
-ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore dal
-1° gen. 2009 (RU 2008 5613). Di detta modifica è tenuto conto in tutto il presente testo.
-RS 952.02
-
-Ordinanza FINMA sulle banche estere
-
-952.111
 
 d.
 
@@ -196,29 +206,21 @@ b.
 designare una delle succursali quale responsabile delle relazioni con la
 FINMA.
 
+3
+
+952.111
+
+Banche e casse di risparmio
+
 2 Queste succursali devono rispettare in modo collettivo le prescrizioni della LBCR,
 
-dell’ordinanza del 17 maggio 19728 sulle banche e della presente ordinanza. È sufficiente un rapporto di audit9.
+dell’ordinanza del 17 maggio 197210 sulle banche e della presente ordinanza. È sufficiente un rapporto di audit11.
 Art. 7
 
 Garanzie
 
 La FINMA può esigere dalla succursale la prestazione di garanzia quando la protezione dei creditori lo richiede.
-
-8
-9
-
-RS 952.02
-Nuova espressione giusta il n. I 2 dell'O della FINMA del 20 nov. 2008 che adegua alcune
-ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore dal
-1° gen. 2009 (RU 2008 5613). Di detta modifica è tenuto conto in tutto il presente testo.
-
-3
-
-952.111
 Art. 8
-
-Banche e casse di risparmio
 
 Allestimento dei conti annuali e delle chiusure intermedie della
 succursale
@@ -257,9 +259,29 @@ Art. 10
 
 Rapporto di audit
 
-1 La società di audit10 redige il suo rapporto in una lingua ufficiale svizzera e lo
+1 La società di audit12 redige il suo rapporto in una lingua ufficiale svizzera e lo
 
 consegna al gerente responsabile della succursale e alla FINMA.
+10
+11
+
+12
+
+4
+
+RS 952.02
+Nuova espr. giusta il n. I 2 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5613). Di detta mod. è tenuto conto in tutto il
+presente testo.
+Nuova espr. giusta il n. I 2 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5613).
+
+Ordinanza FINMA sulle banche estere
+
+952.111
+
 2 La succursale trasmette il rapporto di audit all’organo della banca estera com-
 
 petente per l’attività della succursale.
@@ -270,18 +292,6 @@ Scioglimento di una succursale
 1 La banca estera, prima di sciogliere una succursale, richiede l’autorizzazione della
 
 FINMA.
-
-10
-
-4
-
-Nuova espressione giusta il n. I 2 dell'O della FINMA del 20 nov. 2008 che adegua alcune
-ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore dal
-1° gen. 2009 (RU 2008 5613).
-
-Ordinanza FINMA sulle banche estere
-
-952.111
 
 Sezione 3: Agenzie
 Art. 12
@@ -319,6 +329,9 @@ Condizioni d’autorizzazione
 1 La FINMA concede alla banca estera un’autorizzazione per l’istituzione di una
 
 rappresentanza, se:
+
+13
+
 a.
 
 la banca estera è sottoposta ad un’adeguata vigilanza;
@@ -331,22 +344,25 @@ all’istituzione della rappresentanza;
 c.
 
 la reciprocità di cui all’articolo 5 capoverso 2 dell’ordinanza del 17 maggio
-197211 sulle banche è garantita; sono salve le disposizioni di diverso tenore
+197213 sulle banche è garantita; sono salve le disposizioni di diverso tenore
 risultanti da impegni internazionali; e
 
 d.
 
-i dirigenti che ne sono responsabili offrono la garanzia di un’attività di
-rappresentanza irreprensibile.
+i dirigenti che ne sono responsabili offrono la garanzia di un’attività di rappresentanza irreprensibile.
 
+RS 952.02
+
+5
+
+952.111
 Art. 15
+
+Banche e casse di risparmio
 
 Pluralità di rappresentanze
 
 Se apre più rappresentanze in Svizzera, la banca estera deve:
-
-11
-
 a.
 
 richiedere un’autorizzazione per ciascuna di esse;
@@ -356,14 +372,7 @@ b.
 designare una delle rappresentanze come responsabile delle relazioni con la
 FINMA.
 
-RS 952.02
-
-5
-
-952.111
 Art. 16
-
-Banche e casse di risparmio
 
 Rapporto di gestione
 
@@ -380,7 +389,7 @@ Art. 18
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 22 marzo 198412 concernente le banche estere in Svizzera è abrogata.
+L’ordinanza del 22 marzo 198414 concernente le banche estere in Svizzera è abrogata.
 Art. 19
 
 Entrata in vigore
@@ -390,7 +399,7 @@ Entrata in vigore
 
 volta il 31 dicembre 1996.
 
-12
+14
 
 6
 
