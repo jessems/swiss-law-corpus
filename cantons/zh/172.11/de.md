@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/123532/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/123536/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 1
 
@@ -138,7 +138,7 @@ laufenden Jahres erforderlichen Korrekturmassnahmen.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 3
 
@@ -234,7 +234,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 5
 
@@ -324,7 +324,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 7
 
@@ -414,7 +414,7 @@ Vorstössen, zu Initiativen und zu Ergebnissen von Kommissionsberatungen, ausgen
 d. Erlass, Änderung und Aufhebung von Verordnungen,
 e. Vernehmlassungen an die Bundesversammlung sowie den Bundesrat und seine Departemente,
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 9
 
@@ -502,7 +502,7 @@ Verwaltungseinheit delegiert, gilt deren Eingabe als solche der Direktion.
 2 Die Eingaben werden den Akten beigelegt.
 3 Die Konferenz der Generalsekretärinnen und -sekretäre regelt
 die Einzelheiten.
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 11
 
@@ -597,7 +597,7 @@ oder des Staatsschreibers und werden unterzeichnet, soweit sie verwaltungsextern
 4 Für die Unterzeichnung von Verträgen kann der Regierungsrat
 besondere Vollmachten erteilen.
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 13
 
@@ -697,7 +697,7 @@ Einheiten aus.
 4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
 der Mittel von Fonds.
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 15
 
@@ -783,7 +783,7 @@ b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
 2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
 Aufgabenbereichen namens der Direktion zu entscheiden.
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 17
 
@@ -869,7 +869,7 @@ Regierungsrates und der Staatskanzlei.
 2 Die Mitglieder bezeichnen ihre Stellvertretung.
 3 Vertretungen der obersten kantonalen Gerichte und der Finanzkontrolle werden zu den Sitzungen des Forums eingeladen.
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 19
 
@@ -961,9 +961,11 @@ seit 1. Januar 2012.
 seit 1. Januar 2012.
 17 Fassung gemäss RRB vom 28. September 2011 (OS 66, 864; ABl 2011, 2945).
 In Kraft seit 1. Januar 2012.
+18 Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In
+Kraft seit 1. November 2012.
 2
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 21
 
@@ -1090,7 +1092,7 @@ Personalvorsorge
 Zentrale Beschaffung von Drucksachen und Material
 Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 23
 
@@ -1211,7 +1213,7 @@ und Unterhalt)
 6. Formelle und materielle Enteignungsrechte (einschliesslich Prozessvertretung bei Fluglärmentschädigungsforderungen) und Landerwerbsgeschäfte
 7. Öffentliches Baurecht
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 25
 
@@ -1275,7 +1277,7 @@ c. Migrationsamt
 d. Amt für Militär und Zivilschutz
 e. Sozialamt
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 27
 
@@ -1343,7 +1345,7 @@ f. Amt für Landschaft und Natur
 7.2 Weitere Verwaltungseinheiten
 a. Bauverfahren und Koordination Umweltschutz
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 29
 
@@ -1452,9 +1454,7 @@ Gesamter Aufgabenbereich.
 
 6.3 Volksschulamt
 
-6.4 Amt für Jugend und Berufsberatung
-
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
 Gesamter Aufgabenbereich der Mittelschulen
@@ -1472,20 +1472,31 @@ Sprache und Kultur gestützt auf § 15 VSG,
 f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestützt
 auf § 62 Abs. 3 VSG,
 g. Ausrichtung von Staatsbeiträgen an Sonderschulen gestützt auf § 65 Abs. 1 VSG.
-a. Ausrichtung und Rückforderung von
-Ausbildungsbeiträgen,
-b. Aufsicht über die Adoptionsvermittlung.
 
 31
 
 172.11
+
+VOG RR
+
 Verwaltungseinheit
 
+Sachbereiche mit Entscheidungskompetenz
+im eigenen Namen
+
+6.4 Amt für Jugend und Berufsberatung
+
+a. Ausrichtung und Rückforderung von
+Ausbildungsbeiträgen,
+b. Aufsicht über die Adoptionsvermittlung.
+
 7. Baudirektion
-7.113
+7.113, 18 Amt für Landschaft und Natur
 
 32
 
-VOG RR
-Sachbereiche mit Entscheidungskompetenz
-im eigenen Namen
+a. Anordnungen im Bereich Bodenschutz,
+b. Anordnungen im Bereich Direktzahlungen,
+c. Anordnungen im Bereich des landwirtschaftlichen Pachtrechtes, ausgenommen
+Entscheide über Einsprachen gegen den
+Pachtzins für Grundstücke.
