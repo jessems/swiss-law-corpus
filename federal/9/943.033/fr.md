@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/680"
 title: "Ordonnance du 23 septembre 2011 sur l'acte authentique électronique (OAAE)"
 short: "OAAE"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/680/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-680-20120101-fr-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/680/20121101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-680-20121101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’acte authentique électronique
 943.033
 
 (OAAE)
-du 23 septembre 2011 (Etat le 1er janvier 2012)
+du 23 septembre 2011 (Etat le 1er novembre 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 55a, al. 4, du titre final du code civil1,
@@ -97,10 +97,7 @@ d.
 elle signe le document au moyen d’une signature électronique qualifiée reposant sur un certificat qualifié d’un fournisseur reconnu de services de certification au sens de la SCSE, en l’accompagnant de la preuve qu’elle a le
 droit de dresser des actes authentiques ainsi que d’un timbre horodateur reconnu.
 
-2 Le Département fédéral de justice et police fixe les formats électroniques reconnus
-
-dans une ordonnance.
-3 La preuve du droit de dresser des actes authentiques est apportée au moyen d’une
+2 La preuve du droit de dresser des actes authentiques est apportée au moyen d’une
 
 confirmation d’admission séparée obtenue en ligne pour chaque acte authentique
 auprès du registre des personnes habilitées à dresser des actes authentiques, qui
@@ -116,8 +113,12 @@ ainsi que l’abréviation du canton d’admission à l’exercice de cette char
 
 c.
 
-la référence à l’inscription au registre.
+la référence à l’inscription au registre.3
 
+3 Le Département fédéral de justice et police (DFJP) fixe les formats électroniques
+
+reconnus dans une ordonnance et règle les exigences techniques et en matière
+d’organisation.4
 Art. 4
 
 Devoir de diligence des personnes habilitées à dresser
@@ -140,20 +141,29 @@ valents à ceux dressés sur un support papier.
 2 Ils peuvent être utilisés dans les opérations avec toutes les autorités qui ont intro-
 
 duit la possibilité de communiquer et de conduire des transactions par voie électronique.
+
+3
+4
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5433).
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5433).
+
+Acte authentique électronique
+
 Art. 6
+
+943.033
 
 Application du droit étranger
 
 Si une expédition ou une légalisation électroniques est destinée à une utilisation à
 l’étranger, elle peut être dressée en dérogation aux dispositions de la présente ordonnance et en conformité avec les exigences en vigueur dans ce pays, pour autant que
-ces dernières offrent des garanties comparable en matière d’intégrité, d’authenticité
+ces dernières offrent des garanties comparables en matière d’intégrité, d’authenticité
 et de sécurité.
-
-2
-
-Acte authentique électronique
-
-943.033
 
 Section 2
 Registre suisse des personnes habilitées à dresser des actes authentiques
@@ -186,6 +196,9 @@ Contenu du registre
 1 Les personnes habilitées à dresser des actes authentiques sont inscrites dans le
 
 registre avec les données suivantes:
+
+5
+
 a.
 
 le nom, les prénoms tels qu’ils résultent du passeport ou de la carte
@@ -202,12 +215,20 @@ ainsi que l’abréviation du canton d’admission à l’exercice de cette char
 
 d.
 
-le numéro d’identification des entreprises (IDE) en application de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises3 et, le cas
+le numéro d’identification des entreprises (IDE) en application de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises5 et, le cas
 échéant, le numéro cantonal utilisé par la personne habilitée à dresser des actes authentiques;
 
 e.
 
 la date d’admission à l’exercice de cette charge;
+
+RS 431.03
+
+3
+
+943.033
+
+Exercice du commerce
 
 f.
 
@@ -221,24 +242,13 @@ l’ont été.
 2 La personne habilitée à dresser des actes authentiques annonce au registre les
 
 certificats prévus à l’al. 1, let. g.
-
-3
-
-RS 431.03
-
-3
-
-943.033
-
-Exercice du commerce
-
 3 Toute admission renouvelée d’une personne déjà admise une fois à dresser des
 
 actes authentiques donne lieu à une nouvelle inscription dans ce registre. Les inscriptions antérieures ne sont pas radiées.
 4 Les cantons peuvent tenir dans ce registre des données supplémentaires relatives
 
 aux personnes habilitées à dresser des actes authentiques, pour autant qu’elles reposent sur une base légale.
-5 A exception de celles prévues à l’al. 4, les données du registre sont publiques.
+5 A l’exception de celles prévues à l’al. 4, les données du registre sont publiques.
 
 Section 3
 
@@ -285,10 +295,6 @@ Légalisation d’un tirage imprimé d’un document électronique
 1 Le document présenté sous un format électronique reconnu est imprimé partielle-
 
 ment ou dans son intégralité sur un support papier.
-2 La personne habilitée à dresser des actes authentiques joint au tirage imprimé la
-
-formule de confirmation que celui-ci reproduit fidèlement le contenu du document
-électronique produit ou à l’extrait correspondant de celui-ci.
 
 4
 
@@ -296,6 +302,10 @@ Acte authentique électronique
 
 943.033
 
+2 La personne habilitée à dresser des actes authentiques joint au tirage imprimé la
+
+formule de confirmation que celui-ci reproduit fidèlement le contenu du document
+électronique produit ou à l’extrait correspondant de celui-ci.
 3 Si le document à légaliser est signé électroniquement, la personne habilitée à
 
 dresser des actes authentiques examine la signature et constate le résultat de
@@ -373,13 +383,36 @@ ment à l’art. 3, al. 1.
 
 943.033
 
-Section 4
-
 Exercice du commerce
 
-Entrée en vigueur
+Section 4
 
+Dispositions finales6
+
+Art. 14a7
+
+Disposition transitoire relative à la modification
+du 21 septembre 2012
+
+Jusqu’à la mise à disposition du registre prévue à l’art. 7, le DFJP peut édicter des
+dispositions sur les moyens permettant d’apporter la preuve du droit de dresser des
+actes authentiques sans obtention en ligne de la confirmation d’admission prévue à
+l’art. 3, al. 2. Ces dispositions sont valables jusqu’au 31 décembre 2013 au plus tard.
 Art. 15
+
+Entrée en vigueur8
+
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
 6
+7
+8
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5433).
+Introduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5433).
+Introduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012
+5433).
