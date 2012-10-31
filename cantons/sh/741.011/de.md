@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "741.011"
 title: "Verordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/74186/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/74188/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14689"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ c) die Kontrolle über die gewerbsmässige Vermietung von Motorfahrzeugen;
 Amtsblatt 1992, S. 801; Rechtsbuch 1964, Nr. 295.
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2014
 
 1
 
@@ -56,9 +56,13 @@ Strasse (Art. 34 der Verordnung über die Beförderung gefährlicher Güter auf 
 e) die Anordnung von Massnahmen bei Anzeichen von Angetrunkenheit im Strassenverkehr (Art. 55 Abs. 3 SVG);
 f) den Vollzug sämtlicher Vorschriften, für die das Bundesrecht
 die Polizeiorgane als zuständig erklärt.
-2 Im Rahmen der Vereinbarungen mit der Stadt Schaffhausen und
-der Gemeinde Neuhausen am Rheinfall ist auch die Verwaltungspolizei der Stadt Schaffhausen und die Verwaltungspolizei der
-Gemeinde Neuhausen am Rheinfall zum Vollzug des Strassenverkehrsrechtes zuständig.
+2 Im Rahmen der Zusammenarbeitsvereinbarungen mit der Stadt
+Schaffhausen, der Gemeinde Neuhausen am Rheinfall und der
+Stadt Stein am Rhein sind auch die Verwaltungspolizei der Stadt
+Schaffhausen, die Verwaltungspolizei der Gemeinde Neuhausen
+am Rheinfall und die Stadtpolizei der Stadt Stein am Rhein zum
+15)
+Vollzug des Strassenverkehrsrechtes zuständig.
 13)
 
 Verkehrsabteilung der
@@ -94,7 +98,6 @@ a) Baudepartement
 1 Das Baudepartement verfügt Verkehrsanordnungen (Art. 107 der
 Signalisationsverordnung) auf Autobahnen, Autostrassen und Kantonsstrassen, soweit die folgenden Bestimmungen keine Ausnahmen vorsehen, sowie auf Strassen von Güterkorporationen und
 Privatstrassen von kantonalem Interesse.
-
 Schaffhauser Rechtsbuch 1997
 
 741.011
@@ -255,7 +258,7 @@ oder die Fahrschülerin verlangen, dass Prüfung von einem anderen Sachverständ
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2014
 
 5
 
@@ -298,6 +301,7 @@ Fussnoten:
 11)
 13)
 14)
+15)
 
 6
 
@@ -316,5 +320,7 @@ Fassung gemäss RRB vom 21. Dezember 2010, in Kraft getreten
 am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
 Aufgehoben durch RRB vom 20. Dezember 2011, in Kraft getreten
 am 1. Januar 2012 (Amtsblatt 2011, S. 1796).
+Fassung gemäss RRB vom 23. Oktober 2012, in Kraft getreten am
+1. November 2012 (Amtsblatt 2012, S. 1567).
 
 Schaffhauser Rechtsbuch 1997
