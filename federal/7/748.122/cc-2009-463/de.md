@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/463"
 title: "Verordnung des UVEK vom 20. Juli 2009 über Sicherheitsmassnahmen im Luftverkehr (VSL)"
 short: "VSL"
 lang: "de"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/463/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-463-20110401-de-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/463/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-463-20121101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,26 +16,26 @@ Verordnung des UVEK
 748.122
 
 (VSL)
-vom 20. Juli 2009 (Stand am 1. April 2011)
+vom 20. Juli 2009 (Stand am 1. November 2012)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
 im Einvernehmen mit dem Eidgenössischen Justiz- und Polizeidepartement,
 gestützt auf die Artikel 122a Absatz 4, 122b Absatz 1, 122c Absatz 1 und 122d
 der Luftfahrtverordnung vom 14. November 19731 (LFV),
-in Ausführung der Verordnungen (EG) Nr. 2320/2002 und Nr. 820/2008
-in der für die Schweiz jeweils verbindlichen Fassung gemäss Ziffer 4 des Anhangs
-zum Abkommen vom 21. Juni 19992 zwischen der Schweizerischen
-Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr
-(Luftverkehrsabkommen),
+in Ausführung der Verordnungen (EG) Nr. 300/2008, (EU) Nr. 185/2010 und (EG)
+Nr. 2096/2005 in der für die Schweiz jeweils verbindlichen Fassung gemäss den
+Ziffern 4 und 5 des Anhangs zum Abkommen vom 21. Juni 19992
+zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Gemeinschaft über den Luftverkehr,3
 verordnet:
 
 1. Abschnitt: Geltungsbereich und anwendbares Recht
 Art. 1
 1 Diese Verordnung regelt für die Sicherheitsmassnahmen im Luftverkehr nach der
 
-Verordnung (EG) Nr. 2320/2002 in Verbindung mit den Durchführungsbestimmungen in der Verordnung (EG) Nr. 820/2008 sowie nach den Artikeln 122a–122d
-LFV:
+Verordnung (EG) Nr. 300/2008 in Verbindung mit den Durchführungsbestimmungen in der Verordnung (EU) Nr. 185/2010 sowie nach der Verordnung (EG)
+Nr. 2096/2005 und den Artikeln 122a–122d LFV:4
 a.
 
 die Aufgaben des Bundesamtes für Zivilluftfahrt (BAZL) und des Nationalen Sicherheitsausschusses Luftfahrt;
@@ -45,31 +45,40 @@ b.
 die Anforderungen an die Sicherheitsprogramme der Flughafenhalter und
 der Luftverkehrsunternehmen;
 
-c.
-
-die Zulassung und die Überprüfung von Fracht-, Post- und Bordverpflegungsunternehmen;
-
-d.
-
-die Aufgaben der unabhängigen Prüfstellen;
-
-e.
-
-die Massnahmen bei besonderer Bedrohung;
+bbis.5die Anforderungen an das durch die Erbringer von Flugsicherungsdiensten
+zu führende System zur Gefahrenabwehr;
 
 AS 2009 3699
 1
 SR 748.01
 2
-SR 0.748.127.192.68. Die für die Schweiz jeweils verbindliche Fassung ist im Anhang
-zu diesem Abkommen genannt und kann beim BAZL eingesehen oder bezogen werden:
-Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
+SR 0.748.127.192.68
+3
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+4
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+5
+Eingefügt durch Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
 
 1
 
 748.122
 
 Luftfahrt
+
+c.6 die Zulassung durch das BAZL;
+d.
+
+die Aufgaben der unabhängigen Prüfstellen;
+
+dbis.7die Aufgaben der externen Schulungsanbieter für die Ausbildung von Sicherheitsverantwortlichen bei reglementierten Beauftragten von Fracht oder
+Post;
+e.
+
+die Massnahmen bei besonderer Bedrohung;
 
 f.
 
@@ -85,12 +94,12 @@ hafen.
 
 2. Abschnitt:
 Zuständige Behörde und Nationaler Sicherheitsausschuss Luftfahrt
-Art. 2
+Art. 28
 
 Zuständige Behörde
 
-Die Behörde, die nach Artikel 5 Absatz 2 der Verordnung (EG) Nr. 2320/2002 für
-die Koordinierung und Überwachung der Durchführung des Nationalen Sicherheitsprogramms Luftfahrt zuständig ist, ist das BAZL.
+Das BAZL ist die Behörde, die nach Artikel 9 der Verordnung (EG) Nr. 300/2008
+für die Koordinierung und Überwachung der Durchführung des Nationalen Sicherheitsprogramms Luftfahrt zuständig ist.
 Art. 3
 
 Nationaler Sicherheitsausschuss Luftfahrt
@@ -100,6 +109,13 @@ Nationaler Sicherheitsausschuss Luftfahrt
 keiten der verschiedenen Stellen, die an der Ausarbeitung und der Durchführung des
 Nationalen Sicherheitsprogramms Luftfahrt beteiligt sind. Er hat insbesondere die
 folgenden Aufgaben:
+
+6
+7
+8
+
+2
+
 a.
 
 er überprüft die Bedrohungslage;
@@ -121,6 +137,17 @@ e.
 
 er besorgt den Austausch von Informationen, namentlich über die Entscheide der für die Sicherheit zuständigen internationalen Organisationen.
 
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+Eingefügt durch Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+
+Sicherheitsmassnahmen im Luftverkehr
+
+748.122
+
 2 Der Ausschuss setzt sich zusammen aus Vertreterinnen und Vertretern:
 
 a.
@@ -133,11 +160,31 @@ des Bundesamtes für Polizei;
 
 c.
 
-der zuständigen kantonalen Polizeiorgane;
+der Eidgenössischen Zollverwaltung;
 
 d.
 
-der betroffenen Flughafenhalter und der betroffenen schweizerischen Luftverkehrsunternehmen.
+der zuständigen kantonalen Polizeiorgane;
+
+e.
+
+der betroffenen Flughafenhalter;
+
+f.
+
+der betroffenen schweizerischen Luftverkehrsunternehmen;
+
+g.
+
+der Bodenabfertigungsunternehmen;
+
+h.
+
+der betroffenen Erbringer von Flugsicherungsdiensten;
+
+i.
+
+des Wissenschaftlichen Forschungsdienstes (WFD) der Stadtpolizei Zürich.9
 
 3 Das
 
@@ -148,24 +195,26 @@ vorsehen.
 4 Es leitet den Ausschuss.
 5 Der Ausschuss tagt mindestens einmal pro Jahr.
 
-2
-
-Sicherheitsmassnahmen im Luftverkehr
-
-748.122
-
 3. Abschnitt:
-Pflichten der Flughafenhalter und der Luftverkehrsunternehmen
+Pflichten der Flughafenhalter, der Luftverkehrsunternehmen und
+der Erbringer von Flugsicherungsdiensten10
 Art. 4
 
 Flughafenhalter
 
-1 Die Massnahmen zur Wahrung der Flughafensicherheit nach dem Anhang zur
+1 Die Massnahmen zur Wahrung der Flughafensicherheit nach Anhang I der Ver-
 
-Verordnung (EG) Nr. 2320/2002 sind Sache des Flughafenhalters.
-2 Der Flughafenhalter muss in sein Sicherheitsprogramm nach Artikel 5 Absatz 4 der
+ordnung (EG) Nr. 300/2008 sowie nach dem Anhang der Verordnung (EU)
+Nr. 185/2010 sind Sache des Flughafenhalters.11
+2 Der Flughafenhalter muss in sein Sicherheitsprogramm nach Artikel 12 der Ver-
 
-Verordnung (EG) Nr. 2320/2002 und nach Artikel 122a LFV mindestens aufnehmen:
+ordnung (EG) Nr. 300/2008 und nach Artikel 122a LFV mindestens aufnehmen:12
+
+9
+10
+11
+12
+
 a.
 
 ein Organigramm der Sicherheitsorganisation mit der Bezeichnung von
@@ -175,10 +224,26 @@ b.
 
 eine Beschreibung des Auftrages und der Zusammensetzung des Sicherheitsausschusses des Flughafens;
 
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+
+3
+
+748.122
 c.
+
+Luftfahrt
 
 eine Beschreibung der angewendeten Verfahren für die Zugangskontrolle;
 
+cbis.13 eine Beschreibung der angewendeten Verfahren für die Benennung von
+bekannten Lieferanten von Flughafenlieferungen;
 d.
 
 einen Plan der verschiedenen Bereiche des Flughafens;
@@ -196,22 +261,36 @@ zu befolgen sind;
 g.
 
 ein Ausbildungsprogramm für die Personen, die mit der Durchführung von
-Sicherheitskontrollen betraut sind.
+Sicherheitskontrollen betraut sind;
 
+h.14 ein Verfahren zur fristgemässen Meldung sicherheitsrelevanter Vorfälle an
+die zuständige Behörde gemäss dem Nationalen Sicherheitsprogramm Luftfahrt.
+3 Der Flughafenhalter gewährleistet, dass sämtliches im Sicherheitsbereich tätige
+
+Personal sicherheitsüberprüft ist.15
 Art. 5
 
 Luftverkehrsunternehmen
 
-1 Die Massnahmen zur Wahrung der Sicherheit von Luftfahrzeugen nach dem An-
+1 Die Massnahmen zur Wahrung der Sicherheit von Luftfahrzeugen nach Anhang I
 
-hang zur Verordnung (EG) Nr. 2320/2002 sind Sache des Luftverkehrsunternehmens.
-2 Das Luftverkehrsunternehmen muss in sein Sicherheitsprogramm nach Artikel 5
+der Verordnung (EG) Nr. 300/2008 sowie nach dem Anhang der Verordnung (EU)
+Nr. 185/2010 sind Sache des Luftverkehrsunternehmens.16
+2 Das Luftverkehrsunternehmen muss in sein Sicherheitsprogramm nach Artikel 13
 
-Absatz 4 der Verordnung (EG) Nr. 2320/2002 und nach Artikel 122b LFV mindestens aufnehmen:
-a.
+der Verordnung (EG) Nr. 300/2008 und nach Artikel 122b LFV mindestens aufnehmen:17
+a.18 ein Organigramm der Sicherheitsorganisation mit der Bezeichnung von
+Aufgaben und Verantwortlichkeiten; die Sicherheitsorganisation muss sicherstellen, dass die Verantwortlichen bei sicherheitsrelevanten Vorfällen
+jederzeit in der Schweiz verfügbar sind;
 
-ein Organigramm der Sicherheitsorganisation mit der Bezeichnung von
-Aufgaben und Verantwortlichkeiten;
+13
+14
+15
+16
+17
+18
+
+4
 
 b.
 
@@ -220,6 +299,22 @@ eine Beschreibung der angewendeten Verfahren für die Zugangskontrolle;
 c.
 
 eine Beschreibung der Massnahmen zur Qualitätssicherung für die im Programm aufgeführten Massnahmen;
+Eingefügt durch Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+Eingefügt durch Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+Eingefügt durch Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+
+Sicherheitsmassnahmen im Luftverkehr
+
+748.122
 
 d.
 
@@ -230,59 +325,106 @@ zu befolgen sind;
 e.
 
 ein Ausbildungsprogramm für die Personen, die mit der Durchführung von
-Sicherheitskontrollen betraut sind.
-3
+Sicherheitskontrollen betraut sind;
+
+f.19 ein Verfahren zur fristgemässen Meldung sicherheitsrelevanter Vorfälle an
+die zuständige Behörde gemäss dem Nationalen Sicherheitsprogramm Luftfahrt.
+Art. 5a20
+
+Erbringer von Flugsicherungsdiensten
+
+1 Die Massnahmen zum Schutz vor Angriffen auf die Sicherheit des Luftverkehrs
+
+nach Anhang I der Verordnung (EG) Nr. 2096/2005 sind Sache des Erbringers von
+Flugsicherungsdiensten.
+2 Der Erbringer von Flugsicherungsdiensten muss in sein System zur Gefahren-
+
+abwehr nach Anhang I Ziffer 4 der Verordnung (EG) Nr. 2096/2005 mindestens
+aufnehmen:
+a.
+
+ein Organigramm seiner internen Sicherheitsorganisation mit der Bezeichnung von Aufgaben und Verantwortlichkeiten;
+
+b.
+
+eine Beschreibung der angewendeten Verfahren für den Schutz seiner Einrichtungen, seines Personals und seiner Daten;
+
+c.
+
+eine Beschreibung der angewendeten Verfahren zur Bewertung des Gefährdungsrisikos und zu dessen Minderung, zur Überwachung und Verbesserung
+der Gefahrenabwehr, zur Überprüfung der Gefahrenabwehr und zur Verbreitung der daraus gezogenen Lehren;
+
+d.
+
+eine Beschreibung der angewendeten Verfahren zur Erkennung von Sicherheitsmängeln und zur Alarmierung des Personals;
+
+e.
+
+eine Beschreibung der Massnahmen zur Eindämmung der Auswirkungen
+von Sicherheitsmängeln und zur Ermittlung von Abhilfemassnahmen sowie
+der Verfahren, die verhindern sollen, dass sich die Mängel wiederholen;
+
+f.
+
+ein Ausbildungsprogramm für Personen, die Zugang zu kritischen Einrichtungen, Anlagen oder Systemen haben;
+
+g.
+
+ein Verfahren zur fristgemässen Meldung sicherheitsrelevanter Vorfälle an
+die zuständige Behörde gemäss dem Nationalen Sicherheitsprogramm Luftfahrt.
+
+3 Der Erbringer von Flugsicherungsdiensten gewährleistet, dass sämtliches Personal,
+
+das Zugang zu kritischen Einrichtungen, Anlagen oder Systemen hat, sicherheitsüberprüft ist.
+
+19
+20
+
+Eingefügt durch Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+Eingefügt durch Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+
+5
 
 748.122
 
 Luftfahrt
 
-4. Abschnitt:
-Zulassung von Fracht-, Post- und Bordverpflegungsunternehmen
+4. Abschnitt:21 Zulassung
 Art. 6
 Das BAZL ist zuständig für die Zulassung von:
 a.
 
-Spediteuren (reglementierte Beauftragte nach Ziff. 1.20 des Anhangs zur
-Verordnung [EG] Nr. 2320/2002);
+reglementierten Beauftragten von Fracht oder Post nach Artikel 3 Absatz 26
+der Verordnung (EG) Nr. 300/2008 (Ziff. 6.3.1 des Anhangs der V (EU)
+Nr. 185/2010);
 
 b.
 
-Postbetrieben (Postbehörden/-verwaltungen nach Ziff. 1.17 des Anhangs zur
-Verordnung [EG] Nr. 2320/2002: Unternehmen, die konzessionspflichtige
-Postdienste im Sinne des Postgesetzes vom 30. April 19973 erbringen);
+bekannten Versendern von Fracht oder Post nach Artikel 3 Absatz 27 der
+Verordnung (EG) Nr. 300/2008 (Ziff. 6.4.1 des Anhangs der V (EU)
+Nr. 185/2010);
 
 c.
 
-bekannten Versendern von Fracht (Ziff. 1.15 Buchstabe a des Anhangs zur
-Verordnung [EG] Nr. 2320/2002);
+reglementierten oder bekannten Lieferanten von Bordvorräten nach Ziffer 8.0.2 des Anhangs der Verordnung (EU) Nr. 185/2010 (Ziff. 8.1.3 des
+Anhangs der V (EU) Nr. 185/2010);
 
 d.
 
-bekannten Versendern von Post (Ziff. 1.15 Buchstabe b des Anhangs zur
-Verordnung [EG] Nr. 2320/2002);
+unabhängigen Prüfstellen nach Artikel 7;
 
 e.
 
-unabhängigen Prüfstellen (5. Abschnitt);
+externen Schulungsanbietern nach Artikel 9a.
 
-f.
-
-Bordverpflegungsunternehmen (Lieferanten von Bordverpflegung und Bordvorräten nach Ziff. 9.2 des Anhangs zur Verordnung [EG] Nr. 2320/2002).
-
-2 Es werden nur Postbetriebe zugelassen, die mit einem Luftverkehrsunternehmen
-
-eine Geschäftsbeziehung zur Beförderung von Post auf dem Luftweg unterhalten.
-Sie werden auf Vorschlag des betreffenden Luftverkehrsunternehmens zugelassen.
-
-5. Abschnitt:
-Unabhängige Prüfstellen für bekannte Versender von Fracht oder Post
+5. Abschnitt:22 Unabhängige Prüfstellen
 Art. 7
 
 Beauftragung
 
-Das BAZL kann unabhängige Stellen mit der Überprüfung bekannter Versender von
-Fracht oder Post beauftragen.
+Das BAZL kann unabhängige Prüfstellen mit Überprüfungs- und Ausbildungsaufgaben beauftragen.
 Art. 8
 
 Aufgaben und Anforderungen
@@ -291,45 +433,52 @@ Aufgaben und Anforderungen
 
 a.
 
-sie erstellen zuhanden des BAZL Berichte über die durchgeführten Überprüfungen;
+Sie erstellen zuhanden des BAZL Berichte über die durchgeführten Überprüfungen der relevanten Anforderungen an die zu prüfende Stelle gemäss dem
+Nationalen Sicherheitsprogramm Luftfahrt.
 
 b.
 
-sie überprüfen und begutachten zuhanden des BAZL die Sicherheitsprogramme bekannter Versender;
+Sie überprüfen und begutachten zuhanden des BAZL die Sicherheitsprogramme.
 
 c.
 
-sie stellen dem BAZL Antrag auf Zulassung bekannter Versender.
+Sie stellen dem BAZL Antrag auf Zulassung der geprüften Stelle.
 
 2 Sie unterstehen der Aufsicht des BAZL.
-
-3
-
-4
-
-SR 783.0
-
-Sicherheitsmassnahmen im Luftverkehr
-
-748.122
-
 3 Das BAZL beauftragt nur Prüfstellen, die:
 
 a.
 
-von reglementierten Beauftragten und bekannten Versendern unabhängig
-sind;
+21
+22
+
+6
+
+als Prüfstelle der bekannten Versender unabhängig sind von reglementierten
+Beauftragten und bekannten Versendern;
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+
+Sicherheitsmassnahmen im Luftverkehr
 
 b.
 
-mit ihrer Prüftätigkeit die ganze Schweiz zu einheitlichen Preisen abdecken;
+748.122
+
+als Prüfstelle der reglementierten Lieferanten von Bordvorräten unabhängig
+sind von reglementierten Lieferanten von Bordvorräten;
 
 c.
 
-über Personal mit ausreichender Ausbildung und Erfahrung in den Bereichen
-Luftsicherheit und Luftfrachtsicherheit verfügen;
+mit ihrer Prüftätigkeit die ganze Schweiz zu einheitlichen Preisen abdecken;
 
 d.
+
+über Personal mit ausreichender Ausbildung und Erfahrung in den relevanten Bereichen der Luftsicherheit verfügen;
+
+e.
 
 über mindestens eine Inspektionsleiterin oder einen Inspektionsleiter verfügen.
 
@@ -338,24 +487,94 @@ Art. 9
 Aufgaben der Inspektionsleiterinnen und -leiter
 
 Die Inspektionsleiterin oder der Inspektionsleiter trägt die Gesamtverantwortung für
-die Durchführung der Inspektionen. Sie oder er muss insbesondere:
+sämtliche Tätigkeiten der unabhängigen Prüfstelle. Sie oder er muss insbesondere:
 a.
 
 die mit der Prüfung beauftragten Personen der unabhängigen Prüfstelle ausbilden und beaufsichtigen;
 
 b.
 
-die Sicherheitsverantwortliche oder den Sicherheitsverantwortlichen des
-bekannten Versenders ausbilden;
+die Sicherheitsverantwortliche oder den Sicherheitsverantwortlichen der zu
+überprüfenden Stelle ausbilden oder durch geeignete Personen ausbilden lassen;
 
 c.
 
-überprüfen, ob der bekannte Versender die Vorschriften einhält;
+überprüfen, ob die zu überprüfende Stelle die Vorschriften einhält;
 
 d.
 
-kontrollieren, dass die Vorgaben des BAZL für die Inspektionen bei den
-bekannten Versendern eingehalten werden.
+kontrollieren, dass die Vorgaben des BAZL für die Inspektionen bei den zu
+überprüfenden Stellen eingehalten werden.
+
+5a. Abschnitt:23 Externe Schulungsanbieter
+Art. 9a
+
+Beauftragung
+
+Das BAZL kann externe Schulungsanbieter mit der Ausbildung von Sicherheitsverantwortlichen bei reglementierten Beauftragten von Fracht oder Post beauftragen.
+Art. 9b
+
+Aufgaben und Anforderungen
+
+1 Die externen Schulungsanbieter können insbesondere folgende Aufgaben haben:
+
+23
+
+a.
+
+Sie erstellen eigene Schulungsunterlagen für die Ausbildung von Sicherheitsverantwortlichen bei reglementierten Beauftragten von Fracht oder Post
+und reichen diese dem BAZL zur Genehmigung ein.
+
+b.
+
+Sie unterrichten die Sicherheitsverantwortlichen von reglementierten Beauftragten von Fracht oder Post nach den Vorgaben des BAZL.
+
+c.
+
+Sie prüfen die Sicherheitsverantwortlichen von reglementierten Beauftragten
+von Fracht oder Post nach abgeschlossener Schulung.
+
+d.
+
+Sie stellen dem BAZL Antrag auf Zulassung der Sicherheitsverantwortlichen von reglementierten Beauftragten von Fracht oder Post.
+
+Eingefügt durch Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+
+7
+
+748.122
+
+Luftfahrt
+
+2 Sie unterstehen der Aufsicht des BAZL.
+3 Das BAZL beauftragt nur Schulungsanbieter, die:
+
+a.
+
+über Kompetenzen in der Durchführung und Organisation von Schulungen
+verfügen;
+
+b.
+
+mit ihrer Schulungstätigkeit die ganze Schweiz zu einheitlichen Preisen abdecken.
+
+4 Die mit der Schulung beauftragten Instruktorinnen und Instruktoren müssen:
+
+a.
+
+über Kompetenzen in den relevanten Bereichen der Luftsicherheit verfügen;
+
+b.
+
+über Qualifikationen und Kompetenzen im Bereich der Schulungstechniken
+verfügen;
+
+c.
+
+einen Instruktorenkurs des BAZL mit anschliessender Prüfung erfolgreich
+absolviert haben oder über einen gleichwertigen Zertifizierungsnachweis
+verfügen.
 
 6. Abschnitt: Massnahmen bei besonderer Bedrohung
 Art. 10
@@ -374,12 +593,6 @@ möglich, so hört das BAZL vorgängig die zuständige Flughafenpolizei und den
 betroffenen Flughafenhalter oder das zuständige Luftverkehrsunternehmen an und
 beruft den Nationalen Sicherheitsausschuss Luftfahrt ein.
 
-5
-
-748.122
-
-Luftfahrt
-
 7. Abschnitt: Kostentragung
 Art. 11
 1 Die Flughafenhalter und die Luftverkehrsunternehmen tragen die Kosten der von
@@ -388,6 +601,12 @@ ihnen zu ergreifenden Sicherheitsmassnahmen.
 2 Der Bund kann sich jedoch ausnahmsweise an ausserordentlichen Auslagen und
 
 Aufwendungen beteiligen, die erheblich und langfristig zur Verbesserung und Weiterentwicklung der Sicherheit beitragen.
+
+8
+
+Sicherheitsmassnahmen im Luftverkehr
+
+748.122
 
 8. Abschnitt: Erleichterte Sicherheitsmassnahmen
 Art. 12
@@ -422,9 +641,6 @@ Luftverkehrsunternehmen
 1 Luftverkehrsunternehmen, denen das BAZL gegenüber den allgemeinen Regeln
 
 erleichterte Sicherheitsmassnahmen gewährt, müssen Sicherheitsmassnahmen treffen, die mindestens Folgendes umfassen:
-
-6
-
 a.
 
 ein Organigramm der Sicherheitsorganisation mit der Bezeichnung von
@@ -446,65 +662,85 @@ die Notfallpläne und Verfahren, die im Falle von kriminellen Handlungen,
 insbesondere von Flugzeugentführungen, Sabotage oder Bombendrohungen,
 zu befolgen sind.
 
-Sicherheitsmassnahmen im Luftverkehr
-
-748.122
-
 2 Das BAZL gewährt solche Erleichterungen einem Luftverkehrsunternehmen nur
 
 unter den folgenden Voraussetzungen:
-a.
-
-Das Luftverkehrsunternehmen betreibt nur Luftfahrzeuge mit einem Starthöchstgewicht von weniger als 10 t oder mit weniger als 20 Sitzen.
-
+a.24 Das Luftverkehrsunternehmen betreibt nur Luftfahrzeuge mit einem Starthöchstgewicht von weniger als 15 t oder mit weniger als 20 Sitzen.
 b.
+
+24
 
 Für das Luftverkehrsunternehmen besteht aufgrund der Risiko- und Bedrohungsanalyse eine geringe Gefährdung, die das Abweichen von den allgemeinen Regeln rechtfertigt.
 
-8a. Abschnitt:4 Strafbestimmung
-Art. 13a
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+
+9
+
+748.122
+
+Luftfahrt
+
+8a. Abschnitt:25 Strafbestimmung
+Art. 13a26
 Nach Artikel 91 Absatz 1 Buchstabe i des Luftfahrtgesetzes vom 21. Dezember
-19485 wird bestraft, wer:
+194827 wird bestraft, wer:
 a.
 
-eine Pflicht nach den folgenden Bestimmungen verletzt: Artikel 4 Absatz 2,
-5 Absatz 2, 8 Absatz 1 Buchstabe a, 12 und 13 Absatz 1;
+als Mitarbeiterin oder Mitarbeiter eines Flughafenhalters, eines Luftverkehrsunternehmens, eines Erbringers von Flugsicherungsdiensten, eines reglementierten Beauftragten, eines bekannten oder geschäftlichen Versenders
+von Fracht oder Post, eines reglementierten oder bekannten Lieferanten von
+Bordvorräten, eines bekannten Lieferanten von Flughafenlieferungen, einer
+unabhängigen Prüfstelle oder eines externen Schulungsanbieters für die
+Ausbildung von Sicherheitsverantwortlichen bei reglementierten Beauftragten von Fracht oder Post:
+1. eine Pflicht nach den Artikeln 4 Absatz 2, 5 Absatz 2, 5a Absatz 2,
+8 Absatz 1 Buchstabe a, 9, 12 oder 13 Absatz 1 verletzt,
+2. eine Pflicht zur Durchführung von Sicherheitskontrollen verletzt,
+3. eine Pflicht zum Schutz oder zur Überwachung von gesicherten Passagieren, gesichertem Handgepäck, aufgegebenem Gepäck, Fracht oder
+Postsendungen, Bordvorräten, Flughafenlieferungen oder Luftfahrzeugen verletzt,
+4. eine Pflicht, Personal auszubilden oder nur ausgebildetes Personal einzusetzen, missachtet,
+5. eine Pflicht zur Durchführung von Qualitätskontrollen oder Nachführung von Sicherheitsprogrammen verletzt,
+6. eine Pflicht zur Meldung von sicherheitsrelevanten Vorfällen verletzt;
 
 b.
 
-ohne Zulassung eine Tätigkeit ausübt, für welche gemäss Artikel 6 eine
-Zulassung erforderlich ist;
-
-c.
-
-eine der in Artikel 9 ausdrücklich aufgeführten Pflichten verletzt.
+ohne Zulassung eine Tätigkeit ausübt, für die gemäss Artikel 6 eine Zulassung erforderlich ist.
 
 9. Abschnitt: Schlussbestimmungen
 Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des UVEK vom 31. März 19936 über Sicherheitsmassnahmen im
+Die Verordnung des UVEK vom 31. März 199328 über Sicherheitsmassnahmen im
 Luftverkehr wird aufgehoben.
+
+25
+26
+27
+28
+
+10
+
+Eingefügt durch Ziff. I 1 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1155).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5541).
+SR 748.0
+[AS 1993 1382, 1999 2458, 2005 663 1021]
+
+Sicherheitsmassnahmen im Luftverkehr
+
 Art. 15
+
+748.122
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2009 in Kraft.
 
-4
-5
-6
-
-Eingefügt durch Ziff. I 1 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1155).
-SR 748.0
-[AS 1993 1382, 1999 2458, 2005 663 1021]
-
-7
+11
 
 748.122
 
-8
+12
 
 Luftfahrt
