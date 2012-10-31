@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.110"
 title: "Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/50495/rm"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/50498/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9543"
 format: "pdf"
 ---
@@ -30,36 +30,39 @@ b) annullar natiralisaziuns ordinarias da persunas estras (art. 41 al. 2 e sanad
 LDB 4));
 c) far recurs tenor l'artitgel 51 alinea 2 LDB.
 Art. 2
-L'uffizi è cumpetent per tut las ordinaziuns, uschenavant che la lescha e 2. uffizi da fatgs
-da polizia e da
+L'uffizi è cumpetent per tut las ordinaziuns, uschenavant che la lescha e 2. uffizi da
+migraziun e
 che l'ordinaziun na designeschan betg in'autra autoritad, cunzunt per:
-dretg civil
-a) fixar il dretg da burgais communal en cas d'ina natiralisaziun facilitada (art. 29 al. 2 LDB 5));
+da dretg civil 5 )
+a) fixar il dretg da burgais communal en cas d'ina natiralisaziun facilitada (art. 29 al. 2 LDB 6));
 b) dar il consentiment da retrair il dretg da burgais svizzer (art. 48
 LDB);
 c) constatar il dretg da burgais (art. 49 LDB);
-d) relaschar or dal dretg da burgais communal, chantunal ed eventualmain svizzer (art. 19 LDBchant 6) ed art. 42 al. 2 LDB);
+d) relaschar or dal dretg da burgais communal, chantunal ed eventualmain svizzer (art. 19 LDBchant 7) ed art. 42 al. 2 LDB);
 e) approvar la concessiun dal dretg da burgais d'onur (art. 16 al. 2
 LDBchant);
 f) prender posiziun envers l'autoritad federala en cas d'ina renatiralisaziun e d'ina natiralisaziun facilitada (art. 25 e 32 LDB);
-g) retschaiver da l'autoritad federala incumbensas da far retschertgas
-(art. 37 LDB);
-1) DG 110.100
-2) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4280; entrà en vigur il
 
-1. da schaner 2007
+1) DG 110.100
+2) versiun tenor l'agiunta 2 OORA; CUL 2006, FUC 4280; entrà en vigur il 1. da
+
+schaner 2007
 3) DG 130.100
 4) CS 141.0
-5) CS 141.0
-6) DG 130.100
+5) versiun tenor la revisiun parziala da l'ordinaziun davart l'organisaziun da la re-
 
-1-1-2010
+genza e da l'administraziun, DG 170.310; entrà en vigur il 1. da november 2012
+6) CS 141.0
+7) DG 130.100
+
+1-11-2012
 
 1
 
 130.110
 
 Ordinaziun tar la lescha dal dretg da burgais dal chantun Grischun
+g)
 h)
 i)
 j)
@@ -73,6 +76,8 @@ uffizialas
 Integraziun ed
 enconuschientschas
 
+retschaiver da l'autoritad federala incumbensas da far retschertgas
+(art. 37 LDB);
 elavurar las dumondas per incumbensa da l'autoritad federala;
 procurar per la permissiun federala da natiralisaziun en cas da natiralisaziuns ordinarias da persunas estras;
 relaschar disposiziuns da stritgada e decisiuns da betg entrar en
@@ -101,29 +106,29 @@ Art. 5
 1
 Integrà en la communitad chantunala e communala è cunzunt, tgi che:
 a) tgira relaziuns socialas a la plazza da lavur, en il vischinadi, en la
-vischnanca, en il quartier, en la baselgia, en uniuns u en autras
-instituziuns localas;
+vischnanca, en il quartier, en la baselgia, en uniuns u en autras instituziuns localas;
 b) è integrà en la vita publica e sociala e sa participescha ad occurrenzas
 dal vitg u dal quartier.
 2 3)
 Enconuscher las modas da viver e las relaziuns chantunalas e communalas sco er ina lingua chantunala enconuscha, tgi che:
-a) ha enconuschientschas fundamentalas davart l'urden politic, giuridic
-e social;
 1) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 2) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 3) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 
 2
 
-1-1-2010
+1-11-2012
 
 Ordinaziun tar la lescha dal dretg da burgais dal chantun Grischun
+a)
 b)
 c)
 d)
 
 130.110
 
+ha enconuschientschas fundamentalas davart l'urden politic, giuridic
+e social;
 renconuscha las instituziuns democraticas e viva tenor las valurs e tenor ils dretgs fundamentals che valan en Svizra;
 enconuscha e respecta las isanzas ed ils usits locals;
 ha enconuschientschas linguisticas a bucca confurm al nivel da referenza B1 da la norma europeica communabla (NEC).
@@ -135,8 +140,7 @@ giuridic svizzer
 a) ha ina reputaziun irreproschabla en chaussas penalas;
 b) ademplescha sias obligaziuns civilas e publicas, en spezial las obligaziuns da la lètg, dal partenadi e da geniturs, las obligaziuns da promoziun e da sustegn tar l'integraziun da la conjugala u dal conjugal, da
 la partenaria registrada u dal partenari registrà e dals agens uffants
-sco er las obligaziuns da pajament or da las pretensiuns da dretg
-public;
+sco er las obligaziuns da pajament or da las pretensiuns da dretg public;
 c) resguarda las reglas da cumportament ed ils princips ch'èn necessaris
 per ina coexistenza paschaivla.
 Art. 7 2)
@@ -144,10 +148,8 @@ Art. 7 2)
 Ina basa d'existenza segirada ha, tgi che po cuvrir ils custs da viver e las Basa d'existenza
 obligaziuns da mantegniment en ina dimensiun adequata tras las entradas, segirada
 tras la facultad e tras pretensiuns giuridicas visavi terzas persunas, uschia
-che la ristga d'eventualmain daventar dependent dal provediment para
-d'esser pauc probabla. Plinavant na dastga esser avant maun nagina
-dependenza pervia da toxicomania che po periclitar la basa d'existenza
-segirada.
+che la ristga d'eventualmain daventar dependent dal provediment para dad
+esser pauc probabla. Plinavant na dastga esser avant maun nagina dependenza pervia da toxicomania che po periclitar la basa d'existenza segirada.
 2
 Gia ordavant n'è ina basa d'existenza segirada betg dada:
 a) en cas da dependenza dal provediment;
@@ -162,7 +164,7 @@ Prestaziuns publicas da sustegn ch'èn vegnidas retratgas durant ils ultims
 1) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 2) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 
-1-1-2010
+1-11-2012
 
 3
 
@@ -219,24 +221,19 @@ Art. 11
 1
 A la dumonda da natiralisaziun ston vegnir agiuntads ils exemplars originals u las copias legalisadas uffizialmain dals documents, da las legitimaziuns e da las attestaziuns ch'i basegna. Agiuntas che n'èn betg redigidas
 en ina lingua naziunala ston vegnir cumplettadas cun ina translaziun legalisada uffizialmain.
-
-1) integraziun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner
-
-2010
+2
+Ils documents na dastgan per regla betg esser pli vegls che 6 mais.
+1) integrà tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 2) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 3) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 
 4
 
-1-1-2010
+1-11-2012
 
 Ordinaziun tar la lescha dal dretg da burgais dal chantun Grischun
 
-2
-
 130.110
-
-Ils documents na dastgan per regla betg esser pli vegls che 6 mais.
 
 Art. 12
 La dumonda da natiralisaziun sto vegnir fatga cun il formular uffizial e sto 2. persunas
@@ -267,25 +264,26 @@ per il conjugal, per la partenaria registrada u per il partenari registrà
 sco er per ils uffants cumpigliads;
 b) 8)cumprova davart tut las midadas dal stadi civil fin ussa (attests da
 lètg, attests da partenadi, sentenzias davart divorzis u davart la schliaziun dal partenadi registrà, decleraziuns da nunvalaivladad e da spariziun, documents da mort da conjugalas u da conjugals precedents, da
+partenarias registradas precedentas u da partenaris registrads precedents sco er documents davart la midada dal num);
 
 1) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 2) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
-3) integraziun tenor l'art. 1 cifra 1 da l'ordinaziun davart l'adattaziun d'ordinaziuns
+3) integrà tenor l'art. 1 cifra 1 da l'ordinaziun davart l'adattaziun d'ordinaziuns da
 
-da la regenza a la lescha federala davart il partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1030; entrà en vigur il 1. d'avrigl 2007
+la regenza a la lescha federala davart il partenadi registrà da pèrs da la medema
+schlattaina, CUL 2007, 1030; entrà en vigur il 1. d'avrigl 2007
 4) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 5) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 6) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 7) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 8) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
-1-1-2010
+1-11-2012
 
 5
 
 130.110
 
 Ordinaziun tar la lescha dal dretg da burgais dal chantun Grischun
-
 c)
 d)
 e)
@@ -302,7 +300,6 @@ Entrada
 Obligaziun
 d'annunzia
 
-partenarias registradas precedentas u da partenaris registrads precedents sco er documents davart la midada dal num);
 cumprova d'avair la tgira genituriala, uschenavant che quella na vegn
 betg exequida communablamain dad omadus geniturs;
 document da legitimaziun davart la naziunalitad sco er legitimaziun
@@ -326,12 +323,12 @@ ultims 5 onns respectivamain pervia d'in delict entaifer ils ultims 3 onns.
 3
 Tar persunas estras na dastgi plinavant dar nagins motivs cunter ina natiralisaziun da vart da la polizia da persunas estras.
 Art. 15
-1 5)
-Suenter avair inoltrà la dumonda è la petenta u il petent obligà
-d'annunziar immediatamain a la vischnanca burgaisa u a l'uffizi:
+5)Suenter avair inoltrà la dumonda è la petenta u il petent obligà d'annunziar immediatamain a la vischnanca burgaisa u a l'uffizi:
 a) 6)midadas dal stadi civil e dal stadi da famiglia, dal num e da l'adresl'adressa da domicil sco er midadas en cas da naschientschas e da
 mortoris;
 b) 7)midadas da fatgs ch'èn relevants per la decisiun da natiralisaziun.
+1
+
 1) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 2) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 3) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
@@ -340,11 +337,14 @@ b) 7)midadas da fatgs ch'èn relevants per la decisiun da natiralisaziun.
 cember 2009; entrà en vigur il 1. da schaner 2010
 5) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 6) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
-7) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
+7) versiun tenor l'art. 1 cifra 1 da l'ordinaziun davart l'adattaziun d'ordinaziuns da
+
+la regenza a la lescha federala davart il partenadi registrà da pèrs da la medema
+schlattaina, CUL 2007, 1030; entrà en vigur il 1. d'avrigl 2007
 
 6
 
-1-1-2010
+1-11-2012
 
 Ordinaziun tar la lescha dal dretg da burgais dal chantun Grischun
 
@@ -361,8 +361,8 @@ curs da la vita fin ussa, las relaziuns da famiglia, las relaziuns d'entrada e
 da facultad sco er eventuals debits e chastis precedents.
 Art. 16a 1)
 1
-Las autoritads chantunalas e communalas sco er las votantas ed ils vo- Protecziun da la
-tants da la radunanza da la vischnanca burgaisa han d'observar la sfera pri- sfera privata
+Las autoritads chantunalas e communalas sco er las votantas ed ils vo- Protecziun da
+tants da la radunanza da la vischnanca burgaisa han d'observar la sfera pri- la sfera privata
 vata da la petenta u dal petent.
 2
 A las votantas ed als votants dastgan vegnir communitgadas las suandantas datas davart la petenta u davart il petent sco er davart las persunas
@@ -387,10 +387,10 @@ L'organ cumpetent da la vischnanca burgaisa è obligà d'examinar las premissas 
 la vischnanca burgaisa da l'obligaziun d'audienza.
 3
 Sche las premissas na vegnan betg ademplidas, sto quai vegnir communitgà a la petenta u al petent cun inditgar ils motivs. La dumonda vegn tramessa vinavant a l'organ cumpetent mo, sche quai vegn pretendì expressivamain da la petenta u dal petent.
-1) integraziun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner
 
-2010
-1-1-2010
+1) integrà tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
+
+1-11-2012
 
 7
 
@@ -454,23 +454,28 @@ Art. 21
 La dumonda da vegnir relaschà or dal dretg da burgais communal,
 chantunal ed eventualmain svizzer sto vegnir inoltrada a l'uffizi cun ils
 suandants documents:
-a) documents dal stadi civil:
+
 1) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 
 8
 
-1-1-2010
+1-11-2012
 
 Ordinaziun tar la lescha dal dretg da burgais dal chantun Grischun
 
 130.110
 
+a)
+
+documents dal stadi civil:
 1)persunas nubilas senza descendentas e descendents: attest da
+–
 stadi civil;
 2)persunas maridadas, vaivas, divorziadas sco er persunas nubi–
 las cun descendentas e descendents: certificat davart il stadi da
 famiglia registrà / certificat da famiglia;
 3)persunas che vivan en partenadi registrà: attest da partenadi;
+–
 b) cumprova d'avair la tgira genituriala, uschenavant che quella na vegn
 betg exequida communablamain dad omadus geniturs;
 c) 4)attestaziun dal possess u da la garanzia dal dretg da burgais d'ina
@@ -480,9 +485,6 @@ Per ina relaschada or dal dretg da burgais svizzer dovri ultra da quai in
 attest da domicil a l'exteriur.
 3
 Ils documents na dastgan per regla betg esser pli vegls che 6 mais.
-
-–
-
 Art. 22
 1
 Sch'ins vegn relaschà or dal dretg da burgais chantunal, ha quai per con- Consequenzas
@@ -504,28 +506,30 @@ Per decisiuns en la procedura da natiralisaziun da persunas svizras incas- Proce
 natiralisaziun da
 sescha il chantun – tut tenor la lavur impundida – las suandantas taxas:
 persunas svizras
-persuna singula creschida
-fr. 100.– fin 400.–
 
 1) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 2) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
-3) integraziun tenor l'art. 1 cifra 1 da l'ordinaziun davart l'adattaziun d'ordinaziuns
+3) integrà tenor l'art. 1 cifra 1 da l'ordinaziun davart l'adattaziun d'ordinaziuns da
 
-da la regenza a la lescha federala davart il partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1031; entrà en vigur il 1. d'avrigl 2007
+la regenza a la lescha federala davart il partenadi registrà da pèrs da la medema
+schlattaina, CUL 2007, 1031; entrà en vigur il 1. d'avrigl 2007
 4) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 5) versiun tenor CR dals 15 da december 2009; entrà en vigur il 1. da schaner 2010
 6) versiun tenor l'art. 1 cifra 1 da l'ordinaziun davart l'adattaziun d'ordinaziuns da
 la regenza a la lescha federala davart il partenadi registrà da pèrs da la medema
 schlattaina, CUL 2007, 1031; entrà en vigur il 1. d'avrigl 2007
-1-1-2010
+1-11-2012
 
 9
 
 130.110
 
 Ordinaziun tar la lescha dal dretg da burgais dal chantun Grischun
-conjugals e pèrs che vivan en in partenadi registrà
-conjugals e pèrs che vivan en in partenadi registrà cun uffants
+persuna singula creschida
+conjugals e pèrs che vivan en in
+partenadi registrà
+conjugals e pèrs che vivan en in
+partenadi registrà cun uffants
 genitur cun uffants
 persuna singula minorenna
 
@@ -543,6 +547,7 @@ Ulteriurs acts
 
 Scadenza
 
+fr. 100.– fin 400.–
 fr. 150.– fin 600.–
 fr. 150.– fin 700.–
 fr. 100.– fin 500.–
@@ -552,9 +557,11 @@ Art. 25 1)
 Per decisiuns en la procedura da natiralisaziun da persunas estras incassescha il chantun – tut tenor la lavur impundida – las suandantas taxas:
 persuna singula creschida
 fr. 100.– fin 1 100.–
-conjugals e pèrs che vivan en in partenadi registrà
+conjugals e pèrs che vivan en in
+partenadi registrà
 fr. 150.– fin 1 400.–
-conjugals e pèrs che vivan en in partenadi registrà cun uffants
+conjugals e pèrs che vivan en in
+partenadi registrà cun uffants
 fr. 150.– fin 1 600.–
 genitur cun uffants
 fr. 100.– fin 1 300.–
@@ -582,7 +589,7 @@ Il termin da pajament importa 30 dis a partir da la facturaziun.
 
 10
 
-1-1-2010
+1-11-2012
 
 Ordinaziun tar la lescha dal dretg da burgais dal chantun Grischun
 
@@ -604,7 +611,7 @@ Entrada en vigur
 Art. 31
 Questa ordinaziun entra en vigur il medem mument sco la lescha.
 
-1-1-2010
+1-11-2012
 
 Entrada en vigur
 

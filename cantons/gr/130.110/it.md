@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.110"
 title: "Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/50495/it"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/50498/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9543"
 format: "pdf"
 ---
@@ -33,32 +33,33 @@ b) per l'annullamento di naturalizzazioni ordinarie di stranieri (art. 41
 cpv. 2 LCit 4));
 c) per ricorsi ai sensi dell'articolo 51 capoverso 2 LCit.
 Art. 2
-L'Ufficio è competente per tutte le disposizioni per quanto la legge e l'or- 2. Ufficio per
-questioni di
+L'Ufficio è competente per tutte le disposizioni per quanto la legge e l'or- 2. Ufficio della
+migrazione e del
 dinanza non prevedano altre autorità, in particolare:
-polizia e di diritto
-a) per la determinazione dell'attinenza comunale in caso di naturalizza- civile
-zioni agevolate (art. 29 cpv. 2 LCit 5));
+diritto civile 5)
+a) per la determinazione dell'attinenza comunale in caso di naturalizzazioni agevolate (art. 29 cpv. 2 LCit 6));
 b) per il consenso alla revoca della cittadinanza svizzera (art. 48 LCit);
 c) per l'accertamento della cittadinanza svizzera (art. 49 LCit);
 d) per lo svincolo dall'attinenza comunale, dalla cittadinanza cantonale
 ed eventualmente dalla cittadinanza svizzera (art. 19 LCCit e art. 42
 cpv. 2 LCit);
 e) per l'approvazione della concessione della cittadinanza onoraria
-(art. 16 cpv. 2 LCCit 6));
+(art. 16 cpv. 2 LCCit 7));
 f) per la presa di posizione nei confronti dell'autorità federale in caso di
 reintegrazione e naturalizzazione agevolata (art. 25 e 32 LCit);
-
 1) CSC 110.100
 2) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4280; entrato in vigore il
 
 1° gen. 2007
 3) CSC 130.100
 4) RS 141.0
-5) RS 141.0
-6) CSC 130.100
+5) Testo giusta revisione parziale dell'ordinanza sull'organizzazione del Governo e
 
-1.1.2010
+dell'Amministrazione, CSC 170.310; entrato in vigore il 1° novembre 2012.
+6) RS 141.0
+7) CSC 130.100
+
+1.11.2012
 
 1
 
@@ -92,8 +93,7 @@ La Commissione speciale del comune patriziale conta almeno tre membri
 e può essere composta da rappresentanti del comune patriziale e del
 comune politico.
 Art. 4
-1 1)
-L'Ufficio comunica la naturalizzazione decisa dal Dipartimento, la naturalizzazione agevolata, la reintegrazione, l'annullamento di una naturalizzazione, lo svincolo dall'attinenza comunale, dalla cittadinanza cantonale ed eventualmente dalla cittadinanza svizzera, nonché decisioni di
+1)L'Ufficio comunica la naturalizzazione decisa dal Dipartimento, la naturalizzazione agevolata, la reintegrazione, l'annullamento di una naturalizzazione, lo svincolo dall'attinenza comunale, dalla cittadinanza cantonale ed eventualmente dalla cittadinanza svizzera, nonché decisioni di
 stralcio alle autorità e agli uffici che per l'adempimento dei loro compiti
 dipendono da questa comunicazione.
 2
@@ -102,6 +102,7 @@ naturalizzazione di persone che sono già in possesso della cittadinanza
 cantonale.
 3 2)
 L'Ufficio dello stato civile competente effettua le necessarie comunicazioni.
+1
 
 II.
 
@@ -123,7 +124,7 @@ di paese o del quartiere.
 
 2
 
-1.1.2010
+1.11.2012
 
 Ordinanza sulla cittadinanza del Cantone dei Grigioni (OCCit)
 
@@ -172,7 +173,7 @@ gratuita anticipati negli ultimi dieci anni devono essere stati rimborsati.
 2) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
 3) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
 
-1.1.2010
+1.11.2012
 
 3
 
@@ -242,7 +243,7 @@ Di regola, i documenti non devono essere più vecchi di sei mesi.
 
 4
 
-1.1.2010
+1.11.2012
 
 Ordinanza sulla cittadinanza del Cantone dei Grigioni (OCCit)
 
@@ -253,8 +254,10 @@ La domanda di naturalizzazione deve essere inoltrata al comune patriziale 2. Cit
 svizzeri
 con il modulo ufficiale e unitamente alla seguente documentazione:
 a) documenti di stato civile:
-– 1)nubili/celibi senza discendenti: certificato di stato civile;
-– 2)coniugati, vedovi, divorziati, nonché nubili/celibi con discendenti: certificato relativo allo stato di famiglia registrato/certificato di famiglia;
+1)nubili/celibi senza discendenti: certificato di stato civile;
+–
+2)coniugati, vedovi, divorziati, nonché nubili/celibi con discen–
+denti: certificato relativo allo stato di famiglia registrato/certificato di famiglia;
 3)persone che vivono in unione domestica registrata: certificato
 –
 di unione domestica;
@@ -284,13 +287,13 @@ d) attestato relativo alla nazionalità e libretto per stranieri;
 3) Introduzione giusta ordinanza sull'adeguamento di ordinanze governative alla
 
 legge federale sull'unione domestica registrata di coppie omosessuali, art. 1,
-n. 1, AGS 2007, FUC 1030; entrata in vigore il 1° apr. 2007
+n. 1, AGS 2007, FUC 1030; entrata in vigore il 1° apr. 2007.
 4) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
 5) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
 6) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
 7) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
 8) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
-1.1.2010
+1.11.2012
 
 5
 
@@ -334,6 +337,11 @@ Art. 15
 1 5)
 Dopo l'inoltro della domanda, il richiedente è tenuto a notificare
 immediatamente al comune patriziale o all'Ufficio:
+a) 6)cambiamenti dello stato civile e di famiglia, del cognome e dell'indirizzo, nonché nascite e decessi;
+b) 7)cambiamenti avvenuti di fatti rilevanti per la decisione di naturaliznaturalizzazione.
+2
+In caso di cittadini stranieri e di persone che non sono in possesso della
+cittadinanza cantonale, il comune patriziale fa per quanto necessario notifica all'Ufficio ai sensi del capoverso 1 lettere a e b.
 
 1) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
 2) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
@@ -342,30 +350,26 @@ immediatamente al comune patriziale o all'Ufficio:
 
 15 dicembre 2009; entrati in vigore il 1° gennaio 2010
 5) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
+6) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
+7) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
+
+federale sull'unione domestica registrata di coppie omosessuali, art. 1, n. 1, AGS
+2007, FUC 1030; entrato in vigore il 1° apr. 2007
 
 6
 
-1.1.2010
+1.11.2012
 
 Ordinanza sulla cittadinanza del Cantone dei Grigioni (OCCit)
 
 130.110
-
-1)cambiamenti dello stato civile e di famiglia, del cognome e dell'indirizzo, nonché nascite e decessi;
-b) 2)cambiamenti avvenuti di fatti rilevanti per la decisione di naturalizzazione.
-2
-In caso di cittadini stranieri e di persone che non sono in possesso della
-cittadinanza cantonale, il comune patriziale fa per quanto necessario notifica all'Ufficio ai sensi del capoverso 1 lettere a e b.
-
-a)
 
 Art. 16
 Le persone interessate dalla procedura sono tenute a fornire informazioni Obbligo di
 veritiere alle autorità di naturalizzazione competenti. Ciò interessa in par- collaborazione
 ticolare il curriculum vitae precedente, la situazione familiare, il reddito e
 la sostanza, nonché eventuali debiti e precedenti penali.
-Art. 16a 3)
-1
+Art. 16a 1)
 Le autorità cantonali e comunali, nonché gli aventi diritto di voto dell'as- Protezione della
 sfera privata
 semblea patriziale devono rispettare la sfera privata del richiedente.
@@ -381,6 +385,8 @@ f) accertamento e motivazione dell'idoneità o della mancata idoneità.
 3
 Dati personali particolarmente degni di protezione e informazioni dettagliate sulla situazione di vita non possono essere comunicati agli aventi
 diritto di voto dell'assemblea patriziale.
+1
+
 Art. 17
 1
 Il comune patriziale può demandare l'esecuzione degli accertamenti alla Attinenza
@@ -390,43 +396,37 @@ sovrastanza o ad una commissione speciale.
 L'organo competente del comune patriziale è tenuto a verificare i presupposti di naturalizzazione formali e materiali. I richiedenti stranieri devono
 essere sentiti personalmente. In casi motivati, l'Ufficio può esonerare il
 comune patriziale dall'obbligo di audizione.
-
-1) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
-2) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
-
-federale sull'unione domestica registrata di coppie omosessuali, art. 1, n. 1, AGS
-2007, FUC 1030; entrato in vigore il 1° apr. 2007
-3) Introduzione giusta DG del 15 dicembre 2009; entrata in vigore il 1° gennaio
-2010
-1.1.2010
-
-7
-
-130.110
-
-Ordinanza sulla cittadinanza del Cantone dei Grigioni (OCCit)
+3
 Se i presupposti non sono soddisfatti, ciò deve essere comunicato al richiedente indicando i motivi. La domanda viene trasmessa all'organo
 competente soltanto se il richiedente lo richiede espressamente.
 4
 In caso di procedure di naturalizzazione di cittadini stranieri, le decisioni
 di stralcio passate in giudicato in seguito ad un ritiro della domanda o ad
 un cambiamento di domicilio, nonché decisioni di naturalizzazione negative devono essere comunicate all'Ufficio dietro restituzione degli atti.
-3
+Art. 18
+1
+Dopo che il comune patriziale ha trasmesso la garanzia dell'attinenza co- Cittadinanza
+munale unitamente agli atti, l'Ufficio procede se necessario ad accerta- cantonale
+menti supplementari, richiede se necessario l'autorizzazione di naturaliz1) Introduzione giusta DG del 15 dicembre 2009; entrata in vigore il 1° gennaio
 
-Cittadinanza
-cantonale
+2010
+1.11.2012
+
+7
+
+130.110
+
+Ordinanza sulla cittadinanza del Cantone dei Grigioni (OCCit)
+zazione della Confederazione e prepara la decisione a destinazione del Dipartimento.
+2
+Il Dipartimento comunica alla persona naturalizzata la concessione della
+cittadinanza inviandole l'atto di cittadinanza.
 
 Efficacia
 giuridica
 
 Archiviazione
 
-Art. 18
-1
-Dopo che il comune patriziale ha trasmesso la garanzia dell'attinenza comunale unitamente agli atti, l'Ufficio procede se necessario ad accertamenti supplementari, richiede se necessario l'autorizzazione di naturalizzazione della Confederazione e prepara la decisione a destinazione del Dipartimento.
-2
-Il Dipartimento comunica alla persona naturalizzata la concessione della
-cittadinanza inviandole l'atto di cittadinanza.
 Art. 19
 1
 La cittadinanza cantonale ottiene efficacia giuridica con la decisione del
@@ -456,28 +456,37 @@ Art. 21
 1 1)
 La domanda di svincolo dall'attinenza comunale, dalla cittadinanza
 cantonale ed eventualmente dalla cittadinanza svizzera deve essere inoltrata all'Ufficio unitamente alla seguente documentazione:
+a) documenti di stato civile:
+2)nubili/celibi senza discendenti: certificato di stato civile;
+–
+3)coniugati, vedovi, divorziati, nonché nubili/celibi con discen–
+denti: certificato relativo allo stato di famiglia registrato/certificato di famiglia;
+4)persone che vivono in unione domestica registrata: certificato di
+unione domestica;
+
 1) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
+2) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
+3) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
+4) Introduzione giusta ordinanza sull'adeguamento di ordinanze governative alla
+
+legge federale sull'unione domestica registrata di coppie omosessuali, art. 1,
+n. 1, AGS 2007, FUC 1031; entrata in vigore il 1° apr. 2007
 
 8
 
-1.1.2010
+1.11.2012
 
 Ordinanza sulla cittadinanza del Cantone dei Grigioni (OCCit)
 
 130.110
 
-a)
+b)
 
-documenti di stato civile:
-– 1)nubili/celibi senza discendenti: certificato di stato civile;
-– 2)coniugati, vedovi, divorziati, nonché nubili/celibi con discendenti: certificato relativo allo stato di famiglia registrato/certificato di famiglia;
-3)persone che vivono in unione domestica registrata: certificato di
-unione domestica;
-b) comprova dell'autorità parentale, qualora essa non venga esercitata
+comprova dell'autorità parentale, qualora essa non venga esercitata
 congiuntamente da entrambi i genitori;
-c) 4)attestazione del possesso o della garanzia dell'attinenza di un altro
+c) 1)attestazione del possesso o della garanzia dell'attinenza di un altro
 comune, della cittadinanza di un altro Cantone o di un altro Stato.
-2 5)
+2 2)
 Per uno svincolo dalla cittadinanza svizzera è inoltre necessario un
 certificato di domicilio straniero.
 3
@@ -499,7 +508,7 @@ IV.
 
 Tasse
 
-Art. 24 6)
+Art. 24 3)
 Per decisioni in procedure di naturalizzazione di cittadini svizzeri il Can- Procedura di
 naturalizzazione
 tone riscuote, a seconda dell'onere di lavoro, le seguenti tasse:
@@ -508,33 +517,41 @@ Persona singola adulta
 da fr. 100.– a 400.– svizzeri
 Coniugi e coppia che vive in unione domestica
 da fr. 150.– a 600.–
+registrata
+Coniugi e coppia che vive in unione domestica
+da fr. 150.– a 700.–
+registrata con figli
+Genitore con figli
+da fr. 100.– a 500.–
+Persona singola minorenne
+da fr. 100.– a 300.–
+Art. 25 4)
+Per decisioni in procedure di naturalizzazione di cittadini stranieri il Can- Procedura di
+naturalizzazione
+tone riscuote, a seconda dell'onere di lavoro, le seguenti tasse:
+di cittadini esteri
+Persona singola adulta
+da fr. 100.– a 1'100.–
 1) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
 2) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
-3) Introduzione giusta ordinanza sull'adeguamento di ordinanze governative alla
+3) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
 
-legge federale sull'unione domestica registrata di coppie omosessuali, art. 1,
-n. 1, AGS 2007, FUC 1031; entrata in vigore il 1° apr. 2007
-4) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
-5) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
-6) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
 federale sull'unione domestica registrata di coppie omosessuali, art. 1, n. 1, AGS
 2007, FUC 1031; entrato in vigore il 1° apr. 2007
-1.1.2010
+4) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
+1.11.2012
 
 9
 
 130.110
 
 Ordinanza sulla cittadinanza del Cantone dei Grigioni (OCCit)
+Coniugi e coppia che vive in unione domestica
 registrata
 Coniugi e coppia che vive in unione domestica
 registrata con figli
 Genitore con figli
 Persona singola minorenne
-
-Procedura di
-naturalizzazione
-di cittadini esteri
 
 Svincolo dalla
 cittadinanza
@@ -546,24 +563,14 @@ Altre operazioni
 
 Scadenza
 
-da fr. 150.– a 700.–
-da fr. 100.– a 500.–
-da fr. 100.– a 300.–
+Prescrizione
 
-Art. 25 1)
-Per decisioni in procedure di naturalizzazione di cittadini stranieri il Cantone riscuote, a seconda dell'onere di lavoro, le seguenti tasse:
-Persona singola adulta
-da fr. 100.– a 1'100.–
-Coniugi e coppia che vive in unione domestica
-da fr. 150.– a 1'400.–
-registrata
-Coniugi e coppia che vive in unione domestica
+10
+
 da fr. 150.– a 1'600.–
-registrata con figli
-Genitore con figli
 da fr. 100.– a 1'300.–
-Persona singola minorenne
 da fr. 100.– a 900.–
+
 Art. 26
 Per la decisione sullo svincolo dall'attinenza comunale, dalla cittadinanza
 cantonale ed eventualmente dalla cittadinanza svizzera, il Cantone riscuote, a seconda dell'onere di lavoro, una tassa da 100 franchi fino a 500
@@ -583,34 +590,21 @@ b) in caso di contestazione con il passaggio in giudicato della decisione
 su ricorso.
 2
 Il termine di pagamento è di 30 giorni dalla fatturazione.
-
-1) Testo giusta DG del 15 dicembre 2009; entrato in vigore il 1° gennaio 2010
-
-10
-
-1.1.2010
-
-Ordinanza sulla cittadinanza del Cantone dei Grigioni (OCCit)
-
-130.110
-
 Art. 30
 1
-Prescrizione
 Il diritto alla tassa si prescrive in dieci anni dalla sua scadenza.
 2
 La prescrizione è interrotta da ogni atto amministrativo volto a far valere
 la pretesa nei confronti del debitore.
 
 V.
+Entrata in vigore
+
+da fr. 150.– a 1'400.–
 
 Entrata in vigore
 
 Art. 31
 L'ordinanza entra in vigore contemporaneamente alla legge.
 
-1.1.2010
-
-Entrata in vigore
-
-11
+1.11.2012

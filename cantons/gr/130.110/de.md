@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.110"
 title: "Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/50495/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/50498/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9543"
 format: "pdf"
 ---
@@ -32,29 +32,32 @@ Gesundheit 2)
 b) zur Nichtigerklärung von ordentlichen Einbürgerungen von Ausländerinnen und Ausländern (Art. 41 Abs. 2 BüG 4));
 c) zur Erhebung von Beschwerden nach Artikel 51 Absatz 2 BüG.
 Art. 2
-Das Amt ist zuständig für alle Anordnungen soweit Gesetz und Verord- 2. Amt für Polizeiwesen und
+Das Amt ist zuständig für alle Anordnungen soweit Gesetz und Verord- 2. Amt für
+Migration und
 nung keine andere Behörde bezeichnen, insbesondere:
-Zivilrecht
-a) zur Bestimmung des Gemeindebürgerrechts bei erleichterter Einbürgerung (Art. 29 Abs. 2 BüG 5));
+Zivilrecht 5)
+a) zur Bestimmung des Gemeindebürgerrechts bei erleichterter Einbürgerung (Art. 29 Abs. 2 BüG 6));
 b) zur Zustimmung zum Entzug des Schweizer Bürgerrechts (Art. 48
 BüG);
 c) zur Feststellung des Bürgerrechts (Art. 49 BüG).
 d) zur Entlassung aus dem Gemeinde-, Kantons- und gegebenenfalls
 dem Schweizer Bürgerrecht (Art. 19 KBüG und Art. 42 Abs. 2 BüG);
 e) zur Genehmigung der Erteilung des Ehrenbürgerrechts (Art. 16 Abs.
-2 KBüG 6));
+2 KBüG 7));
 f) zur Stellungnahme gegenüber der Bundesbehörde bei Wiedereinbürgerung und erleichterter Einbürgerung (Art. 25 und 32 BüG);
-
 1) BR 110.100
 2) Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4280; am 1. Januar 2007 in
 
 Kraft getreten
 3) BR 130.100
 4) SR 141.0
-5) SR 141.0
-6) BR 130.100
+5) Fassung gemäss Teilrevision der Regierungs- und Verwaltungsorganisations-
 
-1.01.2010
+verordnung, BR 170.310; am 1. November 2012 in Kraft getreten.
+6) SR 141.0
+7) BR 130.100
+
+01.11.2012
 
 1
 
@@ -118,7 +121,7 @@ Mit den kantonalen und kommunalen Lebensgewohnheiten und Verhältnissen sowie ei
 
 2
 
-1.01.2010
+01.11.2012
 
 Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
 a)
@@ -169,7 +172,7 @@ unentgeltliche Rechtspflege müssen zurückbezahlt worden sein.
 1) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 2) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 
-1.01.2010
+01.11.2012
 
 3
 
@@ -233,7 +236,7 @@ treten
 
 4
 
-1.01.2010
+01.11.2012
 
 Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
 
@@ -284,7 +287,7 @@ in Kraft getreten.
 6) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 7) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 8) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
-1.01.2010
+01.11.2012
 
 5
 
@@ -348,7 +351,7 @@ melden:
 
 6
 
-1.01.2010
+01.11.2012
 
 Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
 
@@ -395,7 +398,7 @@ Verordnungen an das Bundesgesetz über die eingetragene Partnerschaft
 gleichgeschlechtlicher Paare Art. 1, Ziff. 1, AGS 2007, 1030; am 1. April 2007
 in Kraft getreten.
 3) Einfügung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
-1.01.2010
+01.11.2012
 
 7
 
@@ -454,7 +457,7 @@ Einbürgerungsakten sind während mindestens 50 Jahren aufzubewahren.
 4
 Durch Mikroverfilmung oder elektronische Speicherung gesicherte Akten können nach zehn Jahren vernichtet werden.
 
-1.01.2010
+01.11.2012
 
 Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
 
@@ -503,7 +506,7 @@ gleichgeschlechtlicher Paare Art. 1, Ziff. 1, AGS 2007, 1031; am 1. April 2007
 in Kraft getreten.
 5) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 6) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
-1.01.2010
+01.11.2012
 
 9
 
@@ -525,8 +528,8 @@ Gebühren
 Art. 24 1)
 Für Entscheide im Einbürgerungsverfahren von Schweizerinnen und
 Schweizern erhebt der Kanton je nach Arbeitsaufwand folgende Gebühren:
-Fr. 100.– bis 400.–
 Erwachsene Einzelperson
+Fr. 100.– bis 400.–
 Ehepaar und in eingetragener Partnerschaft leFr. 150.– bis 600.–
 bendes Paar
 Ehepaar und in eingetragener Partnerschaft leFr. 150.– bis 700.–
@@ -570,7 +573,7 @@ getreten.
 
 10
 
-1.01.2010
+01.11.2012
 
 Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
 
@@ -580,14 +583,13 @@ Art. 28
 Im Gebührentarif nicht vorgesehene Verrichtungen durch kantonale Be- Sonstige Verhörden sind sinngemäss nach dem Zeitaufwand zu entschädigen. Der Auf- richtungen
 wand wird mit 100 Franken pro Stunde in Rechnung gestellt.
 Art. 29
+1
 Fälligkeit
 Die Gebühr wird fällig:
 a) mit der Mitteilung an die gebührenpflichtige Person;
 b) im Fall der Anfechtung mit Eintreten der Rechtskraft des Beschwerdeentscheides.
 2
 Die Zahlungsfrist beträgt 30 Tage ab Rechnungsstellung.
-1
-
 Art. 30
 1
 Die Gebührenforderung verjährt zehn Jahre nach Eintritt der Fälligkeit. Verjährung
@@ -603,7 +605,7 @@ In-Kraft-Treten
 Art. 31
 Die Verordnung tritt gleichzeitig mit dem Gesetz in Kraft.
 
-1.01.2010
+01.11.2012
 
 In-Kraft-Treten
 
