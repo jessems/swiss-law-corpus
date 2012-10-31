@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/50838/it"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/50839/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -40,14 +40,15 @@ Le proposte e i rapporti voluminosi o di grande portata, specialmente i
 disegni di messaggi a destinazione del Gran Consiglio e i disegni di ordinanze governative, devono essere inoltrati almeno una settimana prima
 della seduta in singoli esemplari ai consiglieri di Stato e al cancelliere.
 Art. 4
-In base alle comunicazioni dei Dipartimenti, la Cancelleria dello Stato al- Ordine del giorno
-lestisce un ordine del giorno per ogni seduta del Governo. Essa mette l'ordine del giorno immediatamente a disposizione dei consiglieri di Stato e
-del cancelliere.
+In base alle comunicazioni dei Dipartimenti, la Cancelleria dello Stato Ordine del giorno
+allestisce un ordine del giorno per ogni seduta del Governo. Essa mette
+l'ordine del giorno immediatamente a disposizione dei consiglieri di Stato
+e del cancelliere.
 
 1) CSC 110.100
 2) CSC 170.300
 
-1.7.2011
+1.11.2012
 
 1
 
@@ -67,6 +68,11 @@ Rinvio di un
 affare, nuovo
 dibattito
 
+Protocollo
+
+Compilazione e
+firma
+
 Art. 6
 1
 Il dibattito relativo a un affare viene rinviato se:
@@ -76,22 +82,13 @@ b) in caso di necessità di ulteriori chiarimenti o per altri motivi importanti,
 Il Governo può ritornare su un decreto, se esso non è ancora stato recapitato e se la maggioranza dei consiglieri di Stato accoglie la richiesta di
 nuovo dibattito.
 Art. 7
+1
 Nel protocollo sono riportati i decreti governativi.
 2
 Nel protocollo non è permesso indicare il rapporto dei voti.
 3
 Ogni consigliere di Stato ha il diritto di far registrare a protocollo la sua
 opinione divergente da quella della maggioranza.
-
-Protocollo
-
-1
-
-Compilazione e
-firma
-
-1
-
 Art. 8
 I decreti vengono compilati dalla Cancelleria dello Stato.
 2
@@ -102,6 +99,7 @@ cancelliere.
 Per la riproduzione elettronica o meccanica della compilazione, la firma
 può essere apposta con un modello elettronico o un timbro fac-simile, se
 non è imperativamente prescritta la firma autografa.
+1
 
 II.
 Articolazione e
@@ -120,7 +118,7 @@ d) Dipartimento delle finanze e dei comuni
 e) Dipartimento costruzioni, trasporti e foreste
 f) Cancelleria dello Stato quale organo di coordinamento
 
-1.7.2011
+1.11.2012
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
 
@@ -144,7 +142,6 @@ Governo nell'appendice 1 alla presente ordinanza. L'ulteriore organizza- della C
 zione viene stabilita dal direttore del Dipartimento rispettivamente dal dello Stato
 cancelliere.
 Art. 12
-1
 I direttori dei Dipartimenti hanno il diritto di firma per il settore di com- Diritto di firma
 1. Nei
 petenza di un Dipartimento.
@@ -156,10 +153,12 @@ firma.
 In caso di impedimento del direttore, le decisioni e le decisioni su ricorso
 del Dipartimento vengono firmate dal consigliere di Stato supplente o, se
 anch'esso è impedito, da un altro consigliere di Stato.
+1
+
 Art. 13
 1
-I capi ufficio hanno diritto di firma per il settore di competenza di un uf- 2. Negli uffici
-ficio o di un'unità organizzativa ad esso equiparata.
+I capi ufficio hanno diritto di firma per il settore di competenza di un 2. Negli uffici
+ufficio o di un'unità organizzativa ad esso equiparata.
 2
 Per determinati settori specifici essi possono stabilire ulteriori diritti di
 firma.
@@ -183,7 +182,7 @@ In casi particolari, segnatamente in caso di urgenza o se decisioni singole deci
 vengono emanate in gran numero, la firma può essere apposta con timbro ricorso
 fac-simile o con modello elettronico.
 
-1.7.2011
+1.11.2012
 
 3
 
@@ -194,9 +193,10 @@ Ordinanza sull'organizzazione del Governo e dell'Amministrazione
 2. Decisioni
 collettive
 
-Art. 16
-Decisioni che vengono emanate in gran numero in via elettronica o meccanica, possono essere firmate con un timbro fac-simile o con un modello
-elettronico oppure non recare alcuna firma.
+Art.
+16
+Decisioni che vengono emanate in gran numero in via elettronica o
+meccanica, possono essere firmate con un timbro fac-simile o con un modello elettronico oppure non recare alcuna firma.
 
 III.
 Abrogazione del
@@ -204,6 +204,7 @@ diritto previgente
 
 Modifica del
 diritto previgente
+
 Entrata in vigore
 
 Disposizioni finali
@@ -216,17 +217,17 @@ Dipartimenti e negli uffici del 31 gennaio 1995 2).
 Art. 18
 Le modifiche delle ordinanze sono disciplinate nell'appendice 2 3).
 Art. 19
-La presente ordinanza entra in vigore 4) insieme alla legge sull'organizzazione del Governo e dell'Amministrazione 5).
+La presente ordinanza entra in vigore insieme alla legge sull'organizzazione del Governo e dell'Amministrazione 4) 5).
 
 1) AGS 1986, 1740 e modifiche secondo indice AGS; CSC 170.325
 2) AGS 1995, 3274; CSC 170.600
 3) Non pubblicata nel CSC; AGS 2006, FUC 4280
-4) 1° gennaio 2007
-5) CSC 170.300
+4) CSC 170.300
+5) 1° gennaio 2007
 
 4
 
-1.7.2011
+1.11.2012
 
 170.310
 Appendice 1
@@ -275,15 +276,15 @@ g) Sviluppo del territorio
 – pianificazioni direttrici e delle utilizzazioni
 – vigilanza sulla costruzione e pianificazione comunali
 – costruire fuori dalle zone edificabili
-h) Costruzione di abitazioni e locazione
 
-1.7.2011
+1.11.2012
 
 5
 
 170.310
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
+h) Costruzione di abitazioni e locazione
 i) Questioni europee
 j) Commercio mondiale
 
@@ -333,11 +334,11 @@ a) Polizia cantonale
 
 1) Testo giusta numero 1 dell'appendice OLACPC, CSC 320.110; entrato in vigore
 
-il 1° gennaio 2011.
+il 1° gennaio 2011
 
 6
 
-1.7.2011
+1.11.2012
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
 
@@ -405,7 +406,7 @@ g) Medicamenti
 
 legislazione federale sugli stranieri e sull'asilo; CSC 618.110; entrato in vigore
 il 1° agosto 2009
-1.7.2011
+1.11.2012
 
 7
 
@@ -452,38 +453,30 @@ d)
 
 C.
 
-Protezione dell'ambiente
-a)
-b)
-c)
-d)
-e)
-
-8
-
 Cultura e promozione delle lingue
 Archeologia e Servizio monumenti
 Archivio di Stato e Biblioteca cantonale
 Musei cantonali
 
-Natura e paesaggio
-Ecologia
-Acque e acque di scarico
-Rifiuti e ghiaia
-Aria, rumore, radiazioni
+Protezione dell'ambiente
+a) Natura e paesaggio
+b) Ecologia
+c) Acque e acque di scarico
+d) Rifiuti e ghiaia
+e) Aria, rumore, radiazioni
 
-1.7.2011
+8
+
+1.11.2012
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
 
 4.
+A.
 
 170.310
 
 DIPARTIMENTO DELLE FINANZE E DEI COMUNI
-
-A.
-
 Finanze
 a) Politica finanziaria
 b) Controllo delle finanze
@@ -512,11 +505,10 @@ b) conguaglio finanziario intercomunale
 
 5.
 
-DIPARTIMENTO COSTRUZIONI, TRASPORTI E
-FORESTE
-
 A.
 
+DIPARTIMENTO COSTRUZIONI, TRASPORTI E
+FORESTE
 Costruzioni
 a) Costruzione e manutenzione strade
 – progettazione
@@ -529,8 +521,8 @@ c) Edilizia
 
 1) Testo giusta numero 1 dell'appendice OLACPC, CSC 320.110; entrato in vigore
 
-il 1° gennaio 2011.
-1.7.2011
+il 1° gennaio 2011
+1.11.2012
 
 9
 
@@ -611,7 +603,7 @@ i) Protezione dei dati
 
 10
 
-1.7.2011
+1.11.2012
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
 
@@ -631,14 +623,12 @@ Stato
 DIPARTIMENTO DELL'ECONOMIA PUBBLICA E
 SOCIALITÀ
 
-Il Dipartimento dell'economia pubblica e socialità si articola 1) come
-segue:
+Il Dipartimento dell'economia pubblica e socialità si articola 1) come segue:
 a) Segretariato del Dipartimento
 b) Ispettorato del registro fondiario e registro di commercio
 c) Centro di formazione e consulenza agraria Plantahof
 d) Ufficio per l'agricoltura e la geoinformazione
-e) Ufficio per la sicurezza delle derrate alimentari e la salute degli
-animali
+e) Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
 f) Ufficio per l'industria, arti e mestieri e lavoro
 g) Ufficio dell'economia e del turismo
 h) Ufficio per lo sviluppo del territorio
@@ -655,36 +645,37 @@ Il Dipartimento di giustizia, sicurezza e sanità si articola 2) come segue:
 a) Segretariato del Dipartimento
 b) Ufficio per l'esecuzione giudiziaria
 c) Polizia cantonale
-d) Ufficio per questioni di polizia e di diritto civile
+d) 3)Ufficio della migrazione e del diritto civile
 e) Ufficio della circolazione
 f) Ufficio del militare e della protezione civile
 g) Ufficio dell'igiene pubblica
 h) Procura pubblica
 Al Dipartimento di giustizia, sicurezza e sanità sono attribuiti:
-a) Servizi psichiatrici dei Grigioni
-1) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
-2) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
 
-1.7.2011
+1) Ordine giusta DG del 27 maggio 2008; entrato in vigore il 1° giugno 2008
+2) Ordine giusta DG del 27 maggio 2008; entrato in vigore il 1° giugno 2008
+3) Testo giusta DG del 25 settembre 2012; entrato in vigore il 1° novembre 2012
+
+1.11.2012
 
 11
 
 170.310
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
+a)
 b)
 
 3.
 
+Servizi psichiatrici dei Grigioni
 Assicurazione fabbricati
 
 DIPARTIMENTO DELL'EDUCAZIONE, CULTURA E
 PROTEZIONE DELL'AMBIENTE
 
-Il Dipartimento dell'educazione, cultura e protezione dell'ambiente 1) si
-articola come segue:
-a) Servizi dipartimentali (incl. Ufficio di coordinamento per le pari
-opportunità)
+Il Dipartimento dell'educazione, cultura e protezione dell'ambiente si articola 1) come segue:
+a) Servizi dipartimentali (incl. Ufficio di coordinamento per le pari opportunità)
 b) Ufficio per la scuola popolare e lo sport
 c) Ufficio della formazione medio-superiore
 d) Ufficio della formazione professionale
@@ -712,24 +703,24 @@ h) Controllo delle finanze
 Al Dipartimento delle finanze e dei comuni è attribuita:
 – Cassa cantonale pensioni
 
+5.
+
+DIPARTIMENTO COSTRUZIONI, TRASPORTI E
+FORESTE
+
+Il Dipartimento costruzioni, trasporti e foreste si articola 1) come segue:
 1) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
 2) Testo giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
 3) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
 
 12
 
-1.7.2011
+1.11.2012
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
 
-5.
-
 170.310
 
-DIPARTIMENTO COSTRUZIONI, TRASPORTI E
-FORESTE
-
-Il Dipartimento costruzioni, trasporti e foreste si articola 1) come segue:
 a) Segretariato del Dipartimento
 b) Ufficio edile
 c) Ufficio dell'energia e dei trasporti
@@ -752,9 +743,9 @@ Alla Cancelleria dello Stato è attribuito:
 – Servizio di vigilanza sulla protezione dei dati
 
 1) Ordine giusta DG del 27 maggio 2008; entrato in vigore il 1° giugno 2008
-2) Testo giusta DG del 14 febbraio 2011; entrato in vigore il 1° agosto.
+2) Testo giusta DG del 14 febbraio 2011; entrato in vigore il 1° agosto
 3) Testo giusta DG del 27 maggio 2008; entrato in vigore il 1° giugno 2008
 
-1.7.2011
+1.11.2012
 
 13
