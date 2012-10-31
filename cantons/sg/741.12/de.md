@@ -3,159 +3,209 @@ jurisdiction: "SG"
 number: "741.12"
 title: "Verordnung über Förderungsbeiträge nach dem Energiegesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/81369/de"
+version: "2012-11-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/741.12/versions/1431/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16494"
-format: "pdf"
+format: "lexwork"
 ---
 
 741.12
 
-Verordnung
-über Förderungsbeiträge nach dem Energiegesetz
-vom 12. Dezember 2000 1
+Verordnung<br>über Förderungsbeiträge nach dem Energiegesetz
+
+(EnFöV)
+
+vom 04.09.2012 (Stand 01.11.2012)
+
 Die Regierung des Kantons St.Gallen
+
 erlässt
-in Anwendung von Art. 16 und 17 des Energiegesetzes vom 26. Mai 2000 2
-als Verordnung:
 
-I. Förderung im Rahmen des Förderungsprogramms
-1. Förderungsprogramm
-Erlass und Inhalt
-Art. 1.
-1 Die Regierung beschliesst das Förderungsprogramm für die Dauer des vom
-Grossen Rat gewährten Sonderkredits.
-2 Im Förderungsprogramm werden geregelt:
-a) Förderungsmassnahmen;
-b) besondere Voraussetzungen für die Gewährung von Förderungsbeiträgen;
-c) Bemessungsgrundlagen und Beitragssätze.
-3 Die Regelungsbereiche nach Abs. 2 dieser Bestimmung werden im
+in Ausführung von Art. 16, 16a, 17, 26 und 26b des Energiegesetzes vom 26. Mai 2000[^1]
 
-kantonalen Amtsblatt veröffentlicht.
+als Verordnung:[^2]
 
-2. Förderungsbeiträge für Bauten und Anlagen
-Allgemeine Voraussetzungen
-Art. 2.
-1 Förderungsbeiträge können gewährt werden für Bauten und Anlagen, die
-ganzjährig bewohnt oder genutzt werden.
-2 Keine Förderungsbeiträge werden für Massnahmen gewährt, die bereits mit
-öffentlichen Geldern des Bundes unterstützt werden.
-Beitragsgesuche
-Art. 3.3
-1 Wer um Förderungsbeiträge ersucht, reicht dem Amt für Umwelt und
-Energie die notwendigen Unterlagen ein.
-Beitragszusicherung
-Art. 4.4
-1 Das Amt für Umwelt und Energie entscheidet über die Beitragsberechtigung
-und die Höhe des Förderungsbeitrags auf Grund dieser Verordnung und des
-Förderungsprogramms.
-2 Die Beitragszusicherung erfolgt im Rahmen der mit dem Voranschlag
-gewährten Kredite. Sie kann mit Bedingungen und Auflagen verbunden
-werden.
-Verfall der Zusicherung
-Art. 5.5
-1 Die Beitragszusicherung verfällt, wenn die Voraussetzungen zur
-Auszahlung nicht innert einem Jahr nach der Zusicherung erfüllt sind.
-2 In begründeten Fällen kann das Amt für Umwelt und Energie Ausnahmen
-gewähren.
-Verwirkung des Anspruchs
-Art. 6.
-1 Wird vor Erlass der Beitragszusicherung mit der Ausführung des Vorhabens
-begonnen, wird kein Förderungsbeitrag gewährt.
-2 Abs. 1 dieser Bestimmung wird nicht angewendet auf die Förderung der
-MINERGIE-Zertifizierung.
-Auszahlung
-Art. 7.6
-1 Das Amt für Umwelt und Energie zahlt den Förderungsbeitrag aus, wenn:
+# (1.) I. Förderungsbeiträge im Rahmen von Förderungsprogrammen
 
-a) die Arbeiten abgeschlossen sind;
-b) die Baute oder Anlage von der Baubewilligungsbehörde abgenommen ist;
-c) die mit der Beitragszusicherung verbundenen Bedingungen und Auflagen
-erfüllt sind, soweit dies im Zeitpunkt der Abnahme möglich ist.
-2 Es kann die Baute oder Anlage vor der Auszahlung besichtigen und die
+## (1.1.) 1. Förderungsprogramme
 
-Abrechnungsunterlagen einsehen.
-3
-Der Förderungsbeitrag wird im Rahmen des verfügbaren Jahreskredites
-ausbezahlt.
+###### Art. 1 Kantonales Förderungsprogramm a) Erlass
 
-Mitwirkungspflicht
-Art. 8.7
-1 Das Amt für Umwelt und Energie kann während der ersten drei
-Betriebsjahre verlangen, dass ihm der Energieverbrauch mitgeteilt wird.
-Rückforderung
-Art. 9.8
-1 Das Amt für Umwelt und Energie verfügt die Rückforderung von
-Förderungsbeiträgen, wenn:
-a) diese zu Unrecht bezogen wurden;
-b) eine Baute oder Anlage vor Ablauf von zehn Jahren aufgegeben oder
-ihrem Zweck entfremdet wird;
-c) wichtige mit der Beitragszusicherung verbundene Bedingungen und
-Auflagen nicht eingehalten werden.
-2
+<sup>1</sup> Die Regierung beschliesst das Förderungsprogramm für die Dauer des vom Kantonsrat gewährten Sonderkredits.
 
-Es kann in begründeten Fällen auf die Rückforderung ganz oder teilweise
-verzichten.
+###### Art. 2 b) Inhalt
 
-Verwendung der Ergebnisse
-Art. 10.
-1
-Der Staat kann Ergebnisse der geförderten Massnahmen weiterverwenden
-und Dritten zugänglich machen. Vorbehalten bleiben Fabrikations- und
-Geschäftsgeheimnisse.
+<sup>1</sup> Im Förderungsprogramm werden geregelt:
 
-3. Förderungsbeiträge für andere Massnahmen
-Voraussetzung
-Art. 11.
-1
-Gefördert werden können Massnahmen zu Aus- und Weiterbildung,
-Information, Beratung und Marketing, die im Interesse des Kantons St.Gallen
-liegen.
-Zusicherung, Auszahlung und Rückforderung
-Art. 12.
-1
-Die Bestimmungen dieser Verordnung über Zusicherung, Auszahlung und
-Rückforderung werden sachgemäss angewendet.
+- a) Förderungsmassnahmen;
+- b) besondere Voraussetzungen für die Gewährung von Förderungsbeiträgen;
+- c) Bemessungsgrundlagen und Beitragssätze.
 
-II. Förderung ausserhalb des Förderungsprogramms
-Allgemeine Voraussetzungen
-Art. 13.
-1
-Gefördert werden können Massnahmen zur Erforschung und Erprobung
-erneuerbarer Energie und zur Entwicklung von Energiesparmassnahmen,
-wenn diese:
-a) von Personen mit Sitz oder Wohnsitz im Kanton St.Gallen umgesetzt
-werden;
-b) an Bauten und Anlagen umgesetzt werden, die im Kanton St.Gallen
-liegen.
-Zusicherung, Auszahlung und Rückforderung
-Art. 14.9
-1
-Die Bestimmungen dieser Verordnung über Zusicherung, Auszahlung und
-Rückforderung werden sachgemäss angewendet.
-2
-Die Auszahlung erfolgt nach Einreichung eines Schlussberichts beim Amt
-für Umwelt und Energie.
+<sup>2</sup> Die Regelungsbereiche nach Abs. 1 dieser Bestimmung werden im kantonalen Amtsblatt veröffentlicht.
 
-III. Schlussbestimmung
-Vollzugsbeginn
-Art. 15.
-1
-Diese Verordnung wird ab 1. Januar 2001 angewendet.
+###### Art. 3 Nationale und interkantonale Förderungsprogramme
 
-Der Präsident der Regierung:
-lic. iur. Anton Grüninger, Landammann
-Der Staatssekretär:
-lic. iur. Martin Gehrer
+<sup>1</sup> Dieser Erlass wird auf die Umsetzung von nationalen und interkantonalen Förderungsprogrammen sachgemäss angewendet, soweit diese Programme keine eigenen Vorgaben enthalten.
 
-1 Im Amtsblatt veröffentlicht am 27. Dezember 2000, ABl 2000, 2880; in
-Vollzug ab 1. Januar 2001. Geändert durch Abschnitt II Ziff. 49 des VI.
-Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
-2 Referendumsvorlage siehe ABl 2000, 1139
-3 Geändert durch VI. Nachtrag zum GeschR.
-4 Geändert durch VI. Nachtrag zum GeschR.
-5 Geändert durch VI. Nachtrag zum GeschR.
-6 Geändert durch VI. Nachtrag zum GeschR.
-7 Geändert durch VI. Nachtrag zum GeschR.
-8 Geändert durch VI. Nachtrag zum GeschR.
-9 Geändert durch VI. Nachtrag zum GeschR.
+## (1.2.) 2. Förderungsbeiträge für Bauten und Anlagen
+
+###### Art. 4 Allgemeine Voraussetzungen
+
+<sup>1</sup> Förderungsbeiträge können gewährt werden für Massnahmen an Bauten und Anlagen.
+
+<sup>2</sup> Keine Förderungsbeiträge werden für Massnahmen gewährt, die bereits mit öffentlichen Geldern des Bundes unterstützt werden. Davon ausgenommen sind Beiträge für Massnahmen ohne Bezug zur Energiepolitik.
+
+###### Art. 5 Beitragsgesuche
+
+<sup>1</sup> Wer um Förderungsbeiträge ersucht, reicht der zuständigen Stelle des Kantons die notwendigen Unterlagen ein.
+
+<sup>2</sup> Sind die Unterlagen unvollständig, setzt die zuständige Stelle des Kantons eine angemessene Frist zu deren Vervollständigung.
+
+<sup>3</sup> Werden die Unterlagen innert der angesetzten Frist nicht vervollständigt, gilt das Beitragsgesuch als zurückgezogen.
+
+###### Art. 6 Beitragszusicherung a) Verfahren
+
+<sup>1</sup> Die zuständige Stelle des Kantons entscheidet über die Beitragsberechtigung und die Höhe des Förderungsbeitrags aufgrund dieses Erlasses und des Förderungsprogramms.
+
+<sup>2</sup> Die Beitragszusicherung erfolgt in Form einer Verfügung im Rahmen der mit dem Voranschlag gewährten Kredite. Sie kann mit Bedingungen und Auflagen verbunden werden.
+
+<sup>3</sup> Reichen die Kredite nicht für alle eingereichten Gesuche aus, ist für die Beitragszusicherung der Zeitpunkt der Übergabe des vollständigen Beitragsgesuchs an die Schweizerische Post massgebend.
+
+###### Art. 7 b) Verfall
+
+<sup>1</sup> Die Beitragszusicherung verfällt, wenn die Voraussetzungen zur Auszahlung nicht innert zwei Jahren nach der Zusicherung erfüllt sind. Massgebend ist das Datum der Verfügung über die Beitragszusicherung.
+
+<sup>2</sup> Die zuständige Stelle des Kantons kann diese Frist auf begründetes Gesuch hin um höchstens 12 Monate verlängern.
+
+###### Art. 8 Verwirkung des Anspruchs
+
+<sup>1</sup> Wird vor Einreichung des Beitragsgesuchs bei der zuständigen Stelle des Kantons mit der Ausführung des Vorhabens begonnen, wird kein Förderungsbeitrag gewährt.
+
+<sup>2</sup> Abs. 1 dieser Bestimmung wird auf die Förderung der MINERGIE®-Zertifizierung nicht angewendet.
+
+###### Art. 9 Auszahlung
+
+<sup>1</sup> Die zuständige Stelle des Kantons zahlt den Förderungsbeitrag aus, wenn:
+
+- a) das Vorhaben fertiggestellt ist;
+- b) die mit der Beitragszusicherung verbundenen Bedingungen und Auflagen erfüllt sind.
+
+<sup>2</sup> Sie kann vor der Auszahlung:
+
+- a) die Baute oder Anlage besichtigen und die Abrechnungsunterlagen einsehen;
+- b) den Förderungsbeitrag kürzen, wenn die Voraussetzungen nach Abs. 1 nur teilweise erfüllt sind.
+
+<sup>3</sup> Der Förderungsbeitrag wird im Rahmen des verfügbaren Jahreskredits ausbezahlt.
+
+###### Art. 10 Mitteilungspflicht
+
+<sup>1</sup> Die zuständige Stelle des Kantons kann verlangen, dass ihr der Energieverbrauch der ersten drei Betriebsjahre mitgeteilt wird.
+
+###### Art. 11 Rückforderung
+
+<sup>1</sup> Die zuständige Stelle des Kantons verfügt die Rückforderung von Förderungsbeiträgen, wenn:
+
+- a) diese zu Unrecht bezogen wurden;
+- b) eine Baute oder Anlage vor Ablauf von zehn Jahren ab Auszahlung aufgegeben oder ihrem Zweck entfremdet wird;
+- c) wesentliche mit der Beitragszusicherung verbundene Bedingungen und Auflagen nicht eingehalten werden.
+
+<sup>2</sup> Sie kann in begründeten Fällen auf die Rückforderung ganz oder teilweise verzichten.
+
+###### Art. 12 Ersatz einer geförderten Massnahme
+
+<sup>1</sup> Die Förderung des Ersatzes einer bereits geförderten Massnahme ist nach Ablauf der durchschnittlichen Lebensdauer der Massnahme möglich.
+
+###### Art. 13 Verwendung der Ergebnisse
+
+<sup>1</sup> Der Kanton kann Ergebnisse der geförderten Massnahmen weiterverwenden und Dritten zugänglich machen. Vorbehalten bleiben Fabrikations- und Geschäftsgeheimnisse.
+
+## (1.3.) 3. Förderungsbeiträge für andere Massnahmen
+
+###### Art. 14 Massnahmen nach Art. 16 Abs. 2 Ziff. 4 des Energiegesetzes a) Voraussetzungen
+
+<sup>1</sup> Massnahmen zu Aus- und Weiterbildung, Information, Beratung und Marketing können gefördert werden, wenn sie im Interesse des Kantons St.Gallen liegen.
+
+###### Art. 15 b) Verfahren
+
+<sup>1</sup> Die Bestimmungen dieses Erlasses über Förderungsbeiträge für Bauten und Anlagen werden sachgemäss angewendet.
+
+# (2.) II. Förderungsbeiträge ausserhalb von Förderungsprogrammen
+
+###### Art. 16 Massnahmen nach Art. 16 Abs. 1 des Energiegesetzes a) Voraussetzungen
+
+<sup>1</sup> Massnahmen zur Erforschung und Erprobung erneuerbarer Energie sowie zur Entwicklung von Energiesparmassnahmen können gefördert werden, wenn sie:
+
+- a) von Personen mit Sitz oder Wohnsitz im Kanton St.Gallen umgesetzt werden;
+- b) an Bauten und Anlagen umgesetzt werden, die im Kanton St.Gallen liegen.
+
+###### Art. 17 b) Verfahren
+
+<sup>1</sup> Die Bestimmungen dieses Erlasses über Förderungsbeiträge für Bauten und Anlagen werden sachgemäss angewendet.
+
+<sup>2</sup> Die zuständige Stelle des Kantons zahlt den Förderungsbeitrag in der Regel nach Einreichung und Genehmigung eines schriftlichen Schlussberichts aus.
+
+<sup>3</sup> Der Schlussbericht äussert sich zu den Ergebnissen der Massnahme und zu den in der Beitragszusicherung verfügten Anforderungen.
+
+# (3.) III. Vollzug
+
+## (3.1.) 1. Zuständige Stelle des Kantons
+
+###### Art. 18 Amt für Umwelt und Energie
+
+<sup>1</sup> Das Amt für Umwelt und Energie ist zuständige Stelle des Kantons, soweit nicht besondere Vorschriften eine andere Zuständigkeit festlegen.
+
+<sup>2</sup> Es beaufsichtigt die Erfüllung der nach diesem Erlass an Dritte übertragenen Aufgaben.
+
+## (3.2.) 2. Übertragung des Vollzugs
+
+###### Art. 19 Energieagentur St.Gallen GmbH
+
+<sup>1</sup> Die Regierung überträgt der Energieagentur St.Gallen GmbH den Vollzug der Förderungsprogramme.
+
+<sup>2</sup> Die Übertragung des Vollzugs umfasst insbesondere die Zuständigkeit zum Erlass von Verfügungen und zur Vornahme von Ausführungskontrollen.
+
+<sup>3</sup> Der Vollzug erfolgt durch das Amt für Umwelt und Energie, wenn die Energieagentur St.Gallen GmbH selbst:
+
+- a) Leistungen erbringt, die zum Bezug von Förderungsbeiträgen berechtigen;
+- b) als Gesuchstellerin auftritt.
+
+###### Art. 20 Leistungsaufträge
+
+<sup>1</sup> Die Regierung schliesst mit der Energieagentur St.Gallen GmbH Leistungsaufträge ab.
+
+<sup>2</sup> Die Leistungsaufträge regeln den Inhalt der übertragenen Aufgaben in den Einzelheiten sowie die Abgeltung.
+
+# (4.) IV. Schlussbestimmungen
+
+###### Art. 21 [^3]
+
+###### Art. 22 Übergangsbestimmung
+
+<sup>1</sup> Auf Gesuche, deren Verfügung über die Beitragszusicherung das Datum vor Vollzugsbeginn dieses Erlasses trägt, wird das bisherige Recht angewendet.
+
+###### Art. 23 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über Förderungsbeiträge nach dem Energiegesetz vom 12. Dezember 2000[^4] wird aufgehoben.
+
+###### Art. 24 Vollzugsbeginn
+
+<sup>1</sup> Dieser Erlass wird ab 1. November 2012 angewendet.
+
+nGS 47–145
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 47–145 | 04.09.2012 | 01.11.2012 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 04.09.2012 | 01.11.2012 | Erlass | Grunderlass | 47–145 |
+
+[^1]: sGS 741.1.
+[^2]: Abgekürzt EnFöV. Im Amtsblatt veröffentlicht am 17. September 2012, ABl 2012, 2976 ff.; in Vollzug ab 1. November 2012.
+[^3]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^4]: nGS 36–19 (sGS 741.12).
