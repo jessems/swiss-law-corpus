@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "850.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/91558/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/91560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18387"
 format: "pdf"
 ---
@@ -42,8 +42,6 @@ Betreuung
 1) 850.1
 2) Vom Bundesrat genehmigt am 30. Dezember 1985.
 3) Fassung gemäss RRV vom 2. November 1999.
-
-1/2012
 
 1
 
@@ -103,8 +101,6 @@ wird voll angerechnet.
 2006.
 
 2
-
-1/2012
 
 850.11
 
@@ -180,8 +176,6 @@ Integrationsbemühungen
 
 2006.
 
-1/2012
-
 3
 
 850.11
@@ -234,19 +228,29 @@ Leistungsbezug, Arbeitsverweigerung sowie wiederholte grobe Pflichtverletzung.
 
 4
 
-1/2012
-
 Sozialhilfe - RRV
 
 § 2i 1)
 Für die Unterstützung oder die Notfallhilfe von Asylsuchenden, Schutzbedürftigen mit und ohne Aufenthaltsbewilligung sowie von Personen mit
 einem Entscheid gestützt auf die Asylgesetzgebung erlässt das Departement Richtlinien.
+§ 2k 2)
+1
+Jungen Erwachsenen zwischen 18 und 30 Jahren ohne wirtschaftliche
+Selbständigkeit ist zuzumuten, in einer günstigen Unterkunft (Wohngemeinschaft, Zimmer) zu wohnen.
+2
+Leben sie in einer Wohn- und Lebensgemeinschaft, erhalten sie zur
+Deckung ihres Lebensunterhaltes den auf sie anteilmässig anfallenden
+Grundbedarf. Ansonsten erhalten sie anteilmässig den Grundbedarf auf
+der Basis eines Zweipersonenhaushalts.
+3
+Diese Regelung gilt nicht für junge Erwachsene, welche infolge unverschuldeten Verlusts ihrer Arbeitsstelle ihre wirtschaftliche Selbständigkeit
+verloren haben.
 § 3
 Der Hilfsbedürftige kann mit Bargeld, Gutscheinen, Naturalien oder
 durch Bezahlung von Rechnungen unterstützt werden.
 2
 Bei vorübergehender Notlage kann ihm ein Darlehen gewährt werden.
-2)3 Bei Dritten beantragte Leistungen können bevorschusst werden. Rückwirkend ausgerichtete Leistungen Dritter sind im Umfang der Bevorschussung umgehend zurückzuerstatten. Die Gemeinde kann die direkte
+3)3 Bei Dritten beantragte Leistungen können bevorschusst werden. Rückwirkend ausgerichtete Leistungen Dritter sind im Umfang der Bevorschussung umgehend zurückzuerstatten. Die Gemeinde kann die direkte
 Auszahlung dieser Leistungen verlangen.
 1
 
@@ -255,6 +259,50 @@ Bedarf der Hilfsbedürftige einer Behandlung durch einen Arzt oder
 Zahnarzt, benötigt er Medikamente oder ist ein Eintritt in ein Spital, eine
 Klinik oder ein Heim erforderlich, so kann die Unterstützung durch eine
 Kostengutsprache geleistet werden.
+
+850.11
+
+Asylsuchende,
+Schutzbedürftige
+und Personen mit
+einem Entscheid
+gemäss Asylgesetzgebung
+
+Junge
+Erwachsene
+
+Arten der
+Unterstützung
+
+Kostengutsprache
+
+1) Fassung gemäss RRV vom 6. September 2005, in Kraft gesetzt auf den 1. Januar
+
+2006.
+
+2) Fassung
+
+gemäss RRV vom 2. Oktober 2012, in Kraft gesetzt auf den
+1. November 2012.
+3) Fassung gemäss RRV vom 2. November 1999.
+
+5
+
+850.11
+
+Subsidiäre
+Kostengutsprache
+
+Auflagen,
+Weisungen
+
+Kürzung von
+Leistungen
+
+Beschäftigungsprogramme
+
+Sozialhilfe - RRV
+
 § 5
 1
 Für Personen in unsicheren oder schlechten finanziellen Verhältnissen
@@ -266,48 +314,6 @@ der Gläubiger der Fürsorgebehörde umgehend zu melden.
 Die Fürsorgebehörde ist zur Übernahme der ausstehenden Kosten verpflichtet, sobald der Gläubiger die Zahlungsunfähigkeit des Schuldners
 glaubhaft gemacht hat. Ist die Meldung über die Säumigkeit des Schuldners verspätet eingegangen, so bezahlt die Fürsorgebehörde lediglich die
 seither entstandenen Kosten.
-
-850.11
-
-Asylsuchende,
-Schutzbedürftige
-und Personen mit
-einem Entscheid
-gemäss Asylgesetzgebung
-
-Arten der
-Unterstützung
-
-Kostengutsprache
-
-Subsidiäre
-Kostengutsprache
-
-1) Fassung gemäss RRV vom 6. September 2005, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-2) Fassung gemäss RRV vom 2. November 1999.
-
-1/2012
-
-5
-
-850.11
-
-Auflagen,
-Weisungen
-
-Kürzung von
-Leistungen
-
-Beschäftigungsprogramme
-
-Personen, die der
-Asylgesetzgebung unterstehen
-
-Sozialhilfe - RRV
-
 § 6
 Die Unterstützung kann mit Auflagen und Weisungen verbunden werden.
 § 6a 1)
@@ -323,18 +329,6 @@ sowohl die Programmkosten wie auch die Unterstützungsleistungen im
 Sinne des Bundesgesetzes über die Zuständigkeit für die Unterstützung
 Bedürftiger (ZUG) weiterverrechenbar. Auf Beiträgen, die als Gegenleistung ausgerichtet werden, dürfen keine Sozialversicherungsbeiträge
 abgerechnet werden.
-2
-Erhalten Teilnehmer von Beschäftigungsprogrammen einen Lohn, wofür
-Sozialversicherungsbeiträge entrichtet werden, muss dieser der effektiven
-Arbeitsleistung entsprechen. Der Lohn ist als Erwerbseinkommen dem
-Klientenkonto gut zu schreiben.
-§ 6c 5)
-1
-Personen, die der Asylgesetzgebung 6) unterstehen, haben Anspruch auf
-die Sicherung ihrer Existenz. Dazu gehören Geld- oder Naturalleistungen,
-die für ein menschenwürdiges Leben unabdingbar sind.
-2
-Das Departement bezeichnet Art und Höhe dieser Leistungen.
 
 1) Eingefügt durch RRV vom 17. Dezember 1996.
 2) SR 837.0
@@ -342,16 +336,29 @@ Das Departement bezeichnet Art und Höhe dieser Leistungen.
 4) Fassung gemäss RRV vom 21. Dezember 2010,
 
 1. Januar 2011.
-5) Fassung gemäss RRV vom 2. November 1999.
-6) SR 142.31 ff.
 
 6
 
 in Kraft gesetzt auf den
 
-1/2012
-
 Sozialhilfe - RRV
+
+850.11
+
+Erhalten Teilnehmer von Beschäftigungsprogrammen einen Lohn, wofür
+Sozialversicherungsbeiträge entrichtet werden, muss dieser der effektiven
+Arbeitsleistung entsprechen. Der Lohn ist als Erwerbseinkommen dem
+Klientenkonto gut zu schreiben.
+
+2
+
+§ 6c 1)
+Personen, die der Asylgesetzgebung 2) unterstehen, haben Anspruch auf
+die Sicherung ihrer Existenz. Dazu gehören Geld- oder Naturalleistungen,
+die für ein menschenwürdiges Leben unabdingbar sind.
+2
+Das Departement bezeichnet Art und Höhe dieser Leistungen.
+1
 
 § 6d 1)
 1
@@ -363,50 +370,52 @@ Damit geht die Pflicht zur Betreuung an die Gemeinden über.
 3
 Der Regierungsrat legt den Verteilschlüssel fest.
 
-850.11
+Personen, die der
+Asylgesetzgebung unterstehen
 
 Zuständigkeiten
 
-B. Besondere Massnahmen
-1. 3)
-§ 7 4)
-§§ 8 – 13 3)
-
-2. Inkassohilfe und Bevorschussung
-§§ 14 – 19 5)
-
-II. Finanzierung
-A. Rückerstattungen von Kantonen, Bund oder ausländischen Staaten
-
 1) Fassung gemäss RRV vom 2. November 1999.
 2) SR 142.31 ff.
-3) Aufgehoben durch § 26 RRV über die Tätigkeit
-
-der vormundschaftlichen
-Behörden vom 3. Dezember 1991; 211.241.
-4) Fassung gemäss RRV zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE-Verordnung) vom 18. September 2007, in Kraft gesetzt auf
-den 1. Januar 2008.
-5) Fassung gemäss RRV vom 18. September 2007 zum Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von
-Kinderalimenten (Alimentenhilfeverordnung), in Kraft gesetzt auf den 1. Januar
-2008.
-
-1/2012
 
 7
 
 850.11
 
+Sozialhilfe - RRV
+
+B. Besondere Massnahmen
+1. 1)
+§ 7 2)
+§§ 8 – 13 1)
+
+2. Inkassohilfe und Bevorschussung
+§§ 14 – 19 3)
+
+II. Finanzierung
+A. Rückerstattungen von Kantonen, Bund oder ausländischen Staaten
+
 Unterstützungsanzeige nach
 Bundesrecht
-
-Rechtspflege
-nach Bundesrecht
-
-Sozialhilfe - RRV
 
 § 20
 Wird Rückerstattung vom Bund, einem andern Kanton oder Staat verlangt, so ist die Anzeige innert 30 Tagen dem kantonalen Fürsorgeamt
 einzureichen.
+
+1) Aufgehoben
+
+durch § 26 RRV über die Tätigkeit der vormundschaftlichen
+Behörden vom 3. Dezember 1991; 211.241.
+2) Fassung gemäss RRV zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE-Verordnung) vom 18. September 2007, in Kraft gesetzt auf
+den 1. Januar 2008.
+3) Fassung gemäss RRV vom 18. September 2007 zum Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von
+Kinderalimenten (Alimentenhilfeverordnung), in Kraft gesetzt auf den 1. Januar
+2008.
+
+8
+
+Sozialhilfe - RRV
+
 § 21 1)
 1
 Gesuche betreffend Einsprache, Abweisung, Beschwerde oder Richtigstellung gemäss dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger 2) sind dem Kantonalen Fürsorgeamt innert 10 Tagen
@@ -415,12 +424,13 @@ seit Empfang der Anzeige oder der Rechnung einzureichen.
 Das Kantonale Fürsorgeamt kann dem Gesetz nicht entsprechende
 Gesuche unter Fristansetzung zur Verbesserung zurückweisen.
 
+850.11
+
+Rechtspflege
+nach Bundesrecht
+
 B. Rückerstattungen von Gemeinden
 §§ 22 – 24 3)
-
-Lastenausgleich,
-Verfahren
-
 § 24a 4)
 1
 Zur Berechnung des Lastenausgleichs gemäss § 20a des Gesetzes 5) bestimmt das kantonale Fürsorgeamt den Zeitpunkt für die Meldung der
@@ -431,7 +441,19 @@ Die Auszahlung erfolgt nach Meldung der notwendigen Angaben durch
 die jeweilige Gemeinde und nachdem diese auf ihre Richtigkeit überprüft
 worden sind. Für Aufwendungen, die nicht fristgerecht gemeldet werden,
 entfällt der Anspruch auf Ausgleich.
+
+Lastenausgleich,
+Verfahren
+
 §§ 25 – 26 3)
+
+C. Verwandtenunterstützung, Rückerstattungen Einzelner
+§ 27
+1
+Verwandtenunterstützungen und Rückerstattungen Einzelner sind von
+der kostenpflichtigen Gemeinde geltend zu machen.
+
+Geltendmachung
 
 1) Fassung gemäss RRV vom 29. August 1995.
 2) SR 851.1
@@ -445,19 +467,12 @@ nuar 2008.
 
 5) 850.1
 
-8
-
-1/2012
-
-Sozialhilfe - RRV
+9
 
 850.11
 
-C. Verwandtenunterstützung, Rückerstattungen Einzelner
-§ 27
-1
-Verwandtenunterstützungen und Rückerstattungen Einzelner sind von
-der kostenpflichtigen Gemeinde geltend zu machen.
+Sozialhilfe - RRV
+
 2
 Für Alimentenvorschüsse darf nur von Alimentenverpflichteten Rückerstattung verlangt werden. Ausgenommen ist der Tatbestand gemäss § 19
 Absatz 3 des Gesetzes 1).
@@ -466,17 +481,20 @@ Sinne von § 19 Absatz 2 Sozialhilfegesetz 1) in jedem Fall gegeben.
 Bevorschusst die Fürsorge Versicherungsleistungen oder vermögensrechtliche Forderungen gegenüber Dritten, so gehen die betreffenden Ansprüche der Sozialhilfebedürftigen im Umfang der geleisteten Zahlungen
 mit allen Rechten auf die Fürsorge über. Diese kann verlangen, dass ihr
 diese Leistungen direkt ausbezahlt werden.
+
+Verjährung
+
 § 28
 Die Verjährung wird unterbrochen und beginnt neu zu laufen durch:
 1. Anerkennung der Forderung des zur Rückerstattung Verpflichteten;
 2. Schuldbetreibung, Klage oder Einrede vor Gericht sowie Eingabe im
 Konkurs und Ladung zu einem amtlichen Sühneversuch.
 
-Geltendmachung
-
-Verjährung
-
 D. Beiträge des Kantons
+
+Stationäre
+Aufenthalte
+
 § 28a 3)
 Der Kanton gewährt Beiträge im Sinne von § 21a Absatz 1 Ziffer 1 des
 Gesetzes 1), sofern
@@ -486,26 +504,11 @@ Ziel erreicht werden kann;
 3. die Kosten in einem angemessenen Verhältnis zum vorhandenen
 Angebot stehen.
 
-Stationäre
-Aufenthalte
-
 1) 850.1
 2) Fassung gemäss RRV vom 12. März 2002.
 3) Eingefügt durch RRV vom 29. August 1995.
 
-1/2012
-
-9
-
-850.11
-
-Anerkannte Aufenthaltskosten
-
-Anrechenbare
-Beiträge
-
-Höhe der
-Beiträge
+10
 
 Sozialhilfe - RRV
 
@@ -539,6 +542,16 @@ Unterhalts- und Unterstützungsbeiträge sind durch gerichtliche oder
 vormundschaftliche Instanzen festzulegen. Sie werden in dem Masse
 berücksichtigt, wie sie effektiv geltend gemacht werden können.
 
+850.11
+
+Anerkannte Aufenthaltskosten
+
+Anrechenbare
+Beiträge
+
+Höhe der
+Beiträge
+
 1) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
 
 2012.
@@ -546,9 +559,15 @@ berücksichtigt, wie sie effektiv geltend gemacht werden können.
 2) 850.6
 3) Eingefügt durch RRV vom 29. August 1995.
 
-10
+11
 
-1/2012
+850.11
+
+Zuständigkeit
+
+Kantonsbeiträge
+
+Abrechnung
 
 Sozialhilfe - RRV
 
@@ -583,29 +602,10 @@ Die Fürsorgebehörde hat dem Kantonalen Fürsorgeamt wesentliche
 Das Kantonale Fürsorgeamt hat die Beitragszusicherungen jährlich
 mindestens einmal zu überprüfen.
 
-850.11
-
-Zuständigkeit
-
-Kantonsbeiträge
-
-Abrechnung
-
 1) Eingefügt durch RRV vom 29. August 1995.
 2) Fassung gemäss RRV vom 2. November 1999.
 
-1/2012
-
-11
-
-850.11
-
-Nicht versicherte
-Ausländer
-
-Einrichtungen für
-Hilfsbedürftige,
-Voraussetzungen
+12
 
 Sozialhilfe - RRV
 
@@ -645,13 +645,30 @@ aber dennoch nicht ausreichen;
 7. mit der Beitragsgewährung die finanzielle Grundlage der Einrichtung
 langfristig gesichert erscheint.
 
+850.11
+
+Nicht versicherte
+Ausländer
+
+Einrichtungen für
+Hilfsbedürftige,
+Voraussetzungen
+
 1) Eingefügt durch RRV vom 29. August 1995.
 2) 850.1
 3) SR 851.1
 
-12
+13
 
-1/2012
+850.11
+
+Einrichtungen mit
+Leistungsvertrag
+
+Angebotsplanung
+
+Leistungsvertrag
+und Leistungsabgeltung
 
 Sozialhilfe - RRV
 
@@ -686,33 +703,11 @@ Das Departement legt jährlich die Höhe der Leistungsabgeltung gegenüber den e
 Das Fürsorgeamt überprüft die vereinbarten Leistungen anhand der jährlichen Berichterstattung der Einrichtungen und über periodische Audits
 vor Ort.
 
-850.11
-
-Einrichtungen mit
-Leistungsvertrag
-
-Angebotsplanung
-
-Leistungsvertrag
-und Leistungsabgeltung
-
 1) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
 
 2012.
 
-1/2012
-
-13
-
-850.11
-
-Leistungsangebote: Tagesstruktur und Wohnen
-
-Bemessung der
-Leistungsabgeltung
-
-Berechnung der
-Leistungsabgeltung
+14
 
 Sozialhilfe - RRV
 
@@ -738,7 +733,6 @@ Der subjektorientierte Teil beinhaltet im Wesentlichen die Abgeltung der
 Betreuungsleistungen an Hand der Einstufung des in Punkten berechneten
 individuellen Betreuungsbedarfs (IBB).
 § 29f 1)
-1
 Von den budgetierten Mitteln des Kantons werden vorab die gesamten
 vom Kanton ermittelten anrechenbaren Sach- und Anlagekosten aller
 Einrichtungen mit Leistungsvertrag in Abzug gebracht.
@@ -748,14 +742,33 @@ aller Einrichtungen geteilt, daraus resultiert ein Frankenbetrag pro IBBPunkt.
 3
 Das Departement erlässt Ausführungsbestimmungen zum Verfahren der
 IBB-Einstufung und die finanzielle Abgeltung der Einrichtungen mit Leistungsvertrag.
+1
+
+850.11
+
+Leistungsangebote: Tagesstruktur und Wohnen
+
+Bemessung der
+Leistungsabgeltung
+
+Berechnung der
+Leistungsabgeltung
 
 1) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
 
 2012.
 
-14
+15
 
-1/2012
+850.11
+
+Leistungsbeteiligung Betreute
+
+Schwankungsfonds
+
+Investitionsbeiträge an
+Einrichtungen mit
+Leistungsvertrag
 
 Sozialhilfe - RRV
 
@@ -784,6 +797,7 @@ des anfallenden Nettoaufwandes gemäss IVSE 2) beschränkt.
 Ist der Plafond erreicht, behält der Kanton 50 % der anrechenbaren Gewinne zurück. Ist der Schwankungsfonds ausgeschöpft, sind Verluste mit
 Spenden und frei erarbeiteten Mitteln zu decken.
 § 29i 1)
+1
 Der Kanton beteiligt sich an den anrechenbaren Baukosten einer Einrichtung im Umfang von 55 %.
 2
 Der Kanton beteiligt sich an den anrechenbaren Betriebseinrichtungen
@@ -791,17 +805,6 @@ einer Einrichtung im Umfang von 33 ⅓ %.
 3
 Der Regierungsrat erlässt Richtlinien bezüglich Vorgaben für Bauten
 (Richtraumprogramm) sowie für die Ausrichtung von Investitionsbeiträgen an Einrichtungen für Menschen mit Behinderung.
-1
-
-850.11
-
-Leistungsbeteiligung Betreute
-
-Schwankungsfonds
-
-Investitionsbeiträge an
-Einrichtungen mit
-Leistungsvertrag
 
 1) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
 
@@ -809,23 +812,7 @@ Leistungsvertrag
 
 2) 850.6
 
-1/2012
-
-15
-
-850.11
-
-Betreuung und
-Finanzierung im
-Einzelfall
-
-Mitwirkung,
-Sanktionen
-
-Rechnungswesen
-
-Bedingungen,
-Auflagen
+16
 
 Sozialhilfe - RRV
 
@@ -861,20 +848,48 @@ Die Zusicherung von Kantonsbeiträgen kann an weitere Bedingungen
 geknüpft und mit Auflagen versehen werden.
 1
 
+850.11
+
+Betreuung und
+Finanzierung im
+Einzelfall
+
+Mitwirkung,
+Sanktionen
+
+Rechnungswesen
+
+Bedingungen,
+Auflagen
+
 1) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
 
 2012.
 
-16
-
-1/2012
-
-Sozialhilfe - RRV
+17
 
 850.11
 
+Sozialhilfe - RRV
+
 § 31 1)
+
+Rückerstattung
+
+Ausserkantonale
+Platzierungen
+
+Betreuungs- und
+Pflegeangebote
+zur Bewilligung
+der Politischen
+Gemeinde
+
+Zuständigkeit,
+Verfahren
+
 § 32
+1
 Der Kanton kann Beiträge zurückverlangen, wenn sie auf Grund unrichtiger Angaben erlangt worden sind, wenn Vorschriften dieser Verordnung,
 Bedingungen, Auflagen, Weisungen missachtet und Beiträge zweckentfremdet verwendet werden oder der Betrieb der Einrichtung eingestellt
 wird.
@@ -882,8 +897,6 @@ wird.
 Der Rückerstattungsanspruch erlischt nach fünf Jahren seit Kenntnis des
 Rückerstattungsgrundes, jedenfalls aber nach Ablauf von 30 Jahren seit
 Auszahlung des Beitrages.
-1
-
 § 33 2)
 1
 Das Fürsorgeamt kann Aufenthalte in ausserkantonalen Einrichtungen
@@ -907,21 +920,6 @@ Gesuche um Ausrichtung von Kantonsbeiträgen sind beim Departement
 für Finanzen und Soziales einzureichen.
 2
 Dieses regelt das Verfahren.
-
-Rückerstattung
-
-Ausserkantonale
-Platzierungen
-
-Betreuungs- und
-Pflegeangebote
-zur Bewilligung
-der Politischen
-Gemeinde
-
-Zuständigkeit,
-Verfahren
-
 1) Aufgehoben durch RRV vom 29. August 1995.
 2) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
 
@@ -930,15 +928,7 @@ Verfahren
 3) 850.6
 4) Fassung gemäss RRV vom 26. Februar 1991.
 
-1/2012
-
-17
-
-850.11
-
-Schlichtungsstelle
-
-Datenschutz
+18
 
 Sozialhilfe - RRV
 
@@ -949,12 +939,13 @@ Das Fürsorgeamt kann zur Erfüllung seiner gesetzlichen Aufgaben die
 notwendigen Personendaten einfordern, bearbeiten und dafür geeignete
 Informatiksysteme betreiben.
 
+850.11
+
+Schlichtungsstelle
+
+Datenschutz
+
 III. Verfahrensbestimmungen
-Aktenführung,
-Rechnungsführung
-
-Meldepflicht
-
 § 36
 Das kantonale Fürsorgeamt erlässt für die Akten- und Rechnungsführung
 der Gemeinden die erforderlichen Weisungen.
@@ -962,18 +953,23 @@ der Gemeinden die erforderlichen Weisungen.
 Bezieht der Hilfsbedürftige Unterstützungen, so hat er der Fürsorgebehörde Veränderungen seiner finanziellen Verhältnisse unverzüglich zu
 melden.
 
-Verwarnung
+Aktenführung,
+Rechnungsführung
+
+Meldepflicht
 
 § 37a 2)
 Die Verwarnung gemäss § 25 Absatz 3 des Gesetzes 3) muss in der Regel
 schriftlich erfolgen.
 
-Amtshilfe
+Verwarnung
 
 § 37b 2)
 Fürsorgebehörden sind untereinander und gegenüber den Amtsstellen des
 Kantons zur Zusammenarbeit und Auskunftserteilung verpflichtet, soweit
 dies für die Aufgabenerfüllung notwendig ist.
+
+Amtshilfe
 
 1) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
 
@@ -982,15 +978,24 @@ dies für die Aufgabenerfüllung notwendig ist.
 2) Fassung gemäss RRV vom 2. November 1999.
 3) 850.1
 
-18
-
-1/2012
-
-Sozialhilfe - RRV
+19
 
 850.11
 
+Sozialhilfe - RRV
+
 IV. Übergangs- und Schlussbestimmungen
+Kostenpflicht,
+Rückerstattungspflicht
+
+Bisherige
+Unterstützungen,
+anwendbares
+Recht
+
+Fürsorgerische
+Freiheitsentziehung, anwendbares Recht
+
 § 38
 Die Kostenpflicht oder Rückerstattungspflicht für Hilfsbedürftige, die bei
 Inkrafttreten des Gesetzes unterstützt werden, geht nach Ablauf von sechs
@@ -1008,20 +1013,13 @@ festgelegt worden sind.
 § 40
 Für die bei Inkrafttreten des Gesetzes hängigen gerichtlichen Verfahren
 der fürsorgerischen Freiheitsentziehung gilt bisheriges Recht.
-
-Kostenpflicht,
-Rückerstattungspflicht
-
-Bisherige
-Unterstützungen,
-anwendbares
-Recht
-
-Fürsorgerische
-Freiheitsentziehung, anwendbares Recht
-
 § 41 2)
 § 42 3)
+
+Inkrafttreten
+
+Übergangsbestimmung
+
 § 43
 Das Gesetz über die öffentliche Sozialhilfe vom 29. März 1984 und diese
 Verordnung treten nach Genehmigung durch den Bundesrat am 1. Januar
@@ -1030,11 +1028,6 @@ Verordnung treten nach Genehmigung durch den Bundesrat am 1. Januar
 Für Personen, denen bei Inkrafttreten der neuen Verordnung bereits
 Unterstützung gewährt wird, richtet sich der Anspruch bis zum 31. März
 2006 nach bisherigem Recht.
-
-Inkrafttreten
-
-Übergangsbestimmung
-
 1) Jetzt Departement für Finanzen und Soziales.
 2) Fassung gemäss RRV vom 2. November 1999.
 3) Aufhebung bisherigen Rechtes, ABl. 1986, Seite 10.
@@ -1042,14 +1035,7 @@ Inkrafttreten
 
 2006.
 
-1/2012
-
-19
-
-850.11
-
-Intertemporale
-Regelung
+20
 
 Sozialhilfe - RRV
 
@@ -1061,23 +1047,28 @@ Thurgau dieselben Rechte und Pflichten wie gegenüber Vereinbarungskantonen der 
 Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und
 Jugendheimen sowie von Behinderteneinrichtungen (Heimvereinbarung) 2).
 
+850.11
+
+Intertemporale
 Regelung
-während der
-Übergangszeit
-2012 und 2013
 
 § 43c 3)
 Ergibt sich im Rechnungsjahr 2012 eine Differenz zwischen dem zuletzt
 abgerechneten Betriebsbeitrag und dem nach dem neuen Finanzierungssystem errechneten Beitrag, so wird diese im Jahr 2012 zu einem Viertel
 und im Jahr 2013 zur Hälfte angerechnet.
 
-Rückerstattung
-Heimatgemeinden
+Regelung
+während der
+Übergangszeit
+2012 und 2013
 
 § 43d 3)
 Für Sozialhilfekosten, die bis zum 31. Dezember 2011 entstanden sind,
 kann die Wohngemeinde bis zum 30. Juni 2012 von der Heimatgemeinde
 Rückerstattung verlangen. Für später angezeigte Leistungen ist die Rückerstattungspflicht verwirkt.
+
+Rückerstattung
+Heimatgemeinden
 
 1) Fassung gemäss RRV vom 6. August 2007.
 2) 850.6
@@ -1085,6 +1076,4 @@ Rückerstattung verlangen. Für später angezeigte Leistungen ist die Rückersta
 
 2012.
 
-20
-
-1/2012
+21
