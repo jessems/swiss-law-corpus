@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.281.3"
 title: "Direktionsverordnung über die Entschädigung der Transporte von invaliden Kindern und Jugendlichen im Bereich Sonderschulung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/131217/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/131221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23334"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Spezialeinrichtungen.
 Art. 4
 Inkrafttreten
 1 Diese Direktionsverordnung tritt rückwirkend am 1. Januar 2008 in Kraft.
-2 Sie gilt längstens bis am 31. Dezember 2012.
+2 Sie gilt längstens bis am 31. Juli 2013 [Fassung vom 29. 6. 2012] .
 
 Bern, 20. Februar 2008
 Der Gesundheits- und Fürsorgedirektor: Perrenoud
@@ -59,3 +59,5 @@ BAG 08–34, in Kraft am 1. 1. 2008
 Änderungen
 23.3.2011 DV
 BAG 11–34, in Kraft am 1. 1. 2011
+29.6.2012 DV
+BAG 12–59, in Kraft am 1. 11. 2012
