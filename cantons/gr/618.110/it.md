@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.110"
 title: "Verordnung zum Einführungsgesetz zur Ausländer- und Asylgesetzgebung"
 lang: "it"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/51890/it"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/51891/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9804"
 format: "pdf"
 ---
@@ -21,15 +21,12 @@ I.
 
 Competenze
 
-Art. 1
-L'Ufficio per questioni di polizia e di diritto civile dei Grigioni (Ufficio) è Ufficio per
-di
-il servizio responsabile ai sensi della legge d'applicazione della legislazio- questioni
-polizia e di
-2) e della relativa legislazione, per
-ne federale sugli stranieri e sull'asilo
+Art. 1 2)
+L'Ufficio della migrazione e del diritto civile dei Grigioni (Ufficio) è il Ufficio della
+servizio responsabile ai sensi della legge d'applicazione della legislazione migrazione e del
 diritto civile
-quanto i compiti non vengano assegnati esplicitamente a un altro servizio. 1. Principio
+federale sugli stranieri e sull'asilo 4) e della relativa legislazione, per 1. Principio 3)
+quanto i compiti non vengano assegnati esplicitamente a un altro servizio.
 Art. 2
 1
 L'Ufficio funge da interlocutore cantonale per Confederazione, Cantoni e 2. Interlocutore
@@ -51,29 +48,35 @@ c) offre consulenza e sostiene le autorità cantonali e i comuni nell'attuazione
 Il Servizio specializzato è l'interlocutore per le domande in materia di
 integrazione di migranti, autorità cantonali e comunali, istituti attivi nel
 settore dell'integrazione, nonché di terzi.
-Art. 4
-L'Ufficio gestisce un Consultorio per il ritorno che:
-a) effettua la consulenza per il ritorno;
-b) versa l'aiuto finanziario al ritorno del Cantone;
-
-4. Consultorio
-per il ritorno
 
 1) CSC 110.100
-2) CSC 618.100
+2) Testo giusta revisione parziale dell'ordinanza sull'organizzazione del Governo e
 
-1.7.2010
+dell'Amministrazione, CSC 170.310; entrato in vigore il 1° novembre 2012
+3) Testo giusta revisione parziale dell'ordinanza sull'organizzazione del Governo e
+
+dell'Amministrazione, CSC 170.310; entrato in vigore il 1° novembre 2012
+4) CSC 618.100
+
+1.11.2012
 
 1
 
 618.110
 
-Ordinanza relativa alla LAdLSA
-c)
+4. Consultorio
+per il ritorno
 
 Autorità preposta
 al mercato del lavoro
 
+Ordinanza relativa alla LAdLSA
+
+Art. 4
+L'Ufficio gestisce un Consultorio per il ritorno che:
+a) effettua la consulenza per il ritorno;
+b) versa l'aiuto finanziario al ritorno del Cantone;
+c) presenta la richiesta di aiuto finanziario al ritorno della Confederazione.
 Art. 5
 1
 L'Ufficio cantonale per l'industria, arti e mestieri e lavoro è l'autorità preposta al mercato del lavoro.
@@ -97,10 +100,6 @@ del mercato del
 lavoro
 
 Notifica e incasso
-
-2
-
-Procedura di rilascio di permessi di soggiorno
 
 Art. 6
 1
@@ -130,7 +129,9 @@ Richiesta di
 rimborso
 1. Oggetto
 
-presenta la richiesta di aiuto finanziario al ritorno della Confederazione.
+2
+
+Procedura di rilascio di permessi di soggiorno
 
 Obblighi nel settore degli stranieri
 
@@ -138,18 +139,18 @@ Art. 10
 1
 Conformemente all'articolo 7 della legge, tra le spese dell'ente pubblico
 rientrano tutte le spese delle autorità cantonali e comunali, come pure
-delle istituzioni di diritto privato e delle persone giuridiche, risultate dallo
-svolgimento di un compito di diritto pubblico.
-2
-Le spese di diritto privato, che non si fondano su un mandato legislativo,
-non possono essere rimborsate.
 
-1.7.2010
+1.11.2012
 
 Ordinanza relativa alla LAdLSA
 
 618.110
 
+delle istituzioni di diritto privato e delle persone giuridiche, risultate dallo
+svolgimento di un compito di diritto pubblico.
+2
+Le spese di diritto privato, che non si fondano su un mandato legislativo,
+non possono essere rimborsate.
 Art. 11
 1
 2. Incasso
@@ -200,22 +201,17 @@ di competenza da questioni relative alla migrazione e di rappresentanti dei
 comuni, nonché di altri istituti attivi nel campo dell'integrazione.
 3
 ... 1)
-Art. 16
-La Commissione per l'integrazione elabora all'attenzione del Governo un 2. Programma
-programma di integrazione per la popolazione residente permanente stra- di integrazione
-niera. Al riguardo considera l'orientamento strategico della Confederazione, nonché le caratteristiche e le necessità cantonali.
-2
-Essa verifica regolarmente la strategia di integrazione cantonale in base
-alle necessità esistenti, alla fattibilità e al raggiungimento degli obiettivi.
-1
 
 1) Abrogazione giusta DG del 23 marzo 2010; entrata in vigore il 1° aprile 2010
 
-1.7.2010
+1.11.2012
 
 3
 
 618.110
+
+2. Programma
+di integrazione
 
 Coordinamento
 1. Promozione
@@ -239,13 +235,21 @@ Collaborazione
 
 Ordinanza relativa alla LAdLSA
 
-Art. 17
+Art. 16
 1
+La Commissione per l'integrazione elabora all'attenzione del Governo un
+programma di integrazione per la popolazione residente permanente straniera. Al riguardo considera l'orientamento strategico della Confederazione, nonché le caratteristiche e le necessità cantonali.
+2
+Essa verifica regolarmente la strategia di integrazione cantonale in base
+alle necessità esistenti, alla fattibilità e al raggiungimento degli obiettivi.
+Art. 17
 Nel quadro delle strutture ordinarie le autorità cantonali e i comuni competenti provvedono a coordinare le loro misure di integrazione, in particolare nei settori della formazione, del lavoro e della sicurezza sociale.
 2
 Essi informano l'Ufficio sulle offerte di integrazione esistenti e lo
 coinvolgono in modo adeguato nella pianificazione delle misure di
 integrazione.
+1
+
 Art. 18
 All'occorrenza, l'Ufficio coinvolge i comuni nel coordinamento dei progetti e delle misure di integrazione esterni alle strutture ordinarie.
 Art. 19
@@ -274,15 +278,15 @@ Art. 22
 L'Ufficio collabora con i comuni e con le autorità federali e cantonali che
 svolgono compiti simili o sono interessati nel loro settore di competenza
 da questioni relative alla migrazione.
-2
-L'Ufficio può costituire dei gruppi di lavoro per l'attuazione dei compiti
-di integrazione che gli sono stati affidati.
-
-1.7.2010
+1.11.2012
 
 Ordinanza relativa alla LAdLSA
 
 618.110
+
+L'Ufficio può costituire dei gruppi di lavoro per l'attuazione dei compiti
+di integrazione che gli sono stati affidati.
+2
 
 Art. 23
 1
@@ -327,40 +331,24 @@ strutture ordinarie non tengano sufficientemente conto delle esigenze
 specifiche. In caso di bisogno comprovato, al più tardi dopo cinque anni le
 strutture ordinarie devono assumersi le spese necessarie a tali misure di
 integrazione.
-3
-Se i contributi cantonali e comunali non vengono impiegati interamente
-nell'anno d'esercizio in corso, vanno create delle riserve per un successivo
-impiego appropriato allo scopo.
 1
 
 1) RS 142.20
 
-1.7.2010
+1.11.2012
 
 5
 
 618.110
 
-Contributi
-finanziari
-1. Programma di
-integrazione
-
-2. Settori di
-promozione
-
-3. Competenze
-per la garanzia e
-il versamento
-
-4. Procedura
-
-6
-
 Ordinanza relativa alla LAdLSA
+Se i contributi cantonali e comunali non vengono impiegati interamente
+nell'anno d'esercizio in corso, vanno create delle riserve per un successivo
+impiego appropriato allo scopo.
+
+3
 
 Art. 26
-1
 L'Ufficio allestisce un programma di integrazione in considerazione
 delle direttive della Confederazione e delle necessità cantonali. Il
 programma contiene in particolare l'orientamento e l'obiettivo della
@@ -372,6 +360,27 @@ sicurezza e sanità (Dipartimento) conclude un accordo di programma con
 l'Ufficio federale competente.
 3
 L'Ufficio è responsabile dell'attuazione del programma di integrazione.
+
+Contributi
+finanziari
+1. Programma di
+integrazione
+
+1
+
+2. Settori di
+promozione
+
+1
+
+3. Competenze
+per la garanzia e
+il versamento
+
+4. Procedura
+
+6
+
 Art. 27
 I contributi finanziari vengono stanziati nell'ambito dei crediti approvati,
 se sono soddisfatti i requisiti del programma di integrazione. Non vi è alcun diritto a un contributo finanziario.
@@ -384,8 +393,6 @@ integrazione per la popolazione residente permanente straniera del Cantone dei G
 3
 Inoltre, i progetti o le misure di integrazione devono orientarsi alle
 necessità quotidiane e promuovere la competenza individuale degli stranieri.
-1
-
 Art. 28
 L'Ufficio può stanziare contributi finanziari una tantum fino a 100 000
 franchi, nonché contributi annuali fino a 50 000 franchi a progetti o misure di integrazione.
@@ -399,18 +406,20 @@ discrezione dell'Ufficio.
 Art. 29
 Le domande di contributi finanziari per progetti o misure di integrazione
 vanno inoltrate all'Ufficio conformemente alle direttive.
+
+1
+
+1.11.2012
+
+Ordinanza relativa alla LAdLSA
+
+618.110
+
 2
 L'Ufficio decide sul sostegno finanziario di singoli progetti o misure di
 integrazione, nell'ambito della sua competenza di spesa.
 3
 I progetti che superano la competenza di spesa dell'Ufficio vengono presentati al Dipartimento per l'approvazione.
-1
-
-1.7.2010
-
-Ordinanza relativa alla LAdLSA
-
-618.110
 
 Art. 30
 1
@@ -450,24 +459,28 @@ precedente.
 Per la determinazione del numero di abitanti fa stato la statistica annuale
 della popolazione residente permanente al 31 dicembre, dell'Ufficio federale di statistica.
 
-3.
-
-PROMOZIONE DELL'INTEGRAZIONE DI PERSONE
-AMMESSE PROVVISORIAMENTE E DI RIFUGIATI
-
-Art. 33
-1
-L'Ufficio deve impiegare a destinazione vincolata la somma forfetaria a Somma forfetaria
-favore dell'intefavore dell'integrazione conformemente al programma d'integrazione per agrazione
-rifugiati riconosciuti e persone ammesse provvisoriamente emanato dal
-Governo.
-1.7.2010
+1.11.2012
 
 7
 
 618.110
 
 Ordinanza relativa alla LAdLSA
+
+3.
+
+Somma forfetaria
+a favore dell'integrazione
+
+Collaborazione
+
+Art. 33
+1
+L'Ufficio deve impiegare a destinazione vincolata la somma forfetaria a
+favore dell'integrazione conformemente al programma d'integrazione per
+rifugiati riconosciuti e persone ammesse provvisoriamente emanato dal
+Governo.
+2
 Misure e progetti per la promozione dell'apprendimento di una lingua
 cantonale e dell'integrazione professionale di rifugiati riconosciuti e di
 persone ammesse provvisoriamente vanno possibilmente coordinati con i
@@ -478,10 +491,6 @@ d'integrazione adottati.
 4
 Se le forfetarie a favore dell'integrazione versate dalla Confederazione
 durante l'anno non vengono impiegate interamente, vanno create delle riserve per un successivo impiego destinato allo scopo.
-2
-
-Collaborazione
-
 Art. 34
 Le autorità cantonali e comunali interessate dal programma d'integrazione
 per rifugiati riconosciuti e persone ammesse provvisoriamente devono
@@ -494,6 +503,9 @@ del Cantone
 1. Principio
 
 8
+
+PROMOZIONE DELL'INTEGRAZIONE DI PERSONE
+AMMESSE PROVVISORIAMENTE E DI RIFUGIATI
 
 Alloggio e assistenza di persone del settore dell'asilo
 
@@ -516,15 +528,15 @@ non risultano indipendenti dal punto di vista finanziario.
 Le persone del settore dell'asilo che non adempiono ai loro obblighi di
 lasciare il Paese e che non possono essere espulse, vengono ospitate in
 centri di partenza, se soddisfano i presupposti per l'aiuto immediato. Nei
-centri di partenza viene garantito unicamente l'aiuto immediato definito
-dalla legge.
 
-1.7.2010
+1.11.2012
 
 Ordinanza relativa alla LAdLSA
 
 618.110
 
+centri di partenza viene garantito unicamente l'aiuto immediato definito
+dalla legge.
 Art. 36
 Il Cantone finanzia le spese per l'esercizio dei centri collettivi e per l'assi- 2. Spese
 stenza al loro interno.
@@ -571,7 +583,7 @@ cento delle somme forfetarie globali ricevute dalla Confederazione.
 Le spese per l'assicurazione malattie collettiva vengono assunte dal Cantone.
 1
 
-1.7.2010
+1.11.2012
 
 9
 
@@ -642,7 +654,7 @@ L'Ufficio decide liberamente l'assegnazione dell'aiuto al ritorno.
 Il procedimento per la concessione e l'assegnazione dell'aiuto cantonale
 al ritorno si conforma per analogia alle direttive della Confederazione sull'aiuto al ritorno.
 
-1.7.2010
+1.11.2012
 
 Ordinanza relativa alla LAdLSA
 
@@ -696,7 +708,7 @@ dei ricongiungimenti familiari di persone di Stati
 terzi
 visto l'art. 45 cpv. 1 della Costituzione cantonale
 
-1.7.2010
+1.11.2012
 
 11
 
@@ -739,4 +751,4 @@ Entrata in vigore
 Art. 50
 La presente ordinanza entra in vigore il 1° agosto 2009.
 
-1.7.2010
+1.11.2012

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.110"
 title: "Verordnung zum Einführungsgesetz zur Ausländer- und Asylgesetzgebung"
 lang: "rm"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/51890/rm"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/51891/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9804"
 format: "pdf"
 ---
@@ -21,12 +21,12 @@ I.
 
 Cumpetenzas
 
-Art. 1
-L'uffizi da fatgs da polizia e da dretg civil dal Grischun (uffizi) è il post da Uffizi da fatgs da
-e da dretg
-servetsch cumpetent en il senn da la lescha introductiva tar la legislaziun polizia
-civil
-federala davart las persunas estras e davart ils fatgs d'asil 2) e da la 1. princip
+Art. 1 2)
+L'uffizi da migraziun e da dretg civil dal Grischun (uffizi) è il post da Uffizi da
+e da
+servetsch cumpetent en il senn da la lescha introductiva tar la legislaziun migraziun
+dretg civil
+federala davart las persunas estras e davart ils fatgs d'asil 4) e da la 1. princip 3 )
 legislaziun respectiva, uschenavant che las incumbensas na vegnan betg
 expressivamain attribuidas ad in auter post da servetsch.
 Art. 2
@@ -35,8 +35,8 @@ L'uffizi è il post da contact chantunal per dumondas concernent 2. post da cont
 dumondas
 l'integraziun e concernent il rassissem envers la confederaziun, envers ils per
 concernent
-chantuns ed envers las vischnancas.
 l'integraziun e
+chantuns ed envers las vischnancas.
 concernent il
 2
 El ademplescha l'obligaziun d'infurmar l'uffizi federal cumpetent.
@@ -54,33 +54,37 @@ realisaziun da lur incumbensas d'integraziun.
 2
 Il post spezialisà è il post da contact per dumondas concernent
 l'integraziun da migrantas e da migrants, d'autoritads chantunalas e
-communalas, d'instituziuns che lavuran en il sectur d'integraziun sco er da
-terzas persunas.
-
 1) DG 110.100
-2) DG 618.100
+2) versiun tenor la revisiun parziala da l'ordinaziun davart l'organisaziun da la
 
-1-7-2010
+regenza e da l'administraziun, DG 170.310; entrada en vigur il 1. da november
+2012
+3) versiun tenor la revisiun parziala da l'ordinaziun davart l'organisaziun da la
+regenza e da l'administraziun, DG 170.310; entrada en vigur il 1. da november
+2012
+4) DG 618.100
+1-11-2012
 
 1
 
 618.110
 
 Ordinaziun tar la LItLEA
+communalas, d'instituziuns che lavuran en il sectur d'integraziun sco er da
+terzas persunas.
 
 4. post da
 cussegliaziun per
 il return
+
+Autoritad dal
+martgà da lavur
 
 Art. 4
 L'uffizi maina in post da cussegliaziun per il return, il qual:
 a) realisescha la cussegliaziun per il return;
 b) paja l'agid finanzial chantunal per il return;
 c) fa la dumonda a la confederaziun per l'agid finanzial per il return.
-
-Autoritad dal
-martgà da lavur
-
 Art. 5
 1
 L'uffizi chantunal per industria, mastergn e lavur è l'autoritad cumpetenta
@@ -106,6 +110,10 @@ martgà da lavur
 
 Annunzia ed
 incassament
+
+2
+
+Procedura per conceder permissiuns da dimora
 
 Art. 6
 1
@@ -133,27 +141,20 @@ persunas estras.
 Ellas consegnan ils documents a las persunas estras ed èn per regla
 cumpetentas per l'incassament.
 
+1-11-2012
+
+Ordinaziun tar la LItLEA
+
 III.
-Restituziun
-1. object
 
-2
-
-Procedura per conceder permissiuns da dimora
+618.110
 
 Obligaziuns en il sectur da las persunas estras
 
 Art. 10
 1
-Sco custs ch'èn resultads per il maun public tenor l'artitgel 7 da la lescha
-valan tut las expensas d'autoritads chantunalas e communalas sco er
-
-1-7-2010
-
-Ordinaziun tar la LItLEA
-
-618.110
-
+Sco custs ch'èn resultads per il maun public tenor l'artitgel 7 da la lescha Restituziun
+valan tut las expensas d'autoritads chantunalas e communalas sco er 1. object
 d'instituziuns da dretg privat e da persunas giuridicas ch'èn resultadas
 exequind ina incumbensa da dretg public.
 2
@@ -211,19 +212,18 @@ cumissiun vegn presidiada da l'uffizi.
 2
 Questa cumissiun sa cumpona da represchentantas e da represchentants
 da posts da servetsch ch'èn pertutgads en lur champ d'incumbensas da
-dumondas da migraziun, da represchentantas e da represchentants da
-vischnancas sco er d'autras instituziuns ch'èn activas en il sectur
-d'integraziun.
-
-1-7-2010
+1-11-2012
 
 3
 
 618.110
 
 Ordinaziun tar la LItLEA
-
+dumondas da migraziun, da represchentantas e da represchentants da
+vischnancas sco er d'autras instituziuns ch'èn activas en il sectur
+d'integraziun.
 3
+... 1)
 
 2. concept
 d'integraziun
@@ -245,8 +245,6 @@ publicitad
 
 3. barat
 d'infurmaziuns
-
-... 1)
 
 Art. 16
 La cumissiun d'integraziun elavura per mauns da la regenza in concept
@@ -290,21 +288,22 @@ las infurmaziuns ch'èn necessarias per quest intent.
 Art. 21
 En cas da basegn organisescha l'uffizi conferenzas specificas per barattar
 infurmaziuns ed experientschas.
-2
-Las autoritads chantunalas e las vischnancas pon dumandar l'uffizi per
-sustegn en connex cun occurrenzas da scolaziun e da furmaziun
-supplementara specifica.
 1
 
 1) abolì tenor CR dals 23 da mars 2010; entrà en vigur il 1. d'avrigl 2010
 
 4
 
-1-7-2010
+1-11-2012
 
 Ordinaziun tar la LItLEA
 
 618.110
+
+2
+Las autoritads chantunalas e las vischnancas pon dumandar l'uffizi per
+sustegn en connex cun occurrenzas da scolaziun e da furmaziun
+supplementara specifica.
 
 Art. 22
 1
@@ -351,25 +350,29 @@ tenor las directivas dal departament d'educaziun, cultura e protecziun da
 l'ambient, pon vegnir obligadas da l'uffizi per la furmaziun professiunala
 da surpigliar ils custs per ils curs da lingua che resultan en vista a
 l'integraziun professiunala.
-Art. 25
-1
-A projects ed a mesiras d'integraziun che na pon betg vegnir suttamess 2. promoziun
-da
-ad ina finanziaziun structurala pon vegnir concedidas contribuziuns subsidiara
-l'integraziun
-finanzialas.
-2
-En il senn d'ina finanziaziun da partenza pon vegnir concedidas
-contribuziuns finanzialas temporaras a mesiras d'integraziun, uschenavant
+
 1) CS 142.20
 
-1-7-2010
+1-11-2012
 
 5
 
 618.110
 
+2. promoziun
+subsidiara da
+l'integraziun
+
 Ordinaziun tar la LItLEA
+
+Art. 25
+1
+A projects ed a mesiras d'integraziun che na pon betg vegnir suttamess
+ad ina finanziaziun structurala pon vegnir concedidas contribuziuns
+finanzialas.
+2
+En il senn d'ina finanziaziun da partenza pon vegnir concedidas
+contribuziuns finanzialas temporaras a mesiras d'integraziun, uschenavant
 che las structuras regularas na tegnan betg quint suffizientamain dals
 basegns specifics. En cas d'in basegn cumprovà ston ils custs ch'èn
 necessaris per talas mesiras d'integraziun vegnir surpigliads il pli tard
@@ -428,6 +431,13 @@ Art. 28
 L'uffizi po conceder contribuziuns finanzialas unicas fin 100 000 francs
 e contribuziuns periodicas annualas fin 50 000 francs a projects u a
 mesiras d'integraziun.
+
+1-11-2012
+
+Ordinaziun tar la LItLEA
+
+618.110
+
 2
 La concessiun da contribuziuns unicas pli autas u da contribuziuns
 periodicas annualas sa drizza tenor l'artitgel 51 da l'ordinaziun davart las
@@ -438,14 +448,7 @@ En cas da contribuziuns finanzialas unicas u periodicas da passa
 finanzialas pli bassas pon vegnir fatgas cunvegnas da prestaziun tenor
 l'appreziar da l'uffizi.
 
-1-7-2010
-
-Ordinaziun tar la LItLEA
-
-618.110
-
 Art. 29
-1
 Dumondas per contribuziuns finanzialas a projects u a mesiras 4. procedura
 d'integraziun ston vegnir inoltradas a l'uffizi tenor las prescripziuns.
 2
@@ -454,6 +457,8 @@ d'integraziun decida l'uffizi en il rom da sia cumpetenza da far expensas.
 3
 Projects inoltrads che surpassan la cumpetenza da far expensas da l'uffizi
 vegnan suttamess al departament per l'approvaziun.
+1
+
 Art. 30
 1
 Suenter la terminaziun dal project u da la mesira d'integraziun ston 5. evaluaziun
@@ -486,23 +491,27 @@ a) 80 pertschient il mument da la concessiun u durant l'emprim quartal
 da l'onn da gestiun che suonda;
 b) il rest suenter l'approvaziun dal rapport intermediar u final sco er dal
 quint annual u final.
-Art. 32
-1
-Mintga onn durant il terz quartal da l'onn da gestiun current pretenda Contribuziuns
-l'uffizi las contribuziuns communalas che sa basan sin il dumber da las communalas
-abitantas e dals abitants da l'onn precedent.
-2
-Per determinar il dumber da las abitantas e dals abitants è decisiva la
-statistica annuala davart la populaziun residenta permanenta da l'uffizi
-federal da statistica per ils 31 da december.
 
-1-7-2010
+1-11-2012
 
 7
 
 618.110
 
+Contribuziuns
+communalas
+
 Ordinaziun tar la LItLEA
+
+Art. 32
+1
+Mintga onn durant il terz quartal da l'onn da gestiun current pretenda
+l'uffizi las contribuziuns communalas che sa basan sin il dumber da las
+abitantas e dals abitants da l'onn precedent.
+2
+Per determinar il dumber da las abitantas e dals abitants è decisiva la
+statistica annuala davart la populaziun residenta permanenta da l'uffizi
+federal da statistica per ils 31 da december.
 
 3.
 
@@ -557,6 +566,12 @@ Per la collocaziun vegnan manadas las suandantas categorias da centers
 collectivs:
 a) centers per l'emprima registraziun;
 b) centers transitorics;
+1-11-2012
+
+Ordinaziun tar la LItLEA
+
+618.110
+
 c) centers d'expulsiun;
 d) centers minimals.
 3
@@ -568,12 +583,6 @@ minimals, sch'ellas e sch'els èn economicamain dependents.
 4
 Persunas dal sectur d'asil che n'adempleschan betg lur obligaziuns da
 partir da la Svizra e che na pon betg vegnir expulsadas, vegnan collocadas
-1-7-2010
-
-Ordinaziun tar la LItLEA
-
-618.110
-
 en centers d'expulsiun, sch'ellas adempleschan las premissas per survegnir
 l'agid d'urgenza. En ils centers d'expulsiun vegn concedì unicamain l'agid
 d'urgenza tenor la lescha.
@@ -612,27 +621,29 @@ Art. 40
 En cas ch'i manca in dumber suffizient da centers collectivs attribuescha 2. obligaziun da
 l'uffizi persunas dal sectur d'asil a las vischnancas per la collocaziun e per recepziun
 l'assistenza.
-2
-L'attribuziun da persunas vegn fatga en proporziun dal dumber
-d'abitantas e d'abitants da la populaziun residenta permanenta da l'onn
-precedent.
-Art. 41
-1
-Per la collocaziun e per l'assistenza paja il chantun a la vischnanca da 3. custs
-collocaziun 60 pertschient da las pauschalas globalas che la confederaziun
-ha prestà.
-
-1-7-2010
+1-11-2012
 
 9
 
 618.110
 
 Ordinaziun tar la LItLEA
-Ils custs per l'assicuranza da malsauns collectiva vegnan surpigliads dal
-chantun.
+L'attribuziun da persunas vegn fatga en proporziun dal dumber
+d'abitantas e d'abitants da la populaziun residenta permanenta da l'onn
+precedent.
 
 2
+
+3. custs
+
+Art. 41
+Per la collocaziun e per l'assistenza paja il chantun a la vischnanca da
+collocaziun 60 pertschient da las pauschalas globalas che la confederaziun
+ha prestà.
+2
+Ils custs per l'assicuranza da malsauns collectiva vegnan surpigliads dal
+chantun.
+1
 
 VI.
 
@@ -644,8 +655,6 @@ per il return
 1. princip
 
 2. object
-
-3. exclusiun
 
 10
 
@@ -683,9 +692,16 @@ L'agid per il return cuntegna la concessiun da pajaments finanzials u da
 prestaziuns materialas, sco per exempel la surpigliada dals custs per la
 partenza da la Svizra ed ils custs d'execuziun u la consegna da
 medicaments essenzials.
+
+1-11-2012
+
+Ordinaziun tar la LItLEA
+
+618.110
+
 Art. 45
 1
-Sche la confederaziun refusa tenor la legislaziun davart ils fatgs d'asil sin
+Sche la confederaziun refusa tenor la legislaziun davart ils fatgs d'asil sin 3. exclusiun
 basa d'in cumportament persunal da la persuna estra l'agid federal per il
 return, è per regla exclus l'agid chantunal per il return.
 2
@@ -695,13 +711,6 @@ l'exclusiun da l'agid per il return.
 L'agid per il return garantì scada, sche la persuna estra na parta betg da la
 Svizra confurm a l'obligaziun, e quai senza motivs perstgisabels. Mintga
 ulteriur agid per il return è exclus.
-
-1-7-2010
-
-Ordinaziun tar la LItLEA
-
-618.110
-
 Art. 46
 1
 L'uffizi decida tenor liber appreziar davart la concessiun da l'agid per il 4. concessiun e
@@ -744,7 +753,7 @@ polizia da persunas estras
 integraziun
 fatgs d'asil
 
-1-7-2010
+1-11-2012
 
 11
 
@@ -793,4 +802,4 @@ Entrada en vigur
 Art. 50
 Questa ordinaziun entra en vigur il 1. d'avust 2009.
 
-1-7-2010
+1-11-2012
