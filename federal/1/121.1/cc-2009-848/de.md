@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/848"
 title: "Verordnung vom 4. Dezember 2009 über den Nachrichtendienst des Bundes (V-NDB)"
 short: "V-NDB"
 lang: "de"
-version: "2012-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20120716/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20120716-de-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20121101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 121.1
 
 (V-NDB)
-vom 4. Dezember 2009 (Stand am 16. Juli 2012)
+vom 4. Dezember 2009 (Stand am 1. November 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 2, 5a Absatz 1, 11 Absätze 1 und 6, 13a Absatz 3,
@@ -197,8 +197,7 @@ welche die innere Sicherheit der Schweiz gefährden.
 2 Zusätzlich sind dem NDB durch eidgenössische und kantonale Behörden unaufge-
 
 fordert und ohne Verzug zu melden:
-a.7 die in der vertraulichen Liste des VBS nach Artikel 11 Absatz 2 BWIS
-genannten Vorgänge;
+a.7 die in der vertraulichen Liste des VBS nach Artikel 11 Absatz 2 BWIS genannten Vorgänge;
 
 6
 7
@@ -223,11 +222,10 @@ d.
 
 die in Anhang 1 aufgeführten Feststellungen.
 
-3 Die
+3 Die Organisationen öffentlichen und privaten Rechts, die nach Artikel 13a Ab-
 
-Organisationen öffentlichen und privaten Rechts, die nach Artikel 13a
-Absatz 3 BWIS im Rahmen der besonderen Auskunftspflicht der Behörden verpflichtet sind, dem NDB Auskünfte zu erteilen, sind in Anhang 5 aufgeführt.9
-
+satz 3 BWIS im Rahmen der besonderen Auskunftspflicht der Behörden verpflichtet
+sind, dem NDB Auskünfte zu erteilen, sind in Anhang 5 aufgeführt.9
 Art. 5
 
 Zusammenarbeit des NDB mit andern Stellen und Personen
@@ -680,25 +678,14 @@ nach Personen erschliessbar sind, zu Dokumentationszwecken.
 
 Sicherheit der Eidgenossenschaft
 
-Art. 18
+Art. 1815
 
 Funkaufklärung
 
-1 Der NDB kann im Rahmen seiner gesetzlichen Aufgaben und Zuständigkeiten
+1 Der NDB kann sich im Rahmen seiner gesetzlichen Aufgaben des Mittels der
 
-elektromagnetische Ausstrahlungen von technischen Anlagen oder Telekommunikationssystemen aus dem Ausland erfassen und auswerten.
-2 Elektromagnetische Ausstrahlungen aus dem Inland dürfen nur erfasst und ausge-
-
-wertet werden, soweit sie nicht dem Fernmeldegeheimnis unterliegen.
-3 Der NDB kann für die Durchführung der Funkaufklärung mit Dritten zusammen-
-
-arbeiten oder diese beauftragen. Er kann dabei nachrichtendienstliche Mittel und
-Methoden gemäss Artikel 16 Absatz 1 anwenden.
-4 Tätigkeiten
-
-und Aufträge im Rahmen der ständigen Funkaufklärung und ihre
-Kontrolle erfolgen nach Massgabe der Verordnung vom 15. Oktober 200315 über die
-elektronische Kriegführung.
+Funkaufklärung bedienen.
+2 Die Funkaufklärung erfolgt nach den Artikeln 4a und 4b ZNDG.
 
 6. Abschnitt:
 Bearbeitung und Weitergabe von Informationen und Personendaten
@@ -744,12 +731,13 @@ Absatz 3.
 5 Für die Erfassung und Bearbeitung der Informationen in ISAS und ISIS gelten die
 
 Vorschriften der Verordnung vom 4. Dezember 200916 über die Informationssysteme des Nachrichtendienstes des Bundes.
+
 15
 16
 
 10
 
-SR 510.292
+Fassung gemäss Art. 15 Ziff. 2 der V vom 17. Okt. 2012 über die elektronische Kriegführung und die Funkaufklärung, in Kraft seit 1. Nov. 2012 (AS 2012 5527).
 SR 121.2
 
 Nachrichtendienst des Bundes
@@ -881,7 +869,14 @@ gramme Zweck, Dauer, einzusetzende Mittel sowie Periodizität und Form der Beric
 terführung der einzelnen präventiven Operationen und Fahndungsprogramme. Er
 hält die Beurteilung in einem schriftlichen Bericht zuhanden des Chefs oder der
 Chefin VBS und der Aufsichtsorgane des NDB fest.
+
+12
+
+Nachrichtendienst des Bundes
+
 Art. 25
+
+121.1
 
 Prüfverfahren
 
@@ -889,12 +884,6 @@ Prüfverfahren
 
 Staatsangehörige, in der Schweiz wohnhafte Personen oder in der Schweiz aktive
 Organisationen und Gruppierungen systematisch Tätigkeiten entfalten, die in die
-12
-
-Nachrichtendienst des Bundes
-
-121.1
-
 Bereiche von Artikel 4 fallen, so kann der NDB von Amtes wegen oder auf Antrag
 eines oder mehrerer Kantone ein Prüfverfahren eröffnen.
 2 Das Verfahren dient der Beschaffung und Auswertung aller Informationen über die
@@ -949,15 +938,15 @@ Beobachtungsliste
 
 Artikel 11 Absatz 3 BWIS auf, bei denen aufgrund von konkreten Anhaltspunkten
 der Verdacht besteht, dass sie die innere oder äussere Sicherheit der Schweiz gefährden. Der Verdacht ist insbesondere gegeben:
-a.
-
-bei international tätigen Terrororganisationen und Nachrichtendiensten; oder
-
 13
 
 121.1
 
 Sicherheit der Eidgenossenschaft
+
+a.
+
+bei international tätigen Terrororganisationen und Nachrichtendiensten; oder
 
 b.
 
