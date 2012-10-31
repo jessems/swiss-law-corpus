@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/44442/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/44444/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Fr.
 2) BR 546.250
 3) Fassung gemäss RB vom 14. Dezember 2010; am 1. Januar 2011 in Kraft getreten
 
-1.01.2011
+01.11.2012
 
 1
 
@@ -124,7 +124,6 @@ Fr. 10 000.–
 2
 Hausrat und persönliche Effekten sind nicht in die Berechnung des Vermögens einzubeziehen.
 Art. 6
-1
 Nicht erwerbstätigen Personen ist wie folgt eine Integrationszulage auszurichten:
 a) wenn sie an einem von der Gemeinde anerkannten Beschäftigungs-,
 Einsatz- oder Aus-, Fort- und Weiterbildungsprogramm teilnehmen
@@ -132,12 +131,13 @@ Einsatz- oder Aus-, Fort- und Weiterbildungsprogramm teilnehmen
 pro Woche;
 – 300 Franken monatlich bei einem Umfang von fünf Tagen pro
 Woche.
+1
 
 1) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
 
 2
 
-1.01.2011
+01.11.2012
 
 Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
 
@@ -188,7 +188,7 @@ Vermögenswert im Budget angerechnet.
 2) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
 3) Einfügung gemäss RB vom 24. Januar 2012; am 1. Februar 2012 in Kraft getreten
 
-1.01.2011
+01.11.2012
 
 3
 
@@ -205,7 +205,7 @@ Aufgenommene
 
 Personen mit
 abgewiesenem
-Asylgesuch 4)
+Asylgesuch 5)
 
 Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
 
@@ -223,45 +223,48 @@ Einzelperson anzuwenden.
 Die zuständige Gemeinde kann Leistungen der unterhaltspflichtigen Eltern und Verwandten, die sich weigern ihren Pflichten nachzukommen,
 bevorschussen.
 Art. 10a 1)
-Personen im Asylverfahren sowie vorläufig Aufgenommenen werden die
-notwendigen Unterstützungsleistungen durch das Amt für Polizeiwesen
+2)Personen im Asylverfahren sowie vorläufig Aufgenommenen werden
+die notwendigen Unterstützungsleistungen durch das Amt für Migration
 und Zivilrecht ausgerichtet. Es wird maximal die vom Bund den Kantonen
 ausbezahlte Sozialhilfepauschale gewährt.
-2 2)
+2 3)
 Vorläufig aufgenommene Personen, die sich nach ihrer Einreise länger
 als sieben Jahre in der Schweiz aufhalten, sind von der zuständigen Gemeinde nach den gleichen Grundsätzen zu unterstützen, wie sie der Bund
 für Asylsuchende anwendet.
 1
 
-Art. 10b 3)
-1 5)
+Art. 10b 4)
+1 6)
 Personen mit einem rechtskräftig abgewiesenen Asylgesuch wird vom
-Amt für Polizeiwesen und Zivilrecht lediglich minimale Nothilfe gemäss
-Artikel 12 der Bundesverfassung gewährt.
-2
-Die Nothilfe wird im Rahmen der vom Kanton bereit gestellten Nothilfestruktur ausgerichtet und beinhaltet Obdach, Nahrung, bei Bedarf medizinische Notfallversorgung und elementare persönliche Unterstützung.
+Amt für Migration und Zivilrecht lediglich minimale Nothilfe gemäss Artikel 12 der Bundesverfassung gewährt.
 
 1) Fassung gemäss RB vom 11. Dezember 2007; am 1. Januar 2008 in Kraft getreten
-2) Einfügung gemäss RB vom 11. Dezember 2007; am 1. Januar 2008 in Kraft getre-
+2) Fassung gemäss Teilrevision der Regierungs- und Verwaltungsorganisations-
+
+verordnung, BR 170.310; am 1. November 2012 in Kraft getreten.
+3) Einfügung gemäss RB vom 11. Dezember 2007; am 1. Januar 2008 in Kraft getre-
 
 ten
-3) Einfügung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getre-
+4) Einfügung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getre-
 
 ten
-4) Fassung gemäss RB vom 11. Dezember 2007; am 1. Januar 2008 in Kraft getreten
-
 5) Fassung gemäss RB vom 11. Dezember 2007; am 1. Januar 2008 in Kraft getreten
+6) Fassung gemäss Teilrevision der Regierungs- und Verwaltungsorganisations-
+
+verordnung, BR 170.310; am 1. November 2012 in Kraft getreten.
 
 4
 
-1.01.2011
+01.11.2012
 
 Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
 
 546.270
 
-Darüber hinaus besteht kein Anspruch auf Unterstützungsleistungen gemäss diesen Ausführungsbestimmungen.
+Die Nothilfe wird im Rahmen der vom Kanton bereit gestellten Nothilfestruktur ausgerichtet und beinhaltet Obdach, Nahrung, bei Bedarf medizinische Notfallversorgung und elementare persönliche Unterstützung.
 3
+Darüber hinaus besteht kein Anspruch auf Unterstützungsleistungen gemäss diesen Ausführungsbestimmungen.
+2
 
 Art. 11
 Der Grundbedarf für den Lebensunterhalt ist von der zuständigen Ge- Kürzung von
@@ -285,6 +288,6 @@ Laufende Unterstützungsfälle sind ab 1. März 2006 nach diesen Ausführungsbes
 
 1) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
 
-1.01.2011
+01.11.2012
 
 5

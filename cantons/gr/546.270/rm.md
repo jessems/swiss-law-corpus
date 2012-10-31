@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/44442/rm"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/44444/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ fr.
 2) DG 546.250
 3) versiun tenor CR dals 14 da december 2010; entrà en vigur il 1. da schaner 2011
 
-1-2-2012
+1-11-2012
 
 1
 
@@ -119,7 +119,7 @@ per sia existenza e per quella da ses confamigliars.
 Art. 5
 Ils suandants imports da facultad libers da taglia na ston betg vegnir
 imputads per determinar il basegn da sustegn ed il sustegn sco tal:
-Persunas singulas
+persunas singulas
 fr.
 4 000.–
 conjugals
@@ -154,7 +154,7 @@ attribuida u renconuschida da la vischnanca cumpetenta:
 
 2
 
-1-2-2012
+1-11-2012
 
 Disposiziuns executivas tar la lescha chantunala da sustegn
 
@@ -213,7 +213,7 @@ finanzialas dals geniturs ed ils bains necessaris per viver da la chasada
 1) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 2) integraziun tenor CR dals 24 da schaner 2012; entrà en vigur il 1. da favrer 2012
 
-1-2-2012
+1-11-2012
 
 3
 
@@ -236,22 +236,22 @@ La vischnanca cumpetenta po anticipar las prestaziuns dals geniturs e da
 parents cun obligaziun da mantegniment che refuseschan d'ademplir lur
 obligaziuns.
 
-Persunas che sa
-chattan en ina
-procedura d'asil e
-persunas admessas provisoricamain
+Persunas en ina
+procedura d'asil
+e persunas admessas provisoricamain
 
 Persunas cun ina
 dumonda d'asil
 refusada 4)
 
 Art. 10a 1)
-A persunas che sa chattan en ina procedura d'asil sco er a persunas
-admessas provisoricamain paja l'uffizi da fatgs da polizia e da dretg civil
-las prestaziuns da sustegn ch'èn necessarias. I vegn concedida maximalmain la pauschala d'agid social che la confederaziun paja als chantuns.
-2 2)
-Persunas ch'èn admessas provisoricamain e che sa trategnan dapi passa
-7 onns en Svizra dapi lur entrada en Svizra, ston vegnir sustegnidas da la
+2)A persunas che sa chattan en ina procedura d'asil sco er a persunas
+admessas provisoricamain paja l'uffizi da migraziun e da dretg civil las
+prestaziuns da sustegn ch'èn necessarias. I vegn concedida maximalmain
+la pauschala d'agid social che la confederaziun paja als chantuns.
+2
+Persunas ch'èn admessas provisoricamain e che sa trategnan dapi passa 7
+onns en Svizra dapi lur entrada en Svizra, ston vegnir sustegnidas da la
 vischnanca cumpetenta tenor ils medems princips sco quels che la
 confederaziun applitgescha per requirentas e per requirents d'asil.
 1
@@ -259,29 +259,30 @@ confederaziun applitgescha per requirentas e per requirents d'asil.
 Art. 10b 3)
 1 5)
 A persunas, da las qualas la dumonda d'asil è vegnida refusada cun
-vigur legala, paja l'uffizi da fatgs da polizia e da dretg civil mo l'agid d'urgenza minimal tenor l'artitgel 12 da la constituziun federala.
+vigur legala, paja l'uffizi da migraziun e da dretg civil mo l'agid d'urgenza
+minimal tenor l'artitgel 12 da la constituziun federala.
 2
 L'agid d'urgenza vegn pajà en il rom da la structura d'agid d'urgenza che
-vegn messa a disposiziun dal chantun e cumpiglia in tetg, il nutriment, il
-provediment medicinal urgent, sche quel è necessari, ed il sustegn
-persunal elementar.
+vegn messa a disposiziun dal chantun; el cumpiglia in tetg, nutriment, ed
+– en cas da basegn – provediment medicinal urgent e sustegn persunal
+elementar.
 3
 Sur quai ora n'exista nagin dretg sin prestaziuns da sustegn tenor questas
 disposiziuns executivas.
-
 1) versiun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner 2008
-2) integraziun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner
+2) versiun tenor la revisiun parziala da l'ordinaziun davart l'organisaziun da la
 
+regenza e da l'administraziun, DG 170.310; entrada en vigur il 1. da november
+2012
+3) integraziun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner
 2008
-3) integraziun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner
-
+4) integraziun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner
 2007
-4) versiun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner 2008
 5) versiun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner 2008
 
 4
 
-1-2-2012
+1-11-2012
 
 Disposiziuns executivas tar la lescha chantunala da sustegn
 
@@ -317,6 +318,6 @@ Ils cas da sustegn pendents ston vegnir liquidads tenor questas disposiziuns exe
 
 1) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
-1-2-2012
+1-11-2012
 
 5

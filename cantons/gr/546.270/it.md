@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "it"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/44442/it"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/44444/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ fr.
 2) CSC 546.250
 3) Testo giusta DG del 14 dicembre 2010; entrato in vigore il 1° gennaio 2011
 
-1.1.2012
+1.11.2012
 
 1
 
@@ -147,7 +147,7 @@ riconosciuto dal comune competente
 
 2
 
-1.1.2012
+1.11.2012
 
 Disposizioni esecutive della legge cantonale sull'assistenza
 
@@ -196,7 +196,7 @@ genitori non devono essere considerate, ad eccezione dei casi indicati
 1) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 2) Introduzione giusta DG del 24 gennaio 2012; entrata in vigore il 1° febbraio 2012
 
-1.1.2012
+1.11.2012
 
 3
 
@@ -224,24 +224,24 @@ provvisoriamente
 
 Persone la cui
 domanda d'asilo è
-stata respinta 4)
+stata respinta 5)
 
 Art. 10a 1)
-1
-L'Ufficio per questioni di polizia e di diritto civile versa le prestazioni
+1 2)
+L'Ufficio della migrazione e del diritto civile versa le prestazioni
 assistenziali necessarie alle persone con una procedura d'asilo pendente,
 nonché agli stranieri ammessi provvisoriamente. Viene concessa al massimo la forfettaria di assistenza sociale versata dalla Confederazione ai
 Cantoni.
-2 2)
+2 3)
 Il comune competente deve prestare assistenza agli stranieri ammessi
 provvisoriamente che si trovano da oltre sette anni in Svizzera secondo gli
 stessi principi applicati dalla Confederazione per i richiedenti l'asilo.
-Art. 10b 3)
-1 5)
-L'Ufficio per questioni di polizia e di diritto civile concede alle
-persone la cui domanda d'asilo è stata respinta con una decisione passata
-in giudicato unicamente l'aiuto minimo d'urgenza conformemente
-all'articolo 12 della Costituzione federale.
+Art. 10b 4)
+1 6)
+L'Ufficio della migrazione e del diritto civile concede alle persone la
+cui domanda d'asilo è stata respinta con una decisione passata in giudicato
+unicamente l'aiuto minimo d'urgenza conformemente all'articolo 12 della
+Costituzione federale.
 2
 L'aiuto d'urgenza viene offerto nei limiti delle strutture d'aiuto d'urgenza
 messe a disposizione dal Cantone e comprende un tetto sotto cui vivere,
@@ -250,14 +250,19 @@ cibo, assistenza medica d'emergenza e assistenza personale di base.
 Oltre a ciò non esiste alcun diritto a prestazioni assistenziali conformemente alle presenti disposizioni esecutive.
 
 1) Testo giusta DG dell'11 dic. 2007; entrato in vigore il 1° gen. 2008
-2) Introduzione giusta DG dell'11 dic. 2007; entrata in vigore il 1° gen. 2008
-3) Introduzione giusta DG del 12 dic. 2006; entrata in vigore il 1° gen. 2007
-4) Testo giusta DG dell'11 dic. 2007; entrato in vigore il 1° gen. 2008
+2) Testo giusta revisione parziale dell'ordinanza sull'organizzazione del Governo e
+
+dell'Amministrazione, CSC 170.310; entrato in vigore il 1° novembre 2012
+3) Introduzione giusta DG dell'11 dic. 2007; entrata in vigore il 1° gen. 2008
+4) Introduzione giusta DG del 12 dic. 2006; entrata in vigore il 1° gen. 2007
 5) Testo giusta DG dell'11 dic. 2007; entrato in vigore il 1° gen. 2008
+6) Testo giusta revisione parziale dell'ordinanza sull'organizzazione del Governo e
+
+dell'Amministrazione, CSC 170.310; entrato in vigore il 1° novembre 2012
 
 4
 
-1.1.2012
+1.11.2012
 
 Disposizioni esecutive della legge cantonale sull'assistenza
 
@@ -290,6 +295,6 @@ base alle presenti disposizioni esecutive.
 
 1) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 
-1.1.2012
+1.11.2012
 
 5
