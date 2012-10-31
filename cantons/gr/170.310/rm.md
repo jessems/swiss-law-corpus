@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/50838/rm"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/50839/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ da las sesidas
 Art. 2
 La regenza fixescha l'entrada en uffizi per ina commembra u per in com- Entrada durant
 member ch'è vegnida elegida u ch'è vegnì elegì da nov tras in'elecziun la perioda d'uffizi
-cumplementara.
+substitutiva.
 Art. 3
 1
 Las propostas da prender in conclus ston vegnir inoltradas en scrit dals Consegna
@@ -38,7 +38,8 @@ departaments a la chanzlia chantunala fin il pli tard dus lavurdis avant la dals
 sesida. Ellas ston vegnir redigidas en quella furma, en la quala ellas vegnan emessas da la regenza suenter avair prendì il conclus.
 2
 Propostas e rapports d'ina dimensiun u d'ina impurtanza pli gronda, en
-spezial sbozs da missivas al cussegl grond e sbozs d'ordinaziuns da la regenza, ston vegnir tramess il pli tard in'emna avant il di da la sesida en
+spezial sbozs da missivas al cussegl grond e sbozs d'ordinaziuns da la
+regenza, ston vegnir tramess il pli tard in'emna avant il di da la sesida en
 mintgamai in exemplar a las commembras ed als commembers da la regenza sco er a la chanceliera u al chancelier.
 Art. 4
 Sin basa da las annunzias dals departaments fa la chanzlia chantunala la Glista da
@@ -48,7 +49,7 @@ a disposiziun la glista a las commembras ed als commembers da la regenza sco er 
 1) DG 110.100
 2) DG 170.300
 
-1-7-2011
+1-11-2012
 
 1
 
@@ -118,7 +119,7 @@ c) departament d'educaziun, cultura e protecziun da l'ambient;
 d) departament da finanzas e vischnancas;
 e) departament da construcziun, traffic e selvicultura;
 f) chanzlia chantunala sco post da stab.
-1-7-2011
+1-11-2012
 
 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
@@ -179,7 +180,7 @@ En cas spezials, cunzunt sch'igl è urgent areguard il temp u sch'i vegnan singu
 ziun succeder cun in bul da facsimile u cun in model electronic.
 1
 
-1-7-2011
+1-11-2012
 
 3
 
@@ -224,7 +225,7 @@ Questa ordinaziun entra en vigur 4) ensemen cun lescha davart l'organisaziun da 
 
 4
 
-1-7-2011
+1-11-2012
 
 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
@@ -233,15 +234,17 @@ Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 Agiunta 1
 (art.10 ed 11)
 
-Champs d'incumbensa e structuraziun dals departaments
+Champs d'incumbensa e structuraziun
+dals departaments
 I.
 
-Champs d'incumbensa dals departaments e da la chanzlia chantunala
+Champs d'incumbensa dals departaments
+e da la chanzlia chantunala
 
 1.
 
-DEPARTAMENT D'ECONOMIA PUBLICA E FATGS
-SOCIALS
+DEPARTAMENT D'ECONOMIA PUBLICA
+E FATGS SOCIALS
 
 A.
 
@@ -275,7 +278,7 @@ g) svilup dal territori
 – politica chantunala da la planificaziun dal territori
 – planisaziuns directivas e planisaziuns d'utilisaziun
 
-1-7-2011
+1-11-2012
 
 5
 
@@ -301,7 +304,7 @@ a) agid social
 – surveglianza da las chasas d'uffants
 – integraziun da persunas creschidas cun impediments
 – dumondas da famiglia
-– agid a victimas e protecziun da l'uffant
+– agid a victimas e protecziun dals uffants
 b) assicuranzas socialas
 – cassa da cumpensaziun da la AVS
 – uffizi da la AI
@@ -311,7 +314,8 @@ b) assicuranzas socialas
 
 A.
 
-DEPARTAMENT DA GIUSTIA, SEGIREZZA E SANADAD
+DEPARTAMENT DA GIUSTIA, SEGIREZZA
+E SANADAD
 Giustia
 a) giustia
 – fatgs giudizials
@@ -337,7 +341,7 @@ vigur il 1. da schaner 2011
 
 6
 
-1-7-2011
+1-11-2012
 
 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
@@ -375,7 +379,8 @@ polizia da gieus e lottarias
 bullaziun e metrologia
 traffic sin via
 – taglias per vehichels
-– examinaziuns da manischunzas e da manischunzs ed acceptaziun da vehichels
+– examinaziuns da manischunzas e da manischunzs
+ed acceptaziun da vehichels
 – permissiuns spezialas
 – chastis e mesiras
 navigaziun
@@ -408,7 +413,7 @@ e) polizia da sanadad
 
 legislaziun davart las persunas estras e davart ils fatgs d'asil, DG 618.110; entrà
 en vigur il 1. d'avust 2009
-1-7-2011
+1-11-2012
 
 7
 
@@ -441,7 +446,8 @@ o) spitex
 
 A.
 
-DEPARTAMENT D'EDUCAZIUN, CULTURA E PROTECZIUN DA L'AMBIENT
+DEPARTAMENT D'EDUCAZIUN, CULTURA
+E PROTECZIUN DA L'AMBIENT
 Educaziun
 a)
 b)
@@ -482,7 +488,7 @@ ecologia
 aua ed aua persa
 rument e gera
 aria, canera e radiaziun
-1-7-2011
+1-11-2012
 
 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
@@ -539,7 +545,7 @@ c) construcziun auta
 1) versiun tenor la cifra 1 da l'agiunta tar la ORtLItCPC, FUC 2010, 4824; entrà en
 
 vigur il 1. da schaner 2011
-1-7-2011
+1-11-2012
 
 9
 
@@ -621,7 +627,7 @@ i) protecziun da datas
 
 10
 
-1-7-2011
+1-11-2012
 
 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
@@ -633,12 +639,13 @@ k) servetsch da protocol per occurrenzas da la regenza
 
 II.
 
-Structuraziun dals departaments e da la chanzlia chantunala
+Structuraziun dals departaments
+e da la chanzlia chantunala
 
 1.
 
-DEPARTAMENT D'ECONOMIA PUBLICA E FATGS
-SOCIALS
+DEPARTAMENT D'ECONOMIA PUBLICA
+E FATGS SOCIALS
 
 Il departament d'economia publica e fatgs socials è structurà sco
 suonda 1):
@@ -656,39 +663,42 @@ Al departament d'economia publica e fatgs socials è attribuì:
 
 2.
 
-DEPARTAMENT DA GIUSTIA, SEGIREZZA E SANADAD
+DEPARTAMENT DA GIUSTIA, SEGIREZZA
+E SANADAD
 
 Il departament da giustia, segirezza e sanadad è structurà sco suonda 2):
 a) secretariat dal departament
 b) uffizi per l'execuziun giudiziala
 c) polizia chantunala
-d) uffizi da fatgs da polizia e da dretg civil
+d) 3)uffizi da migraziun e da dretg civil
 e) uffizi per il traffic sin via
 f) uffizi da militar e da protecziun civila
 g) uffizi da sanadad
 h) procura publica
-Al departament da giustia, segirezza e sanadad èn attribuids:
-a) ils servetschs psichiatrics dal Grischun
 1) successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur
 
 2008
 2) successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur
 
 2008
-1-7-2011
+3) versiun tenor CR dals 25 da settember 2012; entrà en vigur il 1. da november
+
+2012
+1-11-2012
 
 11
 
 170.310
 
 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
-b)
-
-l'institut d'assicuranza d'edifizis
+Al departament da giustia, segirezza e sanadad èn attribuids:
+a) ils servetschs psichiatrics dal Grischun
+b) l'institut d'assicuranza d'edifizis
 
 3.
 
-DEPARTAMENT D'EDUCAZIUN, CULTURA E PROTECZIUN DA L'AMBIENT
+DEPARTAMENT D'EDUCAZIUN, CULTURA
+E PROTECZIUN DA L'AMBIENT
 
 Il departament d'educaziun, cultura e protecziun da l'ambient è structurà
 sco suonda 1):
@@ -730,7 +740,7 @@ Al departament da finanzas e vischnancas è attribuida:
 
 12
 
-1-7-2011
+1-11-2012
 
 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
@@ -741,7 +751,8 @@ Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC
 E SELVICULTURA
 
-Il departament da construcziun, traffic e selvicultura è structurà sco suonda 1 ):
+Il departament da construcziun, traffic e selvicultura è structurà sco
+suonda 1):
 a) secretariat dal departament
 b) uffizi da construcziun auta
 c) uffizi d'energia e da traffic
@@ -769,6 +780,6 @@ A la chanzlia chantunala è attribuì:
 2) versiun tenor CR dals 14 da favrer 2011; entrà en vigur il 1. d'avust 2011
 3) versiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
 
-1-7-2011
+1-11-2012
 
 13
