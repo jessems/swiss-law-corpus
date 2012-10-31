@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06"
 title: "Loi sur le revenu déterminant le droit aux prestations sociales cantonales"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/178921/fr"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/178922/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31752"
 format: "pdf"
 ---
@@ -32,8 +32,9 @@ procédures.
 Art. 2 Champ d’application
 1 La présente loi s’applique à toutes les prestations sociales cantonales soumises à condition de revenu.
 2 Le Conseil d’Etat peut provisoirement exclure :
-a) les prestations cantonales complémentaires à l'assurance vieillesse et survivants et à l'assurance invalidité,
-b) les différentes prestations d'encouragement à la formation et aux études.
+a) les prestations cantonales complémentaires à l'assurance vieillesse et survivants et à l'assurance invalidité;
+b) les prestations cantonales complémentaires familiales;(3)
+c) les différentes prestations d'encouragement à la formation et aux études. (3)
 Art. 3 Définitions
 1 Les éléments composant le revenu déterminant, lorsqu'ils y figurent, se définissent conformément à la législation fiscale genevoise, en particulier la loi sur l'imposition des personnes
 physiques (ci-après : LIPP), du 27 septembre 2009.(1)
@@ -60,7 +61,7 @@ m) les prestations reçues en vertu d'une obligation d'entretien ou d'assistance
 n) les prestations de l'assurance militaire ainsi que la solde et l'indemnité de fonction du service de protection civile au sens de l'article 27, lettre g, LIPP; (1)
 o) les versements pour tort moral au sens de l'article 27, lettre h, LIPP; (1)
 p) les revenus perçus en vertu des législations fédérale et cantonale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité au sens de l'article 27,
-lettre i, LIPP;(1)
+lettre i, LIPP, ainsi que les revenus perçus au titre des prestations cantonales complémentaires familiales;(3)
 q) le gain en capital réalisé lors de l'aliénation d'éléments de la fortune privée au sens de l'article 27, lettre j, LIPP; (1)
 r) les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de l'article 27, lettre k, LIPP; (1)
 s) les petites rémunérations provenant d’une activité lucrative salariée faisant l’objet de la procédure simplifiée prévue aux articles 2 et 3 de la loi fédérale concernant des
@@ -137,7 +138,7 @@ b) les prestations de comblement :
 jeunesse, de l'école de médecine dentaire, de l'Institution de maintien, d'aide et de soins à domicile ou du service des loisirs. Elles sont calculées, respectivement attribuées, sur la base
 du revenu déterminant de l'intéressé, tel que défini par la présente loi, additionné des prestations catégorielles et de comblement obtenues, ainsi que, le cas échéant, des prestations
 fédérales et cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité. Elles peuvent être demandées en fonction de la situation et n'entrent pas dans
-le calcul du revenu déterminant.(3)
+le calcul du revenu déterminant.(4)
 
 Chapitre IV Dispositions finales et transitoires
 Art. 14 Evaluation
@@ -173,9 +174,11 @@ Entrée en vigueur
 01.01.2010
 
 17.12.2009
+11.02.2011
 18.03.2011
 
 01.06.2012
+01.11.2012
 01.01.2012
 
 Modifications :
@@ -183,4 +186,5 @@ Modifications :
 n.t. : 3/1, 4/a, 4/b, 4/d, 4/e, 4/f, 4/g, 4/i, 4/j, 4/k, 4/l, 4/m, 4/n, 4/o, 4/p, 4/q, 5/a, 5/c, 5/d, 5/e, 5/f, 6 phr.1, 6/g, 7 phr. 1;
 a. : 7/a
 2. n. : 13/1a 4°
-3. n.t. : 13/2
+3. n. : (d. : 2/2b >> 2/2c) 2/2b; n.t. : 4/p
+4. n.t. : 13/2
