@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20110701-de-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20121101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 700
 
 (Raumplanungsgesetz, RPG)1
-vom 22. Juni 1979 (Stand am 1. Juli 2011)
+vom 22. Juni 1979 (Stand am 1. November 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 22quater und 34sexies der Bundesverfassung2,3
@@ -714,14 +714,13 @@ nicht mehr zonenkonform sind, werden in ihrem Bestand grundsätzlich geschützt.
 2 Solche Bauten und Anlagen können mit Bewilligung der zuständigen Behörde
 
 erneuert, teilweise geändert, massvoll erweitert oder wiederaufgebaut werden, sofern
-sie rechtmässig erstellt oder geändert worden sind. In jedem Fall bleibt die Vereinbarkeit mit den wichtigen Anliegen der Raumplanung vorbehalten.
-Art. 24d31
+sie rechtmässig erstellt oder geändert worden sind.31
+3 Dies gilt auch für landwirtschaftliche Wohnbauten sowie angebaute Ökonomie-
 
-Landwirtschaftsfremde Wohnnutzung, hobbymässige Tierhaltung und
-schützenswerte Bauten und Anlagen32
-
-1 In landwirtschaftlichen Wohnbauten, die in ihrer Substanz erhalten sind, können
-landwirtschaftsfremde Wohnnutzungen zugelassen werden.33
+bauten, die rechtmässig erstellt oder geändert worden sind, bevor das betreffende
+Grundstück Bestandteil des Nichtbaugebietes im Sinne des Bundesrechts wurde. Der
+Bundesrat erlässt Vorschriften, um negative Auswirkungen auf die Landwirtschaft zu
+vermeiden.32
 
 27
 28
@@ -729,7 +728,6 @@ landwirtschaftsfremde Wohnnutzungen zugelassen werden.33
 30
 31
 32
-33
 
 10
 
@@ -740,27 +738,41 @@ Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
 SR 211.412.11
 Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
 (AS 2000 2042; BBl 1996 III 513).
-Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042; BBl 1996 III 513).
-Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637; BBl 2005 7097).
-Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637; BBl 2005 7097).
+Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012
+(AS 2012 5535; BBl 2011 7083 7097).
+Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012
+(AS 2012 5535; BBl 2011 7083 7097).
 
 Raumplanung. BG
 
 700
 
+4 Veränderungen
+
+am äusseren Erscheinungsbild müssen für eine zeitgemässe
+Wohnnutzung oder eine energetische Sanierung nötig oder darauf ausgerichtet sein,
+die Einpassung in die Landschaft zu verbessern.33
+
+5 In jedem Fall bleibt die Vereinbarkeit mit den wichtigen Anliegen der Raumplanung
+
+vorbehalten.34
+Art. 24d35
+
+Landwirtschaftsfremde Wohnnutzung, hobbymässige Tierhaltung und
+schützenswerte Bauten und Anlagen36
+
+1 In landwirtschaftlichen Wohnbauten, die in ihrer Substanz erhalten sind, können
+landwirtschaftsfremde Wohnnutzungen zugelassen werden.37
 1bis Bauliche Massnahmen können zugelassen werden in unbewohnten Gebäuden oder
 Gebäudeteilen, wenn sie Bewohnern oder Bewohnerinnen einer nahe gelegenen
 Wohnbaute zur hobbymässigen Tierhaltung dienen und eine besonders tierfreundliche
 Haltung gewährleisten. Neue Aussenanlagen können zugelassen werden, soweit sie
 für eine tiergerechte Haltung notwendig sind. Der Bundesrat legt fest, in welchem
 Verhältnis die Änderungsmöglichkeiten nach diesem Absatz zu denjenigen nach
-Absatz 1 und nach Artikel 24c stehen.34
+Absatz 1 und nach Artikel 24c stehen.38
 2 Die vollständige Zweckänderung von als schützenswert anerkannten Bauten und
 
-Anlagen kann zugelassen werden, wenn:35
+Anlagen kann zugelassen werden, wenn:39
 a.
 
 diese von der zuständigen Behörde unter Schutz gestellt worden sind; und
@@ -769,7 +781,16 @@ b.
 
 ihre dauernde Erhaltung nicht anders sichergestellt werden kann.
 
-3 Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn:36
+3 Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn:40
+
+33
+34
+35
+36
+37
+38
+39
+40
 
 a.
 
@@ -781,6 +802,29 @@ b.
 
 die äussere Erscheinung und die bauliche Grundstruktur im Wesentlichen
 unverändert bleiben;
+
+Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012
+(AS 2012 5535; BBl 2011 7083 7097).
+Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012
+(AS 2012 5535; BBl 2011 7083 7097).
+Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
+(AS 2000 2042; BBl 1996 III 513).
+Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
+Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
+Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
+Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
+Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
+
+11
+
+700
+
+Landes-, Regional- und Ortsplanung
 
 c.
 
@@ -804,34 +848,12 @@ Kantonale Zuständigkeiten
 
 1 Die Kantone ordnen Zuständigkeiten und Verfahren.
 1bis Sie legen für alle Verfahren zur Errichtung, Änderung oder Zweckänderung von
-Bauten und Anlagen Fristen und deren Wirkungen fest.37
-
-34
-35
-36
-37
-
-Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637; BBl 2005 7097).
-Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637; BBl 2005 7097).
-Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637; BBl 2005 7097).
-Eingefügt durch Ziff. I des BG vom 6. Okt. 1995 (AS 1996 965; BBl 1994 III 1075).
-Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042; BBl 1996 III 513).
-
-11
-
-700
-
-Landes-, Regional- und Ortsplanung
-
+Bauten und Anlagen Fristen und deren Wirkungen fest.41
 2 Die zuständige kantonale Behörde entscheidet bei allen Bauvorhaben ausserhalb der
 
 Bauzonen, ob sie zonenkonform sind oder ob für sie eine Ausnahmebewilligung erteilt
-werden kann.38
-Art. 25a39
+werden kann.42
+Art. 25a43
 
 Grundsätze der Koordination
 
@@ -860,7 +882,26 @@ oder gleichzeitige Eröffnung der Verfügungen.
 3 Die Verfügungen dürfen keine Widersprüche enthalten.
 4 Diese Grundsätze sind auf das Nutzungsplanverfahren sinngemäss anwendbar.
 
+41
+
+42
+43
+
+12
+
+Eingefügt durch Ziff. I des BG vom 6. Okt. 1995 (AS 1996 965; BBl 1994 III 1075).
+Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
+(AS 2000 2042; BBl 1996 III 513).
+Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
+(AS 2000 2042; BBl 1996 III 513).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 965; BBl 1994 III 1075).
+
+Raumplanung. BG
+
 Art. 26
+
+700
 
 Genehmigung der Nutzungspläne durch eine kantonale Behörde
 
@@ -882,31 +923,16 @@ Innerhalb der Planungszonen darf nichts unternommen werden, was die Nutzungsplan
 2 Planungszonen dürfen für längstens fünf Jahre bestimmt werden; das kantonale
 
 Recht kann eine Verlängerung vorsehen.
-
-38
-39
-
-12
-
-Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042; BBl 1996 III 513).
-Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 965; BBl 1994 III 1075).
-
-Raumplanung. BG
-
-Art. 27a40
-
-700
+Art. 27a44
 
 Einschränkende Bestimmungen der Kantone zum Bauen ausserhalb
 der Bauzonen
 
 Auf dem Weg der kantonalen Gesetzgebung können einschränkende Bestimmungen
-erlassen werden zu den Artikeln 16a Absatz 2, 24b, 24c Absatz 2 und 24d.
+erlassen werden zu den Artikeln 16a Absatz 2, 24b, 24c und 24d.
 
 3. Titel: Bundesbeiträge
-Art. 2841
+Art. 2845
 Art. 29
 
 Beiträge an Entschädigungen für Schutzmassnahmen
@@ -921,6 +947,22 @@ Der Bund macht die Leistung von Beiträgen an raumwirksame Massnahmen nach
 andern Bundesgesetzen davon abhängig, dass diese den genehmigten Richtplänen
 entsprechen.
 
+44
+
+45
+
+Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2007 3637; BBl 2005 7097).
+Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012
+(AS 2012 5535; BBl 2011 7083 7097).
+Aufgehoben durch Ziff. I des BG vom 13. Dez. 2002, mit Wirkung seit 1. Juni 2003
+(AS 2003 1021; BBl 2002 6965).
+
+13
+
+700
+
+Landes-, Regional- und Ortsplanung
+
 4. Titel: Organisation
 Art. 31
 
@@ -931,7 +973,7 @@ Art. 32
 
 Fachstelle des Bundes
 
-Fachstelle des Bundes ist das Bundesamt für Raumentwicklung42.
+Fachstelle des Bundes ist das Bundesamt für Raumentwicklung46.
 
 5. Titel: Rechtsschutz
 Art. 33
@@ -943,25 +985,9 @@ Kantonales Recht
 
 Nutzungspläne, die sich auf dieses Gesetz und seine kantonalen und eidgenössischen
 Ausführungsbestimmungen stützen.
-
-40
-41
-42
-
-Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637; BBl 2005 7097).
-Aufgehoben durch Ziff. I des BG vom 13. Dez. 2002 (AS 2003 1021; BBl 2002 6965).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 17. Mai 2000.
-
-13
-
-700
-
-Landes-, Regional- und Ortsplanung
-
 3 Es gewährleistet
 
-a.43 die Legitimation mindestens im gleichen Umfang wie für die Beschwerde in
+a.47 die Legitimation mindestens im gleichen Umfang wie für die Beschwerde in
 öffentlich-rechtlichen Angelegenheiten an das Bundesgericht;
 b.
 
@@ -969,8 +995,8 @@ die volle Überprüfung durch wenigstens eine Beschwerdebehörde.
 
 4 Für die Anfechtung von Verfügungen kantonaler Behörden, auf welche Artikel 25a
 
-Absatz 1 Anwendung findet, sind einheitliche Rechtsmittelinstanzen vorzusehen.44
-Art. 3445
+Absatz 1 Anwendung findet, sind einheitliche Rechtsmittelinstanzen vorzusehen.48
+Art. 3449
 
 Bundesrecht
 
@@ -980,6 +1006,15 @@ die Bundesrechtspflege.
 2 Kantone und Gemeinden sind zur Beschwerde berechtigt gegen Entscheide letzter
 
 kantonaler Instanzen über:
+
+46
+47
+48
+49
+50
+
+14
+
 a.
 
 Entschädigungen als Folge von Eigentumsbeschränkungen (Art. 5);
@@ -990,39 +1025,9 @@ die Zonenkonformität von Bauten und Anlagen ausserhalb der Bauzonen;
 
 c.
 
-Bewilligungen im Sinne der Artikel 24–24d und 37a.46
+Bewilligungen im Sinne der Artikel 24–24d und 37a.50
 
-6. Titel: Schlussbestimmungen
-Art. 35
-
-Fristen für Nutzungspläne47
-
-1 Die Kantone sorgen dafür, dass
-
-a.
-
-…48
-
-b.
-
-die Nutzungspläne rechtzeitig erstellt werden, spätestens jedoch acht Jahre
-nach Inkrafttreten dieses Gesetzes vorliegen.
-
-2 …49
-3 Nutzungspläne, die beim Inkrafttreten dieses Gesetzes gültig sind, bleiben nach
-
-kantonalem Recht in Kraft bis zur Genehmigung durch die zuständige Behörde.50
-43
-44
-45
-46
-47
-48
-49
-50
-
-14
-
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 17. Mai 2000.
 Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997
@@ -1031,27 +1036,39 @@ Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 200
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
 (AS 2007 3637; BBl 2005 7097).
-Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 
 Raumplanung. BG
 
-Art. 36
-
 700
+
+6. Titel: Schlussbestimmungen
+Art. 35
+
+Fristen für Nutzungspläne51
+
+1 Die Kantone sorgen dafür, dass
+
+a.
+
+…52
+
+b.
+
+die Nutzungspläne rechtzeitig erstellt werden, spätestens jedoch acht Jahre
+nach Inkrafttreten dieses Gesetzes vorliegen.
+
+2 …53
+3 Nutzungspläne, die beim Inkrafttreten dieses Gesetzes gültig sind, bleiben nach
+
+kantonalem Recht in Kraft bis zur Genehmigung durch die zuständige Behörde.54
+Art. 36
 
 Einführende Massnahmen der Kantone
 
 1 Die Kantone erlassen die für die Anwendung dieses Gesetzes nötigen Vorschriften.
 2 Solange das kantonale Recht keine anderen Behörden bezeichnet, sind die Kantons-
 
-regierungen ermächtigt, vorläufige Regelungen zu treffen, insbesondere Planungszonen (Art. 27) zu bestimmen und einschränkende Bestimmungen zum Bauen ausserhalb der Bauzonen (Art. 27a) zu erlassen.51
+regierungen ermächtigt, vorläufige Regelungen zu treffen, insbesondere Planungszonen (Art. 27) zu bestimmen und einschränkende Bestimmungen zum Bauen ausserhalb der Bauzonen (Art. 27a) zu erlassen.55
 3 Solange keine Bauzonen bestehen und das kantonale Recht nichts anderes vorsieht,
 
 gilt das weitgehend überbaute Gebiet als vorläufige Bauzone.
@@ -1069,36 +1086,23 @@ könnte.
 2 Sobald Nutzungspläne vorliegen, hebt der Bundesrat vorübergehende Nutzungs-
 
 zonen auf.
-Art. 37a52
-
-Zonenfremde gewerbliche Bauten und Anlagen ausserhalb
-von Bauzonen
-
-Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich
-genutzter Bauten und Anlagen zulässig sind, die vor dem 1. Januar 1980 erstellt wurden oder seither als Folge von Änderungen der Nutzungspläne zonenwidrig geworden
-sind.
-Art. 3853
-Art. 39
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Januar 198054
 
 51
 52
 53
 54
+55
 
-Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637; BBl 2005 7097).
-Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042; BBl 1996 III 513).
+Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-BRB vom 14. Nov. 1979 (AS 1979 1582)
+Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
 
 15
 
@@ -1106,7 +1110,25 @@ BRB vom 14. Nov. 1979 (AS 1979 1582)
 
 Landes-, Regional- und Ortsplanung
 
-Übergangsbestimmungen zur Änderung vom 17. Dezember 201055
+Art. 37a56
+
+Zonenfremde gewerbliche Bauten und Anlagen ausserhalb
+von Bauzonen
+
+Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich
+genutzter Bauten und Anlagen zulässig sind, die vor dem 1. Januar 1980 erstellt wurden oder seither als Folge von Änderungen der Nutzungspläne zonenwidrig geworden
+sind.
+Art. 3857
+Art. 39
+
+Referendum und Inkrafttreten
+
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Januar 198058
+
+Übergangsbestimmungen zur Änderung vom 17. Dezember 201059
 1 Die betroffenen Kantone passen ihre Richtpläne innerhalb einer Frist von drei Jahren
 
 nach dem Inkrafttreten dieser Änderung an deren Anforderungen an und sorgen dafür,
@@ -1118,8 +1140,16 @@ Lenkungsabgaben.
 
 bis die Kantone und Gemeinden die nötigen Vorkehrungen getroffen haben.
 
-55
+56
+57
+58
+59
 
 16
 
+Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
+(AS 2000 2042; BBl 1996 III 513).
+Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+BRB vom 14. Nov. 1979
 AS 2011 2913; BBl 2007 5765
