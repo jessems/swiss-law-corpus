@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Verordnung vom 4. März 2011 über die Personensicherheitsprüfungen (PSPV)"
 short: "PSPV"
 lang: "de"
-version: "2012-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20120716/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20120716-de-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20121101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 120.4
 
 (PSPV)
-vom 4. März 2011 (Stand am 16. Juli 2012)
+vom 4. März 2011 (Stand am 1. November 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 19 Absätze 1, 3 und 4, 21 Absätze 1, 4 und 5 sowie 30 des
@@ -45,7 +45,8 @@ der Informationsschutzverordnung vom 4. Juli 20073;
 
 b.
 
-GEHEIM klassifizierte Informationen: Informationen nach Artikel 5 der Informationsschutzverordnung vom 4. Juli 2007;
+GEHEIM klassifizierte Informationen: Informationen nach Artikel 5 der
+Informationsschutzverordnung vom 4. Juli 2007;
 
 c.
 
@@ -173,8 +174,8 @@ Dritte
 Dritte werden einer Personensicherheitsprüfung unterzogen, wenn sie:
 a.
 
-im Rahmen eines Vertrags oder als Mitarbeiterin oder Mitarbeiter eines vertraglich verpflichteten Unternehmens oder einer solchen Organisation an einem klassifizierten Projekt im Bereich der inneren oder äusseren Sicherheit
-mitwirken und dabei Zugang erhalten zu:
+im Rahmen eines Vertrags oder als Mitarbeiterin oder Mitarbeiter eines vertraglich verpflichteten Unternehmens oder einer solchen Organisation an
+einem klassifizierten Projekt im Bereich der inneren oder äusseren Sicherheit mitwirken und dabei Zugang erhalten zu:
 1. VERTRAULICH oder GEHEIM klassifizierten Informationen oder
 ebenso klassifiziertem Material,
 2. Schutzzone 2 oder 3 einer militärischen Anlage;
@@ -337,15 +338,18 @@ klassifizierten Informationen oder ebenso klassifiziertem Material erhalten;
 
 f.
 
-bei Personen, die an Aufgaben nach dem BWIS oder an justiziellen oder polizeilichen Aufgaben mit Relevanz für die innere oder äussere Sicherheit
+bei Personen, die an Aufgaben nach dem BWIS oder an justiziellen oder
+polizeilichen Aufgaben mit Relevanz für die innere oder äussere Sicherheit
 mitwirken und dabei regelmässig Zugang zu besonders schützenswerten
-Personendaten haben, deren Bekanntgabe die Persönlichkeitsrechte der Betroffenen schwerwiegend beeinträchtigen kann;
+Personendaten haben, deren Bekanntgabe die Persönlichkeitsrechte der
+Betroffenen schwerwiegend beeinträchtigen kann;
 
 g.
 
 anlässlich der Rekrutierung bei Stellungspflichtigen, die vorgesehen sind für
 Funktionen mit Zugang zu:
-1. GEHEIM klassifizierten Informationen oder ebenso klassifiziertem Material,
+1. GEHEIM klassifizierten Informationen oder ebenso klassifiziertem
+Material,
 2. Schutzzone 3 einer militärischen Anlage.
 
 Fassung gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
@@ -437,9 +441,11 @@ Personensicherheitsprüfungen
 3.
 
 die Mitglieder der ausserparlamentarischen Kommissionen; treffen auf
-die Mitglieder ausserparlamentarischer Kommissionen jedoch die Kriterien nach Absatz 1 Buchstabe a oder b zu, so wird die erweiterte Sicherheitsprüfung mit Befragung dennoch von der Fachstelle PSP BK
+die Mitglieder ausserparlamentarischer Kommissionen jedoch die Kriterien nach Absatz 1 Buchstabe a oder b zu, so wird die erweiterte
+Sicherheitsprüfung mit Befragung dennoch von der Fachstelle PSP BK
 durchgeführt;
-4.15 die Präsidentinnen und Präsidenten, Richterinnen und Richter sowie Ersatzrichterinnen und Ersatzrichter der Militär- und Militärappellationsgerichte;
+4.15 die Präsidentinnen und Präsidenten, Richterinnen und Richter sowie
+Ersatzrichterinnen und Ersatzrichter der Militär- und Militärappellationsgerichte;
 b.
 
 der Informations- und Objektsicherheit des VBS angehören;
@@ -490,7 +496,8 @@ a.
 
 15
 
-für Bedienstete des Bundes: die mit der Vorbereitung der Anstellung betraute oder die für die Aufgabenübertragung zuständige Stelle;
+für Bedienstete des Bundes: die mit der Vorbereitung der Anstellung
+betraute oder die für die Aufgabenübertragung zuständige Stelle;
 Eingefügt durch Ziff. I der V vom 9. März 2012, in Kraft seit 1. April 2012
 (AS 2012 1153).
 
@@ -579,10 +586,13 @@ Art. 17
 
 Abbruch
 
-1 Zieht die zu prüfende Person im Laufe der Personensicherheitsprüfung ihre Be-
+1 Zieht
 
-werbung zurück oder kommt sie aus einem anderen Grund nicht mehr für die Funktion, die Aufgabe oder den Auftrag in Frage, so informiert die ersuchende Stelle die
-zuständige Prüfbehörde schriftlich.
+die zu prüfende Person im Laufe der Personensicherheitsprüfung ihre
+Bewerbung zurück oder kommt sie aus einem anderen Grund nicht mehr für die
+Funktion, die Aufgabe oder den Auftrag in Frage, so informiert die ersuchende
+Stelle die zuständige Prüfbehörde schriftlich.
+
 2 Die Prüfbehörde stellt darauf die Personensicherheitsprüfung ein und vernichtet die
 
 bereits vorhandenen Daten und Akten.
@@ -637,7 +647,8 @@ Datenerhebung
 
 1 Die Fachstelle PSP VBS hat zur Erfüllung ihrer Aufgaben über ein Abrufverfahren
 
-direkten Zugriff auf die nachfolgend genannten Register und Datenbanken im Umfang der entsprechenden Registerverordnungen:
+direkten Zugriff auf die nachfolgend genannten Register und Datenbanken im
+Umfang der entsprechenden Registerverordnungen:
 a.
 
 das automatisierte Strafregister nach der VOSTRA-Verordnung vom
@@ -677,8 +688,10 @@ verfügt, beziehen.
 5 Kann eine Personensicherheitsprüfung nach Artikel 10 für das im Ausland nach
 
 lokalem Recht angestellte Personal des EDA nicht durchgeführt werden, weil die
-Fachstelle PSP VBS aufgrund fehlender Informationsschutzabkommen oder Abkommen über die polizeiliche Zusammenarbeit keine Daten beziehen kann, entscheidet das EDA im Einzelfall über die Gewährung von regelmässigem Zugang zu
-vertraulich klassifizierten Informationen.
+Fachstelle PSP VBS aufgrund fehlender Informationsschutzabkommen oder
+Abkommen über die polizeiliche Zusammenarbeit keine Daten beziehen kann,
+entscheidet das EDA im Einzelfall über die Gewährung von regelmässigem Zugang
+zu vertraulich klassifizierten Informationen.
 Art. 20
 
 Information vor Abschluss der Personensicherheitsprüfung
@@ -733,10 +746,11 @@ Feststellungserklärung: Für die Beurteilung sind zu wenig Daten vorhanden.
 
 2 Die Prüfbehörde eröffnet Verfügungen nach Absatz 1 Buchstabe a schriftlich der
 
-betroffenen Person und der ersuchenden Stelle zuhanden der entscheidenden Instanz.
-3 Sie eröffnet Verfügungen nach Absatz 1 Buchstaben b–d schriftlich der betroffe-
+betroffenen Person und der ersuchenden Stelle zuhanden der entscheidenden
+Instanz.
+3 Sie eröffnet Verfügungen nach Absatz 1 Buchstaben b–d schriftlich der betrof-
 
-nen Person und der entscheidenden Instanz.
+fenen Person und der entscheidenden Instanz.
 4 Sie eröffnet Verfügungen nach Absatz 1 Buchstaben b–d, die Dritte betreffen,
 
 zusätzlich schriftlich der Arbeitgeberin oder dem Arbeitgeber sowie allfälligen
@@ -961,14 +975,17 @@ Pressesprecher/innen
 Bundesratsweibel/innen
 Bundesratschauffeusen/-chauffeure
 Mitglieder der Stäbe für ausserordentliche Lagen
-Mitglieder der Lenkungsgruppe Sicherheit und deren ständige Stellvertreter/innen
+Mitglieder der Kerngruppe Sicherheit
+Mitglieder der unabhängigen Kontrollinstanz für die Funkaufklärung sowie ihres
+Sekretariats
 Direktorinnen/Direktoren von Gruppen und Ämtern sowie deren Stellvertreter/innen
 Risikomanager/innen der Departemente und der Bundeskanzlei
 
 26
 
-Bereinigt gemäss Ziff. II der V vom 9. März 2012, in Kraft seit 1. April 2012
-(AS 2012 1153).
+Bereinigt gemäss Ziff. II der V vom 9. März 2012 (AS 2012 1153) und Art. 15 Ziff. 1 der
+V vom 17. Okt. 2012 über die elektronische Kriegführung und die Funkaufklärung, in
+Kraft seit 1. Nov. 2012 (AS 2012 5527).
 
 15
 

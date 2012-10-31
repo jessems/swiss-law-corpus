@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes (OCSP)"
 short: "OCSP"
 lang: "fr"
-version: "2012-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20120716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20120716-fr-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20121101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20121101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contrôles de sécurité relatifs aux personnes
 120.4
 
 (OCSP)
-du 4 mars 2011 (Etat le 16 juillet 2012)
+du 4 mars 2011 (Etat le 1er novembre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 1, 3 et 4, 21, al. 1, 4 et 5, et 30, de la loi fédérale du 21 mars 1997
@@ -143,7 +143,7 @@ b.
 les membres de la protection civile qui ont accès à des informations ou à du
 matériel classifiés CONFIDENTIEL ou SECRET ou à la zone de protection 2 ou 3 d’une installation militaire.
 
-Abrogé par le ch. I de l’O du 15 juin 2012, avec effet au 16 juillet 2012 (RO 2012 3765).
+Abrogé par le ch. I de l’O du 15 juin 2012, avec effet au 16 juil. 2012 (RO 2012 3765).
 Nouvelle teneur selon le ch. I du l’O du 9 mars 2012, en vigueur depuis le 1er avril 2012
 (RO 2012 1153).
 
@@ -661,7 +661,7 @@ moment où elle est entamée.
 
 18
 
-Nouvelle teneur selon le ch. I du l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012
+Nouvelle teneur selon le ch. I du l’O du 15 juin 2012, en vigueur depuis le 16 juil. 2012
 (RO 2012 3765).
 
 9
@@ -1036,14 +1036,17 @@ Porte-parole
 Huissiers du Conseil fédéral
 Chauffeurs du Conseil fédéral
 Membres des états-majors chargés des situations extraordinaires
-Membres de l’Organe de direction pour la sécurité et leurs suppléants permanents
+Membres du Groupe Sécurité
+Membres de l’autorité de contrôle indépendante pour l’exploration radio et son
+secrétariat
 Directeurs de groupement ou d’office et leurs suppléants
 Gestionnaires des risques des départements et de la Chancellerie fédérale
 
 27
 
-Mise à jour selon le ch. II du l’O du 9 mars 2012, en vigueur depuis le 1er avril 2012
-(RO 2012 1153).
+Mise à jour selon le ch. II du l’O du 9 mars 2012 (RO 2012 1153) et l’art. 15 ch. 1 de l’O
+du 17 oct. 2012 sur la guerrre électronique et l’exploration radio, en vigueur depuis
+le 1er nov. 2012 (RO 2012 5527).
 
 15
 
@@ -1195,9 +1198,7 @@ toutes
 Droit, inspectorat et services
 spéciaux:
 – Aff. jur.
-– Insp. fin.
 
-toutes
 toutes
 17
 
@@ -1209,9 +1210,11 @@ Unité administrative
 
 Fonctions
 
+– Insp. fin.
 – Services spéciaux
 – Informatique
 
+toutes
 Chargé des relations publiques DFJP
 toutes
 
@@ -1285,10 +1288,6 @@ Section Exploitation et sécurité
 
 toutes
 
-Section Affaires juridiques
-
-toutes
-
 18
 
 Contrôles de sécurité relatifs aux personnes
@@ -1296,6 +1295,10 @@ Contrôles de sécurité relatifs aux personnes
 Unité administrative
 
 Fonctions
+
+Section Affaires juridiques
+
+toutes
 
 Section Europe
 
@@ -1371,11 +1374,6 @@ Personnel DDPS
 Chef et suppl.
 Chef
 
-toutes
-toutes
-toutes
-toutes
-
 Informatique DDPS
 
 toutes
@@ -1393,18 +1391,22 @@ Centre de dommages DDPS
 
 Chef et suppl.
 
-Services SG
+toutes
+toutes
+toutes
+toutes
 
 19
 
 120.4
 
-Sécurité de la Confédération
-
 Unité administrative
+
+Sécurité de la Confédération
 
 Fonctions
 
+Services SG
 – Gestion des affaires
 
 toutes
@@ -1494,18 +1496,18 @@ Chef Instruction et suppl.
 Collaborateurs ayant accès à des informations et
 du matériel à partir de l’échelon de classification
 CONFIDENTIEL ou à des installations militaires
-des zones protégées 2 ou plus
 
 20
 
 Contrôles de sécurité relatifs aux personnes
 
-120.4
-
 Unité administrative
+
+120.4
 
 Fonctions
 
+des zones protégées 2 ou plus
 Infrastructure
 
 Chef Infrastructure et suppl.
@@ -1565,11 +1567,6 @@ Assistant de direction
 Responsable Servicecenter
 Responsable du courrier et de l’enregistrement
 
-Administration fédérale
-des finances
-
-toutes, à l’exception des fonctions assumées par
-les collaborateurs de la Centrale de compensation
 21
 
 120.4
@@ -1579,6 +1576,12 @@ Sécurité de la Confédération
 Unité administrative
 
 Fonctions
+
+Administration fédérale
+des finances
+
+toutes, à l’exception des fonctions assumées par
+les collaborateurs de la Centrale de compensation
 
 Administration fédérale
 des contributions
@@ -1626,19 +1629,20 @@ Office fédéral de l’informatique toutes
 et de la télécommunication
 Office fédéral des constructions toutes
 et de la logistique
-Contrôle fédéral des finances
 
 22
-
-toutes
 
 Contrôles de sécurité relatifs aux personnes
 
 Unité administrative
 
-120.4
-
 Fonctions
+
+Contrôle fédéral des finances
+
+toutes
+
+120.4
 
 Autorité fédérale de surveillan- Président du conseil d’administration
 ce des marchés financiers
