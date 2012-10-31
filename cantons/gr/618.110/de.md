@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.110"
 title: "Verordnung zum Einführungsgesetz zur Ausländer- und Asylgesetzgebung"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/51890/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/51891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9804"
 format: "pdf"
 ---
@@ -19,22 +19,21 @@ I.
 
 Zuständigkeiten
 
-Art. 1
-Das Amt für Polizeiwesen und Zivilrecht Graubünden (Amt) ist die zu- Amt für Polizeiesen und
-ständige Dienststelle im Sinne des Einführungsgesetzes zur Ausländer- w
+Art. 1 2)
+Das Amt für Migration und Zivilrecht Graubünden (Amt) ist die zustän- Amt für
+und
+dige Dienststelle im Sinne des Einführungsgesetzes zur Ausländer- und Migration
 Zivilrecht
-2) und dessen Gesetzgebung, sofern
-und Asylgesetzgebung des Bundes
-1. Grundsatz
-die Aufgaben nicht ausdrücklich einer anderen Dienststelle zugewiesen
-werden.
+4)
+Asylgesetzgebung des Bundes und dessen Gesetzgebung, sofern die 1. Grundsatz 3)
+Aufgaben nicht ausdrücklich einer anderen Dienststelle zugewiesen werden.
 Art. 2
 1
 Das Amt ist die kantonale Ansprechstelle für Integrations- und Rassis- 2. Ansprechstelle
 für Integrationsmusfragen gegenüber dem Bund, den Kantonen und den Gemeinden.
 und Rassismus2
-Es setzt die Informationspflicht gegenüber dem zuständigen Bundes- fragen
-amt um.
+Es setzt die Informationspflicht gegenüber dem zuständigen Bundesamt fragen
+um.
 Art. 3
 1
 3. Fachstelle
@@ -46,27 +45,33 @@ c) die kantonalen Behörden und die Gemeinden bei der Umsetzung ihrer Integratio
 2
 Die Fachstelle ist Anlaufstelle für Integrationsfragen von Migrantinnen
 und Migranten, kantonalen und kommunalen Behörden, im Integrationsbereich tätigen Institutionen sowie Dritten.
-Art. 4
-Das Amt führt eine Rückkehrberatungsstelle, welche
-a) die Rückkehrberatung durchführt;
-b) die finanzielle Rückkehrhilfe des Kantons ausrichtet;
-c) Antrag um finanzielle Rückkehrhilfe des Bundes stellt.
-
-4. Rückkehrberatungsstelle
 
 1) BR 110.100
-2) BR 618.100
+2) Fassung gemäss Teilrevision der Regierungs- und Verwaltungsorganisations-
 
-1.07.2010
+verordnung, BR 170.310; am 1. November 2012 in Kraft getreten.
+3) Fassung gemäss Teilrevision der Regierungs- und Verwaltungsorganisations-
+
+verordnung, BR 170.310; am 1. November 2012 in Kraft getreten.
+4) BR 618.100
+
+01.11.2012
 
 1
 
 618.110
 
+4. Rückkehrberatungsstelle
+
 Arbeitsmarktbehörde
 
 Verordnung zum EGzAAG
 
+Art. 4
+Das Amt führt eine Rückkehrberatungsstelle, welche
+a) die Rückkehrberatung durchführt;
+b) die finanzielle Rückkehrhilfe des Kantons ausrichtet;
+c) Antrag um finanzielle Rückkehrhilfe des Bundes stellt.
 Art. 5
 1
 Das Kantonale Amt für Industrie, Gewerbe und Arbeit ist die zuständige
@@ -86,8 +91,11 @@ Inland
 Personen im
 Ausland
 
-Verfahren um Erteilung von Bewilligungen zum
-Aufenthalt
+Arbeitsmarktliche
+Überprüfung
+
+Anmeldung und
+Inkasso
 
 Art. 6
 1
@@ -104,12 +112,7 @@ Familiennachzugsgesuche sind bei der Wohnortsgemeinde der gesuchstellenden Perso
 1
 
 Art. 8
-Arbeitsmarktliche Das Amt leitet Gesuche, bei denen eine arbeitsmarktliche Prüfung notÜberprüfung
-wendig ist, der Arbeitsmarktbehörde weiter.
-
-Anmeldung und
-Inkasso
-
+Das Amt leitet Gesuche, bei denen eine arbeitsmarktliche Prüfung notwendig ist, der Arbeitsmarktbehörde weiter.
 Art. 9
 1
 Die Gemeinden überprüfen bei der Anmeldung die Identität der ausländischen Person.
@@ -123,37 +126,40 @@ Rückforderung
 
 2
 
+Verfahren um Erteilung von Bewilligungen zum
+Aufenthalt
+
 Pflichten im Ausländerbereich
 
 Art. 10
 1
 Als Kosten der öffentlichen Hand gemäss Artikel 7 des Gesetzes gelten
-sämtliche Aufwendungen von kantonalen und kommunalen Behörden sowie privatrechtlichen Institutionen und juristischen Personen, die in Ausübung einer öffentlichrechtlichen Aufgabe entstanden sind.
-2
-Privatrechtliche Kosten, die nicht auf einem gesetzlichen Auftrag beruhen, können nicht eingefordert werden.
+sämtliche Aufwendungen von kantonalen und kommunalen Behörden so-
 
-1.07.2010
+01.11.2012
 
 Verordnung zum EGzAAG
 
 618.110
 
+wie privatrechtlichen Institutionen und juristischen Personen, die in Ausübung einer öffentlichrechtlichen Aufgabe entstanden sind.
+2
+Privatrechtliche Kosten, die nicht auf einem gesetzlichen Auftrag beruhen, können nicht eingefordert werden.
 Art. 11
 1
-Gläubiger können beim Amt das Inkasso von Forderungen beantragen. 2. Inkasso
+2. Inkasso
+Gläubiger können beim Amt das Inkasso von Forderungen beantragen.
 2
 Eine Auszahlung an die Gläubiger erfolgt erst nach Eingang des verfügten Forderungsbetrages.
 Art. 12
 Die Arbeitgeber sind verpflichtet, auf Begehren hin Einsicht in die Ar- Akteneinsicht
-d Auskunftsbeitsverträge und die Lohnbuchhaltung von ausländischen Personen zu un
+Auskunftsbeitsverträge und die Lohnbuchhaltung von ausländischen Personen zu und
 pflicht
 gewähren und auf Anfrage hin Auskünfte zu erteilen.
 1. Arbeitgeber
 Art. 13
-Die zuständigen Sozialbehörden haben bei einem Verfahren um Ertei- 2. Sozialbehörden
-lung, Verlängerung oder Widerruf einer Bewilligung zum Aufenthalt
-vollständige Akteneinsicht zu gewähren und nachgesuchte Auskünfte zu
-erteilen.
+Die zuständigen Sozialbehörden haben bei einem Verfahren um Erteilung, 2. Sozialbehörden
+Verlängerung oder Widerruf einer Bewilligung zum Aufenthalt vollständige Akteneinsicht zu gewähren und nachgesuchte Auskünfte zu erteilen.
 Art. 14
 1
 Die Gemeinden melden dem Amt die Aufhebung der Lebensgemein- Meldepflicht
@@ -172,36 +178,28 @@ AUFGABEN DES KANTONS UND DER GEMEINDEN
 Art. 15
 1
 Die Regierung setzt zur Bestimmung der strategischen Ausrichtung der Steuerung
-Integrationskantonalen Integrationsförderung unter dem Vorsitz des Amtes eine 1.
+Integrationskantonalen Integrationsförderung unter dem Vorsitz des Amtes eine Integ- 1.
 kommission
-Integrationskommission ein.
+rationskommission ein.
 2
 Diese setzt sich zusammen aus Vertreterinnen und Vertretern von Dienststellen, die in ihrem Aufgabenbereich von Migrationsfragen betroffen
 sind, Vertreterinnen und Vertretern von Gemeinden sowie anderen im
 Integrationsbereich tätigen Institutionen.
 3
 ... 1)
-Art. 16
-1
-Die Integrationskommission erstellt zuhanden der Regierung ein 2. IntegrationsIntegrationskonzept für die ständige ausländische Wohnbevölkerung. Sie konzept
 
 1) Aufgehoben
 
 gemäss RB vom 23. März 2010; am 1. April 2010 in Kraft
 
 getreten.
-1.07.2010
+01.11.2012
 
 3
 
 618.110
 
-Verordnung zum EGzAAG
-berücksichtigt dabei die strategische Ausrichtung des Bundes sowie die
-kantonalen Besonderheiten und Bedürfnisse.
-2
-Sie überprüft die kantonale Integrationsstrategie regelmässig in Bezug
-auf die bestehenden Bedürfnisse, die Machbarkeit und Zielerreichung.
+2. Integrationskonzept
 
 Koordination
 1. Primäre Integrationsförderung
@@ -212,6 +210,20 @@ Integrationsförderung
 Information
 1. Allgemeines
 
+2. Öffentlichkeitsarbeit
+
+3. Informationsaustausch
+
+4
+
+Verordnung zum EGzAAG
+
+Art. 16
+1
+Die Integrationskommission erstellt zuhanden der Regierung ein Integrationskonzept für die ständige ausländische Wohnbevölkerung. Sie berücksichtigt dabei die strategische Ausrichtung des Bundes sowie die kantonalen Besonderheiten und Bedürfnisse.
+2
+Sie überprüft die kantonale Integrationsstrategie regelmässig in Bezug
+auf die bestehenden Bedürfnisse, die Machbarkeit und Zielerreichung.
 Art. 17
 1
 Die zuständigen kantonalen Behörden und Gemeinden sorgen im Rahmen der Regelstrukturen, insbesondere in den Bereichen Bildung, Arbeit
@@ -233,37 +245,27 @@ Das Amt informiert die Bevölkerung über die Migrationspolitik, die
 besondere Situation der Ausländerinnen und Ausländer, die Integrationsziele und die kantonale Integrationspolitik.
 2
 Kantonale Behörden und Gemeinden sind verpflichtet, dem Amt die dafür erforderlichen Auskünfte zu erteilen.
-
-2. Öffentlichkeitsarbeit
-
 1
-
-3. Informationsaustausch
-
-1
-
-Zusammenarbeit
-
-1
-
-4
 
 Art. 21
+1
 Das Amt organisiert bei Bedarf Fachkonferenzen zwecks Informationsund Erfahrungsaustausch.
 2
 Kantonale Behörden und Gemeinden können bei fachspezifischen Ausund Weiterbildungsveranstaltungen das Amt um Unterstützung ersuchen.
-Art. 22
-Das Amt arbeitet mit den Gemeinden sowie den eidgenössischen und
-kantonalen Behörden zusammen, die gleichartige Aufgaben wahrnehmen
-oder die in ihrem Aufgabenbereich von Migrationsfragen betroffen sind.
-2
-Das Amt kann für die Umsetzung der ihm zugewiesenen Integrationsaufgaben Arbeitsgruppen einsetzen.
-1.07.2010
+
+01.11.2012
 
 Verordnung zum EGzAAG
 
 618.110
 
+Art. 22
+1
+Das Amt arbeitet mit den Gemeinden sowie den eidgenössischen und Zusammenarbeit
+kantonalen Behörden zusammen, die gleichartige Aufgaben wahrnehmen
+oder die in ihrem Aufgabenbereich von Migrationsfragen betroffen sind.
+2
+Das Amt kann für die Umsetzung der ihm zugewiesenen Integrationsaufgaben Arbeitsgruppen einsetzen.
 Art. 23
 1
 Das Amt kann Integrationsvereinbarungen gemäss dem Bundesgesetz Integrationsvereinbarungen
@@ -285,33 +287,34 @@ Art. 24
 Die kantonalen Behörden und die Gemeinden fördern die Integration Förderung
 Primäre Inteüber die Regelstrukturen, insbesondere in den Bereichen Bildung, Arbeit 1.
 grationsförderung
-und soziale Sicherheit. Sie stellen Angebote bereit, um allen Anspruchsberechtigten ungeachtet ihrer Herkunft chancengleichen Zugang zum
-gesellschaftlichen, wirtschaftlichen und kulturellen Leben zu ermöglichen.
+und soziale Sicherheit. Sie stellen Angebote bereit, um allen Anspruchsberechtigten ungeachtet ihrer Herkunft chancengleichen Zugang zum gesellschaftlichen, wirtschaftlichen und kulturellen Leben zu ermöglichen.
 2
 Gemeinden, welche die erforderlichen Integrationsmassnahmen zur
 sprachlichen Förderung von Kindern und Jugendlichen im Rahmen der
 Regelstrukturen der Grundschule nicht gemäss den Richtlinien des Erziehungs-, Kultur- und Umweltschutzdepartements bereitgestellt haben, können vom Amt für Berufsbildung zur Übernahme der Kosten von Sprachkursen im Hinblick auf die berufliche Integration verpflichtet werden.
 Art. 25
 1
-An Integrationsprojekte oder -massnahmen, die keiner Strukturfinan- 2. Subsidiäre
-Integrationszierung zugänglich sind, können finanzielle Beiträge gewährt werden.
+An Integrationsprojekte oder -massnahmen, die keiner Strukturfinanzie- 2. Subsidiäre
+Integrationsrung zugänglich sind, können finanzielle Beiträge gewährt werden.
 förderung
 2
-Im Sinne einer Anschubfinanzierung können zeitlich befristet finanzielle Beiträge an Integrationsmassnahmen gewährt werden, sofern die
-Regelstrukturen den spezifischen Bedürfnissen nicht genügend Rechnung
-tragen. Bei ausgewiesenem Bedarf sind die erforderlichen Kosten für solche Integrationsmassnahmen spätestens nach fünf Jahren von den Regelstrukturen zu übernehmen.
-3
-Können die Kantons- und Gemeindebeiträge im laufenden Geschäftsjahr
-nicht vollumfänglich eingesetzt werden, sind Reserven für die spätere
-zweckbestimmte Verwendung zu bilden.
+Im Sinne einer Anschubfinanzierung können zeitlich befristet finanzielle
+Beiträge an Integrationsmassnahmen gewährt werden, sofern die Regelstrukturen den spezifischen Bedürfnissen nicht genügend Rechnung tragen. Bei ausgewiesenem Bedarf sind die erforderlichen Kosten für solche
 
 1) SR 142.20
 
-1.07.2010
+01.11.2012
 
 5
 
 618.110
+
+Verordnung zum EGzAAG
+Integrationsmassnahmen spätestens nach fünf Jahren von den Regelstrukturen zu übernehmen.
+3
+Können die Kantons- und Gemeindebeiträge im laufenden Geschäftsjahr
+nicht vollumfänglich eingesetzt werden, sind Reserven für die spätere
+zweckbestimmte Verwendung zu bilden.
 
 Finanzielle
 Beiträge
@@ -319,7 +322,11 @@ Beiträge
 
 2. Förderungsbereiche
 
-Verordnung zum EGzAAG
+3. Zusicherungsund Auszahlungskompetenzen
+
+4. Verfahren
+
+6
 
 Art. 26
 1
@@ -353,29 +360,22 @@ Beiträgen richtet sich nach Artikel 51 Finanzverordnung.
 3
 Bei einmaligen oder wiederkehrenden finanziellen Beiträgen über
 30 000 Franken bedarf es einer Leistungsvereinbarung. Bei tieferen finanziellen Beiträgen können nach Ermessen des Amtes Leistungsvereinbarungen abgeschlossen werden.
-
-3. Zusicherungsund Auszahlungskompetenzen
-
 1
-
-4. Verfahren
-
-1
-
-6
 
 Art. 29
+1
 Gesuche um finanzielle Beiträge für Integrationsprojekte oder -massnahmen sind gemäss den Vorgaben beim Amt einzureichen.
-2
-Das Amt entscheidet im Rahmen seiner Ausgabenkompetenz über die finanzielle Unterstützung einzelner Integrationsprojekte oder -massnahmen.
-3
-Projekteingaben, welche die Ausgabenkompetenz des Amtes übersteigen, werden dem Departement zur Genehmigung unterbreitet.
 
-1.07.2010
+01.11.2012
 
 Verordnung zum EGzAAG
 
 618.110
+
+2
+Das Amt entscheidet im Rahmen seiner Ausgabenkompetenz über die finanzielle Unterstützung einzelner Integrationsprojekte oder -massnahmen.
+3
+Projekteingaben, welche die Ausgabenkompetenz des Amtes übersteigen, werden dem Departement zur Genehmigung unterbreitet.
 
 Art. 30
 1
@@ -390,9 +390,9 @@ Das Amt überprüft die Integrationsprojekte oder
 Bei Nichterfüllen der Vorgaben können Kürzungen der bewilligten finanziellen Mittel vorgenommen werden.
 Art. 31
 1
-Finanzielle Beiträge bis 5 000 Franken werden im Zeitpunkt der Ge- 6. Modalitäten
+Finanzielle Beiträge bis 5 000 Franken werden im Zeitpunkt der Gewäh- 6. Modalitäten
 der Auszahlung
-währung ausbezahlt.
+rung ausbezahlt.
 2
 Einmalige finanzielle Beiträge über 5 000 Franken werden grundsätzlich
 wie folgt ausbezahlt:
@@ -414,23 +414,23 @@ ein.
 Für die Bestimmung der Einwohnerzahl ist die jährliche Statistik der
 ständigen Wohnbevölkerung per 31. Dezember des Bundesamtes für Statistik massgeblich.
 
-3.
-
-INTEGRATIONSFÖRDERUNG VON VORLÄUFIG
-AUFGENOMMENEN PERSONEN UND
-FLÜCHTLINGEN
-
-Art. 33
-1
-Das Amt hat die Integrationspauschale gemäss dem von der Regierung Integrationspauschale
-
-1.07.2010
+01.11.2012
 
 7
 
 618.110
 
 Verordnung zum EGzAAG
+
+3.
+
+Integrationspauschale
+
+Kooperation
+
+Art. 33
+1
+Das Amt hat die Integrationspauschale gemäss dem von der Regierung
 erlassenen Integrationskonzept für anerkannte Flüchtlinge und vorläufig
 aufgenommene Personen zweckgebunden zu verwenden.
 2
@@ -442,9 +442,6 @@ Das Amt überprüft die eingeleiteten Integrationsprojekte und -massnahmen auf d
 Können die während des Jahres ausgerichteten Integrationspauschalen
 des Bundes nicht vollumfänglich eingesetzt werden, sind Reserven für die
 spätere zweckbestimmte Verwendung zu bilden.
-
-Kooperation
-
 Art. 34
 Die vom Integrationskonzept für anerkannte Flüchtlinge und vorläufig
 aufgenommene Personen betroffenen kantonalen und kommunalen Behörden sind verpflichtet, mit dem Amt zu kooperieren, die angeforderten Dokumente herauszugeben und deren Anträge umzusetzen.
@@ -455,9 +452,11 @@ Unterbringung
 durch den Kanton
 1. Grundsatz
 
-2. Kosten
-
 8
+
+INTEGRATIONSFÖRDERUNG VON VORLÄUFIG
+AUFGENOMMENEN PERSONEN UND
+FLÜCHTLINGEN
 
 Unterbringung und Betreuung von Personen des
 Asylbereichs
@@ -478,17 +477,17 @@ Schutzbedürftige werden in der Regel in Erstaufnahmezentren, Transitzentren ode
 unselbständig sind.
 4
 Personen des Asylbereichs, die ihren Ausreisepflichten nicht nachkommen und nicht ausgeschafft werden können, werden in Ausreisezentren
-untergebracht, sofern sie die Voraussetzungen für Nothilfe erfüllen. In den
-Ausreisezentren wird einzig die gesetzliche Nothilfe gewährt.
-Art. 36
-Der Kanton finanziert die Kosten für den Betrieb der Kollektivzentren
-und die Betreuung in den Kollektivzentren.
-1.07.2010
+01.11.2012
 
 Verordnung zum EGzAAG
 
 618.110
 
+untergebracht, sofern sie die Voraussetzungen für Nothilfe erfüllen. In den
+Ausreisezentren wird einzig die gesetzliche Nothilfe gewährt.
+Art. 36
+Der Kanton finanziert die Kosten für den Betrieb der Kollektivzentren 2. Kosten
+und die Betreuung in den Kollektivzentren.
 Art. 37
 1
 Ein finanzieller Ausgleich wird der Gemeinde nur gewährt, wenn die 3. Finanzieller
@@ -505,16 +504,15 @@ ausgeglichen.
 Gesuche um einen finanziellen Ausgleich sind mit den erforderlichen
 Unterlagen beim Amt einzureichen.
 Art. 38
-Können die während des Jahres vom Bund ausgerichteten Globalpau- Pauschalen des
-schalen für Unterbringung und Betreuung sowie die Nothilfepauschalen Bundes
-nicht vollumfänglich eingesetzt werden, sind Reserven für die spätere
-zweckbestimmte Verwendung zu bilden.
+Können die während des Jahres vom Bund ausgerichteten Globalpauscha- Pauschalen des
+len für Unterbringung und Betreuung sowie die Nothilfepauschalen nicht Bundes
+vollumfänglich eingesetzt werden, sind Reserven für die spätere zweckbestimmte Verwendung zu bilden.
 Art. 39
-Für die Unterbringung, Betreuung und finanzielle Unterstützung von Unterbringung,
-etreuung und
-vorläufig aufgenommenen Personen mit einem über siebenjährigen Auf- B
+Für die Unterbringung, Betreuung und finanzielle Unterstützung von vor- Unterbringung,
+und
+läufig aufgenommenen Personen mit einem über siebenjährigen Aufent- Betreuung
 Unterstützung
-enthalt, von anerkannten Flüchtlingen und von ausländischen Personen durch die
+halt, von anerkannten Flüchtlingen und von ausländischen Personen durch die
 Gemeinden
 ausserhalb des Asylrechts sind die Gemeinden zuständig.
 1.Grundsatz
@@ -528,34 +526,23 @@ Die Zuweisungen der Personen erfolgt im Verhältnis zur Einwohnerzahl
 der ständigen Wohnbevölkerung des Vorjahres.
 Art. 41
 1
-Für die Unterbringung und die Betreuung richtet der Kanton 60 Pro- 3. Kosten
-zent der vom Bund geleisteten Globalpauschalen an die Unterbringungsgemeinde aus.
+Für die Unterbringung und die Betreuung richtet der Kanton 60 Prozent 3. Kosten
+der vom Bund geleisteten Globalpauschalen an die Unterbringungsgemeinde aus.
 2
 Die Kosten für die Kollektivkrankenversicherung werden durch den
 Kanton getragen.
 
-VI.
-
-Ausreise- und Vollzugskosten sowie Rückkehrhilfe
-
-Art. 42
-1
-Die Ausreise- und Vollzugskosten werden ausreisepflichtigen Personen Ausreise- und
-Vollzugskosten
-vollständig auferlegt.
-
-1.07.2010
+01.11.2012
 
 9
 
 618.110
 
 Verordnung zum EGzAAG
-Bei der Ausreise vorhandene Barmittel können bis zur Höhe eines angemessenen Zehrgeldes abgenommen werden.
-3
-Das Amt entscheidet bei der Leistung einer kantonalen Rückkehrhilfe
-nach freiem Ermessen über die Auferlegung der Ausreise- und Vollzugskosten.
-2
+
+VI.
+Ausreise- und
+Vollzugskosten
 
 Kantonale
 Rückkehrhilfe
@@ -568,10 +555,19 @@ Rückkehrhilfe
 4. Gewährung
 und Ausrichtung
 
-5. Rückforderung
-
 10
 
+Ausreise- und Vollzugskosten sowie Rückkehrhilfe
+
+Art. 42
+1
+Die Ausreise- und Vollzugskosten werden ausreisepflichtigen Personen
+vollständig auferlegt.
+2
+Bei der Ausreise vorhandene Barmittel können bis zur Höhe eines angemessenen Zehrgeldes abgenommen werden.
+3
+Das Amt entscheidet bei der Leistung einer kantonalen Rückkehrhilfe
+nach freiem Ermessen über die Auferlegung der Ausreise- und Vollzugskosten.
 Art. 43
 Zweck der Rückkehrhilfe ist die Förderung der selbstständigen, freiwilligen und pflichtgemässen Ausreise aus der Schweiz.
 2
@@ -590,6 +586,7 @@ Art. 44
 Die Rückkehrhilfe beinhaltet die Ausrichtung von finanziellen oder materiellen Leistungen, wie beispielsweise die Übernahme der Ausreise- und
 Vollzugskosten oder die Abgabe von lebenswichtigen Medikamenten.
 Art. 45
+1
 Verweigert der Bund gemäss Asylgesetzgebung aufgrund eines persönlichen Verhaltens der ausländischen Person die bundesrechtliche Rückkehrhilfe ist die kantonale Rückkehrhilfe in der Regel ausgeschlossen.
 2
 Missbräuchliches Verhalten und Verweigerung der Mitwirkungspflicht
@@ -598,26 +595,24 @@ führen zum Ausschluss von Rückkehrhilfe.
 Die zugesicherte Rückkehrhilfe verfällt, wenn die ausländische Person
 ohne entschuldbaren Grund nicht pflichtgemäss ausreist. Jede weitere
 Rückkehrhilfe ist ausgeschlossen.
-1
-
 Art. 46
-1
 Das Amt entscheidet nach freiem Ermessen über die Gewährung von
 Rückkehrhilfe.
 2
 Das Verfahren um Gewährung und Ausrichtung der kantonalen Rückkehrhilfe richtet sich sinngemäss nach den Vorschriften des Bundes über
 die Rückkehrhilfe.
-Art. 47
-Ausländische Personen, die nach der Ausrichtung von Rückkehrhilfe nicht
-ausreisen oder wieder in die Schweiz einreisen, haben die ausgerichteten
-Leistungen zurückzuerstatten.
+1
 
-1.07.2010
+01.11.2012
 
 Verordnung zum EGzAAG
 
 618.110
 
+Art. 47
+Ausländische Personen, die nach der Ausrichtung von Rückkehrhilfe nicht 5. Rückforderung
+ausreisen oder wieder in die Schweiz einreisen, haben die ausgerichteten
+Leistungen zurückzuerstatten.
 Art. 48
 1
 Liegen die Voraussetzungen für die Ausrichtung der bundesrechtlichen Bundesrechtliche
@@ -658,18 +653,19 @@ Familiennachzügen von Personen aus
 Drittstaaten
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung
 Art. 1
-Für die Bemessung der ausreichenden finanziellen Mittel im Gegenstand
+Für die Bemessung der ausreichenden finanziellen Mittel im
 Rahmen des Familiennachzuges gestützt auf das Bundesgesetz
-über die Ausländerinnen und Ausländer werden die nachfolgenden
-Bestimmungen erlassen.
+01.11.2012
 
-1.07.2010
+Gegenstand
 
 11
 
 618.110
 
 Verordnung zum EGzAAG
+über die Ausländerinnen und Ausländer werden die nachfolgenden
+Bestimmungen erlassen.
 
 3.
 
@@ -693,4 +689,4 @@ Inkraftsetzung
 Art. 50
 Diese Verordnung tritt auf den 1. August 2009 in Kraft.
 
-1.07.2010
+01.11.2012
