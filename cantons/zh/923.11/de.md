@@ -3,133 +3,111 @@ jurisdiction: "ZH"
 number: "923.11"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/124339/de"
+version: "2012-11-01"
+source: "https://zh.odat.ch/cc/923.11-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22332"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
 Fischereiverordnung
 
-923.11
+(vom 18. Juni 2008)[^1]
 
-Fischereiverordnung
-(vom 18. Juni 2008)1
 Der Regierungsrat,
-gestützt auf § 42 des Gesetzes über die Fischerei vom 5. Dezember
-19763,
+
+gestützt auf § 42 des Gesetzes über die Fischerei vom 5. Dezember 1976[^2],
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. 1 Diese Verordnung gilt mit Ausnahme der §§ 2 und 4 auch Geltungsbereich
-für die fischereilichen Sonderrechte an öffentlichen und privaten
-Gewässern.
-2 Abweichende Bestimmungen für Grenzgewässer, insbesondere
-den Zürichsee und den Rhein, bleiben vorbehalten.
-§ 2. Das Pachtjahr dauert für alle Reviere von Anfang März bis Pachtjahr
-Ende Februar.
+# A. Allgemeine Bestimmungen
 
-B. Fischereiberechtigung
-§ 3. 1 Jugendliche können ab dem Kalenderjahr, in dem sie das Jugendfischerei
-10. Alterjahr vollenden, eine Fischereiberechtigung erwerben. Sie müssen im Besitz eines Sachkundenachweises sein.
-2 Bis zum vollendeten 14. Altersjahr darf die Fischerei vom Boot
-aus nur in Begleitung einer mindestens 18 Jahre alten, fischereiberechtigten Person erfolgen.
-§ 4. Wird die Gebühr für ein Fischereipatent innert der Zahlungs- Ungültigkeit
-von Fischereifrist nicht bezahlt, ist es ungültig.
-patenten
+###### § 1 Geltungsbereich
 
-1. 1. 09 - 63
+<sup>1</sup> Diese Verordnung gilt mit Ausnahme der §§ 2 und 4 auch für die fischereilichen Sonderrechte an öffentlichen und privaten Gewässern.
 
-1
+<sup>2</sup> Abweichende Bestimmungen für Grenzgewässer, insbesondere den Zürichsee und den Rhein, bleiben vorbehalten.
 
-923.11
+###### § 2 Pachtjahr
 
-Fischereiverordnung
+Das Pachtjahr dauert für alle Reviere von Anfang März bis Ende Februar.
 
-C. Fanggeräte und Fangausübung
-Angelfischerei
+# B. Fischereiberechtigung
 
-§ 5. 1 Die Baudirektion legt die erlaubten Gerätschaften für die
-Angelfischerei fest.
-2 Mit Angelgerät dürfen Fische nur in der Maulregion gefangen
-werden.
+###### § 3 Jugendfischerei
 
-Netz- und
-Reusenfischerei
+<sup>1</sup> Jugendliche können ab dem Kalenderjahr, in dem sie das 10. Altersjahr vollenden, eine Fischereiberechtigung erwerben. Sie müssen im Besitz eines Sachkundenachweises sein.
 
-§ 6. 1 Es dürfen nur durch die Fischereiaufsicht plombierte Netze
-und Reusen eingesetzt werden. Davon ausgenommen sind die erlaubten Gerätschaften für den Köderfischfang.
-2 Die Pachtverträge enthalten die weiteren Bestimmungen, insbesondere die zulässige Anzahl der Geräte sowie die Maschen- und
-Öffnungsweite der Netze und Reusen.
-3 Die Baudirektion legt die Messweise der Maschen- und Öffnungsweiten fest.
-4 Wer in Gewässern mit Sonderrechten fischen will, benötigt eine
-Bewilligung des Amtes für Landschaft und Natur (ALN).
+<sup>2</sup> Bis zum vollendeten 14. Altersjahr darf die Fischerei vom Boot aus nur in Begleitung einer mindestens 18 Jahre alten, fischereiberechtigten Person erfolgen.
 
-Betretverbote
+###### § 4 Ungültigkeit von Fischereipatenten
 
-§ 7. 1 Es ist verboten, zur Fischereiausübung Fachanlagen und
-geschlossene Bestände von Uferpflanzen zu betreten.
-2 Das ALN kann Ausnahmen von diesem Verbot verfügen oder das
-Fischereiverbot auf Einzelobjekte, wie Hafendämme, Landungsstellen,
-Stege und dergleichen, ausdehnen.
+Wird die Gebühr für ein Fischereipatent innert der Zahlungsfrist nicht bezahlt, ist es ungültig.
 
-D. Schutz und Hege
-Gewässertyp
+# C. Fanggeräte und Fangausübung
 
-§ 8. Die Baudirektion bestimmt die Reviere mit gemischten
-Fischbeständen und diejenigen mit vorwiegendem Forellenbestand.
+###### § 5 Angelfischerei
 
-Schonbestimmungen
+<sup>1</sup> Die Baudirektion legt die erlaubten Gerätschaften für die Angelfischerei fest.
 
-§ 9. Die Baudirektion bestimmt die Schongebiete, Schonzeiten,
-Mindestmasse und die Fangzahlbeschränkung für die Fische und
-Krebse.
+<sup>2</sup> Mit Angelgerät dürfen Fische nur in der Maulregion gefangen werden.
 
-Laichfischfänge,
-Untersuchungen und Hegemassnahmen
+###### § 6 Netz- und Reusenfischerei
 
-§ 10. Das ALN kann für Untersuchungen, Laichfischfänge und
-Hegemassnahmen Abweichungen von den Schonbestimmungen erlauben, verbotene Geräte und Fangmethoden anwenden oder unter seiner
-Aufsicht zulassen.
+<sup>1</sup> Es dürfen nur durch die Fischereiaufsicht plombierte Netze und Reusen eingesetzt werden. Davon ausgenommen sind die erlaubten Gerätschaften für den Köderfischfang.
 
-Schädigungen
-des
-Fischbestandes
+<sup>2</sup> Die Pachtverträge enthalten die weiteren Bestimmungen, insbesondere die zulässige Anzahl der Geräte sowie die Maschen- und Öffnungsweite der Netze und Reusen.
 
-§ 11. 1 Die Fischereipächterinnen und -pächter sowie die privaten
-Fischereirechtsinhaberinnen und -inhaber melden drohende oder bereits
-eingetretene Schädigungen des Fischbestandes unverzüglich der Fischereiaufsicht.
+<sup>3</sup> Die Baudirektion legt die Messweise der Maschen- und Öffnungsweiten fest.
 
-2
+<sup>4</sup> Wer in Gewässern mit Sonderrechten fischen will, benötigt eine Bewilligung des Amtes für Landschaft und Natur (ALN).
 
-Fischereiverordnung
+###### § 7 Betretverbote
 
-923.11
+<sup>1</sup> Es ist verboten, zur Fischereiausübung Fachanlagen und geschlossene Bestände von Uferpflanzen zu betreten.
 
-2 Das ALN trifft die zur Abwehr oder Behebung des Schadens
-erforderlichen Massnahmen, führt die Wiederbesetzung durch und
-macht die Ersatzansprüche des Kantons geltend.
-3 Das ALN berechnet den Schaden. Es berücksichtigt dabei insbesondere
-a. die Verminderung des Ertragsvermögens der geschädigten Fischgewässer,
-b. die Verminderung der Fischereipachtzinseinnahmen als Folge der
-Beeinträchtigung,
-c. die Aufwendungen für die Massnahmen zur Wiederherstellung des
-ursprünglichen Zustandes,
-d. die durch die Beeinträchtigung verursachten Umtriebe.
+<sup>2</sup> Das ALN kann Ausnahmen von diesem Verbot verfügen oder das Fischereiverbot auf Einzelobjekte, wie Hafendämme, Landungsstellen, Stege und dergleichen, ausdehnen.
 
-E. Schlussbestimmungen
-§ 12. Die Baudirektion erlässt die erforderlichen ergänzenden Vollzug
-Bestimmungen.
-§ 13. Diese Verordnung tritt nach Genehmigung durch das Eid- Inkrafttreten
-genössische Departement für Umwelt, Verkehr, Energie und Kommunikation2 auf den 1. Januar 2009 in Kraft.
+# D. Schutz und Hege
 
-1
+###### § 8 Gewässertyp
 
-OS 63, 609; Begründung siehe ABl 2008, 2038.
-Vom UVEK genehmigt am 3. Dezember 2008.
-3 LS 923.1.
-2
+Die Baudirektion bestimmt die Reviere mit gemischten Fischbeständen und diejenigen mit vorwiegendem Forellenbestand.
 
-1. 1. 09 - 63
+###### § 9 Schonbestimmungen
 
-3
+Die Baudirektion bestimmt die Schongebiete, Schonzeiten, Mindestmasse und die Fangzahlbeschränkung für die Fische und Krebse.
+
+###### § 10 Laichfischfänge, Untersuchungen und Hegemassnahmen
+
+Das ALN kann für Untersuchungen, Laichfischfänge und Hegemassnahmen Abweichungen von den Schonbestimmungen erlauben, verbotene Geräte und Fangmethoden anwenden oder unter seiner Aufsicht zulassen.
+
+###### § 11 Schädigungen des Fischbestandes
+
+<sup>1</sup> Die Fischereipächterinnen und -pächter sowie die privaten Fischereirechtsinhaberinnen und -inhaber melden drohende oder bereits eingetretene Schädigungen des Fischbestandes unverzüglich der Fischereiaufsicht.
+
+<sup>2</sup> Das ALN trifft die zur Abwehr oder Behebung des Schadens erforderlichen Massnahmen, führt die Wiederbesetzung durch und macht die Ersatzansprüche des Kantons geltend.
+
+<sup>3</sup> Das ALN berechnet den Schaden. Es berücksichtigt dabei insbesondere
+
+- a. die Verminderung des Ertragsvermögens der geschädigten Fischgewässer,
+- b. die Verminderung der Fischereipachtzinseinnahmen als Folge der Beeinträchtigung,
+- c. die Aufwendungen für die Massnahmen zur Wiederherstellung des ursprünglichen Zustandes,
+- d. die durch die Beeinträchtigung verursachten Umtriebe.
+
+# E. Schlussbestimmungen
+
+###### § 12 Vollzug
+
+<sup>1</sup> Die Baudirektion erlässt die erforderlichen ergänzenden Bestimmungen.
+
+<sup>2</sup> Soweit nichts anderes bestimmt ist, obliegt der Vollzug der Fischereigesetzgebung dem ALN.[^3]
+
+###### § 13 Inkrafttreten
+
+Diese Verordnung tritt nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^4] auf den 1. Januar 2009 in Kraft.
+
+[^1]: OS 63, 609; Begründung siehe ABl 2008, 2038.
+[^2]: LS 923.1.
+[^3]: Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 395; ABl 2012-07-20). In Kraft seit 1. November 2012.
+[^4]: Vom UVEK genehmigt am 3. Dezember 2008.
