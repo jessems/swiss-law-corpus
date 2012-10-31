@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.281.3"
 title: "Direktionsverordnung über die Entschädigung der Transporte von invaliden Kindern und Jugendlichen im Bereich Sonderschulung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/131217/fr"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/131221/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23334"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ d'un équipement spécial.
 
 Art. 4
 1 La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier 2008.
-2 Sa validité est limitée au 31 décembre 2012.
+2 Sa validité est limitée au 31 juillet 2013 [Teneur du 29. 6. 2012] .
 
 Berne, le 20 février 2008
 Le directeur de la santé publique et de
@@ -54,6 +54,8 @@ la prévoyance sociale: Perrenoud
 Appendice
 20.2.2008 OD
 ROB 08–34; en vigueur dès le 1. 1. 2008
-Modification
+Modifications
 23.3.2011 OD
 ROB 11–34; en vigueur dès le 1. 1. 2011
+29.6.2012 OD
+ROB 12–59; en vigueur dès le 1. 11. 2012
