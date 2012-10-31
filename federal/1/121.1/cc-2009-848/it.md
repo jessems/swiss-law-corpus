@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/848"
 title: "Ordinanza del 4 dicembre 2009 sul Servizio delle attività informative della Confederazione (O-SIC)"
 short: "O-SIC"
 lang: "it"
-version: "2012-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20120716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20120716-it-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20121101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sul Servizio delle attività informative della Confederazione
 (O-SIC)
-del 4 dicembre 2009 (Stato 16 luglio 2012)
+del 4 dicembre 2009 (Stato 1° novembre 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 2, 5a capoverso 1, 11 capoversi 1 e 6, 13a capoverso 3,
@@ -457,24 +457,24 @@ sull’affidabilità e l’attualità degli stessi.
 
 5 Rende attento il destinatario:
 
-a.
-
 13
 
 6
 
+a.
+
 allo scopo esclusivo per il quale può utilizzare i dati;
+
+b.
+
+sul fatto che si riserva il diritto di esigere informazioni sull’utilizzazione che
+ne è stata fatta.
 
 RS 351.1
 
 Servizio delle attività informative della Confederazione
 
-b.
-
 121.1
-
-sul fatto che si riserva il diritto di esigere informazioni sull’utilizzazione che
-ne è stata fatta.
 
 6 Registra la comunicazione, il suo destinatario, l’oggetto e il motivo.
 
@@ -547,14 +547,6 @@ Custodia di armi di servizio; munizioni
 
 14
 
-Introdotta dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
-
-7
-
-121.1
-
-Sicurezza della Confederazione
-
 a.
 
 proiettili camiciati;
@@ -566,6 +558,13 @@ proiettili a espansione controllata;
 c.
 
 munizioni d’allenamento.
+Introdotta dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+
+7
+
+121.1
+
+Sicurezza della Confederazione
 
 Art. 14c
 
@@ -624,13 +623,7 @@ disciplinati nell’allegato 2.
 collaboratori del SIC rimane protetta anche in Svizzera.
 4 È proibito l’impiego della violenza nei confronti di persone.
 
-8
-
-Servizio delle attività informative della Confederazione
-
 Art. 17
-
-121.1
 
 Ricerca attiva di informazioni nell’ambito di compiti LMSI
 
@@ -641,6 +634,12 @@ l’identità se indicazioni concrete lasciano presumere che tali persone siano 
 2 Per gli stessi motivi di cui al capoverso 1 possono indagare sul soggiorno di tali
 
 persone.
+8
+
+Servizio delle attività informative della Confederazione
+
+121.1
+
 3 Il SIC può incaricare gli organi di sicurezza cantonali di osservare quanto accade
 
 nei luoghi pubblici o liberamente accessibili e di effettuare registrazioni video e
@@ -654,24 +653,12 @@ della LMSI.
 gli sono stati consegnati, sono applicabili le disposizioni della sezione 6. È fatta
 salva la conservazione dei documenti a fini di documentazione, purché non possano
 essere utilizzati per identificare persone.
-Art. 18
+Art. 1815
 
 Esplorazione radio
 
-1 Nell’ambito dei suoi compiti legali e delle sue competenze, il SIC può rilevare e
-
-valutare le emissioni elettromagnetiche di installazioni tecniche o di sistemi di
-telecomunicazione provenienti dall’estero.
-2 Le emissioni elettromagnetiche provenienti dalla Svizzera possono essere rilevate e
-valutate soltanto nella misura in cui non sono soggette al segreto delle telecomunicazioni.
-3 Per l’esecuzione dell’esplorazione radio, il SIC può collaborare con terzi oppure
-
-incaricare terzi. In tale ambito può impiegare mezzi e metodi specifici ai servizi
-informazioni secondo l’articolo 16 capoverso 1.
-4 Le attività e i mandati nel quadro dell’esplorazione radio permanente nonché il
-
-loro controllo sono effettuati conformemente all’ordinanza del 15 ottobre 200315
-concernente la guerra elettronica.
+1 Nell’ambito dei suoi compiti legali, il SIC può servirsi dell’esplorazione radio.
+2 L’esplorazione radio avviene secondo gli articoli 4a e 4b LSIC.
 
 Sezione 6:
 Trattamento e comunicazione di informazioni e dati personali
@@ -683,16 +670,8 @@ Arrivo delle informazioni e loro archiviazione
 
 delle vie seguenti:
 a.
-15
 
 mediante ricerca mascherata o non mascherata;
-RS 510.292
-
-9
-
-121.1
-
-Sicurezza della Confederazione
 
 b.
 
@@ -722,6 +701,18 @@ nel sistema d’informazione Sicurezza interna (ISIS).
 4 Il SIC emana un elenco dei criteri per precisare la nozione di relazione con la
 
 Svizzera secondo il capoverso 3.
+
+15
+
+Nuovo testo giusta l’art. 15 n. 2 dell’O del 17 ott. 2012 sulla condotta della guerra
+elettronica e sull’esplorazione radio, in vigore dal 1° nov. 2012 (RU 2012 5527).
+
+9
+
+121.1
+
+Sicurezza della Confederazione
+
 5 Per l’immissione e il trattamento delle informazioni nell’ISAS e nell’ISIS sono
 
 applicabili le prescrizioni dell’ordinanza del 4 dicembre 200916 sui sistemi d’informazione del Servizio delle attività informative della Confederazione.
@@ -753,11 +744,6 @@ compromettere la sicurezza del Paese con il loro comportamento.
 
 dell’articolo 3 LMSI, se informazioni preesistenti inducono a presumere che tali dati
 siano in relazione alla preparazione o all’esecuzione di:
-
-16
-
-10
-
 a.
 
 attività terroristiche, di spionaggio o di estremismo violento;
@@ -766,16 +752,12 @@ b.
 
 commercio illecito di materiali radioattivi e trasferimento illegale di tecnologia; oppure
 
-RS 121.2
-
-Servizio delle attività informative della Confederazione
-
 c.
-Art. 22
-
-121.1
 
 attività che siano da attribuire alla criminalità organizzata.
+
+Art. 22
+
 Comunicazione di dati personali
 
 1 Possono essere comunicati dati personali alle autorità e agli uffici menzionati
@@ -789,6 +771,11 @@ dabilità e l’attualità dei dati.
 4 I membri degli organi di sicurezza dei Cantoni possono comunicare i dati personali
 
 che hanno ricevuto dalla Confederazione:
+
+16
+
+10
+
 a.
 
 ai loro superiori;
@@ -797,12 +784,23 @@ b.
 
 se il SIC lo dispone nel singolo caso o dà il suo consenso in seguito a una
 richiesta motivata, nel rispetto della classificazione a:
-1. altri servizi in seno al corpo di polizia,
-2. organi di sicurezza di altri Cantoni,
-3. altre autorità e uffici del proprio Cantone o di un altro Cantone,
-4. privati;
 
+RS 121.2
+
+Servizio delle attività informative della Confederazione
+
+1.
+2.
+3.
+4.
 c.
+
+121.1
+
+altri servizi in seno al corpo di polizia,
+organi di sicurezza di altri Cantoni,
+altre autorità e uffici del proprio Cantone o di un altro Cantone,
+privati;
 
 ad altre autorità cantonali, uffici o privati nel rispetto della classificazione e
 notificando al SIC il destinatario e il motivo, se la comunicazione diretta
@@ -833,13 +831,6 @@ Operazioni preventive e programmi di ricerca
 
 trattare un singolo caso concreto o una determinata serie di casi che, per importanza,
 portata, dispendio o segretezza, superano i limiti delle normali indagini di spionaggio.
-
-11
-
-121.1
-
-Sicurezza della Confederazione
-
 2 Per accertare fatti di rilievo in materia di sicurezza in un determinato settore, esso
 
 può condurre operazioni di ampia portata sotto forma di programmi di ricerca preventivi.
@@ -856,6 +847,13 @@ rapporto.
 seguimento delle singole operazioni preventive e dei programmi di ricerca. La
 valutazione è registrata in un rapporto scritto all’attenzione del capo del DDPS e
 degli organi di vigilanza del SIC.
+
+11
+
+121.1
+
+Sicurezza della Confederazione
+
 Art. 25
 
 Procedura di controllo
@@ -886,9 +884,6 @@ e della procedura di controllo
 1 Il SIC sospende le operazioni preventive, i programmi di ricerca e la procedura di
 
 controllo se:
-
-12
-
 a.
 
 contro le persone, le organizzazioni o i gruppi in questione è avviata un’altra
@@ -904,11 +899,7 @@ c.
 entro due anni non sono state raccolte ulteriori informazioni rilevanti in
 materia di sicurezza; oppure
 
-Servizio delle attività informative della Confederazione
-
 d.
-
-121.1
 
 una nuova valutazione della situazione indica che le attività delle persone,
 delle organizzazioni o dei gruppi in questione non costituiscono più un pericolo per la sicurezza interna.
@@ -926,6 +917,13 @@ Lista d’osservazione
 
 LMSI organizzazioni e gruppi in merito a cui, sulla base di indizi concreti, sussiste il
 sospetto che mettono in pericolo la sicurezza interna o esterna della Svizzera. Sussiste sospetto in particolare:
+
+12
+
+Servizio delle attività informative della Confederazione
+
+121.1
+
 a.
 
 nel caso di organizzazioni terroristiche e servizi informazioni attivi a livello
@@ -963,10 +961,6 @@ della Svizzera.
 5 Sono considerate organizzazioni internazionali e comunità sovranazionali secondo
 
 l’articolo 11 capoverso 6 LMSI:
-
-17
-18
-
 a.
 
 l’Organizzazione delle Nazioni Unite;
@@ -974,16 +968,6 @@ l’Organizzazione delle Nazioni Unite;
 b.
 
 l’Unione europea.18
-
-Nuovo testo giusta il n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
-(RU 2012 3767).
-Introdotto dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
-
-13
-
-121.1
-
-Sicurezza della Confederazione
 
 Art. 28
 
@@ -1000,6 +984,19 @@ distrugge dopo 45 anni.
 
 relativi documenti. Sono fatte salve altre disposizioni legali in materia di distruzione
 di dati.
+
+17
+18
+
+Nuovo testo giusta il n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
+(RU 2012 3767).
+Introdotto dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+
+13
+
+121.1
+
+Sicurezza della Confederazione
 
 Sezione 6a:19 Diritto di informazione
 Art. 28a
@@ -1048,15 +1045,10 @@ l’esplorazione radio.
 3 Nel provvedere alla ponderazione degli interessi nel singolo caso secondo il capo-
 
 verso 1, devono essere osservati i principi seguenti:
+
 19
 
 14
-
-Introdotta dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
-
-Servizio delle attività informative della Confederazione
-
-121.1
 
 a.
 
@@ -1073,9 +1065,15 @@ l’identità degli organi di sicurezza esteri è tenuta segreta, salvo che:
 c.
 
 per quanto concerne l’esplorazione radio, tutte le informazioni sull’infrastruttura, i mezzi tecnici impiegati e i metodi operativi sono tenute segrete,
+
+Introdotta dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+
+Servizio delle attività informative della Confederazione
+
+121.1
+
 salvo che la loro comunicazione non pregiudichi l’adempimento del compito
 da parte del SIC.
-
 4 In caso di controversie, il DDPS emana una decisione impugnabile. È fatto salvo il
 
 diritto di avocazione del Consiglio federale.
@@ -1122,13 +1120,7 @@ dell’esecuzione dei compiti LMSI.
 3 Il controllo amministrativo secondo l’articolo 8 LSIC incombe alla Vigilanza sulle
 
 attività informative.
-
-15
-
-121.1
 Art. 32
-
-Sicurezza della Confederazione
 
 Vigilanza sulle attività informative
 
@@ -1146,6 +1138,12 @@ della Vigilanza sulle attività informative
 
 Vigilanza sulle attività informative e ad accordare la consultazione degli atti e dei
 sistemi d’informazione. In tale ambito sono svincolati dal segreto d’ufficio.
+15
+
+121.1
+
+Sicurezza della Confederazione
+
 2 Nel quadro del suo obbligo di controllo, la Vigilanza sulle attività informative può
 
 chiedere informazioni e consultare atti presso altri servizi della Confederazione,
@@ -1192,13 +1190,6 @@ Confederazione.
 
 16
 
-Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
-(RU 2010 3865).
-
-Servizio delle attività informative della Confederazione
-
-121.1
-
 a.
 
 se lo svolgimento delle pratiche amministrative cantonali è conforme alle
@@ -1215,6 +1206,13 @@ sulla base di un elenco dei mandati assegnati dalla Confederazione:
 2. come e dove l’organo esecutivo cantonale raccoglie le informazioni,
 3. se l’organo esecutivo cantonale osserva le esigenze in materia di legislazione sulla protezione dei dati (sicurezza dei dati, protezione della
 personalità).
+
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
+(RU 2010 3865).
+
+Servizio delle attività informative della Confederazione
+
+121.1
 
 4 Il
 
@@ -1330,8 +1328,7 @@ richieste del visto che devono essere sottoposte per parere al SIC conformemente
 
 18
 
-Aggiornato dal n. II 1 dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
-(RU 2012 3767).
+Aggiornato dal n. II 1 dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
 RS 142.204
 
 Servizio delle attività informative della Confederazione
@@ -2202,5 +2199,4 @@ La Posta Svizzera (Posta)
 
 Ufficio svizzero di riscossione dei canoni radiotelevisivi (Billag)
 
-Aggiornato dal n. II 2 dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
-(RU 2012 3767).
+Aggiornato dal n. II 2 dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).

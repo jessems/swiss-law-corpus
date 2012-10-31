@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/848"
 title: "Ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération (OSRC)"
 short: "OSRC"
 lang: "fr"
-version: "2012-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20120716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20120716-fr-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20121101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20121101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Service de renseignement de la Confédération
 121.1
 
 (OSRC)
-du 4 décembre 2009 (Etat le 16 juillet 2012)
+du 4 décembre 2009 (Etat le 1er novembre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 2, 5a, al. 1, 11, al. 1 et 6, 13a, al. 3, 17, al. 1, 26, al. 3, et 30 de la
@@ -74,7 +74,7 @@ RS 120
 2
 RS 121
 3
-Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juil. 2012
 (RO 2012 3767).
 
 1
@@ -141,8 +141,8 @@ une activité, le département fédéral requérant examine tous les six mois si
 2
 
 RS 510.411
-Introduite par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012 (RO
-2012 3767).
+Introduite par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juil. 2012
+(RO 2012 3767).
 
 Service de renseignement de la Confédération
 
@@ -217,7 +217,7 @@ b.
 toutes les constatations sur les organisations et groupements qui sont mentionnées dans la liste d’observation confidentielle du DDPS visée à l’art. 11,
 
 RS 311.0
-Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juil. 2012
 (RO 2012 3767).
 
 3
@@ -302,10 +302,10 @@ ils entretiennent un échange d’information régulier.
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juil. 2012
 (RO 2012 3767).
-Introduit par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012 (RO
-2012 3767).
+Introduit par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juil. 2012
+(RO 2012 3767).
 RS 510.10
 
 Service de renseignement de la Confédération
@@ -549,8 +549,8 @@ les armes à feu.
 14
 
 RS 351.1
-Introduite par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012 (RO
-2012 3767).
+Introduite par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juil. 2012
+(RO 2012 3767).
 
 7
 
@@ -695,14 +695,16 @@ ment des enregistrements d’images et de sons effectués sur mandat du SRC ou r
 à celui-ci. La conservation de ces enregistrements dans un but de documentation est
 réservée, pour autant qu’ils ne puissent être utilisés à des fins d’identification de
 personnes.
-Art. 18
+Art. 1815
 
 Exploration radio
 
-1 Le SRC peut, dans le cadre de ses tâches légales et de ses compétences, répertorier
+1 Le SRC peut, dans le cadre de ses tâches légales, recourir à l’exploration radio.
 
-et analyser des rayonnements électromagnétiques émanant d’installations techniques
-ou de systèmes de télécommunication à l’étranger.
+15
+
+Nouvelle teneur selon l’art. 15 ch. 2 de l’O du 17 oct. 2012 sur la guerre électronique et
+l’exploration radio, en vigueur depuis le 1er nov. 2012 (RO 2012 5527).
 
 9
 
@@ -710,17 +712,7 @@ ou de systèmes de télécommunication à l’étranger.
 
 Sécurité de la Confédération
 
-2 Les rayonnements électromagnétiques émanant du territoire suisse ne peuvent être
-
-répertoriés et analysés que s’ils ne sont pas soumis au secret des télécommunications.
-3 Le SRC peut collaborer avec des tiers pour l’exécution de l’exploration radio ou
-
-les mandater à cet effet. A ce sujet, il peut appliquer des moyens et des méthodes de
-renseignements définies à l’art. 16, al. 1, de la présente ordonnance.
-4 Les dispositions de l’ordonnance du 15 octobre 2003 sur la conduite de la guerre
-
-électronique15 s’appliquent aux activités et aux mandats ayant trait à l’exploration
-radio permanente, ainsi qu’aux contrôles qui y sont liés.
+2 L’exploration radio s’effectue conformément aux art. 4a et 4b LFRC.
 
 Section 6
 Traitement et transmission d’informations et de données personnelles
@@ -763,20 +755,7 @@ en vertu de l’al. 3 ci-dessus.
 5 Les dispositions de l’ordonnance du 4 décembre 2009 sur les systèmes d’informa-
 
 tion du Service de renseignement de la Confédération16 règlent la saisie et le traitement des informations dans les systèmes ISAS et ISIS.
-
-15
-16
-
-10
-
-RS 510.292
-RS 121.2
-
-Service de renseignement de la Confédération
-
 Art. 20
-
-121.1
 
 Traitement de données personnelles liées à des événements
 survenant à l’étranger
@@ -789,7 +768,18 @@ Suisse.
 2 Dans la mesure où les tâches dévolues au SRC l’exigent, ce traitement d’informa-
 
 tions peut intervenir à l’insu des personnes concernées.
+
+16
+
+10
+
+RS 121.2
+
+Service de renseignement de la Confédération
+
 Art. 21
+
+121.1
 
 Traitement de données sensibles et de profils de la personnalité
 pour les tâches dévolues par la LMSI
@@ -844,11 +834,6 @@ motivée et en respectant la classification:
 2. aux organes de sûreté d’autres cantons,
 3. à d’autres autorités et services du même canton ou d’un autre canton,
 4. à des particuliers;
-11
-
-121.1
-
-Sécurité de la Confédération
 
 c.
 
@@ -861,7 +846,13 @@ d’urgence et si elle est en outre nécessaire:
 5 La transmission de données personnelles n’est pas autorisée lorsqu’elle est con-
 
 traire à des intérêts publics ou privés prépondérants.
+
+11
+
+121.1
 Art. 23
+
+Sécurité de la Confédération
 
 Utilisation d’informations sur le crime organisé
 
@@ -907,13 +898,6 @@ procédure d’examen s’il y a présomption, sur la base d’indices concrets,
 ressortissants suisses, des personnes domiciliées en Suisse ou des organisations et
 des groupements actifs en Suisse déploient systématiquement des activités relevant
 des domaines énumérés à l’art. 4.
-
-12
-
-Service de renseignement de la Confédération
-
-121.1
-
 2 La procédure sert à recueillir et à exploiter toutes les informations concernant les
 
 personnes, organisations ou groupements visés, pour d’obtenir des renseignements
@@ -926,6 +910,12 @@ d’informations.
 4 Les cantons et les autorités et services mentionnés à l’art. 13 LMSI communiquent
 
 spontanément au SRC les renseignements qu’ils détiennent sur les personnes, organisations et groupements qui font l’objet d’une procédure d’examen.
+12
+
+Service de renseignement de la Confédération
+
+121.1
+
 5 Le SRC réexamine périodiquement la procédure d’examen, mais au moins une fois
 
 par semestre, pour savoir si les conditions de sa poursuite sont encore réunies.
@@ -978,12 +968,6 @@ a.
 pour les organisations terroristes et les services de renseignement opérant à
 l’échelon international; ou
 
-13
-
-121.1
-
-Sécurité de la Confédération
-
 b.
 
 pour les activités menaçant la sécurité de la Suisse qui sont mises à jour lors
@@ -1002,9 +986,18 @@ des groupements.
 4 Il efface l’inscription sur la liste et lève l’observation:
 
 a.
+17
 
 lorsque les indices en main sont infirmés par de nouvelles données et qu’il
 n’en appert aucun nouveau motif à charge;
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juil. 2012
+(RO 2012 3767).
+
+13
+
+121.1
+
+Sécurité de la Confédération
 
 b.
 
@@ -1045,20 +1038,6 @@ d’entente avec les Archives fédérales, puis les détruit au bout de 45 ans.
 valeur archivistique. Demeurent réservées les autres dispositions légales relatives à
 la destruction des données.
 
-17
-18
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012
-(RO 2012 3767).
-Introduit par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012 (RO
-2012 3767).
-
-Service de renseignement de la Confédération
-
-121.1
-
 Section 6a19 Droit d’être informé
 Art. 28a
 1 Toute personne voulant savoir si des données la concernant sont traitées dans les
@@ -1080,6 +1059,20 @@ si la réponse est différée.
 3 Les cantons transmettent au SRC les demandes ayant trait à des dossiers de la
 
 Confédération.
+
+18
+19
+
+14
+
+Introduit par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juil. 2012
+(RO 2012 3767).
+Introduite par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juil. 2012
+(RO 2012 3767).
+
+Service de renseignement de la Confédération
+
+121.1
 
 Section 7
 
@@ -1111,9 +1104,6 @@ l’exploration radio.
 3 Les principes suivants doivent être respectés lors de la pesée des intérêts selon
 
 l’al. 1:
-
-19
-
 a.
 
 l’identité des personnes et de leurs proches qui seraient exposés à un grave
@@ -1132,16 +1122,8 @@ c.
 
 en ce qui concerne l’exploration radio, toutes les informations relatives à
 l’infrastructure, aux moyens techniques engagés et aux méthodes opératives
-Introduite par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012 (RO
-2012 3767).
-
-15
-
-121.1
-
-Sécurité de la Confédération
-
 sont tenues secrètes, sauf si leur divulgation ne met pas en péril l’accomplissement de la mission du SRC.
+
 4 En cas de litige, le DDPS rend une décision sujette à recours. Le droit d’évocation
 
 du Conseil fédéral est réservé.20
@@ -1154,6 +1136,9 @@ Autres mesures de protection
 1 Le SRC peut acquérir, traiter et utiliser des informations sur des personnes et leurs
 
 activités ainsi que sur des objets pour:
+
+20
+
 a.
 
 protéger son personnel, ses sites, ses infrastructures et ses sources contre des
@@ -1167,6 +1152,14 @@ mission;
 c.
 
 identifier et apprécier les risques de sécurité au sein du SRC.
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3865).
+
+15
+
+121.1
+
+Sécurité de la Confédération
 
 2 Dans ses domaines d’activités, il peut prendre des mesures de protection et de
 
@@ -1199,19 +1192,7 @@ sein du DDPS.
 
 du SRC. Ce faisant, il tient compte des priorités fixées par le besoin de collecte de
 renseignements des instances politiques.
-
-20
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3865).
-
-Service de renseignement de la Confédération
-
 Art. 33
-
-121.1
 
 Droit d’être informé et droit de regard de la Surveillance
 des services de renseignement
@@ -1239,6 +1220,13 @@ Plan de contrôle et établissement de rapports
 contrôle. Le chef du DDPS doit l’approuver.
 2 Le plan de contrôle est harmonisé avec la surveillance parlementaire.
 3 Le chef du DDPS peut autoriser des contrôles en dehors du plan de contrôle.
+
+16
+
+Service de renseignement de la Confédération
+
+121.1
+
 4 Chaque année, la Surveillance des services de renseignement rédige un rapport au
 
 sujet des contrôles effectués et l’adresse au chef du DDPS.
@@ -1258,8 +1246,6 @@ renforcer leur surveillance, ces organismes peuvent engager, sous leur responsab
 mis en place.
 3 L’autorité cantonale de surveillance vérifie:
 
-21
-
 a.
 
 que les processus administratifs cantonaux sont conformes aux dispositions
@@ -1274,21 +1260,9 @@ c.
 
 sur la base d’une liste des mandats confiés par la Confédération:
 1. comment l’organe d’exécution cantonal remplit ceux-ci,
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3865).
-
-17
-
-121.1
-
-Sécurité de la Confédération
-
-2.
-3.
-
-où et de quelle manière l’organe d’exécution cantonal recherche les
+2. où et de quelle manière l’organe d’exécution cantonal recherche les
 informations,
-si l’organe d’exécution cantonal respecte les exigences posées en matière de droit de la protection des données (sécurité des données, protection de la personnalité).
+3. si l’organe d’exécution cantonal respecte les exigences posées en matière de droit de la protection des données (sécurité des données, protection de la personnalité).
 
 4 Le SRC et la Surveillance des services de renseignement du DDPS peuvent assister
 l’autorité cantonale de surveillance dans l’accomplissement de ses tâches.
@@ -1307,6 +1281,21 @@ consultation.
 
 sujet, l’événement, l’organisation ou la personne visés.
 3 En cas de contestation, le DDPS tranche.
+
+21
+22
+
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3865).
+Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3865).
+
+17
+
+121.1
+
+Sécurité de la Confédération
+
 4 Le DDPS refuse la consultation notamment lorsque des intérêts cruciaux en matiè-
 
 re de sûreté l’exigent.
@@ -1326,12 +1315,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-22
-
 18
-
-Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3865).
 
 121.1
 
@@ -2289,5 +2273,5 @@ La Poste Suisse (Poste)
 Organe suisse de perception des redevances de réception des programmes de
 radio et de télévision
 
-Introduite par le ch. II 2 de l’O du 15 juin 2012, en vigueur depuis le 16 juillet 2012 (RO
-2012 3767).
+Introduite par le ch. II 2 de l’O du 15 juin 2012, en vigueur depuis le 16 juil. 2012
+(RO 2012 3767).
