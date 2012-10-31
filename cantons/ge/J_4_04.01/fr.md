@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178967/fr"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/178968/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -243,7 +243,7 @@ Frais d'installation
 de 1 000 F pour une personne sur présentation des factures originales. Ce montant est augmenté de 500 F par personne supplémentaire du groupe familial.(7)
 Frais de formation continue pour adultes
 
-17 Lorsque le bénéficiaire n’a pas droit à la prise en charge d’une formation continue par l’assurance-chômage ou par le service des bourses et prêts d’études (12), les frais liés à une
+17 Lorsque le bénéficiaire n’a pas droit à la prise en charge d’une formation continue par l’assurance-chômage ou par le service des bourses et prêts d’études (13), les frais liés à une
 telle formation sont remboursés à concurrence de 1 000 F par année civile si la formation choisie s'inscrit dans un projet d'insertion et si elle est reconnue par la loi cantonale sur la
 formation continue des adultes, du 18 mai 2000. Il n’est pas tenu compte du montant du chèque de formation éventuellement alloué.
 Arriérés de cotisations AVS
@@ -266,6 +266,8 @@ a) le forfait pour l’entretien correspond au montant du forfait mensuel de bas
 personnes assistées et divisé par le nombre de personnes de la communauté;
 b) le loyer correspond au montant du loyer réel, à concurrence du montant maximal admis selon l'article 3 du présent règlement pour le nombre de personnes de la communauté,
 multiplié par le nombre de personnes assistées et divisé par le nombre de personnes de la communauté.
+3 La présente disposition s'applique au concubin exclu du groupe familial en application de l'article 14 du règlement relatif aux prestations complémentaires familiales, du 27 juin
+2012.(11)
 Art. 11 Cohabitation
 En application de l'article 26, alinéa 2, de la loi, le forfait mensuel pour l’entretien et la participation au loyer du bénéficiaire qui habite avec une autre personne, sans constituer un
 couple de concubins, sans être lié par un partenariat enregistré ou sans former ménage commun au sens de l’article 10 du présent règlement, sont calculés selon les modalités
@@ -302,9 +304,9 @@ suit aucune formation.
 2 L’aide financière exceptionnelle est accordée pour une période initiale de trois mois au maximum, durant laquelle l'Hospice général fait une évaluation et un bilan portant sur les
 compétences, aptitudes et souhaits professionnels du jeune adulte.
 3 Au terme de cette évaluation, l’aide financière en faveur du jeune adulte sans formation est maintenue s'il s’engage dans une démarche d’insertion ou dans la recherche d’un emploi.
+
 Cette aide est complétée par un supplément d’intégration.
 4 L’aide financière est suspendue en cas de refus de collaborer, d’entrer dans une démarche d’insertion ou de recherche d’emploi.
-
 5 Elle est rétablie, sans effet rétroactif, dès que le jeune adulte accepte d’entrer dans une démarche d’insertion ou de recherche d’emploi.
 6 Les personnes visées par l'article 14, alinéa 1, dont le groupe familial compte un ou plusieurs enfants mineurs à charge, bénéficient de l'aide ordinaire. (3)
 Art. 15 Ressortissants d’un Etat auquel la libre circulation des personnes s'applique
@@ -391,9 +393,9 @@ Chapitre III Personnes séjournant dans un établissement
 Art. 20(3) Personnes majeures
 1 En application de l’article 12, alinéa 1, de la loi, les personnes majeures qui séjournent à des fins thérapeutiques, socio-éducatives ou d'hébergement social dans un établissement
 reconnu bénéficient d’une aide financière lorsque leurs ressources, après déduction de la franchise sur le revenu provenant d'une activité lucrative au sens de l'article 8 du présent
+
 règlement, sont insuffisantes pour couvrir le prix de pension et les dépenses prévues à l’alinéa 4, lettres a, b et c.
 2 Le prix de pension fait l’objet d’une convention entre l’établissement de séjour et l’Hospice général. En cas de séjour dans un établissement situé en dehors du canton de Genève et
-
 soumis à la convention intercantonale relative aux institutions sociales, du 13 décembre 2002, le prix de pension est fixé dans la demande de garantie financière établie par le canton
 où l'établissement a son siège.
 3 Le contrat d'aide sociale individuel s'applique :
@@ -420,8 +422,8 @@ Chapitre IV Autres prestations
 Art. 22 Prestations servies par le service des prestations complémentaires (2)
 1 Le service des prestations complémentaires (2) reçoit et instruit les demandes de prestations visées par l'article 3, alinéa 2, de la loi, procède aux calculs, rend les décisions et verse
 les prestations. Le versement de ces prestations émarge à son propre budget.
-2 Les prestations d’aide financière couvrent exclusivement les besoins suivants, dans la mesure où ils ne sont pas couverts par les prestations complémentaires fédérales ou
-cantonales à l’AVS et à l’AI :
+2 Les prestations d'aide financière versées aux personnes qui séjournent durablement dans un établissement médico-social ou dans un établissement accueillant des personnes
+handicapées couvrent exclusivement les besoins suivants, dans la mesure où ils ne sont pas couverts par les prestations fédérales et cantonales complémentaires à l'AVS et à l'AI :(11)
 a) le prix de pension admis par l’Etat;
 b) un forfait pour dépenses personnelles tel que défini par la législation en matière de prestations complémentaires à l'AVS et à l'AI;
 c) la prime d’assurance-maladie obligatoire des soins, dans les limites prévues par l’article 21, alinéa 2, lettre c, de la loi;
@@ -483,7 +485,6 @@ d) le service est l'interlocuteur des prestataires pour ce qui est du suivi indi
 et indicateurs de résultat sont établis trimestriellement et communiqués au département de la solidarité et de l’emploi.
 
 Section 2(7) Stage d'évaluation à l'emploi et mesures d'insertion professionnelle
-
 Art. 23D(7) Inscription au stage d'évaluation à l'emploi
 1 Avant toute inscription au stage d'évaluation à l'emploi, l'Hospice général vérifie que le bénéficiaire dispose de la pleine disponibilité nécessaire pour pouvoir participer au stage de
 manière efficace.
@@ -507,7 +508,7 @@ conditions énumérées à l'article 32, alinéa 3, lettres a à d, de la loi en
 2 Si le service estime la mesure appropriée dans le cadre du plan de réinsertion, il dépose une demande d'allocation de retour en emploi auprès de l'office cantonal de l'emploi. Cette
 demande est accompagnée du contrat de travail de droit privé conclu avec l'entreprise, conforme aux usages professionnels et locaux de la branche.
 3 Déposée auprès de l'office cantonal de l'emploi qui est compétent pour la suite de la procédure, la demande est régie par les articles 23 (préavis de la commission tripartite du marché
-de l'emploi), 27 (montant et versement de l'allocation) et 30 (réserves) du règlement d'exécution de la loi en matière de chômage, du 23 janvier 2008.(11)
+de l'emploi), 27 (montant et versement de l'allocation) et 30 (réserves) du règlement d'exécution de la loi en matière de chômage, du 23 janvier 2008.(12)
 Art. 23G(7) Emploi de solidarité
 1 Les bénéficiaires de prestations d'aide financière peuvent bénéficier d'un emploi de solidarité sans être inscrits auprès de l'office cantonal de l'emploi. Les modalités décrites à l'article
 45G de la loi en matière de chômage, du 11 novembre 1983, s'appliquent.
@@ -568,8 +569,8 @@ couvrir les frais de nourriture, sous réserve de l'article 27, alinéa 1. Les p
 25, alinéa 2.
 Art. 27 Prestations en fonction du comportement
 1 Les personnes qui adoptent un comportement délictueux ou qui ne respectent pas le règlement du foyer ne peuvent pas accéder aux prestations prévues par l'article 26.
-2 Elles touchent les prestations en nature prévues par l'article 24, tant que leur comportement n'est pas conforme aux règles.
 
+2 Elles touchent les prestations en nature prévues par l'article 24, tant que leur comportement n'est pas conforme aux règles.
 3 La situation est revue tous les six mois.
 Art. 28 Travaux d'utilité communautaire
 Les personnes dont le comportement est conforme au règlement du foyer ont la possibilité d'effectuer des travaux d'utilité communautaire ou d'autres activités qui leur sont proposées
@@ -647,8 +648,8 @@ Chapitre VIII(7) Contribution de la famille
 Art. 36 Principe
 1 En application de l'article 10 de la loi, l'Hospice général demande une contribution aux parents qui sont tenus de fournir des aliments en vertu de l'article 328 du code civil suisse.
 2 Le service des prestations complémentaires exerce cette même compétence pour les prestations d'aide financière qu'il verse en application de l'article 3, alinéa 2, de la loi. (3)
-Art. 37 Jeunes adultes
 
+Art. 37 Jeunes adultes
 1 Pour les jeunes adultes au sens de l'article 11, alinéa 3, lettre b, de la loi une contribution est demandée aux parents, pour autant que leur revenu dépasse les montants suivants :
 – 60 000 F pour une personne seule;
 – 80 000 F pour un couple marié ou lié par un partenariat enregistré.
@@ -741,8 +742,9 @@ a. : 21
 8. n.t. : rectification selon 7C/1, B 2 05 (17/2)
 9. n. : 43/4
 10. n. : 17A, 19A; n.t. : 17/3, 19 (note), 33/1
-11. n.t. : 23F/3
-12. n.t. : rectification selon 7C/1, B 2 05 (9/17)
+11. n. : 10/3; n.t. : 22/2 phr. 1
+12. n.t. : 23F/3
+13. n.t. : rectification selon 7C/1, B 2 05 (9/17)
 
 10.12.2007 01.01.2008
 11.11.2008 11.11.2008
@@ -755,5 +757,6 @@ a. : 21
 21.02.2012 21.02.2012
 04.04.2012 14.04.2012
 06.06.2012 13.06.2012
+27.06.2012 01.11.2012
 25.07.2012 01.08.2012
 03.09.2012 03.09.2012
