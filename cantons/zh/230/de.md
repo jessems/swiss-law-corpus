@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/123074/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/123078/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ die Zivilstandskreise fest.
 2 Umfasst ein Kreis das Gebiet mehrerer Gemeinden, so regeln die
 Gemeinden in einem Vertrag, wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan
 zukommen. Die Verordnung regelt das Nähere.
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 1
 
@@ -113,7 +113,7 @@ Vormundschaftsbehörde erfolgt ist; er kann die weitern Erhebungen
 der Vormundschaftsbehörde oder einer andern Kinderschutzbehörde
 übertragen.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 3
 
@@ -188,7 +188,7 @@ Instanz (§ 75), soweit kein Rechtsmittel an das Obergericht gegeben ist (§§ 5
 16. für die Überwachung der Auslosung und Tilgung von Anleihenstiteln (Art. 882 ZGB19),
 17. für die Bewilligung zur Ausgabe von Warenpapieren durch Lagerhalter (Art. 482 und 1153–1155 OR22).
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 5
 
@@ -254,7 +254,7 @@ ZGB19) kann der Bezirksrat Zeugen einvernehmen. Die entsprechenden Bestimmungen 
 (Art. 90–455 ZGB19) können beim Obergericht angefochten werden
 (§§ 50 und 187 ff. GOG2).
 2 Die Vorschriften für das Verfahren der fürsorgerischen Freiheitsentziehung bleiben vorbehalten (§§ 117 a–117 m, und §§ 177 ff. GOG2).
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 7
 
@@ -325,7 +325,7 @@ erstattet hat, auf sein Verlangen Kenntnis zu geben.
 über Verschleppung der Angelegenheit steht jedermann, der ein Interesse hat, die Beschwerde zu (Art. 420 Abs. 2 ZGB19).
 § 64.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 9
 
@@ -393,7 +393,7 @@ Rechnung vorzulegen.
 § 79. 1 Je das zweite Jahr hat der Vormund auch dem Bezirksrat
 die Vermögensrechnung zur Prüfung einzureichen.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 11
 
@@ -461,7 +461,7 @@ Aktiven und Passiven genau verzeichnet, geschätzt und in klare Übersicht gebra
 § 94. Das Inventar ist, sofern Liegenschaften vorhanden sind,
 dem Grundbuchamt zur Revision mitzuteilen.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 13
 
@@ -528,7 +528,7 @@ dasselbe einen Empfangsschein auszustellen; ebenso ist ihm die Aushingabe durch 
 derselben mit dem Schirmbuch zu vergleichen und über das Resultat
 dieser Untersuchung an den Bezirksrat Bericht zu erstatten.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 15
 
@@ -597,7 +597,7 @@ Einweisung einer Person in eine Anstalt (Art. 397a Abs. 1 ZGB19).
 2 Bleibt die Vormundschaftsbehörde untätig oder verweigert sie
 die Anstaltseinweisung zu Unrecht, entscheiden an ihrer Stelle die vormundschaftlichen Aufsichtsbehörden entweder kraft ihrer Aufsichtsbefugnis oder auf Rekurs einer nahestehenden Person.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 17
 
@@ -671,7 +671,7 @@ Entlassung der betroffenen Person.
 3 Gegen den ablehnenden Entscheid kann die betroffene oder eine
 ihr nahestehende Person innert zehn Tagen beim Einzelgericht gemäss
 § 30 GOG2 gerichtliche Beurteilung verlangen.65
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 19
 
@@ -743,7 +743,7 @@ die Siegelung beim Einzelgericht gemäss § 137 lit. b GOG2 beantragen.65
 § 127. 1 Das Erbschaftsinventar enthält ein Verzeichnis der Erbschaftsgegenstände mit Schätzung sowie der Verpflichtungen des Erblassers.
 2 Die Bestimmungen der §§ 94–97 finden entsprechende Anwendung.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 21
 
@@ -811,7 +811,7 @@ Aufzüge, elektrische Leitungen, Kessel, Ventilatoren, Röhrenleitungen, Hammer,
 die zu einem Gebäude oder eine Einfriedigung gehörenden Schlüssel,
 Vorfenster, Fensterladen,
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 23
 
@@ -887,7 +887,7 @@ so ist auch für die Bäume der letzteren Art ein Zwischenraum von 8 m
 zu beobachten.
 2 Baumschulpflanzungen dürfen nicht näher als 1 m an die nachbarliche Grenze gesetzt werden. Die in § 173 festgesetzte Verjährung läuft
 nicht, solange die Baumschule besteht.
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 25
 
@@ -955,7 +955,7 @@ VI. Weitere Beschränkungen
 § 180. Es bleiben vorbehalten die Bestimmungen über die Flurund Feldwege, das Planungs- und Baugesetz10, das Strassengesetz11,
 das Wassergesetz12, das Forstgesetz17 und die Bestimmungen zur Förderung der Landwirtschaft16.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 27
 
@@ -965,11 +965,7 @@ EG zum ZGB
 
 § 181.37
 § 182.
-§ 183. 1 Die Grundeigentümer sind gehalten, den Vermessungsbeamten das Betreten ihrer Grundstücke zum Zwecke der Vornahme
-von Vermessungsarbeiten jeder Art zu gestatten.
-2 Ebenso haben die Grundeigentümer das Anbringen öffentlicher
-Vermessungszeichen zu gestatten.
-3 Der Schaden ist zu ersetzen.
+§ 183.71
 
 VII. Enteignungsähnliche Beschränkungen
 § 183bis. 1 Wirkt eine auf dem Grundeigentum lastende öffentlichrechtliche Eigentumsbeschränkung ähnlich einer Enteignung, so ist
@@ -990,6 +986,10 @@ sich aus feststellen zu lassen.
 fünf Jahren nach ihrer Ausrichtung ganz oder teilweise zurückverlangt
 werden, wenn die Eigentumsbeschränkung nachträglich wesentlich
 gemildert oder beseitigt wird. Bei Handänderungen geht die Rückerstattungspflicht auf den neuen Eigentümer über.
+2 Bei der Festsetzung des Zeitpunktes der Rückerstattung ist auf
+die Verhältnisse des Betroffenen Rücksicht zu nehmen. Wo Gründe
+der Billigkeit es rechtfertigen, ist die Rückerstattung bis spätestens auf
+den Zeitpunkt der Realisierung des erwirkten Vorteils durch Veräusserung oder Überbauung zu verschieben.
 
 28
 
@@ -997,10 +997,6 @@ EG zum ZGB
 
 230
 
-2 Bei der Festsetzung des Zeitpunktes der Rückerstattung ist auf
-die Verhältnisse des Betroffenen Rücksicht zu nehmen. Wo Gründe
-der Billigkeit es rechtfertigen, ist die Rückerstattung bis spätestens auf
-den Zeitpunkt der Realisierung des erwirkten Vorteils durch Veräusserung oder Überbauung zu verschieben.
 3 Das Gemeinwesen hat die Pflicht zur Rückerstattung der Entschädigung im Grundbuch anmerken zu lassen.
 4 Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von
 Privatrechten13 Anwendung.
@@ -1026,8 +1022,11 @@ da an auch über offenen (apern) Boden mit Wagen gefahren werden,
 insofern kein anderer Weg ohne namhafte Erschwerung benutzt werden kann.
 § 188. Die Breite der Wege und das Mass des freien Luftraumes
 über denselben werden durch die Landessitte und das Bedürfnis bestimmt.
-
-1. 1. 12 - 75
+§ 189. Das Weiderecht ist von seiten des belasteten Grundeigentümers jederzeit ablösbar gegen volle Entschädigung des Berechtigten,
+sei es durch Bezahlung oder einstweilige Versicherung und Verzinsung
+einer dem schatzungsmässigen Werte des Rechts entsprechenden
+Geldsumme, sei es durch eigentümliche Überlassung eines entsprechenden Teils des pflichtigen Grundstückes an den Berechtigten.
+1. 10. 12 - 78
 
 29
 
@@ -1035,10 +1034,6 @@ insofern kein anderer Weg ohne namhafte Erschwerung benutzt werden kann.
 
 EG zum ZGB
 
-§ 189. Das Weiderecht ist von seiten des belasteten Grundeigentümers jederzeit ablösbar gegen volle Entschädigung des Berechtigten,
-sei es durch Bezahlung oder einstweilige Versicherung und Verzinsung
-einer dem schatzungsmässigen Werte des Rechts entsprechenden
-Geldsumme, sei es durch eigentümliche Überlassung eines entsprechenden Teils des pflichtigen Grundstückes an den Berechtigten.
 § 190. Erstreckt sich das Weiderecht über mehrere verbundene
 Grundstücke, die verschiedenen Eigentümern zugehören, so ist ein
 einzelner Grundeigentümer gegen den Willen der Mehrheit und unter
@@ -1058,33 +1053,24 @@ liegenden Rechte und der Beschränkung des Gerechtigkeitsbesitzes zu
 einem Sechstel bis zu einem Achtel des gesamten Grundstückes anzuschlagen.
 
 E. Grundpfandrechtliche Bestimmungen
-
+§ 194. Von Gesetzes wegen bestehen folgende Pfandrechte:
+zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung15),
+b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des
+genannten Gesetzes,
 a.
 
 30
 
-§ 194. Von Gesetzes wegen bestehen folgende Pfandrechte:
-zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung15),
-
 EG zum ZGB
-
-b.
-
-c.42
 
 230
 
-für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des
-genannten Gesetzes,
-zugunsten des Staates oder der Gemeinden für Forderungen, die
+c.42 zugunsten des Staates oder der Gemeinden für Forderungen, die
 ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen
 einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz12),
-
 d.
 e.47 zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz9),
-42
-f.
-zugunsten des Staates, der Gemeinden und der Werkträger für
+f.42 zugunsten des Staates, der Gemeinden und der Werkträger für
 Beiträge und Anschlussgebühren für öffentliche Unternehmungen
 und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von
 der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz10) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz12),
@@ -1106,24 +1092,27 @@ nach dem Zeitpunkt der Entstehung der Forderung. Sie gehen allen
 übrigen Pfandrechten vor. Ihre eigene Rangordnung bestimmt sich
 nach der Reihenfolge ihrer Aufzählung in § 194. Die in § 194 lit. f
 genannten Pfandrechte stehen untereinander im gleichen Rang.
-
-1. 1. 12 - 75
-
-31
-
-230
-
-EG zum ZGB
-
 § 197. Einen gesetzlichen Anspruch auf Errichtung eines Grundpfandrechts haben:
 a. und b.
 c. die Gemeinden für die Kosten des Vollzugs und der Ausführung
 von Quartierplänen sowie von Vollstreckungsmassnahmen, soweit sie Grundstücke betreffen,
-d. Staat, Gemeinden und andere Träger öffentlicher Werke für
+
+1. 10. 12 - 78
+
+31
+
+230
+d.
+e.41
+
+EG zum ZGB
+
+Staat, Gemeinden und andere Träger öffentlicher Werke für
 Gebühren aus der Inanspruchnahme öffentlichen Grundes.
-e.41 der Staat für Staatsbeiträge an Investitionen, soweit nicht von
+der Staat für Staatsbeiträge an Investitionen, soweit nicht von
 Gesetzes wegen Pfandrechte gemäss § 194 lit. c und f bestehen
 und die Staatsbeiträge nicht Gemeinden oder Gemeindeverbindungen ausgerichtet werden.
+
 § 198. Auf Grundstücke, die zur Erfüllung der gemäss der Gesetzgebung unerlässlichen öffentlichen Aufgaben der Gemeinde bestimmt sind, darf ohne Zustimmung des Regierungsrates ein Grundpfand nicht errichtet werden.29
 § 199. Will der Eigentümer eines durch Brand zerstörten oder
 beschädigten Gebäudes dasselbe nicht wiederherstellen, so sind die
@@ -1142,6 +1131,9 @@ Bewilligung des Regierungsrates. Sie darf nur vertrauenswürdigen
 Personen erteilt werden.
 2 Der Regierungsrat ist ermächtigt, solche Bewilligungen inskünftig nur noch an öffentliche Anstalten des Kantons oder der Gemeinden sowie an gemeinnützige Unternehmungen zu erteilen (Art. 907
 ZGB19).
+§ 203. 1 Der Pfandleiher darf an Zins nicht mehr als 1% für den
+Monat beziehen.
+2 Der Zins darf nicht vorausgenommen werden.
 
 32
 
@@ -1149,9 +1141,6 @@ EG zum ZGB
 
 230
 
-§ 203. 1 Der Pfandleiher darf an Zins nicht mehr als 1% für den
-Monat beziehen.
-2 Der Zins darf nicht vorausgenommen werden.
 § 204. 1 Der Pfandleiher ist berechtigt, bei der Hingabe eines
 Darlehens und bei der Erneuerung eines solchen für mindestens sechs
 Monate eine Einschreibgebühr von höchstens 20 Rappen zu beziehen.
@@ -1178,8 +1167,10 @@ bestimmen, in welcher sie auf die Gant zu bringen sind.
 § 210. Ist der Anspruch des Verpfänders auf den Überschuss des
 Pfanderlöses durch Verjährung erloschen, so fällt der hinterlegte Betrag in das Armengut der Gemeinde.
 § 211.64
+§ 212.56, 63 1 Pfandleiher sind zu ordnungsgemässer Führung von
+Geschäftsbüchern nach den Grundsätzen einer kaufmännischen Buchführung und zur Aufbewahrung der Geschäftspapiere verpflichtet.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 33
 
@@ -1187,9 +1178,8 @@ Pfanderlöses durch Verjährung erloschen, so fällt der hinterlegte Betrag in d
 
 EG zum ZGB
 
-§ 212.56, 63 1 Pfandleiher sind zu ordnungsgemässer Führung von
-Geschäftsbüchern nach den Grundsätzen einer kaufmännischen Buchführung und zur Aufbewahrung der Geschäftspapiere verpflichtet.
 2 Die Verordnung18 regelt die Einzelheiten über die Geschäftsführung und deren Kontrolle.
+
 § 213.56, 63 Sind die für die Erteilung der Bewilligung als Pfandleiher notwendigen Voraussetzungen nicht mehr vorhanden oder wird
 den §§ 204 bis 211 dieses Gesetzes oder den gestützt darauf erlassenen
 Verordnungen wiederholt oder in grober Weise zuwidergehandelt,
@@ -1215,6 +1205,7 @@ G. Grundbuchwesen56
 § 217. Die Anlage des Grundbuches erfolgt nach politischen
 Gemeinden. Das Obergericht kann für einzelne Gemeinden andere
 Vorschriften aufstellen.
+
 34
 
 EG zum ZGB
@@ -1231,9 +1222,7 @@ Ausstellung, Prüfung und Unterzeichnung der Pfandtitel6. Es kann für
 die Kontrolle weitere Bestimmungen aufstellen.
 § 221.40 Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchämter und die Gebühren richten sich nach
 dem Notariatsgesetz4.
-§ 222. Über die Nachführung der Vermessungswerke erlässt der
-Regierungsrat eine Verordnung, durch welche die Wahl, die Obliegenheiten und die Besoldungen der Nachführungsgeometer sowie die
-Beaufsichtigung der Nachführungsarbeiten und die Nachführungskosten geregelt werden.
+§ 222.71
 
 Fünfter Abschnitt: Obligationenrecht
 A. Versteigerung
@@ -1241,7 +1230,7 @@ A. Versteigerung
 und öffentlichrechtlichen Korporationen über den Ertrag der Gemeinde- oder Korporationsgüter, die Jahresnutzungen, die Verpachtung der gemeinsamen Grundstücke und über das Halten von Zuchttieren.
 §§ 224–229.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 35
 
@@ -1306,7 +1295,7 @@ des Kreises zuständig, in welchem das Grundstück oder ein Teil davon
 liegt. Die Beurkundung von Rechtsgeschäften über mehrere, in verschiedenen Kreisen gelegene Grundstücke kann von jedem Notar vorgenommen werden, in dessen Kreis ein Grundstück oder ein Teil eines
 Grundstücks liegt.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 37
 
@@ -1384,7 +1373,7 @@ ist erforderlich,
 der Beglaubigung ausdrücklich zu erwähnen,
 2. dass die Abschrift oder Kopie mit dem Original verglichen wurde.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 39
 
@@ -1452,7 +1441,7 @@ oder teilweise zur Befriedigung des Gläubigers verwendet worden, so
 hat der Geschreite das Rückgriffsrecht gegen den eigentlichen Schuldner, nicht aber gegen die Mitgeschreiten.
 §§ 263–265.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 41
 
@@ -1466,8 +1455,7 @@ ZGB19).
 2 Der Zeitpunkt der Einführung für die einzelnen Gemeinden oder
 Gemeindeteile (§ 217) wird durch das Obergericht bestimmt32; es entscheidet über den Umfang der Bereinigung der bestehenden dinglichen Rechte (Art. 43 Schlusstitel ZGB19) und trifft die erforderlichen
 Anordnungen.
-3 Der Zeitpunkt der Durchführung der Vermessung für die einzelnen Gemeinden wird durch den Regierungsrat nach Anhörung des
-Obergerichtes bestimmt.
+3 . . .71
 § 267. Zur Bereinigung der Pfandbelastungen kann vor der Anlegung des Grundbuches die Ablösung aller ältern Pfandrechte, unter
 Beobachtung der gesetzlichen Aufkündigungsfristen und Termine,
 angeordnet werden, auch wenn nach dem Inhalt der Pfandtitel die
@@ -1498,9 +1486,7 @@ EG zum ZGB
 Grundbuchverwalter, wenn ein von ihm anzustellender Sühnversuch
 erfolglos bleibt, ungeachtet des Streitwerts an das Einzelgericht gewiesen.
 2 Das Gericht teilt den rechtskräftigen Entscheid dem Grundbuchverwalter mit.
-§ 272. Der Regierungsrat erlässt Vorschriften über die Kostentragung für die Vermarkung und Vermessung der Grundstücke sowie
-für die Einführung des Grundbuches. Diese Vorschriften unterliegen
-der Genehmigung des Kantonsrates.
+§ 272.71
 § 273. Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auch über die Eintragung der Flurwege, werden,
 soweit deren Erlass Sache des Kantons ist, durch eine Verordnung des
 Obergerichts6 festgestellt.
@@ -1522,8 +1508,10 @@ Zivilgesetzbuch19 als ergänzendes Recht.
 § 276. 1 Das bisherige kantonale Privatrecht ist aufgehoben, es sei
 denn, dass sich aus dem Zivilgesetzbuch19 oder dem Einführungsgesetz
 der Fortbestand desselben ergibt.
+2 Das kantonale öffentliche Recht bleibt bestehen, soweit sich nicht
+aus dem Zivilgesetzbuch19 oder dem Einführungsgesetz Abänderungen ergeben.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 43
 
@@ -1531,9 +1519,9 @@ der Fortbestand desselben ergibt.
 
 EG zum ZGB
 
-2 Das kantonale öffentliche Recht bleibt bestehen, soweit sich nicht
-aus dem Zivilgesetzbuch19 oder dem Einführungsgesetz Abänderungen ergeben.
-3 Insbesondere sind aufgehoben:
+3
+
+Insbesondere sind aufgehoben:
 a. das Privatrechtliche Gesetzbuch vom 4. September 1887,
 b. vom Gesetz betreffend die Einführung des Bundesgesetzes über
 Schuldbetreibung und Konkurs vom 5. Juli 1891 §§ 19–36, 38, 40–
@@ -1545,7 +1533,6 @@ vom 23. Juni 1831,
 e. die Verordnung betreffend die Rekurs- und Appellationsfristen im
 Verwaltungsfach vom 29. Juni 1844,
 f. die Verordnung betreffend die Sicherstellung von Verlassenschaften vom 8. April 1903.
-
 § 277.
 § 278. Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen
 Zivilgesetzbuch19 (1. Januar 1912) in Kraft, soweit sich nicht aus seinem Inhalt die frühere Anwendung ergibt.
@@ -1563,6 +1550,12 @@ LS 211.1.
 9 LS 631.1.
 10 LS 700.1.
 11 LS 722.1.
+12 LS 724.11.
+13 LS 781.
+14 LS 833.1.
+15 LS 862.1.
+16 LS 910.1.
+17 LS 921.1.
 2
 
 44
@@ -1571,16 +1564,10 @@ EG zum ZGB
 
 230
 
-12
+18
 
-LS 724.11.
-LS 781.
-14 LS 833.1.
-15 LS 862.1.
-16 LS 910.1.
-17 LS 921.1.
-18 LS 954.2.
-19 SR 210.
+LS 954.2.
+SR 210.
 20 SR 211.112.2.
 21 SR 211.231.
 22 SR 220.
@@ -1614,23 +1601,23 @@ Kraft seit 1. Januar 1993 (OS 52, 255).
 43 Eingefügt durch G vom 20. Februar 1994 (OS 52, 817). In Kraft seit 1. November 1994 (OS 52, 819).
 44 Eingefügt durch G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar
 1996 (OS 53, 170).
-13
-
-1. 1. 12 - 75
-
-45
-
-230
-45
-
-EG zum ZGB
-
-Fassung gemäss G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996
+45 Fassung gemäss G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996
 (OS 53, 170).
 46 Aufgehoben durch G vom 24. September 1995 (OS 53, 271). In Kraft seit
 1. Januar 1996 (OS 53, 301).
 47 Fassung gemäss G vom 8. Juni 1997 (OS 54, 193). In Kraft seit 1. Januar 1999.
-48 Fassung gemäss G vom 7. Juni 1998 (OS 54, 658). In Kraft seit 1. April 1999
+19
+
+1. 10. 12 - 78
+
+45
+
+230
+48
+
+EG zum ZGB
+
+Fassung gemäss G vom 7. Juni 1998 (OS 54, 658). In Kraft seit 1. April 1999
 (OS 55, 160).
 49 Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli
 1999 (OS 55, 62).
@@ -1665,6 +1652,11 @@ Kraft seit 1. Januar 2008.
 Kraft seit 1. Januar 2008.
 63 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
+64 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+65 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 574; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
 
 46
 
@@ -1672,14 +1664,9 @@ EG zum ZGB
 
 230
 
-64
+66
 
-Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
-2010.
-65 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
-und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 574; ABl 2009, 1489).
-In Kraft seit 1. Januar 2011.
-66 Eingefügt durch G vom 30. Mai 2011 (OS 66, 643; ABl 2010, 1791). In Kraft
+Eingefügt durch G vom 30. Mai 2011 (OS 66, 643; ABl 2010, 1791). In Kraft
 seit 1. Januar 2012.
 67 Fassung gemäss G vom 30. Mai 2011 (OS 66, 643; ABl 2010, 1791). In Kraft
 seit 1. Januar 2012.
@@ -1689,7 +1676,9 @@ seit 1. Januar 2012.
 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
 70 Aufgehoben durch G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011
 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
+71 Aufgehoben durch Kantonales Geoinformationsgesetz vom 24. Oktober 2011
+(OS 67, 330; ABl 2010, 1280). In Kraft seit 1. November 2012.
 
-1. 1. 12 - 75
+1. 10. 12 - 78
 
 47
