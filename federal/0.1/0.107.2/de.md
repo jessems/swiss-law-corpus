@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie"
 lang: "de"
-version: "2012-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20120305/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20120305-de-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20121101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. September 2006
 In Kraft getreten für die Schweiz am 19. Oktober 2006
 
-(Stand am 5. März 2012)
+(Stand am 1. November 2012)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass es zur weiteren Verwirklichung der Ziele des Übereinkommens
@@ -438,7 +438,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 5. März 20129
+Geltungsbereich am 1. November 20129
 Vertragsstaaten
 
 Ratifikation
@@ -480,11 +480,9 @@ Costa Rica
 Côte d’Ivoire
 Dänemark* c
 Deutschland**
-Dschibuti
 Dominica
 Dominikanische Republik
-Ecuador
-El Salvador*
+Dschibuti
 
 19. September 2002 B
 5. Februar
@@ -541,14 +539,10 @@ El Salvador*
 2003
 15. Juli
 2009
-27. April
-2011
 20. September 2002 B
 6. Dezember 2006 B
-30. Januar
-2004
-17. Mai
-2004
+27. April
+2011
 
 19. Oktober
 2002
@@ -615,22 +609,18 @@ El Salvador*
 2003
 15. August
 2009
-27. Mai
-2011
 20. Oktober
 2002
 6. Januar
 2007
-29. Februar
-2004
-17. Juni
-2004
+27. Mai
+2011
 
 9
 
 10
 
-AS 2006 5451, 2007 1325, 2008 615, 2009 57 7099, 2011 511 und 2012 1487.
+AS 2006 5441, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
 (www.eda.admin.ch/vertraege).
 
@@ -645,8 +635,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ecuador
+El Salvador*
 Eritrea
 Estland
+Finnland
 Frankreich**
 Gabun
 Gambia
@@ -660,6 +653,7 @@ Guyana
 Heiliger Stuhl
 Honduras
 Indien
+Indonesien
 Irak
 Iran
 Island
@@ -683,18 +677,17 @@ Korea (Süd-)*
 Kroatien
 Kuba
 Kuwait*
-Laos*
-Lesotho
-Lettland
-Libanon
-Libyen
-Litauen
-Luxemburg
 
+30. Januar
+2004
+17. Mai
+2004
 16. Februar
 2005 B
 3. August
 2004
+1. Juni
+2012
 5. Februar
 2003
 1. Oktober
@@ -719,6 +712,7 @@ Luxemburg
 2002 B
 16. August
 2005
+24. September 2012
 24. Juni
 2008 B
 26. September 2007 B
@@ -756,20 +750,16 @@ Luxemburg
 25. September 2001
 26. August
 2004 B
-20. September 2006
-24. September 2003
-22. Februar
-2006
-8. November 2004
-18. Juni
-2004 B
-5. August
-2004 B
-2. September 2011
 
+29. Februar
+2004
+17. Juni
+2004
 16. März
 2005
 3. September 2004
+1. Juli
+2012
 5. März
 2003
 1. November 2007
@@ -792,6 +782,8 @@ Luxemburg
 8. Juni
 2002
 16. September 2005
+24. Oktober
+2012
 24. Juli
 2008
 26. Oktober
@@ -834,18 +826,7 @@ Luxemburg
 18. Januar
 2002
 26. September 2004
-20. Oktober
-2006
-24. Oktober
-2003
-22. März
-2006
-8. Dezember 2004
-18. Juli
-2004
-5. September 2004
-2. Oktober
-2011
+
 11
 
 0.107.2
@@ -859,8 +840,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Laos*
+Lesotho
+Lettland
+Libanon
+Libyen
+Litauen
+Luxemburg
 Madagaskar
 Malawi
+Malaysia*
 Malediven
 Mali
 Malta
@@ -869,6 +858,7 @@ Mauretanien
 Mauritius
 Mazedonien
 Mexiko
+Mikronesien
 Moldau*
 Monaco
 Mongolei
@@ -893,21 +883,22 @@ Panama
 Paraguay
 Peru
 Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
-San Marino
-Saudi-Arabien
-Schweden* **
-Schweiz
-Senegal
-Serbien
-Sierra Leone
 
+20. September 2006
+24. September 2003
+22. Februar
+2006
+8. November 2004
+18. Juni
+2004 B
+5. August
+2004 B
+2. September 2011
 22. September 2004
 7. Oktober
 2009
+12. April
+2012 B
 10. Mai
 2002
 16. Mai
@@ -923,6 +914,8 @@ Sierra Leone
 2003
 15. März
 2002
+23. April
+2012
 12. April
 2007
 24. September 2008
@@ -945,9 +938,23 @@ Sierra Leone
 17. Oktober
 2006
 
+20. Oktober
+2006
+24. Oktober
+2003
+22. März
+2006
+8. Dezember 2004
+18. Juli
+2004
+5. September 2004
+2. Oktober
+2011
 22. Oktober
 2004
 7. November 2009
+12. Mai
+2012
 10. Juni
 2002
 16. Juni
@@ -963,6 +970,8 @@ Sierra Leone
 17. November 2003
 15. April
 2002
+23. Mai
+2012
 12. Mai
 2007
 24. Oktober
@@ -1007,24 +1016,6 @@ Sierra Leone
 2002
 28. Mai
 2002
-4. Februar
-2005
-16. Mai
-2003
-14. März
-2002 B
-18. Oktober
-2001
-26. September 2011
-18. August
-2010 B
-19. Januar
-2007
-19. September 2006
-5. November 2003
-10. Oktober
-2002
-17. September 2001
 
 10. Oktober
 2010
@@ -1046,25 +1037,6 @@ Sierra Leone
 2002
 28. Juni
 2002
-4. März
-2005
-16. Juni
-2003
-14. April
-2002
-18. Januar
-2002
-26. Oktober
-2011
-18. September 2010
-19. Februar
-2007
-19. Oktober
-2006
-5. Dezember 2003
-10. November 2002
-18. Januar
-2002
 
 12
 
@@ -1079,6 +1051,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Polen
+Portugal
+Ruanda
+Rumänien
+San Marino
+Saudi-Arabien
+Schweden* **
+Schweiz
+Senegal
+Serbien
+Sierra Leone
 Simbabwe
 Slowakei
 Slowenien
@@ -1087,6 +1070,8 @@ Sri Lanka
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Suriname
+Swasiland
 Syrien*
 Tadschikistan
 Tansania
@@ -1107,8 +1092,25 @@ Venezuela
 Vereinigte Staaten*
 Vereinigtes Königreich
 Vietnam
-Zypern**
 
+4. Februar
+2005
+16. Mai
+2003
+14. März
+2002 B
+18. Oktober
+2001
+26. September 2011
+18. August
+2010 B
+19. Januar
+2007
+19. September 2006
+5. November 2003
+10. Oktober
+2002
+17. September 2001
 14. Februar
 2012 B
 25. Juni
@@ -1120,6 +1122,9 @@ Zypern**
 30. Juni
 2003 B
 2. November 2004 B
+18. Mai
+2012
+24. September 2012 B
 15. Mai
 2003 B
 5. August
@@ -1155,9 +1160,26 @@ Zypern**
 20. Februar
 2009
 20. Dezember 2001
-6. April
-2006
 
+4. März
+2005
+16. Juni
+2003
+14. April
+2002
+18. Januar
+2002
+26. Oktober
+2011
+18. September 2010
+19. Februar
+2007
+19. Oktober
+2006
+5. Dezember 2003
+10. November 2002
+18. Januar
+2002
 14. März
 2012
 25. Juli
@@ -1173,6 +1195,10 @@ Zypern**
 30. Juli
 2003
 2. Dezember 2004
+18. Juni
+2012
+24. Oktober
+2012
 15. Juni
 2003
 5. September 2002
@@ -1210,8 +1236,23 @@ Zypern**
 2009
 18. Januar
 2002
-6. Mai
-2006
+
+13
+
+0.107.2
+
+Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Zentralafrikanische Republik
+Zypern**
+
+24. Oktober
+6. April
 
 *
 **
@@ -1221,6 +1262,17 @@ b
 c
 d
 e
+
+14
+
+Inkrafttreten
+
+2012
+2006
+
+24. November 2012
+6. Mai
+2006
 
 Vorbehalte und Erklärungen.
 Einwendungen.
@@ -1233,11 +1285,3 @@ Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Hongkong.
 Das Protokoll gilt nicht für die Färöer und Grönland.
 Das Protokoll gilt nicht für Tokelau.
 Für das Königreich in Europa.
-
-13
-
-0.107.2
-
-14
-
-Menschenrechte und Grundfreiheiten
