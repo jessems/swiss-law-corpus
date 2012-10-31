@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05.01"
 title: "Règlement d’exécution de la loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/176422/fr"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/176423/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31509"
 format: "pdf"
 ---
@@ -646,8 +646,8 @@ a) qui, après en avoir été requis, ne justifient pas qu’un échange avec un
 sans inconvénients majeurs pour eux;
 b) qui ne respectent pas les conditions d’occupation du logement telles que fixées à l’article 31B de la loi, notamment
 ne respectent pas le taux d’occupation de leur logement fixé à l’article 7, alinéa 2, du présent règlement (sousoccupation) ou qui sous-louent tout ou partie de leur logement (conformément à l’article 5, alinéa 3);
-c) qui peuvent bénéficier ou bénéficient de l’aide prévue par la loi sur les prestations cantonales complémentaires à
-l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 25 octobre 1968;(16)
+c) qui peuvent bénéficier ou bénéficient des prestations cantonales complémentaires à l'AVS/AI, prévues au titre II de la
+loi sur les prestations complémentaires cantonales, du 25 octobre 1968;(30)
 d) qui peuvent bénéficier ou bénéficient de l’aide prévue par la loi sur les prestations fédérales complémentaires à
 
 l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 14 octobre 1965;(16)
@@ -3067,3 +3067,9 @@ n.t. : 50/2, 55/a, 56/2, 57, 61/e, 78/1, 78/2, 79/1, 79/4, 80/3, 81/1, 82/3
 14.12.2011
 
 01.04.2012
+
+30. n.t. : 22/1c
+
+27.06.2012
+
+01.11.2012
