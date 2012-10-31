@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2012-02-15"
-source: "https://www.lexfind.ch/tolv/176764/fr"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/176765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ a) des articles 45D et suivants de la loi en matière de chômage, du 11 novembr
 sociale (emplois de solidarité);
 b) de la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007;
 c) de la loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 14 octobre 1965;
-d) de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 25 octobre 1968.
+d) de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968. (23)
 Art. 8B (22) Titres équivalents à un acte de défaut de biens
 Sont considérés comme équivalents à un acte de défaut de biens les titres suivants :
 a) avis de suspension de faillite faute d’actif;
@@ -97,8 +97,7 @@ de la loi sur l'imposition des personnes physiques, du 27 septembre 2009.(18)
 3 Les personnes visées par l'article 20, alinéa 2, de la loi peuvent, en application de l'article 23, alinéa 5, de la loi, obtenir un subside lorsque leur revenu brut fiscal, réalisé 2 ans avant
 l'année d'ouverture du droit aux subsides, multiplié par le coefficient 0,95, augmenté du 15 e de la fortune brute, ne dépasse pas les montants figurant à l'article 10B. Pour le calcul de la
 fortune brute, l'abattement mentionné à l'alinéa 1 n'est pas pris en compte.
-Assurés dont le revenu déterminant
-est inférieur à la limite fixée
+Assurés dont le revenu déterminant est inférieur à la limite fixée
 
 4 Sont visés par l'article 20, alinéa 3, lettre a, de la loi les assurés qui ne sont pas au bénéfice de prestations d'aide sociale et dont le revenu déterminant est inférieur aux montants
 suivants :
@@ -189,7 +188,17 @@ il est égal à la moitié de la prime moyenne cantonale fixée par le Départem
 3 Pour les jeunes assurés majeurs visés par l'article 20, alinéa 3, lettre b, de la loi, le montant des subsides est égal à la moitié de la prime moyenne cantonale fixée par le
 Département fédéral de l'intérieur, arrondie au franc supérieur.
 4 Le versement des subsides cesse le jour du départ de Suisse de l'assuré bénéficiaire.
-Art. 11A(17) Assurés au bénéfice de prestations de l'Etat
+Art. 11A(23) Assurés bénéficiaires de prestations complémentaires familiales
+1 En application de l'article 22, alinéa 7, de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997, les bénéficiaires de prestations complémentaires familiales, y
+compris celles d'aide sociale dues en vertu de l'article 3, alinéa 2, lettre c, de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007, ont droit à un subside correspondant :
+a) aux subsides partiels tels que définis par l'article 11, alinéas 1 et 2, du présent règlement, pour les assurés du groupe A;
+b) à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l’intérieur, arrondie au franc supérieur, par jeuneassuré majeur au sens de l'article 20, alinéa 3,
+lettre b, de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997.
+2 La part de l'excédent de dépenses, après déduction du subside défini selon l'alinéa 1, destinée à la couverture de la prime de l'assurance obligatoire des soins, est versée par le
+service des prestations complémentaires au bénéficiaire.
+3 Au cas où le bénéficiaire cesse d'avoir droit aux prestations complémentaires familiales en cours d'année, il continue à bénéficier, jusqu'à la fin de l'année en cours, des subsides
+visés à l'alinéa 1. En cas de justes motifs, le service peut, à la demande du service des prestations complémentaires, ne pas maintenir ce subside.
+Art. 11B(23) Autres assurés au bénéfice de prestations de l'Etat (23)
 1 Les bénéficiaires de prestations de l’Hospice général obtiennent le subside partiel maximum, tel que défini à l’article 11, alinéas 1 à 3, du présent règlement ainsi qu’un complément
 destiné à couvrir le solde de la prime d’assurance-maladie obligatoire des soins, défini par l’article 21, alinéa 2, lettre c, de la loi sur l’insertion et l’aide sociale individuelle, du 22 mars
 2007. Toutefois, ce complément ne peut dépasser le montant de la prestation d’aide sociale calculé par l’Hospice général en application de la loi précitée.(22)
@@ -206,7 +215,7 @@ b) les personnes visées à l’article 11, alinéa 4, lettres c et e, de la loi
 c) les enfants pris en charge par le service de protection des mineurs dont les parents sont bénéficiaires de prestations d’aide sociale. (22)
 6 Lorsqu’un subside est octroyé en cours d’année à un bénéficiaire en vertu de l’alinéa 5, il peut exceptionnellement couvrir la prime effective facturée par l’assureur jusqu’au prochain
 terme de résiliation du contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur.
-Art. 11B(17) Attribution des subsides
+Art. 11C(23) Attribution des subsides
 1 Est considérée comme dernière taxation au sens de l'article 23, alinéa 1, de la loi, la taxation définie à l'article 2A du règlement d'exécution de la loi sur le revenu déterminant le droit
 aux prestations sociales cantonales, du 6 décembre 2006. Les situations visées par les articles 13A à 13D du présent règlement sont réservées.(16)
 2 Lorsque la taxation est notifiée après le 30 novembre de l'année d'ouverture du droit aux subsides, ceux-ci sont accordés, en application de l'article 4, lettre a, du règlement
@@ -260,6 +269,7 @@ b) pour les assurés visés par l'article 20, alinéa 3, lettre a, de la loi, il
 en application du calcul figurant à l'article 13A, alinéa 4;
 c) pour les assurés visés par l'article 20, alinéa 3, lettre b, l'article 13A, alinéa 4, s'applique uniquement au revenu qui a subi une diminution durable et notable.
 3 En dérogation à l'article 13A, alinéa 3, du présent règlement, l'aggravation de la situation économique des assurés visés par l'article 20, alinéa 2, de la loi, est considérée comme
+
 notable lorsqu'elle engendre une diminution de 20% ou plus du revenu déterminant calculé en application de l'article 13C, alinéa 2, lettre a, du présent règlement, par rapport au revenu
 déterminant calculé en application de l'article 10, alinéa 3, du présent règlement.(22)
 Art. 13D(16) Amélioration de la situation
@@ -267,7 +277,6 @@ Art. 13D(16) Amélioration de la situation
 cours d'année de manière à avoir une incidence sur l'attribution des subsides.
 2 Le service détermine, en application de l'article 13A, alinéa 4, respectivement de l'article 13C, alinéa 2, du présent règlement, si le subside est maintenu.
 3 Lorsqu’il s'avère que le revenu déterminant de l’année d'octroi des subsides, calculé en application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du
-
 19 mai 2005, dépasse les limites de revenus fixées par l'article 10B du présent règlement et qu'il est supérieur d’au moins 10 000 F au revenu calculé selon l'article 13A, alinéa 4,
 respectivement selon l'article 13C, alinéa 2, du présent règlement, les subsides sont considérés comme indûment touchés. Le service en demande la restitution conformément à l’article
 33 de la loi.
@@ -399,6 +408,10 @@ Entrée en vigueur
 01.01.2011
 15.02.2012
 
+27.06.2012
+
+01.11.2012
+
 Modifications :
 1. n.t. : 11/2
 2. n.t. : 11/2
@@ -431,3 +444,5 @@ n.t. : 10B/3, 11
 22. n. : chap. IIA, 8B, 8C, 8D, 8E, 13/3, 13/4, 13A/5, 13C/3, 14/3, 14/4, 14/5, 14A, 14B, 21;
 n.t. : 7/1, 8, 8A, 11A/1, 11A/2, 11A/5, 13/2, 14/1, 14/2;
 a. : 9
+23. n. : (d.: 11A-11B >> 11B-11C) 11A;
+n.t. : 8A/d, 11B (note)
