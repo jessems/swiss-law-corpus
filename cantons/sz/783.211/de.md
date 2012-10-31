@@ -1,131 +1,165 @@
 ---
 jurisdiction: "SZ"
 number: "783.211"
-title: "Verordnung über den Bau und Betrieb von Luftseilbahnen"
+title: "Verordnung über Seilbahnen und Skilifte"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82470/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/82472/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16725"
 format: "pdf-layout"
 ---
 
-# Verordnung über den Bau und Betrieb von Luftseilbahnen[^1]
+# Verordnung über Seilbahnen und Skilifte[^1]
 
-(Vom 29. September 1934)
+(Vom 23. Oktober 2012)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf den Bundesratsbeschluss über die Beförderung von Personen auf den zu land- und forstwirtschaftlichen Zwecken erstellten Luftseilbahnanlagen, vom 13. Oktober 1932, und den Bundesratsbeschluss über die land- und forstwirtschaftlichen Zwecken dienenden Luftseilbahnanlagen mit Personenbeförderung ohne Bundeskonzessionen, vom 3. Juli 1934,
+in Ausführung von § 3 des Kantonsratsbeschlusses über den Beitritt des Kantons Schwyz zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom 15. Dezember 1953 (Konkordat)[^2] sowie von Art. 4 Abs. 4 der Verordnung über Seilbahnen und Personenbeförderung vom 21. Dezember 2006 (SebV)[^3],
 
 beschliesst:
 
-# I. Luftseilbahnen mit eidgenössischer Bewilligung
+# I. Allgemeine Bestimmungen
 
-###### § 1 Gewerbs- und regelmässige Personenbeförderung
+###### § 1 Gegenstand
 
-<sup>1</sup> Für den Bau und gewerbsmässigen Betrieb einer Luftseilbahn, die der regelmässigen Beförderung von Personen dient, ist gemäss dem Postverkehrsgesetz vom 2. Oktober 1924 eine Bewilligung des Bundes notwendig.
+<sup>1</sup> Diese Verordnung regelt die Zuständigkeiten und das Verfahren bei der Bewilligung und Kontrolle der nicht eidgenössisch konzessionierten Seilbahnen, Skilifte und Schrägaufzüge im Sinne der Seilbahngesetzgebung des Bundes und des Konkordats.
 
-<sup>2</sup> Die Bewilligung wird gemäss den Vorschriften des eidgenössischen Post- und Eisenbahndepartementes über den Bau von Luftseilbahnen für Personenbeförderung vom 1. Januar 1933 erteilt.
+<sup>2</sup> Vorbehalten bleiben die Vorschriften des Reglements der Konkordatskonferenz über Bau und Betrieb der nicht eidgenössisch konzessionierten Seilbahnen, Skilifte und Schrägaufzüge vom 18. Oktober 1954 (Reglement).[^4]
 
-<sup>3</sup> Das Gesuch ist dem eidgenössischen Post- und Eisenbahndepartement mit den in den Vorschriften vom 1. Januar 1933 vorgesehenen Unterlagen einzureichen.
+###### § 2 Sprachliche Gleichbehandlung
 
-# II. Luftseilbahnen ohne Bewilligung
+Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Männer.
 
-###### § 2[^2]
+# II. Zuständigkeiten
 
-###### § 3 Verbot der Personenbeförderung
+###### § 3 Fachstelle
 
-<sup>1</sup> Eine solche Seilbahn darf für die Beförderung von Personen nicht benutzt werden.
+<sup>1</sup> Kantonale Fachstelle im Sinne dieser Verordnung ist das Amt für öffentlichen Verkehr.
 
-<sup>2</sup> Zuwiderhandlungen gegen dieses Verbot werden gemäss Art. 62 des Postverkehrsgesetzes gebüsst.
+<sup>2</sup> Sie vollzieht die Aufgaben nach der Seilbahngesetzgebung des Bundes, des Konkordats und des Reglements, soweit diese nicht einer anderen Behörde oder Amtsstelle zugewiesen sind.
 
-<sup>3</sup> Das Verbot ist an den Haltestellen der Bahn in gut sichtbarer Weise anzuschlagen.
+<sup>3</sup> Sie bereitet die Anträge zuhanden der Aufsichtsbehörden vor und vertritt den Kanton Schwyz an der Konkordatskonferenz.
 
-###### § 4 Berührung öffentlicher Interessen
+###### § 4 Aufsichts- und Bewilligungsbehörden
 
-Werden durch den Bau und Betrieb einer Luftseilbahn für Warenbeförderung öffentliche Interessen berührt (werden z. B. die Haltestellen an einer öffentlichen Strasse gebaut oder wird durch die Seilbahn öffentliches Grundeigentum überquert), so ist für eine solche Seilbahn eine Bewilligung des Regierungsrates notwendig.
+<sup>1</sup> Dem Regierungsrat obliegt die Aufsicht über die dem Konkordat unterstellten Luftseilbahnen und Skilifte und er ist zuständig für die Betriebsbewilligung für diese Anlagen.
 
-# III. Luftseilbahnen mit kantonaler Bewilligung
+<sup>2</sup> Dem Baudepartement obliegt die Aufsicht über die Kleinskilifte (mobile Anlagen), Förderbänder und Schrägaufzüge und es ist zuständig für die Betriebsbewilligung für diese Anlagen.
 
-###### § 5 Waren- und beschränkte Personenbeförderung
+<sup>3</sup> Die Zuständigkeiten der Baubewilligungsbehörden richten sich nach dem Planungs- und Baugesetz vom 14. Mai 1987 (PBG).[^5]
 
-<sup>1</sup> Der Bau und Betrieb einer Luftseilbahn, die land- und forstwirtschaftlichen Zwecken dient und ausser Waren auch Personen - gleichzeitig jedoch höchstens deren vier - befördern kann, ohne dass das Unternehmen zur Personenbeförderung verpflichtet und ohne dass es an einen Fahrplan gebunden ist, bedarf gemäss dem Bundesratsbeschluss vom 13. Oktober 1932 nur einer Bewilligung des Regierungsrates.
+# III. Baubewilligung
 
-<sup>2</sup> Eine solche Anlage ist an den Haltestellen durch besondern, gut sichtbaren Anschlag als solche zu bezeichnen mit der Inschrift: «Luftseilbahn für Warenbeförderung. Vom Regierungsrat des Kantons Schwyz auch zur Beförderung von höchstens vier Personen für jede Fahrt zugelassen.»
+###### § 5 Anwendbares Verfahren
 
-###### § 6[^3] Luftseilbahnen mit Bundesbeitrag
+Das Baubewilligungsverfahren richtet sich nach dem PBG.
 
-Wenn eine zu land- und forstwirtschaftlichen Zwecken dienende Luftseilbahnen für Personenbeförderung mit einem Bundesbeitrag erstellt werden will, so sind für ihren Bau und Betrieb die Vorschriften des Bundesratsbeschlusses vom 3. Juli 1934 massgebend, sofern der Bundesrat und der Regierungsrat nichts anderes bestimmen.
+###### § 6 Abbruch von Anlagen
 
-###### § 7[^4] Luftseilbahnen ohne Bundesbeitrag
+<sup>1</sup> Nicht mehr in Betrieb stehende Anlagen ohne gültige Betriebsbewilligung sind durch den Bewilligungsnehmer auf eigene Kosten zu entfernen.
 
-Für den Bau und Betrieb von land- und forstwirtschaftlichen Zwecken dienenden Luftseilbahnen mit Personenbeförderung im Sinne des Bundesratsbeschlusses vom 13. Oktober 1932 gelten, auch wenn für ihre Erstellung kein Bundesbeitrag verlangt wird, die Vorschriften des Bundesratsbeschluss 3. Juli 1934 gleichwohl, soweit der Regierungsrat im Einzelfall nichts anderes beschliesst.
+<sup>2</sup> Kommt der Pflichtige der Aufforderung zum Abbruch nicht nach, kann die Fachstelle oder Baubewilligungsbehörde die erforderlichen Massnahmen auf dessen Kosten ergreifen.
 
-###### § 8 Verfahren für Bewilligungsgesuch, Unterlagen
+# IV. Betriebsbewilligung
 
-<sup>1</sup> Gesuche um Bewilligungen zum Bau und Betrieb von Luftseilbahnen im Sinne von § 5 dieser Verordnung sind dem Regierungsrat einzureichen.
+###### § 7 Betriebsbewilligungspflicht
 
-<sup>2</sup> Wird dabei ein Bundesbeitrag verlangt, so sind dem Gesuche zuhanden des Bundesrates in dreifacher Ausfertigung die in Art. 29 des Bundesratsbeschlusses vom 3. Juli 1934 genannten Unterlagen beizulegen.
+Die Betriebsbewilligung wird erteilt, wenn
 
-<sup>3</sup> Wird kein Bundesbeitrag nachgesucht, so hat der Gesuchsteller dem Regierungsrat folgende Beilagen, alle in dreifacher Ausfertigung, einzureichen:
+- a) die Baubewilligung,
+- b) der Versicherungsnachweis und
+- c) der Abnahmebericht der Kontrollstelle des Konkordates
 
-- 1. Landkarte im Massstab 1:50 000 oder 1:25 000, oder auch eine solche in einem kleineren Massstabe, mit genau eingezeichneter Luftseilbahn einschliesslich der Haltestellen der Bahn und ihrer Zwischenstützen;
-- 2. einen Längsschnitt im Massstab von 1:1000 mit eingezeichneten Haltestellen, Zwischenstützen und den grössten Seildurchhängen beim normalen Betrieb;
-- 3. eine genaue Beschreibung der Luftseilbahn mit Durchmessern und Macharten der Seile, des Triebwerkes mit Einschluss des Motors und der Bremsen, der Beförderungsbehälter, ihrer Laufwerke und Fangbremsen.
+vorliegen.
 
-<sup>4</sup> Mit dem Bau der Luftseilbahn darf erst begonnen werden, wenn das Baubegehren vom Regierungsrat oder, soweit nötig, vom Bundesrat genehmigt ist.
+###### § 8 Betriebsbeginn und Dauer
 
-###### § 9 Vernehmlassung, Einsprachen
+<sup>1</sup> Die Anlage darf erst in Betrieb genommen werden, wenn die Betriebsbewilligung rechtskräftig ist.
 
-<sup>1</sup> Zur Prüfung des Gesuches um eine Bewilligung zum Bau und Betrieb einer Luftseilbahn holt der Regierungsrat die Vernehmlassung der Gemeinderäte jener Gemeinden ein, in deren Gebiet die Luftseilbahn zu liegen kommt oder für deren Gebiet sie von besonderer Bedeutung sein wird.
+<sup>2</sup> Die Betriebsbewilligung wird für die Dauer von längstens 20 Jahren erteilt.
 
-<sup>2</sup> Die Gemeinderäte haben die Unterlagen des Gesuches auf ihrer Kanzlei öffentlich aufzulegen. Die Auflegung ist im Amtsblatt dreimal zu veröffentlichen.
+<sup>3</sup> Das Gesuch um Erneuerung ist mindestens sechs Monate vor ihrem Ablauf einzureichen.
 
-<sup>3</sup> Öffentlich-rechtliche Einsprachen gegen das Gesuch sind beim Gemeinderat zuhanden des Regierungsrates binnen 14 Tagen einzureichen. Der Gemeinderat leitet die Einsprachen mit seiner Vernehmlassung beförderlich an den Regierungsrat weiter.
+###### § 9 Betriebsunterbruch und – aufgabe
 
-<sup>4</sup> Für privatrechtliche Einsprachen bleibt der Entscheid des Richters vorbehalten.
+<sup>1</sup> Wird eine Anlage länger als ein Jahr nicht betrieben, hat der Betreiber die Fachstelle über den Grund und die voraussichtliche Dauer des Betriebsunterbruchs zu informieren.
 
-###### § 10 Weiterleitung an Bundesrat für Bundesbeitrag
+<sup>2</sup> Ist keine Wiederinbetriebnahme vorgesehen, muss der Fachstelle der voraussichtliche Zeitpunkt des Abbruchs der Anlage mitgeteilt werden.
 
-Wird für den Bau einer Luftseilbahn ein Bundesbeitrag verlangt, so leitet der Regierungsrat das Gesuch zur Genehmigung und zur Erwirkung des Bundesbeitrages an den Bundesrat weiter.
+<sup>3</sup> Bei Anlagen, auf denen wegen eines Betriebsunterbruchs die fälligen periodischen Inspektionen nicht durchgeführt werden konnten, muss vor der Wiederinbetriebnahme eine Abnahmeinspektion durch die Kontrollstelle durchgeführt werden und ein gültiger Versicherungsnachweis vorliegen.
 
-# IV. Luftseilbahnen mit nicht gewerbsmässigem Betrieb
+###### § 10 Entzug
 
-###### § 11 Nichtgewerbsmässige Luftseilbahnen
+<sup>1</sup> Bei Widerhandlungen gegen diese Verordnung kann die Aufsichtsbehörde die Betriebsbewilligung entziehen.
 
-Für den Bau und Betrieb einer Luftseilbahn, die ausschliesslich für die private Waren- und Personenbeförderung eines einzelnen Heimwesens oder für einen industriellen Betrieb (Kiesgrube und dergleichen) oder vorübergehend für die Ausführung eines Baues dient und für deren Benützung keine Gebühren erhoben werden, kann der Regierungsrat auf das Gutachten des Aufsichtsbeamten hin Erleichterungen vorstehender Vorschriften gewähren.
+<sup>2</sup> Droht eine unmittelbare Gefahr für die Gesundheit der beförderten Personen, kann die Fachstelle mit sofortiger Wirkung die Betriebsbewilligung entziehen, worüber sie die technische Kontrollstelle umgehend zu informieren hat.
 
-# V. Allgemeine Bestimmungen
+<sup>3</sup> Die Aufsichtsbehörde hat den vorsorglichen Entzug der Betriebsbewilligung innert 30 Tagen zu genehmigen.
 
-###### § 12 Umlaufseilbahnen
+###### § 11 Betreiberwechsel
 
-Für den Personenverkehr sind Umlaufseilbahnen verboten.
+<sup>1</sup> Ein geplanter Betreiberwechsel muss der Fachstelle schriftlich mitgeteilt werden.
 
-###### § 13 Kosten
+<sup>2</sup> Die Fachstelle prüft unter Berücksichtigung von § 7, ob die Betriebsbewilligung auf den neuen Betreiber übertragen werden kann.
 
-Die Kosten des Bewilligungsverfahrens trägt der Gesuchsteller.
+<sup>3</sup> Mit der Bewilligungsübertragung gehen sämtliche Rechte und Pflichten nach dieser Verordnung und dem Reglement für die bestehende Anlage auf den neuen Betreiber über.
 
-###### § 14[^5] Aufsicht
+# V. Sicherheit
 
-Die Aufsicht für die Seilbahnen hat das Amt für öffentlichen Verkehr inne. Es kann nötigenfalls einen Fachmann für Luftseilbahnen beiziehen.
+###### § 12 Grundsatz
 
-###### § 15 Haftung
+<sup>1</sup> Durch den Bau und Betrieb von Anlagen des Konkordates darf die Sicherheit ihrer Benützer und Dritter nicht gefährdet werden.
 
-<sup>1</sup> Durch den Bau und Betrieb von Luftseilbahnen darf die Sicherheit ihrer Benützer und Dritter nicht gefährdet werden. Die zivil- und strafrechtliche Gesetzgebung über die Haftung des Eigentümers und des Betriebsinhabers von Luftseilbahnen bleibt vorbehalten.
+<sup>2</sup> Die zivil- und strafrechtliche Verantwortlichkeit des Eigentümers und des Betriebsinhabers bleiben vorbehalten.
 
-<sup>2</sup> Der Kanton übernimmt keine Haftung für den Zustand der Luftseilbahnanlagen und für die Sicherheit ihrer Benützung.
+<sup>3</sup> Der Kanton übernimmt keine Haftung für den Zustand der Anlagen und für die Sicherheit ihrer Benützer.
 
-###### § 16 Standseilbahnen
+###### § 13 Haftpflichtversicherung
 
-Standseilbahnen, das sind Drahtseilbahnen auf Geleisen, unterstehen, sofern sie nicht der Eisenbahngesetzgebung des Bundes unterstellt sind, den gleichen Vorschriften wie die Luftseilbahnen.
+Der Betreiber muss für sämtliche Anlagen, die dem Konkordat unterstehen, eine angemessene Haftpflichtversicherung abschliessen.
 
-###### § 17 Veröffentlichung
+###### § 14 Technische Kontrollen
 
-Diese Verordnung tritt sofort in Kraft.[^6] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>1</sup> Die Anlagen werden durch die Kontrollstelle regelmässig kontrolliert.
 
-[^1]: GS 11-268 mit Abänderungen vom 18. Dezember 1939 (GS 12-139), vom 22. Mai 1944 (GS 12-369) und vom 17. Juni 2008 (GS 22-22ah).
-[^2]: Aufgehoben durch Regierungsratsbeschluss vom 22. Mai 1944.
-[^3]: Fassung vom 18. Dezember 1939.
-[^4]: Fassung vom 18. Dezember 1939.
-[^5]: Fassung vom 17. Juni 2008.
-[^6]: Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+<sup>2</sup> Die technische Kontrollstelle legt die zeitlichen Intervalle der Kontrollen für jede einzelne Anlage fest.
+
+<sup>3</sup> Die Kontrollstelle verfasst zuhanden der Fachstelle einen Kontrollbericht, welchen diese an den Betreiber weiterleitet.
+
+###### § 15 Mängel
+
+<sup>1</sup> Für die Erfüllung der Auflagen und zur Behebung technischer Mängel setzt die Fachstelle dem Betreiber eine angemessene Frist.
+
+<sup>2</sup> Stellen die technischen Mängel ein Unfallrisiko dar, verfügt die Aufsichtsbehörde auf Antrag der Fachstelle den Entzug der Betriebsbewilligung oder einen Betriebsunterbruch.
+
+# VI. Besondere Bestimmungen
+
+###### § 16 Gebühren
+
+Die Erhebung von Gebühren für den Erlass von Verfügungen, welche sich aus der Anwendung dieser Verordnung ergeben, richtet sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^6]
+
+###### § 17 Rechtsschutz
+
+<sup>1</sup> Gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, gelten die Rechtsmittel nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974.[^7]
+
+<sup>2</sup> Vorbehalten bleiben die Rechtsmittel nach dem Planungs- und Baugesetz.
+
+###### § 18 Aufhebung bisherigen Rechts
+
+Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Bau und Betrieb von Luftseilbahnen vom 29. September 1934[^8] aufgehoben.
+
+###### § 19 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. November 2012 in Kraft.
+
+<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzessammlung aufgenommen.
+
+[^1]: GS 23-56.
+[^2]: SRSZ 783.110.
+[^3]: SR 743.011.
+[^4]: GS 13-671 mit Änderungen vom 16. November 1991, vom 5. Dezember 1995, vom 11. November 1999 und vom 2. November 2006.
+[^5]: SRSZ 400.100.
+[^6]: SRSZ 173.111.
+[^7]: SRSZ 234.110.
+[^8]: GS 11-268.
