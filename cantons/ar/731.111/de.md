@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "731.111"
 title: "Strassenverordnung"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/7283/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/7285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2016"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Strassenverordnung
 (StrV)
-vom 19. Januar 2010 (Stand 1. Februar 2010)
+vom 19. Januar 2010 (Stand 1. November 2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 91 des Strassengesetzes vom 26. Oktober 20091),
@@ -49,9 +49,9 @@ SN 640041
 SN 640042
 4)
 SN 640043
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1133
 2)
-
-1133
 
 1
 
@@ -208,13 +208,9 @@ Trottoirs, Geh- und Radwege entlang von Kantonsstrassen;
 bestehende oder geplante Strassen privater Eigentümer, die von der
 Gemeinde zu Eigentum übernommen werden.
 
-Art. 8
+Art. 8 *
 
-Strassennamen und Hausnummern
-
-1
-
-Die Bezeichnung der Namen der Strassen und der zugehörigen Hausnummern ist Sache der Gemeinden.
+…
 
 II. Strassenbenützung
 Art. 9
@@ -242,6 +238,7 @@ im ordentlichen Publikationsorgan mit Rechtsmittelbelehrung zu veröffentlichen.
 2
 
 Innerhalb der Auflagefrist kann bei der verfügenden Behörde schriftlich Einsprache erhoben werden. Die Einsprache ist mit einem bestimmten und begründeten Begehren zu versehen.
+
 1)
 2)
 
@@ -764,11 +761,7 @@ GRi: Grünzone (je nach Nutzungsart)
 2
 
 Für Perimeterflächen ausserhalb der Bauzonen gelten, sofern in der kommunalen Bauordnung nichts anderes bestimmt ist, folgende Richtlinien:
-Perimeterfläche
 
-Nutzungsfaktor
-
-Wiesland (unüberbaut, normale Nut- 0.010
 12
 
 Ausserrhodische Gesetzessammlung
@@ -779,6 +772,7 @@ Perimeterfläche
 
 Nutzungsfaktor
 
+Wiesland (unüberbaut, normale Nut- 0.010
 zung)
 extensiv genutztes Land (z.B. Magerwiese, Streue etc.)
 
@@ -909,7 +903,7 @@ Gesetzliches Grundpfandrecht
 
 1
 
-Die zuständige Behörde kann das gesetzliche Grundpfandrecht1) zur Eintragung im Grundbuch anmelden. Werden Beiträge gestundet, so ist sie
+Die zuständige Behörde kann das gesetzliche Grundpfandrecht 1) zur Eintragung im Grundbuch anmelden. Werden Beiträge gestundet, so ist sie
 dazu verpflichtet.
 Art. 43
 
@@ -957,3 +951,47 @@ Art. 836 ZGB (SR 210), Art. 234 Abs. 1 G über die Einführung des Schweizerisch
 Zivilgesetzbuches (EG zum ZGB; bGS 211.1)
 
 15
+
+731.111
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+23.10.2012
+
+16
+
+Inkrafttreten
+01.11.2012
+
+Element
+Art. 8
+
+Änderung
+aufgehoben
+
+Lf. Nr. / Abl.
+1234 / 2012, S. 1254
+
+Ausserrhodische Gesetzessammlung
+
+731.111
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 8
+
+Beschluss
+23.10.2012
+
+Inkrafttreten
+01.11.2012
+
+Änderung
+aufgehoben
+
+Lf. Nr. / Abl.
+1234 / 2012, S. 1254
+
+17
