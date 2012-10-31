@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "935.610"
 title: "Ausführungsbestimmungen zum Gesetz über die Spielautomaten und Spielbetriebe"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/39595/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/39608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7732"
 format: "pdf"
 ---
@@ -13,262 +13,311 @@ format: "pdf"
 
 Ausführungsbestimmungen zum Gesetz über die
 Spielautomaten und Spielbetriebe
-Aufgrund von Art. 6 und Art. 13 des Gesetzes über die Spielautomaten
-und Spielbetriebe 1)
+Vom 4. Juli 2000 (Stand 1. November 2012)
+
+Gestützt auf Art. 6 und Art. 13 des Gesetzes über die Spielautomaten und Spielbetriebe1)
 von der Regierung erlassen am 4. Juli 2000
 
-I.
-
-Spielbanken
-
-1.
-
-Zuständigkeiten
-
+1. Spielbanken
+1.1. ZUSTÄNDIGKEITEN
 Art. 1
 Regierung
-Die Regierung ist zuständig für
-a. die Erteilung der Zustimmung für eine Standortkonzession (Art. 7
-und Art. 18 VSBG 2));
-b. für die Stellungnahme zur Abgabenermässigung (Art. 82 VSBG);
-c. den Abschluss von Vereinbarungen mit der eidg. Spielbankenkommission [Kommission] (Art. 118 VSBG).
-Art. 2 3)
-Departement
-Das Departement für Justiz, Sicherheit und Gesundheit ist
-a. Ansprechpartner für die Kommission und das Sekretariat;
-b. für die Durchführung und die Koordination der kantonalen und kommunalen Mitberichtsverfahren zuständig.
-
-2.
-
-Standortkonzession
-
-Art. 3
 1
-Die Zustimmung für die von der Kommission unterbreiteten Gesuche Verfahren
-kann erteilt werden, sofern die Standortgemeinden diese befürworten.
-2
-Bei mehreren Gesuchen entscheidet die Standortgemeinde, welchem Gesuch sie den Vorrang geben will.
+Die Regierung ist zuständig für
+a)
+die Erteilung der Zustimmung für eine Standortkonzession (Art. 7 und Art. 18
+VSBG2));
+b)
+für die Stellungnahme zur Abgabenermässigung (Art. 82 VSBG);
+c)
+den Abschluss von Vereinbarungen mit der eidg. Spielbankenkommission
+[Kommission] (Art. 118 VSBG).
+Art. 2 *
+Departement
+1
+Das Departement für Justiz, Sicherheit und Gesundheit ist
+a)
+Ansprechpartner für die Kommission und das Sekretariat;
+b)
+für die Durchführung und die Koordination der kantonalen und kommunalen
+Mitberichtsverfahren zuständig.
 
-1) BR 935.600
-2) SR 935.521
-3) Fassung gemäss Anhang 2 RVOV; AGS 2007, KA 4307; am 1. Januar 2007 in
+1)
+2)
 
-Kraft getreten
-1.01.2007
+BR 935.600
+SR 935.521
+
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 935.610
-
-RAB zum Gesetz über die Spielautomaten und Spielbetriebe
-
-Kriterien für die
-Zustimmung
-
-Art. 4
-Die Zustimmung des Kantons zu den von der Kommission unterbreiteten
-Gesuchen wird anhand des volkswirtschaftlichen Nutzens nach den Kriterien von Art. 8 VSBG 1) erteilt.
-
-Zuständigkeit
-
-Inhalt
-
-Voraussetzungen
-
-II.
-
-Kantonale Kursäle
-
-1.
-
-Bewilligungsverfahren
-
-Art. 5
+1.2. STANDORTKONZESSION
+Art. 3
+Verfahren
 1
-Die durch die Regierung erteilte Bewilligung zum Betrieb eines Kursaals
-oder für den Betrieb von Geschicklichkeitsspielautomaten ist angemessen
-zu befristen.
+Die Zustimmung für die von der Kommission unterbreiteten Gesuche kann erteilt
+werden, sofern die Standortgemeinden diese befürworten.
 2
-Die Bewilligungen können widerrufen werden, wenn die einschlägigen
-Vorschriften, Auflagen oder Bedingungen nicht eingehalten werden.
+Bei mehreren Gesuchen entscheidet die Standortgemeinde, welchem Gesuch sie
+den Vorrang geben will.
+Art. 4
+Kriterien für die Zustimmung
+1
+Die Zustimmung des Kantons zu den von der Kommission unterbreiteten Gesuchen wird anhand des volkswirtschaftlichen Nutzens nach den Kriterien von Art. 8
+VSBG1) erteilt.
+
+2. Kantonale Kursäle
+2.1. BEWILLIGUNGSVERFAHREN
+Art. 5
+Zuständigkeit
+1
+Die durch die Regierung erteilte Bewilligung zum Betrieb eines Kursaals oder für
+den Betrieb von Geschicklichkeitsspielautomaten ist angemessen zu befristen.
+2
+Die Bewilligungen können widerrufen werden, wenn die einschlägigen Vorschriften, Auflagen oder Bedingungen nicht eingehalten werden.
 Art. 6
+Inhalt
+1
 In den Bewilligungen sind insbesondere zu regeln:
-a. Dauer der Bewilligung;
-b. Auflagen der Gemeinden;
-c. Anzahl der zulässigen Apparate;
-d. Abgabehöhe;
-e. Höchsteinsatz;
-f. Kontrolle des Spielbetriebes und
-g. Spielbetriebszeiten.
+a)
+Dauer der Bewilligung;
+b)
+Auflagen der Gemeinden;
+c)
+Anzahl der zulässigen Apparate;
+d)
+Abgabehöhe;
+e)
+Höchsteinsatz;
+f)
+Kontrolle des Spielbetriebes und
+g)
+Spielbetriebszeiten.
 Art. 7
+Voraussetzungen
+1
 Die Gesellschaften, die einen Kursaal betreiben, müssen
-a. die Garantie für einen geordneten Spielbetrieb bieten;
-b. einen Beitrag zur Erhaltung oder Förderung des Fremdenverkehrs leisten;
-c. für die Unterhaltung der Gäste sorgen und
-d. den Gästen einen gesellschaftlichen Sammelpunkt bieten.
+a)
+die Garantie für einen geordneten Spielbetrieb bieten;
+b)
+einen Beitrag zur Erhaltung oder Förderung des Fremdenverkehrs leisten;
+c)
+für die Unterhaltung der Gäste sorgen und
+1)
 
-2.
-Abgabehöhe
+2
 
-Geschicklichkeitsspielautomaten
+SR 935.521
 
+935.610
+d)
+
+den Gästen einen gesellschaftlichen Sammelpunkt bieten.
+
+2.2. GESCHICKLICHKEITSSPIELAUTOMATEN
 Art. 8
+Abgabehöhe
 1
 Die jährliche Abgabe für Geschicklichkeitsspielautomaten beträgt:
-Fr. 150.– pro Automat;
-a. Für die erste Automaten Kategorie:
-b. Für die zweite Automaten Kategorie:
-Fr. 300.– pro Automat;
-1) SR 935.521
-
-2
-
-1.01.2007
-
-RAB zum Gesetz über die Spielautomaten und Spielbetriebe
-
-935.610
-
-c.
-d.
-e.
-
+a)
+Für die erste Automaten Kategorie:
+Fr. 150.– pro Automat
+b)
+Für die zweite Automaten Kategorie:
+Fr. 300.– pro Automat
+c)
 Für die dritte Automaten Kategorie:
-Fr. 600.– pro Automat;
+Fr. 600.– pro Automat
+d)
 Für die vierte Automaten Kategorie:
-Fr. 1200.– pro Automat;
+Fr. 1200.– pro Automat
+e)
 Für die fünfte Automaten Kategorie:
-Fr. 2400.– pro Automat;
-2 1)
-Die Veranlagung wird vom Amt für Polizeiwesen und Zivilrecht vorgenommen.
-
-Art. 9
-Zur ersten Automaten-Kategorie zählen Geschicklichkeitsspielautomaten Anzahl und
-mit einem Maximaleinsatz von 1 Franken. Mit der Erhöhung des Maxi- Kategorien
-maleinsatzes um jeweils 1 Franken erhöht sich auch jeweils die Automaten-Kategorie.
+Fr. 2400.– pro Automat
 2
-Innerhalb einer Automaten-Kategorie verdoppeln sich die Ansätze pro 50
-Automaten bis auf maximal 7000 Franken pro Automat.
+Die Veranlagung wird vom Amt für Migration und Zivilrecht vorgenommen. *
+Art. 9
+Anzahl und Kategorien
 1
-
+Zur ersten Automaten-Kategorie zählen Geschicklichkeitsspielautomaten mit einem Maximaleinsatz von 1 Franken. Mit der Erhöhung des Maximaleinsatzes um jeweils 1 Franken erhöht sich auch jeweils die Automaten-Kategorie.
+2
+Innerhalb einer Automaten-Kategorie verdoppeln sich die Ansätze pro 50 Automaten bis auf maximal 7000 Franken pro Automat.
 Art. 10
-1
 Pro rata Abgabe
+1
 Die Abgabe wird pro rata erhoben, wenn
-a. der Kursaal im Laufe des Kalenderjahres eröffnet oder geschlossen
-wird;
-b. die Bewilligung im Laufe des Kalenderjahres erteilt, zurückgegeben
-oder widerrufen wird;
-c. die Anzahl der bewilligten Apparate im Laufe des Kalenderjahres erhöht oder reduziert wird.
+a)
+der Kursaal im Laufe des Kalenderjahres eröffnet oder geschlossen wird;
+b)
+die Bewilligung im Laufe des Kalenderjahres erteilt, zurückgegeben oder widerrufen wird;
+c)
+die Anzahl der bewilligten Apparate im Laufe des Kalenderjahres erhöht oder
+reduziert wird.
 2
 Für angebrochene Monate ist die volle Abgabe geschuldet.
 3
 Saisonbetriebe haben die volle jährliche Abgabe zu entrichten.
 Art. 11
-Die Abgaben werden erstmals mit der Bewilligungserteilung und in der Fälligkeit
-Folge jeweils am 1. Januar fällig.
+Fälligkeit
+1
+Die Abgaben werden erstmals mit der Bewilligungserteilung und in der Folge jeweils am 1. Januar fällig.
 2
 Die Abgaben sind innert 30 Tagen seit der Fälligkeit zu entrichten.
 3
-Für verspätete Zahlung ist ein Verzugszins geschuldet. Dieser richtet sich
-nach den jeweiligen Ansätzen des Steuergesetzes für den Kanton Graubünden 2).
-1
+Für verspätete Zahlung ist ein Verzugszins geschuldet. Dieser richtet sich nach den
+jeweiligen Ansätzen des Steuergesetzes für den Kanton Graubünden 1).
 
-Art. 12
-1
-Die Kursaal-Gesellschaften haben einen angemessenen Ordnungs- und Spielkontrolle
-Überwachungsdienst zu stellen und für einen einwandfreien Spielbetrieb
-zu sorgen.
-1) Fassung gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im
+1)
 
-Zusammenhang mit der Reorganisation und der Neuunterstellung des Amtes für
-Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1. Januar 2005 in
-Kraft
-2) BR 720.000
-1.01.2007
+BR 720.000
 
 3
 
 935.610
-
-RAB zum Gesetz über die Spielautomaten und Spielbetriebe
-1)Das Amt für Polizeiwesen und Zivilrecht überwacht den Spielbetrieb.
-Es kann dazu Hilfspersonen und besondere Kontrollorgane beiziehen und
-trifft die zur Gewährleistung eines einwandfreien Spielbetriebes notwendigen Anordnungen und Weisungen.
-3
-Es ist jederzeit berechtigt, in den Kursälen Kontrollen durchzuführen
-und den Betrieb von Geschicklichkeitsspielautomaten zu überwachen.
-Ihm ist zu diesem Zweck Zugang zu den Räumlichkeiten zu verschaffen,
-Einsicht in Bücher, Unterlagen und Belege zu gewähren sowie Auskunft
-zu erteilen.
+Art. 12
+Spielkontrolle
+1
+Die Kursaal-Gesellschaften haben einen angemessenen Ordnungs- und Überwachungsdienst zu stellen und für einen einwandfreien Spielbetrieb zu sorgen.
 2
+Das Amt für Migration und Zivilrecht überwacht den Spielbetrieb. Es kann dazu
+Hilfspersonen und besondere Kontrollorgane beiziehen und trifft die zur Gewährleistung eines einwandfreien Spielbetriebes notwendigen Anordnungen und Weisungen. *
+3
+Es ist jederzeit berechtigt, in den Kursälen Kontrollen durchzuführen und den
+Betrieb von Geschicklichkeitsspielautomaten zu überwachen. Ihm ist zu diesem
+Zweck Zugang zu den Räumlichkeiten zu verschaffen, Einsicht in Bücher, Unterlagen und Belege zu gewähren sowie Auskunft zu erteilen.
 
-III.
+3. Unterhaltungsspielautomaten
+Art. 13 *
 Zuständigkeit
-
-Unterhaltungsspielautomaten
-
-Art. 13 2)
-Die Bewilligungen werden vom Amt für Polizeiwesen und Zivilrecht für
-die Dauer eines Kalenderjahres erteilt.
-
+1
+Die Bewilligungen werden vom Amt für Migration und Zivilrecht für die Dauer eines Kalenderjahres erteilt.
 Art. 14
-Ausnahmen von
+Ausnahmen von der Bewilligungspflicht
+1
 Von der Bewilligungspflicht ausgenommen sind:
-der Bewilligungsa. die dem klassischen Kegelspiel entsprechenden Tischkegelspiele;
-pflicht
-b. Schiessapparate, welche eine genaue Schussabgabe gestatten;
-c. elektronische Dart Spiele;
-d. Krangreifautomaten, sofern sie nur geringe Warenwerte von maximal
-5 Franken abgeben;
-e. Flipperapparate;
-f. Videospiele ohne Gewinnmöglichkeit.
-
-Andere
-Spielgeräte
-
+a)
+die dem klassischen Kegelspiel entsprechenden Tischkegelspiele;
+b)
+Schiessapparate, welche eine genaue Schussabgabe gestatten;
+c)
+elektronische Dart Spiele;
+d)
+Krangreifautomaten, sofern sie nur geringe Warenwerte von maximal 5 Franken abgeben;
+e)
+Flipperapparate;
+f)
+Videospiele ohne Gewinnmöglichkeit.
 Art. 15
+Andere Spielgeräte
+1
 Nicht Unterhaltungsspielautomaten und daher bewilligungsfrei sind:
-a. Brett- und Kartenspiele;
-b. Musikautomaten;
-c. Kegel-, Bowling- und Bocciabahnen;
-d. mechanischer Tischfussball;
-e. Billardtische;
-f. Apparate und Einrichtungen, die ausschliesslich sportlichen Zwecken
-dienen.
-1) Fassung gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im
-
-Zusammenhang mit der Reorganisation und der Neuunterstellung des Amtes für
-Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1. Januar 2005 in
-Kraft
-2) Fassung gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im
-Zusammenhang mit der Reorganisation und der Neuunterstellung des Amtes für
-Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1. Januar 2005 in
-Kraft
+a)
+Brett- und Kartenspiele;
+b)
+Musikautomaten;
+c)
+Kegel-, Bowling- und Bocciabahnen;
+d)
+mechanischer Tischfussball;
+e)
+Billardtische;
+f)
+Apparate und Einrichtungen, die ausschliesslich sportlichen Zwecken dienen.
 
 4
 
-1.01.2007
+935.610
+4. Schlussbestimmungen
+Art. 16
+Aufhebung bisherigen Rechts
+1
+Die Ausführungsbestimmungen über die Spielapparate und Spielbetriebe vom
+16. April 19731) werden, auf den Zeitpunkt des Inkrafttretens des Gesetzes über
+Spielautomaten und Spielbetriebe, aufgehoben.
+Art. 17
+In-Kraft-Treten
+1
+Diese Ausführungsbestimmungen treten (zusammen mit dem Gesetz über die
+Spielautomaten und Spielbetriebe) rückwirkend auf 1. April 2000 in Kraft.
 
-RAB zum Gesetz über die Spielautomaten und Spielbetriebe
+1)
 
-IV.
+AGS 73, 299 und Änderungen gemäss Sachwortregister
+
+5
 
 935.610
 
-Schlussbestimmungen
+Änderungstabelle - Nach Beschluss
+Beschluss
+04.07.2000
+24.10.2006
+25.09.2012
+25.09.2012
+25.09.2012
 
-Art. 16
-Die Ausführungsbestimmungen über die Spielapparate und Spielbetriebe Aufhebung
-vom 16. April 1973 1) werden, auf den Zeitpunkt des Inkrafttretens des bisherigen Rechts
-Gesetzes über Spielautomaten und Spielbetriebe, aufgehoben.
-Art. 17
-Diese Ausführungsbestimmungen treten (zusammen mit dem Gesetz über In-Kraft-Treten
-die Spielautomaten und Spielbetriebe) rückwirkend auf 1. April 2000 in
-Kraft.
+6
 
-1) AGS 73, 299 und Änderungen gemäss Sachwortregister
+Inkrafttreten
+01.04.2000
+01.01.2007
+01.11.2012
+01.11.2012
+01.11.2012
 
-1.01.2007
+Element
+Erlass
+Art. 2
+Art. 8 Abs. 2
+Art. 12 Abs. 2
+Art. 13
 
-5
+Änderung
+Erstfassung
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+
+AGS Fundstelle
+2007, 4307
+-
+
+935.610
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+Art. 2
+Art. 8 Abs. 2
+Art. 12 Abs. 2
+Art. 13
+
+Beschluss
+04.07.2000
+24.10.2006
+25.09.2012
+25.09.2012
+25.09.2012
+
+Inkrafttreten
+01.04.2000
+01.01.2007
+01.11.2012
+01.11.2012
+01.11.2012
+
+Änderung
+Erstfassung
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+
+AGS Fundstelle
+2007, 4307
+-
+
+7
