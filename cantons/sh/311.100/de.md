@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "311.100"
 title: "Gesetz über die Einführung des Schweizerischen Strafgesetzbuches (StGB)"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/71424/de"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/71426/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14135"
 format: "pdf"
 ---
@@ -141,7 +141,10 @@ Die Polizei kann im Zusammenhang mit öffentlichen Veranstal- Überwachung
 tungen und Kundgebungen Personen beobachten und diese sowie bei öffentlichen
 deren Äusserungen aufzeichnen, wenn klare Anzeichen bestehen, Veranstaltungen
 dass es zu strafbaren Handlungen kommt.
-2 Die Aufzeichnungen sind sofort auszuwerten. Sie dürfen ausschliesslich weiter bearbeitet werden, wenn Delikte begangen worden sind, und sind zu vernichten, sobald der Grund für die Aufzeichnung weggefallen ist.
+2 Nicht mehr für ein Straf- oder Verwaltungsverfahren benötigte
+Aufnahmen sind spätestens innert 30 Tagen nach deren Aufzeichnung zu löschen. Davon ausgenommen sind anonymisierte Aufzeichnungen, die keine Rückschlüsse auf individuelle Personen
+23)
+zulassen.
 14)
 
 Art. 13
@@ -149,12 +152,11 @@ Wer eine fremde bewegliche Sache ohne Aneignungsabsicht wi- Entwendung
 derrechtlich wegnimmt, ohne dass der Tatbestand der unrecht- zum
 14)
 Gebrauch
-mässigen Aneignung, des Diebstahls oder der Sachentziehung erfüllt ist,
-wird auf Antrag mit Busse bestraft.
+mässigen Aneignung, des Diebstahls oder der Sachentziehung erfüllt ist, wird auf Antrag mit Busse bestraft.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 3
 
@@ -201,7 +203,10 @@ Einrichtungen
 Art. 18
 Wer aus Bosheit oder Mutwillen technische Einrichtungen (Läutwerke, Lautsprecher, Scheinwerfer usw.) zur Belästigung oder Beunruhigung anderer missbraucht,
 wird mit Busse bestraft.
-Art. 19
+23)
+
+Störung von
+Polizeihandlungen
 
 Anmassung
 einer
@@ -211,16 +216,17 @@ Selbsthilfe
 
 4
 
-15)
-
+Art. 19
+1
+Wer polizeiliche Amtshandlungen stört, behindert oder erschwert,
+wird mit Busse bestraft.
+2
+Insbesondere wird mit Busse bestraft, wer polizeilichen Anordnungen nicht nachkommt, die Nennung seines Namens und seiner
+Adresse verweigert oder hierüber falsche Angaben macht.
 Art. 20
 Wer eine öffentliche Berechtigung ausübt, ohne dazu befugt zu
-sein,
-wer mit Umgehung amtlicher Hilfe ein wirkliches oder vermeintliches Recht eigenmächtig geltend zu machen oder zu sichern
-sucht,
-14)
-wird mit Busse bestraft.
-
+sein, wer mit Umgehung amtlicher Hilfe ein wirkliches oder vermeintliches Recht eigenmächtig geltend zu machen oder zu si14)
+chern sucht, wird mit Busse bestraft.
 Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum Schweizerischen Strafgesetzbuch
@@ -360,7 +366,8 @@ schriften der Strafprozessordnung . Im verwaltungsgerichtlichen
 Beschwerdeverfahren kann auch die Angemessenheit der Strafe
 überprüft werden.
 4 Hält eine nach Art. 27 oder Art. 28 zuständige Verwaltungsbehörde eine ihre Strafbefugnis übersteigende Strafe für geboten oder
-besteht ein enger Sachzusammenhang zwischen einem kantonalrechtlichen und einem bundesrechtlichen Straftatbestand, so überweist sie den Fall mit einem entsprechenden Antrag an die
+besteht ein enger Sachzusammenhang zwischen einem kantonalrechtlichen und einem bundesrechtlichen Straftatbestand, so
+überweist sie den Fall mit einem entsprechenden Antrag an die
 Staatsanwaltschaft, welche das ordentliche Übertretungsstrafverfahren durchführt. Die Verwaltungsbehörde hat dabei Parteirech19)
 te.
 4)
@@ -368,8 +375,9 @@ te.
 Art. 31
 1 Der Regierungsrat kann durch Verordnung die Polizeiorgane er- Unmittelbarer
 mächtigen, bei bestimmten geringfügigen Übertretungen einen fes- Busseneinzug
-ten Bussenbetrag bis zu Fr. 200.-- auf der Stelle gegen Quittung zu
-erheben, sofern sich der Beschuldigte diesem Verfahren unterzieht.
+ten Bussenbetrag auf der Stelle gegen Quittung zu erheben, sofern
+sich der Beschuldigte diesem Verfahren unterzieht. Die Höchstgrenze des Bussenbetrages entspricht derjenigen des Ordnungs23)
+bussengesetzes vom 24. Juni 1970 (SR 741.03).
 2 Einsprache und Rechtsmittel sind in diesen Fällen ausgeschlossen. Kosten werden nicht erhoben.
 3
 Der unmittelbare Busseneinzug ist nicht zulässig, wenn eine höhere Strafe in Betracht kommt oder wenn der Fall in tatsächlicher
@@ -385,7 +393,7 @@ Art. 34-118
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 7
 
@@ -453,10 +461,11 @@ Januar 2011 (Amtsblatt 2010, S. 546, S. 549).
 20) SR 312.0.
 21) SR 312.1.
 22) SHR 173.200.
+23) Fassung gemäss G vom 2. April 2012, in Kraft getreten am 1. November 2012 (Amtsblatt 2012, S. 493, S. 1580).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 9
 
