@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "814.68"
 title: "LOI sur l'assainissement des sites pollués"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3ef64f3d-c131-4204-9e6c-144e375863b5/html"
+version: "2012-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/69194701-5f87-482c-945f-004c90aac739/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24003"
 format: "portal-html"
 ---
@@ -43,7 +43,7 @@ décrète
 
 ###### Art. 2 Autorité compétente
 
-<sup>1</sup> Le Département en charge de l'environnement (ci-après : le département) est l'autorité d'application de l'OSITES.
+<sup>1</sup> Le Département en charge de l'environnement (ci-après : le département)[^5] est l'autorité d'application de l'OSITES.
 
 <sup>2</sup> Il édicte les directives d'application et assume les tâches assignées aux cantons par l'OSITES et par la loi fédérale sur la protection de l'environnement (LPE)[^1] , en matière d'assainissement des décharges et autres sites pollués.
 
@@ -59,7 +59,7 @@ décrète
 
 <sup>2</sup> Les sites contaminés sont des sites pollués qui nécessitent un assainissement.
 
-###### Art. 4 Exécution par substitution[^5]
+###### Art. 4 Exécution par substitution[^6]
 
 <sup>1</sup> Lorsque les mesures ordonnées en application de la présente loi ou de dispositions d'exécution ne sont pas appliquées, le département peut, après fixation d'un délai raisonnable, y pourvoir d'office aux frais du responsable.
 
@@ -67,11 +67,11 @@ décrète
 
 <sup>3</sup> Les frais de l'intervention sont arrêtés par l'autorité compétente.
 
-<sup>4</sup> Une fois définitive, la décision vaut titre exécutoire selon l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^6] .
+<sup>4</sup> Une fois définitive, la décision vaut titre exécutoire selon l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^7] .
 
-###### Art. 5 Hypothèque légale[^7]
+###### Art. 5 Hypothèque légale[^8]
 
-<sup>1</sup> Les créances résultant de la présente loi, ainsi que le remboursement des frais assurés par l'Etat pour l'exécution des décisions par substitution, sont garantis par une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois[^8] .
+<sup>1</sup> Les créances résultant de la présente loi, ainsi que le remboursement des frais assurés par l'Etat pour l'exécution des décisions par substitution, sont garantis par une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois[^9] .
 
 <sup>2</sup> L'hypothèque d'un montant supérieur à Fr. 1'000.- est inscrite au Registre foncier sur réquisition du département indiquant le nom du débiteur, le ou les immeubles grevés et la durée de la garantie.
 
@@ -95,13 +95,13 @@ décrète
 
 # Chapitre II Financement
 
-###### Art. 10 Crédit-cadre[^9]
+###### Art. 10 Crédit d'investissement[^10]
 
-<sup>1</sup> Un crédit-cadre assure le financement des aides à l'assainissement des anciennes décharges communales, le financement de l'assainissement des sites pollués orphelins et des sites pollués dont la responsabilité incombe à l'Etat, selon les articles 18 à 30.
+<sup>1</sup> Un crédit d'investissement assure le financement des aides à l'assainissement des anciennes décharges communales, le financement de l'assainissement des sites pollués orphelins et des sites pollués dont la responsabilité incombe à l'Etat, selon les articles 18 à 30.
 
-<sup>2</sup> Le crédit-cadre peut être exploité pour financer des opérations ou des études, destinées notamment à prévenir, limiter ou supprimer une pollution.
+<sup>2</sup> Le crédit d'investissement peut être exploité pour financer des opérations ou des études, destinées notamment à prévenir, limiter ou supprimer une pollution.
 
-###### Art. 11 Taxe sur le stockage de déchets et de matériaux de comblement[^10]
+###### Art. 11 Taxe sur le stockage de déchets et de matériaux de comblement[^11]
 
 <sup>1</sup> L'Etat perçoit des détenteurs de décharges et de sites de comblement situés dans le Canton une taxe sur le stockage de déchets et de matériaux de comblement qui se monte à :
 
@@ -114,7 +114,7 @@ décrète
 
 <sup>3</sup> Le produit de la taxe est destiné à financer les charges liées à l'assainissement des sites pollués conformément à l'article 10.
 
-###### Art. 12 Adaptation[^11]
+###### Art. 12 Adaptation[^12]
 
 <sup>1</sup> Le Conseil d'Etat peut, en sus de l'indexation, augmenter ou réduire les montants des taxes définies à l'article 11 à concurrence de 20 %.
 
@@ -144,30 +144,44 @@ décrète
 
 # Chapitre III Aide financière à l'assainissement des anciennes décharges communales
 
-###### Art. 18 Principe[^12]
+###### Art. 18 Principe[^13]
 
-<sup>1</sup> Dans le cadre de l'assainissement des anciennes décharges communales, donnent lieu à une aide du Canton les opérations suivantes :
+<sup>1</sup> Dans le but d'assainir les anciennes décharges communales, le service en charge du domaine de l'assainissement des sites pollués (ci-après : le service)[^5] octroie une subvention aux communes et aux groupements de communes, à titre d'aide financière, sous forme de prestations pécuniaires, afin de participer au financement des opérations suivantes :
 
 - a. investigation de détail et, le cas échéant, préalable,
 - b. élaboration du projet d'assainissement,
-- c. décontamination, élimination des déchets comprise,
-- d. première mise en place d'installations et d'équipements destinés à empêcher et à surveiller durablement la dissémination de substances dangereuses dans l'environnement,
+- c. décontamination, élimination des déchets comprises,
+- d. mise en place d'installations et d'équipements destinés à empêcher et à surveiller durablement la dissémination de substances dangereuses dans l'environnement d'une part, et des analyses périodiques qu'ils permettent d'autre part,
 - e. première mise en place d'installations et d'équipements nécessaires pour que les restrictions à l'utilisation du sol soient respectées lorsque celui-ci est atteint.
 
 <sup>2</sup> L'aide aux mesures prescrites est allouée même dans les cas où l'assainissement n'est finalement pas requis.
 
-###### Art. 19 Subvention[^13]
+###### Art. 18a Suivi et contrôle[^14]
+
+<sup>1</sup> Le service effectue le suivi et le contrôle des aides qu'il octroie.
+
+<sup>2</sup> Il s'assure que leur utilisation est conforme à l'affectation prévue et que les conditions et les charges auxquelles elles sont soumises sont respectées par la commune ou le groupement de communes bénéficiaire. A cette fin, il peut requérir tout document utile.
+
+<sup>3</sup> Le Conseil d'Etat définit les règles applicables au suivi et au contrôle des subventions.
+
+###### Art. 18b Obligation de renseigner[^15]
+
+<sup>1</sup> La commune ou le groupement de communes bénéficiaire est soumis à l'obligation de renseigner, conformément à l'article 19 de la loi sur les subventions[^16] .
+
+###### Art. 19 Taux[^17]
 
 <sup>1</sup> Le Canton peut allouer une aide aux communes correspondant à 80 % des coûts imputables aux mesures prises en considération.
 
 <sup>2</sup> On entend par coûts imputables les coûts d'une exécution économique des mesures.
 
-###### Art. 20 Réductions[^14]
+###### Art. 20 Suppression ou réduction[^18]
 
 <sup>1</sup> L'aide peut être réduite :
 
 - a. lorsqu'un comportement fautif, imputable à la commune bénéficiaire, a été de nature à accroître sensiblement la pollution ou l'ampleur des mesures, ou
 - b. lorsque la commune a tiré un profit significatif de la mise en décharge des déchets dans un passé postérieur à 1983.
+
+<sup>2</sup> Le service supprime ou réduit l'aide ou en exige la restitution totale ou partielle aux conditions des articles 29 à 31 de la loi sur les subventions[^16] .
 
 ###### Art. 21 Déduction
 
@@ -175,37 +189,37 @@ décrète
 
 <sup>2</sup> Cette déduction intervient lors du décompte final établi après la décision de répartition des frais rendue en application de l'article 32d LPE[^1] .
 
-###### Art. 22 Procédure, modalité d'octroi, dépôt de la demande[^15]
+###### Art. 22 Procédure, modalité d'octroi, dépôt de la demande[^19]
 
-<sup>1</sup> La commune tenue à des mesures d'investigation, de surveillance ou d'assainissement présente une demande d'aide motivée au département.
+<sup>1</sup> La commune ou le groupement de communes tenu à des mesures d'investigation, de surveillance ou d'assainissement présente une demande d'aide motivée au service, accompagnée de tous les documents utiles ou requis, notamment un devis.
 
-<sup>2</sup> Le département fixe le contenu de la demande d'aide par voie de directive.
+<sup>2</sup> …
 
-###### Art. 23 Evaluation[^16]
+###### Art. 23 Evaluation[^20]
 
-<sup>1</sup> Le département évalue la demande d'aide.
+<sup>1</sup> Le service évalue la demande d'aide.
 
-###### Art. 24 Décision provisoire[^17]
+###### Art. 24 Décision d'octroi[^21]
 
-<sup>1</sup> Le département rend une décision provisoire sur le principe de l'aide et les éléments nécessaires à la fixation des acomptes prévus à l'article qui suit.
+<sup>1</sup> L'aide est octroyée pour une durée maximale de 10 ans par une décision ou une convention qui en arrête le montant maximum. Sont fixés, notamment, les éléments nécessaires au calcul des acomptes, les activités concernées ainsi que les conditions et les charges auxquelles l'aide est subordonnée. Elle peut être renouvelée.
 
-<sup>2</sup> Il requiert le préavis de la Confédération sur l'octroi d'une indemnité en application de l'ordonnance relative à la taxe pour l'assainissement des sites contaminés (OTAS)[^18] .
+<sup>2</sup> Le service requiert le préavis de la Confédération sur l'octroi d'une indemnité en application de l'ordonnance relative à la taxe pour l'assainissement des sites contaminés (OTAS)[^22] .
 
-###### Art. 25 Versement d'acomptes[^19]
+###### Art. 25 Versement d'acomptes[^23]
 
-<sup>1</sup> Le département verse aux communes bénéficiaires de l'aide des acomptes, fixés en fonction des coûts exigibles et des éléments de la décision provisoire.
+<sup>1</sup> Le service verse aux communes ou aux groupements de communes bénéficiaires de l'aide des acomptes, fixés en fonction des coûts exigibles et des éléments de la décision d'octroi.
 
-<sup>2</sup> Dans la règle, les acomptes s'élèvent au maximum à 80 % du montant de l'aide résultant de la décision provisoire.
+<sup>2</sup> Dans la règle, les acomptes s'élèvent au maximum à 80% du montant de l'aide résultant de la décision d'octroi.
 
-###### Art. 26 Décision définitive[^20]
+###### Art. 26 Décision de répartition des frais[^24]
 
-<sup>1</sup> A l'achèvement des mesures d'investigation et d'assainissement, le département arrête le montant de l'aide accordée à la commune.
+<sup>1</sup> …
 
-<sup>2</sup> La décision comporte un décompte final, qui intègre le cas échéant la répartition des frais selon l'article 32d LPE[^1] .
+<sup>2</sup> Demeure réservée la décision de répartition des frais de l'article 32d LPE[^1] .
 
 ###### Art. 27 Sort des aides de la Confédération
 
-<sup>1</sup> Les versements faits par la Confédération en application de l'OTAS[^18] sont portés au budget d'investissement du département et restent acquis au Canton.
+<sup>1</sup> Les versements faits par la Confédération en application de l'OTAS[^22] sont portés au budget d'investissement du département et restent acquis au Canton.
 
 # Chapitre IV Assainissement des sites contaminés par des activités artisanales, industrielles ou à la suite d'accidents, dont les responsables ne peuvent être retrouvés ou sont insolvables; assainissement des sites pollués du Canton
 
@@ -223,15 +237,15 @@ décrète
 
 # Chapitre V Dispositions transitoires et finales
 
-###### Art. 31 Procédure[^21]
+###### Art. 31 Procédure[^25]
 
-<sup>1</sup> La loi sur la procédure administrative[^22] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
+<sup>1</sup> La loi sur la procédure administrative[^26] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
 ###### Art. 32 Infractions
 
 <sup>1</sup> Toute infraction à la présente loi ou à ses dispositions ou décisions d'exécution est passible d'une amende jusqu'à Fr. 50'000.-.
 
-<sup>2</sup> La poursuite s'exerce conformément à la loi sur les contraventions[^23] .
+<sup>2</sup> La poursuite s'exerce conformément à la loi sur les contraventions[^27] .
 
 <sup>3</sup> Les dispositions pénales du droit fédéral et d'autres lois cantonales demeurent réservées.
 
@@ -243,25 +257,27 @@ décrète
 [^2]: Ordonnance du 26.08.1998 sur l’assainissement des sites pollués (RS 814.680)
 [^3]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 [^4]: Historique: Modif. 4 du 14.12.2021 (Introduction Al. 5; entrée en vigueur au 01.03.2022; Introduction Art. 11, Al. 1, e; entrée en vigueur au 01.03.2022; Introduction Art. 12, Al. 2; entrée en vigueur au 01.03.2022; Introduction Art. 27a; entrée en vigueur au 01.03.2022; Introduction Art. 27b; entrée en vigueur au 01.03.2022; Introduction Art. 27c; entrée en vigueur au 01.03.2022; Introduction Art. 27d; entrée en vigueur au 01.03.2022)
-[^5]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009)
-[^6]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^7]: Historique: Modif. 2 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^8]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^9]: Historique: Modif. 3 du 28.08.2012 (Modification Art. 10; entrée en vigueur au 01.11.2012; Introduction Art. 18a; entrée en vigueur au 01.11.2012; Introduction Art. 18b; entrée en vigueur au 01.11.2012; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2012) / Modif. 4 du 14.12.2021 (Introduction Art. 1, Al. 5; entrée en vigueur au 01.03.2022; Modification Al. 1; entrée en vigueur au 01.03.2022; Introduction Art. 11, Al. 1, e; entrée en vigueur au 01.03.2022; Introduction Art. 12, Al. 2; entrée en vigueur au 01.03.2022; Introduction Art. 27a; entrée en vigueur au 01.03.2022; Introduction Art. 27b; entrée en vigueur au 01.03.2022; Introduction Art. 27c; entrée en vigueur au 01.03.2022; Introduction Art. 27d; entrée en vigueur au 01.03.2022)
-[^10]: Historique: Modif. 4 du 14.12.2021 (Introduction Art. 1, Al. 5; entrée en vigueur au 01.03.2022; Modification Al. 1; entrée en vigueur au 01.03.2022; Modification Al. 1, a-d; entrée en vigueur au 01.03.2022; Introduction Al. 1, e; entrée en vigueur au 01.03.2022; Introduction Art. 12, Al. 2; entrée en vigueur au 01.03.2022; Introduction Art. 27a; entrée en vigueur au 01.03.2022; Introduction Art. 27b; entrée en vigueur au 01.03.2022; Introduction Art. 27c; entrée en vigueur au 01.03.2022; Introduction Art. 27d; entrée en vigueur au 01.03.2022)
-[^11]: Historique: Modif. 4 du 14.12.2021 (Introduction Art. 1, Al. 5; entrée en vigueur au 01.03.2022; Introduction Art. 11, Al. 1, e; entrée en vigueur au 01.03.2022; Modification Al. 1; entrée en vigueur au 01.03.2022; Introduction Al. 2; entrée en vigueur au 01.03.2022; Introduction Art. 27a; entrée en vigueur au 01.03.2022; Introduction Art. 27b; entrée en vigueur au 01.03.2022; Introduction Art. 27c; entrée en vigueur au 01.03.2022; Introduction Art. 27d; entrée en vigueur au 01.03.2022)
-[^12]: Historique: Modif. 3 du 28.08.2012 (Modification Al. 1; entrée en vigueur au 01.11.2012; Introduction Art. 18a; entrée en vigueur au 01.11.2012; Introduction Art. 18b; entrée en vigueur au 01.11.2012; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2012)
-[^13]: Historique: Modif. 3 du 28.08.2012 (Introduction Art. 18a; entrée en vigueur au 01.11.2012; Introduction Art. 18b; entrée en vigueur au 01.11.2012; Modification Al. t; entrée en vigueur au 01.11.2012; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2012)
-[^14]: Historique: Modif. 3 du 28.08.2012 (Introduction Art. 18a; entrée en vigueur au 01.11.2012; Introduction Art. 18b; entrée en vigueur au 01.11.2012; Modification Al. t; entrée en vigueur au 01.11.2012; Introduction Al. 2; entrée en vigueur au 01.11.2012)
-[^15]: Historique: Modif. 3 du 28.08.2012 (Introduction Art. 18a; entrée en vigueur au 01.11.2012; Introduction Art. 18b; entrée en vigueur au 01.11.2012; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2012; Modification Al. 1; entrée en vigueur au 01.11.2012; Abrogation Al. 2; entrée en vigueur au 01.11.2012)
-[^16]: Historique: Modif. 3 du 28.08.2012 (Introduction Art. 18a; entrée en vigueur au 01.11.2012; Introduction Art. 18b; entrée en vigueur au 01.11.2012; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2012; Modification Al. 1; entrée en vigueur au 01.11.2012)
-[^17]: Historique: Modif. 3 du 28.08.2012 (Introduction Art. 18a; entrée en vigueur au 01.11.2012; Introduction Art. 18b; entrée en vigueur au 01.11.2012; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2012; Modification Al. t,1,2; entrée en vigueur au 01.11.2012)
-[^18]: Ordonnance du 05.04.2000 relative à la taxe pour l’assainissement des sites contaminés (RS 814.681)
-[^19]: Historique: Modif. 3 du 28.08.2012 (Introduction Art. 18a; entrée en vigueur au 01.11.2012; Introduction Art. 18b; entrée en vigueur au 01.11.2012; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2012; Modification Al. 1,2; entrée en vigueur au 01.11.2012)
-[^20]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 3 du 28.08.2012 (Introduction Art. 18a; entrée en vigueur au 01.11.2012; Introduction Art. 18b; entrée en vigueur au 01.11.2012; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2012; Modification Al. t,2; entrée en vigueur au 01.11.2012; Abrogation Al. 1; entrée en vigueur au 01.11.2012)
-[^21]: Historique: Modif. 1 du 28.10.2008 (Modification Art. 31; entrée en vigueur au 01.01.2009)
-[^22]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^23]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^24]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^25]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^26]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Voir l'organigramme de l'Etat de Vaud
+[^6]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009)
+[^7]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^8]: Historique: Modif. 2 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^9]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^10]: Historique: Modif. 3 du 28.08.2012 (Modification Art. 10; entrée en vigueur au 01.11.2012) / Modif. 4 du 14.12.2021 (Introduction Art. 1, Al. 5; entrée en vigueur au 01.03.2022; Modification Al. 1; entrée en vigueur au 01.03.2022; Introduction Art. 11, Al. 1, e; entrée en vigueur au 01.03.2022; Introduction Art. 12, Al. 2; entrée en vigueur au 01.03.2022; Introduction Art. 27a; entrée en vigueur au 01.03.2022; Introduction Art. 27b; entrée en vigueur au 01.03.2022; Introduction Art. 27c; entrée en vigueur au 01.03.2022; Introduction Art. 27d; entrée en vigueur au 01.03.2022)
+[^11]: Historique: Modif. 4 du 14.12.2021 (Introduction Art. 1, Al. 5; entrée en vigueur au 01.03.2022; Modification Al. 1; entrée en vigueur au 01.03.2022; Modification Al. 1, a-d; entrée en vigueur au 01.03.2022; Introduction Al. 1, e; entrée en vigueur au 01.03.2022; Introduction Art. 12, Al. 2; entrée en vigueur au 01.03.2022; Introduction Art. 27a; entrée en vigueur au 01.03.2022; Introduction Art. 27b; entrée en vigueur au 01.03.2022; Introduction Art. 27c; entrée en vigueur au 01.03.2022; Introduction Art. 27d; entrée en vigueur au 01.03.2022)
+[^12]: Historique: Modif. 4 du 14.12.2021 (Introduction Art. 1, Al. 5; entrée en vigueur au 01.03.2022; Introduction Art. 11, Al. 1, e; entrée en vigueur au 01.03.2022; Modification Al. 1; entrée en vigueur au 01.03.2022; Introduction Al. 2; entrée en vigueur au 01.03.2022; Introduction Art. 27a; entrée en vigueur au 01.03.2022; Introduction Art. 27b; entrée en vigueur au 01.03.2022; Introduction Art. 27c; entrée en vigueur au 01.03.2022; Introduction Art. 27d; entrée en vigueur au 01.03.2022)
+[^13]: Historique: Modif. 3 du 28.08.2012 (Modification Al. 1; entrée en vigueur au 01.11.2012)
+[^14]: Historique: Modif. 3 du 28.08.2012 (Introduction Art. 18a; entrée en vigueur au 01.11.2012)
+[^15]: Historique: Modif. 3 du 28.08.2012 (Introduction Art. 18b; entrée en vigueur au 01.11.2012)
+[^16]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^17]: Historique: Modif. 3 du 28.08.2012 (Modification Al. t; entrée en vigueur au 01.11.2012)
+[^18]: Historique: Modif. 3 du 28.08.2012 (Modification Al. t; entrée en vigueur au 01.11.2012; Introduction Al. 2; entrée en vigueur au 01.11.2012)
+[^19]: Historique: Modif. 3 du 28.08.2012 (Modification Al. 1; entrée en vigueur au 01.11.2012; Abrogation Al. 2; entrée en vigueur au 01.11.2012)
+[^20]: Historique: Modif. 3 du 28.08.2012 (Modification Al. 1; entrée en vigueur au 01.11.2012)
+[^21]: Historique: Modif. 3 du 28.08.2012 (Modification Al. t,1,2; entrée en vigueur au 01.11.2012)
+[^22]: Ordonnance du 05.04.2000 relative à la taxe pour l’assainissement des sites contaminés (RS 814.681)
+[^23]: Historique: Modif. 3 du 28.08.2012 (Modification Al. 1,2; entrée en vigueur au 01.11.2012)
+[^24]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 3 du 28.08.2012 (Modification Al. t,2; entrée en vigueur au 01.11.2012; Abrogation Al. 1; entrée en vigueur au 01.11.2012)
+[^25]: Historique: Modif. 1 du 28.10.2008 (Modification Art. 31; entrée en vigueur au 01.01.2009)
+[^26]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^27]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^28]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
