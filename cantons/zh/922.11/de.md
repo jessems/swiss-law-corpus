@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2011-11-01"
-source: "https://zh.odat.ch/cc/922.11-075.html"
+version: "2012-11-01"
+source: "https://zh.odat.ch/cc/922.11-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22743"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -366,7 +366,9 @@ Die Präparatoren sind verpflichtet, über die Herkunft der Tiere Auskunft zu ge
 
 Die Jagdberechtigten sind verpflichtet, die an erlegten Vögeln aufgefundenen Ringe unter Angabe von Ort und Zeit des Fundes sofort der Schweizerischen Vogelwarte in Sempach einzusenden.
 
-###### § 57[^12]
+###### § 57[^12] Vollzug
+
+Soweit nichts anderes bestimmt ist, obliegt der Vollzug der Jagdgesetzgebung dem ALN.
 
 ###### § 58 Inkrafttreten, Aufhebung bisherigen Rechts
 
@@ -385,5 +387,6 @@ Die Jagdberechtigten sind verpflichtet, die an erlegten Vögeln aufgefundenen Ri
 [^9]: Fassung gemäss durch RRB vom 13. Juli 1988 (OS 52, 141).
 [^10]: Fassung gemäss RRB vom 24. November 1999 (OS 55, 533). In Kraft seit 1. Januar 2000.
 [^11]: Aufgehoben durch RRB vom 24. November 1999 (OS 55, 533). In Kraft seit 1. Januar 2000.
-[^12]: Aufgehoben durch RRB vom 24. August 2011 (OS 66, 639; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^12]: Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 394; ABl 2012-07-20). In Kraft seit 1. November 2012.
 [^13]: In Kraft seit 1. April 1976.
+[^14]: Aufgehoben durch RRB vom 24. August 2011 (OS 66, 639; ABl 2011, 2320). In Kraft seit 1. November 2011.
