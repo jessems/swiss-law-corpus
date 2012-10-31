@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants"
 lang: "fr"
-version: "2012-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20120305/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20120305-fr-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20121101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20121101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 19 septembre 2006
 Entré en vigueur pour la Suisse le 19 octobre 2006
 
-(Etat le 5
-
-mars 2012)
+(Etat le 1er novembre 2012)
 
 Les Etats Parties au présent Protocole,
 considérant que, pour aller de l’avant dans la réalisation des buts de la Convention
@@ -443,7 +441,7 @@ tous les Etats qui l’ont signée.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 5 mars 20127
+Champ d’application le 1er novembre 20127
 Etats parties
 
 Ratification
@@ -655,7 +653,7 @@ Entrée en vigueur
 2007
 2009
 
-RO 2006 5450, 2007 1325, 2008 615, 2009 57 7099, 2011 511 et 2012 1487.
+RO 2006 5450, 2007 1325, 2008 615, 2009 57 7099, 2011 511 et 2012 1487 6033.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -685,6 +683,7 @@ Erythrée
 Espagne**
 Estonie
 Etats-Unis*
+Finlande
 France**
 Gabon
 Gambie
@@ -699,6 +698,7 @@ Guyana
 Honduras
 Hongrie**
 Inde
+Indonésie
 Iran
 Iraq
 Islande
@@ -711,8 +711,6 @@ Kazakhstan
 Kirghizistan
 Koweït*
 Laos*
-Lesotho
-Lettonie
 
 11 novembre
 24 septembre
@@ -730,6 +728,7 @@ Lettonie
 18 décembre
 3 août
 23 décembre
+1er juin
 5 février
 1er octobre
 8 avril
@@ -744,6 +743,7 @@ Lettonie
 8 mai
 24 février
 16 août
+24 septembre
 26 septembre
 24 juin
 9 juillet
@@ -756,8 +756,6 @@ Lettonie
 12 février
 26 août
 20 septembre
-24 septembre
-22 février
 
 Entrée en vigueur
 
@@ -777,6 +775,7 @@ Entrée en vigueur
 2001
 2004
 2002
+2012
 2003
 2007
 2010
@@ -791,6 +790,7 @@ Entrée en vigueur
 2002 A
 2010
 2005
+2012
 2007 A
 2008 A
 2001
@@ -803,8 +803,6 @@ Entrée en vigueur
 2003 A
 2004 A
 2006 A
-2003
-2006
 
 18 janvier
 24 octobre
@@ -822,6 +820,7 @@ Entrée en vigueur
 18 janvier
 3 septembre
 23 janvier
+1er juillet
 5 mars
 1er novembre
 8 mai
@@ -836,6 +835,7 @@ Entrée en vigueur
 8 juin
 24 mars
 16 septembre
+24 octobre
 26 octobre
 24 juillet
 18 janvier
@@ -848,8 +848,6 @@ Entrée en vigueur
 12 mars
 26 septembre
 20 octobre
-24 octobre
-22 mars
 
 2002
 2004
@@ -867,6 +865,7 @@ Entrée en vigueur
 2002
 2004
 2003
+2012
 2003
 2007
 2010
@@ -881,6 +880,7 @@ Entrée en vigueur
 2002
 2010
 2005
+2012
 2007
 2008
 2002
@@ -893,8 +893,6 @@ Entrée en vigueur
 2003
 2004
 2006
-2003
-2006
 11
 
 0.107.2
@@ -906,12 +904,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Lesotho
+Lettonie
 Liban
 Libye
 Lituanie
 Luxembourg
 Macédoine
 Madagascar
+Malaisie*
 Malawi
 Maldives
 Mali
@@ -920,6 +921,7 @@ Maroc
 Maurice
 Mauritanie
 Mexique
+Micronésie
 Moldova*
 Monaco
 Mongolie
@@ -943,21 +945,16 @@ Pays-Bas e
 Aruba
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
-Pérou
-Philippines
-Pologne
-Portugal
-Qatar
-République dominicaine
-Roumanie
-Royaume-Uni
 
+24 septembre
+22 février
 8 novembre
 18 juin
 5 août
 2 septembre
 17 octobre
 22 septembre
+12 avril
 7 octobre
 10 mai
 16 mai
@@ -966,6 +963,7 @@ Royaume-Uni
 14 juin
 23 avril
 15 mars
+23 avril
 12 avril
 24 septembre
 27 juin
@@ -988,12 +986,15 @@ Royaume-Uni
 23 août
 17 octobre
 
+2003
+2006
 2004
 2004 A
 2004 A
 2011
 2003
 2004
+2012 A
 2009
 2002
 2002 A
@@ -1002,6 +1003,7 @@ Royaume-Uni
 2011
 2007 A
 2002
+2012
 2007
 2008
 2003
@@ -1024,12 +1026,15 @@ Royaume-Uni
 2005
 2006
 
+24 octobre
+22 mars
 8 décembre
 18 juillet
 5 septembre
 2 octobre
 17 novembre
 22 octobre
+12 mai
 7 novembre
 10 juin
 16 juin
@@ -1038,6 +1043,7 @@ Royaume-Uni
 14 juillet
 23 mai
 15 avril
+23 mai
 12 mai
 24 octobre
 27 juillet
@@ -1060,12 +1066,15 @@ Royaume-Uni
 23 septembre
 17 octobre
 
+2003
+2006
 2004
 2004
 2004
 2011
 2003
 2004
+2012
 2009
 2002
 2002
@@ -1074,6 +1083,7 @@ Royaume-Uni
 2011
 2007
 2002
+2012
 2007
 2008
 2003
@@ -1097,44 +1107,12 @@ Royaume-Uni
 2006
 
 10 octobre
-8 mai
-28 mai
-4 février
-16 mai
-14 décembre
-6 décembre
-18 octobre
-20 février
 
 2010
-2002
-2002
-2005
-2003
-2001 A
-2006 A
-2001
-2009
 
 10 octobre
-8 juin
-28 juin
-4 mars
-16 juin
-18 janvier
-6 janvier
-18 janvier
-20 mars
 
 2010
-2002
-2002
-2005
-2003
-2002
-2007
-2002
-2009
 
 12
 
@@ -1150,6 +1128,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
+Roumanie
+Royaume-Uni
 Rwanda
 Saint-Marin
 Saint-Siège
@@ -1163,6 +1150,8 @@ Soudan
 Sri Lanka
 Suède* **
 Suisse
+Suriname
+Swaziland
 Syrie*
 Tadjikistan
 Tanzanie
@@ -1177,10 +1166,16 @@ Ukraine
 Uruguay
 Vanuatu
 Venezuela
-Vietnam
-Yémen
-Zimbabwe
 
+8 mai
+28 mai
+4 février
+16 mai
+14 décembre
+24 octobre
+6 décembre
+18 octobre
+20 février
 14 mars
 26 septembre
 24 octobre
@@ -1194,6 +1189,8 @@ Zimbabwe
 22 septembre
 19 janvier
 19 septembre
+18 mai
+24 septembre
 15 mai
 5 août
 24 avril
@@ -1208,21 +1205,18 @@ Zimbabwe
 3 juillet
 17 mai
 8 mai
-20 décembre
-15 décembre
-14 février
-
-*
-**
-
-a
-b
-c
-d
-e
 
 Entrée en vigueur
 
+2002
+2002
+2005
+2003
+2001 A
+2012
+2006 A
+2001
+2009
 2002 A
 2011
 2001
@@ -1236,6 +1230,8 @@ Entrée en vigueur
 2006
 2007
 2006
+2012
+2012 A
 2003 A
 2002 A
 2003 A
@@ -1250,10 +1246,16 @@ Entrée en vigueur
 2003
 2007
 2002
-2001
-2004 A
-2012 A
 
+8 juin
+28 juin
+4 mars
+16 juin
+18 janvier
+24 novembre
+6 janvier
+18 janvier
+20 mars
 14 avril
 26 octobre
 18 janvier
@@ -1267,6 +1269,8 @@ Entrée en vigueur
 22 octobre
 19 février
 19 octobre
+18 juin
+24 octobre
 15 juin
 5 septembre
 24 mai
@@ -1281,10 +1285,16 @@ Entrée en vigueur
 3 août
 17 juin
 8 juin
-18 janvier
-15 janvier
-14 mars
 
+2002
+2002
+2005
+2003
+2002
+2012
+2007
+2002
+2009
 2002
 2011
 2002
@@ -1298,6 +1308,8 @@ Entrée en vigueur
 2006
 2007
 2006
+2012
+2012
 2003
 2002
 2003
@@ -1312,6 +1324,47 @@ Entrée en vigueur
 2003
 2007
 2002
+
+13
+
+0.107.2
+
+Droits de l’homme et libertés fondamentales
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Vietnam
+Yémen
+Zimbabwe
+
+20 décembre
+15 décembre
+14 février
+
+*
+**
+
+a
+b
+c
+d
+e
+
+14
+
+Entrée en vigueur
+
+2001
+2004 A
+2012 A
+
+18 janvier
+15 janvier
+14 mars
+
 2002
 2005
 2012
@@ -1319,7 +1372,7 @@ Entrée en vigueur
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume de Belgique.
@@ -1327,11 +1380,3 @@ Le Protocole ne s’applique pas à la Région administrative spéciale (RAS) de
 Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
 Le Protocole ne s'applique pas au Tokélaou.
 Pour le Royaume en Europe.
-
-13
-
-0.107.2
-
-14
-
-Droits de l’homme et libertés fondamentales

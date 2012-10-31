@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia"
 lang: "it"
-version: "2012-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20120305/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20120305-it-pdf-a.pdf"
+version: "2012-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20121101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Ratificato con strumenti depositati dalla Svizzera il 19 settembre 2006
 Entrato in vigore per la Svizzera il 19 ottobre 2006
 
-(Stato 5 marzo 2012)
+(Stato 1° novembre 2012)
 
 Gli Stati parti al presente Protocollo,
 considerato che per proseguire nella realizzazione degli obiettivi della Convenzione
@@ -427,7 +427,7 @@ Stati che l’hanno firmata.
 
 Diritto dell'uomo e libertà fondamentali
 
-Campo d'applicazione il 5 marzo 20128
+Campo d'applicazione il 1° novembre 20128
 Stati partecipanti
 
 Ratifica
@@ -465,6 +465,7 @@ Burundi
 Cambogia
 Canada
 Capo Verde
+Centrafricana, Repubblica
 Ciad
 Cile
 Cinab
@@ -501,6 +502,7 @@ Cipro**
 30 maggio
 14 settembre
 10 maggio
+24 ottobre
 28 agosto
 6 febbraio
 3 dicembre
@@ -543,6 +545,7 @@ Entrata in vigore
 2002
 2005
 2002 A
+2012
 2002
 2003
 2002
@@ -579,13 +582,14 @@ Entrata in vigore
 30 giugno
 14 ottobre
 10 giugno
+24 novembre
 28 settembre
 6 marzo
 3 gennaio
 3 gennaio
 6 maggio
 
-RU 2006 5450, 2007 1325, 2008 615, 2009 57 7099, 2011 511 e 2012 1487.
+RU 2006 5441, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 e 6033.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -619,6 +623,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2002
 2005
 2002
+2012
 2002
 2003
 2003
@@ -657,6 +662,7 @@ El Salvador*
 Eritrea
 Estonia
 Filippine
+Finlandia
 Francia**
 Gabon
 Gambia
@@ -675,10 +681,10 @@ Guinea-Bissau
 Guyana
 Honduras
 India
+Indonesia
 Iran
 Iraq
 Islanda
-Israele
 
 11 novembre 2003
 23 febbraio
@@ -709,6 +715,8 @@ Israele
 2004
 28 maggio
 2002
+1° giugno
+2012
 5 febbraio
 2003
 1° ottobre
@@ -742,13 +750,12 @@ Israele
 2002 A
 16 agosto
 2005
+24 settembre 2012
 26 settembre 2007 A
 24 giugno
 2008 A
 9 luglio
 2001
-23 luglio
-2008
 
 11 dicembre 2003
 23 marzo
@@ -783,6 +790,8 @@ Israele
 3 settembre 2004
 28 giugno
 2002
+1° luglio
+2012
 5 marzo
 2003
 1° novembre 2007
@@ -814,14 +823,14 @@ Israele
 8 giugno
 2002
 16 settembre 2005
+24 ottobre
+2012
 26 ottobre
 2007
 24 luglio
 2008
 18 gennaio
 2002
-23 agosto
-2008
 
 11
 
@@ -836,6 +845,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Israele
 Italia
 Kazakstan
 Kirghizistan
@@ -850,6 +860,7 @@ Lussemburgo
 Macedonia
 Madagascar
 Malawi
+Malaysia*
 Maldive
 Mali
 Malta
@@ -857,6 +868,7 @@ Marocco
 Mauritania
 Maurizio
 Messico
+Micronesia
 Moldova*
 Monaco
 Mongolia
@@ -875,8 +887,8 @@ Paesi Bassie
 Aruba
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
-Pakistan
 
+23 luglio
 9 maggio
 24 agosto
 12 febbraio
@@ -891,6 +903,7 @@ Pakistan
 17 ottobre
 22 settembre
 7 ottobre
+12 aprile
 10 maggio
 16 maggio
 28 settembre
@@ -898,6 +911,7 @@ Pakistan
 23 aprile
 14 giugno
 15 marzo
+23 aprile
 12 aprile
 24 settembre
 27 giugno
@@ -915,6 +929,7 @@ Pakistan
 23 agosto
 17 ottobre
 
+2008
 2002
 2001
 2003 A
@@ -929,6 +944,7 @@ Pakistan
 2003
 2004
 2009
+2012 A
 2002
 2002 A
 2010
@@ -936,6 +952,7 @@ Pakistan
 2007 A
 2011
 2002
+2012
 2007
 2008
 2003
@@ -953,6 +970,7 @@ Pakistan
 2005
 2006
 
+23 agosto
 9 giugno
 18 gennaio
 12 marzo
@@ -967,6 +985,7 @@ Pakistan
 17 novembre
 22 ottobre
 7 novembre
+12 maggio
 10 giugno
 16 giugno
 28 ottobre
@@ -974,6 +993,7 @@ Pakistan
 23 maggio
 14 luglio
 15 aprile
+23 maggio
 12 maggio
 24 ottobre
 27 luglio
@@ -991,6 +1011,7 @@ Pakistan
 23 settembre
 17 ottobre
 
+2008
 2002
 2002
 2003
@@ -1005,6 +1026,7 @@ Pakistan
 2003
 2004
 2009
+2012
 2002
 2002
 2010
@@ -1012,6 +1034,7 @@ Pakistan
 2007
 2011
 2002
+2012
 2007
 2008
 2003
@@ -1030,16 +1053,12 @@ Pakistan
 2006
 
 10 ottobre
-5 luglio
 
 2010
-2011
 
 10 ottobre
-5 agosto
 
 2010
-2011
 
 12
 
@@ -1057,6 +1076,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Pakistan
 Panama
 Paraguay
 Perù
@@ -1080,8 +1100,10 @@ Sri Lanka
 Stati Uniti*
 Sudafrica
 Sudan
+Suriname
 Svezia* **
 Svizzera
+Swaziland
 Tagikistan
 Tanzania
 Thailandia
@@ -1095,9 +1117,8 @@ Uganda
 Ungheria**
 Uruguay
 Uzbekistan
-Vanuatu
-Venezuela
 
+5 luglio
 9 febbraio
 18 agosto
 8 maggio
@@ -1121,8 +1142,10 @@ Venezuela
 23 dicembre
 30 giugno
 2 novembre
+18 maggio
 19 gennaio
 19 settembre
+24 settembre
 5 agosto
 24 aprile
 11 gennaio
@@ -1136,11 +1159,10 @@ Venezuela
 24 febbraio
 3 luglio
 23 dicembre
-17 maggio
-8 maggio
 
 Entrata in vigore
 
+2011
 2001
 2003
 2002
@@ -1164,8 +1186,10 @@ Entrata in vigore
 2002
 2003 A
 2004 A
+2012
 2007
 2006
+2012 A
 2002 A
 2003 A
 2006 A
@@ -1179,9 +1203,8 @@ Entrata in vigore
 2010
 2003
 2008 A
-2007
-2002
 
+5 agosto
 18 gennaio
 18 settembre
 8 giugno
@@ -1205,8 +1228,10 @@ Entrata in vigore
 23 gennaio
 30 luglio
 2 dicembre
+18 giugno
 19 febbraio
 19 ottobre
+24 ottobre
 5 settembre
 24 maggio
 11 febbraio
@@ -1220,9 +1245,8 @@ Entrata in vigore
 24 marzo
 3 agosto
 23 gennaio
-17 giugno
-8 giugno
 
+2011
 2002
 2003
 2002
@@ -1246,8 +1270,10 @@ Entrata in vigore
 2003
 2003
 2004
+2012
 2007
 2006
+2012
 2002
 2003
 2006
@@ -1261,8 +1287,6 @@ Entrata in vigore
 2010
 2003
 2009
-2007
-2002
 
 13
 
@@ -1277,10 +1301,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Vanuatu
+Venezuela
 Vietnam
 Yemen
 Zimbabwe
 
+17 maggio
+8 maggio
 20 dicembre
 15 dicembre
 14 febbraio
@@ -1298,27 +1326,33 @@ e
 
 Entrata in vigore
 
+2007
+2002
 2001
 2004 A
 2012 A
 
+17 giugno
+8 giugno
 18 gennaio
 15 gennaio
 14 marzo
 
+2007
+2002
 2002
 2005
 2012
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in francese e
-inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni ed obiezioni, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Per il Regno del Belgio.
 Il Prot. non si applica alla Regione amministrativa speciale (RAS) di Hong Kong.
-Il Prot. non si applica alle Isole Faroer alla Groenlandia.
+Il Prot. non si applica né alle Isole Faroer né alla Groenlandia.
 Il Prot. non si applica a Tokelau.
 Per il Regno in Europa.
 
