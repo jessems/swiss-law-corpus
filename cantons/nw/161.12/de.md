@@ -1,138 +1,92 @@
 ---
 jurisdiction: "NW"
 number: "161.12"
-title: "Verordnung über Amtseid und Handgelübde"
+title: "Landratsbeschluss über Amtseid und Handgelübde"
 lang: "de"
-version: "1964-02-08"
-source: "https://www.lexfind.ch/tolv/67954/de"
+version: "2012-11-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/161.12/versions/637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13246"
-format: "pdf"
+format: "lexwork"
 ---
 
-161.12 Verordnung über Amtseid und Handgelübde
-vom 8. Februar 1964 1
-§ 1
+161.12
 
-Leistung des Amtseides
+Landratsbeschluss<br>über Amtseid und Handgelübde
 
-1
+vom 24.10.2012 (Stand 01.11.2012)
 
-Den Amtseid haben abzulegen:
+Der Landrat von Nidwalden,
 
-1. 2
+gestützt auf Art. 61 Ziffer 14 der Kantonsverfassung, in Ausführung von Art. 18 des Gesetzes vom 25. April 1971 über die kantonalen und kommunalen Behörden (Behördengesetz, BehG)[^1] sowie von Art. 15 des Gesetzes vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz, PersG)[^2],
 
-die Mitglieder des Landrates, des Regierungsrates, des Kantonsgerichts, des Obergerichts und des
-Verwaltungsgerichts;
+beschliesst:
 
-2.
+###### § 1 Leistung des Amtseides oder des Handgelübdes
 
-Landschreiber, Gerichtsschreiber und die Mitglieder des Polizeikorps.
-Anstelle des Amtseides kann das Handgelübde abgelegt werden.
+<sup>1</sup> Den Amtseid oder das Handgelübde haben abzulegen:
 
-2
+- 1. die Mitglieder des Landrates, des Regierungsrates, des Kantonsgerichts, des Obergerichts und des Verwaltungsgerichts;
+- 2. die Mitglieder des administrativen Rates der Gemeinden;
+- 3. die Mitglieder der Schlichtungsbehörde;
+- 4. die Mitglieder der Kindes- und Erwachsenenschutzbehörde;
+- 5. die Landschreiberin oder der Landschreiber, die Landratssekretärin oder der Landratssekretär sowie die Gerichtsschreiberinnen und Gerichtsschreiber;
+- 6. die Gemeindeschreiberinnen und Gemeindeschreiber;
+- 7. die Oberstaatsanwältin oder der Oberstaatsanwalt, die Staatsanwältinnen und Staatsanwälte sowie die Jugendanwältinnen und Jugendanwälte;
+- 8. die Mitglieder des Polizeikorps;
+- 9. die übrigen kantonalen und kommunalen Behördenmitglieder und Angestellten, soweit diese gemäss der Gesetzgebung dazu verpflichtet sind.
 
-§ 2
+###### § 2 Verfahren
 
-Leistung des Handgelübdes
+<sup>1</sup> Amtseid oder Handgelübde sind abzulegen:
 
-Das Handgelübde haben abzulegen:
-1. 3
+- 1. durch die Behördenmitglieder, die Landschreiberin, den Landschreiber, die Landratssekretärin, den Landratssekretär, die Gerichtsschreiberin, den Gerichtsschreiber, die Gemeindeschreiberin und den Gemeindeschreiber vor der versammelten Behörde;
+- 2. durch die kantonalen Angestellten vor dem Landammann oder dem von ihm beauftragten Mitglied des Regierungsrates;
+- 3. durch die kommunalen Angestellten vor der Präsidentin oder dem Präsidenten des administrativen Rates beziehungsweise der Stellvertreterin oder dem Stellvertreter.
 
-die Mitglieder des Gemeinderates;
+<sup>2</sup> Die Vorsitzende oder der Vorsitzende hat die Formel von Amtseid oder Handgelübde vorzulesen.
 
-2.
+<sup>3</sup> Der Amtseid beziehungsweise das Handgelübde wird hierauf geleistet durch das Aussprechen der Worte: «Ich schwöre es» beziehungsweise «Ich gelobe es».
 
-Verhörrichter, Staatsanwalt, Amtsnotar, Landweibel, Standesläufer;
+###### § 3 Eidformel
 
-3.
+<sup>1</sup> Die Eidformel lautet:
 
-Gemeindeschreiber und Friedensrichter;
+- 1. für die Mitglieder der Behörden: «Ich schwöre vor Gott dem Allmächtigen, die Verfassung und Gesetze des Bundes und des Kantons treu zu halten, für die Einheit und Unabhängigkeit des Vaterlandes einzustehen, die Freiheit und die Rechte des Volkes und seiner Bürger zu schützen, die gebotene Verschwiegenheit zu wahren und alle mir übertragenen Pflichten nach bestem Wissen und Gewissen, ohne Ansehen der Person und ohne Rücksicht auf persönliche Vor- und Nachteile zu erfüllen, so wahr mir Gott helfe»;
+- 2. für die Angestellten: «Ich schwöre vor Gott dem Allmächtigen, alle mir durch die Verfassung, die Gesetze und meine Vorgesetzten auferlegten Amtspflichten treu und gewissenhaft, ohne Ansehen der Person, zu erfüllen, die gebotene Verschwiegenheit zu wahren und die öffentliche Wohlfahrt nach besten Kräften zu fördern, so wahr mir Gott helfe».
 
-4.
+###### § 4 Handgelübdeformel
 
-die übrigen kantonalen und kommunalen Behörden und Beamten, soweit diese gemäss der Gesetzgebung zur
-Leistung des Handgelübdes verpflichtet sind.
+<sup>1</sup> Die Formel des Handgelübdes lautet:
 
-§ 3
+- 1. für die Mitglieder der Behörden: «Ich gelobe, die Verfassung und Gesetze des Bundes und des Kantons treu zu halten, für die Einheit und Unabhängigkeit des Vaterlandes einzustehen, die Freiheit und die Rechte des Volkes und seiner Bürger zu schützen, die gebotene Verschwiegenheit zu wahren und alle mir übertragenen Pflichten nach bestem Wissen und Gewissen, ohne Ansehen der Person und ohne Rücksicht auf persönliche Vor- und Nachteile zu erfüllen».
+- 2. für die Angestellten: «Ich gelobe, alle mir durch die Verfassung, die Gesetze und meine Vorgesetzten auferlegten Amtspflichten treu und gewissenhaft, ohne Ansehen der Person, zu erfüllen, die gebotene Verschwiegenheit zu wahren und die öffentliche Wohlfahrt nach besten Kräften zu fördern».
 
-Verfahren
-Amtseid oder Handgelübde sind abzulegen:
+###### § 5 Geltungsdauer von Amtseid und Handgelübde
 
-1
+<sup>1</sup> Amtseid und Handgelübde sind bei Bestätigungswahlen nicht zu wiederholen.
 
-1.
+###### § 6 Aufhebung bisherigen Rechts
 
-durch die Behördemitglieder, die Landschreiber, den Gerichtsschreiber und die Gemeindeschreiber vor der
-versammelten Behörde;
+<sup>1</sup> Die Verordnung vom 8. Februar 1964 über Amtseid und Handgelübde[^3] wird aufgehoben.
 
-2.
+###### § 7 Inkrafttreten
 
-durch die kantonalen Beamten vor dem Landammann oder dem von ihm beauftragten Departementsvorsteher;
+<sup>1</sup> Dieser Beschluss tritt am 1. November 2012 in Kraft.
 
-3.
+A 2012, 1652
 
-durch die kommunalen Beamten vor dem Gemeindepräsidenten beziehungsweise dessen Stellvertreter.
-Der Vorsitzende hat die Formel von Amtseid oder Handgelübde vorzulesen.
+# Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.10.2012 | 01.11.2012 | Erlass | Erstfassung | A 2012, 1652 |
 
-3 Der Amtseid beziehungsweise das Handgelübde wird hierauf geleistet durch das Aussprechen der Worte: «Ich
-schwöre es» beziehungsweise «Ich gelobe es».
+# Änderungstabelle - Nach Artikel
 
-§ 4
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.10.2012 | 01.11.2012 | Erstfassung | A 2012, 1652 |
 
-Eidformel
-
-Die Eidformel lautet:
-1.
-
-für die Mitglieder der Behörden:
-«Ich schwöre vor Gott dem Allmächtigen, die Verfassung und Gesetze des Bundes und des Kantons treu zu halten,
-für die Einheit und Unabhängigkeit des Vaterlandes einzustehen, die Freiheit und die Rechte des Volkes und seiner
-Bürger zu schützen, die gebotene Verschwiegenheit zu wahren und alle mir übertragenen Pflichten nach bestem
-Wissen und Gewissen, ohne Ansehen der Person und ohne Rücksicht auf persönliche Vor- und Nachteile zu
-erfüllen, so wahr mir Gott helfe»;
-
-2.
-
-für die Beamten:
-«Ich schwöre vor Gott dem Allmächtigen, alle mir durch die Verfassung, die Gesetze und meine Vorgesetzten
-auferlegten Amtspflichten treu und gewissenhaft, ohne Ansehen der Person, zu erfüllen, die gebotene
-Verschwiegenheit zu wahren und die öffentliche Wohlfahrt nach besten Kräften zu fördern, so wahr mir Gott helfe».
-
-§ 5
-
-Handgelübdeformel
-
-Die Formel des Handgelübdes lautet:
-1.
-
-für die Mitglieder der Behörden:
-«Ich gelobe, die Verfassung und Gesetze des Bundes und des Kantons treu zu halten, für die Einheit und
-Unabhängigkeit des Vaterlandes einzustehen, die Freiheit und die Rechte des Volkes und seiner Bürger zu
-schützen, die gebotene Verschwiegenheit zu wahren und alle mir übertragenen Pflichten nach bestem Wissen und
-
-Gewissen, ohne Ansehen der Person und ohne Rücksicht auf persönliche Vor- und Nachteile zu erfüllen»;
-2.
-
-für die Beamten:
-«Ich gelobe, alle mir durch die Verfassung, die Gesetze und meine Vorgesetzten auferlegten Amtspflichten treu und
-gewissenhaft, ohne Ansehen der Person, zu erfüllen, die gebotene Verschwiegenheit zu wahren und die öffentliche
-Wohlfahrt nach besten Kräften zu fördern».
-
-§ 6
-
-Geltungsdauer von Amtseid oder Handgelübde
-
-Amtseid oder Handgelübde sind bei Bestätigungswahlen nicht zu wiederholen.
-§ 7
-
-Schlussbestimmungen
-
-1
-
-Diese Verordnung tritt unter Vorbehalt des Referendums gemäss Art. 49 Kantonsverfassung sofort in Kraft.
-
-2
-
-Durch sie werden alle mit ihr in Widerspruch stehenden Bestimmungen aufgehoben.
+[^1]: NG 161.1
+[^2]: NG 165.1
+[^3]: A 1964, 122
