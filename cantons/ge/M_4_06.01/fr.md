@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 4 06.01"
 title: "Règlement d’application de la loi sur la pêche"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/175635/fr"
+version: "2012-11-01"
+source: "https://www.lexfind.ch/tolv/175636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31441"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l’intérieur, de la mobilité et de l’environnement (9) (ci‑après : département) est chargé de l’application des dispositions de la loi sur la pêche, du 20 octobre 1994.
+1 Le département de l’intérieur, de la mobilité et de l’environnement (10) (ci‑après : département) est chargé de l’application des dispositions de la loi sur la pêche, du 20 octobre 1994.
 2 Il délègue au service de la faune et de la pêche (5) (ci-après : service) la charge de l’application des dispositions du présent règlement.
 Art. 2 Champ d’application
 1 Le présent règlement s’applique aux cours d’eau, retenues et étangs du canton, publics et privés.
@@ -79,7 +79,7 @@ b) permis journalier 20 F
 2 Il est accordé une réduction de 50% pour les permis annuels :
 a) aux enfants de moins de 16 ans révolus à la date du 31 décembre de l’année qui précède celle de validité du permis;
 b) aux personnes domiciliées dans le canton de Genève, bénéficiant des prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité,
-du 25 octobre 1968; une attestation du service des prestations complémentaires(5) doit être jointe au formulaire de demande de permis.
+selon la loi du 25 octobre 1968; une attestation du service des prestations complémentaires doit être jointe au formulaire de demande de permis.(9)
 Art. 10 Duplicata
 1 En cas de perte, les duplicata des permis et des carnets de contrôle ne peuvent être obtenus qu’une seule fois pendant la période de validité du permis et moyennant le paiement
 d’un émolument de 40 F.(2)
@@ -403,10 +403,12 @@ R d’application de la loi sur la pêche
 
 18.05.2010
 01.12.2010
+27.06.2012
 03.09.2012
 
 18.05.2010
 01.12.2010
+01.11.2012
 03.09.2012
 
 a. ad 20/2a : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
@@ -424,4 +426,5 @@ n.t. : 7/3, 13/1, 18/c, 19/1 phr. 2, 19/2 phr. 2;
 a. : 23/1e (d. : 23/1f >> 23/1e)
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 8. n.t. : 7/1
-9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+9. n.t. : 9/2b
+10. n.t. : rectification selon 7C/1, B 2 05 (1/1)
