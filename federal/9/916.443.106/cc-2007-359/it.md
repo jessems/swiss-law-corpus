@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2012-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121027/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121027-it-pdf-a.pdf"
+version: "2012-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121104-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 27 ottobre 2012)
+del 16 maggio 2007 (Stato 4 novembre 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -253,14 +253,14 @@ del 30.11.2007, pag. 49;
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5097).
 Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 25 mag. 2011
-(RU 2011 2337), del 3 ago. 2011 (2011 3729), del 26 set. 2011 (RU 2011 4471),
-del 19 ott. 2011 (RU 2011 4597), del 10 nov. 2011 (RU 2011 5041), del 29 dic. 2011
-(RU 2012 375), del 16 gen. 2012 (RU 2012 461), dal n. II dell’O del DFE del 13 feb.
-2012 (RU 2012 807), dai n. I delle O dell’UFV del 28 feb. 2012 (RU 2012 961), del 29
-mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11 giu. 2012 (RU
-2012 3469), del 27 giu. 2012 (RU 2012 3795), del 21 ago. 2012 (RU 2012 4491),
-del 27 ago. 2012 (RU 2012 4557), del 3 set. 2012 (RU 2012 4609), del 4 ott. 2012
-(RU 2012 5429) e del 24 ott. 2012, in vigore dal 27 ott. 2012 (RU 2012 5831).
+(RU 2011 2337), del 3 ago. 2011 (2011 3729), del 19 ott. 2011 (RU 2011 4597), del 10
+nov. 2011 (RU 2011 5041), del 29 dic. 2011 (RU 2012 375), del 16 gen. 2012
+(RU 2012 461), dal n. II dell’O del DFE del 13 feb. 2012 (RU 2012 807), dai n. I delle
+O dell’UFV del 28 feb. 2012 (RU 2012 961), del 29 mar. 2012 (RU 2012 1607),
+del 16 mag. 2012 (RU 2012 2857), dell’11 giu. 2012 (RU 2012 3469), del 27 giu. 2012
+(RU 2012 3795), del 21 ago. 2012 (RU 2012 4491), del 3 set. 2012 (RU 2012 4609),
+del 4 ott. 2012 (RU 2012 5429), del 24 ott. 2012 (RU 2012 5831) e del 31 ott. 2012,
+in vigore dal 4 nov. 2012 (RU 2012 6011).
 
 916.443.106
 
@@ -323,16 +323,6 @@ del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
 2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
 
-5
-
-916.443.106
-
-Agricoltura
-
-Categoria
-
-Testo normativo dell’UE
-
 5. embrioni di bovini
 
 Decisione 2006/168/CE della Commissione, del
@@ -341,9 +331,19 @@ le disposizioni per la certificazione veterinaria relative
 all’importazione di embrioni di bovini nella Comunità e
 che abroga la decisione 2005/217/CE, GU L 57 del 28.2.2006,
 pag. 19;
+
+5
+
+916.443.106
+
+Categoria
+
+Agricoltura
+
+Testo normativo dell’UE
+
 modificata in ultimo dalla decisione 2009/873/CE, GU L 315
 del 2.12.2009, pag. 22.
-
 6. sperma di animali domestici della specie bovina
 
 Decisione di esecuzione 2011/630/UE della Commissione, del
@@ -406,6 +406,12 @@ fini dell’importazione nella Comunità, o del transito sul suo
 territorio, della carne dei leporidi selvatici, di alcuni mammiferi
 terrestri selvatici e dei conigli d’allevamento, GU L 39 del
 10.2.2009, pag. 12.
+Decisione 2011/163/UE della Commissione, del
+16 marzo 2011, relativa all’approvazione dei piani presentati
+da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
+del Consiglio, GU L 70 del 17.3.2011, pag. 40;
+modificata in ultimo dalla decisione di esecuzione
+2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
 
 6
 
@@ -417,12 +423,6 @@ Categoria
 
 Testo normativo dell’UE
 
-Decisione 2011/163/UE della Commissione, del
-16 marzo 2011, relativa all’approvazione dei piani presentati
-da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
-del Consiglio, GU L 70 del 17.3.2011, pag. 40;
-modificata in ultimo dalla decisione di esecuzione
-2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
 12. lumache, cosce di rana,
 gelatina, miele e pappa reale
 destinati al consumo umano
@@ -478,23 +478,23 @@ nell’Unione europea di latte crudo e prodotti a base di latte
 destinati al consumo umano, GU L 175 del 10.7.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 914/2011, GU L 237 del 14.9.2011, pag. 1.
-
-7
-
-916.443.106
-
-Categoria
-
-Agricoltura
-
-Testo normativo dell’UE
-
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
 2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
+
+7
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo dell’UE
+
 15. pesci, molluschi, crostacei d’acquacoltura, prodotti
 di questi animali e animali
 acquatici ornamentali
@@ -540,12 +540,6 @@ furetti e i movimenti a carattere non commerciale di più di
 cinque cani, gatti e furetti verso l’Unione e i modelli di certificati per le importazioni e i movimenti a carattere non commerciale di detti animali verso l’Unione, versione della GU L 343
 del 23.12.2011, pag. 65.
 
-8
-
-916.443.106
-
-Ordinanza sui controlli OITE
-
 2. Aziende di Paesi terzi autorizzate
 Categoria
 
@@ -558,12 +552,22 @@ Decisione 2006/168/CE della Commissione, del 4 gennaio
 per la certificazione veterinaria relative all’importazione di
 embrioni di bovini nella Comunità e che abroga la decisione
 2005/217/CE, GU L 57 del 28.2.2006, pag. 19;
+
+8
+
+916.443.106
+
+Ordinanza sui controlli OITE
+
+Categoria
+
+Testo normativo dell’UE
+
 modificata in ultimo dalla decisione 2009/873/CE della Commissione, del 30 novembre 2009, recante modifica della
 decisione 2006/168/CE per quanto concerne l’elenco dei
 gruppi di prelievo e di produzione di embrioni riconosciuti ai
 fini dell’importazione di embrioni di bovini nella Comunità,
 GU L 315 del 2.12.2009, pag. 22.
-
 2. sperma, ovuli ed embrioni
 della specie equina
 
@@ -1329,14 +1333,13 @@ di prodotti di origine animale importati dalla Cina, GU L 348
 del 21.12.2002, pag. 154;
 modificata in ultimo dalla decisione di esecuzione
 2012/482/UE, GU L 226 del 22.8.2012, pag. 5.
-Regolamento di esecuzione (UE) n. 284/2012 della Commissione, del 29 marzo 2012, che impone condizioni speciali per
-l’importazione di alimenti per animali e prodotti alimentari
-originari del Giappone o da esso provenienti, a seguito
-dell’incidente alla centrale nucleare di Fukushima e che abroga
-il regolamento di esecuzione (UE) n. 961/2011, GU L 92 del
-30.3.2012, pag. 16;
-modificato in ultimo dal regolamento di esecuzione (UE)
-n. 561/2012, GU L 168 del 28.6.2012, pag. 17.
+Regolamento di esecuzione (UE) n. 996/2012 della
+Commissione, del 26 ottobre 2012, che impone condizioni
+speciali per l’importazione di alimenti e mangimi originari del
+Giappone o da esso provenienti, a seguito dell’incidente alla
+centrale nucleare di Fukushima e che abroga il regolamento di
+esecuzione (UE) n. 284/2012, GU L 299 del 27.10.2012,
+pag. 31.
 
 19
 
