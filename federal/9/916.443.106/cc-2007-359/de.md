@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2012-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121027/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121027-de-pdf-a.pdf"
+version: "2012-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121104-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 27. Oktober 2012)
+vom 16. Mai 2007 (Stand am 4. November 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -245,15 +245,14 @@ ABl. L 219 vom 17.8.2012, S. 23.
 
 Fassung gemäss Ziff. I Abs. 1 der V des BVET vom 9. Nov. 2010 (AS 2010 5097). Bereinigt gemäss Ziff. I der V des BVET vom 25. Nov. 2010 (AS 2010 5541), vom 2. März
 2011 (AS 2011 947), vom 25. Mai 2011 (AS 2011 2337), vom 3. Aug. 2011 (AS 2011
-3729), vom 26. Sept. 2011 (AS 2011 4471), vom 17. Okt. 2011 (AS 2011 4595), vom 19.
-Okt. 2011 (AS 2011 4597), vom 10. Nov. 2011 (AS 2011 5041), vom 29. Dez. 2011 (AS
-2012 375), vom 16. Jan. 2012 (AS 2012 461), Ziff. II der V des EVD vom 13. Febr. 2012
-(AS 2012 807), Ziff. I der V des BVET vom 28. Febr. 2012 (AS 2012 961), vom 29.
-März 2012 (AS 2012 1607), vom 16. Mai 2012 (AS 2012 2857), vom 11. Juni 2012 (AS
-2012 3469), vom 27. Juni 2012 (AS 2012 3795), vom 21. Aug. 2012 (AS 2012 4491),
-vom 27. Aug. 2012 (AS 2012 4557), vom 13. Aug. 2012 (AS 2012 4349), vom 3. Sept.
-2012 (AS 2012 4609), vom 4. Okt. 2012 (AS 2012 5429) und vom 24. Okt. 2012, in Kraft
-seit 27. Okt. 2012 (AS 2012 5831).
+3729), vom 17. Okt. 2011 (AS 2011 4595), vom 19. Okt. 2011 (AS 2011 4597), vom 10.
+Nov. 2011 (AS 2011 5041), vom 29. Dez. 2011 (AS 2012 375), vom 16. Jan. 2012 (AS
+2012 461), Ziff. II der V des EVD vom 13. Febr. 2012 (AS 2012 807), Ziff. I der V des
+BVET vom 28. Febr. 2012 (AS 2012 961), vom 29. März 2012 (AS 2012 1607), vom 16.
+Mai 2012 (AS 2012 2857), vom 11. Juni 2012 (AS 2012 3469), vom 27. Juni 2012 (AS
+2012 3795), vom 21. Aug. 2012 (AS 2012 4491), vom 13. Aug. 2012 (AS 2012 4349),
+vom 3. Sept. 2012 (AS 2012 4609), vom 4. Okt. 2012 (AS 2012 5429), vom 24. Okt.
+2012 (AS 2012 5831) und vom 31. Okt. 2012, in Kraft seit 4. Nov. 2012 (AS 2012 6011).
 
 916.443.106
 
@@ -1294,10 +1293,10 @@ China eingeführte Erzeugnisse tierischen Ursprungs,
 ABl. L 348 vom 21.12.2002, S. 154;
 zuletzt geändert durch Durchführungsbeschluss 2012/482/EU,
 ABl. L 226 vom 22.8.2012, S. 5.
-Durchführungsverordnung (EU) Nr. 284/2012 der Kommission
-vom 29. März 2012 mit Sondervorschriften für die Einfuhr von
-Lebens- und Futtermitteln, deren Ursprung oder Herkunft
-Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und
+Durchführungsverordnung (EU) Nr. 996/2012 der Kommission
+vom 26. Oktober 2012 mit besonderen Bedingungen für die
+Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder
+Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fuku-
 
 19
 
@@ -1309,10 +1308,8 @@ Landwirtschaft
 
 EU-Erlass
 
-zur Aufhebung der Durchführungsverordnung (EU)
-Nr. 961/2011, ABl. L 92 vom 30.3.2012, S. 16;
-zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 561/2012, ABl. L 168 vom 28.6.2012, S. 17.
+shima und zur Aufhebung der Durchführungsverordnung (EU)
+Nr. 284/2012, ABl. L 299 vom 27.10.2012, S. 31.
 2. Frisches Fleisch von
 Geflügel, Laufvögeln,
 Zuchtwildvögeln und
@@ -1366,6 +1363,8 @@ ABl. L 288 vom 5.11.2011, S. 26.
 Beschluss 2010/220/EU der Kommission vom 16. April 2010
 über Sofortmassnahmen für aus Indonesien eingeführte Sendungen mit zum menschlichen Verzehr bestimmten Zuchtfischereierzeugnissen, Fassung gemäss ABl. L 97 vom
 17.4.2010, S. 17.
+Beschluss 2010/381/EU der Kommission vom 8. Juli 2010
+über Sofortmassnahmen für aus Indien eingeführte Sendungen
 
 20
 
@@ -1377,8 +1376,6 @@ Kategorie
 
 EU-Erlass
 
-Beschluss 2010/381/EU der Kommission vom 8. Juli 2010
-über Sofortmassnahmen für aus Indien eingeführte Sendungen
 mit zum menschlichen Verzehr bestimmten Aquakulturerzeugnissen, Fassung gemäss ABl. L 174 vom 9.7.2010,
 S. 51.
 5. lebende Fische und
@@ -1393,8 +1390,8 @@ bestimmter Tiere in Aquakultur aus Malaysia in die Gemeinschaft, Fassung gemäss
 Milcherzeugnisse enthalten
 
 Verordnung (EG) Nr. 1135/2009 der Kommission vom
-25. November 2009 mit Sondervorschriften für die Einfuhr von
-bestimmten Erzeugnissen, deren Ursprung oder Herkunft
+25. November 2009 mit Sondervorschriften für die Einfuhr
+von bestimmten Erzeugnissen, deren Ursprung oder Herkunft
 China ist, und zur Aufhebung der Entscheidung 2008/798/EG,
 Fassung gemäss ABl. L 311 vom 26.11.2009, S. 3, berichtigt
 in ABl. L 161 vom 29.6.2010, S. 12.
