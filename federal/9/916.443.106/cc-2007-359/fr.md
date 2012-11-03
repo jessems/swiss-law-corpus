@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121027-fr-pdf-a.pdf"
+version: "2012-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121104-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 27 octobre 2012)
+du 16 mai 2007 (Etat le 4 novembre 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -255,14 +255,14 @@ modifiée en dernier lieu par la décision d’exécution
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010 5097). Mise
 à jour selon le ch. I des O de l’OVF du 25 nov. 2010 (RO 2010 5541), du 25 mai 2011
-(RO 2011 2337), du 3 août 2011 (RO 2011 3729), du 26 sept. 2011 (RO 2011 4471),
-du 19 oct. 2011 (RO 2011 4597), du 10 nov. 2011 (RO 2011 5041), du 29 déc. 2011
-(RO 2012 375), du 16 janv. 2012 (RO 2012 461), le ch. II de l’O du DFE du 13 fév. 2012
-(RO 2012 807), le ch. I des O de l’OVF du 28 fév. 2012 (RO 2012 961), du 29 mars 2012
-(RO 2012 1607), du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469),
-du 27 juin 2012 (RO 2012 3795), du 21 août 2012 (RO 2012 4491), du 27 août 2012
-(RO 2012 4557), du 3 sept. 2012 (RO 2012 4609), du 4 oct. 2012 (RO 2012 5429) et du
-24 oct. 2012, en vigueur depuis le 27 oct. 2012 (RO 2012 5831).
+(RO 2011 2337), du 3 août 2011 (RO 2011 3729), du 19 oct. 2011 (RO 2011 4597),
+du 10 nov. 2011 (RO 2011 5041), du 29 déc. 2011 (RO 2012 375), du 16 janv. 2012
+(RO 2012 461), le ch. II de l’O du DFE du 13 fév. 2012 (RO 2012 807), le ch. I des O de
+l’OVF du 28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607),
+du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du 27 juin 2012
+(RO 2012 3795), du 21 août 2012 (RO 2012 4491), du 3 sept. 2012 (RO 2012 4609),
+du 4 oct. 2012 (RO 2012 5429), du 24 oct. 2012 (RO 2012 5831) et du 31 oct. 2012, en
+vigueur depuis le 4 nov. 2012 (RO 2012 6011).
 
 Ordonnance sur les contrôles OITE
 
@@ -1393,15 +1393,13 @@ Décision 2002/994/CE de la Commission du
 JO L 348 du 21.12.2002, p. 154;
 modifiée en dernier lieu par la décision d’exécution
 2012/482/UE, JO L 226 du 22.8.2012, p. 5.
-Règlement d’exécution (UE) no 284/2012 de la Commission
-du 29 mars 2012 imposant des conditions particulières à
+Règlement d’exécution (UE) no 996/2012 de la Commission
+du 26 octobre 2012 imposant des conditions particulières à
 l’importation de denrées alimentaires et d’aliments pour
 animaux originaires ou en provenance du Japon à la suite de
 l’accident survenu à la centrale nucléaire de Fukushima, et
-abrogeant le règlement d’exécution (UE) no 961/2011, JO L 92
-du 30.3.2012, p. 16;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 561/2012, JO L 168 du 28.6.2012, p. 17.
+abrogeant le règlement d’exécution (UE) no 284/2012,
+JO L 299 du 27.10.2012, p. 31.
 
 2. viandes fraîches de
 volaille, de ratites et de
