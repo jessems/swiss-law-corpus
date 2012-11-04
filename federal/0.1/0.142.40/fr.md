@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convention du 28 septembre 1954 relative au statut des apatrides (avec annexe et modèle)"
 lang: "fr"
-version: "2012-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20120316/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20120316-fr-pdf-a.pdf"
+version: "2012-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20121105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20121105-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 3 juillet 1972
 Entrée en vigueur pour la Suisse le 1er octobre 1972
 
-(Etat le 16 mars 2012)
+(Etat le 5 novembre 2012)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -49,7 +49,7 @@ qu’aucun Etat ne considère comme son ressortissant par application de sa lég
 
 RO 1972 2374; FF 1971 II 425
 1
-Al. 1 de l’AF du 27 avril 1972 (RS 855.1)
+Al. 1 de l’AF du 27 avril 1972 (RS 855.1; RO 1972 2371)
 2
 RS 0.120
 3
@@ -985,7 +985,7 @@ Reproduire dans chaque visa le nom du titulaire.
 
 Apatrides
 
-Champ d’application le 16 mars 20115
+Champ d’application le 5 novembre 20125
 Etats parties
 
 Ratification
@@ -1010,6 +1010,8 @@ Bolivie
 Bosnie et Herzégovine
 Botswana*
 Brésil
+Bulgarie*
+Burkina Faso
 Chine
 Hong Kong a
 Corée (Sud)
@@ -1025,11 +1027,8 @@ Géorgie
 Grèce
 Guatemala*
 Guinée
+Honduras
 Hongrie*
-Irlande*
-Israël
-Italie*
-Kiribati*
 
 23 juin
 15 juillet
@@ -1048,6 +1047,8 @@ Kiribati*
 1er septembre
 25 février
 13 août
+22 mars
+1er mai
 
 2003 A
 1964 A
@@ -1066,6 +1067,8 @@ Kiribati*
 1993 S
 1969
 1996
+2012 A
+2012 A
 
 22 septembre
 13 octobre
@@ -1084,6 +1087,8 @@ Kiribati*
 6 mars
 30 septembre
 11 novembre
+20 juin
+30 juillet
 
 2003
 1964
@@ -1102,6 +1107,8 @@ Kiribati*
 1992
 1966
 1996
+2012
+2012
 
 10 juin
 22 août
@@ -1117,11 +1124,8 @@ Kiribati*
 4 novembre
 28 novembre
 21 mars
+1er octobre
 21 novembre
-17 décembre
-23 décembre
-3 décembre
-29 novembre
 
 1997
 1962 A
@@ -1137,11 +1141,8 @@ Kiribati*
 1975 A
 2000
 1962 A
+2012
 2001 A
-1962 A
-1958
-1962
-1983 S
 
 1er juillet
 20 novembre
@@ -1157,11 +1158,8 @@ Kiribati*
 2 février
 26 février
 19 juin
+30 décembre
 19 février
-17 mars
-23 mars
-3 mars
-12 juillet
 
 1997
 1962
@@ -1177,11 +1175,8 @@ Kiribati*
 1976
 2001
 1962
+2012
 2002
-1963
-1959
-1963
-1979
 
 5
 
@@ -1189,8 +1184,8 @@ Kiribati*
 
 Entrée en vigueur
 
-RO 1972 2395, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266, 2004
-3219, 2006 4391, 2009 3181, 2011 3289 et 2012 1551.
+RO 1972 2395, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266,
+2004 3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1205,6 +1200,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Irlande*
+Israël
+Italie*
+Kiribati*
 Lesotho*
 Lettonie*
 Libéria
@@ -1214,6 +1213,7 @@ Luxembourg
 Macédoine
 Malawi
 Mexique*
+Moldova*
 Monténégro
 Nigéria
 Norvège
@@ -1222,6 +1222,7 @@ Lituanie
 Panama
 Pays-Bas*
 Philippines
+Portugal*
 République tchèque*
 Roumanie*
 Royaume-Uni
@@ -1239,9 +1240,11 @@ Trinité-et-Tobago
 Tunisie
 Turkménistan
 Uruguay
-Zambie*
-Zimbabwe
 
+17 décembre
+23 décembre
+3 décembre
+29 novembre
 4 novembre
 5 novembre
 11 septembre
@@ -1251,6 +1254,7 @@ Zimbabwe
 18 janvier
 7 octobre
 7 juin
+19 avril
 23 octobre
 20 septembre
 19 novembre
@@ -1259,6 +1263,7 @@ Zimbabwe
 2 juin
 12 avril
 22 septembre
+1er octobre
 19 juillet
 27 janvier
 16 avril
@@ -1276,15 +1281,13 @@ Zimbabwe
 29 juillet
 7 décembre
 2 avril
-1er novembre
-1er décembre
-
-*
-
-a
 
 Entrée en vigueur
 
+1962 A
+1958
+1962
+1983 S
 1974
 1999 A
 1964 A
@@ -1294,6 +1297,7 @@ Entrée en vigueur
 1994 S
 2009 A
 2000 A
+2012 A
 2006 S
 2011 A
 1956
@@ -1302,6 +1306,7 @@ Entrée en vigueur
 2011 A
 1962
 2011
+2012 A
 2004 A
 2006 A
 1959
@@ -1319,9 +1324,11 @@ Entrée en vigueur
 1969 A
 2011 A
 2004 A
-1974
-1998 S
 
+17 mars
+23 mars
+3 mars
+12 juillet
 4 octobre
 3 février
 10 décembre
@@ -1331,6 +1338,7 @@ Entrée en vigueur
 17 novembre
 5 janvier
 5 septembre
+18 juillet
 3 juin
 19 décembre
 17 février
@@ -1339,6 +1347,7 @@ Entrée en vigueur
 31 août
 11 juillet
 21 décembre
+30 décembre
 17 octobre
 27 avril
 15 juillet
@@ -1356,9 +1365,11 @@ Entrée en vigueur
 27 octobre
 6 mars
 1er juillet
-24 octobre
-18 avril
 
+1963
+1959
+1963
+1979
 1966
 2000
 1964
@@ -1368,6 +1379,7 @@ Entrée en vigueur
 1991
 2010
 2000
+2012
 2006
 2011
 1957
@@ -1376,6 +1388,7 @@ Entrée en vigueur
 2011
 1962
 2011
+2012
 2004
 2006
 1959
@@ -1393,6 +1406,37 @@ Entrée en vigueur
 1969
 2012
 2004
+
+25
+
+0.142.40
+
+Apatrides
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Zambie*
+Zimbabwe
+
+1er novembre 1974
+1er décembre 1998 S
+
+24 octobre
+18 avril
+
+*
+
+a
+
+26
+
 1964
 1980
 
@@ -1404,23 +1448,5 @@ Section des traités internationaux, 3003 Berne.
 Du 19 mars 1963 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-
-25
-
-0.142.40
-
-Etats parties
-
-Apatrides
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Entrée en vigueur
-
 populaire de Chine. En vertu de la déclaration chinoise du 10 juin 1997, la Convention
 est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-
-26
