@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convenzione del 28 settembre 1954 sullo statuto degli apolidi (con. All. e Modello)"
 lang: "it"
-version: "2012-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20120316/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20120316-it-pdf-a.pdf"
+version: "2012-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20121105/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20121105-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 27 aprile 19722
 Istrumento di ratificazione depositato dalla Svizzera il 3 luglio 1972
 Entrata in vigore per la Svizzera il 1° ottobre 1972
 
-(Stato 16 marzo 2012)
+(Stato 5 novembre 2012)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -54,7 +54,7 @@ RU 1972 2150; FF 1971 II 181
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Cpv. 1 del DF del 27 apr. 1972 (RS 855.1).
+Cpv. 1 del DF del 27 apr. 1972 (RS 855.1; RU 2012 2147).
 3
 RS 0.120
 4
@@ -73,9 +73,9 @@ alle persone considerate dalle autorità competenti dei Paese nel quale le stess
 
 iii) alle persone delle quali si avranno fondate ragioni per credere:
 a) che hanno commesso un crimine contro la pace, un crimine di guerra o
-un crimine contro l’umanità, ai sensi degli istrumenti internazionali elaborati per prevedere disposizioni relative a questi crimini;
+un crimine contro l’umanità, ai sensi degli istrumenti internazionali elaborati per prevedere disposizioni relative a questi crimini,
 b) che hanno commesso un crimine grave di diritto comune fuori del Paese
-di residenza prima di esservi ammesse;
+di residenza prima di esservi ammesse,
 c) che si sono rese colpevoli di atti contrari agli scopi ed ai principi delle
 Nazioni Unite.
 Art. 2
@@ -346,7 +346,7 @@ di morte, di disoccupazione, di oneri familiari, nonché quelle relative a tutti
 gli altri rischi che, conformemente alla legislazione nazionale, sono coperti
 da un sistema di assicurazioni sociali), con riserva:
 i) di accordi appropriati intesi a salvaguardare diritti acquisiti e diritti in
-corso d’acquisizione;
+corso d’acquisizione,
 ii) delle disposizioni particolari prescritte dalla legislazione nazionale dello
 Stato di residenza e riguardanti le prestazioni o le prestazioni parziali
 pagabili esclusivamente con fondi pubblici, come pure gli assegni pagati alle persone che non adempiono le condizioni per la concessione di
@@ -984,7 +984,7 @@ Iscrivere in ogni visto il nome del titolare.
 
 Apolidi
 
-Campo d'applicazione il 16 marzo 20126
+Campo d’applicazione il il 5 novembre 20126
 Stati partecipanti
 
 Ratifica
@@ -1008,6 +1008,8 @@ Bolivia
 Bosnia e Erzegovina
 Botswana*
 Brasile
+Bulgaria*
+Burkina Faso
 Ceca, Repubblica*
 Ciad
 Cina
@@ -1024,7 +1026,6 @@ Francia*
 Georgia
 Germania*
 Grecia
-Guatemala*
 
 23 giugno
 15 luglio
@@ -1042,6 +1043,8 @@ Guatemala*
 1° settembre
 25 febbraio
 13 agosto
+22 marzo
+1° maggio
 19 luglio
 12 agosto
 
@@ -1061,6 +1064,8 @@ Guatemala*
 1993 S
 1969
 1996
+2012 A
+2012 A
 2004 A
 1999 A
 
@@ -1089,6 +1094,10 @@ Guatemala*
 1992
 30 settembre 1966
 11 novembre 1996
+20 giugno
+2012
+30 luglio
+2012
 17 ottobre
 2004
 10 novembre 1999
@@ -1106,7 +1115,6 @@ Guatemala*
 23 dicembre
 2 agosto
 4 novembre
-28 novembre
 
 1997
 1962 A
@@ -1121,7 +1129,6 @@ Guatemala*
 2011 A
 1976
 1975 A
-2000
 
 1° luglio
 20 novembre
@@ -1136,7 +1143,6 @@ Guatemala*
 22 marzo
 24 gennaio
 2 febbraio
-26 febbraio
 
 6
 
@@ -1157,10 +1163,9 @@ Entrata in vigore
 2012
 1977
 1976
-2001
 
-RU 1972 2171, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266, 2004
-3219, 2006 4391, 2009 3181, 2011 3289 e 2012 1551.
+RU 1972 2150, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266, 2004
+3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551 e 2013 271.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1175,9 +1180,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Guatemala*
 Guinea
+Honduras
 Irlanda*
 Israele
 Italia*
@@ -1192,11 +1197,13 @@ Lussemburgo
 Macedonia
 Malawi
 Messico*
+Moldova*
 Montenegro
 Nigeria
 Norvegia
 Paesi Bassi*
 Panama
+Portogallo*
 Regno Unito*
 Romania*
 Ruanda
@@ -1214,74 +1221,96 @@ Tunisia
 Turkmenistan
 Uganda
 Ungheria*
-Uruguay
-Zambia*
 
+28 novembre
 21 marzo
-1962 A
-17 dicembre 1962 A
-23 dicembre 1958
-3 dicembre 1962
-29 novembre 1983 S
-4 novembre 1974
-5 novembre 1999 A
-11 settembre 1964 A
+1° ottobre
+17 dicembre
+23 dicembre
+3 dicembre
+29 novembre
+4 novembre
+5 novembre
+11 settembre
 16 maggio
-1989 A
-25 settembre 2009
+25 settembre
 7 febbraio
-2000 A
 27 giugno
-1960
 18 gennaio
-1994 S
 7 ottobre
-2009 A
 7 giugno
-2000 A
+19 aprile
 23 ottobre
-2006 S
-20 settembre 2011 A
-19 novembre 1956
+20 settembre
+19 novembre
 12 aprile
-1962
 2 giugno
-2011 A
+1° ottobre
 16 aprile
-1959
 27 gennaio
-2006 A
 4 ottobre
-2006 A
 27 aprile
-1999 S
-21 settembre 2005 A
+21 settembre
 12 marzo
-2001 S
 3 aprile
-2000 A
 6 luglio
-1992 S
 12 maggio
-1997 A
 2 aprile
-1965
 3 luglio
-1972
-16 novembre 1999 A
+16 novembre
 11 aprile
-1966
 29 luglio
-1969 A
-7 dicembre 2011 A
+7 dicembre
 15 aprile
-1965 A
-21 novembre 2001 A
-2 aprile
-2004 A
-1° novembre 1974
+21 novembre
 
+Entrata in vigore
+
+2000
+1962 A
+2012
+1962 A
+1958
+1962
+1983 S
+1974
+1999 A
+1964 A
+1989 A
+2009
+2000 A
+1960
+1994 S
+2009 A
+2000 A
+2012 A
+2006 S
+2011 A
+1956
+1962
+2011 A
+2012 A
+1959
+2006 A
+2006 A
+1999 S
+2005 A
+2001 S
+2000 A
+1992 S
+1997 A
+1965
+1972
+1999 A
+1966
+1969 A
+2011 A
+1965 A
+2001 A
+
+26 febbraio
 19 giugno
+30 dicembre
 17 marzo
 23 marzo
 3 marzo
@@ -1296,11 +1325,13 @@ Zambia*
 17 novembre
 5 gennaio
 5 settembre
+18 luglio
 3 giugno
 19 dicembre
 17 febbraio
 11 luglio
 31 agosto
+30 dicembre
 17 luglio
 27 aprile
 2 gennaio
@@ -1318,10 +1349,10 @@ Zambia*
 6 marzo
 14 luglio
 19 febbraio
-1° luglio
-24 ottobre
 
+2001
 1962
+2012
 1963
 1959
 1963
@@ -1336,11 +1367,13 @@ Zambia*
 1991
 2010
 2000
+2012
 2006
 2011
 1957
 1962
 2011
+2012
 1959
 2006
 2007
@@ -1358,8 +1391,6 @@ Zambia*
 2012
 1965
 2002
-2004
-1964
 
 23
 
@@ -1376,14 +1407,23 @@ successione (S)
 
 Entrata in vigore
 
+Uruguay
+Zambia*
 Zimbabwe
 
+2 aprile
+2004 A
+1° novembre 1974
 1° dicembre 1998 S
 
+1° luglio
+24 ottobre
 18 aprile
 
 * Riserve e dichiarazioni.
 
+2004
+1964
 1980
 
 Le riserve e le dichiarazioni non sono pubblicate nella RU.
