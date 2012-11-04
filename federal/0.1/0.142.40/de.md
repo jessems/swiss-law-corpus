@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Übereinkommen vom 28. September 1954 über die Rechtsstellung der Staatenlosen (mit Anhang und Muster)"
 lang: "de"
-version: "2012-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20120316/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20120316-de-pdf-a.pdf"
+version: "2012-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20121105/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20121105-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 27. April 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Juli 1972
 In Kraft getreten für die Schweiz am 1. Oktober 1972
 
-(Stand am 16. März 2012)
+(Stand am 5. November 2012)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -50,7 +50,7 @@ AS 1972 2320; BBl 1971 II 424
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
 Ausgabe dieser Sammlung.
 2
-Abs. 1 des BB vom 27. April 1972 (SR 855.1)
+Abs. 1 des BB vom 27. April 1972 (AS 1972 2317; SR 855.1)
 3
 SR 0.120
 4
@@ -932,7 +932,7 @@ Der Name des Ausweisinhabers ist in jedem Visum zu wiederholen.
 
 Rechtsstellung
 
-Geltungsbereich am 16. März 20126
+Geltungsbereich am 5. November 20126
 Inkrafttreten
 
 Vertragsstaaten
@@ -956,6 +956,8 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana*
 Brasilien
+Bulgarien*
+Burkina Faso
 China
 Hongkonga
 Costa Rica
@@ -969,6 +971,7 @@ Georgien
 Griechenland
 Guatemala*
 Guinea
+Honduras
 Irland*
 Israel
 Italien*
@@ -991,6 +994,8 @@ Kroatien
 1. September
 25. Februar
 13. August
+22. März
+1. Mai
 
 2003 B
 1964 B
@@ -1007,6 +1012,8 @@ Kroatien
 1993 N
 1969
 1996
+2012 B
+2012 B
 
 22. September
 13. Oktober
@@ -1023,6 +1030,8 @@ Kroatien
 6. März
 30. September
 11. November
+20. Juni
+30. Juli
 
 2003
 1964
@@ -1039,6 +1048,8 @@ Kroatien
 1992
 1966
 1996
+2012
+2012
 
 10. Juni
 2. November
@@ -1052,6 +1063,7 @@ Kroatien
 4. November
 28. November
 21. März
+1. Oktober
 17. Dezember
 23. Dezember
 3. Dezember
@@ -1071,6 +1083,7 @@ Kroatien
 1975 B
 2000
 1962 B
+2012
 1962 B
 1958
 1962
@@ -1090,6 +1103,7 @@ Kroatien
 2. Februar
 26. Februar
 19. Juni
+30. Dezember
 17. März
 23. März
 3. März
@@ -1109,6 +1123,7 @@ Kroatien
 1976
 2001
 1962
+2012
 1963
 1959
 1963
@@ -1118,8 +1133,8 @@ Kroatien
 
 6
 
-AS 1972 2341, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266,
-2004 3219, 2006 4391, 2009 3181, 2011 3289 und 2012 1551.
+AS 1972 2320, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266,
+2004 3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551 und 2013 271.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1145,6 +1160,7 @@ Luxemburg
 Malawi
 Mazedonien
 Mexiko*
+Moldau*
 Montenegro
 Niederlande*
 Nigeria
@@ -1152,6 +1168,7 @@ Norwegen
 Österreich*
 Panama
 Philippinen
+Portugal*
 Ruanda
 Rumänien*
 Sambia*
@@ -1183,6 +1200,7 @@ Ungarn*
 7. Oktober
 18. Januar
 7. Juni
+19. April
 23. Oktober
 12. April
 20. September
@@ -1190,6 +1208,7 @@ Ungarn*
 8. Februar
 2. Juni
 22. September
+1. Oktober
 4. Oktober
 27. Januar
 1. November
@@ -1216,61 +1235,84 @@ Ungarn*
 Inkrafttreten
 
 1974
-4. Oktober
 1999 B
-3. Februar
-1964 B 10. Dezember
-1989 B 14. August
+1964 B
+1989 B
 2009
-24. Dezember
 2000 B
-7. Mai
 1960
-25. September
 2011 B
-5. Januar
-1994 N 17. November
+1994 N
 2000 B
-5. September
+2012 B
 2006 N
-3. Juni
 1962
-11. Juli
-2011 B 19. Dezember
-1956
-17. Februar
-2008 B
-8. Mai
-2011 B 31. August
-2011
-21. Dezember
-2006 B
-2. Januar
-2006 B 27. April
-1974
-24. Oktober
-1965
-1. Juli
-1972
-1. Oktober
-2005 B 20. Dezember
-2001 N 27. April
-1998 N 18. April
-2000 B
-2. Juli
-1992 N 25. Juni
-1997 B 10. August
-1999 N 27. Oktober
-1999 B 14. Februar
-1966
-31. August
-1999 B 10. November
-2004 B 17. Oktober
-1969 B 27. Oktober
 2011 B
+1956
+2008 B
+2011 B
+2011
+2012 B
+2006 B
+2006 B
+1974
+1965
+1972
+2005 B
+2001 N
+1998 N
+2000 B
+1992 N
+1997 B
+1999 N
+1999 B
+1966
+1999 B
+2004 B
+1969 B
+2011 B
+1965 B
+2001 B
+
+4. Oktober
+3. Februar
+10. Dezember
+14. August
+24. Dezember
+7. Mai
+25. September
+5. Januar
+17. November
+5. September
+18. Juli
+3. Juni
+11. Juli
+19. Dezember
+17. Februar
+8. Mai
+31. August
+21. Dezember
+30. Dezember
+2. Januar
+27. April
+24. Oktober
+1. Juli
+1. Oktober
+20. Dezember
+27. April
+18. April
+2. Juli
+25. Juni
+10. August
+27. Oktober
+14. Februar
+31. August
+10. November
+17. Oktober
+27. Oktober
 6. März
-1965 B 14. Juli
-2001 B 19. Februar
+14. Juli
+19. Februar
 
 1966
 2000
@@ -1282,6 +1324,7 @@ Inkrafttreten
 2011
 1991
 2000
+2012
 2006
 1962
 2011
@@ -1289,6 +1332,7 @@ Inkrafttreten
 2008
 2011
 2011
+2012
 2007
 2006
 1964
@@ -1342,8 +1386,9 @@ Inkrafttreten
 1959
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 19. März 1963 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
 dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
