@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 30 août 2012 sur l'insolvabilité des banques et des maisons de titres (Ordonnance de la FINMA sur l'insolvabilité bancaire, OIB-FINMA)"
 short: "OIB-FINMA"
 lang: "fr"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20121101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20121101-fr-pdf-a.pdf"
+version: "2012-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20121106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20121106-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Autorité fédérale de surveillance des marchés
 financiers sur l’insolvabilité des banques et des négociants
 en valeurs mobilières
 (Ordonnance de la FINMA sur l’insolvabilité bancaire, OIB-FINMA)
-du 30 août 2012 (Etat le 1er novembre 2012)
+du 30 août 2012 (Etat le 6 novembre 2012)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 vu les art. 28, al. 2, et 34, al. 3, de la loi du 8 novembre 1934 sur les banques (LB)1,
@@ -565,10 +565,7 @@ les obligations de caisse déposées auprès de la banque au nom du déposant.
 
 2 Ne constituent pas des dépôts privilégiés au sens de l’art. 37a LB:
 
-a.
-
-les créances au porteur;
-
+a.13 les créances au porteur;
 b.
 
 les obligations de caisse qui ne sont pas déposées auprès de la banque;
@@ -580,8 +577,8 @@ que les prétentions découlant de la non-restitution des valeurs déposées sel
 
 3 Les créances des fondations bancaires au sens de l’art. 5, al. 2, de l’ordonnance du
 
-13 novembre 1985 sur les déductions admises fiscalement pour les cotisations versées à des formes reconnues de prévoyance13 et des fondations de libre passage au
-sens de l’art. 19, al. 2, de l’ordonnance du 3 octobre 1994 sur le libre passage14 sont
+13 novembre 1985 sur les déductions admises fiscalement pour les cotisations versées à des formes reconnues de prévoyance14 et des fondations de libre passage au
+sens de l’art. 19, al. 2, de l’ordonnance du 3 octobre 1994 sur le libre passage15 sont
 considérées comme celles de chacun des preneurs de prévoyance ou assurés. Le
 dividende est toutefois versé à la fondation bancaire ou de libre passage.
 Art. 26
@@ -609,8 +606,10 @@ de la banque.
 12
 13
 14
+15
 
 RS 952.02
+RO 2012 5899
 RS 831.461.3
 RS 831.425
 
@@ -647,7 +646,7 @@ temps mentionnées pour mémoire dans l’état de collocation.
 2 Si le liquidateur de la faillite renonce à poursuivre le procès civil ou la procédure
 
 administrative, il offre aux créanciers la possibilité de demander la cession des droits
-selon l’art. 260, al. 1, LP15.
+selon l’art. 260, al. 1, LP16.
 3 Si ni la masse ni des créanciers cessionnaires ne poursuivent le procès civil ou la
 
 procédure administrative, la créance est considérée comme reconnue, et les créanciers n’ont plus le droit d’intenter une action en contestation de l’état de collocation.
@@ -674,7 +673,7 @@ de la faillite.
 elle était produite ou comme elle était inscrite dans les livres de la banque ou au
 registre foncier les motifs pour lesquels sa production a été totalement ou partiellement écartée.
 
-15
+16
 
 10
 
@@ -688,7 +687,7 @@ Art. 30
 
 Action en contestation de l’état de collocation
 
-1 Les actions en contestation de l’état de collocation sont régies par l’art. 250 LP16.
+1 Les actions en contestation de l’état de collocation sont régies par l’art. 250 LP17.
 2 Le délai pour intenter l’action commence à courir à partir du moment où il devient
 
 possible de consulter l’état de collocation.
@@ -730,7 +729,7 @@ Art. 32
 
 Enchères publiques
 
-1 Les enchères publiques se déroulent conformément aux art. 257 à 259 LP17, à
+1 Les enchères publiques se déroulent conformément aux art. 257 à 259 LP18, à
 
 moins que la présente ordonnance n’en dispose autrement.
 2 Le liquidateur de la faillite organise les enchères. Il peut fixer dans les conditions
@@ -746,15 +745,15 @@ Cession des droits
 
 1 Le liquidateur de la faillite définit dans l’attestation de cession des droits de la
 
-masse en faillite au sens de l’art. 260 LP18 le délai pendant lequel le créancier cessionnaire doit ouvrir l’action pour faire valoir la prétention. S’il n’en fait pas usage
+masse en faillite au sens de l’art. 260 LP19 le délai pendant lequel le créancier cessionnaire doit ouvrir l’action pour faire valoir la prétention. S’il n’en fait pas usage
 pendant ce délai, la cession est alors caduque.
 2 Les créanciers cessionnaires informent sans retard le liquidateur de la faillite et,
 
 après la clôture de la procédure de faillite, la FINMA du résultat de l’action engagée.
 
-16
 17
 18
+19
 
 RS 281.1
 RS 281.1
@@ -814,7 +813,7 @@ l’ensemble des frais pour l’ouverture et la liquidation de la procédure de 
 d.
 
 les engagements à l’encontre de tiers dépositaires selon l’art. 17, al. 3, de la
-loi fédérale du 3 octobre 2008 sur les titres intermédiés19.
+loi fédérale du 3 octobre 2008 sur les titres intermédiés20.
 
 Art. 36
 
@@ -827,10 +826,10 @@ effet un tableau provisoire de distribution et le soumet à l’approbation de l
 
 de l’actif et du passif de la masse sont terminés, le liquidateur de la faillite établit le
 tableau définitif de liquidation ainsi que le compte final et les soumet à l’approbation
-de la FINMA. Il n’est pas nécessaire d’attendre l’issue des procès intentés individuellement par des créanciers cessionnaires au sens de l’art. 260 LP20.
+de la FINMA. Il n’est pas nécessaire d’attendre l’issue des procès intentés individuellement par des créanciers cessionnaires au sens de l’art. 260 LP21.
 
-19
 20
+21
 
 12
 
@@ -877,7 +876,7 @@ Acte de défaut de biens
 
 de la procédure de faillite, auprès de la FINMA, contre paiement d’une contribution
 forfaitaire, un acte de défaut de biens pour le montant impayé de leur prétention,
-conformément à l’art. 265 LP21.
+conformément à l’art. 265 LP22.
 2 Le liquidateur de la faillite signale cette possibilité aux créanciers lors du paiement
 de leur part.
 
@@ -908,7 +907,7 @@ sans autre formalité.
 
 qui ont subi une perte et dont les données nécessaires au paiement sont connues du
 liquidateur de la faillite. Ce dernier peut inviter les créanciers à lui faire connaître
-21
+22
 
 RS 281.1
 
@@ -1125,13 +1124,13 @@ des créanciers soit prise en compte;
 
 b.
 
-les prescriptions du droit des obligations22 s’appliquent par analogie.
+les prescriptions du droit des obligations23 s’appliquent par analogie.
 
 2 Dans la mesure où l’octroi d’un droit de souscription peut porter atteinte à l’assai-
 
 nissement, celui-ci peut être retiré aux propriétaires existants.
 
-22
+23
 
 16
 
@@ -1182,7 +1181,7 @@ Tous les fonds de tiers peuvent être convertis en fonds propres, sauf:
 a.
 
 les créances privilégiées de première et de deuxième classe selon l’art. 219,
-al. 4, LP23 et l’art. 37a, al. 1 à 5, LB, dans la limite des privilèges accordés;
+al. 4, LP24 et l’art. 37a, al. 1 à 5, LB, dans la limite des privilèges accordés;
 
 b.
 
@@ -1197,7 +1196,7 @@ En parallèle ou en lieu et place de la conversion de fonds de tiers en fonds pr
 la FINMA peut ordonner une réduction de créance partielle ou totale. Les art. 48,
 let. a à c, et 49 s’appliquent de la même manière.
 
-23
+24
 
 RS 281.1
 
@@ -1456,7 +1455,7 @@ de la masse;
 
 b.
 
-des données sur l’état des droits cédés aux créanciers selon l’art. 260 LP24;
+des données sur l’état des droits cédés aux créanciers selon l’art. 260 LP25;
 et
 
 c.
@@ -1482,7 +1481,7 @@ suivant la clôture ou la suspension de la procédure de faillite ou d’assaini
 3 Les dispositions légales spécifiques contraires qui régissent la conservation de
 certaines pièces sont réservées.
 
-24
+25
 
 RS 281.1
 
@@ -1500,8 +1499,8 @@ Art. 60
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance de la FINMA du 30 juin 2005 sur la faillite bancaire25 est abrogée.
-2 …26
+1 L’ordonnance de la FINMA du 30 juin 2005 sur la faillite bancaire26 est abrogée.
+2 …27
 
 Art. 61
 
@@ -1515,8 +1514,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 2012.
 
-25
 26
+27
 
 22
 
