@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convenzione del 10 dicembre 1984 contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2012-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20120928/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20120928-it-pdf-a.pdf"
+version: "2012-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20121106/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20121106-it-pdf-a.pdf"
 format: "pdf"
 ---
 
