@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20121001-it-pdf-a.pdf"
+version: "2012-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20121106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20121106-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° ottobre 2012)
+del 26 ottobre 2011 (Stato 6 novembre 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -9157,10 +9157,12 @@ Volume del contingente doganale (capi)
 [1] In grassetto le indicazioni che divergono dalla tariffa generale
 
 19
+
 20
 
-Aggiornato dal n. I dell’O dell’UFAG del 23 apr. 2012 (RU 2012 2337) e dal n. I dell’O
-del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3437).
+Aggiornato dai n. I delle O dell’UFAG del 23 apr. 2012 (RU 2012 2337), del 23 mag.
+2012 (RU 2012 3437) e dell’UFAG del 19 ott. 2012, in vigore dal 6 nov. 2012
+(RU 2012 5679).
 con effetto dal 1° lug. 2012
 
 63
@@ -9483,7 +9485,7 @@ O sulle importazioni agricole
 
 916.01
 
-7. Disciplinamento del mercato: patate, patate da semina comprese,
+7. Disciplinamento del mercato: patate, patate da semina comprese
 e prodotti a base di patate
 Contingente
 doganale n.
@@ -9496,15 +9498,18 @@ Prodotto
 
 14
 
-Patate, patate da semina comprese, e prodotti a base
+Patate, patate da semina comprese e prodotti a base
 di patate, di cui:
 Patate, comprese patate da semina
-Aumento temporaneo del contingente doganale per
-il 201221
+Aumento temporaneo del contingente doganale
+per il 201221
+Aumento temporaneo del contingente doganale
+per il 201222
 Prodotti a base di patate
 
 14.1
 14.1.1
+14.1.2
 14.2
 
 Volume del contingente doganale
@@ -9514,11 +9519,12 @@ Volume del contingente doganale
 22 250
 18 250
 3 000
+500
 4 000
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
-zone franche secondo il regolamento del 22 dicembre 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono
-computate sul contingente da ripartire.
+zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in
+Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono computate sul contingente da ripartire.
 
 8. Disciplinamento del mercato: ortaggi o legumi freschi
 Contingente
@@ -9553,6 +9559,7 @@ Prodotto
 Ortaggi o legumi congelati
 
 21
+22
 
 Volume del contingente doganale
 (tonnellate)
@@ -9560,6 +9567,7 @@ Volume del contingente doganale
 4500
 
 con effetto dall’8 mag. 2012
+con effetto dal 6 nov. 2012
 
 67
 
@@ -9900,9 +9908,9 @@ Allegato 7
 (art. 53)
 
 Modifica del diritto vigente
-…22
+…23
 
-22
+23
 
 Le mod. possono essere consultate alla RU 2011 5325.
 

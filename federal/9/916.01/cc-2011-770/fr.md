@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20121001-fr-pdf-a.pdf"
+version: "2012-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20121106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20121106-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er octobre 2012)
+du 26 octobre 2011 (Etat le 6 novembre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -9187,25 +9187,18 @@ contingent tarifaire
 [1]
 [1]
 
-05
-
 19
+
 20
 
 62
-
-Animaux de boucherie, viande des espèces
-bovine, chevaline, ovine et caprine, nourris principalement à
-base de fourrages grossiers:
 
 Contingent tarifaire
 (en tonnes)
 [1]
 
-22 500
-
-Mise à jour selon le ch. I de l’O de l’OFAG du 23 avril 2012 (RO 2012 2337) et le ch. I
-de l’O du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3437).
+Mise à jour selon le ch. I de l’O de l’OFAG du 23 avril 2012 (RO 2012 2337), le ch. I de
+l’O du 23 mai 2012 (RO 2012 3437) et le ch. I de l’O de l’OFAG du 19 oct. 2012, en vigueur depuis le 6 nov. 2012 (RO 2012 5679).
 Applicable à partir du 1er juil. 2012
 
 Ordonnance sur les importations agricoles
@@ -9216,6 +9209,7 @@ contingent tarifaire
 [1]
 [1]
 
+05
 05.1
 
 05.2
@@ -9240,6 +9234,9 @@ contingent tarifaire
 06.2
 06.3
 
+Animaux de boucherie, viande des espèces
+bovine, chevaline, ovine et caprine, nourris principalement à
+base de fourrages grossiers:
 Viande séchée à l’air
 Compris dans le contingent préférentiel 102 de 200 t net selon
 l’ordonnance du 18 juin 2008 sur le libre échange 1
@@ -9289,6 +9286,7 @@ Contingent tarifaire
 (en tonnes)
 [1]
 
+22 500
 187
 
 770
@@ -9356,29 +9354,18 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 Numéro du contingent tarifaire
 [1]
 
-07
-
 Désignation de la marchandise
 [1]
+
+07
 
 Lait et produits laitiers des sous-chapitres 0401 à 0406 du
 tarif général [2], en équivalents lait
 dont:
 
-Contingent tarifaire
-(en tonnes)
-[1]
-
-527 000
-(litres par jour)
-
 07.1
 
 Lait provenant des zones franches
-
-62 128
-[3]
-(tonnes)
 
 07.2
 07.3
@@ -9395,6 +9382,17 @@ Beurre et autres matières grasses du lait
 
 Autres produits laitiers
 Caséine
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
+527 000
+(litres par jour)
+
+62 128
+[3]
+(tonnes)
 
 300
 200
@@ -9418,7 +9416,17 @@ RS 632.111.72), 0403.1099, 0403.9049, 0403.9059, 0403.9099, 0404.9089, 0405.1019
 
 Ordonnance sur les importations agricoles
 
+Numéro du contingent tarifaire
+[1]
+
+Désignation de la marchandise
+[1]
+
 916.01
+
+Contingent tarifaire
+(en tonnes)
+[1]
 
 5. Marché des œufs et des produits à base d’œufs
 Numéro du contingent tarifaire
@@ -9495,11 +9503,11 @@ semence et produits à base de pommes de terre, dont:
 Pommes de terre, plants inclus
 Augmentation temporaire du contingent tarifaire
 pour 201221
-Produits à base de pommes de terre
 
 14.1
 14.1.1
-14.2
+
+21
 
 [1]
 
@@ -9510,21 +9518,39 @@ Contingent tarifaire
 22 250
 18 250
 3 000
-4 000
 
-[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
-L’importation à partir de zones franches conformément au règlement du
-22 décembre 1933 concernant les importations en Suisse des produits des zones
-franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
-21
-
-Avec effet depuis le 8 mai 2012.
+valable du 8 mai 2012
 
 65
 
 916.01
 
+Numéro du contingent tarifaire
+[1]
+
+14.1.2
+14.2
+
 Agriculture
+
+Désignation de la marchandise
+[1]
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
+Augmentation temporaire du contingent tarifaire
+pour 201222
+Produits à base de pommes de terre
+
+500
+4 000
+
+[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
+L’importation à partir de zones franches conformément au règlement du
+22 déc. 1933 concernant les importations en Suisse des produits des zones franches
+(RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 
 8. Marché des légumes frais
 Numéro du contingent tarifaire
@@ -9584,6 +9610,13 @@ Contingent tarifaire
 (en tonnes)
 [1]
 
+[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
+22
+
+66
+
+valable du 6 nov. 2012
+
 15 800
 [2]
 16 340
@@ -9591,7 +9624,18 @@ Contingent tarifaire
 13 360
 [2] [3]
 
-[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
+Ordonnance sur les importations agricoles
+
+Numéro du contingent tarifaire
+
+Désignation de la marchandise
+
+916.01
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
 L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
@@ -9602,30 +9646,13 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 Numéro du contingent tarifaire
 [1]
 
-[1]
+Désignation de la marchandise
 
 20
 
 Fruits pour la cidrerie et la distillation
 
-66
-
-Désignation de la marchandise
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
 172
-
-Ordonnance sur les importations agricoles
-
-916.01
-
-Numéro du contingent tarifaire
-[1]
-
-Désignation de la marchandise
 
 21
 
@@ -9688,6 +9715,13 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 [2] Le contingent tarifaire peut être dépassé.
 
 13. Marché du vin, du jus de raisin et du moût de raisin
+
+67
+
+916.01
+
+Agriculture
+
 Numéro du contingent tarifaire
 
 Désignation de la marchandise
@@ -9714,11 +9748,11 @@ L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 [2] Le contingent tarifaire peut être dépassé.
 
-67
+68
 
 916.01
 
-Agriculture
+Ordonnance sur les importations agricoles
 
 Annexe 4
 (art. 31)
@@ -9738,11 +9772,11 @@ du 2 avril au 31 décembre
 du 2 juillet au 31 décembre
 du 1er octobre au 31 décembre
 
-68
+69
 
 916.01
 
-Ordonnance sur les importations agricoles
+Agriculture
 
 Annexe 5
 (art. 47)
@@ -9781,6 +9815,8 @@ Jus de pomme, de poire et de raisins, non fermenté,
 sans alcool, cidre et poiré
 Vin naturel rouge et blanc, importé par des
 personnes âgées d’au moins 17 ans
+
+70
 
 Quantité maximale
 non imputée au
@@ -9838,11 +9874,9 @@ illimitée
 
 en tout
 
-69
-
 916.01
 
-Agriculture
+Ordonnance sur les importations agricoles
 
 Annexe 6
 (art. 50)
@@ -9861,8 +9895,6 @@ f.
 g.
 
 h.
-
-70
 
 Fruits et légumes, y compris légumes congelés et oignons à planter
 Fruits pour la cidrerie et la distillation, y compris les produits de fruits
@@ -9891,23 +9923,20 @@ dédouané (CHF)
 5.–
 3.–
 
-Ordonnance sur les importations agricoles
-
-916.01
-Annexe 7
-(art. 53)
-
-Modification du droit en vigueur
-...22
-
-22
-
-Les mod. peuvent être consultées au RO 2011 5325.
-
 71
 
 916.01
 
+Agriculture
+
+Annexe 7
+(art. 53)
+
+Modification du droit en vigueur
+...23
+
+23
+
 72
 
-Agriculture
+Les mod. peuvent être consultées au RO 2011 5325.
