@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20121001-de-pdf-a.pdf"
+version: "2012-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20121106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20121106-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Oktober 2012)
+vom 26. Oktober 2011 (Stand am 6. November 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -77,8 +77,7 @@ druck der Übermittlungszeit auf dem Fax beziehungsweise die Eingangszeit der
 Interneteingabe.
 3 Sind Gesuche, Meldungen und Steigerungsgebote nicht korrekt ausgefüllt oder
 
-unvollständig übermittelt worden, so räumt das BLW eine Nachfrist von drei
-Arbeitstagen zur Verbesserung ein.
+unvollständig übermittelt worden, so räumt das BLW eine Nachfrist von drei Arbeitstagen zur Verbesserung ein.
 
 2. Kapitel:
 Zollansätze, die vom Generaltarif abweichen, und Schwellenpreise
@@ -9185,10 +9184,12 @@ Umfang des Zollkontingents (Stück)
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt
 
 19
+
 20
 
-Bereinigt gemäss Ziff. I der V des BLW vom 23. April 2012 (AS 2012 2337) und der V
-vom 23. Mai 2012, in Kraft seit 1. Juli 2012 (AS 2012 3437).
+Bereinigt gemäss Ziff. I der V des BLW vom 23. April 2012 (AS 2012 2337), der V vom
+23. Mai 2012 (AS 2012 3437) und der V des BLW vom 19. Okt. 2012, in Kraft seit
+6. Nov. 2012 (AS 2012 5679).
 gültig ab 1. Juli 2012
 
 61
@@ -9512,10 +9513,13 @@ sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
 Vorübergehende Erhöhung des Zollkontingents
 für 201221
+Vorübergehende Erhöhung des Zollkontingents
+für 201222
 Kartoffelprodukte
 
 14.1
 14.1.1
+14.1.2
 14.2
 
 [1]
@@ -9526,10 +9530,11 @@ Umfang des Zollkontingents (Tonnen)
 22 250
 18 250
 3 000
+500
 4 000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
-Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
+Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der
 Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht
 an die zu verteilende Kontingentsmenge angerechnet.
 
@@ -9566,12 +9571,14 @@ Erzeugnis
 Tiefkühlgemüse
 
 21
+22
 
 Umfang des Zollkontingents (Tonnen)
 
 4500
 
 gültig ab 8. Mai 2012
+gültig ab 6. Nov. 2012
 
 65
 
@@ -9899,9 +9906,9 @@ Anhang 7
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…22
+…23
 
-22
+23
 
 Die Änderungen können unter AS 2011 5325 konsultiert werden.
 
