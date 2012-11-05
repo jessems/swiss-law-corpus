@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 30 agosto 2012 sull'insolvenza di banche e società di intermediazione mobiliare (Ordinanza FINMA sull'insolvenza bancaria, OIB-FINMA)"
 short: "OIB-FINMA"
 lang: "it"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20121101-it-pdf-a.pdf"
+version: "2012-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20121106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20121106-it-pdf-a.pdf"
 format: "pdf"
 ---
 
