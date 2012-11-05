@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Übereinkommen vom 20. Oktober 2005 über den Schutz und die Förderung der Vielfalt kultureller Ausdrucksformen (mit Anlage)"
 lang: "de"
-version: "2011-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20111019/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20111019-de-pdf-a.pdf"
+version: "2012-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20121106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20121106-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 19. Oktober 2011)
+(Stand am 6. November 2012)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen
 für Erziehung, Wissenschaft und Kultur,
@@ -1048,7 +1048,7 @@ Kommission.
 
 Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
 
-Geltungsbereich am 19. Oktober 20116
+Geltungsbereich am 6. November 20126
 Vertragsstaaten
 
 Ratifikation
@@ -1060,6 +1060,7 @@ Afghanistan
 Ägypten
 Albanien
 Andorra
+Angola
 Äquatorialguinea
 Argentinien*
 Armenien
@@ -1095,7 +1096,6 @@ Grenada
 Griechenland
 Guatemala
 Guinea
-Guyana
 
 30. März
 2009
@@ -1104,6 +1104,8 @@ Guyana
 17. November 2006 B
 6. Februar
 2007 B
+7. Februar
+2012 B
 17. Juni
 2010
 7. Mai
@@ -1162,7 +1164,6 @@ Guyana
 2006
 20. Februar
 2008
-14. Dezember 2009
 
 30. Juni
 2009
@@ -1171,6 +1172,8 @@ Guyana
 2007
 6. Mai
 2007
+7. Mai
+2012
 17. September 2010
 7. August
 2008
@@ -1238,13 +1241,10 @@ Guyana
 2007
 20. Mai
 2008
-14. März
-2010
 
 6
 
-AS 2008 4843, 2010 715 und 2012 109. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2008 4843, 2010 715, 2012 109 und 2013 277. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 21
 
@@ -1259,9 +1259,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Guyana
 Haiti
 Honduras
 Indien
+Indonesien*
 Irland
 Island
 Italien
@@ -1302,14 +1304,15 @@ Niederlande
 Niger
 Nigeria
 Norwegen
-Oman
-Österreich
 
+14. Dezember 2009
 8. Februar
 2010
 31. August
 2010
 15. Dezember 2006
+12. Januar
+2012 B
 22. Dezember 2006
 1. Februar
 2007
@@ -1378,15 +1381,16 @@ Oman
 2008
 17. Januar
 2007
-16. März
-2007
-18. Dezember 2006
 
+14. März
+2010
 8. Mai
 2010
 30. November 2010
 18. März
 2007
+12. April
+2012
 22. März
 2007
 1. Mai
@@ -1463,10 +1467,6 @@ Oman
 2008
 17. April
 2007
-16. Juni
-2007
-18. März
-2007
 
 22
 
@@ -1481,6 +1481,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Oman
+Österreich
+Palästinensische Behörde
 Panama
 Paraguay
 Peru
@@ -1502,6 +1505,7 @@ Südafrika
 Sudan
 Syrien
 Tadschikistan
+Tansania
 Togo
 Trinidad und Tobago
 Tschad
@@ -1509,11 +1513,17 @@ Tschechische Republik
 Tunesien
 Ukraine
 Ungarn
+Vereinigte Arabische Emirate*
 Uruguay
 Vereinigtes Königreich
 Vietnam*
+Vereinigte Arabische Emirate*
 Zypern
 
+16. März
+2007
+18. Dezember 2006
+8. Dezember 2011
 22. Januar
 2007
 30. Oktober
@@ -1549,6 +1559,8 @@ Zypern
 2008 B
 24. Oktober
 2007
+18. Oktober
+2011
 5. September 2006
 26. Juli
 2010
@@ -1562,13 +1574,22 @@ Zypern
 2010
 9. Mai
 2008
+6. Juni
+2012 B
 18. Januar
 2007
 7. Dezember 2008
 7. August
 2007
+6. Juni
+2012 B
 19. Dezember 2006
 
+16. Juni
+2007
+18. März
+2007
+8. Dezember 2012
 22. April
 2007
 30. Januar
@@ -1607,6 +1628,8 @@ Zypern
 2008
 24. Januar
 2008
+18. Januar
+2012
 18. März
 2007
 26. Oktober
@@ -1619,11 +1642,13 @@ Zypern
 2010
 9. August
 2008
+6. September 2012
 18. April
 2007
 7. März
 2008
 7. November 2007
+6. September 2012
 19. März
 2007
 
@@ -1633,9 +1658,9 @@ a
 
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten
-Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org
-(siehe «Textes normatifs») eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org (siehe
+«Conventions et recommandations») eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Übereinkommen gilt nicht für Tokelau.
 
 23

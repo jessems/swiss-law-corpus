@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convenzione del 20 ottobre 2005 sulla protezione e la promozione della diversità delle espressioni culturali (con all.)"
 lang: "it"
-version: "2011-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20111019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20111019-it-pdf-a.pdf"
+version: "2012-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20121106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20121106-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall'Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
 Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 19 ottobre 2011)
+(Stato 6 novembre 2012)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -1034,7 +1034,7 @@ Nel caso di disaccordi riguardanti la competenza della Commissione di conciliazi
 
 Arti. Cultura
 
-Campo di applicazione il 19 ottobre 20116
+Campo di applicazione il 6 novembre 20126
 Stati partecipanti
 
 Ratifica
@@ -1043,10 +1043,12 @@ Adesione (A)
 Afghanistan
 Albania
 Andorra
+Angola
 Argentina*
 Armenia
 Australia*
 Austria
+Autorità palestinese
 Azerbaigian
 Bangladesh
 Belarus
@@ -1060,6 +1062,7 @@ Cambogia
 Camerun
 Canada
 Ceca, Repubblica
+Centrafricana, Repubblica
 Ciad
 Cile*
 Cina
@@ -1073,20 +1076,16 @@ Costa Rica
 Côte d'Ivoire
 Croazia
 Cuba
-Danimarca
-Dominicana, Repubblica
-Ecuador
-Egitto
-Estonia
-Finlandia
 
 30 marzo
 17 novembre
 6 febbraio
+7 febbraio
 7 maggio
 27 febbraio
 18 settembre
 18 dicembre
+8 dicembre
 15 febbraio
 31 maggio
 6 settembre
@@ -1100,6 +1099,7 @@ Finlandia
 22 novembre
 28 novembre
 12 agosto
+11 maggio
 17 giugno
 13 marzo
 30 gennaio
@@ -1113,12 +1113,6 @@ Finlandia
 16 aprile
 31 agosto
 29 maggio
-18 dicembre
-24 settembre
-8 novembre
-23 agosto
-18 dicembre
-18 dicembre
 
 6
 
@@ -1129,10 +1123,12 @@ Entrata in vigore
 2009
 2006 A
 2007 A
+2012 A
 2008
 2007 A
 2009 A
 2006
+2011
 2010 A
 2007
 2006
@@ -1146,6 +1142,7 @@ Entrata in vigore
 2006 A
 2005
 2010 A
+2012 A
 2008
 2007
 2007
@@ -1159,20 +1156,16 @@ Entrata in vigore
 2007
 2006
 2007
-2006
-2009 A
-2006 A
-2007
-2006
-2006
 
 30 giugno
 18 marzo
 6 maggio
+7 maggio
 7 agosto
 27 maggio
 18 dicembre
 18 marzo
+8 dicembre
 15 maggio
 31 agosto
 18 marzo
@@ -1186,6 +1179,7 @@ Entrata in vigore
 18 marzo
 18 marzo
 12 novembre
+11 agosto
 17 settembre
 13 giugno
 30 aprile
@@ -1199,24 +1193,20 @@ Entrata in vigore
 16 luglio
 18 marzo
 29 agosto
-18 marzo
-24 dicembre
-18 marzo
-23 novembre
-18 marzo
-18 marzo
 
-RU 2008 4842, 2010 715 e 2012 109.
+RU 2008 4823, 2010 715, 2012 109 e 2013 277.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 2009
 2007
 2007
+2012
 2008
 2007
 2009
 2007
+2012
 2010
 2007
 2007
@@ -1230,6 +1220,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2007
 2007
 2010
+2012
 2008
 2007
 2007
@@ -1243,12 +1234,6 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2007
 2007
 2007
-2007
-2009
-2007
-2007
-2007
-2007
 
 0.440.8
 
@@ -1259,6 +1244,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Danimarca
+Dominicana, Repubblica
+Ecuador
+Egitto
+Emirati Arabi Uniti*
+Estonia
+Finlandia
 Francia
 Gabon
 Gambia
@@ -1271,11 +1263,12 @@ Grecia
 Grenada
 Guatemala
 Guinea
-Guinea Equatoriale
+Guinea equatoriale
 Guyana
 Haiti
 Honduras
 India
+Indonesia*
 Irlanda
 Islanda
 Italia
@@ -1293,18 +1286,14 @@ Mali
 Malta
 Maurizio
 Messico*
-Moldova
-Monaco
-Mongolia
-Montenegro
-Mozambico
-Namibia
-Nicaragua
-Niger
-Nigeria
-Norvegia
-Nuova Zelanda* a
 
+18 dicembre
+24 settembre
+8 novembre
+23 agosto
+6 giugno
+18 dicembre
+18 dicembre
 18 dicembre
 15 maggio
 26 maggio
@@ -1322,6 +1311,7 @@ Nuova Zelanda* a
 8 febbraio
 31 agosto
 15 dicembre
+12 gennaio
 22 dicembre
 1° febbraio
 19 febbraio
@@ -1339,20 +1329,16 @@ Nuova Zelanda* a
 18 dicembre
 29 marzo
 5 luglio
-5 ottobre
-31 luglio
-15 ottobre
-24 giugno
-18 ottobre
-29 novembre
-5 marzo
-14 marzo
-21 gennaio
-17 gennaio
-5 ottobre
 
 Entrata in vigore
 
+2006
+2009 A
+2006 A
+2007
+2012 A
+2006
+2006
 2006 A
 2007
 2011
@@ -1370,6 +1356,7 @@ Entrata in vigore
 2010
 2010
 2006
+2012 A
 2006
 2007
 2007
@@ -1387,18 +1374,14 @@ Entrata in vigore
 2006 A
 2006
 2006
-2006
-2006
-2007 A
-2008
-2007
-2006
-2009
-2007
-2008
-2007
-2007 A
 
+18 marzo
+24 dicembre
+18 marzo
+23 novembre
+6 settembre
+18 marzo
+18 marzo
 18 marzo
 15 agosto
 26 agosto
@@ -1416,6 +1399,7 @@ Entrata in vigore
 8 maggio
 30 novembre
 18 marzo
+12 aprile
 22 marzo
 1° maggio
 19 maggio
@@ -1433,18 +1417,14 @@ Entrata in vigore
 18 marzo
 18 marzo
 18 marzo
-18 marzo
-18 marzo
-15 gennaio
-24 settembre
-18 gennaio
-18 marzo
-5 giugno
-14 giugno
-21 aprile
-17 aprile
-5 gennaio
 
+2007
+2009
+2007
+2007
+2012
+2007
+2007
 2007
 2007
 2011
@@ -1462,6 +1442,7 @@ Entrata in vigore
 2010
 2010
 2007
+2012
 2007
 2007
 2007
@@ -1479,17 +1460,7 @@ Entrata in vigore
 2007
 2007
 2007
-2007
-2007
-2008
-2008
-2008
-2007
-2009
-2007
-2008
-2007
-2008
+
 21
 
 0.440.8
@@ -1501,6 +1472,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Moldova
+Monaco
+Mongolia
+Montenegro
+Mozambico
+Namibia
+Nicaragua
+Niger
+Nigeria
+Norvegia
+Nuova Zelanda* a
 Oman
 Paesi Bassi
 Panama
@@ -1525,16 +1507,25 @@ Sudan
 Svezia
 Svizzera
 Tagikistan
+Tanzania
 Togo
 Trinidad e Tobago
 Tunisia
 Ucraina
 Ungheria
 Unione europea*
-Uruguay
-Vietnam*
-Zimbabwe
 
+5 ottobre
+31 luglio
+15 ottobre
+24 giugno
+18 ottobre
+29 novembre
+5 marzo
+14 marzo
+21 gennaio
+17 gennaio
+5 ottobre
 16 marzo
 9 ottobre
 22 gennaio
@@ -1559,18 +1550,29 @@ Zimbabwe
 18 dicembre
 16 luglio
 24 ottobre
+18 ottobre
 5 settembre
 26 luglio
 15 febbraio
 10 marzo
 9 maggio
 18 dicembre
-18 gennaio
-7 agosto
-15 maggio
+
+22
 
 Entrata in vigore
 
+2006
+2006
+2007 A
+2008
+2007
+2006
+2009
+2007
+2008
+2007
+2007 A
 2007
 2009 A
 2007
@@ -1595,16 +1597,25 @@ Entrata in vigore
 2006
 2008
 2007
+2011
 2006
 2010
 2007
 2010
 2008
 2006 A
-2007
-2007
-2008
 
+18 marzo
+18 marzo
+15 gennaio
+24 settembre
+18 gennaio
+18 marzo
+5 giugno
+14 giugno
+21 aprile
+17 aprile
+5 gennaio
 16 giugno
 9 gennaio
 22 aprile
@@ -1629,46 +1640,84 @@ Entrata in vigore
 18 marzo
 16 ottobre
 24 gennaio
+18 gennaio
 18 marzo
 26 ottobre
 15 maggio
 10 giugno
 9 agosto
 18 marzo
+
+2007
+2007
+2008
+2008
+2008
+2007
+2009
+2007
+2008
+2007
+2008
+2007
+2010
+2007
+2008
+2007
+2007
+2007
+2009
+2008
+2007
+2007
+2009
+2008
+2007
+2009
+2008
+2007
+2007
+2007
+2007
+2008
+2007
+2008
+2008
+2012
+2007
+2010
+2007
+2010
+2008
+2007
+
+0.440.8
+
+Protezione e promozione della diversità delle espressioni culturali
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Uruguay
+Vietnam*
+Zimbabwe
+
+18 gennaio
+7 agosto
+15 maggio
+
+Entrata in vigore
+
+2007
+2007
+2008
+
 18 aprile
 7 novembre
 15 agosto
 
-2007
-2010
-2007
-2008
-2007
-2007
-2007
-2009
-2008
-2007
-2007
-2009
-2008
-2007
-2009
-2008
-2007
-2007
-2007
-2007
-2008
-2007
-2008
-2008
-2007
-2010
-2007
-2010
-2008
-2007
 2007
 2007
 2008
@@ -1676,9 +1725,15 @@ Entrata in vigore
 * Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
 essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione,
-la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «textes normatifs») oppure
-ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+la scienza e la cultura (UNESCO): http://portal.unesco.org
+(vedi «Conventions et recommandations») oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna
 a La Conv. non vale per Tokelau.
 
-22
+23
+
+0.440.8
+
+24
+
+Arti. Cultura
