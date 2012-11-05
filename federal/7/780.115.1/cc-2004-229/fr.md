@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/229"
 title: "Ordonnance du 7 avril 2004 sur les émoluments et les indemnités en matière de surveillance de la correspondance par poste et télécommunication (OEI-SCPT)"
 short: "OEI-SCPT"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/229/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-229-20120101-fr-pdf-a.pdf"
+version: "2012-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/229/20121106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-229-20121106-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ par poste et télécommunication
 780.115.1
 
 (OEI-SCPT)1
-du 7 avril 2004 (Etat le 1er janvier 2012)
+du 7 avril 2004 (Etat le 6 novembre 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 16, al. 2, de la loi fédérale du 6 octobre 2000 sur la surveillance de
@@ -511,9 +511,10 @@ Art. 37
 Forfaits supplémentaires pour des prestations fournies
 en dehors des heures normales de travail
 
-Le service chargé de la surveillance de la correspondance par poste et télécommunication (Service SCPT, ci-après: Service) perçoit un montant forfaitaire supplémentaire de 250 francs par ordre donné en dehors des heures normales de travail (lundivendredi, 8 h à 17 h), indépendamment du nombre de mandats par ordre. Ce montant
-est partagé pour moitié entre le service et les fournisseurs de services postaux et de
-télécommunication et les fournisseurs d’accès à Internet.
+Le service chargé de la surveillance de la correspondance par poste et télécommunication (Service SCPT, ci-après: Service) perçoit un montant forfaitaire de
+250 francs par mesure pour les prestations qu’il fournit en dehors des heures normales de travail (lundi-vendredi, 8 h à 17 h), indépendamment du nombre de mandats
+par ordre. Ce montant est partagé pour moitié entre le service et les fournisseurs de
+services postaux et de télécommunication et les fournisseurs d’accès à Internet.
 Art. 3a8
 
 Livraison supplémentaire de supports de données
@@ -537,7 +538,7 @@ matériel.
 9
 
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5967).
+(RO 2011 5967, 2012 5897).
 Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5967).
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
