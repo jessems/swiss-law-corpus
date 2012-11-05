@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/229"
 title: "Ordinanza del 7 aprile 2004 sugli emolumenti e le indennità per la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OEm-SCPT)"
 short: "OEm-SCPT"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/229/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-229-20120101-it-pdf-a.pdf"
+version: "2012-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/229/20121106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-229-20121106-it-pdf-a.pdf"
 format: "pdf"
 ---
 
