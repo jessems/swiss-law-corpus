@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/229"
 title: "Verordnung vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (GebV-ÜPF)"
 short: "GebV-ÜPF"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/229/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-229-20120101-de-pdf-a.pdf"
+version: "2012-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/229/20121106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-229-20121106-de-pdf-a.pdf"
 format: "pdf"
 ---
 
