@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70"
 title: "Loi d’application de la loi fédérale sur la protection de l’environnement"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173033/fr"
+version: "2012-11-07"
+source: "https://www.lexfind.ch/tolv/173034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31197"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ b) de donner des avis et formuler des propositions sur toutes les questions gén
 Chapitre II Autorités
 Art. 4 Compétences
 1 Le Conseil d’Etat élabore et met en œuvre la politique cantonale de l’environnement, qu’il s’agisse de projets nouveaux ou de mesures et assainissements courants.
-2 L’application de la loi fédérale, de ses ordonnances d’exécution et de la présente loi est du ressort du département chargé de l’environnement (ci-après : département), dans la
+2 L’application de la loi fédérale, de ses ordonnances d’exécution et de la présente loi est du ressort du département chargé de l’environnement (ci‑après : département), dans la
 mesure où la présente loi ou d’autres lois n’en disposent pas autrement.
 3 Le département peut confier certaines tâches d'exécution à des tiers, notamment aux communes, à des organisations économiques, instituts de recherche et laboratoires reconnus. (6)
 4 Le Conseil d’Etat désigne le service spécialisé, au sens de l’article 42 de la loi fédérale. (6)
@@ -158,10 +158,12 @@ Art. 17(6) Travaux d'office
 
 Section 2(6) Sanctions
 Art. 18(6) Amendes administratives
-A moins que des lois spéciales n'en disposent autrement, est passible d'une amende administrative de 200 F à 400 000 F tout contrevenant :
+1 A moins que des lois spéciales n'en disposent autrement, est passible d'une amende administrative de 200 F à 400 000 F tout contrevenant :
 a) à la présente loi;
 b) aux règlements et arrêtés édictés en vertu de la présente loi;
 c) aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
+2 Les amendes peuvent être infligées tant à des personnes morales qu'à des personnes physiques. (10)
+3 Le délai de prescription est de 7 ans. (10)
 Art. 19(6) Poursuite pénale
 1 Sous réserve des compétences dévolues par la loi à une autre autorité, le département prononce l'amende prévue par l'article 61 de la loi fédérale; il peut déléguer cette compétence
 à l'un de ses services.
@@ -173,8 +175,8 @@ Art. 20(6) Emoluments
 1 A moins que des lois spéciales n'en disposent autrement, le département perçoit des émoluments pour toute prestation et mesure découlant de la présente loi ou de ses règlements
 d'application.
 2 Le Conseil d'Etat fixe le tarif des émoluments.
-Art. 21(6) Frais des mesures en matière de substances dangereuses dans l'environnement bâti
 
+Art. 21(6) Frais des mesures en matière de substances dangereuses dans l'environnement bâti
 1 Le propriétaire d'une construction ou d'une installation supporte les frais des mesures ordonnées en cas de présence de substances dangereuses ou pour en déterminer la présence
 dans ladite construction ou installation.
 2 Les coûts liés aux expertises ordonnées par le département, sauf en cas de suspicion de présence d'amiante, sont pris en charge par l'Etat, s'il s'avère que la construction ou
@@ -245,10 +247,12 @@ vigueur
 27.08.2009
 31.08.2010
 01.01.2011
+13.10.2011
 
 01.01.2011
 31.08.2010
 01.01.2011
+07.11.2012
 
 Modifications :
 1. n.t. : 17/3
@@ -263,3 +267,4 @@ n.t. : 6/3, 6/4, chap. VI, chap. VII, 16
 7. n.t. : 19/2
 8. n.t. : rectification selon 7C/1, B 2 05 (7/3)
 9. n.t. : rectification selon 7C/1, B 2 05 (25)
+10. n. : 18/2, 18/3
