@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 40.01"
 title: "Règlement d’application de la loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170267/fr"
+version: "2012-11-07"
+source: "https://www.lexfind.ch/tolv/170268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30925"
 format: "pdf"
 ---
@@ -57,8 +57,8 @@ par l’Association des communes genevoises.
 2 La fonction de membre de la commission est incompatible avec la participation aux activités du centre.
 3 Chaque commission désigne chaque année son président parmi ses membres.
 Art. 5 Organisation
-1 Le département chargé de l’environnement (6) (ci-après : département) assure le secrétariat et la comptabilité de chaque fonds, qui est placé sous la responsabilité générale de la
-commission.
+1 Le département chargé de l’énergie (ci-après : département) assure le secrétariat et la comptabilité de chaque fonds, qui est placé sous la responsabilité générale de la
+commission. (7)
 2 Les comptes du fonds pour le développement des énergies renouvelables et les économies d’énergie sont publiés en annexe du compte d’Etat.
 3 Le budget, respectivement les comptes, du fonds énergie des collectivités publiques figurent chaque année dans le budget et le compte d’Etat.
 
@@ -212,6 +212,7 @@ R d’application de la loi instituant 2 fonds pour le développement des énerg
 11.11.2008
 03.06.2009
 18.05.2010
+31.10.2012
 
 01.07.2001
 28.02.2006
@@ -219,6 +220,7 @@ R d’application de la loi instituant 2 fonds pour le développement des énerg
 11.11.2008
 11.06.2009
 18.05.2010
+07.11.2012
 
 Modifications :
 1. n.t. : 3, 10/1, 11/1, 19/1, 20/1
@@ -227,3 +229,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (3)
 5. n.t. : 13/2, 22/2
 6. n.t. : rectification selon 7C/1, B 2 05 (5/1)
+7. n.t. : 5/1
