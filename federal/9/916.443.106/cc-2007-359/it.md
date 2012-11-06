@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2012-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121104-it-pdf-a.pdf"
+version: "2012-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121107/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121107-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 4 novembre 2012)
+del 16 maggio 2007 (Stato 7 novembre 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -260,7 +260,7 @@ O dell’UFV del 28 feb. 2012 (RU 2012 961), del 29 mar. 2012 (RU 2012 1607),
 del 16 mag. 2012 (RU 2012 2857), dell’11 giu. 2012 (RU 2012 3469), del 27 giu. 2012
 (RU 2012 3795), del 21 ago. 2012 (RU 2012 4491), del 3 set. 2012 (RU 2012 4609),
 del 4 ott. 2012 (RU 2012 5429), del 24 ott. 2012 (RU 2012 5831) e del 31 ott. 2012,
-in vigore dal 4 nov. 2012 (RU 2012 6011).
+in vigore dal 7 nov. 2012 (RU 2012 6011).
 
 916.443.106
 
@@ -469,7 +469,8 @@ pag. 84;
 modificata in ultimo dalla decisione di esecuzione
 2012/489/UE, GU L 231 del 28.8.2012, pag. 13.
 
-14. latte
+14. latte e prodotti a base
+di latte
 
 Regolamento (UE) n. 605/2010 della Commissione, del
 2 luglio 2010, che stabilisce le condizioni sanitarie e di polizia
@@ -477,24 +478,24 @@ sanitaria e la certificazione veterinaria per l’introduzione
 nell’Unione europea di latte crudo e prodotti a base di latte
 destinati al consumo umano, GU L 175 del 10.7.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 914/2011, GU L 237 del 14.9.2011, pag. 1.
+n. 957/2012, GU L 287 del 18.10.2012, pag. 5.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
-modificata in ultimo dalla decisione di esecuzione
-2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
 
 7
 
 916.443.106
 
-Agricoltura
-
 Categoria
+
+Agricoltura
 
 Testo normativo dell’UE
 
+modificata in ultimo dalla decisione di esecuzione
+2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
 15. pesci, molluschi, crostacei d’acquacoltura, prodotti
 di questi animali e animali
 acquatici ornamentali
@@ -1118,7 +1119,8 @@ pag. 27;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 809/2011, GU L 207 del 12.8.2011, pag. 1.
 
-19. latte
+19. latte e prodotti a base
+di latte
 
 Regolamento (UE) n. 605/2010 della Commissione, del
 2 luglio 2010, che stabilisce le condizioni sanitarie e di polizia
@@ -1126,7 +1128,7 @@ sanitaria e la certificazione veterinaria per l’introduzione
 nell’Unione europea di latte crudo e prodotti a base di latte
 destinati al consumo umano, GU L 175 del 10.7.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 914/2011, GU L 237 del 14.9.2011, pag. 1.
+n. 957/2012, GU L 287 del 18.10.2012, pag. 5.
 
 16
 
