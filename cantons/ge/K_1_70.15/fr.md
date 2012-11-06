@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.15"
 title: "Règlement sur la protection de l'environnement des entreprises"
 lang: "fr"
-version: "2012-05-15"
-source: "https://www.lexfind.ch/tolv/179849/fr"
+version: "2012-11-07"
+source: "https://www.lexfind.ch/tolv/179850/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31868"
 format: "pdf"
 ---
@@ -43,14 +43,15 @@ Art. 3 Compétences
 3 Le service peut confier certaines tâches d'exécution à des tiers, notamment à des inspectorats de branches économiques.
 4 Les compétences des autres services spécialisés sont réservées.
 Art. 4 Missions du service
-1 Le service fonctionne en qualité de guichet unique pour les entreprises en matière de protection de l'environnement. Il rend les décisions et préavis concernant les installations
-nouvelles et existantes, les modifications d'installations et les projets d'aménagement et assure le suivi ainsi que les contrôles prévus dans les domaines de sa compétence suivants :
+1 Le service fonctionne en qualité de guichet unique pour les entreprises en matière de protection de l'environnement. (2)
+2 Il rend les décisions et préavis concernant les installations nouvelles et existantes, les modifications d'installations et les projets d'aménagement et assure le suivi ainsi que les
+contrôles prévus dans les domaines de sa compétence suivants :
 a) la protection de l'air concernant les installations stationnaires des entreprises, y compris les installations de combustion pour la production de chaleur industrielle au sens de
-l'annexe 3, chiffre 1, alinéa 1, lettres b, c et d, de l'ordonnance fédérale sur la protection de l'air, du 16 décembre 1985;
-b) la protection contre le bruit des entreprises;
+l'annexe 3, chiffre 1, alinéa 1, lettres b, c et d, de l'ordonnance sur la protection de l'air, du 16 décembre 1985, à l'exception des établissements publics;
+b) la protection contre le bruit et les vibrations des entreprises, à l'exception des établissements publics;
 c) la protection contre les accidents majeurs pour les entreprises, voies de communication et installations de transport par conduites;
-d) la sécurité biologique en matière d'utilisation confinée des organismes.
-2 Il est notamment chargé, dans les limites de ses compétences :
+d) la sécurité biologique en matière d'utilisation confinée des organismes. (2)
+3 Il est notamment chargé, dans les limites de ses compétences :
 a) de procéder, aux frais de l'entreprise, à des analyses et à des expertises en cas de nécessité, notamment dans les cas suivants :
 1° risque imminent,
 2° dossiers incomplets ou ne répondant pas à la demande du service, après rappel;
@@ -58,8 +59,8 @@ b) d'effectuer des contrôles dans les entreprises;
 c) de procéder par sondage aux prises d'échantillons afin de tester les mesures de confinement, en matière d'utilisation d'organismes en milieu confiné;
 d) de mandater un expert externe, aux frais de l'entreprise, pour la constitution de dossiers ou l'élaboration de propositions, en cas de risque imminent ou de dossiers incomplets;
 e) de gérer l'information nécessaire à ses activités, notamment sous la forme électronique;
-f) d'établir et de tenir à jour le cadastre cantonal des risques.
-3 Le service collabore avec les organisations économiques, en favorisant notamment la conclusion d'accords sectoriels au sens de l'article 41a de la loi fédérale.
+f) d'établir et de tenir à jour le cadastre cantonal des risques. (2)
+4 Le service collabore avec les organisations économiques, en favorisant notamment la conclusion d'accords sectoriels au sens de l'article 41a de la loi fédérale. (2)
 Art. 5 Définitions
 1 Est une entreprise au sens du présent règlement toute entité juridiquement autonome, avec ou sans personnalité juridique, organisée pour produire des biens ou fournir des services,
 avec ou sans but lucratif, à l'usage des particuliers ou des collectivités publiques, qui bénéficie d'une certaine liberté de décision quant à l'affectation des ressources et à l'utilisation des
@@ -67,6 +68,8 @@ moyens destinés à la production de ces biens et services et qui est inscrite d
 12 mars 2004.
 2 Est un établissement au sens du présent règlement une unité locale, délimitée géographiquement et faisant partie d'une entreprise, dans laquelle s'exerce une activité économique de
 fourniture de produits ou de services. Font partie de l'établissement tous les équipements, toutes les infrastructures et tous les matériaux qui s'y rapportent.
+3 Sont des établissements publics au sens du présent règlement les établissements voués à la restauration et au débit de boissons qui entrent dans les catégories mentionnées aux
+articles 16 et 17 de la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987.(2)
 
 Chapitre II Prestations
 Art. 6 Décisions
@@ -97,11 +100,11 @@ d'aménagement d'une installation a des répercussions sur l'environnement, que 
 et accéléreront le traitement de son dossier.
 Art. 9 Approbation du dossier d'aménagement dans le cadre d'une procédure d'autorisation de construire
 1 En cas de projet soumis à autorisation de construire au sens de la loi sur les constructions et les installations diverses, du 14 avril 1988, le formulaire d'auto-évaluation est joint par le
+
 requérant à sa demande d'autorisation de construire définitive ou accélérée. Le formulaire d'auto-évaluation n'est pas requis dans le cadre d'une demande d'autorisation de construire
 préalable.
 2 Le département en charge des constructions requiert un préavis du service au sens de l'article 3, alinéa 3, de la loi sur les constructions et les installations diverses, du 14 avril 1988,
 avant de statuer sur la demande d'autorisation de construire.
-
 3 Dans le cas où le formulaire d'auto-évaluation établit que le projet a des répercussions sur l'environnement, le détenteur ou l'exploitant de l'entreprise est tenu de présenter un dossier
 d'aménagement au service. En sont exemptées les entreprises dont les projets n'ont que des répercussions marginales sur l'environnement.
 4 Le dossier d'aménagement présenté, qui comprend un descriptif technique avec des plans, fait l'objet d'un examen au regard des dispositions légales de la protection de
@@ -137,7 +140,10 @@ a) intervention du directeur du service
 
 135 F
 
-b) intervention d'un adjoint scientifique ou d'un chef de secteur 115 F
+b) intervention d'un adjoint scientifique ou d'un chef de secteur
+
+115 F
+
 c) intervention d'un inspecteur
 
 95 F
@@ -156,14 +162,21 @@ b) pour l'approbation du dossier d'aménagement concernant plusieurs installatio
 
 300 F
 
-c) pour l'approbation du dossier d'aménagement d'un nouveau site avec plusieurs installations, selon la complexité du dossier de 300 à 12 000 F
-d) pour l'examen d'un rapport succinct en matière de protection contre les accidents majeurs
+c) pour l'approbation du dossier d'aménagement d'un nouveau site avec plusieurs installations, selon la complexité du dossier
 
-115 F
+de 300 à 12 000 F
 
-e) pour l'examen d'une étude de risques en matière de protection contre les accidents majeurs
+d) pour l'examen d'un rapport succinct en matière de protection contre les accidents majeurs, selon la complexité du dossier
 
-115 F
+de 600 à 1 500 F (2)
+
+e) pour l'examen d'une étude de risques en matière de protection contre les accidents majeurs, selon la complexité du dossier
+
+de 1 000 à 3 000 F (2)
+
+f) pour l'examen d'un rapport en cas d’accident majeur, selon la complexité du dossier
+
+115 F (2)
 
 2 Un émolument complémentaire de 200 à 500 F peut être perçu lorsque l'instruction d'un dossier entraîne des frais particuliers, tels que visites supplémentaires et examens
 complémentaires des dossiers de plans.
@@ -188,11 +201,11 @@ quantité supérieure à 200 tonnes
 2 Utilisation de microorganismes en milieu confiné (laboratoire de recherche ou de diagnostic, production)
 3 Etablissement public (café, restaurant, bar, discothèque, salle de spectacle)
 4 Fumoir
+
 5 Elevage (porcins, bovins, volailles, etc.)
 6 Garage / carrosserie / station-service / station de lavage
 7 Travail du bois, métal, pierre
 8 Production alimentaire (boulangerie, chocolaterie, traiteur)
-
 9 Salle de fitness
 10 Ecole de musique ou de danse
 11 Onglerie
@@ -226,8 +239,12 @@ Entrée en vigueur
 16.12.2010
 
 15.05.2012
+31.10.2012
 
 15.05.2012
+07.11.2012
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6/b 3°)
+2. n. : (d. : 4/2-3 >> 4/3-4) 4/2, 5/3, 14/1f;
+n.t. : 4/1, 14/1d, 14/1e
