@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 05"
 title: "Loi sur les mines"
 lang: "fr"
-version: "1959-04-01"
-source: "https://www.lexfind.ch/tolv/169899/fr"
+version: "2012-11-07"
+source: "https://www.lexfind.ch/tolv/169900/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30889"
 format: "pdf"
 ---
@@ -21,38 +21,42 @@ du 8 mai 1940
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 Art. 1
-1 Sont propriété de l'Etat tous les gisements de substances minérales dont il peut être extrait des métaux, des métalloïdes et leurs combinaisons, les gisements de combustibles
-solides, liquides ou gazeux et, en général, toutes les richesses du sous-sol, quelle qu'en soit la nature.
+1 Sont propriété de l’Etat tous les gisements de substances minérales dont il peut être extrait des métaux, des métalloïdes et leurs combinaisons, les gisements de combustibles
+solides, liquides ou gazeux et, en général, toutes les richesses du sous-sol, quelle qu’en soit la nature.
 2 Toutefois, les argiles, marnes, pierres, sables et graviers exploitables à ciel ouvert ne sont pas soumis à la présente loi.
 Art. 2
-L'Etat a le droit d'exploiter ces gisements ou d'en concéder l'exploitation.
+L’Etat a le droit d’exploiter ces gisements ou d’en concéder l’exploitation.
 Art. 3
-1 Des concessions d'exploitation ne peuvent être accordées que dans les périmètres où l'existence d'un gisement a été suffisamment prouvée.
-2 Ces concessions sont limitées à une durée de 25 ans. Elles peuvent être retirées dans les conditions prévues par le règlement d'application.
-3 Elles peuvent être renouvelées selon décision du Conseil d'Etat.
+1 Des concessions d’exploitation ne peuvent être accordées que dans les périmètres où l’existence d’un gisement a été suffisamment prouvée.
+2 Ces concessions sont limitées à une durée de 25 ans. Elles peuvent être retirées dans les conditions prévues par le règlement d’application.
+3 Elles peuvent être renouvelées selon décision du Conseil d’Etat.
 Art. 4
-La recherche et l'exploitation des gisements de substances minérales sont soumises à trois opérations distinctes et consécutives :
+La recherche et l’exploitation des gisements de substances minérales sont soumises à trois opérations distinctes et consécutives :
 a) prospection;
 b) exploration;
 c) exploitation.
 Art. 5
-Tous les travaux de prospection, d'exploration ou d'exploitation se font aux risques et périls du bénéficiaire ou concessionnaire. Le dépôt d'une caution non productive d'intérêt peut être
-exigé pour garantir tant les dommages éventuels aux tiers que l'entière exécution des obligations incombant au bénéficiaire ou concessionnaire.
+Tous les travaux de prospection, d’exploration ou d’exploitation se font aux risques et périls du bénéficiaire ou concessionnaire. Le dépôt d’une caution non productive d’intérêt peut être
+exigé pour garantir tant les dommages éventuels aux tiers que l’entière exécution des obligations incombant au bénéficiaire ou concessionnaire.
 Art. 6
-1 Les sociétés s'occupant de prospection, d'exploration ou d'exploitation sont soumises au contrôle du Conseil d'Etat.
-2 Il leur est interdit de procéder sur le territoire du canton à toute émission publique d'actions ou d'obligations sans l'autorisation du Conseil d'Etat. Les actions sont nominatives.
-3 Le Conseil d'Etat peut exiger que la majorité du capital social soit souscrite et reste détenue par des personnes de nationalité suisse.
+1 Les sociétés s’occupant de prospection, d’exploration ou d’exploitation sont soumises au contrôle du Conseil d’Etat.
+2 Il leur est interdit de procéder sur le territoire du canton à toute émission publique d’actions ou d’obligations sans l’autorisation du Conseil d’Etat. Les actions sont nominatives.
+3 Le Conseil d’Etat peut exiger que la majorité du capital social soit souscrite et reste détenue par des personnes de nationalité suisse.
 Art. 7
-Le règlement d'application édicté par le Conseil d'Etat établit notamment : (1)
-a) les modalités d'octroi des autorisations de prospection et d'exploration et des concessions d'exploitation;
-b) les autres conditions relatives à la recherche et à l'exploitation des substances régies par la présente loi;
-c) les droits et obligations des propriétaires du sol et les modalités d'application de la loi genevoise sur l'expropriation, à défaut d'accord entre eux et les bénéficiaires de
+Le règlement d’application édicté par le Conseil d’Etat établit notamment : (1)
+a) les modalités d’octroi des autorisations de prospection et d’exploration et des concessions d’exploitation;
+b) les autres conditions relatives à la recherche et à l’exploitation des substances régies par la présente loi;
+c) les droits et obligations des propriétaires du sol et les modalités d’application de la loi genevoise sur l’expropriation, à défaut d’accord entre eux et les bénéficiaires de
 concessions.
-Art. 8
-Tout contrevenant (1) à la présente loi ainsi qu'à son règlement d'application est passible d'une amende administrative de 5 000 à 10 000 F, sans préjudice des poursuites en cas de
-crime ou de délit.
+Art. 8 (2)
+1 Est passible d'une amende administrative de 200 F à 400 000 F tout contrevenant :
+a) à la présente loi;
+b) aux règlements et arrêtés édictés en vertu de la présente loi;
+c) aux ordres donnés par l'autorité compétente dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
+2 Les amendes peuvent être infligées tant à des personnes morales qu'à des personnes physiques.
+3 Le délai de prescription est de 7 ans.
 Art. 9
-Sont abrogées les dispositions du chapitre IX, articles 195 à 197, de la loi générale sur les routes, la voirie, les constructions, les cours d'eau, les mines et l'expropriation, du 15 juin
+Sont abrogées les dispositions du chapitre IX, articles 195 à 197, de la loi générale sur les routes, la voirie, les constructions, les cours d’eau, les mines et l’expropriation, du 15 juin
 1895.
 
 RSG
@@ -75,6 +79,11 @@ Entrée en vigueur
 
 01.04.1959
 
+13.10.2011
+
+07.11.2012
+
 Modifications :
 1. n.t. : 7 phr. 1, 8
 Création du RSG
+2. n.t. : 8
