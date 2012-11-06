@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172431/fr"
+version: "2012-11-07"
+source: "https://www.lexfind.ch/tolv/172433/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ sur l’aménagement du territoire.
 d’autre part, des conceptions et plans de la Confédération et du canton de Vaud. Dans la mesure où les solutions adoptées par la France sont compatibles avec les conceptions
 fédérales et les besoins du canton, il en est également tenu compte.
 3 Leurs actions se fondent sur les principes énoncés à l’article 3 de la loi fédérale.
-4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département de l’urbanisme (60) (ci-après : département) est chargé de l’application de la présente loi.
+4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département de l’urbanisme (61) (ci-après : département) est chargé de l’application de la présente loi.
 
 Titre II(35) Planification directrice
 Chapitre I(35) Plan directeur cantonal
@@ -187,9 +187,9 @@ apprécier l’opportunité d’engager, en application de l’article 15A, une 
 copie du rapport est adressée à la commission d’aménagement du canton du Grand Conseil, pour information. Si le Conseil d’Etat estime inopportun l’engagement d’une telle
 procédure, le propriétaire reprend la libre disposition de son terrain, dans les limites des lois ou plans d’affectation du sol en vigueur. Le département(43) en informe le requérant et
 l’instruction est reprise sur simple demande de sa part. Dans l’hypothèse inverse, le département(43) refuse provisoirement la délivrance de l’autorisation de construire sollicitée en
-application de l’article 17.
+application de l’article 13B.
 6 Le délai de la suspension visée à l’alinéa 3 est limité à 6 mois au maximum, à compter du dépôt de la demande d’autorisation de construire. Dans l’hypothèse d’une mesure
-conservatoire subséquente prise en vertu de l’article 17, la durée effective de cette suspension vient en déduction du délai prévu pour l’approbation du projet de modification du régime
+conservatoire subséquente prise en vertu de l’article 13B, la durée effective de cette suspension vient en déduction du délai prévu pour l’approbation du projet de modification du régime
 des zones par le Grand Conseil, suite à la décision du département(43) de refuser provisoirement la délivrance de l’autorisation de construire sollicitée. Le délai prévu par cette
 disposition pour la mise à l’enquête publique du projet de plan d’affectation reste inchangé.
 7 Est réputé peu ou pas bâti au sens de l’alinéa 3 un périmètre dont l’indice d’utilisation du sol n'excède pas 0,07.
@@ -209,7 +209,7 @@ Zones de développement
 Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. Le Grand Conseil peut créer des zones de
 développement vouées à des affectations spécifiques qui précisent celles visées aux articles 19, 30 et 30A ou au besoin s’en écartent. A l’intérieur de ces périmètres, le Conseil d’Etat
 peut, en vue de la délivrance d’une autorisation de construire, autoriser le département à faire application des normes résultant de la zone de développement, en lieu et place de celles
-de la zone à laquelle elle se substitue. (58)
+de la zone à laquelle elle se substitue. (59)
 Zones protégées
 
 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de développement et qui ont pour but la protection de l’aménagement et du
@@ -234,7 +234,9 @@ j) les plans de réservation de site routier visés par la loi sur les routes, d
 k) les zones de danger lié aux crues visées dans la loi sur les eaux, du 5 juillet 1961; (34)
 l) les plans localisés agricoles visés par l’article 20, alinéa 5, de la présente loi; (37)
 m) les plans localisés de quartier « Praille-Acacias-Vernets » visés par la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites
-de zones sur le territoire des Villes de Genève, Carouge et Lancy, selon le plan N° 29712A, visé à l'article 1 de celle-ci.(54)
+de zones sur le territoire des Villes de Genève, Carouge et Lancy, selon le plan N° 29712A, visé à l'article 1 de celle-ci; (54)
+n) les plans de zones des décharges contrôlées pour matériaux inertes n’accueillant que des matériaux d’excavation non pollués visés par la loi sur la gestion des déchets, du 20
+mai 1999.(57)
 2 (33)
 3 Les plans localisés de quartier visés à l’alinéa 1, lettre a, comprennent les programmes d’équipement au sens de l’article 19 de la loi fédérale, à savoir le type d’équipements à
 réaliser, soit les voies d’accès et les conduites auxquelles il est possible de se raccorder sans frais disproportionnés pour l’alimentation en eau et en énergie ainsi que pour l’évacuation
@@ -273,9 +275,10 @@ Art. 15(12) Compétence du Grand Conseil
 1 Toute modification des limites des zones définies à l’article 12 est soumise à l’approbation du Grand Conseil conformément aux dispositions des articles 15A et 16.
 Compétence du Conseil d’Etat
 
-2 Toutefois, le Conseil d'Etat est compétent pour délimiter des zones de gravières au sens de l'article 20, alinéa 4, ou des plans localisés agricoles au sens de l'article 20, alinéa 5, ou
-des zones portant sur des surfaces de peu d’importance, mais au maximum de 1 000 m 2 . Dans cette dernière hypothèse, la procédure prévue pour l’adoption des plans localisés de
-quartier par l’article 6 de la loi générale sur les zones de développement, du 29 juin 1957, est applicable par analogie.(49)
+2 Toutefois, le Conseil d'Etat est compétent pour délimiter des zones de gravières ou de décharges contrôlées pour matériaux inertes destinées exclusivement à accueillir des
+matériaux d'excavation non pollués au sens des articles 21A et 21B ou des plans localisés agricoles au sens de l'article 20, alinéa 4, ou des zones portant sur des surfaces de peu
+d'importance, mais au maximum de 1 000 m2 . Dans cette dernière hypothèse, la procédure prévue pour l'adoption des plans localisés de quartier par l'article 6 de la loi générale sur
+les zones de développement, du 29 juin 1957, est applicable par analogie.(57)
 Art. 15A(12) Proposition du Conseil d’Etat
 1 A cet effet, un avant-projet de loi est élaboré par le département de sa propre initiative ou sur demande du Conseil d’Etat, du Grand Conseil ou d’une commune. La demande du
 Grand Conseil est exprimée sous la forme d’une motion traitée conformément à l’alinéa 5 ci-après.(30)
@@ -293,6 +296,7 @@ Proposition du Grand Conseil
 5 Lorsque le Grand Conseil le demande par voie de motion, le département met au point un avant-projet conformément à l’alinéa 2 et en liaison avec la commission d’aménagement du
 canton. Sans retard, le département s’assure de la conformité du projet, sur le plan formel, par rapport aux exigences légales, notamment au plan directeur cantonal, apporte, le cas
 échéant, les adaptations nécessaires après en avoir informé la commission d’aménagement du canton et met l’avant-projet de loi à l’enquête publique, selon la procédure prévue à
+
 l’article 16. (30)
 Art. 16 Préconsultation
 Avant-projet de loi
@@ -383,30 +387,35 @@ Zone viticole protégée
 l’exclusion de toute autre culture pérenne, ainsi qu’aux constructions et installations nécessaires à cette exploitation.(29)
 3 Afin de garantir les surfaces d’assolement au sens de la législation fédérale sur l’aménagement du territoire, le département veille à ce que les terres propices à l’agriculture ne soient
 pas affectées à un usage autre que l’exploitation agricole ou horticole et, sur préavis de la direction générale de l'agriculture(46), prend les mesures de sauvegarde à cet effet.
-Zones de gravières
-
-4 Les zones de gravières sont destinées à l’exploitation des gravières, selon la loi sur les gravières et exploitations assimilées, du 28 octobre 1999, qui en fixe la procédure d’adoption
-et d’extinction. Elles sont comprises, en règle générale, dans la zone agricole. Un plan d’extraction en fixe les modalités d’exploitation.(28)
 Plans localisés agricoles
 
-5 A l’intérieur des secteurs de zone agricole désignés à cet effet par le plan directeur cantonal et selon les principes fixés par ce document, la délivrance d’autorisations de construire
+4 A l’intérieur des secteurs de zone agricole désignés à cet effet par le plan directeur cantonal et selon les principes fixés par ce document, la délivrance d’autorisations de construire
 portant sur des constructions et installations excédant les limites du développement interne, au sens de l’article 16a, alinéa 3, de la loi fédérale, est subordonnée à l’adoption préalable,
-par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'édification de telles constructions et installations.(37)
-6 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
+par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'édification de telles constructions et installations.(57)
+5 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
 16a, alinéa 3, de la loi fédérale, le département(43) s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le
 plan directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture (46), le département est tenu d’élaborer, dans les meilleurs délais
-suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.(37)
+suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.(57)
 
-7 Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m 2 , le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces
-constructions et installations, en dérogeant au besoin aux normes de la 5e zone.(37)
-8 L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités,
+6 Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m 2 , le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces
+constructions et installations, en dérogeant au besoin aux normes de la 5e zone.(57)
+7 L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités,
 du 9 mars 1929, pour l’adoption des plans localisés de quartier. Toutefois, le préavis communal relève de la compétence du maire ou du conseil administratif de la commune
 concernée. La commune doit communiquer son préavis dans un délai de 30 jours à compter de la réception des observations qui lui sont transmises par le département dès l’issue de
-l’enquête publique. Le silence de la commune vaut approbation sans réserve.(37)
+l’enquête publique. Le silence de la commune vaut approbation sans réserve.(57)
 Art. 21(1) Constructions
 1 Les bâtiments d’habitation et les bâtiments d’exploitation doivent, en principe, être groupés.
 2 Sont considérés comme bâtiments d’habitation ceux nécessaires à l’exploitant, à sa proche famille ainsi qu’à ses employés.
 3 Le département (43) peut assortir l’autorisation de construire d’autres conditions ou charges propres à assurer le maintien des constructions et installations à leur affectation agricole.
+
+Section 2A (57) Zones de gravières et de décharges contrôlées pour matériaux inertes n’accueillant que des matériaux d’excavation
+non pollués
+Art. 21A(57) Zones de gravières
+Les zones de gravières sont destinées à l’exploitation des gravières, selon la loi sur les gravières et exploitations assimilées, du 28 octobre 1999, qui en fixe la procédure d’adoption et
+d’extinction. Elles sont délimitées, en règle générale, dans la zone agricole. Un plan d’extraction en fixe les modalités d’exploitation.
+Art. 21B(57) Zones de décharges contrôlées pour matériaux inertes n’accueillant que des matériaux d’excavation non pollués
+Les zones de décharges contrôlées pour matériaux inertes accueillant exclusivement des matériaux d'excavation non pollués sont destinées au remblayage de certains périmètres fixés
+dans le plan directeur y relatif prévu par la loi sur la gestion des déchets, du 20 mai 1999. Leur contenu est fixé par l’article 30A, alinéa 7, de ladite loi.
 
 Section 3(38) Zones de hameaux
 Art. 22(38) Zone de hameaux
@@ -459,7 +468,7 @@ e) localisation compatible avec la sauvegarde des intérêts prépondérants de 
 Section 6(38) Dérogations
 Art. 26(36) Dérogations en zone à bâtir
 1 Lorsque les circonstances le justifient et s’il n’en résulte pas d’inconvénients graves pour le voisinage, le département peut déroger aux dispositions des articles 18 et 19 quant à la
-nature des constructions. En zone industrielle et artisanale, des activités culturelles ou festives peuvent être autorisées à ces conditions.(57)
+nature des constructions. En zone industrielle et artisanale, des activités culturelles ou festives peuvent être autorisées à ces conditions.(58)
 Constructions en limite de zones
 
 2 Lorsque l’implantation d’une construction est prévue à proximité immédiate ou lorsqu’elle chevauche une limite de zones sur un terrain situé dans une zone à bâtir, limitrophe d’une
@@ -474,6 +483,7 @@ Art. 27A(36) Changement d’affectation hors de la zone à bâtir ne nécessitan
 Les changements d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation sont autorisés en application de l'article 24a de la loi fédérale et aux conditions
 fixées par cette disposition.
 Art. 27B(36) Activités accessoires non agricoles hors de la zone à bâtir
+
 Les activités accessoires non agricoles hors de la zone à bâtir sont autorisées en application des articles 24b de la loi fédérale et 40 de l’ordonnance fédérale et aux conditions fixées
 par ces dispositions.
 Art. 27C(36) Constructions et installations existantes sises hors de la zone à bâtir et devenues non conformes à l’affectation de la zone
@@ -483,7 +493,6 @@ plans d’affectation du sol, dans les limites des articles 24c et 37a de la loi
 2 Les constructions visées à l’article 43 de l’ordonnance fédérale sont régies par les normes de la 4 e zone. Les autres constructions existantes sont régies par les normes de la 5 e
 zone.
 Art. 27D(36) Exceptions de droit cantonal hors zone à bâtir
-
 1 Le département (43) délivre les autorisations visant le maintien de l’habitation sans rapport avec l’agriculture ou le changement complet d’affectation de constructions ou installations
 dignes d’être protégées au sens et aux conditions fixées à l’article 24d de la loi fédérale.
 2 Constituent des mesures de protection au sens de l’article 24d, alinéa 2, lettre a, de la loi fédérale, celles qui sont prévues par la loi sur la protection des monuments, de la nature et
@@ -568,6 +577,7 @@ Remboursement des frais
 
 6 Les droits d’enregistrement de l’acte, les émoluments du registre foncier, les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par
 suite de l’exercice du droit de préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut être pris en considération si l’équité l’exige.
+
 Intérêts courus
 
 7 Les intérêts courus sont calculés pour la période comprise entre le versement des fonds par l’acquéreur évincé et le paiement effectif du prix de vente par le préempteur, au taux
@@ -579,7 +589,6 @@ Voie de recours
 Titre IIIA(51) Compensation des plus-values et indemnisation
 Art. 30C(51) Principe
 Les avantages et les inconvénients décrits aux articles 30E et 30F résultant de mesures d’aménagement du territoire font l’objet d’une compensation, selon les articles 30D à 30O.
-
 Art. 30D(51) Fonds de compensation
 1 Un fonds de compensation recueille le produit des taxes perçues en vertu des articles 30E et suivants. Il finance, dans la mesure de ses disponibilités :
 a) les équipements communaux, à l'exception des équipements visés à l’article 19 de la loi fédérale, en fonction de la capacité financière de la commune concernée;
@@ -623,7 +632,7 @@ taxe.
 Art. 30M(51) Hypothèque légale
 1 Le paiement des taxes prévues au présent titre est garanti par une hypothèque légale. L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle
 garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier.
-2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (60), accompagnée du bordereau de taxation.
+2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (61), accompagnée du bordereau de taxation.
 3 L'hypothèque est radiée d'office au paiement complet de la taxe.
 Art. 30N(51) Recouvrement
 1 Les bordereaux définitifs relatifs au paiement des taxes, établis en application de l’article 30J, sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur
@@ -646,6 +655,7 @@ l’entrée en vigueur de la présente loi constituent les plans de zones annex�
 2 A la 5 e zone résidentielle (5 e zone A) et à la 5 e zone agricole (5 e zone B) telles que définies par la loi originale sur les constructions et les installations diverses, du 25 mars 1961,
 correspondent dorénavant les périmètres désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
 Art. 33(1) Plans communaux
+
 Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir et d’adopter des plans de détail montrant, à plus grand échelle, les limites exactes des zones figurant aux plans de
 zones pour l’ensemble du territoire cantonal.
 Art. 34(40) Recours contre les décisions du département
@@ -655,7 +665,6 @@ département(43) prises en vertu des articles 13B, ainsi que 18 à 29 de la pré
 la loi de procédure fiscale, du 4 octobre 2001.(51)
 Art. 35(24) Recours contre les plans d’affectation du sol
 1 Les décisions par lesquelles le Grand Conseil, respectivement le Conseil d’Etat adopte les plans d’affectation du sol visés aux articles 12 et 13, alinéa 1, lettres a à f et i, de la
-
 présente loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice(53).(28)
 2 Le délai de recours est de 30 jours dès la publication de la décision dans la Feuille d’avis officielle pour les plans visés à l’article 13 ou dès la publication de l’arrêté de promulgation
 de la loi pour les plans visés à l’article 12.
@@ -667,13 +676,14 @@ l’aménagement du territoire, à la protection de l’environnement ou à la p
 quartiers ou localités, du 9 mars 1929.
 Art. 35A(56) Demandes d'indemnité
 Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30F peuvent être adressées au Tribunal administratif de première instance, siégeant dans la composition
-prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(59), dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure d'aménagement
+prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(60), dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure d'aménagement
 considérée. Une transaction judiciaire peut intervenir pendant la procédure à tous les stades de celle-ci.
 Art. 36(35) Dispositions transitoires
 Modification du 29 novembre 2002
 
 1 Les communes disposent d’un délai de 3 ans à compter de l’entrée en vigueur de l’article 11A pour établir leur plan directeur communal.
 Modifications du 1 er juillet 2010
+
 2 Les articles 30C à 30O, 34, alinéa 2, et 35A ne sont pas applicables aux mesures d’aménagement adoptées avant le 1 er janvier 2005.(51)
 3 Pour les mesures d’aménagement adoptées entre le 1 er janvier 2005 et le 1 er janvier 2011, seuls sont assujettis les propriétaires qui, à cette dernière date, n’ont pas aliéné leur
 terrain ou ne sont pas au bénéfice d’une autorisation définitive de construire entrée en force. (51)
@@ -864,10 +874,13 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 54. n. : 10/11, 13/1m
 55. n.t. : rectification selon 7C/1, B 2 05 (34/2)
 56. n.t. : rectification selon 216A/3a, B 1 01 (35A)
-57. n.t. : 26/1
-58. n.t. : 12/4
-59. n.t. : rectification selon 7C/1, B 2 05 (35A)
-60. n.t. : rectification selon 7C/1, B 2 05 (2/4, 30M/2)
+57. n. : 13/1n, section 2A du chap. III du titre III, 21A, 21B;
+n.t. : 15/2;
+a. : 20/4 (d. : 20/5-8 >> 20/4-7)
+58. n.t. : 26/1
+59. n.t. : 12/4
+60. n.t. : rectification selon 7C/1, B 2 05 (35A)
+61. n.t. : rectification selon 7C/1, B 2 05 (2/4, 30M/2)
 
 03.04.2009
 
@@ -881,10 +894,7 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 23.06.2011
 06.09.2011
 22.09.2011
-16.03.2012
-11.05.2012
-15.05.2012
-03.09.2012
+13.10.2011
 
 24.11.2009
 18.05.2010
@@ -894,6 +904,13 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 30.08.2011
 06.09.2011
 27.09.2011
+07.11.2012
+
+16.03.2012
+11.05.2012
+15.05.2012
+03.09.2012
+
 12.05.2012
 28.07.2012
 15.05.2012
