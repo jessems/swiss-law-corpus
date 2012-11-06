@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2012-06-13"
-source: "https://www.lexfind.ch/tolv/173077/fr"
+version: "2012-11-07"
+source: "https://www.lexfind.ch/tolv/173078/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -183,12 +183,15 @@ b) supérieure à 1 MW est du ressort du service de protection de l'air.
 5 L'assainissement des installations stationnaires existantes destinées au chauffage des locaux est du ressort du service de protection de l'air.
 Art. 15 Installations stationnaires des entreprises
 1 Les installations stationnaires des entreprises, y compris les installations de combustion pour la production de chaleur industrielle au sens de l'annexe 3, chiffre 1, alinéa 1, lettres b, c
-et d, de l'ordonnance fédérale, relèvent de la compétence du service de l'environnement des entreprises qui autorise les nouvelles installations.
-2 Celui-ci statue également sur les mesures et le contrôle de la limitation préventive des émissions ainsi que sur l'octroi d'autorisations d'aménager ou sur l'assainissement des
-installations stationnaires des entreprises.
+et d, de l'ordonnance fédérale, relèvent de la compétence du service de l'environnement des entreprises qui autorise les nouvelles installations, à l'exception des installations dans les
+établissements publics qui sont du ressort du service de protection contre le bruit et les rayonnements non ionisants.(2)
+2 Le service de l'environnement des entreprises statue également sur les mesures et le contrôle de la limitation préventive des émissions, ainsi que sur l'octroi d'autorisations
+d'aménager ou sur l'assainissement d'installations stationnaires des entreprises, à l'exception des installations dans les établissements publics, qui sont du ressort du service de
+protection contre le bruit et les rayonnements non ionisants.(2)
 3 En cas d'émissions importantes, il requiert un préavis du service de protection de l'air.
 Art. 16 Emissions des chantiers
 La limitation préventive des émissions et/ou la mise en conformité des chantiers au sens des articles 19a et 19b de l'ordonnance fédérale, du chiffre 88 de l'annexe 2 et du chiffre 3 de
+
 l'annexe 4 de l'ordonnance fédérale, notamment l'application des directives fédérales qui l'accompagnent, sont du ressort du service de protection de l'air.
 
 Section 4 Composés organiques volatils
@@ -270,9 +273,9 @@ Art. 29 Frais des travaux d'office
 3 La créance des départements est productive d'intérêts au taux de 5% l'an à partir de la notification du bordereau.
 Art. 30 Poursuites
 1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985, les décisions définitives infligeant une amende, ainsi que les bordereaux
+
 définitifs relatifs aux frais des travaux d'office, aux émoluments administratifs, sont assimilés à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour
 dettes et la faillite, du 11 avril 1889.
-
 2 Le recouvrement est poursuivi à la requête de la conseillère ou du conseiller d'Etat chargé du département dont dépend l'autorité concernée, représentant l'Etat de Genève,
 conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 3 Les poursuites sont exercées dans le canton quel que soit le domicile du débiteur.
@@ -305,8 +308,11 @@ Entrée en vigueur
 29.02.2012
 
 06.06.2012
+31.10.2012
 
 13.06.2012
+07.11.2012
 
-Modification :
+Modifications :
 1. n.t. : 14
+2. n.t. : 15/1, 15/2
