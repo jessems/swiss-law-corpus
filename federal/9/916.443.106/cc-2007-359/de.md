@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2012-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121104-de-pdf-a.pdf"
+version: "2012-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121107/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121107-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 4. November 2012)
+vom 16. Mai 2007 (Stand am 7. November 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -252,7 +252,7 @@ BVET vom 28. Febr. 2012 (AS 2012 961), vom 29. März 2012 (AS 2012 1607), vom 16
 Mai 2012 (AS 2012 2857), vom 11. Juni 2012 (AS 2012 3469), vom 27. Juni 2012 (AS
 2012 3795), vom 21. Aug. 2012 (AS 2012 4491), vom 13. Aug. 2012 (AS 2012 4349),
 vom 3. Sept. 2012 (AS 2012 4609), vom 4. Okt. 2012 (AS 2012 5429), vom 24. Okt.
-2012 (AS 2012 5831) und vom 31. Okt. 2012, in Kraft seit 4. Nov. 2012 (AS 2012 6011).
+2012 (AS 2012 5831) und vom 31. Okt. 2012, in Kraft seit 7. Nov. 2012 (AS 2012 6011).
 
 916.443.106
 
@@ -351,10 +351,10 @@ die Europäische Union, Fassung gemäss ABl. L 64 vom
 Embryonen von Schafen
 und Ziegen
 
-Beschluss 2010/472/EU der Kommission vom 26. August
-2010 über die Einfuhr von Samen, Eizellen und Embryonen
-von Schafen und Ziegen in die Union, Fassung gemäss ABl. L
-228 vom 31.8.2010, S. 74.
+Beschluss 2010/472/EU der Kommission vom 26. August 2010
+über die Einfuhr von Samen, Eizellen und Embryonen von
+Schafen und Ziegen in die Union, Fassung gemäss ABl. L 228
+vom 31.8.2010, S. 74.
 
 9. Eizellen und Embryonen
 von Schweinen
@@ -454,14 +454,14 @@ BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
 zuletzt geändert durch Durchführungsbeschluss 2012/489/EU,
 ABl. L 231 vom 28.8.2012, S. 13.
 
-14. Milch
+14. Milch und Milcherzeugnisse
 
 Verordnung (EU) Nr. 605/2010 der Kommission vom
 2. Juli 2010 zur Festlegung der Veterinärbedingungen und
 Veterinärbescheinigungen für das Verbringen von Milcherzeugnissen und Rohmilch zum menschlichen Verzehr in
 die Europäische Union, ABl. L 175 vom 10.7.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 914/2011, ABl. L 237 vom 14.9.2011, S. 1.
+Nr. 957/2012, ABl. L 287 vom 18.10.2012, S. 5.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
@@ -1085,7 +1085,7 @@ Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 809/2011, ABl. L 207 vom 12.8.2011, S. 1.
 
-19. Milch
+19. Milch und Milcherzeugnisse
 
 Verordnung (EU) Nr. 605/2010 der Kommission vom
 2. Juli 2010 zur Festlegung der Veterinärbedingungen und
@@ -1103,7 +1103,7 @@ Kategorie
 EU-Erlass
 
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 914/2011, ABl. L 237 vom 14.9.2011, S. 1.
+Nr. 957/2012, ABl. L 287 vom 18.10.2012, S. 5.
 20. Tierdärme zur Umhüllung
 
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments
@@ -1431,13 +1431,14 @@ Entscheidung 2006/27/EG der Kommission vom
 zum Verzehr bestimmtem Fleisch und Fleischerzeugnissen von
 Equiden aus Mexiko, Fassung gemäss ABl. L 19 vom
 24.1.2006, S. 30.
+
+11. Flughunde, Hunde und
+Katzen
+
 Entscheidung 2006/146/EG der Kommission vom
 21. Februar 2006 über Schutzmassnahmen gegenüber Flughunden, Hunden und Katzen mit Herkunft aus Malaysia
 (Halbinsel) und Australien, Fassung gemäss ABl. L 55 vom
 25.2.2006, S. 44.
-
-11. Flughunde, Hunde und
-Katzen
 
 21
 
