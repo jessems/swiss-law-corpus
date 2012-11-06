@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 71"
 title: "Loi d'application de la législation fédérale sur les sites contaminés"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172319/fr"
+version: "2012-11-07"
+source: "https://www.lexfind.ch/tolv/172321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31134"
 format: "pdf"
 ---
@@ -116,7 +116,8 @@ Art. 14 Amendes
 a) à la présente loi;
 b) au règlement d'application édicté en vertu de la présente loi;
 c) aux décisions édictées par le département dans les limites de la présente loi et de son règlement d'application.
-2 L'action pénale se prescrit par 7 ans. (1)
+2 Les amendes peuvent être infligées tant à des personnes morales qu'à des personnes physiques. (7)
+3 Le délai de prescription est de 7 ans. (7)
 Art. 15 Procès-verbaux
 1 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l’observation de la loi.
 2 Les amendes sont infligées par le département sans préjudice de plus fortes peines en cas de crimes, délits ou contraventions prévus par la loi fédérale sur la protection de
@@ -194,6 +195,7 @@ Entrée en vigueur
 18.06.2010
 26.09.2010
 01.01.2011
+13.10.2011
 
 27.01.2007
 01.01.2009
@@ -201,12 +203,13 @@ Entrée en vigueur
 31.08.2010
 01.01.2011
 01.01.2011
+07.11.2012
 
 Modifications :
-
 1. n.t. : 14/2; a. : 14/3, 14/4
 2. n.t. : 22
 3. n.t. : 14/1 phr. 1
 4. n. : 7A; n.t. : 1°cons., 5/3, 5/4, 16/1 phr. 2
 5. a. : 23
 6. n.t. : rectification selon 7C/1, B 2 05 (22 (note), 22)
+7. n. : 14/3; n.t. : 14/2
