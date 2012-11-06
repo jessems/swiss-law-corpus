@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.08"
 title: "Règlement de la commission consultative sur les questions énergétiques"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/178191/fr"
+version: "2012-11-07"
+source: "https://www.lexfind.ch/tolv/178192/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31680"
 format: "pdf"
 ---
@@ -24,14 +24,14 @@ vu l’article 160C de la constitution de la République et canton de Genève, d
 vu la loi sur l’énergie, du 18 septembre 1986;
 vu le règlement d’application de la loi sur l’énergie, du 31 août 1988,
 arrête :
-Art. 1 (2) Institution
-Il est constitué une commission consultative sur les questions énergétiques, rattachée au département chargé de l’environnement (8) (ci-après : la commission).
+Art. 1 (9) Institution
+Il est constitué une commission consultative sur les questions énergétiques (ci-après : la commission), rattachée au département chargé de l'énergie.
 Art. 2 Compétences
 En vue de favoriser la concertation entre les milieux intéressés, la commission est chargée d’émettre des avis ou de formuler des propositions à l’intention du Conseil d’Etat sur les
 questions relatives à la politique cantonale de l’énergie. Elle est en partie chargée d’examiner le projet de conception cantonale en matière d’énergie.
 Art. 3 (1) Composition
 La commission se compose :
-a) du conseiller d’Etat chargé du département chargé de l’environnement (8);
+a) du conseiller d'Etat chargé du département chargé de l'énergie; (9)
 b) d’un membre de chaque parti politique représenté au Grand Conseil et désigné par ce dernier; (2)
 c) du président des Services industriels de Genève; (2)
 d) de 2 représentants d’exécutifs communaux proposés par l’Association des communes genevoises; (2)
@@ -42,7 +42,7 @@ Art. 4 Nomination et durée du mandat
 Les membres de la commission, à l'exception de ceux mentionnés à l'article 3, lettre b, sont nommés par le Conseil d'Etat, sur proposition des départements, établissement public,
 associations et organisations professionnelles intéressés.(4)
 Art. 5 Présidence et secrétariat
-1 La commission est présidée par le conseiller d’Etat chargé du département de la sécurité, de la police et de l’environnement. (7)
+1 La commission est présidée par le conseiller d'Etat chargé du département chargé de l'énergie. (9)
 2 Elle désigne un vice-président, choisi parmi ses membres.
 3 Le délégué à l’énergie assiste aux séances avec voix consultative.
 4 Le service de l’énergie (6) assure le secrétariat de la commission. (3)
@@ -75,6 +75,7 @@ Entrée en vigueur
 11.11.2008
 10.03.2010
 18.05.2010
+31.10.2012
 
 06.01.1994
 07.05.1998
@@ -84,6 +85,7 @@ Entrée en vigueur
 11.11.2008
 01.06.2010
 18.05.2010
+07.11.2012
 
 Modifications :
 1. n.t. : 1, 3, 5/1, 5/4
@@ -94,3 +96,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (5/4)
 7. n.t. : 5/1, 7; a. : 4/2, 4/3, 8
 8. n.t. : rectification selon 7C/1, B 2 05 (1, 3/a, 5/1)
+9. n.t. : 1, 3/a, 5/1
