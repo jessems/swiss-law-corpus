@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20"
 title: "Loi sur la gestion des déchets"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172109/fr"
+version: "2012-11-07"
+source: "https://www.lexfind.ch/tolv/172110/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31108"
 format: "pdf"
 ---
@@ -48,8 +48,12 @@ ordonnance sur les mouvements de déchets spéciaux);
 c) déchets organiques, déchets végétaux, déchets de cuisine, déchets de jardin et autres déchets compostables ou bioconvertibles (biomasse).
 4 On entend par élimination des déchets leur tri, leur recyclage, leur valorisation, leur neutralisation ou leur traitement. Les stockages provisoires et définitifs sont assimilés à
 l’élimination. Ne sont pas considérés comme élimination la collecte et le transport.
-5 On entend par installations d’élimination des déchets toutes choses immobilières ou mobilières, ainsi que leurs parties intégrantes et accessoires, destinées à l’élimination des
-déchets, à l’exclusion des décharges.
+5 On entend par installations d'élimination de déchets toutes choses mobilières ou immobilières ainsi que leurs parties intégrantes et accessoires destinées à l'élimination des
+déchets.(11)
+6 Sont des matériaux terreux les matériaux qui proviennent de la couche supérieure du sol – dite horizon A ou terre végétale – ainsi que de la couche inférieure de ce dernier, dite
+horizon B ou sous-couche arable. (11)
+7 Par matériaux d'excavation, l'on entend les matériaux excavés lors de travaux de génie civil ou de construction tels que graviers, sables, limons, argiles et rochers concassés, qui ne
+sont pas des matériaux terreux.(11)
 Art. 4 Surveillance générale
 1 Le Conseil d’Etat désigne le département chargé de l’application de la présente loi (ci-après : département).
 2 A ce titre, le département exerce la surveillance générale de la gestion des déchets et veille plus particulièrement à ce que la récupération et l’élimination des déchets s’effectuent
@@ -96,11 +100,11 @@ f) de définir les zones d’apport des différents types de déchets et les ins
 2 Le plan et ses mises à jour régulières sont adoptés par le Conseil d’Etat et communiqués à l’autorité fédérale compétente. Ils ont force obligatoire pour les autorités.
 3 Le département veille à la mise en œuvre du plan avec le concours des communes et, au besoin, avec les détenteurs d’installations d’élimination des déchets.
 Art. 8 Informations et conseils
+
 1 Le département informe et conseille les particuliers et les communes notamment sur les possibilités de réduire les déchets, sur la collecte, le tri, le recyclage, la valorisation et
 l’élimination des déchets.
 2 Le département établit chaque année des inventaires des déchets produits et éliminés dans le canton. A cet effet, les communes et les détenteurs d’installations d’élimination
 fournissent les renseignements nécessaires sur la quantité et les types de déchets éliminés ainsi que toutes les données utiles.
-
 3 Le département collabore avec les communes et les entreprises exerçant des activités dans le domaine des déchets pour promouvoir la formation.
 Art. 9 Installations d’élimination des déchets
 L’Etat veille à ce que soient mises à la disposition des communes et des particuliers des installations publiques ou privées nécessaires à l’élimination environnementalement conforme
@@ -178,10 +182,10 @@ diverses qui les instruit pour le compte de l’autorité directrice; la procéd
 installations diverses, le délai de réponse prévu à l’article 4, alinéa 1, de la loi sur les constructions et les installations diverses étant toutefois porté à 90 jours;
 c) à l’issue de l’instruction, le département chargé d’appliquer la loi sur les constructions et les installations diverses transmet le dossier à l’autorité directrice en lui indiquant si
 l’autorisation de construire peut être délivrée.
+
 2 L’autorité directrice rend une seule décision portant sur les deux autorisations susmentionnées (décision globale).
 
 Section 2 Contrôle
-
 Art. 23 Contrôle
 Une installation d’élimination des déchets ne peut être mise en service qu’après contrôle du département et octroi de toutes les autorisations nécessaires, notamment celles délivrées
 en application de la législation sur le travail.
@@ -204,20 +208,82 @@ exploitation déficiente ou à l’inobservation des prescriptions légales ou r
 2 L’exécution des ordres ou des travaux exigés par le département, même entrepris d’office en cas de carence du détenteur, ne dégage en rien ce dernier de sa responsabilité, ni ne le
 libère des conséquences civiles, pénales et administratives de l’inobservation des prescriptions légales ou réglementaires.
 
-Chapitre IV Décharges contrôlées
+Section 3(11) Décharges contrôlées
 Art. 28 Décharges contrôlées
 L’aménagement, l’agrandissement ou l’exploitation d’une décharge contrôlée sont soumis à autorisation délivrée par le département. La législation fédérale sur les études d’impact et la
 législation cantonale sur les constructions et l’aménagement du territoire ainsi que la loi sur les gravières et exploitations assimilées sont réservées.
 Art. 29 Types de décharges contrôlées
 Seuls sont autorisés les types de décharges suivants :
 a) décharges contrôlées pour matériaux inertes;
-b) décharges contrôlées pour résidus stabilisés.
+b) décharges contrôlées pour résidus stabilisés;
+c) décharges contrôlées bioactives. (11)
 Art. 30 Procédure
 1 Les demandes d’autorisation pour l’aménagement et l’exploitation de décharges contrôlées sont présentées au département.
 2 Les autorisations d’aménager et d’exploiter une décharge contrôlée sont délivrées si l’aménagement et l’exploitation répondent aux exigences de la législation fédérale et cantonale
 en la matière, notamment aux dispositions de l’ordonnance fédérale sur le traitement des déchets.
 3 La procédure, les documents à présenter et les émoluments sont déterminés dans le règlement d’application.
-4 Sous réserve des dispositions du présent chapitre, les décharges pour matériaux inertes sont régies par la loi sur les gravières et exploitations assimilées.
+4 Pour le surplus, l'article 21 n'est pas applicable aux décharges contrôlées. (11)
+5 Les décharges contrôlées pour matériaux inertes qui entrent dans le champ d'application de la loi sur les gravières et exploitations assimilées, du 28 octobre 1999, sont régies, sous
+réserve de l'application du droit fédéral, par ladite loi.(11)
+Art. 30A(11) Plans et procédures relatifs aux décharges contrôlées pour matériaux inertes n'accueillant que des matériaux d'excavation non pollués
+Plan directeur
+
+1 Les décharges contrôlées pour matériaux inertes créées pour accueillir exclusivement des matériaux d'excavation non pollués (ci-après : décharges pour matériaux d'excavation non
+pollués) font l'objet d'un plan directeur qui délimite leurs périmètres admissibles.
+2 Ce plan est adopté conformément à la procédure prévue par la loi sur les gravières et exploitations assimilées, du 28 octobre 1999, pour l'adoption du plan directeur des gravières.
+3 Avant son adoption par le Conseil d'Etat, ce plan est présenté au Grand Conseil sous forme d'un rapport. Ce rapport démontre le besoin avéré en capacités de stockage définitif
+supplémentaire. Le Grand Conseil peut formuler des recommandations par voie de résolution dans un délai de 3 mois.
+4 A l'issue de ce délai, il est procédé conformément à l'article 5, alinéa 5, de la loi sur les gravières et exploitations assimilées, du 28 octobre 1999.
+Plan de zones
+
+5 L'adoption d'un plan de zones des décharges contrôlées pour matériaux inertes n’accueillant que des matériaux d’excavation non pollués est nécessaire avant la délivrance des
+autorisations d'aménager et d'exploiter. La procédure est la même que celle prévue par la loi sur les gravières et exploitations assimilées, du 28 octobre 1999, pour l'adoption d'un plan
+d'extraction.
+6 Le plan de zones des décharges pour matériaux d'excavation non pollués répartit les sites sur le territoire cantonal de manière équilibrée. Il n'est adopté par le Conseil d'Etat que s'il y
+a un besoin en capacités de stockage définitif supplémentaire.
+7 Le plan de zones des décharges contrôlées pour matériaux inertes n’accueillant que des matériaux d’excavation non pollués, qui permet d'effectuer une pesée globale de tous les
+intérêts concernant l'aménagement du territoire, l'agriculture, la protection de l'environnement et la protection de la nature et du paysage, comprend principalement :
+a) la délimitation du périmètre de la zone d'affectation en décharge pour matériaux d'excavation non pollués;
+b) la description des éléments naturels et semi-naturels de valeur existants;
+c) les données relatives aux modifications paysagères projetées;
+d) l'occupation du sol (habitats, routes, etc.);
+e) les données relatives aux eaux de surface ou souterraines, y compris les dangers d'inondation;
+f) les étapes prévues et les modalités d'exploitation;
+g) le plan général de circulation;
+h) la localisation des installations nécessaires;
+i) le rapport pédologique définissant les différentes couches et précisant les aspects qualitatifs et quantitatifs du sol ainsi que les précautions à prendre en vue de la préservation
+de la qualité des matériaux terreux lors du décapage, de leur entreposage, de la remise en état du site et de la remise en culture des parcelles concernées;
+j) les précautions particulières à observer, s'agissant notamment de la protection des espèces animales ou végétales durant l'exploitation ou les mesures à prendre afin de limiter
+au maximum les nuisances dues à l'exploitation;
+k) les mesures à prendre, si nécessaire, en vue du remplacement de chemins pédestres, conformément à la législation sur les chemins pour piétons et les chemins de
+randonnées pédestres;
+l) le programme d'exploitation et sa durée probable;
+m) l'affectation future du site;
+n) un document mentionnant l'état final des terrains, y compris les différences de niveau par rapport au terrain initial, l'emplacement des éléments naturels et semi-naturels
+restitués en compensation de ceux qui ont été détruits par l'exploitation, et les travaux de remise en état, y compris la phase de remise en culture.
+8 Le plan de zones des décharges contrôlées pour matériaux inertes n’accueillant que des matériaux d’excavation non pollués est accompagné d'une étude de l'impact sur
+l'environnement lorsque la loi fédérale sur la protection de l'environnement, du 7 octobre 1983, le prescrit. Si tel n'est pas le cas, un rapport visant à démontrer la compatibilité du projet
+avec la législation en matière de protection de l'environnement (notice d'impact) est fourni.
+Modalités d'exploitation
+
+9 En principe, seule la part non valorisable des matériaux d'excavation non pollués est admise en décharge pour matériaux d'excavation non pollués.
+10 Le stockage provisoire de matériaux terreux peut être autorisé pendant l'exploitation de la décharge pour matériaux d'excavation non pollués.
+Coordination des procédures
+
+11 Lorsque la création d'une décharge pour matériaux d'excavation non pollués fait l'objet d'une autorisation de construire au sens de la loi sur les constructions et les installations
+diverses, du 14 avril 1988, l'article 22 de la présente loi est applicable au stade de la délivrance d'une autorisation d'exploiter une décharge pour matériaux d'excavation non pollués au
+sens de l'article 28 de la présente loi.
+Modalités financières
+
+12 Un montant – fixé dans le règlement d'application de la présente loi – est prélevé auprès de l'exploitant en fonction du volume global d'exploitation afin de couvrir les frais de
+prospection et de remédier aux impacts liés à la décharge pour matériaux d'excavation non pollués. Il est affecté à raison de 40% à l'Etat de Genève et de 60% à la commune sur le
+
+territoire de laquelle se trouve ladite décharge. Si cette dernière est exploitée sur le territoire de plusieurs communes, le montant est réparti entre elles proportionnellement à la surface
+de la décharge pour matériaux d'excavation non pollués sur chacune d'entre elles.
+Accessibilité
+
+13 Une fois autorisée, la décharge pour matériaux d'excavation non pollués est accessible à toute entreprise souhaitant mettre en décharge de tels matériaux, dans la limite des
+volumes disponibles.
 Art. 31 Garanties financières et assurances
 Le requérant d’une autorisation d’aménager et d’exploiter une décharge contrôlée doit :
 a) fournir des garanties financières pour couvrir les coûts engendrés par l’aménagement final de la décharge et par d’éventuelles interventions ultérieures;
@@ -225,7 +291,7 @@ b) conclure une assurance responsabilité civile couvrant les risques durant l�
 Art. 32 Cadastre des décharges
 Le département établit un cadastre des décharges contrôlées et des autres sites pollués.
 
-Chapitre IVA(2) Usine des Cheneviers
+Chapitre IV(11) Usine des Cheneviers
 Art. 32A(5) Propriété de l’usine des Cheneviers
 Les Services industriels de Genève (ci-après : Services industriels) sont propriétaires de l'usine d'incinération des ordures ménagères, du centre de traitement des déchets spéciaux
 situés aux Cheneviers, commune d'Aire-la-Ville (ci-après : usine des Cheneviers) et de la halle du Bois-de-Bay, à l'exception des terrains qui restent la propriété de l'Etat.
@@ -264,7 +330,6 @@ Art. 32D(2) Exploitation
 1 L’autorisation d’exploiter est délivrée aux Services industriels, qui exploitent l’usine des Cheneviers sous leur responsabilité et dans le cadre de leur organisation.
 2 L'exploitation de l'usine des Cheneviers comporte également celle des bâtiments et installations de chargement de la Jonction, des engins de transport fluvial et de la halle de
 traitement des déchets encombrants du Bois-de-Bay.(5)
-
 3 L'Etat met à la disposition des Services industriels, contre rémunération, les volumes d'entreposage en décharge nécessaires à l'exploitation de l'usine des Cheneviers. (5)
 4 Par le biais de leur comptabilité analytique, les Services industriels mettent en évidence notamment les recettes et les coûts afférents aux différentes catégories de déchets ou de
 prestations.
@@ -296,6 +361,7 @@ La loi sur l’organisation des Services industriels de Genève, du 5 octobre 19
 Chapitre V Financement
 Art. 33 Principe de causalité
 Le détenteur des déchets assume le coût de leur élimination sous réserve des dispositions prévues par le droit fédéral ou la présente loi.
+
 Art. 34 Fonds cantonal pour la gestion des déchets
 1 Il est constitué un financement spécial, dénommé fonds cantonal pour la gestion des déchets, géré par la commission de gestion globale des déchets.
 2 Ce fonds est alimenté par une redevance calculée en fonction de la quantité de déchets incinérés ou stockés en décharge contrôlée.
@@ -346,13 +412,13 @@ L’exécution des ordres ou des travaux ne dégage en rien la responsabilité d
 le libère des conséquences civiles, pénales et administratives des infractions commises.
 
 Section 2 Sanctions
-
 Art. 43 Amendes
 1 Est passible d’une amende administrative de 200 F à 400 000 F tout contrevenant : (7)
 a) à la présente loi;
 b) aux règlements et arrêtés édictés en vertu de la présente loi;
 c) aux ordres donnés par l’autorité compétente dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
-2 L'action pénale se prescrit par 7 ans. (4)
+2 Les amendes peuvent être infligées tant à des personnes morales qu'à des personnes physiques. (12)
+3 Le délai de prescription est de 7 ans. (12)
 Art. 44 Procès-verbaux
 1 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l’observation de la loi.
 2 Les amendes sont infligées par l’autorité compétente sans préjudice de plus fortes peines en cas de crimes, délits ou contraventions prévus par la loi fédérale sur la protection de
@@ -378,6 +444,7 @@ Art. 48 Hypothèque légale
 la présente loi, sont garantis par une hypothèque légale (art. 836 du code civil); il en est de même des amendes administratives infligées aux propriétaires.
 2 L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle garantit. Elle est en premier rang en concours avec les autres hypothèques légales de droit
 public et prime tout autre gage immobilier.
+
 3 Les intérêts, les frais de réalisation et autres légitimes accessoires de la créance sont garantis au même rang que le capital.
 4 Si les créances visées à l’alinéa 1 intéressent plusieurs immeubles, chacun d’eux n’est grevé par l’hypothèque que pour la part le concernant.
 5 L’hypothèque est inscrite au registre foncier à titre déclaratif sur la seule réquisition du département accompagnée de la décision ou du bordereau de l’autorité compétente, dûment
@@ -416,6 +483,8 @@ Article 32G
 2 Le personnel de l’usine des Cheneviers et des activités qui lui sont rattachées au moment de l’entrée en vigueur de la loi 8214 est assujetti au statut du personnel de l’Etat et affilié à
 la caisse de retraite de celui-ci. Si la majorité dudit personnel le décide lors d’un vote au bulletin secret, et avec l’accord du Conseil d’Etat, il est soumis au statut des Services industriels
 et affilié à la caisse de pension de cet établissement.
+Art. 58(11) Dispositions transitoires de la modification du 13 octobre 2011
+La modification du 13 octobre 2011 est directement applicable aux procédures en cours.
 
 RSG
 
@@ -425,25 +494,13 @@ L 1 20
 
 L sur la gestion des déchets
 
-20.05.1999
-
 Date d'adoption
-05.08.1999
 
 Entrée en vigueur
 
-1. n.t. : 49-51
-2. n. : chap. IV A, 32A-32I
-3. n.t. : 35/1
-4. n.t. : 43/2; a. : 43/3-4
-5. n. : 32B/5, (d. : 32E/2 >> 32E/3) 32E/2;
-n.t. : 32A, 32B/2a, 32D/2, 32D/3;
-a. : 32F, 32H
-6. n.t. : 50
-7. n.t. : 43/1 phr. 1
-8. n.t. : 5/1
-9. a. : 51
-10. n.t. : rectification selon 7C/1, B 2 05 (50 (note), 50)
+20.05.1999
+
+05.08.1999
 
 11.06.1999
 31.08.2000
@@ -462,11 +519,33 @@ a. : 32F, 32H
 02.07.2010
 26.09.2010
 01.01.2011
+13.10.2011
 
 01.01.2009
 25.08.2009
 31.08.2010
 01.01.2011
 01.01.2011
+07.11.2012
+
+13.10.2011
+
+07.11.2012
 
 Modifications :
+1. n.t. : 49-51
+2. n. : chap. IV A, 32A-32I
+3. n.t. : 35/1
+4. n.t. : 43/2; a. : 43/3-4
+5. n. : 32B/5, (d. : 32E/2 >> 32E/3) 32E/2;
+n.t. : 32A, 32B/2a, 32D/2, 32D/3;
+a. : 32F, 32H
+6. n.t. : 50
+7. n.t. : 43/1 phr. 1
+8. n.t. : 5/1
+9. a. : 51
+10. n.t. : rectification selon 7C/1, B 2 05 (50 (note), 50)
+11. n. : 3/6, 3/7, section 3 du chap. III, 29/c, 30/5, 30A, 58;
+n.t. : 3/5, 30/4;
+a. : chap. IV (d. : chap. IVA >> chap. IV)
+12. n. : 43/3; n.t. : 43/2
