@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocole du 15 novembre 2000 contre le trafic illicite de migrants par terre, air et mer, additionnel à la Convention des Nations Unies contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2011-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20110718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20110718-fr-pdf-a.pdf"
+version: "2012-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20121109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20121109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification déposé par la Suisse le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 18 juillet 2011)
+(Etat le 9 novembre 2012)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -109,7 +109,7 @@ pas satisfaites;
 
 RS 0.311.54
 
-Trafic illicite de migrants par terre, air et mer. Prot.
+Trafic illicite de migrants par terre, air et mer. Prot add.
 
 0.311.541
 
@@ -232,7 +232,7 @@ assistance dans la mesure du possible compte tenu des moyens dont ils disposent.
 
 4
 
-Trafic illicite de migrants par terre, air et mer. Prot.
+Trafic illicite de migrants par terre, air et mer. Prot add.
 
 0.311.541
 
@@ -361,7 +361,7 @@ l’authenticité et les caractéristiques des documents de voyage délivrés pa
 Etat partie, ainsi que le vol de documents de voyage ou d’identité vierges ou
 l’usage impropre qui en est fait;
 
-Trafic illicite de migrants par terre, air et mer. Prot.
+Trafic illicite de migrants par terre, air et mer. Prot add.
 
 0.311.541
 
@@ -477,7 +477,7 @@ e)
 
 le traitement humain des migrants et la protection des droits qui leur sont reconnus dans le présent Protocole.
 
-Trafic illicite de migrants par terre, air et mer. Prot.
+Trafic illicite de migrants par terre, air et mer. Prot add.
 
 0.311.541
 
@@ -580,7 +580,7 @@ présent Protocole.
 
 RS 0.191.02
 
-Trafic illicite de migrants par terre, air et mer. Prot.
+Trafic illicite de migrants par terre, air et mer. Prot add.
 
 0.311.541
 
@@ -685,7 +685,7 @@ Protocole, un Etat partie au Protocole peut proposer un amendement et en dépose
 texte auprès du Secrétaire général de l’Organisation des Nations Unies. Ce dernier
 12
 
-Trafic illicite de migrants par terre, air et mer. Prot.
+Trafic illicite de migrants par terre, air et mer. Prot add.
 
 0.311.541
 
@@ -744,9 +744,9 @@ gouvernements respectifs, ont signé le présent Protocole.
 
 0.311.541
 
-Trafic illicite de migrants par terre, air et mer. Prot.
+Trafic illicite de migrants par terre, air et mer. Prot add.
 
-Champ d’application le 18 juillet 20117
+Champ d’application le 9 novembre 20127
 Etats parties
 
 Ratification
@@ -776,6 +776,7 @@ Botswana
 Brésil
 Bulgarie
 Burkina Faso
+Burundi
 Cambodge
 Cameroun
 Canada
@@ -790,8 +791,6 @@ Djibouti
 Egypte
 El Salvador*
 Equateur*
-Espagne
-Estonie
 
 20 février
 21 août
@@ -815,6 +814,7 @@ Estonie
 29 janvier
 5 décembre
 15 mai
+24 mai
 12 décembre
 6 février
 13 mai
@@ -829,8 +829,6 @@ Estonie
 1er mars
 18 mars
 17 septembre
-1er mars
-12 mai
 
 7
 
@@ -858,6 +856,7 @@ Entrée en vigueur
 2004
 2001
 2002
+2012
 2005
 2006
 2002
@@ -872,8 +871,6 @@ Entrée en vigueur
 2005 A
 2004
 2002
-2002
-2004
 
 21 mars
 28 janvier
@@ -897,6 +894,7 @@ Entrée en vigueur
 28 février
 28 janvier
 28 janvier
+23 juin
 11 janvier
 8 mars
 28 janvier
@@ -911,8 +909,6 @@ Entrée en vigueur
 31 mars
 17 avril
 28 janvier
-28 janvier
-11 juin
 
 2004
 2004
@@ -936,6 +932,7 @@ Entrée en vigueur
 2004
 2004
 2004
+2012
 2006
 2006
 2004
@@ -950,12 +947,10 @@ Entrée en vigueur
 2005
 2004
 2004
-2004
-2004
 
-RO 2006 5913, 2008 619 4059, 2009 3867 et RO 2011 3575.
+RO 2006 5913, 2008 619 4059, 2009 3867, RO 2011 3575, RO 2013 273.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 15
 
@@ -970,11 +965,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Espagne
+Estonie
 Etats-Unis*
+Ethiopie*
 Finlande
 France
 Gambie
 Géorgie
+Ghana
 Grèce*
 Grenade
 Guatemala
@@ -1001,6 +1000,7 @@ Libéria
 Libye
 Liechtenstein
 Lituanie*
+Luxembourg
 Macédoine
 Madagascar
 Malawi*
@@ -1008,17 +1008,16 @@ Mali
 Malte
 Maurice
 Mauritanie
-Mexique
-Moldova*
-Monaco
-Mongolie
-Monténégro
 
+1er mars
+12 mai
 3 novembre
+22 juin
 7 septembre
 29 octobre
 5 mai
 5 septembre
+21 août
 11 janvier
 21 mai
 1er avril
@@ -1045,6 +1044,7 @@ Monténégro
 24 septembre
 20 février
 12 mai
+24 septembre
 12 janvier
 15 septembre
 17 mars
@@ -1052,21 +1052,20 @@ Monténégro
 24 septembre
 24 septembre
 22 juillet
-4 mars
-16 septembre
-5 juin
-27 juin
-23 octobre
 
 16
 
 Entrée en vigueur
 
+2002
+2004
 2005
+2012 A
 2006
 2002
 2003
 2006
+2012 A
 2011
 2004 A
 2004 A
@@ -1093,6 +1092,7 @@ Entrée en vigueur
 2004
 2008
 2003
+2012
 2005
 2005
 2005 A
@@ -1100,17 +1100,16 @@ Entrée en vigueur
 2003
 2003 A
 2005 A
-2003
-2005
-2001
-2008 A
-2006 S
 
+28 janvier
+11 juin
 3 décembre
+22 juillet
 7 octobre
 28 janvier
 28 janvier
 5 octobre
+20 septembre
 10 février
 20 juin
 1er mai
@@ -1137,6 +1136,7 @@ Entrée en vigueur
 24 octobre
 21 mars
 28 janvier
+24 octobre
 11 février
 15 octobre
 16 avril
@@ -1144,17 +1144,16 @@ Entrée en vigueur
 28 janvier
 28 janvier
 21 août
-28 janvier
-16 octobre
-28 janvier
-27 juillet
-3 juin
 
+2004
+2004
 2005
+2012
 2006
 2004
 2004
 2006
+2012
 2011
 2004
 2004
@@ -1181,6 +1180,7 @@ Entrée en vigueur
 2004
 2008
 2004
+2012
 2005
 2005
 2005
@@ -1188,15 +1188,10 @@ Entrée en vigueur
 2004
 2004
 2005
-2004
-2005
-2004
-2008
-2006
 
 0.311.541
 
-Trafic illicite de migrants par terre, air et mer. Prot.
+Trafic illicite de migrants par terre, air et mer. Prot add.
 
 Etats parties
 
@@ -1207,9 +1202,15 @@ succession (S)
 
 Entrée en vigueur
 
+Mexique
+Moldova*
+Monaco
+Mongolie
+Monténégro
 Mozambique
 Myanmar*
 Namibie
+Nauru
 Nicaragua
 Niger
 Nigéria
@@ -1244,16 +1245,16 @@ Slovénie
 Suède
 Suisse*
 Suriname
-Syrie*
-Tadjikistan
-Tanzanie
-Timor-Leste
-Togo
-Trinité-et-Tobago
 
+4 mars
+16 septembre
+5 juin
+27 juin
+23 octobre
 20 septembre
 30 mars
 16 août
+12 juillet
 15 février
 18 mars
 27 septembre
@@ -1265,9 +1266,15 @@ Trinité-et-Tobago
 27 juillet
 18 janvier
 
+2003
+2005
+2001
+2008 A
+2006 S
 2006
 2004 A
 2002
+2012
 2006 A
 2009 A
 2001
@@ -1279,9 +1286,15 @@ Trinité-et-Tobago
 2005
 2007
 
+28 janvier
+16 octobre
+28 janvier
+27 juillet
+3 juin
 20 octobre
 29 avril
 28 janvier
+11 août
 17 mars
 17 avril
 28 janvier
@@ -1293,9 +1306,15 @@ Trinité-et-Tobago
 26 août
 18 janvier
 
+2004
+2005
+2004
+2008
+2006
 2006
 2004
 2004
+2012
 2006
 2009
 2004
@@ -1330,12 +1349,6 @@ Trinité-et-Tobago
 6 septembre
 27 octobre
 25 mai
-8 avril
-8 juillet
-24 mai
-9 novembre
-28 septembre
-6 novembre
 
 2010
 2002
@@ -1360,12 +1373,6 @@ Trinité-et-Tobago
 2006
 2006
 2007 A
-2009
-2002 A
-2006
-2009 A
-2010
-2007
 
 10 octobre
 28 janvier
@@ -1390,12 +1397,6 @@ Trinité-et-Tobago
 6 octobre
 26 novembre
 24 juin
-8 mai
-28 janvier
-23 juin
-9 décembre
-28 octobre
-6 décembre
 
 2010
 2004
@@ -1420,12 +1421,6 @@ Trinité-et-Tobago
 2006
 2006
 2007
-2009
-2004
-2006
-2009
-2010
-2007
 
 17
 
@@ -1440,6 +1435,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Syrie*
+Tadjikistan
+Tanzanie
+Timor-Leste
+Togo
+Trinité-et-Tobago
 Tunisie*
 Turkménistan
 Turquie
@@ -1448,7 +1449,14 @@ Union européenne*
 Uruguay
 Venezuela*
 Zambie
+Swaziland
 
+8 avril
+8 juillet
+24 mai
+9 novembre
+28 septembre
+6 novembre
 14 juillet
 28 mars
 25 mars
@@ -1457,6 +1465,7 @@ Zambie
 4 mars
 19 avril
 24 avril
+24 septembre
 
 *
 
@@ -1466,6 +1475,12 @@ c
 
 Entrée en vigueur
 
+2009
+2002 A
+2006
+2009 A
+2010
+2007
 2003
 2005 A
 2003
@@ -1474,7 +1489,14 @@ Entrée en vigueur
 2005
 2005
 2005 A
+2012
 
+8 mai
+28 janvier
+23 juin
+9 décembre
+28 octobre
+6 décembre
 28 janvier
 27 avril
 28 janvier
@@ -1483,6 +1505,7 @@ Entrée en vigueur
 3 avril
 19 mai
 24 mai
+24 octobre
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
@@ -1504,6 +1527,12 @@ comme autorité aux fins du par. 6 de l’art. 8 du présent Protocole.
 
 18
 
+2009
+2004
+2006
+2009
+2010
+2007
 2004
 2005
 2004
@@ -1512,3 +1541,4 @@ comme autorité aux fins du par. 6 de l’art. 8 du présent Protocole.
 2005
 2005
 2005
+2012
