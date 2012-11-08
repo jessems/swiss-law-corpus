@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la Criminalità organizzata transnazionale per combattere il traffico di migranti via terra, via mare e via aria"
 lang: "it"
-version: "2011-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20110718/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20110718-it-pdf-a.pdf"
+version: "2012-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20121109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20121109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 18 luglio 2011)
+(Stato 9 novembre 2012)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -122,7 +122,7 @@ Traffico di migranti via terra, via mare e via aria. Prot. add.
 ii)
 
 che è stato rilasciato o ottenuto in modo irregolare, tramite falsa dichiarazione, corruzione o costrizione o in qualsiasi altro modo illegale, o
-iii) che è utilizzato da una persona diversa dal legittimo titolare,
+iii) che è utilizzato da una persona diversa dal legittimo titolare;
 d)
 
 Art. 4
@@ -709,7 +709,7 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 18 luglio 20118
+Campo d’applicazione il 9 novembre 20128
 Stati partecipanti
 
 Ratifica
@@ -736,6 +736,7 @@ Botswana
 Brasile
 Bulgaria
 Burkina Faso
+Burundi
 Cambogia
 Camerun
 Canada
@@ -751,9 +752,8 @@ Ecuador*
 Egitto
 El Salvador*
 Estonia
+Etiopia*
 Filippine
-Finlandia
-Francia
 
 21 agosto
 9 marzo
@@ -775,6 +775,7 @@ Francia
 29 gennaio
 5 dicembre
 15 maggio
+24 maggio
 12 dicembre
 6 febbraio
 13 maggio
@@ -790,9 +791,8 @@ Francia
 1° marzo
 18 marzo
 12 maggio
+22 giugno
 28 maggio
-7 settembre
-29 ottobre
 
 8
 
@@ -820,6 +820,7 @@ Entrata in vigore
 2004
 2001
 2002
+2012
 2005
 2006
 2002
@@ -835,8 +836,7 @@ Entrata in vigore
 2005 A
 2004
 2004
-2002
-2006
+2012 A
 2002
 
 28 gennaio
@@ -859,6 +859,7 @@ Entrata in vigore
 28 febbraio
 28 gennaio
 28 gennaio
+23 giugno
 11 gennaio
 8 marzo
 28 gennaio
@@ -874,13 +875,12 @@ Entrata in vigore
 31 marzo
 17 aprile
 11 giugno
-28 gennaio
-7 ottobre
+22 luglio
 28 gennaio
 
-RU 2006 5912, 2008 619 4059, 2009 3867 e 2011 3575.
+RU 2006 5899, 2008 619 4059, 2009 3867, 2011 3575 e 2013 273.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 2004
 2004
@@ -902,6 +902,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2004
 2004
 2004
+2012
 2006
 2006
 2004
@@ -917,8 +918,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2005
 2004
 2004
-2004
-2006
+2012
 2004
 
 0.311.541
@@ -931,9 +931,12 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Finlandia
+Francia
 Gambia
 Georgia
 Germania
+Ghana
 Giamaica
 Gibuti
 Grecia*
@@ -960,6 +963,7 @@ Liberia
 Libia
 Liechtenstein
 Lituania*
+Lussemburgo
 Macedonia
 Madagascar
 Malawi*
@@ -971,14 +975,13 @@ Messico
 Moldova*
 Monaco
 Mongolia
-Montenegro
-Mozambico
-Myanmar*
-Namibia
 
+7 settembre
+29 ottobre
 5 maggio
 5 settembre
 14 giugno
+21 agosto
 29 settembre
 20 aprile
 11 gennaio
@@ -1005,6 +1008,7 @@ Namibia
 24 settembre
 20 febbraio
 12 maggio
+24 settembre
 12 gennaio
 15 settembre
 17 marzo
@@ -1016,16 +1020,15 @@ Namibia
 16 settembre
 5 giugno
 27 giugno
-23 ottobre
-20 settembre
-30 marzo
-16 agosto
 
 Entrata in vigore
 
+2006
+2002
 2003
 2006
 2006
+2012 A
 2003
 2005 A
 2011
@@ -1052,6 +1055,7 @@ Entrata in vigore
 2004
 2008
 2003
+2012
 2005
 2005
 2005 A
@@ -1063,14 +1067,13 @@ Entrata in vigore
 2005
 2001
 2008 A
-2006 S
-2006
-2004 A
-2002
 
+7 ottobre
+28 gennaio
 28 gennaio
 5 ottobre
 14 luglio
+20 settembre
 28 gennaio
 20 maggio
 10 febbraio
@@ -1097,6 +1100,7 @@ Entrata in vigore
 24 ottobre
 21 marzo
 28 gennaio
+24 ottobre
 11 febbraio
 15 ottobre
 16 aprile
@@ -1108,14 +1112,13 @@ Entrata in vigore
 16 ottobre
 28 gennaio
 27 luglio
-3 giugno
-20 ottobre
-29 aprile
-28 gennaio
 
+2006
+2004
 2004
 2006
 2006
+2012
 2004
 2005
 2011
@@ -1142,6 +1145,7 @@ Entrata in vigore
 2004
 2008
 2004
+2012
 2005
 2005
 2005
@@ -1153,10 +1157,6 @@ Entrata in vigore
 2005
 2004
 2008
-2006
-2006
-2004
-2004
 15
 
 0.311.541
@@ -1169,6 +1169,11 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Montenegro
+Mozambico
+Myanmar*
+Namibia
+Nauru
 Nicaragua
 Niger
 Nigeria
@@ -1205,15 +1210,15 @@ Sudafrica*
 Suriname
 Svezia
 Svizzera*
+Swaziland
 Tagikistan
 Tanzania
-Timor–Leste
-Togo
-Trinidad e Tobago
-Tunisia*
-Turchia
-Turkmenistan
 
+23 ottobre
+20 settembre
+30 marzo
+16 agosto
+12 luglio
 15 febbraio
 18 marzo
 27 settembre
@@ -1223,6 +1228,11 @@ Turkmenistan
 27 luglio
 18 gennaio
 
+2006 S
+2006
+2004 A
+2002
+2012
 2006 A
 2009 A
 2001
@@ -1232,6 +1242,11 @@ Turkmenistan
 2005
 2007
 
+3 giugno
+20 ottobre
+29 aprile
+28 gennaio
+11 agosto
 17 marzo
 17 aprile
 28 gennaio
@@ -1241,6 +1256,11 @@ Turkmenistan
 26 agosto
 18 gennaio
 
+2006
+2006
+2004
+2004
+2012
 2006
 2009
 2004
@@ -1277,14 +1297,9 @@ Turkmenistan
 25 maggio
 6 settembre
 27 ottobre
+24 settembre
 8 luglio
 24 maggio
-9 novembre
-28 settembre
-6 novembre
-14 luglio
-25 marzo
-28 marzo
 
 2010
 2004
@@ -1313,14 +1328,9 @@ Turkmenistan
 2007 A
 2006
 2006
+2012
 2002 A
 2006
-2009 A
-2010
-2007
-2003
-2003
-2005 A
 
 10 ottobre
 17 settembre
@@ -1349,14 +1359,9 @@ Turkmenistan
 24 giugno
 6 ottobre
 26 novembre
+24 ottobre
 28 gennaio
 23 giugno
-9 dicembre
-28 ottobre
-6 dicembre
-28 gennaio
-28 gennaio
-27 aprile
 
 2010
 2004
@@ -1385,14 +1390,9 @@ Turkmenistan
 2007
 2006
 2006
+2012
 2004
 2006
-2009
-2010
-2007
-2004
-2004
-2005
 
 16
 
@@ -1408,6 +1408,12 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Timor–Leste
+Togo
+Trinidad e Tobago
+Tunisia*
+Turchia
+Turkmenistan
 Ucraina
 Ungheria
 Unione europea*
@@ -1415,6 +1421,12 @@ Uruguay
 Venezuela*
 Zambia
 
+9 novembre
+28 settembre
+6 novembre
+14 luglio
+25 marzo
+28 marzo
 21 maggio
 22 dicembre
 6 settembre
@@ -1430,6 +1442,12 @@ c
 
 Entrata in vigore
 
+2009 A
+2010
+2007
+2003
+2003
+2005 A
 2004
 2006
 2006
@@ -1437,6 +1455,12 @@ Entrata in vigore
 2005
 2005 A
 
+9 dicembre
+28 ottobre
+6 dicembre
+28 gennaio
+28 gennaio
+27 aprile
 20 giugno
 21 gennaio
 6 ottobre
@@ -1444,6 +1468,12 @@ Entrata in vigore
 19 maggio
 24 maggio
 
+2009
+2010
+2007
+2004
+2004
+2005
 2004
 2007
 2006
@@ -1452,7 +1482,7 @@ Entrata in vigore
 2005
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni , eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
