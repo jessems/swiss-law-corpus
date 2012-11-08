@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Zusatzprotokoll vom 15. November 2000 gegen die Schleusung von Migranten auf dem Land-, See- und Luftweg zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2011-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20110718/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20110718-de-pdf-a.pdf"
+version: "2012-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20121109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20121109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20063
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 18. Juli 2011)
+(Stand am 9. November 2012)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -732,7 +732,7 @@ Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
 
 0.311.541
 
-Geltungsbereich am 18. Juli 201113
+Geltungsbereich am 9. November 201213
 Vertragsstaaten
 
 Ratifikation
@@ -749,6 +749,7 @@ Argentinien
 Armenien
 Aserbaidschan*
 Australien
+Äthiopien*
 Bahamas*
 Bahrain*
 Belarus
@@ -760,6 +761,7 @@ Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
+Burundi
 Chile
 Costa Rica
 Dänemarka
@@ -774,11 +776,9 @@ Finnland
 Frankreich
 Gambia
 Georgien
+Ghana
 Grenada
 Griechenland*
-Guatemala
-Guinea
-Guyana
 
 1. März
 2005 B
@@ -795,6 +795,8 @@ Guyana
 2003
 27. Mai
 2004
+22. Juni
+2012 B
 26. September 2008
 7. Juni
 2004 B
@@ -814,6 +816,8 @@ Guyana
 5. Dezember 2001
 15. Mai
 2002
+24. Mai
+2012
 29. November 2004
 7. August
 2003
@@ -835,16 +839,12 @@ Guyana
 5. Mai
 2003
 5. September 2006
+21. August
+2012 B
 21. Mai
 2004 B
 11. Januar
 2011
-1. April
-2004 B
-8. Juni
-2005 B
-16. April
-2008 B
 
 31. März
 2005
@@ -862,6 +862,8 @@ Guyana
 2004
 26. Juni
 2004
+22. Juli
+2012
 26. Oktober
 2008
 7. Juli
@@ -882,6 +884,8 @@ Guyana
 2004
 28. Januar
 2004
+23. Juni
+2012
 29. Dezember 2004
 28. Januar
 2004
@@ -909,22 +913,17 @@ Guyana
 2004
 5. Oktober
 2006
+20. September 2012
 20. Juni
 2004
 10. Februar
 2011
-1. Mai
-2004
-8. Juli
-2005
-16. Mai
-2008
 
 13
 
-AS 2006 5914, 2008 619 4059, 2009 3867 und 2011 3575.
+AS 2006 5914, 2008 619 4059, 2009 3867, 2011 3575 und 2013 273.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 15
 
@@ -940,6 +939,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Guatemala
+Guinea
+Guyana
 Haiti
 Honduras
 Indien
@@ -966,6 +968,7 @@ Liberia
 Libyen
 Liechtenstein
 Litauen*
+Luxemburg
 Madagaskar
 Malawi*
 Mali
@@ -979,11 +982,13 @@ Monaco
 Mongolei
 Montenegro
 Mosambik
-Myanmar*
-Namibia
-Neuseelandb
-Nicaragua
 
+1. April
+2004 B
+8. Juni
+2005 B
+16. April
+2008 B
 19. April
 2011
 18. November 2008 B
@@ -1027,6 +1032,7 @@ Nicaragua
 2008
 12. Mai
 2003
+24. September 2012
 15. September 2005
 17. März
 2005 B
@@ -1048,15 +1054,13 @@ Nicaragua
 23. Oktober
 2006 N
 20. September 2006
-30. März
-2004 B
-16. August
-2002
-19. Juli
-2002
-15. Februar
-2006 B
 
+1. Mai
+2004
+8. Juli
+2005
+16. Mai
+2008
 19. Mai
 2011
 18. Dezember 2008
@@ -1105,6 +1109,8 @@ Nicaragua
 2008
 28. Januar
 2004
+24. Oktober
+2012
 15. Oktober
 2005
 16. April
@@ -1131,14 +1137,6 @@ Nicaragua
 2006
 20. Oktober
 2006
-29. April
-2004
-28. Januar
-2004
-28. Januar
-2004
-17. März
-2006
 
 16
 
@@ -1150,6 +1148,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Myanmar*
+Namibia
+Nauru
+Neuseelandb
+Nicaragua
 Niederlandec
 Aruba
 Karibische Gebiete (Bonaire,
@@ -1184,16 +1187,16 @@ St. Kitts und Nevis
 St. Vincent und die Grenadinen
 Südafrika*
 Suriname
+Swasiland
 Syrien*
 Tadschikistan
 Tansania
-Timor-Leste
-Togo
-Trinidad und Tobago
-Tunesien*
-Türkei
-Turkmenistan
 
+30. März
+16. August
+12. Juli
+19. Juli
+15. Februar
 27. Juli
 18. Januar
 
@@ -1201,6 +1204,11 @@ Turkmenistan
 
 Inkrafttreten
 
+2004 B
+2002
+2012
+2002
+2006 B
 2005
 2007
 
@@ -1257,25 +1265,27 @@ Inkrafttreten
 2004
 25. Mai
 2007 B
+24. September 2012
 8. April
 2009
 8. Juli
 2002 B
 24. Mai
 2006
-9. November 2009 B
-28. September 2010
-6. November 2007
-14. Juli
-2003
-25. März
-2003
-28. März
-2005 B
 
+29. April
+28. Januar
+11. August
+28. Januar
+17. März
 26. August
 18. Januar
 
+2004
+2004
+2012
+2004
+2006
 2005
 2007
 
@@ -1336,22 +1346,14 @@ Inkrafttreten
 2004
 24. Juni
 2007
+24. Oktober
+2012
 8. Mai
 2009
 28. Januar
 2004
 23. Juni
 2006
-9. Dezember 2009
-28. Oktober
-2010
-6. Dezember 2007
-28. Januar
-2004
-28. Januar
-2004
-27. April
-2005
 
 17
 
@@ -1367,6 +1369,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Timor-Leste
+Togo
+Trinidad und Tobago
+Tunesien*
+Türkei
+Turkmenistan
 Ukraine
 Ungarn
 Uruguay
@@ -1376,6 +1384,15 @@ Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
+9. November 2009 B
+28. September 2010
+6. November 2007
+14. Juli
+2003
+25. März
+2003
+28. März
+2005 B
 21. Mai
 2004
 22. Dezember 2006
@@ -1391,6 +1408,16 @@ Zypern
 6. August
 2003
 
+9. Dezember 2009
+28. Oktober
+2010
+6. Dezember 2007
+28. Januar
+2004
+28. Januar
+2004
+27. April
+2005
 20. Juni
 2004
 21. Januar
@@ -1416,7 +1443,7 @@ Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Protokoll findet keine Anwendung auf die Färöer und Grönland.
 Das Protokoll gilt nicht für Tokelau.
 Für das Königreich in Europa.
