@@ -1,193 +1,204 @@
 ---
 jurisdiction: "BS"
 number: "561.121"
-title: "Verordnung betreffend die Verwendung des dem Kanton Basel-Stadt zufallenden Gewinnanteiles aus den Sport-Toto-Wettbewerben"
+title: "Verordnung über die Swisslos-Sportfonds-Kommission und die Verwendung der Mittel aus dem Swisslos-Sportfonds"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/11854/de"
+version: "2012-11-11"
+source: "https://www.lexfind.ch/tolv/187171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3032"
 format: "pdf"
 ---
 
-Sport-Toto-Wettbewerbe: V
+Swisslos-Sportfonds: Verordnung
 
 561.121
 
-Verordnung betreffend die Verwendung
-des dem Kanton Basel-Stadt zufallenden Gewinnanteiles
-aus den Sport-Toto-Wettbewerben1)
-Vom 12. Januar 1987
-Der Regierungsrat des Kantons Basel-Stadt erlässt folgende Richtlinien:
-I. Verteilungsgrundlage
-§ 1. Als Grundlage für die Verwendung des dem Kanton Basel-Stadt
-zufallenden Gewinnanteils aus den Sport-Toto-Wettbewerben gilt die
-von der Sport-Toto-Gesellschaft zuhanden der Kantone herausgegebene «Wegleitung»2).
-§ 2.3) Dem Kanton Basel-Stadt stehen aus den Sport-Toto-Wettbewerben und aus der Sportplatzhilfe des Schweizerischen Olympischen
-Verbandes (SOV) folgende Zuwendungen zu:
-1. Jährlicher Kantonsanteil aufgrund der im Kanton Basel-Stadt verkauften Teilnehmercoupons und der Bevölkerungszahl (Art. 23
-der Statuten der Sport-Toto-Gesellschaft).
-2. Periodisch zur Auszahlung gelangender Gewinnanteil aus der Gewinnausgleichsreserve der Sport-Toto-Gesellschaft.
-3. Jährlicher Kantonsanteil aus der Turn- und Sportplatzhilfe des
-Schweizerischen Olympischen Verbandes (SOV).
-§ 3.4) Aus diesen dem Kanton Basel-Stadt zufallenden Erträgnissen
-werden für besondere sportliche Zwecke ausgeschieden:
-1. Vom Kantonsanteil gemäss § 2 Ziff. 2 ein Anteil von 6% zugunsten
-der kantonalen Schützenvereine. Über diese Gelder beschliesst
-die Kommission für die Verwendung des Anteils aus dem Schützen- Toto.
-2. Die Gewinnausgleichsreserve der Sport-Toto-Gesellschaft. Sie ist
-zweckgebunden für die Finanzierung von besonderen Aufwendungen.
-3. Ein jährlicher Betrag zur Äufnung eines Reservefonds, der mindestens die Höhe eines jährlichen Kantonsanteils erreichen soll. Dieser Reservefonds soll nur beansprucht werden, wenn die Zuwendungen der Sport-Toto-Gesellschaft weniger als 50% des Durchschnitts der Zuwendungen der letzten zehn Jahre betragen.
+Verordnung über die Swisslos-Sportfonds-Kommission und die
+Verwendung der Mittel aus dem Swisslos-Sportfonds
+(Swisslos-Sportfonds-Verordnung)
+Vom 6. November 2012 (Stand 11. November 2012)
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf § 7 Abs. 4 und § 8 Abs. 3 des Sportgesetzes vom 18. Mai 2011 1),
+beschliesst:
+
+I. Gegenstand
+§ 1
+Diese Verordnung regelt die Verwendung der Mittel aus dem Swisslos-Sportfonds des Kantons Basel-Stadt, dessen Organisation und Verwaltung sowie die Wahl, Zusammensetzung, Kompetenzen und
+Organisation der Swisslos-Sportfonds-Kommission.
+1
+
+§ 2
+Die Mittel des Swisslos-Sportfonds bilden einen Fonds mit besonderer Zweckbindung und bestimmten Auflagen gemäss Finanzhaushaltgesetz vom 14. März 2012.
+2
+Die Mittel werden für die Förderung des Breitensports, zur Unterstützung der Tätigkeiten von Verbänden und Vereinen, für Beiträge an Sportanlagen und Sportmaterial sowie für Projekte im Leistungssport verwendet.
+1
+
+II. Äufnung, Verwendung und Verwaltung der Swisslos-Sportfonds-Mittel
+§ 3
+
+Äufnung
+
+Der Swisslos-Sportfonds wird aus den Anteilen der dem Kanton Basel-Stadt zufliessenden Gewinne
+aus den Lotterien, dem Schweizerischen Zahlenlotto sowie den Zusatzprodukten und den Sportwetten
+geäufnet.
+2
+Die Höhe des Anteils wird in einer Vereinbarung zwischen dem Justiz- und Sicherheitsdepartement
+und dem Erziehungsdepartement geregelt. Die Vereinbarung ist vom Regierungsrat zu genehmigen.
+1
+
+§ 4
+
+Verwendung
+
+Die Mittel aus dem Swisslos-Sportfonds werden für die Förderung des Breitensports, zur Unterstützung der Tätigkeiten von Verbänden und Vereinen, für Beiträge an Sportanlagen und Sportmaterial
+sowie für Projekte im Leistungssport verwendet.
+2
+Aus den Mitteln des Swisslos-Sportfonds können Beiträge ausgerichtet werden namentlich für:
+a)
+Die Erstellung, den Ausbau und die Instandsetzung von Bauten und Anlagen, die dem Sport
+dienen, soweit die Bau- und Unterhaltspflicht nicht dem Staat obliegt;
+b) Sportverbände, Sportvereine und andere Organisationen, welche die Interessen des Sports
+und der Gesundheit pflegen und fördern;
+c)
+den Kauf von Sportmaterial;
+d) Projekte im Bereich Leistungssport und
+e)
+Sportveranstaltungen, die keine gewinnorientierten Ziele verfolgen.
+1
 
 1)
 
-Titel und § 4 samt Überschrift II in der Fassung des RRB vom 28. 10. 1997
-(wirksam seit 1. 1. 1997, publiziert am 8. 11. 1997).
-Diese Wegleitung liegt beim Erziehungsdepartement zur Einsicht auf (Fussnote ist Bestandteil des Erlasses).
-3)
-§ 2 samt Fussnote 5 (früher 2) und § 3: Bezeichnungen geändert durch RRB
-vom 28. 10. 1997 (wirksam seit 1. 1. 1997, publiziert am 8. 11. 1997).
-4)
-§ 3: Siehe Fussnote 3.
-2)
+SG 371.100.
 
 1
-1. 5. 1998
 
-49
-
-561.121
-
-Lotterien / Kollekten
-
-4. Ein Spezialfonds dient der Finanzierung grösserer Bauvorhaben
-und wird mit maximal 15% der jährlich verfügbaren Mittel gespiesen.
-5. Ein Betrag zuhanden des Erziehungsdepartementes, der jeweils
-von der Baselstädtischen Sport-Toto-Kommission5) in das Budget
-eingestellt wird, zur besonderen Verwendung für sportliche
-Zwecke.
-6. Die Kosten der Baselstädtischen Sport-Toto-Kommission.
-7. Über die gemäss Abs. 1 Ziff. 2, 3 und 4 bestehenden Reservefonds
-verfügt die Baselstädtische Sport-Toto-Kommission zuhanden des
-Regierungsrates.
-II. Zuständigkeit und Aufgaben6)
-§ 4.6) Der Regierungsrat wählt auf Antrag des Erziehungsdepartementes eine paritätische Sport-Toto-Kommission von neun Mitgliedern aus der kantonalen Verwaltung und den Sportverbänden. Der
-Leiter oder die Leiterin des Ressorts Sport gehört der Kommission von
-Amtes wegen an und führt das Sekretariat. Die Amtsdauer der SportToto-Kommission fällt mit derjenigen des Regierungsrates zusammen.
-Der Vorsteher oder die Vorsteherin des Erziehungsdepartementes ist
-von Amtes wegen Präsident oder Präsidentin der Sport-Toto-Kommission.
-§ 4a.7) Die Kommission erfüllt folgende Aufgaben:
-1. Erlass der Wegleitung zur Einreichung von Gesuchen aus den
-Sport-Toto-Mitteln des Kantons Basel-Stadt.
-2. Prüfung der Gesuche und Zusicherung der Beiträge.
-3. Kontrolle der Abrechnungen über Sportanlagen und -bauten.
-4. Berichterstattung und Antragsstellung an das Erziehungsdepartement zuhanden des Regierungsrates.
-III. Verteilung
-§ 5. Unter Berücksichtigung der in § 3 genannten Ausscheidungen
-werden aus den zur Verfügung stehenden Geldern namentlich gewährt:
-1. Beiträge an die Erstellung, den Ausbau und den Unterhalt von
-Bauten und Anlagen, die dem Sport dienen, soweit die Bau- und
-Unterhaltspflicht nicht dem Staate obliegt.
-2. Beiträge an kantonale Sportverbände, Sportgemeinschaften und
-andere Organisationen, die im Interesse der Volksgesundheit den
-Sport pflegen und fördern.
-
-5)
-
-Früher: Sportkommission (Fussnote ist Bestandteil des Erlasses).
-§ 4 samt Überschrift II: Siehe Fussnote 1.
-7)
-§ 4a eingefügt durch RRB vom 28. 10. 1997 (wirksam seit 1. 1. 1997, publiziert
-am 8. 11. 1997).
-6)
-
-2
-
-Sport-Toto-Wettbewerbe: V
+Swisslos-Sportfonds: Verordnung
 
 561.121
 
-§ 6. Die Verwendung der Gelder für die Sanierung von Verbandsund Vereinsfinanzen, die Unterstützung von Erwerbsgesellschaften
-zum Betrieb sportlicher Unternehmen sowie Miet- und Reisekosten
-für den Trainings- und Wettkampfbetrieb ist nicht gestattet.
-IV. Subventionsberechtigte Ausgaben
-§ 7. Es werden Subventionen ausgerichtet für:
-a) Investitionen (§ 5 Ziff. 1)
-1. Sportanlagen und -einrichtungen.
-2. Maschinen und Unterhaltsgeräte.
-3. Sportmaterial.
-4. Sportboote und Segelflugzeuge.
-5. Technisches Spezialmaterial.
-6. Beleuchtungsanlagen.
-7. Club- und Vereinshäuser.
-b) Betriebsbeiträge (§ 5 Ziff. 2)
-1. Allgemeine Materialsubvention (Vereinspauschale und Kopfquote).
-2. Beiträge an Sportkurse und Sportlager von Turn- und Sportverbänden, Sportgemeinschaften und anderen Organisationen, sofern sie nicht unter Einbezug von Jugend und Sport durchgeführt werden können.
-V. Verfahren
-§ 8.8) Gesuche um Beiträge jeder Art sind gemäss Wegleitung durch
-die Verbände oder Sportgemeinschaften, bei Sportanlagen durch
-deren Besitzer bzw. Pächter jeweils bis spätestens 30. September einzureichen. Auf Gesuche, die nach diesem Datum eintreffen, wird nicht
-eingetreten.
+§ 5
+Die Mittel sind in der Regel bestimmt zur Verwendung im Kanton Basel-Stadt oder für einen in en gem Bezug zum Kanton Basel-Stadt stehenden sportlichen Zweck.
 2
-Die Gesuche samt Beilagen (Verwendungszweck, Bedürfnisnachweis und Kosten) sind auf offiziellem Formular an das Sekretariat der
-Baselstädtischen Sport-Toto-Kommission zu richten.
+Die Mittel können in Absprache mit anderen Kantonen auch für Projekte mit regionaler und/oder na tionaler Bedeutung eingesetzt werden. Eine namhafte Beteiligung des jeweiligen Standortkantons wird
+vorausgesetzt.
+1
+
+§ 6
+1
+
+Auf Beiträge aus dem Swisslos-Fonds besteht kein Rechtsanspruch.
+
+§ 7
+
+Organisation und Verwaltung
+
+Organe des Swisslos-Sportfonds sind die Swisslos-Sportfonds-Kommission und die Geschäftsstelle.
+Die Leiterin oder der Leiter der Abteilung Sport des Erziehungsdepartements ist für die Verwaltung
+des Swisslos-Sportfonds verantwortlich. Sie oder er leitet die Geschäftsstelle und wird bei Bedarf
+durch Mitarbeitende der Abteilung Sport unterstützt.
 3
-Die Gesuchstellenden haben der Baselstädtischen Sport-Toto-Kommission, auf besonderes Verlangen hin, Auskunft über die finanzielle
-Lage ihrer Organisation zu erteilen.
+Die Rechnung des Swisslos-Sportfonds wird von der kantonalen Finanzkontrolle überprüft.
+1
+2
+
+§ 8
+1
+
+Aus den Swisslos-Sportfonds-Mitteln werden jährlich ausgeschieden:
+a)
+Ein Beitrag an den Reservefonds, solange bis dieser mindestens die Höhe eines durchschnittlichen Jahresaufwands erreicht, und
+b) ein Betrag, der von der Vorsteherin oder vom Versteher des Erziehungsdepartements für besondere sportliche Zwecke verwendet werden kann.
+
+Der Beitrag an den Reservefonds und der Betrag für besondere sportliche Zwecke werden jährlich
+von der Swisslos-Sportfonds-Kommission in das Budget eingestellt.
+2
+
+III. Wahl, Zusammensetzung, Organistion und Kompetenzen der Swisslos-SportfondsKommission
+§ 9
+Die Swisslos-Sportfonds-Kommission besteht aus acht Mitgliedern und der Präsidentin oder dem
+Präsidenten.
+2
+Der Regierungsrat wählt auf Antrag des Erziehungsdepartements sechs Mitglieder in die SwisslosSportfonds-Kommission, davon vier aus Kreisen der Sportverbände und zwei aus der Verwaltung des
+Kantons oder der Gemeinden.
+3
+Die Leiterin oder der Leiter der Abteilung Sport des Erziehungsdepartements und die Verwalterin
+oder der Verwalter des Swisslos-Fonds gehören der Kommission von Amtes wegen an.
 4
-Beiträge werden grundsätzlich nur für Arbeiten und Anschaffungen
-bewilligt, die noch nicht ausgeführt sind. Einer nachträglichen Subventionierung von bereits ausgeführten Arbeiten und Anschaffungen
-kann nur stattgegeben werden, wenn die vorzeitige Ausführung oder
-Anschaffung durch aussergewöhnliche Umstände bedingt wurde und
-zudem vor der Ausführung eine provisorische Bewilligung des Kommissionspräsidenten vorlag.
-
-8)
-
-§ 8: Abs. 3 in der Fassung des RRB vom 28. 10. 1997 (wirksam seit 1. 1. 1997, publiziert am 8. 11. 1997; in Abs. 2 durch denselben RRB Bezeichnung geändert.
-
-3
-1. 5. 1998
-
-49
-
-561.121
-
-Lotterien / Kollekten
-
-Die Baselstädtische Sport-Toto-Kommission9) hat das Recht, die
-Durchführung aller subventionierten Sportplatzbauten, Kurse usw. zu
-kontrollieren. Dieses Recht kann an einzelne Mitglieder der Kommission delegiert werden.
+Die Vorsteherin oder der Vorsteher des Erziehungsdepartements präsidiert die Swisslos-SportfondsKommission.
 5
+Es gilt die Amtsdauer der regierungsrätlichen Kommissionen.
+1
 
-VI. Abrechnungen
-§ 9. Die Empfänger haben über die zugeteilten Subventionen der
-Baselstädtischen Sport-Toto-Kommission10) jährlich bis spätestens
-31. Dezember die Abrechnung einzureichen. Der Abrechnung sind die
-quittierten Originalabrechnungen oder die Auszahlungslisten der
-Kurse beizulegen. Die Originalbelege werden nach erfolgter Kontrolle
-zurückerstattet.
+§ 10
+1
+
+Die Swisslos-Sportfonds-Kommission hat folgende Kompetenzen und Aufgaben:
+a)
+Sie erstellt das Jahresbudget; das Jahresbudget ist dem Erziehungsdepartement zur Vorlage
+an und zur Genehmigung durch den Regierungsrat bis am 1. Dezember des Vorjahrs vorzulegen;
+b) sie erstellt die Jahresrechung und die Bilanz; Jahresrechnung, Bilanz und Jahresrechnung sind
+dem Erziehungsdepartement zur Vorlage an und zur Genehmigung durch den Regierungsrat
+bis am 31. Juni des Folgejahrs vorzulegen;
 2
-Auf Gesuch hin kann die in § 9 Ziff. 1 genannte Abrechnungsfrist ausnahmsweise verlängert werden.
+
+Swisslos-Sportfonds: Verordnung
+
+c)
+d)
+e)
+f)
+
+g)
+h)
+i)
+
+561.121
+
+sie prüft die an den Swisslos-Sportfonds gerichteten Gesuche;
+sie entscheidet über Beiträge im Rahmen des bewilligten Budgets;
+sie beantragt dem Erziehungsdepartement zur Vorlage an und zur Genehmigung durch den
+Regierungsrat Beiträge ausserhalb des bewilligten Budgets;
+sie kann bei Bedarf Arbeitsgruppen einsetzen, Fachpersonen mit der Vorprüfung von Gesuchen und der Kontrolle über die Verwendung der Beiträge beauftragen oder den Sportbeirat
+in geeigneter Weise einbeziehen;
+sie erlässt eine Wegleitung zur Einreichung von Gesuchen;
+sie veröffentlicht nach Genehmigung des Jahresberichts die ausgeschütteten Beiträge in geeigneter Form und
+sie kontrolliert die gesuchskonforme Verwendung der Beiträge, namentlich die Abrechnungen über unterstützte Vorhaben und ausgerichtete Beiträge.
+
+IV. Beitragsgesuch, Abrechnung und gesuchskonforme Verwendung der Beiträge
+§ 11
+Gesuche um Beiträge sind rechtzeitig und schriftlich bei der Swisslos-Sportfonds-Kommission einzureichen.
+2
+Einzelheiten über die Form und den Inhalt der Gesuche werden in einer Wegleitung geregelt.
+1
+
+§ 12
+Über die zugesprochenen Beiträge ist in der Regel innerhalb eines Jahres nach Bewilligung des Beitrags eine detaillierte Abrechnung einzureichen.
+2
+Die Auszahlung von Beiträgen kann gestaffelt oder an Bedingungen geknüpft werden.
+1
+
+§ 13
+Wer Beiträge zugesprochen erhält, ist verpflichtet, diese gesuchskonform zu verwenden.
+Bei einer nicht gesuchskonformen Verwendung der Beiträge werden die Beitragszahlungen eingestellt und bereits ausgerichtete Beiträge werden ganz oder teilweise zurückgefordert.
 3
-Über Subventionsbeiträge, die nicht fristgerecht abgerechnet sind,
-wird anderweitig verfügt.
-4
-Über die den Verbänden bzw. Vereinen zugewiesenen Beiträge erstattet die Baselstädtische Sport-Toto-Kommission10) dem Regierungsrat jeweils per 31. Dezember Bericht und Rechnung.
-5
-Die Rechnung wird im Auftrage des Erziehungsdepartementes von
-zwei jährlich wechselnden Vertretern der Basler Turn- und Sportverbände geprüft.
-VII. Schlussbestimmungen
-§ 10. Durch diese Richtlinien wird das Reglement betreffend die Verwendung des dem Kanton Basel-Stadt zufallenden Gewinnanteils aus
-den Sport-Toto-Wettbewerben vom 6. Februar 1967 aufgehoben.
+Zugesprochene Beiträge werden nach Ablauf von zwei Jahren seit der Beitragssprechung nicht mehr
+ausbezahlt, falls das Projekt innert dieser Frist nicht verwirklicht worden ist.
+1
 2
-Diese Richtlinien sind zu publizieren; sie werden rückwirkend auf
-den 1. Januar 1987 wirksam.11)
 
-9)
+V. Übergangsbestimmung
+§ 14
+Die bisherigen Mitglieder der Sport-Toto-Kommission übernehmen als Mitglieder der SwisslosSportfonds-Kommission die Aufgaben bis zum Ablauf der Amtsperiode.
+1
 
-§§ 8 Abs. 5 und 9 Abs. 1 und 4: Bezeichnung redaktionell berichtigt.
-§ 9 Abs. 1 und 4: Siehe Fussnote 9.
-11)
-Publiziert am 17. 1. 1987.
-10)
+VI. Schlussbestimmung
 
-4
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 2) Auf den gleichen Zeitpunkt wird die
+Verordnung betreffend die Verwendung des dem Kanton Basel-Stadt zufallenden Gewinnanteils aus
+den Sport-Toto-Wettbewerben vom 12. Januar 1987 aufgehoben.
+
+2)
+
+Wirksam seit 11. 11. 2012.
+
+3
