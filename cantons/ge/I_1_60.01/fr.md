@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/177635/fr"
+version: "2012-11-12"
+source: "https://www.lexfind.ch/tolv/177636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -46,10 +46,10 @@ Art. 5A (11)
 La Fondation pour le tourisme est autorisée à constituer une réserve, d'un montant maximum de 300 000 F, destinée à soutenir financièrement des congrès, événements, manifestations
 à caractère international contribuant au rayonnement de Genève.
 
-Chapitre II Office du tourisme
-Art. 6 (11) Genève Tourisme & Bureau des congrès (13)
-1 Genève Tourisme & Bureau des congrès (13) communique à la Fondation au plus tard le 30 juin ses comptes et son rapport d'activité, et au plus tard le 31 octobre son budget dûment
-motivé pour l'année suivante.
+Chapitre II Genève tourisme & Congrès(15)
+Art. 6 (11) Genève Tourisme & Congrès (15)
+1 Genève Tourisme & Congrès (15) communique à la Fondation au plus tard le 30 juin ses comptes et son rapport d'activité, et au plus tard le 31 octobre son budget dûment motivé
+pour l'année suivante.
 2 Le conseil de fondation arrête sur la base de ces documents le montant des fonds nécessaires au fonctionnement de l'association, et lui transfère ce montant conformément aux
 principes retenus à l'article 33 de la loi.
 
@@ -575,6 +575,8 @@ a. : 2, chap. II du titre IV, chap. III du titre IV, 13, 14, 15, 16, 17, 18, 19,
 31.08.2010
 14. n.t. : 10/1
 27.07.2011
+15. n.t. : rectification selon 7C/1, B 2 05 (chap. II du titre II, 6 (note), 6/1)
+12.11.2012
 
 18.06.1994
 
@@ -594,3 +596,4 @@ Modifications :
 18.05.2010
 31.08.2010
 01.01.2012
+12.11.2012
