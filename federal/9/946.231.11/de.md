@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2012-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20120205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20120205-de-pdf-a.pdf"
+version: "2012-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20121112/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20121112-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ mit Rohdiamanten
 946.231.11
 
 (Diamantenverordnung)
-vom 29. November 2002 (Stand am 5. Februar 2012)
+vom 29. November 2002 (Stand am 12. November 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021,
@@ -62,10 +62,6 @@ a.
 
 der Sendung das Zertifikat eines Teilnehmers beiliegt;
 
-b.
-
-die Rohdiamanten sich in Behältnissen befinden, die gegen Eingriffe geschützt sowie versiegelt sind; und
-
 AS 2002 4357
 1
 SR 946.231
@@ -80,9 +76,14 @@ SR 632.10 Anhang
 1
 
 946.231.11
-c.
 
 Aussenhandel
+
+b.
+
+die Rohdiamanten sich in Behältnissen befinden, die gegen Eingriffe geschützt sowie versiegelt sind; und
+
+c.
 
 klar ersichtlich ist, dass das Zertifikat zur Sendung gehört.
 
@@ -262,6 +263,7 @@ Indien
 Indonesien
 Israel
 Japan
+Kamerun
 Kanada
 Kroatien
 Laos
@@ -306,8 +308,8 @@ gemäss Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260), 22. Sept. 2003
 (AS 2004 3449), 15. Aug. 2005 (AS 2005 4389), 28. Sept. 2005 (AS 2005 4699),
 28. Nov. 2006 (AS 2006 4865), 19. Febr. 2007 (AS 2007 509), 24. Mai 2007
 (AS 2007 2423), 28. Aug. 2007 (AS 2007 4155), 11. Dez. 2007 (AS 2007 6877),
-27. Jan. 2009 (AS 2009 489) und 30. Jan. 2012, in Kraft seit 5. Febr. 2012
-(AS 2012 613).
+27. Jan. 2009 (AS 2009 489), 30. Jan. 2012 (AS 2012 613) und 26. Okt. 2012, in Kraft
+seit 12. Nov. 2012 (AS 2012 5835).
 
 5
 
