@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 25.01"
 title: "Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée"
 lang: "fr"
-version: "2012-06-13"
-source: "https://www.lexfind.ch/tolv/170673/fr"
+version: "2012-11-14"
+source: "https://www.lexfind.ch/tolv/170674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30970"
 format: "pdf"
 ---
@@ -34,11 +34,12 @@ Département chargé de la sécurité civile
 2 Le département chargé de la sécurité civile, soit pour lui le service de la sécurité civile, est compétent pour la gestion des arrondissements et les travaux de ramonage.
 Département chargé de l'environnement
 
-3 Le département chargé de l'environnement, soit pour lui le service de protection de l'air, est compétent pour les contrôles spécifiques des émanations de fumée.
+3 Le département chargé de l'environnement, soit pour lui le service de l’air, du bruit et des rayonnements non ionisants (20), est compétent pour les contrôles spécifiques des
+émanations de fumée.
 Art. 2 Commission consultative
 1 Sont membres de la commission consultative :
 a) le directeur du service de la sécurité civile (15);
-b) le directeur du service de protection de l’air (14);
+b) le directeur du service de l’air, du bruit et des rayonnements non ionisants (20);
 c) le chef du service de l’énergie de la Ville de Genève;
 d) le président de l’Association des maîtres ramoneurs du canton de Genève;
 e) le président de la commission technique de l’Association des maîtres ramoneurs du canton de Genève;
@@ -92,8 +93,8 @@ a) procéder aux ramonages obligatoires;
 b) procéder aux contrôles spécifiques;
 c) vérifier les cheminées et les chaufferies avant leur mise en service;
 d) tenir l’inventaire des installations de chauffage de l’arrondissement quant à leur nombre et à leurs caractéristiques principales;
-e) donner suite à toute requête d’un intéressé ou d’un service public; (19)
 
+e) donner suite à toute requête d’un intéressé ou d’un service public; (19)
 f) annoncer son passage aux intéressés 48 heures à l’avance au moins; (19)
 g) inscrire au fur et à mesure, dans un carnet à souche, les travaux effectués en précisant leur nature, leur date et le prix détaillé et remettre le bulletin détachable aux
 intéressés;(19)
@@ -287,8 +288,8 @@ Art. 29 Brûlage de cheminée
 Autorisation
 
 2 L'autorisation doit être demandée au département chargé de la sécurité civile au moins 48 heures avant l'exécution des travaux. (19)
-3 Elle est délivrée contre un émolument administratif de 15 F.
 
+3 Elle est délivrée contre un émolument administratif de 15 F.
 4 Elle est établie en 3 exemplaires, à charge par le requérant d’en transmettre 1 exemplaire au service du feu, 1 au poste de gendarmerie du quartier ou de la commune, au plus tard 24
 heures avant le brûlage.
 Mesures de précaution
@@ -362,14 +363,12 @@ par conduit supplémentaire
 16,20 F
 
 2° Cheminée pour installations ménagères de production de chaleur d’une puissance calorifique supérieure à 70 kW par chaudière
-
 supplément par étage
 2.1°
 
 la pièce
 
 18,20 F
-
 2,30 F
 
 conduit d’évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux, installation d’une puissance calorifique supérieure à
@@ -385,20 +384,21 @@ par conduit supplémentaire
 
 3° Cheminée collective
 supplément par étage
+Les sous-sols et les combles comptent pour un étage à partir de 3 m de longueur de cheminée
+4° Cheminée de salon
 
 31,70 F
 2,30 F
 
-Les sous-sols et les combles comptent pour un étage à partir de 3 m de longueur de cheminée
-4° Cheminée de salon
 4.1°
+
+4.2°
 
 cheminée de salon sans récupérateur de chaleur, ramonage effectué avec celui de l’installation de chauffage
 
 35 F
 
 ramonage effectué seul
-4.2°
 
 52 F
 
@@ -707,6 +707,10 @@ R d’application de la loi sur le ramonage et les contrôles spécifiques des �
 15.05.2012
 13.06.2012
 
+07.11.2012
+
+14.11.2012
+
 Modifications :
 1. n. : 13A; n.t. : 58/d 24°
 2. n. : 58A; n.t. : 58/4°, 58/d 20°
@@ -736,3 +740,4 @@ a. : paragraphe 2 de la section 2 du chap. IV, 19, 20
 18. n.t. : rectification selon 7C/1, B 2 05 (30C/2)
 19. n.t. : 1, 3, 4, 5/1, 6/1, 7/2, 7/3, 8/2, 9/1, 10/i, 10/k, 11/1, 11/3, 12/2, 13/3, 14, 15, 24/1, 24/2, 26/1, 26/2, 29/1, 29/2, 30, 30A, 30B, 30C, 55, 56/2;
 a. : 10/e (d. : 10/f-m >> 10/e-l)
+20. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 1/3, 2/1b
