@@ -1,17 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "K 1 70.21"
-title: "Règlement sur les émoluments du service de protection contre le bruit et les rayonnements non ionisants"
+title: "Règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de protection contre le bruit, les vibrations et les rayonnements non ionisants"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179051/fr"
+version: "2012-11-14"
+source: "https://www.lexfind.ch/tolv/179052/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31761"
 format: "pdf"
 ---
 
 Règlement sur les émoluments du service de
-protection contre le bruit et les rayonnements
-non ionisants(1)
+l'air, du bruit et des rayonnements non ionisants
+en matière de protection contre le bruit, les
+vibrations et les rayonnements non ionisants(3)
 (REmBruit)
 
 K 1 70.21
@@ -20,16 +21,16 @@ Tableau historique
 du 23 mai 2007
 (Entrée en vigueur : 31 mai 2007)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 2 et 48 de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983;
 vu les articles 1, alinéa 2, 2 et 3 du règlement sur les émoluments de l’administration cantonale, du 15 septembre 1975;
-vu l’article 20 du règlement cantonal sur la protection contre le bruit et les vibrations, du 12 février 2003,
+vu l’article 20 du règlement sur la protection contre le bruit et les vibrations, du 12 février 2003,
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Champ d’application
-Le présent règlement régit les émoluments relatifs aux prestations du service de protection contre le bruit et les rayonnements non ionisants (1) (ci‑après : service) concernant les
-immissions sonores, les vibrations et les rayonnements non ionisants.
+Le présent règlement régit les émoluments relatifs aux prestations du service de l’air, du bruit et des rayonnements non ionisants (3) (ci-après : service) concernant les immissions
+sonores, les vibrations et les rayonnements non ionisants.
 Art. 2 Compétence
 Le service perçoit les émoluments fixés par le présent règlement.
 Art. 3 Définitions
@@ -99,8 +100,8 @@ Art. 15 Recours
 2 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables.
 
 Chapitre IV Dispositions finales et transitoires
-Art. 16 Clause abrogatoire
 
+Art. 16 Clause abrogatoire
 Le règlement fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal, du 30 mars 1994, est abrogé.
 Art. 17 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
@@ -111,11 +112,14 @@ Intitulé
 
 K 1 70.21
 
-R sur les émoluments du service de protection contre le bruit et les rayonnements non ionisants
+R sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de
+protection contre le bruit, les vibrations et les rayonnements non ionisants
 
-Date d'adoption
+Date
+d'adoption
 
-Entrée en vigueur
+Entrée en
+vigueur
 
 23.05.2007
 
@@ -123,10 +127,14 @@ Entrée en vigueur
 
 11.11.2008
 01.01.2011
+07.11.2012
 
 11.11.2008
 01.01.2011
+14.11.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1)
 2. n.t. : rectification selon 7C/1, B 2 05 (15/1)
+3. n.t. : intitulé du règlement;
+Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service de l’air, du bruit et des rayonnements non ionisants » : 1
