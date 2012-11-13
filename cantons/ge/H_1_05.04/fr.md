@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.04"
 title: "Règlement relatif à la restriction temporaire de la circulation motorisée en cas de pollution de l’air"
 lang: "fr"
-version: "2011-07-07"
-source: "https://www.lexfind.ch/tolv/173720/fr"
+version: "2012-11-14"
+source: "https://www.lexfind.ch/tolv/173721/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31269"
 format: "pdf"
 ---
@@ -41,13 +41,14 @@ arrête :
 Art. 1 Cas d’application
 1 Le présent règlement institue une réglementation exceptionnelle du trafic que le Conseil d’Etat rend applicable par arrêté lorsque :
 a) la concentration de dioxyde d’azote excède 120 microgrammes par mètre cube, en moyenne par 24 heures, depuis 1 jour à l’une ou l’autre des stations de mesure de la
-pollution de l’air du service de protection de l'air(4) situées dans l’agglomération urbaine;
-b) ou la concentration d'ozone excède 240 microgrammes par mètre cube en moyenne horaire à l'une ou l'autre des stations de mesures de la pollution de l'air du service de
-protection de l'air (4) (sauf la station de Jussy) pendant 3 heures consécutives;
+pollution de l’air du service de l’air, du bruit et des rayonnements non ionisants(6) situées dans l’agglomération urbaine;
+b) ou la concentration d'ozone excède 240 microgrammes par mètre cube en moyenne horaire à l'une ou l'autre des stations de mesures de la pollution de l'air du service de l’air,
+du bruit et des rayonnements non ionisants(6) (sauf la station de Jussy) pendant 3 heures consécutives;
 c) ou la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) excède 150 microgrammes par mètre cube, en
-moyenne par 24 heures, depuis 1 jour, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de protection de l'air(4) située dans l'agglomération urbaine; (3)
+moyenne par 24 heures, depuis 1 jour, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de l’air, du bruit et des rayonnements non ionisants(6) située
+dans l'agglomération urbaine; (3)
 d) et lorsque les conditions météorologiques et de circulation sont de nature à entraîner la persistance de cette situation. (2)
-2 Cette réglementation ne peut rester en vigueur plus de six jours consécutifs.
+2 Cette réglementation ne peut rester en vigueur plus de 6 jours consécutifs.
 Art. 2 Restriction de circulation
 1 Sur tout le territoire du canton, de 6 h à 21 h, la circulation est interdite les jours pairs pour les véhicules à moteur (voitures automobiles, motocycles et cyclomoteurs) dont le numéro
 de plaque de contrôle est un nombre impair, les jours impairs pour les véhicules à moteur dont le numéro de la plaque de contrôle est un nombre pair. Cette restriction s’applique à tous
@@ -85,13 +86,13 @@ RSG
 
 Intitulé
 
-H 1 05.04
-
-R relatif à la restriction temporaire de la circulation motorisée en cas de pollution de l’air
-
 Date d'adoption
 
 Entrée en vigueur
+
+H 1 05.04
+
+R relatif à la restriction temporaire de la circulation motorisée en cas de pollution de l’air
 
 09.02.1989
 
@@ -102,12 +103,14 @@ Entrée en vigueur
 08.02.2006
 11.11.2008
 29.06.2011
+07.11.2012
 
 15.11.1989
 29.04.2004
 16.02.2006
 11.11.2008
 07.07.2011
+14.11.2012
 
 Modifications :
 1. n. : 2/1 phr. 3; n.t. : 3/b, 3/d, 3/f, 6/2
@@ -115,3 +118,4 @@ Modifications :
 3. n. : (d. : 3°-8°cons. >> 4°-9°cons.) 3°cons., ( d. : 1/1c >> 1/1d) 1/1c
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1a, 1/1b, 1/1c)
 5. a. : 9°cons.
+6. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 1/1a, 1/1b, 1/1c
