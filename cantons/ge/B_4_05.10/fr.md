@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2012-08-29"
-source: "https://www.lexfind.ch/tolv/169778/fr"
+version: "2012-11-14"
+source: "https://www.lexfind.ch/tolv/169779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -289,8 +289,8 @@ d) la direction générale du génie civil, qui comprend :
 e) la direction générale de l’environnement, qui comprend :
 1° le service d'étude de l'impact sur l'environnement,
 2° le service de géologie, sols et déchets,
-3° le service de protection de l'air,
-4° le service de protection contre le bruit et les rayonnements non ionisants,
+3° le service de l'air, du bruit et des rayonnements non ionisants, (19)
+4° le service de management environnemental, (19)
 5° le service de l'environnement des entreprises,
 6° le service de toxicologie de l'environnement bâti;
 f) la direction générale de l'eau, qui comprend :
@@ -309,8 +309,8 @@ h) la direction générale de l'agriculture, qui comprend :
 a) les Transports publics genevois (TPG);
 b) la Fondation des parkings (FP);
 c) l'office de promotion des produits agricoles de Genève (OPAGE);
-d) la Fondation pour les zones agricoles spéciales. (16)
 
+d) la Fondation pour les zones agricoles spéciales. (16)
 Art. 8 Solidarité et emploi (DSE)
 1 Le département de la solidarité et de l'emploi comprend :
 a) le secrétariat général, qui comprend :
@@ -446,9 +446,11 @@ Entrée en vigueur
 
 21.08.2012
 21.08.2012
+07.11.2012
 
 29.08.2012
 29.08.2012
+14.11.2012
 
 Modifications :
 1. n.t. : 2/1a 1°;
@@ -474,3 +476,4 @@ n.t. : 1, 3/3, 4/1e, 5 (note), 5/1 phr. 1, 5/1g, 6 (note), 6/1 phr. 1, 6/1d, 6/3
 a. : 3/2c, 6/1f, 6/1g, 6/1h
 17. n.t. : 5/1e
 18. n.t. : 6/1d
+19. n.t. : 7/1e 3°, 7/1e 4°
