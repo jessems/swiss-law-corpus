@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178032/fr"
+version: "2012-11-14"
+source: "https://www.lexfind.ch/tolv/178033/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -413,7 +413,7 @@ l'immeuble.
 2 La couverture de 30% au minimum des besoins de chaleur admissibles pour l'eau chaude sanitaire par d'autres énergies renouvelables au sens de l'alinéa 1 peut justifier une
 exception à l'obligation de la pose de capteurs solaires, notamment lorsque les conditions cumulatives suivantes sont respectées :
 a) l'énergie renouvelable est tirée de la biomasse ou des déchets de biomasse et alimente un générateur de chaleur situé dans le bâtiment;
-b) le préavis du service de protection de l'air est favorable;
+b) le préavis du service de l’air, du bruit et des rayonnements non ionisants (24) est favorable;
 c) des mesures constructives et techniques, telles que la réservation d'une gaine technique reliant toiture et chaufferie et la réservation d'espaces en toiture et en chaufferie, sont
 prises pour permettre l'intégration ultérieure de capteurs solaires thermiques au système de production d'eau chaude sanitaire.
 3 La couverture de 30% au minimum des besoins de chaleur admissibles pour l'eau chaude sanitaire par d'autres énergies renouvelables au sens de l'alinéa 1 peut justifier une
@@ -435,7 +435,7 @@ orientée ou ombragée, de locaux inoccupés pendant l'été ou de faible besoin
 5 La couverture de 30% au minimum des besoins de chaleur admissibles pour l'eau chaude sanitaire par d'autres énergies renouvelables au sens de l'alinéa 4 peut justifier une
 exception à l'obligation de la pose de capteurs solaires, notamment lorsque les conditions cumulatives suivantes sont respectées :
 a) l'énergie renouvelable est tirée de la biomasse ou des déchets de biomasse et elle alimente un générateur de chaleur situé dans le bâtiment;
-b) le préavis du service de protection de l'air est favorable.
+b) le préavis du service de l’air, du bruit et des rayonnements non ionisants (24) est favorable.
 6 La couverture de 30% au minimum des besoins de chaleur admissibles pour l'eau chaude sanitaire par d'autres énergies renouvelables au sens de l'alinéa 4 peut justifier une
 exception à l'obligation de la pose de capteurs solaires, notamment lorsque les conditions cumulatives suivantes sont respectées :
 a) l'énergie renouvelable est tirée de la chaleur ambiante;
@@ -537,7 +537,7 @@ bâtiment qui répond aux prescriptions en vigueur relatives à son isolation th
 b) les installations fixes de chauffage électrique à résistance à vocation militaire ou destinées à la sécurité des personnes (abris de protection civile).
 Art. 13F(19) Installations productrices d'électricité
 1 La mise en place, le renouvellement ou la transformation d'installations productrices d'électricité alimentées en combustibles est soumise à autorisation délivrée par le département,
-sur préavis du service de protection de l'air :
+sur préavis du service de l’air, du bruit et des rayonnements non ionisants (24) :
 a) dès une puissance électrique de 300 kW;
 b) dès une puissance électrique de 30 kW pour les combustibles d'origine renouvelable visés par le Plan de mesures OPair.
 2 Sont réservées les dispositions d'autres règlements, notamment du règlement sur la protection de l'air, du 22 février 2012 (21), et du règlement d'application de la loi sur le ramonage
@@ -561,8 +561,8 @@ d) le requérant s'engage à ce que l'installation respecte toutes les prescript
 e) l'eau de refroidissement est valorisée à sa sortie si l'installation est alimentée par le réseau d'eau potable.
 3 Les installations de climatisation de confort d'une puissance frigorifique supérieure à 20 kW font l'objet d'un suivi annuel de leur consommation d'énergie. Il en va de même pour
 plusieurs installations de climatisation de confort utilisées par un même preneur de froid et situées dans un même bâtiment dont la puissance frigorifique cumulée est supérieure à
-20 kW. Les installations de climatisation de confort d'une puissance frigorifique supérieure à 100 kW font l'objet d'un suivi journalier de la puissance énergétique maximale mise en
 
+20 kW. Les installations de climatisation de confort d'une puissance frigorifique supérieure à 100 kW font l'objet d'un suivi journalier de la puissance énergétique maximale mise en
 œuvre.
 4 Les données découlant des suivis de consommation d'énergie sont tenues à la disposition du département.
 5 Les rejets de chaleur des installations de climatisation sont valorisés. Des dérogations sont possibles sur la base d'un justificatif de disproportion économique et/ou de non faisabilité
@@ -590,7 +590,7 @@ au maximum les besoins en énergie, notamment en évitant la multiplication des 
 et les contrôles spécifiques des émanations de fumée, du 24 mars 1982.
 Art. 13J (19) Installations productrices de chaleur alimentées en combustibles d'origine renouvelable
 1 La mise en place, le renouvellement ou la transformation d'installations productrices de chaleur alimentées en combustibles d'origine renouvelable est soumise à autorisation délivrée
-par le département, sur préavis du service de protection de l'air :
+par le département, sur préavis du service de l’air, du bruit et des rayonnements non ionisants(24) :
 a) dès une puissance thermique de 1 MW;
 b) dès une puissance thermique de 70 kW pour les combustibles visés par le Plan de mesures OPair.
 2 Par couverture raisonnable de la demande d'énergie au moyen de rejets de chaleur au sens de l'article 21, alinéa 4, lettre a, de la loi, on entend la présence de rejets de chaleur
@@ -650,8 +650,8 @@ Art. 14A(19) Seuils
 1 Le seuil prévu par l'article 22F, alinéa 5, de la loi est de 600 MJ/m 2 .an.
 2 Le seuil prévu par l'article 15C, alinéa 4, de la loi est de 800 MJ/m 2 .an. Il y a dépassement de ce seuil lorsque l’indice moyen de dépense de chaleur des 3 dernières années est
 supérieur à cette valeur.
-3 Il y a dépassement significatif du seuil au sens de l'article 15C, alinéa 4, de la loi lorsque cet indice est supérieur à 900 MJ/m 2 .an.
 
+3 Il y a dépassement significatif du seuil au sens de l'article 15C, alinéa 4, de la loi lorsque cet indice est supérieur à 900 MJ/m 2 .an.
 4 Lorsque les seuils des alinéas 2 ou 3 sont dépassés, le département ordonne la réalisation d'un audit énergétique aux frais du propriétaire. Ce dernier évalue la conformité du
 bâtiment et de ses installations aux prescriptions applicables en matière énergétique ainsi que les mesures d'optimisation des consommations d'énergie qui peuvent être mises en
 œuvre. Il calcule la rentabilité de chacune de ces mesures ainsi que la rentabilité de leur réalisation conjointe.
@@ -762,8 +762,8 @@ Généralités
 a) une subvention;(2)
 b) un prêt; (2)
 c) un dégrèvement fiscal; (2)
-d) une réduction ou la suppression des taxes et redevances pour l’utilisation du domaine public ou d’autres débours pour frais administratifs. (2)
 
+d) une réduction ou la suppression des taxes et redevances pour l’utilisation du domaine public ou d’autres débours pour frais administratifs. (2)
 2 L’aide financière au sens de l’alinéa 1, lettres a, b et d ne constitue pas un droit pour celui qui la sollicite. (2)
 Art. 16A(8) Subvention
 1 Une subvention peut être accordée afin de favoriser le recours aux énergies renouvelables en substitution d’agents énergétiques non renouvelables. L’installation faisant l’objet de la
@@ -847,8 +847,8 @@ les dispositions du présent chapitre.
 2 Exceptionnellement, l’émolument peut être réduit jusqu’à 50% pour des projets d’intérêt général, en particulier lorsque ceux-ci sont présentés par la Confédération, le canton ou les
 communes, ou par des établissements publics qui en dépendent, ainsi que pour les projets de constructions de logements subventionnés par les pouvoirs publics. Sont notamment
 considérés d’intérêt général les écoles, les garderies d’enfants, les lieux de culte, les cliniques, les hôpitaux, les centres sportifs et les installations techniques des services publics.
-3 Le département peut renoncer à percevoir un émolument pour le traitement de dossiers visant l’utilisation rationnelle de l’énergie et le développement des énergies renouvelables
 
+3 Le département peut renoncer à percevoir un émolument pour le traitement de dossiers visant l’utilisation rationnelle de l’énergie et le développement des énergies renouvelables
 dans des projets recevant une aide financière de l’Etat en application d’une disposition de la loi sur l’énergie ou d’une disposition assimilée.
 Art. 29A(10) Base du tarif
 1 En principe, l’émolument est proportionnel à la surface de référence énergétique de la construction ou à une puissance représentative de la requête selon le tarif prévu à l’article 29B
@@ -1000,7 +1000,6 @@ si
 80 mm
 
 N.B. : Les valeurs limites à respecter pour les diamètres situés entre deux intervalles correspondent à la moyenne des valeurs limites à respecter pour les intervalles inférieur et
-
 supérieur.
 4. Isolation des conduites enterrées
 Les valeurs limites de transmission thermique (Uc) pour les conduites enterrées, au sens de l'article 12E, alinéa 5, en fonction du diamètre nominal (DN) sont les suivantes :
@@ -1130,6 +1129,7 @@ a. : section 3 du chap. III, 13D/3, 14B/9, section 4 du chap. IV, sous-section 1
 21. n.t. : rectification selon 7C/1, B 2 05 (12I/8, 12J/10, 13F/2, 13I/7, 13J/6)
 22. n.t. : 12O
 23. n.t. : rectification selon 7C/1, B 2 05 (13L/2, 13L/4)
+24. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 12P/2b, 12P/5b, 13F/1, 13J/1
 
 06.09.1989 16.09.1989
 09.10.1990 20.10.1990
@@ -1156,3 +1156,4 @@ a. : section 3 du chap. III, 13D/3, 14B/9, section 4 du chap. IV, sous-section 1
 15.05.2012 15.05.2012
 29.08.2012 05.09.2012
 03.09.2012 03.09.2012
+07.11.2012 14.11.2012
