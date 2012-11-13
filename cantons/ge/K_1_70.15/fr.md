@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.15"
 title: "Règlement sur la protection de l'environnement des entreprises"
 lang: "fr"
-version: "2012-11-07"
-source: "https://www.lexfind.ch/tolv/179850/fr"
+version: "2012-11-14"
+source: "https://www.lexfind.ch/tolv/179852/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31868"
 format: "pdf"
 ---
@@ -103,15 +103,14 @@ Art. 9 Approbation du dossier d'aménagement dans le cadre d'une procédure d'au
 
 requérant à sa demande d'autorisation de construire définitive ou accélérée. Le formulaire d'auto-évaluation n'est pas requis dans le cadre d'une demande d'autorisation de construire
 préalable.
-2 Le département en charge des constructions requiert un préavis du service au sens de l'article 3, alinéa 3, de la loi sur les constructions et les installations diverses, du 14 avril 1988,
+2 Le département chargé des constructions requiert un préavis du service au sens de l'article 3, alinéa 3, de la loi sur les constructions et les installations diverses, du 14 avril 1988,
 avant de statuer sur la demande d'autorisation de construire.
 3 Dans le cas où le formulaire d'auto-évaluation établit que le projet a des répercussions sur l'environnement, le détenteur ou l'exploitant de l'entreprise est tenu de présenter un dossier
 d'aménagement au service. En sont exemptées les entreprises dont les projets n'ont que des répercussions marginales sur l'environnement.
 4 Le dossier d'aménagement présenté, qui comprend un descriptif technique avec des plans, fait l'objet d'un examen au regard des dispositions légales de la protection de
 l'environnement relevant de la compétence du service, notamment en matière de protection de l'air, de protection contre le bruit, de protection contre les accidents majeurs et de
 sécurité biologique.
-5 Le service sollicite tout document complémentaire nécessaire et requiert les préavis utiles, notamment des services spécialisés de la protection de l'air et de la protection contre le
-bruit et les rayonnements non ionisants.
+5 Le service sollicite tout document complémentaire nécessaire et requiert les préavis utiles, notamment du service de l'air, du bruit et des rayonnements non ionisants. (3)
 6 Il peut exiger la réalisation d'une expertise technique aux frais du requérant lorsqu'il existe de sérieux motifs de douter que l'installation projetée satisfasse aux dispositions légales de
 la protection de l'environnement.
 7 Il communique son préavis au département chargé des constructions.
@@ -140,10 +139,7 @@ a) intervention du directeur du service
 
 135 F
 
-b) intervention d'un adjoint scientifique ou d'un chef de secteur
-
-115 F
-
+b) intervention d'un adjoint scientifique ou d'un chef de secteur 115 F
 c) intervention d'un inspecteur
 
 95 F
@@ -170,10 +166,7 @@ d) pour l'examen d'un rapport succinct en matière de protection contre les acci
 
 de 600 à 1 500 F (2)
 
-e) pour l'examen d'une étude de risques en matière de protection contre les accidents majeurs, selon la complexité du dossier
-
-de 1 000 à 3 000 F (2)
-
+e) pour l'examen d'une étude de risques en matière de protection contre les accidents majeurs, selon la complexité du dossier de 1 000 à 3 000 F (2)
 f) pour l'examen d'un rapport en cas d’accident majeur, selon la complexité du dossier
 
 115 F (2)
@@ -201,8 +194,8 @@ quantité supérieure à 200 tonnes
 2 Utilisation de microorganismes en milieu confiné (laboratoire de recherche ou de diagnostic, production)
 3 Etablissement public (café, restaurant, bar, discothèque, salle de spectacle)
 4 Fumoir
-
 5 Elevage (porcins, bovins, volailles, etc.)
+
 6 Garage / carrosserie / station-service / station de lavage
 7 Travail du bois, métal, pierre
 8 Production alimentaire (boulangerie, chocolaterie, traiteur)
@@ -244,7 +237,12 @@ Entrée en vigueur
 15.05.2012
 07.11.2012
 
+07.11.2012
+
+14.11.2012
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6/b 3°)
 2. n. : (d. : 4/2-3 >> 4/3-4) 4/2, 5/3, 14/1f;
 n.t. : 4/1, 14/1d, 14/1e
+3. n.t. : 9/5
