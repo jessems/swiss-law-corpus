@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d’application de la loi sur les forêts"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/175173/fr"
+version: "2012-11-14"
+source: "https://www.lexfind.ch/tolv/175174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
@@ -144,9 +144,9 @@ Art. 25 Feux
 2 Dans tous les cas, l’initiateur du feu doit prendre toutes les précautions utiles pour en garder la maîtrise.
 3 En cas de sécheresse, la direction générale (7) peut interdire tous feux en forêt.
 4 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube
-(µg/m 3 ) en moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de protection de l'air, qu'une situation
-météorologique stable est prévue pour les 3 prochains jours et que ce seuil a été dépassé à 2 autres stations de mesure de la pollution de l'air situées sur le territoire d'au moins un
-autre canton romand, une interdiction temporaire de tous feux en plein air est prononcée par arrêté du département(10).(8)
+(µg/m 3 ) en moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de l’air, du bruit et des rayonnements non
+ionisants(11), qu'une situation météorologique stable est prévue pour les 3 prochains jours et que ce seuil a été dépassé à 2 autres stations de mesure de la pollution de l'air situées sur
+le territoire d'au moins un autre canton romand, une interdiction temporaire de tous feux en plein air est prononcée par arrêté du département (10).(8)
 Art. 26 Substances dangereuses
 La formation et les examens en vue de l’utilisation de substances dangereuses sont organisés de manière intercantonale dans les centres de formation forestière.
 
@@ -310,10 +310,12 @@ R d'application de la loi sur les forêts
 03.06.2009
 18.05.2010
 03.09.2012
+07.11.2012
 
 11.06.2009
 18.05.2010
 03.09.2012
+14.11.2012
 
 Modifications :
 1. n.t. : 40/2
@@ -327,3 +329,4 @@ Modifications :
 8. n.t. : 25/4
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 25/4)
 10. n.t. : rectification selon 7C/1, B 2 05 (1/1, 16, 25/4)
+11. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 25/4
