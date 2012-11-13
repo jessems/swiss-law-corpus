@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2012-11-07"
-source: "https://www.lexfind.ch/tolv/174192/fr"
+version: "2012-11-14"
+source: "https://www.lexfind.ch/tolv/174193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -48,9 +48,9 @@ dont l'affectation a changé après cette date.
 2 Sont des établissements publics les établissements voués à la restauration et au débit de boissons qui entrent dans les catégories mentionnées aux articles 16 et 17 de la loi sur la
 restauration, le débit de boissons et l'hébergement, du 17 décembre 1987.
 3 Les limitations des émissions, l'assainissement, les valeurs limites d'exposition et les locaux dont l'usage est sensible au bruit sont définis à l'article 2 OPB.
-Art. 4 (12) Service de protection contre le bruit et les rayonnements non ionisants
-1 Le service de protection contre le bruit et les rayonnements non ionisants (ci-après : service spécialisé) est le service spécialisé en matière de protection contre le bruit, les vibrations
-et les rayonnements non ionisants.
+Art. 4 (12) Service de l’air, du bruit et des rayonnements non ionisants (13)
+1 Le service de l’air, du bruit et des rayonnements non ionisants (13) (ci-après : service spécialisé) est le service spécialisé en matière de protection contre le bruit, les vibrations et les
+rayonnements non ionisants.
 2 Dans ce cadre, le service spécialisé a notamment pour tâches :
 a) d'élaborer le plan de mesures de protection contre le bruit en vue de son adoption par le Conseil d'Etat (art. 12 de la loi cantonale);
 b) d'élaborer les cadastres du bruit qui ne relèvent pas de la compétence des autorités fédérales;
@@ -276,6 +276,10 @@ vigueur
 03.09.2012
 07.11.2012
 
+07.11.2012
+
+14.11.2012
+
 Modifications :
 1. n. : 7/3g, (d. : 9/2 >> 9/3) 9/2; n.t. : 4/1g
 2. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 6, 12, 14, 17)
@@ -295,3 +299,5 @@ a. : 6/3f ( d. : 6/3g-i >> 6/3f-h), 7/3c ( d. : 7/3d-g >> 7/3c-f), section 1 du 
 Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service spécialisé » : 6/3a, 7/3a, 9/1, 9/2, 10/3, 15/4, 16/2, 17/2,
 17/3;
 Remplacement de « ordonnance sur la protection contre le bruit » par « OPB » : 12/1, 13, 14/1, 16/1, 16/2
+13. n.t. : Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service de l’air, du bruit et des rayonnements non
+ionisants » : 4 (note), 4/1
