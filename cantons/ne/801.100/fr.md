@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "801.100"
 title: "Règlement concernant l'exercice des professions médicales universitaires et des autres professions de la santé"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/62797/fr"
+version: "2012-11-14"
+source: "https://www.lexfind.ch/tolv/62798/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11905"
 format: "pdf"
 ---
@@ -16,11 +16,10 @@ mars
 
 Règlement
 concernant l'exercice des professions médicales
-universitaires et des autres professions de la santé1)
+universitaires et des autres professions de la santé 1)
 
 Etat au
-er
-1 janvier 2012
+14 novembre 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 52 à 73 de la loi de santé, du 6 février 19952);
@@ -62,14 +61,12 @@ o) technicien-dentiste.
 1)
 
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-o
-FO 1998 N 18
+FO 1998 No 18
 2)
 RSN 800.1
 3)
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10) et A du 14 décembre 2011 (FO 2011 N°
-er
-50) avec effet au 1 janvier 2012
+50) avec effet au 1er janvier 2012
 
 1
 
@@ -415,7 +412,7 @@ santé
 
 Art. 18a18) Conformément à l'article 74 de la loi de santé (LS), du 6 février
 1995, le département soutient financièrement, sous forme d'indemnités au
-sens de l'article 3, alinéa 1, lettre a de la loi sur les subventions (LSub), du 1er
+sens de l'article 3, alinéa 1, lettre a de la loi sur les subventions (LSub), du 1 er
 février 199919), l'organisation neuchâteloise du monde du travail santé-social
 (OrTra santé-social), en vue de promouvoir et de soutenir les professions de la
 santé.
@@ -476,9 +473,7 @@ Art. 22a21) 1L'autorisation de pratiquer dans le canton en qualité de
 chiropraticien confère à son titulaire le droit d'examiner, diagnostiquer,
 18)
 
-er
-
-Introduit par A du 20 avril 2011 (FO 2011 N° 17) avec effet rétroactif au 1 janvier 2011
+Introduit par A du 20 avril 2011 (FO 2011 N° 17) avec effet rétroactif au 1er janvier 2011
 RSN 601.8
 20)
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
@@ -700,7 +695,7 @@ s'agit de défauts importants pris en charge par le canton conformément au
 règlement transitoire d’exécution de la loi fédérale concernant l’adoption et la
 modification d’actes dans le cadre de la réforme de la péréquation financière et
 de la répartition des tâches entre la Confédération et les cantons (RPT) en
-matière de formation scolaire spéciale (REFOSCOS), du 19 décembre 200725).
+matière de formation scolaire spéciale (REFOSCOS), du 19 décembre 2007 25).
 Titre requis
 
 Art. 42 L'autorisation de pratiquer en qualité de logopédiste-orthophoniste est
@@ -769,8 +764,7 @@ RSN 410.131.6
 er
 Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 27)
-er
-Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 26)
 
 10
@@ -787,7 +781,7 @@ Conférence suisse des directrices et directeurs cantonaux de la santé.
 Disposition
 transitoire
 
-Art. 47c29) Les ostéopathes qui exercent déjà leur profession au 1er janvier
+Art. 47c29) Les ostéopathes qui exercent déjà leur profession au 1 er janvier
 2012 peuvent continuer à pratiquer sans autorisation jusqu'au 31 décembre
 2012.
 
@@ -846,8 +840,7 @@ prévention.
 er
 
 Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-er
-Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 
 11
 
@@ -960,31 +953,34 @@ accouchements auxquels elle procède à domicile.
 Section 15: Technicien-dentiste
 Activité autorisée
 
-Art. 60 1L'autorisation de pratiquer dans le canton en qualité de techniciendentiste confère à son titulaire le droit de confectionner les appareils
-d'orthodontie et de prothèse dentaire.
-2
+Art. 6030) 1L'autorisation de pratiquer dans le canton en qualité de techniciendentiste confère à son titulaire le droit de confectionner, d'adapter et de réparer
+des prothèses dentaires partielles ou totales, ainsi que des appareils
+d'orthodontie, selon les directives reçues d'un médecin-dentiste.
+2Le titulaire ne peut procéder à un travail dans la bouche du patient que sur la
 
-Le technicien-dentiste ne peut travailler en bouche que pour l'adaptation et
-l'entretien ordinaire des appareils.
+prescription d'un médecin-dentiste.
 3
 
 Les dispositions spéciales concernant les dispositifs médicaux sont en outre
 applicables.
 Titre requis
 
-Art. 61 L'autorisation de pratiquer en qualité de technicien-dentiste est
-accordée aux personnes titulaires du diplôme fédéral de maître techniciendentiste ou d'un autre titre jugé équivalent par le département.
+Art. 6131) L'autorisation de pratiquer en qualité de technicien-dentiste est
+accordée aux personnes titulaires du certificat fédéral de capacité de
+technicien-dentiste ou d'un autre titre jugé équivalent par le département.
 
 Disposition
 transitoire
 
-Art. 62 1Les autorisations de pratiquer délivrées aux techniciens-dentistes
-non titulaires du diplôme fédéral de maître technicien-dentiste restent valables
-après l'entrée en vigueur du présent règlement.
-2
+Art. 62 Abrogé32)
 
-Leurs titulaires ne peuvent toutefois procéder à un travail dans la bouche du
-patient que sur la prescription d'un médecin-dentiste.
+30)
+
+Teneur selon A du 14 novembre 2012 (FO 2012 N° 46) avec effet immédiat
+Teneur selon A du 14 novembre 2012 (FO 2012 N° 46) avec effet immédiat
+32)
+Abrogé par A du 14 novembre 2012 (FO 2012 N° 46) avec effet immédiat
+31)
 
 13
 
@@ -997,16 +993,16 @@ antérieur
 Sont abrogés dès l'entrée en vigueur du présent règlement:
 
 a) l'arrêté concernant la réclame dans les professions médicales, médicales
-auxiliaires et paramédicales, du 9 juin 196130);
+auxiliaires et paramédicales, du 9 juin 196133);
 b) l'arrêté sur le service de garde dans les professions médicales, du 17 mars
-198631);
+198634);
 c) le règlement sur l'exercice de la chiropratique et des professions médicales
-auxiliaires, du 3 septembre 195232);
+auxiliaires, du 3 septembre 195235);
 d) le règlement concernant l'exercice de la profession de sage-femme, du 23
-juin 196133);
-e) le règlement concernant les techniciens dentistes, du 21 octobre 195234);
+juin 196136);
+e) le règlement concernant les techniciens dentistes, du 21 octobre 1952 37);
 f) les articles 7 à 9 du règlement provisoire d'exécution de la loi de santé, du
-31 janvier 199635).
+31 janvier 199638).
 Entrée en vigueur
 
 Art. 64
@@ -1020,19 +1016,19 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-30)
+33)
 
 RLN III 40
 RLN XI 379
-32)
-RLN II 394
-33)
-RLN III 43
-34)
-RLN II 426
 35)
+RLN II 394
+36)
+RLN III 43
+37)
+RLN II 426
+38)
 RSN 800.100
-31)
+34)
 
 14
 
@@ -1108,7 +1104,7 @@ PREMIERE PARTIE: PROFESSIONS MEDICALES
 UNIVERSITAIRES
 Médecin ...........................................................................................
 Médecin-dentiste ..............................................................................
-Médecin-vétérinaire .........................................................................
+Médecin-vétérinaire ..........................................................................
 Pharmacien ......................................................................................
 Chiropraticien ...................................................................................
 
@@ -1263,7 +1259,7 @@ Registre des accouchements à domicile .........................................
 Section 15: Technicien-dentiste
 Activité autorisée ..............................................................................
 Titre requis .......................................................................................
-Disposition transitoire .......................................................................
+Abrogé .............................................................................................
 
 60
 61
