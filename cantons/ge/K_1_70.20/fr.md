@@ -1,16 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "K 1 70.20"
-title: "Règlement sur les émoluments du service de protection de l'air"
+title: "Règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de protection de l'air"
 lang: "fr"
-version: "2012-02-29"
-source: "https://www.lexfind.ch/tolv/179038/fr"
+version: "2012-11-14"
+source: "https://www.lexfind.ch/tolv/179039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31760"
 format: "pdf"
 ---
 
 Règlement sur les émoluments du service de
-protection de l'air(1)
+l'air, du bruit et des rayonnements non ionisants
+en matière de protection de l'air(4)
 (REmAir)
 
 K 1 70.20
@@ -27,8 +28,9 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Champ d’application
-Le présent règlement régit les émoluments relatifs aux prestations du service de protection de l’air (1) (ci-après : service), soit la mesure, l’analyse ou l’évaluation des immissions et des
-émissions de polluants atmosphériques, notamment la fumée, la suie, la poussière, les gaz, les aérosols, les vapeurs, les odeurs et les rejets thermiques.
+Le présent règlement régit les émoluments relatifs aux prestations du service de l’air, du bruit et des rayonnements non ionisants (4) (ci-après : service), soit la mesure, l’analyse ou
+l’évaluation des immissions et des émissions de polluants atmosphériques, notamment la fumée, la suie, la poussière, les gaz, les aérosols, les vapeurs, les odeurs et les rejets
+thermiques.
 Art. 2 Compétence
 Le service perçoit les émoluments fixés par le présent règlement.
 Art. 3 Définitions
@@ -55,8 +57,8 @@ a) le détenteur d’une installation stationnaire destinée au chauffage de loc
 constructions et les installations diverses, du 14 avril 1988, (ci-après : la direction) qui donnent lieu à un contrôle, à une autorisation ou à une décision d’assainissement au sens
 de l’article 3, lettres a à c;
 b) celui qui sollicite une prestation au sens de l’article 3, lettres d, e, g et h.
-2 Lorsque le contrôle consécutif à une plainte (art. 3, lettre f) révèle qu'une installation ou un chantier ne sont pas conformes aux exigences de l'ordonnance sur la protection de l'air, du
-16 décembre 1985, son détenteur ou sa direction sont tenus de s'acquitter de l'émolument.
+2 Lorsque le contrôle consécutif à une plainte (art. 3, lettre f) révèle qu'une installation ou un chantier ne sont pas conformes aux exigences de l'ordonnance fédérale sur la protection
+de l'air, du 16 décembre 1985, son détenteur ou sa direction sont tenus de s'acquitter de l'émolument.
 3 Les émoluments relatifs aux prestations énoncées à l’article 3, lettres d à g et h, sont perçus lorsque ces dernières nécessitent plus d’une heure de travail.
 Art. 7 Exceptions
 1 Le service peut renoncer à la perception de l’émolument dans le cas de contrôles, au sens de l’article 3, lettres a à c, d’installations ou de chantiers conformes.
@@ -96,9 +98,9 @@ fixés par l'article 58, chiffres 24.5 à 24.8, du règlement d'application de l
 mesure peut être perçu selon l'article 17.
 Art. 14 Emoluments pour le contrôle des émissions de chantiers
 L'émolument relatif au contrôle des émissions de chantiers est calculé selon le tarif horaire de l'article 12.
+
 Art. 15 Emoluments de décisions d’assainissement
 1 L'émolument relatif à la décision ordonnant l'assainissement d’une installation ou d'un chantier est de 115 F.
-
 2 L'application du tarif horaire de l'article 12 est cependant réservée en cas de dossiers nécessitant des investigations complémentaires ou comportant plusieurs installations sur un
 même site.
 Art 16 Emoluments divers
@@ -121,13 +123,14 @@ RSG
 
 Intitulé
 
-K 1 70.20
-
-R sur les émoluments du service de protection de l’air
-
 Date d'adoption
 
 Entrée en vigueur
+
+K 1 70.20
+
+R sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de
+protection de l'air
 
 23.05.2007
 
@@ -136,12 +139,16 @@ Entrée en vigueur
 11.11.2008
 01.01.2011
 22.02.2012
+07.11.2012
 
 11.11.2008
 01.01.2011
 29.02.2012
+14.11.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1)
 2. n.t. : rectification selon 7C/1, B 2 05 (18/1)
 3. n.t. : 3°cons., 3 phr. 1, 3/a
+4. n.t. : intitulé du règlement;
+Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 1
