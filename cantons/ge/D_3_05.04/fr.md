@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/177269/fr"
+version: "2012-11-14"
+source: "https://www.lexfind.ch/tolv/177270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -978,7 +978,6 @@ Art. 29A(228) Calcul de l’impôt et remboursement du trop perçu
 2 Le remboursement de l'impôt perçu en trop en cas de fin de détention ou de départ du détenteur hors du canton est effectué sur demande et présentation des justificatifs requis.
 
 Chapitre IIA(95) Impôt sur les cycles et véhicules assimilés
-
 Art. 29B(211)
 Les communes autorisées à délivrer les signes distinctifs avec permis pour cyclomoteurs reçoivent à titre de rétrocession une somme de 3 F prélevée sur l’impôt perçu à l’occasion de
 la délivrance du signe distinctif.
@@ -1006,7 +1005,7 @@ sécurité(229) est chargé d’établir un récapitulatif annuel des actions en
 7 Sous l’égide du département de la sécurité (229), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil d’Etat. Il est composé comme suit :
 a) 1 représentant de l’office cantonal des automobiles et de la navigation (214);
 b) 1 représentant du service de l’énergie (214);
-c) 1 représentant du service de protection de l’air (214).
+c) 1 représentant du service de l’air, du bruit et des rayonnements non ionisants (230).
 Art. 33(193) Frais de rappel
 Le supplément pour frais de rappel d’impôt s’élève à 10 F par bordereau.
 [Art. 34, 35] (193)
@@ -1634,5 +1633,7 @@ a. : 12A/1 (n° : 123, 126, 136c)
 30.05.2012 01.01.2012
 
 229. n.t. : rectification selon 7C/1, B 2 05 (30, 32/1, 32/3, 32/7, 40)
+230. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 32/7c
 
 03.09.2012 03.09.2012
+07.11.2012 14.11.2012
