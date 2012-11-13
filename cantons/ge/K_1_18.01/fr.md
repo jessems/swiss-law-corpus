@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 18.01"
 title: "Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/179296/fr"
+version: "2012-11-14"
+source: "https://www.lexfind.ch/tolv/179297/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31795"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Art. 1 Autorités compétentes
 1 Le département chargé de l'économie, soit pour lui la direction générale des affaires économiques (ci-après : la direction générale), est chargé de l'application de la loi et du présent
 règlement. La direction générale peut déléguer cette compétence au service du commerce. (2)
 2 Afin de procéder aux inspections et contrôles nécessaires, la direction générale peut requérir la collaboration de la police et des agents de la police municipale, ainsi que des agents
-publics du service de la consommation et des affaires vétérinaires, du service du commerce et du service de protection de l'air.
+publics du service de la consommation et des affaires vétérinaires, du service du commerce et du service de l’air, du bruit et des rayonnements non ionisants(3).
 3 Les autorités compétentes collaborent entre elles et se concertent pour assurer une bonne exécution de la loi.
 Art. 2 Approbation des modalités d'application des exceptions à l'interdiction de fumer
 1 L'exploitant ou le responsable des lieux décrits à l'article 4, alinéa 1, de la loi soumet au préalable et par écrit à la direction générale la demande d'approbation des modalités
@@ -78,24 +78,27 @@ RSG
 
 Intitulé
 
+Date d'adoption
+
 K 1 18.01
 
 R d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics
-
-Date d'adoption
-
-Entrée en vigueur
 
 07.10.2009
 
 31.10.2009
 
+Entrée en vigueur
+
 01.01.2011
 25.04.2012
+07.11.2012
 
 01.01.2011
 01.05.2012
+14.11.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
 2. n.t. : 1/1, 2/4
+3. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 1/2
