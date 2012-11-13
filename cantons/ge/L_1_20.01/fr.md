@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2012-11-07"
-source: "https://www.lexfind.ch/tolv/173850/fr"
+version: "2012-11-14"
+source: "https://www.lexfind.ch/tolv/173851/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
@@ -121,9 +121,9 @@ b) l'incinération de déchets agricoles, tels que les ceps de vignes ou de plan
 déchets secs naturels, pour autant qu'il s'agisse d'une quantité de moins de 3 m3 . Dans la mesure du possible, le bois naturel non contaminé est valorisé sous forme de bois de
 chauffage.
 3 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube
-(µg/m 3 ) en moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de protection de l'air, qu'une situation
-météorologique stable est prévue pour les 3 prochains jours et que ce seuil a été dépassé à 2 autres stations de mesure de la pollution de l'air situées sur le territoire d'au moins un
-autre canton romand, une interdiction temporaire de toute incinération en plein air de déchets est prononcée par arrêté du département.(21)
+(µg/m 3 ) en moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de l’air, du bruit et des rayonnements non
+ionisants(26), qu'une situation météorologique stable est prévue pour les 3 prochains jours et que ce seuil a été dépassé à 2 autres stations de mesure de la pollution de l'air situées sur
+le territoire d'au moins un autre canton romand, une interdiction temporaire de toute incinération en plein air de déchets est prononcée par arrêté du département.(21)
 
 Chapitre II Déchets ménagers
 Art. 16 Principes
@@ -491,25 +491,24 @@ Le règlement d’application de la loi sur l’élimination des résidus, du 5 
 
 ANNEXE(24)
 La classification, la codification, les taxes perçues et les limites de gratuité sont les suivantes :
-
 Code
 
 Catégorie
 
 Prix
-F/tonne
-(TVA et redevances
-incluses)
-
 Gratuit
-jusqu'à : kg
+F/tonne jusqu'à :
+(TVA et
+kg
+redevances
+incluses)
 
 a) Usine des Cheneviers
 Déchets urbains communaux
 1
 
-Déchets urbains issus de collectes communales : « déchets dont la plus grande dimension est inférieure à 60 cm, leur
-permettant d'être déversés directement dans les fosses de stockage »
+Déchets urbains issus de collectes communales : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
+directement dans les fosses de stockage »
 
 262
 
@@ -517,8 +516,8 @@ permettant d'être déversés directement dans les fosses de stockage »
 
 2
 
-Déchets urbains encombrants, issus de collectes communales : « déchets dont l'une des dimensions est supérieure à 60 cm, ou
-l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
+Déchets urbains encombrants, issus de collectes communales : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités
+nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
 312
 
@@ -526,29 +525,28 @@ l'une des particularités nécessite un broyage préalable avant leur déverseme
 
 3
 
-Déchets de voirie, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires :
-« déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de
-stockage »
+Déchets de voirie, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires : « déchets dont la plus
+grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
 
 262
 
 0
 
-Déchets de voirie encombrants, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres
-funéraires : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage
-préalable avant leur déversement dans les fosses de stockage »
+4
+
+Déchets de voirie encombrants, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires : « déchets dont
+l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de
+stockage »
 
 312
 
 0
 
-4
-
 Déchets agricoles
 5
 
-Déchets non compostables des entreprises agricoles : « déchets dont la plus grande dimension est inférieure à 60 cm, leur
-permettant d'être déversés directement dans les fosses de stockage »
+Déchets non compostables des entreprises agricoles : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
+directement dans les fosses de stockage »
 
 262
 
@@ -556,36 +554,33 @@ permettant d'être déversés directement dans les fosses de stockage »
 
 6
 
-Déchets non compostables encombrants des entreprises agricoles : « déchets dont l'une des dimensions est supérieure à
-60 cm, ou l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
+Déchets non compostables encombrants des entreprises agricoles : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des
+particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
 407
 
 0
 
 Déchets urbains industriels
+
 10
 
-Déchets industriels ordinaires : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
-directement dans les fosses de stockage »
+Déchets industriels ordinaires : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
+fosses de stockage »
 
-10A
-
-Déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance concernant
-l'élimination des sous-produits animaux, du 23 juin 2004, dits déchets OESPA, soit de restes d'aliments provenant de moyens de
-transports opérant au niveau international (restes d'aliments étrangers) : « déchets dont la plus grande dimension est inférieure à
-60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
-
+10A Déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance concernant l'élimination des sousproduits animaux, du 23 juin 2004, dits déchets OESPA, soit de restes d'aliments provenant de moyens de transports opérant au niveau international
+(restes d'aliments étrangers) : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
+fosses de stockage »
 11
 
-Déchets industriels encombrants : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités
-nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
+Déchets industriels encombrants : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage préalable
+avant leur déversement dans les fosses de stockage »
 
 12
 
-Déchets industriels confidentiels, c'est-à-dire les déchets devant être, soit broyés dans l'installation prévue à cet effet avant
-d'être incinérés, soit introduits directement dans les fours : « déchets qui, du fait de leur caractère spécial, ne peuvent pas être
-déchargés dans les fosses de stockage ou dans les barges »
+Déchets industriels confidentiels, c'est-à-dire les déchets devant être, soit broyés dans l'installation prévue à cet effet avant d'être incinérés, soit introduits
+directement dans les fours : « déchets qui, du fait de leur caractère spécial, ne peuvent pas être déchargés dans les fosses de stockage ou dans les
+barges »
 
 262
 
@@ -614,8 +609,7 @@ Garnitures de voitures, soit notamment les sièges, les tapis et les garnitures 
 
 15
 
-Pneumatiques sans jante provenant de machines de chantier, camions, tracteurs, chargeurs, etc., nécessitant une réduction
-préalable de volume
+Pneumatiques sans jante provenant de machines de chantier, camions, tracteurs, chargeurs, etc., nécessitant une réduction préalable de volume
 
 407
 
@@ -623,11 +617,10 @@ préalable de volume
 
 16
 
-Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux
-(émulsions, crèmes, etc.) et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les
-produits à éliminer sous contrôle de police, des douanes ou des assurances à l'exception des déchets nécessitant des
-traitements particuliers, conditionnés selon les prescriptions de l'usine des Cheneviers et dont la qualité est jugée suffisante pour
-être déversés directement dans les fosses de stockage
+Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux (émulsions, crèmes, etc.)
+et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits à éliminer sous contrôle de police, des douanes
+ou des assurances à l'exception des déchets nécessitant des traitements particuliers, conditionnés selon les prescriptions de l'usine des Cheneviers et
+dont la qualité est jugée suffisante pour être déversés directement dans les fosses de stockage
 
 262
 
@@ -639,17 +632,16 @@ traitements particuliers, conditionnés selon les prescriptions de l'usine des C
 
 17
 
-Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux
-(émulsions, crèmes, etc.) et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les
-produits à éliminer sous contrôle de police, des douanes ou des assurances à l'exception des déchets nécessitant des
-traitements particuliers, livrés dans des conditionnements nécessitant des opérations préalables de stockage, de tri et de
-reconditionnement et dont la qualité est jugée suffisante par l'usine des Cheneviers pour être déversés dans les fosses de
-stockage
+Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux (émulsions, crèmes, etc.)
+et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits à éliminer sous contrôle de police, des douanes
+ou des assurances à l'exception des déchets nécessitant des traitements particuliers, livrés dans des conditionnements nécessitant des opérations
+préalables de stockage, de tri et de reconditionnement et dont la qualité est jugée suffisante par l'usine des Cheneviers pour être déversés dans les
+fosses de stockage
 
 18
 
-Déchets et sous-produits d'installation de traitement des déchets, notamment les déchets de stations d'épuration (à l'exception
-des boues) et des centres de traitement des déchets organiques
+Déchets et sous-produits d'installation de traitement des déchets, notamment les déchets de stations d'épuration (à l'exception des boues) et des centres
+de traitement des déchets organiques
 
 262
 
@@ -657,8 +649,8 @@ des boues) et des centres de traitement des déchets organiques
 
 19
 
-Déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (à l'exception des
-déchets issus des traitements grossiers à l'entrée d'installations)
+Déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (à l'exception des déchets issus des
+traitements grossiers à l'entrée d'installations)
 
 187
 
@@ -672,9 +664,31 @@ déchets issus des traitements grossiers à l'entrée d'installations)
 
 0
 
+Boues d'épuration
+20
+
+Boues déshydratées des stations d'épuration
+Déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le département ou au bénéfice
+d'une autorisation d'exploiter délivrée par le canton de Vaud et soumis à la zone d'apport de l'usine des Cheneviers
+
+30
+
+Déchets de bois usagé mélangés issus du traitement mécanique des déchets (par exemple tri, broyage, compactage, granulation), dont la qualité est
+jugée suffisante par l'usine des Cheneviers, à l'exception des déchets de bois à problème
+
+40
+
+Déchets industriels banals (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
+papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses
+de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
+
 187
 
 0
+
+Déchets industriels banals encombrants (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de
+cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage
+préalable avant leur déversement dans les fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
 
 342
 
@@ -688,46 +702,20 @@ déchets issus des traitements grossiers à l'entrée d'installations)
 
 0
 
-Boues d'épuration
-20
-
-Boues déshydratées des stations d'épuration
-Déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le
-département ou au bénéfice d'une autorisation d'exploiter délivrée par le canton de Vaud et soumis à la zone d'apport
-de l'usine des Cheneviers
-
-30
-
-Déchets de bois usagé mélangés issus du traitement mécanique des déchets (par exemple tri, broyage, compactage,
-granulation), dont la qualité est jugée suffisante par l'usine des Cheneviers, à l'exception des déchets de bois à problème
-
-40
-
-Déchets industriels banals (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de
-bois et de cartons et papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant
-d'être déversés directement dans les fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
-
 41
 
-Déchets industriels banals encombrants (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière
-plastique, de bois et de cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou
-l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage et dont la qualité est
-jugée suffisante par l'usine des Cheneviers »
 Déchets de chantier
-
 42
 
-Déchets de chantier, soit les déchets combustibles et non recyclables, tels que les déchets de matière plastique, de bois et de
-cartons et papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être
-déversés directement dans les fosses de stockage »
+Déchets de chantier, soit les déchets combustibles et non recyclables, tels que les déchets de matière plastique, de bois et de cartons et papiers souillés
+mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
 
 43
 
-Déchets de chantier encombrants, soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de
-bois et de cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des
-particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
-Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou terres ou substrats contenant de tels
-plantes ou organismes
+Déchets de chantier encombrants, soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
+papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage préalable avant
+leur déversement dans les fosses de stockage »
+Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou terres ou substrats contenant de tels plantes ou organismes
 
 50
 
@@ -763,82 +751,61 @@ Refus de mâchefers
 
 0
 
-Déchets organiques
-100
-
-Déchets ménagers organiques
+100 Déchets ménagers organiques
 
 174
 
 0
 
-101
-
-Lavures de restaurants méthanisables
+101 Lavures de restaurants méthanisables
 
 174
 
 0
 
-102
-
-Herbes
+102 Herbes
 
 174
 
 100
 
-104
-
-Branchages
+104 Branchages
 
 110
 
 100
 
-105
-
-Déchets divers compostables
+105 Déchets divers compostables
 
 174
 
 0
 
-106
-
-Déchets agricoles compostables
+106 Déchets agricoles compostables
 
 174
 
 100
 
-107
-
-Déchets de faucardage
+107 Déchets de faucardage
 
 174
 
 100
 
-108
-
-Troncs et souches d'arbres
+108 Troncs et souches d'arbres
 
 218
 
 200
 
-109
-
-Feuilles mortes
+109 Feuilles mortes
 
 174
 
 100
 
-200
-
-Taxe de prise en charge des déchets organiques des professionnels, par transport
+200 Taxe de prise en charge des déchets organiques des professionnels, par transport
 
 21,50
 
@@ -846,15 +813,16 @@ Taxe de prise en charge des déchets organiques des professionnels, par transpor
 
 nc
 
-Taxe additive pour livraison non-conforme
-
 200
 
 0
 
+Déchets organiques
+
+Taxe additive pour livraison non-conforme
+
 Taxes de traitement
 1 Les gratuités mentionnées en regard des codes sont limitées à une seule livraison par jour et par client.
-
 2 Une taxe d'un minimum de 20 F est perçue pour les déchets agricoles encombrants non compostables, les déchets industriels encombrants et les déchets industriels confidentiels.
 3 La taxe de traitement des déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le département (codes 30, 40 et 41) peut être
 diminuée par l'usine des Cheneviers de 80% au maximum pour le code 30 et de 20% au maximum pour les codes 40 et 41, en fonction de critères de qualité et/ou de quantité de
@@ -955,6 +923,10 @@ vigueur
 
 07.11.2012
 
+07.11.2012
+
+14.11.2012
+
 Modifications et commentaires :
 a. PCB: biphényles polychlorés (pyralène, arochlor et ascarel)
 b. PCT: terphényles polychlorés
@@ -1007,3 +979,4 @@ n.t. : 39/1 phr. 1, 39/2, 40, 44, 58/1, annexe;
 a. : 42/2, 42/3
 25. n. : 38/1e, 53A;
 n.t. : 31/7, 38/2
+26. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 15B/3
