@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "314.11"
 title: "Vollzugsverordnung zum Gesetz über die kantonale Mittelschule"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/66169/de"
+version: "2012-11-15"
+source: "https://www.lexfind.ch/tolv/66171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12838"
 format: "pdf"
 ---
 
-314.11 Vollzugsverordnung zum Gesetz über die kantonale Mittelschule
-(Mittelschulverordnung, MSV 16 )
+314.11 Vollzugsverordnung zum Gesetz über die kantonale Mittelschule (Mittelschulverordnung,
+MSV 16 )
 vom 12. Juni 2007 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 21 Abs. 2 und Art. 22 Abs. 2 des
@@ -595,9 +595,11 @@ Organisation
 regeln.
 
 E.
-§ 46
 
 Maturaarbeit
+
+§ 46
+
 Grundsatz 15
 
 1 Die Schülerinnen und Schüler verfassen während des 2. Semesters der 5. Klasse und des 1. Semesters der 6.
@@ -616,20 +618,30 @@ neuen Klasse erstellt werden.
 werden.
 4 Bei nicht bestandener Maturitätsprüfung wird die Maturaarbeit nicht wiederholt.
 
+§ 47a
+
+Ablehnung der Maturaarbeit 18
+
+1 Die Maturaarbeit wird bei verspäteter Abgabe, unselbständigem Verfassen oder systematischem Unterschlagen von
+Quellenangaben nicht angenommen.
+2 Die Ausführungsbestimmungen des Mittelschulrates können für Härtefälle Ausnahmen vorsehen.
+
 § 48
 
 Ausführungsbestimmungen 15
 
 Der Mittelschulrat erlässt die Ausführungsbestimmungen.
+
 F.
-§ 49
 
 Séjour linguistique et culturel
+
+§ 49
+
 Grundsatz
 
 1 Der Séjour linguistique et culturel ist ein obligatorischer Aufenthalt in der französischen Schweiz oder der übrigen
 Frankophonie.
-
 2 Er bietet den Schülerinnen und Schülern die Möglichkeit:
 
 1.
@@ -703,29 +715,17 @@ Beurteilung der Leistung
 sowie mit halben Noten (5.5; 4.5; 3.5; 2.5; 1.5).
 2 Bedeutung der Noten:
 
-6
+6 sehr gut
 
-sehr gut
+4 genügend
 
-4
+2 schwach
 
-genügend
+5 gut
 
-2
+3 ungenügend
 
-schwach
-
-5
-
-gut
-
-3
-
-ungenügend
-
-1
-
-sehr schwach
+1 sehr schwach
 
 3 In den Wahlpflichtfächern kann auf eine Benotung verzichtet werden.
 
@@ -856,11 +856,14 @@ nicht erfüllen; oder
 2.
 
 zur provisorischen Promotion nicht erfüllen.
-2 Eine Repetition ist frühestens am Ende der 2. Klasse möglich.
 
+3. 18
+
+für die Annahme der Maturaarbeit nicht erfüllen.
+
+2 Eine Repetition ist frühestens am Ende der 2. Klasse möglich.
 3 Während der Gymnasialzeit kann eine Schülerin oder ein Schüler nur einmal repetieren. In besonderen Fällen kann
 die Lehrerkonferenz eine zweite Repetition zulassen.
-
 4 Für die Wiederholung der Maturitätsprüfung ist eine zweite Repetition möglich.
 5 Repetierende Schülerinnen und Schüler gelten im ersten Semester ihrer Rückversetzung als definitiv befördert.
 
@@ -943,7 +946,6 @@ Fachschaft
 Semester zusammen.
 2 Die Fachschaft nimmt die Interessen ihres Fachgebiets insbesondere in der Unterrichtsgestaltung und in schulischen
 Belangen wahr.
-
 3 Die Aufgaben der Fachschaft werden im Qualitätskonzept geregelt.
 
 VII.
@@ -1029,6 +1031,8 @@ zum Vorgehen bei erheblichen individuellen Qualitätsdefiziten von Lehrpersonen;
 
 zur periodischen Überprüfung der Schulorganisation und des Schulbetriebs.
 2 Die Beurteilung des übrigen Personals erfolgt gemäss der Personalgesetzgebung 9 .
+
+§ 66
 
 § 85
 
@@ -1175,3 +1179,7 @@ Fassung gemäss Regierungsratsbeschluss vom 13. Juli 2010, A 2010, 1383; in Kraf
 17
 
 Fassung gemäss Regierungsratsbeschluss vom 8. Mai 2012, A 2012, 850; in Kraft seit 1. August 2012
+
+18
+
+Fassung gemäss Regierungsratsbeschluss vom 6. November 2012, A 2012, 1717; in Kraft seit 15. November 2012
