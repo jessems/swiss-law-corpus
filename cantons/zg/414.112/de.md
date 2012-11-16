@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "414.112"
 title: "Verordnung über die Kantonsschule Menzingen"
 lang: "de"
-version: "2010-10-30"
-source: "https://www.lexfind.ch/tolv/106783/de"
+version: "2012-11-17"
+source: "https://www.lexfind.ch/tolv/106793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20275"
 format: "pdf"
 ---
+
+Kanton Zug
 
 414.112
 
 Verordnung
 über das Kantonale Gymnasium Menzingen
-Vom 4. Dezember 2007 (Stand 30. Oktober 2010)
+Vom 4. Dezember 2007 (Stand 17. November 2012)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Schulgesetzes vom 27. September 1990 1) und des Gesetzes über die kantonalen Schulen vom 27. September 19902),
@@ -133,11 +135,12 @@ Anstellung
 1
 Hauptlehrerinnen und -lehrer werden unbefristet angestellt. Die Anstellung
 setzt das Lehrdiplom für Maturitätsschulen oder eine andere fachliche und
-pädagogische Ausbildung mit gleichem Niveau voraus. Für Fächer, in denen die wissenschaftliche Ausbildung an einer universitären Hochschule
-möglich ist, ist als Abschluss ein universitärer Master verlangt.
+pädagogische Ausbildung mit gleichem Niveau voraus. Für Fächer, in denen
+die wissenschaftliche Ausbildung an einer universitären Hochschule möglich ist, ist als Abschluss ein universitärer Master verlangt.
 2
 Lehrbeauftragte werden befristet angestellt. Der Arbeitsvertrag kann erneuert werden, darf jedoch insgesamt die Dauer von sechs Jahren nicht
-überschreiten. Einjährige Verträge sind ohne, zweijährige Verträge mit einer Kündigungsmöglichkeit auszustellen.
+überschreiten. Einjährige Verträge sind ohne, zweijährige Verträge mit einer
+Kündigungsmöglichkeit auszustellen.
 3
 Stellvertreterinnen und Stellvertreter werden zur vorübergehenden Vertretung einer Lehrperson während höchstens eines halben Jahres angestellt.
 Diese Frist kann einmal verlängert werden.
@@ -167,8 +170,7 @@ Arbeitszeit
 Die Gesamtarbeitszeit gemäss § 12 Abs. 1 Bst. a–c teilt sich auf in die Unterrichtszeit, in die von der Schulleitung festgelegte und in die von den
 Lehrpersonen frei gestaltbare Arbeitszeit.
 2
-Die Schulleitung stellt sicher, dass die Lehrpersonen alle drei Teile des
-Berufsauftrags angemessen erfüllen.
+Die Schulleitung stellt sicher, dass die Lehrpersonen alle drei Teile des Berufsauftrags angemessen erfüllen.
 3
 Unterrichtszeit und Freistellungen vom Unterricht sowie besondere Entschädigungen sind in separaten Beschlüssen des Regierungsrats geregelt.
 § 14
@@ -192,7 +194,7 @@ Schulleitung
 1
 Die Schule wird von der Rektorin bzw. vom Rektor geführt.
 2
-Die Schulleitung besteht aus der Rektorin bzw. dem Rektor und der Prorektorin bzw. dem Prorektor. Die Schulleitung organisiert sich selbst.
+Die Schulleitung besteht aus der Rektorin bzw. dem Rektor und den Prorektorinnen bzw. den Prorektoren. Die Schulleitung organisiert sich selbst. *
 3
 Die Mitglieder der Schulleitung erfüllen bezüglich ihrer Ausbildung vergleichbare Anforderungen wie Hauptlehrerinnen und Hauptlehrer gemäss
 § 11 Abs. 1 und verfügen über mehrjährige Unterrichtserfahrung. *
@@ -200,8 +202,10 @@ Die Mitglieder der Schulleitung erfüllen bezüglich ihrer Ausbildung vergleichb
 Die Mitglieder der Schulleitung unterrichten in der Regel ein Teilpensum.
 Dieses wird von der Direktion für Bildung und Kultur festgelegt. *
 5
-Die Schulleitung ist für alle Bereiche zuständig, die nicht in den Kompetenzbereich des Amtes für Mittelschulen oder der Rektorin bzw. des Rektors fallen. Sie hat insbesondere folgende Aufgaben: Sie
-a) ist für die personelle, pädagogische, organisatorische sowie administrative Führung der Schule zuständig;
+Die Schulleitung ist für alle Bereiche zuständig, die nicht in den Kompetenzbereich des Amtes für Mittelschulen oder der Rektorin bzw. des Rektors
+fallen. Sie hat insbesondere folgende Aufgaben: Sie
+a) ist für die personelle, pädagogische, organisatorische sowie
+administrative Führung der Schule zuständig;
 b) vertritt die Schule nach aussen;
 c) veranlasst die für die Weiterentwicklung der Schule notwendigen Planungen;
 d) ist für die Qualitätsentwicklung der Schule verantwortlich und veranlasst die notwendigen Planungen und Massnahmen. Sie legt der Schulkommission Rechenschaft über die interne Evaluation ab;
@@ -250,13 +254,12 @@ erstattet der Direktion für Bildung und Kultur jährlich Bericht.
 § 16
 Verfahren für die Auswahl der Schulleitungsmitglieder
 1
-Die Rektorin bzw. der Rektor wird vom Regierungsrat, die Prorektorin
-bzw. der Prorektor wird von der Direktion für Bildung und Kultur angestellt.
+Die Rektorin bzw. der Rektor wird vom Regierungsrat, die Prorektorinnen
+bzw. Prorektoren werden von der Direktion für Bildung und Kultur angestellt. *
 2
 Das Auswahlverfahren wird wie folgt durchgeführt:
-a) Die Stelle des Rektors bzw. der Rektorin wird in der Regel öffentlich,
-die Stelle der Prorektorin bzw. des Prorektors wird in der Regel intern
-ausgeschrieben.
+a) * Die Stelle der Rektorin bzw. des Rektors wird in der Regel öffentlich,
+die Stellen der Prorektorinnen bzw. der Prorektoren werden in der Regel intern ausgeschrieben.
 b) Eine Vorbereitungskommission trifft eine Vorauswahl zuhanden der
 Schulkommission. Die Vorbereitungskommission setzt sich paritätisch
 aus Vertreterinnen und Vertretern der Lehrerschaft einerseits und Mitgliedern der Schulkommission und der Direktion für Bildung und Kultur andererseits zusammen. Ein Mitglied der Schulleitung nimmt mit
@@ -267,8 +270,7 @@ Verwaltungsleiterin bzw. Verwaltungsleiter
 1
 Die Schulverwaltung wird durch eine Verwaltungsleiterin bzw. einen Verwaltungsleiter geführt.
 2
-Die Verwaltungsleiterin bzw. der Verwaltungsleiter ist der Schulleitung
-unterstellt.
+Die Verwaltungsleiterin bzw. der Verwaltungsleiter ist der Schulleitung unterstellt.
 
 6
 
@@ -277,8 +279,7 @@ unterstellt.
 
 Die Verwaltungsleiterin bzw. der Verwaltungsleiter hat insbesondere folgende Aufgaben: Sie bzw. er
 a) ist im Rahmen der Vorgaben der Schulleitung zuständig für das
-Dienstleistungsangebot der Verwaltung (Sekretariat, Hausdienst,
-Technische Dienste, Informatik, Mensa);
+Dienstleistungsangebot der Verwaltung (Sekretariat, Hausdienst, Technische Dienste, Informatik, Mensa);
 b) ist verantwortlich für die Führung des Rechnungswesens, der Personaladministration sowie des Lohn- und Versicherungswesens;
 c) ist zuständig für den Unterhalt, die Überwachung, die schulexterne
 Nutzung und in Zusammenarbeit mit der Schulleitung für die Planung
@@ -325,13 +326,14 @@ Die Schulleitung erlässt ein Mentoratsreglement.
 § 21
 Projekte
 1
-Auf Antrag der Schulleitung kann die Direktion für Bildung und Kultur
-für bestimmte Projekte eine Projektleitung auf Zeit ernennen.
+Auf Antrag der Schulleitung kann die Direktion für Bildung und Kultur für
+bestimmte Projekte eine Projektleitung auf Zeit ernennen.
 2
 Im Antrag sind Ziele, Auftrag, Kompetenzen, Zeitplan, Kostenrahmen,
 Unterrichtsentlastung und Unterstellung zu umschreiben.
 3
-Die Schulleitung kann zur Behandlung von Spezialfragen schulinterne Arbeitsgruppen einsetzen.
+Die Schulleitung kann zur Behandlung von Spezialfragen schulinterne
+Arbeitsgruppen einsetzen.
 § 22
 Lehrerinnen- und Lehrerkonferenz
 1
@@ -427,24 +429,44 @@ GS 27, 441
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+04.12.2007
 18.08.2009
 26.10.2010
+13.11.2012
+13.11.2012
+13.11.2012
 
 Inkrafttreten
+01.12.2007
 22.08.2009
 30.10.2010
+17.11.2012
+17.11.2012
+17.11.2012
 
 Element
+Erlass
 § 15 Abs. 4
 § 15 Abs. 3
+§ 15 Abs. 2
+§ 16 Abs. 1
+§ 16 Abs. 2, a)
 
 Änderung
+Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 
 GS Fundstelle
+GS 29, 499
 GS 30, 249
 GS 30, 615
+GS 31, 671
+GS 31, 671
+GS 31, 671
 
 11
 
@@ -452,23 +474,43 @@ GS 30, 615
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
+§ 15 Abs. 2
 § 15 Abs. 3
 § 15 Abs. 4
+§ 16 Abs. 1
+§ 16 Abs. 2, a)
 
 12
 
 Beschluss
+04.12.2007
+13.11.2012
 26.10.2010
 18.08.2009
+13.11.2012
+13.11.2012
 
 Inkrafttreten
+01.12.2007
+17.11.2012
 30.10.2010
 22.08.2009
+17.11.2012
+17.11.2012
 
 Änderung
+Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 
 GS Fundstelle
+GS 29, 499
+GS 31, 671
 GS 30, 615
 GS 30, 249
+GS 31, 671
+GS 31, 671
