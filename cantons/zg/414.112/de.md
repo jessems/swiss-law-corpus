@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.112"
 title: "Verordnung über die Kantonsschule Menzingen"
 lang: "de"
-version: "2010-10-30"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.112/versions/391/show_as_json"
+version: "2012-11-17"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.112/versions/1065/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20275"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Kantonale Gymnasium Menzingen
 
-Vom 4. Dezember 2007 (Stand 30. Oktober 2010)
+Vom 4. Dezember 2007 (Stand 17. November 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -137,7 +137,7 @@ beschliesst:
 
 <sup>1</sup> Die Schule wird von der Rektorin bzw. vom Rektor geführt.
 
-<sup>2</sup> Die Schulleitung besteht aus der Rektorin bzw. dem Rektor und der Prorektorin bzw. dem Prorektor. Die Schulleitung organisiert sich selbst.
+<sup>2</sup> Die Schulleitung besteht aus der Rektorin bzw. dem Rektor und den Prorektorinnen bzw. den Prorektoren. Die Schulleitung organisiert sich selbst. \*
 
 <sup>3</sup> Die Mitglieder der Schulleitung erfüllen bezüglich ihrer Ausbildung vergleichbare Anforderungen wie Hauptlehrerinnen und Hauptlehrer gemäss § 11 Abs. 1 und verfügen über mehrjährige Unterrichtserfahrung. \*
 
@@ -170,11 +170,11 @@ beschliesst:
 
 ###### § 16 Verfahren für die Auswahl der Schulleitungsmitglieder
 
-<sup>1</sup> Die Rektorin bzw. der Rektor wird vom Regierungsrat, die Prorektorin bzw. der Prorektor wird von der Direktion für Bildung und Kultur angestellt.
+<sup>1</sup> Die Rektorin bzw. der Rektor wird vom Regierungsrat, die Prorektorinnen bzw. Prorektoren werden von der Direktion für Bildung und Kultur angestellt. \*
 
 <sup>2</sup> Das Auswahlverfahren wird wie folgt durchgeführt:
 
-- a) Die Stelle des Rektors bzw. der Rektorin wird in der Regel öffentlich, die Stelle der Prorektorin bzw. des Prorektors wird in der Regel intern ausgeschrieben.
+- a) \* Die Stelle der Rektorin bzw. des Rektors wird in der Regel öffentlich, die Stellen der Prorektorinnen bzw. der Prorektoren werden in der Regel intern ausgeschrieben.
 - b) Eine Vorbereitungskommission trifft eine Vorauswahl zuhanden der Schulkommission. Die Vorbereitungskommission setzt sich paritätisch aus Vertreterinnen und Vertretern der Lehrerschaft einerseits und Mitgliedern der Schulkommission und der Direktion für Bildung und Kultur andererseits zusammen. Ein Mitglied der Schulleitung nimmt mit beratender Stimme teil.
 - c) Bei Verfahren mit nur interner Ausschreibung hat die Lehrerinnen- und Lehrerkonferenz das Recht, zuhanden der Vorbereitungskommission eine konsultative Stellungnahme zu den Bewerberinnen und Bewerbern abzugeben.
 
@@ -297,14 +297,20 @@ GS 29, 499
 | 04.12.2007 | 01.12.2007 | Erlass | Erstfassung | GS 29, 499 |
 | 18.08.2009 | 22.08.2009 | § 15 Abs. 4 | geändert | GS 30, 249 |
 | 26.10.2010 | 30.10.2010 | § 15 Abs. 3 | geändert | GS 30, 615 |
+| 13.11.2012 | 17.11.2012 | § 15 Abs. 2 | geändert | GS 31, 671 |
+| 13.11.2012 | 17.11.2012 | § 16 Abs. 1 | geändert | GS 31, 671 |
+| 13.11.2012 | 17.11.2012 | § 16 Abs. 2, a) | geändert | GS 31, 671 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2007 | 01.12.2007 | Erstfassung | GS 29, 499 |
+| § 15 Abs. 2 | 13.11.2012 | 17.11.2012 | geändert | GS 31, 671 |
 | § 15 Abs. 3 | 26.10.2010 | 30.10.2010 | geändert | GS 30, 615 |
 | § 15 Abs. 4 | 18.08.2009 | 22.08.2009 | geändert | GS 30, 249 |
+| § 16 Abs. 1 | 13.11.2012 | 17.11.2012 | geändert | GS 31, 671 |
+| § 16 Abs. 2, a) | 13.11.2012 | 17.11.2012 | geändert | GS 31, 671 |
 
 [^1]: BGS 412.11
 [^2]: BGS 414.11
