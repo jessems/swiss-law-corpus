@@ -4,8 +4,8 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/199"
 title: "Ordonnance de l'OSAV du 30 mars 2011 sur l'importation de denrées alimentaires originaires ou en provenance du Japon"
 lang: "fr"
-version: "2012-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20120706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20120706-fr-pdf-a.pdf"
+version: "2012-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20121120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20121120-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OFSP
 sur l’importation de denrées alimentaires originaires
 ou en provenance du Japon
-du 30 mars 2011 (Etat le 6 juillet 2012)
+du 30 mars 2011 (Etat le 20 novembre 2012)
 
 L’Office fédéral de la santé publique (OFSP),
 vu l’art. 68, al. 1, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires
@@ -36,9 +36,12 @@ b.
 
 les denrées alimentaires qui ont quitté le Japon avant le 31 mars 2011;
 
-c.2 du saké relevant du numéro du tarif 2206.0090;
-d.3 du whiskey relevant des numéros du tarif 2208.3010 et 2208.3020;
-e.4 du shochu relevant des numéros du tarif 2208.9021 et 2208.9022.5
+c.2 des boissons alcoolisées relevant des codes 2203 à 2208;
+d.3 tabac et produits du tabac.
+e.
+
+…4.5
+
 2 Les dispositions spéciales de l’ordonnance du 16 mai 2007 sur les contrôles OITE6
 
 règlent l’importation des denrées alimentaires originaires ou en provenance du
@@ -48,17 +51,17 @@ RO 2011 1295
 1
 RS 817.02
 2
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 5 juillet 2012, en vigueur depuis le 6
-juillet 2012 (RO 2012 3865).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le
+20 nov. 2012 (RO 2012 6321).
 3
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 5 juillet 2012, en vigueur depuis le 6
-juillet 2012 (RO 2012 3865).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le
+20 nov. 2012 (RO 2012 6321).
 4
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 5 juillet 2012, en vigueur depuis le 6
-juillet 2012 (RO 2012 3865).
+Abrogée par le ch. I de l’O de l’OFSP du 19 nov. 2012, avec effet au 20 nov. 2012
+(RO 2012 6321).
 5
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 20 avril 2012, en vigueur depuis le 24
-avril 2012 (RO 2012 2333).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 20 avril 2012, en vigueur depuis
+le 24 avril 2012 (RO 2012 2333).
 6
 RS 916.443.106
 
@@ -74,7 +77,7 @@ Valeurs maximales
 1 Dans
 
 les denrées alimentaires selon l’art. 1, les valeurs maximales fixées aux
-annexes II et III du Règlement d’exécution (UE) no 284/20128 ne doivent pas être
+annexes II et III du Règlement d’exécution (UE) no 996/20128 ne doivent pas être
 dépassées.9
 
 2 En cas de dépassement de ces valeurs maximales, les denrées alimentaires concer-
@@ -86,13 +89,13 @@ Déclaration
 
 1 Les denrées alimentaires visées à l’art. 1 ne peuvent être importées en Suisse que si
 
-elles sont accompagnées d’une déclaration selon l’annexe I du Règlement d’exécution (UE) no 284/201210.11
+elles sont accompagnées d’une déclaration selon l’annexe I du Règlement d’exécution (UE) no 996/201210.11
 2 La déclaration doit être rédigée en français, en allemand, en italien ou en anglais.
 3 Elle doit être signée par un représentant habilité :
 
 a.
 
-par les autorités japonaises compétentes, ou
+par les autorités japonaises compétentes; ou
 
 b.
 
@@ -102,18 +105,17 @@ se trouvant sous la responsabilité et la supervision de celle-ci.12
 4 Si
 
 la déclaration doit être accompagnée d’un rapport d’analyse selon l’art. 3,
-l’autorité au sens de l’al. 3, lett. a, doit confirmer que la denrée alimentaire ne
+l’autorité au sens de l’al. 3, let. a, doit confirmer que la denrée alimentaire ne
 contient pas de niveaux des radionucléides césium-134 et césium-137 supérieurs aux
 niveaux maximaux mentionnés à l’art. 4, du Règlement d’exécution (UE)
-no 284/2012.13
+no 996/2012.13
 
 Art. 314
 
 Rapport d’analyse
 
-Si la denrée alimentaire est originaire des préfectures de Fukushima, Gunma, Ibaraki, Tochigi, Miyagi, Yamanashi, Saitama, Tokyo, Chiba, Kanagawa, Shizuoka ou
-Iwate, y compris des eaux côtières de ces préfectures, un rapport d’analyse sur les
-radionu-cléides césium-134 et césium-137 est à joindre à la déclaration.
+Pour les denrées alimentaires fixées à l’annexe de la présente ordonnance, un rapport
+d’analyse sur les radionucléides césium-134 et césium-137 est à joindre à la déclaration.
 7
 
 8
@@ -128,22 +130,23 @@ radionu-cléides césium-134 et césium-137 est à joindre à la déclaration.
 2
 
 Introduit par le ch. I de l’O de l’OFSP du 13 avril 2011 (RO 2011 1569). Nouvelle teneur
-selon le ch. I de l’O de l’OFSP du 5 juillet 2012, en vigueur depuis le 6 juillet 2012 (RO
-2012 3865).
-R d’ex. (UE) no 284/2012 de la commission du 29 mars 2012 imposant des conditions
+selon le ch. I de l’O de l’OFSP du 5 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3865).
+R d’ex. (UE) no 996/2012 de la Commission du 26 oct. 2012 imposant des conditions
 particulières à l’importation de denrées alimentaires et d’aliments pour animaux originaires ou en provenance du Japon à la suite de l’accident survenu à la centrale nucléaire de
-Fukushima, et abrogeant le R d’ex. (UE) no 961/2011, JO L 92 du 29.3.2012, p. 16, modifié en dernier lieu par le R d’ex. (UE) no 561/2012 JO L 168 du 28.06.2012 p. 17.
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 20 avril 2012, en vigueur depuis le
-24 avril 2012 (RO 2012 2333).
+Fukushima, et abrogeant le R d’ex. (UE) no 284/2012, version du JO L 299 du
+27.10.2012, p. 31.
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le
+20 nov. 2012 (RO 2012 6321).
 Cf. note de bas de page de l’art. 1a, al. 1.
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 20 avril 2012, en vigueur depuis le
-24 avril 2012 (RO 2012 2333).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le
+20 nov. 2012 (RO 2012 6321).
 Nouvelle teneur selon le ch. I de l’O de l’OFSP du 16 janv. 2012, en vigueur depuis le
 18 janv. 2012 (RO 2012 455).
 Nouvelle teneur selon le ch. I de l’O de l’OFSP du 20 avril 2012, en vigueur depuis le
 24 avril 2012 (RO 2012 2333).
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 5 juillet 2012, en vigueur depuis le 6
-juillet 2012 (RO 2012 3865).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le
+20 nov. 2012 (RO 2012 6321).
 
 Importation de denrées alimentaires originaires ou en provenance du Japon
 
@@ -176,17 +179,11 @@ a.
 
 un contrôle systématique des documents pour chaque lot;
 
-b.
+b.17
 
 un contrôle physique et un contrôle d’identité, y compris des analyses de
-laboratoire visant à détecter la présence de césium-134 et de césium-137, en
-particulier:
-1. sur au moins 5 % des lots de denrées alimentaires originaires des préfectures et des eaux côtières visées à l’art. 3,
-2. sur au moins 10 % des lots de denrées alimentaires qui ne sont pas originaires de l’une des préfectures ou des eaux côtières visées à l’art. 3,
-3. sur au moins 10 % des lots de denrées alimentaires qui ont été expédiés
-d’une des préfectures visées à l’art. 3, mais qui n’en sont pas originaires
-ou qui ne proviennent pas de leurs eaux côtières et qui n’ont pas été
-exposés à un rayonnement radioactif lors de leur transport.17
+laboratoire visant à détecter la présence de césium-134 et de césium-137 sur
+au moins 5 % des lots.18
 
 2 L’autorité d’exécution ne libère un lot que:
 
@@ -194,40 +191,44 @@ a.
 
 si l’exploitant du secteur des denrées alimentaires ou son représentant a présenté à l’autorité d’exécution la déclaration dûment signée et visée; et
 
-b.18 si le contrôle physique a révélé que la denrée alimentaire ne contenait pas de
+b.19 si le contrôle physique a révélé que la denrée alimentaire ne contenait pas de
 niveaux des radionucléides césium-134 et césium-137 supérieurs aux
 niveaux maximaux mentionnés à l’art. 4, du Règlement d’exécution (UE)
-no 284/201219.
+no 996/201220.
 3 L’autorité d’exécution libère la denrée alimentaire avec la déclaration dûment
 
 signée et visée.
-15
-16
-17
-18
-19
-
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 13 avril 2011, en vigueur depuis le
-14 avril 2011 (RO 2011 1569).
-www.ezv.admin.ch/kontakt
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 20 avril 2012, en vigueur depuis le
-24 avril 2012 (RO 2012 2333).
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 20 avril 2012, en vigueur depuis le
-24 avril 2012 (RO 2012 2333).
-Cf. note de bas de page de l’art. 1a, al. 1.
-
-3
-
-817.026.2
 Art. 7
-
-Denrées alimentaires et objets usuels
 
 Emoluments
 
 Les émoluments liés aux contrôles physiques sont calculés d’après les art. 71 à 73
 ODAlOUs.
-Art. 7a20
+
+15
+16
+17
+18
+19
+20
+
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 13 avril 2011, en vigueur depuis le
+14 avril 2011 (RO 2011 1569).
+www.ezv.admin.ch/kontakt
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le
+20 nov. 2012 (RO 2012 6321).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 20 avril 2012, en vigueur depuis le
+24 avril 2012 (RO 2012 2333).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le
+20 nov. 2012 (RO 2012 6321).
+Cf. note de bas de page de l’art. 1a, al. 1.
+
+3
+
+817.026.2
+Art. 7a21
+
+Denrées alimentaires et objets usuels
 
 Disposition transitoire de la modification du 20 avril 2012
 
@@ -243,7 +244,7 @@ b.
 sont accompagnés par une déclaration émise selon l’ancien droit, qui a été
 rédigée avant l’entrée en vigueur de la modification du 20 avril 2012.
 
-Art. 7b21
+Art. 7b22
 
 Disposition transitoire de la modification du 5 juillet 2012
 
@@ -259,18 +260,460 @@ b.
 sont accompagnés par une déclaration émise selon l’ancien droit, qui a été
 rédigée avant l’entrée en vigueur de la modification du 5 juillet 2012.
 
+Art. 7c23
+
+Disposition transitoire de la modification du 19 novembre 2012
+
+Les denrées alimentaires selon l’art. 1 peuvent être importés selon l’ancien droit
+s’ils:
+a.
+
+ont quitté le Japon avant l’entrée en vigueur de la modification du
+19 novembre 2012; ou
+
+b.
+
+sont accompagnés par une déclaration émise selon l’ancien droit, qui a été
+rédigée avant l’entrée en vigueur de la modification du 19 novembre 2012.
+
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 31 mars 2011.
 
-20
 21
+22
+23
 
 4
 
 Introduit par le ch. I de l’O de l’OFSP du 20 avril 2012, en vigueur depuis le
 24 avril 2012 (RO 2012 2333).
-Introduit par le ch. I de l’O de l’OFSP du 5 juillet 2012, en vigueur depuis le 6 juillet
-2012 (RO 2012 3865).
+Introduit par le ch. I de l’O de l’OFSP du 5 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3865).
+Introduit par le ch. I de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le
+20 nov. 2012 (RO 2012 6321).
+
+Importation de denrées alimentaires originaires ou en provenance du Japon
+
+817.026.2
+Annexe24
+(art. 3)
+
+Denrées alimentaires pour lesquelles un prélèvement
+d’échantillon/échantillonnage et une analyse de la présence
+de césium-134 et césium-137 sont exigés avant leur exportation
+vers la Suisse
+a) Produits originaires de la préfecture de Fukushima
+Position tarifaire
+
+Désignation
+
+tous les produits, en tenant compte des dérogations prévues à
+l’art. 1er de la présente ordonnance
+
+b) Produits originaires de la préfecture de Shizuoka
+Position tarifaire
+
+Désignation
+
+0902.1000/2000/3000/4000
+2101.2011/2099
+2202.9090
+
+thé et produits transformés qui en sont dérivés
+
+0709.5100/5900
+0710.8090
+0711.5100/5900
+0712.3100/3200/3300/3900
+2003.1000/9010/9090
+2005.9911/9941
+
+champignons et produits transformés qui en sont dérivés
+
+c) Produits originaires de la préfecture de Yamanashi
+Position tarifaire
+
+Désignation
+
+0709.5100/5900
+0710.8090
+0711.5100/5900
+0712.3100/3200/3300/3900
+2003.1000/9010/9090
+2005.9911/9941
+
+champignons et produits transformés qui en sont dérivés
+
+24
+
+Introduite par le ch. II de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le
+20 nov. 2012 (RO 2012 6321).
+
+5
+
+817.026.2
+
+Denrées alimentaires et objets usuels
+
+d) Produits originaires des préfectures de Gunma, Ibaraki, Tochigi, Miyagi,
+Saitama, Tokyo, Chiba, Kanagawa et Iwate
+Position tarifaire
+
+Désignation
+
+0902.1000/2000/3000/4000
+2101.2011/2099
+2202.9090
+
+thé et produits transformés qui en sont dérivés
+
+0709.5100/5900
+0710.8090
+0711.5100/5900
+0712.3100/3200/3300/3900
+2003.1000/9010/9090
+2005.9911/9941
+
+champignons et produits transformés qui en sont
+dérivés
+
+0302; 0303; 0304; 0305; 0306; 0307;
+0308
+
+poissons et produits de la pêche
+
+1006
+1102.9051/9059
+1103.1931/1939
+1104.3039/3091/3092/3099
+1901
+1904.1010/1090/2000/9010/9020/9090
+
+riz et produits transformés qui en sont dérivés
+
+1201.90
+1208.1010
+1507
+2008.1990
+
+soja et produits transformés qui en sont dérivés
+
+0708.20
+0713.32
+1106.1090
+
+haricots adzuki et produits transformés qui en sont
+dérivés
+
+0810.4000
+0811.9010
+0812.9080
+0813.4099
+
+myrtilles et produits transformés qui en sont dérivés
+
+0802.9090
+0811.9090
+0812.9080
+0813.4099
+
+noix de ginkgo et produits transformés qui en sont
+dérivés
+
+0809.10
+0811.9090
+0812.9080
+
+abricots japonais et produits transformés qui en sont
+dérivés
+
+0805
+0814.0000
+0811.9090
+0812.9080
+0813.4099
+
+agrumes, écorces d’agrumes et produits transformés
+qui en sont dérivés
+
+6
+
+Importation de denrées alimentaires originaires ou en provenance du Japon
+
+817.026.2
+
+Position tarifaire
+
+Désignation
+
+0810.7000
+0811.9090
+0812.9080
+0813.4099
+
+kaki japonais et produits transformés qui en sont
+dérivés
+
+0810.9098
+0811.9090
+0812.9080
+0813.4099
+
+grenades et produits transformés qui en sont dérivés
+
+0810.9098
+0811.9090
+0812.9080
+0813.4099
+
+vigne chocolat (Akebia quinata) et produits transformés qui en sont dérivés
+
+0810.9098
+0811.9090
+0812.9080
+0813.4099
+
+fruits à pépins (Chaenomeles) et produits transformés qui en sont dérivés
+
+0810.9092
+0811.9029
+0812.9010
+0813.4099
+
+papayes (Asimina triloba) et produits transformés qui
+en sont dérivés
+
+0808.30
+0811.9090
+0812.9080
+0813.4011/4019
+
+poires et produits transformés qui en sont dérivés
+
+0802.4100/4200
+0811.9090
+0812.9080
+0813.4099
+
+châtaignes et produits transformés qui en sont
+dérivés
+
+0802.3120/3190/3220/3290
+0811.9090
+0812.9080
+0813.4099
+
+noix et produits transformés qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+Ashitaba (Angelica keiskei) et produits transformés
+qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+pétasites géants (fuki), pousses de pétasite japonais
+(Petasites japonicus) et produits transformés qui en
+sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+2008.9999
+
+gingembre japonais (myoga) et produits transformés
+qui en sont dérivés
+
+7
+
+817.026.2
+
+Denrées alimentaires et objets usuels
+
+Position tarifaire
+
+Désignation
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+parties comestibles d’Aralia sp. et produits transformés qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+2004.9018/9049
+2005.9110/9190
+
+pousses de bambous (Phyllostacys pubescens) et
+produits transformés qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+grand aigle (Pteridium aquilinum) et produits transformés qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+0910.9900
+
+parties comestibles de raifort japonais ou wasabi
+(Wasabia japonica) et produits transformés qui en
+sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+persil japonais (Oenanthe javanica) et produits
+transformés qui en sont dérivés
+
+0910.9900
+
+poivre japonais (Zanthoxylum piperitum)
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+fougère royale japonaise (Osmunda japonica) et
+produits transformés qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+koshiabura (pousse de Eleuterococcus sciadophylloides) et produits transformés qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+momijigasa (Parasenecio delphiniifolius) et produits
+transformés qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+fougère-à-l’autruche (Matteuccia struthioptheris) et
+produits transformés qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+lys plantain (Hosta Montana) et produits transformés
+qui en sont dérivés
+
+8
+
+Importation de denrées alimentaires originaires ou en provenance du Japon
+
+817.026.2
+
+Position tarifaire
+
+Désignation
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+uwabamisou (Elatostoma umbellatum var. majus) et
+produits transformés qui en sont dérivés
+
+0703.2000
+0710.8090
+0711.9090
+0712.9081/9089
+
+ail de la Sainte-Victoire (Allium victorialis subsp.
+Platyphyllum) et produits transformés qui en sont
+dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+cirse du Japon (Cirsium japonicum) et produits
+transformés qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+yobusumaso (honma) (Cacalia hastata ssp. orientalis)
+et produits transformés qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+Synurus pungens (oyamabokuchi) et produits transformés qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+prêle des champs (Equisetum arvense) et produits
+transformés qui en sont dérivés
+
+0810.9098
+0811.9090
+0812.9080
+0813.4099
+
+Actinidia polygama (vin d’argent) et produits transformés qui en sont dérivés
+
+0714.40
+
+Taro (Colocasia esculenta) et produits transformés
+qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+0714.90
+
+Yacon (Smallanthus sonchifolius) et produits transformés qui en sont dérivés
+
+e) Produits composés contenant plus de 50 % de produits visés dans
+les rubriques a à d de la présente annexe.
+
+9
+
+817.026.2
+
+10
+
+Denrées alimentaires et objets usuels
