@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "416.011"
 title: "Standeskommissionsbeschluss über Ausbildungsbeiträge"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/5120/de"
+version: "2012-11-20"
+source: "https://www.lexfind.ch/tolv/5123/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1386"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – November 2012
 
 416.011
 
@@ -17,16 +17,15 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 Standeskommissionsbeschluss
 über Ausbildungsbeiträge
-vom 5. Juli 1994 1
+vom 5. Juli 19941
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 2 der Verordnung über Ausbildungsbeiträge vom 20. Juni 1994,
 beschliesst:
-Art. 1 2
+Art. 12
 1
 
-Als anrechenbare Ausbildungs- und Lebenshaltungskosten werden folgende Beträge pro Jahr (zwei Semester) anerkannt (für einsemestrige Ausbildungen reduzieren
-sich die Beiträge um die Hälfte).
+Als anrechenbare Ausbildungs- und Lebenshaltungskosten werden folgende Beträge pro Jahr (zwei Semester) anerkannt (für einsemestrige Ausbildungen reduzieren sich die Beiträge um die Hälfte).
 1.
 a)
 b)
@@ -76,31 +75,28 @@ Taschengeld für Mündige
 
 Auswärtige Unterkunft und Verpflegung gemäss Abs. 1 Ziff. 2 lit. c dieses Artikels
 kann nur dann geltend gemacht werden, wenn der Ausbildungsort vom Wohnort der
-Eltern des Bewerbers * aus nicht innerhalb einer Stunde mit öffentlichen Verkehrsmitteln erreicht werden kann.
+Eltern des Bewerbers* aus nicht innerhalb einer Stunde mit öffentlichen Verkehrsmitteln erreicht werden kann.
 3
 
 Bietet eine Ausbildungsstätte ein Internat an, können nur diese Pensionskosten
 geltend gemacht werden.
-
-1 Mit Revisionen vom 18. April 2000, 3. Februar 2004, 27. Juni 2006, 12. September 2006, 20. Februar
-2007, 9. Oktober 2007 und 11. August 2008.
+1 Mit Revisionen vom 18. April 2000, 3. Februar 2004, 27. Juni 2006, 12. September 2006, 20. Februar 2007, 9. Oktober 2007 und 11. August 2008.
 2 Abgeändert (Abs. 2) durch StKB vom 24. Oktober 2006.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Ausbildungs- und
-Lebenshaltungskosten
+Ausbildungsund Lebenshaltungskosten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – November 2012
 
 416.011
 
 2
 
-Art. 2 1
-Grundlage für die
-Berechnung von
-Stipendien und
-Studiendarlehen
+Art. 21
+Grundlage für
+die Berechnung
+von Stipendien
+und Studiendarlehen
 
 1
 
@@ -119,24 +115,21 @@ Der Gesuchsteller ist auf die Konsequenzen des provisorischen Entscheides besond
 Das Erziehungsdepartement kommt auf den provisorischen Entscheid zurück und
 entscheidet definitiv, sobald eine rechtskräftige Steuereinschätzung vorliegt, die
 weniger als drei Jahre zurückliegt.
-Art. 2a 2
+Art. 2a2
 Provisorische
 Stipendiengutsprache bei Härtefällen
 
 1
 
-Sind seit der letzten definitiven Steuereinschätzung in den Einkommens- und Vermögensverhältnissen der Eltern bzw. des Gesuchstellers besondere Verhältnisse im
-Sinne von Art. 167 Abs. 1 StG eingetreten, so wird eine provisorische Stipendiengutsprache vorgenommen.
+Sind seit der letzten definitiven Steuereinschätzung in den Einkommens- und Vermögensverhältnissen der Eltern bzw. des Gesuchstellers besondere Verhältnisse
+im Sinne von Art. 167 Abs. 1 StG eingetreten, so wird eine provisorische Stipendiengutsprache vorgenommen.
 2
 
 Das Erziehungsdepartement kommt auf den provisorischen Entscheid zurück und
 entscheidet definitiv, sobald eine rechtskräftige Steuereinschätzung vorliegt, welche
 die neuen Verhältnisse berücksichtigt.
-Art. 3 3
-Zumutbare
-ternbeiträge
-
-El-
+Art. 33
+Zumutbare Elternbeiträge
 
 1
 
@@ -151,21 +144,21 @@ Den Eltern gleichgestellt sind
 a) der überlebende Elternteil und, wenn die Erbschaft noch nicht geteilt ist, die
 Erbengemeinschaft.
 b) Stief- und Pflegeeltern.
-4
 
-Sofern die Eltern geschieden sind, sind die Einkommens- und Vermögensverhältnisse des Inhabers der elterlichen Sorge massgebend, es sei denn, der andere Elternteil trägt die Ausbildungskoten ganz oder teilweise.
 1 Abgeändert durch StKB vom 18. April 2000, 27. Juni 2006 und 24. Oktober 2006.
 2 Eingefügt durch StKB vom 9. Oktober 2007.
 3 Eingefügt (Abs. 6) durch StKB vom 18. April 2000. Aufgehoben (bisheriger Abs. 2) durch StKB vom
 3. Februar 2004 (Inkrafttreten: 1. August 2004). Abgeändert (Abs. 4) durch StKB vom 27. Juni 2006.
 Abgeändert (Abs. 5) durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch StKB vom 24. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – November 2012
+3
 
 416.011
 
-3
+4
 
+Sofern die Eltern geschieden sind, sind die Einkommens- und Vermögensverhältnisse des Inhabers der elterlichen Sorge massgebend, es sei denn, der andere Elternteil trägt die Ausbildungskoten ganz oder teilweise.
 5
 
 Ist ein Elternteil eines Bewerbers geschieden und wieder verheiratet oder hat er
@@ -173,39 +166,30 @@ sich nach Auflösung einer eingetragenen Partnerschaft verheiratet oder eine neu
 Partnerschaft eintragen lassen, wird das gemeinsame anrechenbare Einkommen
 des Ehepaares bzw. der eingetragenen Partner durch Zwei geteilt. Von den für die
 Bewerberin oder den Bewerber zustehenden Alimenten werden 2/3 als Eigenleistung angerechnet.
-Art. 4 1
+Art. 41
 1
 
 Stehen weitere Kinder in einer beruflichen Ausbildung, sind die zumutbaren Elternbeiträge durch die Anzahl der sich in beruflicher Ausbildung befindenden Kinder zu
 teilen.
 
-Aufteilung
-der
+Aufteilung der
 zumutbaren Elternbeiträge
 
 2
 
-Bei Bewerbern gemäss Art. 7 Abs. 3 des Gesetzes über Ausbildungsbeiträge gilt
+Bei Bewerbern gemäss Art. 8 Abs. 3 des Gesetzes über Ausbildungsbeiträge gilt
 diese Regelung nicht.
-Art. 5 2
+Art. 52
 1
 
 Zwei Drittel des Nettoeinkommens eines Bewerbers mit vertraglichem Ausbildungslohn wird als Eigenleistung angerechnet.
 2
 
-2
-
-Bei berufsbegleitender Ausbildung werden /3 des steuerpflichtigen Einkommens
+Bei berufsbegleitender Ausbildung werden 2/3 des steuerpflichtigen Einkommens
 des Bewerbers als Eigenleistung angerechnet.
 3
 
-Eigenleistungen
-des Bewerbers
-oder der Bewerberin
-
-1
-
-Verheirateten oder in eingetragener Partnerschaft lebenden Bewerbern werden /4
+Verheirateten oder in eingetragener Partnerschaft lebenden Bewerbern werden 1/4
 des gemeinsamen steuerpflichtigen Einkommens als Eigenleistung angerechnet.
 4
 
@@ -217,24 +201,28 @@ a) für die ersten 24 Monate Erwerbstätigkeit je Fr. 100.—
 b) für die weiteren Monate Erwerbstätigkeit je Fr. 200.—
 Ersparnisse zugemutet, wobei diese als Eigenleistung auf die voraussichtlichen
 Ausbildungsjahre verteilt werden.
-Art. 6 3
-In Ausnahmefällen entscheidet die Stipendienkommission über die zumutbaren Eigenleistungen des Bewerbers, die zumutbaren Leistungen der Eltern oder anderer
-gesetzlich Verpflichteter.
 
-1 Abgeändert (Abs. 2) durch StKB vom 24. Oktober 2006.
+1 Abgeändert (Abs. 2) durch StKB vom 24. Oktober 2006 und 20. November 2012.
 2 Aufgehoben (bisheriger Abs. 5) durch StKB vom 3. Februar 2004 (Inkrafttreten: 1. August 2004).
 Abgeändert (Abs. 3) durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch StKB vom 24. Oktober 2006.
-3 Abgeändert durch StKB vom 24. Oktober 2006.
 
-Ausnahmefälle
+Eigenleistungen
+des Bewerbers
+oder der Bewerberin
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – November 2012
 
 416.011
 
 4
 
-Art. 7 1
+Art. 61
+Ausnahmefälle
+
+In Ausnahmefällen entscheidet die Stipendienkommission über die zumutbaren Eigenleistungen des Bewerbers, die zumutbaren Leistungen der Eltern oder anderer
+gesetzlich Verpflichteter.
+Art. 72
+
 Studiendarlehen
 
 1
@@ -263,7 +251,7 @@ Besondere Fälle
 Die Stipendienkommission kann in besonderen Fällen:
 a) die Verzinsung ab Bezug eines Studiendarlehens anordnen;
 b) den fälligen Darlehenszins kapitalisieren lassen.
-Art. 9 2
+Art. 93
 
 Verweigerung
 des Elternbeitrages
@@ -277,38 +265,44 @@ Ausbildungsbeiträge
 
 Stipendium und Studiendarlehen zusammen dürfen die anrechenbaren Kosten nicht
 überschreiten.
-Art. 11 3
+Art. 114
 
 Schulgelder
 
 1
 
 Schulgeldbeiträge werden ausgerichtet an:
-a) Ausbildungsstätten, mit deren Träger Vereinbarungen bestehen;
-b) Ausbildungsstätten, welche in interkantonalen Vereinbarungen erfasst sind;
-c) weitere von der Standeskommission gemäss Anhang III anerkannte Ausbildungsstätten.
+
+1 Abgeändert durch StKB vom 24. Oktober 2006.
+2 Abgeändert (Abs. 5) durch StKB vom 27. Juni 2006. Abgeändert durch StKB vom 24. Oktober 2006.
+3 Abgeändert durch StKB vom 24. Oktober 2006.
+4 Abgeändert durch StKB vom 27. Juni 2006. Angefügt (Abs. 2 und 3) durch StKB vom 11. August
+2008 (Inkrafttreten: 1. August 2008).
+
+Gesetzessammlung Appenzell I. Rh. – November 2012
+5
+
+a)
+b)
+c)
+
+416.011
+
+Ausbildungsstätten, mit deren Träger Vereinbarungen bestehen;
+Ausbildungsstätten, welche in interkantonalen Vereinbarungen erfasst sind;
+weitere von der Standeskommission gemäss Anhang III anerkannte Ausbildungsstätten.
+
 2
 
 Für die Rückzahlung von Schulgeldern gemäss Art. 12 Abs. 2 des Gesetzes über
 Ausbildungsbeiträge richtet sich die Berechnung der zumutbaren Eigenleistungen
 nach den Art. 2 bis 6 dieses Standeskommissionsbeschlusses.
-
-1 Abgeändert (Abs. 5) durch StKB vom 27. Juni 2006. Abgeändert durch StKB vom 24. Oktober 2006.
-2 Abgeändert durch StKB vom 24. Oktober 2006.
-3 Abgeändert durch StKB vom 27. Juni 2006. Angefügt (Abs. 2 und 3) durch StKB vom 11. August
-2008 (Inkrafttreten: 1. August 2008).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-5
-
-416.011
-
 3
 
 Für Kantonseinwohner, die zu Beginn der Ausbildung das 40. Altersjahr erfüllt haben, gilt abweichend zur Regelung gemäss Abs. 2 dieses Artikels:
 a) Art. 5 Abs. 5 dieses Standeskommissionsbeschlusses gelangt nicht zur Anwendung;
 b) sie zahlen das Schulgeld stets zurück, wenn die letzte definitive Steuerveranlagung älter als drei Jahre ist.
-Art. 12 1
+Art. 121
 Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. August
 1994 in Kraft.
 
@@ -316,14 +310,14 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. August
 
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – November 2012
 
 416.011
 
 6
 
-Anhang l 1
-Zumutbare Elternbeiträge bei Bewerbern, welche die Voraussetzungen von Art. 7
+Anhang l1
+Zumutbare Elternbeiträge bei Bewerbern, welche die Voraussetzungen von Art. 8
 Abs. 3 des Gesetzes über die Ausbildungsbeiträge nicht erfüllen.
 Anrechenbares Einkommen
 
@@ -459,16 +453,16 @@ Fr.
 
 Je weitere Fr. 1000.— anrechenbares Einkommen erhöht sich der zumutbare Elternbeitrag um Fr. 600.—.
 
-1 Abgeändert (Einleitungssatz) durch StKB vom 24. Oktober 2006.
+1 Abgeändert (Einleitungssatz) durch StKB vom 24. Oktober 2006 und 20. November 2012.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – November 2012
 
 416.011
 
 7
 
-Anhang II 1
-Zumutbare Elternbeiträge bei Bewerbern, welche die Voraussetzungen von Art. 7
+Anhang II1
+Zumutbare Elternbeiträge bei Bewerbern, welche die Voraussetzungen von Art. 8
 Abs. 3 des Gesetzes über die Ausbildungsbeiträge erfüllen.
 Anrechenbares Einkommen
 
@@ -608,15 +602,15 @@ Fr.
 
 Je weitere Fr. 2000.— anrechenbares Einkommen erhöht sich der zumutbare Elternbeitrag um Fr. 600.—.
 
-1 Abgeändert (Einleitungssatz) durch StKB vom 24. Oktober 2006.
+1 Abgeändert (Einleitungssatz) durch StKB vom 24. Oktober 2006 und 20. November 2012.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – November 2012
 
 416.011
 
 8
 
-Anhang III 1
+Anhang III1
 1
 
 Weitere für die Ausrichtung von Schulgeldbeiträgen von der Standeskommission
@@ -637,7 +631,6 @@ Gymnasium Marienburg, Rheineck, für Schüler und Schülerinnen aus dem Bezirk O
 2
 
 Hinsichtlich der in lit. a und b von Abs. 1 dieses Anhanges genannten Ausbildungsstätten gilt zudem:
-
 a)
 
 bezogen auf einen bestimmten Studiengang wird jene Ausbildungsstätte anerkannt, welche Appenzell am nächsten liegt, es sei denn, eine entferntere Schule sei für den Kanton insgesamt die billigere;
