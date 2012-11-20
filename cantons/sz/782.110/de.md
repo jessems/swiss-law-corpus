@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "782.110"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82556/de"
+version: "2012-11-21"
+source: "https://www.lexfind.ch/tolv/82559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16742"
 format: "pdf-layout"
 ---
@@ -23,18 +23,16 @@ beschliesst:
 
 ###### § 1[^3] Regierungsrat
 
-<sup>1</sup> Der Regierungsrat übt die Aufsicht über den Strassenverkehr aus.
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über den Strassenverkehr aus.
 
 <sup>2</sup> Ihm obliegen:
 
 - a) die Festsetzung der Ausweis- und Prüfungsgebühren sowie der Gebühren für andere Bewilligungen und staatliche Verrichtungen;
-- b) der Abschluss von Kollektiv-Haftpflichtversicherungsverträgen für Radfahrer und für Halter von Motorfahrzeugen mit Tagesausweisen (Art. 35 Abs. 1 und Art. 21 Abs. 1 der Verordnung über Haftpflicht und Versicherungen im Strassenverkehr, vom 20. November 1959 [VVV]);
-- c) die Beurteilung von Beschwerden gegenüber Verfügungen des kantonalen Verkehrsamtes und des Militär- und Polizeidepartementes, soweit nicht gemäss § 4a das Verwaltungsgericht zuständig ist;
-- d) die Erstattung von kantonalen Vernehmlassungen nach Massgabe bundesrechtlicher Vorschriften.
+- b) die Beurteilung von Beschwerden gegenüber Verfügungen des kantonalen Verkehrsamtes und des zuständigen Departementes, soweit nicht gemäss § 4a das Verwaltungsgericht zuständig ist.
 
 ###### § 2[^4] Zuständiges Departement
 
-Dem zuständigen Departement obliegen:
+Dem vom Regierungsrat bezeichneten Departement obliegen:
 
 - a) die Aufsicht über das kantonale Verkehrsamt;
 - b) die Erteilung von Bewilligungen für motor- und radsportliche Veranstaltungen (Art. 52 Abs. 2-4 SVG, Art. 31 VVV);
@@ -66,15 +64,9 @@ Die zuständige Strassenaufsichtsbehörde erteilt die in Art. 20 Abs. 1 und 2 un
 
 # II. Fahrräder[^7]
 
-###### § 5[^8] Bezugsstellen
+###### § 5[^8]
 
-<sup>1</sup> Die Vignette für Fahrräder kann bei den Postämtern bezogen werden. Das kantonale Verkehrsamt kann, wenn dafür ein Bedürfnis besteht, andere Abgabestellen bezeichnen.
-
-<sup>2</sup> Die Vignetten werden den Postämtern und anderen Abgabestellen vom kantonalen Verkehrsamt zur Verfügung gestellt.
-
-###### § 6[^9] Gebühr
-
-Der Regierungsrat setzt die Gebühr für die Fahrradvignette fest. Sie richtet sich nach den Selbstkosten des Kantons, die auf den nächsten ganzen Franken aufgerundet werden.
+###### § 6[^9]
 
 # III. Schlussbestimmungen
 
@@ -94,15 +86,15 @@ Mit Inkrafttreten dieser Verordnung sind die ihr widersprechenden Vorschriften d
 
 <sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 15-407 mit Änderungen vom 30. November 1972 (GS 16-206), vom 25. Oktober 1989 (GS 17-850) und vom 25. Oktober 2006 (GS 21-92).
+[^1]: GS 15-407 mit Änderungen vom 30. November 1972 (GS 16-206), vom 25. Oktober 1989 (GS 17-850), vom 25. Oktober 2006 (GS 21-92) und vom 21. November 2012 (GS 23-59).
 [^2]: SRSZ 100.000.
-[^3]: Abs. 2 Buchstabe c in der Fassung vom 25. Oktober 1989; in Kraft getreten am 1. Januar 1990 (Abl 1989 1203).
-[^4]: Fassung vom 25. Oktober 1989.
+[^3]: Abs. 1 und Abs. 2 Bst. b in der Fassung vom und Abs. 2 Bst. c und d aufgehoben am 21. November 2012.
+[^4]: Fassung vom 21. November 2012und Bst. a bis e in der Fassung vom 25. Oktober 1989.
 [^5]: Aufgehoben am 25. Oktober 1989.
 [^6]: Neu eingefügt am 25. Oktober 1989.
-[^7]: Fassung vom 25. Oktober 2006; in Kraft getreten am 1. Januar 2008 (Abl 2007 1883).
-[^8]: Abs. 1 und 2 in der Fassung vom und Abs. 3 und 4 aufgehoben am 25. Oktober 2006.
-[^9]: Überschrift und Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 25. Oktober 2006.
+[^7]: Aufgehoben am 21. November 2012.
+[^8]: Aufgehoben am 21. November 2012.
+[^9]: Aufgehoben am 21. November 2012.
 [^10]: GS 11-135.
 [^11]: GS 11-294.
 [^12]: GS 13-472.
