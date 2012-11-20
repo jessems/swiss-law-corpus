@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2012-11-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121107/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121107-it-pdf-a.pdf"
+version: "2012-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 7 novembre 2012)
+del 16 maggio 2007 (Stato 28 novembre 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -218,8 +218,8 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori o
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
 certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
-modificato in ultimo dal regolamento di esecuzione (UE)
-n. 644/2012, GU L 187 del 17.7.2012, pag. 18.
+modificato in ultimo dal regolamento di esecuzione
+(UE) n. 1036/2012, GU L 308 dell’8.11.2012, pag. 13.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -240,12 +240,11 @@ trattati destinati al consumo
 umano
 
 Decisione 2007/777/CE della Commissione, del
-29 novembre 2007, che definisce le condizioni sanitarie e
-di polizia sanitaria nonché i modelli dei certificati per le
-importazioni da paesi terzi di prodotti a base di carne e
-stomaci, vesciche e intestini trattati destinati al consumo
-umano e abroga la decisione 2005/432/CE, GU L 312
-del 30.11.2007, pag. 49;
+29 novembre 2007, che definisce le condizioni sanitarie e di
+polizia sanitaria nonché i modelli dei certificati per le importazioni da paesi terzi di prodotti a base di carne e stomaci, vesciche e intestini trattati destinati al consumo umano e abroga la
+decisione 2005/432/CE, GU L 312 del 30.11.2007, pag. 49;
+modificata in ultimo dal regolamento di esecuzione
+(UE) n. 1036/2012, GU L 308 dell’8.11.2012, pag. 13.
 
 17
 
@@ -259,8 +258,9 @@ nov. 2011 (RU 2011 5041), del 29 dic. 2011 (RU 2012 375), del 16 gen. 2012
 O dell’UFV del 28 feb. 2012 (RU 2012 961), del 29 mar. 2012 (RU 2012 1607),
 del 16 mag. 2012 (RU 2012 2857), dell’11 giu. 2012 (RU 2012 3469), del 27 giu. 2012
 (RU 2012 3795), del 21 ago. 2012 (RU 2012 4491), del 3 set. 2012 (RU 2012 4609),
-del 4 ott. 2012 (RU 2012 5429), del 24 ott. 2012 (RU 2012 5831) e del 31 ott. 2012,
-in vigore dal 7 nov. 2012 (RU 2012 6011).
+del 4 ott. 2012 (RU 2012 5429), del 24 ott. 2012 (RU 2012 5831), del 31 ott. 2012
+(RU 2012 6011) del 20 nov. 2012 (RU 2012 6603) e del 19 nov. 2012, in vigore dal 28
+nov. 2012 (RU 2012 6435).
 
 916.443.106
 
@@ -270,8 +270,6 @@ Categoria
 
 Testo normativo dell’UE
 
-modificata in ultimo dalla decisione di esecuzione
-2012/479/UE, GU L 219 del 17.8.2012, pag. 23.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -459,13 +457,13 @@ origine animale e ai prodotti derivati non destinati al consumo
 umano, e della direttiva 97/78/CE del Consiglio per quanto
 riguarda taluni campioni e articoli non sottoposti a controlli
 veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 749/2011,
-GU L 198 del 30.7.2011, pag. 3.
-Decisione 2007/453/CE della Commissione, del 29 giugno
-2007, che fissa la qualifica sanitaria con riguardo alla BSE di
-uno Stato membro, di un paese terzo o di una delle loro regioni
-sulla base del loro rischio di BSE, GU L 172 del 30.6.2007,
-pag. 84;
+modificato in ultimo dal regolamento (UE) n. 1063/2012,
+GU L 314 del 14.11.2012, pag. 5.
+Decisione 2007/453/CE della Commissione, del
+29 giugno 2007, che fissa la qualifica sanitaria con riguardo
+alla BSE di uno Stato membro, di un paese terzo o di una delle
+loro regioni sulla base del loro rischio di BSE, GU L 172 del
+30.6.2007, pag. 84;
 modificata in ultimo dalla decisione di esecuzione
 2012/489/UE, GU L 231 del 28.8.2012, pag. 13.
 
@@ -530,7 +528,7 @@ da cui sono autorizzate le importazioni di molluschi bivalvi,
 echinodermi, tunicati, gasteropodi marini e prodotti della
 pesca, GU L 320 del 18.11.2006, pag. 53;
 modificata in ultimo dalla decisione di esecuzione
-2012/650/UE, GU L 288 del 19.10.2012, pag. 13.
+2012/692/UE, GU L 308 dell’8.11.2012, pag. 25.
 
 17. cani, gatti e furetti
 
@@ -822,8 +820,8 @@ loro parti autorizzati a introdurre nell’Unione europea
 determinati animali e carni fresche e che definisce le
 condizioni di certificazione veterinaria, GU L 73 del 20.3.2010,
 pag. 1;
-modificato in ultimo dal regolamento di esecuzione (UE)
-n. 644/2012, GU L 187 del 17.7.2012, pag. 18.
+modificato in ultimo dal regolamento di esecuzione
+(UE) n. 1036/2012, GU L 308 dell’8.11.2012, pag. 13.
 Decisione 2005/290/CE della Commissione, del 4 aprile 2005,
 che stabilisce certificati semplificati per l’importazione di
 sperma della specie bovina e di carni fresche della specie
@@ -1086,8 +1084,8 @@ importazioni da Paesi terzi di prodotti a base di carne e
 stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE, GU L 312
 del 30.11.2007, pag. 49;
-modificata in ultimo dalla decisione di esecuzione
-2012/479/UE, GU L 219 del 17.8.2012, pag. 23.
+modificata in ultimo dal regolamento di esecuzione
+(UE) n. 1036/2012, GU L 308 dell’8.11.2012, pag. 13.
 
 17. preparazioni di carni
 
@@ -1143,11 +1141,12 @@ Testo normativo dell’UE
 20. involucri di origine
 animale
 
-Regolamento (CE) n. 999/2001 del Parlamento europeo e del
-Consiglio, del 22 maggio 2001, recante disposizioni per la
-prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 189/2011,
-GU L 53 del 26.2.2011, pag. 56.
+Regolamento (CE) n. 999/2001 del Parlamento europeo e
+del Consiglio, del 22 maggio 2001, recante disposizioni per la
+prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001,
+pag. 1;
+modificato in ultimo dal regolamento (UE) n. 1064/2012,
+GU L 314 del 14.11.2012, pag. 13.
 Decisione 2003/779/CE della Commissione, del 31 ottobre
 2003, che stabilisce le norme di polizia sanitaria e di certificazione veterinaria per l’importazione di involucri di origine
 animale da paesi terzi, GU L 285 dell’1.11.2003, pag. 38;
@@ -1169,8 +1168,7 @@ Regolamento (CE) n. 1069/2009 del Parlamento europeo e del
 Consiglio, del 21 ottobre 2009, recante norme sanitarie relative
 ai sottoprodotti di origine animale e ai prodotti derivati non
 destinati al consumo umano e che abroga il regolamento (CE)
-n. 1774/2002 (regolamento sui sottoprodotti di origine
-animale), GU L 300 del 14.11.2009, pag. 1;
+n. 1774/2002 (regolamento sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag. 1;
 modificato in ultimo dalla direttiva 2010/63/UE, GU L 276 del
 20.10.2010, pag. 33.
 Regolamento (UE) n. 142/2011 della Commissione, del
@@ -1180,9 +1178,7 @@ Consiglio recante norme sanitarie relative ai sottoprodotti di
 origine animale e ai prodotti derivati non destinati al consumo
 umano, e della direttiva 97/78/CE del Consiglio per quanto
 riguarda taluni campioni e articoli non sottoposti a controlli
-veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 749/2011,
-GU L 198 del 30.7.2011, pag. 3.
+veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1.
 
 22. pesci, molluschi, crostacei d’acquacoltura e prodotti
 di questi animali e animali
@@ -1198,6 +1194,8 @@ Commissione, dell’11 aprile 2011, che modifica il regolamento
 all’immissione sul mercato di partite di ostriche giapponesi
 destinate agli Stati membri, o parti degli stessi, che applicano
 misure nazionali in relazione all’Ostreid herpesvirus 1 μνar
+(OsHV-1 μνar) approvate a norma della decisione
+2010/221/UE, GU L 97 del 12.4.2011, pag. 9.
 
 17
 
@@ -1209,8 +1207,6 @@ Agricoltura
 
 Testo normativo dell’UE
 
-(OsHV-1 μνar) approvate a norma della decisione
-2010/221/UE, GU L 97 del 12.4.2011, pag. 9.
 Decisione 2008/946/CE della Commissione, del 12 dicembre
 2008, recante modalità di applicazione della direttiva
 2006/88/CE del Consiglio per quanto riguarda le prescrizioni in
@@ -1276,6 +1272,8 @@ deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
 n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005,
 pag. 27;
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 809/2011, GU L 207 del 12.8.2011, pag. 1.
 
 18
 
@@ -1287,8 +1285,6 @@ Categoria
 
 Testo normativo dell’UE
 
-modificato in ultimo dal regolamento di esecuzione (UE)
-n. 809/2011, GU L 207 del 12.8.2011, pag. 1.
 27. derrate alimentari
 contenenti prodotti trasformati sia di origine
 animale sia di origine
@@ -1343,6 +1339,18 @@ centrale nucleare di Fukushima e che abroga il regolamento di
 esecuzione (UE) n. 284/2012, GU L 299 del 27.10.2012,
 pag. 31.
 
+2. carni fresche di pollame,
+ratiti, selvaggina da penna
+selvatica e d’allevamento;
+preparazioni e prodotti a
+base di tali carni; alimenti
+greggi per animali da
+
+Decisione 2005/692/CE della Commissione, del
+6 ottobre 2005, recante alcune misure di protezione contro
+l’influenza aviaria in diversi paesi terzi, GU L 263
+dell’8.10.2005, pag. 20;
+
 19
 
 916.443.106
@@ -1353,26 +1361,16 @@ Categoria
 
 Testo normativo dell’UE
 
-2. carni fresche di pollame,
-ratiti, selvaggina da penna
-selvatica e d’allevamento;
-preparazioni e prodotti a
-base di tali carni; alimenti
-greggi per animali da
 compagnia e materie prime
 non trasformate per mangimi
 derivati da tali carni;
-
-Decisione 2005/692/CE della Commissione, del
-6 ottobre 2005, recante alcune misure di protezione contro
-l’influenza aviaria in diversi paesi terzi, GU L 263
-dell’8.10.2005, pag. 20;
-modificata in ultimo dalla decisione di esecuzione
-2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
-
 uova per il consumo umano;
 trofei di caccia non trattati di
 qualsiasi tipo di uccelli
+
+modificata in ultimo dalla decisione di esecuzione
+2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
+
 3. molluschi bivalvi vivi
 
 Decisione 2008/866/CE della Commissione, del
@@ -1412,6 +1410,12 @@ bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
 pag. 9;
 modificata in ultimo dalla decisione di esecuzione
 2011/723/UE, GU L 288 del 5.11.2011, pag. 26.
+Decisione 2010/381/UE della Commissione, dell’8 luglio 2010,
+relativa a misure urgenti da applicare alle partite di prodotti
+dell’acquicoltura importati dall’India e destinati al consumo
+umano, GU L 174 del 9.7.2010, pag. 51;
+modificata in ultimo dalla decisione di esecuzione
+2012/690/UE, GU L 308 dell’8.11.2012, pag. 21.
 
 20
 
@@ -1423,15 +1427,6 @@ Categoria
 
 Testo normativo dell’UE
 
-Decisione 2010/220/UE della Commissione, del
-16 aprile 2010, relativa a misure d’emergenza che si applicano
-alle partite di prodotti della pesca d’allevamento importati
-dall’Indonesia e destinati al consumo umano, versione della
-GU L 97 del 17.4.2010, pag. 17.
-Decisione 2010/381/UE della Commissione, dell’8 luglio 2010,
-relativa a misure urgenti da applicare alle partite di prodotti
-dell’acquicoltura importati dall’India e destinati al consumo
-umano, versione della GU L 174 del 9.7.2010, pag. 51.
 5. pesci vivi e prodotti
 dell’acquacoltura
 

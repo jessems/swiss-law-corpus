@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-11-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121107/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121107-fr-pdf-a.pdf"
+version: "2012-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 7 novembre 2012)
+du 16 mai 2007 (Etat le 28 novembre 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -214,14 +214,14 @@ proboscidiens; abeilles et
 bourdons
 
 Règlement (UE) no 206/2010 de la Commission du
-12 mars 2010 établissant des listes des pays tiers, territoires ou
-parties de pays tiers ou territoires en provenance desquels
+12 mars 2010 établissant des listes des pays tiers, territoires
+ou parties de pays tiers ou territoires en provenance desquels
 l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 644/2012, JO L 187 du 17.7.2012, p. 18.
+modifié en dernier lieu par le règlement d’exécution
+(UE) no 1036/2012, JO L 308 du 8.11.2012, p. 13.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -246,8 +246,8 @@ de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
-modifiée en dernier lieu par la décision d’exécution
-2012/479/UE, JO L 219 du 17.8.2012, p. 23.
+modifiée en dernier lieu par le règlement d’exécution
+(UE) no 1036/2012, JO L 308 du 8.11.2012, p. 13.
 
 17
 
@@ -261,8 +261,9 @@ du 10 nov. 2011 (RO 2011 5041), du 29 déc. 2011 (RO 2012 375), du 16 janv. 2012
 l’OVF du 28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607),
 du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du 27 juin 2012
 (RO 2012 3795), du 21 août 2012 (RO 2012 4491), du 3 sept. 2012 (RO 2012 4609),
-du 4 oct. 2012 (RO 2012 5429), du 24 oct. 2012 (RO 2012 5831) et du 31 oct. 2012, en
-vigueur depuis le 7 nov. 2012 (RO 2012 6011).
+du 4 oct. 2012 (RO 2012 5429), du 24 oct. 2012 (RO 2012 5831), du 31 oct. 2012
+(RO 2012 6011), du 20 nov. 2012 (RO 2012 6603) et du 19 nov. 2012, en vigueur depuis
+le 28 nov. 2012 (RO 2012 6435).
 
 Ordonnance sur les contrôles OITE
 
@@ -534,7 +535,7 @@ Décision 2006/766/CE de la Commission du 6 novembre 2006
 desquels l’importation de mollusques bivalves, d’échinodermes, de tuniciers, de gastéropodes marins et de produits de
 la pêche est autorisée, JO L 320 du 18.11.2006, p. 53;
 modifiée en dernier lieu par la décision d’exécution
-2012/650/UE, JO L 288 du 19.10.2012, p. 13.
+2012/692/UE, JO L 308 du 8.11.2012, p. 25.
 
 17. chiens, chats et furets
 
@@ -858,8 +859,8 @@ l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 644/2012, JO L 187 du 17.7.2012, p. 18.
+modifié en dernier lieu par le règlement d’exécution
+(UE) no 1036/2012, JO L 308 du 8.11.2012, p. 13.
 Décision 2005/290/CE de la Commission du 4 avril 2005
 établissant des certificats simplifiés pour l’importation de
 sperme de l’espèce bovine et de viandes fraîches de l’espèce
@@ -1136,8 +1137,8 @@ Catégorie
 
 Texte législatif de l’UE
 
-modifiée en dernier lieu par la décision d’exécution
-2012/479/UE, JO L 219 du 17.8.2012, p. 23.
+modifiée en dernier lieu par le règlement d’exécution
+(UE) no 1036/2012, JO L 308 du 8.11.2012, p. 13.
 17. préparations de viandes
 
 Décision 2000/572/CE de la Commission du 8 septembre 2000
@@ -1186,14 +1187,14 @@ JO L 175 du 10.7.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 957/2012, JO L 287 du 18.10.2012, p. 5.
 
-20. boyaux d’animaux
-destinés à l’enrobage
+20. boyaux d’animaux pour
+enveloppes à saucisses
 
 Règlement (CE) no 999/2001 du Parlement européen et du
 Conseil du 22 mai 2001 fixant les règles pour la prévention, le
 contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
-modifié en dernier lieu par le règlement (UE) n° 189/2011,
-JO L 53 du 26.2.2011, p. 56.
+modifié en dernier lieu par le règlement (UE) n° 1064/2012,
+JO L 314 du 14.11.2012, p. 13.
 Décision 2003/779/CE de la Commission du 31 octobre 2003
 établissant les conditions sanitaires et la certification vétérinaire requises à l’importation de boyaux d’animaux en
 provenance de pays tiers, JO L 285 du 1.11.2003, p. 38;
@@ -1461,20 +1462,16 @@ importés du Bangladesh et destinés à la consommation
 humaine, JO L 205 du 1.8.2008, p. 49;
 modifiée en dernier lieu par la décision d’exécution
 2011/742/UE, JO L 297 du 16.11.2011, p. 68.
-Décision 2008/866/CE de la Commission du 12 novembre
-2008 concernant des mesures d’urgence suspendant
-l’importation de certains mollusques bivalves destinés à la
-consommation humaine en provenance du Pérou, JO L 307 du
-18.11.2008, p. 9;
+Décision 2008/866/CE de la Commission du
+12 novembre 2008 concernant des mesures d’urgence suspendant l’importation de certains mollusques bivalves destinés à
+la consommation humaine en provenance du Pérou, JO L 307
+du 18.11.2008, p. 9;
 modifiée en dernier lieu par la décision d’exécution
 2011/723/UE, JO L 288 du 5.11.2011, p. 26.
-Décision 2010/220/UE de la Commission du 16 avril 2010 sur
-les mesures d’urgence applicables aux lots de produits de la
-pêche issus de l’aquaculture, importés d’Indonésie et destinés à
-la consommation humaine, version du JO L 97 du 17.4.2010,
-p. 17.
 Décision 2010/381/UE de la Commission du 8 juillet 2010
-relative à des mesures d’urgence applicables aux lots de produits de l’aquaculture importés d’Inde et destinés à la consommation humaine, version du JO L 174 du 9.7.2010, p. 51.
+relative à des mesures d’urgence applicables aux lots de produits de l’aquaculture importés d’Inde et destinés à la consommation humaine, JO L 174 du 9.7.2010, p. 51;
+modifiée en dernier lieu par la décision d’exécution
+2012/690/UE, JO L 308 du 8.11.2012, p. 21.
 
 5. poissons vivants et
 produits d’aquaculture
@@ -1484,16 +1481,6 @@ Règlement (CE) no 1252/2008 de la Commission du
 et suspendant les importations dans la Communauté de lots de
 certains animaux d’aquaculture en provenance de Malaisie,
 version du JO L 337 du 16.12.2008, p. 76.
-
-21
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif de l’UE
 
 6. denrées alimentaires ou
 aliments pour animaux
@@ -1505,6 +1492,16 @@ Règlement (CE) no 1135/2009 de la Commission du
 particulières et abrogeant la décision 2008/798/CE, version du
 JO L 311 du 26.11.2009, p. 3, rectifié au JO L 161 du
 29.6.2010, p. 12
+
+21
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif de l’UE
 
 7. produits d’origine animale
 destinés à l’alimentation
