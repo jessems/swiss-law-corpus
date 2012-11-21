@@ -3,124 +3,93 @@ jurisdiction: "BE"
 number: "439.182.5"
 title: "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK)"
 lang: "de"
-version: "2009-05-14"
-source: "https://www.lexfind.ch/tolv/131973/de"
+version: "2012-11-22"
+source: "https://www.lexfind.ch/tolv/253693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23494"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-439.182.5
-6. Juli 2006
+Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK)
 
-Gebührenverordnung
-der Schweizerischen Konferenz der kantonalen
-Gesundheitsdirektorinnen und -direktoren (GDK)
-Der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren
-(GDK),
-gestützt auf die Artikel 12 und 12ter der Interkantonalen Vereinbarung vom 18. Februar 1993 über die
-Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung [BSG 439.18]) und Artikel
-10 der Verordnung der GDK vom 20. November 1997 über die Anerkennung von ausländischen
-Ausbildungsabschlüssen (Anerkennungsverordnung Ausland, AVO Ausland [BSG 439.182.1]),
+vom 06.07.2006 (Stand 22.11.2012)
+
+Der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK),
+
+gestützt auf die Artikel 12 und 12ter der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung[^1]) und Artikel 13 der Verordnung der GDK vom 22. November 2012 über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie (Verordnung Ausland, VO Ausland)[^2], \*
+
 beschliesst:
-Art. 1 [Fassung vom 14. 5. 2009]
-Geltungsbereich
-Die vorliegende Verordnung regelt die Gebühren für Tätigkeiten und Entscheide des Zentralsekretariats
-sowie der Rekurskommission [Artikel 10 Absatz 2 der Diplomanerkennungsvereinbarung] im Zusammenhang
-mit der interkantonalen Prüfung in Osteopathie, der Anerkennung ausländischer Ausbildungsabschlüsse
-sowie in Vollzug des Personenfreizügigkeitsabkommens CH–EU [SR 0.142.112.681] für die Registrierung
-von Inhaberinnen und Inhabern in- und ausländischer Ausbildungsabschlüsse und für die Erteilung von
-Auskünften aus dem Register.
-Art. 2
-Gebührenansätze
-1 Die Gebühren betragen:
 
-a
+###### Art. 1 \* Geltungsbereich \*
 
-Gebühr für das Erfassen der
-CHF 70.– bis 130.–
-Personendaten und der Angaben
-zum Diplom
+<sup>1</sup> Die vorliegende Verordnung regelt die Gebühren für die Registrierung von Inhaberinnen und Inhabern in- und ausländischer Ausbildungsabschlüsse und für die Erteilung von Auskünften aus dem Register.
 
-b
+<sup>2</sup> Sie regelt ausserdem die Gebühren für Tätigkeiten und Entscheide der interkantonalen Prüfungskommission in Osteopathie und der Rekurskommission[^3] im Zusammenhang mit dem Vollzug des Personenfreizügigkeitsabkommens CH-EU[^4], insbesondere mit der Anerkennung und Nachprüfung ausländischer Berufsqualifikationen gemäss der Verordnung Ausland der GDK.
 
-Gebühr für die Erteilung von
-Auskünften aus dem Register
+<sup>3</sup> Ferner regelt sie die Gebühren, die die Rekurskommission für Entscheide über Beschwerden gegen die Entscheide der interkantonalen Prüfungskommission erheben kann.
 
-CHF 90.– bis 130.–
+###### Art. 2 \* Gebührenansätze
 
-1.
+<sup>1</sup> Die Gebühren betragen:
 
-Gebühr für die Anerkennung
-eines ausländischen
-Ausbildungsabschlusses
-
-CHF 400.–
-
-2.
-
-Ist die Prüfung des
-Anerkennungsgesuchs sehr
-aufwendig, kann die Gebühr
-angemessen erhöht werden,
-jedoch höchstens auf
-
-CHF 1000.–
+- a Gebühr für das Erfassen der Personendaten und der Angaben zum Diplom 70 bis 130 Franken,
+- b Gebühr für die Erteilung von Auskünften aus dem Register 90 bis 130 Franken,
 
 c
 
+- 1. Gebühr für die Anerkennung einer ausländischen Berufsqualifikation sowie für Nachprüfung der Qualifikation von Dienstleistungserbringenden gemäss Artikel 8 VO Ausland je 400 Franken,
+- 2. Ist die Prüfung des Anerkennungsgesuchs beziehungsweise die Nachprüfung der Qualifikation sehr aufwendig, kann die Gebühr angemessen erhöht werden, jedoch höchstens auf je 1000 Franken,
+
 d
-1.
 
-Entscheide der
-CHF 1000.–
-Rekurskommission für
-ausländische
-Ausbildungsabschlüsse und
-gemäss Artikel 24 des
-Reglements für die interkantonale
-Prüfung in Osteopathie [Fassung
-vom 14. 5. 2009]
+- 1. \* Entscheide der Rekurskommission betreffend ausländische Berufsqualifikationen und gemäss Artikel 24 des Reglements für die interkantonale Prüfung in Osteopathie 1000 Franken,
+- 2. \* Ist das Beschwerdeverfahren sehr aufwendig, kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf 2000 Franken,
+- e Gebühr für das Ausstellen von Bescheinigungen an Personen mit einer schweizerischen Berufsqualifikation, die ihren Beruf im Ausland ausüben wollen 100 Franken,
+- f Schriftliche Auskunftserteilung mit erheblichem Aufwand 100 bis 300 Franken.
 
-2.
+<sup>2</sup> Die Gebühren gemäss den Buchstaben a, b, c, Ziffer 1, und e sind im Voraus zu entrichten.
 
-Ist das Beschwerdeverfahren
-CHF 2000.–
-sehr aufwendig, kann die
-Spruchgebühr angemessen
-erhöht werden, jedoch höchstens
-auf
+<sup>3</sup> Bei Beschwerdeverfahren gemäss Buchstabe d kann ein Kostenvorschuss in angemessener Höhe verlangt werden.
 
-e
+###### Art. 3 Gebührenerlass
 
-Gebühr für das Ausstellen von
-CHF 100.–
-Bescheinigungen an Personen
-mit einem schweizerischen
-Ausbildungsabschluss, die ihren
-Beruf im Ausland ausüben wollen
+<sup>1</sup> Die entscheidende Behörde kann Gebühren ganz oder teilweise erlassen, wenn im Einzelfall die Auferlegung der Gebühr zu einer Härte führen würde oder andere besondere Gründe dies rechtfertigen.
 
-f
+###### Art. 4 \* Inkrafttreten \*
 
-Schriftliche Auskunftserteilung mit CHF 100.– bis 300.–
-erheblichem Aufwand
+<sup>1</sup> Diese Verordnung ist gleichzeitig mit der revidierten interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen in Kraft getreten. Die Änderung vom 7. März 2013 tritt mit dem Beschluss des Gemischten Ausschusses zur Übernahme der Richtlinie 2005/36/EG in Kraft[^5].
 
-2 Die Gebühren gemäss den Buchstaben b (für Auskünfte an ausländische Stellen), c Ziffer 1 und e sind
+Änderungstabelle - nach Beschluss
 
-im Voraus zu entrichten.
-3 Bei Beschwerdeverfahren gemäss Buchstabe d kann ein Kostenvorschuss in angemessener Höhe
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 06.07.2006 | 01.01.2007 | Erlass | Erstfassung | 08-91 |
+| 14.05.2009 | 14.05.2009 | Art. 1 | geändert | 10-15 |
+| 14.05.2009 | 14.05.2009 | Art. 2 Abs. 1, d, 1. | geändert | 10-15 |
+| 14.05.2009 | 14.05.2009 | Art. 2 Abs. 1, d, 2. | geändert | 10-15 |
+| 07.03.2013 | 22.11.2012 | Ingress | geändert | 13-32 |
+| 07.03.2013 | 22.11.2012 | Art. 1 | geändert | 13-32 |
+| 07.03.2013 | 22.11.2012 | Art. 1 | Titel geändert | 13-32 |
+| 07.03.2013 | 22.11.2012 | Art. 2 | geändert | 13-32 |
+| 07.03.2013 | 22.11.2012 | Art. 4 | geändert | 13-32 |
+| 07.03.2013 | 22.11.2012 | Art. 4 | Titel geändert | 13-32 |
 
-verlangt werden.
-Art. 3
-Gebührenerlass
-Die entscheidende Behörde kann Gebühren ganz oder teilweise erlassen, wenn im Einzelfall die
-Auferlegung der Gebühr zu einer Härte führen würde oder andere besondere Gründe dies rechtfertigen.
-Art. 4
-Inkrafttreten
-Diese Verordnung tritt gleichzeitig mit der revidierten interkantonalen Vereinbarung über die Anerkennung
-von Ausbildungsabschlüssen in Kraft. [1. 1. 2007]
-Anhang
-6.7.2006 V
-BAG 08–91, in Kraft am 1. 1. 2007
-Änderungen
-14.5.2009 V
-BAG 10–15, in Kraft am 14. 5. 2009
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.07.2006 | 01.01.2007 | Erstfassung | 08-91 |
+| Ingress | 07.03.2013 | 22.11.2012 | geändert | 13-32 |
+| Art. 1 | 14.05.2009 | 14.05.2009 | geändert | 10-15 |
+| Art. 1 | 07.03.2013 | 22.11.2012 | geändert | 13-32 |
+| Art. 1 | 07.03.2013 | 22.11.2012 | Titel geändert | 13-32 |
+| Art. 2 | 07.03.2013 | 22.11.2012 | geändert | 13-32 |
+| Art. 2 Abs. 1, d, 1. | 14.05.2009 | 14.05.2009 | geändert | 10-15 |
+| Art. 2 Abs. 1, d, 2. | 14.05.2009 | 14.05.2009 | geändert | 10-15 |
+| Art. 4 | 07.03.2013 | 22.11.2012 | geändert | 13-32 |
+| Art. 4 | 07.03.2013 | 22.11.2012 | Titel geändert | 13-32 |
+
+[^1]: BSG 439.18
+[^2]: BSG 439.182.61
+[^3]: Artikel 10 Absatz 2 der Diplomanerkennungsvereinbarung
+[^4]: SR 0.142.112.681
+[^5]: 22.11.2012
