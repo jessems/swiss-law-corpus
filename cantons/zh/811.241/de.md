@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "811.241"
 title: "Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/811.241-061.html"
+version: "2012-11-22"
+source: "https://zh.odat.ch/cc/811.241-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23567"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteop
 
 Die Schweizerische Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK),
 
-gestützt auf Art. 2, 4 und 5 Abs. 3 der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993[^2] und auf Art. 4 der Verordnung der GDK über die Anerkennung kantonaler Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz vom 20. Mai 1999 (AVO Inland) sowie die GDK-Statuten vom 13. Dezember 2003 und den Grundsatzbeschluss der GDK vom 21. November 2002,
+gestützt auf Art. 2, 4 und 5 Abs. 3 der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993[^2] sowie die GDK-Statuten vom 13. Dezember 2003 und den Grundsatzbeschluss der GDK vom 21. November 2002,[^3]
 
 beschliesst:
 
@@ -32,7 +32,7 @@ beschliesst:
 
 <sup>1</sup> Wer die interkantonale Prüfung bestanden hat, erhält auf Antrag der Prüfungskommission das von der GDK ausgestellte interkantonale Diplom. Das Diplom ist von der Präsidentin oder dem Präsidenten der interkantonalen Prüfungskommission sowie von der Präsidentin oder dem Präsidenten der GDK unterzeichnet.
 
-<sup>2</sup> Die Inhaberinnen und Inhaber eines anerkannten Diploms gemäss Abs. 1 sind gemäss Art. 10 Abs. 2 AVO Inland berechtigt, den im Anhang III der AVO Inland aufgeführten Titel zu tragen. Der Titel lautet: «Osteopathin/Osteopath». Gemäss Art. 10 der AVO Inland sind Titelinhaberinnen und -inhaber berechtigt, dem Titel den Vermerk «mit schweizerisch anerkanntem Diplom» hinzuzufügen.
+<sup>2</sup> Die Inhaberinnen und Inhaber eines anerkannten Diploms gemäss Abs. 1 sind berechtigt, den geschützten Titel «Osteopathin/Osteopath» zu tragen. Sie sind berechtigt, dem Titel den Vermerk «mit schweizerisch anerkanntem Diplom» hinzuzufügen.[^3]
 
 ###### Art. 3 Kompetenzen
 
@@ -216,7 +216,7 @@ Der Vorstand der GDK verabschiedet, auf Vorschlag der Prüfungskommission, Richt
 
 <sup>2</sup> Die Beschwerde ist schriftlich begründet und mit einem Antrag versehen bei der Rekurskommission einzureichen.
 
-<sup>3</sup> Im Übrigen finden die Vorschriften des Verwaltungsgerichtsgesetzes[^3] sinngemäss Anwendung.
+<sup>3</sup> Im Übrigen finden die Vorschriften des Verwaltungsgerichtsgesetzes[^4] sinngemäss Anwendung.
 
 # VIII. Abschnitt: Schluss- und Übergangsbestimmungen
 
@@ -251,4 +251,5 @@ Dieses Reglement tritt am 1. Januar 2007 in Kraft.
 
 [^1]: OS 63, 11.
 [^2]: LS 410.4.
-[^3]: SR 173.32.
+[^3]: Fassung gemäss B vom 22. November 2012 (OS 68, 26; ABl 2012-12-14). In Kraft seit 22. November 2012.
+[^4]: SR 173.32.
