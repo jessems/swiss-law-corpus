@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "811.241"
 title: "Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/132297/de"
+version: "2012-11-22"
+source: "https://www.lexfind.ch/tolv/132300/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23567"
 format: "pdf"
 ---
@@ -20,9 +20,7 @@ von Osteopathinnen und Osteopathen in der Schweiz
 Die Schweizerische Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK),
 gestützt auf Art. 2, 4 und 5 Abs. 3 der Interkantonalen Vereinbarung
 über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar
-19932 und auf Art. 4 der Verordnung der GDK über die Anerkennung
-kantonaler Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz
-vom 20. Mai 1999 (AVO Inland) sowie die GDK-Statuten vom 13. Dezember 2003 und den Grundsatzbeschluss der GDK vom 21. November 2002,
+19932 sowie die GDK-Statuten vom 13. Dezember 2003 und den Grundsatzbeschluss der GDK vom 21. November 2002,4
 beschliesst:
 
 I. Abschnitt: Allgemeine Bestimmungen
@@ -37,23 +35,21 @@ kantonale Diplom. Das Diplom ist von der Präsidentin oder dem
 Präsidenten der interkantonalen Prüfungskommission sowie von der
 Präsidentin oder dem Präsidenten der GDK unterzeichnet.
 2 Die Inhaberinnen und Inhaber eines anerkannten Diploms gemäss
-Abs. 1 sind gemäss Art. 10 Abs. 2 AVO Inland berechtigt, den im Anhang III der AVO Inland aufgeführten Titel zu tragen. Der Titel lautet:
-«Osteopathin/Osteopath». Gemäss Art. 10 der AVO Inland sind Titelinhaberinnen und -inhaber berechtigt, dem Titel den Vermerk «mit
-schweizerisch anerkanntem Diplom» hinzuzufügen.
+Abs. 1 sind berechtigt, den geschützten Titel «Osteopathin/Osteopath»
+zu tragen. Sie sind berechtigt, dem Titel den Vermerk «mit schweizerisch anerkanntem Diplom» hinzuzufügen.4
+Art. 3 1 Die Diplominhaberinnen und -inhaber sind in der Lage Kompetenzen
+a. ihre berufliche Tätigkeit nach den neuesten Erkenntnissen der
+Wissenschaft und der Technik sowie unter Einbezug ethischer und
+wirtschaftlicher Aspekte selbstständig, verantwortlich und interdisziplinär auszuüben,
 
-1. 7. 08 - 61
+1. 1. 13 - 79
 
 1
 
 811.241
-Kompetenzen
 
 Interkantonale Prüfung von Osteopathinnen und Osteopathen – R
 
-Art. 3 1 Die Diplominhaberinnen und -inhaber sind in der Lage
-a. ihre berufliche Tätigkeit nach den neuesten Erkenntnissen der
-Wissenschaft und der Technik sowie unter Einbezug ethischer und
-wirtschaftlicher Aspekte selbstständig, verantwortlich und interdisziplinär auszuüben,
 b. Informationen und Forschungsergebnisse aus ihrem Fachgebiet zu
 analysieren, kritisch zu werten und umzusetzen,
 c. mit Patientinnen und Patienten und anderen Beteiligten sach- und
@@ -79,15 +75,17 @@ zum kranken Zustand.
 4 Die Kompetenzen sind im Fächer- und Lernzielkatalog (Art. 19)
 im Einzelnen beschrieben.
 
+II. Abschnitt: Interkantonale Prüfungskommission
+Zusammensetzung
+
+Art. 4 1 Die GDK setzt für die einheitliche Prüfung eine Interkantonale Prüfungskommission ein.
+
 2
 
 Interkantonale Prüfung von Osteopathinnen und Osteopathen – R
 
 811.241
 
-II. Abschnitt: Interkantonale Prüfungskommission
-Art. 4 1 Die GDK setzt für die einheitliche Prüfung eine Inter- Zusammensetzung
-kantonale Prüfungskommission ein.
 2 Die Prüfungskommission besteht aus einer Juristin oder einem
 Juristen im Vorsitz, vier Osteopathinnen oder Osteopathen, einer
 Chiropraktorin oder einem Chiropraktor und drei Ärztinnen oder
@@ -97,6 +95,7 @@ höchstens vier Osteopathinnen oder Osteopathen, zwei Chiropraktorinnen oder Chi
 Satz 1. Mit Ausnahme der (Ersatz-)Vorsitzenden verfügen alle Mitglieder über eine mindestens dreijährige einschlägige Berufserfahrung.
 3 Die Kommission kann zur Vorbereitung der Prüfung Expertinnen
 und Experten beiziehen.
+
 Art. 5 Die Prüfungskommission wird nach Anhören des Schwei- Wahl der
 zerischen Verbands der Osteopathen (SVO-FSO), der Verbindung der PrüfungsSchweizer Ärztinnen und Ärzte (FMH) und der Schweizerischen Chiro- kommission
 praktorengesellschaft (SCG) vom Vorstand der GDK für eine Amtsdauer von vier Jahren gewählt.
@@ -104,9 +103,9 @@ Art. 6 Aufsichtsorgan der Prüfungskommission ist der Vorstand Aufsicht
 der GDK.
 
 III. Abschnitt: Organisation der interkantonalen Prüfungen
-Art. 7 1 Die Prüfungskommission bestimmt im Einvernehmen Durchführung
-mit dem Vorstand der GDK jeweils den Ort für die interkantonalen der Prüfungen
-Prüfungen und organisiert sie.
+Art. 7 1 Die Prüfungskommission bestimmt im Einvernehmen mit Durchführung
+dem Vorstand der GDK jeweils den Ort für die interkantonalen Prü- der Prüfungen
+fungen und organisiert sie.
 2 Sie kann die Organisation vor Ort einer Einrichtung übertragen,
 die über die für die Durchführung der Prüfungen erforderliche Infrastruktur und Versicherungsschutz verfügt.
 3 Die Prüfungen (Art. 12) finden in der Regel einmal jährlich statt.
@@ -115,7 +114,8 @@ Art. 8 1 Anmeldungen zur Prüfung sind jeweils spätestens acht Anmeldung zu
 Wochen vor dem Beginn der Prüfungen mit den nach Art. 11 für die den Prüfungen
 Zulassung zur Prüfung erforderlichen Nachweisen an das Zentralsekretariat der GDK zu richten.
 2 Bei verschuldeter Verspätung wird die Kandidatin oder der Kandidat nicht zur Prüfung zugelassen.
-1. 7. 08 - 61
+
+1. 1. 13 - 79
 
 3
 
@@ -201,13 +201,12 @@ b. die Fähigkeit, klinische Situationen zu beurteilen,
 c. praktische Demonstrationen.
 2 In der praktischen Prüfung ist eine vollständige Untersuchung der
 Patientin oder des Patienten, die sowohl das diagnostische als auch das
-therapeutische Verfahren beinhaltet, durchzuführen und dabei zu zeigen,
-dass die nach Art. 3 und dem Fächer- und Lernzielkatalog erforderlichen Kompetenzen vorhanden sind.
+therapeutische Verfahren beinhaltet, durchzuführen und dabei zu zeigen, dass die nach Art. 3 und dem Fächer- und Lernzielkatalog erforderlichen Kompetenzen vorhanden sind.
 3 Ausserdem hat die Kandidatin oder der Kandidat durch Erläuterung der methodischen Vorgehensweise zu begründen, warum die
 Behandlung übernommen bzw. deren Übernahme abgelehnt wird.
 4 Die Beherrschung der erlernten Techniken wird an einer Patientin oder einem Patienten gezeigt, die von den Prüferinnen und Prüfern
 bestimmt werden.
-1. 7. 08 - 61
+1. 1. 13 - 79
 
 5
 
@@ -235,9 +234,9 @@ der Prüfung
 Art. 17 1 Die Prüfungskommission kann Kandidatinnen oder Kandidaten, die sich während der Prüfung Unredlichkeiten zuschulden
 kommen lassen, von der begonnenen Prüfung ausschliessen. In diesem
 Falle gilt die Prüfung als nicht bestanden.
-2 Der Vorstand der GDK kann auf Antrag der Prüfungskommission die bestandene Prüfung für ungültig erklären und das erteilte
-Diplom aberkennen, wenn sich nachträglich herausstellt, dass das
-Diplom in unredlicher Weise erlangt wurde oder die Prüfungsvoraussetzungen nicht erfüllt waren.
+2 Der Vorstand der GDK kann auf Antrag der Prüfungskommission die bestandene Prüfung für ungültig erklären und das erteilte Diplom aberkennen, wenn sich nachträglich herausstellt, dass das Diplom
+in unredlicher Weise erlangt wurde oder die Prüfungsvoraussetzungen
+nicht erfüllt waren.
 
 V. Abschnitt: Prüfungsgegenstand
 Prüfungsinhalt
@@ -298,7 +297,7 @@ bei der Rekurskommission der EDK und der GDK erhoben werden.
 versehen bei der Rekurskommission einzureichen.
 3 Im Übrigen finden die Vorschriften des Verwaltungsgerichtsgesetzes3 sinngemäss Anwendung.
 
-1. 7. 08 - 61
+1. 1. 13 - 79
 
 7
 
@@ -322,8 +321,7 @@ Osteopathen, die bei Inkrafttreten dieses Reglements den Beruf als
 Osteopathin/Osteopath ausgeübt haben, wenn sie bei der Zulassung
 zur Prüfung in einem Umfang als Osteopathin oder Osteopath ausschliesslich tätig sind, der mindestens zwei Jahren zu 100% entspricht,
 und
-a. über eine mindestens vierjährige vollzeitliche oder diesem Leistungsumfang entsprechende theoretische und praktische Ausbildung
-in Osteopathie verfügen oder
+a. über eine mindestens vierjährige vollzeitliche oder diesem Leistungsumfang entsprechende theoretische und praktische Ausbildung in Osteopathie verfügen oder
 b. einen auf einem anerkannten Physiotherapiediplom aufbauenden
 strukturierten berufsbegleitenden Ausbildungsgang von mindestens 1800 Unterrichtsstunden in Osteopathie erfolgreich absolviert
 haben.
@@ -339,9 +337,7 @@ Prüfungskommission
 Art. 26 1 Während der ersten Amtsdauer hat die Kommission
 neben der Abnahme der Prüfungen die Aufgabe, die praktische Prüfung des zweiten Teils der interkantonalen Prüfung zu bewerten.
 2 Abweichend zu Art. 4 Abs. 2 gehören der Prüfungskommission
-während der ersten Amtsdauer jeweils als Ersatzmitglieder zwei
-Osteopathinnen oder Osteopathen sowie eine Chiropraktorin oder ein
-Chiropraktor an.
+während der ersten Amtsdauer jeweils als Ersatzmitglieder zwei Osteopathinnen oder Osteopathen sowie eine Chiropraktorin oder ein Chiropraktor an.
 3 Die sechs osteopathischen Mitglieder der Kommission gemäss
 Abs. 2, die vom SVO-FSO vorgeschlagen werden, verfügen über das
 interkantonale Diplom gemäss Art. 2, das sie nach bestandener praktischer Prüfung (Art. 15) erhalten haben. Die Zulassung zur praktischen Prüfung erfolgt gemäss Art. 25 Abs. 3 und 4.
@@ -354,7 +350,8 @@ Interkantonale Prüfung von Osteopathinnen und Osteopathen – R
 4 Die praktische Prüfung wird für diese Personen von einer vom
 Vorstand der GDK ausschliesslich zu diesem Zweck gewählten Prüfungskommission abgenommen, der neben der Juristin oder dem Juristen als Vorsitzende zwei vom SVO-FSO vorgeschlagene Osteopathinnen oder Osteopathen, eine Chiropraktorin oder ein Chiropraktor,
 eine Ärztin oder ein Arzt mit absolviertem Fähigkeitsprogramm in
-Manueller Medizin (SAMM) sowie Ersatzmitglieder in gleicher Anzahl angehören. Art. 4 Abs. 2 Satz 3 gilt sinngemäss.
+Manueller Medizin (SAMM) sowie Ersatzmitglieder in gleicher Anzahl
+angehören. Art. 4 Abs. 2 Satz 3 gilt sinngemäss.
 
 Art. 27 Dieses Reglement tritt am 1. Januar 2007 in Kraft.
 
@@ -365,8 +362,10 @@ Inkrafttreten
 OS 63, 11.
 LS 410.4.
 3 SR 173.32.
+4 Fassung gemäss B vom 22. November 2012 (OS 68, 26; ABl 2012-12-14). In
+Kraft seit 22. November 2012.
 2
 
-1. 7. 08 - 61
+1. 1. 13 - 79
 
 9
