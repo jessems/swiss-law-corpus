@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2012-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20121027/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20121027-de-pdf-a.pdf"
+version: "2012-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20121123/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20121123-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 27. Oktober 2012)
+vom 2. Oktober 2000 (Stand am 23. November 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -302,8 +302,9 @@ www.un.org/sc/committees/1988/list.shtml
 6
 
 Fassung gemäss Ziff. I der V des EVD vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 5079). Siehe auch die Änd. vom 15. Okt. 2012 (AS 2012 5569) und vom
-25. Okt. 2012, in Kraft seit 27. Okt. 2012 (AS 2012 5833).
+(AS 2012 5079). Siehe auch die Änd. vom 15. Okt. 2012 (AS 2012 5569), vom
+25. Okt. 2012 (AS 2012 5833) und vom 21. Nov. 2012, in Kraft seit 23. Nov. 2012
+(AS 2012 6627).
 Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der vollständige Text von Anhang 2 in der letzten aktualisierten Fassung sowie nachfolgende Änderungen sind beim Staatssekretariat für Wirtschaft (SECO), Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, erhältlich. Anhang 2 und seine Änderungen sind auch unter
 folgender Internetadresse abrufbar: www.seco.admin.ch > Themen > Aussenwirtschaft >
 Sanktionen / Embargos > Sanktionsmassnahmen > Massnahmen gegenüber Personen und
@@ -2833,7 +2834,7 @@ AL-SAMARRAI
 Title: Dr. Designation: na DOB: 1971 POB: Iraq Good quality a.k.a.: Dr. Ibrahim
 ’Awwad Ibrahim ’Ali al-Badri al-Samarrai’, born in 1971 in Samarra, Iraq (Ibrahim
 ’Awad Ibrahim al-Badri al-Samarrai; Ibrahim ’Awad Ibrahim al-Samarra’i; Dr.
-Ibrahim Awwad Ibrahim al-Samarra’i) Low quality a.k.a.: a) ‫( و دعاءأب‬Abu Du’a;
+Ibrahim Awwad Ibrahim al-Samarra’i) Low quality a.k.a.: a) ‫( أب و دع اء‬Abu Du’a;
 Abu Duaa’), (prominently known by this nom de guerre) b) Dr. Ibrahim c) Abu
 Bakr al-Baghdadi al-Husayni al-Quraishi; Abu Bakr al-Baghdadi Nationality: Iraqi
 Passport no.: na National identification no.: na Address: Iraq Listed on: 5 Oct.
