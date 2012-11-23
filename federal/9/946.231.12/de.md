@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo"
 lang: "de"
-version: "2012-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20120509/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20120509-de-pdf-a.pdf"
+version: "2012-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20121124/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20121124-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Demokratischen Republik Kongo
 
 946.231.12
 
-vom 22. Juni 2005 (Stand am 9. Mai 2012)
+vom 22. Juni 2005 (Stand am 24. November 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -58,8 +58,8 @@ AS 2005 2551
 1
 SR 946.231
 2
-S/RES/1493 (2003), S/RES/1596 (2005) und S/RES/1807 (2008); abrufbar unter
-folgender Internetadresse der UNO: http://www.un.org/en/documents/
+S/RES/1493 (2003), S/RES/1596 (2005) und S/RES/1807 (2008);
+www.un.org/en/documents/
 3
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 15. Juli 2008
 (AS 2008 3185).
@@ -265,7 +265,8 @@ to in paragraph 20 of Res.
 1493 (2003), responsible for
 trafficking of arms, in violation of the arms embargo.
 
-Fassung gemäss Ziff. I der V des EVD vom 4. Mai 2012, in Kraft seit 9. Mai 2012 (AS 2012 2587).
+Fassung gemäss Ziff. I der V des WBF vom 4. Mai 2012 (AS 2012 2587). Bereinigt gemäss Ziff. I der V des EVD vom 22. Nov. 2012, in Kraft seit
+24. Nov. 2012 (AS 2012 6633).
 
 946.231.12
 
@@ -449,6 +450,118 @@ REISEPASS / IDENTIFIZIERUNGSINFORMATIONEN
 
 FUNKTION / BEGRÜNDUNG
 
+MAKENGA
+
+Sultani
+
+Colonel Sultani
+Makenga
+Emmanuel Sultani
+Makenga
+
+25.12.1973
+Rutshuru, Democratic Republic of the Congo
+
+Congolese
+Military leader of the «mouvement du 23 Mars» (M23) group
+operating in the Democratic
+Republic of the Congo.
+
+Sultani Makenga is a military
+leader of the «mouvement du
+23 Mars» (M23) group
+operating in the Democratic
+Republic of the Congo
+(DRC). As a leader of M23
+(also known as the Congolese
+Revolutionary Army), Sultani
+Makenga has committed and
+is responsible for serious
+violations of international law
+involving the targeting of
+women and children in
+situations of armed conflict,
+including killing and maiming, sexual violence, abduction, and forced displacement. He has also been
+responsible for violations of
+international law related to
+M23’s actions in recruiting or
+using children in armed
+conflict in the DRC. Under
+the command of Sultani
+Makenga, M23 has carried
+out extensive atrocities
+against the civilian population of the DRC.
+According to testimonies and
+reports, the militants operating under the command of
+Sultani Makenga have
+conducted rapes throughout
+
+Massnahmen gegenüber dem Kongo
+
+NACHNAME
+
+VORNAME
+
+946.231.12
+
+ALIAS
+
+GEBURTSDATUM / -ORT
+
+REISEPASS / IDENTIFIZIERUNGSINFORMATIONEN
+
+FUNKTION / BEGRÜNDUNG
+
+Rutshuru territory against
+women and children, some of
+whom have been as young as
+8 years old, as part of a
+policy to consolidate control
+in Rutshuru territory. Under
+Makenga’s command, M23
+has conducted extensive
+forced recruitment campaigns
+of children in the DRC and in
+the region, as well as killing,
+maiming, and injuring scores
+of children. Many of the
+forced child recruits have
+been under the age of 15.
+Makenga has also been
+reported to be the recipient of
+arms and related materiel in
+violation of measures taken
+by the DRC to implement the
+arms embargo, including
+domestic ordinances on the
+importing and possession of
+arms and related materiel.
+Makenga’s actions as the
+leader of M23 have included
+serious violations of international law and atrocities
+against the civilian population of the DRC, and have
+aggravated the conditions of
+insecurity, displacement, and
+conflict in the region.
+
+9
+
+946.231.12
+
+Aussenhandel
+
+NACHNAME
+
+VORNAME
+
+ALIAS
+
+GEBURTSDATUM / -ORT
+
+REISEPASS / IDENTIFIZIERUNGSINFORMATIONEN
+
+FUNKTION / BEGRÜNDUNG
+
 MANDRO
 
 Khawa Panga
@@ -507,6 +620,8 @@ troops in the Kivus in 2009 and
 transferred to The Hague on 25
 January 2011.
 
+10
+
 24 July 1963,
 Ndusu/Ruhengeri
 Northern Province, Rwanda
@@ -525,8 +640,6 @@ resolution 1857 (2008)
 OP 4 (b).
 
 Massnahmen gegenüber dem Kongo
-
-9
 
 946.231.12
 
@@ -602,6 +715,8 @@ including at the time of the
 Busurungi Massacre May
 2009, and military commander Major Guillaume during
 
+11
+
 Rwandan
 Military commander of FDLRFOCA, also political 1st VicePresident and head of FOCA
 High Command, thus combining overall military and
@@ -620,7 +735,7 @@ NACHNAME
 
 MUGARAGU
 
-10
+12
 
 VORNAME
 
@@ -738,8 +853,10 @@ Group of Experts’ reports,
 Jamil Mukulu has also
 continued to exercise influence over the policies, provided
 financing, and maintained
+direct command and control
+over the activities of, ADF
 
-11
+13
 
 946.231.12
 
@@ -749,7 +866,7 @@ NACHNAME
 
 MUJYAMBERE
 
-12
+14
 
 VORNAME
 
@@ -779,8 +896,6 @@ of Mwenga, South Kivu).
 
 FUNKTION / BEGRÜNDUNG
 
-direct command and control
-over the activities of, ADF
 forces in the field, including
 overseeing links with international terrorist networks.
 Commander of the Second
@@ -806,6 +921,7 @@ recruiting youth from the age
 of 10 years. The youngest are
 then used as escorts, and
 older children are deployed
+as soldiers on the frontline,
 
 Massnahmen gegenüber dem Kongo
 
@@ -813,7 +929,7 @@ NACHNAME
 
 MURWANASHYAKA
 
-13
+15
 
 VORNAME
 
@@ -846,7 +962,6 @@ court.
 
 FUNKTION / BEGRÜNDUNG
 
-as soldiers on the frontline,
 per Security Council resolution 1857 (2008) OP4 (d) and
 (e).
 President of FDLR, and
@@ -907,7 +1022,7 @@ Colonel Mutebutsi
 1964, Minembwe
 South Kivu
 
-14
+16
 
 REISEPASS / IDENTIFIZIERUNGSINFORMATIONEN
 
@@ -980,7 +1095,7 @@ NJABU
 Floribert
 Ngabu
 
-15
+17
 
 GEBURTSDATUM / -ORT
 
@@ -1114,7 +1229,7 @@ children by troops under his
 command in North Kivu from
 2002 to 2009.
 
-16
+18
 
 Massnahmen gegenüber dem Kongo
 
@@ -1187,7 +1302,7 @@ Matembe, North Kivu.
 Received military training in
 Egypt
 
-17
+19
 
 Commander of the First
 Division of FOCA (an FDLR
@@ -1223,7 +1338,7 @@ NZEYIMANA
 
 Stanislas
 
-18
+20
 
 ALIAS
 
@@ -1317,7 +1432,7 @@ soldiers on the frontline, per
 Security Council resolution
 1857 (2008) OP4 (d) and (e).
 
-19
+21
 
 946.231.12
 
@@ -1393,7 +1508,7 @@ including taking over the
 Bisiye mines and extorting
 from locals.
 
-20
+22
 
 Massnahmen gegenüber dem Kongo
 
@@ -1401,7 +1516,7 @@ NACHNAME
 
 TAGANDA
 
-21
+23
 
 VORNAME
 
@@ -1478,7 +1593,7 @@ NACHNAME
 
 ZIMURINDA
 
-22
+24
 
 VORNAME
 
@@ -1558,7 +1673,7 @@ Massnahmen gegenüber dem Kongo
 
 NACHNAME
 
-23
+25
 
 VORNAME
 
@@ -1656,7 +1771,7 @@ responsibility for child
 recruitment and for maintaining children within troops
 under his command.
 
-24
+26
 
 Massnahmen gegenüber dem Kongo
 
@@ -1716,7 +1831,7 @@ breach of the arms embargo of
 resolutions 1493 (2003) and 1596
 (2005).
 
-25
+27
 
 946.231.12
 
@@ -1772,7 +1887,7 @@ since 2008.
 In practice, as of June 2011 TPD
 offices are open and involved in cases
 
-26
+28
 
 IDENTIFIZIERUNGSINFORMATIONEN
 
@@ -1815,7 +1930,7 @@ NAME
 UGANDA COMMERCIAL IMPEX
 (UCI) LTD
 
-27
+29
 
 946.231.12
 
@@ -1886,7 +2001,7 @@ UCI
 UNSC
 UPC/L
 
-28
+30
 
 Compagnie aérienne des Grands Lacs
 Democratic Republic of the Congo
