@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2012-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20120509/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20120509-it-pdf-a.pdf"
+version: "2012-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20121124/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20121124-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Repubblica democratica del Congo
 
 946.231.12
 
-del 22 giugno 2005 (Stato 9 maggio 2012)
+del 22 giugno 2005 (Stato 24 novembre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -290,7 +290,8 @@ responsible for trafficking of
 arms, in violation of the arms
 embargo.
 
-Nuovo testo giusta il n. I dell’O del DFE del 4 mag. 2012, in vigore dal 9 mag. 2012 (RU 2012 2587).
+Nuovo testo giusta il n. I dell’O del DFE del 4 mag. 2012 (RU 2012 2587). Aggiornato dal n. I dell’O del DFE del 22 nov. 2012, in vigore dal 24 nov. 2012
+(RU 2012 6633).
 
 946.231.12
 
@@ -489,6 +490,124 @@ L’IDENTIFICAZIONE
 
 FUNZIONE / GIUSTIFICAZIONE
 
+MAKENGA
+
+Sultani
+
+Colonel Sultani Makenga
+Emmanuel Sultani
+Makenga
+
+25.12.1973
+Rutshuru, Democratic Republic of the Congo
+
+Congolese
+Military leader of the «mouvement du 23 Mars» (M23) group
+operating in the Democratic
+Republic of the Congo.
+
+Sultani Makenga is a military
+leader of the «mouvement du
+23 Mars» (M23) group
+operating in the Democratic
+Republic of the Congo
+(DRC). As a leader of M23
+(also known as the Congolese
+Revolutionary Army), Sultani
+Makenga has committed and
+is responsible for serious
+violations of international law
+involving the targeting of
+women and children in
+situations of armed conflict,
+including killing and maiming, sexual violence,
+abduction, and forced displacement. He has also been
+responsible for violations of
+international law related to
+M23’s actions in recruiting or
+using children in armed
+conflict in the DRC. Under
+the command of Sultani
+Makenga, M23 has carried out
+extensive atrocities against
+the civilian population of the
+DRC.
+According to testimonies and
+reports, the militants operating under the command of
+Sultani Makenga have
+conducted rapes throughout
+
+946.231.12
+
+Provvedimenti nei confronti del Congo
+
+COGNOME
+
+NOME
+
+ALIAS
+
+DATA / LUOGO
+DI NASCITA
+
+NUMERO DI PASSAPORTO /
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
+
+FUNZIONE / GIUSTIFICAZIONE
+
+Rutshuru territory against
+women and children, some of
+whom have been as young as
+8 years old, as part of a policy
+to consolidate control in
+Rutshuru territory. Under
+Makenga’s command, M23
+has conducted extensive
+forced recruitment campaigns
+of children in the DRC and
+in the region, as well as
+killing, maiming, and
+injuring scores of children.
+Many of the forced child
+recruits have been under the
+age of 15. Makenga has also
+been reported to be the
+recipient of arms and related
+materiel in violation of
+measures taken by the DRC to
+implement the arms embargo,
+including domestic ordinances on the importing and
+possession of arms and related
+materiel. Makenga’s actions
+as the leader of M23 have
+included serious violations of
+international law and atrocities against the civilian
+population of the DRC, and
+have aggravated the conditions of insecurity, displacement, and conflict in the
+region.
+
+9
+
+946.231.12
+
+Commercio con l'estero
+
+COGNOME
+
+NOME
+
+ALIAS
+
+DATA / LUOGO
+DI NASCITA
+
+NUMERO DI PASSAPORTO /
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
+
+FUNZIONE / GIUSTIFICAZIONE
+
 MANDRO
 
 Khawa Panga
@@ -546,6 +665,8 @@ troops in the Kivus in 2009 and
 transferred to The Hague on 25
 January 2011.
 
+10
+
 24 July 1963,
 Ndusu/Ruhengeri
 Northern Province, Rwanda
@@ -558,14 +679,11 @@ Political/Military leader of a
 foreign armed group operating in the Democratic Republic of the Congo, impeding the
 disarmament and the voluntary repatriation and resettlement of combatants, per
 Security Council resolution
-1857 (2008)
-OP 4 (b).
+1857 (2008) OP 4 (b).
 
 946.231.12
 
 Provvedimenti nei confronti del Congo
-
-9
 
 COGNOME
 
@@ -637,18 +755,20 @@ referred to in paragraph 20 of
 Res. 1493 (2003), involved in
 trafficking of arms, in
 violation of the arms embargo.
-Mudacumura (or staff) was in
-telephone communication
-with FDLR leader Murwanashyaka in Germany,
+Mudacumura (or staff)
+was in telephone communication with FDLR leader
+Murwanashyaka in Germany,
 including at the time of the
 Busurungi Massacre May
 2009, and military commander Major Guillaume
 during Umoja Wetu and
 
+11
+
 Rwandan
 Military commander of
-FDLR-FOCA, also political 1st
-Vice-President and head of
+FDLR-FOCA, also political
+1st Vice-President and head of
 FOCA High Command, thus
 combining overall military and
 political command functions
@@ -722,7 +842,7 @@ Alt. Title: Commander, Allied
 Democratic Forces
 Nationality: Ugandan
 
-10
+12
 
 FUNZIONE / GIUSTIFICAZIONE
 
@@ -779,7 +899,7 @@ Talengelanimiro
 
 MUJYAMBERE
 
-11
+13
 
 Leopold
 
@@ -838,7 +958,7 @@ COGNOME
 
 MURWANASHYAKA
 
-12
+14
 
 Commercio con l'estero
 
@@ -913,7 +1033,7 @@ COGNOME
 
 MUSONI
 
-13
+15
 
 NOME
 
@@ -1005,7 +1125,7 @@ Matthieu, Chui
 
 Cui Ngudjolo
 
-14
+16
 
 DATA / LUOGO
 DI NASCITA
@@ -1098,7 +1218,7 @@ Chairman
 General Nkunda
 Papa Six
 
-15
+17
 
 DATA / LUOGO
 DI NASCITA
@@ -1205,7 +1325,7 @@ Gaseke Gisenyi
 Province Rwanda
 Est. 1964
 
-16
+18
 
 NUMERO DI PASSAPORTO /
 INFORMAZIONI PER
@@ -1271,7 +1391,7 @@ COGNOME
 
 NYAKUNI
 
-17
+19
 
 NOME
 
@@ -1405,7 +1525,7 @@ Financial schemes with
 Jérôme Kakwavu and FAPC
 and smuggling across the
 
-18
+20
 
 946.231.12
 
@@ -1415,7 +1535,7 @@ COGNOME
 
 SHEKA
 
-19
+21
 
 NOME
 
@@ -1481,7 +1601,7 @@ COGNOME
 
 TAGANDA
 
-20
+22
 
 Commercio con l'estero
 
@@ -1620,7 +1740,7 @@ South Kivu.
 
 ZIMURINDA
 
-21
+23
 
 Innocent
 
@@ -1656,7 +1776,7 @@ officers, Zimurinda de facto
 
 COGNOME
 
-22
+24
 
 Commercio con l'estero
 
@@ -1747,6 +1867,12 @@ responsibility for child
 recruitment and for maintaining children within troops
 under his command.
 
+25
+
+946.231.12
+
+Commercio con l'estero
+
 B. Imprese e organizzazioni
 NOME
 
@@ -1767,9 +1893,17 @@ Since December 2008, BAL no longer
 holds an aircraft operating license in
 the DRC.
 
+Congomet Trading House
+(formerly listed as Congocom)
+
+Butembo, North Kivu
+
+No longer exists as a gold trading
+house in Butembo, North Kivu.
+
 Kisoni Kambale (deceased on 5 July
-2007 and subsequently de-listed on 24
-April 2008 by the Security Council
+2007 and subsequently de-listed on
+24 April 2008 by the Security Council
 Committee established pursuant to
 resolution 1533 (2004)) used his
 airline to transport FNI gold, rations
@@ -1779,29 +1913,31 @@ and Butembo. This constitutes
 armed groups in breach of the arms
 embargo of resolutions 1493 (2003)
 and 1596 (2005).
+Congomet trading House was owned
+by Kisoni Kambale (deceased on 5
+July 2007 and subsequently de-listed
+on 24 April 2008 by the Security
+Council Committee established
+pursuant to resolution 1533 (2004)).
+Kambale acquired almost all the gold
+production in the Mongbwalu district,
+which was controlled by the FNI. The
+FNI derived substantial income from
+taxes imposed on this production.
+This constitutes «provision of assistance» to illegal armed groups in
+breach of the arms embargo of
+resolutions 1493 (2003) and 1596
+(2005).
 
-23
+26
 
 946.231.12
 
-Commercio con l'estero
+Provvedimenti nei confronti del Congo
 
 NOME
 
 INDIRIZZO
-
-INFORMAZIONI PER
-L’IDENTIFICAZIONE
-
-GIUSTIFICAZIONE
-
-Congomet Trading House
-(formerly listed as Congocom)
-
-Butembo, North Kivu
-
-No longer exists as a gold trading
-house in Butembo, North Kivu.
 
 COMPAGNIE AERIENNE DES
 GRANDS LACS (CAGL)
@@ -1826,27 +1962,39 @@ MACHANGA LTD
 
 Kampala, Uganda
 
+TOUS POUR LA PAIX ET LE
+DEVELOPPEMENT (TPD)
+
+Goma, North Kivu
+
 Gold export company (Directors: Mr.
 Rajendra Kumar Vaya and Mr.
 Hirendra M. Vaya).
 In 2010, assets belonging to
 Machanga, held in the account of
+Emirates Gold, were frozen by bank
+of Nova Scotia Mocatta (UK).
+The previous owner of Machanga,
+Rajendra Kumar, and his brother
+Vipul Kumar, have remained involved
+in purchasing gold from eastern DRC.
+Goma, with provincial committees in
+South Kivu, Kasai Occidental, Kasai
+Oriental and Maniema.
+Officially suspended all activities
+since 2008.
+In practice, as of June 2011 TPD
+offices are open and involved in
+cases related to returns of IDPs,
+community reconciliation initiatives,
 
-Congomet trading House was owned
-by Kisoni Kambale (deceased on 5
-July 2007 and subsequently de-listed
-on 24 April 2008 by the Security
-Council Committee established
-pursuant to resolution 1533 (2004)).
-Kambale acquired almost all the gold
-production in the Mongbwalu district,
-which was controlled by the FNI. The
-FNI derived substantial income from
-taxes imposed on this production.
-This constitutes «provision of assistance» to illegal armed groups in
-breach of the arms embargo of
-resolutions 1493 (2003) and 1596
-(2005).
+27
+
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
+
+GIUSTIFICAZIONE
+
 CAGL is a company owned by
 Douglas Mpamo (CAGL was used to
 transport arms and ammunition in
@@ -1864,26 +2012,29 @@ regular commercial relationship with
 traders in the DRC tightly linked to
 militias. This constitutes «provision of
 assistance» to illegal armed groups in
+breach of the arms embargo of
+resolutions 1493 (2003) and 1596
+(2005).
 
-24
+Implicated in violation of the arms
+embargo, by providing assistance
+to RCD-G, particularly in supplying
+trucks to transport arms and troops,
+and also by transporting weapons
+for distribution to parts of the
+population in Masisi and Rutshuru,
+North Kivu, in early 2005.
 
 946.231.12
 
-Provvedimenti nei confronti del Congo
-
 NOME
-
-TOUS POUR LA PAIX ET LE
-DEVELOPPEMENT (TPD)
 
 UGANDA COMMERCIAL IMPEX
 (UCI) LTD
 
-25
+Commercio con l'estero
 
 INDIRIZZO
-
-Goma, North Kivu
 
 Kajoka Street, Kisemente, Kampala,
 Uganda; Tel.: +256 41 533 578/9
@@ -1893,24 +2044,7 @@ Kampala, Uganda
 INFORMAZIONI PER
 L’IDENTIFICAZIONE
 
-GIUSTIFICAZIONE
-
-Emirates Gold, were frozen by bank
-of Nova Scotia Mocatta (UK).
-The previous owner of Machanga,
-Rajendra Kumar, and his brother
-Vipul Kumar, have remained involved
-in purchasing gold from eastern DRC.
-Goma, with provincial committees in
-South Kivu, Kasai Occidental, Kasai
-Oriental and Maniema.
-Officially suspended all activities
-since 2008.
-In practice, as of June 2011 TPD
-offices are open and involved in cases
-related to returns of IDPs, community
-reconciliation initiatives, land conflict
-settlements, etc.
+land conflict settlements, etc.
 The TPD President is Eugene Serufuli
 and Vice-President is Saverina
 Karomba. Important members include
@@ -1926,19 +2060,13 @@ an exemption on its financial holdings, Emirates Gold repaid UCI’s dept
 to Crane Bank in Kampala, leading to
 final closure of its accounts.
 The previous owner of UCI, J.V.
+Lodhia and his son Kumal Lodhia
+have remained involved in purchasing
+gold from eastern DRC.
 
-breach of the arms embargo of
-resolutions 1493 (2003) and 1596
-(2005).
+28
 
-Implicated in violation of the arms
-embargo, by providing assistance
-to RCD-G, particularly in supplying
-trucks to transport arms and troops,
-and also by transporting weapons
-for distribution to parts of the
-population in Masisi and Rutshuru,
-North Kivu, in early 2005.
+GIUSTIFICAZIONE
 
 UCI bought gold through a regular
 commercial relationship with traders
@@ -1948,20 +2076,7 @@ breach of the arms embargo of
 resolutions 1493 (2003) and 1596
 (2005).
 
-946.231.12
-
-Commercio con l'estero
-
-NOME
-
-INDIRIZZO
-
-INFORMAZIONI PER
-L’IDENTIFICAZIONE
-
-Lodhia and his son Kumal Lodhia
-have remained involved in purchasing
-gold from eastern DRC.
+Provvedimenti nei confronti del Congo
 
 Abbreviazioni:
 CAGL
@@ -1987,7 +2102,8 @@ UCD
 UCI
 UNSC
 UPC/L
-26
+
+29
 
 Compagnie aérienne des Grands Lacs
 Democratic Republic of the Congo
@@ -2013,4 +2129,10 @@ Uganda Commercial Impex
 United Nations Security Council
 Union des patriotes congolais/faction Lubanga
 
-GIUSTIFICAZIONE
+946.231.12
+
+946.231.12
+
+30
+
+Commercio con l'estero
