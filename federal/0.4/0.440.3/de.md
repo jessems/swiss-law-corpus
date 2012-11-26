@@ -4,8 +4,8 @@ sr: "0.440.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153"
 title: "Satzung der Internationalen Studienzentrale für die Erhaltung und Restaurierung von Kulturgut vom Dezember 1956"
 lang: "de"
-version: "2008-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20080708/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20080708-de-pdf-a.pdf"
+version: "2012-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20121127/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20121127-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 27. März 1959
 In Kraft getreten für die Schweiz am 27. März 1959
 Geändert durch Beschluss der Generalversammlung am 24. April 1963
 
-(Stand am 8. Juli 2008)
+(Stand am 27. November 2012)
 
 Art. 1
 
@@ -48,8 +48,7 @@ Art. 2
 Mitgliedschaft
 
 1. Die ICCROM ist eine aus Mitgliedstaaten bestehende internationale Organisation.
-2. Jeder Mitgliedstaat der Organisation der Vereinten Nationen für Erziehung,
-Wissenschaft und Kultur (UNESCO) kann durch Hinterlegung einer förmlichen
+
 AS 1976 2153, 2004 4987
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
@@ -61,6 +60,8 @@ Ausgabe dieser Sammlung.
 
 Kunst – Kultur
 
+2. Jeder Mitgliedstaat der Organisation der Vereinten Nationen für Erziehung,
+Wissenschaft und Kultur (UNESCO) kann durch Hinterlegung einer förmlichen
 Beitrittserklärung beim Generaldirektor der UNESCO Mitglied der ICCROM werden. Ein Staat, der Mitglied der ICCROM geworden ist und der später seine Mitgliedschaft bei der UNESCO aufgibt, bleibt weiterhin Mitglied der ICCROM.
 3. Ein Staat, der nicht Mitglied der UNESCO ist, oder ein ehemaliger Mitgliedstaat
 der ICCROM, der gemäss Artikel 9 auf seine Mitgliedschaft verzichtet hat oder
@@ -68,8 +69,7 @@ gemäss Artikel 10 ausgetreten ist, kann an den Generaldirektor der ICCROM einen
 Antrag auf Mitgliedschaft richten. Nach der Prüfung des Antrags durch den Rat
 kann dieser Staat von der Generalversammlung in die ICCROM aufgenommen
 werden. Die Aufnahme eines Mitgliedstaats erfordert einen mit Zweidrittelmehrheit
-der anwesenden und abstimmenden Mitgliedstaaten der ICCROM gefassten
-Beschluss. Die Aufnahme eines Mitgliedstaats aufgrund dieses Absatzes wird dem
+der anwesenden und abstimmenden Mitgliedstaaten der ICCROM gefassten Beschluss. Die Aufnahme eines Mitgliedstaats aufgrund dieses Absatzes wird dem
 Generaldirektor der UNESCO notifiziert.
 4. Eine nach Absatz 2 erlangte Mitgliedschaft wird dreissig Tage nach Eingang der
 förmlichen Beitrittserklärung beim Generaldirektor der UNESCO wirksam. Eine
@@ -91,16 +91,12 @@ zusammen. Jeder Mitgliedstaat wird durch einen Delegierten vertreten.
 (b) Als Delegierte sollten wenn möglich hochqualifizierte Sachverständige aus
 dem Bereich der Erhaltung und Restaurierung von Kulturgut gewählt werden, die mit Facheinrichtungen auf diesem Gebiet in Verbindung stehen.
 (c) Assoziierte Mitglieder der ICCROM, der UNESCO, des Istituto Centrale del
-Restauro und die in Artikel 5 Absatz 1 Buchstabe j genannten nicht stimmberechtigten Mitglieder des Rates sind berechtigt, als Beobachter an den
-Tagungen der Generalversammlung teilzunehmen. Sie dürfen Vorschläge
-einreichen, haben jedoch kein Stimmrecht.
+Restauro und die in Artikel 5 Absatz 1 Buchstabe j genannten nicht stimmberechtigten Mitglieder des Rates sind berechtigt, als Beobachter an den Tagungen der Generalversammlung teilzunehmen. Sie dürfen Vorschläge einreichen, haben jedoch kein Stimmrecht.
 2. Aufgaben
 Die Generalversammlung hat folgende Aufgaben:
 (a) Sie legt die allgemeinen Richtlinien der Politik der ICCROM fest.
 (b) Sie prüft und genehmigt aufgrund der ihr vom Rat eingereichten Vorschläge
 das Tätigkeitsprogramm und den Voranschlag der ICCROM für die folgenden zwei Jahre.
-(c) Sie nimmt neue Mitgliedstaaten gemäss Artikel 2 Absatz 3 auf.
-
 2
 
 Internationale Studienzentrale für die Erhaltung
@@ -108,23 +104,21 @@ und Restaurierung von Kulturgut
 
 0.440.3
 
+(c) Sie nimmt neue Mitgliedstaaten gemäss Artikel 2 Absatz 3 auf.
 (d) Sie wählt die Mitglieder des Rates.
-(e) Sie ernennt gemäss Artikel 6 Buchstabe d auf Vorschlag des Rates den
-Generaldirektor.
+(e) Sie ernennt gemäss Artikel 6 Buchstabe d auf Vorschlag des Rates den Generaldirektor.
 (f) Sie prüft und genehmigt die Tätigkeitsberichte des Rates und des Sekretariats der ICCROM.
 (g) Sie setzt die Beiträge der Mitgliedstaaten fest.
 (h) Sie genehmigt das Finanzreglement der ICCROM.
 (i)
 
-Sie beschliesst über die Anwendung der in Artikel 9 vorgesehenen
-Strafmassnahmen.
+Sie beschliesst über die Anwendung der in Artikel 9 vorgesehenen Strafmassnahmen.
 
 3. Verfahren
 Die Generalversammlung:
 (a) tritt alle zwei Jahre zu einer ordentlichen Tagung zusammen;
 (b) tritt entweder auf eigenen Beschluss, auf Antrag von mindestens einem Drittel der Mitgliedstaaten oder auf Beschluss des Rates zu einer ausserordentlichen Tagung zusammen;
-(c) tritt in Rom, Italien, zusammen, sofern sie oder der Rat nichts anderes
-beschliesst;
+(c) tritt in Rom, Italien, zusammen, sofern sie oder der Rat nichts anderes beschliesst;
 (d) gibt sich ein Geschäftsreglement,
 (e) wählt zu Beginn jeder Tagung einen Präsidenten und ein Büro;
 (f) setzt die zur Ausübung ihrer Aufgaben erforderlichen Ausschüsse ein.
@@ -138,24 +132,23 @@ Der Rat
 
 1. Zusammensetzung
 (a) Der Rat besteht aus den von der Generalversammlung gewählten Mitgliedern, einem Vertreter des Generaldirektors der UNESCO, einem Vertreter
-der italienischen Regierung, einem Vertreter des Istituto Centrale del
-Restauro und den unter Buchstabe i genannten nicht stimmberechtigten Mitgliedern.
+der italienischen Regierung, einem Vertreter des Istituto Centrale del Restauro und den unter Buchstabe i genannten nicht stimmberechtigten Mitgliedern.
 (b) Für die ersten dreissig Mitgliedstaaten gibt es zwölf gewählte Mitglieder und
 danach für jeweils fünf Mitgliedstaaten ein weiteres gewähltes Mitglied. Die
 Gesamtzahl der gewählten Mitglieder darf jedoch fünfundzwanzig nicht
 überschreiten.
-(c) Die von der Generalversammlung gewählten Mitglieder müssen hochqualifizierte Sachverständige aus dem Bereich der Erhaltung und Restaurierung
+
 3
 
 0.440.3
 
 Kunst – Kultur
 
+(c) Die von der Generalversammlung gewählten Mitglieder müssen hochqualifizierte Sachverständige aus dem Bereich der Erhaltung und Restaurierung
 von Kulturgut sein; dabei ist darauf zu achten, dass eine gerechte Vertretung
 der grossen Kulturregionen der Welt und eine angemessene Einbeziehung
-der für die Arbeit der ICCROM wichtigen Fachgebiete erzielt wird. Die
-Generalversammlung berücksichtigt auch die Eignung dieser Personen für
-die Ausübung der Verwaltungs- und Leitungsaufgaben des Rates.
+der für die Arbeit der ICCROM wichtigen Fachgebiete erzielt wird. Die Generalversammlung berücksichtigt auch die Eignung dieser Personen für die
+Ausübung der Verwaltungs- und Leitungsaufgaben des Rates.
 (d) Die Amtszeit der von der Generalversammlung gewählten Mitglieder des
 Rates beträgt vier Jahre. Bei den Mitgliedern, die auf der ersten ordentlichen
 Tagung der Generalversammlung nach Inkrafttreten dieser Bestimmung von
@@ -182,9 +175,8 @@ ihrer persönlichen Eigenschaft gewählt. Sie üben ihr Amt im Interesse der
 ICCROM und nicht als Vertreter eines Staates aus.
 (i)
 
-Die nicht stimmberechtigten Mitglieder des Rates sind ein Vertreter des
-Internationalen Museumsrates und ein Vertreter des Internationalen Rates
-für Denkmäler und historische Stätten.
+Die nicht stimmberechtigten Mitglieder des Rates sind ein Vertreter des Internationalen Museumsrates und ein Vertreter des Internationalen Rates für
+Denkmäler und historische Stätten.
 
 (j)
 
@@ -194,8 +186,7 @@ Die nicht stimmberechtigten Mitglieder des Rates können sich gleichberechtigt a
 Der Rat hat folgende Aufgaben:
 (a) Er wacht unter der Aufsicht der Generalversammlung über die Ausführung
 des von ihr genehmigten Tätigkeitsprogramms und Voranschlags;
-(b) er ergreift gemäss den Beschlüssen und Richtlinien der Generalversammlung
-unter Berücksichtigung der zwischen zwei ordentlichen Tagungen der Generalversammlung auftretenden Umstände und in enger Zusammenarbeit mit
+
 4
 
 Internationale Studienzentrale für die Erhaltung
@@ -203,19 +194,18 @@ und Restaurierung von Kulturgut
 
 0.440.3
 
+(b) er ergreift gemäss den Beschlüssen und Richtlinien der Generalversammlung
+unter Berücksichtigung der zwischen zwei ordentlichen Tagungen der Generalversammlung auftretenden Umstände und in enger Zusammenarbeit mit
 dem Generaldirektor im Namen der Generalversammlung alle Massnahmen,
 die für eine effiziente und zweckmässige Umsetzung des Tätigkeitsprogramms durch den Generaldirektor erforderlich sind.
-(c) Er erarbeitet in enger Zusammenarbeit mit dem Generaldirektor die
-allgemeinen Richtlinien der Politik und legt sie gegebenenfalls der Generalversammlung zur Genehmigung vor.
+(c) Er erarbeitet in enger Zusammenarbeit mit dem Generaldirektor die allgemeinen Richtlinien der Politik und legt sie gegebenenfalls der Generalversammlung zur Genehmigung vor.
 (d) Er prüft und ändert gegebenenfalls den vom Generaldirektor erstellten Entwurf des Tätigkeitsprogramms und des Voranschlags und verabschiedet ihn
 zuhanden der Generalversammlung.
 (e) Er prüft Anträge auf Aufnahme in die ICCROM nach Artikel 2 Absatz 3.
 (f) Er unterbreitet der Generalversammlung Empfehlungen zur Ernennung des
 Generaldirektors und zu dessen Amtsbedingungen und verlängert gegebenenfalls die Amtszeit des Generaldirektors gemäss Artikel 6 Buchstabe d.
-(g) Er ernennt den Generaldirektor unter den in Artikel 6 Buchstabe e
-vorgesehenen Umständen.
-(h) Er genehmigt den vom Generaldirektor vorgeschlagenen Aufbau des
-Sekretariats.
+(g) Er ernennt den Generaldirektor unter den in Artikel 6 Buchstabe e vorgesehenen Umständen.
+(h) Er genehmigt den vom Generaldirektor vorgeschlagenen Aufbau des Sekretariats.
 (i)
 
 Er genehmigt das Personalreglement.
@@ -237,8 +227,7 @@ der Generalversammlung.
 Der Rat:
 (a) tritt zusammen:
 i) unmittelbar nach einer ordentlichen Tagung der Generalversammlung;
-ii) unmittelbar vor der folgenden ordentlichen Tagung der
-Generalversammlung; und
+ii) unmittelbar vor der folgenden ordentlichen Tagung der Generalversammlung; und
 iii) einmal in der Zeit zwischen den in Ziffer i und ii genannten Tagungen;
 (b) tritt in Rom, Italien, zusammen, sofern die Generalversammlung oder der
 Rat selbst nichts anderes beschliesst;
@@ -250,17 +239,14 @@ Rat selbst nichts anderes beschliesst;
 
 Kunst – Kultur
 
-(d) wählt zu Beginn der ersten Sitzung nach einer ordentlichen Tagung der
-Generalversammlung einen Vorsitzenden und ein Büro, deren Amtszeit bis
-zum Ende der folgenden ordentlichen Tagung der Generalversammlung
-dauert;
+(d) wählt zu Beginn der ersten Sitzung nach einer ordentlichen Tagung der Generalversammlung einen Vorsitzenden und ein Büro, deren Amtszeit bis zum
+Ende der folgenden ordentlichen Tagung der Generalversammlung dauert;
 (e) setzt die zur Ausübung seiner Aufgaben erforderlichen Ausschüsse ein.
 4. Abstimmung
 Die gewählten Mitglieder des Rates, der Vertreter des Generaldirektors der
 UNESCO, der Vertreter der italienischen Regierung und der Vertreter des Istituto
 Centrale del Restauro haben je eine Stimme. Beschlüsse werden durch einfache
-Mehrheit der anwesenden und abstimmenden Mitglieder gefasst, sofern diese
-Satzung oder das Geschäftsreglement des Rates nichts anderes vorsehen.
+Mehrheit der anwesenden und abstimmenden Mitglieder gefasst, sofern diese Satzung oder das Geschäftsreglement des Rates nichts anderes vorsehen.
 Art. 6
 
 Das Sekretariat
@@ -278,19 +264,14 @@ eingestellt. Alle Mitarbeiter sind dem Generaldirektor unterstellt.
 Rates von der Generalversammlung ernannt. Die Generalversammlung legt auf
 Empfehlung des Rates die Amtsdauer fest und genehmigt die Bedingungen, unter
 denen er seine Amtspflichten erfüllt. Die Amtszeit des von der Generalversammlung
-ernannten Generaldirektors kann vom Rat höchstens zweimal und jeweils für
-höchstens zwei Jahre verlängert werden; allerdings darf die erste Amtszeit des
-Generaldirektors zusammen mit den möglichen Verlängerungen durch den Rat eine
-Gesamtdauer von sechs Jahren nicht überschreiten. Der Generaldirektor kann von
-der Generalversammlung wiedergewählt werden.
+ernannten Generaldirektors kann vom Rat höchstens zweimal und jeweils für höchstens zwei Jahre verlängert werden; allerdings darf die erste Amtszeit des Generaldirektors zusammen mit den möglichen Verlängerungen durch den Rat eine Gesamtdauer von sechs Jahren nicht überschreiten. Der Generaldirektor kann von der
+Generalversammlung wiedergewählt werden.
 (e) Wird das Amt des Generaldirektors in der Zeit zwischen zwei Tagungen der
-Generalversammlung frei, so kann der Rat für die Zeit bis zum Abschluss der
-nächsten ordentlichen Tagung einen neuen Generaldirektor ernennen. Der Rat legt
-ferner die Amtsbedingungen des Generaldirektors fest; sie werden in einem vom
-Vorsitzenden des Rates und dem neuen Generaldirektor unterschriebenen Vertrag
-festgehalten.
+Generalversammlung frei, so kann der Rat für die Zeit bis zum Abschluss der nächsten ordentlichen Tagung einen neuen Generaldirektor ernennen. Der Rat legt ferner
+die Amtsbedingungen des Generaldirektors fest; sie werden in einem vom Vorsitzenden des Rates und dem neuen Generaldirektor unterschriebenen Vertrag festgehalten.
 (f) Der Generaldirektor arbeitet Vorschläge für geeignete Massnahmen der Generalversammlung und des Rates sowie den Entwurf des Tätigkeitsprogramms und des
 Voranschlags zuhanden des Rates aus. Der Generaldirektor ist für die effiziente und
+zweckmässige Ausführung des genehmigten Tätigkeitsprogramms gemäss den
 
 6
 
@@ -299,7 +280,6 @@ und Restaurierung von Kulturgut
 
 0.440.3
 
-zweckmässige Ausführung des genehmigten Tätigkeitsprogramms gemäss den
 Beschlüssen der Generalversammlung und des Rates verantwortlich. Er verfasst
 regelmässig Berichte über die Tätigkeit der ICCROM und übermittelt diese den
 Mitgliedstaaten.
@@ -402,7 +382,7 @@ verbindlich.
 Internationale Studienzentrale für die Erhaltung
 und Restaurierung von Kulturgut
 
-Geltungsbereich am 8. Juli 20082
+Geltungsbereich am 27. November 20122
 Vertragsstaaten
 
 Ratifikation
@@ -410,6 +390,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Afghanistan
 Ägypten
 Albanien
 Algerien
@@ -447,9 +428,9 @@ Gambia
 Georgien
 Ghana
 Griechenland
-Guatemala
-Guyana
 
+8. Januar
+2010 B
 5. November 1959
 11. April
 1962
@@ -513,9 +494,9 @@ Guyana
 1959
 17. März
 1987
-18. September 1975
-16. September 1999 B
 
+7. Februar
+2010
 5. November 1959
 11. April
 1962
@@ -582,14 +563,12 @@ Guyana
 1959
 17. März
 1987
-18. September 1975
-16. Oktober
-1999
 
 2
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1976 2153, 1983 140, 1985 1490, 1987 839, 1989 180, 1990 1266, 2004 4995,
+2006 3333, 2008 4063 und 2013 275. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 9
 
@@ -604,10 +583,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Guatemala
+Guyana
 Haiti
 Honduras
 Indien
-Irak
+Iraka
 Iran
 Irland
 Israel
@@ -618,6 +599,7 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
+Katar
 Kenia
 Kolumbien
 Kongo (Brazzaville)
@@ -628,35 +610,34 @@ Kuba
 Kuwait
 Laos
 Lesotho
+Lettland
 Libanon
 Libyen
 Litauen
 Luxemburg
 Madagaskar
 Malaysia
+Malediven
 Mali
 Malta
 Marokko
+Mauretanien
 Mauritius
 Mazedonien
 Mexiko
 Monaco
 Mongolei
 Montenegro
-Mosambik
-Myanmar
-Namibia
-Nepal
-Neuseeland
-Nicaragua
 
+18. September 1975
+16. September 1999 B
 21. Mai
 1992
 26. Mai
 1964
 2. Oktober
 1961
-9. Dezember 1961
+14. November 2011 B
 18. Dezember 1972
 22. Dezember 1986
 1. Juni
@@ -673,6 +654,8 @@ Nicaragua
 4. Mai
 1995
 7. November 1978 B
+26. März
+2012 B
 16 September 1998
 18. Mai
 1971
@@ -691,6 +674,8 @@ Nicaragua
 2006 B
 1. Juni
 2007 B
+1. März
+2012 B
 4. Juli
 1958
 1. September 1959
@@ -699,12 +684,16 @@ Nicaragua
 18. Dezember 1978
 3. September 1963
 4. November 1966
+7. Juni
+2012 B
 9. Oktober
 1989
 24. August
 1965
 28. April
 1958
+30. Oktober
+2009 B
 29. Juni
 1998 B
 12. Oktober
@@ -716,24 +705,17 @@ Nicaragua
 2003 B
 17. August
 2007 B
-17. November 2003 B
-5. Oktober
-1987
-2 November 1998
-23. Juni
-1969
-19. März
-1987
-30. August
-1971
 
+18. September 1975
+16. Oktober
+1999
 21. Mai
 1992
 26. Mai
 1964
 2. Oktober
 1961
-9. Dezember 1961
+14. November 2011
 18. Dezember 1972
 22. Dezember 1986
 1. Juni
@@ -750,6 +732,8 @@ Nicaragua
 4. Mai
 1995
 7. November 1978
+26. April
+2012
 16. Oktober
 1998
 18. Mai
@@ -769,6 +753,8 @@ Nicaragua
 2006
 1. Juli
 2007
+31. März
+2012
 4. Juli
 1958
 1. September 1959
@@ -777,12 +763,15 @@ Nicaragua
 18. Dezember 1978
 3. September 1963
 4. November 1966
+7. Juli
+2012
 9. Oktober
 1989
 24. August
 1965
 10. Mai
 1958
+29. November 2009
 29. Juli
 1998
 12. Oktober
@@ -793,16 +782,6 @@ Nicaragua
 30. Juli
 2003
 16. September 2007
-17. Dezember 2003
-5. Oktober
-1987
-2. Dezember 1998
-23. Juni
-1969
-19. März
-1987
-30. August
-1971
 
 10
 
@@ -818,6 +797,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mosambik
+Myanmar
+Namibia
+Nepal
+Neuseeland
+Nicaragua
 Niederlande
 Nigeria
 Norwegen
@@ -856,13 +841,17 @@ Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
-Türkei
-Ungarn
-Uruguay
-Venezuela
-Vereinigte Staaten
-Vereinigtes Königreich
 
+17. November 2003 B
+5. Oktober
+1987
+2 November 1998
+23. Juni
+1969
+19. März
+1987
+30. August
+1971
 16. April
 1959
 12. Dezember 1961
@@ -924,18 +913,17 @@ Vereinigtes Königreich
 1996
 21. Mai
 1969
-7. Januar
-1969
-7. Juni
-1993
-7. Februar
-2002 B
-29. November 1989
-20. Januar
-1971
-4. Januar
-1968
 
+17. Dezember 2003
+5. Oktober
+1987
+2. Dezember 1998
+23. Juni
+1969
+19. März
+1987
+30. August
+1971
 16. April
 1959
 12. Dezember 1961
@@ -998,17 +986,6 @@ Vereinigtes Königreich
 1996
 21. Mai
 1969
-7. Januar
-1969
-7. Juni
-1993
-9. März
-2002
-29. November 1989
-20. Januar
-1971
-4. Januar
-1968
 11
 
 0.440.3
@@ -1020,21 +997,55 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Türkei
+Ungarn
+Uruguay
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
 Vietnam
 Zypern
 
+7. Januar
+1969
+7. Juni
+1993
+7. Februar
+2002 B
+29. November 1989
+23. Dezember 2009 B
+20. Januar
+1971
+4. Januar
+1968
 7. August
+1972
 6. Mai
+1963
+
+7. Januar
+1969
+7. Juni
+1993
+9. März
+2002
+29. November 1989
+22. Januar
+2010
+20. Januar
+1971
+4. Januar
+1968
+7. August
+1972
+6. Mai
+1963
+
+a
 
 12
 
-Inkrafttreten
-
-1972
-1963
-
-7. August
-6. Mai
-
-1972
-1963
+Beitritt gemäss Artikel 2 Absatz 4 der Satzung.
