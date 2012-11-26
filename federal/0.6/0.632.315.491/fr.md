@@ -4,8 +4,8 @@ sr: "0.632.315.491"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/433"
 title: "Accord du 19 juin 1997 entre les États de l'AELE et le Royaume de Maroc (avec prot. d'Accord, prot. et annexes)"
 lang: "fr"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/433/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-433-20120501-fr-pdf-a.pdf"
+version: "2012-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/433/20121127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-433-20121127-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 10 mars 19981
 Instrument de ratification déposé par la Suisse le 14 mai 1998
 Entré en vigueur pour la Suisse le 1er décembre 1999
 
-(Etat le 1er mai 2012)
+(Etat le 27 novembre 2012)
 
 Préambule
 La République d’Islande,
@@ -1033,8 +1033,8 @@ Annexe IV B – Texte de la déclaration sur facture EUR-MED
 Annexe V – Liste des pays ou territoires EURO-MED
 
 Ces documents (à l’exception du protocole d’accord) ne sont publiés ni au RO ni au RS
-(voir RO 2012 2613 2615). Ils sont disponibles en français et anglais et peuvent être
-consultés sur le site Internet de l’AELE, à l’adresse suivante:
+(voir RO 2012 2613 2615 6447 et 6449). Ils sont disponibles en français et anglais et
+peuvent être consultés sur le site Internet de l’AELE, à l’adresse suivante:
 www.efta.int/free-trade/free-trade-agreements/morocco/
 
 21
@@ -1048,19 +1048,24 @@ Protocol E
 No 2/10
 No 1/10
 No 7-04
-No 1-00
-No 2-00
-No 3-00
-No 4-00
-No 5-00
-No 6-00
-No 7-00
-No 1-04
-No 2-04
-No 3-04
-No 4-04
-No 5-04
 No 6-04
+No 5-04
+No 4-04
+No 3-04
+No 2-04
+No 1-04
+No 7-00
+No 6-00
+No 5-00
+No 4-00
+No 3-00
+No 2-00
+No 1-00
+
+18
+19
+
+22
 
 Régime tarifaire AELE
 
@@ -1069,24 +1074,31 @@ Concernant le traitement susceptible d’être appliqué par le Liechtenstein et
 Suisse à l’importation de certains produits soumis aux réserves obligatoires
 Mentionné à l’Article 36 – Application territoriale
 Décisions du Comité Mixte
+Amendements au Protocole B18
+Amendements au Protocole B19
 Amendements au Protocole B
-Amendements au Protocole B
-Amendements au Protocole B
-Règles de procédure du Comité mixte
-Etablissement d’un Sous-comité pour les questions de douane et d’origine
-Amendement à l’Annexe II
-Amendements des Listes A, B, E et F de l’Annexe III de l’Accord
-Amendements à l’Annexe II du Protocole B
-Amendements du Protocole C (Monopoles d’Etat)
-Amendement de l’Article 18 sur les Aides d’Etat
-Amendement à l’Annexe II concernant le poisson et les autres produits de la
-mer
-Amendement à l’Annexe II concernant le poisson et les autres produits de la
-mer
-Correction à la Décision no. 4 de 2000
-Suppression de la Liste F de l’Annexe III à l’Accord
-Amendements aux Listes A, B, C and E à l’Annexe III de l’Accord
 Suppression d’Annexe IV
+Amendements aux Listes A, B, C and E à l’Annexe III de l’Accord
+Suppression de la Liste F de l’Annexe III à l’Accord
+Correction à la Décision no. 4 de 2000
+Amendement à l’Annexe II concernant le poisson et les autres produits de la
+mer
+Amendement à l’Annexe II concernant le poisson et les autres produits de la
+mer
+Amendement de l’Article 18 sur les Aides d’Etat
+Amendements du Protocole C (Monopoles d’Etat)
+Amendements à l’Annexe II du Protocole B
+Amendements des Listes A, B, E et F de l’Annexe III de l’Accord
+Amendement à l’Annexe II
+Etablissement d’un Sous-comité pour les questions de douane et d’origine
+Règles de procédure du Comité mixte
+
+Pas encore en vigueur (voir RO 2012 6449)
+Pas encore en vigueur (voir RO 2012 6447)
+
+0.632.315.491
+
+Ac. entre les Etats de l’AELE et le Maroc
 
 Champ d’application du 1er décembre 1999
 Etats parties
@@ -1135,4 +1147,10 @@ Conformément au Protocole E de l’Accord de libre-échange entre les Etats de
 l’AELE et le Royaume du Maroc, le Royaume de Norvège exclus l’application de
 cet accord au territoire de Svalbard à l’exception du commerce des marchandises.
 
-22
+23
+
+0.632.315.491
+
+24
+
+Régime tarifaire AELE

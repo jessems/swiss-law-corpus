@@ -4,8 +4,8 @@ sr: "0.632.315.491"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/433"
 title: "Abkommen vom 19. Juni 1997 zwischen den EFTA-Staaten und dem Königreich Marokko (mit Verständigungsprotokoll, Prot. und Anhängen)"
 lang: "de"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/433/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-433-20120501-de-pdf-a.pdf"
+version: "2012-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/433/20121127/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-433-20121127-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 10. März 19982
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. Mai 1998
 In Kraft getreten für die Schweiz am 1. Dezember 1999
 
-(Stand am 1. Mai 2012)
+(Stand am 27. November 2012)
 
 Präambel
 Die Republik Island,
@@ -1021,8 +1021,8 @@ for a movement certificate EUR-MED
 Annex IV A – Text of the invoice declaration
 
 Diese Dokumente werden (mit Ausnahme des Verständigungsprotokolls) weder in der AS
-noch der SR veröffentlicht (siehe AS 2012 2613 2615). Sie sind in englischer und französischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite
-der EFTA unter folgender Adresse:
+noch der SR veröffentlicht (siehe AS 2012 2613 2615 6447 6449). Sie sind in englischer
+und französischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
 www.efta.int/free-trade/free-trade-agreements/morocco/
 
 23
@@ -1060,8 +1060,8 @@ No 2-00
 No 1-00
 
 Joint Committee Decisions
-Amendments to Protocol B
-Amendments to Protocol B
+Amendments to Protocol B19
+Amendments to Protocol B20
 Amendments to Protocol B
 Deletion of Annex IV
 Amendments of Tables A, B, C and E to Annex III
@@ -1080,7 +1080,13 @@ Rules of procedure of the Joint Committee
 Protocol C
 Protocol D
 
+19
+20
+
 24
+
+Dieser Beschluss ist noch nicht in Kraft getreten (AS 2012 6449).
+Dieser Beschluss ist noch nicht in Kraft getreten (AS 2012 6447).
 
 Freihandelsabkommen zwischen den EFTA-Staaten und Marokko
 
