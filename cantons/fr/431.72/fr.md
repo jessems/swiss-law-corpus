@@ -1,22 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "431.72"
-title: "Verordnung über die Beschränkung der Studienplätze für den Studiengang des Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg im akademischen Jahr 2012/13"
+title: "Verordnung über die Beschränkung der Studienplätze 2013/14 für den Studiengang des Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "fr"
-version: "2011-10-11"
-source: "https://www.lexfind.ch/tolv/31373/fr"
+version: "2012-11-27"
+source: "https://www.lexfind.ch/tolv/31376/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6471"
 format: "pdf"
 ---
 
 431.72
 Ordonnance
-du 11 octobre 2011
+du 27 novembre 2012
 
 limitant le nombre de places d’études pour le bachelor en
 sciences du sport et de la motricité à l’Université de
-Fribourg pour l’année académique 2012/13
-
+Fribourg pour l’année académique 2013/14
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 24 de la loi du 19 novembre 1997 sur l’Université ;
 Considérant :
@@ -24,11 +23,11 @@ En automne 2007, la Faculté des sciences de l’Université de Fribourg a
 ouvert des voies d’études de Bachelor of Science (BSc) en sciences du sport
 et de la motricité (SSM).
 Rattachées au département de médecine, ces nouvelles voies d’études
-rencontrent un intérêt toujours plus fort. Ainsi, au 30 avril 2011,
-81 candidats et candidates demandaient leur admission pour l’année
-académique 2011/12.
+rencontrent un intérêt toujours plus fort. Ainsi, au 30 avril 2012, 105
+candidats et candidates demandaient leur admission pour l’année
+académique 2012/13.
 L’expérience a cependant démontré que les infrastructures sportives
-disponibles sur le plateau de Pérolles et dans ses environs ne permettaient
+disponibles sur le Plateau de Pérolles et dans ses environs ne permettaient
 pas d’accueillir annuellement des volées de plus de 50 étudiants et
 étudiantes, compte tenu des normes de sécurité à respecter dans
 l’organisation des enseignements de la formation pratique et
@@ -54,31 +53,27 @@ Art. 1
 
 Champ d’application et but
 
-1
-
 La présente ordonnance s’applique aux nouvelles admissions pour
-l’automne 2012 dans tous les programmes d’études de niveau bachelor en
+l’automne 2013 dans tous les programmes d’études de niveau bachelor en
 sciences du sport et de la motricité (branche principale et branche
 complémentaire) à l’Université de Fribourg.
 2 Elle règle la limitation du nombre de places d’études ainsi que la
 procédure de sélection.
+1
+
 Art. 2
-
 Capacité d’accueil
-
-Pour l’année académique 2012/13, la capacité d’accueil est fixée à 50
+Pour l’année académique 2013/14, la capacité d’accueil est fixée à 50
 nouvelles places d’études, tous programmes SSM confondus.
 Art. 3
-
 Mise en œuvre du test de capacités cognitives (TCC)
-
 1 Si le nombre de personnes candidates ayant réussi le test de capacités
-
 physiques et motrices est supérieur à la capacité d’accueil selon l’article 2,
-un TCC est introduit.
-2 Toutefois, si le nombre de personnes candidates ayant réussi le test de
-capacités physiques et motrices se situe entre 51 et 55, la Faculté des
-sciences peut renoncer à l’ouverture d’une procédure de sélection.
+un TCC est organisé.
+2 Toutefois, dans le cas où le nombre de candidats et candidates ayant
+réussi le test de capacités physiques et motrices se situerait entre 51 et 55,
+la Faculté des sciences peut renoncer à l’ouverture d’une procédure de
+sélection.
 Art. 4
 
 But du TCC
@@ -87,8 +82,8 @@ But du TCC
 
 ayant les aptitudes les meilleures pour l’exercice des professions liées aux
 sciences du sport.
-2 Il évalue la capacité des personnes candidates de maîtriser les
-connaissances, les concepts et les compétences y relatives.
+2 Il évalue la capacité des personnes candidates de maîtriser les concepts et
+les compétences y relatives.
 
 Art. 5
 Organisation du TCC
@@ -98,15 +93,10 @@ département de médecine.
 2 Le type d’épreuves, les modalités d’organisation et d’évaluation et la
 communication des résultats du TCC sont définis dans une directive.
 Art. 6
-
 Irrégularités pendant le TCC
-
-1
-
-Quiconque perturbe le bon déroulement du test d’aptitudes peut être
-renvoyé avant la fin du test par la personne chargée de la surveillance. Le
-résultat du test pris en compte est celui qui est atteint au moment de
-l’exclusion.
+1 Quiconque perturbe le bon déroulement du TCC peut être renvoyé avant
+la fin du test par la personne chargée de la surveillance. Le résultat du test
+pris en compte est celui qui est atteint au moment de l’exclusion.
 
 2
 
@@ -133,7 +123,7 @@ Décision d’admission et confirmation de la place d’études
 1 La décision relative à l’attribution de la place d’études est communiquée
 
 par le Décanat aux candidats et candidates par écrit, au plus tard le 30
-juillet 2012.
+juillet 2013.
 2 L’attribution de la place d’études est soumise à la réserve que les autres
 conditions générales d’admission à l’Université de Fribourg soient
 remplies.
@@ -146,11 +136,8 @@ l’alinéa 2 n’est pas remplie.
 5 La place d’études ainsi libérée est attribuée au meilleur candidat ou à la
 meilleure candidate n’ayant pas été sélectionné-e.
 Art. 8
-
 Répétition du TCC
-
 1 Les candidats et candidates qui, en raison des résultats obtenus au TCC,
-
 ne sont pas admis dans un programme d’études en sciences du sport et de la
 motricité peuvent conserver leur inscription à l’Université de Fribourg ; ils
 seront orientés sur les possibilités de changement de voies d’études et sur
@@ -158,25 +145,27 @@ les formalités à entreprendre.
 2 Le candidat ou la candidate peut se réinscrire au plus tôt l’année suivante,
 après un renouvellement du test de capacités physiques et motrices.
 3 L’admission à un programme d’études en sciences du sport et de la
-motricité est valable pour un début d’études en automne 2012. Elle ne peut
+motricité est valable pour un début d’études en automne 2013. Elle ne peut
 être reportée à l’année académique suivante.
 
 3
 
 Université, places d'études pour le bachelor en sciences du sport – O
 
-Art. 9
-
 431.72
 
+Art. 9
 Dates des tests
-
-1 Le test de capacités physiques et motrices aura lieu les 2 et 3 juillet 2012.
-2 Le test de capacités cognitives aura lieu le 11 juillet 2012.
+1 Le test de capacités physiques et motrices aura lieu les 1er et 2 juillet
+2013.
+2 Le test de capacités cognitives aura lieu le 10 juillet 2013.
 
 Art. 10
+
 Voies de droit
+
 1 Les décisions du Décanat peuvent faire l’objet d’un recours auprès de la
+
 Commission de recours de la Faculté des sciences de l’Université de
 Fribourg.
 2 Les décisions du Service d’admission et d’inscription peuvent faire l’objet
@@ -184,7 +173,14 @@ d’un recours auprès du Rectorat.
 3 Les décisions du Rectorat peuvent faire l’objet d’un recours auprès de la
 Commission de recours de l’Université de Fribourg.
 Art. 11
+Abrogation
+L’ordonnance du 11 octobre 2011 limitant le nombre de places d’études
+pour le bachelor en sciences du sport et de la motricité à l’Université de
+Fribourg pour l’année académique 2012/13 (RSF 431.72) est abrogée.
+Art. 12
+
 Entrée en vigueur
-Cette ordonnance entre en vigueur immédiatement.
+
+La présente ordonnance entre en vigueur immédiatement.
 
 4
