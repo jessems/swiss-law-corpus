@@ -4,8 +4,8 @@ sr: "0.440.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153"
 title: "Statuts de décembre 1956 du Centre international d'études pour la conservation et la restauration des biens culturels"
 lang: "fr"
-version: "2008-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20080708/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20080708-fr-pdf-a.pdf"
+version: "2012-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20121127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20121127-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,24 +20,23 @@ Adoptés à New Delhi en décembre 1956
 Instrument d’adhésion déposé par la Suisse le 27 mars 1959
 Entrés en vigueur pour la Suisse le 27 mars 1959
 Amendés par décision de l’Assemblée générale le 21 novembre 2003
-
-(Etat le 8 juillet 2008)
+(Etat le 27 novembre 2012)
 
 Art. 1
 
 But et fonctions
 
 Le «Centre international d’études pour la conservation et la restauration des biens
-culturels», ci-après dénommé ICCROM, contribue à la conservation et à la restauration des biens culturels au plan mondial, en créant, développant, promouvant et facilitant les conditions de cette conservation et de cette restauration. L’ICCROM
-exerce, notamment, les fonctions suivantes:
+culturels», ci-après dénommé ICCROM, contribue à la conservation et à la restauration des biens culturels au plan mondial, en créant, développant, promouvant et facilitant les conditions de cette conservation et de cette restauration. L’ICCROM exerce, notamment, les fonctions suivantes:
 (a) rassembler, étudier et diffuser l’information en ce qui concerne les questions
 scientifiques, techniques et éthiques ayant trait à la conservation et à la restauration des biens culturels;
 (b) coordonner, stimuler ou provoquer la recherche dans ce domaine au moyen,
 notamment, de missions confiées à des organismes ou à des experts, de rencontres internationales, de publications et de l’échange de spécialistes;
 (c) donner des consultations et des recommandations sur des questions d’ordre
 général ou sur des points particuliers ayant trait à la conservation et à la restauration des biens culturels;
-(d) promouvoir, concevoir et dispenser la formation dans le domaine de la conservation et de la restauration des biens culturels, ainsi qu’élever les normes
-et la pratique du travail de conservation et de restauration;
+(d) promouvoir, concevoir et dispenser la formation dans le domaine de la
+conservation et de la restauration des biens culturels, ainsi qu’élever les
+normes et la pratique du travail de conservation et de restauration;
 (e) encourager les initiatives tendant à créer une meilleure compréhension de la
 conservation et de la restauration des biens culturels.
 Art. 2
@@ -48,7 +47,7 @@ Membres
 2. Tout Etat qui est Etat membre de l’Organisation des Nations Unies pour l’éducation, la science et la culture (ci-après dénommée «UNESCO») peut devenir un Etat
 membre de l’ICCROM, en déposant une déclaration formelle d’adhésion auprès du
 Directeur général de l’UNESCO. L’Etat qui est ainsi devenu membre de l’ICCROM
-et qui, par la suite, cesse d’être membre de l’UNESCO, conserve cependant sa qualité d’Etat membre de l’ICCROM.
+
 RO 1976 2153, 2004 4987
 
 1
@@ -57,6 +56,7 @@ RO 1976 2153, 2004 4987
 
 Arts. Culture
 
+et qui, par la suite, cesse d’être membre de l’UNESCO, conserve cependant sa qualité d’Etat membre de l’ICCROM.
 3. Un Etat qui n’a pas la qualité d’Etat membre de l’UNESCO, ou tout ex-Etat
 membre de l’ICCROM considéré comme ayant renoncé à sa qualité d’Etat membre
 aux termes de l’art. 9, ou qui s’est retiré conformément à l’art. 10, peut présenter une
@@ -95,16 +95,16 @@ Les fonctions de l’Assemblée générale consistent à:
 (a) déterminer l’orientation de l’ICCROM;
 (b) examiner et approuver le programme d’activités et le budget de l’ICCROM
 pour l’exercice biennal qui suit, sur la base des propositions qui lui sont faites par le Conseil;
-(c) décider de l’admission de nouveaux Etats membres dans les conditions prévues à l’art. 2 par. 3;
-(d) élire les membres du Conseil;
 
 2
 
-Conservation et restauration des biens culturels – Statuts du
-Centre international d’études
+Statuts du Centre international d’études pour la
+conservation et la restauration des biens culturels.
 
 0.440.3
 
+(c) décider de l’admission de nouveaux Etats membres dans les conditions prévues à l’art. 2 par. 3;
+(d) élire les membres du Conseil;
 (e) sur proposition du Conseil, nommer le Directeur général dans les conditions
 prévues à l’art. 6 (d);
 (f) examiner et approuver les rapports sur les activités du Conseil et du Secrétariat de l’ICCROM;
@@ -137,18 +137,19 @@ Le Conseil
 représentant du Directeur général de l’UNESCO, d’un représentant du Gouvernement italien, d’un représentant de l’Istituto Centrale per il Restauro et
 de membres non-votants mentionnés à l’al. (i) ci-dessous.
 (b) Les membres élus sont au nombre de douze, augmenté d’un membre élu
-supplémentaire pour chaque tranche de cinq Etats membres au-delà des
-trente premiers. Le nombre total des membres élus ne peut, cependant, excéder vingt- cinq.
-(c) Les membres élus par l’Assemblée générale sont choisis parmi les experts
-les plus qualifiés dans le domaine de la conservation et la restauration des
-biens culturels, en tenant compte de l’intérêt qui s’attache à assurer une
-représentation équitable des grandes régions culturelles du monde et à couvrir de façon appropriée les différents secteurs de spécialisation correspon3
+supplémentaire pour chaque tranche de cinq Etats membres au-delà des trente premiers. Le nombre total des membres élus ne peut, cependant, excéder
+vingt- cinq.
+
+3
 
 0.440.3
 
 Arts. Culture
 
-dant à l’activité de l’ICCROM. L’Assemblée générale prendra également en
+(c) Les membres élus par l’Assemblée générale sont choisis parmi les experts
+les plus qualifiés dans le domaine de la conservation et la restauration des
+biens culturels, en tenant compte de l’intérêt qui s’attache à assurer une
+représentation équitable des grandes régions culturelles du monde et à couvrir de façon appropriée les différents secteurs de spécialisation correspondant à l’activité de l’ICCROM. L’Assemblée générale prendra également en
 compte l’aptitude de ces personnes à exercer les fonctions administratives et
 exécutives du Conseil.
 (d) Le mandat des membres élus du Conseil est de quatre ans. Toutefois, lors de
@@ -188,17 +189,17 @@ Conseil sur un pied d’égalité avec les autres membres.
 2. Fonctions
 Les fonctions du Conseil consistent à:
 (a) superviser, sous l’autorité de l’Assemblée générale, l’exécution du programme d’activités et du budget adoptés par cette dernière;
-(b) conformément aux décisions et aux directives de l’assemblée générale et
-compte tenu des circonstances qui peuvent survenir entre deux sessions
-ordinaires de celle-ci, prendre toutes dispositions utiles au nom de l’Assemblée générale, et en collaboration étroite avec le Directeur général, en vue
 
 4
 
-Conservation et restauration des biens culturels – Statuts du
-Centre international d’études
+Statuts du Centre international d’études pour la
+conservation et la restauration des biens culturels.
 
 0.440.3
 
+(b) conformément aux décisions et aux directives de l’assemblée générale et
+compte tenu des circonstances qui peuvent survenir entre deux sessions
+ordinaires de celle-ci, prendre toutes dispositions utiles au nom de l’Assemblée générale, et en collaboration étroite avec le Directeur général, en vue
 d’assurer l’exécution efficace et rationnelle du programme d’activités par le
 Directeur général;
 (c) élaborer des politiques, en étroite collaboration avec le Directeur général, et
@@ -240,7 +241,6 @@ iii) une fois dans l’intervalle entre les sessions mentionnées aux i) et ii) 
 (b) se réunit à Rome, en Italie, sauf si l’Assemblée générale ou lui-même en
 décide autrement;
 (c) adopte son Règlement intérieur;
-
 5
 
 0.440.3
@@ -288,8 +288,8 @@ l’Assemblée générale et du Conseil, le Directeur général est responsable 
 
 6
 
-Conservation et restauration des biens culturels – Statuts du
-Centre international d’études
+Statuts du Centre international d’études pour la
+conservation et la restauration des biens culturels.
 
 0.440.3
 
@@ -394,14 +394,15 @@ Les textes français et anglais des présents Statuts font également foi.
 
 0.440.3
 
-Conservation et restauration des biens culturels – Statuts du
-Centre international d’études
+Statuts du Centre international d’études pour la
+conservation et la restauration des biens culturels.
 
-Champ d'application le 8 juillet 20081
+Champ d'application le 27 novembre 20121
 Etats parties
 
 Ratification
 
+Afghanistan
 Afrique du Sud
 Albanie
 Algérie
@@ -439,10 +440,8 @@ Corée (Sud)
 Côte d’Ivoire
 Croatie
 Cuba
-Danemark
-Egypte
-Equateur
 
+8 janvier
 18 décembre
 11 avril
 18 janvier
@@ -480,14 +479,12 @@ Equateur
 17 décembre
 18 octobre
 25 juin
-27 décembre
-5 novembre
-21 avril
 
 1
 
 Entrée en vigueur
 
+2010 A
 2003 A
 1962
 1973
@@ -525,10 +522,8 @@ Entrée en vigueur
 1985
 1993
 1971
-1972
-1959
-1980
 
+7 février
 17 janvier
 11 avril
 18 janvier
@@ -566,10 +561,8 @@ Entrée en vigueur
 17 décembre
 18 octobre
 25 juin
-1er janvier
-5 novembre
-21 avril
 
+2010
 2004
 1962
 1973
@@ -607,12 +600,11 @@ Entrée en vigueur
 1985
 1993
 1971
-1973
-1959
-1980
 
+RO 1976 2153, 1983 140, 1985 1490, 1987 839, 1989 180, 1990 1266, 2004 4995,
+2006 3333, 2008 4063, 2013 275.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 9
 
@@ -624,6 +616,10 @@ Etats parties
 
 Ratification
 
+Danemark
+Egypte
+Emirats arabes unis
+Equateur
 Espagne
 Estonie
 Etats-Unis
@@ -642,7 +638,7 @@ Honduras
 Hongrie
 Inde
 Iran
-Iraq
+Iraqa
 Irlande
 Israël
 Italie
@@ -652,6 +648,7 @@ Kenya
 Koweït
 Laos
 Lesotho
+Lettonie
 Liban
 Libye
 Lituanie
@@ -659,17 +656,16 @@ Luxembourg
 Macédoine
 Madagascar
 Malaisie
+Maldives
 Mali
 Malte
 Maroc
 Maurice
-Mexique
-Monaco
-Mongolie
-Monténégro
-Mozambique
-Myanmar
 
+27 décembre
+5 novembre
+23 décembre
+21 avril
 23 avril
 10 janvier
 20 janvier
@@ -688,7 +684,7 @@ Myanmar
 7 juin
 2 octobre
 18 décembre
-9 décembre
+14 novembre
 22 décembre
 1er juin
 24 octobre
@@ -698,6 +694,7 @@ Myanmar
 27 mars
 22 mai
 1er juin
+1er mars
 4 juillet
 1er septembre
 21 octobre
@@ -705,21 +702,20 @@ Myanmar
 12 octobre
 3 septembre
 4 novembre
+7 juin
 9 octobre
 24 août
 28 avril
 29 juin
-8 août
-13 novembre
-30 juin
-17 août
-17 novembre
-5 octobre
 
 10
 
 Entrée en vigueur
 
+1972
+1959
+2009 A
+1980
 1958
 2001 A
 1971
@@ -738,7 +734,7 @@ Entrée en vigueur
 1993
 1961
 1972
-1961
+2011 A
 1986
 1958
 1960
@@ -748,6 +744,7 @@ Entrée en vigueur
 1962
 2006 A
 2007 A
+2012 A
 1958
 1959
 1991
@@ -755,17 +752,16 @@ Entrée en vigueur
 1993
 1963
 1966
+2012 A
 1989
 1965
 1958
 1998 A
-1961
-2007 A
-2003 A
-2007 A
-2003 A
-1987
 
+1er janvier
+5 novembre
+22 janvier
+21 avril
 10 mai
 9 février
 20 janvier
@@ -784,7 +780,7 @@ Entrée en vigueur
 7 juin
 2 octobre
 18 décembre
-9 décembre
+14 novembre
 22 décembre
 1er juin
 24 octobre
@@ -794,6 +790,7 @@ Entrée en vigueur
 27 mars
 21 juin
 1er juillet
+31 mars
 4 juillet
 1er septembre
 21 octobre
@@ -801,17 +798,16 @@ Entrée en vigueur
 12 octobre
 3 septembre
 4 novembre
+7 juillet
 9 octobre
 24 août
 10 mai
 29 juillet
-8 août
-13 décembre
-30 juillet
-16 septembre
-17 décembre
-5 octobre
 
+1973
+1959
+2010
+1980
 1958
 2001
 1971
@@ -830,7 +826,7 @@ Entrée en vigueur
 1993
 1961
 1972
-1961
+2011
 1986
 1958
 1960
@@ -840,6 +836,7 @@ Entrée en vigueur
 1962
 2006
 2007
+2012
 1958
 1959
 1991
@@ -847,26 +844,28 @@ Entrée en vigueur
 1993
 1963
 1966
+2012
 1989
 1965
 1958
 1998
-1961
-2007
-2003
-2007
-2003
-1987
 
 0.440.3
 
-Conservation et restauration des biens culturels – Statuts du
-Centre international d’études
+Statuts du Centre international d’études pour la
+conservation et la restauration des biens culturels.
 
 Etats parties
 
 Ratification
 
+Mauritanie
+Mexique
+Monaco
+Mongolie
+Monténégro
+Mozambique
+Myanmar
 Namibie
 Népal
 Nicaragua
@@ -881,6 +880,7 @@ Pérou
 Philippines
 Pologne
 Portugal
+Qatar
 République dominicaine
 République tchèque
 Roumanie
@@ -904,12 +904,14 @@ Tchad
 Thaïlande
 Togo
 Trinité-et-Tobago
-Tunisie
-Turquie
-Uruguay
-Venezuela
-Vietnam
 
+30 octobre
+8 août
+13 novembre
+30 juin
+17 août
+17 novembre
+5 octobre
 21 novembre
 23 juin
 30 août
@@ -924,6 +926,7 @@ Vietnam
 15 décembre
 10 mai
 14 septembre
+26 mars
 11 mars
 29 février
 19 janvier
@@ -947,14 +950,16 @@ Vietnam
 8 février
 12 août
 19 octobre
-21 mai
-7 janvier
-7 février
-29 novembre
-7 août
 
 Entrée en vigueur
 
+2009 A
+1961
+2007 A
+2003 A
+2007 A
+2003 A
+1987
 1998
 1969
 1971
@@ -969,6 +974,7 @@ Entrée en vigueur
 1983
 1958
 1967
+2012 A
 1958
 1996
 1960
@@ -992,12 +998,14 @@ Entrée en vigueur
 1967
 2005 A
 2007 A
-1969
-1969
-2002 A
-1989
-1972
 
+29 novembre
+8 août
+13 décembre
+30 juillet
+16 septembre
+17 décembre
+5 octobre
 21 décembre
 23 juin
 30 août
@@ -1012,6 +1020,7 @@ Entrée en vigueur
 15 décembre
 10 mai
 14 septembre
+26 avril
 10 mai
 30 mars
 19 janvier
@@ -1035,12 +1044,14 @@ Entrée en vigueur
 8 février
 11 septembre
 18 novembre
-21 mai
-7 janvier
-9 mars
-29 novembre
-7 août
 
+2009
+1961
+2007
+2003
+2007
+2003
+1987
 1998
 1969
 1971
@@ -1055,6 +1066,7 @@ Entrée en vigueur
 1983
 1958
 1967
+2012
 1958
 1996
 1960
@@ -1078,12 +1090,6 @@ Entrée en vigueur
 1967
 2005
 2007
-1969
-1969
-2002
-1989
-1972
-
 11
 
 0.440.3
@@ -1094,23 +1100,55 @@ Etats parties
 
 Ratification
 
+Tunisie
+Turquie
+Uruguay
+Venezuela
+Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+21 mai
+7 janvier
+7 février
+29 novembre
+7 août
 19 mai
 13 août
 19 novembre
 
+a
+
 12
+
+Adhésion selon l’art. 2, par. 4 des Statuts.
 
 Entrée en vigueur
 
+1969
+1969
+2002 A
+1989
+1972
 2008 A
 2003 A
 1993
 
+21 mai
+7 janvier
+9 mars
+29 novembre
+7 août
 18 juin
+12 septembre
+19 novembre
+
+1969
+1969
+2002
+1989
+1972
 2008
-12 septembre 2003
-19 novembre 1993
+2003
+1993

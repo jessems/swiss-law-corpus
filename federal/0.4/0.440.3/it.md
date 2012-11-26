@@ -4,8 +4,8 @@ sr: "0.440.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153"
 title: "Statuti del Centro internazionale di studi per la conservazione e il restauro di beni culturali del dicembre 1956"
 lang: "it"
-version: "2008-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20080708/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20080708-it-pdf-a.pdf"
+version: "2012-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20121127/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20121127-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Istrumento d’adesione depositato dalla Svizzera il 27 marzo 1959
 Entrati in vigore per la Svizzera il 27 marzo 1959
 Emendati con decisione dell’Assemblea generale il 21 novembre 2003
 
-(Stato 8 luglio 2008)
+(Stato 27 novembre 2012)
 
 Art. 1
 
@@ -32,7 +32,8 @@ seguito «ICCROM») contribuisce a livello mondiale alla conservazione e al rest
 dei beni culturali; esso crea, sviluppa, promuove e facilita le condizioni necessarie a
 tale scopo. L’ICCROM esercita, in particolare, le seguenti funzioni:
 (a) raccogliere, studiare e diffondere le informazioni concernenti problemi
-scientifici, tecnici ed etici legati alla conservazione e al restauro dei beni culturali;
+scientifici, tecnici ed etici legati alla conservazione e al restauro dei beni
+culturali;
 (b) coordinare, stimolare o provocare la ricerca in questo settore mediante, in
 particolare, missioni affidate a enti o a esperti, incontri internazionali, pubblicazioni e scambi di specialisti;
 (c) fornire consulenze ed esprimere raccomandazioni su questioni generali o
@@ -109,7 +110,7 @@ previste dall’articolo 2 paragrafo 3;
 
 2
 
-Conservazione e restauro dei beni culturali
+Centro internazionale di studi per la conservazione e il restauro dei beni culturali
 
 0.440.3
 
@@ -207,7 +208,7 @@ generale, in stretta collaborazione con il Direttore generale, in vista di garan
 
 4
 
-Conservazione e restauro dei beni culturali
+Centro internazionale di studi per la conservazione e il restauro dei beni culturali
 
 0.440.3
 
@@ -308,7 +309,7 @@ un progetto di programma di attività e di bilancio. Conformemente alle decision
 dell’Assemblea generale e del Consiglio, il Direttore generale è responsabile dell’esecuzione efficace e razionale del programma di attività che è stato approvato. Il
 6
 
-Conservazione e restauro dei beni culturali
+Centro internazionale di studi per la conservazione e il restauro dei beni culturali
 
 0.440.3
 
@@ -417,15 +418,17 @@ Il testo francese e il testo inglese del presente statuto fanno parimenti fede.
 
 8
 
+Centro internazionale di studi per la conservazione e il restauro dei beni culturali
+
 0.440.3
 
-Conservazione e restauro dei beni culturali
-
-Campo d'applicazione il 8 luglio 20082
+Campo d’applicazione il 27 novembre 20122
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Afghanistan
 Albania
 Algeria
 Andorra
@@ -464,10 +467,8 @@ Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
-Dominicana, Repubblica
-Ecuador
-Egitto
 
+8 gennaio
 11 aprile
 18 gennaio
 5 maggio
@@ -506,14 +507,12 @@ Egitto
 18 ottobre
 25 giugno
 27 dicembre
-11 marzo
-21 aprile
-5 novembre
 
 2
 
 Entrata in vigore
 
+2010 A
 1962
 1973
 1998
@@ -552,10 +551,8 @@ Entrata in vigore
 1993
 1971
 1972
-1958
-1980
-1959
 
+7 febbraio
 11 aprile
 18 gennaio
 4 giugno
@@ -594,10 +591,8 @@ Entrata in vigore
 18 ottobre
 25 giugno
 1° gennaio
-10 maggio
-21 aprile
-5 novembre
 
+2010
 1962
 1973
 1998
@@ -636,12 +631,11 @@ Entrata in vigore
 1993
 1971
 1973
-1958
-1980
-1959
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1976 2153, 1983 140, 1985 1490, 1987 839, 1989 180, 1990 1266, 2004 4995, 2006
+3333, 2008 4063 e 2013 275.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
 
 9
 
@@ -652,7 +646,12 @@ Arti. Cultura
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Dominicana, Repubblica
+Ecuador
+Egitto
+Emirati Arabi Uniti
 Estonia
 Etiopia
 Filippine
@@ -672,7 +671,7 @@ Haiti
 Honduras
 India
 Iran
-Iraq
+Iraqa
 Irlanda
 Israele
 Italia
@@ -680,6 +679,7 @@ Kenya
 Kuwait
 Laos
 Lesotho
+Lettonia
 Libano
 Libia
 Lituania
@@ -687,18 +687,17 @@ Lussemburgo
 Macedonia
 Madagascar
 Malaysia
+Maldive
 Mali
 Malta
 Marocco
+Mauritania
 Maurizio
-Messico
-Monaco
-Mongolia
-Montenegro
-Mozambico
-Myanmar
-Namibia
 
+11 marzo
+21 aprile
+5 novembre
+23 dicembre
 10 gennaio
 5 dicembre
 15 dicembre
@@ -718,7 +717,7 @@ Namibia
 26 maggio
 2 ottobre
 18 dicembre
-9 dicembre
+14 novembre
 22 dicembre
 1° giugno
 24 ottobre
@@ -726,6 +725,7 @@ Namibia
 27 marzo
 22 maggio
 1° giugno
+1° marzo
 4 luglio
 1° settembre
 21 ottobre
@@ -733,22 +733,21 @@ Namibia
 12 ottobre
 3 settembre
 4 novembre
+7 giugno
 9 ottobre
 24 agosto
 28 aprile
+30 ottobre
 29 giugno
-8 agosto
-13 novembre
-30 giugno
-17 agosto
-17 novembre
-5 ottobre
-2 novembre
 
 10
 
 Entrata in vigore
 
+1958
+1980
+1959
+2009 A
 2001 A
 1975
 1983
@@ -768,7 +767,7 @@ Entrata in vigore
 1964
 1961
 1972
-1961
+2011 A
 1986
 1958
 1960
@@ -776,6 +775,7 @@ Entrata in vigore
 1962
 2006 A
 2007 A
+2012 A
 1958
 1959
 1991
@@ -783,18 +783,17 @@ Entrata in vigore
 1993
 1963
 1966
+2012 A
 1989
 1965
 1958
+2009 A
 1998 A
-1961
-2007 A
-2003 A
-2007 A
-2003 A
-1987
-1998
 
+10 maggio
+21 aprile
+5 novembre
+22 gennaio
 9 febbraio
 5 dicembre
 15 dicembre
@@ -814,14 +813,15 @@ Entrata in vigore
 26 maggio
 2 ottobre
 18 dicembre
-9 dicembre
+14 novembre
 22 dicembre
 1° giugno
 24 ottobre
 16 ottobre
 27 marzo
 21 giugno
-1° luglio
+1 ° luglio
+31 marzo
 4 luglio
 1° settembre
 21 ottobre
@@ -829,18 +829,17 @@ Entrata in vigore
 12 ottobre
 3 settembre
 4 novembre
+7 luglio
 9 ottobre
 24 agosto
 10 maggio
+29 novembre
 29 luglio
-8 agosto
-13 dicembre
-30 luglio
-16 settembre
-17 dicembre
-5 ottobre
-2 dicembre
 
+1958
+1980
+1959
+2010
 2001
 1975
 1983
@@ -860,7 +859,7 @@ Entrata in vigore
 1964
 1961
 1972
-1961
+2011
 1986
 1958
 1960
@@ -868,6 +867,7 @@ Entrata in vigore
 1962
 2006
 2007
+2012
 1958
 1959
 1991
@@ -875,26 +875,27 @@ Entrata in vigore
 1993
 1963
 1966
+2012
 1989
 1965
 1958
-1998
-1961
-2007
-2003
-2007
-2003
-1987
+2009
 1998
 
-0.440.3
-
-Conservazione e restauro dei beni culturali
+Centro internazionale di studi per la conservazione e il restauro dei beni culturali
 
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Messico
+Monaco
+Mongolia
+Montenegro
+Mozambico
+Myanmar
+Namibia
 Nepal
 Nicaragua
 Nigeria
@@ -907,6 +908,7 @@ Paraguay
 Perù
 Polonia
 Portogallo
+Qatar
 Regno Unito
 Romania
 Ruanda
@@ -932,14 +934,14 @@ Togo
 Trinidad e Tobago
 Tunisia
 Turchia
-Ungheria
-Uruguay
-Venezuela
-Vietnam
-Yemen
-Zambia
-Zimbabwe
 
+8 agosto
+13 novembre
+30 giugno
+17 agosto
+17 novembre
+5 ottobre
+2 novembre
 23 giugno
 30 agosto
 12 dicembre
@@ -952,6 +954,7 @@ Zimbabwe
 7 febbraio
 10 maggio
 14 settembre
+26 marzo
 4 gennaio
 19 gennaio
 17 novembre
@@ -977,16 +980,18 @@ Zimbabwe
 19 ottobre
 21 maggio
 7 gennaio
-7 giugno
-7 febbraio
-29 novembre
-7 agosto
-19 maggio
-13 agosto
-19 novembre
+
+0.440.3
 
 Entrata in vigore
 
+1961
+2007 A
+2003 A
+2007 A
+2003 A
+1987
+1998
 1969
 1971
 1961
@@ -999,6 +1004,7 @@ Entrata in vigore
 1962
 1958
 1967
+2012 A
 1968
 1960
 2004 A
@@ -1024,14 +1030,14 @@ Entrata in vigore
 2007 A
 1969
 1969
-1993
-2002 A
-1989
-1972
-2008 A
-2003 A
-1993
 
+8 agosto
+13 dicembre
+30 luglio
+16 settembre
+17 dicembre
+5 ottobre
+2 dicembre
 23 giugno
 30 agosto
 12 dicembre
@@ -1044,6 +1050,7 @@ Entrata in vigore
 7 febbraio
 10 maggio
 14 settembre
+26 aprile
 4 gennaio
 19 gennaio
 17 dicembre
@@ -1069,14 +1076,14 @@ Entrata in vigore
 18 novembre
 21 maggio
 7 gennaio
-7 giugno
-9 marzo
-29 novembre
-7 agosto
-18 giugno
-12 settembre
-19 novembre
 
+1961
+2007
+2003
+2007
+2003
+1987
+1998
 1969
 1971
 1961
@@ -1089,6 +1096,7 @@ Entrata in vigore
 1962
 1958
 1967
+2012
 1968
 1960
 2004
@@ -1114,6 +1122,57 @@ Entrata in vigore
 2007
 1969
 1969
+11
+
+0.440.3
+
+Arti. Cultura
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ungheria
+Uruguay
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
+7 giugno
+7 febbraio
+29 novembre
+7 agosto
+19 maggio
+13 agosto
+19 novembre
+
+a
+
+12
+
+Entrata in vigore
+
+1993
+2002 A
+1989
+1972
+2008 A
+2003 A
+1993
+
+Adesione conformemente all’art. 2 par. 4 degli Statuti.
+
+7 giugno
+9 marzo
+29 novembre
+7 agosto
+18 giugno
+12 settembre
+19 novembre
+
 1993
 2002
 1989
@@ -1121,11 +1180,3 @@ Entrata in vigore
 2008
 2003
 1993
-
-11
-
-0.440.3
-
-12
-
-Arti. Cultura
