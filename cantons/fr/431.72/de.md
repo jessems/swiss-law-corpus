@@ -1,23 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "431.72"
-title: "Verordnung über die Beschränkung der Studienplätze für den Studiengang des Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg im akademischen Jahr 2012/13"
+title: "Verordnung über die Beschränkung der Studienplätze 2013/14 für den Studiengang des Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "de"
-version: "2011-10-11"
-source: "https://www.lexfind.ch/tolv/31373/de"
+version: "2012-11-27"
+source: "https://www.lexfind.ch/tolv/31376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6471"
 format: "pdf"
 ---
 
 431.72
 Verordnung
-vom 11. Oktober 2011
+vom 27. November 2012
 
-über die Beschränkung der Studienplätze für den
+über die Beschränkung der Studienplätze 2013/14 für den
 Studiengang des Bachelor of Science in Sport- und
 Bewegungswissenschaften an der Universität Freiburg
-im akademischen Jahr 2012/13
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 24 des Gesetzes vom 19. November 1997 über die
 Universität;
@@ -25,20 +23,20 @@ in Erwägung:
 Seit Herbst 2007 bietet die Mathematisch-Naturwissenschaftliche Fakultät
 der Universität Freiburg den Studiengang des Bachelor of Science (BSc) in
 Sport- und Bewegungswissenschaften (SBW) an.
-Diese Studienrichtungen, die dem Departement für Medizin angegliedert
-sind, erfreuen sich eines wachsenden Interesses. Bis 30. April 2011 haben
-81 Studienanwärterinnen und Studienanwärter ein Zulassungsgesuch
-gestellt.
+Diese Studienrichtung, die dem Departement für Medizin angegliedert ist,
+erfreut sich eines wachsenden Interesses. Bis 30. April 2012 haben 105
+Studienanwärterinnen und Studienanwärter ein Zulassungsgesuch für das
+Studienjahr 2012/13 gestellt.
 Die Erfahrung hat gezeigt, dass die auf der Pérolles-Ebene und in ihrer
 Umgebung verfügbaren Sportinfrastrukturen es nicht erlauben, jährlich
 mehr als 50 Studierende aufzunehmen, wenn die Sicherheitsnormen in der
 Organisation einer praktisch-methodischen Ausbildung respektiert werden
 sollen. Deshalb ist eine Beschränkung der Studienplätze notwendig.
-Studierende, die das Studienprogramm SBW wählen, müssen zurzeit einen
-Test der physischen Fähigkeiten und motorischen Fertigkeiten absolvieren.
-Das Bestehen dieses Tests ist eine Voraussetzung für die Zulassung zum
-Studiengang. Allerdings ist der Erfolg dieses Tests an das Erreichen der
-praktischen Mindestvoraussetzungen gebunden und kann daher nicht als
+Studierende, die ein Studienprogramm in SBW wählen, müssen zurzeit
+einen Test der physischen Fähigkeiten und motorischen Fertigkeiten
+absolvieren. Das Bestehen dieses Tests ist eine Voraussetzung für die
+Zulassung zum Studiengang. Allerdings ist das Bestehen dieses Tests an
+feste Mindestvoraussetzungen gebunden und kann daher nicht als
 Grundlage für einen Numerus clausus dienen. Deshalb muss ein Test der
 kognitiven Fähigkeiten, unabhängig vom Test der physischen Fähigkeiten
 und motorischen Fertigkeiten, eingeführt werden.
@@ -55,7 +53,7 @@ Art. 1
 
 Geltungsbereich und Zweck
 
-1 Diese Verordnung gilt für die neuen Zulassungen ab Herbst 2012 für alle
+1 Diese Verordnung gilt für die neuen Zulassungen ab Herbst 2013 für alle
 
 Studienprogramme des Bachelor of Science in Sport- und
 Bewegungswissenschaften (Hauptfach und Nebenfach) an der Universität
@@ -63,19 +61,15 @@ Freiburg.
 2 Die Verordnung regelt die Beschränkung der Studienplätze und das
 Auswahlverfahren.
 Art. 2
-
 Aufnahmekapazität
-
-Für das akademische Jahr 2012/13 wird die Aufnahmekapazität auf 50 neue
+Für das akademische Jahr 2013/14 wird die Aufnahmekapazität auf 50 neue
 Studienplätze für alle SBW-Studienprogramme festgelegt.
+
 Art. 3
-
 Test der kognitiven Fähigkeiten (TKF)
-
-1 Ist die Anzahl der Studienanwärterinnen und Studienanwärter, die den
-
-Test der physischen Fähigkeiten und motorischen Fertigkeiten bestanden
-haben, höher als die Aufnahmekapazität gemäss Artikel 2, so wird ein TKF
+1 Ist die Zahl der Studienanwärterinnen und Studienanwärter, die den Test
+der physischen Fähigkeiten und motorischen Fertigkeiten bestanden haben,
+höher als die Aufnahmekapazität gemäss Artikel 2, so wird ein TKF
 organisiert.
 2 Liegt die Anzahl Studienanwärterinnen und Studienanwärter, die den Test
 der physischen Fähigkeiten und motorischen Fertigkeiten bestanden haben,
@@ -86,8 +80,8 @@ Zweck des TKF
 1 Der TKF trägt dazu bei, diejenigen Studienanwärterinnen und
 Studienanwärter auszuwählen, die die besten Voraussetzungen für das
 Ausüben eines Berufs in den SBW haben.
-2 Durch den TKF werden entsprechendes Wissen, Konzepte und
-Kompetenzen beurteilt.
+2 Durch den TKF werden entsprechende Konzepte und Kompetenzen
+beurteilt.
 Art. 5
 
 Organisation des TKF
@@ -99,14 +93,11 @@ Organisation an das Departement für Medizin.
 2 Die Art der Prüfungen, ihre Organisation und Auswertung sowie die
 Mitteilung der Testresultate werden in einer Richtlinie festgehalten.
 Art. 6
-
-Unregelmässigkeiten während des Tests
-
-1
-
+Unregelmässigkeiten während des TKF
 Wer den ordnungsgemässen Testverlauf stört, kann von der
 Aufsichtsperson von der weiteren Teilnahme am Test ausgeschlossen
 werden. Als Testergebnis zählt das bis zum Ausschluss erzielte Resultat.
+1
 
 2
 
@@ -129,9 +120,9 @@ Massnahme nicht einverstanden sind, können vom Departement für
 Medizin einen beschwerdefähigen Entscheid verlangen.
 Art. 7
 Zulassungsentscheid und Bestätigung des Studienplatzes
-1 Der Entscheid über die Zuteilung eines Studienplatzes wird den
+Der Entscheid über die Zuteilung eines Studienplatzes wird den
 Studienanwärterinnen und Studienanwärtern schriftlich bis spätestens am
-30. Juli 2012 vom Dekanat mitgeteilt.
+30. Juli 2013 vom Dekanat mitgeteilt.
 2 Die Zuteilung eines Studienplatzes erfolgt unter dem Vorbehalt, dass alle
 übrigen allgemeinen Zulassungsbedingungen der Universität Freiburg
 erfüllt sind.
@@ -139,19 +130,21 @@ erfüllt sind.
 dem Dekanat innert zehn Tagen nach Erhalt des Zulassungsentscheids
 bestätigen; das Verfahren wird auf dem Zulassungsentscheid beschrieben.
 4 Bleibt die Bestätigung aus, so gilt der Zulassungsentscheid als
-aufgehoben und der Studienplatz ist wieder verfügbar. Dasselbe gilt, wenn
+aufgehoben, und der Studienplatz ist wieder verfügbar. Dasselbe gilt, wenn
 die Bedingungen nach Absatz 2 nicht erfüllt sind.
 5 Der so frei gewordene Studienplatz wird derjenigen Person zugeteilt, die
 unter den nicht ausgewählten Studienanwärterinnen und Studienanwärtern
 das beste Ergebnis erzielt hat.
+1
+
 Art. 8
 Wiederholung des TKF
 1 Die Studienanwärterinnen und Studienanwärter, die aufgrund des TKF
-nicht zum Studienprogramm des Bachelor of Science in Sport- und
-Bewegungswissenschaften zugelassen werden, können ihre Einschreibung
-an der Universität aufrechterhalten; sie werden über mögliche alternative
-Studienrichtungen informiert und darüber in Kenntnis gesetzt, welche
-Formalitäten zu erledigen sind.
+nicht zu einem Studienprogramm in Sport- und Bewegungswissenschaften
+zugelassen werden, können ihre Einschreibung an der Universität
+aufrechterhalten; sie werden über mögliche alternative Studienrichtungen
+informiert und darüber in Kenntnis gesetzt, welche Formalitäten zu
+erledigen sind.
 2 Die Studienanwärterin oder der Studienanwärter kann sich frühestens im
 darauffolgenden Jahr, nach erneutem Absolvieren des Tests der physischen
 Fähigkeiten und motorischen Fertigkeiten, neu einschreiben.
@@ -161,24 +154,25 @@ Universität, Studienplätze für den Bachelor of Science in Sport – V
 
 431.72
 
+Die Zulassung zu einem Studienprogramm in SBW ist für den
+Studienbeginn im Herbst 2013 gültig. Sie kann nicht auf das darauffolgende
+akademische Jahr übertragen werden.
+
 3
 
-Die Zulassung zu einem Studienprogramm in SBW ist für den
-Studienbeginn im Herbst 2012 gültig. Sie kann nicht auf das darauffolgende
-akademische Jahr übertragen werden.
 Art. 9
 
 Daten der Tests
 
 1 Der Test der physischen Fähigkeiten und motorischen Fertigkeiten findet
 
-am 2. und 3. Juli 2012 statt.
-2 Der Test der kognitiven Fähigkeiten findet am 11. Juli 2012 statt.
+am 1. und 2. Juli 2013 statt.
+
+2 Der Test der kognitiven Fähigkeiten findet am 10. Juli 2013 statt.
+
 Art. 10
 
 Rechtsmittel
-
-1
 
 Gegen Entscheide des Dekanats kann bei der Rekurskommission der
 Mathematisch-Naturwissenschaftlichen Fakultät Beschwerde eingereicht
@@ -187,7 +181,17 @@ werden.
 beim Rektorat Beschwerde eingereicht werden.
 3 Gegen Entscheide des Rektorats kann bei der Rekurskommission der
 Universität Freiburg Beschwerde eingereicht werden.
+1
+
 Art. 11
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 11. Oktober 2011 über die Beschränkung der
+Studienplätze für den Studiengang des Bachelor of Science in Sport- und
+Bewegungswissenschaften an der Universität Freiburg im akademischen
+Jahr 2012/13 (SGF 431.72) wird aufgehoben.
+Art. 12
 
 Inkrafttreten
 
