@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Deuxième Protocole du 26 mars 1999 relatif à la Convention de la Haye de 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2010-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20100218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20100218-fr-pdf-a.pdf"
+version: "2012-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20121127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20121127-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvé par l’Assemblée fédérale le 19 mars 20041
 Instrument de ratification déposé par la Suisse le 9 juillet 2004
 Entré en vigueur pour la Suisse le 9 octobre 2004
 
-(Etat le 18
+(Etat le 27
 
-février 2010)
+novembre 2012)
 
 Les Parties,
 conscientes de la nécessité d’améliorer la protection des biens culturels en cas de
@@ -143,7 +143,7 @@ a)
 l’application des dispositions du chap. I de la Convention et du chap. 2 du
 présent Protocole;
 
-Deuxième Prot. de la Conv. de la Haye
+Conv. de la Haye. 2e Prot.
 
 b)
 
@@ -278,7 +278,7 @@ toute transformation, ou changement d’utilisation, de biens culturels visant �
 dissimuler ou à détruire des éléments de témoignage de caractère culturel,
 historique ou scientifique.
 
-Deuxième Prot. de la Conv. de la Haye
+Conv. de la Haye. 2e Prot.
 
 0.520.33
 
@@ -395,7 +395,7 @@ a)
 cette attaque est le seul moyen pratiquement possible de mettre fin à
 l’utilisation de ce bien envisagée au par. 1 al. b);
 
-Deuxième Prot. de la Conv. de la Haye
+Conv. de la Haye. 2e Prot.
 
 0.520.33
 
@@ -525,7 +525,7 @@ aux règles pertinentes du droit international.
 
 8
 
-Deuxième Prot. de la Conv. de la Haye
+Conv. de la Haye. 2e Prot.
 
 0.520.33
 
@@ -618,7 +618,7 @@ l’art. 15.
 
 10
 
-Deuxième Prot. de la Conv. de la Haye
+Conv. de la Haye. 2e Prot.
 
 0.520.33
 
@@ -744,7 +744,7 @@ des Parties.
 
 12
 
-Deuxième Prot. de la Conv. de la Haye
+Conv. de la Haye. 2e Prot.
 
 0.520.33
 
@@ -876,7 +876,7 @@ visées à l’art. 10.
 
 RS 0.120
 
-Deuxième Prot. de la Conv. de la Haye
+Conv. de la Haye. 2e Prot.
 
 0.520.33
 
@@ -982,7 +982,7 @@ auprès du Directeur général.
 
 16
 
-Deuxième Prot. de la Conv. de la Haye
+Conv. de la Haye. 2e Prot.
 
 Art. 42
 
@@ -1048,27 +1048,39 @@ et dont des copies certifiées conformes seront remises à toutes les Hautes Par
 contractantes.
 (Suivent les signatures)
 
-Champ d’application le 18 février 20105
+18
+
+0.520.33
+
+Conv. de la Haye. 2e Prot.
+
+Champ d’application le 27 novembre 20125
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
 Allemagne
 Arabie Saoudite
 Argentine
 Arménie
+Autorité palestinienne
 Autriche*
 Azerbaïdjan*
 Bahreïn
 Barbade
 Bélarus
+Belgique*
+Bénin
 Bosnie et Herzégovine
 Brésil
 Bulgarie
 Canada
 Chili
 Chypre
+Colombie
 Costa Rica
 Croatie
 Egypte
@@ -1079,24 +1091,34 @@ Estonie
 Etats-Unis*
 Finlande
 Gabon
+Géorgie
 Grèce
 Guatemala
+Guinée équatoriale
+Honduras
+Hongrie
+Iran*
+Italie
 
 25 novembre
 6 novembre
 7 janvier
 18 mai
+22 mars
 1er mars
 17 avril
 26 août
 2 octobre
 13 décembre
+13 octobre
+17 avril
 22 mai
 23 septembre
 14 juin
 29 novembre
 11 septembre
 16 mai
+24 novembre
 9 décembre
 8 février
 3 août
@@ -1107,12 +1129,16 @@ Guatemala
 13 mars
 27 août
 29 août
+13 septembre
 20 avril
 4 février
+19 novembre
+26 janvier
+26 octobre
+24 mai
+10 juillet
 
 5
-
-18
 
 Entrée en vigueur
 
@@ -1120,17 +1146,21 @@ Entrée en vigueur
 2007 A
 2002 A
 2006
+2012 A
 2002
 2001 A
 2008 A
 2008 A
 2000
+2010
+2012 A
 2009 A
 2005 A
 2000
 2005 A
 2008 A
 2001
+2010
 2003 A
 2006
 2005
@@ -1141,24 +1171,34 @@ Entrée en vigueur
 2009
 2004
 2003 A
+2010 A
 2005
 2005 A
+2003 A
+2003 A
+2005
+2005 A
+2009
 
 25 février
 6 février
 9 mars
 18 août
+22 juin
 9 mars
 9 mars
 26 novembre
 2 janvier
 9 mars
+13 janvier
+17 juillet
 22 août
 23 décembre
 9 mars
 28 février
 11 décembre
 9 mars
+24 février
 9 mars
 8 mai
 3 novembre
@@ -1169,24 +1209,34 @@ Entrée en vigueur
 13 mars
 27 novembre
 9 mars
+13 décembre
 20 juillet
 4 mai
+9 mars
+9 mars
+26 janvier
+24 août
+10 octobre
 
 2010
 2008
 2004
 2006
+2012
 2004
 2004
 2008
 2009
 2004
+2011
+2012
 2009
 2005
 2004
 2006
 2008
 2004
+2011
 2004
 2006
 2005
@@ -1197,41 +1247,50 @@ Entrée en vigueur
 2009
 2004
 2004
+2010
 2005
 2005
+2004
+2004
+2006
+2005
+2009
 
+RO 2005 149 4787, 2007 431, 2008 4125, 2010 845, 2013 279.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
+
+19
 
 0.520.33
 
-Deuxième Prot. de la Conv. de la Haye
+Protection des biens culturels
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
-Guinée équatoriale
-Honduras
-Hongrie
-Iran*
-Italie
 Japon
 Jordanie
 Libye
 Lituanie
 Luxembourg
 Macédoine
+Malia
 Mexique
 Monténégro
 Nicaragua
 Niger
 Nigéria
+Oman
 Panama
 Paraguay
 Pays-Bas
 Pérou
+Pologne
 Qatar
 République dominicaine
 République tchèque
@@ -1243,26 +1302,24 @@ Suisse
 Tadjikistan
 Uruguay
 
-19 novembre
-26 janvier
-26 octobre
-24 mai
-10 juillet
 10 septembre
 5 mai
 20 juillet
 13 mars
 30 juin
 19 avril
+15 novembre
 7 octobre
 26 avril
 1er juin
 16 juin
 21 octobre
+16 mai
 8 mars
 9 novembre
 30 janvier
 24 mai
+3 janvier
 4 septembre
 3 mars
 8 juin
@@ -1276,28 +1333,30 @@ Uruguay
 
 *
 
+a
+
+20
+
 Entrée en vigueur
 
-2003 A
-2003 A
-2005
-2005 A
-2009
 2007
 2009 A
 2001 A
 2002 A
 2005
 2002
+2012 A
 2003 A
 2007 S
 2001 A
 2006 A
 2005
+2011
 2001 A
 2004 A
 2007
 2005
+2012 A
 2000
 2009
 2007 A
@@ -1309,26 +1368,24 @@ Entrée en vigueur
 2006 A
 2007 A
 
-9 mars
-9 mars
-26 janvier
-24 août
-10 octobre
 10 décembre
 5 août
 9 mars
 9 mars
 30 septembre
 9 mars
+15 novembre
 9 mars
 3 juin
 9 mars
 16 septembre
 21 janvier
+16 août
 9 mars
 9 février
 30 avril
 24 août
+3 avril
 9 mars
 3 juin
 8 septembre
@@ -1340,26 +1397,24 @@ Entrée en vigueur
 21 mai
 3 avril
 
-2004
-2004
-2006
-2005
-2009
 2007
 2009
 2004
 2004
 2005
 2004
+2012
 2004
 2006
 2004
 2006
 2006
+2011
 2004
 2005
 2007
 2005
+2012
 2004
 2009
 2007
@@ -1371,17 +1426,10 @@ Entrée en vigueur
 2006
 2007
 
-Réserves et déclarations.
+Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations
-Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org
-(voir «conventions et recommandations») ou obtenus à la Direction du droit international
+anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations
+Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir
+«conventions et recommandations») ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
-
-19
-
-0.520.33
-
-20
-
-Protection des biens culturels
+Adhésion avec application à effet immédiat selon art. 44 du protocole.

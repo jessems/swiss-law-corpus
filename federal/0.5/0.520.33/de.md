@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Zweites Protokoll vom 26. März 1999 zum Haager Abkommen von 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2010-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20100218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20100218-de-pdf-a.pdf"
+version: "2012-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20121127/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20121127-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. März 20043
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 2004
 In Kraft getreten für die Schweiz am 9. Oktober 2004
 
-(Stand am 18. Februar 2010)
+(Stand am 27. November 2012)
 
 Die Vertragsparteien,
 im Bewusstsein der Notwendigkeit, den Schutz von Kulturgut bei bewaffneten
@@ -1015,7 +1015,7 @@ UNESCO hinterlegt wird; beglaubigte Abschriften werden allen Hohen Vertragsparte
 
 Zweites Protokoll zum Haager Abkommen
 
-Geltungsbereich am 18. Februar 20106
+Geltungsbereich am 27. November 20126
 Vertragsstaaten
 
 Ratifikation
@@ -1031,6 +1031,8 @@ Aserbaidschan*
 Bahrain
 Barbados
 Belarus
+Belgien*
+Benin
 Bosnien und Herzegowina
 Brasilien
 Bulgarien
@@ -1043,6 +1045,7 @@ El Salvador
 Estland
 Finnland
 Gabun
+Georgien
 Griechenland
 Guatemala
 Honduras
@@ -1052,17 +1055,13 @@ Japan
 Jordanien
 Kanada
 Katar
+Kolumbien
 Kroatien
 Libyen
 Litauen
 Luxemburg
+Malia
 Mazedonien
-Mexiko
-Montenegro
-Nicaragua
-Niederlande
-Niger
-Nigeria
 
 3. August
 2005
@@ -1078,6 +1077,10 @@ Nigeria
 2. Oktober
 2008 B
 13. Dezember 2000
+13. Oktober
+2010
+17. April
+2012 B
 22. Mai
 2009 B
 23. September 2005 B
@@ -1098,6 +1101,7 @@ Nigeria
 2004
 29. August
 2003 B
+13. September 2010 B
 20. April
 2005
 4. Februar
@@ -1113,6 +1117,7 @@ Nigeria
 2009 B
 29. November 2005 B
 4. September 2000
+24. November 2010
 8. Februar
 2006
 20. Juli
@@ -1121,20 +1126,9 @@ Nigeria
 2002 B
 30. Juni
 2005
+15. November 2012 B
 19. April
 2002
-7. Oktober
-2003 B
-26. April
-2007 N
-1. Juni
-2001 B
-30. Januar
-2007
-16. Juni
-2006 B
-21. Oktober
-2005
 
 3. November 2005
 9. März
@@ -1150,6 +1144,10 @@ Nigeria
 2009
 9. März
 2004
+13. Januar
+2011
+17. Juli
+2012
 22. August
 2009
 23. Dezember 2005
@@ -1170,6 +1168,7 @@ Nigeria
 27. November 2004
 9. März
 2004
+13. Dezember 2010
 20. Juli
 2005
 4. Mai
@@ -1187,6 +1186,8 @@ Nigeria
 2006
 9. März
 2004
+24. Februar
+2011
 8. Mai
 2006
 9. März
@@ -1194,24 +1195,15 @@ Nigeria
 9. März
 2004
 30. September 2005
+15. November 2012
 9. März
 2004
-9. März
-2004
-3. Juni
-2006
-9. März
-2004
-30. April
-2007
-16. September 2006
-21. Januar
-2006
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
+AS 2005 149 4787, 2007 431, 2008 4125, 2010 845 und 2013 279.Eine aktualisierte
+Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 19
 
@@ -1226,10 +1218,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mexiko
+Montenegro
+Nicaragua
+Niederlande
+Niger
+Nigeria
+Oman
 Österreich*
+Palästinensische Behörde
 Panama
 Paraguay
 Peru
+Polen
 Rumänien
 Saudi-Arabien
 Schweiz
@@ -1244,13 +1245,31 @@ Uruguay
 Vereinigte Staaten*
 Zypern
 
+7. Oktober
+2003 B
+26. April
+2007 N
+1. Juni
+2001 B
+30. Januar
+2007
+16. Juni
+2006 B
+21. Oktober
+2005
+16. Mai
+2011
 1. März
 2002
+22. März
+2012 B
 8. März
 2001 B
 9. November 2004 B
 24. Mai
 2005
+3. Januar
+2012 B
 7. August
 2006
 6. November 2007 B
@@ -1278,12 +1297,29 @@ Zypern
 
 9. März
 2004
+3. Juni
+2006
+9. März
+2004
+30. April
+2007
+16. September 2006
+21. Januar
+2006
+16. August
+2011
+9. März
+2004
+22. Juni
+2012
 9. März
 2004
 9. Februar
 2005
 24. August
 2005
+3. April
+2012
 7. November 2006
 6. Februar
 2008
@@ -1311,10 +1347,13 @@ Zypern
 
 *
 
+a
+
 20
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org (siehe
 «conventions & recommandations») eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Beitritt mit sofortiger Anwendung gemäss Art. 44 des Protokolls.
