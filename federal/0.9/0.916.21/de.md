@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Rotterdamer Übereinkommen vom 10. September 1998 über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pestizide im internationalen Handel (mit Anlagen)"
 lang: "de"
-version: "2011-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20110606/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20110606-de-pdf-a.pdf"
+version: "2012-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20121128/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20121128-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 26. September 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 2002
 In Kraft getreten für die Schweiz am 24. Februar 2004
 
-(Stand am 6. Juni 2011)
+(Stand am 28. November 2012)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Bewusstsein der schädlichen Wirkungen bestimmter gefährlicher Chemikalien
@@ -89,19 +89,20 @@ Art. 2
 Begriffsbestimmungen
 
 Im Sinne dieses Übereinkommens
-a.
 
 2
-
-bedeutet «Chemikalien» hergestellte oder aus der Natur gewonnene, allein
-oder in einem Gemisch oder in einer Zubereitung vorliegende Stoffe mit
-Ausnahme von lebenden Organismen. Dazu gehören folgende Kategorien:
 
 Rotterdamer Übereinkommen
 
 0.916.21
 
+a.
+
+bedeutet «Chemikalien» hergestellte oder aus der Natur gewonnene, allein
+oder in einem Gemisch oder in einer Zubereitung vorliegende Stoffe mit
+Ausnahme von lebenden Organismen. Dazu gehören folgende Kategorien:
 Pflanzenschutz- und Schädlingsbekämpfungsmittel (einschliesslich sehr gefährlicher Pflanzenschutz- und Schädlingsbekämpfungsmittel-Formulierungen) und Industriechemikalien;
+
 b.
 
 bedeutet «verbotene Chemikalien» Chemikalien, deren Verwendung –
@@ -145,16 +146,16 @@ Wirtschaftsintegration, der/die zugestimmt hat, durch dieses Übereinkommen gebu
 h.
 
 bedeutet «Organisation der regionalen Wirtschaftsintegration» eine von souveränen Staaten einer bestimmten Region gebildete Organisation, der ihre
-Mitgliedstaaten die Zuständigkeit für die durch dieses Übereinkommen geregelten Angelegenheiten übertragen haben und die nach ihren eigenen Verfahren ordnungsgemäss ermächtigt ist, dieses Übereinkommen zu unterzeichnen, zu ratifizieren, anzunehmen, zu genehmigen oder ihm beizutreten;
-
-3
+Mitgliedstaaten die Zuständigkeit für die durch dieses Übereinkommen geregelten Angelegenheiten übertragen haben und die nach ihren eigenen Ver3
 
 0.916.21
+
+Landwirtschaft
+
+fahren ordnungsgemäss ermächtigt ist, dieses Übereinkommen zu unterzeichnen, zu ratifizieren, anzunehmen, zu genehmigen oder ihm beizutreten;
 i.
 
 Art. 3
-
-Landwirtschaft
 
 bedeutet «Chemikalienprüfungsausschuss» das in Artikel 18 Absatz 6 bezeichnete Nebenorgan.
 Geltungsbereich des Übereinkommens
@@ -225,7 +226,6 @@ Namens oder der Anschrift dieser Behörde(n) mit.
 4 Das Sekretariat informiert die Vertragsparteien umgehend über die nach Absatz 3
 
 bei ihr eingegangenen Mitteilungen.
-
 4
 
 Rotterdamer Übereinkommen
@@ -1326,13 +1326,13 @@ d.
 von anderen Vertragsparteien, internationalen Organisationen, nichtstaatlichen Organisationen vorgelegte oder aus sonstigen einschlägigen nationalen
 oder internationalen Quellen stammende Informationen;
 
-e.
-
-Bewertungen der Risiken und/oder der Gefährlichkeit, soweit vorhanden;
-
 Rotterdamer Übereinkommen
 
 0.916.21
+
+e.
+
+Bewertungen der Risiken und/oder der Gefährlichkeit, soweit vorhanden;
 
 f.
 
@@ -1610,7 +1610,7 @@ und legt den Streitparteien eine Schlussabrechnung vor.
 
 Landwirtschaft
 
-Geltungsbereich am 6. Juni 20115
+Geltungsbereich am 28. November 20125
 Vertragsstaaten
 
 Ratifikation
@@ -1625,6 +1625,7 @@ Argentinien
 Armenien
 Äthiopien
 Australien
+Bahrain
 Belgien
 Belize
 Benin
@@ -1654,9 +1655,6 @@ Estland*
 Europäische Union
 Finnland
 Frankreich
-Gabun
-Gambia
-Georgien
 
 9. August
 2010 B
@@ -1671,6 +1669,8 @@ Georgien
 2003 B
 20. Mai
 2004
+16. April
+2012 B
 23. Oktober
 2002
 20. April
@@ -1722,11 +1722,6 @@ Georgien
 2004
 17. Februar
 2004
-18. Dezember 2003 B
-26. Februar
-2002 B
-27. Februar
-2007 B
 
 7. November 2010
 21. November 2010
@@ -1739,6 +1734,8 @@ Georgien
 2004
 18. August
 2004
+15. Juli
+2012
 24. Februar
 2004
 19. Juli
@@ -1791,19 +1788,14 @@ Georgien
 2. September 2004
 17. Mai
 2004
-17. März
-2004
-24. Februar
-2004
-28. Mai
-2007
 
 5
 
 32
 
-AS 2004 3492, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243 und
-2011 3559. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2004 3465, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243,
+2011 3559 und 2012 415. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.916.21
 
@@ -1816,15 +1808,20 @@ Beitritt (B)
 
 Inkrafttreten
 
+Gabun
+Gambia
+Georgien
 Ghana
 Griechenland
 Guatemala
 Guinea
 Guinea-Bissau
 Guyana
+Honduras
 Indien
 Iran
 Irland
+Israel*
 Italien
 Jamaika
 Japan
@@ -1854,14 +1851,12 @@ Libyen
 Liechtenstein
 Litauen
 Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Malediven
-Mali
-Marokko
-Marshallinseln
 
+18. Dezember 2003 B
+26. Februar
+2002 B
+27. Februar
+2007 B
 30. Mai
 2003
 23. Dezember 2003
@@ -1872,12 +1867,15 @@ Marshallinseln
 2008
 25. Juni
 2007 B
+26. September 2011 B
 24. Mai
 2005 B
 26. August
 2004
 10. Juni
 2005 B
+3. Oktober
+2011
 27. August
 2002
 20. August
@@ -1929,19 +1927,13 @@ Marshallinseln
 2004 B
 28. August
 2002
-22. September 2004
-27. Februar
-2009 B
-4. September 2002 B
-17. Oktober
-2006 B
-5. Juni
-2003
-25. April
-2011 B
-27. Januar
-2003 B
 
+17. März
+2004
+24. Februar
+2004
+28. Mai
+2007
 24. Februar
 2004
 22. März
@@ -1952,10 +1944,13 @@ Marshallinseln
 2004
 10. September 2008
 23. September 2007
+25. Dezember 2011
 22. August
 2005
 24. November 2004
 8. September 2005
+1. Januar
+2012
 24. Februar
 2004
 24. Februar
@@ -2010,19 +2005,7 @@ Marshallinseln
 2004
 24. Februar
 2004
-21. Dezember 2004
-28. Mai
-2009
-24. Februar
-2004
-15. Januar
-2007
-24. Februar
-2004
-24. Juli
-2011
-24. Februar
-2004
+
 33
 
 0.916.21
@@ -2036,12 +2019,20 @@ Beitritt (B)
 
 Inkrafttreten
 
+Madagaskar
+Malawi
+Malaysia
+Malediven
+Mali
+Marokko
+Marshallinseln
 Mauretanien
 Mauritius
 Mazedonien
 Mexiko
 Moldau*
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Nepal
@@ -2070,18 +2061,22 @@ Schweden
 Schweiz
 Senegal
 Serbien
+Simbabwe
 Singapur
 Slowakei
-Slowenien
-Somalia
-Spanien
-Sri Lanka
-St. Vincent und die Grenadinen
-Südafrika
-Sudan
-Suriname
-Syrien*
 
+22. September 2004
+27. Februar
+2009 B
+4. September 2002 B
+17. Oktober
+2006 B
+5. Juni
+2003
+25. April
+2011 B
+27. Januar
+2003 B
 22. Juli
 2005
 5. August
@@ -2094,6 +2089,7 @@ Syrien*
 2005 B
 8. März
 2001
+30. Dezember 2011 B
 15. April
 2010 B
 24. Juni
@@ -2144,26 +2140,26 @@ Syrien*
 2001
 31. Juli
 2009 B
+1. März
+2012 B
 24. Mai
 2005 B
 26. Januar
 2007 B
-17. November 1999
-26. Juli
-2010 B
-2. März
-2004
-19. Januar
-2006 B
-29. Oktober
-2010 B
-4. September 2002 B
-17. Februar
-2005 B
-30. Mai
-2000 B
-24. September 2003
 
+21. Dezember 2004
+28. Mai
+2009
+24. Februar
+2004
+15. Januar
+2007
+24. Februar
+2004
+24. Juli
+2011
+24. Februar
+2004
 20. Oktober
 2005
 3. November 2005
@@ -2174,6 +2170,8 @@ Syrien*
 2005
 24. Februar
 2004
+29. März
+2012
 14. Juli
 2010
 22. September 2005
@@ -2226,28 +2224,12 @@ Syrien*
 2004
 29. Oktober
 2009
+30. Mai
+2012
 22. August
 2005
 26. April
 2007
-24. Februar
-2004
-24. Oktober
-2010
-31. Mai
-2004
-19. April
-2006
-27. Januar
-2011
-24. Februar
-2004
-18. Mai
-2005
-24. Februar
-2004
-24. Februar
-2004
 
 34
 
@@ -2262,6 +2244,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Suriname
+Swasiland
+Syrien*
 Tansania
 Thailand
 Togo
@@ -2279,6 +2272,24 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+17. November 1999
+26. Juli
+2010 B
+2. März
+2004
+19. Januar
+2006 B
+14. August
+2012 B
+29. Oktober
+2010 B
+4. September 2002 B
+17. Februar
+2005 B
+30. Mai
+2000 B
+24. September 2012 B
+24. September 2003
 26. August
 2002
 19. Februar
@@ -2308,6 +2319,26 @@ Zypern
 2007 B
 17. Dezember 2004
 
+24. Februar
+2004
+24. Oktober
+2010
+31. Mai
+2004
+19. April
+2006
+12. November 2012
+27. Januar
+2011
+24. Februar
+2004
+18. Mai
+2005
+24. Februar
+2004
+23. Dezember 2012
+24. Februar
+2004
 24. Februar
 2004
 24. Februar
@@ -2347,8 +2378,7 @@ c
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. gilt weder für die Färöer-Inseln noch für Grönland.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.

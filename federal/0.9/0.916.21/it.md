@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convenzione di Rotterdam del 10 settembre 1998 concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e pesticidi nel commercio internazionale (con all.)"
 lang: "it"
-version: "2011-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20110606/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20110606-it-pdf-a.pdf"
+version: "2012-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20121128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20121128-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea nazionale svizzera il 26 settembre 20012
 Ratificata con strumenti depositati dalla Svizzera il 10 gennaio 2002
 Entrata in vigore per la Svizzera il 24 febbraio 2004
 
-(Stato 6 giugno 2011)
+(Stato 28 novembre 2012)
 
 Le Parti alla presente Convenzione,
 consapevoli degli effetti nocivi che hanno sulla salute umana e sull’ambiente taluni
@@ -1588,7 +1588,7 @@ ne fornisce un estratto finale alle Parti.
 
 Agricoltura
 
-Campo d'applicazione il 6 giugno 20115
+Campo d'applicazione il 28 novembre 20125
 Stati partecipanti
 
 Ratifica
@@ -1601,6 +1601,7 @@ Argentina
 Armenia
 Australia
 Austria*
+Bahrein
 Belgio
 Belize
 Benin
@@ -1631,7 +1632,6 @@ Côte d'Ivoire
 Croazia
 Cuba
 Danimarcaa
-Dominica
 
 9 agosto
 23 agosto
@@ -1640,6 +1640,7 @@ Dominica
 26 novembre
 20 maggio
 27 agosto
+16 aprile
 23 ottobre
 20 aprile
 5 gennaio
@@ -1670,7 +1671,6 @@ Dominica
 16 novembre
 22 febbraio
 15 gennaio
-30 dicembre
 
 5
 
@@ -1685,6 +1685,7 @@ Entrata in vigore
 2003
 2004
 2002
+2012 A
 2002
 2005 A
 2004
@@ -1715,7 +1716,6 @@ Entrata in vigore
 2007 A
 2008
 2004
-2005 A
 
 7 novembre
 21 novembre
@@ -1724,6 +1724,7 @@ Entrata in vigore
 24 febbraio
 18 agosto
 24 febbraio
+15 luglio
 24 febbraio
 19 luglio
 4 aprile
@@ -1754,12 +1755,11 @@ Entrata in vigore
 14 febbraio
 22 maggio
 14 aprile
-30 marzo
 
-RU 2004 3491, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243 e
-2011 3559.
+RU 2004 3491, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243,
+2011 3559 e 2013 415
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 2010
 2010
@@ -1768,6 +1768,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2004
 2004
 2004
+2012
 2004
 2005
 2004
@@ -1798,7 +1799,6 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2008
 2008
 2004
-2006
 
 0.916.21
 
@@ -1811,6 +1811,7 @@ Adesione (A)
 
 Entrata in vigore
 
+Dominica
 Dominicana, Repubblica
 Ecuador
 El Salvador
@@ -1836,11 +1837,13 @@ Guinea
 Guinea equatoriale
 Guinea-Bissau
 Guyana
+Honduras
 India
 Iran
 Irlanda
 Isole Cook
 Isole Marshall
+Israele*
 Italia
 Kazakstan
 Kenya
@@ -1853,10 +1856,8 @@ Libano
 Liberia
 Libia
 Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
 
+30 dicembre 2005 A
 24 marzo
 2006 A
 4 maggio
@@ -1901,6 +1902,7 @@ Macedonia
 2008
 25 giugno
 2007 A
+26 settembre 2011 A
 24 maggio
 2005 A
 26 agosto
@@ -1911,6 +1913,8 @@ Macedonia
 2004 A
 27 gennaio
 2003 A
+3 ottobre
+2011
 27 agosto
 2002
 1° novembre 2007 A
@@ -1931,13 +1935,8 @@ Macedonia
 2002 A
 18 giugno
 2004 A
-17 marzo
-2004 A
-28 agosto
-2002
-12 agosto
-2010 A
 
+30 marzo
 22 giugno
 2 agosto
 24 febbraio
@@ -1963,11 +1962,13 @@ Macedonia
 24 febbraio
 10 settembre
 23 settembre
+25 dicembre
 22 agosto
 24 novembre
 8 settembre
 27 settembre
 24 febbraio
+1° gennaio
 24 febbraio
 30 gennaio
 4 maggio
@@ -1980,11 +1981,9 @@ Macedonia
 21 dicembre
 24 febbraio
 16 settembre
-15 giugno
-24 febbraio
-10 novembre
 
 2006
+2006
 2004
 2004
 2004
@@ -2009,11 +2008,13 @@ Macedonia
 2004
 2008
 2007
+2011
 2005
 2004
 2005
 2004
 2004
+2012
 2004
 2008
 2005
@@ -2026,9 +2027,6 @@ Macedonia
 2004
 2004
 2004
-2004
-2004
-2010
 31
 
 0.916.21
@@ -2040,6 +2038,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Lituania
+Lussemburgo
+Macedonia
 Madagascar
 Malawi
 Malaysia
@@ -2051,6 +2052,7 @@ Maurizio
 Messico
 Moldova*
 Mongolia
+Montenegro
 Mozambico
 Namibia
 Nepal
@@ -2072,6 +2074,7 @@ Regno Unito
 Romania
 Ruanda
 Russia
+Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Samoa
 Senegal
@@ -2080,12 +2083,10 @@ Singapore
 Siria*
 Slovacchia
 Slovenia
-Somalia
-Spagna
-Sri Lanka
-Sudafrica
-Sudan
 
+17 marzo
+28 agosto
+12 agosto
 22 settembre
 27 febbraio
 4 settembre
@@ -2097,6 +2098,7 @@ Sudan
 4 maggio
 27 gennaio
 8 marzo
+30 dicembre
 15 aprile
 24 giugno
 9 febbraio
@@ -2118,6 +2120,7 @@ Sudan
 2 settembre
 7 gennaio
 28 aprile
+14 agosto
 29 ottobre
 30 maggio
 20 luglio
@@ -2126,16 +2129,14 @@ Sudan
 24 settembre
 26 gennaio
 17 novembre
-26 luglio
-2 marzo
-19 gennaio
-4 settembre
-17 febbraio
 
 32
 
 Entrata in vigore
 
+2004 A
+2002
+2010 A
 2004
 2009 A
 2002 A
@@ -2147,6 +2148,7 @@ Entrata in vigore
 2005 A
 2005 A
 2001
+2011 A
 2010 A
 2005
 2007 A
@@ -2168,6 +2170,7 @@ Entrata in vigore
 2003 A
 2004 A
 2011 A
+2012 A
 2010 A
 2002 A
 2001
@@ -2176,12 +2179,10 @@ Entrata in vigore
 2003
 2007 A
 1999
-2010 A
-2004
-2006 A
-2002 A
-2005 A
 
+15 giugno
+24 febbraio
+10 novembre
 21 dicembre
 28 maggio
 24 febbraio
@@ -2193,6 +2194,7 @@ Entrata in vigore
 2 agosto
 27 aprile
 24 febbraio
+29 marzo
 14 luglio
 22 settembre
 10 maggio
@@ -2214,6 +2216,7 @@ Entrata in vigore
 24 febbraio
 6 aprile
 27 luglio
+12 novembre
 27 gennaio
 24 febbraio
 24 febbraio
@@ -2222,12 +2225,10 @@ Entrata in vigore
 24 febbraio
 26 aprile
 24 febbraio
-24 ottobre
-31 maggio
-19 aprile
-24 febbraio
-18 maggio
 
+2004
+2004
+2010
 2004
 2009
 2004
@@ -2239,6 +2240,7 @@ Entrata in vigore
 2005
 2005
 2004
+2012
 2010
 2005
 2007
@@ -2260,6 +2262,7 @@ Entrata in vigore
 2004
 2004
 2011
+2012
 2011
 2004
 2004
@@ -2268,11 +2271,6 @@ Entrata in vigore
 2004
 2007
 2004
-2010
-2004
-2006
-2004
-2005
 
 0.916.21
 
@@ -2283,9 +2281,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Somalia
+Spagna
+Sri Lanka
+Sudafrica
+Sudan
 Suriname
 Svezia
 Svizzera
+Swaziland
 Tanzania
 Thailandia
 Togo
@@ -2300,10 +2304,17 @@ Venezuela
 Vietnam
 Yemen
 Zambia
+Zimbabwe
 
+26 luglio
+2 marzo
+19 gennaio
+4 settembre
+17 febbraio
 30 maggio
 10 ottobre
 10 gennaio
+24 settembre
 26 agosto
 19 febbraio
 23 giugno
@@ -2318,6 +2329,7 @@ Zambia
 7 maggio
 4 febbraio
 28 gennaio
+1° marzo
 
 *
 
@@ -2327,9 +2339,15 @@ c
 
 Entrata in vigore
 
+2010 A
+2004
+2006 A
+2002 A
+2005 A
 2000 A
 2003
 2002
+2012 A
 2002
 2002 A
 2004
@@ -2344,10 +2362,17 @@ Entrata in vigore
 2007 A
 2006 A
 2011 A
+2012 A
 
+24 ottobre
+31 maggio
+19 aprile
+24 febbraio
+18 maggio
 24 febbraio
 24 febbraio
 24 febbraio
+23 dicembre
 24 febbraio
 24 febbraio
 21 settembre
@@ -2362,10 +2387,17 @@ Entrata in vigore
 5 agosto
 5 maggio
 28 aprile
+30 maggio
 
+2010
+2004
+2006
+2004
+2005
 2004
 2004
 2004
+2012
 2004
 2004
 2004
@@ -2380,12 +2412,13 @@ Entrata in vigore
 2007
 2006
 2011
+2012
 
 Riserve e dichiarazioni.
-Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si potevano
-consultare sul sito Internet della Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ od ottenere alla Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Esclusione territoriale nei confronti delle Isole Faroe e della Groenlandia.
 La Conv. non vale per il Tokelau.
 Per il Regno in Europa.
