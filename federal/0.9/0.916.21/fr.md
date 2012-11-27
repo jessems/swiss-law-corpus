@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes)"
 lang: "fr"
-version: "2011-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20110606/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20110606-fr-pdf-a.pdf"
+version: "2012-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20121128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20121128-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 26 septembre 20011
 Instrument de ratification déposé par la Suisse le 10 janvier 2002
 Entrée en vigueur pour la Suisse le 24 février 2004
 
-(Etat le 6 juin 2011)
+(Etat le 28 novembre 2012)
 
 Les Parties à la Convention,
 conscientes des incidences néfastes qu’ont sur la santé des personnes et sur
@@ -1627,7 +1627,7 @@ et en fournit un état final aux parties.
 
 Agriculture
 
-Champ d’application le 6 juin 20114
+Champ d’application le 28 novembre 20124
 Etats parties
 
 Ratification
@@ -1642,6 +1642,7 @@ Argentine
 Arménie
 Australie
 Autriche*
+Bahreïn
 Belgique
 Belize
 Bénin
@@ -1671,7 +1672,6 @@ Croatie
 Cuba
 Danemarka
 Djibouti
-Dominique
 
 4 septembre
 9 août
@@ -1682,6 +1682,7 @@ Dominique
 26 novembre
 20 mai
 27 août
+16 avril
 23 octobre
 20 avril
 5 janvier
@@ -1711,7 +1712,6 @@ Dominique
 22 février
 15 janvier
 10 novembre
-30 décembre
 
 4
 
@@ -1728,6 +1728,7 @@ Entrée en vigueur
 2003
 2004
 2002
+2012 A
 2002
 2005 A
 2004
@@ -1757,7 +1758,6 @@ Entrée en vigueur
 2008
 2004
 2004 A
-2005 A
 
 24 février
 7 novembre
@@ -1768,6 +1768,7 @@ Entrée en vigueur
 24 février
 18 août
 24 février
+15 juillet
 24 février
 19 juillet
 4 avril
@@ -1797,7 +1798,6 @@ Entrée en vigueur
 22 mai
 14 avril
 8 février
-30 mars
 
 2004
 2010
@@ -1808,6 +1808,7 @@ Entrée en vigueur
 2004
 2004
 2004
+2012
 2004
 2005
 2004
@@ -1837,12 +1838,10 @@ Entrée en vigueur
 2008
 2004
 2005
-2006
 
-RO 2004 3491, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243 et
-2011 3559.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 2004 3491, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243,
+2011 3559 et 2013 415. Une version du champ d’application mise à jour est publiée sur le
+site web du DFAE (www.dfae.admin.ch/traites).
 
 Produits chimiques et pesticides dangereux qui font l’objet du commerce
 international. Procédure de consentement préalable
@@ -1852,6 +1851,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Dominique
 El Salvador
 Emirats arabes unis
 Equateur
@@ -1871,12 +1871,14 @@ Guinée
 Guinée-Bissau
 Guinée équatoriale
 Guyana
+Honduras
 Hongrie
 Iles Cook
 Iles Marshall
 Inde
 Iran
 Irlande
+Israël*
 Italie
 Jamaïque
 Japon
@@ -1893,10 +1895,8 @@ Libéria
 Libye
 Liechtenstein
 Lituanie
-Luxembourg
-Macédoine
-Madagascar
 
+30 décembre
 8 septembre
 10 septembre
 4 mai
@@ -1916,12 +1916,14 @@ Madagascar
 12 juin
 7 février
 25 juin
+26 septembre
 31 octobre
 29 juin
 27 janvier
 24 mai
 26 août
 10 juin
+3 octobre
 27 août
 20 août
 15 juin
@@ -1938,14 +1940,12 @@ Madagascar
 9 juillet
 18 juin
 17 mars
-28 août
-12 août
-22 septembre
 
 0.916.21
 
 Entrée en vigueur
 
+2005 A
 1999
 2002 A
 2004
@@ -1965,12 +1965,14 @@ Entrée en vigueur
 2008
 2003 A
 2007 A
+2011 A
 2000
 2004 A
 2003 A
 2005 A
 2004
 2005 A
+2011
 2002
 2002 A
 2004
@@ -1987,10 +1989,8 @@ Entrée en vigueur
 2002 A
 2004 A
 2004 A
-2002
-2010 A
-2004
 
+30 mars
 24 février
 24 février
 2 août
@@ -2010,12 +2010,14 @@ Entrée en vigueur
 10 septembre
 24 février
 23 septembre
+25 décembre
 24 février
 27 septembre
 24 février
 22 août
 24 novembre
 8 septembre
+1er janvier
 24 février
 24 février
 13 septembre
@@ -2032,10 +2034,8 @@ Entrée en vigueur
 24 février
 16 septembre
 15 juin
-24 février
-10 novembre
-21 décembre
 
+2006
 2004
 2004
 2004
@@ -2055,12 +2055,14 @@ Entrée en vigueur
 2008
 2004
 2007
+2011
 2004
 2004
 2004
 2005
 2004
 2005
+2012
 2004
 2004
 2004
@@ -2076,9 +2078,6 @@ Entrée en vigueur
 2004
 2004
 2004
-2004
-2004
-2010
 2004
 33
 
@@ -2091,6 +2090,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Luxembourg
+Macédoine
+Madagascar
 Malaisie
 Malawi
 Maldives
@@ -2101,6 +2103,7 @@ Mauritanie
 Mexique
 Moldova*
 Mongolie
+Monténégro
 Mozambique
 Namibie
 Népal
@@ -2126,17 +2129,16 @@ Roumanie
 Royaume-Uni
 Russie
 Rwanda
+Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
 Samoa
 Sénégal
 Serbie
 Singapour
-Slovaquie
-Slovénie
-Somalie
-Soudan
-Sri Lanka
 
+28 août
+12 août
+22 septembre
 4 septembre
 27 février
 17 octobre
@@ -2147,6 +2149,7 @@ Sri Lanka
 4 mai
 27 janvier
 8 mars
+30 décembre
 15 avril
 24 juin
 9 février
@@ -2172,21 +2175,20 @@ Sri Lanka
 17 juin
 28 avril
 7 janvier
+14 août
 29 octobre
 30 mai
 20 juillet
 31 juillet
 24 mai
-26 janvier
-17 novembre
-26 juillet
-17 février
-19 janvier
 
 34
 
 Entrée en vigueur
 
+2002
+2010 A
+2004
 2002 A
 2009 A
 2006 A
@@ -2197,6 +2199,7 @@ Entrée en vigueur
 2005 A
 2005 A
 2001
+2011A
 2010 A
 2005
 2007 A
@@ -2222,17 +2225,16 @@ Entrée en vigueur
 2004
 2011 A
 2004 A
+2012 A
 2010 A
 2002 A
 2001
 2009 A
 2005 A
-2007 A
-1999
-2010 A
-2005 A
-2006 A
 
+24 février
+10 novembre
+21 décembre
 24 février
 28 mai
 15 janvier
@@ -2243,6 +2245,7 @@ Entrée en vigueur
 2 août
 27 avril
 24 février
+29 mars
 14 juillet
 22 septembre
 10 mai
@@ -2268,18 +2271,17 @@ Entrée en vigueur
 15 septembre
 27 juillet
 6 avril
+12 novembre
 27 janvier
 24 février
 24 février
 29 octobre
 22 août
-26 avril
-24 février
-24 octobre
-18 mai
-19 avril
 
 2004
+2010
+2004
+2004
 2009
 2007
 2004
@@ -2289,6 +2291,7 @@ Entrée en vigueur
 2005
 2005
 2004
+2012
 2010
 2005
 2007
@@ -2314,16 +2317,12 @@ Entrée en vigueur
 2004
 2011
 2004
+2012
 2011
 2004
 2004
 2009
 2005
-2007
-2004
-2010
-2005
-2006
 
 Produits chimiques et pesticides dangereux qui font l’objet du commerce
 international. Procédure de consentement préalable
@@ -2333,9 +2332,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Slovaquie
+Slovénie
+Somalie
+Soudan
+Sri Lanka
 Suède
 Suisse
 Suriname
+Swaziland
 Syrie*
 Tanzanie
 Tchad
@@ -2350,10 +2355,17 @@ Venezuela
 Vietnam
 Yémen
 Zambie
+Zimbabwe
 
+26 janvier
+17 novembre
+26 juillet
+17 février
+19 janvier
 10 octobre
 10 janvier
 30 mai
+24 septembre
 24 septembre
 26 août
 10 mars
@@ -2368,6 +2380,7 @@ Zambie
 7 mai
 4 février
 28 janvier
+1er mars
 
 *
 
@@ -2379,9 +2392,15 @@ c
 
 Entrée en vigueur
 
+2007 A
+1999
+2010 A
+2005 A
+2006 A
 2003
 2002
 2000 A
+2012 A
 2003
 2002
 2004
@@ -2396,10 +2415,17 @@ Entrée en vigueur
 2007 A
 2006 A
 2011 A
+2012 A
 
+26 avril
+24 février
+24 octobre
+18 mai
+19 avril
 24 février
 24 février
 24 février
+23 décembre
 24 février
 24 février
 8 juin
@@ -2414,10 +2440,17 @@ Entrée en vigueur
 5 août
 5 mai
 28 avril
+30 mai
 
+2007
+2004
+2010
+2005
+2006
 2004
 2004
 2004
+2012
 2004
 2004
 2004
@@ -2432,10 +2465,11 @@ Entrée en vigueur
 2007
 2006
 2011
+2012
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
-en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Exclusion territoriale à l’égard des îles Féroé et du Groenland.
