@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121121-fr-pdf-a.pdf"
+version: "2012-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121128-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -262,8 +262,7 @@ l’OVF du 28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607),
 du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du 27 juin 2012
 (RO 2012 3795), du 21 août 2012 (RO 2012 4491), du 3 sept. 2012 (RO 2012 4609),
 du 4 oct. 2012 (RO 2012 5429), du 24 oct. 2012 (RO 2012 5831), du 31 oct. 2012
-(RO 2012 6011), du 20 nov. 2012 (RO 2012 6603) et du 19 nov. 2012, en vigueur depuis
-le 28 nov. 2012 (RO 2012 6435).
+(RO 2012 6011) et du 19 nov. 2012, en vigueur depuis le 28 nov. 2012 (RO 2012 6435).
 
 Ordonnance sur les contrôles OITE
 
@@ -1187,14 +1186,14 @@ JO L 175 du 10.7.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 957/2012, JO L 287 du 18.10.2012, p. 5.
 
-20. boyaux d’animaux pour
-enveloppes à saucisses
+20. boyaux d’animaux
+destinés à l’enrobage
 
 Règlement (CE) no 999/2001 du Parlement européen et du
 Conseil du 22 mai 2001 fixant les règles pour la prévention, le
 contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
-modifié en dernier lieu par le règlement (UE) n° 1064/2012,
-JO L 314 du 14.11.2012, p. 13.
+modifié en dernier lieu par le règlement (UE) n° 189/2011,
+JO L 53 du 26.2.2011, p. 56.
 Décision 2003/779/CE de la Commission du 31 octobre 2003
 établissant les conditions sanitaires et la certification vétérinaire requises à l’importation de boyaux d’animaux en
 provenance de pays tiers, JO L 285 du 1.11.2003, p. 38;
