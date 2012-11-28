@@ -4,8 +4,8 @@ sr: "0.814.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/207"
 title: "Protocole du 17 juin 1999 sur l'eau et la santé à la Convention de 1992 sur la protection et l'utilisation des cours d'eau transfrontières et des lacs internationaux"
 lang: "fr"
-version: "2010-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20100810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20100810-fr-pdf-a.pdf"
+version: "2012-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20121129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20121129-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification déposé par la Suisse le 27 octobre 2006
 Entré en vigueur pour la Suisse le 25 janvier 2007
 
-(Etat le 10 août 2010)
+(Etat le 29 novembre 2012)
 
 Les Parties au présent Protocole,
 sachant que l’eau est essentielle à la vie et que la disponibilité d’eau en quantité et
@@ -55,7 +55,7 @@ RO 2007 1275
 
 0.814.201
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 se fondant sur les conclusions de la Conférence des Nations Unies sur l’environnement et le développement (Rio de Janeiro, 1992), notamment sur la Déclaration de Rio sur l’environnement et le développement et le programme Action 21,
 ainsi que sur le programme relatif à la poursuite de la mise en œuvre d’Action 21
@@ -100,8 +100,8 @@ RS 0.814.20
 RS 0.814.06
 RS 0.814.04
 
-Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Prot. sur l’eau et la santé
+Conv. de 1992 sur la protection et l’utilisation des cours d’eau transfrontières
+et des lacs internationaux. Prot. sur l’eau et la santé
 
 Art. 1
 
@@ -153,7 +153,7 @@ juridiction d’une autre Partie. Cet effet sur l’environnement peut prendre
 
 0.814.201
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 plusieurs formes: atteinte à la santé et à la sécurité de l’homme, à la flore, à la faune,
 au sol, à l’air, à l’eau, au climat, au paysage et aux monuments historiques ou autres
@@ -214,8 +214,8 @@ au-dessous de l’échelon de l’Etat;
 
 4
 
-Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Prot. sur l’eau et la santé
+Conv. de 1992 sur la protection et l’utilisation des cours d’eau transfrontières
+et des lacs internationaux. Prot. sur l’eau et la santé
 
 0.814.201
 
@@ -289,7 +289,7 @@ RS 0.814.20
 
 0.814.201
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 b)
 
@@ -348,8 +348,8 @@ publique.
 
 6
 
-Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Prot. sur l’eau et la santé
+Conv. de 1992 sur la protection et l’utilisation des cours d’eau transfrontières
+et des lacs internationaux. Prot. sur l’eau et la santé
 
 0.814.201
 
@@ -411,7 +411,7 @@ RS 0.120
 
 0.814.201
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 f)
 
@@ -480,8 +480,8 @@ b)
 
 l’assainissement pour tous,
 
-Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Prot. sur l’eau et la santé
+Conv. de 1992 sur la protection et l’utilisation des cours d’eau transfrontières
+et des lacs internationaux. Prot. sur l’eau et la santé
 
 0.814.201
 
@@ -549,7 +549,7 @@ pour l’utilisation sans risques des eaux résiduaires et des excréta en agric
 
 0.814.201
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 j)
 
@@ -616,8 +616,8 @@ des mécanismes juridiques et institutionnels, pour surveiller, promouvoir et,
 si nécessaire, faire respecter les autres normes et niveaux de résultat pour
 lesquels les objectifs mentionnés au par. 2 du présent article sont fixés.
 
-Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Prot. sur l’eau et la santé
+Conv. de 1992 sur la protection et l’utilisation des cours d’eau transfrontières
+et des lacs internationaux. Prot. sur l’eau et la santé
 
 Art. 7
 
@@ -677,7 +677,7 @@ aux autorités publiques concernées,
 
 0.814.201
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 iii) en cas de menace imminente pour la santé publique imputable à une
 maladie liée à l’eau, diffuser aux membres du public qui risquent d’être
@@ -740,8 +740,8 @@ les principes de base de la gestion de l’eau, de l’approvisionnement en eau 
 de l’assainissement soient mieux compris par les responsables de la santé
 publique.
 
-Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Prot. sur l’eau et la santé
+Conv. de 1992 sur la protection et l’utilisation des cours d’eau transfrontières
+et des lacs internationaux. Prot. sur l’eau et la santé
 
 0.814.201
 
@@ -803,7 +803,7 @@ demandées;
 
 0.814.201
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 b)
 
@@ -879,8 +879,8 @@ b)
 sur demande, pour mettre en œuvre des plans nationaux et locaux aux fins
 du présent Protocole.
 
-Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Prot. sur l’eau et la santé
+Conv. de 1992 sur la protection et l’utilisation des cours d’eau transfrontières
+et des lacs internationaux. Prot. sur l’eau et la santé
 
 Art. 12
 
@@ -954,7 +954,7 @@ conformément à l’al. b) du par. 5 de l’art. 6 ainsi que des systèmes de s
 
 0.814.201
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 veillance et d’alerte rapide et des plans d’urgence conformément au par. 1 de
 l’art. 8 pour faire face aux épisodes et incidents de maladies liées à l’eau et
@@ -1028,8 +1028,8 @@ l’exploitation de réseaux efficaces pour surveiller et évaluer la prestation
 services relatifs à l’eau et leur qualité, et la mise en place de systèmes
 d’information intégrés et de bases de données;
 
-Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Prot. sur l’eau et la santé
+Conv. de 1992 sur la protection et l’utilisation des cours d’eau transfrontières
+et des lacs internationaux. Prot. sur l’eau et la santé
 
 i)
 
@@ -1099,7 +1099,7 @@ et autres activités pertinentes aux fins du présent Protocole;
 
 0.814.201
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 g)
 
@@ -1175,8 +1175,8 @@ réunion des Parties.
 
 18
 
-Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Prot. sur l’eau et la santé
+Conv. de 1992 sur la protection et l’utilisation des cours d’eau transfrontières
+et des lacs internationaux. Prot. sur l’eau et la santé
 
 0.814.201
 
@@ -1231,7 +1231,7 @@ un autre mode de règlement des différends.
 0.814.201
 Art. 21
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Signature
 
@@ -1278,8 +1278,8 @@ Etats membres de cette organisation.
 
 20
 
-Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Prot. sur l’eau et la santé
+Conv. de 1992 sur la protection et l’utilisation des cours d’eau transfrontières
+et des lacs internationaux. Prot. sur l’eau et la santé
 
 0.814.201
 
@@ -1315,9 +1315,9 @@ Fait à Londres, le dix-sept juin mil neuf cent quatre-vingt-dix-neuf.
 
 0.814.201
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
-Champ d’application le 10 août 20107
+Champ d’application le 29 novembre 20127
 Etats parties
 
 Ratification
@@ -1328,6 +1328,7 @@ Allemagne
 Azerbaïdjan
 Bélarus
 Belgique
+Bosnie et Herzégovine
 Croatie
 Espagne
 Estonie
@@ -1353,6 +1354,7 @@ Ukraine
 9 janvier
 22 avril
 29 juin
+13 octobre
 28 juillet
 24 septembre
 9 septembre
@@ -1384,6 +1386,7 @@ Entrée en vigueur
 2003 A
 2009 A
 2004
+2011 A
 2006
 2009
 2003
@@ -1409,6 +1412,7 @@ Entrée en vigueur
 4 août
 21 juillet
 4 août
+11 janvier
 26 octobre
 23 décembre
 4 août
@@ -1434,6 +1438,7 @@ Entrée en vigueur
 2005
 2009
 2005
+2012
 2006
 2009
 2005
@@ -1454,6 +1459,6 @@ Entrée en vigueur
 2007
 2005
 
-RO 2007 1298 et 2010 3615.
+RO 2007 1298, 2010 3615, 2013 285.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).

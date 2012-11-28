@@ -4,8 +4,8 @@ sr: "0.814.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/207"
 title: "Protocollo del 17 giugno 1999 su acqua e salute della Convenzione del 1992 sulla protezione e l'utilizzazione dei corsi d'acqua transfrontalieri e dei laghi internazionali"
 lang: "it"
-version: "2010-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20100810/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20100810-it-pdf-a.pdf"
+version: "2012-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20121129/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20121129-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 25 gennaio 2007
 
-(Stato 10 agosto 2010)
+(Stato 29 novembre 2012)
 
 Le Parti al presente Protocollo,
 rammentando che l’acqua è un elemento essenziale per la vita e che la disponibilità
@@ -1286,7 +1286,7 @@ Fatto a Londra, il diciassette giugno millenovencentonovantanove.
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 10 agosto 20108
+Campo d’applicazione il 29 novembre 20128
 Stati partecipanti
 
 Ratifica
@@ -1296,6 +1296,7 @@ Albania
 Azerbaigian
 Belarus
 Belgio
+Bosnia ed Erzegovina
 Ceca, Repubblica
 Croazia
 Estonia
@@ -1321,6 +1322,7 @@ Ungheria
 9 gennaio
 22 aprile
 29 giugno
+13 ottobre
 15 novembre
 28 luglio
 9 settembre
@@ -1352,6 +1354,7 @@ Entrata in vigore
 2003 A
 2009 A
 2004
+2011 A
 2001
 2006
 2003
@@ -1377,6 +1380,7 @@ Entrata in vigore
 4 agosto
 21 luglio
 4 agosto
+11 gennaio
 4 agosto
 26 ottobre
 4 agosto
@@ -1398,14 +1402,15 @@ Entrata in vigore
 4 agosto
 4 agosto
 
-RU 2007 1298 e 2010 3615.
+RU 2007 1277, 2010 3615 e 2013 285.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 2005
 2005
 2009
 2005
+2012
 2005
 2006
 2005
