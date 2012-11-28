@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Convenzione del 17 marzo 1992 sulla protezione e l'utilizzazione dei corsi d'acqua transfrontalieri e dei laghi internazionali (con All.)"
 lang: "it"
-version: "2010-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20100810/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20100810-it-pdf-a.pdf"
+version: "2012-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20121129/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20121129-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 19942
 Ratificata dalla Svizzera con strumento depositato il 23 maggio 1995
 Entrata in vigore per la Svizzera il 6 ottobre 1996
 
-(Stato 10 agosto 2010)
+(Stato 29 novembre 2012)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -1042,48 +1042,49 @@ reso la sentenza oppure, se quest’ultimo non può esserne investito, ad un alt
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 10 agosto 20103
+Campo d'applicazione il 29 novembre 20123
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
-Austria*
+Austria* a
 Azerbaigian
 Belarus
 Belgio
-Bosnia e Erzegovina
-Bulgaria
-Ceca, Repubblica
-Croazia
-Danimarca*
-Estonia
-Finlandia
-Francia*
-Germania*
+Bosnia e Erzegovinaa
+Bulgariaa
+Ceca, Repubblicaa
+Croaziaa
+Danimarca* a
+Estoniaa
+Finlandiaa
+Francia* a
+Germania* a
 Grecia
-Guinea-Bissau
-Italia
+Italiaa
 Kazakstan
-Lettonia
-Liechtenstein*
-Lituania*
-Lussemburgo
-Moldova
-Norvegia
-Paesi Bassi* a
-Polonia
-Portogallo
-Romania
+Lettoniaa
+Liechtenstein* a
+Lituania* a
+Lussemburgoa
+Moldovaa
+Norvegiaa
+Paesi Bassi*a, b
+Poloniaa
+Portogalloa
+Romaniaa
 Russia
+Serbiaa
 Slovacchia
 Slovenia
-Spagna*
-Svezia
-Svizzera
+Spagna* a
+Sveziaa
+Svizzeraa
+Turkmenistan
 Ucraina
-Ungheria
+Ungheriaa
 
 5 gennaio
 25 luglio
@@ -1100,7 +1101,6 @@ Ungheria
 30 giugno
 30 gennaio
 6 settembre
-19 maggio
 23 maggio
 11 gennaio
 10 dicembre
@@ -1114,11 +1114,13 @@ Ungheria
 9 dicembre
 31 maggio
 2 novembre
+27 agosto
 7 luglio
 13 aprile
 16 febbraio
 5 agosto
 23 maggio
+29 agosto
 8 ottobre
 2 settembre
 
@@ -1143,7 +1145,6 @@ Entrata in vigore
 1998
 1995
 1996
-2010 A
 1996
 2001 A
 1996
@@ -1157,11 +1158,13 @@ Entrata in vigore
 1994
 1995
 1993
+2010 A
 1999 A
 1999 A
 2000
 1993
 1995
+2012 A
 1999 A
 1994
 
@@ -1191,8 +1194,6 @@ Entrata in vigore
 6 ottobre
 1996
 5 dicembre 1996
-17 agosto
-2010
 6 ottobre
 1996
 11 aprile
@@ -1219,6 +1220,7 @@ Entrata in vigore
 1996
 6 ottobre
 1996
+25 novembre 2010
 5 ottobre
 1999
 12 luglio
@@ -1229,14 +1231,15 @@ Entrata in vigore
 1996
 6 ottobre
 1996
+27 novembre 2012
 6 gennaio
 2000
 6 ottobre
 1996
 
-RU 1997 855, 2004 4007 e 2010 3613.
+RU 1997 835, 2004 4007, 2010 3613 e 2013 283.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.814.20
 
@@ -1249,7 +1252,7 @@ Ratifica
 Adesione (A)
 
 Unione europea
-Uzbekistan
+Uzbekistana
 
 14 settembre
 4 settembre
@@ -1257,6 +1260,7 @@ Uzbekistan
 *
 
 a
+b
 
 Entrata in vigore
 
@@ -1274,6 +1278,8 @@ Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e ingl
 essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Questo Stato partecipante ha accettato la dec. III/1 del 28 nov. 2003 (emendamento agli
+art. 25 e 26).
 Al Regno in Europa.
 
 21
