@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Convention du 17 mars 1992 sur la protection et l'utilisation des cours d'eau transfrontières et des lacs internationaux (avec annexes)"
 lang: "fr"
-version: "2010-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20100810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20100810-fr-pdf-a.pdf"
+version: "2012-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20121129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20121129-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,38 +20,37 @@ Conclue à Helsinki le 17 mars 1992
 Approuvée par l’Assemblée fédérale le 2 juin 19941
 Instrument de ratification déposé par la Suisse le 23 mai 1995
 Entrée en vigueur pour la Suisse le 6 octobre 1996
-
-(Etat le 10 août 2010)
+(Etat le 29 novembre 2012)
 
 Préambule
 Les Parties à la présente Convention,
-Conscientes que la protection et l’utilisation des cours d’eau transfrontières et des
+conscientes que la protection et l’utilisation des cours d’eau transfrontières et des
 lacs internationaux sont des tâches importantes et urgentes que seule une coopération plus poussée permettra de mener à bien de manière efficace,
-Préoccupées par le fait que les modifications de l’état des cours d’eau transfrontières
+préoccupées par le fait que les modifications de l’état des cours d’eau transfrontières
 et des lacs internationaux ont ou menacent d’avoir des effets préjudiciables, à court
 ou à long terme, sur l’environnement, l’économie et le bien-être des pays membres
 de la Commission économique pour l’Europe (CEE),
-Soulignant la nécessité de renforcer les mesures prises à l’échelon national et international pour prévenir, maîtriser et réduire le rejet de substances dangereuses dans
+soulignant la nécessité de renforcer les mesures prises à l’échelon national et international pour prévenir, maîtriser et réduire le rejet de substances dangereuses dans
 l’environnement aquatique et diminuer l’eutrophisation et l’acidification ainsi que la
 pollution d’origine tellurique du milieu marin, en particulier dans les zones côtières,
-Notant avec satisfaction les efforts déjà entrepris par les gouvernements des pays de
+notant avec satisfaction les efforts déjà entrepris par les gouvernements des pays de
 la CEE pour renforcer la coopération, aux niveaux bilatéral et multilatéral, en vue de
 prévenir, de maîtriser et de réduire la pollution transfrontière, d’assurer une gestion
 durable de l’eau, de préserver les ressources en eau et de protéger l’environnement,
-Rappelant les dispositions et principes pertinents de la Déclaration de la Conférence
+rappelant les dispositions et principes pertinents de la Déclaration de la Conférence
 de Stockholm sur l’environnement, de l’Acte final de la Conférence sur la sécurité et
 la coopération en Europe (CSCE)2, des documents finals des réunions de Madrid et
 de Vienne des représentants des Etats participant à la CSCE, et de la Stratégie régionale pour la protection de l’environnement et l’utilisation rationnelle des ressources
 naturelles dans les pays membres de la CEE pendant la période allant jusqu’en l’an
 2000 et au-delà,
-Conscientes du rôle que joue la Commission économique des Nations Unies pour
+conscientes du rôle que joue la Commission économique des Nations Unies pour
 l’Europe pour ce qui est d’encourager la coopération internationale aux fins de la
-
-RO 1997 835; FF 1994 I 253
+prévention, de la maîtrise et de la réduction de la pollution des eaux transfrontières
+et de l’utilisation durable de ces eaux et rappelant à cet égard la Déclaration de prinRO 1997 835; FF 1994 I 253
 1
 RO 1997 834
 2
-Actuellement «Organisation pour la sécurité et la coopération en Europe (OSCE)».
+Actuellement: Organisation pour la sécurité et la coopération en Europe (OSCE).
 
 1
 
@@ -59,16 +58,15 @@ Actuellement «Organisation pour la sécurité et la coopération en Europe (OSC
 
 Protection de l’équilibre écologique
 
-prévention, de la maîtrise et de la réduction de la pollution des eaux transfrontières
-et de l’utilisation durable de ces eaux et rappelant à cet égard la Déclaration de principe de la CEE sur la prévention de la pollution des eaux, y compris la pollutiontransfrontière, et sur la lutte contre cette pollution; la Déclaration de principe de la
+cipe de la CEE sur la prévention de la pollution des eaux, y compris la pollutiontransfrontière, et sur la lutte contre cette pollution; la Déclaration de principe de la
 CEE sur l’utilisation rationnelle de l’eau; les Principes de la CEE relatifs à la coopération dans le domaine des eaux transfrontières; la Charte de la CEE pour la gestion
 des eaux souterraines et le Code de conduite relatif à la pollution accidentelle des
 eaux intérieures transfrontières,
-Se référant aux décisions I (42) et I (44) adoptées par la Commission économique
+se référant aux décisions I (42) et I (44) adoptées par la Commission économique
 pour l’Europe à ses quarante-deuxième et quarante-quatrième sessions, respectivement, et aux résultats de la Réunion de la CSCE sur la protection de l’environnement
 (Sofia (Bulgarie), 16 octobre – 3 novembre 1989),
-Soulignant que la coopération entre pays membres en matière de protection et d’utilisation des eaux transfrontières doit se traduire en priorité par l’élaboration d’accords entre pays riverains des mêmes eaux, surtout lorsqu’il n’en existe pas encore,
-Sont convenues de ce qui suit:
+soulignant que la coopération entre pays membres en matière de protection et d’utilisation des eaux transfrontières doit se traduire en priorité par l’élaboration d’accords entre pays riverains des mêmes eaux, surtout lorsqu’il n’en existe pas encore,
+sont convenues de ce qui suit:
 Art. 1
 
 Définitions
@@ -83,7 +81,7 @@ L’expression «eaux transfrontières» désigne toutes les eaux superficielles
 souterraines qui marquent les frontières entre deux Etats ou plus, les traversent ou sont situées sur ces frontières; dans le cas des eaux transfrontières
 qui se jettent dans la mer sans former d’estuaire, la limite de ces eaux est une
 ligne droite tracée à travers leur embouchure entre les points limites de la
-laisse de basse mer sur les rives;
+laisse de basse mer sur les rives.
 
 2.
 
@@ -93,33 +91,33 @@ dans une zone relevant de la juridiction d’une Partie produit sur l’environn
 l’environnement peut prendre plusieurs formes: atteinte à la santé et à la
 sécurité de l’homme, à la flore, à la faune, au sol, à l’air, à l’eau, au climat,
 au paysage et aux monuments historiques ou autres constructions, ou interaction de plusieurs de ces facteurs; il peut s’agir aussi d’une atteinte au
-patrimoine culturel ou aux conditions socio-économiques résultant de modifications de ces facteurs;
+patrimoine culturel ou aux conditions socio-économiques résultant de modifications de ces facteurs.
 
 3.
 
 Le terme «Partie» désigne, sauf indication contraire dans le texte, une Partie
-contractante à la présente Convention;
+contractante à la présente Convention.
 
 4.
 
 L’expression «Parties riveraines» désigne les Parties limitrophes des mêmes
-eaux transfrontières;
+eaux transfrontières.
 
 5.
 
 L’expression «organe commun» désigne toute commission bilatérale ou
 multilatérale ou autre mécanisme institutionnel approprié de coopération
-entre les Parties riveraines;
+entre les Parties riveraines.
 
 Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Conv.
+et des lacs internationaux. Conv.
 
 0.814.20
 
 6.
 
 L’expression «substances dangereuses» désigne les substances qui sont toxiques, cancérigènes, mutagènes, tératogènes ou bioaccumulatives, surtout
-lorsqu’elles sont persistantes;
+lorsqu’elles sont persistantes.
 
 7.
 
@@ -137,23 +135,23 @@ réduire tout impact transfrontière.
 2. Les Parties prennent, en particulier, toutes les mesures appropriées:
 a)
 
-Pour prévenir, maîtriser et réduire la pollution des eaux qui a ou risque
+pour prévenir, maîtriser et réduire la pollution des eaux qui a ou risque
 d’avoir un impact transfrontière;
 
 b)
 
-Pour veiller à ce que les eaux transfrontières soient utilisées dans le but
+pour veiller à ce que les eaux transfrontières soient utilisées dans le but
 d’assurer une gestion de l’eau respectueuse de l’environnement et rationnelle, la conservation des ressources en eau et la protection de l’environnement;
 
 c)
 
-Pour veiller à ce qu’il soit fait un usage raisonnable et équitable des eaux
+pour veiller à ce qu’il soit fait un usage raisonnable et équitable des eaux
 transfrontières, en tenant particulièrement compte de leur caractère transfrontière, dans le cas d’activités qui entraînent ou risquent d’entraîner un
 impact transfrontière;
 
 d)
 
-Pour assurer la conservation et, si nécessaire, la remise en état des écosystèmes.
+pour assurer la conservation et, si nécessaire, la remise en état des écosystèmes.
 
 3. Les mesures de prévention, de maîtrise et de réduction de la pollution de l’eau
 sont prises, si possible, à la source.
@@ -162,7 +160,7 @@ pollution vers d’autres milieux.
 5. Lors de l’adoption des mesures visées aux par. 1 et 2 du présent article, les Parties sont guidées par les principes suivants:
 a)
 
-Le principe de précaution, en vertu duquel elles ne diffèrent pas la mise en
+le principe de précaution, en vertu duquel elles ne diffèrent pas la mise en
 œuvre de mesures destinées à éviter que le rejet de substances dangereuses
 puisse avoir un impact transfrontière au motif que la recherche scientifique
 n’a pas pleinement démontré l’existence d’un lien de causalité entre ces
@@ -170,7 +168,7 @@ substances, d’une part, et un éventuel impact transfrontière, d’autre part
 
 b)
 
-Le principe pollueur-payeur, en vertu duquel les coûts des mesures de prévention, de maîtrise et de réduction de la pollution sont à la charge du pollueur;
+le principe pollueur-payeur, en vertu duquel les coûts des mesures de prévention, de maîtrise et de réduction de la pollution sont à la charge du pollueur;
 
 3
 
@@ -179,7 +177,7 @@ c)
 
 Protection de l’équilibre écologique
 
-Les ressources en eau sont gérées de manière à répondre aux besoins de la
+les ressources en eau sont gérées de manière à répondre aux besoins de la
 génération actuelle sans compromettre la capacité des générations futures de
 satisfaire leurs propres besoins.
 
@@ -202,72 +200,71 @@ possible à les harmoniser, pour faire en sorte, notamment:
 
 a)
 
-Que l’émission de polluants soit évitée, maîtrisée et réduite à la source grâce
+que l’émission de polluants soit évitée, maîtrisée et réduite à la source grâce
 à l’application, en particulier, de techniques peu polluantes ou sans déchets;
 
 b)
 
-Que les eaux transfrontières soient protégées contre la pollution provenant
-de sources ponctuelles grâce à un système qui subordonne les rejets d’eaux
+que les eaux transfrontières soient protégées contre la pollution provenant de
+sources ponctuelles grâce à un système qui subordonne les rejets d’eaux
 usées à la délivrance d’une autorisation par les autorités nationales compétentes et que les rejets autorisés soient surveillés et contrôlés;
 
 c)
 
-Que les limites fixées dans l’autorisation pour les rejets d’eaux usées soient
+que les limites fixées dans l’autorisation pour les rejets d’eaux usées soient
 fondées sur la meilleure technologie disponible applicable aux rejets de
 substances dangereuses;
 
 d)
 
-Que des prescriptions plus strictes, pouvant aller, dans certains cas, jusqu’à
+que des prescriptions plus strictes, pouvant aller, dans certains cas, jusqu’à
 l’interdiction, soient imposées lorsque la qualité des eaux réceptrices ou
 l’écosystème l’exige;
 
 e)
 
-Qu’au minimum, l’on applique aux eaux usées urbaines, progressivement
+qu’au minimum, l’on applique aux eaux usées urbaines, progressivement
 lorsqu’il y a lieu, un traitement biologique ou un mode de traitement équivalent;
 
 f)
 
-Que des mesures appropriées soient prises, par exemple en recourant à la
+que des mesures appropriées soient prises, par exemple en recourant à la
 meilleure technologie disponible, pour réduire les apports de nutriments de
 sources industrielles et urbaines;
 
 Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Conv.
+et des lacs internationaux. Conv.
 
 0.814.20
 
 g)
 
-Que des mesures appropriées et les meilleures pratiques environnementales
+que des mesures appropriées et les meilleures pratiques environnementales
 soient mises au point et appliquées en vue de réduire les apports de nutriments et de substances dangereuses provenant de sources diffuses, en particulier lorsque la principale source est l’agriculture (on trouvera des lignes
 directrices pour la mise au point des meilleures pratiques environnementales
 à l’annexe II de la présente Convention);
 
 h)
 
-Que l’on ait recours à l’évaluation de l’impact sur l’environnement et à
+que l’on ait recours à l’évaluation de l’impact sur l’environnement et à
 d’autres moyens d’évaluation;
 
 i)
 
-Que la gestion durable des ressources en eau, y compris l’application d’une
+que la gestion durable des ressources en eau, y compris l’application d’une
 approche écosystémique, soit encouragée;
 
 j)
 
-Que des dispositifs d’intervention soient mis au point;
+que des dispositifs d’intervention soient mis au point;
 
 k)
 
-Que des mesures spécifiques supplémentaires soient prises pour éviter la
-pollution des eaux souterraines;
+que des mesures spécifiques supplémentaires soient prises pour éviter la pollution des eaux souterraines;
 
 l)
 
-Que le risque de pollution accidentelle soit réduit au minimum.
+que le risque de pollution accidentelle soit réduit au minimum.
 
 2. A cette fin, chaque Partie fixe, en se fondant sur la meilleure technologie disponible, des limites d’émission pour les rejets dans les eaux de surface à partir de sources ponctuelles, limites qui sont expressément applicables aux différents secteurs
 industriels ou branches de l’industrie d’où proviennent des substances dangereuses.
@@ -305,40 +302,40 @@ les compétentes, d’entreprendre ou d’intensifier, s’il y a lieu, des prog
 recherche particuliers visant notamment:
 a)
 
-A mettre au point des méthodes d’évaluation de la toxicité des substances
+à mettre au point des méthodes d’évaluation de la toxicité des substances
 dangereuses et de la nocivité des polluants;
 
 b)
 
-A améliorer les connaissances sur l’apparition, la répartition et les effets
+à améliorer les connaissances sur l’apparition, la répartition et les effets
 environnementaux des polluants et sur les processus en jeu;
 
 c)
 
-A mettre au point et à appliquer des technologies, des méthodes de production et des modes de consommation respectant l’environnement;
+à mettre au point et à appliquer des technologies, des méthodes de production et des modes de consommation respectant l’environnement;
 
 d)
 
-A supprimer progressivement et/ou à remplacer les substances qui risquent
+à supprimer progressivement et/ou à remplacer les substances qui risquent
 d’avoir un impact transfrontière;
 
 e)
 
-A mettre au point des méthodes d’élimination des substances dangereuses
+à mettre au point des méthodes d’élimination des substances dangereuses
 respectant l’environnement;
 
 f)
 
-A concevoir des méthodes spéciales pour améliorer l’état des eaux transfrontières;
+à concevoir des méthodes spéciales pour améliorer l’état des eaux transfrontières;
 
 g)
 
-A concevoir des ouvrages hydrauliques et des techniques de régularisation
+à concevoir des ouvrages hydrauliques et des techniques de régularisation
 des eaux respectant l’environnement;
 
 h)
 
-A procéder à l’évaluation matérielle et financière des dommages résultant de
+à procéder à l’évaluation matérielle et financière des dommages résultant de
 l’impact transfrontière.
 
 Les Parties se communiquent les résultats de ces programmes de recherche en application de l’art. 6 de la présente Convention.
@@ -367,7 +364,7 @@ nationale.
 6
 
 Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Conv.
+et des lacs internationaux. Conv.
 
 0.814.20
 
@@ -389,51 +386,50 @@ desquelles les Parties riveraines peuvent juger nécessaire de coopérer.
 création d’organes communs. Les attributions de ces organes communs sont notamment, et sans préjudice des accords ou arrangements pertinents existants, les suivantes:
 a)
 
-Recueillir, rassembler et évaluer des données afin d’identifier les sources de
+recueillir, rassembler et évaluer des données afin d’identifier les sources de
 pollution qui risquent d’avoir un impact transfrontière;
 
 b)
 
-Elaborer des programmes communs de surveillance de l’eau du point de vue
+élaborer des programmes communs de surveillance de l’eau du point de vue
 qualitatif et quantitatif;
 
 c)
 
-Dresser des inventaires et échanger des informations sur les sources de pollution visées au par. 2 a) du présent article;
+dresser des inventaires et échanger des informations sur les sources de pollution visées au par. 2 a) du présent article;
 
 d)
 
-Etablir des limites d’émission pour les eaux usées et évaluer l’efficacité des
+établir des limites d’émission pour les eaux usées et évaluer l’efficacité des
 programmes de lutte contre la pollution;
 
 e)
 
-Définir des objectifs et des critères communs de qualité de l’eau en tenant
+définir des objectifs et des critères communs de qualité de l’eau en tenant
 compte des dispositions du par. 3 de l’art. 3 de la présente Convention, et
 proposer des mesures appropriées pour préserver et, si nécessaire, améliorer
 la qualité de l’eau;
 
 f)
 
-Mettre au point des programmes d’action concertés pour réduire les charges
+mettre au point des programmes d’action concertés pour réduire les charges
 de pollution tant à partir de sources ponctuelles (par exemple, urbaines et
 industrielles) qu’à partir de sources diffuses (en particulier l’agriculture);
 
 g)
 
-Etablir des procédures d’alerte et d’alarme;
+établir des procédures d’alerte et d’alarme;
 
 h)
 
-Servir de cadre pour l’échange d’informations sur les utilisations de l’eau et
+servir de cadre pour l’échange d’informations sur les utilisations de l’eau et
 des installations connexes existantes et prévues qui risquent d’avoir un
 impact transfrontière;
 
 i)
 
-Promouvoir la coopération et l’échange d’informations sur la meilleure
-technologie disponible conformément aux dispositions de l’art. 13 de la présente Convention et encourager la coopération dans le cadre de programmes
-de recherche scientifique;
+promouvoir la coopération et l’échange d’informations sur la meilleure technologie disponible conformément aux dispositions de l’art. 13 de la présente
+Convention et encourager la coopération dans le cadre de programmes de recherche scientifique;
 
 7
 
@@ -442,7 +438,7 @@ j)
 
 Protection de l’équilibre écologique
 
-Participer à la réalisation d’études d’impact sur l’environnement relatives
+participer à la réalisation d’études d’impact sur l’environnement relatives
 aux eaux transfrontières, conformément aux règlements internationaux pertinents.
 
 3. Dans les cas où un Etat côtier, Partie à la présente Convention, est directement et
@@ -479,7 +475,7 @@ méthodes d’enregistrement des polluants rejetés.
 8
 
 Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Conv.
+et des lacs internationaux. Conv.
 
 Art. 12
 
@@ -500,23 +496,23 @@ pertinents conclus conformément à l’art. 9 de la présente Convention, les d
 qui sont raisonnablement disponibles, notamment sur les questions suivantes:
 a)
 
-Etat environnemental des eaux transfrontières;
+état environnemental des eaux transfrontières;
 
 b)
 
-Expérience acquise dans l’application et l’exploitation de la meilleure technologie disponible et résultats des travaux de recherche-développement;
+expérience acquise dans l’application et l’exploitation de la meilleure technologie disponible et résultats des travaux de recherche-développement;
 
 c)
 
-Données relatives aux émissions et données de surveillance;
+données relatives aux émissions et données de surveillance;
 
 d)
 
-Mesures prises et prévues pour prévenir, maîtriser et réduire l’impact transfrontière;
+mesures prises et prévues pour prévenir, maîtriser et réduire l’impact transfrontière;
 
 e)
 
-Autorisations ou dispositions réglementaires émanant de l’autorité compétente ou de l’organe approprié et concernant les rejets d’eaux usées.
+autorisations ou dispositions réglementaires émanant de l’autorité compétente ou de l’organe approprié et concernant les rejets d’eaux usées.
 
 2. Afin d’harmoniser les limites d’émission, les Parties riveraines procèdent à des
 échanges d’informations sur leurs réglementations nationales respectives.
@@ -538,15 +534,16 @@ Les Parties riveraines s’informent mutuellement sans délai de toute situation
 susceptible d’avoir un impact transfrontière. Elles mettent en place, lorsqu’il y a
 lieu, et exploitent des systèmes coordonnés ou communs de communication, d’alerte
 et d’alarme dans le but d’obtenir et de transmettre des informations. Ces systèmes
-fonctionnent grâce à des procédures et des moyens compatibles de transmission et de
-traitement des données, dont les Parties riveraines doivent convenir. Les Parties rive9
+fonctionnent grâce à des procédures et des moyens compatibles de transmission et
+de traitement des données, dont les Parties riveraines doivent convenir. Les Parties
+9
 
 0.814.20
 
 Protection de l’équilibre écologique
 
-raines s’informent mutuellement des autorités compétentes ou des points de contact
-désignés à cette fin.
+riveraines s’informent mutuellement des autorités compétentes ou des points de
+contact désignés à cette fin.
 Art. 15
 
 Assistance mutuelle
@@ -556,21 +553,21 @@ article.
 2. Les Parties riveraines définissent et adoptent d’un commun accord des procédures d’assistance mutuelle qui portent notamment sur les questions suivantes:
 a)
 
-Direction, contrôle, coordination et supervision de l’assistance;
+direction, contrôle, coordination et supervision de l’assistance;
 
 b)
 
-Facilités et services à fournir localement par la Partie qui demande une assistance, y compris, si nécessaire, la simplification des formalités douanières;
+facilités et services à fournir localement par la Partie qui demande une assistance, y compris, si nécessaire, la simplification des formalités douanières;
 
 c)
 
-Arrangements visant à dégager la responsabilité de la Partie qui fournit
+arrangements visant à dégager la responsabilité de la Partie qui fournit
 l’assistance et/ou de son personnel, à l’indemniser et/ou à lui accorder réparation, ainsi qu’à permettre le transit sur le territoire de tierces Parties, si
 nécessaire;
 
 d)
 
-Modalités de remboursement des services d’assistance.
+modalités de remboursement des services d’assistance.
 
 Art. 16
 
@@ -583,18 +580,18 @@ cette fin, les Parties riveraines font en sorte que les renseignements suivants 
 mis à la disposition du public:
 a)
 
-Les objectifs de qualité de l’eau;
+les objectifs de qualité de l’eau;
 
 b)
 
-Les autorisations délivrées et les conditions à respecter à cet égard;
+les autorisations délivrées et les conditions à respecter à cet égard;
 
 c)
 
-Les résultats des prélèvements d’échantillons d’eau et d’effluents effectués
+les résultats des prélèvements d’échantillons d’eau et d’effluents effectués
 aux fins de surveillance et d’évaluation, ainsi que les résultats des contrôles
-pratiqués pour déterminer dans quelle mesure les objectifs de qualité de l’eau
-ou les conditions énoncées dans les autorisations sont respectés.
+pratiqués pour déterminer dans quelle mesure les objectifs de qualité de
+l’eau ou les conditions énoncées dans les autorisations sont respectés.
 
 2. Les Parties riveraines veillent à ce que le public puisse avoir accès à ces informations à tout moment raisonnable et puisse en prendre connaissance gratuitement,
 et elles mettent à la disposition des membres du public des moyens suffisants pour
@@ -603,7 +600,7 @@ qu’ils puissent obtenir copie de ces informations contre paiement de frais rai
 10
 
 Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Conv.
+et des lacs internationaux. Conv.
 
 0.814.20
 
@@ -624,35 +621,35 @@ les six mois qui suivent sa communication à l’ensemble des Parties.
 et, en ayant cet objectif présent à l’esprit:
 a)
 
-Examinent leurs politiques et leurs démarches méthodologiques en matière
+examinent leurs politiques et leurs démarches méthodologiques en matière
 de protection et d’utilisation des eaux transfrontières en vue d’améliorer
 encore la protection et l’utilisation de ces eaux;
 
 b)
 
-Se font part des enseignements qu’elles tirent de la conclusion et de l’application d’accords bilatéraux et multilatéraux ou d’autres arrangements touchant la protection et l’utilisation des eaux transfrontières, auxquels une ou
+se font part des enseignements qu’elles tirent de la conclusion et de l’application d’accords bilatéraux et multilatéraux ou d’autres arrangements touchant la protection et l’utilisation des eaux transfrontières, auxquels une ou
 plusieurs d’entre elles sont Parties;
 
 c)
 
-Sollicitent, s’il y a lieu, les services des organes compétents de la CEE ainsi
+sollicitent, s’il y a lieu, les services des organes compétents de la CEE ainsi
 que d’autres organes internationaux ou de certains comités compétents pour
 toutes les questions ayant un rapport avec la réalisation des objectifs de la
 présente Convention;
 
 d)
 
-A leur première réunion, étudient le règlement intérieur de leurs réunions et
+à leur première réunion, étudient le règlement intérieur de leurs réunions et
 l’adoptent par consensus;
 
 e)
 
-Examinent et adoptent des propositions d’amendements à la présente
+examinent et adoptent des propositions d’amendements à la présente
 Convention;
 
 f)
 
-Envisagent et entreprennent toute autre action qui peut se révéler nécessaire
+envisagent et entreprennent toute autre action qui peut se révéler nécessaire
 aux fins de la présente Convention.
 
 Art. 18
@@ -661,11 +658,8 @@ Droit de vote
 
 1. Sous réserve des dispositions du par. 2 du présent article, les Parties à la présente
 Convention ont chacune une voix.
-2. Les organisations d’intégration économique régionale, dans les domaines relevant
-de leur compétence, disposent, pour exercer leur droit de vote, d’un nombre de voix
-égal au nombre de leurs Etats membres qui sont Parties à la présente Convention.
-Ces organisations n’exercent pas leur droit de vote si leurs Etats membres exercent
-le leur, et inversement.
+2. Les organisations d’intégration économique régionale, dans les domaines relevant de leur compétence, disposent, pour exercer leur droit de vote, d’un nombre de
+voix égal au nombre de leurs Etats membres qui sont Parties à la présente Convention. Ces organisations n’exercent pas leur droit de vote si leurs Etats membres exercent le leur, et inversement.
 
 11
 
@@ -679,15 +673,15 @@ Secrétariat
 Le Secrétaire exécutif de la Commission économique pour l’Europe exerce les fonctions de secrétariat suivantes:
 a)
 
-Il convoque et prépare les réunions des Parties;
+il convoque et prépare les réunions des Parties;
 
 b)
 
-Il transmet aux Parties les rapports et autres renseignements reçus en application des dispositions de la présente Convention; et
+il transmet aux Parties les rapports et autres renseignements reçus en application des dispositions de la présente Convention; et
 
 c)
 
-Il s’acquitte des autres fonctions que les Parties peuvent lui assigner.
+il s’acquitte des autres fonctions que les Parties peuvent lui assigner.
 
 Art. 20
 
@@ -730,14 +724,14 @@ des différends ci-après:
 
 a)
 
-Soumission du différend à la Cour internationale de Justice;
+soumission du différend à la Cour internationale de Justice;
 
 b)
 
-Arbitrage, conformément à la procédure exposée à l’annexe IV.
+arbitrage, conformément à la procédure exposée à l’annexe IV.
 
 Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Conv.
+et des lacs internationaux. Conv.
 
 0.814.20
 
@@ -819,7 +813,7 @@ Fait à Helsinki, le dix-sept mars mil neuf cent quatre-vingt douze.
 14
 
 Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Conv.
+et des lacs internationaux. Conv.
 
 0.814.20
 
@@ -835,29 +829,29 @@ générale ou dans des cas particuliers, il y a lieu de prendre tout particuliè
 considération:
 a)
 
-Les procédés, équipements ou méthodes d’exploitation comparables qui ont
+les procédés, équipements ou méthodes d’exploitation comparables qui ont
 été récemment expérimentés avec succès;
 
 b)
 
-Les progrès technologiques et l’évolution des connaissances et de la compréhension scientifiques;
+les progrès technologiques et l’évolution des connaissances et de la compréhension scientifiques;
 
 c)
 
-L’applicabilité de cette technologie du point de vue économique;
+l’applicabilité de cette technologie du point de vue économique;
 
 d)
 
-Les délais de mise en œuvre tant dans les nouvelles installations que dans les
+les délais de mise en œuvre tant dans les nouvelles installations que dans les
 installations existantes;
 
 e)
 
-La nature et le volume des rejets et des effluents en cause;
+la nature et le volume des rejets et des effluents en cause;
 
 f)
 
-Les technologies peu polluantes ou sans déchets.
+les technologies peu polluantes ou sans déchets.
 
 2. Il résulte de ce qui précède que pour un procédé particulier, la «meilleure technologie disponible» évoluera dans le temps, en fonction des progrès technologiques, de
 facteurs économiques et sociaux et de l’évolution des connaissances et de la compréhension scientifiques.
@@ -877,35 +871,34 @@ mesures susceptibles de constituer la meilleure pratique environnementale, on de
 prendre en considération la série de mesures ci-après selon la gradation indiquée:
 a)
 
-Information et éducation du public et des utilisateurs en ce qui concerne les
+information et éducation du public et des utilisateurs en ce qui concerne les
 conséquences sur l’environnement du choix d’activités et de produits particuliers et, pour ces derniers, de leur utilisation et de leur élimination finale;
 
 b)
 
-Elaboration et application de codes de bonne pratique environnementale
+élaboration et application de codes de bonne pratique environnementale
 s’appliquant à tous les aspects de la vie du produit;
 
 c)
 
-Etiquetage informant les usagers des risques environnementaux liés à un
-produit, à son utilisation et à son élimination finale;
+étiquetage informant les usagers des risques environnementaux liés à un produit, à son utilisation et à son élimination finale;
 
 d)
 
-Mise à la disposition du public de systèmes de collecte et d’élimination;
+mise à la disposition du public de systèmes de collecte et d’élimination;
 
 e)
 
-Recyclage, récupération et réutilisation;
+recyclage, récupération et réutilisation;
 
 f)
 
-Application d’instruments économiques à des activités, des produits ou des
+application d’instruments économiques à des activités, des produits ou des
 groupes de produits;
 
 g)
 
-Adoption d’un système d’octroi d’autorisation assorti d’une série de restrictions ou d’une interdiction.
+adoption d’un système d’octroi d’autorisation assorti d’une série de restrictions ou d’une interdiction.
 
 2. Pour déterminer quelle combinaison de mesures constitue la meilleure pratique
 environnementale, de façon générale ou dans des cas particuliers, il conviendra de
@@ -915,38 +908,38 @@ prendre particulièrement en considération:
 
 a)
 
-Le risque pour l’environnement que présentent:
-i) Le produit;
-ii) La fabrication du produit;
-iii) L’utilisation du produit;
-iv) L’élimination finale du produit;
+le risque pour l’environnement que présentent:
+i) le produit,
+ii) la fabrication du produit,
+iii) l’utilisation du produit,
+iv) l’élimination finale du produit;
 
 b)
 
-Le remplacement de procédés ou de substances par d’autres moins polluants;
+le remplacement de procédés ou de substances par d’autres moins polluants;
 
 c)
 
-L’échelle d’utilisation;
+l’échelle d’utilisation;
 
 d)
 
-Les avantages ou inconvénients que des matériaux ou activités de remplacement peuvent présenter du point de vue de l’environnement;
+les avantages ou inconvénients que des matériaux ou activités de remplacement peuvent présenter du point de vue de l’environnement;
 
 e)
 
-Les progrès et l’évolution des connaissances et de la compréhension scientifiques;
+les progrès et l’évolution des connaissances et de la compréhension scientifiques;
 
 f)
 
-Les délais d’application;
+les délais d’application;
 
 g)
 
-Les conséquences sociales et économiques.
+les conséquences sociales et économiques.
 
 Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Conv.
+et des lacs internationaux. Conv.
 
 0.814.20
 
@@ -969,43 +962,43 @@ Les objectifs et critères de qualité de l’eau:
 
 a)
 
-Tiennent compte du but poursuivi, qui est de préserver et, si nécessaire,
+tiennent compte du but poursuivi, qui est de préserver et, si nécessaire,
 d’améliorer la qualité de l’eau;
 
 b)
 
-Visent à ramener les charges polluantes moyennes (en particulier celles de
+visent à ramener les charges polluantes moyennes (en particulier celles de
 substances dangereuses) à un certain niveau dans un délai donné;
 
 c)
 
-Tiennent compte d’exigences spécifiques en matière de qualité de l’eau (eau
+tiennent compte d’exigences spécifiques en matière de qualité de l’eau (eau
 brute utilisée comme eau potable, irrigation, etc.);
 
 d)
 
-Tiennent compte d’exigences spécifiques en ce qui concerne les eaux sensibles et spécialement protégées et leur environnement (lacs et eaux souterraines par exemple);
+tiennent compte d’exigences spécifiques en ce qui concerne les eaux sensibles et spécialement protégées et leur environnement (lacs et eaux souterraines par exemple);
 
 e)
 
-Reposent sur l’emploi de méthodes de classification écologique et d’indices
+reposent sur l’emploi de méthodes de classification écologique et d’indices
 chimiques permettant d’examiner la préservation et l’amélioration de la qualité de l’eau à moyen terme et à long terme;
 
 f)
 
-Tiennent compte du degré de réalisation des objectifs et des mesures de protection supplémentaires, fondés sur les limites d’émission, qui peuvent se
+tiennent compte du degré de réalisation des objectifs et des mesures de protection supplémentaires, fondés sur les limites d’émission, qui peuvent se
 révéler nécessaires dans des cas particuliers.
 
 0.814.20
 
 Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Conv.
+et des lacs internationaux. Conv.
 
 Annexe IV
 
 Arbitrage
-1. Dans le cas d’un différend soumis à l’arbitrage en vertu du par. 2 de l’art. 22 de la
-présente Convention, une Partie (ou les Parties) notifie(nt) au secrétariat l’objet de
+1. Dans le cas d’un différend soumis à l’arbitrage en vertu du par. 2 de l’art. 22 de
+la présente Convention, une Partie (ou les Parties) notifie(nt) au secrétariat l’objet de
 l’arbitrage et indique(nt), en particulier, les articles de la présente Convention dont
 l’interprétation ou l’application est en cause. Le secrétariat transmet les informations
 reçues à toutes les Parties à la présente Convention.
@@ -1035,11 +1028,11 @@ fond, sont prises à la majorité de ses membres.
 par tous les moyens à leur disposition:
 a)
 
-Lui fournissent tous les documents, facilités et renseignements pertinents; et
+lui fournissent tous les documents, facilités et renseignements pertinents; et
 
 b)
 
-Lui permettent, si cela est nécessaire, de citer et d’entendre des témoins ou
+lui permettent, si cela est nécessaire, de citer et d’entendre des témoins ou
 des experts.
 
 10. Les Parties et les arbitres protègent le secret de tout renseignement qu’ils reçoivent à titre confidentiel pendant la procédure d’arbitrage.
@@ -1080,49 +1073,52 @@ cet effet de la même manière que le premier.
 0.814.20
 
 Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux – Conv.
+et des lacs internationaux. Conv.
 
-Champ d’application le 10 août 20103
+Champ d’application le 29 novembre 20123
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Albanie
-Allemagne*
-Autriche*
+Allemagne* a
+Autriche* a
 Azerbaïdjan
 Bélarus
 Belgique
-Bosnie et Herzégovine
-Bulgarie
-Croatie
-Danemark*
-Espagne*
-Estonie
-Finlande
-France*
+Bosnie et Herzégovine a
+Bulgarie a
+Croatie a
+Danemark* a
+Espagne* a
+Estonie a
+Finlande a
+France* a
 Grèce
-Guinée-Bissau
-Hongrie
-Italie
+Hongrie a
+Italie a
 Kazakhstan
-Lettonie
-Liechtenstein*
-Lituanie*
-Luxembourg
-Moldova
-Norvège
-Ouzbékistan
-Pays-Bas* a
-Pologne
-Portugal
-République tchèque
-Roumanie
+Lettonie a
+Liechtenstein* a
+Lituanie* a
+Luxembourg a
+Moldova a
+Norvège a
+Ouzbékistan a
+Pays-Bas* a b
+Pologne a
+Portugal a
+République tchèque a
+Roumanie a
 Russie
+Serbie a
 Slovaquie
 Slovénie
-Suède
+Suède a
+Suisse a
+Turkménistan
+Ukraine
 
 5 janvier
 30 janvier
@@ -1139,7 +1135,6 @@ Suède
 21 février
 30 juin
 6 septembre
-19 mai
 2 septembre
 23 mai
 11 janvier
@@ -1156,9 +1151,13 @@ Suède
 12 juin
 31 mai
 2 novembre
+27 août
 7 juillet
 13 avril
 5 août
+23 mai
+29 août
+8 octobre
 
 3
 
@@ -1179,7 +1178,6 @@ Entrée en vigueur
 1996
 1998
 1996
-2010 A
 1994
 1996
 2001 A
@@ -1196,9 +1194,13 @@ Entrée en vigueur
 2000 A
 1995
 1993
+2010 A
 1999 A
 1999 A
 1993
+1995
+2012 A
+1999 A
 
 6 octobre
 6 octobre
@@ -1215,7 +1217,6 @@ Entrée en vigueur
 6 octobre
 28 septembre
 5 décembre
-17 août
 6 octobre
 6 octobre
 11 avril
@@ -1232,9 +1233,13 @@ Entrée en vigueur
 10 septembre
 6 octobre
 6 octobre
+25 novembre
 5 octobre
 12 juillet
 6 octobre
+6 octobre
+27 novembre
+6 janvier
 
 1996
 1996
@@ -1251,7 +1256,6 @@ Entrée en vigueur
 1996
 1998
 1996
-2010
 1996
 1996
 2001
@@ -1268,13 +1272,17 @@ Entrée en vigueur
 2000
 1996
 1996
+2010
 1999
 1999
 1996
+1996
+2012
+2000
 
-RO 1997 855 et 2004 4007 et 2010 3613.
+RO 1997 855 et 2004 4007, 2010 3613, 2012 283.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 21
 
@@ -1289,28 +1297,19 @@ Adhésion (A)
 
 Entrée en vigueur
 
-Suisse
-Ukraine
 Union européenne (UE)
 
-23 mai
-1995
-8 octobre
-1999 A
 14 septembre 1995
 
-6 octobre
-6 janvier
 6 octobre
 
 *
 
 a
+b
 
 22
 
-1996
-2000
 1996
 
 Réserves et déclarations.
@@ -1318,4 +1317,6 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+Cet Etat partie a accepté la décision III/1 du 28 novembre 2003
+(amendements aux art. 25 et 26 de la convention).
 Pour le Royaume en Europe
