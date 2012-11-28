@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Übereinkommen vom 17. März 1992 zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen (mit Anhängen)"
 lang: "de"
-version: "2010-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20100810/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20100810-de-pdf-a.pdf"
+version: "2012-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20121129/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20121129-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1995
 In Kraft getreten für die Schweiz am 6. Oktober 1996
 
-(Stand am 10. August 2010)
+(Stand am 29. November 2012)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens,
@@ -1089,7 +1089,7 @@ derselben Art und Weise eingesetzten Gericht vorgelegt werden.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich des Übereinkommens am 10. August 20103
+Geltungsbereich des Übereinkommens am 29. November 20123
 Vertragsstaaten
 
 Ratifikation
@@ -1101,37 +1101,38 @@ Albanien
 Aserbaidschan
 Belarus
 Belgien
-Bosnien und Herzegowina
-Bulgarien
-Dänemark*
-Deutschland*
-Estland
+Bosnien und Herzegowina a
+Bulgarien a
+Dänemark* a
+Deutschland* a
+Estland a
 Europäische Union
-Finnland
-Frankreich*
+Finnland a
+Frankreich* a
 Griechenland
-Guinea-Bissau
-Italien
+Italien a
 Kasachstan
-Kroatien
-Lettland
-Liechtenstein*
-Litauen*
-Luxemburg
-Moldau
-Niederlande* a
-Norwegen
-Österreich*
-Polen
-Portugal
-Rumänien
+Kroatien a
+Lettland a
+Liechtenstein* a
+Litauen* a
+Luxemburg a
+Moldau a
+Niederlande* a b
+Norwegen a
+Österreich* a
+Polen a
+Portugal a
+Rumänien a
 Russland
-Schweden
-Schweiz
+Schweden a
+Schweiz a
+Serbien a
 Slowakei
 Slowenien
-Spanien*
-Tschechische Republik
+Spanien* a
+Tschechische Republik a
+Turkmenistan
 
 5. Januar
 1994
@@ -1155,8 +1156,6 @@ Tschechische Republik
 30. Juni
 1998
 6. September 1996
-19. Mai
-2010 B
 23. Mai
 1996
 11. Januar
@@ -1187,6 +1186,8 @@ Tschechische Republik
 1993
 23. Mai
 1995
+27. August
+2010 B
 7. Juli
 1999 B
 13. April
@@ -1195,6 +1196,8 @@ Tschechische Republik
 2000
 12. Juni
 2000 B
+29. August
+2012 B
 
 6. Oktober
 1996
@@ -1219,8 +1222,6 @@ Tschechische Republik
 1996
 28. September 1998
 5. Dezember 1996
-17. August
-2010
 6. Oktober
 1996
 11. April
@@ -1255,6 +1256,7 @@ Tschechische Republik
 1996
 6. Oktober
 1996
+25. November 2010
 5. Oktober
 1999
 12. Juli
@@ -1262,13 +1264,14 @@ Tschechische Republik
 16. Mai
 2000
 10. September 2000
+27. November 2012
 
 3
 
 22
 
-Diese Veröffentlichung ergänzt die früheren in AS 1997 854, 2004 4007 und 2010 3613.
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+AS 1997 854, 2004 4007, 2010 3613 und 2013 283. Eine aktualisierte Fassung des
+Geltungsbereichs findet sich auf der Internetseite des EDA
 (http://www.eda.admin.ch/vertraege).
 
 0.814.20
@@ -1284,8 +1287,8 @@ Beitritt (B)
 Inkrafttreten
 
 Ukraine
-Ungarn
-Usbekistan
+Ungarn a
+Usbekistan a
 
 8. Oktober
 1999 B
@@ -1301,10 +1304,13 @@ Usbekistan
 *
 
 a
+b
 
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Dieser Vertragsstaat hat den Beschluss III/1 vom 28. November 2003 angenommen
+(Änderung der Artikel 25 und 26 des Übereinkommens).
 Für das Königreich in Europa.
 
 23
