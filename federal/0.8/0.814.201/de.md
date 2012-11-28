@@ -4,8 +4,8 @@ sr: "0.814.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/207"
 title: "Protokoll vom 17. Juni 1999 über Wasser und Gesundheit zu dem Übereinkommen von 1992 zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen"
 lang: "de"
-version: "2010-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20100810/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20100810-de-pdf-a.pdf"
+version: "2012-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20121129/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20121129-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20061
 Ratifikationsurkunde von der Schweiz hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 25. Januar 2007
 
-(Stand am 10. August 2010)
+(Stand am 29. November 2012)
 
 Die Vertragsparteien dieses Protokolls,
 eingedenk dessen, dass Wasser zur Aufrechterhaltung des Lebens unentbehrlich ist
@@ -1291,7 +1291,7 @@ Geschehen zu London am 17. Juni 1999.
 Schutz und Nutzung grenzüberschreitender Wasserläufe und
 internationaler Seen. Prot. über Wasser und Gesundheit
 
-Geltungsbereich am 10. August 20107
+Geltungsbereich am 29. November 20127
 Vertragsstaaten
 
 Ratifikation
@@ -1303,6 +1303,7 @@ Albanien
 Aserbaidschan
 Belarus
 Belgien
+Bosnien und Herzegowina
 Deutschland
 Estland
 Finnland
@@ -1332,6 +1333,8 @@ Ungarn
 2009 B
 29. Juni
 2004
+13. Oktober
+2011 B
 15. Januar
 2007
 9. September 2003
@@ -1372,6 +1375,8 @@ Ungarn
 2009
 4. August
 2005
+11. Januar
+2012
 15. April
 2007
 4. August
@@ -1411,9 +1416,9 @@ Ungarn
 
 7
 
-Diese Veröffentlichung ergänzt die frühere in AS 2007 1299 und 2010 3615
+AS 2007 1277, 2010 3615 und 2013 285.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 23
 
