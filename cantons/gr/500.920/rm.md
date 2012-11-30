@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.920"
 title: "Verordnung zum Psychiatrie-Organisationsgesetz"
 lang: "rm"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/45601/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/45602/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8508"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ da persunas malsaunas, DG 506.060; entrà en vigur il 1. da schaner 2012
 6) versiun tenor CR dals 13 da november 2007; entrà en vigur il 1. da schaner
 
 2008
-1-1-2012
+1-12-2012
 
 1
 
@@ -94,52 +94,53 @@ investiziun da
 meds finanzials
 
 Art. 5
-1
-L'administraziun da finanzas e da liquiditad dals servetschs psichiatrics
-dal Grischun sto vegnir optimada tenor criteris economics.
-2
-Ils servetschs psichiatrics dal Grischun èn libers en lur tscherna dals
-instituts da finanzas. Avant che emprestar chapital da terzas persunas ed
-avant che investir meds finanzials, ston els consultar l'administraziun da
-finanzas.
+1 3)
+Las investiziuns ed ils debits ston vegnir administrads tenor criteris
+economics ed orientads a la ristga.
+2 4)
+Ils servetschs psichiatrics dal Grischun ston observar – cun investir
+meds finanzials e cun surpigliar chapital ad emprest – il reglament da la
+regenza per l'administraziun da la tresoraria dal chantun.
 3
 Il chantun metta a disposiziun als servetschs psichiatrics dal Grischun in
 emprest da daners en l'autezza dal surpli da las activas. L'emprest da
 daners sto vegnir tschainsì tenor las cundiziuns dal martgà.
-
-Assicuranzas
-
-Art. 6 3)
-Ils servetschs psichiatrics dal Grischun ston consultar il departament da
-finanzas e vischnancas, avant che concluder contracts d'assicuranza.
+Art.
 
 Revisiun
+
+6 5)
 
 Art. 7
 La revisiun dal quint annual sto vegnir fatga fin ils 30 d'avrigl da l'onn
 suandant.
 
-Rapport e quint
-annual
-
-Art. 8
-1
-Il rapport annual ed il quint annual ston vegnir tramess da la cumissiun
-administrativa al departament fin ils 15 da matg da l'onn suandant.
 1) abolì tenor CR dals 13 da november 2007; entrà en vigur il 1. da schaner 2008
 2) abolì tenor CR dals 13 da november 2007; entrà en vigur il 1. da schaner 2008
-3) versiun tenor l'agiunta 2 OORA; CUL 2006, FUC 4292; entrà en vigur il 1. da
+3) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en con-
 
-schaner 2007
+nex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+4) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en connex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+5) abolì tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en
+connex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da
+settember 2012 per il 1. da december 2012
 
 2
 
-1-1-2012
+1-12-2012
 
 Ordinaziun tar la lescha davart l'organisaziun da la psichiatria
 
 500.920
 
+Art. 8
+1
+Il rapport annual ed il quint annual ston vegnir tramess da la cumissiun Rapport e quint
+annual
+administrativa al departament fin ils 15 da matg da l'onn suandant.
+2
 L'approvaziun dal quint annual tras la regenza vegn fatga tant per il quint
 da gestiun pli stretg sco er per il quint da gestiun pli extendì.
 3 1)
@@ -148,7 +149,6 @@ cussegl grond en la sessiun da zercladur da l'onn suandant. En il rapport
 annual ston vegnir integrads tut las datas impurtantas da prestaziun e da
 finanzas sco er ils indicaturs dal controlling da las contribuziuns en il senn
 da la lescha davart las finanzas dal chantun Grischun.
-2
 
 III.
 
@@ -178,10 +178,6 @@ Art. 12 6)
 La calculaziun da la contribuziun chantunala succeda tras l'uffizi da Calculaziun da la
 sanadad per las clinicas e tras l'uffizi dal servetsch social per las chasas e contribuziun
 per ils lavuratoris, e quai fin ils 15 da zercladur da l'onn suandant.
-2 1)
-L'uffizi da sanadad e l'uffizi dal servetsch social accordeschan las
-calculaziuns da las contribuziuns ina cun l'autra areguard il temp.
-
 1) versiun tenor CR dals 13 da december 2005; entra en vigur ils 31 da december
 
 2005
@@ -200,13 +196,16 @@ persunas malsaunas, DG 506.060; entrà en vigur il 1. da schaner 2012
 6) versiun tenor CR dals 13 da december 2005; entra en vigur ils 31 da december
 
 2005
-1-1-2012
+1-12-2012
 
 3
 
 500.920
 
 Ordinaziun tar la lescha davart l'organisaziun da la psichiatria
+2 1)
+L'uffizi da sanadad e l'uffizi dal servetsch social accordeschan las
+calculaziuns da las contribuziuns ina cun l'autra areguard il temp.
 
 Art.
 1
@@ -267,23 +266,20 @@ december 2005
 
 4
 
-1-1-2012
+1-12-2012
 
 Ordinaziun tar la lescha davart l'organisaziun da la psichiatria
 
-V.
+500.920
 
-Quint dal chantun
-
+V. 1)
 Art.
 
-16 1)
+16 2)
 
 VI.
 
 Administraziun da las mobiglias e da las immobiglias
-
-500.920
 
 Art. 17
 1
@@ -298,11 +294,11 @@ construcziun auta.
 3
 Per la reparaziun, per la renovaziun e per midadas dals edifizis e dals
 stabiliments è cumpetent l'uffizi da construcziun auta.
-4 2)
+4 3)
 Ils detagls da la collavuraziun vegnan reglads en l'agiunta tar il
 contract da locaziun tranter l'uffizi da construcziun auta ed ils servetschs
 psichiatrics dal Grischun.
-Art. 17a 3)
+Art. 17a 4)
 Contracts da locaziun dals servetschs psichiatrics dal Grischun cun terzas Contracts da
 persunas e cun in tschains da locaziun da passa 50 000 francs per onn ston locaziun
 vegnir suttamess al departament da giustia, segirezza e sanadad per
@@ -316,15 +312,16 @@ Art. 18
 Questas disposiziuns executivas entran en vigur retroactivamain per il Entrada en vigur
 1. da schaner 2002.
 
-1) abolì tenor l'art. 35b cifra 2 da l'ordinaziun tar la lescha per promover la tgira da
+1) abolì tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en con-
 
+nex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+2) abolì tenor l'art. 35b cifra 2 da l'ordinaziun tar la lescha per promover la tgira da
 persunas malsaunas, DG 506.060; entrà en vigur il 1. da schaner 2012
-2) versiun tenor CR dals 13 da november 2007; entrà en vigur il 1. da schaner
-
+3) versiun tenor CR dals 13 da november 2007; entrà en vigur il 1. da schaner
 2008
-3) integraziun tenor CR dals 13 da november 2007; entrà en vigur il 1. da schaner
-
+4) integraziun tenor CR dals 13 da november 2007; entrà en vigur il 1. da schaner
 2008
-1-1-2012
+1-12-2012
 
 5

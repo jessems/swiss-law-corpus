@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.920"
 title: "Verordnung zum Psychiatrie-Organisationsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/45601/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/45602/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8508"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ Kraft.
 6) Fassung gemäss RB vom 13. November 2007; tritt am 1. Januar 2008 in Kraft.
 7) Aufgehoben gemäss RB vom 13. November 2007; tritt am 1. Januar 2008 in Kraft.
 
-1.01.2012
+01.12.2012
 
 1
 
@@ -76,8 +76,6 @@ Fremdmitteln /
 Anlage von
 Mitteln
 
-3 1)
-
 Art. 4
 1
 Aufwandüberschüsse durch nicht anerkannte Kosten oder Einnahmenverluste sowie allfällige Ertragsüberschüsse sind getrennt nach Rechnungskreis vorzutragen.
@@ -86,57 +84,63 @@ Aufwandüberschüsse durch nicht anerkannte Kosten oder Einnahmenverluste sind n
 3
 Ertragsüberschüsse sind getrennt nach Rechnungskreisen für die Dekkung von Aufwandüberschüssen zu verwenden.
 Art. 5
-1
-Die Finanz- und Liquiditätsbewirtschaftung der Psychiatrischen Dienste
-Graubünden ist nach wirtschaftlichen Kriterien zu optimieren.
-2
-Die Psychiatrischen Dienste Graubünden sind bei der Wahl der Finanzinstitute frei. Vor der Aufnahme von Fremdmitteln und der Anlage von Mitteln haben sie die Finanzverwaltung anzuhören.
+1 2)
+Die Anlagen und Schulden sind nach wirtschaftlichen und
+risikoorientierten Kriterien zu bewirtschaften.
+2 3)
+Die Psychiatrischen Dienste Graubünden haben bei der Anlage von
+Mitteln und der Aufnahme von Fremdmitteln das Reglement der
+Regierung für die Tresoreriebewirtschaftung des Kantons einzuhalten.
 3
 Der Kanton stellt den Psychiatrischen Diensten Graubünden ein Darlehen in der Höhe des Aktivenüberschusses zur Verfügung. Das Darlehen ist
 nach Marktkonditionen zu verzinsen.
-
-Versicherungen
-
-Art. 6 2)
-Die Psychiatrischen Dienste Graubünden haben vor dem Abschluss von
-Versicherungsverträgen das Departement für Finanzen und Gemeinden zu
-konsultieren.
+Art.
 
 Revision
-
-Art. 7
-Die Revision der Jahresrechnung hat bis am 30. April des Folgejahres zu
-erfolgen.
 
 Jahresbericht und
 -rechnung
 
+3 1)
+
+6 4)
+
+Art. 7
+Die Revision der Jahresrechnung hat bis am 30. April des Folgejahres zu
+erfolgen.
 Art. 8
 1
 Der Jahresbericht und die Jahresrechnung sind von der Verwaltungskommission dem Departement bis am 15. Mai des Folgejahres zuzustellen.
-2
-Die Genehmigung der Jahresrechnung durch die Regierung erfolgt sowohl für die engere als auch für die weitere Betriebsrechnung.
 
 1) Aufgehoben gemäss RB vom 13. November 2007; tritt am 1. Januar 2008 in
 
 Kraft.
-2) Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4292; am 1. Januar 2007 in
+2) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
 
-Kraft getreten
+im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+3) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
+im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+4) Aufgehoben gemäss VO über die Anpassung von regierungsrätlichen
+Verordnungen im Zusammenhang mit der Einführung des HRM2; mit RB vom
+25. September 2012 auf den 1. Dezember 2012 in Kraft gesetzt.
 
 2
 
-1.01.2012
+01.12.2012
 
 Verordnung zum Psychiatrie-Organisationsgesetz
 
 500.920
 
+Die Genehmigung der Jahresrechnung durch die Regierung erfolgt sowohl für die engere als auch für die weitere Betriebsrechnung.
 3 1)
 Der Jahresbericht und die Jahresrechnung werden dem Grossen Rat in
 der Junisession des Folgejahres zur Kenntnis gebracht. Im Jahresbericht
 sind die wichtigsten Leistungs- und Finanzdaten sowie Kennzahlen des
 Beitragscontrollings im Sinne des Finanzhaushaltsgesetzes aufzunehmen.
+2
 
 III.
 
@@ -184,7 +188,7 @@ BR 506.060; am 1. Januar 2012 in Kraft getreten
 Kraft
 7) Einfügung gemäss RB vom 13. November 2007; tritt am 1. Januar 2008 in Kraft.
 
-1.01.2012
+01.12.2012
 
 3
 
@@ -225,14 +229,6 @@ Rückstellungen und zweckgebundene Reserven sind im Einzelnen offen
 auszuweisen, bestimmungsgemäss zu verwenden und aufzulösen, sobald
 die Voraussetzungen für die Führung hinfällig sind.
 
-V.
-
-Staatsrechnung
-
-Art.
-
-16 7)
-
 1) Aufgehoben gemäss Art. 35b Ziff. 2 der Verordnung zum Krankenpfegegesetz,
 
 BR 506.060; am 1. Januar 2012 in Kraft getreten
@@ -251,19 +247,21 @@ BR 506.060; am 1. Januar 2012 in Kraft getreten
 6) Einfügung gemäss RB vom 13. Dezember 2005; tritt am 31. Dezember 2005 in
 
 Kraft
-7) Aufgehoben gemäss Art. 35b Ziff. 2 der Verordnung zum Krankenpfegegesetz,
-
-BR 506.060; am 1. Januar 2012 in Kraft getreten
 
 4
 
-1.01.2012
+01.12.2012
 
 Verordnung zum Psychiatrie-Organisationsgesetz
 
-VI.
-
 500.920
+
+V. 1)
+Art.
+
+16 2)
+
+VI.
 
 Mobilien- und Immobilienbewirtschaftung
 
@@ -277,10 +275,10 @@ Dienste Graubünden und das Hochbauamt gemeinsam wahrgenommen.
 3
 Für die Instandsetzung, Erneuerung und Veränderung der Gebäude und
 Anlagen ist das Hochbauamt zuständig.
-4 1)
+4 3)
 Die Details der Zusammenarbeit werden zwischen dem Hochbauamt
 und den Psychiatrischen Diensten Graubünden im Anhang zum Mietvertrag geregelt.
-Art. 17a 2)
+Art. 17a 4)
 Mietverträge der Psychiatrischen Dienste Graubünden mit Dritten mit ei- Mietverträge
 nem Mietzins über 50 000 Franken pro Jahr sind vor dem Ab-schluss dem
 Departement für Justiz, Sicherheit und Gesundheit zur Genehmigung zu
@@ -294,10 +292,16 @@ Art. 18
 Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar In-Kraft-Treten
 2002 in Kraft.
 
-1) Fassung gemäss RB vom 13. November 2007; tritt am 1. Januar 2008 in Kraft.
-2) Einfügung gemäss RB vom 13. November 2007; tritt am 1. Januar 2008 in
+1) Aufgehoben
 
+gemäss VO über die Anpassung von regierungsrätlichen
+Verordnungen im Zusammenhang mit der Einführung des HRM2; mit RB vom
+25. September 2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+2) Aufgehoben gemäss Art. 35b Ziff. 2 der Verordnung zum Krankenpfegegesetz,
+BR 506.060; am 1. Januar 2012 in Kraft getreten
+3) Fassung gemäss RB vom 13. November 2007; tritt am 1. Januar 2008 in Kraft.
+4) Einfügung gemäss RB vom 13. November 2007; tritt am 1. Januar 2008 in
 Kraft.
-1.01.2012
+01.12.2012
 
 5
