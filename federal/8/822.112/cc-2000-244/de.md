@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Verordnung 2 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen)"
 short: "ArGV 2"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20100101-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Arbeitsgesetz
 (ArGV 2)
 (Sonderbestimmungen für bestimmte Gruppen von Betrieben
 oder Arbeitnehmern und Arbeitnehmerinnen)
-vom 10. Mai 2000 (Stand am 1. Januar 2010)
+vom 10. Mai 2000 (Stand am 1. Dezember 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 27 des Arbeitsgesetzes vom 13. März 19641 (Gesetz),
@@ -46,8 +46,7 @@ unabhängig von ihrem Beschäftigungsgrad, beschäftigt werden.
 
 a.
 
-ein Betrieb zu einer im 3. Abschnitt dieser Verordnung aufgeführten
-Betriebsart gehört; oder
+ein Betrieb zu einer im 3. Abschnitt dieser Verordnung aufgeführten Betriebsart gehört; oder
 
 b.
 
@@ -220,8 +219,7 @@ mindestens 12 Stunden Ruhezeit folgen, eine Gelegenheit besteht, sich hinzulegen
 und wenn:
 a.
 
-die Arbeitszeit höchstens 10 Stunden beträgt und ein grosser Teil davon
-reine Präsenzzeit ist; oder
+die Arbeitszeit höchstens 10 Stunden beträgt und ein grosser Teil davon reine Präsenzzeit ist; oder
 
 b.
 
@@ -283,17 +281,14 @@ Art. 13
 
 Ersatzruhetag für Feiertagsarbeit
 
-Die Ersatzruhe für Feiertagsarbeit darf für ein Kalenderjahr zusammengefasst
-gewährt werden.
+Die Ersatzruhe für Feiertagsarbeit darf für ein Kalenderjahr zusammengefasst gewährt werden.
 Art. 14
 
 Wöchentlicher freier Halbtag
 
-1 Der
+1 Der wöchentliche freie Halbtag darf für einen Zeitraum von höchstens acht Wo-
 
-wöchentliche freie Halbtag darf für einen Zeitraum von höchstens acht
-Wochen zusammenhängend gewährt werden.
-
+chen zusammenhängend gewährt werden.
 2 Der wöchentliche freie Halbtag darf in Betrieben mit erheblichen saisonmässigen
 
 Schwankungen für einen Zeitraum von höchstens zwölf Wochen zusammenhängend
@@ -347,12 +342,10 @@ Arbeitnehmerschutz
 
 Spitex-Betriebe
 
-1 Auf
+1 Auf Spitex-Betriebe und die von ihnen mit Pflege- und Betreuungsaufgaben be-
 
-Spitex-Betriebe und die von ihnen mit Pflege- und Betreuungsaufgaben
-beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze
-Nacht und den ganzen Sonntag anwendbar.
-
+schäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht
+und den ganzen Sonntag anwendbar.
 2 Spitex-Betriebe sind Betriebe, die spitalexterne Aufgaben für pflege- und betreu-
 
 ungsbedürftige Personen erfüllen.
@@ -499,8 +492,7 @@ Artikel 8 Absatz 1, 12 Absatz 2 und 14 Absatz 1 anwendbar.18
 
 sind kleinere Verkaufsstände oder Verkaufsstellen, die der Kundschaft
 überwiegend Presseerzeugnisse, Süssigkeiten, Tabak- und Souvenierwaren sowie
-kleine Verpflegungsartikel zum Verzehr an Ort und Stelle oder für unterwegs
-anbieten.
+kleine Verpflegungsartikel zum Verzehr an Ort und Stelle oder für unterwegs anbieten.
 
 4 Betriebe für Reisende sind Verkaufsstellen und Dienstleistungsbetriebe an Bahn-
 
@@ -540,7 +532,8 @@ Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 (AS 2004 3045).
 Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 (AS 2004 3045).
-Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 963).
+Eingefügt durch Ziff. I der V vom 10. März 2006, in Kraft seit 1. April 2006
+(AS 2006 963).
 
 Verordnung 2 zum Arbeitsgesetz
 
@@ -907,10 +900,8 @@ Art. 46
 Betriebe des Autogewerbes
 
 Auf Betriebe des Autogewerbes und die in ihnen beschäftigten Arbeitnehmer und
-Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht und den ganzen Sonntag
-anwendbar, soweit sie mit der Versorgung von Fahrzeugen mit Betriebsstoffen
-sowie für die Aufrechterhaltung eines Pannen-, Abschlepp- und damit verbundenen
-Reparaturdienstes beschäftigt sind.
+Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht und den ganzen Sonntag anwendbar, soweit sie mit der Versorgung von Fahrzeugen mit Betriebsstoffen sowie
+für die Aufrechterhaltung eines Pannen-, Abschlepp- und damit verbundenen Reparaturdienstes beschäftigt sind.
 Art. 47
 
 Bodenpersonal der Luftfahrt
@@ -926,26 +917,28 @@ oder Behebung von Betriebsstörungen im Flugbetrieb.
 
 der Luftfahrt sind Arbeitnehmer und Arbeitnehmerinnen, die
 Dienstleistungen erbringen, die der Aufrechterhaltung des ordentlichen Flugbetriebes dienen.
-Art. 48
+Art. 4832
 
 Bau- und Unterhaltsbetriebe für Eisenbahnanlagen
 
 Auf Bau- und Unterhaltsbetriebe für Eisenbahnanlagen und die in ihnen mit Unterhalts- und Erneuerungsarbeiten an Eisenbahnanlagen beschäftigten Arbeitnehmer
-und Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht und den ganzen Sonntag
 31
+32
 
 14
 
 Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 (AS 2004 3045).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6009).
 
 Verordnung 2 zum Arbeitsgesetz
 
 822.112
 
-anwendbar, soweit Nacht- und Sonntagsarbeit, namentlich an Anlagen der Fahrbahn
-und der Stromversorgung sowie an Anlagen für die Steuerung und Sicherung des
-Zugverkehrs, für die Aufrechterhaltung des Bahnbetriebes notwendig sind.
+und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag
+sowie Artikel 12 Absatz 1 anwendbar, soweit Nacht- und Sonntagsarbeit, namentlich an Anlagen der Fahrbahn und der Stromversorgung sowie an Anlagen für die
+Steuerung und Sicherung des Zugverkehrs, für die Aufrechterhaltung des Bahnbetriebes notwendig sind.
 Art. 49
 
 Betriebe der Energie- und Wasserversorgung
@@ -985,17 +978,12 @@ Betriebe für die Verarbeitung landwirtschaftlicher Produkte
 1 Auf die Betriebe für die Verarbeitung landwirtschaftlicher Produkte und die in
 
 ihnen beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die
-ganze Nacht und den ganzen Sonntag sowie die Artikel 5, 8 Absatz 1, 9, 10
-Absatz 1, 11, 12 Absatz 1, 13 und 14 Absatz 2 anwendbar, sofern eine unverzügliche Verarbeitung zur Vermeidung einer erheblichen Qualitätseinbusse der Produkte notwendig ist.32
-2 Die Artikel 5, 8 Absatz 1, 9, 10 Absatz 1 und 11 sind nur während Erntezeiten zur
+ganze Nacht und den ganzen Sonntag sowie die Artikel 5, 8 Absatz 1, 9, 10 Absatz 1, 11, 12 Absatz 1, 13 und 14 Absatz 2 anwendbar, sofern eine unverzügliche
+Verarbeitung zur Vermeidung einer erheblichen Qualitätseinbusse der Produkte
+notwendig ist.33
 
-Vermeidung eines Verderbes der Produkte anwendbar.33
-
-32
 33
 
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
 Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 (AS 2004 3045).
 
@@ -1005,6 +993,9 @@ Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 
 Arbeitnehmerschutz
 
+2 Die Artikel 5, 8 Absatz 1, 9, 10 Absatz 1 und 11 sind nur während Erntezeiten zur
+
+Vermeidung eines Verderbes der Produkte anwendbar.34
 3 Betriebe
 
 für die Verarbeitung landwirtschaftlicher Produkte sind Betriebe, die
@@ -1017,8 +1008,8 @@ Art. 53
 Aufhebung bisherigen Rechts
 
 Die Verordnung 2 zum Arbeitsgesetz (Sonderbestimmungen für bestimmte Gruppen
-von Betrieben oder Arbeitnehmern) vom 14. Januar 196634 wird aufgehoben.
-Art. 5435
+von Betrieben oder Arbeitnehmern) vom 14. Januar 196635 wird aufgehoben.
+Art. 5436
 Art. 55
 
 Inkrafttreten
@@ -1027,9 +1018,12 @@ Diese Verordnung tritt am 1. August 2000 in Kraft.
 
 34
 35
+36
 
 16
 
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
 [AS 1966 119]
 Aufgehoben durch Ziff. IV 38 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
