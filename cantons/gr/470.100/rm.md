@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "470.100"
 title: "Verordnung über die Förderung von Turnen und Sport"
 lang: "rm"
-version: "1975-01-01"
-source: "https://www.lexfind.ch/tolv/46358/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/46363/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8678"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ scola
 6) ussa art. 47
 7) DG 421.000
 
-1-7-2008
+1-12-2012
 
 1
 
@@ -105,17 +105,15 @@ manaders
 Art. 8
 Tenor pussaivladad promovan las vischnancas il sport da scola voluntar.
 Art. 9
-1
-En il rom dal preventiv paja il chantun ina contribuziun da 25 pertschient
-a las indemnisaziuns da manadras e da manaders.
+1 4)
+En il rom dal budget paja il chantun ina contribuziun da 25 pertschient
+pertschient a las indemnisaziuns da manadras e da manaders.
 2
-La regenza fixescha l'autezza da las indemnisaziuns 4).
+La regenza fixescha l'autezza da las indemnisaziuns 5).
 
 IV.
 Prescripziuns
 d'execuziun
-
-Entrada en vigur
 
 Sport da scola voluntar
 
@@ -123,17 +121,32 @@ Disposiziuns finalas
 
 Art. 10
 La regenza relascha las prescripziuns ch'èn necessarias per exequir questa
-ordinaziun 5).
-Art. 11
-La regenza fixescha il termin da l'entrada en vigur 6).
+ordinaziun 6).
 
 1) DG 470.150
 2) manà sco partiziun da l'uffizi per la scola populara ed il sport
 3) ussa departament d'educaziun, cultura e protecziun da l'ambient
-4) cf. latiers l'art. 5 da la OER tar questa ordinaziun, DG 170.150
-5) DG 470.150
-6) messa en vigur cun CR dals 9 da december 1974 per il 1. da schaner 1975
+4) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns dal cussegl grond en
+
+connex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember 2012 per il 1. da december 2012
+5) cf. latiers l'art. 5 da la OER tar questa ordinaziun, DG 170.150
+6) DG 470.150
 
 2
 
-1-7-2008
+1-12-2012
+
+Ordinaziun davart la promoziun da gimnastica e sport
+
+Art. 11
+La regenza fixescha il termin da l'entrada en vigur 1).
+
+470.100
+
+Entrada en vigur
+
+1) messa en vigur cun CR dals 9 da december 1974 per il 1. da schaner 1975
+
+1-12-2012
+
+3

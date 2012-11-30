@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "470.100"
 title: "Verordnung über die Förderung von Turnen und Sport"
 lang: "de"
-version: "1975-01-01"
-source: "https://www.lexfind.ch/tolv/46358/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/46363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8678"
 format: "pdf"
 ---
@@ -33,12 +33,12 @@ Art. 2
 Die Oberaufsicht über die Förderung von Turnen und Sport obliegt der Aufsicht
 Regierung. Zuständiges Departement ist das Erziehungs- und Sanitätsdepartement 5).
 Art. 3
+1
 Beratende Kommissionen sind:
 a) die Schulturnkommission
 b) die Jugend + Sport-Kommission.
 2
 Das Departement überwacht die Tätigkeit der Kommissionen.
-1
 
 Beratende
 Kommissionen
@@ -54,7 +54,7 @@ des Schulgesetzes. 7)
 6) Nunmehr Art. 47
 7) BR 421.000
 
-1.07.2008
+01.12.2012
 
 1
 
@@ -96,36 +96,51 @@ Leiterentschädigung
 Art. 8
 Die Gemeinden fördern nach Möglichkeit den freiwilligen Schulsport.
 Art. 9
-1
-Der Kanton leistet im Rahmen des Voranschlages einen Beitrag von 25
+1 4)
+Der Kanton leistet im Rahmen des Budgets einen Beitrag von 25
 Prozent an die Leiterentschädigungen.
 2
-Die Höhe der Entschädigungen bestimmt die Regierung. 4)
+Die Höhe der Entschädigungen bestimmt die Regierung. 5)
 
 IV.
 Vollzugsvorschriften
+
+Freiwilliger Schulsport
 
 Schlussbestimmungen
 
 Art. 10
 Die Regierung erlässt die zum Vollzug dieser Verordnung erforderlichen
-Vorschriften. 5)
-Art.
+Vorschriften. 6)
 
-Inkrafttreten
-
-Freiwilliger Schulsport
-
-11
-
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens. 6
 1) BR 470.150
 2) Als Abteilung des Amtes für Volksschule und Sport geführt
 3) Nunmehr Erziehungs-, Kultur- und Umweltschutzdepartement
-4) Vgl. dazu Art. 5 der RAV zu dieser Verordnung, BR 170.150
-5) BR 470.150
-6) Mit RB Nr. 2595 vom 9. Dezember 1974 auf den 1. Januar 1975 in Kraft gesetzt
+4) Fassung gemäss VO über die Anpassung von grossrätlichen Verordnungen im
+
+Zusammenhang mit der Einführung von HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+5) Vgl. dazu Art. 5 der RAV zu dieser Verordnung, BR 170.150
+6) BR 470.150
 
 2
 
-1.07.2008
+01.12.2012
+
+Verordnung über die Förderung von Turnen und Sport
+
+Art.
+
+470.100
+
+11
+
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens. 1
+
+Inkrafttreten
+
+1) Mit RB Nr. 2595 vom 9. Dezember 1974 auf den 1. Januar 1975 in Kraft gesetzt
+
+01.12.2012
+
+3
