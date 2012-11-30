@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "440.020"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/51366/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/51367/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9748"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ derschulung;
 1) BR 110.100
 2) BR 440.000
 
-1.01.2009
+01.12.2012
 
 1
 
@@ -107,7 +107,7 @@ mehr erfüllen oder den Anforderungen pädagogischer oder organisatorischer Natu
 2
 Wird dieser Aufforderung nicht nachgekommen, verfügt das Departement den Entzug der Anerkennung.
 
-1.01.2009
+01.12.2012
 
 Verordnung über die Sonderschulung
 
@@ -173,7 +173,7 @@ c) Informatik- und Kommunikationssysteme:
 Art. 11
 Die Institutionen der Sonderschulung haben eine Kostenrechnung nach Kostenrechnung
 den Vorgaben des Amtes zu führen.
-1.01.2009
+01.12.2012
 
 3
 
@@ -221,7 +221,7 @@ Mindestbesoldung für Kleinklassenlehrpersonen Primarstufe beziehungsweise Sekun
 
 4
 
-1.01.2009
+01.12.2012
 
 Verordnung über die Sonderschulung
 
@@ -261,7 +261,7 @@ a) jeder Tag, an dem die Schülerin oder der Schüler während mindestens 2 Lekt
 1) BR 421.080
 2) SR 832.10
 
-1.01.2009
+01.12.2012
 
 5
 
@@ -327,7 +327,7 @@ Das Raumprogramm wird durch das Departement genehmigt.
 3
 Die Regierung genehmigt das Vorprojekt und legt die anrechenbaren
 Kosten sowie den Baubeitrag in Prozenten fest.
-1.01.2009
+01.12.2012
 
 Verordnung über die Sonderschulung
 
@@ -337,6 +337,7 @@ Art. 21
 Das kantonale Hochbauamt und das Amt können bei der Planung und Pro- Projektbegleitung
 jektierung der subventionierten Bauten beratend mitwirken und die Projektführung begleiten und überwachen.
 Art. 22
+1
 Anrechenbare
 Als anrechenbare Baukosten gelten:
 Kosten
@@ -369,9 +370,8 @@ l) Finanzierungskosten.
 Als anrechenbare Einrichtungskosten gelten die Kosten für unerlässliche
 Betriebseinrichtungen und Ausstattung in einfacher und zweckmässiger
 Ausführung.
-1
 
-1.01.2009
+01.12.2012
 
 7
 
@@ -387,8 +387,9 @@ NFA-Übergangsbestimmung
 Verordnung über die Sonderschulung
 
 Art. 23
-1
-Teilzahlungen werden unter Berücksichtigung des jeweiligen Baufortschrittes und gemäss den budgetierten Mitteln auf Gesuch der Trägerschaft ausgerichtet.
+1 1)
+Teilzahlungen werden unter Berücksichtigung des jeweiligen
+Baufortschrittes auf Gesuch der Trägerschaft ausgerichtet.
 2
 Nach Bauvollendung und Vorliegen der Bauabrechnung überprüft das
 kantonale Hochbauamt die Einhaltung sämtlicher Auflagen, Bedingungen
@@ -404,7 +405,7 @@ wird, kann der Kanton die ausfallenden Bundesmittel übernehmen, sofern
 die Bauverzögerung nicht auf ein Verschulden der Trägerschaft zurückzuführen ist.
 
 5.
-1)Schulbeiträge
+2)Schulbeiträge
 
 und
 Kostgeldbeiträge
@@ -421,29 +422,31 @@ oder Aufenthaltstag.
 2
 Der Kostgeldbeitrag der gesetzlichen Vertretung beträgt bei interner Sonderschulung 10 Franken und bei externer Sonderschulung 5 Franken pro
 Schultag oder Aufenthaltstag.
-Art. 26a 2)
+Art. 26a 3)
+1
 Besteht ein Anspruch auf Hilflosenentschädigung, haben die
 Erziehungsberechtigten bei interner Sonderschulung von Kindern und
 Jugendlichen pro Nacht den Ansatz bezüglich des Hilflosigkeitsgrades
 schwer, mittelschwer oder leicht sowie den Kostgeldbeitrag der Invalidenversicherung zu entrichten.
-2
-Anspruchsberechtigte haben den entsprechenden Nachweis zu erbringen.
-Bei fehlendem Nachweis innert angemessener Frist wird der Hilflosen1
+1) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
 
-1) Fassung gemäss RB vom 22. Dezember 2008, am 1. Januar 2009 in Kraft getreten.
-2) Einfügung gemäss RB vom 22. Dezember 2008, am 1. Januar 2009 in Kraft
-
-getreten
+im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+2) Fassung gemäss RB vom 22. Dezember 2008, am 1. Januar 2009 in Kraft getreten.
+3) Einfügung gemäss RB vom 22. Dezember 2008, am 1. Januar 2009 in Kraft
+getreten.
 
 8
 
-1.01.2009
+01.12.2012
 
 Verordnung über die Sonderschulung
 
 440.020
 
-entschädigungsansatz bezüglich des Hilflosigkeitsgrades schwer sowie
+2
+Anspruchsberechtigte haben den entsprechenden Nachweis zu erbringen.
+Bei fehlendem Nachweis innert angemessener Frist wird der Hilflosenentschädigungsansatz bezüglich des Hilflosigkeitsgrades schwer sowie
 der Kostgeldbeitrag der Invalidenversicherung in Rechnung gestellt.
 3
 Die Beiträge entfallen, sofern kein Anspruch auf Hilflosenentschädigung
@@ -484,22 +487,24 @@ Vollzug
 
 Art. 29
 1
-Zuständigkeit
 Der Vollzug dieser Verordnung obliegt dem Amt.
-1. Amt
-2
-Das Amt ist kantonale Verbindungsstelle zu den Durchführungsstellen
-und weiteren beteiligten Instanzen. Es koordiniert, betreut, fördert und beaufsichtigt den Bereich Sonderschulung.
 
-1.01.2009
+01.12.2012
+
+Zuständigkeit
+1. Amt
 
 9
 
 440.020
 
-2. Departement
-
 Verordnung über die Sonderschulung
+Das Amt ist kantonale Verbindungsstelle zu den Durchführungsstellen
+und weiteren beteiligten Instanzen. Es koordiniert, betreut, fördert und beaufsichtigt den Bereich Sonderschulung.
+
+2
+
+2. Departement
 
 Art. 30
 Das Departement kann unter anderem in folgenden Bereichen Weisungen
@@ -526,4 +531,4 @@ Diese Verordnung tritt auf den 1. Januar 2008 in Kraft.
 
 10
 
-1.01.2009
+01.12.2012

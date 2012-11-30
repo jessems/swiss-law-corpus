@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "440.020"
 title: "Verordnung über die Sonderschulung"
 lang: "rm"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/51366/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/51367/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9748"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ vesida.
 1) DG 110.100
 2) DG 440.000
 
-1-1-2009
+1-12-2012
 
 1
 
@@ -118,7 +118,7 @@ Art. 7
 Posts executivs che n'adempleschan betg pli las premissas da
 renconuschientscha u che na satisfan betg pli a las pretensiuns
 
-1-1-2009
+1-12-2012
 
 Ordinaziun davart la scolaziun speziala
 
@@ -193,7 +193,7 @@ pertschient;
 c) sistems d'informatica e da communicaziun: 20
 pertschient.
 
-1-1-2009
+1-12-2012
 
 3
 
@@ -255,7 +255,7 @@ respectivamain dal stgalim secundar I;
 
 4
 
-1-1-2009
+1-12-2012
 
 Ordinaziun davart la scolaziun speziala
 
@@ -311,7 +311,7 @@ a) mintga di che la scolara u ch'il scolar frequenta l'instrucziun en la
 scola speziala durant almain 2 lecziuns;
 1) CS 832.10
 
-1-1-2009
+1-12-2012
 
 5
 
@@ -372,7 +372,7 @@ grischuns croda sut 50 pertschient respectivamain sut 25 pertschient,
 importa la tariffa da contribuziun 40 pertschient respectivamain 20
 pertschient.
 
-1-1-2009
+1-12-2012
 
 Ordinaziun davart la scolaziun speziala
 
@@ -428,7 +428,7 @@ c) taxas per permissiuns da construcziun che surpassan la dimensiun
 usitada;
 d) taxas e contribuziuns da colliaziun per stabiliments d'avertura sco il
 provediment d'aua, la chanalisaziun e sereneras, l'electricitad e.u.v.,
-1-1-2009
+1-12-2012
 
 7
 
@@ -468,13 +468,10 @@ Disposiziuns
 transitoricas
 pervia da la NGF
 
-8
-
 Art. 23
-1
+1 1)
 Sin dumonda da l'instituziun responsabla vegnan pajaments parzials
-fatgs resguardond il progress respectiv da la construcziun e tenor ils meds
-finanzials budgetads.
+fatgs resguardond il progress respectiv da la construcziun.
 2
 Cur che la construcziun è terminada e cur ch'il rendaquint da
 construcziun è avant maun, controllescha l'uffizi chantunal da
@@ -489,15 +486,22 @@ Art. 25
 Tar projects da construcziun ch'èn vegnids approvads da la confederaziun
 avant che la nova concepziun da la gulivaziun da finanzas e da la
 repartiziun da las incumbensas tranter la confederaziun ed ils chantuns
-(NGF) è entrada en vigur e tar ils quals il quint final n'è dentant betg
-vegnì inoltrà entaifer 3 onns suenter che la NGF è entrada en vigur, po il
-chantun surpigliar ils meds finanzials federals ch'èn crudads, premess che
-1-1-2009
+1) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en con-
+
+nex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+
+8
+
+1-12-2012
 
 Ordinaziun davart la scolaziun speziala
 
 440.020
 
+(NGF) è entrada en vigur e tar ils quals il quint final n'è dentant betg
+vegnì inoltrà entaifer 3 onns suenter che la NGF è entrada en vigur, po il
+chantun surpigliar ils meds finanzials federals ch'èn crudads, premess che
 la retardaziun da la construcziun na saja betg vegnida chaschunada da
 l'instituziun responsabla.
 
@@ -547,27 +551,27 @@ Contribuziuns per las mesiras da la scolaziun speziala vegnan pajadas a Dretg da
 l'instituziun responsabla cumpetenta, e quai sin basa d'in rendaquint survegnir
 contribuziuns
 correspundent.
-2
-Per custs da transport imputabels che resultan da l'impediment vegnan
-pajadas contribuziuns a las persunas cun la pussanza dals geniturs.
 
 1) versiun tenor CR dals 22 da december 2008; entrà en vigur il 1. da schaner 2009
 2) integraziun tenor CR dals 22 da december 2008; entrà en vigur il 1. da schaner
 
 2009
-1-1-2009
+1-12-2012
 
 9
 
 440.020
 
+Ordinaziun davart la scolaziun speziala
+Per custs da transport imputabels che resultan da l'impediment vegnan
+pajadas contribuziuns a las persunas cun la pussanza dals geniturs.
+
+2
+
 Prestaziuns
 imputablas
 
-Ordinaziun davart la scolaziun speziala
-
 Art. 28
-1
 Sco prestaziuns imputablas per tractaments singuls u per tractaments en
 gruppa valan:
 a) per la logopedia: las prestaziuns en preschientscha da l'uffant, la lavur
@@ -590,6 +594,7 @@ posteriura, il temp da viadi.
 2
 Las tariffas imputablas vegnan fixadas da la regenza en in conclus
 separà.
+1
 
 V.
 Cumpetenza
@@ -617,7 +622,7 @@ c) finanziaziun da las mesiras da la scolaziun speziala;
 d) program da spazi directiv per edifizis en connex cun la scolaziun
 speziala.
 
-1-1-2009
+1-12-2012
 
 Ordinaziun davart la scolaziun speziala
 
@@ -638,6 +643,6 @@ Entrada en vigur
 
 1) CUL 1993, 2890 e midadas tenor il register da la CUL
 
-1-1-2009
+1-12-2012
 
 11
