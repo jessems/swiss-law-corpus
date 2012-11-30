@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Ordinanza del 19 dicembre 2003 sulla retribuzione e su altre condizioni contrattuali stipulate con i quadri superiori e gli organi direttivi di imprese e istituti della Confederazione (Ordinanza sulla retribuzione dei quadri)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20090101-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla retribuzione e su altre condizioni contrattuali
 stipulate con i quadri superiori e gli organi direttivi
 di imprese e istituti della Confederazione
 (Ordinanza sulla retribuzione dei quadri)
-del 19 dicembre 2003 (Stato 1° gennaio 2009)
+del 19 dicembre 2003 (Stato 1° dicembre 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6a e 15 capoverso 6 della legge del 24 marzo 20001 sul personale
@@ -41,10 +41,6 @@ Art. 1
 Campo d’applicazione materiale
 
 La presente ordinanza si applica:
-a.
-
-alla Posta Svizzera, alle Ferrovie federali svizzere nonché alle imprese e agli
-istituti della Confederazione soggetti alla LPers in qualità di unità amministrative decentralizzate;
 
 RU 2004 439
 1
@@ -62,8 +58,8 @@ RS 946.10
 7
 RS 956.1
 8
-Nuovo testo giusta il n. 3 dell'all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+Nuovo testo giusta il n. 3 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 1
 
@@ -71,6 +67,7 @@ in vigore dal 1° gen. 2009 (RS 956.161).
 
 Personale federale
 
+a.9 alle Ferrovie federali svizzere nonché alle imprese e agli istituti della Confederazione soggetti alla LPers in qualità di unità amministrative decentralizzate;
 b.
 
 all’Istituto federale della proprietà intellettuale;
@@ -83,9 +80,9 @@ d.
 
 all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI);
 
-e.9 all’Assicurazione svizzera contro i rischi delle esportazioni;
-f.10 all’Ispettorato federale della sicurezza nucleare;
-g.11 all’Autorità federale di vigilanza sui mercati finanziari
+e.10 all’Assicurazione svizzera contro i rischi delle esportazioni;
+f.11 all’Ispettorato federale della sicurezza nucleare;
+g.12 all’Autorità federale di vigilanza sui mercati finanziari
 Art. 2
 
 Campo d’applicazione personale
@@ -127,26 +124,29 @@ Onorario
 1 Per onorario s’intendono le prestazioni in denaro versate ai membri degli organi
 
 direttivi superiori per lo svolgimento dei loro compiti.
-2 L’onorario può essere completato con prestazioni accessorie ai sensi dell’articolo 5.
-
 9
 10
 11
+12
 
 2
 
+Nuovo testo giusta il n. 2 dell’all. all’O del 24 ott. 2012 sull’organizzazione della Posta
+Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
 Introdotta dall’art. 30 n. 2 dell’O del 25 ott. 2006 concernente l’Assicurazione svizzera
-contro i rischi delle esportazioni, in vigore dal 1° gen. 2007 (RS 946.101).
+contro i rischi delle esportazioni, in vigore dal 1° gen. 2007 (RU 2006 4403).
 Introdotta dal n. 3 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 Introdotta dal n. 3 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 Retribuzione dei quadri
 
-Art. 5
-
 172.220.12
+
+2 L’onorario può essere completato con prestazioni accessorie ai sensi dell’articolo 5.
+
+Art. 5
 
 Prestazioni accessorie
 
@@ -217,12 +217,12 @@ Prestazioni alla previdenza professionale
 1 Per quanto concerne la previdenza professionale, viene assicurato secondo il pri-
 
 mato delle prestazioni l’importo limite superiore di cui all’articolo 8 capoverso 1
-della legge federale del 25 giugno 198212 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, moltiplicato per 2,5.
+della legge federale del 25 giugno 198213 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, moltiplicato per 2,5.
 2 Il datore di lavoro non si assume di regola prestazioni d’entrata o prestazioni sup-
 
 plementari di riscatto per la previdenza professionale. Se in singoli casi l’assunzione
 di prestazioni è necessaria, esso vi partecipa al massimo per la metà.
-3 L’articolo 7 della legge federale del 17 dicembre 199313 sul libero passaggio è in
+3 L’articolo 7 della legge federale del 17 dicembre 199314 sul libero passaggio è in
 
 ogni caso applicabile.
 Art. 10
@@ -268,8 +268,8 @@ valuta se è necessaria l’approvazione da parte del Consiglio federale.
 dedicato all’attività principale e a quella accessoria supera di almeno il 10 per cento
 il tempo pieno. L’organo direttivo superiore può emanare disposizioni restrittive.
 
-12
 13
+14
 
 4
 
@@ -326,9 +326,9 @@ colo 15 capoverso 6 sono equiparate alle funzioni inserite nelle classi di stipe
 superiori dei quadri:
 a.
 
-14
+15
 
-indennità di residenza ai sensi dell’articolo 43 dell’O del 3 luglio 200114 sul
+indennità di residenza ai sensi dell’articolo 43 dell’O del 3 luglio 200115 sul
 personale federale (OPers);
 RS 172.220.111.3
 
