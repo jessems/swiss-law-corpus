@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/50148/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/50150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Der Zeitpunkt der Eröffnung der Sessionen wird jeweils durch das Ratssekretaria
 2) BR 110.100
 3) BR 170.100
 
-01.08.2012
+01.12.2012
 
 1
 
@@ -104,7 +104,7 @@ das Los.
 
 2
 
-01.08.2012
+01.12.2012
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -152,7 +152,7 @@ Art. 10
 Die Stimmenzählenden führen die Präsenzlisten und zählen bei Abstim- Stimmenzählende
 mungen die Stimmen in dem ihnen zugewiesenen Sektor.
 
-01.08.2012
+01.12.2012
 
 3
 
@@ -212,7 +212,7 @@ o) die Kreditfreigabe an die Kommissionen für ausserordentliche Aufwendungen;
 
 4
 
-01.08.2012
+01.12.2012
 
 Geschäftsordnung des Grossen Rates (GGO)
 p)
@@ -275,7 +275,7 @@ Die Abstimmung erfolgt offen. Bei Stimmengleichheit gibt die Präsidentin oder d
 nungen im Zusammenhang mit dem Erlass des GOG, Art 2, Ziff. 1, AGS 2007,
 KA 1043; am 1. Januar 2008 in Kraft getreten.
 2) BR 170.100
-01.08.2012
+01.12.2012
 
 5
 
@@ -336,7 +336,7 @@ Art. 18
 Die Kommissionspräsidentin oder der Kommissionspräsident erstattet im
 Grossen Rat Bericht, sofern die Kommission nichts anderes beschliesst.
 
-01.08.2012
+01.12.2012
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -388,7 +388,7 @@ Regierung auf die Erfüllung der gesetzten Ziele und die Wirksamkeit der
 Massnahmen und ist zuständig für die Berichterstattung und die Beantragung von Korrekturmassnahmen.
 1
 
-01.08.2012
+01.12.2012
 
 7
 
@@ -419,42 +419,45 @@ Grossen Rat gerichtete Aufsichtsbeschwerden gegen die Regierung.
 Die Geschäftsprüfungskommission als Finanzprüfungsinstanz:
 a) überwacht den gesamten Finanzhaushalt und befasst sich mit seiner
 längerfristigen Entwicklung;
-b) 3)prüft das Budget, die Nachtragskreditgesuche und den Geschäftsbericht;
+b) 3)prüft das Budget, die Nachtragskreditgesuche und den Jahresbericht;
 c) prüft im Rahmen der Oberaufsicht die Geschäftsberichte/Jahresrechnungen von selbständigen öffentlich-rechtlichen Anstalten und von
 anderen Institutionen, an welche der Kanton erhebliche Beiträge leistet;
 d) erstattet einen Mitbericht zum Finanzplan;
-e) entscheidet über hängige Nachtragskreditgesuche, soweit sie diese
-nicht dem Grossen Rat zur Beschlussfassung vorlegen will.
+e) ... 4)
 4
 Die Geschäftsprüfungskommission kann weiter:
-a) … 4)
+a) … 5)
 b) von anderen Kommissionen vorzuberatende Vorlagen und Geschäfte
 mit finanziellen Auswirkungen prüfen und dem Grossen Rat
 ebenfalls Antrag stellen.
 Der Grosse Rat kann der Geschäftsprüfungskommission weitere Aufgaben
 überweisen.
-5
-Verfügungen und Entscheide der Regierung, der Departemente und der
-Dienststellen können durch die Geschäftsprüfungskommission weder
-aufgehoben noch abgeändert werden.
 1) Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP
 
 2006/2007, 459; am 1. Mai 2007 in Kraft getreten.
 2) BR 170.100
-3) Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP
+3) Fassung gemäss VO über die Anpassung von grossrätlichen Verordnungen im
 
-2006/2007, 459; am 1. Mai 2007 in Kraft getreten.
-4) Aufgehoben gemäss GRP 2005/2006, 1299; B vom 7. März 2006; 1200; am 1.
-
+Zusammenhang mit der Einführung von HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+4) Aufgehoben gemäss VO über die Anpassung von grossrätlichen Verordnungen
+im Zusammenhang mit der Einführung von HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+5) Aufgehoben gemäss GRP 2005/2006, 1299; B vom 7. März 2006; 1200; am 1.
 Januar 2007 in Kraft getreten.
 
 8
 
-01.08.2012
+01.12.2012
 
 Geschäftsordnung des Grossen Rates (GGO)
 
 170.140
+
+Verfügungen und Entscheide der Regierung, der Departemente und der
+Dienststellen können durch die Geschäftsprüfungskommission weder
+aufgehoben noch abgeändert werden.
+5
 
 Art. 23
 2. PrüfungsDie Geschäftsprüfungskommission:
@@ -490,24 +493,21 @@ Sicherheit
 Aufgaben und
 vor. Sie besteht aus 11 Mitgliedern.
 Zuständigkeiten
-2
-Sie berät zuhanden des Grossen Rates insbesondere folgende Angelegenheiten vor:
-a) Begnadigungsgesuche;
-b) Erwahrung der Regierungsratswahlen;
 
 1) Fassung gemäss GRP 2007/2008, 118; B vom 29. Mai 2007, 209; am 1. Januar
 
 2008 in Kraft getreten.
-01.08.2012
+01.12.2012
 
 9
 
 170.140
 
 Geschäftsordnung des Grossen Rates (GGO)
-c)
-
-Beschwerden an den Grossen Rat im Sinne von Artikel 52 Grossratsgesetz 1);
+Sie berät zuhanden des Grossen Rates insbesondere folgende Angelegenheiten vor:
+a) Begnadigungsgesuche;
+b) Erwahrung der Regierungsratswahlen;
+c) Beschwerden an den Grossen Rat im Sinne von Artikel 52 Grossratsgesetz 1);
 d) Justizaufsichtsbeschwerden im Sinne von Artikel 56 Grossratsgesetz;
 e) weitere ihr zugewiesene Geschäfte aus ihrem Sachbereich.
 3
@@ -521,6 +521,7 @@ Sie entscheidet Beschwerden gegen die Regierungsratswahlen.
 Sie bereitet die Wahlen in das Kantons- und das Verwaltungsgericht
 sowie in die Schlichtungsbehörde für Gleichstellungssachen im Sinne des
 Gerichtsorganisationsgesetzes 3) vor.
+2
 
 2. Berichterstattung und
 Protokolle
@@ -546,9 +547,6 @@ Standespräsident und die Standesvizepräsidentin oder der Standesvizepräsident
 3
 Die Standespräsidentin oder der Standespräsident leitet die Sitzungen, zu
 denen auch die Protokollführenden beigezogen werden.
-4
-Der Redaktionskommission obliegen:
-a) die Prüfung der Beschluss- und Wortlautprotokolle über die Sitzungen des Grossen Rates und der endgültige Entscheid über Änderungsanträge im Sinne von Artikel 35 und 36;
 1) BR 170.100
 2) Fassung gemäss VO über die Aufhebung und Anpassung von grossrätlichen
 
@@ -558,17 +556,20 @@ KA 4820; am 1. Januar 2011 in Kraft getreten
 
 10
 
-01.08.2012
+01.12.2012
 
 Geschäftsordnung des Grossen Rates (GGO)
 
 170.140
 
+Der Redaktionskommission obliegen:
+a) die Prüfung der Beschluss- und Wortlautprotokolle über die Sitzungen des Grossen Rates und der endgültige Entscheid über Änderungsanträge im Sinne von Artikel 35 und 36;
 b) die redaktionelle Bereinigung der Protokolle, Beschlüsse und Erlasse;
 c) die Genehmigung der Protokolle;
 d) die Genehmigung der Erläuterung an das Volk.
 5
 Die Redaktionskommission kann zur Abklärung umstrittener Sachverhalte Rats- und Regierungsmitglieder sowie die zuständigen Departementsmitarbeitenden zu ihren Sitzungen einladen.
+4
 
 C.
 
@@ -598,20 +599,23 @@ a) Vorbereitung der Sessionen;
 b) 1)Führung des Sekretariates der Leitungsorgane und der Kommissionen;
 c) Protokollführung im Grossen Rat;
 d) Ausfertigung der Beschlüsse des Grossen Rates;
-e) Information der Öffentlichkeit im Auftrag des Grossen Rates.
-
 1) Fassung gemäss GRP 2007/2008, 118; B vom 29. Mai 2007, 209; am 1. Januar
 
 2008 in Kraft getreten.
-01.08.2012
+01.12.2012
 
 11
 
 170.140
 
 Geschäftsordnung des Grossen Rates (GGO)
-2 1)
-Als Abteilung der Standeskanzlei ist das Ratssekretariat fachlich den
+e)
+2
+
+Information der Öffentlichkeit im Auftrag des Grossen Rates.
+
+1)Als Abteilung der Standeskanzlei ist das Ratssekretariat fachlich den
+
 Organen des Grossen Rates unterstellt.
 3 2)
 Die Präsidentenkonferenz stellt die Leiterin oder den Leiter des
@@ -660,7 +664,7 @@ nuar 2008 in Kraft getreten.
 
 12
 
-01.08.2012
+01.12.2012
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -717,7 +721,7 @@ Die Standespräsidentin oder der Standespräsident und die Standesvizepräsident
 2) Aufgehoben gemäss GRB vom 18. April 2012; B vom 27. Februar 2012, 15;
 
 GRP 2011/2012, 1123; am 1. August 2012 in Kraft getreten.
-01.08.2012
+01.12.2012
 
 13
 
@@ -773,7 +777,7 @@ eine Kilometerentschädigung nach den für das kantonale Personal geltenden Best
 Die Präsidentenkonferenz kann Kommissionspräsidenten oder allenfalls
 auch andern Kommissionsmitgliedern bei besonders starker Inanspruchnahme ausnahmsweise eine zusätzliche Entschädigung zusprechen.
 
-01.08.2012
+01.12.2012
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -818,7 +822,7 @@ auch jene Mitglieder des Rates, die keiner Fraktion angehören.
 
 ferenz an den Grossen Rat vom 22. September 2008; am 1. November 2008 in
 Kraft getreten.
-01.08.2012
+01.12.2012
 
 15
 
@@ -881,7 +885,7 @@ nicht, so kann diese oder dieser die Tribüne räumen lassen.
 Den Vertreterinnen oder Vertretern der Medien wird ein besonderer Platz
 angewiesen. Das Betreten des Saales ist ohne Bewilligung der Vorsitzenden oder des Vorsitzenden nicht zulässig.
 
-01.08.2012
+01.12.2012
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -925,7 +929,7 @@ oder der Präsident dem Rat die Frage vorzulegen, ob eine zweite Lesung
 zu erfolgen habe. Eine zweite Lesung kann auf Antrag auch bei Verordnungen beschlossen werden. Bei wichtigen Vorlagen prüft die Vorberatungskommission von Amtes wegen die Frage einer zweiten Lesung und
 stellt Antrag an den Grossen Rat.
 
-01.08.2012
+01.12.2012
 
 17
 
@@ -986,7 +990,7 @@ kommen, so kann ihr die Präsidentin oder der Präsident das Wort entziehen.
 Erhebt die Rednerin oder der Redner Einspruch gegen den Entzug des
 Wortes, so entscheidet der Rat. Bei fortgesetztem ungebührlichem Beneh1
 
-01.08.2012
+01.12.2012
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -1033,7 +1037,7 @@ Art. 60
 Unterabänderungsanträge sind vor den Abänderungsanträgen und diese Mehrere Anträge
 vor den Hauptanträgen zur Abstimmung zu bringen.
 
-01.08.2012
+01.12.2012
 
 19
 
@@ -1100,7 +1104,7 @@ und geheim.
 
 20
 
-01.08.2012
+01.12.2012
 
 170.140
 
@@ -1165,7 +1169,7 @@ GRP 2011/2012, 1123; am 1. August 2012 in Kraft getreten.
 4) Einfügung gemäss GRB vom 18. April 2012; B vom 27. Februar 2012, 15; GRP
 
 2011/2012, 1123; am 1. August 2012 in Kraft getreten.
-01.08.2012
+01.12.2012
 
 21
 
@@ -1233,7 +1237,7 @@ Session nach Einreichung schriftlichen Bericht und Antrag zum Auftrag.
 Die Regierung kann beantragen, einen Auftrag ganz oder teilweise zu
 überweisen, abzuändern, abzuschreiben oder abzulehnen.
 
-01.08.2012
+01.12.2012
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -1287,7 +1291,7 @@ Stellungnahme von höchstens vier Minuten erläutert werden.
 Eine Diskussion findet nur statt, wenn sie vom Rat beschlossen wird.
 Sinngemäss gelten diesfalls die allgemeinen Regeln über die Beschränkung der Redezeit.
 
-01.08.2012
+01.12.2012
 
 23
 
@@ -1355,7 +1359,7 @@ Die Standespräsidentin oder der Standespräsident stellt nach der Beratung durc
 
 24
 
-01.08.2012
+01.12.2012
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -1407,7 +1411,7 @@ Die Wahl erfolgt nach dem Grundsatz des absoluten Mehrs.
 Wird im ersten Wahlgang das absolute Mehr von keiner kandidierenden
 Person oder von weniger Kandidierenden erreicht, als zu wählen sind, fin1) BR 110.100
 
-01.08.2012
+01.12.2012
 
 25
 
@@ -1471,7 +1475,7 @@ schwören zu Gott, alle Pflichten Ihres Amtes nach bestem Wissen und Gewissen zu
 
 26
 
-01.08.2012
+01.12.2012
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -1515,6 +1519,6 @@ Rat (Grossratsgesetz) in Kraft.
 3) AGS 1994, 3205
 4) KA 2000, 658 und AGS 2003, 1490
 
-01.08.2012
+01.12.2012
 
 27
