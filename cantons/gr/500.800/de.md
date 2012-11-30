@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.800"
 title: "Gesetz über die Suchthilfe im Kanton Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45668/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/45670/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8524"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ h) Die Bevölkerung vor schädlichen Folgen der Sucht zu bewahren.
 1) B vom 19. März 1996, 242; GRP 1996/97, 208 (1. Lesung) und GRP 1996/97,
 
 520 (2. Lesung)
-1.01.2007
+01.12.2012
 
 1
 
@@ -104,7 +104,7 @@ den Kinderbetreuung im Kanton Graubünden, BR 548.300
 
 2
 
-1.01.2007
+01.12.2012
 
 Suchthilfegesetz
 
@@ -156,7 +156,7 @@ Die Gemeinden übernehmen in ihrer Gesamtheit 50 Prozent der anre- Kosten
 chenbaren Kauf-, Bau- und Betriebskosten bzw. des anrechenbaren Auf- 1. Gemeinden
 wandes von Angeboten der Überlebenshilfe. Ihr Kostenanteil ist nach
 
-1.01.2007
+01.12.2012
 
 3
 
@@ -185,6 +185,10 @@ Bewilligungspflicht
 Bewilligungsvoraussetzungen,
 -entzug
 
+Beitragsgrundsätze
+
+Bewilligungspflicht von Suchthilfeeinrichtungen
+
 Art. 17
 Die Errichtung und der Betrieb von stationären und ambulanten Suchthilfeeinrichtungen bedürfen einer Bewilligung des zuständigen Departementes. Die Bewilligung ist zu befristen.
 Art. 18
@@ -199,35 +203,41 @@ Die Bewilligung wird entzogen, wenn die Voraussetzungen nicht mehr
 vollumfänglich erfüllt sind.
 
 6.
-Beitragsgrundsätze
-
-4
-
-Bewilligungspflicht von Suchthilfeeinrichtungen
 
 Verfahren und Vollzug
 
-Art. 19
+Art.
+
+19
+
 1
-Beiträge werden nur im Rahmen der im kantonalen Voranschlag bewilligten Kredite ausgerichtet.
-2
+
+1)Beiträge werden nur im Rahmen der im kantonalen Budget bewilligten
+
+Kredite ausgerichtet.
 Die Regierung legt die anrechenbaren Aufwendungen und Erträge und,
 soweit erforderlich, den Beitragssatz fest.
 3
 Die Beiträge können an Bedingungen geknüpft und mit Auflagen verbunden werden.
-4
-Die Ausrichtung von Betriebs- und Defizitbeiträgen an Institutionen und
-Einrichtungen im Kanton setzt die vorgängige Genehmigung der jeweiligen Budgets durch den Kanton voraus.
+2
 
-1.01.2007
+1) Fassung gemäss Anhang zum Gesetz über den Finanzhaushalt des Kantons
+
+Graubünden, BR 710.100; am 1. Dezember 2012 in Kraft getreten.
+
+4
+
+01.12.2012
 
 Suchthilfegesetz
 
-5
-
 500.800
 
+Die Ausrichtung von Betriebs- und Defizitbeiträgen an Institutionen und
+Einrichtungen im Kanton setzt die vorgängige Genehmigung der jeweiligen Budgets durch den Kanton voraus.
+5
 Die Regierung kann diesen Einrichtungen Leistungsaufträge erteilen.
+4
 
 Art. 20
 1
@@ -270,22 +280,25 @@ und gesundheitsschädliche Beeinträchtigungen, besorgen das
 Friedhof- und Bestattungswesen und sorgen für die häusliche
 Pflege und Betreuung, die Mütterberatung, die Säuglingspflege,
 den schulärztlichen und den schulzahnärztlichen Dienst ...
-Art. 25
-Im Zeitpunkt des Inkrafttretens des Gesetzes bestehende Suchthilfeein- Übergangsberichtungen haben innerhalb eines Jahres die Bewilligungsvoraussetzungen stimmungen
-gemäss Artikel 18 zu erfüllen.
 
 1) Aufgehoben
 
 gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 (VRG), AGS 2006, KA 3317, am 1. Januar 2007 in Kraft getreten.
 2) BR 500.000
-1.01.2007
+01.12.2012
 
 5
 
 500.800
 
 Suchthilfegesetz
+
+Übergangsbestimmungen
+
+Art. 25
+Im Zeitpunkt des Inkrafttretens des Gesetzes bestehende Suchthilfeeinrichtungen haben innerhalb eines Jahres die Bewilligungsvoraussetzungen
+gemäss Artikel 18 zu erfüllen.
 
 Inkrafttreten
 
@@ -300,4 +313,4 @@ in Kraft
 
 6
 
-1.01.2007
+01.12.2012
