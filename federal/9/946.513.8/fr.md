@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20120101-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ selon des prescriptions techniques étrangères
 et la surveillance du marché de ceux-ci
 (Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères, OPPEtr)
-du 19 mai 2010 (Etat le 1er janvier 2012)
+du 19 mai 2010 (Etat le 1er décembre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995
@@ -80,11 +80,10 @@ la réduction des risques liés aux produits chimiques, ORRChim2),
 les peintures et les vernis, les mastics, les textiles, les matières plastiques et les caoutchoucs contenant des paraffines chlorées à chaînes
 courtes interdites conformément à l’annexe 1.2 ORRChim,
 les substances et les préparations dangereuses dont l’étiquette ne fait
-pas mention du fabricant conformément à l’art. 39, al. 1, let. b, de
-l’ordonnance du 18 mai 2005 sur les produits chimiques (OChim)4, et
-les substances et les préparations visées à l’art. 52 OChim dont la fiche
-de données de sécurité ne contient pas toutes les indications définies à
-l’art. 53, al. 1quater, OChim,
+pas mention du fabricant conformément à l’art. 39, let. b, de l’ordonnance du 18 mai 2005 sur les produits chimiques (OChim)4, de même
+que les substances et les préparations visées à l’art. 52 OChim dont la
+fiche de données de sécurité n’est pas conforme à l’art. 53, al. 2,
+OChim,
 les substances stables dans l’air ainsi que les préparations et les produits
 contenant de telles substances qui ne satisfont pas aux exigences énoncées aux annexes 1.5, 2.3, 2.9, 2.10, 2.11 et 2.12 ORRChim,
 le bois et les matériaux en bois qui ne satisfont pas aux exigences énoncées aux annexes 2.4, ch. 1, et 2.17 ORRChim,
@@ -131,8 +130,8 @@ destinés à être fumés dont l’emballage ne comporte pas les illustrations
 complétant les mises en garde, comme le prévoit l’art. 12, al. 5, de
 
 RS 814.81
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5821).
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 7 nov. 2012, en vigueur depuis le
+1er déc. 2012 (RO 2012 6103).
 RS 813.11
 RS 817.022.110
 RS 680.11
@@ -147,7 +146,7 @@ des prescriptions étrangères
 l’ordonnance du 27 octobre 2004 sur le tabac9, en relation avec
 l’ordonnance du DFI du 10 décembre 2007 concernant les mises en
 garde combinées sur les produits du tabac10,
-5. ...11
+5. …11
 6. les œufs de consommation en coquille, les œufs au plat, les œufs cuits
 ainsi que les œufs cuits écalés (contenus dans des préparations gastronomiques) provenant d’élevages en batteries non admis en Suisse, qui
 ne sont pas assortis d’une déclaration conforme aux art. 2, 4 et 5 de
@@ -250,6 +249,7 @@ alimentées par le secteur
 19
 20
 21
+
 22
 23
 24
@@ -260,7 +260,9 @@ RS 742.101
 RS 742.141.1
 RS 742.141.11
 RS 734.0
-RS 734.42
+[RO 1995 1024, 1997 1008 annexe ch. 5 1016 annexe 5, 1998 54 annexe ch. 6,
+2000 741 art. 10 ch. 1 762 ch. II 5, 2009 6243 annexe 3 ch. 6. RO 2011 6233 annexe 2
+ch. I]
 RS 814.318.142.1
 RS 941.31
 RS 730.01
@@ -744,10 +746,10 @@ Annexe
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...39
+…39
 
 39
 
 12
 
-Les modifications peuvent être consultées au RO 2010 2631.
+Les mod. peuvent être consultées au RO 2010 2631.
