@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 title: "Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20120101-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 331
 
 (VOSTRA-Verordnung)
-vom 29. September 2006 (Stand am 1. Januar 2012)
+vom 29. September 2006 (Stand am 1. Dezember 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 367 Absätze 3 und 6 des Strafgesetzbuches1 (StGB)
@@ -840,27 +840,23 @@ für die Risikobeurteilung von Personen,
 bei denen Anhaltspunkte bestehen, dass
 sie eine Gefahr für schützenswerte
 Personen im Sinne von Artikel 22
-Absatz 1 BWIS darstellen könnten.
+Absatz 1 BWIS darstellen könnten;
 
-1bis Die kantonale Behörde nach Artikel 316 Absatz 1bis des Zivilgesetzbuches24
+j.24 die Eidgenössische Revisionsaufsichtsbehörde:
+
+für die Erteilung oder den Entzug von
+Zulassungen von Revisoren und Revisionsexperten sowie die Verhängung von
+Massnahmen gegenüber natürlichen
+Personen, die für staatlich beaufsichtigte
+Revisionsunternehmen tätig sind.
+
+1bis Die kantonale Behörde nach Artikel 316 Absatz 1bis des Zivilgesetzbuches25
 
 kann zur Prüfung der Eignung künftiger Adoptiveltern nach Artikel 5 Absatz 6 der
-Adoptionsverordnung vom 29. Juni 201125 Daten über Urteile und hängige Strafverfahren als Auszug aus VOSTRA einholen.26
+Adoptionsverordnung vom 29. Juni 201126 Daten über Urteile und hängige Strafverfahren als Auszug aus VOSTRA einholen.27
 2 Die Behörden reichen dazu ein schriftliches Gesuch beim BJ oder bei der kanto-
 
 nalen Koordinationsstelle ein.
-Art. 23
-
-Auszüge für ausländische Behörden
-
-1 Das BJ gibt den ausländischen Behörden auf deren Ersuchen Registerauszüge ab,
-
-sofern ein internationales Übereinkommen, ein Staatsvertrag oder ein formelles
-Gesetz dies vorsieht oder der ersuchende Staat Gegenrecht hält.
-2 Das
-
-EJPD kann Weisungen über die Abgabe von Auszügen an ausländische
-Behörden erlassen.27
 
 22
 23
@@ -874,18 +870,30 @@ Behörden erlassen.27
 SR 120
 Aufgehoben durch Ziff. I der V vom 14. Dez. 2007, mit Wirkung seit 15. Febr. 2008
 (AS 2008 51).
+Eingefügt durch Ziff. II der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
 SR 210
 SR 211.221.36
 Eingefügt durch Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft
 seit 1. Jan. 2012 (AS 2011 3637).
-Fassung gemäss Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft
-seit 1. Jan. 2012 (AS 2011 3637).
 
 VOSTRA-Verordnung
 
-Art. 24
+Art. 23
 
 331
+
+Auszüge für ausländische Behörden
+
+1 Das BJ gibt den ausländischen Behörden auf deren Ersuchen Registerauszüge ab,
+
+sofern ein internationales Übereinkommen, ein Staatsvertrag oder ein formelles
+Gesetz dies vorsieht oder der ersuchende Staat Gegenrecht hält.
+2 Das
+
+EJPD kann Weisungen über die Abgabe von Auszügen an ausländische
+Behörden erlassen.28
+Art. 24
 
 Auszüge für Privatpersonen
 
@@ -921,6 +929,9 @@ Adresse (Ziff. 1.10).
 
 erscheint, so werden folgende Daten aus dem Datensatz über Urteile (Anhang 1
 Ziff. 4) und oder dem Datensatz über nachträgliche Entscheide und Vollzugsentscheide (Anhang 1 Ziff. 5) aufgeführt:
+
+28
+
 1.
 
 Urteils-, Eröffnungs- und Rechtskraftdatum sowie verurteilende Behörde
@@ -957,6 +968,15 @@ der Strafe (Ziff. 4.13);
 
 Bussenbetrag, -währung, Ersatzfreiheitsstrafe (Ziff. 4.14);
 
+Fassung gemäss Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft
+seit 1. Jan. 2012 (AS 2011 3637).
+
+13
+
+331
+
+Strafregister
+
 9.
 
 Dauer der Probezeit (Ziff. 4.15);
@@ -968,13 +988,6 @@ selbständig auszuüben) (Ziff. 4.17);
 12. Angabe, ob Weisung oder Bewährungshilfe (Ziff. 4.19);
 13. Nebenstrafen (Ziff. 4.20);
 14. Entscheiddatum (Ziff. 5.2);
-
-13
-
-331
-
-Strafregister
-
 15. Entscheidbehörde (Ziff. 5.3);
 16. Entscheidtyp (Ziff. 5.4);
 17. Entlassungsdatum (Ziff. 5.5);
@@ -998,21 +1011,12 @@ Art. 26
 
 ein Eintrag besteht. Gegebenenfalls kann sie den vollständigen sie betreffenden
 Eintrag einsehen; vorbehalten bleiben die Einschränkungen des Auskunftsrechts
-nach Artikel 9 des Bundesgesetzes vom 19. Juni 199228 über den Datenschutz
+nach Artikel 9 des Bundesgesetzes vom 19. Juni 199229 über den Datenschutz
 (DSG).
 2 Wer sein Auskunftsrecht geltend machen will, hat sich über seine Identität auszu-
 
 weisen und ein schriftliches Gesuch einzureichen.
-3 Die Auskunft wird mündlich am Schalter erteilt. Es wird kein direkter Einblick via
-
-den Computerbildschirm oder in einzelne Programmteile von VOSTRA gewährt. Ist
-die betreffende Person verzeichnet, so kann sie am Schalter einen Vollauszug mit
-allen Einträgen einsehen. Dieses Schriftstück darf nicht ausgehändigt werden.
-4 Stellt die betroffene Person fest, dass der Vollauszug unrichtige Daten enthält, so
-
-kann sie ihre Ansprüche nach Artikel 25 DSG geltend machen.
-
-28
+29
 
 14
 
@@ -1021,6 +1025,15 @@ SR 235.1
 VOSTRA-Verordnung
 
 331
+
+3 Die Auskunft wird mündlich am Schalter erteilt. Es wird kein direkter Einblick via
+
+den Computerbildschirm oder in einzelne Programmteile von VOSTRA gewährt. Ist
+die betreffende Person verzeichnet, so kann sie am Schalter einen Vollauszug mit
+allen Einträgen einsehen. Dieses Schriftstück darf nicht ausgehändigt werden.
+4 Stellt die betroffene Person fest, dass der Vollauszug unrichtige Daten enthält, so
+
+kann sie ihre Ansprüche nach Artikel 25 DSG geltend machen.
 
 8. Abschnitt: Datensicherheit und technische Anforderungen
 Art. 27
@@ -1031,11 +1044,11 @@ Datensicherheit
 
 a.
 
-die Bundesinformatikverordnung vom 26. September 200329;
+die Bundesinformatikverordnung vom 26. September 200330;
 
 b.
 
-die Verordnung vom 14. Juni 199330 zum Bundesgesetz über den Datenschutz.
+die Verordnung vom 14. Juni 199331 zum Bundesgesetz über den Datenschutz.
 
 2 Die angeschlossenen Behörden treffen in ihrem Bereich die daraus resultierenden
 
@@ -1071,21 +1084,12 @@ eine Gebühr von 20 Franken.
 
 Auszug eine Gebühr von 20 Franken erhoben.
 3 Entrichtete Gebühren werden nicht zurückerstattet.
-4 In der Gebühr sind die Auslagen eingeschlossen, namentlich die Kosten für bei-
 
-gezogene Dritte, die Leistungen im Zahlungsverkehr, beim Inkasso sowie im
-Bereich der Übermittlung, der Kommunikation und der Abwicklung des Bestellwesens erbringen.
-5 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
-
-8. September 200431.
-
-29
 30
 31
 
 SR 172.010.58
 SR 235.11
-SR 172.041.1
 
 15
 
@@ -1093,6 +1097,13 @@ SR 172.041.1
 
 Strafregister
 
+4 In der Gebühr sind die Auslagen eingeschlossen, namentlich die Kosten für bei-
+
+gezogene Dritte, die Leistungen im Zahlungsverkehr, beim Inkasso sowie im
+Bereich der Übermittlung, der Kommunikation und der Abwicklung des Bestellwesens erbringen.
+5 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
+
+8. September 200432.
 Art. 31
 
 Aufteilung der Kosten zwischen Bund und Kantonen
@@ -1113,7 +1124,7 @@ Art. 32
 Anwendbares Recht
 
 Die Bearbeitung von Personendaten aus VOSTRA zu Zwecken der Forschung,
-Planung und Statistik richtet sich nach Artikel 22 DSG32.
+Planung und Statistik richtet sich nach Artikel 22 DSG33.
 Art. 33
 
 Datenbekanntgabe
@@ -1130,19 +1141,20 @@ Art. 34
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 199933 über das automatisierte Strafregister wird
+Die Verordnung vom 1. Dezember 199934 über das automatisierte Strafregister wird
 aufgehoben.
 Art. 35
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
-
 32
 33
+34
 
 16
 
+SR 172.041.1
 SR 235.1
 [AS 1999 3509, 2000 2964, 2003 5267 Anhang Ziff. 1, 2004 4813 Anhang Ziff. 9,
 2006 939]
@@ -1457,7 +1469,7 @@ Ersuchte ausländische Behörde
 
 Strafregister
 
-Anhang 234
+Anhang 235
 (Art. 8 Abs. 3 und 10 Abs. 2)
 
 Berechtigung zur Bearbeitung von Strafregisterdaten durch Bundesbehörden
@@ -1467,139 +1479,13 @@ M = Meldung ohne Abfrage
 Datenfeldname
 
 mit direktem Zugriff (online)
-Bundesamt für
-Justiz
 
 auf schriftlichem Weg
-Militärjustiz
 
-Personel- Für
-Nachrichles der
-Personen- tendienst
-Armee
-sicherheits- des
-(J1)
-prüfungen Bundes
-zuständige
-Prüfbehörden des
-Bundes
-
-Bundes- Bundes- Bundesamt
-amt für
-amt für
-Migration für
-Migration
-Migration
-AsylbeBürgerreich
-Auslän- recht
-derbereich
-
-Vollzugs- VerwalBundesstelle
-tungsbehör- amt
-für den
-den des
-für
-Zivildienst Bundes,
+Bundes- Strafjus- Bundes- Militäramt für tizbehör- amt für justiz
 Justiz
-die
-RechtsStrafenthilfe
-scheide
-fällen
-
-Bundessicherheitsdienst
-(BSD)
-
-Begnadi- Amnesgungsbe- tiebehörden
-hörde
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-Strafjus- Bundestizbehör- amt für
 den
 Polizei
-
 Strafregister
 
 1. Datensatz über Personen
@@ -1610,21 +1496,144 @@ Datensatzes
 über Personen
 (fortlaufende
 Systemnummer)
+E
+E
 Nachname,
-E
-E
 Geburtsname,
 Vorname
 Ehemalige
 E
 A
 Namen
-34
+35
 
 20
 
+Personel- Für
+les der
+PersonenArmee
+sicher(J1)
+heitsprüfungen
+zuständige
+Prüfbehörden des
+Bundes
+
+Nachrich- Bundes- Bundestendienst amt für
+amt
+des
+Migration für
+Bundes
+MigratiAsylbe- on
+reich
+Ausländerbereich
+
+Bundes- Vollzugs- Verwalamt für
+stelle
+tungsbeMigration für den
+hörden des
+Zivildienst Bundes,
+Bürgerdie
+recht
+Strafentscheide
+fällen
+
+Bundesamt
+für
+Justiz
+Rechtshilfe
+
+Bundessicher- Begnadi- Amnesheitsdienst
+gungsbe- tiebe(BSD) und
+hörden hörde
+Eidgenössische Revisionsaufsichtsbehörde
+(RAB)
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
 Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (AS 2009 6937). Bereinigt gemäss Anhang 3 Ziff. 3 der
-V vom 4. März 2011 über die Personensicherheitsprüfungen, in Kraft seit 1. April 2011 (AS 2011 1031).
+V vom 4. März 2011 über die Personensicherheitsprüfungen (AS 2011 1031) und Ziff. II der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
 
 VOSTRA-Verordnung
 
@@ -1633,249 +1642,26 @@ Datenfeldname
 331
 
 mit direktem Zugriff (online)
-Bundesamt für
-Justiz
 
 auf schriftlichem Weg
 
-Strafjus- Bundestizbehör- amt für
+Bundes- Strafjus- Bundes- Militäramt für tizbehör- amt für justiz
+Justiz
 den
 Polizei
-
-Militärjustiz
-
-NachrichPersonel- Für
-les der
-Personen- tendienst
-Armee
-sicherheits- des
-(J1)
-prüfungen Bundes
-zuständige
-Prüfbehörden des
-Bundes
-
-Bundes- Bundes- Bundesamt für
-amt
-amt für
-Migration für
-Migration
-Migration
-AsylbeBürgerreich
-Auslän- recht
-derbereich
-
-Vollzugs- VerwalBundesstelle
-tungsbehör- amt
-für den
-den des
-für
-Justiz
-Zivildienst Bundes,
-die
-RechtsStrafenthilfe
-scheide
-fällen
-
-Bundessicherheitsdienst
-(BSD)
-
-Begnadi- Amnesgungsbe- tiebehörden
-hörde
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-E
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-–
-–
-
-E
-E
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-–
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
 Strafregister
 
 Geburtsdatum, E
 -ort, -land
 Geschlecht
 E
-E
 Heimatort,
+E
 Staatsangehörigkeit
 Eltern
 E
-Zivilstand,
 E
+Zivilstand,
 Ehepartner oder
 Ehepartnerin
 Adresse,
@@ -1892,6 +1678,225 @@ von Personen)
 
 21
 
+Personel- Für
+les der
+PersonenArmee
+sicher(J1)
+heitsprüfungen
+zuständige
+Prüfbehörden des
+Bundes
+
+Nachrich- Bundes- Bundestendienst amt für
+amt
+des
+Migration für
+Bundes
+MigratiAsylbe- on
+reich
+Ausländerbereich
+
+Bundes- Vollzugs- Verwalamt für
+stelle
+tungsbeMigration für den
+hörden des
+Zivildienst Bundes,
+Bürgerdie
+recht
+Strafentscheide
+fällen
+
+Bundesamt
+für
+Justiz
+Rechtshilfe
+
+Bundessicher- Begnadi- Amnesgungsbe- tiebeheitsdienst
+(BSD) und
+hörden hörde
+Eidgenössische Revisionsaufsichtsbehörde
+(RAB)
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
 331
 
 Strafregister
@@ -1899,55 +1904,60 @@ Strafregister
 Datenfeldname
 
 mit direktem Zugriff (online)
-Bundesamt für
-Justiz
 
 auf schriftlichem Weg
 
-Strafjus- Bundestizbehör- amt für
+Bundes- Strafjus- Bundes- Militäramt für tizbehör- amt für justiz
+Justiz
 den
 Polizei
+Strafregister
 
-Militärjustiz
+Aufenthaltsstatus ausländischer Staatsangehöriger
+Angabe,
+ob Urteil
+Angabe,
+ob hängiges
+Strafverfahren
+Angabe,
+ob pendentes
+Ersuchen an
+ausländisches
+Strafregister
+Datum der
+Ersterfassung
+und der letzten
+Mutation
 
-Personel- Für
-Nachrichles der
-Personen- tendienst
-Armee
-sicherheits- des
-(J1)
-prüfungen Bundes
-zuständige
-Prüfbehörden des
-Bundes
-
-Bundes- Bundes- Bundesamt für
+Nachrich- Bundes- Bundestendienst amt für
 amt
-amt für
+des
 Migration für
-Migration
-Migration
-AsylbeBürgerreich
-Auslän- recht
-derbereich
+Bundes
+MigratiAsylbe- on
+reich
+Ausländerbereich
 
-Vollzugs- VerwalBundesstelle
-tungsbehör- amt
-für den
-den des
-für
+Bundes- Vollzugs- Verwalamt für
+stelle
+tungsbeMigration für den
+hörden des
 Zivildienst Bundes,
-Justiz
-die
-RechtsStrafenthilfe
-scheide
+Bürgerdie
+recht
+Strafentscheide
 fällen
 
-Bundessicherheitsdienst
-(BSD)
+Bundesamt
+für
+Justiz
+Rechtshilfe
 
-Begnadi- Amnesgungsbe- tiebehörden
-hörde
+Bundessicher- Begnadi- Amnesheitsdienst
+gungsbe- tiebe(BSD) und
+hörden hörde
+Eidgenössische Revisionsaufsichtsbehörde
+(RAB)
 
 E
 
@@ -2100,6 +2110,58 @@ A
 A
 
 A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
 
 A
 
@@ -2119,95 +2181,26 @@ Geburtsdatum E
 E
 A
 
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-Strafregister
-
-Aufenthaltsstatus ausländischer Staatsangehöriger
-Angabe,
-ob Urteil
-Angabe,
-ob hängiges
-Strafverfahren
-Angabe,
-ob pendentes
-Ersuchen an
-ausländisches
-Strafregister
-Datum der
-Ersterfassung
-und der letzten
-Mutation
-
 22
+
+Personel- Für
+les der
+PersonenArmee
+sicher(J1)
+heitsprüfungen
+zuständige
+Prüfbehörden des
+Bundes
 
 VOSTRA-Verordnung
 
 Datenfeldname
 
-331
-
 mit direktem Zugriff (online)
-Bundesamt für
+Bundes- Strafjus- Bundes- Militäramt für tizbehör- amt für justiz
 Justiz
-
-Strafjus- Bundestizbehör- amt für
 den
 Polizei
-
-auf schriftlichem Weg
-Militärjustiz
-
 Strafregister
 
 3. Datensatz über hängige Strafverfahren
@@ -2248,44 +2241,39 @@ gen
 
 23
 
-NachrichPersonel- Für
+331
+auf schriftlichem Weg
+Personel- Für
 les der
-Personen- tendienst
-Armee
-sicherheits- des
-(J1)
-prüfungen Bundes
+PersonenArmee
+sicher(J1)
+heitsprüfungen
 zuständige
 Prüfbehörden des
 Bundes
 
-Bundes- Bundes- Bundesamt für
+Nachrich- Bundes- Bundestendienst amt für
 amt
-amt für
+des
 Migration für
-Migration
-Migration
-AsylbeBürgerreich
-Auslän- recht
-derbereich
+Bundes
+MigratiAsylbe- on
+reich
+Ausländerbereich
 
-Vollzugs- VerwalBundesstelle
-tungsbehör- amt
-für den
-den des
-für
-Justiz
+Bundes- Vollzugs- Verwalamt für
+stelle
+tungsbeMigration für den
+hörden des
 Zivildienst Bundes,
-die
-RechtsStrafenthilfe
-scheide
+Bürgerdie
+recht
+Strafentscheide
 fällen
 
-Bundessicherheitsdienst
-(BSD)
-
-Begnadi- Amnesgungsbe- tiebehörden
-hörde
+Bundesamt
+für
+Justiz
 
 A
 
@@ -2406,6 +2394,14 @@ A
 –
 
 –
+
+Rechtshilfe
+
+Bundessicher- Begnadi- Amnesgungsbe- tiebeheitsdienst
+(BSD) und
+hörden hörde
+Eidgenössische Revisionsaufsichtsbehörde
+(RAB)
 
 331
 
@@ -2414,195 +2410,13 @@ Strafregister
 Datenfeldname
 
 mit direktem Zugriff (online)
-Bundesamt für
-Justiz
-
-Strafjus- Bundestizbehör- amt für
-den
-Polizei
 
 auf schriftlichem Weg
-Militärjustiz
 
-Personel- Für
-Nachrichles der
-Personen- tendienst
-Armee
-sicherheits- des
-(J1)
-prüfungen Bundes
-zuständige
-Prüfbehörden des
-Bundes
-
-Bundes- Bundes- Bundesamt für
-amt
-amt für
-Migration für
-Migration
-Migration
-AsylbeBürgerreich
-Auslän- recht
-derbereich
-
-Vollzugs- VerwalBundesstelle
-tungsbehör- amt
-für den
-den des
-für
-Zivildienst Bundes,
+Bundes- Strafjus- Bundes- Militäramt für tizbehör- amt für justiz
 Justiz
-die
-RechtsStrafenthilfe
-scheide
-fällen
-
-Bundessicherheitsdienst
-(BSD)
-
-Begnadi- Amnesgungsbe- tiebehörden
-hörde
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
+den
+Polizei
 Strafregister
 
 4. Datensatz über Urteile
@@ -2639,6 +2453,185 @@ A
 
 24
 
+Personel- Für
+les der
+PersonenArmee
+sicher(J1)
+heitsprüfungen
+zuständige
+Prüfbehörden des
+Bundes
+
+Nachrich- Bundes- Bundestendienst amt für
+amt
+des
+Migration für
+Bundes
+MigratiAsylbe- on
+reich
+Ausländerbereich
+
+Bundes- Vollzugs- Verwalamt für
+stelle
+tungsbeMigration für den
+hörden des
+Zivildienst Bundes,
+Bürgerdie
+recht
+Strafentscheide
+fällen
+
+Bundesamt
+für
+Justiz
+Rechtshilfe
+
+Bundessicher- Begnadi- Amnesheitsdienst
+gungsbe- tiebe(BSD) und
+hörden hörde
+Eidgenössische Revisionsaufsichtsbehörde
+(RAB)
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
 VOSTRA-Verordnung
 
 Datenfeldname
@@ -2646,241 +2639,17 @@ Datenfeldname
 331
 
 mit direktem Zugriff (online)
-Bundesamt für
-Justiz
 
 auf schriftlichem Weg
 
-Strafjus- Bundestizbehör- amt für
+Bundes- Strafjus- Bundes- Militäramt für tizbehör- amt für justiz
+Justiz
 den
 Polizei
-
-Militärjustiz
-
-NachrichPersonel- Für
-les der
-Personen- tendienst
-Armee
-sicherheits- des
-(J1)
-prüfungen Bundes
-zuständige
-Prüfbehörden des
-Bundes
-
-Bundes- Bundes- Bundesamt für
-amt
-amt für
-Migration für
-Migration
-Migration
-AsylbeBürgerreich
-Auslän- recht
-derbereich
-
-Vollzugs- VerwalBundesstelle
-tungsbehör- amt
-für den
-den des
-für
-Justiz
-Zivildienst Bundes,
-die
-RechtsStrafenthilfe
-scheide
-fällen
-
-Bundessicherheitsdienst
-(BSD)
-
-Begnadi- Amnesgungsbe- tiebehörden
-hörde
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
 Strafregister
 
 In Anwesenheit, E
-in contumaciam,
-Strafmandat
+in contumaciam, Strafmandat
 Einsatz-,
 E
 Zusatz-,
@@ -2888,13 +2657,12 @@ Teilzusatzurteil,
 Gesamtstrafe
 Tatbestand und E
 Begehungsform
-AlkoholgeE
-wichtspromille
+E
+Alkoholgewichtspromille
 Begehungsda- E
 tum (Datum
 oder Zeitraum)
-Art und Höhe
-E
+Art und Höhe E
 sowie Vollzugsform der
 Hauptstrafe
 (unbedingt,
@@ -2903,6 +2671,225 @@ bedingt)
 
 25
 
+Personel- Für
+les der
+PersonenArmee
+sicher(J1)
+heitsprüfungen
+zuständige
+Prüfbehörden des
+Bundes
+
+Nachrich- Bundes- Bundestendienst amt für
+amt
+des
+Migration für
+Bundes
+MigratiAsylbe- on
+reich
+Ausländerbereich
+
+Bundes- Vollzugs- Verwalamt für
+stelle
+tungsbeMigration für den
+hörden des
+Zivildienst Bundes,
+Bürgerdie
+recht
+Strafentscheide
+fällen
+
+Bundesamt
+für
+Justiz
+Rechtshilfe
+
+Bundessicher- Begnadi- Amnesgungsbe- tiebeheitsdienst
+(BSD) und
+hörden hörde
+Eidgenössische Revisionsaufsichtsbehörde
+(RAB)
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
 331
 
 Strafregister
@@ -2910,231 +2897,235 @@ Strafregister
 Datenfeldname
 
 mit direktem Zugriff (online)
-Bundesamt für
-Justiz
 
 auf schriftlichem Weg
 
-Strafjus- Bundestizbehör- amt für
+Bundes- Strafjus- Bundes- Militäramt für tizbehör- amt für justiz
+Justiz
 den
 Polizei
-
-Militärjustiz
-
-Personel- Für
-Nachrichles der
-Personen- tendienst
-Armee
-sicherheits- des
-(J1)
-prüfungen Bundes
-zuständige
-Prüfbehörden des
-Bundes
-
-Bundes- Bundes- Bundesamt für
-amt
-amt für
-Migration für
-Migration
-Migration
-AsylbeBürgerreich
-Auslän- recht
-derbereich
-
-Vollzugs- VerwalBundesstelle
-tungsbehör- amt
-für den
-den des
-für
-Zivildienst Bundes,
-Justiz
-die
-RechtsStrafenthilfe
-scheide
-fällen
-
-Bundessicherheitsdienst
-(BSD)
-
-Begnadi- Amnesgungsbe- tiebehörden
-hörde
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
 Strafregister
 
-Bei Geldstrafe: E
+Bei Geldstrafe:
 Anzahl Tagessätze sowie
 Betrag
 und Währung
 des einzelnen
 Tagessatzes
-Bei teilbedingter E
+Bei teilbedingter
 Strafe:
 Gesamthöhe
 sowie Höhe
 des bedingten
 Teils der Strafe
-Bussenbetrag, E
+Bussenbetrag,
 -währung,
 Ersatzfreiheitsstrafe
 Dauer der
-E
 Probezeit
 Art der
-E
 Massnahme
 
 26
+
+Personel- Für
+les der
+PersonenArmee
+sicher(J1)
+heitsprüfungen
+zuständige
+Prüfbehörden des
+Bundes
+
+Nachrich- Bundes- Bundestendienst amt für
+amt
+des
+Migration für
+Bundes
+MigratiAsylbe- on
+reich
+Ausländerbereich
+
+Bundes- Vollzugs- Verwalamt für
+stelle
+tungsbeMigration für den
+hörden des
+Zivildienst Bundes,
+Bürgerdie
+recht
+Strafentscheide
+fällen
+
+Bundesamt
+für
+Justiz
+Rechtshilfe
+
+Bundessicher- Begnadi- Amnesheitsdienst
+gungsbe- tiebe(BSD) und
+hörden hörde
+Eidgenössische Revisionsaufsichtsbehörde
+(RAB)
+
+E
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
 
 VOSTRA-Verordnung
 
@@ -3143,203 +3134,17 @@ Datenfeldname
 331
 
 mit direktem Zugriff (online)
-Bundesamt für
-Justiz
 
 auf schriftlichem Weg
 
-Strafjus- Bundestizbehör- amt für
+Bundes- Strafjus- Bundes- Militäramt für tizbehör- amt für justiz
+Justiz
 den
 Polizei
-
-Militärjustiz
-
-NachrichPersonel- Für
-les der
-Personen- tendienst
-Armee
-sicherheits- des
-(J1)
-prüfungen Bundes
-zuständige
-Prüfbehörden des
-Bundes
-
-Bundes- Bundes- Bundesamt für
-amt
-amt für
-Migration für
-Migration
-Migration
-AsylbeBürgerreich
-Auslän- recht
-derbereich
-
-Vollzugs- VerwalBundesstelle
-tungsbehör- amt
-für den
-den des
-für
-Justiz
-Zivildienst Bundes,
-die
-RechtsStrafenthilfe
-scheide
-fällen
-
-Bundessicherheitsdienst
-(BSD)
-
-Begnadi- Amnesgungsbe- tiebehörden
-hörde
-
-E
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-E
-
-E
-E
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-–
-–
-
 Strafregister
 
-Bei Berufsverbot: Dauer, Art
+Bei Berufsver- E
+bot: Dauer, Art
 der verbotenen
 Tätigkeit sowie
 Ausmass
@@ -3352,15 +3157,193 @@ Tätigkeit
 selbständig
 auszuüben)
 Dauer der
+E
 angerechneten
 Untersuchungshaft
 Angabe, ob
+E
 Weisung oder
 Bewährungshilfe
 Nebenstrafen
-Strafzumessungsregeln
+E
+StrafzumesE
+sungsregeln
 
 27
+
+Personel- Für
+les der
+PersonenArmee
+sicher(J1)
+heitsprüfungen
+zuständige
+Prüfbehörden des
+Bundes
+
+Nachrich- Bundes- Bundestendienst amt für
+amt
+des
+Migration für
+Bundes
+MigratiAsylbe- on
+reich
+Ausländerbereich
+
+Bundes- Vollzugs- Verwalamt für
+stelle
+tungsbeMigration für den
+hörden des
+Zivildienst Bundes,
+Bürgerdie
+recht
+Strafentscheide
+fällen
+
+Bundesamt
+für
+Justiz
+Rechtshilfe
+
+Bundessicher- Begnadi- Amnesgungsbe- tiebeheitsdienst
+(BSD) und
+hörden hörde
+Eidgenössische Revisionsaufsichtsbehörde
+(RAB)
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
 
 331
 
@@ -3369,27 +3352,30 @@ Strafregister
 Datenfeldname
 
 mit direktem Zugriff (online)
-Bundesamt für
+Bundes- Strafjus- Bundes- Militäramt für tizbehör- amt für justiz
 Justiz
-Strafregister
-
-Strafjus- Bundestizbehör- amt für
 den
 Polizei
+Strafregister
 
 auf schriftlichem Weg
-Militärjustiz
-
 Personel- Für
-Nachrichles der
-Personen- tendienst
-Armee
-sicherheits- des
-(J1)
-prüfungen Bundes
+les der
+PersonenArmee
+sicher(J1)
+heitsprüfungen
 zuständige
 Prüfbehörden des
 Bundes
+
+Nachrich- Bundes- Bundestendienst amt für
+amt
+des
+Migration für
+Bundes
+MigratiAsylbe- on
+reich
+Ausländerbereich
 
 5. Datensatz über nachträgliche Entscheide und Vollzugsentscheide
 A
@@ -3413,14 +3399,14 @@ A
 A
 Eröffnungs- und
 Rechtskraftdatum
-EntscheidE
+E
 E
 A
 E
 A
 A
 A
-behörde
+Entscheidbehörde
 Entscheidtyp
 E
 E
@@ -3437,13 +3423,13 @@ A
 A
 A
 tum
-Strafe vollzoE
 E
 A
 E
 A
 A
 A
+Strafe vollzo- E
 gen, nicht
 vollzogen
 E
@@ -3461,33 +3447,26 @@ Massnahme)
 
 28
 
-Bundes- Bundes- Bundesamt für
-amt
-amt für
-Migration für
-Migration
-Migration
-AsylbeBürgerreich
-Auslän- recht
-derbereich
-
-Vollzugs- VerwalBundesstelle
-tungsbehör- amt
-für den
-den des
-für
+Bundes- Vollzugs- Verwalamt für
+stelle
+tungsbeMigration für den
+hörden des
 Zivildienst Bundes,
-Justiz
-die
-RechtsStrafenthilfe
-scheide
+Bürgerdie
+recht
+Strafentscheide
 fällen
 
-Bundessicherheitsdienst
-(BSD)
+Bundesamt
+für
+Justiz
+Rechtshilfe
 
-Begnadi- Amnesgungsbe- tiebehörden
-hörde
+Bundessicher- Begnadi- Amnesheitsdienst
+gungsbe- tiebe(BSD) und
+hörden hörde
+Eidgenössische Revisionsaufsichtsbehörde
+(RAB)
 
 A
 
@@ -3613,266 +3592,13 @@ Datenfeldname
 331
 
 mit direktem Zugriff (online)
-Bundesamt für
-Justiz
 
 auf schriftlichem Weg
 
-Strafjus- Bundestizbehör- amt für
+Bundes- Strafjus- Bundes- Militäramt für tizbehör- amt für justiz
+Justiz
 den
 Polizei
-
-Militärjustiz
-
-NachrichPersonel- Für
-les der
-Personen- tendienst
-Armee
-sicherheits- des
-(J1)
-prüfungen Bundes
-zuständige
-Prüfbehörden des
-Bundes
-
-Bundes- Bundes- Bundesamt für
-amt
-amt für
-Migration für
-Migration
-Migration
-AsylbeBürgerreich
-Auslän- recht
-derbereich
-
-Vollzugs- VerwalBundesstelle
-tungsbehör- amt
-für den
-den des
-für
-Justiz
-Zivildienst Bundes,
-die
-RechtsStrafenthilfe
-scheide
-fällen
-
-Bundessicherheitsdienst
-(BSD)
-
-Begnadi- Amnesgungsbe- tiebehörden
-hörde
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-E
-E
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-E
-E
-
-M
-M
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-E
-E
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-E
-E
-
-M
-M
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
 Strafregister
 
 Dauer der
@@ -3896,8 +3622,8 @@ oder keine
 Rückversetzung
 Reststrafe
 E
-E
 Nachträglich
+E
 bedingter
 Strafvollzug
 Begnadigung
@@ -3906,6 +3632,255 @@ und Amnestie
 
 29
 
+Personel- Für
+les der
+PersonenArmee
+sicher(J1)
+heitsprüfungen
+zuständige
+Prüfbehörden des
+Bundes
+
+Nachrich- Bundes- Bundestendienst amt für
+amt
+des
+Migration für
+Bundes
+MigratiAsylbe- on
+reich
+Ausländerbereich
+
+Bundes- Vollzugs- Verwalamt für
+stelle
+tungsbeMigration für den
+hörden des
+Zivildienst Bundes,
+Bürgerdie
+recht
+Strafentscheide
+fällen
+
+Bundesamt
+für
+Justiz
+Rechtshilfe
+
+Bundessicher- Begnadi- Amnesgungsbe- tiebeheitsdienst
+(BSD) und
+hörden hörde
+Eidgenössische Revisionsaufsichtsbehörde
+(RAB)
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+E
+E
+
+M
+M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+E
+E
+
+M
+M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
 331
 
 Strafregister
@@ -3913,45 +3888,39 @@ Strafregister
 Datenfeldname
 
 mit direktem Zugriff (online)
-Bundesamt für
+Bundes- Strafjus- Bundes- Militäramt für tizbehör- amt für justiz
 Justiz
-Strafregister
-
-Strafjus- Bundestizbehör- amt für
 den
 Polizei
+Strafregister
 
 auf schriftlichem Weg
-Militärjustiz
-
 Personel- Für
-Nachrichles der
-Personen- tendienst
-Armee
-sicherheits- des
-(J1)
-prüfungen Bundes
+les der
+PersonenArmee
+sicher(J1)
+heitsprüfungen
 zuständige
 Prüfbehörden des
 Bundes
 
 6. Datensatz über Ersuchen an ausländische Strafregister
-E
-E
-–
-E
-–
-–
 Datensatz
+E
+E
+–
+E
+–
+–
 über Personen
 gemäss Ziffer 1
-E
-E
-–
-E
-–
-–
 Grund des
+E
+E
+–
+E
+–
+–
 Ersuchens
 Angabe, ob
 E
@@ -3983,33 +3952,35 @@ Behörde
 
 30
 
-Bundes- Bundes- Bundesamt für
+Nachrich- Bundes- Bundestendienst amt für
 amt
-amt für
+des
 Migration für
-Migration
-Migration
-AsylbeBürgerreich
-Auslän- recht
-derbereich
+Bundes
+MigratiAsylbe- on
+reich
+Ausländerbereich
 
-Vollzugs- VerwalBundesstelle
-tungsbehör- amt
-für den
-den des
-für
+Bundes- Vollzugs- Verwalamt für
+stelle
+tungsbeMigration für den
+hörden des
 Zivildienst Bundes,
-Justiz
-die
-RechtsStrafenthilfe
-scheide
+Bürgerdie
+recht
+Strafentscheide
 fällen
 
-Bundessicherheitsdienst
-(BSD)
+Bundesamt
+für
+Justiz
+Rechtshilfe
 
-Begnadi- Amnesgungsbe- tiebehörden
-hörde
+Bundessicher- Begnadi- Amnesheitsdienst
+gungsbe- tiebe(BSD) und
+hörden hörde
+Eidgenössische Revisionsaufsichtsbehörde
+(RAB)
 
 E
 
@@ -4104,7 +4075,7 @@ E
 VOSTRA-Verordnung
 
 331
-Anhang 335
+Anhang 336
 (Art. 8 Abs. 3 und 10 Abs. 2)
 
 Berechtigung zur Bearbeitung von Strafregisterdaten durch kantonale Behörden
@@ -4132,8 +4103,8 @@ E
 Heimatort, StaatsE
 angehörigkeit
 
-35
 36
+37
 
 31
 
@@ -4154,7 +4125,7 @@ hörden
 zuständige
 Behörden
 
-Nach BWIS36 Begnadifür Personen- gungsbehörsicherheits- den
+Nach BWIS37 Begnadifür Personen- gungsbehörsicherheits- den
 prüfungen
 zuständige
 Behörden
@@ -4734,8 +4705,8 @@ Koordinationsstellen
 Datum des vorinstanzlichen E
 Urteils und
 vorinstanzliche Behörde
-Das von der urteilenden
 E
+Das von der urteilenden
 Behörde verwendete
 Referenzzeichen
 Vollzugskanton
@@ -5413,11 +5384,11 @@ A
 Massnahme (Aufhebung,
 Änderung oder
 neue Massnahme)
-Dauer der verlängerten
 E
 E
 E
 A
+Dauer der verlängerten
 Probezeit
 Angabe, ob Weisung
 E
