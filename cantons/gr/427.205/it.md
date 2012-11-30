@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.205"
 title: "Verordnung zum Gesetz über die Pädagogische Hochschule"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/46972/it"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/46974/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8829"
 format: "pdf"
 ---
@@ -42,36 +42,45 @@ legislazione cantonale sulla gestione finanziaria concernenti iscrizioni
 all'attivo
 l'ammortamento dei beni amministrativi.
 2
-Sono ammessi ammortamenti straordinari dei beni materiali nei limiti
-del sussidio cantonale autorizzato. Gli ammortamenti straordinari devono
-essere dichiarati separatamente.
-3
+... 4)
+3 5)
 Iscrizioni all'attivo sono ammesse solo per spese d'investimento e solo
-nei limiti del preventivo autorizzato.
-1
-
-Art. 4
-Per coprire perdite incombenti devono essere creati accantonamenti.
-
-1
-
-Accantonamenti
+nei limiti del preventivo autorizzato. Uscite per investimenti per investi1
 
 1) CSC 427.200
 2) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
 3) CSC 170.400
+4) Abrogazione giusta ordinanza sull'adeguamento di ordinanze governative in
 
-1.1.2010
+relazione all'introduzione del MCA2; posta in vigore il 1° dicembre 2012 con
+DG del 25 settembre 2012
+5) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
+all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
+25 settembre 2012
+1.12.2012
 
 1
 
 427.205
 
 O relativa alla legge sull'Alta scuola pedagogica
+menti materiali inferiori ai 200 000 franchi per unità non devono essere
+iscritte all'attivo.
 
+Accantonamenti
+
+Art. 4
+1
+Per coprire perdite incombenti devono essere creati accantonamenti.
 2
+Non è permessa la costituzione di puri accantonamenti per costi.
 
 Riserve vincolate
+
+Art. 5 1)
+Se mezzi preventivati e approvati per acquisti o progetti non vengono
+utilizzati entro il periodo contabile, possono essere costituite riserve
+vincolate.
 
 Riserve generali
 
@@ -82,16 +91,7 @@ riserve
 
 Valutazione
 
-Assunzione e
-investimento di
-fondi in prestito
-
-Non è permessa la costituzione di puri accantonamenti per costi.
-
-Art. 5
-Se fondi preventivati per acquisti o progetti non vengono utilizzati entro il
-periodo contabile, possono essere costituite riserve vincolate.
-Art. 5a 1)
+Art. 5a 2)
 1
 Gli utili annuali devono essere attribuiti alle riserve generali a copertura
 di perdite future.
@@ -102,47 +102,59 @@ sussidio cantonale eccedente versato.
 Art. 6
 Gli accantonamenti e le riserve vincolate devono essere dichiarati singolarmente in modo chiaro, essere utilizzati conformemente alla loro
 destinazione e sciolti non appena sono venuti meno i presupposti.
-2 2)
+2 3)
 La costituzione e lo scioglimento di accantonamenti, nonché di riserve
 vincolate e generali devono essere dichiarati singolarmente in appendice
 al conto annuale.
 1
 
 Art. 7
-La sostanza circolante viene valutata secondo principi commerciali.
+4)La sostanza circolante viene valutata secondo principi commerciali. Le
+liquidità, i crediti e le delimitazioni contabili attive vengono valutate al
+valore nominale, i titoli al valore di borsa della data di chiusura del bilancio, i titoli senza valore di borsa al valore d'acquisto.
+1
+
+1) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
+
+all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
+25 settembre 2012
+2) Introduzione giusta DG del 22 dicembre 2009; entrata in vigore il 1° gennaio
+2010
+3) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
+4) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
+all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
+25 settembre 2012
+
+2
+
+1.12.2012
+
+O relativa alla legge sull'Alta scuola pedagogica
+
+427.205
+
 2
 La sostanza fissa deve essere iscritta a bilancio al massimo al suo valore
 d'acquisto o al costo di produzione, deducendo gli ammortamenti necessari.
 3
 Il capitale di terzi viene valutato al valore nominale.
-1
 
 Art. 8
-La gestione finanziaria e della liquidità deve avvenire secondo criteri
-economici.
-2
-L'Alta scuola è libera nella scelta degli istituti finanziari. Prima di assumere fondi in prestito e di investire fondi deve consultare
-l'Amministrazione cantonale delle finanze.
+1 1)
+La gestione degli investimenti e dei debiti deve avvenire secondo cri- Assunzione e
+investimento di
+teri economici e orientati ai rischi.
+fondi in prestito
+2 2)
+Per l'investimento di fondi e per l'assunzione di fondi di terzi, l'Alta
+scuola deve rispettare le prescrizioni del Governo per la gestione della
+tesoreria del Cantone.
 3
 Il Cantone può concedere all'Alta scuola mutui per il finanziamento di
 beni materiali. I mutui devono essere soggetti a interessi secondo le condizioni di mercato ed essere rimborsati tenendo conto degli ammortamenti
 dei beni materiali.
-1
-
-1) Introduzione giusta DG del 22 dicembre 2009; entrata in vigore il 1° gennaio
-
-2010
-2) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
-
-2
-
-1.1.2010
-
-O relativa alla legge sull'Alta scuola pedagogica
 
 II.
-
-427.205
 
 Procedura di allestimento del preventivo
 
@@ -154,11 +166,11 @@ ziali del Dipartimento. La documentazione relativa al preventivo deve l'allestim
 preventivo
 essere completata con tutti i dati relativi alle prestazioni, alle finanze e
 agli indicatori, che soddisfano i requisiti posti al controllo dei sussidi ai
-sensi della legge sulla gestione finanziaria 1).
+sensi della legge sulla gestione finanziaria 3).
 2
 In riferimento all'impiego di personale e di mezzi materiali, le direttive
 per l'Amministrazione cantonale fanno stato esclusivamente per analogia.
-Art. 10 2)
+Art. 10 4)
 1
 Il Gran Consiglio stabilisce il sussidio globale e gli altri sussidi all'Alta Approvazione del
 preventivo e
@@ -169,33 +181,16 @@ La stipulazione del contratto annuale e l'approvazione del preventivo
 dell'Alta scuola avvengono subito dopo la sessione di dicembre, sulla base
 del preventivo cantonale approvato dal Gran Consiglio.
 
-III.
+1) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
 
-Sussidio cantonale e conto annuale
-
-Art. 11
-1 3)
-Il Cantone versa all'Alta scuola un sussidio globale e un sussidio di Sussidio e calcolo
-del sussidio
-locazione per l'utilizzo dell'infrastruttura.
-2 4)
-I sussidi per altre prestazioni e i sussidi agli investimenti si conformano alle disposizioni della legislazione cantonale in materia di formazione professionale.
-3
-Il calcolo del sussidio cantonale viene effettuato dall'Ufficio entro metà
-aprile dell'anno seguente.
-Art. 11a 5)
-Per la regolamentazione degli stipendi fanno stato le disposizioni relative Stipendi massimi
-alle scuole universitarie conformemente all'appendice all'ordinanza sul computabili
-finanziamento del disavanzo delle istituzioni della formazione professionale e delle offerte di formazione continua.
-
-1) CSC 710.100
-2) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
-3) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
+all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
+25 settembre 2012
+2) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
+all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
+25 settembre 2012
+3) CSC 710.100
 4) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
-5) Introduzione giusta DG del 22 dicembre 2009; entrata in vigore il 1° gennaio
-
-2010
-1.1.2010
+1.12.2012
 
 3
 
@@ -203,7 +198,12 @@ finanziamento del disavanzo delle istituzioni della formazione professionale e d
 
 O relativa alla legge sull'Alta scuola pedagogica
 
-Art.
+III.
+Sussidio e calcolo
+del sussidio
+
+Stipendi massimi
+computabili
 
 Versamento del
 sussidio
@@ -211,8 +211,24 @@ sussidio
 Rapporto e conto
 annuale
 
+Sussidio cantonale e conto annuale
+
+Art. 11
+1 1)
+Il Cantone versa all'Alta scuola un sussidio globale e un sussidio di
+locazione per l'utilizzo dell'infrastruttura.
+2 2)
+I sussidi per altre prestazioni e i sussidi agli investimenti si conformano alle disposizioni della legislazione cantonale in materia di formazione professionale.
+3
+Il calcolo del sussidio cantonale viene effettuato dall'Ufficio entro metà
+aprile dell'anno seguente.
+Art. 11a 3)
+Per la regolamentazione degli stipendi fanno stato le disposizioni relative
+alle scuole universitarie conformemente all'appendice all'ordinanza sul
+finanziamento del disavanzo delle istituzioni della formazione professionale e delle offerte di formazione continua.
+Art. 12 4)
 Art. 13
-1 2)
+1 5)
 Il Cantone versa il sussidio globale nell'anno in corso in misura del
 100 percento.
 2
@@ -222,41 +238,52 @@ Art. 14
 Il rapporto annuale e il conto annuale riveduto devono essere sottoposti
 per approvazione al Governo entro metà maggio dell'anno seguente. Nel
 rapporto annuale devono essere inseriti i principali dati relativi alle prestazioni, alle finanze e agli indicatori del controllo dei sussidi ai sensi della
-legge sulla gestione finanziaria 3).
+legge sulla gestione finanziaria 6).
 2
 Essi vengono portati a conoscenza del Gran Consiglio nella sessione di
 giugno dell'anno seguente.
 1
 
+1) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
+2) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
+3) Introduzione giusta DG del 22 dicembre 2009; entrata in vigore il 1° gennaio
+
+2010
+4) Abrogazione giusta DG del 22 dicembre 2009; entrata in vigore il 1° gennaio
+
+2010
+5) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
+6) CSC 710.100
+
+4
+
+1.12.2012
+
+O relativa alla legge sull'Alta scuola pedagogica
+
 IV.
-Affitto di locali
+
+427.205
 
 Acquisizione degli spazi
 
 Art. 15
 1
-L'Alta scuola può prendere in affitto dei locali per tutte le sezioni negli
+L'Alta scuola può prendere in affitto dei locali per tutte le sezioni negli Affitto di locali
 spazi del Kantengut e, per quanto necessario, in altre sedi.
 2
 L'affitto dovuto contrattualmente deve essere dichiarato separatamente
 nel preventivo e nel consuntivo del Cantone.
 
 V.
-Entrata in vigore
-
-12 1)
 
 Disposizioni finali
 
 Art. 16
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-1) Abrogazione giusta DG del 22 dicembre 2009; entrata in vigore il 1° gennaio
+1.12.2012
 
-2010
-2) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
-3) CSC 710.100
+Entrata in vigore
 
-4
-
-1.1.2010
+5
