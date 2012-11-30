@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/500"
 title: "Ordinanza del DFI del 28 giugno 2005 concernente l'autorizzazione speciale per la lotta antiparassitaria con fumiganti (OLAFum)"
 short: "OLAFum"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20090201-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ antiparassitaria con fumiganti
 814.812.33
 
 (OLAFum)
-del 28 giugno 2005 (Stato 1° febbraio 2009)
+del 28 giugno 2005 (Stato 1° dicembre 2012)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 7 capoverso 3, 8 capoversi 3 e 4, 12 capoversi 3 e 4 nonché 23
@@ -35,7 +35,7 @@ Necessità e limitazione nel tempo
 un’autorizzazione speciale secondo la presente ordinanza:
 a.
 
-bromometano (bromuro di metile);
+...2
 
 b.
 
@@ -72,6 +72,9 @@ speciali che limitano l’impiego al fumigante di cui al capoverso 1 lettera f.
 RU 2005 3447
 1
 RS 814.81
+2
+Abrogata dal n. I dell’O del DFI del 7 nov. 2012, con effetto dal 1° dic. 2012
+(RU 2012 6221).
 
 1
 
@@ -120,8 +123,8 @@ Art. 5
 
 Autorizzazioni speciali equiparate
 
-Le autorizzazioni speciali di Stati membri dell’Unione europea (UE) e dell’Associazione europea di libero scambio (AELS) sono equiparate alle autorizzazioni speciali
-svizzere.
+Le autorizzazioni speciali di Stati membri dell’Unione europea (UE) e
+dell’Associazione europea di libero scambio (AELS) sono equiparate alle autorizzazioni speciali svizzere.
 Art. 6
 
 Esperienza professionale sufficiente
@@ -143,7 +146,7 @@ Autorizzazione speciale per la lotta antiparassitaria con fumiganti
 
 814.812.33
 
-2bis A tal fine, l’UFSP sente le autorità d’esecuzione cantonali.2
+2bis A tal fine, l’UFSP sente le autorità d’esecuzione cantonali.3
 3 Una conferma dell’UFSP circa il possesso di un’esperienza professionale sufficiente
 
 nell’ambito dell’impiego di anidride carbonica in impianti vale come autorizzazione
@@ -155,7 +158,7 @@ Riconoscimento limitato
 Se le capacità e le conoscenze riconosciute secondo gli articoli 4–6 sono limitate a uno
 o più fumiganti menzionati all’articolo 1 capoverso 1, l’autorizzazione speciale è
 limitata di conseguenza.
-Art. 7a3
+Art. 7a4
 
 Rifiuto del riconoscimento
 
@@ -201,8 +204,8 @@ Organi d’esame
 
 Gli organi d’esame hanno i seguenti compiti:
 
-2
 3
+4
 
 a.
 
@@ -220,8 +223,8 @@ d.
 
 comunicano al loro ente responsabile l’avvenuto rilascio e rinnovo di autorizzazioni speciali;
 
-Introdotto dal n. I dell'O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009 (RU 2009 451).
-Introdotto dal n. I dell'O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009 (RU 2009 451).
+Introdotto dal n. I dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009 (RU 2009 451).
+Introdotto dal n. I dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009 (RU 2009 451).
 
 3
 
@@ -294,10 +297,10 @@ Art. 12
 1 Le tasse per gli esami tecnici sono disciplinate nell’allegato 2 numero 6.
 2 Gli emolumenti per l’esecuzione delle altre disposizioni della presente ordinanza
 
-sono calcolati secondo l’ordinanza del 18 maggio 20054 sugli emolumenti in materia
+sono calcolati secondo l’ordinanza del 18 maggio 20055 sugli emolumenti in materia
 di prodotti chimici.
 
-4
+5
 
 4
 
@@ -307,8 +310,8 @@ Autorizzazione speciale per la lotta antiparassitaria con fumiganti
 
 814.812.33
 
-Sezione 6:5 ...
-Art. 13
+Sezione 6: ...
+Art. 136
 
 Sezione 7: Disposizioni finali
 Art. 14
@@ -329,9 +332,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2005.
 
-5
+6
 
-Abrogata dal n. V 13 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+Abrogato dal n. V 13 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 5
@@ -836,14 +839,14 @@ carbonica in impianti
 1. Chi chiede un attestato all’UFSP in base all’esperienza professionale per l’impiego
 dell’anidride carbonica in impianti acquisita in Svizzera o in uno Stato membro
 dell’UE o dell’AELS, deve adempiere i requisiti fissati nell’articolo 3 della direttiva
-74/556/CEE del Consiglio, del 4 giugno 19746, relativa alle modalità delle misure
+74/556/CEE del Consiglio, del 4 giugno 19747, relativa alle modalità delle misure
 transitorie nel settore delle attività attinenti al commercio e alla distribuzione dei
 prodotti tossici e alle attività che comportano l’utilizzazione professionale di tali
 prodotti, comprese le attività di intermediari.
 2. Per esperienza professionale sufficiente per l’impiego di anidride carbonica in
 impianti si intende:
 
-6
+7
 
 a.
 
@@ -882,7 +885,7 @@ pienamente valida da un organismo professionale competente.
 
 GU L 307 del 18.11.1974, pag. 1. La direttiva può essere ottenuta dietro pagamento o
 consultata gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna
-oppure può essere consultata all’indirizzo Internet www.cheminfo.ch.
+oppure può essere consultata all’indirizzo Internet www.cheminfo.ch
 
 13
 

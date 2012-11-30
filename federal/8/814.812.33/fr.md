@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/500"
 title: "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des fumigants (OPer-Fu)"
 short: "OPer-Fu"
 lang: "fr"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20090201-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au permis pour l’emploi des fumigants
 814.812.33
 
 (OPer-Fu)
-du 28 juin 2005 (Etat le 1er février 2009)
+du 28 juin 2005 (Etat le 1er décembre 2012)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 7, al. 3, 8, al. 3 et 4, 12, al. 3 et 4, et 23, al. 1, de l’ordonnance du
@@ -34,10 +34,7 @@ Obligation et durée de validité
 1 Est tenue de posséder un permis au sens de la présente ordonnance toute personne
 
 qui emploie les fumigants visés ci-après:
-a.
-
-bromométhane (bromure de méthyle);
-
+a.2 …
 b.
 
 cyanure d’hydrogène (acide cyanhydrique) ainsi que les substances et préparations servant à la synthèse ou à la vaporisation du cyanure d’hydrogène ou
@@ -72,6 +69,9 @@ ment être en possession d’un permis limité aux produits qu’elle emploie.
 RO 2005 3447
 1
 RS 814.81
+2
+Abrogée par le ch. I de l’O du DFI du 7 nov. 2012, avec effet au 1er déc. 2012
+(RO 2012 6221).
 
 1
 
@@ -97,9 +97,8 @@ Section 2
 Examen
 
 Art. 3
-1 L’examen doit permettre d’établir si les candidats possèdent les aptitudes et con-
-
-naissances requises à l’annexe 1 pour obtenir un permis.
+1 L’examen doit permettre d’établir si les candidats possèdent les aptitudes et
+connaissances requises à l’annexe 1 pour obtenir un permis.
 2 L’examen est réglementé à l’annexe 2.
 
 Section 3
@@ -144,7 +143,7 @@ Permis pour l’emploi des fumigants
 
 d’une expérience professionnelle suffisante, sur présentation des justificatifs établis
 en Suisse ou de la confirmation officielle d’un pays membre de l’UE ou de l’AELE.
-2bis L’OFSP entend les autorités cantonales d’exécution.2
+2bis L’OFSP entend les autorités cantonales d’exécution.3
 3 L’attestation de l’OFSP justifiant d’une expérience professionnelle suffisante dans
 
 l’emploi du dioxyde de carbone dans les installations a valeur de permis.
@@ -155,7 +154,7 @@ Reconnaissance limitée
 Dans la mesure où les aptitudes et connaissances reconnues selon les art. 4 à 6 sont
 limitées à un ou plusieurs des fumigants visés à l’art. 1, al. 1, la reconnaissance est
 limitée en conséquence.
-Art. 7a3
+Art. 7a4
 
 Refus de la reconnaissance
 
@@ -202,8 +201,8 @@ Organes d’examen
 
 Les organes d’examen ont les tâches suivantes:
 
-2
 3
+4
 
 a.
 
@@ -213,9 +212,9 @@ b.
 
 désigner les examinateurs;
 
-Introduit par le ch. I de l'O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
+Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
 (RO 2009 451).
-Introduit par le ch. I de l'O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
+Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
 (RO 2009 451).
 
 3
@@ -298,9 +297,9 @@ Art. 12
 2 Les émoluments perçus pour l’exécution des autres dispositions de la présente
 
 ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
-aux produits chimiques4.
+aux produits chimiques5.
 
-4
+5
 
 4
 
@@ -308,7 +307,7 @@ RS 813.153.1
 
 Permis pour l’emploi des fumigants
 
-Section 65
+Section 66
 
 814.812.33
 
@@ -338,7 +337,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2005.
 
-5
+6
 
 Abrogée par le ch. V 13 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
@@ -852,11 +851,11 @@ professionnelle dans l’emploi du dioxyde de carbone dans les installations, ac
 en Suisse ou dans un pays membre de l’UE ou de l’AELE, doit satisfaire aux exigences visées à l’art. 3 de la directive 74/556/CEE du Conseil du 4 juin 1974 relative
 aux modalités des mesures transitoires dans le domaine des activités relevant du
 commerce et de la distribution des produits toxiques et des activités comportant
-l’utilisation professionnelle de ces produits, y compris les activités d’intermédiaires6.
+l’utilisation professionnelle de ces produits, y compris les activités d’intermédiaires7.
 2. Est réputée expérience professionnelle suffisante dans l’emploi du dioxyde de
 carbone dans les installations l’exercice de l’activité considérée:
 
-6
+7
 
 a.
 
