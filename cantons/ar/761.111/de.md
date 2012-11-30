@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "761.111"
 title: "Verordnung zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG)"
 lang: "de"
-version: "1998-08-01"
-source: "https://www.lexfind.ch/tolv/7087/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/7089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1967"
 format: "pdf"
 ---
@@ -15,65 +15,59 @@ Verordnung
 zum Einführungsgesetz vom 24. April 1983
 zum Bundesgesetz vom 19. Dezember 1958
 über den Strassenverkehr (EG SVG)
-vom 14. November 1983 (Stand 1. August 1998)
+vom 14. November 1983 (Stand 1. Dezember 2012)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 8 des Einführungsgesetzes vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr1),
 verordnet:
 Art. 1 *
 
-Zuständigkeiten
-a) Verwaltungspolizei
+Zuständigkeit *
 
 1
 
-Die Verwaltungspolizei vollzieht das Strassenverkehrsgesetz2) und das
-kantonale Einführungsgesetz, soweit nicht eine andere Stelle mit dem Vollzug betraut ist.
+Das Strassenverkehrsamt vollzieht das Strassenverkehrsgesetz2) und das
+kantonale Einführungsgesetz, soweit nicht eine andere Stelle mit dem Vollzug betraut ist. *
 2
 
-Sie ist namentlich zuständig für den Entzug von Ausweisen und den Erlassvon Fahrverboten.
-Art. 2
-1
+…*
 
-Der Motorfahrzeugkontrolle obliegen:
+Art. 2 *
 
-a)
-b)
-
-c)
-
-1)
-2)
-
-b) Motorfahrzeugkontrolle
-
-alle Massnahmen im Zusammenhang mit der Zulassung von Führern
-und Fahrzeugen;
-die Erteilung von Ausnahmebewilligungen für Nachtfahrten, Sonntagsfahrten, Übergewichte, Übergrössen, besondere Einrichtungen, besondere Fahrzeuge, besondere Verwendung, Arbeits- und Ruhezeit usw.;
-der Bezug von Steuern und Gebühren;
-
-EG SVG (bGS 761.11)
-SVG (SR 741.01)
-
-684
-
-1
-
-761.111
-d)
-
-der Einzug von Fahrzeugausweisen und -schildern und von Bewilligungen infolge Wegfalls der Zulassungserfordernisse oder Nichtbezahlung
-von Steuern oder Gebühren.
+…
 
 Art. 3 *
-1
 
 Steueransätze
+
+1
 
 Es werden folgende Jahressteuern erhoben:
 
 1.
 
+Personenwagen
+a)
+bis 500 kg Gesamtgewicht
+Fr. 142
+b)
+für die folgenden 1000 kg Gesamtgewicht je weitere angebrochene 10 kg
+Fr. 2.85
+c)
+je weitere angebrochene 10 kg
+Fr. 3.35
+
+1)
+
+EG SVG (bGS 761.11)
+SVG (SR 741.01)
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 684
+2)
+
+1
+
+761.111
 2.
 
 3.
@@ -88,21 +82,8 @@ Es werden folgende Jahressteuern erhoben:
 
 11.
 
-2
-
 Ausserrhodische Gesetzessammlung
 
-Personenwagen
-a)
-bis 500 kg Gesamtgewicht
-Fr. 142
-b)
-für die folgenden 1000 kg Gesamtgewicht je weitere
-angebrochene 10 kg
-Fr. 2.85
-c)
-je weitere angebrochene 10 kg
-Fr. 3.35
 Motorräder
 a)
 bis 300 kg Gesamtgewicht
@@ -147,27 +128,29 @@ c)
 je weitere angebrochene 100 kg
 8.95
 
-Unter Berücksichtigung einer Minimalsteuer von Fr. 50.– werden die Ansätze gemäss Abs. 1 ermässigt auf:
 2
 
-Ausserrhodische Gesetzessammlung
-
+Unter Berücksichtigung einer Minimalsteuer von Fr. 50.– werden die Ansätze gemäss Abs. 1 ermässigt auf:
 a)
 b)
 c)
 d)
-
-761.111
+3
 
 die Hälfte für Motorkarren und Motorschlitten;
 die Hälfte für Anhänger, wobei eine Besteuerung nur bis zu einem Gesamtgewicht von 10 000 kg erfolgt;
 einen Viertel für landwirtschaftliche Traktoren und Kombinationsfahrzeuge;
 einen Sechstel für Arbeitsmotorwagen.
 
-3
-
 Für Fahrzeuge mit elektrischem oder Hybridantrieb wird die Hälfte der ordentlichen Steuern erhoben.
+
+2
+
+Ausserrhodische Gesetzessammlung
+
 Art. 4 *
+
+761.111
 
 Wechselfahrzeuge
 
@@ -211,12 +194,7 @@ Ablauf von fünf Jahren.
 
 Es werden keine Verzugszinsen berechnet.
 
-3
-
-761.111
 Art. 7
-
-Ausserrhodische Gesetzessammlung
 
 Mindestbeträge
 
@@ -234,7 +212,13 @@ Kontrollschilder werden zu den Selbstkosten abgegeben; sie bleiben im Eigentum d
 2
 
 Beschädigte oder unleserliche Schilder werden auf Kosten des Halters ersetzt.
+
+3
+
+761.111
 Art. 9
+
+Ausserrhodische Gesetzessammlung
 
 Prüfung von Motorfahrrädern
 
@@ -251,8 +235,7 @@ Rekurs
 
 1
 
-Verfügungen der Verwaltungspolizei und der Motorfahrzeugkontrolle können mit Rekurs an das Departement Sicherheit und Justiz weitergezogen
-werden.
+Verfügungen des Strassenverkehrsamtes können mit Rekurs an das Departement Sicherheit und Justiz weitergezogen werden. *
 Art. 11
 1
 
@@ -269,69 +252,68 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 15.06.1992
+24.10.1994
+24.10.1994
+04.09.1995
+15.09.1997
+15.09.1997
+26.11.2012
+26.11.2012
+26.11.2012
+26.11.2012
+26.11.2012
 
 Inkrafttreten
 01.01.1993
+01.01.1995
+01.01.1995
+01.01.1996
+01.01.1998
+01.01.1998
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
 
 Element
 Art. 3
+Art. 1
+Art. 10
+Art. 3
+Art. 3
+Art. 4
+Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2
+Art. 10 Abs. 1
 
 Änderung
 totalrevidiert
-
-24.10.1994
-
-01.01.1995
-
-Art. 1
-
 totalrevidiert
-
-24.10.1994
-
-01.01.1995
-
-Art. 10
-
 totalrevidiert
-
-04.09.1995
-
-01.01.1996
-
-Art. 3
-
 totalrevidiert
-
-15.09.1997
-
-01.01.1998
-
-Art. 3
-
 totalrevidiert
-
-15.09.1997
-
-01.01.1998
-
-Art. 4
-
 totalrevidiert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 
-Fundstelle
-402 / Abl.
-1992, S. 561
-529 / Abl.
-1994, S. 887
-529 / Abl.
-1994, S. 887
-568 / Abl.
-1995, S. 757
-649 / Abl.
-1997, S. 737
-649 / Abl.
-1997, S. 737
+Lf. Nr. / Abl.
+402 / 1992, S. 561
+529 / 1994, S. 887
+529 / 1994, S. 887
+568 / 1995, S. 757
+649 / 1997, S. 737
+649 / 1997, S. 737
+1249 / 2012, S. 1438
+1249 / 2012, S. 1438
+1249 / 2012, S. 1438
+1249 / 2012, S. 1438
+1249 / 2012, S. 1438
 
 5
 
@@ -342,68 +324,67 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 1
-
-Beschluss
-24.10.1994
-
-Inkrafttreten
-01.01.1995
-
-Änderung
-totalrevidiert
-
+Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2
 Art. 3
-
-15.06.1992
-
-01.01.1993
-
-totalrevidiert
-
 Art. 3
-
-04.09.1995
-
-01.01.1996
-
-totalrevidiert
-
 Art. 3
-
-15.09.1997
-
-01.01.1998
-
-totalrevidiert
-
 Art. 4
-
-15.09.1997
-
-01.01.1998
-
-totalrevidiert
-
 Art. 10
-
-24.10.1994
-
-01.01.1995
-
-totalrevidiert
+Art. 10 Abs. 1
 
 6
 
-Fundstelle
-529 / Abl.
-1994, S. 887
-402 / Abl.
-1992, S. 561
-568 / Abl.
-1995, S. 757
-649 / Abl.
-1997, S. 737
-649 / Abl.
-1997, S. 737
-529 / Abl.
-1994, S. 887
+Beschluss
+24.10.1994
+26.11.2012
+26.11.2012
+26.11.2012
+26.11.2012
+15.06.1992
+04.09.1995
+15.09.1997
+15.09.1997
+24.10.1994
+26.11.2012
+
+Inkrafttreten
+01.01.1995
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
+01.01.1993
+01.01.1996
+01.01.1998
+01.01.1998
+01.01.1995
+01.12.2012
+
+Änderung
+totalrevidiert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+
+Lf. Nr. / Abl.
+529 / 1994, S. 887
+1249 / 2012, S. 1438
+1249 / 2012, S. 1438
+1249 / 2012, S. 1438
+1249 / 2012, S. 1438
+402 / 1992, S. 561
+568 / 1995, S. 757
+649 / 1997, S. 737
+649 / 1997, S. 737
+529 / 1994, S. 887
+1249 / 2012, S. 1438
