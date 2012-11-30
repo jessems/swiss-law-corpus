@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.000"
 title: "Gesetz über die Berufsbildung und weiterführende Bildungsangebote"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/46772/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/46774/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8788"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Für die Anerkennung auf der Hochschulebene kann der Grosse Rat nähere Regelung
 2) Seite 1937
 3) GRP 2006/2007, 981
 
-1.01.2011
+01.12.2012
 
 1
 
@@ -101,13 +101,14 @@ BFSV) KA 2011, 29
 
 2
 
-1.01.2011
+01.12.2012
 
 Gesetz über die Berufsbildung und weiterführende Bildungsangebote
 
 430.000
 
 Art. 6
+1
 Für kantonale Schulen erlässt die Regierung eine Schul- und Disziplinar- Schulordnungen
 ordnung, sofern die Spezialgesetzgebung nicht eine andere Zuständigkeit
 vorsieht. Für subventionierte Schulen erlässt das zuständige Organ der
@@ -120,8 +121,6 @@ prüfen.
 3
 Die Regierung kann Bestimmungen erlassen über einen schulärztlichen
 Dienst.
-1
-
 Art. 7
 Sofern der Kanton die sich aus diesem Gesetz ergebenden Aufgaben nicht Übertragung der
 Aufgabenselber erfüllt, überträgt die Regierung die Aufgabenerfüllung auf Dritte.
@@ -153,7 +152,7 @@ Das Departement erlässt die ihm nach diesem Gesetz zustehenden Verfü- Departem
 gungen und Entscheide und sorgt für den Vollzug des Gesetzes.
 Art. 11
 Den Ämtern des für die Bildung zuständigen Departements obliegt die un- Ämter
-mittelbare Aufsicht über das dem Geltungsbereich dieses Gesetzes unter1.01.2011
+mittelbare Aufsicht über das dem Geltungsbereich dieses Gesetzes unter01.12.2012
 
 3
 
@@ -216,7 +215,7 @@ SCHULISCHE BILDUNG
 Art. 17
 1
 Die vom Kanton geführten Schulen sowie die von Dritten geführten und
-von der Regierung beitragsrechtlich anerkannten Schulen bieten ein de1.01.2011
+von der Regierung beitragsrechtlich anerkannten Schulen bieten ein de01.12.2012
 
 Gesetz über die Berufsbildung und weiterführende Bildungsangebote
 
@@ -265,7 +264,7 @@ Das Departement erteilt die Bewilligung, wenn:
 1. die bundesrechtlichen Vorgaben, insbesondere betreffend Anforderungen an die Berufsbildungsverantwortlichen und an das Bildungsangebot, eingehalten werden;
 2. die Mitwirkung im Qualifikationsverfahren sichergestellt ist.
 
-1.01.2011
+01.12.2012
 
 5
 
@@ -335,7 +334,7 @@ Weiterbildung
 Art. 28
 1
 Der Kanton fördert ein bedarfsgerechtes dezentrales Weiterbildungsangebot.
-1.01.2011
+01.12.2012
 
 Gesetz über die Berufsbildung und weiterführende Bildungsangebote
 
@@ -365,10 +364,10 @@ Institution auf eigene Kosten nachweist, dass:
 eine Hochschulausbildung entspricht.
 2
 Der Kanton kann an die Führung inner- und ausserkantonaler Hochschulen Beiträge leisten.
-3
-Der Kanton kann sich an überkantonalen Verbundslösungen zur Führung
-von Hochschulen im Rahmen der jährlich im Voranschlag bereitgestellten
-Mittel beteiligen.
+3 1)
+Der Kanton kann sich an überkantonalen Verbundslösungen zur
+Führung von Hochschulen im Rahmen der jährlich im Budget
+bereitgestellten Mittel beteiligen.
 
 VIII. Weitere Angebote und Massnahmen
 Art. 30
@@ -378,18 +377,25 @@ Einrichtung und Betrieb von Wohnheimen, sofern für das Wohnheim ein Mensen
 Bedarf besteht.
 2
 Sie ist zuständig für die Gewährung von Beiträgen an Bau und Einrichtung von Mensen an Schulen.
-Art. 31
-1
-Die Regierung kann Massnahmen zur Erhaltung und zur Schaffung von Weitere
-Ausbildungsplätzen in beruflicher Praxis ergreifen oder unterstützen, Massnahmen
 
-1.01.2011
+1) Fassung gemäss Anhang zum Gesetz über den Finanzhaushalt des Kantons
+
+Graubünden, BR 710.100; am 1. Dezember 2012 in Kraft getreten.
+01.12.2012
 
 7
 
 430.000
 
+Weitere
+Massnahmen
+
 Gesetz über die Berufsbildung und weiterführende Bildungsangebote
+
+Art. 31
+1
+Die Regierung kann Massnahmen zur Erhaltung und zur Schaffung von
+Ausbildungsplätzen in beruflicher Praxis ergreifen oder unterstützen,
 wenn sich ein Ungleichgewicht auf dem Markt für berufliche Grundbildung abzeichnet.
 2
 Die Regierung kann weitere Massnahmen und Projekte im Interesse der
@@ -404,9 +410,6 @@ IX.
 Angebot
 
 Mittelzusammensetzung
-
-Grundsätze für
-Beitragsleistungen
 
 8
 
@@ -436,22 +439,22 @@ durch:
 8. Entgelte für Dienstleistungen;
 9. Beiträge und Zuwendungen Dritter;
 10. übrige Einnahmen.
-Art. 34
-1
-Für die Subventionierung anrechenbar sind ausschliesslich die bei
-zweckmässiger wirtschaftlicher Betriebsorganisation tatsächlich angefallenen und in Zusammenhang mit der beruflichen Aus- und Weiterbildung
-stehenden Kosten.
 
-1.01.2011
+01.12.2012
 
 Gesetz über die Berufsbildung und weiterführende Bildungsangebote
 
 430.000
 
+Art. 34
+1
+Für die Subventionierung anrechenbar sind ausschliesslich die bei Grundsätze für
+zweckmässiger wirtschaftlicher Betriebsorganisation tatsächlich angefal- Beitragsleistungen
+lenen und in Zusammenhang mit der beruflichen Aus- und Weiterbildung
+stehenden Kosten.
+2
 Die Regierung regelt die Einzelheiten zur Budgetierung und Rechnungslegung, zu den anrechenbaren Aufwendungen und Erträgen, zu den Rahmen- und Jahreskontrakten, zur Berichterstattung, zur Bildung und Verwendung von Rückstellungen, Reserven und Rücklagen, die Vermögensbewertung, die Verwendung allfälliger Ertragsüberschüsse sowie über die
 Ausrichtung von Teil- oder Vorschusszahlungen.
-2
-
 Art. 35
 Der von den anrechenbaren Kosten nach Abzug der Studiengelder und Anrechenbares
 Kursgebühren, der Beiträge aus Schulgeldvereinbarungen, der Entgelte Betriebsdefizit
@@ -480,17 +483,21 @@ Art. 39
 Die Trägerschaften der beitragsrechtlich anerkannten Gastgewerblichen Beiträge privater
 Fachschule Graubünden, von höheren Fachschulen oder Institutionen, die Trägerschaften
 berufliche Weiterbildung als wesentlichen Bestandteil ihrer Tätigkeit anbieten, erbringen eine Eigenleistung von 2.5 Prozent des Betriebsdefizits.
-Art. 40
-Der Kanton trägt die nach Abzug der Standort-, Gemeinde- und Träger- Defizitabgeltung
-schaftsbeiträge verbleibenden Betriebsdefizite von Brückenangeboten, durch Kanton
-Berufsfachschulen sowie anderen beitragsrechtlich anerkannten Institutionen.
-1.01.2011
+
+01.12.2012
 
 9
 
 430.000
 
+Defizitabgeltung
+durch Kanton
+
 Gesetz über die Berufsbildung und weiterführende Bildungsangebote
+
+Art. 40
+Der Kanton trägt die nach Abzug der Standort-, Gemeinde- und Trägerschaftsbeiträge verbleibenden Betriebsdefizite von Brückenangeboten,
+Berufsfachschulen sowie anderen beitragsrechtlich anerkannten Institutionen.
 
 Art. 41
 Kostenübernahme 1 Der Kanton trägt die Kosten, welche sich nach Abzug allfälliger Gedurch den Kanton meindebeiträge aus verwaltungsrechtlichen Vereinbarungen ergeben.
@@ -533,27 +540,25 @@ Verfahren
 
 1
 
-Baubeiträge
-
-1
-
 10
 
 Art. 44
 Das Amt verfügt die Höhe der Betriebsbeiträge von Kanton und Gemeinden im Rahmen des genehmigten Budgets der Institution. Es können Teilzahlungen bis zu 100 Prozent des voraussichtlichen kantonalen Beitrages
 und des Beitrages der Gemeinden an Berufsfachschulen und Brückenangebote ausgerichtet werden.
-2
-Die Kürzung oder Rückforderung von Beiträgen richtet sich nach den
-Bestimmungen der Finanzhaushaltsgesetzgebung.
-Art. 45
-Beiträge des Kantons an Neubauten, Umbauten, Erweiterungsbauten,
-Sanierungen sowie die damit verbundenen Einrichtungen für Angebote
-1.01.2011
+01.12.2012
 
 Gesetz über die Berufsbildung und weiterführende Bildungsangebote
 
 430.000
 
+2
+Die Kürzung oder Rückforderung von Beiträgen richtet sich nach den
+Bestimmungen der Finanzhaushaltsgesetzgebung.
+
+Art. 45
+1
+Beiträge des Kantons an Neubauten, Umbauten, Erweiterungsbauten, Baubeiträge
+Sanierungen sowie die damit verbundenen Einrichtungen für Angebote
 gemäss diesem Gesetz betragen höchstens 80 Prozent der anrechenbaren
 Kosten, sofern die jährlichen Betriebsbeiträge nicht bereits einen ausgewiesenen Anteil für die Infrastruktur enthalten. Näheres regelt die Regierung.
 2
@@ -586,22 +591,25 @@ Die Kosten für die persönlichen Lehrmittel und Unterrichtsmaterialien so- Kost
 1. Lehrmittel und
 Lernenden.
 Spesen
-Art. 48
-1
-Materialkosten und Raummieten, die bei Prüfungen zum Erwerb des Fä- 2. Qualifikationshigkeitszeugnisses und des Berufsattests anfallen, werden den Anbieten- verfahren
-den der Bildung in beruflicher Praxis anteilmässig in Rechnung gestellt.
-2
-Bei Qualifikationsverfahren von Personen ohne Lehrvertrag werden diesen die Materialkosten und Raummieten anteilmässig vom Amt in Rechnung gestellt.
-3
-Die Vollkosten der Qualifikationsverfahren für Kandidierende von nicht
-subventionierten Privatschulen werden der Schule in Rechnung gestellt.
-1.01.2011
+
+01.12.2012
 
 11
 
 430.000
 
+2. Qualifikationsverfahren
+
 Gesetz über die Berufsbildung und weiterführende Bildungsangebote
+
+Art. 48
+1
+Materialkosten und Raummieten, die bei Prüfungen zum Erwerb des Fähigkeitszeugnisses und des Berufsattests anfallen, werden den Anbietenden der Bildung in beruflicher Praxis anteilmässig in Rechnung gestellt.
+2
+Bei Qualifikationsverfahren von Personen ohne Lehrvertrag werden diesen die Materialkosten und Raummieten anteilmässig vom Amt in Rechnung gestellt.
+3
+Die Vollkosten der Qualifikationsverfahren für Kandidierende von nicht
+subventionierten Privatschulen werden der Schule in Rechnung gestellt.
 
 3.
 Nebenamtliche
@@ -618,9 +626,6 @@ Rechtsweg
 
 Strafinstanz
 
-Entzug der
-Unterrichtsberechtigung
-
 Rechtspflege
 
 Art. 50
@@ -635,15 +640,6 @@ Verwaltungsbeschwerde beim Departement angefochten werden.
 Verfügungen von Anbietenden mit kantonalem Auftrag können mit Verwaltungsbeschwerde an das Departement weitergezogen werden.
 Art. 51 3)
 Übertretungen der Vorschriften des Bundesgesetzes über die Berufsbildung 4) werden vom Departement geahndet. Das Verfahren richtet sich
-nach den Bestimmungen über das Strafverfahren vor Verwaltungsbehörden.
-Art. 52
-Das Departement kann die Unterrichtsberechtigung entziehen und den
-Entzug im Lehrdiplom vermerken, wenn die Eignung für die Lehrtätigkeit
-fehlt. Bei wesentlicher Änderung der Verhältnisse kann das Departement
-den Entzug widerrufen und der betroffenen Person ein Lehrdiplom ohne
-Vermerk ausstellen.
-2
-Das Departement kann den Entzug und die Wiedereinräumung der Unterrichtsberechtigung den innerkantonalen schulischen Anstellungsbehörden bekannt geben und meldet diese der mit der Führung einer gesamt1
 
 1) BR 170.420
 2) Fassung gemäss Art. 19bis Ziff. 4 Mittelschulgesetz, BR 425.000, am 1. Sep-
@@ -656,13 +652,22 @@ in Kraft getreten
 
 12
 
-1.01.2011
+01.12.2012
 
 Gesetz über die Berufsbildung und weiterführende Bildungsangebote
 
 430.000
 
-schweizerischen Liste über Lehrpersonen ohne Unterrichtsberechtigung
+nach den Bestimmungen über das Strafverfahren vor Verwaltungsbehörden.
+Art. 52
+1
+Das Departement kann die Unterrichtsberechtigung entziehen und den Entzug der
+Entzug im Lehrdiplom vermerken, wenn die Eignung für die Lehrtätigkeit Unterrichtsberechtigung
+fehlt. Bei wesentlicher Änderung der Verhältnisse kann das Departement
+den Entzug widerrufen und der betroffenen Person ein Lehrdiplom ohne
+Vermerk ausstellen.
+2
+Das Departement kann den Entzug und die Wiedereinräumung der Unterrichtsberechtigung den innerkantonalen schulischen Anstellungsbehörden bekannt geben und meldet diese der mit der Führung einer gesamtschweizerischen Liste über Lehrpersonen ohne Unterrichtsberechtigung
 betrauten Stelle.
 
 XII.
@@ -695,19 +700,10 @@ Art. 5 Abs. 1 und 2
 Aufgehoben
 2
 Aufgehoben
-Art. 18
-Aufgehoben
-Art. 55
-1
-Kantonale Anerkennungen von Ausbildungen und Ausbildungsabschlüs- Übergangsrecht
-sen sowie beitragsrechtliche Anerkennungen nach bisherigem Recht sind
-auch nach Inkrafttreten dieses Gesetzes wirksam.
-2
-Auf Verfahren, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, gelangen die Bestimmungen dieses Gesetzes zur Anwendung.
 
 1) AGS 1982, 966 und Änderungen gemäss Register zur AGS
 
-1.01.2011
+01.12.2012
 
 13
 
@@ -715,17 +711,28 @@ Auf Verfahren, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind,
 
 Gesetz über die Berufsbildung und weiterführende Bildungsangebote
 
+Art. 18
+Aufgehoben
+
+Übergangsrecht
+
 Referendum,
 Inkrafttreten
 
-Art. 56
+Art. 55
 1
+Kantonale Anerkennungen von Ausbildungen und Ausbildungsabschlüssen sowie beitragsrechtliche Anerkennungen nach bisherigem Recht sind
+auch nach Inkrafttreten dieses Gesetzes wirksam.
+2
+Auf Verfahren, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, gelangen die Bestimmungen dieses Gesetzes zur Anwendung.
+Art. 56
 Dieses Gesetz untersteht dem fakultativen Referendum.
 2
 Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 1).
+1
 
 1) Mit RB vom 27. November 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 14
 
-1.01.2011
+01.12.2012

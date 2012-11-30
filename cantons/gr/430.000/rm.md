@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.000"
 title: "Gesetz über die Berufsbildung und weiterführende Bildungsangebote"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/46772/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/46774/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8788"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ stoppia avair in nivel da scola auta.
 2) pagina 1937
 3) PCG 2006/2007, 981
 
-1-1-2011
+1-12-2012
 
 1
 
@@ -124,7 +124,7 @@ professiunalas spezialisadas, CSPS), CUL 2011, 29
 
 2
 
-1-1-2011
+1-12-2012
 
 Lescha davart la furmaziun professiunala
 3.
@@ -183,7 +183,7 @@ Art. 10
 Il departament relascha las disposiziuns e las decisiuns ch'el dastga Departament
 relaschar tenor questa lescha e procura per l'execuziun da la lescha.
 
-1-1-2011
+1-12-2012
 
 3
 
@@ -257,7 +257,7 @@ Art. 16
 Il contract d'emprendissadi sto vegnir inoltrà a l'uffizi per l'approvaziun, e
 quai avant che cumenzar cun la scolaziun professiunala. Il contract
 d'emprendissadi sto er vegnir approvà, sch'el vegn midà.
-1-1-2011
+1-12-2012
 
 Lescha davart la furmaziun professiunala
 
@@ -323,7 +323,7 @@ ziunadas
 qualificaziun u tar l'attestat federal professiunal basegnan ina permissiun.
 2
 Il departament conceda la permissiun, sche:
-1-1-2011
+1-12-2012
 
 5
 
@@ -394,24 +394,34 @@ contribuziun las scolas professiunalas superiuras u las instituziuns che
 porschan la furmaziun supplementara professiunala sco part essenziala da
 lur activitad.
 
-1-1-2011
+1-12-2012
 
 Lescha davart la furmaziun professiunala
 
+1-12-2012
+
 430.000
 
+7
+
+430.000
+
+Lescha davart la furmaziun professiunala
+
+Curs
+preparatorics
+
 Art. 27
-Il departament decida, tge curs preparatorics per ils examens professiunals Curs
-federals e per ils examens professiunals federals superiurs ch'il chantun preparatorics
+Il departament decida, tge curs preparatorics per ils examens professiunals
+federals e per ils examens professiunals federals superiurs ch'il chantun
 porscha u ch'el sustegna cun contribuziuns.
 
 VI.
-
-Furmaziun supplementara
+Promoziun
 
 Art. 28
 1
-Il chantun promova ina purschida da furmaziun supplementara Promoziun
+Il chantun promova ina purschida da furmaziun supplementara
 decentrala che correspunda als basegns.
 2
 Il departament decida, tge purschidas da furmaziun supplementara ch'il
@@ -426,13 +436,17 @@ professiunala e l'integraziun en il mund da lavur e da la societad;
 furmaziuns e ch'èn – pervia da lur situaziun – dischavantagiadas.
 
 VII.
+Scolas autas,
+participaziun
+
+Furmaziun supplementara
 
 Scolas autas
 
 Art. 29
 1
-L'installaziun e la gestiun d'ina scola auta senza ina instituziun Scolas autas,
-responsabla statala basegna in'approvaziun da la regenza. La permissiun participaziun
+L'installaziun e la gestiun d'ina scola auta senza ina instituziun
+responsabla statala basegna in'approvaziun da la regenza. La permissiun
 da gestiun ch'è necessaria per scolas autas e per instituziuns, che
 sumeglian scolas autas e che surdattan titels academics, po vegnir
 concedida, sche l'instituziun cumprova sin agens custs che:
@@ -444,37 +458,36 @@ vegnan fatgas ad in studi universitar.
 2
 Il chantun po pajar contribuziuns a la gestiun da scolas autas che sa
 chattan entaifer ed ordaifer il chantun.
-3
-Il chantun po sa participar a soluziuns coordinadas interchantunalas per
-manar scolas autas en il rom dals meds finanzials che vegnan mess a
-disposiziun annualmain en il preventiv.
+3 1)
+Il chantun po sa participar a soluziuns coordinadas interchantunalas
+per manar scolas autas en il rom dals meds finanzials che vegnan mess a
+disposiziun annualmain en il budget.
+1) versiun
 
-1-1-2011
+tenor l'agiunta da la lescha da finanzas dal chantun Grischun,
+DG 710.100; entrà en vigur il 1. da december 2012
 
-7
+8
 
-430.000
+1-12-2012
 
 Lescha davart la furmaziun professiunala
 
+430.000
+
 VIII. Ulteriuras purschidas e mesiras
-Chasas da dimora
-e mensas
-
-Ulteriuras
-mesiras
-
 Art. 30
 1
-La regenza è cumpetenta per conceder contribuziuns per construir, per
-endrizzar e per manar chasas da dimora, sch'igl exista in basegn per ina
+La regenza è cumpetenta per conceder contribuziuns per construir, per Chasas da dimora
+endrizzar e per manar chasas da dimora, sch'igl exista in basegn per ina e mensas
 tala chasa da dimora.
 2
 Ella è cumpetenta per conceder contribuziuns per construir e per
 endrizzar mensas en scolas.
 Art. 31
-La regenza po prender u sustegnair mesiras per mantegnair e per stgaffir
-plazzas da scolaziun en la pratica professiunala, sch'i sa mussa in
+1
+La regenza po prender u sustegnair mesiras per mantegnair e per stgaffir Ulteriuras
+plazzas da scolaziun en la pratica professiunala, sch'i sa mussa in mesiras
 dischequiliber sin il martgà per la furmaziun fundamentala professiunala.
 2
 La regenza po promover cun contribuziuns ulteriuras mesiras ed ulteriurs
@@ -487,15 +500,13 @@ da lavur;
 3. organisaziuns e projects per la coordinaziun e per la collavuraziun;
 4. projects per sviluppar la qualitad;
 5. prestaziuns spezialas ch'èn d'in interess public.
-1
 
 IX.
-Purschida
 
 Cussegliaziun da professiun, da studi e da carriera
 
 Art. 32
-Concernent la cussegliaziun da professiun, da studi e da carriera procura
+Concernent la cussegliaziun da professiun, da studi e da carriera procura Purschida
 la regenza per ina purschida decentrala che correspunda als basegns.
 
 X.
@@ -507,7 +518,7 @@ Finanziaziun
 SURPIGLIADA DALS CUSTS E CONTRIBUZIUNS
 
 Art. 33
-Cumposiziun dals Ils meds finanzials ch'èn necessaris per ademplir las incumbensas vegnan
+Ils meds finanzials ch'èn necessaris per ademplir las incumbensas vegnan Cumposiziun dals
 meds finanzials
 procurads oravant tut tras:
 1. contribuziuns da la confederaziun;
@@ -515,9 +526,11 @@ procurads oravant tut tras:
 3. contribuziuns da las vischnancas da staziunament;
 4. contribuziuns da las vischnancas;
 5. contribuziuns da las instituziuns responsablas;
-8
+1-12-2012
 
-1-1-2011
+9
+
+430.000
 
 Lescha davart la furmaziun professiunala
 6.
@@ -526,7 +539,26 @@ Lescha davart la furmaziun professiunala
 9.
 10.
 
-430.000
+Princips per
+conceder
+contribuziuns
+
+Deficit da gestiun
+imputabel
+
+Concessiun da
+contribuziuns tras
+las vischnancas
+1. purschidas
+transitoricas
+
+2. scola professiunala spezialisada, contribuziun dal lieu
+
+Ulteriuras
+contribuziuns
+communalas
+
+10
 
 contribuziuns or da las cunvegnas davart ils daners da scola;
 daners da studi e taxas da curs;
@@ -536,9 +568,8 @@ ulteriuras entradas.
 
 Art. 34
 1
-Imputabels per il subvenziunament èn unicamain ils custs ch'èn resultads Princips per
-effectivamain tar in'organisaziun dal manaschi adequata ed economica e conceder
-contribuziuns
+Imputabels per il subvenziunament èn unicamain ils custs ch'èn resultads
+effectivamain tar in'organisaziun dal manaschi adequata ed economica e
 che stattan en ina relaziun cun la scolaziun e cun la furmaziun
 supplementara professiunala.
 2
@@ -549,20 +580,16 @@ reservas e retenziuns, davart la valitaziun da la facultad, davart
 l'utilisaziun d'eventuals surplis dal retgav sco er davart la prestaziun da
 pajaments parzials u anticipads.
 Art. 35
-L'import che resta suenter ch'ils daners da scola e las taxas da curs, las Deficit da gestiun
-contribuziuns or da cunvegnas davart las taxas da scola, las imputabel
+L'import che resta suenter ch'ils daners da scola e las taxas da curs, las
+contribuziuns or da cunvegnas davart las taxas da scola, las
 indemnisaziuns per prestaziuns da servetsch e las ulteriuras entradas èn
 vegnids deducids dals custs imputabels, vala sco deficit da gestiun che po
 vegnir mess a quint per il subvenziunament.
 Art. 36
 1
-Dal total dals deficits da manaschi da las purschidas transitoricas che han Concessiun da
-tras
-instituziuns responsablas betg chantunalas surpiglian las vischnancas 43 contribuziuns
-las vischnancas
-1. purschidas
+Dal total dals deficits da manaschi da las purschidas transitoricas che han
+instituziuns responsablas betg chantunalas surpiglian las vischnancas 43
 pertschient.
-transitoricas
 2
 Las parts communalas vegnan calculadas resguardond la forza finanziala
 tenor il dumber d'abitantas e d'abitants. En quest connex dastga importar
@@ -570,61 +597,45 @@ la tariffa per abitanta e per abitant da las vischnancas da la gruppa da forza
 finanziala 1 maximalmain il traidubel da la tariffa da la gruppa da forza
 finanziala 5.
 Art. 37
-Dal deficit da manaschi d'ina scola professiunala spezialisada cun ina 2. scola professpezialiinstituziun responsabla betg chantunala surpiglia la vischnanca da siunala
-sada, contribustaziunament 2 pertschient sco contribuziun dal lieu.
-ziun dal lieu
+Dal deficit da manaschi d'ina scola professiunala spezialisada cun ina
+instituziun responsabla betg chantunala surpiglia la vischnanca da
+staziunament 2 pertschient sco contribuziun dal lieu.
 Art. 38
 1
-Dal total dals deficits da manaschi da las scolas professiunalas Ulteriuras
-spezialisadas che han instituziuns responsablas betg chantunalas e da la contribuziuns
-communalas
+Dal total dals deficits da manaschi da las scolas professiunalas
+spezialisadas che han instituziuns responsablas betg chantunalas e da la
 contribuziun a scolas professiunalas spezialisadas extrachantunalas ed a
-1-1-2011
+1-12-2012
 
-9
+Lescha davart la furmaziun professiunala
 
 430.000
 
-Lescha davart la furmaziun professiunala
 curs professiunals interchantunals surpiglian las vischnancas 53
 pertschient.
 2
 La calculaziun da las parts communalas vegn fatga tenor las reglas che
 valan per las purschidas transitoricas.
-
-Contribuziuns
-d'instituziuns
-responsablas
-privatas
-
-Cumpensaziun
-dal deficit tras il
-chantun
-
-Surpigliada dals
-custs tras il
-chantun
-
-Contribuziuns dal
-chantun
-1. en general
-
-10
-
 Art. 39
-Las instituziuns responsablas da la scola professiunala d'hotellaria dal
-Grischun ch'è renconuschida sin basa dal dretg da contribuziun, da scolas
-professiunalas superiuras u d'instituziuns che porschan la furmaziun
+Las instituziuns responsablas da la scola professiunala d'hotellaria dal Contribuziuns
+Grischun ch'è renconuschida sin basa dal dretg da contribuziun, da scolas d'instituziuns
+responsablas
+professiunalas superiuras u d'instituziuns che porschan la furmaziun privatas
 supplementara professiunala sco in element essenzial da lur activitad
 pajan in'atgna contribuziun da 2,5 pertschient dal deficit da manaschi.
 Art. 40
-Il chantun surpiglia ils deficits da manaschi da las purschidas transitoricas,
-da las scolas professiunalas spezialisadas sco er d'autras instituziuns renconuschidas sin basa dal dretg da contribuziun che restan suenter la deducziun da las contribuziuns dal lieu, da las contribuziuns communalas e
+Il chantun surpiglia ils deficits da manaschi da las purschidas transitoricas, Cumpensaziun
+deficit tras il
+da las scolas professiunalas spezialisadas sco er d'autras instituziuns ren- dal
+chantun
+conuschidas sin basa dal dretg da contribuziun che restan suenter la deducziun da las contribuziuns dal lieu, da las contribuziuns communalas e
 da las contribuziuns d'instituziuns responsablas.
 Art. 41
 1
-Il chantun surpiglia ils custs che resultan da cunvegnas dal dretg
-administrativ, e quai suenter avair deducì eventualas contribuziuns da las
+Il chantun surpiglia ils custs che resultan da cunvegnas dal dretg Surpigliada dals
+tras il
+administrativ, e quai suenter avair deducì eventualas contribuziuns da las custs
+chantun
 vischnancas.
 2
 Sche la lescha na dispona betg autramain surpiglia il chantun ils custs
@@ -632,8 +643,10 @@ che resultan da la realisaziun d'examens e d'autras proceduras da
 qualificaziun sco er da la controlla dal stadi da scolaziun en la furmaziun
 fundamentala professiunala.
 Art. 42
-Il chantun paja contribuziuns en l'autezza da 40 fin 80 pertschient dals
-custs che la regenza designescha sco imputabels, numnadamain als custs
+1
+Il chantun paja contribuziuns en l'autezza da 40 fin 80 pertschient dals Contribuziuns dal
+custs che la regenza designescha sco imputabels, numnadamain als custs chantun
+1. en general
 da:
 1. lavuratoris d'emprendissadi;
 2. curs intermanaschials;
@@ -648,29 +661,30 @@ prestaziun u en il rom d'in preventiv global.
 3
 En cas d'ina situaziun finanziala difficila cumprovada po il cussegl grond
 conceder – en il rom dal preventiv – contribuziuns supplementaras ad
-1
+1-12-2012
 
-1-1-2011
-
-Lescha davart la furmaziun professiunala
+11
 
 430.000
 
+Lescha davart la furmaziun professiunala
 instituziuns da la furmaziun professiunala sin territori chantunal, da las
 qualas ils custs da gestiun na vegnan betg cuvrids da prestaziuns publicas.
+
+2. contribuziuns
+ad ulteriuras
+mesiras
+
 Art. 43
 1
-Il departament è cumpetent per sustegnair ulteriuras mesiras cun 2. contribuziuns
-ulteriuras
-contribuziuns fin maximalmain 80 pertschient dals custs che la regenza ad
-mesiras
+Il departament è cumpetent per sustegnair ulteriuras mesiras cun
+contribuziuns fin maximalmain 80 pertschient dals custs che la regenza
 designescha sco imputabels.
 2
 Contribuziuns fin 50 000 francs po il departament deliberar sco
 pauschalas.
 Art. 44
-1
-L'uffizi dispona l'autezza da las contribuziuns da gestiun dal chantun e Procedura
+L'uffizi dispona l'autezza da las contribuziuns da gestiun dal chantun e
 da las vischnancas en il rom dal preventiv da las instituziuns ch'è vegnì
 approvà. I pon vegnir fatgs pajaments parzials fin a 100 pertschient da la
 contribuziun chantunala presumptiva e da la contribuziun che las
@@ -679,10 +693,19 @@ purschidas transitoricas.
 2
 La reducziun u la restituziun da contribuziuns sa drizza tenor las
 disposiziuns da la legislaziun davart las finanzas dal chantun Grischun.
-Art. 45
+
+Procedura
+
 1
-Contribuziuns dal chantun a construcziuns novas, a midadas da Contribuziuns da
-construcziun, ad engrondiments, a sanaziuns sco er ad ils indrizs ch'èn construcziun
+
+Contribuziuns da
+construcziun
+
+1
+
+Art. 45
+Contribuziuns dal chantun a construcziuns novas, a midadas da
+construcziun, ad engrondiments, a sanaziuns sco er ad ils indrizs ch'èn
 colliads cun quai e ch'èn previs per purschidas tenor questa lescha
 importan maximalmain 80 pertschient dals custs imputabels, sche las
 contribuziuns annualas da gestiun na cuntegnan betg gia ina part
@@ -693,12 +716,15 @@ chantun restan resalvadas las cumpetenzas finanzialas tenor la
 constituziun chantunala.
 
 2.
+Taxas
+
+12
 
 TAXAS ED ADOSSAMENT DALS CUSTS
 
 Art. 46
 1
-Sch'il dretg federal, sch'il dretg chantunal u sch'il dretg da concordat na Taxas
+Sch'il dretg federal, sch'il dretg chantunal u sch'il dretg da concordat na
 prevesan betg in'exemziun da taxas, fixescha la regenza las taxas per las
 suandantas prestaziuns:
 1. frequentaziun da purschidas transitoricas;
@@ -707,13 +733,12 @@ per absolvents ordaifer ina scolaziun reglada;
 3. proceduras d'admissiun e d'examen ordaifer la furmaziun
 fundamentala professiunala;
 
-1-1-2011
+1-12-2012
 
-11
+Lescha davart la furmaziun professiunala
 
 430.000
 
-Lescha davart la furmaziun professiunala
 4.
 
 procedura per constatar l'equivalenza d'ina furmaziun betg
@@ -726,22 +751,15 @@ per il champ d'applicaziun da questa lescha.
 Cun fixar las taxas ston er vegnir resguardads il temp impundì ed ils
 custs ch'èn resultads, per daners da scola e da curs il dumber da las
 lecziuns per semester. Las taxas na ston betg cuvrir ils custs.
-
-Adossament dals
-custs
-1. meds d'instrucziun e spesas
-
-2. procedura da
-qualificaziun
-
 Art. 47
-Ils custs per ils meds d'instrucziun persunals e per il material d'instrucziun
-persunal sco er las spesas per emnas da studi e per excursiuns van sin
-donn e cust da l'emprendista u da l'emprendist.
+Ils custs per ils meds d'instrucziun persunals e per il material d'instrucziun Adossament dals
+persunal sco er las spesas per emnas da studi e per excursiuns van sin custs
+1. meds d'instrucdonn e cust da l'emprendista u da l'emprendist.
+ziun e spesas
 Art. 48
 1
-Custs da material e custs da locaziun per locals che resultan tar ils
-examens per acquistar l'attestat da qualificaziun e l'attest professiunal
+Custs da material e custs da locaziun per locals che resultan tar ils 2. procedura da
+examens per acquistar l'attestat da qualificaziun e l'attest professiunal qualificaziun
 vegnan mess a quint proporziunalmain a las instituziuns che porschan la
 furmaziun en la pratica professiunala.
 2
@@ -754,36 +772,42 @@ per candidats da scolas privatas betg subvenziunadas vegnan mess a quint
 a la scola.
 
 3.
-Collavuraturas e
-collavuraturs en
-uffizi accessoric
 
 INDEMNISAZIUNS
 
 Art. 49
-La regenza regla l'indemnisaziun per expertas e per experts per las
-proceduras da qualificaziun. Commembras e commembers da la
+La regenza regla l'indemnisaziun per expertas e per experts per las Collavuraturas e
+en
+proceduras da qualificaziun. Commembras e commembers da la collavuraturs
+uffizi accessoric
 cumissiun sco er autras collavuraturas ed auters collavuraturs en uffizi
 accessoric vegnan indemnisads tenor l'ordinaziun davart ils collavuraturs
 en uffizi accessoric dal chantun Grischun 1).
 
 1) DG 170.420
 
-12
+1-12-2012
 
-1-1-2011
+13
+
+430.000
 
 Lescha davart la furmaziun professiunala
 
 XI.
+Via giudiziala
 
-430.000
+Instanza penala
+
+Retratga da la
+permissiun
+d'instruir
 
 Giurisdicziun
 
 Art. 50
 1
-Recurs cunter notas da semester da scolas professiunalas spezialisadas Via giudiziala
+Recurs cunter notas da semester da scolas professiunalas spezialisadas
 che vegnan surpigliadas per ils examens finals d'emprendissadi pon vegnir
 inoltrads entaifer 10 dis tar il gremi cumpetent da la scola. Quel decida
 definitivamain.
@@ -796,15 +820,15 @@ Cunter disposiziuns da purschidras e da purschiders che han ina
 incumbensa chantunala poi vegnir fatg recurs administrativ tar il
 departament.
 Art. 51 2)
-Surpassaments da las prescripziuns da la lescha federala davart la Instanza penala
+Surpassaments da las prescripziuns da la lescha federala davart la
 furmaziun professiunala 3) vegnan chastiads dal departament. La
 procedura sa drizza tenor las disposiziuns davart la procedura penala
 davant autoritads administrativas.
+
 Art. 52
 1
-Il departament po retrair la permissiun d'instruir e remartgar la retratga Retratga da la
-en il diplom d'instrucziun, sche la qualificaziun per instruir manca. Sche permissiun
-d'instruir
+Il departament po retrair la permissiun d'instruir e remartgar la retratga
+en il diplom d'instrucziun, sche la qualificaziun per instruir manca. Sche
 las relaziuns sa midan essenzialmain, po il departament revocar la retratga
 ed emetter per la persuna pertutgada in diplom d'instrucziun senza
 remartga.
@@ -822,29 +846,25 @@ glista naziunala davart persunas d'instrucziun senza permissiun d'instruir.
 vigur il 1. da schaner 2011
 3) CS 412.10
 
-1-1-2011
+14
 
-13
-
-430.000
+1-12-2012
 
 Lescha davart la furmaziun professiunala
 
 XII.
-Aboliziun dal
-dretg vertent
 
-Midada dal dretg
-vertent
+430.000
 
 Disposiziuns finalas
 
 Art. 53
-La lescha davart la furmaziun professiunala en il chantun Grischun
-(lescha chantunala davart la furmaziun professiunala) dals 6 da zercladur
+La lescha davart la furmaziun professiunala en il chantun Grischun Aboliziun dal
+(lescha chantunala davart la furmaziun professiunala) dals 6 da zercladur dretg vertent
 1982 1) vegn abolida.
 Art. 54
-La lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials dals
+La lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials dals Midada dal dretg
+vertent
 22 da settember 2002 (DG 432.000) vegn midada sco suonda:
 Art. 1 al. 1
 1
@@ -854,38 +874,38 @@ quest sectur da scolaziun.
 Art. 3
 abolì
 Art. 4
+1
 abolì
 2
 Il cussegl grond decida en atgna cumpetenza davart la gestiun d'ina
 scola auta professiunala en il center chantunal da furmaziun.
-1
-
 Art. 5 al. 1 e 2
+1
 abolì
 2
 abolì
-1
-
 Art. 18
 abolì
-
-Dretg transitoric
-
 Art. 55
-Renconuschientschas chantunalas da scolaziuns e da certificats da
+1
+Renconuschientschas chantunalas da scolaziuns e da certificats da Dretg transitoric
 scolaziun sco er renconuschientschas sin basa dal dretg da contribuziun
 ch'èn vegnidas dadas tenor il dretg vertent mantegnan lur vigur legala er
 suenter che questa lescha è entrada en vigur.
 2
 Per proceduras ch'èn pendentas il mument da l'entrada en vigur da questa
 lescha vegnan applitgadas las disposiziuns da questa lescha.
-1
 
 1) CUL 1982, 966 e midadas tenor il register da la CUL
 
-14
+1-12-2012
 
-1-1-2011
+15
+
+430.000
+
+Referendum,
+entrada en vigur
 
 Lescha davart la furmaziun professiunala
 
@@ -895,13 +915,8 @@ Questa lescha è suttamessa al referendum facultativ.
 2
 La regenza fixescha il termin da l'entrada en vigur da questa lescha 1).
 
-430.000
-
-Referendum,
-entrada en vigur
-
 1) messa en vigur cun CR dals 27 da november 2007 per il 1. da schaner 2008
 
-1-1-2011
+16
 
-15
+1-12-2012
