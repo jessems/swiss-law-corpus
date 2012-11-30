@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20120101-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ fabbricati conformemente a prescrizioni tecniche estere e
 la loro sorveglianza sul mercato
 (Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere, OIPPE)
-del 19 maggio 2010 (Stato 1° gennaio 2012)
+del 19 maggio 2010 (Stato 1° dicembre 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16a capoverso 2 lettera e, nonché 31 capoverso 1 della
@@ -75,11 +75,11 @@ chimici, ORRPChim),
 pitture e lacche, sigillanti, prodotti tessili, materie plastiche e gomma
 che contengono cloroparaffine a catena breve vietate secondo l’allegato
 1.2 ORRPChim,
-sostanze e preparati pericolosi che non recano sull’etichetta l’indicazione del fabbricante secondo l’articolo 39 capoverso 1 lettera b
-dell’ordinanza del 18 maggio 20054 sui prodotti chimici (OPChim),
-nonché sostanze e preparati secondo l’articolo 52 OPChim le cui schede
-di dati di sicurezza non contengono tutti i dati di cui all’articolo 53
-capoverso 1quater OPChim,
+sostanze e preparati pericolosi che non recano sull’etichetta l’indicazione del fabbricante secondo l’articolo 39 lettera b dell’ordinanza del
+18 maggio 20054 sui prodotti chimici (OPChim), i seguenti prodotti
+trattati con prodotti chimici o contenenti prodotti chimici secondo
+l’articolo 52 OPChim le cui schede di dati di sicurezza non contengono
+tutti i dati di cui all’articolo 53 capoverso 2 OPChim,
 sostanze stabili nell’aria nonché preparati e prodotti contenenti simili
 sostanze che non soddisfano le esigenze di cui agli allegati 1.5, 2.3, 2.9,
 2.10, 2.11 e 2.12 ORRPChim,
@@ -123,8 +123,8 @@ tabacco in combinato disposto con l’articolo 31 dell’ordinanza del
 cui imballaggio non reca le illustrazioni che completano le avvertenze
 
 RS 814.81
-Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5821).
+Nuovo testo giusta il n. 5 dell’all. all’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6103).
 RS 813.11
 RS 817.022.110
 RS 680.11
@@ -247,7 +247,8 @@ RS 742.101
 RS 742.141.1
 RS 742.141.11
 RS 734.0
-RS 734.42
+[RU 1995 1024, 1997 1008 all. n. 5 1016 all. 5, 1998 54 all. n. 6, 2000 741 art. 10 n. 1
+762 n. II 5, 2009 6243 all. 3 n. 6. RU 2011 6233 all. 2 n. I]
 RS 814.318.142.1
 RS 941.31
 RS 730.01
