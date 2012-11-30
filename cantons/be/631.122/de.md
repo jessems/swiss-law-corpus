@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.122"
 title: "Einführungsverordnung zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im Bereich Wald"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/131080/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/131083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23309"
 format: "pdf"
 ---
@@ -91,13 +91,16 @@ entstehenden, beitragsberechtigten Kosten nicht überschreiten.
 Art. 5
 Änderung eines Erlasses
 Die Kantonale Waldverordnung vom 29. Oktober 1997 (KWaV [BSG 921.111]) wird wie folgt geändert:
-Art. 6
+Art. 6 [Fassung vom 4. 7. 2012]
 Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2008 in Kraft und gilt längstens bis am 31. Dezember 2012.
+Diese Verordnung tritt am 1. Januar 2008 in Kraft und gilt längstens bis am 31. Dezember 2013.
 Bern, 24. Oktober 2007
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 Anhang
-24.10.2007 E V
+24.10.2007 EV
 BAG 07–129, in Kraft am 1. 1. 2008
+Änderungen
+4.7.2012 EV
+BAG 12–62, in Kraft am 1. 12. 2012
