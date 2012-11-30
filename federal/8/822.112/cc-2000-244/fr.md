@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordonnance 2 du 10 mai 2000 relative à la loi sur le travail (OLT 2) (Dispositions spéciales pour certaines catégories d'entreprises ou de travailleurs)"
 short: "OLT 2"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20100101-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ relative à la loi sur le travail
 (OLT 2)
 (Dispositions spéciales pour certaines catégories d’entreprises
 ou de travailleurs)
-du 10 mai 2000 (Etat le 1er janvier 2010)
+du 10 mai 2000 (Etat le 1er décembre 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 27 de la loi du 13 mars 1964 sur le travail1 (loi),
@@ -49,7 +49,7 @@ plus, indépendamment de leur taux d’occupation.
 a.
 
 une entreprise appartient à l’une des catégories d’entreprises énumérées à la
-section 3 de la présente ordonnance, ou
+section 3 de la présente ordonnance; ou
 
 b.
 
@@ -116,7 +116,7 @@ Prolongation de la semaine de travail
 a.
 
 s’ils bénéficient d’un minimum de trois jours de congé immédiatement
-après, et
+après; et
 
 b.
 
@@ -131,12 +131,12 @@ si la semaine de cinq jours est observée en moyenne durant l’année civile.
 a.
 
 si la durée quotidienne du travail s’inscrivant dans le travail de jour ou le
-travail du soir n’excède pas neuf heures,
+travail du soir n’excède pas neuf heures;
 
 b.
 
 si la durée maximale du travail hebdomadaire est observée en moyenne sur
-deux semaines, et
+deux semaines; et
 
 c.
 
@@ -206,8 +206,8 @@ a.
 5
 
 que la durée du travail soit de dix heures au maximum et qu’elle soit en
-grande partie composée de temps de présence, ou
-Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
+grande partie composée de temps de présence; ou
+Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
 Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6549).
@@ -220,7 +220,7 @@ b.
 Protection des travailleurs
 
 que le travail effectif soit de huit heures au maximum; l’intégralité des douze
-heures compte alors comme temps de travail. 6
+heures compte alors comme temps de travail.6
 
 3 La
 
@@ -308,7 +308,7 @@ Cliniques et hôpitaux
 
 applicables aux cliniques et hôpitaux et aux travailleurs qu’ils occupent
 l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les art. 5, 7, al. 2, 8, al. 2, 8a,
-9, 10, al. 2, et 12, al. 2. 7
+9, 10, al. 2, et 12, al. 2.7
 
 2 Sont réputés cliniques et hôpitaux les établissements pour malades, accidentés et
 
@@ -320,7 +320,7 @@ Maisons et internats
 1 Sont applicables aux maisons et internats et aux travailleurs qu’ils affectent à
 
 l’encadrement des pensionnaires l’art. 4 pour toute la nuit et tout le dimanche, ainsi
-que les art. 7, al. 2, 8, al. 1, 9, 10, al. 2, 12, al. 2 et 14, al. 1. 8
+que les art. 7, al. 2, 8, al. 1, 9, 10, al. 2, 12, al. 2 et 14, al. 1.8
 2 Sont réputés maisons et internats les homes d’enfants, les maisons d’éducation,
 
 d’apprentissage, de formation et de travail, les maisons de retraite, établissements de
@@ -411,9 +411,9 @@ que les art. 8, al. 1, et 12, al. 2.
 
 Introduit par le ch. I de l’O du 18 mai 2004 (RO 2004 3045). Nouvelle teneur selon le
 ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6549).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
 
 O 2 relative à la loi sur le travail
@@ -473,16 +473,16 @@ l’art. 4, al. 2, pour tout le dimanche, ainsi que les art. 8, al. 1, 12, al. 1
 16
 17
 
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juillet 2005
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2525).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
 RS 935.52
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
 
 7
@@ -550,24 +550,23 @@ Boulangeries, pâtisseries et confiseries
 1 Sont applicables aux boulangeries, pâtisseries et confiseries, ainsi qu’aux travail-
 
 leurs qu’elles affectent à la confection d’articles de boulangerie, pâtisserie et confiserie, l’art. 4 pour toute la nuit pendant deux jours par semaine, pour la nuit à partir
-de 1 heure les autres jours, et pour tout le dimanche, ainsi que les art. 10, al. 4 et 5,
-11, 12, al. 2, et 13.20
+
 18
 19
-20
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
-Introduit par le ch. I de l’O du 10 mars 2006 (RO 2006 963).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 3045).
+Introduit par le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 963).
 
 O 2 relative à la loi sur le travail
 
 822.112
 
+de 1 heure les autres jours, et pour tout le dimanche, ainsi que les art. 10, al. 4 et 5,
+11, 12, al. 2, et 13.20
 2 Sont applicables aux magasins dans les boulangeries, pâtisseries et confiseries et
 
 aux travailleurs qu’ils affectent à la vente l’art. 4, al. 2, pour tout le dimanche, ainsi
@@ -616,15 +615,13 @@ ou de photographie
 
 presse ou de photographie ainsi qu’aux travailleurs qu’elles occupent l’art. 4 pour
 toute la nuit et pour tout le dimanche, de même que les art. 8, al. 1, 11, 12, al. 1, et
-13, pour autant que le travail de nuit ou du dimanche soit nécessaire à la garantie
-d’actualité.22
 
+20
 21
-22
 
-Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
+Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
 
 9
@@ -633,6 +630,8 @@ Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er
 
 Protection des travailleurs
 
+13, pour autant que le travail de nuit ou du dimanche soit nécessaire à la garantie
+d’actualité.22
 2 L’art. 12, al. 2, est applicable, en lieu et place de l’art. 12, al. 1, aux travailleurs
 occupés dans le cadre de la rédaction sportive.
 3 Sont réputées rédactions de journaux ou de périodiques ou agences de presse ou de
@@ -650,7 +649,7 @@ diffusion de leurs émissions l’art. 4 pour toute la nuit et tout le dimanche,
 les art. 5, 6, 7, al. 1, 8, al. 1, 9, 10, al. 3, 11, 12, al. 1, et 13.23
 2 Les art. 6, 7, al. 1, et 8, al. 1, s’appliquent uniquement aux travailleurs intervenant
 
-dans le cadre de productions de longue durée sans interruption. 24
+dans le cadre de productions de longue durée sans interruption.24
 3 L’art. 12, al. 2, est applicable, en lieu et place de l’art. 12, al. 1, aux travailleurs
 affectés à la préparation, à la production, à l’enregistrement ou à la diffusion
 d’émissions concernant des manifestations sportives.
@@ -679,18 +678,14 @@ Centraux téléphoniques
 applicable aux centraux téléphoniques et aux travailleurs qu’ils occupent
 l’art. 4 pour toute la nuit et tout le dimanche ainsi que pour le travail continu.
 
-2 L’al. 1 n’est pas applicable aux travailleurs qui, en sus de la prestation de services
-
-exclusivement téléphoniques, fournissent des prestations commerciales telles que
-télémarketing ou télévente de marchandises ou de prestations.
-3 Sont réputées centraux téléphoniques les entreprises dont l’activité consiste à four-
-
-nir des renseignements ou à recevoir et à transmettre des appels ou des ordres à partir d’un central.
+22
 23
 24
 
 10
 
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6549).
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
@@ -698,9 +693,16 @@ Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1e
 
 O 2 relative à la loi sur le travail
 
-Art. 34
-
 822.112
+
+2 L’al. 1 n’est pas applicable aux travailleurs qui, en sus de la prestation de services
+
+exclusivement téléphoniques, fournissent des prestations commerciales telles que
+télémarketing ou télévente de marchandises ou de prestations.
+3 Sont réputées centraux téléphoniques les entreprises dont l’activité consiste à four-
+
+nir des renseignements ou à recevoir et à transmettre des appels ou des ordres à partir d’un central.
+Art. 34
 
 Banques, commerce des valeurs mobilières, bourses,
 de même que leurs sociétés communes
@@ -744,15 +746,6 @@ Musiciens professionnels
 
 Sont applicables aux travailleurs participant à l’exécution d’œuvres musicales
 l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les art. 12, al. 2, et 13.
-Art. 37
-
-Etablissements cinématographiques
-
-Sont applicables aux établissements cinématographiques, dont l’activité consiste à
-projeter des films cinématographiques à titre professionnel et aux travailleurs qu’ils
-occupent l’art. 4 pour la nuit jusqu’à 2 h et pour tout le dimanche ainsi que l’art. 12,
-al. 2.
-
 25
 
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
@@ -761,9 +754,17 @@ Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1e
 11
 
 822.112
-Art. 38
+Art. 37
 
 Protection des travailleurs
+
+Etablissements cinématographiques
+
+Sont applicables aux établissements cinématographiques, dont l’activité consiste à
+projeter des films cinématographiques à titre professionnel et aux travailleurs qu’ils
+occupent l’art. 4 pour la nuit jusqu’à 2 h et pour tout le dimanche ainsi que l’art. 12,
+al. 2.
+Art. 38
 
 Cirques
 
@@ -803,7 +804,21 @@ ments de sports, ainsi qu’au service à la clientèle, à son assistance et à
 2 L’application des art. 4, al. 1, et 10, al. 3, se limite aux cas où le travail de nuit est
 nécessaire pour entretenir les installations.
 
+26
+27
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+
+O 2 relative à la loi sur le travail
+
 Art. 41
+
+822.112
 
 Remontées mécaniques
 
@@ -816,24 +831,7 @@ nécessaire pour entretenir les installations.
 3 Sont réputées remontées mécaniques les entreprises non titulaires d’une concession
 
 fédérale, dont l’activité consiste à exploiter des installations de transport de personnes.
-26
-27
-28
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 3045).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 3045).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 3045).
-
-O 2 relative à la loi sur le travail
-
 Art. 4229
-
-822.112
 
 Campings
 
@@ -872,7 +870,24 @@ Musées et entreprises d’exposition
 
 1 Sont applicables aux musées et entreprises d’exposition et aux travailleurs qu’ils
 
-affectent au service à la caisse, aux stands de vente et au vestiaire, aux visites guidées, à la surveillance et à l’entretien technique, l’art. 4, al. 2, pour tout le dimanche,
+affectent au service à la caisse, aux stands de vente et au vestiaire, aux visites gui28
+29
+30
+
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6549).
+
+13
+
+822.112
+
+Protection des travailleurs
+
+dées, à la surveillance et à l’entretien technique, l’art. 4, al. 2, pour tout le dimanche,
 ainsi que les art. 12, al. 2, et 13.
 2 Sont réputées musées et entreprises d’exposition les entreprises dont l’activité con-
 
@@ -883,24 +898,7 @@ Personnel en charge de la surveillance et du gardiennage
 
 Sont applicables aux travailleurs affectés à des tâches de surveillance et de gardiennage l’art. 4 pour toute la nuit, tout le dimanche et pour le travail continu, ainsi que
 les art. 6, 8, al. 1, 9, 10, al. 4 et 5, 12, al. 2, et 13.
-
-29
-30
-31
-
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 3045).
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6549).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 3045).
-
-13
-
-822.112
 Art. 46
-
-Protection des travailleurs
 
 Entreprises de la branche automobile
 
@@ -923,20 +921,35 @@ perturbations des services de vol ou d’y remédier.
 
 qui fournissent des prestations servant à garantir la bonne marche des services de
 vol.
-Art. 48
+Art. 4832
 
 Entreprises de construction et d’entretien d’installations ferroviaires
 
-Est applicable aux entreprises de construction et d’entretien d’installations ferroviaires et aux travailleurs qu’elles affectent à l’entretien et à la rénovation des installations ferroviaires, telles qu’installations des voies ferrées, approvisionnement en
+Sont applicables aux entreprises de construction et d’entretien d’installations ferroviaires et aux travailleurs qu’elles affectent à l’entretien et à la rénovation des installations ferroviaires, telles qu’installations des voies ferrées, approvisionnement en
 électricité, dispositifs de commande et sécurité pour la circulation ferroviaire, l’art. 4
-pour toute la nuit et pour tout le dimanche, pour autant que cela soit nécessaire à la
-bonne marche des services ferroviaires.
+pour toute la nuit et pour tout le dimanche, et l’art. 12, al. 1, pour autant que cela soit
+nécessaire à la bonne marche des services ferroviaires.
 Art. 49
 
 Entreprises d’approvisionnement en énergie et en eau
 
 Est applicable aux entreprises qui assurent l’approvisionnement en électricité, en
 gaz, en chaleur ou en eau et aux travailleurs qu’elles affectent à la production et à la
+
+31
+32
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6009).
+
+O 2 relative à la loi sur le travail
+
+822.112
+
 bonne marche de la distribution l’art. 4 pour toute la nuit et tout le dimanche ainsi
 que pour le travail continu.
 Art. 50
@@ -956,16 +969,10 @@ exclusivement ou principalement, dans une entreprise assujettie à la présente 
 pour autant que:
 a.
 
-14
-
 l’entreprise ayant recours à ces travailleurs fasse effectivement usage des
 dispositions spéciales correspondantes, et que
 
-O 2 relative à la loi sur le travail
-
 b.
-
-822.112
 
 l’intervention, de nuit ou le dimanche, des travailleurs affectés au nettoyage
 soit nécessaire à la bonne marche de l’entreprise ayant recours à leurs services.
@@ -981,14 +988,28 @@ Entreprises de traitement de produits de l’agriculture
 
 travailleurs qu’elles occupent l’art. 4 pour toute la nuit et tout le dimanche, les art. 5,
 8, al. 1, 9, 10, al. 1, 11, 12, al. 1, 13 et 14, al. 2, pour autant que le maintien de la
-qualité des produits exige leur traitement sans délai.32
+qualité des produits exige leur traitement sans délai.33
 2 L’application des art. 5, 8, al. 1, 9, 10, al. 1, et 11 se limite à la sauvegarde de la
 
-fraîcheur des produits en période de récolte exclusivement.33
+fraîcheur des produits en période de récolte exclusivement.34
 3 Sont réputées entreprises de traitement de produits de l’agriculture les entreprises
 
 dont l’activité consiste à préparer, stocker, traiter, prendre en dépôt-vente ou distribuer des produits végétaux tels que fruits, légumes, pommes de terre, champignons
 comestibles ou fleurs coupées.
+
+33
+34
+
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+
+15
+
+822.112
+
+Protection des travailleurs
 
 Section 4
 
@@ -999,31 +1020,19 @@ Art. 53
 Abrogation de l’ancien droit
 
 L’ordonnance II du 14 janvier 1966 concernant l’exécution de la loi fédérale sur le
-travail dans l’industrie, l’artisanat et le commerce (Dispositions spéciales pour certaines catégories d’entreprises ou de travailleurs)34 est abrogée.
-Art. 5435
+travail dans l’industrie, l’artisanat et le commerce (Dispositions spéciales pour certaines catégories d’entreprises ou de travailleurs)35 est abrogée.
+Art. 5436
 Art. 55
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2000.
 
-32
-33
-34
 35
-
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 3045).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 3045).
-[RO 1966 119 1587 ch. III]
-Abrogé par le ch. IV 38 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-
-15
-
-822.112
+36
 
 16
 
-Protection des travailleurs
+[RO 1966 119 1587 ch. III]
+Abrogé par le ch. IV 38 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
