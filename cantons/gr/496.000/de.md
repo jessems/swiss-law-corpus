@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.000"
 title: "Gesetz über den Natur- und Heimatschutz im Kanton Graubünden"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/46128/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/46131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8630"
 format: "pdf"
 ---
@@ -35,19 +35,20 @@ d) die Förderung von Massnahmen zu Gunsten von Natur und Landschaft, der Denkma
 2
 Dieses Gesetz ergänzt die Bundesgesetzgebung über den Natur- und Heimatschutz (Bundesgesetzgebung) 4) und regelt deren Vollzug.
 Art. 2
-1
 Der Kanton vollzieht die Bundesgesetzgebung 5) sowie die kantonale Zuständigkeit
 Natur- und Heimatschutzgesetzgebung, soweit dafür nicht das kantonale
 Recht die Gemeinden für zuständig erklärt.
 2
 Die Regierung bezeichnet das zuständige Departement sowie die Fachstellen für Natur und Landschaft, für Denkmalpflege und für Archäologie.
+1
+
 1) GRP 2010/2011, 267
 2) BR 110.100
 3) Seite 215
 4) SR 451
 5) SR 451
 
-1.07.2011
+01.12.2012
 
 1
 
@@ -104,7 +105,7 @@ Grundeigentümer werden benachrichtigt.
 2
 Während der Auflage haben die Gemeinden und die betroffenen Grundeigentümerinnen und Grundeigentümer Gelegenheit zur Stellungnahme.
 
-1.07.2011
+01.12.2012
 
 Kantonales Natur- und Heimatschutzgesetz
 
@@ -115,6 +116,7 @@ den Gemeinden und den Mitwirkenden in geeigneter Form bekannt gegeben.
 3
 
 Art. 6
+1
 Die Inventare bilden Grundlagen im Sinne der Raumplanungsgesetzge- 3. Rechtswirkungen
 bung und entfalten ausschliesslich amtsinterne Wirkung.
 2
@@ -122,11 +124,9 @@ Solange über die Aufnahme eines inventarisierten Objektes in der
 Grundordnung nicht rechtsverbindlich entschieden ist, entfalten die entsprechenden Inventare im Baubewilligungsverfahren keine Wirkung.
 3
 Der rechtlich verbindliche Schutz der inventarisierten Objekte, die Abwägung mit entgegenstehenden Interessen und der individuelle Rechtsschutz der betroffenen Grundeigentümerinnen und Grundeigentümer erfolgen im Rahmen der planerischen Verfahren.
-1
-
 Art. 7
-Die zuständigen Behörden des Kantons und der Gemeinden treffen VollzugsMassnahmen zur Verhinderung von Beeinträchtigungen sowie zur Erhal- instrumente
-tung, Aufwertung und Pflege von schutzwürdigen Objekten durch:
+Die zuständigen Behörden des Kantons und der Gemeinden treffen Mass- Vollzugsnahmen zur Verhinderung von Beeinträchtigungen sowie zur Erhaltung, instrumente
+Aufwertung und Pflege von schutzwürdigen Objekten durch:
 a) Instrumente des Raumplanungsrechts;
 b) Verfügungen über Einzelobjekte;
 c) Vereinbarungen mit Grundeigentümerinnen und Grundeigentümern
@@ -148,7 +148,7 @@ e) bei der Unterschutzstellung schutzwürdiger Objekte durch den Kanton;
 f) beim Entscheid über Beiträge, welche in Anwendung dieses Gesetzes
 an Grossprojekte ausgerichtet werden.
 
-1.07.2011
+01.12.2012
 
 3
 
@@ -221,7 +221,7 @@ Die Höhe der Ersatzpflicht richtet sich nach der Empfindlichkeit und Besonderhe
 Die Regierung kann auf Gesuch hin die Verursachenden eines Eingriffs
 in kantonal geschützte Landschaften von der Ersatzpflicht befreien oder
 diese reduzieren. Sie berücksichtigt dabei insbesondere die ökologischen
-1.07.2011
+01.12.2012
 
 Kantonales Natur- und Heimatschutzgesetz
 
@@ -230,8 +230,9 @@ Kantonales Natur- und Heimatschutzgesetz
 Leistungen des Kantons und der Gemeinden und die bereits getroffenen
 Schutzmassnahmen.
 Art. 14
-Ist es den Verursachenden des Eingriffs nicht möglich oder zumutbar, 2. Ersatzabgabe
-für Realersatz zu sorgen, werden Sie von der zuständigen Behörde verpflichtet, eine Ersatzabgabe zu leisten.
+1
+Ist es den Verursachenden des Eingriffs nicht möglich oder zumutbar, für 2. Ersatzabgabe
+Realersatz zu sorgen, werden Sie von der zuständigen Behörde verpflichtet, eine Ersatzabgabe zu leisten.
 2
 Die für die Bewilligung des Eingriffs zuständige Behörde legt auf Antrag
 der Fachstelle die Höhe der Ersatzabgabe fest. Diese richtet sich nach den
@@ -239,7 +240,6 @@ Aufwendungen für Realersatz.
 3
 Die aus den Ersatzabgaben fliessenden Erträge sind vollumfänglich für
 Aufwertungsmassnahmen an Schutzobjekten zu reservieren.
-1
 
 2.
 
@@ -250,20 +250,13 @@ A.
 Biotopschutz
 
 Art. 15
-Objekte des Biotopschutzes (Schutzobjekte) sind die schutzwürdigen Schutzobjekte
-Lebensräume im Sinne der Bundesgesetzgebung 1 ).
+Objekte des Biotopschutzes (Schutzobjekte) sind die schutzwürdigen Le- Schutzobjekte
+bensräume im Sinne der Bundesgesetzgebung 1).
 Art. 16
 1
-Der
-Kanton
-erstellt
-und
-führt
-in
-Anwendung
-der Kantonales
-Bundesgesetzgebung 2) ein Inventar der schutzwürdigen Biotope von Inventar
-regionaler und lokaler Bedeutung.
+Der Kanton erstellt und führt in Anwendung der Bundesgesetzgebung 2) Kantonales
+ein Inventar der schutzwürdigen Biotope von regionaler und lokaler Be- Inventar
+deutung.
 2
 Er berücksichtigt dabei die Inventare und Sachpläne des Bundes, die
 Richt- und Nutzungspläne des Kantons und der Gemeinden sowie Daten
@@ -283,7 +276,7 @@ Nutzungen sind dabei zu berücksichtigen.
 1) SR 451
 2) SR 451
 
-1.07.2011
+01.12.2012
 
 5
 
@@ -355,15 +348,16 @@ Die Regierung regelt den angemessenen Schutz von Pilzen.
 2
 Sie kann insbesondere das Sammeln von Pilzen mengenmässig und zeitlich einschränken sowie im Einvernehmen mit den betroffenen Gemeinden Pilzschutzgebiete bezeichnen, in welchen das Sammeln von Pilzen
 verboten ist.
-1.07.2011
+01.12.2012
 
 Kantonales Natur- und Heimatschutzgesetz
 
 496.000
 
 Art. 23
-Die Regierung kann in Ergänzung zur Bundesgesetzgebung sowie un- Kantonal geter Vorbehalt der eidgenössischen und kantonalen Jagdgesetzgebung schützte Tiere
-weitere bedrohte oder sonst schutzwürdige Tierarten unter Schutz stellen.
+1
+Die Regierung kann in Ergänzung zur Bundesgesetzgebung sowie unter Kantonal geVorbehalt der eidgenössischen und kantonalen Jagdgesetzgebung weitere schützte Tiere
+bedrohte oder sonst schutzwürdige Tierarten unter Schutz stellen.
 2
 Es ist untersagt, solche Tiere unberechtigt
 a) zu töten, zu verletzen oder zu fangen sowie ihre Eier, Larven, Puppen, Nester oder Brutstätten zu beschädigen, zu zerstören oder wegzunehmen;
@@ -376,7 +370,6 @@ Die zuständige Behörde kann im Rahmen von Projektgenehmigungen
 oder Bewilligungsverfahren Ausnahmen gestatten.
 4
 Die Fachstelle kann in Einzelfällen zu wissenschaftlichen oder zu Lehrzwecken Ausnahmen von diesem Verbot bewilligen.
-1
 
 III.
 
@@ -406,7 +399,7 @@ und Anlagen.
 2
 Ins Inventar aufgenommen werden Schutzobjekte gemäss Artikel 24 litera a. Die Regierung regelt die Einzelheiten.
 
-1.07.2011
+01.12.2012
 
 7
 
@@ -468,7 +461,7 @@ Zusatzbewilligungen.
 
 8
 
-1.07.2011
+01.12.2012
 
 Kantonales Natur- und Heimatschutzgesetz
 
@@ -480,8 +473,7 @@ BEWEGLICHE KULTURGÜTER
 
 Art. 30
 Bewegliche Kulturgüter von besonderer historischer oder wissenschaftli- Pflichten der
-gentümerinnen
-cher Bedeutung, deren Erhaltung im öffentlichen Interesse liegt, sind vor Ei
+cher Bedeutung, deren Erhaltung im öffentlichen Interesse liegt, sind vor Eigentümerinnen
 und Eigentümer
 Beschädigung, Zerstörung oder Verlust zu bewahren.
 Art. 31
@@ -501,10 +493,10 @@ Im Streitfall entscheidet über das öffentliche Erwerbsrecht und die Höhe
 des Erwerbspreises das Departement.
 Art. 32
 Kanton und Gemeinden sind verpflichtet, die in ihrem Eigentum stehen- Pflichten des
-antons und der
-den beweglichen Kulturgüter fachgerecht aufzubewahren, zu pflegen K
+und der
+den beweglichen Kulturgüter fachgerecht aufzubewahren, zu pflegen und Kantons
 Gemeinden
-und soweit möglich der Öffentlichkeit zugänglich zu machen.
+soweit möglich der Öffentlichkeit zugänglich zu machen.
 
 4.
 
@@ -512,8 +504,9 @@ ARCHÄOLOGISCHE FUNDSTELLEN UND FUNDE
 
 Art. 33
 Archäologische Fundstellen sind im Gelände erkennbare, erforschte und Archäologische
-unerforschte Örtlichkeiten, Gebäudepartien, Ruinen, Landschaftsüber- Fundstellen
-formungen usw., an denen sich historisch bedeutsame Spuren menschlichen Wirkens erhalten haben.
+unerforschte Örtlichkeiten, Gebäudepartien, Ruinen, Landschaftsüberfor- Fundstellen
+mungen usw., an denen sich historisch bedeutsame Spuren menschlichen
+Wirkens erhalten haben.
 Art. 34
 1
 Sämtliche archäologischen Ausgrabungen im Kanton stehen unter der Archäologische
@@ -526,7 +519,7 @@ Fundschichten stört, haftet dem Kanton für den Aufwand, den die Bergung und di
 Die Ergebnisse der Ausgrabungen sind wissenschaftlich auszuwerten, zu
 dokumentieren und nach Möglichkeit zu publizieren.
 
-1.07.2011
+01.12.2012
 
 9
 
@@ -587,7 +580,7 @@ Der Kanton kann Beiträge ausrichten an die Kosten der Projektierung,
 Errichtung und des Betriebs von Pärken von nationaler Bedeutung sowie
 1
 
-1.07.2011
+01.12.2012
 
 Kantonales Natur- und Heimatschutzgesetz
 
@@ -603,11 +596,12 @@ angemessen an den Kosten beteiligen.
 Die Höhe der Beiträge für den einzelnen Park wird von der Regierung
 im Rahmen der Leistungsvereinbarung mit der Parkträgerschaft festgelegt.
 Art. 39
-1
 3. Massnahmen
 Der Kanton kann Beiträge ausrichten an:
 des Heimata) die anrechenbaren Kosten der Erhaltung, Instandstellung und Pflege schutzes
-von schutzwürdigen Ortsbildern, Gebäudegruppen und Einzelbauten sowie deren Ausstattung und Umgebung sowie von archäologischen Fundstellen;
+von schutzwürdigen Ortsbildern, Gebäudegruppen und Einzelbauten
+sowie deren Ausstattung und Umgebung sowie von archäologischen
+Fundstellen;
 b) den Erwerb von schutzwürdigen Bauten und archäologischen Fundstellen von nationaler Bedeutung durch Stiftungen oder öffentlich
 rechtliche Körperschaften;
 c) die Erforschung und Dokumentation schutzwürdiger Ortsbilder, Bauten, archäologischer Fundstellen sowie beweglicher Kulturgüter von
@@ -615,12 +609,13 @@ besonderem historischem oder wissenschaftlichem Wert;
 d) andere vom Bund mit Beiträgen unterstützte Massnahmen.
 2
 Die Höhe der Beiträge liegt zwischen 15 und 35 Prozent der anrechenbaren Kosten.
+1
+
 Art. 40
 1
 4. Forschung,
 Der Kanton kann Beiträge ausrichten an:
-Öffentlichkeitsa) Forschungsvorhaben auf dem Gebiet des Natur- und Heimatschut- arbeit
-zes;
+Öffentlichkeitsa) Forschungsvorhaben auf dem Gebiet des Natur- und Heimatschutzes; arbeit
 b) die Öffentlichkeitsarbeit.
 2
 Die Höhe der Beträge beläuft sich auf höchstens 35 Prozent der anrechenbaren Kosten.
@@ -628,25 +623,28 @@ Die Höhe der Beträge beläuft sich auf höchstens 35 Prozent der anrechenbaren
 Sofern es im kantonalen Interesse liegt, kann der Kanton solche Tätigkeiten selber durchführen oder auf seine Kosten durchführen lassen.
 Art. 41
 1
-Der Grosse Rat setzt im Rahmen des Budgets die finanziellen Mittel Finanzierung
-für Massnahmen des Natur- und Heimatschutzes fest.
+Der Grosse Rat setzt im Rahmen des Budgets die finanziellen Mittel für Finanzierung
+Massnahmen des Natur- und Heimatschutzes fest.
 2
 Übersteigen die Beiträge den zu Lasten des allgemeinen Staatshaushaltes
 bewilligten Budgetkredit, stehen für nicht wiederkehrende Massnahmen
 des Natur- und Heimatschutzes Landeslotteriemittel zur Verfügung.
-3
-Auf die Ausrichtung von Beiträgen aus dem Landeslotteriefonds besteht
-kein Rechtsanspruch.
-1.07.2011
+
+01.12.2012
 
 11
 
 496.000
 
 Kantonales Natur- und Heimatschutzgesetz
+3 1)
+Auf die Ausrichtung von Beiträgen aus den Mitteln der Landeslotterie
+besteht kein Rechtsanspruch.
 
 V.
 Rechtsmittelverfahren
+
+Rechtsschutz
 
 Art. 42
 1
@@ -659,17 +657,6 @@ VI.
 Verletzung von
 kantonalem Recht
 1. Übertretungen
-
-2. Vertretungsverhältnisse
-
-Zuständige
-Behörde/Verfahren
-
-Beschlagnahmung
-
-12
-
-Rechtsschutz
 
 Strafbestimmungen und Wiederherstellung des rechtmässigen Zustandes
 
@@ -686,10 +673,17 @@ Vertretungsverhältnisse beurteilen sich nach Artikel 29 des Schweizerischen Str
 2
 Für Bussen und Kosten haftet die juristische Person, die Gesellschaft
 oder die Personengesamtheit solidarisch.
+
+2. Vertretungsverhältnisse
+
+1
+
+Zuständige
+Behörde/Verfahren
+
 1
 
 Art. 45
-1
 Die Verfolgung und Beurteilung der in der Bundesgesetzgebung genannten Vergehen obliegt den ordentlichen Strafbehörden.
 2
 Für die Verfolgung und Beurteilung der in der Bundesgesetzgebung genannten Übertretungen sowie der Widerhandlungen gegen dieses Gesetz
@@ -699,21 +693,27 @@ Das Verfahren richtet sich nach den Bestimmungen über das Strafverfahren vor Ve
 4
 Übertretungen von Bestimmungen dieses Gesetzes oder darauf beruhender Erlasse können im Ordnungsbussenverfahren nach kantonalem Recht
 geahndet werden.
-Art. 46
-Widerrechtlich gesammelte, feilgebotene oder erworbene Pflanzen, Pilze
-und Tiere werden beschlagnahmt.
+1) Fassung gemäss Anhang zum Gesetz über den Finanzhaushalt des Kantons
 
-1.07.2011
+Graubünden, BR 710.100; am 1. Dezember 2012 in Kraft getreten.
+
+12
+
+01.12.2012
 
 Kantonales Natur- und Heimatschutzgesetz
 
 496.000
 
+Art. 46
+Widerrechtlich gesammelte, feilgebotene oder erworbene Pflanzen, Pilze Beschlagnahmung
+und Tiere werden beschlagnahmt.
 Art. 47
+1
 Wer ein aufgrund der Bundesgesetzgebung oder dieses Gesetzes ge- Wiederhersteldes
-schütztes Objekt beschädigt oder zerstört, kann von der zuständigen lrueng
-chtmässigen
-Fachstelle unabhängig von einem Strafverfahren verpflichtet werden:
+schütztes Objekt beschädigt oder zerstört, kann von der zuständigen Fach- lung
+rechtmässigen
+stelle unabhängig von einem Strafverfahren verpflichtet werden:
 Zustandes
 a) die widerrechtlich getroffenen Massnahmen rückgängig zu machen;
 b) die Kosten zu übernehmen, die aus der Beseitigung des Schadens entstehen;
@@ -721,7 +721,6 @@ c) angemessenen Ersatz zu leisten, wenn die Wiederherstellung nicht
 möglich ist.
 2
 Wenn gleichzeitig ein Verstoss gegen Bestimmungen der Raumplanungsgesetzgebung vorliegt, findet das Verfahren gemäss Artikel 94 des Raumplanungsgesetzes 1) für den Kanton Graubünden Anwendung.
-1
 
 VII.
 
@@ -732,8 +731,7 @@ Aufhebung
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 bisherigen Rechts
 a) Gesetz über die Förderung des Natur- und Heimatschutzes vom
-2);
-24. Oktober 1965
+24. Oktober 1965 2);
 b) Gesetz über den Schutz von Pflanzen und Pilzen vom 8. Juni 1975 3).
 Art. 49
 Änderung
@@ -752,39 +750,46 @@ Aufgehoben
 IV. Öffentliche
 Archive
 
-Art. 117
-Die Zuweisung herrenloser Naturkörper oder Altertümer von erheblichem wissenschaftlichem Wert richtet sich nach den Bestimmungen des Kantonalen Natur- und Heimatschutzgesetzes (Artikel 724).
-
 1) BR 801.100
 2) AGS 1966, 92
 3) AGS 1975, 813
 4) BR 210.100
 
-1.07.2011
+01.12.2012
 
 13
 
 496.000
 
+Kantonales Natur- und Heimatschutzgesetz
+
+Art. 117
+Die Zuweisung herrenloser Naturkörper oder Altertümer von erheblichem wissenschaftlichem Wert richtet sich nach den Bestimmungen
+des Kantonalen Natur- und Heimatschutzgesetzes (Artikel 724).
+
 Aufhebung des
 Natur- und
 Heimatschutzfonds
+
 Referendum und
 Inkrafttreten
 
-Kantonales Natur- und Heimatschutzgesetz
-
-Art. 50
-Der Natur- und Heimatschutzfonds wird aufgehoben, und die vorhandenen Mittel werden dem Landeslotteriefonds zugeführt.
+Art. 50 1)
+Der Natur- und Heimatschutzfonds wird aufgehoben, und die
+vorhandenen Mittel werden der Spezialfinanzierung Landeslotterie
+zugeführt.
 Art. 51
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 1).
+Dieses Gesetz untersteht dem fakultativen Referendum 2).
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 2).
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 3).
 
-1) Die Referendumsfrist ist am 26. Januar 2011 unbenutzt abgelaufen
-2) Mit RB vom 18. April 2011 auf den 1. Mai 2011 in Kraft gesetzt
+1) Fassung gemäss Anhang zum Gesetz über den Finanzhaushalt des Kantons
+
+Graubünden, BR 710.100; am 1. Dezember 2012 in Kraft getreten.
+2) Die Referendumsfrist ist am 26. Januar 2011 unbenutzt abgelaufen
+3) Mit RB vom 18. April 2011 auf den 1. Mai 2011 in Kraft gesetzt
 
 14
 
-1.07.2011
+01.12.2012
