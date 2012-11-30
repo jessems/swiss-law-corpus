@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Legge del 20 marzo 2009 sul Tribunale federale dei brevetti (LTFB)"
 short: "LTFB"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20120401-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Tribunale federale dei brevetti
 173.41
 
 (LTFB)
-del 20 marzo 2009 (Stato 1° aprile 2012)
+del 20 marzo 2009 (Stato 1° dicembre 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 191a capoverso 3 della Costituzione federale1;
@@ -125,8 +125,8 @@ deve disporre di una formazione tecnica.
 2
 
 Introdotto dal n. II 4 della LF del 1° ott. 2010 (Protezione dei dati derivanti
-dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941;
-FF 2009 7407).
+dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012
+(RU 2012 941; FF 2009 7407).
 RS 172.010
 
 Legge sul Tribunale federale dei brevetti
@@ -214,11 +214,7 @@ Art. 13
 Durata della carica
 
 1 I giudici stanno in carica sei anni. La rielezione è possibile.
-2 I giudici che raggiungono l’età ordinaria di pensionamento secondo le disposizioni
-
-della legge del 24 marzo 20005 sul personale federale lasciano la carica alla fine
-dell’anno civile. D’intesa con la direzione del Tribunale, possono essere incaricati di
-portare a termine i procedimenti pendenti di cui si stanno occupando.
+2 I giudici che compiono 68 anni lasciano la carica alla fine dell’anno civile.5
 3 I seggi divenuti vacanti sono riassegnati per il resto del periodo.
 
 Art. 14
@@ -264,22 +260,23 @@ federale dei brevetti.
 2 Il presidente è eletto per un intero mandato. La rielezione è possibile.
 3 Il presidente deve avere una formazione giuridica.
 4 Il presidente presiede la Corte plenaria e rappresenta il Tribunale verso l’esterno.
+5 La supplenza è assicurata dal vicepresidente.
+
 5
 6
 
 4
 
-RS 172.220.1
-Abrogato dal n. 5 dell'all. alla LF del 17 giu. 2011 (Richieste di soppressione
+Nuovo testo giusta il n. I 2 della LF del 16 mar. 2012 (Innalzamento dell’età massima dei
+giudici), in vigore dal 1° dic. 2012 (RU 2012 5647; FF 2011 7975 7993).
+Abrogato dal n. 5 dell’all. alla LF del 17 giu. 2011 (Richieste di soppressione
 dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
 
 Legge sul Tribunale federale dei brevetti
 
-173.41
-
-5 La supplenza è assicurata dal vicepresidente.
-
 Art. 19
+
+173.41
 
 Corte plenaria
 
@@ -335,13 +332,6 @@ ambiti specifici in cui il Tribunale deve pronunciarsi.
 5 Il collegio giudicante comprende sempre almeno un giudice ordinario; sono eccet-
 
 tuati i casi di forza maggiore.
-
-5
-
-173.41
-
-Autorità giudiziarie federali
-
 Art. 22
 
 Votazione
@@ -352,9 +342,13 @@ alle nomine a maggioranza assoluta dei voti.
 2 In caso di parità di voti, quello del presidente decide; se si tratta di nomine o
 
 assunzioni, decide la sorte.
-3 Hanno diritto di voto anche i giudici non di carriera e i giudici ordinari che eserci-
+5
 
-tano la loro funzione a tempo parziale.
+173.41
+
+Autorità giudiziarie federali
+
+3 Hanno diritto di voto anche i giudici non di carriera e i giudici ordinari che esercitano la loro funzione a tempo parziale.
 4 Se hanno un interesse personale nella causa, i giudici devono ricusarsi.
 
 Art. 23
@@ -412,6 +406,7 @@ Art. 25
 Informazione
 
 Il Tribunale federale dei brevetti informa il pubblico sulla sua giurisprudenza.
+
 7
 8
 

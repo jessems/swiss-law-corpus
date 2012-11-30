@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Loi du 20 mars 2009 sur le Tribunal fédéral des brevets (LTFB)"
 short: "LTFB"
 lang: "fr"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20120401-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Tribunal fédéral des brevets
 173.41
 
 (LTFB)
-du 20 mars 2009 (Etat le 1er avril 2012)
+du 20 mars 2009 (Etat le 1er décembre 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art.191a, al. 3, de la Constitution1,
@@ -140,7 +140,7 @@ l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er a
 (RO 2012 941; FF 2009 7693).
 RS 172.010
 
-Loi sur le Tribunal fédéral des brevets
+Tribunal fédéral des brevets
 
 Art. 9
 
@@ -219,11 +219,9 @@ Art. 13
 Période de fonction
 
 1 La période de fonction des juges est de six ans. Les juges peuvent être réélus.
-2 Lorsque les juges atteignent l’âge ordinaire de la retraite selon les dispositions de
+2 Lorsqu’un juge atteint l’âge de 68 ans, sa période de fonction s’achève à la fin de
 
-la loi du 24 mars 2000 sur le personnel de la Confédération5, leur période de fonction s’achève à la fin de l’année civile. S’ils sont saisis d’une procédure pendante à
-cette date, ils peuvent, en accord avec la direction du tribunal, être chargés de la
-clore.
+l’année civile.5
 3 Les sièges vacants sont repourvus pour le reste de la période.
 
 Art. 14
@@ -274,15 +272,18 @@ dans ses fonctions.
 3 Il doit avoir une formation juridique.
 
 5
+
 6
 
 4
 
-RS 172.220.1
+Nouvelle teneur selon le ch. I 2 de la LF du 16 mars 2012 (Augmentation de l’âge
+maximal des juges), en vigueur depuis le 1er déc. 2012 (RO 2012 5647; FF 2011 8255
+8273).
 Abrogé par le ch. 5 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes visant à
 lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
 
-Loi sur le Tribunal fédéral des brevets
+Tribunal fédéral des brevets
 
 173.41
 
@@ -422,7 +423,7 @@ Le Tribunal fédéral des brevets informe le public sur sa jurisprudence.
 RS 232.14
 RS 172.220.1
 
-Loi sur le Tribunal fédéral des brevets
+Tribunal fédéral des brevets
 
 Chapitre 4
 
@@ -554,7 +555,7 @@ et de la difficulté de la cause, de la manière de procéder des parties et de 
 
 RS 935.62
 
-Loi sur le Tribunal fédéral des brevets
+Tribunal fédéral des brevets
 
 173.41
 
@@ -670,7 +671,7 @@ l’occasion aux parties, sur demande motivée, de se prononcer par écrit sur l
 
 10
 
-Loi sur le Tribunal fédéral des brevets
+Tribunal fédéral des brevets
 
 173.41
 
@@ -738,7 +739,6 @@ Annexe
 (art. 40)
 
 Modification du droit en vigueur
-Les lois mentionnées ci-après sont modifiées comme suit:
 …17
 
 17
