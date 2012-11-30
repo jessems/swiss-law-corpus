@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.000"
 title: "Gesetz über die Mittelschulen im Kanton Graubünden"
 lang: "rm"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/47457/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/47460/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8908"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ december 1997, 557; PCG 1997/98, 600
 5) versiun tenor l'art. 59a da la lescha chantunala da scola; DG 421.000
 6) versiun tenor CCG dals 22 d'avrigl 2008, 589; PCG 2007/2008, 648; mess en
 vigur cun CR dals 2 da settember 2008 per il 1. da settember 2008
-1-1-2009
+1-12-2012
 
 1
 
@@ -123,7 +123,7 @@ CUL 1995, 3366
 
 2
 
-1-1-2009
+1-12-2012
 
 Lescha davart las scolas medias
 
@@ -188,7 +188,7 @@ vigur cun CR dals 2 da settember 2008 per il 1. da settember 2008
 7) versiun tenor CCG dals 22 d'avrigl 2008, 589; PCG 2007/2008, 648; mess en
 
 vigur cun CR dals 2 da settember 2008 per il 1. da settember 2008
-1-1-2009
+1-12-2012
 
 3
 
@@ -259,7 +259,7 @@ vigur cun CR dals 2 da settember 2008 per il 1. da settember 2008
 
 4
 
-1-1-2009
+1-12-2012
 
 Lescha davart las scolas medias
 
@@ -314,7 +314,7 @@ CUL 1995, 3366
 5) versiun tenor il conclus dal pievel dals 27 da settember 1998; vesair A tar l'art.
 
 1bis
-1-1-2009
+1-12-2012
 
 5
 
@@ -329,9 +329,7 @@ la regenza tenor liber appreziar; sco limita maximala vala dentant l'alinea
 1.
 
 Contribuziuns a
-scolas da
-maturitad per
-persunas
+scolas da maturitad per persunas
 creschidas
 
 Art. 17bis 1)
@@ -349,7 +347,7 @@ Art. 17ter 2)
 Per absolvents cun domicil da dretg civil en il chantun Grischun po il
 chantun conceder contribuziuns a scolas medias en il chantun Tessin. Las
 contribuziuns vegnan concedidas definitivamain en il rom dals meds
-finanzials che vegnan mess a disposiziun annualmain en il preventiv.
+finanzials che vegnan mess a disposiziun annualmain en il budget.
 
 Aboliziun,
 privaziun da la
@@ -373,13 +371,13 @@ Via giudiziala 3)
 Art. 18bis 4)
 1
 Il departament giuditgescha en ina procedura da recurs:
+1) versiun
 
-1) versiun tenor il conclus dal pievel dals 28 da settember 1986; vesair A tar l'art. 5
-2) versiun tenor il conclus dal pievel dals 27 da settember 1998; vesair A tar l'art.
-
-1bis
+tenor l'agiunta da la lescha da finanzas dal chantun Grischun,
+DG 710.100; entrà en vigur il 1. da december 2012
+2) versiun tenor l'agiunta da la lescha da finanzas dal chantun Grischun,
+DG 710.100; entrà en vigur il 1. da december 2012
 3) integraziun tenor CCG dals 20 d'avrigl 2004, 740; M pertutgant l'examinaziun
-
 da las structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13
 da schaner 2004, 559; PCG 2003/2004, 758; mess en vigur cun CR dals 10
 d'avust 2004 per ils 15 d'avust 2004
@@ -390,7 +388,7 @@ d'avust 2004 per ils 15 d'avust 2004
 
 6
 
-1-1-2009
+1-12-2012
 
 Lescha davart las scolas medias
 
@@ -402,7 +400,7 @@ decisiuns concernent l'examen d'admissiun betg reussì a scolas
 medias grischunas;
 b) decisiuns concernent la nunpromoziun en scolas medias grischunas;
 c) decisiuns concernent l'examen final betg reussì en scolas medias
-grischunas;
+grischunas.
 2 1)
 Il termin da recurs importa 10 dis.
 
@@ -450,7 +448,7 @@ schaner 2004, 559; PCG 2003/2004, 758; mess en vigur cun CR dals 10 d'avust
 2004 per ils 15 d'avust 2004
 3) integraziun tenor CCG dals 22 d'avrigl 2008, 589; PCG 2007/2008, 648; mess
 en vigur cun CR dals 2 da settember 2008 per il 1. da settember 2008
-1-1-2009
+1-12-2012
 
 7
 
@@ -494,4 +492,4 @@ quest termin.
 
 8
 
-1-1-2009
+1-12-2012
