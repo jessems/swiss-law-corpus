@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE)"
 short: "OEAE"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20110101-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dell’espulsione di stranieri
 142.281
 
 (OEAE)
-dell’11 agosto 1999 (Stato 1° gennaio 2011)
+dell’11 agosto 1999 (Stato 1° dicembre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 124 della legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -282,8 +282,10 @@ Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 20
 (RU 2006 927).
 Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
 (RU 2006 927).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2001 (RU 2001 1748).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2001 (RU 2001 1748).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2001, in vigore dal 1° ago 2001
+(RU 2001 1748).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2001, in vigore dal 1° ago 2001
+(RU 2001 1748).
 
 Esecuzione dell’allontanamento e dell’espulsione di stranieri
 
@@ -375,7 +377,8 @@ sono responsabili del trattamento di domande di riammissione.
 
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2001 (RU 2001 1748).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2001, in vigore dal 1° ago. 2001
+(RU 2001 1748).
 
 5
 
@@ -441,8 +444,8 @@ il tipo di carcerazione
 
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
-Introdotta dal n. I dell’O del 24 mar. 2004 (RU 2004 1649). Vedi anche la disp. fin. di
-detta mod. alla fine del presente testo.
+Introdotta dal n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1649).
+Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
@@ -642,7 +645,7 @@ Art. 22 e 2340
 Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
-Nuovo testo giusta il n. I 4 dell'O del 15 ott. 2008 sugli adeguamenti alla legge federale
+Nuovo testo giusta il n. I 4 dell’O del 15 ott. 2008 sugli adeguamenti alla legge federale
 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
 (RU 2008 4943).
 RS 142.311
@@ -684,14 +687,15 @@ Art. 26a45
 
 Estinzione dell’ammissione provvisoria
 
-L’ammissione provvisoria si estingue giusta l’articolo 84 capoverso 4 LStr, al momento della partenza definitiva dalla Svizzera. La partenza è considerata definitiva
-segnatamente qualora lo straniero ammesso provvisoriamente:
+L’ammissione provvisoria si estingue giusta l’articolo 84 capoverso 4 LStr, al
+momento della partenza definitiva dalla Svizzera. La partenza è considerata definitiva segnatamente qualora lo straniero ammesso provvisoriamente:
 
 41
 42
 43
 44
 45
+
 46
 
 10
@@ -706,35 +710,40 @@ ottenga uno statuto che gli permette di soggiornare in un altro Stato;
 
 c.
 
-soggiorni durante oltre 30 giorni all’estero senza essere in possesso di un visto di ritorno giusta l’articolo 5 dell’ordinanza del 27 ottobre 200446 concernente il rilascio di documenti di viaggio per stranieri (ODV);
+soggiorni durante oltre 30 giorni all’estero senza essere in possesso di un
+visto di ritorno giusta l’articolo 7 dell’ordinanza del 14 novembre 201246
+concernente il rilascio di documenti di viaggio per stranieri (ODV) o di un
+passaporto per stranieri giusta l’articolo 4 capoverso 4 ODV;
 
 d.
 
 sia tornato al Paese d’origine o di provenienza senza essere in possesso di un
-visto di ritorno giusta l’articolo 5 ODV;
+visto di ritorno ai sensi dell’articolo 7 ODV o di un passaporto per stranieri
+ai sensi dell’articolo 4 capoverso 4 ODV;
 
-e.
-
-permanga all’estero oltre la durata di validità del visto di ritorno giusta
-l’articolo 5 ODV;
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
 RS 142.201
 Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
-Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[RU 2004 4577, 2006 3369 4869 n. I 5, 2007 5619, 2008 4943 n. I 8. RU 2010 621
-art. 24]. Vedi ora: l’O del 20 gen. 2010 concernente il rilascio di documenti di viaggio per
-stranieri (RS 143.5).
+Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5567). Nuovo testo giusta l’all. 4 n. 2
+dell’O del 14 nov. 2012 concernente il rilascio di documenti di viaggio per stranieri, in
+vigore dal 1° dic. 2012 (RU 2012 6049).
+RS 143.5
 
 Esecuzione dell’allontanamento e dell’espulsione di stranieri
 
-f.
-
 142.281
 
-notifichi la propria partenza e lascia il Paese.
+e.
+
+permanga all’estero oltre la durata di validità del visto di ritorno giusta
+l’articolo 7 ODV o del passaporto per stranieri giusta l’articolo 4 capoverso 4 ODV;
+
+f.
+
+notifichi la propria partenza e lasci il Paese.
 
 Sezione 2a:47 Decisione di allontanamento
 Art. 26b
@@ -787,11 +796,6 @@ Foglio informativo
 
 nibile in almeno cinque delle lingue utilizzate o comprese più di frequente dagli
 stranieri che entrano illegalmente.
-2 Il foglio informativo deve contenere in particolare indicazioni sulle basi legali su
-
-cui si fonda la decisione, sulla possibilità di avvalersi di rimedi giuridici e sulle
-conseguenze in caso di inosservanza del termine di partenza.
-3 L’UFM mette i fogli informativi a disposizione delle autorità competenti.
 
 47
 
@@ -802,6 +806,12 @@ Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2
 142.281
 
 Cittadinanza. Domicilio. Dimora
+
+2 Il foglio informativo deve contenere in particolare indicazioni sulle basi legali su
+
+cui si fonda la decisione, sulla possibilità di avvalersi di rimedi giuridici e sulle
+conseguenze in caso di inosservanza del termine di partenza.
+3 L’UFM mette i fogli informativi a disposizione delle autorità competenti.
 
 Sezione 3: Disposizioni finali
 Art. 27
@@ -880,10 +890,10 @@ per la prima volta al rincaro per il 2007.
 RU 2004 1549
 [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
-701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685
-all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1,
-2007 359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri
-(RS 142.20).
+701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all.
+n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007
+359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS
+142.20).
 RU 2006 927
 RU 2004 1649
 
@@ -944,4 +954,4 @@ RS 0.362.31
 RS 0.362.1
 RS 0.362.32
 RS 0.362.33
-RS 0.362.311. Non ancora pubblicato.
+RS 0.362.311
