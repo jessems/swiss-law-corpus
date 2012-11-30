@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/194"
 title: "Münzverordnung vom 12. April 2000 (MünzV)"
 short: "MünzV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-194-20070101-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-194-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 
 Münzverordnung
 (MünzV)
-vom 12. April 2000 (Stand am 16. Mai 2006)
+vom 12. April 2000 (Stand am 1. Dezember 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1, 4, 5 und 6 des Bundesgesetzes vom 22. Dezember 19991
@@ -124,7 +124,7 @@ SR 941.10
 SR 611.010
 3
 Fassung gemäss Art. 2 der V vom 12. April 2006 über die Ausserkurssetzung der
-Einrappenstücke, in Kraft seit 1. Jan. 2007 (SR 941.103.3).
+Einrappenstücke, in Kraft seit 1. Jan. 2007 (AS 2006 1799).
 
 1
 
@@ -162,7 +162,7 @@ Münzversorgung
 
 Schweizerische Post und die Schweizerischen Bundesbahnen unterstützen die
 Schweizerische Nationalbank bei der Inverkehrsetzung von Umlaufmünzen sowie
-der Rücknahme von Umlauf-, Gedenk- und Anlagemünzen.
+der Rücknahme von Umlauf-, Gedenk- und Anlagemünzen. Sie können die Erfüllung dieser Verpflichtung von ihnen direkt kontrollierten Unternehmen übertragen.4
 2 Abgabe und Rücknahme von Münzen durch die Schweizerische Nationalbank, die
 
 Schweizerische Post und die Schweizerischen Bundesbahnen erfolgen grundsätzlich
@@ -187,6 +187,18 @@ beschädigten und ausser Kurs gesetzten Münzen.
 2 Für unansehnliche Münzen ist der Nennwert zu vergüten; für beschädigte Münzen
 
 kann ein Abzug gemacht werden.
+
+4
+
+2
+
+Fassung gemäss Anhang Ziff. 3 der Postorganisationsverordnung vom 24. Okt. 2012, in
+Kraft seit 1. Dez. 2012 (AS 2012 6089).
+
+941.101
+
+Münzverordnung
+
 Art. 7
 
 Gefälschte Münzen
@@ -194,13 +206,7 @@ Gefälschte Münzen
 1 Die Schweizerische Nationalbank, die Schweizerische Post, die Schweizerischen
 
 Bundesbahnen und die Polizeistellen haben gefälschte, verfälschte und verdächtige
-Münzen, die bei ihnen eingehen oder vorgewiesen werden, unverändert dem Bun2
-
-941.101
-
-Münzverordnung
-
-desamt für Polizei einzusenden, unter Angabe des Namens und der Adresse des Einreichers und allfälliger Wahrnehmungen (Verdachtsmomente).
+Münzen, die bei ihnen eingehen oder vorgewiesen werden, unverändert dem Bundesamt für Polizei einzusenden, unter Angabe des Namens und der Adresse des Einreichers und allfälliger Wahrnehmungen (Verdachtsmomente).
 2 Das Bundesamt für Polizei prüft, ob der Verdacht einer strafbaren Handlung gegen
 
 die Bestimmungen zum Schutz der Münzen vorliegt. Im Übrigen verfährt das Bundesamt für Polizei nach den Vorschriften der Bundesstrafrechtspflege.
@@ -218,16 +224,16 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Münzverordnung vom 19. November 19974;
+die Münzverordnung vom 19. November 19975;
 
 b.
 
-der Bundesratsbeschluss vom 1. April 19715 über die Ausserkurssetzung der
+der Bundesratsbeschluss vom 1. April 19716 über die Ausserkurssetzung der
 Silbermünzen;
 
 c.
 
-die Verordnung vom 2. Juli 19806 über die Auswechslung der Fünfrappenstücke.
+die Verordnung vom 2. Juli 19807 über die Auswechslung der Fünfrappenstücke.
 
 Art. 9
 
@@ -235,9 +241,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2000 in Kraft.
 
-4
 5
 6
+7
 
 [AS 1997 2757, 1999 704 Ziff. II 32]
 [AS 1971 366 1293]

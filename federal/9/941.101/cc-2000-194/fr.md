@@ -4,8 +4,8 @@ sr: "941.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/194"
 title: "Ordonnance du 12 avril 2000 sur la monnaie (O sur la monnaie)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-194-20070101-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-194-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la monnaie
 (O sur la monnaie)
-du 12 avril 2000 (Etat le 16 mai 2006)
+du 12 avril 2000 (Etat le 1er décembre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 1, 4, 5 et 6 de la loi fédérale du 22 décembre 1999 sur l’unité monétaire et
@@ -123,7 +123,7 @@ RS 941.10
 RS 611.010
 3
 Nouvelle teneur selon l’art. 2 de l’O du 12 avril 2006 sur la mise hors cours des pièces
-d’un centime, en vigueur depuis le 1er janv. 2007 (RS 941.103.3).
+d’un centime, en vigueur depuis le 1er janv. 2007 (RO 2006 1799).
 
 1
 
@@ -161,7 +161,10 @@ Approvisionnement en monnaie
 1 La Banque nationale suisse est l’office central d’approvisionnement en monnaie.
 
 La Poste Suisse et les Chemins de fer fédéraux secondent la Banque nationale suisse
-lors de la mise en circulation des monnaies courantes et du retrait des monnaies courantes, des monnaies commémoratives et des monnaies de thésaurisation.
+lors de la mise en circulation des monnaies courantes et du retrait des monnaies
+courantes, des monnaies commémoratives et des monnaies de thésaurisation. Ils
+peuvent déléguer l’exécution de cette obligation à des entreprises qu’ils contrôlent
+directement.4
 2 Les monnaies sont en principe remises et reprises par la Banque nationale suisse,
 La Poste Suisse et les Chemins de fer fédéraux à leur valeur nominale. Pour les
 monnaies courantes que l’acquéreur n’utilise pas dans le trafic des paiements et dont
@@ -183,8 +186,12 @@ ou qui n’ont plus cours.
 2 Les monnaies usées sont remboursées à leur valeur nominale; pour les monnaies
 
 détériorées, une déduction peut être opérée sur la valeur nominale.
+4
 
 2
+
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 24 oct. 2012 relative à la loi sur
+l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
 
 Ordonnance sur la monnaie
 
@@ -218,16 +225,16 @@ Abrogation du droit en vigueur
 Sont abrogés:
 a.
 
-l’ordonnance du 19 novembre 1997 sur la monnaie4;
+l’ordonnance du 19 novembre 1997 sur la monnaie5;
 
 b.
 
 l’arrêté du Conseil fédéral du 1er avril 1971 mettant hors cours les pièces de
-monnaie en argent5;
+monnaie en argent6;
 
 c.
 
-l’ordonnance du 2 juillet 1980 sur le remplacement des pièces de cinq centimes6.
+l’ordonnance du 2 juillet 1980 sur le remplacement des pièces de cinq centimes7.
 
 Art. 9
 
@@ -235,9 +242,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2000.
 
-4
 5
 6
+7
 
 [RO 1997 2757, 1999 704 ch. II 32]
 [RO 1971 366 1289]
