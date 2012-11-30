@@ -4,8 +4,8 @@ sr: "672.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753"
 title: "Ordonnance 1 du DFF du 6 décembre 1967 relative à l'imputation forfaitaire d'impôt"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20110701-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ relative à l’imputation forfaitaire d’impôt1
 
 672.201.1
 
-du 6 décembre 1967 (Etat le 1er juillet 2011)
+du 6 décembre 1967 (Etat le 1er décembre 2012)
 
 Le Département fédéral des finances2,
 vu les art. 9, 10, 11 et 24 de l’ordonnance du 22 août 1967 relative à l’imputation
@@ -55,15 +55,15 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 14 déc. 1981 (RO 1981 1999).
 Abrogés par le ch. I de l’O du DFF du 23 mars 2001 (RO 2001 1065).
 6
 Nouvelle teneur selon le ch. I de l’O du DFF du 14 déc. 1981 (RO 1981 1999). Elle
-s’applique aux revenus échus après le 31 déc. 1980 (ch. III de ladite modification).
+s’applique aux revenus échus après le 31 déc. 1980 (ch. III de ladite mod.).
 7
 Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis le
 1er janv. 2001 (RO 2001 1065). Elle s’applique aux revenus échus après le 31 déc. 2000
-(ch. III de ladite modification).
+(ch. III de ladite mod.).
 8
 Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis le
 1er janv. 2001 (RO 2001 1065). Elle s’applique aux revenus échus après le 31 déc. 2000
-(ch. III de ladite modification).
+(ch. III de ladite mod.).
 
 1
 
@@ -158,7 +158,7 @@ Seulement à la charge des cantons.
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 10 mars 1988 (RO 1988 604).
 Le nouveau tarif s’applique aux revenus échus après le 31 déc. 1986 (ch. II al. 1 de ladite
-modification). Mise à jour par le ch. II de l’O du DFF du 23 mars 2001, en vigueur
+mod.). Mise à jour par le ch. II de l’O du DFF du 23 mars 2001, en vigueur
 depuis le 1er janv. 2001 (RO 2001 1065).
 
 3
@@ -234,6 +234,21 @@ Dividendes
 – autres
 Intérêts
 
+10 [40]
+15 [40]
+12 [3] [40]
+
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Intérêts
+Redevances de licences
+
+5
+10
+10 [3]
+5
+
 Algérie
 3.6.06
 
@@ -242,6 +257,9 @@ Allemagne
 
 Argentine
 23.4.97
+
+Arménie
+12.6.06
 
 10
 11
@@ -267,12 +285,9 @@ contractants
 0
 26,375 [16]
 15
-10 [40]
-15 [40]
-12 [3] [40]
 
-Nouvelle teneur selon le ch. I de l’O de l’AFC du 7 juin 2011, en vigueur depuis le
-1er juillet 2011 (RO 2011 2547).
+Nouvelle teneur selon le ch. I de l’O de l’AFC du 26 juil. 2012, en vigueur depuis le
+1er déc. 2012 (RO 2012 5813).
 Pour les revenus échus en 2009, voir RO 2010 2837.
 Cette liste présente les dégrèvements des impôts sur la base des conventions contre les
 doubles impositions conclues par la Suisse. Sous certaines conditions, l’art. 15 de l’ac.
@@ -295,14 +310,9 @@ date de la convention
 
 Revenus [1]13
 
-Arménie
-12.6.06
+Australie
+28.2.80
 
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Intérêts
-Redevances de licences
 Dividendes
 Intérêts
 Redevances de licences
@@ -337,18 +347,19 @@ Intérêts
 Redevances de licences
 Dividendes
 Intérêts
+Intérêts
+Redevances de licences
+– du leasing
+– autres
+Dividendes
+Intérêts
 Redevances de licences
 Dividendes
-– de filiales (dès 25 %)
+– de filiales (dès 20 %)
 – autres
 Intérêts
 Redevances de licences
-Dividendes
-Intérêts
-Redevances de licences
 
-Australie
-28.2.80
 Autriche
 30.1.74
 Azerbaïdjan
@@ -364,13 +375,14 @@ Bulgarie
 Canada
 5.5.97
 
+Chili
+2.4.08
+
 Chine
 6.7.90
-Corée (Sud)
-12.2.80
-
-Côte d’Ivoire
-23.11.87
+Chine
+Taipei chinois
+8.10.07 [48]
 
 6
 
@@ -379,13 +391,11 @@ récupérables des Etats
 contractants
 % [2]
 
-5
 10
-10 [3]
-5
+10
+
 [19]
-10
-10
+
 0
 15
 5
@@ -408,15 +418,17 @@ contractants
 15
 10 [3]
 10
+15 [49]
+5 [50]
+15
+5
+10
 10
 10 [3] [18]
 10 [18] [27]
 10
 15
-10 [3] [13]
-10 [13]
-15 [26]
-15 [3] [11]
+10 [3]
 10
 
 672.201.1
@@ -428,13 +440,25 @@ date de la convention
 
 Revenus [1]13
 
-Impôts non
-récupérables des Etats
-contractants
-% [2]
+Corée (Sud)
+12.2.80
 
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Intérêts
+Redevances de licences
+Dividendes
+Intérêts
+Redevances de licences
+Intérêts
+
+Côte d’Ivoire
+23.11.87
 Croatie
 12.3.99
+Danemark
+23.11.73
 Egypte
 20.5.87
 Equateur
@@ -442,10 +466,25 @@ Equateur
 Espagne
 26.4.66
 
-Intérêts
+Estonie
+11.6.02
+Etats-Unis
+2.10.96
+Finlande
+16.12.91
+France
+9.9.66/3.12.69
 
-5
+Ghana
+23.7.08
 
+Grèce
+16.6.83
+
+Dividendes
+– de filiales (dès 10 %)
+– payés à des institutions de prévoyance
+– autres
 Intérêts
 Redevances de licences
 Intérêts
@@ -463,7 +502,7 @@ Dividendes
 – de filiales (dès 10 %)
 – autres
 Dividendes
-– de filiales (dès 20 %)
+– de filiales (dès 10 %)
 – autres
 Dividendes
 – de filiales (dès 10 %)
@@ -478,43 +517,27 @@ Redevances de licences
 Rémunérations pour prestations de services
 Intérêts
 Redevances de licences
-Dividendes
-– payés à des personnes morales
-– payés à des personnes physiques
-Intérêts
-– payés à des personnes morales
-– autres
-Dividendes
-Intérêts
-Redevances de licences (leasing inclus)
-Rémunérations pour prestations de services
-techniques
 
+Impôts non
+récupérables des Etats
+contractants
+% [2]
+
+10
+15
+10 [3] [13]
+10 [13]
+15 [26]
+15 [3] [11]
+10
+5
+0
+0
+15
 15 [3] [18]
 9,75
 10 [3]
 10
-
-Estonie
-11.6.02
-Etats-Unis
-2.10.96
-Finlande
-16.12.91
-France
-9.9.66/3.12.69
-
-Ghana
-23.7.08
-
-Grèce
-16.6.83
-Hongrie
-9.4.81
-
-Inde
-2.11.94
-
 10 [32]
 15
 10 [3] [18] [32]
@@ -537,15 +560,6 @@ Inde
 8 [9]
 10 [18] [41]
 5
-0
-10
-10
-0
-10
-10 [29]
-10 [3] [30]
-10
-10
 
 7
 
@@ -558,9 +572,20 @@ date de la convention
 
 Revenus [1]13
 
-Indonésie
-29.8.88
+Hongrie
+9.4.81
 
+Dividendes
+– payés à des personnes morales
+– payés à des personnes physiques
+Intérêts
+– payés à des personnes morales
+– autres
+Dividendes
+Intérêts
+Redevances de licences (leasing inclus)
+Rémunérations pour prestations de services
+techniques
 Dividendes
 – de filiales (dès 25 %)
 – autres
@@ -594,21 +619,12 @@ Dividendes
 Intérêts
 Redevances de licences
 Paiements pour services
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 10 %)
-– autres
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Intérêts
-Redevances de licences
+
+Inde
+2.11.94
+
+Indonésie
+29.8.88
 
 Iran
 27.10.02
@@ -626,19 +642,27 @@ Jamaïque
 Japon
 19.1.71
 
-Kazakhstan
-21.10.99
-
-Kirghizistan
-26.1.01
-
 8
+
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Intérêts
+Redevances de licences
 
 Impôts non
 récupérables des Etats
 contractants
 % [2]
 
+0
+10
+0
+10
+10 [29]
+10 [3] [30]
+10
+10
 10
 15
 10
@@ -667,18 +691,11 @@ contractants
 10 [18]
 10 [18] [27]
 10 [18]
+
 10 [10]
 15 [10]
 10 [3]
 10
-5 [43]
-15
-10 [3]
-10 [28]
-5
-10
-5
-5
 
 672.201.1
 
@@ -689,10 +706,20 @@ date de la convention
 
 Revenus [1]13
 
-Lettonie
-31.1.02
+Kazakhstan
+21.10.99
 
 Dividendes
+– de filiales (dès 10 %)
+– autres
+Intérêts
+Redevances de licences
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Intérêts
+Redevances de licences
+Dividendes
 – de filiales (dès 20 %)
 – autres
 Intérêts
@@ -703,7 +730,7 @@ Dividendes
 Intérêts
 Redevances de licences
 Dividendes
-– de filiales (dès 25 %)
+– de filiales (dès 10 %)
 – autres
 Dividendes
 – de filiales (dès 25 %)
@@ -719,6 +746,9 @@ Intérêts
 Redevances de licences
 Dividendes
 Intérêts
+– banques, assurances, réassurances,
+obligations traitées en bourse
+– autres
 Redevances de licences
 Dividendes
 – de filiales (dès 25 %)
@@ -728,16 +758,12 @@ Dividendes
 – de filiales (dès 25 %)
 – autres
 Intérêts
-Dividendes
-– de filiales (dès 20 %)
-– autres
-Intérêts
-Dividendes
-– de filiales (dès 20 %)
-– autres
-Dividendes
-Intérêts
-Redevances de licences
+
+Kirghizistan
+26.1.01
+
+Lettonie
+31.1.02
 
 Lituanie
 27.5.02
@@ -753,22 +779,25 @@ Maroc
 
 Mexique
 3.8.93
+
 Moldova
 13.1.99
 Mongolie
 20.9.99
-Monténégro
-13.4.05
-Norvège
-7.9.87
-Nouvelle-Zélande
-6.6.80
 
 Impôts non
 récupérables des Etats
 contractants
 % [2]
 
+5 [43]
+15
+10 [3]
+10 [28]
+5
+10
+5
+5
 5
 10
 10 [3] [45]
@@ -776,12 +805,12 @@ contractants
 5
 15
 10 [3] [45]
-10 [4] [46]
+10 [46]
 0 [22]
 15
 5
-10 [3]
 10
+10 [3]
 10 [14]
 10 [15]
 10 [15]
@@ -790,7 +819,9 @@ contractants
 10 [18]
 10
 [33]
-15 [2] [3] [7]
+[2] [3] [7]
+5
+10
 10
 5
 15
@@ -798,14 +829,6 @@ contractants
 5
 15
 10 [3]
-5
-9
-9
-0
-15 [21]
-15
-10 [25]
-10
 
 9
 
@@ -818,41 +841,138 @@ date de la convention
 
 Revenus [1]13
 
-Ouzbékistan
-3.4.02
+Monténégro
+13.4.05
 
 Dividendes
 – de filiales (dès 20 %)
+5
 – autres
+9
 Intérêts
-Redevances de licences
+9
 Dividendes
-– de filiales (dès 25 %)
+– de filiales (dès 10 %)
+0
 – autres
-Intérêts d’obligations participant aux bénéfices
+15 [21]
+Dividendes
+15
+Intérêts
+10 [25]
+Redevances de licences
+10
 Dividendes
 – de filiales (dès 20 %)
+5
 – autres
+10
 Intérêts
+5 [3]
 Redevances de licences
+5
+Dividendes
+– de filiales (dès 25 %)
+0
+– autres
+15
+Intérêts d’obligations participant aux bénéfices
+5
+Dividendes
+– de filiales (dès 20 %)
+10
+– autres
+20
+Intérêts
+10 [30]
+Redevances de licences
+10
 Redevances pour des prestations de services
+10
 techniques
 Dividendes
 – de filiales (dès 10 %)
+10
 – autres
+15
 Intérêts
+10
 Redevances de licences
+15 [23]
 Dividendes
 – de filiales (dès 25 %)
+5
 – autres
+15
 Intérêts
+10
 Dividendes
 – de filiales (dès 25 %)
+10
 – autres
+15
+Intérêts
+10 [18]
+Redevances de licences
+5
+Dividendes
+– de filiales (dès 10 %)
+5
+– payés à des personnes physiques (dès 10 %) 10
+– autres
+15
+
+Norvège
+7.9.87
+Nouvelle-Zélande
+6.6.80
+Ouzbékistan
+3.4.02
+
+Pays-Bas
+12.11.51/22.6.66
+Pakistan
+19.7.05
+
+Philippines
+24.6.98
+
+Pologne
+2.9.91
+Portugal
+26.9.74
+
+Qatar
+24.9.09
+
+République slovaque
+14.2.97
+
+10
+
 Intérêts
 Redevances de licences
-Intérêts
-Redevances de licences
+
+Impôts non
+récupérables des Etats
+contractants
+% [2]
+
+10 [3]
+5
+
+672.201.1
+
+Imputation forfaitaire d'impôt – O 1
+
+Etats contractants
+date de la convention
+
+Revenus [1]13
+
+République tchèque
+4.12.95
+
 Dividendes
 – de filiales (dès 25 %)
 – autres
@@ -868,93 +988,6 @@ Dividendes
 – de filiales (dès 20 %)
 – autres
 Intérêts
-
-Pays-Bas
-12.11.51/22.6.66
-Pakistan
-19.7.05
-
-Philippines
-24.6.98
-
-Pologne
-2.9.91
-Portugal
-26.9.74
-
-République slovaque
-14.2.97
-République tchèque
-4.12.95
-Roumanie
-25.10.93
-Russie
-15.11.95
-
-Serbie
-13.4.05
-
-10
-
-Impôts non
-récupérables des Etats
-contractants
-% [2]
-
-5
-10
-5 [3]
-5
-0
-15
-5
-10
-20
-10 [30]
-10
-10
-10
-15
-10
-15 [23]
-5
-15
-10
-10
-15
-10 [18]
-5
-10 [3]
-5
-5
-15
-5 [31]
-10
-10 [3]
-5
-15
-10 [3] [34]
-5
-15
-10
-
-672.201.1
-
-Imputation forfaitaire d'impôt – O 1
-
-Etats contractants
-date de la convention
-
-Revenus [1]13
-
-Impôts non
-récupérables des Etats
-contractants
-% [2]
-
-Singapour
-25.11.75
-
 Dividendes
 Intérêts
 Redevances de licences
@@ -979,10 +1012,15 @@ Dividendes
 – autres
 Intérêts
 
-[14]
-10 [15]
-5 [17]
+Roumanie
+25.10.93
+Russie
+15.11.95
 
+Serbie
+13.4.05
+Singapour
+25.11.75
 Slovénie
 12.6.96
 
@@ -1000,13 +1038,6 @@ Trinité-et-Tobago
 
 Tunisie
 10.2.94
-Ukraine
-30.10.00
-
-Venezuela
-20.12.96
-Vietnam
-6.5.96
 
 Dividendes
 – de filiales (dès 10 %)
@@ -1016,20 +1047,26 @@ Redevances de licences
 Rémunérations de gestion
 Intérêts
 Redevances de licences
-Dividendes
-– de filiales (dès 20 %)
-– autres
-Intérêts
-Redevances de licences
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 50 %)
-– de filiales (dès 25 %)
-– autres
-Intérêts
-Redevances de licences
 
+Impôts non
+récupérables des Etats
+contractants
+% [2]
+
+5
+15
+5 [31]
+10
+10 [3]
+5
+15
+10 [3] [34]
+5
+15
+10
+[14]
+10 [15]
+5 [17]
 5
 15
 5
@@ -1055,9 +1092,55 @@ Redevances de licences
 5
 10 [18]
 10 [18]
+
+11
+
+672.201.1
+
+Double imposition
+
+Etats contractants
+date de la convention
+
+Revenus [1]13
+
+Ukraine
+30.10.00
+
+Dividendes
+– de filiales (dès 20 %)
+– autres dividendes payés à des personnes
+morales
+– autres dividendes payés à des personnes
+physiques
+Intérêts
+– payés à des personnes morales
+– autres
+Redevances de licences
+Intérêts
+Redevances de licences
+Dividendes
+– de filiales (dès 50 %)
+– de filiales (dès 25 %)
+– autres
+Intérêts
+Redevances de licences
+
+Venezuela
+20.12.96
+Vietnam
+6.5.96
+
+Impôts non
+récupérables des Etats
+contractants
+% [2]
+
 5
 15
-10 [3] [12]
+5
+10 [3]
+5
 10 [47]
 5 [3]
 5
@@ -1067,37 +1150,9 @@ Redevances de licences
 10 [3] [39]
 10 [39]
 
-11
-
-672.201.1
-
-Double imposition
-
 Notes
 [1]
 [2]
-
-[3]
-[4]
-[5]
-[6]
-[7]
-[8]
-[9]
-[10]
-[11]
-[12]
-[13]
-
-[14]
-[15]
-[16]
-[17]
-[18]
-[19]
-[20]
-
-12
 
 Pour les dividendes de filiales, la participation minimale est indiquée entre parenthèses.
 Les taux d’impôt sont valables pour les cas usuels. Dans quelques cas, les taux effectifs
@@ -1107,53 +1162,56 @@ pour l’impôt effectivement prélevé. Font exception la Chine, la Corée, l�
 l’Espagne, la Grèce, l’Inde, la Jamaïque, la Malaisie, le Maroc, le Mexique, le Portugal,
 Singapour, la Thaïlande, Trinité-et-Tobago, la Tunisie et le Vietnam (voir notes [13] [14]
 [15] [17] [18] [30] [33] [38] [39]).
-Pour les intérêts qui sont exonérés, d’après la convention, de l’impôt de l’Etat d’où ils
+[3] Pour les intérêts qui sont exonérés, d’après la convention, de l’impôt de l’Etat d’où ils
 proviennent, aucune imputation forfaitaire n’est accordée.
-5 % pour les paiements concernant les brevets, modèles, plans, formules ou procédés
+[4] 5 % pour les paiements concernant les brevets, modèles, plans, formules ou procédés
 secrets ainsi que le know-how.
-Peut être de 15 % en cas d’intérêts étrangers prépondérants par des personnes domiciliées hors de l’UE dans la société suisse (art. 11, al. 2, let. b (ii)).Voir aussi la note 3, au
+[5] Peut être de 15 % en cas d’intérêts étrangers prépondérants par des personnes domiciliées hors de l’UE dans la société suisse (art. 11, al. 2, let. b (ii)).Voir aussi la note 3, au
 début de la liste.
-La loi française de finances pour 2011 a supprimé le crédit d’impôt à compter de
+[6] La loi française de finances pour 2011 a supprimé le crédit d’impôt à compter de
 l’imposition des dividendes perçus en 2010.
-L’impôt à la source mexicain sur des intérêts bancaires est de 4,9 %.
-Pour les personnes physiques, la «secondary tax on companies» donne droit à une
+[7] L’impôt à la source mexicain sur des intérêts bancaires est de 4,9 %.
+[8] Pour les personnes physiques, la «secondary tax on companies» donne droit à une
 imputation correspondant au montant le moins élevé soit de d’impôt secondaire effectivement prélevé soit de 15 % du montant brut des dividendes.
-Rémunérations de services payées à une personne physique (autre qu’un salarié du
+[9] Rémunérations de services payées à une personne physique (autre qu’un salarié du
 débiteur de la rémunératon) au titre de services de gestion, de services techniques ou de
 conseil.
-7 % pour les dividendes de sociétés japonaises cotées en Bourse qui sont versés entre le
+[10] 7 % pour les dividendes de sociétés japonaises cotées en Bourse qui sont versés entre le
 1er janvier 2004 et le 31 décembre 2011 à des personnes morales ou à des personnes
 physiques détenant une participation inférieure à 5 %.
-Imputation forfaitaire de 10 % sur 95 % du montant brut des intérêts.
-5 % sur les intérêts en relation avec des ventes à crédit entre des entreprises non associées.
-Pour les intérêts et les redevances de licences exonérés de l’impôt coréen en application
-de la «Foreign Capital Inducement Law» ou de l’art. 69, al. 2, de la «Tax Exemption and
-Reduction Control Law», la Suisse accorde l’imputation forfaitaire d’impôt; on déclarera
-comme rendement brut les 10/9 du montant net reçu.
-Singapour ne perçoit aucun impôt à la source sur les dividendes; pas d’imputation
-forfaitaire d’impôt.
-S’applique également aux intérêts et redevances de licences (payés sur la base d’un
-contrat approuvé) qui sont exonérés d’après la convention.
-Ne s’applique que si ces montants sont déductibles lors de la détermination des bénéfices
-du débiteur (contribution de solidarité incluse).
-Imputation à concurrence de 10 % lorsque les redevances de licences sont exonérées de
-l’impôt singapourien en vertu de la convention.
-Sans égard au montant de l’impôt effectivement déduit, lorsque la convention prévoit
-une imputation de l’impôt fictif; alors le rendement brut correspond au 10/9 du rendement
-net.
-Dans certains cas («unfranked dividends»), un impôt à la source de 15 % est levé pour
-lequel l’imputation forfaitaire d’impôt doit être accordée.
-Pour les dividendes échéant à des personnes physiques qui sont exonérées de l’impôt de
-Trinité-et-Tobago: 10 %.
+
+12
 
 Imputation forfaitaire d'impôt – O 1
 
 672.201.1
 
+[11] Imputation forfaitaire de 10 % sur 95 % du montant brut des intérêts.
+[12] 5 % sur les intérêts en relation avec des ventes à crédit entre des entreprises non associées.
+[13] Pour les intérêts et les redevances de licences exonérés de l’impôt coréen en application
+de la «Foreign Capital Inducement Law» ou de l’art. 69, al. 2, de la «Tax Exemption and
+Reduction Control Law», la Suisse accorde l’imputation forfaitaire d’impôt; on déclarera
+comme rendement brut les 10/9 du montant net reçu.
+[14] Singapour ne perçoit aucun impôt à la source sur les dividendes; pas d’imputation
+forfaitaire d’impôt.
+[15] S’applique également aux intérêts et redevances de licences (payés sur la base d’un
+contrat approuvé) qui sont exonérés d’après la convention.
+[16] Ne s’applique que si ces montants sont déductibles lors de la détermination des bénéfices
+du débiteur (contribution de solidarité incluse).
+[17] Imputation à concurrence de 10 % lorsque les redevances de licences sont exonérées de
+l’impôt singapourien en vertu de la convention.
+[18] Sans égard au montant de l’impôt effectivement déduit, lorsque la convention prévoit
+une imputation de l’impôt fictif; alors le rendement brut correspond au 10/9 du rendement
+net.
+[19] Dans certains cas («unfranked dividends»), un impôt à la source de 15 % est levé pour
+lequel l’imputation forfaitaire d’impôt doit être accordée.
+[20] Pour les dividendes échéant à des personnes physiques qui sont exonérées de l’impôt de
+Trinité-et-Tobago: 10 %.
 [21] Dégrèvement total pour les paiements de dividendes à la Banque Nationale Suisse.
-[22] L’impôt non récupérable est de 5 % lorsque la participation, au titre de laquelle le
-dividende est payé, n’a pas été détenue pendant une période ininterrompue de deux ans
-avant le paiement du dividende.
+[22] Lorsque la participation, au titre de laquelle le dividende est payé, n’a pas été détenue
+pendant une période ininterrompue de deux ans avant le paiement du dividende, l’impôt
+non récupérable est de 5 % pour des participations de 10 % du capital de la société qui
+paie les dividendes et de 15 % dans les autres cas.
 [23] Seuls 95 % du montant brut des redevances de licences doivent être déclarés. Le montant
 de l’imputation forfaitaire correspond à 10 % du montant brut entier.
 [24] L’impôt non récupérable est de 5 % seulement lorsque les dividendes ne sont pas déductibles du bénéfice imposable de la société distributrice.
@@ -1172,9 +1230,15 @@ imputation forfaitaire.
 [31] S’agissant du leasing financier, l’impôt à la source est de 1 %.
 [32] Pas d’imputation forfaitaire pour les dividendes de participations dès 25 % ni pour les
 intérêts dès le 1er juin 2007 et bénéficiant d’un taux 0 selon la convention.
-[33] Depuis le 1er janvier 2002, le Mexique ne prélève plus d’impôt à la source sur les dividendes. Par conséquent, la Suisse accorde un crédit d’impôt fictif de 10 % conformément
-à l’art. 21, al. 2, let. c), de la convention.
+[33] Depuis le 1er janvier 2002, le Mexique ne prélève plus d’impôt à la source sur les dividendes.
 [34] 5 % pour les prêts bancaires.
+
+13
+
+672.201.1
+
+Double imposition
+
 [35] Aucune imputation forfaitaire n’est accordée pour les revenus de sources américaines qui
 sont soumis, selon les art. 10, al. 2, 11, al. 6, ou 22 de la convention, à l’impôt américain
 à la source au taux de 30 %.
@@ -1197,13 +1261,6 @@ la source grec. Il en va de même des obligations émises par des sociétés dè
 [43] Pas d’impôt à la source pour les dividendes de participations dès 50 % et d’une valeur
 d’au moins l million de dollars américains, si l’investissement a été approuvé par le
 Gouvernement du Kazakhstan et est entièrement garanti ou assuré du côté suisse.
-
-13
-
-672.201.1
-
-Double imposition
-
 [44] Dégrèvement total pour les dividendes payés à des caisses de pensions reconnues qui
 sont exonérées d’impôt.
 [45] Dégrèvement total dans l’Etat de la source pour les intérêts payés en relation avec des
@@ -1213,6 +1270,20 @@ ventes à crédit entre des entreprises non associées.
 œuvres scientifiques, pour les brevets, marques de fabrique ou de commerce, dessins ou
 modèles, plans, formules ou procédés secrets ainsi que pour des informations ayant trait
 à une expérience acquise dans le domaine industriel, commercial ou scientifique.
+[48] Il n’existe pas de convention de double imposition entre la Suisse et le Taipei chinois.
+Il existe seulement un accord de double imposition privé qui a été reconnu par le
+Conseil fédéral le 9 décembre 2011. Ses dispositions sont applicables à partir du
+1er janvier 2011.
+[49] Imputation tant que le crédit chilien de l’impôt de 1ère catégorie est accordé sur l’impôt
+additionnel chilien.
+[50] 5 % pour les intérêts de prêts bancaires ou de compagnies d’assurance, d’obligations
+traitées en bourse, de ventes à crédit de machines et d’équipements.
+
+14
+
+Imputation forfaitaire d'impôt – O 1
+
+672.201.1
 
 III.14 Art. 9 de l’ordonnance du Conseil fédéral, dans sa teneur
 du 6 décembre 1967
@@ -1246,7 +1317,13 @@ impôts suisses sur le revenu dus pour l’année d’échéance.
 
 14
 
-14
-
 Introduit par le ch. II de l’O du DFF du 23 mars 2001, en vigueur depuis le 1er janv. 2001
 (RO 2001 1065).
+
+15
+
+672.201.1
+
+16
+
+Double imposition
