@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.510"
 title: "Verordnung zum Gesetz über die Hochschule für Technik und Wirtschaft"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/46846/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/46847/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8804"
 format: "pdf"
 ---
@@ -44,33 +44,43 @@ L'amortisaziun d'investiziuns materialas sa drizza tenor las disposiziuns Amorti
 da la legislaziun chantunala davart las finanzas concernent l'amortisaziun activaziuns
 da la facultad administrativa.
 2
-En il rom da la contribuziun chantunala permessa èn admissiblas
-amortisaziuns extraordinarias sin las investiziuns materialas.
-Amortisaziuns extraordinarias ston vegnir cumprovadas separadamain.
-3
-Activaziuns èn admissiblas mo per las expensas d'investiziun e mo en il
-rom dal preventiv approvà.
-Art. 4
-1
-Per cuvrir perditas smanatschantas, ston vegnir furmadas retenziuns.
-
-Retenziuns
+... 3)
 
 1) DG 427.500
 2) ussa art. 65 e 59 da la lescha dal persunal, DG 170.400
+3) abolì
 
-1-7-2008
+tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en
+connex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da
+settember 2012 per il 1. da december 2012
+
+1-12-2012
 
 1
 
 427.510
 
 Ordinaziun tar la lescha davart la scola auta da tecnica ed economia
+3 1)
+Activaziuns èn admissiblas mo per las expensas d'investiziun e mo en
+il rom dal budget approvà. Expensas d'investiziun per bains d'investiziun
+materials sut 200 000 francs per unitad na ston betg vegnir activadas.
 
+Retenziuns
+
+Art. 4
+1
+Per cuvrir perditas smanatschantas, ston vegnir furmadas retenziuns.
 2
+La furmaziun da retenziuns mo per ils custs n'è betg admessa.
 
 Reservas liadas
 ad in intent
+
+Art. 5
+Sche meds finanzials ch'èn budgetads per acquisiziuns u per projects na
+vegnan betg duvrads entaifer la perioda da quint, pon vegnir fatgas
+reservas liadas ad in intent.
 
 Reservas
 generalas
@@ -82,17 +92,6 @@ retenziuns
 
 Valitaziun
 
-Emprest ed investiziun da chapital
-ester
-
-2
-
-La furmaziun da retenziuns mo per ils custs n'è betg admessa.
-
-Art. 5
-Sche meds finanzials ch'èn budgetads per acquisiziuns u per projects na
-vegnan betg duvrads entaifer la perioda da quint, pon vegnir fatgas
-reservas liadas ad in intent.
 Art. 6
 1
 Ils gudogns annuals ston vegnir assegnads a las reservas generalas per
@@ -112,35 +111,51 @@ annual.
 1
 
 Art. 8
-1
-Il chapital en circulaziun vegn valità tenor princips commerzials.
+1 2)
+Il chapital en circulaziun vegn valità tenor princips commerzials. Ils
+meds finanzials liquids, las pretensiuns e las posiziuns transitoricas
+activas vegnan valitadas per la valur nominala, las vaglias per la valur da
+bursa il di da referenza da la bilantscha, las vaglias senza valur da bursa
+per ils custs d'acquisiziun
+
+1) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en con-
+
+nex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+2) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en connex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+
+2
+
+1-12-2012
+
+Ordinaziun tar la lescha davart la scola auta da tecnica ed economia
+
+427.510
+
 2
 La facultad investida dastga vegnir bilantschada maximalmain per sia
 valur d'acquisiziun u da producziun e cun deducir las amortisaziuns
 necessarias.
 3
 Il chapital ester vegn valità a la valur nominala.
+
 Art. 9
-L'administraziun da finanzas e da liquiditad sto vegnir fatga tenor criteris
-economics.
-2
-La scola auta è libra en la tscherna dals instituts da finanzas. Avant che
-emprestar chapital ester ed avant che investir meds finanzials sto ella
-consultar l'administraziun chantunala da finanzas.
+1 1)
+Las investiziuns ed ils debits ston vegnir administrads tenor criteris Emprest ed investiziun da chapital
+economics ed orientads a la ristga.
+ester
+2 2)
+La scola auta sto observar – cun investir meds finanzials e cun
+surpigliar chapital ad emprest – las prescripziuns da la regenza per
+l'administraziun da la tresoraria dal chantun.
 3
 Il chantun po conceder a la scola auta emprests da daners per finanziar
 investiziuns materialas. Ils emprests da daners ston vegnir tschainsids
 tenor las cundiziuns dal martgà e pajads enavos en la dimensiun
 d'amortisaziuns da las investiziuns materialas.
-1
-
-1-7-2008
-
-Ordinaziun tar la lescha davart la scola auta da tecnica ed economia
 
 II.
-
-427.510
 
 Procedura da preventiv
 
@@ -150,7 +165,7 @@ Il preventiv sto vegnir fatg tenor las directivas formalas e materialas dal Dire
 departament. Ils documents dal preventiv ston vegnir cumplettads cun tut preventiv
 las datas da prestaziun e da finanzas sco er cun indicaturs che
 correspundan a las pretensiuns al controlling da las contribuziuns en il
-senn da la lescha davart las finanzas dal chantun Grischun 1).
+senn da la lescha davart las finanzas dal chantun Grischun 3).
 2
 Areguard l'utilisaziun da persunal e da meds materials valan las
 directivas per l'administraziun chantunala exclusivamain confurm al senn.
@@ -166,26 +181,46 @@ La conclusiun dal contract annual e l'approvaziun dal preventiv da la
 scola auta vegnan fatgas a la fin da la sessiun da december sin basa dal
 preventiv dal chantun ch'è vegnì deliberà dal cussegl grond.
 
-III.
+1) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en con-
 
-Contribuziun chantunala e quint annual
+nex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+2) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en connex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+3) DG 710.100
+1-12-2012
+
+3
+
+427.510
+
+Ordinaziun tar la lescha davart la scola auta da tecnica ed economia
+
+III.
+Geners da
+contribuziun e
+calculaziun da las
+contribuziuns
+
+Pajament da las
+contribuziuns
+
+Rapport annual e
+quint annual
 
 Art. 12
 1
-Il chantun paja ina contribuziun globala a la scola auta per il sectur da la Geners da
-contribuziun e
+Il chantun paja ina contribuziun globala a la scola auta per il sectur da la
 scola auta professiunala.
-calculaziun da las
 2
-Las contribuziuns per las ulteriuras prestaziuns da furmaziun sa drizzan contribuziuns
+Las contribuziuns per las ulteriuras prestaziuns da furmaziun sa drizzan
 tenor las disposiziuns da la legislaziun federala e chantunala davart la
 furmaziun professiunala.
 3
 La fixaziun da las contribuziuns chantunalas vegn fatga tras l'uffizi fin
 mez avrigl da l'onn suandant.
 Art. 13
-Il chantun paja la contribuziun globala a 100 pertschient en l'onn current. Pajament da las
-contribuziuns
+Il chantun paja la contribuziun globala a 100 pertschient en l'onn current.
 2
 El presta pajaments parzials a la scola auta che ston vegnir accordads
 uschenavant che quai è pussaivel cun ils basegns da liquiditad da la scola
@@ -194,18 +229,9 @@ auta.
 
 Art. 14
 1
-Il rapport annual ed il quint annual revedì ston vegnir suttamess a la Rapport annual e
-regenza per l'approvaziun fin mez matg da l'onn suandant. En il rapport quint annual
+Il rapport annual ed il quint annual revedì ston vegnir suttamess a la
+regenza per l'approvaziun fin mez matg da l'onn suandant. En il rapport
 annual ston vegnir integrads tut las datas impurtantas da prestaziun e da
-1) DG 710.100
-
-1-7-2008
-
-3
-
-427.510
-
-Ordinaziun tar la lescha davart la scola auta da tecnica ed economia
 finanzas sco er ils indicaturs dal controlling da las contribuziuns en il senn
 da la lescha davart las finanzas dal chantun Grischun 1).
 2
@@ -217,41 +243,15 @@ Salaris
 maximalmain
 imputabels
 
+Contribuziun chantunala e quint annual
+
+Regulaziun dals salaris
+
 Art. 15 2)
 Per reglar ils salaris valan las disposiziuns davart las scolas autas tenor il
 supplement tar l'ordinaziun davart la finanziaziun da deficit da las
 instituziuns da la furmaziun professiunala e da purschidas da furmaziun
 cuntinuanta 3).
-
-V.
-Contribuziuns da
-construcziun e da
-locaziun
-
-Regulaziun dals salaris
-
-Contribuziuns da construcziun, locaziun
-
-Art. 16
-Contribuziuns da construcziun e da locaziun vegnan concedidas tenor las
-disposiziuns da la legislaziun federala e chantunala davart la furmaziun
-professiunala.
-
-VI.
-
-Disposiziuns finalas
-
-Art. 17
-Midadas dal dretg Ils relaschs qua sutvart vegnan midads sco suonda:
-vertent
-1. Ordinaziun per subvenziunar las instituziuns da furmaziun
-professiunala en il chantun Grischun dals 19 da december 1995 4)
-Art. 1 al. 3 segunda frasa
-abolì
-2.
-
-Supplement 3 tar l'ordinaziun per subvenziunar las instituziuns da
-furmaziun professiunala en il chantun Grischun (cunvegna da
 
 1) DG 710.100
 2) versiun tenor l'art. 15 da l'ordinaziun davart la finanziaziun da deficit da las
@@ -259,26 +259,54 @@ furmaziun professiunala en il chantun Grischun (cunvegna da
 instituziuns da la furmaziun professiunala e da purschidas da furmaziun
 cuntinuanta; DG 430.300; entrà en vigur il 1. da schaner 2008
 3) DG 430.300
-4) abolì tenor l'art. 16 da l'ordinaziun davart la finanziaziun dal deficit da las
-instituziuns da la furmaziun professiunala e da purschidas da furmaziun
-cuntinuanta, DG 430.300
 
 4
 
-1-7-2008
+1-12-2012
 
 Ordinaziun tar la lescha davart la scola auta da tecnica ed economia
 
+V.
+
 427.510
 
+Contribuziuns da construcziun, locaziun
+
+Art. 16
+Contribuziuns da construcziun e da locaziun vegnan concedidas tenor las Contribuziuns da
+e da
+disposiziuns da la legislaziun federala e chantunala davart la furmaziun construcziun
+locaziun
+professiunala.
+
+VI.
+
+Disposiziuns finalas
+
+Art. 17
+Midadas dal dretg
+Ils relaschs qua sutvart vegnan midads sco suonda:
+vertent
+1. Ordinaziun per subvenziunar las instituziuns da furmaziun
+professiunala en il chantun Grischun dals 19 da december 1995 1)
+Art. 1 al. 3 segunda frasa
+abolì
+2.
+
+Supplement 3 tar l'ordinaziun per subvenziunar las instituziuns da
+furmaziun professiunala en il chantun Grischun (cunvegna da
 prestaziun e preventiv global da scolas autas professiunalas) dals 11
 da december 2001
 abolì
 Art. 18
 Questa ordinaziun entra en vigur il 1. da schaner 2006.
 
-1-7-2008
-
 Entrada en vigur
+
+1) abolì tenor l'art. 16 da l'ordinaziun davart la finanziaziun dal deficit da las
+
+instituziuns da la furmaziun professiunala e da purschidas da furmaziun
+cuntinuanta, DG 430.300
+1-12-2012
 
 5

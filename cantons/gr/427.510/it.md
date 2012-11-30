@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.510"
 title: "Verordnung zum Gesetz über die Hochschule für Technik und Wirtschaft"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/46846/it"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/46847/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8804"
 format: "pdf"
 ---
@@ -39,39 +39,47 @@ economico e dall'appendice. Esso contiene i dati relativi all'anno precedente e 
 Tiene un conto dei costi.
 Art. 3
 L'ammortamento dei beni materiali si conforma alle disposizioni della Ammortamenti e
-legislazione cantonale sulla gestione finanziaria concernenti iscrizioni
+legislazione cantonale sulla gestione finanziaria concernenti l'ammorta- iscrizioni
 all'attivo
-l'ammortamento dei beni amministrativi.
+mento dei beni amministrativi.
 2
-Sono ammessi ammortamenti straordinari dei beni materiali nei limiti
-del sussidio cantonale autorizzato. Gli ammortamenti straordinari devono
-essere dichiarati separatamente.
-3
+... 3)
+3 4)
 Iscrizioni all'attivo sono ammesse solo per spese d'investimento e solo
-nei limiti del preventivo autorizzato.
-1
-
-Art. 4
-Per coprire perdite incombenti devono essere creati accantonamenti.
-
-1
-
-Accantonamenti
+nei limiti del preventivo autorizzato. Uscite per investimenti per investi1
 
 1) CSC 427.500
 2) Ora art. 59 e 65 della legge sul personale, CSC 170.400
+3) Abrogazione giusta ordinanza sull'adeguamento di ordinanze governative in
 
-1.7.2008
+relazione all'introduzione del MCA2; posta in vigore il 1° dicembre 2012 con
+DG del 25 settembre 2012
+4) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
+all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
+25 settembre 2012
+1.12.2012
 
 1
 
 427.510
 
 O relativa alla legge sulla Scuola universitaria per la tecnica e l'economia
+menti materiali inferiori ai 200 000 franchi per unità non devono essere
+iscritte all'attivo.
 
+Accantonamenti
+
+Art. 4
+1
+Per coprire perdite incombenti devono essere creati accantonamenti.
 2
+Non è permessa la costituzione di puri accantonamenti per costi.
 
 Riserve vincolate
+
+Art. 5
+Se fondi preventivati per acquisti o progetti non vengono utilizzati entro il
+periodo contabile, possono essere costituite riserve vincolate.
 
 Riserve generali
 
@@ -82,17 +90,6 @@ riserve
 
 Valutazione
 
-Assunzione e
-investimento di
-fondi in prestito
-
-2
-
-Non è permessa la costituzione di puri accantonamenti per costi.
-
-Art. 5
-Se fondi preventivati per acquisti o progetti non vengono utilizzati entro il
-periodo contabile, possono essere costituite riserve vincolate.
 Art. 6
 1
 Gli utili annuali devono essere attribuiti alle riserve generali a copertura
@@ -111,7 +108,9 @@ al conto annuale.
 1
 
 Art. 8
-La sostanza circolante viene valutata secondo principi commerciali.
+1)La sostanza circolante viene valutata secondo principi commerciali. Le
+liquidità, i crediti e le delimitazioni contabili attive vengono valutate al
+valore nominale, i titoli al valore di borsa della data di chiusura del bilancio, i titoli senza valore di borsa al valore d'acquisto.
 2
 La sostanza fissa deve essere iscritta a bilancio al massimo al suo valore
 d'acquisto o al costo di produzione, deducendo gli ammortamenti necessari.
@@ -119,26 +118,35 @@ d'acquisto o al costo di produzione, deducendo gli ammortamenti necessari.
 Il capitale di terzi viene valutato al valore nominale.
 1
 
-Art. 9
-La gestione finanziaria e della liquidità deve avvenire secondo criteri
-economici.
+1) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
+
+all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
+25 settembre 2012
+
 2
-La Scuola universitaria è libera nella scelta degli istituti finanziari. Prima
-di assumere fondi in prestito e di investire fondi deve consultare
-l'Amministrazione cantonale delle finanze.
+
+1.12.2012
+
+O relativa alla legge sulla Scuola universitaria per la tecnica e l'economia
+
+427.510
+
+Art. 9
+1 1)
+La gestione degli investimenti e dei debiti deve avvenire secondo cri- Assunzione e
+investimento di
+teri economici e orientati ai rischi.
+fondi in prestito
+2 2)
+Per l'investimento di fondi e per l'assunzione di fondi di terzi, la
+Scuola universitaria deve rispettare le prescrizioni del Governo per la
+gestione della tesoreria del Cantone.
 3
 Il Cantone può concedere alla Scuola universitaria mutui per il finanziamento di beni materiali. I mutui devono essere soggetti a interessi secondo
 le condizioni di mercato ed essere rimborsati tenendo conto degli
 ammortamenti dei beni materiali.
-1
-
-1.7.2008
-
-O relativa alla legge sulla Scuola universitaria per la tecnica e l'economia
 
 II.
-
-427.510
 
 Procedura di allestimento del preventivo
 
@@ -150,7 +158,7 @@ ziali del Dipartimento. La documentazione relativa al preventivo deve l'allestim
 preventivo
 essere completata con tutti i dati relativi alle prestazioni, alle finanze e
 agli indicatori, che soddisfano i requisiti posti al controllo dei sussidi ai
-sensi della legge sulla gestione finanziaria 1).
+sensi della legge sulla gestione finanziaria 3).
 2
 In riferimento all'impiego di personale e di mezzi materiali, le direttive
 per l'Amministrazione cantonale fanno stato esclusivamente per analogia.
@@ -166,15 +174,35 @@ La stipulazione del contratto annuale e l'approvazione del preventivo
 della Scuola universitaria avvengono subito dopo la sessione di dicembre,
 sulla base del preventivo cantonale approvato dal Gran Consiglio.
 
-III.
+1) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
 
-Sussidio cantonale e conto annuale
+all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
+25 settembre 2012
+2) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
+all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
+25 settembre 2012
+3) CSC 710.100
+1.12.2012
+
+3
+
+427.510
+
+O relativa alla legge sulla Scuola universitaria per la tecnica e l'economia
+
+III.
+Tipo e calcolo dei
+sussidi
+
+Versamento dei
+sussidi
+
+Rapporto e conto
+annuale
 
 Art. 12
 1
-Il Cantone versa alla Scuola universitaria un sussidio globale per il set- Tipo e calcolo dei
-sussidi
-tore di scuola universitaria professionale.
+Il Cantone versa alla Scuola universitaria un sussidio globale per il settore di scuola universitaria professionale.
 2
 I sussidi per le altre prestazioni formative si conformano alle
 disposizioni della legislazione cantonale e federale in materia di
@@ -183,26 +211,17 @@ formazione professionale.
 Il calcolo dei sussidi cantonali viene effettuato dall'Ufficio entro metà
 aprile dell'anno seguente.
 Art. 13
-1
-Il Cantone versa il sussidio globale nell'anno in corso in misura del 100 Versamento dei
-sussidi
+Il Cantone versa il sussidio globale nell'anno in corso in misura del 100
 percento.
 2
 Esso versa alla Scuola universitaria rate che, per quanto possibile,
 devono essere conformi alle esigenze di liquidità della Scuola universitaria.
+1
+
 Art. 14
 1
-Il rapporto annuale e il conto annuale riveduto devono essere sottoposti Rapporto e conto
-per approvazione al Governo entro metà maggio dell'anno seguente. Nel annuale
-1) CSC 710.100
-
-1.7.2008
-
-3
-
-427.510
-
-O relativa alla legge sulla Scuola universitaria per la tecnica e l'economia
+Il rapporto annuale e il conto annuale riveduto devono essere sottoposti
+per approvazione al Governo entro metà maggio dell'anno seguente. Nel
 rapporto annuale devono essere inseriti i principali dati relativi alle prestazioni, alle finanze e agli indicatori del controllo dei sussidi ai sensi della
 legge sulla gestione finanziaria 1).
 2
@@ -213,39 +232,14 @@ IV.
 Stipendi massimi
 computabili
 
+Sussidio cantonale e conto annuale
+
+Regolamentazione degli stipendi
+
 Art. 15 2)
 Per la regolamentazione degli stipendi fanno stato le disposizioni relative
 alle scuole universitarie conformemente all'appendice all'ordinanza sul
 finanziamento del disavanzo delle istituzioni della formazione professionale e delle offerte di formazione continua 3).
-
-V.
-Sussidi edilizie e
-alle spese di
-affitto
-
-Sussidi edilizi, affitto
-
-Art. 16
-La concessione di sussidi edilizi e alle spese di affitto avviene conformemente alle disposizioni della legislazione cantonale e federale in materia
-di formazione professionale.
-
-VI.
-Modifiche del
-diritto previgente
-
-Regolamentazione degli stipendi
-
-Disposizioni finali
-
-Art. 17
-I seguenti atti normativi vengono modificati come segue:
-1. Ordinanza sul sovvenzionamento di istituzioni della formazione
-professionale nel Cantone dei Grigioni del 19 dicembre 1995 4)
-Art. 1 cpv. 3 seconda frase
-Abrogata
-2.
-
-Appendice 3 concernente l'ordinanza sul sovvenzionamento di istituzioni della formazione professionale nel Cantone dei Grigioni
 
 1) CSC 710.100
 2) Testo giusta art. 15 dell'ordinanza sul finanziamento del disavanzo delle istitu-
@@ -253,25 +247,54 @@ Appendice 3 concernente l'ordinanza sul sovvenzionamento di istituzioni della fo
 zioni della formazione professionale e delle offerte di formazione continua;
 CSC 430.300; entrato in vigore il 1° gen. 2008
 3) CSC 430.300
-4) Abrogata conformemente all'art. 16 dell'ordinanza sul finanziamento del
-disavanzo delle istituzioni della formazione professionale e delle offerte di
-formazione continua, CSC 430.300
 
 4
 
-1.7.2008
+1.12.2012
 
 O relativa alla legge sulla Scuola universitaria per la tecnica e l'economia
 
+V.
+
 427.510
 
+Sussidi edilizi, affitto
+
+Art. 16
+La concessione di sussidi edilizi e alle spese di affitto avviene conforme- Sussidi edilizie e
+spese di
+mente alle disposizioni della legislazione cantonale e federale in materia alle
+affitto
+di formazione professionale.
+
+VI.
+
+Disposizioni finali
+
+Art. 17
+Modifiche del
+I seguenti atti normativi vengono modificati come segue:
+diritto previgente
+1. Ordinanza sul sovvenzionamento di istituzioni della formazione
+professionale nel Cantone dei Grigioni del 19 dicembre 1995 1)
+Art. 1 cpv. 3 seconda frase
+Abrogata
+2.
+
+Appendice 3 concernente l'ordinanza sul sovvenzionamento di istituzioni della formazione professionale nel Cantone dei Grigioni
 (accordo di prestazione e preventivo globale per le scuole universitarie professionali) dell'11 dicembre 2001
 Abrogata
 Art. 18
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-1.7.2008
-
 Entrata in vigore
+
+1) Abrogata
+
+conformemente all'art. 16 dell'ordinanza sul finanziamento del
+disavanzo delle istituzioni della formazione professionale e delle offerte di
+formazione continua, CSC 430.300
+
+1.12.2012
 
 5
