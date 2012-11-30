@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Ordonnance du DETEC du 5 octobre 2007 sur la radio et la télévision"
 lang: "fr"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20110201-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la radio et la télévision
 
 784.401.11
 
-du 5 octobre 2007 (Etat le 1er février 2011)
+du 5 octobre 2007 (Etat le 1er décembre 2012)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -151,7 +151,7 @@ Introduit par le ch. I de l’O du DETEC du 7 janv. 2011, en vigueur depuis le 1
 RS 520.12
 RS 520.12
 
-Radio et télévision - O du DETEC
+Radio et télévision. O du DETEC
 
 Art. 1d
 
@@ -299,7 +299,7 @@ Art. 4, al. 1, de la concession SRG SSR idée suisse du 28 nov. 2007 (Concession
 FF 2007 8023).
 Art. 4, al. 3, de la concession SSR
 
-Radio et télévision - O du DETEC
+Radio et télévision. O du DETEC
 
 784.401.11
 
@@ -365,11 +365,9 @@ RS 220
 
 Télécommunications
 
-Les impôts communaux et cantonaux, l’impôt fédéral direct et la redevance de
+2 Les impôts communaux et cantonaux, l’impôt fédéral direct et la redevance de
+
 concession ne sont pas considérés comme des coûts d’exploitation.
-
-2
-
 3 Les al. 1 et 2 s’appliquent également aux prestations fournies par des personnes
 
 visées à l’art. 17, al. 2, let. b et c, LRTV sur mandat du diffuseur.
@@ -415,20 +413,20 @@ ni à la diffusion de communications nécessaires à l’exploitation, ni aux co
 3 La qualité de l’image et du son d’un programme à accès garanti doit atteindre au
 
 moins la valeur de 3,6 résultant de l’évaluation subjective effectuée selon les
-recommandations ITU-R-BT.500-12 (image) et ITU-R-BS.1116-1 (son) de l’Union
+recommandations ITU-R-BT.500-13 (image) et ITU-R-BS.1116-1 (son) de l’Union
 internationale des télécommunications11. Sont exceptés les programmes de télévision
-destinés à la réception mobile. 12
+destinés à la réception mobile.12
 
 11
 12
 
 6
 
-Le texte de ces recommandations peut être consulté à l’adresse http://www.itu.int.
-Nouvelle teneur selon le ch. I de l’O du DETEC du 7 janv. 2011, en vigueur depuis le
-1er fév. 2011 (RO 2011 297).
+Le texte de ces recommandations peut être consulté à l’adresse www.itu.int.
+Nouvelle teneur selon le ch. I de l’O du DETEC du 7 nov. 2012, en vigueur depuis le
+1er déc. 2012 (RO 2012 6095).
 
-Radio et télévision - O du DETEC
+Radio et télévision. O du DETEC
 
 784.401.11
 
@@ -530,36 +528,19 @@ la location et l’amortissement des stations émettrices.
 Section 3
 Contributions aux investissements dans les nouvelles technologies
 de diffusion
-Art. 11
+Art. 1115
 
 Technologies de transmission soutenues
 (art. 50, al. 2, ORTV)
 
-Les diffuseurs de programmes avec un accès garanti peuvent recevoir une contribution aux investissements, prévue à l’art. 58 LRTV, pour les technologies de diffusion hertziennes terrestres suivantes:
-a.
-
-Terrestrial Digital Audio Broadcasting (T-DAB);
-
-b.
-
-Digital Video Broadcasting - Terrestrial (DVB-T);
-
-c.
-
-Digital Video Broadcasting for Handheld Terminals (DVB-H).
-
-Art. 1215
+Les concessionnaires peuvent recevoir une contribution aux investissements, prévue à
+l’art. 58 LRTV, pour le «Terrestrial Digital Audio Broadcasting (T-DAB)».
+Art. 1216
 
 Investissements imputables
 (art. 51, al. 2, ORTV)
 
 Au titre de l’investissement, sont prises en compte les dépenses consenties pour:
-
-14
-15
-
-8
-
 a.
 
 les installations destinées à la diffusion, au conditionnement technique et au
@@ -569,22 +550,34 @@ b.
 
 la planification et la construction des réseaux de diffusion.
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 16 sept. 2009, en vigueur depuis le
-1er oct. 2009 (RO 2009 4737).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le
-1er mai 2010 (RO 2010 1505).
-
-Radio et télévision - O du DETEC
-
-Art. 12a16
-
-784.401.11
+Art. 12a17
 
 Participations aux investissements d’un tiers
 
 Lorsqu’un diffuseur participe aux investissements d’un tiers qui établit un réseau
 d’émetteurs (art. 51, al. 1, let. b, ORTV), il doit le faire sous la forme d’un prêt.
-Art. 12b17
+
+14
+15
+16
+17
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 sept. 2009, en vigueur depuis le
+1er oct. 2009 (RO 2009 4737).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 7 nov. 2012, en vigueur depuis le
+1er déc. 2012 (RO 2012 6095). Voir aussi les disp. trans. à la fin du texte.
+Nouvelle teneur selon le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le
+1er mai 2010 (RO 2010 1505).
+Introduit par le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
+(RO 2010 1505).
+
+Radio et télévision. O du DETEC
+
+Art. 12b18
+
+784.401.11
 
 Utilisation de la contribution d’investissement conformément
 au but prévu
@@ -627,11 +620,20 @@ des données collectées par la Fondation pour les études d’audience.
 par le diffuseur ou au moment du premier versement d’une indemnité du diffuseur à
 des tiers. La date la plus précoce est déterminante.
 
-16
-17
+Chapitre 4
+Art. 15
 
-Introduit par le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
-(RO 2010 1505).
+Publication des résultats des études d’audience
+Données relatives à la réception
+(art. 74, al. 2, let. a, ORTV)
+
+1 La Fondation pour les études d’audience doit publier le nombre de personnes qui, en
+
+Suisse, disposent d’appareils aptes à la réception de programmes de radio ou de
+télévision.
+
+18
+
 Introduit par le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
 (RO 2010 1505).
 
@@ -641,19 +643,6 @@ Introduit par le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le 
 
 Télécommunications
 
-Chapitre 4
-
-Publication des résultats des études d’audience
-
-Art. 15
-
-Données relatives à la réception
-(art. 74, al. 2, let. a, ORTV)
-
-1 La Fondation pour les études d’audience doit publier le nombre de personnes qui, en
-
-Suisse, disposent d’appareils aptes à la réception de programmes de radio ou de
-télévision.
 2 Les données publiées doivent être établies par mode de transmission et par techno-
 
 logie de diffusion, pour toute la Suisse et pour chacune des trois régions des langues
@@ -696,30 +685,31 @@ Art. 17
 
 permanent du Conseil de l’Europe.
 
-10
-
-Radio et télévision - O du DETEC
-
 Chapitre 6
-
-784.401.11
 
 Entrée en vigueur
 
 Art. 18
 La présente ordonnance entre en vigueur le 1er novembre 2007.
 
-Disposition transitoire de la modification du 16 septembre 200918
-Un diffuseur titulaire d’une concession selon l’art. 10, al. 1 et 3, de la loi fédérale du
-21 juin 1991 sur la radio et la télévision19 a droit à une contribution visée à l’art. 57,
-al. 1, LRTV lorsque la diffusion du programme et le transport du signal vers l’émetteur engendrent des coûts d’exploitation annuels supérieurs à 0,75 franc par personne
-desservie, âgée de 15 ans au moins.
+10
 
-18
+Radio et télévision. O du DETEC
+
+784.401.11
+
+Disposition transitoire de la modification du 16 septembre 200919
+Disposition transitoire de la modification du 7 novembre 201220
+Quiconque a reçu, jusqu’à l’entrée en vigueur de la modification du 7 novembre 2012,
+des contributions aux investissements pour le «Digital Video Broadcasting – Terrestrial (DVB-T)» en application de l’ancien droit est soutenu, conformément à l’art. 58
+LRTV, pour des dépenses consenties jusqu’au 30 juin 2013 aux fins de développement du réseau d’émetteurs.
+
 19
+20
 
-RO 2009 4737
-RO 1992 601
+RO 2012 4737. Abrogée par le ch. II de l’O du DETEC du 7 nov. 2012, avec effet au
+1er déc. 2012 (RO 2012 6095).
+RO 2012 6095
 
 11
 
@@ -797,7 +787,7 @@ lun–dim
 
 784.401.11
 
-Radio et télévision - O du DETEC
+Radio et télévision. O du DETEC
 
 3. Radio (mesure)
 Unité de mesure
@@ -873,7 +863,7 @@ Finale de la Coupe suisse de football
 –
 
 Matchs de la finale des championnats européens des clubs (Champions
-League, Coupe UEFA)20 en cas de participation de clubs suisses
+League, Coupe UEFA)21 en cas de participation de clubs suisses
 
 3. Hockey sur glace
 –
@@ -909,7 +899,7 @@ Fed Cup (finale en cas de participation de la Suisse)
 
 6. Ski alpin
 
-20
+21
 
 14
 
@@ -923,7 +913,7 @@ Championnat du monde de ski alpin
 
 Actuellement «UEFA Europa League».
 
-Radio et télévision - O du DETEC
+Radio et télévision. O du DETEC
 
 784.401.11
 
