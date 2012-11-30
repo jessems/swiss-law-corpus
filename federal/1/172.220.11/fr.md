@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20100801-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance-cadre
 relative à la loi sur le personnel de la Confédération
 (Ordonnance-cadre LPers)
-du 20 décembre 2000 (Etat le 1er août 2010)
+du 20 décembre 2000 (Etat le 1er décembre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 32e, al. 3, et 37 de la loi du 24 mars 2000 sur le personnel de la
@@ -136,7 +136,7 @@ prévoyance de la Confédération (RO 2007 2235). Nouvelle teneur selon le ch. I
 Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4289).
 
-Loi sur le personnel de la Confédération – Ordonnance-cadre
+Loi sur le personnel de la Confédération. Ordonnance-cadre
 
 Art. 2b10
 
@@ -209,7 +209,7 @@ domaine du personnel.
 concernant la politique du personnel lui soient fournies.
 10
 
-Introduit par le ch. I de l'O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5099).
 
 3
@@ -220,12 +220,9 @@ Personnel fédéral
 
 4 Le rapport est adressé aux autorités suivantes:
 
-a.
-
-la Poste Suisse (la Poste) et les Chemins de fer fédéraux (CFF) l’adressent
-au Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication (DETEC);
-
+a.11 les Chemins de fer fédéraux (CFF) l’adressent au Département fédéral de
+l’environnement, des transports, de l’énergie et de la communication
+(DETEC);
 b.
 
 le Conseil des EPF l’adresse au Département fédéral de l’intérieur (DFI);
@@ -247,7 +244,7 @@ politique prospective en matière de personnel.
 
 convention visée à l’art. 5, al. 1, LPers. Il intègre également dans son rapport les
 indications convenues avec les commissions parlementaires de contrôle concernant
-le personnel des Tribunaux fédéraux et des Services du Parlement.11
+le personnel des Tribunaux fédéraux et des Services du Parlement.12
 Art. 5
 
 Personnel soumis au droit des obligations
@@ -255,26 +252,40 @@ Personnel soumis au droit des obligations
 
 1 Les employeurs peuvent soumettre leur personnel auxiliaire, leurs stagiaires et
 
-leurs travailleurs à domicile au droit des obligations12.
+leurs travailleurs à domicile au droit des obligations13.
 2 En outre, ils peuvent soumettre au droit des obligations le personnel recruté et
 
 engagé à l’étranger pour autant que la législation en vigueur au lieu d’affectation le
 permette. Le contrat de travail désigne le droit applicable.
-3 Pour le personnel soumis au droit des obligations, la Poste et les CFF conviennent
+3 Pour le personnel soumis au droit des obligations, les CFF conviennent avec les
 
-avec les associations du personnel des exigences minimales à respecter en matière
-de règles sociales et de droit du travail. Ces exigences ne s’appliquent pas aux cadres
-du plus haut niveau hiérarchique. Le Conseil des EPF, quant à lui, fixe ces exigences
-minimales dans les dispositions d’exécution visées à l’art. 2, al. 2 et 3. Le reporting
-est régi par l’art. 4.
-3bis La Poste et les CFF peuvent notamment soumettre le personnel suivant au code
-des obligations:
+associations du personnel des exigences minimales à respecter en matière de règles
+sociales et de droit du travail. Ces exigences ne s’appliquent pas aux cadres du plus
+haut niveau hiérarchique. Le Conseil des EPF, quant à lui, fixe ces exigences minimales dans les dispositions d’exécution visées à l’art. 2, al. 2 et 3. Le reporting est
+régi par l’art. 4.14
 
 11
-
 12
 
+13
+14
+
 4
+
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 24 oct. 2012 relative à la loi sur
+l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
+de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le
+1er nov. 2003 (RO 2003 3669).
+RS 220
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 24 oct. 2012 relative à la loi sur
+l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
+
+Loi sur le personnel de la Confédération. Ordonnance-cadre
+
+172.220.11
+
+3bis Les CFF peuvent notamment soumettre le personnel suivant au code des obligations:15
 
 a.
 
@@ -283,15 +294,6 @@ cadres du plus haut niveau hiérarchique;
 b.
 
 cadres supérieurs;
-
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
-de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le
-1er nov. 2003 (RO 2003 3669).
-RS 220
-
-Loi sur le personnel de la Confédération – Ordonnance-cadre
-
-172.220.11
 
 c.
 
@@ -302,12 +304,12 @@ technique;
 d.
 
 personnes appelées à satisfaire à des exigences spéciales, notamment dans
-l’informatique et dans d’autres secteurs clés. 13
+l’informatique et dans d’autres secteurs clés. 16
 
 3ter Ils définissent les conditions d’engagement de ce personnel en tenant compte du
 
 marché de l’emploi. Ils impliquent les associations du personnel représentant les
-employés visés à l’al. 3bis, let. b, c et d, dans la définition des conditions d’engagement de ces catégories de personnel.14
+employés visés à l’al. 3bis, let. b, c et d, dans la définition des conditions d’engagement de ces catégories de personnel.17
 4 Le reporting concernant les cadres du plus haut niveau hiérarchique engagés par la
 
 Confédération et ses entreprises en vertu du droit des obligations est assuré au Conseil fédéral, à l’intention de la Délégation des finances des Chambres fédérales, par
@@ -329,7 +331,7 @@ b.
 les employés engagés dans des projets d’enseignement ou de recherche et les
 personnes travaillant à des projets financés par des tiers;
 
-c.15 les membres du détachement d’exploration de l’armée: le contrat de durée
+c.18 les membres du détachement d’exploration de l’armée: le contrat de durée
 déterminée peut être prolongé pour une durée maximale de dix ans.
 2 Les employeurs établissent une liste des contrats de travail relevant de l’al. 1. Ils
 rendent compte de ces contrats conformément à l’art. 4.
@@ -342,11 +344,27 @@ Salaire
 1 Le salaire brut d’un employé à plein temps âgé de 18 ans qui ne peut justifier d’une
 
 formation professionnelle s’élève à 38 000 francs par an au minimum.
-2 Les employeurs peuvent réduire ce montant:
-
-13
-14
 15
+16
+17
+18
+
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 24 oct. 2012 relative à la loi sur
+l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
+Introduit par le ch. I de l’O du 18 déc. 2002 (RO 2003 240). Nouvelle teneur selon le
+ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010 (RO 2010 2209).
+Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+(RO 2010 2209).
+Introduite par le ch. I de l’O du 18 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 2819).
+
+5
+
+172.220.11
+
+Personnel fédéral
+
+2 Les employeurs peuvent réduire ce montant:
 
 a.
 
@@ -356,31 +374,19 @@ b.
 
 de 50 % au maximum pour les employés qui sont formés par la Confédération, pendant la durée de cette formation.
 
-Introduit par le ch. I de l’O du 18 déc. 2002 (RO 2003 240). Nouvelle teneur selon le
-ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010 (RO 2010 2209).
-Introduit par le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
-(RO 2010 2209).
-Introduite par le ch. I de l'O du 18 juin 2010, en vigueur depuis le 1er août 2010
-(RO 2010 2819).
-
-5
-
-172.220.11
 Art. 8
-
-Personnel fédéral
 
 Temps de travail et vacances
 (art. 17 LPers)
 
 1 Le temps de travail maximum est déterminé par la loi du 8 octobre 1971 sur la
 
-durée du travail16 ou par les art. 9 ss de la loi du 13 mars 1964 sur le travail17 et les
-art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail18.
+durée du travail19 ou par les art. 9 ss de la loi du 13 mars 1964 sur le travail20 et les
+art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail21.
 2 La durée de vacances minimale est régie par les art. 329 ss du code des obliga-
 
-tions19.
-Art. 920
+tions22.
+Art. 923
 
 Congé de maternité
 (art. 17, al. 2, LPers)
@@ -399,15 +405,15 @@ quatre mois au minimum si elle justifie de plus d’une année de service.
 
 2 Les dispositions de la loi fédérale du 25 septembre 1952 sur les allocations pour
 
-perte de gain21 ou des lois cantonales sont réservées.
-Art. 1022
+perte de gain24 ou des lois cantonales sont réservées.
+Art. 1025
 
 Allocations familiales et allocations complémentaires
 (art. 31, al. 1, LPers)
 
 1 L’employeur octroie à l’employé l’allocation familiale prévue par la loi du 24 mars
 
-2006 sur les allocations familiales (LAFam)23.
+2006 sur les allocations familiales (LAFam)26.
 2 Si l’allocation familiale est inférieure au montant correspondant indiqué à l’al. 3,
 
 l’employeur verse à l’employé des allocations complémentaires conformément aux
@@ -416,17 +422,31 @@ allocations complémentaires.
 3 L’allocation familiale et les allocations complémentaires correspondent ensemble à
 
 un montant annuel minimal de:
-
-16
-17
-18
 19
 20
 21
 22
 23
+24
+25
+26
 
 6
+
+RS 822.21
+RS 822.11
+RS 822.111
+RS 220
+Nouvelle teneur selon le ch. I 1 de l’O du 10 juin 2005 portant introduction de l’allocation
+de maternité dans la législation sur le personnel de la Confédération (RO 2005 2479).
+RS 834.1
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 31 oct. 2007 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
+RS 836.2
+
+Loi sur le personnel de la Confédération. Ordonnance-cadre
+
+172.220.11
 
 a.
 
@@ -440,21 +460,6 @@ c.
 
 3000 francs pour tout enfant supplémentaire donnant droit aux allocations
 qui a atteint l’âge de 16 ans et qui suit une formation.
-
-RS 822.21
-RS 822.11
-RS 822.111
-RS 220
-Nouvelle teneur selon le ch. I 1 de l’O du 10 juin 2005 portant introduction de l’allocation
-de maternité dans la législation sur le personnel de la Confédération (RO 2005 2479).
-RS 834.1
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 31 oct. 2007 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
-RS 836.2
-
-Loi sur le personnel de la Confédération – Ordonnance-cadre
-
-172.220.11
 
 4 Le droit aux allocations complémentaires s’éteint en même temps que le droit à
 

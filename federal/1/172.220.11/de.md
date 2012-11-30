@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20100801-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ zum Bundespersonalgesetz
 172.220.11
 
 (Rahmenverordnung BPG)
-vom 20. Dezember 2000 (Stand am 1. August 2010)
+vom 20. Dezember 2000 (Stand am 1. Dezember 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 32e Absatz 3 und 37 des Bundespersonalgesetzes vom
@@ -64,7 +64,7 @@ Datum des Inkrafttretens für die SBB: 1. Jan. 2001 (Art. 1 Abs. 1 der V vom
 20. Dez. 2000 – AS 2001 917), für die Bundesverwaltung, die dezentralisierten Verwaltungseinheiten, die eidgenössischen Rekurs- und Schiedskommissionen, das Bundesgericht und die Parlamentsdienste sowie die Post: 1. Jan. 2002 (Art. 1 Abs. 1 der V vom 3.
 Juli 2001 – AS 2001 2197 – und vom 21. Nov. 2001 – AS 2001 3292).
 4
-Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft sei 1. Jan. 2010
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4289).
 
 1
@@ -126,8 +126,8 @@ Eingefügt durch Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Or
 Vorsorgewerks Bund (AS 2007 2235).
 Eingefügt durch Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Organ des
 Vorsorgewerks Bund (AS 2007 2235). Fassung gemäss Ziff. I der V vom
-19. Aug. 2009, in Kraft sei 1. Jan. 2010 (AS 2009 4289).
-Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft sei 1. Jan. 2010
+19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4289).
+Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4289).
 
 Rahmenverordnung
@@ -212,12 +212,7 @@ Bundespersonal
 
 4 Bericht erstatten:
 
-a.
-
-die Schweizerische Post (Post) und die Schweizerischen Bundesbahnen
-(SBB) dem Eidgenössischen Departement für Umwelt, Verkehr, Energie
-und Kommunikation (UVEK);
-
+a.11 die Schweizerischen Bundesbahnen (SBB) dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK);
 b.
 
 der ETH-Rat dem Eidgenössischen Departement des Innern (EDI);
@@ -238,7 +233,7 @@ strategieorientiert aus und schafft Bezüge zur Entwicklung in Wirtschaft und Ge
 
 nach Artikel 5 Absatz 1 BPG Bericht. Er integriert in diesen Bericht auch die mit
 den parlamentarischen Aufsichtskommissionen vereinbarten Angaben über den
-Personalbereich der eidgenössischen Gerichte und der Parlamentsdienste.11
+Personalbereich der eidgenössischen Gerichte und der Parlamentsdienste.12
 Art. 5
 
 Dem Obligationenrecht unterstelltes Personal
@@ -246,27 +241,42 @@ Dem Obligationenrecht unterstelltes Personal
 
 1 Die Arbeitgeber können ihr Aushilfspersonal, ihre Praktikantinnen und Praktikan-
 
-ten sowie ihre Heimarbeiterinnen und Heimarbeiter dem Obligationenrecht12 unterstellen.
+ten sowie ihre Heimarbeiterinnen und Heimarbeiter dem Obligationenrecht13 unterstellen.
 2 Sie können ferner das Personal, das sie im Ausland rekrutieren und einsetzen, dem
 
 Obligationenrecht unterstellen, sofern das am Einsatzort geltende Recht das erlaubt.
 Der Arbeitsvertrag bezeichnet das anwendbare Recht.
-3 Post und SBB vereinbaren die sozialen und arbeitsrechtlichen Mindeststandards für
+3 Die SBB vereinbaren die sozialen und arbeitsrechtlichen Mindeststandards für das
 
-das dem Obligationenrecht unterstehende Personal mit den Personalverbänden.
-Ausgenommen ist das oberste Kader. Der ETH-Rat regelt diese Mindeststandards in
-seinen Ausführungsbestimmungen nach Artikel 2 Absätze 2 und 3. Das Reporting
-richtet sich nach Artikel 4.
-3bis Post und SBB können insbesondere das folgende Personal dem Obligationenrecht unterstellen:
+dem Obligationenrecht unterstehende Personal mit den Personalverbänden. Ausgenommen ist das oberste Kader. Der ETH-Rat regelt diese Mindeststandards in seinen
+Ausführungsbestimmungen nach Artikel 2 Absätze 2 und 3. Das Reporting richtet
+sich nach Artikel 4.14
+3bis Die SBB können insbesondere das folgende Personal dem Obligationenrecht
+unterstellen:15
 
+a.
 11
 12
+13
+14
+15
 
 4
 
-a.
-
 oberstes Kader;
+Fassung gemäss Anhang Ziff. 1 der Postorganisationsverordnung vom 24. Okt. 2012, in
+Kraft seit 1. Dez. 2012 (AS 2012 6089).
+Fassung gemäss Anhang Ziff. 2 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
+des Personals, in Kraft seit 1. Nov. 2003 (AS 2003 3669).
+SR 220
+Fassung gemäss Anhang Ziff. 1 der Postorganisationsverordnung vom 24. Okt. 2012, in
+Kraft seit 1. Dez. 2012 (AS 2012 6089).
+Fassung gemäss Anhang Ziff. 1 der Postorganisationsverordnung vom 24. Okt. 2012, in
+Kraft seit 1. Dez. 2012 (AS 2012 6089).
+
+Rahmenverordnung
+
+172.220.11
 
 b.
 
@@ -276,22 +286,15 @@ c.
 
 mittleres Kader, soweit dies vom Einfluss auf den finanziellen Erfolg sowie
 von der Führungs- und Fachverantwortung her gerechtfertigt ist;
-Fassung gemäss Anhang Ziff. 2 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
-des Personals, in Kraft seit 1. Nov. 2003 (AS 2003 3669).
-SR 220
-
-Rahmenverordnung
 
 d.
 
-172.220.11
-
 Personen, an die spezielle Anforderungen gestellt werden, namentlich in der
-Informatik und in Schlüsselbereichen.13
+Informatik und in Schlüsselbereichen.16
 
 3ter Sie regeln die Anstellungsbedingungen dieses Personals unter Berücksichtigung
 
-des Arbeitsmarktes. Sie beteiligen die Personalverbände, die Angestellte nach Absatz 3bis Buchstabe b, c oder d vertreten, an der Erarbeitung der Anstellungsbedingungen dieser Personalkategorien.14
+des Arbeitsmarktes. Sie beteiligen die Personalverbände, die Angestellte nach Absatz 3bis Buchstabe b, c oder d vertreten, an der Erarbeitung der Anstellungsbedingungen dieser Personalkategorien.17
 4 Das Reporting über das nach dem Obligationenrecht angestellte oberste Kader des
 
 Bundes und seiner Unternehmungen wird dem Bundesrat zuhanden der Finanzdelegation der eidgenössischen Räte über das EFD/UVEK zugestellt.
@@ -312,7 +315,7 @@ b.
 die Angestellten in Lehr- und Forschungsprojekten sowie für Personen in
 Projekten, die mit Drittmitteln finanziert werden;
 
-c.15 die Angehörigen des Armee-Aufklärungsdetachements; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden.
+c.18 die Angehörigen des Armee-Aufklärungsdetachements; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden.
 2 Die Arbeitgeber führen über die Arbeitsverhältnisse nach Absatz 1 eine Liste. Sie
 
 erstatten über die Arbeitsverhältnisse nach Absatz 1 Bericht nach Artikel 4.
@@ -328,9 +331,9 @@ Berufslehre beträgt mindestens 38 000 Franken brutto im Jahr.
 
 2 Die Arbeitgeber können diesen Betrag wie folgt kürzen:
 
-13
-14
-15
+16
+17
+18
 
 a.
 
@@ -360,13 +363,13 @@ Arbeitszeit und Ferien
 1 Die
 
 Höchstarbeitszeit richtet sich nach dem Arbeitszeitgesetz vom 8. Oktober
-197116 beziehungsweise nach den Artikeln 9 ff. des Arbeitsgesetzes vom 13. März
-196417 und den Artikeln 22 ff. der Verordnung 1 vom 10. Mai 200018 zum Arbeitsgesetz.
+197119 beziehungsweise nach den Artikeln 9 ff. des Arbeitsgesetzes vom 13. März
+196420 und den Artikeln 22 ff. der Verordnung 1 vom 10. Mai 200021 zum Arbeitsgesetz.
 
 2 Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obliga-
 
-tionenrechts19.
-Art. 920
+tionenrechts22.
+Art. 923
 
 Mutterschaftsurlaub
 (Art. 17 Abs. 2 BPG)
@@ -385,15 +388,15 @@ mindestens 4 Monaten bei mehr als einem Dienstjahr.
 
 2 Vorbehalten bleiben die Bestimmungen des Erwerbsersatzgesetzes vom 25. Sep-
 
-tember 195221 oder kantonaler Gesetze.
-Art. 1022
+tember 195224 oder kantonaler Gesetze.
+Art. 1025
 
 Familienzulagen und ergänzende Leistungen
 
 1 Der
 
 Arbeitgeber richtet der angestellten Person die Familienzulage nach dem
-Familienzulagengesetz vom 24. März 200623 (FamZG) aus.
+Familienzulagengesetz vom 24. März 200626 (FamZG) aus.
 
 2 Ist die Familienzulage tiefer als der massgebende Betrag nach Absatz 3, so richtet
 
@@ -403,14 +406,14 @@ sinngemäss anwendbar.
 
 mindestens:
 
-16
-17
-18
 19
 20
 21
 22
 23
+24
+25
+26
 
 6
 
