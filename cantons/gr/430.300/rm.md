@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.300"
 title: "Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote"
 lang: "rm"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/51584/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/51589/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9773"
 format: "pdf"
 ---
@@ -43,14 +43,14 @@ en scrit e cun l'agiunta d'ina proposta per ina cunvegna da prestaziun, e
 quai sin ils formulars prescrits ed ensemen cun tut ils documents
 necessaris.
 Art. 5
+1
 Per far lur budgetaziun e lur rendaquint dovran las instituziuns che han il Budgetaziun
 dretg da survegnir contribuziuns il model armonisà da contabilitad dal
 maun public.
-1
 
 1) DG 110.100
 
-1-1-2012
+1-4-2013
 
 1
 
@@ -87,11 +87,10 @@ Er per tut las persunas engaschadas da la scola ston vegnir inoltrads ils
 plans da plazzas, il gener ed il dumber da las plazzas imputablas, lur basa
 da salarisaziun, la dimensiun da l'engaschament, il champ d'incumbensas
 e las pretensiuns da scolaziun.
-Art. 7
+Art. 7 1)
 Las valitaziuns da la facultad e las amortisaziuns ston vegnir fatgas tenor
-las disposiziuns da la lescha davart las finanzas e davart la surveglianza da
-las finanzas dal chantun Grischun 1) e tenor las disposiziuns executivas
-respectivas 2).
+las disposiziuns da la legislaziun da las finanzas 2) sco er tenor las
+disposiziuns da dretg spezial.
 Art. 8
 1
 I ston vegnir prendidas en mira classas d'ina grondezza da 22 fin 24
@@ -112,12 +111,15 @@ Art. 9
 Ils salaris maximals ch'èn decisivs per l'imputaziun sa drizzan tenor la
 classificaziun da la funcziun da la lescha chantunala dal persunal e vegnan
 fixads en l'agiunta tar questa ordinaziun. Dal rest valan las disposiziuns da
-1) DG 710.100
-2) DG 710.110
+1) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en con-
+
+nex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+2) DG 710.100, 710.110 e 710.200
 
 2
 
-1-1-2012
+1-4-2013
 
 Finanziaziun da deficit da la furmaziun professiunala
 
@@ -144,20 +146,20 @@ Sco retgavs imputabels valan ils daners da scola e da studi, las Retgavs
 contribuziuns d'auters chantuns u da l'exteriur sco er las ulteriuras imputabels
 entradas.
 Art. 11
+1
 Betg imputablas n'èn tut las expensas che n'èn betg necessarias per il Custs e retgavs
 manaschi da scola. Ils custs che n'èn betg imputabels vegnan zavrads a betg imputabels
 donn e cust dal purtader.
 2
 Ils retgavs che n'èn betg imputabels – sco pajaments facultativs da terzas
 persunas – vegnan zavrads a favur dal purtader.
-1
-
 Art. 12
 Deficit da gestiun
 Il deficit da gestiun imputabel vegn calculà sco suonda:
 ils custs imputabels dal manaschi da scola respectivamain da studi minus imputabel
 ils retgavs imputabels.
 Art. 13
+1
 Per las emprendistas extrachantunalas e per ils emprendists Emprendistas
 extrachantunals tschentan las instituziuns che porschan prestaziuns extrachantunalas
 ed emprendists
@@ -169,11 +171,10 @@ Emprendistas ed emprendists da chantuns, cun ils quals i n'existan
 naginas cunvegnas davart l'indemnisaziun vicendaivla dals daners da
 scola respectivamain ils quals na dattan naginas garanzias per ils custs,
 pajan ina taxa da scola tenor la tariffa respectiva da la cunvegna
-1
 
 1) DG 170.410
 
-1-1-2012
+1-4-2013
 
 3
 
@@ -205,6 +206,8 @@ contribuziuns da
 gestiun da las
 vischnancas
 
+4
+
 Art. 15
 1
 Las contribuziuns che las vischnancas ston pajar al deficit da gestiun da
@@ -232,9 +235,7 @@ En il decurs da l'emprim quartal pretenda il departament da las
 vischnancas pajaments anticipads da maximalmain 80 pertschient dals
 custs restants probabels.
 
-4
-
-1-1-2012
+1-4-2013
 
 Finanziaziun da deficit da la furmaziun professiunala
 
@@ -268,18 +269,18 @@ Questa ordinaziun entra en vigur retroactivamain per il 1. da schaner Entrada en
 2008.
 
 1) CUL 1995, 3532 e CUL 1998, 4203
-
 2) CUL 1995, 3520; CUL 1998, 4458; CUL 199, 4543 e CUL 2001, FUC 4210
 
-1-1-2012
+1-4-2013
 
 5
 
 430.300
 
 Finanziaziun da deficit da la furmaziun professiunala
+
 Agiunta
-(art. 9 al. 1)
+(art. 8 al. 1)
 
 Salaris maximalmain imputabels
 I.
@@ -338,7 +339,8 @@ Las suandantas categorias da persunas d'instrucziun e da collavuraturas e
 da collavuraturs vegnan differenziadas, ed i vegnan fixads ils suandants
 salaris renconuschids maximalmain tenor il sistem da classas da
 salarisaziun da l'administraziun chantunala:
-1-1-2012
+
+1-4-2013
 
 430.300
 
@@ -396,6 +398,10 @@ cun in diplom da persuna
 d'instrucziun da sport da la scola
 federala da sport Magglingen
 (SFSM)
+cun ina scolaziun speziala sco
+persuna d'instrucziun da
+tscherna da professiun da
+l'associaziun svizra per la
 
 22
 
@@ -405,6 +411,7 @@ scolas grondas
 
 persuna d'instrucziun da scola
 media II
+
 persuna d'instrucziun da scola
 media I
 persuna d'instrucziun da scola
@@ -413,12 +420,16 @@ professiunala II
 persuna d'instrucziun da scola
 professiunala I
 
-1-1-2012
+persuna d'instrucziun da
+tscherna da professiun
+
+1-4-2013
 
 classa da
 salari
 
 22
+
 23
 
 21,5
@@ -430,13 +441,13 @@ salari
 da funcziun
 18
 
+18
+
 7
 
 430.300
 
 Finanziaziun da deficit da la furmaziun professiunala
-persuna d'instrucziun da
-tscherna da professiun
 
 persunas d'instrucziun
 spezialisadas
@@ -447,8 +458,6 @@ funcziuns mercantilas
 pedellas e pedels
 
 b)
-
-18
 
 17
 
@@ -491,6 +500,10 @@ regularmain main che otg
 lecziuns per emna a la
 medema scola u che
 dattan singulas uras
+d'instrucziun en curs da
+saira, en roms
+d'instrucziun che sa
+refereschan a la branscha
 
 supplement da funcziun,
 dal qual l'autezza vegn
@@ -507,10 +520,6 @@ uffizi accessoric
 
 8
 
-cun ina scolaziun speziala sco
-persuna d'instrucziun da
-tscherna da professiun da
-l'associaziun svizra per la
 cussegliaziun professiunala
 (ASCP)
 cun in u cun plirs diploms da
@@ -542,7 +551,9 @@ dadas effectivamain; en
 questa tariffa è
 cuntegnida
 l'indemnisaziun da firads
-1-1-2012
+e da vacanzas
+
+1-4-2013
 
 Finanziaziun da deficit da la furmaziun professiunala
 
@@ -551,12 +562,9 @@ d'instrucziun
 
 forzas auxiliaras en il
 sectur administrativ
+
 persunal da nettegiar
 
-d'instrucziun en curs da
-saira, en roms
-d'instrucziun che sa
-refereschan a la branscha
 ubain sco substitutas u
 substituts
 persunas d'instrucziun
@@ -574,8 +582,6 @@ collavuraturs en il sectur
 dal nettegiament
 
 430.300
-
-e da vacanzas
 
 classa da salari tenor
 l'artitgel 3 litera a stgalim
@@ -623,22 +629,22 @@ Tar la furmaziun supplementara professiunala tutgan curs preparatorics
 per examens professiunals federals e per examens professiunals superiurs.
 Il medem vala per scolaziuns da maturitad professiunala che vegnan
 fatgas suenter l'emprendissadi.
-1-1-2012
+4
+En cas da la classificaziun da collavuraturas e da collavuraturs en uffizi
+principal che na pon betg vegnir classifitgads tenor l'artitgel 3 vala il plan
+general da classificaziun dal chantun Grischun.
+
+1-4-2013
 
 9
 
 430.300
 
-Finanziaziun da deficit da la furmaziun professiunala
-En cas da la classificaziun da collavuraturas e da collavuraturs en uffizi
-principal che na pon betg vegnir classifitgads tenor l'artitgel 3 vala il plan
-general da classificaziun dal chantun Grischun.
-
-4
-
 Scolas
 spezialisadas
 superiuras
+
+Finanziaziun da deficit da la furmaziun professiunala
 
 Art. 5
 1
@@ -646,10 +652,7 @@ Las suandantas categorias da persunas d'instrucziun vegnan
 differenziadas, ed i vegnan fixads ils suandants salaris renconuschids
 maximalmain tenor il sistem da classas da salarisaziun da l'administraziun
 chantunala:
-a)
-
-collavuraturas e collavuraturs en uffizi cumplain
-
+a) collavuraturas e collavuraturs en uffizi cumplain
 categoria
 directuras e directurs
 substitutas e substituts da
@@ -661,6 +664,7 @@ SSS
 
 persuna d'instrucziun da
 scola media II
+
 persuna d'instrucziun da
 scola media I
 persuna d'instrucziun da
@@ -668,6 +672,8 @@ scola professiunala II
 
 persuna d'instrucziun da
 scola professiunala I
+
+persuna d'instrucziun da
 
 10
 
@@ -706,6 +712,11 @@ superiura u cun in examen
 professiunal superiur (diplom da
 maistra u da maister e.u.v.); cun in
 diplom da persuna d'instrucziun da
+scola reala u cun in diplom da
+persuna d'instrucziun da sport da la
+scola federala da sport Magglingen
+(SFSM)
+cun ina scolaziun speziala sco
 
 22
 
@@ -718,7 +729,8 @@ diplom da persuna d'instrucziun da
 funcziun
 18
 
-1-1-2012
+18
+1-4-2013
 
 430.300
 
@@ -726,24 +738,10 @@ Finanziaziun da deficit da la furmaziun professiunala
 
 categoria
 
-persuna d'instrucziun da
-tscherna da professiun
-
-Persuna d'instrucziun
-spezialisada
-
-b)
-
 funcziun/scolaziun
 
-classa da
-salari
+tscherna da professiun
 
-scola reala u cun in diplom da
-persuna d'instrucziun da sport da la
-scola federala da sport Magglingen
-(SFSM)
-cun ina scolaziun speziala sco
 persuna d'instrucziun da tscherna da
 professiun da l'associaziun svizra per
 la cussegliaziun professiunala
@@ -755,7 +753,13 @@ d'instrucziun da scola primara,
 persunas d'instrucziun da lavurs da
 maun e.u.v.
 
-18
+Persuna d'instrucziun
+spezialisada
+
+b)
+
+classa da
+salari
 
 17
 
@@ -804,7 +808,7 @@ l'artitgel 5 litera a
 persunas d'instrucziun en
 uffizi accessoric
 
-1-1-2012
+1-4-2013
 
 classa da salari tenor
 l'artitgel 5 litera a, partì
@@ -826,6 +830,7 @@ e da vacanzas
 430.300
 
 Finanziaziun da deficit da la furmaziun professiunala
+
 substituziun da persunas
 d'instrucziun / referentas
 ospitantas e referents
@@ -877,10 +882,10 @@ Scolas autas
 
 Art. 6
 1 1)
-Las suandantas categorias da persunas d'instrucziun e da collavuraturas
-e da collavuraturs da scolas autas vegnan differenziadas, ed i vegnan
-fixads ils suandants salaris renconuschids maximalmain tenor il sistem da
-classas da salarisaziun da l'administraziun chantunala:
+Las suandantas categorias da persunas d'instrucziun e da
+collavuraturas e da collavuraturs da scolas autas vegnan differenziadas, ed
+i vegnan fixads ils suandants salaris renconuschids maximalmain tenor il
+sistem da classas da salarisaziun da l'administraziun chantunala:
 
 1) versiun tenor CR dals 6 da settember 2011; entrà en vigur retroactivamain per il
 
@@ -888,7 +893,7 @@ classas da salarisaziun da l'administraziun chantunala:
 
 12
 
-1-1-2012
+1-4-2013
 
 430.300
 
@@ -909,9 +914,10 @@ commerzi/economia
 furmaziun/instrucziun
 tecnica/mastergn
 
-1-1-2012
+1-4-2013
 
 funcziun
+
 rectura u rectur
 commembra u commember da la
 direcziun da la scola auta
@@ -1068,4 +1074,4 @@ autras scolas autas.
 
 14
 
-1-1-2012
+1-4-2013
