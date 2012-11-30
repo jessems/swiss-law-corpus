@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/49571/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/49572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ gesetzt.
 4) Fassung und Einfügung von Absatz 2 gemäss GRB vom 7. Dezember 2005; B
 vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006
 auf den 1. Juli 2006 in Kraft gesetzt.
-01.07.2012
+01.12.2012
 
 1
 
@@ -118,7 +118,7 @@ Kraft gesetzt.
 
 2
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -170,7 +170,7 @@ gesetzt.
 4) Fassung und Einfügung von Absatz 2 gemäss GRB vom 7. Dezember 2005; B
 vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006
 auf den 1. Juli 2006 in Kraft gesetzt.
-01.07.2012
+01.12.2012
 
 3
 
@@ -217,7 +217,7 @@ Errichtung von Wasserkräften, BR 810.100, und GAV dazu, BR 810.110
 
 4
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -263,7 +263,7 @@ Errichtung von Wasserkräften, BR 810.100, und GAV dazu, BR 810.110
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
 6) BR 150.100
-01.07.2012
+01.12.2012
 
 5
 
@@ -330,7 +330,7 @@ Kraft gesetzt.
 
 6
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -377,7 +377,7 @@ gesetzt.
 5) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-01.07.2012
+01.12.2012
 
 7
 
@@ -437,7 +437,7 @@ in Kraft getreten
 
 8
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -475,9 +475,9 @@ Art. 29 3)
 1
 Die Gemeinde sorgt für eine gute Verwaltung ihres Vermögens nach den III. Verwaltung
 anerkannten Finanzhaushaltsgrundsätzen.
-2
-Die Bestandesrechnung ist durch planmässige Abschreibungen auf eine
-gesunde Grundlage zu stellen.
+2 4)
+Die Bilanz ist durch planmässige Abschreibungen auf eine gesunde
+Grundlage zu stellen.
 
 1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 
@@ -485,7 +485,9 @@ GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
 2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-01.07.2012
+4) Fassung gemäss Anhang zum Gesetz über den Finanzhaushalt des Kantons
+Graubünden, BR 710.100; am 1. Dezember 2012 in Kraft getreten.
+01.12.2012
 
 9
 
@@ -552,7 +554,7 @@ Ausgenommen von dieser Beschränkung sind Veräusserungen für die Erfüllung ö
 
 10
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -598,7 +600,7 @@ AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
 4) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 5) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 
-01.07.2012
+01.12.2012
 
 11
 
@@ -673,7 +675,7 @@ BR 720.200; am 1. Januar 2009 in Kraft getreten.
 
 12
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -737,7 +739,7 @@ gesetzt.
 9) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-01.07.2012
+01.12.2012
 
 13
 
@@ -803,7 +805,7 @@ auf den 1. Juli 2006 in Kraft gesetzt.
 
 14
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -846,7 +848,7 @@ Für andere Erlasse und Beschlüsse können die Statuten ein anderes Verfahren v
 
 vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006
 auf den 1. Juli 2006 in Kraft gesetzt.
-01.07.2012
+01.12.2012
 
 15
 
@@ -906,7 +908,7 @@ Mai 2006 auf den 1. Juli 2006 in Kraft gesetzt.
 
 16
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -961,7 +963,7 @@ gesetzt.
 3) Fassung und Einfügung der Absätze 3, 4 und 5 gemäss GRB vom 7. Dezember
 2005; B vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23.
 Mai 2006 auf den 1. Juli 2006 in Kraft gesetzt.
-01.07.2012
+01.12.2012
 
 17
 
@@ -1026,7 +1028,7 @@ AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
 
 18
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -1087,7 +1089,7 @@ Alle Erlasse der Fraktionen bedürfen zu ihrer Gültigkeit der Genehmigung durch
 8) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 9) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 
-01.07.2012
+01.12.2012
 
 19
 
@@ -1150,7 +1152,7 @@ AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
 
 20
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -1202,7 +1204,7 @@ gesetzt.
 GRP 2011/2012, 722; mit RB vom 5. Juni 2012 auf den 1. Juli 2012 in Kraft
 gesetzt.
 6) Fassung gemäss Volksbeschluss vom 12. Juni 1994; siehe FN zu Art. 4
-01.07.2012
+01.12.2012
 
 21
 
@@ -1262,7 +1264,7 @@ gesetzt.
 
 22
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 e)
@@ -1306,7 +1308,7 @@ gesetzt.
 4) Fassung gemäss GRB vom 14. Februar 2012; B vom 25. Oktober 2011, 1235;
 GRP 2011/2012, 722; mit RB vom 5. Juni 2012 auf den 1. Juli 2012 in Kraft
 gesetzt.
-01.07.2012
+01.12.2012
 
 23
 
@@ -1371,7 +1373,7 @@ gesetzt.
 
 24
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -1429,7 +1431,7 @@ gesetzt.
 6) Fassung und Einfügung von Absatz 3 gemäss GRB vom 7. Dezember 2005; B
 vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006
 auf den 1. Juli 2006 in Kraft gesetzt.
-01.07.2012
+01.12.2012
 
 25
 
@@ -1500,7 +1502,7 @@ gesetzt.
 
 26
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -1561,7 +1563,7 @@ GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
 6) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 7) Vgl. dazu insbesondere Art. 42 und 77 dieses Gesetzes
-01.07.2012
+01.12.2012
 
 27
 
@@ -1621,7 +1623,7 @@ Kraft gesetzt.
 
 28
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -1669,7 +1671,7 @@ Kraft gesetzt.
 2006 in Kraft gesetzt.
 3) SR 311.0
 4) Fassung gemäss Art. 37 Polizeigesetz; BR 613.000
-01.07.2012
+01.12.2012
 
 29
 
@@ -1728,7 +1730,7 @@ gesetzt.
 
 30
 
-01.07.2012
+01.12.2012
 
 Gemeindegesetz
 
@@ -1744,6 +1746,6 @@ IV. In-KraftTreten 1)
 AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten
 2) Durch RB vom 10. Juni 1974 auf den 1. Juli 1974 in Kraft gesetzt
 
-01.07.2012
+01.12.2012
 
 31

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "rm"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/49571/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/49572/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ fanadur 2006
 4) versiun ed integraziun da l'al. 2 tenor CCG dals 7 da december 2005; M dals 6
 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da
 matg 2006 per il 1. da fanadur 2006
-1-7-2012
+1-12-2012
 
 1
 
@@ -121,7 +121,7 @@ vigur il 1. da schaner 2011
 
 2
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -178,7 +178,7 @@ fanadur 2006
 4) versiun ed integraziun da l'al. 2 tenor CCG dals 7 da december 2005; M dals 6
 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da
 matg 2006 per il 1. da fanadur 2006
-1-7-2012
+1-12-2012
 
 3
 
@@ -227,7 +227,7 @@ per construir ovras idraulicas, DG 810.100, e la OECG respectiva, DG 810.110
 
 4
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -278,7 +278,7 @@ per construir ovras idraulicas, DG 810.100, e la OECG respectiva, DG 810.110
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
 6) DG 150.100
-1-7-2012
+1-12-2012
 
 5
 
@@ -345,7 +345,7 @@ fanadur 2006
 
 6
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -396,7 +396,7 @@ fanadur 2006
 5) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
-1-7-2012
+1-12-2012
 
 7
 
@@ -462,7 +462,7 @@ vigur il 1. da schaner 2011
 
 8
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -502,9 +502,10 @@ Art. 29 3)
 1
 La vischnanca procura per ina buna administraziun da sia facultad tenor III. Administraziun
 ils princips renconuschids da l'economia da finanzas.
+4)
 2
-Tras amortisaziuns sistematicas sto il quint da facultad vegnir mess sin
-ina basa solida.
+Tras amortisaziuns sistematicas sto la bilantscha vegnir messa sin ina
+basa solida.
 
 1) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 
@@ -514,7 +515,9 @@ fanadur 2006
 5a
 3) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 5a
-1-7-2012
+4) versiun tenor l'agiunta da la lescha da finanzas dal chantun Grischun, DG
+710.100; entrà en vigur il 1. da december 2012
+1-12-2012
 
 9
 
@@ -589,7 +592,7 @@ Resalvadas da questa restricziun èn alienaziuns per ademplir incumbensas public
 
 10
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -644,7 +647,7 @@ tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 4) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
 5) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 5a
-1-7-2012
+1-12-2012
 
 11
 
@@ -722,7 +725,7 @@ glias da baselgia, DG 720.200; entrà en vigur il 1. da schaner 2009
 
 12
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -774,7 +777,7 @@ fanadur 2006
 7) integraziun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005,
 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il
 1. da fanadur 2006
-1-7-2012
+1-12-2012
 
 13
 
@@ -829,7 +832,7 @@ fanadur 2006
 
 14
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -884,7 +887,7 @@ fanadur 2006
 3) versiun ed integraziun da l'al. 2 tenor CCG dals 7 da december 2005; M dals 6
 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da
 matg 2006 per il 1. da fanadur 2006
-1-7-2012
+1-12-2012
 
 15
 
@@ -945,7 +948,7 @@ fanadur 2006
 
 16
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -1004,7 +1007,7 @@ fanadur 2006
 4) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
-1-7-2012
+1-12-2012
 
 17
 
@@ -1066,7 +1069,7 @@ fanadur 2006
 
 18
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -1133,7 +1136,7 @@ Art.
 7) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
 8) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
 
-1-7-2012
+1-12-2012
 
 19
 
@@ -1205,7 +1208,7 @@ Art.
 
 20
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -1257,7 +1260,7 @@ PCG 2011/2012, 722; mess en vigur cun CR dals 5 da zercladur 2012 per il
 6) integraziun tenor CCG dals 14 da favrer 2012; M dals 25 d'october 2011, 1235;
 PCG 2011/2012, 722; mess en vigur cun CR dals 5 da zercladur 2012 per il
 1. da fanadur 2012
-1-7-2012
+1-12-2012
 
 21
 
@@ -1314,7 +1317,7 @@ PCG 2011/2012, 722; mess en vigur cun CR dals 5 da zercladur 2012 per il
 
 22
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -1364,7 +1367,7 @@ PCG 2011/2012, 722; mess en vigur cun CR dals 5 da zercladur 2012 per il
 4) integraziun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005,
 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il
 1. da fanadur 2006
-1-7-2012
+1-12-2012
 
 23
 
@@ -1434,7 +1437,7 @@ fanadur 2006
 
 24
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -1489,7 +1492,7 @@ PCG 2011/2012, 722; mess en vigur cun CR dals 5 da zercladur 2012 per il
 7) versiun ed integraziun da l'al. 3 tenor CCG dals 7 da december 2005; M dals 6
 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da
 matg 2006 per il 1. da fanadur 2006
-1-7-2012
+1-12-2012
 
 25
 
@@ -1554,7 +1557,7 @@ dals 6 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals
 
 26
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -1602,7 +1605,7 @@ PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
 5) integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 2006, 3310; entrà en vigur il 1. da schaner 2007
-1-7-2012
+1-12-2012
 
 27
 
@@ -1672,7 +1675,7 @@ fanadur 2006
 
 28
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -1725,7 +1728,7 @@ fanadur 2006
 settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da
 matg 2006 per il 1. da fanadur 2006
 6) CS 311.0
-1-7-2012
+1-12-2012
 
 29
 
@@ -1781,7 +1784,7 @@ l'art. 4
 
 30
 
-1-7-2012
+1-12-2012
 
 Lescha da vischnancas
 
@@ -1816,6 +1819,6 @@ PCG 2011/2012, 722; mess en vigur cun CR dals 5 da zercladur 2012 per il
 3) versiun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3311; entrà en vigur il 1. da schaner 2007
 4) messa en vigur cun CR dals 10 da zercladur 1974 per il 1. da fanadur 1974
-1-7-2012
+1-12-2012
 
 31
