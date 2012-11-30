@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Verordnung vom 19. Dezember 2003 über die Entlöhnung und weitere Vertragsbedingungen der obersten Kader und Leitungsorgane von Unternehmen und Anstalten des Bundes (Kaderlohnverordnung)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20090101-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 der obersten Kader und Leitungsorgane von Unternehmen
 und Anstalten des Bundes
 (Kaderlohnverordnung)
-vom 19. Dezember 2003 (Stand am 1. Januar 2009)
+vom 19. Dezember 2003 (Stand am 1. Dezember 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6a und 15 Absatz 6 des Bundespersonalgesetzes vom
@@ -40,15 +40,8 @@ Art. 1
 Sachlicher Geltungsbereich
 
 Diese Verordnung gilt für:
-a.
-
-die Schweizerische Post, die Schweizerischen Bundesbahnen SBB sowie die
-Unternehmen und Anstalten des Bundes, die als dezentralisierte Verwaltungseinheiten dem BPG unterstehen;
-
-b.
-
-das Eidgenössische Institut für Geistiges Eigentum;
-
+a.9 die Schweizerischen Bundesbahnen SBB sowie die Unternehmen und Anstalten des Bundes, die als dezentralisierte Verwaltungseinheiten dem BPG
+unterstehen;
 AS 2004 439
 1
 SR 172.220.1
@@ -66,13 +59,20 @@ SR 946.10
 SR 956.1
 8
 Fassung gemäss Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+9
+Fassung gemäss Anhang Ziff. 2 der Postorganisationsverordnung vom 24. Okt. 2012, in
+Kraft seit 1. Dez. 2012 (AS 2012 6089).
 
 1
 
 172.220.12
 
 Bundespersonal
+
+b.
+
+das Eidgenössische Institut für Geistiges Eigentum;
 
 c.
 
@@ -82,9 +82,9 @@ d.
 
 die Schweizerische Unfallversicherungsanstalt SUVA;
 
-e.9 die Schweizerische Exportrisikoversicherung;
-f.10 das Eidgenössische Nuklearsicherheitsinspektorat;
-g.11 die Eidgenössische Finanzmarktaufsicht.
+e.10 die Schweizerische Exportrisikoversicherung;
+f.11 das Eidgenössische Nuklearsicherheitsinspektorat;
+g.12 die Eidgenössische Finanzmarktaufsicht.
 Art. 2
 
 Persönlicher Geltungsbereich
@@ -126,17 +126,17 @@ Honorar
 Erfüllung ihrer Aufgabe ausbezahlten Geldleistungen.
 2 Das Honorar kann mit Nebenleistungen nach Artikel 5 ergänzt werden.
 
-9
 10
 11
+12
 
 2
 
-Eingefügt durch Art. 30 Ziff. 2 der V vom 25. Okt. 2006 über die Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (SR 946.101).
+Eingefügt durch Art. 30 Ziff. 2 der V vom 25. Okt. 2006 über die Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (AS 2006 4403).
 Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 
 Kaderlohnverordnung
 
@@ -214,14 +214,14 @@ Leistungen an die berufliche Vorsorge
 
 1 Bei der beruflichen Vorsorge wird höchstens das Zweieinhalbfache des oberen
 
-Grenzbetrags nach Artikel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 198212 über
+Grenzbetrags nach Artikel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 198213 über
 die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge im Leistungsprimat
 versichert.
 2 Der Arbeitgeber übernimmt in der Regel keine Eintritts- oder zusätzlichen Ein-
 
 kaufsleistungen an die berufliche Vorsorge. Ist im Einzelfall die Übernahme von
 Leistungen notwendig, so beteiligt er sich höchstens zur Hälfte daran.
-3 Artikel 7 des Freizügigkeitsgesetzes vom 17. Dezember 199313 ist in jedem Fall
+3 Artikel 7 des Freizügigkeitsgesetzes vom 17. Dezember 199314 ist in jedem Fall
 anwendbar.
 
 Art. 10
@@ -268,8 +268,8 @@ beurteilt, ob eine Zustimmung des Bundesrats erforderlich ist.
 chung durch die Haupt- und die Nebenbeschäftigung ein volles Arbeitspensum um
 mehr als 10 Prozent übersteigt. Das oberste Leitungsorgan kann einschränkende
 Bestimmungen erlassen.
-12
 13
+14
 
 4
 
@@ -317,23 +317,28 @@ Art. 14
 
 Veröffentlichung
 
-1 Die
+1 Die Unternehmen und Anstalten machen die Informationen nach Artikel 13 Ab-
 
-Unternehmen und Anstalten machen die Informationen nach Artikel 13
-Absatz 2 im Jahresbericht oder in einem gleichwertigen Informationsorgan öffentlich zugänglich. Sie kommentieren die Abweichungen zu den Angaben des Vorjahres.
-
+satz 2 im Jahresbericht oder in einem gleichwertigen Informationsorgan öffentlich
+zugänglich. Sie kommentieren die Abweichungen zu den Angaben des Vorjahres.
 2 Als oberste Kaderfunktionen der Bundesverwaltung nach Artikel 15 Absatz 6 BPG
 
 gelten die in die Lohnklassen 34–38 eingereihten Funktionen.
 3 Auf Verlangen bekannt zu geben sind die an die obersten Kaderfunktionen ausge-
 
 richteten:
+
+15
+
 a.
 
-14
-
 Ortszuschläge nach Artikel 43 der Bundespersonalverordnung vom 3. Juli
-200114 (BPV);
+200115 (BPV);
+
+b.
+
+Funktionszulagen nach Artikel 46 BPV;
+
 SR 172.220.111.3
 
 5
@@ -341,10 +346,6 @@ SR 172.220.111.3
 172.220.12
 
 Bundespersonal
-
-b.
-
-Funktionszulagen nach Artikel 46 BPV;
 
 c.
 
