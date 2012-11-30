@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.000"
 title: "Gesetz über die Mittelschulen im Kanton Graubünden"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/47457/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/47460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8908"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ KA 2724
 5) Fassung gemäss Art. 59a des kantonalen Schulgesetzes; BR 421.000
 6) Fassung gemäss GRB vom 22. April 2008, 589; GRP 2007/2008, 648; mit RB
 vom 2. September 2008 auf den 1. September 2008 in Kraft gesetzt.
-1.01.2009
+01.12.2012
 
 1
 
@@ -108,13 +108,14 @@ getreten.
 
 2
 
-1.01.2009
+01.12.2012
 
 Mittelschulgesetz
 
 425.000
 
 Art. 5 1)
+1
 Organisation
 Die Kantonsschule umfasst:
 a) das Gymnasium mit einer Dauer von sechs beziehungsweise vier Jahren;
@@ -122,8 +123,6 @@ b) die Handelsmittelschule;
 c) die Fachmittelschule.
 2
 Über die Führung der Fachmittelschule entscheidet der Grosse Rat.
-1
-
 Art. 6 2)
 1
 Das Gymnasium vermittelt eine breite Allgemeinbildung und bereitet auf Ziel des
@@ -133,13 +132,14 @@ schen Hochschule vor. Die Ausbildung schliesst mit der gymnasialen Maturität ab
 Die Regierung erlässt Bestimmungen zur Ausbildungsqualität und regelt
 das einheitliche Aufnahmeverfahren. Sie kann Massnahmen zum Vergleich der Schulleistungen anordnen.
 Art. 7
-1 4)
-Die Handelsmittelschule bereitet die Schüler auf den kaufmännischen Ziel der Handels3)
+4)Die Handelsmittelschule bereitet die Schüler auf den kaufmännischen Ziel der Handels3)
 Beruf und den Verwaltungsdienst vor und vermittelt ihnen ausser den mittelschule
 grundlegenden Fachkenntnissen eine angemessene Allgemeinbildung. Sie
 schliesst mit dem Diplom 5) ab.
 2
 … 6)
+1
+
 Art. 7bis 7)
 1
 Die Fachmittelschule vermittelt eine gute Allgemeinbildung als Vorbe- Ziel der
@@ -164,7 +164,7 @@ KA 1613
 RB vom 2. September 2008 auf den 1. September 2008 in Kraft gesetzt.
 7) Fassung gemäss GRB vom 22. April 2008, 589; GRP 2007/2008, 648; mit RB
 vom 2. September 2008 auf den 1. September 2008 in Kraft gesetzt.
-1.01.2009
+01.12.2012
 
 3
 
@@ -194,9 +194,6 @@ Unterkunft zu angemessenen Preisen erhalten. 5)
 
 Begriff
 
-Anerkennung von
-Ausweisen
-
 Art.
 
 12 6)
@@ -207,9 +204,10 @@ Die privaten Mittelschulen
 
 Art. 13
 Private Mittelschulen im Sinne dieses Gesetzes sind alle nicht vom Kanton geführten Mittelschulen.
+
 Art. 14
-1 7)
-Die Regierung kann Maturitäts- Handelsdiplom- und Fachmittelschulausweise privater Mittelschulen im Kanton Graubünden anerkennen,
+Anerkennung von 1 7)Die Regierung kann Maturitäts- Handelsdiplom- und FachmittelschulAusweisen
+ausweise privater Mittelschulen im Kanton Graubünden anerkennen,
 wenn eine ausgewogene regionale Verteilung der Mittelschulen und deren
 Bestand gewährleistet sind, die Schule Gewähr für gute Erziehung und
 Ausbildung bietet und die Aufnahme- und Promotionsbedingungen sowie
@@ -230,13 +228,14 @@ vom 2. September 2008 auf den 1. September 2008 in Kraft gesetzt.
 
 4
 
-1.01.2009
+01.12.2012
 
 Mittelschulgesetz
 
 425.000
 
-1)Die Abschlussprüfungen finden an den privaten Mittelschulen statt.
+2 1)
+Die Abschlussprüfungen finden an den privaten Mittelschulen statt.
 Das Erziehungsdepartement ordnet kantonale Experten zu den Prüfungen
 ab.
 3
@@ -244,7 +243,6 @@ Die vom Kanton anerkannten Ausweise werden vom Vorsteher des Erziehungsdeparteme
 4 2)
 Die Regierung kann den zuständigen Instanzen beantragen, kantonal
 anerkannten Ausweisen die Anerkennung zu verleihen.
-2
 
 Art. 15 3)
 Der Kanton erleichtert den Besuch der privaten Mittelschulen, deren Aus- Beiträge
@@ -275,7 +273,7 @@ freiem Ermessen; als Höchstgrenze gilt jedoch Absatz 1.
 4) Fassung gemäss Volksbeschluss vom 28. September 1986; siehe FN zu Art. 5
 5) Fassung gemäss Volksbeschluss vom 27. September 1998; siehe FN zu Art. 1bis
 
-1.01.2009
+01.12.2012
 
 5
 
@@ -288,17 +286,25 @@ Maturitätsschulen
 für Erwachsene
 
 Art. 17bis 1)
-Der Kanton kann für Absolventen mit zivilrechtlichem Wohnsitz im Kanton Graubünden Beiträge an eidgenössisch anerkannte Maturitätsschulen
-für Erwachsene gewähren. Die Beiträge werden im Rahmen der jährlichen
-im Voranschlag bereitgestellten Mittel gewährt.
+Der Kanton kann für Absolventen mit zivilrechtlichem Wohnsitz im
+Kanton
+Graubünden
+Beiträge
+an
+eidgenössisch
+anerkannte
+Maturitätsschulen für Erwachsene gewähren. Die Beiträge werden im
+Rahmen der jährlichen im Budget bereitgestellten Mittel gewährt.
 
 Beiträge an
 Mittelschulen im
 Kanton Tessin
 
 Art. 17ter 2)
-Der Kanton kann für Absolventen mit zivilrechtlichem Wohnsitz im Kanton Graubünden Beiträge an Mittelschulen im Kanton Tessin gewähren.
-Die Beiträge werden abschliessend im Rahmen der jährlich im Voranschlag bereitgestellten Mittel gewährt.
+Der Kanton kann für Absolventen mit zivilrechtlichem Wohnsitz im
+Kanton Graubünden Beiträge an Mittelschulen im Kanton Tessin
+gewähren. Die Beiträge werden abschliessend im Rahmen der jährlich im
+Budget bereitgestellten Mittel gewährt.
 
 d) Aufhebung,
 Entzug der Beitragsleistung
@@ -307,8 +313,7 @@ Art. 18
 1
 Sollte der Kanton kantonale Mittelschulen in Talschaften, in denen private Mittelschulen bestehen, neu errichten, so kann der Grosse Rat in diesen Talschaften die Beitragsleistungen an private Mittelschulen herabsetzen oder aufheben.
 2
-Private Mittelschulen, deren Führung und Ausbildung nicht befriedigen,
-kann die Regierung den Beitrag entziehen.
+Privaten Mittelschulen, deren Führung und Ausbildung nicht befriedigen, kann die Regierung den Beitrag entziehen.
 
 IV.
 Rechtsweg
@@ -321,11 +326,13 @@ Das Departement beurteilt im Beschwerdeverfahren:
 a) Entscheide betreffend Nichtbestehen der Aufnahmeprüfung an Bündner Mittelschulen;
 b) Entscheide betreffend Nichtpromotion an Bündner Mittelschulen;
 c) Entscheide betreffend Nichtbestehen der Abschlussprüfung an Bündner Mittelschulen.
-2 5)
-Die Beschwerdefrist beträgt zehn Tage.
 
-1) Fassung gemäss Volksbeschluss vom 28. September 1986; siehe FN zu Art. 5
-2) Fassung gemäss Volksbeschluss vom 27. September 1998; siehe FN zu Art. 1bis
+1) Fassung gemäss Anhang zum Gesetz über den Finanzhaushalt des Kantons
+
+Graubünden, BR 710.100; am 1. Dezember 2012 in Kraft getreten.
+2) Fassung gemäss Anhang zum Gesetz über den Finanzhaushalt des Kantons
+
+Graubünden, BR 710.100; am 1. Dezember 2012 in Kraft getreten.
 3) Einfügung gemäss GRB vom 20. April 2004, 740; B zur Struktur- und Leis-
 
 tungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
@@ -334,24 +341,26 @@ tungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
 4) Einfügung gemäss GRB vom 20. April 2004, 740; B zur Struktur- und Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
 559; GRP 2003/2004, 758; Mit RB vom 10. August 2004 auf den 15. August
 2004 in Kraft gesetzt
-5) Fassung gemäss GRB vom 22. April 2008, 589; GRP 2007/2008, 648; mit RB
-vom 2. September 2008 auf den 1. September 2008 in Kraft gesetzt.
 
 6
 
-1.01.2009
+01.12.2012
 
 Mittelschulgesetz
 
-V.
+2
 
 425.000
 
-Vollzug und In-Kraft-Treten 1)
+1)Die Beschwerdefrist beträgt zehn Tage.
+
+V.
+
+Vollzug und In-Kraft-Treten 2)
 
 Art. 19
 Die Regierung regelt den Vollzug dieses Gesetzes.
-Art. 19bis 2)
+Art. 19bis 3)
 Die nachstehenden Erlasse werden wie folgt geändert:
 1. Gesetz für die Volksschulen des Kantons Graubünden vom 26.
 November 2000 (BR 421.000)
@@ -362,10 +371,11 @@ Vollzug
 bisherigen Rechts
 
 Art. 11 Abs. 3
-3
 Die Erziehungsberechtigten sind verpflichtet, die Kinder regelmässig
 zur Schule zu schicken. Über Entschuldigungsgründe entscheidet der
 Schulrat.
+3
+
 Art. 23 Abs. 2
 2
 Schülerinnen und Schüler, welche das Lehrziel einer Klasse erreicht
@@ -378,19 +388,18 @@ Art. 30 Abs. 3
 3
 Entscheide des Schulinspektorates betreffend das Übertrittsverfahren
 können innert zehn Tagen an das Departement weitergezogen werden.
-2. Gesetz über die Pädagogische Hochschule vom 8. Dezember 2004
-(BR 427.200)
-Art. 20 Abs. 3
-Aufgehoben
 
-1) Fassung gemäss GRB vom 20. April 2004, 740; B zur Struktur- und Leistungs-
+1) Fassung gemäss GRB vom 22. April 2008, 589; GRP 2007/2008, 648; mit RB
+
+vom 2. September 2008 auf den 1. September 2008 in Kraft gesetzt.
+2) Fassung gemäss GRB vom 20. April 2004, 740; B zur Struktur- und Leistungs-
 
 überprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004, 559;
 GRP 2003/2004, 758; Mit RB vom 10. August 2004 auf den 15. August 2004 in
 Kraft gesetzt
-2) Einfügung gemäss GRB vom 22. April 2008, 589; GRP 2007/2008, 648; mit
+3) Einfügung gemäss GRB vom 22. April 2008, 589; GRP 2007/2008, 648; mit
 RB vom 2. September 2008 auf den 1. September 2008 in Kraft gesetzt.
-1.01.2009
+01.12.2012
 
 7
 
@@ -398,6 +407,10 @@ RB vom 2. September 2008 auf den 1. September 2008 in Kraft gesetzt.
 
 Mittelschulgesetz
 
+2. Gesetz über die Pädagogische Hochschule vom 8. Dezember 2004
+(BR 427.200)
+Art. 20 Abs. 3
+Aufgehoben
 3. Gesetz über die Hochschule für Technik und Wirtschaft vom 8.
 Dezember 2004 (BR 427.500)
 Art. 18 Abs. 3
@@ -411,12 +424,12 @@ Entscheide betreffend Nichtzulassung, Nichtpromotion und Nichtbestehen der Absch
 Inkrafttreten
 
 Art. 20 1)
+1
 Dieses Gesetz tritt nach der Annahme durch das Volk auf das Schuljahr
 1962/63 in Kraft.
 2
 Alle diesem Gesetz widersprechenden Bestimmungen werden auf diesen
 Zeitpunkt aufgehoben.
-1
 
 1) Die Teilrevision vom 28. September 1986 tritt auf das Schuljahr 1987/88 in
 
@@ -424,4 +437,4 @@ Kraft
 
 8
 
-1.01.2009
+01.12.2012
