@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Bundesgesetz vom 19. März 2010 über die Organisation der Strafbehörden des Bundes (Strafbehördenorganisationsgesetz, StBOG)"
 short: "StBOG"
 lang: "de"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20120401-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.71
 
 (Strafbehördenorganisationsgesetz, StBOG)
-vom 19. März 2010 (Stand am 1. April 2012)
+vom 19. März 2010 (Stand am 1. Dezember 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 123 Absatz 1, 173 Absatz 2 und 191a Absätze 1 und 3
@@ -905,8 +905,14 @@ Amtsdauer
 1 Die Amtsdauer der Richter und Richterinnen beträgt sechs Jahre.
 2 Richter und Richterinnen scheiden am Ende des Jahres aus ihrem Amt aus, in dem
 
-sie das ordentliche Rücktrittsalter nach den Bestimmungen über das Arbeitsverhältnis des Bundespersonals erreichen.
+sie das 68. Altersjahr vollenden.28
 3 Frei gewordene Stellen werden für den Rest der Amtsdauer wieder besetzt.
+
+28
+
+Fassung gemäss Ziff. I 3 des BG vom 16. März 2012 (Änderung des Höchstalters für
+Richter und Richterinnen), in Kraft seit 1. Dez. 2012 (AS 2012 5647;
+BBl 2011 8995 9013).
 
 13
 
@@ -928,7 +934,7 @@ b.
 
 die Fähigkeit, das Amt auszuüben, auf Dauer verloren hat.
 
-Art. 5028
+Art. 5029
 
 6. Abschnitt: Organisation und Verwaltung
 Art. 51
@@ -965,13 +971,13 @@ Gesamtgericht
 1 Das Gesamtgericht besteht aus den ordentlichen Richtern und Richterinnen.
 2 Es ist zuständig für:
 
-a. 29 den Erlass von Reglementen über die Organisation und die Verwaltung des
+a. 30 den Erlass von Reglementen über die Organisation und die Verwaltung des
 Gerichts, die Geschäftsverteilung, die Information, die Verfahrenskosten
 sowie die Entschädigungen nach Artikel 73;
 b.
 
-28
 29
+30
 
 14
 
@@ -1179,14 +1185,14 @@ Bereich der Logistik selbstständig.
 3 Für die Einzelheiten der Zusammenarbeit zwischen dem Bundesstrafgericht und
 
 dem EFD schliesst das Bundesstrafgericht mit dem Bundesrat eine Vereinbarung ab.
-Art. 62a30
+Art. 62a31
 
 Datenschutz bei der Benutzung der elektronischen Infrastruktur
 
 1 Für die Benutzung der elektronischen Infrastruktur des Bundesstrafgerichts finden
 
 im Rahmen seiner Verwaltungstätigkeit die Artikel 57i–57q des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 199731 sinngemäss Anwendung.
+Verwaltungsorganisationsgesetzes vom 21. März 199732 sinngemäss Anwendung.
 2 Das Bundesstrafgericht erlässt die Ausführungsbestimmungen.
 
 Art. 63
@@ -1201,8 +1207,8 @@ erfolgen.
 4 Für die Gerichtsberichterstattung kann das Bundesstrafgericht eine Akkreditierung
 
 vorsehen.
-30
 31
+32
 
 Eingefügt durch Ziff. II 3 des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der
 elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
@@ -1217,7 +1223,7 @@ Eidgenössische richterliche Behörden
 
 Öffentlichkeitsprinzip
 
-1 Das Öffentlichkeitsgesetz vom 17. Dezember 200432 gilt sinngemäss für das Bun-
+1 Das Öffentlichkeitsgesetz vom 17. Dezember 200433 gilt sinngemäss für das Bun-
 
 desstrafgericht, soweit dieses administrative Aufgaben erfüllt.
 2 Das Bundesstrafgericht kann vorsehen, dass kein Schlichtungsverfahren nach den
@@ -1230,7 +1236,7 @@ amtlichen Dokumenten in Form einer beschwerdefähigen Verfügung.
 Art. 65
 1 Die kantonalen Zwangsmassnahmengerichte am Sitz der Bundesanwaltschaft oder
 ihrer Zweigstellen entscheiden in Fällen der Bundesgerichtsbarkeit über alle
-Zwangsmassnahmen gemäss Artikel 18 Absatz 1 StPO33.
+Zwangsmassnahmen gemäss Artikel 18 Absatz 1 StPO34.
 2 Zuständig ist das kantonale Zwangsmassnahmengericht am Ort, wo das Verfahren
 
 geführt wird.
@@ -1260,8 +1266,8 @@ Straftaten von Mitgliedern der Bundesanwaltschaft
 sich die Strafverfolgung wegen Straftaten im Zusammenhang mit der
 amtlichen Tätigkeit gegen einen Leitenden Staatsanwalt, eine Leitende Staatsanwältin, einen Staatsanwalt oder eine Staatsanwältin, so bezeichnet die Aufsichtsbehörde ein Mitglied der Bundesanwaltschaft oder ernennt einen ausserordentlichen
 
-32
 33
+34
 
 18
 
@@ -1403,7 +1409,7 @@ i.
 
 Fahrverbote.
 
-2 Die Strafbehörde des Bundes bestimmt in Anwendung der Artikel 31–36 StPO34
+2 Die Strafbehörde des Bundes bestimmt in Anwendung der Artikel 31–36 StPO35
 
 im Entscheid, welcher Kanton für den Vollzug zuständig ist.
 3 Der zuständige Kanton erlässt die Verfügungen über den Vollzug.
@@ -1425,7 +1431,7 @@ wenn nicht die Kantone zuständig sind.
 hebung betraut ist.
 3 Sie kann für die Einziehung und Verwertung Dritte beiziehen.
 
-34
+35
 
 20
 
@@ -1465,7 +1471,7 @@ bisherigem Recht gewählt worden sind, richtet sich nach bisherigem Recht.
 2 Für die Zusammenarbeit zwischen dem Bundesstrafgericht und dem EFD gilt bis
 
 zum Abschluss der Vereinbarung nach Artikel 62 Absatz 3 sinngemäss die gestützt
-auf Artikel 25a Absatz 3 des Bundesgerichtsgesetzes vom 17. Juni 200535 abgeschlossene Vereinbarung vom 6. Juli 200736 zwischen dem Bundesgericht und dem
+auf Artikel 25a Absatz 3 des Bundesgerichtsgesetzes vom 17. Juni 200536 abgeschlossene Vereinbarung vom 6. Juli 200737 zwischen dem Bundesgericht und dem
 Bundesrat über die Zusammenarbeit im Bereich der Infrastruktur.
 Art. 79
 
@@ -1474,11 +1480,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Januar 201137
+Inkrafttreten: 1. Januar 201138
 
-35
 36
 37
+38
 
 SR 173.110
 BBl 2007 5259
@@ -1498,20 +1504,20 @@ I
 Die nachstehenden Bundesgesetze werden aufgehoben:
 1.
 
-Bundesstrafgerichtsgesetz vom 4. Oktober 200238;
+Bundesstrafgerichtsgesetz vom 4. Oktober 200239;
 
 2.
 
-Bundesgesetz vom 21. Juni 200239 über den Sitz des Bundesstrafgerichts
+Bundesgesetz vom 21. Juni 200240 über den Sitz des Bundesstrafgerichts
 und des Bundesverwaltungsgerichts.
 
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…40
+…41
 
-38
 39
 40
+41
 
 22
 
