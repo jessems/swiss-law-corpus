@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.110"
 title: "Verordnung über den Finanzhaushalt"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/85236/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/85237/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17287"
 format: "pdf"
 ---
@@ -390,29 +390,36 @@ VI. … 4
 §§ 32 – 37 5
 
 VII. Schlussbestimmungen
-§ 38
+§ 38 6
 
-Änderung bisherigen Rechts
+Begrenzung Aufwandüberschuss
 
-Die Verordnung über die Motorfahrzeugabgaben vom 30. November 1972 6 wird
-wie folgt geändert:
+Der Aufwandüberschuss in der Laufenden Rechnung des Voranschlags darf
+unter Beibehaltung des Steuerfusses von 120% der einfachen Steuer folgende
+Beträge nicht überschreiten:
+2013
+80 Mio. Franken
+2014
+70 Mio. Franken
+2
+Weist die Rechnung einen höheren Fehlbetrag aus, so sperrt der Regierungsrat
+bewilligte Voranschlagskredite des Folgejahres in gleicher Höhe sofort und vorsorglich.
+3
+Der Kantonsrat entscheidet definitiv über die gesperrten Kredite.
+1
 
-§ 13
-Der Nettoertrag des Verkehrsamtes wird für den Bau und Unterhalt der Strassen
-verwendet.
 § 39
-
-Aufhebung bisherigen Rechts
-
-Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Finanzhaushalt des Kantons Schwyz vom 21. Februar 1973 7 aufgehoben.
-§ 40
 SRSZ 1.2.2013
 
-Referendum, Vollzug, Inkraftsetzung
+Aufhebung bisherigen Rechts
 7
 
 144.110
-1
+Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Finanzhaushalt des Kantons Schwyz vom 21. Februar 1973 7 aufgehoben.
+§ 40
+
+Referendum, Vollzug, Inkraftsetzung
+
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 2
@@ -420,34 +427,15 @@ Sie wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetz
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
 des Inkrafttretens. 8
-VIII. Haushaltsicherung 9
-§ 41 10
-§ 42 11
-
-Steuerverknüpfung
-
-Verursacht eine Vorlage, die dem Kantonsrat unterbreitet wird, eine einmalige
-Ausgabe von mehr als 10 Mio. Franken oder eine wiederkehrende Ausgabe von
-mehr als 2 Mio. Franken, hat der Regierungsrat darüber zu berichten, ob zur
-Finanzierung eine Steuererhöhung erforderlich ist und wie viele Prozent einer
-Steuereinheit dafür vorzusehen sind.
-2
-Wird eine Vorlage vom Kantonsrat angenommen, stellt dieser in einem besonderen Beschluss fest, für welchen Zeitpunkt und in welchem Umfang eine Steuererhöhung vorzumerken ist. Die vorgemerkte Steuererhöhung ist zum gewählten
-Zeitpunkt in die Bestimmung des Steuerfusses einzubeziehen (§ 40 Bst. b Kantonsverfassung in Verbindung mit § 3 Abs. 2 Steuergesetz). Davon kann abgesehen werden, wenn die beschlossene Ausgabe durch den Nachweis entsprechender Einsparungen oder Mehreinnahmen kompensiert werden kann.
-3
-Von der Steuerverknüpfung ausgenommen sind Ausgaben im Rahmen einer
-Spezialfinanzierung.
 1
 
-§ 43 12
+VIII. … 9
+§ 41 - 43 10
 
-Befristung
-
-Die Verfahrensbestimmungen zur Haushaltsicherung nach §§ 41 und 42 sind
-bis 31. Dezember 2007 befristet.
 1
 GS 17-599 mit Änderungen vom 25. März 1993 (GS 18-329), vom 27. November 2003 (GS
-20-445) und vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34a).
+20-445), vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34a) und vom 28. Juni 2012
+(GS 23-44b, Kantonsratsbeschluss Ausgabenbremse und Aufwandbegrenzung).
 2
 SRSZ 100.000.
 3
@@ -457,19 +445,16 @@ Aufgehoben am 25. April 2012.
 5
 Aufgehoben am 25. April 2012.
 6
-SRSZ 782.310.
+Abs. 1-3 sowie Randtitel in der Fassung vom 28. Juni 2012.
 7
 GS 16-233, 16-840.
 8
 1. Januar 1987 (GS 17-606); Änderungen vom 27. November 2003 sind am 1. Februar 2004
-(AbI 2004 43) und vom 25. April 2012 am 1. Juli 2012 (Abl 2012 1539) in Kraft getreten.
+(AbI 2004 43). vom 25. April 2012 am 1. Juli 2012 (Abl 2012 1539) und vom 28. Juni 2012
+am 1. Dezember 2012 (Abl 2012 2757) in Kraft getreten.
 9
-Neu eingefügt am 27. November 2003.
+Aufgehoben am 28. Juni 2012.
 10
-Aufgehoben durch Urteil des Bundesgerichts vom 16. Juni 2004.
-11
-Neu eingefügt am 27. November 2003.
-12
-Neu eingefügt am 27. November 2003.
+Aufgehoben am 28. Juni 2012.
 
 8
