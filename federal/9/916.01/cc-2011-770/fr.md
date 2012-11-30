@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2012-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20121106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20121106-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 6 novembre 2012)
+du 26 octobre 2011 (Etat le 1er décembre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -1109,13 +1109,14 @@ No du contingent tarifaire
 2. Marché des animaux reproducteurs, des animaux
 de rente et des semences de bovins
 L’importation des animaux mentionnés ci-après et de sperme de taureau requiert un
-PGI. Les dérogations sont réglées à l’art. 25 de l’ordonnance du 14 novembre 2007
-sur l’élevage (RS 916.310)
+PGI. Les dérogations sont réglées à l’art. 31 de l’ordonnance du 31 octobre 2012 sur
+l’élevage (OE; RS 916.310).
 
 17
 
-Mise à jour selon le ch. I des O du DFE du 17 sept. 2012 (RO 2012 5059) et du
-18 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5063).
+Mise à jour selon le ch. I des O du DFE du 17 sept. 2012 (RO 2012 5059), du
+18 sept. 2012 (RO 2012 5063) et du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6229).
 
 17
 
@@ -6933,12 +6934,12 @@ par 100 kg brut
 [1] (CHF)
 
 1.00
-15.20
-15.20
+13.90
+13.90
 Annexe 2
 Annexe 2
 Annexe 2
-15.20
+13.90
 
 Nombre de kg brut non soumis au
 régime du PGI
@@ -7044,12 +7045,12 @@ Droit de douane
 par 100 kg brut
 [1] (CHF)
 
-15.20
-15.20
-15.20
-15.20
-15.20
-15.20
+13.90
+13.90
+13.90
+13.90
+13.90
+13.90
 56.00
 45.20
 22.90
@@ -8001,47 +8002,47 @@ douane par tarifaire
 (CHF)
 [1]
 
-6.00
-5.00
-0.00 *
+4.70 *
+3.70 *
+0.00
 4.85
-0.00 *
+0.00
 0.35
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 0.35
+0.00
+0.00
+0.00
+0.70 *
+0.70 *
+3.70 *
+0.00
 0.00 *
-0.00
-0.00
-2.00
-2.00
-5.00
-0.00
-6.00 *
-6.00 *
+3.00 *
 28.35
 51.50
-1.15 *
-0.75 *
+0.45 *
+0.30 *
 45.90
 43.00
-6.00 *
-6.00 *
+3.00 *
+3.00 *
 0.00
 3.35
-6.00 *
-6.00 *
-6.00 *
-6.00 *
-6.00 *
-6.00 *
+3.00 *
+3.00 *
+3.00 *
+3.00 *
+3.00 *
+3.00 *
 28.35
 
 0508.0091
@@ -8093,48 +8094,48 @@ douane par tarifaire
 (CHF)
 [1]
 
-6.00
-0.00 *
-0.00 *
-0.00 *
+4.70 *
+0.00
+0.00
+0.00
 4.85
-0.00 *
+0.00
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 0.35
 0.00
 0.00
 0.00
 0.00
-5.00
+3.70 *
 11.90
-0.60 *
-6.00 *
-6.00 *
+0.00 *
+0.00 *
+3.00 *
 0.95
 51.00
 42.00
-6.00 *
+3.00 *
 0.85
-6.00 *
+3.00 *
 0.00
 3.35
-6.00 *
-3.00
-5.00
+3.00 *
+1.70 *
+3.00 *
 0.00
-6.00 *
-6.00 *
-6.00 *
-6.00 *
+3.00 *
+0.00 *
+0.00 *
+3.00 *
 
 0511.9110
 0709.9991
@@ -8186,22 +8187,22 @@ douane par tarifaire
 [1]
 
 0.00
-6.00 *
+3.00 *
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 0.35
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 0.00
 0.00
 0.00
@@ -8209,24 +8210,24 @@ douane par tarifaire
 0.00
 3.35
 40.00
-0.60 *
-5.00 *
-2.50 *
-6.00 *
+0.00 *
+2.00 *
+1.00 *
+3.00 *
 0.95
 0.00
-1.50 *
-0.60 *
+0.75 *
+0.30 *
 0.95
-6.00 *
+3.00 *
 0.00
-0.10
-0.15
+0.05 *
+0.10 *
 0.00
-0.20 *
-0.20 *
-0.20 *
-6.00 *
+0.10 *
+0.00 *
+0.00 *
+3.00 *
 
 0511.9911
 0712.9070
@@ -8277,39 +8278,39 @@ douane par
 (CHF)
 [1]
 
-5.00
-6.00 *
-0.00 *
+3.70 *
+3.00 *
+0.00
 0.35
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 0.35
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
 0.00
 0.00
 0.00
 0.00
-5.00
-6.00 *
+3.70 *
+3.00 *
 28.35
 55.00
-0.50 *
-0.15 *
-5.00 *
+0.20 *
+0.05 *
+2.00 *
 0.00
 0.00
 45.90
 0.95
-6.00 *
+3.00 *
 0.00
 0.95
 0.95
@@ -8318,10 +8319,10 @@ douane par
 0.95
 0.95
 57.00
-0.60 *
+0.30 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 sept. 2012, en vigueur depuis le
-1er oct. 2012 (RO 2012 5065).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 19 nov. 2012, en vigueur depuis le
+1er déc. 2012 (RO 2012 6379).
 
 59
 
@@ -8395,8 +8396,8 @@ douane par tarifaire
 [1]
 
 0.95
-11.00 *
-10.00 *
+5.00 *
+7.00 *
 4.85
 4.85
 10.35
@@ -8407,18 +8408,18 @@ douane par tarifaire
 10.35
 37.00
 10.35
-4.00
-10.00
-11.00
-4.00
-6.00
+2.70 *
+8.70 *
+9.70 *
+2.70 *
+4.70 *
 0.00
-3.00
-5.00
+1.70 *
+3.70 *
 0.10
 0.10
 51.00
-8.00
+6.70 *
 0.10
 82.85
 0.00
@@ -8430,22 +8431,22 @@ douane par tarifaire
 0.00
 0.10
 58.30
-3.00
+1.70 *
 0.10
 60.35
-5.00
+3.70 *
 0.10
 64.30
-8.00
+6.70 *
 0.10
 28.65
-5.00
+3.70 *
 0.10
 71.85
-6.00
+4.70 *
 0.10
 50.05
-12.00
+10.70 *
 0.10
 
 1008.9035
@@ -8508,21 +8509,21 @@ douane par tarifaire
 (CHF)
 [1]
 
-6.00 *
+3.00 *
+2.00 *
+5.00 *
+5.00 *
 8.00 *
+7.70 *
+7.00 *
 8.00 *
-11.00 *
-11.00 *
-9.00
-13.00 *
-11.00 *
-12.00
-13.00 *
-12.00
+10.70 *
 10.00 *
-13.00 *
-4.00
-12.00
+10.70 *
+4.00 *
+10.00 *
+2.70 *
+10.70 *
 0.00
 0.00
 10.35
@@ -8622,9 +8623,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-6.00 *
-8.00 *
-3.00
+0.00 *
+5.00 *
+1.70 *
 38.00
 38.00
 4.85
@@ -8636,18 +8637,18 @@ douane par tarifaire
 10.35
 10.35
 10.35
-1.00 *
-3.00
-5.00
+0.00 *
+1.70 *
+3.70 *
 0.00
 0.00
-5.00
-6.00
+3.70 *
+4.70 *
 18.65
-7.00
+5.70 *
 0.10
 61.80
-8.00
+6.70 *
 0.10
 50.05
 0.00
@@ -8659,19 +8660,19 @@ douane par tarifaire
 0.00
 0.10
 65.60
-3.00
+1.70 *
 0.10
 28.65
-10.00
+8.70 *
 0.10
 71.40
 0.00
 0.10
 35.75
-12.00
+10.70 *
 0.10
 57.15
-6.00
+4.70 *
 0.10
 71.85
 0.00
@@ -8736,21 +8737,21 @@ douane par
 (CHF)
 [1]
 
-0.20 *
-9.00 *
+0.00 *
+6.00 *
+5.00 *
+5.00 *
+8.00 *
+0.00 *
+5.00 *
+7.00 *
+5.00 *
 11.00 *
-11.00 *
-11.00 *
-1.00
-11.00 *
-13.00 *
-11.00 *
-17.00 *
-11.00
-2.00
-16.00 *
+9.70 *
+0.70 *
+10.00 *
 0.00
-1.00
+0.00 *
 0.00
 0.00
 10.35
@@ -8839,39 +8840,39 @@ douane par tarifaire
 (CHF)
 [1]
 
-4.00
-1.50
+2.70 *
+1.35 *
 0.00
 0.00
-6.00
+4.70 *
 0.00
 0.00
 0.00
 0.00
 0.00
-9.00
+4.00 *
 0.00
 0.00
-2.00
-22.00
-12.00
-12.00
-31.00
+0.70 *
+20.70 *
+10.70 *
+10.70 *
+29.70 *
 0.00
-11.00
+9.70 *
 0.00
 0.00
-3.00
+1.70 *
+0.00
+0.00
+4.70 *
+5.70 *
+0.00
+0.00
+0.00
 0.00
 0.00 *
-6.00
-7.00 *
-0.00
-0.00
-0.00
-0.00
-3.20 *
-3.20 *
+0.00 *
 0.00
 
 1209.2911
@@ -8915,40 +8916,40 @@ douane par tarifaire
 (CHF)
 [1]
 
-8.00
-16.00
+6.70 *
+14.70 *
 0.00
-1.00
-0.00
-0.00
-0.00
-7.00
-0.00
-12.00
-0.00
-12.00
+0.00 *
 0.00
 0.00
 0.00
+5.70 *
 0.00
+10.70 *
 0.00
-31.00
-31.00
+10.70 *
 0.00
 0.00
 0.00
 0.00
 0.00
-0.00
-2.00
-0.00
-0.00
-0.00
-13.00
-10.00
+29.70 *
+29.70 *
 0.00
 0.00
-5.00
+0.00
+0.00
+0.00
+0.00
+0.70 *
+0.00
+0.00
+0.00
+11.70 *
+8.70 *
+0.00
+0.00
+3.70 *
 
 1209.2912
 1212.2910
@@ -8991,39 +8992,39 @@ douane par tarifaire
 (CHF)
 [1]
 
-0.80
-4.00
-11.00
+0.65 *
+2.70 *
+9.70 *
+0.00
+0.00
+0.00
+0.00
+0.00
+10.70 *
+0.00
+30.00 *
+0.00
+0.00
+10.70 *
+0.00
+0.00
+29.70 *
+0.00
+29.70 *
+3.70 *
+0.00
+0.00
+0.00
+8.70 *
+0.00
+0.00
+8.70 *
 0.00 *
 0.00
-0.00
-0.00
-0.00
-12.00
-0.00
-35.00
-0.00
-0.00
-12.00
-0.00
-0.00
-31.00
-0.00
-31.00
-5.00
-0.00
-0.00
-0.00
-10.00
-0.00
-0.00
-10.00
-1.00
-0.00
-2.00
-10.00
-162.00 *
-13.00
+0.00 *
+8.70 *
+160.45 *
+11.70 *
 0.00
 
 1209.9911
@@ -9066,39 +9067,39 @@ douane par
 (CHF)
 [1]
 
-15.00
-7.00
+13.70 *
+5.70 *
 0.00
 4.00
 0.00
-12.00
+10.70 *
 0.00
 0.00
 0.00
-35.00
-16.00
+30.00 *
+11.00 *
 0.00
-26.00
+24.70 *
 0.00
-22.00
-0.00
-0.00
-31.00
-31.00
+20.70 *
 0.00
 0.00
+29.70 *
+29.70 *
 0.00
+0.00
+0.00
+0.00
+0.00
+0.70 *
+0.00
+0.00
+0.00
+0.00
+2.70 *
 0.00
 0.00 *
-2.00
-0.00
-0.00
-0.00
-0.00
-4.00
-0.00
-3.20 *
-19.00
+17.70 *
 
 Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
 sont signalés par un astérisque («*»).
@@ -9168,24 +9169,16 @@ Le contingent tarifaire no 04 est subdivisé comme suit:
 Animaux de l’espèce ovine
 Animaux de l’espèce caprine
 
+500
+100
+
 12
 
 Semences de taureaux (doses ou unités d’utilisation)
 
-500
-100
 800 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
-
-3. Marché des animaux de boucherie
-et de la viande des espèces bovine, chevaline, ovine,
-caprine et porcine et de la volaille
-Numéro du
-Désignation de la marchandise
-contingent tarifaire
-[1]
-[1]
 
 19
 
@@ -9193,16 +9186,17 @@ contingent tarifaire
 
 62
 
-Contingent tarifaire
-(en tonnes)
-[1]
-
 Mise à jour selon le ch. I de l’O de l’OFAG du 23 avril 2012 (RO 2012 2337), le ch. I de
 l’O du 23 mai 2012 (RO 2012 3437) et le ch. I de l’O de l’OFAG du 19 oct. 2012, en vigueur depuis le 6 nov. 2012 (RO 2012 5679).
 Applicable à partir du 1er juil. 2012
 
 Ordonnance sur les importations agricoles
 
+916.01
+
+3. Marché des animaux de boucherie
+et de la viande des espèces bovine, chevaline, ovine,
+caprine et porcine et de la volaille
 Numéro du
 Désignation de la marchandise
 contingent tarifaire
@@ -9232,7 +9226,6 @@ contingent tarifaire
 06.1
 
 06.2
-06.3
 
 Animaux de boucherie, viande des espèces
 bovine, chevaline, ovine et caprine, nourris principalement à
@@ -9275,12 +9268,6 @@ Jambon séché à l’air
 Compris dans le contingent préférentiel 101 de 1000 t net selon
 l’ordonnance du 18 juin 2008 sur le libre échange 1
 Jambon en boîte et jambon cuit
-Produits de charcuterie, y compris coppa, jambon en vessie
-et jambon saumoné
-Compris dans le contingent préférentiel 301 de 3715 t net selon
-l’ordonnance du 18 juin 2008 sur le libre échange 1
-
-916.01
 
 Contingent tarifaire
 (en tonnes)
@@ -9311,7 +9298,6 @@ Contingent tarifaire
 583
 
 71
-3148
 
 63
 
@@ -9325,8 +9311,18 @@ contingent tarifaire
 [1]
 [1]
 
+06.3
+
 06.4
 
+Contingent tarifaire
+(en tonnes)
+[1]
+
+Produits de charcuterie, y compris coppa, jambon en vessie
+et jambon saumoné
+Compris dans le contingent préférentiel 301 de 3715 t net selon
+l’ordonnance du 18 juin 2008 sur le libre échange 1
 Autre viande d’animaux, nourris principalement
 à base d’aliments concentrés:
 de volaille, y compris volaille en conserves
@@ -9334,9 +9330,7 @@ et abats de volaille
 de porc, y compris pâté, granulés pour la fabrication
 de soupes et porcs de boucherie provenant des zones franches
 
-Contingent tarifaire
-(en tonnes)
-[1]
+3148
 
 50 698
 42 200
@@ -9354,18 +9348,29 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 Numéro du contingent tarifaire
 [1]
 
+07
+
 Désignation de la marchandise
 [1]
-
-07
 
 Lait et produits laitiers des sous-chapitres 0401 à 0406 du
 tarif général [2], en équivalents lait
 dont:
 
+Contingent tarifaire
+(en tonnes)
+[1]
+
+527 000
+(litres par jour)
+
 07.1
 
 Lait provenant des zones franches
+
+62 128
+[3]
+(tonnes)
 
 07.2
 07.3
@@ -9383,17 +9388,6 @@ Beurre et autres matières grasses du lait
 Autres produits laitiers
 Caséine
 
-Contingent tarifaire
-(en tonnes)
-[1]
-
-527 000
-(litres par jour)
-
-62 128
-[3]
-(tonnes)
-
 300
 200
 100
@@ -9407,10 +9401,6 @@ Contingent tarifaire
 [2] sans 0401.1090, 0401.2090, 0402.2119, 0402.2919, 0403.1010
 (LF du 13 déc. 1974 sur l’importation et l’exportation de produits agricoles transformés;
 RS 632.111.72), 0403.1099, 0403.9049, 0403.9059, 0403.9099, 0404.9089, 0405.1019,
-0405.1099, 0405.2091, 0405.2099, 0405.9090
-[3] En équivalents de lait: 23 360 tonnes par an
-[4] En équivalents de lait: 26 240 tonnes
-[5] Le contingent tarifaire peut être dépassé.
 
 64
 
@@ -9427,6 +9417,11 @@ Désignation de la marchandise
 Contingent tarifaire
 (en tonnes)
 [1]
+
+0405.1099, 0405.2091, 0405.2099, 0405.9090
+[3] En équivalents de lait: 23 360 tonnes par an
+[4] En équivalents de lait: 26 240 tonnes
+[5] Le contingent tarifaire peut être dépassé.
 
 5. Marché des œufs et des produits à base d’œufs
 Numéro du contingent tarifaire
@@ -9489,27 +9484,34 @@ Contingent tarifaire
 
 [1] Le contingent tarifaire peut être dépassé.
 
+65
+
+916.01
+
+Agriculture
+
 7. Marché des pommes de terre, y compris
 pommes de terre de semence et produits à base de pommes de terre
 Numéro du contingent tarifaire
 [1]
 
-Désignation de la marchandise
-
 14
+14.1
+14.1.1
+14.1.2
+14.2
+
+Désignation de la marchandise
+[1]
 
 Pommes de terre, y compris pommes de terre de
 semence et produits à base de pommes de terre, dont:
 Pommes de terre, plants inclus
 Augmentation temporaire du contingent tarifaire
 pour 201221
-
-14.1
-14.1.1
-
-21
-
-[1]
+Augmentation temporaire du contingent tarifaire
+pour 201222
+Produits à base de pommes de terre
 
 Contingent tarifaire
 (en tonnes)
@@ -9518,32 +9520,6 @@ Contingent tarifaire
 22 250
 18 250
 3 000
-
-valable du 8 mai 2012
-
-65
-
-916.01
-
-Numéro du contingent tarifaire
-[1]
-
-14.1.2
-14.2
-
-Agriculture
-
-Désignation de la marchandise
-[1]
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
-Augmentation temporaire du contingent tarifaire
-pour 201222
-Produits à base de pommes de terre
-
 500
 4 000
 
@@ -9583,10 +9559,22 @@ Désignation de la marchandise
 
 Légumes congelés
 
+21
+22
+
+66
+
+valable du 8 mai 2012
+valable du 6 nov. 2012
+
 Contingent tarifaire
 (en tonnes)
 
 4500
+
+Ordonnance sur les importations agricoles
+
+916.01
 
 10. Marché des fruits frais
 Numéro du contingent tarifaire
@@ -9610,13 +9598,6 @@ Contingent tarifaire
 (en tonnes)
 [1]
 
-[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
-22
-
-66
-
-valable du 6 nov. 2012
-
 15 800
 [2]
 16 340
@@ -9624,18 +9605,7 @@ valable du 6 nov. 2012
 13 360
 [2] [3]
 
-Ordonnance sur les importations agricoles
-
-Numéro du contingent tarifaire
-
-Désignation de la marchandise
-
-916.01
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
+[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
@@ -9677,6 +9647,12 @@ Contingent tarifaire
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 
+67
+
+916.01
+
+Agriculture
+
 12. Marchés du blé dur, du blé panifiable et des
 céréales secondaires destinés à l’alimentation humaine
 Numéro du contingent tarifaire
@@ -9715,13 +9691,6 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 [2] Le contingent tarifaire peut être dépassé.
 
 13. Marché du vin, du jus de raisin et du moût de raisin
-
-67
-
-916.01
-
-Agriculture
-
 Numéro du contingent tarifaire
 
 Désignation de la marchandise
