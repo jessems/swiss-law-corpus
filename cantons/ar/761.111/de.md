@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "761.111"
 title: "Verordnung zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG)"
 lang: "de"
-version: "1998-08-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/761.111/versions/351/show_as_json"
+version: "2012-12-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/761.111/versions/809/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1967"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG)
 
-vom 14.11.1983 (Stand 01.08.1998)
+vom 14.11.1983 (Stand 01.12.2012)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -21,20 +21,13 @@ gestützt auf Art. 8 des Einführungsgesetzes vom 24. April 1983 zum Bundesgeset
 
 verordnet:
 
-###### Art. 1 \* Zuständigkeiten a) Verwaltungspolizei
+###### Art. 1 \* Zuständigkeit \*
 
-<sup>1</sup> Die Verwaltungspolizei vollzieht das Strassenverkehrsgesetz[^2] und das kantonale Einführungsgesetz, soweit nicht eine andere Stelle mit dem Vollzug betraut ist.
+<sup>1</sup> Das Strassenverkehrsamt vollzieht das Strassenverkehrsgesetz[^2] und das kantonale Einführungsgesetz, soweit nicht eine andere Stelle mit dem Vollzug betraut ist. \*
 
-<sup>2</sup> Sie ist namentlich zuständig für den Entzug von Ausweisen und den Erlassvon Fahrverboten.
+<sup>2</sup> … \*
 
-###### Art. 2 b) Motorfahrzeugkontrolle
-
-<sup>1</sup> Der Motorfahrzeugkontrolle obliegen:
-
-- a) alle Massnahmen im Zusammenhang mit der Zulassung von Führern und Fahrzeugen;
-- b) die Erteilung von Ausnahmebewilligungen für Nachtfahrten, Sonntagsfahrten, Übergewichte, Übergrössen, besondere Einrichtungen, besondere Fahrzeuge, besondere Verwendung, Arbeits- und Ruhezeit usw.;
-- c) der Bezug von Steuern und Gebühren;
-- d) der Einzug von Fahrzeugausweisen und -schildern und von Bewilligungen infolge Wegfalls der Zulassungserfordernisse oder Nichtbezahlung von Steuern oder Gebühren.
+###### Art. 2 \* …
 
 ###### Art. 3 \* Steueransätze
 
@@ -113,7 +106,7 @@ verordnet:
 
 ###### Art. 10 \* Rekurs
 
-<sup>1</sup> Verfügungen der Verwaltungspolizei und der Motorfahrzeugkontrolle können mit Rekurs an das Departement Sicherheit und Justiz weitergezogen werden.
+<sup>1</sup> Verfügungen des Strassenverkehrsamtes können mit Rekurs an das Departement Sicherheit und Justiz weitergezogen werden. \*
 
 ###### Art. 11 Inkrafttreten
 
@@ -132,6 +125,11 @@ Lf. Nr. / Abl. 684
 | 04.09.1995 | 01.01.1996 | Art. 3 | totalrevidiert | 568 / 1995, S. 757 |
 | 15.09.1997 | 01.01.1998 | Art. 3 | totalrevidiert | 649 / 1997, S. 737 |
 | 15.09.1997 | 01.01.1998 | Art. 4 | totalrevidiert | 649 / 1997, S. 737 |
+| 26.11.2012 | 01.12.2012 | Art. 1 | Titel geändert | 1249 / 2012, S. 1438 |
+| 26.11.2012 | 01.12.2012 | Art. 1 Abs. 1 | geändert | 1249 / 2012, S. 1438 |
+| 26.11.2012 | 01.12.2012 | Art. 1 Abs. 2 | aufgehoben | 1249 / 2012, S. 1438 |
+| 26.11.2012 | 01.12.2012 | Art. 2 | aufgehoben | 1249 / 2012, S. 1438 |
+| 26.11.2012 | 01.12.2012 | Art. 10 Abs. 1 | geändert | 1249 / 2012, S. 1438 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -139,11 +137,16 @@ Lf. Nr. / Abl. 684
 |---|---|---|---|---|
 | Erlass | 14.11.1983 | 01.01.1984 | Erstfassung | 684 |
 | Art. 1 | 24.10.1994 | 01.01.1995 | totalrevidiert | 529 / 1994, S. 887 |
+| Art. 1 | 26.11.2012 | 01.12.2012 | Titel geändert | 1249 / 2012, S. 1438 |
+| Art. 1 Abs. 1 | 26.11.2012 | 01.12.2012 | geändert | 1249 / 2012, S. 1438 |
+| Art. 1 Abs. 2 | 26.11.2012 | 01.12.2012 | aufgehoben | 1249 / 2012, S. 1438 |
+| Art. 2 | 26.11.2012 | 01.12.2012 | aufgehoben | 1249 / 2012, S. 1438 |
 | Art. 3 | 15.06.1992 | 01.01.1993 | totalrevidiert | 402 / 1992, S. 561 |
 | Art. 3 | 04.09.1995 | 01.01.1996 | totalrevidiert | 568 / 1995, S. 757 |
 | Art. 3 | 15.09.1997 | 01.01.1998 | totalrevidiert | 649 / 1997, S. 737 |
 | Art. 4 | 15.09.1997 | 01.01.1998 | totalrevidiert | 649 / 1997, S. 737 |
 | Art. 10 | 24.10.1994 | 01.01.1995 | totalrevidiert | 529 / 1994, S. 887 |
+| Art. 10 Abs. 1 | 26.11.2012 | 01.12.2012 | geändert | 1249 / 2012, S. 1438 |
 
 [^1]: EG SVG (bGS 761.11)
 [^2]: SVG (SR 741.01)
