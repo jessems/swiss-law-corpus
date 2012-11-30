@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.800"
 title: "Gesetz über die Suchthilfe im Kanton Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45668/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/45670/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8524"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ toxicomanas e promover lur resocialisaziun;
 1) M dals 19 da mars 1996, 242; PCG 1996/97, 208 (emprima lectura) e PCG
 
 1996/97, 520 (segunda lectura)
-1-1-2007
+1-12-2012
 
 1
 
@@ -119,7 +119,7 @@ a) cussegliar e sustegnair las vischnancas;
 b) coordinar las activitads da las vischnancas;
 c) la cussegliaziun d'educaziun.
 
-1-1-2007
+1-12-2012
 
 Lescha d'agid per toxicomans
 
@@ -173,7 +173,7 @@ purschida.
 1) versiun tenor l'art. 11 da la lescha davart la promoziun da la tgira d'uffants
 
 cumplementara a la famiglia en il chantun Grischun, DG 548.300
-1-1-2007
+1-12-2012
 
 3
 
@@ -247,21 +247,26 @@ controlladas d'in organ da controlla independent.
 La permissiun vegn retratga, sche las premissas n'èn betg pli
 accumplidas cumplainamain.
 
-1-1-2007
+1-12-2012
 
 Lescha d'agid per toxicomans
 
 6.
 
-500.800
-
 Procedura ed execuziun
 
-Art. 19
+Art.
+
+19
+
 1
-Contribuziuns vegnan pajadas mo en il rom dals credits annuals mess a Princips per
+
+500.800
+
+1)Contribuziuns vegnan pajadas mo en il rom dals credits annuals ch'èn Princips per
+
 conceder
-disposiziun en il preventiv dal chantun.
+vegnids deliberads en il budget dal chantun.
 contribuziuns
 2
 La regenza fixescha ils custs ed ils retgavs imputabels e, sche necessari,
@@ -275,6 +280,7 @@ indrizs en il chantun premetta l'approvaziun precedenta dals preventivs
 respectivs tras il chantun.
 5
 La regenza po dar incaricas da prestaziun a quests indrizs.
+
 Art. 20
 1
 Contribuziuns retratgas senza dretg u utilisadas per in auter intent u betg Restituziun
@@ -295,7 +301,7 @@ Per conceder las contribuziuns valan ils alineas 1–3 e 5 da l'artitgel 19
 confurm al senn.
 Art.
 
-22 1)
+22 2)
 
 7.
 
@@ -307,10 +313,13 @@ La regenza relascha las disposiziuns executivas necessarias.
 Disposiziuns
 executivas
 
-1) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
+1) versiun
 
+tenor l'agiunta da la lescha da finanzas dal chantun Grischun,
+DG 710.100; entrà en vigur il 1. da december 2012
+2) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
 CUL 2006, FUC 3317; entrà en vigur il 1. da schaner 2007
-1-1-2007
+1-12-2012
 
 5
 
@@ -355,4 +364,4 @@ fanadur 1997
 
 6
 
-1-1-2007
+1-12-2012
