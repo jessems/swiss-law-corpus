@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/194"
 title: "Ordinanza del 12 aprile 2000 sulle monete (OMon)"
 short: "OMon"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-194-20070101-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-194-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordinanza
 sulle monete
 (OMon)
-del 12 aprile 2000 (Stato 16 maggio 2006)
+del 12 aprile 2000 (Stato 1° dicembre 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1, 4, 5 e 6 della legge federale del 22 dicembre 19991
@@ -122,7 +122,7 @@ RS 941.10
 RS 611.010
 3
 Nuovo testo giusta l’art. 2 dell’O del 12 apr. 2006 concernente la messa fuori corso delle
-monete da un centesimo, in vigore dal 1° gen. 2007 (RS 941.103.3).
+monete da un centesimo, in vigore dal 1° gen. 2007 (RU 2006 1799).
 
 1
 
@@ -157,12 +157,9 @@ Approvvigionamento di monete
 
 monete. La Posta Svizzera e le Ferrovie federali svizzere aiutano la Banca Nazionale
 svizzera a mettere in circolazione monete circolanti e a ritirare monete circolanti,
-monete commemorative e monete d’investimento.
-2 In linea di principio, la Banca nazionale svizzera, la Posta Svizzera e le Ferrovie
-
-federali svizzere mettono in circolazione e ritirano monete al valore nominale. Per le
-monete circolanti non utilizzate dall’acquirente nel traffico dei pagamenti e di costo
-superiore al valore nominale, il DFF stabilisce un prezzo che copra le spese.
+monete commemorative e monete d’investimento. Possono demandare l’adempimento di questo obbligo a imprese che controllano direttamente.2 In linea di principio, la Banca nazionale svizzera, la Posta Svizzera e le Ferrovie federali svizzere
+mettono in circolazione e ritirano monete al valore nominale. Per le monete circolanti non utilizzate dall’acquirente nel traffico dei pagamenti e di costo superiore al
+valore nominale, il DFF stabilisce un prezzo che copra le spese.4
 3 Le casse della Posta Svizzera e delle Ferrovie federali svizzere cambiano le monete
 entro i limiti della loro liquidità di cassa.
 4 I grandi consumatori e i grandi fornitori di moneta possono essere assoggettati a
@@ -178,6 +175,18 @@ o messe fuori corso.
 2 Le monete logore sono rimborsate al loro valore nominale; per le monete deterio-
 
 rate può essere fatta una deduzione sul valore nominale.
+
+4
+
+2
+
+Nuovo testo giusta il n. 3 dell’all. all’O del 24 ott. 2012 sull’organizzazione della Posta
+Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
+
+941.101
+
+Monete. O
+
 Art. 7
 
 Monete false
@@ -185,15 +194,7 @@ Monete false
 1 La Banca nazionale svizzera, la Posta Svizzera, le Ferrovie federali svizzere e gli
 
 uffici di polizia trasmettono all’Ufficio federale di polizia le monete contraffatte,
-alterate o sospette che sono loro consegnate o presentate, e indicano il nome e l’indi-
-
-2
-
-941.101
-
-Monete – O
-
-rizzo del portatore come pure, se è il caso, tutte le circostanze utili all’inchiesta
+alterate o sospette che sono loro consegnate o presentate, e indicano il nome e l’indirizzo del portatore come pure, se è il caso, tutte le circostanze utili all’inchiesta
 (indizi di reato).
 2 L’Ufficio federale di polizia esamina se vi è indizio di reato contro le prescrizioni
 in materia di protezione delle monete. Per il rimanente, l’Ufficio federale di polizia
@@ -213,16 +214,16 @@ Diritto previgente: abrogazione
 Sono abrogati:
 a.
 
-l’ordinanza del 19 novembre 19974 sulle monete;
+l’ordinanza del 19 novembre 19975 sulle monete;
 
 b.
 
-il decreto del Consiglio federale del 1° aprile 19715 concernente la messa
+il decreto del Consiglio federale del 1° aprile 19716 concernente la messa
 fuori corso delle monete d’argento;
 
 c.
 
-l’ordinanza del 2 luglio 19806 sulla sostituzione delle monete di cinque centesimi.
+l’ordinanza del 2 luglio 19807 sulla sostituzione delle monete di cinque centesimi.
 
 Art. 9
 
@@ -230,9 +231,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2000.
 
-4
 5
 6
+7
 
 [RU 1997 2757, 1999 704 n. II 32]
 [RU 1971 366 1293]
