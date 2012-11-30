@@ -3,391 +3,250 @@ jurisdiction: "GR"
 number: "910.050"
 title: "Landwirtschaftsverordnung"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/40523/it"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/263448/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7824"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-910.050
-
-Ordinanza sull'agricoltura
-emanata dal Gran Consiglio il 28 marzo 2000 1)
-ai sensi dell'art. 15 cpv. 3 e 4 della Costituzione cantonale 2) nonché
-dell'art. 35 della legge sulla conservazione e il promovimento dell'agricoltura 3)
-
-I.
-
-Proprietà fondiaria agricola
-
-1.
-
-DIRITTO FONDIARIO RURALE
-
-Art. 1
-1
-L'Ispettorato del registro fondiario è competente per le autorizzazioni 1. Autorità
-Autorità di
-giusta la legge federale sul diritto fondiario rurale (LDFR) 4) e precisa- a)
-prima istanza
-mente:
-a) le autorizzazioni eccezionali del divieto di frazionamento;
-b) le autorizzazioni eccezionali del divieto di divisione materiale;
-c) le autorizzazioni all'acquisto di aziende agricole o di fondi agricoli;
-d) le autorizzazioni ai superamenti del limite dell'aggravio.
-2
-L'Ispettorato del registro fondiario dispone le menzioni nel registro
-fondiario in virtù dell'articolo 86 LDFR.
-3
-Il Governo può disciplinare diversamente le competenze.
-Art. 2
-Il Dipartimento di giustizia, polizia e sanità è l'autorità di vigilanza. Le b) Altre autorità
-autorità di stima sono le commissioni di stima.
-Art. 3
-5)L'autorità che rilascia l'autorizzazione intraprende tutti i chiarimenti 2. Procedura
-Procedura
-necessari dopo aver ricevuto la domanda. Essa può richiedere un parere a)
-d'autorizzazione
-
-1) M del 14 dic. 1999, 413; PGC 1999/2000, 939
-2) CSC 110.100
-3) CSC 910.000
-4) RS 211.412.11
-5) Testo giusta DGC del 13 giu. 2003; M dell'11 mar. 2003 sul riesame delle
-
-strutture e delle prestazioni per il risanamento delle finanze cantonali, 3; PGC
-2003/2004, 115; entra in vigore il 1° apr. 2004
-1.1.2011
-
-1
-
-910.050
-
-Ordinanza sull'agricoltura
-dell'Ufficio per l'agricoltura, il miglioramento delle strutture e la misurazione 1).
-
-Autorità di prima
-istanza
-
-Opposizione
-
-Art.
-
-4 2)
-
-2.
-
-AFFITTO AGRICOLO
-
-Art. 5
-1
-L'Ufficio di agricoltura 3) è competente per rilasciare autorizzazioni
-giusta la legge federale sull'affitto agricolo 4) precisamente per:
-a) l'autorizzazione alla pattuizione di una durata più breve dell'affitto;
-b) l'autorizzazione alla pattuizione della protrazione di più breve durata
-dell'affitto;
-c) l'autorizzazione all'affitto parcella per parcella;
-d) l'autorizzazione al fitto per le aziende agricole.
-2
-Esso è competente per il rilascio di decisioni di accertamento ai sensi
-dell'articolo 49 della legge federale sull'affitto agricolo.
-Art. 6
-Possono presentare opposizione all'Ufficio di agricoltura 5) contro l'affitto
-l'affitto complementare di un'azienda agricola o di un fondo, contro il fitto
-pattuito per singoli fondi, come pure contro le indennità di estivazione su
-alpi:
-a) la sovrastanza di quel comune, nel quale si trovano l'azienda agricola,
-il fondo o parti di esso;
-b) l'Ufficio cantonale controllo dei prezzi;
-c) in caso di affitto complementare anche le persone che hanno un interesse tutelabile.
-2
-Il termine d'opposizione è di 3 mesi.
-1
-
-1) Ora Ufficio per l'agricoltura e la geoinformazione
-2) Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze
-
-del Gran Consiglio in relazione all'emanazione della legge sulla giustizia
-amministrativa; AGS 2006, FUC 2006_5023; entrata in vigore il 1° gen. 2007
-3) Ora Ufficio per l'agricoltura e la geoinformazione
-4) RS 221.213.2
-5) Ora Ufficio per l'agricoltura e la geoinformazione
-
-2
-
-1.1.2011
-
 Ordinanza sull'agricoltura
 
-910.050
-
-Art. 7 1)
-Per le controversie di diritto civile sull'affitto fanno stato le norme del co- Competenze
-civili
-dice di procedura civile 2).
-
-II.
-
-Formazione e consulenza in campo agricolo
-
-1.
-
-FORMAZIONE PROFESSIONALE AGRICOLA
-
-Art. 8
-1
-La Scuola agraria del Plantahof, quale centro di formazione e di consu- Offerta di
-lenza agraria del Cantone, conduce la formazione in campo agricolo a formazione
-norma della legislazione federale. Il centro agricolo di formazione e di
-consulenza gestisce un internato.
-2
-In complemento alla Confederazione essa promuove la formazione e il
-perfezionamento professionale in campo agricolo e può eseguire rispettivi
-corsi.
-3
-L'azienda agricola è al servizio della formazione professionale agricola.
-Art. 9
-1
-L'insegnamento nella scuola professionale e nella Scuola agraria del Spese
-Plantahof è gratuito.
-2
-Il Governo emana le prescrizioni necessarie per l'addebito delle ulteriori
-spese, quali il vitto, l'alloggio, i supporti didattici e l'insegnamento per gli
-altri tipi di scuola e corsi.
-Art. 10
-Il Governo esercita la vigilanza sulla Scuola agraria del Plantahof. Esso Vigilanza
-emana i regolamenti necessari.
-Art. 11
-Il Cantone può sostenere la formazione in professioni agricole speciali Istituti di
-presso istituti di formazione extracantonali. Il Governo ne disciplina i formazione
-extracantonali
-particolari.
-
-1) Testo giusta ordinanza sull'abrogazione e l'adeguamento di ordinanze del Gran
-
-Consiglio in relazione all'entrata in vigore del Codice di procedura civile e della
-legge cantonale d'applicazione articolo 2 numero 3, AGS 2010, FUC 4822;
-entrato in vigore il 1° gennaio 2011
-2) RS 272
-1.1.2011
-
-3
-
-910.050
-
-Ordinanza sull'agricoltura
-
-2.
-Principio
-
-Compiti
-
-Art. 12
-Il Servizio di consulenza è a disposizione di tutte le aziende agricole. Esso
-organizza manifestazioni di perfezionamento nelle regioni di consulenza e
-consiglia contadini e contadine nelle questioni di economia aziendale, tecnica di produzione, ecologiche e dell'economia domestica rurale.
-Art. 13
-Il Servizio di consulenza coordina la sua attività con le scuole e organizzazioni agricole. Esso disciplina l'intervento dei singoli consulenti e dei consulenti specializzati.
-
-3.
-Commissione
-
-Esperimenti
-
-Tasse
-
-Gestione di
-terreni incolti,
-obbligo di
-tolleranza
-
-4
-
-SERVIZIO DI CONSULENZA AGRICOLA
-
-DISPOSIZIONI COMUNI
-
-Art. 14
-1
-Il Governo nomina una Commissione per la formazione e la consulenza
-che comprende da cinque a sette membri e designa la presidenza. La durata del mandato è limitata a quattro anni. Il mandato dei membri della
-Commissione comprende al massimo 12 anni.
-2
-La Commissione consiglia il Dipartimento nelle questioni relative alla
-scuola, all'azienda e alla consulenza.
-Art. 15
-Il Governo può concedere sussidi all'esecuzione di esperimenti pratici.
-Art. 16
-Per corsi, giornate informative, lunghe consulenze nonché perizie può
-essere pretesa una tassa appropriata. Il Governo è autorizzato a emanare
-una relativa tariffa.
-
-III.
-
-Disposizioni economiche
-
-1.
-
-GESTIONE E CONTRIBUTI
-
-Art. 17
-1
-La sovrastanza del comune sul cui territorio si situa il terreno incolto, decide in merito ai presupposti che motivano l'obbligo di tolleranza giusta la
-legge federale sull'agricoltura. Essa stabilisce contemporaneamente la data
-d'assunzione della gestione.
-
-1.1.2011
-
-Ordinanza sull'agricoltura
-
-910.050
-
-2 1)
-
-Le decisioni della sovrastanza comunale possono essere impugnate
-presso l'Ufficio di agricoltura 2) entro 30 giorni.
-Art. 18
-1
-Il Cantone sostiene nei limiti del preventivo le misure della Confedera- Indennizzo per i
-ricchi di
-zione per lo sfruttamento adeguato di prati ricchi di specie e di quelli con prati
-specie
-piante rare.
-2
-Il Governo fissa le aliquote di contributo; esso può stabilire superfici minime.
-Art. 19
-Mediante il versamento di contributi, il Governo sostiene metodi di Contributi cantosfruttamento orientati sul mercato, conformi alle esigenze degli animali e nali individuali
-rispettosi dell'ambiente, che tengono conto dello sfruttamento sostenibile
-ai sensi dell'articolo 11 della legge sull'agricoltura.
-2
-A tale scopo possono essere concessi in modo particolare contributi iniziali e di motivazione come segue:
-1. In base all'articolo 11 lettera a) della legge:
-a) alla riduzione delle spese di produzione;
-b) alla realizzazione di nuovi rami di produzione e aziendali;
-c) alla realizzazione di metodi alternativi di sfruttamento e produzione
-d) alla lavorazione e commercializzazione di prodotti agricoli;
-e) per informazioni e pubblicità.
-2. In base all'articolo 11 lettera b) della legge:
-a) all'assunzione di attività lucrativa accessoria nel campo dell'agricoltura;
-b) ai provvedimenti volti a promuovere un ceto rurale orientato al
-futuro.
-3. In base all'articolo 11 lettera c) della legge:
-a) alla conservazione delle razze di animali da reddito e piante
-grigionesi;
-b) per conservare le basi vitali, i paesaggi colturali e altre particolarità agricole.
-2
-I contributi vengono di regola versati per dieci anni al massimo.
-3
-Il Governo disciplina i particolari.
-1
-
-1) Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del
-
-Gran Consiglio in relazione all'emanazione della legge sulla giustizia
-amministrativa; AGS 2006, FUC 2006_5023; entrato in vigore il 1° gen. 2007
-2) Ora Ufficio per l'agricoltura e la geoinformazione
-1.1.2011
-
-5
-
-910.050
+del 28 marzo 2000 (stato 1 dicembre 2012)
 
-Ordinanza sull'agricoltura
+emanata dal Gran Consiglio il 28 marzo 2000[^1]
 
-2.
-Competenza
+ai sensi dell'art. 15 cpv. 3 e 4 della Costituzione cantonale[^2] nonché dell'art. 35 della legge sulla conservazione e il promovimento dell'agricoltura[^3]
 
-Art. 20
-1
-L'esecuzione degli aiuti aziendali e dei crediti d'investimento incombe
-alla Cooperativa grigionese di credito agrario.
-2
-Il Governo disciplina i particolari.
+# 1. Proprietà fondiaria agricola
 
-3.
-Competenza
+## 1.1. DIRITTO FONDIARIO RURALE
 
-Ufficio di
-agricoltura
+###### Art. 1 1. Autorità a) Autorità di prima istanza
 
-Collaborazione
-dei comuni
+<sup>1</sup> L'Ufficio del registro fondiario e del registro di commercio è competente per le autorizzazioni giusta la legge federale sul diritto fondiario rurale (LDFR)[^4] e precisamente:
 
-PROTEZIONE DELLE ACQUE NELL'AGRICOLTURA
+- a) le autorizzazioni eccezionali del divieto di frazionamento;
+- b) le autorizzazioni eccezionali del divieto di divisione materiale;
+- c) le autorizzazioni all'acquisto di aziende agricole o di fondi agricoli;
+- d) le autorizzazioni ai superamenti del limite dell'aggravio.
 
-Art. 22
-L'Ufficio di agricoltura 2) è incaricato dell'esecuzione delle prescrizioni di
-protezione delle acque basate sul diritto federale e relative all'agricoltura.
-Il Governo disciplina i particolari.
+<sup>2</sup> L'Ufficio del registro fondiario e del registro di commercio dispone le menzioni nel registro fondiario in virtù dell'articolo 86 LDFR.
 
-IV.
-Servizi
-specializzati
+<sup>3</sup> Il Governo può disciplinare diversamente le competenze.
 
-ASSEGNI FAMILIARI
+###### Art. 2 b) Altre autorità
 
-Art. 21
-La Cassa di compensazione del Cantone dei Grigioni è incaricata
-dell'esecuzione della legge federale sugli assegni familiari nell'agricoltura. 1)
+<sup>1</sup> Il Dipartimento di giustizia, sicurezza e sanità è l'autorità di vigilanza. Le autorità di stima sono le commissioni di stima.
 
-4.
-Esecuzione
+###### Art. 3 2. Procedura a) Procedura d'autorizzazione
 
-CREDITI D'INVESTIMENTO E AIUTI AZIENDALI
+<sup>1</sup> L'autorità che rilascia l'autorizzazione intraprende tutti i chiarimenti necessari dopo aver ricevuto la domanda. Essa può richiedere un parere dell'Ufficio per l'agricoltura, il miglioramento delle strutture e la misurazione[^5]. \*
 
-Disposizioni varie
+###### Art. 4 \*…
 
-Art. 23
-Il Governo è autorizzato, in esecuzione della legislazione, a designare i
-necessari servizi specializzati.
-Art. 24
-L'Ufficio di agricoltura 3) deve svolgere tutti i compiti per i quali in virtù
-del diritto federale o cantonale non è competente alcun'altra istanza. Esso
-deve segnatamente versare i contributi federali nei limiti dei presupposti
-del diritto federale e adempiere tutti gli obblighi collegati con essi.
-Art. 25
-1
-I comuni rilevano i dati agricoli d'esercizio necessari per l'esecuzione
-delle disposizioni federali.
+## 1.2. AFFITTO AGRICOLO
 
-1) RS 836.1
-2) Ora Ufficio per l'agricoltura e la geoinformazione
-3) Ora Ufficio per l'agricoltura e la geoinformazione
+###### Art. 5 Autorità di prima istanza
 
-6
+<sup>1</sup> L'Ufficio di agricoltura[^6] è competente per rilasciare autorizzazioni giusta la legge federale sull'affitto agricolo[^7] precisamente per:
 
-1.1.2011
+- a) l'autorizzazione alla pattuizione di una durata più breve dell'affitto;
+- b) l'autorizzazione alla pattuizione della protrazione di più breve durata dell'affitto;
+- c) l'autorizzazione all'affitto parcella per parcella;
+- d) l'autorizzazione al fitto per le aziende agricole.
 
-Ordinanza sull'agricoltura
+<sup>2</sup> Esso è competente per il rilascio di decisioni di accertamento ai sensi dell'articolo 49 della legge federale sull'affitto agricolo.
 
-2
+###### Art. 6 Opposizione
 
-910.050
+<sup>1</sup> Possono presentare opposizione all'Ufficio di agricoltura[^8] contro l'affitto complementare di un'azienda agricola o di un fondo, contro il fitto pattuito per singoli fondi, come pure contro le indennità di estivazione su alpi:
 
-L'Ufficio di agricoltura 1) emana le direttive necessarie in merito.
+- a) la sovrastanza di quel comune, nel quale si trovano l'azienda agricola, il fondo o parti di esso;
+- b) l'Ufficio cantonale controllo dei prezzi[^9];
+- c) in caso di affitto complementare anche le persone che hanno un interesse tutelabile.
 
-Art. 26
-I costi per il controllo di conformità previsti dalla legislazione federale Costi del
-controllo di
-possono essere addebitati interamente o in parte agli agricoltori.
-conformità
+<sup>2</sup> Il termine d'opposizione è di 3 mesi.
 
-V.
+###### Art. 7 \* Competenze civili
 
-Disposizioni finali
+<sup>1</sup> Per le controversie di diritto civile sull'affitto fanno stato le norme del codice di procedura civile[^10].
 
-Art. 27
-L'ordinanza sull'agricoltura del 26 maggio 1994 è abrogata al momento Abrogazione del
-diritto finora
-dell'entrata in vigore della presente ordinanza.
-vigente
-Art. 28
-La presente ordinanza entra in vigore con la revisione parziale della legge Entrata in vigore
-sulla conservazione e il promovimento dell'agricoltura 2).
+# 2. Formazione e consulenza in campo agricolo
 
-1) Ora Ufficio per l'agricoltura e la geoinformazione
-2) 1o gen. 2001
+## 2.1. FORMAZIONE PROFESSIONALE AGRICOLA
 
-1.1.2011
+###### Art. 8 Offerta di formazione
 
-7
+<sup>1</sup> La Scuola agraria del Plantahof, quale centro di formazione e di consulenza agraria del Cantone, conduce la formazione in campo agricolo a norma della legislazione federale. Il centro agricolo di formazione e di consulenza gestisce un internato.
+
+<sup>2</sup> In complemento alla Confederazione essa promuove la formazione e il perfezionamento professionale in campo agricolo e può eseguire rispettivi corsi.
+
+<sup>3</sup> L'azienda agricola è al servizio della formazione professionale agricola.
+
+###### Art. 9 Spese
+
+<sup>1</sup> L'insegnamento nella scuola professionale e nella Scuola agraria del Plantahof è gratuito.
+
+<sup>2</sup> Il Governo emana le prescrizioni necessarie per l'addebito delle ulteriori spese, quali il vitto, l'alloggio, i supporti didattici e l'insegnamento per gli altri tipi di scuola e corsi.
+
+###### Art. 10 Vigilanza
+
+<sup>1</sup> Il Governo esercita la vigilanza sulla Scuola agraria del Plantahof. Esso emana i regolamenti necessari.
+
+###### Art. 11 Istituti di formazione extracantonali
+
+<sup>1</sup> Il Cantone può sostenere la formazione in professioni agricole speciali presso istituti di formazione extracantonali. Il Governo ne disciplina i particolari.
+
+## 2.2. SERVIZIO DI CONSULENZA AGRICOLA
+
+###### Art. 12 Principio
+
+<sup>1</sup> Il Servizio di consulenza è a disposizione di tutte le aziende agricole. Esso organizza manifestazioni di perfezionamento nelle regioni di consulenza e consiglia contadini e contadine nelle questioni di economia aziendale, tecnica di produzione, ecologiche e dell'economia domestica rurale.
+
+###### Art. 13 Compiti
+
+<sup>1</sup> Il Servizio di consulenza coordina la sua attività con le scuole e organizzazioni agricole. Esso disciplina l'intervento dei singoli consulenti e dei consulenti specializzati.
+
+## 2.3. DISPOSIZIONI COMUNI
+
+###### Art. 14 Commissione
+
+<sup>1</sup> Il Governo nomina una Commissione per la formazione e la consulenza che comprende da cinque a sette membri e designa la presidenza. La durata del mandato è limitata a quattro anni. Il mandato dei membri della Commissione comprende al massimo 12 anni.
+
+<sup>2</sup> La Commissione consiglia il Dipartimento nelle questioni relative alla scuola, all'azienda e alla consulenza.
+
+###### Art. 15 Esperimenti
+
+<sup>1</sup> Il Governo può concedere sussidi all'esecuzione di esperimenti pratici.
+
+###### Art. 16 Tasse
+
+<sup>1</sup> Per corsi, giornate informative, lunghe consulenze nonché perizie può essere pretesa una tassa appropriata. Il Governo è autorizzato a emanare una relativa tariffa.
+
+# 3. Disposizioni economiche
+
+## 3.1. GESTIONE E CONTRIBUTI
+
+###### Art. 17 Gestione di terreni incolti, obbligo di tolleranza
+
+<sup>1</sup> La sovrastanza del comune sul cui territorio si situa il terreno incolto, decide in merito ai presupposti che motivano l'obbligo di tolleranza giusta la legge federale sull'agricoltura. Essa stabilisce contemporaneamente la data d'assunzione della gestione.
+
+<sup>2</sup> Le decisioni della sovrastanza comunale possono essere impugnate presso l'Ufficio di agricoltura[^11] entro 30 giorni. \*
+
+###### Art. 18 Indennizzo per i prati ricchi di specie
+
+<sup>1</sup> Il Cantone sostiene nei limiti del preventivo le misure della Confederazione per lo sfruttamento adeguato di prati ricchi di specie e di quelli con piante rare. \*
+
+<sup>2</sup> Il Governo fissa le aliquote di contributo; esso può stabilire superfici minime.
+
+###### Art. 19 Contributi cantonali individuali
+
+<sup>1</sup> Mediante il versamento di contributi, il Governo sostiene metodi di sfruttamento orientati sul mercato, conformi alle esigenze degli animali e rispettosi dell'ambiente, che tengono conto dello sfruttamento sostenibile ai sensi dell'articolo 11 della legge sull'agricoltura.
+
+<sup>2</sup> A tale scopo possono essere concessi in modo particolare contributi iniziali e di motivazione come segue:
+
+- 1. In base all'articolo 11 lettera a) della legge:
+  - a) alla riduzione delle spese di produzione;
+  - b) alla realizzazione di nuovi rami di produzione e aziendali;
+  - c) alla realizzazione di metodi alternativi di sfruttamento e produzione
+  - d) alla lavorazione e commercializzazione di prodotti agricoli;
+  - e) per informazioni e pubblicità.
+- 2. In base all'articolo 11 lettera b) della legge:
+  - a) all'assunzione di attività lucrativa accessoria nel campo dell'agricoltura;
+  - b) ai provvedimenti volti a promuovere un ceto rurale orientato al futuro.
+- 3. In base all'articolo 11 lettera c) della legge:
+  - a) alla conservazione delle razze di animali da reddito e piante grigionesi;
+  - b) per conservare le basi vitali, i paesaggi colturali e altre particolarità agricole.
+
+<sup>3</sup> I contributi vengono di regola versati per dieci anni al massimo.
+
+<sup>4</sup> Il Governo disciplina i particolari.
+
+## 3.2. CREDITI D'INVESTIMENTO E AIUTI AZIENDALI
+
+###### Art. 20 Competenza
+
+<sup>1</sup> L'esecuzione degli aiuti aziendali e dei crediti d'investimento incombe alla Cooperativa grigionese di credito agrario.
+
+<sup>2</sup> Il Governo disciplina i particolari.
+
+## 3.3. ASSEGNI FAMILIARI
+
+###### Art. 21 Competenza
+
+<sup>1</sup> La Cassa di compensazione del Cantone dei Grigioni è incaricata dell'esecuzione della legge federale sugli assegni familiari nell'agricoltura.[^12]
+
+## 3.4. PROTEZIONE DELLE ACQUE NELL'AGRICOLTURA
+
+###### Art. 22 Esecuzione
+
+<sup>1</sup> L'Ufficio di agricoltura[^13] è incaricato dell'esecuzione delle prescrizioni di protezione delle acque basate sul diritto federale e relative all'agricoltura. Il Governo disciplina i particolari.
+
+# 4. Disposizioni varie
+
+###### Art. 23 Servizi specializzati
+
+<sup>1</sup> Il Governo è autorizzato, in esecuzione della legislazione, a designare i necessari servizi specializzati.
+
+###### Art. 24 Ufficio di agricoltura
+
+<sup>1</sup> L'Ufficio di agricoltura[^14] deve svolgere tutti i compiti per i quali in virtù del diritto federale o cantonale non è competente alcun'altra istanza. Esso deve segnatamente versare i contributi federali nei limiti dei presupposti del diritto federale e adempiere tutti gli obblighi collegati con essi.
+
+###### Art. 25 Collaborazione dei comuni
+
+<sup>1</sup> I comuni rilevano i dati agricoli d'esercizio necessari per l'esecuzione delle disposizioni federali.
+
+<sup>2</sup> L'Ufficio di agricoltura[^15] emana le direttive necessarie in merito.
+
+###### Art. 26 Costi del controllo di conformità
+
+<sup>1</sup> I costi per il controllo di conformità previsti dalla legislazione federale possono essere addebitati interamente o in parte agli agricoltori.
+
+# 5. Disposizioni finali
+
+###### Art. 27 Abrogazione del diritto finora vigente
+
+<sup>1</sup> L'ordinanza sull'agricoltura del 26 maggio 1994 è abrogata al momento dell'entrata in vigore della presente ordinanza.
+
+###### Art. 28 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore con la revisione parziale della legge sulla conservazione e il promovimento dell'agricoltura[^16].
+
+Tabella modifiche - Secondo decisione
+
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 28.03.2000 | 01.01.2001 | atto normativo | prima versione | - |
+| 13.06.2003 | 01.04.2004 | Art. 3 cpv. 1 | modifica | - |
+| 31.08.2006 | 01.01.2007 | Art. 4 | abrogazione | 2006, 2006 |
+| 31.08.2006 | 01.01.2007 | Art. 17 cpv. 2 | modifica | 2006, 5023 |
+| 16.06.2010 | 01.01.2011 | Art. 7 | revisione totale | 2010, 4822 |
+| 25.09.2012 | 01.12.2012 | Art. 18 cpv. 1 | modifica | - |
+
+Tabella modifiche - Secondo articolo
+
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 28.03.2000 | 01.01.2001 | prima versione | - |
+| Art. 3 cpv. 1 | 13.06.2003 | 01.04.2004 | modifica | - |
+| Art. 4 | 31.08.2006 | 01.01.2007 | abrogazione | 2006, 2006 |
+| Art. 7 | 16.06.2010 | 01.01.2011 | revisione totale | 2010, 4822 |
+| Art. 17 cpv. 2 | 31.08.2006 | 01.01.2007 | modifica | 2006, 5023 |
+| Art. 18 cpv. 1 | 25.09.2012 | 01.12.2012 | modifica | - |
+
+[^1]: M del 14 dic. 1999, 413; PGC 1999/2000, 939
+[^2]: L'ordinanza si basa in parte sull'art. 32 cpv. 1 Cost. cant.: per il resto si applica l'art. 103 cpv. 1 e 2 Cost. cant.; CSC 110.100
+[^3]: CSC 910.000
+[^4]: RS 211.412.11
+[^5]: Ora Ufficio per l'agricoltura e la geoinformazione
+[^6]: Ora Ufficio per l'agricoltura e la geoinformazione
+[^7]: RS 221.213.2
+[^8]: Ora Ufficio per l'agricoltura e la geoinformazione
+[^9]: Ufficio del registro fondiario e del registro di commercio
+[^10]: RS 272
+[^11]: Ora Ufficio per l'agricoltura e la geoinformazione
+[^12]: RS 836.1
+[^13]: Ora Ufficio per l'agricoltura e la geoinformazione
+[^14]: Ora Ufficio per l'agricoltura e la geoinformazione
+[^15]: Ora Ufficio per l'agricoltura e la geoinformazione
+[^16]: 1° gen. 2001
