@@ -4,15 +4,15 @@ sr: "813.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/495"
 title: "Ordinanza del DFI del 28 giugno 2005 concernente la persona di contatto per prodotti chimici"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/495/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-495-20110701-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/495/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-495-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 813.113.11
 Ordinanza del DFI
 concernente la persona di contatto per prodotti chimici
-del 28 giugno 2005 (Stato 1° luglio 2011)
+del 28 giugno 2005 (Stato 1° dicembre 2012)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 74 capoversi 2 e 3 dell’ordinanza del 18 maggio 20051
@@ -78,24 +78,22 @@ d.
 sezione 2 dell’ordinanza del 10 novembre 20046 relativa alla Convenzione
 PIC.
 
-4 Se l’azienda o l’istituto di formazione deve adempire obblighi particolari per la
+4 La persona di contatto deve poter indicare le persone che nell’azienda o nell’istituto
 
-fornitura di sostanze e preparati pericolosi, la persona di contatto deve poter indicare
-le persone che nell’azienda o nell’istituto di formazione:
+di formazione dispongono delle conoscenze specifiche secondo l’articolo 81 capoverso 1 OPChim, se l’azienda o l’istituto di formazione fornisce sostanze o preparati
+pericolosi:
 a.
 
-dispongono della competenza specifica per la fornitura secondo l’articolo 81
-OPChim;
+del gruppo 1 o 2 di cui all’allegato 6 OPChim;
 
 b.
 
-sono responsabili delle registrazioni secondo l’articolo 80 capoverso 3
-OPChim.
+destinati all’autodifesa.7
 
 5 Se delle persone all’interno dell’azienda o dell’istituto di formazione esercitano
 
 attività con sostanze o preparati che richiedono un’autorizzazione speciale per il loro
-impiego secondo l’articolo 7 capoversi 1 e 2 dell’ordinanza del 18 maggio 20057 sulla
+impiego secondo l’articolo 7 capoversi 1 e 2 dell’ordinanza del 18 maggio 20058 sulla
 riduzione dei rischi inerenti ai prodotti chimici (ORRPChim), la persona di contatto
 deve potere indicare le persone che dispongono delle pertinenti autorizzazioni speciali.
 Art. 3
@@ -110,6 +108,9 @@ autorità esecutive cantonali le persone di contatto se:
 5
 6
 7
+8
+9
+10
 
 2
 
@@ -120,16 +121,14 @@ OPChim;
 
 b.
 
-forniscono a terzi a titolo commerciale sostanze o preparati caratterizzati
-come segue:
-1. molto velenosi,
-2. tossico con le frasi R 45, R 46, R 49, R 60 o R 61, o
-3. esplosivo;
+...9
 
-c.
+c.10
 
-forniscono a terzi a titolo commerciale e inoltre devono avere a disposizione
-collaboratori aventi la competenza specifica ai sensi dell’articolo 81 capoverso 1 OPChim;
+forniscono a terzi a titolo commerciale sostanze o preparati del gruppo 1 o 2 di
+cui all’allegato 6 OPChim oppure sostanze o preparati destinati all’autodifesa
+e inoltre devono avere a disposizione collaboratori in possesso di conoscenze
+specifiche ai sensi dell’articolo 81 capoverso 1 OPChim;
 
 d.
 
@@ -138,11 +137,17 @@ utilizzano a titolo professionale o commerciale le seguenti sostanze o preparati
 2. prodotti per la conservazione del legno per scopi preventivi o curativi
 contro parassiti in edifici abitativi (soffitte) per conto di terzi,
 
-Nuovo testo giusta l'art. 85 n. 1 dell'O del 12 mag. 2010 sui prodotti fitosanitari, in vigore
+Nuovo testo giusta l’art. 85 n. 1 dell’O del 12 mag. 2010 sui prodotti fitosanitari, in vigore
 dal 1° lug. 2011 (RU 2010 2331).
 RS 916.161
 RS 814.82
+Nuovo testo giusta il n. I dell’O del DFI del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6155).
 RS 814.81
+Abrogata dal n. I dell’O del DFI del 7 nov. 2012, con effetto dal 1° dic. 2012
+(RU 2012 6155).
+Nuovo testo giusta il n. I dell’O del DFI del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6155).
 
 Persona di contatto per prodotti chimici
 
@@ -152,8 +157,8 @@ Persona di contatto per prodotti chimici
 813.113.11
 
 biocidi del tipo di prodotti 14 (rodenticidi) e 18 (insetticidi, acaricidi e
-prodotti contro altri artropodi) secondo l’allegato 10 OBioc8 per conto di
-terzi, o
+prodotti contro altri artropodi) secondo l’allegato 10 OBioc11 per conto
+di terzi, o
 disinfettanti per l’acqua nelle piscine collettive.
 
 2 La
@@ -191,22 +196,19 @@ formazione è soggetto all’obbligo di comunicare.
 3 Se i fatti di cui al capoverso 2 subiscono delle modifiche, l’azienda o l’istituto di
 
 formazione deve comunicare i cambiamenti entro 30 giorni.
-Art. 5
-
-Disposizione transitoria
-
-Le aziende e gli istituti di formazione devono designare la persona di contatto entro il
-31 gennaio 2006 e comunicarla entro il 31 luglio 2006 alle autorità esecutive cantonali
-competenti.
+Art. 512
 Art. 6
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1º agosto 2005.
 
-8
+11
+12
 
 RS 813.12
+Abrogato dal n. I dell’O del DFI del 7 nov. 2012, con effetto dal 1° dic. 2012
+(RU 2012 6155).
 
 3
 
