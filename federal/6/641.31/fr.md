@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Loi fédérale du 21 mars 1969 sur l'imposition du tabac (LTab)"
 short: "LTab"
 lang: "fr"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20110601-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’imposition du tabac
 641.31
 
 (LTab)1
-du 21 mars 1969 (Etat le 1er juin 2011)
+du 21 mars 1969 (Etat le 1er décembre 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, 32 et 41bis, al. 1, let. c, al. 2 et 3, de la constitution2,3
@@ -67,12 +67,11 @@ Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er mars 1996 (RO 1996 585; FF 1995 I 85).
 7
 Expression biffée par le ch. I de la LF du 19 déc. 2008, avec effet au 1er janv. 2010
-(RO 2009 5561; FF 2008 447). Il a été tenu compte de cette modification dans tout le
-présent texte.
+(RO 2009 5561; FF 2008 447). Il a été tenu compte de cette mod. dans tout le texte.
 8
 [RO 1969 1286, 1974 1021 art. 4 al. 1, 1987 2321, 1993 331 ch. I 5, 1996 590, 1997 376,
 2003 2465, 2007 1469 annexe 4 ch. 25, 2008 3159. RO 2009 5577 art. 43]. Voir
-actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
+actuellement l’O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
 
 1
 
@@ -353,7 +352,7 @@ Conseil fédéral peut:
 
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
-Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
+Voir actuellement l’O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
 Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
 (RO 1996 585; FF 1995 I 85).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
@@ -410,6 +409,14 @@ importateurs
 et marchands de
 matières brutes
 
+29
+30
+31
+32
+33
+
+6
+
 1 La Direction générale des douanes tient un registre:
 
 a.
@@ -425,23 +432,13 @@ c.
 des importateurs et des marchands de matières brutes, suisses
 ou importées.
 
-2 Est tenu de se faire inscrire dans le registre correspondant: celui qui,
-
-en Suisse, fabrique industriellement ou importe pour la revente des
-29
-30
-31
-32
-33
-
-6
-
 RO 2003 2460
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er mars 1996 (RO 1996 585; FF 1995 I 85).
-Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1996 585; FF 1995 I 85).
+Abrogé par le ch. I de la LF du 24 mars 1995, avec effet au 1er mars 1996 (RO 1996 585;
+FF 1995 I 85).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
 
@@ -449,6 +446,9 @@ Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1
 
 Imposition du tabac. LF
 
+2 Est tenu de se faire inscrire dans le registre correspondant: celui qui,
+
+en Suisse, fabrique industriellement ou importe pour la revente des
 tabacs manufacturés; celui qui importe des matières brutes ou qui
 exerce en Suisse le commerce de matières brutes suisses ou importées.
 3 L’inscription a lieu aux conditions suivantes:
@@ -507,12 +507,10 @@ l’imposition du tabac36.
 
 34
 35
-36
 
-Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
+Voir actuellement l’O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
 Expression biffée par le ch. I de la LF du 19 déc. 2008, avec effet au 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
-Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
 
 7
 
@@ -554,6 +552,12 @@ Art. 16
 4. Prescriptions
 de commerce
 
+36
+37
+38
+
+8
+
 1 Les
 
 tabacs manufacturés prêts à la consommation, fabriqués en
@@ -576,14 +580,7 @@ en outre, pour le tabac coupé, le tabac en rouleaux, le tabac à
 mâcher, le tabac à priser et les rognures de cigares: le poids du
 contenu.38
 
-1bis Les indications mentionnées à l’al. 1, let. a et b, ne sont pas exigées
-
-sur les emballages pour la vente au détail de tabacs manufacturés
-37
-38
-
-8
-
+Voir actuellement l’O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
@@ -593,6 +590,9 @@ Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1
 
 Imposition du tabac. LF
 
+1bis Les indications mentionnées à l’al. 1, let. a et b, ne sont pas exigées
+
+sur les emballages pour la vente au détail de tabacs manufacturés
 destinés à l’exportation sous surveillance douanière ou au placement
 dans un entrepôt fiscal agréé.39
 2 Seuls les emballages pour la vente au détail désignés ci-après sont
@@ -636,26 +636,22 @@ Art. 18
 
 la consommation à la sortie d’un entrepôt fiscal agréé est déterminé au
 vu de la déclaration fiscale que le fabricant ou l’exploitant de
-l’entrepôt fiscal agréé doit présenter mensuellement à la Direction
-générale des douanes.45
+
 39
 40
 41
 42
 43
 44
-45
 
 Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
 Abrogé par le ch. I de la LF du 19 déc. 2008, avec effet au 1er janv. 2010 (RO 2009 5561 ;
 FF 2008 447).
-Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
+Voir actuellement l’O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
-Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561; FF 2008 447).
+Voir actuellement l’O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
 
@@ -665,6 +661,8 @@ Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1
 
 Impôts
 
+l’entrepôt fiscal agréé doit présenter mensuellement à la Direction
+générale des douanes.45
 2 La déclaration fiscale lie celui qui l’a établie; elle constitue, sous
 
 réserve du résultat de l’examen officiel, la base pour la détermination
@@ -702,7 +700,7 @@ montant à tort.
 
 l’intérêt moratoire.
 4 Le Département fédéral des finances fixe les taux d’intérêt.
-
+45
 46
 47
 48
@@ -712,6 +710,8 @@ l’intérêt moratoire.
 
 10
 
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
 RS 631.0
 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
@@ -861,7 +861,7 @@ dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011
 RS 631.0
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
-Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
+Voir actuellement l’O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
 
 641.31
 
@@ -1084,7 +1084,7 @@ Nouvelle teneur selon le ch. I 31 de la LF du 9 oct. 1992 sur la réduction d’
 financières et d’indemnités, en vigueur depuis le 1er janv. 1993 (RO 1993 325).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
-Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
+Voir actuellement l’O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
 Introduite par le ch. I de la LF du 21 mars 2003 (RO 2003 2460; FF 2002 2553).
@@ -1223,8 +1223,8 @@ ou sort de son entreprise pour toute autre destination des tabacs
 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 RS 631.0
-Abrogé par le ch. 53 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Abrogé par le ch. 53 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv.
+2007 (RO 2006 2197 1069; FF 2001 4000).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
 Abrogé par le ch. I de la LF du 19 déc. 2008, avec effet au 1er janv. 2010
@@ -1447,7 +1447,8 @@ s’applique à toutes les infractions fiscales.
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
 RS 313.0
-Abrogé par le ch. 9 de l’annexe au DPA (RO 1974 1857; FF 1971 I 1017).
+Abrogé par le ch. 9 de l’annexe au DPA, avec effet au 1er janv. 1975 (RO 1974 1857;
+FF 1971 I 1017).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
@@ -1545,26 +1546,50 @@ et exécution
 Le Conseil fédéral fixe la date de l’entrée en vigueur. Il édicte les dispositions d’exécution nécessaires.
 Date de l’entrée en vigueur: 1er janvier 1970112
 
+Dispositions transitoires relatives à la modification du 14
+novembre 2012113
+1 Les cigarettes et les tabacs à coupe fine soumis à l’impôt en Suisse
+
+du 1er décembre 2012 jusqu’au 31 mars 2013 sont imposés comme
+suit:
+a.
+
+pour les quantités n’excédant pas celles qui sont vendues en
+Suisse et celles qui ont été importées pendant la période de
+comparaison 2011/2012, réduites de 5 %: conformément au tarif d’impôt en vigueur jusqu’au 31 mars 2013;
+
+b.
+
+pour les quantités excédentaires: conformément au nouveau
+tarif d’impôt.
+
+2 Les tabacs manufacturés, fabriqués et importés à partir du 1er décem-
+
+bre 2012 et dont le prix de vente au détail a été adapté à
+l’augmentation du tarif d’impôt du 1er avril 2013, sont imposés
+conformément au nouveau tarif d’impôt.
+
 111
 
 Abrogé par le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, avec effet au
 1er mai 2007 (RO 2007 1411; FF 2004 517).
 112 ACF du 7 août 1969
+113 RO 2012 6085
 
 22
 
-Imposition du tabac – LF
+Imposition du tabac. LF
 
 641.31
-Annexe I113
+Annexe I114
 (art. 11, al. 1)
 
 Tarif d’impôt pour les cigarettes
-L’impôt se monte à 11,494 centimes par pièce et à 25 % du prix de vente au détail,
-mais au moins à 20,244 centimes par pièce.
+L’impôt se monte à 11,832 centimes par pièce et à 25 % du prix de vente au détail,
+mais au moins à 21,210 centimes par pièce.
 Remarques
 
-113
+114
 
 1.
 
@@ -1577,8 +1602,10 @@ Le taux d’imposition global par 1000 pièces, résultant de l’élément spé
 de vente au détail, doit être arrondi aux cinq centimes supérieurs. Les fractions de centime ne comptent pas.
 
 Nouvelle teneur selon le ch. II al. 1 de la LF du 19 déc. 2008 (RO 2009 5561;
-FF 2008 447). Mise à jour selon l’art. 1 de l’O du 24 sept. 2010 modifiant le tarif d’impôt
-pour les cigarettes, en vigueur depuis le 1er oct. 2010 (RO 2010 4279).
+FF 2008 447). Mise à jour selon le ch. I de l’O du 14 nov. 2012 (Tarifs d’impôt pour les
+tabacs manufacturés et les produits de substitution), en vigueur depuis le 1er déc. 2012
+(RO 2012 6085). Voir également, ci-avant, les disp. trans. relatives à cette mod.
+Les anciens tarifs d’impôt figurent au RO 2010 4279.
 
 23
 
@@ -1586,14 +1613,14 @@ pour les cigarettes, en vigueur depuis le 1er oct. 2010 (RO 2010 4279).
 
 Impôts
 
-Annexe II114
+Annexe II115
 (art. 11, al. 1)
 
 Tarif d’impôt pour les cigares et les cigarillos
-L’impôt se monte à 0,36 centime par pièce et à 1 % du prix de vente au détail.
+L’impôt se monte à 0,56 centime par pièce et à 1 % du prix de vente au détail.
 Remarques
 
-114
+115
 
 24
 
@@ -1608,22 +1635,23 @@ d’impôt fixée en fonction du prix de vente au détail.
 Le taux d’imposition global par 1000 pièces, résultant de l’élément spécifique relatif au nombre de pièces et de l’élément proportionnel relatif au prix
 de vente au détail, doit être arrondi aux cinq centimes supérieurs. Les fractions de centime ne comptent pas.
 
-Nouvelle teneur selon le ch. II al. 1 de la LF du 19 déc. 2008, en vigueur depuis le
-1er janv. 2010 (RO 2009 5561; FF 2008 447).
+Nouvelle teneur selon le ch. II al. 1 de la LF du 19 déc. 2008 (RO 2009 5561;
+FF 2008 447). Mise à jour selon le ch. I de l’O du 14 nov. 2012 (Tarifs d’impôt pour les
+tabacs manufacturés et les produits de substitution), en vigueur depuis le 1er déc. 2012
+(RO 2012 6085). Voir également, ci-avant, les disp. trans. relatives à cette mod. Les anciens tarifs d’impôt figurent au RO 2009 5561.
+
+Imposition du tabac. LF
 
 641.31
-
-Imposition du tabac – LF
-
-Annexe III115
+Annexe III116
 (art. 11, al. 1)
 
 Tarif d’impôt pour le tabac à coupe fine
-L’impôt se monte à 30 fr. 00 par kg et à 25 % du prix de vente au détail, mais à
-50 fr. 00 au moins par kg.
+L’impôt se monte à 38 fr. 00 par kg et à 25 % du prix de vente au détail, mais à
+80 fr. 00 au moins par kg.
 Remarques
 
-115
+116
 
 1.
 
@@ -1638,8 +1666,10 @@ Le taux d’imposition global par kilogramme, résultant de l’élément spéci
 prix de vente au détail, doit être arrondi aux cinq centimes supérieurs. Les
 fractions de centime ne comptent pas.
 
-Nouvelle teneur selon le ch. II al. 1 de la LF du 19 déc. 2008, en vigueur depuis le
-1er janv. 2010 (RO 2009 5561; FF 2008 447).
+Nouvelle teneur selon le ch. II al. 1 de la LF du 19 déc. 2008 (RO 2009 5561;
+FF 2008 447). Mise à jour selon le ch. I de l’O du 14 nov. 2012 (Tarifs d’impôt pour les
+tabacs manufacturés et les produits de substitution), en vigueur depuis le 1er déc. 2012
+(RO 2012 6085). Voir également, ci-avant, les disp. trans. relatives à cette mod. Les anciens tarifs d’impôt figurent au RO 2009 5561.
 
 25
 
@@ -1647,7 +1677,7 @@ Nouvelle teneur selon le ch. II al. 1 de la LF du 19 déc. 2008, en vigueur depu
 
 Impôts
 
-Annexe IV116
+Annexe IV117
 (art. 11, al. 1)
 
 Tarif d’impôt pour le tabac à fumer autre que le tabac
@@ -1655,31 +1685,31 @@ Tarif d’impôt pour le tabac à fumer autre que le tabac
 (tabac en rouleaux, rognures de cigares et autres),
 ainsi que pour le tabac à mâcher et à priser
 L’impôt se monte:
-–
+a.
 
 pour le tabac à fumer autre que le tabac à coupe fine et les autres tabacs
 manufacturés (tabac en rouleaux, rognures de cigares et autres):
-à 10 % du prix de vente au détail;
+à 12 % du prix de vente au détail;
 
-–
+b.
 
 pour le tabac à mâcher et à priser:
-à 5 % du prix de vente au détail.
+à 6 % du prix de vente au détail.
 
-116
+117
 
 26
 
-Nouvelle teneur selon le ch. II al. 1 de la LF du 19 déc. 2008, en vigueur depuis le
-1er janv. 2010 (RO 2009 5561; FF 2008 447).
+Mise à jour selon le ch. I de l’O du 14 nov. 2012 (Tarifs d’impôt pour les tabacs manufacturés et les produits de substitution), en vigueur depuis le 1er déc. 2012
+(RO 2012 6085). Voir également, ci-avant, les disp. trans. relatives à cette mod. Les anciens tarifs d’impôt figurent au RO 2009 5561.
 
 641.31
 
-Imposition du tabac – LF
+Imposition du tabac. LF
 
-Annexe V117
+Annexe V118
 
-117
+118
 
 Abrogée par le ch. II al. 2 de la LF du 19 déc. 2008, avec effet au 1er janv. 2010
 (RO 2009 5561; FF 2008 447).
