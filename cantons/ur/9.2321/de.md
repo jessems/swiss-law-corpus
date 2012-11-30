@@ -1,250 +1,158 @@
 ---
 jurisdiction: "UR"
 number: "9.2321"
-title: "ANWALTSVERORDNUNG"
+title: "Anwaltsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/88237/de"
+version: "2012-12-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/9.2321/versions/819/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17870"
-format: "pdf"
+format: "lexwork"
 ---
 
 9.2321
-ANWALTSVERORDNUNG (AnV)
-(vom 13. Juni 20011; Stand am 1. Januar 2007)
+
+Anwaltsverordnung
+
+(AnV)
+
+Vom 13.06.2001 (Stand 01.12.2012)
 
 Der Landrat des Kantons Uri,
-gestützt auf das Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der
-Anwältinnen und Anwälte2 und auf Artikel 90 Absatz 2 der Kantonsverfassung3,
+
+gestützt auf das Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte (SR 935.61) und auf Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
 
-1. Abschnitt:
+# 1 Gegenstand
 
-Gegenstand
+###### Artikel 1
 
-Artikel 1
-1 Diese
+<sup>1</sup> Diese Verordnung regelt die Ausübung des Rechtsanwaltsberufes im Kanton Uri.
 
-Verordnung regelt die Ausübung des Rechtsanwaltsberufes im
-Kanton Uri.
-2 Sie vollzieht das Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit
-der Anwältinnen und Anwälte.
-2. Abschnitt:
+<sup>2</sup> Sie vollzieht das Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte.
 
-Recht zur berufsmässigen Parteivertretung
+# 2 Recht zur berufsmässigen Parteivertretung
 
-Artikel 2
-1 Wer im kantonalen Anwaltsregister eingetragen ist oder Freizügigkeit nach
+###### Artikel 2
 
-dem Bundesrecht geniesst, ist berechtigt, Parteien berufsmässig vor urnerischen Gerichten zu vertreten.
-2 Andere Personen sind berechtigt, Parteien vor Gericht zu vertreten, wenn
-die besondere Gesetzgebung das ausdrücklich vorsieht.
-3 Die Aufsichtsbehörde kann Personen, die in einem Anwaltspraktikumsverhältnis stehen, bewilligen, Parteien berufsmässig vor Gericht zu vertreten. Die Verantwortung bleibt beim Leiter oder bei der Leiterin des Praktikumsbetriebs. Diese Person ist in der Bewilligung ausdrücklich zu bezeichnen.
-___________
-1
-2
-3
+<sup>1</sup> Wer im kantonalen Anwaltsregister eingetragen ist oder Freizügigkeit nach dem Bundesrecht geniesst, ist berechtigt, Parteien berufsmässig vor urnerischen Gerichten zu vertreten.
 
-AB vom 22. Juni 2001
-SR 935.61
-RB 1.1101
+<sup>2</sup> Andere Personen sind berechtigt, Parteien vor Gericht zu vertreten, wenn die besondere Gesetzgebung das ausdrücklich vorsieht.
 
-1
+<sup>3</sup> Die Aufsichtsbehörde kann Personen, die in einem Anwaltspraktikumsverhältnis stehen, bewilligen, Parteien berufsmässig vor Gericht zu vertreten. Die Verantwortung bleibt beim Leiter oder bei der Leiterin des Praktikumsbetriebs. Diese Person ist in der Bewilligung ausdrücklich zu bezeichnen.
 
-9.2321
-4 Personen, die Vertretungen nach Absatz 2 und 3 übernehmen, sind den
+<sup>4</sup> Personen, die Vertretungen nach Absatz 2 und 3 übernehmen, sind den gleichen Verhaltensregeln und der gleichen Aufsicht unterworfen wie die Rechtsanwälte und Rechtsanwältinnen.
 
-gleichen Verhaltensregeln und der gleichen Aufsicht unterworfen wie die
-Rechtsanwälte und Rechtsanwältinnen.
-3. Abschnitt:
+# 3 Anwaltspatent
 
-Anwaltspatent
+###### Artikel 3 Zuständigkeit, Voraussetzung, Veröffentlichung und Berufsbezeichnung
 
-Artikel 3
+<sup>1</sup> Die Aufsichtsbehörde erteilt nach bestandener Anwaltsprüfung das Anwaltspatent. Sie veröffentlicht erteilte Anwaltspatente im Amtsblatt des Kantons Uri.
 
-Zuständigkeit, Voraussetzung, Veröffentlichung
-und Berufsbezeichnung
+<sup>2</sup> Die Berufsbezeichnung, zu der das Anwaltspatent berechtigt, ist «Rechtsanwalt» oder «Rechtsanwältin».
 
-1 Die
+###### Artikel 4 Anwaltsprüfung: Kommission
 
-Aufsichtsbehörde erteilt nach bestandener Anwaltsprüfung das Anwaltspatent. Sie veröffentlicht erteilte Anwaltspatente im Amtsblatt des Kantons Uri.
-2 Die Berufsbezeichnung, zu der das Anwaltspatent berechtigt, ist «Rechtsanwalt» oder «Rechtsanwältin».
-Artikel 4
+<sup>1</sup> Die Anwaltsprüfungskommission nimmt die Anwaltsprüfung ab. Gestützt darauf beantragt sie der Aufsichtsbehörde, das Anwaltspatent zu erteilen oder zu verweigern.
 
-Anwaltsprüfung
-a) Kommission
+<sup>2</sup> Die Kommission besteht aus dem Präsidium und vier Mitgliedern sowie aus zwei bis drei Ersatzmitgliedern. Der Kommission sollen mindestens zwei Personen angehören, die im Kanton Uri als Rechtsanwalt oder Rechtsanwältin tätig sind. \*
 
-1 Die
+<sup>3</sup> Die Aufsichtsbehörde wählt die Kommission auf eine Amtsdauer von vier Jahren. Sie stellt das Kommissionssekretariat zur Verfügung.
 
-Anwaltsprüfungskommission nimmt die Anwaltsprüfung ab. Gestützt
-darauf beantragt sie der Aufsichtsbehörde, das Anwaltspatent zu erteilen
-oder zu verweigern.
-2 Die Kommission besteht aus dem Präsidium und vier Mitgliedern sowie
-aus zwei bis drei Ersatzmitgliedern. Das Präsidium der Aufsichtsbehörde
-führt von Amtes wegen den Vorsitz. Als Mitglieder sollen mindestens zwei
-Personen gewählt werden, die im Kanton Uri als Rechtsanwalt oder Rechtsanwältin tätig sind.
-3 Die Aufsichtsbehörde wählt die Kommission auf eine Amtsdauer von vier
-Jahren. Sie stellt das Kommissionssekretariat zur Verfügung.
-Artikel 5
+###### Artikel 5 Anwaltsprüfung: Prüfung
 
-b) Prüfung
+<sup>1</sup> Das Obergericht regelt die Einzelheiten der Anwaltsprüfung, namentlich die Zulassungsvoraussetzungen, das erforderliche Praktikum und die Prüfung, in einem Reglement. Die Anwaltsprüfungskommission ist vorher anzuhören.
 
-Das Obergericht regelt die Einzelheiten der Anwaltsprüfung, namentlich die
-Zulassungsvoraussetzungen, das erforderliche Praktikum und die Prüfung,
-in einem Reglement. Die Anwaltsprüfungskommission ist vorher anzuhören.
-4. Abschnitt:
+# 4 Anwaltsregister
 
-Anwaltsregister
+###### Artikel 6 Eintragung
 
-Artikel 6
+<sup>1</sup> In das kantonale Anwaltsregister kann sich eintragen lassen, wer die fachlichen und persönlichen Voraussetzungen nach dem Bundesrecht erfüllt. Artikel 36 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte bleibt vorbehalten.
 
-Eintragung
+<sup>2</sup> Die Eintragung im kantonalen Anwaltsregister wird im Amtsblatt des Kantons Uri veröffentlicht, ebenso die Löschung des Registereintrags.
 
-1 In das kantonale Anwaltsregister kann sich eintragen lassen, wer die fach-
+# 5 Aufsicht
 
-lichen und persönlichen Voraussetzungen nach dem Bundesrecht erfüllt.
-Artikel 36 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und
-Anwälte bleibt vorbehalten.
-2 Die Eintragung im kantonalen Anwaltsregister wird im Amtsblatt des Kantons Uri veröffentlicht, ebenso die Löschung des Registereintrags.
-2
+###### Artikel 7 Aufsichtsbehörde
 
-9.2321
-5. Abschnitt:
+<sup>1</sup> Die Aufsichtskommission des Obergerichts[^1] ist die kantonale Aufsichtsbehörde über die Rechtsanwälte und Rechtsanwältinnen im Sinne des Bundesrechts.
 
-Aufsicht
+<sup>2</sup> Sie übernimmt jene Aufgaben, die ihr das Bundesrecht und diese Verordnung übertragen.
 
-Artikel 7
+###### Artikel 8 Disziplinaraufsicht: Massnahmen und Meldepflicht
 
-Aufsichtsbehörde
+<sup>1</sup> Die Disziplinarmassnahmen und die Meldepflicht richten sich nach dem Bundesrecht.
 
-1 Die Aufsichtskommission des Obergerichts4 ist die kantonale Aufsichtsbe-
+###### Artikel 9 Disziplinaraufsicht: Einleitung des Verfahrens
 
-hörde über die Rechtsanwälte und Rechtsanwältinnen im Sinne des Bundesrechts.
-2 Sie übernimmt jene Aufgaben, die ihr das Bundesrecht und diese Verordnung übertragen.
-Artikel 8
+<sup>1</sup> Die Aufsichtsbehörde wird von Amtes wegen oder auf Anzeige hin tätig.
 
-Disziplinaraufsicht
-a) Massnahmen und Meldepflicht
+<sup>2</sup> Das Präsidium der Aufsichtsbehörde teilt dem Rechtsanwalt oder der Rechtsanwältin die Vorwürfe mit, die gegen ihn oder sie erhobenen werden, und setzt ihm oder ihr eine Frist zur schriftlichen Stellungnahme.
 
-Die Disziplinarmassnahmen und die Meldepflicht richten sich nach dem
-Bundesrecht.
-Artikel 9
+<sup>3</sup> Gestützt darauf und auf Antrag des Präsidiums beschliesst die Aufsichtsbehörde, ob ein Disziplinarverfahren einzuleiten oder ob darauf zu verzichten sei. Dieser Beschluss ist dem betroffenen Rechtsanwalt oder der betroffenen Rechtsanwältin sowie dem Anzeiger oder der Anzeigerin schriftlich zu eröffnen.
 
-b) Einleitung des Verfahrens
+###### Artikel 10 Disziplinaraufsicht: Instruktion
 
-1 Die Aufsichtsbehörde wird von Amtes wegen oder auf Anzeige hin tätig.
-2 Das
+<sup>1</sup> Die Aufsichtsbehörde stellt den Sachverhalt von Amtes wegen fest.
 
-Präsidium der Aufsichtsbehörde teilt dem Rechtsanwalt oder der
-Rechtsanwältin die Vorwürfe mit, die gegen ihn oder sie erhobenen werden,
-und setzt ihm oder ihr eine Frist zur schriftlichen Stellungnahme.
-3 Gestützt darauf und auf Antrag des Präsidiums beschliesst die Aufsichtsbehörde, ob ein Disziplinarverfahren einzuleiten oder ob darauf zu verzichten sei. Dieser Beschluss ist dem betroffenen Rechtsanwalt oder der betroffenen Rechtsanwältin sowie dem Anzeiger oder der Anzeigerin schriftlich zu
-eröffnen.
-Artikel 10
+<sup>2</sup> Das Präsidium oder ein von ihm bezeichnetes Mitglied der Aufsichtsbehörde führt das Instruktionsverfahren durch.
 
-c) Instruktion
+<sup>3</sup> Was die Verfahrensgrundsätze und die Beweismittel betrifft, sind die entsprechenden Bestimmungen der Verordnung über die Verwaltungsrechtspflege (RB 2.2345) sinngemäss anzuwenden.
 
-1 Die Aufsichtsbehörde stellt den Sachverhalt von Amtes wegen fest.
-2 Das
+###### Artikel 11 Disziplinaraufsicht: Entscheid
 
-Präsidium oder ein von ihm bezeichnetes Mitglied der Aufsichtsbehörde führt das Instruktionsverfahren durch.
-3 Was die Verfahrensgrundsätze und die Beweismittel betrifft, sind die entsprechenden Bestimmungen der Verordnung über die Verwaltungsrechtspflege5 sinngemäss anzuwenden.
-Artikel 11
+<sup>1</sup> Nach Abschluss des Instruktionsverfahrens findet eine mündliche Verhandlung statt. Diese ist öffentlich, sofern der angeschuldigte Rechtsanwalt oder die angeschuldigte Rechtsanwältin das verlangt.
 
-d) Entscheid
+<sup>2</sup> Verfahrenskosten und Entschädigungen werden nach den sinngemäss anzuwendenden Bestimmungen der Verordnung über die Verwaltungsrechtspflege (RB 2.2345) auferlegt oder zugesprochen.
 
-1 Nach
+<sup>3</sup> Der Anzeiger oder die Anzeigerin wird über den Ausgang des Verfahrens schriftlich informiert.
 
-Abschluss des Instruktionsverfahrens findet eine mündliche Verhandlung statt. Diese ist öffentlich, sofern der angeschuldigte Rechtsanwalt
-oder die angeschuldigte Rechtsanwältin das verlangt.
-___________
+<sup>4</sup> Hat die Aufsichtsbehörde ein Berufsausübungsverbot ausgesprochen, wird es im Amtsblatt des Kantons Uri veröffentlicht.
 
-4
-5
+# 6 Strafbestimmungen, Gebühren
 
-Art. 57 GOG (RB 2.3221)
-RB 2.2345
+###### Artikel 12 Strafbestimmung
 
-3
+<sup>1</sup> Wer sich, ohne über ein Anwaltspatent zu verfügen, den Titel Rechtsanwalt oder Rechtsanwältin oder einen vergleichbaren Titel anmasst, wird mit Busse bestraft. \*
 
-9.2321
-2 Verfahrenskosten und Entschädigungen werden nach den sinngemäss an-
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen der Strafprozessordnung (SR 312.0).
 
-zuwendenden Bestimmungen der Verordnung über die Verwaltungsrechtspflege6 auferlegt oder zugesprochen.
-3 Der Anzeiger oder die Anzeigerin wird über den Ausgang des Verfahrens
-schriftlich informiert.
-4 Hat die Aufsichtsbehörde ein Berufsausübungsverbot ausgesprochen,
-wird es im Amtsblatt des Kantons Uri veröffentlicht.
-6. Abschnitt:
+###### Artikel 13 Gebühren
 
-Strafbestimmungen, Gebühren
+<sup>1</sup> Die Gebühren für Amtshandlungen, Verfahren und Entscheidungen nach dieser Verordnung richten sich nach der Gerichtsgebührenverordnung (RB 2.3231).
 
-Artikel 12
+# 7 Schlussbestimmungen
 
-Strafbestimmung
+###### Artikel 14 Aufhebung bisherigen Rechts
 
-1 Wer sich, ohne über ein Anwaltspatent zu verfügen, den Titel Rechtsan-
+<sup>1</sup> Die Verordnung vom 21. Mai 1943 über die Ausübung des Anwaltsberufes im Kanton Uri wird aufgehoben.
 
-walt oder Rechtsanwältin oder einen vergleichbaren Titel anmasst, wird mit
-Busse7 bestraft.
-2 Das Verfahren richtet sich nach den Bestimmungen der Strafprozessordnung8.
-Artikel 13
+###### Artikel 15 Änderung bisherigen Rechts[^2]
 
-Gebühren
+###### Artikel 16 Inkrafttreten
 
-Die Gebühren für Amtshandlungen, Verfahren und Entscheidungen nach
-dieser Verordnung richten sich nach der Gerichtsgebührenverordnung9.
-7. Abschnitt:
+<sup>1</sup> Diese Verordnung unterliegt dem fakultativen Referendum.
 
-Schlussbestimmungen
+<sup>2</sup> Der Regierungsrat bestimmt, wann sie in Kraft tritt[^3].
 
-Artikel 14
+AB 22.06.2001
 
-Aufhebung bisherigen Rechts
+# Änderungstabelle - Nach Beschluss
 
-Die Verordnung vom 21. Mai 1943 über die Ausübung des Anwaltsberufes
-im Kanton Uri10 wird aufgehoben.
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 13.06.2001 | 01.06.2002 | Erlass | Erstfassung | AB 22.06.2001 |
+| 14.06.2006 | 01.01.2007 | Artikel 12 Abs. 1 | geändert | AB 07.07.2006 |
+| 21.05.2012 | 01.12.2012 | Artikel 4 Abs. 2 | geändert | AB 01.06.2012 |
 
-Artikel 15
-...
+# Änderungstabelle - Nach Artikel
 
-Änderung bisherigen Rechts
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.06.2001 | 01.06.2002 | Erstfassung | AB 22.06.2001 |
+| Artikel 4 Abs. 2 | 21.05.2012 | 01.12.2012 | geändert | AB 01.06.2012 |
+| Artikel 12 Abs. 1 | 14.06.2006 | 01.01.2007 | geändert | AB 07.07.2006 |
 
-11
-
-___________
-6
-
-RB 2.2345
-Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. Januar 2007
-(AB vom 7. Juli 2006).
-8
-RB 3.9222
-9
-RB 2.3231
-10
-RB 9.2321
-11
-Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
-7
-
-4
-
-9.2321
-Artikel 16
-
-Inkrafttreten
-
-1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt12.
-
-Im Namen des Landrates
-Die Präsidentin: Luzia Baumann
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-12
-
-Vom Regierungsrat in Kraft gesetzt auf den 1. Juni 2002 (AB vom 10. Mai 2002).
-
-5
+[^1]: Art. 57 GOG (RB 2.3221).
+[^2]: Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+[^3]: Vom Regierungsrat in Kraft gesetzt auf den 1. Juni 2002 (AB vom 10. Mai 2002).
