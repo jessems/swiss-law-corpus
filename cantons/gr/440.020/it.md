@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "440.020"
 title: "Verordnung über die Sonderschulung"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/51366/it"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/51367/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9748"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ ciale;
 1) CSC 110.100
 2) CSC 440.000
 
-1.1.2009
+1.12.2012
 
 1
 
@@ -113,7 +113,7 @@ organizzativa a eliminare entro un termine adeguato i vizi contestati.
 Se non viene dato seguito a questa sollecitazione, il Dipartimento decide
 la revoca del riconoscimento.
 
-1.1.2009
+1.12.2012
 
 Ordinanza sull'istruzione scolastica speciale
 
@@ -181,7 +181,7 @@ Art. 11
 Le istituzioni di istruzione scolastica speciale devono tenere un calcolo Calcolo dei costi
 dei costi secondo le direttive dell'Ufficio.
 
-1.1.2009
+1.12.2012
 
 3
 
@@ -240,7 +240,7 @@ nell'OSIns;
 
 4
 
-1.1.2009
+1.12.2012
 
 Ordinanza sull'istruzione scolastica speciale
 
@@ -291,7 +291,7 @@ l'insegnamento di istruzione scolastica speciale;
 1) CSC 421.080
 2) RS 832.10
 
-1.1.2009
+1.12.2012
 
 5
 
@@ -356,7 +356,7 @@ per l'esame e la correzione del progetto.
 2
 Il programma degli spazi viene approvato dal Dipartimento.
 
-1.1.2009
+1.12.2012
 
 Ordinanza sull'istruzione scolastica speciale
 
@@ -403,7 +403,7 @@ l) le spese di finanziamento.
 3
 Sono da considerare spese di attrezzatura computabili le spese per attrezzature per l'esercizio e per la dotazione indispensabili, in esecuzione semplice e opportuna.
 
-1.1.2009
+1.12.2012
 
 7
 
@@ -420,10 +420,9 @@ transitoria NPC
 Ordinanza sull'istruzione scolastica speciale
 
 Art. 23
-1
-Gli acconti vengono versati su richiesta dell'ente responsabile, in
-considerazione dello stato di avanzamento dei lavori e in conformità ai
-mezzi preventivati.
+1 1)
+Su richiesta dell'ente responsabile vengono versati acconti in base al
+progresso dei lavori.
 2
 Una volta conclusi i lavori e presentato il conteggio finale, l'Ufficio edile
 cantonale esamina il rispetto di tutti gli oneri, le condizioni e le basi legali
@@ -441,7 +440,7 @@ vigore, il Cantone può assumersi i mezzi federali persi, a condizione che il
 ritardo nei lavori non vada ricondotto a una colpa dell'ente responsabile.
 
 5.
-1)Contributi
+2)Contributi
 
 scolastici e alle
 spese di vitto e
@@ -463,28 +462,30 @@ Il contributo alle spese di vitto e alloggio del rappresentante legale
 ammonta in caso di istruzione scolastica speciale in internato a 10 franchi
 e in caso di istruzione scolastica speciale in esternato a 5 franchi per
 giorno di scuola o di permanenza.
-Art. 26a 2)
+Art. 26a 3)
+1
 Qualora esista un diritto a un assegno per grandi invalidi, in caso di istruzione scolastica speciale di bambini e adolescenti in forma di internato,
 chi esercita l'autorità parentale deve versare la quota per grande invalidità
 di grado elevato, medio o lieve, nonché il contributo alle spese di vitto e
 alloggio dell'Assicurazione per l'invalidità.
-2
-Le persone aventi diritto devono fornire la relativa comprova. Se la comprova non viene fornita entro un termine adeguato, vengono fatturati la
-1
+1) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
 
-1) Testo giusta DG del 22 dicembre 2008; entrato in vigore il 1° gennaio 2009
-2) Introduzione giusta DG del 22 dicembre 2008, entrata in vigore il 1° gennaio
-
+all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
+25 settembre 2012
+2) Testo giusta DG del 22 dicembre 2008; entrato in vigore il 1° gennaio 2009
+3) Introduzione giusta DG del 22 dicembre 2008, entrata in vigore il 1° gennaio
 2009
 
 8
 
-1.1.2009
+1.12.2012
 
 Ordinanza sull'istruzione scolastica speciale
 
 440.020
 
+2
+Le persone aventi diritto devono fornire la relativa comprova. Se la comprova non viene fornita entro un termine adeguato, vengono fatturati la
 quota dell'assegno per grandi invalidi di grado elevato, nonché il contributo di vitto e alloggio dell'Assicurazione per l'invalidità.
 3
 I contributi vengono meno qualora non esista un diritto all'indennità per
@@ -530,22 +531,25 @@ Esecuzione
 
 Art. 29
 1
-Competenza
 L'esecuzione della presente ordinanza compete all'Ufficio.
+
+1.12.2012
+
+Competenza
 1. Ufficio
-2
-L'Ufficio è il servizio di collegamento cantonale con gli organi esecutivi
-e con altre istanze coinvolte. Esso coordina, assiste, promuove e controlla
-il settore dell'istruzione scolastica speciale.
-1.1.2009
 
 9
 
 440.020
 
-2. Dipartimento
-
 Ordinanza sull'istruzione scolastica speciale
+L'Ufficio è il servizio di collegamento cantonale con gli organi esecutivi
+e con altre istanze coinvolte. Esso coordina, assiste, promuove e controlla
+il settore dell'istruzione scolastica speciale.
+
+2
+
+2. Dipartimento
 
 Art. 30
 Il Dipartimento può impartire istruzioni, tra l'altro nei settori seguenti:
@@ -574,4 +578,4 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 
 10
 
-1.1.2009
+1.12.2012
