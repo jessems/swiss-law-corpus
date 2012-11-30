@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Verordnung vom 18. Mai 2005 über Gebühren für den Bundesvollzug der Chemikaliengesetzgebung (Chemikaliengebührenverordnung, ChemGebV)"
 short: "ChemGebV"
 lang: "de"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20090601-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Chemikaliengesetzgebung
 813.153.1
 
 (Chemikaliengebührenverordnung, ChemGebV)
-vom 18. Mai 2005 (Stand am 1. Juni 2009)
+vom 18. Mai 2005 (Stand am 1. Dezember 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 des Chemikaliengesetzes vom 15. Dezember 20001 (ChemG)
@@ -55,11 +55,9 @@ Art. 3
 
 Gebührenpflicht
 
-1 Wer
+1 Wer eine Verwaltungshandlung nach Artikel 1 Absatz 1 veranlasst, hat eine Ge-
 
-eine Verwaltungshandlung nach Artikel 1 Absatz 1 veranlasst, hat eine
-Gebühr zu bezahlen.
-
+bühr zu bezahlen.
 2 Stichprobenweise vorgenommene Kontrollen auf dem Markt, die zu keinen Bean-
 
 standungen führen, begründen keine Gebührenpflicht.
@@ -157,25 +155,35 @@ Prüfung von Anmeldungen neuer Stoffe
 
 1.1
 
-technische Beschreibung nach Artikel 19 Buchstabe a
-ChemV
-
-1.2
-1.3
-
-1 000–13 000
-
-technische Beschreibung nach Artikel 19 Buchstaben b und c
-ChemV
+Inhalt einer Anmeldung nach Artikel 18 Absatz 2 ChemV
+für eine massgebende Menge nach Artikel 16a ChemV von
+weniger als 10 Tonnen pro Jahr
 
 500– 8 000
 
-technische Beschreibung nach Artikel 19 Buchstabe d
-ChemV
+1.2
 
-500– 5 000
+Inhalt einer Anmeldung nach Artikel 18 Absatz 2 ChemV
+für eine massgebende Menge nach Artikel 16a ChemV von
+10 Tonnen oder mehr bis weniger als 100 Tonnen pro Jahr
+
+1 000–13 000
+
+1.3
+
+Inhalt einer Anmeldung nach Artikel 18 Absatz 2 ChemV
+für eine massgebende Menge nach Artikel 16a ChemV von
+100 Tonnen oder mehr pro Jahr
+
+2 000–25 000
 
 1.4
+
+Prüfung einer Anmeldung nach Artikel 18b Absatz 1 ChemV
+
+500– 8 000
+
+1.5
 
 Prüfung einer Anmeldung nach Artikel 20 ChemV
 
@@ -185,37 +193,16 @@ Bearbeitung zusätzlicher Prüfnachweise angemeldeter Stoffe
 
 2.1
 
-Prüfnachweise nach Artikel 60 Absatz 1 Buchstabe a
-ChemV
-
-500– 7 500
-
-Prüfnachweise nach Artikel 60 Absatz 1 Buchstabe b
-ChemV
-
-1 000–12 000
-
-Prüfnachweise nach Artikel 60 Absatz 2 Buchstabe a
-ChemV
-
-500–12 000
-
-Prüfnachweise nach Artikel 60 Absatz 2 Buchstabe b
-ChemV
-
-1 000–12 000
-
-Prüfnachweise nach Artikel 60 Absatz 2 Buchstabe c
-ChemV
-
-2 000–25 000
+Informationen nach Artikel 60 Absatz 1 Buchstabe a ChemV 1 000–12 000
 
 2.2
-2.3
-2.4
-2.5
+
+Informationen nach Artikel 60 Absatz 1 Buchstabe b oder c
+ChemV
 
 500
+
+1 000–23 000
 
 3
 
@@ -225,23 +212,23 @@ Bearbeitung einer Mitteilung (Art. 25 ChemV)
 
 4
 
-Bearbeitung eines Gesuchs um Schutz der Rezeptur einer
-Zubereitung (Art. 43 Abs. 2 ChemV)
+Bearbeitung eines Gesuchs zur Verwendung einer alternativen chemischen Bezeichnung (Art. 43 Abs. 3 ChemV)
 
 400
 
 4a
 
-Bearbeitung eines Antrages zur Erleichterung
-der Kennzeichnung (Art. 47 Abs. 1bis ChemV)
-
 6
+
 7
+
+Bearbeitung eines Antrages zur Ausnahme von den Kennzeichnungs- und Verpackungsvorschriften (Art. 48a ChemV)
 
 200– 1 000
 
-Bereinigt gemäss Ziff. I der V vom 28. Feb. 2007 (AS 2007 857) und Ziff. III der V vom
-22. April 2009, in Kraft seit 1. Juni 2009 (AS 2009 1759).
+Bereinigt gemäss Ziff. I der V vom 28. Feb. 2007 (AS 2007 857), Ziff. III der V vom
+22. April 2009 (AS 2009 1759), Anhang Ziff. 3 der V vom 7. Nov. 2012 (AS 2012 6103)
+und Ziff. III der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6161).
 SR 813.11
 
 3
@@ -434,13 +421,59 @@ III. Gebühren nach der Chemikalien-Risikoreduktions-Verordnung
 vom 18. Mai 20059 (ChemRRV)
 Franken
 
+1
+
 Bewilligung von Sprühflügen nach Artikel 4 Buchstabe b
 ChemRRV
 
+2
+
+Bearbeitung eines Gesuchs für eine Ausnahmebewilligung
+nach Anhang 1.17 Ziffer 2 Absatz 4
+
+2.1
+
+Grundgebühr für einen Stoff und eine Verwendung
+
+2.2
+
+Zusatzgebühr für einen weiteren Stoff einer Stoffgruppe
+gemäss Anhang XI Abschnitt 1.5 der Verordnung (EG)
+Nr. 1907/200610
+
+1 000 – 10 000
+
+2.3
+
+Zusatzgebühr für eine zusätzliche Verwendung
+
+1 000 – 10 000
+
+9
+10
+
 500
 
+10 000 – 40 000
+
+SR 814.81
+Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
+18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
+Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur
+Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
+Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie
+76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und
+2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch
+Verordnung (EU) Nr. 412/2012. ABl. L 128 vom 16.5.2012, S. 1.
+
+5
+
+813.153.1
+
+Chemikalien
+
 IV. Gebühren nach der Verordnung über die Gute Laborpraxis
-vom 18. Mai 200510 (GLPV)
+vom 18. Mai 200511 (GLPV)
 Franken
 
 Kontrolle betreffend Einhaltung der Guten Laborpraxis;
@@ -452,23 +485,15 @@ Tag und Person
 900
 
 Für die Gebührenerhebung durch das Schweizerische Heilmittelinstitut gilt Ziffer IV
-Absatz 3 des Anhangs der Verordnung vom 9. November 200111 über die Gebühren
+Absatz 3 des Anhangs der Verordnung vom 9. November 200112 über die Gebühren
 des Schweizerischen Heilmittelinstituts.
 
-9
-10
 11
+12
 
-SR 814.81
+6
+
 SR 813.112.1
 [AS 2001 3525, 2002 3321, 2004 1367, 2005 2129. AS 2006 3681 Art. 14]. Siehe heute:
 die V über die Gebühren des Schweizerischen Heilmittelinstituts vom 22. Juni 2006
 (SR 812.214.5).
-
-5
-
-813.153.1
-
-6
-
-Chemikalien
