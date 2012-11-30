@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.300"
 title: "Verordnung über die Subventionierung von Schul- und Schulsportanlagen"
 lang: "it"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/47577/it"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/47578/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8943"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ giusta art. 13 dell'ordinanza
 CSC 430.150; entrata in vigore il 1° agosto 2012
 5) Abrogazione giusta art. 13 dell'ordinanza
 CSC 430.150; entrata in vigore il 1° agosto 2012
-1.8.2012
+1.12.2012
 
 sulle
 
@@ -133,7 +133,7 @@ sussidio cantonale.
 La garanzia di sussidio decade se i lavori di costruzione non vengono
 iniziati entro tre anni.
 
-1.8.2012
+1.12.2012
 
 Ordinanza sulle costruzioni scolastiche
 
@@ -187,7 +187,7 @@ vengono calcolate sulla base del programma degli spazi approvato.
 L'aliquota di costo per m2 di superficie utile viene determinata dal
 Governo e di norma stabilita quale forfetaria.
 
-1.8.2012
+1.12.2012
 
 3
 
@@ -234,8 +234,6 @@ progetto
 Versamento del
 sussidio
 
-4
-
 Esecuzione dei lavori e versamento
 
 Art. 11
@@ -245,23 +243,29 @@ Modifiche sostanziali del progetto di costruzione, nonché modifiche che
 potrebbero comportare un adeguamento dei sussidi, devono essere
 comunicate senza indugio all'UE. Per un adeguamento della garanzia di
 sussidio deve essere presentata una relativa domanda.
-Art. 13
+Art. 13 1)
 1
-Per il versamento del sussidio vanno inoltrati in duplice copia all'UE il
-conteggio finale dei costi di costruzione, il programma degli spazi e i
-piani di revisione.
+Per il versamento del sussidio vanno inoltrati all'UE una prova dell'inizio
+dei lavori di costruzione, nonché il programma degli spazi definitivo.
 2
-Su richiesta dell'ente scolastico, vengono versati acconti in base al
-progredire dei lavori di costruzione.
+Il sussidio garantito sarà versato su domanda dell'ente responsabile
+all'inizio dei lavori di costruzione, se si è iniziato con la costruzione entro
+tre anni dalla garanzia del sussidio.
 3
-Dopo il completamento dei lavori e la presentazione del conteggio finale
-dei costi di costruzione, nonché dei piani di revisione viene effettuato il
-pagamento a saldo.
+I sussidi vengono garantiti solo se almeno quattro mesi prima dell'entrata
+in vigore della nuova legge scolastica del 21 marzo 2012 per entrambe le
+fasi conformemente all'articolo 4 viene presentata una corrispondente
+domanda conforme alle direttive dell'UE.
 4
-Il versamento degli acconti e dell'importo a saldo avviene nel limite dei
-mezzi messi a disposizione nel preventivo del Cantone.
+…
+1) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
 
-1.8.2012
+all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
+25 settembre 2012
+
+4
+
+1.12.2012
 
 Ordinanza sulle costruzioni scolastiche
 
@@ -309,6 +313,6 @@ entrata in vigore
 
 1) AGS 2001, FUC 2001_4223
 
-1.8.2012
+1.12.2012
 
 5

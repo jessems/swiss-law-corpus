@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.300"
 title: "Verordnung über die Subventionierung von Schul- und Schulsportanlagen"
 lang: "rm"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/47577/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/47578/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8943"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ entrà en vigur il 1. d'avust 2012
 5) abolì tenor l'art. 13 da l'ordinaziun da construcziun LFurm, DG 430.150
 
 entrà en vigur il 1. d'avust 2012
-01-08-2012
+1-12-2012
 
 1
 
@@ -122,7 +122,7 @@ calculaziun adattada che correspunda al stadi da la planisaziun.
 
 2
 
-01-08-2012
+1-12-2012
 
 Ordinaziun davart la construcziun da scolas
 
@@ -181,7 +181,7 @@ betg stadas suffizientas;
 g) l'abitaziun da la pedella u dal pedel;
 h) localitads obligatoricas da protecziun.
 
-01-08-2012
+1-12-2012
 
 3
 
@@ -210,20 +210,15 @@ Art. 10
 Las contribuziuns per stabiliments da scola e da sport da scola vegnan
 graduadas tenor la forza finanziala da las vischnancas. Ellas importan en
 pertschients dals custs imputabels:
-gruppa da forza finanziala 1
-10
+gruppa da forza finanziala 1 10
 %
-gruppa da forza finanziala 2
-17,5
+gruppa da forza finanziala 2 17,5
 %
-gruppa da forza finanziala 3
-25
+gruppa da forza finanziala 3 25
 %
-gruppa da forza finanziala 4
-32,5
+gruppa da forza finanziala 4 32,5
 %
-gruppa da forza finanziala 5
-40
+gruppa da forza finanziala 5 40
 %
 2
 En cas ch'i vegnan construids stabiliments da scola e da sport da scola
@@ -241,9 +236,6 @@ construcziun
 Midadas
 da project
 
-Pajament da las
-contribuziuns
-
 4
 
 Realisaziun da la construcziun e pajament
@@ -257,29 +249,34 @@ avair per consequenza che las contribuziuns stuessan vegnir adattadas ston
 vegnir communitgadas immediatamain al UCA. Per in'adattaziun da las
 contribuziuns garantidas sto vegnir inoltrada ina dumonda
 correspundenta.
-Art. 13
-1
-Per che las contribuziuns possian vegnir pajadas, ston vegnir inoltrads al
-UCA il rendaquint da construcziun, il program da spazi ed ils plans da
-revisiun en dus exemplars.
-2
-Pajaments parzials vegnan pajads sin fundament dal progress da la
-construcziun sin dumonda da l'instituziun ch'è responsabla per la scola.
-01-08-2012
+
+1-12-2012
 
 Ordinaziun davart la construcziun da scolas
 
 421.300
 
+Art. 13 1)
+1
+Per che las contribuziuns possian vegnir pajadas, ston vegnir inoltrads al Pajament da las
+UCA ina cumprova dal cumenzament da las lavurs da construcziun sco er contribuziuns
+il program da spazi definitiv.
+2
+La contribuziun garantida vegn pajada – sin dumonda da l'instituziun
+responsabla – cur ch'i vegn cumenzà cun las lavurs da construcziun,
+premess che la construcziun saja vegnida cumenzada entaifer 3 onns
+suenter che la garanzia da survegnir contribuziuns è vegnida concedida.
 3
-Cur che la construcziun è terminada e cur ch'il rendaquint da
-construcziun sco er ils plans da revisiun èn vegnids inoltrads, vegn pajà il
-pajament final.
+Las contribuziuns vegnan garantidas mo, sch'ina dumonda che
+correspunda a las prescripziuns dal UCA e che pertutga omaduas fasas
+tenor l'artitgel 4 è vegnida inoltrada almain 4 mais avant l'entrada en vigur
+da la nova lescha da scola dals 21 da mars 2012.
 4
-Il pajament da contribuziuns parzialas e finalas vegn fatg en il rom dals
-meds finanzials mess a disposiziun en il preventiv dal chantun.
+
+...
 
 Art. 14
+1
 Il pajament da contribuziuns chantunalas vegn refusà, sche las lavurs da Refusa, reducziun
 restituziun da
 construcziun èn vegnidas cumenzadas senza che la renconuschientscha ucontribuziuns
@@ -298,7 +295,6 @@ En cas che las cundiziuns da subvenziun e la legislaziun da submissiun
 na vegnan betg observadas sco er en cas ch'ina dumonda nungista è
 vegnida inoltrada intenziunadamain, pon las contribuziuns vegnir
 reducidas dal tuttafatg u per part ubain vegnir pretendidas enavos.
-1
 
 V.
 
@@ -307,19 +303,36 @@ Disposiziuns finalas
 Art. 15
 La regenza relascha las directivas tar questa ordinaziun che preciseschan Directivas
 las pretensiuns per pudair pajar contribuziuns.
-Art. 16
-Dumondas ch'èn vegnidas inoltradas avant l'entrada en vigur da questa Disposiziun
+
+1) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en con-
+
+nex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+1-12-2012
+
+5
+
+421.300
+
+Disposiziun
 transitorica
+
+Aboliziun dal
+dretg vertent,
+entrada en vigur
+
+Ordinaziun davart la construcziun da scolas
+
+Art. 16
+Dumondas ch'èn vegnidas inoltradas avant l'entrada en vigur da questa
 ordinaziun vegnan giuditgadas tenor il dretg nov.
 Art. 17
-Questa ordinaziun remplazza l'ordinaziun davart la construcziun e l'indriz Aboliziun dal
-vertent,
-da stabiliments da scola e da sport da scola sco er da scolinas dals 18 da dretg
-entrada en vigur
+Questa ordinaziun remplazza l'ordinaziun davart la construcziun e l'indriz
+da stabiliments da scola e da sport da scola sco er da scolinas dals 18 da
 december 2001 1) ed entra en vigur il 1. da fanadur 2010.
 
 1) CUL 2001, FUC 2001 4223
 
-01-08-2012
+6
 
-5
+1-12-2012
