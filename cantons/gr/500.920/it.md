@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.920"
 title: "Verordnung zum Psychiatrie-Organisationsgesetz"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/45601/it"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/45602/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8508"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ CSC 506.060; entrato in vigore il 1° gennaio 2012
 6) Testo giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
 7) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
 
-1.1.2012
+1.12.2012
 
 1
 
@@ -75,8 +75,6 @@ fondi in prestito /
 investimento di
 fondi
 
-3 1)
-
 Art. 4
 1
 Le eccedenze di spesa derivanti da costi non riconosciuti o da perdite di
@@ -88,32 +86,30 @@ entrate devono, se possibile, essere compensate con utili da attività aziendale
 3
 Le eccedenze di utile devono essere utilizzate per la copertura di eccedenze di spesa separatamente secondo le contabilità indipendenti.
 Art. 5
-La gestione finanziaria e della liquidità dei Servizi psichiatrici dei
-Grigioni deve essere ottimizzata secondo criteri economici.
-2
-I Servizi psichiatrici dei Grigioni sono liberi nella scelta degli istituti
-finanziari. Prima di assumere fondi in prestito e di investire fondi devono
-consultare l'Amministrazione delle finanze.
+2)La gestione degli investimenti e dei debiti deve avvenire secondo criteri economici e orientati ai rischi.
+2 3)
+Per l'investimento di fondi e per l'assunzione di fondi di terzi, i Servizi
+Servizi psichiatrici dei Grigioni devono rispettare le prescrizioni del
+Governo per la gestione della tesoreria del Cantone.
 3
 Il Cantone mette a disposizione dei Servizi psichiatrici dei Grigioni un
 mutuo pari all'eccedenza attiva. Per il mutuo devono essere pagati interessi secondo le condizioni di mercato.
 1
 
-Assicurazioni
-
-Art. 6 2)
-Prima di stipulare contratti di assicurazione, i Servizi psichiatrici dei
-Grigioni devono consultare il Dipartimento delle finanze e dei comuni.
+Art.
 
 Revisione
-
-Art. 7
-La revisione del conto annuale deve avvenire entro il 30 aprile dell'anno
-seguente.
 
 Resoconto e
 conto annuali
 
+3 1)
+
+6 4)
+
+Art. 7
+La revisione del conto annuale deve avvenire entro il 30 aprile dell'anno
+seguente.
 Art. 8
 1
 La Commissione amministrativa deve inoltrare il rapporto annuale ed il
@@ -121,24 +117,30 @@ conto annuale al Dipartimento entro il 15 maggio dell'anno seguente.
 2
 L'approvazione del conto annuale da parte del Governo avviene sia per il
 conto d'esercizio in senso stretto che per quello in senso esteso.
-3 3)
-Il rapporto annuale ed il conto annuale vengono portati a conoscenza
-del Gran Consiglio nella sessione di giugno dell'anno seguente. Nel
-rapporto annuale devono essere indicati i principali dati relativi alle
 1) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
-2) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4292; entrato in vigore il
+2) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
 
-1° gen. 2007
-3) Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
+all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
+25 settembre 2012
+3) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
+all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
+25 settembre 2012
+4) Abrogazione giusta ordinanza sull'adeguamento di ordinanze governative in
+relazione all'introduzione del MCA2; posta in vigore il 1° dicembre 2012 con
+DG del 25 settembre 2012
 
 2
 
-1.1.2012
+1.12.2012
 
 Ordinanza relativa alla legge sull'organizzazione della psichiatria
 
 500.920
 
+3 1)
+Il rapporto annuale ed il conto annuale vengono portati a conoscenza
+del Gran Consiglio nella sessione di giugno dell'anno seguente. Nel
+rapporto annuale devono essere indicati i principali dati relativi alle
 prestazioni e alle finanze, nonché gli indicatori del controllo dei sussidi ai
 sensi della legge sulla gestione finanziaria.
 
@@ -148,62 +150,56 @@ Procedura di allestimento del bilancio preventivo
 
 Art.
 
-9 1)
+9 2)
 
-Art. 10 2)
+Art. 10 3)
 1
 I Servizi psichiatrici dei Grigioni devono inoltrare all'Ufficio dell'igiene Inoltro del
 pubblica entro il 15 agosto il progetto di preventivo ed entro il 15 ottobre preventivo
 il preventivo per le singole contabilità indipendenti approvato dalla
 Commissione amministrativa.
 2
-... 3)
+... 4)
 Art.
 
-11 4)
+11 5)
 
 IV.
 
 Determinazione del sussidio cantonale
 
-Art. 12 5)
+Art. 12 6)
 1
 Il sussidio cantonale viene calcolato per le cliniche dall'Ufficio Calcolo del
 dell'igiene pubblica e per i pensionati e i laboratori dall'Ufficio del sussidio
 servizio sociale entro il 15 giugno dell'anno seguente.
-2 6)
+2 7)
 L'Ufficio dell'igiene pubblica e l'Ufficio del servizio sociale
 coordinano dal punto di vista temporale il calcolo dei sussidi.
 Art. 13
 1 .
-... 7)
-2
-… 8)
-3
-… 9)
+... 8)
 
 Risultato
 d'esercizio
 
-1) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
+1) Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
+2) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
 
 ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
-2) Testo giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
-3) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
-
-ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
+3) Testo giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
 4) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
 
 ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
-5) Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
-6) Introduzione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
-7) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
+5) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
 
 ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
-8) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
-9) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+6) Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
+7) Introduzione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+8) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
 
-1.1.2012
+ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
+1.12.2012
 
 3
 
@@ -211,20 +207,26 @@ ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
 
 Ordinanza relativa alla legge sull'organizzazione della psichiatria
 
+2
+3
+
 Determinazione
 del sussidio
 
+… 1)
+… 2)
+
 Art. 14
 1 .
-... 1)
+... 3)
 2
 Il Governo stabilisce il sussidio del Cantone quale ente responsabile dei
 Servizi psichiatrici dei Grigioni sulla base del conto complessivo.
 Art.
 
-15 2)
+15 4)
 
-Art. 15a 3)
+Art. 15a 5)
 Accantonamenti e 1 Per coprire perdite incombenti devono essere creati accantonamenti.
 riserve
 2
@@ -235,15 +237,13 @@ Gli accantonamenti e le riserve vincolate devono essere dichiarati singolarmente
 destinazione e sciolti non appena sono venuti meno i presupposti per la
 gestione.
 
+V. 6)
+
 Competenze
-
-V.
-
-Consuntivo
 
 Art.
 
-16 4)
+16 7)
 
 VI.
 
@@ -253,6 +253,29 @@ Art. 17
 1
 I Servizi psichiatrici dei Grigioni sono competenti per la sorveglianza
 dello stato di edifici ed impianti, nonché per la loro manutenzione.
+
+1) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+2) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+3) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+4) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
+
+ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
+5) Introduzione giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
+6) Abrogazione giusta ordinanza sull'adeguamento di ordinanze governative in
+
+relazione all'introduzione del MCA2; posta in vigore il 1° dicembre 2012 con
+DG del 25 settembre 2012
+7) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
+ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
+
+4
+
+1.12.2012
+
+Ordinanza relativa alla legge sull'organizzazione della psichiatria
+
+500.920
+
 2
 Il controllo dello stato degli edifici ed impianti, nonché la pianificazione
 della manutenzione e delle misure vengono assolti in comune dai Servizi
@@ -260,29 +283,11 @@ psichiatrici dei Grigioni e dall'Ufficio edile.
 2
 Per i lavori di ripristino, di risanamento e di modifica di edifici ed
 impianti è competente l'Ufficio edile.
-4 5)
+4 1)
 I dettagli della collaborazione vengono disciplinati tra l'Ufficio edile e
 i Servizi psichiatrici dei Grigioni in appendice al contratto d'affitto.
 
-1) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
-2) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
-
-ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
-3) Introduzione giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
-4) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
-
-ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
-5) Testo giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
-
-4
-
-1.1.2012
-
-Ordinanza relativa alla legge sull'organizzazione della psichiatria
-
-500.920
-
-Art. 17a 1)
+Art. 17a 2)
 I contratti d'affitto tra i Servizi psichiatrici dei Grigioni e terzi con un Contratti d'affitto
 canone d'affitto superiore ai 50 000 franchi annui devono essere sottoposti
 per approvazione al Dipartimento di giustizia, sicurezza e sanità prima
@@ -296,8 +301,9 @@ Art. 18
 Le presenti disposizioni esecutive entrano in vigore con effetto retroattivo Entrata in vigore
 al 1° gennaio 2002.
 
-1) Introduzione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+1) Testo giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+2) Introduzione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
 
-1.1.2012
+1.12.2012
 
 5
