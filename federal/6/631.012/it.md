@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20121001-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° ottobre 2012)
+del 4 aprile 2007 (Stato 1° dicembre 2012)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -731,23 +731,24 @@ della DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 200
 2009 (RU 2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell’O del DFF del 17 lug.
 2009 (RU 2009 3731), dal n. I delle O della DGD dei 29 lug. 2009 (RU 2009 3945),
 28 ago. 2009 (RU 2009 4551), 30 set. 2009 (RU 2009 5175), 29 ott. 2009 (RU 2009
-5691), 25 nov. 2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010 (RU 2010
-531), 23 feb. 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 26 mag. 2010 (RU
-2010 2211), dell’O del DFF del 26 mag. 2010 (RU 2010 2307), dell’O della DGD del 29
-giu. 2010 (RU 2010 2961), dal n. II dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dal
-n. I delle O del DGD dei 30 ago. 2010 (RU 2010 3979), del 28 set. 2010 (RU 2010 4479),
-dell’O del DFF del 14 ott. 2010 (RU 2010 4607), dal n. I delle O della DGD dei 28 ott.
-2010 (RU 2010 5015), del 26 nov. 2010 (RU 2010 5831), dell’O del DFF del 13 dic. 2010
-(RU 2010 6389), dai n. I delle O della DGD dei 29 dic. 2010 (RU 2011 111),
+5691), 25 nov. 2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010
+(RU 2010 531), 23 feb. 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 26 mag.
+2010 (RU 2010 2211), dell’O del DFF del 26 mag. 2010 (RU 2010 2307), dell’O della
+DGD del 29 giu. 2010 (RU 2010 2961), dal n. II dell’O del DFF del 4 ago. 2010
+(RU 2010 3503), dal n. I delle O del DGD dei 30 ago. 2010 (RU 2010 3979), 28 set. 2010
+(RU 2010 4479), dell’O del DFF del 14 ott. 2010 (RU 2010 4607), dal n. I delle O della
+DGD dei 28 ott. 2010 (RU 2010 5015), 26 nov. 2010 (RU 2010 5831), dell’O del DFF del
+13 dic. 2010 (RU 2010 6389), dai n. I delle O della DGD dei 29 dic. 2010 (RU 2011 111),
 31 gen. 2011 (RU 2011 489), 27 mag. 2011 (RU 2011 2353), 27 lug. 2011 (RU 2011
-3717), dell’O del DFF dell’11 ago. 2011 (RU 2011 3895), delle O del DFF del
-26 ott. 2011 (RU 2011 5017), del 28 nov. 2011 (RU 2011 5917), delle O della DGD del
-28 nov. 2011 (RU 2011 5921), del 21 dic. 2011 (RU 2012 349), del 30 gen. 2012
-(RU 2012 701), del 29 feb. 2012 (RU 2012 953), del 27 mar. 2012 (RU 2012 1603), del
-25 apr. 2012 (RU 2012 2395), del DFF del 27 apr. 2012 (RU 2012 2581), della DGD del
-29 mag. 2012 (RU 2012 3135), del 26 giu. 2012 (RU 2012 3779), del 27 lug. 2012
-(RU 2012 4171), del 27 ago. 2012 (RU 2012 4581), del DFF del 21 set. 2012 (RU 2012
-5273) e della DGD del 26 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5419).
+3717), dell’O del DFF dell’11 ago. 2011 (RU 2011 3895), delle O del DFF dei 26 ott.
+2011 (RU 2011 5017), 28 nov. 2011 (RU 2011 5917), delle O della DGD dei 28 nov.
+2011 (RU 2011 5921), 21 dic. 2011 (RU 2012 349), 30 gen. 2012 (RU 2012 701), 29 feb.
+2012 (RU 2012 953), 27 mar. 2012 (RU 2012 1603), 25 apr. 2012 (RU 2012 2395),
+dell’O del DFF del 27 apr. 2012 (RU 2012 2581), delle O della DGD dei 29 mag. 2012
+(RU 2012 3135), 26 giu. 2012 (RU 2012 3779), 27 lug. 2012 (RU 2012 4171), 27 ago.
+2012 (RU 2012 4581), dell’O del DFF del 21 set. 2012 (RU 2012 5273), delle O della
+DGD dei 26 set. 2012 (RU 2012 5419) e 28 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6799).
 RS 632.10 all.
 
 11
@@ -1249,20 +1250,20 @@ con residui per il
 foraggiamento
 
 2.—
-esenti
+esente
 2.—
 1.85
 ––.10
 —.50
-1.50
+––.85
 
 —.60
 
-2.50
+1.50
 
-esenti
+esente
 
-3.––
+1.50
 
 15
 
@@ -1309,6 +1310,20 @@ per il foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
+
+esente
+
+per la fabbricazione
+di paste alimentari
+per usi tecnici
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per la produzione di
+alcol o per usi tecnici
+
+8.50
 
 1008.
 
@@ -1365,15 +1380,6 @@ o di triticale
 
 16
 
-per la fabbricazione
-di paste alimentari
-per usi tecnici
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per la produzione di
-alcol o per usi tecnici
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1384,13 +1390,11 @@ favore
 Fr. / 100 kg
 peso lordo
 
-3.––
+esente
 
-3.––
+1.50
 
-3.––
-
-3.––
+esente
 
 4.50
 
@@ -1398,7 +1402,6 @@ peso lordo
 20.—
 20.—
 
-8.50
 4.50
 40.—
 4.50
@@ -1515,7 +1518,7 @@ foraggiamento
 10.—
 
 10.—
-7.20
+6.40
 
 17
 
@@ -1543,8 +1546,6 @@ di frumento segalato o di triticale, mondati o perlati
 29 22 – – – di miglio
 
 29 22 – – – di miglio
-.
-
 29 32 – – – di orzo
 
 29 32 – – – di orzo
@@ -1591,8 +1592,8 @@ per usi tecnici
 40.––
 40.––
 
-per la fabbricazione di
-derrate alimentari,
+per la fabbricazione
+di derrate alimentari,
 con residui per il
 foraggiamento
 per l’alimentazione
@@ -1617,7 +1618,7 @@ parziale, per
 l’alimentazione umana
 per usi tecnici
 
-1.—
+––.35
 
 per l’alimentazione
 umana, senza residui
@@ -1627,7 +1628,7 @@ per il foraggiamento
 ––.20
 
 10.—
-7.80
+6.––
 
 10.—
 10.—
@@ -1768,7 +1769,7 @@ tariffa 2103.9000
 10.—
 esente
 
-––.70
+esente
 
 1.85
 
@@ -3090,9 +3091,9 @@ Fr. / 100 kg
 peso lordo
 
 3.—
-esenti
+esente
 
-esenti
+esente
 4.50
 
 3.—
@@ -3381,7 +3382,7 @@ peso lordo
 
 70.—
 70.—
-esenti
+esente
 
 1.50
 ––.10
@@ -3584,13 +3585,7 @@ Filati di cotone, contenenti, in peso,
 12 90 almeno 85% di cotone
 24 90
 
-5206.
-
 36
-
-Filati di cotone, contenenti, in peso,
-24 90 meno di 85% di cotone
-44 90
 
 Impiego
 
@@ -3652,11 +3647,6 @@ tariffa 5604.1000 o di
 spago, corde e funi
 della voce di tariffa
 5607
-per la fabbricazione di
-fili e corde di gomma
-ricoperti di materie
-
-––.10
 
 ––.10
 
@@ -3666,7 +3656,13 @@ Ordinanza sulle agevolazioni doganali
 
 Voce di tariffa
 
+5206.
+
 Designazione della merce
+
+Filati di cotone, contenenti, in peso,
+24 90 meno di 85% di cotone
+44 90
 
 5208.
 
@@ -3701,6 +3697,9 @@ favore
 Fr. / 100 kg
 peso lordo
 
+per la fabbricazione di
+fili e corde di gomma
+ricoperti di materie
 tessili della voce di
 tariffa 5604.1000 o di
 spago, corde e funi
@@ -3736,6 +3735,8 @@ spirale
 
 ––.50
 
+––.10
+
 11 00/
 19 00
 11 00
@@ -3747,6 +3748,10 @@ spirale
 Filati da multifilamenti di poliammidi,
 11 00 aventi un titolo di 220–5500 decitex
 19 00
+11 00
+19 00
+45 00
+51 00
 
 Filati di filamenti sintetici (diversi dai
 filati per cucire), di poliammidi, greggi,
@@ -3754,22 +3759,8 @@ imbianchiti od appannati in bianco, non
 testurizzati, non ritorti, di 16,7 decitex o
 meno, non condizionati per la vendita al
 minuto
-5402.
-Filati da multifilamenti di poliesteri,
-20 00 aventi un titolo di 220 à 5500 decitex
-11 00
-19 00
-45 00
-51 00
-
-per la fabbricazione di
-corde, cordoncini,
-nastri
-e cinghie
 
 10.––
-
-––.50
 
 37
 
@@ -3777,9 +3768,14 @@ e cinghie
 
 Voce di tariffa
 
+5402.
+
 Ordinamento generale
 
 Designazione della merce
+
+Filati da multifilamenti di poliesteri,
+20 00 aventi un titolo di 220 à 5500 decitex
 
 5402.
 
@@ -3819,32 +3815,27 @@ Lamelle di polipropilene fibrillate
 90 00
 5407.
 
+38
+
 Tessuti ottenuti con filati a alta tenacità
 10 00 di nylon o di altre poliammidi o di
 poliesteri
 
-5407.
-
-Tessuti di filati di filamenti sintetici,
-41 00 greggi, imbianchiti, appannati in bianco
-42 00 o tinti
-51 00
-52 00
-61 10
-61 20
-69 10
-
-38
-
 Impiego
+
+per la fabbricazione di
+corde, cordoncini,
+nastri
+e cinghie
+per la torcitura o la
+tessitura
 
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
-per la torcitura o la
-tessitura
+––.50
 
 55.—
 
@@ -3889,7 +3880,6 @@ quelle a riscaldamento
 elettrico) della voce di
 tariffa 6301 o biancheria da letto della voce di
 tariffa 6302
-ricami industriali
 
 30.—
 
@@ -3903,8 +3893,6 @@ ricami industriali
 
 ––.10
 
-100.—
-
 631.012
 
 Ordinanza sulle agevolazioni doganali
@@ -3913,13 +3901,16 @@ Voce di tariffa
 
 Designazione della merce
 
-Impiego
+5407.
 
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
+Tessuti di filati di filamenti sintetici,
+41 00 greggi, imbianchiti, appannati in bianco
+42 00 o tinti
+51 00
+52 00
+61 10
+61 20
+69 10
 69 20
 71 00
 72 00
@@ -3928,7 +3919,6 @@ peso lordo
 91 00
 92 00
 5407.
-
 Tessuti di filati di filamenti di alcole
 71 00 polivinilico, greggi o tinti, di peso non
 72 00 eccedente 50 g per m2 (garza per ricami
@@ -3965,9 +3955,17 @@ Tessuti di fibre sintetiche discontinue,
 Tessuti di fibre sintetiche discontinue,
 greggi imbianchiti o tinti, di un peso
 per m2
-5513.
-Tessuti di di fibre discontinue di
-11 00 poliestere
+
+Impiego
+
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
+ricami industriali
+
+100.—
 
 tessuti di fondo per
 ricami chimici
@@ -4003,6 +4001,31 @@ ricami industriali
 50.—
 
 ricami industriali
+
+39
+
+631.012
+
+Voce di tariffa
+
+5513.
+
+5513.
+5514.
+5515.
+
+Ordinamento generale
+
+Designazione della merce
+
+Tessuti di di fibre discontinue di
+11 00 poliestere
+
+11 00/
+29 00
+11 00/
+29 00
+
 per la confezione di
 coperte (diverse da
 quelle a riscaldamento
@@ -4010,19 +4033,12 @@ elettrico) della voce di
 tariffa 6301 o biancheria da letto della voce di
 tariffa 6302
 
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
 ––.10
-
-39
-
-631.012
-
-Ordinamento generale
-
-Voce di tariffa
-
-Designazione della merce
-
-5513.
 
 – non eccedente 170 g
 
@@ -4031,14 +4047,6 @@ Designazione della merce
 – eccedente 170 g
 
 50.—
-
-5514.
-5515.
-
-11 00/
-29 00
-11 00/
-29 00
 
 Altri tessuti di fibre sintetiche dis11 10 continue, greggi, imbianchiti o tinti
 11 20
@@ -4075,19 +4083,10 @@ Stoffe a maglia di iuta, impregnate
 Stoffe per carde, con intercalazione
 10 00 o spalmatura di gomma o di sostanze
 simili
-6006.
-Altre stoffe a maglia di cotone
-21 00
-23 00
 
 40
 
 Impiego
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
 
 ricami industriali
 
@@ -4105,16 +4104,6 @@ per la fabbricazione di
 guarniture di carde
 
 104.––
-
-per la confezione di
-coperte (diverse da
-quelle a riscaldamento
-elettrico) della voce di
-tariffa 6301 o biancheria da letto della voce di
-tariffa 6302
-
-––.10
-
 38.—
 5. —
 
@@ -4130,8 +4119,14 @@ Impiego
 
 6006.
 
-Altre stoffe a maglia di fibre sintetiche
+Altre stoffe a maglia di cotone
 
+per la confezione di
+coperte (diverse da
+quelle a riscaldamento
+elettrico) della voce di
+tariffa 6301 o biancheria da letto della voce di
+tariffa 6302
 per la confezione di
 coperte (diverse da
 quelle a riscaldamento
@@ -4182,17 +4177,18 @@ preziosi
 per la fusione e per il
 recupero dei metalli
 preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
 
 8.––
 
+6006.
+
+21 00
+23 00
+
 31 00
 33 00
+
+Altre stoffe a maglia di fibre sintetiche
 
 6210.
 
@@ -4225,6 +4221,7 @@ Argento, altro
 7108.
 7110.
 7110.
+7113.
 
 13 00
 11 00
@@ -4235,32 +4232,20 @@ Oro, semilavorato
 Platino, greggio o in polvere
 Palladio
 
-7113.
-
 Minuterie e oggetti di gioielleria e
 11 00 loro parti, di argento
-
-7113.
-
-Minuterie e oggetti di gioielleria e loro
-19 00 parti, di altri metalli preziosi
-
-7114.
-
-Oggetti di oreficeria e loro parti,
-11 90 di argento
 
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
+––.10
+
 40.––
 
 27.—
 
-8.––
-8.––
 8.––
 8.––
 8.––
@@ -4272,7 +4257,25 @@ peso lordo
 
 Voce di tariffa
 
+Ordinamento generale
+
+Designazione della merce
+
+7113.
+
+Minuterie e oggetti di gioielleria e loro
+19 00 parti, di altri metalli preziosi
+
 7114.
+
+Oggetti di oreficeria e loro parti,
+11 90 di argento
+
+7114.
+
+Oggetti di oreficeria e loro parti, di altri
+19 90 metalli preziosi
+
 7115.
 7204.
 7217.
@@ -4281,12 +4284,6 @@ Voce di tariffa
 7601.
 7605.
 
-Ordinamento generale
-
-Designazione della merce
-
-Oggetti di oreficeria e loro parti, di altri
-19 90 metalli preziosi
 90 20
 49 00
 10 10
@@ -4299,6 +4296,12 @@ Lamiere dette «magnetiche«, di acciaio
 11 11/ al silicio, in lastre o in nastri, senza
 19 90 riguardo alla larghezza
 
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
 per la fusione e per il
 recupero dei metalli
 preziosi
@@ -4320,7 +4323,9 @@ peso lordo
 
 8.––
 8.––
-esenti
+8.––
+8.––
+esente
 ––.10
 —.20
 
