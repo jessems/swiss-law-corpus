@@ -3,65 +3,132 @@ jurisdiction: "GR"
 number: "425.550"
 title: "Verordnung über die Lehrmittelsammlungen und die Schulbibliotheken an der Bündner Kantonsschule"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/47052/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/47064/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8845"
 format: "pdf"
 ---
 
 425.550
 
-Verordnung über die Lehrmittelsammlungen und
-die Schulbibliotheken an der Bündner Kantonsschule
-Gestützt auf Art. 19 des Mittelschulgesetzes 1)
+Verordnung über die Lehrmittelsammlungen und die
+Schulbibliotheken an der Bündner Kantonsschule
+Vom 27. Oktober 1998 (Stand 1. Dezember 2012)
+
+Gestützt auf Art. 19 des Mittelschulgesetzes1)
 von der Regierung erlassen am 27. Oktober 1998
-Art. 1 2)
-Die Kantonsschule unterhält Lehrmittelsammlungen und Schulbibliothe- Grundsatz
-ken
-Art. 2
-Die Lehrmittelsammlungen und die Schulbibliotheken bilden die materiel- Zweck
-le Grundlage für einen zeitgemässen Unterricht.
-Art. 3
+Art. 1 *
+Grundsatz
 1
-Die Lehrmittelsammlungen umfassen die für den Unterricht notwendi- Umfang
-gen Unterrichtsmaterialien und –geräte.
+Die Kantonsschule unterhält Lehrmittelsammlungen und Schulbibliotheken.
+Art. 2
+Zweck
+1
+Die Lehrmittelsammlungen und die Schulbibliotheken bilden die materielle Grundlage für einen zeitgemässen Unterricht.
+Art. 3
+Umfang
+1
+Die Lehrmittelsammlungen umfassen die für den Unterricht notwendigen Unterrichtsmaterialien und -geräte.
 2
 Die Schulbibliotheken enthalten dem Unterricht dienende wissenschaftliche und literarische Werke.
-Art. 4
-Der Betrieb, der Unterhalt und die Neuanschaffungen werden mit den Finanzierung
-jährlich im Voranschlag bereitgestellten Mitteln finanziert.
+Art. 4 *
+Finanzierung
+1
+Der Betrieb, der Unterhalt und die Neuanschaffungen werden mit den jährlich im
+Budget bereitgestellten Mitteln finanziert.
 Art. 5
-1 3)
-Die Rektoratskommission erlässt Benützungsreglemente für die Lehr- Benützungsmittelsammlungen und die Schulbibliotheken, welche den Gebrauch und reglemente
-die Verwaltung regeln.
+Benützungsreglemente
+1
+Die Rektoratskommission erlässt Benützungsreglemente für die Lehrmittelsammlungen und die Schulbibliotheken, welche den Gebrauch und die Verwaltung regeln. *
 2
-Verstösse gegen die Benützungsreglemente können mit Ordnungsbussen
-bis höchstens 50 Franken bestraft werden.
-1) BR 425.000
-2) Fassung gemäss VO über die Anpassung und Aufhebung von Regierungsver-
+Verstösse gegen die Benützungsreglemente können mit Ordnungsbussen bis höchstens 50 Franken bestraft werden.
+1)
 
-ordnungen im Zusammenhang mit der Aufhebung des Bündner Lehrerseminars
-vom 23. August 2005; KA 2005, 2725; tritt am 1. September 2005 in Kraft
-3) Fassung gemäss VO über die Anpassung und Aufhebung von Regierungsverordnungen im Zusammenhang mit der Aufhebung des Bündner Lehrerseminars
-vom 23. August 2005; KA 2005, 2725; tritt am 1. September 2005 in Kraft
-1.1.2006
+BR 425.000
+
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 425.550
-
-Inkraftsetzung
-
-V über die Lehrmittelsammlungen an der Bündner Kantonsschule
-
 Art. 6
+Inkraftsetzung
 1
 Diese Verordnung tritt am 1. Dezember 1998 in Kraft.
 2
-Auf diesen Zeitpunkt werden das Reglement für die Lehrmittelsammlungen an der Bündner Kantonsschule und das Reglement für die Schülerbibliotheken der Bündner Kantonsschule vom 21. September 1970 1) aufgehoben.
+Auf diesen Zeitpunkt werden das Reglement für die Lehrmittelsammlungen an der
+Bündner Kantonsschule und das Reglement für die Schülerbibliotheken der Bündner
+Kantonsschule vom 21. September 19701) aufgehoben.
 
-1) AGS 1970, 310; BR 425.560
+1)
 
 2
 
-1.1.2006
+AGS 1970, 310; BR 425.560
+
+425.550
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+27.10.1998
+23.08.2005
+23.08.2005
+25.09.2012
+
+Inkrafttreten
+01.12.1998
+01.09.2005
+01.09.2005
+01.12.2012
+
+Element
+Erlass
+Art. 1
+Art. 5 Abs. 1
+Art. 4
+
+Änderung
+Erstfassung
+totalrevidiert
+geändert
+totalrevidiert
+
+AGS Fundstelle
+2005, 2725
+2005, 2725
+-
+
+3
+
+425.550
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+Art. 1
+Art. 4
+Art. 5 Abs. 1
+
+4
+
+Beschluss
+27.10.1998
+23.08.2005
+25.09.2012
+23.08.2005
+
+Inkrafttreten
+01.12.1998
+01.09.2005
+01.12.2012
+01.09.2005
+
+Änderung
+Erstfassung
+totalrevidiert
+totalrevidiert
+geändert
+
+AGS Fundstelle
+2005, 2725
+2005, 2725
