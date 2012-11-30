@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/408"
 title: "Ordinanza del 18 giugno 2010 sulla comunicazione per via elettronica nell'ambito di procedimenti amministrativi (OCE-PA)"
 short: "OCE-PA"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-408-20110101-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-408-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ nell’ambito di procedimenti amministrativi
 
 172.021.2
 
-del 18 giugno 2010 (Stato 1° gennaio 2011)
+(OCE-PA)1
+del 18 giugno 2010 (Stato 1° dicembre 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 11b capoverso 2, 21a capoverso 1 e 34 capoverso 1bis della
-legge federale del 20 dicembre 19681 sulla procedura amministrativa (PA);
-vista la disposizione finale della modifica del 17 giugno 20052 della PA,
+legge federale del 20 dicembre 19682 sulla procedura amministrativa (PA);
+vista la disposizione finale della modifica del 17 giugno 20053 della PA,
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -49,15 +50,18 @@ Art. 2
 Piattaforme riconosciute per la trasmissione sicura
 
 Sono riconosciute le piattaforme di trasmissione riconosciute conformemente
-all’articolo 3 dell’ordinanza del 18 giugno 20103 sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione
+all’articolo 3 dell’ordinanza del 18 giugno 20104 sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione
 e fallimento.
 
 RU 2010 3031
 1
-RS 172.021
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6069).
 2
-RU 2006 2197
+RS 172.021
 3
+RU 2006 2197
+4
 RS 272.1
 
 1
@@ -88,7 +92,7 @@ via elettronica nel procedimento in questione.
 3 L’autorità può escludere, mediante iscrizione nella lista, la comunicazione per via
 
 elettronica per i procedimenti in cui vengono trattate informazioni classificate
-SEGRETE o CONFIDENZIALI ai sensi dell’ordinanza del 4 luglio 20074 sulla
+SEGRETE o CONFIDENZIALI ai sensi dell’ordinanza del 4 luglio 20075 sulla
 protezione delle informazioni.
 Art. 4
 
@@ -133,7 +137,7 @@ procedimenti amministrativi (lista positiva o negativa).
 
 iscrizioni.
 
-4
+5
 
 2
 
@@ -176,7 +180,7 @@ Firma
 
 PA una firma elettronica qualificata, basata su un certificato qualificato rilasciato da
 un prestatore riconosciuto di servizi di certificazione secondo la legge federale del
-19 dicembre 20035 sui servizi di certificazione nel campo della firma elettronica
+19 dicembre 20036 sui servizi di certificazione nel campo della firma elettronica
 (prestatore riconosciuto).
 2 Una firma elettronica riconosciuta ai sensi dell’articolo 21a capoverso 2 PA non è
 
@@ -196,7 +200,7 @@ Se non è accessibile sulla piattaforma di trasmissione utilizzata dall’autori
 figura nella lista del prestatore riconosciuto, il certificato qualificato munito del
 codice per la verifica della firma deve essere allegato all’invio.
 
-5
+6
 
 RS 943.03
 
@@ -238,10 +242,8 @@ b.
 
 stabilire inequivocabilmente il momento della notificazione; e
 
-c.
-
-trasmettere la decisione in forma criptata fino alla notificazione.
-
+c.7 proteggere la decisione, fino alla notificazione, da modifiche e da accessi
+non autorizzati.
 3 Le decisioni sono trasmesse in formato PDF/A, gli allegati in formato PDF.
 4 Le decisioni sono provviste di una firma elettronica qualificata basata su un certifi-
 
@@ -251,6 +253,11 @@ cato qualificato rilasciato da un prestatore riconosciuto.
 firmate singolarmente da un rappresentante dell’autorità, le decisioni possono essere
 munite di una firma elettronica prodotta da un prestatore riconosciuto e creata con
 mezzi sui quali il titolare ha l’esclusivo controllo.
+6 Il Dipartimento federale delle finanze stabilisce le direttive tecniche e organiz-
+
+zative, nonché il formato dei dati per la notificazione di fatture aventi carattere di
+decisione. Determina la firma elettronica da utilizzare; questa deve essere basata su
+un certificato rilasciato da un prestatore riconosciuto di servizi.8
 Art. 10
 
 Momento della notificazione
@@ -258,15 +265,27 @@ Momento della notificazione
 1 Se l’autorità trasmette la decisione a una casella di posta elettronica, il momento in
 
 cui l’invio è scaricato dal destinatario è considerato il momento della notificazione.
-2 Se è indirizzata a una casella di posta elettronica del destinatario, installata previa
 
-identificazione del titolare su una piattaforma di trasmissione riconosciuta, la notificazione è considerata primo tentativo di consegna ai sensi dell’articolo 20 capoverso 2bis PA.
+7
+8
 
 4
+
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6069).
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012 (RU 2012 6069).
 
 Comunicazione per via elettronica
 
 172.021.2
+
+2 Se è indirizzata a una casella di posta elettronica del destinatario, installata previa
+
+identificazione del titolare su una piattaforma di trasmissione riconosciuta, la notificazione è considerata primo tentativo di consegna ai sensi dell’articolo 20 capoverso 2bis PA.
+3 Le fatture aventi carattere di decisione, che non sono state trasmesse a una casella
+
+di posta elettronica del destinatario, sono considerate notificate 30 giorni dopo
+l’accredito dell’importo della fattura.9
 
 Sezione 4: Cambio del supporto
 Art. 11
@@ -313,13 +332,25 @@ Art. 13
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 17 ottobre 20076 concernente la comunicazione per via elettronica
+L’ordinanza del 17 ottobre 200710 concernente la comunicazione per via elettronica
 nell’ambito di un procedimento amministrativo è abrogata.
+
+9
+10
+
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012 (RU 2012 6069).
+[RU 2007 5093]
+
+5
+
+172.021.2
 Art. 14
+
+Procedura amministrativa
 
 Modifica del diritto vigente
 
-...7
+…11
 Art. 15
 
 Entrata in vigore e validità
@@ -329,16 +360,8 @@ Entrata in vigore e validità
 
 2016.
 
-6
-7
-
-[RU 2007 5093]
-La modifica può essere consultata alla RU 2010 3031.
-
-5
-
-172.021.2
+11
 
 6
 
-Procedura amministrativa
+La mod. può essere consultata alla RU 2010 3031.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/408"
 title: "Ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures administratives (OCEl-PA)"
 short: "OCEl-PA"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-408-20110101-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-408-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ dans le cadre de procédures administratives
 
 172.021.2
 
-du 18 juin 2010 (Etat le 1er janvier 2011)
+(OCEl-PA)1
+du 18 juin 2010 (Etat le 1er décembre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 11b, al. 2, 21a, al. 1, et 34, al. 1bis, de la loi fédérale du 20 décembre 1968
-sur la procédure administrative (PA)1,
-vu la disposition finale de la modification du 17 juin 2005 de la PA2,
+sur la procédure administrative (PA)2,
+vu la disposition finale de la modification du 17 juin 2005 de la PA3,
 arrête:
 
 Section 1
@@ -53,14 +54,17 @@ Plateformes reconnues de messagerie sécurisée
 
 Par plateformes reconnues de messagerie sécurisée (plateformes) ont entend celles
 qui le sont conformément à l’art. 3 de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures
-en matière de poursuite pour dettes et de faillite3.
+en matière de poursuite pour dettes et de faillite4.
 
 RO 2010 3031
 1
-RS 172.021
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6069).
 2
-RO 2006 2197
+RS 172.021
 3
+RO 2006 2197
+4
 RS 272.1
 
 1
@@ -95,7 +99,7 @@ si, selon ce répertoire, la communication électronique est admise par l’auto
 
 procédures au cours desquelles sont traitées des informations classifiées SECRET ou
 CONFIDENTIEL au sens de l’ordonnance du 4 juillet 2007 concernant la protection
-des informations4 en inscrivant une mention à cet effet dans le répertoire.
+des informations5 en inscrivant une mention à cet effet dans le répertoire.
 Art. 4
 
 Répertoire
@@ -142,7 +146,7 @@ positive ou négative).
 
 toire et leur actualisation.
 
-4
+5
 
 2
 
@@ -188,7 +192,7 @@ Signature
 
 ture électronique qualifiée basée sur un certificat qualifié qui émane d’un fournisseur
 reconnu de services de certification au sens de la loi fédérale du 19 décembre 2003
-sur la signature électronique5 (fournisseur reconnu).
+sur la signature électronique6 (fournisseur reconnu).
 2 Une signature électronique reconnue au sens de l’art. 21a, al. 2, PA n’est pas
 
 requise lorsque l’identification de l’expéditeur et l’intégrité de la communication
@@ -207,7 +211,7 @@ Le certificat qualifié contenant la clé de vérification de signature est join
 s’il n’est pas accessible sur la plateforme utilisée par l’autorité ni mentionné dans
 l’annuaire du fournisseur reconnu.
 
-5
+6
 
 RS 943.03
 
@@ -254,10 +258,8 @@ b.
 
 d’enregistrer de manière précise le moment de la notification, et
 
-c.
-
-de chiffrer la communication jusqu’au destinataire.
-
+c.7 de protéger la communication jusqu’au destinataire de toute modification et
+de toute prise de connaissance par des personnes non autorisées.
 3 Les décisions sont en format PDF/A, les pièces annexées en format PDF.
 4 Les décisions sont munies d’une signature électronique qualifiée basée sur un
 
@@ -268,7 +270,27 @@ lement par un représentant de l’autorité sont notifiées, elles peuvent êtr
 d’une signature électronique qui fait l’objet d’un certificat délivré par un fournisseur
 reconnu et qui a été créée par des moyens dont seul le titulaire du certificat détient le
 contrôle.
+6 Le Département fédéral des finances fixe les spécifications techniques, les modali-
+
+tés d’organisation et le format des données applicables à la notification des factures
+à caractère de décision. Il détermine la signature électronique à utiliser; celle-ci doit
+être basée sur un certificat émanant d’un fournisseur reconnu.8
+
+7
+8
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6069).
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6069).
+
+Communication électronique
+
 Art. 10
+
+172.021.2
 
 Moment de la notification
 
@@ -280,12 +302,10 @@ est réputée avoir lieu au moment où l’envoi est téléchargé par celui-ci.
 ouverte, après identification du détenteur, sur une plateforme reconnue, le dépôt de
 l’envoi dans cette boîte postale électronique est réputé être une première tentative
 infructueuse de distribution au sens de l’art. 20, al. 2bis, PA.
+3 Les factures à caractère de décision qui n’ont pas été envoyées dans une boîte
 
-4
-
-Communication électronique
-
-172.021.2
+électronique du destinataire sont réputées notifiées 30 jours après réception de leur
+montant.9
 
 Section 4
 
@@ -332,6 +352,17 @@ l’attestation selon laquelle ce document est conforme à l’écrit communiqu�
 
 signée.
 
+9
+
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6069).
+
+5
+
+172.021.2
+
+Procédure administrative
+
 Section 5
 
 Dispositions finales
@@ -341,12 +372,12 @@ Art. 13
 Abrogation du droit en vigueur
 
 L’ordonnance du 17 octobre 2007 sur la communication électronique dans le cadre
-d’une procédure administrative6 est abrogée.
+d’une procédure administrative10 est abrogée.
 Art. 14
 
 Modification du droit en vigueur
 
-...7
+...11
 Art. 15
 
 Entrée en vigueur et durée de validité
@@ -354,16 +385,10 @@ Entrée en vigueur et durée de validité
 1 La présente ordonnance entre en vigueur le 1er janvier 2011.
 2 Les art. 3, al. 2 et 3, et 4, al. 3, ont effet jusqu’au 31 décembre 2016.
 
+10
+11
+
 6
-7
 
 [RO 2007 5093]
-La modification peut être consultée au RO 2010 3031.
-
-5
-
-172.021.2
-
-6
-
-Procédure administrative
+La mod. peut être consultée au RO 2010 3031.
