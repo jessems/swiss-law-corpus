@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Bundesgesetz vom 20. März 2009 über das Bundespatentgericht (Patentgerichtsgesetz, PatGG)"
 short: "PatGG"
 lang: "de"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20120401-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.41
 
 (Patentgerichtsgesetz, PatGG)
-vom 20. März 2009 (Stand am 1. April 2012)
+vom 20. März 2009 (Stand am 1. Dezember 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 191a Absatz 3 der Bundesverfassung1,
@@ -207,11 +207,9 @@ Amtsdauer
 1 Die Amtsdauer der Richterinnen und Richter beträgt sechs Jahre. Die Wiederwahl
 
 ist zulässig.
-2 Richterinnen und Richter scheiden am Ende des Jahres aus ihrem Amt aus, in dem
+2 Richter und Richterinnen scheiden am Ende des Jahres aus ihrem Amt aus, in dem
 
-sie das ordentliche Rücktrittsalter nach den Bestimmungen des Bundespersonalgesetzes vom 24. März 20005 erreichen. Sind sie zu diesem Zeitpunkt noch mit
-hängigen Verfahren befasst, so können sie im Einvernehmen mit der Gerichtsleitung
-mit deren Erledigung betraut werden.
+sie das 68. Altersjahr vollenden.5
 3 Frei gewordene Stellen werden für den Rest der Amtsdauer wieder besetzt.
 
 Art. 14
@@ -255,11 +253,14 @@ Präsidium
 amtlichen Richter zur Präsidentin beziehungsweise zum Präsidenten des Bundespatentgerichts.
 
 5
+
 6
 
 4
 
-SR 172.220.1
+Fassung gemäss Ziff. I 2 des BG vom 16. März 2012 (Änderung des Höchstalters für
+Richter und Richterinnen), in Kraft seit 1. Dez. 2012 (AS 2012 5647;
+BBl 2011 8995 9013).
 Aufgehoben durch Anhang Ziff. 5 des BG vom 17. Juni 2011 (Gesuche um Aufhebung
 der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
 
