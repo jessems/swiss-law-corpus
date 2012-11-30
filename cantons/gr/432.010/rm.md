@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "432.010"
 title: "Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
 lang: "rm"
-version: "2008-09-15"
-source: "https://www.lexfind.ch/tolv/46532/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/46533/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8723"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ basegn dal martgà da lavur saja avant maun.
 
 lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5027; entrà
 en vigur il 1. da schaner 2007; vala mo per il text tudestg
-1-1-2009
+1-12-2012
 
 1
 
@@ -130,13 +130,13 @@ Il post da revisiun po vegnir elegì ed incumbensà a temp limità u illimità.
 
 2
 
-1-1-2009
+1-12-2012
 
-O tar la lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials
+O tar la lescha davart lieus da scolaziun en ils fatgs da la sanadad e
 
 2.
 
-432.010
+432.010 socials
 
 GESTIUN E CONTABILITAD
 
@@ -164,46 +164,60 @@ L'amortisaziun d'investiziuns materialas sa drizza tenor las disposiziuns Amorti
 da la legislaziun chantunala davart las finanzas concernent l'amortisaziun activaziuns
 da la facultad administrativa.
 2
-En il rom da la contribuziun chantunala permessa èn admissiblas
-amortisaziuns extraordinarias sin las investiziuns materialas.
-3
-Activaziuns èn admissiblas mo per las expensas d'investiziun e mo en il
-rom dal preventiv approvà. Acquisiziuns sut 200 000 francs na ston betg
-vegnir activadas.
-Art. 10
-1
-Retenziuns
-Per cuvrir perditas smanatschantas, ston vegnir furmadas retenziuns.
-2
-Sche meds finanzials approvads en il preventiv na vegnan betg duvrads
-per acquisiziuns u per projects entaifer la perioda da quint, pon vegnir
-fatgas retenziuns.
-3
-Las retenziuns ston vegnir cumprovadas avertamain, impundidas
-confurm a lur destinaziun e schliadas uschespert che las premissas èn
-scadidas.
-Art. 11
-1
-Valitaziun
-Il chapital en circulaziun vegn valità tenor princips commerzials.
-2
-La facultad investida dastga vegnir bilantschada maximalmain per sia
-valur d'acquisiziun u da producziun e cun deducir las amortisaziuns
-necessarias.
-1) ussa art. 65 e 59 da la lescha dal persunal, DG 170.400
+... 2)
+3 3)
+Activaziuns èn admissiblas mo per las expensas d'investiziun e mo en
+il rom dal budget approvà. Expensas d'investiziun per bains d'investiziun
+materials sut 200 000 francs per unitad na ston betg vegnir activadas.
 
-1-1-2009
+1) ussa art. 65 e 59 da la lescha dal persunal, DG 170.400
+2) abolì
+
+tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en
+connex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da
+settember 2012 per il 1. da december 2012
+3) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en connex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+1-12-2012
 
 3
 
 432.010
 
+Retenziuns
+e reservas liadas
+ad in intent 1)
+
+Valitaziun
+
+Surplis d'expensas e dal retgav
+
 O tar la lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials
 
+Art. 10
+1
+Per cuvrir perditas smanatschantas, ston vegnir furmadas retenziuns.
+2 2)
+Sche meds budgetads ch'èn approvads na vegnan betg duvrads per
+acquisiziuns u per projects entaifer la perioda da quint, pon vegnir fatgas
+reservas liadas ad in intent.
+3 3)
+Las retenziuns e las reservas liadas ad in intent ston vegnir
+cumprovadas avertamain, impundidas confurm a lur destinaziun e
+schliadas uschespert che las premissas èn scadidas.
+Art. 11
+1 4)
+Il chapital en circulaziun vegn valità tenor princips commerzials. Ils
+meds finanzials liquids, las pretensiuns e las posiziuns transitoricas
+activas vegnan valitadas per la valur nominala, las vaglias per la valur da
+bursa il di da referenza da la bilantscha, las vaglias senza valur da bursa
+per ils custs d'acquisiziun.
+2
+La facultad investida dastga vegnir bilantschada maximalmain per sia
+valur d'acquisiziun u da producziun e cun deducir las amortisaziuns
+necessarias.
 3
-
 Il chapital ester vegn valità a la valur nominala.
-
 Art. 12
 In surpli d'expensas che vegn chaschunà da custs betg renconuschids u
 da perditas da las entradas sto vegnir transportà en la bilantscha
@@ -211,23 +225,36 @@ uschenavant ch'el na po betg vegnir cuvrì da l'agen chapital.
 2
 In surpli dal retgav sto vegnir transportà en la bilantscha e vegnir duvrà
 per cuvrir ils surplis d'expensas.
-
-Surplis d'expensas e dal retgav
-
 1
 
-Emprest ed investiziun da chapital
-ester
+1) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en con-
 
-1
+nex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+2) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en connex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+3) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en connex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+4) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en connex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+
+4
+
+1-12-2012
+
+O tar la lescha davart lieus da scolaziun en ils fatgs da la sanadad e
+
+432.010 socials
 
 Art. 13
-L'administraziun da finanzas e da liquiditad sto vegnir fatga tenor criteris
-economics.
-2
-Il center da furmaziun è liber en la tscherna dals instituts da finanzas.
-Avant ch'emprestar chapital ester ed avant che investir meds finanzials sto
-el consultar l'administraziun chantunala da finanzas.
+1 1)
+Las investiziuns ed ils debits ston vegnir administrads tenor criteris Emprest ed investiziun da chapital
+economics ed orientads a la ristga.
+ester
+2 2)
+Il center da furmaziun sto observar – cun investir meds finanzials e
+cun surpigliar chapital ad emprest – las prescripziuns da la regenza per
+l'administraziun da la tresoraria dal chantun.
 3
 Il chantun po conceder al center da furmaziun emprests da daners per
 finanziar investiziuns materialas. Ils emprests da daners ston vegnir
@@ -235,123 +262,137 @@ tschainsids tenor las cundiziuns dal martgà e pajads enavos en la
 dimensiun d'amortisaziuns da las investiziuns materialas.
 
 3.
-Directivas dal
-preventiv
 
-Approvaziun dal
-preventiv
+PROCEDURA DA PREVENTIV
 
 Art. 14
 1
-Il preventiv sto vegnir fatg tenor las directivas formalas e materialas dal
+Il preventiv sto vegnir fatg tenor las directivas formalas e materialas dal Directivas dal
+preventiv
 departament.
 2
 Areguard l'utilisaziun da persunal e da meds materials valan las
 directivas per l'administraziun chantunala exclusivamain confurm al senn
 ed en moda pauschala.
 Art. 15
-La regenza approvescha il preventiv dal center da furmaziun suenter ch'il
+1
+La regenza approvescha il preventiv dal center da furmaziun suenter ch'il Approvaziun dal
+preventiv
 cussegl grond ha approvà la contribuziun chantunala necessaria.
 2
 Il preventiv approvà è liant. En cas da divergenzas considerablas
 areguard il preventiv ch'èn relevantas per in deficit sto l'emprim vegnir
 dumandada l'approvaziun dal departament.
-1
 
 4.
-Calculaziun da la
-contribuziun
-
-4
-
-PROCEDURA DA PREVENTIV
 
 CONTRIBUZIUN CHANTUNALA E QUINT ANNUAL
 
 Art. 16
 1
-La fixaziun da la contribuziun chantunala vegn fatga da l'uffizi fin mez
+La fixaziun da la contribuziun chantunala vegn fatga da l'uffizi fin mez Calculaziun da la
+contribuziun
 avrigl da l'onn suandant.
-
-1-1-2009
-
-O tar la lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials
-
-432.010
-
+2
 La contribuziun chantunala cuvra il deficit da gestiun imputabel a 100
 pertschient.
-3
-Imputablas èn unicamain las expensas che sa dattan da l'organisaziun
-adequata ed economica dal manaschi e che stattan en in connex direct cun
-l'adempliment da l'incarica da prestaziun.
-2
 
-Art. 17
-1
-En il quint annual dal chantun duai sche pussaivel vegnir cumpigliada Registraziun da la
-contribuziun
-l'entira contribuziun da gestiun per l'onn current respectiv.
-2
-Sche pajaments parzials pli pitschens èn necessaris pervia d'in basegn da
-liquiditad pli pitschen dal center da furmaziun fin la fin da l'onn en
-cumparegliaziun cun l'eventuala contribuziun da gestiun, sto la differenza
-vegnir messa a quint transitoricamain al quint dal chantun en il rom dal
-credit deliberà.
-3
-Il center da furmaziun sto communitgar la bilantscha presumptiva fin il
-pli tard la fin da schaner da l'onn suandant.
-Art. 18
-1
-Il chantun presta al center da furmaziun pajaments parzials fin a 100 Pajaments
-parzials
-pertschient da la contribuziun da gestiun probabla per l'onn current.
-2
-Ils pajaments parzials ston vegnir coordinads cun ils basegns da
-liquiditad dal center da furmaziun.
-Art. 19
-Cun approvar il quint annual fixescha la regenza la contribuziun Fixaziun da la
-contribuziun
-chantunala al center da furmaziun.
-Art. 20
-1
-Il rapport annual ed il quint annual revedì ston vegnir suttamess a la Rapport e quint
-annual
-regenza per l'approvaziun fin mez matg da l'onn suandant.
-2
-Els vegnan rendids enconuschents al cussegl grond en la sessiun da
-zercladur da l'onn suandant.
+1) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en con-
 
-5.
-
-ACQUISIZIUN DA SPAZI
-
-Art. 21
-1
-Il center da furmaziun po prender a fit tant sco pussaivel per tut las Affittaziun da
-localitads
-partiziuns il medem lieu e far in contract da locaziun a lunga vista.
-2
-El po surpigliar dal tuttafatg ils custs per la cumplettaziun d'in object da
-locaziun ed activar quests custs sco expensas d'investiziun.
-
-1-1-2009
+nex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+2) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en connex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+1-12-2012
 
 5
 
 432.010
 
 O tar la lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials
+Imputablas èn unicamain las expensas che sa dattan da l'organisaziun
+adequata ed economica dal manaschi e che stattan en in connex direct cun
+l'adempliment da l'incarica da prestaziun.
+3
+
+Registraziun da la
+contribuziun
+
+Pajaments
+parzials
+
+Fixaziun da la
+contribuziun
+
+Rapport e quint
+annual
+
+Art. 17
+1
+En il quint annual dal chantun duai sche pussaivel vegnir cumpigliada
+l'entira contribuziun da gestiun per l'onn current respectiv.
+2 1)
+Sche pajaments parzials pli pitschens èn necessaris pervia d'in basegn
+da liquiditad pli pitschen dal center da furmaziun fin la fin da l'onn en
+cumparegliaziun cun l'eventuala contribuziun da gestiun, sto la differenza
+vegnir messa a quint transitoricamain al quint dal chantun.
+3
+Il center da furmaziun sto communitgar la bilantscha presumptiva fin il
+pli tard la fin da schaner da l'onn suandant.
+Art. 18
+1
+Il chantun presta al center da furmaziun pajaments parzials fin a 100
+pertschient da la contribuziun da gestiun probabla per l'onn current.
+2
+Ils pajaments parzials ston vegnir coordinads cun ils basegns da
+liquiditad dal center da furmaziun.
+Art. 19
+Cun approvar il quint annual fixescha la regenza la contribuziun
+chantunala al center da furmaziun.
+Art. 20
+1
+Il rapport annual ed il quint annual revedì ston vegnir suttamess a la
+regenza per l'approvaziun fin mez matg da l'onn suandant.
+2
+Els vegnan rendids enconuschents al cussegl grond en la sessiun da
+zercladur da l'onn suandant.
+
+5.
+Affittaziun da
+localitads
+
+ACQUISIZIUN DA SPAZI
+
+Art. 21
+1
+Il center da furmaziun po prender a fit tant sco pussaivel per tut las
+partiziuns il medem lieu e far in contract da locaziun a lunga vista.
+2
+El po surpigliar dal tuttafatg ils custs per la cumplettaziun d'in object da
+locaziun ed activar quests custs sco expensas d'investiziun.
+
+1) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en con-
+
+nex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+
+6
+
+1-12-2012
+
+O tar la lescha davart lieus da scolaziun en ils fatgs da la sanadad e
 
 III.
 
-Contribuziuns da
-fin ussa
+432.010 socials
+
+Pajaments da contribuziuns ad ulteriurs lieus da
+scolaziun en il chantun
 
 Art. 22
 1
-Lieus da scolaziun, als quals il chantun paja gia contribuziuns, vegnan
-subvenziunads dal chantun tenor las regulaziuns vertentas, e quai fin a
+Lieus da scolaziun, als quals il chantun paja gia contribuziuns, vegnan Contribuziuns da
+subvenziunads dal chantun tenor las regulaziuns vertentas, e quai fin a fin ussa
 l'entrada en vigur da las disposiziuns da finanziaziun da la legislaziun
 davart la furmaziun professiunala u fin ch'ina cunvegna da prestaziun
 regla ils pajaments da contribuziuns.
@@ -361,16 +402,13 @@ l'entrada en vigur da questa ordinaziun ston far ina cunvegna da
 prestaziun fin la fin da l'onn 2006.
 
 IV.
-Midadas dal dretg
-vertent
-
-Pajaments da contribuziuns ad ulteriurs lieus da
-scolaziun en il chantun
 
 Disposiziuns finalas
 
 Art. 23
+Midadas dal dretg
 Ils relaschs qua sutvart vegnan midads sco suonda:
+vertent
 1. Conclus davart l'assegnaziun da secturs specifics als departaments
 dals 15 da december 1986 (DG 170.325)
 
@@ -387,12 +425,10 @@ d'edifizis e da la cassa per donns elementars sco er il cussegl da scola
 dal center da furmaziun per la sanadad ed ils fatgs socials pon fixar
 autras regulaziuns equivalentas per lur collavuraturs.
 
-Entrada en vigur
-
-6
-
 Art. 24
-Questa ordinaziun entra en vigur retroactivamain per il 1. da december
+Questa ordinaziun entra en vigur retroactivamain per il 1. da december Entrada en vigur
 2004.
 
-1-1-2009
+1-12-2012
+
+7
