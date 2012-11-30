@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordinanza 2 del 10 maggio 2000 concernente la legge sul lavoro (OLL 2) (Disposizioni speciali per determinate categorie di aziende e di lavoratori)"
 short: "OLL 2"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20100101-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ concernente la legge sul lavoro
 (OLL 2)
 (Disposizioni speciali per determinate categorie di aziende
 e di lavoratori)
-del 10 maggio 2000 (Stato 1° gennaio 2010)
+del 10 maggio 2000 (Stato 1° dicembre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 27 della legge del 13 marzo 19641 sul lavoro (legge),
@@ -89,7 +89,8 @@ diurno e il lavoro serale
 
 La durata del lavoro diurno e serale del singolo lavoratore può essere estesa fino a
 un massimo di 17 ore, incluse le pause e lo straordinario, purché sia garantito, nella
-media di una settimana civile, un riposo giornaliero di almeno dodici ore consecutive. Il riposo giornaliero fra due periodi d’impiego è di almeno otto ore consecutive.
+media di una settimana civile, un riposo giornaliero di almeno 12 ore consecutive. Il
+riposo giornaliero fra due periodi d’impiego è di almeno otto ore consecutive.
 Art. 6
 
 Prolungamento della durata massima della settimana lavorativa
@@ -100,7 +101,7 @@ Art. 73
 
 Prolungamento della settimana lavorativa
 
-1 I singoli lavoratori possono essere occupati sino a undici giorni consecutivi se:
+1 I singoli lavoratori possono essere occupati sino a 11 giorni consecutivi se:
 
 a.
 
@@ -177,23 +178,22 @@ Art. 9
 
 Riduzione della durata del riposo giornaliero
 
-Il riposo giornaliero di lavoratori adulti può essere ridotto fino a nove ore, a condizione che nella media di due settimane sia di dodici ore.
+Il riposo giornaliero di lavoratori adulti può essere ridotto fino a nove ore, a condizione che nella media di due settimane sia di 12 ore.
 Art. 10
 
 Durata del lavoro notturno
 
 1 In caso di lavoro notturno, la durata del lavoro giornaliero per singolo lavoratore
 
-adulto non può superare nove ore e deve essere compresa in uno spazio di dodici
-ore, pause incluse. Al lavoratore va garantito un riposo giornaliero di dodici ore e un
-riposo settimanale di 48 ore consecutive.
+adulto non può superare nove ore e deve essere compresa in uno spazio di 12 ore,
+pause incluse. Al lavoratore va garantito un riposo giornaliero di 12 ore e un riposo
+settimanale di 48 ore consecutive.
+
 4
 5
 
-Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6549).
+Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6549).
 
 3
 
@@ -201,10 +201,9 @@ Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 
 Tutela dei lavoratori
 
-2 Il lavoro notturno può essere compreso in uno spazio di dodici ore se è seguito da
+2 Il lavoro notturno può essere compreso in uno spazio di 12 ore se è seguito da un
 
-un periodo di riposo di almeno dodici ore, se è disponibile un luogo per coricarsi e
-se:
+periodo di riposo di almeno 12 ore, se è disponibile un luogo per coricarsi e se:
 a.
 
 la durata del lavoro è di dieci ore al massimo ed è costituita in gran parte da
@@ -212,19 +211,19 @@ tempo di presenza; o
 
 b.
 
-il lavoro effettivo dura otto ore al massimo; in tal caso le dodici ore sono
+il lavoro effettivo dura otto ore al massimo; in tal caso le 12 ore sono
 interamente considerate tempo di lavoro.6
 
 3 In caso di lavoro notturno che inizia dopo le 04.00 o finisce prima delle 01.00, la
 
 durata del lavoro giornaliero è compresa in uno spazio di 17 ore al massimo. Se il
 lavoro giornaliero inizia prima delle 05.00 o termina dopo le 24.00, la durata minima
-del riposo giornaliero è di almeno dodici ore nella media di una settimana civile. In
+del riposo giornaliero è di almeno 12 ore nella media di una settimana civile. In
 questo caso, la durata del riposo giornaliero fra due periodi di lavoro è di almeno
 otto ore.
 4 In caso di lavoro notturno, la durata del lavoro giornaliero può ammontare al mas-
 
-simo a undici ore in uno spazio di 13 ore a condizione che non superi nove ore nella
+simo a 11 ore in uno spazio di 13 ore a condizione che non superi nove ore nella
 media di una settimana civile.
 5 Il lavoro notturno non alternato a un lavoro diurno può essere svolto per un massimo di sei notti su sette notti consecutive, purché la settimana di cinque giorni sia
 garantita nella media dell’anno civile.
@@ -256,6 +255,7 @@ Riposo compensativo per il lavoro effettuato nei giorni festivi
 
 Il riposo compensativo per il lavoro effettuato nei giorni festivi può essere accordato
 in blocco per un anno civile.
+
 6
 
 4
@@ -275,8 +275,7 @@ Semigiornata libera settimanale
 
 periodo di otto settimane al massimo.
 2 La semigiornata libera settimanale può essere accordata in forma cumulata per un
-periodo di dodici settimane al massimo nelle aziende soggette a forti fluttuazioni
-stagionali.
+periodo di 12 settimane al massimo nelle aziende soggette a forti fluttuazioni stagionali.
 3 La semigiornata libera settimanale può essere ridotta da otto a sei ore consecutive.
 Essa deve essere accordata il mattino fino alle 12.00 o il pomeriggio a partire dalle
 14.00. La perdita di ore di riposo dovuta alla riduzione deve essere accordata in
@@ -538,7 +537,7 @@ per tutta la notte durante due giorni alla settimana, per gli altri giorni a par
 
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
 (RU 2004 3045).
-Introdotto dal n. I dell’O del 10 mar. 2006 (RU 2006 963).
+Introdotto dal n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 963).
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
 (RU 2004 3045).
 
@@ -546,11 +545,9 @@ Ordinanza 2 concernente la legge sul lavoro
 
 822.112
 
-2 Ai negozi delle panetterie, pasticcerie e confetterie e al personale di vendita
+2 Ai negozi delle panetterie, pasticcerie e confetterie e al personale di vendita in essi
 
-in essi
 occupato si applicano l’articolo 4 capoverso 2 per tutta la domenica, nonché gli articoli 12 capoverso 2 e 13.
-
 3 Sono considerate panetterie, pasticcerie e confetterie le aziende che producono
 
 articoli di panetteria, pasticceria e confetteria nonché i relativi negozi, purché vendano prevalentemente gli articoli di propria produzione.
@@ -602,8 +599,7 @@ lo 12 capoverso 2 invece dell’articolo 12 capoverso 1.
 21
 22
 
-Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
+Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
 (RU 2004 3045).
 
@@ -886,16 +882,15 @@ bazioni nei servizi di volo.
 3 Per personale a terra della navigazione aerea si intendono i lavoratori che forni-
 
 scono prestazioni volte a garantire il buon funzionamento dei servizi di volo.
-Art. 48
+Art. 4832
 
 Aziende di costruzione e di manutenzione di impianti ferroviari
 
 Alle aziende di costruzione e di manutenzione di impianti ferroviari e ai lavoratori in
 esse occupati nei lavori di manutenzione e di rinnovamento di impianti ferroviari si
-applica l’articolo 4 per tutta la notte e tutta la domenica sempreché il lavoro notturno
-e domenicale, segnatamente agli impianti delle linee ferroviarie e di approvvigionamento in energia elettrica nonché ai dispositivi per il comando e la sicurezza
-della circolazione ferroviaria, sia necessario per garantire il buon funzionamento dei
-servizi ferroviari.
+applica l’articolo 4 per tutta la notte e tutta la domenica, nonché l’articolo 12 capoverso 1, sempreché il lavoro notturno e domenicale, segnatamente agli impianti delle
+linee ferroviarie e di approvvigionamento in energia elettrica nonché ai dispositivi
+per il comando e la sicurezza della circolazione ferroviaria, sia necessario per garantire il buon funzionamento dei servizi ferroviari.
 Art. 49
 
 Aziende d’approvvigionamento in energia e acqua
@@ -909,7 +904,19 @@ rifiuti domestici
 
 Alle aziende di depurazione delle acque di scarico e di smaltimento dei rifiuti domestici e ai lavoratori in esse occupati per l’esercizio e la manutenzione degli impianti
 si applica l’articolo 4 per tutta la notte, tutta la domenica e per il lavoro continuo.
+
+32
+
+14
+
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6009).
+
+Ordinanza 2 concernente la legge sul lavoro
+
 Art. 51
+
+822.112
 
 Aziende di pulizia
 
@@ -919,16 +926,10 @@ lentemente in un’azienda assoggettata alla presente ordinanza si applicano le 
 disposizioni speciali concernenti la categoria interessata, purché:
 a.
 
-14
-
 l’azienda che li impiega si avvalga effettivamente delle corrispondenti
 disposizioni speciali; e
 
-Ordinanza 2 concernente la legge sul lavoro
-
 b.
-
-822.112
 
 l’intervento del personale di pulizia di notte o la domenica sia necessario per
 il buon funzionamento dell’impresa che lo impiega.
@@ -943,9 +944,9 @@ Aziende per la trasformazione di prodotti agricoli
 1 Alle aziende per la trasformazione di prodotti agricoli e ai lavoratori in esse occu-
 
 pati si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 5, 8 capoverso 1, 9, 10 capoverso 1, 11, 12 capoverso 1, 13 e 14 capoverso 2,
-purché una trasformazione immediata sia necessaria per evitare un notevole deterioramento della qualità dei prodotti.32
+purché una trasformazione immediata sia necessaria per evitare un notevole deterioramento della qualità dei prodotti.33
 2 Gli articoli 5, 8 capoverso 1, 9, 10 capoverso 1 e 11 sono applicabili soltanto
-durante i periodi della raccolta per evitare un deperimento dei prodotti.33
+durante i periodi della raccolta per evitare un deperimento dei prodotti.34
 3 Sono considerate aziende per la trasformazione di prodotti agricoli le aziende che
 
 preparano, immagazzinano, trasformano, tengono in conto deposito o distribuiscono
@@ -956,19 +957,18 @@ Art. 53
 
 Diritto previgente: abrogazione
 
-L’ordinanza 2 del 14 gennaio 196634 per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate
+L’ordinanza 2 del 14 gennaio 196635 per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate
 categorie di aziende o di lavoratori) è abrogata.
-Art. 5435
+Art. 5436
 Art. 55
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2000.
-
-32
 33
 34
 35
+36
 
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
 (RU 2004 3045).
