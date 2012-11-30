@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/77949/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/77954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. August 2012)
+vom 25. Oktober 2004 (Stand 1. Dezember 2012)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -2054,10 +2054,7 @@ An Tagungen, Konferenzen und Sitzungen unter Arbeitnehmenden gelten die Ansätze
 
 § 157. Fahrten mit öffentlichen Verkehrsmitteln
 1
-Zur Benützung der öffentlichen Verkehrsmittel stehen unpersönliche
-Generalabonnemente zur Verfügung. Sind keine Generalabonnemente
-verfügbar, werden die belegten Auslagen unabhängig von der gewählten
-Bahnklasse nach Absatz 2 vergütet.
+…1)
 2
 Für Dienstreisen werden die Auslagen für die Benützung öffentlicher
 Verkehrsmittel bis zum doppelten Wert des günstigsten Halbtaxabonnementes zum vollen Fahrkartentarif vergütet. Darüber hinaus werden die
@@ -2080,7 +2077,7 @@ Entschädigung für Dienstfahrten
 
 § 160. Grundsatz
 1
-Für Dienstfahrten sind die öffentlichen Verkehrsmittel zu benützen, sofern dies nicht zu einem wesentlichen Zeitverlust führt. Für längere Fahrten stehen unpersönliche Generalabonnemente zur Verfügung.
+Für Dienstfahrten sind die öffentlichen Verkehrsmittel zu benützen, sofern dies nicht zu einem wesentlichen Zeitverlust führt.2)
 2
 Ist die Benützung des privaten Motorfahrzeuges unumgänglich, werden
 die effektiv gefahrenen Kilometer entschädigt. Massgebend ist die Distanz
@@ -2092,6 +2089,16 @@ Auf Amtsstellen, die über Dienstfahrzeuge verfügen, sind in erster Linie
 diese zu benützen.
 4
 Arbeitnehmende sind verpflichtet, andere Arbeitnehmende auf Dienstreisen unentgeltlich mitzuführen.
+
+1
+
+)
+)
+
+2
+
+§ 157 Absatz 1 aufgehoben am 12. März 2013.
+§ 160 Absatz 1 Fassung vom 12. März 2013.
 
 43
 
@@ -2745,9 +2752,6 @@ b) Amtsgerichtspräsident und Amtsgerichtspräsidentin;
 c) Nebenamtliche Mitglieder der Gerichte;
 d) Staatsschreiber oder Staatsschreiberin;
 e) Lehrpersonen der Volksschule;3)
-2
-Die Mitarbeiterbeurteilung für die Berufs- und Mittelschullehrpersonen
-richtet sich nach:
 1
 
 1
@@ -2765,6 +2769,10 @@ richtet sich nach:
 55
 
 126.3
+2
+
+Die Mitarbeiterbeurteilung für die Berufs- und Mittelschullehrpersonen
+richtet sich nach:
 a) RRB Nr. 1566 vom 24. Juni 1997;
 b) RRB Nr. 2868 vom 1. Dezember 1997;
 c) RRB Nr. 1062 vom 19. Mai 1998;
@@ -8696,4 +8704,5 @@ Bst. d);
 - 5. Juni 2012 am 1. Januar 2012 (Korrektur des Beschlusses vom 8. Mai 2012;
 § 239 LK 29 -25 Spalte 1);
 - 8. Mai 2012 am 1. August 2012;
-- 26. Juni 2012 am 1. August 2012.
+- 26. Juni 2012 am 1. August 2012;
+- 12. März 2013 am 1. Dezember 2012.
