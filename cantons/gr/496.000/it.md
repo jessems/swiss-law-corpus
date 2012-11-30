@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.000"
 title: "Gesetz über den Natur- und Heimatschutz im Kanton Graubünden"
 lang: "it"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/46128/it"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/46131/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8630"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ protezione della natura e del paesaggio, nella misura in cui il diritto cantonal
 4) RS 451
 5) RS 451
 
-1.7.2011
+1.12.2012
 
 1
 
@@ -117,7 +117,7 @@ informati.
 Durante l'esposizione pubblica i comuni e i proprietari fondiari interessati hanno la possibilità di prendere posizione.
 1
 
-1.7.2011
+1.12.2012
 
 Legge cantonale sulla protezione della natura e del paesaggio
 
@@ -171,7 +171,7 @@ del Cantone;
 f) riguardo alla decisione sui sussidi da concedere a grandi progetti in
 applicazione della presente legge.
 
-1.7.2011
+1.12.2012
 
 3
 
@@ -243,7 +243,7 @@ Su richiesta, il Governo può esonerare dall'obbligo di compensazione chi
 opera l'intervento in un paesaggio cantonale protetto o può ridurre tale
 obbligo. Nel fare questo considera in particolare le prestazioni ecologiche
 del Cantone e dei comuni e le misure di protezione già adottate.
-1.7.2011
+1.12.2012
 
 Legge cantonale sulla protezione della natura e del paesaggio
 
@@ -301,7 +301,7 @@ compensazione, questa va di principio prestata in natura.
 1) RS 451
 2) RS 451
 
-1.7.2011
+1.12.2012
 
 5
 
@@ -372,7 +372,7 @@ Art. 23
 A complemento della legislazione federale, nonché su riserva della
 legislazione federale e cantonale sulla caccia, il Governo può mettere
 
-1.7.2011
+1.12.2012
 
 Legge cantonale sulla protezione della natura e del paesaggio
 
@@ -433,7 +433,7 @@ protezione e può adottare le disposizioni necessarie a questo scopo.
 La messa sotto protezione di oggetti da parte del Cantone deve essere
 menzionata nel registro fondiario quale restrizione della proprietà di
 diritto pubblico.
-1.7.2011
+1.12.2012
 
 7
 
@@ -503,7 +503,7 @@ venale gli oggetti ai sensi dell'articolo 30:
 
 8
 
-1.7.2011
+1.12.2012
 
 Legge cantonale sulla protezione della natura e del paesaggio
 
@@ -562,7 +562,7 @@ temporanea o condizioni e oneri per la continuazione.
 Gli scavi vanno pianificati tempestivamente con il committente e portati
 avanti con rapidità.
 
-1.7.2011
+1.12.2012
 
 9
 
@@ -638,7 +638,7 @@ a) le spese computabili per la conservazione, il ripristino e la cura di siti
 caratteristici, gruppi di edifici e costruzioni singole degni di essere
 protetti, per il loro arredamento e i loro dintorni, nonché di siti
 archeologici;
-1.7.2011
+1.12.2012
 
 Legge cantonale sulla protezione della natura e del paesaggio
 
@@ -676,8 +676,8 @@ Se i sussidi superano il credito di preventivo autorizzato a carico del
 bilancio statale generale, per i provvedimenti non ricorrenti di protezione
 della natura e del paesaggio sono a disposizione mezzi dal Fondo della
 Lotteria intercantonale.
-3
-Non esiste alcun diritto inalienabile al versamento di sussidi dal Fondo
+3 1)
+Non esiste alcun diritto inalienabile al versamento di sussidi dai mezzi
 della lotteria intercantonale.
 
 V.
@@ -692,7 +692,10 @@ tivo.
 2
 Contro le decisioni del servizio specializzato relative a una licenza edilizia è data facoltà di ricorso presso il Tribunale amministrativo.
 
-1.7.2011
+1) Testo giusta appendice alla legge sulla gestione finanziaria del Cantone dei
+
+Grigioni, CSC 710.100; entrato in vigore il 1° dicembre 2012
+1.12.2012
 
 11
 
@@ -766,7 +769,7 @@ possibile.
 Se al contempo è presente un'infrazione contro le disposizioni della
 legislazione sulla pianificazione del territorio, viene applicata la procedura
 
-1.7.2011
+1.12.2012
 
 Legge cantonale sulla protezione della natura e del paesaggio
 
@@ -808,18 +811,18 @@ Art. 117
 L'attribuzione di rarità naturali e antichità senza padrone e di rilevante
 pregio scientifico si conforma alle disposizioni della legge cantonale
 sulla protezione della natura e del paesaggio (articolo 724).
-Art. 50
+Art. 50 5)
 Il Fondo per la protezione della natura e del patrimonio culturale viene Soppressione del
 per la
-soppresso e i mezzi a disposizione vengono trasferiti al Fondo della Lotte- Fondo
+soppresso e i mezzi a disposizione vengono trasferiti al finanziamento Fondo
 protezione della
-ria intercantonale.
+speciale Lotteria intercantonale.
 natura e del
 Art. 51
 1
-La presente legge è soggetta a referendum facoltativo 5).
+La presente legge è soggetta a referendum facoltativo 6).
 2
-Il Governo stabilisce la data dell'entrata in vigore della presente legge 6).
+Il Governo stabilisce la data dell'entrata in vigore della presente legge 7).
 
 patrimonio
 culturale
@@ -831,9 +834,12 @@ entrata in vigore
 2) AGS 1966, 92
 3) AGS 1975, 813
 4) CSC 210.100
-5) Il termine di referendum è scaduto inutilizzato il 26 gennaio 2011
-6) Posta in vigore il 1° maggio 2011 con DG del 18 aprile 2011
+5) Testo giusta appendice alla legge sulla gestione finanziaria del Cantone dei
 
-1.7.2011
+Grigioni, CSC 710.100; entrato in vigore il 1° dicembre 2012
+6) Il termine di referendum è scaduto inutilizzato il 26 gennaio 2011
+7) Posta in vigore il 1° maggio 2011 con DG del 18 aprile 2011
+
+1.12.2012
 
 13

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.000"
 title: "Gesetz über den Natur- und Heimatschutz im Kanton Graubünden"
 lang: "rm"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/46128/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/46131/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8630"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ chantunala davart la protecziun da la natira e da la patria, uschenavant
 4) CS 451
 5) CS 451
 
-1-7-2011
+1-12-2012
 
 1
 
@@ -124,7 +124,7 @@ Art. 5
 1
 Il chantun expona inventaris novs sco er actualisaziuns durant 30 dis
 publicamain en las vischnancas pertutgadas e tar il chantun e communitgescha l'exposiziun en l'organ da publicaziun uffizial da la vischnanca ed
-1-7-2011
+1-12-2012
 
 Lescha chantunala davart la protecziun da la natira e da la patria
 
@@ -180,7 +180,7 @@ c) en connex cun il relasch da disposiziuns executivas tar la legislaziun
 davart la protecziun da la natira e da la patria;
 1
 
-1-7-2011
+1-12-2012
 
 3
 
@@ -260,7 +260,7 @@ Art. 13
 Sch'in donn vi d'ina cuntrada protegida na sa lascha betg evitar tras
 intervenziuns tecnicas, considerond tut ils interess, sto vegnir prestada ina
 cumpensaziun reala. Exclus da l'obligaziun da vegnir cumpensads èn
-1-7-2011
+1-12-2012
 
 Lescha chantunala davart la protecziun da la natira e da la patria
 
@@ -304,17 +304,24 @@ Art. 15
 Objects che suttastattan a la protecziun dals biotops (objects da proteger) Objects da
 èn ils spazis da viver ch'èn degns da vegnir protegids en il senn da la proteger
 legislaziun federala 1).
+Art. 16
+1
+Il chantun fa e maina – applitgond la legislaziun federala 2) – in inventari Inventari
+dals biotops ch'èn degns da vegnir protegids e che han ina impurtanza chantunal
+regiunala e locala.
+2
+El resguarda en quest connex ils inventaris ed ils plans secturials da la
+confederaziun, ils plans directivs ed ils plans d'utilisaziun dal chantun e da
+las vischnancas sco er las datas da projects.
 
 1) CS 451
+2) CS 451
 
-1-7-2011
+1-12-2012
 
 5
 
 496.000
-
-Inventari
-chantunal
 
 Colliaziun e
 cumpensaziun
@@ -329,15 +336,6 @@ cumpensaziun
 
 Lescha chantunala davart la protecziun da la natira e da la patria
 
-Art. 16
-1
-Il chantun fa e maina – applitgond la legislaziun federala 1) – in inventari
-dals biotops ch'èn degns da vegnir protegids e che han ina impurtanza
-regiunala e locala.
-2
-El resguarda en quest connex ils inventaris ed ils plans secturials da la
-confederaziun, ils plans directivs ed ils plans d'utilisaziun dal chantun e da
-las vischnancas sco er las datas da projects.
 Art. 17
 1
 Il chantun e las vischnancas prendan mesiras per colliar spazis da viver
@@ -371,23 +369,16 @@ Ils retgavs che resultan da las taxas da cumpensaziun ston vegnir
 reservads dal tuttafatg per mesiras per revalitar objects da proteger.
 1
 
-1) CS 451
+B.
+Plantas protegidas dal chantun
 
 6
-
-1-7-2011
-
-Lescha chantunala davart la protecziun da la natira e da la patria
-
-B.
-
-496.000
 
 Protecziun da las spezias
 
 Art. 20
 1
-Per cumplettar la legislaziun federala po la regenza metter sut protecziun Plantas protegidas dal chantun
+Per cumplettar la legislaziun federala po la regenza metter sut protecziun
 ulteriuras plantas.
 2
 Igl è scumandà da cleger, da chavar or, da stgarpar or, da manar davent,
@@ -399,6 +390,13 @@ po l'autoritad ch'è cumpetenta permetter excepziuns.
 Il post spezialisà po permetter en cas singuls excepziuns da quest
 scumond per intents scientifics sco er per intents da scolaziun e per intents
 medicinals.
+
+1-12-2012
+
+Lescha chantunala davart la protecziun da la natira e da la patria
+
+496.000
+
 Art. 21
 1
 En enclegientscha cun las vischnancas pertutgadas po la regenza Territoris da
@@ -434,24 +432,13 @@ b) da prender cun sai, da trametter, da far amogna, d'exportar, da
 surlaschar ad autras persunas, da cumprar e da prender en fermanza
 nunautorisadamain tals animals – vivs u morts – inclusiv l'ova, las
 larvas, las poppas u ils gnieus, u da sa participar a talas acziuns.
-1
-
-1-7-2011
-
-7
-
-496.000
-
-Lescha chantunala davart la protecziun da la natira e da la patria
+3
 En il rom da l'approvaziun dal project u da la procedura da permissiun
 po l'autoritad ch'è cumpetenta permetter excepziuns.
 4
 Il post spezialisà po permetter en cas singuls excepziuns da quest
 scumond per intents scientifics u per intents da scolaziun.
-3
-
-Objects da
-proteger
+1
 
 III.
 
@@ -462,20 +449,28 @@ Protecziun da la patria
 EN GENERAL
 
 Art. 24
-Objects che suttastattan a la protecziun da la patria (objects da proteger)
+Objects che suttastattan a la protecziun da la patria (objects da proteger) Objects da
+proteger
 èn:
 a) maletgs da lieus, gruppas d'edifizis e singuls edifizis da valur sco er
 lur equipament e lur conturns ch'èn degns da vegnir mantegnids sco
-perditgas impurtantas da l'istorgia e da la cultura architectonica, u che
-caracteriseschan en moda considerabla ina cuntrada;
-b) bains culturals movibels d'impurtanza speziala per l'istorgia u per la
-scienza;
-c) lieus preistorics ed istorics sco er territoris d'impurtanza
-archeologica.
+
+1-12-2012
+
+7
+
+496.000
+
+Lescha chantunala davart la protecziun da la natira e da la patria
+
+b)
+c)
 
 2.
 Inventari
 chantunal
+
+TGIRA DA MONUMENTS
 
 Art. 25
 1
@@ -503,30 +498,31 @@ preventivas
 
 1
 
+Effects da la
+protecziun
+
+1
+
 8
 
-TGIRA DA MONUMENTS
+perditgas impurtantas da l'istorgia e da la cultura architectonica, u che
+caracteriseschan en moda considerabla ina cuntrada;
+bains culturals movibels d'impurtanza speziala per l'istorgia u per la
+scienza;
+lieus preistorics ed istorics sco er territoris d'impurtanza
+archeologica.
 
 Art. 27
 Per mantegnair il stadi existent u per evitar in donn che smanatscha per
 in object da proteger, pon il departament cumpetent u las vischnancas
 metter sut protecziun quest object per motivs da prevenziun ed ordinar las
 mesiras ch'èn necessarias per ses mantegniment.
-
-1-7-2011
-
-Lescha chantunala davart la protecziun da la natira e da la patria
-
-496.000
-
+2
 En quests cas sto vegnir inizià immediatamain la procedura per relaschar
 ina mesira da protecziun definitiva.
-2
-
 Art. 28
-1
-Las proprietarias ed ils proprietaris d'in object ch'è vegnì mess sut Effects da la
-protecziun èn obligads – uschenavant ch'igl è raschunaivel – da preservar protecziun
+Las proprietarias ed ils proprietaris d'in object ch'è vegnì mess sut
+protecziun èn obligads – uschenavant ch'igl è raschunaivel – da preservar
 quel da donns u da la perdita sco er da la destrucziun e da prender las
 mesiras necessarias per ses mantegniment.
 2
@@ -535,6 +531,13 @@ protegids u che ston vegnir examinads areguard la dignitad da protecziun,
 ston laschar far il post spezialisà cumpetent u las persunas spezialisadas
 che vegnan incumbensadas da quel, l'inspecziun al lieu e las retschertgas
 necessarias da l'object.
+
+1-12-2012
+
+Lescha chantunala davart la protecziun da la natira e da la patria
+
+496.000
+
 Art. 29
 1
 Intervenziuns en objects ch'il chantun ha mess sut protecziun ston vegnir Intervenziuns en
@@ -572,15 +575,6 @@ senn da l'artitgel 30, sch'i capitan ils suandants eveniments:
 a) sch'ins sto temair che l'object giaja a perder, vegnia donnegià u
 vegnia destruì;
 b) sche l'object vegn alienà (vendita, barat, donaziun, ingiant);
-1) DG 801
-
-1-7-2011
-
-9
-
-496.000
-
-Lescha chantunala davart la protecziun da la natira e da la patria
 c) sche l'object vegn exportà dal territori dal chantun.
 2
 L'alienaziun e l'export dals objects ston vegnir annunziads a temp al
@@ -588,15 +582,22 @@ departament cumpetent.
 3
 En cas da dispita decida il departament davart il dretg d'acquist public e
 davart l'autezza dal pretsch d'acquist.
-
-Obligaziuns dal
-chantun e da las
-vischnancas
-
 Art. 32
-Il chantun e las vischnancas èn obligads da conservar en moda
-professiunala, da tgirar e – sche pussaivel – da render accessibels al public
+Il chantun e las vischnancas èn obligads da conservar en moda Obligaziuns dal
+e da las
+professiunala, da tgirar e – sche pussaivel – da render accessibels al public chantun
+vischnancas
 ils bains culturals movibels ch'els possedan.
+
+1) DG 801
+
+1-12-2012
+
+9
+
+496.000
+
+Lescha chantunala davart la protecziun da la natira e da la patria
 
 4.
 Lieus da chats
@@ -607,6 +608,9 @@ archeologicas
 
 Obligaziun da
 tolerar
+
+Proprietad da
+chats archeologics
 
 10
 
@@ -644,17 +648,9 @@ Las exchavaziuns ston vegnir planisadas a temp cun ils patruns da
 construcziun e ston progredir svelt.
 1
 
-1-7-2011
-
-Lescha chantunala davart la protecziun da la natira e da la patria
-
-496.000
-
 Art. 36
-1
-Chats archeologics da valur scientifica considerabla èn proprietad dal Proprietad da
-chats archeochantun.
-logics
+Chats archeologics da valur scientifica considerabla èn proprietad dal
+chantun.
 2
 Tgi che scuvra chats archeologics, sto annunziar quai immediatamain al
 post chantunal spezialisà. Las persunas che chattan tals objects han il
@@ -662,8 +658,15 @@ dretg d'ina indemnisaziun adequata.
 3
 Il post chantunal spezialisà sto examinar, inventarisar, sche necessari
 reparar, conservar sco er tegnair en salv en moda professiunala ils chats.
+1
+
+1-12-2012
+
+Lescha chantunala davart la protecziun da la natira e da la patria
 
 IV.
+
+496.000
 
 Disposiziuns finanzialas
 
@@ -704,23 +707,12 @@ confederaziun sa participeschan en moda adequata vi dals custs.
 L'autezza da las contribuziuns per il singul parc vegn fixada da la
 regenza en il rom da la cunvegna da prestaziun cun l'instituziun ch'è
 responsabla per quest parc.
-
-1-7-2011
-
-11
-
-496.000
-
-3. mesiras da la
-protecziun da la
-patria
-
-Lescha chantunala davart la protecziun da la natira e da la patria
-
 Art. 39
 1
+3. mesiras da la
 Il chantun po pajar contribuziuns:
-a) als custs imputabels per mantegnair, per reparar e per tgirar maletgs
+protecziun da la
+a) als custs imputabels per mantegnair, per reparar e per tgirar maletgs patria
 da lieus, gruppas d'edifizis e singuls edifizis ch'èn degns da vegnir
 protegids, lur equipament e lur conturns sco er lieus da chats
 archeologics;
@@ -730,11 +722,26 @@ corporaziuns da dretg public;
 c) a la perscrutaziun ed a la documentaziun da maletgs da lieus,
 d'edifizis, da lieus da chats archeologics sco er da bains culturals
 movibels che han ina valur speziala per l'istorgia u per la scienza;
-d) ad autras mesiras che vegnan sustegnidas da la confederaziun cun
+1-12-2012
+
+11
+
+496.000
+
+Lescha chantunala davart la protecziun da la natira e da la patria
+d)
+
+ad autras mesiras che vegnan sustegnidas da la confederaziun cun
 contribuziuns.
 2
 L'autezza da las contribuziuns importa tranter 15 e 35 pertschient dals
 custs imputabels.
+
+4. perscrutaziun,
+lavur da publicitad
+
+Finanziaziun
+
 Art. 40
 Il chantun po pajar contribuziuns:
 a) a projects da perscrutaziun sin il champ da la protecziun da la natira e
@@ -746,14 +753,6 @@ custs imputabels.
 3
 Sche quai è en l'interess dal chantun, po el realisar sez talas activitads u
 las laschar realisar sin agens custs.
-
-4. perscrutaziun,
-lavur da publicitad
-
-1
-
-Finanziaziun
-
 1
 
 Art. 41
@@ -764,15 +763,13 @@ Sche las contribuziuns surpassan il credit dal preventiv ch'è vegnì
 concedì a quint da las finanzas generalas dal chantun, stattan a disposiziun
 meds da la lottaria naziunala per mesiras betg periodicas da la protecziun
 da la natira e da la patria.
-3
-I n'exista nagin dretg da survegnir contribuziuns or dal fond da la lottaria
-naziunala.
+3 1)
+I n'exista nagin dretg da survegnir contribuziuns or dals meds finanzials da la lottaria naziunala.
+1
 
 V.
 Proceduras
 da meds legals
-
-12
 
 Protecziun giuridica
 
@@ -780,19 +777,25 @@ Art. 42
 1
 Las disposiziuns dals posts spezialisads suttastattan al recurs
 administrativ.
-
-1-7-2011
-
-Lescha chantunala davart la protecziun da la natira e da la patria
-
-496.000
-
 2
 Cunter las disposiziuns dals posts spezialisads che stattan en connex cun
 ina permissiun da construcziun poi vegnir fatg recurs tar la dretgira
 administrativa.
 
+1) versiun
+
+tenor l'agiunta da la lescha da finanzas dal chantun Grischun,
+DG 710.100; entrà en vigur il 1. da december 2012
+
+12
+
+1-12-2012
+
+Lescha chantunala davart la protecziun da la natira e da la patria
+
 VI.
+
+496.000
 
 Disposiziuns penalas e restabiliment dal stadi legal
 
@@ -844,20 +847,18 @@ legislaziun federala u da questa lescha, po vegnir obligà dal post dal stadi le
 spezialisà cumpetent – independentamain d'ina procedura penala – da:
 a) eliminar las mesiras ch'èn vegnidas prendidas illegalmain;
 b) surpigliar ils custs che resultan tras l'eliminaziun dal donn;
-1-7-2011
+c) prestar ina cumpensaziun adequata, sch'il restabiliment n'è betg
+pussaivel.
+2
+Sch'igl è avant maun a medem temp ina cuntravenziun cunter
+disposiziuns da la legislaziun davart la planisaziun dal territori, vegn
+1-12-2012
 
 13
 
 496.000
 
 Lescha chantunala davart la protecziun da la natira e da la patria
-c)
-
-prestar ina cumpensaziun adequata, sch'il restabiliment n'è betg
-pussaivel.
-2
-Sch'igl è avant maun a medem temp ina cuntravenziun cunter
-disposiziuns da la legislaziun davart la planisaziun dal territori, vegn
 applitgada la procedura tenor l'artitgel 94 da la lescha davart la
 planisaziun dal territori per il chantun Grischun 1).
 
@@ -910,19 +911,23 @@ fond per la protecziun da la
 natira e da la
 patria
 
-Art. 50
+Art. 50 5)
 Il fond per la protecziun da la natira e da la patria vegn abolì ed ils meds
-finanzials ch'èn avant maun vegnan attribuids al fond da la lottaria
-naziunala.
+finanzials ch'èn avant maun vegnan attribuids a la finanziaziun speziala
+"lottaria naziunala".
 
 1) DG 801.100
 2) CUL 1966, 92
 3) CUL 1975, 813
 4) DG 210.100
+5) versiun
+
+tenor l'agiunta da la lescha da finanzas dal chantun Grischun,
+DG 710.100; entrà en vigur il 1. da december 2012
 
 14
 
-1-7-2011
+1-12-2012
 
 Lescha chantunala davart la protecziun da la natira e da la patria
 
@@ -942,6 +947,6 @@ entrada en vigur
 n'èn vegnids inoltrads nagins referendums.
 2) mess en vigur cun CR dals 18 d'avrigl 2011 per il 1. da matg 2011
 
-1-7-2011
+1-12-2012
 
 15
