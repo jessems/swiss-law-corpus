@@ -4,40 +4,52 @@ sr: "813.131.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/496"
 title: "Verordnung des EDI vom 28. Juni 2005 über die erforderliche Sachkenntnis zur Abgabe bestimmter gefährlicher Stoffe und Zubereitungen"
 lang: "de"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20090201-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+813.131.21
 Verordnung des EDI
 über die erforderliche Sachkenntnis zur Abgabe
-besonders gefährlicher Stoffe und Zubereitungen
-
-813.131.21
-
-vom 28. Juni 2005 (Stand am 1. Februar 2009)
+bestimmter gefährlicher Stoffe und Zubereitungen1
+vom 28. Juni 2005 (Stand am 1. Dezember 2012)
 
 Das Eidgenössische Departement des Innern (EDI),
-gestützt auf Artikel 81 der Chemikalienverordnung vom 18. Mai 20051 (ChemV),
+gestützt auf Artikel 81 der Chemikalienverordnung vom 18. Mai 20052 (ChemV),
 verordnet:
-Art. 1
+Art. 13
 
 Notwendigkeit von Sachkenntnissen
 
-1 Wer einen besonders gefährlichen Stoff oder eine besonders gefährliche Zuberei-
+1 Über Sachkenntnis muss verfügen, wer gewerblich:
 
-tung gewerblich abgibt und der Bezügerin kein Sicherheitsdatenblatt abgeben muss
-(Art. 80 Abs. 2 und 81 Abs. 1 ChemV), muss über die folgende Sachkenntnis verfügen:
 a.
 
-über das produktespezifische Wissen über den betreffenden Stoff oder die
-betreffende Zubereitung;
+Stoffe oder Zubereitungen der Gruppe 1 nach Anhang 6 Ziffer 1.1 oder 2.1
+ChemV an berufliche Endverbraucherinnen abgibt;
 
 b.
 
-über das Grundwissen über einschlägige Bestimmungen der Chemikaliengesetzgebung und zur Interpretation der Inhalte von Sicherheitsdatenblättern.
+Stoffe oder Zubereitungen der Gruppe 2 nach Anhang 6 Ziffer 1.2 oder 2.2
+ChemV an die breite Öffentlichkeit abgibt;
 
-2 Erfolgt die Abgabe unter Anleitung einer Person, deren Sachkenntnis den Anforde-
+c.
+
+Stoffe oder Zubereitungen, die bestimmungsgemäss der Selbstverteidigung
+dienen nach Artikel 83a ChemV, an die breite Öffentlichkeit abgibt.
+
+2 Als Sachkenntnis gilt:
+
+a.
+
+das produktespezifische Wissen über den betreffenden Stoff oder die betreffende Zubereitung;
+
+b.
+
+das Grundwissen über einschlägige Bestimmungen der Chemikaliengesetzgebung und zur Interpretation der Inhalte von Sicherheitsdatenblättern.
+
+3 Erfolgt die Abgabe unter Anleitung einer Person, deren Sachkenntnis den Anforde-
 
 rungen nach Absatz 1 genügt, so reicht für die abgebende Person aus:
 a.
@@ -48,10 +60,24 @@ b.
 
 das Wissen über die bei der Abgabe einzuhaltenden gesetzlichen Vorschriften nach den Artikeln 79 und 80 ChemV.
 
-3 Bei der Abgabe von Motorentreibstoffen an Tanksäulen ist keine Sachkenntnis
+4 Bei der Abgabe von Motorkraftstoff ist keine Sachkenntnis erforderlich.
 
-erforderlich.
+AS 2005 3405
+1
+Fassung gemäss Ziff. I der V des EDI vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6157).
+2
+SR 813.11
+3
+Fassung gemäss Ziff. I der V des EDI vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6157).
+
+1
+
+813.131.21
 Art. 2
+
+Chemikalien
 
 Produktespezifisches Wissen
 
@@ -68,20 +94,9 @@ b.
 die sachgemässe Handhabung des Stoffs oder der Zubereitung (Dosierung,
 Schutzmassnahmen);
 
-AS 2005 3405
-1
-SR 813.11
-
-1
-
-813.131.21
-
-Chemikalien
-
 c.
 
-besondere Gefahren beim Umgang mit dem Stoff oder der Zubereitung,
-namentlich hinsichtlich der Eigenschaften und bei der Verwendung;
+besondere Gefahren beim Umgang mit dem Stoff oder der Zubereitung, namentlich hinsichtlich der Eigenschaften und bei der Verwendung;
 
 d.
 
@@ -110,18 +125,15 @@ eine anerkannte berufliche Grund- oder Weiterbildung erfolgreich abgeschlossen h
 
 b.
 
-über eine hinreichende Berufserfahrung verfügt;
+über eine hinreichende Berufserfahrung verfügt; oder
 
 c.
 
-im Besitz eines Zertifikates einer anerkannten Prüfungsstelle ist; oder
+im Besitz eines Zertifikates einer anerkannten Prüfungsstelle ist;
 
 d.
 
-nach bisherigem Recht nach dem 30. November 1998:
-1. die Voraussetzungen zur Erlangung einer allgemeinen Giftbewilligung
-erworben hat, oder
-2. während mindestens drei Jahren ununterbrochen als Giftverantwortlicher in einem Betrieb mit allgemeiner Bewilligung tätig gewesen ist.
+…4
 
 Art. 4
 
@@ -138,31 +150,30 @@ Art. 5
 
 Hinreichende Berufserfahrung
 
-1 Eine
+1 Eine Berufserfahrung gilt als hinreichend, wenn sie die Anforderungen nach An-
 
-Berufserfahrung gilt als hinreichend, wenn sie die Anforderungen nach
-Anhang 2 erfüllt.
+hang 2 erfüllt.
+
+4
+
+2
+
+Aufgehoben durch Ziff. I der V des EDI vom 7. Nov. 2012, mit Wirkung seit
+1. Dez. 2012 (AS 2012 6157).
+
+Erforderliche Sachkenntnis zur Abgabe
+besonders gefährlicher Stoffe und Zubereitungen
+
+813.131.21
 
 2 Das BAG bestätigt einer Person auf Gesuch, dass sie über hinreichende Berufs-
 
 erfahrung verfügt, wenn ihm entsprechende schriftliche Nachweise aus der Schweiz
 oder die behördliche Bestätigung eines EU- oder EFTA-Mitgliedstaates vorgelegt
 werden.
-3 Das BAG hört dazu die zuständige kantonale Vollzugsbehörde an.2
+3 Das BAG hört dazu die zuständige kantonale Vollzugsbehörde an.5
 
-2
-
-2
-
-Eingefügt durch Ziff. I der V des EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
-(AS 2009 445).
-
-Erforderliche Sachkenntnis zur Abgabe
-besonders gefährlicher Stoffe und Zubereitungen
-
-Art. 5a3
-
-813.131.21
+Art. 5a6
 
 Verweigerung der Anerkennung
 
@@ -211,6 +222,9 @@ Anerkennung von Prüfungsstellen
 ein schriftliches Gesuch einreichen.
 2 Dem Gesuch sind Unterlagen beizulegen, aus denen hervorgeht:
 
+5
+6
+
 a.
 
 der Prüfungsstoff;
@@ -219,7 +233,17 @@ b.
 
 die fachliche Qualifikation der Examinatorinnen und Examinatoren;
 
+Eingefügt durch Ziff. I der V des EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
+(AS 2009 445).
+Eingefügt durch Ziff. I der V des EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
+(AS 2009 445).
+
+3
+
+813.131.21
 c.
+
+Chemikalien
 
 die Gebührenregelung mit ihrer Berechnungsgrundlage.
 
@@ -229,18 +253,6 @@ ein Prüfungsreglement einzureichen.
 4 Voraussetzung für die Anerkennung einer Prüfungsstelle ist, dass die Bedingungen
 
 nach Artikel 6 Absätze 2 und 3 erfüllt sind.
-
-3
-
-Eingefügt durch Ziff. I der V des EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
-(AS 2009 445).
-
-3
-
-813.131.21
-
-Chemikalien
-
 5 Das BAG führt eine Liste:
 
 a.
@@ -263,58 +275,44 @@ Gebühren
 nach Anhang 3 Ziffer 5.
 2 Die Gebühren beim übrigen Vollzug dieser Verordnung bemessen sich nach der
 
-Chemikaliengebührenverordnung vom 18. Mai 20054.
-Art. 95
-Art. 10
+Chemikaliengebührenverordnung vom 18. Mai 20057.
+Art. 98
+Art. 109
 
-Übergangsbestimmungen
+Übergangsbestimmung zur Änderung vom 7. November 2012
 
-1 Wer
-
-über produktespezifisches Wissen verfügt und die Voraussetzungen zur
-Erlangung einer allgemeinen Giftbewilligung nach bisherigem Recht erfüllt, darf
-besonders gefährliche Stoffe oder Zubereitungen nach Artikel 1 Absatz 1 bis längstens 31. Juli 2007 abgeben.
-
-2 Wer vor Inkrafttreten dieser Verordnung eine berufliche Grund- oder Weiterbil-
-
-dung begonnen hat, deren Abschluss nach altem Recht die Voraussetzungen zur
-Erlangung einer allgemeinen Giftbewilligung erfüllt, wird nach altem Recht geprüft
-und erhält bei Bestehen der Prüfung ein Attest, welches als Nachweis des Grundwissens gilt.
-3 Wer über Sachkenntnis verfügt, jedoch das erforderliche Grundwissen nicht nach-
-
-weisen kann, insbesondere weil noch keine entsprechenden Prüfungen durchgeführt
-werden, kann bis 31. Juli 2006 ausnahmsweise bei der zuständigen kantonalen
-Vollzugsbehörde eine befristete Erlaubnis für die Abgabe besonders gefährlicher
-Stoffe oder Zubereitungen nach Artikel 1 Absatz 1 beantragen. Diese stimmt dem
-Antrag zu, wenn davon ausgegangen werden kann, dass die antragstellende Person
-das erforderliche produktespezifische Wissen und das erforderliche Grundwissen
-besitzt.
+Wer Stoffe oder Zubereitungen der Gruppe 1 nach Anhang 6 Ziffer 1.1 oder 2.1
+ChemV an berufliche Endverbraucherinnen gewerblich abgibt, muss ab 1. Juni 2015
+über die erforderliche Sachkenntnis nach Artikel 1 Absatz 1 verfügen.
 Art. 11
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-4
-5
+7
+8
+9
 
 4
 
 SR 813.153.1
 Aufgehoben durch Ziff. V 8 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Fassung gemäss Ziff. I der V des EDI vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6157).
 
 813.131.21
 
 Erforderliche Sachkenntnis zur Abgabe
 besonders gefährlicher Stoffe und Zubereitungen
 
-Anhang 1
+Anhang 110
 (Art. 3 Abs. 1, 4 Abs. 1 und 6 Abs. 2)
 
 Grundwissen
-Das für die Abgabe besonders gefährlicher Stoffe und Zubereitungen nach Artikel 1
-Absatz 1 erforderliche Grundwissen umfasst die folgenden Kenntnisse und Fähigkeiten:
+Das für die Abgabe bestimmter gefährlicher Stoffe und Zubereitungen nach Artikel 1 Absatz 1 erforderliche Grundwissen umfasst die folgenden Kenntnisse und
+Fähigkeiten:
 
 1
 
@@ -336,8 +334,8 @@ Chemikalien erläutern.
 
 1.4
 
-Besondere Pflichten bei der Abgabe nach der ChemV, der ChemikalienRisikoreduktions-Verordnung vom 18. Mai 20056, der Biozidprodukteverordnung vom 18. Mai 20057 und der Pflanzenschutzmittelverordnung
-vom 18. Mai 20058 aufzählen.
+Besondere Pflichten bei der Abgabe nach der ChemV, der ChemikalienRisikoreduktions-Verordnung vom 18. Mai 200511, der Biozidprodukteverordnung vom 18. Mai 200512 und der Pflanzenschutzmittelverordnung
+vom 18. Mai 200513 aufzählen.
 
 1.5
 
@@ -358,20 +356,25 @@ Gefahren beim Umgang mit gefährlichen Stoffen und Zubereitungen nennen.
 
 2.2
 
-Einstufungs- und Kennzeichnungssystem für gefährliche Stoffe und Zubereitungen (Gefahrenmerkmale und Symbole, Bedeutung von R- und S-Sätzen)
-interpretieren.
+Einstufungs- und Kennzeichnungssystem für gefährliche Stoffe und Zubereitungen erläutern.
 
 2.3
 
 Zusätzlichen Anforderungen an die Kennzeichnung von Pflanzenschutzmitteln und Biozidprodukten nennen und erklären.
 
-6
-7
-8
+10
+11
+12
+13
 
+Bereinigt gemäss Ziff. II der V des EDI vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6157).
 SR 814.81
 SR 813.12
-SR 916.161
+[AS 2005 3035 4097 5211, 2006 4851, 2007 821 Ziff. III 1469 Anhang 4 Ziff. 54 1843
+4541 6291, 2008 2155 4377 Anhang 5 Ziff. 11 5271, 2009 401 Anhang Ziff. 3 2845,
+2010 2101 3845. AS 2010 2331 Art. 84]. Siehe heute: die V vom 12. Mai 2010
+(SR 916.161).
 
 5
 
@@ -398,12 +401,17 @@ Produktespezifisches Wissen (Grundzüge)
 
 4.1
 
-Bedeutung von produktespezifischem Wissen erläutern und Anforderungen
-an den Abgeber benennen.
+Bedeutung von produktespezifischem Wissen (Art. 1 Abs. 1 Bst. a) erläutern
+und Anforderungen an die Abgeberin (Art. 2) benennen.
 
 4.2
 
 Quellen für die Erarbeitung des produktspezifischen Wissens (z. B. Sicherheitsdatenblatt, Gebrauchsanweisung, zusätzliche Informationen und Angaben der Herstellerin) nennen.
+
+4.3
+
+Grundlegende gefährliche Eigenschaften von Produktgruppen erläutern (z.B.
+ätzende Produkte, Sprays, Lösungsmittel, krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Produkte).
 
 6
 
@@ -418,11 +426,13 @@ Anhang 2
 Hinreichende Berufserfahrung
 1. Wer Grundwissen gestützt auf die Berufserfahrung in der Schweiz oder in einem
 EU- oder EFTA-Mitgliedstaat geltend macht, muss die Anforderungen erfüllen, die
-aufgestellt sind in Artikel 2 der Richtlinie 74/556/EWG des Rates vom 4. Juni 19749
-über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten
-des Handels mit und der Verteilung von Giftstoffen und der Tätigkeiten, die die
-berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten erfüllen.
+aufgestellt sind in Artikel 2 der Richtlinie 74/556/EWG des Rates vom 4. Juni
+197414 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des Handels mit und der Verteilung von Giftstoffen und der Tätigkeiten, die
+die berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten erfüllen.
 2. Als hinreichende Berufserfahrung gilt:
+
+14
+
 a.
 
 eine ununterbrochene fünfjährige Tätigkeit als Selbständige bzw. Selbständiger oder in leitender Stellung in einem Unternehmen; diese Tätigkeit darf
@@ -437,8 +447,7 @@ Begünstigte für die betreffende Tätigkeit einen Eignungs- und Befähigungsnac
 c.
 
 bei ununterbrochener dreijähriger Tätigkeit als Selbständige bzw. Selbständiger oder in leitender Stellung in einem Unternehmen, wenn die bzw. der
-Begünstigte für die betreffende Tätigkeit eine vorherige Ausbildung nachweist, die durch ein staatlich anerkanntes Zeugnis bestätigt ist oder von
-einem zuständigen Berufsverband als vollwertig angesehen wird;
+Begünstigte für die betreffende Tätigkeit eine vorherige Ausbildung nachweist, die durch ein staatlich anerkanntes Zeugnis bestätigt ist oder von einem zuständigen Berufsverband als vollwertig angesehen wird;
 
 d.
 
@@ -452,11 +461,6 @@ bei ununterbrochener vierjähriger Tätigkeit als Unselbständige bzw. Unselbst�
 vorherige Ausbildung nachweist, die durch ein staatlich anerkanntes Zeugnis
 bestätigt ist oder von einem zuständigen Berufsverband als vollwertig angesehen wird.
 
-3. Eine Tätigkeit in leitender Stellung in einem Unternehmen übt aus, wer in einem
-Industriebetrieb oder Handelsunternehmen des entsprechenden Berufszweigs tätig
-war:
-9
-
 ABl. L 307 vom 18.11.1974, S.1. Der Text dieser Richtlinie kann bei der Anmeldestelle
 für Chemikalien, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder
 unter der Internetadresse www.cheminfo.ch abgerufen werden.
@@ -465,9 +469,13 @@ unter der Internetadresse www.cheminfo.ch abgerufen werden.
 
 813.131.21
 
-8
-
 Chemikalien
+
+3. Eine Tätigkeit in leitender Stellung in einem Unternehmen übt aus, wer in einem
+Industriebetrieb oder Handelsunternehmen des entsprechenden Berufszweigs tätig
+war:
+
+8
 
 a.
 
@@ -532,8 +540,7 @@ Die Prüfung wird in schriftlicher Form durchgeführt und dauert mindestens eine
 höchstens zwei Stunden.
 
 7. Zulässige Hilfsmittel
-Die Prüfungsstelle gibt die bei der Prüfung zulässigen Hilfsmittel rechtzeitig
-bekannt.
+Die Prüfungsstelle gibt die bei der Prüfung zulässigen Hilfsmittel rechtzeitig bekannt.
 
 8. Abnahme
 Die Abnahme der Prüfung erfolgt durch mindestens eine Examinatorin oder einen
