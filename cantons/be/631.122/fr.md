@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.122"
 title: "Einführungsverordnung zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im Bereich Wald"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/131080/fr"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/131083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23309"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ portant introduction de la réforme de la péréquation financière et de la
 répartition des tâches entre la Confédération et les cantons dans le
 domaine des forêts (OiNPF forêts)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 88, alinéa 3 de la Constitution cantonale [RSB 101.1],
-sur proposition de la Direction de l’économie publique,
+vu l'article 88, alinéa 3 de la Constitution cantonale [RSB 101.1],
+sur proposition de la Direction de l'économie publique,
 arrête:
 
 Art. 1
@@ -96,12 +96,15 @@ L’ordonnance cantonale du 29 octobre 1997 sur les forêts (OCFo) [RSB 921.111]
 suit:
 Art. 6
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er janvier 2008; sa validité est limitée au 31 décembre 2012
-au plus tard.
+La présente ordonnance entre en vigueur le 1er janvier 2008; sa validité est limitée au 31 décembre 2013
+[Teneur du 4. 7. 2012] au plus tard.
 Berne, le 24 octobre 2007
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 Appendice
-24.10.2007 O
+24.10.2007 Oi
 ROB 07–129; en vigueur dès le 1. 1. 2008
+Modification
+4.7.2012 Oi
+ROB 12–62; en vigueur dès le 1. 12. 2012
