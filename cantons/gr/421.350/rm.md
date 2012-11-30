@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.350"
 title: "Verordnung über die Fort- und Weiterbildung von Lehrpersonen der Volksschule und des Kindergartens"
 lang: "rm"
-version: "2001-08-01"
-source: "https://www.lexfind.ch/tolv/47564/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/47565/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8941"
 format: "pdf"
 ---
@@ -40,41 +40,46 @@ manads
 
 tras Curs facultativs
 
-Art. 5 7)
-En il rom dal preventiv po il chantun pajar a las participantas ed als Indemnisaziun da
-participantas e
-participants dals curs ina contribuziun commensurada vi dals custs dal las
-dals participants
-curs. Il departament fixescha l'autezza da las contribuziuns.
 1) versiun tenor CR dals 15 da matg 2001
 2) versiun tenor CR dals 15 da matg 2001
 3) DG 421.000
 4) DG 420.500
 5) versiun tenor CR dals 15 da matg 2001
 6) versiun tenor CR dals 15 da matg 2001
-7) versiun tenor CR dals 15 da matg 2001
 
-1-7-2008
+1-12-2012
 
 1
 
 421.350
 
-Perfecziunament e furmaziun supplementara da las persunas d’instrucziun
+Indemnisaziun da
+las participantas e
+dals participants
 
 Entrada en vigur,
 aboliziun dal
 dretg vertent
 
+Perfecziunament e furmaziun supplementara da las persunas d’instrucziun
+
+Art. 5 1)
+Il chantun po pajar a las participantas ed als participants dals curs ina
+contribuziun commensurada vi dals custs dal curs. Il departament fixescha
+l'autezza da las contribuziuns.
 Art. 6
 1
 Questa ordinaziun entra en vigur il 1. da december 1998.
 2
 Per quest termin vegn abolida l'ordinaziun davart il perfecziunament dals
-magisters e da las mussadras dals 16 d'avust 1983 1).
+magisters e da las mussadras dals 16 d'avust 1983 2).
 
-1) CUL 1983, 1199 e CUL 1988, 2010
+1) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza en con-
+
+nex cun l'introducziun dal MAC2; mess en vigur cun CR dals 25 da settember
+2012 per il 1. da december 2012
+2) CUL 1983, 1199 e CUL 1988, 2010
 
 2
 
-1-7-2008
+1-12-2012
