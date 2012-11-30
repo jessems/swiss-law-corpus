@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordinanza del 18 maggio 2005 sugli emolumenti per l'esecuzione della legislazione in materia di prodotti chimici da parte delle autorità federali (Ordinanza sugli emolumenti in materia di prodotti chimici, OEPChim)"
 short: "OEPChim"
 lang: "it"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20090601-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in materia di prodotti chimici da parte
 delle autorità federali
 (Ordinanza sugli emolumenti in materia di prodotti chimici,
 OEPChim)
-del 18 maggio 2005 (Stato 1° giugno 2009)
+del 18 maggio 2005 (Stato 1° dicembre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 47 della legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -216,25 +216,27 @@ Trattamento di una comunicazione (art. 25 OPChim)
 
 4
 
-Trattamento di una domanda di protezione della ricetta di
-un preparato (art. 43 cpv. 2 OPChim)
+Trattamento di una domanda di utilizzo di una designazione
+chimica alternativa (art. 43 cpv. 3 OPChim)
 
 400
-
-Trattamento di una domanda di deroga alle condizioni di
-etichettatura e di imballaggio (art. 48a OPChim)
-
-200– 1 000
 
 4a
 
 6
+
 7
+
+Trattamento di una domanda di deroga alle condizioni di
+etichettatura e di imballaggio (art. 48a OPChim)
 
 500
 
-Aggiornato dal n. I dell’O del 28 feb. 2007 (RU 2007 857) e dal n. III dell’O del
-22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1759).
+200– 1 000
+
+Aggiornato dal n. I dell’O del 28 feb. 2007 (RU 2007 857), dal n. III dell’O del
+22 apr. 2009 (RU 2009 1759), dal n. 3 dell’all. all’O del 7 nov. 2012 (RU 2012 6103)
+e dal n. III dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6161).
 RS 813.11
 
 3
@@ -364,9 +366,9 @@ RS 813.12
 
 5 000
 
-813.153.1
-
 Emolumenti
+
+813.153.1
 
 Fr.
 
@@ -427,14 +429,58 @@ OBioc
 200
 17 900– 71 600
 
-III. Emolumenti secondo l’ordinanza del 18 maggio 20059 sulla
-riduzione dei rischi inerenti ai prodotti chimici (ORRPChim)
+III. Emolumenti secondo l’ordinanza sulla riduzione dei rischi inerenti
+ai prodotti chimici del 18 maggio 2005 (ORRPChim)
 Fr.
+
+1
 
 Autorizzazione dei voli a scopo di irrorazione secondo
 l’articolo 4 lettera b ORRPChim
 
 500
+
+2
+
+Trattamento di una domanda di deroga secondo
+l’allegato 1.17 numero 2 capoverso 4
+
+2.1
+
+Emolumento di base per una sostanza e un impiego
+
+10 000 – 40 000
+
+2.2
+
+Emolumento suppletivo per un’ulteriore sostanza di un
+gruppo di sostanze secondo l’allegato XI sezione 1.5 del
+regolamento (CE) n. 1907/20069
+
+1 000 – 10 000
+
+2.3
+
+Emolumento suppletivo per un impiego supplementare
+
+1 000 – 10 000
+
+9
+
+Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del
+18 dic. 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione
+delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze
+chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE)
+n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la
+direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE,
+93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato
+l’ultima volta dal regolamento (UE) n. 412/2012, GU L 128 del 16.5.2012, pag. 1.
+
+5
+
+813.153.1
+
+Prodotti chimici
 
 IV. Emolumenti secondo l’ordinanza del 18 maggio 200510 sulla buona
 prassi di laboratorio (OBPL)
@@ -450,19 +496,12 @@ mezza giornata e per persona
 Gli emolumenti riscossi dall’Istituto svizzero per gli agenti terapeutici sono definiti
 nel numero IV capoverso 3 dell’allegato all’ordinanza del 9 novembre 200111 sugli
 emolumenti dell’Istituto svizzero per gli agenti terapeutici.
-9
+
 10
 11
 
-RS 814.81
-RS 813.112.1
-[RU 2001 3525, 2002 3321, 2004 1367, 2005 2129 n II. RU 2006 3681 art. 14].
-Vedi ora l'O del 22 giu. 2006 (RS 812.214.5).
-
-5
-
-813.153.1
-
 6
 
-Prodotti chimici
+RS 813.112.1
+[RU 2001 3525, 2002 3321, 2004 1367, 2005 2129 n II. RU 2006 3681 art. 14].
+Vedi ora l’O del 22 giu. 2006 (RS 812.214.5).
