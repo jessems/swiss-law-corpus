@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "it"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/49571/it"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/49572/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
 23 mag. 2006
-1.7.2012
+1.12.2012
 
 1
 
@@ -104,9 +104,9 @@ diritto processuale penale svizzero 7).
 1
 
 Art. 5a 8)
-Le designazioni di persone, funzioni e professioni contenute nella presente
-legge si riferiscono ad entrambi i sessi, se dal senso delle legge non risulta
-altrimenti.
+Le designazioni di persone, funzioni e professioni contenute nella
+presente legge si riferiscono ad entrambi i sessi, se dal senso delle legge
+non risulta altrimenti.
 
 1) Abrogazione
 
@@ -127,7 +127,7 @@ PGC 1999/2000, 939
 
 2
 
-1.7.2012
+1.12.2012
 
 Legge sui comuni
 
@@ -185,7 +185,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 4) Testo della nota marginale e delle lettere a ed e, nonché introduzione delle
 lettere i e k giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 2005/2006, 749; posti in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-1.7.2012
+1.12.2012
 
 3
 
@@ -225,8 +225,8 @@ l'autorizzazione di spese e stanziamenti che non sono previsti dal preventivo e 
 la concessione di mutui, se questi sorpassano le competenze finanziarie del municipio (della sovrastanza) e non rientrano nella sfera
 dell'impiego prestabilito di fondi finanziari da parte della competente
 autorità;
-la decisione sulla creazione di una corporazione comunale o regionale
-o sulla relativa adesione;
+la decisione sulla creazione di una corporazione comunale o
+regionale o sulla relativa adesione;
 la decisione relativa all'aggregazione con altri comuni.
 
 Art. 10 3)
@@ -240,11 +240,11 @@ c) l'autorizzazione di spese che superano un importo da stabilire nella
 legislazione comunale;
 
 1) Testo giusta art. 80 legge sui diritti d'acqua; CSC 810.100
-2) Cfr. specialmente la legge cantonale sui diritti
+2) Cfr. specialmente la legge cantonale sui diritti d'acqua, CSC 810.100, e il
 
-d'acqua, CSC 810.100, e il
 regolamento d'applicazione. CSC 810.110
 3) Testo della nota marginale e del capoverso 1, lettera a, nonché introduzione
+
 delle lettere e-f, nonché del capoverso 2 giusta DGC del 7 dic. 2005; M del
 6 set. 2005, 997; PGC 2005/2006, 749; posti in vigore il 1° lug. 2006 con DG
 del 23 mag. 2006
@@ -252,7 +252,7 @@ del 23 mag. 2006
 
 4
 
-1.7.2012
+1.12.2012
 
 Legge sui comuni
 
@@ -262,8 +262,8 @@ Legge sui comuni
 idrico, la costituzione di altri speciali diritti di congodimento con una
 durata di oltre 30 anni, nonché l'esercizio del diritto di riversione nel
 quadro della legislazione sul diritto delle acque; 2)
-e) la decisione sulla creazione di una corporazione comunale o regionale
-o sulla relativa adesione;
+e) la decisione sulla creazione di una corporazione comunale o
+regionale o sulla relativa adesione;
 f) la decisione relativa all'aggregazione con altri comuni.
 2
 Leggi comunali, preventivo, tasso d'imposta e rendiconto annuale,
@@ -272,15 +272,14 @@ nonché gli affari secondo l'articolo 9 lettera e vanno sottoposti a referendum 
 d)
 
 Art. 11
-3)Il diritto d'iniziativa, di presentare proposte e quello di petizione nel 3. Diritti politici
+1 3)
+Il diritto d'iniziativa, di presentare proposte e quello di petizione nel 3. Diritti politici
 comune sono garantiti a norma della legge cantonale sui diritti politici 4).
 2
 Nell'assemblea comunale ogni avente diritto di voto può chiedere ragguagli al municipio (alla sovrastanza) sullo stadio e l'evasione di una pratica comunale. Il ragguaglio va fornito al più tardi nella susseguente assemblea comunale. Questo può essere rinviato se vi si oppongono importanti interessi del comune o di terzi.
 3 5)
 Il comune informa periodicamente ed adeguatamente la popolazione in
 merito alla propria attività.
-1
-
 Art. 12
 1 6)
 La procedura per la votazione in affari comunali è regolata dalla le- 4. Procedura
@@ -294,19 +293,21 @@ Art. 13
 Una risoluzione dell'assemblea comunale o adottata in votazione per 5. Riesame
 urna può sempre essere riproposta. Sono riservati diritti di terzi.
 1) Testo giusta art. 80 legge sui diritti d'acqua; CSC 810.100
-2) Cfr. specialmente la legge cantonale sui diritti
+2) Cfr. specialmente la legge cantonale sui diritti d'acqua, CSC 810.100, e il
 
-d'acqua, CSC 810.100, e il
 regolamento d'applicazione. CSC 810.110
 3) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
+
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 4) CSC 150.100
-5) Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
+5) Introduzione
+
+giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 2005/2006, 749; posta in vigore il 1° gen. 2006 con DG del 23 mag. 2006
 6) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 7) CSC 150.100
-1.7.2012
+1.12.2012
 
 5
 
@@ -318,26 +319,13 @@ si deve entrare nel merito di una domanda di riesame solo se ciò viene deciso d
 
 2
 
-Art. 14
-II municipio (la sovrastanza) è l'autorità amministrativa e poliziana del
-comune.
-2
-Esso(a) ha tutte le competenze che non sono attribuite a un altro organo
-dal diritto federale o cantonale, dallo statuto o dalla legislazione comunale.
-3 1)
-Esso(a) si compone di regola di almeno cinque membri.
-
 IV. Municipio
 (sovrastanza)
 1. Competenze,
 composizione
 
-1
-
 2. Rappresentanza del comune
 di fronte a terzi
-
-1
 
 3. Trattazione
 preliminare degli
@@ -349,7 +337,18 @@ competenze
 VI. Organi di
 revisione
 
+Art. 14
+II municipio (la sovrastanza) è l'autorità amministrativa e poliziana del
+comune.
+2
+Esso(a) ha tutte le competenze che non sono attribuite a un altro organo
+dal diritto federale o cantonale, dallo statuto o dalla legislazione comunale.
+3 1)
+Esso(a) si compone di regola di almeno cinque membri.
+1
+
 Art. 15
+1
 Il municipio (la sovrastanza) rappresenta il comune di fronte a terzi e in
 giudizio.
 2
@@ -382,7 +381,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 6
 
-1.7.2012
+1.12.2012
 
 Legge sui comuni
 
@@ -406,22 +405,22 @@ zioni con voto consultivo.
 I membri del municipio (della sovrastanza) non possono essere membri
 della commissione della gestione.
 Art. 22
-3) Parenti e affini in linea diretta, fratelli e sorelle, coniugi e persone che X. Motivi di
+1 3)
+Parenti e affini in linea diretta, fratelli e sorelle, coniugi e persone che X. Motivi di
 vivono in un'unione domestica registrata o in una convivenza di fatto, non esclusione
 possono essere contemporaneamente membri della medesima autorità comunale.
 2
 Nello statuto comunale possono essere previsti ulteriori motivi di esclusione.
-1
-
 Art. 23 4)
+1
 Un membro di un'autorità comunale deve ricusarsi nella deliberazione e XI. Motivi di
 nella votazione su una pratica, se egli stesso, oppure una persona che si ricusa
 trova con lui in stato di esclusione ai sensi dell'articolo 22, vi ha un interesse personale diretto.
 2
 I membri della commissione della gestione devono ricusarsi durante la
 verifica della contabilità e della gestione, di un'autorità, di una commissione o di un ufficio pubblico a cui loro stessi, oppure una persona che si
-trova con loro in stato di esclusione ai sensi dell'articolo 22, appartengono.
-1
+trova con loro in stato di esclusione ai sensi dell'articolo 22,
+appartengono.
 
 1) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 2) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
@@ -433,7 +432,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 4) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-1.7.2012
+1.12.2012
 
 7
 
@@ -464,8 +463,9 @@ autorità comunale devono essere redatti protocolli separati dai quali risultino
 chi ha presieduto.
 Art. 26
 1 4)
-I protocolli dell'assemblea comunale e quelli delle pubbliche sedute del
-parlamento comunale possono essere presi in visione da ogni avente diritto di voto.
+I protocolli dell'assemblea comunale e quelli delle pubbliche sedute
+del parlamento comunale possono essere presi in visione da ogni avente
+diritto di voto.
 2
 La visione di protocolli del municipio (della sovrastanza) e delle rimanenti autorità comunali è consentita soltanto se possono essere fatti valere
 interessi degni di essere salvaguardati.
@@ -496,7 +496,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 8
 
-1.7.2012
+1.12.2012
 
 Legge sui comuni
 
@@ -509,10 +509,9 @@ Art. 29 1)
 1
 Il comune provvede ad una buona amministrazione del suo patrimonio III. Amministrazione
 secondo i riconosciuti principi del bilancio.
-2
-Il conto delle giacenze deve essere collocato su basi solide mediante riserve secondo il piano di ammortamento.
+2 2)
+Il bilancio deve essere collocato su basi solide mediante riserve secondo il piano di ammortamento.
 Art. 30
-1
 Il patrimonio di congodimento del comune è destinato, a seconda delle IV. Patrimonio di
 godimento
 condizioni locali, ad assicurare l'approvvigionamento di legna alla popola- con
@@ -522,51 +521,58 @@ di congodimento
 2
 Aventi di diritto al congodimento sono allo stesso modo gli attinenti del
 comune ivi residenti e i cittadini svizzeri domiciliati.
+1
+
 Art. 31
+1
 Per il congodimento dei diritti di pascolo è determinante il numero dei 2. Congodimento
 pascoli in
 capi di bestiame che l'avente diritto ha svernato con foraggio raccolto in dei
 particolare
 territorio comunale.
-2 2)
+2 3)
 Se vi sono pascoli per un maggior numero di capi, il comune adotta
 una regolamentazione del diritto di congodimento adeguata alla propria
 situazione.
-1
-
 Art.
 
-32 3)
+32 4)
 
 Art. 33
-1 4)
+1 5)
 Per la concessione dei congodimenti il comune riscuote le relative 4. Tasse di
 congodimento e
 tasse o fitti.
 contributi alle
-2 5)
+2 6)
 I cittadini e i domiciliati sono parificati per quanto riguarda l'ammon- spese
 tare delle tasse di congodimento.
 3
-... 6)
-4
 ... 7)
-5
-Per i godimenti effettivamente tratti il comune può inoltre prelevare dagli
-aventi diritto un'adeguata partecipazione alle spese.
-1) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
-2) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
-3) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
-4) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
-5) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
-6) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
-7) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+4
+... 8)
+1) Testo giusta decreto popolare del 26 novembre 2000; vedi nota all'art. 5a
+2) Testo giusta appendice alla legge sulla gestione finanziaria del Cantone dei
 
-1.7.2012
+Grigioni, CSC 710.100; entrato in vigore il 1° dicembre 2012.
+3) Testo giusta decreto popolare del 26 novembre 2000; vedi nota all'art. 5a
+4) Abrogazione giusta decreto popolare del 26 novembre 2000; vedi nota all'art. 5a
+5) Testo giusta decreto popolare del 26 novembre 2000; vedi nota all'art. 5a
+6) Testo giusta decreto popolare del 26 novembre 2000; vedi nota all'art. 5a
+7) Abrogazione giusta decreto popolare del 26 novembre 2000; vedi nota all'art. 5a
+8) Abrogazione giusta decreto popolare del 26 novembre 2000; vedi nota all'art. 5a
+
+1.12.2012
 
 9
 
 175.050
+
+Legge sui comuni
+Per i godimenti effettivamente tratti il comune può inoltre prelevare dagli
+aventi diritto un'adeguata partecipazione alle spese.
+
+5
 
 5. Alienazione
 
@@ -577,10 +583,7 @@ permanenti
 7. Costituzione in
 pegno
 
-Legge sui comuni
-
 Art. 34
-1
 Le proprietà fondiarie che appartengono al patrimonio di congodimento
 del comune non devono essere alienate se con ciò vengono notevolmente
 limitati nel loro complesso i congodimenti pubblici dello stesso genere.
@@ -590,6 +593,8 @@ pubblico interesse.
 3 1)
 Le decisioni, per le quali è richiesto il consenso del comune patriziale
 ai sensi dell'articolo 81 lettera d, possono essere iscritte a registro fondiario solo 30 giorni dopo l'avvenuta approvazione.
+1
+
 Art. 35
 All'alienazione è parificata la costituzione di diritti di superficie e di sorgente, nonché di altri diritti di congodimento reali o personali della durata
 di 30 o più anni.
@@ -612,14 +617,14 @@ vendite di terreno
 
 Art. 38
 1
-Il ricavo realizzato dall'alienazione di patrimonio di congodimento affluisce in un apposito conto dei ricavi, riservato di regola a procurare compensi in natura e per le migliorie degli alpi, dei pascoli e delle aziende
+Il ricavo realizzato dall'alienazione di patrimonio di congodimento
+affluisce in un apposito conto dei ricavi, riservato di regola a procurare
+compensi in natura e per le migliorie degli alpi, dei pascoli e delle aziende
 agricole nell'abitato.
 2 5)
 Dal conto dei ricavi dalle vendite di terreno si possono prelevare mezzi
 mezzi che provengono dall'alienazione di patrimoni di congodimento del
-comune patriziale o per i quali è necessario il consenso del comune patriziale secondo l'articolo 81 lettera d, solo in base ad una decisione concorde dei competenti organi dei comuni politico e patriziale.
-
-1) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+comune patriziale o per i quali è necessario il consenso del comune patri1) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 2) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3403; entrato in vigore il 1° gen. 2007
@@ -629,15 +634,15 @@ comune patriziale o per i quali è necessario il consenso del comune patriziale 
 
 10
 
-1.7.2012
+1.12.2012
 
 Legge sui comuni
 
 175.050
 
-Il conto dei ricavi delle vendite di terreno viene amministrato dal comune politico.
-
+ziale secondo l'articolo 81 lettera d, solo in base ad una decisione concorde dei competenti organi dei comuni politico e patriziale.
 3
+Il conto dei ricavi delle vendite di terreno viene amministrato dal comune politico.
 
 IV.
 
@@ -674,7 +679,7 @@ mune.
 5) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 6) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
-1.7.2012
+1.12.2012
 
 11
 
@@ -759,7 +764,7 @@ giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 
 12
 
-1.7.2012
+1.12.2012
 
 Legge sui comuni
 
@@ -775,9 +780,8 @@ Per il disbrigo di determinati compiti i comuni possono unirsi come se- 2)I. Pri
 forme e diritto
 gue:
 applicabile
-3)
+3)come corporazione regionale;
 a)
-come corporazione regionale;
 b) 4)come corporazione di comuni;
 c) come unione di comuni senza personalità giuridica;
 d) come istituto comune;
@@ -809,7 +813,7 @@ PGC 2005/2006, 749; posta in vigore il 1° luglio 2006 con DG del 23 maggio
 6) Abrogazione giusta DGC del 14 febbraio 2012; M del 25 ottobre 2011, 1235;
 PGC 2011/2012, 722; posta in vigore il 1° luglio 2012 con DG del 5 giugno
 2012
-1.7.2012
+1.12.2012
 
 13
 
@@ -842,8 +846,10 @@ a) nome, sede e scopo della corporazione;
 b) gli organi occorrenti e le loro competenze;
 c) il modo di rappresentanza dei comuni in seno agli organi della corporazione;
 d) la rappresentanza della corporazione verso terzi;
-e) la procedura per l'adozione di decreti aventi carattere di obbligatorietà
-generale, segnatamente di natura finanziaria, la procedura per l'allestimento del preventivo e del rendiconto, così come per le relative revisioni;
+e) la procedura per l'adozione di decreti aventi carattere di
+obbligatorietà generale, segnatamente di natura finanziaria, la
+procedura per l'allestimento del preventivo e del rendiconto, così
+come per le relative revisioni;
 f) il finanziamento dei compiti, in particolare le prestazioni che i comuni devono fornire;
 g) l'adesione e l'uscita di comuni, nonché la procedura da seguire per
 l'accertamento dei diritti e degli obblighi di un comune che recede,
@@ -870,7 +876,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 14
 
-1.7.2012
+1.12.2012
 
 Legge sui comuni
 
@@ -894,13 +900,14 @@ Gli atti normativi a livello di legge devono essere sottoposti almeno a referend
 Per altri atti normativi e decisioni lo statuto può prevedere una procedura
 diversa.
 Art. 54 2)
+1
 Le corporazioni regionali e comunali subentrano nell'assunzione dei d) Posizione
-compiti loro assegnati al posto del Cantone o del circolo rispettivamente ai giuridica
-comuni loro associati ed hanno, in quest'ambito, i loro diritti e doveri incluso il diritto di riscuotere tasse e contributi e di richiedere eventuali sussidi.
+compiti loro assegnati al posto del Cantone o del circolo rispettivamente giuridica
+ai comuni loro associati ed hanno, in quest'ambito, i loro diritti e doveri
+incluso il diritto di riscuotere tasse e contributi e di richiedere eventuali
+sussidi.
 2
 Esse emanano gli atti normativi generali e astratti necessari per l'adempimento dei compiti e stipulano i contratti necessari.
-1
-
 Art. 55 3)
 1
 Se l'assolvimento dei compiti pubblici attribuiti ad una corporazione re- e) Decisione di
@@ -920,14 +927,13 @@ La corporazione e i comuni compartecipanti devono essere sentiti preventivamente
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 3) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-1.7.2012
+1.12.2012
 
 15
 
 175.050
 
 Legge sui comuni
-1)La decisione di adesione del Governo è definitiva.
 
 4
 
@@ -941,17 +947,20 @@ regionali
 a) Appartenenza,
 delimitazione
 
+1)La decisione di adesione del Governo è definitiva.
+
 Art. 56 2)
 1
 Le corporazioni regionali e comunali devono ogni anno rendere conto
 dell'intera gestione finanziaria e presentare un rapporto di gestione sulla
 propria attività.
 2
-Il preventivo, il rendiconto e il rapporto di gestione devono essere esposti
-pubblicamente.
+Il preventivo, il rendiconto e il rapporto di gestione devono essere
+esposti pubblicamente.
 3
 Entro un anno dalla chiusura dell'esercizio il rendiconto annuale e il rapporto di gestione devono essere trasmessi al Dipartimento.
 Art. 57 3)
+1
 Ogni comune deve essere associato ad una corporazione regionale.
 Fanno eccezione i comuni che assolvono autonomamente i compiti regionali.
 2
@@ -962,7 +971,6 @@ l'altro a seconda del numero dei comuni e dei loro abitanti e dell'estensione te
 In casi eccezionali, per l'adempimento di determinati compiti un comune
 può aderire ad un'altra corporazione regionale con i diritti ed i doveri che
 si limitano a questa sfera dei compiti.
-1
 
 Art. 58 4)
 b) Collaborazione
@@ -977,7 +985,9 @@ Gli statuti di corporazioni differenti devono eventualmente venire coordinati.
 1
 
 Art. 59 5)
-c) Organizzazione 1 Gli organi ordinari della corporazione sono:
+c) Organizzazione Gli organi ordinari della corporazione sono:
+1
+
 1) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
 AGS 2006, FUC 3403; entrata in vigore il 1° gen. 2007
@@ -995,7 +1005,7 @@ del 23 mag. 2006
 
 16
 
-1.7.2012
+1.12.2012
 
 Legge sui comuni
 
@@ -1040,14 +1050,14 @@ IV. Circoli
 Art. 63 5)
 1
 Il comune può affidare l'adempimento di determinati compiti a corpora- I. Enti esterni
-zioni di diritto pubblico o di diritto privato, ad istituti, fondazioni o privati. 1. Forme
+zioni di diritto pubblico o di diritto privato, ad istituti, fondazioni o 1. Forme
+privati.
 2
 Esso può affidare all'ente esterno nelle forme del diritto pubblico e del
 diritto privato le parti patrimoniali collegate con il compito affidato.
 3
 I compiti possono essere assegnati o affidati mediante atto normativo,
 decisione o contratto.
-
 1) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
@@ -1058,7 +1068,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 4) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 5) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
-1.7.2012
+1.12.2012
 
 17
 
@@ -1074,7 +1084,6 @@ giuridico
 3. Vigilanza
 
 Legge sui comuni
-
 Art. 64 1)
 Gli statuti dell'ente esterno devono disciplinare in modo particolare:
 a) genere e entità della prestazione che deve essere fornita;
@@ -1129,7 +1138,7 @@ del municipio (della sovrastanza). Esso(a) decide in prima istanza su ricorsi av
 
 18
 
-1.7.2012
+1.12.2012
 
 Legge sui comuni
 
@@ -1137,11 +1146,11 @@ Legge sui comuni
 
 Tutti gli atti legislativi delle frazioni necessitano, per essere validi,
 dell'approvazione del comune.
+
 2
 
 Art. 73
-1 1)
-Se in un comune esistono delle frazioni quali enti territoriali, la legisla- 4. Frazioni quali
+1)Se in un comune esistono delle frazioni quali enti territoriali, la legisla- 4. Frazioni quali
 territoriali
 legislazione comunale deve stabilire in particolare i loro compiti, nonché enti
 a) Obblighi del
@@ -1149,6 +1158,8 @@ comune
 il genere di finanziamento dell'adempimento degli stessi.
 2
 Le norme della presente legge sui comuni vengono applicate per analogia alle frazioni.
+1
+
 Art.
 
 74 2)
@@ -1174,7 +1185,8 @@ Il comune patriziale è una corporazione di diritto pubblico.
 patriziale
 2
 Al comune patriziale sono applicabili per analogia le disposizioni conte- 1. Stato giuridico
-nute nella presente legge sui comuni per quanto questa sezione non stabilisca norme speciali.
+nute nella presente legge sui comuni per quanto questa sezione non
+stabilisca norme speciali.
 
 1) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 2) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
@@ -1186,7 +1198,7 @@ nute nella presente legge sui comuni per quanto questa sezione non stabilisca no
 2006, FUC 3404; entrato in vigore il 1° gen. 2007
 5) Cfr. l'art. 40 cpv. 9 Cost., CSC 110.100
 
-1.7.2012
+1.12.2012
 
 19
 
@@ -1215,6 +1227,7 @@ comune politico.
 3. Proprietà
 
 Art. 79
+1
 Rientrano nelle proprietà del comune patriziale:
 a) 6)le proprietà fondiarie e gli istituti destinati all'assistenza sociale papatriziale, se il comune patriziale svolge in modo indipendente i
 compiti dell'assistenza sociale patriziale o se versa relativi contributi
@@ -1224,8 +1237,8 @@ b) i lotti patriziali da esso distribuiti antecedentemente al 1o settembre
 c) le proprietà fondiarie acquisite con mezzi propri dal 1o settembre
 1874;
 d) i patrimoni di congodimento dei quali il comune patriziale è già
-iscritto a registro fondiario federale quale proprietario o la cui proprietà gli è stata riconosciuta da almeno 30 anni in forma sufficientemente deducibile da un punto di vista legale ed è rimasta incontestata.
-1
+iscritto a registro fondiario federale quale proprietario o la cui proprietà gli è stata riconosciuta da almeno 30 anni in forma sufficientemente deducibile da un punto di vista legale ed è rimasta
+incontestata.
 
 1) Testo giusta DGC del 7 dicembre 2005; M del 6 settembre 2005, 997; PGC
 
@@ -1245,7 +1258,7 @@ PGC 2011/2012, 722; posta in vigore il 1° luglio 2012 con DG del 5 giugno
 
 20
 
-1.7.2012
+1.12.2012
 
 Legge sui comuni
 
@@ -1273,11 +1286,13 @@ patriziale e sono organizzati in comune patriziale ai sensi dell'articolo 78,
 quest'ultimo decide su:
 a) il conferimento dell'attinenza comunale;
 b) l'amministrazione dei beni pauperili patriziali e dei lotti patriziali;
-c) l'alienazione, la costituzione in pegno e gli oneri permanenti del patrimonio di sua proprietà;
-d) il consenso per l'alienazione, la costituzione in pegno e la concessione
-di oneri permanenti su proprietà fondiarie che al 1o settembre 1874
-appartenevano già al patrimonio di congodimento del comune o che
-sono stati acquisiti a titolo di compenso in natura in sostituzione di simili proprietà;
+c) l'alienazione, la costituzione in pegno e gli oneri permanenti del
+patrimonio di sua proprietà;
+d) il consenso per l'alienazione, la costituzione in pegno e la
+concessione di oneri permanenti su proprietà fondiarie che al
+1o settembre 1874 appartenevano già al patrimonio di congodimento
+del comune o che sono stati acquisiti a titolo di compenso in natura in
+sostituzione di simili proprietà;
 e) la fissazione delle tasse di compartecipazione al patrimonio di congodimento del comune;
 f) 5)l'unione con il comune politico.
 
@@ -1295,7 +1310,7 @@ PGC 2011/2012, 722; posta in vigore il 1° luglio 2012 con DG del 5 giugno
 5) Introduzione giusta DGC del 7 dicembre 2005; M del 6 settembre 2005, 997;
 PGC 2005/2006, 749; posta in vigore il 1° gennaio 2006 con DG del 23 maggio
 2006
-1.7.2012
+1.12.2012
 
 21
 
@@ -1322,7 +1337,8 @@ questo deve essere utilizzato esclusivamente per soddisfare compiti pubblici.
 2
 Esse sono obbligate, analogamente al comune e al comune patriziale, ad
 amministrare tale patrimonio in maniera rispondente alle prescrizioni.
-Qualsiasi ripartizione di somme di denaro fra i membri, siano esse proventi di capitali oppure ricavi di vendite di proprietà fondiarie o di altri valori patrimoniali, è vietata così come è vietata ai comuni patriziali.
+Qualsiasi ripartizione di somme di denaro fra i membri, siano esse proventi di capitali oppure ricavi di vendite di proprietà fondiarie o di altri
+valori patrimoniali, è vietata così come è vietata ai comuni patriziali.
 
 IX.
 I. Confini
@@ -1357,14 +1373,14 @@ PGC 2005/2006, 749; posta in vigore il 1° gennaio 2006 con DG del 23 maggio
 2011/2012, 722; posto in vigore il 1° luglio 2012 con DG del 5 giugno 2012
 4) Testo giusta DGC del 7 dicembre 2005; M del 6 settembre 2005, 997; PGC
 2005/2006, 749; posto in vigore il 1° luglio 2006 con DG del 23 maggio 2006
-5) Cfr. gli art. 26 sgg. dell'ordinanza del Gran Consiglio sulla misurazione catastale
-e la terminazione, CSC 217.250
+5) Cfr. gli art. 26 sgg. dell'ordinanza del Gran Consiglio sulla misurazione
+catastale e la terminazione, CSC 217.250
 6) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 2006, FUC 3404; entrato in vigore il 1° gennaio 2007
 
 22
 
-1.7.2012
+1.12.2012
 
 Legge sui comuni
 
@@ -1422,7 +1438,7 @@ si sciolgono, il patrimonio patriziale può essere trasferito a consorzi patrizi
 
 PGC 2011/2012, 722; posta in vigore il 1° luglio 2012 con DG del 5 giugno
 2012
-1.7.2012
+1.12.2012
 
 23
 
@@ -1491,7 +1507,7 @@ del 23 mag. 2006
 
 24
 
-1.7.2012
+1.12.2012
 
 Legge sui comuni
 
@@ -1509,7 +1525,10 @@ più comuni, se
 a) un comune, per via del suo esiguo numero di abitanti e dell'insufficienza delle risorse di personale o finanziarie proprie, è durevolmente
 incapace di soddisfare le esigenze di legge e di adempiere ai suoi
 compiti;
-b) la collaborazione di comuni che rifiutano l'aggregazione è indispensabile per la delimitazione e l'adempimento dei compiti di un nuovo comune, qualora la maggioranza degli altri comuni interessati ha acconsentito all'aggregazione.
+b) la collaborazione di comuni che rifiutano l'aggregazione è
+indispensabile per la delimitazione e l'adempimento dei compiti di un
+nuovo comune, qualora la maggioranza degli altri comuni interessati
+ha acconsentito all'aggregazione.
 2
 I comuni interessati devono essere sentiti preventivamente.
 3 3)
@@ -1546,7 +1565,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 6) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
 AGS 2006, FUC 3404; entrata in vigore il 1° gen. 2007
-1.7.2012
+1.12.2012
 
 25
 
@@ -1612,13 +1631,14 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 26
 
-1.7.2012
+1.12.2012
 
 Legge sui comuni
 
 175.050
 
 3 1)
+
 Con l'ingiunzione della curatela le competenze degli organi comunali
 passano al curatore designato dal Governo o alla commissione di curatela
 da esso istituita.
@@ -1627,7 +1647,6 @@ Il curatore o la commissione di curatela sottostanno alla vigilanza del
 Governo.
 5 3)
 Il comune deve rimborsare al Cantone le spese della curatela.
-
 Art. 99
 1
 Il Governo può designare un commissario governativo per esercitare sin- 4. Designazione
@@ -1654,7 +1673,7 @@ giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 2) Introduzione
 
-1.7.2012
+1.12.2012
 
 27
 
@@ -1677,11 +1696,11 @@ Nei casi di grave violazione dei doveri d'ufficio o di reiterato rifiuto di
 dare seguito a ingiunzioni delle autorità cantonali di vigilanza spetta al
 Governo il diritto di decretare, nei confronti di membri di autorità comunali, la destituzione dalla carica.
 Art. 101
-1
 Se necessario e su loro richiesta, il Cantone presta ai comuni il proprio
 aiuto per atti esecutori.
 2 2)
 In particolare possono essere messi a disposizione dei comuni gli organi cantonali di polizia.
+1
 
 XI.
 I. Legislazione
@@ -1721,15 +1740,16 @@ appartiene al comune politico.
 
 28
 
-1.7.2012
+1.12.2012
 
 175.050
 
 Legge sui comuni
 3 1)
 I rimanenti fondi pauperili patriziali, nonché le proprietà fondiarie e gli
-istituti destinati all'assistenza sociale dei patrizi passano nella proprietà del
-comune politico, qualora il comune patriziale non assuma lui stesso i compiti di assistenza sociale ai patrizi o non versi i relativi sussidi.
+istituti destinati all'assistenza sociale dei patrizi passano nella proprietà
+del comune politico, qualora il comune patriziale non assuma lui stesso i
+compiti di assistenza sociale ai patrizi o non versi i relativi sussidi.
 
 Art. 103a 2)
 I circoli devono disciplinare nello statuto la composizione del consiglio di III. Disposizioni
@@ -1751,14 +1771,10 @@ sottostanno
 alle
 
 disposizioni Corporazioni
+patriziali
 
 Art. 104
 Il Governo stabilisce la data dell'entrata in vigore. 5)
-
-patriziali
-
-IV. Entrata in
-vigore 4)
 
 1) Introduzione giusta decreto popolare del 12 giugno 1994; vedi la nota 3 all'art. 4
 2) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
@@ -1771,6 +1787,6 @@ PGC 2011/2012, 722; posta in vigore il 1° luglio 2012 con DG del 5 giugno
 4) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 2006, FUC 3405; entrato in vigore il 1° gennaio 2007
 5) Entrata in vigore il 1° luglio 1974 giusta DG 10 giugno 1974
-1.7.2012
+1.12.2012
 
 29
