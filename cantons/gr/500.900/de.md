@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.900"
 title: "Gesetz über die Organisation der Kantonalen Psychiatrischen Dienste und Wohnheime für psychisch behinderte Menschen des Kantons Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45642/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/45644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8518"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ dienen sich dabei der Grundsätze ordnungsmässiger Rechnungslegung
 und berücksichtigen anerkannte Standards für die konsolidierte Rechnung.
 1) B vom 17. Oktober 2000, 515; GRP 2000/2001, 597
 
-1.01.2007
+01.12.2012
 
 1
 
@@ -117,9 +117,10 @@ Die Mitglieder sind wiederwählbar.
 Art. 9
 Die Verwaltungskommission ist für die strategische Geschäftsführung
 zuständig.
+
 1
 
-1.01.2007
+01.12.2012
 
 Psychiatrie-Organisationsgesetz
 
@@ -129,7 +130,7 @@ Sie hat insbesondere folgende Aufgaben:
 a) Aufsicht über die Geschäftsführung der Direktion;
 b) Beschlussfassung über die strategische Ausrichtung;
 c) Erlass des Organisationsreglementes;
-d) Genehmigung des Voranschlages;
+d) 1)Genehmigung des Budgets;
 e) Verabschiedung des Jahresberichtes und der Jahresrechnung zuhanden der Regierung;
 f) Wahl der Direktion.
 2
@@ -145,14 +146,15 @@ Die Revisionsstelle überprüft die Rechnungsführung nach den allgemein Revisio
 anerkannten Grundsätzen und erstattet der Regierung und der Verwaltungskommission Bericht.
 2
 Sie wird durch die Regierung gewählt.
-Art. 12 1)
+Art. 12 2)
 Die Arbeitsverhältnisse sind öffentlich-rechtlich und richten sich nach Personal
 Im
 dem Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons 1.
 Allgemeinen
-Graubünden (Personalgesetz, PG) 2).
+Graubünden (Personalgesetz, PG) 3).
 Art.
-12a 3)
+12a 4)
+1
 Bei der Verwaltungskommission können mit Verwaltungsbeschwerde an- 2. Anfechtbarkeit
 personalrechtgefochten werden
 licher Entscheide
@@ -164,23 +166,25 @@ gegen welche ein Weiterzug an die Verwaltungskommission ausgeschlossen ist, sind
 3
 Personalrechtliche Entscheide der übrigen Mitarbeitenden, gegen welche
 ein Weiterzug an die Verwaltungskommission ausgeschlossen ist, sind
-erstinstanzlich bei der oder dem Vorsitzenden der Direktion und zweitinstanzlich beim Präsidium der Verwaltungskommission anfechtbar.
-1
 
-1) Fassung gemäss Art. 71, Ziff. 1 Personalgesetz, BR 170.400; am 1. Januar 2007
+1) Fassung gemäss Anhang zum Gesetz über den Finanzhaushalt des Kantons
+
+Graubünden, BR 710.100; am 1. Dezember 2012 in Kraft getreten.
+2) Fassung gemäss Art. 71, Ziff. 1 Personalgesetz, BR 170.400; am 1. Januar 2007
 
 in Kraft getreten.
-2) BR 170.400
-3) Einfügung gemäss Art. 71, Ziff. 1 Personalgesetz, BR 170.400; am 1. Januar
+3) BR 170.400
+4) Einfügung gemäss Art. 71, Ziff. 1 Personalgesetz, BR 170.400; am 1. Januar
 
 2007 in Kraft getreten.
-1.01.2007
+01.12.2012
 
 3
 
 500.900
 
 Psychiatrie-Organisationsgesetz
+erstinstanzlich bei der oder dem Vorsitzenden der Direktion und zweitinstanzlich beim Präsidium der Verwaltungskommission anfechtbar.
 
 III.
 Regierung
@@ -229,7 +233,7 @@ und jene an die Restkosten der weiteren Betriebsrechnung auch als leistungsorien
 Die Regierung erlässt Weisungen, insbesondere in Bezug auf das Budgetverfahren, die Aufnahme von Fremdmitteln, die Ausrichtung von Vorschusszahlungen und die Verwendung von allfälligen Ertragsüberschüssen.
 1
 
-1.01.2007
+01.12.2012
 
 Psychiatrie-Organisationsgesetz
 
@@ -286,7 +290,7 @@ der Rechtsverspätestens ein Jahr nach In-Kraft-Treten dieses Gesetzes nach den 
 Bedingungen zu begründen.
 1
 
-1.01.2007
+01.12.2012
 
 5
 
@@ -332,7 +336,7 @@ gelten sinngemäss.
 
 6
 
-1.01.2007
+01.12.2012
 
 Psychiatrie-Organisationsgesetz
 
@@ -344,6 +348,6 @@ Kraft 1) gesetzt.
 
 1) Mit RB vom 18. Juni 2001 auf den 1. Januar 2002 in Kraft gesetzt.
 
-1.01.2007
+01.12.2012
 
 7
