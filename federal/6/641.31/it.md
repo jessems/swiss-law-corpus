@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Legge federale del 21 marzo 1969 sull'imposizione del tabacco (Legge sull'imposizione del tabacco, LImT)"
 short: "LImT"
 lang: "it"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20110601-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposizione del tabacco
 
 641.31
 
-del 21 marzo 1969 (Stato 1° giugno 2011)
+del 21 marzo 1969 (Stato 1° dicembre 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis, 32 e 41bis capoverso 1 lettera c e capoversi 2 e 3 della
@@ -433,7 +433,6 @@ il domicilio, o la sede principale iscritta, in Svizzera e depositare un impegno
 
 attività commerciale deve essere annunciato alla Direzione generale
 delle dogane. Le ditte che abbandonano l’attività commerciale, il
-
 29
 30
 31
@@ -442,7 +441,8 @@ delle dogane. Le ditte che abbandonano l’attività commerciale, il
 
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
 (RU 2009 5561; FF 2008 423).
-Abrogato dal n. I della LF del 24 mar. 1995 (RU 1996 585; FF 1995 I 65).
+Abrogato dal n. I della LF del 24 mar. 1995, con effetto dal 1° mar. 1996 (RU 1996 585;
+FF 1995 I 65).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
 (RU 2009 5561; FF 2008 423).
 
@@ -1360,7 +1360,7 @@ applicabile
 
 1 Le infrazioni sono perseguite e giudicate conformemente alla presente
 
-legge e alla DPA98.
+legge e al DPA98.
 2 L’autorità incaricata del procedimento e del giudizio è l’Amministra-
 
 zione delle dogane.
@@ -1375,7 +1375,8 @@ zione delle dogane.
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
 (RU 2009 5561; FF 2008 423).
 RS 313.0
-Abrogato dal n. 9 dell’all. al DPA (RU 1974 1857; FF 1971 I 727).
+Abrogato dal n. 9 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
 (RU 2009 5561; FF 2008 423).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
@@ -1395,12 +1396,12 @@ penale
 
 La prescrizione dell’azione penale conformemente all’articolo 11
 capoverso 2 DPA100 si applica a tutte le infrazioni fiscali.
-Art. 44
 
 III. Provvedimenti
 
 1 In casi gravi di sottrazione o messa in pericolo dell’imposta o di frode
 
+Art. 44
 fiscale, commesse in un’azienda, la Direzione generale delle dogane
 può ordinare la cancellazione dell’azienda, per una durata massima di
 cinque anni, dal registro dei fabbricanti, importatori o negozianti di
@@ -1482,6 +1483,28 @@ ed esecuzione
 Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge. Esso emana le necessarie disposizioni d’esecuzione.
 Data dell’entrata in vigore: 1° gennaio 1970108
 
+Disposizioni transitorie relative alla modifica del 14
+novembre 2012109
+1 Le sigarette e il tabacco trinciato fine, assoggettati all’imposta in
+
+Svizzera dal 1° dicembre 2012 al 31 marzo 2013, sono imposti come
+segue:
+a.
+
+quantità che non superano le vendite in Svizzera e le importazioni del periodo di riferimento 2011/2012, ridotte del 5 per
+cento: secondo la tariffa d’imposta valida fino al 31 marzo
+2013;
+
+b.
+
+quantità supplementari: secondo la nuova tariffa d’imposta.
+
+2 I tabacchi manufatti fabbricati e importati dal 1° dicembre 2012 il cui
+
+prezzo al minuto è stato adeguato conformemente all’aumento della
+tariffa d’imposta del 1° aprile 2013 sono imposti secondo la nuova
+tariffa d’imposta.
+
 105
 106
 107
@@ -1491,6 +1514,7 @@ RU 1964 277
 Abrogato dal n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, con effetto dal 1° mag. 2007
 (RU 2007 1411; FF 2004 485).
 108 DCF del 7 ago. 1969.
+109 RU 2012 6085
 
 21
 
@@ -1498,15 +1522,15 @@ Abrogato dal n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, con effetto 
 
 Imposte
 
-Allegato I109
+Allegato I110
 (art. 11 cpv. 1)
 
 Tariffa d’imposta per le sigarette
-L’imposta ammonta a 11,494 centesimi il pezzo e al 25 per cento del prezzo al
-minuto, ma almeno a 20,244 centesimi il pezzo.
+L’imposta ammonta a 11,832 centesimi il pezzo e al 25 per cento del prezzo al
+minuto, ma almeno a 21,210 centesimi il pezzo.
 Osservazioni
 
-109
+110
 
 22
 
@@ -1524,20 +1548,21 @@ prezzo di vendita al minuto dev’essere arrotondato ai 5 centesimi per eccesso.
 Le frazioni di centesimo non contano.
 
 Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008 (RU 2009 5561; FF 2008 423).
-Aggiornato dall'art. 1 dell’O del 24 set. 2010 che modifica la tariffa d’imposta per le
-sigarette, in vigore dal 1° ott. 2010 (RU 2010 4279
+Aggiornato dal n. I dell’O del 14 nov. 2012 (Tariffa d’imposta per i tabacchi manufatti e i
+prodotti di sostituzione), in vigore dal 1° dic. 2012 (RU 2012 6085). Vedi anche le disp.
+trans. di detta mod. qui avanti (precedenti tariffe cfr. RU 2010 4279).
 
 Imposizione del tabacco. LF
 
 641.31
-Allegato II110
+Allegato II111
 (art. 11 cpv. 1)
 
 Tariffa d’imposta per i sigari e i cigarillos
-L’imposta ammonta a 0,36 centesimi il pezzo e all’1 per cento del prezzo al minuto.
+L’imposta ammonta a 0,56 centesimi il pezzo e all’1 per cento del prezzo al minuto.
 Osservazioni
 
-110
+111
 
 1.
 
@@ -1552,8 +1577,10 @@ L’aliquota d’imposta globale per 1000 pezzi risultante dall’elemento speci
 prezzo di vendita al minuto dev’essere arrotondato ai 5 centesimi per eccesso.
 Le frazioni di centesimo non contano.
 
-Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561; FF 2008 423).
+Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008 (RU 2009 5561; FF 2008 423).
+Aggiornato dal n. I dell’O del 14 nov. 2012 (Tariffa d’imposta per i tabacchi manufatti e i
+prodotti di sostituzione), in vigore dal 1° dic. 2012 (RU 2012 6085). Vedi anche le disp.
+trans. di detta mod. qui avanti (precedenti tariffe cfr. RU 2009 5561).
 
 23
 
@@ -1561,15 +1588,15 @@ Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008, in vigore dal 1° 
 
 Imposte
 
-Allegato III111
+Allegato III112
 (art. 11 cpv. 1)
 
 Tariffa d’imposta per il tabacco trinciato fine
-L’imposta ammonta a 30 franchi il chilogrammo e al 25 per cento del prezzo al
-minuto, ma almeno a 50 franchi il chilogrammo.
+L’imposta ammonta a 38 franchi il chilogrammo e al 25 per cento del prezzo al
+minuto, ma almeno a 80 franchi il chilogrammo.
 Osservazioni
 
-111
+112
 
 24
 
@@ -1587,13 +1614,15 @@ L’aliquota d’imposta globale per chilogrammo risultante dall’elemento spec
 al prezzo di vendita al minuto dev’essere arrotondato ai 5 centesimi per
 eccesso. Le frazioni di centesimo non contano.
 
-Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561; FF 2008 423).
+Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008 (RU 2009 5561; FF 2008 423).
+Aggiornato dal n. I dell’O del 14 nov. 2012 (Tariffa d’imposta per i tabacchi manufatti e i
+prodotti di sostituzione), in vigore dal 1° dic. 2012 (RU 2012 6085). Vedi anche le disp.
+trans. di detta mod. qui avanti (precedenti tariffe cfr. RU 2009 5561).
 
 Imposizione del tabacco. LF
 
 641.31
-Allegato IV112
+Allegato IV113
 (art. 11 cpv. 1)
 
 Tariffa d’imposta per il tabacco da fumo diverso dal tabacco
@@ -1601,21 +1630,22 @@ trinciato fine e per gli altri tabacchi manufatti (tabacco in rotoli,
 spuntature di sigari e altro) e per il tabacco da masticare
 e da fiuto
 L’imposta ammonta a:
-–
+a.
 
 per il tabacco da fumo diverso dal tabacco trinciato fine e per gli altri tabacchi
 manufatti (tabacco in rotoli, spuntature di sigari e altro):
-10 per cento del prezzo al minuto;
+12 per cento del prezzo al minuto;
 
-–
+b.
 
 per il tabacco da masticare e da fiuto:
-5 per cento del prezzo al minuto.
+6 per cento del prezzo al minuto.
 
-112
+113
 
-Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561; FF 2008 423).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012 (Tariffa d’imposta per i tabacchi
+manufatti e i prodotti di sostituzione), in vigore dal 1° dic. 2012 (RU 2012 6085).
+Vedi anche le disp. trans. di detta mod. qui avanti (precedenti tariffe cfr. RU 2009 5561).
 
 25
 
@@ -1623,9 +1653,9 @@ Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008, in vigore dal 1° 
 
 Imposte
 
-Allegato V113
+Allegato V114
 
-113
+114
 
 26
 

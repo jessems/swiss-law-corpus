@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Bundesgesetz vom 21. März 1969 über die Tabakbesteuerung (Tabaksteuergesetz, TStG)"
 short: "TStG"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20110601-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 641.31
 
 (Tabaksteuergesetz, TStG)1
-vom 21. März 1969 (Stand am 1. Juni 2010)
+vom 21. März 1969 (Stand am 1. Dezember 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis, 32 und 41bis Absatz 1 Buchstabe c und Absätze 2 und 3
@@ -225,14 +225,12 @@ für die Steuer
 
 a.
 
-für die Steuer einer aufgelösten juristischen Person oder Handelsgesellschaft ohne juristische Persönlichkeit: die mit der
-Liquidation betrauten Personen, auch im Konkurs oder Nachlassverfahren, bis zum Betrage des Liquidationsergebnisses;
+für die Steuer einer aufgelösten juristischen Person oder Handelsgesellschaft ohne juristische Persönlichkeit: die mit der Liquidation betrauten Personen, auch im Konkurs oder Nachlassverfahren, bis zum Betrage des Liquidationsergebnisses;
 
 b.
 
-für die Steuer einer juristischen Person, die ihren Sitz ohne
-Liquidation ins Ausland verlegt: die Organe bis zum Betrag
-des reinen Vermögens der juristischen Person.
+für die Steuer einer juristischen Person, die ihren Sitz ohne Liquidation ins Ausland verlegt: die Organe bis zum Betrag des
+reinen Vermögens der juristischen Person.
 
 2 Die Haftung der in Absatz 1 bezeichneten Personen entfällt, soweit
 
@@ -296,8 +294,7 @@ Kleinhandelspreises;
 
 c.
 
-für anderen Rauchtabak als Feinschnitttabak und übrige
-Tabakfabrikate sowie für Kau- und Schnupftabak in Prozenten
+für anderen Rauchtabak als Feinschnitttabak und übrige Tabakfabrikate sowie für Kau- und Schnupftabak in Prozenten
 des Kleinhandelspreises.24
 
 2 Wo
@@ -414,7 +411,8 @@ Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010
 (AS 2009 5561; BBl 2008 533).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996
 (AS 1996 585; BBl 1995 I 89).
-Aufgehoben durch Ziff. I des BG vom 24. März 1995 (AS 1996 585; BBl 1995 I 89).
+Aufgehoben durch Ziff. I des BG vom 24. März 1995, mit Wirkung seit 1. März 1996
+(AS 1996 585; BBl 1995 I 89).
 Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010
 (AS 2009 5561; BBl 2008 533).
 
@@ -585,10 +583,8 @@ und Zigaretten41
 
 1 Für die im Inland hergestellten Zigarren- und Zigarettensorten setzt
 
-die Oberzolldirektion den anwendbaren Steuersatz gestützt auf
-Anmeldungen, die vom Hersteller gemäss den Bestimmungen der
-Tabaksteuerverordnung vom 15. Dezember 196942 einzureichen sind,
-zum voraus fest.
+die Oberzolldirektion den anwendbaren Steuersatz gestützt auf Anmeldungen, die vom Hersteller gemäss den Bestimmungen der Tabaksteuerverordnung vom 15. Dezember 196942 einzureichen sind, zum
+voraus fest.
 2 Für Zigarren- und Zigarettensorten, die von einem Importeur regel-
 
 mässig eingeführt werden, wird der Steuersatz auf Antrag ebenfalls
@@ -654,12 +650,9 @@ IIbis. Zinsen
 1 Bei verspäteter Zahlung der Steuer ist ab ihrer Fälligkeit ein Ver-
 
 zugszins geschuldet.
-2 Ab
+2 Ab dem Zeitpunkt, in dem die Zollverwaltung einen Betrag zu Un-
 
-dem Zeitpunkt, in dem die Zollverwaltung einen Betrag zu
-Unrecht erhoben oder nicht zurückerstattet hat, schuldet sie einen
-Vergütungszins.
-
+recht erhoben oder nicht zurückerstattet hat, schuldet sie einen Vergütungszins.
 3 Der Bundesrat kann für die Erhebung des Verzugszinses Ausnahmen
 
 vorsehen.
@@ -704,13 +697,12 @@ Tabaksteuer. BG
 
 hang stehenden Forderungen der Zollverwaltung.52 Sie darf erst freigegeben werden, wenn sämtliche Verpflichtungen erfüllt sind. Die
 Höhe der Sicherheit wird durch die Oberzolldirektion bestimmt.
-2 An
+2 An Tabakfabrikaten, für die die Abgabenschuld entstanden ist, be-
 
-Tabakfabrikaten, für die die Abgabenschuld entstanden ist,
-besteht ein gesetzliches Pfandrecht des Bundes (Tabaksteuerpfandrecht). Die für das Zollpfandrecht geltenden Vorschriften finden
-entsprechend Anwendung.
+steht ein gesetzliches Pfandrecht des Bundes (Tabaksteuerpfandrecht).
+Die für das Zollpfandrecht geltenden Vorschriften finden entsprechend
+Anwendung.
 Art. 22
-
 1 Ist infolge Irrtums der Zollverwaltung eine geschuldete Steuer gar
 IV. Nachforderung; Rücknicht oder zu niedrig oder ein rückvergüteter Steuerbetrag zu hoch
 erstattung von
@@ -721,8 +713,7 @@ solange nicht die Verjährung gemäss Artikel 23 eingetreten ist.
 2 Wird bei der amtlichen Nachprüfung der Steuerveranlagung oder bei
 
 Betriebskontrollen festgestellt, dass eine Steuer zu Unrecht erhoben
-worden ist, so wird der zu viel bezahlte Betrag von Amts wegen
-zurückerstattet.
+worden ist, so wird der zu viel bezahlte Betrag von Amts wegen zurückerstattet.
 Art. 23
 V. Verjährung
 
@@ -1067,8 +1058,7 @@ fordert sie die Zollverwaltung nach.
 2 Der
 
 Nachforderungsanspruch verjährt fünf Jahre nach dem Zeitpunkt, in dem die Zollverwaltung Kenntnis vom Anspruch erhielt,
-spätestens jedoch zehn Jahre nach dem Zeitpunkt, in dem der
-Anspruch entstanden ist.
+spätestens jedoch zehn Jahre nach dem Zeitpunkt, in dem der Anspruch entstanden ist.
 
 3 Die Verjährung wird durch jede Amtshandlung unterbrochen, mit der
 
@@ -1105,9 +1095,8 @@ Tabaksteuer. BG
 
 2 Die Einsprache ist schriftlich bei der Oberzolldirektion einzureichen;
 
-sie hat einen bestimmten Antrag zu enthalten und die zu seiner
-Begründung dienenden Tatsachen anzugeben. Die Beweismittel sollen
-in der Einsprache bezeichnet und ihr, soweit möglich, beigelegt werden.
+sie hat einen bestimmten Antrag zu enthalten und die zu seiner Begründung dienenden Tatsachen anzugeben. Die Beweismittel sollen in
+der Einsprache bezeichnet und ihr, soweit möglich, beigelegt werden.
 3 Ist gültige Einsprache erhoben worden, so hat die Oberzolldirektion
 
 ihre Verfügung ohne Bindung an die gestellten Anträge zu überprüfen.
@@ -1212,8 +1201,7 @@ Belege über erhebliche Tatsachen vorlegt;
 
 c.
 
-als Steuerpflichtiger oder als auskunftspflichtiger Dritter
-unrichtige Auskünfte erteilt;
+als Steuerpflichtiger oder als auskunftspflichtiger Dritter unrichtige Auskünfte erteilt;
 
 d.
 
@@ -1223,8 +1211,7 @@ von Geschäftsbüchern, Kontrollen und Belegen zuwiderhandelt;
 e.
 
 die ordnungsgemässe Durchführung einer Buchprüfung, einer
-amtlichen Kontrolle oder eines Augenscheins erschwert,
-behindert oder verunmöglicht;
+amtlichen Kontrolle oder eines Augenscheins erschwert, behindert oder verunmöglicht;
 
 SR 313.0
 Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010
@@ -1344,7 +1331,6 @@ werden nach diesem Gesetz und nach dem
 VStrR99 verfolgt und beurteilt.
 
 2 Verfolgende und urteilende Behörde ist die Zollverwaltung.
-
 94
 95
 96
@@ -1357,7 +1343,8 @@ VStrR99 verfolgt und beurteilt.
 Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010
 (AS 2009 5561; BBl 2008 533).
 SR 313.0
-Aufgehoben durch Ziff. 9 des Anhangs zum VStrR (AS 1974 1857; BBl 1971 I 993).
+Aufgehoben durch Ziff. 9 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975
+(AS 1974 1857; BBl 1971 I 993).
 Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010
 (AS 2009 5561; BBl 2008 533).
 Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010
@@ -1445,8 +1432,7 @@ Steuern
 b.
 
 Ziffer IV Buchstabe b des Bundesgesetzes vom 19. Dezember
-1963107 betreffend Änderung des Bundesgesetzes über die
-Alters- und Hinterlassenenversicherung.
+1963107 betreffend Änderung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung.
 
 Art. 47108
 III. …
@@ -1459,6 +1445,27 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens. Er erlässt
 die erforderlichen Ausführungsbestimmungen.
 Datum des Inkrafttretens: 1. Januar 1970109
 
+Übergangsbestimmungen zur Änderung vom
+14. November 2012110
+1 Zigaretten und Feinschnitttabake, die vom 1. Dezember 2012 bis
+
+zum 31. März 2013 für das Inland versteuert werden, werden wie folgt
+besteuert:
+a.
+
+für Mengen, die die Verkäufe im Inland und die Einfuhren der
+Vergleichsperiode 2011/12, reduziert um 5 Prozent, nicht
+übersteigen: nach dem bis zum 31. März 2013 geltenden Steuertarif;
+
+b.
+
+für Mehrmengen: nach dem neuen Steuertarif.
+
+2 Tabakfabrikate, die ab dem 1. Dezember 2012 hergestellt und einge-
+
+führt werden und deren Kleinhandelspreis aufgrund der Steuertariferhöhung vom 1. April 2013 angepasst wurde, werden nach dem neuen
+Steuertarif besteuert.
+
 107
 108
 
@@ -1466,28 +1473,28 @@ AS 1964 285
 Aufgehoben durch Anhang Ziff. 8 des Zollgesetzes vom 18. März 2005, mit Wirkung seit
 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 109 BRB vom 7. Aug. 1969
+110 AS 2012 6085
 
 22
 
 Tabaksteuer. BG
 
 641.31
-Anhang I110
+Anhang I111
 (Art. 11 Abs. 1)
 
 Steuertarif für Zigaretten
-Die Steuer beträgt 11,494 Rappen je Stück und 25 Prozent des Kleinhandelspreises,
-mindestens 20,244 Rappen je Stück.
+Die Steuer beträgt 11,832 Rappen je Stück und 25 Prozent des Kleinhandelspreises,
+mindestens 21,210 Rappen je Stück.
 Anmerkungen
 
-110
+111
 
 1.
 
-Die dem Bundesrat nach Artikel 11 Absatz 2 Buchstabe a zustehende
-Befugnis, die Steuersätze um 80 Prozent zu erhöhen, bezieht sich auf die
-nach der Stückzahl bemessene Steuer sowie auf die Mindeststeuer je Stück,
-nicht aber auf den nach dem Kleinhandelspreis bemessenen Steueranteil.
+Die dem Bundesrat nach Artikel 11 Absatz 2 Buchstabe a zustehende Befugnis, die Steuersätze um 80 Prozent zu erhöhen, bezieht sich auf die nach
+der Stückzahl bemessene Steuer sowie auf die Mindeststeuer je Stück, nicht
+aber auf den nach dem Kleinhandelspreis bemessenen Steueranteil.
 
 2.
 
@@ -1496,8 +1503,9 @@ und dem nach dem Kleinhandelspreis bemessenen Steueranteil ergibt, ist auf
 die nächsten 5 Rappen aufzurunden. Bruchteile von Rappen zählen nicht.
 
 Fassung gemäss Ziff. II Abs. 1 des BG vom 19. Dez. 2008 (AS 2009 5561;
-BBl 2008 533). Bereinigt gemäss Art. 1 der V vom 24. Sept. 2010 über die Änderung
-des Steuertarifs für Zigaretten, in Kraft seit 1. Okt. 2010 (AS 2010 4279).
+BBl 2008 533). Bereinigt gemäss Ziff. I der V vom 14. Nov. 2012 (Steuertarife für
+Tabakfabrikate und Ersatzprodukte), in Kraft seit 1. Dez. 2012 (AS 2012 6085). Siehe
+auch die UeB dieser Änd. hiervor. Die alten Steuertarife sind in AS 2010 4279 auffindbar.
 
 23
 
@@ -1505,22 +1513,21 @@ des Steuertarifs für Zigaretten, in Kraft seit 1. Okt. 2010 (AS 2010 4279).
 
 Steuern
 
-Anhang II111
+Anhang II112
 (Art. 11 Abs. 1)
 
 Steuertarif für Zigarren und Zigarillos
-Die Steuer beträgt 0,36 Rappen je Stück und 1 Prozent des Kleinhandelspreises.
+Die Steuer beträgt 0,56 Rappen je Stück und 1 Prozent des Kleinhandelspreises.
 Anmerkungen
 
-111
+112
 
 24
 
 1.
 
-Die dem Bundesrat nach Artikel 11 Absatz 2 Buchstabe b zustehende
-Befugnis, die Steuersätze um 300 Prozent zu erhöhen, bezieht sich auf die
-nach der Stückzahl bemessene Steuer, nicht aber auf den nach dem Kleinhandelspreis bemessenen Steueranteil.
+Die dem Bundesrat nach Artikel 11 Absatz 2 Buchstabe b zustehende Befugnis, die Steuersätze um 300 Prozent zu erhöhen, bezieht sich auf die nach
+der Stückzahl bemessene Steuer, nicht aber auf den nach dem Kleinhandelspreis bemessenen Steueranteil.
 
 2.
 
@@ -1528,26 +1535,28 @@ Der Gesamtsteuersatz je 1000 Stück, der sich aus dem nach der Stückzahl
 und dem nach dem Kleinhandelspreis bemessenen Steueranteil ergibt, ist auf
 die nächsten 5 Rappen aufzurunden. Bruchteile von Rappen zählen nicht.
 
-Fassung gemäss Ziff. II Abs. 1 des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010
-(AS 2009 5561; BBl 2008 533).
+Fassung gemäss Ziff. II Abs. 1 des BG vom 19. Dez. 2008 (AS 2009 5561;
+BBl 2008 533). Bereinigt gemäss Ziff. I der V vom 14. Nov. 2012 (Steuertarife für
+Tabakfabrikate und Ersatzprodukte), in Kraft seit 1. Dez. 2012 (AS 2012 6085). Siehe
+auch die UeB dieser Änd. hiervor. Die alten Steuertarife sind in AS 2009 5561 auffindbar.
 
 Tabaksteuer. BG
 
 641.31
-Anhang III112
+Anhang III113
 (Art. 11 Abs. 1)
 
 Steuertarif für Feinschnitttabak
-Die Steuer beträgt Fr. 30.00 je kg und 25 Prozent des Kleinhandelspreises, mindestens Fr. 50.00 je kg.
+Die Steuer beträgt Fr. 38.00 je kg und 25 Prozent des Kleinhandelspreises, mindestens Fr. 80.00 je kg.
 Anmerkungen
 
-112
+113
 
 1.
 
-Die dem Bundesrat nach Artikel 11 Absatz 2 Buchstabe c zustehende
-Befugnis, die Steuersätze um 80 Prozent zu erhöhen, bezieht sich auf die
-nach Kilogramm bemessene Steuer sowie auf die Mindeststeuer je Kilogramm, nicht aber auf den nach dem Kleinhandelspreis bemessenen Steueranteil.
+Die dem Bundesrat nach Artikel 11 Absatz 2 Buchstabe c zustehende Befugnis, die Steuersätze um 80 Prozent zu erhöhen, bezieht sich auf die nach
+Kilogramm bemessene Steuer sowie auf die Mindeststeuer je Kilogramm,
+nicht aber auf den nach dem Kleinhandelspreis bemessenen Steueranteil.
 
 2.
 
@@ -1555,8 +1564,10 @@ Der Gesamtsteuersatz je Kilogramm, der sich aus dem nach Kilogramm und
 dem nach dem Kleinhandelspreis bemessenen Steueranteil ergibt, ist auf die
 nächsten 5 Rappen aufzurunden. Bruchteile von Rappen zählen nicht.
 
-Fassung gemäss Ziff. II Abs. 1 des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010
-(AS 2009 5561; BBl 2008 533).
+Fassung gemäss Ziff. II Abs. 1 des BG vom 19. Dez. 2008 (AS 2009 5561;
+BBl 2008 533). Bereinigt gemäss Ziff. I der V vom 14. Nov. 2012 (Steuertarife für
+Tabakfabrikate und Ersatzprodukte), in Kraft seit 1. Dez. 2012 (AS 2012 6085). Siehe
+auch die UeB dieser Änd. hiervor. Die alten Steuertarife sind in AS 2009 5561 auffindbar.
 
 25
 
@@ -1564,38 +1575,39 @@ Fassung gemäss Ziff. II Abs. 1 des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 
 
 Steuern
 
-Anhang IV113
+Anhang IV114
 (Art. 11 Abs. 1)
 
 Steuertarif für anderen Rauchtabak als Feinschnitttabak
 und übrige Tabakfabrikate (Rollentabak, Zigarrenabschnitte
 und andere) sowie für Kau- und Schnupftabak
 Die Steuer beträgt:
-–
+a.
 
 für anderen Rauchtabak als Feinschnitttabak und übrige Tabakfabrikate
 (Rollentabak, Zigarrenabschnitte und andere):
-10 Prozent des Kleinhandelspreises;
+12 Prozent des Kleinhandelspreises;
 
-–
+b.
 
 für Kau- und Schnupftabak:
-5 Prozent des Kleinhandelspreises.
+6 Prozent des Kleinhandelspreises.
 
-113
+114
 
 26
 
-Fassung gemäss Ziff. II Abs. 1 des BG vom 19. Dez. 2008, in Kraft seit 1. Jan. 2010
-(AS 2009 5561; BBl 2008 533).
+Bereinigt gemäss Ziff. I der V vom 14. Nov. 2012 (Steuertarife für Tabakfabrikate und
+Ersatzprodukte), in Kraft seit 1. Dez. 2012 (AS 2012 6085). Siehe auch die UeB dieser
+Änd. hiervor. Die alten Steuertarife sind in AS 2009 5561 auffindbar.
 
 641.31
 
 Tabaksteuer. BG
 
-Anhang V114
+Anhang V115
 
-114
+115
 
 Aufgehoben durch Ziff. II Abs. 2 des BG vom 19. Dez. 2008, mit Wirkung seit
 1. Jan. 2010 (AS 2009 5561; BBl 2008 533).
