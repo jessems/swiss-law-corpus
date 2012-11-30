@@ -4,8 +4,8 @@ sr: "813.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/495"
 title: "Verordnung des EDI vom 28. Juni 2005 über die Chemikalien-Ansprechperson"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/495/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-495-20110701-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/495/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-495-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 813.113.11
 
-vom 28. Juni 2005 (Stand am 1. Juli 2011)
+vom 28. Juni 2005 (Stand am 1. Dezember 2012)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 74 Absätze 2 und 3 der Chemikalienverordnung
@@ -61,6 +61,8 @@ b.
 
 5. Kapitel der Biozidprodukteverordnung vom 18. Mai 20053 (VBP);
 
+c.4 6. Kapitel der Pflanzenschutzmittelverordnung vom 12. Mai 20105;
+
 AS 2005 3401
 1
 SR 813.11
@@ -68,35 +70,36 @@ SR 813.11
 SR 813.1
 3
 SR 813.12
+4
+Fassung gemäss Art. 85 Ziff. 1 der Pflanzenschutzmittelverordnung vom 12. Mai 2010, in
+Kraft seit 1. Juli 2011 (AS 2010 2331).
+5
+SR 916.161
 
 1
 
 813.113.11
+d.
 
 Chemikalien
 
-c.4 6. Kapitel der Pflanzenschutzmittelverordnung vom 12. Mai 20105;
-d.
-
 2. Abschnitt der PIC-Verordnung vom 10. November 20046.
 
-4 Hat der Betrieb oder die Bildungsstätte besondere Pflichten bei der Abgabe gefähr-
+4 Die Ansprechperson muss Auskunft darüber geben können, welche Personen im
 
-licher Stoffe oder Zubereitungen wahrzunehmen, so muss die Ansprechperson
-Auskunft darüber geben können, welche Personen im Betrieb oder in der Bildungsstätte:
+Betrieb oder in der Bildungsstätte über die erforderliche Sachkenntnis nach Artikel 81 Absatz 1 ChemV verfügen, wenn der Betrieb oder die Bildungsstätte Stoffe
+oder Zubereitungen abgibt:
 a.
 
-bei der Abgabe über die erforderliche Sachkenntnis nach Artikel 81 ChemV
-verfügen;
+der Gruppe 1 oder 2 nach Anhang 6 ChemV;
 
 b.
 
-für die Aufzeichnungen nach Artikel 80 Absatz 3 ChemV verantwortlich
-sind.
+die bestimmungsgemäss der Selbstverteidigung dienen.7
 
 5 Üben Personen im Betrieb oder in der Bildungsstätte Tätigkeiten mit Stoffen oder
 
-Zubereitungen aus, für die nach Artikel 7 Absätze 1 und 2 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 20057 eine Fachbewilligung erforderlich ist, so
+Zubereitungen aus, für die nach Artikel 7 Absätze 1 und 2 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 20058 eine Fachbewilligung erforderlich ist, so
 muss die Ansprechperson Auskunft darüber geben können, welche Personen über
 die entsprechenden Fachbewilligungen verfügen.
 Art. 3
@@ -106,47 +109,46 @@ Mitteilungspflicht
 1 Betriebe und Bildungsstätten müssen die Ansprechperson den kantonalen Voll-
 
 zugsbehörden unaufgefordert mitteilen, wenn sie:
-
-4
-5
-6
-7
-8
-
-2
-
 a.
 
 nach Artikel 52 ChemV ein Sicherheitsdatenblatt erstellen müssen;
 
 b.
 
-Stoffe oder Zubereitungen gewerblich an Dritte abgeben, die wie folgt
-gekennzeichnet sind:
-1. sehr giftig,
-2. giftig mit den R-Sätzen R 45, R 46, R 49, R 60 oder R 61, oder
-3. explosionsgefährlich;
+…9
 
-c.
-
-besonders gefährliche Stoffe oder Zubereitungen gewerblich an Dritte abgeben und dazu nach Artikel 81 Absatz 1 ChemV über Mitarbeiterinnen und
-Mitarbeiter mit Sachkenntnis verfügen müssen;
-
+c.10 Stoffe oder Zubereitungen der Gruppe 1 oder 2 nach Anhang 6 ChemV oder
+Stoffe oder Zubereitungen, die bestimmungsgemäss der Selbstverteidigung
+dienen, gewerblich an Dritte abgeben und dazu nach Artikel 81 Absatz 1
+ChemV über Mitarbeiterinnen und Mitarbeiter mit Sachkenntnis verfügen
+müssen;
 d.
+
+6
+7
+8
+9
+10
+11
+
+2
 
 folgende Stoffe oder Zubereitungen beruflich oder gewerblich verwenden:
 1. Begasungsmittel,
 2. Holzschutzmittel präventiv oder kurativ gegen Schädlinge in Wohnbauten (Dachstöcken) im Auftrage Dritter,
 3. Biozidprodukte der Produktarten 14 (Rodentizide) und 18 (Insektizide,
 Akarizide und Produkte gegen andere Arthropoden) nach Anhang 10
-VBP8 im Auftrage Dritter, oder
+VBP11 im Auftrage Dritter, oder
 4. Mittel zur Desinfektion von Badewasser in Gemeinschaftsbädern.
 
-Fassung gemäss Art. 85 Ziff. 1 der Pflanzenschutzmittelverordnung vom 12. Mai 2010, in
-Kraft seit 1. Juli 2011 (AS 2010 2331).
-SR 916.161
 SR 814.82
+Fassung gemäss Ziff. I der V des EDI vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6155).
 SR 814.81
+Aufgehoben durch Ziff. I der V des EDI vom 7. Nov. 2012, mit Wirkung seit
+1. Dez. 2012 (AS 2012 6155).
+Fassung gemäss Ziff. I der V des EDI vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6155).
 SR 813.12
 
 813.113.11
@@ -185,18 +187,17 @@ den Grund nach Artikel 3 Absatz 1, weshalb der Betrieb oder die Bildungsstätte 
 3 Ändern sich Tatsachen nach Absatz 2, so hat der Betrieb oder die Bildungsstätte
 
 die Änderung innert 30 Tagen mitzuteilen.
-Art. 5
-
-Übergangsbestimmung
-
-Die Betriebe und die Bildungsstätten müssen die Ansprechperson bis 31. Januar
-2006 bezeichnen und bis 31. Juli 2006 der zuständigen kantonalen Vollzugsbehörde
-mitteilen.
+Art. 512
 Art. 6
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2005 in Kraft.
+
+12
+
+Aufgehoben durch Ziff. I der V des EDI vom 7. Nov. 2012, mit Wirkung seit
+1. Dez. 2012 (AS 2012 6155).
 
 3
 
