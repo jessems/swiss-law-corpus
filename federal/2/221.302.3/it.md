@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordinanza del 22 agosto 2007 sull'abilitazione e la sorveglianza dei revisori (Ordinanza sui revisori, OSRev)"
 short: "OSRev"
 lang: "it"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20120501-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’abilitazione e la sorveglianza dei revisori
 221.302.3
 
 (Ordinanza sui revisori, OSRev)1
-del 22 agosto 2007 (Stato 1° maggio 2012)
+del 22 agosto 2007 (Stato 1° dicembre 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 2, 15 capoverso 2, 21 capoverso 3, 33 capoverso 2,
@@ -77,7 +77,7 @@ RS 172.010
 
 221.302.3
 
-Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
+Disposizioni di complemento e d’applicazione del CO
 
 3 La documentazione va prodotta in copia dell’originale. L’autorità di sorveglianza
 
@@ -96,17 +96,11 @@ stanze personali dalle quali si deduce che il richiedente non può garantire un�
 di controllo ineccepibile.
 2 Occorre segnatamente prendere in considerazione:
 
-a.
-
-le condanne penali la cui iscrizione nel casellario giudiziale centrale non è
-stata eliminata;
-
+a.5 le condanne penali;
 b.
+Art. 56
 
 gli atti di carenza beni esistenti.
-
-Art. 55
-
 Diploma rilasciato da un’università o da una scuola universitaria
 professionale
 
@@ -116,13 +110,12 @@ livello di studi (studio di bachelor) con 180 punti di credito o del secondo liv
 studi (studio di master) con 90–120 punti di credito supplementari, conformemente al
 sistema europeo di trasferimento dei crediti (European Credit Transfer System,
 ECTS).
-Art. 66
+Art. 67
 
 Prova delle conoscenze necessarie del diritto svizzero
 
 La prova delle conoscenze necessarie del diritto svizzero è apportata se il richiedente
-ha superato con successo l’esame conforme a un regolamento riconosciuto
-dall’autorità di sorveglianza (art. 34).
+ha superato con successo l’esame conforme a un regolamento riconosciuto dall’autorità di sorveglianza (art. 34).
 Art. 7
 
 Esperienza professionale
@@ -133,14 +126,17 @@ Art. 8
 
 Iscrizione nel registro di commercio
 
-1 Le persone fisiche possono fornire a titolo indipendente servizi di revisione soltanto
+1 Le persone fisiche possono fornire a titolo indipendente i servizi di revisione
 
-se sono iscritte nel registro di commercio come ditte individuali.
+prescritti dalle legge soltanto se:
 5
 6
+7
 
 2
 
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
 Nuovo testo giusta il n. I dell’O del 18 apr. 2012, in vigore dal 1° mag. 2012
 (RU 2012 1777).
 Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° dic. 2010
@@ -149,6 +145,15 @@ Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° dic. 201
 Ordinanza sui revisori
 
 221.302.3
+
+a.
+
+sono iscritte nel registro di commercio come ditte individuali; e
+
+b.
+
+loro stesse e la loro ditta individuale dispongono della necessaria abilitazione
+dell’autorità di vigilanza.8
 
 2 Le imprese di revisione con sede all’estero possono fornire servizi di revisione
 
@@ -169,12 +174,12 @@ b.
 
 sorveglia l’adeguatezza e l’efficacia dei principi e delle misure di assicurazione della qualità.
 
-2 Le
+2 Le imprese di revisione che non eseguono revisioni ordinarie ma revisioni limitate
 
-imprese di revisione in cui soltanto una persona dispone dell’abilitazione
-necessaria devono sottoporsi a un sistema di valutazione periodica della loro attività
-di controllo da parte di professionisti di pari grado.7
-
+ed in cui soltanto una persona dispone della necessaria abilitazione possono, invece di
+gestire un sistema interno di garanzia della qualità e di sorvegliarne l’adeguatezza e
+l’efficacia, sottoporsi a un sistema di valutazione regolare della loro attività di
+controllo da parte di professionisti di pari grado.9
 Art. 10
 
 Riconoscimento di autorità di sorveglianza estere
@@ -200,8 +205,22 @@ almeno agli importi seguenti:
 
 a.
 
+8
+9
+
 5 milioni di franchi se l’onorario per la revisione è superiore a 20 milioni di
 franchi;
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+
+3
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del CO
 
 b.
 
@@ -216,18 +235,6 @@ c.
 
 statale ha registrato nel suo ultimo conto annuale approvato, per servizi di revisione
 forniti a società con azioni quotate in borsa.
-
-7
-
-Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009
-(RU 2009 3965).
-
-3
-
-221.302.3
-
-Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
-
 4 Il capoverso 2 lettera c si applica alle imprese di revisione sotto sorveglianza statale
 
 che non hanno registrato alcun onorario versato da società con azioni quotate in borsa.
@@ -276,7 +283,14 @@ L’autorità di sorveglianza può esigere dalle persone e dalle imprese che, su
 dell’iscrizione nel registro di commercio e dell’attività esercitata o pubblicizzata,
 potrebbero sottostare alla LSR, ogni documento e chiarimento necessari a valutare se
 l’attività soggiace a un’abilitazione.
+
+4
+
+Ordinanza sui revisori
+
 Art. 15
+
+221.302.3
 
 Comunicazione in caso di revoca dell’abilitazione
 
@@ -285,14 +299,8 @@ l’abilitazione a una persona fisica o a un’impresa di revisione, ne informa 
 competenti del registro di commercio e, se del caso, la borsa e le autorità di sorveglianza che, secondo l’iscrizione nel registro di commercio, hanno concesso
 un’abilitazione fondata su una legge speciale.
 
-4
-
-Ordinanza sui revisori
-
-221.302.3
-
 Sezione 2: Registro dei revisori
-Art. 168
+Art. 1610
 Art. 17
 
 Esigenze relative al registro
@@ -322,10 +330,6 @@ Art. 19
 Persone fisiche
 
 L’iscrizione concernente una persona fisica contiene i dati seguenti:
-
-8
-9
-
 a.
 
 numero di registrazione personale;
@@ -350,11 +354,34 @@ f.
 
 l’eventuale menzione di un’abilitazione provvisoria;
 
-g.9
+g.11 se del caso le funzioni della persona, la ditta o il nome secondo il registro di
+commercio, indirizzo e numero d’identificazione delle imprese attribuito
+all’impresa di revisione:
+10
+11
 
-se del caso ditta o nome secondo iscrizione nel registro di commercio, indirizzo e numero d’identificazione delle imprese attribuito all’impresa di revisione di cui la persona è titolare o contitolare, di cui è dipendente o a cui è
-legata in forma analoga;
+Abrogato dal n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5363).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
 
+5
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del CO
+
+1.
+2.
+
+di cui la persona è titolare o socio,
+nel cui organo superiore di direzione o di amministrazione o nel cui
+organo di gestione la persona siede,
+di cui la persona è dipendente, o
+a cui la persona è legata in forma analoga al numero 3.
+
+3.
+4.
 h.
 
 l’eventuale menzione dell’appartenenza a un’associazione professionale;
@@ -363,30 +390,20 @@ i.
 
 eventuali abilitazioni fondate su leggi speciali nell’ambito del sistema svizzero dei controlli, compresi il nome e l’indirizzo dell’autorità di abilitazione.
 
-Abrogato dal n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5363).
-Nuovo testo giusta il n. 2 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
-imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-
-5
-
-221.302.3
-
-Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
-
 Art. 20
 
 Imprese di revisione
 
 L’iscrizione concernente un’impresa di revisione contiene i dati seguenti:
-a.10 numero d’identificazione delle imprese;
+a.12 numero d’identificazione delle imprese;
 b.
 
 ditta o nome e forma giuridica secondo iscrizione nel registro di commercio;
 
-c.
+c.13
 
-indirizzo e, se non è identica, sede;
+indirizzo e sede e, per quanto concerne le succursali di imprese di revisione
+con sede all’estero, l’indicazione della sede principale;
 
 d.
 
@@ -400,9 +417,22 @@ f.
 
 l’eventuale menzione di un’abilitazione provvisoria;
 
-g.
+fbis.14 la normativa tecnica per l’esercizio del sistema interno di assicurazione della
+qualità o l’indicazione che non vi è un tale sistema (art. 49 cpv. 2);
+fter.15 il genere di assicurazione esterna della qualità o l’indicazione che non vi è
+assicurazione esterna della qualità;
+g.16 numero d’identificazione delle imprese, indirizzo e sede di tutte le succursali
+in Svizzera iscritte nel registro di commercio;
+gbis.17 se del caso indicazioni per garantire la tracciabilità delle iscrizioni, in particolare in caso di ristrutturazioni;
 
-sede e indirizzi di tutte le succursali in Svizzera iscritte nel registro di commercio;
+12
+13
+14
+15
+16
+17
+
+6
 
 h.
 
@@ -417,8 +447,21 @@ j.
 nome e indirizzo dell’autorità di sorveglianza estera e del numero estero di
 abilitazione e di registrazione, se l’impresa sottostà a un’autorità estera di
 sorveglianza riconosciuta.
+Nuovo testo giusta il n. 2 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
+imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+Introdotta dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+Introdotta dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+Introdotta dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+
+Ordinanza sui revisori
 
 Art. 21
+
+221.302.3
 
 Abilitazioni fondate su leggi speciali
 
@@ -427,42 +470,34 @@ Abilitazioni fondate su leggi speciali
 autorità di sorveglianza istituite da una legge speciale si basano sulle abilitazioni
 concesse dall’autorità di sorveglianza. Se l’autorità di sorveglianza revoca
 un’abilitazione, anche le autorità di sorveglianza istituite da una legge speciale revocano l’abilitazione speciale da loro concessa.
-2 Le autorità di sorveglianza istituite da una legge speciale notificano all’autorità di
+2 Le autorità di sorveglianza istituite da una legge speciale iscrivono, modificano e
 
-sorveglianza le abilitazioni concesse a persone e a imprese sulla base di leggi speciali.
-3 La comunicazione contiene:
-
-a.
-
-il cognome e il nome della persona oppure la ditta o il nome dell’impresa
-secondo iscrizione nel registro di commercio;
-
-b.11 il numero di registrazione personale della persona o il numero d’identificazione delle imprese attribuito all’impresa;
-c.12 il tipo e la base legale dell’abilitazione; e
-d.13 la data dell’abilitazione.
-10
-11
-12
-13
-
-6
-
-Nuovo testo giusta il n. 2 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
-imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-Nuovo testo giusta il n. 2 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
-imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-Nuovo testo giusta il n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RU 2008 5363).
-Introdotta dal n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore
-dal 1° gen. 2009 (RU 2008 5363).
-
-Ordinanza sui revisori
-
-221.302.3
-
+cancellano direttamente online nel registro dell’autorità di sorveglianza l’abilitazione
+concessa secondo una legge speciale a persone e imprese. L’autorità di sorveglianza
+regola i dettagli dell’accesso al registro in un’ordinanza.18
+3 …19
 4 Le autorità di sorveglianza istituite da una legge speciale e l’autorità di sorveglianza
 si comunicano reciprocamente la revoca a tempo determinato o indeterminato e ogni
 altra modifica di un’abilitazione.
+
+Art. 21a20
+
+Trasferimento dell’abilitazione
+
+1 Due imprese di revisione possono chiedere all’autorità di sorveglianza il trasferi-
+
+mento dell’abilitazione da un’impresa di revisione all’altra.
+2 L’autorità di sorveglianza trasferisce l’abilitazione se:
+
+a.
+
+il trasferimento dell’abilitazione poggia sul trasferimento della relativa attività commerciale; e
+
+b.
+
+l’impresa assuntrice adempie le condizioni dell’abilitazione.
+
+3 L’abilitazione di una persona fisica non può essere trasferita.
 
 Art. 22
 
@@ -486,23 +521,64 @@ d.
 
 la persona o l’impresa abilitata ne fa richiesta.
 
-Art. 23
+Art. 22a21
 
-Conservazione di atti
+Rettifica del registro
 
 1 L’autorità
 
-di sorveglianza conserva separatamente e in ordine cronologico la
-domanda di abilitazione, la documentazione prodotta e la decisione di abilitazione
-relativa a ogni persona e a ogni impresa.
+di sorveglianza dà corso d’ufficio al procedimento di rettifica di
+un’iscrizione nel registro se quest’ultima non corrisponde o non corrisponde più ai
 
-2 Se una persona o un’impresa sono cancellate dal registro, le domande, la docu-
+18
+19
+20
+21
 
-mentazione prodotta e le decisioni di abilitazione possono essere distrutte dieci anni
-dopo la cancellazione. Questo non vale in caso di cancellazione dal registro di imprese
-in seguito a fusione, divisione o ad altri tipi di ristrutturazione.
-3 L’autorità di sorveglianza conserva tutti gli altri atti per dieci anni.
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+Abrogato dal n. I dell’O del 14 nov. 2012, con effetto dal 1° dic. 2012 (RU 2012 6071).
+Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
 
+7
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del CO
+
+fatti o alla situazione giuridica e se le persone o le imprese di revisione con obbligo di
+comunicazione (art. 15 cpv. 3 LSR) non hanno eseguito esse stesse la rettifica o la
+relativa comunicazione.
+2 A tal scopo, essa invita le persone o le imprese di revisione tenute a eseguire la
+
+rettifica del registro a provvedervi entro 30 giorni o a dimostrare che non occorre
+nessuna rettifica.
+3 Se non è in grado di raggiungere le persone o le imprese di revisione tenute a
+eseguire la rettifica, l’autorità di sorveglianza pubblica l’ingiunzione nel Foglio
+federale.
+4 Se le persone o le imprese di revisione tenute a eseguire la rettifica del registro non
+
+vi provvedono, l’autorità di sorveglianza prende una decisione che ordina la rettifica.
+Art. 2322
+
+Conservazione e archiviazione degli atti
+
+1 L’autorità di sorveglianza conserva separatamente e in ordine cronologico gli atti
+
+relativi a ciascuna persona e impresa.
+2 Gli
+
+atti relativi a una persona o a un’impresa sono conservati per 20 anni
+dall’acquisizione dell’ultimo atto. Se una persona o un’impresa è cancellata dal
+registro, gli atti possono essere distrutti dieci anni dopo la cancellazione. Quest’ultima
+norma non si applica se un’impresa è cancellata dal registro in seguito a fusione,
+scissione o ad altri tipi di ristrutturazione.
+
+3 Dopo la scadenza del termine di conservazione gli atti sono offerti all’Archivio
+
+federale. Gli atti che l’Archivio federale giudica senza valore archivistico sono
+distrutti.
 Art. 24
 
 Conservazione elettronica
@@ -519,6 +595,11 @@ e sicurezza dei dati
 1 I sistemi elettronici impiegati per il registro e per la conservazione degli atti devono
 
 soddisfare le condizioni seguenti:
+
+22
+
+8
+
 a.
 
 l’entità e la qualità dei dati rilevati devono essere mantenute intatte a lungo
@@ -533,16 +614,16 @@ c.
 
 i dati devono essere protetti conformemente a norme riconosciute e secondo
 lo stato attuale della tecnica;
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+
+Ordinanza sui revisori
 
 d.
 
-deve essere allestita una documentazione relativa al programma e al formato.
-
-7
-
 221.302.3
 
-Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
+deve essere allestita una documentazione relativa al programma e al formato.
 
 2 L’autorità di sorveglianza disciplina in un’ordinanza l’autorizzazione ad accedere ai
 
@@ -604,25 +685,23 @@ Rispetto di standard di controllo
 
 1 Nel fornire servizi di revisione a società con azioni quotate in borsa, le imprese di
 
-revisione sotto sorveglianza statale devono rispettare gli standard di revisione.14
+revisione sotto sorveglianza statale devono rispettare gli standard di revisione.23
 2 Gli standard sono determinati dall’autorità di sorveglianza, che si basa su standard
 
 riconosciuti a livello nazionale e internazionale. Se non esistono standard o se questi
 si rivelano insufficienti, l’autorità di sorveglianza può emanarne di propri oppure
 prevedere estensioni o deroghe a standard esistenti.
-
-14
-
-8
+23
 
 Nuovo testo giusta il n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
 in vigore dal 1° gen. 2009 (RU 2008 5363).
 
-Ordinanza sui revisori
-
-Art. 29
+9
 
 221.302.3
+Art. 29
+
+Disposizioni di complemento e d’applicazione del CO
 
 Capi revisori
 
@@ -637,16 +716,19 @@ strategia.
 4 L’impresa di revisione annuncia immediatamente all’autorità di sorveglianza ogni
 
 sostituzione di un capo revisore, indicandone i motivi.
-Art. 30
+Art. 3024
 
 Rapporto
 
-1 Entro il 30 giugno di ogni anno le imprese di revisione sotto sorveglianza statale
+1 Le imprese di revisione sotto sorveglianza statale devono presentare ogni anno
 
-devono presentare all’autorità di sorveglianza un rapporto sul rispetto delle disposizioni in materia di sorveglianza. Il rapporto deve essere presentato entro il 30 settembre.
-2 Nell’anno civile in cui è stata emanata la decisione di abilitazione non occorre
+all’autorità di sorveglianza un rapporto al 30 giugno sul rispetto delle disposizioni in
+materia di sorveglianza (rapporto di sorveglianza). Il rapporto deve essere presentato
+entro il 30 settembre.
+2 Non occorre presentare il rapporto di sorveglianza nell’anno civile corrente in cui
+l’impresa di revisione sotto sorveglianza statale è stata abilitata o nell’anno civile in
+cui è controllata dall’autorità di sorveglianza.
 
-presentare un rapporto.
 Art. 31
 
 Documenti d’abilitazione aggiornati
@@ -672,14 +754,19 @@ spontaneamente a sorveglianza
 Nel caso di imprese di revisione che si sono sottoposte spontaneamente a sorveglianza, l’autorità di sorveglianza controlla i servizi di revisione forniti a società con
 azioni non quotate in borsa.
 
-9
+24
+
+10
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+
+Ordinanza sui revisori
 
 221.302.3
 
-Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
-
 Sezione 4: Autorità di sorveglianza
-Art. 3415
+Art. 3425
 
 Riconoscimento di regolamenti di esame
 
@@ -738,28 +825,45 @@ Principio
 1 L’autorità di sorveglianza riscuote emolumenti per le sue decisioni, controlli e
 
 prestazioni.
-15
-
-10
+25
 
 Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° dic. 2010
 (RU 2010 5171).
 
-Ordinanza sui revisori
+11
 
 221.302.3
+
+Disposizioni di complemento e d’applicazione del CO
 
 2 Nella misura in cui la presente ordinanza non prevede una regolamentazione parti-
 
 colare, sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
-200416 sugli emolumenti.
-Art. 38
+200426 sugli emolumenti.
+Art. 3827
 
 Abilitazione
 
-1 Gli emolumenti per l’esame della domanda di abilitazione da parte dell’autorità di
+1 L’autorità di sorveglianza riscuote un emolumento dal richiedente per:
 
-sorveglianza ammontano a:
+a.
+
+la valutazione della domanda di abilitazione;
+
+b.
+
+il rinnovo dell’abilitazione;
+
+c.
+
+il cambiamento del tipo di abilitazione;
+
+d.
+
+il trasferimento dell’abilitazione (art. 21a).
+
+2 L’emolumento ammonta a:
+
 a.
 
 800 franchi per le persone fisiche;
@@ -768,22 +872,18 @@ b.
 
 1500 franchi per le imprese di revisione.
 
-2 In caso di imprese individuali nelle quali soltanto il titolare fornisce servizi di
+3 L’emolumento per la prima abilitazione di un’impresa individuale in cui soltanto il
 
-revisione, viene riscosso unicamente l’emolumento di cui al capoverso 1 lettera a.
-3 In caso di oneri straordinari, viene riscosso un emolumento doppio. Le spese
+titolare fornisce servizi di revisione è considerato pagato con l’emolumento per
+l’abilitazione del titolare. In caso di rinnovo della loro abilitazione. è riscosso dalle
+imprese individuali l’emolumento per l’abilitazione di una persona fisica.
+4 In caso di oneri straordinari, viene riscosso un emolumento doppio. Le spese
 
 vengono contabilizzate separatamente.
-4 Per la valutazione della domanda di abilitazione di imprese di revisione sotto
+5 Per le imprese di revisione sotto sorveglianza statale, l’emolumento è riscosso in
 
-sorveglianza statale è riscosso un emolumento in funzione del tempo impiegato. La
-tariffa è di 250 franchi all’ora. L’emolumento ammonta ad almeno 5000 franchi. Sono
-soggette all’emolumento anche le imprese che si sono sottoposte spontaneamente alla
-sorveglianza.
-5 Per il rinnovo dell’abilitazione di imprese di revisione è riscosso un emolumento ai
-
-sensi del capoverso 1 lettera b e del capoverso 4. Per le imprese individuali, il rinnovo
-dell’abilitazione non è soggetto a emolumenti.
+funzione del tempo impiegato. La tariffa oraria ammonta a 250 franchi. L’emolumento ammonta al minimo a 5000 franchi. Anche le imprese che si sottopongono
+volontariamente alla sorveglianza sono soggette al pagamento dell’emolumento.
 Art. 39
 
 Controllo di imprese di revisione sotto sorveglianza statale
@@ -803,24 +903,27 @@ Altre decisioni e servizi
 1 Per altre decisioni e servizi è riscosso un emolumento in funzione del tempo
 
 impiegato. La tariffa è di 250 franchi all’ora.
-2 In caso di urgenza la tariffa oraria aumenta del 50 per cento.
+2 …28
+26
+27
+28
+
+12
+
+RS 172.041.1
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+Abrogato dal n. I dell’O del 14 nov. 2012, con effetto dal 1° dic. 2012 (RU 2012 6071).
+
+Ordinanza sui revisori
 
 Art. 41
+
+221.302.3
 
 Adeguamento al rincaro
 
 Il Dipartimento federale di giustizia e polizia può adeguare gli emolumenti al rincaro.
-
-16
-
-RS 172.041.1
-
-11
-
-221.302.3
-
-Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
-
 Art. 42
 
 Tassa di sorveglianza
@@ -857,7 +960,8 @@ impugnabile.
 
 Sezione 6: Contravvenzioni
 Art. 45
-È punito con una multa fino a 100 000 franchi chi:
+1 È punito con una multa fino a 100 000 franchi chiunque intenzionalmente:29
+
 a.
 
 fornisce informazioni false nella domanda di abilitazione;
@@ -872,20 +976,28 @@ c.
 viola l’obbligo di notificazione previsto all’articolo 13 o, nonostante previo
 avvertimento, viola l’obbligo di cooperazione previsto all’articolo 14.
 
+2 Se l’autore ha agito per negligenza, la pena è la multa fino a 50 000 franchi.30
+
+29
+30
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+
+13
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del CO
+
 Sezione 7: Disposizioni transitorie e finali
 Art. 46
 
 Abrogazione e modifica del diritto vigente
 
 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
-
-12
-
-Ordinanza sui revisori
-
 Art. 47
-
-221.302.3
 
 Abilitazione provvisoria
 
@@ -933,21 +1045,28 @@ non è stato seguito e l’esame superato.
 
 un esame per dimostrare di possedere le conoscenze necessarie del diritto svizzero se,
 nei tre anni prima della presentazione della domanda, hanno lavorato principalmente
-per un’impresa di revisione con sede in Svizzera e hanno prevalentemente fornito
-servizi di revisione sulla base del diritto svizzero.
+14
 
-13
+Ordinanza sui revisori
 
 221.302.3
 
-Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
-
-Art. 4917
+per un’impresa di revisione con sede in Svizzera e hanno prevalentemente fornito
+servizi di revisione sulla base del diritto svizzero.
+Art. 4931
 
 Sistema di assicurazione della qualità
 
-Le imprese di revisione in cui soltanto una persona dispone dell’abilitazione necessaria devono aderire, entro il 31 agosto 2013, a un sistema di valutazione periodica
-della loro attività di controllo da parte di professionisti di pari grado (art. 9 cpv. 2).
+1 Dal 15 dicembre 2013 le imprese di revisione che eseguono revisioni ordinarie
+
+devono disporre di un sistema interno di assicurazione della qualità e sorvegliarne
+l’adeguatezza e l’efficacia (art. 9 cpv. 1).
+2 Le imprese di revisione che non eseguono revisioni ordinarie ma revisioni limitate in
+
+cui soltanto una persona dispone della necessaria abilitazione e che non dispongono di
+un sistema interno di garanzia della qualità devono essere collegate dal
+1° settembre 2016 a un sistema di valutazione regolare della loro attività di controllo
+da parte di professionisti di pari grado (art. 9 cpv. 2).
 Art. 50
 
 Abilitazione di persone fisiche che hanno operato in base al diritto
@@ -959,7 +1078,7 @@ applicazione dell’articolo 43 capoverso 6 LSR, se dimostrano che:
 a.
 
 entro il 1° luglio 1992 hanno potuto seguire una delle formazioni e la relativa
-pratica di cui all’articolo 1 capoverso 1 dell’ordinanza del 15 giugno 199218
+pratica di cui all’articolo 1 capoverso 1 dell’ordinanza del 15 giugno 199232
 sui requisiti professionali dei revisori particolarmente qualificati;
 
 b.
@@ -975,7 +1094,7 @@ Art. 51
 Obbligo di rotazione
 
 Il termine di sette anni per la rotazione dei capi revisori (art. 730a cpv. 2 CO) decorre
-dall’entrata in vigore della modifica del 16 dicembre 200519 del Codice delle obbligazioni. Dopo l’entrata in vigore il capo revisore può verificare ancora sette conti
+dall’entrata in vigore della modifica del 16 dicembre 200533 del Codice delle obbligazioni. Dopo l’entrata in vigore il capo revisore può verificare ancora sette conti
 annuali al massimo.
 Art. 52
 
@@ -987,41 +1106,35 @@ Entrata in vigore
 temporaneamente all’articolo 8 LSR.
 3 L’articolo 21 entra in vigore il 1° settembre 2009.
 4 I numeri II/7, II/8 e II/9 dell’allegato entrano in vigore il 1° gennaio 2008.
+31
+32
+33
 
-17
-18
-19
-
-14
-
-Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009
-(RU 2009 3965).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
 [RU 1992 1210]
 RU 2007 4751
-
-Ordinanza sui revisori
-
-221.302.3
-Allegato
-(art. 46)
-
-Abrogazione e modifica del diritto vigente
-I
-L’ordinanza del 15 giugno 199220 sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
-II
-Le seguenti ordinanze sono modificate come segue:
-…21
-
-20
-21
-
-[RU 1992 1210]
-Le mod. possono essere consultate alla RU 2007 3989.
 
 15
 
 221.302.3
 
+Disposizioni di complemento e d’applicazione del CO
+
+Allegato
+(art. 46)
+
+Abrogazione e modifica del diritto vigente
+I
+L’ordinanza del 15 giugno 199234 sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
+II
+Le seguenti ordinanze sono modificate come segue:
+…35
+
+34
+35
+
 16
 
-Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
+[RU 1992 1210]
+Le mod. possono essere consultate alla RU 2007 3989.
