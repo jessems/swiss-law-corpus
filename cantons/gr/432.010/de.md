@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "432.010"
 title: "Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
 lang: "de"
-version: "2008-09-15"
-source: "https://www.lexfind.ch/tolv/46532/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/46533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8723"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ entsprechenden Bedarfs des Arbeitsmarkts zu erbringen.
 
 an das Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5027; am 1. Januar
 2007 in Kraft getreten
-1.01.2009
+01.12.2012
 
 1
 
@@ -123,7 +123,7 @@ getreten.
 
 2
 
-1.01.2009
+01.12.2012
 
 RV zum G über Ausbildungsstätten im Gesundheits- und Sozialwesen
 
@@ -151,33 +151,47 @@ der kantonalen Finanzhaushaltsgesetzgebung betreffend die Abschreibung und
 Aktivierungen
 des Verwaltungsvermögens.
 2
-Im Rahmen des bewilligten Kantonsbeitrags sind ausserordentliche Abschreibungen auf den Sachanlagen zulässig.
-3
-Aktivierungen sind nur für Investitionsausgaben und nur im Rahmen des
-bewilligten Budgets zulässig. Anschaffungen unter 200 000 Franken müssen nicht aktiviert werden.
+... 2)
+3 3)
+Aktivierungen sind nur für Investitionsausgaben und nur im Rahmen
+des bewilligten Budgets zulässig. Investitionsausgaben für Sachanlagen
+unter 200 000 Franken pro Einheit müssen nicht aktiviert werden.
 Art. 10
 1
 Rückstellungen
 Um drohende Verluste zu decken, sind Rückstellungen zu bilden.
-2
-Werden für Beschaffungen oder Vorhaben budgetmässig bewilligte Mittel innerhalb der Rechnungsperiode nicht beansprucht, können Rückstellungen gebildet werden.
-3
-Rückstellungen sind offen auszuweisen, bestimmungsgemäss zu verwenden und aufzulösen, sobald die Voraussetzungen hinfällig sind.
-Art. 11
-1
-Das Umlaufvermögen wird nach kaufmännischen Grundsätzen bewertet. Bewertung
-2
-Das Anlagevermögen ist höchstens zu seinem Beschaffungs- oder Herstellungswert unter Abzug der notwendigen Abschreibungen zu bilanzieren.
-3
-Das Fremdkapital wird zum Nominalwert bewertet.
-
+und zweck2 5)
+Werden für Beschaffungen oder Vorhaben genehmigte Budgetmittel gebundene
+innerhalb der Rechnungsperiode nicht beansprucht, können Reserven 4)
+zweckgebundene Reserven gebildet werden.
 1) Nunmehr Art. 65 und 59 des Personalgesetzes, BR 170.400
+2) Aufgehoben
 
-1.01.2009
+gemäss VO über die Anpassung von regierungsrätlichen
+Verordnungen im Zusammenhang mit der Einführung des HRM2; mit RB vom
+25. September 2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+3) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
+im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+4) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
+im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+5) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
+im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+01.12.2012
 
 3
 
 432.010
+
+RV zum G über Ausbildungsstätten im Gesundheits- und Sozialwesen
+3 1)
+Rückstellungen und zweckgebundene Reserven sind offen
+auszuweisen, bestimmungsgemäss zu verwenden und aufzulösen, sobald
+die Voraussetzungen hinfällig sind.
+
+Bewertung
 
 Aufwands- und
 Ertragsüberschüsse
@@ -186,128 +200,164 @@ Aufnahme und
 Anlage von
 Fremdmitteln
 
-RV zum G über Ausbildungsstätten im Gesundheits- und Sozialwesen
-
+Art. 11
+1 2)
+Das Umlaufvermögen wird nach kaufmännischen Grundsätzen
+bewertet. Die flüssigen Mittel, die Forderungen und die aktiven
+Rechnungsabgrenzungen werden zum Nominalwert, die Wertschriften
+zum Kurswert am Bilanzstichtag, die Wertschriften ohne Kurswert zu
+Anschaffungskosten bewertet.
+2
+Das Anlagevermögen ist höchstens zu seinem Beschaffungs- oder Herstellungswert unter Abzug der notwendigen Abschreibungen zu bilanzieren.
+3
+Das Fremdkapital wird zum Nominalwert bewertet.
 Art. 12
-1
 Ein durch nicht anerkannte Kosten oder Einnahmeverluste entstandener
 Aufwandsüberschuss ist in der Bilanz vorzutragen soweit er nicht durch
 Eigenkapital gedeckt werden kann.
 2
 Ein Ertragsüberschuss ist in der Bilanz vorzutragen und für die Deckung
 von Aufwandsüberschüssen zu verwenden.
+1
+
 Art. 13
-Die Finanz- und Liquiditätsbewirtschaftung ist nach wirtschaftlichen
-Kriterien vorzunehmen.
-2
-Das Bildungszentrum ist bei der Wahl der Finanzinstitute frei. Vor der
-Aufnahme von Fremdmitteln und der Anlage von Mitteln hat es die kantonale Finanzverwaltung anzuhören.
+3)
+Die Anlagen und Schulden sind nach wirtschaftlichen und
+risikoorientierten Kriterien zu bewirtschaften.
+2 4)
+Das Bildungszentrum hat bei der Anlage von Mitteln und der
+Aufnahme von Fremdmitteln die Vorgaben der Regierung für die
+Tresoreriebewirtschaftung des Kantons einzuhalten.
 3
 Der Kanton kann dem Bildungszentrum Darlehen für die Finanzierung
 von Sachanlagen gewähren. Die Darlehen sind nach Marktkonditionen zu
-verzinsen und im Ausmass der Abschreibungen der Sachanlagen zurückzubezahlen.
 1
 
-3.
-Budgetvorgaben
+1) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
 
-Budgetgenehmigung
+im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+2) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
+im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+3) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
+im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+4) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
+im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+
+4
+
+01.12.2012
+
+RV zum G über Ausbildungsstätten im Gesundheits- und Sozialwesen
+
+432.010
+
+verzinsen und im Ausmass der Abschreibungen der Sachanlagen zurückzubezahlen.
+
+3.
+
+BUDGETVERFAHREN
 
 Art. 14
 1
-Das Budget ist nach den formellen und materiellen Vorgaben des Departements zu erstellen.
+Das Budget ist nach den formellen und materiellen Vorgaben des Depar- Budgetvorgaben
+tements zu erstellen.
 2
 In Bezug auf den Einsatz von Personal und Sachmitteln gelten Vorgaben
 für die kantonale Verwaltung ausschliesslich sinngemäss und pauschal.
 Art. 15
-Die Regierung genehmigt das Budget des Bildungszentrums nach Genehmigung des erforderlichen Kantonsbeitrags durch den Grossen Rat.
+1
+Die Regierung genehmigt das Budget des Bildungszentrums nach Ge- Budgetgenehmigung
+nehmigung des erforderlichen Kantonsbeitrags durch den Grossen Rat.
 2
 Das genehmigte Budget ist verbindlich. Für erhebliche, defizitrelevante
 Abweichungen gegenüber dem Budget ist vorgängig die Genehmigung
 des Departements einzuholen.
-1
 
 4.
-Beitragsbemessung
-
-4
-
-BUDGETVERFAHREN
 
 KANTONSBEITRAG UND JAHRESRECHNUNG
 
 Art. 16
 1
-Die Bemessung des Kantonsbeitrags erfolgt durch das Amt bis Mitte April des Folgejahres.
+Die Bemessung des Kantonsbeitrags erfolgt durch das Amt bis Mitte Ap- Beitragsbemessung
+ril des Folgejahres.
 2
 Der Kantonsbeitrag deckt das anrechenbare Betriebsdefizit zu hundert
 Prozent.
-
-1.01.2009
-
-RV zum G über Ausbildungsstätten im Gesundheits- und Sozialwesen
-
-432.010
-
+3
 Anrechenbar sind ausschliesslich Aufwändungen, die bei zweckmässiger
 wirtschaftlicher Betriebsorganisation anfallen und in unmittelbarem Zusammenhang mit der Erfüllung des Leistungsauftrags stehen.
-3
-
 Art. 17
 1
 In der Jahresrechnung des Kantons soll möglichst der gesamte Betriebs- Beitragserfassung
 beitrag für das jeweils laufende Jahr erfasst werden.
-2
-Sind aufgrund der Liquiditätsbedürfnisse des Bildungszentrums bis zum
-Jahresende gegenüber dem voraussichtlichen Betriebsbeitrag geringere
-Teilzahlungen nötig, ist der Differenzbetrag im Rahmen des bewilligten
-Kredits in der Staatsrechnung transitorisch zu belasten.
+2 1)
+Sind aufgrund der Liquiditätsbedürfnisse des Bildungszentrums bis
+zum Jahresende gegenüber dem voraussichtlichen Betriebsbeitrag
+geringere Teilzahlungen nötig, ist der Differenzbetrag in der
+Jahresrechnung transitorisch zu belasten.
 3
 Das Bildungszentrum hat dem Amt bis spätestens Ende Januar des
 Folgejahres das mutmassliche Rechnungsergebnis mitzuteilen.
-Art. 18
-Der Kanton leistet dem Bildungszentrum Teilzahlungen bis zu 100 Pro- Teilzahlungen
-zent des voraussichtlichen Betriebsbeitrags an das laufende Jahr.
-2
-Die Teilzahlungen sind auf die Liquiditätsbedürfnisse des Bildungszentrums abzustimmen.
-1
+1) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
 
-Art. 19
-Mit der Genehmigung der Jahresrechnung legt die Regierung den Kan- Beitragsfestsetzung
-tonsbeitrag an das Bildungszentrum fest.
-Art. 20
-1
-Jahresbericht und revidierte Jahresrechnung sind bis Mitte Mai des fol- Jahresbericht und
--rechnung
-genden Jahres der Regierung zur Genehmigung zu unterbreiten.
-2
-Sie werden dem Grossen Rat in der Junisession des Folgejahres zur
-Kenntnis gebracht.
-
-5.
-
-RAUMBESCHAFFUNG
-
-Art. 21
-1
-Das Bildungszentrum kann sich für sämtliche Abteilungen an möglichst Einmietung in
-einem Standort einmieten und einen langfristigen Mietvertrag abschlies- Räumlichkeiten
-sen.
-2
-Es kann die Kosten für den Ausbau eines Mietobjekts vollständig übernehmen und diese als Investitionsausgaben aktivieren.
-
-1.01.2009
+im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+01.12.2012
 
 5
 
 432.010
 
+Teilzahlungen
+
+Beitragsfestsetzung
+
+Jahresbericht und
+-rechnung
+
 RV zum G über Ausbildungsstätten im Gesundheits- und Sozialwesen
+
+Art. 18
+1
+Der Kanton leistet dem Bildungszentrum Teilzahlungen bis zu 100 Prozent des voraussichtlichen Betriebsbeitrags an das laufende Jahr.
+2
+Die Teilzahlungen sind auf die Liquiditätsbedürfnisse des Bildungszentrums abzustimmen.
+Art. 19
+Mit der Genehmigung der Jahresrechnung legt die Regierung den Kantonsbeitrag an das Bildungszentrum fest.
+Art. 20
+1
+Jahresbericht und revidierte Jahresrechnung sind bis Mitte Mai des folgenden Jahres der Regierung zur Genehmigung zu unterbreiten.
+2
+Sie werden dem Grossen Rat in der Junisession des Folgejahres zur
+Kenntnis gebracht.
+
+5.
+Einmietung in
+Räumlichkeiten
+
+Art. 21
+1
+Das Bildungszentrum kann sich für sämtliche Abteilungen an möglichst
+einem Standort einmieten und einen langfristigen Mietvertrag abschliessen.
+2
+Es kann die Kosten für den Ausbau eines Mietobjekts vollständig übernehmen und diese als Investitionsausgaben aktivieren.
 
 III.
 
 Bisherige
 Beiträge
+
+6
+
+RAUMBESCHAFFUNG
+
+Beitragsleistungen an weitere Ausbildungsstätten im
+Kanton
 
 Art. 22
 1
@@ -316,17 +366,20 @@ Beitragsleistung regelt vom Kanton nach bisheriger Regelung subventioniert.
 2
 Ausbildungsstätten, die vor In-Kraft-Treten dieser Verordnung Kantonsbeiträge erhielten, haben bis Ende des Jahres 2006 eine Leistungsvereinbarung abzuschliessen.
 
-IV.
-Änderungen
-bisherigen Rechts
+01.12.2012
 
-Beitragsleistungen an weitere Ausbildungsstätten im
-Kanton
+RV zum G über Ausbildungsstätten im Gesundheits- und Sozialwesen
+
+IV.
+
+432.010
 
 Schlussbestimmungen
 
 Art. 23
+Änderungen
 Die nachfolgenden Erlasse werden wie folgt geändert:
+bisherigen Rechts
 1. Beschluss betreffend Zuweisung von Sachgebieten an die Departemente vom 15. Dezember 1986 (BR 170.325)
 
 2.
@@ -339,11 +392,11 @@ Art. 1 Abs. 2
 Die kantonalen Gerichte, die Verwaltungskommission der Sozialversicherungsanstalt des Kantons Graubünden, der Gebäudeversicherungsanstalt und der Elementarschadenskasse sowie der Schulrat des
 Bildungszentrums Gesundheit und Soziales können für ihre Mitarbeitenden andere gleichwertige Regelungen treffen.
 
-In-Kraft-Treten
-
-6
-
 Art. 24
 Diese Verordnung tritt rückwirkend am 1. Dezember 2004 in Kraft.
 
-1.01.2009
+01.12.2012
+
+In-Kraft-Treten
+
+7
