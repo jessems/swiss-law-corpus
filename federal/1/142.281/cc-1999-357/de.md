@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL)"
 short: "VVWAL"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20110101-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von ausländischen Personen
 142.281
 
 (VVWA)
-vom 11. August 1999 (Stand am 1. Januar 2011)
+vom 11. August 1999 (Stand am 1. Dezember 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 124 des Bundesgesetzes vom 16. Dezember 20051
@@ -278,8 +278,10 @@ Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 927).
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 927).
-Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1748).
-Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1748).
+Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1748).
+Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1748).
 
 Vollzug der Weg- und Ausweisung von ausländischen Personen
 
@@ -370,7 +372,8 @@ Aufenthalt für die Behandlung von Rückübernahmegesuchen zuständig sind.
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
-Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1748).
+Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1748).
 
 5
 
@@ -439,8 +442,8 @@ Art. 15b–15d30
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
-Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1649). Siehe auch die SchlB
-dieser Änd. am Ende dieses Erlasses.
+Eingefügt durch Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
+(AS 2004 1649). Siehe auch die SchlB dieser Änd. am Ende dieses Erlasses.
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
@@ -579,10 +582,11 @@ Vorläufig aufgenommene Flüchtlinge
 Für die Rechtsstellung und den Sozialhilfestandard von vorläufig aufgenommenen
 Flüchtlingen gelten die gleichen Bestimmungen wie für Flüchtlinge, denen die
 Schweiz Asyl gewährt hat.
-
+Art. 1936
 33
 34
 35
+36
 
 8
 
@@ -592,13 +596,14 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5567).
 
 Vollzug der Weg- und Ausweisung von ausländischen Personen
 
-142.281
-
-Art. 1936
 Art. 2037
+
+142.281
 
 Ausweispapiere
 
@@ -636,15 +641,12 @@ Verteilung auf die Kantone
 Die Verteilung auf die Kantone und der Kantonswechsel von vorläufig aufgenommenen Personen richten sich nach den Artikeln 21 und 22 der AsylV 139.
 Art. 22 und 2340
 
-36
 37
 38
 
 39
 40
 
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5567).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
 Fassung gemäss Ziff. I 4 der V vom 15. Okt. 2008 über die Anpassung an das BG
@@ -697,6 +699,7 @@ vorläufig aufgenommene Person:
 43
 44
 45
+
 46
 
 10
@@ -711,11 +714,13 @@ in einem anderen Staat eine Aufenthaltsregelung erhält;
 
 c.
 
-sich ohne ein Rückreisevisum nach Artikel 5 der Verordnung vom 27. Oktober 200446 (RDV) über die Ausstellung von Reisedokumenten für ausländische Personen länger als 30 Tage im Ausland aufhält;
+sich ohne ein Rückreisevisum nach Artikel 7 der Verordnung vom 14. November 201246 über die Ausstellung von Reisedokumenten für ausländische
+Personen (RDV) oder ohne Pass für eine ausländische Person nach Artikel 4
+Absatz 4 RDV länger als 30 Tage im Ausland aufhält;
 
 d.
 
-ohne ein Rückreisevisum nach Artikel 5 RDV in ihren Heimat- oder Herkunftsstaat zurückgekehrt ist;
+ohne ein Rückreisevisum nach Artikel 7 RDV oder ohne Pass für ausländische Person nach Artikel 4 Absatz 4 RDV in ihren Heimat- oder Herkunftsstaat zurückgekehrt ist;
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
@@ -724,10 +729,9 @@ Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5567).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5567).
-[AS 2004 4577, 2006 3369 4869 Ziff. I 5, 2007 5619, 2008 4943 Ziff. I 8. AS 2010 621
-Art. 24]. Siehe heute: die V vom 20. Jan. 2010 über die Ausstellung von Reisedokumenten für ausländische Personen (SR 143.5).
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5567). Fassung gemäss Anhang 4 Ziff. 2 der V vom 14. Nov. 2012 über die Ausstellung von Reisedokumenten für
+ausländische Personen, in Kraft seit 1. Dez. 2012 (AS 2012 6049).
+SR 143.5
 
 Vollzug der Weg- und Ausweisung von ausländischen Personen
 
@@ -735,7 +739,8 @@ Vollzug der Weg- und Ausweisung von ausländischen Personen
 
 e.
 
-über die Gültigkeitsdauer eines Rückreisevisums nach Artikel 5 RDV im
+über die Gültigkeitsdauer eines Rückreisevisums nach Artikel 7 RDV oder
+eines Passes für eine ausländische Person nach Artikel 4 Absatz 4 RDV im
 Ausland verbleibt;
 
 f.
@@ -920,8 +925,7 @@ Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-das Übereinkommen vom 17. Dezember 200457 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des SchengenBesitzstands und über die Kriterien und Verfahren zur Bestimmung des
-zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in
+das Übereinkommen vom 17. Dezember 200457 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des SchengenBesitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in
 Norwegen gestellten Asylantrags;
 
 d.
@@ -934,9 +938,7 @@ e.
 
 das Protokoll vom 28. Februar 200859 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft,
-der Europäischen Union und der Europäischen Gemeinschaft über die
-Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands.
+der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 Eingefügt durch Ziff. II der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5769).
@@ -944,4 +946,4 @@ SR 0.362.31
 SR 0.362.1
 SR 0.362.32
 SR 0.362.33
-SR 0.362. 311, in AS noch nicht veröffentlicht.
+SR 0.362. 311
