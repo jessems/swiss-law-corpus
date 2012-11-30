@@ -4,32 +4,47 @@ sr: "813.131.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/496"
 title: "Ordinanza del DFI del 28 giugno 2005 sulle conoscenze specifiche richieste per la fornitura di determinate sostanze e preparati pericolosi"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20090201-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 813.131.21
 Ordinanza del DFI
 sulla competenza specifica richiesta per la fornitura
-di sostanze e preparati particolarmente pericolosi
-del 28 giugno 2005 (Stato 1° febbraio 2009)
+di determinate sostanze e preparati pericolosi1
+del 28 giugno 2005 (Stato 1° dicembre 2012)
 
 Il Dipartimento federale dell’interno (DFI),
-visto l’articolo 81 dell’ordinanza del 18 maggio 20051 sui prodotti chimici
+visto l’articolo 81 dell’ordinanza del 18 maggio 20052 sui prodotti chimici
 (OPChim),
 ordina:
-Art. 1
+Art. 13
 
 Necessità di competenze specifiche
 
-1 Chi fornisce a titolo commerciale una sostanza o un preparato particolarmente
+1 Deve possedere competenze specifiche chi fornisce a titolo commerciale:
 
-pericoloso e non è tenuto a consegnare all’acquirente una scheda di dati di sicurezza
-(art. 80 cpv. 2 e 81 cpv. 1 OPChim) deve possedere le seguenti competenze specifiche:
 a.
 
-le conoscenze specifiche della sostanza o del preparato in questione;
+sostanze o preparati del gruppo 1 di cui all’allegato 6 numero 1.1 o 2.1
+OPChim a utilizzatori finali professionali;
+
+b.
+
+sostanze o preparati del gruppo 2 di cui all’allegato 6 numero 1.2 o 2.2
+OPChim al pubblico;
+
+c.
+
+sostanze o preparati destinati all'autodifesa di cui all’articolo 83a OPChim al
+pubblico.
+
+2 Per competenze specifiche si intende:
+
+a.
+
+le conoscenze specifiche della sostanza o del preparato in questione (conoscenze specifiche);
 
 b.
 
@@ -37,7 +52,7 @@ le nozioni fondamentali inerenti alle disposizioni pertinenti della legislazione
 in materia di prodotti chimici e all’interpretazione dei contenuti delle schede
 di dati di sicurezza.
 
-2 Se la fornitura avviene sotto la direzione di una persona la cui competenza specifica
+3 Se la fornitura avviene sotto la direzione di una persona la cui competenza specifica
 
 adempie i requisiti di cui al capoverso 1, è sufficiente che il fornitore disponga di:
 a.
@@ -49,10 +64,26 @@ b.
 conoscenze sulle prescrizioni legali da osservare di cui agli articoli 79 e 80
 OPChim.
 
-3 Non è richiesta alcuna competenza specifica per la fornitura di carburanti per motori
+4 Non è richiesta alcuna competenza specifica per la fornitura di carburanti per
 
-alle stazioni di distribuzione.
+motori.
+
+RU 2005 3405
+1
+Nuovo testo giusta il n. I dell’O del DFI del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6157).
+2
+RS 813.11
+3
+Nuovo testo giusta il n. I dell’O del DFI del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6157).
+
+1
+
+813.131.21
 Art. 2
+
+Prodotti chimici
 
 Conoscenze specifiche del prodotto
 
@@ -71,16 +102,6 @@ di protezione);
 c.
 
 pericoli particolari nell’utilizzazione della sostanza o del preparato, segnatamente per quanto concerne le proprietà e l’impiego;
-
-RU 2005 3405
-1
-RS 813.11
-
-1
-
-813.131.21
-
-Prodotti chimici
 
 d.
 
@@ -110,20 +131,15 @@ riconosciuti;
 
 b.
 
-ha acquisito una sufficiente esperienza professionale;
+ha acquisito una sufficiente esperienza professionale; o
 
 c.
 
 è in possesso di un certificato rilasciato da un organo d’esame riconosciuto;
-oppure
 
 d.
 
-secondo il diritto anteriore, dopo il 30 novembre 1998:
-1. ha soddisfatto le condizioni per l’ottenimento di un’autorizzazione
-generale per il commercio di veleni, o
-2. ha operato per un periodo ininterrotto di almeno tre anni in qualità di
-responsabile dei veleni presso un’azienda in possesso di un’autorizzazione generale.
+…4
 
 Art. 4
 
@@ -147,25 +163,26 @@ Esperienza professionale sufficiente
 1 Un’esperienza professionale è considerata sufficiente se soddisfa le condizioni di
 
 cui all’allegato 2.
-2 L’UFSP conferma, su richiesta, che una persona dispone di un’esperienza profes-
 
-sionale sufficiente, se gli sono presentati attestati scritti rilasciati in Svizzera o la
-conferma ufficiale di uno Stato membro dell’UE o dell’AELS.
-3 A tal fine, l’UFSP sente le autorità d’esecuzione cantonali.2
+4
 
 2
 
-2
-
-Introdotto dal n. I dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009
-(RU 2009 445).
+Abrogata dal n. I dell’O del DFI del 7 nov. 2012, con effetto dal 1° dic. 2012
+(RU 2012 6157).
 
 Competenza specifica richiesta per la fornitura
 di sostanze e preparati particolarmente pericolosi
 
-Art. 5a3
-
 813.131.21
+
+2 L’UFSP conferma, su richiesta, che una persona dispone di un’esperienza profes-
+
+sionale sufficiente, se gli sono presentati attestati scritti rilasciati in Svizzera o la
+conferma ufficiale di uno Stato membro dell’UE o dell’AELS.
+3 A tal fine, l’UFSP sente le autorità d’esecuzione cantonali.5
+
+Art. 5a6
 
 Rifiuto del riconoscimento
 
@@ -214,6 +231,9 @@ Riconoscimento di organi d’esame
 una domanda scritta all’UFSP.
 2 Alla domanda devono essere allegati documenti da cui risultino:
 
+5
+6
+
 a.
 
 le materie di esame;
@@ -222,7 +242,17 @@ b.
 
 le qualifiche specifiche degli esaminatori;
 
+Introdotto dal n. I dell’O dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009
+(RU 2009 445).
+Introdotto dal n. I dell’O dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009
+(RU 2009 445).
+
+3
+
+813.131.21
 c.
+
+Prodotti chimici
 
 il disciplinamento degli emolumenti con le relative basi di calcolo.
 
@@ -232,18 +262,6 @@ tazione di cui al capoverso 2, un regolamento degli esami.
 4 Un organo d’esame è riconosciuto a condizione che siano adempiti i requisiti di cui
 
 all’articolo 6 capoversi 2 e 3.
-
-3
-
-Introdotto dal n. I dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009
-(RU 2009 445).
-
-3
-
-813.131.21
-
-Prodotti chimici
-
 5 L’UFSP tiene un elenco:
 
 a.
@@ -266,54 +284,46 @@ Tasse, emolumenti
 sono stabilite conformemente all’allegato 3 numero 5.
 2 Gli emolumenti per l’esecuzione delle altre disposizioni della presente ordinanza
 
-sono calcolati secondo l’ordinanza del 18 maggio 20054 sugli emolumenti in materia
+sono calcolati secondo l’ordinanza del 18 maggio 20057 sugli emolumenti in materia
 di prodotti chimici.
-Art. 95
-Art. 10
+Art. 98
+Art. 109
 
-Disposizioni transitorie
+Disposizione transitoria della modifica del 7 novembre 2012
 
-1 Chi dispone di conoscenze specifiche dei prodotti e soddisfa le condizioni per
-
-l’ottenimento di un’autorizzazione generale per il commercio dei veleni secondo il
-diritto anteriore, può fornire sostanze e preparati particolarmente pericolosi conformemente all’articolo 1 capoverso 1 al più tardi fino al 31 luglio 2007.
-2 Chi prima dell’entrata in vigore della presente ordinanza ha iniziato una formazione
-o un perfezionamento professionale il cui diploma secondo il diritto anteriore adempie i requisiti per l’ottenimento di un’autorizzazione generale per il commmercio dei
-veleni, sarà esaminato conformemente al diritto anteriore e, se promosso agli esami,
-riceverà un attestato che convalida le sue nozioni fondamentali.
-3 Chi dispone della competenza specifica ma non può apportare la prova di avere le
-
-nozioni fondamentali, in particolar modo perché non sono ancora offerti gli esami
-corrispondenti, può eccezionalmente chiedere all’autorità esecutiva cantonale competente, entro il 31 luglio 2006, un’autorizzazione provvisoria per la fornitura di
-sostanze e preparati particolarmente pericolosi conformemente all’articolo 1 capoverso 1. La richiesta è accolta se si può presumere che la persona che ha presentato la
-richiesta possiede le conoscenze specifiche del prodotto e le nozioni fondamentali
-necessarie.
+Chi fornisce a titolo commerciale sostanze o preparati del gruppo 1 di cui all’allegato
+6 numero 1.1 o 2.1 OPChim a utilizzatori finali professionali deve possedere, a partire
+dal 1° giugno 2015, le necessarie competenze specifiche conformemente all’articolo 1
+capoverso 1.
 Art. 11
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2005.
 
-4
-5
+7
+8
+9
 
 4
 
 RS 813.153.1
 Abrogato dal n. V 8 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Nuovo testo giusta il n. I dell’O del DFI del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6157).
 
 813.131.21
 
 Competenza specifica richiesta per la fornitura
 di sostanze e preparati particolarmente pericolosi
 
-Allegato 1
+Allegato 110
 (art. 3 cpv. 1, 4 cpv. 1 e 6 cpv. 2)
 
 Nozioni fondamentali
 Le nozioni fondamentali di cui all’articolo 1 capoverso 1 richieste per la fornitura di
-sostanze e preparati particolarmente pericolosi includono le seguenti conoscenze e
+determinate sostanze e preparati pericolosi includono le seguenti conoscenze e
 capacità:
 
 1
@@ -338,9 +348,9 @@ nell’utilizzazione di prodotti chimici.
 1.4
 
 Elencazione degli obblighi particolari per la fornitura secondo l’OPChim,
-l’ordinanza del 18 maggio 20056 sulla riduzione dei rischi inerenti ai prodotti
-chimici, l’ordinanza del 18 maggio 2005 7 sui biocidi e l’ordinanza del
-18 maggio 20058 sui prodotti fitosanitari.
+l’ordinanza del 18 maggio 200511 sulla riduzione dei rischi inerenti ai prodotti
+chimici, l’ordinanza del 18 maggio 2005 12 sui biocidi e l’ordinanza del
+18 maggio 200513 sui prodotti fitosanitari.
 
 1.5
 
@@ -361,20 +371,25 @@ Elencazione dei pericoli nell’utilizzazione di sostanze e preparati pericolosi
 2.2
 
 Capacità di interpretare il sistema di classificazione e di caratterizzazione
-delle sostanze e dei preparati pericolosi (caratteristiche di pericolosità e simboli, significato delle frasi R e S).
+delle sostanze e dei preparati pericolosi.
 
 2.3
 
 Elencazione dei requisiti supplementari posti alla caratterizzazione di prodotti
 fitosanitari e biocidi e capacità di spiegarli.
 
-6
-7
-8
+10
+11
+12
+13
 
+Aggiornato dal n. II dell’O del DFI del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6157).
 RS 814.81
 RS 813.12
-RS 916.161
+[RU 2005 3035 4097 5211, 2006 4851, 2007 821 n. III 1469 all. 4 n. 54 1843 4541 6291,
+2008 2155 4377 all. 5 n. 11 5271, 2009 401 all. n. 3 2845, 2010 2101. RU 2010 2331 art.
+84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
 
 5
 
@@ -401,14 +416,20 @@ Conoscenze specifiche del prodotto (linee fondamentali)
 
 4.1
 
-Spiegazione del significato delle conoscenze specifiche del prodotto ed
-elencazione dei requisiti posti al fornitore.
+Spiegazione del significato delle conoscenze specifiche del prodotto (art. 1
+cpv. 1 lett. a) ed elencazione dei requisiti posti al fornitore (art. 2).
 
 4.2
 
 Elencazione delle fonti per l’elaborazione delle conoscenze specifiche del
 prodotto (p. es. scheda di dati di sicurezza, istruzioni per l’uso, informazioni
 supplementari e dati del fabbricante).
+
+4.3
+
+Spiegazione delle caratteristiche fondamentali pericolose dei gruppi di
+prodotti (p. es. prodotti corrosivi, spray, solventi, prodotti cancerogeni,
+mutageni e pericolosi per la riproduzione).
 
 6
 
@@ -424,7 +445,7 @@ Esperienza professionale sufficiente
 1. Chi, in base all’esperienza professionale maturata in Svizzera o in uno Stato
 membro dell’UE o dell’AELS, fa valere nozioni fondamentali, deve adempiere i
 requisiti definiti nell’articolo 2 della direttiva 74/556/CEE del Consiglio, del 4 giugno
-19749, relativa alle modalità delle misure transitorie nel settore delle attività attinenti
+197414, relativa alle modalità delle misure transitorie nel settore delle attività attinenti
 al commercio e alla distribuzione dei prodotti tossici e alle attività che comportano
 l’utilizzazione professionale di tali prodotti, comprese le attività di intermediari.
 2. Per esperienza professionale sufficiente si intende:
@@ -463,7 +484,7 @@ pienamente valida da un organismo professionale competente.
 3. Esercita un’attività con funzione dirigenziale in un’impresa chi ha svolto in
 un’azienda industriale o commerciale del settore professionale corrispondente:
 
-9
+14
 
 a.
 

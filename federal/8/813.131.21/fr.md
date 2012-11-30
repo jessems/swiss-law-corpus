@@ -4,30 +4,46 @@ sr: "813.131.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/496"
 title: "Ordonnance du DFI du 28 juin 2005 sur les connaissances techniques requises pour la remise de certaines substances et préparations dangereuses"
 lang: "fr"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20090201-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-813.131.21
 Ordonnance du DFI
 sur les connaissances techniques requises
-pour la remise des substances et des préparations
-particulièrement dangereuses
-du 28 juin 2005 (Etat le 1er février 2009)
+pour la remise de certaines substances
+et préparations dangereuses1
+
+813.131.21
+
+du 28 juin 2005 (Etat le 1er décembre 2012)
 
 Le Département fédéral de l’intérieur (DFI),
-vu l’art. 81 de l’ordonnance du 18 mai 2005 sur les produits chimiques (OChim)1,
+vu l’art. 81 de l’ordonnance du 18 mai 2005 sur les produits chimiques (OChim)2,
 arrête:
-Art. 1
+Art. 13
 
 Connaissances techniques
 
-1 Toute personne qui, à titre commercial, remet une substance ou une préparation
+1 Doit posséder des connaissances techniques celui qui, à titre commercial, remet:
 
-particulièrement dangereuse pour laquelle il n’est pas obligatoire de remettre à
-l’utilisateur une fiche de données de sécurité (art. 80, al. 2, et art. 81, al. 1, OChim)
-doit posséder les connaissances techniques suivantes:
+a.
+
+des substances ou des préparations du groupe 1 définies à l’annexe 6, ch. 1.1
+ou 2.1, OChim à un utilisateur final professionnel;
+
+b.
+
+des substances ou des préparations du groupe 2 définies à l’annexe 6, ch. 1.2
+ou 2.2, OChim au grand public;
+
+c.
+
+des substances ou des préparations destinées à l’autodéfense selon l’art. 83a
+OChim au grand public.
+
+2 Sont réputées connaissances techniques:
+
 a.
 
 les connaissances spécifiques de la substance ou de la préparation considérée
@@ -38,7 +54,7 @@ b.
 les connaissances de base relatives aux dispositions pertinentes de la législation sur les produits chimiques et à l’interprétation des fiches de données de
 sécurité.
 
-2 Si la remise s’effectue sous les instructions d’une personne dont les connaissances
+3 Si la remise s’effectue sous les instructions d’une personne dont les connaissances
 
 techniques satisfont aux exigences visées à l’al. 1, le remettant doit seulement posséder:
 a.
@@ -50,10 +66,24 @@ b.
 les connaissances de base relatives aux dispositions des art. 79 et 80 OChim
 concernant la remise.
 
-3 La remise de carburants à moteur à la pompe ne requiert aucune connaissance
-technique.
+4 La remise de carburants à moteur ne requiert aucune connaissance technique.
 
+RO 2005 3405
+1
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 nov. 2012, en vigueur depuis le
+1er déc. 2012 (RO 2012 6157).
+2
+RS 813.11
+3
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 nov. 2012, en vigueur depuis le
+1er déc. 2012 (RO 2012 6157).
+
+1
+
+813.131.21
 Art. 2
+
+Produits chimiques
 
 Connaissances spécifiques
 
@@ -67,16 +97,6 @@ l’emploi auquel la substance ou la préparation est destinée par le fabricant
 b.
 
 la manipulation correcte de la substance ou de la préparation (dosage, mesures de protection);
-
-RO 2005 3405
-1
-RS 813.11
-
-1
-
-813.131.21
-
-Produits chimiques
 
 c.
 
@@ -110,20 +130,13 @@ qui a achevé avec succès une formation professionnelle de base ou une formatio
 
 b.
 
-qui dispose d’une expérience professionnelle suffisante;
+qui dispose d’une expérience professionnelle suffisante; ou
 
 c.
 
-qui est titulaire d’un certificat délivré par un organe d’examen reconnu; ou
+qui est titulaire d’un certificat délivré par un organe d’examen reconnu;
 
-d.
-
-qui a, selon l’ancien droit après le 30 novembre 1998:
-1. satisfait aux conditions requises pour l’obtention d’une autorisation
-générale de faire le commerce des toxiques, ou
-2. été responsable des toxiques sans interruption pendant au moins trois
-ans dans une entreprise au bénéfice d’une autorisation générale.
-
+d.4 ...
 Art. 4
 
 Formations professionnelles de base et formations continues
@@ -146,24 +159,25 @@ Expérience professionnelle suffisante
 1 Est réputée suffisante toute expérience professionnelle satisfaisant aux exigences
 
 visées à l’annexe 2.
+4
+
+2
+
+Abrogée par le ch. I de l’O du DFI du 7 nov. 2012, avec effet au 1er déc. 2012
+(RO 2012 6157).
+
+Connaissances techniques requises pour la remise de certaines
+substances et préparations dangereuses
+
+813.131.21
+
 2 L’OFSP délivre à toute personne qui en fait la demande une attestation justifiant
 
 d’une expérience professionnelle suffisante, sur présentation des justificatifs établis
 en Suisse ou de la confirmation officielle d’un pays membre de l’UE ou de l’AELE.
-3 L’OFSP entend les autorités cantonales d’exécution.2
-2
+3 L’OFSP entend les autorités cantonales d’exécution.5
 
-2
-
-Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
-(RO 2009 445).
-
-Remise des substances et des préparations particulièrement dangereuses.
-Connaissances techniques requises
-
-Art. 5a3
-
-813.131.21
+Art. 5a6
 
 Refus de la reconnaissance
 
@@ -211,6 +225,9 @@ Reconnaissance des organes d’examen
 à l’OFSP une demande écrite.
 2 La demande doit être accompagnée de documents précisant:
 
+5
+6
+
 a.
 
 la matière de l’examen;
@@ -223,24 +240,8 @@ c.
 
 le tarif des émoluments et sa base de calcul.
 
-3 Les organes d’examen étrangers doivent soumettre leur règlement d’examen en sus
-
-des documents visés à l’al. 2.
-4 Pour pouvoir être reconnu, un organe d’examen doit satisfaire aux conditions
-
-visées à l’art. 6, al. 2 et 3.
-5 L’OFSP tient une liste:
-
-3
-
-a.
-
-des organes d’examen reconnus;
-
-b.
-
-des examens et des programmes de formation publiés.
-
+Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
+(RO 2009 445).
 Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
 (RO 2009 445).
 
@@ -249,6 +250,22 @@ Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er
 813.131.21
 
 Produits chimiques
+
+3 Les organes d’examen étrangers doivent soumettre leur règlement d’examen en sus
+
+des documents visés à l’al. 2.
+4 Pour pouvoir être reconnu, un organe d’examen doit satisfaire aux conditions
+
+visées à l’art. 6, al. 2 et 3.
+5 L’OFSP tient une liste:
+
+a.
+
+des organes d’examen reconnus;
+
+b.
+
+des examens et des programmes de formation publiés.
 
 6 Il vérifie régulièrement si les organes d’examen reconnus remplissent toujours les
 
@@ -263,59 +280,46 @@ de base sont régis par l’annexe 3, ch. 5.
 2 Les émoluments perçus pour l’exécution des autres dispositions de la présente
 
 ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
-aux produits chimiques4.
-Art. 95
-Art. 10
+aux produits chimiques7.
+Art. 98
+Art. 109
 
-Dispositions transitoires
+Disposition transitoire de la modification du 7 novembre 2012
 
-1 Toute personne qui possède les connaissances spécifiques et qui remplit les condi-
-
-tions requises pour l’obtention d’une autorisation générale de faire le commerce des
-toxiques en vertu de l’ancien droit est autorisée à remettre des substances ou des
-préparations particulièrement dangereuses selon l’art. 1, al. 1, jusqu’au 31 juillet
-2007.
-2 Toute personne ayant commencé une formation professionnelle de base ou une
-
-formation continue avant l’entrée en vigueur de la présente ordonnance et dont
-l’achèvement remplit les conditions requises pour l’obtention d’une autorisation
-générale de faire le commerce des toxiques en vertu de l’ancien droit sera examinée
-selon l’ancien droit et recevra en cas de réussite à l’examen une attestation prouvant
-qu’elle dispose des connaissances de base.
-3 Toute personne qui possède les connaissances techniques, mais qui ne peut justifier
-des connaissances de base requises par défaut d’examens correspondants, peut
-demander exceptionnellement une autorisation limitée pour la remise des substances
-et des préparations particulièrement dangereuses selon l’art. 1, al. 1, à l’autorité
-cantonale d’exécution compétente jusqu’au 31 juillet 2006. Ladite autorité répond
-favorablement à cette demande dans la mesure où il peut être admis que la personne
-possède les connaissances spécifiques et les connaissances de base requises.
-
+Toute personne qui, à titre commercial, remet à un utilisateur final professionnel des
+substances ou des préparations du groupe 1 définies à l’annexe 6, ch. 1.1 ou 2.1
+OChim doit posséder les connaissances techniques requises conformément à l’art. 1,
+al. 1, dès le 1er juin 2015.
 Art. 11
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2005.
 
-4
-5
+7
+8
+9
 
 4
 
 RS 813.153.1
 Abrogé par le ch. V 8 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 nov. 2012, en vigueur depuis le
+1er déc. 2012 (RO 2012 6157).
 
-Remise des substances et des préparations particulièrement dangereuses.
-Connaissances techniques requises
+Connaissances techniques requises pour la remise de certaines
+substances et préparations dangereuses
 
 813.131.21
 
-Annexe 1
+Annexe 110
 (art. 3, al. 1, 4, al. 1, et 6, al. 2)
 
 Connaissances de base
-Les connaissances de base requises selon l’art. 1, al. 1, pour la remise des substances
-et des préparations particulièrement dangereuses englobent les aptitudes et les connaissances suivantes:
+Les connaissances de base requises selon l’art. 1, al. 1, pour la remise de certaines
+substances et préparations dangereuses englobent les aptitudes et les connaissances
+suivantes:
 
 1
 
@@ -340,8 +344,8 @@ rapport avec l’utilisation des produits chimiques.
 
 Mentionner les devoirs particuliers liés à la remise en vertu de l’OChim, de
 l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits
-chimiques6, de l’ordonnance du 18 mai 2005 sur les produits biocides7 et de
-l’ordonnance du 18 mai 2005 sur les produits phytosanitaires8.
+chimiques11, de l’ordonnance du 18 mai 2005 sur les produits biocides12 et
+de l’ordonnance du 18 mai 2005 sur les produits phytosanitaires13.
 
 1.5
 
@@ -362,21 +366,25 @@ Citer les risques liés à l’utilisation des substances et préparations dange
 2.2
 
 Expliquer le système de classification et d’étiquetage des substances et
-préparations dangereuses (symboles et indications de danger, signification
-des phrases R et S).
+préparations dangereuses.
 
 2.3
 
 Citer et expliquer les exigences supplémentaires relatives à l’étiquetage des
 produits phytosanitaires et des produits biocides.
 
-6
-7
-8
+10
+11
+12
+13
 
+Mise à jour selon le ch. II de l’O du DFI du 7 nov. 2012, en vigueur depuis le
+1er déc. 2012 (RO 2012 6157).
 RS 814.81
 RS 813.12
-RS 916.161
+RS 916.161 [RO 2005 3035 4097 4479 5211, 2006 4851, 2007 821 ch. III 1469 annexe 4
+ch. 54 4541 6291, 2008 2155 4377 annexe 5 ch. 11 5271, 2009 401 annexe ch. 3 2845.
+RO 2010 2331 art. 84]. Voir actuellement l’O du 12 mai 2010 (RS 916.161).
 
 5
 
@@ -402,18 +410,24 @@ Connaissances spécifiques (principes)
 
 4.1
 
-Expliquer l’importance des connaissances spécifiques et citer les exigences
-auxquelles le remettant doit satisfaire.
+Expliquer l’importance des connaissances spécifiques (art. 1, al. 1, let. a) et
+citer les exigences auxquelles le remettant doit satisfaire (art. 2).
 
 4.2
 
 Citer les sources auxquelles il faut se référer pour les connaissances spécifiques (p.ex. fiche de données de sécurité, mode d’emploi, informations ou
 indications complémentaires du fabricant).
 
+4.3
+
+Expliquer les propriétés dangereuses fondamentales des groupes de produits
+(p. ex. produits irritants, sprays, solvants, produits cancérogènes, mutagènes
+et toxiques pour la reproduction).
+
 6
 
-Remise des substances et des préparations particulièrement dangereuses.
-Connaissances techniques requises
+Connaissances techniques requises pour la remise de certaines
+substances et préparations dangereuses
 
 813.131.21
 
@@ -426,11 +440,11 @@ son expérience professionnelle en Suisse ou dans un pays membre de l’UE ou de
 l’AELE doit satisfaire aux exigences visées à l’art. 2 de la directive 74/556/CEE du
 Conseil du 4 juin 1974 relative aux modalités des mesures transitoires dans le
 domaine des activités relevant du commerce et de la distribution des produits toxiques et des activités comportant l’utilisation professionnelle de ces produits, y
-compris les activités d’intermédiaires9.
+compris les activités d’intermédiaires14.
 2. Est réputée suffisante l’expérience professionnelle correspondant à l’exercice de
 l’activité considérée:
 
-9
+14
 
 a.
 
@@ -493,8 +507,8 @@ distribution des produits toxiques et responsable d’au moins un département
 de l’entreprise, soit une fonction de cadre supérieur responsable de l’emploi
 desdits produits.
 
-Remise des substances et des préparations particulièrement dangereuses.
-Connaissances techniques requises
+Connaissances techniques requises pour la remise de certaines
+substances et préparations dangereuses
 
 813.131.21
 
@@ -532,14 +546,14 @@ confirmation.
 raisonnable par rapport aux prestations.
 2 L’émolument peut être remboursé en tout ou partie dans les cas dûment motivés.
 
+6. Forme et durée
+L’examen a lieu par écrit et dure au minimum une heure, au maximum deux heures.
+
 9
 
 813.131.21
 
 Produits chimiques
-
-6. Forme et durée
-L’examen a lieu par écrit et dure au minimum une heure, au maximum deux heures.
 
 7. Moyens auxiliaires autorisés
 L’organe d’examen communique en temps utile les moyens auxiliaires autorisés à
