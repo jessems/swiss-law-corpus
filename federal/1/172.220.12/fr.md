@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Ordonnance du 19 décembre 2003 sur la rémunération et sur d'autres conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et les membres des organes dirigeants des entreprises et des établissements de la Confédération (Ordonnance sur les salaires des cadres)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20090101-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ convenues avec les cadres du plus haut niveau hiérarchique et
 les membres des organes dirigeants des entreprises et
 des établissements de la Confédération
 (Ordonnance sur les salaires des cadres)
-du 19 décembre 2003 (Etat le 1er janvier 2009)
+du 19 décembre 2003 (Etat le 1er décembre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 6a et 15, al. 6, de la loi du 24 mars 2000 sur le personnel de la
@@ -45,15 +45,7 @@ Art. 1
 Champ d’application matériel
 
 La présente ordonnance s’applique:
-a.
-
-à la Poste Suisse, aux Chemins de fer fédéraux (CFF) ainsi qu’aux entreprises et établissements de la Confédération soumis à la LPers en qualité
-d’unités administratives décentralisées;
-
-b.
-
-à l’Institut fédéral de la propriété intellectuelle;
-
+a.9 aux Chemins de fer fédéraux (CFF) ainsi qu’aux entreprises et établissements de la Confédération soumis à la LPers en qualité d’unités administratives décentralisées;
 RO 2004 439
 1
 RS 172.220.1
@@ -71,13 +63,20 @@ RS 946.10
 RS 956.1
 8
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+9
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 24 oct. 2012 relative à la loi sur
+l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
 
 1
 
 172.220.12
 
 Personnel fédéral
+
+b.
+
+à l’Institut fédéral de la propriété intellectuelle;
 
 c.
 
@@ -87,9 +86,9 @@ d.
 
 à la Caisse nationale suisse d’assurance en cas d’accidents (CNA);
 
-e.9 à l’Assurance suisse contre les risques à l’exportation;
-f.10 à l’Inspection fédérale de la sécurité nucléaire;
-g.11 à l’Autorité fédérale de surveillance des marchés financiers.
+e.10 à l’Assurance suisse contre les risques à l’exportation;
+f.11 à l’Inspection fédérale de la sécurité nucléaire;
+g.12 à l’Autorité fédérale de surveillance des marchés financiers.
 Art. 2
 
 Champ d’application personnel
@@ -139,18 +138,18 @@ Honoraires
 direction pour l’accomplissement de leur tâche.
 2 Les honoraires peuvent être complétés par des prestations annexes selon l’art. 5.
 
-9
 10
 11
+12
 
 2
 
 Introduite par l’art. 30 ch. 2 de l’O du 25 oct. 2006 sur l’Assurance suisse contre les
-risques à l’exportation, en vigueur depuis le 1er janv. 2007 (RS 946.101).
+risques à l’exportation, en vigueur depuis le 1er janv. 2007 (RO 2006 4403).
 Introduite par le ch. 3 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 Introduite par le ch. 3 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
 Salaires des cadres
 
@@ -227,13 +226,13 @@ Prestations affectées à la prévoyance professionnelle
 
 1 Le montant assuré selon la primauté des prestations dans le cadre de la prévoyance
 
-professionnelle ne doit pas dépasser deux fois et demie le montant de la limite supérieure fixée à l’art. 8, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité12.
+professionnelle ne doit pas dépasser deux fois et demie le montant de la limite supérieure fixée à l’art. 8, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité13.
 2 En règle générale, l’employeur ne prend pas en charge de prestations d’entrée ni de
 
 prestations de rachat d’années supplémentaires pour la prévoyance professionnelle.
 Dans les cas particuliers où une telle prise en charge s’avère nécessaire, il y participe
 au maximum à raison de la moitié.
-3 L’art. 7 de la loi fédérale du 17 décembre 1993 sur le libre passage13 s’applique
+3 L’art. 7 de la loi fédérale du 17 décembre 1993 sur le libre passage14 s’applique
 dans tous les cas.
 
 Art. 10
@@ -278,8 +277,8 @@ l’organe de direction constate que l’activité accessoire mobilise ce cadre 
 mesure susceptible de compromettre ses prestations au sens de l’al. 3 ou risque de
 conduire à des conflits d’intérêts au sens de l’al. 4, il le notifie au département compétent. Celui-ci examine si le Conseil fédéral doit donner son accord.
 
-12
 13
+14
 
 4
 
@@ -353,7 +352,7 @@ Personnel fédéral
 versées aux cadres du plus haut niveau hiérarchique au titre:
 a.
 
-d’indemnités de résidence selon l’art. 43 de l’O du 3 juillet 2001 sur le personnel de la Confédération (OPers)14;
+d’indemnités de résidence selon l’art. 43 de l’O du 3 juillet 2001 sur le personnel de la Confédération (OPers)15;
 
 b.
 
@@ -388,7 +387,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 2004.
 
-14
+15
 
 6
 
