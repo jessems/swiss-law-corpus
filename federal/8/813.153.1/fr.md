@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordonnance du 18 mai 2005 sur les émoluments perçus en application de la législation sur les produits chimiques (Ordonnance sur les émoluments relatifs aux produits chimiques, OEChim)"
 short: "OEChim"
 lang: "fr"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20090601-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de la législation sur les produits chimiques
 
 (Ordonnance sur les émoluments relatifs aux produits chimiques,
 OEChim)
-du 18 mai 2005 (Etat le 1er juin 2009)
+du 18 mai 2005 (Etat le 1er décembre 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 47 de la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -212,28 +212,30 @@ Traitement d’une déclaration (art. 25 OChim)
 
 4
 
-Traitement d’une demande de protection pour
-la composition d’une préparation (art. 43, al. 2, OChim)
+Traitement d’une demande d’utilisation d’un nom chimique
+de remplacement (art. 43, al. 3, OChim)
 
 400
-
-Traitement d’une demande de dérogation aux conditions
-d’étiquetage et d’emballage (art. 48a OChim)
-
-200– 1 000
 
 1.2
 
 4a
 
 6
+
 7
+
+Traitement d’une demande de dérogation aux conditions
+d’étiquetage et d’emballage (art. 48a OChim)
 
 500– 8 000
 500
 
-Mise à jour selon le ch. I de l’O du 28 fév. 2007 (RO 2007 857) et le ch. III de l’O du
-22 avril 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1759).
+200– 1 000
+
+Mise à jour selon le ch. I de l’O du 28 fév. 2007 (RO 2007 857), le ch. III de l’O du
+22 avril 2009 (RO 2009 1759), le ch. 3 de l’annexe à l’O du 7 nov. 2012 (RO 2012 6103)
+et le ch. III de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6161).
 RS 813.11
 
 3
@@ -422,13 +424,58 @@ III. Emoluments perçus en application de l’ordonnance du 18 mai 2005
 sur la réduction des risques liés aux produits biocides (ORRChim)9
 Francs
 
+1
+
 Autorisation des opérations de pulvérisation aérienne
 selon art. 4, let. b, ORRChim
 
 500
 
+2
+
+Examen d’une demande de dérogation selon
+l’annexe 1.17, ch. 2, al. 4
+
+2.1
+
+Emolument de base pour une substance et un emploi
+
+10 000 – 40 000
+
+2.2
+
+Emolument supplémentaire pour une substance supplémentaire d’un groupe de substances selon l’annexe XI,
+section 1.5, du règlement (CE) no 1907/200610
+
+1 000 – 10 000
+
+2.3
+
+Emolument supplémentaire pour un emploi supplémentaire
+
+1 000 – 10 000
+
+9
+10
+
+RS 814.81
+R (CE) no1907/2006 du Parlement européen et du Conseil du 18 déc. 2006 concernant
+l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les
+restrictions applicables à ces substances (REACH), instituant une agence européenne des
+produits chimiques, modifiant la directive 1999/45/CE et abrogeant le R (CEE) no 793/93
+du Conseil et le R (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE
+du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la
+Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le R (CE) no
+412/2012, JO L 128 du 16.5.2012, p. 1.
+
+5
+
+813.153.1
+
+Produits chimiques
+
 IV. Emoluments perçus en application de l’ordonnance du 18 mai 2005
-sur les bonnes pratiques de laboratoire (OBPL)10
+sur les bonnes pratiques de laboratoire (OBPL)11
 Francs
 
 Contrôle du respect des bonnes pratiques de laboratoire,
@@ -441,21 +488,13 @@ par demi-journée et par inspecteur
 
 Les émoluments perçus par l’Institut suisse des produits thérapeutiques sont fixés au
 ch. IV, al. 3, de l’annexe de l’ordonnance du 9 novembre 2001 sur les émoluments
-de l’Institut suisse des produits thérapeutiques11.
+de l’Institut suisse des produits thérapeutiques12.
 
-9
-10
 11
-
-RS 814.81
-RS 813.112.1
-[RO 2001 3525, 2002 3321, 2004 1367, 2005 2129 ch II. RO 2006 3681 art. 14].
-Voir actuellement l'O du 22 juin 2006 (RS 812.214.5).
-
-5
-
-813.153.1
+12
 
 6
 
-Produits chimiques
+RS 813.112.1
+[RO 2001 3525, 2002 3321, 2004 1367, 2005 2129 ch II. RO 2006 3681 art. 14].
+Voir actuellement l’O du 22 juin 2006 (RS 812.214.5).
