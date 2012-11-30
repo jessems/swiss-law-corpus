@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV)"
 short: "RAV"
 lang: "de"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20120501-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Revisorinnen und Revisoren
 221.302.3
 
 (Revisionsaufsichtsverordnung, RAV)
-vom 22. August 2007 (Stand am 1. Mai 2012)
+vom 22. August 2007 (Stand am 1. Dezember 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 2, 15 Absatz 2, 21 Absatz 3, 33 Absatz 2,
@@ -92,24 +92,18 @@ einen unbescholtenen Leumund verfügt und wenn sich aus keinen anderen persönli
 Gewähr für eine einwandfreie Prüftätigkeit bietet.
 2 Zu berücksichtigen sind insbesondere:
 
-a.
-
-strafrechtliche Verurteilungen, deren Eintrag im Zentralstrafregister nicht
-entfernt ist;
-
+a.4 strafrechtliche Verurteilungen;
 b.
+Art. 55
 
 bestehende Verlustscheine.
-
-Art. 54
-
 Abschluss eines Universitäts- oder Fachhochschulstudiums
 
 Als Abschlüsse eines Universitäts- oder Fachhochschulstudiums (Art. 4 Abs. 2
 Bst. c RAG) gelten Abschlüsse der ersten Studienstufe (Bachelorstudium) mit
 180 Kreditpunkten oder der zweiten Studienstufe (Masterstudium) mit zusätzlichen
 90 bis 120 Kreditpunkten nach dem Europäischen Kredittransfersystem (ECTS).
-Art. 65
+Art. 66
 
 Nachweis der notwendigen Kenntnisse des schweizerischen Rechts
 
@@ -123,12 +117,14 @@ Fachpraxis
 Die Fachpraxis gilt als unter Beaufsichtigung erworben, wenn die Gesuchstellerin
 oder der Gesuchsteller einer Fachperson, welche die gesetzlichen Anforderungen
 erfüllt, formell unterstellt war und die Tätigkeit weisungsgebunden ausgeübt hat.
-
 4
 5
+6
 
 2
 
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
 Fassung gemäss Ziff. I der V vom 18. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 1777).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
@@ -142,10 +138,17 @@ Art. 8
 
 Eintragung ins Handelsregister
 
-1 Natürliche
+1 Eine
 
-Personen dürfen nur dann selbstständig Revisionsdienstleistungen
-erbringen, wenn sie als Einzelunternehmen im Handelsregister eingetragen sind.
+natürliche Person darf nur dann selbstständig gesetzlich vorgeschriebene
+Revisionsdienstleistungen erbringen, wenn:
+a.
+
+sie als Einzelunternehmen im Handelsregister eingetragen ist; und
+
+b.
+
+sie selbst wie auch ihr Einzelunternehmen von der Aufsichtsbehörde entsprechend zugelassen sind.7
 
 2 Revisionsunternehmen mit Sitz im Ausland dürfen nur dann Revisionsdienstleistungen nach schweizerischem Recht erbringen, wenn sie eine eingetragene Zweigniederlassung in der Schweiz haben.
 
@@ -166,10 +169,14 @@ b.
 die Angemessenheit und die Wirksamkeit der Grundsätze und Massnahmen
 der Qualitätssicherung überwacht.
 
-2 Revisionsunternehmen, in denen nur eine Person über die notwendige Zulassung
+2 Revisionsunternehmen,
 
-verfügt, müssen sich einem System der regelmässigen Beurteilung ihrer Prüftätigkeit
-durch gleichrangige Berufsleute unterziehen.6
+die keine ordentlichen, aber eingeschränkte Revisionen
+durchführen und in denen nur eine Person über die notwendige Zulassung verfügt,
+können sich, anstatt ein internes Qualitätssicherungssystem zu betreiben und dessen
+Angemessenheit und Wirksamkeit zu überwachen, einem System der regelmässigen
+Beurteilung ihrer Prüftätigkeit durch gleichrangige Berufsleute anschliessen.8
+
 Art. 10
 
 Anerkennung ausländischer Aufsichtsbehörden
@@ -194,8 +201,19 @@ eine gleichwertige finanzielle Sicherheit verfügt.
 2 Die Deckungssumme, die für alle Schadenfälle eines Jahres zur Verfügung steht,
 
 muss mindestens betragen:
+7
+8
 
-6
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+
+3
+
+221.302.3
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 a.
 
@@ -209,15 +227,6 @@ Franken;
 c.
 
 1 Million Franken in allen übrigen Fällen.
-
-Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Sept. 2009
-(AS 2009 3965).
-
-3
-
-221.302.3
-
-Ergänzungs- und Ausführungserlasse zum OR
 
 3 Massgebend sind alle Prüfhonorare, die das staatlich beaufsichtigte Revisions-
 
@@ -265,20 +274,20 @@ behörde unverzüglich jede Tatsache mitzuteilen, die für die Beurteilung der Z
 
 die einer anerkannten ausländischen Aufsichtsbehörde
 unterstehen, müssen der schweizerischen Aufsichtsbehörde unverzüglich den befristeten oder unbefristeten Entzug ihrer ausländischen Zulassung melden.
-Art. 14
-
-Mitwirkungspflicht
-
-Die Aufsichtsbehörde kann von Personen und Unternehmen, die nach Handelsregistereintragung, Geschäftstätigkeit oder Geschäftswerbung dem RAG unterstehen
-könnten, alle Unterlagen und Aufschlüsse verlangen, die sie benötigt, um zu beurteilen, ob eine zulassungspflichtige Tätigkeit vorliegt.
 
 4
 
 Revisionsaufsichtsverordnung
 
-Art. 15
+Art. 14
 
 221.302.3
+
+Mitwirkungspflicht
+
+Die Aufsichtsbehörde kann von Personen und Unternehmen, die nach Handelsregistereintragung, Geschäftstätigkeit oder Geschäftswerbung dem RAG unterstehen
+könnten, alle Unterlagen und Aufschlüsse verlangen, die sie benötigt, um zu beurteilen, ob eine zulassungspflichtige Tätigkeit vorliegt.
+Art. 15
 
 Mitteilung des Entzugs der Zulassung
 
@@ -287,7 +296,7 @@ Handelsregisterämter, gegebenenfalls die Börse sowie diejenigen Aufsichtsbehö
 erteilt haben.
 
 2. Abschnitt: Revisorenregister
-Art. 167
+Art. 169
 Art. 17
 
 Anforderungen an das Register
@@ -314,7 +323,7 @@ Natürliche Personen
 
 Der Eintrag natürlicher Personen enthält folgende Angaben:
 
-7
+9
 
 a.
 
@@ -328,6 +337,15 @@ c.
 
 Heimatort;
 
+Aufgehoben durch Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+
+5
+
+221.302.3
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 d.
 
 Datum der Zulassung;
@@ -340,18 +358,12 @@ f.
 
 gegebenenfalls einen Hinweis auf eine provisorische Zulassung;
 
-Aufgehoben durch Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-
-5
-
-221.302.3
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-g.8 gegebenenfalls Firma oder Name gemäss Eintrag im Handelsregister, Adresse und Unternehmens-Identifikationsnummer des Revisionsunternehmens,
-dessen Inhaberin oder Teilhaberin die Person ist, bei der sie angestellt ist
-oder mit der sie in ähnlicher Form verbunden ist;
+g.10 gegebenenfalls Funktionen der Person sowie Firma oder Name gemäss Handelsregister, Adresse und Unternehmens-Identifikationsnummer des Revisionsunternehmens:
+1. dessen Inhaber oder Gesellschafter die Person ist,
+2. in dessen oberstem Leitungs- oder Verwaltungsorgan oder in dessen
+Geschäftsführungsorgan die Person Einsitz nimmt,
+3. bei dem die Person angestellt ist, oder
+4. mit dem die Person in ähnlicher Form wie in Ziffer 3 verbunden ist;
 h.
 
 gegebenenfalls einen Hinweis auf die Mitgliedschaft in einem Berufsverband;
@@ -366,14 +378,14 @@ Art. 20
 Revisionsunternehmen
 
 Der Eintrag von Revisionsunternehmen enthält folgende Angaben:
-a.9 Unternehmens-Identifikationsnummer;
+a.11 Unternehmens-Identifikationsnummer;
 b.
 
 Firma oder Name und Rechtsform gemäss Eintrag im Handelsregister;
 
-c.
+c.12
 
-Adresse und, wenn nicht identisch, Sitz;
+Adresse und Sitz sowie bei Zweigniederlassungen von Revisionsunternehmen mit Sitz im Ausland einen Hinweis auf den Hauptsitz;
 
 d.
 
@@ -387,10 +399,37 @@ f.
 
 gegebenenfalls einen Hinweis auf eine provisorische Zulassung;
 
-g.
+fbis.13 Regelwerk, nach dem das interne System zur Qualitätssicherung betrieben
+wird, oder, wenn kein solches betrieben wird, einen entsprechenden Hinweis
+(Art. 49 Abs. 2);
+fter.14 die Art der externen Qualitätssicherung oder, wenn keine solche betrieben
+wird, einen entsprechenden Hinweis;
 
-Sitz und Adresse sämtlicher im Handelsregister eingetragener Zweigniederlassungen in der Schweiz;
+10
+11
+12
+13
+14
 
+6
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+Fassung gemäss Anhang Ziff. 2 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+
+Revisionsaufsichtsverordnung
+
+221.302.3
+
+g.15 Unternehmens-Identifikationsnummer, Adresse und Sitz sämtlicher im Handelsregister eingetragener Zweigniederlassungen in der Schweiz;
+gbis.16 gegebenenfalls Hinweise zur Gewährleistung der Nachvollziehbarkeit der
+Einträge, insbesondere bei Umstrukturierungen;
 h.
 
 gegebenenfalls einen Hinweis auf die Mitgliedschaft in einem Berufsverband;
@@ -413,35 +452,56 @@ Spezialgesetzliche Zulassungen
 Zulassungen stellen die spezialgesetzlichen Aufsichtsbehörden auf die Zulassungen
 der Aufsichtsbehörde ab. Entzieht die Aufsichtsbehörde eine Zulassung, so entziehen die spezialgesetzlichen Aufsichtsbehörden die spezialgesetzliche Zulassung
 ebenfalls.
-2 Die spezialgesetzlichen Aufsichtsbehörden melden der Aufsichtsbehörde spezial-
+2 Die spezialgesetzlichen Aufsichtsbehörden nehmen die Eintragung, Änderung und
 
-gesetzliche Zulassungen von Personen und Unternehmen.
-
-8
-9
-
-6
-
-Fassung gemäss Anhang Ziff. 2 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
-Fassung gemäss Anhang Ziff. 2 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
-
-Revisionsaufsichtsverordnung
-
-221.302.3
-
-3 Die Mitteilung enthält:
-
-a.
-
-den Namen und Vornamen der Person oder die Firma oder den Namen des
-Unternehmens gemäss Eintrag im Handelsregister;
-
-b.10 die Registernummer der Person oder die Unternehmens-Identifikationsnummer des Unternehmens;
-c.11 die Art und die Rechtsgrundlage der Zulassung; und
-d.12 das Datum der Zulassung.
+Löschung spezialgesetzlicher Zulassungen von Personen und Unternehmen direkt
+auf elektronischem Weg im Register der Aufsichtsbehörde vor. Die Aufsichtsbehörde regelt die Einzelheiten dieses Zugriffs in einer Verordnung.17
+3 …18
 4 Die spezialgesetzlichen Aufsichtsbehörden und die Aufsichtsbehörde teilen einan-
 
 der den befristeten oder unbefristeten Entzug und jede andere Änderung einer Zulassung mit.
+Art. 21a19
+
+Übertragung der Zulassung
+
+1 Zwei Revisionsunternehmen können bei der Aufsichtsbehörde die Übertragung der
+
+Zulassung des einen Revisionsunternehmens auf das andere beantragen.
+2 Die Aufsichtsbehörde überträgt die Zulassung, wenn:
+
+a.
+
+15
+16
+17
+18
+19
+
+die Übertragung der Zulassung auf einer Übertragung der entsprechenden
+Geschäftstätigkeit beruht; und
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+Aufgehoben durch Ziff. I der V vom 14. Nov. 2012, mit Wirkung seit 1. Dez. 2012
+(AS 2012 6071).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+
+7
+
+221.302.3
+b.
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+das übernehmende Unternehmen die Voraussetzungen für die Zulassung
+erfüllt.
+
+3 Die Zulassung einer natürlichen Person kann nicht übertragen werden.
+
 Art. 22
 
 Löschung des Eintrags
@@ -464,42 +524,64 @@ d.
 
 die zugelassene Person oder das zugelassene Unternehmen dies beantragt.
 
-Art. 23
+Art. 22a20
 
-Aufbewahrung von Akten
+Berichtigung des Registers
 
-1 Die Aufsichtsbehörde bewahrt das Gesuch um Zulassung, die eingereichten Unter-
+1 Die Aufsichtsbehörde leitet von Amtes wegen das Verfahren zur Berichtigung des
 
-lagen und die Zulassungsverfügung für jede Person und jedes Unternehmen gesondert und in chronologischer Reihenfolge auf.
-2 Wird eine Person oder ein Unternehmen aus dem Register gelöscht, so dürfen die
+Registereintrages ein, wenn dieser den Tatsachen oder der Rechtslage nicht oder
+nicht mehr entspricht und die zur Mitteilung verpflichteten Personen oder Revisionsunternehmen (Art. 15 Abs. 3 RAG) die Berichtigung nicht selbst vornehmen
+oder anmelden.
+2 Zu diesem Zweck fordert sie die zur Berichtigung verpflichteten Personen oder
 
-Gesuche, die eingereichten Unterlagen und Zulassungsverfügungen zehn Jahre nach
-der Löschung vernichtet werden. Dies gilt nicht bei der Löschung von Unternehmen
-infolge Fusion, Spaltung und anderer Restrukturierungstatbestände.
-3 Die Aufsichtsbehörde bewahrt alle anderen Akten während zehn Jahren auf.
+Revisionsunternehmen auf, die Berichtigung des Registers innert 30 Tagen vorzunehmen oder zu belegen, dass keine Berichtigung erforderlich ist.
+3 Kann
 
+die Aufsichtsbehörde die zur Berichtigung verpflichteten Personen oder
+Revisionsunternehmen nicht erreichen, so veröffentlicht sie die Aufforderung im
+Bundesblatt.
+
+4 Veranlassen die verpflichteten Personen oder verpflichteten Revisionsunternehmen
+
+die Berichtigung nicht selbst, so ordnet die Aufsichtsbehörde die Berichtigung in
+einer Verfügung an.
+Art. 2321
+
+Aufbewahrung und Archivierung von Akten
+
+1 Die Aufsichtsbehörde bewahrt die Akten für jede Person und jedes Unternehmen
+
+gesondert und in chronologischer Reihenfolge auf.
+2 Die Akten zu einer Person oder einem Unternehmen werden während 20 Jahren ab
+
+dem letzten Zuwachs aufbewahrt. Wird eine Person oder ein Unternehmen aus dem
+Register gelöscht, so dürfen die Akten zehn Jahre nach der Löschung vernichtet
+werden. Dies gilt nicht bei der Löschung von Unternehmen infolge Fusion, Spaltung
+und anderer Umstrukturierungstatbestände.
+20
+21
+
+8
+
+Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+
+Revisionsaufsichtsverordnung
+
+221.302.3
+
+3 Nach Ablauf der Aufbewahrungsfrist werden die Akten dem Bundesarchiv zur
+
+Archivierung angeboten. Die Akten, die vom Bundesarchiv nicht als archivwürdig
+eingestuft werden, werden vernichtet.
 Art. 24
 
 Elektronische Aufbewahrung
 
 1 Die Aufsichtsbehörde kann die Akten elektronisch erfassen und aufbewahren.
-
-10
-11
-12
-
-Fassung gemäss Anhang Ziff. 2 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
-Fassung gemäss Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-Eingefügt durch Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-
-7
-
-221.302.3
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 2 Werden Akten elektronisch erfasst und aufbewahrt, so kann ihre Papierform ver-
 
 nichtet werden. Originalunterlagen werden an die Absenderin oder den Absender
@@ -574,20 +656,18 @@ ihrer Aufsichtstätigkeit beeinträchtigen würde;
 c.
 
 sie mit den Zielen der Revisionsaufsicht oder mit deren Zweck nicht vereinbar ist.
+9
 
+221.302.3
 Art. 27
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Koordination mit den Handelsregisterbehörden
 
 Die Aufsichtsbehörde kann zur Durchsetzung der Vorschriften des OR, des RAG
 und der jeweiligen Ausführungsbestimmungen mit den Handelsregisterbehörden
 zusammenarbeiten und mit diesen Daten austauschen.
-
-8
-
-Revisionsaufsichtsverordnung
-
-221.302.3
 
 3. Abschnitt:
 Überprüfung staatlich beaufsichtigter Revisionsunternehmen
@@ -619,20 +699,31 @@ bericht oder die Prüfbestätigung.
 4 Die Revisionsunternehmen melden der Aufsichtsbehörde unverzüglich alle Wech-
 
 sel leitender Revisorinnen und Revisoren und geben die Gründe für den Wechsel an.
-Art. 30
+Art. 3022
 
 Berichterstattung
 
-1 Staatlich
+1 Staatlich beaufsichtigte Revisionsunternehmen müssen der Aufsichtsbehörde jähr-
 
-beaufsichtigte Revisionsunternehmen müssen der Aufsichtsbehörde
-jährlich per 30. Juni über die Einhaltung der aufsichtsrechtlichen Bestimmungen
-Bericht erstatten. Sie müssen den Bericht bis zum 30. September einreichen.
+lich per 30. Juni über die Einhaltung der aufsichtsrechtlichen Bestimmungen Bericht
+erstatten (Aufsichtsbericht). Sie müssen den Bericht bis zum 30. September einreichen.
+2 Sie müssen keinen Aufsichtsbericht einreichen, wenn sie im laufenden Kalender-
 
-2 Im Kalenderjahr, in dem die Zulassung verfügt worden ist, ist kein Bericht einzu-
+jahr zugelassen wurden oder in diesem Kalenderjahr von der Aufsichtsbehörde
+überprüft werden.
 
-reichen.
+22
+
+10
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+
+Revisionsaufsichtsverordnung
+
 Art. 31
+
+221.302.3
 
 Aktualisierte Zulassungsunterlagen
 
@@ -644,13 +735,6 @@ Vorgehen bei der Überprüfung
 1 Die Aufsichtsbehörde kann die Überprüfung der staatlich beaufsichtigten Revi-
 
 sionsunternehmen zeitlich und sachlich staffeln.
-
-9
-
-221.302.3
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 2 Sie legt die Form und den Gegenstand der Überprüfung fest und bestimmt die
 
 Vorgehensweise.
@@ -665,9 +749,9 @@ Bei Revisionsunternehmen, die sich freiwillig der Aufsicht unterstellt haben, ü
 Publikumsgesellschaften sind.
 
 4. Abschnitt: Aufsichtsbehörde
-Art. 3413
+Art. 3423
 
-Anerkennung von Lehrgängen
+Anerkennung von Prüfungsreglementen24
 
 1 Die Aufsichtsbehörde anerkennt ein Prüfungsreglement, wenn:
 
@@ -698,7 +782,21 @@ von der Revisionsbranche unabhängig sein.
 Verwaltungsrat trifft die notwendigen Massnahmen zur Vermeidung von
 Interessenkonflikten. Er erlässt insbesondere einen Verhaltenskodex für die Organe
 und das Personal der Aufsichtsbehörde.
+
+23
+24
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
+(AS 2010 5171).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+
+11
+
+221.302.3
 Art. 36
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Paritätisches Organ des Vorsorgewerkes
 
@@ -707,18 +805,6 @@ Paritätisches Organ des Vorsorgewerkes
 Organisation des paritätischen Organs für das Vorsorgewerk der Aufsichtsbehörde.
 Bei gemeinschaftlichen Vorsorgewerken legen die Arbeitgeber ihre Regelungen
 gemeinsam fest.
-
-13
-
-10
-
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5171).
-
-Revisionsaufsichtsverordnung
-
-221.302.3
-
 2 In das paritätische Organ dürfen nur fachkundige und zur Wahrnehmung ihrer
 
 Führungsaufgabe geeignete Personen gewählt werden. Soweit möglich sollen die
@@ -737,14 +823,32 @@ Grundsatz
 gen Gebühren.
 2 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 200414.
-Art. 38
+mungen der Allgemeinen Gebührenverordnung vom 8. September 200425.
+Art. 3826
 
 Zulassung
 
-1 Die Gebühr für die Beurteilung des Zulassungsgesuchs durch die Aufsichtsbehörde
+1 Die Aufsichtsbehörde erhebt von der Gesuchstellerin oder vom Gesuchsteller eine
 
-beträgt für:
+Gebühr für:
+a.
+
+die Beurteilung eines Zulassungsgesuchs;
+
+b.
+
+die Erneuerung der Zulassung;
+
+c.
+
+den Wechsel der Zulassungsart;
+
+d.
+
+die Übertragung der Zulassung (Art. 21a).
+
+2 Die Gebühr beträgt für:
+
 a.
 
 natürliche Personen: 800 Franken;
@@ -753,20 +857,33 @@ b.
 
 Revisionsunternehmen: 1500 Franken.
 
-2 Von Einzelunternehmen, in denen nur die Inhaberin oder der Inhaber Revisions-
+3 Die Gebühr für die Erstzulassung eines Einzelunternehmens, in dem nur die Inha-
 
-dienstleistungen erbringt, wird nur die Gebühr nach Absatz 1 Buchstabe a erhoben.
-3 Bei aussergewöhnlichem Aufwand wird die doppelte Gebühr erhoben. Auslagen
+berin oder der Inhaber Revisionsdienstleistungen erbringt, ist mit der Gebühr für die
+Zulassung der Inhaberin oder des Inhabers abgegolten. Für die Erneuerung der
+Zulassung wird vom Einzelunternehmen ebenfalls die Gebühr für die Zulassung
+natürlicher Personen erhoben.
+4 Bei aussergewöhnlichem Aufwand wird die doppelte Gebühr erhoben. Auslagen
 
 werden gesondert in Rechnung gestellt.
-4 Für die Beurteilung des Zulassungsgesuchs staatlich beaufsichtigter Revisions-
+25
+26
 
-unternehmen wird eine Gebühr nach Zeitaufwand erhoben. Der Stundenansatz
-beträgt 250 Franken. Die Gebühr beträgt mindestens 5000 Franken. Gebührenpflichtig sind auch Unternehmen, die sich freiwillig der Aufsicht unterstellen.
-5 Für die Erneuerung der Zulassung von Revisionsunternehmen wird die Gebühr
+12
 
-nach den Absätzen 1 Buchstabe b und 4 erhoben. Von Einzelunternehmen nach
-Absatz 2 wird keine Gebühr erhoben.
+SR 172.041.1
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+
+Revisionsaufsichtsverordnung
+
+221.302.3
+
+5 Von staatlich beaufsichtigten Revisionsunternehmen wird die Gebühr nach Zeit-
+
+aufwand erhoben. Der Stundenansatz beträgt 250 Franken. Die Gebühr beträgt
+mindestens 5000 Franken. Gebührenpflichtig sind auch Unternehmen, die sich
+freiwillig der Aufsicht unterstellen.
 Art. 39
 
 Überprüfung staatlich beaufsichtigter Revisionsunternehmen
@@ -778,24 +895,14 @@ werden nach Zeitaufwand festgelegt.
 
 licher Sachkenntnis zwischen 1000 und 2500 Franken pro Person. Der Tagessatz für
 beigezogene Drittpersonen richtet sich nach den marktüblichen Ansätzen.
-
-14
-
-SR 172.041.1
-
-11
-
-221.302.3
 Art. 40
-
-Ergänzungs- und Ausführungserlasse zum OR
 
 Übrige Verfügungen und Dienstleistungen
 
 1 Für übrige Verfügungen und Dienstleistungen wird eine Gebühr nach Zeitaufwand
 
 erhoben. Der Stundenansatz beträgt 250 Franken.
-2 Bei dringlicher Behandlung erhöht sich der Stundenansatz um 50 Prozent.
+2 …27
 
 Art. 41
 
@@ -830,6 +937,18 @@ Zahlungsmodus
 1 Die Aufsichtsbehörde stellt den abgabepflichtigen Revisionsunternehmen aufgrund
 
 ihres Budgets im Rechnungsjahr eine Akontozahlung in Rechnung.
+
+27
+
+Aufgehoben durch Ziff. I der V vom 14. Nov. 2012, mit Wirkung seit 1. Dez. 2012
+(AS 2012 6071).
+
+13
+
+221.302.3
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 2 Sie erstellt im ersten Quartal des Folgejahres aufgrund ihrer Jahresrechnung die
 
 Schlussabrechnung. Differenzen zwischen Akontozahlung und Schlussrechnung
@@ -841,16 +960,11 @@ defähige Verfügung verlangen.
 
 6. Abschnitt: Übertretungen
 Art. 45
-Mit Busse bis zu 100 000 Franken wird bestraft, wer:
+1 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:28
+
 a.
 
-12
-
 im Gesuch um Zulassung falsche Angaben macht;
-
-Revisionsaufsichtsverordnung
-
-221.302.3
 
 b.
 
@@ -862,7 +976,8 @@ verwendet (Art. 12 Abs. 3);
 c.
 
 gegen die Meldepflicht nach Artikel 13 oder trotz vorgängiger Androhung
-gegen die Mitwirkungspflicht nach Artikel 14 verstösst.
+
+2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 50 000 Franken.29
 
 7. Abschnitt: Schlussbestimmungen
 Art. 46
@@ -887,6 +1002,20 @@ Personen, die bei einem Revisionsunternehmen angestellt oder an
 einem solchen beteiligt sind, und das jeweilige Revisionsunternehmen müssen die
 Einreichung ihrer Gesuche koordinieren.
 
+28
+29
+
+14
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+
+Revisionsaufsichtsverordnung
+
+221.302.3
+
 4 Die Gesuchstellerin oder der Gesuchsteller erhält eine elektronische Bestätigung
 
 der provisorischen Zulassung. Die Börse erhält eine elektronische Mitteilung aller
@@ -903,13 +1032,7 @@ ordentlichen Weg erneut eingereicht werden.
 7 Revisionsdienstleistungen, die mit provisorischer Zulassung erbracht werden, sind
 
 auch dann rechtsgültig, wenn nachträglich keine definitive Zulassung erteilt wird.
-
-13
-
-221.302.3
 Art. 48
-
-Ergänzungs- und Ausführungserlasse zum OR
 
 Nachweis der notwendigen Kenntnisse des schweizerischen Rechts
 
@@ -925,15 +1048,33 @@ Prüfung nicht bis zum 31. August 2008 erfolgreich abgeschlossen wurden.
 mehrheitlich für ein Revisionsunternehmen mit Sitz in der Schweiz tätig und haben
 sie vorwiegend Revisionsdienstleistungen nach schweizerischem Recht erbracht, so
 müssen sie weder einen Lehrgang noch eine Prüfung zum Nachweis der notwendigen Kenntnisse des schweizerischen Rechts absolvieren.
-Art. 4915
+Art. 4930
 
 Qualitätssicherungssystem
 
-Revisionsunternehmen, in denen nur eine Person über die notwendige Zulassung
-verfügt, müssen sich bis zum 31. August 2013 einem System der regelmässigen
-Beurteilung ihrer Prüftätigkeit durch gleichrangige Berufsleute (Art. 9 Abs. 2)
-anschliessen.
+1 Revisionsunternehmen, die ordentliche Revisionen durchführen, müssen ab dem
+
+15. Dezember 2013 über ein internes Qualitätssicherungssystem verfügen und
+dessen Angemessenheit und Wirksamkeit überwachen (Art. 9 Abs. 1).
+2 Revisionsunternehmen,
+
+die keine ordentlichen, aber eingeschränkte Revisionen
+durchführen, in denen nur eine Person über die notwendige Zulassung verfügt und
+die über kein internes Qualitätssicherungssystem verfügen, müssen ab dem
+1. September 2016 einem System der regelmässigen Beurteilung ihrer Prüftätigkeit
+durch gleichrangige Berufsleute angeschlossen sein (Art. 9 Abs. 2).
+
+30
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+
+15
+
+221.302.3
 Art. 50
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Zulassung von natürlichen Personen nach altem Recht
 
@@ -944,7 +1085,7 @@ Revisionsexpertinnen oder Revisionsexperten oder als Revisorinnen oder Revisoren
 zugelassen werden, wenn sie nachweisen, dass sie:
 a.
 
-am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 199216 über die
+am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 199231 über die
 fachlichen Anforderungen an besonders befähigte Revisoren verfügt haben;
 
 b.
@@ -959,24 +1100,9 @@ Art. 51
 Rotationspflicht
 
 Die Frist von sieben Jahren für die Rotation der leitenden Revisorin oder des leitenden Revisors (Art. 730a Abs. 2 OR) beginnt mit dem Inkrafttreten der Änderung des
-Obligationenrechts vom 16. Dezember 200517 zu laufen. Die leitende Revisorin oder
+Obligationenrechts vom 16. Dezember 200532 zu laufen. Die leitende Revisorin oder
 der leitende Revisor darf nach dem Inkrafttreten höchstens noch sieben Jahresrechnungen prüfen.
-15
-16
-17
-
-14
-
-Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Sept. 2009
-(AS 2009 3965).
-[AS 1992 1210]
-AS 2007 4791
-
-Revisionsaufsichtsverordnung
-
 Art. 52
-
-221.302.3
 
 Inkrafttreten
 
@@ -989,26 +1115,37 @@ treten von Artikel 8 RAG in Kraft.
 3 Artikel 21 tritt am 1. September 2009 in Kraft.
 4 Die Ziffern II/7, II/8 und II/9 des Anhangs treten am 1. Januar 2008 in Kraft.
 
-15
+31
+32
+
+16
+
+[AS 1992 1210]
+AS 2007 4791
+
+Revisionsaufsichtsverordnung
 
 221.302.3
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 Anhang
 (Art. 46)
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 15. Juni 199218 über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
+Die Verordnung vom 15. Juni 199233 über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
 II
 Die nachfolgenden Verordnungen werden wie folgt geändert:
-…19
+…34
 
-18
-19
-
-16
+33
+34
 
 [AS 1992 1210]
 Änderungen können unter AS 2007 3989 konsultiert werden.
+
+17
+
+221.302.3
+
+18
+
+Ergänzungs- und Ausführungserlasse zum OR
