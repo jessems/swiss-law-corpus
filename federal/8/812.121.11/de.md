@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Verordnung des EDI vom 30. Mai 2011 über die Verzeichnisse der Betäubungsmittel, psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)"
 short: "BetmVV-EDI"
 lang: "de"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20111201-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Verzeichnisse der Betäubungsmittel,
 psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien
 (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)
-vom 30. Mai 2011 (Stand am 1. Dezember 2011)
+vom 30. Mai 2011 (Stand am 1. Dezember 2012)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 3 Absatz 1 der Verordnung vom 25. Mai 20111
@@ -5926,17 +5926,16 @@ Verbindung durch eine der folgenden Arten modifiziert wird:
 – durch Substitution im Ringsystem mit Alkyl-, Alkoxy-, Halogenalkyloder Halogenid-Substituenten in irgendeinem Ausmass, unabhängig davon, ob diese im Ringsystem durch einen oder mehrere andere univalente
 Substituenten weiter substituiert werden;
 – durch Substitution an der Position 3 mit einem Alkyl-Substituenten;
-– durch Substitution am 2-Amino-Stickstoffatom mit Alkyl- oder
-Dialkylgruppen oder durch Einschluss des 2-Amino-Stickstoffatoms in
-eine zyklische Struktur.
 
 7
+
 8
 
 42
 
-Fassung gemäss Ziff. I der V des EDI vom 21. Nov. 2011, in Kraft seit 1. Dez. 2011
-(AS 2011 5649).
+Fassung gemäss Ziff. I der V des EDI vom 21. Nov. 2011 (AS 2011 5649). Bereinigt
+gemäss Ziff. I der V des EDI vom 20. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6803).
 SR 812.121.1
 
 Betäubungsmittelverzeichnisverordnung
@@ -5945,6 +5944,9 @@ Betäubungsmittelverzeichnisverordnung
 
 Nummer Bezeichnung
 
+– durch Substitution am 2-Amino-Stickstoffatom mit Alkyl- oder
+Dialkylgruppen oder durch Einschluss des 2-Amino-Stickstoffatoms in
+eine zyklische Struktur.
 Naphthylpyrovalerone sind von der Kontrolle nach den Kapiteln 5 und 6 der
 Verordnung über die Betäubungsmittelkontrolle vom 25. Mai 2011 ausgenommen, wenn sie von Unternehmen mit einer Betriebsbewilligung für den
 Umgang mit kontrollierten Substanzen des Verzeichnisses e industriell
@@ -5987,8 +5989,6 @@ Jede Substanz (ausgenommen kontrollierte Substanzen der Verzeichnisse a,
 b, d, f und g), deren Struktur abgeleitet wird von 1-(1-Naphthylmethyl)inden
 durch Substitution an der Position 3 des Indenrings mit Alkyl-, Alkenyl-,
 Cycloalkylmethyl-, Cycloalkylethyl- oder 2-(4-Morpholinyl)ethylSubstituenten, unabhängig von weiteren Substitutionen am Indenring in
-irgendeinem Ausmass oder von weiteren Substitutionen am Naphthylring in
-irgendeinem Ausmass.
 
 43
 
@@ -5998,13 +5998,15 @@ Heilmittel
 
 Nummer Bezeichnung
 
+irgendeinem Ausmass oder von weiteren Substitutionen am Naphthylring in
+irgendeinem Ausmass.
 Naphthylmethylindene sind von der Kontrolle nach den Kapiteln 5 und 6 der
 Verordnung über die Betäubungsmittelkontrolle vom 25. Mai 2011 ausgenommen, wenn sie von Unternehmen mit einer Betriebsbewilligung für den
 Umgang mit kontrollierten Substanzen des Verzeichnisses e industriell
 eingesetzt werden. Für Substanzmengen bis zu 100 g benötigen diese Unternehmen keine Ein- oder Ausfuhrbewilligung.
 6
 
-Phenyacetylindole
+Phenylacetylindole
 Jede Substanz (ausgenommen kontrollierte Substanzen der Verzeichnisse a,
 b, d, f und g), deren Struktur abgeleitet wird von 3-Phenylacetylindol durch
 Substitution am Stickstoffatom des Indolrings mit Alkyl-, Alkenyl-, Cycloalkylmethyl-, Cycloalkylethyl- oder 2-(4-Morpholinyl)ethyl-Substituenten,
@@ -6039,12 +6041,6 @@ eingesetzt werden. Für Substanzmengen bis zu 100 g benötigen diese Unternehmen
 2,5-Dimethoxy-4-methylphenethylamin
 2-(2,5-Dimethoxy-4-methylphenyl)ethanamin
 
-10
-
-2C-P
-2,5-Dimethoxy-4-propylphenethylamin
-2-(2,5-Dimethoxy-4-propylphenyl)ethanamin
-
 44
 
 Betäubungsmittelverzeichnisverordnung
@@ -6052,6 +6048,12 @@ Betäubungsmittelverzeichnisverordnung
 812.121.11
 
 Nummer Bezeichnung
+
+10
+
+2C-P
+2,5-Dimethoxy-4-propylphenethylamin
+2-(2,5-Dimethoxy-4-propylphenyl)ethanamin
 
 11
 
@@ -6123,17 +6125,17 @@ Buphedron
 3-Fluormethcathinon
 1-(3-Fluorphenyl)-2-(methylamino)propan-1-on
 
-23
-
-4-FMC
-4-Fluormethcathinon (Flephedron)
-1-(4-Fluorphenyl)-2-(methylamino)propan-1-on
-
 45
 
 812.121.11
 
 Nummer Bezeichnung
+
+23
+
+4-FMC
+4-Fluormethcathinon (Flephedron)
+1-(4-Fluorphenyl)-2-(methylamino)propan-1-on
 
 24
 
@@ -6206,16 +6208,6 @@ JWH-015
 JWH-051
 6,6-Dimethyl-3-(2-methyloctan-2-yl)-6a,7,10,10atetrahydrobenzo[c]chromen-9-yl)methanol
 
-37
-
-JWH-081
-4-Methoxynaphthalen- 1-yl- (1-pentylindol- 3-yl)methanon
-
-38
-
-JWH-122
-3-[(4-Methylnaphthalen-1-yl)carbonyl]-1-pentyl-1H-indol
-
 46
 
 Heilmittel
@@ -6225,6 +6217,16 @@ Betäubungsmittelverzeichnisverordnung
 812.121.11
 
 Nummer Bezeichnung
+
+37
+
+JWH-081
+4-Methoxynaphthalen- 1-yl- (1-pentylindol- 3-yl)methanon
+
+38
+
+JWH-122
+3-[(4-Methylnaphthalen-1-yl)carbonyl]-1-pentyl-1H-indol
 
 39
 
@@ -6295,6 +6297,14 @@ MDAI
 5-(2-Aminopropyl)benzofuran
 5-APB
 
+47
+
+812.121.11
+
+Heilmittel
+
+Nummer Bezeichnung
+
 52
 
 6-(2-Aminopropyl)benzofuran
@@ -6305,12 +6315,6 @@ MDAI
 p-FPP
 Parafluorphenylpiperazin
 1-(4-Fluorphenyl)piperazin
-
-47
-
-812.121.11
-
-Nummer Bezeichnung
 
 54
 
@@ -6344,17 +6348,300 @@ Diphenyl(pyrrolidin-2-yl)methanol
 
 59
 
-6,7-Methylenedioxy-aminotetralin
+6,7-Methylendioxy-aminotetralin
 MDAT
-5,6,7,8-Tetrahydrobenzo[f][1,3]benzodioxol-7-amin
+5,6,7,8-Tetrahydrobenzo[f][1,3]benzodioxol-6-amin
+
+60
+
+2C-C
+4-Chlor-2,5-dimethoxyphenethylamin
+1-(4-Chlor-2,5-dimethoxyphenyl)-2-aminoethan
+
+61
+
+4-Chlor-2,5-dimethoxy-N-(2-methoxybenzyl)phenethylamin
+25C-NBOMe
+2-(4-Chlor-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamin
+
+62
+
+4-Iod-2,5-dimethoxy-N-(2-methoxybenzyl)phenethylamin
+25I-NBOMe
+2-(4-Iod-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamin
+
+63
+
+AM-1220
+[1-[(1-Methylpiperidin-2-yl)methyl]-1H-indol-3-yl]-(naphthalen-1-yl)
+methanon
+(1-[(1-Methyl-2-piperidinyl)methyl]-1H-indol-3-yl)-1-naphthylmethanon
+
+64
+
+AM-1248
+1-[(N-Methylpiperidin-2-yl)methyl]-3-(adamant-1-oyl)indol
 
 48
+
+Betäubungsmittelverzeichnisverordnung
+
+812.121.11
+
+Nummer Bezeichnung
+
+65
+
+AM-2232
+1-(4-Cyanobutyl)-3-(1-naphthoyl)indol
+
+66
+
+AM-2233
+1-[(N-methylpiperidin-2-yl)methyl]-3-(2-iodbenzoyl)indol
+
+67
+
+AB001
+1-Pentyl-3-(1-adamantoyl)indol
+
+68
+
+MAM-2201
+[1-(5-Fluorpentyl)-1H-indol-3-yl](4-methyl-1-naphthyl)methanon
+
+69
+
+A-796,260
+1-(2-Morpholin-4-ylethyl)-1H-indol-3-yl]-(2,2,3,3tetramethylcyclopropyl)methanon
+
+70
+
+A-836,339
+N-[3-(2-methoxyethyl)-4,5-dimethyl-1,3-thiazol-2-ylidene]-2,2,3,3tetramethylcyclopropane-1-carboxamid
+
+71
+
+AKB-48
+N-(Adamant-1-yl)-1-pentyl-1H-indazol-3-carboxamid
+
+72
+
+CB-13
+1-Naphthyl[4-(pentyloxy)-1-naphthalenyl]methanon
+
+73
+
+UR-144
+(1-Pentyl-1H-indol-3-yl)(2,2,3,3-tetramethylcyclopropyl)methanon
+
+74
+
+STS-135
+1-(5-Fluorpentyl)-N-tricyclo[3.3.1.13,7]dec-1-yl-1H-indol-3-carboxamid
+
+75
+
+XLR-11
+(1-(5-Fluorpentyl)-1H-indol-3-yl)(2,2,3,3-tetramethylcyclopropyl)
+methanon
+
+76
+
+URB-597
+[3-(3-Carbamoylphenyl)phenyl] N-cyclohexylcarbamat
+
+77
+
+URB-754
+6-Methyl-2-[(4-methylphenyl)amino]-1-benzoxazin-4-on
+
+78
+
+4-Acetoxy-N,N-diallyltryptamin
+4-AcO-DALT
+3-[2-(Diprop-2-en-1-ylamino)ethyl]-1H-indol-4-yl acetat
+
+79
+
+4-Acetoxy-N,N-diethyltryptamin
+4-AcO-DET
+3-(2-Diethylaminoethyl)-1H-indol-4-yl acetat
+
+49
+
+812.121.11
+
+Nummer Bezeichnung
+
+80
+
+4-Acetoxy-N,N-diisopropyltryptamin
+4-AcO-DIPT
+3-[2-[bis(1-Methylethyl)amino]ethyl]-1H-Indol-4-ol acetat
+
+81
+
+4-Acetoxy-N,N-dipropyltryptamin
+4-AcO-DPT
+
+82
+
+4-Hydroxy-N-methyl-N-ethyltryptamin
+4-HO-MET
+3-(2-(Ethyl(methyl)amino)ethyl)-1H-indol-4-ol
+
+83
+
+4-Hydroxy-N-methyl-N-isopropyltryptamin
+4-HO-MIPT
+3-(2-[Isopropyl(methyl)amino]ethyl)-1H-indol-4-ol
+
+84
+
+4-Methoxy-N-methyl-N-isopropyltryptamin
+4-MeO-MiPT
+N-[2-(4-Methoxy-1H-indol-3-yl)ethyl]-N-methylpropan-2-amin
+
+85
+
+5-Methoxy-N-methyl-N-isopropyltryptamin
+5-MeO-MiPT
+N-[2-(5-Methoxy-1H-indol-3-yl)ethyl]-N-methylpropan-2-amin
+
+86
+
+5-Methoxy-N,N-diisopropyltryptamin
+5-MeO-DiPT
+3-[2-(Diisopropylamino)ethyl]-5-methoxyindol
+
+87
+
+5-Methoxy-N,N-dimethyltryptamin
+5-MeO-DMT
+5-Methoxy-N,N-dimethyl-1H-indol-3-ethanamin
+
+88
+
+5-Methoxy-N,N-diallyltryptamin
+5-MeO-DALT
+5-Methoxy-N,N-di-2-propen-1-yl-1H-indol-3-ethanamin
+
+89
+
+Camfetamin
+N-Methyl-3-phenyl-3-norbornan-2-amin
+
+90
+
+Ethylphenidat
+EP
+(RS)-Ethyl 2-phenyl-2-piperidin-2-ylacetat
+
+91
+
+4-Fluortropacocain
+pFBT
+(8-Methyl-8-azabicyclo[3.2.1]octan-3-yl)-4-fluorbenzoat
+
+92
+
+3-Fluortropacocain
+mFBT
+(8-Methyl-8-azabicyclo[3.2.1]octan-3-yl)-3-fluorbenzoat
+
+50
 
 Heilmittel
 
 Betäubungsmittelverzeichnisverordnung
 
 812.121.11
+
+Nummer Bezeichnung
+
+93
+
+2-Fluortropacocain
+oFBT
+(8-Methyl-8-azabicyclo[3.2.1]octan-3-yl)-2-fluorbenzoat
+
+94
+
+m-Methoxyethylamphetamin
+N-Ethyl-1-(3-methoxyphenyl)propan-2-amin
+
+95
+
+o-Methoxyethylamphetamin
+N-Ethyl-1-(2-methoxyphenyl)propan-2-amin
+
+96
+
+4-Methylamphetamin
+4-MA
+1-(4-Methylphenyl)propan-2-amin
+
+97
+
+3-Methylamphetamin
+3-MA
+1-(3-Methylphenyl)propan-2-amin
+
+98
+
+Methylbenzylpiperazin
+MBZP
+1-Benzyl-4-methylpiperazin
+
+99
+
+5-(2-Aminopropyl)-2,3-dihydrobenzofuran
+5-APDB
+1-(2,3-Dihydro-1-benzofuran-5-yl)propan-2-amin
+
+100
+
+6-(2-Aminopropyl)-2,3-dihydrobenzofuran
+6-APDB
+1-(2,3-Dihydro-1-benzofuran-6-yl)propan-2-amin
+
+101
+
+JWH 018 adamantyl carboxamide
+APICA
+1-Pentyl-N-tricyclo[3.3.1.13,7]dec-1-yl-1H-indole-3-carboxamid
+
+102
+
+4-Chlorophenylisobutylamin
+4-CAB
+1-(4-Chlorphenyl)butan-2-amin
+
+103
+
+4-Methoxyphencyclidin
+4-MeO-PCP
+1-[1-(4-Methoxyphenyl)cyclohexyl]-piperidin
+
+104
+
+3-Methoxyphencyclidin
+3-MeO-PCP
+1-[1-(3-Methoxyphenyl)cyclohexyl]-piperidin
+
+105
+
+Indanylaminopropan
+IAP
+1-(2,3-Dihydro-1H-inden-5-yl)propan-2-amin
+
+51
+
+812.121.11
+
+Heilmittel
+
 Anhang 7
 (Art. 2 Abs. 3)
 
@@ -6377,11 +6664,11 @@ Pseudoephedrin
 Safrol
 Sassafrasöl
 
-49
+52
 
 812.121.11
 
-Heilmittel
+Betäubungsmittelverzeichnisverordnung
 
 Anhang 8
 (Art. 2 Abs. 4)
@@ -6429,8 +6716,6 @@ Indien
 
 9
 
-50
-
 Jordanien
 Kanada
 Kasachstan
@@ -6463,3 +6748,11 @@ Vereinigte Arabische Emirate
 Länder, die vom Internationalen Kontrollorgan (International Narcotics Control Board)
 der Organisation der Vereinten Nationen für Betäubungsmittel oder von der Europäischen
 Union als solche bezeichnet werden.
+
+53
+
+812.121.11
+
+54
+
+Heilmittel

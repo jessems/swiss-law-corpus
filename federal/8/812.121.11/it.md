@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordinanza del DFI del 30 maggio 2011 sugli elenchi degli stupefacenti, delle sostanze psicotrope, dei precursori e dei coadiuvanti chimici (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)"
 short: "OEStup-DFI"
 lang: "it"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20111201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20111201-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 sugli elenchi degli stupefacenti, delle sostanze psicotrope,
 dei precursori e dei coadiuvanti chimici
 (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)
-del 30 maggio 2011 (Stato 1° dicembre 2011)
+del 30 maggio 2011 (Stato 1° dicembre 2012)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 3 capoverso 1 dell’ordinanza del 25 maggio 20111 sul controllo degli
@@ -83,7 +83,6 @@ RS 812.121
 1
 
 812.121.11
-
 Art. 2
 
 Sostanze terapeutiche
@@ -138,6 +137,9 @@ Coadiuvanti chimici
 1 I coadiuvanti chimici menzionati nell’elenco g dell’allegato 8 sottostanno al con-
 
 trollo a dipendenza del Paese bersaglio e del quantitativo totale delle esportazioni.
+2 Per ogni sostanza sono indicati il quantitativo totale delle esportazioni per anno
+
+civile e Paese bersaglio, nonché i Paesi bersaglio per i quali l’esportazione dev’essere autorizzata dall’Istituto. Il controllo del quantitativo annuale spetta all’esportatore.
 
 3
 4
@@ -148,14 +150,11 @@ RS 916.151.6
 Catalogo comune delle varietà delle specie di piante agricole, ventinovesima edizione
 integrale, nella versione GU C 337 A del 14.12.2010, pag. 1.
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
+
+Art. 7
 
 812.121.11
-
-2 Per ogni sostanza sono indicati il quantitativo totale delle esportazioni per anno
-
-civile e Paese bersaglio, nonché i Paesi bersaglio per i quali l’esportazione dev’essere autorizzata dall’Istituto. Il controllo del quantitativo annuale spetta all’esportatore.
-Art. 7
 
 Aggiornamento degli elenchi
 
@@ -327,7 +326,7 @@ d
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -666,7 +665,7 @@ b
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -956,7 +955,7 @@ a
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -1243,7 +1242,7 @@ d
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -1572,7 +1571,7 @@ c
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -1951,7 +1950,7 @@ a
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -2315,7 +2314,7 @@ Elenco
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -2639,7 +2638,7 @@ a
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -2983,7 +2982,7 @@ b
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Allegato 2
 (art. 2 cpv. 1)
@@ -3326,7 +3325,7 @@ a
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -3716,7 +3715,7 @@ a
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -4060,7 +4059,7 @@ a
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Allegato 3
 (art. 2 cpv. 1)
@@ -4448,7 +4447,7 @@ Elenco
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -4628,7 +4627,7 @@ RS 812.212.21
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -4794,7 +4793,7 @@ Elenco
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -5113,7 +5112,7 @@ Elenco
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -5459,7 +5458,7 @@ Elenco
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -5815,7 +5814,7 @@ Elenco
 
 812.121.11
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -5892,11 +5891,11 @@ più sostituenti univalenti di altro tipo;
 
 40
 
-Nuovo testo giusta il n. I dell'O del DFI del 21 nov. 2011, in vigore dal 1° dic. 2011
-(RU 2011 5649).
+Nuovo testo giusta il n. I dell’O del DFI del 21 nov. 2011 (RU 2011 5649). Aggiornato
+dal n. I dell’O del DFI del 20 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6803).
 RS 812.121.1
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Numero
 
@@ -6012,7 +6011,7 @@ fino a 100 g.
 
 42
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Numero
 
@@ -6187,7 +6186,7 @@ JWH-200
 
 44
 
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 Numero
 
@@ -6275,6 +6274,8 @@ Metafluorfenilpiperazina
 
 812.121.11
 
+Sostanze terapeutiche
+
 Numero
 
 Designazione
@@ -6305,17 +6306,304 @@ Difenil(pirrolidin-2-il)metanolo
 
 59
 
-6,7-Metilenediossi-aminotetralina
+6,7-Metilendiossi-aminotetralina
 MDAT
-5,6,7,8-Tetraidrobenzo[f][1,3]benzodiossol-7-amina
+5,6,7,8-Tetraidrobenzo[f][1,3]benzodiossol-6-amina
+
+60
+
+2C-C
+4-Cloro-2,5-dimetossifenetilamina
+1-(4-Cloro-2,5-dimetossifenil)-2-aminoetano
+
+61
+
+4-Cloro-2,5-dimetossi-N-(2-metossibenzil)fenetilamina
+25C-NBOMe
+2-(4-Cloro-2,5-dimetossifenil)-N-(2-metossibenzil)etanamina
+
+62
+
+4-Iod-2,5-dimetossi-N-(2-metossibenzil)fenetilamina
+25I-NBOMe
+2-(4-Iod-2,5-dimetossifenil)-N-[(2-metossibenzil)etanamina
+
+63
+
+AM-1220
+[1-[(1-Metilpiperidin-2-il)metil]-1H-indol-3-il]-(naftalen-1-il)metanone
+(1-[(1-Metil-2-piperidinil)metil]-1H-indol-3-il)-1-naftilmetanone
+
+64
+
+AM-1248
+1-[(N-Metilpiperidin-2-il)metil]-3-(adamant-1-oil)indolo
+
+65
+
+AM-2232
+1-(4-Cianobutil)-3-(1-naftoil)indolo
+
+66
+
+AM-2233
+1-[(N-metilpiperidin-2-il)metil]-3-(2-iodbenzoil)indolo
+
+67
+
+AB001
+1-Pentil-3-(1-adamantoil)indolo
+
+68
+
+MAM-2201
+[1-(5-Fluoropentil)-1H-indol-3-il](4-metil-1-naftil)metanone
 
 46
 
-Sostanze terapeutiche
-
-Ordinanza del DFI sugli elenchi degli stupefacenti
+O del DFI sugli elenchi degli stupefacenti
 
 812.121.11
+
+Numero
+
+Designazione
+
+69
+
+A-796,260
+1-(2-Morfolin-4-iletil)-1H-indol-3-il]-(2,2,3,3tetrametilciclopropil)metanone
+
+70
+
+A-836,339
+N-[3-(2-metossietil)-4,5-dimetil-1,3-tiazol-2-ilidene]-2,2,3,3tetrametilciclopropan-1-carbossamide
+
+71
+
+AKB-48
+N-(Adamant-1-il)-1-pentil-1H-indazol-3-carbossamide
+
+72
+
+CB-13
+1-Naftil[4-(pentiloxy)-1-naftalenil]metanone
+
+73
+
+UR-144
+(1-Pentil-1H-indol-3-il)(2,2,3,3-tetrametilciclopropil)metanone
+
+74
+
+STS-135
+1-(5-Fluoropentil)-N-triciclo[3.3.1.13,7]dec-1-il-1H-indol-3-carbossamide
+
+75
+
+XLR-11
+(1-(5-Fluoropentil)-1H-indol-3-il)(2,2,3,3-tetrametilciclopropil)
+metanone
+
+76
+
+URB-597
+[3-(3-Carbamoilfenil)fenil] N-cicloesilcarbamato
+
+77
+
+URB-754
+6-Metil-2-[(4-metilfenil)amino]-1-benzossazin-4-one
+
+78
+
+4-Acetossi-N,N-dialliltriptamina
+4-AcO-DALT
+3-[2-(Diprop-2-en-1-ilamino)etil]-1H-indol-4-il acetato
+
+79
+
+4-Acetossi-N,N-dietiltriptamina
+4-AcO-DET
+3-(2-Dietilaminoetil)-1H-indol-4-il acetato
+
+80
+
+4-Acetossi-N,N-diisopropiltriptamina
+4-AcO-DIPT
+3-[2-[bis(1-Metiletil)amino]etil]-1H-indol-4-ol acetato
+
+81
+
+4-Acetossi-N,N-dipropiltriptamina
+4-AcO-DPT
+
+82
+
+4-Idrossi-N-metil-N-etiltriptamina
+4-HO-MET
+3-(2-(Etil(metil)amino)etil)-1H-indol-4-olo
+
+83
+
+4-Idrossi-N-metil-N-isopropiltriptamina
+4-HO-MIPT
+47
+
+812.121.11
+
+Numero
+
+Sostanze terapeutiche
+
+Designazione
+
+3-(2-[Isopropil(metil)amino]etil)-1H-indol-4-olo
+84
+
+4-Metossi-N-metil-N-isopropiltriptamina
+4-MeO-MiPT
+N-[2-(4-Metossi-1H-indol-3-il)etil]-N-metilpropan-2-amina
+
+85
+
+5-Metossi-N-metil-N-isopropiltriptamina
+5-MeO-MiPT
+N-[2-(5-Metossi-1H-indol-3-il)etil]-N-metilpropan-2-amina
+
+86
+
+5-Metossi-N,N-diisopropiltriptamina
+5-MeO-DiPT
+3-[2-(Diisopropilamino)etil]-5-metossiindolo
+
+87
+
+5-Metossi-N,N-dimetiltriptamina
+5-MeO-DMT
+5-Metossi-N,N-dimetil-1H-indol-3-etanamina
+
+88
+
+5-Metossi-N,N-dialliltriptamina
+5-MeO-DALT
+5-Metossi-N,N-di-2-propen-1-il-1H-indol-3-etanamina
+
+89
+
+Canfetamina
+N-Metil-3-fenil-3-norbornan-2-amina
+
+90
+
+Etilfenidato
+EP
+(RS)-Etil-2-fenil-2-piperidin-2-ilacetato
+
+91
+
+4-Fluorotropacocaina
+pFBT
+(8-Metil-8-azabiciclo[3.2.1]ottan-3-il)-4-fluorobenzoato
+
+92
+
+3-Fluorotropacocaina
+mFBT
+(8-Metil-8-azabiciclo[3.2.1]ottan-3-il)-3-fluorobenzoato
+
+93
+
+2-Fluorotropacocaina
+oFBT
+(8-Metil-8-azabiciclo[3.2.1]ottan-3-il)-2-fluorobenzoato
+
+94
+
+m-Metossietilanfetamina
+N-Etil-1-(3-metossifenil)propan-2-amina
+
+95
+
+o-Metossietilanfetamina
+N-Etil-1-(2-metossifenil)propan-2-amina
+
+96
+
+4-Metilanfetamina
+4-MA
+1-(4-Metilfenil)propan-2-amina
+
+48
+
+O del DFI sugli elenchi degli stupefacenti
+
+Numero
+
+Designazione
+
+97
+
+3-Metilanfetamina
+3-MA
+1-(3-Metilfenil)propan-2-amina
+
+98
+
+Metilbenzilpiperazina
+MBZP
+1-Benzil-4-metilpiperazina
+
+99
+
+5-(2-Aminopropil)-2,3-diidrobenzofurano
+5-APDB
+1-(2,3-Diidro-1-benzofuran-5-il)propan-2-amina
+
+100
+
+6-(2-Aminopropil)-2,3-diidrobenzofurano
+6-APDB
+1-(2,3-Diidro-1-benzofuran-6-il)propan-2-amina
+
+101
+
+JWH 018 adamantil carbossamide
+APICA
+1-Pentil-N-triciclo[3.3.1.13,7]dec-1-il-1H-indol-3-carbossamide
+
+102
+
+4-Clorofenilisobutilamina
+4-CAB
+1-(4-Clorofenil)butan-2-amina
+
+103
+
+4-Metossifenciclidina
+4-MeO-PCP
+1-[1-(4-Metossifenil)cicloesil]-piperidina
+
+104
+
+3-Metossifenciclidina
+3-MeO-PCP
+1-[1-(3-Metossifenil)cicloesil]-piperidina
+
+105
+
+Indanilaminopropano
+IAP
+1-(2,3-Diidro-1H-inden-5-il)propan-2-amina
+
+812.121.11
+
+49
+
+812.121.11
+
+Sostanze terapeutiche
+
 Allegato 7
 (art. 2 cpv. 3)
 
@@ -6338,11 +6626,11 @@ piperonale
 pseudoefedrina
 safrolo
 
-47
+50
 
 812.121.11
 
-Sostanze terapeutiche
+O del DFI sugli elenchi degli stupefacenti
 
 Allegato 8
 (art. 2. cpv. 4)
@@ -6390,8 +6678,6 @@ Etiopia
 
 9
 
-48
-
 Filippine
 Giordania
 Guatemala
@@ -6423,3 +6709,11 @@ Venezuela
 
 Paesi designati come tali dall’Organo internazionale di controllo degli stupefacenti
 (International Narcotics Control Board) dell’ONU oppure dall’Unione europea.
+
+51
+
+812.121.11
+
+52
+
+Sostanze terapeutiche
