@@ -1,231 +1,316 @@
 ---
 jurisdiction: "GR"
 number: "710.600"
-title: "Reglement für die Ausrichtung von Beiträgen aus dem Landeslotteriefonds"
+title: "Reglement für die Ausrichtung von Beiträgen aus der Spezialfinanzierung Landeslotterie"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/43499/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/43511/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8120"
 format: "pdf"
 ---
 
 710.600
 
-Reglement für die Ausrichtung von Beiträgen aus
-dem Landeslotteriefonds (LandeslotteriefondsReglement, LFR)
-Gestützt auf die Interkantonale Vereinbarung betreffend die gemeinsame
-Durchführung von Lotterien vom 26. Mai 1937/18. Januar 1944/4. September 1976 sowie Art. 34bis des Gesetzes über den Finanzhaushalt des
-Kantons Graubünden vom 20. März 1988 1)
-Von der Regierung erlassen am 17. März 1998
+Reglement für die Ausrichtung von Beiträgen aus der
+Spezialfinanzierung Landeslotterie * (LandeslotterieReglement; LLR)
+Vom 17. März 1998 (Stand 1. Dezember 2012)
 
-I.
+Gestützt auf die Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26. Mai 1937/18. Januar 1944/4. September 1976 sowie
+Art. 34bis des Gesetzes über den Finanzhaushalt des Kantons Graubünden vom
+20. März 19881)
+von der Regierung erlassen am 17. März 1998
 
-Allgemeine Bestimmungen
-
-Art. 1
+1. Allgemeine Bestimmungen
+Art. 1 *
+Mittel
 1
-Der Anteil des Kantons Graubünden am Reinertrag der Landeslotterie Fondsmittel
-bildet zusammen mit den Zinsen auf dem Fondsvermögen und den übrigen Erträgen den Landeslotteriefonds. Dieser Fonds wird als Spezialfinanzierung im Sinne des Finanzhaushaltsgesetzes 2) geführt.
-2 3)
-Das Fondsvermögen wird zu dem vom Departement für Finanzen und
-Gemeinden festgelegten Ansatz verzinst.
-Art. 2
-1
-Mittel aus dem Landeslotteriefonds dürfen ausschliesslich für gemein- Mittelverwendung
-nützige und wohltätige Zwecke verwendet werden.
+Der Anteil des Kantons Graubünden am Reinertrag der Landeslotterie bildet zusammen mit den Zinsen auf dem Vermögen und den übrigen Erträgen der Spezialfinanzierung Landeslotterie. Sie wird als Spezialfinanzierung im Sinne des Finanzhaushaltsgesetzes geführt.
 2
-Der Einsatz von Fondsmitteln zur Erfüllung öffentlich-rechtlicher Verpflichtungen ist ausgeschlossen.
+Das Vermögen wird zu dem vom Departement für Finanzen und Gemeinden festgelegten Ansatz verzinst.
+Art. 2
+Mittelverwendung
+1
+Mittel aus der Spezialfinanzierung Landeslotterie dürfen ausschliesslich für
+gemeinnützige und wohltätige Zwecke verwendet werden. *
+2
+Der Einsatz von Mitteln zur Erfüllung öffentlich-rechtlicher Verpflichtungen ist
+ausgeschlossen. *
 3
-Mindestens je zwei Fünftel des jährlichen Anteiles vom Reinertrag stehen für die Förderung der Kultur sowie für den Natur- und Heimatschutz
-zur Verfügung.
+Mindestens je zwei Fünftel des jährlichen Anteiles vom Reinertrag stehen für die
+Förderung der Kultur sowie für den Natur- und Heimatschutz zur Verfügung.
 
-1) Nunmehr Art. 15 des Gesetzes über den Finanzhaushalt und die Finanzaufsicht
+1)
 
-des Kantons Graubünden vom 30. August 2007; BR 710.100
-2) BR 710.100
-3) Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4299; am 1. Januar 2007 in
+Nunmehr Art. 15 des Gesetzes über den Finanzhaushalt und die Finanzaufsicht des Kantons
+Graubünden vom 30. August 2007; BR 710.100
 
-Kraft getreten
-1.01.2009
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 710.600
-
-Aufsicht,
-Voranschlag,
-Auszahlung
-
-Beitragsgewährung
-
-Einmalige
-Beiträge
-
-Auflagen,
-Bedingungen,
-Befristungen
-
-Verweigerung,
-Rückerstattung
-
-2
-
-Landeslotteriefonds-Reglement
-
-Art. 3
+Art. 3 *
+Aufsicht, Budget, Auszahlung
 1
-Der Landeslotteriefonds steht unter der Aufsicht des Erziehungs-, Kultur- und Umweltschutzdepartementes (Departement) und der Oberaufsicht
-der Regierung.
+Die Spezialfinanzierung Landeslotterie steht unter der Aufsicht des Erziehungs-,
+Kultur- und Umweltschutzdepartementes (Departement) und der Oberaufsicht der
+Regierung.
 2
-Das Departement ist zuständig für die Budgetierung und Überwachung
-des Fondsbestandes sowie die Auszahlung der Beiträge.
+Das Departement ist zuständig für die Budgetierung und Überwachung des Vermögensbestandes sowie die Auszahlung der Beiträge.
 Art. 4
+Beitragsgewährung
 1
-Auf die Gewährung von Beiträgen aus dem Landeslotteriefonds besteht
-kein Rechtsanspruch.
+Auf die Gewährung von Beiträgen aus der Spezialfinanzierung Landeslotterie besteht kein Rechtsanspruch. *
 2
-Die Beiträge bemessen sich in der Regel nach den finanziellen Möglichkeiten der Gesuchstellenden und können von Leistungen der Gemeinden,
-anderen öffentlich-rechtlichen Körperschaften und Institutionen sowie angemessenen Eigenleistungen abhängig gemacht werden.
+Die Beiträge bemessen sich in der Regel nach den finanziellen Möglichkeiten der
+Gesuchstellenden und können von Leistungen der Gemeinden, anderen öffentlichrechtlichen Körperschaften und Institutionen sowie angemessenen Eigenleistungen
+abhängig gemacht werden.
 Art. 5
+Einmalige Beiträge
 1
 Die Ausrichtung jährlich wiederkehrender Beiträge ist ausgeschlossen.
 2
-Projekte, welche sich über mehrere Jahre erstrecken, gelten als einmalig,
-wenn sie eine einheitliche Thematik und eine klare Befristung beinhalten.
-Der Gesamtbeitrag wird im voraus festgelegt.
+Projekte, welche sich über mehrere Jahre erstrecken, gelten als einmalig, wenn sie
+eine einheitliche Thematik und eine klare Befristung beinhalten. Der Gesamtbeitrag
+wird im Voraus festgelegt.
 Art. 6
+Auflagen, Bedingungen, Befristungen
 1
-Beiträge können an Bedingungen geknüpft und von der Einhaltung von
-Auflagen und Fristen abhängig gemacht werden.
+Beiträge können an Bedingungen geknüpft und von der Einhaltung von Auflagen
+und Fristen abhängig gemacht werden.
 2
-Beim Fehlen einer ausdrücklichen Befristung gilt eine Zusicherung längstens für drei Jahre.
+Beim Fehlen einer ausdrücklichen Befristung gilt eine Zusicherung längstens für
+drei Jahre.
 Art. 7
+Verweigerung, Rückerstattung
+1
 Beiträge werden verweigert oder sind zurückzuerstatten, wenn:
-a. das Gesuch nicht den Verwendungsgrundsätzen des Landeslotteriefonds entspricht;
-b. der Beitrag durch unwahre oder irreführende Angaben im Gesuch erwirkt wurde;
-c. Gesuchstellende Bedingungen und Auflagen nicht erfüllen;
-d. der Beitrag nicht für Tätigkeiten im Rahmen des gestellten Gesuches
-verwendet wurde.
+a) * das Gesuch nicht den Verwendungsgrundsätzen der Spezialfinanzierung
+Landeslotterie entspricht;
+b)
+der Beitrag durch unwahre oder irreführende Angaben im Gesuch erwirkt
+wurde;
+c)
+Gesuchstellende Bedingungen und Auflagen nicht erfüllen;
+d)
+der Beitrag nicht für Tätigkeiten im Rahmen des gestellten Gesuches verwendet wurde.
 
-1.01.2009
-
-Landeslotteriefonds-Reglement
-
-II.
+2
 
 710.600
-
-Gesuche
-
+2. Gesuche
 Art. 8
+Grundsätze
 1
-Beitragsgesuche sind vor Inangriffnahme allfälliger Projekte und Mass- Grundsätze
-nahmen mit den erforderlichen Unterlagen bei der Regierung oder dem
-jeweils zuständigen Departement schriftlich einzureichen.
+Beitragsgesuche sind vor Inangriffnahme allfälliger Projekte und Massnahmen mit
+den erforderlichen Unterlagen bei der Regierung oder dem jeweils zuständigen Departement schriftlich einzureichen.
 2
 Bei öffentlichen Ausschreibungen können Termine für die Gesuchseinreichung gesetzt werden.
 3
 Auf verspätet eingereichte Gesuche wird nicht eingetreten.
 Art. 9
+Gesuchsunterlagen
 1
-GesuchsGesuche um Beiträge müssen insbesondere enthalten:
-unterlagen
-a. Angaben über Gesuchstellende;
-b. eine genaue Beschreibung des Vorhabens;
-c. einen detaillierten Kostenvoranschlag sowie einen Finanzierungsplan
-mit Angaben über sämtliche Beiträge Dritter, die zu erwarten oder
-bereits zugesichert sind.
+Gesuche um Beiträge müssen insbesondere enthalten:
+a)
+Angaben über Gesuchstellende;
+b)
+eine genaue Beschreibung des Vorhabens;
+c)
+einen detaillierten Kostenvoranschlag sowie einen Finanzierungsplan mit Angaben über sämtliche Beiträge Dritter, die zu erwarten oder bereits zugesichert
+sind.
 2
-Reichen die Unterlagen zur Beurteilung eines Gesuches nicht aus, so
-können zusätzliche Angaben oder Dokumente verlangt werden.
+Reichen die Unterlagen zur Beurteilung eines Gesuches nicht aus, so können zusätzliche Angaben oder Dokumente verlangt werden.
 
-III.
-
-Verfahren
-
+3. Verfahren
 Art. 10
-Für die Ausrichtung von Beiträgen an Massnahmen des Natur- und Hei- Natur- und
-matschutzes gelten die besonderen Bestimmungen gemäss Artikel 9 und Heimatschutz
-10 des Gesetzes über die Förderung des Natur- und Heimatschutzes im
-Kanton Graubünden 1) sowie Artikel 2ff. des Reglements für die Ausrichtung von Beiträgen an Massnahmen des Natur- und Heimatschutzes vom
-19. Februar 1991 2).
-Art. 11
-Das Departementssekretariat prüft die Vollständigkeit der Gesuchsun- Prüfung des
-terlagen sowie die Übereinstimmung des Gesuchs mit den Verwendungs- Gesuchs
-grundsätzen des Landeslotteriefonds.
-2
-Es kann ein Gesuch zurückweisen, wenn es unvollständig ist oder offensichtlich nicht den Verwendungsgrundsätzen des Fonds entspricht. Auf
-Verlangen der Gesuchstellenden entscheidet der Departementsvorsteher
-über die Rückweisung eines Gesuches.
+Natur- und Heimatschutz
 1
+Für die Ausrichtung von Beiträgen an Massnahmen des Natur- und Heimatschutzes
+gelten die besonderen Bestimmungen gemäss Artikel 9 und 10 des Gesetzes über die
+Förderung des Natur- und Heimatschutzes im Kanton Graubünden 1) sowie Artikel 2ff. des Reglements für die Ausrichtung von Beiträgen an Massnahmen des Natur- und Heimatschutzes vom 19. Februar 19912).
+Art. 11 *
+Prüfung des Gesuchs
+1
+Das Departementssekretariat prüft die Vollständigkeit der Gesuchsunterlagen sowie
+die Übereinstimmung des Gesuchs mit den Verwendungsgrundsätzen der Spezialfinanzierung Landeslotterie.
+2
+Es kann ein Gesuch zurückweisen, wenn es unvollständig ist oder offensichtlich
+nicht den Verwendungsgrundsätzen der Spezialfinanzierung entspricht. Auf Verlangen der Gesuchstellenden entscheidet das Departement über die Rückweisung eines
+Gesuches.
 
-1) BR 496.000
-2) BR 496.200
+1)
+2)
 
-1.01.2009
+BR 496.000
+BR 496.200
 
 3
 
 710.600
-
-Landeslotteriefonds-Reglement
-
-Art.
-
-12
-
-1 1)
-Beiträge an das kulturelle und wissenschaftliche Schaffen bis 50 000
+Art. 12
 
 Entscheid
-1. Kulturelles und
-Franken gewährt das Departement.
-wissenschaftli2 2)
-ches Schaffen
-Die Gewährung darüber hinausgehender
-
-Beiträge fällt in die Zu-
-
-ständigkeit der Regierung.
-
-2. Übrige
-Beiträge
-
-Auszahlung des
-Beitrages
-
-Art. 13
+1. Kulturelles und wissenschaftliches Schaffen
 1
-Über die Verwendung der übrigen Mittel aus dem Landeslotteriefonds
-entscheidet die Regierung auf Antrag des Departementes.
-2 3)
-Das Departement kann im Einzelfall Beiträge bis 10 000.– Franken
-gewähren.
+Beiträge an das kulturelle und wissenschaftliche Schaffen bis 50 000 Franken
+gewährt das Departement. *
+2
+Die Gewährung darüber hinausgehender Beiträge fällt in die Zuständigkeit der Regierung. *
+Art. 13
+2. Übrige Beiträge
+1
+Über die Verwendung der übrigen Mittel aus der Spezialfinanzierung Landeslotterie entscheidet die Regierung auf Antrag des Departementes. *
+2
+Das Departement kann im Einzelfall Beiträge bis 10 000 Franken gewähren. *
 Art. 14
-Der Beitrag wird in der Regel nach der Ausführung des Vorhabens aufgrund einer Schlussabrechnung überwiesen.
+Auszahlung des Beitrages
+1
+Der Beitrag wird in der Regel nach der Ausführung des Vorhabens aufgrund einer
+Schlussabrechnung überwiesen.
 2
 Sofern die Umstände es rechtfertigen, können auf Anfrage bis zwei Drittel des Beitrages als Vorschuss ausbezahlt werden.
-1
 
-IV.
-Inkrafttreten
-
-Schlussbestimmung
-
+4. Schlussbestimmung
 Art. 15
+Inkrafttreten
+1
 Das Reglement tritt rückwirkend auf den 1. Januar 1998 in Kraft.
-
-1) Fassung gemäss Art. 1 Ziff. 16 der Verordnung betreffend die Übertragung von
-
-Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten.
-2) Einfügung gemäss Art. 1 Ziff. 16 der Verordnung betreffend die Übertragung
-von Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten.
-3) Fassung gemäss Art. 1 Ziff. 16 der Verordnung betreffend die Übertragung von
-Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten.
 
 4
 
-1.01.2009
+710.600
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+17.03.1998
+28.10.2008
+28.10.2008
+28.10.2008
+25.09.2012
+25.09.2012
+25.09.2012
+25.09.2012
+25.09.2012
+25.09.2012
+25.09.2012
+25.09.2012
+25.09.2012
+
+Inkrafttreten
+01.01.1998
+01.01.2009
+01.01.2009
+01.01.2009
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
+
+Element
+Erlass
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 13 Abs. 2
+Erlasstitel
+Art. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 3
+Art. 4 Abs. 1
+Art. 7 Abs. 1, a)
+Art. 11
+Art. 13 Abs. 1
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+
+AGS Fundstelle
+-
+
+5
+
+710.600
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+Erlasstitel
+Art. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 3
+Art. 4 Abs. 1
+Art. 7 Abs. 1, a)
+Art. 11
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+
+6
+
+Beschluss
+17.03.1998
+25.09.2012
+25.09.2012
+25.09.2012
+25.09.2012
+25.09.2012
+25.09.2012
+25.09.2012
+25.09.2012
+28.10.2008
+28.10.2008
+25.09.2012
+28.10.2008
+
+Inkrafttreten
+01.01.1998
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
+01.12.2012
+01.01.2009
+01.01.2009
+01.12.2012
+01.01.2009
+
+Änderung
+Erstfassung
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+eingefügt
+geändert
+geändert
+
+AGS Fundstelle
+-
