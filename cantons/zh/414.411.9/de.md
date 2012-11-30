@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.411.9"
 title: "Weisung zur externen Nutzung von Räumen und Anlagen der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2012-04-01"
-source: "https://zh.odat.ch/cc/414.411.9-076.html"
+version: "2012-12-01"
+source: "https://zh.odat.ch/cc/414.411.9-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22124"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -108,7 +108,7 @@ Interessentinnen und Interessenten richten ihre Anfrage an das Eventmanagement. 
 
 ###### § 11 Vertrag
 
-<sup>1</sup> Das Eventmanagement schliesst mit der Veranstalterin oder dem Veranstalter einen schriftlichen Vertrag über die externe Nutzung von Räumlichkeiten oder Anlagen. Die Abschlusskompetenz gemäss Finanzreglement der Pädagogischen Hochschule Zürich bleibt vorbehalten.
+<sup>1</sup> Das Eventmanagement schliesst mit der Veranstalterin oder dem Veranstalter einen schriftlichen Vertrag über die externe Nutzung von Räumlichkeiten oder Anlagen.[^5]
 
 <sup>2</sup> Eine Rückvergütung oder der Erlass der Gebühr bei nicht in Anspruch genommenen Leistungen oder infolge einer vorzeitigen Beendigung einer Veranstaltung ist – vorbehältlich einer rechtzeitigen Annullierung gemäss § 12 – nicht möglich.
 
@@ -139,13 +139,15 @@ Die Verwaltungsdirektorin oder der Verwaltungsdirektor ist jederzeit berechtigt,
 
 <sup>2</sup> Die Preise für das Verpflegungsangebot werden von der Leiterin oder dem Leiter Eventmanagement festgesetzt und publiziert.
 
+<sup>3</sup> Eine allfällige Mehrwertsteuer ist in den Tarifen und Preisen inbegriffen.[^6]
+
 ###### § 15 Ermässigung und Erlass
 
 <sup>1</sup> Die Hochschulleitung kann auf begründetes Gesuch hin bei Grossveranstaltungen von öffentlich-rechtlichen Institutionen oder privaten Organisationen mit ideeller Zwecksetzung den Tarif ermässigen oder die Nutzungsgebühr erlassen, wenn die Durchführung der Veranstaltung nicht wirtschaftlichen Zielen dient und im strategischen Interesse der PHZH liegt.
 
 <sup>2</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor entscheidet über Folgegesuche um Ermässigung des Tarifs oder Gebührenerlass bei der erneuten Durchführung einer solchen Veranstaltung. Gegen ablehnende Entscheide kann innert zehn Tagen Einsprache bei der Hochschulleitung erhoben werden.
 
-<sup>3</sup> Sitzungsräume sowie kleinere und mittlere Unterrichtsräume im Campus PH Zürich werden der Bildungsdirektion des Kantons Zürich, den Zürcher Lehrerinnen- und Lehrerorganisationen sowie den Zürcher Verbänden der Schulpräsidien und der Schulleiterinnen und -leiter für Sitzungen unentgeltlich zur Verfügung gestellt.
+<sup>3</sup> Besprechungsräume sowie kleinere und mittlere Seminarräume im Campus PH Zürich werden der Bildungsdirektion des Kantons Zürich, den Zürcher Lehrerinnen- und Lehrerorganisationen, den Zürcher Verbänden der Schulpräsidien und der Schulleiterinnen und -leiter sowie der kantonalen Elternmitwirkungsorganisation für Sitzungen unentgeltlich zur Verfügung gestellt.[^5]
 
 ###### § 16 Zusätzliche Gerätenutzungen und Aufwendungen
 
@@ -177,7 +179,7 @@ Mit den Nutzungstarifen gemäss Ziff. 2 und 3 dieses Anhangs werden folgende Lei
 - b. Nutzung der im jeweiligen Raum vorhandenen technischen Standardausstattung (in der Regel: Beamer, Visualizer, WLAN, Flipcharts),
 - c. Endreinigung.
 
-## 1.2 Nicht inbegriffene Leistungen
+## 1.2 Nicht inbegriffene Leistungen[^5]
 
 Das Eventmanagement stellt über Ziff. 1.1 hinausgehende Gerätenutzungen und Leistungen bei ihrer Inanspruchnahme zusätzlich in Rechnung, namentlich:
 
@@ -185,100 +187,95 @@ Das Eventmanagement stellt über Ziff. 1.1 hinausgehende Gerätenutzungen und Le
 - b. Betreuung der Veranstaltenden und der Cateringunternehmen durch Mitarbeitende der PHZH (Pflege der Toilettenanlagen, Garderobe, Abendkasse, technischer Support usw.),
 - c. weitere zusätzliche Dienstleistungen (Hotelbuchungs- und Abholservice für Referierende oder Gäste, kulturhistorische Führungen durch das Landgut Schloss Au usw.),
 - d. Verlängerungen und Nutzung der gemieteten und weiteren Räume und Anlagen für Vorbereitungsarbeiten am Vortag einer eintägigen Nutzung,
-- e. Drittkosten (Sicherheitsdienst, Hotels, Blumenschmuck, Übersetzungsanlage usw.). Eine allfällige Mehrwertsteuer wird zusätzlich erhoben.
+- e. Drittkosten (Sicherheitsdienst, Hotels, Blumenschmuck, Übersetzungsanlage usw.).
 
-## 1.3 Mehrtägige Veranstaltungen
+## 1.3 Tarifarten[^5]
 
-Als mehrtägig gilt eine Veranstaltung, die an mehr als einem Tag stattfindet und thematisch zusammenhängend ist.
+Es gelten folgende Arten von Tarifen:
 
-## 1.4 Rechnungsstellung
+- a. Tagestarif (Abgeltung der Nutzung pro Tag) für eintägige und mehrtägige Veranstaltungen,
+- b. Semestertarif (Abgeltung der regelmässigen Nutzung über 10 Wochen bis längstens für ein Semester, an maximal einem Tag pro Woche). Der Semestertarif wird nur bei Sitzungs- und Unterrichtsräumen, Sporthallen und Musik/Performance-Räumen im Campus PH Zürich angeboten.
 
-Das Eventmanagement stellt nach der Veranstaltung Rechnung. Die Zahlungsfrist beträgt 30 Tage.
+## 1.4 Rechnungsstellung[^5]
 
-Es kann eine angemessene Vorauszahlung oder Sicherheitsleistung verlangen.
+Das Eventmanagement stellt nach der Veranstaltung Rechnung. Die Rechnungsstellung bei Semesternutzung erfolgt halbjährlich. Es kann eine angemessene Vorauszahlung oder Sicherheitsleistung verlangen.
 
-## 2. Tarife Raum- und Anlagennutzung im Allgemeinen
+## 2. Tarife Raum- und Anlagennutzung im Allgemeinen[^5]
 
 Die folgenden Tarife gelten für Veranstaltungen von Dritten sowie von Angehörigen der PHZH, wenn sie die Räume oder Anlagen ausserhalb ihrer Auftragserledigung, ihres Studiums oder ihrer Weiterbildung an der PHZH nutzen. Vorbehalten sind die Tarife für Privatveranstaltungen im Tagungszentrum Schloss Au (vgl. Ziff. 3).
 
-## PH Zürich, Zürich Sitzungsräume
+## PH Zürich, Zürich Besprechungsräume
 
-| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr./Tag |
-|---|---|---|---|---|
-| Sitzungsraum, klein | bis 50 m<sup>2</sup> | 16 | beweglich möbliert | 300 |
-| Sitzungsraum, gross | bis 100 m<sup>2</sup> | 38 | beweglich möbliert | 500 |
+| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester |
+|---|---|---|---|---|---|
+| Besprechungsraum | bis 50 m<sup>2</sup> | 16 | beweglich möbliert | 300 | 1 800 |
 
-## Unterrichtsräume
+## Seminarräume
 
-| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr./Tag |
-|---|---|---|---|---|
-| Unterrichtsraum, klein | bis 80 m<sup>2</sup> | 24 | Reihenbestuhlung | 400 |
-| Unterrichtsraum, mittel | bis 120 m<sup>2</sup> | 48 | Reihenbestuhlung | 600 |
-| Hörsaal klein | bis 100 m<sup>2</sup> | 76 | fest möbliert | 800 |
-| Kleiner Hörsaal, 1, 2 oder 3 | bis 200 m<sup>2</sup> | 150 | ansteigend, fest möbliert | 1500 |
-| Grosser Hörsaal | bis 500 m<sup>2</sup> | 440 | ansteigend, fest möbliert | 2500 |
+| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester |
+|---|---|---|---|---|---|
+| Seminarraum, klein | bis 80 m<sup>2</sup> | 24 | Reihenbestuhlung | 400 | 2 400 |
+| Seminarraum, mittel | bis 120 m<sup>2</sup> | 48 | Reihenbestuhlung | 600 | 3 600 |
+| Hörsaal, klein | bis 100 m<sup>2</sup> | 76 | fest möbliert | 800 | 4 000 |
+| Hörsaal, mittel | bis 200 m<sup>2</sup> | 150 | ansteigend, fest möbliert | 1 500 | 7 500 |
+| Hörsaal, gross | bis 500 m<sup>2</sup> | 440 | ansteigend, fest möbliert | 2 500 | 15 000 |
 
 ## Spezialräume und Anlagen
 
-| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr./Tag |
-|---|---|---|---|---|
-| Mensa klein | 81 m<sup>2</sup> | 42 | beweglich möbliert | 400 |
-| Mensa | 451 m<sup>2</sup> | 330 | beweglich möbliert | 900 |
-| Patio | 237 m<sup>2</sup> | 100 | beweglich möbliert | 500 |
-| Sporthalle 4 | 390 m<sup>2</sup> | 387 | Einfachhalle | 1000 |
-| Sporthalle 1, 2 oder 3 | 417 m<sup>2</sup> | 400 | einzelne Sporthalle in der Dreifachhalle | 1000 |
-| Sporthalle 1–3 | 1251 m<sup>2</sup> | 1200 | Dreifachhalle | 2800 |
-| Musik/Performance | 162 m<sup>2</sup> | 60 | Sing-/Theaterraum | 500 |
-| Schulküche | 112 m<sup>2</sup> | 16 | inkl. Essraum | 800 |
-| Dachterrasse | 260 m<sup>2</sup> | 60 |  | 400 |
-| Atelier Kunst und | 68 m<sup>2</sup> | 16 | Holz- oder | 600 |
-| Design |  |  | Metallwerkstatt |  |
-| Medien-/ Informatikraum | bis 80 m<sup>2</sup> | 18 | Mac- und Windows-Arbeitsplätze | 1000 |
+| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester |
+|---|---|---|---|---|---|
+| Mensa klein | 81 m<sup>2</sup> | 42 | beweglich möbliert | 400 |  |
+| Mensa | 451 m<sup>2</sup> | 330 | beweglich möbliert | 900 |  |
+| Patio | 237 m<sup>2</sup> | 100 | beweglich möbliert | 500 |  |
+| Sporthalle 4 | 390 m<sup>2</sup> | 387 | Einfachhalle | 1 000 | 6 000 |
+| Sporthalle 1, 2 oder 3 | 417 m<sup>2</sup> | 400 | einzelne Sporthalle in der Dreifachhalle | 1 000 | 6 000 |
+| Sporthalle 1–3 | 1251 m<sup>2</sup> | 1200 | Dreifachhalle | 2 800 | 16 800 |
+| Musik/Performance | 162 m<sup>2</sup> | 60 | Sing-/Theaterraum | 500 | 3 000 |
+| Schulküche | 112 m<sup>2</sup> | 16 | inkl. Essraum | 800 |  |
+| Atelier Kunst und Design | 68 m<sup>2</sup> | 16 | Holz- oder Metallwerkstatt | 600 |  |
+| Medien-/ Informatikraum | bis 80 m<sup>2</sup> | 18 | Mac- und Windows-Arbeitsplätze | 1 000 |  |
 
 ## PH Zürich Tagungszentrum Schloss Au, Au
 
-| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr./Tag |
+| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr. pro Tag |
 |---|---|---|---|---|
-| Unterrichtsraum | bis 50 m<sup>2</sup> | 20 |  | 250 |
-| Unterrichtsraum | bis 80 m<sup>2</sup> | 35 |  | 350 |
-| Unterrichtsraum | bis 160 m<sup>2</sup> | 120 |  | 600 |
-| (Trotte 1 und 2) |  |  |  |  |
-| Sitzungsraum | bis 30 m<sup>2</sup> | 8 |  | 150 |
-| Sitzungsraum | bis 40 m<sup>2</sup> | 18 |  | 250 |
+| Seminarraum, klein | bis 50 m<sup>2</sup> | 20 |  | 250 |
+| Seminarraum, mittel | bis 80 m<sup>2</sup> | 35 |  | 350 |
+| Seminarraum, gross (Trotte 1 und 2) | bis 160 m<sup>2</sup> | 120 |  | 600 |
+| Besprechungsraum, klein | bis 30 m<sup>2</sup> | 8 |  | 150 |
+| Besprechungsraum, gross | bis 40 m<sup>2</sup> | 18 |  | 250 |
 | Schlosshalle | 180 m<sup>2</sup> | 120 | für kulturelle Nutzung | 600 |
 | Gartensalon | 65 m<sup>2</sup> | 48 | für Gastronomie | 300 |
 | Salon Vert | 54 m<sup>2</sup> | 24 | für Gastronomie | 250 |
 | Herrenzimmer | 40 m<sup>2</sup> | 24 | für Gastronomie | 250 |
 | Bibliothek | 94 m<sup>2</sup> | 48 | Lounge | 250 |
 | Erdgeschoss | 433 m<sup>2</sup> |  |  | 800 |
-| Ganzes Schloss |  |  |  | 1200 |
+| Ganzes Schloss |  |  |  | 1 200 |
 
-Für eine Nutzung von bis zu 4 Stunden wird <sup>1</sup>⁄<sub>2</sub> des Tarifs verrechnet. Bei einer mehrtägigen Nutzung wird ab dem 3. Tag ein Rabatt von 25% gewährt.
-
-Für die Nutzung an Wochenenden besteht ein Wochenendzuschlag von Fr. 300.
+Für eine Nutzung von bis zu 4 Stunden wird <sup>1</sup>⁄<sub>2</sub> des Tarifs verrechnet. Bei einer mehrtägigen Nutzung wird ab dem 3. Tag ein Rabatt von 25% gewährt (gilt nicht für Semestertarife).
 
 Für Verlängerungen wird pro Stunde <sup>1</sup>⁄<sub>10</sub> des Tarifs zusätzlich verrechnet.
 
-## 3. Tarife für Privatveranstaltungen im Tagungszentrum Schloss Au
+## 3. Tarife für Privatveranstaltungen im Tagungszentrum Schloss Au[^5]
 
 Die folgenden Tarife gelten für Veranstaltungen im Tagungszentrum Schloss Au von Privatpersonen, Unternehmungen und anderen privaten Organisationen zu privaten Zwecken. Für öffentliche Veranstaltungen, deren Durchführung nicht wirtschaftlichen Zwecken dient (bildungspolitische und kulturelle Anlässe sowie weitere Veranstaltungen im öffentlichen Interesse), richten sich die Tarife auch bei privater Organisation nach Ziff. 2.
 
-| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr./Tag |
+| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr. pro Tag |
 |---|---|---|---|---|
-| Unterrichtsraum | bis 50 m<sup>2</sup> | 20 |  | 400 |
-| Unterrichtsraum | bis 80 m<sup>2</sup> | 35 |  | 600 |
-| Unterrichtsraum (Trotte 1 und 2) | bis 160 m<sup>2</sup> | 60–120 |  | 1000 |
-| Sitzungsraum | bis 30 m<sup>2</sup> | 8 |  | 200 |
-| Sitzungsraum | bis 40 m<sup>2</sup> | 18 |  | 400 |
-| Schlosshalle | 180 m<sup>2</sup> | 120 | für kulturelle Nutzung | 2000 |
+| Seminarraum, klein | bis 50 m<sup>2</sup> | 20 |  | 400 |
+| Seminarraum, mittel | bis 80 m<sup>2</sup> | 35 |  | 600 |
+| Seminarraum, gross (Trotte 1 und 2) | bis 160 m<sup>2</sup> | 60–120 |  | 1 000 |
+| Besprechungsraum, klein | bis 30 m<sup>2</sup> | 8 |  | 200 |
+| Besprechungsraum, gross | bis 40 m<sup>2</sup> | 18 |  | 400 |
+| Schlosshalle | 180 m<sup>2</sup> | 120 | für kulturelle Nutzung | 2 000 |
 | Gartensalon | 65 m<sup>2</sup> | 48 | für Gastronomie | 600 |
 | Salon Vert | 54 m<sup>2</sup> | 24 | für Gastronomie | 500 |
 | Herrenzimmer | 40 m<sup>2</sup> | 24 | für Gastronomie | 500 |
 | Bibliothek | 94 m<sup>2</sup> | 48 | Lounge | 600 |
-| Erdgeschoss | 433 m<sup>2</sup> |  |  | 4000 |
-| Ganzes Schloss |  |  |  | 6500 |
+| Erdgeschoss | 433 m<sup>2</sup> |  |  | 4 000 |
+| Ganzes Schloss |  |  |  | 6 500 |
 
-Für eine Nutzung von bis zu 4 Stunden wird <sup>1</sup>⁄<sub>2</sub> des Tarifes verrechnet. Bei einer mehrtägigen Nutzung wird ab dem 3. Tag ein Rabatt von 25% gewährt.
+Für eine Nutzung von bis zu 4 Stunden wird <sup>1</sup>⁄<sub>2</sub> des Tarifs verrechnet. Bei einer mehrtägigen Nutzung wird ab dem 3. Tag ein Rabatt von 25% gewährt.
 
 Für die Nutzung an Wochenenden besteht ein Wochenendzuschlag von Fr. 500.
 
@@ -309,3 +306,5 @@ Für Verlängerungen wird pro Stunde <sup>1</sup>⁄<sub>10</sub> des Tarifs zus
 [^2]: Inkrafttreten: 1. April 2012.
 [^3]: LS 414.10.
 [^4]: LS 414.410.
+[^5]: Fassung gemäss B vom 29. August 2012 (OS 67, 549; ABl 2012-09-14). In Kraft seit 1. Dezember 2012.
+[^6]: Eingefügt durch B vom 29. August 2012 (OS 67, 549; ABl 2012-09-14). In Kraft seit 1. Dezember 2012.
