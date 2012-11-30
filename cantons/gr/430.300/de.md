@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.300"
 title: "Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/51584/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/51589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9773"
 format: "pdf"
 ---
@@ -37,13 +37,13 @@ len notwendigen Unterlagen dem Amt einzureichen, welches gemäss der
 Verordnung über die Berufsbildung und weiterführende Bildungsangebote
 für den betroffenen Bereich zuständig ist.
 Art. 5
+1
 Die beitragsberechtigten Institutionen verwenden für ihre Budgetierung Budgetierung
 und Rechnungslegung das harmonisierte Rechnungsmodell der öffentlichen Hand.
-1
 
 1) BR 110.100
 
-1.01.2012
+01.12.2012
 
 1
 
@@ -67,16 +67,25 @@ Anrechenbare
 Kosten
 
 Art. 6
+1
 Die Jahresrechnung ist mit allen für die Subventionsbemessung massgebenden Unterlagen insbesondere mit dem Beitragsgesuch, Listen der Lernenden, Klassenlisten und Stundenplänen bis spätestens drei Monate nach
 Rechnungsabschluss dem Amt einzureichen.
 2
 Ebenso sind für alle Beschäftigten der Schule Stellenpläne, Art und Anzahl der anrechenbaren Stellen, deren Besoldungsrahmen, das Beschäftigungsausmass, das Aufgabengebiet und die Ausbildungsanforderungen
 einzureichen.
-1
+Art. 7 1)
+Vermögensbewertungen und Abschreibungen sind
+Bestimmungen
+der
+Finanzhaushaltsgesetzgebung 2)
+spezialgesetzlichen Bestimmungen vorzunehmen.
 
-Art. 7
-Vermögensbewertungen und Abschreibungen sind nach den Bestimmungen des Gesetzes über den Finanzhaushalt und die Finanzaufsicht im Kanton Graubünden 1) und den dazugehörigen Ausführungsbestimmungen 2)
-vorzunehmen.
+nach
+sowie
+
+den
+der
+
 Art. 8
 1
 Es sind Klassengrössen von 22 bis 24 Lernenden anzustreben.
@@ -89,22 +98,23 @@ zehn Tage vor Schuljahresbeginn dem Amt einzureichen.
 Art. 9
 Die für die Anrechnung massgebenden Höchstgehälter richten sich nach
 der Funktionseinreihung der kantonalen Personalgesetzgebung und werden in einem Anhang zu dieser Verordnung festgelegt. Im Übrigen gelten
-für die Anrechnung sämtlicher Personalaufwendungen inklusive Sozialleistungen die Bestimmungen der kantonalen Personalverordnung 3) sinngemäss.
-1
+für die Anrechnung sämtlicher Personalaufwendungen inklusive Sozial1
 
-1) BR 710.100
-2) BR 710.110
+1) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
 
-3) BR 170.410
+im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+2) BR 710.100, 710.110 und 710.200
 
 2
 
-1.01.2012
+01.12.2012
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
 
 430.300
 
+leistungen die Bestimmungen der kantonalen Personalverordnung 1) sinngemäss.
 2
 Als Lehrmittel anrechenbar sind die für die Stoffvermittlung eingesetzten
 Unterrichtsmittel, die nicht für die Lernenden bestimmt sind und im
@@ -117,12 +127,12 @@ Mietkosten sind anrechenbar.
 4
 Die übrigen anrechenbaren Kosten werden durch das Departement im
 Jahreskontrakt festgehalten.
-
 Art. 10
 Als anrechenbare Erträge gelten Schul- und Studiengelder, Beiträge ande- Anrechenbare
 Erträge
 rer Kantone oder des Auslandes sowie übrige Einnahmen.
 Art. 11
+1
 Nicht anrechenbar sind alle für den Schulbetrieb nicht notwendigen Aus- Nicht
 lagen. Die nicht anrechenbaren Kosten werden zu Lasten der Trägerschaft anrechenbare
 Kosten und
@@ -131,14 +141,13 @@ Erträge
 2
 Die nicht anrechenbaren Erträge wie freiwillige Zuwendungen Dritter
 werden zu Gunsten der Trägerschaft ausgeschieden.
-1
-
 Art. 12
 Anrechenbares
 Das anrechenbare Betriebsdefizit berechnet sich wie folgt:
 Anrechenbarer Aufwand des Schul- beziehungsweise Studienbetriebs, ab- Betriebsdefizit
 züglich anrechenbarer Erträge.
 Art. 13
+1
 Die Leistungsanbietenden stellen für die ausserkantonalen Lernenden bei Ausserkantonale
 den Lehr- beziehungsweise bei den Wohnsitzkantonen gemäss den Bestim- Lernende
 mungen der interkantonalen Schulgeldvereinbarungen direkt Rechnung.
@@ -149,18 +158,18 @@ jeweiligen Ansatz der geltenden interkantonalen Schuldgeldvereinbarungen zuzügl
 3
 Für Ausbildungen, welche keiner interkantonalen Vereinbarung unterstehen, stellt die Schule die anteilmässigen Vollkosten in Rechnung. Sofern
 die Schulgelder von ausserkantonalen Lernenden einen Deckungsbeitrag
-erbringen und keine zusätzlichen Kosten entstehen, kann die Regierung
-im Einzelfall auf die Erhebung von Vollkosten deckenden Schulgeldern
-ganz oder teilweise verzichten.
-1
+1) BR 170.410
 
-1.01.2012
+01.12.2012
 
 3
 
 430.300
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
+erbringen und keine zusätzlichen Kosten entstehen, kann die Regierung
+im Einzelfall auf die Erhebung von Vollkosten deckenden Schulgeldern
+ganz oder teilweise verzichten.
 
 Baubeiträge
 
@@ -208,17 +217,17 @@ Schlussbestimmungen
 
 Art. 16
 Die nachfolgenden Erlasse werden aufgehoben:
-1. Weisungen betreffend die Schulführung der Institutionen der Berufsbildung im Kanton Graubünden vom 19. Dezember 1995 (BR 430.025) 1);
+1. Weisungen betreffend die Schulführung der Institutionen der Berufsbildung im Kanton Graubünden vom 19. Dezember 1995 (BR
+430.025) 1);
 2. Verordnung über die Subventionierung der Institutionen der Berufsbildung im Kanton Graubünden, mit Anhängen, vom 19. Dezember
 1995 (BR 430.400) 2).
 
 1) AGS 1995, 3532 und AGS 1998, 4203
-
 2) AGS 1995, 3520; AGS 1998, 4458; AGS 199, 4543 und AGS 2001, KA 4210
 
 4
 
-1.01.2012
+01.12.2012
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
 
@@ -236,7 +245,7 @@ Institutionen der Berufsbildung und weiterführender Bildungsangebote.
 Art. 18
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2008 in Kraft.
 
-1.01.2012
+01.12.2012
 
 Inkrafttreten
 
@@ -245,6 +254,7 @@ Inkrafttreten
 430.300
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
+
 Anhang
 (Art. 9 Abs. 1)
 
@@ -288,11 +298,11 @@ c) Grosse Schulen erteilen mehr als 24 000 Lektionen.
 Grosse Schulen haben die Möglichkeit, pro 24 000 erteilte Lektionen je
 eine Stellvertretung der Schulleitung zu bestimmen.
 Art. 3
-1
 Folgende Kategorien von Lehrpersonen und Mitarbeitenden werden
 unterschieden sowie die höchstanerkannten Gehälter gemäss Gehaltsklassensystem der kantonalen Verwaltung wie folgt festgesetzt:
+1
 
-1.01.2012
+01.12.2012
 
 430.300
 
@@ -350,12 +360,14 @@ Kaufmännische Kaderfunktionen
 Kaufmännische Funktionen
 Hauswarte und Hauswartinnen
 
-1.01.2012
+01.12.2012
 
 Lohnklasse
 25
 23
+
 22
+
 23
 22
 21,5
@@ -426,6 +438,7 @@ Nebenamtlehrpersonen
 Stellvertretung von Lehrpersonen
 
 Aushilfen im administrativen Bereich
+
 Reinigungspersonal
 
 Kaufmännische Ausbildung oder mehrjährige
@@ -454,11 +467,12 @@ Das Departement kann auf Antrag der Schulleitung in Ausnahmefällen
 für Lehrpersonen eine besondere Unterrichtsbefähigung als gleichwertig
 zu den oben erwähnten Fachqualifikationen bezeichnen. Es kann auch Nebenamtlehrpersonen mit weniger als acht Wochenlektionen Unterricht als
 Lehrbeauftragte anerkennen.
+
 2
 
 8
 
-1.01.2012
+01.12.2012
 
 430.300
 
@@ -502,7 +516,7 @@ Mittelschullehrperson II
 
 Mittelschullehrperson I
 
-1.01.2012
+01.12.2012
 
 Funktion/Ausbildung
 
@@ -605,11 +619,12 @@ werden nur die effektiv
 erteilten Lektionen vergütet. In diesem Ansatz
 ist die Feiertags- und Ferienentschädigung enthalten.
 
-1.01.2012
+01.12.2012
 
 430.300
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
+
 Stellvertretung von Lehrpersonen/ Gastreferenten
 
 Lehrpersonen, die in
@@ -622,7 +637,6 @@ Lohnklasse gemäss Artikel 3 oder 5 litera a Stufe
 In diesem Ansatz ist die
 Feiertags- und Ferienentschädigung enthalten.
 
-2
 Vollamtlich Dozierenden von höheren Fachschulen, die ein Teilpensum
 von maximal 30 Prozent in der beruflichen Weiterbildung erfüllen, sind
 die Ansätze für Dozierende HF (höhere Fachschulen) anrechenbar. Vollamtlich Dozierenden der Weiterbildungsstufe und der Sekundarstufe II,
@@ -638,6 +652,7 @@ Das Departement kann auf Antrag der Schulleitung in Ausnahmefällen
 für Lehrpersonen eine besondere Unterrichtsbefähigung als gleichwertig
 zu den oben erwähnten Fachqualifikationen bezeichnen. Es kann auch Nebenamtlehrpersonen mit weniger als acht Wochenlektionen Unterricht als
 Lehrbeauftragte anerkennen.
+2
 
 Art. 6
 1 1)
@@ -662,19 +677,20 @@ Funktionsklasse
 27
 25
 24
+
 23
 
 1) Fassung gemäss RB vom 6. September 2011; rückwirkend auf den 1. September
 
 2011 in Kraft getreten
-
-1.01.2012
+01.12.2012
 
 11
 
 430.300
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
+
 ERP-Funktionsgruppe
 
 Führung
@@ -709,10 +725,13 @@ Funktionsklasse
 20
 19
 17
+
 16
 15
+
 14
 13
+
 12
 11
 10
@@ -752,9 +771,10 @@ werden nur die effektiv
 erteilten Lektionen vergütet. In diesem Ansatz
 ist die Feiertags- und Ferienentschädigung enthalten.
 
-1.01.2012
+01.12.2012
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
+
 Stellvertretung von
 Lehrpersonen/ Gastrefenten
 
@@ -775,6 +795,6 @@ maximal 30 Prozent an einer höheren Fachschule erfüllen, sind die Ansätze fü
 Der Austausch von Dozierenden mit anderen Hochschulen wird auf Antrag durch das Departement geregelt.
 2
 
-1.01.2012
+01.12.2012
 
 13
