@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.300"
 title: "Verordnung über die Subventionierung von Schul- und Schulsportanlagen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/47577/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/47578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8943"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ am 1. August 2012 in Kraft getreten.
 5) Aufgehoben gemäss Art. 13 der Bauverordnung BwBG, BR 430.150;
 
 am 1. August 2012 in Kraft getreten.
-01.08.2012
+01.12.2012
 
 1
 
@@ -109,7 +109,7 @@ Die Regierung genehmigt das Raumprogramm und sichert den entsprechenden Kantonsb
 Die Beitragszusicherung entfällt, wenn nicht innerhalb von drei Jahren
 mit dem Bau begonnen wird.
 
-01.08.2012
+01.12.2012
 
 Schulbauverordnung
 
@@ -161,7 +161,7 @@ Der Kostenansatz pro m2 Nutzfläche wird von der Regierung bestimmt
 und in der Regel als Pauschale festgelegt.
 1
 
-01.08.2012
+01.12.2012
 
 3
 
@@ -204,13 +204,6 @@ Projektänderungen
 
 Beitragszahlung
 
-Verweigerung,
-Kürzung oder
-Rückforderung
-von Beiträgen
-
-4
-
 Bauausführung und Auszahlung
 
 Art. 11
@@ -219,27 +212,43 @@ Art. 12
 Wesentliche Änderungen am Bauvorhaben sowie Änderungen, welche
 eine Anpassung der Beitragsleistung zur Folge haben können, sind dem
 HBA unverzüglich mitzuteilen. Für eine Anpassung der Beitragszusicherung ist ein entsprechendes Gesuch einzureichen.
-Art. 13
+Art. 13 1)
 1
-Zur Beitragszahlung sind dem HBA die Bauabrechnung, das Raumprogramm und die Revisionspläne zweifach einzureichen.
+Zur Beitragszahlung sind dem HBA ein Nachweis über den Baubeginn
+sowie das definitive Raumprogramm einzureichen.
 2
-Teilzahlungen werden aufgrund des Baufortschrittes auf Gesuch der
-Schulträgerschaft geleistet.
+Der zugesicherte Beitrag wird auf Gesuch der Trägerschaft bei
+Baubeginn ausgerichtet, sofern mit dem Bau innerhalb von drei Jahren
+nach der Beitragszusicherung begonnen worden ist.
 3
-Nach Bauvollendung und Einreichung der Bauabrechnung sowie der
-Revisionspläne wird die Schlusszahlung ausgerichtet.
+Beiträge werden nur zugesichert, wenn ein den Vorgaben des HBA
+entsprechendes Gesuch für beide Phasen gemäss Artikel 4 mindestens vier
+Monate vor dem Inkrafttreten des neuen Schulgesetzes vom 21. März
+2012 eingereicht wurde.
 4
-Die Ausrichtung der Teil- und Schlusszahlungsbeträge erfolgt im Rahmen der im Budget des Kantons bereitgestellten Mittel.
-Art. 14
-1
-Die Ausrichtung kantonaler Beiträge wird verweigert, wenn die Bauarbeiten ohne das Vorliegen der Bedarfsanerkennung und der Beitragszusicherung begonnen werden.
+...
+1) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
 
-01.08.2012
+im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
+2012 auf den 1. Dezember 2012 in Kraft gesetzt.
+
+4
+
+01.12.2012
 
 Schulbauverordnung
 
 421.300
 
+Art. 14
+1
+Die Ausrichtung kantonaler Beiträge wird verweigert, wenn die Bau- Verweigerung,
+oder
+arbeiten ohne das Vorliegen der Bedarfsanerkennung und der Beitrags- Kürzung
+Rückforderung
+zusicherung begonnen werden.
+von Beiträgen
+2
 Subventionierte Bauten, Anlagen und Einrichtungen haben der Schule
 jederzeit unbeschränkt und in einwandfreiem Zustand zur Verfügung zu
 stehen. Bei Zweckentfremdung ist der Kantonsbeitrag anteilmässig zu erstatten. Die Regierung kann in Ausnahmefällen auf Gesuch hin von einer
@@ -248,7 +257,6 @@ wird eine jährliche lineare Abschreibung von fünf Prozent des gewährten
 Kantonsbeitrags zugrunde gelegt.
 3
 Bei Nichteinhalten der Subventionsbedingungen und der Submissionsgesetzgebung sowie vorsätzlich unrichtigen Gesuchseingaben können Beiträge ganz oder teilweise gekürzt oder zurückgefordert werden.
-2
 
 V.
 
@@ -269,6 +277,6 @@ Inkrafttreten
 
 1) AGS 2001, KA 2001_4223
 
-01.08.2012
+01.12.2012
 
 5
