@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/408"
 title: "Verordnung vom 18. Juni 2010 über die elektronische Übermittlung im Rahmen eines Verwaltungsverfahrens (VeÜ-VwV)"
 short: "VeÜ-VwV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-408-20110101-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-408-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ eines Verwaltungsverfahrens
 
 172.021.2
 
-vom 18. Juni 2010 (Stand am 1. Januar 2011)
+(VeÜ-VwV)1
+vom 18. Juni 2010 (Stand am 1. Dezember 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 11b Absatz 2, 21a Absatz 1 und 34 Absatz 1bis des
-Bundesgesetzes vom 20. Dezember 19681 über das Verwaltungsverfahren (VwVG)
-und auf die Schlussbestimmung zur Änderung vom 17. Juni 20052 des VwVG,
+Bundesgesetzes vom 20. Dezember 19682 über das Verwaltungsverfahren (VwVG)
+und auf die Schlussbestimmung zur Änderung vom 17. Juni 20053 des VwVG,
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -48,16 +49,19 @@ Art. 2
 
 Anerkannte Plattformen für die sichere Zustellung
 
-Als anerkannte Plattformen gelten Zustellplattformen, die nach Artikel 3 der Verordnung vom 18. Juni 20103 über die elektronische Übermittlung im Rahmen von
+Als anerkannte Plattformen gelten Zustellplattformen, die nach Artikel 3 der Verordnung vom 18. Juni 20104 über die elektronische Übermittlung im Rahmen von
 Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren
 anerkannt worden sind.
 
 AS 2010 3031
 1
-SR 172.021
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6069).
 2
-AS 2006 2197
+SR 172.021
 3
+AS 2006 2197
+4
 SR 272.1
 
 1
@@ -87,7 +91,7 @@ betreffenden Verfahren für zulässig erklärt hat.
 
 3 Für Verfahren, in denen Informationen bearbeitet werden, die gemäss Informa-
 
-tionsschutzverordnung vom 4. Juli 20074 als GEHEIM oder VERTRAULICH
+tionsschutzverordnung vom 4. Juli 20075 als GEHEIM oder VERTRAULICH
 klassifiziert sind, kann die Behörde die elektronische Übermittlung von Eingaben
 durch Eintrag im Verzeichnis ausnehmen.
 Art. 4
@@ -131,7 +135,7 @@ Behörde (öffentlicher Chiffrierschlüssel) und für die Überprüfung der elek
 elektronischen Verkehr für alle oder nur für bestimmte Verwaltungsverfahren zulassen (Positiv- oder Negativliste).
 4 Die Bundeskanzlei kann die Aufnahme und die Nachführung der Einträge regeln.
 
-4
+5
 
 2
 
@@ -179,7 +183,7 @@ Signatur
 
 gilt eine qualifizierte elektronische Signatur, die auf einem qualifizierten Zertifikat
 einer anerkannten Anbieterin von Zertifizierungsdiensten nach dem Bundesgesetz
-vom 19. Dezember 20035 über die elektronische Signatur (anerkannte Anbieterin)
+vom 19. Dezember 20036 über die elektronische Signatur (anerkannte Anbieterin)
 beruht.
 2 Eine anerkannte elektronische Signatur im Sinne von Artikel 21a Absatz 2 VwVG
 
@@ -199,7 +203,7 @@ Zertifikat
 Ist das qualifizierte Zertifikat mit dem Signaturprüfschlüssel weder auf der von der
 Behörde verwendeten Zustellplattform zugänglich noch im Verzeichnis der anerkannten Anbieterin aufgeführt, so muss es der Sendung beigefügt werden.
 
-5
+6
 
 SR 943.03
 
@@ -243,10 +247,8 @@ b.
 
 den Zeitpunkt der Zustellung eindeutig festzustellen; und
 
-c.
-
-die Verfügung bis zur Zustellung in verschlüsselter Form zu übermitteln.
-
+c.7 die Verfügung bis zur Zustellung vor Veränderung und unberechtigter
+Kenntnisnahme zu schützen.
 3 Die Verfügungen werden im Format PDF/A, die Beilagen im Format PDF über-
 
 mittelt.
@@ -257,7 +259,27 @@ die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin basiert.
 
 der Behörde unterzeichnet werden können, dürfen Verfügungen mit einer elektronischen Signatur versehen werden, die von einer anerkannten Anbieterin herausgegeben und mit Mitteln erzeugt wurde, die die Inhaberin unter ihrer alleinigen Kontrolle
 halten kann.
+6 Für die Zustellung von Rechnungen mit Verfügungscharakter regelt das Eidgenös-
+
+sische Finanzdepartement die technischen und organisatorischen Vorgaben und das
+Datenformat. Es bestimmt die zu verwendende elektronische Signatur; diese muss
+auf einem Zertifikat einer anerkannten Anbieterin basieren.8
+
+7
+8
+
+4
+
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6069).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6069).
+
+Elektronische Übermittlung
+
 Art. 10
+
+172.021.2
 
 Zeitpunkt der Zustellung
 
@@ -271,11 +293,10 @@ die Zustellung in ein elektronisches Postfach der Adressatin oder des
 Adressaten, das auf einer anerkannten Zustellplattform nach persönlicher Identifikation der Inhaberin oder des Inhabers des Postfaches eingerichtet wurde, so gilt diese
 Zustellung als Erstzustellungsversuch im Sinne von Artikel 20 Absatz 2bis VwVG.
 
-4
+3 Rechnungen mit Verfügungscharakter, die nicht in ein elektronisches Postfach der
 
-Elektronische Übermittlung
-
-172.021.2
+Adressatin oder des Adressaten zugestellt wurden, gelten 30 Tage nach Gutschrift
+des Rechnungsbetrages als zugestellt.9
 
 4. Abschnitt: Trägerwandel
 Art. 11
@@ -318,18 +339,29 @@ tigung, dass der Ausdruck den Inhalt der elektronischen Eingabe korrekt wiedergi
 
 nenden Person zu versehen.
 
+9
+
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6069).
+
+5
+
+172.021.2
+
+Verwaltungsverfahren
+
 5. Abschnitt: Schlussbestimmungen
 Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. Oktober 20076 über die elektronische Übermittlung im
+Die Verordnung vom 17. Oktober 200710 über die elektronische Übermittlung im
 Rahmen eines Verwaltungsverfahrens wird aufgehoben.
 Art. 14
 
 Änderung bisherigen Rechts
 
-…7
+…11
 Art. 15
 
 Inkrafttreten und Geltungsdauer
@@ -339,16 +371,10 @@ Inkrafttreten und Geltungsdauer
 
 2016.
 
+10
+11
+
 6
-7
 
 [AS 2007 5093]
 Die Änderung kann unter AS 2010 3031 konsultiert werden.
-
-5
-
-172.021.2
-
-6
-
-Verwaltungsverfahren
