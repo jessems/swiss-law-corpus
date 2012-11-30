@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Loi du 20 mars 2009 sur le transport de voyageurs (LTV)"
 short: "LTV"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20120101-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi
-sur le transport de voyageurs∗
+sur le transport de voyageurs
 
 745.1
 
 (LTV)
-du 20 mars 2009 1 (Etat le 1er janvier 2010)
+du 20 mars 20091 (Etat le 1er décembre 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 87, 92, 95, al. 1, et 122 de la Constitution2,
@@ -57,8 +57,15 @@ professionnel, lorsqu’une personne:
 par les voyageurs ou par des tiers,
 2. transporte gratuitement des voyageurs pour obtenir un avantage commercial.
 
+2 En outre, on entend par:
+
+a.
+
+station, une gare, un arrêt, un débarcadère ou une station d’installation de
+transport à câbles;
+
 RO 2009 5631
-∗
+
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 Annexe 1 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2 (RO 2009 5597).
@@ -74,13 +81,6 @@ FF 2007 2517
 745.1
 
 Transport de voyageurs
-
-2 En outre, on entend par:
-
-a.
-
-station, une gare, un arrêt, un débarcadère ou une station d’installation de
-transport à câbles;
 
 b.
 
@@ -139,14 +139,15 @@ transférée, modifiée et renouvelée.
 4 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
 communication (DETEC) est compétent pour l’octroi des premières concessions
-autres que celles des installations de transport à câbles. L’Office fédéral des trans2
+autres que celles des installations de transport à câbles. L’Office fédéral des transports (OFT) est compétent pour l’octroi des concessions des installations de transport à câbles, ainsi que pour le transfert, la modification, le retrait, la révocation et le
+renouvellement de toutes les concessions.
+
+2
 
 745.1
 
 Loi
 
-ports (OFT) est compétent pour l’octroi des concessions des installations de transport à câbles, ainsi que pour le transfert, la modification, le retrait, la révocation et le
-renouvellement de toutes les concessions.
 Art. 7
 
 Transports de moindre importance de voyageurs
@@ -204,11 +205,6 @@ qu’une nouvelle liaison importante est établie;
 c.
 
 qu’elle respecte les conditions de travail et de salaire usuelles dans la branche.
-3
-
-745.1
-
-Transport de voyageurs
 
 3 L’autorité concédante peut:
 
@@ -216,6 +212,11 @@ a.
 
 retirer la concession ou l’autorisation si l’entreprise manque de façon grave
 ou répétée aux obligations prévues par la loi, la concession ou l’autorisation;
+3
+
+745.1
+
+Transport de voyageurs
 
 b.
 
@@ -286,14 +287,14 @@ b.
 le transport est possible avec le personnel et les moyens qui permettent
 d’assurer le trafic normal;
 
-745.1
-
-Loi
-
 c.
 
 aucune circonstance que l’entreprise ne peut prévenir et dont elle ne peut
 éviter les conséquences n’empêche le transport.
+
+745.1
+
+Loi
 
 2 Le Conseil fédéral détermine les personnes et les objets qui, pour des motifs
 
@@ -351,16 +352,15 @@ prises offrent en règle générale un seul contrat de transport au voyageur qui
 emprunter le réseau de différentes entreprises. Si le besoin en est avéré, elles sont
 tenues de proposer un service direct pour le trafic longues distances et le trafic
 régional.
+2 A cet effet, les entreprises établissent en commun des tarifs et des titres de trans-
 
+port.
 5
 
 745.1
 
 Transport de voyageurs
 
-2 A cet effet, les entreprises établissent en commun des tarifs et des titres de trans-
-
-port.
 Art. 17
 
 Organisation
@@ -447,10 +447,9 @@ Art. 20
 
 Voyageurs sans titre de transport
 
-1 Le voyageur qui ne peut présenter un titre de transport valable doit payer le prix de
+1 Le voyageur qui ne peut présenter un titre de transport valable doit attester de son
 
-sa course et un supplément. S’il ne paie pas immédiatement, il est appelé à fournir
-des sûretés. A défaut, il peut être exclu du transport.
+identité et payer le prix de sa course ainsi qu’un supplément.5 S’il ne paie pas immédiatement, il est appelé à fournir des sûretés. A défaut, il peut être exclu du transport.
 2 Les tarifs fixent le montant du supplément. Ils règlent les cas de dispense ou de
 
 restitution.
@@ -505,6 +504,11 @@ véhicules ainsi que sur le comportement des voyageurs durant le transport. Ils 
 2 Le voyageur répond du dommage qu’il cause par sa faute aux installations et aux
 
 véhicules de l’entreprise.
+5
+
+Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la deuxième partie de la
+réforme des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619;
+FF 2011 857).
 
 7
 
@@ -773,6 +777,10 @@ Répartition financière
 1 La part de l’indemnité prise en charge par la Confédération pour les offres com-
 
 mandées par la Confédération et les cantons pour le trafic régional est de 50 %.
+1bis Dans le cadre de programmes de soutien à l’économie, la Confédération peut
+
+verser une indemnité supplémentaire. Les conventions d’offre déjà conclues peuvent
+être adaptées en conséquence. 6
 2 Le Conseil fédéral fixe au moins tous les quatre ans les parts respectives de la
 
 Confédération et de chacun des cantons dans l’indemnisation. Il consulte les cantons
@@ -796,10 +804,11 @@ Aides financières
 la Confédération peut accorder un cautionnement pour autant que cette opération
 serve les intérêts des commanditaires. L’OFT règle la forme et les conditions du
 cautionnement.
-2 La Confédération peut, dans des cas particuliers, notamment pour promouvoir des
+6
 
-solutions innovantes, accorder des contributions pour l’acquisition de véhicules et
-l’aménagement d’installations et d’équipements et octroyer des prêts sans intérêt.
+Introduit par le ch. I 2 de la LF du 30 sept. 2011 sur les mesures visant à atténuer les
+effets du franc fort et à améliorer la compétitivité, en vigueur du 1er oct. 2011 au
+30 sept. 2012 (RO 2011 4497; FF 2011 6217).
 
 11
 
@@ -807,6 +816,10 @@ l’aménagement d’installations et d’équipements et octroyer des prêts sa
 
 Transport de voyageurs
 
+2 La Confédération peut, dans des cas particuliers, notamment pour promouvoir des
+
+solutions innovantes, accorder des contributions pour l’acquisition de véhicules et
+l’aménagement d’installations et d’équipements et octroyer des prêts sans intérêt.
 3 Pour financer les investissements permettant de renouveler et de moderniser le
 
 matériel dans le domaine des transports, la Confédération peut transformer les prêts
@@ -824,12 +837,12 @@ Principes
 1 Après consultation du Département fédéral des finances et des cantons, le DETEC
 
 règle, par voie d’ordonnance, la présentation des comptes des entreprises concessionnaires au sens de l’art. 6 de la présente loi ou de l’art. 5 de la loi fédérale du
-20 décembre 1957 sur les chemins de fer5.
+20 décembre 1957 sur les chemins de fer7.
 2 Le DETEC peut édicter d’autres dispositions, notamment sur la comptabilisation,
 
 l’inscription au bilan et les amortissements, ainsi que sur les réserves, le compte de
 construction, la subdivision en secteurs, le compte de résultats par ligne et l’obligation de renseigner la Confédération et les cantons.
-3 Les dispositions du code des obligations6 sur la comptabilité commerciale sont en
+3 Les dispositions du code des obligations8 sur la comptabilité commerciale sont en
 
 outre applicables.
 Art. 36
@@ -855,11 +868,8 @@ d’indemnités, elle doit dissoudre la réserve spéciale.
 4 Si le produit d’un secteur relevant de la concession et ne bénéficiant pas d’indem-
 
 nités dépasse les dépenses globales de ce secteur, l’entreprise peut disposer librement de l’excédent. Elle peut le provisionner en tout ou en partie pour couvrir de
-futurs déficits du même secteur. Si elle cesse son activité dans le secteur relevant de
-la concession, elle doit libérer la provision.
-
-5
-6
+7
+8
 
 12
 
@@ -870,6 +880,8 @@ RS 220
 
 Loi
 
+futurs déficits du même secteur. Si elle cesse son activité dans le secteur relevant de
+la concession, elle doit libérer la provision.
 Art. 37
 
 Vérification par l’autorité de surveillance
@@ -907,7 +919,7 @@ Art. 39
 Organe de révision
 
 Quelle que soit sa forme juridique, l’entreprise désigne un organe de révision
-conformément aux dispositions du code des obligations7 sur la révision dans les
+conformément aux dispositions du code des obligations9 sur la révision dans les
 sociétés anonymes.
 
 Section 8
@@ -920,8 +932,7 @@ Sauf dispositions contraires de la présente loi et sauf conventions contraires 
 intéressés, les prestations particulières des entreprises en faveur de la Confédération,
 des cantons, des communes et des autres collectivités de droit public, ainsi que de
 leurs établissements et services doivent être indemnisées selon les principes généralement admis dans le commerce.
-
-7
+9
 
 RS 220
 
@@ -1086,12 +1097,12 @@ Section 10
 Responsabilité extracontractuelle
 
 Art. 51
-1 Les art. 40b à 40f de la loi fédérale du 20 décembre 1957 sur les chemins de fer8
+1 Les art. 40b à 40f de la loi fédérale du 20 décembre 1957 sur les chemins de fer10
 
 s’appliquent à la responsabilité extracontractuelle des entreprises concessionnaires.
-2 Les dispositions de la loi du 19 décembre 1958 sur la circulation routière9 relatives
+2 Les dispositions de la loi du 19 décembre 1958 sur la circulation routière11 relati-
 
-à la responsabilité civile s’appliquent aux véhicules à moteur.
+ves à la responsabilité civile s’appliquent aux véhicules à moteur.
 
 Section 11
 
@@ -1134,8 +1145,8 @@ conditions de travail.
 
 5 Le Conseil fédéral règle les modalités, notamment la forme de la publication.
 
-8
-9
+10
+11
 
 16
 
@@ -1153,7 +1164,7 @@ Traitement des données par les concessionnaires
 1 Pour leurs activités relevant de la concession et de l’autorisation, les entreprises
 
 sont soumises aux art. 16 à 25bis de la loi fédérale du 19 juin 1992 sur la protection
-des données (LPD)10. Si elles agissent selon le droit privé, elles sont assujetties aux
+des données (LPD)12. Si elles agissent selon le droit privé, elles sont assujetties aux
 art. 12 à 15 LPD.
 2 Les entreprises peuvent traiter des données sensibles et des profils de la personna-
 
@@ -1199,11 +1210,14 @@ Voies de droit
 1 Les litiges d’ordre pécuniaire qui opposent le client et l’entreprise relèvent de la
 
 juridiction civile.
-2 Les autres litiges sont soumis aux dispositions générales de la procédure fédérale.
+2 Les autres litiges sont soumis aux dispositions générales sur la procédure adminis-
 
-10
+trative fédérale.13
+12
+13
 
 RS 235.1
+RO 2010 3621
 
 17
 
@@ -1211,65 +1225,81 @@ RS 235.1
 
 Transport de voyageurs
 
-Art. 57
+Art. 5714
 
 Contraventions
 
-1 Est puni d’une amende de 10 000 francs au plus toute personne qui, intentionnel-
+1 Est puni de l’amende quiconque, intentionnellement ou par négligence:
 
-lement ou par négligence:
 a.
 
-voyage à bord d’un véhicule sur un tronçon pour lequel elle aurait dû valider
-elle-même son titre de transport;
-
-b.
-
-contrevient à une décision fondée sur la loi ou sur une disposition
+contrevient à une décision fondée sur la présente loi ou sur une disposition
 d’exécution qui lui a été adressée et qui porte la mention de la sanction visée
 au présent article;
 
-c.
+b.
 
 contrevient à une concession ou à une autorisation octroyée sur la base de la
 présente loi;
 
-d.
+c.
 
 transporte des personnes sans concession ou sans autorisation.
 
-2 Est puni de la même peine toute personne qui, intentionnellement:
+2 Est puni sur plainte d’une amende quiconque, intentionnellement ou par négli-
 
+gence:
 a.
 
-pénètre dans un véhicule en marche ou en descend, ouvre une porte ou jette
-un objet par la fenêtre;
+contrevient à une disposition d’exécution dont la violation est déclarée punissable par le Conseil fédéral;
 
 b.
 
-fait un usage non autorisé d’une salle d’attente;
+fait usage d’un moyen de transport sans détenir de titre de transport valable
+ou sans y être autrement autorisé;
 
 c.
 
-abuse d’une installation de sécurité, notamment le signal d’arrêt d’urgence;
+alors que le véhicule est en marche, y pénètre ou en descend, ouvre une porte ou jette un objet au dehors;
 
 d.
 
+fait un usage non autorisé d’une salle d’attente;
+
+e.
+
+abuse d’une installation de sécurité, notamment du signal d’arrêt d’urgence;
+
+f.
+
 souille les installations ou les véhicules.
 
-Art. 58
+Art. 5815
 
 Délits
 
-Quiconque, intentionnellement ou par négligence, enregistre, conserve, utilise ou fait
-connaître des signaux vidéo en contrevenant à l’art. 55 est puni d’une peine privative
-de liberté de trois ans au plus ou d’une amende.
+1 Quiconque enregistre, conserve, utilise ou fait connaître intentionnellement des
+
+signaux vidéo en contrevenant à l’art. 55 est puni d’une peine privative de liberté de
+trois ans au plus ou d’une peine pécuniaire.
+2 Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-
+
+amende au plus.
 Art. 59
 
 Poursuite d’office
 
-Les infractions prévues par le code pénal11 sont poursuivies d’office lorsqu’elles
+Les infractions prévues par le code pénal16 sont poursuivies d’office lorsqu’elles
 sont commises contre les personnes suivantes dans l’exercice de leurs fonctions:
+
+14
+
+15
+
+16
+
+18
+
 a.
 
 les employés des entreprises qui disposent d’une concession ou d’une autorisation selon les art. 6 à 8;
@@ -1278,31 +1308,31 @@ b.
 
 les personnes qui exécutent une tâche à la place d’un employé visé à la let. a.
 
-Art. 60
-
-Compétence
-
-1 La poursuite et le jugement des infractions aux art. 57, al. 1, let. a, et 2, et 58 relève
-
-de la compétence des cantons.
-2 La poursuite et le jugement des contraventions à l’art. 57, al. 1, let. b à d, relève de
-
-la compétence de l’OFT.
-3 La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal admi-
-
-nistratif12.
-11
-12
-
-18
-
+Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la deuxième partie de la
+réforme des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619;
+FF 2011 857).
+Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la deuxième partie de la
+réforme des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619;
+FF 2011 857).
 RS 311.0
-RS 313.0
 
 745.1
 
 Loi
 
+Art. 6017
+
+Compétence
+
+1 La poursuite et le jugement des infractions visées à l’art. 57, al. 1, relèvent de la
+
+compétence de l’OFT.
+2 La poursuite et le jugement des infractions visées aux art. 57, al. 2, et 58 relèvent
+
+de la compétence des cantons.
+3 La procédure devant l’OFT est régie par la loi fédérale du 22 mars 1974 sur le droit
+
+pénal administratif18.
 Art. 61
 
 Mesures administratives
@@ -1351,6 +1381,22 @@ Conseil fédéral édicte les dispositions d’exécution. Il règle notamment l
 modalités des contrats de transport.
 
 2 Il fixe les émoluments et les taxes à percevoir en application de la présente loi.
+
+17
+
+18
+
+Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la deuxième partie de la
+réforme des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619;
+FF 2011 857).
+RS 313.0
+
+19
+
+745.1
+
+Transport de voyageurs
+
 3 Il peut édicter des dispositions concernant le délai de garde et la mise aux enchères
 
 des objets trouvés dans le périmètre de l’entreprise.
@@ -1362,19 +1408,8 @@ Art. 64
 
 Abrogation du droit en vigueur
 
-La loi du 18 juin 1993 sur le transport de voyageurs13 est abrogée.
-
-13
-
-[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753
-annexe ch. 2]
-
-19
-
-745.1
+La loi du 18 juin 1993 sur le transport de voyageurs19 est abrogée.
 Art. 65
-
-Transport de voyageurs
 
 Disposition transitoire
 
@@ -1382,10 +1417,13 @@ Les membres de conseils d’administration ou d’organes comparables qui ne rem
 jusqu’à trois ans après l’entrée en vigueur de la présente loi, sans que l’entreprise
 perde son droit à l’indemnisation.
 Date de l’entrée en vigueur: 1er janvier 2010
-Art. 29, al. 1, let. d: 1er janvier 201214
+Art. 29, al. 1, let. d: 1er janvier 201220
 
-14
+19
+20
 
 20
 
+[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753
+annexe ch. 2]
 ACF du 4 nov. 2009 (RO 2009 5628)
