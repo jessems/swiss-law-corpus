@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "433.100"
 title: "Gesetz über die Unterstützung der Fortbildung Jugendlicher und Erwachsener im Kanton Graubünden"
 lang: "it"
-version: "1976-07-01"
-source: "https://www.lexfind.ch/tolv/46509/it"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/46513/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8720"
 format: "pdf"
 ---
@@ -12,117 +12,172 @@ format: "pdf"
 433.100
 
 Legge concernente l'incremento dell'istruzione
-complementare degli adolescenti e degli adulti nel
-Cantone dei Grigioni (Legge sull'istruzione
-complementare)
-accettata dal Popolo il 13 giugno 1976 1)
+complementare degli adolescenti e degli adulti nel Cantone
+dei Grigioni (Legge sull'istruzione complementare)
+del 13 giugno 1976 (stato 1 dicembre 2012)
 
-I.
+accettata dal Popolo il 13 giugno 19761)
 
-Generalità
-
+1. Generalità
 Art. 1
-Il Cantone appoggia quanto viene intrapreso per elevare la cultura popo- Scopo
-lare. Esso può concedere sussidi per manifestazioni e istituzioni che servono all'istruzione complementare degli adolescenti in età postscolastica e
-degli adulti.
-Art. 2 2)
-Sono versati sussidi a comuni, corporazioni di comuni, circoli e organiz- Organizzatori
-zazioni culturali e di utilità pubblica, quali le scuole per contadine e di
-economia domestica nonché le università popolari, purché gli enti interessati non conseguano alcun lucro e dipendano da sussidi. Per corsi di
-formazione complementare degli adolescenti in età postscolastica non si
-dovrebbero riscuotere rette o altre tasse oppure soltanto in misura modesta.
+Scopo
+1
+Il Cantone appoggia quanto viene intrapreso per elevare la cultura popolare. Esso
+può concedere sussidi per manifestazioni e istituzioni che servono all'istruzione
+complementare degli adolescenti in età postscolastica e degli adulti.
+Art. 2 *
+Organizzatori
+1
+Sono versati sussidi a comuni, corporazioni di comuni, circoli e organizzazioni culturali e di utilità pubblica, quali le scuole per contadine e di economia domestica
+nonché le università popolari, purché gli enti interessati non conseguano alcun lucro
+e dipendano da sussidi. Per corsi di formazione complementare degli adolescenti in
+età postscolastica non si dovrebbero riscuotere rette o altre tasse oppure soltanto in
+misura modesta.
 Art. 3
 Manifestazioni
+1
 Si versano sussidi:
-a) per un'istruzione complementare generica o d'economia domestica
-degli adolescenti, che approfondisca ed ampli l'insegnamento acquisito nella scuola popolare, prepari gli adolescenti alla vita pratica e
-promuova il loro sviluppo intellettuale e spirituale su base cristiana. Il
-Governo emana un programma quadro 3),
-b) per corsi e cicli di conferenze aperti a tutti gli adulti, che educhino e
-istruiscano i partecipanti in generale o in speciali rami della cultura,
-quali sarebbero corsi di lingue e di civica, temi scientifici, letteratura,
-arte, musica e folclore, problemi educativi e l'impiego del tempo li1) M 1. dic. 1975, 390; PGC 1975/76, 589
-2) Testo giusta art. 25 cif. 2 legge sulla promozione della cultura, CSC 494.300
-3) CSC 433.170
+a)
+per un'istruzione complementare generica o d'economia domestica degli adolescenti, che approfondisca ed ampli l'insegnamento acquisito nella scuola popolare, prepari gli adolescenti alla vita pratica e promuova il loro sviluppo intellettuale e spirituale su base cristiana. Il Governo emana un programma qua dro2),
+
+1)
+2)
+
+M 1° dic. 1975, 390; PGC 1975/76, 589
+CSC 433.170
+
+* Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 433.100
+b)
 
-Legge sull'istruzione complementare
-bero; per corsi artigiani e d'economia domestica; per biblioteche
-aperte al pubblico.
+per corsi e cicli di conferenze aperti a tutti gli adulti, che educhino e istruisca no i partecipanti in generale o in speciali rami della cultura, quali sarebbero
+corsi di lingue e di civica, temi scientifici, letteratura, arte, musica e folclore,
+problemi educativi e l'impiego del tempo libero; per corsi artigiani e d'economia domestica; per biblioteche aperte al pubblico.
 
-II.
-Presupposti
-
-Istruzione
-complementare
-a) Degli
-adolescenti
-
-b) Degli adulti
-
-Conteggi
-
-Prestazioni del Cantone
-
+2. Prestazioni del Cantone
 Art. 4
-Chi vuol ottenere sussidi cantonali in base alla presente legge deve presentare al Dipartimento dell'educazione, dopo la relativa pubblicazione di
-questo Dipartimento, un preventivo e il programma dell'insegnamento o
-della manifestazione comunicando il numero di partecipanti previsto. Il
-Governo può emanare disposizioni sul numero dei partecipanti.
-Art. 5
-Agli organizzatori dell'istruzione complementare degli adolescenti il
-Cantone può accordare nel quadro del preventivo sussidi pari a metà di
-tutte le spese computabili.
+Presupposti
+1
+Chi vuol ottenere sussidi cantonali in base alla presente legge deve presentare al
+Dipartimento dell'educazione, dopo la relativa pubblicazione di questo Dipartimento, un preventivo e il programma dell'insegnamento o della manifestazione comunicando il numero di partecipanti previsto. Il Governo può emanare disposizioni sul
+numero dei partecipanti.
+Art. 5 *
+
+Istruzione complementare
+a) Degli adolescenti
+1
+Agli organizzatori dell'istruzione complementare degli adolescenti il Cantone può
+accordare nel quadro del preventivo sussidi pari a metà di tutte le spese computabili.
 Art. 6
-Agli organizzatori dell'istruzione complementare degli adulti il Cantone
-può versare sussidi varianti dal 20 al 40 percento delle spese computabili.
-Il Governo stabilisce annualmente i singoli sussidi in base al credito concesso dal Gran Consiglio e alle richieste pervenute.
+b) Degli adulti
+1
+Agli organizzatori dell'istruzione complementare degli adulti il Cantone può versare sussidi varianti dal 20 al 40 percento delle spese computabili. Il Governo stabilisce annualmente i singoli sussidi in base al credito concesso dal Gran Consiglio e
+alle richieste pervenute.
 Art. 7
+Conteggi
 1
-I conteggi vanno presentati semestralmente per esame al Dipartimento
-dell'educazione entro il 31 marzo e il 31 ottobre con tutte le fatture quietanzate e un rapporto sullo svolgimento delle manifestazioni o sull'attività
-svolta dalle biblioteche. Anche i versamenti si fanno ogni semestre.
+I conteggi vanno presentati semestralmente per esame al Dipartimento dell'educazione entro il 31 marzo e il 31 ottobre con tutte le fatture quietanzate e un rapporto
+sullo svolgimento delle manifestazioni o sull'attività svolta dalle biblioteche. Anche i
+versamenti si fanno ogni semestre.
 2
-Ove siano ottenibili sussidi federali, il Dipartimento dell'educazione trasmette i conteggi agli organi competenti.
+Ove siano ottenibili sussidi federali, il Dipartimento dell'educazione trasmette i
+conteggi agli organi competenti.
 
-III.
-
-Esecuzione e entrata in vigore
-
-Esecuzione
-
+3. Esecuzione e entrata in vigore
 Art. 8
-Il Governo regola l'esecuzione della presente legge. 1)
-
-Entrata in vigore
-
-Art. 9
+Esecuzione
 1
-Il Governo stabilisce la data d'entrata in vigore della presente legge. 2)
-
-1) Vedi la OE, CSC 433.150
-2) Entrata in vigore il 1. lug. 1976 giusta DG 21 giu. 1976
+Il Governo regola l'esecuzione della presente legge. 1)
+1)
 
 2
 
-Legge sull'istruzione complementare
+Vedi la OE, CSC 433.150
 
 433.100
-
-A tal data sono abrogate tutte le disposizioni contrastanti della legislazione cantonale, e specialmente:
-a) la legge concernente le scuole complementari e l'istruzione degli
-adulti nel Cantone dei Grigioni (legge sulle scuole complementari),
-del 16 ottobre 1966 1),
-b) l'ordinanza sullo stipendio degli insegnanti e direttori di scuole complementari nel Cantone dei Grigioni, del 27 maggio 1969 2),
-c) il programma per le scuole complementari del Cantone dei Grigioni,
-del 28 ottobre 1968. 3)
+Art. 9
+Entrata in vigore
+1
+Il Governo stabilisce la data d'entrata in vigore della presente legge. 1)
 2
+A tal data sono abrogate tutte le disposizioni contrastanti della legislazione cantonale, e specialmente:
+a)
+la legge concernente le scuole complementari e l'istruzione degli adulti nel
+Cantone dei Grigioni (legge sulle scuole complementari), del 16 ottobre
+19662),
+b)
+l'ordinanza sullo stipendio degli insegnanti e direttori di scuole complementari
+nel Cantone dei Grigioni, del 27 maggio 19693),
+c)
+il programma per le scuole complementari del Cantone dei Grigioni, del 28 ottobre 1968.4)
 
-1) RC 1966, 224
-2) RC 1969, 132, RC 1970, 326, RC 1973, 326
-3) Non accolto nella RC e nella AGS
+1)
+2)
+3)
+4)
+
+Entrata in vigore il 1° lug. 1976 giusta DG 21 giu. 1976
+RC 1966, 224
+RC 1969, 132, RC 1970, 326, RC 1973, 326
+Non accolto nella RC e nella AGS
 
 3
+
+433.100
+
+Tabella modifiche - Secondo decisione
+Decisione
+13.06.1976
+28.09.1997
+19.10.2011
+
+4
+
+Entrata in vigore
+01.07.1976
+01.01.1998
+01.12.2012
+
+Elemento
+atto normativo
+Art. 2
+Art. 5
+
+Cambiamento
+prima versione
+revisione totale
+revisione totale
+
+Rimando AGS
+-
+
+433.100
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+Art. 2
+Art. 5
+
+Decisione
+13.06.1976
+28.09.1997
+19.10.2011
+
+Entrata in vigore
+01.07.1976
+01.01.1998
+01.12.2012
+
+Cambiamento
+prima versione
+revisione totale
+revisione totale
+
+Rimando AGS
+-
+
+5
