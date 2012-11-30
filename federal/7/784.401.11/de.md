@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Verordnung des UVEK vom 5. Oktober 2007 über Radio und Fernsehen"
 lang: "de"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20110201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20110201-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des UVEK
 
 784.401.11
 
-vom 5. Oktober 2007 (Stand am 1. Februar 2011)
+vom 5. Oktober 2007 (Stand am 1. Dezember 2012)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -165,9 +165,9 @@ Art. 1e
 
 Verbreitungszeitpunkt
 
-1 Die Veranstalter verbreiten eine Warnung in der Regel im Umfeld einer Nachrich-
+1 Die Veranstalter verbreiten eine Warnung in der Regel im Umfeld einer Nach-
 
-tensendung.
+richtensendung.
 2 Sie verbreiten eine bei nächster Gelegenheit zu verbreitende Warnung wie folgt:
 
 a.
@@ -402,6 +402,9 @@ Ausreichende Qualität
 1 Die Verbreitung eines zugangsberechtigten Programms darf von einer Fernmelde-
 
 dienstanbieterin nur so weit verzögert werden, als es technisch unvermeidbar ist.
+2 Bei
+
+der Verbreitung eines zugangsberechtigten Programms dürfen Fernmeldedienstanbieterinnen die Programmgestaltung des Veranstalters weder in inhaltlicher
 
 6
 
@@ -409,17 +412,14 @@ Radio und Fernsehen. V des UVEK
 
 784.401.11
 
-2 Bei
-
-der Verbreitung eines zugangsberechtigten Programms dürfen Fernmeldedienstanbieterinnen die Programmgestaltung des Veranstalters weder in inhaltlicher
 noch in formaler noch in zeitlicher Hinsicht ändern. Davon ausgenommen sind die
 Ausstrahlung von betriebsnotwendigen Mitteilungen und von behördlich angeordneten Bekanntmachungen nach Artikel 8 Absatz 3 RTVG.
-
 3 Die Qualität von Bild und Ton eines zugangsberechtigten Programms muss bei der
 
-subjektiven Beurteilung nach den Empfehlungen ITU-R-BT.500-12 (Bild) und ITUR-BS.1116-1 (Ton) der Internationalen Fernmeldeunion11 mindestens den Wert 3.6
-erreichen. Ausgenommen sind Fernsehprogramme, die für den mobilen Empfang
-bestimmt sind.12
+subjektiven Beurteilung nach den Empfehlungen ITU-R-BT.500-13 (Bild) und
+ITU-R-BS.1116-1 (Ton) der Internationalen Fernmeldeunion11 mindestens den
+Wert 3.6 erreichen. Ausgenommen sind Fernsehprogramme, die für den mobilen
+Empfang bestimmt sind.12
 4 Bei Verdacht auf Nichterfüllung der Qualitätsanforderung nach Absatz 3 kann das
 
 BAKOM von der Fernmeldedienstanbieterin verlangen, dass sie die Signalqualität
@@ -459,9 +459,9 @@ tungen nach diesem Artikel verantwortlich, als sie tatsächlich Einfluss auf die
 12
 13
 
-Der Text dieser Empfehlungen kann unter http://www.itu.int eingesehen werden.
-Fassung gemäss Ziff. I der V des UVEK vom 7. Jan. 2011, in Kraft seit 1. Febr. 2011
-(AS 2011 297).
+Der Text dieser Empfehlungen kann unter www.itu.int eingesehen werden.
+Fassung gemäss Ziff. I der V des UVEK vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6095).
 Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
 (AS 2010 1505).
 
@@ -509,43 +509,37 @@ c.
 die Miete und die Abschreibung der Sendeanlagen.
 
 3. Abschnitt: Investitionsbeiträge für neue Verbreitungstechnologien
-Art. 11
+Art. 1115
 
-Förderungswürdige Übertragungstechnologien
+Förderungswürdige Übertragungstechnologie
 (Art. 50 Abs. 2 RTVV)
 
-Investitionsbeiträge nach Artikel 58 RTVG können Veranstalter von Programmen
-mit einem Zugangsrecht für die folgenden drahtlos-terrestrischen Verbreitungstechnologien erhalten:
-
-14
-
-8
-
-a.
-
-Terrestrial Digital Audio Broadcasting (T-DAB);
-
-b.
-
-Digital Video Broadcasting - Terrestrial (DVB-T);
-
-c.
-
-Digital Video Broadcasting for Handheld Terminals (DVB-H).
-
-Fassung gemäss Ziff. I der V des UVEK vom 16. Sept. 2009, in Kraft seit 1. Okt. 2009
-(AS 2009 4737).
-
-Radio und Fernsehen. V des UVEK
-
-Art. 1215
-
-784.401.11
+Investitionsbeiträge nach Artikel 58 RTVG können konzessionierte Veranstalter für
+«Terrestrial Digital Audio Broadcasting (T-DAB)» erhalten.
+Art. 1216
 
 Anrechenbare Investitionen
 (Art. 51 Abs. 2 RTVV)
 
 Als Investition angerechnet werden die Aufwendungen für:
+
+14
+15
+16
+
+8
+
+Fassung gemäss Ziff. I der V des UVEK vom 16. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4737).
+Fassung gemäss Ziff. I der V des UVEK vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6095). Siehe auch die UeB am Schluss dieses Textes.
+Fassung gemäss Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1505).
+
+Radio und Fernsehen. V des UVEK
+
+784.401.11
+
 a.
 
 Anlagen für die Verbreitung, die Aufbereitung und die Zuführung des Sendesignals;
@@ -554,14 +548,14 @@ b.
 
 die Planung und die Errichtung von Verbreitungsnetzen.
 
-Art. 12a16
+Art. 12a17
 
 Beteiligungen an Investitionen eines Dritten
 
 Beteiligt sich ein Veranstalter an den Investitionen eines Dritten, der ein Sendernetz
 errichtet (Art. 51 Abs. 1 Bst. b RTVV), so hat dies in Form eines Darlehens zu
 erfolgen.
-Art. 12b17
+Art. 12b18
 
 Bestimmungsgemässe Verwendung der Investitionsbeiträge
 
@@ -571,9 +565,9 @@ Art. 13
 Verfahren
 (Art. 51 RTVV)
 
-1 Das BAKOM bestimmt jährlich einen Zeitpunkt, bis zu dem berechtigte Veranstal-
+1 Das BAKOM bestimmt jährlich einen Zeitpunkt, bis zu dem berechtigte Veran-
 
-ter ein Gesuch um Investitionsbeiträge einreichen können.
+stalter ein Gesuch um Investitionsbeiträge einreichen können.
 2 Es gibt den Zeitpunkt sechs Monate im Voraus bekannt und legt fest, welche
 
 Unterlagen dem Gesuch beizulegen sind. Es kann eine kürzere Frist ansetzen, wenn
@@ -591,24 +585,6 @@ bar, wenn zwischen 20 und 35 Prozent des potenziellen Publikums über ein geeign
 nologie im Versorgungsgebiet als finanzierbar gilt und wann der Anspruch des
 Veranstalters auf den Beitrag endet. Der Grenzwert wird ausgedrückt in der Anzahl
 Personen, die im Versorgungsgebiet über ein geeignetes Empfangsgerät verfügen.
-
-15
-16
-17
-
-Fassung gemäss Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
-(AS 2010 1505).
-Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
-(AS 2010 1505).
-Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
-(AS 2010 1505).
-
-9
-
-784.401.11
-
-Fernmeldeverkehr
-
 3 Der Beitrag wird letztmals in dem Jahr ausbezahlt, in dem der in der Beitragsver-
 
 fügung festgelegte Grenzwert erreicht wird.
@@ -622,6 +598,19 @@ verfügen, ist die Erhebung der Stiftung für Nutzungsforschung.
 RTVV) beginnt mit dem Jahr der ersten Abschreibung der Investitionen durch den
 Veranstalter oder mit der erstmaligen Zahlung einer Abgeltung des Veranstalters an
 Dritte. Massgebend ist der frühere der beiden Zeitpunkte.
+17
+18
+
+Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1505).
+Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1505).
+
+9
+
+784.401.11
+
+Fernmeldeverkehr
 
 4. Kapitel: Veröffentlichung von Ergebnissen der Nutzungsforschung
 Art. 15
@@ -657,12 +646,6 @@ die Werte für welche Programme veröffentlicht werden müssen.
 
 programmen ausgewiesen werden.
 
-10
-
-Radio und Fernsehen. V des UVEK
-
-784.401.11
-
 5. Kapitel: Ereignisse von erheblicher gesellschaftlicher Bedeutung
 Art. 17
 (Art. 73 Abs. 2 RTVG)
@@ -673,21 +656,29 @@ Anhang 2 geführt.
 
 Ständigen Ausschuss des Europarats.
 
+10
+
+Radio und Fernsehen. V des UVEK
+
+784.401.11
+
 6. Kapitel: Inkrafttreten
 Art. 18
 Diese Verordnung tritt am 1. November 2007 in Kraft.
 
-Übergangsbestimmung der Änderung vom 16. September 200918
-Ein Veranstalter mit einer Konzession nach Artikel 10 Absatz 1 und 3 des Bundesgesetzes vom 21. Juni 199119 über Radio und Fernsehen hat Anrecht auf einen
-Beitrag nach Artikel 57 Absatz 1 RTVG, wenn sein jährlicher Betriebsaufwand für
-die Verbreitung des Programms und die Zuführung des Sendesignals mehr als
-0.75 Franken je versorgte Person ab 15 Jahren beträgt.
+Übergangsbestimmung der Änderung vom 16. September 200919
+Übergangsbestimmung zur Änderung vom 7. November 201220
+Wer bis zum Inkrafttreten der Änderung vom 7. November 2012 Investitionsbeiträge
+nach bisherigem Recht für «Digital Video Broadcasting – Terrestrial (DVB-T)»
+erhalten hat, wird für Aufwendungen, die bis zum 30. Juni 2013 für den Ausbau des
+Sendernetzes getätigt werden, gemäss Artikel 58 RTVG unterstützt.
 
-18
 19
+20
 
-AS 2009 4737
-AS 1992 601
+AS 2009 4737. Aufgehoben durch Ziff. II der V des UVEK vom 7. Nov. 2012, mit
+Wirkung seit 1. Dez. 2012 (AS 2012 6095).
+AS 2012 6095
 
 11
 
@@ -837,7 +828,7 @@ Final des schweizerischen Fussball-Cups
 
 –
 
-Finalspiele der Europäischen Fussball-Vereinsmeisterschaften (ChampionsLeague, UEFA-Cup20) bei schweizerischer Beteiligung
+Finalspiele der Europäischen Fussball-Vereinsmeisterschaften (ChampionsLeague, UEFA-Cup21) bei schweizerischer Beteiligung
 
 3. Eishockey
 –
@@ -886,7 +877,7 @@ Tour de Suisse
 
 8. Eidgenössisches Schwing- und Älplerfest
 
-20
+21
 
 14
 

@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Ordinanza del DATEC del 5 ottobre 2007 sulla radiotelevisione"
 lang: "it"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20110201-it-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20121201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla radiotelevisione
 
 784.401.11
 
-del 5 ottobre 2007 (Stato 1° febbraio 2011)
+del 5 ottobre 2007 (Stato 1° dicembre 2012)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -71,7 +71,7 @@ RS 784.40
 2
 RS 784.401
 3
-Nuovo testo giusta il n. I dell'O del DATEC del 7 gen. 2011, in vigore dal 1° feb. 2011
+Nuovo testo giusta il n. I dell’O del DATEC del 7 gen. 2011, in vigore dal 1° feb. 2011
 (RU 2011 297).
 
 1
@@ -146,7 +146,7 @@ c.
 
 provvedono alla formazione dei collaboratori incaricati.
 
-Introdotto dal n. I dell'O del DATEC del 7 gen. 2011, in vigore dal 1° feb. 2011
+Introdotto dal n. I dell’O del DATEC del 7 gen. 2011, in vigore dal 1° feb. 2011
 (RU 2011 297).
 RS 520.12
 RS 520.12
@@ -415,9 +415,9 @@ l’attività e di comunicati ordinati dalle autorità ai sensi dell’articolo 
 LRTV.
 3 Il risultato della valutazione soggettiva della qualità delle immagini e dell’audio di
 
-un programma con diritti d’accesso effettuata conformemente alle raccomandazioni UIT-R-BT.500-12 (qualità immagini) e UIT-R-BS.1116-1 (qualità audio)
-dell’Unione internazionale delle telecomunicazioni11 deve corrispondere almeno a
-3,6. Fanno eccezione i programmi televisivi destinati alla ricezione mobile.12
+un programma con diritti d’accesso effettuata conformemente alle raccomandazioni
+UIT-R-BT.500-13 (qualità immagini) e UIT-R-BS.1116-1 (qualità audio) dell’Unione internazionale delle telecomunicazioni11 deve corrispondere almeno a 3,6.
+Fanno eccezione i programmi televisivi destinati alla ricezione mobile.12
 4 Se sospetta che i requisiti di qualità di cui al capoverso 3 non siano soddisfatti,
 
 l’UFCOM può pretendere che il fornitore di servizi di telecomunicazione misuri la
@@ -457,9 +457,9 @@ aspetti tecnici della trasmissione.
 12
 13
 
-Il contenuto delle raccomandazioni può essere consultato su: http://www.itu.int
-Nuovo testo giusta il n. I dell'O del DATEC del 7 gen. 2011, in vigore dal 1° feb. 2011
-(RU 2011 297).
+Il contenuto delle raccomandazioni può essere consultato su: www.itu.int
+Nuovo testo giusta il n. I dell’O del DATEC del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6095).
 Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
 (RU 2010 1505).
 
@@ -508,37 +508,27 @@ l’affitto e l’ammortamento degli impianti di trasmissione.
 
 Sezione 3:
 Contributi agli investimenti per nuove tecnologie di diffusione
-Art. 11
+Art. 1115
 
-Tecnologie di diffusione degne di promozione
+Tecnologia di diffusione degna di promozione
 (art. 50 cpv. 2 ORTV)
 
-Le emittenti di programmi con diritto d’accesso possono ricevere contributi agli
-investimenti secondo l’articolo 58 LRTV per le seguenti tecnologie di diffusione via
-etere:
+Le emittenti concessionarie possono ricevere contributi agli investimenti secondo
+l’articolo 58 LRTV per il «Terrestrial Digital Audio Broadcasting (T-DAB)».
 
 14
+15
 
 8
 
-a.
-
-Terrestrial Digital Audio Broadcasting (T-DAB);
-
-b.
-
-Digital Video Broadcasting - Terrestrial (DVB-T);
-
-c.
-
-Digital Video Broadcasting for Handheld Terminals (DVB-H).
-
 Nuovo testo giusta il n. I dell’O del DATEC del 16 set. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4737).
+Nuovo testo giusta il n. I dell’O del DATEC del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6095). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
 
 Radiotelevisione. O del DATEC
 
-Art. 1215
+Art. 1216
 
 784.401.11
 
@@ -555,13 +545,13 @@ b.
 
 la pianificazione e la realizzazione di reti di diffusione.
 
-Art. 12a16
+Art. 12a17
 
 Partecipazione agli investimenti di terzi
 
 La partecipazione, da parte di un’emittente, agli investimenti in una rete di trasmettitori realizzata da terzi (art. 51 cpv. 1 lett. b ORTV) deve avvenire sotto forma di
 prestito.
-Art. 12b17
+Art. 12b18
 
 Utilizzo dei contribuiti agli investimenti conforme allo scopo
 previsto
@@ -595,9 +585,9 @@ a partire dal quale la tecnologia di diffusione è da considerarsi finanziabile 
 diritto dell’emittente al contributo decade. Il valore limite è espresso in numero di
 persone che dispongono di un apparecchio di ricezione adeguato nella zona di copertura.
 
-15
 16
 17
+18
 
 Nuovo testo giusta il n. I dell’O del DATEC del 12 apr. 2010, in vigore dal
 1° mag. 2010 (RU 2010 1505).
@@ -681,18 +671,20 @@ Capitolo 6: Entrata in vigore
 Art. 18
 La presente ordinanza entra in vigore il 1° novembre 2007.
 
-Disposizione transitoria della modifica del 16 settembre 200918
-Ha diritto a un contributo secondo l’articolo 57 capoverso 1 LRTV l’emittente
-titolare di una concessione secondo l’articolo 10 capoversi 1 e 3 della legge federale
-del 21 giugno 199119 sulla radiotelevisione le cui spese d’esercizio annue per la
-diffusione del programma e il trasporto del segnale d’emissione superano
-0.75 franchi per utente di 15 anni e più.
+Disposizione transitoria della modifica del 16 settembre 200919
+Disposizione transitoria relativa alla modifica del 7 novembre 201220
+Conformemente all’articolo 58 LRTV, chi in base alla normativa vigente fino al
+momento dell’entrata in vigore della modifica del 7 novembre 2012 aveva ricevuto
+contributi agli investimenti per il «Digital Video Broadcasting – Terrestrial
+(DVB-T)» ottiene un sussidio per i costi di ampliamento della rete di trasmettitori
+insorti entro il 30 giugno 2013.
 
-18
 19
+20
 
-RU 1992 601
-RU 2009 4737
+RU 2009 4737. Abrogato dal n. I dell’O del DATEC del 7 nov. 2012, con effetto dal
+1° dic. 2012 (RU 2012 6095).
+RU 2012 6095
 
 11
 
@@ -870,7 +862,7 @@ Finale della coppa svizzera di calcio
 –
 
 Finali dei tornei europei di calcio per squadre di club (Champions League,
-Coppa Uefa20), in caso di partecipazione di una squadra svizzera
+Coppa Uefa21), in caso di partecipazione di una squadra svizzera
 
 3. Hockey su ghiaccio
 –
@@ -919,7 +911,7 @@ Tour de Suisse
 
 8. Festa federale di lotta svizzera e dei giochi alpestri
 
-20
+21
 
 14
 
