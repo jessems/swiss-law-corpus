@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20121001-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er octobre 2012)
+du 4 avril 2007 (Etat le 1er décembre 2012)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -768,8 +768,9 @@ du 21 déc. 2011 (RO 2012 349), du 30 janv. 2012 (RO 2012 701), du 29 fév. 2012
 (RO 2012 953), du 27 mars 2012 (RO 2012 1603), de la DGD du 25 avril 2012
 (RO 2012 2395), du DFF du 27 avril 2012 (RO 2012 2581), de la DGD du 29 mai 2012,
 (RO 2012 3135), du 26 juin 2012 (RO 2012 3779), du 27 juil. 2012 (RO 2012 4171), du
-27 août 2012 (RO 2012 4581), du DFF du 21 sept. 2012 (RO 2012 5273) et de la DGD du
-26 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5419).
+27 août 2012 (RO 2012 4581), du DFF du 21 sept. 2012 (RO 2012 5273), de la DGD du
+26 sept. 2012 (RO 2012 5419) et du 28 nov. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6799).
 RS 632.10 annexe
 
 11
@@ -832,10 +833,6 @@ n’excédant pas 100 g et d’une longueur n’excédant pas 20 cm
 
 Emploi
 
-Taux du droit
-Fr. par 100 kg
-brut
-
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
@@ -858,9 +855,6 @@ lapins et les volailles
 domestiques)
 pour la fabrication
 de gélatine
-
-—.10
-
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
@@ -885,10 +879,15 @@ pour l’élevage piscicole
 de poissons de
 consommation
 
-—.10
+Taux du droit
+Fr. par 100 kg
+brut
 
 —.10
 
+—.10
+
+—.10
 —.10
 
 —.10
@@ -923,6 +922,43 @@ d’engraissement
 œufs de transformation
 destinés à l’industrie
 alimentaire
+
+50.—
+
+œufs de transformation
+destinés à l’industrie
+alimentaire, pour la
+production de jaunes
+d’œufs liquides entrant
+dans la fabrication
+industrielle de produits
+du numéro de tarif
+2103.9000
+pour la fabrication
+industrielle de produits
+du numéro du
+tarif 2103.9000
+pour la fabrication de
+fourrages pour animaux
+autres que de rente
+(Sont considérés comme animaux de rente:
+les animaux des espèces
+chevaline, bovine,
+porcine, ovine et
+caprine, ainsi que les
+lapins et les volailles
+domestiques)
+pour la production de
+fleurs coupées par
+forçage
+pour la fabrication de
+succédanés du café
+pour la fabrication de
+confitures
+pour la fabrication
+de spiritueux
+
+1.—
 
 0405.
 0407.
@@ -978,50 +1014,13 @@ Cerises
 29 10
 29 11
 
-œufs de transformation
-destinés à l’industrie
-alimentaire, pour la
-production de jaunes
-d’œufs liquides entrant
-dans la fabrication
-industrielle de produits
-du numéro de tarif
-2103.9000
-pour la fabrication
-industrielle de produits
-du numéro du
-tarif 2103.9000
-pour la fabrication de
-fourrages pour animaux
-autres que de rente
-(Sont considérés comme animaux de rente:
-les animaux des espèces
-chevaline, bovine,
-porcine, ovine et
-caprine, ainsi que les
-lapins et les volailles
-domestiques)
-pour la production de
-fleurs coupées par
-forçage
-pour la fabrication de
-succédanés du café
-pour la fabrication de
-confitures
-pour la fabrication
-de spiritueux
-
 Taux du droit
 Fr. par 100 kg
 brut
 
-50.—
-
 20.––
 1.—
 35.—
-
-1.—
 
 1.—
 
@@ -1272,7 +1271,7 @@ exempt
 1.85
 ––.10
 —.50
-1.50
+––.85
 
 —.60
 
@@ -1407,19 +1406,19 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-2.50
+1.50
 
 exempt
 
-3.—
+1.50
 
-3.––
+exempt
 
-3.––
+exempt
 
-3.––
+1.50
 
-3.––
+exempt
 
 20.—
 20.—
@@ -1611,8 +1610,6 @@ corn flakes
 
 10.—
 
-—.60
-
 pour usages techniques
 
 1.—
@@ -1649,15 +1646,17 @@ pour l’alimentation
 humaine
 pour usages techniques
 
-1.00
+––.35
 
-7.20
+6.40
+
+—.60
 
 10.—
 —.20
 
 10.—
-7.80
+6. —
 
 10.—
 10.—
@@ -1762,11 +1761,12 @@ techniques
 pour usages techniques
 pour usages techniques
 pour usages techniques
-pour l’extraction d’huile
-et la fabrication industrielle de produits du
-no de tarif 2103.9000
-pour l’extraction d’huile
-et la fabrication
+pour l’extraction
+d’huile et la fabrication
+industrielle de produits
+du no de tarif 2103.9000
+pour l’extraction
+d’huile et la fabrication
 industrielle de produits
 du numéro du tarif
 2103.9000
@@ -1782,7 +1782,7 @@ brut
 10.—
 exempt
 
-—.70
+exemp
 
 1.85
 
@@ -1813,8 +1813,8 @@ Emploi
 
 Graines de tournesol
 
-pour l’extraction d’huile
-et la fabrication
+pour l’extraction
+d’huile et la fabrication
 industrielle de produits
 du numéro du tarif
 2103.9000
@@ -2170,6 +2170,10 @@ huiles ou fractions du no 1509
 
 Emploi
 
+Taux du droit
+Fr. par 100 kg
+brut
+
 pour raffinage subséquent et puis fabrication
 de graisses et huiles
 alimentaires
@@ -2181,13 +2185,7 @@ pour la fabrication
 de graisses et d’huiles
 alimentaire
 
-Taux du droit
-Fr. par 100 kg
-brut
-
 140.90
-
-144.90
 
 pour la fabrication
 de graisses et d’huiles
@@ -2202,6 +2200,8 @@ pour usages techniques
 pour usages techniques
 
 1.—
+
+144.90
 
 23
 
@@ -3027,8 +3027,7 @@ pour usages techniques
 
 2.—
 
-utilisé comme substance
-nutritive pour les
+utilisé comme substance nutritive pour les
 bactéries lors de la
 fabrication de produits
 pharmaceutiques
@@ -3045,8 +3044,9 @@ industrielle
 pour la mise en œuvre
 industrielle
 pour la mise en œuvre
-et conditionnement dans
-des récipients hermétiquement fermés
+et conditionnement
+dans des récipients
+hermétiquement fermés
 n’excédant pas 5 kg
 ainsi que fabrication
 industrielle de poudre
@@ -3115,7 +3115,6 @@ Jus de raisin, non concentré, non
 61 11 fermenté, sans addition d’alcool, en
 récipients d’une contenance
 excédant 3 l
-
 2009.
 
 Jus autres que de fruits tropicaux,
@@ -3274,15 +3273,6 @@ d’extraits,
 de poudre et de flocons
 pour l’industrie alimentaire
 pour la mise en œuvre
-
-Taux du droit
-Fr. par 100 kg
-brut
-
-1.—
-
-10.—
-
 pour la fabrication
 industrielle de produits
 du numéro du tarif
@@ -3297,9 +3287,6 @@ condiments pour
 potages, etc.)
 pour la fabrication de
 gommes à mâcher
-
-10.—
-
 pour la mise en œuvre,
 autre que pour la
 fabrication de boissons
@@ -3323,13 +3310,22 @@ pour l’utilisation
 comme adjuvant de
 panification
 
-4.—
+Taux du droit
+Fr. par 100 kg
+brut
+
+1.—
+
+10.—
+10.—
 
 ––.10
 ––.10
 20.—
 
 ––.10
+
+4.—
 
 18.—
 
@@ -3354,9 +3350,11 @@ Préparations d’aliments pour animaux
 90 81 sans valeur nutritive
 90 82 Remarque:
 90 89
-Indiquer dans la déclaration en douane d’importation le nom du produit
-selon l’autorisation de la Station de
-recherche Agroscope LiebefeldPosieux ALP.
+Indiquer dans la déclaration en
+douane d’importation le nom du
+produit selon l’autorisation de la
+Station de recherche Agroscope
+Liebefeld-Posieux ALP.
 2903.
 Chloroforme (trichlorométhane),
 13 00 technique
@@ -3424,10 +3422,11 @@ raffinage ou synthèse
 pour la fabrication de
 cétènes ou de dicétènes
 pour la fabrication de
-produits auxiliaires pour
-l’industrie textile, ainsi
-que pour l’enduction de
-papiers dits «autocopiants»
+produits auxiliaires
+pour l’industrie textile,
+ainsi que pour
+l’enduction de papiers
+dits «autocopiants»
 pour la mise en œuvre
 
 1.50
@@ -3582,11 +3581,6 @@ ou de présentoirs
 
 ––.10
 
-—.10
-
-––.10
-––.10
-
 pour la fabrication
 de cartons d’emballages
 ou de présentoirs
@@ -3600,6 +3594,11 @@ cigarettes (hinge
 lid/HL)
 
 6.—
+
+—.10
+
+––.10
+––.10
 
 631.012
 
@@ -4120,12 +4119,12 @@ Rubans en tissu de fibres synthétiques
 Bonneterie de jute, imprégnée de
 91 00 caoutchouc naturel par immersion, en
 pièces
-Etoffes pour cardes, avec intercalation
 5911.
+Etoffes pour cardes, avec intercalation
 10 00 ou recouvrement de caoutchouc ou de
 matières similaires
-Autres étoffes de bonneterie de coton
 6006.
+Autres étoffes de bonneterie de coton
 21 00
 23 00
 
@@ -4301,30 +4300,23 @@ filtres
 48.—
 
 pour la fonte et la
-récupération des métaux
-précieux
-pour la fonte et la
-récupération des métaux
-précieux
-pour la fonte et la
-récupération des métaux
-précieux
-pour la fonte et la
-récupération des métaux
-précieux
+récupération des métaux précieux
 pour la fonte et la
 récupération des métaux précieux
 pour la fonte et la
-récupération des métaux
-précieux
+récupération des métaux précieux
 pour la fonte et la
 récupération des métaux précieux
 pour la fonte et la
-récupération des métaux
-précieux
+récupération des métaux précieux
 pour la fonte et la
-récupération des métaux
-précieux
+récupération des métaux précieux
+pour la fonte et la
+récupération des métaux précieux
+pour la fonte et la
+récupération des métaux précieux
+pour la fonte et la
+récupération des métaux précieux
 pour découpage au
 shredder
 pour la fabrication de

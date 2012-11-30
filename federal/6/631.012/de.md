@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20121001-de-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20121201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Oktober 2012)
+vom 4. April 2007 (Stand am 1. Dezember 2012)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -724,9 +724,9 @@ OZD vom 28. Nov. 2011 (AS 2011 5921), vom 21. Dez. 2011 (AS 2012 349), vom 30.
 Jan. 2012 (AS 2012 701), vom 29. Febr. 2012 (AS 2012 953), vom 27. März 2012
 (AS 2012 1603), vom 25. April 2012 (AS 2012 2395), der V des EFD vom 27. April 2012
 (AS 2012 2581), der V der OZD vom 29. Mai 2012 (AS 2012 3135), vom 26. Juni 2012
-(AS 2012 3779), vom 27. Juli 2012 (AS 2012 4171), vom 27. Aug. 2012, in Kraft seit 1.
-Sept. 2012 (AS 2012 4581), der V des EFD vom 21. Sept. 2012 (AS 2012 5273) und der
-V der OZD vom 26. Sept. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 5419).
+(AS 2012 3779), vom 27. Juli 2012 (AS 2012 4171), vom 27. Aug. 2012 (AS 2012 4581),
+der V des EFD vom 21. Sept. 2012 (AS 2012 5273), der V der OZD vom 26. Sept. 2012
+(AS 2012 5419) und vom 28. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6799).
 SR 632.10 Anhang
 
 631.012
@@ -1201,12 +1201,12 @@ frei
 1.85
 ––.10
 —.50
-1.50
+––.85
 ––.60
-2.50
+1.50
 frei
-3.––
-3.––
+1.50
+frei
 
 631.012
 
@@ -1309,9 +1309,9 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-3.––
-3.––
-3.––
+frei
+1.50
+frei
 20.—
 20.—
 20.—
@@ -1431,7 +1431,7 @@ Futtermittelanfall
 10.—
 
 10.—
-7.20
+6.40
 
 631.012
 
@@ -1528,8 +1528,8 @@ Zwecken
 
 40.—
 10.—
-1.—
-7.80
+––.35
+6.––
 10.—
 10.—
 10.—
@@ -1653,7 +1653,7 @@ brutto
 1.50
 10.—
 frei
-––.70
+frei
 1.85
 
 1.—
