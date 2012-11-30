@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordonnance du DFI du 30 mai 2011 sur les tableaux des stupéfiants, des substances psychotropes, des précurseurs et des adjuvants chimiques (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)"
 short: "OTStup-DFI"
 lang: "fr"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20111201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20111201-fr-pdf-a.pdf"
+version: "2012-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20121201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 sur les tableaux des stupéfiants, des substances
 psychotropes, des précurseurs et des adjuvants chimiques
 (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)
-du 30 mai 2011 (Etat le 1er décembre 2011)
+du 30 mai 2011 (Etat le 1er décembre 2012)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 3, al. 1, de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants
@@ -5875,13 +5875,14 @@ des substituants alkyl, alkoxy, alkylènedioxy, haloalkyl ou halide, encore
 substitués ou non dans le cycle phényl par un ou plusieurs autres substituants univalents;
 – Substitution en position 3 avec un substituant alkyl;
 – Substitution au niveau de l’atome NH2-amino avec des groupes alkyl ou
-dialkyl, ou en incluant l’atome NH2-amino dans une structure cyclique.
 
 7
+
 8
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 21 nov. 2011, en vigueur depuis le
-1er déc. 2011 (RO 2011 5649).
+Nouvelle teneur selon le ch. I de l’O du DFI du 21 nov. 2011 (RO 2011 5649). Mise à
+jour selon le ch. I de l’O du DFI du 20 nov. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6803).
 RS 812.121.1
 
 41
@@ -5894,6 +5895,7 @@ Substances thérapeutiques
 
 Désignation
 
+dialkyl, ou en incluant l’atome NH2-amino dans une structure cyclique.
 Les naphthylpyrovalérones ne sont pas soumises au contrôle tel que prévu
 aux chapitres 5 et 6 de l’ordonnance du 25 mai 2011 sur le contrôle des
 stupéfiants, pour autant qu’elles soient utilisées à des fins industrielles par
@@ -5940,7 +5942,7 @@ d’autorisation d’importer ou d’exporter.
 Naphthylméthylindènes
 Toute substance (à l’exception des substances soumises à contrôle figurant
 dans les tableaux a, b, d, f et g) structurellement dérivée du 1-(1naphthylméthyl)indène du fait de la substitution en position 3 du cycle
-indène par l’alkyl, alkényl, cycloalkylméthyl, cycloalkyléthyl ou 2-(4morpholinyl)éthyl, indépendamment d’autres substitutions dans le cycle
+indène par l’alkyl, alkényl, cycloalkylméthyl, cycloalkyléthyl ou 2-(4-
 
 42
 
@@ -5952,6 +5954,7 @@ Numéro
 
 Désignation
 
+morpholinyl)éthyl, indépendamment d’autres substitutions dans le cycle
 indène à n’importe quelle extension, indépendamment d’autres substitutions
 dans le cycle naphthyl à n’importe quelle extension.
 Les naphthylméthylindènes ne sont pas soumis au contrôle tel que prévu aux
@@ -5961,7 +5964,7 @@ de substances inférieures ou égales à 100 g, ces entreprises n’ont pas beso
 d’autorisation d’importer ou d’exporter.
 6
 
-Phenyacétylindoles
+Phénylacétylindoles
 Toute substance (à l’exception des substances soumises à contrôle figurant
 dans les tableaux a, b, d, f et g) structurellement dérivée du 3phenylacétylindole par la substitution au niveau de l’atome d’azote du cycle
 indole avec de l’alkyl, de l’alkényl, du cycloalkylméthyl, du cycloalkyléthyl
@@ -6261,6 +6264,8 @@ MDAI
 
 Ordonnance sur les tableaux des stupéfiants
 
+812.121.11
+
 Numéro
 
 Désignation
@@ -6313,13 +6318,310 @@ Diphényl(pyrrolidin-2-yl)méthanol
 
 59
 
-6,7-Méthylenedioxy-aminotétraline
+6,7-Méthylènedioxy-aminotétraline
 MDAT
-5,6,7,8-Tétrahydrobenzo[f][1,3]benzodioxol-7-amine
+5,6,7,8-Tétrahydrobenzo[f][1,3]benzodioxol-6-amine
+
+60
+
+2C-C
+4-Chloro-2,5-diméthoxyphénéthylamine
+1-(4-Chloro-2,5-diméthoxyphényl)-2-aminoéthane
+
+61
+
+4-Chloro-2,5-diméthoxy-N-(2-méthoxybenzyl)phénéthylamine
+25C-NBOMe
+2-(4-Chloro-2,5-diméthoxyphényl)-N-(2-méthoxybenzyl)éthanamine
+
+62
+
+4-Iodo-2,5-diméthoxy-N-(2-méthoxybenzyl) phénéthylamine
+25I-NBOMe
+2-(4-Iodo-2,5-diméthoxyphényl)-N-(2-méthoxybenzyl)éthanamine
+
+63
+
+AM-1220
+[1-[(1-Méthylpipéridin-2-yl)méthyl]-1H-indol-3-yl]-(naphthalén-1-yl)
+méthanone
+(1-[(1-Méthyl-2-pipéridinyl)méthyl]-1H-indol-3-yl)-1-naphthylméthanone
+47
 
 812.121.11
 
-47
+Substances thérapeutiques
+
+Numéro
+
+Désignation
+
+64
+
+AM-1248
+1-[(N-Méthylpipéridin-2-yl)méthyl]-3-(adamant-1-oyl)indole
+
+65
+
+AM-2232
+1-(4-Cyanobutyl)-3-(1-naphthoyl)indole
+
+66
+
+AM-2233
+1-[(N-méthylpipéridin-2-yl)méthyl]-3-(2-iodobenzoyl)indole
+
+67
+
+AB001
+1-Pentyl-3-(1-adamantyl)indole
+
+68
+
+MAM-2201
+[1-(5-Fluoropentyl)-1H-indol-3-yl](4-méthyl-1-naphthyl)méthanone
+
+69
+
+A-796,260
+1-(2-Morpholin-4-yléthyl)-1H-indol-3-yl]-(2,2,3,3tétraméthylcyclopropyl)méthanone
+
+70
+
+A-836,339
+N-[3-(2-méthoxyéthyl)-4,5-diméthyl-1,3-thiazol-2-ylidène]-2,2,3,3tétraméthylcyclopropane-1-carboxamide
+
+71
+
+AKB-48
+N-(Adamant-1-yl)-1-pentyl-1H-indazole-3-carboxamide
+
+72
+
+CB-13
+1-Naphthyl[4-(pentyloxy)-1-naphthalényl]méthanone
+
+73
+
+UR-144
+(1-Pentyl-1H-indol-3-yl)(2,2,3,3-tétraméthylcyclopropyl)méthanone
+
+74
+
+STS-135
+1-(5-Fluoropentyl)-N-tricyclo[3.3.1.13,7] déc-1-yl-1H-indol-3-carboxamide
+
+75
+
+XLR-11
+(1-(5-Fluoropentyl)-1H-indol-3-yl)(2,2,3,3-tétraméthylcyclopropyl)
+méthanone
+
+76
+
+URB-597
+[3-(3-Carbamoylphényl)phényl] N-cyclohéxylcarbamate
+
+77
+
+URB-754
+6-Méthyl-2-[(4-méthylphényl)amino]-1-benzoxazin-4-one
+
+78
+
+4-Acétoxy-N,N-diallyltryptamine
+4-AcO-DALT
+3-[2-(Diprop-2-èn-1-ylamino)éthyl]-1H-indol-4-yl acétate
+
+48
+
+Ordonnance sur les tableaux des stupéfiants
+
+Numéro
+
+Désignation
+
+79
+
+4-Acétoxy-N,N-diéthyltryptamine
+4-AcO-DET
+3-(2-Diéthylaminoéthyl)-1H-indol-4-yl acétate
+
+80
+
+4-Acétoxy-N,N-diisopropyltryptamine
+4-AcO-DIPT
+3-[2-[bis(1-Méthyléthyl)amino]éthyl]-1H-indol-4-ole acétate
+
+81
+
+4-Acétoxy-N,N-dipropyltryptamine
+4-AcO-DPT
+
+82
+
+4-Hydroxy-N-méthyl-N-éthyltryptamine
+4-HO-MET
+3-(2-(Ethyl(méthyl)amino)éthyl)-1H-indol-4-ole
+
+83
+
+4-Hydroxy-N-méthyl-N-isopropyltryptamine
+4-HO-MIPT
+3-(2-[Isopropyl(méthyl)amino]éthyl)-1H-indol-4-ole
+
+84
+
+4-Méthoxy-N-méthyl-N-isopropyltryptamine
+4-MeO-MiPT
+N-[2-(4-Méthoxy-1H-indol-3-yl)éthyl]-N-méthylpropan-2-amine
+
+85
+
+5-Méthoxy-N-méthyl-N-isopropyltryptamine
+5-MeO-MiPT
+N-[2-(5-Méthoxy-1H-indol-3-yl)éthyl]-N-méthylpropan-2-amine
+
+86
+
+5-Méthoxy-N,N-diisopropyltryptamine
+5-MeO-DiPT
+3-[2-(Diisopropylamino)éthyl]-5-méthoxyindole
+
+87
+
+5-Méthoxy-N,N-diméthyltryptamine
+5-MeO-DMT
+5-Méthoxy-N,N-diméthyl-1H-indol-3-éthanamine
+
+88
+
+5-Méthoxy-N,N-diallyltryptamine
+5-MeO-DALT
+5-Méthoxy-N,N-di-2-propèn-1-yl-1H-indol-3-éthanamine
+
+89
+
+Camphétamine
+N-Méthyl-3-phényl-3-norbornan-2-amine
+
+90
+
+Éthylphénidate
+EP
+(RS)-Éthyl 2-phényl-2-pipéridin-2-ylacétate
+
+91
+
+4-Fluorotropacocaïne
+pFBT
+(8-Méthyl-8-azabicyclo[3.2.1]octan-3-yl)-4-fluorobenzoate
+
+812.121.11
+
+49
+
+812.121.11
+
+Substances thérapeutiques
+
+Numéro
+
+Désignation
+
+92
+
+3-Fluorotropacocaïne
+mFBT
+(8-Méthyl-8-azabicyclo[3.2.1]octan-3-yl)-3-fluorobenzoate
+
+93
+
+2-Fluorotropacocaïne
+oFBT
+(8-Méthyl-8-azabicyclo[3.2.1]octan-3-yl)-2-fluorobenzoate
+
+94
+
+m-Méthoxyéthylamphétamine
+N-Éthyl-1-(3-méthoxyphényl)propan-2-amine
+
+95
+
+o-Méthoxyéthylamphétamine
+N-Éthyl-1-(2-méthoxyphényl)propan-2-amine
+
+96
+
+4-Méthylamphétamine
+4-MA
+1-(4-Méthylphényl)propan-2-amine
+
+97
+
+3-Méthylamphétamine
+3-MA
+1-(3-Méthylphényl)propan-2-amine
+
+98
+
+Méthylbenzylpipérazine
+MBZP
+1-Benzyl-4-méthylpipérazine
+
+99
+
+5-(2-Aminopropyl)-2,3-dihydrobenzofurane
+5-APDB
+1-(2,3-Dihydro-1-benzofuran-5-yl)propan-2-amine
+
+100
+
+6-(2-Aminopropyl)-2,3-dihydrobenzofurane
+6-APDB
+1-(2,3-Dihydro-1-benzofuran-6-yl)propan-2-amine
+
+101
+
+JWH 018 Adamantyl carboxamide
+APICA
+1-Pentyl-N-tricyclo[3.3.1.13,7] déc-1-yl-1H-indol-3-carboxamide
+
+102
+
+4-Chlorophénylisobutylamine
+4-CAB
+1-(4-Chlorophényl)butan-2-amine
+
+103
+
+4-Méthoxyphéncyclidine
+4-MeO-PCP
+1-[1-(4-Méthoxyphényl)cyclohexyl]-pipéridine
+
+104
+
+3-Méthoxyphéncyclidine
+3-MeO-PCP
+1-[1-(3-Méthoxyphényl)cyclohexyl]-pipéridine
+
+50
+
+Ordonnance sur les tableaux des stupéfiants
+
+Numéro
+
+Désignation
+
+105
+
+Indanylaminopropane
+IAP
+1-(2,3-Dihydro-1H-indèn-5-yl)propan-2-amine
+
+812.121.11
+
+51
 
 812.121.11
 
@@ -6347,7 +6649,7 @@ pseudoéphédrine
 safrole
 sassafras, sous forme d’huile
 
-48
+52
 
 812.121.11
 
@@ -6431,10 +6733,10 @@ Venezuela
 Pays désignés comme tels par l’Organe international de contrôle des stupéfiants (OICS)
 de l’Organisation des Nations Unies ou par l’Union européenne.
 
-49
+53
 
 812.121.11
 
-50
+54
 
 Substances thérapeutiques
