@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.210"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/85545/de"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/85547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17394"
 format: "pdf-layout"
 ---
@@ -53,21 +53,27 @@ Departemente, Ämter, Anstalten und Dienststellen werden in der Verordnung als V
 
 <sup>2</sup> Der Leistungsauftrag gilt für eine Leistungsperiode von einem Jahr.
 
-###### § 6[^6] b) Erteilung
+###### § 6[^6] b) Erteilung und Vorlage an den Kantonsrat
 
 <sup>1</sup> Der Regierungsrat bestimmt unter dem Vorbehalt von § 7, welche Verwaltungseinheiten nach den Grundsätzen der wirkungsorientierten Verwaltungsführung geführt werden. Das zuständige Departement unterbreitet ihm einen Vorschlag für einen Leistungsauftrag.
 
 <sup>2</sup> Der Regierungsrat prüft den Vorschlag, entscheidet abschliessend über den Inhalt und erteilt den Leistungsauftrag.
 
-###### § 7[^7] c) Genehmigung
+<sup>3</sup> Der Regierungsrat unterbreitet dem Kantonsrat den Leistungsauftrag zur Genehmigung.
 
-<sup>1</sup> Der Regierungsrat unterbreitet den Leistungsauftrag dem Kantonsrat als Vorlage zur Genehmigung.
+###### § 6a[^7] c) Vorberatung
 
-<sup>2</sup> Die Genehmigung umfasst alle Teile des Leistungsauftrages und erfolgt mit einer einzigen Abstimmung. Verweigert der Kantonsrat die Genehmigung, kann der Regierungsrat einen revidierten Leistungsauftrag unterbreiten oder auf die Erteilung eines Leistungsauftrages verzichten.
+<sup>1</sup> Die Staatswirtschaftskommission prüft als vorberatende Kommission die Vorlage und stellt dem Kantonsrat Antrag, ob die Genehmigung erteilt oder verweigert werden soll. Sie zieht eine Delegation der ständigen Kommission des Kantonsrates zur Prüfung hinzu, die von der Vorlage in ihrem Aufgabenbereich betroffen ist.
 
-<sup>3</sup> Die Staatswirtschaftskommission prüft als vorberatende Kommission die Vorlage und stellt dem Kantonsrat Antrag, ob die Genehmigung erteilt oder verweigert werden soll. Sie zieht eine Delegation der ständigen Kommission des Kantonsrates zur Prüfung hinzu, die von der Vorlage in ihrem Aufgabenbereich betroffen ist.
+<sup>2</sup> Die Staatswirtschaftskommission kann dem Regierungsrat spätestens 30 Tage vor der Behandlung im Kantonsrat Anträge auf Änderung einzelner Leistungsaufträge und von Globalbudgets stellen.
 
-###### § 8 d) Änderung
+<sup>3</sup> Der Regierungsrat entscheidet innert zehn Tagen, ob er aufgrund der Anträge der Staatswirtschaftskommission dem Kantonsrat veränderte Leistungsaufträge und angepasste Globalbudgets zur Genehmigung unterbreiten will.
+
+###### § 7[^8] d) Genehmigung
+
+Die Genehmigung umfasst alle Teile des Leistungsauftrages und erfolgt mit einer einzigen Abstimmung. Verweigert der Kantonsrat die Genehmigung, kann der Regierungsrat einen revidierten Leistungsauftrag unterbreiten oder auf die Erteilung eines Leistungsauftrages verzichten.
+
+###### § 8[^9] e) Änderung
 
 <sup>1</sup> Der Leistungsauftrag ist während der Leistungsperiode im gleichen Verfahren zu ändern wie die Erteilung und die Genehmigung, wenn es eine neue Aufgabenstellung erfordert oder wenn vorgesehene Leistungen nicht erbracht werden.
 
@@ -77,7 +83,7 @@ Departemente, Ämter, Anstalten und Dienststellen werden in der Verordnung als V
 
 Der Regierungsrat setzt Rahmenbedingungen fest, die bei der Ausführung des Leistungsauftrages einzuhalten sind.
 
-###### § 10[^8] b) Koordination
+###### § 10[^10] b) Koordination
 
 Mit Anforderungen wird die Ausführung des Leistungsauftrages innerhalb der kantonalen Verwaltung koordiniert, namentlich in Bezug auf:
 
@@ -96,7 +102,7 @@ Der Regierungsrat kann mit der Erteilung des Leistungsauftrages eigene Kompetenz
 - c) den Erlass von Verfügungen und die Zusicherung von Kantonsbeiträgen;
 - d) die Vergebung von Aufträgen, Arbeiten und Lieferungen.
 
-###### § 12[^9] 3. Kreditkontrolle und Kostenrechnung
+###### § 12[^11] 3. Kreditkontrolle und Kostenrechnung
 
 <sup>1</sup> Die mit einem Leistungsauftrag ausgestatteten Verwaltungseinheiten überwachen die Einhaltung des Globalbudgets.
 
@@ -104,7 +110,7 @@ Der Regierungsrat kann mit der Erteilung des Leistungsauftrages eigene Kompetenz
 
 <sup>3</sup> Der Regierungsrat sorgt für die Abstimmung zwischen Finanz- und Betriebsbuchhaltung.
 
-###### § 13[^10] 4. Controlling, Berichtswesen und Evaluation
+###### § 13[^12] 4. Controlling, Berichtswesen und Evaluation
 
 <sup>1</sup> Die mit einem Leistungsauftrag ausgestatteten Verwaltungseinheiten sind für das Controlling verantwortlich und besorgen das Berichtswesen.
 
@@ -112,15 +118,15 @@ Der Regierungsrat kann mit der Erteilung des Leistungsauftrages eigene Kompetenz
 
 # III. Finanzhaushalt
 
-###### § 14[^11]
+###### § 14[^13]
 
-###### § 15[^12] 1. Globalbudget
+###### § 15[^14] 1. Globalbudget
 
 Das Globalbudget ist der geplante Nettoaufwand der Laufenden Rechnung einer Verwaltungseinheit, die mit einem Leistungsauftrag ausgestattet ist. Es umfasst eine Leistungsperiode und hat die Wirkung eines Voranschlagskredites.
 
-###### § 16[^13]
+###### § 16[^15]
 
-###### § 17[^14] 2. Ausnahme von Haushaltgrundsätzen
+###### § 17[^16] 2. Ausnahme von Haushaltgrundsätzen
 
 Verwaltungseinheiten, die mit einem Globalbudget ausgestattet werden, sind von der qualitativen und quantitativen Bindung von Voranschlagskrediten befreit.
 
@@ -130,15 +136,15 @@ Verwaltungseinheiten, die mit einem Globalbudget ausgestattet werden, sind von d
 
 <sup>2</sup> Wird das Strassenwesen mit einem Leistungsauftrag ausgestattet, sind nur noch für den Neubau und für bedeutende Ausbauten von Kantonsstrassen beim Kantonsrat Verpflichtungskredite einzuholen, die für den Kanton einmalige neue Ausgaben von mehr als zwei Millionen Franken zur Folge haben und die dem fakultativen Referendum unterliegen.
 
-# IV.[^15]
+# IV.[^17]
 
-###### §§ 19 - 22[^16]
+###### §§ 19 - 22[^18]
 
 # V. Schlussbestimmungen
 
 ###### § 23 1. Änderung bisherigen Rechts
 
-Die Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsverordnung)[^17] vom 6. Februar 1976 wird wie folgt geändert:
+Die Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsverordnung)[^19] vom 6. Februar 1976 wird wie folgt geändert:
 
 § 22 Abs. 2
 
@@ -148,25 +154,27 @@ Die Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsvero
 
 <sup>1</sup> Die Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten[^18] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten[^20] in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.
 
-[^1]: GS 19-384 mit Änderungen vom 25. April 2007 (GS 21-125a), vom 12. Dezember 2007 (GS 21-162) und vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34b).
+[^1]: GS 19-384 mit Änderungen vom 25. April 2007 (GS 21-125a), vom 12. Dezember 2007 (GS 21-162), vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34b) und vom 25. Oktober 2012 (GS 23-56).
 [^2]: SRSZ 100.000.
 [^3]: Abs. 2 in der Fassung vom 25. April 2007.
 [^4]: Abs. 1 in der Fassung vom 12. Dezember 2007.
 [^5]: Abs. 1 und 2 in der Fassung vom 12. Dezember 2007.
-[^6]: Abs. 1 und 2 (neu) in der Fassung vom 12. Dezember 2007.
-[^7]: Abs. 4 aufgehoben am 12. Dezember 2007.
-[^8]: Bst. b aufgehoben am 12. Dezember 2007.
-[^9]: Überschrift sowie Abs. 1 und 2 in der Fassung vom 12. Dezember 2007. Bisheriger Abs. 2 wird neu zu Abs. 3
-[^10]: Abs. 2 und 3 aufgehoben am 25. April 2012; bisheriger Abs. 4 wird zu Abs. 2.
-[^11]: Aufgehoben am 12. Dezember 2007.
-[^12]: Fassung vom 12. Dezember 2007.
+[^6]: Abs. 1 und 2 (neu) in der Fassung vom 12. Dezember 2007; Überschrift sowie Abs. 3 (neu) in der Fassung vom 25. Oktober 2012.
+[^7]: Neu eingefügt am 25. Oktober 2012.
+[^8]: Fassung vom 25. Oktober 2012.
+[^9]: Überschrift in der Fassung vom 25.Oktober 2012.
+[^10]: Bst. b aufgehoben am 12. Dezember 2007.
+[^11]: Überschrift sowie Abs. 1 und 2 in der Fassung vom 12. Dezember 2007. Bisheriger Abs. 2 wird neu zu Abs. 3.
+[^12]: Abs. 2 und 3 aufgehoben am 25. April 2012; bisheriger Abs. 4 wird zu Abs. 2.
 [^13]: Aufgehoben am 12. Dezember 2007.
 [^14]: Fassung vom 12. Dezember 2007.
 [^15]: Aufgehoben am 12. Dezember 2007.
-[^16]: Aufgehoben am 25. April 2007.
-[^17]: SRSZ 430.110.
-[^18]: 1. Januar 2000 (Abl 2000 33). Inkrafttreten der Änderungen: vom 25. April 2007 am 1. Januar 2008 (Abl 2007 2298), vom 12. Dezember 2007 am 1. Januar 2009 (Abl 2009 2) und vom 25. April 2012 am 1. Juli 2012 (Abl 2012 1539).
+[^16]: Fassung vom 12. Dezember 2007.
+[^17]: Aufgehoben am 12. Dezember 2007.
+[^18]: Aufgehoben am 25. April 2007.
+[^19]: SRSZ 430.110.
+[^20]: 1. Januar 2000 (Abl 2000 33). Inkrafttreten der Änderungen: vom 25. April 2007 am 1. Januar 2008 (Abl 2007 2298), vom 12. Dezember 2007 am 1. Januar 2009 (Abl 2009 2), vom 25. April 2012 am 1. Juli 2012 (Abl 2012 1539) und vom 25. Oktober 2012 am 1. Dezember 2012 (Abl 2012 2758).
