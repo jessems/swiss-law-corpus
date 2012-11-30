@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.900"
 title: "Gesetz über die Organisation der Kantonalen Psychiatrischen Dienste und Wohnheime für psychisch behinderte Menschen des Kantons Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45642/rm"
+version: "2012-12-01"
+source: "https://www.lexfind.ch/tolv/45644/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8518"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ ed en lur gestiun.
 contabilitad
 1) M dals 17 d'october 2000, 515; PCG 2000/2001, 597
 
-1-1-2011
+1-12-2012
 
 1
 
@@ -129,7 +129,7 @@ La regenza elegia las commembras ed ils commembers e designescha la
 presidenta u il president.
 3
 La perioda d'uffizi importa 4 onns.
-1-1-2011
+1-12-2012
 
 Lescha davart l'organisaziun da la psichiatria
 
@@ -147,7 +147,7 @@ Ella ha spezialmain las suandantas incumbensas:
 a) survegliar la gestiun da la direcziun;
 b) decider davart l'orientaziun strategica;
 c) relaschar il reglament d'organisaziun;
-d) approvar il preventiv;
+d) 1)approvar il budget;
 e) deliberar il rapport annual ed il quint annual per mauns da la regenza;
 f) eleger la direcziun.
 Art. 10
@@ -164,12 +164,12 @@ generalmain renconuschids e fa in rapport per mauns da la regenza e da la
 cumissiun administrativa.
 2
 El vegn elegì da la regenza.
-Art. 12 1)
+Art. 12 2)
 Las relaziuns da lavur èn da natira da dretg public e sa drizzan tenor la Persunal
 lescha davart la relaziun da lavur da las collavuraturas e dals collavuraturs 1. en general
-dal chantun Grischun (lescha dal persunal, LP) 2).
+dal chantun Grischun (lescha dal persunal, LP) 3).
 Art.
-12a 3)
+12a 4)
 1
 Tar la cumissiun administrativa po vegnir fatg recurs administrativ 2. contestabladad
 da decisiuns concunter:
@@ -181,29 +181,30 @@ admissibel da recurrer tar la dretgira administrativa.
 2
 Cunter decisiuns concernent il dretg da persunal ch'èn vegnidas
 prendidas da la presidenta u dal president da la direcziun, cunter las qualas
-in recurs tar la cumissiun administrativa è exclus, po vegnir fatg recurs tar
-il presidi da la cumissiun administrativa.
-1) versiun tenor l'art. 71 cifra 1 da la lescha dal persunal, DG 170.400; entrada en
+1) versiun
 
+tenor l'agiunta da la lescha da finanzas dal chantun Grischun,
+DG 710.100; entrà en vigur il 1. da december 2012
+2) versiun tenor l'art. 71 cifra 1 da la lescha dal persunal, DG 170.400; entrada en
 vigur il 1. da schaner 2007
-2) DG 170.400
-3) integraziun tenor l'art. 71 cifra 1 da la lescha dal persunal, DG 170.400; entrada
-
+3) DG 170.400
+4) integraziun tenor l'art. 71 cifra 1 da la lescha dal persunal, DG 170.400; entrada
 en vigur il 1. da schaner 2007
-1-1-2011
+1-12-2012
 
 3
 
 500.900
 
 Lescha davart l'organisaziun da la psichiatria
+in recurs tar la cumissiun administrativa è exclus, po vegnir fatg recurs tar
+il presidi da la cumissiun administrativa.
+3
 Decisiuns concernent il dretg da persunal ch'èn vegnidas prendidas da las
 ulteriuras collavuraturas e dals ulteriurs collavuraturs, cunter las qualas in
 recurs tar la cumissiun administrativa è exclus, pon vegnir contestadas en
 emprima instanza tar la presidenta u tar il president da la direcziun ed en
 segunda instanza tar il presidi da la cumissiun administrativa.
-
-3
 
 III.
 Regenza
@@ -255,16 +256,16 @@ Il chantun paja als servetschs psichiatrics dal Grischun contribuziuns en
 il rom dals credits approvads. Las contribuziuns ordinarias e talas per ils
 custs restants dal quint da manaschi pli extendì po el er conceder sco
 pauschalas orientadas a la prestaziun.
-2
-La regenza relascha instrucziuns, spezialmain areguard la procedura da
-preventiv, areguard l'emprest da chapital ester, areguard la prestaziun da
 
-1-1-2011
+1-12-2012
 
 Lescha davart l'organisaziun da la psichiatria
 
 500.900
 
+2
+La regenza relascha instrucziuns, spezialmain areguard la procedura da
+preventiv, areguard l'emprest da chapital ester, areguard la prestaziun da
 pajaments anticipads ed areguard l'utilisaziun d'eventuals surplis dal
 retgav.
 
@@ -314,16 +315,18 @@ psichiatricas chantunalas dal Waldhaus e da Beverin, da las chasas
 chantunalas da dimora e dals lavuratoris chantunals per umans cun
 impediments psichics e dal bain puril dal Waldhaus cun excepziun da las
 immobiglias, e quai per la valur cudeschada.
-2
-Sch'ils servetschs psichiatrics dal Grischun na mainan betg pli sezs
-tscherts secturs, turnan las activas e las passivas correspundentas puspè en
-il possess dal chantun.
 
-1-1-2011
+1-12-2012
 
 5
 
 500.900
+
+Lescha davart l'organisaziun da la psichiatria
+Sch'ils servetschs psichiatrics dal Grischun na mainan betg pli sezs
+tscherts secturs, turnan las activas e las passivas correspundentas puspè en
+il possess dal chantun.
+2
 
 Cuntinuaziun ed
 adattaziun da las
@@ -332,8 +335,6 @@ giuridicas
 
 Midada da
 relaschs
-
-Lescha davart l'organisaziun da la psichiatria
 
 Art. 22
 1
@@ -371,22 +372,21 @@ dal center ina contribuziun da 90 pertschient ed als servetschs
 psichiatrics dal Grischun ina contribuziun da 100 pertschient.
 2
 
-Art. 18 al. 1 lit. c
-1
-Il chantun surpiglia las suandantas parts procentualas dal deficit
-dal quint da manaschi pli stretg:
-c) 100 pertschient per ils servetschs psichiatrics dal Grischun.
-
 1) DG 506.000
 
 6
 
-1-1-2011
+1-12-2012
 
 Lescha davart l'organisaziun da la psichiatria
 
 500.900
 
+Art. 18 al. 1 lit. c
+1
+Il chantun surpiglia las suandantas parts procentualas dal deficit
+dal quint da manaschi pli stretg:
+c) 100 pertschient per ils servetschs psichiatrics dal Grischun.
 Art. 45
 Il chantun surpiglia 100 pertschient dal deficit dal quint da
 manaschi pli stretg sco contribuziun da manaschi. Ils artitgels 16 e
@@ -397,6 +397,6 @@ acceptada dal pievel.
 
 1) messa en vigur cun CR dals 18 da zercladur 2001 per il 1. da schaner 2002
 
-1-1-2011
+1-12-2012
 
 7
