@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.110"
 title: "Verordnung über die Departemente"
 lang: "de"
-version: "2009-10-19"
-source: "https://www.lexfind.ch/tolv/3869/de"
+version: "2012-12-03"
+source: "https://www.lexfind.ch/tolv/3871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1131"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2009
+Gesetzessammlung Appenzell I. Rh. – Dezember 2012
 1
 
 172.110
@@ -37,7 +37,7 @@ Die Kantonsverwaltung wird in die folgenden sieben Departemente gegliedert:
 
 Die Ratskanzlei (RK) ist die Stabsstelle der Standeskommission.
 II. Hauptaufgaben der Departemente und der Ratskanzlei
-Art. 2
+Art. 23
 
 Bau und Umwelt
 Bau
@@ -45,30 +45,28 @@ Bau
 – Bau und Unterhalt kantonaler Hochbauten des Verwaltungsvermögens
 – Raum-, Richt- und Zonenplanung mit Ortsbildschutz
 – Fuss- und Wanderwege
-– Wasserbau
+– Wasserbau und Naturgefahren
 – Energiewesen
-Umwelt
-– Gewässerschutz (inkl. Bau, Betrieb und Unterhalt)
-1 Mit Revisionen vom 24. Februar 2003, 23. Juni 2003, 26. Februar 2007, 26. November 2007 und 19.
-Oktober 2009.
+– Seilbahnen und Skilifte
+1 Mit Revisionen vom 24. Februar 2003, 23. Juni 2003, 26. Februar 2007, 26. November 2007,
+19. Oktober 2009 und 3. Dezember 2012.
 2 Titel abgeändert durch GrRB vom 23. Juni 2003.
+3 Abgeändert (Abschnitt Bau) durch GrRB vom 3. Dezember 2012.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2009
+Gesetzessammlung Appenzell I. Rh. – Dezember 2012
 
 172.110
 
-–
-–
-–
-
 2
 
-Umweltschutz (inkl. Bau, Betrieb und Unterhalt)
-Schadendienste und Feuerwehr
-Jagd und Fischerei
-Art. 3
-
+Umwelt
+– Gewässerschutz (inkl. Bau, Betrieb und Unterhalt)
+– Umweltschutz (inkl. Bau, Betrieb und Unterhalt)
+– Schadendienste und Feuerwehr
+– Jagd und Fischerei
+Art. 31
 Erziehung
+–
 –
 –
 –
@@ -86,7 +84,8 @@ Berufsberatung
 Stipendien
 Kultur
 Sport
-Art. 4
+Kultus
+Art. 42
 
 Finanzen
 –
@@ -107,45 +106,41 @@ Finanzcontrolling
 Voranschlag, Staatsrechnung, Finanzplanung
 Finanzausgleich
 Verwaltung des Finanzvermögens, sofern nicht ein anderes Departement zuständig ist.
-Versicherungen inkl. kantonale Versicherungskasse
+Versicherungen für Kanton, einschliesslich Pensionskasse für Staatsangestellte
 Steuerverwaltung
 Grundstückschatzungen
-Informatik
+Informatik und Telefonie
 Personal- und Lohnwesen
-Art. 51
 
+1 Ergänzt durch GrRB vom 3. Dezember 2012.
+2 Abgeändert durch GrRB vom 3. Dezember 2012.
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2012
+3
+
+172.110
+
+Art. 51
 Gesundheit und Soziales
 Gesundheit
 – Gesundheitsvorsorge und -aufsicht
 – Spital und Pflegeheim Appenzell
+– Alterspflege
 – Zusammenarbeit mit ausserkantonalen Krankenanstalten und Pflegeheimen
 – Schularzt- und Schulzahnarztdienst
 – Krankentransporte
 – SPITEX
-1 Abgeändert (Abschnitt Soziales) durch GrRB vom 26. November 2007 (Inkrafttreten: 1. Januar 2008).
-
-Gesetzessammlung Appenzell I. Rh. – Oktober 2009
-3
-
-–
-–
-–
-
-172.110
-
-Drogen- und Suchtberatung
-Lebensmittelkontrolle
-Vollzugsaufgaben KVG
-
+– Drogen- und Suchtberatung
+– Lebensmittelkontrolle
+– Vollzugsaufgaben KVG
 Soziales
 – Sozialversicherungen
 – Öffentliche Fürsorge
-– Vormundschaft
+– Kindes- und Erwachsenenschutz
 – Heimaufsicht
-– Bürgerheime Appenzell und Oberegg
 – Asylbetreuung inkl. baulicher Unterhalt Asylzentrum
 – Flüchtlingsfürsorge
-Art. 61
+Art. 62
 Justiz, Polizei und Militär
 Justiz
 – Administration der Gerichte, Gerichtskanzleien, der Staatsanwaltschaft und der
@@ -155,58 +150,54 @@ Jugendanwaltschaft, soweit diese nicht selbst zuständig sind.
 – Opferhilfe
 – Eichwesen
 – Zivilstandswesen
+– Bürgerrecht
 Polizei
 – Kantonspolizei
 – Strassenverkehr (ohne Strassenbau und -unterhalt)
-– Einwohnerkontrolle / Niederlassung und Aufenthalt / Asylwesen / Passwesen /
-Integration
-– Gewerbepolizei
-Militär
-– Militär
-– Zivilschutz
-– Kantonaler Führungsstab
-Art. 7
-Land- und Forstwirtschaft
-Landwirtschaft
-– Förderung / Unterstützung
-1 Abgeändert durch GrRB vom 24. Februar 2003. Abgeändert (Abschnitt Justiz) durch GrRB vom 26.
-November 2007 (Inkrafttreten: 1. Januar 2008). Abgeändert (Abschnitt Polizei) durch GrRB vom 19.
-Oktober 2009.
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2009
+1 Abgeändert (Abschnitt Soziales) durch GrRB vom 26. November 2007 (Inkrafttreten: 1. Januar
+2008). Abgeändert durch GrRB vom 3. Dezember 2012.
+2 Abgeändert durch GrRB vom 24. Februar 2003. Abgeändert (Abschnitt Justiz) durch GrRB vom 26.
+November 2007 (Inkrafttreten: 1. Januar 2008). Abgeändert (Abschnitt Polizei) durch GrRB vom 19.
+Oktober 2009. Ergänzt (Abschnitt Justiz) durch GrRB vom 3. Dezember 2012.
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2012
 
 172.110
 
 –
 –
-–
-–
-–
-–
-–
-–
 
 4
 
-Milchwirtschaft
-Meliorationen
-Betriebsberatung
-Boden- und Pachtrecht
-Veterinärwesen /Tierseuchenbekämpfung
-Tierschutz
-Landwirtschaftliche Berufsschule und -bildung
-Landwirtschaftliche Liegenschaften
+Einwohnerkontrolle / Niederlassung und Aufenthalt / Asylwesen / Passwesen /
+Integration
+Gewerbepolizei
 
+Militär
+– Militär
+– Zivilschutz
+– Kantonaler Führungsstab
+Art. 71
+Land- und Forstwirtschaft
+Landwirtschaft
+– Förderung / Unterstützung
+– Milchwirtschaft
+– Meliorationen
+– Betriebsberatung
+– Boden- und Pachtrecht
+– Veterinärwesen /Tierseuchenbekämpfung
+– Tierschutz
+– Landwirtschaftliche Berufsschule und -bildung
+– Landwirtschaftliche Liegenschaften
+– Natur- und Landschaftsschutz
 Forstwirtschaft
 – Forstwesen
 – Staatswaldungen
 – Forstwirtschaftliche Schulen
-Art. 81
+– Vermessungswesen
+Art. 82
 Volkswirtschaft
-–
-–
-–
-–
 –
 –
 –
@@ -217,18 +208,35 @@ Volkswirtschaft
 –
 
 Wirtschaftspolitik und Wirtschaftsförderung
-Handelsregisteramt (inkl. Erhebung von Wechselprotesten)
-Investitionshilfe für Berggebiete (IHG) inkl. Entwicklungskonzept
+Handelsregister
+Neue Regionalpolitik
 Stiftungsaufsicht
 Öffentlicher Verkehr
 Tourismus
 Arbeitsamt und Arbeitsvermittlung
 Konkursamt
+
+1 Ergänzt durch GrRB vom 3. Dezember 2012.
+2 Abgeändert durch GrRB vom 24. Februar 2003 und 26. Februar 2007 (vierte Lemma). Abgeändert
+durch GrRB vom 3. Dezember 2012.
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2012
+5
+
+–
+–
+–
+–
+–
+
+172.110
+
 Betreibungsämter
 Grundbuchämter
 Erbschaftsämter
 Wohnbau- und Eigentumsförderung
-Art. 9
+Wirtschaftliche Landesversorgung
+Art. 91
 
 Ratskanzlei
 –
@@ -239,32 +247,25 @@ Ratskanzlei
 –
 –
 –
+–
+–
 
-Vorbereitung und Protokollierung der Sitzungen des Grossen Rates, der Kommissionen und der Standeskommission
+Vorbereitung und Protokollierung der Sitzungen des Grossen Rates, des Büros
+und der Standeskommission
 Rechtsdienst
 Informationsdienst
-Abstimmungen / Wahlen
-Gesetzessammlung / Rechtssetzung
-Landesarchiv und Kantonsbibliothek
+Abstimmungen und Wahlen
+Gesetzessammlung und Rechtssetzung
+Landesarchiv
+Kantonsbibliothek
 Schlichtungsstelle für Mietverhältnisse
-Bürgerrecht
-
-1 Abgeändert durch GrRB vom 24. Februar 2003 und 26. Februar 2007 (vierte Lemma).
-
-Gesetzessammlung Appenzell I. Rh. – Oktober 2009
-5
-
-–
-–
-
-172.110
-
 Organisation von Anlässen
-Drucksachen- und Materialzentrale / Telefon / Weibeldienst
+Weibeldienst und Materialzentrale
 Art. 10
 
 Aufgaben, die unter den Art. 2 bis 9 nicht aufgeführt sind, werden von der Standeskommission zugewiesen.
-Art. 111
+Art. 112
 Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-1 Abgeändert durch GrRB vom 23. Juni 2003.
+1 Abgeändert durch GrRB vom 3. Dezember 2012.
+2 Abgeändert durch GrRB vom 23. Juni 2003.
