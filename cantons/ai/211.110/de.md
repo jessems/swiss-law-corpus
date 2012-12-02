@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "211.110"
 title: "Zivilstandsverordnung"
 lang: "de"
-version: "2012-06-18"
-source: "https://www.lexfind.ch/tolv/4904/de"
+version: "2012-12-03"
+source: "https://www.lexfind.ch/tolv/4905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1343"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2012
 1
 
 211.110
@@ -49,7 +49,7 @@ Bezirk für zweckmässige Amtsräume und Einrichtungen, welche die erforderliche
 Sicherheitsmassnahmen erfüllen.
 
 1 Mit Revisionen vom 18. Juni 1990, 28. Februar 2000 (rückwirkend auf 1. Januar 2000 in Kraft gesetzt), 23. Juni 2003, 25. Oktober 2004 (rückwirkend auf 1. Juli 2004 in Kraft gesetzt), 20. November
-2006 und 18. Juni 2012.
+2006, 18. Juni 2012 und 3. Dezember 2012.
 2 Titel und Ingress abgeändert durch GrRB vom 23. Juni 2003. Ingress abgeändert durch GrRB vom
 18. Juni 2012.
 3 Abgeändert durch GrRB vom 25. Oktober 2004. Neue Fassung durch GrRB vom 18. Juni 2012.
@@ -57,7 +57,7 @@ Sicherheitsmassnahmen erfüllen.
 
 Amtsräume
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2012
 
 211.110
 
@@ -125,7 +125,7 @@ Vorkehrungen.
 4 Abgeändert durch GrRB vom 18. Juni 1990 und 25. Oktober 2004.
 5 Abgeändert (Abs. 1) durch GrRB vom 28. Februar 2000 und 25. Oktober 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2012
 3
 
 211.110
@@ -151,10 +151,15 @@ Registerarten
 Art. 133
 1
 
-Die Geburten, Todesfälle, Trauungen und Eintragungen von Partnerschaften werden veröffentlicht.
+Die Geburten, Todesfälle, Trauungen und Eintragungen von Partnerschaften im
+Kanton Appenzell I.Rh. werden veröffentlicht.
 
 Veröffentlichungen
 
+3
+
+Ausserkantonale Geburten von Frauen mit Wohnsitz im Kanton Appenzell I.Rh.
+werden veröffentlicht.
 2
 
 Nicht veröffentlicht wird:
@@ -169,23 +174,21 @@ Spezialordnern aufbewahrt und nach Abschluss eines Bandes gebunden.
 Einzelregister
 
 Art. 154
-In den nach der eidgenössischen Zivilstandsverordnung vorgeschriebenen Einzelregistern werden unbeschriebene Stellen mit einem Schlusszeichen versehen.
-
+Schlusszeichen
 1 Abgeändert durch GrRB vom 28. Februar 2000.
 2 Abgeändert durch GrRB vom 18. Juni 1990 und 28. Februar 2000. Abgeändert durch GrRB vom 20.
 November 2006 (Inkrafttreten: 1. Januar 2007).
 3 Abgeändert durch GrRB vom 28. Februar 2000. Abgeändert durch GrRB vom 20. November 2006
-(Inkrafttreten: 1. Januar 2007).
+(Inkrafttreten: 1. Januar 2007). Abgeändert durch GrRB vom 3. Dezember 2012.
 4 Abgeändert durch GrRB vom 18. Juni 1990.
 
-Schlusszeichen
-
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2012
 
 211.110
 
 4
 
+In den nach der eidgenössischen Zivilstandsverordnung vorgeschriebenen Einzelregistern werden unbeschriebene Stellen mit einem Schlusszeichen versehen.
 Art. 16
 Rückgabe von
 Ausweisen
@@ -243,7 +246,7 @@ Für die Ausstellung eines Leichenpasses ist die Kantonspolizei zuständig.
 3 Abgeändert durch GrRB vom 28. Februar 2000.
 4 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2012
 5
 
 211.110
@@ -285,7 +288,7 @@ lit. c) durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
 
 Familienregister
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2012
 
 211.110
 
@@ -337,7 +340,7 @@ Strafbestimmung
 6 Neue Nummerierung durch GrRB vom 18. Juni 1990. Abgeändert durch GrRB vom 25. Oktober
 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2012
 7
 
 211.110
