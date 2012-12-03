@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/466"
 title: "Ordinanza del 18 maggio 2005 sulla protezione contro le sostanze e i preparati pericolosi (Ordinanza sui prodotti chimici, OPChim)"
 short: "OPChim"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20121201-it-pdf-a.pdf"
+version: "2012-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20121204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20121204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla protezione contro le sostanze e i preparati pericolosi
 (Ordinanza sui prodotti chimici, OPChim)
-del 18 maggio 2005 (Stato 1° dicembre 2012)
+del 18 maggio 2005 (Stato 4 dicembre 2012)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -2685,7 +2685,7 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
 157 Abrogati dal n. I dell’O del 7 nov. 2012, con effetto dal 1° dic. 2012 (RU 2012 6103).
 158 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6103).
+(RU 2012 6103 6659).
 159 Cfr. nota a piè di pagina relativa all’art. 12 cpv. 1.
 
 37
@@ -2727,8 +2727,10 @@ per i preparati:
 5. lo stato fisico,
 6. per i preparati pericolosi per l’ambiente: la prevista quantità annuale
 immessa sul mercato secondo le categorie seguenti: meno di 1 tonnellata, tra 1 e 10 tonnellate, tra 10 e 100 tonnellate, oltre 100 tonnellate,
-7. per i preparati che contengono nanomateriali: la composizione dei nanomateriali, la forma delle particelle e la grandezza media dei granuli,
-nonché, se disponibili, la distribuzione dimensionale numerica, il rapporto superficie specifica-volume, la struttura cristallina, lo stato di aggregazione, il rivestimento e la funzionalizzazione di superficie.
+7. per i preparati che contengono nanomateriali: la composizione dei
+nanomateriali, la forma delle particelle e la grandezza media dei granuli, nonché, se disponibili, la distribuzione dimensionale numerica, il
+rapporto superficie specifica-volume, la struttura cristallina, lo stato di
+aggregazione, il rivestimento e la funzionalizzazione di superficie.
 
 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 
