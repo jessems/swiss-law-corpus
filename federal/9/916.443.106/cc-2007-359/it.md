@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2012-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121203-it-pdf-a.pdf"
+version: "2012-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 3 dicembre 2012)
+del 16 maggio 2007 (Stato 4 dicembre 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -257,10 +257,10 @@ nov. 2011 (RU 2011 5041), del 29 dic. 2011 (RU 2012 375), del 16 gen. 2012 (RU 2
 461), dal n. II dell’O del DFE del 13 feb. 2012 (RU 2012 807), dai n. I delle O dell’UFV
 del 28 feb. 2012 (RU 2012 961), del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012
 (RU 2012 2857), dell’11 giu. 2012 (RU 2012 3469), del 27 giu. 2012 (RU 2012 3795),
-del 21 ago. 2012 (RU 2012 4491), del 3 set. 2012 (RU 2012 4609), del 4 ott. 2012 (RU
-2012 5429), del 24 ott. 2012 (RU 2012 5831), del 31 ott. 2012 (RU 2012 6011) del 20
-nov. 2012 (RU 2012 6603), del 19 nov. 2012 (RU 2012 6435), del 16 nov. 2012 (RU
-2012 6439) e del 29 nov. 2012, in vigore dal 3 dic. 2012 (RU 2012 6883).
+del 21 ago. 2012 (RU 2012 4491), del 3 set. 2012 (RU 2012 4609), del 4 ott. 2012
+(RU 2012 5429), del 24 ott. 2012 (RU 2012 5831), del 31 ott. 2012 (RU 2012 6011), del
+19 nov. 2012 (RU 2012 6435), del 16 nov. 2012 (RU 2012 6439), del 29 nov. 2012
+(RU 2012 6883) e del 20 nov. 2012, in vigore dal 4 dic. 2012 (RU 2012 6603).
 
 916.443.106
 
@@ -401,8 +401,7 @@ Regolamento (CE) n. 119/2009 della Commissione, del
 9 febbraio 2009, che stabilisce un elenco di paesi terzi, o di
 parti di essi, nonché i requisiti di certificazione veterinaria ai
 fini dell’importazione nella Comunità, o del transito sul suo
-territorio, della carne dei leporidi selvatici, di alcuni mammiferi
-terrestri selvatici e dei conigli d’allevamento, GU L 39 del
+territorio, della carne dei leporidi selvatici, di alcuni mammiferi terrestri selvatici e dei conigli d’allevamento, GU L 39 del
 10.2.2009, pag. 12.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
@@ -980,8 +979,6 @@ e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004, deroga al
 regolamento (CE) n. 852/2004 del Parlamento europeo e del
 Consiglio e modifica dei regolamenti (CE) n. 853/2004 e (CE)
 n. 854/2004, GU L 338 del 22.12.2005, pag. 27;
-modificato in ultimo dal regolamento di esecuzione (UE)
-n. 1012/2012, GU L 306 del 6.11.2012, pag. 1.
 
 14
 
@@ -993,6 +990,8 @@ Categoria
 
 Testo normativo dell’UE
 
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 1012/2012, GU L 306 del 6.11.2012, pag. 1.
 19. latte e prodotti a base
 di latte
 
@@ -1044,30 +1043,29 @@ Consiglio recante norme sanitarie relative ai sottoprodotti di
 origine animale e ai prodotti derivati non destinati al consumo
 umano, e della direttiva 97/78/CE del Consiglio per quanto
 riguarda taluni campioni e articoli non sottoposti a controlli
-veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1.
+veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1;
+modificato in ultimo dal regolamento (UE) n. 1063/2012,
+GU L 314 del 14.11.2012, pag. 5.
+
+15
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo dell’UE
 
 22. pesci, molluschi, crostacei d’acquacoltura e prodotti
 di questi animali e animali
 acquatici ornamentali
 
 Regolamento (CE) n. 1251/2008 della Commissione, del
-12 dicembre 2008, recante modalità di esecuzione della
-direttiva 2006/88/CE per quanto riguarda le condizioni e le
-certificazioni necessarie per l’immissione sul mercato e
-l’importazione nella Comunità di animali d’acquacoltura e i
-relativi prodotti e che stabilisce un elenco di specie vettrici,
-
-15
-
-916.443.106
-
-Categoria
-
-Agricoltura
-
-Testo normativo dell’UE
-
-GU L 337 del 16.12.2008, pag. 41;
+12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le certificazioni necessarie per l’immissione sul mercato e l’importazione
+nella Comunità di animali d’acquacoltura e i relativi prodotti e
+che stabilisce un elenco di specie vettrici, GU L 337 del
+16.12.2008, pag. 41;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 1012/2012, GU L 306 del 6.11.2012, pag. 1.
 Decisione 2008/946/CE della Commissione, del 12 dicembre
@@ -1075,6 +1073,7 @@ Decisione 2008/946/CE della Commissione, del 12 dicembre
 2006/88/CE del Consiglio per quanto riguarda le prescrizioni in
 materia di quarantena degli animali d’acquacoltura, versione
 della GU L 337 del 16.12.2008, pag. 94.
+
 23. prodotti della pesca e
 d’acquacoltura, molluschi
 bivalvi, echinodermi,
@@ -1123,6 +1122,16 @@ Decisione 2010/472/UE della Commissione, del 26 agosto
 animali delle specie ovina e caprina nell’Unione, versione della
 GU L 228 del 31.8.2010, pag. 74.
 
+16
+
+916.443.106
+
+Ordinanza sui controlli OITE
+
+Categoria
+
+Testo normativo dell’UE
+
 26. miele e altri prodotti
 apicoli
 
@@ -1136,19 +1145,9 @@ deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
 n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005,
 pag. 27;
-
-16
-
-916.443.106
-
-Ordinanza sui controlli OITE
-
-Categoria
-
-Testo normativo dell’UE
-
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 1012/2012, GU L 306 del 6.11.2012, pag. 1.
+
 27. derrate alimentari
 contenenti prodotti trasformati sia di origine
 animale sia di origine
@@ -1195,6 +1194,17 @@ di prodotti di origine animale importati dalla Cina, GU L 348
 del 21.12.2002, pag. 154;
 modificata in ultimo dalla decisione di esecuzione
 2012/482/UE, GU L 226 del 22.8.2012, pag. 5.
+
+17
+
+916.443.106
+
+Categoria
+
+Agricoltura
+
+Testo normativo dell’UE
+
 Regolamento di esecuzione (UE) n. 996/2012 della
 Commissione, del 26 ottobre 2012, che impone condizioni
 speciali per l’importazione di alimenti e mangimi originari del
@@ -1202,17 +1212,6 @@ Giappone o da esso provenienti, a seguito dell’incidente alla
 centrale nucleare di Fukushima e che abroga il regolamento di
 esecuzione (UE) n. 284/2012, GU L 299 del 27.10.2012,
 pag. 31.
-
-17
-
-916.443.106
-
-Agricoltura
-
-Categoria
-
-Testo normativo dell’UE
-
 2. carni fresche di pollame,
 ratiti, selvaggina da penna
 selvatica e d’allevamento;
@@ -1269,13 +1268,6 @@ crostacei importati dal Bangladesh destinati al consumo
 umano, GU L 205 dell’1.8.2008, pag. 49;
 modificata in ultimo dalla decisione di esecuzione
 2011/742/UE, GU L 297 del 16.11.2011, pag. 68.
-Decisione 2008/866/CE della Commissione, del
-12 novembre 2008, relativa a misure di emergenza che
-sospendono le importazioni dal Perù di determinati molluschi
-bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
-pag. 9;
-modificata in ultimo dalla decisione di esecuzione
-2012/729/UE, GU L 327 del 27.11.2012, pag. 56.
 
 18
 
@@ -1290,6 +1282,13 @@ Categoria
 
 Testo normativo dell’UE
 
+Decisione 2008/866/CE della Commissione, del
+12 novembre 2008, relativa a misure di emergenza che
+sospendono le importazioni dal Perù di determinati molluschi
+bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
+pag. 9;
+modificata in ultimo dalla decisione di esecuzione
+2012/729/UE, GU L 327 del 27.11.2012, pag. 56.
 Decisione 2010/381/UE della Commissione, dell’8 luglio 2010,
 relativa a misure urgenti da applicare alle partite di prodotti
 dell’acquicoltura importati dall’India e destinati al consumo
@@ -1355,6 +1354,16 @@ importazione della carne equina e dei prodotti a base di carne
 equina originari del Messico e destinati al consumo umano,
 versione della GU L 19 del 24.1.2006, pag. 30.
 
+19
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo dell’UE
+
 11. volpi volanti, cani e gatti
 
 Decisione 2006/146/CE della Commissione, del
@@ -1363,24 +1372,23 @@ confronti di volpi volanti, cani e gatti provenienti dalla
 Malaysia (territorio continentale) e dall’Australia, versione
 della GU L 55 del 25.2.2006, pag. 44.
 
-19
+20
+
+Ordinanza sui controlli OITE
 
 916.443.106
-
-Agricoltura
-
 Allegato 218
 
 18
 
-20
-
 Abrogato dal n. II dell’O del DFE del 31 ott. 2008, con effetto dal 1° gen. 2009
 (RU 2008 5273).
 
+21
+
 916.443.106
 
-Ordinanza sui controlli OITE
+Agricoltura
 
 Allegato 319
 (art. 5a)
@@ -1421,6 +1429,8 @@ del regolamento (UE) n. 142/2011
 
 20
 
+22
+
 valido dal
 
 valido fino al
@@ -1446,9 +1456,9 @@ riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla f
 GU L 54 del 26.2.2011, pag. 1; modificato in ultimo dal regolamento (UE) n. 749/2011,
 GU L 198 del 30.7.2011, pag. 3.
 
-21
-
 916.443.106
+
+Ordinanza sui controlli OITE
 
 Fonte
 
@@ -1497,10 +1507,6 @@ base di zoccoli, esclusa la farina di zoccoli, destinati alla produzione di fert
 
 22
 
-22
-
-Agricoltura
-
 valido dal
 
 valido fino al
@@ -1528,9 +1534,11 @@ allegati VIII, X e XI del regolamento (CE) n. 1774/2002 del Parlamento europeo e
 Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale non destinati
 al consumo umano, versione della GU L 173 dell’8.7.2010, pag. 1
 
+23
+
 916.443.106
 
-Ordinanza sui controlli OITE
+Agricoltura
 
 Allegato 423
 (art. 5b)
@@ -1631,6 +1639,8 @@ ex 1902
 Introdotto dal n. II dell’O del DFE dell’8 apr. 2009, in vigore dal 1° mag. 2009
 (RU 2009 1619).
 
+24
+
 Estratti di malto e preparazioni
 alimentari di farine, semole, semolini,
 amidi, fecole o estratti di malto
@@ -1653,11 +1663,9 @@ Soltanto preparazioni
 contenenti carne, latte o
 derivati del latte
 
-23
+Ordinanza sui controlli OITE
 
 916.443.106
-
-Agricoltura
 
 Voce di tariffa
 
@@ -1730,8 +1738,6 @@ II. Possono essere importati senza restrizioni prodotti animali provenienti da A
 contengono carne:
 a.
 
-24
-
 biscotti e pasticcini simili;
 
 b.
@@ -1782,9 +1788,11 @@ l.
 pesce e prodotti a base di pesce provenienti dalle Isole Faeröer e
 dall’Islanda;
 
+25
+
 916.443.106
 
-Ordinanza sui controlli OITE
+Agricoltura
 
 m. prodotti composti che non contengono carne e sono composti per meno della
 metà da prodotti trasformati di origine animale, se:
@@ -1860,12 +1868,6 @@ di origine animale destinati
 all’alimentazione degli animali
 da compagnia.
 
-al massimo 10 kg per persona
-
-25
-
-916.443.106
-
 26
 
-Agricoltura
+al massimo 10 kg per persona

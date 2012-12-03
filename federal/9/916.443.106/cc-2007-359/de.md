@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2012-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121203/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121203-de-pdf-a.pdf"
+version: "2012-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 3. Dezember 2012)
+vom 16. Mai 2007 (Stand am 4. Dezember 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -255,9 +255,9 @@ BVET vom 29. März 2012 (AS 2012 1607), vom 16. Mai 2012 (AS 2012 2857), vom 11.
 Juni 2012 (AS 2012 3469), vom 27. Juni 2012 (AS 2012 3795), vom 21. Aug. 2012 (AS
 2012 4491), vom 13. Aug. 2012 (AS 2012 4349), vom 3. Sept. 2012 (AS 2012 4609),
 vom 4. Okt. 2012 (AS 2012 5429), vom 24. Okt. 2012 (AS 2012 5831), vom 31. Okt.
-2012 (AS 2012 6011), vom 20. Nov. 2012 (AS 2012 6603), vom 19. Nov. 2012 (AS
-2012 6435), vom 16. Nov. 2012 (AS 2012 6439) und vom 29. Nov. 2012, in Kraft seit 3.
-Dez. 2012 (AS 2012 6883).
+2012 (AS 2012 6011), vom 19. Nov. 2012 (AS 2012 6435), vom 16. Nov. 2012 (AS 2012
+6439), vom 29. Nov. 2012 (AS 2012 6883) und vom 20. Nov. 2012, in Kraft seit 4. Dez.
+2012 (AS 2012 6603).
 
 916.443.106
 
@@ -291,7 +291,8 @@ zuletzt geändert durch Durchführungsbeschluss 2012/532/EU,
 ABl. L 264 vom 29.9.2012, S. 15.
 
 4. Geflügel; Eintagsküken;
-Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel,
+Bruteier; spezifiziert pathogenfreie Eier; Fleisch,
+Hackfleisch und Separatorenfleisch von Geflügel,
 einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
 Eiprodukte
@@ -451,8 +452,8 @@ der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
 gemäss der genannten Richtlinie von Veterinärkontrollen an
 der Grenze befreiter Proben und Waren, ABl. L 54 vom
 26.2.2011, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 749/2011,
-ABl. L 198 vom 30.7.2011, S. 3.
+zuletzt geändert durch Verordnung (EU) Nr. 1063/2012,
+ABl. L 314 vom 14.11.2012, S. 5.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
@@ -1033,6 +1034,16 @@ der Grenze befreiter Proben und Waren, ABl. L 54 vom
 zuletzt geändert durch Verordnung (EU) Nr. 1063/2012,
 ABl. L 314 vom 14.11.2012, S. 5.
 
+15
+
+916.443.106
+
+Landwirtschaft
+
+Kategorie
+
+EU-Erlass
+
 22. Fische, Weichtiere und
 Krebstiere der Aquakultur
 und ihre Erzeugnisse sowie
@@ -1044,17 +1055,6 @@ Verordnung (EG) Nr. 1251/2008 der Kommission vom
 Bescheinigungsvorschriften für das Inverkehrbringen und die
 Einfuhr in die Gemeinschaft von Tieren in Aquakultur und
 Aquakulturerzeugnissen sowie zur Festlegung einer Liste von
-
-15
-
-916.443.106
-
-Kategorie
-
-Landwirtschaft
-
-EU-Erlass
-
 Überträgerarten, ABl. L 337 vom 16.12.2008, S. 41;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 1012/2012, ABl. L 306 vom 6.11.2012, S. 1.
@@ -1063,6 +1063,7 @@ Entscheidung 2008/946/EG der Kommission vom
 2006/88/EG des Rates in Bezug auf Quarantänevorschriften
 für Tiere in Aquakultur, Fassung gemäss ABl. L 337 vom
 16.12.2008, S. 94.
+
 23. Fischerei- und
 Aquakulturerzeugnisse,
 Muscheln, Stachelhäuter,
@@ -1111,15 +1112,6 @@ Beschluss 2010/472/EU der Kommission vom 26. August 2010
 Schafen und Ziegen in die Union, Fassung gemäss ABl. L 228
 vom 31.8.2010, S. 74.
 
-26. Honig und andere
-Imkereierzeugnisse
-
-Verordnung (EG) Nr. 2074/2005 der Kommission vom
-5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG)
-Nr. 853/2004 des Europäischen Parlaments und des Rates
-fallende Erzeugnisse und für die in den Verordnungen (EG)
-Nr. 854/2004 des Europäischen Parlaments und des Rates und
-
 16
 
 916.443.106
@@ -1130,6 +1122,14 @@ Kategorie
 
 EU-Erlass
 
+26. Honig und andere
+Imkereierzeugnisse
+
+Verordnung (EG) Nr. 2074/2005 der Kommission vom
+5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG)
+Nr. 853/2004 des Europäischen Parlaments und des Rates
+fallende Erzeugnisse und für die in den Verordnungen (EG)
+Nr. 854/2004 des Europäischen Parlaments und des Rates und
 (EG) Nr. 882/2004 des Europäischen Parlaments und des
 Rates vorgesehenen amtlichen Kontrollen, zur Abweichung
 von der Verordnung (EG) Nr. 852/2004 des Europäischen
@@ -1137,6 +1137,7 @@ Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 un
 vom 22.12.2005, S. 27;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 1012/2012, ABl. L 306 vom 6.11.2012, S. 1.
+
 27. Lebensmittel, die
 verarbeitete Erzeugnisse
 tierischen und pflanzlichen
@@ -1179,12 +1180,6 @@ Entscheidung 2002/994/EG der Kommission vom
 20. Dezember 2002 über Schutzmassnahmen betreffend aus
 China eingeführte Erzeugnisse tierischen Ursprungs,
 ABl. L 348 vom 21.12.2002, S. 154;
-zuletzt geändert durch Durchführungsbeschluss 2012/482/EU,
-ABl. L 226 vom 22.8.2012, S. 5.
-Durchführungsverordnung (EU) Nr. 996/2012 der Kommission
-vom 26. Oktober 2012 mit besonderen Bedingungen für die
-Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder
-Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fuku-
 
 17
 
@@ -1196,7 +1191,12 @@ Landwirtschaft
 
 EU-Erlass
 
-shima und zur Aufhebung der Durchführungsverordnung (EU)
+zuletzt geändert durch Durchführungsbeschluss 2012/482/EU,
+ABl. L 226 vom 22.8.2012, S. 5.
+Durchführungsverordnung (EU) Nr. 996/2012 der Kommission
+vom 26. Oktober 2012 mit besonderen Bedingungen für die
+Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder
+Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung der Durchführungsverordnung (EU)
 Nr. 284/2012, ABl. L 299 vom 27.10.2012, S. 31.
 2. Frisches Fleisch von
 Geflügel, Laufvögeln,
@@ -1251,12 +1251,6 @@ zuletzt geändert durch Durchführungsbeschluss 2011/742/EU,
 ABl. L 297 vom 16.11.2011, S. 68.
 Entscheidung 2008/866/EG der Kommission vom
 12. November 2008 über Sofortmassnahmen zur Aussetzung
-der Einfuhr bestimmter Muscheln für den menschlichen
-Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
-zuletzt geändert durch Durchführungsbeschluss 2012/729/EU,
-ABl. L 327 vom 27.11.2012, S. 56.
-Beschluss 2010/381/EU der Kommission vom 8. Juli 2010
-über Sofortmassnahmen für aus Indien eingeführte Sendungen
 
 18
 
@@ -1268,6 +1262,12 @@ Kategorie
 
 EU-Erlass
 
+der Einfuhr bestimmter Muscheln für den menschlichen
+Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
+zuletzt geändert durch Durchführungsbeschluss 2012/729/EU,
+ABl. L 327 vom 27.11.2012, S. 56.
+Beschluss 2010/381/EU der Kommission vom 8. Juli 2010
+über Sofortmassnahmen für aus Indien eingeführte Sendungen
 mit zum menschlichen Verzehr bestimmten Aquakulturerzeugnissen, ABl. L 174 vom 9.7.2010, S. 51;
 zuletzt geändert durch Durchführungsbeschluss 2012/690/EU,
 ABl. L 308 vom 8.11.2012, S. 21.
