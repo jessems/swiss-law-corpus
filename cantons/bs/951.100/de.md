@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "951.100"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/19898/de"
+version: "2012-12-04"
+source: "https://www.lexfind.ch/tolv/19899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4593"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 951.100
 
 Gesetz über den öffentlichen Verkehr
-Vom 10. März 2004 (Stand 1. Juli 2011)
+Vom 10. März 2004 (Stand 4. Dezember 2012)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag seiner Kommission,
 erlässt folgendes Gesetz:
@@ -46,21 +46,25 @@ Personen- und Gütertransports mit umweltfreundlichen und stadtgerechten Verkehr
 1
 
 § 3.
-1
 
 Angebotsziele
 
+1
+
 Der Kanton
-a)
-stellt im öffentlichen Personenverkehr die Grundversorgung
+a) 1) stellt im öffentlichen Personenverkehr die Grundversorgung
 in den Bereichen Orts- und Regionalverkehr sicher; er strebt
 dabei unter Beachtung der Wirtschaftlichkeit einen möglichst
 hohen Anteil des öffentlichen Verkehrs am Gesamtverkehr
-an;
+an und baut zu diesem Zweck das Tramstreckennetz und die
+Regio-S-Bahn aus.
 b)
 wirkt auf die bestmögliche Bedienung von Basel-Stadt im nationalen und internationalen Fernverkehr hin;
-c)
-fördert die Verlagerung des Gütertransports auf umweltverträgliche Verkehrsmittel;
+
+1)
+
+§ 3 Abs. 1 lit. a in der Fassung des GRB vom 19. 9. 2012 ( wirksam seit 4. 12.
+2012; Geschäftsnr. 09.1670).
 
 1
 
@@ -68,12 +72,14 @@ fördert die Verlagerung des Gütertransports auf umweltverträgliche Verkehrsmi
 
 Öffentlicher Verkehr
 
-d)
+c)
 
+fördert die Verlagerung des Gütertransports auf umweltverträgliche Verkehrsmittel;
+d)
 sorgt für die Zusammenarbeit mit den Gemeinden, den
 Kantonen und der Eidgenossenschaft sowie ausländischen
 Gebietskörperschaften und schweizerischen Agglomerationsgemeinden;
-e) 1) misst der Steigerung der Wohn- und Lebensqualität besonderes Gewicht bei.
+e) 2) misst der Steigerung der Wohn- und Lebensqualität besonderes Gewicht bei.
 2
 Der Kanton und die Gemeinden achten unter Berücksichtigung der
 Wirtschaftlichkeit auf eine hohe Qualität des Angebots und auf eine
@@ -98,36 +104,46 @@ Regierungsrat im Rahmen des Globalbudgets (§ 14) Anpassungen
 des Angebots beschliessen.
 1
 
+§ 4.bis 3)
+
+Ausbauplan Tramstrecken
+
+Der Regierungsrat legt dem Grossen Rat einen Plan über den Ausbau des Tramstreckennetzes im Sinne von § 3 Abs. 1 lit. a vor.
+2
+Die Finanzierung des Tramstreckenausbaus erfolgt über eine Rahmenausgabenbewilligung «Tramstreckennetz-Ausbau».
+3
+Der Regierungsrat erstattet dem Grossen Rat alle zwei Jahre über
+den Stand der Umsetzung des Ausbaus des Tramstreckennetzes Bericht.
+1
+
+§ 3 Abs. 1 lit. e eingefügt durch GRB vom 7. 2. 2007, angenommen in der
+Volksabstimmung vom 17. 6. 2007 (wirksam seit 18. 6. 2007;
+Ratschlag Nr. 04.1871.03, Kommissionsbericht Nr. 04.1871.04).
+3)
+§ 4bis eingefügt durch GRB vom 19. 9. 2012 ( wirksam seit 4. 12. 2012; Geschäftsnr. 09.1670).
+2)
+
+2
+
+Öffentlicher Verkehr: Gesetz
+
 § 5.
+
+951.100
 
 Leistungsbestellung
 
 Zur Erreichung der Zwecke dieses Gesetzes, und insbesondere zur
 Umsetzung des ÖV-Programms, schliesst der Kanton Leistungsvereinbarungen mit den Erbringern der Verkehrsleistungen ab. Die Leistungsvereinbarungen umschreiben insbesondere Art, Umfang, Kosten
 und Erlöse der zu erbringenden Leistungen, die vereinbarten Abgeltungen sowie die Anforderungen bezüglich Qualität, Wirtschaftlichkeit und Umweltverträglichkeit der Leistungserbringung. Bei der Bestellung von Busleistungen im Ortsverkehr werden die Emissionsanforderungen an die Fahrzeuge nach dem jeweiligen Stand der Technik
-festgelegt. 2)
-1
-
-§ 3 Abs. 1 lit. e eingefügt durch GRB vom 7. 2. 2007, angenommen in der
-Volksabstimmung vom 17. 6. 2007 (wirksam seit 18. 6. 2007;
-Ratschlag Nr. 04.1871.03, Kommissionsbericht Nr. 04.1871.04).
-2)
-§ 5 Abs. 1: 3. Satz beigefügt durch GRB vom 7. 2. 2007, angenommen in der
-Volksabstimmung vom 17. 6. 2007 (wirksam seit 18. 6. 2007;
-Ratschlag Nr. 04.1871.03, Kommissionsbericht Nr. 04.1871.04).
-1)
-
+festgelegt. 4)
 2
-
-Öffentlicher Verkehr: Gesetz
-
-951.100
-
 Die Leistungsvereinbarungen werden in der Regel für eine Periode
 von einem Jahr abgeschlossen. Der Kanton kann mit Leistungserbringern mehrjährige Leistungs- oder Rahmenvereinbarungen abschliessen, sofern es die Planungssicherheit erfordert.
 3
-Der Kanton kann, mit Ausnahme des Ortsverkehrs, von ihm abzugeltende Leistungen ausschreiben. Der Entscheid über die Ausschreibung obliegt dem Regierungsrat.
-2
+Der Kanton kann, mit Ausnahme des Ortsverkehrs, von ihm
+abzugeltende Leistungen ausschreiben. Der Entscheid über die Ausschreibung obliegt dem Regierungsrat.
+1
 
 § 6.
 
@@ -141,7 +157,8 @@ und ihnen Beiträge ausrichten.
 
 § 7.
 
-Erstellung, Unterhalt und Betrieb der kantonseigenen Verkehrsinfrastruktur
+Erstellung, Unterhalt und Betrieb der kantonseigenen
+Verkehrsinfrastruktur
 
 Der Kanton kann Erstellung, Unterhalt und Betrieb der kantonseigenen Infrastruktur des öffentlichen Verkehrs an Dritte übertragen.
 1
@@ -153,10 +170,23 @@ Förderungsgrundsätze
 
 Der Kanton und die Gemeinden treffen zur Erreichung des Gesetzeszwecks Förderungsmassnahmen. Sie richten sich nach volks- und
 betriebswirtschaftlichen Gesichtspunkten und berücksichtigen namentlich die Ziele der Umwelt-, Wirtschafts-, Siedlungs- und Sozialpolitik.
-2
+1
+
+4)
+
+§ 5 Abs. 1: 3. Satz beigefügt durch GRB vom 7. 2. 2007, angenommen in der
+Volksabstimmung vom 17. 6. 2007 (wirksam seit 18. 6. 2007;
+Ratschlag Nr. 04.1871.03, Kommissionsbericht Nr. 04.1871.04).
+
+3
+
+951.100
+
+Öffentlicher Verkehr
+
 Die Förderung des öffentlichen Verkehrs erfolgt im Rahmen des
 Gesamtverkehrssystems. Der Kanton trifft Massnahmen der Verkehrsplanung, der Verkehrstrennung sowie der Verkehrsregelung zugunsten des öffentlichen Verkehrs, um dessen Fahrzeiten zu verkürzen und zu verstetigen und so die Wirtschaftlichkeit und Zuverlässigkeit des Verkehrssystems zu erhöhen.
-1
+2
 
 § 9.
 
@@ -171,21 +201,14 @@ b)
 das vom Kanton ohne Beteiligung des Bundes im Regionalverkehr zusätzlich bestellte Verkehrsangebot;
 c)
 das vom Kanton im Ortsverkehr bestellte Verkehrsangebot;
-1
-
-3
-
-951.100
-
-Öffentlicher Verkehr
-
 d)
-
 die vom Kanton bestellten Sonderverkehrsleistungen zur Sicherstellung eines öffentlichen Transportangebots bei Grossanlässen.
 2
 Die Gemeinden oder Dritte können zusätzlich zu dem vom Kanton
 bestellten Angebot weitere Leistungen bestellen. Diese Leistungen
 sind grundsätzlich vom jeweiligen Besteller abzugelten.
+1
+
 § 10.
 
 Tarifmassnahmen und Marketing
@@ -217,7 +240,13 @@ Fahrzeuge nicht verpflichtet sind. Dabei kann die Bestellung von der
 Kostenbeteiligung Dritter abhängig gemacht werden.
 1
 
+4
+
+Öffentlicher Verkehr: Gesetz
+
 § 13.
+
+951.100
 
 Zugänglichkeit des öffentlichen Verkehrs
 
@@ -241,33 +270,42 @@ spezielle Fahrdienste zu berücksichtigen.
 4
 Zur Beförderung von behinderten und betagten Menschen, deren
 Bedürfnisse mit im Verhältnis stehenden Massnahmen nicht abgedeckt werden können, fördert der Kanton geeignete Fahrdienste.
-1
-
-4
-
-Öffentlicher Verkehr: Gesetz
-
-951.100
-
+5
 Die Massnahmen sind regional mit den betroffenen Gemeinwesen
 sowie den Unternehmungen des öffentlichen Verkehrs abzustimmen.
-5
+1
 
 IV. Bedienung von Grossveranstaltungen mit dem öffentlichen
-Verkehr 3)
-§ 13a. 4) Verpflichtung der Veranstalterinnen und Veranstalter
+Verkehr 5)
+§ 13a. 6)
+
+Verpflichtung der Veranstalterinnen und Veranstalter
+
 Veranstalterinnen und Veranstalter von Anlässen wie Messen, Kongressen, Konzerten, Sportveranstaltungen und dergleichen mit voraussichtlich hohem Besucheraufkommen haben sicherzustellen, dass
 die Erreichbarkeit mit dem öffentlichen Verkehr in angemessener
 Weise gewährleistet ist.
 2
-Ist diese Erreichbarkeit weder durch das ordentliche Verkehrsangebot noch durch die Transportunternehmung selbst angemessen gewährleistet, kann die Veranstalterin resp. der Veranstalter verpflichtet werden, Mehrleistungen des öffentlichen Verkehrs zu bestellen
-und, soweit zwischen ihr resp. ihm und der Transportunternehmung
-keine andere Vereinbarung getroffen ist, die ungedeckten Kosten abzugelten.
+Ist diese Erreichbarkeit weder durch das ordentliche Verkehrsangebot noch durch die Transportunternehmung selbst angemessen
+gewährleistet, kann die Veranstalterin resp. der Veranstalter verpflichtet werden, Mehrleistungen des öffentlichen Verkehrs zu bestellen und, soweit zwischen ihr resp. ihm und der Transportunternehmung keine andere Vereinbarung getroffen ist, die ungedeckten Kosten abzugelten.
 3
 Der Regierungsrat kann das Nähere in einer Verordnung regeln.
 1
 
-V. Finanzierung 5)
+Titel eingefügt durch Ziff. 2 des GRB vom 19. 1. 2011 (wirksam seit 1. 7.
+2011; Geschäftsnr. 10.0282). Dadurch wurden die bisherigen Titel IV, V und
+VI neu zu Titeln V, VI und VII.
+6)
+§ 13a eingefügt durch Ziff. 2 des GRB vom 19. 1. 2011 (wirksam seit 1. 7.
+2011; Geschäftsnr. 10.0282).
+5)
+
+5
+
+951.100
+
+Öffentlicher Verkehr
+
+V. Finanzierung 7)
 § 14.
 
 Globalbudget
@@ -286,24 +324,7 @@ Die Finanzierung von Investitionen und Investitionsbeiträgen erfolgt
 mit Einzelkrediten entsprechend den Bestimmungen des Finanzhaushaltsgesetzes.
 1
 
-Titel eingefügt durch Ziff. 2 des GRB vom 19. 1. 2011 (wirksam seit 1. 7.
-2011; Geschäftsnr. 10.0282). Dadurch wurden die bisherigen Titel IV, V und
-VI neu zu Titeln V, VI und VII.
-4)
-§ 13a eingefügt durch Ziff. 2 des GRB vom 19. 1. 2011 (wirksam seit 1. 7.
-2011; Geschäftsnr. 10.0282).
-5)
-Titel V: Durch Einfügen des neuen Titels IV wurde der bisherige Titel IV zu
-Titel V.
-3)
-
-5
-
-951.100
-
-Öffentlicher Verkehr
-
-VI. Organisation 6)
+VI. Organisation 8)
 § 16.
 
 Grosser Rat und Regierungsrat
@@ -317,8 +338,8 @@ c)
 unter Vorbehalt der Ausgabenzuständigkeit des Regierungsrats über die Beteiligung des Kantons an anderen Unternehmen sowie den Beitritt zu Tarif- und Verkehrsverbünden (§
 6);
 d)
-unter Vorbehalt der Ausgabenzuständigkeit des Regierungsrats über die Ausrichtung von Investitionsbeiträgen (§ 11) und
-die Bestellung von festen Anlagen (§ 12).
+unter Vorbehalt der Ausgabenzuständigkeit des Regierungsrats über die Ausrichtung von Investitionsbeiträgen (§ 11)
+und die Bestellung von festen Anlagen (§ 12).
 2
 Der Regierungsrat beschliesst insbesondere:
 a)
@@ -333,14 +354,31 @@ d)
 e)
 über die für den Vollzug des Bundesrechts unerlässlichen
 Vorschriften;
+1
+
+7)
+
+8)
+
+6
+
+Titel V: Durch Einfügen des neuen Titels IV wurde der bisherige Titel IV zu
+Titel V.
+Titel VI: Durch Einfügen des neuen Titels IV wurden die bisherigen Titel
+IV, V und VI zu Titeln V, VI und VII.
+
+Öffentlicher Verkehr: Gesetz
+
+951.100
+
 f)
+
 über alle weiteren nicht gemäss Abs. 1 in die Zuständigkeit
 des Grossen Rates fallenden Geschäfte.
 3
 Der Regierungsrat erlässt die zu diesem Gesetz nötigen Ausführungsvorschriften.
-1
 
-VII. Übergangs- und Schlussbestimmungen 7)
+VII. Übergangs- und Schlussbestimmungen 9)
 § 17.
 
 Übergangsbestimmungen
@@ -354,33 +392,22 @@ innerhalb von spätestens drei Jahren durch Förderungsmassnahmen
 nach diesem Gesetz ersetzt.
 1
 
-6)
-
-7)
-
-6
-
-Titel VI: Durch Einfügen des neuen Titels IV wurden die bisherigen Titel
-IV, V und VI zu Titeln V, VI und VII.
-Titel VII: Durch Einfügen des neuen Titels IV wurden die bisherigen Titel
-IV, V und VI zu Titeln V, VI und VII.
-
-Öffentlicher Verkehr: Gesetz
-
 § 18.
-
-951.100
 
 Schlussbestimmungen
 
 Dieses Gesetz ist zu publizieren; es ist der Gesamtheit der Stimmberechtigten zum Entscheid vorzulegen, falls die Volksinitiative «Für
-einen behinderten- und betagtengerechten öffentlichen Nah- und Regionalverkehr» nicht zurückgezogen wird. 8) Wird das Initiativbegehren zurückgezogen, so ist das Gesetz erneut zu publizieren und unterliegt danach dem fakultativen Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 9)
+einen behinderten- und betagtengerechten öffentlichen Nah- und Regionalverkehr» nicht zurückgezogen wird. 10) Wird das Initiativbegehren zurückgezogen, so ist das Gesetz erneut zu publizieren und unterliegt danach dem fakultativen Referendum. Nach Eintritt der
+Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 11)
 1
 
-8)
+Titel VII: Durch Einfügen des neuen Titels IV wurden die bisherigen Titel
+IV, V und VI zu Titeln V, VI und VII.
+Angenommen in der Volksabstimmung vom 27. 2. 2005.
+11)
+Wirksam seit 1. 1. 2006.
 9)
 
-Angenommen in der Volksabstimmung vom 27. 2. 2005.
-Wirksam seit 1. 1. 2006.
+10)
 
 7
