@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121203-fr-pdf-a.pdf"
+version: "2012-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 3 décembre 2012)
+du 16 mai 2007 (Etat le 4 décembre 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -262,8 +262,9 @@ l’OVF du 28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607),
 du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du 27 juin 2012
 (RO 2012 3795), du 21 août 2012 (RO 2012 4491), du 3 sept. 2012 (RO 2012 4609),
 du 4 oct. 2012 (RO 2012 5429), du 24 oct. 2012 (RO 2012 5831), du 31 oct. 2012
-(RO 2012 6011), du 20 nov. 2012 (RO 2012 6603), du 19 nov. 2012 (RO 2012 6435) et
-des 16 et 29 nov. 2012, en vigueur depuis le 3 déc. 2012 (RO 2012 6439 6883).
+(RO 2012 6011), du 19 nov. 2012 (RO 2012 6435), des 16 et 29 nov. 2012
+(RO 2012 6439 6883) et du 20 nov. 2012, en vigueur depuis le 3 déc. 2012
+(RO 2012 6603).
 
 Ordonnance sur les contrôles OITE
 
@@ -464,8 +465,8 @@ portant application de la directive 97/78/CE du Conseil en ce
 qui concerne certains échantillons et articles exemptés des
 contrôles vétérinaires effectués aux frontières en vertu de cette
 directive, JO L 54 du 26.2.2011, p. 1;
-modifié en dernier lieu par le règlement (UE) no 749/2011,
-JO L 198 du 30.7.2011, p. 3.
+modifié en dernier lieu par le règlement (UE) no 1063/2012,
+JO L 314 du 14.11.2012, p. 5.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -1057,8 +1058,12 @@ Conseil du 21 octobre 2009 établissant des règles sanitaires
 applicables aux sous-produits animaux et produits dérivés non
 destinés à la consommation humaine et abrogeant le règlement
 (CE) no 1774/2002 (règlement relatif aux sous-produits animaux), JO L 300 du 14.11.2009, p. 1;
-modifié en dernier lieu par la directive 2010/63/UE,
-JO L 276 du 20.10.2010, p. 33.
+modifié en dernier lieu par la directive 2010/63/UE, JO L 276
+du 20.10.2010, p. 33.
+Règlement (UE) no 142/2011 de la Commission du
+25 février 2011 portant application du règlement (CE)
+no 1069/2009 du Parlement européen et du Conseil établissant
+des règles sanitaires applicables aux sous-produits animaux et
 
 15
 
@@ -1070,17 +1075,13 @@ Agriculture
 
 Texte législatif de l’UE
 
-Règlement (UE) no 142/2011 de la Commission du
-25 février 2011 portant application du règlement (CE)
-no 1069/2009 du Parlement européen et du Conseil établissant
-des règles sanitaires applicables aux sous-produits animaux et
 produits dérivés non destinés à la consommation humaine et
 portant application de la directive 97/78/CE du Conseil en ce
 qui concerne certains échantillons et articles exemptés des
 contrôles vétérinaires effectués aux frontières en vertu de cette
 directive, JO L 54 du 26.2.2011, p. 1;
-modifié en dernier lieu par le règlement (UE) no 749/2011,
-JO L 198 du 30.7.2011, p. 3.
+modifié en dernier lieu par le règlement (UE) no 1063/2012,
+JO L 314 du 14.11.2012, p. 5.
 22. poissons, mollusques
 crustacés d’aquaculture et
 produits de ces animaux et
@@ -1124,18 +1125,10 @@ fixant les conditions particulières d’importation des produits
 de la pêche originaires des États-Unis d’Amérique, version du
 JO L 71 du 10.3.2006, p. 17.
 
-16
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif de l’UE
-
 24. cuisses de grenouilles et
 escargots
+
+16
 
 Règlement (CE) no 2074/2005 de la Commission du
 5 décembre 2005 établissant les mesures d’application relatives
@@ -1149,6 +1142,14 @@ Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004, JO L 338 du 22.12.2005, p. 27;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 1012/2012, JO L 306 du 6.11.2012, p. 1.
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif de l’UE
 
 25. sperme, ovules et
 embryons d’ovins et de
