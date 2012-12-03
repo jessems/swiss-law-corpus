@@ -4,8 +4,8 @@ sr: "0.672.931.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1720_1720_1720"
 title: "Convenzione del 23 novembre 1973 tra la Confederazione Svizzera e il Regno di Danimarca intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza (con Protocollo dei negoziati e scambio di lettere)"
 lang: "it"
-version: "2010-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1720_1720_1720/20101129/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1720_1720_1720-20101129-it-pdf-a.pdf"
+version: "2012-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1720_1720_1720/20121204/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1720_1720_1720-20121204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conchiusa il 23 novembre 1973
 Approvata dall’Assemblea federale il 16 settembre 19744
 Entrata in vigore con scambio di note il 15 ottobre 1974
 
-(Stato 29 novembre 2010)
+(Stato 4 dicembre 2012)
 
 La Confederazione Svizzera
 e
@@ -36,14 +36,12 @@ Art. 1
 
 Soggetti fiscali
 
-La presente convenzione si applica alle persone che sono residenti di uno o di
-entrambi gli Stati contraenti.
+La presente convenzione si applica alle persone che sono residenti di uno o di entrambi gli Stati contraenti.
 Art. 2
 
 Oggetti fiscali
 
-1. La presente convenzione s’applica alle imposte sul reddito e sulla sostanza
-riscosse (parimente sotto forma di centesimi addizionali) per conto di ciascuno degli
+1. La presente convenzione s’applica alle imposte sul reddito e sulla sostanza riscosse (parimente sotto forma di centesimi addizionali) per conto di ciascuno degli
 Stati contraenti, delle loro suddivisioni politiche e collettività locali, qualunque sia il
 sistema di riscossione.
 2. Sono considerate imposte sul reddito e sulla sostanza le imposte ordinarie e
@@ -82,8 +80,7 @@ b)
 
 in Svizzera:
 le imposte riscosse dalla Confederazione, dai Cantoni e comuni
-i) sul reddito (reddito complessivo, reddito del lavoro, reddito della
-sostanza, utili aziendali, profitti da capitali ecc.) e
+i) sul reddito (reddito complessivo, reddito del lavoro, reddito della sostanza, utili aziendali, profitti da capitali ecc.) e
 ii) sulla sostanza (sostanza complessiva, beni mobili e immobili, sostanze
 aziendali, capitali e riserve ecc.)
 (dappresso designate come «imposta svizzera»).5
@@ -118,8 +115,8 @@ diversa interpretazione:
 
 2
 
-Nuovo testo giusta l’art. 2 par. 1 del Prot. dell’11 mar. 1997, approvato dall’AF il 19 dic.
-1997 e in vigore dal 30 dic. 1997 (RU 2000 2216 2215; FF 1997 III 1015).
+Nuovo testo giusta l’art. 2 par. 1 del Prot. dell’11 mar. 1997, approvato dall’AF il
+19 dic. 1997 e in vigore dal 30 dic. 1997 (RU 2000 2216 2215; FF 1997 III 1015).
 Abrogato dall’art. 2 n. 2 del Prot. dell’11 mar. 1997, approvato dall’AF il 19 dic. 1997
 (RU 2000 2216 2215; FF 1997 III 1015).
 
@@ -135,8 +132,7 @@ l’espressione «Svizzera» designa la Confederazione Svizzera;
 
 c)
 
-le espressioni «Stato contraente» e «l’altro Stato contraente» designano,
-secondo il contesto la Danimarca o la Svizzera;
+le espressioni «Stato contraente» e «l’altro Stato contraente» designano, secondo il contesto la Danimarca o la Svizzera;
 
 d)
 
@@ -151,8 +147,7 @@ f)
 
 le espressioni «impresa di uno Stato contraente» e «impresa dell’altro Stato
 contraente» designano rispettivamente un’impresa esercitata da un residente
-di uno Stato contraente e un’impresa esercitata da un residente dell’altro
-Stato contraente;
+di uno Stato contraente e un’impresa esercitata da un residente dell’altro Stato contraente;
 
 g)
 
@@ -185,8 +180,8 @@ a)
 detta persona è considerata residente dello Stato contraente nel quale ha
 un’abitazione permanente. Tale espressione designa il centro degli interessi
 
-Nuovo testo giusta l’art. 3 del Prot. dell’11 mar. 1997, approvato dall’AF il 19 dic. 1997
-e in vigore dal 30 dic. 1997 (RU 2000 2216 2215; FF 1997 III 1015).
+Nuovo testo giusta l’art. 3 del Prot. dell’11 mar. 1997, approvato dall’AF il 19 dic. 1997 e
+in vigore dal 30 dic. 1997 (RU 2000 2216 2215; FF 1997 III 1015).
 
 3
 
@@ -212,8 +207,7 @@ dello Stato contraente del quale ha la nazionalità;
 d)
 
 se detta persona ha la nazionalità di entrambi gli Stati contraenti, o non ha la
-nazionalità di alcuno di essi, le autorità competenti degli Stati contraenti
-risolveranno la questione di comune accordo.
+nazionalità di alcuno di essi, le autorità competenti degli Stati contraenti risolveranno la questione di comune accordo.
 
 3. Se, giusta il paragrafo 1, una persona non fisica è considerata residente in entrambi gli Stati contraenti, fa stato la sede della direzione effettiva.
 4. Se una persona fisica è considerata residente in uno Stato contraente giusta il presente articolo unicamente per una parte dell’anno e per il periodo rimanente è considerata residente nell’altro Stato contraente (cambiamento di domicilio) ciascuno
@@ -282,8 +276,7 @@ un’installazione fissa d’affari serve ai soli fini di acquistare merci o di 
 e)
 
 un’installazione fissa d’affari serve, per l’impresa, ai soli fini di pubblicità,
-di fornire informazioni, di ricerche scientifiche o di attività analoghe che
-abbiano carattere preparatorio o ausiliare.
+di fornire informazioni, di ricerche scientifiche o di attività analoghe che abbiano carattere preparatorio o ausiliare.
 
 4. Una persona che agisce in uno Stato contraente per conto di un’impresa dell’altro
 Stato contraente - diversa da un agente che goda di uno statuto indipendente, di cui
@@ -706,7 +699,7 @@ residente di uno Stato contraente e che soggiorna nell’altro Stato contraente 
 Nuovo testo giusta l’art. IV del Prot. del 21 ago. 2009, approvato dall’AF il 18 giu. 2010
 e in vigore dal 22 nov. 2010 (RU 2010 5939 5937; FF 2010 87).
 Per le pensioni già in corso al momento della firma del Prot. e pagate ai beneficiari che
-hanno trasferito prima di questa data il loro domicilio da uno Stato contraente all'altro
+hanno trasferito prima di questa data il loro domicilio da uno Stato contraente all’altro
 Stato contraente vale la norma finora vigente (RU 1974 1719).
 
 Imposte sul reddito e sulla sostanza. Conv. con la Danimarca
@@ -802,8 +795,7 @@ tener conto dell’esenzione.
 
 b)
 
-Se un residente di Svizzera percepisce dei dividendi che, conformemente
-alle disposizioni dell’articolo 10, sono imponibili in Danimarca, la Svizzera
+Se un residente di Svizzera percepisce dei dividendi che, conformemente alle disposizioni dell’articolo 10, sono imponibili in Danimarca, la Svizzera
 concede a questo residente, a sua domanda, uno sgravio fiscale. Esso consiste:
 (i) nel computo dell’imposta pagata in Danimarca, giusta le disposizioni
 dell’articolo 10, nell’imposta svizzera sul reddito di suddetto residente;
@@ -1120,8 +1112,7 @@ per cui è stata notificata la disdetta;
 
 c)
 
-alle altre imposte svizzere sul reddito e sulla sostanza riscosse nell’anno
-civile per cui è stata notificata la disdetta.
+alle altre imposte svizzere sul reddito e sulla sostanza riscosse nell’anno civile per cui è stata notificata la disdetta.
 
 [RU 1957 783]
 
@@ -1188,11 +1179,9 @@ Protocollo30
 La Confederazione Svizzera
 e
 il Regno di Danimarca,
-all’atto della firma del Protocollo concluso tra la Confederazione Svizzera e il
-Regno di Danimarca che modifica la Convenzione tra la Confederazione Svizzera e
-il Regno di Danimarca intesa ad evitare la doppia imposizione nel campo delle
-imposte sul reddito e sulla sostanza firmata a Berna il 23 novembre 1973, modificata
-dal Protocollo firmato l’11 marzo 1997 a Copenhagen, hanno convenuto le seguenti
+all’atto della firma del Protocollo concluso tra la Confederazione Svizzera e il Regno di Danimarca che modifica la Convenzione tra la Confederazione Svizzera e il
+Regno di Danimarca intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza firmata a Berna il 23 novembre 1973, modificata dal
+Protocollo firmato l’11 marzo 1997 a Copenhagen, hanno convenuto le seguenti
 disposizioni che formano parte integrante della Convenzione.
 1. Ad art. 10 par. 3 lett. b) ed art. 28 par. 3
 Resta inteso che l’espressione «istituzione di previdenza o un’altra istituzione simile
@@ -1257,8 +1246,7 @@ procedura fiscale interna.
 b)
 
 Resta inteso che l’assistenza amministrativa prevista all’articolo 27 non
-comprende alcun provvedimento finalizzato alla mera raccolta di prove
-(«fishing expedition»).
+comprende alcun provvedimento finalizzato alla mera raccolta di prove («fishing expedition»).
 
 c)
 
@@ -1268,12 +1256,10 @@ richiedente fornisce le seguenti informazioni alla competente autorità fiscale
 dello Stato richiesto:
 (i) il nome e l’indirizzo della persona o delle persone oggetto del controllo
 o dell’inchiesta e, se disponibile, qualsiasi altro elemento che faciliti
-l’identificazione della persona o delle persone (data di nascita, stato
-civile o codice fiscale);
+l’identificazione della persona o delle persone (data di nascita, stato civile o codice fiscale);
 (ii) il periodo oggetto della domanda;
 (iii) una descrizione delle informazioni ricercate, in particolare la forma in
-cui lo Stato richiedente desidera ricevere le informazioni dallo Stato
-richiesto;
+cui lo Stato richiedente desidera ricevere le informazioni dallo Stato richiesto;
 (iv) lo scopo fiscale per cui le informazioni sono state richieste;
 (v) il nome e l’indirizzo della persona per cui vi è motivo di ritenere che sia
 in possesso delle informazioni richieste.
@@ -1315,10 +1301,8 @@ di questa data il loro domicilio da uno Stato contraente all’altro Stato contr
 c)
 
 con riferimento al paragrafo 5 dell’articolo 25 della Convenzione, al momento della comunicazione della Danimarca riguardo all’entrata in vigore
-del principio e della procedura per l’attuazione di questa disposizione nel
-diritto interno oppure al momento dell’entrata in vigore di una convenzione
-per evitare le doppie imposizioni tra la Danimarca e uno Stato terzo che contiene una disposizione simile concernente una procedura d’arbitrato, a
-seconda di quale evento si verifica per primo;
+del principio e della procedura per l’attuazione di questa disposizione nel diritto interno oppure al momento dell’entrata in vigore di una convenzione
+per evitare le doppie imposizioni tra la Danimarca e uno Stato terzo che contiene una disposizione simile concernente una procedura d’arbitrato, a seconda di quale evento si verifica per primo;
 
 d)
 
@@ -1335,6 +1319,99 @@ RU 2010 5939 5937; FF 2010 87
 
 0.672.931.41
 
+Imposte
+
+Scambio di lettere del 14/21 giugno 201236
+tra il Consiglio federale svizzero e il Governo del Regno di Danimarca
+riguardo la Convenzione del 23 novembre 1973 tra la Confederazione
+Svizzera e il Regno di Danimarca intesa ad evitare la doppia
+imposizione nel campo delle imposte sul reddito e sulla sostanza,
+nel tenore dei Protocolli dell’11 marzo 1997 e del 21 agosto 2009
+nonché dello scambio di lettere del 22 settembre 2009 concernente
+l’estensione dei Protocolli alle Isole Feröe
+Approvato dall’Assemblea federale il 23 dicembre 201137
+Entrato in vigore tra la Svizzera e la Danimarca il 22 novembre 2010
+Entrato in vigore tra la Svizzera e la Danimarca – Isole Färöer il 29 novembre 2010
+
+Traduzione38
+Ministro delle contribuzioni
+
+Copenhagen, 21 giugno 2012
+Sua Eccellenza
+signor Viktor Christen
+ambasciatore svizzero nel
+Regno di Danimarca
+Kopenhagen
+
+Eccellenza,
+Ho l’onore di confermare la Sua lettera del 14 giugno 2012 del seguente tenore:
+«Ho l’onore, in riferimento alla Convenzione tra la Confederazione Svizzera e il
+Regno di Danimarca intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza firmata a Berna il 23 novembre 197339, nel tenore dei
+Protocolli dell’11 marzo 199740 e del 21 agosto 200941 firmati a Copenhagen (di
+seguito ‹Convenzione› e ‹Protocolli›) nonché dello scambio di lettere del 22 settembre 200942 concernente l’estensione dei Protocolli alle Isole Feröe (di seguito
+‹Scambio di lettere›), di sottoporle a nome del Consiglio federale svizzero le seguenti proposte per accordo:
+
+36
+37
+38
+39
+40
+41
+42
+
 26
+
+RU 2012 5757 6663
+RU 2012 6529
+Traduzione dal testo originale inglese.
+RS 0.672.931.41
+RU 2000 2216
+RU 2010 5939
+RS 0.672.931.412
+
+0.672.931.41
+
+Imposte sul reddito e sulla sostanza. Conv. con la Danimarca
+
+1. La seguente disposizione è applicabile a domande di scambio di informazioni
+secondo l’articolo 27 (Scambio d’informazioni) della Convenzione (di seguito
+‹regola d’interpretazione›): il riferimento alle informazioni verosimilmente rilevanti
+ha lo scopo di garantire uno scambio di informazioni in ambito fiscale il più ampio
+possibile, senza tuttavia consentire agli Stati contraenti di intraprendere una ricerca
+generalizzata e indiscriminata di informazioni (‹fishing expedition›) o di domandare
+informazioni la cui rilevanza in merito agli affari fiscali di un determinato contribuente non è verosimile. Sebbene le informazioni da fornire nella richiesta di assistenza amministrativa costituiscano importanti requisiti procedurali volti a impedire la
+‹fishing expedition›, esse non devono essere interpretate in modo da ostacolare uno
+scambio effettivo di informazioni.
+2. In conformità con la regola d’interpretazione è possibile rispondere a una domanda di assistenza amministrativa, se lo Stato richiedente
+a)
+
+identifica la persona oggetto del controllo o dell’inchiesta, fermo restando
+che questa identificazione può essere effettuata anche in altro modo che indicandone il nome e l’indirizzo; e
+
+b)
+
+indica, sempre che le siano noti, il nome e l’indirizzo della persona per cui vi è
+motivo di ritenere che sia in possesso delle informazioni richieste;
+
+a condizione che non si tratti di una ‹fishing expedition›.
+Nel caso in cui il Governo del Regno di Danimarca accetti le proposte succitate, ho
+inoltre l’onore di proporre che la presente nota e la risposta di Sua Eccellenza siano
+considerate come un accordo tra i due Governi applicabile, tra la Svizzera e la Danimarca, dal giorno dell’entrata in vigore del Protocollo che modifica la Convenzione firmato a Copenhagen il 21 agosto 2009 e, tra la Svizzera e le Isole Feröe, dal
+giorno dell’entrata in vigore dello scambio di lettere.
+Voglia gradire, Sua Eccellenza, l’espressione della mia alta stima.»
+In nome del Governo del Regno di Danimarca, ho l’onore di confermare che la
+proposta contenuta nella lettera di cui sopra è accettata dal Governo del Regno di
+Danimarca. La lettera di Sua Eccellenza e la presente risposta sono considerate come
+un accordo tra i due Governi applicabile, tra la Svizzera e la Danimarca, dal giorno
+dell’entrata in vigore del Protocollo che modifica la Convenzione firmato a Copenhagen il 21 agosto 2009 e, tra la Svizzera e le Isole Feröe, dal giorno dell’entrata in
+vigore dello scambio di lettere.
+
+Thor Möger Pedersen
+
+27
+
+0.672.931.41
+
+28
 
 Imposte

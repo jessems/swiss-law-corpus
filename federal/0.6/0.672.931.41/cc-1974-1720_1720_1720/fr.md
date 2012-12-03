@@ -4,8 +4,8 @@ sr: "0.672.931.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1720_1720_1720"
 title: "Convention du 23 novembre 1973 entre la Confédération suisse et le Royaume du Danemark en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot. des négociations et échange de lettres)"
 lang: "fr"
-version: "2010-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1720_1720_1720/20101129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1720_1720_1720-20101129-fr-pdf-a.pdf"
+version: "2012-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1720_1720_1720/20121204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1720_1720_1720-20121204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Conclue le 23 novembre 1973
 Approuvée par l’Assemblée fédérale le 16 septembre 19744
 Entrée en vigueur par échange de notes le 15 octobre 1974
 
-(Etat le 29
+(Etat le 4
 
-novembre 2010)
+décembre 2012)
 
 La Confédération suisse
 et
@@ -91,8 +91,7 @@ ii) sur la fortune (fortune totale, fortune mobilière et immobilière, fortune
 industrielle et commerciale, capital et réserves, etc.)
 (ci-après désignés «impôt suisse»).
 
-4. La Convention s’appliquera aussi aux impôts futurs de nature identique ou analogue qui après la signature de la présente Convention s’ajouteraient aux impôts
-actuels ou qui les remplaceraient. Les autorités compétentes des Etats contractants se
+4. La Convention s’appliquera aussi aux impôts futurs de nature identique ou analogue qui après la signature de la présente Convention s’ajouteraient aux impôts actuels ou qui les remplaceraient. Les autorités compétentes des Etats contractants se
 communiqueront, à la fin de chaque année, les modifications essentielles apportées à
 leurs législations fiscales respectives.
 5. La Convention ne s’applique pas
@@ -126,7 +125,7 @@ FF 1997 III 1015).
 Abrogé par l’art. 2 par. 2 du Prot. du 11 mars 1997, approuvé par l’Ass. féd. le
 19 déc. 1997 (RO 2000 2216 2215; FF 1997 III 1015).
 
-Impôts sur le revenu et la fortune - Conv. avec le Danemark
+Impôts sur le revenu et la fortune. Conv. avec le Danemark
 
 0.672.931.41
 
@@ -161,9 +160,7 @@ l’autre Etat contractant;
 
 g)
 
-l’expression «trafic international» désigne tout transport effectué par un
-navire ou un aéronef exploité par une entreprise qui a son siège de direction
-effective dans un Etat contractant, sauf si le navire ou l’aéronef est exploité
+l’expression «trafic international» désigne tout transport effectué par un navire ou un aéronef exploité par une entreprise qui a son siège de direction effective dans un Etat contractant, sauf si le navire ou l’aéronef est exploité
 exclusivement entre des points situés dans l’autre Etat contractant;
 
 h)
@@ -267,7 +264,7 @@ g)
 
 un chantier de construction ou de montage dont la durée dépasse vingt-quatre mois.
 
-Impôts sur le revenu et la fortune - Conv. avec le Danemark
+Impôts sur le revenu et la fortune. Conv. avec le Danemark
 
 0.672.931.41
 
@@ -374,7 +371,7 @@ sont pas affectées par les dispositions du présent article.
 
 6
 
-Impôts sur le revenu et la fortune - Conv. avec le Danemark
+Impôts sur le revenu et la fortune. Conv. avec le Danemark
 
 0.672.931.41
 
@@ -411,8 +408,7 @@ la direction, au contrôle ou au capital d’une entreprise de l’autre Etat co
 b)
 
 les mêmes personnes participent directement ou indirectement à la direction,
-au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une
-entreprise de l’autre Etat contractant,
+au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une entreprise de l’autre Etat contractant,
 
 et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs relations commerciales ou financières, liées par des conditions acceptées ou imposées, qui diffèrent de celles qui seraient conclues entre des entreprises indépendantes, les bénéfices
 qui, sans ces conditions, auraient été obtenus par l’une des entreprises mais n’ont pu
@@ -429,7 +425,7 @@ un résident de l’autre Etat contractant sont imposables dans cet autre Etat.
 
 Introduit par l’art. 4 du Prot. du 11 mars 1997, approuvé par l’Ass. féd. le 19 déc. 1997 et
 en vigueur depuis le 30 déc. 1997 (RO 2000 2216 2215; FF 1997 III 1015).
-Nouvelle teneur selon l'art. I du prot. du 21 août 2009, approuvé par l'Ass. féd. le
+Nouvelle teneur selon l’art. I du prot. du 21 août 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et en vigueur depuis le 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
 
 7
@@ -484,7 +480,7 @@ en tout ou en partie en bénéfices ou revenus provenant de cet autre Etat.
 
 8
 
-Impôts sur le revenu et la fortune - Conv. avec le Danemark
+Impôts sur le revenu et la fortune. Conv. avec le Danemark
 
 Art. 11
 
@@ -531,11 +527,11 @@ d’un modèle, d’un plan, d’une formule ou d’un procédé secrets, ainsi 
 11
 12
 
-Nouvelle teneur selon l'art. II par. 1 du prot. du 21 août 2009, approuvé par l'Ass. féd. le
+Nouvelle teneur selon l’art. II par. 1 du prot. du 21 août 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et en vigueur depuis le 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
-Nouvelle teneur selon l'art. II par. 2 du prot. du 21 août 2009, approuvé par l'Ass. féd. le
+Nouvelle teneur selon l’art. II par. 2 du prot. du 21 août 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et en vigueur depuis le 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
-Nouvelle teneur selon l'art. III par. 1 du prot. du 21 août 2009, approuvé par l'Ass. féd. le
+Nouvelle teneur selon l’art. III par. 1 du prot. du 21 août 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et en vigueur depuis le 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
 
 9
@@ -582,7 +578,7 @@ international ou de biens mobiliers affectés à l’exploitation de ces navires
 
 10
 
-Nouvelle teneur selon l'art. III par. 2 du prot. du 21 août 2009, approuvé par l'Ass. féd. le
+Nouvelle teneur selon l’art. III par. 2 du prot. du 21 août 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et en vigueur depuis le 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
 Phrase abrogée par l’art. 5 par. 1 du Prot. du 11 mars 1997, approuvé par l’Ass. féd. le
 19 déc. 1997 (RO 2000 2216 2215; FF 1997 III 1015).
@@ -593,7 +589,7 @@ Introduit par l’art. 5 par. 3 du Prot. du 11 mars 1997, approuvé par l’Ass.
 19 déc. 1997 et en vigueur depuis le 30 déc. 1997 (RO 2000 2216 2215;
 FF 1997 III 1015).
 
-Impôts sur le revenu et la fortune - Conv. avec le Danemark
+Impôts sur le revenu et la fortune. Conv. avec le Danemark
 
 0.672.931.41
 
@@ -706,13 +702,13 @@ d’assurances sociales d’un Etat contractant.
 
 Introduit par l’art. 6 du Prot. du 11 mars 1997, approuvé par l’Ass. féd. le 19 déc. 1997 et
 en vigueur depuis le 30 déc. 1997 (RO 2000 2216 2215; FF 1997 III 1015).
-Nouvelle teneur selon l'art. IV du prot. du 21 août 2009, approuvé par l'Ass. féd. le
+Nouvelle teneur selon l’art. IV du prot. du 21 août 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et en vigueur depuis le 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
 Pour les pensions déjà servies à la date de la signature du protocole à des bénéficiaires qui
 avaient transféré leur domicile d’un Etat contractant à l’autre avant cette date, la clause
 dans sa version non révisée reste applicable (RO 1974 1720).
 
-Impôts sur le revenu et la fortune - Conv. avec le Danemark
+Impôts sur le revenu et la fortune. Conv. avec le Danemark
 
 Art. 19
 
@@ -762,7 +758,7 @@ où est situé l’établissement stable ou la base fixe.
 
 21
 
-Introduit par l'art. V par. 2 du prot. du 21 août 2009, approuvé par l'Ass. féd. le
+Introduit par l’art. V par. 2 du prot. du 21 août 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et en vigueur depuis le 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
 
 13
@@ -819,16 +815,15 @@ conformément aux dispositions de la présente Convention, sont imposables
 au Danemark, la Suisse exonère de l’impôt ces revenus ou cette fortune, sous
 réserve des dispositions de la let. b; elle peut néanmoins, pour calculer le
 montant de l’impôt sur le reste des revenus ou de la fortune de ce résident,
-appliquer le taux qu’elle devrait appliquer si elle n’avait pas exonéré ces
-revenus ou cette fortune.
+appliquer le taux qu’elle devrait appliquer si elle n’avait pas exonéré ces revenus ou cette fortune.
 
 Nouvelle teneur selon l’art. 7 par. 1 du Prot. du 11 mars 1997, approuvé par l’Ass. féd. le
 19 déc. 1997 et en vigueur depuis le 30 déc. 1997 (RO 2000 2216 2215;
 FF 1997 III 1015).
-Nouvelle teneur selon l'art. VI du prot. du 21 août 2009, approuvé par l'Ass. féd. le
+Nouvelle teneur selon l’art. VI du prot. du 21 août 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et en vigueur depuis le 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
 
-Impôts sur le revenu et la fortune - Conv. avec le Danemark
+Impôts sur le revenu et la fortune. Conv. avec le Danemark
 
 b)
 
@@ -849,8 +844,7 @@ conclues par la Confédération en vue d’éviter les doubles impositions.
 
 c)
 
-Une société qui est un résident de Suisse et reçoit des dividendes d’une
-société qui est un résident du Danemark bénéficie, pour l’application de
+Une société qui est un résident de Suisse et reçoit des dividendes d’une société qui est un résident du Danemark bénéficie, pour l’application de
 l’impôt suisse frappant ces dividendes, des mêmes avantages que ceux dont
 elle bénéficierait si la société qui verse les dividendes était un résident de
 Suisse.
@@ -934,14 +928,13 @@ imposition non conforme aux dispositions de cette Convention, et que
 
 b)
 
-les autorités compétentes ne parviennent pas à un accord permettant de
-résoudre ce cas en vertu du par. 2 dans un délai de trois ans à compter de la
+les autorités compétentes ne parviennent pas à un accord permettant de résoudre ce cas en vertu du par. 2 dans un délai de trois ans à compter de la
 présentation du cas à l’autorité compétente de l’autre Etat contractant,
 
-Introduit par l'art. VII du prot. du 21 août 2009, approuvé par l'Ass. féd. le
+Introduit par l’art. VII du prot. du 21 août 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et en vigueur depuis le 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
 
-Impôts sur le revenu et la fortune - Conv. avec le Danemark
+Impôts sur le revenu et la fortune. Conv. avec le Danemark
 
 0.672.931.41
 
@@ -984,7 +977,7 @@ pas restreint par l’art. 1.
 
 26
 
-Nouvelle teneur selon l'art. VIII du prot. du 21 août 2009, approuvé par l'Ass. féd. le
+Nouvelle teneur selon l’art. VIII du prot. du 21 août 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et en vigueur depuis le 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
 
 17
@@ -1042,7 +1035,7 @@ imposé selon les dispositions de la présente Convention auprès de l’acquér
 l’autre Etat contractant, dans la mesure où la succession non partagée n’est pas ellemême imposée, pour le revenu et la fortune en question, dans l’Etat contractant où le
 18
 
-Impôts sur le revenu et la fortune - Conv. avec le Danemark
+Impôts sur le revenu et la fortune. Conv. avec le Danemark
 
 0.672.931.41
 
@@ -1069,7 +1062,7 @@ l’autorité compétente de cet Etat contractant reconnaît officiellement cett
 institution de prévoyance comme une institution de prévoyance reconnue
 fiscalement dans cet Etat.
 
-4. ...28
+4. …28
 Art. 29
 
 Fonctionnaires diplomatiques et consulaires
@@ -1092,9 +1085,9 @@ ou l’autre Etat contractant en matière d’impôts sur le revenu et sur la fo
 27
 28
 
-Nouvelle teneur selon l'art. IX du prot. du 21 août 2009, approuvé par l'Ass. féd. le
+Nouvelle teneur selon l’art. IX du prot. du 21 août 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et en vigueur depuis le 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
-Abrogé par l'art. IX du prot. du 21 août 2009, approuvé par l'Ass. féd. le
+Abrogé par l’art. IX du prot. du 21 août 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et avec effet au 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
 
 19
@@ -1164,7 +1157,7 @@ intérêts échus en l’année civile pour la fin de laquelle la dénonciation 
 
 0.672.931.41
 
-Impôts sur le revenu et la fortune - Conv. avec le Danemark
+Impôts sur le revenu et la fortune. Conv. avec le Danemark
 
 b)
 
@@ -1189,6 +1182,12 @@ Graber
 
 Melchior
 
+21
+
+0.672.931.41
+
+Double imposition
+
 Protocole des négociations
 du 17 mai 1973
 
@@ -1209,23 +1208,23 @@ danoise no 310 du 9 juin 1971, mais qui auparavant remplissaient les conditions 
 cette disposition.
 
 Le directeur de l’Administration fédérale
-
-Pour le Ministre des finances
-21
-
-0.672.931.41
-
-Double imposition
-
 des contributions:
 
+Pour le Ministre des finances
 du Royaume du Danemark:
 
 Locher
 
 Thielsen
 
+22
+
+Impôts sur le revenu et la fortune. Conv. avec le Danemark
+
+0.672.931.41
+
 Protocole30
+
 La Confédération suisse
 et
 le Royaume du Danemark,
@@ -1239,13 +1238,6 @@ Il est entendu que l’expression «une institution de prévoyance ou une instit
 comparable proposant des plans de prévoyance» comprend les institutions suivantes
 ainsi que toutes les institutions similaires ou globalement comparables constituées en
 vertu d’une législation introduite après la signature du présent protocole:
-
-30
-31
-32
-
-22
-
 a)
 
 au Danemark, les institutions de prévoyance au sens de la partie I de la loi
@@ -1258,31 +1250,40 @@ en Suisse, tous les plans et toutes les institutions au sens:
 (ii) de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité32,
 (iii) de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires
 à l’AVS et à l’AI33,
-
-Introduit par l'art. X du prot. du 21 août 2009, approuvé par l'Ass. féd. le
-18 juin 2010 et en vigueur depuis le 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
-RS 831.10
-RS 831.20
-
-Impôts sur le revenu et la fortune - Conv. avec le Danemark
-
-0.672.931.41
-
 (iv) de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
 vieillesse, survivants et invalidité34, y compris les institutions de prévoyance non enregistrées proposant des plans de prévoyance professionnelle, ainsi que
 (v) des formes de prévoyance individuelle liée qui sont assimilées à la prévoyance professionnelle d’après l’art. 82 de la loi fédérale du 25 juin
 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité.
+
 Il est entendu par ailleurs que l’expression «une institution de prévoyance ou une
 institution comparable proposant des plans de prévoyance» comprend les fonds de
 placement et les trusts, dans la mesure où toutes les participations à l’un de ces fonds
 ou trusts sont détenues par des institutions de prévoyance ou par une institution
 comparable proposant des plans de prévoyance.
+30
+31
+32
+33
+34
+
+Introduit par l’art. X du prot. du 21 août 2009, approuvé par l’Ass. féd. le
+18 juin 2010 et en vigueur depuis le 22 nov. 2010 (RO 2010 5939 5937; FF 2010 87).
+RS 831.10
+RS 831.20
+RS 831.30
+RS 831.40
+
+23
+
+0.672.931.41
+
+Double imposition
+
 2. Concernant les art. 18 et 19
 Il est entendu que le terme «pensions» utilisé aux art. 18 et 19 ne désigne pas seulement les versements périodiques, mais également les prestations en capital.
 3. Concernant l’art. 27
 
-33
-34
+24
 
 a)
 
@@ -1297,9 +1298,7 @@ aux renseignements»).
 
 c)
 
-Il est entendu que les autorités fiscales de l’Etat requérant fournissent les
-informations suivantes aux autorités fiscales de l’Etat requis lorsqu’elles
-présentent une demande de renseignements selon l’art. 27 de la Convention:
+Il est entendu que les autorités fiscales de l’Etat requérant fournissent les informations suivantes aux autorités fiscales de l’Etat requis lorsqu’elles présentent une demande de renseignements selon l’art. 27 de la Convention:
 (i) le nom et l’adresse de la ou des personnes visées par le contrôle ou
 l’enquête et, si disponibles, les autres éléments qui facilitent l’identification de cette ou de ces personnes tels que la date de naissance, l’étatcivil ou le numéro d’identification fiscale;
 (ii) la période visée par la demande;
@@ -1315,20 +1314,16 @@ Il est en outre entendu qu’aucune obligation n’incombe à l’un des Etats
 contractants, sur la base de l’art. 27 de la Convention, de procéder à un
 échange de renseignements spontané ou automatique.
 
-RS 831.30
-RS 831.40
-
-23
-
-0.672.931.41
 e)
-
-Double imposition
 
 Il est entendu qu’en cas d’échange de renseignements, les règles de procédure administrative relative aux droits du contribuable prévues dans l’Etat
 contractant requis demeurent applicables avant que l’information ne soit
 transmise à l’Etat contractant requérant. Il est en outre entendu que cette disposition vise à garantir une procédure équitable au contribuable et non pas à
 éviter ou retarder sans motif le processus d’échange de renseignements.
+
+Impôts sur le revenu et la fortune. Conv. avec le Danemark
+
+0.672.931.41
 
 Art. XI du protocole du 21 août 200935
 Le présent protocole entre en vigueur le jour de l’échange de notes certifiant que
@@ -1336,8 +1331,6 @@ toutes les conditions constitutionnelles nécessaires à son entrée en vigueur 
 réunies dans les deux Etats contractants. Ses dispositions s’appliquent:
 
 35
-
-24
 
 a)
 
@@ -1373,3 +1366,106 @@ au cours des années fiscales débutant le 1er janvier de l’année suivant
 l’entrée en vigueur du protocole ou après cette date.
 
 RO 2010 5939 5937; FF 2010 87
+
+25
+
+0.672.931.41
+
+Double imposition
+
+Echange de lettres des 14/21 juin 201236
+entre le Conseil fédéral suisse et le Gouvernement du Royaume du
+Danemark concernant la convention du 23 novembre 1973 en vue
+d’éviter les doubles impositions en matière d’impôts sur le revenu et sur
+la fortune dans sa version conforme aux protocoles du 11 mars 1997 et
+du 21 août 2009, et concernant l’échange de lettres du 22 septembre
+2009 sur l’extension des protocoles aux Iles Féroé
+Approuvé par l’Assemblée fédérale le 23 décembre 201137
+Entré en vigueur entre la Suisse et le Danemark le 22 novembre 2010
+Entré en vigueur entre la Suisse et le Danemark-Îles Féroé le 29 novembre 2010
+
+Traduction38
+Ministre en charge de la fiscalité
+
+Copenhague, le 21 juin 2012
+Son Excellence
+Monsieur Viktor Christen
+Ambassadeur de suisse
+au Royaume du Danemark
+Copenhague
+
+Votre Excellence,
+J’ai l’honneur d’accuser réception de votre lettre du 14 juin 2012, ainsi conçue:
+«En me référant à la Convention entre la Confédération suisse et le Royaume du
+Danemark en vue d’éviter les doubles impositions en matière d’impôts sur le revenu
+et sur la fortune, signée à Berne le 23 novembre 1973, dans sa version conforme
+aux protocoles signés à Copenhague39 le 11 mars 199740 et le 21 août 200941 (désignés ci-après par ‹convention› resp. ‹protocoles›), ainsi qu’à l’échange de lettres du
+22 septembre 2009 sur l’extension des protocoles aux Iles Féroé42 (désigné ci-après
+par ‹échange de lettres›), j’ai l’honneur de soumettre à Votre Excellence, au nom du
+Conseil fédéral suisse, les propositions suivantes pour accord:
+1. La règle suivante s’applique aux demandes d’échange de renseignements au sens
+de l’art. 27 (Echange de renseignements) de la convention (ci-après désignée ‹règle
+d’interprétation›): le but de la référence aux renseignements ‹vraisemblablement
+36
+37
+38
+39
+40
+41
+42
+
+26
+
+RO 2012 5757 6663
+RO 2012 6529
+Traduction du texte original anglais.
+RS 0.672.931.41
+RO 2000 2216
+RO 2010 5939
+RS 0.672.931.412
+
+Impôts sur le revenu et la fortune. Conv. avec le Danemark
+
+0.672.931.41
+
+pertinents› est de garantir un échange de renseignements en matière fiscale aussi
+étendu que possible, sans permettre aux Etats contractants d’aller à la ‹pêche aux
+renseignements› ou de demander des renseignements dont la pertinence concernant
+les affaires fiscales d’un contribuable précis est douteuse. Les renseignements à
+fournir dans le cadre d’une demande d’assistance administrative sont certes des
+conditions d’ordre procédural importantes pour empêcher la ‹pêche aux renseignements›, mais elles ne doivent pas être interprétées de manière à faire obstacle à un
+échange effectif de renseignements.
+2. Conformément à la règle d’interprétation, il convient de donner suite à une demande d’assistance administrative, si l’Etat requérant:
+a)
+
+identifie la personne visée par le contrôle ou l’enquête, cette identification
+pouvant être établie par d’autres moyens que le nom et l’adresse; et
+
+b)
+
+indique, dans la mesure où il en a connaissance, le nom et l’adresse du détenteur présumé des renseignements;
+
+pour autant que la demande ne constitue pas une ‹pêche aux renseignements›.
+Dans la mesure où le Gouvernement du Royaume du Danemark approuve les propositions qui précèdent, j’ai l’honneur de proposer que la présente lettre et votre réponse soient considérées comme un accord entre nos deux gouvernements, s’appliquant
+entre la Suisse et le Danemark à partir de la date d’entrée en vigueur du protocole
+modifiant la convention signé à Copenhague le 21 août 2009 et entre la Suisse et les
+Iles Féroé à partir de la date d’entrée en vigueur de l’échange de lettres.
+Je saisis cette occasion pour vous renouveler, Monsieur le Ministre, l’expression de
+ma très haute considération.»
+J’ai l’honneur de confirmer, au nom du Gouvernement du Royaume du Danemark,
+que la proposition figurant dans la lettre de Votre Excellence a reçu l’assentiment du
+Gouvernement du Royaume du Danemark. C’est pourquoi votre lettre et la présente
+réponse sont considérées comme un accord entre la Suisse et le Danemark qui
+s’applique entre la Suisse et le Danemark à partir de la date d’entrée en vigueur du
+protocole modifiant la convention signé à Copenhague le 21 août 2009 et entre la
+Suisse et les Iles Féroé à partir de la date d’entrée en vigueur de l’échange de lettres.
+
+Thor Möger Pedersen
+
+27
+
+0.672.931.41
+
+28
+
+Double imposition
