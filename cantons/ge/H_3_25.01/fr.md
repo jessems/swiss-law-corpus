@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "H 3 25.01"
-title: "Règlement d’application de la loi sur l’aéroport international de Genève"
+title: "Règlement d’application de la loi sur l’Aéroport international de Genève"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/176045/fr"
+version: "2012-12-05"
+source: "https://www.lexfind.ch/tolv/176047/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31473"
 format: "pdf"
 ---
 
-Règlement d’application de la loi sur l’aéroport
+Règlement d’application de la loi sur l’Aéroport
 international de Genève
 (RAIG)
 
@@ -19,8 +19,8 @@ Tableau historique
 du 13 décembre 1993
 (Entrée en vigueur : 1 er janvier 1994)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi sur l’aéroport international de Genève, du 10 juin 1993 (ci-après : la loi),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur l’Aéroport international de Genève, du 10 juin 1993 (ci-après : la loi),
 arrête :
 
 Chapitre I Généralités
@@ -39,11 +39,11 @@ c) un règlement interne sur le fonctionnement de l’établissement;
 d) le statut du personnel, après concertation avec la commission consultative du personnel.
 Art. 4 Mode d’élection des représentants du personnel du conseil d’administration
 1 Le scrutin destiné à élire les 2 représentants du personnel au sein du conseil d’administration se déroule conformément aux dispositions prévues à l’article 7, alinéas 3 à 5, de la loi.
-2 Le service des votations et élections (2) dirige l’organisation de ce scrutin.
+2 L'établissement organise ce scrutin. Le service des votations et élections peut collaborer, contre rémunération, au dépouillement du scrutin. (4)
 
 Chapitre II Commission consultative pour la lutte contre les nuisances dues au trafic aérien
-Art. 5 Mandat des membres de la commission
-Le renouvellement de la commission intervient le 1 er mars de l’année qui suit celle du renouvellement du Grand Conseil et du Conseil d’Etat.
+Art. 5 (4) Mandat des membres de la commission
+Le renouvellement de la commission intervient le 1 er juin de l'année qui suit celle du renouvellement du Grand Conseil et du Conseil d'Etat.
 Art. 6 Démission et vacance des membres
 En cas de démission ou de vacance des membres, il est procédé à leur remplacement conformément à la procédure prévue à l’article 25, alinéa 2, de la loi.
 Art. 7 Séances
@@ -85,7 +85,7 @@ Intitulé
 
 H 3 25.01
 
-R d’application de la loi sur l’aéroport international de Genève
+R d’application de la loi sur l’Aéroport international de Genève
 
 Date d'adoption
 
@@ -98,12 +98,15 @@ Entrée en vigueur
 05.12.1994
 30.05.2006
 10.03.2010
+28.11.2012
 
 15.12.1994
 30.05.2006
 01.06.2010
+05.12.2012
 
 Modifications :
 1. a. : 14
 2. n.t. : rectification selon 7C/1, B 2 05 (1, 4/2)
 3. a. : 10
+4. n.t. : 4/2, 5
