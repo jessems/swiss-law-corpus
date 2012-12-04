@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.01"
 title: "Règlement d'application de la loi sur les chiens"
 lang: "fr"
-version: "2011-08-30"
-source: "https://www.lexfind.ch/tolv/169724/fr"
+version: "2012-12-05"
+source: "https://www.lexfind.ch/tolv/169727/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30879"
 format: "pdf"
 ---
@@ -117,7 +117,7 @@ c) les salles de spectacle;
 d) les établissements hospitaliers;
 e) les écoles ainsi que leurs préaux;
 f) les bains, plages et piscines publics ainsi que la jetée des Pâquis;
-g) les locaux employés pour la vente de denrées alimentaires;
+g) les locaux destinés à la vente ou à la consommation de denrées alimentaires; (1)
 h) les places de jeux pour enfants ainsi que les pataugeoires;
 i) les pelouses, massifs de fleurs et plantations des promenades, jardins et parcs publics;
 j) les parcs publics, tels que désignés par arrêté du département chargé du service de la consommation et des affaires vétérinaires (ci-après : le département) sur proposition des
@@ -129,12 +129,14 @@ direction générale de la nature et du paysage. Dans la mesure où les objectif
 lever ces restrictions en tout ou partie;
 m) dans toutes les cultures.
 2 Ces interdictions ne s'appliquent pas aux personnes dont le déplacement nécessite l'utilisation d'un chien d'aveugle ou de personne handicapée.
-3 Des dérogations peuvent être accordées, à titre exceptionnel, par le service, sous réserve de la compétence de la direction générale de la nature et du paysage.
+3 L'interdiction visée à l'alinéa 1, lettre g, concernant les lieux voués à la consommation de denrées alimentaires ne s'applique pas non plus aux personnes accompagnées d'un chien
+dont l'accès à la salle à manger de l'établissement est autorisé par la personne responsable.(1)
+4 Des dérogations peuvent être accordées, à titre exceptionnel, par le service, sous réserve de la compétence de la direction générale de la nature et du paysage. (1)
 Art. 14 Accès autorisés sous condition
 Les chiens doivent être tenus en laisse :
 a) dans les localités ainsi que sur les voies publiques ouvertes à la circulation;
 b) dans les promenades et quais promenades, jardins et parcs publics, ainsi que dans les emplacements analogues, accessibles au public;
-c) à l'aéroport de Genève-Cointrin;
+c) à l'Aéroport international de Genève;
 d) sur les chemins autorisés dans le site protégé du Moulin-de-Vert;
 e) à l'intérieur du périmètre de la réserve d'oiseaux d'eau et de migrateurs d'importance internationale, mentionnée à l'article 13, alinéa 1, lettre l; dans la mesure où les objectifs
 de protection ne sont pas remis en cause, la direction générale de la nature et du paysage peut lever ces restrictions en tout ou partie;
@@ -177,16 +179,16 @@ vue de passer et réussir le test de maîtrise et de comportement dans les 3 moi
 2 Cette obligation ne s'applique pas à toute personne séjournant avec son chien de grande taille sur le territoire du canton durant une période inférieure à 3 mois.
 Art. 19 Moniteur canin
 1 Est considérée comme moniteur canin agréé (ci-après : moniteur canin) toute personne agréée comme éducateur canin par le service et ayant réussi avec succès un examen
-théorique et pratique organisépar le département chargé de la police en collaboration avec le service.
+théorique et pratique organisé par le département chargé de la police en collaboration avec le service.
 2 Le moniteur canin doit être inscrit à cet examen par une entreprise de sécurité domiciliée sur le territoire du canton.
 3 Le moniteur canin peut uniquement dispenser son enseignement auprès de l'entreprise de sécurité qui l'a inscrit à l'examen théorique et pratique organisé par le département chargé
 de la police en collaboration avec le service.
 4 Dès qu'il est mis fin aux rapports de travail entre l'entreprise de sécurité et le moniteur canin, ce dernier perd automatiquement son agrément.
 
 Chapitre VI Chiens errants
+
 Art. 20 Dommages causés par les chiens errants
 1 L'étendue de la couverture à titre subsidiaire par l'Etat des dommages causés par les chiens errants est de 50 000 F par sinistre, sans dépasser 20 000 F par victime et 8 000 F pour
-
 les dégâts matériels.
 2 Un montant de 1 F est prélevé auprès de chaque détenteur de chiens, en sus de l'impôt sur les chiens, afin de financer la garantie de l'Etat.
 Art. 21 Annonce
@@ -243,10 +245,17 @@ M 3 45.01
 
 R d'application de la loi sur les chiens
 
-Modification : néant
-
 Date d'adoption
-27.07.2011
 
 Entrée en vigueur
+
+27.07.2011
+
 30.08.2011
+
+28.11.2012
+
+05.12.2012
+
+Modifications :
+1. n. : (d. : 13/3 >> 13/4) 13/3; n.t. : 13/1g
