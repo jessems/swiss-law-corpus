@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30.10"
 title: "Règlement sur le rectorat de l'Université de Genève"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179441/fr"
+version: "2012-12-05"
+source: "https://www.lexfind.ch/tolv/179442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31815"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 16 mars 2009
 (Entrée en vigueur : 17 mars 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 27, alinéa 4, de la loi sur l’université, du 13 juin 2008 (ci-après : la loi sur l’université),
 arrête :
 Art. 1 Objet
@@ -46,10 +46,15 @@ Art. 6 Autorités de nomination
 1 Le Conseil d’Etat nomme la rectrice ou le recteur, désigné par l’assemblée de l’université après consultation du conseil d’orientation stratégique, conformément à l’article 27, alinéa 2,
 de la loi sur l’université.
 2 La rectrice ou le recteur nomme les vice-rectrices et vice-recteurs, conformément à l’article 28, alinéa 3, lettre a, de la loi sur l’université.
-Art. 7 Incompatibilités
-1 Les membres du rectorat exercent leur fonction à plein temps et ne peuvent avoir d’autres activités pendant la durée de leur mandat, à l’exception de celles mentionnées à l’alinéa 2.
-2 Ils peuvent poursuivre des activités académiques au sein de l’université, pour autant qu’elles ne portent pas préjudice à l’exécution de leur mandat.
-3 Dès leur nomination, les membres du rectorat issus du corps enseignant de l’université ont le choix soit de démissionner de leurs fonctions, soit d’être mis en congé sans traitement
+Art. 7 (3) Incompatibilités
+1 La rectrice ou le recteur exerce sa fonction à plein temps et ne peut avoir d'autres activités pendant la durée de son mandat, à l'exception de la poursuite d'activités académiques au
+sein de l'université, pour autant qu'elles ne portent pas préjudice à l'exécution de son mandat.
+2 Les vices-rectrices et vices-recteurs exercent leur fonction à plein temps ou à temps partiel et peuvent poursuivre des activités académiques au sein de l'université, pour autant
+qu'elles ne portent pas préjudice à l'exécution de leur mandat.
+3 Seuls les vices-rectrices et vices-recteurs à temps partiel peuvent poursuivre des activités hospitalières au sein des Hôpitaux universitaires de Genève (HUG), pour autant qu'elles ne
+portent pas préjudice à l'exécution de leur mandat. Dans ce cas, la réduction du taux d'activité de la personne intéressée en sa qualité de professeure ou professeur ayant des fonctions
+hospitalo-universitaires est décidée conjointement par la rectrice ou le recteur et le conseil d'administration des HUG.
+4 Dès leur nomination, les membres du rectorat issus du corps enseignant de l'université ont le choix soit de démissionner de leurs fonctions, soit d'être mis en congé sans traitement
 de ces mêmes fonctions.
 Art. 8 Durée du mandat
 1 Les membres du rectorat sont nommés pour un mandat de 4 ans renouvelable.
@@ -86,12 +91,12 @@ mesures provisoires et suspendre le membre du rectorat de l’exercice de ses fo
 Art. 14 Procédure
 1 Les décisions prises en application du présent règlement peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (2).
 2 La loi sur la procédure administrative, du 12 septembre 1985, est applicable pour le surplus.
+
 Art. 15 Clause abrogatoire
 Sont abrogés :
 a) le règlement d’application de la loi sur l’université, du 10 mars 1986;
 b) le règlement de l’université, du 7 septembre 1988;
 c) le règlement sur les traitements du corps enseignant universitaire, du 10 mars 1986.
-
 Art. 16 Entrée en vigueur
 Le présent règlement entre en vigueur simultanément à la loi sur l’université, du 13 juin 2008.
 Art. 17(1) Disposition transitoire
@@ -116,10 +121,13 @@ Entrée en vigueur
 
 22.07.2009
 01.01.2011
+28.11.2012
 
 30.07.2009
 01.01.2011
+05.12.2012
 
 Modifications :
 1. n.t. : 17
 2. n.t. : rectification selon 7C/1, B 2 05 (14/1)
+3. n.t. : 7
