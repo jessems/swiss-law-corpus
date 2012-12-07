@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/171900/fr"
+version: "2012-12-08"
+source: "https://www.lexfind.ch/tolv/171901/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31083"
 format: "pdf"
 ---
@@ -83,9 +83,9 @@ Chapitre II Conseil d’administration
 Art. 9 Composition et mode de nomination
 1 L’administration des TPG est confiée à un conseil d’administration formé de : (4)
 a) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier; (4)
-b) 6 membres, dont au moins un conseiller d’Etat, désignés par le Conseil d’Etat;
-c) 1 membre, choisi en son sein, par le conseil administratif de la Ville de Genève;
-d) 1 membre, choisi en son sein, par l’Association des communes genevoises;
+b) 6 membres désignés par le Conseil d’Etat; (11)
+c) 1 membre désigné par le Conseil administratif de la Ville de Genève; (11)
+d) 1 membre désigné par l’Association des communes genevoises; (11)
 e) 1 membre pour la région frontalière française, nommé par le Conseil d’Etat;
 f) 3 membres faisant partie du personnel des TPG, dont :
 1° 1 agent gradé ou appartenant à l’administration, élu au bulletin secret, à la majorité simple, par les agents gradés et le personnel de l’administration;
@@ -93,17 +93,18 @@ f) 3 membres faisant partie du personnel des TPG, dont :
 disposition concernant le cumul.
 2 Seuls ont le droit de vote et d’éligibilité les membres du personnel engagés à titre régulier, qui sont assurés ou déposants auprès de la caisse de prévoyance. Aucun autre membre
 du personnel des TPG ne peut faire partie du conseil d’administration.(3)
-Art. 10 Qualification
 
+Art. 10 Qualification
 1 Les membres du conseil d’administration doivent être de nationalité suisse et doivent avoir leur domicile effectif dans le canton de Genève, à l’exception du membre visé à l’article 9,
 lettre e.
 2 Les membres du conseil d’administration doivent être choisis en majorité parmi les personnes ayant des connaissances techniques spéciales ou l’expérience des affaires industrielles.
 Art. 11 Incompatibilité
 1 Les membres du conseil d’administration, quel que soit leur mode de nomination, ne doivent être ni directement, ni indirectement fournisseurs des TPG.
 2 Ils ne doivent pas être chargés, directement ou indirectement, de travaux pour le compte des TPG.
-Art. 12 Magistrats délégués
-Le conseiller d’Etat délégué et le conseiller administratif de la Ville de Genève, membres du conseil d’administration, sont notamment chargés de faire rapport à leurs autorités cantonale
-ou municipale, sur la gestion des TPG et l’activité du conseil d’administration.
+3 Les membres du conseil d’administration ne peuvent siéger dans un exécutif cantonal ou communal, à l’exception du membre visé à l’article 9, lettre d. (11)
+Art. 12(11) Rapport aux autorités
+Les membres du conseil d’administration, désignés par le Conseil d’Etat, l’Association des communes genevoises et le Conseil administratif de la Ville de Genève, sont notamment
+chargés de faire rapport à leurs autorités cantonale ou municipale sur la gestion des TPG et l’activité du conseil d’administration.
 Art. 13 Durée des fonctions
 1 Quel que soit leur mode de nomination, les membres du conseil d’administration sont nommés pour 5 ans et sont rééligibles.
 2 Le mandat des magistrats prend fin, de plein droit, à l’expiration de leur charge publique.
@@ -176,9 +177,9 @@ Art. 21 Composition et mode de nomination
 1 Le conseil de direction se compose de 5 membres. Le président et le vice-président du conseil d’administration en font partie de droit. Les 3 autres membres sont choisis, en son sein,
 par le conseil d’administration, chaque année. Ils sont rééligibles.
 2 Le conseil de direction est présidé par le président ou, à défaut, par le vice-président du conseil d’administration.
+
 3 Ne peuvent faire partie du conseil de direction, les membres du conseil d’administration choisis parmi le personnel des TPG.
 4 Le secrétariat du conseil de direction est assumé par le secrétaire du conseil d’administration.
-
 Art. 22 Séances
 1 Le conseil de direction se réunit aussi souvent qu’il est nécessaire pour la bonne marche des TPG et l’exécution des affaires dont il est chargé.
 2 Il est convoqué par le président ou, à défaut, par le vice-président.
@@ -257,10 +258,10 @@ annuelles, pour la durée totale du contrat. Le référendum ne peut s’exercer
 b) les modifications du capital de dotation.
 2 Le Conseil d’Etat présente chaque année au Grand Conseil un rapport sur les éléments suivants :
 a) les budgets annuels de fonctionnement et d’investissement;
+
 b) le rapport annuel de gestion comportant le compte de profits et pertes et le bilan;
 c) la mise en oeuvre du contrat de prestations et la réalisation de l’offre.
 Art. 37 Conseil d’Etat
-
 Sont soumis à l’approbation du Conseil d’Etat :
 a) les augmentations de tarif de transport excédant la hausse de l’indice genevois des prix à la consommation, l’indice de base étant celui du 31 décembre 1998, majoré chaque
 année de 0,5%;(5)
@@ -337,11 +338,13 @@ Entrée en vigueur
 17.11.2006
 14.03.2008
 02.07.2010
+12.10.2012
 
 01.01.2006
 05.07.2007
 15.05.2008
 31.08.2010
+08.12.2012
 
 Modifications :
 1. n. : 7A
@@ -359,3 +362,4 @@ a. : 30, 37/f-g
 8. n.t. : 3
 9. n.t. : 38/1
 10. a. : 13/4
+11. n. : 11/3; n.t. : 9/1b, 9/1c, 9/1d, 12
