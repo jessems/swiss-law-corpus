@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/178393/fr"
+version: "2012-12-08"
+source: "https://www.lexfind.ch/tolv/178395/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -376,8 +376,10 @@ administrative, du 12 septembre 1985. (24)
 
 Section 3 Tribunal arbitral
 Art. 39 Compétences, nominations
-1 Un Tribunal arbitral (ci-après : tribunal) est chargé aux termes de l'article 26, alinéa 4, de la loi fédérale sur l'assurance-invalidité, de l'article 89 de la loi fédérale sur l'assurancemaladie et de l'article 57 de la loi fédérale sur l'assurance-accidents de trancher les litiges entre assureurs et fournisseurs de prestations. Il est nommé pour 4 ans par le Conseil d'Etat,
-sur proposition des organismes et groupements intéressés.(4)
+1 Un Tribunal arbitral (ci-après : tribunal) est chargé aux termes de l'article 27bis de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, de l'article 89 de la loi fédérale sur
+l'assurance-maladie, du 18 mars 1994, de l'article 57 de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, et de l'article 27 de la loi fédérale sur l'assurance militaire, du 19 juin
+1992, de trancher les litiges entre assureurs et fournisseurs de prestations. Il est nommé pour 4 ans par le Conseil d'Etat, sur proposition des organismes et groupements
+intéressés.(28)
 2 La compétence de ce tribunal s’étend aux contestations entre assureurs et fournisseurs de prestations ayant trait aux assurances complémentaires (art. 12, al. 2, LAMal).
 Art. 40 Membres
 1 Le tribunal comprend :
@@ -398,7 +400,10 @@ n) 3 représentants des établissements médico-sociaux;
 o) 3 représentants des autres assureurs au sens de l’article 13 LAMal et de l’article 68 de la loi fédérale sur l’assurance-accidents;
 p) 3 représentants des organisations d’aide et de soins à domicile;
 q) 3 représentants des organisations d’ergothérapie;
-r) 3 représentants des logopédistes-orthophonistes.
+r) 3 représentants des logopédistes-orthophonistes;
+s) 3 représentants de l'assurance-invalidité; (28)
+t) 3 représentants des techniciens ou d'autres professionnels des métiers du domaine médical en fonction des besoins de la cause; (28)
+u) 3 représentants de l'assurance militaire. (28)
 2 Ses membres doivent être de nationalité suisse et domiciliés dans le canton de Genève. (23)
 Art. 41 Conciliation
 Le tribunal ne peut entrer en matière avant que le cas ait été soumis à un organisme de conciliation prévu par convention ou à une tentative de conciliation conformément aux
@@ -420,10 +425,10 @@ Art. 45 Procédure
 membres du tribunal et l’établissement des faits.
 5 Les jugements motivés sont communiqués aux parties par écrit dans les 30 jours, ainsi qu’à l’office fédéral des assurances sociales, avec indication des voies de recours prévues à
 l’article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi fédérale sur l’assurance-accidents, ainsi que les noms des juges qui ont siégé.
+
 Art. 46 Frais
 1 Les frais du tribunal et de son greffe sont à la charge des parties. Ils comprennent les débours divers (notamment indemnités de témoins, frais d’expertise, port, émoluments
 d’écriture), ainsi qu’un émolument global n'excédant pas 15 000 F. (21)
-
 2 Dans le jugement ou dans le procès-verbal de conciliation, le tribunal fixe le montant des frais et décide quelle partie doit les supporter.
 3 Lorsque le tribunal est saisi d’un litige, il peut ordonner aux parties de faire les avances de frais nécessaires.
 
@@ -557,6 +562,10 @@ Entrée en vigueur
 01.01.2012
 15.02.2012
 
+12.10.2012
+
+08.12.2012
+
 Modifications :
 1. n. : 23A; n.t. : 29/1; a. : 29/2-3
 2. n.t. : 21/4, 27/a
@@ -597,3 +606,4 @@ n.t. : 20/1b, 22/6, 23A
 27. n. : 10A, 19/3, 33/3, 51/7;
 n.t. : section 5 du chap. III, 10, 11, 31;
 a. : 23A/5
+28. n. : 40/1s, 40/1t, 40/1u; n.t. : 39/1
