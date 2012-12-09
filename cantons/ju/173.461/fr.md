@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.461"
 title: "Ordonnance concernant le remboursement des dépenses des magistrats, fonctionnaires et employés de la République et Canton du Jura"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/45156/fr"
+version: "2012-12-10"
+source: "https://www.lexfind.ch/tolv/45160/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8417"
 format: "pdf"
 ---
@@ -73,16 +73,10 @@ Art. 5 1 Les déplacements de service doivent, en règle générale,
 s'effectuer par les moyens de transport publics.
 2
 
-Ces déplacements donnent droit au remboursement du prix du billet de
-2ème classe, les déplacements hors du Canton donnant toutefois droit au
-remboursement du billet de 1ère classe.
-3
+Ces déplacements donnent droit au remboursement soit du prix du billet
+de 2ème classe, soit de la moitié du prix du billet de 1ère classe.4)
+3 …5)
 
-Dans l'ordre de priorité, seront utilisés les titres de transport suivants :
-
-a) abonnements généraux CFF au porteur;
-b) abonnement CFF demi-prix avec le cas échéant carte journalière;
-c) billet de chemin de fer.
 Utilisation d'un
 véhicule à
 moteur privé
@@ -133,11 +127,6 @@ Art. 7 1 L'indemnité kilométrique est réputée couvrir tous les frais
 d'entretien et d'utilisation des véhicules motorisés privés et, sous réserve
 de l'alinéa 2, les dépenses pour les réparations de dégâts occasionnés
 au véhicule lors de déplacements de service.
-
-2
-
-173.461
-
 2
 
 Une commission composée du chef de l'Office des véhicules, du chef du
@@ -145,6 +134,10 @@ Service du personnel, du chef du Contrôle des finances et du chef du
 service dont dépend le fonctionnaire lésé fixe, de cas en cas, le montant
 de la participation éventuelle de l'Etat aux frais de réparations de dégâts
 subis par les véhicules au cours de déplacements de service.
+
+2
+
+173.461
 3
 
 Le montant de la participation de l'Etat aux frais de réparation tiendra
@@ -168,10 +161,11 @@ Aucune indemnité de déplacement n'est versée si le lieu d'activité
 coïncide avec le domicile du fonctionnaire.
 3
 
-Il en de même lorsque le lieu d'activité se trouve sur le trajet
+Il en est de même lorsque le lieu d'activité se trouve sur le trajet
 normalement effectué par le fonctionnaire pour aller de son domicile à
 son lieu de travail habituel ou pour en revenir; s'il s'en écarte, seul le
 trajet supplémentaire est pris en considération.
+
 4
 
 Le fonctionnaire qui doit se rendre de son domicile à un lieu d'activité
@@ -200,9 +194,6 @@ trimestriel.
 
 Le décompte de frais doit être examiné et approuvé par le supérieur
 hiérarchique, puis transmis à l'autorité de paiement.
-3
-
-173.461
 
 Contrôle
 
@@ -211,6 +202,10 @@ satisfaisant pas aux dispositions de la présente ordonnance.
 2
 
 Les indemnités touchées indûment doivent être remboursées.
+
+3
+
+173.461
 
 Forfait
 
@@ -246,10 +241,18 @@ Le chancelier : Joseph Boinay
 
 3)
 
+4)
+
+5)
+
 RSJU 173.411
 Nouvelle teneur selon le ch. l de l'ordonnance du 28 janvier 2003, en vigueur depuis
 le 1er janvier 2003. Nouvelle teneur selon le ch. I de l'ordonnance du 9 décembre
 Nouvelle teneur selon le ch. l de l'ordonnance du 29 novembre 2011, en vigueur
 depuis le 1er janvier 2012
+Nouvelle teneur selon le ch. l de l'ordonnance du 6 novembre 2012, en vigueur
+depuis le 10 décembre 2012
+Abrogé par le ch. l de l'ordonnance du 6 novembre 2012, en vigueur depuis le
+10 décembre 2012
 
 4
