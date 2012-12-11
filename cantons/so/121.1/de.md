@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2012-05-18"
-source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/3976/show_as_json"
+version: "2012-12-12"
+source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/4152/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsgesetz
 
-Vom 24.09.1989 (Stand 18.05.2012)
+Vom 24.09.1989 (Stand 12.12.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -61,9 +61,19 @@ beschliesst:
 
 ###### § 7 Öffentlichkeit
 
-<sup>1</sup> Die Beratungen des Kantonsrates sind öffentlich, soweit der Kantonsrat zur Wahrung schützenswerter privater oder wichtiger öffentlicher Interessen nichts anderes beschliesst.\*
+<sup>1</sup> Die Beratungen und Beschlussfassungen des Kantonsrates sind öffentlich, soweit der Kantonsrat zur Wahrung schützenswerter privater oder wichtiger öffentlicher Interessen nichts anderes beschliesst. Der Präsident kann zur Wahrung schützenswerter privater oder wichtiger öffentlicher Interessen die Ratsmitglieder anweisen, bei der Beratung und Beschlussfassung die Personalien, insbesondere Namen betroffener Personen, nicht zu erwähnen.\*
 
-<sup>2</sup> Bild- und Tonaufnahmen der Kantonsratsverhandlungen sind mit Bewilligung des Präsidenten zulässig.
+<sup>2</sup> Im Kantonsratssaal sind Bild- und Tonaufnahmen der Kantonsratsverhandlungen mit Bewilligung des Präsidenten zulässig.\*
+
+###### § 7<sup>bis</sup>\* Publikation
+
+<sup>1</sup> Die öffentlichen Beratungen und Beschlussfassungen werden in Echtzeit mit Bild und Ton ins Internet übertragen. Die Videodaten werden nicht und die Audiodaten nur zur Erstellung des Protokolls gespeichert. Akkreditierten Medienschaffenden kann der direkte Anschluss an die Audioanlage ermöglicht werden.
+
+<sup>2</sup> Schriftliche Aufzeichnungen von öffentlichen Beratungen und Beschlussfassungen werden, soweit keine schützenswerten privaten oder wichtigen öffentlichen Interessen entgegenstehen, im Internet publiziert.
+
+<sup>3</sup> Die Stimmabgabe der einzelnen Ratsmitglieder wird im Internet publiziert, soweit diese im Kantonsrat öffentlich erfolgt ist.
+
+<sup>4</sup> Die zur Beratung gelangenden Vorlagen und zugehörigen Akten werden im Internet publiziert und den Medienvertretern zugestellt, soweit keine schützenswerten privaten oder wichtigen öffentlichen Interessen entgegenstehen. Im Streitfall entscheidet die Ratsleitung.
 
 # 3. Organisation
 
@@ -608,6 +618,9 @@ GS 91, 464
 | 19.05.2010 | 03.09.2010 | § 26<sup>bis</sup> | eingefügt | - |
 | 22.03.2011 | 01.09.2011 | § 10 Abs. 1, h) | eingefügt | GS 9, 2011 |
 | 24.01.2012 | 18.05.2012 | § 10 Abs. 2 | geändert | GS 2012, 6 |
+| 12.12.2012 | 12.12.2012 | § 7 Abs. 1 | geändert | GS 2012, 83 |
+| 12.12.2012 | 12.12.2012 | § 7 Abs. 2 | geändert | GS 2012, 83 |
+| 12.12.2012 | 12.12.2012 | § 7<sup>bis</sup> | eingefügt | GS 2012, 83 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -618,6 +631,9 @@ GS 91, 464
 | § 4 | 19.06.2002 | 03.05.2005 | totalrevidiert | - |
 | § 6<sup>bis</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 7 Abs. 1 | 21.02.2001 | 01.01.2003 | geändert | - |
+| § 7 Abs. 1 | 12.12.2012 | 12.12.2012 | geändert | GS 2012, 83 |
+| § 7 Abs. 2 | 12.12.2012 | 12.12.2012 | geändert | GS 2012, 83 |
+| § 7<sup>bis</sup> | 12.12.2012 | 12.12.2012 | eingefügt | GS 2012, 83 |
 | § 10 Abs. 1, b) | 19.06.2002 | 03.05.2005 | geändert | - |
 | § 10 Abs. 1, h) | 22.03.2011 | 01.09.2011 | eingefügt | GS 9, 2011 |
 | § 10 Abs. 2 | 24.01.2012 | 18.05.2012 | geändert | GS 2012, 6 |
