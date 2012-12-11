@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.13"
 title: "Règlement sur le télétravail"
 lang: "fr"
-version: "2010-07-08"
-source: "https://www.lexfind.ch/tolv/179797/fr"
+version: "2012-12-12"
+source: "https://www.lexfind.ch/tolv/179798/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31859"
 format: "pdf"
 ---
@@ -27,12 +27,12 @@ Art. 1 But et champ d'application
 1 Le présent règlement fixe les principes de l'organisation du télétravail dans l'administration cantonale.
 2 Le télétravail est ouvert aux fonctionnaires, employés, auxiliaires et agents spécialisés.
 Art. 2 Définition
-1 Le télétravail consiste à effectuer, en principe à domicile, par l'intermédiaire des technologies de l'information, le travail qui est normalement réalisé dans les locaux de l'Etat (ci-après :
-lieu de service ordinaire).
+1 Le télétravail consiste à effectuer régulièrement, en principe à domicile, par l'intermédiaire des technologies de l'information, le travail qui est normalement réalisé dans les locaux de
+l'Etat (ci-après : lieu de service ordinaire).(1)
 2 Le télétravail est, en règle générale, alterné, c'est-à-dire qu'il s'effectue en alternance avec le travail au lieu de service ordinaire.
 3 D'autres formes de télétravail peuvent être autorisées à titre exceptionnel, comme par exemple le télétravail nomade (sans place de travail fixe) ou le télétravail intégral (exclusivement
 en dehors des locaux de l'Etat).
-5 La loi fédérale sur le travail à domicile, du 20 mars 1981, n'est pas applicable en matière de télétravail.
+4 La loi fédérale sur le travail à domicile, du 20 mars 1981, n'est pas applicable en matière de télétravail.
 Art. 3 Statut
 1 Le passage au télétravail n'affecte pas le statut du télétravailleur.
 2 En particulier, les dispositions relatives aux conditions de travail et au traitement restent applicables, sous réserve du présent règlement.
@@ -43,7 +43,8 @@ Art. 4 Caractère volontaire et réversible
 2 Si le télétravail ne fait pas partie du descriptif initial du poste, le passage au télétravail est réversible. Le télétravail peut prendre fin dans un délai de 15 jours pour la fin d'une semaine
 au début du télétravail, de 1 mois pour la fin d'un mois pendant la première année du télétravail et de 3 mois pour la fin d'un mois par la suite. Le préavis peut être donné soit par le
 télétravailleur, soit par le supérieur hiérarchique. L'arrêt immédiat en présence de justes motifs est réservé.
-3 Une panne technique, notamment l'arrêt de la connexion à Internet ou au réseau de l'Etat, peut constituer un juste motif.
+3 Une panne technique, notamment l'interruption persistante de la connexion à Internet ou au réseau de l'Etat, peut constituer un juste motif d'arrêt, au moins temporaire, du
+télétravail.(1)
 4 Il n'existe aucun droit au télétravail et le principe du télétravail n'est pas un droit acquis.
 Art. 5 Conditions
 Le télétravail s'applique aux activités qui s'accommodent d'un degré élevé d'autonomie et d'une gestion par objectifs. Les conditions suivantes doivent en outre être remplies et
@@ -63,13 +64,16 @@ Le télétravail est autorisé, au cas par cas, par le secrétaire général du 
 l'information est requis.
 Art. 8 Convention de télétravail
 1 Les modalités du télétravail sont fixées par un accord écrit entre la personne concernée, son supérieur hiérarchique et le responsable des ressources humaines du département.
-2 La convention porte en particulier sur les aspects de confidentialité absolue ainsi que la fréquence des contacts entre le télétravailleur et son supérieur hiérarchique.
-3 L'office du personnel de l'Etat, en concertation avec le centre des technologies de l'information, établit les directives qui fixent notamment les moyens et modalités techniques.
-Art. 9 Part du télétravail
-1 La part du télétravail alterné ne peut dépasser le 50% du temps de travail ordinaire. Pour les autres formes de télétravail, le département définit le pourcentage maximal en accord
-avec le supérieur hiérarchique.
-2 Les cadres ayant des responsabilités hiérarchiques peuvent exceptionnellement recourir au télétravail. Dans leur cas, le télétravail ne dépasse pas, en principe, 20% de leur taux
-d'occupation.
+2 La convention porte en particulier sur les missions faisant l'objet du télétravail, la durée du télétravail, sa répartition, la fréquence des contacts entre le télétravailleur et son supérieur
+hiérarchique, ainsi que sur les aspects de confidentialité absolue.(1)
+3 La direction générale des systèmes d'information, en concertation avec l'office du personnel de l'Etat, établit les directives qui fixent notamment les moyens et modalités
+techniques.(1)
+Art. 9 (1) Part du télétravail
+1 La part du télétravail est d'au minimum une journée non fractionnée par semaine.
+2 La part du télétravail alterné ne peut dépasser 50% du temps de travail ordinaire. Pour les autres formes de télétravail, le département définit le pourcentage maximal en accord avec
+le supérieur hiérarchique.
+3 Les cadres ayant des responsabilités hiérarchiques peuvent exceptionnellement recourir au télétravail. Dans leur cas, le télétravail ne dépasse pas, en principe, une journée par
+semaine.
 Art. 10 Répartition
 1 Le supérieur hiérarchique peut fixer la présence au lieu de service ordinaire pour des journées ou demi-journées définies.
 2 Il peut demander la présence au lieu de service ordinaire à l'occasion de séances ponctuelles, pour des cours de formation ou pour pallier l'absence d'un collègue.
@@ -83,38 +87,40 @@ l’horaire ordinaire, les jours ouvrables durant lesquels il ne se rend pas sur
 Chapitre IV Lieu du télétravail et outils de travail
 Art. 12 Lieu du télétravail
 1 Le lieu du télétravail (espace bureau) est mis à disposition par le télétravailleur en principe à son domicile.
-2 Le télétravailleur est responsable, cas échéant, de solliciter auprès de tiers (par exemple bailleur) les autorisations nécessaires pour l'usage professionnel de l'espace bureau et
-l'aménagement des installations techniques requises.
-3 Le télétravail n'implique pas de déplacements de clients, d'usagers ou de personnel et ne doit entraîner aucune nuisance pour le voisinage; il ne doit pas non plus nécessiter de
-travaux de transformation du logement.
+2 Le télétravail n'implique pas de déplacements de clients, d'usagers ou de personnel. (1)
 Art. 13 Aménagement de la place de télétravail
 1 Par son aménagement et sa dimension, l'espace bureau doit permettre de travailler sans dérangement.
+
 2 L'espace bureau doit pouvoir être fermé à clé ou tout au moins disposer de meubles de rangement pouvant être fermés à clé.
 3 Le télétravailleur doit veiller à ce que son espace bureau soit conforme aux règles de sécurité, d'hygiène et d'ergonomie.
-
 Art. 14 Outils de travail et matériel de bureau
 1 Le centre des technologies de l'information, en accord avec le supérieur hiérarchique, évalue les moyens à mettre en œuvre.
 2 Le petit matériel de bureau (par exemple papier, trombones) mis à disposition au lieu de service ordinaire peut être utilisé si nécessaire pour le télétravail.
 Art. 15 Support technique
 1 Le télétravailleur peut accéder au service d'assistance du centre des technologies de l'information pendant l'horaire ordinaire de travail.
 2 Le centre des technologies de l'information fournit au télétravailleur un service approprié d'appui technique en rapport avec la plateforme d'accès à distance au réseau de l'Etat.
+3 L'intervention au domicile du télétravailleur est exclue. (1)
 Art. 16 Coûts
 1 Le télétravail ne donne droit à aucune indemnité.
 2 Les documents sont imprimés au lieu de service ordinaire.
 3 Les trajets entre le lieu du télétravail et le lieu de service ordinaire ne sont pas indemnisés.
 Art. 17 Utilisation privée
-1 Les outils de travail éventuellement mis à disposition du télétravailleur, notamment en cas de panne temporaire de son propre matériel, sont propriété de l'Etat. Ils doivent être utilisés
-conformément à l'usage convenu et restitués sans délai après la réparation de la panne ou lors de la cessation du télétravail.
+1 Les outils de travail éventuellement mis à disposition du télétravailleur sont propriété de l'Etat. Ils doivent être utilisés conformément à l'usage convenu et restitués sans délai après la
+réparation de la panne ou lors de la cessation du télétravail.(1)
 2 L'utilisation des outils de travail de l'Etat par des tiers, y compris des membres de la famille, est interdite.
 
 Chapitre V Secret de fonction et confidentialité absolue
-Art. 18 Secret de fonction et confidentialité absolue
+Art. 18(1) Restrictions au télétravail
+Aucune autorisation de télétravail ne peut être accordée pour le traitement de données sensibles telles que les données fiscales, les données relatives à des élèves ou à des mineurs,
+ainsi que les données relatives au personnel.
+Art. 18A(1) Secret de fonction et confidentialité absolue
 1 Le télétravailleur s'engage à accorder une attention toute particulière au respect du secret de fonction et à la confidentialité absolue.
 2 Il est responsable de la sécurité des données à sa place de télétravail.
 3 Il doit veiller, en particulier, à ce que :
 a) les données et documents soient protégés contre les accès non autorisés et les vols; qu'ils ne puissent pas être lus, copiés ou modifiés de manière illicite;
 b) lors de la transmission des données, des tiers ne puissent pas y avoir accès, pour autant que le télétravailleur puisse influencer cet élément;
 c) la destruction de documents confidentiels se fasse au lieu de service ordinaire.
+4 Le télétravail depuis un lieu public est interdit.
 Art. 19 Confidentialité absolue à la fin du télétravail
 1 La hiérarchie prend toutes les mesures pour que la confidentialité absolue soit garantie à la fin du télétravail.
 2 Le collaborateur concerné est tenu de collaborer activement au respect de ces conditions.
@@ -151,10 +157,19 @@ B 5 05.13
 
 R sur le télétravail
 
-Modification : néant
-
-Date d'adoption
 30.06.2010
 
-Entrée en vigueur
+Date d'adoption
 08.07.2010
+
+Entrée en vigueur
+
+1. n. : 15/3, 18A;
+n.t. : 2/1, 4/3, 8/2, 8/3, 9, 12/2, 17/1, 18;
+a. : 12/3
+
+05.12.2012
+
+12.12.2012
+
+Modifications :
