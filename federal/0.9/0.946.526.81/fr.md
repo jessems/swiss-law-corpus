@@ -4,8 +4,8 @@ sr: "0.946.526.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/276"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif à la reconnaissance mutuelle en matière d'évaluation de la conformité (avec annexes et acte final)"
 lang: "fr"
-version: "2011-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20111220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20111220-fr-pdf-a.pdf"
+version: "2012-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20121217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20121217-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 20 décembre 2011)
+(Etat le 17 décembre 2012)
 
 La Confédération suisse, ci-après dénommée la Suisse,
 et
@@ -315,6 +315,7 @@ Art. 1118
 
 Reconnaissance, retrait de reconnaissance, modification du champ
 d’activité et suspension d’organismes d’évaluation de la conformité
+
 1. La procédure suivante s’applique à la reconnaissance des organismes d’évaluation
 de la conformité sur la base des exigences arrêtées dans les chapitres correspondants
 de l’annexe 1:
@@ -352,7 +353,6 @@ juridiction de l’autre partie. Dans ce cas, l’art. 8 s’applique.
 organisme d’évaluation de la conformité après la date de retrait ou de suspension de
 sa reconnaissance ne doivent pas être reconnus par les parties. Les rapports, certificats, autorisations et marques de conformité délivrés par un organisme d’évaluation
 de la conformité avant la date de retrait de sa reconnaissance continuent d’être
-reconnus par les parties, sauf si l’autorité de désignation compétente a restreint ou
 18
 
 6
@@ -365,6 +365,7 @@ Ac. avec la CE
 
 0.946.526.81
 
+reconnus par les parties, sauf si l’autorité de désignation compétente a restreint ou
 annulé leur validité. La partie dans la juridiction de laquelle opère l’autorité de
 désignation notifie à l’autre partie par écrit tout changement de ce type, portant sur
 une restriction ou une annulation de validité.
@@ -518,16 +519,16 @@ française, grecque, italienne, néerlandaise, portugaise et suédoise, chacun d
 textes faisant également foi.
 
 Pour la
-Confédération suisse:
+Confédération suisse
 
 Pour la
-Communauté européenne:
+Communauté européenne
 
 Pascal Couchepin
-Joseph Deiss
+Josepth Deiss
 
 Joschka Fischer
-Hans van den Broek
+Hans van der Broek
 
 21
 22
@@ -632,14 +633,19 @@ Chapitre 19
 
 Installations à câbles
 
+Chapitre 20
+
+Explosifs à usage civil
+
 27
 
 10
 
 Nouvelle teneur selon le ch. 1 de la D no 2/2008 du Comité du 16 mai 2008
 (RO 2009 4621). Mise à jour selon les D du Comité no 1/2009 du 21 déc. 2009
-(RO 2010 4003), no 1/2010 du 18 oct. 2010 (RO 2011 1355) et n° 1/2011 20 déc. 2011,
-en vigueur depuis le 20 déc. 2011 (RO 2012 2379).
+(RO 2010 4003), no 1/2010 du 18 oct. 2010 (RO 2011 1355), n° 1/2011 20 déc. 2011, en
+vigueur depuis le 20 déc. 2011 (RO 2012 2379) et n° 1/2012 du 17 déc. 2012, en vigueur
+pour la Suisse depuis le 17 déc. 2012 (RO 2013 2039).
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
@@ -671,8 +677,8 @@ Suisse
 101. Ordonnance du 19 mai 2010 sur la sécurité des produits
 (RO 2010 2583)
 102. Ordonnance du 2 avril 2008 sur la sécurité des machines
-(RO 2008 1785), modifiée en dernier lieu le 19 mai 2010
-(RO 2010 2583)
+(RO 2008 1785), modifiée en dernier lieu le 20 avril 2011
+(RO 2011 1755)
 
 Section II
 Organismes d’évaluation de la conformité
@@ -685,18 +691,17 @@ Autorités de désignation
 Le Comité institué par l’art. 10 du présent Accord établit et met à jour une liste des
 autorités de désignation notifiées par les Parties.
 
-11
-
-0.946.526.81
-
-Commerce extérieur
-
 Section IV
 Principes particuliers pour la désignation des organismes d’évaluation de la
 conformité
 Pour la désignation des organismes d’évaluation de la conformité, les autorités de
 désignation respectent les principes généraux de l’annexe 2 du présent Accord ainsi
 que les critères d’évaluation définis à l’annexe XI de la directive 2006/42/CE.
+11
+
+0.946.526.81
+
+Commerce extérieur
 
 Section V
 Dispositions additionnelles
@@ -788,39 +793,48 @@ Jouets
 Section I
 Dispositions législatives, réglementaires et administratives
 Dispositions visées par l’art. 1, par. 2
-Communauté
+Union
 européenne
 
 1.
 
-Directive 88/378/CEE du Conseil du 3 mai 1988 concernant
-le rapprochement des législations des Etats membres
-relatives à la sécurité des jouets (JO L 187 du 16.7.1988,
-p. 1), rectifiée par deux rectificatifs (JO L 347 du
-16.12.1988, p. 75 et JO L 37 du 9.2.1991, p. 42) et modifiée
-en dernier lieu par la directive 93/68/CEE du Conseil du
-22 juillet 1993 (JO L 220 du 30.8.1993, p. 1)
+Directive 2009/48/CE du Parlement européen et du Conseil
+du 18 juin 2009 relative à la sécurité des jouets (JO L 170 du
+30.6.2009, p. 1), modifiée en dernier lieu par la directive
+2012/7/UE de la Commission (JO L 64 du 3.3.2012, p. 7)
+(ci-après dénommée «directive 2009/48/CE»)
 
 Suisse
 
 100. Loi fédérale du 9 octobre 1992 sur les denrées alimentaires
 et les objets usuels (RO 1995 1469), modifiée en dernier lieu
-le 21 mars 2003 (RO 2003 4803)
-101. Ordonnance du 23 novembre 2005 sur les denrées
-alimentaires et les objets usuels (RO 2005 5451), modifiée
-en dernier lieu le 15 novembre 2006 (RO 2006 4909)
-102. Ordonnance du DFI du 27 mars 2002 sur la sécurité des
-jouets (RO 2002 1082), modifiée en dernier lieu le
-15 novembre 2006 (RO 2006 5157)
+le 9 novembre 2011 (RO 2011 5227)
+101. Ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels (RO 2005 5451), modifiée en dernier
+lieu le 22 août 2012 (RO 2012 4713)
+102. Ordonnance du Département fédéral de l’intérieur (DFI) du
+15 août 2012 sur la sécurité des jouets (RO 2012 4717)
+103
+
+Ordonnance du DFI du 23 novembre 2005 sur l’exécution de
+la législation sur les denrées alimentaires (RO 2005 6555),
+modifiée en dernier lieu le 15 août 2012 (RO 2012 4855)
+
+104
+
+Ordonnance du 17 juin 1996 sur le système suisse
+d’accréditation et la désignation de laboratoires d’essais et
+d’organismes d’évaluation de la conformité,
+d’enregistrement et d’homologation (RO 1996 1904), modifiée en dernier lieu le 1er juin 2012 (RO 2012 2887)
 
 Section II
 Organismes d’évaluation de la conformité
-Le Comité institué par l’art. 10 du présent Accord établit et met à jour, selon la
-procédure prévue à l’art. 11 du présent Accord, une liste des organismes d’évaluation de la conformité.
+Le comité institué par l’art. 10 du présent Accord établit et tient à jour, selon la
+procédure visée à l’art. 11 de l’accord, une liste des organismes d’évaluation de la
+conformité.
 
 Section III
 Autorités de désignation
-Le Comité institué par l’art. 10 du présent Accord établit et met à jour une liste des
+Le comité institué par l’art. 10 du présent Accord établit et tient à jour une liste des
 autorités de désignation notifiées par les Parties.
 
 14
@@ -831,24 +845,156 @@ Ac. avec la CE
 0.946.526.81
 
 Section IV
-Principes particuliers pour la désignation des organismes d’évaluation
-de la conformité
+Principes particuliers pour la désignation des organismes d’évaluation de la
+conformité
 Pour la désignation des organismes d’évaluation de la conformité, les autorités de
-désignation respectent les principes généraux énoncés à l’annexe 2 du présent
-Accord, ainsi que les critères d’évaluation définis à l’annexe III de la directive
-88/378/CEE.
+désignation respectent les principes généraux énoncés à l’annexe 2 du présent accord, ainsi que l’art. 24 de la directive 2009/48/CE.
 
 Section V
-Dispositions additionnelles
-1. Information concernant l’attestation et le dossier technique
-Conformément à l’art. 10, par. 4, de la directive 88/378/CEE, les autorités de désignation peuvent obtenir, sur demande, une copie de l’attestation et, sur demande
-motivée, une copie du dossier technique et des procès-verbaux des examens et essais
-effectués.
-2. Notification des motifs de refus par les organismes agréés
-Conformément à l’art. 10, par. 5, de la directive 88/378/CEE, les organismes suisses
-informent l’Office fédéral de la santé publique lorsqu’ils refusent de délivrer une
-attestation «CE» de type. L’Office fédéral de la santé publique communique ces
-informations à la Commission des Communautés européennes.
+Dispositions complémentaires
+1. Echange d’informations concernant le certificat de conformité et
+la documentation technique
+Les autorités de surveillance du marché des Etats membres ou de la Suisse peuvent,
+sur demande motivée, inviter un fabricant établi sur le territoire de la Suisse ou d’un
+Etat membre à fournir la documentation technique ou une traduction de certaines de
+ses parties. Les autorités de surveillance du marché des Etats membres et de la
+Suisse peuvent demander à un fabricant établi dans l’Union européenne ou en Suisse
+de fournir les parties pertinentes de la documentation technique, rédigées dans une
+langue officielle de l’autorité requérante ou en anglais.
+Lorsqu’une autorité de surveillance du marché demande à un fabricant de fournir la
+documentation technique ou une traduction de certaines de ses parties, elle peut
+exiger qu’il le fasse dans un délai de trente jours, sauf si un délai plus court est
+justifié en raison d’un risque sérieux et immédiat.
+Si le fabricant implanté sur le territoire de la Suisse ou d’un Etat membre ne respecte
+pas cette disposition, l’autorité de surveillance du marché peut exiger de lui qu’il
+fasse réaliser un test par un organisme notifié, à ses frais et dans un délai précis, afin
+de vérifier le respect des normes harmonisées et des exigences essentielles.
+2. Demandes d’informations à des organismes désignés
+Les autorités de surveillance du marché des Etats membres et de la Suisse peuvent
+demander à un organisme désigné en Suisse ou dans un Etat membre de fournir des
+informations concernant toute attestation d’examen de type qu’il a délivrée ou
+retirée, ou tout refus de délivrer une telle attestation, y compris les rapports d’essais
+et la documentation technique.
+3. Obligations d’information des organismes désignés
+Conformément à l’art. 36, par. 2, de la directive 2009/48/CE, les organismes désignés fournissent aux autres organismes désignés en vertu du présent Accord qui
+effectuent des activités similaires d’évaluation de la conformité couvrant les mêmes
+jouets les informations pertinentes sur les questions relatives aux résultats négatifs
+et, sur demande, aux résultats positifs de l’évaluation de la conformité.
+
+15
+
+0.946.526.81
+
+Commerce extérieur
+
+4. Partage d’expérience
+Les autorités nationales suisses peuvent participer à l’échange d’expérience entre les
+autorités nationales des Etats membres responsables de la politique de notification
+visée à l’art. 37 de la directive 2009/48/CE.
+5. Coordination des organismes désignés
+Les organismes suisses d’évaluation de la conformité peuvent participer aux mécanismes de coordination et de coopération et au groupe ou groupes sectoriels
+d’organismes notifiés prévus à l’art. 38 de la directive 2009/48/CE, directement ou
+par l’intermédiaire de mandataires.
+6. Accès au marché
+Les importateurs établis sur le territoire de l’Union européenne ou de la Suisse
+indiquent sur le jouet leur nom, leur raison sociale ou leur marque déposée et
+l’adresse à laquelle ils peuvent être contactés ou, lorsque cela n’est pas possible, sur
+son emballage ou dans un document accompagnant le jouet.
+Les Parties reconnaissent mutuellement cette indication des coordonnées du fabricant et de l’importateur, de leur raison sociale ou de leur marque déposée et de
+l’adresse à laquelle ils peuvent être contactés, qui doivent être mentionnés comme
+indiqué ci-dessus. Aux fins de cette obligation spécifique, on entend par importateur
+toute personne physique ou morale établie sur le territoire de l’Union européenne ou
+de la Suisse qui met un jouet provenant d’un pays tiers sur le marché de l’Union
+européenne ou de la Suisse.
+7. Normes harmonisées
+La Suisse reconnaît les normes harmonisées qui confèrent une présomption de
+conformité à la législation visée à la section 1 du présent chapitre. Lorsque la Suisse
+estime que la conformité à une norme harmonisée ne satisfait pas entièrement aux
+exigences énoncées dans la législation visée à la section I, elle doit saisir le comité
+en lui en exposant les raisons.
+Le comité examine la question et peut demander à l’Union européenne d’agir
+conformément à la procédure prévue à l’art. 14 de la directive 2009/48/CE. Le
+comité est informé du résultat de la procédure.
+8. Procédure applicable aux jouets présentant une non-conformité qui n’est pas
+limitée à leur territoire national28
+Conformément à l’art. 12, par. 4, du présent accord, dans les cas où les autorités de
+surveillance du marché d’un Etat membre ou de la Suisse ont pris des mesures ou
+ont des raisons suffisantes de croire qu’un jouet couvert par la section I du présent
+chapitre présente un risque pour la santé ou la sécurité des personnes, et si elles
+
+28
+
+16
+
+Cette procédure n’impose pas à l’Union européenne d’accorder à la Suisse l’accès au
+système communautaire d’échange rapide d’informations (RAPEX) en vertu de l’art. 12,
+par. 4, de la directive 2001/95/CE du Parlement européen et du Conseil du 3 déc. 2001
+relative à la sécurité générale des produits (JO L 11 du 15.1.2002, p. 4).
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
+considèrent que la non-conformité n’est pas limitée à leur territoire national, elles
+s’informent réciproquement et informent la Commission dans les plus brefs délais:
+–
+
+des résultats de l’évaluation qu’elles ont effectuée et des mesures qu’elles
+ont prescrites à l’opérateur économique concerné;
+
+–
+
+des mesures provisoires prises pour interdire ou restreindre la mise à disposition du jouet sur leur marché national, pour le retirer de ce marché ou pour le
+rappeler lorsque l’opérateur économique concerné ne prend pas de mesures
+correctives adéquates. Les informations prévues à l’art. 42, par. 5, de la
+directive 2009/48/CE devront notamment être fournies.
+
+Les autorités de surveillance du marché des Etats membres ou de la Suisse autres
+que celles qui ont engagé la présente procédure informent immédiatement la Commission européenne et les autres autorités nationales de toute mesure adoptée et de
+toute information supplémentaire dont elles disposent en ce qui concerne la nonconformité du jouet concerné.
+Les Parties veillent à ce que des mesures restrictives appropriées, telles que le retrait
+du jouet concerné de leur marché, soient prises dans les plus brefs délais.
+9. Procédure de sauvegarde en cas d’objections à l’encontre de mesures
+nationales
+Si la Suisse ou un Etat membre conteste la mesure nationale notifiée, il doit informer
+la Commission européenne de ses objections.
+Lorsque, au terme de la procédure exposée au point 8 ci-dessus, des objections sont
+émises par un Etat membre ou par la Suisse à l’encontre d’une mesure prise par la
+Suisse ou par un Etat membre, respectivement, ou lorsque la Commission européenne considère qu’une mesure nationale n’est pas conforme à la législation visée dans
+le présent chapitre, cette dernière engage sans délai des consultations avec les Etats
+membres, la Suisse et le ou les opérateurs économiques concernés et procède à
+l’évaluation de la mesure nationale afin de déterminer si celle-ci est justifiée ou non.
+En cas d’accord entre les Parties sur les résultats de leurs investigations, les Etats
+membres et la Suisse prennent les dispositions nécessaires pour garantir la mise en
+œuvre immédiate des mesures restrictives appropriées, telles que le retrait du jouet
+de leur marché.
+En cas de désaccord entre les Parties sur les résultats de leurs investigations, la
+question est transmise au comité, qui pourra décider de faire réaliser une étude par
+des experts.
+Lorsque le Comité considère que la mesure est:
+a)
+
+injustifiée, l’autorité nationale de l’Etat membre ou de la Suisse qui l’a prise
+est tenue de la retirer;
+
+b)
+
+justifiée, les Parties prennent les mesures nécessaires pour garantir le retrait
+du jouet non conforme de leur marché.
+
+17
+
+0.946.526.81
+
+Commerce extérieur
+
+Déclaration de la Commission européenne
+Afin d’assurer l’application efficace du chapitre 3 «Jouets» et conformément à la
+déclaration du Conseil relative à la participation de la Suisse aux comités29, la
+Commission européenne consultera les experts suisses lors des phases préparatoires
+des propositions de mesures à soumettre ultérieurement au comité institué par
+l’art. 47, par. 1, de la directive 2009/48/CE.
 
 Chapitre 4
 
@@ -859,6 +1005,10 @@ Dispositions législatives, réglementaires et administratives
 Dispositions visées par l’art. 1, par. 2
 Communauté
 européenne
+
+29
+
+18
 
 1.
 
@@ -876,13 +1026,6 @@ dispositifs médicaux, modifiée en dernier lieu par le
 règlement (CE) no 1882/2003 du Parlement européen et du
 Conseil du 29 septembre 2003 (JO L 284 du 31.10.2003,
 p. 1)
-15
-
-0.946.526.81
-
-16
-
-Commerce extérieur
 
 3.
 
@@ -907,6 +1050,15 @@ Directive 2003/12/CE de la Commission du 3 février 2003
 concernant la reclassification des implants mammaires dans
 le cadre de la directive 93/42/CEE relative aux dispositifs
 médicaux (JO L 28 du 4.2.2003, p. 43)
+
+JO L 114 du 30.4.2002, p. 429.
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+Suisse
+
+0.946.526.81
 
 6.
 
@@ -946,13 +1098,6 @@ dispositifs médicaux et la directive 98/8/CE concernant la
 mise sur le marché des produits biocides (JO L 247 du
 21.9.2007, p. 21)
 
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-Suisse
-
-0.946.526.81
-
 100. Loi fédérale du 15 décembre 2000 sur les médicaments et les
 dispositifs médicaux (RO 2001 2790), modifiée en dernier
 lieu le 20 décembre 2006 (RO 2006 5599)
@@ -969,6 +1114,12 @@ RS 734.0), modifiée en dernier lieu le 17 juin 2005
 104. Ordonnance du 17 octobre 2001 sur les dispositifs médicaux
 (RO 2001 3487), modifiée en dernier lieu le 18 mai 2005
 (RO 2005 2695)
+19
+
+0.946.526.81
+
+Commerce extérieur
+
 105. Ordonnance du 18 avril 2007 concernant l’importation, le
 transit et l’exportation d’animaux et de produits animaux
 (RO 2007 1847)
@@ -989,12 +1140,6 @@ de la conformité
 Pour la désignation des organismes d’évaluation de la conformité, les autorités de
 désignation respectent les principes généraux énoncés à l’annexe 2 du présent
 Accord, ainsi que les critères d’évaluation définis à l’annexe XI de la directive
-17
-
-0.946.526.81
-
-Commerce extérieur
-
 93/42/CEE, à l’annexe VIII de la directive 90/385/CEE et à l’annexe IX de la directive 98/79/CE, en ce qui concerne les organismes désignés en vertu de ces directives.
 
 Section V
@@ -1009,6 +1154,13 @@ mutuellement cet enregistrement. Le fabricant n’est pas tenu de désigner une 
 2. Etiquetage des dispositifs médicaux
 Pour l’étiquetage des dispositifs médicaux prévu à l’annexe I, point 13.3 a), de la
 directive 93/42/CEE et pour celui des dispositifs médicaux de diagnostic in vitro
+20
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
 prévu à l’annexe I, point 8.4 a), de la directive 98/79/CE, les fabricants des deux
 Parties indiquent leur nom ou leur raison sociale ainsi que leur adresse. Ils ne sont
 pas tenus d’indiquer, sur l’étiquetage, le conditionnement extérieur ou la notice
@@ -1027,14 +1179,7 @@ Les autorités compétentes suisses ont accès aux banques de données européen
 gestion de la banque de données les informations visées auxdits art. et collectées par
 la Suisse en vue d’être intégrées dans la banque de données européenne.
 
-18
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
 Chapitre 5
-
-0.946.526.81
 
 Appareils à gaz et chaudières
 
@@ -1068,7 +1213,13 @@ rapprochement des législations des Etats membres concernant les appareils à ga
 directive 93/68/CEE du Conseil du 22 juillet 1993 (JO L 220
 du 30.8.1993, p. 1)
 
+21
+
+0.946.526.81
+
 Suisse
+
+Commerce extérieur
 
 101. Loi fédérale du 12 juin 2009 sur la sécurité des produits
 (RO 2010 2573)
@@ -1084,12 +1235,6 @@ Section III
 Autorités de désignation
 Le Comité institué par l’art. 10 du présent Accord établit et met à jour une liste des
 autorités de désignation notifiées par les Parties.
-
-19
-
-0.946.526.81
-
-Commerce extérieur
 
 Section IV
 Principes particuliers pour la désignation des organismes d’évaluation
@@ -1111,16 +1256,24 @@ européenne
 
 1.
 
+Suisse
+
+100. Pas de législation équivalente aux directives 84/525/CEE,
+84/526/CEE et 84/527/CEE.
+
+22
+
 Directive 2010/35/UE du Parlement européen et du Conseil
 du 16 juin 2010 relative aux équipements sous pression
 transportables et abrogeant les directives du Conseil
 76/767/CEE, 84/525/CEE, 84/526/CEE, 84/527/CEE et
 1999/36/CE (JO L 165 du 30.6.2010, p. 1)
 
-Suisse
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
 
-100. Pas de législation équivalente aux directives 84/525/CEE,
-84/526/CEE et 84/527/CEE.
+0.946.526.81
+
 101. Concernant la directive 1999/36/CE:
 Ordonnance du 29 novembre 2002 relative au transport
 des marchandises dangereuses par route (RS 741.621) et
@@ -1128,12 +1281,11 @@ modifications ultérieures
 Ordonnance du 3 décembre 1996 relative au transport des
 marchandises dangereuses par chemin de fer (RS 742.401.6)
 et modifications ultérieures
-
 Dispositions visées par l’art. 1, par. 2
 Communauté
 européenne
 
-20
+Suisse
 
 5.
 
@@ -1143,14 +1295,7 @@ relatives aux récipients à pression simples (JO L 220 du
 93/68/CEE du Conseil du 22 juillet 1993 (JO L 220 du
 30.8.1993, p. 1)
 
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
 6.
-
-Suisse
-
-0.946.526.81
 
 Directive 97/23/CE du Parlement européen et du Conseil du
 29 mai 1997 relative au rapprochement des législations des
@@ -1175,6 +1320,12 @@ Organismes d’évaluation de la conformité
 Le Comité institué par l’art. 10 du présent Accord établit et met à jour, selon la
 procédure prévue à l’art. 11 du présent Accord, une liste des organismes d’évaluation de la conformité.
 
+23
+
+0.946.526.81
+
+Commerce extérieur
+
 Section III
 Autorités de désignation
 Le Comité institué par l’art. 10 du présent Accord établit et met à jour une liste des
@@ -1186,13 +1337,6 @@ de la conformité
 Pour la désignation des organismes d’évaluation de la conformité, les autorités de
 désignation respectent les principes généraux énoncés à l’annexe 2 du présent
 Accord, ainsi que les critères d’évaluation définis à l’annexe III de la directive
-
-21
-
-0.946.526.81
-
-Commerce extérieur
-
 87/404/CEE, à l’annexe IV ou V de la directive 97/23/CE ou à l’annexe I, II ou III
 de la directive 99/36/CE.
 
@@ -1212,7 +1356,14 @@ moins dix ans à compter de la dernière date de fabrication du produit.
 Les Parties s’engagent à transmettre toute la documentation pertinente à la demande
 des autorités de l’autre Partie.
 
+24
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
 Chapitre 7
+
+0.946.526.81
 
 Equipements hertziens et équipements terminaux
 de télécommunications
@@ -1222,8 +1373,6 @@ Dispositions législatives, réglementaires et administratives
 Dispositions visées par l’art. 1, par. 2
 Communauté
 européenne
-
-22
 
 1.
 
@@ -1242,13 +1391,6 @@ Décision 2000/299/CE de la Commission du 6 avril 2000
 et des équipements terminaux de télécommunications ainsi
 que des identificateurs associés (JO L 97 du 19.4.2000,
 p. 13)
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-Suisse
-
-0.946.526.81
 
 3.
 
@@ -1286,6 +1428,14 @@ SOLAS en vue de participer au système mondial de détresse
 et de sécurité en mer (SMDSM) (JO L 16 du 23.1.2004,
 p. 54)
 
+25
+
+0.946.526.81
+
+Suisse
+
+Commerce extérieur
+
 7.
 
 Décision 2005/53/CE de la Commission du 25 janvier 2005
@@ -1304,32 +1454,30 @@ l’accès des services d’urgence aux balises de localisation
 Cospas-Sarsat (JO L 225 du 31.8.2005, p. 28)
 
 100. Loi fédérale du 30 avril 1997 sur les télécommunications
-(LTC) (RO 1997 2187), modifiée en dernier lieu le
-12 juin 2009 (RO 2010 2617)
+(LTC) (RO 1997 2187), modifiée en dernier lieu le 12 juin
+2009 (RO 2010 2617)
 101. Ordonnance du 14 juin 2002 sur les installations de télécommunication (OIT) (RO 2002 2086), modifiée en dernier
 lieu le 18 novembre 2009 (RO 2009 6243)
-
-23
-
-0.946.526.81
-
-Commerce extérieur
-
-102. Ordonnance du 14 juin 2002 de l’Office fédéral de la communication sur les installations de télécommunication
-(RO 2002 2111), modifiée en dernier lieu le 7 avril 2011
-(RO 2011 1391)
-103. Annexe 1 de l’ordonnance de l’Office fédéral de la communication sur les installations de télécommunication (RO 2002
-2115), modifiée en dernier lieu le 21 novembre 2005
-(RO 2005 5139).
+102. Ordonnance du 14 juin 2002 de l’Office fédéral de la communication (OFCOM) sur les installations de télécommunication (RO 2002 2111), modifiée en dernier lieu le 13 août
+2012 (RO 2012 4337)
+103. Annexe 1 de l’ordonnance de l’OFCOM sur les installations
+de télécommunication (RO 2002 2115), modifiée en dernier
+lieu le 21 novembre 2005 (RO 2005 5139)
 104. Liste des normes techniques publiées dans la Feuille fédérale, avec les titres et les références, modifiée en dernier lieu
-le 3 mai 2011 (FF 2011 0799)
-105. Ordonnance du 9 mars 2007 sur les services de télécommunication (RO 2007 945), modifiée en dernier lieu le
-4 novembre 2009 (RO 2009 5821)
+le 1er mai 2012 (FF 2012 4380)
+105. Ordonnance du 9 mars 2007 sur les services de télécommunication (RO 2007 945), modifiée en dernier lieu le 9 décembre 2011 (RO 2012 367)
 
 Section II
 Organismes d’évaluation de la conformité
 Le Comité institué par l’art. 10 du présent Accord établit et met à jour, selon la
 procédure prévue à l’art. 11 du présent Accord, une liste des organismes d’évaluation de la conformité.
+
+26
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
 
 Section III
 Autorités de désignation
@@ -1343,13 +1491,6 @@ Pour la désignation des organismes d’évaluation de la conformité, les autor
 désignation respectent les principes généraux énoncés à l’annexe 2 du présent
 Accord, ainsi que les critères d’évaluation définis à l’annexe VI de la directive
 1999/5/CE.
-
-24
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
 
 Section V
 Dispositions additionnelles
@@ -1369,6 +1510,13 @@ des interfaces réglementées en Suisse.
 de télécommunications
 Les Parties s’informent des interfaces offertes sur leur territoire par les exploitants
 de réseaux publics de télécommunications.
+
+27
+
+0.946.526.81
+
+Commerce extérieur
+
 5. Application des exigences essentielles
 Lorsque la Commission envisage d’adopter une décision visant à appliquer une
 exigence énoncée à l’art. 3, par. 3, de la directive 1999/5/CE, elle consulte la Suisse
@@ -1383,13 +1531,6 @@ occasionne un dommage grave à un réseau ou des perturbations radioélectriques
 porte atteinte au réseau ou à son fonctionnement, et qu’elle a autorisé l’exploitant à
 en refuser la connexion, à le déconnecter ou à cesser la fourniture du service pour
 cette installation, elle communique cette autorisation à l’autre Partie.
-
-25
-
-0.946.526.81
-
-Commerce extérieur
-
 7. Normes harmonisées
 Lorsque la Suisse estime que la conformité à une norme harmonisée ne garantit pas
 le respect des exigences essentielles de sa législation visée à la section I, elle en
@@ -1416,6 +1557,13 @@ indiquant les raisons de sa décision et en précisant comment la nonconformité
 Les Parties examinent la mesure et les preuves portées à leur connaissance et
 s’informent mutuellement des résultats de leurs investigations.
 
+28
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
 9.3.
 
 En cas d’accord quant aux résultats de leurs investigations, les Parties prennent les mesures appropriées afin de garantir que les produits en question ne
@@ -1434,14 +1582,7 @@ retirer;
 b) justifiée, les Parties prennent les mesures appropriées afin de garantir
 que les produits en question ne sont pas mis sur le marché.
 
-26
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
 Chapitre 8
-
-0.946.526.81
 
 Appareils et systèmes de protection destinés à être utilisés
 en atmosphère explosible
@@ -1476,6 +1617,12 @@ de protection destinés à être utilisés en atmosphères explosibles (RO 1998 
 103. Ordonnance du 19 mai 2010 sur la sécurité des produits
 (RO 2010 2583)
 
+29
+
+0.946.526.81
+
+Commerce extérieur
+
 Section II
 Organismes d’évaluation de la conformité
 Le Comité institué par l’art. 10 du présent Accord établit et met à jour, selon la
@@ -1485,12 +1632,6 @@ Section III
 Autorités de désignation
 Le Comité institué par l’art. 10 du présent Accord établit et met à jour une liste des
 autorités de désignation notifiées par les Parties.
-
-27
-
-0.946.526.81
-
-Commerce extérieur
 
 Section IV
 Principes particuliers pour la désignation des organismes d’évaluation de la
@@ -1518,8 +1659,7 @@ de ceux-ci, les personnes responsables de la mise sur le marché tiennent cette 
 moins dix ans à compter de la dernière date de fabrication du produit.
 Les Parties s’engagent à transmettre toute la documentation technique pertinente à la
 demande des autorités de l’autre Partie.
-
-28
+30
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
@@ -1572,7 +1712,7 @@ le 24 août 2010 (RO 2010 3619)
 105. Ordonnance du 14 juin 2002 sur les installations de télécommunication (OIT) (RO 2002 2086), modifiée en dernier
 lieu le 18 novembre 2009 (RO 2009 6243)
 
-29
+31
 
 0.946.526.81
 
@@ -1612,7 +1752,7 @@ Parties, d’indiquer leur nom ou leur raison sociale ainsi que leur adresse, co
 établis ou de désigner un mandataire sur le territoire de la Partie où les produits sont
 mis sur le marché pour remplir cette exigence.
 
-30
+32
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
@@ -1665,7 +1805,7 @@ des Etats membres relatives aux émissions sonores dans l’environnement des ma
 par la directive 2005/88/CE du Parlement européen et du
 Conseil du 14 décembre 2005 (JO L 344 du 27.12.2005,
 p. 44) et son rectificatif (JO L 165 du 17.6.2006, p. 35)
-31
+33
 
 0.946.526.81
 
@@ -1706,14 +1846,15 @@ territoire de l’une des Parties.
 Conformément à l’art. 9 de l’accord, les Parties échangent notamment les informations visées à l’art. 9 et à l’art. 14, par. 3, de la directive 2000/14/CE.
 En outre, les organismes d’évaluation de la conformité reconnus en vertu du présent
 Accord communiquent aux autres organismes d’évaluation de la conformité les
-32
+informations concernant les approbations de système d’assurance de la qualité qu’ils
+
+34
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
 
 0.946.526.81
 
-informations concernant les approbations de système d’assurance de la qualité qu’ils
 ont délivrées ou retirées, conformément aux dispositions de l’annexe VIII, point 6,
 de la directive 2000/14/CE.
 3. Collecte de données relatives au bruit
@@ -1770,7 +1911,7 @@ certains liquides en préemballages (JO L 42 du 15.2.1975,
 p. 1), modifications ultérieures et rectificatif (JO L 324 du
 16.12.1975, p. 31)
 
-33
+35
 
 0.946.526.81
 
@@ -1823,7 +1964,7 @@ Dispositions visées par l’art. 1, par. 2
 Communauté
 européenne
 
-34
+36
 
 10.
 
@@ -1898,7 +2039,7 @@ du 31 mars 2004 sur les instruments de mesure (JO L 135 du
 de mesure (RO 2006 1453), modifiée en dernier lieu
 le 8 septembre 2010 (RO 2010 4489)
 
-35
+37
 
 0.946.526.81
 
@@ -1939,7 +2080,7 @@ Organismes d’évaluation de la conformité
 Le Comité institué par l’art. 10 du présent Accord établit et tient à jour, selon la
 procédure prévue à l’art. 11 du présent Accord, une liste des organismes d’évaluation de la conformité.
 
-36
+38
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
@@ -1980,7 +2121,7 @@ l’annexe II de la directive 76/211/CEE, telles que modifiées par la directive
 78/891/CEE. Les producteurs suisses dont les préemballages sont conformes à la
 législation communautaire et qui ont été contrôlés sur la base de la méthode suisse
 apposent le marquage «e» sur leurs produits exportés dans la Communauté européenne.
-37
+39
 
 0.946.526.81
 
@@ -2056,7 +2197,7 @@ la conception délivrés par les organismes notifiés, ainsi que leurs
 annexes, et les additifs, modifications et retraits relatifs aux certificats
 déjà délivrés,
 
-38
+40
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
@@ -2103,16 +2244,16 @@ du 5 septembre 2007 établissant un cadre pour la réception
 des véhicules à moteur, de leurs remorques et des systèmes,
 des composants et des entités techniques destinés à ces
 véhicules (directive-cadre) (JO L 263 du 9.10.2007, p. 1),
-telle que modifiée en dernier lieu par le règlement (CE)
-no 661/2009 du Parlement européen et du Conseil du
-13 juillet 2009 (JO L 200 du 31.7.2009, p. 1) et prenant en
-compte les actes énumérés à l’annexe IV de la directive
-2007/46/CE, telle que modifiée jusqu’au 14 octobre 2009 et
-les modifications à ladite annexe ou aux actes qui y sont
-énumérés, acceptées conformément à la procédure décrite à
-la section V, par. 1 (ci-après désignés ensemble «directivecadre 2007/46/CE»)
+modifiée en dernier lieu par le règlement (UE) no 65/2012 de
+la Commission du 24 janvier 2012 (JO L 28 du 31.1.2012,
+p. 24) et prenant en compte les actes énumérés à l’annexe IV
+de la directive 2007/46/CE, telle que modifiée jusqu’au
+2 mars 2012 et les modifications à ladite annexe ou aux actes
+qui y sont énumérés, acceptées conformément à la procédure
+décrite à la section V, par. 1 (ci-après désignés ensemble
+«directive-cadre 2007/46/CE»)
 
-39
+41
 
 0.946.526.81
 
@@ -2121,13 +2262,13 @@ Suisse
 Commerce extérieur
 
 100. Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les voitures automobiles de transport et
-leurs remorques (RO 1995 4145), telle que modifiée jusqu’au 14 octobre 2009 (RO 2009 5705) et prenant en compte
-les modifications acceptées conformément à la procédure
-décrite à la section V, par. 1
+leurs remorques (RO 1995 4145), telle que modifiée jusqu’au 2 mars 2012 (RO 2012 1909) et prenant en compte les
+modifications acceptées conformément à la procédure décrite
+à la section V, par. 1
 101. Ordonnance du 19 juin 1995 sur la réception par type des
-véhicules routiers (RO 1995 3997) telle que modifiée jusqu’au 14 octobre 2009 (RO 2009 5805) et prenant en compte
-les modifications acceptées conformément à la procédure
-décrite à la section V, par. 1
+véhicules routiers (RO 1995 3997), telle que modifiée jusqu’au 11 juin 2010 (RO 2010 2749) et prenant en compte les
+modifications acceptées conformément à la procédure décrite
+à la section V, par. 1»
 
 Section II
 Organismes d’évaluation de la conformité
@@ -2151,7 +2292,7 @@ Dispositions additionnelles
 Les dispositions de la présente section s’appliquent exclusivement aux relations
 entre la Suisse et l’Union européenne.
 
-40
+42
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
@@ -2201,7 +2342,7 @@ L’Union européenne reconnaît la réception par type de la Suisse lorsque les
 La reconnaissance de la réception par type émise par la Suisse est suspendue si la
 Suisse omet d’adapter sa législation à l’ensemble de la législation de l’Union européenne en vigueur sur la réception par type.
 
-41
+43
 
 0.946.526.81
 
@@ -2241,16 +2382,16 @@ que cette marge de tolérance est respectée.
 portant une marque de réception ne sont pas conformes au type réceptionné, il ou
 elle peut demander à l’Etat membre ou à la Suisse qui a accordé la réception par
 type de vérifier que les véhicules, systèmes, composants ou entités techniques distinctes en production restent conformes au type réceptionné. A la réception d’une
+telle demande, l’Etat membre concerné ou la Suisse engage l’action requise dès que
+possible et, en tout cas, dans les six mois de la date de la demande.
 
-42
+44
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
 
 0.946.526.81
 
-telle demande, l’Etat membre concerné ou la Suisse engage l’action requise dès que
-possible et, en tout cas, dans les six mois de la date de la demande.
 4. L’autorité responsable de la réception demande à l’Etat membre ou à la Suisse
 qui a accordé la réception par type du système, du composant, de l’entité technique
 distincte ou du véhicule incomplet de prendre les mesures nécessaires pour assurer
@@ -2285,140 +2426,13 @@ Tracteurs agricoles ou forestiers
 Section I
 Dispositions législatives, réglementaires et administratives
 Dispositions visées par l’art. 1, par. 2
-Communauté
+Union
 européenne
 
 1.
 
-Directive 74/151/CEE du Conseil du 4 mars 1974 concernant
-le rapprochement des législations des Etats membres
-relatives à certains éléments et caractéristiques des tracteurs
-agricoles ou forestiers à roues, modifiée en dernier lieu par la
-directive 2006/26/CE de la Commission du 2 mars 2006
-(JO L 65 du 7.3.2006, p. 22)
-
-43
-
-0.946.526.81
-
-44
-
-Commerce extérieur
-
-2.
-
-Directive 74/152/CEE du Conseil du 4 mars 1974 concernant
-le rapprochement des législations des Etats membres
-relatives à la vitesse maximale par construction et aux platesformes de chargement des tracteurs agricoles ou forestiers à
-roues, modifiée en dernier lieu par la directive 98/89/CE de
-la Commission du 20 novembre 1998 (JO L 322 du
-1.12.1998, p. 40)
-
-3.
-
-Directive 74/346/CEE du Conseil du 25 juin 1974 concernant le rapprochement des législations des Etats membres
-relatives aux rétroviseurs des tracteurs agricoles ou forestiers
-à roues, modifiée en dernier lieu par la directive 98/40/CE de
-la Commission du 8 juin 1998 (JO L 171 du 17.6.1998,
-p. 28)
-
-4.
-
-Directive 74/347/CEE du Conseil du 25 juin 1974 concernant le rapprochement des législations des Etats membres
-relatives au champ de vision et aux essuie-glaces des
-tracteurs agricoles ou forestiers à roues, modifiée en dernier
-lieu par la directive 97/54/CE du Parlement européen et du
-Conseil du 23 septembre 1997 (JO L 277 du 10.10.1997,
-p. 24)
-
-5.
-
-Directive 75/321/CEE du Conseil du 20 mai 1975 concernant le rapprochement des législations des Etats membres
-relatives au dispositif de direction des tracteurs agricoles ou
-forestiers à roues, modifiée en dernier lieu par la directive
-98/39/CE de la Commission du 5 juin 1998 (JO L 170 du
-16.6.1998, p. 15)
-
-6.
-
-Directive 75/322/CEE du Conseil du 20 mai 1975 concernant le rapprochement des législations des Etats membres
-relatives à la suppression des parasites radioélectriques
-produits par les moteurs à allumage commandé équipant les
-tracteurs agricoles ou forestiers à roues, modifiée en dernier
-lieu par la directive 2006/96/CE du Conseil du
-20 novembre 2006 (JO L 363 du 20.12.2006, p. 81)
-
-7.
-
-Directive 76/432/CEE du Conseil du 6 avril 1976 concernant
-le rapprochement des législations des Etats membres
+Directive 76/432/CEE du Conseil, du 6 avril 1976, concernant le rapprochement des législations des Etats membres
 relatives au freinage des tracteurs agricoles ou forestiers à
-roues, modifiée en dernier lieu par la directive 97/54/CE du
-Parlement européen et du Conseil du 23 septembre 1997
-(JO L 277 du 10.10.1997, p. 24)
-
-8.
-
-Directive 76/763/CEE du Conseil du 27 juillet 1976 concernant le rapprochement des législations des Etats membres
-relatives aux sièges de convoyeur des tracteurs agricoles ou
-forestiers à roues, modifiée en dernier lieu par la
-directive 1999/86/CE du Conseil du 11 novembre 1999
-(JO L 297 du 18.11.1999, p. 22)
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
-9.
-
-Directive 77/311/CEE du Conseil du 29 mars 1977 concernant le rapprochement des législations des Etats membres
-relatives au niveau sonore aux oreilles des conducteurs de
-tracteurs agricoles ou forestiers à roues, modifiée en dernier
-lieu par la directive 2006/26/CE de la Commission du
-2 mars 2006 (JO L 65 du 7.3.2006, p. 22)
-
-10.
-
-Directive 77/536/CEE du Conseil du 28 juin 1977 concernant le rapprochement des législations des Etats membres
-relatives aux dispositifs de protection en cas de renversement
-des tracteurs agricoles ou forestiers à roues, modifiée en
-dernier lieu par la directive 2006/96/CE du Conseil du
-20 novembre 2006 (JO L 363 du 20.12.2006, p. 81)
-
-11.
-
-Directive 77/537/CEE du Conseil du 28 juin 1977 concernant le rapprochement des législations des Etats membres
-relatives aux mesures à prendre contre les émissions de
-polluants provenant des moteurs Diesel destinés à la
-propulsion des tracteurs agricoles ou forestiers à roues,
-modifiée en dernier lieu par la directive 97/54/CE du
-Parlement européen et du Conseil du 23 septembre 1997
-(JO L 277 du 10.10.1997, p. 24)
-
-12.
-
-Directive 78/764/CEE du Conseil du 25 juillet 1978 concernant le rapprochement des législations des Etats membres
-relatives au siège du conducteur des tracteurs agricoles ou
-forestiers à roues, modifiée en dernier lieu par la directive
-2006/96/CE du Conseil du 20 novembre 2006 (JO L 363 du
-20.12.2006, p. 81)
-
-13.
-
-Directive 78/933/CEE du Conseil du 17 octobre 1978
-concernant le rapprochement des législations des Etats
-membres relatives à l’installation des dispositifs d’éclairage
-et de signalisation lumineuse des tracteurs agricoles ou
-forestiers à roues, modifiée en dernier lieu par la directive
-2006/26/CE de la Commission du 2 mars 2006 (JO L 65 du
-7.3.2006, p. 22)
-
-14.
-
-Directive 79/532/CEE du Conseil du 17 mai 1979 concernant le rapprochement des législations des Etats membres
-relatives à l’homologation des dispositifs d’éclairage et de
-signalisation lumineuse des tracteurs agricoles ou forestiers à
 roues, modifiée en dernier lieu par la directive 97/54/CE du
 Parlement européen et du Conseil du 23 septembre 1997
 (JO L 277 du 10.10.1997, p. 24)
@@ -2431,66 +2445,197 @@ Parlement européen et du Conseil du 23 septembre 1997
 
 Commerce extérieur
 
-15.
+2.
 
-Directive 79/533/CEE du Conseil du 17 mai 1979 concernant le rapprochement des législations des Etats membres
-relatives aux dispositifs de remorquage et de marche arrière
-des tracteurs agricoles ou forestiers à roues, modifiée en
-dernier lieu par la directive 1999/58/CE de la Commission
-du 7 juin 1999 (JO L 148 du 15.6.1999, p. 37)
+Directive 76/763/CEE du Conseil, du 27 juillet 1976,
+concernant le rapprochement des législations des Etats
+membres relatives aux sièges de convoyeur des tracteurs
+agricoles ou forestiers à roues, modifiée en dernier lieu par
+la directive 2010/52/UE de la Commission du 11 août 2010
+(JO L 213 du 13.8.2010, p. 37)
 
-16.
+3.
 
-Directive 79/622/CEE du Conseil du 25 juin 1979 concernant le rapprochement des législations des Etats membres
-relatives aux dispositifs de protection en cas de renversement
-des tracteurs agricoles ou forestiers à roues (essais statiques),
-modifiée en dernier lieu par la directive 2006/96/CE du
-Conseil du 20 novembre 2006 (JO L 363 du 20.12.2006,
-p. 81)
+Directive 77/537/CEE du Conseil, du 28 juin 1977, concernant le rapprochement des législations des Etats membres
+relatives aux mesures à prendre contre les émissions de
+polluants provenant des moteurs diesel destinés à la propulsion des tracteurs agricoles ou forestiers à roues, modifiée en
+dernier lieu par la directive 97/54/CE du Parlement européen
+et du Conseil du 23 septembre 1997 (JO L 277 du
+10.10.1997, p. 24)
 
-17.
+4.
 
-Directive 80/720/CEE du Conseil du 24 juin 1980 concernant le rapprochement des législations des Etats membres
+Directive 78/764/CEE du Conseil, du 25 juillet 1978,
+concernant le rapprochement des législations des Etats
+membres relatives au siège du conducteur des tracteurs
+agricoles ou forestiers à roues, modifiée en dernier lieu par
+la directive 2006/96/CE du Conseil du 20 novembre 2006
+(JO L 363 du 20.12.2006, p. 81)
+
+5.
+
+Directive 80/720/CEE du Conseil, du 24 juin 1980, concernant le rapprochement des législations des Etats membres
 relatives à l’espace de manœuvre, aux facilités d’accès au
 poste de conduite ainsi qu’aux portes et fenêtres des tracteurs
-agricoles ou forestiers à roues, modifiée en dernier lieu par la
-directive 97/54/CE du Parlement européen et du Conseil du
-23 septembre 1997 (JO L 277 du 10.10.1997, p. 24)
+agricoles ou forestiers à roues, modifiée en dernier lieu par
+la directive 2010/62/UE de la Commission du 8 septembre
+2010 (JO L 238 du 9.9.2010, p. 7)
 
-18.
+6.
 
 Directive 86/297/CEE du Conseil du 26 mai 1986 concernant le rapprochement des législations des Etats membres
-relatives aux prises de force et à leur protection des tracteurs
-agricoles et forestiers à roues, modifiée en dernier lieu par la
-directive 97/54/CE du Parlement européen et du Conseil du
-23 septembre 1997 (JO L 277 du 10.10.1997, p. 24)
+relatives aux prises de force et à leur protection, modifiée en
+dernier lieu par la directive 2012/24/UE de la Commission
+du 8 octobre 2012 (JO L 274 du 9.10.2012, p. 24)
 
-19.
+7.
 
 Directive 86/298/CEE du Conseil du 26 mai 1986 relative
 aux dispositifs de protection, montés à l’arrière, en cas de
 renversement des tracteurs agricoles et forestiers à roues, à
 voie étroite, modifiée en dernier lieu par la directive
-2006/96/CE du Conseil du 20 novembre 2006 (JO L 363 du
-20.12.2006, p. 81)
+2010/22/UE de la Commission du 15 mars 2010 (JO L 91
+du 10.4.2010, p. 1)
 
-20.
+8.
 
 Directive 86/415/CEE du Conseil du 24 juillet 1986 relative
 à l’installation, l’emplacement, le fonctionnement et
 l’identification des commandes des tracteurs agricoles ou
 forestiers à roues, modifiée en dernier lieu par la directive
-97/54/CE du Parlement européen et du Conseil du
-23 septembre 1997 (JO L 277 du 10.10.1997, p. 24)
+2010/22/UE de la Commission du 15 mars 2010 (JO L 91
+du 10.4.2010, p. 1)
 
-21.
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
+9.
 
 Directive 87/402/CEE du Conseil du 25 juin 1987 relative
 aux dispositifs de protection en cas de renversement, montés
 à l’avant des tracteurs agricoles et forestiers à roues, à voie
-étroite, modifiée en dernier lieu par la directive 2006/96/CE
-du Conseil du 20 novembre 2006 (JO L 363 du 20.12.2006,
-p. 81)
+étroite, modifiée en dernier lieu par la directive 2010/22/UE
+de la Commission du 15 mars 2010 (JO L 91 du 10.4.2010,
+p. 1)
+
+10.
+
+Directive 2000/25/CE du Parlement européen et du Conseil
+du 22 mai 2000 relative aux mesures à prendre contre les
+émissions de gaz polluants et de particules polluantes provenant des moteurs destinés à la propulsion des tracteurs agricoles ou forestiers et modifiant la directive 74/150/CEE du
+Conseil, modifiée en dernier lieu par la directive 2011/87/UE
+du Parlement européen et du Conseil du 16 novembre 2011
+(JO L 301 du 18.11.2011, p. 1)
+
+11.
+
+Directive 2003/37/CE du Parlement européen et du Conseil
+du 26 mai 2003, concernant la réception par type des tracteurs agricoles ou forestiers, de leurs remorques et de leurs
+engins interchangeables tractés, ainsi que des systèmes,
+composants et entités techniques de ces véhicules, et abrogeant la directive 74/150/CEE, modifiée en dernier lieu par
+la directive 2010/62/UE de la Commission du
+8 septembre 2010 (JO L 238 du 9.9.2010, p. 7)
+
+12.
+
+Directive 2008/2/CE du Parlement européen et du Conseil du
+15 janvier 2008 relative au champ de vision et aux essuieglaces des tracteurs agricoles ou forestiers à roues (version
+codifiée) (JO L 24 du 29.1.2008, p. 30)
+
+13.
+
+Directive 2009/57/CE du Parlement européen et du Conseil
+du 13 juillet 2009 relative aux dispositifs de protection en
+cas de renversement des tracteurs agricoles ou forestiers à
+roues (JO L 261 du 3.10.2009, p. 1)
+
+14.
+
+Directive 2009/58/CE du Parlement européen et du Conseil
+du 13 juillet 2009 relative aux dispositifs de remorquage et
+de marche arrière des tracteurs agricoles ou forestiers à roues
+(version codifiée) (JO L 198 du 30.7.2009, p. 4)
+
+15.
+
+Directive 2009/59/CE du Parlement européen et du Conseil
+du 13 juillet 2009 relative aux rétroviseurs des tracteurs
+agricoles ou forestiers à roues (version codifiée) (JO L 198
+du 30.7.2009, p. 9)
+
+47
+
+0.946.526.81
+
+48
+
+Commerce extérieur
+
+16.
+
+Directive 2009/60/CE du Parlement européen et du Conseil
+du 13 juillet 2009 relative à la vitesse maximale par construction et aux plates-formes de chargement des tracteurs
+agricoles ou forestiers à roues (version codifiée), modifiée en
+dernier lieu par la directive 2010/62/UE de la Commission
+du 8 septembre 2010 (JO L 238 du 9.9.2010, p. 7)
+
+17.
+
+Directive 2009/61/CE du Parlement européen et du Conseil
+du 13 juillet 2009 relative à l’installation des dispositifs
+d’éclairage et de signalisation lumineuse des tracteurs agricoles ou forestiers à roues (version codifiée) (JO L 203
+du 5.8.2009, p. 19)
+
+18.
+
+Directive 2009/63/CE du Parlement européen et du Conseil
+du 13 juillet 2009 relative à certains éléments et caractéristiques des tracteurs agricoles ou forestiers à roues (version
+codifiée) (JO L 214 du 19.8.2009, p. 23)
+
+19
+
+Directive 2009/64/CE du Parlement européen et du Conseil
+du 13 juillet 2009 relative à la suppression des parasites
+radioélectriques (compatibilité électromagnétique) produits
+par les tracteurs agricoles ou forestiers (JO L 216 du
+20.8.2009, p. 1)
+
+20.
+
+Directive 2009/66/CE du Parlement européen et du Conseil
+du 13 juillet 2009 relative au dispositif de direction des
+tracteurs agricoles ou forestiers à roues (version codifiée)
+(JO L 201 du 1.8.2009, p. 11)
+
+21.
+
+Directive 2009/68/CE du Parlement européen et du Conseil
+du 13 juillet 2009 concernant la réception par type de composant des dispositifs d’éclairage et de signalisation lumineuse des tracteurs agricoles ou forestiers à roues (version
+codifiée) (JO L 203 du 5.8.2009, p. 52)
+
+22.
+
+Directive 2009/75/CE du Parlement européen et du Conseil
+du 13 juillet 2009 relative aux dispositifs de protection en
+cas de renversement de tracteurs agricoles ou forestiers à
+roues (essais statiques) (version codifiée) (JO L 261 du
+3.10.2009, p. 40)
+
+23.
+
+Directive 2009/76/CE du Parlement européen et du Conseil
+du 13 juillet 2009 relative au niveau sonore aux oreilles des
+conducteurs de tracteurs agricoles ou forestiers à roues
+(version codifiée) (JO L 201 du 1.8.2009, p. 18)
+
+24
+
+Directive 2009/144/CE du Parlement européen et du Conseil
+du 30 novembre 2009 concernant certains éléments et caractéristiques des tracteurs agricoles ou forestiers à roues (version codifiée), modifiée en dernier lieu par la directive
+2010/62/UE de la Commission du 8 septembre 2010
+(JO L 238 du 9.9.2010, p. 7)
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
@@ -2499,55 +2644,16 @@ Suisse
 
 0.946.526.81
 
-22.
-
-Directive 89/173/CEE du Conseil du 21 décembre 1988
-concernant le rapprochement des législations des Etats
-membres relatives à certains éléments et caractéristiques des
-tracteurs agricoles ou forestiers à roues, modifiée en dernier
-lieu par la directive 2006/96/CE du Conseil du 20 novembre
-2006 (JO L 363 du 20.12.2006, p. 81) et rectifiée par un
-rectificatif (JO L 176 du 6.7.2007, p. 42)
-
-23.
-
-Directive 2000/25/CE du Parlement européen et du Conseil
-du 22 mai 2000 relative aux mesures à prendre contre les
-émissions de gaz polluants et de particules polluantes
-provenant des moteurs destinés à la propulsion des tracteurs
-agricoles ou forestiers et modifiant la directive 74/150/CEE
-du Conseil, modifiée en dernier lieu par la directive
-2006/96/CE du Conseil du 20 novembre 2006 (JO L 363 du
-20.12.2006, p. 81)
-
-24.
-
-Directive 2003/37/CE du Parlement européen et du Conseil
-du 26 mai 2003 concernant la réception par type des tracteurs agricoles ou forestiers, de leurs remorques et de leurs
-engins interchangeables tractés, ainsi que des systèmes,
-composants et entités techniques de ces véhicules, et
-abrogeant la directive 74/150/CEE, modifiée en dernier lieu
-par la directive 2006/96/CE du Conseil du
-20 novembre 2006 (JO L 363 du 20.12.2006, p. 81)
-
-100. Ordonnance du 19 juin 1995 concernant les exigences
-techniques requises pour les tracteurs agricoles et leurs
-remorques (RO 1995 4171), modifiée en dernier lieu le
-28 mars 2007 (RO 2007 2181)
+100. Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les tracteurs agricoles et leurs remorques (RO 1995 4171), modifiée en dernier lieu le 2 mars
+2012 (RO 2012 1915)
 101. Ordonnance du 19 juin 1995 sur la réception par type des
 véhicules routiers (RO 1995 3997), modifiée en dernier lieu
-le 29 novembre 2006 (RO 2007 95)
+le 11 juin 2010 (RO 2010 2749)»
 
 Section II
 Organismes d’évaluation de la conformité
 Le Comité institué par l’art. 10 du présent Accord établit et met à jour, selon la
 procédure prévue à l’art. 11 du présent Accord, une liste des organismes d’évaluation de la conformité.
-
-47
-
-0.946.526.81
-
-Commerce extérieur
 
 Section III
 Autorités de désignation
@@ -2559,6 +2665,7 @@ Principes particuliers pour la désignation des organismes d’évaluation
 de la conformité
 Pour la désignation des organismes d’évaluation de la conformité, les autorités de
 désignation se réfèrent à leurs dispositions législatives, réglementaires et administratives visées à la section I.
+
 Section V
 Dispositions additionnelles
 Les dispositions de la présente section s’appliquent exclusivement aux relations
@@ -2568,6 +2675,12 @@ Les autorités compétentes des Etats membres et de la Suisse s’informent mutu
 8 et 9 de la directive 2003/37/CE du Parlement européen et du Conseil du 26 mai
 2003 concernant la réception par type des tracteurs agricoles ou forestiers, de leurs
 remorques et de leurs engins interchangeables tractés, ainsi que des systèmes, composants et entités techniques de ces véhicules et abrogeant la directive 74/150/CEE,
+49
+
+0.946.526.81
+
+Commerce extérieur
+
 telle que modifiée en dernier lieu) ou non conformes (art. 14 et 16 de la directive
 2003/37/CE, telle que modifiée en dernier lieu) mis sur le marché.
 Lorsque la Suisse ou les Etats membres refusent d’octroyer une réception conformément à l’art. 4 de la directive 2003/37/CE, telle que modifiée en dernier lieu, leurs
@@ -2583,14 +2696,6 @@ européenne.
 La Communauté européenne reconnaît les réceptions par type établies par la Suisse
 lorsque les exigences suisses sont réputées équivalentes à celles de la directive
 2003/37/CE, telle que modifiée en dernier lieu.
-
-48
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 La reconnaissance des réceptions par type de véhicule émises par la Suisse est
 suspendue si la Suisse n’adapte pas sa législation à l’ensemble de la législation
 communautaire correspondante en vigueur.
@@ -2613,6 +2718,14 @@ immédiatement les autres Etats membres, la Suisse et la Commission, en motivant
 décision. Dans un délai de six semaines, la Commission procède à la consultation
 des Etats concernés par le différend (Etats membres ou Suisse). La Commission
 décide si la mesure est justifiée ou non, et la procédure prévue à l’art. 16 de la directive 2003/37/CE est applicable.
+
+50
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
 Mesures relatives à la conformité de la production
 1. Un Etat membre ou la Suisse qui procède à une réception par type prend les
 mesures prévues à l’annexe IV de la directive 2003/37/CE en vue de vérifier, le cas
@@ -2630,13 +2743,6 @@ modification de la fiche de réception existante ou l’établissement d’une n
 fiche de réception, les autorités compétentes dudit pays en informent le constructeur
 et transmettent ces nouveaux documents aux autorités compétentes des autres Etats
 membres ou de la Suisse dans un délai d’un mois à partir de la date de leur établissement.
-
-49
-
-0.946.526.81
-
-Commerce extérieur
-
 Non-conformité au type réceptionné
 1. Il y a non-conformité au type réceptionné lorsqu’on constate, par rapport à la
 fiche de réception et/ou au dossier de réception, des divergences qui n’ont pas été
@@ -2659,7 +2765,13 @@ défaut de conformité qui lui a été notifié, les Etats membres concernés et
 s’efforcent de régler le différend. La Commission et le Comité sont tenus informés
 et procèdent, au besoin, aux consultations nécessaires en vue d’aboutir à une solution.
 
+51
+
+0.946.526.81
+
 Chapitre 14
+
+Commerce extérieur
 
 Bonnes pratiques de laboratoire (BPL)
 
@@ -2677,13 +2789,6 @@ sur la décision-recommandation du Conseil du 2 octobre 1989 [C(89)87(final)]
 modifiée le 9 mars 1995 [C(95) 8 (final)] et les documents de consensus BPL, Série
 OCDE sur les principes de bonnes pratiques de laboratoire et la vérification du
 respect de ces principes, ainsi que toutes les modifications y relatives, sont applicables.
-50
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 Les Parties reconnaissent l’équivalence des programmes respectifs de vérification de
 la conformité aux bonnes pratiques de laboratoire conformes aux décisions et
 recommandations précitées de l’OCDE, ainsi qu’aux procédures et principes législatifs, réglementaires et administratifs visés à la section IV.
@@ -2692,6 +2797,13 @@ produites par les installations d’essai de l’autre Partie, à condition qu�
 cette Partie, conformément aux principes et dispositions précités.
 Les Parties acceptent mutuellement les conclusions des vérifications d’étude et des
 inspections effectuées par les autorités de vérification en matière de BPL.
+
+52
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
 
 Section I
 Dispositions législatives, réglementaires et administratives
@@ -2731,17 +2843,9 @@ règlement (CE) no 776/2006 de la Commission du
 23 mai 2006 (JO L 136 du 24.5.2006, p. 3)
 Aucune législation dans le domaine des BPL.
 
-51
-
-0.946.526.81
-
-Commerce extérieur
-
 Dispositions visées par l’art. 1, par. 2
 Communauté
 européenne
-
-52
 
 Produits chimiques (nouveaux et existants):
 4.
@@ -2752,6 +2856,12 @@ réglementaires et administratives relatives à la classification,
 l’emballage et l’étiquetage des substances dangereuses
 (JO L 154 du 5.6.1992, p. 1), rectifiée par deux rectificatifs
 (JO L 30 du 6.2.1993, p. 68 et JO L 261 du 24.9.1998, p. 40)
+
+53
+
+0.946.526.81
+
+Commerce extérieur
 
 5.
 
@@ -2779,14 +2889,11 @@ directive 2006/8/CE de la Commission du 23 janvier 2006
 (JO L 19 du 24.1.2006, p. 12) et rectifiée par deux
 rectificatifs (JO L 153 du 8.6.2001, p. 34 et JO L 6 du
 10.1.2002, p. 70)
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 Médicaments:
+
 7.
+
+54
 
 Directive 2001/83/CE du Parlement européen et du Conseil
 du 6 novembre 2001 instituant un code communautaire
@@ -2804,6 +2911,12 @@ directive 2001/83/CE du Parlement européen et du Conseil
 instituant un code communautaire relatif aux médicaments à
 usage humain (JO L 159 du 27.6.2003, p. 46)
 
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
+Médicaments vétérinaires:
 8.
 
 Directive 2001/82/CE du Parlement européen et du Conseil
@@ -2814,6 +2927,7 @@ relatif aux médicaments vétérinaires (JO L 311 du
 31 mars 2004 modifiant la directive 2001/82/CE instituant
 un code communautaire relatif aux médicaments vétérinaires
 (JO L 136 du 30.4.2004, p. 58)
+Produits phytopharmaceutiques:
 
 9.
 
@@ -2824,18 +2938,8 @@ en vue d’y inscrire les substances actives clopyralid,
 cyprodinil, fosétyl et trinexapac (JO L 206 du 27.7.2006,
 p. 107) et rectifiée par un rectificatif (JO L 170 du
 25.6.1992, p. 40)
-
-Médicaments vétérinaires:
-
-Produits phytopharmaceutiques:
-
-53
-
-0.946.526.81
-
-Commerce extérieur
-
 Produits biocides:
+
 10.
 
 Suisse
@@ -2851,24 +2955,31 @@ concernant la mise sur le marché des produits biocides
 (JO L 150 du 8.6.2002, p. 71)
 
 100. Loi fédérale du 7 octobre 1983 sur la protection de
-l’environnement (RO 1984 1122), modifiée en dernier lieu le
-19 mars 2010 (RO 2010 3233)
-101. Loi fédérale du 15 décembre 2000 sur la protection
-contre les substances et les préparations dangereuses
-(RO 2004 4763), modifiée en dernier lieu le 17 juin 2005
-(RO 2006 2197)
+l’environnement (RO 1984 1122), modifiée en dernier lieu
+le 19 mars 2010 (RO 2010 3233)
+101. Loi fédérale du 15 décembre 2000 sur la protection contre
+les substances et les préparations dangereuses (RO 2004
+4763), modifiée en dernier lieu le 17 juin 2005 (RO 2006
+2197)
 102. Ordonnance du 18 mai 2005 sur la protection contre les
 substances et les préparations dangereuses (RO 2005 2721),
-modifiée en dernier lieu le 10 novembre 2010
-(RO 2010 5223)
+modifiée en dernier lieu le 10 novembre 2010 (RO 2010
+5223)
+
+55
+
+0.946.526.81
+
+Commerce extérieur
+
 103. Ordonnance du 18 mai 2005 sur la mise en circulation des
 produits phytosanitaires (RO 2005 3035), modifiée en dernier lieu le 17 juin 2011 (RO 2011 2927)
 104. Loi fédérale du 15 décembre 2000 sur les médicaments et les
 dispositifs médicaux (RO 2001 2790), modifiée en dernier
-lieu le 8 septembre 2010 (RO 2010 4027)
+lieu le 12 janvier 2011 (RO 2011 725)
 105. Ordonnance du 17 octobre 2001 sur les médicaments
 (RO 2001 3420), modifiée en dernier lieu le 8 septembre
-2010 (RO 2010 3863)
+2010 (RO 2010 4039)»
 
 Section II
 Organismes d’évaluation de la conformité
@@ -2877,13 +2988,6 @@ d’évaluation de la conformité», les installations d’essai dans le cadre d
 de vérification des BPL de chaque Partie.
 Le Comité institué par l’art. 10 du présent Accord établit et met à jour, selon la
 procédure prévue à l’art. 11 du présent Accord, une liste des organismes d’évaluation de la conformité.
-
-54
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
 
 Section III
 Autorités de désignation
@@ -2902,6 +3006,13 @@ Aux fins du présent chapitre sectoriel, il y a lieu d’entendre par «désigna
 organismes d’évaluation de la conformité», la procédure par laquelle les autorités de
 vérification en matière de BPL reconnaissent que les installations d’essai satisfont
 aux principes de BPL. A cette fin, elles appliquent les principes et les procédures
+56
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
 établis dans les dispositions ci-après, reconnus équivalents et conformes aux actes
 C(81) 30 (final) et C(89) 87 (final) adoptés par le Conseil de l’OCDE:
 Communauté
@@ -2932,12 +3043,6 @@ l’environnement (RO 1984 1122), modifiée en dernier lieu le
 les substances et les préparations dangereuses (RO 2004
 4763), modifiée en dernier lieu le 17 juin 2005 (RO 2006
 2197)
-55
-
-0.946.526.81
-
-Commerce extérieur
-
 102. Loi fédérale du 15 décembre 2000 sur les médicaments et les
 dispositifs médicaux (RO 2001 2790), modifiée en dernier
 lieu le 20 décembre 2006 (RO 2006 5599)
@@ -2956,6 +3061,13 @@ lorsqu’une installation d’essai répondant aux conditions énoncées à la s
 présent chapitre sectoriel, qui déclare respecter les bonnes pratiques de laboratoire,
 s’en écarte dans une mesure telle que l’intégrité ou l’authenticité des études qu’elle
 réalise pourraient s’en trouver compromises.
+
+57
+
+0.946.526.81
+
+Commerce extérieur
+
 Les Parties se transmettent toutes les informations complémentaires relatives à
 l’inspection d’une installation d’essai ou à la vérification d’études, dès lors que
 l’autre Partie lui adresse une demande raisonnable en ce sens.
@@ -2972,13 +3084,6 @@ qu’elles obtiennent dans le cadre de la participation à une inspection ou à 
 information commerciale ou financière confidentielle. Elles traitent une telle information avec une confidentialité au moins égale à celle que lui garantit la Partie qui la
 leur fournit et veillent à ce que les autorités auxquelles l’information est transmise
 lui réservent un traitement identique.
-56
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 4. Coopération
 En vertu de l’art. 9 de l’accord, chaque Partie contractante peut, à sa demande,
 participer à titre d’observateur à une inspection d’installation d’essai effectuée par
@@ -2998,6 +3103,13 @@ par les autorités compétentes de l’autre Partie.
 La certification, par le fabricant, de la conformité de chaque lot à ses spécifications
 est reconnue par l’autre Partie, qui s’abstient d’effectuer à nouveau un contrôle à
 l’importation.
+58
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
 En outre, les libérations officielles de lots effectuées par une autorité de la Partie
 exportatrice sont reconnues par l’autre Partie.
 Par «médicaments», on entend tous les produits réglementés par la législation pharmaceutique dans la Communauté européenne et en Suisse visée à la section I du
@@ -3015,12 +3127,6 @@ En ce qui concerne les médicaments couverts par la législation d’une Partie,
 non par celle de l’autre, le fabricant peut demander, aux fins du présent Accord,
 qu’une inspection soit effectuée par le service d’inspection localement compétent.
 Cette disposition s’applique, entre autres, à la fabrication de principes pharmaceutiques actifs, de produits intermédiaires et de produits destinés à des essais cliniques,
-57
-
-0.946.526.81
-
-Commerce extérieur
-
 ainsi qu’aux inspections préalables à la mise sur le marché. Les dispositions opérationnelles à ce sujet figurent à la section III, par. 3.
 Certification des fabricants
 A la demande d’un exportateur, d’un importateur ou de l’autorité compétente de
@@ -3045,6 +3151,13 @@ Les certificats doivent aussi identifier le ou les lieux de fabrication (et, le 
 Les certificats sont établis rapidement dans un délai qui ne doit pas excéder 30 jours
 civils. Exceptionnellement, notamment lorsqu’une nouvelle inspection doit être
 effectuée, ce délai peut être porté à 60 jours.
+
+59
+
+0.946.526.81
+
+Commerce extérieur
+
 Certification des lots
 Chaque lot exporté doit être accompagné d’un certificat de lot établi par le fabricant
 (autocertification) après une analyse qualitative complète, une analyse quantitative
@@ -3068,14 +3181,6 @@ Lorsqu’une procédure de libération officielle de lots s’applique, les lib�
 officielles de lots effectuées par une autorité de la Partie exportatrice visée à la
 section II sont reconnues par l’autre Partie. Le fabricant fournit le certificat de
 libération officielle.
-
-58
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 Pour ce qui concerne la Communauté, la procédure officielle de libération de lots est
 précisée dans le document «Control Authority Batch Release of Vaccination and
 Blood Products, 2001» ou ses versions ultérieures, ainsi que dans diverses procédures spécifiques de libération de lots. Pour la Suisse, la procédure officielle de libération de lots est définie à l’art. 17 de la loi fédérale sur les médicaments et les dispositifs médicaux et aux art. 18 à 21 de l’ordonnance de l’Institut suisse des produits
@@ -3089,8 +3194,16 @@ réglementaires et administratives visées ci-après sont applicables. Toutefois
 exigences de qualité de référence des produits à exporter, y compris leurs méthodes
 de fabrication et leurs spécifications, sont celles qui figurent sur l’autorisation correspondante de mise sur le marché délivrée par l’autorité compétente de la Partie
 importatrice.
+
+60
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
 Dispositions visées à l’art. 1, par. 2
-Communauté
+Union
 européenne
 
 1.
@@ -3098,47 +3211,56 @@ européenne
 Règlement (CE) no 726/2004 du Parlement européen et du
 Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui
 concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments
-(JO L 136 du 30.4.2004, p. 1)
+(JO L 136 du 30.4.2004, p. 1), modifié en dernier lieu par le
+règlement (UE) no 1027/2012 du Parlement européen et du
+Conseil du 25 octobre 2012 modifiant le règlement (CE)
+no 726/2004 en ce qui concerne la pharmacovigilance
+(JO L 316 du 14.11.2012, p. 38–40)
 
 2.
 
 Directive 2001/83/CE du Parlement européen et du Conseil
 du 6 novembre 2001 instituant un code communautaire
 relatif aux médicaments à usage humain, modifiée en dernier
-lieu par la directive 2004/27/CE du Parlement européen et du
-Conseil du 31 mars 2004 modifiant la directive 2001/83/CE
-instituant un code communautaire relatif aux médicaments à
-usage humain (JO L 136 du 30.4.2004, p. 34)
+lieu par la directive 2012/26/UE du Parlement européen et
+du Conseil modifiant la directive 2001/83/CE en ce qui
+concerne la pharmacovigilance (JO L 299 du 27.10.2012,
+p. 1)
 
 3.
 
 Directive 2002/98/CE du Parlement européen et du Conseil
 du 27 janvier 2003 établissant des normes de qualité et de
 sécurité pour la collecte, le contrôle, la transformation, la
-conservation et la distribution du sang humain, et des
-composants sanguins, et modifiant la directive 2001/83/CE
-(JO L 33 du 8.2.2003, p. 30)
-
-59
-
-0.946.526.81
-
-Suisse
-
-60
-
-Commerce extérieur
+conservation et la distribution du sang humain, et des composants sanguins, et modifiant la directive 2001/83/CE
+(JO L 33 du 8.2.2003, p. 30), telle que modifiée en dernier
+lieu par le règlement (CE) no 596/2009 du Parlement européen et du Conseil du 18 juin 2009 portant adaptation à la
+décision 1999/468/CE du Conseil de certains actes soumis à
+la procédure visée à l’art. 251 du traité, en ce qui concerne la
+procédure de réglementation avec contrôle – Adaptation à la
+procédure de réglementation avec contrôle – Quatrième
+partie (JO L 188 du 18.7.2009, p. 14–92)
 
 4.
 
 Directive 2001/82/CE du Parlement européen et du Conseil
 du 6 novembre 2001 instituant un code communautaire
 relatif aux médicaments vétérinaires (JO L 311 du
-28.11.2001, p. 1), modifiée en dernier lieu par la directive
-2004/28/CE du Parlement européen et du Conseil du
-31 mars 2004 modifiant la directive 2001/82/CE instituant
-un code communautaire relatif aux médicaments vétérinaires
-(JO L 136 du 30.4.2004, p. 58)
+28.11.2001, p. 1), modifiée en dernier lieu par le règlement
+(CE) no 598/2009 du Parlement européen et du Conseil du
+18 juin 2009 portant adaptation à la décision 1999/468/CE
+du Conseil de certains actes soumis à la procédure visée à
+l’art. 251 du traité, en ce qui concerne la procédure de réglementation avec contrôle – Adaptation à la procédure de
+réglementation avec contrôle – Quatrième partie (JO L 188
+du 18.7.2009, p.14–92)
+
+61
+
+0.946.526.81
+
+Suisse
+
+Commerce extérieur
 
 5.
 
@@ -3150,33 +3272,31 @@ humain et les médicaments expérimentaux à usage humain
 
 6.
 
-Directive 91/412/CEE de la Commission du 23 juillet 1991
+Directive 91/412/CEE de la Commission, du 23 juillet 1991,
 établissant les principes et lignes directrices de bonnes
 pratiques de fabrication pour les médicaments vétérinaires
 (JO L 228 du 17.8.1991, p. 70)
 
 7.
 
-Lignes directrices relatives aux bonnes pratiques de
-distribution des médicaments à usage humain (JO C 63 du
+Lignes directrices concernant les bonnes pratiques de distribution en gros des médicaments à usage humain (JO C 63 du
 1.3.1994, p. 4) (disponible en anglais sur le site internet de la
 Commission européenne)
 
 8.
 
 Volume 4 d’EudraLex – Médicaments à usage humain et à
-usage vétérinaire: lignes directrices de l’UE établissant des
-bonnes pratiques de fabrication (disponible en anglais sur le
-site internet de la Commission européenne)
+usage vétérinaire: lignes directrices de l’Union européenne
+établissant des bonnes pratiques de fabrication (disponible en
+anglais sur le site internet de la Commission européenne)
 
 9.
 
 Directive 2001/20/CE du Parlement européen et du Conseil
 du 4 avril 2001 concernant le rapprochement des dispositions
 législatives, réglementaires et administratives des Etats
-membres relatives à l’application de bonnes pratiques
-cliniques dans la conduite d’essais cliniques de médicaments
-à usage humain (JO L 121 du 1.5.2001, p. 34)
+membres relatives à l’application de bonnes pratiques cliniques dans la conduite d’essais cliniques de médicaments à
+usage humain (JO L 121 du 1.5.2001, p. 34)
 
 10.
 
@@ -3188,26 +3308,37 @@ ainsi que les exigences pour l’octroi de l’autorisation de
 fabriquer ou d’importer ces médicaments (JO L 91 du
 9.4.2005, p. 13)
 
+11.
+
+Directive 2011/62/UE du Parlement européen et du Conseil
+du 8 juin 2011 modifiant la directive 2001/83/CE instituant
+un code communautaire relatif aux médicaments à usage
+humain, en ce qui concerne la prévention de l’introduction
+dans la chaîne d’approvisionnement légale de médicaments
+falsifiés (JO L 174 du 1.7.2011, p. 74)
+
 100. Loi fédérale du 15 décembre 2000 sur les médicaments et les
 dispositifs médicaux (RO 2001 2790), modifiée en dernier
-lieu le 8 septembre 2010 (RO 2010 4027)
+lieu le 12 janvier 2011 (RO 2011 725)
+101. Ordonnance du 17 octobre 2001 sur les autorisations dans le
+domaine des médicaments (RO 2001 3399), modifiée en
+dernier lieu le 25 mai 2011 (RO 2011 2561)
+
+62
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
 
 0.946.526.81
 
-101. Ordonnance du 17 octobre 2001 sur les autorisations dans
-le domaine des médicaments (RO 2001 3399), modifiée en
-dernier lieu le 25 mai 2011 (RO 2011 2561)
 102. Ordonnance de l’Institut suisse des produits thérapeutiques
 du 9 novembre 2001 sur les exigences relatives à
 l’autorisation de mise sur le marché des médicaments
-(RO 2001 3437), modifiée en dernier lieu le 22 juin 2006
-(RO 2006 3587)
+(RO 2001 3437), modifiée en dernier lieu le 7 septembre
+2012 (RO 2012 5651)
 103. Ordonnance du 17 octobre 2001 sur les essais cliniques de
 produits thérapeutiques (RO 2001 3511), modifiée en dernier
-lieu le 8 septembre 2010 (RO 2010 4043)
+lieu le 9 mai 2012 (RO 2012 2777)
 
 Section II
 Organismes d’évaluation de la conformité
@@ -3231,15 +3362,16 @@ Dispositions additionnelles
 1. Transmission des rapports d’inspection
 Sur demande motivée, les services d’inspection compétents adressent une copie du
 dernier rapport d’inspection du lieu de fabrication ou, si les analyses sont effectuées
-sous contrat, du lieu de contrôle. La demande peut concerner soit un «rapport com61
+sous contrat, du lieu de contrôle. La demande peut concerner soit un «rapport complet d’inspection», soit un «rapport détaillé» (voir point 2 ci-dessous). Chaque Partie
+utilise les rapports d’inspection avec la discrétion souhaitée par la Partie qui les a
+fournis.
+
+63
 
 0.946.526.81
 
 Commerce extérieur
 
-plet d’inspection», soit un «rapport détaillé» (voir point 2 ci-dessous). Chaque Partie
-utilise les rapports d’inspection avec la discrétion souhaitée par la Partie qui les a
-fournis.
 Les Parties veillent à ce que les rapports d’inspection soient transmis dans les
 30 jours civils au plus tard, ce délai étant porté à 60 jours lorsqu’une nouvelle inspection doit être effectuée.
 2. Rapports d’inspection
@@ -3283,18 +3415,17 @@ d’autorisation) sont remises à titre confidentiel au service d’inspection.
 5. Frais
 Le régime des frais d’inspection/d’établissement est déterminé par le lieu de fabrication. Aucune redevance n’est exigée des fabricants établis sur le territoire de l’autre
 Partie.
-
-62
+6. Clause de sauvegarde concernant les inspections
+Chaque Partie se réserve le droit de procéder à sa propre inspection pour les raisons
+indiquées à l’autre Partie. Ces inspections doivent être notifiées à l’avance à l’autre
+Partie et sont effectuées conjointement par les autorités compétentes des deux Par64
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
 
 0.946.526.81
 
-6. Clause de sauvegarde concernant les inspections
-Chaque Partie se réserve le droit de procéder à sa propre inspection pour les raisons
-indiquées à l’autre Partie. Ces inspections doivent être notifiées à l’avance à l’autre
-Partie et sont effectuées conjointement par les autorités compétentes des deux Parties, conformément aux dispositions de l’art. 8 du présent Accord. Le recours à la
+ties, conformément aux dispositions de l’art. 8 du présent Accord. Le recours à la
 présente clause de sauvegarde doit être exceptionnel.
 7. Echange d’informations entre autorités et rapprochement des exigences
 de qualité
@@ -3327,17 +3458,16 @@ des BPF, qui pourrait affecter la protection de la santé publique.
 Aux fins du présent Accord, les correspondants pour toutes les questions techniques
 telles que les échanges de rapports d’inspection, les séminaires de formation
 d’inspecteurs, les exigences techniques, sont:
-
-63
+Pour la Communauté européenne:
+le directeur de l’Agence européenne des médicaments.
+Pour la Suisse:
+les services officiels d’inspection BPF visés à la section II.
+65
 
 0.946.526.81
 
 Commerce extérieur
 
-Pour la Communauté européenne:
-le directeur de l’Agence européenne des médicaments.
-Pour la Suisse:
-les services officiels d’inspection BPF visés à la section II.
 12. Divergences de vues
 Les deux Parties mettent tout en œuvre afin de surmonter leurs divergences de vues
 en ce qui concerne, entre autres, le respect des exigences par les fabricants et les
@@ -3374,7 +3504,7 @@ p. 34)
 en application de l’art. 20 de la directive 89/106/CEE sur les
 produits de construction (JO L 241 du 16.9.1994, p. 25)
 
-64
+66
 
 2ter.
 
@@ -3390,11 +3520,6 @@ portant application de l’art. 20, par. 2, de la directive
 89/106/CEE du Conseil sur les produits de construction
 (JO L 268 du 10.11.1995, p. 29)
 
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 4.
 
 Décision 96/577/CE de la Commission du 24 juin 1996
@@ -3402,6 +3527,11 @@ relative à la procédure d’attestation de conformité des produits de constru
 directive 89/106/CEE du Conseil, en ce qui concerne les
 systèmes fixes de lutte contre l’incendie (JO L 254 du
 8.10.1996, p. 44)
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
 
 5.
 
@@ -3449,14 +3579,6 @@ Décision 96/603/CE de la Commission du 4 octobre 1996
 89/106/CEE du Conseil sur les produits de construction
 (JO L 267 du 19.10.1996, p. 23)
 
-65
-
-0.946.526.81
-
-66
-
-Commerce extérieur
-
 11.
 
 Décision 97/161/CE de la Commission du 17 février 1997
@@ -3464,6 +3586,14 @@ relative à la procédure d’attestation de conformité des produits de constru
 directive 89/106/CEE du Conseil en ce qui concerne les
 chevilles métalliques pour la fixation de systèmes légers
 dans le béton (JO L 62 du 4.3.1997, p. 41)
+
+67
+
+0.946.526.81
+
+68
+
+Commerce extérieur
 
 12.
 
@@ -3511,11 +3641,6 @@ directive 89/106/CEE du Conseil, en ce qui concerne les
 ciments, chaux de construction et autres liants hydrauliques
 (JO L 229 du 20.8.1997, p. 9)
 
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 18.
 
 Décision 97/556/CE de la Commission du 14 juillet 1997
@@ -3530,6 +3655,11 @@ Décision 97/571/CE de la Commission du 22 juillet 1997
 relative au modèle général d’agrément technique européen
 pour les produits de construction (JO L 236 du 27.8.1997,
 p. 7)
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
 
 20.
 
@@ -3573,14 +3703,6 @@ directive 89/106/CEE du Conseil en ce qui concerne les
 systèmes de membranes souples fixées mécaniquement pour
 l’étanchéité des toitures (JO L 42 du 14.2.1998, p. 58)
 
-67
-
-0.946.526.81
-
-68
-
-Commerce extérieur
-
 25.
 
 Décision 98/213/CE de la Commission du 9 mars 1998
@@ -3595,6 +3717,14 @@ relative à la procédure d’attestation de conformité des produits de constru
 directive 89/106/CEE, en ce qui concerne les produits de
 construction métallique et produits connexes (JO L 80 du
 18.3.1998, p. 46)
+
+69
+
+0.946.526.81
+
+70
+
+Commerce extérieur
 
 27.
 
@@ -3638,11 +3768,6 @@ concernant l’essai selon la méthode de l’objet isolé en feu
 (OIF) visée par la décision 94/611/CE en application de
 l’art. 20 de la directive 89/106/CEE du Conseil sur les produits de construction (JO L 201 du 17.7.1998, p. 114)
 
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 32.
 
 Décision 98/598/CE de la Commission du 9 octobre 1998
@@ -3657,6 +3782,11 @@ relative à la procédure d’attestation de conformité des produits de constru
 directive 89/106/CEE du Conseil, en ce qui concerne les kits
 d’étanchéité liquides pour toitures (JO L 287 du 24.10.1998,
 p. 30)
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
 
 34.
 
@@ -3696,12 +3826,6 @@ relative à la procédure d’attestation de conformité des produits de constru
 directive 89/106/CEE du Conseil en ce qui concerne les
 produits d’isolation thermique (JO L 29 du 3.2.1999, p. 44)
 
-69
-
-0.946.526.81
-
-Commerce extérieur
-
 39.
 
 Décision 1999/92/CE de la Commission du 25 janvier 1999
@@ -3717,6 +3841,12 @@ relative à la procédure d’attestation de conformité des produits de constru
 directive 89/106/CEE du Conseil en ce qui concerne les
 portes, fenêtres, volets, stores, portails et quincailleries
 associées (JO L 29 du 3.2.1999, p. 51)
+
+71
+
+0.946.526.81
+
+Commerce extérieur
 
 41.
 
@@ -3735,7 +3865,7 @@ la directive 89/106/CEE du Conseil, en ce qui concerne
 respectivement les équipements fixes de circulation et les
 revêtements de sol) (JO L 178 du 14.7.1999, p. 50)
 
-70
+72
 
 42.
 
@@ -3761,11 +3891,6 @@ directive 89/106/CEE du Conseil, en ce qui concerne les
 produits pour béton, mortier et coulis (JO L 184 du
 17.7.1999, p. 27)
 
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 45.
 
 Décision 1999/470/CE de la Commission du 29 juin 1999
@@ -3780,6 +3905,11 @@ Décision 1999/471/CE de la Commission du 29 juin 1999
 relative à la procédure d’attestation de conformité des produits de construction conformément à l’art. 20, par. 2, de la
 directive 89/106/CEE du Conseil, en ce qui concerne les
 appareils de chauffage (JO L 184 du 17.7.1999, p. 37)
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
 
 47.
 
@@ -3824,12 +3954,6 @@ de construction ou de parties de ceux-ci (JO L 133 du
 6.6.2000, p. 26), rectifiée par un rectificatif (JO L 219 du
 14.8.2001, p. 30)
 
-71
-
-0.946.526.81
-
-Commerce extérieur
-
 52.
 
 Décision 2000/447/CE de la Commission du 13 juin 2000
@@ -3846,6 +3970,11 @@ Décision 2000/553/CE de la Commission du
 89/106/CEE du Conseil en ce qui concerne la performance
 des couvertures de toiture exposées à un incendie extérieur
 (JO L 235 du 19.9.2000, p. 19)
+73
+
+0.946.526.81
+
+Commerce extérieur
 
 53bis. Décision 2000/605/CE de la Commission du
 26 septembre 2000 modifiant la décision 96/603/CE établissant la liste des produits appartenant aux classes A «Aucune
@@ -3853,9 +3982,6 @@ contribution à l’incendie» prévues dans la décision
 94/611/CE en application de l’art. 20 de la directive
 89/106/CEE du Conseil sur les produits de construction
 (JO L 258 du 12.10.2000, p. 36)
-
-72
-
 54.
 
 Décision 2000/606/CE de la Commission du
@@ -3881,11 +4007,6 @@ relative à la procédure d’attestation de conformité des produits de constru
 directive 89/106/CEE du Conseil, en ce qui concerne les
 vêtures (JO L 107 du 18.4.2001, p. 25)
 
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 56bis. Décision 2001/596/CE de la Commission du 8 janvier 2001
 modifiant les décisions 95/467/CE, 96/578/CE, 96/580/CE,
 97/176/CE, 97/462/CE, 97/556/CE, 97/740/CE, 97/808/CE,
@@ -3899,11 +4020,18 @@ construction, conformément à l’art. 20 de la directive
 89/106/CEE du Conseil (JO L 209 du 2.8.2001, p. 33)
 57.
 
+74
+
 Décision 2001/671/CE de la Commission du 21 août 2001
 portant modalités d’application de la directive 89/106/CEE
 du Conseil en ce qui concerne la classification de la
 performance des toitures et couvertures de toiture exposées à
 un incendie extérieur (JO L 235 du 4.9.2001, p. 20)
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
 
 58.
 
@@ -3941,14 +4069,6 @@ installations fixes de lutte contre l’incendie et carreaux de
 plâtre conformément à la directive 89/106/CEE du Conseil
 (JO L 114 du 8.5.2003, p. 50)
 
-73
-
-0.946.526.81
-
-74
-
-Commerce extérieur
-
 62.
 
 Décision 2003/424/CE de la Commission du 6 juin 2003
@@ -3973,6 +4093,14 @@ modifiant la décision 2000/367/CE établissant un système de
 classification de résistance au feu des produits de la construction, en ce qui concerne l’adjonction des produits utilisés
 dans les systèmes de contrôle des fumées et de la chaleur
 (JO L 218 du 30.8.2003, p. 51)
+
+75
+
+0.946.526.81
+
+76
+
+Commerce extérieur
 
 65.
 
@@ -4010,11 +4138,6 @@ l’art. 20, par. 2, de la directive 89/106/CEE du Conseil, en ce
 qui concerne les kits de revêtement étanche pour sols et murs
 de pièces humides (JO L 231 du 17.9.2003, p. 12)
 
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 69.
 
 Décision 2003/656/CE de la Commission du
@@ -4040,6 +4163,11 @@ châssis métallique en kit, les constructions à châssis de béton
 en kit, les unités de construction préfabriquées, les chambres
 d’entreposage frigorifique en kit, les protections contre les
 éboulements en kit (JO L 262 du 14.10.2003, p. 34)
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
 
 72.
 
@@ -4073,14 +4201,6 @@ Décision 2005/610/CE de la Commission du 9 août 2005
 au feu de certains produits de construction (JO L 208 du
 11.8.2005, p. 21)
 
-75
-
-0.946.526.81
-
-76
-
-Commerce extérieur
-
 76.
 
 Décision 2005/823/CE de la Commission du 22 novembre
@@ -4107,6 +4227,14 @@ au feu de certains produits de construction pour ce qui
 concerne les sols en bois et les lambris et revêtements
 muraux extérieurs en bois massif (JO L 79 du 16.3.2006,
 p. 27)
+
+77
+
+0.946.526.81
+
+Suisse
+
+Commerce extérieur
 
 79.
 
@@ -4142,14 +4270,7 @@ Aciers soudables pour béton armé – Généralités»
 conformément à la directive 89/106/CEE du Conseil
 (JO L 343 du 8.12.2006, p. 102)
 
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
 83.
-
-Suisse
-
-0.946.526.81
 
 Décision 2007/348/CE de la Commission du 15 mai 2007
 modifiant la décision 2003/43/CE fixant les classes de
@@ -4169,8 +4290,16 @@ Organismes d’évaluation de la conformité
 1. Le Comité institué par l’art. 10 du présent Accord établit et met à jour, selon la
 procédure prévue à l’art. 11 du présent Accord, une liste des organismes d’évaluation de la conformité.
 2. Les organismes d’évaluation de la conformité peuvent être classés en trois catégories différentes d’organismes intervenant dans le domaine de l’attestation de
-conformité: les organismes de certification, les organismes d’inspection et les laboratoires d’essais. Les définitions de l’annexe III, section 3, de la directive
+conformité: les organismes de certification, les organismes d’inspection et les labo78
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
+ratoires d’essais. Les définitions de l’annexe III, section 3, de la directive
 89/106/CEE sont applicables aux fins du présent Accord.
+
 Section III
 Autorités de désignation
 Le Comité institué par l’art. 10 du présent Accord établit et met à jour une liste des
@@ -4183,12 +4312,6 @@ Pour la désignation des organismes d’évaluation de la conformité, les autor
 désignation respectent les principes généraux énoncés à l’annexe 2 du présent
 Accord, ainsi que les critères d’évaluation définis à l’annexe IV de la directive
 89/106/CEE.
-
-77
-
-0.946.526.81
-
-Commerce extérieur
 
 Section V
 Dispositions additionnelles
@@ -4218,6 +4341,12 @@ a)
 
 La Suisse est en droit de désigner des organismes nationaux pour la délivrance d’agréments techniques européens. Elle s’assure que les organismes
 désignés deviennent membres de l’Organisation européenne pour l’agrément
+79
+
+0.946.526.81
+
+Commerce extérieur
+
 technique (EOTA) et participent à ses travaux, notamment en vue de
 l’établissement de guides d’agrément technique européen selon les dispositions de l’art. 11 de la directive 89/106/CEE et de la délivrance d’agréments
 techniques européens.
@@ -4227,7 +4356,6 @@ Les décisions de l’EOTA sont également applicables aux fins du présent
 Accord.
 Les agréments techniques européens sont délivrés par les organismes
 d’agrément de l’EOTA et sont reconnus par les deux Parties aux fins du présent Accord.
-
 b)
 
 On entend par «organisme d’agrément», un organisme de droit privé ou
@@ -4238,17 +4366,10 @@ Le Comité institué par l’art. 10 du présent Accord établit et met à jour 
 liste des organismes d’agrément. A cette fin, la procédure selon l’art. 11 de
 cet accord, telle que décrite à la section II, par. 1, est également applicable,
 par analogie, aux organismes d’agrément.
-
-78
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 Les Parties reconnaissent que les organismes cités dans cette liste aux fins de
 l’application du présent Accord remplissent les conditions pour procéder à la
 délivrance d’agréments techniques européens.
+
 4. Echanges d’informations
 Conformément à l’art. 9 du présent Accord, les Parties échangent les informations
 nécessaires à la bonne application du présent chapitre.
@@ -4266,7 +4387,14 @@ de la mise sur le marché établis sur le territoire de l’autre Partie, ni d�
 nom et l’adresse d’un mandataire, d’une personne responsable ou d’un importateur
 sur l’étiquetage, le conditionnement extérieur ou la notice d’utilisation.
 
+80
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
 Chapitre 17
+
+0.946.526.81
 
 Ascenseurs
 
@@ -4292,13 +4420,6 @@ Suisse
 (RO 2010 2573)
 101. Ordonnance du 19 mai 2010 sur la sécurité des produits
 (RO 2010 2583)
-
-79
-
-0.946.526.81
-
-Commerce extérieur
-
 102. Ordonnance du 23 juin 1999 sur la sécurité des ascenseurs
 (RO 1999 1875), modifiée en dernier lieu le 19 mai 2010
 (RO 2010 2583)
@@ -4320,6 +4441,12 @@ Pour la désignation des organismes d’évaluation de la conformité, les autor
 désignation respectent les principes généraux de l’annexe 2 du présent Accord ainsi
 que les critères d’évaluation définis à l’annexe VII de la directive 95/16/CE.
 
+81
+
+0.946.526.81
+
+Commerce extérieur
+
 Section V
 Dispositions additionnelles
 1. Echange d’informations
@@ -4331,13 +4458,6 @@ obtenir de l’organisme d’évaluation de la conformité qui a délivré le ce
 d’examen de type une copie de ce certificat et, sur demande motivée, une copie du
 dossier technique et des procès-verbaux des examens, calculs ou essais effectués.
 Conformément à l’annexe V, points A 7 et B 7, de la directive 95/16/CE, les organismes d’évaluation de la conformité qui ont délivré des certificats d’examen de
-80
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 type doivent communiquer aux États membres, à la Suisse et aux autres organismes
 d’évaluation de la conformité les informations utiles concernant les certificats
 d’examen de type qu’ils ont délivrés ou retirés.
@@ -4364,6 +4484,14 @@ contrôle final (si nécessaire) pendant dix ans à compter de la mise sur le ma
 l’ascenseur.
 Lorsque l’installateur n’est pas établi dans l’Union ou en Suisse, cette obligation
 incombe à l’organisme notifié compétent.
+
+82
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
 Les parties s’engagent à transmettre, à la demande des autorités de l’autre partie,
 toute la documentation technique pertinente.
 3. Surveillance du marché
@@ -4372,12 +4500,7 @@ chargées d’effectuer les tâches de surveillance liées à l’exécution de 
 visée à la section I.
 Les parties s’informent des activités qu’elles mènent dans le domaine de la surveillance du marché dans le cadre des organismes prévus à cet effet.
 
-81
-
-0.946.526.81
 Chapitre 18
-
-Commerce extérieur
 
 Produits biocides
 
@@ -4413,14 +4536,20 @@ Dispositions couvertes par l’art. 1, par. 2
 Union
 européenne
 
-82
-
 1.
 
 Directive 98/8/CE du Parlement européen et du Conseil du
 16 février 1998 concernant la mise sur le marché des produits biocides (JO L 123 du 24.4.1998, p. 1) telle que modifiée en dernier lieu par la directive 2009/107/CE du Parlement européen et du Conseil du 16 septembre 2009
 (JO L 262 du 6.10.2009, p. 40), ci-après désignée
 «directive 98/8/CE»
+
+83
+
+0.946.526.81
+
+Suisse
+
+Commerce extérieur
 
 2.
 
@@ -4438,14 +4567,7 @@ notification de certaines substances actives destinées à être
 utilisées dans des produits biocides, qui se trouvent déjà sur
 le marché (JO L 258 du 26.9.2002, p. 15)
 
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
 4.
-
-Suisse
-
-0.946.526.81
 
 Règlement (CE) no 1451/2007 de la Commission du
 4 décembre 2007 concernant la seconde phase du programme de travail de dix ans visé à l’art. 16, par. 2, de la
@@ -4472,20 +4594,22 @@ Les coordonnées des autorités compétentes des Etats membres et de la Suisse f
 Etats membres
 Biocides: «Autorités compétentes et autres points de contact»
 http://ec.europa.eu/environment/biocides/pdf/ca_contact.pdf
+
+84
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
 Suisse
 Office fédéral de la santé publique, Organe de réception des notifications des produits chimiques
 www.bag.admin.ch/biocide
+
 Section III
 Dispositions additionnelles
 Pour les besoins des par. 2 à 5 de la présente section, toute référence à la directive
 98/8/CE doit, en ce qui concerne la Suisse, être comprise comme se référant également aux dispositions suisses équivalentes.
-
-83
-
-0.946.526.81
-
-Commerce extérieur
-
 1. Inclusion de substances actives dans les annexes I, IA ou IB
 L’art. 11 de la directive 98/8/CE s’applique entre les parties avec les adaptations
 suivantes:
@@ -4513,6 +4637,13 @@ distributeurs, des utilisateurs et des travailleurs concernés.
 Cette procédure de reconnaissance mutuelle est sans préjudice des mesures prises
 par les Etats membres et la Suisse, en application du droit des parties, destinées à
 protéger la santé des travailleurs.
+
+85
+
+0.946.526.81
+
+Commerce extérieur
+
 2. Si, conformément à l’art. 5 de la directive 98/8/CE, un Etat membre ou la Suisse
 établit:
 a)
@@ -4531,16 +4662,7 @@ autorisé pour la première fois ou en Suisse et que, de ce fait, une autorisati
 inchangée peut présenter des risques inacceptables pour l’homme ou l’environnement,
 
 l’Etat membre ou la Suisse peut demander que certaines conditions visées à l’art. 20,
-par. 3, points e), f), h), j) ou l), de la directive 98/8/CE soient adaptées aux circons-
-
-84
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
-tances différentes, de telle manière que les conditions d’octroi énoncées à l’art. 5 de
+par. 3, points e), f), h), j) ou l), de la directive 98/8/CE soient adaptées aux circonstances différentes, de telle manière que les conditions d’octroi énoncées à l’art. 5 de
 la directive 98/8/CE soient satisfaites.
 3. Lorsqu’un Etat membre ou la Suisse estime qu’un produit biocide à faible risque
 qui a été enregistré dans un autre Etat membre ou en Suisse ne satisfait pas à la
@@ -4564,6 +4686,14 @@ faible risque ou la Suisse doit, si le comité permanent l’estime opportun, te
 compte de ce refus et revoir son enregistrement conformément à l’art. 6 de la directive 98/8/CE.
 Si cette procédure confirme l’enregistrement initial, l’Etat membre ou la Suisse qui a
 introduit la procédure doit enregistrer le produit biocide à faible risque concerné.
+
+86
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
 6. Par dérogation au par. 1, les Etats membres ou la Suisse peuvent refuser la reconnaissance mutuelle des autorisations accordées pour les types de produits 15, 17 et
 23 de l’annexe V de la directive 98/8/CE, à condition qu’une telle limitation puisse
 être justifiée et ne porte pas atteinte à l’objet du présent chapitre.
@@ -4574,13 +4704,6 @@ l’étiquette des produits biocides. Pour les besoins de l’art. 8 de la direc
 il suffit que le demandeur d’une autorisation possède un bureau permanent dans
 l’Union européenne ou en Suisse. Les parties conviennent que les autorisations et
 autres décisions relatives à l’application du présent chapitre peuvent être notifiées
-
-85
-
-0.946.526.81
-
-Commerce extérieur
-
 par les autorités compétentes directement au demandeur sur le territoire de l’autre
 partie.
 4. Echange d’informations
@@ -4602,11 +4725,17 @@ Le recours à cette clause de sauvegarde devrait être une exception.
 L’art. 16, par. 1, de la directive 98/8/CE s’applique entre les parties avec, pour la
 Suisse, une période transitoire prenant fin le 14 mai 2014.
 
+87
+
+0.946.526.81
+
+Commerce extérieur
+
 Déclaration de la Commission européenne
 Afin d’assurer l’application et la mise en œuvre effectives du chapitre sur les produits biocides à inclure à l’annexe 1 de l’accord et dans la mesure où la Suisse a
 adopté l’acquis communautaire pertinent ou des mesures équivalentes au titre du
 chapitre sur les produits biocides, la Commission, conformément à la déclaration du
-Conseil sur la participation suisse aux comités28 et à l’art. 100 de l’accord sur
+Conseil sur la participation suisse aux comités30 et à l’art. 100 de l’accord sur
 l’Espace économique européen, consultera les experts suisses lors des phases préparatoires des propositions de mesures à soumettre ultérieurement au comité institué
 par l’art. 28 de la directive 98/8/CE afin d’assister la Commission dans l’exercice de
 ses compétences d’exécution.
@@ -4614,17 +4743,6 @@ En outre, la Commission note que les experts suisses sont invités à participer
 groupe d’experts des autorités compétentes pour les produits biocides, qui apporte
 son aide à la Commission pour la mise en œuvre harmonisée de la directive 98/8/CE.
 La Commission note également que le président du comité institué par l’art. 28 de la
-28
-
-86
-
-Déclaration sur la participation suisse aux comités, JO L 114 du 30.4.2002, p. 429.
-
-Reconnaissance mutuelle en matière d’évaluation de la conformité.
-Ac. avec la CE
-
-0.946.526.81
-
 directive 98/8/CE peut décider d’inviter des experts suisses à s’exprimer sur des
 questions particulières, à la demande d’un membre ou de sa propre initiative, en
 particulier dans les affaires pour lesquelles les discussions sur l’application des art. 4
@@ -4653,26 +4771,34 @@ Ordonnance du 21 décembre 2006 sur les installations à câbles
 transportant des personnes (RO 2007 39), modifiée en dernier lieu
 le 11 juin 2010 (RO 2010 2749).
 
+30
+
+88
+
+Déclaration sur la participation suisse aux comités, JO L 114 du 30.4.2002, p. 429.
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
 Section II
 Organismes d’évaluation de la conformité
 Le comité institué par l’art. 10 du présent Accord établit et met à jour, selon la
 procédure visée à l’art. 11 de l’accord, une liste des organismes d’évaluation de la
 conformité.
+
 Section III
 Autorités de désignation
 Le comité institué par l’art. 10 du présent Accord établit et met à jour une liste des
 autorités de désignation notifiées par les parties.
+
 Section IV
 Principes particuliers pour la désignation des organismes d’évaluation
 de la conformité
 Pour la désignation des organismes d’évaluation de la conformité, les autorités de
 désignation respectent les principes généraux de l’annexe 2 du présent Accord ainsi
 que les critères d’évaluation définis à l’annexe VIII de la directive 2000/9/CE.
-87
-
-0.946.526.81
-
-Commerce extérieur
 
 Section V
 Dispositions additionnelles
@@ -4689,13 +4815,235 @@ mise sur le marché des produits, de tenir à disposition la documentation techn
 requise par la directive 2000/9/CE sur le territoire de l’une des parties.
 Les parties s’engagent à transmettre, à la demande des autorités de l’autre partie,
 toute la documentation technique pertinente.
+
+89
+
+0.946.526.81
+
+Commerce extérieur
+
 3. Surveillance du marché
 Les parties se notifient les noms des autorités établies sur leur territoire qui sont
 chargées d’effectuer les tâches de surveillance liées à l’exécution de leur législation
 visée à la section I.
 Les parties s’informent des activités qu’elles mènent dans le domaine de la surveillance du marché dans le cadre des organismes prévus à cet effet.»
 
-88
+Chapitre 20
+
+Explosifs à usage civil
+
+Section I
+Dispositions législatives, réglementaires et administratives
+Dispositions visées par l’art. 1, par. 2
+Union
+européenne
+
+Suisse
+
+1.
+
+Directive 93/15/CEE du Conseil, du 5 avril 1993, relative à
+l’harmonisation des dispositions concernant la mise sur le
+marché et le contrôle des explosifs à usage civil [dans la
+version du JO L 121 du 15.5.1993, p. 20, rectifiée au
+JO L 79 du 7.4.1995, p. 34 (ES, DA, DE, EL, EN, FR, IT,
+NL, PT, FI, SV) et au JO L 59 du 1.3.2006, p. 43 (DE)]31,
+ci-après dénommée «directive 93/15/CEE»
+
+2.
+
+Directive 2008/43/CE de la Commission du 4 avril 2008
+portant mise en œuvre, en application de la directive
+93/15/CEE du Conseil, d’un système d’identification et de
+traçabilité des explosifs à usage civil (JO L 94 du 5.4.2008,
+p. 8), modifiée par la directive 2012/4/UE (JO L 50 du
+23.2.2012, p. 18), ci-après dénommée «directive
+2008/43/CE»
+
+3.
+
+Décision 2004/388/CE de la Commission du 15 avril 2004
+relative à un document sur le transfert intracommunautaire
+d’explosifs (JO L 120 du 24.4.2004, p. 43), modifiée par la
+décision 2010/347/UE de la Commission (JO L 155 du
+22.6.2010, p. 54), ci-après dénommée «décision
+2004/388/CE»
+
+100. Loi fédérale du 25 mars 1977 sur les substances explosibles
+(loi sur les explosifs), modifiée en dernier lieu le 12 juin
+2009 (RO 2010 2617)
+101. Ordonnance du 27 novembre 2000 sur les substances explosibles (ordonnance sur les explosifs), modifiée en dernier
+lieu le 21 septembre 2012 (RO 2012 5315)
+
+31
+
+90
+
+Le présent chapitre ne s’applique pas aux explosifs destinés à être utilisés, conformément
+à la législation nationale, par les forces armées ou la police, aux articles pyrotechniques et
+aux munitions.
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+0.946.526.81
+
+Section II
+Organismes d’évaluation de la conformité
+Le comité institué par l’art. 10 du présent Accord établit et tient à jour, selon la
+procédure visée à l’art. 11 de l’accord, une liste des organismes d’évaluation de la
+conformité.
+
+Section III
+Autorités de désignation
+Le comité institué par l’art. 10 du présent Accord établit et tient à jour une liste des
+autorités de désignation notifiées par les Parties.
+
+Section IV
+Principes particuliers pour la désignation des organismes d’évaluation de la
+conformité
+Pour la désignation des organismes d’évaluation de la conformité, les autorités de
+désignation respectent les principes généraux énoncés à l’annexe 2 du présent accord, ainsi que les critères d’évaluation définis à l’art. 6, par. 2, de la directive
+93/15/CEE et à son annexe III.
+
+Section V
+Dispositions complémentaires
+1. Identification des produits
+Les deux Parties veillent à ce que les entreprises spécialisées dans les explosifs, qui
+fabriquent ou importent des explosifs ou encore assemblent des détonateurs, apposent une identification unique sur les explosifs et sur chaque unité élémentaire
+d’emballage. Lorsqu’un explosif fait l’objet d’autres processus de fabrication, les
+fabricants ne sont pas tenus d’apposer une nouvelle identification unique sur
+l’explosif, à moins que l’identification unique originale n’apparaisse plus conformément à la directive 2008/43/CE et/ou l’ordonnance sur les explosifs.
+L’identification unique comprend les éléments décrits à l’annexe de la directive
+2008/43/CE et à l’annexe 14 de l’ordonnance sur les explosifs, et est mutuellement
+reconnue par les deux Parties.
+Chaque entreprise spécialisée dans les explosifs et/ou fabricant se voit attribuer un
+code à trois chiffres par l’autorité nationale de l’Etat membre dans lequel il est établi
+ou par l’autorité nationale suisse, selon le cas. Les deux Parties reconnaissent mutuellement ce code à trois chiffres dès lors que le site de production ou le fabricant
+est implanté sur le territoire de l’une d’elles.
+
+91
+
+0.946.526.81
+
+Commerce extérieur
+
+2. Dispositions relatives au contrôle des transferts entre l’Union européenne et
+la Suisse
+1. Les explosifs couverts par le présent chapitre ne peuvent être transférés entre
+l’Union européenne et la Suisse que selon la procédure prévue aux paragraphes
+suivants.
+2. Les contrôles effectués en application du droit de l’Union européenne ou de la
+législation nationale en cas de transferts d’explosifs qui sont régis par la section V.2
+le sont uniquement dans le cadre des procédures normales de contrôle appliquées de
+manière non discriminatoire sur l’ensemble du territoire de l’Union européenne ou
+de la Suisse.
+3. Pour pouvoir réaliser le transfert des explosifs, le destinataire doit obtenir une
+autorisation de transfert de l’autorité compétente du lieu de destination. L’autorité
+compétente vérifie que le destinataire est légalement habilité à acquérir des explosifs
+et qu’il détient les licences ou autorisations nécessaires. Le transit d’explosifs via le
+territoire d’un ou de plusieurs Etats membres ou de la Suisse doit être notifié par le
+responsable du transfert aux autorités compétentes de cet (ces) Etat(s) membre(s) ou
+de la Suisse, dont l’approbation est requise.
+4. Si un Etat membre ou la Suisse considère qu’il existe un problème concernant la
+vérification de l’habilitation à l’acquisition d’explosifs, telle que visée au par. 3, cet
+Etat membre ou la Suisse, selon le cas, transmet les informations disponibles à ce
+sujet à la Commission européenne, qui, sans délai, saisit le comité visé à l’art. 13 de
+la directive 93/15/CEE. La Commission européenne en informe la Suisse par
+l’intermédiaire du comité institué par l’art. 10 du présent accord.
+5. Si l’autorité compétente du lieu de destination autorise le transfert, elle délivre au
+destinataire un document matérialisant l’autorisation de transfert comportant toutes
+les informations énoncées au par. 7. Ce document doit accompagner les explosifs
+jusqu’au point prévu de leur destination. Il doit être présenté à toute réquisition des
+autorités compétentes. Une copie de ce document est conservée par le destinataire,
+qui le présente à l’autorité compétente du lieu de destination à la demande de celle-ci.
+6. Lorsque l’autorité compétente d’un Etat membre ou de la Suisse considère que
+des exigences particulières de sûreté, telles que celles mentionnées au par. 5, ne sont
+pas requises, le transfert d’explosifs sur le territoire ou une partie du territoire de cet
+Etat membre ou de la Suisse, selon le cas, peut être effectué sans la fourniture préalable des informations indiquées au par. 7. L’autorité compétente du lieu de destination délivre alors une autorisation de transfert valable pour une durée déterminée
+mais susceptible d’être à tout moment suspendue ou retirée sur décision motivée. Le
+document visé au par. 5, qui accompagne les explosifs jusqu’à leur lieu de destination, fait alors mention uniquement de l’autorisation de transfert précitée.
+7. Lorsque les transferts d’explosifs nécessitent des contrôles spécifiques permettant
+de déterminer si ces transferts répondent à des exigences particulières de sûreté sur
+le territoire ou une partie du territoire d’un Etat membre ou de la Suisse, les informations mentionnées ci-après sont fournies préalablement au transfert, par le destinataire à l’autorité compétente du lieu de destination:
+
+92
+
+Reconnaissance mutuelle en matière d’évaluation de la conformité.
+Ac. avec la CE
+
+–
+
+0.946.526.81
+
+le nom et l’adresse des opérateurs concernés. Ces données doivent être suffisamment détaillées pour permettre, d’une part, de contacter ces opérateurs
+et, d’autre part, d’établir que les personnes en cause sont officiellement habilitées à réceptionner l’envoi,
+
+–
+
+le nombre et la quantité d’explosifs transférés,
+
+–
+
+une description complète de l’explosif en question, ainsi que les moyens
+d’identification, y compris le numéro d’identification des Nations unies,
+
+–
+
+les informations relatives au respect des conditions de mise sur le marché,
+lorsqu’il y a mise sur le marché,
+
+–
+
+le mode de transfert et l’itinéraire,
+
+–
+
+les dates prévues de départ et d’arrivée,
+
+–
+
+au besoin, les points de passage précis à l’entrée et à la sortie des Etats
+membres ou de la Suisse.
+
+Les autorités compétentes du lieu de destination examinent les conditions dans
+lesquelles le transfert doit avoir lieu, notamment au regard des exigences particulières de sûreté. Dans le cas où les exigences particulières de sûreté sont satisfaites, le
+transfert est autorisé. En cas de transit via le territoire d’autres Etats membres ou de
+la Suisse, les Etats concernés ou la Suisse, selon le cas, examinent et approuvent
+dans les mêmes conditions les informations relatives au transfert.
+8. Sans préjudice des contrôles normaux que le pays de départ exerce sur son territoire, les destinataires ou les opérateurs du secteur des explosifs transmettent aux
+autorités compétentes du pays de départ ainsi qu’à celles du pays de transit, sur leur
+demande, toute information utile dont ils disposent au sujet des transferts
+d’explosifs.
+9. Aucun fournisseur ne pourra réaliser le transfert des explosifs si le destinataire
+n’a pas obtenu les autorisations nécessaires à cet effet selon les dispositions des
+par. 3, 5, 6 et 7.
+10. Aux fins de l’application du par. 4, lorsqu’une mesure visée à l’art. 13 de la
+directive 93/15/CEE est adoptée au sujet de produits provenant d’entreprises spécialisées dans les explosifs et/ou de fabricants suisses, celle-ci est immédiatement
+communiquée au comité institué par l’art. 10 du présent accord.
+Si la Suisse est en désaccord avec cette mesure, l’application de celle-ci est différée
+d’un délai de trois mois à compter de la date de la communication. Le comité institué par l’art. 10 du présent Accord engage des consultations en vue de régler le
+différend. Si aucun accord n’est trouvé dans le délai mentionné dans le présent
+paragraphe, chaque Partie peut suspendre le chapitre en partie ou en totalité.
+11. Aux fins de l’application des par. 5 et 6, les dispositions de la décision
+2004/388/CE sont applicables.
+
+93
+
+0.946.526.81
+
+Commerce extérieur
+
+3. Echange d’informations
+Conformément aux dispositions générales du présent accord, les Etats membres et la
+Suisse tiennent mutuellement à leur disposition toutes les informations nécessaires à
+la bonne mise en œuvre de la directive 2008/43/CE.
+4. Situation géographique du fabricant
+Aux fins du présent chapitre, il suffit que l’entreprise spécialisée dans les explosifs,
+le fabricant, un mandataire ou, en l’absence de ceux-ci, la personne responsable de
+la mise sur le marché du produit, soit établi sur le territoire de l’une des Parties.
+
+94
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
@@ -4750,7 +5098,7 @@ séances de coordination, de participation dans des arrangements de reconnaissan
 mutuelle et par des séances de groupes de travail ad-hoc. Les Parties encouragent
 également les organismes d’accréditation à participer à des arrangements de reconnaissance mutuelle.
 
-89
+95
 
 0.946.526.81
 
@@ -4793,7 +5141,7 @@ l’accréditation comme présomption de compétence technique de l’organisme
 d’évaluation de la conformité, à condition qu’elle contienne alors des éléments permettant d’évaluer la capacité de l’organisme d’évaluation de la conformité (connaissance technique du produit, connaissance de son utilisation, etc.) à évaluer la conformité du produit à ces exigences essentielles. La désignation est limitée à ces
 tâches de l’organisme d’évaluation de la conformité.
 
-90
+96
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
@@ -4856,7 +5204,7 @@ f)
 
 moyens utilisés pour déterminer la compétence de l’organisme.
 
-91
+97
 
 0.946.526.81
 
@@ -4881,18 +5229,18 @@ Déclaration relative à la participation de la Suisse aux comités,
 Fait à Luxembourg, le vingt et un juin de l’an mil neuf cent quatre-vingt-dix-neuf.
 
 Pour la
-Confédération suisse:
+Confédération suisse
 
 Pour la
-Communauté européenne:
+Communauté européenne
 
 Pascal Couchepin
-Joseph Deiss
+Josepth Deiss
 
 Joschka Fischer
-Hans van den Broek
+Hans van der Broek
 
-92
+98
 
 Reconnaissance mutuelle en matière d’évaluation de la conformité.
 Ac. avec la CE
@@ -4930,17 +5278,22 @@ Les Parties contractantes s’engagent à mettre à jour les annexes de l’acco
 la reconnaissance mutuelle en matière d’évaluation de la conformité au plus tard un
 mois après l’entrée en vigueur de celui-ci.
 
-93
+Déclaration commune relative à de futures négociations additionnelles
+La Communauté européenne et la Confédération suisse déclarent leur intention
+d’engager des négociations en vue de conclure des accords dans les domaines
+d’intérêt commun tels que la mise à jour du Protocole 232 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
+pour la formation, la jeunesse, les médias, les statistiques et l’environnement. Ces
+
+32
+
+RS 0.632.401.2
+
+99
 
 0.946.526.81
 
 Commerce extérieur
 
-Déclaration commune relative à de futures négociations additionnelles
-La Communauté européenne et la Confédération suisse déclarent leur intention
-d’engager des négociations en vue de conclure des accords dans les domaines
-d’intérêt commun tels que la mise à jour du Protocole 229 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
-pour la formation, la jeunesse, les médias, les statistiques et l’environnement. Ces
 négociations devraient être préparées rapidement après la conclusion des négociations bilatérales actuelles.
 
 Déclaration relative à la participation de la Suisse aux comités
@@ -4973,8 +5326,4 @@ accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit
 l’applique par équivalence, la Commission consultera les experts de la Suisse selon
 la formule de l’art. 100
 
-29
-
-94
-
-RS 0.632.401.2
+100
