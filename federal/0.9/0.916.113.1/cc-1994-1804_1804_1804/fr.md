@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accord international de 1992 sur le sucre, du 20 mars 1992 (avec annexe)"
 lang: "fr"
-version: "2009-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20090608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20090608-fr-pdf-a.pdf"
+version: "2012-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20121218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20121218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Approuvé par l’Assemblée fédérale le 28 septembre 19931
 Instrument de ratification déposé par la Suisse le 27 janvier 1994
 Entré en vigueur à titre définitif pour la Suisse le 10 décembre 1996
 
-(Etat le 8 juin 2009)
+(Etat le 18 décembre 2012)
 
 Chapitre premier
 Objectifs
@@ -974,8 +974,8 @@ Cet accord a été prorogé par les Résolutions du Conseil international du suc
 (RO 1997 2450), du 27 mai 1999 jusqu’au 31 déc. 2001 (RO 1999 2513), du 30 mai 2001
 jusqu’au 31 déc. 2003 (RO 2001 2746), du 29 mai 2003 jusqu’au 31 déc. 2005
 (RO 2003 2451), du 26 mai 2005 jusqu’au 31 déc. 2007 (RO 2005 2643), du 31 mai 2007
-jusqu’au 31 déc. 2009 (RO 2007 3625) et du 28 mai 2009 jusqu'au 31 déc. 2011
-(RO 2009 3435).
+jusqu’au 31 déc. 2009 (RO 2007 3625), du 28 mai 2009 jusqu’au 31 déc. 2011
+(RO 2009 3435) et du 2 juin 2011 jusqu’au 31 déc. 2013 (RO 2013 197).
 [RO 1991 454]
 
 19
@@ -1000,7 +1000,6 @@ Brésil
 Bulgarie
 Cameroun
 Colombie
-Communauté européenne (CE/UE/CEE)
 Congo*
 Costa Rica*
 Côte d’Ivoire
@@ -1028,6 +1027,7 @@ Maurice
 Mexique
 Nicaragua
 Norvège
+Ouganda
 20
 
 46
@@ -1043,7 +1043,6 @@ Norvège
 18
 6
 18
-332
 6
 6
 6
@@ -1071,12 +1070,12 @@ Norvège
 49
 6
 19
+6
 
 0.916.113.1
 
 Ac. International de 1992 sur le sucre
 
-Ouganda
 Panama*
 Papouasie-Nouv.-Guinée*
 Pérou
@@ -1090,11 +1089,10 @@ Suède
 Suisse
 Thaïlande
 Turquie
+Union européenne (UE)
 Uruguay
 Zimbabwe
-Total
 
-6
 6
 6
 9
@@ -1108,8 +1106,12 @@ Total
 18
 85
 21
+332
 6
 8
+
+Total
+
 2000
 
 * Ne participe pas à la Conférence des Nations Unies sur le sucre, 1992, mais est inclus en
@@ -1122,7 +1124,7 @@ international de 1987 sur le sucre
 
 Agriculture
 
-Champ d’application le 8 juin 20097
+Champ d’application le 18 décembre 20127
 Etats parties
 
 Ratification
@@ -1136,8 +1138,6 @@ Belize
 Brésil
 Cameroun
 Colombie
-Communauté européenne
-(CE/UE/CEE)
 Congo (Brazzaville)
 Corée (Sud)
 Costa Rica
@@ -1177,35 +1177,6 @@ Pakistan
 10 décembre
 20 février
 13 décembre
-
-1992
-1992
-2007 A
-1993 A
-1994 A
-1996
-2006 A
-1996
-
-10 décembre
-10 décembre
-27 mars
-10 décembre
-10 décembre
-10 décembre
-20 février
-13 décembre
-
-1996
-1996
-2007
-1996
-1996
-1996
-2006
-1996
-
-20 novembre
 26 avril
 15 avril
 11 octobre
@@ -1237,7 +1208,20 @@ Pakistan
 9 mars
 22 janvier
 
+7
+
+22
+
+Entrée en vigueur
+
 1992
+1992
+2007 A
+1993 A
+1994 A
+1996
+2006 A
+1996
 2007 A
 1993
 1996 A
@@ -1270,6 +1254,13 @@ Pakistan
 2002 A
 
 10 décembre
+10 décembre
+27 mars
+10 décembre
+10 décembre
+10 décembre
+20 février
+13 décembre
 26 avril
 10 décembre
 10 décembre
@@ -1302,6 +1293,13 @@ Pakistan
 22 janvier
 
 1996
+1996
+2007
+1996
+1996
+1996
+2006
+1996
 2007
 1996
 1996
@@ -1333,14 +1331,10 @@ Pakistan
 2007
 2002
 
-7
-
-22
-
-Entrée en vigueur
-
+RO 1994 1804, 1999 1406, 2001 2746, 2003 2451, 2005 2643, 2007 3625, 2009 3435 et
+2013 197.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.916.113.1
 
@@ -1366,6 +1360,7 @@ Trinité-et-Tobago
 Tunisie
 Turquie
 Ukraine
+Union européenne (UE)
 Vietnam
 Zambie
 Zimbabwe
@@ -1385,6 +1380,7 @@ Zimbabwe
 11 janvier
 21 janvier
 28 octobre
+20 novembre
 16 novembre
 21 juin
 14 décembre
@@ -1406,6 +1402,7 @@ Entrée en vigueur
 2007 A
 1998 A
 1994 A
+1992
 2000 A
 2000
 1994 A
@@ -1424,6 +1421,7 @@ Entrée en vigueur
 10 décembre
 11 janvier
 21 janvier
+10 décembre
 10 décembre
 16 novembre
 21 juin
@@ -1444,12 +1442,12 @@ Entrée en vigueur
 2007
 1998
 1996
+1996
 2000
 2000
 1996
 
 Les Etats suivants appliquent l’accord selon l’art. 39 à titre provisoire:
-Argentine
 El Salvador
 Panama
 Soudan

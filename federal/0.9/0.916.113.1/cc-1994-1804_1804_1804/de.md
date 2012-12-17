@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang)"
 lang: "de"
-version: "2009-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20090608/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20090608-de-pdf-a.pdf"
+version: "2012-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20121218/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20121218-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 28. September 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1994
 Endgültig in Kraft getreten für die Schweiz am 10. Dezember 1996
 
-(Stand am 8. Juni 2009)
+(Stand am 18. Dezember 2012)
 
 Kapitel I
 Ziele des Übereinkommens
@@ -71,7 +71,7 @@ Im Sinne dieses Übereinkommens bedeutet
 AS 1994 1804; BBl 1993 II 365
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1994 1803
 
@@ -953,11 +953,14 @@ Der arabische, englische, französische, russische und spanische Wortlaut dieses
 7
 
 Verlängert vom Internationalen Zuckerrat bis 31. Dez. 1997 mit der Resolution vom
-1. Dez. 1995 (AS 1996 1116), bis 31. Dez. 1999 mit der Resolution vom 29. Mai 1997
-(AS 1997 2450) , bis 31. Dez. 2001 mit der Resolution vom 27. Mai 1999 (AS 1999
-2513), bis 31. Dez. 2003 mit der Resolution vom 30. Mai 2001 (AS 2001 2746), bis
-31. Dez. 2005 mit der Resolution vom 29. Mai 2003 (AS 2003 2451), bis 31. Dez. 2007
-mit der Resolution vom 26. Mai 2005 (AS 2005 2643) und bis 31. Dez. 2011 mit der Resolution vom 28. Mai 2009 (AS 2009 3435).
+1. Dez. 1995 (AS 1996 1116),
+bis 31. Dez. 1999 mit der Resolution vom 29. Mai 1997 (AS 1997 2450),
+bis 31. Dez. 2001 mit der Resolution vom 27. Mai 1999 (AS 1999 2513),
+bis 31. Dez. 2003 mit der Resolution vom 30. Mai 2001 (AS 2001 2746),
+bis 31. Dez. 2005 mit der Resolution vom 29. Mai 2003 (AS 2003 2451),
+bis 31. Dez. 2007 mit der Resolution vom 26. Mai 2005 (AS 2005 2643),
+bis 31. Dez. 2011 mit der Resolution vom 28. Mai 2009 (AS 2009 3435) und
+bis 31. Dez. 2013 mit der Resolution vom 2. Juni 2011 (AS 2013 197).
 [AS 1991 454]
 
 19
@@ -984,7 +987,7 @@ Côte d’Ivoire
 Dominikanische Republik
 Ekuador
 El Salvador
-EWG
+EU
 Fidschi
 Finnland
 Ghana
@@ -1097,7 +1100,7 @@ wird aber als Mitglied der mit dem Übereinkommen von 1987 gegründeten Internat
 
 Internationales Zucker-Übereinkommen von 1992
 
-Geltungsbereich am 8. Juni 20098
+Geltungsbereich am 18. Dezember 20128
 Vertragsstaaten
 
 Ratifikation
@@ -1106,6 +1109,7 @@ Beitritt (B)
 Inkrafttreten
 
 Ägypten
+Argentinien
 Äthiopien
 Australien
 Barbados
@@ -1113,17 +1117,17 @@ Belarus
 Belize
 Brasilien
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dominikanische Republik
 Ecuador
-Europäische Gemeinschaft
-(EG/EU/EWG)
+Europäische Union
 Fidschi
 Ghana
 Guatemala
 Guyana
 Honduras
 Indien
+Indonesien
 Iran
 Jamaika
 Kamerun
@@ -1140,14 +1144,13 @@ Mauritius
 Mexiko
 Moldau
 Mosambik
+Nicaragua
 Nigeria
-Pakistan
-Paraguay
-Philippinen
-Rumänien
 
 20. Oktober
 1998 B
+9. Juli
+2009
 8. August
 2002 B
 24. Dezember 1992
@@ -1164,23 +1167,6 @@ Rumänien
 19. März
 1998
 29. Dezember 1993 B
-
-20. Oktober
-1998
-8. August
-2002
-10. Dezember 1996
-27. März
-2007
-10. Dezember 1996
-10. Dezember 1996
-10. Dezember 1996
-10. Dezember 1996
-10. Dezember 1996
-19. März
-1998
-10. Dezember 1996
-
 20. November 1992
 21. Dezember 1992
 28. August
@@ -1192,6 +1178,8 @@ Rumänien
 1998 B
 20. Januar
 1993
+12. Mai
+2011 B
 29. April
 2002 B
 23. März
@@ -1220,14 +1208,28 @@ Rumänien
 1998 B
 18. Januar
 2005 B
+29. Januar
+2010 B
 19. Oktober
 1999 B
-22. Januar
-2002 B
-19. September 2005 B
-14. November 1996 B
-10. Dezember 1999 B
 
+20. Oktober
+1998
+9. Juli
+2009
+8. August
+2002
+10. Dezember 1996
+27. März
+2007
+10. Dezember 1996
+10. Dezember 1996
+10. Dezember 1996
+10. Dezember 1996
+10. Dezember 1996
+19. März
+1998
+10. Dezember 1996
 10. Dezember 1996
 10. Dezember 1996
 28. August
@@ -1238,6 +1240,8 @@ Rumänien
 27. Oktober
 1998
 10. Dezember 1996
+12. Mai
+2011
 29. April
 2002
 10. Dezember 1996
@@ -1262,18 +1266,15 @@ Rumänien
 1998
 18. Januar
 2005
+29. Januar
+2010
 19. Oktober
 1999
-22. Januar
-2002
-19. September 2005
-10. Dezember 1996
-10. Dezember 1999
 
 8
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1994 1804, 1999 1406, 2001 2746, 2003 2451, 2005 2643, 2007 3625, 2009 3435 und
+2013 197. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 21
 
@@ -1288,6 +1289,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Pakistan
+Paraguay
+Philippinen
+Rumänien
 Russland
 Sambia
 Schweiz
@@ -1307,6 +1312,11 @@ Ungarn
 Vereinigte Arabische Emirate
 Vietnam
 
+22. Januar
+2002 B
+19. September 2005 B
+14. November 1996 B
+10. Dezember 1999 B
 7. Januar
 2003 B
 21. Juni
@@ -1338,6 +1348,11 @@ Vietnam
 2007 B
 16. November 2000 B
 
+22. Januar
+2002
+19. September 2005
+10. Dezember 1996
+10. Dezember 1999
 7. Januar
 2003
 21. Juni
@@ -1366,7 +1381,6 @@ Vietnam
 16. November 2000
 
 Folgende Staaten wenden das Übereinkommen gemäss Artikel 39 vorläufig an:
-Argentinien
 El Salvador
 Panama
 Sudan
