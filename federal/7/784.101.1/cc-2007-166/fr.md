@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordonnance du 9 mars 2007 sur les services de télécommunication (OST)"
 short: "OST"
 lang: "fr"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20120301-fr-pdf-a.pdf"
+version: "2012-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20121218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20121218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les services de télécommunication
 784.101.1
 
 (OST)
-du 9 mars 2007 (Etat le 1er mars 2012)
+du 9 mars 2007 (Etat le 18 décembre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 2 et 3, 11, al. 3, 12a, al. 1 et 2, 12b, 12c, al. 4, 12d, al. 2, 13a, al. 3,
@@ -2625,9 +2625,9 @@ Services de télécommunication
 
 lement les télécommunications pendant 36 heures au plus lorsqu’ils constatent une
 surcharge de leur réseau. Ils en informent immédiatement l’OFCOM.
-4 Le Conseil fédéral peut édicter des prescriptions techniques et administratives sur
+4 Le DETEC peut édicter des prescriptions techniques et administratives sur la
+restriction des télécommunications civiles lors de situations extraordinaires.43
 
-la restriction des télécommunications civiles lors de situations extraordinaires.
 Art. 95
 
 Mesures préparatoires
@@ -2671,10 +2671,12 @@ statistiques dans le cadre de l’al. 1.
 3 Il collabore et coordonne ses travaux statistiques avec l’Office fédéral de la statis-
 
 tique en application de l’ordonnance du 30 juin 1993 concernant l’organisation de la
-statistique fédérale43.
+statistique fédérale44.
 
 43
+44
 
+RO 2012 7265
 RS 431.011
 
 39
@@ -2845,7 +2847,7 @@ Art. 104
 
 seurs dont les services sont susceptibles de causer des brouillages préjudiciables ont
 le statut «d’exploitation reconnue» au sens de l’art. 19 de la Convention de l’Union
-internationale des télécommunications du 22 décembre 199244 (Convention de
+internationale des télécommunications du 22 décembre 199245 (Convention de
 l’UIT).
 2 L’OFCOM peut reconnaître comme «membre des Secteurs» (art. 19 de la Conven-
 
@@ -2874,16 +2876,16 @@ Art. 106
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 31 octobre 2001 sur les services de télécommunication45 est abrogée.
+L’ordonnance du 31 octobre 2001 sur les services de télécommunication46 est abrogée.
 Art. 107
 
 Modification du droit en vigueur
 
-...46
+...47
 
-44
 45
 46
+47
 
 42
 
@@ -2906,7 +2908,7 @@ Siège ou établissement en Suisse
 Les fournisseurs de services à valeur ajoutée dont le siège se trouve à l’étranger au
 moment de l’entrée en vigueur de la présente ordonnance doivent indiquer dans un
 délai de six mois un siège ou un établissement dans un Etat partie à la Convention
-du 16 septembre 1988 concernant la compétence judiciaire et l’exécution des décisions en matière civile et commerciale47, conformément à l’art. 37, al. 2.
+du 16 septembre 1988 concernant la compétence judiciaire et l’exécution des décisions en matière civile et commerciale48, conformément à l’art. 37, al. 2.
 
 Section 4
 
@@ -2919,7 +2921,7 @@ Art. 109
 2008.
 3 L’art. 9 entre en vigueur le 1er octobre 2008.
 
-47
+48
 
 RS 0.275.11
 
