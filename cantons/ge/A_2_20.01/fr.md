@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2012-08-29"
-source: "https://www.lexfind.ch/tolv/179752/fr"
+version: "2012-12-19"
+source: "https://www.lexfind.ch/tolv/179753/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -156,7 +156,7 @@ f) la commission d'attribution des allocations d'insertion;
 g) l’instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions;
 h) la commission cantonale de la famille;
 i) la commission cantonale d'indication;
-j) la commission consultative en matière d'addictions;
+j) (14)
 k) la commission consultative de la politique d'asile. (1)
 Art. 8 Département des affaires régionales, de l’économie et de la santé
 Dépendent du département des affaires régionales, de l’économie et de la santé :
@@ -180,7 +180,8 @@ p) la commission consultative chargée d’évaluer les formations de psychologu
 q) la commission de contrôle du fonds des épizooties;
 r) la commission consultative en matière de gestion des chiens;
 s) la commission cantonale pour la protection des animaux; (6)
-t) la commission cantonale pour les expériences sur les animaux. (6)
+t) la commission cantonale pour les expériences sur les animaux; (6)
+u) la commission consultative en matière d'addictions. (14)
 
 Chapitre II Nomination des membres des commissions
 Art. 9 Procédure en général
@@ -194,8 +195,8 @@ propose son ou ses représentants au sein de la commission.
 Art. 10 Procédure lors du choix de membres par le Grand Conseil
 1 Le secrétariat général du Grand Conseil veille au respect des articles 5 à 8 de la loi lors du choix des personnes par le Grand Conseil.
 2 Il communique le nom des personnes choisies à la chancellerie d’Etat, en vue de leur nomination par le Conseil d’Etat.
-Art. 11 Compétences du Conseil d’Etat
 
+Art. 11 Compétences du Conseil d’Etat
 1 Les membres des commissions officielles sont nommés, par voie d’arrêté, par le Conseil d’Etat.
 2 Sauf disposition légale ou réglementaire contraire, le Conseil d’Etat nomme le président.
 3 Cas échéant, le Conseil d’Etat constate la disparition de l’une des conditions de nomination, conformément à l’article 7, alinéa 2, de la loi.
@@ -258,12 +259,12 @@ a) commission d'examens des avocats;
 b) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions.
 5 En dérogation à l’alinéa 1, le membre de la commission foncière agricole, exerçant la fonction de secrétaire-juriste en application de l’article 2, alinéa 2, du règlement d’exécution de la
 loi d’application de la loi fédérale sur le droit foncier rural, du 26 janvier 1994, est rémunéré pour les travaux extraordinaires effectués, tels que rédaction d’un jugement, d’une décision,
-d’un arrêt ou d’un projet d’arrêté, à raison de 150 F par heure.(3)
+d’un arrêt ou d’un projet d’arrêté, à raison de 150 F par heure.
 6 En dérogation aux alinéas 1 et 2, les membres de la commission cantonale pour les expériences sur les animaux sont rémunérés de la façon suivante :
 a) un forfait de 120 F par dossier rapporteur;
-b) un forfait de 20 F par dossier lecteur. (9)
+b) un forfait de 20 F par dossier lecteur.
 7 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
-est rattachée.(9)
+est rattachée.
 Art. 25 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de rédaction ou de recherche dépassant sensiblement le cadre des activités
 ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dossier traité en commission, a droit à une indemnité supplémentaire, sur la base d’un décompte détaillé dûment
@@ -364,8 +365,10 @@ Entrée en vigueur
 29.08.2012
 
 21.08.2012
+12.12.2012
 
 29.08.2012
+19.12.2012
 
 Modifications :
 1. n. : 7/k
@@ -385,3 +388,4 @@ a. : 4/x, 4/y, 4/z, 4/aa
 12. n. : 4/ff, 4/gg, 4/hh, 4/ii, 4/jj;
 a. : 6/a, 6/b, 6/c, 6/d, 6/j
 13. n. : 5/k
+14. n. : 8/u; a. : 7/j
