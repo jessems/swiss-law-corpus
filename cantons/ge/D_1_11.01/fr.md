@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 11.01"
 title: "Règlement d'application de la loi sur les indemnités et les aides financières"
 lang: "fr"
-version: "2012-06-27"
-source: "https://www.lexfind.ch/tolv/178654/fr"
+version: "2012-12-19"
+source: "https://www.lexfind.ch/tolv/178655/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31727"
 format: "pdf"
 ---
@@ -155,11 +155,11 @@ recommandations. Elles peuvent choisir de se conformer aux normes IPSAS moyennan
 2 Les entités qui reçoivent de l'Etat une subvention (monétaire et non monétaire) inférieure ou égale à 200 000 F peuvent être tenues, sur demande du département concerné, de
 présenter leurs comptes en conformité avec les normes « Swiss GAAP RPC ».
 Art. 18 Révision et organe de révision
-1 Les entités qui reçoivent des indemnités et des aides financières annuelles supérieures à 1 million de francs font l’objet d’un contrôle ordinaire au sens de l'article 728a du code des
-obligations.
+1 Les entités qui reçoivent des indemnités et des aides financières annuelles supérieures à 1 million de francs font l’objet d’un contrôle ordinaire au sens des articles 728a et 728b du
+code des obligations, applicables par analogie à titre de droit cantonal supplétif.(1)
 2 Les entités qui reçoivent des indemnités et des aides financières annuelles inférieures ou égales à 1 million de francs font l’objet d’un contrôle restreint au sens de l'article 729a du
-code des obligations. Demeurent réservées des dispositions spécifiques de droit cantonal ou fédéral applicables à ces entités. Le département concerné peut en outre demander la
-mise en œuvre d'un contrôle ordinaire.
+code des obligations, applicable par analogie à titre de droit cantonal supplétif. Demeurent réservées des dispositions spécifiques de droit cantonal ou fédéral applicables à ces entités.
+Le département concerné peut en outre demander la mise en œuvre d'un contrôle ordinaire.(1)
 3 En vertu du principe de proportionnalité, les entités qui reçoivent une subvention (monétaire et non monétaire) inférieure à 50 000 F peuvent recourir à des vérificateurs aux comptes.
 Le département concerné peut exiger un autre type de contrôle.
 4 La vérification des états financiers porte notamment sur le respect de l'article 17 de la loi relatif aux montants non dépensés.
@@ -181,6 +181,7 @@ En cas d'abandon total ou partiel d'une prestation ou si les cibles fixées ne s
 concerné, conformément à l'article 23 de la loi.
 Art. 22 Information sur les restitutions
 1 Le département des finances établit annuellement la liste des restitutions de subventions ou de résultats sur la base des informations communiquées par les départements.
+
 2 La liste ainsi établie est communiquée par le département des finances à la commission du Grand Conseil chargée des finances lors de l'examen des comptes annuels de l'Etat.
 
 Chapitre V Dispositions finales et transitoires
@@ -197,10 +198,17 @@ D 1 11.01
 
 R d'application de la loi sur les indemnités et les aides financières
 
-Modification : néant
-
 Date d'adoption
-20.06.2012
 
 Entrée en vigueur
+
+20.06.2012
+
 27.06.2012
+
+12.12.2012
+
+19.12.2012
+
+Modifications :
+1. n.t. : 18/1, 18/2
