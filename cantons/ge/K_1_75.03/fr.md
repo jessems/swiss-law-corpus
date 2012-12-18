@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 75.03"
 title: "Règlement instituant une commission consultative en matière d'addictions"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/171867/fr"
+version: "2012-12-19"
+source: "https://www.lexfind.ch/tolv/171868/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31080"
 format: "pdf"
 ---
@@ -21,10 +21,10 @@ du 18 février 1981
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
-Art. 1 (6) Dénomination
+Art. 1 (9) Dénomination
 Sous la dénomination « commission consultative en matière d'addictions » (ci‑après : la commission) est constituée une commission consultative regroupant des représentants des
 pouvoirs publics et des personnes expérimentées provenant des milieux privés. Sa composition et ses compétences font l'objet du présent règlement. Elle est rattachée au département
-de la solidarité et de l'emploi.
+chargé de la santé.
 Art. 2 Mission et compétences
 1 La commission a pour mission :
 a) de définir des objectifs et d'élaborer une stratégie globale dans le domaine des addictions;
@@ -61,8 +61,8 @@ délibérations.(6)
 soumises à l'approbation de la commission à sa première séance utile. (6)
 Art. 6 (7) Rapports
 Indépendamment des exigences de la loi sur les commissions officielles, du 18 septembre 2009, la commission présente un rapport de législature au Conseil d’Etat.
-Art. 7 (6) Budget
-Le budget de fonctionnement de la commission émarge au budget du département de la solidarité et de l'emploi.
+Art. 7 (9) Budget
+Le budget de fonctionnement de la commission émarge au budget du département chargé de la santé.
 Art. 8 Entrée en vigueur
 1 Le présent règlement entre en vigueur le 1 er mars 1981.
 2 Toutes les commissions officielles constituées par actes du Conseil d’Etat et destinées à œuvrer dans les domaines des toxicomanies sont dissoutes à compter de la même date.
@@ -93,6 +93,7 @@ Entrée en vigueur
 01.03.2006
 10.03.2010
 18.05.2010
+12.12.2012
 
 13.02.1986
 14.12.1989
@@ -102,6 +103,7 @@ Entrée en vigueur
 09.03.2006
 01.06.2010
 18.05.2010
+19.12.2012
 
 Modifications :
 1. n.t. : 3/1b, 3/1d
@@ -112,3 +114,4 @@ Modifications :
 6. n.t. : intitulé du règlement, 1, 2/1, 3, 4/4, 5/2-3, 6, 7
 7. n. : 3/4; n.t. : 3/3, 6
 8. n.t. : rectification selon 7C/1, B 2 05 (3/1b 3°, 3/1b 7°)
+9. n.t. : 1, 7
