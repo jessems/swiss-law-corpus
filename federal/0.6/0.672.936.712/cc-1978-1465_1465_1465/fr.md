@@ -4,8 +4,8 @@ sr: "0.672.936.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465"
 title: "Convention du 8 décembre 1977 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord en vue d'éviter les doubles impositions en matière d'impôts sur le revenu (avec prot. add. et échange de lettres)"
 lang: "fr"
-version: "2010-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465/20101215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1465_1465_1465-20101215-fr-pdf-a.pdf"
+version: "2012-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465/20121219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1465_1465_1465-20121219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 14 juin 19781
 Instruments de ratification échangés le 6 septembre 1978
 Entrée en vigueur le 7 octobre 1978
 
-(Etat le 15 décembre 2010)
+(Etat le 19 décembre 2012)
 
 Le Conseil fédéral suisse
 et
@@ -132,7 +132,7 @@ Royaume-Uni, et toute personne morale, société de personnes, association ou au
 le Royaume-Uni;
 (ii) en ce qui concerne la Suisse, tout citoyen suisse et toute personne morale, société de personnes, association ou autre entité constituées conformément au droit en vigueur en Suisse;
 
-Impôts sur le revenu. Conv. avec le Royaume-Uni
+Impôts sur le revenu. Conv. de 1977 avec le Royaume-Uni
 
 0.672.936.712
 
@@ -269,7 +269,7 @@ que si sa durée dépasse douze mois.
 Nouvelle teneur selon l’art. II du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
 16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 
-Impôts sur le revenu. Conv. avec le Royaume-Uni
+Impôts sur le revenu. Conv. de 1977 avec le Royaume-Uni
 
 0.672.936.712
 
@@ -372,7 +372,7 @@ effective de l’entreprise est situé.
 
 6
 
-Impôts sur le revenu. Conv. avec le Royaume-Uni
+Impôts sur le revenu. Conv. de 1977 avec le Royaume-Uni
 
 0.672.936.712
 
@@ -481,7 +481,7 @@ Référence supprimée par l’art. III let. C du prot. du 26 juin 2007, approuv
 le 16 déc. 2008 et avec effet au 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 Anciennement par. 6.
 
-Impôts sur le revenu. Conv. avec le Royaume-Uni
+Impôts sur le revenu. Conv. de 1977 avec le Royaume-Uni
 
 0.672.936.712
 
@@ -586,7 +586,7 @@ Nouvelle teneur selon l’art. II du Prot. du 17 déc. 1993, approuvé par l’A
 Introduit par l’art. V let. B du prot. du 26 juin 2007, approuvé par l’Ass. féd. le 16 déc.
 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 
-Impôts sur le revenu. Conv. avec le Royaume-Uni
+Impôts sur le revenu. Conv. de 1977 avec le Royaume-Uni
 
 Art. 13
 
@@ -694,7 +694,7 @@ sportif sont exercées.
 Nouvelle teneur selon l’art. VII du prot. du 26 juin 2007, approuvé par l’Ass. féd. le 16
 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 
-Impôts sur le revenu. Conv. avec le Royaume-Uni
+Impôts sur le revenu. Conv. de 1977 avec le Royaume-Uni
 
 0.672.936.712
 
@@ -822,7 +822,7 @@ cet Etat.
 
 14
 
-Impôts sur le revenu. Conv. avec le Royaume-Uni
+Impôts sur le revenu. Conv. de 1977 avec le Royaume-Uni
 
 Art. 21
 
@@ -925,7 +925,7 @@ la Convention, ils peuvent néanmoins être pris en considération pour calculer
 Nouvelle teneur selon l’art. X let. B du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
 16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 
-Impôts sur le revenu. Conv. avec le Royaume-Uni
+Impôts sur le revenu. Conv. de 1977 avec le Royaume-Uni
 
 Art. 23
 
@@ -1032,7 +1032,7 @@ législation interne de cet Etat et ne sont communiqués qu’aux personnes ou a
 Nouvelle teneur selon l’art. II du prot. du 7 sept. 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et en vigueur depuis le 15 déc. 2010 (RO 2011 53 51; FF 2010 241).
 
-Impôts sur le revenu. Conv. avec le Royaume-Uni
+Impôts sur le revenu. Conv. de 1977 avec le Royaume-Uni
 
 0.672.936.712
 
@@ -1135,7 +1135,7 @@ un résident d’un Etat contractant et dont les revenus provenant de l’autre 
 
 20
 
-Impôts sur le revenu. Conv. avec le Royaume-Uni
+Impôts sur le revenu. Conv. de 1977 avec le Royaume-Uni
 
 0.672.936.712
 
@@ -1249,7 +1249,7 @@ celle de la dénonciation, ou après cette date.
 RS 0.672.936.711
 [RS 12 596]
 
-Impôts sur le revenu. Conv. avec le Royaume-Uni
+Impôts sur le revenu. Conv. de 1977 avec le Royaume-Uni
 
 0.672.936.712
 
@@ -1329,7 +1329,7 @@ droit interne aux fins d’obtenir ces renseignements.
 Introduit par l’art. III du prot. du 7 sept. 2009, approuvé par l’Ass. féd. le
 18 juin 2010 et en vigueur depuis le 15 déc. 2010 (RO 2011 53 51; FF 2010 241).
 
-Impôts sur le revenu. Conv. avec le Royaume-Uni
+Impôts sur le revenu. Conv. de 1977 avec le Royaume-Uni
 
 0.672.936.712
 
@@ -1409,3 +1409,96 @@ s’agissant de tous les autres sujets, pour les années fiscales commençant le
 protocole, ou après cette date.
 
 RO 2011 53 51; FF 2010 241
+
+0.672.936.712
+
+Impôts sur le revenu. Conv. de 1977 avec le Royaume-Uni
+
+Echange de lettres34
+entre le Conseil fédéral suisse et le Gouvernement du Royaume-Uni
+de Grande-Bretagne et d’Irlande du Nord concernant la Convention
+entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne
+et d’Irlande du Nord en vue d’éviter les doubles impositions en matière
+d’impôts sur le revenu, signée à Londres le 8 décembre 1977, dans
+sa version conforme au protocole signé à Londres le 5 mars 1981,
+au protocole signé à Berne le 17 décembre 1993, au protocole signé
+à Londres le 26 juin 2007 et au protocole signé à Londres
+le 7 septembre 2009
+Entré en vigueur par échange de notes le 19 décembre 2012
+
+Traduction35
+Rt Hon David Lidington, MP
+Minister of State for Europe
+Foreign and Commonwealth Office
+
+Londres, le 6 mai 2012
+
+London
+
+Son Excellence
+Monsieur Anton Thalmann
+Ambassadeur de Suisse au
+Royaume-Uni
+
+Monsieur l’Ambassadeur,
+J’ai bien reçu votre note du 3 mai 2012, dont le contenu est le suivant:
+«Monsieur le Ministre,
+Me référant à la Convention entre la Confédération suisse et le Royaume-Uni de
+Grande-Bretagne et d’Irlande du Nord en vue d’éviter les doubles impositions en
+matière d’impôts sur le revenu signée à Londres le 8 décembre 197736, dans sa
+version conforme au protocole signé à Londres le 5 mars 1981, au protocole signé à
+Berne le 17 décembre 1993, au protocole signé à Londres le 26 juin 2007 et au
+protocole signé à Londres le 7 septembre 2009 (désignée ci-après par «convention»),
+j’ai l’honneur de soumettre à Votre Excellence, au nom du Conseil fédéral suisse, les
+propositions supplémentaires suivantes:
+1.
+
+34
+35
+36
+
+En ce qui concerne les demandes d’assistance administrative conformément
+à l’art. 25 (Echange de renseignements) de la convention, la règle suivante
+
+RO 2013 131
+Traduction du texte original anglais.
+RS 0.672.936.712
+
+27
+
+0.672.936.712
+
+Double imposition
+
+s’applique: les renseignements à fournir dans le cadre d’une demande
+d’assistance administrative sont certes des conditions d’ordre procédural
+importantes pour empêcher la «pêche aux renseignements», mais elles ne
+doivent pas être appliquées de manière à faire obstacle à un échange effectif
+de renseignements.
+2.
+
+Il est donc convenu, à la condition qu’il ne s’agisse pas de «pêche aux renseignements», qu’il est donné suite à une demande d’assistance administrative lorsque l’Etat requérant:
+a. identifie le contribuable, cette identification pouvant être établie par
+d’autres moyens que le nom et l’adresse; et
+b. indique, dans la mesure où il en a connaissance, le nom et l’adresse du
+détenteur présumé des renseignements.
+
+Dans la mesure où le Gouvernement du Royaume-Uni de Grande-Bretagne et
+d’Irlande du Nord approuve les propositions qui précèdent, j’ai l’honneur de proposer que la présente note et votre réponse soient considérées comme un accord entre
+nos deux gouvernements, qui entre en vigueur le jour de la réception de la deuxième
+des notifications par lesquelles le Conseil fédéral et le Gouvernement du RoyaumeUni de Grande-Bretagne et d’Irlande du Nord se notifient mutuellement que les
+procédures internes requises pour l’entrée en vigueur sont accomplies, et qui
+s’applique à partir du jour de l’entrée en vigueur du protocole d’amendement signé à
+Londres le 7 septembre 2009.
+Je saisis cette occasion pour vous renouveler, Monsieur le Ministre, l’assurance de
+ma haute considération.»
+Le Gouvernement du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord
+approuve les propositions qui précèdent et j’ai l’honneur de confirmer que la note de
+Votre Excellence et la présente réponse sont considérées comme un accord entre nos
+deux gouvernements faisant partie intégrante de la convention.
+Je saisis cette occasion pour vous renouveler, Monsieur l’Ambassadeur, l’assurance
+de ma haute considération.
+
+Rt Hon David Lidington, MP
+
+28
