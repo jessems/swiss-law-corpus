@@ -4,8 +4,8 @@ sr: "0.672.936.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465"
 title: "Convenzione dell'8 dicembre 1977 tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna e dell'Irlanda del Nord per evitare le doppie imposizioni in materia di imposte sul reddito (con Prot. add. e scambio di lettere)"
 lang: "it"
-version: "2010-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465/20101215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1465_1465_1465-20101215-it-pdf-a.pdf"
+version: "2012-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465/20121219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1465_1465_1465-20121219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 14 giugno 19782
 Istrumenti di ratificazione scambiati il 6 settembre 1978
 Entrata in vigore il 7 ottobre 1978
 
-(Stato 15 dicembre 2010)
+(Stato 19 dicembre 2012)
 
 Il Consiglio federale Svizzero
 e
@@ -990,9 +990,9 @@ conforme alla presente Convenzione; e
 
 Nuovo testo giusta l’art. XI del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008
 ed in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
-Nuovo testo giusta l’art. I del Prot. del 7 set. 2009, approvato dall'AF il 18 giu. 2010 ed in
+Nuovo testo giusta l’art. I del Prot. del 7 set. 2009, approvato dall’AF il 18 giu. 2010 ed in
 vigore dal 15 dic. 2010 (RU 2011 53 51; FF 2010 239).
-Vedi anche l'art. IV n. 2 del Prot. alla fine del presente testo.
+Vedi anche l’art. IV n. 2 del Prot. alla fine del presente testo.
 
 17
 
@@ -1046,7 +1046,7 @@ b)
 di fornire informazioni che non potrebbero essere ottenute in virtù della sua
 legislazione o nell’ambito della sua prassi amministrativa normale o di quelle dell’altro Stato contraente;
 
-Nuovo testo giusta l’art. II del Prot. del 7 set. 2009, approvato dall'AF il 18 giu. 2010 ed
+Nuovo testo giusta l’art. II del Prot. del 7 set. 2009, approvato dall’AF il 18 giu. 2010 ed
 in vigore dal 15 dic. 2010 (RU 2011 53 51; FF 2010 239).
 
 Imposte sul reddito. Conv. del 1977 il Regno Unito
@@ -1332,7 +1332,7 @@ b)
 Resta inteso che l’espressione «verosimilmente pertinenti» mira a uno scambio di informazioni fiscali il più ampio possibile senza che sia consentita la
 ricerca generalizzata e indiscriminata di informazioni («fishing expedition»)
 
-Introdotto dall'art. III del Prot. del 7 set. 2009, approvato dall'AF il 18 giu. 2010 ed in
+Introdotto dall’art. III del Prot. del 7 set. 2009, approvato dall’AF il 18 giu. 2010 ed in
 vigore dal 15 dic. 2010 (RU 2011 53 51; FF 2010 239).
 
 0.672.936.712
@@ -1411,3 +1411,92 @@ per quanto concerne tutte le altre disposizioni, per gli anni fiscali che inizia
 del presente Protocollo, o dopo tale data.
 
 RU 2011 53 51; FF 2010 239
+
+0.672.936.712
+
+Imposte sul reddito. Conv. del 1977 il Regno Unito
+
+Scambio di lettere36
+tra il Consiglio federale svizzero e il Governo del Regno Unito
+di Gran Bretagna e Irlanda del Nord concernente la Convenzione
+tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e
+Irlanda del Nord intesa a evitare i casi di doppia imposizione in materia
+d’imposte sul reddito firmata l’8 dicembre 1977 a Londra,
+modificata dai Protocolli firmati rispettivamente il 5 marzo 1981
+a Londra, il 17 dicembre 1993 a Berna, il 26 giugno 2007
+e il 7 settembre 2009 a Londra
+Entrato in vigore con scambio di note il 19 dicembre 2012
+
+Traduzione37
+Rt Hon David Lidington, MP
+Minister of State for Europe
+Foreign and Commonwealth Office
+
+Londra, 6 maggio 2012
+
+London
+
+Sua eccellenza
+Signor Anton Thalmann
+Ambasciatore svizzero nel
+Regno Unito
+
+Eccellenza,
+ho ricevuto la Sua nota del 3 maggio 2012 dal seguente tenore:
+«Eccellenza,
+ho l’onore, in riferimento alla Convenzione tra la Confederazione Svizzera e il
+Regno Unito di Gran Bretagna e Irlanda del Nord intesa a evitare i casi di doppia
+imposizione in materia d’imposte sul reddito firmata l’8 dicembre 197738 a Londra,
+modificata dai Protocolli firmati rispettivamente il 5 marzo 1981 a Londra, il
+17 dicembre 1993 a Berna, il 26 giugno 2007 e il 7 settembre 2009 a Londra (di
+seguito «la Convenzione») di sottoporle in nome del Consiglio federale svizzero le
+seguenti ulteriori proposte:
+1.
+
+36
+37
+38
+
+In riferimento all’assistenza amministrativa ai sensi dell’articolo 25 (Scambio di informazioni) della Convenzione viene applicata la seguente regola ed
+è necessario osservare che sebbene le indicazioni da fornire nella richiesta di
+assistenza amministrativa costituiscano importanti requisiti di tecnica proce-
+
+RU 2013 131
+Traduzione dal testo originale inglese.
+RS 0.672.936.712
+
+27
+
+0.672.936.712
+
+Doppia imposizione
+
+durale volti a impedire la «fishing expedition», esse non devono tuttavia
+essere interpretate in maniera da ostacolare uno scambio effettivo di informazioni.
+2.
+
+Viene inoltre convenuto che è possibile rispondere a una richiesta di assistenza amministrativa se lo Stato richiedente:
+a. identifica il contribuente, fermo restando che questa identificazione può
+essere effettuata anche in altro modo che indicandone il nome e
+l’indirizzo; e
+b. indica, sempre che gli siano noti, il nome e l’indirizzo della persona per
+cui vi è motivo di ritenere che sia in possesso delle informazioni richieste;
+a condizione che no si tratti di una «fishing expedition»,
+
+Nel caso in cui il Governo del Regno Unito di Gran Bretagna e Irlanda del Nord
+accetti le proposte succitate, ho l’onore di proporre che la presente nota e la Sua
+risposta siano considerate come un accordo tra i due Governi che entra in vigore il
+giorno in cui la seconda nota tra il Consiglio federale svizzero e il Governo del
+Regno Unito di Gran Bretagna e Irlanda del Nord comunica la reciproca conclusione
+delle procedure interne relative all’entrata in vigore ed è applicabile dalla data
+dell’entrata in vigore del Protocollo che modifica la Convenzione firmato il 7 settembre 2009 a Londra.
+Voglia gradire, Eccellenza, l’espressione della mia alta stima.»
+Ho l’onore di confermare che il Governo del Regno Unito di Gran Bretagna e
+Irlanda del Nord approva il contenuto della Sua lettera. Ho l’onore di confermare
+che la Sua lettera e la presente risposta sono dunque considerate un accordo tra i due
+Governi e sono parte integrante della Convenzione.
+Voglia gradire, Eccellenza, l’espressione della mia alta stima.
+
+Rt Hon David Lidington, MP
+
+28
