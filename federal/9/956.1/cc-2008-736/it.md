@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/736"
 title: "Legge federale del 22 giugno 2007 concernente l'Autorità federale di vigilanza sui mercati finanziari (Legge sulla vigilanza dei mercati finanziari, LFINMA)"
 short: "LFINMA"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20090101-it-pdf-a.pdf"
+version: "2012-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20121220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20121220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sui mercati finanziari
 956.1
 
 (Legge sulla vigilanza dei mercati finanziari, LFINMA1)
-del 22 giugno 2007 (Stato 1° gennaio 2009)
+del 22 giugno 2007 (Stato 20 dicembre 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 e 98 della Costituzione federale2;
@@ -96,7 +96,14 @@ Vigilanza dei mercati finanziari
 
 Relazione con le leggi sui mercati finanziari
 
-La presente legge è applicabile sempreché le leggi sui mercati finanziari non prevedano altrimenti.
+1 La presente legge è applicabile sempreché le leggi sui mercati finanziari non pre-
+
+vedano altrimenti.
+2 Gli accordi internazionali conclusi nel quadro dell’imposizione alla fonte in ambito
+
+internazionale e le convenzioni interstatali afferenti, riguardanti segnatamente le
+verifiche transfrontaliere e l’accesso al mercato, prevalgono sulla presente legge e
+sulle leggi concernenti i mercati finanziari.11
 Art. 3
 
 Assoggettati alla vigilanza
@@ -105,7 +112,7 @@ Sottostanno alla vigilanza sui mercati finanziari:
 a.
 
 le persone che in virtù delle leggi sui mercati finanziari necessitano di un’autorizzazione, di un riconoscimento, di un’abilitazione o di una registrazione
-delle autorità di vigilanza sui mercati finanziari;
+dell’autorità di vigilanza sui mercati finanziari;
 
 b.
 
@@ -152,6 +159,17 @@ Principi di regolazione
 
 1 La FINMA disciplina per il tramite di:
 
+11
+
+2
+
+Introdotto dall’art. 46 della LF del 15 giu. 2012 sull’imposizione alla fonte in ambito
+internazionale, in vigore dal 20 dic. 2012 (RU 2013 27; FF 2012 4343).
+
+956.1
+
+Legge
+
 a.
 
 ordinanze, se così previsto dalla legislazione sui mercati finanziari; e
@@ -161,17 +179,11 @@ b.
 circolari concernenti l’applicazione della legislazione sui mercati finanziari.
 
 2 Essa disciplina soltanto se necessario a mente degli obiettivi di vigilanza. In tale
-
 contesto essa considera segnatamente:
+
 a.
 
-2
-
 i costi che insorgono agli assoggettati alla vigilanza per il fatto della regolazione;
-
-Legge
-
-956.1
 
 b.
 
@@ -242,6 +254,11 @@ sorveglia la direzione;
 e.
 
 istituisce una revisione interna e provvede ai controlli interni;
+3
+
+956.1
+
+Vigilanza dei mercati finanziari
 
 f.
 
@@ -255,12 +272,6 @@ nomina il direttore, fatta salva l’approvazione da parte del Consiglio federal
 h.
 
 nomina i membri della direzione;
-
-3
-
-956.1
-
-Vigilanza dei mercati finanziari
 
 i.
 
@@ -278,7 +289,7 @@ ogni membro può essere rieletto due volte.
 
 un’adeguata rappresentanza dei due sessi. Designa il presidente e il vicepresidente
 del consiglio di amministrazione. Stabilisce inoltre le indennità. L’articolo 6a della
-legge del 24 marzo 200011 sul personale federale è applicabile per analogia.
+legge del 24 marzo 200012 sul personale federale è applicabile per analogia.
 4 Il presidente non può svolgere un’altra attività economica, né ricoprire una carica
 
 federale o cantonale a meno che ciò sia nell’interesse dell’adempimento dei compiti
@@ -317,13 +328,8 @@ disciplina i particolari.
 2 Il Consiglio federale e il consiglio di amministrazione provvedono a un’adeguata
 
 rappresentanza dei diversi settori specialistici in seno al consiglio di amministrazione e alla direzione.
-Art. 12
 
-Ufficio di revisione
-
-Il Controllo federale delle finanze è l’ufficio di revisione esterno e informa il consiglio di amministrazione e il Consiglio federale sul risultato delle sue verifiche.
-
-11
+12
 
 4
 
@@ -333,6 +339,11 @@ RS 172.220.1
 
 Legge
 
+Art. 12
+
+Ufficio di revisione
+
+Il Controllo federale delle finanze è l’ufficio di revisione esterno e informa il consiglio di amministrazione e il Consiglio federale sul risultato delle sue verifiche.
 Art. 13
 
 Personale
@@ -344,7 +355,7 @@ consiglio d’amministrazione disciplina il rapporto d’impiego mediante ordina
 particolare la retribuzione, le prestazioni accessorie, il tempo di lavoro, l’obbligo di
 fedeltà e la disdetta.
 
-3 L’articolo 6a della legge del 24 marzo 200012 sul personale federale è applicabile
+3 L’articolo 6a della legge del 24 marzo 200013 sul personale federale è applicabile
 per analogia.
 4 La previdenza professionale del personale è disciplinata dalla legislazione sulla
 
@@ -376,24 +387,10 @@ Finanziamento
 
 zioni di servizi. Inoltre, per ambito di vigilanza, riscuote ogni anno dagli assoggettati
 alla vigilanza una tassa di vigilanza per i costi non coperti dagli emolumenti.
-2 La tassa di vigilanza è calcolata in funzione dei seguenti criteri:
 
-a.
-
-12
 13
-14
-15
-
-per gli assoggettati alla vigilanza in virtù della legge dell’8 novembre 193413
-sulle banche, della legge del 24 marzo 199514 sulle borse e della legge del
-25 giugno 193015 sulle obbligazioni fondiarie sono determinanti la somma di
-bilancio e il volume dei valori trattati;
 
 RS 172.220.1
-RS 952.0
-RS 954.1
-RS 211.423.4
 
 5
 
@@ -401,20 +398,29 @@ RS 211.423.4
 
 Vigilanza dei mercati finanziari
 
+2 La tassa di vigilanza è calcolata in funzione dei seguenti criteri:
+
+a.
+
+per gli assoggettati alla vigilanza in virtù della legge dell’8 novembre 193414
+sulle banche, della legge del 24 marzo 199515 sulle borse e della legge del
+25 giugno 193016 sulle obbligazioni fondiarie sono determinanti la somma di
+bilancio e il volume dei valori trattati;
+
 b.
 
-per gli assoggettati alla vigilanza in virtù della legge del 23 giugno 200616
+per gli assoggettati alla vigilanza in virtù della legge del 23 giugno 200617
 sugli investimenti collettivi sono determinanti l’entità del patrimonio gestito,
 il reddito lordo e le dimensioni aziendali;
 
 c.
 
-per un’impresa di assicurazione ai sensi della legge del 17 dicembre 200417
+per un’impresa di assicurazione ai sensi della legge del 17 dicembre 200418
 sulla sorveglianza degli assicuratori è determinante la sua quota di partecipazione al volume complessivo di premi incassati da tutte le imprese di assicurazione; per gli intermediari d’assicurazioni ai sensi dell’articolo 43 capoverso 1 della legge del 17 dicembre 2004 sulla sorveglianza degli assicuratori sono determinanti il loro numero e loro dimensioni aziendali;
 
 d.
 
-per gli organismi di autodisciplina ai sensi della legge del 10 ottobre 199718
+per gli organismi di autodisciplina ai sensi della legge del 10 ottobre 199719
 sul riciclaggio di denaro sono determinanti il reddito lordo e il numero di
 membri; per gli intermediari finanziari direttamente sottoposti alla FINMA
 ai sensi dell’articolo 2 capoverso 3 della legge del 10 ottobre 1997 sul riciclaggio di denaro sono determinanti il reddito lordo e le dimensioni aziendali;
@@ -446,6 +452,27 @@ Art. 16
 Riserve
 
 Per svolgere la sua attività di vigilanza la FINMA costituisce entro un congruo termine riserve in volume pari al suo preventivo annuale.
+
+14
+15
+16
+17
+18
+19
+
+6
+
+RS 952.0
+RS 954.1
+RS 211.423.4
+RS 951.31
+RS 961.01
+RS 955.0
+
+956.1
+
+Legge
+
 Art. 17
 
 Tesoreria
@@ -459,21 +486,6 @@ condizioni di mercato.
 3 L’Amministrazione federale delle finanze e la FINMA convengono i dettagli di
 
 questa collaborazione.
-
-16
-17
-18
-
-6
-
-RS 951.31
-RS 961.01
-RS 955.0
-
-956.1
-
-Legge
-
 Art. 18
 
 Rendiconto
@@ -494,9 +506,9 @@ Responsabilità
 1 Fatto salvo il capoverso 2, la responsabilità della FINMA, dei suoi organi, del suo
 
 personale e delle persone da essa incaricate è disciplinata dalla legge del 14 marzo
-195819 sulla responsabilità. La responsabilità delle società di audit impiegate in base
+195820 sulla responsabilità. La responsabilità delle società di audit impiegate in base
 al diritto privato è retta dalle disposizioni del diritto della società anonima (art. 752–
-760 del Codice delle obbligazioni20).21
+760 del Codice delle obbligazioni21).22
 2 La FINMA e le persone da essa incaricate sono responsabili soltanto se:
 
 a.
@@ -516,6 +528,10 @@ Esenzione fiscale
 Comuni.
 2 È fatta salva la legislazione federale in materia di:
 
+20
+21
+22
+
 a.
 
 imposta sul valore aggiunto;
@@ -528,17 +544,6 @@ c.
 
 tasse di bollo.
 
-Sezione 3: Indipendenza e vigilanza
-Art. 21
-1 La FINMA esercita la sua attività di vigilanza in modo autonomo e indipendente.
-2 Essa discute almeno una volta all’anno con il Consiglio federale la strategia della
-
-sua attività di vigilanza nonché questioni attuali di politica della piazza finanziaria.
-
-19
-20
-21
-
 RS 170.32
 RS 220
 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
@@ -550,6 +555,12 @@ RS 171.10).
 
 Vigilanza dei mercati finanziari
 
+Sezione 3: Indipendenza e vigilanza
+Art. 21
+1 La FINMA esercita la sua attività di vigilanza in modo autonomo e indipendente.
+2 Essa discute almeno una volta all’anno con il Consiglio federale la strategia della
+
+sua attività di vigilanza nonché questioni attuali di politica della piazza finanziaria.
 3 Essa corrisponde con il Consiglio federale per il tramite del Dipartimento federale
 
 delle finanze.
@@ -597,6 +608,12 @@ finanziari, la FINMA tratta dati personali, compresi dati personali degni di par
 
 in forma elettronica al pubblico.
 
+8
+
+956.1
+
+Legge
+
 Capitolo 3: Strumenti di vigilanza
 Sezione 1: Verifica (audit)
 Art. 24
@@ -608,12 +625,6 @@ Principio
 personalmente, per il tramite di terzi incaricati oppure per il tramite di società di
 audit incaricate dagli assoggettati alla vigilanza.
 2 Gli assoggettati alla vigilanza assumono i costi della verifica.
-
-8
-
-956.1
-
-Legge
 
 Art. 25
 
@@ -633,7 +644,7 @@ Condizioni di abilitazione
 
 a.
 
-è sottoposta a vigilanza conformemente alla legge del 16 dicembre 200522
+è sottoposta a vigilanza conformemente alla legge del 16 dicembre 200523
 sui revisori;
 
 b.
@@ -671,6 +682,16 @@ supremo della persona sottoposta a vigilanza e alla FINMA.
 
 golarità, la società di audit impartisce alla persona sottoposta a vigilanza un congruo
 termine per il ripristino della situazione conforme. In caso di inosservanza del termine, ne informa la FINMA.
+23
+
+RS 221.302
+
+9
+
+956.1
+
+Vigilanza dei mercati finanziari
+
 3 In caso di gravi violazioni delle disposizioni legali in materia di vigilanza e di
 
 gravi irregolarità la società di audit ne informa senza indugio la FINMA.
@@ -682,17 +703,6 @@ Vigilanza sulle società di audit
 
 presente legge e l’attività di verifica delle società di audit presso gli assoggettati alla
 vigilanza ai sensi delle leggi sui mercati finanziari.
-
-22
-
-RS 221.302
-
-9
-
-956.1
-
-Vigilanza dei mercati finanziari
-
 2 La FINMA e l’Autorità federale di sorveglianza dei revisori si scambiano tutte le
 
 informazioni e i documenti di cui hanno bisogno per applicare la rispettiva legislazione. Esse coordinano le loro attività di sorveglianza per evitare doppioni.
@@ -737,9 +747,6 @@ Divieto di esercizio della professione
 
 FINMA può vietare al responsabile l’esercizio di un’attività dirigente presso una
 persona sottoposta a vigilanza.
-2 Il divieto di esercizio della professione può essere ordinato per una durata massima
-
-di cinque anni.
 
 10
 
@@ -747,6 +754,9 @@ di cinque anni.
 
 Legge
 
+2 Il divieto di esercizio della professione può essere ordinato per una durata massima
+
+di cinque anni.
 Art. 34
 
 Pubblicazione di una decisione in materia di vigilanza
@@ -774,7 +784,7 @@ disposizioni legali in materia di vigilanza.
 essere soltanto con un dispendio sproporzionato, la FINMA può effettuare una
 stima.
 4 Il diritto di confisca si prescrive in sette anni.
-5 La confisca penale ai sensi degli articoli 70–72 del Codice penale23 ha il primato
+5 La confisca penale ai sensi degli articoli 70–72 del Codice penale24 ha il primato
 
 sulla confisca di cui alla presente disposizione.
 6 I valori patrimoniali confiscati sono devoluti alla Confederazione, sempreché non
@@ -801,8 +811,7 @@ all’adempimento dei suoi compiti.
 
 lanza. Su ordine della FINMA la persona sottoposta a vigilanza versa un anticipo dei
 costi.
-
-23
+24
 
 RS 311.0
 
@@ -909,7 +918,7 @@ autorità penali e sia esclusa l’assistenza giudiziaria in materia penale. Ess
 d’intesa con l’Ufficio federale di giustizia.
 4 Se le informazioni che la FINMA deve trasmettere concernono singoli clienti è
 
-applicabile la legge federale del 20 dicembre 196824 sulla procedura amministrativa.
+applicabile la legge federale del 20 dicembre 196825 sulla procedura amministrativa.
 Art. 43
 
 Verifiche transfrontaliere
@@ -924,7 +933,7 @@ base consolidata essa è responsabile nel quadro del controllo nel Paese d’ori
 effettuare verifiche dirette presso stabili organizzazioni svizzere di istituti esteri, a
 condizione che tali autorità:
 
-24
+25
 
 a.
 
@@ -1088,7 +1097,7 @@ Art. 49
 Infrazioni commesse nell’azienda
 
 Si può prescindere dalla determinazione delle persone punibili e condannare in loro
-vece l’azienda al pagamento della multa (art. 7 della LF del 22 mar. 197425 sul
+vece l’azienda al pagamento della multa (art. 7 della LF del 22 mar. 197426 sul
 diritto penale amministrativo), se:
 a.
 
@@ -1104,7 +1113,7 @@ Art. 50
 
 Competenza
 
-1 La legge federale del 22 marzo 197426 sul diritto penale amministrativo è applica-
+1 La legge federale del 22 marzo 197427 sul diritto penale amministrativo è applica-
 
 bile alle infrazioni alle disposizioni penali della presente legge o delle leggi sui mercati finanziari, sempreché la presente legge o le leggi sui mercati finanziari non
 prevedano altrimenti. Il Dipartimento federale delle finanze è l’autorità di perseguimento e di giudizio.
@@ -1135,8 +1144,8 @@ riunione non ritardi in misura insostenibile la procedura in corso.
 della Confederazione o le autorità cantonali sono decise dalla Corte dei reclami
 penali del Tribunale penale federale.
 
-25
 26
+27
 
 16
 
@@ -1160,7 +1169,7 @@ Art. 53
 Procedura amministrativa
 
 La procedura è disciplinata dalle disposizioni della legge federale del 20 dicembre
-196827 sulla procedura amministrativa.
+196828 sulla procedura amministrativa.
 Art. 54
 
 Tutela giurisdizionale
@@ -1192,7 +1201,7 @@ Sezione 2: Modifica del diritto vigente
 Art. 57
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-27
+28
 
 RS 172.021
 
@@ -1270,13 +1279,13 @@ Art. 61
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:28
+Data dell’entrata in vigore:29
 Art. 4, 7, 8, 9 cpv. 1 lett. a–e e g–j, nonché cpv. 2–5, art. 10–14, 17–20, 21 cpv. 3 e 4, 53–55,
 58 cpv. 2 secondo per., 59 cpv. 2–4, all. n. 4 (L sul Tribunale amministrativo federale), tit.
 prima dell’art. 31 e 33 lett. b: 1° febbraio 2008
 Tutte le altre disposizioni: 1° gennaio 2009
 
-28
+29
 
 RU 2008 5205
 
@@ -1291,509 +1300,10 @@ Allegato
 
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
+…30
 
-1. Legge del 17 dicembre 200429 sulla trasparenza
-Art. 2 cpv. 2
-…
-
-2. Legge federale del 20 dicembre 196830 sulla procedura
-amministrativa
-Art. 14 cpv. 1 lett. e, nonché 2
-…
-
-3. Legge del 17 giugno 200531 sul Tribunale federale
-Art. 83 lett. u e v
-…
-
-4. Legge del 17 giugno 200532 sul Tribunale amministrativo federale
-Titolo prima dell’art. 31
-
-…
-Art. 33 lett. b
-…
-
-29
 30
-31
-32
 
 20
 
-RS 152.3. La modifica qui appresso é inserita nella L menzionata.
-RS 172.021. La modifica qui appresso é inserita nella LF menzionata.
-RS 173.110. La modifica qui appresso é inserita nella L menzionata.
-RS 173.32. Le modifiche qui appresso sono inserite nella L menzionata.
-
-956.1
-
-Legge
-
-Titoli prima degli art. 35 e 36a
-
-…
-Art. 36a
-…
-
-5. Legge del 4 ottobre 200233 sul Tribunale penale federale
-Art. 26 lett. b
-…
-
-6. Legge del 25 giugno 193034 sulle obbligazioni fondiarie
-Sostituzione di espressioni
-In tutta la legge le espressioni «Commissione federale delle banche» e «Segreteria
-della Commissione delle banche» sono sostituite con «FINMA».
-Art. 5 n. 3
-…
-Art. 32 cpv. 2
-…
-Art. 38a
-…
-Art. 38b
-…
-Art. 39
-…
-Art. 40
-…
-33
-34
-
-RS 173.71. La modifica qui appresso é inserita nella L menzionata.
-RS 211.423.4. Le modifiche qui appresso sono inserite nella L menzionata.
-
-21
-
-956.1
-
-Vigilanza dei mercati finanziari
-
-Art. 41, titolo marginale
-…
-Art. 42, 43 e 47
-Abrogati
-
-7. Legge del 2 aprile 190835 sul contratto d’assicurazione
-Art. 91 cpv. 3
-…
-Art. 92, titolo marginale e cpv. 2
-…
-
-8. Legge del 6 ottobre 199536 sui cartelli
-Art. 10 cpv. 3
-…
-
-9. Legge del 28 giugno 196737 sul Controllo delle finanze
-Art. 8 cpv. 2
-…
-
-10. Legge federale del 19 dicembre 195838 sulla circolazione stradale
-Art. 76a cpv. 2
-…
-Art. 79e cpv. 2
-…
-35
-36
-37
-38
-
-22
-
-RS 221.229.1. Le modifiche qui appresso sono inserite nella L menzionata.
-RS 251. La modifica qui appresso é inserita nella L menzionata.
-RS 614.0. La modifica qui appresso é inserita nella L menzionata.
-RS 741.01. Le modifiche qui appresso sono inserite nella LF menzionata.
-
-Legge
-
-956.1
-
-11. Legge del 25 giugno 197639 sul contributo alla prevenzione
-degli infortuni
-Art. 10 cpv. 1 e 3
-…
-
-12. Legge federale del 18 marzo 199440 sull’assicurazione malattie
-Art. 21 cpv. 2
-…
-Art. 99 cpv. 2, terzo periodo
-…
-
-13. Legge del 3 ottobre 200341 sulla Banca nazionale
-Art. 14 cpv. 2
-…
-
-14. Legge del 23 giugno 200642 sugli investimenti collettivi
-Sostituzione di espressioni
-In tutta la legge il termine «revisione» è sostituito con «verifica», l’espressione
-«ufficio di revisione» con «società di audit», l’espressione «ufficio di revisione
-riconosciuto» con «società di audit abilitata», l’espressione «rapporto di revisione»
-con «rapporto di verifica» e l’espressione «autorità di vigilanza» con «FINMA».
-Occorre per altro provvedere alle modifiche grammaticali connesse alla sostituzione di tali espressioni.
-Art. 2 cpv. 3 lett. c
-…
-
-39
-40
-41
-42
-
-RS 741.81. La modifica qui appresso é inserita nella L menzionata.
-RS 832.10. Le modifiche qui appresso sono inserite nella LF menzionata.
-RS 951.11. La modifica qui appresso é inserita nella L menzionata.
-RS 951.31. Le modifiche qui appresso sono inserite nella L menzionata.
-
-23
-
-956.1
-Art. 14 cpv. 1bis
-…
-Art. 47
-…
-Art. 50 cpv. 3
-…
-Art. 51 cpv. 6
-…
-Art. 126 cpv. 2
-Abrogato
-Art. 127
-…
-Art. 128
-…
-Art. 130
-…
-Art. 131
-Abrogato
-Art. 132
-…
-Art. 133
-…
-Art. 134
-…
-
-24
-
-Vigilanza dei mercati finanziari
-
-Legge
-
-956.1
-
-Art. 137
-Abrogato
-Art. 139
-…
-Art. 141 e 142
-Abrogati
-Art. 143
-…
-Art. 145 cpv. 2
-…
-Art. 148 cpv. 1 lett. a, c, g n. 4 ed i: abrogati
-Art. 148 cpv. 3
-…
-Art. 149 cpv. 1 lett. e n. 3, nonché cpv. 3 e 4
-…
-4 Abrogato
-
-Art. 150
-…
-Art. 151
-Abrogato
-Art. 152
-…
-
-25
-
-956.1
-
-Vigilanza dei mercati finanziari
-
-15. Legge dell’8 novembre 193443 sulle banche
-Sostituzione di espressioni
-In tutta la legge le espressioni «Commissione federale delle banche» e «Commissione delle banche» sono sostituite con «FINMA», l’espressione «revisione» con
-«verifica», l’espressione «ufficio di revisione» con «società di audit» e l’espressione
-«rapporto di revisione» con «rapporto di verifica». Occorre per altro provvedere
-alle modifiche grammaticali connesse alla sostituzione di tali espressioni.
-Art. 1 cpv. 4
-…
-Art. 2 cpv. 1 e 3
-…
-Art. 3d cpv. 2
-…
-Art. 3h
-Abrogato
-Art. 3bis cpv. 1, frase introduttiva
-…
-Art. 5
-Abrogato
-Capo sesto (art. 11–14)
-Abrogato
-Art. 18
-…
-Art. 19–22
-Abrogati
-
-43
-
-26
-
-RS 952.0. Le modifiche qui appresso sono inserite nella L menzionata.
-
-Legge
-
-956.1
-
-Titolo prima dell’art. 23
-
-…
-Art. 23
-…
-Art. 23bis cpv. 1 e 2
-Abrogati
-Art. 23ter
-…
-Art. 23quater
-Abrogato
-Art. 23quinquies
-…
-Art. 23sexies
-Abrogato
-Art. 23septies
-…
-Art. 23octies
-Abrogato
-Art. 24 cpv. 1
-Abrogato
-Art. 26 cpv. 1, frase introduttiva e lett. b
-…
-Art. 38
-…
-
-27
-
-956.1
-
-Vigilanza dei mercati finanziari
-
-Art. 39 cpv. 2
-Abrogato
-Art. 46
-…
-Art. 47
-…
-Art. 48
-Abrogato
-Art. 49
-…
-Art. 50–51bis
-Abrogati
-
-16. Legge del 24 marzo 199544 sulle borse
-Sostituzione di espressioni
-In tutta la legge le espressioni «autorità di vigilanza» e «Commissione delle banche» sono sostituite con «FINMA» e le espressioni «revisore» e «ufficio di revisione» con «società di audit». Occorre per altro provvedere alle modifiche grammaticali connesse alla sostituzione di tali espressioni.
-Art. 3 cpv. 1
-…
-Art. 11a
-…
-Art. 17
-…
-
-44
-
-28
-
-RS 954.1. Le modifiche qui appresso sono inserite nella L menzionata.
-
-Legge
-
-956.1
-
-Art. 18 e 19
-Abrogati
-Art. 23 cpv. 3 e 4
-…
-Art. 28 lett. g
-…
-Art. 32 cpv. 2, frase introduttiva, e 7
-…
-Art. 33a
-…
-Art. 33b
-…
-Art. 33c
-…
-Art. 33d
-…
-Titolo prima dell’art. 34
-
-…
-Art. 34
-Abrogato
-Art. 35
-…
-Art. 35a
-…
-
-29
-
-956.1
-
-Vigilanza dei mercati finanziari
-
-Art. 36
-…
-Art. 36a
-...
-Art. 38a
-…
-Art. 39 e 40
-Abrogati
-Art. 41 cpv. 1, frase introduttiva, e cpv. 3 e 4
-1 Frase introduttiva: concerne soltanto il testo francese
-
-…
-Art. 42
-…
-Art. 42a
-…
-Art. 43
-…
-Art. 44
-Abrogato
-
-17. Legge del 10 ottobre 199745 sul riciclaggio di denaro
-Art. 3 cpv. 5
-…
-Art. 12
-…
-45
-
-30
-
-RS 955.0. Le modifiche qui appresso sono inserite nella L menzionata.
-
-Legge
-
-956.1
-
-Art. 13
-Abrogato
-Art. 14 cpv. 1
-…
-Art. 15
-Abrogato
-Titolo prima dell’art. 16
-
-…
-Art. 16
-…
-Titolo prima dell’art. 17
-
-…
-Art. 17
-…
-Titolo prima dell’art. 18
-
-…
-Art. 18, rubrica, cpv. 1 frase introduttiva, nonché 2 e 3
-…
-Art. 18a
-…
-Art. 19
-Abrogato
-Art. 19a
-…
-
-31
-
-956.1
-Art. 19b
-…
-Art. 20
-…
-Art. 21 e 22
-Abrogati
-Art. 24 cpv. 2
-…
-Art. 26 cpv. 2
-…
-Art. 27
-…
-Art. 28
-…
-Art. 29 cpv. 1 e 3
-…
-Art. 30 e 31
-Abrogati
-Art. 34 cpv. 2
-…
-Art. 35 cpv. 2
-…
-Art. 36
-Abrogato
-
-32
-
-Vigilanza dei mercati finanziari
-
-Legge
-
-956.1
-
-Art. 37
-…
-Art. 38–40
-Abrogati
-Art. 41
-…
-
-18. Legge del 17 dicembre 200446 sulla sorveglianza degli assicuratori
-Sostituzione di espressioni
-In tutta la legge l’espressione «autorità di sorveglianza» è sostituita con «FINMA» e
-le espressioni «ufficio di revisione» e «ufficio di revisione esterno» con «società di
-audit». Occorre per altro provvedere alle modifiche grammaticali connesse alla
-sostituzione di tali espressioni.
-Art. 2 cpv. 3
-…
-Art. 6 cpv. 2
-…
-Art. 22 cpv. 2 e 3
-…
-Titolo prima dell’art. 27
-
-…
-Art. 27 cpv. 1, secondo periodo
-…
-Art. 28
-…
-
-46
-
-RS 961.01. Le modifiche qui appresso sono inserite nella L menzionata.
-
-33
-
-956.1
-Art. 29 cpv. 2 e 4
-Abrogati
-Art. 47
-…
-Art. 48 e 50
-Abrogati
-Art. 61
-…
-Art. 73 cpv. 2
-…
-Art. 80
-…
-Art. 81–83
-Abrogati
-Art. 86
-…
-Art. 87
-…
-Art. 88 cpv. 1
-…
-
-34
-
-Vigilanza dei mercati finanziari
+Le mod. possono essere consultate alla RU 2008 5207.

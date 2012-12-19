@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/736"
 title: "Loi du 22 juin 2007 sur l'Autorité fédérale de surveillance des marchés financiers (Loi sur la surveillance des marchés financiers, LFINMA)"
 short: "LFINMA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20090101-fr-pdf-a.pdf"
+version: "2012-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20121220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20121220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des marchés financiers
 956.1
 
 (Loi sur la surveillance des marchés financiers, LFINMA)
-du 22 juin 2007 (Etat le 1er janvier 2009)
+du 22 juin 2007 (Etat le 20 décembre 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95 et 98 de la Constitution1,
@@ -96,8 +96,14 @@ Surveillance des marchés financiers
 
 Relation avec les lois sur les marchés financiers
 
-La présente loi est applicable pour autant que les lois sur les marchés financiers n’en
-disposent pas autrement.
+1 La présente loi est applicable pour autant que les lois sur les marchés financiers
+
+n’en disposent pas autrement.
+2 Les réglementations internationales convenues dans le cadre de l’imposition inter-
+
+nationale à la source ainsi que les conventions intergouvernementales y afférentes
+priment la présente loi et les lois sur les marchés financiers, notamment en ce qui
+concerne les audits hors du pays d’origine et l’accès au marché.10
 Art. 3
 
 Assujettis
@@ -129,9 +135,9 @@ public doté d’une personnalité juridique propre; son siège est à Berne.
 porte le nom d’Autorité fédérale de surveillance des marchés financiers
 («FINMA»).
 
-3 La FINMA règle elle-même son organisation selon les principes d’une gouver-
+3 La FINMA règle elle-même son organisation selon les principes d’une gouvernan-
 
-nance d’entreprise de qualité et d’une gestion économique des affaires. Elle tient sa
+ce d’entreprise de qualité et d’une gestion économique des affaires. Elle tient sa
 propre comptabilité.
 Art. 5
 
@@ -150,13 +156,22 @@ Tâches
 ciers et à la présente loi.
 2 Elle assume les tâches internationales liées à son activité de surveillance.
 
+10
+
+2
+
+Introduit par l’art. 46 de la LF du 15 juin 2012 sur l’imposition internationale à la source,
+en vigueur depuis le 20 déc. 2012 (RO 2013 27; FF 2012 4555).
+
+956.1
+
+Loi
+
 Art. 7
 
 Principes de réglementation
 
 1 La FINMA adopte:
-
-2
 
 a.
 
@@ -167,10 +182,6 @@ b.
 
 des circulaires: afin de préciser les modalités d’application de la législation
 sur les marchés financiers.
-
-956.1
-
-Loi
 
 2 La FINMA n’adopte des ordonnances et des circulaires que dans la mesure où les
 
@@ -244,6 +255,11 @@ c.
 
 édicter les ordonnances relevant de la compétence de la FINMA et arrêter
 des circulaires;
+3
+
+956.1
+
+Surveillance des marchés financiers
 
 d.
 
@@ -261,11 +277,6 @@ g.
 
 nommer le directeur de la FINMA sous réserve de l’approbation du Conseil
 fédéral;
-3
-
-956.1
-
-Surveillance des marchés financiers
 
 h.
 
@@ -288,7 +299,7 @@ fois.
 
 représentation appropriée des deux sexes. Le Conseil fédéral désigne le président et
 le vice-président. Il fixe le montant de leurs indemnités. L’art. 6a de la loi du
-24 mars 2000 sur le personnel de la Confédération10 est applicable par analogie.
+24 mars 2000 sur le personnel de la Confédération11 est applicable par analogie.
 4 Le président ne peut exercer aucune autre activité économique ni remplir de fonc-
 
 tion pour le compte de la Confédération ou d’un canton, sauf si elle est utile à
@@ -326,16 +337,8 @@ Représentation des domaines
 1 La FINMA est structurée en domaines. Le règlement d’organisation fixe les moda-
 
 lités.
-2 Le Conseil fédéral et le conseil d’administration veillent à ce que les différents
 
-domaines soient représentés de manière appropriée au sein du conseil d’administration et de la direction.
-Art. 12
-
-Organe de révision
-
-Le Contrôle fédéral des finances est l’organe de révision externe; il informe le
-conseil d’administration et le Conseil fédéral sur les résultats de sa révision.
-10
+11
 
 4
 
@@ -345,6 +348,15 @@ RS 172.220.1
 
 Loi
 
+2 Le Conseil fédéral et le conseil d’administration veillent à ce que les différents
+domaines soient représentés de manière appropriée au sein du conseil d’administration et de la direction.
+
+Art. 12
+
+Organe de révision
+
+Le Contrôle fédéral des finances est l’organe de révision externe; il informe le
+conseil d’administration et le Conseil fédéral sur les résultats de sa révision.
 Art. 13
 
 Personnel
@@ -353,7 +365,7 @@ Personnel
 2 Le conseil d’administration règle les rapports de travail dans une ordonnance.
 Celle-ci contient notamment les dispositions relatives à la rémunération, aux prestations annexes, au temps de travail, au devoir de loyauté et à la résiliation du contrat.
 Elle est soumise à l’approbation du Conseil fédéral.
-3 L’art. 6a de la loi du 24 mars 2000 sur le personnel de la Confédération11 est
+3 L’art. 6a de la loi du 24 mars 2000 sur le personnel de la Confédération12 est
 
 applicable par analogie.
 4 La prévoyance professionnelle du personnel est régie par la législation sur la caisse
@@ -392,23 +404,9 @@ Financement
 les prestations qu’elle fournit. Elle perçoit en outre des assujettis une taxe annuelle
 de surveillance par domaine de surveillance pour financer les coûts non couverts par
 les émoluments.
-2 La taxe de surveillance est fixée selon les critères suivants:
-
-a.
-
-11
 12
-13
-14
-
-le total du bilan et le volume des transactions sur valeurs mobilières,
-s’agissant des assujettis visés par la loi du 8 novembre 1934 sur les banques12, la loi du 24 mars 1995 sur les bourses13 et la loi du 25 juin 1930 sur
-l’émission de lettres de gage14;
 
 RS 172.220.1
-RS 952.0
-RS 954.1
-RS 211.423.4
 
 5
 
@@ -416,15 +414,23 @@ RS 211.423.4
 
 Surveillance des marchés financiers
 
+2 La taxe de surveillance est fixée selon les critères suivants:
+
+a.
+
+le total du bilan et le volume des transactions sur valeurs mobilières,
+s’agissant des assujettis visés par la loi du 8 novembre 1934 sur les banques13, la loi du 24 mars 1995 sur les bourses14 et la loi du 25 juin 1930 sur
+l’émission de lettres de gage15;
+
 b.
 
 le montant du patrimoine géré, le produit brut et la taille de l’entreprise,
 s’agissant des assujettis visés par la loi du 23 juin 2006 sur les placements
-collectifs15;
+collectifs16;
 
 c.
 
-la quote-part des recettes totales des primes de toutes les entreprises d’assurance, s’agissant des entreprises d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances16; le nombre de courtiers et la
+la quote-part des recettes totales des primes de toutes les entreprises d’assurance, s’agissant des entreprises d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances17; le nombre de courtiers et la
 taille de l’entreprise, s’agissant des courtiers en assurance au sens de
 l’art. 43, al. 1, de la loi précitée;
 
@@ -432,7 +438,7 @@ d.
 
 le revenu brut et le nombre de membres affiliés, s’agissant des organismes
 d’autorégulation au sens de la loi du 10 octobre 1997 sur le blanchiment
-d’argent17; le produit brut et la taille de l’entreprise, s’agissant des intermédiaires financiers qui sont directement soumis à la FINMA, en vertu de
+d’argent18; le produit brut et la taille de l’entreprise, s’agissant des intermédiaires financiers qui sont directement soumis à la FINMA, en vertu de
 l’art. 2, al. 3, de la loi précitée;
 
 e.
@@ -469,6 +475,27 @@ Trésorerie
 1 L’Administration fédérale des finances gère les liquidités de la FINMA par le biais
 
 de la Trésorerie centrale.
+
+13
+14
+15
+16
+17
+18
+
+6
+
+RS 952.0
+RS 954.1
+RS 211.423.4
+RS 951.31
+RS 961.01
+RS 955.0
+
+956.1
+
+Loi
+
 2 Elle accorde des prêts à la FINMA aux taux du marché pour assurer sa solvabilité.
 3 L’Administration fédérale des finances et la FINMA conviennent des modalités de
 cette collaboration.
@@ -480,21 +507,8 @@ Etablissement des comptes
 1 Les comptes de la FINMA présentent un état complet de la fortune, des finances et
 
 des revenus.
-15
-16
-17
-
-6
-
-RS 951.31
-RS 961.01
-RS 955.0
-
-956.1
-
-Loi
-
 2 Les comptes sont établis selon les principes de l’importance, de la clarté, de la
+
 continuité et de la présentation du produit brut et se fondent sur des normes généralement reconnues.
 3 Les règles applicables au bilan et à l’évaluation qui découlent des principes régissant l’établissement des comptes doivent être publiées.
 
@@ -504,9 +518,9 @@ Responsabilité
 
 1 La responsabilité de la FINMA, de ses organes, de son personnel et des personnes
 
-mandatées par elle est régie par la loi du 14 mars 1958 sur la responsabilité18, sous
+mandatées par elle est régie par la loi du 14 mars 1958 sur la responsabilité19, sous
 réserve de l’al. 2. La responsabilité des sociétés d’audit désignées en vertu du droit
-privé est régie par le droit des sociétés anonymes (art. 752 à 760 du code des obligations19).
+privé est régie par le droit des sociétés anonymes (art. 752 à 760 du code des obligations20).
 2 La FINMA et les personnes qu’elle a mandatées sont responsables uniquement aux
 
 conditions suivantes:
@@ -543,17 +557,9 @@ Indépendance et surveillance
 
 Art. 21
 1 La FINMA exerce son activité de manière autonome et indépendante.
-2 Elle examine au moins une fois par an avec le Conseil fédéral sa stratégie en
 
-matière de surveillance et les questions d’actualité relevant de la politique applicable
-à la place financière.
-3 Les relations entre la FINMA et le Conseil fédéral ont lieu par l’entremise du
-
-Département fédéral des finances.
-4 L’Assemblée fédérale exerce la haute surveillance.
-
-18
 19
+20
 
 RS 170.32
 RS 220
@@ -563,6 +569,15 @@ RS 220
 956.1
 
 Surveillance des marchés financiers
+
+2 Elle examine au moins une fois par an avec le Conseil fédéral sa stratégie en
+
+matière de surveillance et les questions d’actualité relevant de la politique applicable
+à la place financière.
+3 Les relations entre la FINMA et le Conseil fédéral ont lieu par l’entremise du
+
+Département fédéral des finances.
+4 L’Assemblée fédérale exerce la haute surveillance.
 
 Section 4
 
@@ -625,6 +640,12 @@ Principe
 
 même, par les tiers qu’elle a mandatés ou par la société d’audit désignée par
 l’assujetti.
+8
+
+956.1
+
+Loi
+
 2 L’assujetti supporte les frais de l’audit.
 
 Art. 25
@@ -637,12 +658,6 @@ des lois sur les marchés financiers tous les renseignements et documents néces
 à l’accomplissement de ses tâches.
 2 Le choix de la société d’audit requiert l’approbation de la FINMA.
 
-8
-
-956.1
-
-Loi
-
 Art. 26
 
 Conditions d’agrément
@@ -652,7 +667,7 @@ Conditions d’agrément
 a.
 
 elle est soumise à la surveillance prévue par la loi du 16 décembre 2005 sur
-la surveillance de la révision20;
+la surveillance de la révision21;
 
 b.
 
@@ -702,13 +717,8 @@ Surveillance des sociétés d’audit
 1 La FINMA vérifie que les conditions d’agrément prévues par la présente loi sont
 
 respectées et supervise les contrôles effectués par les sociétés d’audit dans les établissements des assujettis au sens des lois sur les marchés financiers.
-2 La FINMA et l’autorité fédérale de surveillance en matière de révision se commu-
 
-niquent mutuellement tous les renseignements et documents nécessaires à la mise en
-œuvre de la législation applicable. Elles coordonnent leurs activités de surveillance
-afin d’éviter un double contrôle.
-
-20
+21
 
 RS 221.302
 
@@ -717,6 +727,12 @@ RS 221.302
 956.1
 
 Surveillance des marchés financiers
+
+2 La FINMA et l’autorité fédérale de surveillance en matière de révision se commu-
+
+niquent mutuellement tous les renseignements et documents nécessaires à la mise en
+œuvre de la législation applicable. Elles coordonnent leurs activités de surveillance
+afin d’éviter un double contrôle.
 
 Section 2
 
@@ -774,6 +790,12 @@ décision finale, y compris les données personnelles des assujettis concernés,
 forme électronique ou écrite, à compter de son entrée en force.
 2 La publication doit être ordonnée dans la décision elle-même.
 
+10
+
+956.1
+
+Loi
+
 Art. 35
 
 Confiscation
@@ -781,13 +803,6 @@ Confiscation
 1 La FINMA peut confisquer le gain acquis par un assujetti ou une personne qui
 
 exerce une fonction dirigeante en violant gravement le droit de la surveillance.
-
-10
-
-956.1
-
-Loi
-
 2 Cette réglementation est applicable par analogie si un assujetti ou une personne
 
 exerçant une fonction dirigeante a évité une perte en violant gravement le droit de la
@@ -797,7 +812,7 @@ surveillance.
 miné ou si la détermination de cette somme requiert des moyens disproportionnés, la
 FINMA peut procéder à une estimation.
 4 Le droit d’ordonner la confiscation se prescrit par sept ans.
-5 La confiscation au sens des art. 70 à 72 du code pénal21 prime la confiscation au
+5 La confiscation au sens des art. 70 à 72 du code pénal22 prime la confiscation au
 
 sens de la présente disposition.
 6 Les
@@ -838,8 +853,7 @@ applicables.
 3 Ces conséquences sont applicables par analogie lorsqu’un assujetti exerce son
 
 activité sans autorisation, sans reconnaissance, sans agrément ou sans enregistrement.
-
-21
+22
 
 RS 311.0
 
@@ -942,7 +956,7 @@ transmises à des autorités pénales et que l’entraide judiciaire en matière
 exclue. Elle statue en accord avec l’Office fédéral de la justice.
 4 Lorsque les informations transmises par la FINMA concernent un client, la loi
 
-fédérale du 20 décembre 1968 sur la procédure administrative22 est applicable.
+fédérale du 20 décembre 1968 sur la procédure administrative23 est applicable.
 Art. 43
 
 Audits hors du pays d’origine
@@ -969,9 +983,10 @@ l’art. 42, al. 2 et 3.
 
 étrangers peuvent être obtenues par des audits directs hors du pays d’origine. Il
 s’agit en particulier d’informations permettant d’établir à l’échelle du groupe:
+a.
+23
 
-22
-
+si un établissement est organisé de manière appropriée;
 RS 172.021
 
 13
@@ -979,10 +994,6 @@ RS 172.021
 956.1
 
 Surveillance des marchés financiers
-
-a.
-
-si un établissement est organisé de manière appropriée;
 
 b.
 
@@ -1034,7 +1045,7 @@ Art. 44
 Exercice de l’activité sans autorisation, reconnaissance,
 agrément ou enregistrement
 
-1 Est puni d’une peine privative de liberté de trois ans au plus on d’une peine pécu-
+1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
 niaire quiconque, intentionnellement, exerce sans avoir obtenu d’autorisation, de
 reconnaissance, d’agrément ou d’enregistrement une activité soumise à l’obligation
@@ -1052,13 +1063,14 @@ Fausses informations
 
 niaire quiconque, intentionnellement, donne de fausses informations à la FINMA, à
 une société d’audit, à un organisme d’autorégulation ou à une personne mandatée.
+2 Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
+
 14
 
 956.1
 
 Loi
 
-2 Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
 3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force, la
 
 peine pécuniaire est de 45 jours-amende au moins.
@@ -1118,6 +1130,16 @@ Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement,
 se conforme pas à une décision entrée en force que la FINMA lui a signifiée sous la
 menace de la peine prévue par le présent article ou à une décision des instances de
 recours.
+Art. 49
+
+Infractions commises dans une entreprise
+
+Il est loisible de renoncer à poursuivre les personnes punissables et de condamner à
+leur place l’entreprise au paiement de l’amende (art. 7 de la LF du 22 mars 1974 sur
+le droit pénal administratif24) aux conditions suivantes:
+24
+
+RS 313.0
 
 15
 
@@ -1125,13 +1147,6 @@ recours.
 
 Surveillance des marchés financiers
 
-Art. 49
-
-Infractions commises dans une entreprise
-
-Il est loisible de renoncer à poursuivre les personnes punissables et de condamner à
-leur place l’entreprise au paiement de l’amende (art. 7 de la LF du 22 mars 1974 sur
-le droit pénal administratif23) aux conditions suivantes:
 a.
 
 l’enquête rendrait nécessaire à l’égard des personnes punissables selon
@@ -1148,7 +1163,7 @@ Art. 50
 
 Compétence
 
-1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif24 est applicable aux
+1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif25 est applicable aux
 
 infractions à la présente loi ou aux lois sur les marchés financiers à moins que la
 présente loi ou les lois sur les marchés financiers n’en disposent autrement. Le
@@ -1180,24 +1195,21 @@ que la jonction ne retarde pas indûment la procédure pendante.
 
 Département fédéral des finances et le Ministère public de la Confédération ou les
 autorités cantonales.
-
-23
-24
-
-16
-
-RS 313.0
-RS 313.0
-
-956.1
-
-Loi
-
 Art. 52
 
 Prescription
 
 La poursuite des contraventions à la présente loi et aux lois sur les marchés financiers se prescrit par sept ans.
+
+25
+
+16
+
+RS 313.0
+
+956.1
+
+Loi
 
 Chapitre 5
 
@@ -1208,7 +1220,7 @@ Art. 53
 Procédure administrative
 
 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
-administrative25.
+administrative26.
 Art. 54
 
 Voies de droit
@@ -1247,16 +1259,6 @@ Modification du droit en vigueur
 Art. 57
 La modification du droit en vigueur est réglée en annexe.
 
-25
-
-RS 172.021
-
-17
-
-956.1
-
-Surveillance des marchés financiers
-
 Section 3
 
 Dispositions transitoires
@@ -1269,6 +1271,16 @@ Transfert des droits et obligations
 
 juridique propre. A cette date, la Commission fédérale des banques, l’Office fédéral
 des assurances privées et l’Autorité de contrôle en matière de lutte contre le blanchiment d’argent sont remplacés par la FINMA.
+26
+
+RS 172.021
+
+17
+
+956.1
+
+Surveillance des marchés financiers
+
 2 Le Conseil fédéral définit les droits, les obligations et les valeurs qui sont confiés à
 
 la FINMA, fixe la date de l’entrée en vigueur des effets juridiques et approuve le
@@ -1320,12 +1332,6 @@ Caisse fédérale de pensions a commencé avant l’entrée en vigueur de la pr�
 d’invalidité dont la cause a entraîné une incapacité de travail subséquente ayant
 débuté avant l’entrée en vigueur de la présente loi, mais dont le versement n’a commencé qu’après cette entrée en vigueur.
 
-18
-
-956.1
-
-Loi
-
 Section 4
 
 Référendum et entrée en vigueur
@@ -1334,13 +1340,19 @@ Art. 61
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur26:
+18
+
+956.1
+
+Loi
+
+Date de l’entrée en vigueur27:
 Art. 4, 7, 8, 9, al. 1, let. a à e et g à j, et 2 à 5, art. 10 à 14, 17 à 20, 21, al. 3 et 4, 53 à 55, 58,
 al. 2, 2e phrase et 59, al. 2 à 4; annexe ch. 4 (loi sur le Tribunal administratif fédéral): titre
 précédant l’art. 31 et art. 33, let. b: 1er février 2008;
 Les autres dispositions: 1er janvier 2009
 
-26
+27
 
 RO 2008 5205
 
@@ -1354,522 +1366,10 @@ Annexe
 (art. 57)
 
 Modification du droit en vigueur
-Les lois mentionnées ci-après sont modifiées comme suit:
+…28
 
-1. Loi du 17 décembre 2004 sur la transparence27
-Art. 2, al. 2
-…
-
-2. Loi fédérale du 20 décembre 1968 sur la procédure administrative28
-Art. 14, al. 1, let. e, et 2
-…
-
-3. Loi du 17 juin 2005 sur le Tribunal fédéral29
-Art. 83, let. u et v
-…
-
-4. Loi du 17 juin 2005 sur le Tribunal administratif fédéral30
-Titre précédant l’art. 31
-…
-Art. 33, let. b
-…
-Titre précédant les art. 35 et 36a
-…
-
-27
 28
-29
-30
 
 20
 
-RS 152.3. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 172.021. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 173.32. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-956.1
-
-Loi
-
-Titre précédant l’art. 36a
-…
-Art. 36a
-…
-
-5. Loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral31
-Art. 26, let. b
-…
-
-6. Loi du 25 juin 1930 sur l’émission de lettres de gage32
-Remplacement de termes
-Dans toute la loi, les termes «Commission fédérale des banques», «Commission des
-banques» et «secrétariat de la Commission des banques» sont remplacés par
-«FINMA». Les adaptations grammaticales découlant de ce changement terminologique doivent être effectuées.
-Art. 5, ch. 3
-…
-Art. 32, al. 2
-…
-Art. 38a
-…
-Art. 38b
-…
-Art. 39
-…
-
-31
-32
-
-RS 173.71. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 211.423.4. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-21
-
-956.1
-
-Surveillance des marchés financiers
-
-Art. 40
-…
-Art. 41 titre marginal
-…
-Art. 42, 43 et 47
-Abrogés
-
-7. Loi fédérale du 2 avril 1908 sur le contrat d’assurance33
-Art. 91, al. 3
-…
-Art. 92, titre marginal et al. 2
-…
-
-8. Loi du 6 octobre 1995 sur les cartels34
-Art. 10, al. 3
-…
-
-9. Loi du 28 juin 1967 sur le Contrôle des finances35
-Art. 8, al. 2
-…
-
-33
-34
-35
-
-22
-
-RS 221.229.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 251. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 614.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-956.1
-
-Loi
-
-10. Loi fédérale du 19 décembre 1958 sur la circulation routière36
-Art. 76a, al. 2
-…
-Art. 79e, al. 2
-…
-
-11. Loi du 25 juin 1976 sur une contribution à la prévention
-des accidents37
-Art. 10, al. 1 et 3
-…
-
-12. Loi fédérale du 18 mars 1994 sur l’assurance-maladie38
-Art. 21, al. 2
-…
-Art. 99, al. 2, 3e phrase
-…
-
-13. Loi du 3 octobre 2003 sur la Banque nationale39
-Art. 14, al. 2
-…
-
-36
-37
-38
-39
-
-RS 741.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 741.81. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 832.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 951.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-23
-
-956.1
-
-Surveillance des marchés financiers
-
-14. Loi fédérale du 23 juin 2006 sur les placements collectifs
-de capitaux40
-Remplacement d’expressions
-Dans toute la loi, le terme «révision» est remplacé par «audit», le terme «organe de
-révision» par «société d’audit», le terme «organe de révision reconnu» par «société
-d’audit agréée», le terme «rapport de révision» par «rapport d’audit», et le terme
-«autorité de surveillance» par «FINMA». Les adaptations grammaticales découlant
-de ces changements terminologiques doivent être effectuées.
-Art. 2, al. 3, let. c
-…
-Art. 14, al. 1bis
-…
-Art. 47
-…
-Art. 50, al. 3
-…
-Art. 51, al. 6
-…
-Art. 126, al. 2
-Abrogé
-Art. 127
-…
-Art. 128
-…
-Art. 130
-…
-
-40
-
-24
-
-RS 951.31. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Loi
-
-956.1
-
-Art. 131
-Abrogé
-Art. 132
-…
-Art. 133
-…
-Art. 134
-…
-Art. 137
-Abrogé
-Art. 139
-…
-Art. 141 et 142
-Abrogés
-Art. 143
-…
-Art. 145, al. 2
-…
-Art. 148, al. 1, let. a et c, g, ch. 4 et i
-Abrogés
-Art. 148, al. 3
-…
-Art. 149, al. 1, let. e, ch. 3, al. 3 et 4
-…
-4 Abrogé
-
-25
-
-956.1
-
-Surveillance des marchés financiers
-
-Art. 150
-…
-Art. 151
-Abrogé
-Art. 152
-…
-
-15. Loi du 8 novembre 1934 sur les banques41
-Remplacement de termes
-Dans toute la loi, les termes «Commission fédérale des banques» et «Commission
-des banques» sont remplacés par «FINMA», «révision» par «audit», «organe de
-révision» par «société d’audit» et «rapport de révision» par «rapport d’audit». Les
-adaptations grammaticales découlant de ces changements terminologiques doivent
-être effectuées.
-Art. 1, al. 4
-…
-Art. 2, al. 1 et 3
-…
-Art. 3d, al. 2
-…
-Art. 3h
-Abrogé
-Art. 3bis, al. 1, phrase introductive
-…
-Art. 5
-Abrogé
-
-41
-
-26
-
-RS 952.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Loi
-
-956.1
-
-Chapitre VI (art. 11 à 14)
-Abrogé
-Art. 18
-…
-Art. 19 à 22
-Abrogés
-Titre précédant l’art. 23
-…
-Art. 23
-…
-Art. 23bis, al. 1 et 2
-Abrogés
-Art. 23ter
-…
-Art. 23quater
-Abrogé
-Art. 23quinquies
-…
-Art. 23sexies
-Abrogé
-Art. 23septies
-…
-Art. 23octies
-Abrogé
-
-27
-
-956.1
-
-Surveillance des marchés financiers
-
-Art. 24, al. 1
-Abrogé
-Art. 26, al. 1, phrase introductive et let. b
-…
-Art. 38
-…
-Art. 39, al. 2
-Abrogé
-Art. 46
-…
-Art. 47
-…
-Art. 48
-Abrogé
-Art. 49
-…
-Art. 50 à 51bis
-Abrogés
-
-16. Loi du 24 mars 1995 sur les bourses42
-Remplacement de termes
-Dans toute la loi, les termes «autorité de surveillance» et «Commission des banques» sont remplacés par «FINMA» et «réviseur» et «institut de révision» par
-«société d’audit». Les adaptations grammaticales découlant de ces changements
-terminologiques doivent être effectuées.
-
-42
-
-28
-
-RS 954.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Loi
-
-956.1
-
-Art. 3, al. 1
-…
-Art. 11a
-…
-Art. 17
-…
-Art. 18 et 19
-Abrogés
-Art. 23, al. 3 et 4
-…
-Art. 28, let. g
-…
-Art. 32, al. 2, phrase introductive, et 7
-…
-Art. 33a
-…
-Art. 33b
-…
-Art. 33c
-…
-Art. 33d
-…
-Titre précédant l’art. 34
-…
-
-29
-
-956.1
-Art. 34
-Abrogé
-Art. 35
-…
-Art. 35a
-…
-Art. 36
-…
-Art. 36a
-…
-Art. 38a
-…
-Art. 39 et 40
-Abrogés
-Art. 41, al. 1, phrase introductive, 3 et 4
-…
-Art. 42
-…
-Art. 42a
-…
-Art. 43
-…
-Art. 44
-Abrogé
-
-30
-
-Surveillance des marchés financiers
-
-956.1
-
-Loi
-
-17. Loi du 10 octobre 1997 sur le blanchiment d’argent43
-Art. 3, al. 5
-…
-Art. 12
-…
-Art. 13
-Abrogé
-Art. 14, al. 1
-…
-Art. 15
-Abrogé
-Titre précédant l’art. 16
-…
-Art. 16
-…
-Titre précédant l’art. 17
-…
-Art. 17
-…
-Titre précédant l’art. 18
-…
-Art. 18, titre, al. 1, phrase introductive et al. 2 et 3
-…
-
-43
-
-RS 955.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-31
-
-956.1
-Art. 18a
-…
-Art. 19
-Abrogé
-Art. 19a
-…
-Art. 19b
-…
-Art. 20
-…
-Art. 21 et 22
-Abrogés
-Art. 24, al. 2
-…
-Art. 26, al. 2
-…
-Art. 27
-…
-Art. 28
-…
-Art. 29, al. 1 et 3
-…
-Art. 30 et 31
-Abrogés
-
-32
-
-Surveillance des marchés financiers
-
-956.1
-
-Loi
-
-Art. 34, al. 2
-…
-Art. 35, al. 2
-…
-Art. 36
-Abrogé
-Art. 37
-…
-Art. 38 à 40
-Abrogés
-Art. 41
-…
-
-18. Loi du 17 décembre 2004 sur la surveillance des assurances44
-Remplacement de termes
-Dans toute la loi, le terme «autorité de surveillance» est remplacé par «FINMA» et
-les termes «organe de révision» et «organe de révision externe» par «société
-d’audit». Les adaptations grammaticales découlant de ces changements terminologiques doivent être effectuées.
-Art. 2, al. 3
-…
-Art. 6, al. 2
-…
-Art. 22, al. 2 et 3
-…
-
-44
-
-RS 961.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-33
-
-956.1
-Titre précédant l’art. 27
-…
-Art. 27, al. 1, 2e phrase
-Ne concerne que les textes allemand et italien.
-Art. 28
-…
-Art. 29, al. 2 et 4
-Abrogés
-Art. 47
-…
-Art. 48 et 50
-Abrogés
-Art. 61
-…
-Art. 73, al. 2
-…
-Art. 80
-…
-Art. 81 à 83
-Abrogés
-Art. 86
-…
-Art. 87
-…
-
-34
-
-Surveillance des marchés financiers
-
-Loi
-
-956.1
-
-Art. 88, al. 1
-…
-
-35
-
-956.1
-
-36
-
-Surveillance des marchés financiers
+Les mod. peuvent être consultées au RO 2008 5207.
