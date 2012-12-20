@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2012-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20121027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20121027-fr-pdf-a.pdf"
+version: "2012-12-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20121221/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20121221-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 27 octobre 2012)
+du 8 juin 2012 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -100,15 +100,27 @@ rechange, à destination de la Syrie ou à des fins d’utilisation en Syrie son
 
 ceptibles d’être utilisés à des fins de répression interne, à destination de la Syrie ou à
 des fins d’utilisation en Syrie sont interdits.
+2bis L’achat, l’acquisition, l’importation et le transit de biens d’équipement militaires
+
+de toute sorte, y compris les armes et les munitions, les véhicules et les équipements
+militaires, le matériel paramilitaire, de même que leurs accessoires et pièces de
+rechange, en provenance de la Syrie ou originaire de Syrie sont interdits.2
 3 La fourniture de services de toute sorte, y compris les services financiers, les
 
-services de courtage et le conseil technique, ainsi que l’octroi de moyens financiers
-liés à la vente, à la fourniture, à l’exportation, au transit, à la fabrication ou à
-l’utilisation des biens cités aux al. 1 et 2 sont interdits.
+services de courtage et le conseil technique, l’octroi de moyens financiers ainsi que
+la mise à disposition de produits d’assurance et de réassurance et les services de
+courtage liés à ces produits en relation avec l’achat, la vente, l’acquisition, la livraison, l’importation, l’exportation, le transit, la fabrication ou l’utilisation des biens
+cités aux al. 1 à 2bis sont interdits.3
 4 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des services
 
 compétents du Département fédéral des affaires étrangères (DFAE), autoriser des
 exceptions aux interdictions prévues aux al. 1 à 3 pour:
+
+2
+3
+
+2
+
 a.
 
 des biens et services destinés exclusivement au soutien des observateurs militaires des forces des Nations Unies ou à être utilisés par cette dernière;
@@ -117,26 +129,28 @@ b.
 
 des équipements militaires non létaux destinés exclusivement à un usage
 humanitaire ou de protection ou à des programmes des Nations Unies, de
+
+Introduit par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
 l’Union européenne ou de la Confédération pour la mise en place
 d’institutions ou pour des opérations de gestion de crise;
-
 c.
 
 des armes de chasse et de sport, ainsi que leurs munitions, accessoires et pièces de rechange.
 
-5 Les interdictions prévues aux al. 1 à 3 ne s’appliquent pas à l’exportation tempo-
+5 Les interdictions prévues aux al. 1, 2 et 3 ne s’appliquent pas à l’exportation tem-
 
-raire de vêtements de protection, y compris les gilets et casques pare-balles, par le
+poraire de vêtements de protection, y compris les gilets et casques pare-balles, par le
 personnel des Nations Unies, de l’Union européenne ou de la Confédération, les
-représentants des médias et les agents humanitaires, pour leur usage personnel.
-
-2
-
-Mesures à l’encontre de la Syrie
-
+représentants des médias et les agents humanitaires, pour leur usage personnel.4
 Art. 3
-
-946.231.172.7
 
 Interdictions concernant le pétrole et les produits pétroliers
 
@@ -184,7 +198,17 @@ financement en relation avec les activités visées à l’al. 1.
 
 pour permettre d’honorer des contrats existants, après consultation des services
 compétents du DFAE.
+4
+
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+
+3
+
+946.231.172.7
 Art. 5
+
+Commerce extérieur
 
 Interdictions concernant la production d’électricité
 
@@ -197,21 +221,15 @@ centrales visant la production d’électricité.
 
 entités syriennes qui participent à la construction de nouvelles centrales pour la
 production d’électricité en Syrie et de créer des coentreprises avec elles.
-
-3
-
-946.231.172.7
-
-Commerce extérieur
-
 3 La vente, la livraison, l’exportation et le transit à destination de la Syrie des équi-
 
 pements et des technologies cités à l’annexe 4 devant servir pour la construction de
 nouvelles centrales pour la production d’électricité sont interdits.
-4 Il est interdit de fournir une assistance technique et une aide financière en relation
+4 Il est interdit de fournir une assistance technique et une aide financière et de mettre
 
-avec la vente, la livraison, l’exportation et le transit d’équipement et de technologie
-visés à l’annexe 4.
+à disposition des produits d’assurance et de réassurance en relation avec la vente, la
+livraison, l’exportation et le transit des équipements et des technologies cités à
+l’annexe 4.5
 5 Le SECO peut accorder des dérogations aux interdictions formulées aux al. 3 et 4
 
 pour permettre d’honorer des contrats existants, après consultation des services
@@ -243,16 +261,26 @@ Art. 7
 Interdictions concernant les pièces et les billets
 
 Il est interdit de fournir, de vendre ou de faire parvenir d’une autre manière à la
-Banque centrale de Syrie des pièces ou des billets neufs libellés en monnaie syrienne, frappées ou imprimés en Suisse ainsi que de fournir une aide financière ou une
+Banque centrale de Syrie des pièces ou des billets neufs libellés en monnaie syrien-
+
+5
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
+ne, frappées ou imprimés en Suisse ainsi que de fournir une aide financière ou une
 assistance technique dans ce cadre.
 Art. 8
 
 Interdictions concernant les métaux précieux et les diamants
 
 Il est interdit:
-
-4
-
 a.
 
 de vendre, de fournir, de transférer ou d’exporter, directement ou indirectement, des métaux précieux et des diamants figurant sur la liste de l’annexe 6
@@ -263,19 +291,15 @@ compte, selon leurs instructions, ou contrôlée par eux;
 b.
 
 d’acheter, d’importer ou de transporter, directement ou indirectement, des
-métaux précieux et des diamants figurant sur la liste de l’annexe 6 au gou-
-
-Mesures à l’encontre de la Syrie
-
-946.231.172.7
-
-vernement syrien, à ses organismes, entreprises et agences publics, à la Banque centrale de Syrie et à toute personne ou entité agissant pour leur compte,
+métaux précieux et des diamants figurant sur la liste de l’annexe 6 au gouvernement syrien, à ses organismes, entreprises et agences publics, à la Banque centrale de Syrie et à toute personne ou entité agissant pour leur compte,
 selon leurs instructions, ou contrôlée par eux;
+
 c.
+
+de fournir des services de courtage ou un financement pour les activités visées aux let. a et b.
 
 Art. 9
 
-de fournir des services de courtage ou un financement pour les activités visées aux let. a et b.
 Interdictions concernant la livraison d’articles de luxe
 
 Il est interdit de vendre, de fournir, d’exporter et de transférer en Syrie les articles de
@@ -306,12 +330,22 @@ d’honorer des contrats existants;
 
 c.
 
-d’honorer des créances en application d’une décision judiciaire, administrative ou arbitrale; ou
+d’honorer des créances en application d’une décision judiciaire, administrative ou arbitrale;
 
 d.
 
-de sauvegarder des intérêts suisses.
+de sauvegarder des intérêts suisses; ou
 
+5
+
+946.231.172.7
+
+Commerce extérieur
+
+e.6 de fournir un appui financier à des ressortissants syriens non inscrits sur la
+liste figurant à l’annexe 7 qui:
+1. suivent un enseignement ou une formation professionnelle en Suisse, ou
+2. y sont engagés dans la recherche universitaire.
 4 Le SECO peut, exceptionnellement, autoriser la libération d’avoirs et de ressources
 
 économiques gelés de la Banque centrale de Syrie ou d’avoirs et de ressources
@@ -334,13 +368,7 @@ d’honorer les contrats commerciaux, dans la mesure où le paiement ne favorise
 5 Le SECO autorise les dérogations prévues aux al. 3 et 4 après avoir consulté les
 
 services compétents du DFAE et du Département fédéral des finances (DFF).
-
-5
-
-946.231.172.7
 Art. 11
-
-Commerce extérieur
 
 Interdictions concernant la Banque européenne d’investissement
 
@@ -377,6 +405,18 @@ personne ou d’une entité visée à la let. a, b, ou c.
 
 par l’Etat émises après l’entrée en vigueur de la présente ordonnance à une personne
 ou à une entité visée à l’al. 1.
+
+6
+
+6
+
+Introduite par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
 3 Il est interdit d’assister une personne ou une entité visée à l’al. 1 lors de l’émission
 
 d’obligations de l’Etat ou garanties par l’Etat, en fournissant des services de courtage, en faisant de la publicité pour ces obligations ou en fournissant tout autre service
@@ -420,13 +460,6 @@ Interdictions concernant les produits d’assurance et de réassurance
 1 Il est interdit de conclure, de prolonger ou de reconduire des conventions d’assu-
 
 rance ou de réassurance avec:
-
-6
-
-Mesures à l’encontre de la Syrie
-
-946.231.172.7
-
 a.
 
 la Syrie ou son gouvernement et ses organismes, entreprises et agences publics;
@@ -452,18 +485,27 @@ une personne ou une entité visée à l’al. 1, let. a.
 
 présente ordonnance peuvent être honorés.
 
+7
+
+946.231.172.7
+
+Commerce extérieur
+
 Section 4
 
 Autres restrictions
 
-Art. 15
+Art. 157
 
-Interdictions concernant les vols de fret
+Interdictions concernant le trafic aérien
 
-1 L’accès aux aéroports suisses est interdit à tous les vols de fret effectués par des
+1 L’accès aux aéroports suisses est interdit à tous les vols effectués par la Syrian
 
-transporteurs syriens, à l’exception des vols mixtes pour les passagers et le fret.
-2 Les vols de fret à but humanitaire sont autorisés.
+Arab Airlines.
+2 Il est en outre interdit à tous les vols de fret effectués par des transporteurs syriens,
+
+à l’exception des vols mixtes pour les passagers et le fret.
+3 Les vols à but humanitaire sont autorisés.
 
 Art. 16
 
@@ -494,12 +536,6 @@ c.
 
 si la sauvegarde d’intérêts suisses l’exige.
 
-7
-
-946.231.172.7
-
-Commerce extérieur
-
 Section 5
 
 Exécution et dispositions pénales
@@ -511,15 +547,30 @@ Contrôle et exécution
 1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 2 à 14 et
 
 16.
-2 L’Office fédéral de l’aviation civile surveille le respect des mesures relatives aux
+2 L’Office fédéral de l’aviation civile surveille l’exécution des mesures prévues à
 
-vols de fret prévues à l’art. 15.
+l’art. 15.8
 3 L’ODM
 
 surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 
 l’art. 17.
 4 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+
+7
+8
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
 5 Sur instruction du SECO, les autorités compétentes prennent les mesures nécessai-
 
 res pour le gel des ressources économiques, par exemple la mention d’un blocage au
@@ -551,10 +602,6 @@ l’art. 10 LEmb.
 3 Le SECO poursuit et juge les infractions au sens des al. 1 et 2; il peut ordonner des
 saisies ou des confiscations.
 
-8
-
-Mesures à l’encontre de la Syrie
-
 Section 6
 
 Dispositions finales
@@ -563,22 +610,17 @@ Art. 21
 
 Abrogation du droit en vigueur
 
-946.231.172.7
-
-L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie2 est
+L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie9 est
 abrogée.
 Art. 22
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 9 juin 2012.3
+La présente ordonnance entre en vigueur le 9 juin 2012.
 
-2
-3
+9
 
 [RO 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
-La présente ordonnance a été publiée le 8 juin 2012 selon la procédure extraordinaire
-(art. 7, al. 3, LPubl; RS 170.512)
 
 9
 
@@ -593,8 +635,8 @@ Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
-du 25 février 1998 sur le matériel de guerre (OMG)4 et dans l’annexe 3 de
-l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)5.
+du 25 février 1998 sur le matériel de guerre (OMG)10 et dans l’annexe 3 de
+l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)11.
 
 2
 
@@ -638,8 +680,8 @@ d. pentaérythritol tétranitrate (PETN),
 e. chlorure de picryle,
 f. 2,4,6-trinitrotoluène (TNT).
 
-4
-5
+10
+11
 
 10
 
@@ -717,20 +759,21 @@ entre 150 et 280 mm en position verrouillée et qui n’ont pas été
 modifiées de façon à provoquer une douleur physique ou des souffrances;
 11.3 poucettes et vis pour les pouces, y compris les poucettes dentelées.
 
-12
-
-Dispositifs portatifs à décharge électrique, notamment les matraques à décharge électrique, les boucliers à décharges électriques, les armes
-d’étourdissement et les armes à fléchettes à décharge électrique et ayant une
 11
 
 946.231.172.7
 
 Commerce extérieur
 
+12
+
+Dispositifs portatifs à décharge électrique, notamment les matraques à décharge électrique, les boucliers à décharges électriques, les armes
+d’étourdissement et les armes à fléchettes à décharge électrique et ayant une
 tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de
 l’annexe 5 de l’OCB;
 ne sont pas visés les dispositifs individuels à décharge électrique lorsqu’ils
 accompagnent leur utilisateur aux fins de la protection personnelle de celuici.
+
 13
 
 Agents utilisés à des fins de lutte contre les émeutes ou d’autoprotection et
@@ -1188,41 +1231,41 @@ Equipements de reconnaissance et de traitement de la voix.
 
 Mesures à l’encontre de la Syrie
 
-6
-
-7
-
-8
-
-9
-
-10
-11
 12
+
 13
+
 14
+
 15
+
 16
 17
 18
 19
+20
+21
+22
+23
+24
+25
 
 946.231.172.7
 
 –
 
-Equipements d’interception et de surveillance IMSI6, MSISDN7, IMEI8 et
-TMSI9.
+Equipements d’interception et de surveillance IMSI12, MSISDN13, IMEI14 et
+TMSI15.
 
 –
 
 Equipements tactiques d’interception et de surveillance
-SMS10/GSM11/GPS12/GPRS13/UMTS14/CDMA15/PSTN16.
+SMS16/GSM17/GPS18/GPRS19/UMTS20/CDMA21/PSTN22.
 
 –
 
-Equipements d’interception et de surveillance de données DHCP17/SMTP18
-et GTP19.
+Equipements d’interception et de surveillance de données DHCP23/SMTP24
+et GTP25.
 
 –
 
@@ -1346,7 +1389,7 @@ ou des composés de métaux précieux du type de ceux utilisés principalement p
 
 Commerce extérieur
 
-Annexe 720
+Annexe 726
 (art. 10, al. 1 et 17, al. 1)
 
 Personnes physiques, entreprises et entités soumises
@@ -1425,12 +1468,12 @@ président Bashar Al-Assad;
 impliqué dans la répression
 contre les manifestants.
 
-20
+26
 
 26
 
-Mise à jour selon le ch. I al. 1 de l’O du DFE du 16 juil. 2012 (RO 2012 4061), le ch. I
-des O du DFE du 13 août 2012 (RO 2012 4375), du 30 août 2012 (RO 2012 4615) et du
+Mise à jour selon le ch. I al. 1 de l’O du DEFR du 16 juil. 2012 (RO 2012 4061), le ch. I
+des O du DEFR du 13 août 2012 (RO 2012 4375), du 30 août 2012 (RO 2012 4615) et du
 25 oct. 2012, en vigueur depuis le 27 oct. 2012 (RO 2012 5841).
 
 946.231.172.7
@@ -2978,8 +3021,6 @@ Né en 1953 à Homs, Syrie
 
 130. Sha’afiq Masa
 
-131. Burhan Qadour
-
 Fonction resp. motifs
 
 Ministre d’État. En tant que
@@ -3019,16 +3060,14 @@ torture d’opposants placés en
 détention. Participe à la
 répression menée contre des
 civils.
-Général de brigade; Directeur de la branche 291
-(Damas) du Service de
-renseignement de l’armée de
-terre. Responsable de la
 
 43
 
 946.231.172.7
 
 Nom (et alias éventuels)
+
+131. Burhan Qadour
 
 132. Salah Hamad
 
@@ -3044,8 +3083,6 @@ Mahmoud
 
 136. Jawdat al-Ahmed
 
-137. Qusay Mihoub
-
 44
 
 Commerce extérieur
@@ -3056,6 +3093,10 @@ de passeport/carte d’identité)
 
 Fonction resp. motifs
 
+Général de brigade; Directeur de la branche 291
+(Damas) du Service de
+renseignement de l’armée de
+terre. Responsable de la
 torture d’opposants placés en
 détention.
 Général de brigade; Directeur adjoint de la Branche
@@ -3088,20 +3129,14 @@ l’armée de l’air. Responsable de la torture d’opposants placés en déten
 Général de brigade; Directeur de la branche de Homs
 du Service de renseignement
 de l’armée de l’air. Responsable de la torture d’opposants placés en détention.
-Colonel; Directeur de la
-branche de Deraa (envoyé de
-Damas à Deraa au début des
-manifestations dans cette
-ville) du Service de renseignement de l’armée de l’air.
-Responsable de la torture
-d’opposants placés en
-détention.
 
 946.231.172.7
 
 Mesures à l’encontre de la Syrie
 
 Nom (et alias éventuels)
+
+137. Qusay Mihoub
 
 138. Suhail Al-Abdullah
 
@@ -3115,14 +3150,20 @@ Nom (et alias éventuels)
 
 143. Taha Taha
 
-144. Bassel Bilal
-
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
 
 Fonction resp. motifs
 
+Colonel; Directeur de la
+branche de Deraa (envoyé de
+Damas à Deraa au début des
+manifestations dans cette
+ville) du Service de renseignement de l’armée de l’air.
+Responsable de la torture
+d’opposants placés en
+détention.
 Colonel; Directeur de la
 branche de Lattaquié du
 Service de renseignement de
@@ -3151,12 +3192,6 @@ sécurité politique. Responsable de la torture d’opposants placés en détent
 Général de brigade; Responsable du site de la branche de
 Lattaquié de la Direction de
 la sécurité politique. Responsable de la torture d’opposants placés en détention.
-Officier de police à la prison
-centrale d’Idlib. A participé
-directement à des actes de
-tortures pratiqués sur des
-opposants détenus à la prison
-centrale d’Idlib.
 
 45
 
@@ -3170,25 +3205,26 @@ Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
 
+144. Bassel Bilal
+
 145. Ahmad Kafan
 
 146. Bassam al-Misri
 
 147. Ahmed al-Jarroucheh
 
-Année de naissance: 1957
-
-148. Michel Kassouha (alias
-Ahmed Salem; alias
-Ahmed Salem Hassan)
-
-Date de naissance:
-1er février 1948
-
 46
+
+Année de naissance: 1957
 
 Fonction resp. motifs
 
+Officier de police à la prison
+centrale d’Idlib. A participé
+directement à des actes de
+tortures pratiqués sur des
+opposants détenus à la prison
+centrale d’Idlib.
 Officier de police à la prison
 centrale d’Idlib. A participé
 directement à des actes de
@@ -3212,6 +3248,26 @@ opposants et est notamment
 chargé de la répression de
 l’opposition syrienne de
 l’étranger.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+148. Michel Kassouha (alias
+Ahmed Salem; alias
+Ahmed Salem Hassan)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+Date de naissance:
+1er février 1948
+
 Membre des services de
 sécurité syriens depuis le
 début des années 1970, il est
@@ -3232,37 +3288,6 @@ régime contre les opposants
 et est notamment chargé de
 la répression de l’opposition
 syrienne de l’étranger.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-149. Ghassan Jaoudat Ismail Année de naissance: 1960
-Lieu d’origine:
-Derikich, région de Tartous.
-
-150. Amer al-Achi (alias.
-Amis al Ashi; alias
-Ammar Aachi; alias
-Amer Ashi)
-
-151. Mohammed Ali Nasr
-(ou: Mohammed Ali
-Naser)
-
-152. Issam Hallaq
-
-Année de naissance:
-vers 1964
-
-Fonction resp. motifs
-
 Général; Responsable de la
 branche des missions du
 Service de renseignement de
@@ -3291,6 +3316,37 @@ sein du Service de renseignement de l’armée de l’air,
 Amer al-Achi est impliqué
 dans la répression de
 l’opposition syrienne.
+
+149. Ghassan Jaoudat Ismail Année de naissance: 1960
+Lieu d’origine:
+Derikich, région de Tartous.
+
+150. Amer al-Achi (alias.
+Amis al Ashi; alias
+Ammar Aachi; alias
+Amer Ashi)
+
+47
+
+946.231.172.7
+
+Nom (et alias éventuels)
+
+151. Mohammed Ali Nasr
+(ou: Mohammed Ali
+Naser)
+
+Commerce extérieur
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+Année de naissance:
+vers 1964
+
 Général; proche de Maher alAssad, frère cadet du président. Il a effectué l’essentiel
 de sa carrière au sein de la
 Garde républicaine. Il a
@@ -3308,35 +3364,6 @@ Général; Chef d’État-major
 de l’armée de l’air depuis
 2010. Commande les opérations aériennes menées
 contre les opposants.
-
-47
-
-946.231.172.7
-
-Nom (et alias éventuels)
-
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-153. Ezzedine Ismael
-
-Année de naissance:
-milieu des années 40
-(probablement 1947).
-Lieu de naissance:
-Bastir, région de Jableh
-
-154. Samir Joumaa (alias
-Abou Sami)
-
-Année de naissance:
-vers 1962
-
 Général à la retraite et cadre
 historique du Service de
 renseignement de l’armée de
@@ -3365,23 +3392,22 @@ Kheir Bek fait qu’il est
 impliqué dans la politique
 répressive menée par le
 régime contre les opposants.
-Vice-premier ministre pour
-les affaires économiques,
-ministre du commerce
-intérieur et de la protection
-des consommateurs. En tant
-que ministre du gouvernement, partage la responsabilité de la répression violente
-exercée par le régime contre
-la population civile.
-Vice-premier ministre,
-ministre des affaires étrangères et des expatriés. En tant
-que ministre du gouvernement, partage la responsabilité de la répression violente
-exercée par le régime contre
-la population civile.
 
-155. Dr. Qadri Jameel
+152. Issam Hallaq
 
-156. Waleed Al Mo’allem
+153. Ezzedine Ismael
+
+Année de naissance:
+milieu des années 40
+(probablement 1947).
+Lieu de naissance:
+Bastir, région de Jableh
+
+154. Samir Joumaa (alias
+Abou Sami)
+
+Année de naissance:
+vers 1962
 
 48
 
@@ -3390,6 +3416,10 @@ la population civile.
 Mesures à l’encontre de la Syrie
 
 Nom (et alias éventuels)
+
+155. Dr. Qadri Jameel
+
+156. Waleed Al Mo’allem
 
 157. Fahd Jassem Al Freij
 
@@ -3408,17 +3438,25 @@ nieur)
 
 Abdallah (ingénieur)
 
-162. Dr. Mohammad Yahiya
-Mo’alla
-
-163. Dr. Hazwan Al Wez
-
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
 
 Fonction resp. motifs
 
+Vice-premier ministre pour
+les affaires économiques,
+ministre du commerce
+intérieur et de la protection
+des consommateurs. En tant
+que ministre du gouvernement, partage la responsabilité de la répression violente
+exercée par le régime contre
+la population civile.
+Vice-premier ministre,
+ministre des affaires étrangères et des expatriés. En tant
+que ministre du gouvernement, partage la responsabilité de la répression violente
+exercée par le régime contre
+la population civile.
 Général de division. Ministre
 de la défense et commandant
 militaire. En tant que ministre du gouvernement,
@@ -3448,22 +3486,17 @@ de la réforme agraire. En tant
 que ministre du gouvernement, partage la responsabilité de la répression violente
 exercée par le régime contre
 la population civile.
-Ministre de l’enseignement
-supérieur. En tant que
-ministre du gouvernement,
-partage la responsabilité de
-la répression violente exercée
-par le régime contre la
-population civile.
-Ministre de l’éducation. En
-tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
-contre la population civile.
 
 49
 
 946.231.172.7
 
 Nom (et alias éventuels)
+
+162. Dr. Mohammad Yahiya
+Mo’alla
+
+163. Dr. Hazwan Al Wez
 
 164. Dr. Mohamad Zafer
 Mohabak
@@ -3481,11 +3514,6 @@ Sa’iid
 
 (ingénieur)
 
-169. Dr. Lubana Mushaweh
-
-170. Dr. Jassem Mohammad
-Zakaria
-
 50
 
 Commerce extérieur
@@ -3496,6 +3524,16 @@ de passeport/carte d’identité)
 
 Fonction resp. motifs
 
+Ministre de l’enseignement
+supérieur. En tant que
+ministre du gouvernement,
+partage la responsabilité de
+la répression violente exercée
+par le régime contre la
+population civile.
+Ministre de l’éducation. En
+tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
+contre la population civile.
 Ministre de l’économie et du
 commerce extérieur. En tant
 que ministre du gouvernement, partage la responsabilité de la répression violente
@@ -3518,22 +3556,17 @@ Ministre des ressources
 pétrolières et minières. En
 tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
 contre la population civile.
-Ministre de la culture. En
-tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
-contre la population civile.
-Ministre du travail et des
-affaires sociales. En tant que
-ministre du gouvernement,
-partage la responsabilité de
-la répression violente exercée
-par le régime contre la
-population civile.
 
 946.231.172.7
 
 Mesures à l’encontre de la Syrie
 
 Nom (et alias éventuels)
+
+169. Dr. Lubana Mushaweh
+
+170. Dr. Jassem Mohammad
+Zakaria
 
 171. Omran Ahed Al Zu’bi
 
@@ -3551,17 +3584,22 @@ Nayef
 176. Dr. Nazeera Farah
 Sarkees
 
-177. Mohammad Turki Al
-Sayed
-
-178. Najm-eddin Khreit
-
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
 
 Fonction resp. motifs
 
+Ministre de la culture. En
+tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
+contre la population civile.
+Ministre du travail et des
+affaires sociales. En tant que
+ministre du gouvernement,
+partage la responsabilité de
+la répression violente exercée
+par le régime contre la
+population civile.
 Ministre de l’information. En
 tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
 contre la population civile.
@@ -3587,33 +3625,57 @@ partage la responsabilité de
 la répression violente exercée
 par le régime contre la
 population civile.
-Ministre d’État. En tant que
-ministre du gouvernement,
-partage la responsabilité de
-la répression violente exercée
-par le régime contre la
-population civile.
-Ministre d’État. En tant que
-ministre du gouvernement,
-partage la responsabilité de
-la répression violente exercée
-par le régime contre la
-population civile.
 
 51
 
 946.231.172.7
 
-Commerce extérieur
-
 Nom (et alias éventuels)
+
+Commerce extérieur
 
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
 
+177. Mohammad Turki Al
+Sayed
+
+Ministre d’État. En tant que
+ministre du gouvernement,
+partage la responsabilité de
+la répression violente exercée
+par le régime contre la
+population civile.
+Ministre d’État. En tant que
+ministre du gouvernement,
+partage la responsabilité de
+la répression violente exercée
+par le régime contre la
+population civile.
+
+178. Najm-eddin Khreit
+
 179. Abdullah Khaleel
 Hussein
+
+180. Jamal Sha’ban Shaheen
+
+181. Suleiman Maarouf (ou
+Sulayman Mahmud
+Ma’ruf, Sleiman
+Maarouf, Mahmoud
+Soleiman Maarouf)
+
+182. Raza Othman
+
+52
+
+Fonction resp. motifs
+
+Passeport: en possession
+d’un passeport du
+Royaume-uni
 
 Ministre d’État. En tant que
 ministre du gouvernement,
@@ -3645,21 +3707,9 @@ inscrit sur la liste. À ce titre,
 elle est liée au régime syrien
 et elle en tire des profits.
 
-180. Jamal Sha’ban Shaheen
+946.231.172.7
 
-181. Suleiman Maarouf (ou
-Sulayman Mahmud
-Ma’ruf, Sleiman
-Maarouf, Mahmoud
-Soleiman Maarouf)
-
-Fonction resp. motifs
-
-Passeport: en possession
-d’un passeport du
-Royaume-uni
-
-182. Raza Othman
+Mesures à l’encontre de la Syrie
 
 B. Entreprises et entités
 Nom
@@ -3675,54 +3725,11 @@ Investment Fund
 (AMIF) (ou Sunduq
 Al Mashrek Al
 Istithmari)
-
-52
-
-Adresse
-
-P.O. Box 108, Damas;
-Tél.: (+ 963) 11 2110059,
-+963 11 211004;
-Fax: +963 93 3333149
-
-Motifs
-
-Sous le contrôle de Rami
-Makhlouf; source de financement
-pour le régime.
-Sous le contrôle de Rami
-Makhlouf; source de financement
-pour le régime.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom
-
-Adresse
-
-Motifs
-
-3.
-
 Hamcho International (ou Hamsho
 International
 Group)
 
-Baghdad Street,
-P.O. Box 8254, Damas;
-Tél.: +963 11 2316675;
-Fax: +963 11 2318875;
-Site Internet:
-www.hamshointl. com;
-Adresse électronique:
-info@hamshointl.com;
-hamshogroup@yahoo.com
-
-Sous le contrôle de Mohamed
-Hamcho ou Hamsho; source de
-financement pour le régime.
+3.
 
 4.
 
@@ -3756,7 +3763,34 @@ de la révolution
 
 11. Cham Investment
 Group
-12. Real Estate Bank
+
+Adresse
+
+P.O. Box 108, Damas;
+Tél.: (+ 963) 11 2110059,
++963 11 211004;
+Fax: +963 93 3333149
+Baghdad Street,
+P.O. Box 8254, Damas;
+Tél.: +963 11 2316675;
+Fax: +963 11 2318875;
+Site Internet:
+www.hamshointl. com;
+Adresse électronique:
+info@hamshointl.com;
+hamshogroup@yahoo.com
+
+Motifs
+
+Sous le contrôle de Rami
+Makhlouf; source de financement
+pour le régime.
+Sous le contrôle de Rami
+Makhlouf; source de financement
+pour le régime.
+Sous le contrôle de Mohamed
+Hamcho ou Hamsho; source de
+financement pour le régime.
 
 Société de travaux publics sous le
 contrôle de Riyad Chaliche et du
@@ -3788,25 +3822,14 @@ Filiale de la Holding Cham Entité économique finançant le
 régime.
 PO Box 9525;
 Tél.: +963 11 9962
-Insurance Bldg. Yousef
-Banque d’État apportant un soutien
-Al-azmeh sqr. Damas, PO financier au régime.
-Box: 2337 Damas, Syrian
-Arab Republic;
-Tél.: +963 11 2456777 et
-2218602;
-Fax: +963 11 2237938 et
-2211186;
-Adresse électronique
-de la banque:
-Publicrelations@reb.sy;
-Site web: www.reb.sy
 
 53
 
 946.231.172.7
 
 Nom
+
+12. Real Estate Bank
 
 13. Addounia TV (ou
 Dounia TV)
@@ -3823,8 +3846,6 @@ East Company)
 (ou Soroh Al Cham
 Company)
 
-18. Syriatel
-
 54
 
 Commerce extérieur
@@ -3833,6 +3854,18 @@ Adresse
 
 Motifs
 
+Insurance Bldg. Yousef
+Al-azmeh sqr. Damas, PO
+Box: 2337 Damas, Syrian
+Arab Republic;
+Tél.: +963 11 2456777 et
+2218602;
+Fax: +963 11 2237938 et
+2211186;
+Adresse électronique
+de la banque:
+Publicrelations@reb.sy;
+Site web: www.reb.sy
 Tél.: +963 11 5667274,
 +963 11 5667271;
 Fax: +963 11 5667272
@@ -3872,12 +3905,9 @@ sorohco@gmail.com;
 Site web:
 http://sites.google.com/
 site/sorohco
-Thawra Street, Ste Building 6e étage, BP 2900;
-Tél.: +963 11 6126270;
-Fax: +963 11 23739719;
-Adresse électronique:
-info@syriatel.com.sy;
-Site web: http://syriatel.sy
+
+Banque d’État apportant un soutien
+financier au régime.
 
 Addounia TV a incité à la violence
 contre la population civile en Syrie.
@@ -3901,11 +3931,6 @@ d’articles connexes destinés à
 l’armement; société détenue à
 100 % par Rami Makhlouf.
 
-Contrôlée par Rami Makhlouf;
-apporte un soutien financier au
-régime; verse 50 % de ses bénéfices au gouvernement par le biais de
-son contrat de licence.
-
 946.231.172.7
 
 Mesures à l’encontre de la Syrie
@@ -3914,28 +3939,33 @@ Nom
 
 Adresse
 
-19. Commercial Bank
-of Syria
+18. Syriatel
+
+Contrôlée par Rami Makhlouf;
+apporte un soutien financier au
+régime; verse 50 % de ses bénéfices au gouvernement par le biais de
+son contrat de licence.
+
+19.
 
 Banque d’État apportant un soutien
 financier au régime.
 
 20.
 
-Chaîne de télévision participant à
-des campagnes de désinformation
-et d’incitation à la violence contre
-les manifestants.
-
 21.
 
 22.
 
-23.
-
-24.
-
+Thawra Street, Ste Building 6e étage, BP 2900;
+Tél.: +963 11 6126270;
+Fax: +963 11 23739719;
+Adresse électronique:
+info@syriatel.com.sy;
+Site web: http://syriatel.sy
+Commercial Bank
 - Succursale de Damas,
+of Syria
 P.O. Box 2231, Moawiya
 St., Damas; P.O. Box 933,
 Yousef Azmeh Square,
@@ -3978,18 +4008,13 @@ SSRC, Scientific
 Studies and
 Research Center; ou
 Centre de Recherche de Kaboun
-Business Lab
-Maysat Square Al Rasafi
-Street, Bldg. 9,
-P.O. Box 7155, Damas;
-Tél.: +963 11 2725499;
-Fax: +963 11 2725399
-Industrial Solutions Baghdad Street 5, P.O.
-Box 6394, Damas
-Tél. /fax:
-+963 11 4471080
 
 Motifs
+
+Chaîne de télévision participant à
+des campagnes de désinformation
+et d’incitation à la violence contre
+les manifestants.
 
 Quotidien de presse participant à
 des campagnes de désinformation
@@ -4001,18 +4026,15 @@ matériels servant directement à la
 surveillance et la répression des
 manifestants.
 
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
-
 55
 
 946.231.172.7
 
 Nom
+
+23. Business Lab
+
+24. Industrial Solutions
 
 25. Mechanical Construction Factory
 (MCF)
@@ -4028,8 +4050,6 @@ Corporation (GPC)
 30. Al Furat Petroleum
 Company
 
-31. Industrial Bank
-
 56
 
 Commerce extérieur
@@ -4038,6 +4058,15 @@ Adresse
 
 Motifs
 
+Maysat Square Al Rasafi
+Street, Bldg. 9,
+P.O. Box 7155, Damas;
+Tél.: +963 11 2725499;
+Fax: +963 11 2725399
+Baghdad Street 5, P.O.
+Box 6394, Damas
+Tél. /fax:
++963 11 4471080
 P.O. Box 35202,
 Industrial Zone,
 Al- Qadam Road, Damas
@@ -4064,9 +4093,6 @@ Prime Minister Building,
 Société-écran servant à
 l’acquisition de matériel sensible
 par le CERS.
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
 
 New Sham-Building of
 Syrian Oil Company, P.O.
@@ -4086,13 +4112,16 @@ Tél: +963 11 6183333,
 Fax: +963 11 6184444,
 +963 11 31914444;
 afpc@afpc.net.sy
-Dar Al Muhanisen Building, 7th Floor, Maysaloun
-Street, P.O. Box 7572,
-Damas;
-Tél: +963 11 222 8200,
-+963 11 222 7910;
-Fax: +963 11 222 8412
 
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
 Société-écran servant à
 l’acquisition de matériel sensible
 par le CERS.
@@ -4108,13 +4137,13 @@ Entreprise commune détenue à
 50 % par GPC. Apporte un soutien
 financier au régime.
 
-Banque d’État. Participe au financement du régime.
-
 946.231.172.7
 
 Mesures à l’encontre de la Syrie
 
 Nom
+
+31. Industrial Bank
 
 32. Popular Credit
 Bank
@@ -4131,13 +4160,16 @@ Commercial Bank
 37. Ebla Petroleum
 Company
 
-38. Dijla Petroleum
-Company
-
 Adresse
 
 Motifs
 
+Dar Al Muhanisen Building, 7th Floor, Maysaloun
+Street, P.O. Box 7572,
+Damas;
+Tél: +963 11 222 8200,
++963 11 222 7910;
+Fax: +963 11 222 8412
 Dar Al Muhanisen Building, 6th Floor, Maysaloun
 Street, Damas;
 Tél: +963 11 222 7604,
@@ -4180,9 +4212,8 @@ Ghabia Dar Es Saada 16,
 P.O. Box 9120, Damas,
 Syrie;
 Tél: +963 11 669 1100
-Building no 653, 1st Floor,
-Daraa Highway, P.O. Box
-81, Damas
+
+Banque d’État. Participe au financement du régime.
 
 Banque d’État. Participe au financement du régime.
 
@@ -4201,9 +4232,6 @@ régime.
 Entreprise commune de GPC.
 Apporte un soutien financier au
 régime.
-Entreprise commune de GPC.
-Apporte un soutien financier au
-régime.
 
 57
 
@@ -4211,6 +4239,8 @@ régime.
 
 Nom
 
+38. Dijla Petroleum
+Company
 39. Syrian Petroleum
 company
 
@@ -4241,6 +4271,17 @@ Adresse
 
 Motifs
 
+Building no 653, 1st Floor,
+
+Entreprise commune de GPC.
+Apporte un soutien financier au
+régime.
+Société pétrolière d’Etat. Apporte
+un soutien financier au régime
+syrien.
+
+Daraa Highway, P.O. Box
+81, Damas
 Dummar Province, Expansion Square, Island 19,
 Building 32,
 P.O. BOX: 2849 ou 3378;
@@ -4271,6 +4312,17 @@ Société pétrolière d’Etat. Apporte
 un soutien financier au régime
 syrien.
 
+Soutient financièrement le régime.
+La General Organisation of Tobacco est détenue à 100 % par l’État
+syrien. Ses bénéfices, y compris
+ceux provenant de la vente de
+licences de mise sur le marché de
+tabac de marques étrangères ainsi
+que des taxes perçues sur les
+importations de tabac de marques
+étrangères, sont transférés à l’État
+syrien.
+
 Sabah Bahrat Square,
 Damas;
 Adresse postale: Altjreda
@@ -4293,22 +4345,6 @@ Téléphone:
 
 Ministère syrien directement
 impliqué dans la répression.
-
-Société pétrolière d’Etat. Apporte
-un soutien financier au régime
-syrien.
-
-Soutient financièrement le régime.
-La General Organisation of Tobacco est détenue à 100 % par l’État
-syrien. Ses bénéfices, y compris
-ceux provenant de la vente de
-licences de mise sur le marché de
-tabac de marques étrangères ainsi
-que des taxes perçues sur les
-importations de tabac de marques
-étrangères, sont transférés à l’État
-syrien.
-
 Ministère syrien directement
 impliqué dans la répression.
 
@@ -4500,7 +4536,7 @@ l’encontre du gouvernement syrien.
 Mesures à l’encontre de la Syrie
 
 946.231.172.7
-Annexe 821
+Annexe 827
 (art. 9)
 
 Articles de luxe
@@ -4555,7 +4591,7 @@ ex 7118 90
 ex 8214, ex 8215,
 ex 9370
 
-21
+27
 
 Cigares et cigarillos dont le prix de vente unitaire est supérieur à
 15 CHF
@@ -4572,7 +4608,7 @@ Pièces de monnaie et billets n’ayant pas cours légal
 Couverts en métaux précieux ou en plaqué ou doublés de métaux
 précieux
 
-Nouvelle teneur selon le ch. I al. 2 de l’O du DFE du 16 juil. 2012, en vigueur depuis le
+Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 16 juil. 2012, en vigueur depuis le
 18 juil. 2012 (RO 2012 4061).
 
 61
