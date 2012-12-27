@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Legge federale del 27 giugno 1973 sulle tasse di bollo (LTB)"
 short: "LTB"
 lang: "it"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20120301-it-pdf-a.pdf"
+version: "2012-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20121228/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20121228-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle tasse di bollo
 641.10
 
 (LTB)
-del 27 giugno 1973 (Stato 1° marzo 2012)
+del 27 giugno 1973 (Stato 28 dicembre 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 41bis capoversi 1 lettera a, 2 e 3 della Costituzione federale1;2
@@ -33,7 +33,7 @@ a.4 l’emissione dei seguenti titoli svizzeri:
 2. quote sociali di società a garanzia limitata e di società cooperative,
 2bis. buoni di partecipazione5,
 3. buoni di godimento;
-4. e 5. ...6
+4. e 5.6 …
 b.7 la negoziazione dei seguenti titoli svizzeri e esteri:
 1. obbligazioni,
 2. azioni,
@@ -56,7 +56,7 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 Introdotto dalla Commissione di redazione dell’AF in seguito alla mod. del 4 ott. 1991 del
 diritto della società anonima (RU 1992 733 e art. 33 LRC; RU 1974 1051).
 6
-Abrogate dal n. 2 dell'all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel
+Abrogate dal n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel
 settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 7
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
@@ -82,7 +82,7 @@ il pagamento contro quietanza di premi di assicurazione.
 1, i libri di commercio o gli altri documenti che servono ad accertarli tengono luogo
 dei titoli.
 
-II. ...
+II. …
 Art. 211
 
 III. Rapporto con il diritto cantonale
@@ -206,10 +206,7 @@ dell’utile netto o del ricavo di liquidazione,
 – buoni di partecipazione di società o imprese commerciali svizzere di
 diritto pubblico;21
 
-b.
-
-…22
-
+b.22 …
 2 Alla costituzione di diritti di partecipazione giusta il capoverso 1 lettera a sono
 
 equiparati:
@@ -223,10 +220,7 @@ b.23 il trasferimento della maggioranza delle azioni e, ove trattasi di società
 garanzia limitata e di società cooperative, delle quote sociali di una società
 svizzera economicamente liquidata o i cui attivi sono stati convertiti in
 mezzi liquidi;
-c.
-
-…24
-
+c.24 …
 Art. 5a25
 
 20
@@ -247,7 +241,7 @@ Nuovo testo giusta l’art. 7 n. 1 disp. fin. tit. XXVI CO, in vigore dal 1° lu
 (RU 1992 733; FF 1983 II 713).
 Abrogata dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434).
 Introdotto dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogato
-dal n. 2 dell'all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
+dal n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
 finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 
 Tasse di bollo. LF
@@ -281,6 +275,15 @@ b.27 la costituzione o l’aumento del valore nominale di diritti di partecipazi
 società cooperative, nella misura in cui le prestazioni dei soci ai sensi dell’articolo 5 non superino complessivamente un milione di franchi;
 c.28 i diritti di partecipazione a imprese di trasporto costituiti o aumentati in
 favore dei poteri pubblici in ragione dei loro contributi d’investimento;
+d.
+
+i diritti di partecipazione costituiti o aumentati mediante aggi e anticipazioni
+dei soci, per quanto la società provi di aver pagato la tassa di bollo su dette
+prestazioni;
+
+e.29 …
+f.30 i versamenti suppletivi eseguiti dagli azionisti o dai soci mediante il trasferimento di riserve di crisi secondo l’articolo 12 della legge federale del 20 dicembre 198531 sulla costituzione di riserve di crisi beneficianti di sgravi
+fiscali.
 
 26
 27
@@ -288,21 +291,6 @@ favore dei poteri pubblici in ragione dei loro contributi d’investimento;
 29
 30
 31
-
-d.
-
-i diritti di partecipazione costituiti o aumentati mediante aggi e anticipazioni
-dei soci, per quanto la società provi di aver pagato la tassa di bollo su dette
-prestazioni;
-
-e.
-
-…29
-
-f.30
-
-i versamenti suppletivi eseguiti dagli azionisti o dai soci mediante il trasferimento di riserve di crisi secondo l’articolo 12 della legge federale del 20 dicembre 198531 sulla costituzione di riserve di crisi beneficianti di sgravi
-fiscali.
 
 Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222;
 FF 1991 IV 425 434).
@@ -369,7 +357,7 @@ Introdotta dal n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizi
 imprese (RU 2008 2893; FF 2005 4241).
 Introdotta dal n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle
 imprese (RU 2008 2893; FF 2005 4241).
-Introdotta dal n. 2 dell'all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel
+Introdotta dal n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel
 settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 RS 952.0
 Mod. introdotta dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
@@ -385,10 +373,7 @@ Art. 7
 a.41 quanto alle azioni, buoni di partecipazione e quote sociali di società a garanzia limitata: con l’iscrizione nel registro di commercio della costituzione o
 dell’aumento dei diritti di partecipazione;
 a.bis 42 quanto ai diritti di partecipazione costituiti nella procedura d’aumento condizionale del capitale: all’atto dell’emissione;
-b.
-
-…43
-
+b.43 …
 c.
 
 quanto alle quote sociali di società cooperative: all’atto della costituzione o
@@ -403,10 +388,7 @@ e.
 quanto ai versamenti suppletivi e ai trasferimenti della maggioranza dei
 diritti di partecipazione: all’atto del versamento o del trasferimento.
 
-f.
-
-...44
-
+f.44 …
 2 …45
 
 III. Aliquote e calcolo della tassa
@@ -440,7 +422,7 @@ Introdotta dall’art. 7 n. 1 disp. fin. tit. XXVI CO, in vigore dal 1° lug. 19
 Abrogata dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
 imprese (RU 1998 669; FF 1997 II 963).
 Introdotta dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogata
-dal n. 2 dell'all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
+dal n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
 finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 Abrogato dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434).
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
@@ -468,18 +450,9 @@ Casi speciali
 
 1 La tassa è:
 
-a.
-
-…49
-
-b.
-
-…50
-
-c.
-
-…51
-
+a.49 …
+b.50 …
+c.51 …
 d.52 quanto ai buoni di godimento emessi gratuitamente: di 3 franchi per buono
 di godimento;
 e.53 quanto ai diritti di partecipazione costituiti o aumentati conformemente a
@@ -515,7 +488,7 @@ Introdotta dal n. 6 dell’all. alla L del 3 ott. 2003 sulla fusione (RU 2004 26
 garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
 (RU 2007 4791; FF 2002 2841, 2004 3545).
 Introdotto dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogato
-dal n. 2 dell'all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+dal n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 
 Tasse di bollo. LF
 
@@ -528,7 +501,7 @@ Art. 10
 trasferimento della maggioranza dei diritti di partecipazione (art. 5 cpv. 2 lett. b)
 l’alienante è responsabile solidalmente.
 2 …56
-3 e 4 ...57
+3 e 4 …57
 4 Per i certificati concernenti sottopartecipazioni a crediti da mutui nei confronti di debitori svizzeri l’obbligo fiscale incombe alla persona domiciliata in Svizzera che li emette.58
 
 V. Esigibilità del credito fiscale
@@ -559,13 +532,13 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 (RU 1993 222; FF 1991 IV 425 434).
 Abrogato dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434).
 Introdotti dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogati
-dal n. 2 dell'all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
+dal n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
 finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222;
 FF 1991 IV 425 434).
 Nuovo testo giusta il n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione
 delle imprese (RU 2008 2893; FF 2005 4241).
-Nuovo testo giusta il n. 2 dell'all. alla LF del 30 set. 2011 (Rafforzamento della stabilità
+Nuovo testo giusta il n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità
 nel settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 
 9
@@ -641,24 +614,15 @@ RS 952.0
 
 Tasse di bollo. LF
 
-c.
-
 641.10
 
-…67
-
+c.67 …
 d.68 le società anonime, società in accomandita per azioni, società a garanzia
 limitata e società cooperative svizzere nonché gli istituti svizzeri di previdenza professionale e di previdenza vincolata che non rientrano nella definizione delle lettere a e b e i cui attivi, secondo l’ultimo bilancio, sono composti per oltre 10 milioni di franchi da documenti imponibili giusta il capoverso 2;
-e.
-
-... 69
-
-f.70
-
-la Confederazione, i Cantoni e i Comuni con i propri stabilimenti sempreché
+e.69 …
+f.70 la Confederazione, i Cantoni e i Comuni con i propri stabilimenti sempreché
 nei loro conti espongano documenti imponibili giusta il capoverso 2 per oltre
 10 milioni di franchi, nonché gli istituti svizzeri delle assicurazioni sociali.71
-
 4 Sono considerati istituti svizzeri di previdenza professionale e di previdenza vinco-
 
 lata ai sensi del capoverso 3 lettera d:
@@ -739,13 +703,10 @@ a.78 l’emissione di azioni, quote di società a garanzia limitata e di societ�
 collettivi di capitale ai sensi della LICol79, obbligazioni e titoli del mercato
 monetario svizzeri, comprese l’assunzione definitiva di titoli da parte di una
 banca o di una società di partecipazione e l’assegnazione di titoli in occasione di un’emissione successiva;
-b.80 il conferimento di documenti che servono a liberare azioni, quote sociali in
-società a garanzia limitata e in società cooperative, buoni di partecipazione e
-quote in fondi di investimento svizzeri;
-c.
-
-…81
-
+b.80 il conferimento di documenti che servono a liberare azioni, quote in società a
+garanzia limitata e in società cooperative, buoni di partecipazione e quote di
+investimenti collettivi di capitale ai sensi della LICol svizzeri o esteri;
+c.81 …
 d.
 
 il commercio di diritti d’opzione;
@@ -761,17 +722,18 @@ il cui rimborso di capitale vengono effettuati in valuta estera;
 
 g.83 il commercio di titoli del mercato monetario svizzeri ed esteri;
 h.84 la mediazione o la compera e la vendita di obbligazioni straniere, se il compratore o il venditore è parte contraente straniera;
-
-77
+i.85 il trasferimento di documenti imponibili, connesso a una ristrutturazione,
+segnatamente a una fusione, scissione o trasformazione, effettuato dall’im77
 
 78
 79
 80
-
 81
 82
 83
 84
+
+85
 
 12
 
@@ -781,10 +743,8 @@ della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 43
 Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
 in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
 RS 951.31
-Nuovo testo giusta il n. 6 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
-limitata; adeguamento del diritto della società anonima, della società cooperativa, del
-registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
-(RU 2007 4791; FF 2002 2841, 2004 3545).
+Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
+in vigore dal 1° gen. 2007 (RU 2006 5379 2012 7503; FF 2005 5701).
 Abrogata dal n. I della LF del 4 ott. 1991 (RU 1933 222; FF 1991 IV 425 434).
 Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222;
 FF 1991 IV 425 434).
@@ -793,13 +753,14 @@ FF 1991 IV 425 434).
 Introdotta dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Nuovo
 testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577;
 FF 2004 4329).
+Introdotta dal n. 6 dell’all. alla L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
+(RU 2004 2617; FF 2000 3765).
 
 Tasse di bollo. LF
 
 641.10
 
-i.85 il trasferimento di documenti imponibili, connesso a una ristrutturazione,
-segnatamente a una fusione, scissione o trasformazione, effettuato dall’impresa assunta od oggetto della scissione o della trasformazione all’impresa
+presa assunta od oggetto della scissione o della trasformazione all’impresa
 assuntrice o trasformata;
 j.86 l’acquisto o l’alienazione di documenti imponibili nell’ambito di ristrutturazioni secondo gli articoli 61 capoverso 3 e 64 capoverso 1bis della legge
 federale del 14 dicembre 199087 sull’imposta federale diretta, nonché nel
@@ -828,18 +789,22 @@ Norma90
 
 1 La tassa è calcolata sul controvalore ed è:
 
-a.
-85
 86
 87
 88
 89
 90
 91
+92
+
+a.
 
 dell’1,5 per mille91 per i documenti emessi da persone domiciliate in Svizzera;
-Introdotta dal n. 6 dell’all. alla L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
-(RU 2004 2617; FF 2000 3765).
+
+b.
+
+del 3 per mille92 per i documenti emessi da persone domiciliate all’estero.
+
 Introdotta dal n. 6 dell’all. alla L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
 (RU 2004 2617; FF 2000 3765).
 RS 642.11
@@ -850,15 +815,14 @@ Introdotto dal n. I della LF del 7 ott. 1977, in vigore dal 1° apr. 1978 (RU 19
 FF 1977 II 1303).
 Nuova aliquota giusta il n. I della LF del 7 ott. 1977, in vigore dal 1° apr. 1978
 (RU 1978 201; FF 1977 II 1303).
+Nuova aliquota giusta il n. I della LF del 7 ott. 1977, in vigore dal 1° apr. 1978
+(RU 1978 201; FF 1977 II 1303).
 
 13
 
 641.10
-b.
 
 Imposte
-
-del 3 per mille92 per i documenti emessi da persone domiciliate all’estero.
 
 2 Se il controvalore non è costituito da una somma in denaro è determinante il valore
 
@@ -897,7 +861,7 @@ c.
 
 se aliena i documenti il giorno stesso in cui li ha acquistati.
 
-4 ...94
+4 …94
 
 Art. 17a95
 
@@ -909,10 +873,12 @@ a.
 
 gli Stati esteri e le banche centrali;
 
-b.96 gli investimenti collettivi di capitale svizzeri ai sensi dell’articolo 7 LICol97;
+b.96
+
+gli investimenti collettivi di capitale svizzeri ai sensi dell’articolo 7 LICol97;
+
 c.98 gli investimenti collettivi di capitale esteri ai sensi dell’articolo 119 LICol;
-d.
-92
+
 93
 94
 
@@ -924,10 +890,14 @@ d.
 
 14
 
+d.
+
 gli istituti esteri delle assicurazioni sociali;
 
-Nuova aliquota giusta il n. I della LF del 7 ott. 1977, in vigore dal 1° apr. 1978
-(RU 1978 201; FF 1977 II 1303).
+e.
+
+gli istituti esteri di previdenza professionale;
+
 Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006
 (RU 2005 3577; FF 2004 4329).
 Introdotto dal n. I del DAF del 19 mar. 1999 concernente misure urgenti nell’ambito della
@@ -944,10 +914,6 @@ in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
 Tasse di bollo. LF
 
 641.10
-
-e.
-
-gli istituti esteri di previdenza professionale;
 
 f.
 
@@ -1000,7 +966,7 @@ Negozi conclusi con banche o agenti di borsa stranieri
 banca straniera o un agente di borsa straniero, la mezza tassa dovuta da detta parte
 contraente decade. Lo stesso vale per i titoli ripresi o forniti da una borsa che agisce
 in qualità di controparte nell’ambito dell’esercizio di prodotti derivati standardizzati.
-2 ...101
+2 …101
 
 99
 
