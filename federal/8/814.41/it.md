@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Ordinanza del 15 dicembre 1986 contro l'inquinamento fonico (OIF)"
 short: "OIF"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20100801-it-pdf-a.pdf"
+version: "2012-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20121228/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20121228-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -72,7 +72,7 @@ b.
 
 la protezione contro gli infrasuoni e gli ultrasuoni.
 
-4 ...2
+4 …2
 
 RU 1987 338
 1
@@ -840,7 +840,7 @@ che richiedono una protezione fonica elevata
 nuove zone non edificabili che richiedono una protezione fonica elevata possono
 essere delimitate solo nelle zone nelle quali le immissioni foniche non superano i
 valori di pianificazione o nelle quali tali valori possono essere rispettati grazie a misure di pianificazione, sistemazione o costruzione.
-2 ...21
+2 …21
 
 Art. 3022
 
@@ -1249,7 +1249,7 @@ Protezione dell'equilibrio ecologico
 3 Fino all’assegnazione, i Cantoni stabiliscono caso per caso il grado di sensibilità
 
 secondo l’articolo 43.
-4 ...36
+4 …36
 
 Capitolo 8: Disposizioni finali
 Sezione 1: Esecuzione
@@ -1899,7 +1899,7 @@ Principi
 
 valutazione parziali del rumore della circolazione dei treni (Lr1) e del rumore
 dell’esercizio di manovra (Lr2) con la formula seguente:
-Lr = 10  log (100,1  Lr1 + 100,1  Lr2)
+Lr = 10  log (1001,  Lr1 + 1001,  Lr2)
 2 Il livello di valutazione parziale Lr1 è la somma del livello energetico medio Leq,f,
 
 ponderato A, prodotto dalla circolazione dei treni e della correzione del livello K1:
@@ -2086,9 +2086,6 @@ Nuovo testo giusta il n. I dell’O del 30 mag. 2001 (RU 2001 1610). Aggiornato 
 814.41
 
 221
-
-Valori limite d’esposizione in Lrt per il giorno (ore 6–22)
-
 Grado di sensibilità
 (art. 43)
 
@@ -2099,6 +2096,17 @@ IV
 
 222
 
+Grado di sensibilità
+(art. 43)
+
+I
+II
+III
+IV
+
+Protezione dell'equilibrio ecologico
+
+Valori limite d’esposizione in Lrt per il giorno (ore 6–22)
 Valore di pianificazione
 
 Valore limite d’immissione Valore d’allarme
@@ -2127,18 +2135,6 @@ Lrt in dB(A)
 Valori limite d’esposizione in Lrn per la prima
 (ore 22–23), la seconda (ore 23–24) e l’ultima ora
 della notte (ore 5–6)
-
-Grado di sensibilità
-(art. 43)
-
-I
-II
-III
-IV
-1
-
-Protezione dell'equilibrio ecologico
-
 Valore di pianificazione
 
 Valore limite d’immissione Valore d’allarme
@@ -2164,7 +2160,7 @@ Lrn in dB(A)
 65
 70
 
-I valori più alti valgono per la prima ora della notte (ore 22–23).
+1 I valori più alti valgono per la prima ora della notte (ore 22–23).
 
 23
 
@@ -2242,6 +2238,9 @@ civili esistenti
 
 Per gli aerodromi civili esistenti, il numero di movimenti di volo n è calcolato nel
 modo seguente:
+
+33
+
 a.
 
 si determinano i sei mesi di un anno d’esercizio nei quali il traffico è più intenso;
@@ -2256,9 +2255,10 @@ c.
 
 a partire da N1 e N2 si calcola n effettuando la media sulle dodici ore diurne,
 secondo la formula seguente:
-n = (N1 + N2)/24
 
-33
+.
+
+n = (N1 + N2)/24
 
 Numero di movimenti di volo n per gli aerodromi
 civili nuovi
@@ -2283,11 +2283,14 @@ Correzioni del livello
 
 La correzione del livello K è calcolata a partire dal numero annuo di movimenti di
 volo N, secondo la formula seguente:
-K = 0 per N  15 000
-K = 10  log (N/15 000) per N ≥ 15 000
+K=0
+K = l0  log (N/15 000)
 
 4
 41
+
+per N  15 000
+per N  15 000
 
 Determinazione del livello di valutazione Lr per il traffico
 globale sugli aerodromi civili con traffico di velivoli
@@ -2322,7 +2325,9 @@ Lrn = Leqn
 Attività aerea determinante
 
 1 I livelli medi Leqg e Leqn sono determinati sulla base dei dati d’esercizio.
-2 Per gli aerodromi civili in via di costruzione o modificazione, l’attività aerea è calcolata sulla base delle previsioni di sviluppo del traffico.
+2 Per gli aerodromi civili in via di costruzione o modificazione, l’attività aerea è cal-
+
+colata sulla base delle previsioni di sviluppo del traffico.
 3 I voli effettuati dopo la seconda (ore 23–24) e prima dell’ultima ora della notte
 
 (ore 5–6) sono computati nella seconda ora della notte (ore 23–24).
@@ -2699,11 +2704,12 @@ Principi
 1 Il livello di valutazione Lr per il rumore degli impianti di tiro è la somma energetica
 
 dei livelli di valutazione parziali Lri delle diverse categorie di armi:
+
 Lr  10  log
 
 10
 
-0.1 Lri
+0. 1 Lri
 
 i
 
@@ -2712,15 +2718,16 @@ i
 singolo colpo Li relativo a una categoria di armi e della correzione del livello Ki:
 Lri = Li + Ki
 3 Il livello di rumore medio di un singolo colpo Li è la media energetica ponderata, in
+
 base al numero di colpi sparati, del livello di rumore dei singoli colpi Lj relativi a un
 tipo di arma e di munizioni calcolato come media energetica:
-
 Li  10  log
 
- Mi  10
-Mj
+ 10
+ Mj
+Mi
 
-0.1 Lj
+0. 1 Lj
 
 j
 
@@ -2729,6 +2736,7 @@ j
 determinato sulla base di misurazioni del livello massimo ponderato A con la costante
 di tempo FAST.
 Dove:
+
 Mj
 
 numero annuo di colpi sparati con un tipo di arma e di munizioni relativo a
@@ -2749,6 +2757,7 @@ Calcolo
 
 Ki = 10  log (Dwi + 3  Dsi) + 3  log Mi – 44
 Dove:
+
 Dwi
 
 numero annuo di semigiornate di tiro nei giorni feriali per categoria di armi,
@@ -2766,6 +2775,7 @@ Inquinamento fonico
 814.41
 
 2 Per determinare il numero di semigiornate di tiro e il numero di colpi sparati si tiene
+
 conto di tutti i tiri che si svolgono regolarmente nell’arco di tre anni.
 
 322
@@ -2773,8 +2783,10 @@ conto di tutti i tiri che si svolgono regolarmente nell’arco di tre anni.
 Determinazione delle semigiornate di tiro
 
 1 Ogni tiro di durata superiore a due ore, effettuato di mattina o di pomeriggio, conta
+
 come semigiornata di tiro. Se dura due ore o meno, conta come mezza semigiornata.
 2 Per gli impianti nuovi o modificati le semigiornate di tiro sono determinate sulla
+
 base delle previsioni d’esercizio. Per gli impianti di tiro esistenti le semigiornate di
 tiro devono essere determinate mediante conteggi.
 
@@ -2783,8 +2795,10 @@ tiro devono essere determinate mediante conteggi.
 Determinazione del numero di colpi sparati
 
 1 Per gli impianti di tiro esistenti il numero di colpi Mi per categoria di armi deve
+
 essere determinato mediante rilevamenti dell’attività di tiro.
 2 Qualora per impianti di tiro esistenti non vi siano rilevamenti sufficienti o qualora gli
+
 impianti di tiro siano di nuova costruzione o modificati, il numero di colpi M viene
 determinato sulla base di previsioni relative all’utilizzazione futura.
 
@@ -2803,10 +2817,15 @@ militari
 
 Campo d’applicazione
 
-1 I valori limite di cui alla cifra 2 valgono per il rumore del traffico aereo degli aerodromi militari.
-2 Sono considerati aerodromi militari anche gli aeroporti regionali e i campi d’aviazione civili utilizzati dall’aviazione militare.
+1 I valori limite di cui alla cifra 2 valgono per il rumore del traffico aereo degli aero-
+
+dromi militari.
+2 Sono considerati aerodromi militari anche gli aeroporti regionali e i campi d’avia-
+
+zione civili utilizzati dall’aviazione militare.
 3 Gli elicotteri sono parificati ai velivoli ad elica.
 4 Il rumore prodotto sugli aerodromi militari da officine di riparazione, aziende di
+
 manutenzione e altri impianti d’esercizio simili è equiparato al rumore degli impianti
 dell’industria e delle arti e mestieri (allegato 6 cifra 1).
 
@@ -2880,9 +2899,9 @@ Determinazione del livello di valutazione
 Principi
 
 1 Il livello di valutazione Lr per il rumore degli aerodromi militari viene calcolato a
+
 partire dai livelli di valutazione per il rumore dei voli militari Lrm e civili Lrz, secondo
 la formula seguente:
-
 Lr = 10 · log (100,1 · Lrm + 100,1 · Lrz)
 2 Il livello di valutazione Lrz è determinato giusta l’allegato 5 cifre 3 e 4, analogamente al relativo livello Lr per gli aerodromi civili.
 3 Il livello di valutazione Lrm si calcola a partire dai livelli di valutazione parziali del
@@ -2890,6 +2909,7 @@ rumore dei velivoli a reazione Lrj e ad elica Lrp, secondo la formula seguente:
 
 Lrm = 10 · log (100,1 · Lrj + 100,1 · Lrp)
 4 Il livello di valutazione parziale Lrj è la somma del livello energetico medio Leqj,
+
 ponderato A, prodotto da velivoli a reazione, e della correzione del livello K0 e K1:
 
 Lrj = Leqj + K0 + K1
@@ -2900,7 +2920,9 @@ Lrp = Leqp + K0 + K2
 6 I livelli energetici medi Leqj e Leqp vengono determinati sulla base del numero
 medio orario di movimenti di volo dei velivoli a reazione e di quelli ad elica, calcolato
 separatamente (numero di movimenti nj e np) durante un giorno di traffico medio.
-7 È considerato movimento di volo ogni atterraggio e ogni decollo di velivoli a reazione e ad elica. Le manovre di atterraggio con decollo immediato contano come due
+7 È considerato movimento di volo ogni atterraggio e ogni decollo di velivoli a rea-
+
+zione e ad elica. Le manovre di atterraggio con decollo immediato contano come due
 movimenti di volo.
 
 32
@@ -2909,8 +2931,8 @@ Numero di movimenti di volo nj e np per gli
 aerodromi militari
 
 1 Per gli aerodromi militari esistenti, i numeri di movimenti di volo nj e np si calcolano
-nel modo seguente:
 
+nel modo seguente:
 a.
 
 si determinano, separatamente per velivoli a reazione e ad elica, i sei mesi di
@@ -2943,17 +2965,25 @@ Correzione del livello
 
 1 La correzione del livello K0 è uguale a –8.
 2 La correzione del livello K1 si calcola a partire dal numero annuo di movimenti di
+
 volo di velivoli a reazione Nj, secondo la formula seguente:
 
-K1 = 0 per Nj  15 000
-K1 = 10 · log (Nj/15 000) per Nj  15 000
-3 La correzione del livello K2 si calcola a partire dal numero annuo di movimenti di
+K1 = 0
+K1 = 10 · log (Nj/15 000)
 
+per Nj  15 000
+per Nj  15 000
+
+3 La correzione del livello K2 si calcola a partire dal numero annuo di movimenti di
 volo di velivoli ad elica Np, secondo la formula seguente:
-K2 = 0 per Np  15 000
-K2 = 10 · log (Np/15 000) per Np  15 000
+
+K2 = 0
+K2 = 10 · log (Np/15 000)
 
 42
+
+per Np  15 000
+per Np  15 000
 
 814.41
 
@@ -2969,16 +2999,20 @@ di tiro e d’esercizio militari
 Campo d’applicazione
 
 1 I valori limite d’esposizione di cui alla cifra 2 valgono per il rumore delle piazze
+
 d’armi, di tiro e d’esercizio militari.
 2 Per il rumore del tiro civile su piazze d’armi, di tiro e d’esercizio militari, oltre ai
+
 valori limite d’esposizione di cui alla cifra 2 valgono i valori limite d’esposizione
 secondo l’allegato 7; è fatto salvo il tiro della polizia e del Corpo delle guardie di
 confine.
 3 Il rumore prodotto da officine di riparazione, aziende di manutenzione e altri
+
 impianti d’esercizio simili nonché il rumore del traffico sulle piazze d’armi, di tiro e
 d’esercizio militari è equiparato al rumore degli impianti dell’industria e delle arti e
 mestieri (allegato 6 cifra 1).
 4 Il rumore prodotto dagli elicotteri sulle piazze d’armi, di tiro e d’esercizio militari è
+
 equiparato al rumore degli eliporti (allegato 5 cifre 23 e 5).
 
 2
@@ -3042,9 +3076,12 @@ Principi
 Il livello di valutazione Lr del rumore del tiro sulle piazze d’armi, di tiro e d’esercizio
 militari è calcolato a partire dai livelli dei fenomeni sonori LAE1 e LAE2 nonché dalle
 correzioni del livello K1 e K2 con la formula seguente:
+.
+.
+Lr =10 . log(100.1 L AE1 +100.1 (L AE2 +K1) ) – 10 . log(T) + K2
 
-Lr  10  log(100.1L AE1  100.1(L AE2  K1) )  10  log(T)  K2
 Dove:
+
 Lr
 
 livello di valutazione del rumore delle piazze d’armi, di tiro e d’esercizio
@@ -3079,8 +3116,10 @@ K2
 Determinazione dell’attività di tiro
 
 1 Per le piazze d’armi, di tiro e d’esercizio militari esistenti, il numero di colpi deve
+
 essere determinato mediante rilevamenti sull’arco di tre anni.
 2 Qualora per piazze d’armi, di tiro e d’esercizio militari esistenti non vi siano dati
+
 sufficienti sul numero di colpi o qualora tali impianti siano di nuova costruzione o
 modificati, il numero di colpi è determinato sulla base di previsioni relative all’utilizzazione futura.
 
