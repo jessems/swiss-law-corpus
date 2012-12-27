@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)"
 short: "LSV"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20100801-de-pdf-a.pdf"
+version: "2012-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20121228/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20121228-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -341,6 +341,7 @@ Kosten
 
 Begrenzung der Emissionen, die seine Anlage verursacht.
 2 Muss der Gebäudeeigentümer Schallschutzmassnahmen nach Artikel 10 Absatz 1
+
 treffen, so trägt der Inhaber der Anlage überdies die ausgewiesenen ortsüblichen
 Kosten für:
 a.
@@ -581,9 +582,8 @@ SR 742.144
 Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167).
 AS 2006 3693
-Eingefügt durch Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 3693). Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit
-1. Aug. 2010 (AS 2010 3223).
+Eingefügt durch Ziff. I der V vom 23. Aug. 2006 (AS 2006 3693). Fassung gemäss Ziff. I
+der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
 
 Lärmschutz-Verordnung
 
@@ -1322,33 +1322,33 @@ Art. 45a45
 
 Nationale Übersicht über die Lärmbelastung
 
-1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
-
-Bund überträgt.
-Art. 4646
-
-Geoinformation
-
 Das Bundesamt für Umwelt führt eine nationale Übersicht über die Lärmbelastung.
 Es veröffentlicht eine georeferenzierte Darstellung der Lärmbelastung insbesondere
 für Strassen-, Eisenbahn- und Fluglärm sowie für den Lärm von militärischen Waffen-, Schiess- und Übungsplätzen. Es aktualisiert diese Darstellung mindestens alle
 fünf Jahre.
+Art. 4646
+
+Geoinformation
+
+Das Bundesamt für Umwelt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1
+der Geoinformationsverordnung vom 21. Mai 200847 als Fachstelle des Bundes
+bezeichnet ist.
 
 2. Abschnitt: Übergangsbestimmungen
-Art. 4747
+Art. 4748
 
 Ortsfeste Anlagen und Gebäude
 
 1 Ortsfeste Anlagen gelten als neue ortsfeste Anlagen, wenn der Entscheid, der den
 
 Beginn der Bauarbeiten gestattet, bei Inkrafttreten des Gesetzes noch nicht rechtskräftig ist.
-
 42
 43
 44
 45
 46
 47
+48
 
 SR 743.01
 Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
@@ -1359,6 +1359,7 @@ Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3223).
 Fassung gemäss Anhang 2 Ziff. 9 der V vom 21. Mai 2008 über Geoinformation, in Kraft
 seit 1. Juli 2008 (AS 2008 2809).
+SR 510.620
 Fassung gemäss Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
 (AS 2006 3693).
 
@@ -1379,8 +1380,8 @@ Gesetzes noch nicht rechtskräftig ist.
 
 nur, wenn die Baubewilligung bei Inkrafttreten des Gesetzes noch nicht rechtskräftig
 ist.
-Art. 4848
-Art. 48a49
+Art. 4849
+Art. 48a50
 
 Sanierungen und Schallschutzmassnahmen bei Strassen
 
@@ -1397,22 +1398,22 @@ die projektierten Massnahmen noch nicht ausgeführt wurden; oder
 b.
 
 die Kosten für die ausgeführten Massnahmen dem Bundesamt für Umwelt
-noch nicht in Rechnung gestellt wurden.50
+noch nicht in Rechnung gestellt wurden.51
 
 3 Das erstmalige Gesuch nach Artikel 22 muss Angaben über die nach bisherigem
 
 Recht für Strassensanierungsprojekte zugesicherten Beiträge enthalten.
-Art. 4951
+Art. 4952
 
 3. Abschnitt: Inkrafttreten
 Art. 50
 Diese Verordnung tritt am 1. April 1987 in Kraft.
 
-48
 49
-
 50
+
 51
+52
 
 20
 
@@ -1429,7 +1430,7 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Lärmschutz-Verordnung
 
-Anhang 152
+Anhang 153
 (Art. 10 Abs. 1 und 15 Abs. 1)
 
 Anforderungen an die Schalldämmung von Fenstern
@@ -1471,7 +1472,7 @@ von Eisenbahnen.
 
 anordnen.
 
-52
+53
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
 (AS 2006 3693).
@@ -1482,7 +1483,7 @@ Fassung gemäss Ziff. II Abs. 1 der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 253
+Anhang 254
 (Art. 38 Abs. 3)
 
 Anforderungen an Berechnungsverfahren und Messgeräte
@@ -1518,12 +1519,12 @@ chend dem Stand der Technik geeignete Berechnungsverfahren.
 Messgeräte
 
 Für die Messgeräte, die zur Messung der Lärmimmissionen verwendet werden,
-gelten die Anforderungen der Messmittelverordnung vom 15. Februar 200654 und
+gelten die Anforderungen der Messmittelverordnung vom 15. Februar 200655 und
 der entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements.
 
-53
-
 54
+
+55
 
 22
 
@@ -1636,12 +1637,6 @@ Lr2 = Leq,b + K2
 
 bahnen für den durchschnittlichen Tages- und Nachtverkehr ermittelt.
 
-23
-
-814.41
-
-Schutz des ökologischen Gleichgewichts
-
 32
 
 Durchschnittlicher Tages- und Nachtverkehr
@@ -1649,6 +1644,12 @@ Durchschnittlicher Tages- und Nachtverkehr
 1 Der durchschnittliche Tages- und Nachtverkehr ist der stündliche Verkehr von 06
 
 bis 22 Uhr und von 22 bis 06 Uhr im Jahresmittel.
+23
+
+814.41
+
+Schutz des ökologischen Gleichgewichts
+
 2 Der stündliche Motorfahrzeugverkehr tags (Nt) bzw. nachts (Nn) wird in je zwei
 
 Teilverkehrsmengen Nt1 und Nt2 bzw. Nn1 und Nn2 aufgeteilt.
@@ -1717,7 +1718,7 @@ Nachtverkehrs von Bahnen
 
 Der durchschnittliche Tages- und Nachtverkehr von Bahnen wird wie folgt ermittelt:
 
-24
+35
 
 a.
 
@@ -1727,17 +1728,18 @@ b.
 
 bei Bahnanlagen, die neu erstellt oder geändert werden, anhand von Prognosen über die Entwicklung des Verkehrs.
 
-814.41
-
-Lärmschutz-Verordnung
-
-35
-
 Pegelkorrekturen
 
 1 Die Pegelkorrektur K1 für Motorfahrzeuglärm wird anhand des durchschnittlichen
 
 Tages- und Nachtverkehrs wie folgt berechnet:
+
+24
+
+814.41
+
+Lärmschutz-Verordnung
+
 K1
 K1
 K1
@@ -1862,7 +1864,7 @@ Grundsätze
 1 Der Beurteilungspegel Lr für Eisenbahnlärm wird aus den Teilbeurteilungspegeln
 
 für Fahrlärm (Lr1) und Rangierlärm (Lr2) wie folgt berechnet:
-Lr = 10  log (100,1  Lr1 + 100,1  Lr2)
+Lr = 10  log (1001,  Lr1 + 1001,  Lr2)
 2 Der Teilbeurteilungspegel Lr1 ist die Summe des vom Fahrbetrieb verursachten
 
 A-bewerteten Mittelungspegels Leq,f und der Pegelkorrektur K1:
@@ -1871,16 +1873,15 @@ Lr1 = Leq,f + K1
 
 A-bewerteten Mittelungspegels Leq,r und der Pegelkorrektur K2:
 Lr2 = Leq,r + K2
+4 Die Teilbeurteilungspegel Lr1 und Lr2 werden für den durchschnittlichen Tages-
+
+und Nachtbetrieb ermittelt.
 
 26
 
 814.41
 
 Lärmschutz-Verordnung
-
-4 Die Teilbeurteilungspegel Lr1 und Lr2 werden für den durchschnittlichen Tages-
-
-und Nachtbetrieb ermittelt.
 
 32
 
@@ -1968,7 +1969,7 @@ häufig
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 555
+Anhang 556
 (Art. 40 Abs. 1)
 
 Belastungsgrenzwerte für den Lärm ziviler Flugplätze
@@ -2009,7 +2010,7 @@ II
 III
 IV
 
-55
+56
 
 28
 
@@ -2049,9 +2050,8 @@ Lärmschutz-Verordnung
 
 22
 
-Belastungsgrenzwerte in Lr für den Lärm
-des Gesamtverkehrs von Kleinluftfahrzeugen
-und Grossflugzeugen
+Belastungsgrenzwerte in Lr für den Lärm des Gesamtverkehrs
+von Kleinluftfahrzeugen und Grossflugzeugen
 
 Zusätzlich zu den Belastungsgrenzwerten in Lrk gelten für den Lärm des gesamten
 Verkehrs auf zivilen Flugplätzen, auf denen Grossflugzeuge verkehren, die nachfolgenden Belastungsgrenzwerte:
@@ -2070,7 +2070,7 @@ IV
 
 222
 
-1
+Planungswert
 
 Immissionsgrenzwert
 
@@ -2097,9 +2097,8 @@ Lrt in dB(A)
 70
 75
 
-Belastungsgrenzwerte in Lrn für die erste (22–23 Uhr),
-die zweite (23–24 Uhr) und die letzte Nachtstunde
-(05–06 Uhr)
+Belastungsgrenzwerte in Lrn für die erste (22–23 Uhr), die zweite
+(23–24 Uhr) und die letzte Nachtstunde (05–06 Uhr)
 
 Empfindlichkeitsstufe
 (Art. 43)
@@ -2108,8 +2107,6 @@ I
 II
 III
 IV
-
-Planungswert
 
 Planungswert
 
@@ -2138,17 +2135,11 @@ Lrn in dB(A)
 65
 70
 
-Die höheren Werte gelten für die erste Nachtstunde (22–23 Uhr)
-
-29
-
-814.41
-
-Schutz des ökologischen Gleichgewichts
-
-Belastungsgrenzwerte in L max
+1 Die höheren Werte gelten für die erste Nachtstunde (22–23 Uhr)
 
 23
+
+Belastungsgrenzwerte in L max
 
 Zusätzlich zu den Belastungsgrenzwerten in Lrk gelten für den Lärm des Verkehrs
 auf zivilen Flugplätzen, auf denen ausschliesslich Helikopter verkehren (Helikopterflugplätze), die nachfolgenden Belastungsgrenzwerte in L max:
@@ -2157,6 +2148,37 @@ Empfindlichkeitsstufe
 
 I
 II
+
+Planungswert
+
+Immissionsgrenzwert
+
+Alarmwert
+
+L max in dB(A)
+
+L max in dB(A)
+
+L max in dB(A)
+
+70
+75
+
+75
+80
+
+85
+90
+
+29
+
+814.41
+
+Schutz des ökologischen Gleichgewichts
+
+Empfindlichkeitsstufe
+(Art. 43)
+
 III
 IV
 
@@ -2174,18 +2196,12 @@ L max in dB(A)
 
 L max in dB(A)
 
-70
-75
 80
 85
 
-75
-80
 85
 90
 
-85
-90
 90
 95
 
@@ -2196,9 +2212,10 @@ Grundsätze
 31
 
 1 Der Beurteilungspegel Lrk für den Lärm des Verkehrs von Kleinluftfahrzeugen ist
-die Summe des A-bewerteten Mittelungspegels Leqk und der Pegelkorrektur K:
 
+die Summe des A-bewerteten Mittelungspegels Leqk und der Pegelkorrektur K:
 Lrk = Leqk + K
+
 2 Der Mittelungspegel Leqk wird für die durchschnittliche Zahl der stündlichen Flugbewegungen (Flugbewegungszahl n) für einen Tag mit durchschnittlichem Spitzenbetrieb ermittelt.
 3 Als Flugbewegung zählt jede Landung und jeder Abflug von Kleinluftfahrzeugen.
 
@@ -2209,6 +2226,9 @@ Durchstartmanöver zählen als zwei Flugbewegungen.
 Flugbewegungszahl n bei bestehenden zivilen Flugplätzen
 
 Bei bestehenden zivilen Flugplätzen wird die Flugbewegungszahl n wie folgt ermittelt:
+
+33
+
 a.
 
 Es werden die sechs verkehrsreichsten Monate eines Betriebsjahrs ermittelt.
@@ -2223,15 +2243,10 @@ c.
 
 Aus N1 und N2 wird n durch Mittelung über zwölf Tagesstunden wie folgt
 berechnet:
+
+.
+
 n = (N1 + N2)/24
-
-30
-
-Lärmschutz-Verordnung
-
-33
-
-814.41
 
 Flugbewegungszahl n bei neuen zivilen Flugplätzen
 
@@ -2243,21 +2258,29 @@ gungszahl n anhand von Prognosen über die Verkehrsentwicklung ermittelt.
 lichen Flugbewegungszahl N wie folgt berechnet:
 n = (N  2,4)/(365  12)
 
+30
+
+814.41
+
+Lärmschutz-Verordnung
+
 34
 
 Pegelkorrekturen
 
 Die Pegelkorrektur K wird anhand der jährlichen Flugbewegungszahl N wie folgt
 berechnet:
-K = 0 für N  15 000
-K = 10  log (N/15 000) für N ≥ 15 000
+K=0
+K = l0  log (N/15 000)
 
 4
 41
 
-Ermittlung des Beurteilungspegels Lr für den
-Gesamtverkehr bei zivilen Flugplätzen mit Verkehr
-von Grossflugzeugen
+für N  15 000
+für N ≥ 15 000
+
+Ermittlung des Beurteilungspegels Lr für den Gesamtverkehr
+bei zivilen Flugplätzen mit Verkehr von Grossflugzeugen
 Grundsätze
 
 1 Der Beurteilungspegel Lr für den Lärm des Gesamtverkehrs auf zivilen Flugplät-
@@ -2281,13 +2304,7 @@ der durch den Betrieb von Flugzeugen in der Zeit von 22–23 Uhr, 23–24 Uhr un
 05–06 Uhr im Jahresmittel verursacht wird:
 Lrn = Leqn
 
-31
-
-814.41
-
 42
-
-Schutz des ökologischen Gleichgewichts
 
 Massgeblicher Flugbetrieb
 
@@ -2299,7 +2316,13 @@ anhand von Prognosen über die Flugverkehrsentwicklung bestimmt.
 
 werden der zweiten Nachtstunde (23–24 Uhr) zugerechnet.
 
+31
+
+814.41
+
 5
+
+Schutz des ökologischen Gleichgewichts
 
 Ermittlung des mittleren maximalen Lärmpegels L max
 bei Helikopterflugplätzen
@@ -2428,17 +2451,16 @@ wird, getrennt für den Tag (07 bis 19 Uhr) und die Nacht (19 bis 07 Uhr), aus d
 Teilbeurteilungspegeln Lr,i der einzelnen Lärmphasen wie folgt berechnet:
 Lr = 10  log  100,1  Lr,i
 i
+2 Der Teilbeurteilungspegel Lr,i wird für die durchschnittliche tägliche Dauer der
 
+Lärmphase i wie folgt berechnet:
+Lr,i = Leq,i + K1,i + K2,i + K3,i + 10  log (ti/to)
 33
 
 814.41
 
 Schutz des ökologischen Gleichgewichts
 
-2 Der Teilbeurteilungspegel Lr,i wird für die durchschnittliche tägliche Dauer der
-
-Lärmphase i wie folgt berechnet:
-Lr,i = Leq,i + K1,i + K2,i + K3,i + 10  log (ti/to)
 Dabei bedeuten:
 Leq,i
 K1,i
@@ -2500,14 +2522,11 @@ d.
 für Lärm nach Ziffer 1 Absatz 1 Buchstabe e
 
 5 am Tag,
-10 in der Nacht;
+10 in der Nacht.
 
 2 Die Pegelkorrektur K2 berücksichtigt die Hörbarkeit des Tongehalts des Lärms am
 
 Immissionsort und beträgt:
-
-34
-
 a.
 
 bei nicht hörbarem Tongehalt
@@ -2532,12 +2551,11 @@ bei stark hörbarem Tongehalt
 
 6.
 
-814.41
-
-Lärmschutz-Verordnung
-
 3 Die Pegelkorrektur K3 berücksichtigt die Hörbarkeit des Impulsgehalts des Lärms
+
 am Immissionsort und beträgt:
+
+34
 
 a.
 
@@ -2563,13 +2581,11 @@ bei stark hörbarem Impulsgehalt
 
 6.
 
-35
-
 814.41
 
-Schutz des ökologischen Gleichgewichts
+Lärmschutz-Verordnung
 
-Anhang 756
+Anhang 757
 (Art. 40 Abs. 1)
 
 Belastungsgrenzwerte für den Lärm ziviler Schiessanlagen
@@ -2616,7 +2632,7 @@ weitere Feuerwaffen.
 
 3 Die zivilen Schiessanlagen gelten als öffentlich, soweit auf diesen Schiessübungen
 
-nach den Artikeln 62 und 63 des Militärgesetzes vom 3. Februar 199557 durchgeführt werden.
+nach den Artikeln 62 und 63 des Militärgesetzes vom 3. Februar 199558 durchgeführt werden.
 
 2
 
@@ -2657,28 +2673,26 @@ Lr in dB(A)
 75
 80
 
-Für Lärm von öffentlichen Anlagen nach Ziffer 1 Absatz 4, bei welchen die Waffenkategorien a oder b eine Pegelkorrektur Ki < –15 aufweisen, gelten keine Alarm-
-
-56
+Für Lärm von öffentlichen Anlagen nach Ziffer 1 Absatz 4, bei welchen die Waffenkategorien a oder b eine Pegelkorrektur Ki < –15 aufweisen, gelten keine Alarmwerte. Für solche Anlagen entfallen Schallschutzmassnahmen nach Artikel 15. Die
+ermittelte Pegelkorrektur Ki berechnet sich nach Ziffer 321.
 
 57
 
-36
+58
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 3693). Bereinigt gemäss Ziff. II Abs. 1 der V vom 30. Juni 2010, in Kraft seit
-1. Aug. 2010 (AS 2010 3223).
+Fassung gemäss Ziff. II Abs. 1 der V vom 23. Aug. 2006 (AS 2006 3693).
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3223).
 SR 510.10
+
+35
 
 814.41
 
-Lärmschutz-Verordnung
-
-werte. Für solche Anlagen entfallen Schallschutzmassnahmen nach Artikel 15. Die
-ermittelte Pegelkorrektur Ki berechnet sich nach Ziffer 321.
-
 3
 31
+
+Schutz des ökologischen Gleichgewichts
 
 Ermittlung des Beurteilungspegels
 Grundsätze
@@ -2691,7 +2705,7 @@ Lr  10  log
 
 10
 
-0.1 Lri
+0. 1 Lri
 
 i
 
@@ -2699,21 +2713,23 @@ i
 
 einer Waffenkategorie und der Pegelkorrektur Ki:
 Lri = Li + Ki
-3 Der mittlere Einzelschusspegel Li ist das über die Schusszahlen gewichtete energetische Mittel der energetisch gemittelten Einzelschusspegel Lj eines Waffen- bzw.
-Munitionstyps:
+3 Der mittlere Einzelschusspegel Li ist das über die Schusszahlen gewichtete ener-
 
+getische Mittel der energetisch gemittelten Einzelschusspegel Lj eines Waffen- bzw.
+Munitionstyps:
 Li  10  log
 
- Mi  10
-Mj
+ 10
+ Mj
+Mi
 
-0.1 Lj
+0. 1 Lj
 
 j
 
 4 Der energetisch gemittelte Einzelschusspegel Lj ist anhand von Messungen des
-A-bewerteten Maximalpegels mit der Zeitkonstanten FAST zu ermitteln.
 
+A-bewerteten Maximalpegels mit der Zeitkonstanten FAST zu ermitteln.
 Dabei bedeutet:
 Mj
 
@@ -2743,22 +2759,28 @@ drei Jahren pro Waffenkategorie;
 Dsi
 
 die Anzahl jährlicher Schiesshalbtage an Sonn- und allgemeinen Feiertagen im Durchschnitt von drei Jahren pro Waffenkategorie.
-37
 
-814.41
+2 Bei der Erhebung der Schiesshalbtage und der Anzahl Schüsse werden alle Schies-
 
-Schutz des ökologischen Gleichgewichts
+sen berücksichtigt, die innerhalb von drei Jahren regelmässig stattfinden.
 
-2 Bei der Erhebung der Schiesshalbtage und der Anzahl Schüsse werden alle Schiessen berücksichtigt, die innerhalb von drei Jahren regelmässig stattfinden.
+36
+
+Lärmschutz-Verordnung
 
 322
+
+814.41
 
 Ermittlung der Schiesshalbtage
 
 1 Jedes Schiessen vormittags oder nachmittags, das länger als zwei Stunden dauert,
+
 zählt als Schiesshalbtag. Dauert es zwei Stunden oder weniger lang, so zählt es als
 halber Schiesshalbtag.
-2 Für neue oder geänderte Anlagen werden die Schiesshalbtage anhand von Prognosen über den zu erwartenden Betrieb bestimmt. Bei bestehenden Schiessanlagen sind
+2 Für neue oder geänderte Anlagen werden die Schiesshalbtage anhand von Progno-
+
+sen über den zu erwartenden Betrieb bestimmt. Bei bestehenden Schiessanlagen sind
 die Schiesshalbtage aus Zählungen zu ermitteln.
 
 323
@@ -2766,17 +2788,20 @@ die Schiesshalbtage aus Zählungen zu ermitteln.
 Ermittlung der Schusszahlen
 
 1 Bei bestehenden Schiessanlagen sind die Schusszahlen Mi pro Waffenkategorie
+
 aus Erhebungen über den Schiessbetrieb zu ermitteln.
-2 Fehlen bei bestehenden Schiessanlagen ausreichende Erhebungen oder werden
+2 Fehlen
+
+bei bestehenden Schiessanlagen ausreichende Erhebungen oder werden
 Schiessanlagen neu erstellt oder geändert, wird die Schusszahl M anhand von Prognosen über die künftige Nutzung bestimmt.
 
-38
+37
 
 814.41
 
-Lärmschutz-Verordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 858
+Anhang 859
 (Art. 40 Abs. 1)
 
 Belastungsgrenzwerte für Lärm von Militärflugplätzen
@@ -2785,11 +2810,17 @@ Belastungsgrenzwerte für Lärm von Militärflugplätzen
 Geltungsbereich
 
 1 Die Belastungsgrenzwerte nach Ziffer 2 gelten für den Lärm des Verkehrs auf
+
 Militärflugplätzen.
-2 Als Militärflugplätze gelten auch zivile Regionalflughäfen und Flugfelder, die
+2 Als
+
+Militärflugplätze gelten auch zivile Regionalflughäfen und Flugfelder, die
 militärisch genutzt werden.
+
 3 Helikopter sind den Flugzeugen mit Propellerantrieb gleichgestellt.
-4 Der Lärm von Reparaturwerkstätten, Unterhaltsbetrieben und ähnlichen Betriebsanlagen auf Militärflugplätzen wird dem Lärm von Industrie- und Gewerbeanlagen
+4 Der Lärm von Reparaturwerkstätten, Unterhaltsbetrieben und ähnlichen Betriebs-
+
+anlagen auf Militärflugplätzen wird dem Lärm von Industrie- und Gewerbeanlagen
 gleichgestellt (Anh. 6 Ziff. 1).
 
 2
@@ -2841,20 +2872,20 @@ Zusätzlich zu den Belastungsgrenzwerten in Lr gelten für den Lärm des zivilen
 Verkehrs auf Militärflugplätzen die Belastungsgrenzwerte in Lr nach Anhang 5, im
 Folgenden Lrz genannt.
 
-58
+59
+
+38
 
 Eingefügt durch Ziff. II der V vom 27. Juni 1995 (AS 1995 3694). Bereinigt gemäss
 Ziff. II Abs. 2 der V vom 12. April 2000 (AS 2000 1388) und der V vom 23. Aug. 2006,
 in Kraft seit 1. Nov. 2006 (AS 2006 3693).
 
-39
-
-814.41
+Lärmschutz-Verordnung
 
 3
 31
 
-Schutz des ökologischen Gleichgewichts
+814.41
 
 Ermittlung des Beurteilungspegels
 Grundsätze
@@ -2863,30 +2894,30 @@ Grundsätze
 
 Lr = 10 · log (100,1 · Lrm + 100,1 · Lrz)
 2 Der Beurteilungspegel Lrz wird wie der entsprechende Lr von zivilen Flugplätzen
-
 nach Anhang 5 Ziffern 3 und 4 ermittelt.
-
 3 Der Beurteilungspegel Lrm wird aus den Teilbeurteilungspegeln für den Lärm von
-
 Flugzeugen mit Strahlantrieb Lrj und mit Propellerantrieb Lrp wie folgt berechnet:
-Lrm = 10 · log (100,1 · Lrj + 100,1 · Lrp)
 
+Lrm = 10 · log (100,1 · Lrj + 100,1 · Lrp)
 4 Der Teilbeurteilungspegel Lrj ist die Summe des A-bewerteten Mittelungspegels
 
 Leqj, der durch den Betrieb von Flugzeugen mit Strahlantrieb verursacht wird, und
 den Pegelkorrekturen K0 und K1:
-Lrj = Leqj + K0 + K1
 
+Lrj = Leqj + K0 + K1
 5 Der Teilbeurteilungspegel Lrp ist die Summe des A-bewerteten Mittelungspegels
+
 Leqp, der durch den Betrieb von Flugzeugen mit Propellerantrieb verursacht wird,
 und den Pegelkorrekturen K0 und K2:
-
 Lrp = Leqp + K0 + K2
+
 6 Die Mittelungspegel Leqj und Leqp werden für die durchschnittliche Zahl der
 
 stündlichen Flugbewegungen getrennt nach Flugzeugen mit Strahl- und mit Propellerantrieb (Flugbewegungszahlen nj und np) für einen Tag mit durchschnittlichem
 Betrieb ermittelt.
-7 Als Flugbewegung zählt jeder Abflug und jede Landung von Flugzeugen mit
+7 Als
+
+Flugbewegung zählt jeder Abflug und jede Landung von Flugzeugen mit
 Strahl- und mit Propellerantrieb. Durchstartmanöver zählen als zwei Flugbewegungen.
 
 32
@@ -2898,9 +2929,9 @@ Flugbewegungszahlen nj und np bei Militärflugplätzen
 wie folgt ermittelt:
 a.
 
-es werden die sechs verkehrsreichsten Monate eines Betriebsjahres
-getrennt nach den Flugbewegungen von Flugzeugen mit Strahl- und
-mit Propellerantrieb ermittelt;
+es werden die sechs verkehrsreichsten Monate eines Betriebsjahres getrennt
+nach den Flugbewegungen von Flugzeugen mit Strahl- und mit Propellerantrieb ermittelt;
+
 b.
 
 für diese sechs Monate werden die Zahlen der Flugbewegungen von Flugzeugen mit Strahlantrieb Mj und mit Propellerantrieb Mp ermittelt;
@@ -2911,13 +2942,15 @@ aus Mj und Mp werden durch Mittelung über 130 Tage und zwölf Tagesstunden die 
 nj = Mj/(12 · 130)
 np = Mp/(12 · 130)
 
-40
-
-Lärmschutz-Verordnung
+39
 
 814.41
 
-2 Bei Militärflugplätzen, die neu erstellt oder geändert werden, werden die Flugbewegungszahlen nj und np anhand von Prognosen über die Verkehrsentwicklung
+Schutz des ökologischen Gleichgewichts
+
+2 Bei Militärflugplätzen, die neu erstellt oder geändert werden, werden die Flug-
+
+bewegungszahlen nj und np anhand von Prognosen über die Verkehrsentwicklung
 ermittelt.
 
 33
@@ -2927,20 +2960,27 @@ Pegelkorrekturen
 1 Die Pegelkorrektur K0 beträgt –8.
 2 Die Pegelkorrektur K1 wird anhand der jährlichen Flugbewegungszahl von Flugzeugen mit Strahlantrieb Nj wie folgt berechnet:
 
-K1 = 0 für Nj  15 000
-K1 = 10 · log (Nj/15 000) für Nj  15 000
+K1 = 0
+K1 = 10 · log (Nj/15 000)
+
+für Nj  15 000
+für Nj  15 000
+
 3 Die Pegelkorrektur K2 wird anhand der jährlichen Flugbewegungszahl von Flugzeugen mit Propellerantrieb Np wie folgt berechnet:
 
-K2 = 0 für Np  15 000
-K2 = 10 · log (Np/15 000) für Np  15 000
+K2 = 0
+K2 = 10 · log (Np/15 000)
 
-41
+40
+
+für Np  15 000
+für Np  15 000
 
 814.41
 
-Schutz des ökologischen Gleichgewichts
+Lärmschutz-Verordnung
 
-Anhang 959
+Anhang 960
 (Art. 40 Abs. 1)
 
 Belastungsgrenzwerte für den Lärm militärischer Waffen-,
@@ -2949,13 +2989,20 @@ Schiess- und Übungsplätze
 
 Geltungsbereich
 
-1 Die Belastungsgrenzwerte nach Ziffer 2 gelten für den Schiesslärm auf militärischen Waffen-, Schiess- und Übungsplätzen.
-2 Zusätzlich zu den Belastungsgrenzwerten nach Ziffer 2 gelten die Belastungsgrenzwerte nach Anhang 7 für den Lärm ziviler Schiessen auf militärischen Waffen-, Schiess- und Übungsplätzen; ausgenommen sind Schiessen der Polizei und der
+1 Die Belastungsgrenzwerte nach Ziffer 2 gelten für den Schiesslärm auf militäri-
+
+schen Waffen-, Schiess- und Übungsplätzen.
+2 Zusätzlich zu den Belastungsgrenzwerten nach Ziffer 2 gelten die Belastungs-
+
+grenzwerte nach Anhang 7 für den Lärm ziviler Schiessen auf militärischen Waffen-, Schiess- und Übungsplätzen; ausgenommen sind Schiessen der Polizei und der
 Grenzwache.
-3 Der Lärm von Reparaturwerkstätten, Unterhaltsbetrieben und ähnlichen Betriebsanlagen sowie der Lärm des Verkehrs auf militärischen Waffen-, Schiess- und
+3 Der Lärm von Reparaturwerkstätten, Unterhaltsbetrieben und ähnlichen Betriebs-
+
+anlagen sowie der Lärm des Verkehrs auf militärischen Waffen-, Schiess- und
 Übungsplätzen wird dem Lärm von Industrie- und Gewerbeanlagen gleichgestellt
 (Anh. 6 Ziff. 1).
 4 Der Lärm von Helikoptern auf militärischen Waffen- Schiess- und Übungsplätzen
+
 wird dem Lärm von Helikopterflugplätzen gleichgestellt (Anh. 5 Ziff. 23 und 5).
 
 2
@@ -2997,27 +3044,29 @@ IV
 70
 75
 
-59
-
-42
-
-Eingefügt durch Ziff. II Abs. 2 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3223).
-
-Lärmschutz-Verordnung
-
 3
 31
-
-814.41
 
 Ermittlung des Beurteilungspegels
 Grundsätze
 
 Der Beurteilungspegel Lr für den Schiesslärm von militärischen Waffen-, Schiessund Übungsplätzen wird aus den Schallereignispegeln LAE1 und LAE2 sowie den
 Pegelkorrekturen K1 und K2 wie folgt berechnet:
+.
+.
+Lr =10 . log(100.1 L AE1 +100.1 (L AE2 +K1) ) – 10 . log(T) + K2
 
-Lr  10  log(100.1L AE1  100.1(L AE2  K1) )  10  log(T)  K2
+60
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3223).
+
+41
+
+814.41
+
+Schutz des ökologischen Gleichgewichts
+
 Dabei bedeutet:
 Lr
 
@@ -3049,15 +3098,14 @@ K2
 
 Ermittlung des Schiessbetriebs
 
-1 Bei bestehenden militärischen Waffen-, Schiess- und Übungsplätzen sind die
+1 Bei
+
+bestehenden militärischen Waffen-, Schiess- und Übungsplätzen sind die
 Schusszahlen aus Erhebungen über drei Jahre zu ermitteln.
-2 Fehlen bei bestehenden militärischen Waffen-, Schiess- und Übungsplätzen Angaben über Schusszahlen oder werden solche Anlagen neu erstellt oder geändert, so
+
+2 Fehlen bei bestehenden militärischen Waffen-, Schiess- und Übungsplätzen Anga-
+
+ben über Schusszahlen oder werden solche Anlagen neu erstellt oder geändert, so
 wird die Schusszahl anhand von Prognosen über die künftige Nutzung bestimmt.
 
-43
-
-814.41
-
-44
-
-Schutz des ökologischen Gleichgewichts
+42
