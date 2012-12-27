@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordonnance du 9 mars 2007 sur les services de télécommunication (OST)"
 short: "OST"
 lang: "fr"
-version: "2012-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20121218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20121218-fr-pdf-a.pdf"
+version: "2012-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20121228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20121228-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les services de télécommunication
 784.101.1
 
 (OST)
-du 9 mars 2007 (Etat le 18 décembre 2012)
+du 9 mars 2007 (Etat le 28 décembre 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 2 et 3, 11, al. 3, 12a, al. 1 et 2, 12b, 12c, al. 4, 12d, al. 2, 13a, al. 3,
@@ -277,7 +277,7 @@ conclusion du contrat, puis au moins une fois par année.
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
 Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5821). Les al. 2 et 3 entrent en vigueur le 1er juillet 2010.
+(RO 2009 5821). Les al. 2 et 3 entrent en vigueur le 1er juil. 2010.
 
 Services de télécommunication
 
@@ -1916,7 +1916,7 @@ d.
 la liaison physique entre les installations de télécommunication de différents
 fournisseurs, nécessaire à la liaison des services.
 
-3 ...35
+3 …35
 
 35
 
@@ -2099,11 +2099,8 @@ les faits principaux;
 
 c.36 le formulaire de l’OFCOM, si la demande est motivée par la position dominante de la partie intimée et que celle-ci conteste le fait qu’elle occupe une
 position dominante.
-d.
-
-...37
-
-2 ...38
+d.37 …
+2 …38
 3 L’OFCOM instruit la demande. S’il la juge incomplète ou pas claire, il impartit au
 requérant un court délai supplémentaire pour la régulariser. Il l’avise que si les
 défauts ne sont pas corrigés dans ce délai, il proposera à la ComCom de la déclarer
@@ -2625,7 +2622,9 @@ Services de télécommunication
 
 lement les télécommunications pendant 36 heures au plus lorsqu’ils constatent une
 surcharge de leur réseau. Ils en informent immédiatement l’OFCOM.
-4 Le DETEC peut édicter des prescriptions techniques et administratives sur la
+4 L’OFCOM
+
+peut édicter des prescriptions techniques et administratives sur la
 restriction des télécommunications civiles lors de situations extraordinaires.43
 
 Art. 95
@@ -2676,7 +2675,7 @@ statistique fédérale44.
 43
 44
 
-RO 2012 7265
+RO 2012 7505
 RS 431.011
 
 39
@@ -2881,7 +2880,7 @@ Art. 107
 
 Modification du droit en vigueur
 
-...47
+…47
 
 45
 46
