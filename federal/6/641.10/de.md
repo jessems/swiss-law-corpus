@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG)"
 short: "StG"
 lang: "de"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20120301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20120301-de-pdf-a.pdf"
+version: "2012-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20121228/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20121228-de-pdf-a.pdf"
 format: "pdf"
 ---
 
