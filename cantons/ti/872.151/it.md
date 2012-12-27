@@ -1,130 +1,123 @@
 ---
 jurisdiction: "TI"
 number: "872.151"
-title: "Aiuti diretti Direttive concernenti le prestazioni cantonali per il mantenimento a domicilio di persone anziane o invalide non autosufficienti"
+title: "Direttive sull’aiuto diretto concernente il contributo di sostegno al mantenimento a domicilio"
 lang: "it"
-version: "2006-12-12"
-source: "https://www.lexfind.ch/tolv/125851/it"
+version: "2012-12-28"
+source: "https://www.lexfind.ch/tolv/125865/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22532"
 format: "pdf"
 ---
 
-6.4.5.5.3: Aiuti diretti: Direttive concernenti le prestazioni cantonali per il mantenimento a domicilio di
-persone anziane o invalide non autosufficienti - 24 novembre 2006
+872.151
 
-6.4.5.5.3
-Aiuti diretti
-Direttive concernenti le prestazioni cantonali per il mantenimento
-a domicilio di persone anziane o invalide non autosufficienti
-(del 24 novembre 2006)
-IL DIPARTIMENTO DELLA SANITÀ E DELLA SOCIALITÀ
-Richiamati gli art. 5 e 40 della Legge sull’assistenza e cura a domicilio del 16 dicembre 1997 e l’art. 2 lett. d)
-del relativo Regolamento di applicazione del 27 ottobre 1999, nonché gli art. 15, 16 e 17 della Legge sui
-sussidi cantonali del 22 giugno 1994, sono stabilite le seguenti direttive per la concessione delle prestazioni
-cantonali per il mantenimento a domicilio.
-Beneficiari
-Possono ricevere gli aiuti diretti le persone il cui stato di dipendenza esige l’assistenza da parte di altri per
-poter rimanere al proprio domicilio ed evitare quindi il collocamento in istituti specializzati.
-La frequenza di un centro diurno medicalizzato sussidiato o di un laboratorio protetto non è considerato
-quale collocamento in istituto specializzato. Essa comporta tuttavia la riduzione della prestazione
-proporzionalmente alla frequenza della struttura stessa.
-Chi trascorre la maggior parte delle notti in un istituto specializzato è considerato come persona collocata e
-non ha pertanto diritto al contributo per il mantenimento a domicilio; in particolare non sarà possibile
-cumulare il contributo riconosciuto dalle Prestazioni complementari per il pagamento della retta dell’istituto e
-gli aiuti diretti.
-Lo stato di dipendenza è ritenuto provato nel caso di beneﬁciari dell’Assegno per grandi invalidi; in caso
-contrario esso verrà determinato mediante un formulario di accertamento delle condizioni di dipendenza,
-sentito il parere del medico di fiducia.
-Il diritto all’aiuto diretto ha inoltre validità territoriale, nel senso che le prestazioni di aiuto e assistenza
-devono avvenire nel Cantone.
-I richiedenti devono pure essere residenti nel Cantone Ticino da almeno 3 anni.
-I soggiorni fuori Cantone di breve durata (non più di tre mesi, anche non consecutivi, per anno) non
-interrompono il diritto al contributo per le spese di mantenimento a domicilio.
-A seguito dell’entrata in vigore della 4° revisione della Legge AI, gli aiuti diretti non vengono più concessi a
-persone minorenni.
-Sussidiarietà della prestazione
-Il contributo cantonale per le spese di mantenimento a domicilio è sussidiario ad altre prestazioni sociali
-concesse al medesimo scopo, quali ad esempio l’assegno per grandi invalidi, i contributi riconosciuti dalla
-PC per cure infermieristiche, i contributi giornalieri concessi dalle casse malati per cure a domicilio.
-L’aiuto diretto verrà concesso dopo aver veriﬁcato che non sia stata tralasciata nessuna possibilità per
-usufruire di questi mezzi; essi sono conteggiati nel calcolo per la determinazione della prestazione
-cantonale.
-Gli aiuti soggettivi dei Comuni, se espressamente erogati per il mantenimento a domicilio, sono
-conteggiabili ai fini della determinazione della prestazione cantonale.
-Calcolo della prestazione
-La prestazione è commisurata alla situazione ﬁnanziaria del richiedente ed è determinata in base alla
-tabella di calcolo allestita per la decisione della prestazione complementare, secondo lo schema seguente:
-Fabbisogno secondo la tabella di calcolo PC
-+ Stipendio minimo di un aiuto domestico x percentuale rapportata al grado di dipendenza
-./. Totale redditi secondo la tabella di calcolo PC
+Direttive
+sull’aiuto diretto concernente il contributo di sostegno
+al mantenimento a domicilio
+(del 10 dicembre 2012)
+IL DIPARTIMENTO
+DELLA SANITÀ E DELLA SOCIALITÀ
+Richiamati gli art. 5 e 44 della Legge sull’assistenza e cura a domicilio del 30 novembre 2010, l’art.
+3 lett. d), gli art. 24 - 32 del Regolamento d’applicazione della Legge sull’assistenza e cura a
+domicilio del 31 agosto 2012, nonché gli art. 15, 16 e 17 della Legge sui sussidi cantonali del 22
+giugno 1994, sono stabilite le seguenti direttive per la concessione delle prestazioni cantonali per il
+mantenimento a domicilio.
+Scopo
+Il contributo di sostegno al mantenimento a domicilio ha lo scopo di sostenere finanziariamente la
+scelta di restare a domicilio delle persone anziane o invalide al beneficio di un Assegno per grandi
+invalidi (AGI).
+Calcolo del contributo
+Il contributo è commisurato alla situazione finanziaria del richiedente ed è determinato in base alla
+tabella di calcolo allestita per la decisione delle Prestazioni complementari (PC), secondo lo
+schema seguente:
+Fabbisogno secondo la tabella di calcolo delle PC
++ Stipendio minimo di un aiuto domestico x percentuale rapportata al grado dell’AGI (AGI
+esiguo 25%, AGI medio 62.5%, AGI elevato 100%)
+./. Totale redditi secondo la tabella di calcolo delle PC
 ./. PC
 ./. AGI
-./. Eventuali altre entrate per spese di mantenimento a domicilio (se non già conteggiate nel calcolo PC)
-= Spesa sussidiabile
-x percentuale da stabilire, entro un massimo del 75% come previsto dalla legge
+./. Eventuali altre entrate per spese di mantenimento a domicilio (se non già conteggiate nel
+calcolo delle PC)
+= Spesa che può essere finanziata
+x
+percentuale di riconoscimento stabilita annualmente dall’Ufficio degli anziani e delle cure a
+domicilio (UACD), entro al massimo il 75% previsto dalla Legge sui sussidi cantonali
 ./. AGI (per beneficiari di rendita AI a domicilio)
-= Prestazione cantonale
-====================================================================
-La prestazione è concessa annualmente ed è rinnovabile unicamente su specifica richiesta.
-La prestazione cantonale è calcolata proporzionalmente per le persone che frequentano un centro diurno o
-un laboratorio protetto.
+= Contributo di sostegno al mantenimento a domicilio
+______________________________________________________________________________
+Il contributo è concesso annualmente ed è rinnovabile unicamente su specifica richiesta, che
+dev’essere inoltrata al più tardi entro la metà dell’anno di competenza.
+Eventuali modifiche della situazione finanziaria o del grado di dipendenza dell’AGI vanno
+annunciati tempestivamente all’Ufficio degli anziani e delle cure a domicilio, che effettua un nuovo
+calcolo valido a partire dalla data dell’avvenuta modifica.
+Nella circostanza di mancato annuncio o di annuncio non tempestivo:
+–
+nel caso in cui la modifica implichi un aumento del contributo, l’Ufficio effettua un nuovo
+calcolo valido dalla data dell’annuncio;
+–
+nel caso in cui la modifica implichi una diminuzione o la soppressione del contributo, il nuovo
+calcolo è valido dalla data dell’avvenuta modifica.
+Il contributo è ridotto proporzionalmente per le persone che frequentano regolarmente un centro
+diurno o notturno, un laboratorio o una struttura sociosanitaria con attività di accoglienza diurna.
+Per ogni giorno di frequenza verrà dedotto:
+–
+il 25% del contributo giornaliero per il mantenimento a domicilio, se la durata della
+permanenza non supera le 4 ore giornaliere,
+–
+il 50% del contributo giornaliero per il mantenimento a domicilio se la durata della
+permanenza supera le 4 ore giornaliere.
+Per coloro che soggiornano regolarmente in una struttura sociosanitaria, pur non essendovi
+collocati, per la medesima giornata non sono comulabili il contributo per il mantenimento a
+domicilio con il contributo per la retta riconosciuto dalle Prestazioni complementari.
+1
 
-Per ogni giorno di frequenza del centro o del laboratorio verrà dedotto:
-- il 25% del contributo giornaliero per il mantenimento a domicilio, se la durata della permanenza al centro
-non supera le 4 ore giornaliere,
-- il 50% del contributo giornaliero per il mantenimento a domicilio se la durata della permanenza al centro
-supera le 4 ore giornaliere.
+872.151
 Casi particolari
-Se nella medesima economia domestica vivono più persone aventi diritto alla prestazione per il
-mantenimento a domicilio, la percentuale dello stipendio per l’aiuto domestico riconosciuta a ogni singolo
-richiedente può essere modificata a dipendenza delle reali condizioni di presa a carico.
-Per coloro che non possono richiedere le prestazioni complementari viene allestita una tabella di calcolo
-applicando per analogia le direttive valide per il calcolo delle prestazioni complementari.
-Decorrenza ed estinzione del diritto alla prestazione
-Il diritto all’aiuto diretto nasce il primo giorno del mese in cui è stata presentata la richiesta e se sono
-adempiute tutte le premesse per la sua assegnazione; è in ogni caso esclusa la retroattività.
-Esso si estingue il giorno in cui una di queste premesse non è più adempiuta.
-Sospensione temporanea del diritto alla prestazione
-Nel caso di cessazione temporanea della prestazione di assistenza a domicilio a causa di
-ospedalizzazione, soggiorno in clinica o istituto, per un periodo superiore ai 30 giorni annui anche non
-consecutivi, il diritto alla prestazione viene a cadere a contare dal trentunesimo giorno e potrà essere
-riattivato a partire dal primo giorno del rientro a domicilio.
-Versamento ed eventuale
-restituzione della prestazione
-L’aiuto diretto sarà versato in rate bimestrali anticipate.
-Nel caso di cessazione deﬁnitiva della prestazione di assistenza l’aiuto diretto sarà rideﬁnito pro rata; se gli
-anticipi versati dovessero superare l’importo spettante, la Sezione del sostegno a enti e attività sociali si
-riserva di chiedere, al beneficiario o ai suoi eredi, la restituzione del maggior importo versato.
+Per coloro che non possono richiedere le PC viene allestita una tabella di calcolo applicando per
+analogia le direttive valide per il calcolo delle Prestazioni complementari.
+Versamento
+L’aiuto diretto è versato in rate mensili, entro il 20 del mese di competenza.
 Imposizione fiscale
-La prestazione per il mantenimento a domicilio è soggetta all’imposizione fiscale.
-La stessa è infatti considerata quale reddito per quelle persone a cui viene riversata per le prestazioni di
-cura e assistenza alla persona anziana o invalida.
-Il beneﬁciario dell’aiuto diretto è considerato quale datore di lavoro e come tale tenuto al versamento dei
-contributi AVS/AI/IPG/AD/AF.
-La Sezione del sostegno a enti e attività sociali informa la Divisione delle contribuzioni e l’Istituto delle
-assicurazioni sociali, Ufficio dei contributi dell’avvenuta concessione del contributo.
-Richiesta di assegnazione dell’aiuto diretto
-Per ottenere l’aiuto diretto occorre presentare una richiesta scritta alla Sezione del sostegno a enti e attività
-sociali, viale Oﬃcina 6, 6501 Bellinzona, allegando la tabella di calcolo PC, la decisione di attribuzione
-dell’AGI o in sua assenza un certiﬁcato medico che attesti il bisogno di cure e assistenza, e una
-dichiarazione sull’incasso o meno di altri contributi relativi all’invalidità versati da istituti assicurativi (assegni
-INSAI, contributi Cassa malati, ecc.).
+Il contributo per il mantenimento a domicilio è soggetto ad imposizione fiscale.
+Esso costituisce reddito imponibile del beneficiario nella misura in cui non sia riversato a terzi
+quale compenso per prestazioni finalizzate al mantenimento a domicilio.
+L’Ufficio degli anziani e delle cure a domicilio trasmette in copia le decisioni di concessione del
+contributo alla Divisione delle contribuzioni.
+Assoggettamento alla contribuzione LAVS
+Il contributo per il mantenimento a domicilio è soggetto a contribuzione LAVS nella misura in cui il
+beneficiario lo riversi a terzi in qualità di datore di lavoro.
+L’Ufficio degli anziani e delle cure a domicilio trasmette in copia la decisione di concessione del
+contributo all’Istituto delle assicurazioni sociali, Ufficio dei contributi.
+Richiesta del contributo
+Per ottenere il contributo occorre presentare una richiesta scritta tramite un apposito formulario
+all’Ufficio degli anziani e delle cure a domicilio, viale Officina 6, 6501 Bellinzona, allegando:
+–
+la tabella di calcolo PC;
+–
+la decisione di attribuzione dell’AGI o, nei casi in cui esso non sia ancora stato determinato,
+poiché nell’anno di attesa, l’apposito formulario di valutazione dell’autonomia allestito da un
+assistente sociale o da un operatore sanitario e un certificato medico che attesti il bisogno di
+cure e assistenza.
+L’Ufficio degli anziani e delle cure a domicilio può subordinare l’esame della richiesta a
+complementi d’informazione e documentazione.
 Informazioni
-Ulteriori informazioni si possono ottenere telefonando alla Sezione del sostegno a enti e attività sociali, viale
-Officina 6, 6501 Bellinzona, tel. 091/ 814.70.46.
+Ulteriori informazioni si possono ottenere telefonando all’Ufficio degli anziani e delle cure a
+domicilio, viale Officina 6, 6501 Bellinzona, tel. 091 814 70 46.
 Entrata in vigore
-La presente direttiva è pubblicata sul Bollettino uﬃciale delle leggi e degli atti esecutivi, entra in vigore
-[1]
-immediatamente e si applica a tutte le richieste pendenti.
+La presente direttiva è pubblicata sul Bollettino ufficiale delle leggi e degli atti esecutivi, entra in
+vigore1 immediatamente e si applica a tutte le richieste pendenti.
+Bellinzona, 10 dicembre 2012
+Il Consigliere di Stato:
+P. Beltraminelli
+
 Dipartimento della sanità e della socialità
-La Consigliere di Stato:
-P. Pesenti
-
-Pubblicato nel BU 2006, 503 e 545.
-
 Divisione dell’azione sociale e delle famiglie
-Il Direttore: M. Rossi
+Il Direttore: C. Blotti
 
-[1]
+Pubblicato nel BU 2012, 652.
 
-Entrata in vigore: 12 dicembre 2006 - BU 2006, 503.
+1
+
+2
+
+Entrata in vigore: 28 dicembre 2012 - BU 2012, 652.
