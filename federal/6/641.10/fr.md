@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Loi fédérale du 27 juin 1973 sur les droits de timbre (LT)"
 short: "LT"
 lang: "fr"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20120301-fr-pdf-a.pdf"
+version: "2012-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20121228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20121228-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les droits de timbre
 641.10
 
 (LT)
-du 27 juin 1973 (Etat le 1er mars 2012)
+du 27 juin 1973 (Etat le 28 décembre 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 41bis, al. 1, let. a, et al. 2 et 3, de la constitution1,2
@@ -31,21 +31,20 @@ Art. 1
 a.4 sur l’émission des titres suisses suivants:
 1. actions,
 2. parts sociales de sociétés à responsabilité limitée et de sociétés coopératives;
-2.bis bons de participation5,
+2bis. bons de participation5,
 3. bons de jouissance,
-4. et 5. ...6
+4. et 5.6 …
 b.7 sur la négociation des titres suisses et étrangers ci-après:
 1. obligations,
 2. actions,
-
+3. parts sociales de sociétés à responsabilité limitée et de sociétés coopératives,
 RO 1974 11
 1
 [RS 1 3; RO 1958 371, 1985 1026]. Aux disp. mentionnées correspondent actuellement
 les art. 132, al. 1, et 134 de la Cst. du 18 avril 1999 (RS 101).
 2
-Nouvelle teneur selon le ch. VI 1 de la LF du 24 mars 2000 sur la création et l’adaptation
-de bases légales concernant le traitement de données personnelles, en vigueur depuis
-le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
+Nouvelle teneur selon le ch. VI 1 de la LF du 24 mars 2000 (Traitement de données
+personnelles), en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 3
 FF 1972 II 1275
 4
@@ -67,10 +66,7 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er
 
 Impôts
 
-3.
-
-parts sociales de sociétés à responsabilité limitée et de sociétés coopératives,
-3.bis bons de participation8,
+3bis. bons de participation8,
 4. bons de jouissance,
 5.9 parts de placements collectifs au sens de la loi du 23 juin 2006 sur les
 placements collectifs (LPCC)10,
@@ -85,7 +81,7 @@ sur le paiement de primes d’assurance contre quittance.
 les livres ou autres documents servant à la constatation des actes juridiques tiennent
 lieu de titres.
 
-II. ...
+II. …
 Art. 211
 
 III. Relation avec le droit cantonal
@@ -96,6 +92,7 @@ exonérés ne peuvent être frappés par les cantons de droits de timbre ou de d
 d’enregistrement du même genre. Le Tribunal fédéral connaît en instance unique des
 contestations relatives à cette disposition (art. 116 de la LF d’organisation judiciaire
 du 16 déc. 1943, OJ12).
+
 8
 9
 10
@@ -106,10 +103,11 @@ du 16 déc. 1943, OJ12).
 
 Adaptation de la mod. du 4 oct. 1991 sur le droit des sociétés anonymes (RO 1992 733)
 par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 4 de l’annexe à la LF du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 RS 951.31
-Abrogé par le ch. I de la LF du 5 oct. 1984 (RO 1985 1963; FF 1981 III 705).
+Abrogé par le ch. I de la LF du 5 oct. 1984, avec effet au 1er janv. 1986 (RO 1985 1963;
+FF 1981 III 705).
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
@@ -122,8 +120,8 @@ ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch.
 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
-ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le
-Tribunal fédéral (RS 173.110).
+ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la LF du 17 juin 2005 sur le TF
+(RS 173.110).
 
 Droits de timbre. LF
 
@@ -180,7 +178,7 @@ pas douze mois.19
 Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 322; FF 1999 7145).
 RS 951.31
-Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 4 de l’annexe à la LF du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 RS 210
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
@@ -215,12 +213,9 @@ actions suisses;
 – de bons de jouissance de sociétés suisses. Sont considérés comme bons
 de jouissance les documents portant sur des droits de participation au
 bénéfice net ou au résultat de la liquidation;
-– de bons de participation de sociétés suisses ou d’entreprises commerciales suisses ayant un statut de droit public;22
+– 22 de bons de participation de sociétés suisses ou d’entreprises commerciales suisses ayant un statut de droit public;
 
-b.
-
-…23
-
+b.23 …
 2 Sont assimilés à la création de droits de participation, au sens de l’al. 1, let. a:
 
 a.
@@ -233,7 +228,8 @@ parts sociales de la société coopérative;
 b.24 le transfert de la majorité des actions ou des parts sociales d’une société
 suisse qui est économiquement liquidée ou dont les actifs ont été rendus
 liquides;
-c.
+c.25 …
+Art. 5a26
 
 20
 21
@@ -241,28 +237,30 @@ c.
 23
 24
 25
+26
 
 4
 
-…25
-
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
 (RO 1993 222; FF 1991 IV 481 505).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
 (RO 1993 222; FF 1991 IV 481 505).
-5e tiret introduit par l’art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis
-le 1er juillet 1992 (RO 1992 733; FF 1983 II 757).
-Abrogée par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
-Nouvelle teneur selon l’art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis
-le 1er juillet 1992 (RO 1992 733; FF 1983 II 757).
-Abrogée par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
+Introduit par l’art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+Abrogée par le ch. I de la LF du 4 oct. 1991, avec effet au 1er avril 1993 (RO 1993 222;
+FF 1991 IV 481 505).
+Nouvelle teneur selon l’art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le
+1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+Abrogée par le ch. I de la LF du 4 oct. 1991, avec effet au 1er avril 1993 (RO 1993 222;
+FF 1991 IV 481 505).
+Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505). Abrogé
+par le ch. 2 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), avec effet au 1er mars 2012 (RO 2012 811; FF 2011 4365).
 
 Droits de timbre. LF
 
-641.10
-
-Art. 5a26
 Art. 6
+
+641.10
 
 Exceptions
 
@@ -289,32 +287,36 @@ b.28 la création de droits de participation à des sociétés coopératives ou 
 associés, au sens de l’art. 5, n’excèdent pas un million de francs au total;
 c.29 les droits de participation à des entreprises de transports, créés ou augmentés
 en faveur des pouvoirs publics en raison de leurs contributions d’investissement;
-
-26
-
-27
-28
-29
-30
-
 d.
 
 les droits de participation qui sont créés ou augmentés au moyen de précédents agios et versements des actionnaires ou associés, pour autant que la
 société prouve qu’elle a payé le droit d’émission sur ces agios et versements;
 
-e.
+e.30 …
+f.31 les versements supplémentaires effectués par les actionnaires ou les associés
+au moyen du transfert de réserves de crise selon l’art. 12 de la loi fédérale du
+20 décembre 1985 sur la constitution de réserves de crise bénéficiant d’allégements fiscaux32;
 
-…30
+27
+28
+29
+30
+31
 
-Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505). Abrogé
-par le ch. 2 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), avec effet au 1er mars 2012 (RO 2012 811; FF 2011 4365).
+32
+
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
 (RO 1993 222; FF 1991 IV 481 505).
-Nouvelle teneur selon le ch. II 1 de la loi du 23 mars 2007 sur la réforme de l’imposition
+Nouvelle teneur selon le ch. II 1 de la LF du 23 mars 2007 sur la réforme de l’imposition
 des entreprises II, en vigueur depuis le 1er janv. 2009 (RO 2008 2893; FF 2005 4469).
-Nouvelle teneur selon le ch. II 9 de la loi du 20 mars 2009 sur la réforme des chemins de
+Nouvelle teneur selon le ch. II 9 de la LF du 20 mars 2009 sur la réforme des chemins de
 fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-Abrogée par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
+Abrogée par le ch. I de la LF du 4 oct. 1991, avec effet au 1er avril 1993 (RO 1993 222;
+FF 1991 IV 481 505).
+Introduite par l’art. 24 de la LF du 20 déc. 1985 sur la constitution de réserves de crise
+bénéficiant d’allégements fiscaux, en vigueur depuis le 1er oct. 1988 (RO 1988 1420;
+FF 1984 I 1147).
+RS 823.33
 
 5
 
@@ -322,9 +324,6 @@ Abrogée par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
 
 Impôts
 
-f.31 les versements supplémentaires effectués par les actionnaires ou les associés
-au moyen du transfert de réserves de crise selon l’art. 12 de la loi fédérale du
-20 décembre 1985 sur la constitution de réserves de crise bénéficiant d’allégements fiscaux32;
 g.33 les droits de participation qui sont créés ou augmentés au moyen d’un capital-participation, pour autant que la société prouve qu’elle a payé le droit
 d’émission sur ce capital-participation;
 h.34 les droits de participation émis à titre onéreux lors de la fondation ou de
@@ -342,10 +341,13 @@ avant l’assainissement ainsi que les versements supplémentaires des actionnai
 – les pertes existantes soient éliminées, et que
 – les prestations des actionnaires ou des associés ne dépassent pas
 10 millions de francs au total;
+l.39 les droits de participation qui sont créés ou augmentés par des banques au
+moyen du capital convertible selon l’art. 13, al. 1, de la loi du 8 novembre
+1934 sur les banques40.
+2 Si les conditions de l’exonération ne sont plus remplies, le droit doit être payé sur
 
-31
+les droits de participation existant encore.41
 
-32
 33
 34
 
@@ -353,36 +355,35 @@ avant l’assainissement ainsi que les versements supplémentaires des actionnai
 36
 37
 38
+39
+
+40
+41
 
 6
 
-Introduite par l’art. 24 de la LF du 20 déc. 1985 sur la constitution de réserves de crise
-bénéficiant d’allégements fiscaux, en vigueur depuis le 1er oct. 1988 (RO 1988 1420; FF
-1984 I 1147).
-RS 823.33
-Introduite par l’art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1er juillet 1992
+Introduite par l’art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 Introduite par le ch. I de la LF du 24 mars 1995 (RO 1995 4259; FF 1995 I 85).
 Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 3577; FF 2004 4591).
-Introduite par le ch. II 4 de l’annexe à la loi du 23 juin 2006 sur les placements collectifs,
+Introduite par le ch. II 4 de l’annexe à la LF du 23 juin 2006 sur les placements collectifs,
 en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 RS 951.31
-Introduite par le ch. II 1 de la loi du 23 mars 2007 sur la réforme de l’imposition des
+Introduite par le ch. II 1 de la LF du 23 mars 2007 sur la réforme de l’imposition des
 entreprises II, en vigueur depuis le 1er janv. 2009 (RO 2008 2893; FF 2005 4469).
-Introduite par le ch. II 1 de la loi du 23 mars 2007 sur la réforme de l’imposition des
+Introduite par le ch. II 1 de la LF du 23 mars 2007 sur la réforme de l’imposition des
 entreprises II, en vigueur depuis le 1er janv. 2009 (RO 2008 2893; FF 2005 4469).
+Introduite par le ch. 2 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité
+dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811;
+FF 2011 4365).
+RS 952.0
+Rectification selon l’art. 33, al. 1, LREC (RO 1974 1051): la Commission de rédaction de
+l’Ass. féd. a biffé la partie de la phrase «ou sur les parts de fonds de placement».
 
 Droits de timbre. LF
 
 641.10
-
-l.39 les droits de participation qui sont créés ou augmentés par des banques au
-moyen du capital convertible selon l’art. 13, al. 1, de la loi du 8 novembre
-1934 sur les banques40.
-2 Si les conditions de l’exonération ne sont plus remplies, le droit doit être payé sur
-
-les droits de participation existant encore.41
 
 II. Naissance de la créance fiscale
 Art. 7
@@ -391,11 +392,8 @@ Art. 7
 a.42 pour les actions, les bons de participation et les parts sociales de sociétés à
 responsabilité limitée: lors de l’inscription au registre du commerce de la
 création ou de l’augmentation des droits de participation;
-a.bis43 pour les droits de participation créés sous forme d’augmentation conditionnelle: lors de leur émission;
-b.
-
-…44
-
+abis.43 pour les droits de participation créés sous forme d’augmentation conditionnelle: lors de leur émission;
+b.44 …
 c.
 
 pour les parts sociales de sociétés coopératives: lors de leur création ou de
@@ -410,42 +408,8 @@ e.
 pour les versements supplémentaires et pour le transfert de la majorité des
 droits de participation: lors du versement ou du transfert;
 
-f.45 ...
+f.45 …
 2 …46
-
-39
-
-40
-41
-42
-43
-44
-45
-
-46
-
-Introduite par le ch. 2 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité
-dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811;
-FF 2011 4365).
-RS 952.0
-Rectification selon l’art. 33, al. 1, LREC (RO 1974 1051): la Commission de rédaction de
-l’Ass. féd. a biffé la partie de la phrase «ou sur les parts de fonds de placement».
-Nouvelle teneur selon l’art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis
-le 1er juillet 1992 (RO 1992 733; FF 1983 II 757).
-Introduite par l’art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1er juillet 1992
-(RO 1992 733; FF 1983 II 757).
-Abrogée par le ch. I 3 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
-sociétés (RO 1998 669; FF 1997 II 1058).
-Introduite par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505) .
-Abrogée par le ch. 2 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité
-dans le secteur financier), avec effet au 1er mars 2012 (RO 2012 811; FF 2011 4365).
-Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
-
-7
-
-641.10
-
-Impôts
 
 III. Taux et base de calcul du droit
 Art. 8
@@ -455,6 +419,16 @@ Droits de participation47
 1 Le droit d’émission sur les droits de participation s’élève à 1 pour cent et se cal-
 
 cule:48
+
+42
+43
+44
+45
+
+46
+47
+48
+
 a.
 
 pour la création et l’augmentation de droits de participation: sur le montant
@@ -465,7 +439,28 @@ b.
 
 pour les versements supplémentaires: sur le montant du versement;
 
+Nouvelle teneur selon l’art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le
+1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+Introduite par l’art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+Abrogée par le ch. I 3 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
+sociétés (RO 1998 669; FF 1997 II 1058).
+Introduite par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505) .
+Abrogée par le ch. 2 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité
+dans le secteur financier), avec effet au 1er mars 2012 (RO 2012 811; FF 2011 4365).
+Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er avril 1993 (RO 1993 222;
+FF 1991 IV 481 505).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
+(RO 1993 222; FF 1991 IV 481 505).
+Nouvelle teneur selon le ch. I 3 de LF du 10 oct. 1997 sur la réforme 1997 de l’imposition
+des sociétés, en vigueur depuis le 1er avril 1998 (RO 1998 669; FF 1997 II 1058).
+
+7
+
+641.10
 c.
+
+Impôts
 
 pour le transfert de la majorité des droits de participation: sur la fortune nette
 de la société lors du transfert, mais au moins sur la valeur nominale de tous
@@ -481,24 +476,19 @@ Cas spéciaux
 
 1 Le droit d’émission s’élève:
 
-a.
-
-…50
-
-b.
-
-…51
-
-c.
-
-…52
-
+a.50 …
+b.51 …
+c.52 …
 d.53 sur les bons de jouissance émis gratuitement: à 3 francs par bon de jouissance;
 e.54 sur les droits de participation créés ou augmentés conformément à des décisions de fusion, scission ou transformation d’entreprises individuelles, sociétés commerciales sans personnalité juridique, associations, fondations ou
 entreprises de droit public, dans la mesure où le sujet concerné existait
 depuis au moins cinq ans: à 1 % de la valeur nominale, sous réserve des
-47
-48
+exceptions de l’art. 6, al. 1, let. h; la plus-value fait l’objet d’un décompte
+ultérieur dans la mesure, où au cours des cinq années qui suivent la restructuration, les droits de participation sont aliénés.
+2 Les versements effectués au cours d’un exercice sur le capital social d’une société
+
+coopérative ne sont soumis au droit d’émission que dans la mesure où ils sont supérieurs aux remboursements de capital social effectués durant le même exercice.
+
 49
 50
 51
@@ -508,17 +498,16 @@ depuis au moins cinq ans: à 1 % de la valeur nominale, sous réserve des
 
 8
 
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
-(RO 1993 222; FF 1991 IV 481 505).
-Nouvelle teneur selon le ch. I 3 de LF du 10 oct. 1997 sur la réforme 1997 de l’imposition
-des sociétés, en vigueur depuis le 1er avril 1998 (RO 1998 669; FF 1997 II 1058).
-Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
-Abrogée par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
+Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er avril 1993 (RO 1993 222;
+FF 1991 IV 481 505).
+Abrogée par le ch. I de la LF du 4 oct. 1991, avec effet au 1er avril 1993 (RO 1993 222;
+FF 1991 IV 481 505).
 Abrogée par le ch. I 3 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
 sociétés (RO 1998 669; FF 1997 II 1058).
-Abrogée par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
-Nouvelle teneur selon l’art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis
-le 1er juillet 1992 (RO 1992 733; FF 1983 II 757).
+Abrogée par le ch. I de la LF du 4 oct. 1991, avec effet au 1er avril 1993 (RO 1993 222;
+FF 1991 IV 481 505).
+Nouvelle teneur selon l’art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le
+1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 Introduite par le ch. 6 de l’annexe à la LF du 3 oct. 2003 sur la fusion (RO 2004 2617;
 FF 2000 3995). Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 16 déc. 2005 (Droit
 de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la
@@ -529,11 +518,6 @@ Droits de timbre. LF
 
 641.10
 
-exceptions de l’art. 6, al. 1, let. h; la plus-value fait l’objet d’un décompte
-ultérieur dans la mesure, où au cours des cinq années qui suivent la restructuration, les droits de participation sont aliénés.
-2 Les versements effectués au cours d’un exercice sur le capital social d’une société
-
-coopérative ne sont soumis au droit d’émission que dans la mesure où ils sont supérieurs aux remboursements de capital social effectués durant le même exercice.
 Art. 9a55
 
 IV. Obligation fiscale
@@ -542,7 +526,7 @@ Art. 10
 de transfert de la majorité des droits de participation (art. 5, al. 2, let. b), l’aliénateur
 est responsable solidairement.
 2 …57
-3 et 4 ...58
+3 et 4 …58
 
 V. Echéance de la créance fiscale
 Art. 11
@@ -564,15 +548,17 @@ c.
 
 dans tous les autres cas: trente jours après la naissance de la créance fiscale
 (art. 7).
+
 Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505). Abrogé
 par le ch. 2 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), avec effet au 1er mars 2012 (RO 2012 811; FF 2011 4365).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
 (RO 1993 222; FF 1991 IV 481 505).
-Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
+Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er avril 1993 (RO 1993 222;
+FF 1991 IV 481 505).
 Introduits par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
 Abrogés par le ch. 2 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité
 dans le secteur financier), avec effet au 1er mars 2012 (RO 2012 811; FF 2011 4365).
-Nouvelle teneur selon le ch. II 1 de la loi du 23 mars 2007 sur la réforme de l’imposition
+Nouvelle teneur selon le ch. II 1 de la LF du 23 mars 2007 sur la réforme de l’imposition
 des entreprises II, en vigueur depuis le 1er janv. 2009 (RO 2008 2893; FF 2005 4469).
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la
 stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811;
@@ -642,7 +628,7 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 3577; FF 2004 4591).
 Adaptation de la mod. du 4 oct. 1991 sur le droit des sociétés anonymes (RO 1992 733)
 par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 4 de l’annexe à la LF du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 RS 951.31
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
@@ -650,9 +636,9 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er
 
 Droits de timbre. LF
 
-641.10
-
 b.
+
+641.10
 
 les personnes physiques et morales et les sociétés de personnes suisses, ainsi
 que les établissements et les succursales suisses d’entreprises étrangères qui
@@ -661,26 +647,17 @@ ne tombent pas sous le coup de la let. a, et dont l’activité consiste exclusi
 2. à s’entremettre en tant que conseiller en placement ou gérant de fortune
 dans l’achat et la vente de documents imposables (intermédiaires);
 
-c.
-
-…67
-
+c.67 …
 d.68 les sociétés anonymes, les sociétés en commandites par actions, les sociétés
 à responsabilité limitée et les sociétés coopératives suisses ainsi que les institutions suisses de prévoyance professionnelle et de prévoyance liée qui ne
 tombent pas sous le coup des let. a et b et dont l’actif se compose, d’après le
 dernier bilan, de plus de 10 millions de francs de documents imposables au
 sens de l’al. 2;
-e.
-
-...69
-
-f.70
-
-la Confédération, les cantons et les communes politiques, y compris leurs
+e.69 …
+f.70 la Confédération, les cantons et les communes politiques, y compris leurs
 établissements, pour autant que leurs comptes indiquent des documents
 imposables au sens de l’al. 2 d’une valeur de plus de 10 millions de francs
 ainsi que les institutions suisses d’assurances sociales.71
-
 4 Sont considérées comme des institutions suisses de prévoyance professionnelle et
 
 de prévoyance liée au sens de l’al. 3, let. d:
@@ -709,18 +686,18 @@ b.
 les fondations de libre passage au sens des art. 10, al. 3, et 19 de l’ordonnance du 3 octobre 1994 sur le libre passage74;
 
 RS 952.0
-Abrogée par le ch. I de la LF du 18 mars 2005, avec effet au 1er janv. 2006 (RO 2005
-3577; FF 2004 4591).
+Abrogée par le ch. I de la LF du 18 mars 2005, avec effet au 1er janv. 2006
+(RO 2005 3577; FF 2004 4591).
 Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 3577; FF 2004 4591).
 Introduite par le ch. I de l’AF du 19 mars 1999 concernant des mesures urgentes dans le
 domaine du droit de timbre de négociation (RO 1999 1287; FF 1999 899). Abrogée par le
-ch. I de la LF du 19 mars 2010, avec effet au 1er juillet 2010 (RO 2010 3317; FF 2009
-7909 7917).
+ch. I de la LF du 19 mars 2010, avec effet au 1er juil. 2010 (RO 2010 3317; FF 2009 7909
+7917).
 Introduite par le ch. I de la LF du 15 déc. 2000 instaurant de nouvelles mesures urgentes
 dans le domaine du droit de timbre de négociation (RO 2000 2991; FF 2000 5415).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le 1er janv.
-2006 (RO 2005 3577; FF 2004 4591).
+Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 3577; FF 2004 4591).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
 (RO 1993 222; FF 1991 IV 481 505).
 RS 831.40
@@ -760,10 +737,9 @@ de sociétés coopératives, de bons de participation, de bons de jouissance et
 de parts de placements collectifs au sens de la LPCC79, d’obligations et de
 papiers monétaires suisses, y compris la prise ferme par une banque ou une
 société de participation et la répartition des titres à l’occasion de leur émission ultérieure;
-b.80 l’apport de titres servant à la libération d’actions suisses ou étrangères, de
-parts sociales de sociétés à responsabilité limitée et de sociétés coopératives,
-de bons de participation et de parts de placements collectifs au sens de la
-LPCC;
+b.80 l’apport de titres servant à la libération d’actions, de parts sociales de sociétés à responsabilité limitée et de sociétés coopératives, de bons de participation et de parts de placements collectifs au sens de la LPCC, que ces actions,
+parts ou bons soient suisses ou étrangers;
+c.81 …
 
 75
 76
@@ -777,10 +753,6 @@ LPCC;
 
 12
 
-c.
-
-…81
-
 d.
 
 le commerce de droits de souscription;
@@ -792,18 +764,19 @@ la remise de titres en vue de leur remboursement;
 RS 831.461.3
 Introduit par le ch. I de la LF du 15 déc. 2000 instaurant de nouvelles mesures urgentes
 dans le domaine du droit de timbre de négociation (RO 2000 2991; FF 2000 5415).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le 1er janv.
-2006 (RO 2005 3577; FF 2004 4591).
+Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 3577; FF 2004 4591).
 Introduit par le ch. I de la LF du 15 déc. 2000 instaurant de nouvelles mesures urgentes
 dans le domaine du droit de timbre de négociation (RO 2000 2991; FF 2000 5415).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le 1er janv.
-2006 (RO 2005 3577; FF 2004 4591).
-Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 3577; FF 2004 4591).
+Nouvelle teneur selon le ch. II 4 de l’annexe à la LF du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 RS 951.31
-Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 23 juin 2006 sur les placements
-collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
-Abrogée par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
+Nouvelle teneur selon le ch. II 4 de l’annexe à la LF du 23 juin 2006 sur les placements
+collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379, 2012 7503; FF 2005 5993).
+Abrogée par le ch. I de la LF du 4 oct. 1991, avec effet au 1er avril 1993 (RO 1993 222;
+FF 1991 IV 481 505).
 
 Droits de timbre. LF
 
@@ -846,14 +819,15 @@ Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
 (RO 1993 222; FF 1991 IV 481 505).
 Introduite par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le 1er janv.
-2006 (RO 2005 3577; FF 2004 4591).
+Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 3577; FF 2004 4591).
 Introduite par le ch. 6 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis
-le 1er juillet 2004 (RO 2004 2617; FF 2000 3995).
+le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 Introduite par le ch. 6 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis
-le 1er juillet 2004 (RO 2004 2617; FF 2000 3995).
+le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 RS 642.11
-Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
+Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er avril 1993 (RO 1993 222;
+FF 1991 IV 481 505).
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
 (RO 1993 222; FF 1991 IV 481 505).
 
@@ -939,7 +913,7 @@ Droits de timbre. LF
 
 641.10
 
-4 ...94
+4 …94
 
 Art. 17a95
 
@@ -1011,18 +985,18 @@ Opérations d’émission
 
 Introduit par le ch. I de l’AF du 19 mars 1999 concernant des mesures urgentes dans le
 domaine du droit de timbre de négociation (RO 1999 1287; FF 1999 899). Abrogé par le
-ch. I de la LF du 19 mars 2010, avec effet au 1er juillet 2010 (RO 2010 3317; FF 2009
-7909 7917).
+ch. I de la LF du 19 mars 2010, avec effet au 1er juil. 2010 (RO 2010 3317; FF 2009 7909
+7917).
 Introduit par le ch. I de la LF du 15 déc. 2000 instaurant de nouvelles mesures urgentes
 dans le domaine du droit de timbre de négociation (RO 2000 2991; FF 2000 5415).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le 1er janv.
-2006 (RO 2005 3577; FF 2004 4591).
-Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 3577; FF 2004 4591).
+Nouvelle teneur selon le ch. II 4 de l’annexe à la LF du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
-Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 4 de l’annexe à la LF du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 RS 951.31
-Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 4 de l’annexe à la LF du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 
 15
@@ -1046,7 +1020,7 @@ change étrangers
 1 Si, lors de la conclusion d’une opération sur titres, un des contractants est une ban-
 
 que étrangère ou un agent de change étranger, le demi-droit qui concerne ce contractant n’est pas dû. Il en va de même pour les titres repris ou livrés en tant que contrepartie par une bourse lors de l’exercice de produits dérivés standardisés.
-2 ...102
+2 …102
 
 V. Echéance de la créance fiscale
 Art. 20
@@ -1082,8 +1056,8 @@ Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1
 (RO 1993 222; FF 1991 IV 481 505).
 101 Nouvelle teneur selon le ch. I de la LF du 18 mars 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 3577; FF 2004 4591).
-102 Abrogé par le ch. I de la LF du 19 mars 2010, avec effet au 1er juillet 2010
-(RO 2010 3317; FF 2009 7909 7917).
+102 Abrogé par le ch. I de la LF du 19 mars 2010, avec effet au 1er juil. 2010 (RO 2010 3317;
+FF 2009 7909 7917).
 
 16
 
@@ -1245,8 +1219,8 @@ paiement.
 
 109
 
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis
-le 1er janv. 1996 (RO 1995 4259; FF 1995 I 85).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 4259; FF 1995 I 85).
 110 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 
 19
@@ -1294,8 +1268,8 @@ tion publique sont, dans les limites de ces tâches, astreintes en matière de r
 20
 
 RS 173.110
-Nouvelle teneur selon le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 51 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 Droits de timbre. LF
 
@@ -1345,9 +1319,8 @@ a.
 s’il s’agit de prêter l’assistance prévue à l’art. 32, al. 1, ou de satisfaire à
 l’obligation de dénoncer des actes punissables;
 
-Introduit par le ch. VI 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles, en vigueur depuis
-le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
+Introduit par le ch. VI 1 de la LF du 24 mars 2000 (Traitement de données personnelles),
+en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 
 21
 
@@ -1404,10 +1377,10 @@ rale des contributions rend une décision.116
 
 114
 
-Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avril 1980 concernant l’adaptation
-des dispositions du droit fédéral aux nouvelles dénominations des départements et des
-offices (non publié). Il a été tenu compte de cette modification dans tout le présent texte.
-115 Abrogé par le ch. II 1 de la loi du 23 mars 2007 sur la réforme de l’imposition des
+Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avril 1980 (Nouvelles
+dénominations des départements et des offices; non publié). Il a été tenu compte de cette
+mod. dans tout le texte.
+115 Abrogé par le ch. II 1 de la LF du 23 mars 2007 sur la réforme de l’imposition des
 entreprises II, avec effet au 1er janv. 2009 (RO 2008 2893; FF 2005 4469).
 116 Nouvelle teneur selon le ch. II 26 de la LF du 20 mars 2008 relative à la mise à jour
 formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437;
@@ -1520,15 +1493,15 @@ est ouverte; la production de la créance dans une faillite est réservée.
 
 118
 
-Nouvelle teneur selon le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-119 Abrogé par le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 51 de l’annexe à la LF du 17 juin 2005 sur le TAF,
+en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+119 Abrogé par le ch. 51 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 120 Introduit par le ch. 26 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
-Abrogé par le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-121 Abrogé par le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Abrogé par le ch. 51 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+121 Abrogé par le ch. 51 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 24
 
@@ -1573,20 +1546,33 @@ faire l’objet d’un recours devant le Tribunal administratif fédéral.124
 4 Le recours contre les demandes de sûretés n’a pas d’effet suspensif.125
 5 …126
 
+C. Révision et interprétation de décisions
+Art. 44
+1 Les art. 66 à 69 de la loi fédérale du 20 décembre 1968 sur la procédure adminis-
+
+trative127 sont applicables par analogie à la révision et à l’interprétation des décisions de l’Administration fédérale des contributions.
+
 122
 123
+124
+125
+
+126
+
+127
 
 RS 281.1
 Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis
 le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-124 Nouvelle teneur selon le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-125 Introduit par le ch. 26 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
-Nouvelle teneur selon le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-126 Introduit par le ch. 26 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
-Abrogé par le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 51 de l’annexe à la LF du 17 juin 2005 sur le TAF,
+en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Introduit par le ch. 26 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
+Nouvelle teneur selon le ch. 51 de l’annexe à la LF du 17 juin 2005 sur le TAF,
+en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Introduit par le ch. 26 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
+Abrogé par le ch. 51 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+RS 172.021
 
 25
 
@@ -1594,11 +1580,6 @@ fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 Impôts
 
-C. Révision et interprétation de décisions
-Art. 44
-1 Les art. 66 à 69 de la loi fédérale du 20 décembre 1968 sur la procédure adminis-
-
-trative127 sont applicables par analogie à la révision et à l’interprétation des décisions de l’Administration fédérale des contributions.
 2 …128
 
 Chapitre 6 Dispositions pénales
@@ -1622,34 +1603,11 @@ Art. 46
 droits:
 a.
 
-127
-128
-129
-130
-131
-132
-
-26
-
 en ne satisfaisant pas à l’obligation de s’annoncer comme contribuable, de
 remettre des déclarations, états et relevés, de donner des renseignements et
 de produire des livres, registres et pièces justificatives;
 
-RS 172.021
-Abrogé par le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Nouvelle teneur selon le ch. 8 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RO 1974 1857; FF 1971 I 1017).
-RS 313.0
-Nouvelle teneur selon le ch. 8 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RO 1974 1857; FF 1971 I 1017).
-Abrogés par le ch. 8 de l’annexe au DPA (RO 1974 1857; FF 1971 I 1017).
-
-Droits de timbre. LF
-
 b.
-
-641.10
 
 en donnant des indications inexactes ou en celant des faits importants dans
 une déclaration, un état ou relevé, dans une demande d’exonération, de restitution, de sursis à la perception ou de remise de droits, ou en présentant des
@@ -1657,6 +1615,32 @@ pièces justificatives inexactes à l’appui de faits importants;
 
 c.133 en donnant des renseignements inexacts en qualité de contribuable ou de
 tiers astreint à donner des renseignements;
+
+128
+129
+130
+131
+132
+133
+
+26
+
+Abrogé par le ch. 51 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 8 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RO 1974 1857; FF 1971 I 1017).
+RS 313.0
+Nouvelle teneur selon le ch. 8 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RO 1974 1857; FF 1971 I 1017).
+Abrogés par le ch. 8 de l’annexe au DPA, avec effet au 1er janv. 1975 (RO 1974 1857;
+FF 1971 I 1017).
+Nouvelle teneur selon le ch. 8 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RO 1974 1857; FF 1971 I 1017).
+
+Droits de timbre. LF
+
+641.10
+
 d.
 
 en contrevenant à l’obligation de tenir régulièrement et de conserver des
@@ -1693,19 +1677,15 @@ encourt une amende pouvant aller jusqu’à 5000 francs.
 IV. Dispositions générales
 Art. 48 et 49137
 
-133
 134
 135
-136
-137
 
-Nouvelle teneur selon le ch. 8 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RO 1974 1857; FF 1971 I 1017).
 RS 313.0
 Nouvelle teneur de la dernière phrase selon le ch. 8 de l’annexe au DPA, en vigueur
 depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-RS 311.0
-Abrogés par le ch. 8 de l’annexe au DPA (RO 1974 1857; FF 1971 I 1017).
+136 RS 311.0
+137 Abrogés par le ch. 8 de l’annexe au DPA, avec effet au 1er janv. 1975 (RO 1974 1857;
+FF 1971 I 1017).
 
 27
 
@@ -1757,16 +1737,16 @@ c.
 
 la loi fédérale du 24 juin 1937 complétant et modifiant la législation fédérale
 sur les droits de timbre146.
-
 Nouvelle teneur selon le ch. 8 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RO 1974 1857; FF 1971 I 1017).
 RS 313.0
 Nouvelle teneur selon le ch. 8 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RO 1974 1857; FF 1971 I 1017).
-Abrogé par le ch. I de la LF du 5 oct. 1984 (RO 1985 1963; FF 1981 III 705).
+Abrogé par le ch. I de la LF du 5 oct. 1984, avec effet au 1er janv. 1986 (RO 1985 1963;
+FF 1981 III 705).
 Abrogé par le ch. I 3 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
 sociétés (RO 1998 669; FF 1997 II 1058).
-La modification peut être consultée au RO 1974 11.
+La mod. peut être consultée au RO 1974 11.
 [RS 6 103; RO 1966 385 art. 68 ch. I]
 [RS 6 128]
 [RS 6 168; RO 1966 385 art. 68 ch. II]
