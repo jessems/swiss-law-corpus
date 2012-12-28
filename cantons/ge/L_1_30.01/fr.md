@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30.01"
 title: "Règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176997/fr"
+version: "2012-12-29"
+source: "https://www.lexfind.ch/tolv/176998/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31559"
 format: "pdf"
 ---
@@ -53,6 +53,8 @@ Art. 3 (6) Taxation
 Le département des finances est compétent pour procéder à la taxation prévue à l’article 30J de la loi, ainsi que pour requérir au registre foncier les mentions relatives aux décisions de
 taxation entrées en force. Il fonde notamment ses décisions sur la base des indications pertinentes en matière de mesures d’aménagement du territoire que lui fournit régulièrement le
 département de l'urbanisme.
+Art. 3A (8) Exonération
+L'Etat et les communes sont exonérés de la taxe prévue par l’article 30J de la loi.
 Art. 4 (6) Révision
 1 Le département des finances est compétent pour procéder, le cas échéant, à la révision de la taxe.
 2 Sont de nature à influencer sensiblement les possibilités de mise en valeur du terrain, au sens de l’article 30L de la loi, les éléments postérieurs à la taxation qui ont pour effet de
@@ -94,7 +96,6 @@ décision est publiée dans la Feuille d’avis officielle. (4)
 
 Chapitre III(6) Dispositions finales et transitoires
 Art. 10(6) Entrée en vigueur
-
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
 
 RSG
@@ -120,6 +121,7 @@ Entrée en vigueur
 18.05.2010
 21.08.2012
 03.09.2012
+19.12.2012
 
 25.09.1993
 01.01.1994
@@ -128,6 +130,7 @@ Entrée en vigueur
 18.05.2010
 29.08.2012
 03.09.2012
+29.12.2012
 
 Modifications :
 1. n.t. : 2
@@ -137,3 +140,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 6. n. : 2° cons., chap. I, section 1 du chap. I, ( d. : 1 >> 8) 1, ( d. : 2 >> 9) 2, section 2 du chap. I, 3, 4, 5, 6, 7, chap. II, chap. III, 10
 7. n.t. : rectification selon 7C/1, B 2 05 (9/1)
+8. n. : 3A
