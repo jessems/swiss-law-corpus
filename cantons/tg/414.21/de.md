@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.21"
 title: "Reglement über die Studiengänge Vorschulstufe und Primarstufe der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2009-11-14"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.21/versions/243/show_as_json"
+version: "2012-12-29"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.21/versions/581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17933"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Studiengänge Vorschulstufe und Primarstufe der Pädagogischen Hochschule Thurgau
 
-vom 10.11.2009 (Stand 14.11.2009)
+vom 10.11.2009 (Stand 29.12.2012)
 
 # 1. Allgemeine Bestimmungen
 
@@ -25,11 +25,11 @@ vom 10.11.2009 (Stand 14.11.2009)
 
 ###### § 2 Generelle Zulassung
 
-<sup>1</sup> Wer über eine gymnasiale Matura verfügt, wird ohne Aufnahmeverfahren zum Studium zugelassen.
+<sup>1</sup> Wer über eine gymnasiale Maturität verfügt, wird ohne Aufnahmeverfahren zum Studium zugelassen. \*
 
 <sup>2</sup> Berufsmaturanden und Berufsmaturandinnen, welche eine Ergänzungsprüfung gemäss dem Reglement über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen (Passerellenreglement) bestanden haben, sind wie gymnasiale Maturandinnen und Maturanden zugelassen.
 
-<sup>3</sup> Bei Personen, die über eine ausländische Matura, den Abschluss einer Fachhochschule oder ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom verfügen, kann die Schulleitung zusätzliche Leistungen verlangen. Sie erlässt entsprechende Richtlinien.
+<sup>3</sup> Bei Personen, die über eine ausländische Maturität, den Abschluss einer Fachhochschule oder ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom verfügen, kann die Schulleitung zusätzliche Leistungen verlangen. Sie erlässt entsprechende Richtlinien. \*
 
 <sup>4</sup> Zum Studiengang Vorschulstufe wird ohne Aufnahmeverfahren auch zugelassen, wer über ein Diplom einer anerkannten dreijährigen Diplom- oder Fachmittelschule verfügt.
 
@@ -44,8 +44,8 @@ vom 10.11.2009 (Stand 14.11.2009)
 <sup>1</sup> Nach erfolgreichem Durchlaufen eines Aufnahmeverfahrens wird zugelassen, wer über eine der folgenden Vorbildungen verfügt:
 
 - 1. Diplom einer dreijährigen Diplom-, Fach- oder Handelsmittelschule;
-- 2. Berufsmatura;
-- 3. mindestens dreijährige Berufslehre und mehrjährige Berufserfahrung.
+- 2. \* Berufsmaturität;
+- 3. \* Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung und mehrjährige Berufserfahrung.
 
 <sup>2</sup> Das Aufnahmeverfahren umfasst
 
@@ -81,6 +81,21 @@ vom 10.11.2009 (Stand 14.11.2009)
 
 <sup>6</sup> Die Pädagogische Hochschule Thurgau kann das Allgemeinbildende Studienjahr im Rahmen der gesetzlichen und reglementarischen Vorgaben extern durchführen lassen und hierzu Vereinbarungen treffen. Die Detailregelung erfolgt durch die Schulleitung.
 
+###### § 6a \* Zulassung sur dossier
+
+<sup>1</sup> Nach bestandener Prüfung sur dossier wird zugelassen, wer über folgende Voraussetzungen verfügt:
+
+- 1. Mindestalter 30 Jahre;
+- 2. Berufsmaturität oder gleichwertige Vorbildung;
+- 3. nachgewiesene Berufstätigkeit im Umfang von 300 Stellenprozenten nach Abschluss der Ausbildung; dieser Umfang kann auf Berufstätigkeiten im Zeitraum von maximal sieben Jahren verteilt sein.
+
+<sup>2</sup> Die Prüfung sur dossier umfasst:
+
+- 1. eine Standortbestimmung zur Abklärung der Voraussetzungen;
+- 2. eine Prüfung, in der die Kandidaten und Kandidatinnen den Nachweis ihrer Studierfähigkeit zu erbringen haben.
+
+<sup>3</sup> Der Prorektor oder die Prorektorin Lehre ist zuständig für die Organisation und Durchführung der Prüfung sur dossier. Die Schulleitung erlässt dazu entsprechende Richtlinien.
+
 ###### § 7 Zulassung von Personen mit Wohnsitz im Ausland
 
 <sup>1</sup> Die Zahl der zu Studium oder Aufnahmeverfahren zugelassenen Personen mit Wohnsitz im Ausland ist beschränkt. Sie wird jährlich vom Schulrat festgelegt.
@@ -89,7 +104,7 @@ vom 10.11.2009 (Stand 14.11.2009)
 
 <sup>1</sup> Die Zuweisung erfolgt in der Regel in das erste Studienjahr. Abweichungen sind namentlich in folgenden Fällen möglich:
 
-- 1. ins zweite Studienjahr kann eintreten, wer über eine Matura der Pädagogischen Maturitätsschule Kreuzlingen und eine Bescheinigung über die erfolgreich absolvierte pädagogische Grundausbildung verfügt;
+- 1. \* ins zweite Studienjahr kann eintreten, wer über eine Maturität der Pädagogischen Maturitätsschule Kreuzlingen und eine Bescheinigung über die erfolgreich absolvierte pädagogische Grundausbildung verfügt;
 - 2. wer aus einer anderen Lehrerbildungsinstitution an die Pädagogische Hochschule Thurgau wechselt, wird anhand der Vorkenntnisse einem Studienjahr zugewiesen; bei bestehenden Lücken in einzelnen Fächern ordnet der Prorektor oder die Prorektorin Lehre Auflagen zu deren Behebung an.
 
 ###### § 9 Wartefrist
@@ -194,7 +209,9 @@ vom 10.11.2009 (Stand 14.11.2009)
 - 3. Referat;
 - 4. Präsentation;
 - 5. schriftliche Arbeit;
-- 6. praktische Arbeit.
+- 6. \* praktische Arbeit;
+- 7. \* Portfolio;
+- 8. \* Präsenzleistungen.
 
 <sup>2</sup> Sie können aus mehreren Teilen mit verschiedenen Formen bestehen.
 
@@ -224,6 +241,8 @@ vom 10.11.2009 (Stand 14.11.2009)
 
 <sup>3</sup> Wird in einer Modulwiederholung der Leistungsnachweis nicht erfüllt, ist eine erneute Wiederholung des Leistungsnachweises nicht möglich.
 
+<sup>3<sup>bis</sup></sup> Bei einem nicht bestandenen Praktikum ist eine Wiederholung des Leistungsnachweises nicht möglich. Das Nichtbestehen führt zur einmaligen Modulwiederholung. \*
+
 <sup>4</sup> Der Prorektor oder die Prorektorin Lehre kann auf Antrag der für den Leistungsnachweis verantwortlichen Dozenten oder Dozentinnen Ausnahmen erlauben und gleichzeitig Auflagen oder andere Massnahmen anordnen.
 
 <sup>5</sup> Die Schulleitung regelt weitere Details durch Richtlinien.
@@ -238,7 +257,9 @@ vom 10.11.2009 (Stand 14.11.2009)
 
 ###### § 25 Anerkennung von Ausbildungsteilen
 
-<sup>1</sup> Der Prorektor oder die Prorektorin Lehre entscheidet über die Anerkennung von Ausbildungsteilen, die an anderen Hochschulen erbracht wurden.
+<sup>1</sup> Der Prorektor oder die Prorektorin Lehre entscheidet über die Anerkennung von bereits absolvierten formalen Bildungsleistungen sowie von nicht formal erworbenen Kompetenzen. \*
+
+<sup>2</sup> Die Schulleitung regelt das Anrechnungsverfahren durch Richtlinien. \*
 
 # 4. Zwischenabschlüsse
 
@@ -362,6 +383,18 @@ ABl. 46/2009
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 10.11.2009 | 14.11.2009 | Erstfassung | ABl. 46/2009 |
+| § 2 Abs. 1 | 16.11.2012 | 29.12.2012 | geändert | 51/2012 |
+| § 2 Abs. 3 | 16.11.2012 | 29.12.2012 | geändert | 51/2012 |
+| § 4 Abs. 1, 2. | 16.11.2012 | 29.12.2012 | geändert | 51/2012 |
+| § 4 Abs. 1, 3. | 16.11.2012 | 29.12.2012 | geändert | 51/2012 |
+| § 6a | 16.11.2012 | 29.12.2012 | eingefügt | 51/2012 |
+| § 8 Abs. 1, 1. | 16.11.2012 | 29.12.2012 | geändert | 51/2012 |
+| § 20 Abs. 1, 6. | 16.11.2012 | 29.12.2012 | geändert | 51/2012 |
+| § 20 Abs. 1, 7. | 16.11.2012 | 29.12.2012 | eingefügt | 51/2012 |
+| § 20 Abs. 1, 8. | 16.11.2012 | 29.12.2012 | eingefügt | 51/2012 |
+| § 22 Abs. 3<sup>bis</sup> | 16.11.2012 | 29.12.2012 | eingefügt | 51/2012 |
+| § 25 Abs. 1 | 16.11.2012 | 29.12.2012 | geändert | 51/2012 |
+| § 25 Abs. 2 | 16.11.2012 | 29.12.2012 | eingefügt | 51/2012 |
 
 [^1]: 414.2
 [^2]: Aufhebung bisherigen Rechtes, ABl. 2009, Seite 3019.
