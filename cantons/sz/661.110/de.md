@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "661.110"
 title: "Verordnung über Ausbildungsbeiträge"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/82222/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/82225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16683"
 format: "pdf-layout"
 ---
@@ -53,9 +53,9 @@ beschliesst:
 
 <sup>2</sup> Der einmal begründete stipendienrechtliche Wohnsitz bleibt bis zum Erwerb eines neuen bestehen.
 
-###### § 5 b) Abgeleiteter Wohnsitz
+###### § 5[^3] b) Abgeleiteter Wohnsitz
 
-Die Person, die um Ausbildungsbeiträge nachsucht, hat stipendienrechtlichen Wohnsitz im Kanton, wenn sich der zivilrechtliche Wohnsitz der Eltern oder des Elternteils, der zuletzt die elterliche Sorge innehatte, hier befindet oder die zuletzt zuständige Vormundschaftsbehörde hier ihren Sitz hat.
+Die Person, die um Ausbildungsbeiträge nachsucht, hat stipendienrechtlichen Wohnsitz im Kanton, wenn sich der zivilrechtliche Wohnsitz der Eltern oder des Elternteils, der zuletzt die elterliche Sorge innehatte, hier befindet oder die zuletzt zuständige Kindes- und Erwachsenenschutzbehörde hier ihren Sitz hat.
 
 ###### § 6 c) Eigener Wohnsitz
 
@@ -178,7 +178,7 @@ Wer Ausbildungsbeiträge bezieht, ist verpflichtet, dem zuständigen Amt Änderu
 
 ###### § 20 Verfahren, Rechtsmittel
 
-Verfahren und Rechtsmittel richten sich nach der Verordnung über die Verwaltungsrechtspflege.[^3]
+Verfahren und Rechtsmittel richten sich nach der Verordnung über die Verwaltungsrechtspflege.[^4]
 
 # V. Übergangs- und Schlussbestimmungen
 
@@ -192,7 +192,7 @@ Der Regierungsrat erlässt die Ausführungsvorschriften zu dieser Verordnung.
 
 ###### § 23 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 12. September 1975 über die Gewährung von Stipendien und Studiendarlehen[^4] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 12. September 1975 über die Gewährung von Stipendien und Studiendarlehen[^5] aufgehoben.
 
 ###### § 24 Referendum, Inkrafttreten
 
@@ -200,10 +200,11 @@ Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 12. September 19
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^5]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^6]
 
-[^1]: Abl 2002 925.
+[^1]: GS 20-214 mit Änderungen vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch (GS 23-14l).
 [^2]: SRSZ 100.000.
-[^3]: SRSZ 234.110.
-[^4]: GS 16-706, 17-847.
-[^5]: Am 1. Juli 2003 in Kraft getreten (Abl 2003 738).
+[^3]: Fassung vom 14. September 2011.
+[^4]: SRSZ 234.110.
+[^5]: GS 16-706, 17-847.
+[^6]: Am 1. Juli 2003 in Kraft getreten (Abl 2003 738). Änderungen vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962) in Kraft getreten.
