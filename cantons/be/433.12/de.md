@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/131517/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/131526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -566,13 +566,13 @@ Art. 47
 1 Die zuständigen Organe der Mittelschulen und die Eltern sind soweit nötig zur gegenseitigen Information
 
 über die schulischen Leistungen und das Verhalten der Schülerinnen und Schüler berechtigt und
-verpflichtet, unabhängig davon, ob diese mündig oder unmündig sind.
+verpflichtet, unabhängig davon, ob diese voll- oder minderjährig [Fassung vom 1. 2. 2012] sind.
 2 Sorgen Eltern für den Unterhalt der Schülerinnen und Schüler, sind sie angemessen in das
 
 Schulgeschehen einzubeziehen.
-3 Eltern von unmündigen Schülerinnen und Schülern sind zur Zusammenarbeit mit der Mittelschule
+3 Eltern von minderjährigen [Fassung vom 1. 2. 2012] Schülerinnen und Schülern sind zur Zusammenarbeit
 
-verpflichtet.
+mit der Mittelschule verpflichtet.
 4 Die den Eltern übertragenen Rechte und Pflichten werden von den im Schweizerischen Zivilgesetzbuch
 
 [SR 210] bezeichneten Personen und nach dessen Bestimmungen wahrgenommen.
@@ -938,3 +938,6 @@ zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnu
 1.2.2011 G
 über den Finanz- und Lastenausgleich, BAG 11–105 (II.), in Kraft am 1. 8. 2012 [RRB Nr. 2206 vom 21. 12.
 2011; BAG 12–11]
+
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
