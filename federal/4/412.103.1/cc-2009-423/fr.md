@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/423"
 title: "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)"
 short: "OMPr"
 lang: "fr"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20090801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20090801-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la maturité professionnelle fédérale
 412.103.1
 
 (OMPr)
-du 24 juin 2009 (Etat le 1er août 2009)
+du 24 juin 2009 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 25, al. 5, de la loi fédérale du 13 décembre 2002 sur la formation
@@ -61,7 +61,7 @@ La maturité professionnelle fédérale comprend:
 a.
 
 une formation professionnelle initiale sanctionnée par un certificat fédéral de
-capacité, et
+capacité; et
 
 b.
 
@@ -130,9 +130,8 @@ Mode d’acquisition de la formation
 1 La formation générale approfondie qui mène à la maturité professionnelle est
 
 suivie dans des filières de formation reconnues.
-2 L’Office
+2 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)2
 
-fédéral de la formation professionnelle et de la technologie (OFFT)
 réglemente l’examen fédéral de maturité professionnelle pour les titulaires d’un
 certificat fédéral de capacité qui n’ont pas suivi de filière de formation reconnue.
 Art. 5
@@ -158,6 +157,8 @@ générale approfondie.
 
 2
 
+2
+
 a.
 
 la formation à la pratique professionnelle;
@@ -169,6 +170,13 @@ les cours interentreprises;
 c.
 
 le temps de présence à l’école;
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+Maturité professionnelle fédérale
+
+412.103.1
 
 d.
 
@@ -177,10 +185,6 @@ le temps moyen requis pour l’étude personnelle et pour les travaux individuel
 e.
 
 les contrôles de connaissances et les procédures de qualification.
-
-Maturité professionnelle fédérale
-
-412.103.1
 
 4 L’enseignement
 
@@ -253,14 +257,15 @@ mathématiques.
 3 Les objectifs de formation dans les branches du domaine fondamental sont définis
 
 en fonction des exigences des formations professionnelles initiales et des domaines
-d’études apparentés des hautes écoles spécialisées et sont différenciés en conséquence.
 
 3
 
 412.103.1
-Art. 9
 
 Formation professionnelle
+
+d’études apparentés des hautes écoles spécialisées et sont différenciés en conséquence.
+Art. 9
 
 Domaine spécifique
 
@@ -342,15 +347,15 @@ Travail interdisciplinaire
 
 de formation est consacré au développement de compétences méthodologiques
 d’approche interdisciplinaire et de résolution de problèmes.
-2 Le travail interdisciplinaire est encouragé et pratiqué régulièrement dans l’ensei-
-
-gnement des trois domaines, en particulier dans le cadre de petits projets, de prestations en matière de transfert, de la gestion de projets et de la communication.
 4
 
 Maturité professionnelle fédérale
 
 412.103.1
 
+2 Le travail interdisciplinaire est encouragé et pratiqué régulièrement dans l’ensei-
+
+gnement des trois domaines, en particulier dans le cadre de petits projets, de prestations en matière de transfert, de la gestion de projets et de la communication.
 3 Les prestations fournies dans le cadre du travail interdisciplinaire font l’objet de
 
 notes séparées. Celles-ci sont comprises dans la note attribuée au travail interdisciplinaire en vertu de l’art. 24, al. 5.
@@ -360,7 +365,7 @@ rent un travail interdisciplinaire centré sur un projet. Ce travail fait partie
 de l’examen de maturité professionnelle et se rapporte:
 a.
 
-au monde du travail, et
+au monde du travail; et
 
 b.
 
@@ -374,7 +379,7 @@ Art. 12
 
 Plan d’études cadre
 
-1 L’OFFT édicte un plan d’études cadre.
+1 Le SEFRI édicte un plan d’études cadre.
 2 Le plan d’études cadre fixe:
 
 a.
@@ -419,10 +424,6 @@ professionnelle initiale terminée avec succès.
 2 Les filières de formation suivies pendant la formation professionnelle initiale sont
 
 coordonnées avec l’enseignement des connaissances professionnelles.
-3 Dans ce type de filières, l’enseignement menant à la maturité professionnelle ne
-
-peut pas être dispensé au début de la formation professionnelle initiale sous la forme
-d’un enseignement par blocs.
 
 5
 
@@ -430,6 +431,10 @@ d’un enseignement par blocs.
 
 Formation professionnelle
 
+3 Dans ce type de filières, l’enseignement menant à la maturité professionnelle ne
+
+peut pas être dispensé au début de la formation professionnelle initiale sous la forme
+d’un enseignement par blocs.
 4 Si l’enseignement menant à la maturité professionnelle est suivi à temps complet
 
 après la formation professionnelle initiale, il s’étend au minimum sur deux
@@ -471,14 +476,25 @@ Appréciation des prestations et établissement des notes
 
 1 Les prestations sont appréciées conformément à l’art. 34, al. 1, de l’ordonnance du
 
-19 novembre 2003 sur la formation professionnelle2.
+19 novembre 2003 sur la formation professionnelle3.
 2 Les notes qui correspondent à la moyenne de plusieurs prestations ayant fait l’objet
 
 d’une appréciation sont arrondies à des notes entières ou à des demi-notes.
 3 La note globale correspond à la moyenne, arrondie à la première décimale, de
 
 toutes les notes prises en compte.
+
+3
+
+6
+
+RS 412.101
+
+Maturité professionnelle fédérale
+
 Art. 17
+
+412.103.1
 
 Promotion
 
@@ -489,16 +505,6 @@ un bulletin.
 2 À la fin de chaque semestre, elle décide de l’admission au semestre suivant sur la
 
 base du bulletin.
-2
-
-6
-
-RS 412.101
-
-Maturité professionnelle fédérale
-
-412.103.1
-
 3 Les notes obtenues dans les branches enseignées comptent pour la promotion; la
 
 note du travail interdisciplinaire ne compte pas.
@@ -511,7 +517,7 @@ la note globale est égale ou supérieure à 4;
 b.
 
 la somme des écarts entre les notes insuffisantes et la note 4 est inférieure ou
-égale à 2, et
+égale à 2; et
 
 c.
 
@@ -561,7 +567,12 @@ l’ensemble du canton.
 2 Les enseignants qui dispensent l’enseignement préparent l’examen de maturité pro-
 
 fessionnelle et le font passer.
+7
+
+412.103.1
 Art. 21
+
+Formation professionnelle
 
 Examens finaux
 
@@ -569,17 +580,11 @@ Examens finaux
 
 a.
 
-les quatre branches du domaine fondamental, et
+les quatre branches du domaine fondamental; et
 
 b.
 
 les deux branches du domaine spécifique.
-
-7
-
-412.103.1
-
-Formation professionnelle
 
 2 Les cantons engagent des experts pour l’évaluation des examens finaux.
 3 Les examens finaux écrits sont préparés et validés à l’échelle régionale.
@@ -601,7 +606,7 @@ Art. 23
 
 Diplômes de langue reconnus
 
-L’OFFT peut reconnaître des diplômes de langues étrangères. Dans ce cas, le
+Le SEFRI peut reconnaître des diplômes de langues étrangères. Dans ce cas, le
 diplôme remplace tout ou partie de l’examen final dans la branche correspondante.
 Art. 24
 
@@ -628,16 +633,20 @@ du processus d’élaboration, du produit final et de la présentation.
 7 L’art. 16 s’applique par analogie à l’appréciation des prestations et au calcul des
 
 notes.
+
+8
+
+Maturité professionnelle fédérale
+
 Art. 25
+
+412.103.1
 
 Critères de réussite
 
 1 Sont prises en compte comme critères de réussite de l’examen de maturité profes-
 
 sionnelle:
-
-8
-
 a.
 
 les notes obtenues dans les branches du domaine fondamental;
@@ -646,8 +655,6 @@ b.
 
 les notes obtenues dans les branches du domaine spécifique;
 
-Maturité professionnelle fédérale
-
 c.
 
 les notes obtenues dans les branches du domaine complémentaire;
@@ -655,8 +662,6 @@ les notes obtenues dans les branches du domaine complémentaire;
 d.
 
 la note obtenue pour le travail interdisciplinaire.
-
-412.103.1
 
 2 Les conditions de promotion fixées à l’art. 17, al. 4, s’appliquent par analogie.
 
@@ -712,7 +717,13 @@ pour l’obtenir.
 2 L’autorité cantonale fixe l’étendue et l’organisation des examens de remplacement
 
 nécessaires ainsi que les dispositions applicables aux situations particulières.
+
+9
+
+412.103.1
 Art. 28
+
+Formation professionnelle
 
 Certificat fédéral de maturité professionnelle
 
@@ -730,11 +741,6 @@ les notes des branches du domaine fondamental;
 c.
 
 les notes des branches du domaine spécifique;
-9
-
-412.103.1
-
-Formation professionnelle
 
 d.
 
@@ -761,7 +767,7 @@ le titre protégé selon le certificat fédéral de capacité.
 qui portent sur les langues, a lieu dans d’autres langues que la première langue
 nationale, l’attestation de notes le mentionne en indiquant les autres langues dans
 lesquelles il a eu lieu.
-3 L’OFFT veille à ce que les certificats fédéraux de maturité professionnelle soient
+3 Le SEFRI veille à ce que les certificats fédéraux de maturité professionnelle soient
 
 présentés de manière uniforme dans toute la Suisse.
 
@@ -800,37 +806,39 @@ e.
 
 les enseignants sont suffisamment qualifiés.
 
-3 Les demandes de reconnaissance sont présentées à l’OFFT par l’autorité cantonale.
-4 L’OFFT décide de la reconnaissance après avoir consulté la Commission fédérale
+3 Les demandes de reconnaissance sont présentées au SEFRI par l’autorité cantona-
+
+le.
+4 Le SEFRI décide de la reconnaissance après avoir consulté la Commission fédérale
 
 de la maturité professionnelle.
-Art. 30
-
-Annulation de la reconnaissance
-
-1 Si une filière de formation reconnue par la Confédération ne répond plus aux
-
-exigences requises, l’OFFT octroie un délai au prestataire pour remédier aux lacunes
-constatées.
-2 S’il n’est pas remédié aux lacunes avant l’échéance du délai imparti et conformé-
-
-ment aux conditions fixées, l’OFFT annule la reconnaissance.
-3 L’OFFT consulte au préalable l’autorité cantonale compétente et la Commission
-
-fédérale de la maturité professionnelle.
 
 10
 
 Maturité professionnelle fédérale
 
-Art. 31
+Art. 30
 
 412.103.1
+
+Annulation de la reconnaissance
+
+1 Si une filière de formation reconnue par la Confédération ne répond plus aux
+
+exigences requises, le SEFRI octroie un délai au prestataire pour remédier aux
+lacunes constatées.
+2 S’il n’est pas remédié aux lacunes avant l’échéance du délai imparti et conformé-
+
+ment aux conditions fixées, le SEFRI annule la reconnaissance.
+3 Le SEFRI consulte au préalable l’autorité cantonale compétente et la Commission
+
+fédérale de la maturité professionnelle.
+Art. 31
 
 Qualification du corps enseignant
 
 Les exigences minimales définies aux art. 40, 42, 43, 46, 48 et 49 de l’ordonnance
-du 19 novembre 2003 sur la formation professionnelle3 s’appliquent à la qualification des enseignants des filières de formation de la maturité professionnelle
+du 19 novembre 2003 sur la formation professionnelle4 s’appliquent à la qualification des enseignants des filières de formation de la maturité professionnelle
 fédérale.
 
 Section 7
@@ -841,7 +849,7 @@ Art. 32
 
 Confédération
 
-L’OFFT a les tâches et les attributions suivantes:
+Le SEFRI a les tâches et les attributions suivantes:
 a.
 
 il exerce la haute surveillance sur la maturité professionnelle fédérale;
@@ -866,28 +874,29 @@ de quinze représentants de la Confédération, des cantons, des organisations d
 monde du travail, des écoles professionnelles et des hautes écoles spécialisées.
 2 Elle se constitue elle-même.
 3 Elle assume les tâches et les fonctions définies à l’art. 71 LFPr.
-4 Elle peut présenter des propositions à l’OFFT, notamment en ce qui concerne le
+4 Elle peut présenter des propositions au SEFRI, notamment en ce qui concerne le
+
 développement ultérieur de la maturité professionnelle.
 5 Elle collabore avec d’autres commissions du domaine de la formation profession-
 
 nelle, notamment avec la Commission fédérale de la formation professionnelle et la
 Commission fédérale pour les responsables de la formation professionnelle.
-Art. 34
 
-Cantons
-
-L’exécution de la présente ordonnance incombe aux cantons pour autant que cette
-dernière n’en dispose autrement.
-
-3
+4
 
 RS 412.101
 
 11
 
 412.103.1
+Art. 34
 
 Formation professionnelle
+
+Cantons
+
+L’exécution de la présente ordonnance incombe aux cantons pour autant que cette
+dernière n’en dispose autrement.
 
 Section 8
 
@@ -897,19 +906,16 @@ Art. 35
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 30 novembre 1998 sur la maturité professionnelle4 est abrogée.
-2 L’ordonnance du 19 novembre 2003 sur la formation professionnelle5 est modifiée
+1 L’ordonnance du 30 novembre 1998 sur la maturité professionnelle5 est abrogée.
+2 …6
 
-comme suit:
-Art. 22
-…
 Art. 36
 
 Dispositions transitoires
 
-1 Le droit en vigueur s’applique aux candidats qui ont commencé la formation
+1 L’ancien droit s’applique aux candidats qui ont commencé la formation menant à
 
-menant à la maturité professionnelle avant le 1er janvier 2014.
+la maturité professionnelle avant le 1er janvier 2014.7
 2 La répétition de l’examen de maturité professionnelle aux conditions de l’ancien
 
 droit a lieu pour la dernière fois en 2018.
@@ -926,10 +932,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2009.
 
-4
 5
+6
+7
 
 12
 
 [RO 1999 1367, 2004 5041]
-RS 412.101. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+La mod. peut être consultées au RO 2009 3447.
+RO 2009 4703
