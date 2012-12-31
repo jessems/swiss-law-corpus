@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043"
 title: "Legge federale del 19 giugno 1992 sull'assicurazione militare (LAM)"
 short: "LAM"
 lang: "it"
-version: "2012-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20120716/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20120716-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione militare
 833.1
 
 (LAM)
-del 19 giugno 1992 (Stato 16 luglio 2012)
+del 19 giugno 1992 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 18 capoverso 2, 20, 22bis capoverso 61 e 34bis della Costituzione
@@ -1089,7 +1089,10 @@ provvedimenti d’integrazione consistono, prescindendo dalla cura medica
 provvedimenti di natura professionale (art. 35–39) e d’integrazione sociale e nel
 risarcimento di una eventuale perdita di guadagno durante l’attuazione dei provvedimenti. Il risarcimento è operato in forma di indennità giornaliera (art. 28) o di rendita (art. 40–42).
 
-67
+2 L’assistenza ulteriore consiste, segnatamente, in prestazioni pecuniarie comple-
+
+mentari fino a concorrenza dell’importo di una indennità giornaliera per sei mesi
+(art. 28), se l’assicurato non può, senza propria colpa, utilizzare la sua capacità lavo67
 68
 
 69
@@ -1108,10 +1111,7 @@ assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 1
 
 Legge federale
 
-2 L’assistenza ulteriore consiste, segnatamente, in prestazioni pecuniarie comple-
-
-mentari fino a concorrenza dell’importo di una indennità giornaliera per sei mesi
-(art. 28), se l’assicurato non può, senza propria colpa, utilizzare la sua capacità lavorativa. Sono computate le prestazioni secondo la legge del 25 giugno 198270
+rativa. Sono computate le prestazioni secondo la legge del 25 giugno 198270
 sull’assicurazione contro la disoccupazione.
 Art. 35
 
@@ -1160,6 +1160,14 @@ all’invalidità.
 colare le spese per le tasse scolastiche, i sussidi didattici, gli attrezzi e gli abiti
 professionali, il vitto e l’alloggio fuori domicilio, i viaggi e la perdita di guadagno.
 Quest’ultima è risarcita mediante l’indennità giornaliera o una rendita di riformazione.
+Art. 38
+
+Aiuto in capitale
+
+1 All’assicurato invalido idoneo all’integrazione può essere assegnato un aiuto in
+
+capitale, affinché possa avviarsi a un’attività lucrativa indipendente o svilupparla,
+come anche per finanziare le trasformazioni aziendali richieste dall’invalidità, se:
 
 70
 
@@ -1168,16 +1176,9 @@ RS 837.0
 17
 
 833.1
-Art. 38
 
 Assicurazione militare
 
-Aiuto in capitale
-
-1 All’assicurato invalido idoneo all’integrazione può essere assegnato un aiuto in
-
-capitale, affinché possa avviarsi a un’attività lucrativa indipendente o svilupparla,
-come anche per finanziare le trasformazioni aziendali richieste dall’invalidità, se:
 a.
 
 possiede le attitudini necessarie dal profilo professionale e caratteriale per
@@ -1226,6 +1227,12 @@ guadagno (invalidità, art. 8 LPGA71).72
 2 Nel caso di invalidità totale, la rendita annua d’invalidità corrisponde all’80 per
 cento del guadagno annuo assicurato.73 Nel caso di invalidità parziale, la rendita è
 ridotta proporzionalmente.
+3È
+
+assicurato il guadagno annuo che sarebbe stato presumibilmente conseguito
+durante il periodo d’invalidità se non fosse insorta l’affezione assicurata. Per stabilire l’importo massimo del guadagno assicurato (art. 18 LPGA), il Consiglio federale
+parte dall’importo valido all’entrata in vigore della presente legge e lo adegua,
+contemporaneamente all’adeguamento delle rendite giusta l’articolo 43, all’evo-
 
 71
 72
@@ -1245,13 +1252,7 @@ in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
 
 Legge federale
 
-3È
-
-assicurato il guadagno annuo che sarebbe stato presumibilmente conseguito
-durante il periodo d’invalidità se non fosse insorta l’affezione assicurata. Per stabilire l’importo massimo del guadagno assicurato (art. 18 LPGA), il Consiglio federale
-parte dall’importo valido all’entrata in vigore della presente legge e lo adegua,
-contemporaneamente all’adeguamento delle rendite giusta l’articolo 43, all’evoluzione dell’indice dei salari nominali determinato dall’Ufficio federale competente.74
-
+luzione dell’indice dei salari nominali determinato dall’Ufficio federale competente.74
 4 ...75
 5 Il Consiglio federale può emanare, mediante ordinanza, prescrizioni più precise
 
@@ -1282,6 +1283,13 @@ elevate, le nuove ipotesi di guadagno nell’ambito di una revisione della rendi
 LPGA78) possono essere considerate.79
 5 Se le spese di vitto e di alloggio sono a carico dell’assicurazione militare, è ammissibile una deduzione giusta l’articolo 31.
 
+Art. 42
+
+Diritto in caso di ripresa delle cure mediche
+
+Se la ripresa delle cure mediche provoca una incapacità supplementare al lavoro,
+durante questo periodo la rendita è aumentata o sostituita da un’indennità giornaliera.
+
 74
 
 75
@@ -1308,15 +1316,9 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 
 19
 
 833.1
-Art. 42
+Art. 43
 
 Assicurazione militare
-
-Diritto in caso di ripresa delle cure mediche
-
-Se la ripresa delle cure mediche provoca una incapacità supplementare al lavoro,
-durante questo periodo la rendita è aumentata o sostituita da un’indennità giornaliera.
-Art. 43
 
 Adeguamento all’evoluzione dei prezzi e dei salari
 
@@ -1355,6 +1357,9 @@ aumento considerevole dell’invalidità, il pagamento di una rendita complement
 4 Il diritto a una rendita per superstiti non è toccato dal riscatto di una rendita
 
 d’invalidità.
+5 Il Consiglio federale può disciplinare mediante ordinanza i particolari del calcolo
+
+del riscatto.
 
 80
 81
@@ -1373,9 +1378,6 @@ assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 1
 
 Legge federale
 
-5 Il Consiglio federale può disciplinare mediante ordinanza i particolari del calcolo
-
-del riscatto.
 Art. 47
 
 Rendita di vecchiaia per gli assicurati invalidi
@@ -1417,6 +1419,11 @@ menomazione dell’integrità del 50 per cento.
 3 La rendita per menomazione dell’integrità è concessa per una durata indeterminata.
 
 In generale è riscattata.
+4 L’importo
+
+annuo che serve da base per il calcolo delle rendite ammonta a
+20 000 franchi. Il Consiglio federale lo adegua periodicamente, mediante ordinanza,
+all’evoluzione dei prezzi.88
 
 83
 84
@@ -1424,6 +1431,7 @@ In generale è riscattata.
 86
 
 87
+88
 
 RS 831.10
 Nuovo testo giusta il n. 5 dell’all. alla LF del 17 giu. 2011 (Miglioramento
@@ -1434,20 +1442,15 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 
 766, 1994 V 897, 1999 3896).
 Nuovo testo giusta il n. 6 dell’all. alla LF del 21 mar. 2003 (4a revisione dell’AI),
 in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+Nuovo testo giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio 2004,
+in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
 
 21
 
 833.1
+Art. 50
 
 Assicurazione militare
-
-4 L’importo
-
-annuo che serve da base per il calcolo delle rendite ammonta a
-20 000 franchi. Il Consiglio federale lo adegua periodicamente, mediante ordinanza,
-all’evoluzione dei prezzi.88
-
-Art. 50
 
 Revisione
 
@@ -1492,14 +1495,18 @@ decesso dell’assicurato. La rendita è vitalizia, fatto salvo il capoverso 2.
 2 Se il coniuge superstite si risposa, il diritto alla rendita rimane sospeso per la durata
 
 del nuovo matrimonio.
-88
+3 La rendita per coniugi ammonta al 40 per cento del guadagno annuo assicurato del
+
+defunto.
+4 Il coniuge divorziato ha diritto alla rendita soltanto nella misura in cui il defunto, al
+
+momento del decesso, era tenuto a pagargli gli alimenti. La rendita corrisponde agli
+alimenti di cui il superstite è privato ed ammonta al massimo al 20 per cento del
 89
 90
 
 22
 
-Nuovo testo giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio 2004,
-in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
 RS 831.10
 Nuovo testo giusta il n. 5 dell’all. alla LF del 17 giu. 2011 (Miglioramento
 dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
@@ -1508,13 +1515,6 @@ dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 
 Legge federale
 
-3 La rendita per coniugi ammonta al 40 per cento del guadagno annuo assicurato del
-
-defunto.
-4 Il coniuge divorziato ha diritto alla rendita soltanto nella misura in cui il defunto, al
-
-momento del decesso, era tenuto a pagargli gli alimenti. La rendita corrisponde agli
-alimenti di cui il superstite è privato ed ammonta al massimo al 20 per cento del
 guadagno annuo assicurato del defunto. È pagata soltanto per il periodo durante il
 quale il defunto sarebbe stato tenuto a pagare gli alimenti.
 Art. 53
@@ -1564,18 +1564,20 @@ guadagno annuo assicurato del defunto.
 3 Nel caso di modificazione rilevante della situazione economica dell’avente diritto,
 
 la rendita può essere rideterminata o soppressa d’ufficio o su domanda.
-23
-
-833.1
 Art. 56
-
-Assicurazione militare
 
 Concorso di rendite per superstiti
 
 1 Le rendite per superstiti sono ridotte proporzionalmente se il loro totale supera
 
 l’importo del guadagno annuo assicurato del defunto.
+
+23
+
+833.1
+
+Assicurazione militare
+
 2 Se successivamente una rendita si estingue, le altre vengono aumentate proporzio-
 
 nalmente sino all’importo massimo.
@@ -2299,6 +2301,7 @@ i.
 151
 152
 153
+
 154
 
 34
@@ -2314,43 +2317,45 @@ penale militare del 23 marzo 1979151,
 5. agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 della
 legge federale dell’11 aprile 1889152 sulla esecuzione e sul fallimento,
 6. alle autorità fiscali, qualora ne necessitino per l’applicazione delle leggi
-in materia fiscale;
-7.153 al SIC o agli organi di sicurezza dei Cantoni, a destinazione del SIC,
-qualora i presupposti di cui all’articolo 13a LMSI siano adempiuti.154
+in materia fiscale,
+7.153 alle autorità di protezione dei minori e degli adulti, conformemente
+all’articolo 448 capoverso 4 CC154;
 RS 431.01
 Introdotta dal n. 13 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
 (RU 2012 3745; FF 2007 4613, 2010 6923).
 RS 120
 RS 322.1
 RS 281.1
-Introdotto dal n. 13 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
-(RU 2012 3745; FF 2007 4613, 2010 6923).
-Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453; FF 2002 715).
-
-833.1
+Introdotto dal n. 30 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+RS 210
 
 Legge federale
 
-2 ...155
+833.1
+
+8.155 al SIC o agli organi di sicurezza dei Cantoni, a destinazione del SIC,
+qualora i presupposti di cui all’articolo 13a LMSI siano adempiuti.156
+2 ...157
 3 In
 
 deroga all’articolo 33 LPGA, i dati possono altresì essere comunicati alle
 competenti autorità fiscali nell’ambito della procedura di notifica di cui all’articolo
-19 della legge federale del 13 ottobre 1965156 sull’imposta preventiva.157
+19 della legge federale del 13 ottobre 1965158 sull’imposta preventiva.159
 
 4 In deroga all’articolo 33 LPGA, i dati d’interesse generale in relazione all’applica-
 
 zione della presente legge possono essere pubblicati. L’anonimato degli assicurati
-dev’essere garantito.158
+dev’essere garantito.160
 5 In deroga all’articolo 33 LPGA, i dati personali relativi ad affezioni comparse
 
 durante il servizio possono eccezionalmente essere comunicati a terzi se è necessario
 per evitare un pericolo per la vita o la salute. Gli interessi privati preponderanti
-devono rimanere tutelati.159
+devono rimanere tutelati.161
 6 Negli altri casi, in deroga all’articolo 33 LPGA, i dati possono essere comunicati a
 
-terzi alle condizioni seguenti:160
+terzi alle condizioni seguenti:162
 a.
 
 per i dati non personali: se la comunicazione è giustificata da un interesse
@@ -2371,12 +2376,7 @@ della persona interessata.
 
 può prevedere la riscossione di un emolumento qualora sia necessario un particolare
 dispendio di lavoro.
-Art. 95b161
 
-Accesso mediante procedura di richiamo
-
-L’assicurazione militare ha accesso mediante procedura di richiamo se ciò è necessario per l’adempimento dei compiti legali, ai dati personali:
-a.
 155
 156
 157
@@ -2384,8 +2384,12 @@ a.
 159
 160
 161
+162
 
-del Sistema di gestione del personale dell’esercito;
+Introdotto dal n. 13 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
+(RU 2012 3745; FF 2007 4613, 2010 6923).
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453; FF 2002 715).
 Abrogato dal n. I dell’O dell’AF del 21 giu. 2002, con effetto dal 1° gen. 2003
 (RU 2002 3453; FF 2002 715).
 RS 642.21
@@ -2397,49 +2401,56 @@ Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1�
 (RU 2002 3453; FF 2002 715).
 Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3453; FF 2002 715).
-Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2765; FF 2000 205). Nuovo testo
-giusta il n. 4 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore
-dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
 
 35
 
 833.1
-b.
 
 Assicurazione militare
 
+Art. 95b163
+
+Accesso mediante procedura di richiamo
+
+L’assicurazione militare ha accesso mediante procedura di richiamo se ciò è necessario per l’adempimento dei compiti legali, ai dati personali:
+a.
+
+del Sistema di gestione del personale dell’esercito;
+
+b.
+
 del Sistema d’informazione medica dell’esercito.
 
-Art. 96 a 103162
+Art. 96 a 103164
 
-Sezione 3:163 Particolarità relative al contenzioso
-Art. 104164
+Sezione 3:165 Particolarità relative al contenzioso
+Art. 104166
 Art. 105
 
 Competenza in caso di domicilio all’estero
 
-Se il ricorrente è domiciliato all’estero, la competenza spetta, in deroga all’articolo 58 capoverso 2 LPGA165, al tribunale delle assicurazioni del suo Cantone di
+Se il ricorrente è domiciliato all’estero, la competenza spetta, in deroga all’articolo 58 capoverso 2 LPGA167, al tribunale delle assicurazioni del suo Cantone di
 origine o del Cantone nel quale ha avuto l’ultimo domicilio in Svizzera, oppure a
 quello di un altro Cantone convenuto fra le parti.
 Art. 106
 Abrogato
-Art. 107166
-
-Capitolo 6: Disposizioni finali
-Sezione 1: Esecuzione
-Art. 108
-Il Consiglio federale emana le disposizioni esecutive.
-
-162
+Art. 107168
 
 163
 
 164
+
 165
+
 166
+167
+168
 
 36
 
+Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2765; FF 2000 205). Nuovo testo
+giusta il n. 4 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore
+dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
 Abrogati dal n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
 1994 V 897, 1999 3896).
@@ -2456,6 +2467,11 @@ federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 Legge federale
 
+Capitolo 6: Disposizioni finali
+Sezione 1: Esecuzione
+Art. 108
+Il Consiglio federale emana le disposizioni esecutive.
+
 Sezione 2: Disposizioni transitorie
 Art. 109
 
@@ -2470,7 +2486,7 @@ Campo di applicazione personale e temporale
 
 Se un’affezione non era assicurata secondo il diritto previgente, le conseguenze
 postume e le ricadute non sono assicurate neppure secondo il nuovo diritto.
-Art. 111167
+Art. 111169
 Art. 112
 
 Rendite di invalidità secondo il diritto previgente
@@ -2478,8 +2494,8 @@ Rendite di invalidità secondo il diritto previgente
 1 Le rendite di invalidità in corso al momento dell’entrata in vigore della presente
 
 legge continuano a essere versate secondo il diritto vigente. È fatta salva la revisione
-conformemente all’articolo 17 LPGA168.169
-2 ...170
+conformemente all’articolo 17 LPGA170.171
+2 ...172
 
 Art. 113
 
@@ -2493,32 +2509,30 @@ vigore della presente legge continuano ad essere versate secondo il diritto prev
 
 l’importo della rendita giusta il diritto previgente supera il corrispondente importo
 secondo il nuovo diritto.
-Art. 114
-
-Rendite per superstiti secondo il diritto previgente
-
-Le rendite per superstiti in corso al momento dell’entrata in vigore della presente
-legge continuano ad essere versate secondo il diritto previgente.
-
-167
+169
 
 Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-168 RS 830.1
-169 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+170 RS 830.1
+171 Nuovo testo giusta il n. 13 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
-170 Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+172 Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 
 37
 
 833.1
+Art. 114
 
 Assicurazione militare
 
-Art. 114a171
-Art. 115172
+Rendite per superstiti secondo il diritto previgente
+
+Le rendite per superstiti in corso al momento dell’entrata in vigore della presente
+legge continuano ad essere versate secondo il diritto previgente.
+Art. 114a173
+Art. 115174
 Art. 116
 
 Esenzione fiscale
@@ -2526,36 +2540,31 @@ Esenzione fiscale
 La Confederazione, i Cantoni e i Comuni non possono gravare di un’imposta diretta
 sul reddito e sulla sostanza le rendite di invalidità e per superstiti in corso al momento dell’entrata in vigore della presente legge. Questa norma è parimenti applicabile
 alle rendite d’invalidità in corso in tale momento che saranno convertite in rendite di
-vecchiaia.173
-Art. 117 e 118174
+vecchiaia.175
+Art. 117 e 118176
 
 Sezione 3: Entrata in vigore
 Art. 119
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1994175
+Data dell’entrata in vigore: 1° gennaio 1994177
 
-Disposizioni finali relative alla modifica del 17 giugno 2005176
+Disposizioni finali relative alla modifica del 17 giugno 2005178
 1 Le
 
 rendite d’invalidità, di riformazione professionale e per menomazione
 dell’integrità non ancora decise al momento dell’entrata in vigore della presente
 modifica di legge sono stabilite secondo il nuovo diritto.
 
-2 Le indennità giornaliere e le rendite d’invalidità, di riformazione professionale e
-
-per menomazione dell’integrità corrisposte al momento dell’entrata in vigore della
-presente modifica di legge continuano a essere versate secondo il diritto anteriore.
-
-171
-
-172
 173
 
 174
 175
+
 176
+177
+178
 
 38
 
@@ -2574,24 +2583,30 @@ RU 2005 5427; FF 2005 659
 Legge federale
 
 833.1
-Allegato
 
-Abrogazione e modifica del diritto previgente
-1. Legge federale del 20 settembre 1949177 sull’assicurazione militare
-Abrogata
+2 Le indennità giornaliere e le rendite d’invalidità, di riformazione professionale e
 
-2. a 8. ...178
-
-177
-
-[RU 1949 1705, 1956 825, 1959 293, 1964 245, 1968 580, 1971 1959,
-1972 1069 art. 15 n.1, 1982 1676 all. n. 5 2184 art. 116, 1990 1882, 1991 362]
-178 Le mod. possono essere consultate alla RU 1993 3043.
+per menomazione dell’integrità corrisposte al momento dell’entrata in vigore della
+presente modifica di legge continuano a essere versate secondo il diritto anteriore.
 
 39
 
 833.1
 
-40
-
 Assicurazione militare
+
+Allegato
+
+Abrogazione e modifica del diritto previgente
+1. Legge federale del 20 settembre 1949179 sull’assicurazione militare
+Abrogata
+
+2. a 8. ...180
+
+179
+
+[RU 1949 1705, 1956 825, 1959 293, 1964 245, 1968 580, 1971 1959,
+1972 1069 art. 15 n.1, 1982 1676 all. n. 5 2184 art. 116, 1990 1882, 1991 362]
+180 Le mod. possono essere consultate alla RU 1993 3043.
+
+40
