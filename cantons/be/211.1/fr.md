@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/122191/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/122209/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -26,8 +26,7 @@ B. Autorités administratives
 I. Président du conseil municipal (maire)
 Le président du conseil municipal, ou le fonctionnaire désigné par la commune, est compétent dans les
 cas ci-après prévus par le Code civil suisse:
-Art. 333, 3e al. Pour prendre les mesures nécessaires à l'égard des personnes de la maison d'un chef de
-famille atteintes de maladie mentale ou faibles d'esprit;
+Art. 333 3e al. ... [Abrogé le 1. 2. 2012]
 Art. 720 et 721, 2e al. Pour recevoir avis des choses trouvées et en permettre la vente aux enchères
 publiques.
 Art. 6
@@ -57,25 +56,24 @@ au registre des notaires du canton de Berne en matière d’ouverture de testame
 certificats d’héritiers au sens de la législation sur le notariat sont réservées. [Introduit le 22. 11. 2005]
 Art. 7 [Teneur du 28. 3. 2006]
 III. Préfet
-Le préfet est l’autorité compétente dans les cas ci-après prévus par le Code civil suisse et le Code des
+Le préfet est l'autorité compétente dans les cas ci-après prévus par le Code civil suisse et le Code des
 obligations:
 CCS
-Art. 330. Pour ordonner le remboursement des dépenses faites pour l’entretien d’un enfant trouvé;
-Art. 371. Pour informer l’autorité tutélaire, en vue de la nomination d’un tuteur, de la mise à exécution
+Art. 330. Pour ordonner le remboursement des dépenses faites pour l'entretien d'un enfant trouvé;
+Art. 371. ... [Abrogé le 1. 2. 2012]
+Art. 397b. ... [Abrogé le 1. 2. 2012]
 
-d’une peine privative de liberté;
-Art. 397b. Pour ordonner la privation de liberté à des fins d’assistance;
 Art. 518. Pour surveiller les exécuteurs testamentaires;
 Art. 570, 574, 575 et 576. Pour recevoir les déclarations de répudiation de succession et prendre les
-mesures qui s’y rapportent;
-Art. 580 et 581. Pour accorder le bénéfice d’inventaire et faire dresser l’inventaire;
-Art. 588. Pour recevoir la déclaration des héritiers une fois l’inventaire terminé;
+mesures qui s'y rapportent;
+Art. 580 et 581. Pour accorder le bénéfice d'inventaire et faire dresser l'inventaire;
+Art. 588. Pour recevoir la déclaration des héritiers une fois l'inventaire terminé;
 Art. 593 et 595. Pour autoriser la liquidation officielle de la succession et prendre les mesures y relatives;
-Art. 602, al. 3. Pour désigner le représentant d’une communauté héréditaire;
+Art. 602, al. 3. Pour désigner le représentant d'une communauté héréditaire;
 Art. 609. Pour intervenir officiellement au partage de successions.
 CO
-Art. 246, al. 2. Pour poursuivre contre le donataire l’exécution d’une charge imposée en faveur de
-l’arrondissement administratif ou de plusieurs communes de ce dernier.
+Art. 246, al. 2. Pour poursuivre contre le donataire l'exécution d'une charge imposée en faveur de
+l'arrondissement administratif ou de plusieurs communes de ce dernier.
 Art. 8
 ... [Abrogé le 11. 6. 2009]
 Art. 9 [Teneur du 14. 3. 1995]
@@ -123,8 +121,8 @@ présente loi et de la législation spéciale sont réservées. [Teneur du 10. 4
 4 ... [Abrogé le 22. 11. 1989]
 
 Titre deuxième: Dispositions organiques et droit civil cantonal
-
 Chapitre premier: Dispositions générales
+
 Art. 11
 A. Teneur du 8. 2. 1978
 1 Les notaires inscrits au registre des notaires du canton de Berne authentifient les actes et reçoivent les
@@ -144,12 +142,11 @@ B. Publication
 I. En général
 Les publications prévues par le droit civil fédéral et les dispositions cantonales d'application ainsi que les
 communications officielles des autorités ont lieu par insertion dans les feuilles officielles d'avis.
-Art. 14 [Teneur du 11. 6. 2009]
+Art. 14 [Teneur du 1. 2. 2012]
 II. Publication spéciale
-1. Dans la Feuille officielle
-Les publications prévues aux articles 36, 375, 377, 386, 397, 435, 440, 555, 558, 582, 662 CCS, 43 Titre
-final du CCS, 359a CO et 68 LiCCS doivent en outre toujours s'effectuer par insertion dans la Feuille
-officielle cantonale.
+1. Dans les feuilles officielles [Teneur du 1. 2. 2012]
+Les publications prévues aux articles 36, 555, 558, 582, 662 CCS, 43 Titre final du CCS, 359a CO et 68
+LiCCS doivent en outre toujours être faites dans les feuilles officielles cantonales.
 Art. 15
 2. Triple publication
 Dans les cas des articles 36, 555, 558, 582, 662 CCS, 43 du titre final de ce code et 68 Li, la publication
@@ -178,10 +175,10 @@ Service de l'état civil
 
 militaires.
 3 L'autorité de surveillance en matière d'état civil est la Direction de la police et des affaires militaires.
-
 4 Les décisions sur recours de la Direction de la police et des affaires militaires sont susceptibles de
 
 recours dans un délai de trente jours devant la Cour suprême [Teneur du 11. 6. 2009] . [Introduit le 10. 4.
+
 2008]
 
 Art. 18 [Teneur du 26. 11. 1998]
@@ -266,7 +263,6 @@ Protection juridique dans le cadre de la surveillance des fondations [Teneur du 
 1 Dans le cas des fondations au sens des articles 80 ss CCS, les personnes concernées peuvent attaquer
 
 les décisions de l'autorité de surveillance au moyen d'un recours formé devant la Direction de la justice,
-
 des affaires communales et des affaires ecclésiastiques.
 2 Les personnes concernées peuvent attaquer les décisions de l'autorité compétente pour modifier le but
 
@@ -312,97 +308,55 @@ législation du nouveau domicile faites en conformité des articles 52 ss LDIP.
 matrimoniaux clos le 31 décembre 1987.
 3 Le droit de consulter le registre des régimes matrimoniaux demeure garanti.
 
-Art. 21a [Introduit le 22. 11. 1989]
-C. Constatation de la paternité; interrogation de la mère
-Dès qu'une femme enceinte non mariée en fait la demande à l'autorité tutélaire ou que celle-ci a été
-informée de l'accouchement, l'office désigné par l'autorité tutélaire ou le curateur nommé pour l'enfant (art.
-309 CCS [RS 210]) entendra la mère et dressera procès-verbal de ses déclarations.
-Art. 22 [Teneur du 8. 2. 1978]
-D. Autorité parentale
-I. Son retrait [Teneur du 22. 11. 1989]
-1 Lorsqu'il y a lieu de retirer l'autorité parentale aux père et mère à teneur de l'article 311 CCS [RS 210],
-
-l'autorité tutélaire en fait par écrit la demande au préfet en indiquant les motifs à l'appui. Elle prend les
-mesures provisoires qui lui paraissent nécessaires.
-2 Le préfet statue après avoir entendu les père et mère, si possible, et pris les informations nécessaires; il
-
-communique sa décision aux père et mère et à l'autorité tutélaire.
-Art. 23
-II. Son rétablissement
-1 La demande en restitution de la puissance paternelle, avec énonciation des motifs à l'appui, est
-
-présentée au préfet, qui statue après avoir entendu l'autorité tutélaire, si la demande n'émane pas d'elle, et
-pris les informations nécessaires; le préfet communique sa décision aux père et mère et à l'autorité
-tutélaire.
-
-2 Quant au rétablissement d'office de la puissance paternelle, il est prononcé les père et mère et l'autorité
-
-tutélaire entendus.
-Art. 23a [Introduit le 8. 2. 1978]
-III. Recours
-1 Les père et mère ainsi que l'autorité requérante peuvent recourir contre la décision rendue par le préfet
-
-en vertu des articles 22 et 23 dans un délai de dix jours, devant la Cour suprême [Teneur du 11. 6. 2009] .
-Le recours peut être motivé par écrit. La possibilité doit être donnée en pareil cas à la partie adverse de
-déposer une défense écrite.
-2 Ces dispositions sont applicables aux décisions du préfet sur les recours dirigés contre le retrait de la
-
-puissance parentale par l'autorité tutélaire selon l'article 312 CCS [RS 210] .
-3 La Cour suprême [Teneur du 11. 6. 2009] ordonne d'office les compléments d'enquête nécessaires à la
-
-constatation des faits et les mesures d'administration des preuves qui lui paraissent opportunes; elle
-donne aux parties l'occasion de se déterminer. Dès que le dossier est complet, elle statue et notifie son
-arrêt aux parties et au préfet. [Teneur du 14. 3. 1995]
-Art. 24
-E. Protection de l'enfance
-I. En général [Teneur du 22. 11. 1989]
-L'autorité tutélaire est tenue, sous sa responsabilité (art. 31, 2e al., Li), de donner un tuteur à toute
-personne mineure qui n'est pas sous puissance paternelle.
-Art. 25
-II. Obligation de dénoncer les parents négligents
-1 Lorsque des parents ne remplissent pas leurs devoirs envers leurs enfants, l'employé [Teneur du 11. 6.
-
-2009] qui en acquiert connaissance dans l'exercice de ses fonctions est tenu d'en informer l'autorité
-
-tutélaire; de même, toute personne qui l'apprend a le droit de le faire.
-2 Les autorités tutélaires et les personnes mandatées par ces dernières sont libérées de l'obligation de
-
-dénoncer au Ministère public les crimes poursuivis d'office qui est inscrite à l'article 48 de la loi du 11 juin
-2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la
-procédure pénale applicable aux mineurs (LiCPM) [RSB 271.1]. [Teneur du 11. 6. 2009]
+Art. 21a à 25
+... [Abrogés le 1. 2. 2012]
 Art. 26 [Teneur du 22. 11. 1989]
 III. Placement d'enfants
 1. Régime de l'autorisation; autorités concédantes en matière de placement chez des parents nourriciers
 et de placement dans des institutions [Teneur du 29. 10. 1997]
-1 L'autorité tutélaire ou tout autre office désigné par la commune selon l'article 316 CCS [RS 210]
+1 Les autorités cantonales et l'autorité bourgeoisiale de protection de l'enfant et de l'adulte délivrent les
 
-(commission spécialisée, service social propre à la commune) délivre l'autorisation pour le placement
-d'enfants domiciliés en Suisse.
+autorisations d'accueillir des enfants domiciliés en Suisse qui ne sont pas placés en vue de leur adoption.
+Le Conseil-exécutif peut déléguer par voie d'ordonnance la compétence en matière d'autorisation à des
+autorités cantonales ou communales appropriées. Dans ce cas, les tâches de surveillance énoncées à
+l'article 26a sont également transférées à ces autorités. [Teneur du 1. 2. 2012]
 2 Le service compétent de la Direction de la justice, des affaires communales et des affaires
 
 ecclésiastiques [Teneur du 29. 10. 1997] délivre l'autorisation de prendre en pension des enfants de
 nationalité étrangère ayant vécu jusqu'alors à l'étranger.
 3 Le service compétent de la Direction de la justice, des affaires communales et des affaires
 
-ecclésiastiques délivre l’autorisation d’accueillir un enfant en vue de son adoption. [Teneur du 19. 2. 2004]
+ecclésiastiques délivre l'autorisation d'accueillir un enfant en vue de son adoption. [Teneur du 19. 2. 2004]
 4 Le service compétent de la Direction de la justice, des affaires communales et des affaires
 
 ecclésiastiques [Teneur du 29. 10. 1997] délivre l'autorisation pour l'exploitation d'une institution
 conformément à l'article 316 CCS [RS 210] et aux dispositions d'exécution. [Ancien alinéa 3]
-Art. 26a [Introduit le 22. 11. 1989]
+Art. 26a [Teneur du 1. 2. 2012]
 2. Surveillance
-a exercée par l'autorité tutélaire ou un autre office
-L'autorité tutélaire ou un autre office désigné par la commune exerce la surveillance sur tous les enfants
-placés se trouvant dans la commune. En matière d'assistance aux enfants, ces organes sont habilités à
-recourir à l'aide d'associations et de citoyens qualifiés pour assumer ces fonctions.
-2 Ces organes sont en droit de présenter au service compétent de la Direction de la justice, des affaires
 
-communales et des affaires ecclésiastiques [Teneur du 29. 10. 1997] des propositions concernant des
+a. exercée par les autorités de protection de l'enfant et de l'adulte [Teneur du 1. 2. 2012]
+1 Les autorités cantonales de protection de l'enfant et de l'adulte exercent la surveillance sur tous les
 
-enfants de nationalité étrangère placés chez des parents nourriciers et des enfants placés en institution.
-3 Ils prennent les mesures nécessaires en collaboration avec le titulaire du droit de garde de l'enfant placé
+parents de jour et parents nourriciers domiciliés dans leur territoire de compétence. Elles peuvent déléguer
+l'exercice de tâches de surveillance déterminées aux services sociaux ou à des personnes privées
+qualifiées. Si des tâches sont déléguées durablement à des personnes privées, un contrat de prestations
+est conclu avec ces dernières, qui fixe la nature, l'ampleur et la qualité des prestations ainsi que leur
+rétribution et les exigences en matière d'assurance-qualité. Le contrat de prestations est soumis à
+l'approbation du directoire des autorités de protection de l'enfant et de l'adulte. Il doit être porté à la
+connaissance de la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
+2 L'autorité bourgeoisiale de protection de l'enfant et de l'adulte exerce la surveillance sur tous les parents
 
-et avec les autorités compétentes en matière de protection de l'enfant (art. 315 et 315 a CCS [RS 210]).
+de jour et parents nourriciers ressortissants d'une commune bourgeoise pour laquelle elle est compétente,
+ainsi que sur les institutions et les structures de coordination pour les parents de jour et pour les familles
+d'accueil exploitées ou mandatées par une telle commune.
+3 Les autorités de protection de l'enfant et de l'adulte ont le droit de présenter au service compétent de la
+
+Direction de la justice, des affaires communales et des affaires ecclésiastiques des propositions
+concernant des enfants de nationalité étrangère placés chez des parents nourriciers et des enfants placés
+en institution.
+4 Elles prennent les mesures nécessaires en collaboration avec le ou la titulaire du droit de garde de
+
+l'enfant placé.
 Art. 26b [Introduit le 22. 11. 1989]
 b exercée par le service compétent de la Direction de la justice, des affaires communales et des affaires
 ecclésiastiques [Teneur du 29. 10. 1997]
@@ -413,328 +367,36 @@ institutions.
 2 Il est en outre l'autorité de haute surveillance pour tout le domaine du placement d'enfants
 
 conformément à l'article 316 CCS [RS 210] et aux dispositions d'exécution en la matière.
-Art. 26c [Introduit le 22. 11. 1989]
-3. Protection juridique
-a Recours [Teneur du 29. 10. 2008]
-1 Les décisions prises par les autorités de surveillance des enfants confiés aux soins de tiers (personnes
+Art. 26c [Teneur du 1. 2. 2012]
+3. Procédure et voies de droit [Teneur du 1. 2. 2012]
+1 Les décisions des autorités cantonales et de l'autorité bourgeoisiale de protection de l'enfant et de
 
-préposées à la surveillance, commissions spécialisées, services sociaux) peuvent faire l'objet d'un recours
-à l'autorité tutélaire.
-2 Les décisions et décisions sur recours prises par les autorités tutélaires ainsi que les décisions prises
+l'adulte relatives au placement d'enfants domiciliés en Suisse à des fins autres que l'adoption (art. 26, al.
+1) sont susceptibles de recours devant le Tribunal de la protection de l'enfant et de l'adulte.
+2 Les décisions relatives au placement d'enfants de nationalité étrangère ayant vécu jusqu'alors à
 
-par le service compétent de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques [Teneur du 29. 10. 1997] peuvent faire l'objet d'un recours devant la Direction de la justice,
-des affaires communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993] .
-3 Les décisions sur recours rendues par la Direction de la justice, des affaires communales et des affaires
+l'étranger (art. 26, al. 2 LiCCS) et au placement d'enfants en vue de leur adoption (art. 26, al. 3 LiCCS)
+sont susceptibles de recours devant la Direction de la justice, des affaires communales et des affaires
+ecclésiastiques. Les décisions rendues par cette dernière peuvent à leur tour faire l'objet d'un recours
+devant le Tribunal de la protection de l'enfant et de l'adulte.
+3 Les procédures sont régies par les dispositions de la loi sur la procédure et la juridiction administratives.
 
-ecclésiastiques peuvent être attaquées dans un délai de 30 jours devant la Cour suprême [Teneur du 11. 6.
-2009]. Les dispositions de l'article 23 a, 3e alinéa sont applicables par analogie à la procédure. [Teneur du
-14. 3. 1995]
-
-Art. 26d [Teneur du 11. 6. 2009]
-b Droit procédural applicable [Teneur du 14. 3. 1995]
-1 Pour ce qui est de la compétence, les voies de recours en matière de placement d'enfants sont régies
-
-par la présente loi, par le code de procédure civile suisse du 19 décembre 2008 (CPC) [RS 272] et par la
-loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21].
-2 En procédure de recours devant la Cour suprême concernant des affaires de droit public dans des
-
-matières connexes au droit civil, la procédure est régie par la LPJA.
-Art. 26e [Introduit le 14. 3. 1995]
-IV. Procédure d'adoption
+Art. 26d
+... [Abrogé le 1. 2. 2012]
+Art. 26e [Teneur du 1. 2. 2012]
+IV. Voies de droit en matière d'adoption [Teneur du 1. 2. 2012]
 1 Les décisions et décisions sur recours rendues par la Direction de la justice, des affaires communales et
 
-des affaires ecclésiastiques en matière d'adoption conformément aux articles 264 à 268b CCS peuvent
-être attaquées dans un délai de 30 jours devant la Cour suprême [Teneur du 11. 6. 2009] .
-2 Les dispositions de l'article 23a, 3e alinéa sont applicables par analogie à la procédure.
-3 La Cour suprême [Teneur du 11. 6. 2009] communique ses jugements au Conseil-exécutif.
+des affaires ecclésiastiques en matière d'adoption peuvent faire l'objet d'un recours, dans un délai de 30
+jours, devant le Tribunal de la protection de l'enfant et de l'adulte.
+2 La procédure est régie par la loi du 1er février 2012 sur la protection de l'enfant et de l'adulte (LPEA)
 
-Art. 26f [Introduit le 19. 2. 2004]
-V. Audition de l'enfant lors de décisions touchant ses intérêts
-Si l'autorité de tutelle modifie des décisions touchant les intérêts de l'enfant (art. 134, 298 s. et 314, ch. 1
-CCS [RS 210]), les dispositions relatives à l'audition de l'enfant au sens de l'article 298 CPC [Teneur du 11.
-6. 2009] s'appliquent par analogie.
-Art. 27 [Teneur du 23. 6. 1993]
-F. Organisation de la tutelle
-I. Autorités de tutelle
-1. Autorité tutélaire ordinaire
-1 Le conseil municipal est l'autorité tutélaire ordinaire pour tous les habitants de la commune.
+[RSB 213.316].
+3 ... [Abrogé le 1. 2. 2012]
 
-Exceptionnellement, les communes peuvent, avec l'assentiment du service compétent de la Direction de la
-justice, des affaires communales et des affaires ecclésiastiques [Teneur du 29. 10. 1997] , instituer comme
-autorité tutélaire une ou plusieurs commissions de tutelle.
-2 Il est loisible à plusieurs communes municipales de se réunir en un arrondissement de tutelle avec
+Art. 26f à 53b
+... [Abrogés le 1. 2. 2012]
 
-l'autorisation dudit service. [Teneur du 20. 11. 2002]
-3 Les règlements y relatifs sont soumis à l'approbation dudit service [Teneur du 29. 10. 1997] .
-
-Art. 28 [Teneur du 22. 11. 1989]
-2. Autorité tutélaire bourgeoise
-1 Les communes et corporations bourgeoises qui exercent encore la tutelle et l'assistance conserveront,
-
-selon leur organisation particulière, la tutelle de leurs ressortissants habitant le canton tant qu'elles
-resteront chargées de l'assistance.
-2 La législation spéciale sur la privation de liberté à des fins d'assistance est réservée.
-
-Art. 29
-3. Compétence
-Outre les attributions que lui confère le Code civil suisse, l'autorité tutélaire est compétente
-1. pour traiter les recours déposés contre le refus de consentir au mariage au sens de l'article 94,
-alinéa 2 CCS; [Teneur du 19. 2. 2004]
-2. ... [Abrogé le 8. 2. 1978]
-3. pour recevoir avis des cas où il y a lieu à tutelle (art. 368, 369 et 371 CCS [RS 210]);
-4. pour publier le retrait provisoire de la capacité civile (art. 386, 2e al. CCS [RS 210]);
-5. pour relever de ses fonctions le curateur chargé d'une gestion de biens (art. 439, 2e al. CCS [RS
-210]);
-6. pour demander la déclaration d'absence dans le cas de l'article 550 CCS [RS 210].
-Art. 30
-4. Autorités de surveillance
-1 L'autorité de surveillance en matière de tutelle est en première instance le préfet et en instance
-
-supérieure le Conseil-exécutif.
-2 Pour la commune bourgeoise de la ville de Berne, l'autorité de surveillance est, en première instance, la
-
-Chambre des orphelins; l'organisation de cette chambre sera réglée par une ordonnance du Conseilexécutif.
-3 Le préfet juge les plaintes relatives aux cas prévus à l'article 378 CCS [RS 210].
-
-Art. 31
-II. Procédure d'interdiction
-1. Demande
-1 Dès qu'elle apprend qu'il y a lieu d'interdire une personne de la commune, l'autorité tutélaire doit en faire
-
-la demande au préfet. Le conjoint et les parents débiteurs au sens de l'article 328, 1er alinéa CCS [RS
-210] disposent aussi du droit de présenter une demande en ce sens. [Teneur du 22. 11. 1989]
-2 Sie elle omet de le faire par dol ou négligence, elle répond du préjudice causé.
-3 La demande d'interdiction sera formée par écrit et énoncera les faits et moyens de preuve à l'appui.
-4 L'autorité tutélaire prend les mesures provisoires nécessaires; elle peut en particulier priver l'intéressé
-
-de l'exercice des droits civils en attendant qu'il soit statué sur la demande.
-Art. 32 [Teneur du 14. 3. 1995]
-2. En cas de consentement de la personne à interdire
-1 Le préfet entend personnellement la personne à interdire afin de se forger par lui-même une opinion.
-
-L'audition a lieu dans l'environnement habituel de la personne en cause si cette dernière le demande ou si
-cette mesure permet une meilleure constatation des faits et que la personne en cause y consent.
-
-2 Il peut être renoncé à l'audition de la personne à interdire lorsqu'il y a lieu de craindre, selon une
-
-expertise médicale, qu'une telle mesure porte considérablement atteinte à sa santé et que cette personne
-n'est selon toute vraisemblance pas en mesure de manifester sa volonté, d'après l'opinion que le préfet
-s'en est faite par lui-même.
-3 Lorsque la personne en cause y consent, le préfet prononce son interdiction.
-
-Art. 33 [Teneur du 14. 3. 1995]
-3. Dans le cas où l'intéressé demande lui-même son interdiction
-1 Lorsqu'une personne demande sa mise sous tutelle et que les conditions légales sont remplies (Art. 372
-
-CCS [RS 210]), le préfet prononce l'interdiction après avoir entendu l'autorité tutélaire.
-2 L'article 32, 1er et 2e alinéas s'applique par analogie.
-
-Art. 34
-4. En cas d'opposition à la demande
-a Enquête
-1 Dans tous les autres cas le préfet transmet l'affaire au ou à la juge unique du tribunal régional [Teneur
-
-du 11. 6. 2009].
-2 Le ou la juge unique du tribunal régional procède conformément à l'article 32, alinéas 1 et 2, et fait en
-
-outre établir un rapport d'expertise au sens de l'article 374 CCS. [Teneur du 11. 6. 2009]
-3 ... [Abrogé le 14. 3. 1995]
-
-Art. 35
-b Prononcé
-1 L'instruction close, le ou la juge unique du tribunal régional [Teneur du 11. 6. 2009] fixe aux personnes en
-
-cause une date pour le traitement de l'affaire. [Teneur du 14. 3. 1995]
-2 A l'audience fixée, les intéressés peuvent exposer leurs motifs verbalement.
-3 Dans la procédure visant à instaurer des mesures tutélaires en faveur de malades mentaux, il convient
-
-de tenir compte de la situation particulière de ceux-ci pour ce qui est de la comparution personnelle.
-[Teneur du 14. 3. 1995]
-4 Le juge peut ordonner les compléments d'enquête qui lui paraissent nécessaires. Son jugement rendu, il
-
-le communique à toutes les personnes en cause, et dès qu'il est passé en force de chose jugée, le
-transmet au préfet. [Introduit le 14. 3. 1995]
-Art. 36 [Teneur du 14. 3. 1995]
-c Recours
-1 La personne à interdire et l'auteur de la demande d'interdiction peuvent former un recours devant la
-
-Cour suprême [Teneur du 11. 6. 2009] dans un délai de dix jours contre le jugement du ou de la juge
-unique du tribunal régional [Teneur du 11. 6. 2009] . Le recours peut être motivé par écrit. Il y a lieu dans ce
-cas de donner à la partie adverse la possibilité de se déterminer par écrit.
-2 La Cour suprême procède d'office aux compléments d'enquête nécessaires à la constatation des faits et
-
-prend les mesures d'administration des preuves qui lui paraissent opportunes; elle donne aux parties
-l'occasion de se déterminer. Dès que le dossier est complet, elle statue et notifie son arrêt aux parties et à
-la préfecture compétente. [Teneur du 11. 6. 2009]
-Art. 37 [Teneur du 22. 10. 1961]
-5. Frais
-1 Les frais de la procédure d'interdiction sont à la charge de la personne à interdire si la requête est
-
-acceptée en tout ou en partie.
-2 S'il n'est pas accédé à la requête, les frais sont mis à la charge du membre de la famille qui en a été
-
-l'auteur. Dans les autres cas, ils sont pris en charge par l'Etat. [Teneur du 22. 11. 1989]
-3 Les frais résultant de la procédure d'interdiction de malades mentaux sont supportés par l'Etat à moins
-
-qu'une autre solution ne s'impose au vu de la situation financière de la personne à interdire. [Teneur du 14.
-3. 1995]
-
-Art. 38 [Teneur du 14. 3. 1995]
-
-6. Publication
-1 Le préfet pourvoit à l'exécution du jugement d'interdiction et à sa publication dans les formes légales.
-2 L'autorité de surveillance peut différer la publication lorsque l'incapacité de discernement est
-
-reconnaissable par les tiers attentifs ou lorsqu'il est certain que le malade mental ne fait pas preuve d'un
-discernement suffisant pour conclure des transactions juridiques relativement importantes.
-Art. 39
-7. Registre des tutelles
-L'autorité tutélaire et l'autorité de surveillance tiennent registre de toutes les tutelles et curatelles de la
-commune ou de l’arrondissement administratif [Teneur du 28. 3. 2006] .
-Art. 40
-8. Privation partielle de la capacité civile, mainlevée de l'interdiction
-Les articles 31 à 38 de la présente loi sont applicables par analogie aux cas de privation partielle de
-l'exercice des droits civils (art. 395 CCS), ainsi qu'à la mainlevée de l'interdiction et de la curatelle du
-conseil légal (art. 433 et 439, 3e al. CCS).
-Art. 40a [Teneur du 19. 2. 2004]
-IIa. Recours en cas de refus de consentir au mariage [Teneur du 19. 2. 2004]
-Le délai pour déposer un recours auprès de l'autorité tutélaire contre le refus de consentir au mariage au
-sens de l'article 94, alinéa 2 CCS [RS 210] est de dix jours. L'article 40b s'applique à la suite de la
-procédure.
-Art. 40b [Introduit le 19. 2. 2004]
-III. Autres affaires relevant de la tutelle
-1 Les décisions et décisions sur recours rendues par l'autorité tutélaire dans toutes les autres affaires
-
-relevant de la tutelle sont susceptibles de recours au préfet dans un délai de dix jours.
-2 La Chambre des orphelins connaît des recours [Teneur du 29. 10. 2008] contre les décisions rendues par
-
-les autorités tutélaires de la commune bourgeoise de Berne.
-3 Les décisions et décisions sur recours rendues par le préfet ou la Chambre des orphelins peuvent être
-
-attaqués dans un délai de dix jours devant la Cour suprême [Teneur du 11. 6. 2009] . L'article 23a est
-applicable par analogie à la procédure.
-Art. 41
-IV. Tuteur officiel [Teneur du 14. 3. 1995]
-Un tuteur officiel permanent peut être institué par exercer la tutelle quand il n'y a pas de personne apte à
-remplir cette fonction, et la curatelle lorsque les circonstances l'exigeront, en particulier quand il s'agira
-d'enfants naturels (Art. 309 [Teneur du 22. 11. 1989] CCS), ainsi que pour exercer la surveillance des
-enfants placés en garde ou en pension dans la commune (Art. 26 Li). Ce tuteur sera convenablement
-rétribué par la commune.
-Art. 42
-V. Dispense d'accepter les fonctions de tuteur [Teneur du 14. 3. 1995]
-Indépendamment des cas de dispense spécifiés à l'article 383, chiffres 1 à 5, CCS, peuvent décliner les
-fonctions de tuteur les membres du Conseil-exécutif et de la Cour suprême, les magistrats du ministère
-public, les préfets et présidents de tribunal des tribunaux régionaux [Teneur du 11. 6. 2009] .
-Art. 43
-VI. Inventaire [Teneur du 14. 3. 1995]
-L'inventaire public prévu à l'article 398, 3e alinéa, CCS sera dressé selon les formes prescrites pour
-l'inventaire public du droit successoral; l'administrateur de la masse est alors remplacé par le tuteur, le
-conseil légal [Teneur du 22. 11. 1989] ou le curateur.
-Art. 44
-VII. Garde des titres et autres, placement des avoirs en liquide [Teneur du 14. 3. 1995]
-
-1 L'autorité tutélaire prendra en sa garde les titres, objets de prix, documents importants et autres choses
-
-semblables du pupille et les déposera en lieu sûr.
-2 L'argent comptant sera placé à la Banque nationale suisse, à la Banque cantonale, ou dans toute autre
-
-maison de banque désignée par l'autorité tutélaire sous sa propre responsabilité (Art. 426 CCS). [Teneur
-du 10. 11. 1993]
-
-Art. 45
-VIII. Rapport sur la personne du pupille [Teneur du 14. 3. 1995]
-1 Le tuteur est tenu de faire rapport au moins tous les deux ans à l'autorité tutélaire sur la personne du
-
-pupille et sur le lieu de sa résidence, en particulier, s'il est mineur, sur son développement corporel et
-intellectuel et sur son instruction professionnel.
-2 Ce rapport peut être fait en même temps que la reddition des comptes.
-
-Art. 46
-IX. Comptes de tutelle
-1. Teneur et délai [Teneur du 14. 3. 1995]
-1 Les comptes du tuteur doivent indiquer toutes les recettes et dépenses de la période comptable.
-2 Lorsqu'une recette ou une dépense aura été faite sur l'ordre de l'autorité tutélaire, la date de cet ordre y
-
-sera mentionnée.
-3 Chaque opération sera justifiée par toutes pièces voulues. L'état de la fortune du pupille sera indiqué à
-
-la fin du compte, lequel sera signé du tuteur.
-4 La reddition des comptes se fera au plus tard dans les deux mois après la fin de la période comptable.
-
-Art. 47
-2. Mesures en cas de négligence du tuteur
-Lorsque le tuteur néglige de présenter son rapport et ses comptes, l'autorité tutélaire peut, après une
-sommation restée infructueuse, le destituer et, s'il y a péril en la demeure, requérir du préfet son
-arrestation et le séquestre de ses biens.
-Art. 48
-3. Examen du compte par le pupille
-1 Si le pupille est âgé de seize ans au moins et capable de discernement et que la chose soit d'ailleurs
-
-faisable, l'autorité tutélaire lui soumettra le compte et s'en fera donner attestation sur celui-ci même.
-2 Elle impartira ensuite au tuteur et au pupille un délai pour examiner le compte.
-3 Les héritiers du pupille ont le droit de prendre connaissance des comptes présentés par le tuteur.
-
-Art. 49
-4. Examen et approbation
-a Par l'autorité tutélaire
-1 L'autorité tutélaire examine le compte non seulement au point de vue des exigences légales, mais aussi
-
-de l'utilité et de l'exactitude de ses divers articles.
-2 Elle aura équitablement égard aux observations du pupille.
-3 Le résultat de l'examen sera inscrit dans le compte, qui sera ensuite présenté, avec les pièces à l'appui,
-
-au préfet pour apurement.
-Art. 50
-b Par le préfet
-1 Le préfet informe l'autorité tutélaire du jour fixé pour l'apurement, en l'invitant à s'y faire représenter et à
-
-y convoquer le tuteur et le pupille (art. 48 Li).
-2 Il examine le compte de la manière prescrite à l'article précédent, confirme ou rectifie les constatations
-
-de l'autorité tutélaire et fixe, en arrêtant le compte, le reliquat dû par le tuteur au pupille ou par celui-ci au
-tuteur.
-3 L'apurement sera transcrit dans le compte et communiqué à l'autorité tutélaire, ainsi qu'au pupille si c'est
-
-possible.
-Art. 51 [Teneur du 10. 4. 2008]
-5. Protection juridique [Teneur du 10. 4. 2008]
-1 L'autorité tutélaire, le tuteur et le pupille peuvent recourir contre l'apurement devant la Direction de la
-
-justice, des affaires communales et des affaires ecclésiastiques.
-2 Les décisions sur recours de la Direction de la justice, des affaires communales et des affaires
-
-ecclésiastiques sont susceptibles de recours dans un délai de trente jours devant la Cour suprême
-[Teneur du 11. 6. 2009] .
-Art. 52
-6. Garde des comptes de tutelle
-1 Les comptes de tutelle approuvés et les inventaires à l'appui seront conservés dans les archives de la
-
-préfecture.
-2 Le dernier compte reste en mains du tuteur jusqu'à la reddition suivante.
-3 Les comptes de clôture de tutelle doivent être remis au préfet dans les trois mois de l'apurement.
-4 Le secrétaire de l'autorité tutélaire tient un registre où sont transcrits tous les comptes de tutelle.
-
-Art. 53
-X. Responsabilité [Teneur du 14. 3. 1995]
-Lorsque le tuteur et les membres de l'autorité ne peuvent réparer le dommage dont ils sont responsables,
-la commune ou l'arrondissement de tutelle (Art. 27, 2e al., Li) répondent en première ligne du découvert.
-Art. 53a [Teneur du 19. 2. 2004]
-XI. Emoluments et indemnisation [Teneur du 19. 2. 2004]
-1 Les autorités tutélaires perçoivent des émoluments pour les opérations qu'elles doivent mener en vertu
-
-des législations fédérale et cantonale.
-2 Quiconque agit en tant qu'organe tutélaire a droit au remboursement des frais et à une indemnisation
-
-conformément aux dispositions suivantes. Le Conseil-exécutif règle le droit au remboursement des
-débours et à une indemnisation par voie d'ordonnance.
-3 Le Conseil-exécutif édicte un tarif des émoluments en matière tutélaire. Ce faisant, il tient compte des
-
-principes énoncés dans la loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP) [RSB
-620.0].
-Art. 53b [Introduit le 19. 2. 2004]
-XII. Privation de liberté à des fins d'assistance
-La privation de liberté à des fins d'assistance est régie par les dispositions de la loi spéciale.
 Art. 54
 G. Indivision en participation [Teneur du 22. 11. 1989]
 La part du bénéfice net due à chacun des indivis en participation conformément à l'article 347 CCS est
@@ -747,7 +409,6 @@ Art. 56
 ... [Abrogé le 22. 11. 1989]
 Art. 57 [Teneur du 20. 5. 1973]
 B. Successions en déshérence
-
 Les successions en deshérence sont dévolues à l'Etat. La moitié de la succession revient à la commune
 du dernier domicile du défunt.
 Art. 58 [Teneur du 16. 6. 2011]
@@ -788,6 +449,7 @@ Art. 61 [Teneur du 21. 5. 2000]
 1 L’inventaire de la succession est dressé par un ou une notaire inscrite au registre des notaires du canton
 
 de Berne; il renfermera un état aussi complet que possible des objets de la succession avec leur
+
 estimation, ainsi que les dettes du défunt ou de la défunte. [Teneur du 22. 11. 2005]
 2 Le Conseil-exécutif règle la procédure d'établissement des inventaires successoraux par voie
 
@@ -862,7 +524,6 @@ Art. 70
 ... [Abrogé le 21. 5. 2000]
 Art. 71
 VI. Autres cas d'inventaire public
-
 Les règles ci-dessus concernant le bénéfice d'inventaire (art. 63 à 70) s'appliquent par analogie aux
 successions en deshérence (art. 592 CCS).
 Art. 72 [Teneur du 21. 5. 2000]
@@ -900,6 +561,7 @@ III. Estimation des immeubles en cas de partages successoraux
 Dans les partages successoraux, la valeur vénale des immeubles est fixée, conformément aux articles
 617, 618 et 619 CCS, par la commission d'estimation des lettres de rente.
 Art. 74a [Introduit le 10. 4. 2008]
+
 F. Protection juridique
 Les décisions et décisions sur recours du préfet ou de la préfète concernant la surveillance des
 exécuteurs testamentaires et autres représentants successoraux, les mesures conservatoires en faveur de
@@ -917,7 +579,6 @@ temps que ces derniers.
 
 peuple et sera considérée, lors de l'entrée en vigueur du Code civil suisse, comme l'expression de l'usage
 suivi jusque-là.
-
 Art. 76
 B. Terres nouvelles, choses sans maître et biens du domaine public, glissements permanents de terrain
 I. Terres nouvelles [Teneur du 21. 6. 1995]
@@ -961,6 +622,7 @@ III. Glissements permanents de terrain
 Les communes désignent, dans le cadre de la mensuration officielle, les territoires en mouvement
 permanent au sens de l'article 660a CCS [RS 210].
 Art. 79 [Teneur du 7. 6. 1970]
+
 C. Droits de voisinage
 I. Constructions et plantations:
 1. Distances à la limite
@@ -979,7 +641,6 @@ Art. 79a [Introduit le 7. 6. 1970]
 Pour des constructions à un niveau, contiguës et annexes, qui ne sont pas affectées au séjour permanent
 d'hommes ou d'animaux, une distance de 2 m par rapport à la limite suffit, pour autant que, dans ces
 bâtiments, la hauteur moyenne de la façade ne dépasse pas 4 m et leur superficie ne dépasse pas 60 m2.
-
 Art. 79b [Introduit le 7. 6. 1970]
 3. Parties saillantes du bâtiment
 Les parties saillantes du bâtiment, telles qu'avant-toits, perrons et balcons, ne peuvent empiéter que de
@@ -1018,6 +679,7 @@ Art. 79g [Introduit le 7. 6. 1970]
 c Exhaussement
 Chaque copropriétaire a le droit d'exhausser le mur coupe-feu ou de l'approfondir. Il supporte seul les
 frais qui résultent de ces travaux. Si le voisin bâtit en contiguïté au nouveau pan de mur, il paiera
+
 l'indemnité prévue à l'article 79f, 2e alinéa, ci-dessus.
 Art. 79h [Introduit le 7. 6. 1970]
 7. Murs de soutènement et talus
@@ -1036,7 +698,6 @@ b Propriété
 1 Le mur de soutènement placé sur la limite est considéré comme faisant partie intégrante du fonds du
 
 propriétaire qui l'a construit. Si cela ne peut être déterminé, le mur est réputé appartenir en copropriété aux
-
 deux voisins.
 2 Au surplus sont applicables les prescriptions relatives aux murs coupe-feu.
 
@@ -1089,6 +750,7 @@ en réduire la hauteur à des proportions tolérables et, en cas de nécessité,
 
 protection de la nature et du patrimoine, ainsi que de la protection des allées.
 Art. 79n [Introduit le 7. 6. 1970]
+
 11. Utilisation de murs placés à la limite
 Le voisin a le droit, sans être tenu à indemnité, d'établir, aux murs et aux parois situés à ou sur la limite,
 des installations qui ne causent point de dommages, notamment des espaliers.
@@ -1139,6 +801,7 @@ Art. 86
 Art. 87 à 100
 ... [Abrogés le 26. 5. 1963 ]
 Art. 101 [Teneur du 11. 6. 2009]
+
 E. Dérivation de sources
 La loi du 23 novembre 1997 sur l’utilisation des eaux (LUE) [RSB 752.41] est applicable au captage et à la
 dérivation des sources et des eaux souterraines.
@@ -1155,7 +818,6 @@ I. Actes de disposition
 mis en gage ou grevés d'un droit de superficie avec l'assentiment des deux tiers des ayants droit présents
 à l'assemblée qui doivent en outre détenir, si l'alpage est divisé en droits d'alpage, au moins les deux tiers
 de ces droits représentés à l'assemblée.
-
 2 A la demande des communes ou du bureau [Teneur du 28. 3. 2006] du registre foncier, la Direction de la
 
 justice, des affaires communales et des affaires ecclésiastiques désigne les immeubles auxquels
@@ -1198,6 +860,7 @@ Art. 107
 H. Gages immobiliers
 I. Purge hypothécaire
 1 La purge hypothécaire (art. 828 à 830 du CCS) est permise.
+
 2 Le montant de la purge peut être fixé par estimation officielle (art. 113 Li) si tous les créanciers en font la
 
 demande et que l'acquéreur y consent. [Teneur du 21. 6. 1995]
@@ -1210,7 +873,6 @@ III. Hypothèques légales
 1. En faveur du canton [Teneur du 16. 6. 2011]
 Il existe une hypothèque légale en faveur du canton, indépendamment de toute inscription au registre
 foncier, pour garantir
-
 a
 
 l'impôt sur la fortune frappant les immeubles et les forces hydrauliques, pour l'année où a lieu
@@ -1283,6 +945,7 @@ le remboursement des subventions accordées pour les améliorations structurelle
 Art. 109b [Introduit le 16. 6. 2011]
 3. En faveur d'autres organismes chargés de tâches publiques
 Il existe une hypothèque légale, indépendamment de toute inscription au registre foncier, en faveur
+
 a
 
 de l'Assurance immobilière Berne, sur le bâtiment assuré, afin de garantir les créances de primes
@@ -1311,7 +974,6 @@ alinéa 1, lettre d LC.
 
 Art. 109c [Introduit le 16. 6. 2011]
 4. En faveur d'une personne privée
-
 Il existe une hypothèque légale, indépendamment de toute inscription au registre foncier, sur l'immeuble
 concerné, pour garantir la créance de compensation des charges conformément à l'article 30, alinéa 3 LC.
 Art. 109d [Introduit le 16. 6. 2011]
@@ -1357,6 +1019,7 @@ n'est pas nécessaire. [Teneur du 21. 6. 1995]
 Art. 111
 ... [Abrogé le 16. 6. 2011]
 Art. 112
+
 ... [Abrogé le 14. 3. 1995]
 Art. 113 [Teneur du 16. 6. 2011]
 4. Estimation officielle
@@ -1373,7 +1036,6 @@ J. Gages mobiliers
 I. Engagement du bétail
 Le préposé à l'office des poursuites et faillites de chaque région administrative [Teneur du 28. 3. 2006]
 tiendra registre des engagements de bétail.
-
 Art. 115 [Teneur du 4. 5. 1969]
 II. Profession de prêteur sur gages
 Le métier de prêteur sur gages est régi par la loi sur l'industrie.
@@ -1409,6 +1071,7 @@ compétence à la Direction de la justice, des affaires communales et des affair
 4 La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme un
 
 conservateur ou une conservatrice responsable de la direction des affaires dans chaque bureau du
+
 registre foncier.
 5 Toute personne titulaire du brevet de notaire bernois ou d’un brevet d’avocat peut être nommée
 
@@ -1462,6 +1125,7 @@ propriétaires des immeubles situés dans le périmètre concerné par l'épurat
 dans les 30 jours, faire l'objet d'un recours auprès du Conseil-exécutif.
 Art. 130 [Teneur du 16. 6. 2011]
 2. Mise en œuvre de l'épuration [Teneur du 16. 6. 2011]
+
 1 L'épuration est mise en oeuvre par le bureau du registre foncier compétent. Elle doit être mentionnée
 
 sur les feuillets de tous les immeubles situés dans le périmètre concerné par l'épuration.
@@ -1532,6 +1196,7 @@ de la localité agissant comme crieur. Si ce dernier est empêché, il sera remp
 
 suivant l'usage local; il suffit qu'elles aient lieu avec le concours d'un huissier ou d'un fonctionnaire
 communal.
+
 Art. 133
 II. Autres ventes aux enchères
 Les ventes aux enchères qui n'ont pas lieu dans les formes prescrites par l'article précédent sont régies
@@ -1547,7 +1212,6 @@ spiritueuses aux miseurs ou en leur en servant d'une façon abusive.
 Art. 135
 B. Défense de morceler
 ... [Abrogé le 5. 12. 1986]
-
 Art. 136 [Teneur du 14. 3. 1995]
 C. Consignation de loyers ou de fermages [Teneur du 14. 3. 1995]
 La consignation de loyers ou de fermages au sens des articles 259g et 288, 1er alinéa CO s'effectue
@@ -1584,6 +1248,7 @@ suprême dans un délai de 30 jours. [Teneur du 16. 6. 2011]
 Art. 140
 ... [Abrogé le 11. 6. 2009]
 Art. 140a [Introduit le 22. 11. 1989]
+
 III. Publication de l'inscription d'un représentant d'indivision
 Les inscriptions portant sur les représentants d'indivision (art. 341, 3e al. CCS) seront publiées une fois
 dans la Feuille officielle cantonale.
@@ -1597,7 +1262,6 @@ Les dispositions de la loi du 6 mai 1837 [RSB 212.225.1] demeurent réservées p
 fondations de famille qui existent encore dans l'ancienne partie du canton.
 Chapitre II: Des droits réels
 Art. 158
-
 ... [Abrogé le 11. 6. 2009]
 Art. 159
 ... [Abrogé le 14. 3. 1995]
@@ -1637,6 +1301,7 @@ Art. 163
 4. Hypothèques réservées
 Dans les cas d'hypothèque réservée, les intéressés peuvent aussi demander, moyennant convention
 écrite, que les anciens titres de gage soient remplacés par des cédules hypothécaires du nouveau droit,
+
 avec maintien de la case hypothécaire.
 Art. 164
 5. Emoluments
@@ -1655,7 +1320,6 @@ Dès l'introduction du registre foncier fédéral seront assimilés
 les obligations hypothécaires de l'ancienne partie du canton;
 les obligations hypothécaires de la nouvelle partie du canton qui résultent d'un prêt;
 les obligations hypothécaires de la Caisse hypothécaire;
-
 2. aux hypothèques du nouveau droit:
 les titres de l'ancienne partie du canton qui contiennent réserve d'hypothèque, tels que les actes
 de vente et de cession d'immeubles ainsi que les actes de gardance de dam;
@@ -1696,6 +1360,7 @@ le faire dans un délai qui sera fixé par le Conseil-exécutif.
 4 Ce délai expiré, le conseil municipal requerra d'office l'inscription, aux frais du propriétaire.
 
 Art. 169
+
 III. Droits réels inadmissibles
 Les droits réels qui ne peuvent plus être constitués à teneur du Code civil suisse, doivent être
 transformés, sur la demande des intéressés, en droits réels admissibles (par exemple en copropriété ou
@@ -1714,7 +1379,6 @@ d'ordonnance. [Teneur du 16. 6. 2011]
 être inscrits dans le registre foncier cantonal après les délais prévus par la loi et comment il faut procéder
 à l'inscription des droits de gage immobilier qui grèvent une partie de l'immeuble seulement ou portent sur
 plusieurs bien-fonds n'appartenant pas au même propriétaire, ou bien dont le rang est incertain.
-
 Chapitre III: Dispositions diverses
 Art. 172
 A. Le Code civil suisse applicable comme droit complémentaire
@@ -1748,6 +1412,7 @@ F. Entrée en vigueur de la loi
 2 Les dispositions de ses articles 2, 3, 9 et 14 relatives au droit des obligations n'auront force légale que
 
 lorsque la loi fédérale du 30 mars 1911 complétant le Code civil suisse (livre cinquième: CO) entrera en
+
 vigueur.
 3 Celles de ses articles 75, 2e alinéa, 82 à 86, 141, 142, 143, 170 et 171 entreront en vigueur dès qu'elle
 
@@ -1766,7 +1431,6 @@ et II (Dispositions de droit civil abrogées) n'ont pas été repris; ils se tro
 Appendice
 28.5.1911 L
 BL II/391; en vigueur dès le 1. 1. 1912
-
 Modifications
 3.9.1939 L
 BL V/421 L concernant les préfets (art. 24); RSB 152.321; en vigueur dès le 1. 1. 1940
@@ -1801,6 +1465,7 @@ BL 1973/60; en vigueur dès le 1. 8. 1973
 20.5.1973 L
 BL 1973/170; L sur les communes (art. 151, lettre d); RSB 170.11; en vigueur dès le 1. 1. 1974
 16.2.1977 L
+
 BL 1977/42; en vigueur dès le 1. 7. 1977
 8.2.1978 L
 BL 1978/47; en vigueur dès le 1. 1. 1979
@@ -1818,7 +1483,6 @@ personnelle (art. 54); en vigueur dès le 1. 1. 1991 [ACE No 3969 du 12. 9. 1990
 BL 1993/445; en vigueur dès le 1. 1. 1994
 10.11.1993 O
 BL 1993/714; en vigueur dès le 1. 1. 1994
-
 24.3.1994 L
 ROB 94–89 (II.); L sur les finances de l'Etat de Berne; en vigueur dès le 1. 1. 1995
 14.3.1995 L
@@ -1853,6 +1517,7 @@ ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
 ROB 07–73 [ACE no 513 du 21. 3. 2007] ; en vigueur dès le 1. 9. 2007
 28.3.2006 L
 ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+
 [ACE no 1248 du 1. 7. 2009]
 
 28.11.2006 L
@@ -1871,5 +1536,6 @@ de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur d
 24.3.2010 L
 ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
 16.6.2011 L
-
 ROB 11–116; en vigueur dès le 1. 1. 2012
+1.2.2012 L
+ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
