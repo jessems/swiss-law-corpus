@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.360"
 title: "Verordnung für die Schulleitungen der weiterführenden Schulen"
 lang: "de"
-version: "2012-08-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.360/versions/2230/show_as_json"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.360/versions/2814/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4732"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung für die Schulleitungen der weiterführenden Schulen
 
-Vom 26. Juni 2012 (Stand 13. August 2012)
+Vom 26. Juni 2012 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -42,7 +42,7 @@ beschliesst:
 
 ###### § 3 Leitung der Schule
 
-<sup>1</sup> Die Schulleitung leitet im Rahmen der Zielvorgaben der Leitung der weiterführenden Schulen die Schule.
+<sup>1</sup> Die Schulleitung leitet im Rahmen der Zielvorgaben der Leitung der weiterführenden Schulen[^2] die Schule.
 
 <sup>2</sup> Die Rektorin oder der Rektor bzw. die Direktorin oder der Direktor trägt die Führungsverantwortung für die Pädagogik, das Schulprogramm, den Schulbetrieb, das Personal, das Budget und die Schulentwicklung.
 
@@ -50,7 +50,7 @@ beschliesst:
 
 ###### § 4 Teilautonomie
 
-<sup>1</sup> Die Schulleitung übt zur Erfüllung des Bildungs-, Erziehungs- und Betreuungsauftrags in pädagogischen, personellen, organisatorischen und finanziellen Bereichen alle Befugnisse aus, die nicht der Leitung der weiterführenden Schulen oder anderen übergeordneten Stellen vorbehalten sind.
+<sup>1</sup> Die Schulleitung übt zur Erfüllung des Bildungs-, Erziehungs- und Betreuungsauftrags in pädagogischen, personellen, organisatorischen und finanziellen Bereichen alle Befugnisse aus, die nicht der Leitung der weiterführenden Schulen[^3] oder anderen übergeordneten Stellen vorbehalten sind.
 
 <sup>2</sup> Die Schulleitung achtet darauf, dass alle Mitarbeitenden sowie die Lernenden angemessen in die Schulentwicklung einbezogen werden.
 
@@ -89,7 +89,7 @@ beschliesst:
 
 <sup>5</sup> In dezentral organisierten Schulen können im Rahmen der Vorgaben der Schulleitung lokale Schulprogramme erlassen werden.
 
-<sup>6</sup> Die Rektorin oder der Rektor bzw. die Direktorin oder der Direktor gibt der Leitung der weiterführenden Schulen das Schulprogramm zur Kenntnis.
+<sup>6</sup> Die Rektorin oder der Rektor bzw. die Direktorin oder der Direktor gibt der Leitung der weiterführenden Schulen[^4] das Schulprogramm zur Kenntnis.
 
 ###### § 7 Standortbestimmung
 
@@ -103,7 +103,7 @@ beschliesst:
 
 ###### § 9 Zuständigkeiten im organisatorischen Bereich
 
-<sup>1</sup> Im Rahmen der Vorgaben der Leitung der weiterführenden Schulen ist die Schulleitung zuständig für die organisatorischen Belange in folgenden Bereichen:
+<sup>1</sup> Im Rahmen der Vorgaben der Leitung der weiterführenden Schulen[^5] ist die Schulleitung zuständig für die organisatorischen Belange in folgenden Bereichen:
 
 - a) innerbetriebliche Organisation;
 - b) die Elemente des Schulprogramms gemäss § 6;
@@ -114,29 +114,29 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitung ist zuständig für die Verwendung und Verwaltung der Betriebsmittel. Dazu gehören:
 
-- a) das von der Leitung der weiterführenden Schulen zur Verfügung gestellte Lektionenbudget;
-- b) das von der Leitung der weiterführenden Schulen zur Verfügung gestellte Budget für die Entlastung und Entschädigung von Lehrpersonen;
+- a) das von der Leitung der weiterführenden Schulen[^6] zur Verfügung gestellte Lektionenbudget;
+- b) das von der Leitung der weiterführenden Schulen[^7] zur Verfügung gestellte Budget für die Entlastung und Entschädigung von Lehrpersonen;
 - c) das Budget für den Tagesstrukturbetrieb;
 - d) das Budget für die Gesundheitsförderung und Prävention;
 - e) das Budget für die Weiterbildung;
 - f) das Budget für das Qualitätsmanagement;
-- g) das von der Leitung der weiterführenden Schulen zur Verfügung gestellte Budget für den Sachaufwand für den Schulbetrieb und die Verwaltung;
-- h) das von der Leitung der weiterführenden Schulen zur Verfügung gestellte Budget für die Schulentwicklung;
+- g) das von der Leitung der weiterführenden Schulen[^8] zur Verfügung gestellte Budget für den Sachaufwand für den Schulbetrieb und die Verwaltung;
+- h) das von der Leitung der weiterführenden Schulen[^9] zur Verfügung gestellte Budget für die Schulentwicklung;
 - i) im Falle der weiterführenden berufsbildenden Schulen das Budget für die Lehrwerkstätten.
 
-<sup>2</sup> Die Rektorin oder der Rektor bzw. die Direktorin oder der Direktor ist gegenüber der Leitung der weiterführenden Schulen für die Einhaltung der Budgets verantwortlich.
+<sup>2</sup> Die Rektorin oder der Rektor bzw. die Direktorin oder der Direktor ist gegenüber der Leitung der weiterführenden Schulen[^10] für die Einhaltung der Budgets verantwortlich.
 
 # IV. Zuständigkeiten im personellen Bereich
 
 ###### § 11 Zuständigkeiten der Rektorin oder des Rektors bzw. der Direktorin oder des Direktors
 
-<sup>1</sup> Die Rektorin oder der Rektor bzw. die Direktorin oder der Direktor hat für alle an der Schule angestellten Personen die Personalverantwortung und ist für die Personalentwicklung zuständig. Sie oder er kann dabei die Unterstützung der Leitung der weiterführenden Schulen und der Personalabteilung des Erziehungsdepartements in Anspruch nehmen.
+<sup>1</sup> Die Rektorin oder der Rektor bzw. die Direktorin oder der Direktor hat für alle an der Schule angestellten Personen die Personalverantwortung und ist für die Personalentwicklung zuständig. Sie oder er kann dabei die Unterstützung der Leitung der weiterführenden Schulen[^11] und der Personalabteilung des Erziehungsdepartements in Anspruch nehmen.
 
 <sup>2</sup> Der Führungsstil wahrt die folgenden Prinzipien: Partizipation, Kooperation, Transparenz und Subsidiarität.
 
 <sup>3</sup> Die Rektorin oder der Rektor bzw. die Direktorin oder der Direktor hat insbesondere die folgenden Aufgaben:
 
-- a) Sie oder er trifft die Personalauswahl und ist Anstellungsbehörde. Eine neu zu besetzende Stelle oder eine Veränderung des Beschäftigungsgrads muss, sofern diese nicht über das Lektionenbudget finanziert werden, vor dem Entscheid von der Leitung der weiterführenden Schulen freigegeben werden. Die Anstellung von Lehr- und Fachpersonen muss von der Schulkommission genehmigt werden (§ 94 Schulgesetz bzw. § 37 Gesetz betreffend die Allgemeine Gewerbeschule Basel und die Schule für Gestaltung Basel bzw. § 31 Gesetz betreffend die Berufsfachschule Basel).
+- a) Sie oder er trifft die Personalauswahl und ist Anstellungsbehörde. Eine neu zu besetzende Stelle oder eine Veränderung des Beschäftigungsgrads muss, sofern diese nicht über das Lektionenbudget finanziert werden, vor dem Entscheid von der Leitung der weiterführenden Schulen[^12] freigegeben werden. Die Anstellung von Lehr- und Fachpersonen muss von der Schulkommission genehmigt werden (§ 94 Schulgesetz bzw. § 37 Gesetz betreffend die Allgemeine Gewerbeschule Basel und die Schule für Gestaltung Basel bzw. § 31 Gesetz betreffend die Berufsfachschule Basel).
 - b) Sie oder er fördert die Zusammenarbeit zwischen allen Mitarbeitenden der Schule.
 - c) Sie oder er legt im Rahmen des Anstellungsvertrags den Beschäftigungsumfang der Lehr- und Fachpersonen fest und teilt den Lehrpersonen die Lektionen, Fächer und Klassen zu. Sie oder er kann die Präsenzzeit der Lehr- und Fachpersonen festlegen und verständigt sich mit ihnen, wie sie neben dem Unterricht die weiteren im Berufsauftrag definierten Arbeitsfelder erfüllen.
 - d) Sie oder er kann Weiterbildungen der Lehr- und Fachpersonen und anderer Mitarbeitenden für obligatorisch erklären.
@@ -222,12 +222,12 @@ beschliesst:
 - j) An den weiterführenden allgemeinbildenden Schulen, der Wirtschaftsmittelschule und den Brückenangeboten entscheidet sie auf Antrag des Lehrpersonenteams über Massnahmen zum Nachteilsausgleich.
 - k) Sie ist zuständig für die Beurlaubung und die Dispensation von Lernenden gemäss § 66 des Schulgesetzes und den Bestimmungen der Schulordnung bzw. gemäss der Absenzen- und Disziplinarverordnung der Berufsfachschulen.
 - l) Sie ist Disziplinarinstanz für Lernende und verhängt Sanktionen gemäss § 58 lit. b, c, d und e der Schulordnung bzw. gemäss der Absenzen- und Disziplinarverordnung der Berufsfachschulen. Sie kann gegen Lernende ein Schulausschlussverfahren einleiten (§ 61 Schulgesetz und § 60 Schulordnung bzw. § 33 Gesetz betreffend die Allgemeine Gewerbeschule Basel und die Schule für Gestaltung Basel bzw. § 24 Gesetz der Berufsfachschule Basel). An den weiterführenden allgemeinbildenden Schulen, der Wirtschaftsmittelschule und den Brückenangeboten kann sie zudem Lernende von fakultativen Fächern ausschliessen (§ 39 Schulordnung).
-- m) Sie meldet der Vormundschaftsbehörde Gefährdungen der Entwicklung von unmündigen Lernenden.
+- m) \* Sie meldet Gefährdungen der Entwicklung von unmündigen Lernenden der Kindes- und Erwachsenenschutzbehörde (KESB) oder gestützt auf § 8 Abs. 2 der Verordnung zum Kindes- und Erwachsenenschutzgesetz dem Kinder- und Jugenddienst (KJD), wenn eine Hilfestellung auf freiwilliger Basis erbracht werden kann.
 - n) Sie übernimmt die in den Lernbeurteilungsverordnungen festgelegten Aufgaben im Rahmen der Promotion und Leistungsbeurteilung der Lernenden.
 - o) Sie wirkt im Rahmen der kantonalen und eidgenössischen Vorgaben am Qualifikationsverfahren bzw. an den Abschlussprüfungen mit.
 - p) Sie bewilligt die von Lehrpersonen durchgeführten Anlässe wie Ausflüge, Exkursionen, Lager oder Sportveranstaltungen.
 - q) Sie kann schulinterne Anlässe für obligatorisch erklären.
-- r) Sie befragt regelmässig, in der Regel ein Mal jährlich, die Mitarbeitenden der Schule zu ihrer Leitungsqualität und informiert die Leitung der weiterführenden Schulen über das Ergebnis. Zum Verfahren wird die Schulkonferenz angehört.
+- r) Sie befragt regelmässig, in der Regel ein Mal jährlich, die Mitarbeitenden der Schule zu ihrer Leitungsqualität und informiert die Leitung der weiterführenden Schulen[^13] über das Ergebnis. Zum Verfahren wird die Schulkonferenz angehört.
 - s) Sie kann Schulkonferenzen anordnen (§ 118 Schulgesetz).
 - t) Sie leitet das Sekretariat bzw. die Verwaltung.
 - u) Sie ist für die Kommunikation an die Schulöffentlichkeit zuständig und pflegt das Ansehen der Schule.
@@ -301,11 +301,25 @@ KB 30.06.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 26.06.2012 | 13.08.2012 | Erlass | Erstfassung | KB 30.06.2012 |
+| 16.04.2013 | 01.01.2013 | § 17 Abs. 2, lit. m) | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.2012 | 13.08.2012 | Erstfassung | KB 30.06.2012 |
+| § 17 Abs. 2, lit. m) | 16.04.2013 | 01.01.2013 | geändert | - |
 
 [^1]: SG 410.100.
+[^2]: § 3 Abs. 1: Umbenennung "Leitung der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+[^3]: § 4 Abs. 1: Umbenennung "Leitung der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+[^4]: § 6 Abs. 6: Umbenennung "Leitung der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+[^5]: § 9 Abs. 1: Umbenennung "Leitung der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+[^6]: § 10 Abs. 1 lit. a: Umbenennung "Leitung der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+[^7]: § 10 Abs. 1 lit. b: Umbenennung "Leitung der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+[^8]: § 10 Abs. 1 lit. g: Umbenennung "Leitung der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+[^9]: § 10 Abs. 1 lit. h: Umbenennung "Leitung der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+[^10]: § 10 Abs. 2: Umbenennung "Leitung der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+[^11]: § 11 Abs. 1: Umbenennung "Leitung der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+[^12]: § 11 Abs. 3 lit. a: Umbenennung "Leitung der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+[^13]: § 17 Abs. 2 lit. r: Umbenennung "Leitung der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
