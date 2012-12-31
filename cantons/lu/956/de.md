@@ -3,18 +3,19 @@ jurisdiction: "LU"
 number: "956"
 title: "Gewerbepolizeiverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/57210/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/57211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10827"
 format: "pdf"
 ---
 
 Nr. 956
 Gewerbepolizeiverordnung
-vom 4. April 1995* (Stand 1. Januar 2010)
+vom 4. April 1995* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 9a, 10 Absatz 3, 15 Absatz 2, 17 Absatz 2, 20a Absatz 3 und 22 Absatz 2 des Gewerbepolizeigesetzes vom 23. Januar 1995 1, 2
+gestützt auf die §§ 9a, 10 Absatz 3, 15 Absatz 2, 17 Absatz 2, 20a Absatz 3 und
+22 Absatz 2 des Gewerbepolizeigesetzes vom 23. Januar 1995 1, 2
 auf Antrag des Polizei- und Umweltschutzdepartementes,
 beschliesst:
 
@@ -41,19 +42,23 @@ Aufgehoben durch Änderung vom 8. April 2003, in Kraft seit dem 1. Januar 2003 (
 
 Nr. 956
 
-II. Ehe- oder Partnerschaftsvermittlung6
-§ 2a7
+II. Ehe- oder Partnerschaftsvermittlung 6
+§ 2a 7
 
 Bewilligungs- und Aufsichtsbehörde
+
 Die Luzerner Polizei 8 ist zuständig für die Bewilligung zur berufsmässigen Ehe- oder
 Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland. Sie ist
 überdies Aufsichtsbehörde im Sinn von Artikel 406c Absatz 1 des Schweizerischen Obligationenrechts vom 30. März 1911 (OR) 9.
 
 III. Unterhaltungsgewerbe
-1. Bewilligungen10
+1. Bewilligungen 10
 §3
 
 Bewilligungsgesuch
+
+1
+
 Das Bewilligungsgesuch muss enthalten
 a. den Namen, das Geburtsdatum, die Adresse und den Heimatort der gesuchstellenden
 Person,
@@ -61,10 +66,7 @@ b. bei Kollektiv- und Kommanditgesellschaften sowie juristischen Personen die Na
 c. die Beschreibung des Unterhaltungsgewerbes,
 d. Angaben über den Betriebsort und
 e. Angaben über die beabsichtigte Betriebsdauer.
-1
-
 2
-
 Dem Gesuch sind beizulegen
 a. von ausländischen Staatsangehörigen die Arbeits- oder Niederlassungsbewilligung,
 b. von juristischen Personen ein Handelsregisterauszug, der nicht älter als sechs Monate ist, 11
@@ -89,79 +91,84 @@ Nr. 956
 
 3
 
-2. Jugendschutz im Filmwesen12
-§ 3a13
-1
+2. Jugendschutz im Filmwesen 12
+§ 3a 13
 
 Zutrittsalter
-Zutritt zu Filmvorführungen hat, wer 16 Jahre alt ist.
+Das Zutrittsalter für Filmvorführungen richtet sich nach den Empfehlungen der
+schweizerischen Kommission Jugendschutz im Film. Diese Empfehlungen sind verbindlich. Sie werden fortlaufend auf der Internet-Seite des Kommissionssekretariates 14 publiziert.
+1
 
 2
-
-Kinder und Jugendliche unter 16 Jahren haben Zutritt zu Filmvorführungen, wenn
-a. sie von einer erziehungsberechtigten erwachsenen Person begleitet werden oder
-b. der Film vom Bildungs- und Kulturdepartement nach § 3b für ihr Alter freigegeben
-wurde.
-3
 
 Kinder und Jugendliche haben sich über ihr Alter und ihre Identität auszuweisen.
 
-§ 3b14
+3
+
+Kinder und Jugendliche, die das Zutrittsalter noch nicht erreicht haben, haben Zutritt
+zu Filmvorführungen, wenn sie von einer erziehungsberechtigten erwachsenen Person
+begleitet werden.
+
+§ 3b 15
 
 Filmfreigabe
-Das Bildungs- und Kulturdepartement kann geeignete Filme für Kinder und Jugendliche unter 16 Jahren freigeben.
 
 1
 
-2
+Das Bildungs- und Kulturdepartement vertritt die Anliegen des Jugendschutzes gegenüber der schweizerischen Kommission Jugendschutz im Film. 16
 
+2
 Im Rahmen der Filmerziehung kann das Bildungs- und Kulturdepartement für begleitete Schulklassen und Jugendgruppen Filme auch dann freigeben, wenn die Teilnehmerinnen und Teilnehmer das Zutrittsalter noch nicht erreicht haben.
 
 IV. Spiellokale
 §4
 
 Bewilligungsgesuch
+
+1
+
 Das Bewilligungsgesuch muss enthalten
 a. den Namen, das Geburtsdatum, die Adresse und den Heimatort der gesuchstellenden
 Person,
 b. bei Kollektiv- und Kommanditgesellschaften sowie juristischen Personen die Namen, die Geburtsdaten, die Adressen und die Heimatorte der zur Vertretung befugten Personen,
 c. Angaben über die Lage des Lokals,
-d. Angaben über die Zahl und die Art der Geschicklichkeitsspielgeräte 15 und
+d. Angaben über die Zahl und die Art der Geschicklichkeitsspielgeräte 17 und
 e. Angaben über die Organisation des Betriebs.
-1
-
-2
-
-Dem Gesuch sind Pläne über die räumliche und technische Einrichtung beizulegen.
-
 12
 
 Eingefügt durch Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
-Eingefügt durch Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
-Eingefügt durch Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
+Fassung gemäss Änderung vom 27. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 328).
+www.jugendundmedien.ch
 15
+Eingefügt durch Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
+16
+Fassung gemäss Änderung vom 27. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 328).
+17
 Gemäss Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38), wurde in den
 §§ 4, 9 und 11 die Bezeichnung «Unterhaltungsgerät» durch «Geschicklichkeitsspielgerät» ersetzt.
 13
 14
 
 4
+2
 
 Nr. 956
+Dem Gesuch sind Pläne über die räumliche und technische Einrichtung beizulegen.
 
 §5
+
 Lage und Zugang
+
 Spiellokale müssen
 a. einen ungehinderten, direkten Zugang von aussen haben,
 b. von anderen Räumen vollständig getrennt sein und
 c. in der Regel im Erdgeschoss liegen.
-§6
 
+§6
 Raummasse
 Spiellokale müssen mindestens aufweisen
 a. eine Grundfläche von 30 m2 und
 b. eine Raumhöhe von 2,40 m.
-
 §7
 
 Belichtung und Lüftung
@@ -172,7 +179,9 @@ betragen.
 2
 
 Die Fensterfläche für die natürliche Belüftung muss mindestens 5 Prozent der Bodenfläche betragen.
+
 3
+
 Zusätzlich zur natürlichen Belüftung sind mechanische Ventilationsanlagen für geführte Zu- und Abluft einzubauen, die den branchenüblichen Anforderungen entsprechen.
 
 §8
@@ -186,11 +195,11 @@ Für Männer und Frauen sind getrennte Toiletten einzurichten.
 §9
 
 Anordnung der Geschicklichkeitsspielgeräte
-Die Geschicklichkeitsspielgeräte sind so anzuordnen, dass sich die Spielenden nicht
-gegenseitig behindern oder belästigen.
 
 1
 
+Die Geschicklichkeitsspielgeräte sind so anzuordnen, dass sich die Spielenden nicht
+gegenseitig behindern oder belästigen.
 2
 
 Der Eingang zum Spiellokal, der Zugang zu den Toiletten, die Belichtung und die Lüftung dürfen nicht beeinträchtigt werden.
@@ -205,10 +214,11 @@ Nr. 956
 
 5
 
-V. Geschicklichkeitsspielgeräte16
+V. Geschicklichkeitsspielgeräte 18
 § 11
 
 Bewilligungsgesuch
+
 Das Bewilligungsgesuch muss enthalten
 a. den Namen, das Geburtsdatum, die Adresse und den Heimatort der gesuchstellenden
 Person,
@@ -218,23 +228,25 @@ d. den Namen und die Adresse der über den Standort verfügungsberechtigten Pers
 und
 e. Angaben über die Art des Geschicklichkeitsspielgeräts.
 
-§ 11a17
+§ 11a 19
 
 Ausnahmen von der Bewilligungs- und der Steuerpflicht
+
 Von der Bewilligungs- und der Steuerpflicht nach dem Gewerbepolizeigesetz vom
-23. Januar 1995 18 sind befreit:
+23. Januar 1995 20 sind befreit:
 a. Tischfussballgeräte,
 b. Billardtische,
 c. Wurfspielgeräte,
 d. Kegel- und Bowlingbahnen und
 e. Kinderspielgeräte.
 
-§ 1219
+§ 12 21
 
 Betrieb von Geldspielgeräten
-In Betrieben mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c des Gastgewerbegesetzes vom 15. September 199720 ist ein Geldspielgerät, in Spiellokalen sind höchstens fünf Geldspielgeräte gestattet.
+
 1
 
+In Betrieben mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c des Gastgewerbegesetzes vom 15. September 1997 22 ist ein Geldspielgerät, in Spiellokalen sind höchstens fünf Geldspielgeräte gestattet.
 2
 Der Einsatz pro Spiel darf zwei Franken und der Gewinn das 25fache des Einsatzes
 nicht übersteigen.
@@ -243,28 +255,31 @@ nicht übersteigen.
 Die Vernetzung von mehreren Geldspielgeräten ist verboten.
 
 § 13
+
 Erneuerung der Bewilligung
+
 Die Bewilligung für ein neues Kalenderjahr wird durch Zustellen der neuen Kontrollmarke erteilt.
-16
+18
 
 Fassung gemäss Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
 Eingefügt durch Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
 SRL Nr. 955. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-19
+21
 Fassung gemäss Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
-20
+22
 SRL Nr. 980
-17
-18
+19
+20
 
 6
 
 Nr. 956
 
 VI. Sondersteuern
-§ 1421
+§ 14 23
 
 Steueransätze
+
 Die Sondersteuern nach § 22 Absatz 2 des Gewerbepolizeigesetzes werden wie folgt
 festgesetzt:
 a.
@@ -288,6 +303,7 @@ pro Jahr Fr. 500.–
 1
 
 Steuerperiode
+
 Die Steuern werden für das Kalenderjahr erhoben.
 
 2
@@ -297,16 +313,23 @@ genommen, werden die Steuern anteilmässig erhoben, wobei ein angebrochener Mona
 voll berechnet wird.
 
 § 16
+
 Rechnungsstellung
+
 Die Rechnung wird zu Beginn der Steuerperiode gestellt.
+
 § 17
+
 Fälligkeit
 Rechnungen sind innert 30 Tagen zu bezahlen.
+
 § 18
+
 Rückerstattung
+
 Erlischt eine Bewilligung während einer Steuerperiode, wird die Steuer für die restlichen vollen Monate gutgeschrieben oder auf Gesuch zurückerstattet.
 
-21
+23
 
 Fassung gemäss Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
 
@@ -316,9 +339,11 @@ Nr. 956
 
 VII. Schlussbestimmungen
 § 19
+
 Änderung von Erlassen
+
 Folgende Erlasse werden geändert:
-a. Verordnung zum Gesetz über das Tanzen und die Fasnacht vom 26. Mai 198722
+a. Verordnung zum Gesetz über das Tanzen und die Fasnacht vom 26. Mai 1987 24
 Titel vor § 1
 I. Bewilligungsverfahren für öffentliche Tanzveranstaltungen und fasnächtliche Anlässe
 § 3 Absatz 1
@@ -329,46 +354,47 @@ Titel vor § 8
 wird aufgehoben.
 §8
 wird aufgehoben.
-b. Verordnung über die freiwilligen öffentlichen Versteigerungen vom 28. Mai 1979 23
+b. Verordnung über die freiwilligen öffentlichen Versteigerungen vom 28. Mai 1979 25
 Ingress
-gestützt auf Artikel 236 des schweizerischen Obligationenrechts 24, Artikel 52 des
-Schlusstitels des schweizerischen Zivilgesetzbuches 25 und § 124 des Gesetzes betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im
-Kanton Luzern vom 21. März 191126,
+gestützt auf Artikel 236 des schweizerischen Obligationenrechts 26, Artikel 52 des
+Schlusstitels des schweizerischen Zivilgesetzbuches 27 und § 124 des Gesetzes betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im
+Kanton Luzern vom 21. März 1911 28,
 auf Antrag des Polizei- und Umweltschutzdepartementes,
 § 2 Absatz 3 (neu)
+3
 Kantonale Behörden können für eigene Zwecke selber als Steigerungsbehörde tätig
 sein.
-3
-
 § 3 Absatz 2 und § 12
 werden aufgehoben.
 
-22
+24
 
 SRL Nr. 995
 SRL Nr. 216
 SR 220
-25
+27
 SR 210
-26
+28
 SRL Nr. 200
-23
-24
+25
+26
 
 8
 
-Nr. 956
-
 § 20
+
+Nr. 956
 Aufhebung von Erlassen
+
 Folgende Erlasse werden aufgehoben:
-a. Verordnung über Automaten und Spiellokale vom 16. Oktober 1978 27,
-b. Verordnung über die Patenttaxen der Handelspolizei vom 18. Dezember 1978 28,
+a. Verordnung über Automaten und Spiellokale vom 16. Oktober 1978 29,
+b. Verordnung über die Patenttaxen der Handelspolizei vom 18. Dezember 1978 30,
 c. Vollziehungsverordnung über die Ausverkäufe und Sonderverkäufe vom 28. Juni
-197129,
+1971 31,
 d. Vollziehungsverordnung zu den Gesetzen über die gewerbsmässige Vermittlung im
 Grundstückverkehr sowie über den gewerbsmässigen Handel mit Gülten und
-Schuldbriefen vom 6. August 195630.
+Schuldbriefen vom 6. August 1956 32.
+
 § 21
 Inkrafttreten
 Die Verordnung tritt am 1. Mai 1995 in Kraft. Sie ist zu veröffentlichen.
@@ -378,12 +404,12 @@ Im Namen des Regierungsrates
 Der Statthalter: Fellmann
 Der Staatsschreiber: Baumeler
 
-27
+29
 
 G 1978 118 (SRL Nr. 990)
 G 1978 207 (SRL Nr. 959)
 V XVIII 158 (SRL Nr. 956)
-30
+32
 V XV 278 (SRL Nr. 967)
-28
-29
+30
+31
