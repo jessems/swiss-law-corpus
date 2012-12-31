@@ -1,48 +1,62 @@
 ---
 jurisdiction: "FR"
 number: "413.1.12"
-title: "Verordnung über die Einführung von kostenpflichtigen Leistungen des Amtes für Berufsberatung und Erwachsenenbildung"
+title: "Verordnung über die kostenpflichtigen Leistungen des Amtes für Berufsberatung und Erwachsenenbildung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/22001/de"
+version: "2013-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.1.12/versions/5178/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5022"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.1.12
-Verordnung
-vom 7. Dezember 2004
 
-über die Einführung von kostenpflichtigen Leistungen des
-Amtes für Berufsberatung und Erwachsenenbildung
+Verordnung über die kostenpflichtigen Leistungen des Amtes für Berufsberatung und Erwachsenenbildung
+
+vom 22.01.2013 (Fassung in Kraft getreten am 01.01.2013)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 13. Dezember 2002 über die
-Berufsbildung;
-gestützt auf Artikel 2 des Gesetzes vom 22. November 1985 über die
-Schul- und Berufsberatung;
+
+gestützt auf das Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung;
+
+gestützt auf die Artikel 3 und 6 des Gesetzes vom 14. März 2007 über die Berufs-, Studien- und Laufbahnberatung;
+
 in Erwägung:
-Das neue Bundesgesetz über die Berufsbildung, das am 1. Januar 2004 in
-Kraft getreten ist, sieht für die Leistungen der Berufsberatung nicht mehr
-Unentgeltlichkeit vor. Deshalb will das Amt für Berufsberatung und
-Erwachsenenbildung, soweit die geltende kantonale Gesetzgebung über die
-Schulund
-Berufsberatung
-dies
-nicht
-ausschliesst,
-neue
-Berufsberatungsleistungen einführen und dafür Gebühren erheben.
+
+Das Amt für Berufsberatung und Erwachsenenbildung bietet seit 2004 kostenpflichtige Berufsberatungsleistungen für Erwachsene an.
+
+Die Einführung der Validierung von Bildungsleistungen für Personen, die ein eidgenössisches Fähigkeitszeugnis erwerben möchten, erfordert eine Kompetenzenbilanzierung, die gezielt die beruflichen und persönlichen Erfahrungen erfasst. Die Tarife müssen an die erbrachten Leistungen angepasst und mit den Tarifen, die in den übrigen Kantonen festgelegt wurden, abgestimmt werden.
+
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
-Art. 1
-Das Amt für Berufsberatung und Erwachsenenbildung kann
-kostenpflichtige Leistungen in Form von Standortbestimmungen für
-Erwachsene einführen.
-Art. 2
-Für eine Standortbestimmung werden 800 Franken in Rechnung gestellt.
-Art. 3
-Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-1
+###### Art. 1
+
+<sup>1</sup> Das Amt für Berufsberatung und Erwachsenenbildung kann kostenpflichtige Leistungen in Form von Kompetenzenbilanzierungen für Erwachsene anbieten.
+
+###### Art. 2
+
+<sup>1</sup> Für eine Kompetenzenbilanzierung werden zwischen 1300 und 1500 Franken in Rechnung gestellt.
+
+###### Art. 3
+
+<sup>1</sup> Die Verordnung vom 7. Dezember 2004 über die Einführung von kostenpflichtigen Leistungen des Amtes für Berufsberatung und Erwachsenenbildung (SGF 413.1.12) wird aufgehoben.
+
+###### Art. 4
+
+<sup>1</sup> Diese Verordnung wird rückwirkend auf den 1. Januar 2013 in Kraft gesetzt.
+
+2013_002
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 22.01.2013 | Erlass | Grunderlass | 01.01.2013 | 2013_002 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 22.01.2013 | 01.01.2013 | 2013_002 |
