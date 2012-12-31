@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Ordonnance du 10 juin 1985 relative à la loi sur l'encouragement de la recherche et de l'innovation (Ordonnance sur l'encouragement de la recherche et de l'innovation, O-LERI)"
 short: "O-LERI"
 lang: "fr"
-version: "2012-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20120715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20120715-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ et de l’innovation
 420.11
 
 (Ordonnance sur l’encouragement de la recherche
-et de l’innovation, O-LERI) 1
-du 10 juin 1985 (Etat le 15 juillet 2012)
+et de l’innovation, O-LERI)1
+du 10 juin 1985 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 16b, al. 1, let. d, et 32 de la loi du 7 octobre 1983 sur l’encouragement
-de la recherche et de l’innovation (LERI)2, 3
+de la recherche et de l’innovation (LERI)2,3
 arrête:
 
 Section 1
@@ -40,7 +40,7 @@ a.
 
 Qui accomplissent, au sens des art. 7 et 9 de la LERI, des tâches présentant
 un intérêt public appréciable et qui ne sont pas assumées par des institutions
-déjà reconnues, et
+déjà reconnues; et
 
 b.
 
@@ -52,14 +52,10 @@ Demandes
 
 1 Les demandes de reconnaissance doivent être présentées au Département fédéral de
 
-l’intérieur (DFI) qui consulte les institutions chargées d’encourager la recherche et
-demande ensuite l’avis du Conseil suisse de la science et de la technologie.5
+l’économie, de la formation et de la recherche (DEFR)5 qui consulte les institutions
+chargées d’encourager la recherche et demande ensuite l’avis du Conseil suisse de la
+science et de la technologie.6
 2 Chaque demande comprend les pièces suivantes:
-
-a.
-
-Une description des tâches au sens des art. 7 et 9 de la LERI, que l’institution
-a accomplies jusqu’à présent ou se propose d’accomplir à l’avenir;
 
 RO 1985 775
 1
@@ -72,32 +68,41 @@ Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1e
 (RO 2010 5461).
 4
 Nouvelle expression selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5461). Il a été tenu de cette modification dans tout le présent
-texte.
+1er janv. 2011 (RO 2010 5461). Il a été tenu de cette mod. dans tout le texte.
 5
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1), avec effet au
+1er janv. 2012. Il a été tenu compte de cette mod. dans tout le texte.
+6
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
 
 1
 
 420.11
-b.
 
 Encouragement de la recherche et de l’innovation
 
-Un exposé des raisons pour lesquelles il n’est pas possible d’incorporer l’institution requérante dans une institution déjà reconnue;
+a.
+
+une description des tâches au sens des art. 7 et 9 de la LERI, que l’institution
+a accomplies jusqu’à présent ou se propose d’accomplir à l’avenir;
+
+b.
+
+un exposé des raisons pour lesquelles il n’est pas possible d’incorporer l’institution requérante dans une institution déjà reconnue;
 
 c.
 
-Un programme pluriannuel au sens de l’art. 13;
+un programme pluriannuel au sens de l’art. 13;
 
 d.
 
-Les statuts et les règlements;
+les statuts et les règlements;
 
 e.
 
-Des rapports d’activité et des rapports comptables couvrant les cinq dernières
+des rapports d’activité et des rapports comptables couvrant les cinq dernières
 années.
 
 Art. 3
@@ -127,54 +132,55 @@ doivent permettre de créer, si nécessaire, un potentiel de recherche suppléme
 sont en particulier:
 a.
 
-Ceux dont l’étude scientifique est importante sur le plan national;
+ceux dont l’étude scientifique est importante sur le plan national;
 
 b.
 
-Ceux à la solution desquels la recherche suisse est en mesure de contribuer
-de façon particulière;
+ceux à la solution desquels la recherche suisse est en mesure de contribuer de
+façon particulière;
 
 c.
 
-Ceux à la solution desquels les contributions de diverses disciplines à la
+ceux à la solution desquels les contributions de diverses disciplines à la
 recherche sont nécessaires;
 
 d.
 
-Ceux qui ne ressortissent pas exclusivement à la recherche fondamentale pure, à la recherche de l’administration (recherche du secteur public) ou à la recherche proche de l’industrie;
+ceux qui ne ressortissent pas exclusivement à la recherche fondamentale pure, à la recherche de l’administration (recherche du secteur public) ou à la recherche proche de l’industrie;
 
 e.
 
-Ceux dont l’étude approfondie est censée aboutir en l’espace de cinq ans
+ceux dont l’étude approfondie est censée aboutir en l’espace de cinq ans
 environ à des résultats susceptibles d’être mis en valeur dans la pratique.
 
-3 Il s’agit aussi de considérer, lors du choix, si les programmes
+3 Il s’agit aussi de considérer, lors du choix, si les programmes:
 
 2
 
 a.
 
-Peuvent servir de base scientifique à des décisions du gouvernement et de
+peuvent servir de base scientifique à des décisions du gouvernement et de
 l’administration;
 
 b.
 
-Pourraient être traités dans un projet international présentant en même temps
+pourraient être traités dans un projet international présentant en même temps
 un grand intérêt pour la Suisse.
 
 420.11
 
 Ordonnance
 
-Art. 56
+Art. 57
 
 Tri et sélection des propositions
 
 1 Les services de l’administration fédérale et toute personne physique ou morale peu-
 
-vent soumettre au Secrétariat d’Etat à l’éducation et à la recherche (Secrétariat
-d’Etat)7 des propositions concernant des programmes nationaux de recherche.
-2 Le Secrétariat d’Etat procède périodiquement au tri des propositions reçues.8 Il
+vent soumettre au Secrétariat d’Etat à la formation, à la recherche et à l’innovation
+(Secrétariat d’Etat)8 des propositions concernant des programmes nationaux de
+recherche.
+2 Le Secrétariat d’Etat procède périodiquement au tri des propositions reçues.9 Il
 
 dresse une liste de priorités compte tenu des buts des programmes nationaux de
 recherche énoncés à l’art. 4. Il s’adjoint, pour ce faire, des experts de l’administration
@@ -186,12 +192,12 @@ le mandat de recherche et les conditions afférentes.
 4 Il charge le Fonds national suisse de mener une étude de faisabilité pour chacune
 
 des propositions de programme et de rédiger sur la base de cette étude une esquisse
-de programme à orientation scientifique.9
+de programme à orientation scientifique.10
 5 Il peut charger le Fonds national suisse, dans le cadre de l’étude des propositions de
 
 programme, de mener des études spéciales, notamment des expertises de l’état des
-connaissances dans des domaines sélectionnés.10
-Art. 611
+connaissances dans des domaines sélectionnés.11
+Art. 612
 
 Etude et choix des programmes
 
@@ -199,14 +205,14 @@ Etude et choix des programmes
 
 fin:
 
-6
 7
-
 8
+
 9
 10
 11
 12
+13
 
 a.
 
@@ -215,13 +221,13 @@ la pertinence et l’urgence des programmes proposés pour la Confédération;
 
 b.
 
-il évalue l’intérêt que les résultats attendus des esquisses de programme présentent pour les utilisateurs et recueille à cet effet l’avis des milieux politiques et sociaux intéressés.12
+il évalue l’intérêt que les résultats attendus des esquisses de programme présentent pour les utilisateurs et recueille à cet effet l’avis des milieux politiques et sociaux intéressés.13
 
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette modification dans tout le présent texte.
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1), avec effet au
+1er janv. 2013. Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 4263).
 Nouvelle teneur selon le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
@@ -241,19 +247,20 @@ Encouragement de la recherche et de l’innovation
 
 2 Compte tenu du résultat des consultations visées à l’al. 1, le Secrétariat d’Etat
 
-sélectionne périodiquement des propositions de programme qu’il soumet au DFI.13 Il
-peut, pour ce faire, se fonder sur l’avis du Conseil suisse de la science et de la technologie.
-3 Le DFI propose périodiquement au Conseil fédéral la réalisation de un à trois pro-
+sélectionne périodiquement des propositions de programme qu’il soumet au DEFR.14
+Il peut, pour ce faire, se fonder sur l’avis du Conseil suisse de la science et de la
+technologie.
+3 Le DEFR propose périodiquement au Conseil fédéral la réalisation de un à trois
 
-grammes nationaux de recherche.14 Ce faisant, il tient compte du fait que les programmes nationaux de recherche ne peuvent absorber plus de 12 % des contributions
-fédérales ordinaires au Fonds national suisse en moyenne par période de subventionnement.
+programmes nationaux de recherche.15 Ce faisant, il tient compte du fait que les
+programmes nationaux de recherche ne peuvent absorber plus de 12 % des contributions fédérales ordinaires au Fonds national suisse en moyenne par période de subventionnement.
 Art. 7
 
 Exécution des programmes
 
 1 Le Fonds national suisse désigne un groupe de pilotage ou met en place une autre
 
-structure de direction appropriée pour chaque programme retenu.15
+structure de direction appropriée pour chaque programme retenu.16
 2 Il établit pour chaque programme un plan d’exécution. L’ampleur et le degré de
 
 spécification de ce dernier sont proportionnels à l’ampleur et à la durée du programme; le plan d’exécution stipule:
@@ -268,32 +275,32 @@ le calendrier de réalisation du programme;
 c.
 
 la répartition sommaire des moyens financiers entre les objets de recherche
-principaux.16
+principaux.17
 
-3 Le DFI approuve le plan d’exécution après avoir consulté les services intéressés de
+3 Le DEFR approuve le plan d’exécution après avoir consulté les services intéressés
 
-l’administration fédérale.
+de l’administration fédérale.
 4 Le Fonds national suisse publie les plans d’exécution approuvés et exécute les pro-
 
 grammes.
 Art. 8
 
-Rapports, mise en valeur des résultats et évaluation de l’impact17
+Rapports, mise en valeur des résultats et évaluation de l’impact18
 
 1 Le Fonds national suisse informe régulièrement le public et les milieux intéressés
 
-sur l’état d’avancement des travaux des programmes nationaux de recherche.18
+sur l’état d’avancement des travaux des programmes nationaux de recherche.19
 2 Lorsqu’un programme est achevé, il rédige un rapport final permettant aux intéres-
 
 sés d’en mettre en valeur les résultats et indiquant dans quelle mesure les objectifs
 fixés dans le plan d’exécution ont été atteints.
 
-13
 14
 15
 16
 17
 18
+19
 
 4
 
@@ -320,15 +327,15 @@ l’accomplissement de ses tâches; elle encourage leur mise en oeuvre hors de l
 4 Une fois terminé, chaque programme, selon les besoins, fait l’objet d’une évalua-
 
 tion unique de son impact. Le Secrétariat d’Etat en arrête les modalités d’entente
-avec le Fonds national suisse et prend les dispositions voulues.19
-Art. 8a20
+avec le Fonds national suisse et prend les dispositions voulues.20
+Art. 8a21
 
 Directives
 
-Le DFI élabore des directives régissant la procédure applicable au tri et à l’examen
-des thèmes des programmes nationaux de recherche et à leur contrôle. Ces directives21 sont édictées par le Conseil fédéral.
+Le DEFR élabore des directives régissant la procédure applicable au tri et à l’examen
+des thèmes des programmes nationaux de recherche et à leur contrôle. Ces directives22 sont édictées par le Conseil fédéral.
 
-Section 2bis 22 Pôles de recherche nationaux
+Section 2bis 23 Pôles de recherche nationaux
 (art. 6, al. 2, et 8, let. h, LERI)
 
 Art. 8b
@@ -360,17 +367,17 @@ d’un réseau de partenaires et d’institutions partenaires issus des milieux 
 ou non académiques; il se rattache à un domaine de recherche bien déterminé et thématiquement bien délimité; il bénéficie d’un appui approprié en termes de ressources
 humaines et matérielles de la part de l’institution à laquelle le centre de compétences
 est rattaché.
-19
 20
 21
 22
+23
 
 Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
 Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
-Les directives ne font pas l’objet d’une publication dans le RO; elles sont disponibles
-auprès du Secrétariat d’Etat (RO 2004 4263).
+Les directives ne sont publiées ni au RO ni au RS; elles sont disponibles auprès du
+Secrétariat d’Etat (RO 2004 4263).
 Introduite par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
 
@@ -419,7 +426,7 @@ let. b, de la LERI;
 b.
 
 dans les hautes écoles spécialisées reconnues par la Confédération en vertu
-de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées23;
+de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées24;
 
 c.
 
@@ -436,59 +443,60 @@ e.
 dans d’autres établissements de recherche pour autant qu’ils soient en mesure
 de garantir un apport substantiel à l’accomplissement des buts visés à l’al. 1.
 
-Art. 8c
+Art. 8c25
 
 Compétences générales dans la procédure de sélection et de décision
 
-1 Le Fonds national suisse procède à la demande du DFI à la mise au concours du
+1 Le Fonds national suisse procède à la demande du DEFR à la mise au concours du
 
 programme des pôles de recherche nationaux. Dans le cadre d’une procédure de
 sélection et de décision à deux niveaux (esquisses et requêtes), il est responsable de
-l’évaluation scientifique des projets. A ce titre, il:
-a.
+l’évaluation scientifique des projets. A ce titre:
 
-évalue et examine avec le recours d’experts étrangers les aspects scientifiques des esquisses et des requêtes de pôles de recherche nationaux;
-
-b.
-
-recommande la réalisation d’un choix de requêtes jugées de haut niveau
-scientifique.
-
-2 Le Secrétariat d’Etat opère l’évaluation des requêtes vues sous l’angle de la politi-
-
-que de la recherche et de la politique universitaire puis transmet une proposition au
-DFI. Dans le cadre de la procédure de sélection et de décision, il:
-23
+24
+25
 
 6
 
+a.
+
+il évalue et examine avec le recours d’experts étrangers les aspects scientifiques des esquisses et des requêtes de pôles de recherche nationaux;
+
+b.
+
+il recommande la réalisation d’un choix de requêtes jugées de haut niveau
+scientifique.
+
 RS 414.71
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 
 420.11
 
 Ordonnance
 
+2 Le Secrétariat d’Etat opère l’évaluation des requêtes vues sous l’angle de la poli-
+
+tique de la recherche et de la politique universitaire puis transmet une proposition au
+DEFR. Dans le cadre de la procédure de sélection et de décision:
 a.
 
-procède aux études et aux négociations avec les universités et les institutions
-de recherche impliquées;
+il procède aux études et aux négociations avec les hautes écoles et les institutions de recherche impliquées;
 
 b.
 
-sollicite l’avis du Conseil suisse de la science et de la technologie en vue
+il sollicite l’avis du Conseil suisse de la science et de la technologie en vue
 d’établir la proposition visée à la let. c;
 
 c.
 
-fait une proposition dûment motivée au DFI concernant l’établissement de
-pôles de recherche nationaux.
+il fait une proposition dûment motivée au DEFR concernant l’établissement
+de pôles de recherche nationaux.
 
-3 Le DFI décide de l’établissement des pôles de recherche nationaux et fixe le mon-
+3 Le DEFR décide de l’établissement des pôles de recherche nationaux et fixe le
 
-tant de l’enveloppe financière de chacun d’eux. Il peut poser des conditions à leur
-mise en œuvre. Pour les pôles de recherche nationaux à participation notable de
-hautes écoles spécialisées, il décide d’entente avec le Département fédéral de
-l’économie (DFE).
+montant de l’enveloppe financière de chacun d’eux. Il peut poser des conditions à
+leur mise en oeuvre.
 Art. 8d
 
 Notification des décisions
@@ -497,20 +505,19 @@ Notification des décisions
 
 mander la réalisation d’un pôle de recherche, il en informe ses auteurs par voie de
 décision selon l’art. 13, al. 1 et 2, de la LERI.
-2 Le DFI notifie sa décision visée à l’art. 8c, al. 3, aux auteurs des requêtes concer-
-
-nant un pôle de recherche national dont la réalisation a été recommandée par le
+2 Le DEFR notifie sa décision visée à l’art. 8c, al. 3, aux auteurs des requêtes concernant un pôle de recherche national dont la réalisation a été recommandée par le
 Fonds national.
+
 Art. 8e
 
 Réalisation des pôles de recherche nationaux
 
 1 Le Fonds national suisse assure le financement, le suivi et le contrôle des pôles de
 
-recherche nationaux dont l’établissement a été décidé par le DFI.
+recherche nationaux dont l’établissement a été décidé par le DEFR.
 2 En réglant les droits et les obligations des entités participant à un pôle de recherche
 
-national, il tient compte du montant de l’enveloppe financière allouée par le DFI
+national, il tient compte du montant de l’enveloppe financière allouée par le DEFR
 ainsi que des conditions posées à la réalisation. Il respecte le caractère public des
 résultats de recherche obtenus par les pôles de recherche nationaux conformément
 aux art. 7, al. 1, et 28, al. 1, de la LERI.
@@ -518,7 +525,7 @@ aux art. 7, al. 1, et 28, al. 1, de la LERI.
 
 dispositions contractuelles passées entre le Fonds national suisse et les institutions
 participantes n’entrent en force que si elles ont été approuvées par le Secrétariat
-d’Etat en ce qui concerne les conditions posées par le DFI selon l’art. 8c, al. 3.24
+d’Etat en ce qui concerne les conditions posées par le DEFR selon l’art. 8c, al. 3.26
 Art. 8f
 
 Contrôle: évaluation et appréciation de l’impact
@@ -527,8 +534,7 @@ Contrôle: évaluation et appréciation de l’impact
 
 nationaux et en informe le Secrétariat d’Etat par des rapports. Il procède aux évaluations intermédiaires dans la perspective de la poursuite du financement visé à
 l’art. 8b, al. 3, let b.
-
-24
+26
 
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4871).
@@ -547,9 +553,10 @@ Art. 8g
 
 Abandon d’un pôle de recherche national
 
-1 Le DFI décide, sur proposition du Fonds national suisse, avant la fin de la période
+1 Le DEFR décide, sur proposition du Fonds national suisse, avant la fin de la pério-
 
-de financement quadriennale, de l’abandon d’un pôle de recherche national. La procédure de décision s’aligne sur l’art. 8c, al. 2 et 3.
+de de financement quadriennale, de l’abandon d’un pôle de recherche national. La
+procédure de décision s’aligne sur l’art. 8c, al. 2 et 3.
 2 Si les circonstances le commandent, la décision d’abandonner un pôle de recherche
 
 national peut être prise également au cours de la période de financement quadriennale.
@@ -560,10 +567,10 @@ Art. 8h
 
 Directives
 
-Le DFI élabore des directives régissant la mise au concours, la sélection, la réalisation et le contrôle des pôles de recherche nationaux. Ces directives25 sont édictées
+Le DEFR élabore des directives régissant la mise au concours, la sélection, la réalisation et le contrôle des pôles de recherche nationaux. Ces directives27 sont édictées
 par le Conseil fédéral.
 
-Section 2ter 26
+Section 2ter 28
 Contributions aux coûts de recherche indirects (overhead)
 (art. 7, al. 3, et 8, al. 5, LERI)
 
@@ -577,8 +584,8 @@ compensation partielle des coûts encourus par les institutions en relation avec
 projets de recherche soutenus par le Fonds national suisse au titre de l’encouragement de la recherche.
 2 Le Fonds national suisse peut allouer les contributions:
 
-25
-26
+27
+28
 
 8
 
@@ -596,8 +603,8 @@ c.
 à d’autres institutions sans but lucratif subventionnées par la Confédération
 ou les cantons.
 
-Les directives ne font pas l’objet d’une publication dans le RO; elles sont disponibles
-auprès du Secrétariat d’Etat (RO 2004 4263).
+Les directives ne sont publiées ni au RO ni au RS; elles sont disponibles auprès du
+Secrétariat d’Etat (RO 2004 4263).
 Introduite par le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er nov. 2008
 (RO 2008 4617).
 
@@ -646,14 +653,14 @@ Art. 8l
 
 Rapport et contrôle
 
-1 Le Fonds national suisse rend au DFI, pour chaque période de crédit, un rapport sur
+1 Le Fonds national suisse rend au DEFR, pour chaque période de crédit, un rapport
 
-les contributions versées au titre des frais indirects de la recherche. Il rend notamment compte de la répartition des contributions par institutions bénéficiaires, par
+sur les contributions versées au titre des frais indirects de la recherche. Il rend notamment compte de la répartition des contributions par institutions bénéficiaires, par
 instruments d’encouragement et par domaines de recherche.
-2 Le DFI approuve le rapport du Fonds national dans le cadre du contrôle des presta-
+2 Le DEFR approuve le rapport du Fonds national dans le cadre du contrôle des
 
-tions prévu dans le contrat de prestations visé à l’art. 31a de la LERI après avoir
-vérifié le respect du taux maximum de contribution fixé dans l’arrêté financier
+prestations prévu dans le contrat de prestations visé à l’art. 31a de la LERI après
+avoir vérifié le respect du taux maximum de contribution fixé dans l’arrêté financier
 (art. 8j, al. 1, let. b).
 
 9
@@ -665,7 +672,7 @@ Encouragement de la recherche et de l’innovation
 Section 3
 Contributions immédiates et autres mesures
 de l’administration fédérale
-(art. 6, al. 3 et 4, 15 et 16 LERI)27
+(art. 6, al. 3 et 4, 15 et 16 LERI)29
 
 Art. 9
 
@@ -674,26 +681,26 @@ Création et reprise d’établissements de recherche
 1 Les demandes concernant la création ou la reprise d’établissements de recherche
 
 sont présentées au département compétent selon la nature des tâches en question, en
-cas de doute au DFI.
+cas de doute au DEFR.
 2 Chaque demande doit être motivée; on y indiquera notamment:
 
 a.
 
-Les recherches effectuées ou envisagées dans l’intérêt de la Confédération;
+les recherches effectuées ou envisagées dans l’intérêt de la Confédération;
 
 b.
 
-Les raisons pour lesquelles il appartient à la Confédération de créer ou de
+les raisons pour lesquelles il appartient à la Confédération de créer ou de
 reprendre un établissement de recherche et la manière dont il est prévu
 d’intégrer celui-ci dans l’administration fédérale sur le plan de l’organisation;
 
 c.
 
-Les prestations attendues de la Confédération.
+les prestations attendues de la Confédération.
 
 3 Le département compétent procède aux consultations prévues par la LERI. Il pré-
 
-sente au Conseil fédéral, après avoir entendu le DFI, une demande dans laquelle il
+sente au Conseil fédéral, après avoir entendu le DEFR, une demande dans laquelle il
 indique notamment les charges concernant le personnel et les finances
 qu’entraînerait la création ou la reprise de l’établissement de recherche.
 Art. 10
@@ -702,28 +709,27 @@ Subventions et autres mesures
 
 1 Les demandes de subventions ou autres mesures sont présentées au département
 
-compétent suivant la nature des tâches en question, en cas de doute au DFI.
+compétent suivant la nature des tâches en question, en cas de doute au DEFR.
 2 Chaque demande doit être motivée. Elle comprend en règle générale:
 
 a.
 
-Des indications concernant les tâches et l’organisation du requérant;
+des indications concernant les tâches et l’organisation du requérant;
 
 b.
 
-Une description des activités actuelles et futures ainsi que les raisons justifiant le versement d’une subvention par la Confédération;
+une description des activités actuelles et futures ainsi que les raisons justifiant le versement d’une subvention par la Confédération;
 
 c.
 
-Une vue d’ensemble des dépenses nécessaires à l’accomplissement des
-tâches, de la situation financière et des prestations attendues de la Confédération.
+une vue d’ensemble des dépenses nécessaires à l’accomplissement des tâches, de la situation financière et des prestations attendues de la Confédération.
 
 3 Le montant des subventions et les mesures en faveur des services scientifiques
 
 auxiliaires et des établissements de recherche doivent être proportionnés aussi bien
 aux prestations de ceux-ci qu’à la participation financière d’autres collectivités, institutions ou entreprises intéressées.
 
-27
+29
 
 10
 
@@ -739,27 +745,28 @@ Ordonnance
 groupement administratif et de l’organisation appropriée des établissements de
 recherche visés à l’art. 16, al. 1, de la LERI. Il règle de manière autonome la mise en
 œuvre de ses décisions et les procédures conformément à l’art. 16, al. 2, de la LERI
-et élabore des directives qu’il soumet à l’approbation du Conseil fédéral.28
+et élabore des directives qu’il soumet à l’approbation du Conseil fédéral.30
 5 Le département compétent décide, en vertu de l’art. 16, al. 7 de la LERI, de l’allo-
 
 cation de subsides aux établissements de recherche et aux services scientifiques
-auxiliaires.29
-6 Le DFI peut, dans la limite des crédits ouverts, allouer des contributions à des ins-
+auxiliaires.31
+6 Le DEFR peut, dans la limite des crédits ouverts, allouer des contributions à des
 
-titutions chargées d’encourager le dialogue entre la science et la cité. Les principes
-suivants sont applicables:
+institutions chargées d’encourager le dialogue entre la science et la cité. Les principes suivants sont applicables:
 a.
 
 ce soutien prend la forme de contributions fixes, uniques ou récurrentes;
 
 b.
 
-le DFI conclut un contrat de prestations avec les allocataires.30
+le DEFR conclut un contrat de prestations avec les allocataires.32
 
-7 Le DFI et le DFE peuvent, dans la limite des crédits ouverts, allouer à des institu-
+7 Le DEFR peut, dans la limite des crédits ouverts, allouer à des institutions scienti-
 
-tions scientifiques, notamment aux universités cantonales et aux hautes écoles spécialisées, des contributions destinées à soutenir leurs efforts en faveur de la valorisation du savoir et du transfert de savoir et de technologie; ils peuvent soutenir ces
-efforts par d’autres mesures. Les principes suivants sont applicables:
+fiques, notamment aux universités cantonales et aux hautes écoles spécialisées, des
+contributions destinées à soutenir leurs efforts en faveur de la valorisation du savoir
+et du transfert de savoir et de technologie; il peut soutenir ces efforts par d’autres
+mesures. Les principes suivants sont applicables:33
 a.
 
 dans le cas où des contributions sont allouées, celles-ci prennent la forme de
@@ -776,20 +783,19 @@ le montant des contributions doit être proportionnel aux prestations propres
 des institutions bénéficiaires en faveur de la valorisation du savoir et du
 transfert de savoir et de technologie;
 
-d.31 le département compétent conclut un contrat de prestations avec les allocataires. Le DFI peut déléguer cette compétence au Secrétariat (art. 31a LERI);
+d.34 le DEFR conclut un contrat de prestations avec les allocataires. Il peut
+déléguer cette compétence au Secrétariat d’Etat (art. 31a LERI);
 e.
 
-28
-29
 30
 31
 32
+33
+34
+35
+36
 
-les services fédéraux coordonnent leurs mesures de soutien et assurent
-notamment que les contrats de prestations soient suffisamment concertés en
-ce qui concerne le montant de la contribution, l’attribution des tâches et les
-procédures de contrôle. Dans le cadre de l’examen des requêtes, ils peuvent
-s’adjoindre à cet effet des experts désignés d’un commun accord.32
+...35.36
 
 Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
@@ -797,30 +803,33 @@ Introduit par le ch. I de l’O du 28 juin 2000 (RO 2000 1861). Nouvelle teneur 
 le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 4263).
 Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5461).
-Introduit par le le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+Abrogé par le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet
+au 1er janv. 2013 (RO 2012 3631).
+Introduit par le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 4263).
 
 11
 
 420.11
-Art. 10a33
+Art. 10a37
 
 Encouragement de la recherche et de l’innovation
 
 Déclarations communes d’intention dans le domaine COST
 
-Le DFI est autorisé à décider la conclusion de déclarations communes d’intention en
-matière de recherche scientifique et technique (COST) dans le cadre de la coopération européenne. Il peut déléguer cette compétence au Secrétariat d’Etat.
-Art. 10b34
+Le DEFR est autorisé à décider la conclusion de déclarations communes d’intention
+en matière de recherche scientifique et technique (COST) dans le cadre de la coopération européenne. Il peut déléguer cette compétence au Secrétariat d’Etat.
+Art. 10b38
 
 Représentation au sein du Comité COST
 
-Le Secrétariat d’Etat, de même que le Bureau de l’intégration DFAE/DFE35, au nom
-du Secrétariat d’Etat à l’économie36, représentent la Suisse au sein du Comité des
-hauts fonctionnaires COST.
-Art. 10c37
+Le Secrétariat d’Etat et la Direction des affaires européennes (DAE) représentent la
+Suisse au sein du Comité des hauts fonctionnaires COST.
+Art. 10c39
 
 Accords d’exécution sur les programmes de coopération dans
 le cadre de l’Agence internationale de l’énergie (AIE) et de l’Agence
@@ -832,51 +841,53 @@ participation aux projets que ceux-ci prévoient en matière de coopération en 
 l’Agence pour l’énergie nucléaire (AEN) de l’Organisation de coopération et de
 développement économiques (OCDE). Il peut déléguer cette compétence à l’Office
 fédéral de l’énergie ou à Inspection fédérale de la sécurité nucléaire.
-Art. 10d38
+Art. 10d40
 
 Accords d’exécution dans le cadre de la Communauté européenne
 de l’énergie atomique (EURATOM)
 
-1 Le DFI est autorisé à décider du renouvellement des accords d’exécution dans le
+1 Le DEFR est autorisé à décider du renouvellement des accords d’exécution dans le
+
 cadre de l’accord de coopération du 14 septembre 1978 entre la Confédération suisse
 et la Communauté européenne de l’énergie atomique dans le domaine de la fusion
-thermonucléaire contrôlée et de la physique des plasmas39.
+thermonucléaire contrôlée et de la physique des plasmas41.
 2 Le Secrétariat d’Etat est compétent pour les prolongations dans le cadre d’accords
 
 d’exécution en vigueur.
-3 Le DFI et le Secrétariat d’Etat consultent dans les deux cas le Bureau de l’inté-
+3 Le DEFR et le Secrétariat d’Etat consultent dans les deux cas la Direction des
 
-gration DFAE/DFE, l’Office fédéral de l’énergie et l’Administration fédérale des
-finances.
+affaires européennes (DFAE), l’Office fédéral de l’énergie (DETEC) et l’Administration fédérale des finances (DFF).42
 
-33
-34
-35
-36
 37
-
 38
+
 39
+
+40
+41
+42
 
 12
 
-Introduit par le ch. I de l’O du 10 juin 1996 (RO 1996 1807).
-Introduit par le ch. I de l’O du 10 juin 1996 (RO 1996 1807).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Nouvelle dénomination selon l’art. 21 ch. 3 de l’O du 17 nov. 1999, en vigueur depuis le
-1er juillet 1999 (RO 2000 187).
+Introduit par le ch. I de l’O du 10 juin 1996, en vigueur depuis le 1er juil. 1996 (RO 1996
+1807).
+Introduit par le ch. I de l’O du 10 juin 1996 (RO 1996 1807). Nouvelle teneur selon le
+ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le
+1er janv. 2013 (RO 2012 3631).
 Introduit par le ch. I de l’O du 28 juin 2000 (RO 2000 1861). Nouvelle teneur selon le
 ch. 8 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection fédérale de la sécurité nucléaire,
 en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Introduit par le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 4263).
 RS 0.424.11
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 
 Ordonnance
 
 420.11
 
-Art. 10e40
+Art. 10e43
 
 Renouvellement de délégations suisses dans le cadre de coopérations
 internationales
@@ -902,13 +913,12 @@ d.
 
 de la Communauté européenne de l’énergie atomique (EURATOM).
 
-2 Le
+2 Le Secrétariat d’Etat consulte la DAE pour les projets relevant de la compétence de
 
-Secrétariat d’Etat consulte le Bureau de l’intégration DFAE/DFE pour les
-projets relevant de la compétence de la Commission des Communautés européennes
-et l’Office fédéral de l’énergie pour les projets liés à EURATOM.
+la Commission européenne et l’Office fédéral de l’énergie pour les projets liés à
+EURATOM.44
 
-Section 3bis 41
+Section 3bis 45
 Subventions pour la coopération scientifique bilatérale
 (art. 16, al. 3, let. d, LERI)
 
@@ -933,11 +943,14 @@ politique scientifique nationale et son excellence scientifique le justifient, d
 mesure où les promoteurs des projets ou les institutions chargées d’encourager la
 recherche mettent des moyens appropriés à disposition.
 
-40
-41
+43
+44
+45
 
 Introduit par le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 4263).
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 Introduite par le ch. I de l’O du 27 fév. 2008, en vigueur depuis le 1er avril 2008
 (RO 2008 683).
 
@@ -951,10 +964,10 @@ Art. 10g
 
 Leading house
 
-1 Le Secrétariat d’Etat désigne, après consultation de l’Office fédéral de la formation
+1 Le Secrétariat d’Etat désigne, après consultation de la Conférence des recteurs des
 
-professionnelle et de la technologie (OFFT), de la Conférence des recteurs des universités suisses (CRUS) et de la Conférence suisse des hautes écoles spécialisées
-(CSHES), une haute école responsable pour chaque pays prioritaire (leading house).
+universités suisses (CRUS) et de la Conférence des recteurs des hautes écoles spécialisées suisses (KFH)46, une haute école responsable pour chaque pays prioritaire
+(leading house).47
 2 La leading house est responsable du pilotage et de la mise en œuvre du programme
 
 de coopération. Elle élabore un plan de coopération et le soumet à l’approbation du
@@ -963,10 +976,10 @@ Art. 10h
 
 Subvention
 
-1 Le DFI fixe, dans la limite des crédits ouverts, la subvention maximale allouée à la
+1 Le DEFR fixe, dans la limite des crédits ouverts, la subvention maximale allouée à
 
-leading house pour la mise en œuvre des programmes de coopération avec les pays
-prioritaires pendant la période quadriennale de subventionnement.
+la leading house pour la mise en œuvre des programmes de coopération avec les
+pays prioritaires pendant la période quadriennale de subventionnement.
 2 Le Secrétariat d’Etat conclut avec chaque leading house un contrat de prestations
 
 qui précise les objectifs de la coopération scientifique bilatérale en fonction du plan
@@ -987,16 +1000,12 @@ d’un représentant du Secrétariat d’Etat, qui préside le comité;
 
 b.
 
-d’un représentant de l’OFFT;
-
-c.
-
 d’un représentant des organes responsables de l’évaluation selon le domaine
 de compétence correspondant au projet (art. 10k, al. 2);
 
-d.
+c.
 
-d’un représentant de la leading house.
+d’un représentant de la leading house.48
 
 3 Des représentants d’autres institutions peuvent être invités à participer aux séances
 
@@ -1010,31 +1019,38 @@ Groupes de travail bilatéraux
 composés de représentants de la Suisse et du pays partenaire.
 2 La partie suisse des groupes de travail est composée:
 
+46
+47
+48
+
+14
+
 a.
 
 d’un représentant du Secrétariat d’Etat, qui co-préside le groupe de travail;
 
 b.
 
-d’un représentant de l’OFFT;
-
-c.
-
 d’un représentant du Département fédéral des affaires étrangères (DFAE);
 
-d.
-
-d’un représentant de la leading house.
-
-3 Des représentants d’autres institutions peuvent être invités à participer aux séances.
-
-14
+La désignation a été adaptée en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur
+les publications officielles (RS 170.512).
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 
 420.11
 
 Ordonnance
 
-Art. 10k42
+c.
+
+d’un représentant de la leading house.49
+
+3 Des représentants d’autres institutions peuvent être invités à participer aux séances.
+
+Art. 10k50
 
 Mise au concours et évaluation scientifique des projets
 de coopération
@@ -1079,8 +1095,11 @@ house. Le contrat mentionne le contenu du projet, sa durée, les modalités et l
 montants du financement, la participation de tiers et le reporting.
 4 Le Secrétariat d’Etat notifie les décisions aux responsables des projets.
 
-42
+49
+50
 
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5461).
 
@@ -1090,7 +1109,7 @@ Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1e
 
 Encouragement de la recherche et de l’innovation
 
-Section 3ter43
+Section 3ter51
 
 Encouragement de l’innovation
 
@@ -1147,7 +1166,7 @@ contributions uniquement si les partenaires chargés de la mise en valeur attest
 qu’une commercialisation efficace des résultats de la recherche peut être escomptée.
 Il convient de tenir compte:
 
-43
+51
 
 16
 
@@ -1193,12 +1212,12 @@ domaine des EPF;
 b.
 
 les universités et les institutions universitaires ayant droit à des subventions
-en vertu de la loi du 8 octobre 1999 sur l’aide aux universités44;
+en vertu de la loi du 8 octobre 1999 sur l’aide aux universités52;
 
 c.
 
 les hautes écoles spécialisées autorisées selon la loi fédérale du 6 octobre
-1995 sur les hautes écoles spécialisées45;
+1995 sur les hautes écoles spécialisées53;
 
 d.
 
@@ -1242,16 +1261,16 @@ a.
 fixer un taux inférieur à 10 % si la capacité économique du partenaire chargé
 de la mise en valeur n’est pas suffisante;
 
-abis.46 ...
+abis.54 ...
 
-44
-45
-46
+52
+53
+54
 
 RS 414.20
 RS 414.71
-Introduite par le ch. I de l'O du 22 juin 2011, en vigueur du 15 juillet 2011 au
-14 juillet 2012 (RO 2011 3151).
+Introduite par le ch. I de l’O du 22 juin 2011, en vigueur du 15 juil. 2011 au
+14 juil. 2012 (RO 2011 3151).
 
 17
 
@@ -1363,7 +1382,7 @@ ayants droit aux contributions. Dans des cas dûment motivés, elles couvrent é
 projet. Des contributions CTI plus élevées destinées aux projets visés aux art. 10q, al.
 3, let. a et b, et 10r sont réservées.
 6 Les contributions aux coûts de projet indirects (overhead) peuvent être attribuées
-uniquement à des hautes écoles spécialisées disposant d’un calcul des coûts complets. Elles sont incluses dans les contributions aux frais de personnel. 47
+uniquement à des hautes écoles spécialisées disposant d’un calcul des coûts complets. Elles sont incluses dans les contributions aux frais de personnel.55
 7 Les détails concernant le calcul des contributions sont réglés à l’annexe.
 
 Art. 10t
@@ -1398,9 +1417,9 @@ des jeunes entrepreneurs avant et après la création d’entreprise.
 
 2 Les programmes doivent répondre au moins aux exigences suivantes:
 
-47
+55
 
-Voir aussi la disp. trans. mod. 24 nov. 2010 à la fin du présent texte.
+Voir aussi la disp. trans. mod. 24 nov. 2010 à la fin du texte.
 
 19
 
@@ -1527,7 +1546,7 @@ les compétences du requérant qui sont nécessaires pour mener à bien le proje
 chargé de la mise en valeur peut, dans un premier temps, déposer une demande de
 garantie de prise en charge des frais. La demande doit comporter:
 
-48
+56
 
 a.
 
@@ -1546,10 +1565,10 @@ la garantie demandée pour la prise en charge des frais;
 d.
 
 une estimation des prestations propres du partenaire chargé de la mise en
-valeur. 48
+valeur. 56
 
-Introduit par le ch. I de l'O du 22 juin 2011, en vigueur du 15 juillet 2011 au
-14 juillet 2013 (RO 2011 3151).
+Introduit par le ch. I de l’O du 22 juin 2011, en vigueur du 15 juil. 2011 au
+14 juil. 2013 (RO 2011 3151).
 
 21
 
@@ -1559,7 +1578,7 @@ Encouragement de la recherche et de l’innovation
 
 Art. 10y
 
-Octroi de mesures d’encouragement49
+Octroi de mesures d’encouragement57
 (art. 16f, al. 1, et 28a, al. 1, let. c, LERI)
 
 1 Lorsque
@@ -1609,7 +1628,7 @@ cours.
 selon l’art. 10x, al. 4, elle fixe dans une décision le montant maximal garanti et
 définit le délai de la demande de contributions visée à l’art. 10x, al. 1 à 3. La CTI
 peut assortir cette décision d’autres conditions et obligations. Le montant total disponible pour la garantie de prise en charge des frais est fixé en fonction des crédits
-autorisés par le Parlement. 50
+autorisés par le Parlement. 58
 Art. 10z
 
 Programmes et projets internationaux
@@ -1618,15 +1637,15 @@ Programmes et projets internationaux
 1 L’OFFT assume, sous réserve de l’al. 2, les tâches suivantes dans le domaine des
 
 programmes et des projets internationaux:
-49
-50
+57
+58
 
 22
 
-Nouvelle teneur selon le ch. I de l'O du 22 juin 2011, en vigueur du 15 juillet 2011 au
-14 juillet 2013 (RO 2011 3151).
-Introduit par le ch. I de l'O du 22 juin 2011, en vigueur du 15 juillet 2011 au
-14 juillet 2013 (RO 2011 3151).
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur du 15 juil. 2011 au
+14 juil. 2013 (RO 2011 3151).
+Introduit par le ch. I de l’O du 22 juin 2011, en vigueur du 15 juil. 2011 au
+14 juil. 2013 (RO 2011 3151).
 
 420.11
 
@@ -1662,17 +1681,12 @@ Section 4
 Politique de la recherche, planification
 (art. 20 à 27 LERI)
 
-Art. 11
+Art. 1159
 
 Objectifs de la politique suisse en matière de recherche
 
-1 Le DFI fixe l’échéance à laquelle le Conseil suisse de la science et de la technolo-
-
-gie doit lui remettre des propositions portant sur les objectifs de la politique suisse en
-matière de recherche.51
-2 Le DFI et le DFE procèdent, dans leur domaine de compétence, à la consultation
-
-prévue à l’art. 22, al. 2, LERI. 52
+Le DEFR fixe l’échéance à laquelle le Conseil suisse de la science et de la technologie doit lui remettre les propositions portant sur les objectifs de la politique suisse en
+matière de recherche.
 Art. 12
 
 Programmes pluriannuels
@@ -1681,47 +1695,45 @@ Programmes pluriannuels
 
 activités envisagées au cours de la prochaine législature, notamment sur:
 
-51
-52
+59
 
 a.
 
-Les objectifs principaux et les priorités qu’ils ont fixés et leur concordance
+les objectifs principaux et les priorités qu’ils ont fixés et leur concordance
 avec les objectifs de la politique suisse en matière de recherche;
 
 b.
 
-La nouvelle clé de répartition des crédits, en la comparant avec ce qui a été
+la nouvelle clé de répartition des crédits, en la comparant avec ce qui a été
 fait jusqu’à présent;
 
 c.
 
-La manière dont ils coordonnent leurs activités conformément aux art. 17 et
+la manière dont ils coordonnent leurs activités conformément aux art. 17 et
 18 de la LERI;
 
-Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5461).
+d.
+
+les conséquences auxquelles il faut s’attendre en ce qui concerne le personnel
+et les finances.
+
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 
 23
 
 420.11
-d.
 
 Encouragement de la recherche et de l’innovation
 
-Les conséquences auxquelles il faut s’attendre en ce qui concerne le personnel et les finances.
-
 2 Le Secrétariat d’Etat fixe l’échéance à laquelle les institutions chargées d’encou-
 
-rager la recherche doivent présenter leurs programmes pluriannuels; l’OFFT en fait
-de même pour la CTI. 53
+rager la recherche et la CTI doivent présenter leurs programmes pluriannuels.60
 3 Les
 
 écoles polytechniques fédérales et les établissements annexes coordonnent
 leurs programmes pluriannuels avec la planification prévue par la loi fédérale du
-8 octobre 1999 sur l’aide aux universités54.55
+8 octobre 1999 sur l’aide aux universités61.62
 
 Art. 13
 
@@ -1730,9 +1742,9 @@ Vérification des programmes pluriannuels
 1 Chaque organe de recherche vérifie la validité de son programme pluriannuel lors-
 
 qu’il établit sa planification annuelle conformément à l’art. 27 de la LERI.
-2 Le cas échéant, l’organe de recherche (à l’exception de la CTI) communique au
+2 Le cas échéant, l’organe de recherche communique au DEFR les raisons pour
 
-DFI, et la CTI au DFE, les raisons pour lesquelles ils jugent des adaptations nécessaires. 56
+lesquelles il juge des adaptations nécessaires.63
 Art. 14
 
 Plan de répartition des institutions chargées d’encourager
@@ -1745,42 +1757,47 @@ titre de comparaison. La répartition projetée doit être motivée.
 
 Section 5
 Dispositions générales concernant les organes de recherche
-(art. 28a, 31 et 31a LERI)57
+(art. 28a, 31 et 31a LERI)64
 
-53
-54
-55
-56
-57
+Art. 15
+
+Rapports65
+
+1 Les institutions chargées d’encourager la recherche et la Conférence universitaire
+
+suisse font au DEFR un rapport succinct de leurs activités en vue du rapport de
+gestion.
+2 Les institutions chargées d’encourager la recherche incluent dans leurs programmes
+
+pluriannuels un rapport des activités financées au moyen des subsides fédéraux au
+cours des quatre années précédentes.
+
+60
+61
+62
+63
+64
+65
 
 24
 
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5461).
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 RS 414.20
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5461).
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
 
 420.11
 
 Ordonnance
 
-Art. 15
-
-Rapports58
-
-1 Les institutions chargées d’encourager la recherche et la Conférence universitaire
-
-suisse font au DFI un rapport succinct de leurs activités en vue du rapport de gestion.
-2 Les institutions chargées d’encourager la recherche incluent dans leurs programmes
-
-pluriannuels un rapport des activités financées au moyen des subsides fédéraux au
-cours des quatre années précédentes.
-Art. 15a59
+Art. 15a66
 
 Propriété intellectuelle
 
@@ -1806,7 +1823,7 @@ d.
 
 si l’institution d’attache exploite les droits sur les résultats de recherches, elle
 doit verser au chercheur une rétribution spéciale équitable conformément à
-l’art. 332, al. 4, du code des obligations60;
+l’art. 332, al. 4, du code des obligations67;
 
 e.
 
@@ -1814,19 +1831,26 @@ si l’institution d’attache n’exploite pas les droits dans les six mois qui
 l’annonce faite par le chercheur en application de la let. b, le chercheur peut
 exiger la rétrocession des droits de propriété intellectuelle;
 
-f.61 si, dans l’exercice d’une activité cofinancée par la Confédération et par des
+f.68 si, dans l’exercice d’une activité cofinancée par la Confédération et par des
 tiers, le chercheur obtient des résultats productifs de droits de propriété intellectuelle, l’institution soutenue par la Confédération participe aux revenus
 générés par l’exploitation des droits au moins dans la proportion où la
 Confédération a participé au coût total du projet de recherche concerné. Cette
 règle ne s’applique pas aux projets de recherche appliquée et de développement visés à l’art. 10o. Les dispositions des let. b à e s’appliquent par analogie.
+2 Si l’institution d’attache ne remplit pas les obligations liées à l’octroi de la contri-
 
-58
-59
-60
-61
+bution fédérale, la Confédération peut réduire sa contribution ou en exiger le remboursement.
 
-Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
+Section 6
+
+Entrée en vigueur
+
+Art. 16
+La présente ordonnance entre en vigueur le 1er juillet 1985.
+
+66
+67
+68
+
 Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
 RS 220
@@ -1839,18 +1863,7 @@ Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1e
 
 Encouragement de la recherche et de l’innovation
 
-2 Si l’institution d’attache ne remplit pas les obligations liées à l’octroi de la contri-
-
-bution fédérale, la Confédération peut réduire sa contribution ou en exiger le remboursement.
-
-Section 6
-
-Entrée en vigueur
-
-Art. 16
-La présente ordonnance entre en vigueur le 1er juillet 1985.
-
-Dispositions transitoires de la modification du 26 septembre 200862
+Dispositions transitoires de la modification du 26 septembre 200869
 Pour l’année 2009:
 a.
 
@@ -1861,15 +1874,15 @@ b.
 
 les contributions sont versées en une fois au plus tard en fin d’année.
 
-Disposition transitoire de la modification du 24 novembre 201063
+Disposition transitoire de la modification du 24 novembre 201070
 Par dérogation à l’art. 10s, al. 6, des contributions overhead peuvent être, jusqu’au
 31 décembre 2013, également attribuées à d’autres institutions de recherche selon
 l’art. 10p, à condition que celles-ci disposent d’un calcul des coûts complets et
 qu’elles aient reçu des contributions overhead de la CTI avant l’entrée en vigueur de
 la modification du 24 novembre 2010 de la présente ordonnance.
 
-62
-63
+69
+70
 
 26
 
@@ -1880,7 +1893,7 @@ RO 2010 5461
 
 Ordonnance
 
-Annexe64
+Annexe71
 (art. 10s, al. 7)
 
 Calcul des contributions CTI à des projets de recherche
@@ -1972,7 +1985,7 @@ a.
 152 heures de travail par personne par mois;
 b. 1824 heures de travail par personne par an.
 
-64
+71
 
 Introduite par le ch. II de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5461).
