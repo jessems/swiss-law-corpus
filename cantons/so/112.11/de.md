@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "112.11"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/78869/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/78871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15849"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 Gesetz über das Kantons- und
 Gemeindebürgerrecht
 (Bürgerrechtsgesetz)
-Vom 6. Juni 1993 (Stand 1. März 2010)
+Vom 6. Juni 1993 (Stand 1. Januar 2013)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 24 der Kantonsverfassung vom 8. Juni 19861)
+gestützt auf Artikel 24 der Kantonsverfassung vom 8. Juni 1986 1)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 27. Oktober 1992
 beschliesst:
@@ -87,13 +87,12 @@ Ehegatten sowie durch eingetragene Partnerschaft verbundene Personen
 können einzeln oder gemeinsam eingebürgert werden.
 2
 Die Einbürgerung erstreckt sich in der Regel auch auf die unmündigen
-Kinder, die unter der elterlichen Sorge der Gesuchstellerin oder des Gesuchstellers stehen, auf Jugendliche von mehr als 16 Jahren jedoch nur,
+Kinder, die unter der elterlichen Sorge der Gesuchstellerin oder des Ge suchstellers stehen, auf Jugendliche von mehr als 16 Jahren jedoch nur,
 wenn sie ihrer Einbürgerung schriftlich zustimmen.
 § 8
-Unmündige und entmündigte Personen
+Minderjährige und Personen unter umfassender Beistandschaft*
 1
-Unmündige Personen von mehr als 16 Jahren und entmündigte Personen
-können, mit Einwilligung der gesetzlichen Vertretung, selbständig ein Gesuch um Einbürgerung stellen. Die Voraussetzungen richten sich nach Artikel 34f. BüG.
+Minderjährige Personen von mehr als 16 Jahren und Personen unter umfassender Beistandschaft können, mit Einwilligung der gesetzlichen Vertretung, selbständig ein Gesuch um Einbürgerung stellen. Die Voraussetzungen richten sich nach Artikel 34 f. des Bürgerrechtsgesetzes 1).*
 2
 Wenn wichtige Gründe vorliegen, werden Gesuche auch für Unmündige
 unter 16 Jahren entgegengenommen.
@@ -104,14 +103,19 @@ Personen, die sich um die Öffentlichkeit besonders verdient gemacht haben, kön
 und Pflichten ernannt werden.
 2
 § 6 dieses Gesetzes ist auf das Ehrenbürgerrecht nicht anwendbar.
+
+1)
+
+2
+
+BGS 112.11.
+
+112.11
 § 10
 Wiedereinbürgerung und erleichterte Einbürgerung
 1
 Die Wiedereinbürgerung und die erleichterte Einbürgerung von ausländischen Staatsangehörigen richten sich nach dem eidgenössischen Bürgerrechtsgesetz.
 
-2
-
-112.11
 3.2. Kantonsbürgerrecht
 3.2.1. Schweizer Bürger und Bürgerinnen
 § 11
@@ -147,20 +151,21 @@ a) Wohnsitzerfordernis
 Ausländische Staatsangehörige können ein Gesuch um Aufnahme in das
 Kantonsbürgerrecht stellen, wenn sie sechs Jahre im Kanton Wohnsitz hatten, wovon drei Jahre unmittelbar vor der Gesuchstellung.
 2
-Für die Frist von sechs Jahren wird die Zeit, während welcher der Bewerber oder die Bewerberin zwischen dem vollendeten 10. und 20. Altersjahr
+Für die Frist von sechs Jahren wird die Zeit, während welcher der Bewer ber oder die Bewerberin zwischen dem vollendeten 10. und 20. Altersjahr
 im Kanton gelebt hat, doppelt gerechnet.
 3
 Stellen ausländische Ehegatten sowie durch eingetragene Partnerschaft
 verbundene Personen ein Gesuch um gemeinsame Einbürgerung und erfüllt der eine die Erfordernisse von Absatz 1 oder 2, so genügt für den andern ein Wohnsitz von insgesamt drei Jahren während der Ehe beziehungsweise eingetragenen Partnerschaft im Kanton, wovon ein Jahr unmittelbar vor der Gesuchstellung. Dies gilt auch für ausländische Gesuchsteller und Gesuchstellerinnen, deren Ehegatte oder deren eingetragener
 Partner oder eingetragene Partnerin das Schweizer Bürgerrecht bereits besitzt.*
-4
-Diese Fristen werden nicht unterbrochen, wenn der Bewerber oder die
-Bewerberin den Wohnsitz für nicht mehr als ein Jahr zur Ausbildung, zur
-Ausübung des Berufes oder zur Erholung vorübergehend aufgibt.
 
 3
 
 112.11
+Diese Fristen werden nicht unterbrochen, wenn der Bewerber oder die
+Bewerberin den Wohnsitz für nicht mehr als ein Jahr zur Ausbildung, zur
+Ausübung des Berufes oder zur Erholung vorübergehend aufgibt.
+4
+
 § 15
 b) weitere Voraussetzungen
 1
@@ -213,8 +218,10 @@ Gebührentarif fest.
 
 4
 
-112.11
 3.3. Gemeindebürgerrecht
+
+112.11
+
 § 18
 Wohnsitzerfordernis
 1
@@ -257,17 +264,17 @@ Kantonsbürger und Kantonsbürgerinnen werden auf Gesuch hin vom zuständigen De
 ein anderes Kantonsbürgerrecht nachweisen.
 2
 Mit der Entlassung aus dem Kantonsbürgerrecht fallen auch die solothurnischen Gemeindebürgerrechte dahin.
-
-5
-
-112.11
 § 25
 Gemeindebürgerrecht
 1
 Der Gemeinderat hat gesuchstellende Personen aus dem Bürgerrecht zu
 entlassen, wenn sie das Bürgerrecht einer anderen Gemeinde besitzen.
-2
+5
+
+112.11
 Aus öffentlichen Mitteln unterstützte Personen, die mehrere Bürgerrechte besitzen, dürfen aus dem Bürgerrecht der Gemeinde nur entlassen werden, wenn die anderen Bürgergemeinden zustimmen.
+2
+
 § 26*
 
 Ehegatten sowie durch eingetragene Partnerschaft verbundene
@@ -284,7 +291,7 @@ Die Entlassung aus dem Kantons- und dem Gemeindebürgerrecht ist kostenlos.
 § 28
 Zuständigkeit
 1
-Wenn fraglich ist, ob eine Person das Kantons- oder ein Gemeindebürgerrecht besitzt, entscheidet der Regierungsrat.
+Wenn fraglich ist, ob eine Person das Kantons- oder ein Gemeindebürger recht besitzt, entscheidet der Regierungsrat.
 
 6. Verfahren und Rechtsschutz*
 § 28bis* Begründungspflicht
@@ -309,7 +316,12 @@ Angaben, die zur Beurteilung der Einbürgerungsvoraussetzungen,
 insbesondere der Integration in die schweizerischen Verhältnisse erforderlich sind.
 3
 Der Regierungsrat kann die Einzelheiten in der Verordnung regeln.
-
+§ 28quater* Rechtsschutz
+1
+Entscheide der Bürger- oder Einheitsgemeinde können innert 10 Tagen
+mit Beschwerde an das Departement weitergezogen werden.
+2
+Entscheide des Departements können innert 10 Tagen an das Verwaltungsgericht weitergezogen werden.
 1)
 
 6
@@ -317,16 +329,10 @@ Der Regierungsrat kann die Einzelheiten in der Verordnung regeln.
 BGS 114.1.
 
 112.11
-§ 28quater* Rechtsschutz
-1
-Entscheide der Bürger- oder Einheitsgemeinde können innert 10 Tagen
-mit Beschwerde an das Departement weitergezogen werden.
-2
-Entscheide des Departements können innert 10 Tagen an das Verwaltungsgericht weitergezogen werden.
-3
 Beschlüsse des Regierungsrates können innert 10 Tagen mit Beschwerde
 beim Verwaltungsgericht angefochten werden. Die Überprüfungsbefugnis
 des Verwaltungsgerichtes gegenüber Beschlüssen des Regierungsrates beschränkt sich auf die Überprüfung von Rechtswidrigkeit und Willkür.
+3
 
 7. Übergangs- und Schlussbestimmungen*
 § 29
@@ -365,6 +371,8 @@ werden nach dem für die Gesuchsteller günstigeren Recht beurteilt.
 § 33* Änderung bisherigen Rechts
 1
 Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+Inkrafttreten am 1. Januar 1994.
+
 1)
 2)
 3)
@@ -378,57 +386,63 @@ Art. 76 Abs. 1 lit. c KV wurde am 18.06.1993 aufgehoben.
 7
 
 112.11
-Inkrafttreten am 1. Januar 1994.
+* Änderungstabelle - Nach Beschluss
+Beschluss
+28.06.2006
+28.06.2006
+28.06.2006
+24.09.2006
+24.09.2006
+24.09.2006
+24.09.2006
+03.09.2008
+04.11.2009
+04.11.2009
+04.11.2009
+04.11.2009
+04.11.2009
+25.01.2012
+
+Inkrafttreten
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2009
+01.03.2010
+01.03.2010
+01.03.2010
+01.03.2010
+01.03.2010
+01.01.2013
+
+Element
+§7
+§ 14 Abs. 3
+§ 26
+Titel 3.
+§ 23
+§ 32
+§ 33
+§ 15bis
+Titel 6.
+§ 28bis
+§ 28ter
+§ 28quater
+Titel 7.
+§8
+
+25.01.2012
+
+01.01.2013
+
+§ 8 Abs. 1
 
 8
 
-112.11
-Änderungstabelle - Nach Beschluss
-Beschluss
-28.06.2006
-28.06.2006
-28.06.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-03.09.2008
-04.11.2009
-04.11.2009
-04.11.2009
-04.11.2009
-04.11.2009
-
-Inkrafttreten
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2009
-01.03.2010
-01.03.2010
-01.03.2010
-01.03.2010
-01.03.2010
-
-Element
-§7
-§ 14 Abs. 3
-§ 26
-Titel 3.
-§ 23
-§ 32
-§ 33
-§ 15bis
-Titel 6.
-§ 28bis
-§ 28ter
-§ 28quater
-Titel 7.
-
 Änderung
 totalrevidiert
 geändert
@@ -443,75 +457,91 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+Sachüberschrift
+geändert
+geändert
 
 GS Fundstelle
+GS 2012, 8
+GS 2012, 8
+
+112.11
+* Änderungstabelle - Nach Artikel
+Element
+Titel 3.
+§7
+§8
+
+Beschluss
+24.09.2006
+28.06.2006
+25.01.2012
+
+Inkrafttreten
+01.01.2006
+01.01.2006
+01.01.2013
+
+§ 8 Abs. 1
+§ 14 Abs. 3
+§ 15bis
+§ 23
+§ 26
+Titel 6.
+§ 28bis
+§ 28ter
+§ 28quater
+Titel 7.
+§ 32
+§ 33
+
+25.01.2012
+28.06.2006
+03.09.2008
+24.09.2006
+28.06.2006
+04.11.2009
+04.11.2009
+04.11.2009
+04.11.2009
+04.11.2009
+24.09.2006
+24.09.2006
+
+01.01.2013
+01.01.2006
+01.01.2009
+01.01.2006
+01.01.2006
+01.03.2010
+01.03.2010
+01.03.2010
+01.03.2010
+01.03.2010
+01.01.2006
+01.01.2006
+
+Änderung
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+totalrevidiert
+aufgehoben
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2012, 8
+GS 2012, 8
 -
 
 9
-
-112.11
-Änderungstabelle - Nach Artikel
-Element
-Titel 3.
-§7
-§ 14 Abs. 3
-§ 15bis
-§ 23
-§ 26
-Titel 6.
-§ 28bis
-§ 28ter
-§ 28quater
-Titel 7.
-§ 32
-§ 33
-
-10
-
-Beschluss
-24.09.2006
-28.06.2006
-28.06.2006
-03.09.2008
-24.09.2006
-28.06.2006
-04.11.2009
-04.11.2009
-04.11.2009
-04.11.2009
-04.11.2009
-24.09.2006
-24.09.2006
-
-Inkrafttreten
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2009
-01.01.2006
-01.01.2006
-01.03.2010
-01.03.2010
-01.03.2010
-01.03.2010
-01.03.2010
-01.01.2006
-01.01.2006
-
-Änderung
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-aufgehoben
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-
-GS Fundstelle
--
