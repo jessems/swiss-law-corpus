@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/38"
 title: "Ordinanza del 26 novembre 2003 concernente la promozione di alloggi a pigioni e prezzi moderati (Ordinanza sulla promozione dell'alloggio, OPrA)"
 short: "OPrA"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20080101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e prezzi moderati
 842.1
 
 (Ordinanza sulla promozione dell’alloggio, OPrA)
-del 26 novembre 2003 (Stato 1° gennaio 2008)
+del 26 novembre 2003 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46 capoverso 1 della legge federale del 21 marzo 20031 che
@@ -77,9 +77,9 @@ Art. 3
 Rinnovo di alloggi esistenti
 
 1 Gli investimenti devono produrre un plusvalore ragionevole.
-2 Il Dipartimento federale dell’economia (Dipartimento) fissa un importo minimo
+2 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)2
 
-d’investimento.
+fissa un importo minimo d’investimento.
 Art. 4
 
 Promozione nel caso di diritto di superficie
@@ -119,6 +119,12 @@ cento dei costi di investimento con capitale proprio.
 essere finanziato con capitale proprio.
 
 2
+
+2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 Ordinanza sulla promozione dell’alloggio
 
@@ -175,7 +181,7 @@ mutuo della Confederazione e al massimo il 30 per cento dei costi di investiment
 possano essere rimborsati durante il periodo per il quale è accordato l’aiuto federale.
 6 Per i costi secondo il capoverso 1 lettere d–g può essere calcolato un importo
 
-forfettario. Il Dipartimento fissa questo importo forfettario.
+forfettario. Il DEFR fissa questo importo forfettario.
 7 Il proprietario o il titolare del diritto di superficie provvede affinché i mezzi desti-
 
 nati alla manutenzione e al rinnovo siano utilizzati conformemente a quanto previsto
@@ -234,7 +240,7 @@ dell’interesse conformemente all’articolo 15 capoverso 2.
 2 Le riduzioni della pigione basate sul capoverso 1 lettera a devono essere effettive
 
 al più tardi a partire dal prossimo termine di disdetta possibile.
-3 Il Dipartimento fissa in modo forfettario gli aumenti di cui al capoverso 1 lettera c.
+3 Il DEFR fissa in modo forfettario gli aumenti di cui al capoverso 1 lettera c.
 
 Art. 12
 
@@ -249,7 +255,7 @@ Art. 13
 
 Spese accessorie
 
-Per le spese accessorie, si applicano gli articoli 257a e 257b del Codice delle obbligazioni (CO)2.
+Per le spese accessorie, si applicano gli articoli 257a e 257b del Codice delle obbligazioni (CO)3.
 Art. 14
 
 Interessi sui mutui
@@ -265,7 +271,7 @@ Riduzione dell’interesse
 2 La riduzione dell’interesse è calcolata in funzione dell’importo del mutuo che deve
 
 essere ancora rimborsato.
-2
+3
 
 4
 
@@ -288,7 +294,7 @@ Limiti di reddito
 
 1 La riduzione dell’interesse sul mutuo è accordata se l’alloggio è occupato da una o
 
-due persone maggiorenni, il cui reddito imponibile conformemente alla legge federale del 14 dicembre 19903 sull’imposta federale diretta non supera 50 000 franchi.
+due persone maggiorenni, il cui reddito imponibile conformemente alla legge federale del 14 dicembre 19904 sull’imposta federale diretta non supera 50 000 franchi.
 2 Per le economie domestiche con più di due persone maggiorenni, il limite di reddi-
 
 to è aumentato di 20 000 franchi per persona supplementare.
@@ -298,7 +304,7 @@ to è aumentato di 20 000 franchi per persona supplementare.
 del 10 per cento.
 6 Il
 
-Dipartimento può adeguare il limite di reddito alla situazione economica e
+DEFR può adeguare il limite di reddito alla situazione economica e
 all’evoluzione generale dei redditi.
 Art. 18
 
@@ -328,11 +334,12 @@ c.
 
 per le persone accudite durevolmente da una terza persona.
 
-6 Il Dipartimento può adeguare i limiti di sostanza alla situazione economica e
+6 Il
 
+DEFR può adeguare i limiti di sostanza alla situazione economica e
 all’evoluzione generale dei redditi.
 
-3
+4
 
 RS 642.11
 
@@ -393,7 +400,7 @@ posteriore accordati dalle banche o da altri adeguati istituti di credito a conc
 del 65–90 per cento dei costi di investimento.
 2 La fideiussione dell’Ufficio federale è accordata sottoforma di fideiussione sempli-
 
-ce secondo l’articolo 495 capoverso 3 CO4.
+ce secondo l’articolo 495 capoverso 3 CO5.
 3 La responsabilità è retta dall’articolo 499 CO.
 
 Art. 23
@@ -404,7 +411,7 @@ Quando decide se porre anticipatamente fine all’aiuto federale conformemente
 all’articolo 19 capoverso 3 LPrA, l’Ufficio tiene debitamente conto dei bisogni degli
 occupanti.
 
-4
+5
 
 6
 
@@ -447,7 +454,7 @@ Realizzazione forzata
 
 1 La realizzazione forzata di un immobile oggetto di un aiuto federale è retta dalla
 
-legge federale dell’11 aprile 18895 sull’esecuzione e sul fallimento (LEF).
+legge federale dell’11 aprile 18896 sull’esecuzione e sul fallimento (LEF).
 2 Dopo la chiusura della procedura di realizzazione forzata, l’aiuto federale termina
 
 e la menzione di restrizione della proprietà iscritta nel registro fondiario è cancellata.
@@ -482,7 +489,7 @@ cento dei costi di investimento con capitale proprio.
 
 finanziato con capitale proprio.
 
-5
+6
 
 RS 281.1
 
@@ -496,7 +503,8 @@ Art. 28
 
 Inizio della riduzione di interessi
 
-Il proprietario di un alloggio acquisito per uso proprio ha diritto alla riduzione dell’interesse a decorrere dal versamento del mutuo.
+Il proprietario di un alloggio acquisito per uso proprio ha diritto alla riduzione
+dell’interesse a decorrere dal versamento del mutuo.
 Art. 29
 
 Limiti di reddito e di sostanza
@@ -520,7 +528,7 @@ Fideiussione al regresso
 
 1 La fideiussione al regresso dell’Ufficio federale è accordata sottoforma di fideius-
 
-sione solidale conformemente all’articolo 496 CO6.
+sione solidale conformemente all’articolo 496 CO7.
 2 La fideiussione al regresso garantisce almeno il 70 per cento del diritto di regresso
 
 degli istituti di fideiussione ipotecaria nei confronti del debitore principale.
@@ -550,7 +558,7 @@ c.
 mutuo.
 3 Le pigioni sono sottoposte al controllo delle pigioni secondo l’articolo 54 LPrA.
 
-6
+7
 
 8
 
@@ -581,7 +589,7 @@ Realizzazione forzata
 
 1 La realizzazione forzata di un immobile oggetto di un aiuto federale è retta dalla
 
-LEF7.
+LEF8.
 2 Dopo la chiusura della procedura di realizzazione forzata, l’aiuto federale termina
 
 e la menzione di restrizione della proprietà iscritta nel registro fondiario è cancellata.
@@ -603,16 +611,17 @@ di abitazioni
 1 È considerata di utilità pubblica qualsiasi organizzazione che, secondo i suoi
 statuti:
 
-7
 8
+9
 
 a.
 
-persegue lo scopo di coprire in modo duraturo il fabbisogno di alloggi a condizioni finanziarie sopportabili;
+persegue lo scopo di coprire in modo duraturo il fabbisogno di alloggi a
+condizioni finanziarie sopportabili;
 
 b.
 
-limita i dividendi conformemente all’articolo 6 capoverso 1 della legge federale del 27 giugno 19738 sulle tasse di bollo;
+limita i dividendi conformemente all’articolo 6 capoverso 1 della legge federale del 27 giugno 19739 sulle tasse di bollo;
 
 c.
 
@@ -650,15 +659,15 @@ Rapporto di attività e presentazione dei conti
 
 1 Le organizzazioni di utilità pubblica attive nella costruzione di abitazioni presen-
 
-tano un rapporto di attività annuale conformemente ai principi previsti negli articoli 662–670 CO9.
+tano un rapporto di attività annuale conformemente ai principi previsti negli articoli 662–670 CO10.
 2 L’Ufficio federale può imporre altre esigenze per quanto concerne la presentazione
 
 dei conti.
-Art. 4010
+Art. 4011
 
 Obbligo di revisione
 
-1 L’obbligo di revisione è disciplinato dal CO11.
+1 L’obbligo di revisione è disciplinato dal CO12.
 2 Le organizzazioni mantello e le centrali di emissione sono tenute a far eseguire in
 
 ogni caso una revisione ordinaria ai sensi dell’articolo 727 CO.
@@ -672,25 +681,25 @@ revisori.
 che beneficiano dell’aiuto federale, l’Ufficio federale può autorizzare un controllo
 sommario del conto annuale conformemente alle disposizioni dell’Ufficio stesso, se
 la persona esaminante dispone delle conoscenze necessarie.
-Art. 40a12
+Art. 40a13
 
 Controllo
 
 1 Le organizzazioni mantello, gli istituti di fideiussione ipotecaria e le centrali di
 
 emissione sono tenuti a:
-9
 10
 11
 12
+13
 
 10
 
 RS 220
-Nuovo testo giusto il n. I dell' O del 28 nov. 2007, in vigore dal 1° gen. 2008
+Nuovo testo giusto il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 7125).
 RS 220
-Introdotto dal n. I dell' O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7125).
+Introdotto dal n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7125).
 
 Ordinanza sulla promozione dell’alloggio
 
@@ -724,14 +733,14 @@ Art. 41
 
 Fideiussione per le obbligazioni emesse dalle centrali di emissione
 
-La fideiussione al regresso dell’Ufficio federale è accordata sotto forma di fideiussione solidale conformemente all’articolo 496 CO13.
+La fideiussione al regresso dell’Ufficio federale è accordata sotto forma di fideiussione solidale conformemente all’articolo 496 CO14.
 Art. 42
 
 Fideiussione al regresso
 
 1 La fideiussione al regresso dell’Ufficio federale è accordata sotto forma di fideius-
 
-sione solidale conformemente all’articolo 496 CO14.
+sione solidale conformemente all’articolo 496 CO15.
 2 La fideiussione al regresso garantisce almeno il 70 per cento del diritto di regresso
 
 degli istituti di fideiussione ipotecaria nei confronti del debitore principale.
@@ -757,8 +766,8 @@ essere investiti in obbligazioni a debole rischio. Eccezionalmente, investimenti
 breve termine garantiti da un pegno immobiliare sono permessi presso committenti
 della costruzione di utilità pubblica.
 
-13
 14
+15
 
 RS 220
 RS 220
@@ -777,7 +786,7 @@ delle organizzazioni mantello, nonché le modalità da rispettare per i mutui da
 
 5 Il fondo della Fondazione svizzera per la promozione della proprietà d’abitazioni è
 
-mantenuto conformemente alle disposizioni della legge federale del 4 ottobre 197415
+mantenuto conformemente alle disposizioni della legge federale del 4 ottobre 197416
 che promuove la costruzione di abitazioni e l’accesso alla loro proprietà (LCAP).
 Art. 44
 
@@ -815,9 +824,9 @@ Art. 47
 Programmi di ricerca
 
 1 L’Ufficio federale elabora programmi di ricerca quadriennali.
-2 Questi programmi devono essere approvati dal Dipartimento su proposta della
+2 Questi programmi devono essere approvati dal DEFR su proposta della Commis-
 
-Commissione federale dell’abitazione.
+sione federale dell’abitazione.
 Art. 48
 
 Messa a disposizione e pubblicazione dei risultati della ricerca
@@ -825,7 +834,7 @@ Messa a disposizione e pubblicazione dei risultati della ricerca
 1 L’Ufficio federale provvede affinché i risultati della ricerca siano accessibili a tutti.
 2 Esso decide circa la pubblicazione dei risultati della ricerca.
 
-15
+16
 
 12
 
@@ -1023,9 +1032,9 @@ tre mesi per rimborsare gli importi riscossi in più.
 
 Sezione 8: Mutui accordati nell’ambito del diritto anteriore
 Art. 60
-1 Il Dipartimento emana disposizioni per quanto concerne le cooperative di costru-
+1 Il DEFR emana disposizioni per quanto concerne le cooperative di costruzione di
 
-zione di alloggi che hanno beneficiato di mutui conformemente al decreto federale
+alloggi che hanno beneficiato di mutui conformemente al decreto federale del 7
 
 15
 
@@ -1033,8 +1042,8 @@ zione di alloggi che hanno beneficiato di mutui conformemente al decreto federal
 
 Condizioni d'abitazione
 
-del 7 ottobre 194716 inteso a promuovere la costruzione di alloggi per il personale
-della Confederazione. Disciplina segnatamente la determinazione e il controllo delle
+ottobre 194717 inteso a promuovere la costruzione di alloggi per il personale della
+Confederazione. Disciplina segnatamente la determinazione e il controllo delle
 pigioni.
 2 Per mantenere la destinazione dei terreni oggetto dell’aiuto federale, il divieto di
 
@@ -1056,30 +1065,30 @@ Diritto previgente: abrogazione
 I seguenti atti legislativi sono abrogati:
 1.
 
-Ordinanza (1) del 22 febbraio 196617 concernente l’aiuto federale per promuovere la costruzione di abitazioni;
+Ordinanza (1) del 22 febbraio 196618 concernente l’aiuto federale per promuovere la costruzione di abitazioni;
 
 2.
 
-Ordinanza (2) del 22 febbraio 196618 concernente l’aiuto federale per promuovere la costruzione di abitazioni;
+Ordinanza (2) del 22 febbraio 196619 concernente l’aiuto federale per promuovere la costruzione di abitazioni;
 
 3.
 
-Ordinanza del 24 gennaio 199219 concernente i limiti di reddito e di sostanza
+Ordinanza del 24 gennaio 199220 concernente i limiti di reddito e di sostanza
 per abitazioni a pigioni ridotte;
 
 4.
 
-Ordinanza del 18 febbraio 197620 concernente i limiti del costo lordo per la
+Ordinanza del 18 febbraio 197621 concernente i limiti del costo lordo per la
 riduzione delle pigioni;
 
 5.
 
-Ordinanza del 20 novembre 199121 concernente la determinazione della
+Ordinanza del 20 novembre 199122 concernente la determinazione della
 pigione di abitazioni oggetto dell’aiuto federale;
 
 6.
 
-Ordinanza d’esecuzione III del 16 settembre 197022 della legge federale per
+Ordinanza d’esecuzione III del 16 settembre 197023 della legge federale per
 promuovere la costruzione di abitazioni (Aiuto per l’urbanizzazione).
 
 Art. 62
@@ -1087,13 +1096,13 @@ Art. 62
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2004.
-16
 17
 18
 19
 20
 21
 22
+23
 
 16
 
