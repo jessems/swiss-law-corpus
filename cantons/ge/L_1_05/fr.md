@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 05"
 title: "Loi sur le domaine public"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/169914/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/169915/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30891"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Chapitre III Incorporation et désaffectation
 Art. 10 Incorporation au domaine public
 1 Les biens-fonds acquis par les pouvoirs publics pour être affectés à l’usage commun sont incorporés au domaine public à la requête de l’Etat ou de la commune intéressée.
 2 Les actes de mutation y relatifs sont inscrits par le conservateur du registre foncier au recueil des titres, en conformité des articles 948, alinéa 3, et 972, alinéa 3, du code civil et des
-articles 107, alinéa 3, lettre b, et 170 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.(9)
+articles 205, alinéa 3, lettre b, et 155 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. (10)
 Art. 11(3) Désaffectation
 1 Un bien-fonds ne peut, en principe, être distrait du domaine public que par le Grand Conseil.
 2 Le Conseil d’Etat est cependant compétent lorsque la désaffectation :
@@ -146,6 +146,7 @@ Entrée en vigueur
 17.03.2006
 19.09.2008
 28.11.2010
+11.10.2012
 
 28.06.1997
 20.10.2000
@@ -154,6 +155,7 @@ Entrée en vigueur
 16.05.2006
 25.11.2008
 01.01.2011
+01.01.2013
 
 Modifications :
 1. n.t. : 10/2
@@ -166,3 +168,4 @@ a. : 14
 7. n.t. : 26/3
 8. n.t. : 13/1, 26/1; a. : 26/2, 26/3
 9. n.t. : 10/2
+10. n.t. : 10/2
