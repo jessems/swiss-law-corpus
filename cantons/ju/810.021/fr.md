@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.021"
 title: "Ordonnance concernant les droits des patients"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/50710/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/50712/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9582"
 format: "pdf"
 ---
@@ -61,7 +61,6 @@ remplace ce dernier lorsqu'il est empêché.
 Le médiateur et le suppléant doivent disposer de la formation, de
 l'expérience et des qualités humaines nécessaires à l'exercice de la
 médiation.
-
 Compétences
 du médiateur
 
@@ -73,41 +72,35 @@ Saisine
 
 Art. 6 1 Le patient qui estime que ses droits n'ont pas été respectés dépose
 une requête écrite, sommairement motivée, auprès du médiateur.
-2
+2 La
 
-La requête peut être rédigée, au nom du patient, par un proche de ce
+requête peut être rédigée, au nom du patient, par un proche de ce
 dernier. Les patients séjournant dans un établissement hospitalier ou médicosocial peuvent demander l'aide du personnel dans cette démarche.
-3
+3 En
 
-En cas de décès du patient, le droit de saisir le médiateur passe aux
+cas de décès du patient, le droit de saisir le médiateur passe aux
 proches.
 Procédure
 
 Art. 7 1 Dès réception de la requête, le médiateur cite les parties à une
 séance de médiation. La citation contient une brève description des motifs de
 la requête.
-2
+2 Le médiateur peut convoquer le requérant à une séance préalable hors la
 
-Le médiateur peut convoquer le requérant à une séance préalable hors la
 présence de la partie adverse.
-3
+3 Les parties comparaissent en personne; elles peuvent être assistées d'un
 
-Les parties comparaissent en personne; elles peuvent être assistées d'un
 mandataire.
-4
+4 Le médiateur peut recourir à tout moyen utile raisonnable pour résoudre le
 
-Le médiateur peut recourir à tout moyen utile raisonnable pour résoudre le
 différend.
-5
+5 La séance de médiation fait l'objet d'un procès-verbal succinct, signé par les
 
-La séance de médiation fait l'objet d'un procès-verbal succinct, signé par les
 parties et le médiateur.
-6
+6 L'article 31 du Code de procédure administrative 3) demeure réservé.
 
 Résultat de la
 procédure
-
-L'article 31 du Code de procédure administrative3) demeure réservé.
 
 Art. 8 Le résultat de la procédure de médiation est inscrit au procès-verbal de
 la séance. En cas d'échec de la médiation, le patient est informé de la
@@ -122,9 +115,7 @@ Compétences
 
 Art. 9 1 La commission de surveillance des droits des patients exerce les
 compétences qui lui sont dévolues par la loi.
-2
-
-Elle a en particulier les attributions suivantes :
+2 Elle a en particulier les attributions suivantes :
 
 a) elle édicte, à l'attention des établissements hospitaliers et médico-sociaux,
 les directives et les recommandations propres à favoriser le respect des
@@ -144,12 +135,10 @@ coordination
 Art. 10 1 La commission de surveillance des droits des patients collabore
 avec le Service de la santé et avec les autres services et organismes
 concernés.
-2
+2 Au besoin, elle assure la coordination de leurs interventions.
 
 Composition et
 organisation
-
-Au besoin, elle assure la coordination de leurs interventions.
 
 Art. 11 1 La commission de surveillance des droits des patients se compose
 de sept à neuf membres comprenant :
@@ -159,13 +148,10 @@ c) deux médecins, dont un psychiatre;
 d) deux représentants des professions de la santé travaillant dans un
 établissement hospitalier ou médico-social;
 e) un travailleur social.
-2
+2 La commission est présidée par un juriste. Pour le surplus, elle se constitue
 
-La commission est présidée par un juriste. Pour le surplus, elle se constitue
 elle-même.
-3
-
-Le Service de la santé assume le secrétariat de la commission.
+3 Le Service de la santé assume le secrétariat de la commission.
 
 3
 
@@ -183,18 +169,16 @@ Séances
 Art. 13 1 La commission de surveillance des droits des patients siège aussi
 souvent que les affaires l'exigent, mais au moins deux fois par année, sur
 convocation de son président ou à la demande de trois de ses membres.
-2
+2 Elle ne peut valablement délibérer que si la majorité de ses membres sont
 
-Elle ne peut valablement délibérer que si la majorité de ses membres sont
 présents.
 Action d'office ou
 sur requête
 
 Art. 14 1 La commission de surveillance des droits des patients accomplit ses
 tâches d'office ou sur requête.
-2
+2 Elle reçoit les plaintes des patients en matière de violation des droits de ces
 
-Elle reçoit les plaintes des patients en matière de violation des droits de ces
 derniers.
 Procédure de
 plainte
@@ -220,18 +204,16 @@ Art. 17 1 A titre préalable, le président de la commission de surveillance des
 droits des patients examine si la plainte a été précédée d'une procédure de
 médiation. Si tel n'est pas le cas, il informe le plaignant de cette possibilité et
 l'invite à se déterminer à ce sujet.
-2
+2 Si le plaignant accepte la voie de la médiation, la plainte est transmise au
 
-Si le plaignant accepte la voie de la médiation, la plainte est transmise au
 médiateur.
 
 4
 
 810.021
 
-3
+3 Si le plaignant refuse la voie de la médiation, le président de la commission
 
-Si le plaignant refuse la voie de la médiation, le président de la commission
 examine la recevabilité de la plainte et, dans l'affirmative, instruit le dossier. Si
 la plainte paraît d'emblée manifestement abusive, il propose à la commission
 de la rejeter sans autre instruction; dans ce cas, les parties sont informées du
@@ -241,9 +223,9 @@ d) Instruction
 Art. 18 1 Le président de la commission de surveillance des droits des
 patients conduit l'instruction des plaintes. Il peut confier cette tâche à un autre
 membre de la commission ou à une délégation de celle-ci.
-2
+2 L'instruction
 
-L'instruction se déroule conformément aux règles du Code de procédure
+se déroule conformément aux règles du Code de procédure
 administrative3).
 e) Parties
 
@@ -257,15 +239,13 @@ Art. 20 1 Lorsque l'instruction de la plainte est terminée, le président soume
 l'affaire à la commission de surveillance des droits des patients pour décision.
 S'il y a lieu, la commission peut requérir des actes d'instruction
 complémentaires.
-2
+2 La décision de la commission constate si les actes incriminés constituent
 
-La décision de la commission constate si les actes incriminés constituent
 une violation des droits reconnus aux patients ou non. En cas de violation des
 droits des patients, la commission propose aux autorités compétentes les
 mesures propres à éviter de nouvelles violations de ces droits.
-3
+3 En cas d'infraction aux dispositions de la législation sanitaire, la commission
 
-En cas d'infraction aux dispositions de la législation sanitaire, la commission
 en informe le Service de la santé.
 SECTION 4 : Dispositions diverses
 Obligations des
@@ -287,9 +267,8 @@ contrainte qui leur ont été appliquées.
 
 Les établissements à caractère psychiatrique adressent chaque année,
 jusqu'à fin février, un rapport à la commission de surveillance des droits des
-patients sur le type de prise en charge effectuée (privation de liberté à des
-fins d'assistance, séjours volontaires, mesures de contrainte médicale ou
-non).
+patients sur le type de prise en charge effectuée (placements à des fins
+d'assistance, séjours volontaires, mesures de contrainte médicale ou non).7)
 Secret de
 fonction
 
@@ -312,9 +291,8 @@ Frais et dépens
 
 Art. 24 1 La procédure devant le médiateur et la commission de surveillance
 des droits des patients est gratuite et il n'est pas alloué de dépens.
-2
+2 En cas de plainte ou de dénonciation téméraire ou abusive, il peut être perçu
 
-En cas de plainte ou de dénonciation téméraire ou abusive, il peut être perçu
 un émolument compris entre 50 et 500 francs.
 Application du
 Code de
@@ -324,10 +302,6 @@ administrative
 Art. 25 Sauf prescription particulière de la présente ordonnance, le Code de
 procédure administrative3) s'applique à la procédure devant le médiateur et la
 commission de surveillance des droits des patients.
-
-6
-
-810.021
 
 Entrée en
 vigueur
@@ -340,12 +314,18 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Laurent Schaffter
 Le chancelier : Sigismond Jacquod
 
+6
+
+810.021
+
 1)
 2)
 3)
 4)
 5)
 6)
+
+7)
 
 RSJU 213.32
 RSJU 810.01
@@ -354,6 +334,8 @@ RSJU 173.11
 RSJU 172.356
 Nouvelle teneur selon le ch. XXII de l'ordonnance du 29 mai 2012 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
+Nouvelle teneur selon l'article 31 de l'ordonnance du 11 décembre 2012 concernant la
+protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
 
 7
 
