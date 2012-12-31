@@ -4,243 +4,146 @@ sr: "944.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/379"
 title: "Ordinanza del 4 giugno 2010 sulla dichiarazione concernente il legno e i prodotti del legno"
 lang: "it"
-version: "2010-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/379/20101023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-379-20101023-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/379/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2010-379-20130101-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-sulla dichiarazione concernente il legno e
-i prodotti del legno
-
 944.021
 
-del 4 giugno 2010 (Stato 23 ottobre 2010)
+Ordinanza<br>sulla dichiarazione concernente il legno e<br>i prodotti del legno
+
+del 4 giugno 2010 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
-visti gli articoli 4 e 11 della legge federale del 5 ottobre 19901 sull’informazione
-dei consumatori (LIC);
-visto l’articolo 46a della legge del 21 marzo 19972 sull’organizzazione
-del Governo e dell’Amministrazione (LOGA),
+
+visti gli articoli 4 e 11 della legge federale del 5 ottobre 1990[^1] sull’informazione<br>dei consumatori (LIC);<br>visto l’articolo 46*a* della legge del 21 marzo 1997[^2] sull’organizzazione<br>del Governo e dell’Amministrazione (LOGA),
+
 ordina:
 
-Sezione 1: Oggetto
-Art. 1
-1 La presente ordinanza disciplina l’obbligo di dichiarazione per il legno e i prodotti
+# Sezione 1: Oggetto
 
-del legno che sono forniti ai consumatori, nonché il controllo di tale dichiarazione.
-2 Previa
+###### Art. 1
 
-consultazione del Dipartimento federale dell’ambiente, dei trasporti,
-dell’energia e delle comunicazioni (DATEC), il Dipartimento federale dell’economia (DFE) definisce il legno e i prodotti del legno ai quali si applica la presente
-ordinanza.
+<sup>1</sup> La presente ordinanza disciplina l’obbligo di dichiarazione per il legno e i prodotti del legno che sono forniti ai consumatori, nonché il controllo di tale dichiarazione.
 
-3 La presente ordinanza non si applica ai seguenti prodotti del legno:
+<sup>2</sup> Previa consultazione del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC), il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^3] definisce il legno e i prodotti del legno ai quali si applica la presente ordinanza.
 
-a.
+<sup>3</sup>
 
-imballaggi;
+La presente ordinanza non si applica ai seguenti prodotti del legno:
 
-b.
+- a. imballaggi;
+- b. rifiuti;
+- c. prodotti riciclati.
 
-rifiuti;
+# Sezione 2: Obblighi di dichiarazione
 
-c.
+###### Art. 2 Obbligo di dichiarazione del tipo di legno
 
-prodotti riciclati.
+<sup>1</sup>
 
-Sezione 2: Obblighi di dichiarazione
-Art. 2
+Chi fornisce legno o prodotti del legno ai consumatori ha l’obbligo di:
 
-Obbligo di dichiarazione del tipo di legno
+- a. specificare il nome commerciale del legno; e
+- b. fornire le indicazioni che consentono ai consumatori di individuare il nome scientifico del legno.
 
-1 Chi fornisce legno o prodotti del legno ai consumatori ha l’obbligo di:
+<sup>2</sup> Previa consultazione del DATEC, il DEFR definisce il sistema di riferimento per l’uso dei nomi commerciali e dei nomi scientifici.
 
-a.
+<sup>3</sup> Nei casi in cui il legno non può essere classificato secondo un tipo di legno determinato oppure se il tipo di legno non può essere determinato in modo univoco è possibile indicare più tipi di legno o la specie.
 
-specificare il nome commerciale del legno; e
+<sup>4</sup> Per materiali legnosi composti da trucioli o fibre di legno è permessa l’indicazione «legno misto».
 
-b.
+<sup>5</sup> Per i prodotti composti da più di tre tipi di legno diversi occorre indicare perlomeno i tre tipi di legno presenti in maggiore quantità. Il tipo di legno di un piallaccio va indicato se quest’ultimo ricopre la superficie di un prodotto soggetto all’obbligo di dichiarazione.
 
-fornire le indicazioni che consentono ai consumatori di individuare il nome
-scientifico del legno.
+###### Art. 3 Obbligo di dichiarazione dell’origine del legno
 
-RU 2010 2873
-1
-RS 944.0
-2
-RS 172.010
+<sup>1</sup> Chi fornisce legno o prodotti del legno ai consumatori ha l’obbligo di indicarne l’origine.
 
-1
+<sup>2</sup> L’indicazione dell’origine del legno è quella del Paese in cui il legno è stato raccolto.
 
-944.021
+<sup>3</sup> Se non è possibile stabilire chiaramente il Paese di origine del legno si possono indicare più Paesi d’origine.
 
-Protezione dei consumatori
+<sup>4</sup> Se l’origine del legno è riconducibile a più di cinque Paesi si può indicare la più piccola zona geografica di provenienza.
 
-2 Previa consultazione del DATEC, il DFE definisce il sistema di riferimento per
+<sup>5</sup> Se non è possibile indicare né vari Paesi d’origine né una zona geografica ai sensi del capoverso 4 è permessa l’indicazione «origine sconosciuta».
 
-l’uso dei nomi commerciali e dei nomi scientifici.
-3 Nei casi in cui il legno non può essere classificato secondo un tipo di legno deter-
+<sup>6</sup> Per i prodotti composti da più di tre tipi di legno diversi occorre indicare perlomeno l’origine dei tre tipi di legno presenti in maggiore quantità. L’origine del legno di un piallaccio va indicato se quest’ultimo ricopre la superficie di un prodotto soggetto all’obbligo di dichiarazione.
 
-minato oppure se il tipo di legno non può essere determinato in modo univoco è
-possibile indicare più tipi di legno o la specie.
-4 Per materiali legnosi composti da trucioli o fibre di legno è permessa l’indicazione
+###### Art. 4 Luogo e lingua della dichiarazione
 
-«legno misto».
-5 Per i prodotti composti da più di tre tipi di legno diversi occorre indicare perlo-
+<sup>1</sup> Il tipo e l’origine del legno devono essere indicati sul prodotto stesso, in sua prossimità o sul suo imballaggio.
 
-meno i tre tipi di legno presenti in maggiore quantità. Il tipo di legno di un piallaccio
-va indicato se quest’ultimo ricopre la superficie di un prodotto soggetto all’obbligo
-di dichiarazione.
-Art. 3
+<sup>2</sup> Se l’indicazione sulla merce stessa, in sua prossimità o sul suo imballaggio non è adeguata per ragioni di ordine tecnico, il tipo e l’origine del legno possono essere indicati sotto altra forma, a condizione che siano consultabili e leggibili facilmente (indicazioni sullo scaffale, messa a disposizione di cataloghi).
 
-Obbligo di dichiarazione dell’origine del legno
+<sup>3</sup> Chi fornisce ai consumatori esemplari unici o piccole serie fino a 50 unità può informare i consumatori sul tipo e sull’origine del legno per mezzo di un documento commerciale allegato all’offerta. In tale documento commerciale i Paesi d’origine per ogni tipo di legno sono indicati in base alle informazioni relative all’acquisto dell’anno precedente.
 
-1 Chi fornisce legno o prodotti del legno ai consumatori ha l’obbligo di indicarne
+<sup>4</sup> Le informazioni sul tipo e sull’origine del legno sono indicate in una lingua ufficiale della Confederazione.
 
-l’origine.
-2 L’indicazione dell’origine del legno è quella del Paese in cui il legno è stato rac-
+# Sezione 3: Controllo della dichiarazione
 
-colto.
-3 Se non è possibile stabilire chiaramente il Paese di origine del legno si possono
+###### Art. 5 Autocontrollo
 
-indicare più Paesi d’origine.
-4 Se l’origine del legno è riconducibile a più di cinque Paesi si può indicare la più
+<sup>1</sup> Chi fornisce legno o prodotti del legno ai consumatori deve garantire l’osservanza delle prescrizioni di cui agli articoli 2–4 della presente ordinanza.
 
-piccola zona geografica di provenienza.
-5 Se non è possibile indicare né vari Paesi d’origine né una zona geografica ai sensi
+<sup>2</sup> Tale persona ha inoltre l’obbligo di istituire sistemi e procedure volti a facilitare la trasmissione a titolo gratuito delle necessarie informazioni alle autorità che le richiedono.
 
-del capoverso 4 è permessa l’indicazione «origine sconosciuta».
-6 Per i prodotti composti da più di tre tipi di legno diversi occorre indicare perlo-
+###### Art. 6 Organo di controllo
 
-meno l’origine dei tre tipi di legno presenti in maggiore quantità. L’origine del legno
-di un piallaccio va indicato se quest’ultimo ricopre la superficie di un prodotto
-soggetto all’obbligo di dichiarazione.
-Art. 4
+<sup>1</sup> L’Ufficio federale del consumo (UFDC) controlla se le dichiarazioni sono conformi alle disposizioni della presente ordinanza.
 
-Luogo e lingua della dichiarazione
+<sup>2</sup> A tale fine può avvalersi di servizi pubblici e privati.
 
-1 Il tipo e l’origine del legno devono essere indicati sul prodotto stesso, in sua pros-
+<sup>3</sup> Può esigere che l’Amministrazione federale delle dogane gli trasmetta per un periodo determinato i dati relativi alle importazioni doganali di legno e prodotti del legno precisamente designati.[^4]
 
-simità o sul suo imballaggio.
-2 Se l’indicazione sulla merce stessa, in sua prossimità o sul suo imballaggio non è
+###### Art. 7 Svolgimento del controllo
 
-adeguata per ragioni di ordine tecnico, il tipo e l’origine del legno possono essere
-indicati sotto altra forma, a condizione che siano consultabili e leggibili facilmente
-(indicazioni sullo scaffale, messa a disposizione di cataloghi).
-3 Chi fornisce ai consumatori esemplari unici o piccole serie fino a 50 unità può
+<sup>1</sup>
 
-informare i consumatori sul tipo e sull’origine del legno per mezzo di un documento
-commerciale allegato all’offerta. In tale documento commerciale i Paesi d’origine
-per ogni tipo di legno sono indicati in base alle informazioni relative all’acquisto
-dell’anno precedente.
+I controlli dell’UFDC avvengono sotto forma di:
 
-2
+- a. controlli a campione presso i luoghi di vendita; oppure
+- b. verifica precisa in base a indicazioni fondate relative alla mancata conformità di una dichiarazione alle disposizioni.
 
-Dichiarazione concernente il legno e i prodotti del legno. O
+<sup>2</sup> L’UFDC può consultare bollettini di consegna, contratti, fatture nonché altri documenti utili e, se necessario, può prelevare campioni per l’identificazione e disporre esami. A tale fine l’UFDC può, durante il normale orario di lavoro, accedere ai locali commerciali delle persone che forniscono legno o prodotti del legno ai consumatori.
 
-944.021
+<sup>3</sup> Se dai controlli risulta che la dichiarazione non corrisponde alle disposizioni della presente ordinanza, l’UFDC informa su tali risultati la persona che fornisce il legno o i prodotti del legno ai consumatori e le dà la possibilità di esprimersi.
 
-4 Le informazioni sul tipo e sull’origine del legno sono indicate in una lingua uffi-
+<sup>4</sup> L’UFDC può disporre la rettifica della dichiarazione.
 
-ciale della Confederazione.
+###### Art. 8 Emolumenti
 
-Sezione 3: Controllo della dichiarazione
-Art. 5
+<sup>1</sup> Se da un controllo risulta che l’obbligo di dichiarazione è stato violato, la persona che ha violato il suddetto obbligo deve pagare un emolumento volto a coprire le spese di controllo.
 
-Autocontrollo
+<sup>2</sup> L’emolumento è fissato in funzione del dispendio di tempo.
 
-1 Chi fornisce legno o prodotti del legno ai consumatori deve garantire l’osservanza
+<sup>3</sup> La tariffa oraria ammonta a 200 franchi.
 
-delle prescrizioni di cui agli articoli 2–4 della presente ordinanza.
-2 Tale persona ha inoltre l’obbligo di istituire sistemi e procedure volti a facilitare la
+<sup>4</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^5] sugli emolumenti.
 
-trasmissione a titolo gratuito delle necessarie informazioni alle autorità che le richiedono.
-Art. 6
+# Sezione 4: Sanzioni penali
 
-Organo di controllo
+###### Art. 9
 
-1 L’Ufficio federale del consumo (UFDC) controlla se le dichiarazioni sono con-
-
-formi alle disposizioni della presente ordinanza.
-2 A tale fine può avvalersi di servizi pubblici e privati.
-3 Può esigere che l’Amministrazione federale delle dogane gli trasmetta per un
-
-periodo determinato i dati relativi alle importazioni doganali di legno e prodotti del
-legno precisamente designati.3
-Art. 7
-
-Svolgimento del controllo
-
-1 I controlli dell’UFDC avvengono sotto forma di:
-
-a.
-
-controlli a campione presso i luoghi di vendita; oppure
-
-b.
-
-verifica precisa in base a indicazioni fondate relative alla mancata conformità di una dichiarazione alle disposizioni.
-
-2 L’UFDC può consultare bollettini di consegna, contratti, fatture nonché altri docu-
-
-menti utili e, se necessario, può prelevare campioni per l’identificazione e disporre
-esami. A tale fine l’UFDC può, durante il normale orario di lavoro, accedere ai
-locali commerciali delle persone che forniscono legno o prodotti del legno ai consumatori.
-3 Se dai controlli risulta che la dichiarazione non corrisponde alle disposizioni della
-
-presente ordinanza, l’UFDC informa su tali risultati la persona che fornisce il legno
-o i prodotti del legno ai consumatori e le dà la possibilità di esprimersi.
-4 L’UFDC può disporre la rettifica della dichiarazione.
-
-3
-
-RU 2012 5617
-
-3
-
-944.021
-Art. 8
-
-Protezione dei consumatori
-
-Emolumenti
-
-1 Se da un controllo risulta che l’obbligo di dichiarazione è stato violato, la persona
-
-che ha violato il suddetto obbligo deve pagare un emolumento volto a coprire le
-spese di controllo.
-2 L’emolumento è fissato in funzione del dispendio di tempo.
-3 La tariffa oraria ammonta a 200 franchi.
-4 Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
-20044 sugli emolumenti.
-
-Sezione 4: Sanzioni penali
-Art. 9
 Chi viola le disposizioni sulla dichiarazione di cui agli articoli 2–4 è punito conformemente all’articolo 11 LIC.
 
-Sezione 5: Disposizioni finali
-Art. 10
+# Sezione 5: Disposizioni finali
 
-Modifica del diritto vigente
+###### Art. 10 Modifica del diritto vigente
 
-... 5
-Art. 11
+... [^6]
 
-Disposizione transitoria
+###### Art. 11 Disposizione transitoria
 
-Il legno e i prodotti del legno che non soddisfanno le disposizioni della presente
-ordinanza possono essere consegnati ai consumatori fino al 31 dicembre 2011.
-Art. 12
+Il legno e i prodotti del legno che non soddisfanno le disposizioni della presente ordinanza possono essere consegnati ai consumatori fino al 31 dicembre 2011.
 
-Entrata in vigore
+###### Art. 12 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2010.
 
-4
-5
-
-4
-
-RS 172.041.1
-La mod. può essere consultata alla RU 2010 2873.
+[^1]: RS 944.0
+[^2]: RS 172.010
+[^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^4]: RU 2012 5617
+[^5]: RS 172.041.1
+[^6]: La modifica può essere consultata alla RU 2010 2873.
