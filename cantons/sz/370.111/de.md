@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "370.111"
 title: "Verordnung zum kantonalen Familienzulagengesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/84313/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/84317/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17069"
 format: "pdf-layout"
 ---
@@ -19,23 +19,17 @@ gestützt § 31 des Einführungsgesetzes zum Bundesgesetz über die Familienzula
 
 beschliesst:
 
-# I. Allgemeine Bestimmungen
+# I. Organisation
 
-###### § 1 1. Anwendbarkeit des Bundesgesetzes[^3]
-
-Unter Vorbehalt abweichender Bestimmungen ist das Bundesgesetz über die Familienzulagen auch auf die nach § 5 EGFamZG unterstellten Selbstständigerwerbenden anwendbar.
-
-# II. Organisation
-
-###### § 2 1. Zuständiges Departement
+###### § 1[^4] 1. Zuständiges Departement
 
 <sup>1</sup> Zuständig gemäss § 14 Abs. 1 EGFamZG ist das Departement des Innern.
 
 <sup>2</sup> Es kann für die Ausübung der Aufsicht Weisungen erlassen.
 
-###### § 3 2. Revision der Familienausgleichskassen
+###### § 2 2. Revision der Familienausgleichskassen
 
-<sup>1</sup> Es gelten die Revisionsvorschriften für die Revisionen der AHV-Ausgleichskassen des Bundesamtes für Sozialversicherung.[^4]
+<sup>1</sup> Es gelten die Revisionsvorschriften für die Revisionen der AHV-Ausgleichskassen des Bundesamtes für Sozialversicherung.[^5]
 
 <sup>2</sup> Die Revisionsstellen haben in ihrem Bericht zudem folgende Angaben zu bestätigen:
 
@@ -44,25 +38,15 @@ Unter Vorbehalt abweichender Bestimmungen ist das Bundesgesetz über die Familie
 
 <sup>3</sup> Die Berichte der Revisionsstellen sind der Familienausgleichskasse Schwyz spätestens bis am 30. Juni des Folgejahres einzureichen.
 
-###### § 4 3. Berichterstattung
+###### § 3 3. Berichterstattung
 
 <sup>1</sup> Der Bericht gemäss § 14 Abs. 3 EGFamZG hat mindestens die Jahresrechnung, die Anlage der Schwankungsreserve, die Abrechnung über den Lastenausgleich sowie statistische Angaben zu enthalten.
 
 <sup>2</sup> Die summarische Zusammenfassung der Revisionsberichte über die im Kanton Schwyz tätigen Familienausgleichskassen sowie der Bericht über die Revision der Familienausgleichskasse Schwyz sind dem Regierungsrat zur Kenntnisnahme zu unterbreiten.
 
-# III. Finanzierung
+# II. Finanzierung
 
-###### § 5 1. Beitragssatz für Arbeitnehmende
-
-<sup>1</sup> Der Beitragssatz der Familienausgleichskasse Schwyz für die Finanzierung der Familienzulagen für Arbeitnehmende beträgt 1.6 % der AHV-pflichtigen Lohnsumme (§ 16 Abs. 3 EGzFamZG).
-
-<sup>2</sup> Die Familienausgleichskasse Schwyz stellt Antrag auf Senkung oder Erhöhung des Beitragssatzes, sofern die Reserven die Werte gemäss § 24 EGFamZG über- bzw. unterschreiten.
-
-###### § 6 2. Beitragssatz für Selbstständigerwerbende
-
-Der Beitragssatz der Selbstständigerwerbenden, die sich dem EGFamZG unterstellt haben, richtet sich nach § 17 Abs. 1 EGFamZG.
-
-###### § 7 3. Nichterwerbstätige
+###### § 4[^6] 2. Nichterwerbstätige
 
 <sup>1</sup> Die Familienausgleichskasse Schwyz stellt Ende Jahr die für Nichterwerbstätige ausbezahlten Familienzulagen dem Kanton in Rechnung.
 
@@ -70,7 +54,7 @@ Der Beitragssatz der Selbstständigerwerbenden, die sich dem EGFamZG unterstellt
 
 <sup>3</sup> Die Vergütung der Kosten für die Durchführung der Familienzulagen für Nichterwerbstätige wird auf 3 % der pro Jahr ausbezahlten Zulagen festgelegt.
 
-###### § 8 4. Lastenausgleich
+###### § 5 3. Lastenausgleich
 
 <sup>1</sup> Die durch die Familienausgleichskassen gemäss § 23 Abs. 2 EGFamZG gemeldeten Zahlen sind für den Lastenausgleich verbindlich. Allfällige durch die Revisionsstellen bestätigte Korrekturen werden in der Abrechnung des Folgejahres berücksichtigt.
 
@@ -78,21 +62,22 @@ Der Beitragssatz der Selbstständigerwerbenden, die sich dem EGFamZG unterstellt
 
 <sup>3</sup> Sie sorgt für eine angemessene Information der anderen im Kanton tätigen Familienausgleichskassen.
 
-# IV. Schlussbestimmungen
+# III. Schlussbestimmungen
 
-###### § 9 1. Aufhebung bisherigen Rechts
+###### § 6 1. Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zum Gesetz über die Familienzulagen vom 10. Dezember 2002[^5] wird aufgehoben.
+Die Vollzugsverordnung zum Gesetz über die Familienzulagen vom 10. Dezember 2002[^7] wird aufgehoben.
 
-###### § 10 2. Inkrafttreten, Publikation
+###### § 7 2. Inkrafttreten, Publikation
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009[^6] in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009[^8] in Kraft.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-34.
+[^1]: GS 22-34 mit Änderungen vom 18. Dezember 2012 (GS 23-64).
 [^2]: SRSZ 370.100.
-[^3]: SR 836.2.
-[^4]: SR 831.10.
-[^5]: GS 20-340.
-[^6]: Abl 2008 2196.
+[^4]: § 1 in der Fassung vom 14. Oktober 2008 aufgehoben am 18. Dezember 2012 (§§ 2-4 werden zu §§ 1-3).
+[^5]: SR 831.10.
+[^6]: § 5 und § 6 in der Fassung vom 14. Oktober 2008 aufgehoben am 18. Dezember 2012 (§§ 7-10 werden zu §§ 4-7).
+[^7]: GS 20-340.
+[^8]: Abl 2008 2196. Änderungen vom 18. Dezember 2012 sind am 1. Januar 2013 (Abl 2012 2946) in Kraft getreten.
