@@ -1,421 +1,784 @@
 ---
 jurisdiction: "LU"
 number: "520"
-title: "Zentralschweizer Fachhochschul-Konkordat"
+title: "Zentralschweizer Fachhochschul-Vereinbarung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/52970/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/52972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9962"
 format: "pdf"
 ---
 
 Nr. 520
-Zentralschweizer Fachhochschul-Konkordat
-(FHZ-Konkordat)
-vom 2. Juli 1999* (Stand 1. Januar 2001)
+Zentralschweizer Fachhochschul-Vereinbarung
+vom 15. September 2011* (Stand 1. Januar 2013)
 
-I. Allgemeines
-Art. 1
-
-Rechtsnatur, Name, Sitz
-
-1
-
-Die Kantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug bilden unter dem
-Namen Zentralschweizer Fachhochschul-Konkordat eine interkantonale öffentlichrechtliche Körperschaft.
-2
-
-Sitz des Konkordats ist Luzern.
-
-Art. 2
+A. Allgemeines
+Artikel 1
 
 Zweck
-Das Konkordat stellt in der Zentralschweiz ein bedarfsgerechtes Fachhochschulangebot
-sicher in den Bereichen
-– Technik und Architektur,
-– Wirtschaft,
-– Soziale Arbeit,
-– Gestaltung und Kunst,
-– Musik.
+Die Kantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug, im Folgenden
+Trägerkantone genannt, führen gemeinsam eine Fachhochschule im Sinne der Bundesgesetzgebung.
 1
 
 2
+Mit dieser Vereinbarung regeln die Trägerkantone die Führung und Finanzierung der
+Fachhochschule mit dem Zweck, in der Zentralschweiz ein bedarfsgerechtes, praxisorientiertes Fachhochschulangebot sicherzustellen.
+3
 
-Das Fachhochschulangebot kann durch Konkordatsänderung um weitere Bereiche ergänzt werden.
+Die Vereinbarung regelt darüber hinaus die gemeinsame Förderung der Forschung und
+Entwicklung sowie des Wissenstransfers.
+
+Artikel 2
+
+Rechtsnatur, Name und Sitz
+
+1
+
+Die Fachhochschule ist eine interkantonale öffentlich-rechtliche Anstalt der Trägerkantone mit eigener Rechtspersönlichkeit und mit dem Recht auf Selbstverwaltung im
+Rahmen dieser Vereinbarung und des Leistungsauftrags.
+
+2
+
+Der Name der Fachhochschule wird in der Fachhochschul-Verordnung festgelegt.
 
 3
 
-Das Konkordat gewährleistet den gleichberechtigten Zugang der Studierenden aus den
-Konkordatskantonen zu den Teilschulen der Fachhochschule Zentralschweiz und ihre
-Gleichbehandlung während der Ausbildung.
+Die Fachhochschule hat ihren Sitz in Luzern.
 
-* K 1999 2980 und G 2000 369. Das FHZ-Konkordat wurde am 2. Juli 1999 von der Innerschweizer
-Erziehungsdirektoren-Konferenz beschlossen. Der Grosse Rat des Kantons Luzern beschloss den Beitritt
-zum Konkordat am 22. November 1999 (K 1999 2979). Die Referendumsfrist lief am 27. Januar 2000
-unbenützt ab (K 2000 287). Nach dem Beitritt aller Zentralschweizer Kantone trat das Konkordat mit der
-Genehmigung durch den Bund vom 16. November 2000 am 1. Januar 2001 in Kraft.
+* K 2012 1937 und G 2012 293. Der Konkordatsrat der Fachhochschule Zentralschweiz (FHZ) verabschiedete die Vereinbarung am 15. September 2011 zuhanden der Ratifikation in den Kantonen. Der
+Kantonsrat des Kantons Luzern genehmigte den Beitritt des Kantons Luzern zu der Vereinbarung am
+18. Juni 2012 mit Dekret (K 2012 1936). Die Referendumsfrist lief am 22. August 2012 unbenützt ab
+(K 2012 2622). Nachdem am 30. August 2012 mit dem Kanton Zug der letzte Kanton der Vereinbarung
+beigetreten war, beschloss der Konkordatsrat des FHZ-Konkordates am 19. September 2012 das Inkrafttreten der neuen Vereinbarung auf den 1. Januar 2013 (vgl. Art. 42 Abs. 1 Vereinbarung). Mit deren
+Inkrafttreten wird das FHZ-Konkordat vom 2. Juli 1999 aufgehoben (Art. 42 Abs. 3).
 
 2
 
 Nr. 520
 
-Art. 3
+Artikel 3
 
-Anerkennung der Teilschulen der Fachhochschule Zentralschweiz
-Das Konkordat anerkennt zu diesem Zweck als Teilschulen der Fachhochschule Zentralschweiz
-a. die Hochschule Technik + Architektur, entstanden aus dem Zentralschweizerischen
-Technikum Luzern und dem Abendtechnikum der Innerschweiz; Träger: Kanton
-Luzern;
-b. die Hochschule für Wirtschaft, entstanden aus der Höheren Wirtschafts- und Verwaltungsschule Luzern; Träger: Kanton Luzern;
-c. die Hochschule für Gestaltung und Kunst, entstanden aus der Schule für Gestaltung
-Luzern; Träger: Kanton Luzern;
-d. die Hochschule für Soziale Arbeit, entstanden aus der Höheren Fachschule im Sozialbereich Zentralschweiz; Trägerin: Stiftung «Hochschule für Soziale Arbeit Luzern»;
-e. die Musikhochschule, entstanden aus dem Konservatorium Luzern, der Akademie
-für Schul- und Kirchenmusik Luzern und der Jazz Schule Luzern; Trägerin: Stiftung
-«Musikhochschule Luzern».
+Aufgaben
+
+1
+
+Kernaufgaben der Fachhochschule sind Lehre und Forschung.
+
+2
+
+Die Fachhochschule bietet zudem Weiterbildung und Dienstleistungen an.
+
+Artikel 4
+
+Zusammenarbeit
+Die Fachhochschule arbeitet mit anderen Institutionen der Bildung und Forschung im
+In- und Ausland zusammen. Sie koordiniert die Lehrangebote, die Forschungsbereiche
+und die Dienstleistungen mit anderen Institutionen der Bildung und Forschung auf
+Hochschulstufe.
 1
 
 2
 
-Die Anerkennung weiterer Teilschulen der Fachhochschule Zentralschweiz kann durch
-Änderung des Konkordats erfolgen.
+Sie kann insbesondere mit anderen Hochschulen gemeinsame Institute führen, gemeinsame Lehrveranstaltungen anbieten, gemeinsame Forschungs- und Entwicklungsprojekte durchführen und die Infrastruktur gemeinsam nutzen.
+3
 
-Art. 4
-Verträge mit den Teilschulen
-Das Konkordat schliesst mit jedem Träger einer Teilschule einen Vertrag ab. Darin wird
-namentlich vereinbart und geregelt:
-a. das langfristige Leistungsangebot der Teilschulen;
-b. die Pflichten der Träger der Teilschulen gegenüber der Fachhochschule Zentralschweiz;
-c. die Rechte der Träger der Teilschulen im Rahmen der Fachhochschule Zentralschweiz und ihrer Organe;
-d. die Grundsätze der finanziellen Abgeltung der von den Teilschulen erbrachten Leistungen durch das Konkordat.
-Art. 5
-Auftrag der Fachhochschule Zentralschweiz
-Die Fachhochschule Zentralschweiz erfüllt im Rahmen des einschlägigen Bundesrechts
-sowie der massgebenden interkantonalen Vereinbarungen folgenden Auftrag: sie
-a. bereitet durch praxisorientierte Studiengänge auf berufliche Tätigkeiten vor, welche
-die Anwendung und Weiterentwicklung wissenschaftlicher Erkenntnisse und Methoden oder die Fähigkeit zu künstlerischer Gestaltung erfordern und vermittelt den
-Studierenden Allgemeinbildung und grundlegendes Fachwissen;
-b. ergänzt die Studiengänge durch ein Angebot an Weiterbildungsveranstaltungen,
-führt anwendungsorientierte Forschungs- und Entwicklungsarbeiten durch, arbeitet
-mit andern in- und ausländischen Ausbildungs- und Forschungseinrichtungen zu-
+Sie fördert den Austausch von Studierenden, Lehrenden und Forschenden mit dem Inund Ausland sowie die gegenseitige Anerkennung von Studienleistungen und Abschlüssen.
+
+Artikel 5
+
+Förderung der Forschung und Entwicklung sowie des Wissenstransfers
+
+1
+
+Die Fachhochschule fördert im Rahmen des Leistungsauftrags
+a. die Forschung und Entwicklung,
+b. den Austausch von Wissen, Können und Technologie mit Wirtschaft und Gesellschaft.
+2
+
+Sie kann sich hierfür an Institutionen oder Unternehmen beteiligen.
+
+3
+
+Der Konkordatsrat kann mit Institutionen oder Unternehmen von regionaler Bedeutung
+Leistungsvereinbarungen abschliessen. Darin sind auch der Finanzierungsschlüssel und
+die Berichterstattung festzulegen. Solche Leistungsvereinbarungen bedürfen der Einstimmigkeit des Konkordatsrats.
+
+Artikel 6
+
+Freiheit von Lehre und Forschung
+
+Die Fachhochschule wahrt bei ihren Tätigkeiten ihre Unabhängigkeit sowie die Freiheit
+von Lehre und Forschung.
+
+Artikel 7
+1
+2
+
+Leistungsauftrag
+
+Die Trägerkantone erteilen der Fachhochschule einen mehrjährigen Leistungsauftrag.
+
+Im Leistungsauftrag können der Fachhochschule auch Ausbildungsaufgaben anderer
+Bildungsstufen übertragen werden, sofern diese von regionalem Interesse sind und in
+einem inhaltlichen Zusammenhang mit dem Ausbildungsangebot der Fachhochschule
+stehen.
 
 Nr. 520
 
 3
 
-sammen, fördert die Interdisziplinarität unter den Teilschulen und erbringt Dienstleistungen für Dritte;
-c. stellt mittels geeigneter Strukturen den Austausch von Wissen, Können und Technologie mit der Wirtschaft und weiteren an der Fachhochschule Zentralschweiz interessierten Kreisen sicher;
-d. fördert den Austausch von Studierenden, Lehrenden und Forschenden sowie die gegenseitige Anerkennung von Studienleistungen und Abschlüssen aus dem In- und
-Ausland.
+B. Aus- und Weiterbildung
+Artikel 8
 
-Art. 6
+Grundsatz
+
+Zulassung zum Fachhochschulstudium sowie Studienformen und -umfang, erforderliche
+Studienleistungen, Abschlüsse und Titel richten sich nach den Bestimmungen des Bundesrechts und der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen 1.
+
+Artikel 9
 
 Zulassungsbeschränkungen
-Der Konkordatsrat kann auf Antrag des Fachhochschulrates für einzelne Teilschulen
-der FHZ oder einzelne Studiengänge mangels Aufnahmekapazität befristete Zulassungsbeschränkungen erlassen, wenn
-a. die finanziellen Möglichkeiten eine Verbesserung der Aufnahmekapazität nicht zulassen und
-b. ein ordnungsgemässes Studium nicht sichergestellt ist sowie
-c. die betroffene Teilschule geeignete Massnahmen zur Vermeidung der Beschränkung
-ergriffen hat.
+Der Konkordatsrat kann auf Antrag des Fachhochschulrats befristete Zulassungsbeschränkungen verfügen. Er kann
+a. die Zulassung zu den Bachelor- und Masterstudiengängen beschränken, wenn die
+Nachfrage nach Studienplätzen das Angebot übersteigt,
+b. die Zulassung von ausländischen Studierenden beschränken, die sich zum Zwecke
+der Ausbildung in der Schweiz aufhalten.
 1
 
 2
 
-Bei Zulassungsbeschränkungen entscheidet die Eignung der Studienanwärterinnen und
--anwärter. Diese wird vor Aufnahme des Studiums durch ein vom Konkordatsrat festgelegtes Eignungsverfahren und nach Studienbeginn durch Vorprüfungen abgeklärt.
+Als Beschränkungsmassnahmen kommen insbesondere in Betracht:
+a. Berücksichtigung von Eignungskriterien,
+b. Berücksichtigung der Dauer der praktischen Tätigkeit,
+c. Wartelisten,
+d. Zuweisung an andere Fachhochschulen zur Einschreibung im Rahmen von Vereinbarungen mit anderen Schulträgern.
+3
 
-II. Organe und Zuständigkeiten
-Art. 7
+Beschränkungsmassnahmen können einzeln oder kumulativ angeordnet werden.
 
-Organe
-Organe des Konkordats sind:
-a. Konkordatsrat;
-b. Fachhochschulrat;
-c. Direktion der Fachhochschule;
-d. Geschäftsprüfungskommission.
+Artikel 10
+1
 
-Art. 8
+Studiengebühren
+
+Die Studierenden haben der Fachhochschule Studiengebühren zu entrichten.
+
+2
+Der Konkordatsrat erlässt auf Antrag des Fachhochschulrats eine Gebührenverordnung. Die Höhe der Gebühren orientiert sich an den Studiengebühren vergleichbarer
+Hochschulen der Schweiz.
+3
+In begründeten Fällen können für ausländische Studierende, die ihren Wohnsitz im
+Ausland haben oder ihren Wohnsitz weniger als zwei Jahre vor Studienbeginn in die
+Schweiz verlegt haben, höhere Studiengebühren festgelegt werden.
+4
+
+Nachdiplomstudien und Weiterbildungsveranstaltungen sind kostendeckend in Rechnung zu stellen. Der Konkordatsrat regelt die Ausnahmen.
+
+1
+
+SRL Nr. 401m
+
+4
+
+Nr. 520
+
+C. Angehörige der Fachhochschule
+Artikel 11
+
+Angehörige
+
+1
+
+Angehörige der Fachhochschule sind Mitarbeitende und Studierende.
+
+2
+
+Sie haben Anspruch auf angemessene Information und Mitwirkung.
+
+3
+
+Der Fachhochschulrat regelt die stufengerechte Mitwirkung von Mitarbeitenden und
+Studierenden im Statut.
+
+Artikel 12
+1
+2
+
+Gleichstellung der Geschlechter
+Die Fachhochschule fördert die Gleichstellung von Frauen und Männern.
+Sie unterstützt die Vereinbarkeit von Studium, Beruf und Familie.
+
+Artikel 13
+1
+
+Personalrecht
+
+Für die Mitarbeitenden gilt grundsätzlich das Personalrecht des Kantons Luzern.
+
+2
+
+Der Konkordatsrat kann auf Antrag des Fachhochschulrats in einer Personalverordnung besondere personalrechtliche Bestimmungen erlassen, die von Absatz 1 abweichen
+und mit denen den Verhältnissen der Fachhochschule Rechnung getragen wird.
+
+Artikel 14
+
+Rechte und Pflichten der Studierenden
+
+1
+
+Der Fachhochschulrat regelt die Rechte und Pflichten der Studierenden, die Disziplinarmassnahmen und die entsprechenden Zuständigkeiten.
+2
+
+Bei schwerwiegenden Disziplinarfällen ist der Ausschluss vom Studium an der Fachhochschule möglich.
+
+D. Zuständigkeit kantonaler Behörden
+Artikel 15
+
+Parlamente der Trägerkantone
+
+Die Parlamente der Trägerkantone haben die Oberaufsicht über die Fachhochschule. Sie
+a. nehmen den mehrjährigen Leistungsauftrag zur Kenntnis,
+b. nehmen die Berichterstattung zum mehrjährigen Leistungsauftrag zur Kenntnis,
+c. wählen ihre Mitglieder der Interparlamentarischen Fachhochschulkommission.
+
+Nr. 520
+
+Artikel 16
+
+5
+Interparlamentarische Fachhochschulkommission
+
+1
+
+Die Parlamente der Trägerkantone delegieren aus dem Kreis ihrer Mitglieder für die
+Dauer der sich aus dem kantonalen Recht ergebenden Amtszeit je zwei Mitglieder in die
+Interparlamentarische Fachhochschulkommission (IFHK). Jedes Kommissionsmitglied
+verfügt über eine Stimme.
+2
+Die IFHK konstituiert sich selbst. Sie gibt sich eine Geschäftsordnung, die insbesondere die Organisation und das Abstimmungsverfahren regelt.
+3
+
+Die IFHK ist Organ der gemeinsamen Oberaufsicht der Parlamente. Sie
+a. überprüft den Vollzug dieser Vereinbarung und erstattet den Parlamenten Bericht,
+b. nimmt zum mehrjährigen Leistungsauftrag Stellung,
+c. nimmt die Berichterstattung zum mehrjährigen Leistungsauftrag, den Jahresbericht
+und den Revisionsbericht zur Kenntnis,
+d. wird vom Konkordatsrat und den Organen der Fachhochschule angemessen informiert,
+e. kann in die Akten der Fachhochschule Einsicht nehmen und von ihren Organen
+Auskünfte einholen,
+f. kann dem Konkordatsrat Änderungen dieser Vereinbarung beantragen,
+g. kann den Parlamenten besondere oberaufsichtsrechtliche Massnahmen beantragen,
+h. kann der Revisionsstelle Aufträge erteilen.
+
+Artikel 17
+
+Regierungen der Trägerkantone
+
+1
+
+Die Regierungen der Trägerkantone
+a. wählen ihre Vertreterinnen und Vertreter in den Konkordatsrat,
+b. genehmigen den mehrjährigen Leistungsauftrag,
+c. genehmigen die Berichterstattung zum mehrjährigen Leistungsauftrag.
+2
+
+Ein Beschluss gemäss Absatz 1b kommt nur zustande, wenn alle Regierungen zustimmen.
+
+Artikel 18
 
 Konkordatsrat
-Der Konkordatsrat ist die oberste vollziehende Konkordatsbehörde. Der Konkordatsrat
-besteht aus je einem Mitglied jeder Regierung der Konkordatskantone. Das Regierungsmitglied des Kantons Luzern hat den Vorsitz.
+
 1
 
+Der Konkordatsrat vertritt gegenüber den Organen der Fachhochschule die Interessen
+der Trägerschaft und hat die Aufsicht über die Fachhochschule.
 2
+Er setzt sich aus je einem Mitglied jeder Regierung der Trägerkantone zusammen. Der
+Vorsitz steht dem Regierungsmitglied des Kantons Luzern zu. Der Konkordatsrat organisiert sich selbst.
+3
 
-Die Wahl, Stellvertretung und Mandatierung der Mitglieder des Konkordatsrates ist
-Aufgabe der einzelnen Regierungen der Konkordatskantone.
+Die Wahl, Stellvertretung und Mandatierung der Mitglieder des Konkordatsrats ist
+Aufgabe der einzelnen Regierungen der Trägerkantone.
 
-4
+6
 
 Nr. 520
 
-3
-Der Konkordatsrat organisiert sich selbst. Zur Wahrnehmung seiner Aufgaben verfügt
-er über ein Sekretariat und die erforderlichen Hilfsdienste.
+Artikel 19
 
-Art. 9
+Zuständigkeiten des Konkordatsrats
 
-Zuständigkeiten
-Der Konkordatsrat
-a. schliesst mit jedem Träger einer Teilschule der FHZ einen Vertrag ab;
-b. erlässt das Statut der Fachhochschule Zentralschweiz, worin die Zuständigkeiten der
-Direktion sowie jene der Rektorate der Teilschulen, der berufliche Auftrag des
-Fachhochschulpersonals sowie die Rechte und Pflichten der Studierenden geregelt
-sind;
-c. wählt den Präsidenten oder die Präsidentin und die weiteren Mitglieder des Fachhochschulrates, legt im Fachhochschul-Statut deren Pflichten und Entschädigung
-fest und kann sie erforderlichenfalls jederzeit abberufen;
-d. schliesst mit dem Fachhochschulrat der FHZ periodisch eine Leistungsvereinbarung
-ab und legt gemäss Artikel 14 Absatz 1 die entsprechende KostenabgeltungsPauschale fest;
-e. genehmigt auf Antrag des Fachhochschulrates den periodischen Leistungsbericht
-und den vierjährigen Entwicklungsplan der FHZ zuhanden der Regierungen der
-Konkordatskantone und der Geschäftsprüfungskommission;
-f. erlässt auf Antrag des Fachhochschulrates Zulassungsbeschränkungen gemäss Artikel 6;
-g. überprüft alle vier Jahre den Vollzug des FHZ-Konkordats und unterbreitet den Regierungen der Konkordatskantone Vorschläge zur Verbesserung des Vollzugs oder
-zur Änderung des Konkordats.
 1
+
+Der Konkordatsrat
+a. bereitet die Geschäfte vor, die von den Regierungen zu beschliessen sind, und stellt
+diesen Antrag,
+b. regelt den Vollzug der Vereinbarung in der Fachhochschulverordnung und bei
+Bedarf in der Personalverordnung,
+c. beschliesst zuhanden des Fachhochschulrats strategische Vorgaben zur Erarbeitung
+des Entwicklungs- und Finanzplans,
+d. genehmigt den Entwicklungs- und Finanzplan zuhanden des Bundes sowie die Infrastruktur- und Investitionsplanung,
+e. beschliesst die ordentlichen Finanzierungsbeiträge der Trägerkantone gemäss Artikel 28 sowie ausserordentliche Beiträge gemäss Artikel 30 Absatz 3 und genehmigt
+das jährliche Budget,
+f. beschliesst Zulassungsbeschränkungen gemäss Artikel 9,
+g. wählt die Präsidentin oder den Präsidenten des Fachhochschulrats,
+h. wählt die übrigen Mitglieder des Fachhochschulrats,
+i. legt die Vergütung des Fachhochschulrats fest,
+j. wählt eine fachlich ausgewiesene Revisionsstelle,
+k. genehmigt den Jahresbericht und die Jahresrechnung,
+l. verabschiedet die Berichterstattung zum mehrjährigen Leistungsauftrag zuhanden
+der Trägerkantone,
+m. erfüllt weitere Aufgaben, die ihm durch diese Vereinbarung zugewiesen sind.
 
 2
 
-Beschlüsse in den Zuständigkeitsbereichen gemäss lit. a, b und d erfordern Einstimmigkeit, solche in den übrigen Zuständigkeitsbereichen das einfache Mehr der Mitglieder des Konkordatsrates.
-3
+Beschlüsse gemäss Absatz 1b–f müssen einstimmig erfolgen. Alle übrigen Beschlüsse
+erfolgen mit einfachem Mehr der Mitglieder.
 
-Im Fall von Stimmengleichheit hat der oder die Vorsitzende den Stichentscheid.
+E. Organe der Fachhochschule
+Artikel 20
 
-Art. 10
+Organe
+
+1
+
+Organe der Fachhochschule sind
+a. der Fachhochschulrat,
+b. die Fachhochschulleitung,
+c. die Revisionsstelle.
+2
+
+Das Statut kann weitere Organe vorsehen.
+
+Artikel 21
 
 Fachhochschulrat
-Der Fachhochschulrat ist das strategische Führungsorgan der Fachhochschule Zentralschweiz.
+Der Fachhochschulrat trägt im Rahmen der Vorgaben des Konkordatsrats die strategische Führungsverantwortung.
+
 1
-
-2
-
-Er setzt sich zusammen aus:
-a. maximal sechs Vertreterinnen oder Vertretern aus Wirtschaft, Wissenschaft und Gesellschaft;
-b. je einem Vertreter oder einer Vertreterin der Träger von Teilschulen der Fachhochschule Zentralschweiz.
-3
-
-Die Träger der Teilschulen haben für ihre Vertretung im Fachhochschulrat gegenüber
-dem Konkordatsrat ein Vorschlagsrecht.
 
 Nr. 520
-
-5
-
-Art. 11 Zuständigkeiten
-Der Fachhochschulrat
-a. schliesst mit dem Konkordatsrat periodisch eine Leistungsvereinbarung für die gesamte Fachhochschule ab und stellt ihm Antrag für die entsprechende Kostenabgeltungs-Pauschale;
-b. erteilt den Teilschulen der FHZ und der Direktion der FHZ aufgrund der Leistungsvereinbarung Leistungsaufträge;
-c. verabschiedet den periodischen Leistungsbericht und den Entwicklungsplan der
-FHZ zuhanden des Konkordatsrates;
-d. beschliesst periodisch den Betrag, der von den öffentlichen Mitteln der Teilschulen
-für die interdisziplinäre und schulenübergreifende Zusammenarbeit verwendet werden soll;
-e. regelt die Zulassung zum Studium, den Studienabschluss mit Diplomen, Zertifikaten
-und Ausweisen, die Anerkennung ausländischer Abschlüsse sowie bereits erbrachter
-Studienleistungen für jede Teilschule der FHZ in einer Verordnung;
-f. beschliesst das Leitbild der Fachhochschule Zentralschweiz und genehmigt die Leitbilder der Teilschulen;
-g. wählt den Direktor oder die Direktorin der FHZ und genehmigt die vom jeweiligen
-Schulträger vorgenommene Wahl des Rektors bzw. der Rektorin der einzelnen
-Hochschule der FHZ;
-h. überwacht die Qualitätssicherung an der FHZ;
-i. trifft Entscheide, welche die Organisation und Entwicklung der Fachhochschule als
-Ganzes betreffen.
-Art. 12
-1
-
-Direktion
-Die Direktion ist das operative Leitungsorgan der Fachhochschule Zentralschweiz.
-
-2
-
-Organisation und Aufgaben der Direktion werden im Statut der Fachhochschule Zentralschweiz geregelt.
-
-Art. 13
-
-Geschäftsprüfungskommission
-Die Parlamente der Konkordatskantone wählen aus dem Kreise ihrer Mitglieder und
-für die Dauer ihrer jeweiligen Legislaturperiode je zwei Mitglieder in die Geschäftsprüfungskommission des Konkordats.
-1
-
-2
-
-Die Geschäftsprüfungskommission konstituiert sich selbst.
-
-3
-
-Sie prüft im Rahmen der Oberaufsicht den Vollzug des Konkordats und erstattet den
-Parlamenten der Konkordatskantone Bericht.
-
-4
-
-Sie besitzt Einsichtsrecht in die Protokolle, Vereinbarungen und Rechnungen der FHZ
-und kann die Präsidenten bzw. Präsidentinnen des Konkordatsrates und des Fachhochschulrates sowie den Direktor bzw. die Direktorin der FHZ anhören.
-
-6
-
-Nr. 520
-
-III. Finanzierung
-Art. 14
-
-Finanzierungsbestimmungen
-Die Konkordatskantone tragen die Betriebskosten sowie die darin eingeschlossenen
-Raumkosten und betrieblichen Investitionskosten der Teilschulen der Fachhochschule
-Zentralschweiz mittels einer im Voraus festgelegten Kostenabgeltungs-Pauschale. Diese
-setzt sich aus Einzelpauschalen zusammen, die für jeden Studiengang pro Studierenden
-errechnet werden.
-1
-
-2
-
-In die Kostenabgeltungs-Pauschale wird ein Risikozuschlag einberechnet, damit Eigenkapital gebildet werden kann, das dem Ausgleich von Fehlbeträgen dient. Bevor die
-Kostenabgeltungs-Pauschale ermittelt wird, sind die Erlöse, Studiengebühren sowie die
-Beiträge des Bundes und Dritter abzuziehen.
-3
-
-Der Standortkanton jeder Teilschule entrichtet einen Standortvorausanteil von 12 Prozent der Kostenabgeltungs-Pauschale nach Absatz 1, der abgezogen wird, bevor den
-Konkordatskantonen Rechnung gestellt wird.
-4
-Den Konkordatskantonen wird jährlich nach Massgabe der KostenabgeltungsPauschale pro Studiengang und der jeweiligen Anzahl Studierenden aus ihrem Kantonsgebiet Rechnung gestellt. Während des Jahres können Teilzahlungen eingefordert werden.
-5
-
-Die Kostenabgeltungs-Pauschale wird im Voraus für eine bestimmte Periode zusammen mit der Leistungsvereinbarung festgelegt. Sie berücksichtigt die Entwicklung der
-Teilschulen nach dem Entwicklungsplan und die Teuerung.
-6
-
-Die Fachhochschule Zentralschweiz und ihre Teilschulen führen einheitliche Kostenrechnungen, die es erlauben, die Kostenabgeltungs-Pauschale festzulegen. Dem Konkordatsrat und seinen Hilfsdiensten steht jederzeit die volle Einsicht in diese Kostenrechnungen zu.
 
 7
 
-Die Kosten der Konkordatsorgane werden nach Abzug von Erlösen und Beiträgen von
-den Konkordatskantonen zu gleichen Teilen getragen und ihnen jährlich in Rechnung
-gestellt. Während des Jahres können Teilzahlungen eingefordert werden.
+2
+
+Er besteht aus fünf bis neun Mitgliedern und setzt sich zusammen aus Persönlichkeiten
+aus Gesellschaft, Bildung und Wissenschaft, Wirtschaft und Kultur. Er wird jeweils für
+eine Amtszeit gewählt, die der Dauer des mehrjährigen Leistungsauftrags entspricht.
+
+3
+Aus wichtigen Gründen kann der Konkordatsrat den Fachhochschulrat oder einzelne
+Mitglieder jederzeit abberufen.
+
+Artikel 22
+
+Zuständigkeiten des Fachhochschulrats
+
+Der Fachhochschulrat
+a. ist verantwortlich für die Erfüllung des mehrjährigen Leistungsauftrags,
+b. überwacht die Qualität der Leistungen der Fachhochschule,
+c. regelt die Organisation der Fachhochschule und die Aufgaben der Fachhochschulleitung in einem Statut,
+d. stellt dem Konkordatsrat Antrag zu besonderen personalrechtlichen Bestimmungen,
+e. wählt die Fachhochschulleitung,
+f. stellt dem Konkordatsrat Antrag zum Entwicklungs- und Finanzplan, zum mehrjährigen Leistungsauftrag und zu den jährlichen Finanzierungsbeiträgen gemäss Artikel
+28,
+g. verabschiedet das jährliche Budget zuhanden des Konkordatsrats,
+h. verabschiedet den Jahresbericht und die Jahresrechnung zuhanden des Konkordatsrats,
+i. nimmt zuhanden des Konkordatsrats Stellung zum Revisionsbericht,
+j. verabschiedet die Berichterstattung zum mehrjährigen Leistungsauftrag zuhanden
+des Konkordatsrats,
+k. erlässt die notwendigen Reglemente,
+l. erfüllt die weiteren Aufgaben, die ihm durch diese Vereinbarung oder das Vollzugsrecht zugewiesen sind.
+
+Artikel 23
+
+Fachhochschulleitung
+
+1
+
+Die Fachhochschulleitung trägt die operative Führungsverantwortung. Sie wirkt bei der
+Erarbeitung der Strategie mit und setzt diese um.
+2
+
+Organisation und Aufgaben der Fachhochschulleitung werden im Statut geregelt.
+
+Artikel 24
+1
+2
+
+Revisionsstelle
+Die Revisionsstelle prüft jährlich die Jahresrechnung der Fachhochschule.
+
+Sie erstattet dem Konkordatsrat Bericht und stellt Antrag zur Genehmigung oder
+Rückweisung der Jahresrechnung.
+
 8
 
-Die Kosten für Tätigkeiten des Innovations Transfer Zentralschweiz (ITZ) im Rahmen
-des erweiterten Leistungsauftrags der FHZ zugunsten der Wirtschaftsförderung in der
-Zentralschweiz, die Dritten nicht in Rechnung gestellt werden können, werden von den
-Konkordatskantonen gesondert abgegolten; als Verteilschlüssel für die Berechnung der
-Kostenteilung unter den Konkordatskantonen gilt beim ITZ die eidgenössische Betriebszählung.
-9
-
-Weitere Einzelheiten der Finanzierung können im Statut der Fachhochschule Zentralschweiz oder in den Verträgen mit den Teilschulen geregelt werden.
-
 Nr. 520
 
-7
+F. Steuerung und Finanzierung
+Artikel 25
 
-IV. Rechtspflege
-Art. 15
+Steuerung
+
 1
 
-Vollzug, Rechtsfragen
-Der Konkordatsrat ist für den Vollzug des Konkordats verantwortlich.
+Die Trägerkantone steuern die Fachhochschule über mehrjährige Leistungsaufträge.
+Der Leistungsauftrag basiert auf dem Entwicklungs- und Finanzplan.
+2
+Im Leistungsauftrag werden insbesondere festgelegt:
+a. die Entwicklungsschwerpunkte,
+b. die Leistungs- und Finanzziele der Fachhochschule,
+c. die geplanten Finanzierungsbeiträge der Trägerkantone,
+d. die Berichterstattung.
+3
+
+Der Leistungsauftrag hat in der Regel eine Laufzeit von vier Jahren.
+
+4
+
+Der Entwicklungs- und Finanzplan orientiert sich an den Vorgaben des Bundes.
+
+Artikel 26
+
+Grundsätze des Finanz- und Rechnungswesens
+Die Fachhochschule wird im Rahmen der Vorgaben des Bundes nach betriebswirtschaftlichen Grundsätzen geführt. Sie verfügt über die notwendigen Instrumente, insbesondere eine Finanzbuchhaltung, eine Kosten- und Leistungsrechnung sowie eine rollende Finanzplanung.
+1
 
 2
 
-Soweit das Konkordat nichts anderes bestimmt, gilt das Recht des Trägers der einzelnen Teilschulen und für die Konkordatsorgane das Recht des Sitzkantons.
+Der Konkordatsrat legt in der Fachhochschul-Verordnung die Standards der Rechnungslegung fest.
+
+3
+
+Für die nur von einem einzelnen Trägerkanton finanzierten Leistungsangebote sind die
+Kosten und Erträge separat auszuweisen.
+
+Artikel 27
+
+Finanzierung
+
+1
+
+Die Fachhochschule finanziert ihre Aufwendungen durch
+a. Beiträge der Trägerkantone,
+b. Beiträge des Bundes,
+c. Beiträge der Nicht-Trägerkantone für ihre Studierenden,
+d. Gebühren der Studierenden,
+e. Entgelte für Leistungen an Dritte,
+f. weitere Drittmittel.
+2
+
+Dienstleistungen sind grundsätzlich kostendeckend zu erbringen.
+
+Artikel 28
+
+Jährlicher Finanzierungsbeschluss
+Gestützt auf den Leistungsauftrag und die rollende Finanzplanung beschliesst der
+Konkordatsrat jährlich über die Finanzierungsbeiträge der Trägerkantone.
+1
+
+Nr. 520
+
+9
+
+2
+
+Er kann dabei die Beiträge der Trägerkantone an Veränderungen der Rahmenbedingungen anpassen, soweit das Erreichen der im mehrjährigen Leistungsauftrag definierten Leistungsziele dadurch nicht in Frage gestellt wird.
+
+3
+Sofern der Konkordatsrat für ein Jahr keinen neuen Finanzierungsbeschluss fällt,
+schulden die Konkordatskantone die Finanzierungsbeiträge gemäss letztem Finanzierungsbeschluss.
+
+Artikel 29
+
+Finanzierungsbeiträge der Trägerkantone
+
+1
+
+Die Finanzierungsbeiträge der Trägerkantone setzen sich zusammen aus
+a. den Beiträgen pro studierende Person aus den Trägerkantonen, wie sie gemäss interkantonalem Recht auch für Studierende aus Nicht-Trägerkantonen geschuldet sind,
+b. dem Globalbeitrag an die Betriebskosten,
+c. der Finanzierung der baulichen Infrastruktur,
+d. dem Sockelbeitrag für die anwendungsorientierte Forschung und Entwicklung,
+e. der Abgeltung der Standortvorteile durch die Standortkantone der Fachhochschule,
+f. der Pauschale für die Finanzierung der Aufwendungen des Konkordatsrats und der
+Interparlamentarischen Fachhochschulkommission.
+
+2
+Von der Summe der Beiträge gemäss Absatz 1b–d wird die Abgeltung des Standortvorteils gemäss Absatz 1e in Abzug gebracht. Die verbleibenden Beiträge werden nach
+Massgabe der durchschnittlichen Zahl der Studierenden des vorletzten Kalenderjahrs auf
+die Trägerkantone aufgeteilt.
+3
+Die Finanzierung der baulichen Infrastruktur ist so zu bemessen, dass damit die laufenden Kosten für die bauliche Infrastruktur einschliesslich Abschreibungen und Verzinsungen gedeckt werden können.
+4
+
+Die Abgeltung der Standortvorteile gemäss Absatz 1e beträgt 6 Prozent des Umsatzes,
+der gemäss Budget im jeweiligen Standortkanton von einer zur Fachhochschule gehörenden Institution zu erwarten ist.
+
+5
+Die Pauschale gemäss Absatz 1f wird von den Trägerkantonen zu gleichen Teilen
+getragen.
+6
+
+Im Auftrag eines einzelnen Trägerkantons geführte Bildungsangebote sind von diesem
+kostendeckend zu finanzieren.
+7
+Weitere Einzelheiten zur Finanzierung werden in der Fachhochschul-Verordnung
+geregelt.
+
+Artikel 30
+
+Finanzkompetenz
+Der Fachhochschulrat beschliesst im Rahmen des mehrjährigen Leistungsauftrags jährlich das Budget der Fachhochschule. Das Budget bedarf der Genehmigung des Konkordatsrats.
+
+1
+
+10
+
+Nr. 520
+
+2
+Die Fachhochschule kann für am Jahresende noch nicht abgeschlossene Projekte
+zweckgebundene Rückstellungen bilden.
+3
+
+Die Fachhochschule kann Verpflichtungen über die Dauer des mehrjährigen Leistungsauftrags hinaus eingehen, sofern dafür keine Erhöhung der Finanzierungsbeiträge
+durch die Trägerkantone nötig ist. Benötigt sie darüber hinaus zusätzliche Mittel, beantragt der Fachhochschulrat dem Konkordatsrat ausserordentliche Beiträge.
+
+Artikel 31
+1
+
+Eigenkapital
+
+Das Eigenkapital besteht aus einer Pflichtreserve und einer freien Reserve.
+
+2
+
+Die Pflichtreserve darf nur zur Deckung von Betriebsverlusten oder für Massnahmen
+zur Weiterführung der Fachhochschule bei schlechtem Geschäftsgang verwendet werden. Über Entnahmen entscheidet der Konkordatsrat.
+3
+Die Finanzkompetenzen zur Verwendung der freien Reserve werden in der Fachhochschul-Verordnung geregelt.
+4
+
+Die Fachhochschul-Verordnung regelt die Rückerstattung an die Trägerkantone, wenn
+ein festzulegender Höchstwert überschritten wird.
+
+Artikel 32
+
+Ergebnisverwendung
+
+1
+
+40 Prozent des Jahresgewinns werden der Pflichtreserve zugewiesen, bis diese 50 Prozent des maximal zulässigen Eigenkapitals erreicht.
+2
+
+Der verbleibende Ertragsüberschuss wird der freien Reserve zugewiesen, bis das
+maximale Eigenkapital erreicht ist. Danach verbleibende Überschüsse werden den Kantonen zurückerstattet.
+
+Artikel 33
+
+Bauliche Infrastruktur
+
+1
+
+Die Fachhochschule nutzt für ihre Tätigkeit Liegenschaften, die sie von den Standortkantonen oder von Dritten zu marktgerechten Mietpreisen mietet.
+
+2
+
+Die Erarbeitung der langfristigen strategischen Infrastrukturplanung erfolgt durch den
+jeweiligen Standortkanton. Sie ist mit der aktuellen Entwicklungs- und Finanzplanung
+der Fachhochschule abzustimmen. Die Fachhochschule wird vom Standortkanton einbezogen. Die langfristige strategische Infrastrukturplanung wird dem Fachhochschulrat
+und dem Konkordatsrat zur Genehmigung vorgelegt. Der Konkordatsrat sorgt für die
+Abstimmung der Planungen unter den Standortkantonen.
+3
+Der Konkordatsrat setzt eine paritätische Kommission für bauliche Infrastruktur ein.
+Diese ist zuständig für die Konkretisierung und Umsetzung der langfristigen Planung.
+4
+
+Der Abschluss von Mietverträgen liegt in der Zuständigkeit der Fachhochschulleitung.
+Die Verordnung regelt, für welche Mietverträge die einstimmige Zustimmung des Konkordatsrats notwendig ist.
+
+Nr. 520
+
+Artikel 34
+
+11
+Steuerfreiheit
+
+Die Fachhochschule ist in den Trägerkantonen von allen kantonalen und kommunalen
+Steuern befreit.
+
+Artikel 35
+
+Vermögensrechtliche Verantwortlichkeit
+
+1
+
+Für die Verbindlichkeiten der Fachhochschule haften die Kantone subsidiär. Gegenüber Dritten haften sie solidarisch, im internen Verhältnis haften sie gemäss dem Finanzierungsanteil im Zeitpunkt der Entstehung einer Verpflichtung.
+2
+
+Die Fachhochschule ist gehalten, besondere Risiken zu versichern.
+
+3
+
+Die Organe der Fachhochschule und die Mitarbeitenden haften für Schäden, die sie der
+Fachhochschule aus absichtlicher oder grobfahrlässiger Pflichtverletzung verursachen.
+
+G. Rechtspflege
+Artikel 36
+1
+
+Vollzug
+
+Der Konkordatsrat ist für den Vollzug dieser Vereinbarung verantwortlich.
+
+2
+Für Bereiche, die in dieser Vereinbarung nicht geregelt sind, gilt das Recht des Sitzkantons.
 3
 
 Beschlüsse und Entscheide über öffentlich-rechtliche Ansprüche der Fachhochschule
-Zentralschweiz oder von Teilschulen sind im Sinne der Gesetzgebung über Schuldbetreibung und Konkurs vollstreckbaren Urteilen gleichgestellt.
+sind im Sinne der Gesetzgebung über Schuldbetreibung und Konkurs vollstreckbaren
+Urteilen gleichgestellt.
 
-Art. 16
+Artikel 37
 
-Titelschutz, Schutz der Bezeichnungen «Fachhochschule», «Hochschule»
-Wer die Ausbildung an der Fachhochschule Zentralschweiz mit einem Diplom abschliesst, ist zum Führen des entsprechenden Titels berechtigt.
+Titelschutz
+
 1
 
+Wer die Ausbildung an der Fachhochschule erfolgreich abschliesst, ist zum Führen des
+entsprechenden Titels berechtigt.
 2
 
 Ein unrechtmässiger Titel wird durch die Instanz entzogen, die ihn verliehen hat.
 
 3
 
-Vorbehalten bleiben die strafrechtlichen Bestimmungen über das unbefugte Führen
-akademischer Titel.
-4
+Wer einen durch diese Vereinbarung geschützten Titel führt, ohne dazu berechtigt zu
+sein, oder wer einen Titel verwendet, der den Eindruck erweckt, er habe eine entsprechende anerkannte Ausbildung abgeschlossen, wird mit Haft oder Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung obliegt den Kantonen.
 
-Wer eine Hochschule ohne die entsprechende Anerkennung (Art. 3) als Hochschule
-oder Fachhochschule im Sinne dieses Konkordates führt oder bezeichnet, wird mit Haft
-oder Busse bestraft.
-
-Art. 17
+Artikel 38
+1
 
 Rechtsmittel
-Gegen Entscheide, die von Organen der Fachhochschule oder der einzelnen Hochschulen gestützt auf dieses Konkordat bzw. dessen Folgeerlasse getroffen werden, wie namentlich über die Zulassung zu einer Hochschule und das Bestehen von Diplomprüfungen, kann gestützt auf das Verwaltungsrechtspflegegesetz des Kantons Luzern vom 3.
-Juli 19721 Verwaltungsbeschwerde beim Bildungs- und Kulturdepartement 2 des Kantons Luzern geführt werden.
-1
+
+Gegen Entscheide im Zusammenhang mit der Zulassung sowie der Aus- und Weiterbildung von Studierenden kann innert 20 Tagen schriftlich Einsprache erhoben werden.
+Davon ausgenommen sind Disziplinarentscheide.
+
+12
+
+Nr. 520
 
 2
-
-Gegen Entscheide dieses Departementes ist die Verwaltungsgerichtsbeschwerde zulässig, sofern sie das Verwaltungsrechtspflegegesetz des Kantons Luzern 3 nicht ausschliesst. Das Verfahren richtet sich nach den Bestimmungen dieses Gesetzes.
-
-1
-
-SRL Nr. 40
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde die Bezeichnung «Bildungsdepartement» durch «Bildungs- und Kulturdepartement»
-ersetzt.
+Gegen Disziplinarentscheide, Einspracheentscheide und die übrigen Entscheide, die
+von Organen der Fachhochschule gestützt auf diese Vereinbarung beziehungsweise deren Folgeerlasse getroffen werden, kann beim Bildungs- und Kulturdepartement des
+Kantons Luzern Verwaltungsbeschwerde geführt werden.
 3
-SRL Nr. 40
-2
 
-8
-
-Nr. 520
-
-Art. 18 Streitschlichtung
-Bei Streitigkeiten, die sich aus dem Konkordat zwischen Kantonen ergeben, entscheidet
-auf Klage hin das Bundesgericht.
-
-V. Schlussbestimmungen
-Art. 19
-
-Beitritt zum Konkordat
-Der Beitritt zum Konkordat wird der Innerschweizer Erziehungsdirektoren-Konferenz
-gegenüber erklärt, welche dem Bundesrat Mitteilung macht.
-
-Art. 20
-
-Austritt aus dem Konkordat
-Der Austritt aus dem Konkordat kann jeweils auf den 31. Dezember eines Jahres unter
-Einhaltung einer Kündigungsfrist von drei Jahren erfolgen. Er muss der Innerschweizer
-Erziehungsdirektoren-Konferenz gegenüber erklärt werden.
-1
-
-2
-
-Die im Konkordat verbleibenden Kantone entscheiden über allfällige Anpassungen des
-Konkordats, falls dies von einem der Konkordatskantone verlangt wird.
-
-Art. 21
-
-Inkrafttreten des Konkordats
-Dieses Konkordat tritt in Kraft, sobald ihm alle Kantone der Zentralschweiz beigetreten sind und es vom Schweizerischen Bundesrat auf Antrag der Innerschweizer Erziehungsdirektoren-Konferenz genehmigt worden ist. 4
-
-1
-
-2
-Mit Inkrafttreten dieses Konkordats werden das Konkordat zwischen dem Kanton Luzern und den Kantonen Uri, Schwyz, Unterwalden ob dem Wald, Unterwalden nid dem
-Wald, Zug und Wallis betreffend den Besuch des Zentralschweizerischen Technikums
-Luzern und die Leistung von Beiträgen der Kantone Uri, Schwyz, Unterwalden ob dem
-Wald, Unterwalden nid dem Wald, Zug und Wallis an das Zentralschweizerische Technikum Luzern vom 1. Dezember 19725 und die Vereinbarung zwischen dem Kanton
-Luzern und den Kantonen Uri, Schwyz, Obwalden, Nidwalden und Zug betreffend den
-Besuch und die Leistung von Beiträgen an die Höhere Wirtschafts- und Verwaltungsschule Luzern (HWV) vom 14. Juli 1989 6 aufgehoben.
-
+Gegen Entscheide dieses Departementes ist die Verwaltungsgerichtsbeschwerde zulässig, sofern sie das Gesetz über die Verwaltungsrechtspflege des Kantons Luzern vom
+3. Juli 1972 2 nicht ausschliesst.
 4
-Der Bund genehmigte am 16. November 2000 die Inkraftsetzung des Konkordats auf den 1. Januar
-2001.
-5
-G XVIII 614 (SRL Nr. 526)
-6
-Diese Vereinbarung wurde weder im Kantonsblatt noch in der laufenden Gesetzessammlung publiziert.
+
+Das Verfahren und der Weiterzug richten sich nach den Bestimmungen des Gesetzes
+über die Verwaltungsrechtspflege des Kantons Luzern.
+
+Artikel 39
+
+Streitschlichtung
+
+1
+
+Streitigkeiten aus dem Vollzug dieser Vereinbarung zwischen den Trägerkantonen sollen einvernehmlich beigelegt werden.
+2
+
+In Fällen, in denen eine einvernehmliche Beilegung einer Streitigkeit nicht möglich ist,
+richtet sich das Verfahren zur Streitschlichtung nach den Bestimmungen der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (IRV) vom
+24. Juni 2005 3.
+
+H. Schlussbestimmungen
+Artikel 40
+
+Beitritt
+
+Der Beitritt zu dieser Vereinbarung wird dem Konkordatsrat des Zentralschweizer
+Fachhochschul-Konkordats vom 2. Juli 1999 (FHZ-Konkordat) 4 gegenüber erklärt.
+
+Artikel 41
+
+Kündigung
+
+1
+
+Diese Vereinbarung kann jeweils auf Ende eines Kalenderjahres unter Einhaltung einer
+Kündigungsfrist von drei Jahren schriftlich gekündigt werden.
+2
+
+Die verbleibenden Kantone entscheiden über allfällige Anpassungen oder die Aufhebung der Vereinbarung, falls dies von einem der verbleibenden Vereinbarungskantone
+verlangt wird.
+3
+
+Im Falle einer Kündigung einigen sich die Regierungen der Trägerkantone über die
+Modalitäten des Austritts beziehungsweise der Aufhebung der Vereinbarung. Dabei ist
+den bestehenden Verpflichtungen und den Anteilen der von den Kantonen eingebrachten
+Güter Rechnung zu tragen.
+2
+3
+4
+
+SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 15
+SRL Nr. 520 (G 2000 369). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 520
 
-Art. 22 Übergangsbestimmung
-Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind,
-gelten die bisherigen Erlasse der Teilschulen der FHZ als Vollzugsbestimmungen, sofern sie diesem Konkordat nicht widersprechen.
+Artikel 42
 
-9
+13
+Inkrafttreten der Vereinbarung
+
+1
+
+Der Konkordatsrat des FHZ-Konkordats vom 2. Juli 1999 legt das Datum des Inkrafttretens dieser Vereinbarung fest. Bedingung für das Inkrafttreten ist der Beitritt aller
+Zentralschweizer Kantone. 5
+2
+
+Das Inkrafttreten ist dem Bund zur Kenntnis zu geben.
+
+3
+
+Mit Inkrafttreten dieser Vereinbarung wird das FHZ-Konkordat vom 2. Juli 1999 6 aufgehoben. 7
+
+Artikel 43
+
+Übergangsbestimmungen
+
+1
+
+Mit dem Inkrafttreten dieser Vereinbarung übernimmt die Fachhochschule vom Kanton Luzern die Hochschule Technik und Architektur, die Hochschule für Wirtschaft
+sowie die Hochschule für Gestaltung und Kunst.
+2
+
+Die Übernahme der Hochschulen gemäss Artikel 3 des FHZ-Konkordats vom 2. Juli
+1999 durch die Fachhochschule wird zwischen den bisherigen Trägern und dem Konkordatsrat des FHZ-Konkordats vom 2. Juli 1999 durch Vertrag geregelt. Die Verträge
+regeln insbesondere die Übernahme von Rechten und Pflichten der bisherigen Träger
+sowie die Übernahme von Aktiven und Passiven. Die Verträge bedürfen für ihre Gültigkeit der einstimmigen Zustimmung des Konkordatsrats.
+3
+
+Mit dem Inkrafttreten dieser Vereinbarung übernimmt die Fachhochschule die Rechtsnachfolge des Zentralschweizer Fachhochschul-Konkordats vom 2. Juli 1999. Sie übernimmt damit alle aus diesem Konkordat entstandenen vertraglichen Rechte und Pflichten sowie dessen Aktiven und Passiven.
+4
+
+Insoweit und solange neues Vollzugsrecht zu dieser Vereinbarung nicht erlassen ist,
+gelten die bisherigen Ausführungserlasse des FHZ-Konkordats vom 2. Juli 1999, soweit
+sie dieser Vereinbarung nicht widersprechen.
+
+5
+Nachdem am 30. August 2012 mit dem Kanton Zug der letzte Kanton der Vereinbarung beigetreten
+war, beschloss der Konkordatsrat des FHZ-Konkordates am 19. September 2012 das Inkrafttreten der
+neuen Vereinbarung auf den 1. Januar 2013.
+6
+G 2000 369 (SRL Nr. 520)
+7
+Die Vereinbarung tritt am 1. Januar 2013 in Kraft.
