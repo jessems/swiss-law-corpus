@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.112"
 title: "Verordnung über die Gesundheitsvorsorge in Schulen und Heimen für Kinder und Jugendliche"
 lang: "de"
-version: "1994-03-08"
-source: "https://www.lexfind.ch/tolv/7009/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/7010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1943"
 format: "pdf"
 ---
@@ -50,12 +50,12 @@ Spätestens in der ersten Primarklasse findet eine Augenkontrolle durch
 Spezialisten statt.
 
 1)
-2)
 
 bGS 411.0
 bGS 811.11
-
-477
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 477
+2)
 
 1
 
@@ -115,11 +115,11 @@ die Eltern das Recht auf freie Arztwahl.
 
 Ausserrhodische Gesetzessammlung
 
+811.112
+
 II. Zahnärztlicher Dienst an öffentlichen Schulen und
 Kindergärten
 Art. 7
-
-811.112
 
 (2.)
 
@@ -138,8 +138,9 @@ Die Gemeinden orientieren das Departement Gesundheit über die Organisation des 
 
 III. Ärztlicher und zahnärztlicher Dienst an Privatschulen und
 Heimen für Kinder und Jugendliche
-(3.)
 Art. 8
+
+(3.)
 
 Organisation
 
@@ -165,8 +166,19 @@ Tarif
 
 1
 
-Der Regierungsrat erlässt einen Tarif für den schulärztlichen und -zahnärztlichen Dienst.
+Der Regierungsrat erlässt einen Tarif für den schulärztlichen und -zahnärztlichen Dienst.1)
+
+1)
+
+Gemäss Beschluss vom 14. Mai 2013 (Abl. 2013; S. 572) legt der Regierungsrat die
+Tarife, gültig ab 1. Januar 2013, für die Eintrittsuntersuchungen auf pauschal Fr. 50.pro Kind und bei Austrittsuntersuchungen auf pauschal Fr. 30.- pro Kind fest.
+
+3
+
+811.112
 Art. 10
+
+Ausserrhodische Gesetzessammlung
 
 Kostenträger
 
@@ -174,12 +186,6 @@ Kostenträger
 
 Der Kanton trägt die Kosten der Impfungen und der allgemeinen schulärztlichen Untersuchungen (Art. 2 Abs. 1) sowie 50 Prozent der Kosten der
 Zahnprophylaxe (Art. 7 Abs. 2).
-3
-
-811.112
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Die restlichen Kosten sowie die Kosten des Zahnuntersuches und der Augenkontrolle gehen zulasten der Schulträger.
