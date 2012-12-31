@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "431.13"
 title: "Verordnung über die Erziehungsberatung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/116014/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/116017/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21206"
 format: "pdf"
 ---
@@ -78,7 +78,8 @@ einer Vertreterin oder einem Vertreter der Ärzteschaft,
 
 e
 
-einer Vertreterin oder einem Vertreter aus dem Bereich Vormundschaft oder Kindesschutz.
+einer Vertreterin oder einem Vertreter aus dem Bereich Kindes- und Erwachsenenschutz
+[Fassung vom 24. 10. 2012] .
 
 2 An den Sitzungen nimmt die Vorsteherin oder der Vorsteher der Abteilung Erziehungsberatung des
 
@@ -121,8 +122,9 @@ Leiterinnen und Leiter der Erziehungsberatungsstellen sowie zu Raum- und Infrast
 d
 
 unterstützen die Zusammenarbeit zwischen den Erziehungsberatungsstellen und dem KJPD, den
-regionalen Schulinspektoraten, der Ärzteschaft, den Schulen, den Vormundschaftsbehörden und
-den Institutionen der psychosozialen Versorgung und
+regionalen Schulinspektoraten, der Ärzteschaft, den Schulen, den Kindes- und
+Erwachsenenschutzbehörden [Fassung vom 24. 10. 2012] und den Institutionen der
+psychosozialen Versorgung und
 
 e
 
@@ -146,9 +148,9 @@ Art. 10
 Aufhebung eines Erlasses
 Die Verordnung vom 5. April 2005 über die Erziehungsberatung (EBV) wird aufgehoben (BSG 431.13).
 Art. 11
+
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
-
 Bern, 24. März 2010
 Im Namen des Regierungsrates
 Der Präsident: Käser
@@ -156,3 +158,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 24.3.2010 V
 BAG 10–30, in Kraft am 1. 1. 2011
+Änderungen
+24.10.2012 V
+über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
