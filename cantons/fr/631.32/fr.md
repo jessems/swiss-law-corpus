@@ -3,18 +3,17 @@ jurisdiction: "FR"
 number: "631.32"
 title: "Verordnung über die Quellensteuer"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/27581/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27587/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5921"
 format: "pdf"
 ---
 
 631.32
 Ordonnance
-du 6 décembre 2011
+du 27 novembre 2012
 
 relative à la perception de l’impôt à la source
-
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 38a, 71 à 89, 170 à 173 et 208 de la loi du 6 juin 2000 sur les
 impôts cantonaux directs (LICD) ;
@@ -29,8 +28,11 @@ SECTION 1
 Personnes physiques domiciliées ou en séjour dans le canton au regard
 du droit fiscal
 Art. 1
+
 Barèmes pour les travailleurs
+
 1 La retenue d’impôt est effectuée au moyen d’un barème pour :
+
 a) les personnes seules ainsi que pour les veufs, veuves, les personnes
 séparées de corps ou de fait, les personnes divorcées ou célibataires,
 vivant avec des enfants ou des personnes à charge et assurant pour
@@ -56,12 +58,10 @@ le revenu mensuel brut n’excède pas 1000 francs.
 4 Est déterminante, pour la retenue de l’impôt, la situation au moment du
 paiement, du virement, de l’inscription au crédit ou de l’imputation de la
 prestation imposable.
+
 Art. 2
-
 Revenus acquis en compensation
-
 1 Sont imposés à la source, selon l’article 72 al. 2 let. b LICD, tous les
-
 revenus acquis en remplacement des revenus du travail ainsi que ceux qui
 proviennent de l’assurance-maladie, de l’assurance-accidents, de
 l’assurance-invalidité et de l’assurance-chômage. En font notamment partie
@@ -81,14 +81,14 @@ Art. 3
 
 Déduction des cotisations versées pour un 3e pilier a
 
-1
-
 Les cotisations versées au titre du 3e pilier a ne sont pas prises en
 considération dans le calcul des barèmes.
 2 Pour en obtenir la déduction, le travailleur étranger qui paie de telles
 cotisations doit, au plus tard jusqu’au 30 juin de l’année suivante, fournir
 les attestations y relatives au Service cantonal des contributions qui établira
 ensuite un décompte rectificatif.
+1
+
 Art. 4
 
 Déduction de la pension alimentaire et des frais de garde
@@ -104,13 +104,14 @@ Perception de l'impôt à la source – O
 
 631.32
 
-2
-
 La requête doit être adressée par écrit au Service cantonal des
 contributions, jusqu’au 30 juin de l’année suivante, et doit être
 accompagnée d’un certificat établi par l’autorité judiciaire compétente,
 attestant l’obligation d’entretien incombant au travailleur étranger. Les frais
 de garde des enfants doivent être établis avec pièces justificatives à l’appui.
+
+2
+
 Art. 5
 
 Déduction des frais liés au handicap
@@ -122,14 +123,26 @@ l’entretien de laquelle il subvient doivent être formellement revendiqués.
 contributions, jusqu’au 30 juin de l’année suivante, et doit être
 accompagnée de tous les justificatifs nécessaires.
 Art. 6
+Rachat d’années d’assurance (2e pilier, caisse de pension)
+1 Seules les sommes affectées au rachat d’années d’assurance sont
+déductibles dans la mesure où aucune prestation sous forme de capital n’est
+versée pendant les trois ans qui suivent.
+2 La requête doit être adressée par écrit au Service cantonal des
+contributions, jusqu’au 30 juin de l’année suivante, et doit être
+accompagnée d’une attestation de l’établissement de prévoyance
+mentionnant le montant maximal du rachat autorisé.
+Art. 7
+
 Restitution de l’impôt ecclésiastique
+
 1 Le travailleur étranger qui ne fait partie ni de l’Eglise catholique romaine
+
 ni de l’Eglise évangélique réformée ni de la Communauté israélite du
 canton de Fribourg peut demander au Service cantonal des contributions le
 remboursement de l’impôt ecclésiastique retenu à la source.
 2 La demande doit être formulée par écrit et envoyée jusqu’au 30 juin de
 l’année suivante. Le remboursement éventuel a lieu après cette échéance.
-Art. 7
+Art. 8
 Taxation ordinaire ultérieure
 1 Conformément à l’article 78 al. 2 LICD, si les revenus bruts imposables à
 la source d’un contribuable ou de son conjoint dépassent, au cours de
@@ -141,7 +154,13 @@ limite précitée n’est plus atteinte temporairement ou durablement.
 2 Dans les cas donnant lieu à une taxation ordinaire ultérieure, il est
 possible de renoncer au prélèvement de l’impôt à la source si l’employeur
 fournit des garanties suffisantes.
-Art. 8
+3
+
+Perception de l'impôt à la source – O
+
+Art. 9
+
+631.32
 
 Passage de l’imposition à la source à la taxation ordinaire
 
@@ -152,12 +171,6 @@ b) dès le début du mois suivant son mariage avec une personne de
 nationalité suisse ou titulaire d’un permis d’établissement.
 2 Le travailleur de nationalité étrangère qui n’est pas titulaire d’un permis
 d’établissement est soumis à l’impôt à la source dès le début du mois
-3
-
-Perception de l'impôt à la source – O
-
-631.32
-
 suivant sa séparation de fait ou de corps ou son divorce d’un conjoint de
 nationalité suisse ou titulaire d’un permis d’établissement.
 3 Si, au cours de la même période fiscale, un revenu est d’abord imposé à la
@@ -165,7 +178,7 @@ source puis imposé selon la procédure ordinaire, ou vice-versa, le passage
 d’une imposition à l’autre a, en ce qui concerne ce revenu, les mêmes effets
 qu’un transfert à l’étranger du domicile du contribuable ou qu’une élection
 de domicile en Suisse.
-Art. 9
+Art. 10
 
 Taxation ordinaire en cas de rémunération de l’étranger
 
@@ -178,14 +191,15 @@ une déclaration d’impôt.
 SECTION 2
 Personnes physiques et morales sans domicile ni séjour en Suisse au
 regard du droit fiscal
+Art. 11
 
-Art. 10
 Travailleurs
+
 Les travailleurs mentionnés à l’article 80 LICD sont imposés selon les
 mêmes barèmes que les travailleurs domiciliés ou en séjour dans le canton
-(art. 71 LICD). Les articles 3 à 6 de la présente ordonnance leur sont
+(art. 71 LICD). Les articles 3 à 7 de la présente ordonnance leur sont
 également applicables.
-Art. 11
+Art. 12
 
 Artistes, sportifs et conférenciers
 
@@ -194,7 +208,15 @@ Artistes, sportifs et conférenciers
 bruts, déduction faite des frais d’acquisition du revenu directement liés à la
 manifestation (al. 3), divisés par le nombre de jours de représentation et de
 répétition.
+
+4
+
+Perception de l'impôt à la source – O
+
+631.32
+
 2 Pour les groupes, on calcule la recette journalière moyenne par personne
+
 pour fixer le taux de l’impôt si la part de chaque membre n’est pas connue
 ou est difficile à déterminer.
 3 Pour la déduction des frais d’acquisition du revenu, un montant forfaitaire
@@ -202,14 +224,7 @@ de 20 % des revenus bruts est admis. La justification de frais plus élevés
 demeure réservée.
 4 Les prestations en nature sont généralement évaluées selon les normes en
 vigueur pour l’assurance fédérale vieillesse et survivants.
-
-4
-
-Perception de l'impôt à la source – O
-
-Art. 12
-
-631.32
+Art. 13
 
 Bénéficiaires de rentes domiciliés à l’étranger
 
@@ -221,13 +236,9 @@ imposition.
 appartient à l’autre Etat, le débiteur de la prestation imposable se fera
 confirmer par écrit que le domicile du bénéficiaire est à l’étranger et le
 vérifiera périodiquement.
-Art. 13
-
+Art. 14
 Bénéficiaires de prestations en capital domiciliés à l’étranger
-
-1
-
-Nonobstant les règles des conventions de double imposition, les
+1 Nonobstant les règles des conventions de double imposition, les
 prestations en capital visées à l’article 84 al. 1 let. a et b LICD sont toujours
 soumises à l’impôt à la source, conformément à l’article 84 al. 3 et 3bis
 LICD.
@@ -239,40 +250,54 @@ et
 b) joint à sa demande une attestation de l’autorité fiscale compétente de
 l’autre Etat contractant, certifiant qu’elle a connaissance du versement
 de ce capital.
-Art. 14
+Art. 15
 Travailleurs dans une entreprise de transports internationaux
 Les travailleurs mentionnés à l’article 85 LICD sont imposés selon les
 mêmes barèmes que les travailleurs domiciliés ou en séjour dans le canton
-(art. 71 LICD). Les articles 3 à 6 de la présente ordonnance leur sont
+(art. 71 LICD). Les articles 3 à 7 de la présente ordonnance leur sont
 également applicables.
-Art. 15
 
-Courtiers en immeubles
-
-Les revenus imposables selon l’article 86 LICD sont les revenus bruts. En
-font également partie les revenus qui ne sont pas versés directement au
-contribuable mais qui reviennent à des tiers.
-SECTION 3
-Dispositions générales
-Art. 16
-Commission de perception
-Pour sa collaboration, le débiteur de la prestation imposable reçoit une
-commission de 3 % des impôts prélevés.
 5
 
 Perception de l'impôt à la source – O
 
-Art. 17
-
 631.32
 
-Obligation d’annoncer des employeurs
+Art. 16
+Courtiers en immeubles
+Les revenus imposables selon l’article 86 LICD sont les revenus bruts. En
+font également partie les revenus qui ne sont pas versés directement au
+contribuable mais qui reviennent à des tiers.
+Art. 17
 
-Les employeurs qui engagent des personnes soumises à l’imposition à la
+Bénéficiaires de participations de collaborateurs
+
+1 Les avantages appréciables en argent sont imposables selon l’article 86a
+
+LICD au moment de l’encaissement de l’indemnité.
+2 Si le contribuable n’était ni domicilié ni en séjour en Suisse au regard du
+droit fiscal pendant tout l’intervalle entre l’acquisition et la naissance du
+droit d’exercice de l’option de collaborateur non négociable, les avantages
+appréciables en argent dérivant de cette option sont imposés
+proportionnellement au rapport entre la totalité de cet intervalle et la
+période passée en Suisse.
+SECTION 3
+Dispositions générales
+Art. 18
+
+Commission de perception
+
+Pour sa collaboration, le débiteur de la prestation imposable reçoit une
+commission de 3 % des impôts prélevés.
+Art. 19
+Obligation d’annoncer des employeurs
+1 Les employeurs qui engagent des personnes soumises à l’imposition à la
 source en vertu de l’article 71 ou 80 LICD ont l’obligation de les annoncer
 à l’autorité fiscale compétente, dans les huit jours suivant le début de leur
 occupation, au moyen de la formule prévue à cet effet.
-Art. 18
+2 Les employeurs qui accordent des participations de collaborateurs à leurs
+employés doivent fournir toutes les données nécessaires à la taxation.
+Art. 20
 Compétence territoriale
 1 Sous réserve de l’alinéa 2, le débiteur de la prestation imposable doit
 prélever l’impôt à la source conformément aux barèmes et aux instructions
@@ -283,11 +308,19 @@ le Service cantonal des contributions remet les montants perçus à l’autorit�
 fiscale du canton auquel appartient le droit d’imposer.
 2 Dans les cas se rapportant à l’alinéa 1, 2e phr., le débiteur de la prestation
 imposable peut, en accord avec le Service cantonal des contributions et
+6
+
+Perception de l'impôt à la source – O
+
+631.32
+
 l’autorité fiscale de l’autre canton concerné, retenir l’impôt à la source en
 appliquant directement les tarifs du canton compétent et verser ensuite la
 retenue directement à ce canton.
-Art. 19
+Art. 21
+
 For de l’imposition communale et ecclésiastique
+
 Le for de l’imposition communale et ecclésiastique se trouve :
 a) dans les communes et paroisses du canton dans lesquelles le travailleur
 étranger qui ne bénéficie pas d’un permis d’établissement (art. 71
@@ -307,13 +340,7 @@ immeuble (art. 86 LICD) ;
 e) dans les communes et paroisses du canton dans lesquelles sont
 domiciliés ou ont leur siège ou leur établissement stable les débiteurs
 des autres prestations imposables à la source (art. 82, 84 et 85 LICD).
-6
-
-Perception de l'impôt à la source – O
-
-Art. 20
-
-631.32
+Art. 22
 
 Echéance de l’impôt
 
@@ -327,16 +354,23 @@ fixés dans l’ordonnance de la Direction des finances relative aux échéances
 spéciales et aux taux des intérêts.
 3 Le prélèvement de l’impôt doit être opéré sans tenir compte d’éventuelles
 objections (art. 171 LICD) ou de saisies de salaire.
-Art. 21
+Art. 23
 Répartition de l’impôt
 1 Le Service cantonal des contributions répartit l’impôt à la source, après
 déduction de l’impôt fédéral direct, à raison de 52,6 % au canton, 40,1 % à
+
+7
+
+Perception de l'impôt à la source – O
+
+631.32
+
 la commune, 4,3 % à la paroisse, le solde de 3 % représentant la
 commission de perception du débiteur des prestations imposables.
 2 Le Service cantonal des contributions établit chaque année, jusqu’au 30
 septembre, le décompte (art. 77 et 89 LICD) des parts revenant à la
 Confédération, au canton, aux communes et aux paroisses.
-Art. 22
+Art. 24
 
 Barèmes
 
@@ -346,67 +380,34 @@ Barèmes
 de 100 %, conformément à l’article 1 al. 2 de la loi du 2 novembre 2011
 fixant le coefficient annuel des impôts cantonaux directs de la période
 fiscale 2012.
-Art. 23
+Art. 25
+
 Partenaires enregistrés
+
 Les partenaires enregistrés sont assimilés aux époux.
 SECTION 4
 Procédure simplifiée selon l’article 38a LICD
-Art. 24
+Art. 26
+
 Droit applicable
+
 Les dispositions de la LICD sur l’imposition à la source et celles de la
 présente ordonnance s’appliquent par analogie à la procédure simplifiée, à
 la condition que l’article 38a LICD et les dispositions de la présente section
 n’y dérogent pas.
-
-7
-
-Perception de l'impôt à la source – O
-
-Art. 25
-
-631.32
-
+Art. 27
 Base d’imposition
-
 L’impôt est prélevé sur la base du salaire brut déclaré par l’employeur à la
 caisse de compensation AVS.
-Art. 26
-
+Art. 28
 Paiement de l’impôt à la source par l’employeur
-
-1
-
-Les dispositions du règlement du 31 octobre 1947 sur l’assurancevieillesse et survivants relatives à la procédure simplifiée s’appliquent par
+1 Les dispositions du règlement du 31 octobre 1947 sur l’assurancevieillesse et survivants relatives à la procédure simplifiée s’appliquent par
 analogie au décompte et au versement de l’impôt à la source à la caisse de
 compensation AVS compétente.
 2 Si, après sommation de la caisse de compensation AVS, l’employeur ne
 verse pas l’impôt, la caisse informe le Service cantonal des contributions.
 Ce dernier procède alors au recouvrement de l’impôt conformément à la
 législation sur les impôts.
-Art. 27
-Versement de l’impôt à la source
-Après déduction de la provision à laquelle elle a droit, la caisse de
-compensation AVS verse les impôts encaissés au Service cantonal des
-contributions.
-Art. 28
-
-Répartition de l’impôt
-
-L’impôt perçu en procédure simplifiée est réparti entre le canton, les
-communes, les paroisses et l’impôt fédéral direct.
-SECTION 5
-Dispositions finales
-Art. 29
-
-Abrogation
-
-L’ordonnance du 14 décembre 2010 relative à la perception de l’impôt à la
-source (RSF 631.32) est abrogée.
-Art. 30
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2012.
 
 8
 
@@ -414,7 +415,38 @@ Perception de l'impôt à la source – O
 
 631.32
 
-BARÈMES
+Art. 29
+Versement de l’impôt à la source
+Après déduction de la provision à laquelle elle a droit, la caisse de
+compensation AVS verse les impôts encaissés au Service cantonal des
+contributions.
+Art. 30
+
+Répartition de l’impôt
+
+L’impôt perçu en procédure simplifiée est réparti entre le canton, les
+communes, les paroisses et l’impôt fédéral direct.
+SECTION 5
+Dispositions finales
+Art. 31
+
+Abrogation
+
+L’ordonnance du 6 décembre 2011 relative à la perception de l’impôt à la
+source (RSF 631.32) est abrogée.
+Art. 32
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2013.
+
+9
+
+Perception de l'impôt à la source – O
+
+631.32
+
+Barèmes
 Le barème A est applicable aux personnes seules (célibataires, veuves,
 séparées, divorcées), avec ou sans enfants à charge.
 Voir annexe.
@@ -446,7 +478,7 @@ Le barème H est applicable aux bénéficiaires de prestations de prévoyance.
 Pour les rentes et pensions, le taux total s’élève à 10 %.
 Le barème I est applicable aux courtiers en immeubles.
 
-9
+10
 
 631.32
 
@@ -459,54 +491,94 @@ personnes seules sans charge d’entretien.
 Le montant total de l’impôt à la source est calculé comme il suit :
 Fr.
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+%
+
 –
 
 sur les premiers
-sur les
-sur les
-sur les
-sur les
-sur les
-sur les
-sur les
-sur les
-sur les
-sur les
 
 25 000
-15 000 suivants
-10 000 suivants
-25 000 suivants
-5 000 suivants
-20 000 suivants
-25 000 suivants
-5 000 suivants
-20 000 suivants
-40 000 suivants
-710 000 suivants
-
-%
 
 4,00
+
+–
+
+sur les
+
+15 000 suivants
+
 4,20
+
+–
+
+sur les
+
+10 000 suivants
+
 6,20
+
+–
+
+sur les
+
+25 000 suivants
+
 6,55
+
+–
+
+sur les
+
+5 000 suivants
+
 6,90
+
+–
+
+sur les
+
+20 000 suivants
+
 8,90
+
+–
+
+sur les
+
+25 000 suivants
+
 9,25
+
+–
+
+sur les
+
+5 000 suivants
+
 10,00
+
+–
+
+sur les
+
+20 000 suivants
+
 12,00
+
+–
+
+sur les
+
+40 000 suivants
+
 12,60
+
+–
+
+sur les
+
+710 000 suivants
+
 14,60
 
 Si la prestation en capital est supérieure à 900 000 francs, le Service
@@ -521,77 +593,117 @@ ou des personnes nécessiteuses et dont ils assurent pour l’essentiel
 l’entretien. Le montant de l’impôt à la source correspond à l’addition de
 l’impôt fédéral direct et des autres impôts.
 
-10
+11
 
 631.32
 
 Perception de l'impôt à la source – O
 
 Le montant de l’impôt fédéral direct se détermine comme il suit :
-–
-–
-–
-–
-–
-–
-–
-
-sur les premiers
-sur les
-sur les
-sur les
-sur les
-sur les
-sur les
-
 Fr.
 
 %
 
+–
+
+sur les premiers
+
 25 000
-25 000 suivants
-25 000 suivants
-25 000 suivants
-25 000 suivants
-25 000 suivants
-750 000 suivants
 
 0,00
+
+–
+
+sur les
+
+25 000 suivants
+
 0,20
+
+–
+
+sur les
+
+25 000 suivants
+
 0,55
+
+–
+
+sur les
+
+25 000 suivants
+
 0,90
+
+–
+
+sur les
+
+25 000 suivants
+
 1,25
+
+–
+
+sur les
+
+25 000 suivants
+
 2,00
+
+–
+
+sur les
+
+750 000 suivants
+
 2,60
 
 Le montant des autres impôts se calcule comme il suit sur les prestations
 en capital totales, mais après déduction de 5000 francs :
 Fr.
 
-–
-–
-–
-–
+%
+
 –
 
 sur les premiers
-sur les
-sur les
-sur les
-sur les
 
 40 000
-40 000 suivants
-50 000 suivants
-60 000 suivants
-710 000 suivants
-
-%
 
 4,00
+
+–
+
+sur les
+
+40 000 suivants
+
 6,00
+
+–
+
+sur les
+
+50 000 suivants
+
 8,00
+
+–
+
+sur les
+
+60 000 suivants
+
 10,00
+
+–
+
+sur les
+
+710 000 suivants
+
 12,00
 
 Si la prestation en capital est supérieure à 900 000 francs, le Service
@@ -602,8 +714,11 @@ l’imposition à la source [OIS]).
 Le barème K est applicable pour les petites rémunérations provenant d’une
 activité lucrative salariée imposée selon la procédure simplifiée.
 Le taux total s’élève à 5 %.
+Le barème P est applicable aux bénéficiaires de participations de
+collaborateurs.
+Le taux total s’élève à 31,5 %.
 
-11
+12
 
 631.32
 
@@ -1212,7 +1327,7 @@ Fr.
 0,00
 0,00
 
-12
+13
 
 631.32
 
@@ -1962,7 +2077,7 @@ Fr.
 0,00
 0,00
 
-13
+14
 
 631.32
 
@@ -2712,7 +2827,7 @@ Fr.
 0,44
 0,48
 
-14
+15
 
 631.32
 
@@ -3456,7 +3571,7 @@ Fr.
 3,19
 3,26
 
-15
+16
 
 631.32
 
@@ -4206,7 +4321,7 @@ Fr.
 6,54
 6,61
 
-16
+17
 
 631.32
 
@@ -4815,7 +4930,7 @@ Fr.
 0,00
 0,00
 
-17
+18
 
 631.32
 
@@ -5565,7 +5680,7 @@ Fr.
 0,00
 0,00
 
-18
+19
 
 631.32
 
@@ -6315,7 +6430,7 @@ Fr.
 0,33
 0,36
 
-19
+20
 
 631.32
 
@@ -7059,7 +7174,7 @@ Fr.
 3,12
 3,16
 
-20
+21
 
 631.32
 
@@ -7809,7 +7924,7 @@ Fr.
 6,66
 6,71
 
-21
+22
 
 631.32
 
@@ -8472,12 +8587,11 @@ Epouse
 0,00
 0,00
 
-22
+23
 
 631.32
 
 Perception de l'impôt à la source – O
-
 Epoux
 Revenu brut
 mensuel
@@ -9289,12 +9403,11 @@ Epouse
 0,00
 0,00
 
-23
+24
 
 631.32
 
 Perception de l'impôt à la source – O
-
 Epoux
 Revenu brut
 mensuel
@@ -10106,12 +10219,11 @@ Epouse
 0,00
 0,00
 
-24
+25
 
 631.32
 
 Perception de l'impôt à la source – O
-
 Epoux
 Revenu brut
 mensuel
@@ -10917,12 +11029,11 @@ Epouse
 3,57
 3,62
 
-25
+26
 
 631.32
 
 Perception de l'impôt à la source – O
-
 Epoux
 Revenu brut
 mensuel
@@ -11614,4 +11725,4 @@ Epouse
 7,03
 7,14
 
-26
+27
