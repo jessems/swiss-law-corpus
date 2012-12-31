@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/47152/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/47157/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -407,8 +407,8 @@ par des motifs importants d'ordre familial pour l'élève.
 2
 
 Le Service de l'enseignement statue sur requête du représentant légal de
-l'enfant, du directeur de l'école ou de l'autorité tutélaire. Il requiert l'avis des
-autorités scolaires concernées.
+l'enfant, du directeur de l'école ou de l'Autorité de protection de l'enfant et de
+l'adulte. Il requiert l'avis des autorités scolaires concernées.54)
 3
 
 Lorsque la demande est fondée sur des motifs importants d'ordre familial
@@ -1196,8 +1196,8 @@ recours au Gouvernement. Le placement en internat requiert toutefois l'accord
 des parents.5)33)
 4
 
-Les dispositions du Code civil suisse relatives à l'autorité parentale, à la
-privation de liberté à des fins d'assistance et à la tutelle demeurent réservées.
+Les dispositions du Code civil suisse relatives à l'autorité parentale, au
+placement à des fins d'assistance et à la tutelle demeurent réservées.54)
 Qualification du
 personnel des
 institutions
@@ -3253,10 +3253,20 @@ syndicat scolaire.
 
 2
 
-Constitution des
-commissions
+Période de
+fonction
 
 …35)
+
+Art. 228a53) 1 Les membres de la commission d'école sont nommés pour la
+durée d'une législature. Ils exercent leurs fonctions dès la constitution de la
+commission d'école, jusqu'à la constitution de la nouvelle commission d'école.
+2
+
+La commission d'école doit être constituée jusqu'au 31 mars de la première
+année de la législature.
+Constitution des
+commissions
 
 Art. 229 1 Sauf dispositions contraires dans la législation communale ou les
 statuts de l'entente intercommunale ou du syndicat scolaire, les commissions
@@ -3298,6 +3308,11 @@ aux travaux des sous-commissions.
 
 Certaines tâches mineures peuvent être déléguées au bureau de la
 commission ou au président de cette dernière.
+
+53
+
+410.111
+
 Visites de l'école
 et des classes
 (art. 118 LS)
@@ -3309,10 +3324,6 @@ par délégation d'un ou de deux de ses membres.
 
 Les membres de la commission peuvent solliciter de la part de l'enseignant
 des explications sur son travail.
-
-53
-
-410.111
 3
 
 Les membres de la commission s'abstiennent d'intervenir dans le
@@ -3361,6 +3372,11 @@ Le collège des enseignants du cercle scolaire ou, le cas échéant, de
 l'établissement ou du bâtiment, désigne ses représentants à la commission
 d'école. Le règlement scolaire local précise la durée du mandat qui est d'une
 année au moins et de cinq ans au plus.50)
+
+54
+
+410.111
+
 b) Occasionnelle
 
 Art. 235 La commission d'école entend tout enseignant personnellement
@@ -3375,10 +3391,6 @@ représentants
 Art. 236 1 Les parents d'élèves ont droit à un représentant à la commission
 d'école lorsque le cercle compte moins de cinq classes, à deux lorsqu'il
 comprend de cinq à dix classes et à trois au-delà.
-
-54
-
-410.111
 2
 
 b) Procédure de
@@ -3426,8 +3438,12 @@ Art. 239 Les personnes qui participent aux séances de la commission d'école
 ou qui, en raison de leur fonction, ont connaissance des procès-verbaux de
 ses délibérations sont tenues au secret de fonction de la même manière que
 les fonctionnaires de l'Etat.
-CHAPITRE III : Collège des enseignants et directeur
 
+55
+
+410.111
+
+CHAPITRE III : Collège des enseignants et directeur
 Participation du
 corps enseignant
 (art. 101, al. 1 et
@@ -3437,15 +3453,11 @@ Art. 240 1 Les enseignants sont associés à la gestion du cercle scolaire; ils
 participent à l'animation et à l'administration de leur établissement.
 2
 
-Le directeur consulte les enseignants sur les objets qui les concernent.
-
-55
-
-410.111
-
 Collège des
 enseignants
 a) Principe
+
+Le directeur consulte les enseignants sur les objets qui les concernent.
 
 Art. 241 1 Les enseignants du cercle scolaire se réunissent en collège des
 enseignants.
@@ -3490,16 +3502,15 @@ LS)
 Art. 244 1 En cas de vacance, le poste de directeur est mis au concours de la
 même manière que les postes d'enseignants.
 
+56
+
+410.111
+
 2
 
 Dans les cercles primaires comptant moins de dix classes, la mise au
 concours peut s'effectuer par affichage à l'intérieur du cercle scolaire; le
 Service de l'enseignement doit préalablement être informé.
-
-56
-
-410.111
-
 b) Consultation
 des enseignants
 
@@ -4417,6 +4428,12 @@ Abrogé(s) par le ch. l de l'ordonnance du 26 juin 2012, en vigueur depuis le 1e
 52)
 Nouvelle teneur selon le ch. l de l'ordonnance du 26 juin 2012, en vigueur depuis le
 1er août 2012
+53)
+Introduit par le ch. l de l'ordonnance du 2 octobre 2012, en vigueur depuis le 1er janvier
+2013
+54)
+Nouvelle teneur selon l'article 28 de l'ordonnance du 11 décembre 2012 concernant la
+protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
 
 73
 
@@ -4774,6 +4791,7 @@ CHAPITRE II : Commission d'école
 Nombre de membres, principe ...................................................................................226
 Membres nommés par le Gouvernement (art. 114, al. 2, LS)....................................227
 Désignation des membres (art. 110, 111, 112 et 114 LS) .........................................228
+Période de fonction...................................................................................................228a
 Constitution des commissions ....................................................................................229
 Délégation de compétences .......................................................................................230
 Visites de l'école et des classes (art. 118 LS) ...........................................................231
@@ -4782,6 +4800,7 @@ Surveillance des enseignants (art. 118 LS) .....................................
 82
 
 410.111
+
 Article
 Conciliation (art. 119 LS) .......................................................................................... 233
 Participation des enseignants (art. 120 LS)
