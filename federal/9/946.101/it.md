@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Ordinanza del 25 ottobre 2006 concernente l'Assicurazione svizzera contro i rischi delle esportazioni (OARE)"
 short: "OARE"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ contro i rischi delle esportazioni
 946.101
 
 (OARE)1
-del 25 ottobre 2006 (Stato 1° gennaio 2012)
+del 25 ottobre 2006 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 11 capoverso 2, 17 capoverso 2, 29 capoverso 5 e 31 capoverso 5
@@ -67,7 +67,7 @@ RS 946.10
 RS 946.31
 4
 Nuovo testo giusta il n. 3 dell’all. all’O del 9 apr. 2008 sull’attestazione dell’origine non
-preferenziale delle merci (RU 2008 1833).
+preferenziale delle merci, in vigore dal 1° mag. 2008 (RU 2008 1833).
 
 1
 
@@ -321,10 +321,10 @@ dell’OCSE e del principio di autonomia finanziaria.
 2 In particolare, la tariffa precisa principi applicabili, tipi di premio, ammontare,
 
 supplementi, sconti, incasso e rimborso dei premi.
-3 Il
+3 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)7
 
-Dipartimento federale dell’economia (DFE) approva la tariffa dei premi
-dell’ASRE dopo aver sentito il parere del Dipartimento federale delle finanze (DFF).
+approva la tariffa dei premi dell’ASRE dopo aver sentito il parere del Dipartimento
+federale delle finanze (DFF).
 
 Sezione 5: Evento assicurato
 Art. 17
@@ -343,6 +343,9 @@ particolare interessi supplementari.
 
 definiti nel limite del possibile nelle condizioni generali di contratto e, a titolo complementare, nel contratto individuale di assicurazione. Sono definiti segnatamente
 gli elementi seguenti:
+
+7
+
 a.
 
 i presupposti del verificarsi di un sinistro;
@@ -350,6 +353,16 @@ i presupposti del verificarsi di un sinistro;
 b.
 
 la procedura di indennizzo;
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+
+5
+
+946.101
+
+Commercio con l'estero
 
 c.
 
@@ -363,12 +376,7 @@ e.
 
 le competenze e gli obblighi relativi all’esercizio dei diritti;
 
-5
-
-946.101
 f.
-
-Commercio con l'estero
 
 i diritti dell’ASRE relativi all’incasso di crediti assicurati in caso di conversione del debito e di ristrutturazione.
 
@@ -377,14 +385,13 @@ Art. 18
 
 Nomina e composizione del consiglio d’amministrazione
 
-1 Il DFE allestisce un profilo dei requisiti in cui sono definite le competenze specia-
+1 Il DEFR allestisce un profilo dei requisiti in cui sono definite le competenze spe-
 
-listiche necessarie per la nomina nel consiglio d’amministrazione.
+cialistiche necessarie per la nomina nel consiglio d’amministrazione.
 2 Nel nominare i membri del consiglio d’amministrazione, il Consiglio federale tiene
-
 conto del profilo dei requisiti e veglia affinché gli interessi della Confederazione
 siano adeguatamente rappresentati.
-3 Gli articoli 15 e 16 dell’ordinanza del 3 giugno 19967 sulle commissioni si applicano per analogia per quanto riguarda le limitazioni relative alla durata della funzione e l’età limite.
+3 Gli articoli 15 e 16 dell’ordinanza del 3 giugno 19968 sulle commissioni si applicano per analogia per quanto riguarda le limitazioni relative alla durata della funzione e l’età limite.
 
 Art. 19
 
@@ -405,6 +412,17 @@ Disposizioni d’esecuzione del regolamento del personale
 
 Il consiglio d’amministrazione può emanare disposizioni d’esecuzione per il regolamento del personale.
 
+8
+
+6
+
+[RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 n. II 1]. Vedi ora l'O del 25 nov.
+1998 sull'organizzazione del Governo e dell'Amministrazione (RS 172.010.1).
+
+Assicurazione svizzera contro i rischi delle esportazioni
+
+946.101
+
 Sezione 7: Finanze
 Art. 21
 
@@ -416,17 +434,6 @@ dell’ASRE. Le pertinenti disposizioni sulle finanze della Confederazione rappr
 2 I singoli principi contabili, i cambiamenti e le conseguenze di tali principi nonché
 
 il riferimento a norme contabili riconosciute e i valori di riferimento per le valutazioni devono essere specificati nell’allegato del conto annuale.
-7
-
-6
-
-[RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 n. II 1]. Vedi ora l'O del 25 nov.
-1998 sull'organizzazione del Governo e dell'Amministrazione (RS 172.010.1).
-
-Assicurazione svizzera contro i rischi delle esportazioni
-
-946.101
-
 3 Vengono costituiti accantonamenti soltanto per gli obblighi in essere fondati su un
 
 evento verificatosi nel passato.
@@ -468,6 +475,13 @@ svizzera.
 liberato dai debiti oltre quanto giustificato in base a una stima realistica della sua
 solvibilità. L’ASRE viene consultata prima di decidere in merito al trattamento
 debitorio.
+
+7
+
+946.101
+
+Commercio con l'estero
+
 3 L’indennizzo è ripartito tra l’ASRE e gli stipulanti in proporzione alle loro quote
 
 dei crediti coinvolti nel trattamento debitorio.
@@ -478,14 +492,8 @@ Art. 25
 
 Modifica di accordi
 
-Il DFE può stipulare autonomamente modifiche di limitata rilevanza ad accordi di
+Il DEFR può stipulare autonomamente modifiche di limitata rilevanza ad accordi di
 conversione dei debiti ai sensi dell’articolo 7 capoverso 1 LARE.
-
-7
-
-946.101
-
-Commercio con l'estero
 
 Sezione 9: Vigilanza
 Art. 26
@@ -502,15 +510,17 @@ Art. 27
 
 Rendiconto
 
-Il consiglio d’amministrazione presenta ogni anno un rapporto al DFE, a destinazione del Consiglio federale, sulla realizzazione degli obiettivi strategici.
+Il consiglio d’amministrazione presenta ogni anno un rapporto al DEFR, a destinazione del Consiglio federale, sulla realizzazione degli obiettivi strategici.
 Art. 28
 
 Assicurazioni di particolare rilevanza
 
-1 Il consiglio d’amministrazione provvede, informando precocemente il DFE, affin-
+1 Il
 
-ché il Consiglio federale possa impartire istruzioni per eventuali assicurazioni di
-particolare rilevanza.
+consiglio d’amministrazione provvede, informando precocemente il DEFR,
+affinché il Consiglio federale possa impartire istruzioni per eventuali assicurazioni
+di particolare rilevanza.
+
 2 Sono di particolare rilevanza le esportazioni con importanti implicazioni economi-
 
 che, sociali, ecologiche o per la politica dello sviluppo o altre implicazioni di politica estera.
@@ -522,58 +532,53 @@ Abrogazione del diritto previgente
 
 Le seguenti ordinanze sono abrogate:
 
-8
 9
 10
-11
-12
 
 8
 
 1.
 
-ordinanza del 15 giugno 19988 sulla garanzia dei rischi delle esportazioni;
+ordinanza del 15 giugno 19989 sulla garanzia dei rischi delle esportazioni;
 
 2.
 
-ordinanza del DFE del 18 novembre 20029 sulla quota minima di valore
+ordinanza del DFE del 18 novembre 200210 sulla quota minima di valore
 aggiunto svizzero per le garanzie dei rischi delle esportazioni;
+
+[RU 1998 1624, 2000 187 art. 21 n. 10]
+[RU 2002 4347]
+
+Assicurazione svizzera contro i rischi delle esportazioni
+
+946.101
 
 3.
 
-ordinanza del DFE del 1° dicembre 199810 sulla designazione di valute per
+ordinanza del DFE del 1° dicembre 199811 sulla designazione di valute per
 una garanzia supplementare di operazioni in valuta estera;
 
 4.
 
-ordinanza del DFE del 19 agosto 200211 concernente la classificazione dei
+ordinanza del DFE del 19 agosto 200212 concernente la classificazione dei
 Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia
 dei rischi delle esportazioni;
 
 5.
 
-ordinanza del DFE dell’8 marzo 199912 concernente la riscossione di tasse
+ordinanza del DFE dell’8 marzo 199913 concernente la riscossione di tasse
 per garanzie dei rischi delle esportazioni da parte delle organizzazioni economiche;
-
-[RU 1998 1624, 2000 187 art. 21 n. 10]
-[RU 2002 4347]
-[RU 1999 617]
-[RU 2002 2782, 2004 1269]
-[RU 1999 1542]
-
-Assicurazione svizzera contro i rischi delle esportazioni
 
 6.
 
+ordinanza del DFE dell’8 marzo 199914 concernente la riscossione di una
+tassa minima per le garanzie dei rischi delle esportazioni.
+
 Art. 30
 
-946.101
-
-ordinanza del DFE dell’8 marzo 199913 concernente la riscossione di una
-tassa minima per le garanzie dei rischi delle esportazioni.
 Modifica del diritto previgente
 
-...14
+...15
 Art. 31
 
 Disposizioni transitorie
@@ -587,7 +592,7 @@ all’ASRE. L’ASRE può accordare aumenti del valore della commessa e altre mo
 il regime del diritto previgente e la cui validità non è ancora scaduta al momento
 dell’entrata in vigore della LARE, contratti di assicurazione di portata corrispondente alle assicurazioni date, sempre che le circostanze non abbiano subito cambiamenti
 importanti. L’ASRE tratta tali contratti secondo la legge federale del 26 settembre
-195815 concernente la garanzia dei rischi delle esportazioni, a meno che lo stipulante
+195816 concernente la garanzia dei rischi delle esportazioni, a meno che lo stipulante
 chieda che sia concluso un contratto conformemente al nuovo diritto.
 Art. 32
 
@@ -604,11 +609,16 @@ Art. 33
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
-
+11
+12
 13
 14
 15
+16
 
+[RU 1999 617]
+[RU 2002 2782, 2004 1269]
+[RU 1999 1542]
 [RU 1999 1543]
 Le mod. possono essere consultate alla RU 2006 4403 e 4703.
 [RU 1959 385, 1973 1024, 1978 1985, 1981 56, 1992 288 all. n. 63, 1996 2444.
