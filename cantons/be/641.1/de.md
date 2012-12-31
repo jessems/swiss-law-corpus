@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/110499/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/110510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -435,7 +435,7 @@ Die Präsidentin: Zbinden
 Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 746 vom 9. März 1994:
 Inkraftsetzung auf den 1. Juni 1994.
-Anhang I [ [Fassung vom 4. 6. 2008]]
+Anhang I [Fassung vom 12. 6. 2012]
 (Artikel 18, Absatz 1)
 BSG Nummer
 
@@ -551,20 +551,10 @@ bernisch-solothurnischen und bernischfreiburgischen Kirchgemeinden)
 
 423.11
 
-Kulturförderungsgesetz vom 11. 2. 75
-Art. 2 (Unterstützung der Kulturförderung)
-Art. 6 (Beiträge an kulturtätige Einzelpersonen)
-Art. 7 (Unterstützung von besonderen kulturellen
-Bestrebungen und Kulturförderungsprojekten)
-
-423.411
-
-Dekret vom 6. 11. 79 über die kulturellen
-Kommissionen
-Art. 8 (Zuerkennung von Auszeichnungen zur
-Förderung des kulturellen Lebens)
-Art. 9 (Zuerkennung von Auszeichnungen für allg.
-kulturelle Leistungen)
+Kantonales Kulturförderungsgesetz vom 12. 6. 12
+(KKFG)
+Art. 12 (Grundsätze)
+Art. 28 (Auszeichnungen)
 
 426.41
 
@@ -585,11 +575,11 @@ Art. 6 (Ausserordentliche Beiträge für Gemeinden
 mit geringer Steuerkraft)
 Art. 7 (Beiträge an Neu- und Umbauten für höhere
 Mittelschulen)
-
 Art. 8 (Beiträge für übrige Mittelschulen, die der
 ERZ unterstellt sind)
 Art. 9 (Beiträge an Anlagen für
 Weiterbildungsklassen)
+
 430.121
 
 Dekret vom 14. 9. 88 über den Staatlichen
@@ -657,17 +647,17 @@ Erstellungskosten von Kindergärten)
 Gesetz vom 2. 12. 51 über die Primarschule
 Art. 5 (Finanzielle Leistungen bei der Erfüllung die
 Schule betreffende Aufgaben)
-
 Art. 12 (Beiträge an die Bau- und
 Erstellungskosten von Schulbauten sowie an die
 Lehrerwohnungen)
-Art. 15 (Beiträge an die Kosten für Lehrmitte)
+Art. 15 (Beiträge an die Kosten für Lehrmittel)
 Art. 15a (Beiträge an die Kosten für die
 Beschaffung allg. Lehrmittel)
 Art. 15b (Beiträge an Unterrichtshilfen)
 Art. 16 (Beiträge an Jugendbibliotheken)
 Art. 28a (Beiträge für Anlage und Betrieb von
 Weiterbildungsklassen)
+
 Art. 28b (Beiträge an die Kosten für
 Schulversuche)
 Art. 49 (Beiträge an die Fortbildung der Lehrer)
@@ -720,7 +710,6 @@ Art. 22 (Beitrag an die Kosten von Lehrmitteln und
 Schulmaterialien)
 Art. 46 (Beitrag an die Bau- und Erstellungskosten
 von Mittelschulanlagen)
-
 Art. 59 (Beteiligung an den Kosten für die
 Fortbildung der Lehrer)
 Art. 70a (Beiträge an zusätzlich anfallende Kosten
@@ -732,6 +721,7 @@ Art. 87a (Andere Beiträge, falls Existenz eines
 bestehenden privaten Gymnasiums infolge der
 Unentgeltlichkeit des Unterrichts an öffentlichen
 Gymnasien bedroht)
+
 433.633
 
 Dekret vom 18. 2. 91 über die Beiträge des
@@ -788,10 +778,10 @@ Art. 37–40 (Investitions- und Betriebsbeiträge)
 
 Gesetz vom 7. 2. 54 über die Universität
 Art. 2 ff.
-
 Art. 2 (Unterstützungsbeiträge)
 Art. 13 (Beiträge an soziale und kulturelle
 Einrichtungen)
+
 437.11
 
 Gesetz vom 11. 2. 85 über die Förderung von
@@ -800,9 +790,9 @@ Art. 3 ff.
 Art. 3 (Beiträge für Leiter des freiwilligen
 Schulsports)
 Art. 5a (Beiträge an den Berner Jugendsport)
+
 Art. 8 (Beiträge an die Investitions- und
 Betriebskosten)
-
 438.31
 
 Gesetz vom 18. November 2004 über die
@@ -1010,12 +1000,12 @@ Arbeitsbeschaffungsreserven bilden)
 
 Gesetz vom 7. 11. 89 über die steuerbegünstigten
 Arbeitsbeschaffungsreserven
-
 Art. 1 (Beiträge in Form von
 Steuervergünstigungen an Unternehmen, die
 Reserven nach dem BG über die Bildung
 steuerbegünstigter Arbeitsbeschaffungsreserven
 vom 20. 12. 85 bilden)
+
 836.31
 
 Gesetz vom 30. 8. 89 über die Arbeitsvermittlung,
@@ -1025,6 +1015,7 @@ Art. 4 (Beiträge an regionale
 Arbeitsvermittlungsstellen)
 Art. 8 (Beiträge an Gemeindearbeitsämter und
 gemeinnützige, private Arbeitsvermittlungsstellen)
+
 Art. 14 ff. (Beiträge zur Bekämpfung der
 Arbeitslosigkeit)
 Art. 16 ff. (Arbeitslosenhilfe)
@@ -1083,9 +1074,9 @@ Massnahmen)
 854.13
 
 Dekret vom 10. 11. 80 (Dekret II)
-
 Art. 1/4 (Beiträge an die Kosten zur Verbesserung
 der Wohnverhältnisse)
+
 854.14
 
 Dekret vom 11. 11. 80 (Dekret III)
@@ -1169,7 +1160,6 @@ die Wehrdienste)
 
 Gesetz vom 12. 12. 71 über die Förderung der
 Wirtschaft
-
 Art. 1 ff. (Vergünstigungen im Zusammenhang mit
 Grundstückgeschäften, Beiträge und Darlehen für
 Strukturverbesserungen und Innovationen, zur
@@ -1177,6 +1167,7 @@ Erleichterung von Geschäftsübernahmen,
 Firmengründungen und
 Unternehmensansiedlungen usw., Garantien für
 Bürgschaftsverluste)
+
 901.21
 
 Dekret vom 15. 9. 71 über die Organisation der
@@ -1188,9 +1179,9 @@ Wirtschaftsförderungsgesetz)
 
 EG vom 6. 5. 75 zum BG über Investitionshilfe für
 Berggebiete
+
 Art. 1–7 (Beiträge an die Verbesserung der
 Existenzbedingungen für Berggebiete)
-
 910.1
 
 EG vom 25. 9. 60 zum Landwirtschaftsgesetz
@@ -1239,8 +1230,8 @@ Hochbauten)
 Art. 10a (Beiträge an einzelbetriebliche
 Massnahmen)
 Art. 11 (Beiträge an Wasserversorgungen)
-
 Art. 12 (Beiträge an Wiederaufbaukosten)
+
 914.1
 
 EG vom 8. 12. 63 zum BG vom 23. 3. 62 über
@@ -1317,9 +1308,9 @@ kantonalen Familienzulagen)
 
 Dekret vom 4. 11. 87 betreffend Neufestsetzung
 der Familienzulagen in der Landwirtschaft
-
 Art. 1 (Beiträge an die Finanzierung der
 kantonalen Familienzulagen)
+
 921.11
 
 Gesetz vom 1. 7. 73 über das Forstwesen
@@ -1330,8 +1321,8 @@ Art. 55 (Beiträge an die Weiterbildung des
 Forstpersonals und die interkantonale
 Försterschule)
 Art. 56 (Beiträge an Fachorganisationen)
-Art. 57 (Beiträge an Forstverbesserungen)
 
+Art. 57 (Beiträge an Forstverbesserungen)
 921.61
 
 Dekret vom 8. 2. 73 über die Kostenteilung
@@ -1382,7 +1373,6 @@ Angebotes)
 
 Gesetz vom 12. 2. 90 über die Förderung des
 Tourismus
-
 Art. 3 ff. (Beiträge an
 
 –
@@ -1414,6 +1404,7 @@ Anhang II
 16.9.1992 G
 BAG 94–27, in Kraft am 1. 6. 1994
 Änderungen
+
 24.3.1994 G
 über den Finanzhaushalt, BAG 94–89 (II.), in Kraft am 1. 1. 1995
 11.6.2002 G
@@ -1435,3 +1426,5 @@ zum Bundesgesetz über Ergänzungsleistungen der Alters-, Hinterlassenen- und In
 BAG 09–62 (Art. 16), in Kraft am 1. 1. 2010
 8.6.2011 G
 Musikschulgesetz, BAG 11–115 (Art. 21), in Kraft am 1. 1. 2012
+12.6.2012 G
+Kantonales Kulturförderungsgesetz, BAG 12–91 (Art. 43), in Kraft am 1. 1. 2013
