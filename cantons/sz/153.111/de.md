@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "153.111"
 title: "Vollzugsverordnung zum Gesetz über den Finanzhaushalt der Bezirke und Gemeinden"
 lang: "de"
-version: "2011-12-01"
-source: "https://www.lexfind.ch/tolv/82369/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/82371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16707"
 format: "pdf-layout"
 ---
@@ -42,25 +42,11 @@ beschliesst:
 
 <sup>1</sup> Das Finanzvermögen wird wie folgt bewertet:
 
-- a) Flüssige Mittel und Guthaben:
-
-Nominalwert.
-
-- b) Festverzinsliche Wertpapiere, Schuldbuchforderungen, Darlehen und Hypotheken:
-
-Nominalwert.
-
-- c) Aktien und Anteilscheine:
-
-Jahresschlusskurs der Börse; Titel ohne Handel zum Ertragswert, kapitalisiert mit einem Zinsfuss von 5 Prozent.
-
-- d) Liegenschaften:
-
-Anschaffungswert.
-
-- e) Vorräte:
-
-Einstandspreis.
+- a) Flüssige Mittel und Guthaben: Nominalwert.
+- b) Festverzinsliche Wertpapiere, Schuldbuchforderungen, Darlehen und Hypotheken: Nominalwert.
+- c) Aktien und Anteilscheine: Jahresschlusskurs der Börse; Titel ohne Handel zum Ertragswert, kapitalisiert mit einem Zinsfuss von 5 Prozent.
+- d) Liegenschaften: Anschaffungswert.
+- e) Vorräte: Einstandspreis.
 
 <sup>2</sup> Finanzvermögen ist abzuschreiben, wenn Wertverminderungen oder Verluste eingetreten sind.
 
@@ -76,11 +62,11 @@ Einstandspreis.
 
 Die Passiven werden zum Nominalwert bewertet.
 
-###### § 5 3. Spezialfinanzierungen
+###### § 5[^3] 3. Spezialfinanzierungen
 
 <sup>1</sup> Als Spezialfinanzierungen sind zu führen:
 
-- a) Schadenwehr,
+- a) Feuerschutzwesen,
 - b) Abwasserbeseitigung,
 - c) Abfallbeseitigung,
 - d) Schutzraumabgeltung,
@@ -117,7 +103,7 @@ Voranschlag und Rechnung sind nach folgenden Aufgaben zu gliedern: 0 Allgemeine 
 
 40 Steuern, 41 Regalien und Konzessionen, 42 Vermögenserträgen, 43 Entgelten, 44 Anteilen und Beiträgen ohne Zweckbindung, 45 Rückerstattungen von Gemeinwesen, 46 Beiträgen für eigene Rechnung, 47 Durchlaufenden Beiträgen, 48 Entnahmen aus Spezialfinanzierungen, 49 Internen Verrechnungen.
 
-###### § 9[^3] 3. Interne Zinsen
+###### § 9[^4] 3. Interne Zinsen
 
 Verpflichtungen und Vorschüsse der Spezialfinanzierungen sowie Guthaben von Sonderrechnungen sind intern mit 2.5% zu verzinsen.
 
@@ -132,7 +118,7 @@ Die jährlichen Abschreibungen auf dem Restbuchwert des Verwaltungsvermögens be
 | 1997/98: | 5 Prozent |
 | 1999/00: | 6 Prozent |
 | 2001/02: | 7 Prozent |
-| 2003: ab | 8 Prozent |
+| ab 2003: | 8 Prozent |
 | b) für Mobilien und Maschinen: 20 Prozent |  |
 | c) für Investitionsbeiträge: | 25 Prozent |
 
@@ -159,9 +145,7 @@ Die jährlichen Abschreibungen auf dem Restbuchwert des Verwaltungsvermögens be
 Beim Abschluss der Rechnung sind folgende Saldi auszuweisen:
 
 - a) Laufende Rechnung: Ertrags- oder Aufwandüberschuss.
-- b) Investitionsrechnung:
-
-Nettoinvestitionen, Finanzierungsfehlbetrag oder -überschuss, Kapitalveränderung.
+- b) Investitionsrechnung: Nettoinvestitionen, Finanzierungsfehlbetrag oder -überschuss, Kapitalveränderung.
 
 # III. Verpflichtungskredite
 
@@ -267,9 +251,10 @@ Der Bezirks- oder Gemeinderat trifft alle organisatorischen Massnahmen, um:
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 1996 in Kraft.[^4]
+<sup>2</sup> Sie tritt am 1. Januar 1996 in Kraft.[^5]
 
-[^1]: GS 19-84 mit Änderung vom 22. November 2011 (GS 23-17).
+[^1]: GS 19-84 mit Änderung vom 22. November 2011 (GS 23-17) und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69c).
 [^2]: SRSZ 153.100.
-[^3]: Fassung vom 22. November 2011.
-[^4]: Abl 1995 1843. Änderung vom 22. November 2011 ist am 1. Dezember 2011(Abl 2011 2434) in Kraft getreten
+[^3]: Abs. 1 Bst. a in der Fassung vom 26. März 2013.
+[^4]: Fassung vom 22. November 2011.
+[^5]: Abl 1995 1843. Änderung vom 22. November 2011 ist am 1. Dezember 2011 (Abl 2011 2434) und vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812) in Kraft getreten.
