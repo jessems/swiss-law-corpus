@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/423"
 title: "Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr)"
 short: "OMPr"
 lang: "it"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20090801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20090801-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla maturità professionale federale
 412.103.1
 
 (Ordinanza sulla maturità professionale, OMPr)
-del 24 giugno 2009 (Stato 1° agosto 2009)
+del 24 giugno 2009 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 capoverso 5 della legge del 13 dicembre 20021 sulla formazione
@@ -84,9 +84,10 @@ RS 412.10
 
 1
 
+412.103.1
+
 Istruzione professionale
 
-412.103.1
 c.
 
 riflettere sulle proprie attività ed esperienze professionali in relazione con la
@@ -125,7 +126,7 @@ Acquisizione della formazione
 cicli di formazione riconosciuti.
 2 L’esame di maturità professionale federale per i titolari di un attestato federale di
 
-capacità che non hanno frequentato un ciclo di formazione riconosciuto è disciplinato dall’Ufficio federale della formazione professionale e della tecnologia (UFFT).
+capacità che non hanno frequentato un ciclo di formazione riconosciuto è disciplinato dalla Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)2.
 Art. 5
 
 Durata della formazione
@@ -145,6 +146,10 @@ b.
 dita.
 3 Le ore di studio comprendono:
 
+2
+
+2
+
 a.
 
 la formazione professionale pratica;
@@ -162,22 +167,24 @@ d.
 il tempo medio richiesto per lo studio individuale e per lavori individuali o
 di gruppo;
 
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+
+412.103.1
+
+Ordinanza sulla maturità professionale
+
 e.
 
 le verifiche dell’apprendimento e le procedure di qualificazione.
 
 4 L’insegnamento per l’ottenimento della maturità professionale
 
-1440 lezioni.
-2
-
 comprende almeno
 
-Maturità professionale
-
+1440 lezioni.
 Art. 6
-
-412.103.1
 
 Inammissibilità delle deduzioni salariali e computo dell’orario
 di lavoro.
@@ -245,7 +252,13 @@ matematica.
 
 differenziati in funzione dei requisiti delle formazioni professionali di base e dei
 settori di studio affini delle scuole universitarie professionali.
+
+3
+
+412.103.1
 Art. 9
+
+Istruzione professionale
 
 Ambito specifico
 
@@ -253,12 +266,6 @@ Ambito specifico
 
 vista degli studi in una scuola universitaria professionale in un settore di studio
 affine alla professione.
-
-3
-
-Istruzione professionale
-
-412.103.1
 2 Le materie dell’ambito specifico sono:
 
 a.
@@ -333,17 +340,17 @@ e delle ore di studio complessive è dedicato allo sviluppo di competenze metodo
 
 tutti e tre i settori, in particolare nell’ambito di piccoli progetti, di prestazioni di
 trasferimento, di gestione di progetti e di comunicazione.
+
+4
+
+Ordinanza sulla maturità professionale
+
+412.103.1
+
 3 Le prestazioni relative all’approccio interdisciplinare sono espresse in note sepa-
 
 rate. Esse confluiscono nella nota attribuita all’approccio interdisciplinare di cui
 all’articolo 24 capoverso 5.
-
-4
-
-Maturità professionale
-
-412.103.1
-
 4 Verso la fine del ciclo di formazione le persone in formazione elaborano o realizzano un progetto didattico interdisciplinare. Esso è parte integrante dell’esame di
 maturità professionale e fa riferimento a:
 
@@ -360,7 +367,7 @@ Art. 12
 
 Programma quadro
 
-1 L’UFFT emana un programma quadro.
+1 La SEFRI emana un programma quadro.
 2 Il programma quadro comprende:
 
 a.
@@ -415,15 +422,16 @@ devono essere coordinati con le lezioni dell’insegnamento professionale.
 
 sionale non può essere offerto in blocco all’inizio della formazione professionale di
 base.
+5
+
+412.103.1
+
+Istruzione professionale
+
 4 Quale offerta scolastica a tempo pieno al termine della formazione professionale di
 
 base, l’insegnamento per l’ottenimento della maturità professionale dura almeno due
 semestri.
-5
-
-Istruzione professionale
-
-412.103.1
 Art. 14
 
 Condizioni e procedure di ammissione
@@ -458,7 +466,7 @@ Valutazione delle prestazioni e calcolo delle note
 
 1 Le prestazioni sono valutate con note secondo l’articolo 34 capoverso 1 dell’ordi-
 
-nanza del 19 novembre 20032 sulla formazione professionale.
+nanza del 19 novembre 20033 sulla formazione professionale.
 2 Le note date dalla media delle valutazioni di diverse prestazioni sono arrotondate
 
 al punto o al mezzo punto.
@@ -476,20 +484,19 @@ una pagella.
 2 Alla fine di ogni semestre la scuola decide la promozione al semestre successivo in
 
 base alla pagella.
-3 Le note delle materie d’insegnamento sono determinanti per la promozione; la nota
-
-dell’approccio interdisciplinare non è determinante.
-
-2
+3
 
 6
 
 RS 412.101
 
-Maturità professionale
+Ordinanza sulla maturità professionale
 
 412.103.1
 
+3 Le note delle materie d’insegnamento sono determinanti per la promozione; la nota
+
+dell’approccio interdisciplinare non è determinante.
 4 La promozione avviene se:
 
 a.
@@ -561,15 +568,14 @@ b.
 
 le due materie dell’ambito specifico.
 
-2 Per la valutazione degli esami finali i Cantoni si avvalgono di periti.
-3 Gli esami finali scritti sono preparati e validati a livello regionale.
-
 7
-
-Istruzione professionale
 
 412.103.1
 
+Istruzione professionale
+
+2 Per la valutazione degli esami finali i Cantoni si avvalgono di periti.
+3 Gli esami finali scritti sono preparati e validati a livello regionale.
 4 Le scuole universitarie professionali sono coinvolte in modo appropriato nella
 
 preparazione e nello svolgimento degli esami finali.
@@ -588,7 +594,7 @@ Art. 23
 
 Diplomi di lingue riconosciuti
 
-L’UFFT può riconoscere i diplomi di lingue straniere. In tal caso, il diploma sostituisce in tutto o in parte l’esame finale nella materia corrispondente.
+La SEFRI può riconoscere i diplomi di lingue straniere. In tal caso, il diploma sostituisce in tutto o in parte l’esame finale nella materia corrispondente.
 Art. 24
 
 Calcolo delle note
@@ -622,6 +628,8 @@ Superamento dell’esame
 
 1 Ai fini del superamento dell’esame di maturità professionale sono considerate:
 
+8
+
 a.
 
 le note nelle materie dell’ambito fondamentale;
@@ -638,16 +646,14 @@ d.
 
 la nota ottenuta nell’approccio interdisciplinare.
 
+Ordinanza sulla maturità professionale
+
+412.103.1
+
 2 Le condizioni per la promozione di cui all’articolo 17 capoverso 4 si applicano per
 
 analogia.
-8
-
-Maturità professionale
-
 Art. 26
-
-412.103.1
 
 Ripetizione
 
@@ -725,6 +731,12 @@ f.
 
 la nota e il tema del progetto didattico interdisciplinare;
 
+9
+
+412.103.1
+
+Istruzione professionale
+
 g.
 
 l’indirizzo della maturità professionale secondo il programma quadro;
@@ -733,20 +745,14 @@ h.
 
 il titolo protetto riportato nell’attestato federale di capacità professionale.
 
-9
-
-Istruzione professionale
-
-412.103.1
 2 Se
 
 una parte dell’esame di maturità professionale, ad eccezione delle materie
 linguistiche, è stata sostenuta in lingue diverse dalla prima lingua nazionale, il
 certificato delle note lo menziona, specificando le lingue utilizzate.
 
-3 L’UFFT
+3 La SEFRI assicura l’uniformità degli attestati federali di maturità professionale
 
-assicura l’uniformità degli attestati federali di maturità professionale
 rilasciati in tutta la Svizzera.
 
 Sezione 6: Riconoscimento dei cicli di formazione
@@ -780,39 +786,37 @@ e.
 
 i docenti sono sufficientemente qualificati.
 
-3 Le domande di riconoscimento sono presentate all’UFFT dall’autorità cantonale.
-4 L’UFFT
-
-decide, previa consultazione della Commissione federale di maturità
+3 Le domande di riconoscimento sono presentate alla SEFRI dall’autorità cantonale.
+4 La SEFRI decide, previa consultazione della Commissione federale di maturità
 professionale.
+
 Art. 30
 
 Revoca del riconoscimento
 
 1 Se un ciclo di formazione riconosciuto dalla Confederazione non soddisfa più i
 
-requisiti, l’UFFT fissa un termine per porre rimedio alle lacune.
+requisiti, la SEFRI fissa un termine per porre rimedio alle lacune.
 2 Se questo termine non è rispettato oppure le lacune non sono eliminate conforme-
 
-mente alle prescrizioni, l’UFFT revoca il riconoscimento.
-3 L’UFFT consulta previamente la competente autorità cantonale e la Commissione
+mente alle prescrizioni, la SEFRI revoca il riconoscimento.
+3 La
 
-federale di maturità professionale.
+SEFRI consulta previamente la competente autorità cantonale e la Commissione federale di maturità professionale.
 Art. 31
 
 Qualifiche dei docenti
 
 Per la qualifica dei docenti dei cicli di formazione per la maturità professionale
 federale si applicano i requisiti minimi di cui agli articoli 40, 42, 43, 46, 48 e 49
-dell’ordinanza del 19 novembre 20033 sulla formazione professionale.
-
-3
+dell’ordinanza del 19 novembre 20034 sulla formazione professionale.
+4
 
 10
 
 RS 412.101
 
-Maturità professionale
+Ordinanza sulla maturità professionale
 
 412.103.1
 
@@ -821,7 +825,7 @@ Art. 32
 
 Confederazione
 
-L’UFFT ha i compiti e le attribuzioni seguenti:
+La SEFRI ha i compiti e le attribuzioni seguenti:
 a.
 
 esercita l’alta vigilanza sulla maturità professionale federale;
@@ -845,7 +849,7 @@ quindici rappresentanti della Confederazione, dei Cantoni, delle organizzazioni 
 mondo del lavoro, delle scuole professionali e delle scuole universitarie professionali.
 2 Essa si costituisce autonomamente.
 3 Essa svolge i compiti e le funzioni secondo l’articolo 71 LFPr.
-4 Essa può presentare proposte all’UFFT, in particolare per lo sviluppo della matu-
+4 Essa può presentare proposte alla SEFRI, in particolare per lo sviluppo della matu-
 
 rità professionale.
 5 Essa collabora con altre commissioni della formazione professionale, in particolare
@@ -863,24 +867,21 @@ Art. 35
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 30 novembre 19984 sulla maturità professionale è abrogata.
-2 L’ordinanza del 19 novembre 20035 sulla formazione professionale è modificata
+1 L’ordinanza del 30 novembre 19985 sulla maturità professionale è abrogata.
+2 …6
 
-come segue:
-Art. 22
-…
-4
 5
+6
 
 [RU 1999 1367, 2004 5041]
-RS 412.101. La modifica qui appresso é inserita nell’O menzionata.
+La mod. può essere consultata alla RU 2009 3447.
 
 11
 
-Istruzione professionale
-
 412.103.1
 Art. 36
+
+Istruzione professionale
 
 Disposizioni transitorie
 

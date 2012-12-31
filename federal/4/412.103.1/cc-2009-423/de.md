@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/423"
 title: "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)"
 short: "BMV"
 lang: "de"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20090801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20090801-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 412.103.1
 
 (Berufsmaturitätsverordnung, BMV)
-vom 24. Juni 2009 (Stand am 1. August 2009)
+vom 24. Juni 2009 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 5 des Berufsbildungsgesetzes vom
@@ -127,8 +127,8 @@ erweiterte Allgemeinbildung der Berufsmaturität wird in anerkannten Bildungsgä
 2 Für
 
 Inhaberinnen und Inhaber eines eidgenössischen Fähigkeitszeugnisses, die
-keinen anerkannten Bildungsgang absolviert haben, regelt das Bundesamt für
-Berufsbildung und Technologie (BBT) die eidgenössische Berufsmaturitätsprüfung.
+keinen anerkannten Bildungsgang absolviert haben, regelt das Staatssekretariat für
+Bildung, Forschung und Innovation (SBFI)2 die eidgenössische Berufsmaturitätsprüfung.
 Art. 5
 
 Bildungsumfang
@@ -172,6 +172,11 @@ die Lernkontrollen und die Qualifikationsverfahren.
 4 Der Berufsmaturitätsunterricht beträgt mindestens 1440 Lektionen.
 
 2
+
+2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 Berufsmaturitätsverordnung
 
@@ -356,7 +361,7 @@ Art. 12
 
 Rahmenlehrplan
 
-1 Das BBT erlässt einen Rahmenlehrplan.
+1 Das SBFI erlässt einen Rahmenlehrplan.
 2 Der Rahmenlehrplan enthält:
 
 a.
@@ -447,7 +452,7 @@ Leistungsbewertung und Notenberechnung
 
 1 Die Leistungen werden gemäss Artikel 34 Absatz 1 der Berufsbildungsverordnung
 
-vom 19. November 20032 benotet.
+vom 19. November 20033 benotet.
 2 Noten, welche sich aus dem Mittel mehrerer bewerteter Leistungen ergeben, wer-
 
 den auf halbe oder ganze Noten gerundet.
@@ -487,7 +492,7 @@ nicht mehr als zwei Noten unter 4 erteilt wurden.
 
 a.
 
-2
+3
 
 6
 
@@ -574,7 +579,7 @@ Berufsbildung
 
 Anerkannte Sprachdiplome
 
-Das BBT kann Fremdsprachendiplome anerkennen. In diesem Fall ersetzt das Diplom einen Teil der Abschlussprüfung im entsprechenden Fach oder die ganze
+Das SBFI kann Fremdsprachendiplome anerkennen. In diesem Fall ersetzt das Diplom einen Teil der Abschlussprüfung im entsprechenden Fach oder die ganze
 Abschlussprüfung.
 Art. 24
 
@@ -723,7 +728,7 @@ der geschützte Titel laut dem eidgenössischen Fähigkeitszeugnis.
 2 Im Notenausweis wird vermerkt, wenn ein Teil der Berufsmaturitätsprüfung aus-
 
 serhalb der Sprachfächer in anderen Sprachen als der ersten Landessprache absolviert wurde; dabei werden die entsprechenden Sprachen angegeben.
-3 Das BBT stellt sicher, dass die eidgenössischen Berufsmaturitätszeugnisse in der
+3 Das SBFI stellt sicher, dass die eidgenössischen Berufsmaturitätszeugnisse in der
 
 ganzen Schweiz einheitlich gestaltet sind.
 
@@ -766,8 +771,8 @@ e.
 
 die Lehrkräfte ausreichend qualifiziert sind.
 
-3 Anerkennungsgesuche sind von der kantonalen Behörde beim BBT einzureichen.
-4 Das BBT entscheidet nach Anhörung der Eidgenössischen Berufsmaturitätskom-
+3 Anerkennungsgesuche sind von der kantonalen Behörde beim SBFI einzureichen.
+4 Das SBFI entscheidet nach Anhörung der Eidgenössischen Berufsmaturitätskom-
 
 mission.
 Art. 30
@@ -776,10 +781,10 @@ Entzug der Anerkennung
 
 1 Entspricht ein vom Bund anerkannter Bildungsgang nicht mehr den Anforderun-
 
-gen, so setzt das BBT dem Anbieter eine Frist zur Mängelbehebung.
+gen, so setzt das SBFI dem Anbieter eine Frist zur Mängelbehebung.
 2 Verstreicht diese Frist ungenutzt oder werden die Mängel nicht entsprechend den
 
-Vorgaben behoben, so entzieht das BBT die Anerkennung.
+Vorgaben behoben, so entzieht das SBFI die Anerkennung.
 3 Es
 
 hört vorgängig die zuständige kantonale Behörde und die Eidgenössische
@@ -790,16 +795,16 @@ Qualifikation der Lehrkräfte
 
 Für die Qualifikation der Lehrkräfte in Bildungsgängen der eidgenössischen
 Berufsmaturität gelten die Mindestanforderungen nach den Artikeln 40, 42, 43, 46,
-48 und 49 der Berufsbildungsverordnung vom 19. November 20033.
+48 und 49 der Berufsbildungsverordnung vom 19. November 20034.
 
 7. Abschnitt: Vollzug
 Art. 32
 
 Bund
 
-Das BBT hat folgende Aufgaben und Befugnisse:
+Das SBFI hat folgende Aufgaben und Befugnisse:
 
-3
+4
 
 10
 
@@ -834,7 +839,7 @@ Berufsfachschulen und Fachhochschulen.
 3 Sie hat die Aufgaben und Funktionen gemäss Artikel 71 BBG.
 4 Sie
 
-kann dem BBT Anträge stellen, namentlich zur Weiterentwicklung der
+kann dem SBFI Anträge stellen, namentlich zur Weiterentwicklung der
 Berufsmaturität.
 
 5 Sie arbeitet mit anderen Kommissionen der Berufsbildung zusammen, namentlich
@@ -852,11 +857,9 @@ Art. 35
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Berufsmaturitätsverordnung vom 30. November 19984 wird aufgehoben.
-2 Die Berufsbildungsverordnung vom 19. November 20035 wird wie folgt geändert:
+1 Die Berufsmaturitätsverordnung vom 30. November 19985 wird aufgehoben.
+2 …6
 
-Art. 22
-…
 Art. 36
 
 Übergangsbestimmungen
@@ -872,22 +875,22 @@ rigem Recht statt.
 4 Die kantonalen Vorschriften werden dieser Verordnung bis zum 31. Dezember
 
 2012 angepasst.
-4
+5 Die Lehrpläne für anerkannte Bildungsgänge werden bis zum 31. Dezember 2013
+
+angepasst.
+
 5
+6
 
 [AS 1999 1367, 2004 5041]
-SR 412.101. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderung kann unter AS 2009 3447 konsultiert werden.
 
 11
 
 412.103.1
+Art. 37
 
 Berufsbildung
-
-5 Die Lehrpläne für anerkannte Bildungsgänge werden bis zum 31. Dezember 2013
-
-angepasst.
-Art. 37
 
 Inkrafttreten
 
