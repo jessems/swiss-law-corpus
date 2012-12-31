@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/738"
 title: "Ordinanza del 4 novembre 2009 sul trasporto di merci per ferrovia o idrovia (Ordinanza sul trasporto di merci, OTM)"
 short: "OTM"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/738/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-738-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/738/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-738-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,25 +16,18 @@ sul trasporto di merci per ferrovia o idrovia
 742.411
 
 (Ordinanza sul trasporto di merci, OTM)
-del 4 novembre 2009 (Stato 1° gennaio 2010)
+del 4 novembre 2009 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 1, 5 capoverso 1, 9 capoverso 3, 10 capoverso 4 e 17
 della legge del 19 dicembre 20081 sul trasporto di merci (LTM),
 ordina:
-Art. 1
+Art. 12
 
 Trasporto di merci pericolose
 
-1 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
-
-cazioni definisce le prescrizioni applicabili al trasporto di merci pericolose da parte
-delle imprese ferroviarie, di trasporto a fune e di navigazione di cui all’articolo 1
-capoverso 1 LTM nel traffico nazionale e internazionale ed emana le disposizioni
-d’esecuzione.
-2 L’impresa può limitare il carico e lo scarico di merci pericolose a stazioni e luoghi
-
-di carico determinati.
+Le imprese ferroviarie, di trasporto a fune e di navigazione di cui all’articolo 1
+capoverso 1 LTM possono limitare il carico e lo scarico di merci pericolose a stazioni e luoghi di carico determinati.
 Art. 2
 
 Termini di consegna
@@ -70,9 +63,14 @@ b.
 sospeso, il Capodanno, il Venerdì santo, il lunedì di Pasqua, l’Ascensione, il lunedì
 di Pentecoste, il 1° agosto, il Natale e il giorno di Santo Stefano, come anche le feste
 cantonali.
+
 RU 2009 6026
 1
 RS 742.41
+2
+Nuovo testo giusta il n. II 1 all’all. 3 dell’O del 31 ott. 2012 concernente il trasporto di
+merci pericolose per ferrovia e tramite impianti di trasporto a fune, in vigore dal
+1° gen. 2013 (RU 2012 6541).
 
 1
 
@@ -114,14 +112,14 @@ Art. 6
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 5 novembre 19862 sul trasporto pubblico è abrogata.
+L’ordinanza del 5 novembre 19863 sul trasporto pubblico è abrogata.
 Art. 7
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-2
+3
 
 2
 

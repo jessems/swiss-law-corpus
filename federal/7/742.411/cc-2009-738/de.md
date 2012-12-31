@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/738"
 title: "Verordnung vom 4. November 2009 über den Gütertransport von Bahn- und Schifffahrtsunternehmen (Gütertransportverordnung, GüTV)"
 short: "GüTV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/738/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-738-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/738/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-738-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,24 +17,19 @@ Schifffahrtsunternehmen
 742.411
 
 (Gütertransportverordnung, GüTV)
-vom 4. November 2009 (Stand am 1. Januar 2010)
+vom 4. November 2009 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 1, 5 Absatz 1, 9 Absatz 3, 10 Absatz 4 und 17
 des Gütertransportgesetzes vom 19. Dezember 20081 (GüTG),
 verordnet:
-Art. 1
+Art. 12
 
 Transport gefährlicher Güter
 
-1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommuni-
-
-kation bestimmt die Vorschriften, die für die Beförderung gefährlicher Güter durch
 Eisenbahn-, Seilbahn- und Schifffahrtsunternehmen nach Artikel 1 Absatz 1 GüTG
-im nationalen und internationalen Verkehr gelten, und erlässt die Ausführungsbestimmungen.
-2 Das Unternehmen kann den Verlad und den Auslad gefährlicher Güter in gewissen
-
-Stationen und auf gewissen Ladestellen einschränken.
+können den Verlad und den Auslad gefährlicher Güter in gewissen Stationen und auf
+gewissen Ladestellen einschränken.
 Art. 2
 
 Lieferfristen
@@ -72,6 +67,10 @@ b.
 AS 2009 6025
 1
 SR 742.41
+2
+Fassung gemäss Anhang 3 Ziff. II 1 der V vom 31. Okt. 2012 über die Beförderung
+gefährlicher Güter mit Eisenbahnen und Seilbahnen, in Kraft seit 1. Jan. 2013
+(AS 2012 6541).
 
 1
 
@@ -117,14 +116,14 @@ Art. 6
 
 Aufhebung bisherigen Rechts
 
-Die Transportverordnung vom 5. November 19862 wird aufgehoben.
+Die Transportverordnung vom 5. November 19863 wird aufgehoben.
 Art. 7
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-2
+3
 
 2
 
