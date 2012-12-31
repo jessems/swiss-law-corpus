@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
 title: "Legge federale del 20 marzo 1970 per il miglioramento delle condizioni d'abitazione nelle regioni di montagna"
 short: "LMAM"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20070101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ nelle regioni di montagna
 
 844
 
-del 20 marzo 1970 (Stato 13 giugno 2006)
+del 20 marzo 1970 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34sexies capoverso 2 lettera b della Costituzione federale1,2
@@ -53,19 +53,19 @@ te legge i Comuni o le frazioni di Comuni di carattere urbano.5
 
 RU 1971 176
 1
-[CS 3 1; RU 1972 1681]. A questa disposizione corrisponde ora l’art. 108 della Cost.
-federale del 18 apr. 1999 (RS 101).
+[CS 3 1; RU 1972 1681]. A questa disp. corrisponde ora l’art. 108 della Cost. federale del
+18 apr. 1999 (RS 101).
 2
 Nuovo testo giusta il n. I della LF del 15 dic. 2000, in vigore dal 15 mag. 2001
-(RU 2001 1406 1407; FF 2000 4315).
+(RU 2001 1406; FF 2000 4315).
 3
 FF 1969 I 798
 4
-Nuovo testo giusta il n. I della LF del 5 ott. 1990. in vigore dal 1° feb. 1991
-(RU 1991 202 204; FF 1989 III 362).
+Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991
+(RU 1991 202; FF 1989 III 362).
 5
 Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981
-(RU 1981 96 98; FF 1980 II 221).
+(RU 1981 96; FF 1980 II 221).
 
 1
 
@@ -134,15 +134,15 @@ d’investimento giusta la legge federale del 23 marzo 19628 su
 i crediti agricoli d’investimento e gli aiuti per la conduzione
 aziendale agricola;
 
-Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202 204;
+Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202;
 FF 1989 III 362).
-Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202 204;
+Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202;
 FF 1989 III 362).
 [RU 1962 1323, 1966 1334, 1967 806, 1972 2532, 1977 2249, 1987 1069, 1991 362, 1991
 362 857, 1992 288. RU 1998 3033 all. lett. f]. Vedi ora la L del 29 apr. 1998
 sull’agricoltura (RS 910.1).
 
-Miglioramento nelle regioni di montagna – LF
+Miglioramento nelle regioni di montagna. LF
 
 c.
 
@@ -203,15 +203,15 @@ conto delle prestazioni del committente.
 13
 
 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991
-(RU 1991 202 204; FF 1989 III 362).
-Introdotta dal n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96 98;
-FF 1980 II 221).
+(RU 1991 202; FF 1989 III 362).
+Introdotta dal n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96; FF
+1980 II 221).
 Introdotto giusta il n. 23 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal
-1° apr. 1991 (RS 616.1).
+1° apr. 1991 (RU 1991 857; FF 1987 I 297).
 Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991
-(RU 1991 202 204; FF 1989 II 362).
+(RU 1991 202; FF 1989 II 362).
 Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981
-(RU 1981 96 98; FF 1980 II 221).
+(RU 1981 96; FF 1980 II 221).
 
 3
 
@@ -275,15 +275,15 @@ prestazioni di terzi verso la Confederazione e verso il committente dei
 lavori.17
 
 Introdotto giusta il n. 23 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal
-1° apr. 1991 (RS 616.1).
+1° apr. 1991 (RU 1991 857; FF 1987 I 297).
 Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981
-(RU 1981 96 98; FF 1980 II 221).
+(RU 1981 96; FF 1980 II 221).
 Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981
-(RU 1981 96 98; FF 1980 II 221).
+(RU 1981 96; FF 1980 II 221).
 Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981
-(RU 1981 96 98; FF 1980 II 221).
+(RU 1981 96; FF 1980 II 221).
 
-Miglioramento nelle regioni di montagna – LF
+Miglioramento nelle regioni di montagna. LF
 
 844
 
@@ -386,12 +386,12 @@ l’azione di diritto amministrativo in virtù dell’articolo 116 lettera a
 6
 
 Nuovo testo giusta il n. I della LF del 9 mar. 1978, in vigore dal 1° feb. 1979
-(RU 1979 149 151: FF 1977 III 73).
+(RU 1979 149; FF 1977 III 73).
 Nuovo testo giusta il n. I della LF del 9 mar. 1978, in vigore dal 1° feb. 1979
-(RU 1979 149 151: FF 1977 III 73).
+(RU 1979 149; FF 1977 III 73).
 RS 210
 
-Miglioramento nelle regioni di montagna – LF
+Miglioramento nelle regioni di montagna. LF
 
 844
 
@@ -445,15 +445,15 @@ n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art
 a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3
 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
-all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029
-art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
-all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
+all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art.
+11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7
+3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul
 Tribunale federale (RS 173.110).
 Introdotto dal n. I della LF del 9 mar. 1978 (RU 1979 149; FF 1977 III 73). Nuovo testo
 giusta il. n. 23 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere
 deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore dal
-1° gen. 1994 (RS 173.51).
+1° gen. 1994 (RU 1993 901).
 
 7
 
@@ -507,10 +507,10 @@ commessi dalla Confederazione.
 
 RS 210
 Nuovo testo giusta il n. 42 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
 RS 311.0
 
-Miglioramento nelle regioni di montagna – LF
+Miglioramento nelle regioni di montagna. LF
 
 844
 
@@ -555,13 +555,14 @@ Gli aiuti finanziari previsti dalla presente legge possono essere assegnati fino
 200330 concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni.
 
 Nuovo testo giusta il n. 23 dell’all. della L del 5 ott. 1990, in vigore dal 1° apr. 1991
-(RS 616.1).
+(RU 1991 857; FF 1987 I 297).
 Introdotto dal n. 42 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
 Abrogato dal n. 118 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-Abrogato dal n. I della LF del 10 ott. 1980 (RU 1981 96; FF 1980 II 221).
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Abrogato dal n. I della LF del 10 ott. 1980, con effetto dal 15 feb. 1981
+(RU 1981 96; FF 1980 II 221).
 Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 18 apr. 2006
-(RU 2006 1259 1260; FF 2005 4715).
+(RU 2006 1259; FF 2005 4715).
 FF 2003 5745
 
 9
@@ -575,28 +576,33 @@ Esecuzione
 
 1 Il Consiglio federale è incaricato dell’esecuzione ed emana le neces-
 
-sarie disposizioni. Esso può delegare le sue competenze al Dipartimento federale dell’economia pubblica e ai servizi che ne dipendono.
+sarie disposizioni. Esso può delegare le sue competenze al Dipartimento federale dell’economia, della formazione e della ricerca
+(DEFR)31 e ai servizi che ne dipendono.
 2 I Cantoni emanano, nel quadro del diritto federale, le prescrizioni
 
-esecutive. Essi le comunicano al Dipartimento federale dell’economia
-pubblica.31
-3 a 5 ...32
+esecutive. Essi le comunicano al DEFR.32
+3 a 5 ...33
 
 Art. 23
 Entrata in vigore
 
 Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge.
-Data dell’entrata in vigore: 1° gennaio 197133
+Data dell’entrata in vigore: 1° gennaio 197134
 
 31
 
 32
+
 33
+34
 
 10
 
+Nuova espr. giusta il n. I 25 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il
+presente testo.
 Nuovo testo del per. 2 giusta il n. II 417 della LF del 15 dic. 1989 concernente
 l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal
-1° feb. 1991 (RU 1991 362 369, FF 1988 II 1149).
+1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 Abrogati dal n. I della LF del 9 mar. 1978 (RU 1979 149; FF 1977 III 73).
-DCF del 13 gen. 1971 (RU 1971 185).
+DCF del 13 gen. 1971.
