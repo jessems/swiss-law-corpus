@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174977/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/174978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31374"
 format: "pdf"
 ---
@@ -196,10 +196,10 @@ lorsque le nombre de places se réduit de manière significative, ainsi qu'en ca
 de sa durée d'utilisation pour déterminer le montant à restituer.(8)
 3 Si la subvention a été obtenue sur la base d'allégations inexactes ou si elle n'a pas été utilisée conformément à la destination pour laquelle elle a été accordée, elle doit être
 remboursée immédiatement.
-4 En garantie des restitutions prévues ci-dessus, l’Etat est au bénéfice d’une hypothèque légale prévue à l’article 160, alinéa 1, lettre d, chiffre 16, de la loi d’application du code civil
-suisse et autres lois fédérales en matière civile, du 28 novembre 2010. Cette hypothèque prend naissance sans inscription dès l’exigibilité des créances. Elle suit immédiatement les
-gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80% de la valeur de l’immeuble à dire d’expert. Elle peut être inscrite au registre foncier à titre
-déclaratif.(13)
+4 En garantie des restitutions prévues ci-dessus, l'Etat est au bénéfice d'une hypothèque légale prévue à l'article 147, alinéa 1, lettre d, chiffre 16, de la loi d'application du code civil
+suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. Cette hypothèque prend naissance sans inscription dès l'exigibilité des créances. Elle suit immédiatement les
+gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80% de la valeur de l'immeuble à dire d'expert. Elle peut être inscrite au registre foncier à titre
+déclaratif.(14)
 5 Toute constitution, pendant la durée mentionnée à l'alinéa 2, d'un droit de gage sur un bien ayant fait l'objet d'une subvention doit être approuvée préalablement par le
 département.(8)
 Art. 25 Procédure
@@ -221,10 +221,7 @@ Chapitre V(4) Etablissements publics pour l’intégration
 Art. 28(4) Désignation
 Sous l’appellation Etablissements publics pour l’intégration, il est institué un établissement de droit public, doté de la personnalité juridique, dont le siège est à Genève.
 Art. 29(4) Buts
-1 Les EPI ont pour but l’intégration et la réinsertion professionnelle des personnes handicapées, l’augmentation de leur autonomie et l’amélioration de leurs conditions de vie
-
-en tenant
-
+1 Les EPI ont pour but l’intégration et la réinsertion professionnelle des personnes handicapées, l’augmentation de leur autonomie et l’amélioration de leurs conditions de vie en tenant
 compte de leurs besoins particuliers.
 2 Ils exploitent également des lieux d’activités de jour et des lieux de vie accueillant des personnes handicapées, ayant pour buts :
 a) l’épanouissement de l’individu en lui offrant une qualité de vie favorable à son développement;
@@ -536,6 +533,7 @@ vigueur
 02.07.2010
 31.08.2010
 28.11.2010
+11.10.2012
 
 11.11.2008
 13.01.2009
@@ -544,6 +542,7 @@ vigueur
 31.08.2010
 31.08.2010
 01.01.2011
+01.01.2013
 
 Modifications :
 1. n.t. : 39/1
@@ -563,3 +562,4 @@ a. : 10/1b (d. : 10/1c >> 10/1b), 21/g
 11. n.t. : 48A/2; a. : 49A/5
 12. n.t. : rectification selon 7C/1, B 2 05 (44/1)
 13. n.t. : 24/4
+14. n.t. : 24/4
