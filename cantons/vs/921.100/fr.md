@@ -1,654 +1,1231 @@
 ---
 jurisdiction: "VS"
 number: "921.100"
-title: "Vollziehungsreglement zum Forstgesetz"
+title: "Verordnung über den Wald und die Naturgefahren"
 lang: "fr"
-version: "1999-07-16"
-source: "https://www.lexfind.ch/tolv/94372/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/94375/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18725"
 format: "pdf"
 ---
 
 921.100
--1-
 
-Règlement d'exécution
-la loi forestière
-du 11 décembre 1985
-Le Conseil d'Etat du canton du Valais
-vu l'article 50, alinéa 1, de la loi forestière du 1er février 1985;
-vu la législation fédérale en matière forestière;
-sur la proposition du Département de l'environnement,
-arrête:
+Ordonnance
+sur les forêts et les dangers naturels
+du 30.01.2013 (état 01.01.2013)
 
-Chapitre 1: Dispositions générales
-Article premier 1
-Abrogé.
-Art. 2 1
-Abrogé.
+Le Conseil d'Etat du Canton du Valais
+vu l'article 57 de la Constitution cantonale;
+vu l'article 88 de la loi sur l'organisation des Conseils et les rapports entre
+les pouvoirs du 28 mars 1996;
+vu la loi sur les forêts et les dangers naturels du 14 septembre 2011;
+sur la proposition du Département des transports, de l’équipement et de
+l’environnement,
+ordonne:
 
-Relevé des forêts
+1 Dispositions générales
+Art. 1
 
-Consultation des plans et procédure de constatation
+But et champ d'application
 
+L’ordonnance sur les forêts et les dangers naturels (ci-après: l’ordonnance) contient les dispositions d’exécution de la loi sur les forêts et les
+dangers naturels (ci-après: la loi), dans la mesure où elles ne sont pas
+contenues dans d’autres lois.
+1
+
+Art. 2
+
+Définition de la forêt
+
+Par forêt, on entend toutes les surfaces couvertes d'arbres ou d'arbustes
+forestiers à même d'exercer des fonctions forestières, pour autant que les
+valeurs quantitatives minimales suivantes soient atteintes:
+1
+
+a)
+b)
+c)
+
+surface comprenant une lisière de 2 mètres: 800 mètres carrés;
+largeur comprenant une lisière de 2 mètres: 12 mètres;
+âge du peuplement sur une surface nouvellement conquise par la forêt: 20 ans.
+
+* Tableaux des modifications à la fin du document
+
+1
+
+921.100
+2
+
+Par forêt, on entend dans tous les cas:
+
+a)
+b)
+
+c)
+
+les forêts pâturées, les pâturages boisés et les boisements de noyers
+et de châtaigniers, dans leur intégralité y compris les vides;
+les surfaces non boisées ou improductives d'un bien-fonds forestier,
+telles que les vides ou les surfaces occupées par des routes forestières ou d'autres constructions ou installations forestières;
+les biens-fonds faisant l'objet d'une obligation de reboiser.
+
+Les valeurs quantitatives minimales ne sont pas décisives pour les peuplements qui exercent une fonction protectrice, sociale ou environnementale particulièrement importante.
+3
+
+2 Autorités compétentes
 Art. 3
-Catégories de forêts
-1
-Les forêts privées peuvent être soumises aux dispositions régissant les forêts
-publiques lorsqu'une gestion planifiée est nécessaire en raison de leur surface
-ou de leurs fonctions publiques.
-2
-Les boisements qui ne présentent pas de fonctions protectrices concrètes
-peuvent être exclus des forêts protectrices.
 
-Chapitre 2: Organisation forestière
-Art. 4
-Tâches du Service forestier cantonal
+Triages forestiers
+
+La formation de triages forestiers comprenant plusieurs propriétaires de
+forêts est soumise à l’approbation du Conseil d’Etat selon l’article 7 alinéa 2
+de la loi, s’il s’agit d’une collaboration de communes entre elles ou avec un
+tiers fondée sur le droit privé.
 1
-La police forestière cantonale est du ressort des inspecteurs forestiers
-d'arrondissement et des gardes forestiers.
+
+Une collaboration fondée sur le droit public ainsi que l’approbation des
+statuts y relatifs sont réglées dans la loi sur les communes.
 2
-Les tâches attribuées par la loi et le règlement d'exécution au Service
-forestier sont placées sous la responsabilité de l'inspecteur forestier
-d'arrondissement. Ce dernier peut en déléguer l'exécution au garde forestier de
-triage, l'employeur entendu.
+
+Dans tous les cas, les projets de statuts sont discutés au préalable avec
+le service.
 3
-L'Inspection cantonale des forêts est compétente pour l'exécution de la
-législation forestière pour autant que son application ne soit pas attribuée à
-d'autres organes.
-Art. 5
-Tâches propres au service forestier communal
-1
-Le service forestier communal est autonome pour les tâches qui lui sont
-directement attribuées par les communes, par les propriétaires ou la
-législation.
 
-921.100
--2Le Département établit un modèle de règlement définissant les tâches du
-garde forestier sur le plan communal et dans le domaine de la gestion des
-forêts.
-2
-
-Art. 6
-Annexe avec liste des compétences
-Les différentes tâches des autorités cantonales, communales et administratives
-sont énumérées en annexe au présent règlement, telles qu'elles ressortent de la
-législation. Cette liste est régulièrement mise à jour.
-Art. 7
-Organisation des triages forestiers
-1
-En matière de police des forêts, toutes les forêts sises sur le territoire des
-communes formant un triage sont englobées dans le domaine d'activité de ce
-triage.
-2
-L'organisation des entreprises forestières est l'affaire des propriétaires
-forestiers.
-Art. 8
-Les forestiers de triage
-1
-L'employeur annonce à l'Inspection cantonale des forêts la nomination du
-garde forestier en joignant le certificat de capacité demandé par la loi. Pour
-son activité en matière de police des forêts, le garde forestier est assermenté
-par le préfet sur demande de l'Inspection cantonale des forêts.
-2
-A défaut de candidat possédant le certificat de capacité reconnu par la loi, le
-Département peut autoriser, pour une durée limitée, la nomination comme
-aide-forestier d'un forestier-bûcheron diplômé.
-
-Chapitre 3: Protection et conservation des forêts
-Art. 9
-Procédure de défrichement
-1
-L'autorisation de défricher ne peut être délivrée qu'à la suite d'une procédure
-de défrichement. La demande de défrichement doit être présentée à
-l'inspection forestière d'arrondissement concernée. Celle-ci détermine les
-documents de base que le requérant doit fournir.
-2
-La demande est publiée dans le Bulletin officiel par l'inspection forestière
-d'arrondissement. Le dossier est déposé au bureau communal. L'inspecteur
-forestier d'arrondissement transmet le dossier avec le préavis de la commune à
-l'Inspection cantonale des forêts.
-3
-L'Inspection cantonale de forêts sollicite le préavis des différents organes
-cantonaux concernés.
-Art. 10
-Compétence en matière de défrichement
-1
-En accord avec la commune, et pour autant qu'aucune opposition à la
-demande n'ait été déposée, le Département peut autoriser un défrichement de
-200 m2 au maximum.
-2
-Pour toutes les autres demandes, le Conseil d'Etat décide ou, le cas échéant,
-transmet son préavis aux autorités fédérales compétentes.
-3
-Les demandes de défrichement sont examinées selon les critères légaux de la
-Confédération et du canton, quelle que soit l'autorité compétente.
-
-921.100
--3Art. 11
-Compensation
-1
-La nature de la compensation est définie dans l'autorisation de défrichement.
-2
-Dans le cas d'une compensation réelle sous forme de reboisement et pour
-autant que l'autorisation de défrichement l'exige, l'obligé doit produire une
-garantie. En règle générale, un montant correspondant aux frais de
-reboisement doit être versé au fonds cantonal de reboisement. Si le paiement
-de cette caution représente une exigence trop élevée, le cautionnement
-solidaire d'une banque peut être admis.
-3
-L'inspection forestière d'arrondissement fait inscrire au registre foncier la
-nature forestière des surfaces de compensation et mettre à jour le plan
-cadastral aux frais de la personne soumise à l'obligation de compenser.
+Le triage englobe, à titre d’unité administrative de police forestière, toutes
+les forêts sises sur le territoire des communes municipales constituant le
+triage. Une commune municipale doit participer entièrement au triage.
 4
-Dans des régions où un reboisement n'est pas nécessaire, d'autres
-améliorations forestières peuvent être admises en compensation.
-Art. 12
-Reboisement, afforestation et extension naturelle de la forêt
+
+L’organisation d’une entreprise forestière est du ressort des propriétaires
+forestiers.
+5
+
+Art. 4
+
+Gardes forestiers
+
+Le garde forestier exerce les tâches qui lui sont directement attribuées
+par les communes municipales, les triages forestiers ou la législation cantonale en la matière.
 1
-Pour assurer le reboisement de l'aire forestière ou la création de nouvelles
-forêts, on choisira dans la mesure du possible le rajeunissement naturel.
+
+Le Conseil d’Etat édicte un règlement concernant la fonction et les tâches
+du garde forestier.
 2
-Lors de plantations, l'inspecteur forestier d'arrondissement veille à ce que la
-provenance des semences et plants utilisés soient adaptée au site.
-Art. 13
-Forêt et pâturage
-1
-L'inspecteur forestier d'arrondissement prend contre le parcours du bétail les
-mesures nécessaires à la protection des reboisements, des surfaces de
-rajeunissement ainsi que des forêts assurant une fonction protectrice
-particulière.
+
 2
-Pour les autres forêts, les interdictions de pâturage doivent être définies, si
-nécessaire, dans le plan d'aménagement en accord avec les propriétaires et les
-communes municipales.
-3
-L'alpage en commun du petit bétail doit être encouragé en collaboration avec
-les intéressés.
-Art. 14
-Autres exploitations accessoires dommageables
-1
-Sont considérées comme exploitations accessoires dommageables les
-exploitations excessives de produits accessoires de la forêt, de même que les
-autres utilisations de l'aire boisée, qui en empêchent l'exploitation soutenue ou
-menacent à long terme la conservation des forêts.
-2
-D'entente avec les communes et les propriétaires, l'inspecteur forestier
-d'arrondissement détermine en fonction des boisements les exploitations de
-produits accessoires qui sont interdites. Le responsable d'une exploitation
-dommageable au sens de l'alinéa 1, peut être contraint de prendre les mesures
-d'information et de protection nécessaires, ou d'y participer.
-Art. 15
-Nuisances et charges
-1
-Sauf autorisation du service forestier et du propriétaire, il est interdit
-d'élaguer des arbres, de les écimer, de creuser des fossés ou d'endommager
-d'une manière quelconque les arbres forestiers.
 
 921.100
--4Lors de la création de servitudes ou d'autres droits préjudiciables à la forêt,
-l'autorisation est assortie d'une compensation équitable qui doit être versée au
-fonds forestier de réserve du propriétaire de la forêt. Les mesures prévues
-pour la compensation de défrichement sont applicables par analogie.
+Art. 5
+
+Fonds forestier
+
+Le fonds forestier finance les exécutions par substitution ordonnées par le
+canton, notamment les remises en état des lieux ainsi que les mesures
+prises à titre de compensation d’un défrichement ou d’une exploitation préjudiciable, les projets régionaux de compensation et toutes autres tâches et
+mesures fondées sur la loi, telles que l'élaboration de concepts forestiers,
+la recherche forestière, la formation forestière ainsi que les tâches de communication.
+1
+
+Les tâches de police forestière peuvent également être financées par ce
+fonds.
 2
+
+Le fonds forestier est géré par le service en charge des forêts et des dangers naturels (ci-après: le service).
+3
+
+3 Conservation et protection des forêts
+3.1 Constatation de la nature forestière et défrichement
+Art. 6
+
+Constatation de la nature forestière
+
+La constatation de la nature forestière est établie là où les zones à bâtir
+confinent ou confineront à la forêt, si possible en coordination avec la procédure d'adaptation des plans d'affectation de zones.
+1
+
+La délimitation entre forêt et zone à bâtir est exécutée sur mandat de la
+commune et sous la direction du service. Elle est réalisée par un géomètre
+officiel et doit être inscrite au registre foncier.
+2
+
+Les autres constatations de la nature forestière, telles que celles prévues
+dans la procédure simplifiée, engagées sur demande, sont exécutées aux
+frais du requérant.
+3
+
+Art. 7
+
+Procédure de constatation de la nature forestière
+
+La constatation forestière est mise à l’enquête publique pendant 30 jours
+auprès de la commune municipale. La publication a lieu par insertion au
+Bulletin officiel et dans la commune selon l'usage local. Des remarques et
+oppositions motivées peuvent être déposées auprès de la commune municipale.
+1
+
+3
+
+921.100
+Le Conseil d’Etat statue en première instance sur les oppositions non liquidées pour les constatations de la nature forestière concernant la zone à
+bâtir. La décision sur opposition, accompagnée du plan indiquant la situation des parcelles et de la forêt, est notifiée à chaque propriétaire concerné
+ainsi qu'à la commune et publiée au Bulletin officiel.
+2
+
+La compétence d’homologation des constatations simplifiées de la nature
+forestière en dehors de la zone à bâtir est déléguée au service. La commune, l’Administration cantonale, les propriétaires ou les exploitants
+peuvent faire valoir un intérêt digne de protection à une constatation simplifiée.
+3
+
+Cette procédure de constatation simplifiée est exécutée sous la direction
+du service par interprétation de photos aériennes ou par relevés de terrain.
+4
+
+Sur la base de la constatation de la nature forestière entrée en force, les
+limites des forêts sont reportées à titre indicatif sur les plans d'affectation
+de zones, l'aire forestière étant affectée en zone forestière. Les nouveaux
+boisements dans les zones où la délimitation forestière a été effectuée ne
+sont pas considérés comme forêt.
+5
+
+Les constatations de la nature forestière entrées en force sont mentionnées au Registre foncier.
+6
+
+Art. 8
+
+Procédure de défrichement
+
+La demande de défrichement doit être soumise, préalablement à l'enquête publique, à l'arrondissement concerné pour prise de position. Le service détermine les documents de base que le requérant doit fournir.
+1
+
+La demande est publiée dans le Bulletin officiel par la commune ou l’autorité compétente de la procédure décisive, en coordination avec le service
+concerné, et est mise à l’enquête publique pendant 30 jours. A l'échéance
+du délai de publication, la commune transmet le dossier avec son préavis à
+l'autorité compétente de la procédure décisive.
+2
+
+L’autorité compétente de la procédure décisive consulte les services cantonaux concernés.
+3
+
+Art. 9
+
+Compensation du défrichement
+
+La nature de la compensation est définie dans l'autorisation de défrichement.
+1
+
+4
+
+921.100
+Dans le cas d'une compensation en nature sous forme de reboisement et
+pour autant que l'autorisation de défrichement l'exige, l'obligé doit fournir
+une caution. En règle générale, le montant correspondant doit être versé
+au fonds forestier. Si le paiement d'une telle caution représente une charge
+trop élevée, une sûreté financière avec cautionnement solidaire peut être
+exigée. Le service peut renoncer à la caution dans les cas où la solvabilité
+de l’obligé est garantie, notamment lorsqu’il s’agit de collectivités publiques.
+2
+
+La compensation du défrichement sous forme financière pour la réalisation de mesures en faveur de la nature et du paysage est déterminée en
+lien avec la surface à défricher et est versée au fonds forestier, afin de financer les mesures liées à l'autorisation de défrichement ou des projets régionaux de compensation.
+3
+
+Le montant de la compensation financière dépend des particularités quantitatives et qualitatives de la surface à défricher et doit être au moins équivalent à celui d’une compensation en nature de même valeur.
+4
+
+Les projets régionaux de compensation définissent des mesures en faveur de la nature et du paysage en compensation de défrichements ou
+d’exploitations préjudiciables à la forêt. Ils sont planifiés par le requérant,
+d’entente avec le service, et doivent lui être soumis pour approbation. Le
+service peut également réaliser des projets régionaux en tant que maître
+d’ouvrage. Le financement de ces projets par le fonds forestier peut aller
+jusqu’à cent pour cent des coûts reconnus.
+5
+
+Le département peut renoncer à la compensation d’un défrichement pour
+récupérer de manière durable des terres agricoles sur des surfaces
+conquises par la forêt depuis moins de trente ans ainsi que pour la protection contre les crues, pour la revitalisation des cours d’eau de même que
+pour le maintien et la mise en valeur de biotopes de valeur selon la législation fédérale sur la nature et du paysage.
+6
+
+7
+
+Le service élabore les directives y relatives.
+
+8
+
+Demeurent réservées les autorisations prévues par d’autres législations.
+
+Art. 10
+
+Contribution de plus-value
+
+Les plus-values foncières réalisées grâce à l’octroi d’une autorisation de
+défricher sont à verser au fonds forestier par le requérant. Cette contribution est fixée dans l’autorisation de défrichement et est perçue lors du défrichement effectif.
+1
+
+La plus-value correspond à 20 pour cent de la différence entre la valeur
+du fonds avant l’autorisation et la valeur du marché estimée après le défrichement.
+2
+
+5
+
+921.100
+Le service procède à une estimation du prix du sol avant le défrichement
+et communique ensuite, en tenant compte notamment de l’affectation future du sol, la nouvelle valeur du marché (prix du sol) après le défrichement.
+3
+
+Le service consulte, à cet effet, la commission d’estimation respective et
+peut, au besoin, requérir une expertise. Les frais y relatifs sont à la charge
+du requérant.
+4
+
+Exceptionnellement, il peut être renoncé à la perception d’une contribution
+de plus-value, lorsque l’ouvrage ou l’exploitation revêt un caractère d’intérêt
+public (par exemple infrastructures publiques, etc.).
+5
+
+Art. 11
+
+Afforestation et répartition des forêts
+
+Le service établit pour les communes municipales en collaboration avec
+les autres services concernés un guide qui précise la procédure à suivre
+pour gérer la problématique de l’extension naturelle des forêts.
+1
+
+Le service accompagne les communes municipales dans la mise en
+œuvre du guide, les informe sur les mesures et leur financement.
+2
+
+3.2 Forêt et aménagement du territoire
+Art. 12
+
+Constructions et installations forestières en forêt
+
+Sont notamment considérées comme des constructions et installations forestières, les routes forestières les pistes de débardage, les sentiers pédestres, les installations à câbles fixes ainsi que les centres forestiers de
+triage. Sont également inclus les ouvrages de protection contre les avalanches, les instabilités de terrain, les laves torrentielles au sens de l’article
+31 de la présente ordonnance ainsi que les systèmes d'alerte, les clôtures
+contre le gibier et les installations contre les incendies de forêt.
+1
+
+Art. 13
+
+Petites constructions et installations non forestières en forêt
+
+Sont notamment considérées comme des petites constructions et installations non forestières les places de repos, les parcs aventure, les parcours
+Vita, les pistes finlandaises, les sentiers pédestres d’une largeur supérieure
+à 1.5 mètre, les parcours équestres, les places de jeu, les sentiers à
+thème, les conduites d’eau enterrées de même que les couverts, les cabanes de chasse, les ruchers, les antennes, les objets d’art, les réservoirs,
+les calvaires, les pierres commémoratives et objets similaires dans la mesure ou leur emprise au sol n’excède pas 25 mètres carrés.
+1
+
+6
+
+921.100
+Le service définit les nouveaux types de petites constructions et installations non forestières.
+2
+
+Art. 14
+
+Distance par rapport à la forêt
+
+Le service élabore, en collaboration avec les autres services concernés,
+une directive visant à réglementer les exceptions.
+1
+
+3.3 Accès et circulation en forêt
+Art. 15
+
+Accessibilité
+
+Les propriétaires peuvent limiter dans le temps l’accès à leur forêt, si des
+mesures de sécurité liées à la gestion des forêts l’exigent.
+1
 
 Art. 16
-Procédure de suppression
+
+Circulation de véhicules à moteur
+
+L’élaboration de règlements d’utilisation de routes forestières et leur signalisation sont effectuées par les communes municipales, de manière coordonnée avec leur propre réseau, en collaboration et en accord avec le
+service et les propriétaires forestiers.
 1
-Lorsque leur maintien n'est plus justifié ou s'oppose aux dispositions
-obligatoires de la loi, les servitudes ou droits existants préjudiciables à la forêt
-doivent être supprimés, restreints ou déplacés par application analogique de la
-loi sur les expropriations.
+
+Les communes municipales consultent le service dans le cadre de la procédure d’homologation de la signalisation concernant le réseau de desserte
+forestière.
 2
-Le Département édicte un arrêté de suppression, de restriction ou de
-déplacement qu'il notifie aux ayants droit et aux obligés.
-3
-La décision du Département est susceptible de recours auprès du Conseil
-d'Etat dans un délai de trente jours.
-4
-La suppression, la restriction ou le déplacement entre en vigueur avec le
-paiement de l'indemnité prévue par la loi. Le Département requiert son
-inscription au registre foncier.
+
 Art. 17
-Cabanes et petites constructions en forêt
+
+Mobilité de loisirs
+
+Le cyclisme, la circulation d’autres véhicules non forestiers et l’équitation
+sont interdits en forêt en dehors des routes forestières et des chemins carrossables. Le service peut délivrer des autorisations exceptionnelles.
 1
-Les autorités compétentes en matière de droit des constructions décident des
-autorisations pour les cabanes et les petites constructions en forêt.
+
+La randonnée hivernale en forêt en dehors des routes forestières et des
+chemins carrossables, ainsi que, notamment, le ski et les randonnées à raquette à neige, peut être restreinte ou interdite, sur demande du service,
+dans la mesure où elle cause des nuisances excessives pour la forêt ou la
+faune.
 2
-Quand la législation sur les constructions réserve le traitement de la demande
-à la compétence exclusive de la commune, celle-ci ne peut délivrer
-d'autorisation qu'avec l'accord de l'inspecteur forestier d'arrondissement. Les
-autorisations délivrées par la commission cantonale des constructions sont
-soumises à l'approbation préalable de l'Inspection cantonale des forêts.
+
+Les propriétaires ou gestionnaires d’infrastructures destinées à des activités de loisirs dommageables pour la forêt ou la faune prennent, sur demande du service, toutes les mesures pour confiner ces activités sur des
+itinéraires adaptés ou pour les réduire à un niveau acceptable.
 3
-Sauf motif contraire de police du feu, ces constructions sont à réaliser en
-bois. Elles ne doivent pas dépasser les dimensions qu'exige leur fonction. Les
-constructions annexes et les enclos sont interdits si l'autorisation ne les prévoit
-pas expressément.
+
+7
+
+921.100
+Les propriétaires ou gestionnaires d’infrastructures destinées à des activités de loisirs doivent, en accord avec le propriétaire de forêt, assurer l’entretien forestier nécessaire à garantir la sécurité de leurs infrastructures
+sises en forêt.
+4
+
+Pour la circulation sur les chemins de randonnée pédestre demeure réservée la législation sur les itinéraires de mobilités de loisirs.
+5
+
+3.4 Protection des forêts contre d'autres atteintes
 Art. 18
-Distances
+
+Exploitation préjudiciable
+
+Par exploitations préjudiciables, on entend toute intervention qui entrave
+une gestion rationnelle des forêts ou compromet à terme les fonctions forestières. Le parcours du bétail dans des forêts pâturées, sur des pâturages boisés ou dans des peuplements de noyers et de châtaigniers n'est
+pas considéré comme exploitation préjudiciable.
 1
-Les distances à la forêt sont mesurées horizontalement à partir de la lisière.
-La lisière de la forêt se situe à 2 mètres de la face extérieure du tronc des
-arbres de bordure.
+
+Le passage en forêt de gros et petit bétail peut exceptionnellement être
+autorisé par le service pour une durée limitée, si les fonctions forestières et
+la conservation des forêts ne sont pas menacées.
 2
-La lisière de la forêt est déterminée et indiquée sur le plan de situation par le
-service forestier à l'adresse des autorités compétentes en matière d'autorisation
-de construire.
+
+Les demandes d’indemnisation du propriétaire du fonds grevé par une exploitation préjudiciable doivent être requises par le biais du droit civil.
 3
-En présence de bosquets de faible surface et pour autant qu'un intérêt
-important n'exige le respect de la distance, il est possible de construire
-jusqu'en lisière.
+
+Le service peut exiger des mesures de compensations, mises en œuvre
+de manière analogue aux défrichements selon l’article 9 de la présente ordonnance. L’impact au sol doit être pris en considération, dans le cas où la
+forêt ne peut plus s’y développer normalement.
 4
-En cas d'extension de l'aire forestière à proximité de constructions existantes,
-les distances doivent être observées de manière analogue.
+
+A titre de mesures de compensations, le service peut également exiger
+des mesures de gestion forestière.
+5
+
+3.5 Protection contre les atteintes naturelles
 Art. 19
-Maladies et ravageurs
+
+Danger d'incendie de forêt
+
+Le service coordonne la prévention contre les incendies de forêt avec les
+autres services concernés et avec l’office fédéral compétent.
 1
-Le garde forestier annonce au propriétaire et à l'inspecteur forestier
-d'arrondissement les menaces de dégâts à la forêt ou les dégâts réels, à moins
+
+Le service informe régulièrement la population sur la situation actuelle en
+matière de danger d’incendie de forêt.
+2
+
+8
 
 921.100
--5qu'une intervention immédiate ne puisse y remédier.
-2
-L'inspecteur forestier d'arrondissement donne aux propriétaires les directives
-qui s'imposent et propose à l'Inspection cantonale des forêts les mesures
-cantonales nécessaires.
+Les communes municipales identifient les situations à risque aux abords
+des zones bâties et prennent, d’entente avec les organes compétents, les
+mesures adéquates. Elles prescrivent les mesures d’entretien utiles pour
+maintenir la distance réglementaire entre la forêt et les zones à bâtir.
 3
-L'inspecteur forestier d'arrondissement décide des délais d'évacuation et des
-mesures préventives pour les dépôts du bois abattu.
-Art. 20
-Dégâts de gibier
-1
-Lorsque des dégâts dus au gibier nuisent au rajeunissement des forêts, les
-services de la chasse et de la forêt doivent, le propriétaire forestier et la société
-de chasse concernée entendus, prendre ensemble les mesures adéquates.
-2
-A défaut d'entente, le Département chargé de l'exécution du présent
-règlement propose au Conseil d'Etat les mesures nécessaires pour la protection
-des forêts.
-Art. 21
-Décharges et extraction de matériaux
-1
-L'inspecteur forestier d'arrondissement est compétent en matière
-d'autorisation de décharges et d'extraction de matériaux pour des surfaces
-n'excédant pas 200 m2 avec reboisement dans les trois ans. Les projets plus
-importants ou à plus long terme sont soumis à la procédure de défrichement.
-2
-Le Département édicte des directives précisant les matériaux et les produits
-toxiques admissibles.
-3
-L'autorisation requise par le droit des constructions demeure réservée.
-Art. 22
-Feux en forêt
-L'aménagement de places de repos appropriées avec foyers fixes doit être
-encouragé. Ces installations exigent l'approbation du propriétaire, de
-l'inspecteur forestier d'arrondissement et de l'autorité en matière de police de
-construction.
-Art. 23
-Trafic et entretien des routes forestières
-1
-Sauf signalisation contraire, les routes forestières en forêts publiques sont
-considérées comme ouvertes au trafic.
-2
-L'inspecteur forestier d'arrondissement veille à ce que l'entretien des routes
-forestières subventionnées soit exécuté selon les prescriptions fédérales et
-cantonales. Le Département ordonne les mesures nécessaires à l'intention des
-personnes chargées de l'entretien.
 
-Chapitre 4: Gestion forestière
-Art. 24
-Plans d'aménagement
-1
-Lors de chaque révision de plans d'aménagement, les limites de propriété et
-la nature des forêts publiques et privées de la commune concernée doivent être
-vérifiées et les plans mis à jour.
-2
-En application des plans d'aménagement, les gardes forestiers doivent établir
-les programmes annuels de coupe, de soins culturaux et d'autres travaux
-
-921.100
--6forestiers importants. Les programmes annuels doivent être soumis à
-l'approbation du propriétaire et de l'inspecteur forestier d'arrondissement
-jusqu'au 1er octobre de l'année précédente.
-3
-Les exploitations qui dépassent les possibilités totales de la durée du plan
-d'aménagement nécessitent l'accord de l'Inspection cantonale des forêts.
-Art. 25
-Garantie des soins culturaux
-1
-Le garde forestier propose au propriétaire et, au besoin à la commune
-municipale les soins culturaux nécessaires aux forêts protectrices délaissées au
-sens de l'article 26 de la loi.
-2
-Si la commune municipale ne prend pas de dispositions, I'Inspection
-forestière d'arrondissement vérifie avec la commune et les propriétaires la
-nécessité et la possibilité de financement des mesures proposées. A défaut
-d'entente, elle formule une proposition à l'Inspection cantonale des forêts, à
-l'intention du Département.
-Art. 26
-Semences et plants
-1
-En collaboration avec les gardes forestiers et les propriétaires, I'Inspection
-forestière d'arrondissement organise la fourniture, la distribution et l'utilisation
-de semences et de plants adaptés aux conditions du lieu.
-2
-L'inspecteur forestier d'arrondissement détermine les peuplements grainiers
-et surveille la récolte. Il contrôle la provenance et l'utilisation des semences et
-les plantules en fonction de l'altitude, de l'exposition et du sol.
-3
-L'Inspection cantonale des forêts élabore les bases nécessaires et coordonne
-les activités de ce secteur.
-Art. 27
-Martelage du bois
-1
-Le martelage est exécuté par l'inspecteur forestier d'arrondissement ou, selon
-les instructions de ce dernier, par le garde forestier.
-2
-L'inspecteur forestier d'arrondissement décide si le martelage doit être
-effectué au marteau forestier pour en garantir le contrôle.
-Art. 28
-Coupes
-1
-En général, les coupes rases et les exploitations proches des coupes rases
-sont interdites. Exceptionnellement, l'inspecteur forestier d'arrondissement
-peut autoriser de telles coupes dans la mesure où elles sont nécessaires au
-rajeunissement ou à l'état sanitaire de la forêt et à condition qu'elles ne
-présentent pas de risques plus importants pour la région et les peuplements
-voisins.
-2
-A la limite supérieure des forêts, dans les forêts riveraines ainsi que dans les
-bandes de sécurité et dans les brise-vent, les arbres verts ne peuvent être
-abattus qu'à des fins sylvicoles ou pour des raisons d'intérêt public.
-3
-Les coupes et leur vidange sont exécutées sous la surveillance du garde
-forestier. Les travaux d'abattage, de même que le débardage, le châblage et le
-câblage du bois doivent être organisés de manière à n'endommager ni le
-peuplement restant ni les forêts avoisinantes.
-
-921.100
--7Si la mauvaise exécution du travail cause un dommage à la forêt, l'inspecteur
-forestier d'arrondissement peut ordonner l'arrêt des travaux.
+L'aménagement de places de loisirs avec foyer à des emplacements
+adaptés doit être privilégié. Demeurent réservées les autorisations nécessaires.
 4
+
+Art. 20
+
+Parasites et néophytes
+
+Le garde forestier est responsable de la surveillance de toutes les forêts
+de son triage. Il annonce au propriétaire forestier et à l'arrondissement
+concerné les menaces de dégâts à la forêt ou les dégâts réels ainsi que les
+néophytes en forêt.
+1
+
+Le service donne les directives, prononce les décisions nécessaires et ordonne les mesures adéquates à l’adresse des propriétaires.
+2
+
+Art. 21
+
+Dommages dus au gibier
+
+L’équilibre forêt-gibier doit permettre le rajeunissement naturel des forêts
+avec toutes les essences en station.
+1
+
+4 Gestion des forêts
+Art. 22
+
+Principes de gestion
+
+La gestion des forêts est durable si elle se fonde sur une sylviculture
+proche de la nature, si elle tend à la multifonctionnalité et si elle garantit
+une périodicité des interventions à même d’éviter une phase de rupture des
+fonctions prioritaires.
+1
+
+2
+
+Le service précise les principes de gestion au moyen d'une directive.
+
+Art. 23
+
+Planification forestière
+
+Le département en charge des forêts et des dangers naturels (ci-après: le
+département) édicte les prescriptions requises pour l’élaboration et l’approbation de la planification forestière.
+1
+
+Le service met en place un monitoring pour contrôler périodiquement le
+développement de la forêt sur l'ensemble du territoire du canton.
+2
+
+9
+
+921.100
+Les bases de planification englobent notamment l’évolution de la surface
+des forêts, les conditions de station, les données statistiques ainsi que les
+inventaires et les concepts thématiques sur le plan régional et cantonal.
+3
+
+Le plan forestier cantonal contient au minimum une analyse de l’état des
+forêts, les fonctions prioritaires, les objectifs à long terme, notamment en
+relation avec les fonctions forestières, l’identification et l’analyse des
+conflits ainsi que les concepts généraux sylvicole, technique et infrastructurel.
+4
+
+La planification forestière régionale développe des analyses thématiques,
+notamment en lien avec la problématique de la forêt et du gibier, de la thématique des loisirs ainsi que le marché et l'utilisation du bois.
+5
+
+La participation publique à l’élaboration du plan forestier cantonal requiert
+au minimum une consultation publique.
+6
+
+Le Conseil d’Etat approuve le plan forestier cantonal ainsi que les plans
+forestiers régionaux et les déclare liants pour les autorités.
+7
+
+En application de la planification forestière, les gardes forestiers établissent les programmes annuels de gestion des forêts et de tous autres
+travaux forestiers d’importance. Ces programmes doivent être présentés
+pour approbation au propriétaire forestier et à l’ingénieur d’arrondissement
+compétent.
+8
+
+Art. 24
+
+Coupes de bois
+
+Le garde forestier requiert auprès de l’ingénieur d’arrondissement compétent le permis de coupe avant de procéder au martelage. Ce permis peut
+être accordé sur la base du programme annuel. L’ingénieur d’arrondissement peut soumettre l’octroi du permis de coupe à des conditions particulières, notamment en lien avec le martelage ou en regard de fonctions particulières.
+1
+
+Dans les forêts privées, le protocole de martelage établi par le garde forestier est transmis à l’ingénieur d’arrondissement compétent pour validation, avant la réalisation de la coupe. Le permis de coupe doit être refusé,
+si des fonctions protectrices ou sociales de la forêt risquent d’être menacées ou si certaines conditions de la coupe précédente n'ont pas été respectées.
+2
+
+En général, les coupes rases sont interdites. Des autorisations peuvent
+être accordées, si ces coupes sont nécessaires à la protection, au rajeunissement ou à la préservation de la biodiversité des forêts ainsi qu’à l’élimination d’un danger, et à condition qu'elles ne présentent pas de risques excessifs pour les fonds et les peuplements voisins.
+3
+
+10
+
+921.100
+Les coupes sont exécutées sous la surveillance du garde forestier. Les
+travaux d'abattage, de même que le débardage et le câblage du bois
+doivent être organisés de manière à n'endommager ou compromettre ni le
+peuplement restant ni les forêts avoisinantes.
+4
+
+L’ingénieur d’arrondissement compétent peut ordonner l’arrêt de travaux
+qui portent atteinte à la forêt.
+5
+
+Sauf autorisation du garde forestier et du propriétaire, il est interdit d'élaguer des arbres, de les écimer, ou de porter atteinte de toute autre manière
+aux arbres forestiers. Demeurent réservées les mesures requises par
+d’autres dispositions légales.
+6
+
+Art. 25
+1
+
+Vente de bois
+
+La vente de bois est l’affaire du propriétaire forestier.
+
+En cas de vente sur pied, le contrat nécessite l’approbation de l’ingénieur
+d’arrondissement compétent.
+2
+
+3
+
+L'attribution de bois de répartition sur pied est interdite.
+
+Art. 26
+
+Fonds forestier de réserve des propriétaires forestiers
+
+Les prélèvements du fonds de réserve ne sont admis, avec l'autorisation
+de l’ingénieur d’arrondissement compétent, que pour des buts forestiers
+tels que l'achat de machines forestières, la couverture des coûts résiduels
+pour des routes forestières, centres forestiers et autres infrastructures forestières, les dégâts aux forêts, la planification et la gestion des forêts, le financement d'améliorations forestières, la mise en place de la comptabilité
+d’entreprise ainsi que l'achat de forêts.
+1
+
+2
+
+Le service procède aux contrôles nécessaires.
+
+Art. 27
+
+Réserves forestières
+
+Les propriétaires forestiers intéressés à la constitution d’une réserve forestière déposent une demande écrite préalable auprès de l’arrondissement concerné pour accord de principe.
+1
+
+Le dossier soumis pour approbation contient notamment les informations
+concernant la situation et l'étendue de la réserve, les conditions de station,
+les buts et le monitoring, les modes de gestion ainsi que la durée.
+2
+
+11
+
+921.100
+Art. 28
+1
+
+Desserte forestière
+
+Le service tient à jour un inventaire du réseau de dessertes forestières.
+
+Il élabore un concept cantonal pour le développement et l’entretien de ce
+réseau.
+2
 
 Art. 29
-Châblage et flottage
-Le châblage des bois dans les couloirs nécessite l'autorisation de l'inspection
-forestière d'arrondissement, le flottage celle de la commune et du service des
-cours d'eau.
+
+Controlling
+
+Le service tient à jour un système de contrôle concernant les interventions
+en matière de gestion et de conservation de forêts.
+1
+
+Les gardes forestiers transmettent à l’arrondissement concerné les périmètres d’intervention et toutes les informations relatives à l’exploitation et à
+la vente de bois, de même que les activités en matière de police et de
+conservation de forêts.
+2
+
 Art. 30
-Bois de répartition
+
+Entretien des forêts le long des routes et des cours d'eau
+
+Les instances en charge de l’entretien des forêts le long des routes publiques, des cours d’eau, de lignes aériennes, des voies ferrées ainsi que
+de tout ouvrage nécessitant des interventions forestières périodiques établissent des programmes d’entretien pluriannuels à soumettre au service
+pour approbation.
 1
-Le bois de répartition est le bois que les associations corporatives
-propriétaires de forêts distribuent gratuitement ou à prix fortement réduit à
-leurs membres ou à d'autres ayants droit.
-2
-L'attribution de bois de répartition sur pied est interdite. Le bois de
-répartition est abattu et débardé sous la conduite du service forestier
-communal. Une assurance est obligatoire pour les exploitants.
-3
-Le volume de bois de répartition attribué est adapté par le propriétaire
-forestier aux exigences des soins à la forêt.
+
+5 Protection contre les dangers naturels
 Art. 31
-Fonds forestier de réserve des propriétaires forestiers
-1
-A la demande des propriétaires de forêts publiques, leurs fonds forestiers de
-réserve sont gérés par le canton et portent intérêts.
-2
-Pour les versements légaux minimaux provenant de la vente des bois,
-l'Inspection cantonale des forêts établit une facture sur la base du décompte de
-coupe. Les autres versements sont effectués sur décision du propriétaire
-forestier et s'ils sont exigés lors d'une autorisation de vente de forêt, de
-défrichement ou d'autres charges grevant l'aire forestière.
-3
-Des prélèvements ne sont autorisés que pour les buts forestiers. Le Service
-cantonal des forêts effectue les contrôles nécessaires.
 
-Chapitre 5: Encouragement à l'économie forestière
+Domaine d'application
+
+Les dispositions du présent chapitre précisent les tâches et compétences
+dans le domaine de la protection des personnes, des animaux et des biens
+de valeur notable contre les dangers naturels, tels que les avalanches, les
+instabilités de terrain et les laves torrentielles de cours d’eau qui ne figurent
+pas à l'inventaire cantonal des eaux publiques superficielles.
+1
+
 Art. 32
-Formation et recyclage
+
+Missions et rôles du service
+
+Le service est le service cantonal compétent pour la prévention et la protection contre les dangers naturels réglés par cette législation.
 1
-L'Inspection cantonale des forêts représente le canton auprès des écoles
-professionnelles forestières et des autres institutions de la profession.
-2
-En collaboration avec les instances de la Confédération, d'autres cantons ou
-avec les associations professionnelles, elle organise et soutient dans la mesure
-du possible des cours de formation et de recyclage du personnel forestier.
-3
-L'Inspection cantonale des forêts peut déclarer obligatoire la participation
-aux cours relatifs à l'application de la législation forestière.
-Art. 33
-Associations forestières et de l'économie du bois
-1
-L'administration cantonale encourage la création et le maintien d'associations
-professionnelles régionales et cantonales et collabore avec elles.
-2
-A la demande des associations et avec l'autorisation du Département,
-l'Inspection cantonale des forêts est habilitée à s'occuper de tâches
-administratives particulières.
+
+12
 
 921.100
--8Art. 34
-Subventions aux installations de transport
-1
-Les subventions prévues pour les équipements de transport s'appliquent en
-particulier aux installations de câbles.
+Le service est l’interlocuteur direct des communes municipales et des
+tiers pour tout projet lié aux dangers naturels qu’il soutient financièrement.
+Il assure la coordination avec les services concernés et organes spécialisés.
 2
-Une subvention pour l'achat d'une installation de câble est accordée lorsque:
-a) une possibilité d'utilisation économique et conforme au but est prouvée;
-b) il n'existe pas d'installation à disposition dans la région;
-c) un personnel qualifié pour l'utilisation et l'entretien est présent.
+
+Les communes municipales et les tiers contactent le service au début de
+tout projet soutenu financièrement par ce dernier. Le préavis positif du service est une condition préalable indispensable à toute démarche ultérieure
+et à un soutien financier.
 3
-L'utilisation d'autres machines, propres à l'entreprise ou non, est en général
-subventionnée indirectement dans le cadre des soins culturaux et des coupes
-sanitaires.
-Art. 35
-Subventions aux soins culturaux et coupes sanitaires
-1
-Sont considérés comme soins culturaux les soins aux rajeunissements, aux
-fourrés, de même que les éclaircies et les assainissements de forêts.
-2
-Sont considérées comme coupes sanitaires les exploitations à but de
-rajeunissement ou les coupes dans les peuplements endommagés.
-3
-Le taux de subventionnement est fixé de manière à rendre le solde des coûts
-supportable pour l'entreprise forestière et à permettre une gestion normale.
-Art. 36
-Cas de rigueur
-1
-Constituent des cas de rigueur, au sens des articles 32 et 33 de la loi, les
-améliorations et les travaux forestiers dont le financement ne peut
-raisonnablement être exigé du requérant, de la commune ou de tiers dans le
-cadre légal ordinaire et dont l'abandon porterait préjudice au requérant par
-rapport aux autres bénéficiaires de subventions.
-2
-Le Service cantonal des forêts apprécie l'urgence et la nécessité du point de
-vue forestier, et l'Administration cantonale des finances estime ce qui est
-financièrement supportable pour le requérant, la commune ou les tiers.
-Art. 37
-Procédure de subventionnement
-1
-Le projet, la planification et l'exécution d'améliorations et de travaux
-forestiers sont placés sous la direction de l'inspecteur forestier
-d'arrondissement ou d'un ingénieur forestier.
-2
-Les subventions cantonales selon les articles 32 et 33 de la loi sont décidées
-lors de l'approbation des projets de détails et des devis.
-3
-En cas spécial d'urgence ou lorsque l'établissement d'un devis s'avère difficile
-et coûteux, la garantie peut être donnée sur la base d'un projet général ou d'un
-programme de travail, avec estimation des coûts.
+
+En application de l’alinéa 1 et en collaboration avec les services concernés et les organes spécialisés, le service:
 4
-Le paiement de la subvention se fera après approbation du décompte partiel
-ou final, et dans les limites des dispositions budgétaires.
 
-Chapitre 6: Exécution des obligations et protection juridique
-Art. 38
-Surveillance par les communes
+a)
+b)
+c)
+d)
+
+e)
+f)
+
+g)
+h)
+
+conseille et assiste les communes municipales et les tiers dans la
+gestion intégrée des risques naturels;
+assure la gestion administrative et financière ainsi que le controlling
+des mesures subventionnées;
+coordonne les préavis sur des projets de constructions exposées aux
+dangers naturels;
+préavise, dans la mesure où elles sont subventionnées, les demandes de déclenchement artificiel d'avalanches ainsi que d'assainissement de falaises;
+informe la population et les autorités dans son domaine de compétence;
+conclut, avec les communes municipales et les tiers concernés, des
+contrats pour l'observation des dangers naturels et veille à leur application;
+conseille les chargés d'observation communaux et régionaux et organise leur formation;
+planifie, réalise, gère et entretient les réseaux cantonaux de mesure
+et de surveillance en coordination avec ceux de la Confédération ainsi
+qu'en collaboration avec les communes municipales, les propriétaires
+d'ouvrages et les exploitants d'installations.
+
+Pour accomplir ces missions, le service peut conclure des mandats de
+prestations avec d'autres instances.
+5
+
+13
+
+921.100
+Art. 33
+
+Etudes de base
+
+En collaboration avec les services concernés et les organes spécialisés et
+pour les domaines de compétence qui relèvent de cette législation, le service réalise et tient à jour les études de base suivantes ainsi que les bases
+de données correspondantes:
 1
-En collaboration avec le service forestier et après consultation des
-propriétaires, les communes prennent les mesures d'urgence en cas d'incendie,
+
+a)
+b)
+c)
+d)
+e)
+
+le cadastre des dangers et le cadastre des événements;
+les cartes de dangers et d'intensité;
+l'inventaire des ouvrages de protection avec leurs éventuelles défaillances et un programme de remise en état;
+les concepts et les objectifs de protection sur le plan cantonal, par
+type de danger et par catégorie d'objet à protéger;
+l'inventaire des sites de déclenchement artificiel d'avalanches.
+
+Les communes municipales, services cantonaux et tiers concernés par
+des événements naturels transmettent les données nécessaires au service
+pour l’établissement du cadastre des événements.
+2
+
+Art. 34
+
+Commission cantonale des dangers naturels
+
+En vue d’assurer la coordination administrative et technique entre les services et spécialistes concernés en matière de dangers naturels relevant de
+la présente loi ainsi que de celle sur l’aménagement des cours d’eau, le
+Département nomme une commission cantonale des dangers naturels.
+1
+
+2
+
+La commission a notamment pour missions de:
+
+a)
+
+b)
+
+c)
+d)
+e)
+
+14
+
+proposer une stratégie commune aux diverses catégories de dangers
+naturels, en particulier en matière de définition des objectifs de protection, d'élaboration de concepts, de recommandations et de directives, de développements méthodologiques ainsi que de recherche,
+de communication et de financement des mesures;
+assurer l'échange des informations sur les inventaires, projets et
+études en vue de garantir la coordination et de développer les synergies;
+assurer la coordination territoriale des études de base, des cartes de
+dangers, de projets, d'études et autres mesures;
+coordonner l'élaboration de préavis pour les dossiers d'importance;
+coordonner les activités des chargés d'observation communaux et régionaux et des flux d'informations issus des réseaux de mesures;
 
 921.100
--9d'avalanche, de glissement de terrain et de tout autre événement similaire, afin
-d'assurer la protection des forêts et des zones menacées de destruction.
+f)
+
+g)
+
+h)
+
+identifier les besoins en matière de prévention, d'observation et de
+protection contre les dangers naturels et proposer les mesures correspondantes;
+servir d'interlocuteur aux instances fédérales notamment dans le
+cadre de la planification financière, de l'élaboration de programmes
+pluriannuels et de consultations techniques;
+favoriser les échanges avec les cantons et partenaires internationaux.
+
+La commission se compose du chef du service et du chef du service en
+charge des cours d’eau ainsi que des chefs des sections concernées. Elle
+peut s’adjoindre, au gré des besoins, les compétences d’autres spécialistes
+des sections de même que de représentants du service en charge des
+questions juridiques du département, du service en charge de la sécurité
+civile et du service en charge du développement territorial. Sa présidence
+est assurée alternativement, pour la durée d’une année, par les chefs de
+service.
+3
+
+6 Mesures d'encouragement
+Art. 35
+
+Principes de base
+
+Les subventions sont déterminées notamment en fonction de l’importance
+de l’objet, des priorités, des difficultés de réalisation ainsi que des coûts
+d’entretien.
+1
+
+Art. 36
+
+Formation professionnelle
+
+Le service peut déclarer obligatoire la participation aux cours nécessaires
+à la bonne exécution des tâches de la présente législation.
+1
+
+Art. 37
+
+Promotion de l'utilisation du bois
+
+Pour des projets de constructions dont le canton est le maître d’ouvrage
+ou auxquels il participe financièrement, une utilisation adéquate du bois en
+tant que matériau de construction ou source d’énergie doit être examinée.
+1
+
+15
+
+921.100
+Art. 38
+
+Subventionnement des forêts protectrices
+
+L’entretien des forêts protectrices doit se faire en conformité avec la planification en vigueur des forêts de protection prioritaires, selon les principes
+de gestion durable des forêts de protection et notamment en respectant
+une périodicité conforme aux conditions de station et à l’état de la forêt.
+1
+
+Le canton soutient la réalisation et la remise en état de routes forestières,
+de pistes de débardage, de places à bois et de centres forestiers qui contribuent à une gestion optimale des forêts de protection.
 2
-Elles peuvent dénoncer au Département tout acte pouvant causer un
-dommage à une forêt, à la conservation de laquelle elles sont intéressées.
+
+La réparation des dégâts aux forêts englobe les mesures de surveillance
+de la forêt, de prévention et de réparation de dégâts aux forêts causés notamment par le feu, des maladies, des parasites, des catastrophes naturelles ou des polluants qui menacent la fonction et la conservation des forêts de protection.
+3
+
+Le paiement de la contribution des communes municipales, allant au
+maximum jusqu’à dix pour cent des coûts reconnus, est effectué sur demande écrite des propriétaires forestiers et calculée sur la base des coûts
+forfaitaires reconnus par le canton et de la planification annuelle ou, exceptionnellement dans le cadre de projets spécifiques, d’une estimation motivée des coûts.
+4
+
 Art. 39
-Compétence pénale du Département
-Le Département prononce une amende jusqu'à 10 000 francs pour les
-infractions suivantes, commises intentionnellement ou par négligence:
-a) l'omission des mesures de soin ordonnées par la commune ou le
-Département;
-b) l'endommagement d'arbres ou de peuplements forestiers;
-c) les coupes sans autorisation jusqu'à 100 m3;
-d) les défrichements sans autorisation jusqu' à 3000 m2;
-e) le partage ou l'aliénation de forêts publiques sans autorisation;
-f) la constitution ou l'extension sans autorisation de servitudes ou de droits
-nuisibles à l'intérieur du périmètre forestier;
-g) les constructions et les clôtures en forêt sans autorisation;
-h) la violation des interdictions forestières générales ou locales en matière de
-police du feu;
-i) l'abandon de feux non éteints en forêt ou en lisière;
-k) l'exploitation accessoire dommageable aux forêts dans les plantations, les
-surfaces de rajeunissement, ou les zones interdites par l'inspecteur
-forestier d'arrondissement;
-l) le parcours dans les zones que le plan d'aménagement ou la commune
-interdit au pâturage;
-m) la circulation de véhicules à moteur dans les forêts hors des routes, sans
-autorisation préalable;
-n) l'ouverture ou l'exploitation sans autorisation d'une décharge ou d'une
-carrière en forêt;
-o) les infractions aux ordres que le garde forestier, l'inspecteur forestier
-d'arrondissement ou l'Inspection cantonale des forêts prononce en
-application de la législation fédérale et cantonale, et qu'il communique à
-l'obligé avec indication d'un délai d'exécution et sous menace de l'amende
-prévue à cet article.
-Art. 40
-Compétence pénale du juge
-Selon la procédure pénale, le juge prononce une amende jusqu'à 100 000
-francs pour les infractions suivantes, commises intentionnellement ou par
-négligence:
-a) la destruction de forêt ou le défrichement sans autorisation sur une surface
-de plus de 3000 m2;
-b) les coupes sans autorisation de plus de 100 m3 ;
-c) toute infraction prévue à l'article 39 du présent règlement s'il y a récidive
-ou d'autres circonstances aggravantes.
-Art. 41
-Réserve
-l
-Les dispositions du Code pénal applicables à la forêt et aux activités
-forestières demeurent réservées.
+
+Subventionnement de la biodiversité en forêt
+
+Le canton verse des subventions pour l’aménagement, la conservation et
+l’entretien de réserves forestières.
+1
+
+Le canton encourage la mise sous protection à long terme de surfaces forestières présentant des valeurs naturelles particulières par la création des
+réserves forestières ou d’îlots de vieux bois, ainsi que la mise en valeur de
+milieux naturels prioritaires et de formes de gestion traditionnelles, tels que
+les taillis, des taillis-sous-futaie, les pâturages boisés et les châtaigneraies.
+2
+
+Le paiement de la contribution des communes municipales, allant au
+maximum jusqu’à dix pour cent des coûts reconnus par le canton, est effectué sur demande écrite des propriétaires forestiers et calculée sur la
+base des coûts forfaitaires reconnus et de la planification annuelle des travaux ou, exceptionnellement et dans le cadre de projets spécifiques, d’une
+estimation motivée des coûts.
+3
+
+16
 
 921.100
-- 10 Dans les cas d'infractions visées par l'article 39 du présent règlement, les
-prétentions à un dédommagement doivent être présentées au juge civil. Dans
-les cas énumérés à l'article 40, elles peuvent être traitées conformément aux
-dispositions de la procédure pénale.
+Art. 40
+
+Subventionnement de l'économie forestière
+
+Le canton soutient les mesures d’amélioration des conditions de gestion
+des forêts et la création de communautés de gestion si elles satisfont à des
+critères de performance et de rentabilité reconnus.
+1
+
+Art. 41
+
+Entretien d'ouvrages subventionnés
+
+Les bénéficiaires de contributions financières veillent à contrôler périodiquement les ouvrages conformément aux prescriptions du service.
+1
+
 2
+
+Ils annoncent les dégâts constatés à l'arrondissement concerné.
 
 Art. 42
-Procédure
-1
-Les avis de contravention des gardes forestiers, des gardes chasse et de la
-police sont adressés à l'inspection forestière d'arrondissement. Celle-ci les
-communique, avec un rapport de l'inspecteur forestier d'arrondissement, au
-Service cantonal des forêts qui, les intéressés entendus, formule une
-proposition à l'autorité compétente.
-2
-L'autorité de répression informe l'Inspection cantonale des forêts de sa
-décision.
-Art. 43
-Rétablissement conforme au droit
-1
-Si par suite d'un acte illégal ou d'une négligence, des travaux de
-rétablissement se révèlent nécessaires, le Département peut en décréter
-l'exécution et ordonner que le coupable verse au fonds cantonal de
-reboisement une caution d'un montant correspondant aux frais de ces travaux.
-Si le paiement d'une telle caution représente une exigence trop élevée, le
-cautionnement solidaire d'une banque peut être admis.
-2
-Pour autant qu'il appartienne à un tiers, le bois coupé illégalement est
-séquestré par le service forestier et rendu à son propriétaire. Si le prévenu en
-est propriétaire, ce bois peut être retenu en garantie de l'amende, des frais ou
-de la reconstitution; en cas d'absence d'une autre garantie, sa valeur peut être
-réalisée.
-3
-Dix ans après l'exécution des travaux irréguliers, la remise en état des lieux
-conformément aux prescriptions, ne peut plus être exigée à moins qu'elle soit
-justifiée par des intérêts publics prépondérants ou que des dispositions
-spéciales et supérieures l'exigent. Après trente ans, la prétention à un
-rétablissement s'éteint dans tous les cas.
-Art. 44
-Arrêt des travaux irréguliers
-L'Inspection cantonale des forêts peut ordonner l'arrêt de travaux et d'activités
-en forêt contraires à la législation forestière, et faire dresser procès-verbal des
-infractions.
-Elle peut se faire assister par la police cantonale pour l'exécution de telles
-décisions.
 
-Chapitre 7: Dispositions finales
-Art. 45
-Abrogations
-Les règlements et arrêtés suivants sont abrogés dès l'entrée en vigueur du
-présent règlement:
-1. Règlement d'administration, du 23 mars 1911, en exécution de la loi
-forestière du 11 mai 1910 et complément du 9 mars 1948;
-2. Arrêté, du 16 novembre 1965, concernant la majoration des traitements
-des gardes forestiers non permanents et l'allocation à ces derniers de
+Crédits d'investissements
+
+Des crédits d’investissement peuvent être accordés jusqu’à 80 pour cent
+des coûts reconnus, pour le financement des coûts résiduels de mesures
+subventionnées, pour l’acquisition de véhicules, des machines forestières
+et autres outillages ainsi que pour la construction d'installations forestières.
+Un crédit d’investissement ne peut être accordé que si les conditions d’une
+exploitation optimale sont remplies.
+1
+
+2
+
+Aucun prêt inférieur à 50'000 francs n'est accordé.
+
+Art. 43
+
+Cas d'urgence et situations de catastrophe
+
+Pour remédier aux cas d’urgence affectant l’économie forestière, le
+Conseil d’Etat peut décider de la mise sur pied d’un groupe de travail, dirigé
+par le service, pour la coordination des mesures, dans lequel les milieux
+concernés sont représentés.
+1
+
+Le Conseil d’Etat peut notamment interdire les coupes de bois normales,
+organiser des places de dépôts de bois centralisées et réglementer l’utilisation des ressources de travail.
+2
+
+Le département édicte les prescriptions nécessaires pour la gestion des
+dégâts extraordinaires aux forêts.
+3
+
+17
 
 921.100
-- 11 vacances payées;
-Arrêté, du 30 novembre 1965, majorant le tarif des vacations des gardes
-forestiers de triage non permanents;
-4. Règlement, du 21 mars 1933, 12 septembre 1950 et 8 février 1952 pour
-l'exploitation et la vente de bois, applicable aux forêts publiques;
-5. Arrêté, du 23 juillet 1948, du 11 août 1976 et du 14 janvier 1981,
-concernant l'assurance de groupe pour le personnel forestier subalterne à
-contracter par l'Etat du Valais, agissant au nom des communes du canton
-du Valais, avec la Société suisse d'assurances générales sur la vie
-humaine à Zurich;
-6. Arrêté, du 7 septembre 1928, concernant l'organisation des cours de
-répétition à l'usage des gardes forestiers de triage en activité de service;
-7. Arrêté, du 13 mai 1929, sur le ramassage de la litière;
-8. Arrêté, du 29 mars 1929, concernant la création de pépinières forestières;
-9. Arrêté, du 14 décembre 1942, concernant le prélèvement de taxes pour
-permis de coupe et de vente de bois;
-10. Arrêté, du 23 avril 1948, concernant la suppression des taxes pour les
-permis de coupe et de vente de bois bostrychés et du versement de la
-retenue de reboisement;
-11. Arrêté, du 21 février 1948, concernant la lutte contre le bostryche;
-12. Arrêté, du 26 août 1954, concernant le défrichement et les boisements de
-compensation;
-13. Arrêté, du 6 septembre 1969 et du 11 août 1976 modifiant l'article 2,
-deuxième alinéa, de l'arrêté du 26 août 1954 concernant le défrichement
-et les boisements de compensation.
-3.
+7 Dispositions pénales et contraintes administratives
+Art. 44
 
-Art. 46
-Entrée en vigueur
-Le présent règlement entre en vigueur en même temps que la loi.
-Ainsi arrêté en séance du Conseil d'Etat à Sion, le 11 décembre 1985.
-Le président du Conseil d'Etat: Bernard Bornet
-Le chancelier d'Etat: Gaston Moulin
-Intitulé et modifications
-R d'exécution de la loi forestière du 11
-décembre 1985
+Surveillance par les communes
+
+En collaboration avec le service, après consultation des propriétaires, les
+communes municipales prennent les mesures d’urgence en cas d'incendie,
+d'avalanche, de glissement de terrain et de tout autre événement similaire,
+afin d'assurer la protection des forêts et des zones menacées de destruction.
 1
-O sur la constatation de la forêt du 28 avril
-1999: a.: art. 1, 2
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
-Powered by TCPDF (www.tcpdf.org)
+Elles peuvent dénoncer au service tout acte pouvant causer un dommage
+à une forêt à la conservation de laquelle elles sont intéressées.
+2
 
-Publication
-RO/VS 1986, 229
+Art. 45
+
+Contraventions de droit cantonal
+
+En sus des contraventions de droit fédéral, les contraventions cantonales
+suivantes sont notamment passibles d’une amende:
+1
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+
+l'omission des mesures de soin ordonnées par la commune municipale, le département, le service ou le garde forestier;
+les dommages aux arbres ou aux boisements forestiers;
+la réalisation illégale de petites constructions ou installations en forêt;
+la construction illégale de clôtures en forêt;
+la violation des interdictions en matière de police du feu;
+l'abandon de feux non éteints en forêt ou en lisière;
+l'exploitation accessoire dommageable des forêts sans autorisation au
+sens des dispositions sur les exploitations préjudiciables;
+la pâture sans autorisation en forêt;
+la randonnée hivernale, le ski, les randonnées à raquette à neige,
+etc., dans des périmètres forestiers interdits d'accès;
+les infractions à tout autre ordre que la police des forêts a prononcé
+en application des dispositions légales;
+le dépôt ou l'extraction de matériaux et le déversement de déchets en
+forêt.
+
+Le garde forestier peut réprimer ces contraventions de droit cantonal selon la procédure relative aux amendes d'ordre.
+2
+
+18
+
+921.100
+Art. 46
+
+Procédure relative aux amendes d'ordre
+
+La liste des contraventions de droit cantonal punissables par une amende
+d’ordre est fixée en annexe de la présente ordonnance. Cette liste contient
+aussi le montant des amendes.
+1
+
+Le garde forestier est habilité, dans l’exercice de sa fonction, à infliger et
+percevoir des amendes d’ordre. En cas de refus, une dénonciation au service compétent en la matière est établie et une procédure ordinaire est engagée.
+2
+
+3
+
+La procédure d’amendes d’ordre est exclue lorsque:
+
+a)
+b)
+c)
+d)
+e)
+f)
+4
+
+l'infraction a causé la mise en danger ou la blessure d'une personne
+ou un dommage matériel;
+l'infraction n'a pas été constatée par des agents habilités;
+l'infraction est le fait d'un contrevenant âgé de moins de 15 ans révolus;
+la personne qui a commis l'infraction se voit reprocher simultanément
+une autre infraction qui ne figure pas sur la liste des amendes;
+le montant total de plusieurs amendes dépasse 700 francs;
+des motifs de libération au sens de l'article 52 CP se présentent.
+
+Seules les formules officielles peuvent être utilisées.
+
+La personne qui a commis l’infraction peut payer l’amende d’ordre immédiatement ou demander un délai de réflexion de 20 jours. En cas de paie ment immédiat, le garde forestier établit une quittance. En cas de non-paiement immédiat de l’amende d’ordre, l’auteur de l’infraction reçoit une formule de délai de réflexion. Le non-paiement dans le délai de réflexion est
+assimilé à un refus de la procédure d’amende d’ordre.
+5
+
+Si la personne qui a commis l’infraction ne paie pas l’amende d’ordre immédiatement et qu’elle n’a pas de domicile en Suisse, elle doit consigner le
+montant ou fournir une sûreté appropriée.
+6
+
+Une fois payée, l’amende a force de chose jugée, à moins que, suite à la
+demande du contrevenant ou d’une personne touchée par l’infraction, le
+service constate une violation de l’alinéa 3, annule l’amende d’ordre et applique la procédure ordinaire.
+7
+
+8
+
+La procédure d’amendes d’ordre est gratuite.
+
+19
+
+921.100
+Lorsqu’une personne commet une ou plusieurs infractions réprimées par
+plusieurs amendes d’ordre, celles-ci sont cumulées pour constituer une
+amende globale. Si la personne en question refuse la procédure d’amende
+d’ordre pour une seule des contraventions qui lui sont reprochées, la procédure ordinaire est alors applicable à l’ensemble des contraventions.
+9
+
+Les produits des amendes encaissés selon la procédure pénale ordinaire
+ou infligés par le garde forestier sont intégralement versés au fonds forestier.
+10
+
+Art. 47
+
+Réserve
+
+Les dispositions du Code pénal suisse applicables à la forêt et aux activités forestières demeurent réservées.
+1
+
+Le département et le propriétaire forestier ont le droit de présenter des
+prétentions à un dédommagement aux instances compétentes.
+2
+
+8 Dispositions finales et transitoires
+Art. 48
+
+Disposition transitoire
+
+Les fonds de réserve des propriétaires de forêts actuellement gérés par le
+canton seront restitués à leur propriétaire dans un délai de six mois dès
+l’entrée en vigueur de la présente ordonnance.
+1
+
+Art. 49
+1
+
+Abrogation du droit antérieur
+
+Sont abrogés dès l’entrée en vigueur de la présente ordonnance:
+
+a)
+b)
+c)
+
+le règlement d'exécution de la loi forestière du 11 décembre 1985;
+l'ordonnance sur la constatation de la forêt du 28 avril 1999;
+le règlement concernant l'utilisation du fonds cantonal de reboisement
+du 26 novembre 1943.
+
+Art. 50
+
+Entrée en force
+
+La présente ordonnance est publiée au Bulletin officiel et entre en vigueur
+avec effet au 1er janvier 2013.
+1
+
+20
+
+921.100
+A1 Annexe 1 à l'article 46
+Art. A1-1
+
+Liste des amendes d’ordre
+
+1
+
+Infractions
+
+Montant
+
+1
+
+Omission de mesures
+Fr. 500
+de soin ordonnées par
+la commune municipale, le département, le
+service ou le garde forestier
+
+2
+
+Dommages aux arbres
+ou aux boisements forestiers
+
+3
+
+Réalisation illégale de
+Fr. 50/m² Fr. 20/m'
+petites constructions ou
+installations en forêt
+
+4
+
+Construction illégale de Fr. 20/m'
+clôtures en forêt
+
+5
+
+Violation des interdicFr. 500
+tions en matière de police du feu
+
+6
+
+Abandon de feux non
+Fr. 500
+éteints en forêt ou en lisière
+
+7
+
+Exploitation accessoire
+dommageable des forêts sans autorisation
+au sens des dispositions sur les exploitations préjudiciables
+
+Fr. 100
+
+8
+
+Pâture sans autorisation en forêt
+
+Fr. 100
+
+Fr. 200/arbre
+
+21
+
+921.100
+Infractions
+
+Montant
+
+9
+
+Randonnée hivernale,
+le ski, les randonnées
+en raquette à neige,
+etc., dans des périmètres forestiers interdits d’accès
+
+Fr. 100
+
+10
+
+Infractions à tout ordre Fr. 200
+que la police forestière
+a prononcé en application des dispositions légales
+
+11
+
+Dépôt ou extraction de
+matériaux et le déversement de déchets en
+forêt
+
+22
+
+Fr. 200
+
+921.100
+
+Tableau des modifications par date de décision
+Décision
+30.01.2013
 
 Entrée en
 vigueur
-1.5.1986
+01.01.2013
 
-BO No 29/1999
+Elément
 
-16.7.1999
+Modification
+
+Source publication
+
+Acte législatif
+
+première
+version
+
+BO/Abl. 7/2013
+
+23
+
+921.100
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Acte législatif
+
+30.01.2013
+
+24
+
+Entrée en
+vigueur
+01.01.2013
+
+Modification
+
+Source publication
+
+première
+version
+
+BO/Abl. 7/2013
