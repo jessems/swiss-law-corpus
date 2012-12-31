@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 lang: "fr"
-version: "2012-02-21"
-source: "https://www.lexfind.ch/tolv/179398/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/179401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31808"
 format: "pdf"
 ---
@@ -168,7 +168,7 @@ Art. 21 Bases de la perception
 Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçus sur la base d’une décision de taxation ou d'un prononcé.
 Art. 22 Contenu de la décision
 1 La décision de taxation et le prononcé sont intitulés « bordereau ».
-2 Lebordereau contient notamment la désignation des impôts, rappels d’impôt, amendes, intérêts et frais que le contribuable doit acquitter, leur échéance et leur délai de paiement,
+2 Le bordereau contient notamment la désignation des impôts, rappels d’impôt, amendes, intérêts et frais que le contribuable doit acquitter, leur échéance et leur délai de paiement,
 ainsi que les éléments prévus à l'article 36, alinéas 2 et 3, de la loi de procédure fiscale.
 3 Chaque impôt, y compris les intérêts et les frais y relatifs, fait l'objet d'un bordereau séparé. De même en est-il du rappel d'impôt et des intérêts moratoires qui y sont liés et de
 l'amende prononcée suite à une procédure de soustraction, y compris les frais résultant de la procédure pénale.
@@ -216,13 +216,15 @@ suit la fin de l’année ou de la période fiscale.
 compter de la notification d’un prononcé rectificatif ou de l'entrée en force de la décision ou du jugement.
 
 Titre IV Dispositions générales relatives à la perception
-Chapitre I Taux de l’intérêt et montants de peu d'importance
-Art. 28 Taux de l'intérêt
-1 Pour chaque année civile, le Conseil d’Etat fixe, sur proposition du département, un taux applicable aux intérêts compensatoires, rémunératoires, moratoires et lors de rappels
-d’impôt, de prononcés d’amendes et de décisions sur frais, qui courent pendant ladite année. Ce taux correspond aux taux habituellement pratiqués sur le marché, mais ne peut être
-inférieur à 1 pour cent ni supérieur à 4 pour cent l’an.
-2 En dérogation à l’alinéa 1, le taux applicable en cas de poursuite pour dettes est de 5 pour cent l’an à compter de la réquisition de poursuite et jusqu’au terme de la procédure de
-recouvrement.
+Chapitre I(7) Taux d’intérêt et montants de peu d’importance
+Art. 28(7) Taux d’intérêt
+1 Pour chaque année civile, le Conseil d’Etat fixe, sur proposition du département, un taux d’intérêt différent pour les intérêts en faveur du contribuable et les intérêts en faveur de
+l’Etat, en tenant compte des taux habituellement pratiqués sur le marché.
+2 L’écart entre les taux différenciés est au maximum de 2,5 points.
+3 Ces taux différenciés s’appliquent aux intérêts compensatoires, rémunératoires, moratoires, et lors de rappels d’impôt, de prononcés d’amendes et de décisions sur frais, qui courent
+pendant l’année civile.
+4 En dérogation aux alinéas qui précèdent, le taux d’intérêt applicable en cas de poursuite pour dettes est de 5% l’an à compter de la réquisition de poursuite et jusqu’au terme de la
+procédure de recouvrement.
 Art. 29 Montants de peu d'importance
 1 Le Conseil d’Etat fixe une limite en francs au-dessous de laquelle les montants en faveur de l’Etat ou du contribuable ne sont ni remboursés, ni perçus.
 2 Les montants en faveur du contribuable, visés à l’alinéa 1, sont portés en compte.
@@ -246,11 +248,12 @@ par chacun d'eux prévoyant une clé de répartition différente.
 Section 2 Restitution
 Art. 32 Restitution : montants payés par erreur
 1 Le contribuable peut demander la restitution d'un montant payé par erreur, s'il ne le devait pas ou ne le devait qu'en partie.
-2 La demande en restitution doit être adressée au département des finances, dans les cinq ans à compter de la connaissance par le contribuable du motif de la restitution. Le droit à la
-restitution s'éteint dix ans après la fin de l'année au cours de laquelle a eu lieu le paiement.
+2 La demande en restitution doit être adressée au département des finances, dans les 5 ans à compter de la connaissance par le contribuable du motif de la restitution. Le droit à la
+restitution s'éteint 10 ans après la fin de l'année au cours de laquelle a eu lieu le paiement.
 3 L'article 22, alinéas 2 et 3, de la loi de procédure fiscale est applicable par analogie à la suspension et l'interruption de la prescription.
 4 La restitution a lieu pour autant qu'aucune dette susceptible de compensation n'existe. Demeure réservé l’article 29.
 5 Le rejet de la demande de restitution ouvre les mêmes voies de droit qu'une décision de taxation.
+
 6 Les montants restitués portent intérêt rémunératoire s'ils ne sont pas remboursés dans les 30 jours dès la date du paiement fait par erreur.
 
 Chapitre III Compensation
@@ -320,9 +323,9 @@ lendemain de son dépôt, au département qui est invité à déclarer s'il s'y 
 en force établit que la créance fiscale contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice (3) contre le refus du département de
 retirer son opposition, dans les 30 jours dès la notification de la décision.
 Art. 41(4) Hypothèque légale
-1 La part des impôts cantonaux et communaux sur le revenu et le bénéfice relative au bénéfice provenant de l’aliénation de tout ou partie d’un immeuble sis dans le canton, de même
-que l’impôt immobilier complémentaire et l’impôt sur les bénéfices et gains immobiliers, sont garantis par une hypothèque légale sans inscription au sens de l’article 836 du code civil
-suisse et dans les termes prévus par l’article 160 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
+1 La part des impôts cantonaux et communaux sur le revenu et le bénéfice relative au bénéfice provenant de l'aliénation de tout ou partie d'un immeuble sis dans le canton, de même
+que l'impôt immobilier complémentaire et l'impôt sur les bénéfices et gains immobiliers, sont garantis par une hypothèque légale sans inscription au sens de l'article 836 du code civil
+suisse et dans les termes prévus par l'article 147 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(6)
 2 Cette hypothèque légale ne peut grever que des immeubles qui sont ou ont été la propriété du contribuable ou sont ou ont été grevés d’un usufruit en sa faveur.
 
 Titre VI Prescription, réclamation et recours
@@ -331,6 +334,7 @@ Art. 42 Prescription du droit de percevoir l'impôt
 prononcé ou du jugement.
 2 Pour la suspension et l'interruption de la prescription, l'article 22, alinéas 2 et 3, de la loi de procédure fiscale s'applique par analogie.
 3 La prescription est acquise dans tous les cas 10 ans à compter de la fin de l'année au cours de laquelle la décision, le prononcé ou le jugement sont entrés en force.
+
 Art. 43 Réclamation et recours
 A moins que la présente loi ne contienne des dispositions spéciales, toutes les décisions contenues dans celle-ci peuvent faire l'objet d'une réclamation et d'un recours aux mêmes
 conditions qu'une décision de taxation.
@@ -368,11 +372,15 @@ Entrée en vigueur
 01.01.2011
 18.11.2011
 21.02.2012
+11.10.2012
+12.10.2012
 
 01.01.2011
 01.01.2011
 01.01.2012
 21.02.2012
+01.01.2013
+01.01.2013
 
 Modifications :
 1. n.t. : 1/b;
@@ -381,3 +389,5 @@ a. : 1/c-e, 1/g ( d. : 1/f-h >> 1/c-d)
 3. n.t. : rectification selon 7C/1, B 2 05 (40/4)
 4. n.t. : 41
 5. n.t. : rectification selon 7C/1, B 2 05 (38/4)
+6. n.t. : 41/1
+7. n.t. : chap. I du titre IV, 28
