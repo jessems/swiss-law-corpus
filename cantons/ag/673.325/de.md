@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.325"
 title: "Allgemeine Versicherungsbedingungen für die Gebäudewasserversicherung"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/5992/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1575"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Allgemeine Versicherungsbedingungen für die
 Gebäudewasserversicherung (AVB Gebäudewasser)
-Vom 27. April 2012 (Stand 1. Juli 2012)
+Vom 27. April 2012 (Stand 1. Januar 2013)
 
 Der Verwaltungsrat der Aargauischen Gebäudeversicherung,
 gestützt auf § 36 Abs. 3 des Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006 1),
@@ -338,12 +338,12 @@ Einsprache und erlässt einen schriftlich begründeten Entscheid.
 
 § 21
 Beschwerde
-Gegen Einspracheentscheide kann innert 30 Tagen nach Zustellung eine Beschwerde bei der Schätzungskommission nach Baugesetz eingereicht werden.
+Gegen Einspracheentscheide kann innert 30 Tagen nach Zustellung eine Beschwerde beim Spezialverwaltungsgericht eingereicht werden. *
 2
 Für das Verfahren sind die für das Verwaltungsgericht geltenden Vorschriften
 anwendbar.
 3
-Die Schätzungskommission entscheidet als letzte kantonale Instanz.
+…*
 1
 
 § 22
@@ -382,3 +382,53 @@ Protokollführerin
 TROGLIA
 
 8
+
+673.325
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+26.10.2012
+26.10.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+
+Element
+§ 21 Abs. 1
+§ 21 Abs. 3
+
+Änderung
+geändert
+aufgehoben
+
+AGS Fundstelle
+AGS 2012/7-26
+AGS 2012/7-26
+
+9
+
+673.325
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 21 Abs. 1
+§ 21 Abs. 3
+
+10
+
+Beschluss
+26.10.2012
+26.10.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+
+Änderung
+geändert
+aufgehoben
+
+AGS Fundstelle
+AGS 2012/7-26
+AGS 2012/7-26
