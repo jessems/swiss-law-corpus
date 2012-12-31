@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.200"
 title: "Finanz- und Verwaltungskontrollgesetz"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.200/versions/2154/show_as_json"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.200/versions/2201/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32089"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanz- und Verwaltungskontrollgesetz \*
 
 (FVKG)
 
-Vom 17. September 2003 (Stand 1. April 2012)
+Vom 17. September 2003 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -144,6 +144,8 @@ beschliesst folgendes Gesetz:
 
 <sup>1</sup> Parlamentarische Untersuchungskommissionen, die Finanzkommission und die Geschäftsprüfungskommission des Grossen Rats können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes Organ in Fragen der Finanzaufsicht beiziehen. Die Präsidentinnen bzw. Präsidenten der Finanzkommission und der Geschäftsprüfungskommission sprechen sich bezüglich der Priorität der Aufträge an die Finanzkontrolle ab. \*
 
+<sup>1<sup>bis</sup></sup> Der Regierungsrat orientiert die Finanzkontrolle über die Planung der periodischen Überprüfung der kantonalen Aufgaben gemäss FHG § 2 Abs. 2. Die Finanzkontrolle prüft deren Ergebnisse und erstattet der Finanzkommission und der Geschäftsprüfungskommission zuhanden des Grossen Rates separat Bericht. \*
+
 <sup>2</sup> Der Regierungsrat, die Departemente, das Appellationsgericht und die selbständigen öffentlich-rechtlichen Anstalten können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes Organ in Fragen der Finanzaufsicht beiziehen.
 
 <sup>3</sup> Die Finanzkontrolle kann Aufträge ablehnen, wenn die Abwicklung des ordentlichen Prüfungsprogramms gefährdet wird. Aufträge der Finanzkommission des Grossen Rats, der Geschäftsprüfungskommission des Grossen Rats und von parlamentarischen Untersuchungskommissionen können nicht abgelehnt werden. \*
@@ -152,7 +154,7 @@ beschliesst folgendes Gesetz:
 
 ###### § 16 Berichterstattung
 
-<sup>1</sup> Die Finanzkontrolle teilt der geprüften Stelle die Ergebnisse ihrer Prüfung schriftlich mit; der geprüften Stelle wird Gelegenheit gegeben, zu den Prüfungsergebnissen Stellung zu nehmen, zusätzlich findet eine Schlussbesprechung statt. Bei Feststellung wesentlicher Mängel werden auch das betroffene Departement, das Finanzdepartement, das Appellationsgericht (soweit die Gerichte betroffen sind) oder die operative Gesamtleitung der betroffenen selbständigen öffentlichrechtlichen oder privatrechtlichen Anstalt in gleicher Weise orientiert. Die Finanzkommission des Grossen Rats kann mit Ausnahme der in § 15 Abs. 2 erwähnten Prüfungen Einsicht in alle Revisionsberichte der Finanzkontrolle sowie in die von externen Revisionsstellen verfassten Berichte nehmen. Die Geschäftsprüfungskommission kann mit Ausnahme der in § 15 Abs. 2 erwähnten Prüfungen Einsicht in alle Berichte gemäss § 14 Abs. 1 lit. c nehmen. \*
+<sup>1</sup> Die Finanzkontrolle teilt der geprüften Stelle die Ergebnisse ihrer Prüfung schriftlich mit; der geprüften Stelle wird Gelegenheit gegeben, zu den Prüfungsergebnissen Stellung zu nehmen, zusätzlich findet eine Schlussbesprechung statt. Bei Feststellung wesentlicher Mängel werden auch das betroffene Departement, das Finanzdepartement, das Appellationsgericht (soweit die Gerichte betroffen sind) oder die operative Gesamtleitung der betroffenen selbständigen öffentlich-rechtlichen oder privatrechtlichen Anstalt in gleicher Weise orientiert. Die Finanzkommission des Grossen Rats kann mit Ausnahme der in § 15 Abs. 2 erwähnten Prüfungen Einsicht in alle Revisionsberichte der Finanzkontrolle sowie in die von externen Revisionsstellen verfassten Berichte nehmen. Die Geschäftsprüfungskommission kann mit Ausnahme der in § 15 Abs. 2 erwähnten Prüfungen Einsicht in alle Berichte gemäss § 14 Abs. 1 lit. c nehmen. \*
 
 <sup>2</sup> Die Ergebnisse der Prüfung der Jahresrechnung und der konsolidierten Rechnung werden der Finanzkommission des Grossen Rates und dem Regierungsrat mitgeteilt. Die Ergebnisse der Prüfungen bei selbständigen öffentlich-rechtlichen und privatrechtlichen Anstalten werden auch der geprüften Anstalt, dem Finanzdepartement sowie dem zuständigen Departement zur Kenntnis gebracht. \*
 
@@ -206,7 +208,7 @@ beschliesst folgendes Gesetz:
 
 ###### § 26 Übergangsbestimmung
 
-<sup>1</sup> Der bisherige Amtsinhaber wird für die laufende Wahlperiode, welche am 31. Januar 2007 endet, in seinem Amt unter Anwendung des neuen Rechts bestätigt
+<sup>1</sup> Der bisherige Amtsinhaber wird für die laufende Wahlperiode, welche am 31. Januar 2007 endet, in seinem Amt unter Anwendung des neuen Rechts bestätigt.
 
 ###### § 27 Inkrafttreten
 
@@ -228,6 +230,7 @@ KB 20.09.2003
 | 16.04.2008 | 01.06.2008 | § 15 Abs. 3 | geändert | - |
 | 16.04.2008 | 01.06.2008 | § 16 Abs. 1 | geändert | - |
 | 16.04.2008 | 01.06.2008 | § 19 | totalrevidiert | - |
+| 15.12.2010 | 01.01.2013 | § 15 Abs. 1<sup>bis</sup> | eingefügt | - |
 | 14.03.2012 | 01.04.2012 | § 7 Abs. 2 | geändert | - |
 | 14.03.2012 | 01.04.2012 | § 7 Abs. 3 | geändert | - |
 | 14.03.2012 | 01.04.2012 | § 14 Abs. 1, lit. a) | geändert | - |
@@ -247,6 +250,7 @@ KB 20.09.2003
 | § 11 Abs. 2 | 16.04.2008 | 01.06.2008 | geändert | - |
 | § 14 Abs. 1, lit. a) | 14.03.2012 | 01.04.2012 | geändert | - |
 | § 15 Abs. 1 | 16.04.2008 | 01.06.2008 | geändert | - |
+| § 15 Abs. 1<sup>bis</sup> | 15.12.2010 | 01.01.2013 | eingefügt | - |
 | § 15 Abs. 3 | 16.04.2008 | 01.06.2008 | geändert | - |
 | § 16 Abs. 1 | 16.04.2008 | 01.06.2008 | geändert | - |
 | § 16 Abs. 2 | 14.03.2012 | 01.04.2012 | geändert | - |
