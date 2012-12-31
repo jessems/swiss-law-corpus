@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.165.1"
 title: "Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur KSW"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/132357/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/132359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23578"
 format: "pdf"
 ---
@@ -66,7 +66,7 @@ Fr. 60 bis Fr. 120
 pro Stunde, zuzüglich
 Sachkosten
 
-1. 7. 12 - 77
+1. 4. 13 - 80
 
 1
 
@@ -201,7 +201,7 @@ g. Frühstück für Begleitperson
 h. Mittagessen für Begleitperson
 i. Abendessen für Begleitperson
 
-1. 7. 12 - 77
+1. 4. 13 - 80
 
 813.165.1
 Fr. 60 bis Fr. 120
@@ -278,13 +278,11 @@ Privat
 
 § 8. 1 Für Leistungen der Kategorie ambulant Privat gemäss § 11
 der Taxordnung KSW erhebt das KSW folgende prozentuale Zuschläge
-zu den Taxen gemäss § 10 der Taxordnung KSW:
+zu den Taxen gemäss § 10 der Taxordnung KSW:7
 a. für zürcherische Patientinnen und Patienten
-20%
-b. für schweizerische Patientinnen und Patienten
-40%
-c. für ausländische Patientinnen und Patienten
-80%
+0%, kein Zuschlag
+b. für schweizerische Patientinnen und Patienten 0%, kein Zuschlag
+c. für ausländische Patientinnen und Patienten 0%, kein Zuschlag
 2 Die Rechnungsstellung für ärztliche Zusatzhonorare nach § 16
 der Taxordnung KSW bleibt vorbehalten.
 
@@ -312,8 +310,10 @@ Schweregrad der Krankheit und Verletzung bzw. der Ressourcenintensität der Beha
 stationären Spitalaufenthaltes.
 2 Gewisse Leistungen, insbesondere Palliative Care und Psychiatrie, können, entgegen der in Abs. 1 erwähnten Fallpreispauschale, nach
 tagesbezogenen Pauschalen verrechnet werden.
-§ 11.5 1 SwissDRG-Pauschale mit Basispreis für Kostengewicht SwissDRGPauschale1
+§ 11.7 1 SwissDRG-Pauschale* mit Basispreis für Kostengewicht SwissDRGPauschale
 1.0 (Baserate) für Erwachsene/Kinder beträgt:
+Für Patienten mit Wohnsitz
+
 Zürcherische
 Patientinnen
 und
@@ -333,18 +333,12 @@ Basispreis (Baserate)
 10 200
 10 200
 10 200
-2 Der Basispreis basiert auf der gültigen Swiss-DRG Version 1.0.
+2 Der Basispreis basiert auf der jeweils gültigen SwissDRG Version.
 
-1
-
-DRG ist die Abkürzung für «Diagnosis Related Groups» bzw. «diagnosebezogene (Fall)-Gruppen». Bei einer DRG-Vergütung wird jeder Patient des
-Spitals einer diagnosebezogenen Fallgruppe zugeteilt. In einer bestimmten
-Fallgruppe finden sich dann Patienten mit ähnlichen klinischen Eigenschaften
-und ähnlichem Behandlungsaufwand (Kosten). Jede DRG-Fallgruppe hat ein
-Kostengewicht, welche mit dem oben erwähnten Basispreis multipliziert den
-Rechnungsbetrag ergibt. Basis ist die jeweils gültige SwissDRG-Version.
-
-1. 7. 12 - 77
+* DRG ist die Abkürzung für «Diagnosis Related Groups» bzw. «diagnosebezogene (Fall)-Gruppen». Bei einer DRG-Vergütung wird jeder Patient des
+Spitals einer diagnosebezogenen Fallgruppe zugeteilt. In einer bestimmten Fallgruppe finden sich dann Patienten mit ähnlichen klinischen Eigenschaften und
+ähnlichem Behandlungsaufwand (Kosten). Jede DRG-Fallgruppe hat ein Kostengewicht, welche mit dem oben erwähnten Basispreis multipliziert den Rechnungsbetrag ergibt. Basis ist die jeweils gültige SwissDRG-Version.
+1. 4. 13 - 80
 
 5
 
@@ -468,9 +462,9 @@ Vollzugsverordnung zur Taxordnung KSW
 
 2 Zusätzlich werden für Nicht-KVG-pflichtige-Leistungen tagesbezogene Pauschalen verrechnet (in Fr. pro Tag):
 
-Nachsorge indiziert2
+Nachsorge indiziert*
 (Hotellerie/Betreuung)
-Nachsorge nicht indiziert3
+Nachsorge nicht indiziert**
 (Hotellerie/Betreuung
 und Pflege)
 
@@ -517,13 +511,10 @@ Verlegung eine Rückverlegung ins KSW, gilt für Verlegung und Rückverlegung Ab
 3 Abs. 1 und 2 gelten sinngemäss auch für Verlegungen zum bzw.
 Rückverlegung vom Drittspital.
 
-2
-
-Unter indizierter Nachsorge wird eine stationäre Behandlung ausserhalb des
-Kantonsspital Winterthur verstanden, welche jedoch aufgrund organisatorischer Gründe (z. B. Rehabilitation, Pflegeheim) nicht unmittelbar angetreten
-werden kann.
-3 Unter nicht indizierter Nachsorge wird ein Aufenthalt im Kantonsspital Winterthur aus persönlichen Gründen oder fehlendes Pflichtangebot der zuständigen Gemeinde verstanden.
-1. 7. 12 - 77
+* Unter indizierter Nachsorge wird eine stationäre Behandlung ausserhalb des
+Kantonsspital Winterthur verstanden, welche jedoch aufgrund organisatorischer Gründe (z. B. Rehabilitation, Pflegeheim) nicht unmittelbar angetreten werden kann.
+** Unter nicht indizierter Nachsorge wird ein Aufenthalt im Kantonsspital Winterthur aus persönlichen Gründen oder fehlendes Pflichtangebot der zuständigen Gemeinde verstanden.
+1. 4. 13 - 80
 
 7
 
@@ -547,6 +538,8 @@ seit 1. Januar 2012.
 seit 1. Januar 2012.
 6 Aufgehoben durch B vom 1. Dezember 2011 (OS 67, 118; ABl 2012, 174). In
 Kraft seit 1. Januar 2012.
+7 Fassung gemäss B vom 1. Dezember 2012 (OS 68, 94; ABl 2013-01-11). In Kraft
+seit 1. Januar 2013.
 2
 
 8
