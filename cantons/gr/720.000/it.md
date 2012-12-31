@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.000"
 title: "Steuergesetz für den Kanton Graubünden"
 lang: "it"
-version: "2011-12-01"
-source: "https://www.lexfind.ch/tolv/43276/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/43284/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8092"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ Il Cantone attua i compiti che gli vengono assegnati dalla legge federale sull'i
 9) Legge federale del 14 dic. 1990 sull'imposta federale diretta (LIFD), RS 642.11
 10) Legge federale del 13 ott. 1965 sull'imposta preventiva (LIP), RS 642.21
 
-1.1.2012
+1.1.2013
 
 1
 
@@ -130,37 +130,40 @@ del 1° marzo 2011
 
 2
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
+c)
+d)
+e)
+f)
 
 720.000
 
-c)
-
 per l'imposta supplementare secondo la legge sul conguaglio
 finanziario intercomunale 1);
-d) per l'imposta di culto; esso ammonta almeno al 9 percento e al massimo al 12 percento;
-e) per le imposte alla fonte dei comuni;
-f) per le imposte alla fonte delle Chiese riconosciute dallo Stato e dei
+per l'imposta di culto; esso ammonta almeno al 9 percento e al massimo al 12 percento;
+per le imposte alla fonte dei comuni;
+per le imposte alla fonte delle Chiese riconosciute dallo Stato e dei
 loro comuni parrocchiali.
-3 2)
-La differenza tra i tassi fiscali secondo il capoverso 2 lettere a e b, non
-può superare i dieci punti percentuali.
-4 3)
-Per l'imposta sugli utili e sul capitale è determinante il tasso fiscale valido alla fine del periodo fiscale.
+
+... 2)
+3)Per l'imposta sugli utili e sul capitale è determinante il tasso fiscale valido alla fine del periodo fiscale.
 5 4)
 Se i tassi fiscali non vengono fissati entro la fine della sessione di
 dicembre, i tassi fiscali per le imposte alla fonte dell'anno in corso fanno
 stato anche per l'anno seguente.
 6 .
 ... 5)
+3
+4
+
 Art. 4
 1 7)
-Se nel luglio di un anno civile l'indice nazionale dei prezzi al consumo VI. Imposta
-varia del tre percento o del relativo multiplo rispetto alla situazione di fine cantonale
-dicembre 2005, gli importi fissati in franchi nell'articolo 31 lettera c, semplice6) e tasso
-nell'articolo 35 capoverso 3, nell'articolo 36 lettere h e l, nell'articolo 38, fiscale
+Se nel luglio di un anno civile l'indice nazionale dei prezzi al consumo VI. Imposta canvaria del tre percento o del relativo multiplo rispetto alla situazione di fine tonale semplice e
+6)
+dicembre 2005, gli importi fissati in franchi nell'articolo 31 lettera c, tasso fiscale
+nell'articolo 35 capoverso 3, nell'articolo 36 lettere h e l, nell'articolo 38,
 nell'articolo 39, nell'articolo 40a, nell'articolo 52 capoversi 1 e 3, nell'articolo 63 capoverso 1, nell'articolo 64 capoverso 1, nell'articolo 87,
 nell'articolo 91 e nell'articolo 114 capoverso 1 per il prossimo anno
 fiscale, rispettivamente anno civile variano del tre percento oppure del
@@ -170,26 +173,22 @@ capoverso 1 a 1 000 franchi.
 2
 Per le persone giuridiche fanno stato gli importi validi alla fine del periodo fiscale.
 1) CSC 730.200
-2) Testo giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
+2) Abrogazione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
 
-2010/2011, 297; posto in vigore il 1° dicembre 2011 con DG del 1° marzo 2011
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
 3) Testo giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
-
 2010/2011, 297; posto in vigore il 1° dicembre 2011 con DG del 1° marzo 2011
 4) Testo giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
-
 2010/2011, 297; posto in vigore il 1° dicembre 2011 con DG del 1° marzo 2011
 5) Abrogazione giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
-
 2010/2011, 297; posta in vigore il 1° dicembre 2011 con DG del 1° marzo 2011
 6) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
 7) Testo giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
-
 2010/2011, 297; posto in vigore retroattivamente al 1° gennaio 2011 con DG
 del 1° marzo 2011
-1.1.2012
+1.1.2013
 
 3
 
@@ -209,8 +208,7 @@ d) ... 4)
 2 5)
 La decisione del Governo è definitiva.
 
-I. Assoggettamento
-illimitato 7)
+I. Assoggettamento illimitato 7)
 
 I.
 
@@ -254,7 +252,7 @@ AGS 2006, FUC 3413; entrata in vigore il 1° gen. 2007
 
 4
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
@@ -269,6 +267,7 @@ Non costituisce domicilio fiscale o dimora fiscale quella persona che
 soggiorna nel Cantone solo per frequentare un istituto scolastico o a scopo
 di cura e riposo e ha il proprio domicilio altrove.
 Art. 7
+1
 Le persone fisiche senza domicilio o dimora nel Cantone sono imponibili II.
 Assoggettamento
 in misura limitata in forza di appartenenza economica se:
@@ -278,7 +277,7 @@ menti d'impresa e
 fondi
 b) conducono stabilimenti d'impresa nel Cantone,
 c) hanno proprietà, usufrutto o simili diritti su fondi nel Cantone,
-d) ... 1)
+d) 1)commerciano con fondi situati nel Cantone o fungono da intermediari degli stessi.
 
 2 2)
 Per stabilimento d'impresa si intende una sede fissa di affari o di
@@ -291,41 +290,46 @@ Le persone fisiche senza domicilio o dimora in Svizzera sono imponibili 2. Altri
 imponibili
 in forza di appartenenza economica se:
 a) esercitano nel Cantone un'attività personale e ne ricevono indennità,
-b) percepiscono tantième, gettoni di presenza, indennità fisse o simili
-compensi per la loro attività quali membri dell'amministrazione o
-della direzione di persone giuridiche aventi la sede o uno
-stabilimento d'impresa nel Cantone,
+b) 3)percepiscono tantième, gettoni di presenza, indennità fisse,
+vantaggi valutabili in denaro risultanti da partecipazioni di
+collaboratore o simili compensi per la loro attività quali membri
+dell'amministrazione o della direzione di persone giuridiche aventi la
+sede o uno stabilimento d'impresa nel Cantone,
 c) sono beneficiarie o usufruttuarie di crediti garantiti da fondi situati
 nel Cantone o da titoli di pegno immobiliare posti sugli stessi,
 d) godono di pensioni, rendite o altri compensi versati in base ad un precedente rapporto di lavoro di diritto pubblico da un datore di lavoro o
 da un istituto di previdenza avente la sede o uno stabilimento
 d'impresa nel Cantone,
-e) 3)ricevono prestazioni da istituzioni della previdenza professionale
-svizzere di diritto privato o da forme riconosciute della previdenza
-individuale vincolata,
 
-1) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+1) Testo
+
+giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
 2) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-
-1.1.2012
+3) Testo giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+1.1.2013
 
 5
 
 720.000
 
 Legge sulle imposte per il Cantone dei Grigioni
-1)quali lavoratori dipendenti ricevono da un datore di lavoro avente la
+1)ricevono prestazioni da istituzioni della previdenza professionale
+svizzere di diritto privato o da forme riconosciute della previdenza
+individuale vincolata,
+f) 2)quali lavoratori dipendenti ricevono da un datore di lavoro avente la
 sua sede o il suo stabilimento d'impresa nel Cantone uno stipendio o
 altri compensi per lavoro svolto nei trasporti internazionali,
-g) 2)commerciano con fondi situati nel Cantone o fungono da intermediari degli stessi.
+g) ... 3)
 2
 Se le retribuzioni non spettano alle persone suddette bensì a terzi, questi
-ultimi sono imponibili 3) per esse.
+ultimi sono imponibili 4) per esse.
 
-f)
+e)
 
 III. Esenzione
 dall'assoggettame
@@ -338,10 +342,10 @@ V. Condizioni
 speciali
 1. Coniugi e figli
 
-Art. 8a 4)
+Art. 8a 5)
 Sono fatti salvi i privilegi fiscali concessi in base all'articolo 2 capoverso
-2 legge sullo Stato ospite 5).
-Art. 9 6)
+2 legge sullo Stato ospite 6).
+Art. 9 7)
 1
 I contribuenti parzialmente assoggettati all'imposta sul reddito e sulla sostanza nel Cantone devono l'imposta sugli elementi imponibili nel Cantone al tasso corrispondente alla totalità dei loro redditi e delle loro sostanze; importi esenti dall'imposta sono loro accordati in misura
 proporzionale.
@@ -352,46 +356,46 @@ tasso corrispondente al reddito conseguito in Svizzera e alla sostanza giacente 
 Art. 10
 Il reddito e la sostanza dei coniugi viventi di fatto e di diritto in costanza
 di matrimonio vengono addizionati senza tener conto del regime dei beni.
-2
-... 7)
-3
-... 8)
+
 1
 
 1) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 2) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-3) Modifica linguistica in italiano
-4) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
+3) Abrogazione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
 
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+4) Modifica linguistica in italiano
+5) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
 PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
 novembre 2009
-5) Legge federale del 22 giugno 2007 sui privilegi, le immunità e le facilitazioni,
+6) Legge federale del 22 giugno 2007 sui privilegi, le immunità e le facilitazioni,
 nonché sugli aiuti finanziari accordati dalla Svizzera quale Stato ospite (Legge
 sullo Stato ospite, LSO; RS 192.12)
-6) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-7) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-8) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+7) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 6
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
 ... 1)
-2)Il reddito e la sostanza del figlio soggetto all'autorità parentale o alla
+... 2)
+4
+... 3)
+5 4)
+Il reddito e la sostanza del figlio soggetto all'autorità parentale o alla
 custodia, ad eccezione del reddito proveniente da attività lucrativa e sostitutivo nonché degli utili da sostanza immobiliare, vengono aggiunti al
 titolare dell'autorità parentale o della custodia fino al termine del periodo
 fiscale che precede l'entrata nella maggiore età.
-6 3)
+6 5)
 In caso di contribuenti tassati separatamente con autorità parentale
 congiunta il Governo disciplina l'aggiunta dei fattori fiscali del figlio.
-4
-5
+2
+3
 
 Art. 11
 1
@@ -400,66 +404,66 @@ nalità giuridica
 sone senza personalità giuridica vengono aggiunti proporzionalmente a
 quelli dei partecipanti.
 2
-Se le partecipazioni sono incerte o non comprovabili, il reddito e la sostanza vengono imposti come un tutto secondo le regole valide per le persone fisiche. 4)
+Se le partecipazioni sono incerte o non comprovabili, il reddito e la sostanza vengono imposti come un tutto secondo le regole valide per le persone fisiche. 6)
 3
-... 5)
+... 7)
 4
 Le società commerciali estere e altre unioni di persone straniere senza
-personalità giuridica, che sono imponibili 6) in forza della loro appartenenza economica, versano le imposte secondo le disposizioni valide per le
+personalità giuridica, che sono imponibili 8) in forza della loro appartenenza economica, versano le imposte secondo le disposizioni valide per le
 persone giuridiche.
 Art. 12
 1
 Se il contribuente muore, i suoi eredi gli succedono nei diritti e negli 3. Successione
 nell'obbligo fisobblighi.
 cale
-2
-Gli eredi rispondono solidalmente delle imposte dovute dal testatore fino
-all'ammontare della loro sostanza acquisita compresi gli anticipi sull'eredità.
-3 7)
-Il coniuge superstite risponde con la sua parte dell'eredità e con la
-parte dell'aumento o dei beni comuni che eccede ciò che egli ottiene in
-base al diritto dei beni matrimoniali.
 
 1) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-3) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+2) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+3) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+5) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) Art. 2 DELIG; CSC 720.015
-5) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-6) Modifica linguistica in italiano
-7) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+6) Art. 2 DELIG; CSC 720.015
+7) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+8) Modifica linguistica in italiano
 
-1.1.2012
+1.1.2013
 
 7
 
 720.000
 
+Legge sulle imposte per il Cantone dei Grigioni
+Gli eredi rispondono solidalmente delle imposte dovute dal testatore fino
+all'ammontare della loro sostanza acquisita compresi gli anticipi sull'eredità.
+3 1)
+Il coniuge superstite risponde con la sua parte dell'eredità e con la
+parte dell'aumento o dei beni comuni che eccede ciò che egli ottiene in
+base al diritto dei beni matrimoniali.
+2
+
 4. Responsabilità
 e corresponsabilità fiscale
 
-5. Imposizione
-secondo il
-dispendio
-a. Presupposti
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-Art. 13 1)
+Art. 13 2)
 1
 Per i periodi fiscali in cui vengono tassati in comune, i coniugi rispondono solidalmente per l'imposta complessiva. Ogni coniuge risponde
 tuttavia solo per la sua quota dell'imposta complessiva, se l'altro coniuge è
 insolvente.
-2 2)
+2 3)
 I titolari dell'autorità parentale rispondono solidalmente per quella
 quota dell'imposta complessiva che risulta dal reddito e dalla sostanza del
 figlio.
 3
 Rispondono solidalmente con il contribuente:
-a) 3)i figli soggetti all'autorità parentale fino all'ammontare della quota
+a) 4)i figli soggetti all'autorità parentale fino all'ammontare della quota
 dell'imposta complessiva che li concerne,
 b) i soci abitanti in Svizzera di una società semplice, di una società in
 nome collettivo o di una società in accomandita delle imposte dei
@@ -472,31 +476,35 @@ stabilimenti d'impresa nel Cantone, dell'alienazione o della realizzazione di fo
 ricavo netto,
 e) l'amministratore della successione nominato d'ufficio o designato dagli eredi e l'esecutore testamentario fino all'ammontare dell'eredità
 netta,
-f) 4)giusta l'articolo 176 il terzo partecipante per il ricupero d'imposta
+f) 5)giusta l'articolo 176 il terzo partecipante per il ricupero d'imposta
 fino a concorrenza dell'imposta sottratta,
-g) 5)i compratori e i venditori di immobili siti nel Cantone, fino a
-concorrenza del tre percento del prezzo d'acquisto, per le imposte dovute da un mediatore per tale attività, quando quest'ultimo non ha
-domicilio fiscale in Svizzera.
-Art. 14 6)
-1
-Le persone fisiche che per la prima volta o dopo un'assenza di almeno
-dieci anni eleggono domicilio o dimora fiscale in Svizzera senza esercitarvi alcuna attività lucrativa, hanno il diritto di versare un'imposta se1) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+g) 6)i compratori e i venditori di immobili siti nel Cantone, fino a
+concorrenza del tre percento del prezzo d'acquisto, per le imposte do1) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+2) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+6) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-6) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 8
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
+vute da un mediatore per tale attività, quando quest'ultimo non ha
+domicilio fiscale in Svizzera.
+Art. 14 1)
+1
+Le persone fisiche che per la prima volta o dopo un'assenza di almeno 5. Imposizione
+il
+dieci anni eleggono domicilio o dimora fiscale in Svizzera senza eserci- secondo
+dispendio
+tarvi alcuna attività lucrativa, hanno il diritto di versare un'imposta se- a. Presupposti
 condo il dispendio al posto dell'imposta sul reddito e sulla sostanza fino
 alla fine del periodo fiscale in corso.
 2
@@ -518,7 +526,7 @@ doppia imposizione stipulata dalla Svizzera pretende l'esonero totale
 o parziale oppure la restituzione di imposte straniere prelevate alla
 fonte.
 3
-… 1)
+… 2)
 
 2.
 
@@ -529,7 +537,20 @@ Art. 16
 Sono soggette all'imposta sul reddito tutte le entrate ricorrenti e una tan- I. Entrate imponibili
 tum.
 1. In genere
-2 2)
+
+1) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+2) Abrogazione giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
+
+2010/2011, 297; posta in vigore retroattivamente al 1° gennaio 2011 con DG del
+1° marzo 2011
+1.1.2013
+
+9
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
+2 1)
 Sono imponibili anche le entrate in natura, soprattutto il vitto e l'alloggio gratuiti, e il valore di prodotti e merci della propria azienda consumati
 in proprio; esse vengono valutate in base al loro valore di mercato.
 3
@@ -537,78 +558,141 @@ Il reddito viene stimato per lo meno secondo il dispendio delle persone
 che ne vivono. Al contribuente resta riservata la prova che il dispendio è
 stato finanziato da entrate esenti da imposta o da sostanza.
 
-1) Abrogazione giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
-
-2010/2011, 297; posta in vigore retroattivamente al 1° gennaio 2011 con DG del
-1° marzo 2011
-2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-1.1.2012
-
-9
-
-720.000
-
 2. Da attività
-lucrativa dipendente
-
-3. Da attività
-lucrativa indipendente
+lucrativa
+dipendente
 a. Principio
+
+b. Partecipazioni
+di collaboratore
+
+c. Proventi di
+partecipazioni
+vere e proprie di
+collaboratore
+
+Art. 17 2)
+Sono soggette all'imposta tutte le entrate derivanti da un rapporto di lavoro comprese le entrate accessorie quali le indennità per prestazioni speciali, le provvigioni, i supplementi, i regali per anzianità di servizio e
+ricorrenze, le gratifiche, le mance, i tantième, i vantaggi valutabili in
+denaro risultanti da partecipazioni di collaboratore e altri vantaggi valutabili in denaro.
+Art. 17a 3)
+1
+Sono considerate partecipazioni vere e proprie di collaboratore:
+a) le azioni, i buoni di godimento, i certificati di partecipazione, le quote
+di società cooperative o partecipazioni di altro genere che il datore di
+lavoro, la sua società madre o un'altra società del gruppo distribuisce
+ai collaboratori;
+b) le opzioni per l'acquisto di partecipazioni di cui alla lettera a.
+2
+Sono considerate partecipazioni improprie dei collaboratori le aspettative
+di meri indennizzi in contanti.
+Art. 17b 4)
+I vantaggi valutabili in denaro risultanti da partecipazioni vere e proprie
+di collaboratore, ad eccezione di quelli risultanti da opzioni bloccate o non
+quotate in borsa, sono imponibili al momento dell'acquisto come reddito
+da attività lucrativa dipendente. La prestazione imponibile corrisponde al
+valore venale della partecipazione diminuito di un eventuale prezzo
+d'acquisto.
+1
+
+1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+3) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+4) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+2) Testo
+
+10
+
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
-Art. 17
-Sono soggette all'imposta tutte le entrate derivanti da un rapporto di lavoro comprese le entrate accessorie quali le indennità per prestazioni speciali, le provvigioni, i supplementi, i regali per anzianità di servizio e
-ricorrenze, le gratifiche, le mance, i tantième e altri vantaggi valutabili in
-denaro.
+720.000
+
+Per il calcolo della prestazione imponibile relativa alle azioni di
+collaboratore si tiene conto dei termini di attesa accordando uno sconto
+del 6 per cento per anno di attesa sul valore venale delle azioni. Lo sconto
+si applica per dieci anni al massimo.
+3
+I vantaggi valutabili in denaro risultanti da opzioni di collaboratore bloccate o non quotate in borsa sono imponibili al momento dell'esercizio
+delle opzioni medesime. La prestazione imponibile corrisponde al valore
+venale dell'azione al momento dell'esercizio, diminuito del prezzo di
+esercizio.
+2
+
+Art. 17c 1)
+I vantaggi valutabili in denaro risultanti da partecipazioni improprie di d. Proventi di
+collaboratore (art. 17a cpv. 2) sono imponibili al momento in cui si realiz- partecipazioni
+improprie di
+zano.
+collaboratore
+Art. 17d 2)
+Se il contribuente non aveva domicilio o dimora fiscale in Svizzera du- e. Imposizione
+rante l'intero periodo tra l'acquisto e la nascita del diritto d'esercizio delle proporzionale
+opzioni di collaboratore bloccate (art. 17b cpv. 3), i vantaggi valutabili in
+denaro risultanti da tali opzioni sono imponibili proporzionalmente al rapporto tra l'intero periodo e il periodo effettivamente trascorso in Svizzera.
 Art. 18
 1
-Sono soggette all'imposta tutte le entrate derivanti dall'esercizio di
-un'azienda commerciale, industriale, artigianale, agricola e forestale, da
+Sono soggette all'imposta tutte le entrate derivanti dall'esercizio di 3. Da attività
+indipenun'azienda commerciale, industriale, artigianale, agricola e forestale, da lucrativa
+dente
 una libera professione e da ogni altra attività lucrativa indipendente.
-2 1)
+a. Principio
+2 3)
 Sono considerate entrate derivanti da attività lucrativa indipendente
-anche tutti gli utili in capitale 2) ottenuti con l'alienazione, la realizzazione
+anche tutti gli utili in capitale 4) ottenuti con l'alienazione, la realizzazione
 o la rivalutazione contabile della sostanza commerciale. Sono parificati
 all'alienazione il trasferimento di sostanza commerciale nella sostanza privata e lo spostamento intero o parziale dell'attività lucrativa fuori dalla
 Svizzera. Vengono considerate sostanze commerciali tutti i valori patrimoniali che servono del tutto o prevalentemente all'attività lucrativa indipendente; lo stesso vale per partecipazioni di almeno il 20 percento al capitale
 azionario o sociale di una società di capitali o società cooperativa per
-quanto il proprietario le dichiari quale sostanza commerciale al momento
-dell'acquisto.
-3 .
-... 3)
-4 4)
-È considerata attività lucrativa indipendente anche l'alienazione di beni, segnatamente di titoli e immobili, nella misura in cui l'alienazione non
-avvenga nel quadro della semplice amministrazione della propria sostanza.
-5 5)
-Per i contribuenti che tengono una contabilità regolare fa stato per
-analogia l'articolo 79.
+1) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
 
-1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-2) Art. 3 DELIG; CSC 720.015
-3) Abrogazione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+2) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+4) Art. 3 DELIG; CSC 720.015
+1.1.2013
 
-PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
-novembre 2010
-4) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-
-10
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
+11
 
 720.000
 
-Art. 18a 1)
+Legge sulle imposte per il Cantone dei Grigioni
+quanto il proprietario le dichiari quale sostanza commerciale al momento
+dell'acquisto.
+3 .
+... 1)
+4 2)
+È considerata attività lucrativa indipendente anche l'alienazione di beni, segnatamente di titoli e immobili, nella misura in cui l'alienazione non
+avvenga nel quadro della semplice amministrazione della propria sostanza.
+5 3)
+Per i contribuenti che tengono una contabilità regolare fa stato per
+analogia l'articolo 79.
+
+b. Imposizione
+parziale nella
+sostanza commerciale
+
+c. Fattispecie che
+giustificano un
+differimento
+
+Art. 18a 4)
 1
-Al fine di attenuare la doppia imposizione economica in caso di b. Imposizione
-nella
-partecipazioni determinanti, i dividendi, le quote di utili, le eccedenze di parziale
-sostanza comliquidazione come pure le prestazioni valutabili in denaro provenienti da merciale
+Al fine di attenuare la doppia imposizione economica in caso di
+partecipazioni determinanti, i dividendi, le quote di utili, le eccedenze di
+liquidazione come pure le prestazioni valutabili in denaro provenienti da
 azioni, quote in società a garanzia limitata o in società cooperative e buoni
 di partecipazione, nonché gli utili conseguiti con l'alienazione di tali diritti
 di partecipazione sono imponibili in ragione del 50 percento, dopo deduzione degli oneri imputabili, se questi diritti di partecipazione rappresentano almeno il 10 percento del capitale azionario o sociale di una società
@@ -617,15 +701,35 @@ di capitali o di una società cooperativa.
 L'imposizione parziale degli utili conseguiti con l'alienazione è concessa
 soltanto se i diritti di partecipazione alienati erano, per almeno un anno, di
 proprietà del contribuente o dell'impresa di persone.
-Art. 18b 2)
+Art. 18b 5)
 1
-Se un immobile dell'attivo immobilizzato è trasferito dalla sostanza com- c. Fattispecie che
-un
-merciale nella sostanza privata, il contribuente può chiedere che al mo- giustificano
-differimento
-mento del trasferimento sia imposta la sola differenza fra i costi d'investimento e il valore determinante ai fini dell'imposta sul reddito. In questo
+Se un immobile dell'attivo immobilizzato è trasferito dalla sostanza commerciale nella sostanza privata, il contribuente può chiedere che al momento del trasferimento sia imposta la sola differenza fra i costi d'investimento e il valore determinante ai fini dell'imposta sul reddito. In questo
 caso, i costi d'investimento sono considerati nuovo valore determinante ai
-fini dell'imposta sul reddito e l'imposizione delle altre riserve occulte a titolo di reddito da attività indipendente è differita sino al momento
+fini dell'imposta sul reddito e l'imposizione delle altre riserve occulte a ti-
+
+1) Abrogazione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
+
+PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
+novembre 2010
+2) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+3) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+4) Introduzione giusta DGC del 21 ottobre 2008; M del 24 giugno 2008, 245; PGC
+2008/2009, 273; posta in vigore retroattivamente al 1° gennaio 2009 con DG
+del 3 febbraio 2009
+5) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
+PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
+novembre 2010
+
+12
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
+tolo di reddito da attività indipendente è differita sino al momento
 dell'alienazione dell'immobile.
 2
 L'affitto di un'azienda commerciale è considerato trasferimento nella sostanza privata solo su domanda del contribuente.
@@ -634,42 +738,19 @@ Se in caso di divisione ereditaria l'azienda commerciale non è proseguita
 da tutti gli eredi, su domanda degli eredi che riprendono l'azienda
 l'imposizione delle riserve occulte è differita sino al momento della loro
 realizzazione, purché la ripresa avvenga ai valori fino a quel momento determinanti ai fini dell'imposta sul reddito.
-Art.
-
-19 3)
-d. Agricoltura 4)
-
-1) Introduzione giusta DGC del 21 ottobre 2008; M del 24 giugno 2008, 245; PGC
-
-2008/2009, 273; posta in vigore retroattivamente al 1° gennaio 2009 con DG
-del 3 febbraio 2009
-2) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
-PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
-novembre 2010
-3) Testo giusta decreto popolare del 10 marzo 1996; vedi nota all'art. 1
-4) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
-2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
-2010
-1.1.2012
-
-11
-
-720.000
-
-Legge sulle imposte per il Cantone dei Grigioni
-Il reddito agricolo deve essere tassato secondo il risultato della contabilità o in base a distinte ai sensi dell'articolo 127 capoverso 3.
+Art. 19 1)
+1
+Il reddito agricolo deve essere tassato secondo il risultato della contabi- d. Agricoltura 2)
+lità o in base a distinte ai sensi dell'articolo 127 capoverso 3.
 2
-... 1)
+... 3)
 3
 Gli utili provenienti dall'alienazione, realizzazione e rivalutazione contabile di fondi agricoli e forestali vengono aggiunti alle entrate imponibili
 solo fino all'ammontare dei costi d'investimento.
+Art. 20 4)
 1
-
-e. Ristrutturazioni 3)
-
-Art. 20 2)
-Le riserve occulte di un'impresa di persone (ditta individuale, società di
-persone) non sono imponibili nell'ambito di ristrutturazioni, in particolare
+Le riserve occulte di un'impresa di persone (ditta individuale, società di e. Ristruttura5)
+persone) non sono imponibili nell'ambito di ristrutturazioni, in particolare zioni
 in caso di fusione, di scissione o di trasformazione, se l'impresa rimane
 assoggettata all'imposta in Svizzera e gli elementi fino ad allora determinanti per l'imposta sul reddito vengono ripresi:
 a) in caso di trasferimento di beni a un'altra impresa di persone;
@@ -681,6 +762,24 @@ ristrutturazioni ai sensi dell'articolo 83 capoverso 1 o di concentrazioni avent
 Nell'ambito di una ristrutturazione ai sensi del capoverso 1 lettera b, le
 riserve occulte trasferite sono tassate a posteriori secondo la procedura di
 cui all'articolo 145 e segg., se nei cinque anni seguenti la ristrutturazione
+1) Testo giusta decreto popolare del 10 marzo 1996; vedi nota all'art. 1
+2) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+
+2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
+2010
+3) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+4) Testo giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC 2005/2006,
+543; posto in vigore retroattivamente al 1° gen. 2006 con DG del 13 feb. 2006
+5) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
+2010
+1.1.2013
+
+13
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
 diritti di partecipazione o societari sono alienati a un prezzo superiore al
 valore fiscalmente determinante del capitale proprio trasferito; la persona
 giuridica può in tal caso far valere corrispondenti riserve occulte già tassate come utili.
@@ -689,30 +788,15 @@ Se riserve occulte vengono trasferite ad un'impresa esente da imposta o
 ad una persona giuridica tassata secondo gli articoli 89–89b, l'imposizione
 avviene tramite le riserve occulte. Fanno eccezione le riserve occulte sugli
 immobili.
-1
 
-1) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-2) Testo giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC 2005/2006,
-
-543; posto in vigore retroattivamente al 1° gen. 2006 con DG del 13 feb. 2006
-3) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
-
-2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
-2010
-
-12
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-720.000
+4. Da sostanza
+mobile
+a. In generale 1)
 
 Art. 21
 1
-Sono imponibili i proventi derivanti da sostanza mobile e specialmente: 4. Da sostanza
-mobile
-a) 2)gli interessi su averi incluso il reddito proveniente dall'alienazione a. In generale 1)
+Sono imponibili i proventi derivanti da sostanza mobile e specialmente:
+a) 2)gli interessi su averi incluso il reddito proveniente dall'alienazione
 o dal rimborso di obbligazioni preponderantemente a interesse unico
 (obbligazioni a interesse globale, obbligazioni a cedola zero), versato
 al portatore,
@@ -730,10 +814,6 @@ f) 5)i proventi da quote di partecipazione a investimenti collettivi di
 capitale conformemente alla legge sugli investimenti collettivi 6 ),
 nella misura in cui la totalità dei proventi dell'investimento collettivo
 di capitale supera i proventi del possesso fondiario diretto.
-2 7)
-Il rimborso degli apporti, dell'aggio e dei pagamenti suppletivi forniti
-dai titolari dei diritti di partecipazione dopo il 31 dicembre 1996 è trattato
-in modo identico al rimborso del capitale azionario o sociale.
 
 1) Testo giusta DGC del 21 ottobre 2008; M del 24 giugno 2008, 245; PGC
 
@@ -749,27 +829,30 @@ del 3 febbraio 2009
 410; posto in vigore retroattivamente al 1° gen. 2007 con DG del 6 feb. 2007
 6) Legge federale del 23 giu. 2006 sugli investimenti collettivi di capitale (Legge
 sugli investimenti collettivi, LICol; RS 951.31)
-7) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
-2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
-2010
-1.1.2012
 
-13
+14
 
-720.000
-
-b. Imposizione
-parziale nella
-sostanza privata
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
-Art. 21a 1)
-Al fine di attenuare la doppia imposizione economica in caso di partecipazioni determinanti, i dividendi, le quote di utili, le eccedenze di liquidazione come pure le prestazioni valutabili in denaro provenienti da azioni,
+720.000
+
+2 1)
+Il rimborso degli apporti, dell'aggio e dei pagamenti suppletivi forniti
+dai titolari dei diritti di partecipazione dopo il 31 dicembre 1996 è trattato
+in modo identico al rimborso del capitale azionario o sociale.
+
+Art. 21a 2)
+Al fine di attenuare la doppia imposizione economica in caso di partecipa- b. Imposizione
+nella
+zioni determinanti, i dividendi, le quote di utili, le eccedenze di liquida- parziale
+sostanza privata
+zione come pure le prestazioni valutabili in denaro provenienti da azioni,
 quote in società a garanzia limitata o in società cooperative e buoni di
 partecipazione sono imponibili in ragione del 60 percento se questi diritti
 di partecipazione rappresentano almeno il 10 percento del capitale azionario o sociale di una società di capitali o di una società cooperativa.
-Art. 21b 2)
+Art. 21b 3)
 1
 È considerato reddito da sostanza anche:
 a) il ricavo della vendita di una partecipazione del 20 percento almeno
@@ -784,6 +867,23 @@ una società cooperativa, dal patrimonio privato a quello commerciale
 di un'impresa di persone o di una persona giuridica in cui, dopo il trasferimento, il venditore o il conferente partecipa in ragione di almeno
 il 50 percento al capitale, per quanto il totale della controprestazione
 ricevuta superi il valore nominale della partecipazione trasferita.
+1) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+
+2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
+2010
+2) Introduzione giusta DGC del 21 ottobre 2008; M del 24 giugno 2008, 245; PGC
+2008/2009, 273; posta in vigore retroattivamente al 1° gennaio 2009 con DG
+del 3 febbraio 2009
+3) Introduzione giusta DGC del 17 ottobre 2006; M dell'8 agosto 2006, 1155; PGC
+2006/2007, 410; posta in vigore il 1° gennaio 2008 con DG del 16 ottobre 2007;
+nuova numerazione dell'articolo in seguito all'introduzione dell'art. 21a
+1.1.2013
+
+15
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
 Questa regola si applica per analogia anche nel caso in cui diversi
 partecipanti attuino il trasferimento in comune.
 2
@@ -791,27 +891,11 @@ Vi è collaborazione ai sensi del capoverso 1 lettera a quando il venditore
 sa o è tenuto a sapere che per finanziare il prezzo d'acquisto dalla società
 vengono prelevati mezzi a fondo perso.
 
-1) Introduzione giusta DGC del 21 ottobre 2008; M del 24 giugno 2008, 245; PGC
-
-2008/2009, 273; posta in vigore retroattivamente al 1° gennaio 2009 con DG
-del 3 febbraio 2009
-2) Introduzione giusta DGC del 17 ottobre 2006; M dell'8 agosto 2006, 1155; PGC
-2006/2007, 410; posta in vigore il 1° gennaio 2008 con DG del 16 ottobre 2007;
-nuova numerazione dell'articolo in seguito all'introduzione dell'art. 21a
-
-14
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-720.000
+5. Da sostanza
+immobile
 
 Art. 22
-1
-Sono imponibili i proventi derivanti da sostanza immobile e special- 5. Da sostanza
-immobile
-mente:
+Sono imponibili i proventi derivanti da sostanza immobile e specialmente:
 a) le entrate da locazione, affitto, usufrutto o altra utilizzazione;
 b) il valore locativo di fabbricati o parti di fabbricati che il contribuente
 riserva per uso proprio in qualità di proprietario o usufruttuario;
@@ -833,14 +917,6 @@ locativo proprio dell'abitazione principale. 5)
 Il valore locativo giusta il capoverso 1 lettera b) è imponibile anche
 quando il fondo è dato in locazione o affitto ad una persona, con la quale
 s'intrattengono stretti rapporti, ad una pigione considerevolmente divergente dal valore locativo di mercato.
-Art. 23 7)
-Sono imponibili tutti i proventi dall'assicurazione vecchiaia, superstiti e 6. Proventi da
-invalidità, da istituzioni di previdenza professionale e da forme ricono- previdenza
-sciute di previdenza individuale vincolata, comprese le liquidazioni in
-capitale e il rimborso dei versamenti, premi e contributi.
-2
-Le rendite vitalizie nonché i proventi da vitalizi sono imponibili nella
-misura del 40 percento.
 1
 
 1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
@@ -857,133 +933,71 @@ gen. 2008
 6) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b; nuova
 numerazione del capoverso (finora cpv. 3) con l'introduzione dei cpv. 2 e 4 il 1°
 gen. 2008
-7) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-1.1.2012
 
-15
+16
 
-720.000
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
+720.000
+
+Art. 23 1)
+1
+Sono imponibili tutti i proventi dall'assicurazione vecchiaia, superstiti e 6. Proventi da
+invalidità, da istituzioni di previdenza professionale e da forme ricono- previdenza
+sciute di previdenza individuale vincolata, comprese le liquidazioni in
+capitale e il rimborso dei versamenti, premi e contributi.
+2
+Le rendite vitalizie nonché i proventi da vitalizi sono imponibili nella
+misura del 40 percento.
 3
+... 2)
+Art.
 
-7. Altre entrate
-
-... 1)
+24 3)
 
 Art.
 
-24 2)
+25 4)
 
 Art.
 
-25 3)
+26 5)
 
 Art.
 
-26 4)
+27 6)
 
 Art.
 
-27 5)
-
-Art.
-
-28 6)
+28 7)
 
 Art. 29
+7. Altre entrate
 Sono imponibili quali altre entrate specialmente:
 a) i versamenti in capitale da assicurazioni di persone, dopo deduzione
 di un eventuale valore di riscatto oppure della somma spettante al
 beneficiario di un'assicurazione con diritto di riscatto alla scadenza
 della stessa nonché delle partecipazioni alle eccedenze,
-b) 7)i proventi da assicurazioni di capitali con premio unico suscettibili
+b) 8)i proventi da assicurazioni di capitali con premio unico suscettibili
 di riscatto in caso di sopravvivenza o di riscatto, tranne che se queste
 assicurazioni di capitale servono alla previdenza. Serve alla
 previdenza il versamento della prestazione assicurativa dopo i 60
 anni compiuti dell'assicurato in base ad un rapporto contrattuale che
 dura da almeno cinque anni, il quale è stato contratto prima del
 compimento del 66esimo anno di età,
-c) 8)i versamenti in capitale da altre assicurazioni, se la somma
-assicurata non serve da compenso per un danno patrimoniale
-subentrato,
-d) 9)le prestazioni da istituzioni della previdenza professionale, da
-forme riconosciute della previdenza individuale vincolata e da
-polizze di libero passaggio nonché da pagamenti dello stesso genere
-del datore di lavoro,
 
-1) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-2) Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 3) Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 4) Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 5) Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 6) Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-7) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-8) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-9) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+7) Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+8) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-16
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-e)
-f)
-g)
-h)
-
-720.000
-
-1)tutte le altre entrate che sostituiscono quelle provenienti da attività
-lucrativa comprese le indennità per perdita di guadagno,
-2)le indennità per la cessazione o l'omissione di un'attività e per il
-non esercizio di un diritto,
-3)le entrate derivanti da concorsi, lotterie e manifestazioni simili a
-lotterie,
-4)gli alimenti che il coniuge separato o divorziato riceve per se stesso
-nonché gli alimenti che un genitore riceve per i figli sotto la sua autorità o custodia.
-
-Art. 30
-II. Entrate esenti
-Non sono soggetti all'imposta sul reddito:
-da imposta
-a) il patrimonio ricevuto per eredità, legato, donazione o per
-liquidazione dei rapporti patrimoniali tra coniugi,
-b) il ricavo da diritti d'opzione, ove i diritti patrimoniali appartengano
-alla sostanza privata,
-c) 5)le entrate da diritti di quote delle corporazioni,
-d) 6)i pagamenti di assicurazioni e di casse assistenziali
-comprovatamente destinati a coprire le spese mediche, ospedaliere o
-di cura che vengono usati a tale scopo,
-e) 7)i versamenti in capitale ricevuti al momento di assumere un nuovo
-impiego dal datore di lavoro o da un istituto di previdenza per il
-personale, se il beneficiario entro un anno li usa per riscattare
-l'adesione a un istituto di previdenza per il personale oppure per
-l'acquisto di una polizza di libero passaggio,
-f) 8)gli aiuti ricevuti da fondi pubblici o privati necessari al
-sostentamento,
-g) 9)le prestazioni per l'adempimento di obblighi legati al diritto di
-famiglia, eccettuati gli alimenti giusta l'articolo 29 lettera h),
-h) 10)il soldo per servizio militare, di protezione civile e dei pompieri,
-11)i compensi per la contribuzione alle spese e dei lavori domestici
-i)
-che non sono stati dedotti dai genitori o nonni nelle precedenti
-tassazioni ordinarie,
-1) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-2) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-3) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-6) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-7) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-8) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-9) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-10) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-11) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-
-1.1.2012
+1.1.2013
 
 17
 
@@ -991,215 +1005,317 @@ tassazioni ordinarie,
 
 Legge sulle imposte per il Cantone dei Grigioni
 
-k)
-l)
+c)
+d)
 
-1)i pagamenti di somme per riparazione morale,
-2)le
+e)
+f)
+g)
+h)
 
-entrate in base alla legislazione federale sulle prestazioni
-complementari all'assicurazione per la vecchiaia, i superstiti e
-l'invalidità nonché altre prestazioni complementari dell'ente pubblico,
-m) 3)gli utili conseguiti con giochi d'azzardo praticati in case da gioco ai
-sensi della legge sulle case da gioco.
+II. Entrate esenti
+da imposta
 
-III. Accertamento
-del reddito netto
-1. In caso di attività lucrativa
-dipendente
+1)i versamenti in capitale da altre assicurazioni, se la somma
+assicurata non serve da compenso per un danno patrimoniale
+subentrato,
+2)le prestazioni da istituzioni della previdenza professionale, da
+forme riconosciute della previdenza individuale vincolata e da
+polizze di libero passaggio nonché da pagamenti dello stesso genere
+del datore di lavoro,
+3)tutte le altre entrate che sostituiscono quelle provenienti da attività
+lucrativa comprese le indennità per perdita di guadagno,
+4)le indennità per la cessazione o l'omissione di un'attività e per il
+non esercizio di un diritto,
+5)le entrate derivanti da concorsi, lotterie e manifestazioni simili a
+lotterie,
+6)gli alimenti che il coniuge separato o divorziato riceve per se stesso
+nonché gli alimenti che un genitore riceve per i figli sotto la sua autorità o custodia.
 
-2. In caso di attività lucrativa
-indipendente
-a. In genere
-
-Art. 31
-1
-Chi svolge attività lucrativa dipendente può dedurre come spese professionali:
-a) le spese necessarie di trasporto dal luogo di domicilio al luogo di lavoro e viceversa,
-b) le spese in più necessarie per il vitto e l'alloggio lontano dal luogo di
-domicilio e in caso di turni di lavoro,
-c) 4)le altre spese necessarie all'esercizio della professione, comprese le
-spese di perfezionamento direttamente congiunte con tale professione, in misura del 10 percento delle entrate da attività lucrativa, al
-minimo 1 200 franchi, al massimo comunque 3 000 franchi; invece di
-questa deduzione il contribuente può far valere le effettive spese
-necessarie comprovandole,
-d) 5)le necessarie spese di riqualificazione.
-2
-Per i gettoni di presenza e simili entrate il Governo fissa un limite
-d'esenzione d'imposta nonché un importo forfettario a titolo di spese per
-conseguire gli utili. 6)
-Art. 32
-1
-Chi svolge attività lucrativa indipendente può dedurre le spese aziendali
-o professionali motivate e specialmente:
-a) gli ammortamenti comprovati per diminuzioni di valore della sostanza commerciale 7);
-
+Art. 30
+Non sono soggetti all'imposta sul reddito:
+a) il patrimonio ricevuto per eredità, legato, donazione o per
+liquidazione dei rapporti patrimoniali tra coniugi,
+b) il ricavo da diritti d'opzione, ove i diritti patrimoniali appartengano
+alla sostanza privata,
+c) 7)le entrate da diritti di quote delle corporazioni,
+d) 8)i pagamenti di assicurazioni e di casse assistenziali
+comprovatamente destinati a coprire le spese mediche, ospedaliere o
+di cura che vengono usati a tale scopo,
+e) 9)i versamenti in capitale ricevuti al momento di assumere un nuovo
+impiego dal datore di lavoro o da un istituto di previdenza per il
+personale, se il beneficiario entro un anno li usa per riscattare
+l'adesione a un istituto di previdenza per il personale oppure per
+l'acquisto di una polizza di libero passaggio,
+f) 10)gli aiuti ricevuti da fondi pubblici o privati necessari al
+sostentamento,
 1) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 2) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-3) Introduzione giusta art. 14 n. 2 della legge sugli apparecchi automatici da gioco
-
-e sugli esercizi da gioco, CSC 935.600
-4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-5) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-6) Art. 11 DELIG; CSC 720.015
-7) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Geschäftsvermögen» = sostanza commerciale)
+3) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+4) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+5) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+6) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+7) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+8) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+9) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+10) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 18
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
+g)
+h)
+
 720.000
 
-b)
+1)le prestazioni per l'adempimento di obblighi legati al diritto di
+famiglia, eccettuati gli alimenti giusta l'articolo 29 lettera h),
+2)il soldo per servizio militare e di protezione civile,
 
-gli accantonamenti per impegni il cui importo non è ancora definito
-oppure per altri rischi di perdite imminenti esistenti durante l'esercizio commerciale 1),
-c) 2)le riserve per future spese di ricerca e sviluppo nel quadro delle disposizioni esecutive 3) del Governo, 4)
-d) 5)le perdite di sostanza commerciale 6) subentrate e contabilizzate,
-e) 7)i contributi periodici e una tantum, versati nel quadro della legge
-federale sulla previdenza professionale per la vecchiaia, i superstiti e
-l'invalidità (LPP) 8), a istituzioni di previdenza a favore del proprio
-personale, per quanto sia escluso qualsiasi impiego contrario allo
-scopo,
-f) 9)gli interessi su debiti commerciali nonché gli interessi relativi a
-partecipazioni giusta l'articolo 18 capoverso 2.
-2 10)
-Non sono deducibili retribuzioni corruttive ai sensi del diritto penale
-svizzero fatte a pubblici ufficiali svizzeri o stranieri.
-Art. 33
-1 11)
-In caso di sostituzione di immobilizzi necessari all'azienda, le riserve b. Sostituzione di
-occulte possono essere trasferite su beni sostitutivi se questi beni sono beni
-parimenti necessari all'azienda. Rimane salva l'imposizione in caso di
-sostituzione di immobili con beni mobili.
-2 12)
-È escluso il trasferimento di riserve occulte dalla Svizzera.
-3
-Se la sostituzione dei beni non viene effettuata nello stesso esercizio
-commerciale 13) anno d'esercizio, può venir costituito un accantonamento
-1) La versione italiana adotta una nuova terminologia conforme a quella federale
+hbis) 3)il soldo dei pompieri di milizia fino all'importo di 5 000 franchi
+all'anno per prestazioni in relazione all'adempimento dei compiti fondamentali del corpo pompieri (esercitazioni, servizi di picchetto,
+corsi, ispezioni e interventi per salvataggio, lotta contro gli incendi,
+difesa generale dai danni, lotta contro i sinistri in generale e contro i
+sinistri provocati da elementi naturali e simili); sono escluse le indennità forfetarie ai quadri, le indennità di funzione, le indennità per i lavori amministrativi e le indennità per servizi prestati volontariamente
+dal corpo pompieri,
+4)i compensi per la contribuzione alle spese e dei lavori domestici
+i)
+che non sono stati dedotti dai genitori o nonni nelle precedenti
+tassazioni ordinarie,
+k) 5)i pagamenti di somme per riparazione morale,
+6)le entrate in base alla legislazione federale sulle prestazioni
+l)
+complementari all'assicurazione per la vecchiaia, i superstiti e
+l'invalidità nonché altre prestazioni complementari dell'ente pubblico,
+m) 7)gli utili conseguiti con giochi d'azzardo praticati in case da gioco ai
+sensi della legge sulle case da gioco.
+Art. 31
+1
+Chi svolge attività lucrativa dipendente può dedurre come spese pro- III. Accertamento
+del reddito netto
+fessionali:
+1. In caso di attia) le spese necessarie di trasporto dal luogo di domicilio al luogo di la- vità lucrativa
+dipendente
+voro e viceversa,
+b) le spese in più necessarie per il vitto e l'alloggio lontano dal luogo di
+domicilio e in caso di turni di lavoro,
 
-(«Geschäftsjahr» = esercizio commerciale)
-2) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-3) La versione italiana adotta una nuova terminologia conforme a quella federale
+1) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+2) Testo
 
-(«Ausführungsbestimmungen» = disposizioni esecutive)
-4) Art. 12 e segg. DELIG; CSC 720.015
+giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+3) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+4) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 5) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-6) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Geschäftsvermögen» = sostanza commerciale)
-7) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-8) RS 831.40
-9) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-10) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
-
-2004/2005, 157; posto in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-11) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
-
-2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
-2010
-12) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-13) La versione italiana adotta una nuova terminologia conforme a quella federale
-(«Geschäftsjahr» = esercizio commerciale)
-1.1.2012
+6) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+7) Introduzione giusta art. 14 n. 2 della legge sugli apparecchi automatici da gioco
+e sugli esercizi da gioco, CSC 935.600
+1.1.2013
 
 19
 
 720.000
 
 Legge sulle imposte per il Cantone dei Grigioni
-nell'ambito delle riserve occulte 1), che di regola deve essere impiegato
-entro due anni 2) per l'ammortamento del bene sostituito oppure accreditato al conto profitti e perdite.
-4 3)
-Sono considerati necessari all'azienda solo gli immobilizzi che servono
-direttamente all'esercizio; sono esclusi in particolare gli elementi patrimoniali che servono all'azienda unicamente come investimento patrimoniale o solo attraverso il loro reddito.
-
-c. Deduzione
-delle perdite
-
-3. Per la sostanza
-privata
-
-Art. 34
-1 4)
-Le eccedenze di perdite dei sette esercizi commerciali precedenti il
-periodo fiscale possono venir dedotte per quanto non abbiano potuto
-essere considerate nel calcolo del reddito imponibile degli anni precedenti.
+1)le altre spese necessarie all'esercizio della professione, comprese le
+spese di perfezionamento direttamente congiunte con tale professione, in misura del 10 percento delle entrate da attività lucrativa, al
+minimo 1 200 franchi, al massimo comunque 3 000 franchi; invece di
+questa deduzione il contribuente può far valere le effettive spese
+necessarie comprovandole,
+d) 2)le necessarie spese di riqualificazione.
 2
-Con le prestazioni di terzi, fatte per pareggiare un bilancio passivo
-nell'ambito di un risanamento, possono venir compensate anche perdite
-risalenti a esercizi commerciali precedenti che fino allora non si potevano
-compensare con il reddito.
-3 5)
-Il capoverso 1 si applica anche in caso di trasferimento del domicilio
-fiscale o del luogo di esercizio all'interno della Svizzera.
-Art. 35
+Per i gettoni di presenza e simili entrate il Governo fissa un limite
+d'esenzione d'imposta nonché un importo forfettario a titolo di spese per
+conseguire gli utili. 3)
+
+c)
+
+2. In caso di attività lucrativa
+indipendente
+a. In genere
+
+Art. 32
 1
-Per la sostanza privata possono essere dedotte:
-a) 6)le necessarie spese di amministrazione da parte di terzi e le imposte
-alla fonte estere che non possono essere né rimborsate né computate;
-b) 7)le spese di manutenzione di fondi, le spese di sistemazione degli
-immobili appena acquistati, i premi di assicurazione, le spese di
-amministrazione da parte di terzi e i canoni del diritto di superficie.
-2 8)
-Per i fondi sovredificati il contribuente può pretendere una deduzione
-globale fissata dal Governo in sostituzione di quella delle effettive spese
-d'amministrazione e di manutenzione. 1)
-1) La versione italiana adotta una nuova terminologia conforme a quella federale
+Chi svolge attività lucrativa indipendente può dedurre le spese aziendali
+o professionali motivate e specialmente:
+a) gli ammortamenti comprovati per diminuzioni di valore della sostanza commerciale 4);
+b) gli accantonamenti per impegni il cui importo non è ancora definito
+oppure per altri rischi di perdite imminenti esistenti durante l'esercizio commerciale 5),
+c) 6)le riserve per future spese di ricerca e sviluppo nel quadro delle disposizioni esecutive 7) del Governo, 8)
+d) 9)le perdite di sostanza commerciale 10) subentrate e contabilizzate,
+e) 11)i contributi periodici e una tantum, versati nel quadro della legge
+federale sulla previdenza professionale per la vecchiaia, i superstiti e
+l'invalidità (LPP) 12), a istituzioni di previdenza a favore del proprio
 
-(«stille Reserven» = riserve occulte)
-2) Art. 15 DELIG, CSC 720.015
-3) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
+1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
-2004/2005, 157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-6) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-7) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
-
-2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
-2009
-8) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+2) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+3) Art. 11 DELIG; CSC 720.015
+4) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Geschäftsvermögen» = sostanza commerciale)
+5) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Geschäftsjahr» = esercizio commerciale)
+6) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+7) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Ausführungsbestimmungen» = disposizioni esecutive)
+8) Art. 12 e segg. DELIG; CSC 720.015
+9) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+10) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Geschäftsvermögen» = sostanza commerciale)
+11) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+12) RS 831.40
 
 20
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
-3 2)
-La deduzione globale non è consentita per fabbricati in cui hanno sede
-ditte e uffici, nonché per fondi con un reddito lordo superiore ai 140 000
-franchi.
+personale, per quanto sia escluso qualsiasi impiego contrario allo
+scopo,
+f) 1)gli interessi su debiti commerciali nonché gli interessi relativi a
+partecipazioni giusta l'articolo 18 capoverso 2.
+2 2)
+Non sono deducibili retribuzioni corruttive ai sensi del diritto penale
+svizzero fatte a pubblici ufficiali svizzeri o stranieri.
+Art. 33
+1 3)
+In caso di sostituzione di immobilizzi necessari all'azienda, le riserve b. Sostituzione di
+occulte possono essere trasferite su beni sostitutivi se questi beni sono beni
+parimenti necessari all'azienda. Rimane salva l'imposizione in caso di
+sostituzione di immobili con beni mobili.
+2 4)
+È escluso il trasferimento di riserve occulte dalla Svizzera.
+3
+Se la sostituzione dei beni non viene effettuata nello stesso esercizio
+commerciale 5) anno d'esercizio, può venir costituito un accantonamento
+nell'ambito delle riserve occulte 6), che di regola deve essere impiegato
+entro due anni 7) per l'ammortamento del bene sostituito oppure accreditato al conto profitti e perdite.
+4 8)
+Sono considerati necessari all'azienda solo gli immobilizzi che servono
+direttamente all'esercizio; sono esclusi in particolare gli elementi patrimoniali che servono all'azienda unicamente come investimento patrimoniale o solo attraverso il loro reddito.
+Art. 34
+1 9)
+Le eccedenze di perdite dei sette esercizi commerciali precedenti il c. Deduzione
+periodo fiscale possono venir dedotte per quanto non abbiano potuto delle perdite
+essere considerate nel calcolo del reddito imponibile degli anni precedenti.
 
-Art. 36 3)
-Si deducono dalle entrate:
-a)
+1) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
 
-4)gli
+2004/2005, 157; posto in vigore il 1° gen. 2005 con DG del 6 dic. 2004
+3) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+
+2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
+2010
+4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+5) La versione italiana adotta una nuova terminologia conforme a quella federale
+(«Geschäftsjahr» = esercizio commerciale)
+6) La versione italiana adotta una nuova terminologia conforme a quella federale
+(«stille Reserven» = riserve occulte)
+7) Art. 15 DELIG, CSC 720.015
+8) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+9) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+1.1.2013
+
+21
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
+Con le prestazioni di terzi, fatte per pareggiare un bilancio passivo
+nell'ambito di un risanamento, possono venir compensate anche perdite
+risalenti a esercizi commerciali precedenti che fino allora non si potevano
+compensare con il reddito.
+3 1)
+Il capoverso 1 si applica anche in caso di trasferimento del domicilio
+fiscale o del luogo di esercizio all'interno della Svizzera.
+2
+
+3. Per la sostanza
+privata
 
 4. Deduzioni
 generali
 Interessi passivi
 
+Rendite vitalizie
+
+Art. 35
+1
+Per la sostanza privata possono essere dedotte:
+a) 2)le necessarie spese di amministrazione da parte di terzi e le imposte
+alla fonte estere che non possono essere né rimborsate né computate;
+b) 3)le spese di manutenzione di fondi, le spese di sistemazione degli
+immobili appena acquistati, i premi di assicurazione, le spese di
+amministrazione da parte di terzi e i canoni del diritto di superficie.
+2 4)
+Per i fondi sovredificati il contribuente può pretendere una deduzione
+globale fissata dal Governo in sostituzione di quella delle effettive spese
+d'amministrazione e di manutenzione. 5)
+3 6)
+La deduzione globale non è consentita per fabbricati in cui hanno sede
+ditte e uffici, nonché per fondi con un reddito lordo superiore ai 140 000
+franchi.
+Art. 36 7)
+Si deducono dalle entrate:
+a)
+
+b)
+
+8)gli
+
 interessi passivi privati nella misura dell'utile patrimoniale
 imponibile giusta gli articoli 21, 21a e 22 con l'aggiunta di ulteriori
 50 000 franchi,
-b) 40 percento delle rendite vitalizie pagate nonché gli oneri Rendite vitalizie
+40 percento delle rendite vitalizie pagate nonché gli oneri
 permanenti,
-c) gli alimenti dovuti dal coniuge separato o divorziato e gli alimenti Alimenti
+
+1) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
+
+2004/2005, 157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
+2) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+3) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+
+2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
+2009
+4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+5) Art. 16 e seg. DELIG; CSC 720.015
+6) Testo giusta DGC del 17 ott. 2006; M dell8 ago. 2006, 1155; PGC 2006/2007,
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+7) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+8) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
+2009
+
+22
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
+c)
+
+gli alimenti dovuti dal coniuge separato o divorziato e gli alimenti Alimenti
 versati a un genitore per i figli sotto la sua autorità parentale o custodia, escluse tuttavia le prestazioni versate in virtù di un obbligo di
 mantenimento o di assistenza fondato sul diritto di famiglia,
 d) le quote dovute per legge all'assicurazione vecchiaia e superstiti, Contributi per le
@@ -1213,36 +1329,46 @@ previdenza professionale,
 f) i contributi per l'acquisizione di diritti da forme riconosciute della
 previdenza individuale vincolata fino all'importo massimo giusta la
 LPP,
-5 le spese per malattia e infortunio del contribuente e delle persone al Spese per malatcui sostentamento egli provvede, quando tali spese sono sopportate tia e infortunio
+1 le spese per malattia e infortunio del contribuente e delle persone al Spese per malatcui sostentamento egli provvede, quando tali spese sono sopportate tia e infortunio
 dal contribuente medesimo e superano il 5 per cento del reddito netto
 nell'anno di computo,
-gbis) 6)le spese per disabilità del contribuente o delle persone disabili ai Deduzione per
-sensi della legge del 13 dicembre 2002 sui disabili 7 , al cui sostenta- disabili
-1) Art. 16 e seg. DELIG; CSC 720.015
-2) Testo giusta DGC del 17 ott. 2006; M dell8 ago. 2006, 1155; PGC 2006/2007,
+gbis) 2)le spese per disabilità del contribuente o delle persone disabili ai Deduzione per
+sensi della legge del 13 dicembre 2002 sui disabili 3 , al cui sostenta- disabili
+mento egli provvede, quando tali spese sono sopportate dal contribuente medesimo,
+h) 4)i versamenti, premi e contributi del contribuente e delle persone al Deduzione per
+cui sostentamento egli provvede per l'assicurazione sulla vita, contro assicurazioni
+le malattie e, in quanto non compresa sotto la lettera d), contro gli
+infortuni nonché gli interessi dei capitali a risparmio sino a concorrenza di un ammontare complessivo di
+– 8 400 franchi per coniugi non separati legalmente o di fatto,
+– 4 200 franchi per gli altri contribuenti,
+– per contribuenti senza contributi giusta le lettere e) ed f) queste
+deduzioni aumentano di 2 200 franchi per coniugi tassati
+congiuntamente e di 1 100 franchi per gli altri contribuenti,
+– le deduzioni aumentano di 900 franchi per ogni figlio minorenne
+o in fase di formazione professionale,
+
+1) Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005,
+
+157; posto in vigore il 1° gen. 2005 con DG del 6 dic. 2004
+2) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
+
+2004/2005, 157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
+3) RS 151.3
+4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+1.1.2013
 
-2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
-2009
-5) Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005,
-157; posto in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-6) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
-2004/2005, 157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-7) RS 151.3
-1.1.2012
-
-21
+23
 
 720.000
 
-Deduzione per
-assicurazioni
+Legge sulle imposte per il Cantone dei Grigioni
 
 Versamenti di
 pubblica utilità
+
+i)
 
 Acquisto di anni
 di contribuzione
@@ -1254,87 +1380,73 @@ figli
 Assegnazioni a
 partiti politici
 
-Legge sulle imposte per il Cantone dei Grigioni
-mento egli provvede, quando tali spese sono sopportate dal contribuente medesimo,
-h) 1)i versamenti, premi e contributi del contribuente e delle persone al
-cui sostentamento egli provvede per l'assicurazione sulla vita, contro
-le malattie e, in quanto non compresa sotto la lettera d), contro gli
-infortuni nonché gli interessi dei capitali a risparmio sino a concorrenza di un ammontare complessivo di
-– 8 400 franchi per coniugi non separati legalmente o di fatto,
-– 4 200 franchi per gli altri contribuenti,
-– per contribuenti senza contributi giusta le lettere e) ed f) queste
-deduzioni aumentano di 2 200 franchi per coniugi tassati
-congiuntamente e di 1 100 franchi per gli altri contribuenti,
-– le deduzioni aumentano di 900 franchi per ogni figlio minorenne
-o in fase di formazione professionale,
-2)
-i)
-le prestazioni volontarie in contanti e in altri beni a persone giuridiche con sede in Svizzera che sono esentate dall'assoggettamento fiscale in considerazione degli scopi pubblici o esclusivamente di pubblica utilità che perseguono (art. 78, cpv. 1, lett. a-d e lett. f), fino al
+5. Spese non
+deducibili
+
+1)le prestazioni volontarie in contanti e in altri beni a persone giuridiche con sede in Svizzera che sono esentate dall'assoggettamento fiscale in considerazione degli scopi pubblici o esclusivamente di pubblica utilità che perseguono (art. 78, cpv. 1, lett. a-d e lett. f), fino al
 20 percento del reddito netto,
 k) i contributi dell'assicurato, versati giusta la legge e le disposizioni regolamentari e statuarie che su essa si fondano, per l'acquisto di anni
 di contribuzione a istituzioni riconosciute della previdenza professionale,
-3)le spese comprovate, tuttavia al massimo 10 000 franchi, per la
+2)le spese comprovate, tuttavia al massimo 10 000 franchi, per la
 l)
 custodia da parte di terzi di ogni figlio che non ha ancora compiuto
 14 anni e che vive nella stessa economia domestica del contribuente
 che si occupa del suo mantenimento, nella misura in cui queste spese
 si trovino in relazione causale diretta con l'attività lucrativa, la formazione o l'incapacità al guadagno del contribuente. La deduzione può
 essere ripartita tra due contribuenti,
-m) 4)le tasse sociali e le assegnazioni fino all'importo complessivo di
+m) 3)le tasse sociali e le assegnazioni fino all'importo complessivo di
 10 000 franchi a partiti politici che:
 sono iscritti nel registro dei partiti secondo l'articolo 76a della
 legge federale del 17 dicembre 1976 sui diritti politici,
-1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) Testo giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
-
-2010/2011, 297; posto in vigore retroattivamente al 1° gennaio 2011 con DG
-del 1° marzo 2011
-4) Introduzione giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
-2010/2011, 297; posta in vigore retroattivamente al 1° gennaio 2011 con DG del
-1° marzo 2011
-
-22
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
--
-
-720.000
-
 sono rappresentati nel Parlamento cantonale o che
 nelle ultime elezioni del Parlamento cantonale hanno raggiunto
 almeno il 3 percento dei suffragi.
 
 Art. 37
-5. Spese non
 Non sono deducibili le altre spese e specialmente:
-deducibili
 a) le spese di sostentamento del contribuente e della sua famiglia,
 b) le spese connesse con lo stato sociale e con quelle d'istruzione,
 c) le spese per l'ammortamento di debiti,
 d) le spese di acquisto, creazione o accrescimento del valore di beni
 patrimoniali,
-e) le imposte sul reddito e sulla sostanza, le imposte fondiarie e altre
-imposte non costituenti spese per conseguire gli utili.
+e) 4)le imposte sul reddito e sulla sostanza e altre imposte non costituenti spese per conseguire gli utili.
+1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+2) Testo giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
+
+2010/2011, 297; posto in vigore retroattivamente al 1° gennaio 2011 con DG
+del 1° marzo 2011
+3) Introduzione giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
+2010/2011, 297; posta in vigore retroattivamente al 1° gennaio 2011 con DG del
+1° marzo 2011
+4) Testo giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+
+24
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
 Art. 38
 1
 IV. Deduzioni
 Si deducono dal reddito netto:
 sociali
 a) ... 1)
-2)500 franchi se entrambi i coniugi tassati congiuntamente conse- Deduzione per
-b)
+b) 2)500 franchi se entrambi i coniugi tassati congiuntamente conse- Deduzione per
 doppio reddito
 guono un reddito da attività lucrativa;
-3)
-c) ...
-d) 4)6 000 franchi per ogni figlio in età prescolare, al cui sostentamento Deduzione per i
+c)
+d)
+
+... 3)
+4)6 000 franchi per ogni figlio in età prescolare, al cui sostentamento Deduzione per i
+
 figli
 il contribuente provvede in misura principale.
 9 000 franchi per figli minorenni più grandi e per figli in formazione
@@ -1344,6 +1456,13 @@ durante la settimana nel luogo di formazione;
 e) ... 5)
 f) 6)5 000 franchi per ogni persona totalmente o parzialmente incapace Deduzione per
 di esercitare un'attività lucrativa, al cui sostentamento il contribuente persone a carico
+provvede, sempre che l'aiuto uguagli almeno l'importo della deduzione. Questa deduzione non è ammessa per i coniugi e i concubini,
+nonché per i figli per i quali un genitore o un concubino può richiedere una deduzione per figli;
+g) ... 7)
+h) 8)nel caso di contribuenti tassati separatamente con autorità parentale
+congiunta o con figli maggiorenni in formazione, ad ogni genitore
+viene accordata la metà della deduzione per figli se entrambi i geni-
+
 1) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
@@ -1361,26 +1480,25 @@ di esercitare un'attività lucrativa, al cui sostentamento il contribuente perso
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
 6) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-1.1.2012
+7) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+8) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+1.1.2013
 
-23
+25
 
 720.000
 
 Legge sulle imposte per il Cantone dei Grigioni
-provvede, sempre che l'aiuto uguagli almeno l'importo della deduzione. Questa deduzione non è ammessa per i coniugi e i concubini,
-nonché per i figli per i quali un genitore o un concubino può richiedere una deduzione per figli;
-g) ... 1)
-h) 2)nel caso di contribuenti tassati separatamente con autorità parentale
-congiunta o con figli maggiorenni in formazione, ad ogni genitore
-viene accordata la metà della deduzione per figli se entrambi i genitori contribuiscono al sostentamento. È possibile la trasmissione al
+tori contribuiscono al sostentamento. È possibile la trasmissione al
 concubino.
-i) ... 3)
-k) ... 4)
-l) ... 5)
-m) ... 6)
-n) ... 7)
-2 8)
+i) ... 1)
+k) ... 2)
+l) ... 3)
+m) ... 4)
+n) ... 5)
+2 6)
 Le deduzioni sociali vengono fissate in base alla situazione alla fine
 del periodo fiscale o dell'assoggettamento.
 
@@ -1389,7 +1507,7 @@ dell'imposta
 1. Tassi fiscali
 
 Art. 39
-9)L'imposta sul reddito comporta:
+7)L'imposta sul reddito comporta:
 
 1
 
@@ -1403,7 +1521,25 @@ Art. 39
 8
 8,5
 9
+9,5
+10,3
+10,6
+10,7
+11,2
+11,3
+11,4
+11,6
+11,0
 
+%
+%
+%
+%
+%
+%
+%
+%
+%
 %
 %
 %
@@ -1425,64 +1561,6 @@ per ulteriori
 per ulteriori
 per ulteriori
 per ulteriori
-
-fr. 15 000.–,
-fr. 1 000.–,
-fr. 1 000.–,
-fr. 1 000.–,
-fr. 1 000.–,
-fr. 1 000.–,
-fr. 2 000.–,
-fr. 6 000.–,
-fr. 4 000.–,
-fr. 4 000.–,
-
-1) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-6) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-7) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-8) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-9) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-
-24
-
-1.1.2012
-
-720.000
-
-Legge sulle imposte per il Cantone dei Grigioni
-9,5
-10,3
-10,6
-10,7
-11,2
-11,3
-11,4
-11,6
-11,0
-2
-
-%
-%
-%
-%
-%
-%
-%
-%
-%
-
 per ulteriori
 per ulteriori
 per ulteriori
@@ -1494,6 +1572,16 @@ per ulteriori
 per l'intero reddito
 imponibile superiore a
 
+fr. 15 000.–,
+fr. 1 000.–,
+fr. 1 000.–,
+fr. 1 000.–,
+fr. 1 000.–,
+fr. 1 000.–,
+fr. 2 000.–,
+fr. 6 000.–,
+fr. 4 000.–,
+fr. 4 000.–,
 fr. 4 000.–,
 fr. 20 000.–,
 fr. 20 000.–,
@@ -1504,10 +1592,30 @@ fr. 100 000.–,
 fr. 300 000.–,
 fr. 700 000.–
 
-1)Per determinare l'aliquota d'imposta dei coniugi tassati congiuntamente
+1) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+3) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+4) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+5) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+6) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+7) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+
+26
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
+1)Per determinare l'aliquota d'imposta dei coniugi tassati congiuntamente
 il reddito imponibile viene diviso per 1,9.
-2)Lo sgravio secondo il capoverso 2 viene accordato anche ai contribuenti che vivono con figli o persone bisognose di assistenza al cui
+3 2)
+Lo sgravio secondo il capoverso 2 viene accordato anche ai contribuenti che vivono con figli o persone bisognose di assistenza al cui
 sostentamento essi provvedono in misura principale. 3) Il concubino non è
 considerato persona bisognosa di assistenza.
 4
@@ -1515,9 +1623,10 @@ considerato persona bisognosa di assistenza.
 5 5)
 È determinante la situazione alla fine del periodo fiscale o
 dell'assoggettamento.
-3
+2
 
 Art. 39a 6)
+1
 Per le piccole remunerazioni ottenute da un'attività lucrativa dipendente, 2. Procedura di
 semplil'imposta è riscossa a un'aliquota del 4,5 percento senza tener conto di conteggio
 ficata
@@ -1525,7 +1634,16 @@ deduzioni; il presupposto è che il datore di lavoro paghi l'imposta secondo
 gli articoli 2 e 3 della legge federale contro il lavoro nero. 7) Le imposte
 sul reddito di Cantone, comuni e Chiesa risultano così saldate. Non viene
 riscosso un tasso fiscale.
-1
+2
+Il Governo regola l'attribuzione dell'imposta alle singole sovranità fiscali. 8)
+3
+Il Governo può aumentare o ridurre l'aliquota d'imposta di al massimo
+due punti percentuali per raggiungere un'aliquota d'imposta unitaria in
+tutta la Svizzera.
+4
+Il datore di lavoro è tenuto a consegnare periodicamente le imposte alla
+competente cassa di compensazione AVS. Esso risponde per il versamento
+dell'imposta. Si applica per analogia l'articolo 37a LIFD. 9)
 
 1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
@@ -1544,39 +1662,35 @@ del 3 febbraio 2009
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
 7) Legge federale del 17 giugno 2005 concernente i provvedimenti in materia di
 lotta contro il lavoro nero (LLN), RS 822.41
-1.1.2012
+8) Art. 20 DELIG; CSC 720.015
+9) Legge federale del 14 dic. 1990 sull'imposta federale diretta (LIFD), RS 642.11
+1.1.2013
 
-25
+27
 
 720.000
 
 Legge sulle imposte per il Cantone dei Grigioni
-Il Governo regola l'attribuzione dell'imposta alle singole sovranità fiscali. 1)
-3
-Il Governo può aumentare o ridurre l'aliquota d'imposta di al massimo
-due punti percentuali per raggiungere un'aliquota d'imposta unitaria in
-tutta la Svizzera.
-4
-Il datore di lavoro è tenuto a consegnare periodicamente le imposte alla
-competente cassa di compensazione AVS. Esso risponde per il versamento
-dell'imposta. Si applica per analogia l'articolo 37a LIFD. 2)
-2
 
 3. Tacitamenti in
 capitale
 a. Per prestazioni
-ricorrenti 4)
+ricorrenti 2)
 
-b. Prestazioni da
-previdenza
-
-Art. 40 3)
+Art. 40 1)
 Se il reddito comprende tacitamenti in capitale per prestazioni ricorrenti,
 l'imposta sul reddito è calcolata, tenendo conto delle altre entrate e delle
 deduzioni autorizzate, al tasso fiscale che sarebbe applicabile se fosse
 corrisposta una prestazione annua invece della prestazione unica.
-Art. 40a 5)
-1 6)
+
+b. Prestazioni da
+previdenza
+
+c. Utili di
+liquidazione
+
+Art. 40a 3)
+1 4)
 Le prestazioni in capitale giusta l'articolo 29 capoverso 1 lettera d)
 nonché le somme versate in seguito a decesso, lesione corporale permanente o pregiudizio durevole della salute sono imposte separatamente
 all'aliquota che risulterebbe, se al posto della prestazione in capitale
@@ -1588,42 +1702,42 @@ Le deduzioni sociali e le deduzioni generali non vengono concesse.
 3
 Le prestazioni in capitale corrisposte nel medesimo anno vengono
 addizionate.
-4 7)
+4 5)
 Le prestazioni in capitale inferiori a 5 600 franchi non vengono tassate.
-
-1) Art. 20 DELIG; CSC 720.015
-2) Legge federale del 14 dic. 1990 sull'imposta federale diretta (LIFD), RS 642.11
-3) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+Art. 40b 6)
+1
+In caso di cessazione definitiva dell'attività lucrativa indipendente dopo
+il compimento dei 55 anni o per incapacità di esercitare tale attività in seguito a invalidità, le riserve occulte realizzate nel corso degli ultimi due
+esercizi sono sommate e imposte congiuntamente, ma separatamente dagli
+altri redditi. I contributi di riscatto conformemente all'articolo 36 lettera k
+sono deducibili. Se non vengono effettuati simili riscatti, l'imposta sull'importo delle riserve occulte realizzate per il quale il contribuente giustifica
+1) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-5) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1; l'art.
+3) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1; l'art.
 
 40a è entrato in vigore retroattivamente il 1o gen. 1996
 
-6) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-7) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+5) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+6) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
 
-26
+PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
+novembre 2010
 
-1.1.2012
+28
+
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
-Art. 40b 1)
-1
-In caso di cessazione definitiva dell'attività lucrativa indipendente dopo c. Utili di
-il compimento dei 55 anni o per incapacità di esercitare tale attività in se- liquidazione
-guito a invalidità, le riserve occulte realizzate nel corso degli ultimi due
-esercizi sono sommate e imposte congiuntamente, ma separatamente dagli
-altri redditi. I contributi di riscatto conformemente all'articolo 36 lettera k
-sono deducibili. Se non vengono effettuati simili riscatti, l'imposta sull'importo delle riserve occulte realizzate per il quale il contribuente giustifica
 l'ammissibilità di un riscatto secondo l'articolo 36 lettera k è calcolata allo
 stesso modo delle prestazioni in capitale dalla previdenza conformemente
 all'articolo 40a. Il rimanente utile da liquidazione viene imposto all'aliquota di un quinto di tale utile, almeno però al 2 percento.
@@ -1636,73 +1750,80 @@ dell'anno in cui è deceduto l'ereditando.
 3.
 
 IMPOSTA SUGLI UTILI DA SOSTANZA
-IMMOBILIARE 2)
+IMMOBILIARE 1)
 
 Art. 41
 1
 I. Oggetto
-Sono soggetti all'imposta sugli utili da sostanza immobiliare 3):
+Sono soggetti all'imposta sugli utili da sostanza immobiliare 2):
 dell'imposta
 a) gli utili realizzati con l'alienazione di fondi della sostanza privata,
 b) gli utili realizzati dall'agricoltore con l'alienazione di fondi agricoli e
 forestali,
-c) 4)gli utili realizzati con l'alienazione di fondi da parte di persone
+c) 3)gli utili realizzati con l'alienazione di fondi da parte di persone
 giuridiche ai sensi dell'articolo 78 lettere e)-h); le disposizioni
 dell'articolo 81 lettera e) come pure dell'articolo 84 vengono
 applicate per analogia.
 2
 I diritti a sé stanti e permanenti non intavolati nel registro fondiario
 vengono parificati ai fondi.
-
-1) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
-
-PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
-novembre 2010
-2) La versione italiana adotta una nuova terminologia conforme a quella federale
-(«Grundstückgewinnsteuer» = imposta sugli utili da sostanza immobiliare)
-3) La versione italiana adotta una nuova terminologia conforme a quella federale
-(«Grundstückgewinnsteuer» = imposta sugli utili da sostanza immobiliare)
-4) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-1.1.2012
-
-27
-
-720.000
-
-II. Alienazione
-1. Alienazione
-causante l'imposizione
-
-2. Alienazione
-rinviante l'imposizione
-
-Legge sulle imposte per il Cantone dei Grigioni
-
 Art. 42
 1
-Ogni alienazione concernente il trasferimento della proprietà di un fondo
-crea un assoggettamento. 1)
-2
+Ogni alienazione concernente il trasferimento della proprietà di un fondo II. Alienazione
+1. Alienazione
+crea un assoggettamento. 4)
+causante l'impo2
+sizione
 Sono parificati all'alienazione specialmente:
 a) i negozi giuridici che dal profilo economico hanno il medesimo
 effetto di un'alienazione per quanto attiene al potere di disporre di
 fondi,
-b) il trasferimento di fondi nella sostanza commerciale 2),
-c) 3)l'aggravio di un fondo con servitù di diritto privato o restrizioni di
+b) il trasferimento di fondi nella sostanza commerciale 5),
+
+1) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Grundstückgewinnsteuer» = imposta sugli utili da sostanza immobiliare)
+2) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Grundstückgewinnsteuer» = imposta sugli utili da sostanza immobiliare)
+3) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+4) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Steuerpflicht» = assoggettamento)
+5) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Geschäftsvermögen » = sostanza commerciale)
+1.1.2013
+
+29
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+c)
+
+2. Alienazione
+rinviante l'imposizione
+
+III. Rimborso 7)
+
+1)l'aggravio di un fondo con servitù di diritto privato o restrizioni di
 diritto pubblico alla proprietà fondiaria, se pregiudicano lo
 sfruttamento incondizionato o il valore di alienazione del fondo in
 modo duraturo e importante e per questo viene corrisposto un
 indennizzo.
+
 Art. 43
 L'imposizione è rinviata in caso di:
-a) 4)trapasso di proprietà tramite successione (devoluzione dell'eredità,
-divisione, legato), anticipo sull'eredità o donazione; 5)
-b) 6)trapasso di proprietà tra coniugi nel contesto del regime dei beni
+a) 2)trapasso di proprietà tramite successione (devoluzione dell'eredità,
+divisione, legato), anticipo sull'eredità o donazione; 3)
+b) 4)trapasso di proprietà tra coniugi nel contesto del regime dei beni
 nonché per indennizzo di contributi straordinari di un coniuge al
 mantenimento della famiglia (art. 165 CC) e di diritti relativi alla
 legislazione sul divorzio, per quanto entrambi i coniugi siano
 d'accordo;
-c) 7)ricomposizione particellare allo scopo di raggruppare terreni,
+c) 5)ricomposizione particellare allo scopo di raggruppare terreni,
 arrotondare poderi agricoli, pianificare quartieri, rettificare confini o
 ricomporre
 particelle
@@ -1710,32 +1831,9 @@ nella
 procedura
 d'espropriazione
 rispettivamente in caso di minaccia d'espropriazione,
-d) ... 8)
-
-1) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Steuerpflicht» = assoggettamento)
-2) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Geschäftsvermögen » = sostanza commerciale)
-3) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Art. 21 DELIG; CSC 720.015
-6) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-7) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-8) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-28
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-720.000
-
+d) ... 6)
 Art. 44
-1 2)
-Su domanda l'imposta sugli utili da sostanza immobiliare viene III. Rimborso 1)
+8)Su domanda l'imposta sugli utili da sostanza immobiliare viene
 rimborsata senza interesse, per quanto:
 a) il ricavato dall'alienazione del primo immobile abitato permanentemente nel proprio domicilio entro due anni venga impiegato per l'acquisto di un fondo sostitutivo situato in Svizzera e destinato allo
 stesso uso,
@@ -1743,9 +1841,32 @@ b) il ricavato dall'alienazione di un fondo agricolo o forestale entro due
 anni venga impiegato per l'acquisto di un fondo sostitutivo dello
 stesso genere, gestito in proprio e situato in Svizzera, oppure per migliorare i propri fondi agricoli o forestali gestiti in proprio e situati in
 Svizzera.
-2 3)
+
+1
+
+1) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+3) Art. 21 DELIG; CSC 720.015
+4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+5) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+6) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+7) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+8) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+30
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
+2 1)
 Su domanda motivata il termine di due anni può essere adeguatamente
 esteso.
+
 Art. 45
 1
 IV. Soggetto
@@ -1753,12 +1874,12 @@ L'alienante è soggetto all'obbligo fiscale.
 fiscale
 2
 La moglie e i figli vengono imposti indipendentemente per i loro utili da
-4)
+2)
 sostanza immobiliare .
 3
 I proprietari in comune versano le imposte in ragione delle loro aliquote
 con responsabilità solidale; se le aliquote non sono accertabili oppure non
-comprovabili, gli utili da sostanza immobiliare 5) vengono imposti nel loro
+comprovabili, gli utili da sostanza immobiliare 3) vengono imposti nel loro
 insieme.
 Art. 46
 Per utile da alienazione s'intende l'importo del ricavo che supera le spese V. Oggetto fiscale
@@ -1773,51 +1894,53 @@ delle imposte giusta l'articolo 44, l'utile reinvestito deve essere dedotto
 dalle spese d'investimento.
 1
 
+Art. 47
+1
+2. Ricavo da
+Si considerano ricavo tutte le prestazioni dell'acquirente.
+alienazione
+2
+... 4)
+3
+I risarcimenti di pregiudizi comprovabili subiti nella procedura d'espropriazione o in caso di cessione volontaria di fondi gravati da un diritto
+d'espropriazione, non sono considerati ricavo, ma vengono imposti secondo l'articolo 29 capoverso 1 lettera d) 5), per quanto sostituiscano delle entrate mancate.
+
 1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-3) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+2) Modifica linguistica in italiano sulla base della terminologia federale
+3) Modifica linguistica in italiano sulla base della terminologia federale
+4) Abrogazione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
 
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) Modifica linguistica in italiano sulla base della terminologia federale
-5) Modifica linguistica in italiano sulla base della terminologia federale
+PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
+novembre 2010
+5) Recte: lettera e)
+1.1.2013
 
-1.1.2012
-
-29
+31
 
 720.000
 
-2. Ricavo da
-alienazione
-
 Legge sulle imposte per il Cantone dei Grigioni
-
-Art. 47
-1
-Si considerano ricavo tutte le prestazioni dell'acquirente.
-2
-... 1)
-3
-I risarcimenti di pregiudizi comprovabili subiti nella procedura d'espropriazione o in caso di cessione volontaria di fondi gravati da un diritto
-d'espropriazione, non sono considerati ricavo, ma vengono imposti secondo l'articolo 29 capoverso 1 lettera d) 2), per quanto sostituiscano delle entrate mancate.
 
 Art. 48
 3. Spese d'investi- 1 È considerato prezzo d'acquisto il prezzo documentato della compra più
 mento
 tutte le altre prestazioni dell'acquirente. Le prestazioni fornite eludendo
-a. Prezzo d'acquil'assoggettamento 3) non vengono considerate.
+a. Prezzo d'acquil'assoggettamento 1) non vengono considerate.
 sto
 2
 Se il prezzo d'acquisto non è accertabile, invece dello stesso si considera
 valore sostitutivo il valore imponibile della sostanza al momento
 dell'ultima alienazione causante l'imposizione.
 3
-Se il fondo è stato trasferito dalla sostanza commerciale 4) a quella privata, quale prezzo d'acquisto viene considerato il valore contabile determinante per il fisco al momento del trasferimento più gli utili per i quali si
+Se il fondo è stato trasferito dalla sostanza commerciale 2) a quella privata, quale prezzo d'acquisto viene considerato il valore contabile determinante per il fisco al momento del trasferimento più gli utili per i quali si
 sono pagate le imposte all'atto del trasferimento.
 
 b. Spese
+
+c. Variazioni del
+valore monetario
 
 Art. 49
 1
@@ -1834,135 +1957,94 @@ usuali provvigioni e tasse di mediazione.
 Non si possono far valere le spese che hanno potuto essere dedotte
 dall'imposta sul reddito né il valore del proprio lavoro che non è stato
 imposto quale reddito.
-
-1) Abrogazione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
-
-PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
-novembre 2010
-2) Recte: lettera e)
-3) La versione italiana adotta una nuova terminologia conforme a quella federale
-(«Steuerpflicht» = assoggettamento)
-4) La versione italiana adotta una nuova terminologia conforme a quella federale
-(«Geschäftsvermögen» = sostanza commerciale)
-
-30
-
-1.1.2012
-
-720.000
-
-Legge sulle imposte per il Cantone dei Grigioni
 3
 Vengono dedotti dalle spese d'investimento le prestazioni di assicurazioni, i sussidi federali, cantonali o comunali nonché le prestazioni di terzi
 per cui l'alienante non fornisce alcun risarcimento o rimborso.
-
 Art. 50
 1
-Se dall'ultima alienazione causante l'imposizione l'indice nazionale dei c. Variazioni del
-prezzi al consumo è variato di oltre il 10 percento, le spese d'investimento valore monetario
+Se dall'ultima alienazione causante l'imposizione l'indice nazionale dei
+prezzi al consumo è variato di oltre il 10 percento, le spese d'investimento
 devono essere adeguate in ragione della metà della variazione.
-2 1)
+2 3)
 Il valore monetario viene corretto secondo lo stato dell'indice al
 1° gennaio dell'anno d'investimento e dell'anno d'alienazione.
+
+1) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Steuerpflicht» = assoggettamento)
+2) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Geschäftsvermögen» = sostanza commerciale)
+3) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+
+32
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
 Art. 51
+1
 Si possono dedurre dagli utili imponibili derivanti da alienazione le per- 4. Deduzione
 dite subentrate durante gli ultimi dieci anni a seguito dell'alienazione di delle perdite
 fondi privati situati nel Cantone.
 2
 Per il calcolo delle perdite derivanti da alienazione fanno stato per analogia gli articoli da 46 a 50.
-1
-
 Art. 52
-1 2)
-L'imposta sugli utili da sostanza immobiliare 3) comporta:
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-
+1 1)
+L'imposta sugli utili da sostanza immobiliare 2) comporta:
+5 %
 per i primi
+fr. 9 100.–,
+6 %
 per ulteriori
+fr. 9 100.–,
+7 %
 per ulteriori
+fr. 9 100.–,
+8 %
 per ulteriori
+fr. 9 100.–,
+9 %
 per ulteriori
+fr. 9 100.–,
+10 %
 per ulteriori
+fr. 9 100.–,
+11 %
 per ulteriori
+fr. 9 100.–,
+12 %
 per ulteriori
+fr. 9 100.–,
+13 %
 per ulteriori
+fr. 9 100.–,
+14 %
 per ulteriori
+fr. 9 100.–,
+15 %
 per ulteriori
+fr. 9 100.–,
+16 %
 per ulteriori
+fr. 9 100.–,
+17 %
 per ulteriori
+fr. 9 100.–,
+18 %
 per ulteriori
+fr. 9 100.–,
+19 %
 per ulteriori
+fr. 9 100.–,
+20 %
 per ulteriori
-
 fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-fr. 9 100.–,
-
-VI. Tassazione
-1. Aliquote
-d'imposta
-
-1) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Grundstückgewinnsteuer» = imposta sugli utili da sostanza immobiliare)
-1.1.2012
-
-31
-
-720.000
-
-Legge sulle imposte per il Cantone dei Grigioni
 21 %
 per ulteriori
 fr. 9 100.–,
@@ -1983,8 +2065,30 @@ e raggiunge l'aliquota massima del 15 percento con 191 100 franchi.
 Se nello stesso anno civile si realizzano diversi utili o se questi risalgono
 alla stessa operazione, il loro totale è determinante per il tasso fiscale. Per
 gli utili già calcolati fiscalmente deve essere richiesta in aggiunta l'imposta dovuta in base al totale degli utili.
-3 1)
-Un totale degli utili inferiore a 4 200 franchi all'anno è esente da imposta.
+
+VI. Tassazione
+1. Aliquote
+d'imposta
+
+1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+2) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Grundstückgewinnsteuer» = imposta sugli utili da sostanza immobiliare)
+1.1.2013
+
+33
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+3
+
+1)Un totale degli utili inferiore a 4 200 franchi all'anno è esente da impo-
+
+sta.
 
 2. Riduzione e
 aumento
@@ -2017,8 +2121,11 @@ Art. 54
 La sostanza gravata da un usufrutto o da un diritto di abitazione viene
 attribuita all'usufruttuario rispettivamente all'avente diritto di abitazione,
 se non viene versato un indennizzo periodico.
-3 1)
-Le quote di partecipazione a investimenti collettivi di capitale con possesso fondiario diretto sono imponibili in funzione della differenza di va1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+3 6)
+Le quote di partecipazione a investimenti collettivi di capitale con possesso fondiario diretto sono imponibili in funzione della differenza di valore tra il totale degli attivi dell'investimento collettivo di capitale e il suo
+possesso fondiario diretto.
+
+1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2007
 2) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
@@ -2029,35 +2136,35 @@ Le quote di partecipazione a investimenti collettivi di capitale con possesso fo
 5) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+6) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
-32
+410; posto in vigore retroattivamente al 1° gen. 2007 con DG del 6 feb. 2007
 
-1.1.2012
+34
+
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
-lore tra il totale degli attivi dell'investimento collettivo di capitale e il suo
-possesso fondiario diretto.
 Art. 55
+1
 II. Attivi
 Sono imponibili tutti gli attivi mobili e immobili.
 1. In genere
 2
-Gli attivi vengono stimati al valore venale 2), ove non sia stabilito diversamente nelle norme che seguono.
-1
-
+Gli attivi vengono stimati al valore venale 1), ove non sia stabilito diversamente nelle norme che seguono.
 Art. 56
-È considerato valore fiscale dei fondi il loro valore venale 3), tenuti in 2. Fondi
+È considerato valore fiscale dei fondi il loro valore venale 2), tenuti in 2. Fondi
 a. Regola
 debito conto il reddito e la capacità di reddito.
 2
 Le case d'abitazione e quelle con negozi e uffici si stimano basandosi
-sulla media del valore venale 4) e del doppio del valore di reddito degli ultimi tre anni.
+sulla media del valore venale 3) e del doppio del valore di reddito degli ultimi tre anni.
 3
-... 5)
-4 6)
+... 4)
+4 5)
 Edifici di importanza storica e degni di essere protetti quali monumenti
 storici, la cui conservazione richiede ai proprietari determinati sacrifici,
 sono tassati principalmente al valore reddituale.
@@ -2074,103 +2181,118 @@ Sono esenti da imposta quegli stabili di un'azienda agricola che durevolmente no
 I fondi acquistati a scopo di speculazione o d'investimento di capitali o
 che servono chiaramente a questi scopi vengono imposti secondo
 l'articolo 56.
+Art. 58
+1
+I beni mobili e i crediti facenti parte della sostanza commerciale 6) ven- 3. Beni mobili e
+crediti
+gono imposti al valore determinante per l'imposta sul reddito.
+7)
+2
+…
 
-1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+1) La versione italiana adotta una nuova terminologia conforme a quella federale
 
-410; posto in vigore retroattivamente al 1° gen. 2007 con DG del 6 feb. 2007
+(«Verkehrswert» = valore venale)
 2) La versione italiana adotta una nuova terminologia conforme a quella federale
 
 («Verkehrswert» = valore venale)
 3) La versione italiana adotta una nuova terminologia conforme a quella federale
 
 («Verkehrswert» = valore venale)
-4) La versione italiana adotta una nuova terminologia conforme a quella federale
+4) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+5) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+6) La versione italiana adotta una nuova terminologia conforme a quella federale
 
-(«Verkehrswert» = valore venale)
-5) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-6) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+(«Geschäftsvermögen» = sostanza commerciale)
+7) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-1.1.2012
+1.1.2013
 
-33
+35
 
 720.000
 
-3. Beni mobili e
-crediti
+Legge sulle imposte per il Cantone dei Grigioni
+3 1)
+Le suppellettili domestiche e gli oggetti personali di uso corrente sono
+esenti da imposta.
 
 4. Cartevalori e
 partecipazioni
+a. Principio 2)
+
+b. Stima delle
+partecipazioni di
+collaboratore
 
 5. Beni immateriali
 
-Legge sulle imposte per il Cantone dei Grigioni
-
-Art. 58
-1
-I beni mobili e i crediti facenti parte della sostanza commerciale 1) vengono imposti al valore determinante per l'imposta sul reddito.
-2
-… 2)
-3 3)
-Le suppellettili domestiche e gli oggetti personali di uso corrente sono
-esenti da imposta.
 Art. 59
-1 4)
+1 3)
 Per cartevalori che costituiscono l'oggetto di regolari transazioni,
 quale valore fiscale fa stato il valore del corso del giorno di riferimento
 determinante per l'imposta sulla sostanza.
-2 5)
+2 4)
 Per titoli, quote di cooperative e altri diritti di partecipazione non
 negoziati in continuazione il valore venale deve essere accertato in base al
 loro valore intrinseco.
-3 6)
+3 5)
 Cartevalori e diritti di partecipazione che appartengono alla sostanza
 commerciale del contribuente vengono valutati al valore determinante per
 l'imposta sul reddito.
-4 7)
+4 6)
 I diritti di quote delle corporazioni sono esenti da imposta.
+Art. 59a 7)
+1
+Le partecipazioni di collaboratore di cui all'articolo 17b capoverso 1
+sono stimate al valore venale. Su richiesta, eventuali termini di attesa vengono adeguatamente considerati.
+2
+Alla loro assegnazione, le partecipazioni di collaboratore di cui agli articoli 17b capoverso 3 e 17c devono essere dichiarate senza indicazione del
+valore imponibile.
 Art. 60
 1
 I beni immateriali quali i diritti d'autore, i diritti su brevetti, campioni e
 modelli, sono imponibili come sostanza se acquistati contro pagamento.
-2
-I beni immateriali facenti parte della sostanza commerciale 8) vengono
-imposti al valore determinante per l'imposta sul reddito.
 
-1) La versione italiana adotta una nuova terminologia conforme a quella federale
+1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Testo
 
-(«Geschäftsvermögen» = sostanza commerciale)
-2) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005,
-
+giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+3) Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005,
 157; posto in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-5) Testo giusta decreto popolare del 10 marzo 1996; vedi nota all'art. 1
-6) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
-
+4) Testo giusta decreto popolare del 10 marzo 1996; vedi nota all'art. 1
+5) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
 PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
 novembre 2010
-7) Nuova numerazione in seguito all'introduzione del capoverso 3; entrata in
+6) Nuova numerazione in seguito all'introduzione del capoverso 3; entrata in
 vigore il 1° gennaio 2011
-8) La versione italiana adotta una nuova terminologia conforme a quella federale
-(«Geschäftsvermögen» = sostanza commerciale)
+7) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
 
-34
+36
 
-1.1.2012
+1.1.2013
 
 720.000
 
 Legge sulle imposte per il Cantone dei Grigioni
+I beni immateriali facenti parte della sostanza commerciale 1) vengono
+imposti al valore determinante per l'imposta sul reddito.
+
+2
 
 Art. 61
-1
 Le assicurazioni di capitali e di rendita sono soggette all'imposta sulla 6. Diritti derivanti
 da assicurazioni e
 sostanza per il loro valore di riscatto.
 da istituti di ris2
 I depositi in istituti aziendali di previdenza o di risparmio non vengono parmio
 imposti finché sono vincolati secondo le norme di questi istituti.
+1
+
 Art. 62
 1
 Si tiene conto interamente dei debiti di cui il contribuente risponde da III. Passivi
@@ -2182,7 +2304,7 @@ basandosi sul suo valore in contanti del momento, a meno che essa non sia
 stata assegnata a titolo gratuito e in adempimento di obblighi familiari
 previsti dalla legge.
 Art. 63
-1 1)
+1 2)
 Nel calcolo dell'imposta si deducono dalla sostanza netta
 a)
 b)
@@ -2205,28 +2327,31 @@ dell'imposta
 
 c)
 fr. 63 000.–.
-... 2)
-3 3)
+... 3)
+3 4)
 Gli importi esenti da imposta vengono stabiliti in base alle condizioni
 esistenti alla fine del periodo fiscale o dell'assoggettamento.
 4
-In caso di assoggettamento 4) parziale l'esenzione viene concessa pro
+In caso di assoggettamento 5) parziale l'esenzione viene concessa pro
 rata.
 2
 
-1) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+1) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Geschäftsvermögen» = sostanza commerciale)
+2) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
 
 2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
 2009
-2) Abrogazione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
+3) Abrogazione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
 PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
 novembre 2009
-3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) La versione italiana adotta una nuova terminologia conforme a quella federale
+4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+5) La versione italiana adotta una nuova terminologia conforme a quella federale
 («Steuerpflicht» = assoggettamento)
-1.1.2012
+1.1.2013
 
-35
+37
 
 720.000
 
@@ -2321,9 +2446,9 @@ novembre 2009
 8) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
 
-36
+38
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
@@ -2371,9 +2496,9 @@ stato per analogia il capoverso 3.
 3) Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005,
 
 157; posto in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-1.1.2012
+1.1.2013
 
-37
+39
 
 720.000
 
@@ -2424,9 +2549,9 @@ Il Governo regola i dettagli circa le basi temporali.
 
 («Ausführungsbestimmungen» = disposizioni esecutive)
 
-38
+40
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
@@ -2491,9 +2616,9 @@ sono tassate come le società di capitali.
 9) Legge federale del 23 giu. 2006 sugli investimenti collettivi di capitale (Legge
 
 sugli investimenti collettivi, LICol; RS 951.31)
-1.1.2012
+1.1.2013
 
-39
+41
 
 720.000
 
@@ -2525,13 +2650,12 @@ c) 4)hanno proprietà fondiarie nel Cantone, sono titolari di diritti di
 godimento reali limitati o diritti di godimento personali economicamente equivalenti a questi,
 d) 5)da sole o insieme a terzi alienano diritti di partecipazione e ciò
 equivale economicamente all'alienazione di proprietà fondiaria nel
-Cantone.
-2 6)
+Cantone,
+e) 6)fungono da intermediari di fondi situati nel Cantone o
+commerciano con gli stessi.
+2 7)
 Le persone giuridiche con sede e amministrazione effettiva all'estero
 sono inoltre soggette all'obbligo fiscale se:
-a) sono titolari o usufruttuarie di crediti garantiti da fondi situati nel
-Cantone,
-b) fanno commercio di immobili siti nel Cantone o fungono da intermediari in queste operazioni immobiliari.
 
 1) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
 
@@ -2546,28 +2670,78 @@ b) fanno commercio di immobili siti nel Cantone o fungono da intermediari in que
 5) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-6) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+6) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
 
-40
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+7) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-1.1.2012
+42
+
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
-3 1)
+a)
+
+sono titolari o usufruttuarie di crediti garantiti da fondi situati nel
+Cantone,
+b) ... 1)
+3 2)
 Per stabilimento d'impresa si intende una sede fissa di affari o di
 lavoro dove si svolge, in tutto o in parte, l'attività di un'impresa.
+Art. 75a 3)
+Un'impresa svizzera può compensare le perdite subite da uno stabilimento III. Ripartizione
+d'impresa situato all'estero con utili realizzati in Svizzera se lo Stato dello fiscale
+stabilimento d'impresa non ne ha già tenuto conto. Se detto stabilimento
+d'impresa realizza utili nel corso dei sette anni successivi, un'ulteriore
+imposizione verrà effettuata in questi esercizi nella misura in cui i riporti
+di perdite sono compensati nello Stato dello stabilimento d'impresa. Le
+perdite su immobili all'estero sono prese in considerazione soltanto se
+nello Stato interessato è tenuto uno stabilimento d'impresa. In tutti gli altri
+casi, le perdite subite all'estero sono prese in considerazione esclusivamente per determinare l'aliquota d'imposta.
+Art. 76 4)
+1
+Le persone giuridiche imponibili nel Cantone solo per una parte del loro IV. Calcolo delle
+capitale versano l'imposta per il capitale imponibile nel Cantone secondo imposte
+il tasso fiscale che corrisponde all'intero capitale imponibile.
+2
+Le persone giuridiche non aventi sede o amministrazione effettiva in
+Svizzera versano le imposte sugli utili e sul capitale per imprese, stabilimenti d'impresa e fondi situati nel Cantone almeno in base al tasso fiscale
+determinante per gli utili imponibili nel Cantone e per il capitale imponibile nel Cantone.
 
-Art. 76
-Le persone giuridiche versano le imposte per i valori imponibili nel Can- III. Calcolo delle
-tone in base al tasso fiscale corrispondente al loro intero utile e capitale, imposte
-per quanto le norme federali di collisione lo consentano, almeno comunque in base al tasso fiscale determinante per l'utile imponibile nel Cantone
-e per il capitale imponibile nel Cantone.
+1) Abrogazione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+2) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+3) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+4) Testo giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+1.1.2013
+
+43
+
+720.000
+
+V.
+Corresponsabilità
+1)
+
+VI. Ausnahmen
+von der Steuerpflicht 4)
+
+Legge sulle imposte per il Cantone dei Grigioni
+
 Art. 77
 1
-Delle imposte di una persona giuridica risponde solidalmente fino IV. Corresponsabilità
+Delle imposte di una persona giuridica risponde solidalmente fino
 all'importo:
 a) della sostanza netta, chi al termine dell'obbligo fiscale è incaricato
 dell'amministrazione o della liquidazione,
@@ -2589,27 +2763,7 @@ domicilio fiscale in Svizzera.
 4
 Se una persona giuridica trasferisce attivi e passivi ad un'altra persona
 giuridica, le imposte da essa dovute sono da versare dalla persona giuridica che se li assume.
-
-1) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-3) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-1.1.2012
-
-41
-
-720.000
-
-V. Esenzione
-dall'assoggettamento
-
-Legge sulle imposte per il Cantone dei Grigioni
-
 Art. 78
-1
 Sono esenti dall'assoggettamento:
 a) la Confederazione e i suoi istituti e stabilimenti secondo il diritto
 federale,
@@ -2617,33 +2771,71 @@ b) il Cantone e i suoi istituti e stabilimenti,
 c) i circoli e i comuni del Cantone e i loro istituti e stabilimenti,
 d) i beni di prebenda ed ecclesiastici delle due Chiese di Stato e dei loro
 comuni parrocchiali,
-e) 1)le altre persone giuridiche che nell'interesse cantonale o nazionale
-perseguono scopi di culto, limitatamente all'utile e al capitale che servono esclusivamente, irrevocabilmente e direttamente a questi scopi,
-f) le persone giuridiche con sede in Svizzera che nell'interesse
+1
+
+1) Testo
+
+giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+3) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+4) Testo giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+
+44
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+e)
+f)
+
+g)
+
+h)
+
+i)
+
+j)
+
+720.000
+
+1)le altre persone giuridiche che nell'interesse cantonale o nazionale
+perseguono scopi di culto, limitatamente all'utile e al capitale che servono esclusivamente e irrevocabilmente a questi scopi,
+le persone giuridiche con sede in Svizzera che nell'interesse
 cantonale o nell'interesse comune svizzero perseguono scopi pubblici
 o di esclusiva utilità pubblica, limitatamente all'utile e al capitale che
 servono esclusivamente e irrevocabilmente a questi scopi,
-g) 2)le casse svizzere d'assicurazione sociale e di compensazione e
+2)le casse svizzere d'assicurazione sociale e di compensazione e
 soprattutto le casse d'assicurazione contro la disoccupazione, contro
 le malattie, per la vecchiaia, l'invalidità e i superstiti, per quanto
 previsto dal diritto federale,
-h) gli istituti di previdenza di imprese con sede o stabilimento d'impresa
+gli istituti di previdenza di imprese con sede o stabilimento d'impresa
 in Svizzera e di imprese aventi stretti rapporti con gli stessi, per
 quanto le loro entrate e il loro valori patrimoniali servano
 permanentemente ed esclusivamente alla previdenza professionale,
 fatta eccezione per i plusvalori risultanti dall'alienazione di immobili,
-3)gli Stati esteri per quanto concerne i loro immobili situati in Svizi)
-zera e destinati esclusivamente all'uso diretto da parte delle loro
+3)gli Stati esteri per quanto concerne i loro immobili situati in Svizzera e destinati esclusivamente all'uso diretto da parte delle loro
 rappresentanze diplomatiche e consolari, nonché i beneficiari
 istituzionali esentati dall'assoggettamento conformemente all'articolo
 2 capoverso 1 della legge sullo Stato ospite 4) per immobili di proprietà dei beneficiari istituzionali che vengono utilizzati dai loro uffici,
 5)gli investimenti collettivi di capitale con possesso fondiario diretto
-j)
 sempreché i loro investitori siano esclusivamente casse svizzere
-1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+d'assicurazione sociale e di compensazione esentate dall'imposta
+conformemente alla lettera g o istituti di previdenza professionale
+esentati dall'imposta conformemente alla lettera h.
+
+1) Testo
+
+giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
 2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 3) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
-
 2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
 2009
 4) Legge federale del 22 giugno 2007 sui privilegi, le immunità e le facilitazioni,
@@ -2652,25 +2844,23 @@ sullo Stato ospite, LSO; RS 192.12)
 5) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 2006/2007, 410; posta in vigore retroattivamente al 1° gen. 2007 con DG del 6
 feb. 2007
+1.1.2013
 
-42
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
+45
 
 720.000
 
-d'assicurazione sociale e di compensazione esentate dall'imposta
-conformemente alla lettera g o istituti di previdenza professionale
-esentati dall'imposta conformemente alla lettera h.
-k) 1)le imprese di trasporto e d'infrastruttura, titolari di una concessione
+Legge sulle imposte per il Cantone dei Grigioni
+1)le imprese di trasporto e d'infrastruttura, titolari di una concessione
 federale, che ricevono un'indennità per la loro attività o, in base alla
 concessione, devono mantenere un'impresa annuale di importanza nazionale; sono altresì esenti gli utili liberamente disponibili provenienti dall'attività concessionaria; sono tuttavia eccettuati dall'esenzione dall'imposta le aziende accessorie e gli immobili che non hanno
 una relazione necessaria con l'attività concessionaria.
 2 2)
 Le persone giuridiche menzionate nel capoverso 1 lettere e-h e j sottostanno nondimeno all'imposta sugli utili da sostanza immobiliare secondo
 l'articolo 41 e segg., se il diritto federale lo consente.
+
+k)
+
 3
 
 3)
@@ -2680,17 +2870,18 @@ l'articolo 41 e segg., se il diritto federale lo consente.
 4
 
 2.
+I. Oggetto fiscale
+1. Calcolo
+dell'utile netto in
+genere
 
 IMPOSTA SULL'UTILE
 
 Art. 79
 1
-I. Oggetto fiscale
 L'imposta sull'utile ha per oggetto l'utile netto. Esso si compone
-1. Calcolo
 a) del saldo del conto profitti e perdite,
-dell'utile netto in
-b) di tutte le parti del risultato d'esercizio, prelevate prima del calcolo genere
+b) di tutte le parti del risultato d'esercizio, prelevate prima del calcolo
 del saldo del conto profitti e perdite e non usate per coprire le spese
 giustificate dall'uso commerciale, quali in particolare
 – le spese sostenute per l'acquisto, la fabbricazione o l'aumento del
@@ -2698,6 +2889,9 @@ valore di beni patrimoniali investiti,
 – gli ammortamenti e gli accantonamenti non giustificati dall'uso
 commerciale,
 – i depositi versati a fondi di riserva,
+– i versamenti al proprio capitale con mezzi appartenenti alla
+persona giuridica, in quanto essi non provengono da riserve per
+cui sono state versate delle imposte,
 1) Introduzione giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
 
 2010/2011, 297; posta in vigore retroattivamente al 1° gennaio 2011 con DG del
@@ -2711,24 +2905,24 @@ referendum. La votazione popolare avrà luogo il 7 marzo 2010.
 4) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
 PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
 novembre 2009
-1.1.2012
 
-43
+46
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
-Legge sulle imposte per il Cantone dei Grigioni
+–
+–
+–
 –
 
-i versamenti al proprio capitale con mezzi appartenenti alla
-persona giuridica, in quanto essi non provengono da riserve per
-cui sono state versate delle imposte,
-–
 le distribuzioni dichiarate o dissimulate di utili,
-–
 i trasferimenti di utili,
-– gli anticipi sugli utili,
-– le assegnazioni a terzi non giustificate dall'uso commerciale,
+gli anticipi sugli utili,
+le assegnazioni a terzi non giustificate dall'uso commerciale,
 c) 1)dei proventi non accreditati al conto profitti e perdite compresi gli
 utili in capitale, di liquidazione e di rivalutazione; il trasferimento
 della sede nonché dell'amministrazione di un'azienda commerciale o
@@ -2742,24 +2936,19 @@ rapporti personali, devono essere stimate secondo il loro valore reale.
 Le prestazioni che imprese miste d'interesse pubblico procurano in
 prevalenza a persone loro vicine devono essere stimate al valore di mercato, al loro prezzo di costo con l'aggiunta di un margine adeguato oppure al
 loro prezzo di vendita finale dedotto un margine di utile adeguato; il risultato di ciascuna impresa deve essere conformemente rettificato. Il Governo può emanare le relative disposizioni esecutive. 4)
-
-2. Interessi su
-capitale proprio
-dissimulato
-
-3. Spese giustificate dall'uso
-commerciale
-
 Art. 80
-Fanno parte dell'utile imponibile delle società di capitali e delle
-cooperative anche gli interessi passivi di quella parte del capitale di terzi
+Fanno parte dell'utile imponibile delle società di capitali e delle 2. Interessi su
+proprio
+cooperative anche gli interessi passivi di quella parte del capitale di terzi capitale
+dissimulato
 che deve essere considerata capitale proprio.
 Art. 81 5)
 1
-Fanno parte delle spese giustificate dall'uso commerciale specialmente:
-a) le imposte della Confederazione, dei cantoni, dei comuni e dei
+Fanno parte delle spese giustificate dall'uso commerciale specialmente: 3. Spese giustificate dall'uso
+a) le imposte della Confederazione, dei cantoni, dei comuni e dei commerciale
 circoli, eccettuate le imposte penali e le multe fiscali
 b) gli ammortamenti comprovati per diminuzione di valore della sostanza commerciale 6),
+
 1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 2) Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 3) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
@@ -2771,15 +2960,13 @@ La versione italiana adotta una nuova terminologia conforme a quella federale
 5) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 6) La versione italiana adotta una nuova terminologia conforme a quella federale
 («Geschäftsvermögen»= sostanza commerciale)
+1.1.2013
 
-44
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
+47
 
 720.000
 
+Legge sulle imposte per il Cantone dei Grigioni
 c)
 
 gli accantonamenti per gli impegni il cui ammontare non è ancora
@@ -2832,26 +3019,25 @@ RS 831.40
 2010
 9) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
 2004/2005, 157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-1.1.2012
 
-45
+48
 
-720.000
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
-4. Operazioni
-senza influenza
-sul risultato
+720.000
 
 Art. 82
+4. Operazioni
 Non costituiscono utile imponibile:
-a) gli apporti dei soci di società di capitali e di cooperative, compresi gli
+senza influenza
+a) gli apporti dei soci di società di capitali e di cooperative, compresi gli sul risultato
 aggi,
 b) gli aumenti di capitale in seguito a eredità, legato e donazione.
-
 Art. 83 1)
-5. Ristrutturazioni 1 Le riserve occulte di una persona giuridica non sono imponibili
+1
+Le riserve occulte di una persona giuridica non sono imponibili 5. Ristrutturazioni
 nell'ambito di ristrutturazioni, in particolare in caso di fusione, di
 scissione o di trasformazione, se la persona giuridica rimane assoggettata
 all'imposta in Svizzera e gli elementi fino ad allora determinanti per
@@ -2890,16 +3076,13 @@ capoverso 1 lettera d.
 
 ago. 2005, 947; PGC 2005/2006, 543; posti in vigore retroattivamente al 1° gen.
 2006 con DG del 13 feb. 2006
+1.1.2013
 
-46
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
+49
 
 720.000
 
-4
+Legge sulle imposte per il Cantone dei Grigioni
 Se nei cinque anni seguenti un trasferimento ai sensi del capoverso 3 i
 beni trasferiti sono alienati o la direzione unica è abbandonata, le riserve
 occulte trasferite sono tassate a posteriori secondo la procedura di cui
@@ -2919,11 +3102,15 @@ contabile sulla partecipazione a un'altra società di capitali o cooperativa a
 seguito della ripresa degli attivi e dei passivi di quest'ultima non può
 dedurre fiscalmente tale perdita; un eventuale utile contabile sulla
 partecipazione è imponibile.
+4
+
+6. Sostituzione di
+beni
 
 Art. 84
 1 1)
-In caso di sostituzione di immobilizzi necessari all'azienda, le riserve 6. Sostituzione di
-occulte possono essere trasferite su beni sostitutivi se questi beni sono beni
+In caso di sostituzione di immobilizzi necessari all'azienda, le riserve
+occulte possono essere trasferite su beni sostitutivi se questi beni sono
 parimenti necessari all'azienda. Rimane salva l'imposizione in caso di
 sostituzione di immobili con beni mobili.
 2 2)
@@ -2949,35 +3136,27 @@ soltanto tramite il loro reddito.
 («stille Reserven» = riserve occulte)
 5) Art. 15 DELIG; CSC 720.015
 6) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-1.1.2012
 
-47
+50
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
-Legge sulle imposte per il Cantone dei Grigioni
 1)In caso di sostituzione di partecipazioni, le riserve occulte possono essere trasferite su una nuova partecipazione se la partecipazione alienata
 soddisfa i presupposti dell'articolo 88a capoverso 1 lettera b.
 
 5
 
-7. 2)Prescrizioni
-speciali per associazioni, fondazioni e investimenti collettivi di
-capitale
-
-8. Compensazione delle
-perdite
-
-II. Calcolo delle
-imposte
-1. In generale
-
 Art. 85
-Le quote sociali pagate a un'associazione secondo il suo statuto e gli
-apporti al patrimonio di una fondazione non vengono aggiunti all'utile
-imponibile.
+Le quote sociali pagate a un'associazione secondo il suo statuto e gli 7. 2)Prescrizioni
+per assoapporti al patrimonio di una fondazione non vengono aggiunti all'utile speciali
+ciazioni, fondaimponibile.
+zioni e investimenti collettivi di
 2 3)
-Dai proventi imponibili delle associazioni possono essere dedotte
+Dai proventi imponibili delle associazioni possono essere dedotte capitale
 integralmente le spese necessarie per conseguirli, le altre spese possono
 essere dedotte solo nella misura in cui superano i contributi dei membri.
 3 4)
@@ -2987,8 +3166,9 @@ per il reddito da possesso fondiario diretto.
 
 Art. 86 5)
 1
-Dall'utile netto del periodo fiscale possono essere dedotte le perdite dei
-sette periodi d'esercizio precedenti il periodo fiscale, per quanto esse non
+Dall'utile netto del periodo fiscale possono essere dedotte le perdite dei 8. Compensadelle
+sette periodi d'esercizio precedenti il periodo fiscale, per quanto esse non zione
+perdite
 abbiano ridotto l'utile netto imponibile dei periodi precedenti.
 2
 Con prestazioni a pareggio di un bilancio passivo nel quadro di un risanamento che non siano apporti ai sensi dell'articolo 82 lettera a), si possono compensare anche perdite sorte in periodi d'esercizio precedenti che
@@ -2999,6 +3179,10 @@ o dell'amministrazione effettiva all'interno della Svizzera.
 Art. 87
 1 7)
 L'imposta sull'utile ammonta al 5,5 percento.
+
+II. Calcolo delle
+imposte
+1. In generale
 
 1) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
 
@@ -3015,15 +3199,13 @@ L'imposta sull'utile ammonta al 5,5 percento.
 7) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
 2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
 2009
+1.1.2013
 
-48
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
+51
 
 720.000
 
+Legge sulle imposte per il Cantone dei Grigioni
 2 1)
 Le associazioni, le fondazioni e le rimanenti persone giuridiche non
 pagano l'imposta sull'utile, se l'utile netto imponibile è inferiore a 28 000
@@ -3035,11 +3217,12 @@ con entrate passive prevalentemente derivanti da società svizzere o straniere c
 passive. Gli utili rimanenti sono soggetti all'imposta ordinaria sugli utili
 secondo l'articolo 89a. Sono fatti salvi gli articoli 88 e 88a. 3)
 
-Art. 88 4)
-5)Per le società di capitali o le società cooperative che possiedono al- 2. Società con
-meno il 10 percento del capitale azionario o sociale di un'altra società op- partecipazioni
+2. Società con
+partecipazioni
 a. Principio
-pure partecipano in ragione almeno del 10 percento agli utili e alle riserve
+
+Art. 88 4)
+5)Per le società di capitali o le società cooperative che possiedono almeno il 10 percento del capitale azionario o sociale di un'altra società oppure partecipano in ragione almeno del 10 percento agli utili e alle riserve
 di un'altra società o i cui diritti di partecipazione hanno un valore venale
 di almeno un milione di franchi, l'imposta sull'utile è ridotta nella proporzione esistente fra il ricavo netto dei diritti di partecipazione e l'utile netto
 complessivo.
@@ -3071,18 +3254,20 @@ del 1° marzo 2011
 6) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 7) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 8) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-1.1.2012
 
-49
+52
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
-Legge sulle imposte per il Cantone dei Grigioni
 d) ... 1)
-4
 Il provento da una partecipazione non viene considerato nel calcolo della
 riduzione, quando un ammortamento legato alla distribuzione degli utili è
 effettuato su questa partecipazione a carico dell'utile netto imponibile.
+4
 
 Art. 88a 2)
 3)Appartengono al provento da partecipazioni anche gli utili in capitale:
@@ -3105,52 +3290,64 @@ l'articolo 88 capoverso 4.
 Per partecipazioni che sono state iscritte a valore contabile all'atto di una
 ristrutturazione neutra sul piano del profitto, ci si basa sulle spese di
 produzione originarie.
+4 4)
+La deduzione di partecipazione è esclusa se una società da sola o con
+terzi aliena diritti di partecipazione e ciò equivale economicamente
+all'alienazione di proprietà fondiaria nel Cantone.
 1
 
-3. Società holding
-
 Art. 89
-4)Le
-persone giuridiche il cui scopo principale consiste
+1 5)
+Le persone giuridiche il cui scopo principale consiste 3. Società holding
 nell'amministrazione durevole di partecipazioni e che non esercitano alcuna attività commerciale in Svizzera, non pagano l'imposta sull'utile, se a
 lunga scadenza le partecipazioni o il reddito delle stesse rappresentano
 almeno due terzi degli attivi o ricavi complessivi.
-2 5)
-L'imposta sull'utile in progressione propria è comunque riscossa:
-a) sui redditi della proprietà fondiaria svizzera, in considerazione delle
-deduzioni corrispondenti all'onere ipotecario usuale,
-1
-
 1) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 2) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 3) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
 
 2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
 2010
-4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+4) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
 5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+1.1.2013
 
-50
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-b)
-
-3
+53
 
 720.000
 
+Legge sulle imposte per il Cantone dei Grigioni
+
+2
+
+1)L'imposta sull'utile in progressione propria è comunque riscossa:
+
+a)
+b)
+
+c)
+
+3
+
+4. Società di
+domicilio 5)
+
+sui redditi della proprietà fondiaria svizzera, in considerazione delle
+deduzioni corrispondenti all'onere ipotecario usuale,
 sui ricavi per i quali viene richiesto uno sgravio dalle imposte estere
 alla fonte sempre che una convenzione internazionale ne disponga
 l'imposizione ordinaria in Svizzera.
+2) sugli utili, se la persona giuridica da sola o con terzi aliena diritti
+di partecipazione e ciò equivale economicamente all'alienazione di
+proprietà fondiaria nel Cantone.
 
-... 1)
+... 3)
 
-Art. 89a 2)
-di
-Le persone giuridiche che esercitano un'attività amministrativa in 4. Società 3)
-Svizzera, senza tuttavia esercitarvi un'attività commerciale, non pagano domicilio
+Art. 89a 4)
+Le persone giuridiche che esercitano un'attività amministrativa in
+Svizzera, senza tuttavia esercitarvi un'attività commerciale, non pagano
 l'imposta sull'utile per ricavi da partecipazioni ai sensi dell'articolo 88
 nonché su utili in capitale e di rivalutazione su tali partecipazioni.
 2
@@ -3160,6 +3357,9 @@ rivalutazione,
 b) su una quota degli altri proventi da fonti estere, compresi gli utili in
 capitale e di rivalutazione, in funzione dell'importanza dell'attività
 amministrativa esercitata in Svizzera.
+c) 6)sugli utili, se da sole o con terzi alienano diritti di partecipazione e
+ciò equivale economicamente all'alienazione di proprietà fondiaria
+nel Cantone.
 3
 Sono eccettuati dalla riduzione ai sensi del capoverso 2 lettera b) i ricavi
 per i quali viene richiesto uno sgravio dalle imposte estere alla fonte,
@@ -3167,11 +3367,32 @@ sempre che la convenzione internazionale ne disponga l'imposizione ordinaria in 
 4
 Le spese giustificate dall'uso commerciale e in relazione economica con
 determinati proventi devono prima di tutto essere dedotte da questi ultimi.
-Le perdite subite su partecipazioni giusta il capoverso 1 possono essere
-compensate unicamente con i ricavi da tali partecipazioni.
 1
 
-Art. 89b 4)
+1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+3) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+4) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+5) La versione italiana adotta una nuova terminologia conforme a quella federale
+(«Domizilgesellschaft» = società di domicilio)
+6) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+
+54
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
+Le perdite subite su partecipazioni giusta il capoverso 1 possono essere
+compensate unicamente con i ricavi da tali partecipazioni.
+Art. 89b 1)
 Società di capitali e società cooperative, la cui attività commerciale è 5. Società miste
 prevalentemente riferita all'estero e le quali esercitano in Svizzera soltanto
 un'attività commerciale subordinata, versano l'imposta sull'utile giusta
@@ -3184,27 +3405,11 @@ IMPOSTA SUL CAPITALE
 
 Art. 90
 1
+I. Oggetto
 L'oggetto dell'imposta sul capitale è costituito dal capitale proprio.
 2
 Il capitale proprio imponibile si compone:
-
-I. Oggetto
-
-1) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-2) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-3) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Domizilgesellschaft» = società di domicilio)
-4) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-1.1.2012
-
-51
-
-720.000
-
-Legge sulle imposte per il Cantone dei Grigioni
-1)nelle società di capitali e nelle cooperative del capitale azionario o
+a) 2)nelle società di capitali e nelle cooperative del capitale azionario o
 sociale liberato, degli apporti, dell'aggio e dei pagamenti suppletivi ai
 sensi dell'articolo 21 capoverso 2, delle riserve dichiarate e delle riserve occulte costituite dall'utile per il quale sono state pagate delle
 imposte;
@@ -3215,21 +3420,37 @@ le persone fisiche.
 Il capitale proprio imponibile di società di capitali e cooperative viene
 aumentato della parte del capitale di terzi che dal punto di vista
 economico viene considerata capitale proprio.
+Art. 90a 3)
+1
+A partire dal quinto anno d'esercizio dopo la loro costituzione, invece II. Imposta
+dell'imposta sull'utile e sul capitale le società di capitali e cooperative ver- minima
+sano un'imposta minima di 200 franchi, se le imposte sull'utile e sul capitale non raggiungono tale importo.
 
-a)
+1) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
 
-II. Imposta
-minima
+2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
+2010
+3) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
+PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
+novembre 2010
+1.1.2013
+
+55
+
+720.000
 
 III. Calcolo
 dell'imposta
-1. In genere 4)
+1. In genere 2)
 
-Art. 90a 2)
-1
-A partire dal quinto anno d'esercizio dopo la loro costituzione, invece
-dell'imposta sull'utile e sul capitale le società di capitali e cooperative versano un'imposta minima di 200 franchi, se le imposte sull'utile e sul capitale non raggiungono tale importo.
-Art. 91 3)
+2. Società di
+domicilio e
+società holding
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+Art. 91 1)
 1
 L'imposta sul capitale delle società di capitali e cooperative comporta:
 2,3
@@ -3267,40 +3488,35 @@ fr. 42 000 000.–;
 per l'importo rimanente.
 3
 Dalla sostanza netta delle associazioni, delle fondazioni e delle altre persone giuridiche vengono detratti 42 000 franchi.
-1) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
-
-2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
-2010
-2) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
-PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
-novembre 2010
-3) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
-2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
-2010
-
-52
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-720.000
-
 Art. 92
-1 1)
-Il capitale proprio imponibile per società holding e società di domici- 2. Società di
-e
-lio 2), nonché per le persone giuridiche tassate secondo l'articolo 87 capo- domicilio
-società holding
-verso 3 consiste nel capitale azionario o sociale liberato, nelle riserve palesi e nella quota di riserve occulte costituita con l'utile tassato in caso di
+3)Il capitale proprio imponibile per società holding e società di domicilio 4), nonché per le persone giuridiche tassate secondo l'articolo 87 capoverso 3 consiste nel capitale azionario o sociale liberato, nelle riserve palesi e nella quota di riserve occulte costituita con l'utile tassato in caso di
 imposizione dell'utile. L'imposta sul capitale ammonta allo 0,05 per mille,
 pari comunque almeno a 300 franchi.
-2 3)
+2 5)
 Non vengono riscosse imposte di culto e imposte complementari.
 3
-... 4)
+... 6)
+1
+
+1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+2) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+
+2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
+2010
+3) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+4) La versione italiana adotta una nuova terminologia conforme a quella federale
+(«Domizilsgesellschaft» = società di domicilio)
+5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+6) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+56
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
 
 4.
 
@@ -3308,73 +3524,70 @@ IMPOSTA MINIMA
 
 Art.
 
-93 5)
+93 1)
 
 Art.
 
-94 6)
+94 2)
 
 Art.
 
-95 7)
+95 3)
 
 5.
 
-BASI TEMPORALI 8)
+BASI TEMPORALI 4)
+
+720.000
 
 Art. 96
-1 9)
+1 5)
 Le imposte sull'utile e sul capitale vengono fissate e riscosse per ogni I. Periodo fiscale
 periodo fiscale.
 2
 Si considera periodo fiscale l'anno d'esercizio.
-3 10)
+3 6)
 In ogni anno civile, fatta eccezione per l'anno di fondazione, devono
 essere chiusi i conti e allestiti un bilancio e un conto profitti e perdite. La
 chiusura dei conti viene inoltre richiesta in caso di trasferimento all'estero
 della sede, dell'amministrazione, di un'azienda commerciale o di uno stabilimento d'impresa nonché alla chiusura della liquidazione.
-1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-2) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Domizilsgesellschaft» = società di domicilio)
-3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-6) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-7) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-8) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«zeitliche Bemessung» = basi temporali)
-9) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-10) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-1.1.2012
-
-53
-
-720.000
-
-II. Calcolo
-dell'utile netto e
-del capitale
-
-Legge sulle imposte per il Cantone dei Grigioni
-
 Art. 97
 1
-L'imposta sull'utile è calcolata in base 1) all'utile netto conseguito nel periodo fiscale.
-2 2)
+L'imposta sull'utile è calcolata in base 7) all'utile netto conseguito nel pe- II. Calcolo
+dell'utile netto e
+riodo fiscale.
+del capitale
+2 8)
 L'imposta sul capitale è calcolata in base alla situazione alla fine
 dell'esercizio commerciale.
 3
 Se un esercizio commerciale comprende più o meno 12 mesi:
-a) il tasso fiscale per l'imposta sull'utile viene determinato in base
-all'utile netto calcolato su 12 mesi,
-b) 3)l'imposta sul capitale viene calcolata 4) per la durata effettiva del
+a) ... 9)
+
+1) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+3) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+4) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«zeitliche Bemessung» = basi temporali)
+5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+6) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+7) Modifica linguistica in italiano
+8) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+9) Abrogazione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+1.1.2013
+
+57
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
+1)l'imposta sul capitale viene calcolata 2) per la durata effettiva del
 periodo fiscale.
-4 5)
+4 3)
 Se una persona giuridica viene sciolta o trasferisce all'estero la propria
 sede, l'amministrazione, un'azienda commerciale o uno stabilimento
 d'impresa, le riserve occulte costituite dall'utile netto non imposto vengono imposte assieme con l'utile netto dell'ultimo esercizio commerciale.
@@ -3383,48 +3596,72 @@ Se mutano le condizioni determinanti per la ripartizione fiscale
 intercantonale o internazionale, per la data del mutamento va effettuata
 una tassazione intermedia.
 
-1) Modifica linguistica in italiano
-2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+b)
+
+I. Principio
+
+III.
+
+... 4)
+
+Art.
+
+97a 5)
+
+Art.
+
+97b 6)
+
+Art.
+
+97c 7)
+
+Art.
+
+97d 8)
+
+III.
+
+Imposta di culto 9)
+
+Art. 97e 10)
+Per le Chiese riconosciute dallo Stato il Cantone riscuote l'imposta di
+culto sull'imposta sull'utile e sul capitale.
+
+1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Rettifica nella versione italiana
 3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Rettifica nella versione italiana
-5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+4) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
-54
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+5) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
-1.1.2012
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+6) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+7) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+8) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+9) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+10) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+
+58
+
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
-III.
-
-... 1)
-
-Art.
-
-97a 2)
-
-Art.
-
-97b 3)
-
-Art.
-
-97c 4)
-
-Art.
-
-97d 5)
-
-III.
-
-Imposta di culto 6)
-
 720.000
 
-Art. 97e 7)
-Per le Chiese riconosciute dallo Stato il Cantone riscuote l'imposta di I. Principio
-culto sull'imposta sull'utile e sul capitale.
-Art. 97f 8)
+Art. 97f 1)
 1
 Sono assoggettati all'obbligo fiscale i contribuenti secondo gli articoli II. Obbligo
 fiscale
@@ -3432,118 +3669,85 @@ fiscale
 2
 Sono esentati dall'obbligo fiscale i contribuenti con scopi confessionali
 che non perseguono scopi di lucro.
-Art. 97g 9)
+Art. 97g 2)
 1
 L'imposta di culto viene riscossa in percento dell'imposta cantonale sem- III. Oggetto e
 riscossione
 plice.
-1) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-2) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-5) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-6) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-7) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-8) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-9) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-1.1.2012
-
-55
-
-720.000
-
-Legge sulle imposte per il Cantone dei Grigioni
+2
 La tassazione e la riscossione vengono eseguite dall'Amministrazione
 cantonale delle imposte insieme all'imposta cantonale.
 3
 Per la tassazione, la riscossione e il calcolo dell'imposta di culto il Cantone riscuote una tassa del due percento dell'imposta di culto riscossa.
-2
-
-IV. Assegnazione
-dei mezzi
-
-Art. 97h 1)
-Le imposte di culto incassate vengono assegnate alle due Chiese riconosciute dallo Stato in proporzione al numero di appartenenti alle rispettive
-Chiese secondo l'ultimo censimento federale della popolazione.
+Art. 97h 3)
+Le imposte di culto incassate vengono assegnate alle due Chiese IV. Assegnazione
+riconosciute dallo Stato in proporzione al numero di appartenenti alle dei mezzi
+rispettive Chiese secondo il registro fiscale delle persone fisiche. Le quote
+parti vengono conteggiate annualmente.
 
 IV.
-I. I. Contribuenti
-1. Lavoratori
-a. Senza permesso di residenza o
-con domicilio
-all'estero
-
-b. Calcolo
-dell'imposta
 
 Imposta alla fonte
 
 Art. 98
 1
+I. I. Contribuenti
 Sono soggetti all'imposizione alla fonte:
-a) 2)i lavoratori stranieri senza un permesso di residenza della polizia
-degli stranieri, che hanno domicilio o dimora fiscale nel Cantone, per
-le loro entrate derivanti da attività lucrativa dipendente nonché per
+1. Lavoratori
+a) 4)i lavoratori stranieri senza un permesso di residenza della polizia a. Senza permesdegli stranieri, che hanno domicilio o dimora fiscale nel Cantone, per so di residenza o
+con domicilio
+le loro entrate derivanti da attività lucrativa dipendente nonché per all'estero
 ogni reddito sostitutivo. Fanno eccezione le entrate tassate secondo
 l'articolo 39a;
 b) i lavoratori domiciliati all'estero, che nel Cantone svolgono attività
 lucrativa dipendente per breve tempo oppure quali frontalieri o
 pendolari settimanali, per le entrate dalla loro attività e per ogni reddito sostitutivo;
-c) i lavoratori domiciliati all'estero che percepiscono un salario o altre
-indennità per lavoro nei trasporti internazionali per acqua, aria o terra
-da datori di lavoro con sede o stabilimento d'impresa nel Cantone.
-2 3)
-I coniugi che vivono in costanza di matrimonio di diritto o di fatto
-sono tassati nella procedura ordinaria, se uno di essi possiede la
-cittadinanza svizzera o il permesso di residenza.
-Art. 99
-1 4)
-L'imposta è calcolata sulle entrate lorde in ragione dei tassi fiscali
-validi per il calcolo dell'imposta sul reddito delle persone fisiche.
-2
-Le prestazioni in natura e le mance vengono valutate in base alle aliquote
-valide per l'assicurazione federale vecchiaia e superstiti.
-
 1) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+2) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-4) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+3) Testo
 
-56
+1.1.2013
 
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
+59
 
 720.000
 
-3 1)
+Legge sulle imposte per il Cantone dei Grigioni
+c)
+
+i lavoratori domiciliati all'estero che percepiscono un salario o altre
+indennità per lavoro nei trasporti internazionali per acqua, aria o terra
+da datori di lavoro con sede o stabilimento d'impresa nel Cantone.
+2 1)
+I coniugi che vivono in costanza di matrimonio di diritto o di fatto
+sono tassati nella procedura ordinaria, se uno di essi possiede la
+cittadinanza svizzera o il permesso di residenza.
+
+b. Calcolo
+dell'imposta
+
+Art. 99
+1 2)
+L'imposta è calcolata sulle entrate lorde in ragione dei tassi fiscali validi per il calcolo dell'imposta sul reddito delle persone fisiche e si estende
+a tutti i proventi da attività lucrativa dipendente, compresi i redditi accessori, i vantaggi valutabili in denaro risultanti da partecipazioni di
+collaboratore e le prestazioni in natura, come pure ai proventi compensativi.
+2
+Le prestazioni in natura e le mance vengono valutate in base alle aliquote
+valide per l'assicurazione federale vecchiaia e superstiti.
+3 3)
 Nel determinare le tariffe fiscali si tiene conto della situazione familiare (articolo 39), degli importi globali per le spese professionali (articolo
 31), dei premi d'assicurazione (articolo 36 lettere d, e ed h), nonché delle
 deduzioni per gli oneri familiari (articolo 38 lettere d, f).
-4 2)
+4 4)
 L'imposta per coniugi viventi in costanza di matrimonio ed esercitanti
 entrambi attività lucrativa viene calcolata in base a una tariffa dei doppi
 redditi coniugali che tiene conto del secondo reddito, il quale aumenta la
@@ -3551,64 +3755,95 @@ progressione, degli importi globali e delle deduzioni ai sensi del
 capoverso 3, nonché della detrazione per doppio reddito coniugale
 (articolo 38 lettera b).
 5
-… 3)
+… 5)
+Art.
 
-Art. 100
-1 4)
-I professionisti dello spettacolo residenti all'estero quali i musicisti, gli 2. Artisti e sporattori nonché gli sportivi e i conferenzieri vengono imposti alla fonte per tivi
+100
+
+2. Artisti e sportivi
+1) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+2) Testo
+
+giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+3) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
+2009
+4) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
+2009
+5) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
+2009
+
+60
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
+1)I professionisti dello spettacolo residenti all'estero quali i musicisti, gli
+attori nonché gli sportivi e i conferenzieri vengono imposti alla fonte per
 le entrate dalla loro attività personale nel Cantone e per altre indennità ad
 essa congiunte.
-2 5)
+2 2)
 La deduzione alla fonte si fa anche se le indennità non spettano
 all'artista, allo sportivo o al conferenziere, bensì a una terza persona.
 3
 L'organizzatore dello spettacolo nel Cantone risponde solidalmente
 dell'imposta.
-4 6)
+4 3)
 Le imposte per il Cantone e i comuni ammontano per ognuno al 6
 percento dei proventi imponibili.
-5 7)
+5 4)
 Sono considerati proventi imponibili le entrate lorde, comprensive di
 redditi accessori e indennità, fatta deduzione dei costi di conseguimento.
-Art. 101
 1
+
+Art. 101
+1 5)
 I membri residenti all'estero dell'amministrazione o della direzione di 3. Consiglieri
 persone giuridiche con sede o amministrazione effettiva nel Cantone ven- d'amministrazione
-
-1) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
-
-2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
-2009
-2) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
-2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
-2009
-3) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
-2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
-2009
-4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-6) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-7) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-1.1.2012
-
-57
-
-720.000
-
-Legge sulle imposte per il Cantone dei Grigioni
 gono imposti alla fonte per i tantième, i gettoni di presenza, le indennità
-fisse e simili rimunerazioni percepite.
-2
+fisse, i vantaggi valutabili in denaro risultanti da partecipazioni di collaboratore e simili rimunerazioni percepite.
+2 6)
 I membri residenti all'estero dell'amministrazione o della direzione di
-imprese estere, che conducono nel Cantone stabilimenti d'impresa o aziende commerciali, vengono imposti alla fonte per i tantième, i gettoni di presenza, le indennità fisse e simili rimunerazioni versate a carico degli stabilimento d'impresa o delle aziende.
-3 1)
+imprese estere, che conducono nel Cantone stabilimenti d'impresa o
+aziende commerciali, vengono imposti alla fonte per i tantième, i gettoni
+di presenza, le indennità fisse, i vantaggi valutabili in denaro risultanti da
+partecipazioni di collaboratore e simili rimunerazioni versate a carico degli stabilimenti d'impresa o delle aziende.
+3 7)
 Le imposte per il Cantone e i comuni ammontano per ognuno al 10
 percento delle entrate lorde.
+
+1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+4) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+5) Testo
+
+giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+6) Testo giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+7) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+1.1.2013
+
+61
+
+720.000
 
 4. Creditori
 ipotecari
 
-Art. 102 2)
+Legge sulle imposte per il Cantone dei Grigioni
+
+Art. 102 1)
 1
 I titolari o gli usufruttuari residenti all'estero di crediti garantiti da fondi
 situati nel Cantone o da diritti immobiliari di garanzia su tali fondi
@@ -3617,11 +3852,10 @@ vengono imposti alla fonte per i proventi loro versati.
 Le imposte per il Cantone e i comuni ammontano per ognuno al 6
 percento dei proventi lordi.
 
-Art. 103 3)
-4)I beneficiari residenti all'estero di pensioni, assegni di quiescenza o
+Art. 103 2)
+3)I beneficiari residenti all'estero di pensioni, assegni di quiescenza o
 5. Beneficiari di
-prestazioni di prealtre
-prestazioni, versati in base ad un precedente rapporto di lavoro di
+prestazioni di prealtre prestazioni, versati in base ad un precedente rapporto di lavoro di
 videnza
 diritto pubblico da un datore di lavoro o da una cassa di previdenza con
 sede nel Cantone, sono soggetti all'obbligo fiscale per tali prestazioni.
@@ -3630,29 +3864,50 @@ I beneficiari residenti all'estero di prestazioni, versate da istituti di diritt
 privato della previdenza professionale o da forme riconosciute della
 previdenza individuale vincolata con sede o rappresentanza stabile nel
 Cantone, sono soggetti all'obbligo fiscale per tali prestazioni.
-3 5)
+3 4)
 Le imposte per il Cantone e i comuni ammontano per ognuno al 6
 percento delle entrate lorde.
 1
 
-Art. 104
-II. Collaborazione Il debitore della prestazione imponibile riceve una provvigione del 2
-del debitore della percento delle imposte conteggiate e in cambio è tenuto a:
+6. Beneficiari
+delle
+partecipazioni di
+collaboratore
+
+II. Collaborazione
+del debitore della
 prestazione imponibile
+
+Art. 103a 5)
+Le persone domiciliate all'estero al momento in cui realizzano vantaggi
+valutabili in denaro risultanti da opzioni di collaboratore bloccate o non
+quotate in borsa (art. 17b cpv. 3) vengono imposte alla fonte, conformemente all'articolo 17d, in base a una quota proporzionale dell'imposta per
+il vantaggio valutabile in denaro.
+2
+L'aliquota dell'imposta per Cantone e comuni è fissata al 10 percento ciascuno del vantaggio valutabile in denaro.
+1
+
+Art. 104
+Il debitore della prestazione imponibile riceve una provvigione di
+riscossione del 2 percento delle imposte conteggiate e in cambio è tenuto
+a:
 a) ritenere sui versamenti in contanti l'importo fiscale dovuto e in caso
 di altre prestazioni (in particolare prestazioni in natura e mance)
 riscuotere l'imposta dovuta dal creditore della prestazione,
 1
 
 1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-3) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+2) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+5) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
 
-58
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
 
-1.1.2012
+62
+
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
@@ -3664,13 +3919,22 @@ imposte secondo le istruzioni della stessa le imposte ritenute o
 riscosse, fare i conti con essa e darle visione di tutti i documenti per il
 controllo della riscossione,
 d) 2)notificare all'autorità fiscale competente le persone soggette
-all'imposta alla fonte, entro 8 giorni dall'avvio dell'attività determinante l'imposta.
-2 3)
+all'imposta alla fonte, entro 8 giorni dall'avvio dell'attività determinante l'imposta,
+e) 3)versare la quota proporzionale dell'imposta sulle opzioni di
+collaboratore esercitate all'estero; il datore di lavoro deve la quota
+proporzionale dell'imposta anche se il vantaggio valutabile in denaro
+è versato da una società estera del gruppo.
+2 4)
 La deduzione fiscale va fatta anche se il contribuente è assoggettato
 all'imposta in un altro cantone.
 3
 Il debitore della prestazione imponibile risponde del pagamento
 dell'imposta alla fonte.
+4 5)
+L'Amministrazione cantonale delle imposte può esigere del tutto o in
+parte le provvigioni di riscossione trattenute dal debitore della prestazione
+imponibile, se egli non adempie o non adempie in modo sufficiente i suoi
+obblighi di partecipazione conformemente al capoverso 1.
 
 b)
 
@@ -3682,43 +3946,52 @@ naria
 alla fonte nonché per la loro sostanza nella procedura ordinaria. Per il 1. Tassazione
 ordinaria completasso fiscale fa stato per analogia l'articolo 9.
 mentare
+6)
 2
-... 4)
+...
 3
-... 5)
-Art. 105a 6)
-Se le entrate lorde soggette a deduzione fiscale alla fonte di una persona 2. Tassazione ortassata secondo l'articolo 98 capoverso 1 lettera a) superano in un anno dinaria successiva
-civile l'importo fissato dal Governo, viene effettuata una tassazione
-successiva per il reddito e la sostanza complessivi. L'imposta dedotta alla
-fonte viene computata senza l'aggiunta degli interessi; le imposte riscosse
-in eccedenza vengono rimborsate senza interessi.
-2
-Se l'assoggettamento 7) nel Cantone non è durato un anno civile intero,
-fanno stato le entrate lorde tassate alla fonte e convertite su dodici mesi.
-3
-Negli anni seguenti fino al termine dell'assoggettamento all'imposta alla
-fonte viene eseguita una tassazione posticipata per il reddito e la sostanza
-1
-
+... 7)
 1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 2) Introduzione giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
 
 2010/2011, 297; posta in vigore retroattivamente al 1° gennaio 2011 con DG del
 1° marzo 2011
-3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-5) Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-6) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-7) Modifica linguistica in italiano («Steuerpflicht» = assoggettamento)
-1.1.2012
+3) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+5) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+6) Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+7) Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+1.1.2013
 
-59
+63
 
 720.000
 
 Legge sulle imposte per il Cantone dei Grigioni
+
+Art. 105a 1)
+2. Tassazione or- 1 Se le entrate lorde soggette a deduzione fiscale alla fonte di una persona
+dinaria successiva tassata secondo l'articolo 98 capoverso 1 lettera a) superano in un anno
+civile l'importo fissato dal Governo, viene effettuata una tassazione
+successiva per il reddito e la sostanza complessivi. L'imposta dedotta alla
+fonte viene computata senza l'aggiunta degli interessi; le imposte riscosse
+in eccedenza vengono rimborsate senza interessi.
+2
+Se l'assoggettamento 2) nel Cantone non è durato un anno civile intero,
+fanno stato le entrate lorde tassate alla fonte e convertite su dodici mesi.
+3
+Negli anni seguenti fino al termine dell'assoggettamento all'imposta alla
+fonte viene eseguita una tassazione posticipata per il reddito e la sostanza
 complessivi anche nel caso in cui l'importo stabilito dal Governo sia
 inferiore.
+4 3)
+Le persone tassate secondo l'articolo 98 capoverso 1 lettera a, nonché i
+quasi residenti secondo l'articolo 98 capoverso 1 lettera b possono richiedere la concessione di deduzioni non considerate nelle tariffe. Il Governo
+fissa le deduzioni per le quali è possibile una correzione della tariffa.
 
 IV. Rapporti
 intercantonali
@@ -3727,25 +4000,43 @@ extracantonali
 
 2. Debitori extracantonali
 
-V. Quote dei comuni e dei comuni parrocchiali
-
-Art. 105b 1)
+Art. 105b 4)
 1
 Se il contribuente, per il quale il debitore della prestazione imponibile
 con domicilio, sede o stabilimento d'impresa nel Cantone ha effettuato la
 deduzione fiscale, non è soggetto all'obbligo fiscale nel Cantone, l'autorità
 fiscale cantonale bonifica le imposte pagate alla competente autorità
 fiscale del cantone autorizzato all'imposizione.
-2 2)
+2 5)
 Se una persona fisica assoggettata all'imposta secondo l'articolo 98
 capoverso 1 lettera a) e capoverso 2, nonché gli articoli 99 e 105a della
 legge trasferisce il proprio domicilio o la propria dimora all'interno della
 Svizzera, il cantone di domicilio o di dimora interessato ha diritto di
 tassarla proporzionalmente alla durata dell'assoggettamento.
-Art. 105c 3)
+Art. 105c 6)
 1
-I contribuenti imponibili in misura illimitata o limitata 4) nel Cantone,
+I contribuenti imponibili in misura illimitata o limitata 7) nel Cantone,
 per i quali un debitore extracantonale della prestazione imponibile ha
+1) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+2) Modifica linguistica in italiano («Steuerpflicht» = assoggettamento)
+3) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+4) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+5) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
+2004/2005, 157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
+6) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+7) Modifica linguistica in italiano
+
+64
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
 effettuato la deduzione fiscale, sono soggetti all'obbligo dell'imposta alla
 fonte secondo la presente legge.
 2
@@ -3755,38 +4046,18 @@ senza interessi a quella dovuta secondo la presente legge.
 Le imposte riscosse in eccedenza vengono restituite senza interessi al
 contribuente; le imposte riscosse in misura insufficiente vengono
 incassate presso quest'ultimo senza interessi.
-Art. 105d 5)
-Le quote dei comuni contenute nella deduzione fiscale vengono
-assegnate al comune in cui all'atto della scadenza della prestazione
+Art. 105d 1)
+1
+Le quote dei comuni contenute nella deduzione fiscale vengono V. Quote dei coe dei comuassegnate al comune in cui all'atto della scadenza della prestazione muni
+ni parrocchiali
 imponibile:
-a) il lavoratore straniero assoggettato nel Cantone in misura illimitata 6)
+a) il lavoratore straniero assoggettato nel Cantone in misura illimitata 2)
 all'imposta ha il proprio domicilio o dimora fiscale;
 b) il datore di lavoro abitante all'estero ha domicilio, sede o stabilimento
 d'impresa;
 c) l'artista, lo sportivo o il conferenziere domiciliato all'estero esercita la
 sua attività;
-1
-
-1) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-2) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
-
-2004/2005, 157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-3) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-4) Modifica linguistica in italiano
-5) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-6) Modifica linguistica in italiano
-
-60
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-720.000
-
-d)
-
-la persona giuridica o l'impresa estera, nella cui amministrazione o
+d) la persona giuridica o l'impresa estera, nella cui amministrazione o
 direzione è attivo un contribuente domiciliato all'estero, ha sede o
 stabilimento d'impresa;
 e) è situato il fondo su cui è garantito da pegno immobiliare o manuale
@@ -3800,64 +4071,49 @@ popolazione.
 La suddivisione tra i comuni parrocchiali e le Chiese di Stato avviene in
 base alle presenti disposizioni in ragione dell'appartenenza a una chiesa
 nel relativo comune.
-Art. 105e 1)
+Art. 105e 3)
 Il Governo emana le necessarie prescrizioni per l'esecuzione delle imposte VI. Ordinanza
 d'esecuzione
-alla fonte. 2)
-
-V.
-
-Imposta sulle successioni e sulle donazioni 3)
-
-Art. 106
-5)Sono soggetti all'imposta sulle successioni per la devoluzione per I. Oggetto
-dell'imposta
-successione della sostanza netta del testatore specialmente:
-1. Imposta sulle
-4)
-a) la devoluzione di sostanza per successione in forza di legge, di con- successioni
-tratto successorio o di successione testamentaria,
-b) l'anticipo sulla futura eredità,
-c) l'assegnazione per atto tra vivi allo scopo di fine ereditaria,
-d) la trasmissione di sostanza in seguito a donazione in caso di morte,
+alla fonte. 4)
 
 1) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-2) Art. 25 e segg. DELIG; CSC 720.015
-3) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+2) Modifica linguistica in italiano
+3) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+4) Art. 25 e segg. DELIG; CSC 720.015
 
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+1.1.2013
 
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-5) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-1.1.2012
-
-61
+65
 
 720.000
 
 Legge sulle imposte per il Cantone dei Grigioni
 
-e)
-f)
-g)
+V.
+I. Oggetto
+dell'imposta
+1. Imposta sulle
+successioni 2)
 
 2. Imposta sulle
 donazioni
 
-II. Assoggettamento 4)
+Imposta sulle successioni e sulle donazioni 1)
 
-... 1)
-2)l'acquisizione
-di tacitamenti in capitale provenienti da
+Art. 106
+3)Sono soggetti all'imposta sulle successioni per la devoluzione per
+successione della sostanza netta del testatore specialmente:
+a) la devoluzione di sostanza per successione in forza di legge, di contratto successorio o di successione testamentaria,
+b) l'anticipo sulla futura eredità,
+c) l'assegnazione per atto tra vivi allo scopo di fine ereditaria,
+d) la trasmissione di sostanza in seguito a donazione in caso di morte,
+e) ... 4)
+f) 5)l'acquisizione di tacitamenti in capitale provenienti da
 assicurazione e da responsabilità civile che maturano in seguito al
 decesso, nella misura in cui ciò non venga tassato quale reddito,
-la devoluzione di sostanza in seguito a un contratto di vitalizio, ove la
+g) la devoluzione di sostanza in seguito a un contratto di vitalizio, ove la
 prestazione del costituente superi quella del debitore del vitalizio.
-
-Art. 106a 3)
+Art. 106a 6)
 1
 È soggetta all'imposta sulle donazioni, indipendentemente dall'intenzione
 di donare, ogni assegnazione volontaria fra i vivi mediante la quale qualcuno arricchisce un altro con i propri beni senza controprestazione corrispondente.
@@ -3870,78 +4126,6 @@ b) l'assegnazione a terzi di versamenti di capitale proveniente da
 assicurazione, se il tacitamento matura durante la vita dell'assicurato;
 c) l'assegnazione di beni patrimoniali per atto fra vivi destinata a uno
 speciale scopo.
-Art. 107
-1
-Il beneficiario dell'assegnazione è soggetto all'obbligo fiscale, se:
-a) il testatore al momento del decesso aveva domicilio o dimora fiscale
-nel Cantone;
-b) la successione è stata aperta nel Cantone;
-c) 5)la persona assegnante aveva domicilio o dimora fiscale nel Cantone
-al momento del versamento dell'assegnazione;
-d) ... 6)
-
-1) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Steuerplicht» = assoggettamento)
-5) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-6) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-
-62
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-720.000
-
-1)la sostanza immobile situata nel Cantone o i diritti reali su di essa
-fanno parte della successione rispettivamente vengono trasferiti nella
-successione;
-f) viene trasferita sostanza mobile situata nel Cantone, la quale in base
-ad accordo bilaterale viene assegnata per l'imposizione allo Stato
-sede dello stabilimento d'impresa oppure allo Stato del luogo di
-situazione della cosa.
-2 2)
-Il coniuge superstite, i discendenti e il concubino sono esenti
-dall'imposta. I figliastri e i figli affiliati sono equiparati ai discendenti.
-3 3)
-L'assegnazione di sostanza ad una fondazione con irrevocabile beneficio della persona assegnante o delle persone secondo il capoverso 2 è
-equiparata all'assegnazione diretta a questi beneficiari.
-4 4)
-In caso di sostituzione fedecommissaria la successione viene tassata se
-l'erede istituito o l'erede sostituito è soggetto all'obbligo fiscale.
-
-e)
-
-Art. 108
-1 5)
-Il diritto all'imposta sorge al momento del trasferimento della sostanza, III. Momento
-dell'imposizione
-rispettivamente dell'assegnazione.
-6)
-2
-...
-3
-... 7)
-4
-... 8)
-Art. 109 9)
-1
-L'imposta viene calcolata in base al valore dell'intera sostanza netta indi- IV. Computo
-dell'imposta
-visa, rispettivamente assegnata.
-1. Base di calcolo
 
 1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
@@ -3949,106 +4133,177 @@ visa, rispettivamente assegnata.
 2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+3) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
-2005/2006, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+4) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 5) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-6) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+6) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-7) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-8) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-9) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+66
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
+Art. 107
+1
+II. AssoggettaIl beneficiario dell'assegnazione è soggetto all'obbligo fiscale, se:
+mento 1)
+a) il testatore al momento del decesso aveva domicilio o dimora fiscale
+nel Cantone;
+b) la successione è stata aperta nel Cantone;
+c) 2)la persona assegnante aveva domicilio o dimora fiscale nel Cantone
+al momento del versamento dell'assegnazione;
+d) ... 3)
+e) 4)la sostanza immobile situata nel Cantone o i diritti reali su di essa
+fanno parte della successione rispettivamente vengono trasferiti nella
+successione;
+f) viene trasferita sostanza mobile situata nel Cantone, la quale in base
+ad accordo bilaterale viene assegnata per l'imposizione allo Stato
+sede dello stabilimento d'impresa oppure allo Stato del luogo di
+situazione della cosa.
+2 5)
+Il coniuge superstite, i discendenti e il concubino sono esenti
+dall'imposta. I figliastri e i figli affiliati sono equiparati ai discendenti.
+3 6)
+L'assegnazione di sostanza ad una fondazione con irrevocabile beneficio della persona assegnante o delle persone secondo il capoverso 2 è
+equiparata all'assegnazione diretta a questi beneficiari.
+4 7)
+In caso di sostituzione fedecommissaria la successione viene tassata se
+l'erede istituito o l'erede sostituito è soggetto all'obbligo fiscale.
+Art. 108
+1 8)
+Il diritto all'imposta sorge al momento del trasferimento della sostanza, III. Momento
+dell'imposizione
+rispettivamente dell'assegnazione.
+
+1) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Steuerplicht» = assoggettamento)
+2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-1.1.2012
+3) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
-63
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+5) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+6) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2005/2006, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+7) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+8) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+1.1.2013
+
+67
 
 720.000
 
 Legge sulle imposte per il Cantone dei Grigioni
-È determinante la situazione al momento del decesso, rispettivamente
-dell'assegnazione.
-
+... 1)
+... 2)
+4
+... 3)
 2
+3
+
+IV. Computo
+dell'imposta
+1. Base di calcolo
 
 2. Computo
 oggettivo
 a. Attivi
 
-b. Passivi
+Art. 109 4)
+L'imposta viene calcolata in base al valore dell'intera sostanza netta indivisa, rispettivamente assegnata.
+2
+È determinante la situazione al momento del decesso, rispettivamente
+dell'assegnazione.
+1
 
 Art. 110
-Gli attivi vengono valutati al loro valore venale. 1)
+Gli attivi vengono valutati al loro valore venale. 5)
 2
 Vengono calcolati al valore di reddito:
-a) ... 2)
+a) ... 6)
 b) i fondi utilizzati per un lungo periodo per l'agricoltura o l'economia
 forestale. Lo stesso dicasi per i necessari edifici rurali e l'abitazione
 facente parte dell'azienda agricola;
-c) 3)gli edifici di importanza storica o degni di essere protetti quali
+c) 7)gli edifici di importanza storica o degni di essere protetti quali
 monumenti storici la cui conservazione esige dai proprietari determinati sacrifici.
 3
 I fondi che servono all'investimento di capitali oppure alla speculazione
-vengono valutati in ogni caso al valore venale. 4)
-4 5)
+vengono valutati in ogni caso al valore venale. 8)
+4 9)
 Le azioni, le quote di cooperative e gli altri diritti di partecipazione
 non negoziati in continuazione vengono valutati in base all'articolo 59
 capoverso 2.
-5 6)
-Se i fondi valutati in base al capoverso 2 lettera b vengono sottratti entro dieci anni all'utilizzo agricolo o forestale, nella procedura di ricupero
-d'imposta la tassazione avviene al valore venale.
 1
 
+1) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+2) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+3) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+5) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Verkehrswert» = valore venale)
+6) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+7) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+8) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Verkehrswert» = valore venale)
+9) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+
+68
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
+5 1)
+Se i fondi valutati in base al capoverso 2 lettera b vengono sottratti entro dieci anni all'utilizzo agricolo o forestale, nella procedura di ricupero
+d'imposta la tassazione avviene al valore venale.
+
 Art. 111
-1 7)
-Vengono dedotti i debiti del testatore e i debiti trasferiti con l'assegnazione al beneficiario. Impegni eventuali, come quelli solidali e da fideiussione, sono deducibili solo nella misura in cui gli eredi ne debbano rispondere.
+1 2)
+Vengono dedotti i debiti del testatore e i debiti trasferiti con l'assegna- b. Passivi
+zione al beneficiario. Impegni eventuali, come quelli solidali e da fideiussione, sono deducibili solo nella misura in cui gli eredi ne debbano rispondere.
 2
 Gli usufrutti, i diritti d'abitazione, altri diritti di godimento e gli obblighi
 di prestazione ricorrenti, se esistenti sia prima che dopo il decesso del
 testatore, vengono calcolati al loro valore capitalizzato.
-1) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Verkehrswert» = valore venale)
-2) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Verkehrswert» = valore venale)
-5) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-6) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-7) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° mag. 2008 con DG del 16 ott. 2007
-
-64
-
-1.1.2012
-
-720.000
-
-Legge sulle imposte per il Cantone dei Grigioni
-
 3
-
-In caso di assoggettamento 1) parziale i passivi si conteggiano pro rata.
-
+In caso di assoggettamento 3) parziale i passivi si conteggiano pro rata.
 Art. 112
-2)Per il calcolo dell'imposta sulle successioni vengono dedotti dalla so- 3. Deduzioni
+4)Per il calcolo dell'imposta sulle successioni vengono dedotti dalla so- 3. Deduzioni
 stanza netta:
 a) le spese di sepoltura usuali nella località;
 b) i prelevamenti per figli in fase di istruzione e colpiti da infermità ai
@@ -4057,7 +4312,7 @@ c) i compensi per la contribuzione alle spese e dei lavori domestici di figli e 
 d) le spese di mantenimento, nell'economia domestica del defunto, ai
 sensi dell'articolo 606 CC.
 2
-In caso di assoggettamento 3) parziale le deduzioni si fanno pro rata.
+In caso di assoggettamento 5) parziale le deduzioni si fanno pro rata.
 1
 
 Art. 113
@@ -4066,10 +4321,32 @@ Le assegnazioni a persone giuridiche giusta l'articolo 78 che hanno sede 4. Asse
 nel Cantone sono esenti da imposta nella misura in cui la sostanza asse- esenti da imposta
 gnata serva allo scopo privilegiato fiscalmente e non possa essere sottratta
 allo stesso.
-2
+
+1) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° mag. 2008 con DG del 16 ott. 2007
+3) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Steuerpflicht» = assoggettamento)
+4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+5) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Steuerpflicht» = assoggettamento)
+1.1.2013
+
+69
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
 Il Governo può estendere l'esenzione dall'imposta sulle successioni anche a beneficiari di fuori Cantone, se e nella misura in cui l'altro cantone o
 Stato accordi la reciprocità.
-3 4)
+3 1)
 Sono esenti da imposta anche:
 a) le usuali prestazioni necessarie al sostentamento e alla formazione;
 b) le assegnazioni tendenti a evitare un fallimento o un pignoramento;
@@ -4077,40 +4354,20 @@ c) il condono di debiti a debitori indigenti;
 d) la cessione di edifici ai sensi dell'articolo 56 capoverso 4 e i mezzi
 necessari alla manutenzione a una fondazione o un'associazione, se
 così facendo si mira alla conservazione degli oggetti.
-Art. 114 5)
-1
-Nel calcolo dell'imposta vengono dedotti:
-a) dalle assegnazioni a persone bisognose
-
-fr.
-
-14 000.–;
+2
 
 V. Calcolo
 dell'imposta
 
-1) La versione italiana adotta una nuova terminologia conforme a quella federale
+VI. Successione
+d'impresa
 
-(«Steuerpflicht» = assoggettamento)
-2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Steuerpflicht» = assoggettamento)
-4) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-5) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-1.1.2012
-
-65
-
-720.000
-
-Legge sulle imposte per il Cantone dei Grigioni
+Art. 114 2)
+1
+Nel calcolo dell'imposta vengono dedotti:
+a) dalle assegnazioni a persone bisognose
+fr.
+14 000.–;
 b) dalle assegnazioni a un genitore
 fr. 100 000.–;
 c) da ogni altra assegnazione
@@ -4124,15 +4381,7 @@ L'imposta ammonta al 10 percento.
 In caso di più assegnazioni allo stesso beneficiario da parte della stessa
 persona la suddetta deduzione può essere fatta valere una sola volta entro
 un periodo di cinque anni.
-
-VI. Successione
-d'impresa
-
-VII. Riscossione
-e
-responsabilità 2)
-
-Art. 114a 1)
+Art. 114a 3)
 1
 L'imposta afferente la sostanza commerciale viene ridotta del 75 percento se la sostanza commerciale viene trasferita gratuitamente ad un
 beneficiario che dirige la rispettiva impresa.
@@ -4145,11 +4394,32 @@ La riduzione secondo il capoverso 1 viene meno successivamente se entro dieci an
 imprenditoriale direttiva viene interrotta o se l'attività viene trasferita
 all'estero. L'importo di cui l'imposta è stata ridotta viene riscosso quale
 ricupero d'imposta.
+
+1) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+3) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+
+70
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
 Art. 115
-1 3)
-L'imposta sulle successioni va versata prelevandola dalla successione
+1 2)
+L'imposta sulle successioni va versata prelevandola dalla successione VII. Riscossione
+e
 prima della divisione ereditaria e in una sola volta.
-2 4)
+responsabilità 1)
+2 3)
 Più beneficiari dei valori patrimoniali rispondono solidalmente
 dell'imposta fino all'ammontare della loro quota ereditaria. Se una parte
 della successione o dell'assegnazione viene devoluta all'estero e non si
@@ -4158,22 +4428,23 @@ complessivamente.
 3
 Per il resto fanno stato per analogia gli articoli 13 e 77.
 
-1) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
 2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
 3) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+1.1.2013
 
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+71
 
-66
+720.000
 
-1.1.2012
+I. Doveri d'ufficio
+1. Segretezza
 
 Legge sulle imposte per il Cantone dei Grigioni
 
@@ -4213,12 +4484,10 @@ Diritto procedurale
 
 CRITERI GENERALI DI PROCEDURA
 
-720.000
-
 Art. 122
 1
-Le autorità, i funzionari e gli impiegati del Cantone, dei circoli e dei I. Doveri d'ufficio
-comuni devono tenere strettamente segreto quanto vengono a sapere 1. Segretezza
+Le autorità, i funzionari e gli impiegati del Cantone, dei circoli e dei
+comuni devono tenere strettamente segreto quanto vengono a sapere
 nell'esercizio delle loro funzioni d'ufficio. Essi rispondono delle
 contravvenzioni a norma di legge.
 2 8)
@@ -4248,38 +4517,27 @@ pubblico preponderante. Entrambi i coniugi tassati in comune hanno il diritto di
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
 8) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-1.1.2012
+72
 
-67
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
-Legge sulle imposte per il Cantone dei Grigioni
+3
 Col consenso del contribuente si possono fornire a terzi su richiesta
 scritta informazioni dai registri delle imposte.
-3
-
-2. Assistenza fra
-le autorità fiscali
-
-Trattamento dei
-dati
-
-Impiego di dati
-fiscali
-
-3. Assistenza di
-altre autorità
 
 Art. 122a 1)
-Le autorità fiscali rilasciano gratuitamente alle autorità fiscali della
-Confederazione, dei cantoni, dei circoli 2) e dei comuni le informazioni
+Le autorità fiscali rilasciano gratuitamente alle autorità fiscali della 2. Assistenza fra
+Confederazione, dei cantoni, dei circoli 2) e dei comuni le informazioni le autorità fiscali
 necessarie e su richiesta accordano loro il diritto di prendere visione degli
 atti ufficiali.
 Art. 122b 3)
 1
-L'Amministrazione federale delle contribuzioni e le autorità di cui
-all'articolo 122a si trasmettono i dati che possono essere utili per
+L'Amministrazione federale delle contribuzioni e le autorità di cui Trattamento dei
+all'articolo 122a si trasmettono i dati che possono essere utili per dati
 l'adempimento dei loro compiti. Le autorità di cui all'articolo 123
 trasmettono alle autorità fiscali i dati che possono essere importanti per
 l'esecuzione della presente legge.
@@ -4296,13 +4554,11 @@ permesso di dimora e l'attività lucrativa;
 c) gli atti giuridici;
 d) le prestazioni di un ente pubblico.
 Art. 122c 4)
-L'Amministrazione cantonale delle imposte può accedere a dati fiscali
-mediante procedura di richiamo se intraprende azioni di incasso per conto
+L'Amministrazione cantonale delle imposte può accedere a dati fiscali Impiego di dati
+mediante procedura di richiamo se intraprende azioni di incasso per conto fiscali
 di terzi o se amministra attestati di carenza di beni per conto di terzi.
-Art. 123
-1 5)
-Le autorità della Confederazione e del Cantone nonché dei distretti,
-circoli 6) e comuni rilasciano, gratuitamente e incuranti dell'eventuale ob1) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+1) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 2) Rettifica in italiano
 3) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
 
@@ -4311,41 +4567,80 @@ circoli 6) e comuni rilasciano, gratuitamente e incuranti dell'eventuale ob1) In
 
 PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
 novembre 2009
-5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-6) Rettifica in italiano
+1.1.2013
 
-68
+73
 
-1.1.2012
+720.000
+
+Registrazione e
+conservazione in
+forma elettronica
+di dati
+
+3. Assistenza di
+altre autorità
+
+II. Posizione dei
+coniugi nei confronti dell'imposta sul reddito e
+sulla sostanza
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+Art. 122d 1)
+1
+L'Amministrazione cantonale delle imposte può rilevare e conservare in
+forma elettronica tutti i dati inoltrati dal contribuente, nonché i dati e le informazioni provenienti da altre fonti, se questi possono essere in ogni momento resi leggibili e se non possono essere modificati.
+2
+Il Governo emana le necessarie disposizioni esecutive in particolare in
+merito alla comunicazione, alla forza probatoria, alla durata della
+conservazione e alla cancellazione dei dati.
+Art. 123
+2)Le autorità della Confederazione e del Cantone nonché dei distretti,
+circoli 3) e comuni rilasciano, gratuitamente e incuranti dell'eventuale obbligo di segretezza, su richiesta tutte le informazioni necessarie alle autorità incaricate dell'esecuzione della presente legge. Da parte loro esse
+possono informare queste autorità se suppongono che una tassazione sia
+incompleta.
+2 4)
+Gli uffici del registro fondiario notificano all'Amministrazione delle
+imposte ogni trapasso di proprietà entro il termine di un mese. Inoltre se la
+fattispecie fiscale non è chiara, essi trasmettono all'Amministrazione delle
+imposte una copia dell'atto contrattuale.
+3 5)
+La sovrastanza comunale o l'ufficio da essa designato dell'ultimo luogo
+di domicilio di una persona, porta l'Amministrazione cantonale delle
+imposte immediatamente a conoscenza dei decessi ad essa comunicati.
+1
+
+Art. 123a 6)
+1
+Coniugi che vivono in costanza di matrimonio di diritto e di fatto
+esercitano assieme i diritti e i doveri procedurali che giusta la presente
+legge spettano al contribuente.
+2
+Essi sottoscrivono assieme la dichiarazione fiscale. Qualora la dichiarazione fiscale sia firmata da uno solo dei due coniugi, viene accordato
+all'altro coniuge un periodo di tempo 7). Una volta decorso inutilizzato il
+termine si presume la delega contrattuale tra coniugi.
+1) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+3) Rettifica in italiano
+4) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+5) Testo giusta art. 163 n. 10 della legge d'introduzione al Codice civile svizzero;
+decisione del Gran Consiglio del 20 ott. 2004; M del 29 giu. 2004, 1027; PGC
+2004/2005, 615; posto in vigore il 1° gen. 2005 con DG del 1° feb. 2005
+6) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+7) Art. 47 DELIG; CSC 720.015
+
+74
+
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
-bligo di segretezza, su richiesta tutte le informazioni necessarie alle autorità incaricate dell'esecuzione della presente legge. Da parte loro esse
-possono informare queste autorità se suppongono che una tassazione sia
-incompleta.
-2 1)
-Gli uffici del registro fondiario notificano all'Amministrazione delle
-imposte ogni trapasso di proprietà entro il termine di un mese. Inoltre se la
-fattispecie fiscale non è chiara, essi trasmettono all'Amministrazione delle
-imposte una copia dell'atto contrattuale.
-3 2)
-La sovrastanza comunale o l'ufficio da essa designato dell'ultimo luogo
-di domicilio di una persona, porta l'Amministrazione cantonale delle
-imposte immediatamente a conoscenza dei decessi ad essa comunicati.
-Art. 123a 3)
-1
-Coniugi che vivono in costanza di matrimonio di diritto e di fatto II. Posizione dei
-nei conesercitano assieme i diritti e i doveri procedurali che giusta la presente coniugi
-fronti dell'impolegge spettano al contribuente.
-sta sul reddito e
-2
-Essi sottoscrivono assieme la dichiarazione fiscale. Qualora la dichiara- sulla sostanza
-zione fiscale sia firmata da uno solo dei due coniugi, viene accordato
-all'altro coniuge un periodo di tempo 4). Una volta decorso inutilizzato il
-termine si presume la delega contrattuale tra coniugi.
-3
 I rimedi legali e altre istanze sono considerati inoltrati tempestivamente
 se un coniuge agisce entro il termine.
 4
@@ -4353,7 +4648,9 @@ Tutte le comunicazioni delle autorità fiscali a contribuenti coniugati che
 vivono in costanza di matrimonio di fatto e di diritto vengono indirizzate
 ad entrambi i coniugi. Consegne a coniugi separati di fatto o di diritto
 avvengono singolarmente per ogni coniuge, nella misura in cui la separazione sia stata comunicata alle autorità fiscali.
-Art. 123b 5)
+3
+
+Art. 123b 1)
 1
 Il contribuente può farsi rappresentare in via contrattuale dinanzi alle III. Delega conautorità incaricate dell'esecuzione della presente legge, per quanto la sua trattuale
 personale collaborazione non sia necessaria.
@@ -4361,108 +4658,79 @@ personale collaborazione non sia necessaria.
 Quale rappresentante è ammesso chiunque possieda l'esercizio dei diritti
 civili. L'autorità può invitare il rappresentante a comprovare in forma
 scritta la sua procura.
-
-1) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-2) Testo giusta art. 163 n. 10 della legge d'introduzione al Codice civile svizzero;
-
-decisione del Gran Consiglio del 20 ott. 2004; M del 29 giu. 2004, 1027; PGC
-2004/2005, 615; posto in vigore il 1° gen. 2005 con DG del 1° feb. 2005
-3) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Art. 47 DELIG; CSC 720.015
-5) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-1.1.2012
-
-69
-
-720.000
-
-IV. Delega
-necessaria
-
-V. Termini
-
-VI. Prescrizione
-1. Prescrizione
-della tassazione
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-Art. 123c 1)
+Art. 123c 2)
 1
-I contribuenti senza un indirizzo di recapito in Svizzera devono indicare,
-su richiesta dell'autorità di tassazione, una persona delegata residente in
+I contribuenti senza un indirizzo di recapito in Svizzera devono indicare, IV. Delega
+su richiesta dell'autorità di tassazione, una persona delegata residente in necessaria
 Svizzera.
 2
 Più eredi devono designare un rappresentante entro un termine la cui
 determinazione spetta all'Amministrazione cantonale delle imposte.
 Art. 124
+1
+V. Termini
 I termini stabiliti dalla legge non possono essere prorogati.
 2
 Un termine fissato da un'autorità deve essere prorogato, se esistono
 sufficienti motivi e se la richiesta è stata presentata entro la scadenza del
 termine.
-3 2)
+3 3)
 Per il calcolo, il rispetto e la restituzione dei termini fanno stato le
-norme della legge sulla giustizia amministrativa 3).
-1
-
+norme della legge sulla giustizia amministrativa 4).
 Art. 125
-4)Il diritto di tassare cade in prescrizione, per imposte periodiche dopo
-cinque anni dalla fine del periodo fiscale 5), per imposte non periodiche
+1 5)
+Il diritto di tassare cade in prescrizione, per imposte periodiche dopo VI. Prescrizione
+Prescrizione
+cinque anni dalla fine del periodo fiscale 6), per imposte non periodiche 1.
+della tassazione
+
+1) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+3) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+
+2006, FUC 3413; entrato in vigore il 1° gen. 2007
+4) CSC 370.100
+5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+6) Modifica linguistica in italiano
+
+1.1.2013
+
+75
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
 dopo cinque anni dalla fine dell'anno in cui si è verificata la fattispecie
 causante l'imposizione.
 2
 La prescrizione non ha inizio o non decorre:
-a) 6)per la durata di una procedura di reclamo, ricorso o revisione;
+a) 1)per la durata di una procedura di reclamo, ricorso o revisione;
 b) finché il credito fiscale è garantito o gode di una dilazione;
 c) finché il contribuente non ha domicilio fiscale in Svizzera oppure se
 non se ne conosce la dimora.
-3 7)
+3 2)
 La prescrizione inizia da capo con:
 a) ogni operazione d'ufficio intesa ad accertare o a far valere il credito
 fiscale e notificata al contribuente o al corresponsabile;
 b) ogni esplicito riconoscimento del credito fiscale da parte del contribuente o del corresponsabile;
 c) l'inoltro della dichiarazione d'imposta o di una domanda di condono;
-1
-
-1) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-2) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
-
-2006, FUC 3413; entrato in vigore il 1° gen. 2007
-3) CSC 370.100
-4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Modifica linguistica in italiano
-6) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
-
-2006, FUC 3413; entrato in vigore il 1° gen. 2007
-7) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2007
-
-70
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-720.000
-
-d)
-
-l'avvio di un'azione penale per sottrazione d'imposta consumata o a
+d) l'avvio di un'azione penale per sottrazione d'imposta consumata o a
 causa di un reato fiscale.
-4 1)
+4 3)
 Il diritto di eseguire una tassazione si prescrive in ogni caso 10 anni
 dopo la fine del periodo fiscale.
+
+2. Prescrizione
+dell'incasso
+
 Art. 126
 1
-Le imposte tassate cadono in prescrizione cinque anni dopo essere 2. Prescrizione
-dell'incasso
+Le imposte tassate cadono in prescrizione cinque anni dopo essere
 divenute esecutorie.
-2 2)
+2 4)
 Per l'impedimento e la sospensione della prescrizione fa stato l'articolo
 125 capoverso 2.
-3 3)
+3 5)
 La prescrizione inizia da capo con:
 a) ogni operazione d'ufficio intesa ad accertare o a far valere il credito
 fiscale e notificata al contribuente o al corresponsabile,
@@ -4470,15 +4738,34 @@ b) ogni riconoscimento esplicito del credito fiscale da parte del contribuente o
 c) l'inoltro di una domanda di condono,
 d) l'inizio di una procedura penale causa sottrazione d'imposta compiuta
 o abuso d'imposta alla fonte causa delitto fiscale.
-4 4)
+4 6)
 La prescrizione subentra in ogni caso 10 anni dopo la fine dell'anno
 civile in cui le imposte sono state fissate con effetto esecutivo.
 
+1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+
+2006, FUC 3413; entrato in vigore il 1° gen. 2007
+2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2007
+3) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+6) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+76
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
 2.
+
+720.000
 
 PROCEDURA DI TASSAZIONE
 
-Art. 126a 5)
+Art. 126a 1)
 1
 Il contribuente può prendere visione degli atti da lui inoltrati e firmati. I. Diritti procedudel contriEgli ha accesso agli altri atti dopo l'accertamento della fattispecie, per rali
 buente
@@ -4492,41 +4779,20 @@ mezzi di controprova.
 3
 Le prove esibite dal contribuente devono essere esaminate per quanto
 risultino adeguate per accertare i fatti rilevanti ai fini della tassazione.
-
-1) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-1.1.2012
-
-71
-
-720.000
-
-II. Obblighi
-procedurali
-1. Dichiarazione
-d'imposta
-
-2. Informazioni,
-mezzi di prova
-
-Legge sulle imposte per il Cantone dei Grigioni
-
 Art. 127
-1 1)
-I contribuenti sono invitati a presentare una dichiarazione d'imposta
-con un avviso pubblico o con l'invio del relativo modulo 2). Coloro che
-non ricevono il modulo devono chiederlo all'autorità fiscale comunale.
+1 2)
+I contribuenti sono invitati a presentare una dichiarazione d'imposta II. Obblighi
+con un avviso pubblico o con l'invio del relativo modulo 3). Coloro che procedurali
+1. Dichiarazione
+non ricevono il modulo devono chiederlo all'autorità fiscale comunale. d'imposta
 Deve essere inoltrata una dichiarazione d'imposta anche al termine
 dell'assoggettamento.
-2
+2 4)
 Il contribuente deve compilare la sua dichiarazione d'imposta in modo
 veritiero e completo, firmarla validamente e inviarla con i documenti
-richiesti entro il termine stabilito.
-3 3)
+richiesti entro il termine stabilito. La firma digitale è equiparata alla firma
+autografa. Il Governo può ammettere l'inoltro della dichiarazione d'imposta per via elettronica.
+3 5)
 Le persone fisiche con reddito da attività lucrativa indipendente e le
 persone giuridiche devono allegare alla dichiarazione d'imposta i conti
 annuali (bilanci, conto profitti e perdite e allegato) del periodo di computo
@@ -4536,46 +4802,52 @@ nonché dei prelievi e apporti privati.
 4
 I moduli compilati in modo difettoso vengono rispediti per essere
 completati, fissando un termine adeguato.
+
+1) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+3) Art. 48 DELIG; CSC 720.015
+4) Testo
+
+giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+5) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+1.1.2013
+
+77
+
+720.000
+
+2. Informazioni,
+mezzi di prova
+
+3. Obbligo di terzi di rilasciare
+attestazioni
+
+Legge sulle imposte per il Cantone dei Grigioni
+
 Art. 128
+1
 L'autorità di tassazione designa il genere e il modo di dare informazioni
 nonché i documenti da inoltrare per l'esame, fissando un termine
 adeguato.
 2
 Essa può ordinare in modo particolare l'esame dei libri contabili, effettuare sopralluoghi, far capo a perizie di esperti e chiedere di essere
 informata circa tutti i dati necessari a una tassazione esatta.
-3 4)
+3 1)
 Le spese per le operazioni giusta il capoverso 2 possono essere interamente o in parte addebitate al contribuente o a chiunque altra persona
 tenuta a fornire informazioni, la quale ha reso necessarie le spese a causa
 di una violazione colposa degli obblighi procedurali.
-4 5)
+4 2)
 Le persone fisiche con un reddito derivante da un'attività lucrativa
 indipendente e le persone giuridiche sono tenute a conservare per 10 anni
 libri contabili, distinte si sensi dell'articolo 127 capoverso 3 e altri documenti che hanno un rapporto con la loro attività. Il tipo e il modo della tenuta, della conservazione e dell'edizione si conformano alle disposizioni
-1
-
-1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-2) Art. 48 DELIG; CSC 720.015
-3) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005,
-
-157; posto in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-
-72
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-720.000
-
-del codice delle obbligazioni del 30 marzo 1911 1) (art. 957 e art. 963 cpv.
+del codice delle obbligazioni del 30 marzo 1911 3) (art. 957 e art. 963 cpv.
 2).
 Art. 129
-3. Obbligo di terSono tenuti a rilasciare attestazioni scritte al contribuente:
-zi di rilasciare
+1
+Sono tenuti a rilasciare attestazioni scritte al contribuente:
 a) i datori di lavoro sulle prestazioni ai loro dipendenti,
-attestazioni
 b) i creditori e i debitori sull'esistenza, l'ammontare, gli interessi e le garanzie di crediti,
 c) gli assicuratori sul valore di riscatto di assicurazioni e sulle
 prestazioni pagate o dovute che derivano dal rapporto assicurativo,
@@ -4587,10 +4859,23 @@ sulle reciproche pretese e prestazioni.
 2
 Se il contribuente nonostante invito non presenta tali attestazioni, l'autorità fiscale può pretenderle direttamente da terzi. Resta riservato il
 segreto professionale tutelato dalla legge.
-1
+
+1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005,
+
+157; posto in vigore il 1° gen. 2005 con DG del 6 dic. 2004
+3) RS 220
+
+78
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
 
 Art. 130
-2)Per ogni anno fiscale risp. per ogni periodo fiscale devono presentare 4. Obbligo di
+1)Per ogni anno fiscale risp. per ogni periodo fiscale devono presentare 4. Obbligo di
 notifica a terzi
 un'attestazione alle autorità di tassazione:
 a) le
@@ -4606,168 +4891,179 @@ c) le società di persone sulle quote di partecipazione dei loro soci al
 reddito e alla sostanza della società, sugli altri loro diritti verso la
 società stessa e su tutte le condizioni importanti per la tassazione dei
 soci,
-d) 3)le istituzioni della previdenza professionale e della previdenza individuale vincolata in merito alle prestazioni effettuate a favore di assicurati o beneficiari,
-e) 4)
+d) 2)le istituzioni della previdenza professionale e della previdenza individuale vincolata in merito alle prestazioni effettuate a favore di assicurati o beneficiari,
+e) 3)
+f) 4) gli investimenti collettivi di capitale con possesso fondiario diretto
+sui rapporti determinanti per la tassazione del possesso fondiario
+diretto e dei suoi redditi,
+g) 5)i datori di lavoro che accordano partecipazioni di collaboratore ai
+loro dipendenti, sui dati necessari per la loro tassazione; fanno stato
+le disposizioni esecutive secondo il diritto federale.
+Art. 130a 6)
+L'autorità di tassazione esamina la dichiarazione d'imposta, emana III. Tassazione in
+direttive, richiede mezzi di prova, effettua le necessarie indagini e generale
+1. Tassazione
+stabilisce le condizioni di fatto e di diritto determinanti ai fini di ordinaria
+un'imposizione completa e corretta.
+Art. 131
+1
+2. Tassazione
+La tassazione è effettuata secondo doveroso apprezzamento, se:
+secondo appreza) il contribuente nonostante diffida e comminatoria di una valutazione zamento
+secondo apprezzamento non ha ottemperato ai suoi obblighi
+procedurali,
 
-1) RS 220
-2) Testo giusta DGC del 17 ott. 2006; PGC 2006/2007, 410; posto in vigore
+1) Testo giusta DGC del 17 ott. 2006; PGC 2006/2007, 410; posto in vigore
 
 retroattivamente al 1° gen. 2007 con DG del 6 feb. 2007
-3) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) La lett. e verrà posta in vigore in un secondo momento
+2) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+3) La lett. e verrà posta in vigore in un secondo momento
+4) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
-1.1.2012
+2006/2007, 410; posta in vigore retroattivamente al 1° gen. 2007 con DG del 6
+feb. 2007
+5) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+6) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+1.1.2013
 
-73
+79
 
 720.000
 
 Legge sulle imposte per il Cantone dei Grigioni
+b)
 
-f)
-
-III. Tassazione in
-generale
-1. Tassazione
-ordinaria
-
-2. Tassazione
-secondo apprezzamento
-
-3. Notifica
-
-1) gli investimenti collettivi di capitale con possesso fondiario diretto
-sui rapporti determinanti per la tassazione del possesso fondiario
-diretto e dei suoi redditi.
-
-Art. 130a 2)
-L'autorità di tassazione esamina la dichiarazione d'imposta, emana
-direttive, richiede mezzi di prova, effettua le necessarie indagini e
-stabilisce le condizioni di fatto e di diritto determinanti ai fini di
-un'imposizione completa e corretta.
-Art. 131
-1
-La tassazione è effettuata secondo doveroso apprezzamento, se:
-a) il contribuente nonostante diffida e comminatoria di una valutazione
-secondo apprezzamento non ha ottemperato ai suoi obblighi
-procedurali,
-b) i fattori fiscali non si sono potuti accertare esattamente per mancanza
+i fattori fiscali non si sono potuti accertare esattamente per mancanza
 di documenti attendibili,
 c) il risultato comprovato si scosta fortemente dai dati empirici e il contribuente non è in grado di giustificare sufficientemente tale fatto.
-2 3)
+2 1)
 La tassazione viene effettuata tenendo conto di tutti i fatti noti al momento della valutazione e deve essere motivata. In modo particolare si
 può tener conto dei dati empirici, dell'evoluzione della sostanza e del
 dispendio del contribuente.
 3
-... 4)
+... 2)
+
+3. Notifica
+
+IV. Norme
+speciali
+1. Imposta alla
+fonte
+
 Art. 132
-La decisione di tassazione deve essere notificata al contribuente per
-iscritto e munita di un'istruzione sui rimedi legali.
-2 5)
+3)La decisione di tassazione deve essere notificata al contribuente per
+iscritto e munita di un'istruzione sui rimedi legali. Il Governo può
+ammettere la notifica elettronica.
+2 4)
 La notifica deve indicare e motivare brevemente ogni singola divergenza dalla dichiarazione d'imposta.
-3 6)
+3 5)
 Qualora i contribuenti senza recapito in Svizzera omettano, malgrado
 la richiesta dell'autorità di tassazione, di indicare una persona delegata
 residente in Svizzera, il recapito può essere sostituito, a spese del contribuente, con la pubblicazione sul Foglio ufficiale cantonale.
 1
 
-1) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore retroattivamente al 1° gen. 2007 con DG del 6
-feb. 2007
-2) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-6) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-74
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-720.000
-
 Art. 133
 1
-Qualora i creditori o i debitori della prestazione imponibile non IV. Norme
-acconsentano alla deduzione d'imposta, l'Amministrazione cantonale delle speciali
-1. Imposta alla
-imposte emana una decisione sulla sussistenza e l'estensione dell'assogget- fonte
-tamento 1).
+Qualora i creditori o i debitori della prestazione imponibile non
+acconsentano alla deduzione d'imposta, l'Amministrazione cantonale delle
+imposte emana una decisione sulla sussistenza e l'estensione dell'assoggettamento 6).
 2
 Finché tale decisione non ha acquistato effetto esecutivo, il debitore di
 una prestazione imponibile resta soggetto alla deduzione fiscale.
 3
 Il Governo emana le necessarie disposizioni di attuazione. Esso può
 stipulare con altri Cantoni accordi di reciprocità sulla riscossione dell'imposta alla fonte nei rapporti intercantonali.
+
+1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+3) Testo
+
+giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+6) La versione italiana adotta una nuova terminologia conforme a quella federale
+(«Steuerpflicht» = assoggettamento)
+
+80
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
 Art. 134
-3)Gli eredi o i loro rappresentanti devono inoltrare all'Amministrazione 2. Imposta sulle
+1 2)
+Gli eredi o i loro rappresentanti devono inoltrare all'Amministrazione 2. Imposta sulle
 e sulle
 delle imposte, entro 90 giorni dal decesso del testatore, tutti i documenti successioni
-donazioni 2)
+donazioni 1)
 necessari all'accertamento dell'obbligo fiscale, come certificato ereditario,
 contratti di matrimonio, testamenti, ecc.
-2 4)
+2 3)
 In caso di mancato invito da parte dell'Amministrazione delle imposte
 ogni beneficiario di un'assegnazione per atto fra vivi deve notificare, entro
 90 giorni dal versamento dell'assegnazione, il relativo oggetto e il valore,
 nonché il rapporto di parentela con la persona assegnante.
-3 5)
+3 4)
 Gli eredi, rispettivamente i beneficiari dell'assegnazione soggetti ad
 imposta devono inoltrare una dichiarazione d'imposta all'Amministrazione
 delle imposte in base alle direttive di quest'ultima, al più tardi però entro
 sei mesi dalla morte del testatore, rispettivamente dall'assegnazione.
-1
-
 Art.
 
-135 6)
+135 5)
 
-1) La versione italiana adotta una nuova terminologia conforme a quella federale
+Art. 135a 6)
+In mancanza di una sollecitazione, l'alienante deve presentare 4. Imposta sugli
+da sostanza
+all'Amministrazione delle imposte una dichiarazione d'imposta entro sei utili
+immobiliare
+mesi dall'alienazione giustificante l'imposta.
+Art. 136
+1
+Una volta avviata la procedura di tassazione, il contribuente può preten- V. Decisione presull'asdere dall'autorità di tassazione una decisione preliminare sulla sussistenza liminare
+soggettamento 7)
+8) soggettivo.
+di un assoggettamento
+soggettivo
+2
+La decisione di accertamento in merito è parificata alle decisioni di
+tassazione e vale solo per il relativo periodo fiscale.
 
-(«Steuerpflicht» = assoggettamento)
+1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
 2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
 3) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-5) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+4) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-6) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+5) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-1.1.2012
+6) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+7) La versione italiana adotta una nuova terminologia conforme a quella federale
 
-75
+(«Steuerpflicht» =assoggettamento)
+8) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Steuerpflicht» =assoggettamento)
+1.1.2013
+
+81
 
 720.000
 
-4. Imposta sugli
-utili da sostanza
-immobiliare
-
-V. Decisione preliminare sull'assoggettamento 2)
-soggettivo
-
 Legge sulle imposte per il Cantone dei Grigioni
-Art. 135a 1)
-In mancanza di una sollecitazione, l'alienante deve presentare
-all'Amministrazione delle imposte una dichiarazione d'imposta entro sei
-mesi dall'alienazione giustificante l'imposta.
-Art. 136
-1
-Una volta avviata la procedura di tassazione, il contribuente può pretendere dall'autorità di tassazione una decisione preliminare sulla sussistenza
-di un assoggettamento 3) soggettivo.
-2
-La decisione di accertamento in merito è parificata alle decisioni di
-tassazione e vale solo per il relativo periodo fiscale.
 
 3.
 I. Reclamo
@@ -4776,7 +5072,7 @@ I. Reclamo
 RIMEDI LEGALI E RETTIFICA
 
 Art. 137
-1 4)
+1 1)
 Contro le decisioni definitive di tassazione il contribuente può
 presentare reclamo scritto all'autorità di tassazione entro 30 giorni dalla
 notifica della decisione di tassazione.
@@ -4784,105 +5080,78 @@ notifica della decisione di tassazione.
 Il reclamo presentato da un coerede contro una decisione di tassazione
 concernente l'imposta sulle successioni vale anche per le altre persone
 colpite dalla decisione.
-3 5)
+3 2)
 Se il reclamo non contiene una proposta, non è motivato o non vengono menzionati gli eventuali mezzi di prova, l'autorità di tassazione può
 invitare il contribuente a completare il suo reclamo entro un termine di 10
 giorni.
-4 6)
+4 3)
 Il contribuente può impugnare una tassazione secondo doveroso apprezzamento ai sensi dell'articolo 131 soltanto a causa di una palese
 inesattezza. Il reclamo va motivato e deve citare gli eventuali mezzi di
 prova. Qualora il reclamo non soddisfi questi requisiti, non si entra nel
 merito dello stesso.
 
-1) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-2) La versione italiana adotta una nuova terminologia conforme a quella federale
+Art. 137a
+2. Ricorso omisso Se il reclamo è rivolto contro una decisione di tassazione motivata in
+medio 4)
+modo esauriente, con l'approvazione del reclamante e dell'autorità di
+tassazione esso può essere trasmesso come ricorso al Tribunale
+amministrativo.
 
-(«Steuerpflicht» =assoggettamento)
-3) La versione italiana adotta una nuova terminologia conforme a quella federale
+3. Procedura e
+decisione
 
-(«Steuerpflicht» =assoggettamento)
-4) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-6) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+Art. 138
+1
+Nella procedura di reclamo le autorità di tassazione e i contribuenti
+hanno gli stessi diritti e doveri come nella procedura di tassazione. Il
+contribuente può inoltre pretendere un colloquio con l'autorità di
+tassazione.
+2
+L'autorità di tassazione procede d'ufficio a tutti gli accertamenti del caso
+ed effettua quindi una nuova tassazione. Dopo aver ascoltato il contribuente essa può modificare la tassazione anche a svantaggio dello stesso 5).
+In ogni caso la decisione deve essere motivata, comunicata per iscritto e
+munita di un'istruzione sui rimedi legali.
+
+1) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+3) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+4) Rettifica in italiano
+5) Rettifica in italiano
 
-76
+82
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
-Art. 137a
-omisso
-Se il reclamo è rivolto contro una decisione di tassazione motivata in 2. Ricorso
-1)
-modo esauriente, con l'approvazione del reclamante e dell'autorità di medio
-tassazione esso può essere trasmesso come ricorso al Tribunale
-amministrativo.
-Art. 138
-1
-Nella procedura di reclamo le autorità di tassazione e i contribuenti 3. Procedura e
-hanno gli stessi diritti e doveri come nella procedura di tassazione. Il decisione
-contribuente può inoltre pretendere un colloquio con l'autorità di
-tassazione.
-2
-L'autorità di tassazione procede d'ufficio a tutti gli accertamenti del caso
-ed effettua quindi una nuova tassazione. Dopo aver ascoltato il contribuente essa può modificare la tassazione anche a svantaggio dello stesso 2).
-In ogni caso la decisione deve essere motivata, comunicata per iscritto e
-munita di un'istruzione sui rimedi legali.
-3
 La procedura di reclamo è gratuita. Si possono tuttavia addebitare del
 tutto o in parte al reclamante le spese di speciali indagini da lui causate
 con grave trasgressione degli obblighi procedurali.
-4 3)
-Non si dà seguito al ritiro del reclamo 4), se giusta le circostanze si
+4 1)
+Non si dà seguito al ritiro del reclamo 2), se giusta le circostanze si
 deve presupporre che la tassazione era errata.
+3
+
 Art. 139
-5)Contro le decisioni di reclamo e le decisioni relative a condoni fiscali II. Ricorso
+3)Contro le decisioni di reclamo e le decisioni relative a condoni fiscali II. Ricorso
 il contribuente può presentare ricorso scritto al Tribunale amministrativo 1. Presupposti
 entro 30 giorni dalla notifica della decisione.
 2
 Il ricorso va presentato in due esemplari, deve contenere il petito, la fattispecie, una proposta quantificata nonché una breve motivazione e va firmato. Le prove vanno indicate con precisione e, se possibile, allegate.
 3
-… 6)
+… 4)
 4
-Il Tribunale amministrativo non può né assumere né accettare prove che
-sono state intenzionalmente celate all'autorità di tassazione.
+... 5)
 1
-
-1) Rettifica in italiano
-2) Rettifica in italiano
-3) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Modifica linguistica in italiano
-5) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
-
-2006, FUC 3413; entrato in vigore il 1° gen. 2007
-6) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
-
-AGS 2006, FUC 3413; entrata in vigore il 1° gen. 2007
-1.1.2012
-
-77
-
-720.000
-
-2. Procedura e
-decisione
-
-III. Revisione
-1. Presupposti
-
-2. Procedura
-
-Legge sulle imposte per il Cantone dei Grigioni
 
 Art. 140
 1
-Entro il termine fissato per la presa di posizione la controparte può
-dichiarare ricorso di adesione e presentare per conto proprio proposte per
+Entro il termine fissato per la presa di posizione la controparte può 2. Procedura e
+dichiarare ricorso di adesione e presentare per conto proprio proposte per decisione
 la modifica della tassazione impugnata.
 2
 Nella procedura di ricorso il Tribunale amministrativo ha le medesime
@@ -4890,13 +5159,36 @@ competenze dell'autorità di tassazione nella procedura di tassazione. Un
 dibattimento orale ha luogo solo eccezionalmente.
 3
 Il Tribunale, dopo aver sentito il contribuente, può modificare la tassazione anche a svantaggio dello stesso.
-Art. 141 1)
+Art. 141 6)
 1
-Le decisioni di tassazione nonché di reclamo e di ricorso cresciute in
-giudicato possono essere rivedute a favore del contribuente, a sua
+Le decisioni di tassazione nonché di reclamo e di ricorso cresciute in III. Revisione
+giudicato possono essere rivedute a favore del contribuente, a sua 1. Presupposti
 domanda o d'ufficio, se:
 a) in un secondo tempo si scoprono fatti rilevanti o prove decisive,
-b) l'autorità che ha deciso, ha trascurato fatti rilevanti o prove decisive
+
+1) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Modifica linguistica in italiano
+3) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+
+2006, FUC 3413; entrato in vigore il 1° gen. 2007
+4) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
+
+AGS 2006, FUC 3413; entrata in vigore il 1° gen. 2007
+5) Abrogazione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+6) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+1.1.2013
+
+83
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
+b)
+
+l'autorità che ha deciso, ha trascurato fatti rilevanti o prove decisive
 che conosceva o doveva conoscere oppure violato in altro modo
 criteri di procedura,
 c) un crimine o un delitto ha influito sulla decisione o sulla sentenza.
@@ -4904,124 +5196,135 @@ c) un crimine o un delitto ha influito sulla decisione o sulla sentenza.
 È esclusa la revisione se il richiedente, ove avesse usato la diligenza che
 da lui può essere ragionevolmente pretesa, avrebbe potuto far valere già
 nella procedura ordinaria quello che adduce come motivo di revisione.
+
+2. Procedura
+
 Art. 142
-2)L'istanza di revisione si deve presentare entro 90 giorni da che si è
+1)L'istanza di revisione si deve presentare entro 90 giorni da che si è
 scoperto il motivo di revisione, al più tardi tuttavia entro dieci anni dalla
 notifica della decisione.
 2
 L'Amministrazione cantonale delle imposte è competente per giudicare
 le istanze di revisione di decisioni di tassazione e di reclamo, mentre la
 revisione di decisioni di ricorso spetta al Tribunale amministrativo.
-3 3)
+3 2)
 Le norme procedurali adottate per la precedente decisione sono applicabili per analogia. Le decisioni di revisione dell'Amministrazione delle
 imposte possono essere impugnate mediante ricorso entro 30 giorni.
 1
 
-1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-3) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-
-78
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
 Art.
 
-720.000
-
-143 1)
+IV. Rettifica 4)
 
 Art. 144
-3)Gli errori di calcolo e di scrittura contenuti in decisioni passate in IV. Rettifica 2)
+1 5)
+Gli errori di calcolo e di scrittura contenuti in decisioni passate in
 giudicato sono da rettificare a richiesta o d'ufficio dall'autorità a cui sono
 sfuggiti, entro cinque anni dalla loro notifica.
 2
 La rettifica o il rifiuto di rettifica si può impugnare con i medesimi rimedi legali di cui ci si è valsi contro la decisione.
-1
 
 4.
+I. Presupposti
+
+143 3)
 
 RICUPERO D'IMPOSTA
 
 Art. 145
-1 4)
-Se da fatti o da prove ignoti all'autorità di tassazione risulta che una I. Presupposti
+1 6)
+Se da fatti o da prove ignoti all'autorità di tassazione risulta che una
 tassazione è stata omessa ingiustamente o che una tassazione passata in
 giudicato è incompleta o che una tassazione omessa o incompleta è dovuta
+1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+3) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
+
+AGS 2006, FUC 3413; entrata in vigore il 1° gen. 2007
+4) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+
+2006, FUC 3413; entrato in vigore il 1° gen. 2007
+5) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+6) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+84
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
 a un crimine o a un delitto contro l'autorità di tassazione, l'imposta non
 incassata verrà riscossa insieme con l'interesse a titolo di ricupero
 d'imposta.
-2 5)
-Quale nuovo dato di fatto vale anche l'inosservanza del termine di divieto 6) ai sensi degli articoli 20 e 83.
-3 7)
+2 1)
+Quale nuovo dato di fatto vale anche l'inosservanza del termine di divieto 2) ai sensi degli articoli 20 e 83.
+3 3)
 Il ricupero d'imposta non può essere operato, nemmeno nel caso di valutazione insufficiente, se il contribuente ha presentato una dichiarazione
 completa e precisa del reddito, della sostanza, dell'utile netto o del
 capitale proprio e se l'autorità di tassazione ha accettato la valutazione.
 Art. 146
-8)Il diritto di avviare la procedura per il ricupero d'imposta si prescrive II. Perenzione
+4)Il diritto di avviare la procedura per il ricupero d'imposta si prescrive II. Perenzione
 entro dieci anni dalla fine del periodo fiscale per il quale la tassazione è
 stata indebitamente omessa o per il quale la tassazione cresciuta in
 giudicato era incompleta.
-1
-
-1) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
-
-AGS 2006, FUC 3413; entrata in vigore il 1° gen. 2007
-2) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
-
-2006, FUC 3413; entrato in vigore il 1° gen. 2007
-3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-6) Rettifica in italiano
-7) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-8) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-1.1.2012
-
-79
-
-720.000
-
-Legge sulle imposte per il Cantone dei Grigioni
-L'apertura di una procedura penale a causa di sottrazione d'imposta 1)
+2
+L'apertura di una procedura penale a causa di sottrazione d'imposta 5)
 vale allo stesso tempo quale introduzione della procedura di ricupero
 d'imposta.
 3
 Il diritto di stabilire un ricupero d'imposta si estingue dopo 15 anni dalla
 fine del periodo fiscale a cui esso si riferisce.
-2
+1
 
-III. Procedura
+Art. 147
+1 6)
+La procedura di ricupero d'imposta viene svolta dall'Amministrazione III. Procedura
+cantonale delle imposte.
+2 7)
+L'avvio della procedura di ricupero d'imposta è comunicato per iscritto
+al contribuente, indicandone i motivi. Il contribuente ha il diritto di farsi
+interrogare e di prendere visione degli atti.
+3 8)
+Se nessun procedimento penale per sottrazione d'imposta è avviato o
+pendente o escluso a priori al momento dell'avvio della procedura di ricupero d'imposta, il contribuente è informato che un tale procedimento nei
+suoi confronti potrà essere avviato in un secondo momento.
+
+1) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+2) Rettifica in italiano
+3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+5) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Steuerhinterziehung» = sottrazione d'imposta)
+6) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+7) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+8) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
+
+PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
+novembre 2009
+1.1.2013
+
+85
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
+4 1)
+Una procedura non ancora introdotta o terminata all'atto del decesso
+del contribuente viene introdotta o continuata nei confronti degli eredi.
+5 2)
+Sono applicabili per analogia le prescrizioni sui principi procedurali
+generali, sulla procedura di tassazione e su quella di ricorso nonché le
+disposizioni sulla riscossione dell'imposta.
 
 IV. Procedura
 semplificata di
 ricupero d'imposta
 per gli eredi
 
-Art. 147
-2)La procedura di ricupero d'imposta viene svolta dall'Amministrazione
-cantonale delle imposte.
-2 3)
-L'avvio della procedura di ricupero d'imposta è comunicato per iscritto
-al contribuente, indicandone i motivi. Il contribuente ha il diritto di farsi
-interrogare e di prendere visione degli atti.
-3 4)
-Se nessun procedimento penale per sottrazione d'imposta è avviato o
-pendente o escluso a priori al momento dell'avvio della procedura di ricupero d'imposta, il contribuente è informato che un tale procedimento nei
-suoi confronti potrà essere avviato in un secondo momento.
-4 5)
-Una procedura non ancora introdotta o terminata all'atto del decesso
-del contribuente viene introdotta o continuata nei confronti degli eredi.
-5 6)
-Sono applicabili per analogia le prescrizioni sui principi procedurali
-generali, sulla procedura di tassazione e su quella di ricorso nonché le
-disposizioni sulla riscossione dell'imposta.
-1
-
-Art. 147a 7)
+Art. 147a 3)
 Ogni erede ha diritto, indipendentemente dagli altri eredi, al ricupero
 semplificato d'imposta sugli elementi della sostanza e del reddito sottratti
 dal defunto, a condizione che:
@@ -5029,33 +5332,7 @@ a) la sottrazione d'imposta non sia nota ad alcuna autorità fiscale;
 b) egli aiuti senza riserve l'amministrazione a determinare gli elementi
 della sostanza e del reddito sottratti; e
 c) si adoperi seriamente per pagare l'imposta dovuta.
-
-1
-
-1) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Steuerhinterziehung» = sottrazione d'imposta)
-2) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
-
-PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
-novembre 2009
-5) Nuovo numero di capoverso a seguito dell'introduzione del capoverso 3
-6) Introduzione giusta decreto popolare del 13 giugno 1999; vedi nota all'art. 1 lett.
-b: nuovo numero di capoverso a seguito dell'introduzione del capoverso 3
-7) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
-PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
-novembre 2009
-
-80
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-720.000
-
+2
 Il ricupero d'imposta è calcolato sui tre periodi fiscali che precedono
 l'anno del decesso secondo le prescrizioni della tassazione ordinaria e
 l'imposta è riscossa unitamente agli interessi di mora.
@@ -5065,25 +5342,46 @@ successione in via fallimentare o d'ufficio.
 4
 Anche l'esecutore testamentario o l'amministratore della successione può
 domandare il ricupero semplificato d'imposta.
-2
+1
 
 5.
+I. Obbligo d'inventario e misure
+cautelative
 
 INVENTARIO
 
 Art. 148
 1
-Dopo il decesso di un contribuente si allestisce un inventario, a meno I. Obbligo d'inventario e misure
+Dopo il decesso di un contribuente si allestisce un inventario, a meno
 che non si possa presumere che esiste solo poca sostanza.
-cautelative
-2 1)
-L'inventario deve comprendere la sostanza del testatore, quella del
+4)L'inventario
+
+deve comprendere la sostanza del testatore, quella del
 coniuge vivente in costanza di matrimonio e quella dei figli minorenni
 soggetti alla sua autorità parentale, secondo l'ammontare esistente il
 giorno del decesso.
 3
 L'autorità d'inventario può ordinare un divieto di disporre limitato a 90
 giorni, come pure l'apposizione dei sigilli.
+2
+
+1) Nuovo numero di capoverso a seguito dell'introduzione del capoverso 3
+2) Introduzione giusta decreto popolare del 13 giugno 1999; vedi nota all'art. 1 lett.
+
+b: nuovo numero di capoverso a seguito dell'introduzione del capoverso 3
+3) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
+
+PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
+novembre 2009
+4) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+86
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
 
 Art. 149
 1
@@ -5103,95 +5401,121 @@ Chi custodisce o amministra beni patrimoniali del testatore nonché
 eventuali suoi debitori è particolarmente obbligato a informare per iscritto
 gli eredi, che informeranno a loro volta l'autorità d'inventario.
 Art. 150
-1
+1 1)
 L'Amministrazione cantonale delle imposte provvede all'inventario e III. Autorità
 all'apposizione dei sigilli. All'Amministrazione delle imposte va inviata
-
-1) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-1.1.2012
-
-81
-
-720.000
-
-Legge sulle imposte per il Cantone dei Grigioni
-una copia degli inventari ordinati dall'ufficio di circolo 1) o dall'autorità
-tutoria.
-2
+una copia degli inventari ordinati dal Tribunale distrettuale o dall'autorità
+di protezione dei minori e degli adulti.
+2 2)
 All'allestimento dell'inventario dovranno assistere almeno un erede
-avente l'esercizio dei diritti civili e il rappresentante legale di eredi minorenni o interdetti.
+avente l'esercizio dei diritti civili e il rappresentante legale di eredi minorenni o sotto curatela generale.
 3
 L'allestimento dell'inventario può essere affidato al competente notaio di
 circolo contro versamento dell'usuale indennità.
 
 6.
+
+RISCOSSIONE E GARANZIA DELLE IMPOSTE
+
+Art. 151 3)
+1
 I. Scadenza
+Le imposte hanno le seguenti scadenze:
+4)
+a)
+le imposte sul reddito e sulla sostanza con la notifica del conteggio
+fiscale provvisorio o della decisione di tassazione; la fatturazione
+provvisoria avviene di principio a gennaio dell'anno successivo
+all'anno fiscale in questione,
+
+1) Testo giusta art. 163 cpv. 1 della legge d'introduzione al Codice civile svizzero,
+
+CSC 210.100; entrato in vigore il 1° gennaio 2013
+2) Testo giusta art. 163 cpv. 1 della legge d'introduzione al Codice civile svizzero,
+
+CSC 210.100; entrato in vigore il 1° gennaio 2013
+giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+4) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+3) Testo
+
+1.1.2013
+
+87
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
+l'imposta sull'utile e sul capitale con la notifica del conteggio
+provvisorio o della decisione di tassazione; la notifica deve essere
+effettuata al più tardi entro tre mesi dalla fine dell'esercizio
+commerciale,
+c) le altre imposte e le multe con la notifica del conteggio fiscale
+provvisorio o della decisione di tassazione o di multa; un conteggio
+provvisorio può avvenire a partire dal momento in cui si è realizzata
+la fattispecie fiscale.
+2
+Per l'inizio della decorrenza del termine d'iscrizione di due anni delle
+ipoteche legali conformemente alla legge d'introduzione al Codice civile
+svizzero ci si basa sulla notifica della decisione di tassazione.
+3
+Le imposte e le multe scadono tuttavia immediatamente:
+a) 1)se si estingue l'assoggettamento in Svizzera o è dichiarato il fallimento;
+b) in caso di annuncio per la cancellazione di una persona giuridica dal
+registro di commercio;
+c) per contribuenti stranieri in caso di rinuncia all'esercizio commerciale, alla partecipazione a un esercizio commerciale, allo stabilimento d'impresa, alla proprietà fondiaria o ai crediti garantiti da
+fondi.
+b)
 
 II. Riscossione
 1. Provvisoria e
 definitiva
 
-RISCOSSIONE E GARANZIA DELLE IMPOSTE
-
-Art. 151
-1
-Le imposte hanno le seguenti scadenze:
-a) 2)le imposte sul reddito e sulla sostanza per fine dicembre dell'anno
-fiscale; le imposte sul reddito e sulla sostanza fatturate dopo questa
-data di scadenza generale scadono con la notifica della decisione
-definitiva o provvisoria di tassazione,
-b) 3)l'imposta sull'utile e sul capitale con la notifica della decisione di
-tassazione; la notifica deve essere effettuata al più tardi entro due
-mesi dalla fine dell'esercizio commerciale,
-c) le altre imposte e le multe con la notifica della decisione di tassazione
-o di multa.
-2
-Le imposte e le multe scadono tuttavia immediatamente:
-a) 4)se si estingue l'assoggettamento in Svizzera o è dichiarato il fallimento;
-b) in caso di annuncio per la cancellazione di una persona giuridica dal
-registro di commercio;
-c) per contribuenti stranieri in caso di rinuncia all'esercizio commerciale, alla partecipazione a un esercizio commerciale, allo stabilimento d'impresa, alla proprietà fondiaria o ai crediti garantiti da
-fondi.
 Art. 152
-Se un'imposta al momento della scadenza non è ancora stata tassata
-definitivamente, verrà riscossa provvisoriamente in base alla
-
+2)La fatturazione provvisoria avviene in base alla dichiarazione d'imposta, all'ultima tassazione esecutoria oppure in base al probabile importo
+dovuto. Il conteggio provvisorio non è impugnabile.
+2 3)
+Se l'importo da versare risulta superiore a quello pagato, la differenza
+viene pretesa successivamente, se risulta inferiore, viene restituito con un
+interesse rimunerativo.
+3 4)
+Il Dipartimento delle finanze fissa il tasso d'interesse per ogni anno civile. La decisione è definitiva.
 1
 
-1) Conformemente all'art. 75 LICC (CSC 210.100) e all'art. 4 cpv. 1 lett. a LACPC
+1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
-(CSC 320.100), dal 1.1.2011 per l'inventario assicurativo è competente il
-tribunale distrettuale e non più il circolo.
-2) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+3) Testo giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posto in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+4) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+2006, FUC 3413; entrato in vigore il 1° gen. 2007
+2) Testo
 
-82
+88
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
-dichiarazione d'imposta, all'ultima tassazione esecutoria oppure in base al
-probabile importo dovuto. La tassazione provvisoria non è impugnabile.
-2
-Se l'importo da versare risulta superiore a quello pagato, la differenza
-viene pretesa successivamente, se risulta inferiore, viene restituito con gli
-interessi.
-3 1)
-Il Dipartimento delle finanze fissa il tasso d'interesse per ogni anno civile. La decisione è definitiva.
-4 2)
+4 1)
 Crediti del Cantone o averi dei contribuenti fino all'importo minimo di
-fatturazione 3) vengono addebitati, risp. accreditati senza interesse
+fatturazione 2) vengono addebitati, risp. accreditati senza interesse
 sull'imposta sul reddito e sulla sostanza, nonché sull'imposta sugli utili e
 sul capitale dell'anno seguente.
+5 3)
+Il Governo può ammettere la fatturazione elettronica.
+
 Art. 153
-4)Si devono pagare:
+1 4)
 2. Pagamento
+Si devono pagare:
 a) le imposte sul reddito e sulla sostanza in due rate, la cui scadenza
 viene fissata dal Governo, 5) rispettivamente entro 90 giorni dalla
 fatturazione;
@@ -5203,59 +5527,62 @@ Per pagamenti tardivi è dovuto un interesse di mora. Il Dipartimento
 delle finanze fissa l'interesse di mora per ogni anno civile; la decisione è
 definitiva. Le decisioni concernenti la determinazione degli interessi di
 mora sono equiparate a decisioni di tassazione ai sensi dell'articolo 137.
-1
+4 8)
+Per i pagamenti dell'imposta sugli utili da sostanza immobiliare avvenuti prima della scadenza del termine di pagamento, fino al momento
+della fatturazione viene accreditato un interesse rimunerativo sui pagamenti anticipati. Esso corrisponde all'interesse rimunerativo conformemente all'articolo 152.
 
-Art. 154
-1 8)
-In circostanze particolari l'Amministrazione delle imposte può 3. Facilitazioni di
-prolungare il termine di pagamento o autorizzare pagamenti rateali per pagamento
-1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
-
-2006, FUC 3413; entrato in vigore il 1° gen. 2007
-2) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+1) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
 2005/2006, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) Art. 35 cpv. 2 direttive del Dipartimento delle finanze sulla gestione finanziaria
+2) Art. 35 cpv. 2 direttive del Dipartimento delle finanze sulla gestione finanziaria
 
 cantonale del 28 dicembre 2004
-4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+3) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
 
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
 5) Art. 49 DELIG; CSC 720.015
 6) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
 7) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
-
 2006, FUC 3413; entrato in vigore il 1° gen. 2007
-8) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+8) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+1.1.2013
 
-2006, FUC 3413; entrato in vigore il 1° gen. 2007
-1.1.2012
-
-83
+89
 
 720.000
 
-Legge sulle imposte per il Cantone dei Grigioni
-imposte, interessi o multe dovuti. Essa può rinunciare a un interesse di
-mora. L'Amministrazione delle imposte decide in via definitiva.
-2
-Al riguardo possono essere pretese adeguate garanzie.
-3 1)
-Una volta avviata l'esecuzione non è più possibile entrare nel merito di
-una domanda di facilitazione di pagamento.
-4 2)
-Le facilitazioni di pagamento concesse vengono annullate se vengono
-meno i loro presupposti o se le condizioni alle quali sono vincolate non
-sono soddisfatte.
+3. Facilitazioni di
+pagamento
 
 4. Diffida
 
 5. Esecuzione
-forzata 5)
+forzata 6)
 
-Art. 154a 3)
+Legge sulle imposte per il Cantone dei Grigioni
+
+Art. 154
+1 1)
+In circostanze particolari l'Amministrazione delle imposte può
+prolungare il termine di pagamento o autorizzare pagamenti rateali per
+imposte, interessi o multe dovuti. Essa può rinunciare a un interesse di
+mora. L'Amministrazione delle imposte decide in via definitiva.
+2
+Al riguardo possono essere pretese adeguate garanzie.
+3 2)
+Una volta avviata l'esecuzione non è più possibile entrare nel merito di
+una domanda di facilitazione di pagamento.
+4 3)
+Le facilitazioni di pagamento concesse vengono annullate se vengono
+meno i loro presupposti o se le condizioni alle quali sono vincolate non
+sono soddisfatte.
+Art. 154a 4)
 1
 Se il credito non viene pagato alla scadenza del termine di pagamento,
 l'Amministrazione delle imposte invia una diffida con un termine di dieci
@@ -5263,11 +5590,11 @@ giorni.
 2
 Se il pagamento non perviene entro il termine, l'Amministrazione delle
 imposte invia una seconda diffida. Per la seconda diffida viene riscossa
-una tassa, il cui ammontare deve essere fissato dal Governo. 4)
+una tassa, il cui ammontare deve essere fissato dal Governo. 5)
 Art. 155
-1 6)
+1 7)
 Se su diffida l'ammontare dovuto non viene pagato, si deve avviare
-l'esecuzione. L'Amministrazione delle imposte riscuote una tassa d'esecuzione, il cui ammontare deve essere fissato dal Governo. 7)
+l'esecuzione. L'Amministrazione delle imposte riscuote una tassa d'esecuzione, il cui ammontare deve essere fissato dal Governo. 8)
 2
 Qualora il debitore non sia domiciliato in Svizzera o sia stato disposto un
 sequestro, l'esecuzione può essere iniziata senza precedente diffida.
@@ -5275,104 +5602,92 @@ sequestro, l'esecuzione può essere iniziata senza precedente diffida.
 Le tassazioni e le altre decisioni passate in giudicato sono parificate a
 sentenze giudiziarie esecutorie ai sensi dell'articolo 80 della legge federale
 sull'esecuzione e sul fallimento.
-4 8)
-Le imposte, le spese o le multe, la cui riscossione appare improbabile
-fin da principio, devono essere stralciate dal punto di vista
-amministrativo. Gli stralci amministrativi vengono decisi:
-1) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
+1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
-AGS 2006, FUC 3413; entrata in vigore il 1° gen. 2007
+2006, FUC 3413; entrato in vigore il 1° gen. 2007
 2) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
+AGS 2006, FUC 3413; entrata in vigore il 1° gen. 2007
+3) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
+
 AGS 2006, FUC 3414; entrata in vigore il 1° gen. 2007
-3) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+4) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) Art. 50 cpv. 1 DELIG; CSC 720.015
-5) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+5) Art. 50 cpv. 1 DELIG; CSC 720.015
 6) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-7) Art. 50 cpv. 2 DELIG; CSC 720.015
-8) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+7) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+8) Art. 50 cpv. 2 DELIG; CSC 720.015
 
-84
+90
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
+4 1)
+Le imposte, le spese o le multe, la cui riscossione appare improbabile
+fin da principio, devono essere stralciate dal punto di vista
+amministrativo. Gli stralci amministrativi vengono decisi:
 a) dall'Amministrazione cantonale delle imposte fino ad un importo di
 10 000 franchi;
 b) dal Dipartimento delle finanze per importi superiori.
+
 Art. 156
-Le imposte, le spese o le multe possono venir condonate del tutto o in 1) III. Condono
+1
+Le imposte, le spese o le multe possono venir condonate del tutto o in 2) III. Condono
 parte a contribuenti venuti a trovarsi nel disagio o ai quali il pagamento 1. In generale
 riuscirebbe oltremodo gravoso per altre ragioni.
-2 2)
+2 3)
 La domanda di condono, motivata e corredata dei mezzi di prova
 necessari, va presentata per iscritto all'Amministrazione cantonale delle
 imposte. Non si può entrare nel merito di una domanda di condono che è
 stata presentata soltanto dopo l'avvio dell'esecuzione.
-3 3)
+3 4)
 Decidono la domanda di condono relativa all'imposta cantonale
 a) l'Amministrazione cantonale delle imposte fino all'importo di 5 000
 franchi per anno fiscale;
 b) il Dipartimento delle finanze per importi superiori fino a
 50 000 franchi per anno fiscale;
 c) il Governo per importi superiori.
-4 4)
+4 5)
 Per domande di condono concernenti l'imposta federale diretta decide
 l'autorità competente per il condono dell'imposta cantonale. Se si tratta di
 decidere solo in merito al condono dell'imposta federale diretta, si applica
 per analogia il capoverso 3.
-1
 
-Art. 156a 5)
-1
-In casi particolari in cui una riscossione delle imposte pare impossibile e 2. Casi particolari
-potrebbe essere concesso un condono fiscale, l'autorità di tassazione può
-emanare una tassazione zero.
-2
-Il Governo disciplina i dettagli. 6)
+1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
-1) Testo della marginale giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211;
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+2) Testo della marginale giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211;
 
 PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-2) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+3) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3414; entrato in vigore il 1° gen. 2007
-3) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+4) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
 
 2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
 2009
-4) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
+5) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
 PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
 novembre 2009
-5) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
-2004/2005, 157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-6) Art. 51 DELIG; CSC 720.015
-1.1.2012
+1.1.2013
 
-85
+91
 
 720.000
 
-Legge sulle imposte per il Cantone dei Grigioni
+2. Casi particolari
 
 IV. Restituzione
 di imposte pagate
-
-Art. 157
-Il contribuente può pretendere la restituzione con interessi di un'imposta o
-di una multa non dovuta o dovuta solo in parte e che egli ha pagato per
-errore. Le imposte e le multe passate in giudicato si considerano dovute.
 
 V. Garanzia
 1. Decisione di
@@ -5380,19 +5695,27 @@ garanzia
 
 2. Sequestro
 
-3. Cancellazione
-dal registro di
-commercio
-
+Legge sulle imposte per il Cantone dei Grigioni
+Art. 156a 1)
+1
+In casi particolari in cui una riscossione delle imposte pare impossibile e
+potrebbe essere concesso un condono fiscale, l'autorità di tassazione può
+emanare una tassazione zero.
+2
+Il Governo disciplina i dettagli. 2)
+Art. 157
+Il contribuente può pretendere la restituzione con interessi di un'imposta o
+di una multa non dovuta o dovuta solo in parte e che egli ha pagato per
+errore. Le imposte e le multe passate in giudicato si considerano dovute.
 Art. 158
-1 1)
+1 3)
 Se il contribuente non ha domicilio in Svizzera oppure il pagamento
 dell'imposta o della multa da lui dovuta sembra compromesso, l'Amministrazione cantonale delle imposte può pretendere in ogni momento una garanzia anche prima che l'accertamento dell'importo sia passato in giudicato.
 2
 La decisione deve precisare l'importo da garantire ed è immediatamente
 esecutiva. Essa è parificata a una sentenza giudiziaria nel senso
 dell'articolo 80 della legge federale sull'esecuzione e sul fallimento.
-2bis 2)
+2bis 4)
 La garanzia deve essere prestata in denaro, tramite il deposito di titoli
 sicuri e quotati, con pegno immobiliare o tramite fideiussioni.
 3
@@ -5400,38 +5723,44 @@ La decisione di garanzia deve essere notificata al contribuente per
 iscritto e può essere impugnata con ricorso al Tribunale amministrativo.
 4
 Il ricorso non sospende l'esecuzione della decisione di garanzia.
-Art. 158a 3)
+Art. 158a 5)
 1
 La decisione di richiesta di garanzie è parificata al decreto di sequestro
-giusta l'articolo 274 della legge federale sull'esecuzione e sul fallimento 4).
+giusta l'articolo 274 della legge federale sull'esecuzione e sul fallimento 6).
 Il sequestro è eseguito dal competente ufficio d'esecuzione.
 2
 Non è ammessa l'opposizione al decreto di sequestro previsto nell'articolo 278 della legge federale sull'esecuzione e sul fallimento.
-Art. 159
-1
-Le persone giuridiche e le succursali di imprese estere possono essere
-cancellate dal registro di commercio soltanto con consenso
-dell'Amministrazione cantonale delle imposte.
-2
-Il consenso viene dato quando sono state pagate o garantite tutte le imposte ed eventuali multe.
 
-1) Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005,
-
-157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-2) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
+1) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
 
 2004/2005, 157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-3) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-4) RS 281.1
+2) Art. 51 DELIG; CSC 720.015
+3) Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005,
 
-86
+157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
+4) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
 
-1.1.2012
+2004/2005, 157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
+5) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+6) RS 281.1
+
+92
+
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
+Art. 159
+1
+Le persone giuridiche e le succursali di imprese estere possono essere 3. Cancellazione
+registro di
+cancellate dal registro di commercio soltanto con consenso dal
+commercio
+dell'Amministrazione cantonale delle imposte.
+2
+Il consenso viene dato quando sono state pagate o garantite tutte le imposte ed eventuali multe.
 1)Art.
 
 160
@@ -5462,52 +5791,49 @@ di imposte
 l'incasso tempestivo e completo delle imposte di un gran numero di
 contribuenti.
 
-7.
-
-AUTORITÀ
-
-Art. 164
-1
-I. Governo
-Il Governo esercita la vigilanza sull'esecuzione della presente legge.
-2
-Esso regola l'organizzazione dell'Amministrazione cantonale delle imposte.
-
 1) Testo giusta art. 163 n. 3 LICC, CSC 210.100
 2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) Aufhebung der Art. 161 und 162 gemäss Volksbeschluss vom 10. März 1996;
+3) Abrogazione degli art. 161 e 162 giusta decreto popolare del 10 marzo 1996;
 
-siehe FN zu Art. 1
-4) Aufhebung der Art. 161 und 162 gemäss Volksbeschluss vom 10. März 1996;
+vedi nota all'art. 1
+4) Abrogazione degli art. 161 e 162 giusta decreto popolare del 10 marzo 1996;
 
-siehe FN zu Art. 1
-1.1.2012
+vedi nota all'art. 1
+1.1.2013
 
-87
+93
 
 720.000
 
 II. Amministrazione cantonale
 delle imposte
-1. In generale 1)
+1. In generale 2)
 
 2. Indennizzi
 
 Legge sulle imposte per il Cantone dei Grigioni
 
+7.
+
+AUTORITÀ
+
+Art.
+
+164 1)
+
 Art. 165
-1 2)
+1 3)
 L'esecuzione della presente legge spetta all'Amministrazione cantonale
 delle imposte, se le disposizioni qui di seguito elencate non prevedono
 altrimenti.
-2 3)
+2 4)
 Essa è responsabile anche per i compiti assegnati in base alle disposizioni della legge sulle imposte comunali e di culto per quanto le prescrizioni di seguito non dispongano altrimenti.
-3 4)
+3 5)
 Dietro indennizzo, essa può procedere ad azioni di incasso per conto di
 terzi.
-Art. 165 a 5)
+Art. 165 a 6)
 1
 Il Cantone riceve un indennizzo per la riscossione e il conteggio di imposte comunali e di culto. Esso consiste in:
 a)
@@ -5527,24 +5853,26 @@ finanziario intercomunale per l'imposta supplementare;
 e) un indennizzo percentuale per l'imposta di culto;
 2
 L'ammontare degli indennizzi viene stabilito dal Governo.
+1) Abrogazione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
 
-1) Testo giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
-
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+2) Testo giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
 2010/2011, 297; posto in vigore retroattivamente al 1° gennaio 2011 con DG
 del 1° marzo 2011
-2) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-3) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+3) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
+5) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
 PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
 novembre 2009
-5) Introduzione giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
+6) Introduzione giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
 2010/2011, 297; posta in vigore retroattivamente al 1° gennaio 2011 con DG del
 1° marzo 2011
 
-88
+94
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
@@ -5613,9 +5941,9 @@ vigore il 1° gennaio 2011
 11) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
 410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-1.1.2012
+1.1.2013
 
-89
+95
 
 720.000
 
@@ -5675,9 +6003,9 @@ effettive e in considerazione delle spese del comune. Il Governo può ver1) Test
 10) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 11) Art. 59 DELIG; CSC 720.015
 
-90
+96
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
@@ -5727,9 +6055,9 @@ franchi, in casi gravi o di recidiva fino a 10 000 franchi.
 2010/2011, 297; posta in vigore retroattivamente al 1° gennaio 2011 con DG del
 1° marzo 2011
 3) Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-1.1.2012
+1.1.2013
 
-91
+97
 
 720.000
 
@@ -5792,9 +6120,9 @@ punibilità del contribuente.
 PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
 novembre 2009
 
-92
+98
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
@@ -5847,9 +6175,9 @@ b
 6) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
 PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
 novembre 2009
-1.1.2012
+1.1.2013
 
-93
+99
 
 720.000
 
@@ -5907,9 +6235,9 @@ novembre 2009
 6) Legge federale del 3 ottobre 2003 sulla fusione, la scissione, la trasformazione e
 il trasferimento di patrimonio (Legge sulla fusione, LFus; RS 221.301)
 
-94
+100
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
@@ -5972,9 +6300,9 @@ feb. 2007
 6) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
 2008/2009, 1188; posto in vigore il 1° gennaio 2010 con DG del 10 novembre
 2009
-1.1.2012
+1.1.2013
 
-95
+101
 
 720.000
 
@@ -6028,9 +6356,9 @@ b; nuovo numero di capoverso a seguito dell'introduzione del capoverso 3
 6) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 7) Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-96
+102
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
@@ -6088,9 +6416,9 @@ detentiva fino a tre anni o con la pena pecuniaria.
 6) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 7) Testo giusta art. 230, cpv. 2, n. 1 LGP, CSC 350.000
 
-1.1.2012
+1.1.2013
 
-97
+103
 
 720.000
 
@@ -6145,9 +6473,9 @@ vigore il 1° gennaio 2011
 6) RS 312.0
 7) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-98
+104
 
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
@@ -6189,7 +6517,7 @@ persone giuridiche sulla base del tasso cantonale.
 3
 ... 4)
 4 5)
-La legge sui diritti d'acqua del Cantone dei Grigioni del 12 marzo 4. Legge sui
+La legge sui diritti d'acqua del Cantone dei Grigioni del 12 marzo 3. Legge sui
 diritti d'acqua
 1995 6) viene modificata come segue:
 Articolo 33 capoverso 4: il Cantone riscuote, per impianti con una potenza
@@ -6202,13 +6530,17 @@ installata di oltre 300 kW, un'imposta sugli impianti idraulici che ammonta alla
 5) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 6) CSC 810.100
 
-1.1.2012
+1.1.2013
 
-99
+105
 
 720.000
 
-5. Legge d'introduzione al CC
+4. Legge d'introduzione al CC
+
+5. Legge sulle
+imposte comunali
+e di culto
 
 Legge sulle imposte per il Cantone dei Grigioni
 diritto federale. In casi particolari il Cantone può rinunciare allo sfruttamento del massimo.
@@ -6218,82 +6550,80 @@ viene modificata come segue:
 Articolo 130 capoverso 2: i pegni che prevalgono su tutti gli altri, tra di
 loro occupano lo stesso rango. Le altre ipoteche legali ottengono il rango
 secondo la loro costituzione.
+6 3)
+La legge sulle imposte comunali e di culto del 31 agosto 2006 è
+modificata come segue:
+Art. 4 cpv. 5
+5
+La tassazione e la riscossione dell'imposta comunale secondo il
+dispendio rientrano nella competenza del Cantone.
+Art. 9 lett. b
+Sono esenti dall'imposta sul trapasso di proprietà:
+b) trapassi di proprietà tra genitori e discendenti rispettivamente tra
+suoceri e generi e nuore. Figliastri e figli affiliati sono equiparati
+ai figli naturali;
+Art. 21 cpv. 4
+È autorizzato alla riscossione delle imposte il comune di domicilio o
+di soggiorno permanente del testatore rispettivamente del donatore.
+Per i fondi la sovranità fiscale spetta al comune del luogo in cui si
+trova l'oggetto. Per premi e doni d'onore del Cantone, la sovranità fiscale spetta al comune di domicilio del beneficiario. Se è domiciliato
+fuori Cantone, è autorizzata a riscuotere le imposte la Città di Coira.
+4
+
 Art.
 
-III. Riserve di
-crisi 4)
-
-IV. Disposizioni
-transitorie
-1. Regole
-generali
-
-185 3)
-
-Art. 186
-1 5)
-Il Cantone promuove la costituzione di riserve di crisi applicando per
-analogia le relative disposizioni federali vigenti. 6)
-2 7)
-I versamenti sono considerati spese giustificate dall'uso commerciale.
-3 8)
-Le riserve di crisi sono equiparate alle riserve palesi costituite con il
-reddito o gli utili tassati.
-4 9)
-Il Governo disciplina i dettagli. 10) Esso può ridurre a dieci il numero
-dei dipendenti.
-Art. 187
-Salvo le disposizioni che seguono, per la delimitazione temporale della
-validità della presente legge riguardo alle imposte periodiche fa stato
-l'anno fiscale, riguardo alle altre imposte fa stato il momento in cui è
-avvenuto il fatto causante l'imposizione.
-2
-I ricuperi d'imposta si fanno secondo le disposizioni di quella legge che è
-determinante per la tassazione ordinaria.
-1
+185 4)
 
 1) Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 2) CSC 210.100
-3) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+3) Introduzione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
 
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+4) Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
 
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-5) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+106
 
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-6) Legge federale del 20 dic. 1985 sulla costituzione di riserve di crisi beneficianti
-
-di sgravi fiscali (LCRC), RS 823.33
-7) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-8) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-9) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-10) Art. 66 e segg. DELIG; CSC 720.015
-
-100
-
-1.1.2012
+1.1.2013
 
 Legge sulle imposte per il Cantone dei Grigioni
 
 720.000
 
+Art. 186
+1 2)
+di
+Il Cantone promuove la costituzione di riserve di crisi applicando per III. Riserve
+crisi 1)
+analogia le relative disposizioni federali vigenti. 3)
+2 4)
+I versamenti sono considerati spese giustificate dall'uso commerciale.
+3 5)
+Le riserve di crisi sono equiparate alle riserve palesi costituite con il
+reddito o gli utili tassati.
+4 6)
+Il Governo disciplina i dettagli. 7) Esso può ridurre a dieci il numero
+dei dipendenti.
+Art. 187
+Salvo le disposizioni che seguono, per la delimitazione temporale della IV. Disposizioni
+validità della presente legge riguardo alle imposte periodiche fa stato transitorie
+1. Regole
+l'anno fiscale, riguardo alle altre imposte fa stato il momento in cui è generali
+avvenuto il fatto causante l'imposizione.
+2
+I ricuperi d'imposta si fanno secondo le disposizioni di quella legge che è
+determinante per la tassazione ordinaria.
+3
 Dopo l'entrata in vigore della presente legge valgono unicamente le
 nuove disposizioni sulla prescrizione.
 4
 Per i reati fiscali commessi prima dell'entrata in vigore della presente
 legge valgono le pene secondo il diritto precedente, salvo che la presente
 legge preveda pene minori.
-3
+1
 
-Art. 187a 1)
+Art. 187a 8)
 1
 L'imposta sull'utile in capitale, che una società immobiliare (ente di 2. Liquidazione
 società
@@ -6301,7 +6631,35 @@ diritto privato) fondata prima del 1995 consegue all'atto di trasferire il di
 immobiliari
 proprio immobile al titolare dei diritti di partecipazione, viene ridotta del
 50 per cento, se la società viene sciolta.
-2
+
+1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+3) Legge federale del 20 dic. 1985 sulla costituzione di riserve di crisi beneficianti
+
+di sgravi fiscali (LCRC), RS 823.33
+4) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+5) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+6) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+7) Art. 66 e segg. DELIG; CSC 720.015
+8) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+
+1.1.2013
+
+107
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
 L'imposta sul risultato di liquidazione derivante dagli utili immobiliari,
 che affluisce al titolare dei diritti di partecipazione, viene ridotta in ugual
 misura. Se al titolare dei diritti di partecipazione viene concessa una deduzione di partecipazione, la riduzione fiscale non può essere concessa.
@@ -6312,10 +6670,13 @@ di immobili.
 Il titolare dei diritti di partecipazione non può effettuare alcun ammortamento immediato.
 5
 La liquidazione e la cancellazione della società immobiliare devono essere attuate al più tardi entro la fine del 1999.
-Art. 187b 2)
+2
+
+Art. 187b 1)
 1
-Società di domicilio e società holding alle quali giusta il vecchio diritto è 3. Riserve a
-di dilaziostata accordata una dilazione fiscale ai sensi dell'articolo 20 capoverso 3 seguito
+3. Riserve a
+Società di domicilio e società holding alle quali giusta il vecchio diritto è
+seguito di dilazio- stata accordata una dilazione fiscale ai sensi dell'articolo 20 capoverso 3
 ne fiscale
 lettera d) rispettivamente articolo 83 capoverso 3 lettera d), versano
 un'imposta sull'utile sulle riserve occulte realizzate che sono apportate alla
@@ -6323,104 +6684,104 @@ persona giuridica tramite dilazione fiscale. La fine dell'assoggettamento
 nel Cantone è equiparata a una realizzazione.
 2
 L'articolo 88a è applicato per analogia.
-3 3)
+3 2)
 Ai trasferimenti di patrimonio all'interno del gruppo o ad una filiale
-che sono stati trattati in base alle regole della legge sulla fusione 4 prima
+che sono stati trattati in base alle regole della legge sulla fusione 3 prima
 dell'entrata in vigore della presente revisione parziale, si applica per
 analogia l'articolo 83 capoversi 2 e 4.
-
-1) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-2) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-3) Introduzione giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC
-
-2005/2006, 543; posta in vigore retroattivamente al 1° gen. 2006 con DG del 13
-feb. 2006
-4) Legge federale del 3 ott. 2003 sulla fusione, la scissione, la trasformazione e il
-trasferimento di patrimonio (Legge sulla fusione, LFus), RS 221.301
-
-1.1.2012
-
-101
-
-720.000
-
-Intermediari di
-immobili
+Art.
 
 4. Disposizioni
 speciali per le
 persone fisiche
 a. In generale
 
-b. Passaggio al
-metodo della
-preponderanza
+187c 4)
 
-c. Imposta
-annuale
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-Art. 187c 1)
-L'obbligo fiscale ai sensi dell'articolo 7 e dell'articolo 75 capoverso 1
-include anche persone che mediano fondi situati nel Cantone.
 Art. 188
-1
 Sono basi di computo per la tassazione del reddito del periodo fiscale
 1987/88 le condizioni esistenti negli anni civili 1985 e 1986.
 2
 L'articolo 73 della presente legge è da applicare anche se il suo effetto
 giunge fino agli anni 1985 e 1986.
-Art. 188a 2)
 1
-Se immobili appartenenti per intero o in parte alla sostanza commerciale 3) vengono assegnati alla sostanza privata tramite il passaggio al metodo della preponderanza, gli utili sono imponibili come reddito unicamente nella misura in cui in precedenza sono stati ammessi ammortamenti. Per l'imposta sugli utili da sostanza immobiliare 4) vengono applicati di conseguenza per analogia l'articolo 48 capoverso 3 e l'articolo 53
+
+1) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Introduzione giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC
+
+2005/2006, 543; posta in vigore retroattivamente al 1° gen. 2006 con DG del 13
+feb. 2006
+3) Legge federale del 3 ott. 2003 sulla fusione, la scissione, la trasformazione e il
+trasferimento di patrimonio (Legge sulla fusione, LFus), RS 221.301
+4) Abrogazione giusta DGC del 31 agosto 2012; M del 22 maggio 2012, 83; PGC
+
+2012/2013, 49; posta in vigore il 1° gennaio 2013 con DG del 18 dicembre
+2012
+
+108
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
+Art. 188a 1)
+1
+Se immobili appartenenti per intero o in parte alla sostanza commer- b. Passaggio al
+della
+ciale 2) vengono assegnati alla sostanza privata tramite il passaggio al me- metodo
+preponderanza
+todo della preponderanza, gli utili sono imponibili come reddito unicamente nella misura in cui in precedenza sono stati ammessi ammortamenti. Per l'imposta sugli utili da sostanza immobiliare 3) vengono applicati di conseguenza per analogia l'articolo 48 capoverso 3 e l'articolo 53
 capoverso 3.
 2
 Se gli immobili appartenenti per intero o in arte alla sostanza privata
-vengono assegnati alla sostanza commerciale 5) tramite il passaggio al metodo della preponderanza, vale come ricavo ai sensi dell'articolo 47 il valore con il quale l'oggetto patrimoniale è stato registrato nella contabilità
+vengono assegnati alla sostanza commerciale 4) tramite il passaggio al metodo della preponderanza, vale come ricavo ai sensi dell'articolo 47 il valore con il quale l'oggetto patrimoniale è stato registrato nella contabilità
 dell'impresa.
-Art. 188b 6)
-L'articolo 73 non viene applicato agli utili in capitale straordinari
-realizzati negli anni 1995 e 1996 dall'alienazione o realizzazione di
+Art. 188b 5)
+1
+L'articolo 73 non viene applicato agli utili in capitale straordinari c. Imposta
+realizzati negli anni 1995 e 1996 dall'alienazione o realizzazione di annuale
 sostanza privata mobile. La medesima cosa vale per il ricavo da diritti di
 opzione che appartengono alla sostanza privata e per liquidazioni di
 riparazione morale.
 2
 Le liquidazioni in capitale provenienti dalla previdenza vengono tassate
 con un'imposta annuale secondo il vecchio diritto, se scadono prima del 1o
+gennaio 1996 6). Se le liquidazioni in capitale scadono il 1o gennaio 1996
+o più tardi, la tassazione viene effettuata secondo le disposizioni della presente revisione parziale.
+Art. 188c 7)
 1
+Le rendite e le liquidazioni in capitale provenienti dalla previdenza d. Prestazioni
+professionale decorrenti o esigibili entro la fine del 2001 8) e fondate su un LPP
+rapporto previdenziale già esistente il 1o gennaio 1987 sono imponibili
+come segue:
 
-1) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
+1) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+2) La versione italiana adotta una nuova terminologia conforme a quella federale
 
-2004/2005, 157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-2) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+(«Geschäftsvermögen» = sostanza commerciale)
 3) La versione italiana adotta una nuova terminologia conforme a quella federale
 
-(«Geschäftsvermögen» = sostanza commerciale)
+(«Grundstückgewinnsteuer» = imposta sugli utili da sostanza immobiliare)
 4) La versione italiana adotta una nuova terminologia conforme a quella federale
 
-(«Grundstückgewinnsteuer» = imposta sugli utili da sostanza immobiliare)
-5) La versione italiana adotta una nuova terminologia conforme a quella federale
-
 («Geschäftsvermögen» = sostanza commerciale)
-6) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+5) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+6) Rettifica in italiano
+7) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+8) Rettifica in italiano
 
-102
+1.1.2013
 
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
+109
 
 720.000
 
-gennaio 1996 1). Se le liquidazioni in capitale scadono il 1o gennaio 1996
-o più tardi, la tassazione viene effettuata secondo le disposizioni della presente revisione parziale.
-Art. 188c 2)
-Le rendite e le liquidazioni in capitale provenienti dalla previdenza d. Prestazioni
-professionale decorrenti o esigibili entro la fine del 2001 3) e fondate su un LPP
-rapporto previdenziale già esistente il 1o gennaio 1987 sono imponibili
-come segue:
-a) per i tre quinti, se le prestazioni (come conferimenti, contributi,
+Legge sulle imposte per il Cantone dei Grigioni
+a)
+
+per i tre quinti, se le prestazioni (come conferimenti, contributi,
 premi) su cui poggia la pretesa del contribuente sono state fornite
 esclusivamente dal contribuente,
 b) per i quattro quinti, se le prestazioni su cui poggia la pretesa del contribuente sono state fornite solo in parte dal contribuente, ma almeno
@@ -6429,12 +6790,13 @@ c) interamente, negli altri casi.
 2
 Alle prestazioni del contribuente ai sensi del capoverso 1 lettere a) e b)
 sono equiparate le prestazioni dei congiunti; lo stesso vale per le prestazioni di terzi, se il contribuente ha acquisito la pretesa assicurativa per devoluzione ereditaria, legato o donazione.
-1
 
-Art. 188d 4)
-Le imposte sul reddito e sulla sostanza per il periodo fiscale 2001 sono e. Cambiamento
-delle basi temporiscosse giusta il nuovo diritto.
-rali
+e. Cambiamento
+delle basi temporali
+
+Art. 188d 1)
+Le imposte sul reddito e sulla sostanza per il periodo fiscale 2001 sono
+riscosse giusta il nuovo diritto.
 2
 I proventi straordinari, percepiti negli anni 1999 e 2000 o durante un
 esercizio commerciale chiuso in questi anni, sono tassati con un'imposta
@@ -6450,32 +6812,36 @@ di obbligazioni preponderantemente a interesse unico e con dividendi
 della sostanza, le vincite alla lotteria, gli utili in capitale e di rivalutazione,
 lo scioglimento di accantonamenti e di riserve occulte, l'omissione degli
 ammortamenti e degli accantonamenti usuali nel rispettivo esercizio nonché altri utili straordinari derivanti da un'attività lucrativa indipendente.
-1
-
-1) Rettifica in italiano
-2) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-3) Rettifica in italiano
-4) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-1.1.2012
-
-103
-
-720.000
-
-Legge sulle imposte per il Cantone dei Grigioni
+4
 Le spese straordinarie maturate negli anni fiscali 1999 e 2000 durante
 l'assoggettamento nel Cantone devono essere dedotte in via supplementare
 dai redditi imponibili posti alla base del periodo fiscale 2001 e 2002, per
 quanto sussista l'assoggettamento nel Cantone.
-4bis 1)
+4bis 2)
 Se una persona fisica trasferisce il proprio domicilio fiscale all'interno della Svizzera nel corso dell'anno 2001, le spese straordinarie degli
 anni 1999/2000 vengono dedotte dal reddito imponibile del periodo
 fiscale 1999/2000; le tassazioni già cresciute in giudicato vengono
 rivedute.
 5
 Sono considerate spese straordinarie unicamente:
-a) spese di manutenzione per immobili, per quanto esse superino la deduzione forfettaria e il contribuente possa far valere i costi effettivi,
+1
+
+1) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
+
+2004/2005, 157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
+
+110
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
+a)
+
+spese di manutenzione per immobili, per quanto esse superino la deduzione forfettaria e il contribuente possa far valere i costi effettivi,
 b) contributi dell'assicurato a istituzioni della previdenza professionale
 per l'acquisto di anni di contribuzione, per quanto la deduzione sia
 ancora ammessa giusta il nuovo diritto,
@@ -6490,96 +6856,59 @@ Per gli anni di computo 1999 e 2000 l'autorità di tassazione accerta per le
 casse di compensazione il capitale proprio di quanti esercitano attività
 lucrativa indipendente nonché la sostanza di quanti non esercitano attività
 lucrativa indipendente.
-4
-
-f. Modifica
-dell'assoggettamento
-
-Art. 188e 2)
-In caso di modifica dell'assoggettamento in forza dell'appartenenza
-personale all'interno della Svizzera, l'assoggettamento all'imposta sul
+Art. 188e 1)
+In caso di modifica dell'assoggettamento in forza dell'appartenenza f. Modifica
+personale all'interno della Svizzera, l'assoggettamento all'imposta sul dell'assoggettamento
 reddito e sulla sostanza per il periodo fiscale in corso è suddiviso tra il
 Cantone dei Grigioni e l'altro cantone, nel caso l'altro cantone adotti le
 basi temporali giusta la tassazione biennale praenumerando o non conosca
 alcuna disposizione corrispondente all'articolo 70.
 Art.
 
+188f 2)
 g. Imposta sulle
-successioni: anticipo ereditario
 
-188f 3)
-
-Anticipi ereditari tra coniugi effettuati prima del 1o gennaio 2001 sono
-imposti per il 31 dicembre 2000. Per la valutazione dell'anticipo sull'eredità è determinante la situazione al momento del versamento.
-1
-
-1) Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC
-
-2004/2005, 157; posta in vigore il 1° gen. 2005 con DG del 6 dic. 2004
-2) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-3) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-104
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-720.000
-
-1)Gli anticipi ereditari non ancora tassati a favore dei discendenti diretti
+Anticipi ereditari tra coniugi effettuati prima del 1o gennaio 2001 sono successioni: antiimposti per il 31 dicembre 2000. Per la valutazione dell'anticipo sull'ere- cipo ereditario
+dità è determinante la situazione al momento del versamento.
+2 3)
+Gli anticipi ereditari non ancora tassati a favore dei discendenti diretti
 e delle persone ad essi equiparate vengono tassati al momento dell'entrata
 in vigore della presente revisione parziale. La tassazione viene eseguita in
 base alle aliquote fiscali vigenti prima dell'entrata in vigore della revisione
 parziale, al valore al momento del versamento dell'anticipo ereditario.
-3 2)
+3 1)
 Per evitare difficoltà l'Amministrazione delle imposte concede ampi
 termini di pagamento. Essa può rinunciare alla riscossione di un interesse
 di mora.
-4 3)
+1
+
+1) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+2) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+3) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+1) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+1.1.2013
+
+111
+
+720.000
+
+Legge sulle imposte per il Cantone dei Grigioni
+4 1)
 Altri anticipi ereditari sul calcolo di una futura eredità, versati prima
 del 1o gennaio 2001 e non ancora tassati, vengono tassati al momento
 della devoluzione dell'eredità unitamente alla rimanente successione. La
 tassazione viene eseguita in base alle aliquote fiscali vigenti prima dell'entrata in vigore della revisione parziale, al valore al momento del versamento dell'anticipo ereditario.
-2
 
-Art. 188g 4)
-1
-Le multe ai sensi dell'articolo 178 non sono più esecutive e le autorità h. Responsabilità
+h. Responsabilità
 degli eredi
-fiscali non possono più riscuoterle in via di compensazione.
-2
-Su richiesta della persona interessata, le iscrizioni relative a queste multe
-sono cancellate dal registro delle esecuzioni.
-Art. 188h 5)
-Ricupero
-Alle successioni aperte prima dell'entrata in vigore della modifica confor- i.d'imposta
-in caso
-memente alla legge federale del 20 marzo 2008 relativa alla semplifica- di successione
-zione del ricupero d'imposta in caso di successione e all'introduzione
-dell'autodenuncia esente da pena sono applicabili le disposizioni sul ricupero d'imposta del diritto previgente.
 
-1) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-2) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-3) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
-
-2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
-
-410; posto in vigore retroattivamente al 1° gen. 2007 con DG del 6 feb. 2007
-5) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
-
-PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
-novembre 2009
-1.1.2012
-
-105
-
-720.000
+i. Ricupero
+d'imposta in caso
+di successione
 
 j. Azioni gratuite,
 aumenti gratuiti
@@ -6588,119 +6917,131 @@ nominale
 k. Revisione degli
 anticipi ereditari
 
-5. Disposizioni
-speciali per le
-persone giuridiche
-a. Imposta speciale su utili straordinari
+Art. 188g 2)
+Le multe ai sensi dell'articolo 178 non sono più esecutive e le autorità
+fiscali non possono più riscuoterle in via di compensazione.
+2
+Su richiesta della persona interessata, le iscrizioni relative a queste multe
+sono cancellate dal registro delle esecuzioni.
+1
 
-Legge sulle imposte per il Cantone dei Grigioni
-
-Art. 188i 1)
+Art. 188h 3)
+Alle successioni aperte prima dell'entrata in vigore della modifica conformemente alla legge federale del 20 marzo 2008 relativa alla semplificazione del ricupero d'imposta in caso di successione e all'introduzione
+dell'autodenuncia esente da pena sono applicabili le disposizioni sul ricupero d'imposta del diritto previgente.
+Art. 188i 4)
 Il rimborso di azioni gratuite e aumenti gratuiti del valore nominale acquistati prima del 1° gennaio 2011 è soggetto alla tassazione sul reddito.
-Art. 188j 2)
+Art. 188j 1)
 1
 Gli anticipi ereditari conformemente al capoverso 2 la cui tassazione secondo il diritto previgente è cresciuta in giudicato vengono sottoposti a
 revisione e le imposte di successione riscosse vengono rimborsate con gli
 interessi.
-2
+
+1) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+
+2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
+2) Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007,
+
+410; posto in vigore retroattivamente al 1° gen. 2007 con DG del 6 feb. 2007
+3) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
+
+PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2010 con DG del 10
+novembre 2009
+4) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
+PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
+novembre 2010
+1) Introduzione giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
+2010/2011, 297; posta in vigore retroattivamente al 1° gennaio 2011 con DG del
+1° marzo 2011
+
+112
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
 Anticipi ereditari secondo il diritto previgente sono assegnazioni senza
 compenso a discendenti effettuate prima del 1° gennaio 2001 da una persona che era ancora in vita al 1° gennaio 2008.
 3
 La presente disposizione si applica per analogia anche alle imposte
 comunali.
-Art. 189
-Le persone giuridiche versano un'imposta speciale sugli utili straordinari
-degli esercizi commerciali chiusi negli anni civili 1985 e 1986, al massimo tuttavia entro i limiti del risultato d'esercizio; questa imposta si calcola in base agli articoli 55 e 56 della previgente legge sulle imposte 3).
 2
-Per l'imposizione secondo il capoverso 1 si addizionano gli utili imponibili dei due anni; la perdita d'esercizio di un anno può essere
+
+Art. 189
+Le persone giuridiche versano un'imposta speciale sugli utili straordinari 5. Disposizioni
+per le
+degli esercizi commerciali chiusi negli anni civili 1985 e 1986, al mas- speciali
+persone giurisimo tuttavia entro i limiti del risultato d'esercizio; questa imposta si cal- diche
+a. Imposta specola in base agli articoli 55 e 56 della previgente legge sulle imposte 1).
+ciale su utili stra2
+Per l'imposizione secondo il capoverso 1 si addizionano gli utili impo- ordinari
+nibili dei due anni; la perdita d'esercizio di un anno può essere
 compensata con l'utile imponibile dell'altro anno.
 3
 Sono considerati utili straordinari specialmente gli utili di capitale, gli
-aumenti del valore contabile di beni patrimoniali, lo scioglimento di accantonamenti e di riserve occulte 4) e l'omissione degli ammortamenti
+aumenti del valore contabile di beni patrimoniali, lo scioglimento di accantonamenti e di riserve occulte 2) e l'omissione degli ammortamenti
 usuali nel rispettivo esercizio.
 4
 L'imposta annuale viene fissata in base a una speciale dichiarazione
 d'imposta. Sono applicabili per analogia le disposizioni procedurali e penali della presente legge.
 1
 
-1) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
-
-PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
-novembre 2010
-2) Introduzione giusta DGC del 19 ottobre 2010; M del 29 giugno 2010, 355; PGC
-2010/2011, 297; posta in vigore retroattivamente al 1° gennaio 2011 con DG del
-1° marzo 2011
-3) Modifica linguistica in italiano
-4) La versione italiana adotta una nuova terminologia conforme a quella federale
-(«stille Reserven» = riserve occulte)
-
-106
-
-1.1.2012
-
-Legge sulle imposte per il Cantone dei Grigioni
-
-720.000
-
-Art. 189a 1)
+Art. 189a 3)
 1
-Le imposte dovute o pagate per gli esercizi commerciali 2) fino al 1996 b. Imposta deducibile come spesa
+Le imposte dovute o pagate per gli esercizi commerciali 4) fino al 1996 b. Imposta deducibile come spesa
 compreso non costituiscono una spesa motivata dall'uso commerciale.
 2
-Se l'accordo contrattuale per le centrali elettriche scade, soltanto le imposte dovute per gli esercizi commerciali 3) successivi costituiscono una
+Se l'accordo contrattuale per le centrali elettriche scade, soltanto le imposte dovute per gli esercizi commerciali 1) successivi costituiscono una
 spesa motivata dall'uso commerciale.
-Art. 189b 4)
+Art. 189b 2)
 Le comunioni di comproprietari di proprietà per piani devono essere c. Comunioni di
 di
 assoggettate all'imposta entro fine 2000 e per questa data sono tenute a comproprietari
 proprietà per piaallestire una chiusura e a presentare una dichiarazione d'imposta.
 ni
-Art. 189c 5)
-Se dopo il 31 dicembre 1996 con l'imposta sugli utili da sostanza immobi- d. Società immotrapasso
-liare è stata rilevata la vendita di azioni a una società immobiliare, gli im- biliare:
+
+1) Modifica linguistica in italiano
+2) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«stille Reserven» = riserve occulte)
+3) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+4) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Geschäftsjahr» = esercizio commerciale)
+1) La versione italiana adotta una nuova terminologia conforme a quella federale
+
+(«Geschäftsjahr» = esercizio commerciale)
+2) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+1.1.2013
+
+113
+
+720.000
+
+d. Società immobiliare: trapasso
 economico
-mobili ancora tenuti nel bilancio fiscale che si chiude nell'anno civile
+
+e. Computo di
+imposte di anni
+precedenti 2)
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+Art. 189c 1)
+Se dopo il 31 dicembre 1996 con l'imposta sugli utili da sostanza immobiliare è stata rilevata la vendita di azioni a una società immobiliare, gli immobili ancora tenuti nel bilancio fiscale che si chiude nell'anno civile
 2011 o 2012 possono essere rivalutati in misura degli utili tassati senza
 conseguenze per l'imposta sull'utile. La rivalutazione deve essere
 contabilizzata quale aumento delle riserve generali.
 Art. 190
 1
-Se un esercizio commerciale 7) che finisce nell'anno civile 1987 ha inizio e. Computo di
-di anni
-in anni civili precedenti, l'imposta corrispondente a questo periodo di imposte
-precedenti 6)
-tempo secondo il diritto previgente 8) viene aggiunta all'imposta riscossa
+Se un esercizio commerciale 3) che finisce nell'anno civile 1987 ha inizio
+in anni civili precedenti, l'imposta corrispondente a questo periodo di
+tempo secondo il diritto previgente 4) viene aggiunta all'imposta riscossa
 in base alla presente legge per lo stesso periodo di tempo.
 2
 Un'eccedenza non viene rimborsata.
-
-1) Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-2) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Geschäftsjahr» = esercizio commerciale)
-3) La versione italiana adotta una nuova terminologia conforme a quella federale
-
-(«Geschäftsjahr» = esercizio commerciale)
-4) Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-5) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
-
-PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
-novembre 2010
-6) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
-2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
-2010
-7) La versione italiana adotta una nuova terminologia conforme a quella federale
-(«Geschäftsjahr» = esercizio commerciale)
-8) La versione italiana adotta una nuova terminologia conforme a quella federale
-(«bisheriges Recht» = diritto previgente)
-1.1.2012
-
-107
-
-720.000
-
-Legge sulle imposte per il Cantone dei Grigioni
-
 Art.
 
 6. Disposizioni
@@ -6709,7 +7050,7 @@ complementari
 V. Entrata in
 vigore e abrogazioni
 
-191 1)
+191 5)
 
 Art. 192
 1
@@ -6725,25 +7066,44 @@ Con l'entrata in vigore della presente legge sono abrogate le disposizioni
 contrastanti di altri atti legislativi.
 3
 È abrogata in modo particolare le legge cantonale sulle imposte del 21
-giugno 1964 2) con le sue successive modifiche, ove la presente legge non
+giugno 1964 1) con le sue successive modifiche, ove la presente legge non
 disponga diversamente.
-4
+1) Introduzione giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609;
+
+PGC 2008/2009, 1188; posta in vigore il 1° gennaio 2011 con DG del 9
+novembre 2010
+2) Testo giusta DGC del 18 giugno 2009; M del 24 febbraio 2009, 1609; PGC
+2008/2009, 1188; posto in vigore il 1° gennaio 2011 con DG del 9 novembre
+2010
+3) La versione italiana adotta una nuova terminologia conforme a quella federale
+(«Geschäftsjahr» = esercizio commerciale)
+4) La versione italiana adotta una nuova terminologia conforme a quella federale
+(«bisheriges Recht» = diritto previgente)
+5) Con l'entrata in vigore dell'art. 79 cpv. 3 l'art. 191 è abrogato; vedi nota 3 all'art.
+79
+1) AGS 1964, 441 e modifiche secondo indice CSC
+
+114
+
+1.1.2013
+
+Legge sulle imposte per il Cantone dei Grigioni
+
+720.000
+
 Se in disposizioni del diritto cantonale si rinvia a norme abrogate dalla
 presente legge, questi rinvii devono riferirsi alle disposizioni di
 quest'ultima.
-5 3)
+5 1)
 La legge sull'assoggettamento delle persone giuridiche a un'imposta di
-culto del 26 ottobre 1958 è abrogata 4)
+culto del 26 ottobre 1958 è abrogata 2)
+4
 
-1) Con l'entrata in vigore dell'art. 79 cpv. 3 l'art. 191 è abrogato; vedi nota 3 all'art.
-
-79
-2) AGS 1964, 441 e modifiche secondo indice CSC
-3) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
+1) Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC
 
 2006/2007, 410; posta in vigore il 1° gen. 2008 con DG del 16 ott. 2007
-4) AGS 1958, 159 e AGS 2004, FUC 773
+2) AGS 1958, 159 e AGS 2004, FUC 773
 
-108
+1.1.2013
 
-1.1.2012
+115
