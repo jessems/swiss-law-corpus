@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "222.217"
 title: "Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer"
 lang: "de"
-version: "1987-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/222.217/versions/219/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/222.217/versions/791/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2243"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Normalarbeitsvertrag<br>für hauswirtschaftliche Arbeitnehmer
 
-vom 08.12.1986 (Stand 01.01.1987)
+vom 08.12.1986 (Stand 01.01.2013)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -178,7 +178,7 @@ verordnet:
 
 <sup>1</sup> Nach Ablauf der Probezeit kann das Arbeitsverhältnis auf Ende des nächsten Kalendermonats gekündigt werden.
 
-<sup>2</sup> Die fristlose Auflösung des Arbeitsverhältnisses nach Art. 337 und 337a OR bleibt vorbehalten. Die fristlose Entlassung eines minderjährigen oder bevormundeten Arbeitnehmers ist seinem gesetzlichen Vertreter vorgängig anzuzeigen.
+<sup>2</sup> Die fristlose Auflösung des Arbeitsverhältnisses nach Art. 337 und 337a OR bleibt vorbehalten. Die fristlose Entlassung eines minderjährigen oder unter umfassender Beistandschaft stehenden Arbeitnehmers ist seinem gesetzlichen Vertreter vorgängig anzuzeigen. \*
 
 ###### Art. 19 Kündigung zur Unzeit
 
@@ -292,12 +292,14 @@ Lf. Nr. / Abl. 238
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 08.12.1986 | 01.01.1987 | Erlass | Erstfassung | 238 |
+| 20.02.2012 | 01.01.2013 | Art. 18 Abs. 2 | geändert | 1207 / 2012, S. 262 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 08.12.1986 | 01.01.1987 | Erstfassung | 238 |
+| Art. 18 Abs. 2 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 
 [^1]: OR (SR 220))
 [^2]: bGS 111.1
