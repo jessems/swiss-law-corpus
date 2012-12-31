@@ -4,28 +4,33 @@ sr: "412.101.220.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/42"
 title: "Ordinanza della SEFRI del 12 dicembre 2007 sulla formazione professionale di base Lattoniera/lattoniere con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/42/20080201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-42-20080201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/42/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-42-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
+Ordinanza della SEFRI1
 sulla formazione professionale di base
 Lattoniera/lattoniere
-con attestato federale di capacità (AFC)1
+con attestato federale di capacità (AFC)2
 
 412.101.220.72
 
-del 12 dicembre 2007 (Stato 1° febbraio 2008)
+del 12 dicembre 2007 (Stato 1° gennaio 2013)
 
 Entrata in vigore: 1° febbraio 2008
 
-RU 2008 107
 1
-Questa O non è pubblicata nella RU nè nella RS. Può essere ottenuta presso l’Ufficio
-federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna,
-www.bundespublikationen.ch. Il testo è pubblicato su Internet all’indirizzo
-www.bbt.admin.ch.
+
+2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
+Questa O non è pubblicata né nella RU nè nella RS (RU 2008 107). Può essere ottenuta
+presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni
+federali, 3003 Berna, www.bundespublikationen.admin.ch. Il testo è pubblicato su
+Internet all’indirizzo www.sbfi.admin.ch
 
 1
 
