@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Verordnung vom 29. November 2002 über die Beförderung gefährlicher Güter auf der Strasse (SDR)"
 short: "SDR"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,13 @@ auf der Strasse
 741.621
 
 (SDR)
-vom 29. November 2002 (Stand am 1. Januar 2011)
+vom 29. November 2002 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30 Absatz 4, 103 und 106 des Strassenverkehrsgesetzes
-vom 19. Dezember 19581,
+vom 19. Dezember 19581
+sowie auf Artikel 48a Absatz 1 des Regierungs- und
+Verwaltungsorganisationsgesetzes vom 21. März 19972,3
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -58,57 +60,61 @@ Abgrenzung zur GGBV
 
 Für die Unternehmungen, die gefährliche Güter befördern, verpacken, einfüllen,
 versenden, laden oder entladen, gelten für die Ernennung, die Aufgaben, die Ausbildung und die Prüfung der Gefahrgutbeauftragten zusätzlich die Bestimmungen der
-Gefahrgutbeauftragtenverordnung (GGBV) vom 15. Juni 20012.
-Art. 3
-
-Abkürzungen
-
-In dieser Verordnung und in ihren Anhängen werden folgende Abkürzungen verwendet:
+Gefahrgutbeauftragtenverordnung (GGBV) vom 15. Juni 20014.
 
 AS 2002 4212
 1
 SR 741.01
 2
+SR 172.010
+3
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6535).
+4
 SR 741.622
 
 1
 
 741.621
+Art. 3
 
 Strassenverkehr
 
+Abkürzungen
+
+In dieser Verordnung und in ihren Anhängen werden folgende Abkürzungen verwendet:
 a.
 
 VRV
 
-für die Verordnung vom 13. November 19623 über die
+für die Verordnung vom 13. November 19625 über die
 Strassenverkehrsregeln;
 
 b.
 
 SSV
 
-für die Signalisationsverordnung vom 5. September 19794
+für die Signalisationsverordnung vom 5. September 19796
 
 c.
 
 VVV
 
 für die Verkehrsversicherungsverordnung vom
-20. November 19595;
+20. November 19597;
 
 d.
 
 VTS
 
-für die Verordnung vom 19. Juni 19956 über die technischen
+für die Verordnung vom 19. Juni 19958 über die technischen
 Anforderungen an Strassenfahrzeuge;
 
 e.
 
 ADR
 
-für Europäisches Übereinkommen vom 30. September 19577
+für Europäisches Übereinkommen vom 30. September 19579
 über die internationale Beförderung gefährlicher Güter auf der
 Strasse sowie seine Anlagen.
 
@@ -118,35 +124,28 @@ Internationales Recht
 
 1 Für die Beförderung gefährlicher Güter auf der Strasse gelten auch im nationalen
 
-Verkehr die Bestimmungen des ADR8. Die Anlagen A und B des ADR bilden einen
-integrierenden Bestandteil dieser Verordnung.
+Verkehr die Bestimmungen des ADR10. Die Anlagen A und B des ADR bilden
+einen integrierenden Bestandteil dieser Verordnung.
 2 Das Bundesamt für Strassen (ASTRA) führt eine Liste der weiteren internationalen
 
-Abkommen, denen die Schweiz im Rahmen des ADR beigetreten ist.9
-
+Abkommen, denen die Schweiz im Rahmen des ADR beigetreten ist.11
 Art. 5
 
 Ausnahmen und Abweichungen
 
-1 Ausnahmen und Abweichungen vom ADR10 und weitere Vorschriften, die nur für
+1 Ausnahmen und Abweichungen vom ADR12 und weitere Vorschriften, die nur für
 
 nationale Transporte gelten, sind in Anhang 1 geregelt.
 2 Das
 
-ASTRA11 kann in besonderen Fällen weitere Ausnahmen von einzelnen
+ASTRA13 kann in besonderen Fällen weitere Ausnahmen von einzelnen
 Bestimmungen gestatten, wenn deren Zweck gewahrt bleibt.
-Art. 6
 
-Abweichungen für den Werkverkehr auf öffentlichen Strassen
+3 Es
 
-Die kantonale Behörde kann im Einvernehmen mit dem ASTRA Bewilligungen für
-Fahrten in einem kleinen Umkreis erteilen, ohne dass dabei alle Bestimmungen
-dieser Verordnung, namentlich über die Verpackungen, die Etikettierung, das
-Zusammenladeverbot, die Art der Beförderung der Güter und die zu verwendenden
-Fahrzeuge, eingehalten werden müssen, sofern der Zweck der jeweiligen Bestimmung gewahrt bleibt.
+kann mit zuständigen Behörden anderer ADR-Vertragsparteien zeitweilige
+Abweichungen nach Abschnitt 1.5.1 ADR vereinbaren.14
 
-3
-4
 5
 6
 7
@@ -154,6 +153,9 @@ Fahrzeuge, eingehalten werden müssen, sofern der Zweck der jeweiligen Bestimmun
 9
 10
 11
+12
+13
+14
 
 2
 
@@ -168,19 +170,28 @@ Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 SR 0.741.621
 Ausdruck gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4243). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6535).
 
 Beförderung gefährlicher Güter auf der Strasse
 
-Art. 7
+Art. 6
 
 741.621
+
+Abweichungen für den Werkverkehr auf öffentlichen Strassen
+
+Die kantonale Behörde kann im Einvernehmen mit dem ASTRA Bewilligungen für
+Fahrten in einem kleinen Umkreis erteilen, ohne dass dabei alle Bestimmungen
+dieser Verordnung, namentlich über die Verpackungen, die Etikettierung, das Zusammenladeverbot, die Art der Beförderung der Güter und die zu verwendenden
+Fahrzeuge, eingehalten werden müssen, sofern der Zweck der jeweiligen Bestimmung gewahrt bleibt.
+Art. 7
 
 Versand der Güter
 
 1 Wer gefährliche Güter versendet, muss sich vergewissern, dass der Transport zu
 
 den in dieser Verordnung verlangten Bedingungen ausgeführt wird.
-
 2 Die versendende Person muss sich vergewissern, dass die vom Empfänger oder
 
 Beförderer gelieferten Verpackungen den Vorschriften entsprechen. Ist sie dazu
@@ -196,11 +207,10 @@ Art. 8
 
 Ausbildung der Fahrzeugführer
 
-1 Die kantonalen Behörden organisieren in Zusammenarbeit mit den interessierten
+1 Die kantonalen Behörden organisieren die vorgeschriebene Ausbildung der Fahr-
 
-Verbänden die vorgeschriebene Ausbildung der Fahrzeugführer, welche Transporte
-mit gefährlichen Gütern ausführen, sowie die entsprechenden Prüfungen.
-2 Der Bund bildet die bei ihm angestellten Fahrzeugführer selber aus.12
+zeugführer, die Transporte mit gefährlichen Gütern ausführen, und die entsprechenden Prüfungen.15
+2 Der Bund bildet die bei ihm angestellten Fahrzeugführer selber aus.16
 
 Art. 9
 
@@ -216,31 +226,34 @@ Zusätzliche Pflichten und Rechte der Fahrzeugführer
 
 benen Dokumente zur Kenntnis nehmen.
 
+15
+16
+
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6535).
+Fassung gemäss Ziff. I der V vom 29. Juni 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2719).
+
+3
+
+741.621
+
+Strassenverkehr
+
 2 Fahrzeugführern, die gefährliche Güter befördern, ist der Genuss alkoholischer
 
 Getränke während der Arbeitszeit und innert sechs Stunden vor Beginn der Arbeit
 untersagt.
-3 Fahrzeugführern,
+3 Fahrzeugführern, denen ein Gut zur Beförderung übergeben wird, das ihnen ge-
 
-denen ein Gut zur Beförderung übergeben wird, das ihnen
-gefährlich erscheint, können vom Absender oder vom Beförderer eine schriftliche
+fährlich erscheint, können vom Absender oder vom Beförderer eine schriftliche
 Bestätigung verlangen, dass das Gut ungefährlich ist.
 Art. 11
 
 Beladen und Entladen ausserhalb öffentlicher Strasse
 
 Die Vorschriften für das Beladen und Entladen gefährlicher Güter und für die Reinigung der Fahrzeuge gelten auch ausserhalb der öffentlichen Strasse.
-
-12
-
-Fassung gemäss Ziff. I der V vom 29. Juni 2005 (AS 2005 2719).
-
-3
-
-741.621
 Art. 12
-
-Strassenverkehr
 
 Füllen und Entleeren von Tanks
 
@@ -250,8 +263,8 @@ Füllen und Entleeren von Tanks
 dürfen nicht an Stellen umgepumpt werden, wo sie leicht in ein ober- oder unterirdisches Gewässer oder unmittelbar in die Kanalisation fliessen könnten. Werden
 regelmässig grössere Mengen aufgefüllt und entleert, sind zusätzlich die Vorschriften über den Gewässerschutz zu beachten.
 3 Für die Einhaltung der Vorschriften beim Füllen der Tanks sind die versendenden
-wie die füllenden Personen verantwortlich.
 
+wie die füllenden Personen verantwortlich.
 Art. 13
 
 Verkehrsbeschränkungen
@@ -263,43 +276,25 @@ dieser Verordnung enthalten.
 2 Bestimmte,
 
 entsprechend signalisierte Strassenstrecken (2.10.1, 2.11; Art. 19
-Abs. 1 SSV13) dürfen von Fahrzeugen mit gefährlichen Gütern nicht oder nur
-beschränkt befahren werden. Diese Strecken sowie die damit verbundenen
-Beschränkungen sind in Anhang 2 dieser Verordnung enthalten.14
-2bis Ausnahmebewilligungen
-
-für Strassenstrecken nach Absatz 2 können erteilt
-
+Abs. 1 SSV17) dürfen von Fahrzeugen mit gefährlichen Gütern nicht oder nur beschränkt befahren werden. Diese Strecken sowie die damit verbundenen Beschränkungen sind in Anhang 2 dieser Verordnung enthalten.18
+2bis Ausnahmebewilligungen für Strassenstrecken nach Absatz 2 können erteilt
 werden:
+
 a.
 
 für Nationalstrassen: vom ASTRA;
 
 b.
 
-für andere Strassen im Kantonsgebiet: von der kantonalen Behörde im Einvernehmen mit dem ASTRA.15
+für andere Strassen im Kantonsgebiet: von der kantonalen Behörde im Einvernehmen mit dem ASTRA.19
 
 3 Kennzeichnungspflichtige Fahrzeuge, die gefährliche Güter befördern, dürfen in
 
 den mit dem Signal «Tunnel» (4.07; Art. 45 Abs. 3 SSV) bezeichneten Tunneln nur
 auf dem rechten Fahrstreifen verkehren.
-Art. 14
-
-Versicherung
-
-Für Transporte nicht freigestellter gefährlicher Güter ist die in Artikel 12 Absatz 1
-VVV16 vorgeschriebene erhöhte Versicherungsdeckung für alle Motorfahrzeuge und
-Anhängerzüge erforderlich.
-Art. 15
-
-Eintrag im Fahrzeugausweis
-
-Die erhöhte Versicherungsdeckung wird im Fahrzeugausweis eingetragen.
-
-13
-14
-15
-16
+17
+18
+19
 
 4
 
@@ -308,13 +303,24 @@ Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4243).
 Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4243).
-SR 741.31
 
 Beförderung gefährlicher Güter auf der Strasse
 
-Art. 16
+Art. 14
 
 741.621
+
+Versicherung
+
+Für Transporte nicht freigestellter gefährlicher Güter ist die in Artikel 12 Absatz 1
+VVV20 vorgeschriebene erhöhte Versicherungsdeckung für alle Motorfahrzeuge und
+Anhängerzüge erforderlich.
+Art. 15
+
+Eintrag im Fahrzeugausweis
+
+Die erhöhte Versicherungsdeckung wird im Fahrzeugausweis eingetragen.
+Art. 16
 
 Auskunftspflicht
 
@@ -324,34 +330,50 @@ für die Kontrollen zu erteilen; sie haben ihr durch Zutritt zum Betrieb die not
 
 2. Abschnitt:
 Meldepflichten von Behörden und Zusammenarbeit mit der EU
-Art. 1717
+Art. 1721
 
 Meldungen von Verstössen und Zusammenarbeit mit der EU
 
-Das Meldewesen und die Zusammenarbeit mit der EU richten sich nach der Strassenverkehrskontrollverordnung vom 28. März 200718 (SKV).
-Art. 1819
+Das Meldewesen und die Zusammenarbeit mit der EU richten sich nach der Strassenverkehrskontrollverordnung vom 28. März 200722 (SKV).
+Art. 1823
 
 Meldungen zu statistischen Zwecken
 
-Die Berichterstattung erfolgt nach SKV20.
+Die Berichterstattung erfolgt nach SKV24.
 
 3. Abschnitt: Strafbestimmungen
 Art. 19
 
 Verletzung der Bestimmungen über den Versand der Güter
 
-Mit Busse21 wird bestraft, wer:
+Mit Busse25 wird bestraft, wer:
+a.
 
-17
-18
-19
 20
 21
-
-a.
+22
+23
+24
+25
 
 ein gefährliches Gut, das nach dieser Verordnung nicht befördert werden
 darf, zur Beförderung übergibt oder selbst transportiert;
+
+SR 741.31
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 2189).
+SR 741.013
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 2189).
+SR 741.013
+Ausdruck gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 2189). Die Anpassung wurde im ganzen Text vorgenommen.
+
+5
+
+741.621
+
+Strassenverkehr
 
 b.
 
@@ -367,21 +389,7 @@ d.
 
 ein gefährliches Gut befördern lässt, ohne den Beförderer oder den Fahrzeugführer über den Zustand und die Beschaffenheit des Gutes zu orientieren.
 
-Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 2189).
-SR 741.013
-Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 2189).
-SR 741.013
-Ausdruck gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 2189). Die Anpassung wurde im ganzen Text vorgenommen.
-
-5
-
-741.621
 Art. 20
-
-Strassenverkehr
 
 Verletzung der Bestimmungen über die Handhabung der Güter
 
@@ -395,8 +403,7 @@ dass diesen Pflichten nachgekommen worden ist;
 b.
 
 es als beladende oder entladende Person unterlässt, die zweckmässigen
-Schutzmassnahmen zu treffen, wenn ein freigesetzter Stoff die Umwelt
-gefährdet.
+Schutzmassnahmen zu treffen, wenn ein freigesetzter Stoff die Umwelt gefährdet.
 
 Art. 21
 
@@ -416,10 +423,8 @@ die geforderten Sicherheits-, Melde- und Dokumentationspflichten sowie die
 c.
 
 ein Fahrzeug mit gefährlichen Gütern führt und dabei die Verkehrsregeln
-dieser Verordnung, das Alkoholverbot, das Rauchverbot, das Verbot der
-Beförderung von Personen oder die Pflicht zur Kenntnisnahme und zum
-Mitführen aller erforderlichen Dokumente sowie die übrigen Vorschriften
-für die Fahrzeugbesatzung und die Überwachung der Fahrzeuge missachtet;
+dieser Verordnung, das Alkoholverbot, das Rauchverbot, das Verbot der Beförderung von Personen oder die Pflicht zur Kenntnisnahme und zum Mitführen aller erforderlichen Dokumente sowie die übrigen Vorschriften für
+die Fahrzeugbesatzung und die Überwachung der Fahrzeuge missachtet;
 
 d.
 
@@ -430,6 +435,13 @@ Art. 22
 Widerhandlungen des Beförderers und des Fahrzeughalters
 
 Mit Busse wird bestraft, wer:
+
+6
+
+Beförderung gefährlicher Güter auf der Strasse
+
+741.621
+
 a.
 
 als Beförderer oder Halter eines Fahrzeuges die Beförderung gefährlicher
@@ -440,20 +452,8 @@ b.
 
 den obligatorischen Kontrollen nicht nachkommt.
 
-Art. 2322
-
-22
-
-6
-
-Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 2189).
-
-Beförderung gefährlicher Güter auf der Strasse
-
+Art. 2326
 Art. 24
-
-741.621
 
 Vorrang strengerer Strafbestimmungen
 
@@ -469,63 +469,59 @@ Vollzug
 1 Die kantonalen Behörden sorgen für die Durchführung dieser Verordnung.
 2 Die Gefahrgutkontrolle auf der Strasse und in den Betrieben richtet sich nach
 
-SKV23.24
-3 Für die Genehmigung von Verpackungen, Druckgefässen, Tanks und ihrer Einrich-
+SKV27.28
+3 Das Eidgenössische Nuklearsicherheitsinspektorat ist zuständig für die Genehmi-
 
-tungen sowie des Versands radioaktiver Stoffe sind folgende Behörden, Prüfstellen
-oder anerkannte Sachverständige zuständig:
-a.
-
-für periodische Prüfungen von Gefässen für Acetylen:
-der Schweizerische Verein für Schweisstechnik (SVS) in Basel;
-
-b.25 für Versandstückmuster und den Versand radioaktiver Stoffe: das Eidgenössische Nuklearsicherheitsinspektorat (ENSI);
-c.
-
-für alle übrigen Fälle: das Eidgenössische Gefahrgutinspektorat (EGI) in
-Wallisellen unter Aufsicht des ASTRA oder anstelle des EGI ein von diesem
-im Einvernehmen mit dem ASTRA bezeichneter Sachverständiger.
-
+gung von Versandstückmustern sowie für gefahrgutrechtliche Genehmigungen für
+den Versand radioaktiver Stoffe.29
+3bis Das Bundesamt für Verkehr ist zuständige Behörde im Sinne des ADR für das
+Inverkehrbringen, die Konformitätsbewertung, die Neubewertung der Konformität,
+die wiederkehrenden Prüfungen, Zwischenprüfungen und ausserordentlichen Prüfungen sowie die Marktüberwachung von Umschliessungen für gefährliche Güter
+nach der Gefahrgutumschliessungsverordnung vom 31. Oktober 201230.31
 4 Bei den jährlich vorgeschriebenen Kontrollen für Fahrzeuge, die gefährliche Güter
 
-befördern (vgl. Art. 33 VTS26), werden Tanks, die auf dem Fahrzeug dauerhaft
+befördern (vgl. Art. 33 VTS32), werden Tanks, die auf dem Fahrzeug dauerhaft
 befestigt sind, sowie ihre Ausrüstung einer Sichtkontrolle unterzogen.
+
+26
+27
+28
+29
+30
+31
+32
+
+Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 2189).
+SR 741.013
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 2189).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6537).
+SR 930.111.4
+Eingefügt durch Ziff. I der V vom 28. März 2007 (AS 2007 2189). Fassung gemäss Ziff. I
+der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6537).
+SR 741.41
+
+7
+
+741.621
 Art. 26
+
+Strassenverkehr
 
 Meldungen über Ereignisse mit gefährlichen Gütern
 
 Meldungen über Ereignisse mit gefährlichen Gütern leiten die Kantone an das
 ASTRA weiter.
-Art. 2727
-
-23
-24
-25
-26
-27
-
-SR 741.013
-Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 2189).
-Fassung gemäss Anhang Ziff. 18 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-SR 741.41
-Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 2189).
-
-7
-
-741.621
+Art. 2733
 Art. 28
-
-Strassenverkehr
 
 Anpassungen und Weisungen
 
 1 Die Anhänge dieser Verordnung können vom Eidgenössischen Departement für
 
 Umwelt, Verkehr, Energie und Kommunikation (Departement) erlassen und geändert werden.
-
 2 Das Departement kann für den Vollzug dieser Verordnung Weisungen erlassen.
 
 5. Abschnitt: Schlussbestimmungen
@@ -533,17 +529,17 @@ Art. 29
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 17. April 198528 über die Beförderung gefährlicher Güter auf
+1 Die Verordnung vom 17. April 198534 über die Beförderung gefährlicher Güter auf
 
 der Strasse wird aufgehoben.
 2 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…29
+…35
 Art. 30
 
 Übergangsbestimmung
 
-Einträge in Fahrzeugausweise von Tankfahrzeugen nach Artikel 1530 der Verordnung vom 17. April 198531 über die Beförderung gefährlicher Güter auf der Strasse
+Einträge in Fahrzeugausweise von Tankfahrzeugen nach Artikel 1536 der Verordnung vom 17. April 198537 über die Beförderung gefährlicher Güter auf der Strasse
 ersetzen bis zum nächsten Halterwechsel oder bis zur nächsten Fahrzeugprüfung die
 gemäss ADR geforderte Zulassungsbescheinigung.
 Art. 31
@@ -552,13 +548,16 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-28
-29
-30
-31
+33
+34
+35
+36
+37
 
 8
 
+Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 2189).
 [AS 1985 620 , 1989 2482, 1994 3006 Art. 36 Ziff. 3, 1995 4425 Anhang 1 Ziff. II 11
 4866, 1997 422 Ziff. II, 1998 1796 Art. 1 Ziff. 18 Art. 6, 1999 751 Ziff. II, 2002 1183]
 Die Änderungen können unter AS 2001 4212 konsultiert werden.
@@ -568,23 +567,25 @@ AS 1994 3006
 Beförderung gefährlicher Güter auf der Strasse
 
 741.621
-Anhang 132
-Anhang 233
-Anhang 334
+Anhang 138
+Anhang 239
+Anhang 340
 
-32
+38
 
-33
+39
 
-34
+40
 
 Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf
-Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden (siehe
-AS 2002 4224, 2005 2351, 2006 4905, 2008 5087, 2009 4735, 2010 4283).
+Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden
+(siehe AS 2002 4224, 2005 2351, 2006 4905, 2008 5087, 2009 4735, 2010 4283 und
+2012 6533).
 Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR
 veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL),
 Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen
-werden (siehe AS 2002 4224, 2005 2351, 2006 4905, 2007 6829, 2008 5087, 2009 4735).
+werden (siehe AS 2002 4224, 2005 2351, 2006 4905, 2007 6829, 2008 5087, 2009 4735
+und 2012 6533).
 Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR
 veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL),
 Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen

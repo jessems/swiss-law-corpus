@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Ordonnance du 29 novembre 2002 relative au transport des marchandises dangereuses par route (SDR)"
 short: "SDR"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20110101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,13 @@ par route (SDR)
 
 741.621
 
-du 29 novembre 2002 (Etat le 1er janvier 2011)
+du 29 novembre 2002 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
-vu les art. 30, al. 4, 103 et 106 de la loi fédérale du 19 décembre 1958
+vu les art. 30, al. 4, 103 et 106, de la loi fédérale du 19 décembre 1958
 sur la circulation routière1,
+vu l’art. 48a, al. 1, de la loi du 21 mars 1997 sur l’organisation
+du gouvernement et de l’administration2,3
 arrête:
 
 Section 1
@@ -61,12 +63,17 @@ Délimitation par rapport à l’OCS
 Les entreprises qui effectuent des opérations de transport, d’emballage, de remplissage, d’expédition, de chargement ou de déchargement de marchandises dangereuses
 sont en outre soumises aux dispositions relatives à la désignation, aux tâches, à la
 formation et à l’examen des conseillers à la sécurité qui figurent dans l’ordonnance
-du 15 juin 2001 sur les conseillers à la sécurité (OCS)2.
+du 15 juin 2001 sur les conseillers à la sécurité (OCS)4.
 
 RO 2002 4212
 1
 RS 741.01
 2
+RS 172.010
+3
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6535).
+4
 RS 741.622
 
 1
@@ -84,28 +91,28 @@ a.
 OCR
 
 pour l’ordonnance du 13 novembre 1962 sur les règles de la
-circulation routière3;
+circulation routière5;
 
 b.
 
 OSR
 
 pour l’ordonnance du 5 septembre 1979 sur la signalisation
-routière4;
+routière6;
 
 c.
 
 OAV
 
 pour l’ordonnance du 20 novembre 1959 sur l’assurance des
-véhicules5;
+véhicules7;
 
 d.
 
 OETV
 
 pour l’ordonnance du 19 juin 1995 concernant les exigences
-techniques requises pour les véhicules routiers6;
+techniques requises pour les véhicules routiers8;
 
 e.
 
@@ -113,33 +120,35 @@ ADR
 
 pour l’Accord européen du 30 septembre 1957 relatif au
 transport international des marchandises dangereuses par
-route7 ainsi que ses annexes.
+route9 ainsi que ses annexes.
 
 Art. 4
 
 Droit international
 
-1 Les dispositions de l’ADR8 sont applicables également au transport des marchan-
+1 Les dispositions de l’ADR10 sont applicables également au transport des marchan-
 
 dises dangereuses par route dans le trafic national. Les annexes A et B de l’ADR
 font partie intégrante de la présente ordonnance.
 2 L’Office fédéral des routes (OFROU) tient une liste des autres accords inter-
 
-nationaux auxquels la Suisse a adhéré dans le cadre de l’ADR.9
+nationaux auxquels la Suisse a adhéré dans le cadre de l’ADR.11
 Art. 5
 
 Exceptions et dérogations
 
 1 Les
 
-exceptions et les dérogations à l’ADR10 et d’autres prescriptions, qui ne
+exceptions et les dérogations à l’ADR12 et d’autres prescriptions, qui ne
 s’appliquent qu’aux transports nationaux, sont réglées à l’appendice 1.
-2 Dans des cas particuliers, l'OFROU11 peut autoriser d’autres dérogations à cer-
+2 Dans des cas particuliers, l’OFROU13 peut autoriser d’autres dérogations à cer-
 
 taines dispositions si le but de ces dernières est sauvegardé.
+3 Il
 
-3
-4
+peut convenir de dérogations temporaires selon la section 1.5.1 ADR avec
+d’autres autorités compétentes d’autres Parties contractantes à l’ADR.14
+
 5
 6
 7
@@ -147,6 +156,9 @@ taines dispositions si le but de ces dernières est sauvegardé.
 9
 10
 11
+12
+13
+14
 
 2
 
@@ -160,8 +172,9 @@ Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1
 (RO 2009 4243).
 RS 0.741.621
 Nouvelle expression selon le ch. I de l’O du 19 août 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 4243). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er janv. 2010 (RO 2009 4243). Il a été tenu compte de cette mod. dans tout le texte.
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6535).
 
 Transport des marchandises dangereuses par route
 
@@ -173,7 +186,7 @@ Dérogations applicables au trafic d’entreprise
 sur les routes publiques
 
 Si le but de la disposition concernée est sauvegardé, l’autorité cantonale peut, après
-entente avec l'OFROU, délivrer des autorisations pour les transports effectués dans
+entente avec l’OFROU, délivrer des autorisations pour les transports effectués dans
 un faible rayon, sans que soient appliquées toutes les dispositions de la présente
 ordonnance, en particulier celles sur l’emballage, l’étiquetage, les interdictions de
 chargement en commun, la manière de transporter les marchandises et les véhicules
@@ -198,10 +211,12 @@ Art. 8
 
 Formation des conducteurs
 
-1 En collaboration avec les associations intéressées, les autorités cantonales organi-
+1 Les
 
-sent la formation prescrite des conducteurs qui effectuent des transports de marchandises dangereuses ainsi que les examens ad hoc.
-2 La Confédération forme elle-même les conducteurs qu’elle emploie.12
+autorités cantonales organisent la formation prescrite des conducteurs qui
+effectuent des transports de marchandises dangereuses et les examens ad hoc.15
+
+2 La Confédération forme elle-même les conducteurs qu’elle emploie.16
 
 Art. 9
 
@@ -222,9 +237,13 @@ conducteur effectuant des transports de marchandises dangereuses doit
 s’abstenir de consommer des boissons alcooliques durant les heures de travail ainsi
 que pendant les six heures précédant la reprise du travail.
 
-12
+15
+16
 
-Nouvelle teneur selon le ch. I de l’O du 29 juin 2005 (RO 2005 2719).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6535).
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2005, en vigueur depuis le 1er juil. 2005
+(RO 2005 2719).
 
 3
 
@@ -267,8 +286,8 @@ Restrictions de circulation
 1 Le transport de certaines marchandises dangereuses n’est autorisé que moyennant
 
 le respect de conditions particulières. La liste de ces marchandises ainsi que les conditions particulières figurent à l’appendice 3 de la présente ordonnance.
-2 Sur certains tronçons signalés en conséquence (2.10.1, 2.11; art. 19, al. 1, OSR13),
-les véhicules transportant des marchandises dangereuses n’ont pas le droit de circuler ou peuvent circuler avec des restrictions. Ces tronçons et les restrictions imposées figurent à l’appendice 2 de la présente ordonnance.14
+2 Sur certains tronçons signalés en conséquence (2.10.1, 2.11; art. 19, al. 1, OSR17),
+les véhicules transportant des marchandises dangereuses n’ont pas le droit de circuler ou peuvent circuler avec des restrictions. Ces tronçons et les restrictions imposées figurent à l’appendice 2 de la présente ordonnance.18
 2bis Des dérogations peuvent être accordées pour les tronçons visés à l’al. 2:
 
 a.
@@ -278,21 +297,21 @@ par l’OFROU s’agissant de routes nationales;
 b.
 
 par l’autorité cantonale, avec l’accord de l’OFROU, s’agissant d’autres
-routes du territoire cantonal.15
+routes du territoire cantonal.19
 
 3 Dans les tunnels munis du signal «Tunnel» (4.07; art. 45, al. 3, OSR), les véhicules
 
 obligatoirement munis d’un panneau de signalisation qui transportent des marchandises dangereuses ne doivent circuler que sur la voie de droite.
-13
-14
-15
+17
+18
+19
 
 4
 
 RS 741.21
-Nouvelle teneur selon le ch. I de l'O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4243).
-Introduit par le ch. I de l'O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4243).
 
 Transport des marchandises dangereuses par route
@@ -303,7 +322,7 @@ Art. 14
 
 Assurance
 
-La garantie d’assurance augmentée prescrite par l’art. 12, al. 1, OAV16 est exigée
+La garantie d’assurance augmentée prescrite par l’art. 12, al. 1, OAV20 est exigée
 pour tous les véhicules automobiles et trains routiers transportant des marchandises
 dangereuses non exemptées.
 Art. 15
@@ -323,23 +342,23 @@ aux enquêtes nécessaires.
 Section 2
 Obligations d’annoncer incombant aux autorités et collaboration
 avec l’UE
-Art. 1717
+Art. 1721
 
 Avis d’infractions et collaboration avec l’UE
 
 Les communications et la collaboration avec l’UE sont régies par l’ordonnance du
-28 mars 2007 sur le contrôle de la circulation routière18.
-Art. 1819
+28 mars 2007 sur le contrôle de la circulation routière22.
+Art. 1823
 
 Avis à des fins statistiques
 
-Les rapports sont régis par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière20.
+Les rapports sont régis par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière24.
 
-16
-17
-18
-19
 20
+21
+22
+23
+24
 
 RS 741.31
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
@@ -363,7 +382,7 @@ Art. 19
 
 Infractions aux dispositions sur l’expédition de la marchandise
 
-Sera puni de l’amende21:
+Sera puni de l’amende25:
 a.
 
 celui qui aura transporté ou fait transporter une marchandise dangereuse que
@@ -409,7 +428,7 @@ Infractions aux dispositions sur le transport des marchandises
 
 Sera puni de l’amende:
 
-21
+25
 
 6
 
@@ -428,15 +447,14 @@ c.
 
 celui qui aura conduit un véhicule chargé de marchandises dangereuses en
 contrevenant aux règles particulières de la circulation prescrites par la présente ordonnance, à l’interdiction de consommer de l’alcool, de fumer, de
+prendre des passagers ou à l’obligation de disposer et d’avoir connaissance
 Nouvelle expression selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 2189). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er janv. 2008 (RO 2007 2189). Il a été tenu compte de cette mod. dans tout le texte.
 
 Transport des marchandises dangereuses par route
 
 741.621
 
-prendre des passagers ou à l’obligation de disposer et d’avoir connaissance
 de tous les documents requis ainsi qu’aux autres prescriptions concernant
 l’équipage et la surveillance des véhicules;
 d.
@@ -455,13 +473,13 @@ a.
 celui qui, en sa qualité de transporteur ou de détenteur d’un véhicule, aura
 laissé ou fait transporter des marchandises dangereuses par un conducteur ne
 disposant pas de la formation spéciale exigée. Ce dernier est passible de la
-même peine.
+même peine;
 
 b.
 
 celui qui n’aura pas exécuté les contrôles obligatoires.
 
-Art. 2322
+Art. 2326
 Art. 24
 
 Primauté de la disposition pénale la plus sévère
@@ -483,23 +501,23 @@ Exécution
 ordonnance.
 2 Le contrôle des marchandises dangereuses, sur la route et dans les entreprises, est
 
-régi par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière23.24
-3 Les emballages, les récipients sous pression, les citernes et leurs installations ainsi
+régi par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière27.28
+3 L’Inspection fédérale de la sécurité nucléaire est compétente pour agréer les modè-
 
-que les expéditions de matières radioactives seront agréés par les autorités, les stations d’essais ou les experts agréés et mentionnés ci-après:
-a.
+les de colis et pour fournir les autorisations selon le droit sur les marchandises
+dangereuses en vue de l’expédition de matières radioactives.29
 
-22
-23
-24
-
-pour les contrôles périodiques des récipients pour acétylène:
-l’Association suisse pour la technique du soudage (ASS) à Bâle;
+26
+27
+28
+29
 
 Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2189).
 RS 741.013
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 2189).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6537).
 
 7
 
@@ -507,16 +525,12 @@ Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1e
 
 Circulation routière
 
-b.25 pour les modèles de colis et l’expédition de matières radioactives: l’Inspection fédérale de la sécurité nucléaire (IFSN);
-c.
-
-pour tous les autres cas: l’Inspection fédérale des marchandises dangereuses
-(EGI) à Wallisellen sous la surveillance de l’OFROU ou, à la place de l’EGI,
-un expert qu’elle aura désigné en accord avec l’OFROU.
-
+3bis L’Office fédéral des transports est l’autorité compétente au sens de l’ADR pour
+la mise sur le marché, l’évaluation de la conformité, la réévaluation de la conformité, les contrôles périodiques, les contrôles intermédiaires, les contrôles exceptionnels et la surveillance du marché des contenants de marchandises dangereuses au
+sens de l’ordonnance du 31 octobre 2012 sur les contenants de marchandises dangereuses30.31
 4 Lors des contrôles annuels prescrits pour les véhicules transportant des marchan-
 
-dises dangereuses (voir art. 33 OETV26), les citernes fixes ou démontables mentionnées dans le permis de circulation seront contrôlées visuellement, ainsi que leurs
+dises dangereuses (voir art. 33 OETV32), les citernes fixes ou démontables mentionnées dans le permis de circulation seront contrôlées visuellement, ainsi que leurs
 équipements.
 Art. 26
 
@@ -524,7 +538,7 @@ Notifications relatives aux incidents impliquant des marchandises
 dangereuses.
 
 Les cantons transmettent à l’OFROU les notifications relatives aux incidents impliquant des marchandises dangereuses.
-Art. 2727
+Art. 2733
 Art. 28
 
 Adaptations et instructions
@@ -547,26 +561,28 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 17 avril 1985 relative au transport des marchandises dangereuses
 
-par route28 est abrogée.
+par route34 est abrogée.
 2 Les ordonnances suivantes sont modifiées comme suit:
 
-...29
+…35
 
-25
-26
-27
-28
-29
+30
+31
+32
+33
+34
+35
 
 8
 
-Nouvelle teneur selon le ch. 18 de l'annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747 ).
+RS 930.111.4
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6537).
 RS 741.41
 Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2189).
 [RO 1985 620 , 1989 2482, 1994 3006 art. 36 ch. 3, 1995 4425 annexe 1 ch. II 11 4866,
 1997 422 ch. II, 1998 1796 art. 1 ch. 18 et art. 6, 1999 751 ch. II, 2002 419 1183]
-Les modifications peuvent être consultées au RO 2002 4212.
+Les mod. peuvent être consultées au RO 2002 4212.
 
 Transport des marchandises dangereuses par route
 
@@ -577,8 +593,8 @@ Art. 30
 Disposition transitoire
 
 Les inscriptions figurant dans les permis de circulation des véhicules citernes
-(art. 1530 de l’ordonnance du 17 avril 1985 relative au transport des marchandises
-dangereuses par route31) remplacent, jusqu’au prochain changement de détenteur ou
+(art. 1536 de l’ordonnance du 17 avril 1985 relative au transport des marchandises
+dangereuses par route37) remplacent, jusqu’au prochain changement de détenteur ou
 contrôle du véhicule, le certificat d’agrément exigé selon l’ADR.
 Art. 31
 
@@ -586,8 +602,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-30
-31
+36
+37
 
 RO 1994 3006
 [RO 1985 620]
@@ -598,27 +614,27 @@ RO 1994 3006
 
 Circulation routière
 
-Appendice 132
-Appendice 233
-Appendice 334
+Appendice 138
+Appendice 239
+Appendice 340
 
-32
+38
 
-33
+39
 
-34
+40
 
 10
 
-Cet appendice et ses modifications ne sont publiés ni dans le RO, ni dans le RS.
-Des tirés à part peuvent être obtenus auprès de l’Office fédéral des constructions et de la
-logistique, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch.
-(voir RO 2002 4224, 2005 2351, 2006 4905, 2008 5087, 2009 4735, 2010 4283).
-Cet appendice et ses modifications ne sont publiés ni dans le RO, ni dans le RS.
-Des tirés à part peuvent être obtenus auprès de l’Office fédéral des constructions et de la
-logistique, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch.
-(voir RO 2002 4224, 2005 2351, 2006 4905, 2007 6829, 2008 5087, 2009 4735).
-Cet appendice et ses modifications ne sont publiés ni dans le RO, ni dans le RS.
-Des tirés à part peuvent être obtenus auprès de l’Office fédéral des constructions et de la
-logistique, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch.
-(voir RO 2002 4224, 2008 5087).
+Cet appendice et ses mod. ne sont publiés ni au RO ni au RS. Des tirés à part peuvent être
+obtenus auprès de l’Office fédéral des constructions et de la logistique, Vente des
+publications fédérales, 3003 Berne, www.bundespublikationen.ch (voir RO 2002 4224,
+2005 2351, 2006 4905, 2008 5087, 2009 4735, 2010 4283, 2012 6533).
+Cet appendice et ses mod. ne sont publiés ni au RO ni au RS. Des tirés à part peuvent être
+obtenus auprès de l’Office fédéral des constructions et de la logistique, Vente des
+publications fédérales, 3003 Berne, www.bundespublikationen.ch (voir RO 2002 4224,
+2005 2351, 2006 4905, 2007 6829, 2008 5087, 2009 4735, 2012 6533).
+Cet appendice et ses mod. ne sont publiés ni au RO ni au RS. Des tirés à part peuvent être
+obtenus auprès de l’Office fédéral des constructions et de la logistique, Vente des
+publications fédérales, 3003 Berne, www.bundespublikationen.ch (voir RO 2002 4224,
+2008 5087).
