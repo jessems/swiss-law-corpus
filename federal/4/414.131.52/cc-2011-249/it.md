@@ -4,8 +4,8 @@ sr: "414.131.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/249"
 title: "Ordinanza del PF di Zurigo del 30 novembre 2010 sull'ammissione agli studi del PF di Zurigo (Ordinanza sull'ammissione al PF di Zurigo)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/249/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-249-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/249/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-249-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del PF di Zurigo
 414.131.52
 
 (Ordinanza sull’ammissione al PF di Zurigo)
-del 30 novembre 2010 (Stato 1° gennaio 2011)
+del 30 novembre 2010 (Stato 1° gennaio 2013)
 
 La direzione del PF di Zurigo (direzione),
 visto l’articolo 16 della legge del 4 ottobre 19911 sui PF,
@@ -138,7 +138,7 @@ medico di fiducia. La decisione di negare l’ammissione per incapacità di stud
 dovuta a motivi psichici è presa dalla direzione su proposta del rettore.
 2
 
-O sull’ammissione al PFZ
+Ordinanza sull’ammissione al PF di Zurigo
 
 414.131.52
 
@@ -283,7 +283,7 @@ Attestato d’immatricolazione
 del PF di Zurigo deve dimostrare, su richiesta, presentando la tessera del PF di
 4
 
-O sull’ammissione al PFZ
+Ordinanza sull’ammissione al PF di Zurigo
 
 414.131.52
 
@@ -413,7 +413,7 @@ dei seguenti attestati svizzeri di studi preuniversitari:
 
 RS 414.138.1
 
-O sull’ammissione al PFZ
+Ordinanza sull’ammissione al PF di Zurigo
 
 414.131.52
 
@@ -437,8 +437,8 @@ bachelor o diploma di una scuola universitaria professionale (SUP) riconosciuta 
 
 e.
 
-diploma di una scuola tecnica superiore (STS) con un titolo di scuola universitaria professionale (titolo SUP) riconosciuto dall’Ufficio federale della
-formazione professionale e della tecnologia (UFFT);
+diploma di una scuola tecnica superiore (STS) con un titolo di scuola universitaria professionale (titolo SUP) riconosciuto dalla Segretaria di Stato per la
+formazione, la ricerca e l’innovazione (SEFRI)8;
 
 f.
 
@@ -466,6 +466,8 @@ dei seguenti attestati esteri di studi preuniversitari:
 
 8
 
+9
+
 a.
 
 attestato di una scuola media superiore di formazione generale corrispondente a una maturità liceale svizzera per quanto riguarda lo scopo, l’approfondimento e l’ampiezza della formazione, sempre che le condizioni di cui
@@ -473,24 +475,28 @@ all’articolo 25 siano soddisfatte completamente;
 
 b.
 
-inoltre, per gli studenti provenienti da Stati che hanno ratificato la convenzione dell’11 aprile 19978 sul riconoscimento delle qualifiche relative
+inoltre, per gli studenti provenienti da Stati che hanno ratificato la convenzione dell’11 aprile 19979 sul riconoscimento delle qualifiche relative
 all’insegnamento superiore nella regione europea:
 1. bachelor, diploma, licenza o esame di Stato di una scuola universitaria
 (primo titolo di fine studio universitario),
 2. diploma di una scuola media superiore di formazione generale che soddisfa solo in parte le condizioni di cui alla lettera a, con l’aggiunta di un
 certificato attestante che il candidato ha seguito due anni di studi
 secondo il piano di studi ordinario e superato tutti gli esami pertinenti in
-una scuola universitaria estera; l’ammissione senza esame è limitata in
-questo caso all’indirizzo di studio seguito finora;
 
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
 RS 0.414.8
 
 7
 
 414.131.52
-c.
 
 Scuola universitaria
+
+una scuola universitaria estera; l’ammissione senza esame è limitata in
+questo caso all’indirizzo di studio seguito finora;
+c.
 
 inoltre, per gli studenti provenienti da altri Stati: bachelor, diploma, licenza
 o esame di stato di una scuola universitaria estera nelle discipline matematica, scienze naturali, ingegneria o medicina (primo titolo di fine studio universitario).
@@ -556,13 +562,13 @@ Esame di ammissione e corso di preparazione al PF di Losanna
 
 cesso il cours de mathématiques spéciales (CMS) è ammesso senza esame agli studi
 di bachelor del PF di Zurigo, nella misura in cui il PF di Zurigo avrebbe preso la
-stessa decisione in merito all’ammissione. Negli altri casi sono richiesti esami complementari.
 8
 
-O sull’ammissione al PFZ
+Ordinanza sull’ammissione al PF di Zurigo
 
 414.131.52
 
+stessa decisione in merito all’ammissione. Negli altri casi sono richiesti esami complementari.
 2 Può essere richiesta l’attestazione di sufficienti conoscenze di tedesco.
 
 Sezione 3: Ammissione con esame
@@ -575,7 +581,7 @@ Modalità dell’esame di ammissione
 rato. Definisce le materie d’esame d’intesa col PF di Losanna.
 2 Le materie d’esame sono conformi agli obiettivi degli studi definiti nell’ordinanza
 
-del 15 febbraio 19959 sulla maturità e tengono conto delle esigenze particolari del
+del 15 febbraio 199510 sulla maturità e tengono conto delle esigenze particolari del
 PF di Zurigo.
 3 L’esame di ammissione si svolge in lingua tedesca, salvo che non verta su una
 
@@ -614,7 +620,7 @@ Ammissione con esame completo
 Chi non soddisfa nessuna delle condizioni di cui all’articolo 28 è ammesso agli studi
 di bachelor del PF di Zurigo soltanto se supera l’esame di ammissione completo.
 
-9
+10
 
 RS 413.11
 
@@ -631,13 +637,13 @@ oltre alle condizioni di cui agli articoli 23–29, le condizioni rette:
 a.
 
 dalle disposizioni della Convenzione sulle prestazioni dell’8 febbraio/11
-marzo 201101 tra il PF di Zurigo e il Dipartimento federale della difesa, della
+marzo 201111 tra il PF di Zurigo e il Dipartimento federale della difesa, della
 protezione della popolazione e dello sport per il ciclo di studi bachelor in
 scienze statali (ufficiale di carriera); e
 
 b.
 
-dall’articolo 4 capoversi 2 e 3 dell’ordinanza del 24 settembre 200411 concernente l’Accademia militare presso il Politecnico federale di Zurigo.
+dall’articolo 4 capoversi 2 e 3 dell’ordinanza del 24 settembre 200412 concernente l’Accademia militare presso il Politecnico federale di Zurigo.
 
 Capitolo 4: Ammissione agli studi di master
 Art. 31
@@ -676,8 +682,8 @@ l’emanazione di condizioni di ammissione specifiche.
 
 cicli di studio master di sua competenza. Definisce in particolare:
 
-10
 11
+12
 
 10
 
@@ -697,7 +703,7 @@ Disponibile in Internet (unicamente in tedesco) all’indirizzo:
 www.rechtssammlung.ethz.ch (RSETHZ 801.1)
 RS 414.131.1
 
-O sull’ammissione al PFZ
+Ordinanza sull’ammissione al PF di Zurigo
 
 d.
 
@@ -822,7 +828,7 @@ ammesso come uditore. Non sussiste alcuna pretesa all’ammissione.
 
 12
 
-O sull’ammissione al PFZ
+Ordinanza sull’ammissione al PF di Zurigo
 
 414.131.52
 
@@ -847,7 +853,7 @@ gli uditori.
 
 aperti a tutti o ammetterli soltanto se attestano di possedere le conoscenze necessarie
 e se i locali, le attrezzature e il rapporto numerico tra studenti e corpo docente lo
-consentono.12 Le restrizioni specifiche per l’ammissione degli uditori sono pubblicate nel programma dei corsi.
+consentono.13 Le restrizioni specifiche per l’ammissione degli uditori sono pubblicate nel programma dei corsi.
 5 In caso di mancato accordo con i docenti competenti, il rettore decide in merito
 
 all’ammissione ai rispettivi corsi.
@@ -880,7 +886,7 @@ dello stesso indirizzo di studio del PF di Zurigo.
 dal proseguimento degli studi in un determinato ciclo perché non hanno superato le
 verifiche delle prestazioni o non hanno rispettato i termini relativi agli studi e presentano una domanda di ammissione al PF di Zurigo si applicano i principi seguenti:
 
-12
+13
 
 a.
 
@@ -971,7 +977,7 @@ b.
 la riammissione è possibile soltanto se il titolo di fine studio può essere conseguito entro i termini di cui alla lettera a. Il calcolo è effettuato sulla base di
 30 crediti ECTS per semestre;
 
-O sull’ammissione al PFZ
+Ordinanza sull’ammissione al PF di Zurigo
 
 414.131.52
 
@@ -979,7 +985,7 @@ c.
 
 se in un ciclo di studio bachelor deve essere sostenuto l’esame del corso di
 base, la riammissione è possibile soltanto se possono essere mantenuti i termini per l’esame del corso di base di cui all’articolo 20 dell’ordinanza del
-10 settembre 200213 sulle verifiche delle prestazioni al PFZ. I termini decorrono dall’inizio del ciclo di studio bachelor. Essi non vengono interrotti con
+10 settembre 200214 sulle verifiche delle prestazioni al PFZ. I termini decorrono dall’inizio del ciclo di studio bachelor. Essi non vengono interrotti con
 l’abbandono del PF di Zurigo;
 
 d.
@@ -1030,7 +1036,7 @@ sizioni pertinenti dei regolamenti dei singoli cicli di studio.
 
 superato le verifiche delle prestazioni, compresi interi blocchi di esami, le sosten-
 
-13
+14
 
 RS 414.135.1
 
@@ -1094,7 +1100,7 @@ notifica.
 
 16
 
-O sull’ammissione al PFZ
+Ordinanza sull’ammissione al PF di Zurigo
 
 414.131.52
 
@@ -1103,7 +1109,7 @@ Art. 47
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 10 settembre 200214 sull’ammissione al PFZ è abrogata.
+L’ordinanza del 10 settembre 200215 sull’ammissione al PFZ è abrogata.
 Art. 48
 
 Disposizione transitoria
@@ -1118,7 +1124,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-14
+15
 
 [RU 2003 3053, 2004 4255]
 
