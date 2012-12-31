@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Bundesgesetz vom 8. Oktober 1999 über die Förderung der Universitäten und über die Zusammenarbeit im Hochschulbereich (Universitätsförderungsgesetz, UFG)"
 short: "UFG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und über die Zusammenarbeit im Hochschulbereich
 414.20
 
 (Universitätsförderungsgesetz, UFG)
-vom 8. Oktober 1999 (Stand am 1. Januar 2012)
+vom 8. Oktober 1999 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 63a Absätze 2 und 4 der Bundesverfassung1,
@@ -232,17 +232,16 @@ Akkreditierung prüft.
 3 Die Zusammenarbeitsvereinbarung regelt die Einzelheiten, insbesondere die Orga-
 
 nisation und die Finanzierung.
+4 Der Bund trägt höchstens 50 Prozent des beitragsberechtigten Aufwands für die
+
+Überwachung der Qualitätssicherung und für die Akkreditierung.
 
 3
 
 414.20
+Art. 8
 
 Hochschule
-
-4 Der Bund trägt höchstens 50 Prozent des beitragsberechtigten Aufwands für die
-
-Überwachung der Qualitätssicherung und für die Akkreditierung.
-Art. 8
 
 Zusammenarbeit mit dem gemeinsamen Organ der Leitungen
 der schweizerischen universitären Hochschulen
@@ -307,21 +306,20 @@ ihre Eingliederung in eine bestehende Universität nicht zweckmässig ist.
 
 3 Finanzhilfen können an Universitäten oder Institutionen gewährt werden, die:
 
-a.
-
 4
 
-qualitativ hochstehende Leistungen erbringen, die vom Organ für Qualitätssicherung überprüft und von der Schweizerischen Universitätskonferenz
-anerkannt sind;
+a.
 
-Universitätsförderungsgesetz
-
-414.20
+qualitativ hochstehende Leistungen erbringen, die vom Organ für Qualitätssicherung überprüft und von der Schweizerischen Universitätskonferenz anerkannt sind;
 
 b.
 
 sich in die von der Schweizerischen Universitätskonferenz vorgeschlagene
 Arbeitsteilung einfügen;
+
+Universitätsförderungsgesetz
+
+414.20
 
 c.
 
@@ -432,10 +430,9 @@ Art. 176
 
 Feste Beiträge an Institutionen
 
-Das Staatssekretariat für Bildung und Forschung7 kann mit beitragsberechtigten
-Institutionen Leistungsverträge abschliessen und ihnen an Stelle von Beiträgen nach
-Artikel 15 feste Beträge an den Betriebsaufwand ausrichten. Dieser Betrag darf
-45 Prozent der tatsächlichen Betriebsaufwendungen nicht übersteigen.
+Das Staatssekretariat für Bildung, Forschung und Innovation7 kann mit beitragsberechtigten Institutionen Leistungsverträge abschliessen und ihnen an Stelle von
+Beiträgen nach Artikel 15 feste Beträge an den Betriebsaufwand ausrichten. Dieser
+Betrag darf 45 Prozent der tatsächlichen Betriebsaufwendungen nicht übersteigen.
 
 6
 
@@ -446,8 +443,8 @@ Artikel 15 feste Beträge an den Betriebsaufwand ausrichten. Dieser Betrag darf
 Fassung gemäss Anh. Ziff. II 3 des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
 (AS 2003 187; BBl 2001 3845).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Ausdruck gemäss Ziff. I 10 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655).
 
 Universitätsförderungsgesetz
 
@@ -501,9 +498,24 @@ Berechnung und Auszahlungsverfahren
 kann für alle Investitionsarten eine pauschale Berechnungsmethode vorsehen. Für
 Bauten werden die Höchstansätze je Quadratmeter Nutzfläche vorgesehen.
 2 Der Bundesrat regelt das Auszahlungsverfahren.
-3 Das Eidgenössische Departement des Innern (Departement) entscheidet über die
+3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung9 entscheidet über die Gesuche um Investitionsbeiträge. Es kann den Entscheid dem
+zuständigen Bundesamt übertragen, wenn der Betrag 5 Millionen Franken nicht
+übersteigt.
 
-Gesuche um Investitionsbeiträge. Es kann den Entscheid dem zuständigen Bundesamt übertragen, wenn der Betrag 5 Millionen Franken nicht übersteigt.
+8
+
+9
+
+Fassung gemäss Ziff. II 5 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Ausdruck gemäss Ziff. I 10 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+7
+
+414.20
+
+Hochschule
 
 5. Abschnitt: Projektgebundene Beiträge
 Art. 20
@@ -512,18 +524,7 @@ Grundsatz
 
 Der Bund unterstützt im Rahmen der bewilligten Kredite Kooperationsprojekte sowie
 Innovationen von gesamtschweizerischer Bedeutung. Er kann auch solche anregen.
-
-8
-
-Fassung gemäss Ziff. II 5 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-
-7
-
-414.20
 Art. 21
-
-Hochschule
 
 Beitragsregeln und Verfahren
 
@@ -561,9 +562,9 @@ sen.
 
 der betroffenen universitären Hochschulen vor dem Vertragsschluss an.
 4 Zu wichtigen Fragen hört er auch die Studierenden an.
-5 Er kann seine Vertragsschlusskompetenz an das Departement delegieren, wenn ein
+5 Er kann seine Vertragsschlusskompetenz an das Eidgenössische Departement für
 
-solches Abkommen ausschliesslich fachtechnische Bestimmungen enthält.
+Wirtschaft, Bildung und Forschung delegieren, wenn ein solches Abkommen ausschliesslich fachtechnische Bestimmungen enthält.
 6 Die Bundesversammlung bewilligt dafür mit einfachem Bundesbeschluss die Kre-
 
 dite.
@@ -575,27 +576,22 @@ Art. 23
 Vollzug
 
 Der Bundesrat vollzieht dieses Gesetz und erlässt die Ausführungsbestimmungen.
-Art. 24
-
-Aufhebung bisherigen Rechts
-
-Das Hochschulförderungsgesetz vom 22. März 19919 wird aufgehoben.
-
-9
-
 8
-
-[AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
 
 Universitätsförderungsgesetz
 
-Art. 25
+Art. 24
 
 414.20
 
+Aufhebung bisherigen Rechts
+
+Das Hochschulförderungsgesetz vom 22. März 199110 wird aufgehoben.
+Art. 25
+
 Änderung bisherigen Rechts
 
-…10
+…11
 
 2. Abschnitt: Einführungs- und Übergangsbestimmungen
 Art. 26
@@ -610,24 +606,26 @@ Vertragswerk beigetreten sind.
 2 Wenn die Schweizerische Universitätskonferenz ihre Aufgaben nicht aufnehmen
 
 oder erfüllen kann, trifft der Bundesrat Massnahmen für die Ausrichtung der Finanzhilfen.
-Art. 27 und 2811
+Art. 27 und 2812
 
 3. Abschnitt: Referendum, Inkrafttreten und Geltungsdauer
 Art. 29
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Das Gesetz gilt bis zum 31. Dezember 2007.
 3 Der Bundesrat bestimmt das Inkrafttreten.
-4 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2011 verlängert.12
-5 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2016 verlängert.13
+4 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2011 verlängert.13
+5 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2016 verlängert.14
 
-Datum des Inkrafttretens: 1. April 200014
+Datum des Inkrafttretens: 1. April 200015
 
 10
 11
 12
 13
 14
+15
 
+[AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
 Die Änderung kann unter AS 2000 948 konsultiert werden.
 Aufgehoben durch Ziff. II 18 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
