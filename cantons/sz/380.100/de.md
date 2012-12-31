@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.100"
 title: "Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83072/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/83073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16821"
 format: "pdf-layout"
 ---
@@ -106,7 +106,7 @@ Dem zuständigen Departement obliegen:
 
 ## 3. Sozialhilfe der Gemeinden
 
-###### § 11 Aufgaben
+###### § 11[^3] Aufgaben
 
 <sup>1</sup> Die Gemeinden sorgen dafür, dass Hilfesuchenden die nötige und fachgerechte Sozialhilfe zuteil wird.
 
@@ -117,9 +117,9 @@ Dem zuständigen Departement obliegen:
 - c) Vermittlung von Spezialhilfen;
 - d) Vermittlung wirtschaftlicher Hilfe;
 - e) Abklärungen für die Rechtspflege;
-- f) Vollzug von Aufträgen und Anordnungen der Fürsorge- und Vormundschaftsbehörden und Zusammenarbeit mit anderen Behörden.
+- f) Vollzug von Aufträgen und Anordnungen der Fürsorge- sowie der Kindes- und Erwachsenenschutzbehörden und Zusammenarbeit mit anderen Behörden.
 
-###### § 12[^3] Organisation
+###### § 12[^4] Organisation
 
 <sup>1</sup> Die Sozialhilfe der Gemeinden wird gewährt durch:
 
@@ -214,17 +214,17 @@ Begründet der Hilfsempfänger innerhalb des Kantons einen neuen Unterstützungs
 
 <sup>3</sup> Die Verwaltungskosten für die Vollstreckung von Unterhaltsansprüchen im Sinne von Art. 290 ZGB können dem Zahlungspflichtigen auferlegt werden.
 
-###### § 25[^4] Rückerstattung
+###### § 25[^5] Rückerstattung
 
 <sup>1</sup> Wer wirtschaftliche Hilfe in Anspruch genommen hat, ist zur Rückerstattung verpflichtet, wenn er durch unwahre Angaben Leistungen erwirkt hat, oder wenn er finanziell in besonders günstige Verhältnisse gelangt ist.
 
-<sup>2</sup> Der Rückerstattungsanspruch erstreckt sich auf die Leistungen, die der Hilfsempfänger für sich selbst, seinen Ehegatten während der Ehe und seine Kinder während ihrer Unmündigkeit erhalten hat.
+<sup>2</sup> Der Rückerstattungsanspruch erstreckt sich auf die Leistungen, die der Hilfsempfänger für sich selbst, seinen Ehegatten während der Ehe und seine Kinder während ihrer Minderjährigkeit erhalten hat.
 
 <sup>3</sup> Gegenüber Erben von Personen, die wirtschaftliche Hilfe bezogen haben, erstreckt sich die Rückerstattungspflicht höchstens auf die empfangene Erbschaft unter Berücksichtigung des Verwandtschaftsgrades und der persönlichen Beziehungen zum Erblasser.
 
 <sup>3a</sup> Wirtschaftliche Hilfe, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung oder eines Dritten gewährt worden ist und für die rückwirkend Nachzahlungen entrichtet werden, ist zurückzuerstatten. Das Vorschuss leistende Gemeinwesen kann bei der Versicherung oder beim Dritten die direkte Auszahlung der Nachzahlung im Umfang der geleisteten Vorschüsse verlangen.
 
-<sup>4</sup> Wirtschaftliche Hilfe, die jemand für sich während seiner Unmündigkeit oder bis zum Abschluss einer ordentlichen Ausbildung genossen hat, muss der Empfänger nicht zurückerstatten.
+<sup>4</sup> Wirtschaftliche Hilfe, die jemand für sich während seiner Minderjährigkeit oder bis zum Abschluss einer ordentlichen Ausbildung genossen hat, muss der Empfänger nicht zurückerstatten.
 
 <sup>5</sup> Der Rückerstattungsanspruch ist unverzinslich und erlischt nach 20 Jahren, vom Zeitpunkt der letzten bezogenen Hilfe angerechnet.
 
@@ -244,11 +244,11 @@ Verwandtenunterstützungen und Rückerstattungen sind von der Behörde des koste
 
 # IV. Heime und andere Betriebe
 
-###### §§ 28 -32[^5]
+###### §§ 28 -32[^6]
 
 # V. Kostentragung
 
-###### § 33[^6] Gemeinden
+###### § 33[^7] Gemeinden
 
 <sup>1</sup> Die Gemeinden tragen die Kosten:
 
@@ -285,9 +285,9 @@ Gegen Verfügungen der Fürsorgebehörde kann Beschwerde an den Regierungsrat er
 
 ###### § 38 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die öffentliche Fürsorge vom 7. April 1965[^7] und die dazugehörende Vollziehungsverordnung vom 20. September 1965[^8] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die öffentliche Fürsorge vom 7. April 1965[^8] und die dazugehörende Vollziehungsverordnung vom 20. September 1965[^9] aufgehoben.
 
-###### § 39[^9] Übergangsbestimmungen
+###### § 39[^10] Übergangsbestimmungen
 
 Mit dem Inkrafttreten dieses Gesetzes gehen die Hilfspflicht und die Kostentragung für wirtschaftliche Hilfe an bisher unterstützte Personen auf das nach neuem Gesetz zuständige Gemeinwesen über.
 
@@ -297,15 +297,16 @@ Mit dem Inkrafttreten dieses Gesetzes gehen die Hilfspflicht und die Kostentragu
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^10]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^11]
 
-[^1]: GS 17-435 mit Änderungen vom 27. Januar 1994 (GS 18-508), vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-41) und vom 28. März 2007 (SEG, GS 21-124b).
+[^1]: GS 17-435 mit Änderungen vom 27. Januar 1994 (GS 18-508), vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-41), vom 28. März 2007 (SEG, GS 21-124b) und vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14g).
 [^2]: Angenommen in der Volksabstimmung vom 4. Dezember 1983 mit 12 026 Ja gegen 9338 Nein (Abl 1983 1061).
-[^3]: Abs. 2 neu eingefügt am 28. März 2007.
-[^4]: Abs. 3a neu eingefügt am 28. März 2007.
-[^5]: Aufgehoben am 28. März 2007.
-[^6]: Abs. 1 Bst. c aufgehoben am 28. März 2007.
-[^7]: GS 15-77, 16-144.
-[^8]: GS 15-163.
-[^9]: Abs. 2 am 27. Januar 1994 aufgehoben.
-[^10]: 1. Januar 1985 (GS 17-442); Änderungen vom 27. Januar 1994 am 1. Januar 1996 (GS 18-509), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970) und vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2051) in Kraft getreten.
+[^3]: Abs. 2 Bst. f in der Fassung vom 14. September 2011.
+[^4]: Abs. 2 neu eingefügt am 28. März 2007.
+[^5]: Abs. 3a neu eingefügt am 28. März 2007; Abs. 2 und 4 in der Fassung vom 14. September 2011.
+[^6]: Aufgehoben am 28. März 2007.
+[^7]: Abs. 1 Bst. c aufgehoben am 28. März 2007.
+[^8]: GS 15-77, 16-144.
+[^9]: GS 15-163.
+[^10]: Abs. 2 am 27. Januar 1994 aufgehoben.
+[^11]: 1. Januar 1985 (GS 17-442); Änderungen vom 27. Januar 1994 am 1. Januar 1996 (GS 18-509), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2051) und vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962) in Kraft getreten.
