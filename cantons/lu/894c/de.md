@@ -3,201 +3,140 @@ jurisdiction: "LU"
 number: "894c"
 title: "Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/180952/de"
+version: "2013-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/894c/versions/2736/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32112"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 894c
-Beschluss
-über die Beitragsansätze in sozialen Einrichtungen
-gemäss § 2 des Gesetzes über soziale Einrichtungen
+894c
+
+Beschluss<br>über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen
+
 (Beitragsbeschluss)
-vom 11. Dezember 2007* (Stand 1. Januar 2011)
+
+vom 11.12.2007 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 5 Absatz 2b des Gesetzes über soziale Einrichtungen vom 19. März 2007 1,
+
+gestützt auf § 5 Absatz 2b des Gesetzes über soziale Einrichtungen vom 19. März 2007[^1],
+
 auf Antrag des Gesundheits- und Sozialdepartementes,
+
 beschliesst:
 
-I. Allgemeines
-§1
-Inhalt
-Der Beschluss regelt
-a. das Kostgeld und den Selbstbehalt der Gemeinden in anerkannten stationären und
-heimähnlichen Einrichtungen für Kinder und Jugendliche, in anerkannten stationären Therapie- und Rehabilitationsangeboten im Suchtbereich und in anerkannten
-Sonderschulinternaten (§ 2 Abs. 1a, c und d des Gesetzes über soziale Einrichtungen),
-b. die Kostenbeteiligung in anerkannten stationären Einrichtungen sowie in anerkannten Werk-, Beschäftigungs- und Tagesstätten für erwachsene Personen mit Behinderungen (§ 2 Abs. 1b des Gesetzes über soziale Einrichtungen).
-§2
+# 1 Allgemeines
 
-Geltungsbereich
-Die Beiträge gelten für betreuungsbedürftige Personen mit Wohnsitz im Kanton Luzern.
+###### § 1 Inhalt
 
-1
+<sup>1</sup> Der Beschluss regelt
 
-* G 2007 558
-1
-G 2007 297 (SRL Nr. 894). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+- a. das Kostgeld und den Selbstbehalt der Gemeinden in anerkannten stationären und heimähnlichen Einrichtungen für Kinder und Jugendliche, in anerkannten stationären Therapie- und Rehabilitationsangeboten im Suchtbereich und in anerkannten Sonderschulinternaten (§ 2 Abs. 1a, c und d des Gesetzes über soziale Einrichtungen),
+- b. die Kostenbeteiligung in anerkannten stationären Einrichtungen sowie in anerkannten Werk-, Beschäftigungs- und Tagesstätten für erwachsene Personen mit Behinderungen (§ 2 Abs. 1b des Gesetzes über soziale Einrichtungen).
 
-2
+###### § 2 Geltungsbereich
 
-Nr. 894c
+<sup>1</sup> Die Beiträge gelten für betreuungsbedürftige Personen mit Wohnsitz im Kanton Luzern.
 
-2
+<sup>2</sup> Für betreuungsbedürftige Personen aus anderen Kantonen ist die Interkantonale Vereinbarung für soziale Einrichtungen (IVSE) vom 20. September 2002[^2] massgebend.
 
-Für betreuungsbedürftige Personen aus anderen Kantonen ist die Interkantonale Vereinbarung für soziale Einrichtungen (IVSE) vom 20. September 2002 2 massgebend.
+# 2 Kinder, Jugendliche sowie erwachsene Personen ohne Behinderungen
 
-II. Kinder, Jugendliche sowie erwachsene Personen
-ohne Behinderungen
-§ 33
-1
+###### § 3 \* Kostgeld
 
-Kostgeld
-Das Kostgeld wird monatlich pauschal in Rechnung gestellt.
+<sup>1</sup> Das Kostgeld wird monatlich pauschal in Rechnung gestellt.
 
-2
+<sup>2</sup> Soweit ein Anspruch auf Hilflosenentschädigung und Kostgeldbeitrag der Invalidenversicherung besteht, erhöht sich das geschuldete Kostgeld um diesen Betrag.
 
-Soweit ein Anspruch auf Hilflosenentschädigung und Kostgeldbeitrag der Invalidenversicherung besteht, erhöht sich das geschuldete Kostgeld um diesen Betrag.
+###### § 3a \* Stationäre und heimähnliche Einrichtungen für Kinder und Jugendliche
 
-§ 3a4
+<sup>1</sup> Das Kostgeld in anerkannten stationären und heimähnlichen Einrichtungen für Kinder und Jugendliche beträgt 900 Franken pro Person und Monat.
 
-Stationäre und heimähnliche Einrichtungen für Kinder und Jugendliche
-Das Kostgeld in anerkannten stationären und heimähnlichen Einrichtungen für Kinder
-und Jugendliche beträgt 900 Franken pro Person und Monat.
-1
+<sup>2</sup> Das Kostgeld wird in den Monaten, in welchen der Ein- oder der Austritt liegt, tageweise erhoben und beträgt 30 Franken pro Kalendertag.
 
-2
-Das Kostgeld wird in den Monaten, in welchen der Ein- oder der Austritt liegt, tageweise erhoben und beträgt 30 Franken pro Kalendertag.
+###### § 3b \* Sonderschulinternate
 
-§ 3b5
+<sup>1</sup> Das Kostgeld in anerkannten Sonderschulinternaten beträgt pro Person und Monat.
 
-Sonderschulinternate
-Das Kostgeld in anerkannten Sonderschulinternaten beträgt pro Person und Monat.
-a.
-bei 4 oder 5 Übernachtungen in der Woche
-Fr. 120.–
-b.
-bei 3 Übernachtungen in der Woche
-Fr. 90.–
-c.
-bei 2 Übernachtungen in der Woche
-Fr. 60.–
-d.
-bei 1 Übernachtung in der Woche
-Fr. 30.–
-1
+- a. bei 4 oder 5 Übernachtungen in der Woche
+- b. bei 3 Übernachtungen in der Woche
+- c. bei 2 Übernachtungen in der Woche
+- d. bei 1 Übernachtung in der Woche
 
-2
+<sup>2</sup> Treten Kinder und Jugendliche während des Schuljahres in ein anerkanntes Sonderschulinternat ein oder aus einem solchen aus, wird der Ein- oder Austrittsmonat anteilsmässig in Rechnung gestellt.
 
-Treten Kinder und Jugendliche während des Schuljahres in ein anerkanntes Sonderschulinternat ein oder aus einem solchen aus, wird der Ein- oder Austrittsmonat anteilsmässig in Rechnung gestellt.
-3
+<sup>3</sup> Der Kostgeld- und Betreuungsbeitrag für die Sonderschulung richtet sich nach der Schulgeldverordnung vom 11. Dezember 2007[^3].
 
-Der Kostgeld- und Betreuungsbeitrag für die Sonderschulung richtet sich nach der
-Schulgeldverordnung vom 11. Dezember 20076.
+###### § 3c \* Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich
 
-2
+<sup>1</sup> Das Kostgeld in stationären Therapie- und Rehabilitationsangeboten im Suchtbereich beträgt 900 Franken pro Person und Monat.
 
-SRL Nr. 896
-Fassung gemäss Änderung vom 2. März 2010, in Kraft seit dem 1. Januar 2010 (G 2010 41).
-Eingefügt durch Änderung vom 2. März 2010, in Kraft seit dem 1. Januar 2010 (G 2010 41).
-5
-Eingefügt durch Änderung vom 2. März 2010, in Kraft seit dem 1. Januar 2010 (G 2010 41).
-6
-SRL Nr. 544
-3
-4
+<sup>2</sup> Das Kostgeld wird in den Monaten, in welchen der Ein- oder der Austritt liegt, tageweise erhoben und beträgt 30 Franken pro Kalendertag.
 
-Nr. 894c
+###### § 4 Selbstbehalt der Gemeinde
 
-3
+<sup>1</sup> Der Selbstbehalt der Wohnsitzgemeinde von Kindern und Jugendlichen sowie von erwachsenen Personen ohne Behinderungen in anerkannten stationären und heimähnlichen Einrichtungen für Kinder und Jugendliche, in stationären Therapie- und Rehabilitationsangeboten im Suchtbereich und in Sonderschulinternaten beträgt 20 Franken pro Person und Kalendertag.
 
-§ 3c 7
+# 3 Erwachsene Personen mit Behinderungen
 
-Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich
-Das Kostgeld in stationären Therapie- und Rehabilitationsangeboten im Suchtbereich
-beträgt 900 Franken pro Person und Monat.
+###### § 5 \* Kostenbeteiligung
 
-1
+<sup>1</sup> Die Höhe der Kostenbeteiligung von erwachsenen Personen mit Behinderungen in anerkannten stationären Einrichtungen sowie in Werk-, Beschäftigungs- und Tagesstätten, die keinen Lohn ausrichten, beträgt pro Person und Tag
 
-2
+- a. ohne besonderen Pflegebedarf (keine Hilflosenentschädigung)
+- b. mit geringem Pflegebedarf (Entschädigung für Hilflosigkeit leichten Grades)
+- c. mit mittlerem Pflegebedarf (Entschädigung für Hilflosigkeit mittleren Grades)
+- d. mit hohem Pflegebedarf (Entschädigung für Hilflosigkeit schweren Grades)
 
-Das Kostgeld wird in den Monaten, in welchen der Ein- oder der Austritt liegt, tageweise erhoben und beträgt 30 Franken pro Kalendertag.
+###### § 6 Ermässigung
 
-§4
+<sup>1</sup> Kann die Kostenbeteiligung von erwachsenen Personen mit Behinderungen mit Eigenmitteln der betreuungsbedürftigen Person und den Leistungen der Sozialversicherung nicht gedeckt werden, kann die Höhe der Kostenbeteiligung ermässigt werden. Die Kostenbeteiligung darf 37 Franken pro Person und Tag nicht unterschreiten. \*
 
-Selbstbehalt der Gemeinde
-Der Selbstbehalt der Wohnsitzgemeinde von Kindern und Jugendlichen sowie von erwachsenen Personen ohne Behinderungen in anerkannten stationären und heimähnlichen
-Einrichtungen für Kinder und Jugendliche, in stationären Therapie- und Rehabilitationsangeboten im Suchtbereich und in Sonderschulinternaten beträgt 20 Franken pro Person
-und Kalendertag.
+<sup>2</sup> Daueraufenthalterinnen und -aufenthaltern gewährt die anerkannte soziale Einrichtung bei Abwesenheit eine angemessene Ermässigung der Kostenbeteiligung.
 
-III. Erwachsene Personen mit Behinderungen
-§ 58
+###### § 7 Kostenbeteiligungsordnung
 
-Kostenbeteiligung
-Die Höhe der Kostenbeteiligung von erwachsenen Personen mit Behinderungen in anerkannten stationären Einrichtungen sowie in Werk-, Beschäftigungs- und Tagesstätten,
-die keinen Lohn ausrichten, beträgt pro Person und Tag
-ohne besonderen Pflegebedarf
-(keine Hilflosenentschädigung)
-Fr. 112.–
-mit geringem Pflegebedarf
-(Entschädigung für Hilflosigkeit leichten Grades)
-Fr. 124.–
-mit mittlerem Pflegebedarf
-(Entschädigung für Hilflosigkeit mittleren Grades)
-Fr. 141.–
-mit hohem Pflegebedarf
-(Entschädigung für Hilflosigkeit schweren Grades)
-Fr. 159.–
+<sup>1</sup> Jede anerkannte soziale Einrichtung erlässt eine Kostenbeteiligungsordnung, die insbesondere die Höhe der Kostenbeteiligung und die Taxen bei Spital- und Ferienaufenthalten sowie bei besonderen Verhältnissen, wie reduzierter Betreuung, festlegt. Im Weiteren sind darin die Grundsätze für die Ermässigung der Kostenbeteiligung gemäss § 6 zu regeln.
 
-§6
+<sup>2</sup> Die Kostenbeteiligungsordnung bedarf der Anerkennung durch die Kommission für soziale Einrichtungen.
 
-Ermässigung
-Kann die Kostenbeteiligung von erwachsenen Personen mit Behinderungen mit Eigenmitteln der betreuungsbedürftigen Person und den Leistungen der Sozialversicherung nicht gedeckt werden, kann die Höhe der Kostenbeteiligung ermässigt werden. Die
-Kostenbeteiligung darf 37 Franken pro Person und Tag nicht unterschreiten. 9
-1
+# 4 Schlussbestimmungen
 
-2
-Daueraufenthalterinnen und -aufenthaltern gewährt die anerkannte soziale Einrichtung
-bei Abwesenheit eine angemessene Ermässigung der Kostenbeteiligung.
-7
-8
-9
+###### § 8 Aufhebung bisherigen Rechts
 
-Eingefügt durch Änderung vom 2. März 2010, in Kraft seit dem 1. Januar 2010 (G 2010 41).
-Fassung gemäss Änderung vom 30. November 2010, in Kraft seit dem 1. Januar 2011 (G 2010 313).
-Fassung gemäss Änderung vom 25. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 423).
+<sup>1</sup> Der Beschluss über die Kostgeldansätze in Heimen nach § 2 des Heimfinanzierungsgesetzes vom 1. Dezember 1989[^4] wird aufgehoben.
 
-4
+###### § 9 Inkrafttreten
 
-Nr. 894c
+<sup>1</sup> Der Beschluss tritt am 1. Januar 2008 in Kraft. Er ist zu veröffentlichen.
 
-§7
+G 2007 558
 
-Kostenbeteiligungsordnung
-Jede anerkannte soziale Einrichtung erlässt eine Kostenbeteiligungsordnung, die insbesondere die Höhe der Kostenbeteiligung und die Taxen bei Spital- und Ferienaufenthalten sowie bei besonderen Verhältnissen, wie reduzierter Betreuung, festlegt. Im Weiteren sind darin die Grundsätze für die Ermässigung der Kostenbeteiligung gemäss § 6 zu
-regeln.
-1
+# Änderungstabelle - nach Paragraf
 
-2
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | G 2007 558 |
+| § 3 | 02.03.2010 | 01.01.2010 | geändert | G 2010 41 |
+| § 3a | 02.03.2010 | 01.01.2010 | eingefügt | G 2010 41 |
+| § 3b | 02.03.2010 | 01.01.2010 | eingefügt | G 2010 41 |
+| § 3c | 02.03.2010 | 01.01.2010 | eingefügt | G 2010 41 |
+| § 5 | 27.11.2012 | 01.01.2013 | geändert | G 2012 326 |
+| § 6 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | G 2008 423 |
 
-Die Kostenbeteiligungsordnung bedarf der Anerkennung durch die Kommission für
-soziale Einrichtungen.
+# Änderungstabelle - nach Beschlussdatum
 
-IV. Schlussbestimmungen
-§8
-Aufhebung bisherigen Rechts
-Der Beschluss über die Kostgeldansätze in Heimen nach § 2 des Heimfinanzierungsgesetzes vom 1. Dezember 198910 wird aufgehoben.
-§9
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | G 2007 558 |
+| 25.11.2008 | 01.01.2009 | § 6 Abs. 1 | geändert | G 2008 423 |
+| 02.03.2010 | 01.01.2010 | § 3 | geändert | G 2010 41 |
+| 02.03.2010 | 01.01.2010 | § 3a | eingefügt | G 2010 41 |
+| 02.03.2010 | 01.01.2010 | § 3b | eingefügt | G 2010 41 |
+| 02.03.2010 | 01.01.2010 | § 3c | eingefügt | G 2010 41 |
+| 27.11.2012 | 01.01.2013 | § 5 | geändert | G 2012 326 |
 
-Inkrafttreten
-Der Beschluss tritt am 1. Januar 2008 in Kraft. Er ist zu veröffentlichen.
-
-Luzern, 11. Dezember 2007
-Im Namen des Regierungsrates
-Schultheiss: Yvonne Schärli-Gerig
-Staatsschreiber: Viktor Baumeler
-
-10
-
-G 1989 383 (SRL Nr. 894b)
+[^1]: SRL Nr. 894. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^2]: SRL Nr. 896
+[^3]: SRL Nr. 544
+[^4]: G 1989 383 (SRL Nr. 894b)
