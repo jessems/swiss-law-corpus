@@ -4,8 +4,8 @@ sr: "935.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/643"
 title: "Verordnung vom 26. November 2003 zum Bundesgesetz über die Förderung der Beherbergungswirtschaft"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/643/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-643-20100801-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/643/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-643-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Beherbergungswirtschaft
 
 935.121
 
-vom 26. November 2003 (Stand am 1. August 2010)
+vom 26. November 2003 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 20. Juni 20031 über die Förderung der
@@ -118,26 +118,26 @@ Genehmigung durch den Bundesrat. Die Genehmigung der entsprechenden Anträge
 ist vor der Beschlussfassung durch die Generalversammlung einzuholen.
 3 Die Verwaltung ist das geschäftsführende Organ der Gesellschaft. Sie hat dem Eid-
 
-genössischen Volkswirtschaftsdepartement (Departement) Einblick in die Geschäfte
-der Gesellschaft zu gewähren und ihm den Jahresbericht einzusenden.
-4 Als Kontrollstelle wird eine unabhängige und fachlich ausgewiesene Treuhand-
-
-gesellschaft gewählt. Die Wahl erfolgt durch die Generalversammlung im Einvernehmen mit dem Departement.
-5 Das Personal der Gesellschaft wird nach Obligationenrecht2 angestellt.3
-2
-3
+genössischen Departement für Wirtschaft, Bildung und Forschung (WBF)2 Einblick
+in die Geschäfte der Gesellschaft zu gewähren und ihm den Jahresbericht einzusenden.
 
 2
 
-SR 220
-Eingefügt durch Anhang 3 Ziff. 8 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
+2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 Förderung der Beherbergungswirtschaft. V
 
-Art. 9
-
 935.121
+
+4 Als Kontrollstelle wird eine unabhängige und fachlich ausgewiesene Treuhand-
+
+gesellschaft gewählt. Die Wahl erfolgt durch die Generalversammlung im Einvernehmen mit dem WBF.
+5 Das Personal der Gesellschaft wird nach Obligationenrecht3 angestellt.4
+
+Art. 9
 
 Verwaltung
 
@@ -181,21 +181,35 @@ die Erstellung des Geschäftsberichtes sowie die Vorbereitung der Generalversamm
 2 Die Verwaltung kann die Vorbereitung und die Ausführung ihrer Beschlüsse oder
 
 die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen. Sie hat für eine angemessene Berichterstattung an ihre Mitglieder zu sorgen.
-3 Die Verwaltung schlägt dem Departement den Präsidenten oder die Präsidentin zur
+3 Die Verwaltung schlägt dem WBF den Präsidenten oder die Präsidentin zur Wahl
 
-Wahl vor.
+vor.
 Art. 11
 
 Vollzug
 
-Das Departement ist mit dem Vollzug beauftragt.
+Das WBF ist mit dem Vollzug beauftragt.
 Art. 12
 
 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 23. Dezember 19664 zum Bundesgesetz über die
+Die Vollziehungsverordnung vom 23. Dezember 19665 zum Bundesgesetz über die
 Förderung des Hotel- und Kurortkredites wird aufgehoben.
+3
+4
+5
+
+SR 220
+Eingefügt durch Anhang 3 Ziff. 8 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+[AS 1966 1665, 1976 71, 1978 1717, 1993 1789, 2000 187 Art. 22 Abs. 1 Ziff. 24]
+
+3
+
+935.121
 Art. 13
+
+Dienstleistungsgewerbe
 
 Inkrafttreten
 
@@ -203,14 +217,9 @@ Diese Verordnung tritt am 15. Dezember 2003 in Kraft.
 
 4
 
-[AS 1966 1665, 1976 71, 1978 1717, 1993 1789, 2000 187 Art. 22 Abs. 1 Ziff. 24]
-
-3
+Förderung der Beherbergungswirtschaft. V
 
 935.121
-
-Dienstleistungsgewerbe
-
 Anhang
 
 Fremdenverkehrsgebiete
@@ -266,19 +275,17 @@ Im Kanton Zug
 
 Im Kanton Freiburg
 – die Gemeinden Bulle, Cerniat, Charmey, Châtel-Saint-Denis, Châtelsur-Montsalvens, Crésuz, Estavayer-le-Lac, Freiburg, Gruyères, HautIntyamon, Jaun, Meyriez, Muntelier, Murten, Plaffeien und Romont,
-– die an den Greyerzer-, Murten- und Neuenburgersee angrenzenden
-Gemeinden.
+– die an den Greyerzer-, Murten- und Neuenburgersee angrenzenden Gemeinden.
 
 10.
 
 Im Kanton Solothurn
 – die Gemeinden Balm bei Günsberg und Oberdorf.
-
-4
-
-Förderung der Beherbergungswirtschaft. V
+5
 
 935.121
+
+Dienstleistungsgewerbe
 
 11.
 
@@ -349,10 +356,4 @@ Im Kanton Jura
 – die Regionen Franches-Montagnes, Clos du Doubs und Baroche,
 – die Gemeinden St-Ursanne und Porrentruy.
 
-5
-
-935.121
-
 6
-
-Dienstleistungsgewerbe
