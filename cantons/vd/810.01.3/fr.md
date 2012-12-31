@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "810.01.3"
 title: "RÈGLEMENT précisant les conditions à remplir par les établissements sanitaires privés pour être reconnus d'intérêt public au sens de la loi du 5 décembre 1978 sur la planification et le financement des établissements sanitaires d'intérêt public"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/135569/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/135575/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24228"
 format: "pdf"
 ---
 
-Adopté le 08.10.2008, entrée en vigueur le 01.01.2010 - Etat au 01.01.2010 (en vigueur)
+Adopté le 08.10.2008, entrée en vigueur le 01.01.2010 - Etat au 01.01.2013 (en vigueur)
 
 RÈGLEMENT
 810.01.3
@@ -57,82 +57,78 @@ Barème applicable aux EMS
 Le barème de rémunération des directeurs d'EMS est établi sur la base de la taille de l'établissement (nombre de lits) et
 figure en annexe I, qui fait partie intégrante du présent arrêté.
 Art. 5
-Barème applicable aux hôpitaux
+Barème applicable aux hôpitaux2
 1
 Le barème de rémunération des directeurs et directeurs généraux d'hôpitaux est établi sur la base des critères mentionnés
 en annexe II et figure en annexe III ; ces deux annexes font partie intégrante du présent arrêté.
+2
+Les montants minimums indiqués dans l'annexe III sont indicatifs. Aucun directeur ou directeur général ne peut être
+rémunéré au-delà des montants maximums applicables.
 Art. 6
 Supplément temporaire pour tâche spéciale
 1
 L'établissement peut octroyer au directeur ou au directeur général un supplément temporaire de rémunération aux
 conditions suivantes :
-a.
-b.
-c.
-d.
-
-le montant du supplément ne peut pas dépasser de plus de 10% le plafond du barème applicable à
-l'établissement concerné ;
-l'octroi est lié à l'exécution d'une tâche spéciale, telle que la mise en œuvre d'une restructuration ou la
-gestion de difficultés institutionnelles majeures ;
-le supplément est accordé pour une durée limitée en principe à 6 mois ;
-l'octroi est soumis à l'autorisation du département.
-
+a. le montant du supplément ne peut pas dépasser de plus de 10% le plafond du barème applicable à l'établissement
+concerné ;
+b. l'octroi est lié à l'exécution d'une tâche spéciale, telle que la mise en œuvre d'une restructuration ou la gestion de
+difficultés institutionnelles majeures ;
+c. le supplément est accordé pour une durée limitée en principe à 6 mois ;
+d. l'octroi est soumis à l'autorisation du département.
 Art. 7
 Indexation
 1
 Les barèmes des annexes I et III sont indexés pour autant, et dans la même mesure, que les salaires des collaborateurs
 soumis à la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud Ale soient.
+
+810.01.3
+
+R. établissements sanitaires privés reconnus d'intérêt public
+
 Art. 8
 Modalités d'application du barème
 1
 Le minimum et le maximum des barèmes sont calculés sur treize mois et s'entendent pour un emploi de direction à plein
 temps. Ils englobent tous les montants correspondant à des salaires, prestations ou avantages reçus par le directeur ou le
 directeur général au titre de sa fonction, que ce soit de l'hôpital ou de l'EMS ou d'une autre entité juridique.
-
-810.01.3
-
-R. établissements sanitaires privés reconnus d'intérêt public
-
 2
-
 Lorsque le directeur ou le directeur général d'un EMS ou d'un hôpital occupe d'autres fonctions administratives au sein de
 l'établissement et perçoit des honoraires ou salaires à ce titre, le total des montants perçus ne peut pas excéder le maximum
 fixé par le présent règlement pour un emploi de direction à plein temps.
 3
-
 L'établissement détermine la rémunération initiale sur la base du cahier des charges de la fonction, de la taille de
 l'institution et de la diversité de ses missions, de la formation et de l'expérience professionnelle. La progression ultérieure
 dépend de la qualité des prestations fournies en adéquation avec le cahier des charges, des formations complémentaires
 utiles à la fonction acquises en cours d'emploi et d'une évaluation périodique du cahier des charges.
 
 Chapitre III
+Art. 9
 
 Autres conditions à respecter par les EMS privés pour être reconnus d'intérêt public
 
-Art. 9
-
 Fonctions administratives (art. 4b de la loi)
 a) Définition
+
 1
+
 Au sens du présent règlement, on entend par "fonction administrative" toute fonction autre que celle du directeur chargée
 au sein de l'EMS de tâches de direction ou de gestion administratives de l'établissement.
-b) Rémunération
 Art. 10
+
+b) Rémunération
+
 1
+
 La rémunération des fonctions administratives (y compris les charges patronales) fait partie intégrante des charges
 administratives au même titre que les honoraires pour sous-traitance administrative et les frais de bureau et d'administration
 (hors versement aux fonds conventionnels).
 2
-
 Le département veille à ce que le taux effectif de ces charges corresponde au taux prévu par l'outil d'évaluation des
 prestations socio-hôtelières.
 3
-
 On entend par taux de charges administratives le rapport entre le total des charges administratives et le total des charges
 d'exploitation.
 4
-
 Aucune fonction administrative ne peut être rémunérée au-delà du barème maximum applicable au directeur de
 l'EMS concerné en vertu de l'annexe I.
 Art. 11
@@ -141,26 +137,21 @@ Distribution du bénéfice (art. 4d de la loi)
 La distribution du bénéfice réalisé par les EMS exploités sous la forme d'une raison individuelle, d'une société de
 personnes physiques ou d'une société de capitaux est limitée conformément aux alinéas ci-après.
 2
-
 Au sens du présent règlement, il faut entendre par bénéfice réalisé les résultats nets d'exploitation et d'investissement
 après salaire de l'exploitant et impôts mais avant répartition légale obligatoire, ceci en conformité avec les directives
 comptables fixées par le département.
 3
-
 Le bénéfice réalisé doit être affecté à une réserve spéciale au titre de fonds propres complémentaires à raison
 de 5/6 ème par la raison individuelle ou la société de personnes physiques et à raison de 2/3 par la société de capitaux. En
 tous les cas, la part résiduelle non affectée du bénéfice ne peut pas dépasser le 1,5% du total des produits d'exploitation ; si
 tel est le cas, la part résiduelle qui dépasse 1,5% doit être affectée conformément à la première phrase du présent alinéa.
 4
-
 Toute dérogation à ces règles d'affectation est soumise à l'accord exprès du département, sur demande motivée de
 l'établissement, cas échéant sur préavis du contrôleur des comptes.
 5
-
 Le solde de la réserve spéciale est limité à hauteur de 25% de la moyenne des recettes d'exploitation des trois dernières
 années.
 6
-
 L'établissement doit veiller à ce que la réserve spéciale soit mobilisable afin de couvrir des pertes d'exploitation ou
 permettre le financement de mesures d'exploitation d'ordre général ainsi que celui de l'investissement, ceci conformément à
 la mission de l'établissement.
@@ -175,26 +166,23 @@ Prestations supplémentaires (art. 4 al. 1bis lettre c) de la loi)
 1
 Les EMS peuvent fournir deux types de prestations supplémentaires à usage personnel non comprises dans le standard
 officiel :
-a.
-
-les "prestations ordinaires supplémentaires" (POS), qui sont constituées de l'ensemble des prestations ou
-articles usuels personnellement nécessaires et qui peuvent être facturées en sus des frais journaliers. Ces
-prestations peuvent, dans certains cas, être partiellement ou totalement prises en charge par
-l'assurance-maladie obligatoire ou les régimes sociaux;
-b. les "prestations supplémentaires à choix" (PSAC), de nature immobilière ou non immobilière, qui sont
-constituées de l'ensemble des prestations ou articles qui ne sont pas strictement nécessaires. Elles sont
-explicitement choisies par la personne, ou son répondant, afin d'augmenter son confort et lui sont facturées
-en sus des frais journaliers. Les PSAC ne sont pas prises en charge par les régimes sociaux.
-2
-Chaque EMS est tenu d'établir la liste des POS et des PSAC et des prix qu'il entend facturer à ses résidents. Ce document
-est joint en annexe au contrat d'hébergement. Il est remis au département pour information.
+a. les "prestations ordinaires supplémentaires" (POS), qui sont constituées de l'ensemble des prestations ou articles
+usuels personnellement nécessaires et qui peuvent être facturées en sus des frais journaliers. Ces prestations
+peuvent, dans certains cas, être partiellement ou totalement prises en charge par l'assurance-maladie obligatoire
 
 Etablissements sanitaires en général
 
 810.01.3
 
+ou les régimes sociaux;
+b. les "prestations supplémentaires à choix" (PSAC), de nature immobilière ou non immobilière, qui sont
+constituées de l'ensemble des prestations ou articles qui ne sont pas strictement nécessaires. Elles sont
+explicitement choisies par la personne, ou son répondant, afin d'augmenter son confort et lui sont facturées en
+sus des frais journaliers. Les PSAC ne sont pas prises en charge par les régimes sociaux.
+2
+Chaque EMS est tenu d'établir la liste des POS et des PSAC et des prix qu'il entend facturer à ses résidents. Ce document
+est joint en annexe au contrat d'hébergement. Il est remis au département pour information.
 3
-
 La liste et les prix maximaux des POS et des PSAC de nature non immobilière que peuvent facturer les EMS sont fixés en
 annexe IV, qui fait partie intégrante du présent règlement.
 
@@ -221,47 +209,44 @@ sanitaire, le département peut désigner une administration provisoire chargée
 propres à remédier à la situation qui a provoqué sa désignation. Si l'établissement est constitué sous la forme d'une
 fondation, cette décision est prise en concertation avec l'autorité de surveillance des fondations. Elle est publiée.
 2
-
 L'administration provisoire est composée d'une personne au minimum et de cinq personnes au maximum. Le département
 fixe leur cahier des charges.
 3
-
 La rétribution des membres de l'administration provisoire est à la charge de l'établissement sanitaire. Exceptionnellement,
 le département peut laisser une partie de cette rétribution à la charge de l'Etat.
 4
-
 Les organes de l'établissement sont tenus de remettre aux membres de l'administration provisoire tous les documents
 nécessaires à l'accomplissement de leur tâche.
 5
-
 Le département contrôle l'activité de l'administration provisoire. Il peut lui donner des instructions.
-
 6
-
 Le département lève la mesure, d'office ou sur requête, aussitôt qu'elle ne lui apparaît plus nécessaire. Cette décision est
 publiée.
 
 Chapitre VI
+Art. 16
 
 Dispositions transitoires et finales
 
 Dispositions transitoires 1
 a) barème de rémunération
+
 1
+
 Les établissements appliquent les barèmes de rémunération des annexes I et III pour tout engagement de directeur ou de
 directeur général postérieur à l'entrée en vigueur du présent règlement.
-Art. 16
-
 2
-
 Ils l'appliquent dès le 1er janvier 2013 aux directeurs et directeurs généraux engagés avant cette entrée en vigueur.
 Toutefois, si la rémunération de ces directeurs est supérieure de plus de 20% au maximum fixé pour la catégorie les
 concernant, les établissements l'adaptent d'ici au 1er juillet 2010 afin qu'elle ne dépasse pas ce maximum de plus de 20%.
 Les établissements peuvent solliciter une exception à une telle adaptation au 1er juillet 2010 en faisant valoir l'expérience
 ou l'ancienneté du directeur ou du directeur général ; le département statue.
-b) distribution du bénéfice 1
 Art. 17
+
+b) distribution du bénéfice 1
+
 1
+
 Les règles sur la distribution du bénéfice réalisé mentionnées à l'article 11 sont applicables dès l'exercice 2010. Toute
 convention ou tout contrat de société contraire aux dispositions prévues par cet article doit être mis en conformité par les
 établissements au plus tard le 1er juillet 2010.
@@ -418,32 +403,33 @@ Annexe II
 Activité
 
 Annexe III
-Barème de rémunération des directeurs d'hôpitaux privés reconnus d'intérêt public
+Barème de rémunération des directeurs d’hôpitaux privés reconnus d’intérêt public
 (valeur au 1er janvier 2008)
+
 Catégorie de directeur selon
 annexe II
 
-Salaire minimum
+Salaire minimum indicatif
 
 Salaire maximum
 
-Directeur/ Directeur général 1 D1
+Directeur / Directeur général 1 D1
 
-160'000.–
+160'000.-
 
-190’000.–
+190'000.-
 
 Directeur général 2 D2
 
-190’000.–
+190'000.-
 
-220’000.–
+220'000.-
 
 Directeur général 3 D3
 
-220’000.–
+220'000.-
 
-250’000.–
+250'000.-
 
 Annexe IV
 Liste des prestations supplémentaires facturables
@@ -558,12 +544,12 @@ raisonnable
 Liste des prestations et des prix transmise au
 département
 
+en vigueur
+Etat au 01.01.2013
+
 Tableau des modifications ( RCLPFES )
 
 810.01.3
-
-en vigueur
-Etat au 01.01.2010
 
 Règlement précisant les conditions à remplir par les établissements
 sanitaires privés pour être reconnus d'intérêt public au sens de la
@@ -583,32 +569,116 @@ le 4 septembre 2009 (FAO 11.09.2009).
 810.01.3-01
 
 modif. en
+bloc le 11.11.2009
 
 (RA/FAO 20.11.2009)
 
 ev le 01.01.2010
 
 (RA/FAO 20.11.2009)
-
-bloc le 11.11.2009
 Actes liés
+
 Art.
 16
-17
-18
 
 Alinéa(s)
 2
+
+Etat
+Modification
+
+historique
+
+17
+
+Modification
+
+historique
+
+18
+
+Modification
+
+historique
+
+810.01.3-02
+
+En vigueur le
+
+modif. en
+bloc le 06.03.2013
+
+(RA/FAO 12.03.2013)
+
+ev le 01.01.2013
+
+(RA/FAO 12.03.2013)
+Actes liés
+
+Art.
+Annexe
+
+Alinéa(s)
+
+5
+
+2
+
+810.01.3-03
+
+En vigueur le
+
+modif. en
+bloc le 08.07.2015
+
+Etat
+Modification
+
+historique
+
+Introduction
+
+historique
+
+(RA/FAO 17.07.2015)
+
+(RA/FAO 17.07.2015)
+
+Ce règlement a fait l'objet d'une requête à la Cour constitutionnelle enregistrée le 7 août 2015 (FAO 18.08.2015).
+Art.
+Annexe
+
+Alinéa(s)
+
+4
 
 En vigueur le
 
 Etat
 Modification
-Modification
+
+historique
+
+2,3
+
+Introduction
+
+historique
+
+13
+
+2,3
+
 Modification
 
 historique
-historique
+
+13
+
+4
+
+Introduction
+
 historique
 
 810.01.3
@@ -624,41 +694,42 @@ privés pour être reconnus d'intérêt public au sens de la loi
 du 5 décembre 1978 sur la planification et le financement des établissements
 sanitaires d'intérêt public (RCLPFES)
 du 08.10.2008
+
 Préambule
 Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissements sanitaires d'intérêt
-public et des réseaux de soins ( RSV 810.01)
+public et des réseaux de soins (RSV 810.01)
 
 Art. 1
 
 lien vers article
 
 Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
-public ( RSV 810.01)
+public (RSV 810.01)
 
 Art. 3
 
 lien vers article
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
 Art. 7
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
 
 Art. 12
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 15
 
 lien vers article
 
 Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
-public ( RSV 810.01)
+public (RSV 810.01)
 
 Annexe I
 Barème de rémunération des EMS privés reconnus d'intérêt public
@@ -808,32 +879,33 @@ Annexe II
 Activité
 
 Annexe III
-Barème de rémunération des directeurs d'hôpitaux privés reconnus d'intérêt public
+Barème de rémunération des directeurs d’hôpitaux privés reconnus d’intérêt public
 (valeur au 1er janvier 2008)
+
 Catégorie de directeur selon
 annexe II
 
-Salaire minimum
+Salaire minimum indicatif
 
 Salaire maximum
 
-Directeur/ Directeur général 1 D1
+Directeur / Directeur général 1 D1
 
-160'000.–
+160'000.-
 
-190’000.–
+190'000.-
 
 Directeur général 2 D2
 
-190’000.–
+190'000.-
 
-220’000.–
+220'000.-
 
 Directeur général 3 D3
 
-220’000.–
+220'000.-
 
-250’000.–
+250'000.-
 
 Annexe IV
 Liste des prestations supplémentaires facturables
