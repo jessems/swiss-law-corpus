@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.11"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/721.11/versions/790/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/721.11/versions/1071/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20144"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-Vom 26. November 1998 (Stand 1. Januar 2012)
+Vom 26. November 1998 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -415,6 +415,8 @@ beschliesst:
 
 <sup>3</sup> Ändert der Regierungsrat gemeindliche Bauvorschriften im Genehmigungsverfahren oder hebt er sie ganz oder teilweise auf, hat er seinen Beschluss zweimal im Amtsblatt zu publizieren und während 30 Tagen öffentlich aufzulegen.
 
+<sup>4</sup> Die Genehmigung nach Abs. 1 ist nach den Vorschriften über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen zu veröffentlichen. \*
+
 ###### § 43 Genehmigung gemeindlicher Richtpläne
 
 <sup>1</sup> Der Gemeinderat unterbreitet gemeindliche Richtpläne, ohne die Quartiergestaltungspläne, der Baudirektion zur Genehmigung.
@@ -725,11 +727,11 @@ beschliesst:
 
 ###### § 74 Verwaltung und Nachführung von raumbezogenen Daten
 
-<sup>1</sup> Der Regierungsrat lässt von der befugten Dienststelle der kantonalen Verwaltung oder durch Dritte die kantonalen und gemeindlichen raumbezogenen Daten elektronisch registrieren, nachführen und bewirtschaften. Auf dem Weg der elektronischen Übermittlung von der befugten Stelle ausgefertigte Pläne gelten als Originalpläne. \*
+<sup>1</sup> Die Genehmigung nach Abs. 1 ist nach den Vorschriften über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen zu veröffentlichen. \*
 
 <sup>2</sup> Die Gemeinden sind verpflichtet, dem Kanton ihre raumbezogenen Daten in digitaler Form zu übermitteln, sobald sie Gegenstand eines Vorprüfungs- oder Genehmigungsverfahrens bilden. \*
 
-<sup>3</sup> Der Regierungsrat kann Dritten gestatten, ihre den Kanton oder die Gemeinden berührenden raumbezogenen Daten der kantonalen Dienststelle zur Bewirtschaftung einzureichen.
+<sup>3</sup> Auf dem Weg der elektronischen Übermittlung von der befugten Stelle ausgefertigte Pläne gelten als Originalpläne. \*
 
 ###### § 75 Änderung bisherigen Rechts[^18]
 
@@ -822,6 +824,9 @@ GS 26, 423
 | 27.10.2011 | 01.01.2012 | § 64 Abs. 2 | aufgehoben | GS 31, 377 |
 | 27.10.2011 | 01.01.2012 | § 65 Abs. 2 | geändert | GS 31, 377 |
 | 27.10.2011 | 01.01.2012 | § 69 Abs. 2 | geändert | GS 31, 377 |
+| 29.03.2012 | 01.01.2013 | § 42 Abs. 4 | eingefügt | GS 31, 507 |
+| 29.03.2012 | 01.01.2013 | § 74 Abs. 1 | geändert | GS 31, 507 |
+| 29.03.2012 | 01.01.2013 | § 74 Abs. 3 | geändert | GS 31, 507 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -874,6 +879,7 @@ GS 26, 423
 | § 39 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
 | § 41 Abs. 3 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
 | § 42 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 42 Abs. 4 | 29.03.2012 | 01.01.2013 | eingefügt | GS 31, 507 |
 | § 44 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
 | § 45 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
 | § 46 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
@@ -899,7 +905,9 @@ GS 26, 423
 | § 72 Abs. 4 | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
 | § 73 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
 | § 74 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 74 Abs. 1 | 29.03.2012 | 01.01.2013 | geändert | GS 31, 507 |
 | § 74 Abs. 2 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 74 Abs. 3 | 29.03.2012 | 01.01.2013 | geändert | GS 31, 507 |
 
 [^1]: SR 700
 [^2]: BGS 111.1
