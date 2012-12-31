@@ -4,8 +4,8 @@ sr: "0.632.316.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/392"
 title: "Accordo di libero scambio del 14 luglio 2010 tra la Repubblica del Perù e gli Stati dell'AELS (con all.)"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-392-20110701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-392-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 14 aprile 20112
 Strumento di ratifica svizzero depositato il 29 aprile 2011
 Entrato in vigore per la Svizzera il 1° luglio 2011
 
-(Stato 1° luglio 2011)
+(Stato 1° gennaio 2013)
 
 Preambolo
 La Repubblica del Perù,
@@ -1502,7 +1502,8 @@ tenendo conto delle loro risorse.
 2. La cooperazione tra il Perù e la Svizzera nei campi menzionati nel paragrafo 1
 può basarsi, in particolare, sulle rispettive lettere d’intenti del 28 dicembre 2006 tra
 la Segreteria di Stato per l’educazione e la ricerca del Dipartimento federale
-dell’interno della Confederazione Svizzera e il Consejo Nacional de Ciencia, Tecnología e Innovación Tecnológica (CONCYTEC).
+dell’interno66 della Confederazione Svizzera e il Consejo Nacional de Ciencia,
+Tecnología e Innovación Tecnológica (CONCYTEC).
 3. Di conseguenza, il Perù e la Svizzera possono cercare e promuovere possibilità di
 cooperazione in virtù del presente articolo e, ove opportuno, impegnarsi in progetti
 di ricerca scientifica collaborativa. Gli uffici menzionati nel paragrafo 2 fungono da
@@ -1514,6 +1515,17 @@ sarà formalizzata con mezzi appropriati.
 5. Qualsiasi proposta o richiesta concernente la collaborazione scientifica e tecnologica tra le Parti sarà rivolta a ogni altra Parte mediante i punti di contatto elencati
 nell’allegato XII (Punti di contatto per la collaborazione scientifica).
 
+66
+
+Ora: Segreteria di Stato per la formazione, la ricerca e l’innovazione del Dipartimento
+federale dell’economia, della formazione e della ricerca (vedi RU 2012 3631).
+
+31
+
+0.632.316.411
+
+Ordinamento tariffale AELS
+
 Capitolo 7
 Appalti pubblici
 Art. 7.1
@@ -1522,13 +1534,6 @@ Campo di applicazione
 
 1. Il presente capitolo si applica a tutte le misure di una Parte concernenti gli appalti
 contemplati nel presente Accordo. Ai fini di questo capitolo, per «appalto contemplato nel presente Accordo» si intende un appalto per uso statale:
-
-31
-
-0.632.316.411
-
-Ordinamento tariffale AELS
-
 (a) di prodotti, servizi o di una loro combinazione:
 (i) come specificato nei rispettivi elenchi di impegni specifici delle Parti
 stabiliti nell’allegato XIII (Enti interessati), e
@@ -1545,7 +1550,7 @@ XIV (Note generali).
 (a) agli accordi non contrattuali o a qualsiasi forma di aiuto accordata da una
 Parte, o da un’impresa statale, inclusi gli accordi di cooperazione, i contributi, i prestiti, le sovvenzioni, le immissioni di capitale, le garanzie e gli incentivi fiscali;
 (b) alle aggiudicazioni o alle acquisizioni di servizi di agenzie fiscali o di deposito, alle liquidazioni e alla gestione di servizi per istituzioni finanziarie regolamentate o ai servizi legati alla vendita, al rimborso e alla distribuzione
-del debito pubblico66, inclusi i prestiti, le obbligazioni di Stato, i titoli di
+del debito pubblico67, inclusi i prestiti, le obbligazioni di Stato, i titoli di
 credito e altri titoli;
 (c) alle aggiudicazioni finanziate da contributi internazionali, prestiti o altri aiuti
 nel caso in cui la procedura o le condizioni applicabili siano incompatibili
@@ -1554,11 +1559,7 @@ con il presente capitolo;
 (i) un accordo internazionale destinato all’applicazione o all’utilizzazione
 congiunta di un progetto da parte delle Parti contraenti, o
 (ii) un accordo internazionale concernente lo stazionamento di truppe;
-(e) ai contratti dei servizi pubblici e alle relative misure occupazionali; o
-(f) all’acquisizione o alla locazione di terreni, edifici esistenti o di altri beni
-immobili o dei relativi diritti.
-
-66
+67
 
 32
 
@@ -1570,6 +1571,9 @@ Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
 
 0.632.316.411
 
+(e) ai contratti dei servizi pubblici e alle relative misure occupazionali; o
+(f) all’acquisizione o alla locazione di terreni, edifici esistenti o di altri beni
+immobili o dei relativi diritti.
 3. Per determinare il valore di un appalto al fine di stabilire se si tratta di un appalto
 contemplato nel presente Accordo, l’ente aggiudicatore:
 (a) non divide un appalto in appalti separati e non utilizza un metodo particolare
@@ -2574,12 +2578,12 @@ Art. 12.3
 
 Scelta del foro
 
-1. Le controversie riguardanti la medesima questione derivanti dal presente Accordo e dall’Accordo sull’OMC67 possono essere risolte in un foro o nell’altro, in base
+1. Le controversie riguardanti la medesima questione derivanti dal presente Accordo e dall’Accordo sull’OMC68 possono essere risolte in un foro o nell’altro, in base
 alla decisione della Parte che sporge il reclamo.
 2. Salvo che le Parti della controversia convengano diversamente, se la Parte che
 sporge reclamo ha richiesto la costituzione di un tribunale arbitrale dell’OMC ai
 sensi dell’articolo 6 del Memorandum d’intesa sulle norme e sulle procedure che
-disciplinano la composizione delle controversie68 dell’OMC o di un tribunale arbitrale in virtù del paragrafo 1 dell’articolo 12.6 del presente Accordo (Richiesta di un
+disciplinano la composizione delle controversie69 dell’OMC o di un tribunale arbitrale in virtù del paragrafo 1 dell’articolo 12.6 del presente Accordo (Richiesta di un
 tribunale arbitrale), si farà ricorso al foro prescelto, ad esclusione dell’altro, per
 quanto concerne l’argomento in questione.
 3. Prima che una Parte inizi una procedura di composizione delle controversie
@@ -2605,12 +2609,12 @@ quelle che ricevono la richiesta di consultazioni si accordano in questi termini
 3. La richiesta di consultazioni espone le ragioni del reclamo, inclusa l’identificazione della misura interessata e un’indicazione della base giuridica del reclamo.
 4. Le consultazioni avvengono entro:
 (a) 30 giorni dalla data di ricezione della richiesta di consultazioni riguardanti
-questioni urgenti69;
+questioni urgenti70;
 (b) 45 giorni dalla data di ricezione della richiesta di consultazioni per tutte le
 altre questioni; o
-67
 68
 69
+70
 
 RS 0.632.20
 RS 0.632.20, All. 2
@@ -3351,7 +3355,7 @@ Art. 13.8 Depositario
 
 Ordinamento tariffale AELS
 
-Lista degli allegati70
+Lista degli allegati71
 Annex I
 Annex II
 Annex III
@@ -3368,7 +3372,7 @@ Annex XI
 
 Annex XII
 
-70
+71
 
 70
 
@@ -3428,8 +3432,7 @@ Reservations by Switzerland
 Referred to in Paragraph 5 of Article 6.18 regarding Contact Points for Scientific Collaboration
 
 Questi all. e prot. sono disponibili solo in inglese e possono essere consultati sul sito
-Internet dell’AELS, all’indirizzo seguente:
-http://www.efta.int/free-trade/free-trade-agreements/peru/
+Internet dell’AELS, all’indirizzo seguente: www.efta.int/free-trade/free-tradeagreements/peru/
 
 Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
 

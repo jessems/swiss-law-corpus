@@ -4,8 +4,8 @@ sr: "0.632.316.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/392"
 title: "Freihandelsabkommen vom 14. Juli 2010 zwischen der Republik Peru und den EFTA-Staaten (mit Anhängen)"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-392-20110701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-392-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. April 20112
 Schweizerische Ratifikationsurkunde hinterlegt am 29. April 2011
 Für die Schweiz in Kraft getreten am 1. Juli 2011
 
-(Stand am 1. Juli 2011)
+(Stand am 1. Januar 2013)
 
 Präambel
 Die Republik Peru,
@@ -1322,14 +1322,17 @@ Ausschluss nicht allein deshalb vorgenommen wird, weil das Landesrecht die Verwe
 3. Jede Vertragspartei kann von der Patentierbarkeit auch ausschliessen:
 (a) diagnostische, therapeutische und chirurgische Verfahren für die Behandlung von Menschen oder Tieren; und
 (b) Pflanzen und Tiere mit Ausnahme von Mikroorganismen sowie im Wesentlichen biologische Verfahren zur Züchtung von Pflanzen oder Tieren mit
-Ausnahme nichtbiologischer und mikrobiologischer Verfahren. Die Vertragsparteien sehen jedoch den Schutz von Pflanzensorten entweder durch
-Patente oder durch ein wirksames System sui generis oder durch eine Verbindung beider vor. Ungeachtet des Vorhergehenden unternimmt eine Vertragspartei, die keinen Patentschutz für Pflanzen vorsieht, angemessene Anstrengungen, um einen mit Absatz 1 vereinbaren Patentschutz zur Verfügung
-zu stellen.
+Ausnahme nichtbiologischer und mikrobiologischer Verfahren. Die Vertragsparteien sehen jedoch den Schutz von Pflanzensorten entweder durch Patente oder durch ein wirksames System sui generis oder durch eine Verbindung
+beider vor. Ungeachtet des Vorhergehenden unternimmt eine Vertragspartei,
+die keinen Patentschutz für Pflanzen vorsieht, angemessene Anstrengungen,
+um einen mit Absatz 1 vereinbaren Patentschutz zur Verfügung zu stellen.
 4. Jede Vertragspartei gibt sich die grösste Mühe, Patent- und Marktzulassungsanmeldungen rasch zu behandeln, um unangemessene Verzögerungen zu vermeiden.
 Die Vertragsparteien arbeiten zur Erreichung dieses Ziels zusammen und unterstützen einander.
 5. Jede Vertragspartei kann für ein patentgeschütztes Arzneimittel eine Wiederherstellung oder Entschädigung der Patentdauer oder der Patentrechte vorsehen, um den
 Patentinhaber für die unangemessene Verkürzung der tatsächlichen Patentdauer zu
-entschädigen, die auf das Marktzulassungsverfahren in Bezug auf die erste gewerbliche Vermarktung des Erzeugnisses im Hoheitsgebiet dieser Vertragspartei zurückzuführen ist. Eine Wiederherstellung nach diesem Absatz verleiht alle Ausschliess29
+entschädigen, die auf das Marktzulassungsverfahren in Bezug auf die erste gewerbliche Vermarktung des Erzeugnisses im Hoheitsgebiet dieser Vertragspartei zurückzuführen ist. Eine Wiederherstellung nach diesem Absatz verleiht alle Ausschliess-
+
+29
 
 0.632.316.411
 
@@ -1474,16 +1477,22 @@ Information und der Errichtung und Stärkung ihrer technologischen Fähigkeiten 
 suchen unter Berücksichtigung ihrer Ressourcen die Zusammenarbeit auf solchen
 Gebieten.
 2. Zwischen Peru und der Schweiz kann die Zusammenarbeit auf diesen Gebieten
-insbesondere auf den jeweiligen Absichtserklärungen zwischen dem Staatssekretariat für Bildung und Forschung des Eidgenössischen Departements des Innern der
+insbesondere auf den jeweiligen Absichtserklärungen zwischen dem Staatssekretariat für Bildung und Forschung des Eidgenössischen Departements des Innern66 der
 Schweizerischen Eidgenossenschaft und dem Consejo Nacional de Ciencia, Tecnología e Innovación Tecnológica (CONCYTEC) vom 28. Dezember 2006 beruhen.
-3. Entsprechend können Peru und die Schweiz Gelegenheit zur Zusammenarbeit
-nach diesem Artikel suchen und fördern und sich, wo geeignet, an gemeinschaftlichen wissenschaftlichen Forschungsprojekten beteiligen. Die Ämter nach Absatz 2
+
+66
+
 32
+
+Heute: dem Staatsekretariat für Bildung, Forschung und Innovation des Eidgenössischen
+Departements für Wirtschaft, Bildung und Forschung (siehe AS 2012 3631).
 
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 0.632.316.411
 
+3. Entsprechend können Peru und die Schweiz Gelegenheit zur Zusammenarbeit
+nach diesem Artikel suchen und fördern und sich, wo geeignet, an gemeinschaftlichen wissenschaftlichen Forschungsprojekten beteiligen. Die Ämter nach Absatz 2
 dienen als Ansprechstellen zur Vereinfachung der Entwicklung von gemeinschaftlichen Projekten und überprüfen regelmässig den Stand solcher Zusammenarbeit
 durch gemeinsam vereinbarte Mittel.
 4. Peru einerseits und Island, Liechtenstein und Norwegen andererseits suchen
@@ -1513,8 +1522,6 @@ Miete-Kauf, mit oder ohne Kaufoption;
 (e) den Bedingungen nach den Anhängen XIII (Erfasste Beschaffungsstellen)
 und XIV (Allgemeine Anmerkungen) unterliegt.
 2. Dieses Kapitel gilt nicht für:
-(a) nicht vertraglich geregelte Vereinbarungen oder jegliche Form von Hilfe, die
-eine Vertragspartei, einschliesslich eines Staatsunternehmens, leistet, einschliesslich Zusammenarbeitsvereinbarungen, Zuschüssen, Darlehen, Subventionen, Kapitalzuschüssen, Bürgschaften und Steueranreizen;
 
 33
 
@@ -1522,8 +1529,10 @@ eine Vertragspartei, einschliesslich eines Staatsunternehmens, leistet, einschli
 
 Zollbehandlung EFTA
 
+(a) nicht vertraglich geregelte Vereinbarungen oder jegliche Form von Hilfe, die
+eine Vertragspartei, einschliesslich eines Staatsunternehmens, leistet, einschliesslich Zusammenarbeitsvereinbarungen, Zuschüssen, Darlehen, Subventionen, Kapitalzuschüssen, Bürgschaften und Steueranreizen;
 (b) die Beschaffung oder den Erwerb von Zahlstellen- oder Wertpapierverwahrungsdienstleistungen, Liquidations- und Verwaltungsdienstleistungen für
-regulierte Finanzinstitutionen und von Verkaufs-, Rückzahlungs- und Vertriebsdienstleistungen für öffentliche Schuldtitel66 einschliesslich Darlehen
+regulierte Finanzinstitutionen und von Verkaufs-, Rückzahlungs- und Vertriebsdienstleistungen für öffentliche Schuldtitel67 einschliesslich Darlehen
 und Staatsanleihen, kurzfristigen Anleihen und anderen Wertschriften;
 (c) Beschaffungen, die mit internationalen Kapitalzuschüssen, Darlehen oder
 anderer Hilfe finanziert werden, wenn das anwendbaren Verfahren oder die
@@ -1549,11 +1558,8 @@ den maximalen Gesamtwert der Beschaffung einschliesslich der Optionskäufe; und
 Beschaffung über deren Gesamtdauer einberechnen, wenn für eine Beschaffung Teillieferungen vorgesehen sind oder mehrere Aufträge gleichzeitig
 und über eine bestimmte Dauer einem oder mehreren Anbietern vergeben
 werden.
-4. Ist der geschätzte maximale Gesamtwert einer Beschaffung über deren Gesamtdauer unbekannt, so unterliegt die Beschaffung diesem Kapitel.
-5. Dieses Kapitel hindert eine Vertragspartei nicht daran, neue Beschaffungsstrategien, -verfahren oder -vertragsklauseln zu entwickeln, sofern sie mit diesem Kapitel
-vereinbar sind.
 
-66
+67
 
 34
 
@@ -1562,9 +1568,12 @@ Finanzdienstleistungen oder für spezialisierte Dienste im Zusammenhang mit dem 
 
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
-Art. 7.2
-
 0.632.316.411
+
+4. Ist der geschätzte maximale Gesamtwert einer Beschaffung über deren Gesamtdauer unbekannt, so unterliegt die Beschaffung diesem Kapitel.
+5. Dieses Kapitel hindert eine Vertragspartei nicht daran, neue Beschaffungsstrategien, -verfahren oder -vertragsklauseln zu entwickeln, sofern sie mit diesem Kapitel
+vereinbar sind.
+Art. 7.2
 
 Ausnahmen zu diesem Kapitel
 
@@ -1596,10 +1605,6 @@ kann elektronisch übertragene oder gespeicherte Daten umfassen;
 (d) bedeuten «Massnahmen» Gesetze, Vorschriften, Verfahren, administrative
 Leitfäden oder Praktiken und sonstige Handlungen einer Beschaffungsstelle
 im Zusammenhang mit einer erfassten Beschaffung;
-(e) bedeutet «Beschaffung» das Verfahren, durch welches eine Regierung Waren oder Dienstleistungen oder eine beliebige Kombination davon zur Nutzung erlangt oder erwirbt, und zwar für staatliche Zwecke und nicht in der
-Absicht, diese kommerziell zu verkaufen oder weiterzuverkaufen oder für
-die Herstellung oder das Anbieten von Waren oder Dienstleistungen für den
-kommerziellen Verkauf oder Wiederverkauf zu verwenden;
 
 35
 
@@ -1607,6 +1612,10 @@ kommerziellen Verkauf oder Wiederverkauf zu verwenden;
 
 Zollbehandlung EFTA
 
+(e) bedeutet «Beschaffung» das Verfahren, durch welches eine Regierung Waren oder Dienstleistungen oder eine beliebige Kombination davon zur Nutzung erlangt oder erwirbt, und zwar für staatliche Zwecke und nicht in der
+Absicht, diese kommerziell zu verkaufen oder weiterzuverkaufen oder für
+die Herstellung oder das Anbieten von Waren oder Dienstleistungen für den
+kommerziellen Verkauf oder Wiederverkauf zu verwenden;
 (f) bedeuten «Beschaffungsstellen» Stellen im Sinne der Appendizes 1–3 von
 Anhang XIII (Erfasste Beschaffungsstellen);
 (g) bedeutet «qualifizierter Anbieter» einen Anbieter, der von einer Beschaffungsstelle anerkannt wird, weil er die Teilnahmebedingungen erfüllt;
@@ -1639,15 +1648,14 @@ Anbietern gewährt.
 Vertragspartei, einschliesslich ihrer Beschaffungsstellen, davon ab:
 (a) einen im Inland niedergelassenen Anbieter aufgrund des Grades der ausländischen Kontrolle oder Beteiligung ungünstiger zu behandeln als einen
 anderen im Inland niedergelassenen Anbieter; und
-(b) einen im Inland niedergelassenen Anbieter zu diskriminieren, weil die Waren oder Dienstleistungen, die dieser Anbieter für eine bestimmte Beschaffung anbietet, Waren oder Dienstleistungen einer anderen Vertragspartei
-sind.
-
 36
 
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 0.632.316.411
 
+(b) einen im Inland niedergelassenen Anbieter zu diskriminieren, weil die Waren oder Dienstleistungen, die dieser Anbieter für eine bestimmte Beschaffung anbietet, Waren oder Dienstleistungen einer anderen Vertragspartei
+sind.
 3. Die Absätze 1 und 2 gelten nicht für Zölle und Abgaben aller Art, die anlässlich
 oder im Zusammenhang mit der Einfuhr erhoben werden, für die Erhebungsverfahren für solche Zölle und Abgaben sowie für andere Einfuhrbestimmungen und
 -formalitäten und Massnahmen mit Auswirkung auf den Handel mit Dienstleistungen, ausgenommen Massnahmen betreffend das einschlägige öffentliche Beschaffungswesen.
@@ -1679,19 +1687,19 @@ Ursprungsregeln
 Jede Vertragspartei wendet in Bezug auf die erfassten Beschaffungen von Waren
 dieselben Ursprungsregeln an, die sie im normalen Handelsverkehr auf diese Waren
 anwendet.
+
+37
+
+0.632.316.411
 Art. 7.8
+
+Zollbehandlung EFTA
 
 Kompensationsgeschäfte
 
 1. Für erfasste Beschaffungen streben die Vertragsparteien einschliesslich ihrer
 Beschaffungsstellen in keinem Beschaffungsstadium Kompensationsgeschäfte
 weder an noch berücksichtigen, erzwingen oder setzen sie sie durch.
-37
-
-0.632.316.411
-
-Zollbehandlung EFTA
-
 2. Für die Zwecke dieses Kapitels bedeuten «Kompensationsgeschäfte» Auflagen
 oder Projekte, die darauf abzielen, mit Vorschriften bezüglich nationaler Rohstoffanteile, Lizenzerteilung für Technologie, Investitionsvorschriften, Ausgleichshandel
 oder ähnlichen Anforderungen die lokale Entwicklung zu fördern oder Zahlungsbilanzschwierigkeiten zu beheben.
@@ -1726,17 +1734,18 @@ auf die Beschaffung erhalten können;
 (f) gegebenenfalls die Adresse und die Frist für die Einreichung von Anträgen
 auf Teilnahme an der Beschaffung;
 (g) die Adresse und die Frist für die Einreichung von Angeboten;
-(h) die Lieferdaten für die zu beschaffenden Waren oder Dienstleistungen oder
-die Laufzeit des Auftrags; und
-(i)
 
 38
-
-der Hinweis, dass die Beschaffung unter dieses Kapitel fällt.
 
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 0.632.316.411
+
+(h) die Lieferdaten für die zu beschaffenden Waren oder Dienstleistungen oder
+die Laufzeit des Auftrags; und
+(i)
+
+der Hinweis, dass die Beschaffung unter dieses Kapitel fällt.
 
 3. Die Beschaffungsstellen veröffentlichen die Bekanntmachungen rechtzeitig mit
 Mitteln, die den interessierten Anbietern der Vertragsparteien grösstmöglichen und
@@ -1768,14 +1777,13 @@ Beschaffung teilnehmen.
 Beschaffungsstellen, einen Anbieter aus folgenden Gründen ausschliessen:
 (a) Konkurs;
 (b) unwahre Aussagen;
-(c) erhebliche oder anhaltende Mängel bei der Erfüllung einer wesentlichen Anforderung oder Verpflichtung eines oder mehrerer früherer Aufträge;
-
 39
 
 0.632.316.411
 
 Zollbehandlung EFTA
 
+(c) erhebliche oder anhaltende Mängel bei der Erfüllung einer wesentlichen Anforderung oder Verpflichtung eines oder mehrerer früherer Aufträge;
 (d) rechtskräftiges Urteil wegen eines schweren Verbrechens oder sonstiger
 schwerer Delikte;
 (e) berufliches Fehlverhalten, Handlungen oder Unterlassungen, die die kommerzielle Integrität des Anbieters beeinträchtigen; oder
@@ -1809,14 +1817,14 @@ Mehrfach verwendbare Listen
 erforderlich sind, um die Beschaffungsstelle zu kontaktieren und die einschlägigen Unterlagen zur Liste zu erhalten;
 (e) die Gültigkeitsdauer der Liste und die Mittel zu ihrer Erneuerung oder Beendigung oder, sofern keine Gültigkeitsdauer angegeben wird, die Methode,
 mit der die Einstellung der Liste bekanntgegeben wird; und
-(f) der Hinweis, dass die Liste für Beschaffungen verwendet werden kann, die
-von diesem Kapitel erfasst werden.
 40
 
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 0.632.316.411
 
+(f) der Hinweis, dass die Liste für Beschaffungen verwendet werden kann, die
+von diesem Kapitel erfasst werden.
 3. Eine Beschaffungsstelle erlaubt es den Anbietern, jederzeit eine Aufnahme in die
 mehrfach verwendbare Liste zu beantragen, und nimmt alle qualifizierten Anbieter
 innerhalb einer angemessen kurzen Frist in diese Liste auf.
@@ -2438,21 +2446,21 @@ Zu diesem Zweck erstellen sie Regeln und Verfahren zur Erleichterung dieser Arbe
 4. Der Gemischte Ausschuss überprüft regelmässig die Umsetzung dieses Kapitels
 und wirkt gegebenenfalls als Koordinationsgremium.
 
-11. Kapitel
-Verwaltung des Abkommens
-Art. 11.1
-
-Gemischter Ausschuss
-
-1. Die Vertragsparteien setzen hiermit einen Gemischten Ausschuss EFTA-Peru
-ein, der aus Vertretern jeder Vertragspartei besteht. Die Vertragsparteien werden
 55
 
 0.632.316.411
 
 Zollbehandlung EFTA
 
-von Ministern oder hohen Beamten vertreten, die zu diesem Zweck entsendet werden.
+11. Kapitel
+Verwaltung des Abkommens
+Art. 11.1
+
+Gemischter Ausschuss
+
+1. Die Vertragsparteien setzen hiermit einen Gemischten Ausschuss EFTA-Peru ein,
+der aus Vertretern jeder Vertragspartei besteht. Die Vertragsparteien werden von
+Ministern oder hohen Beamten vertreten, die zu diesem Zweck entsendet werden.
 2. Der Gemischte Ausschuss:
 (a) beaufsichtigt die Erfüllung und ordnungsgemässe Anwendung der Bestimmungen dieses Abkommens;
 (b) beurteilt die Ergebnisse, die mit der Anwendung dieses Abkommens erreicht
@@ -2483,15 +2491,16 @@ berührt oder ihm von den Vertragsparteien zugewiesen wird.
 der Erfüllung seiner Aufgaben als erforderlich betrachtet, und ihnen Aufgaben übertragen. Vorbehältlich spezieller abweichender Bestimmungen in
 diesem Abkommen arbeiten Unterausschüsse und Arbeitsgruppen im Auftrag des Gemischten Ausschusses;
 (b) die Änderung der Anhänge und Appendizes zu diesem Abkommen beschliessen. Vorbehältlich Absatz 4 kann er einen Zeitpunkt für das Inkrafttreten solcher Beschlüsse festlegen; und
-(c) die Vertragsparteien für künftige Verhandlungen einberufen, um die Vertiefung der bereits erreichten Liberalisierung in den von diesem Abkommen erfassten unterschiedlichen Sektoren zu prüfen.
-4. Hat ein Vertreter einer Vertragspartei im Gemischten Ausschuss einen Beschluss
-unter dem Vorbehalt der Erfüllung seiner innerstaatlichen Rechtsvorschriften angenommen, so tritt der Beschluss zum Zeitpunkt in Kraft, an dem die letzte Vertragspartei dem Depositar notifiziert, dass ihre innerstaatlichen Rechtsvorschriften erfüllt
+
 56
 
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 0.632.316.411
 
+(c) die Vertragsparteien für künftige Verhandlungen einberufen, um die Vertiefung der bereits erreichten Liberalisierung in den von diesem Abkommen erfassten unterschiedlichen Sektoren zu prüfen.
+4. Hat ein Vertreter einer Vertragspartei im Gemischten Ausschuss einen Beschluss
+unter dem Vorbehalt der Erfüllung seiner innerstaatlichen Rechtsvorschriften angenommen, so tritt der Beschluss zum Zeitpunkt in Kraft, an dem die letzte Vertragspartei dem Depositar notifiziert, dass ihre innerstaatlichen Rechtsvorschriften erfüllt
 werden, sofern nicht der Beschluss einen späteren Zeitpunkt bestimmt. Der Gemischte Ausschuss kann beschliessen, dass der Beschluss für diejenigen Vertragsparteien in Kraft tritt, die ihre innerstaatlichen Vorschriften erfüllt haben, falls Peru
 und mindestens ein EFTA-Staat unter diesen Vertragsparteien sind. Eine Vertragspartei kann einen Beschluss des Gemischten Ausschusses unter Vorbehalt ihrer
 Rechtsvorschriften bis zum Inkrafttreten des Beschlusses vorläufig anwenden.
@@ -2519,15 +2528,15 @@ erledigen andere Vorbereitungen für die Treffen des Gemischten Ausschusses und 
 (b) dienen die Abkommenskoordinatoren den Vertragsparteien als Kontaktstelle, um die Kommunikation zwischen den Vertragsparteien in jeder von diesem Abkommen erfassten Angelegenheit zu erleichtern;
 (c) benennen die Abkommenskoordinatoren auf Ersuchen einer Vertragspartei
 das für eine bestimmte Angelegenheit verantwortliche Amt oder den verantwortlichen Sachbearbeiter und tragen dazu bei, nach Bedarf die Kommunikation zu vereinfachen; und
-(d) bearbeiten die Abkommenskoordinatoren jede andere Angelegenheit, die
-ihnen der Gemischte Ausschuss zuweist.
-3. Jede Vertragspartei ist für die Betriebskosten und Ausgaben ihres Abkommenskoordinators verantwortlich.
-
 57
 
 0.632.316.411
 
 Zollbehandlung EFTA
+
+(d) bearbeiten die Abkommenskoordinatoren jede andere Angelegenheit, die
+ihnen der Gemischte Ausschuss zuweist.
+3. Jede Vertragspartei ist für die Betriebskosten und Ausgaben ihres Abkommenskoordinators verantwortlich.
 
 12. Kapitel
 Streitbeilegung
@@ -2551,23 +2560,16 @@ Art. 12.3
 Wahl des Forums
 
 1. Streitigkeiten in derselben Angelegenheit, die sich nach diesem Abkommen und
-dem WTO-Abkommen67 ergeben, können nach freier Wahl der beschwerdeführenden Vertragspartei im einen oder anderen Forum beigelegt werden.
+dem WTO-Abkommen68 ergeben, können nach freier Wahl der beschwerdeführenden Vertragspartei im einen oder anderen Forum beigelegt werden.
 2. Sobald die beschwerdeführende Vertragspartei die Einsetzung eines WTOSchiedsgerichts nach Artikel 6 der WTO-Vereinbarung über Regeln und Verfahren
-für die Streitbeilegung68 oder eines Schiedsgerichts nach diesem Abkommen gemäss
+für die Streitbeilegung69 oder eines Schiedsgerichts nach diesem Abkommen gemäss
 Artikel 12.6 Absatz 1 (Antrag auf ein Schiedsgericht) beantragt hat, schliesst das
 gewählte Forum bezüglich der strittigen Angelegenheit die Benutzung des anderen
 aus, sofern die Vertragsparteien nichts anderes vereinbaren.
 3. Bevor eine Vertragspartei ein Streitbeilegungsverfahren nach dem WTO-Abkommen gegen eine andere Vertragspartei anstrengt, unterrichtet sie die anderen Vertragsparteien von ihrer Absicht.
-Art. 12.4
 
-Gute Dienste, Vergleich oder Vermittlung
-
-1. Gute Dienste, Vergleich und Vermittlung sind Verfahren, die freiwillig angewendet werden, wenn die beteiligten Vertragsparteien sich darauf einigen. Sie
-können jederzeit begonnen und beendet werden. Sie können weitergeführt werden
-während eines laufenden Verfahrens vor einem Schiedsgericht, das in Übereinstimmung mit diesem Kapitel einberufen worden ist.
-
-67
 68
+69
 
 58
 
@@ -2576,8 +2578,15 @@ SR 0.632.20, Anhang 2
 
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
+Art. 12.4
+
 0.632.316.411
 
+Gute Dienste, Vergleich oder Vermittlung
+
+1. Gute Dienste, Vergleich und Vermittlung sind Verfahren, die freiwillig angewendet werden, wenn die beteiligten Vertragsparteien sich darauf einigen. Sie
+können jederzeit begonnen und beendet werden. Sie können weitergeführt werden
+während eines laufenden Verfahrens vor einem Schiedsgericht, das in Übereinstimmung mit diesem Kapitel einberufen worden ist.
 2. Verfahren, in denen gute Dienste, Vergleich und Vermittlung zum Tragen kommen, sind vertraulich und lassen die Rechte der beteiligten Vertragsparteien in allen
 anderen Verfahren unberührt.
 Art. 12.5
@@ -2592,7 +2601,7 @@ und die ersuchte Vertragspartei dies so vereinbaren.
 3. Der Antrag auf Konsultationen führt die Gründe für die Beschwerde auf, einschliesslich der Bezeichnung der fraglichen Massnahme und einer Angabe der
 gesetzlichen Grundlage für die Beschwerde.
 4. Konsultationen beginnen innert:
-(a) 30 Tagen nach Erhalt des Antrags auf Konsultationen in dringlichen Angelegenheiten69;
+(a) 30 Tagen nach Erhalt des Antrags auf Konsultationen in dringlichen Angelegenheiten70;
 (b) 45 Tagen nach Erhalt des Antrags auf Konsultationen für alle anderen Angelegenheiten; oder
 (c) derjenigen Frist, auf die sich die konsultierenden Vertragsparteien einigen.
 5. Konsultationen können persönlich durchgeführt werden oder mittels technischer
@@ -2605,12 +2614,8 @@ vollständig abgeklärt werden kann, in welcher Weise die geltende Massnahme das
 Funktionieren und die Anwendung dieses Abkommens berühren kann, und behandeln alle während der Konsultationen ausgetauschten vertraulichen oder geschützten
 Informationen auf die gleiche Art und Weise wie die Vertragspartei, welche die
 Informationen bereitgestellt hat.
-7. Die Konsultationen sind vertraulich und berühren die Rechte der konsultierenden
-Vertragsparteien im Rahmen weiterer Verfahren nicht.
-8. Die konsultierenden Vertragsparteien unterrichten die anderen Vertragsparteien
-über jede gegenseitig vereinbarte Beilegung der Angelegenheit.
 
-69
+70
 
 Dringliche Angelegenheiten schliessen Waren (Landwirtschaft, Fische und Industrie) und
 Dienstleistungen ein, die ihre Qualität oder ihren momentanen Zustand rasch verlieren.
@@ -2620,9 +2625,14 @@ ein, die nach Ablauf eines gewissen Zeitpunktes ihren Handelswert verlieren.
 59
 
 0.632.316.411
-Art. 12.6
 
 Zollbehandlung EFTA
+
+7. Die Konsultationen sind vertraulich und berühren die Rechte der konsultierenden
+Vertragsparteien im Rahmen weiterer Verfahren nicht.
+8. Die konsultierenden Vertragsparteien unterrichten die anderen Vertragsparteien
+über jede gegenseitig vereinbarte Beilegung der Angelegenheit.
+Art. 12.6
 
 Antrag auf Einsetzung eines Schiedsgerichts
 
@@ -2663,15 +2673,15 @@ Schiedsgerichts gilt das Datum, an dem der Vorsitzende ernannt wird.
 2. Jede Streitpartei ernennt innert 20 Tagen, nachdem die beklagte Vertragspartei,
 den Antrag der beschwerdeführenden Vertragspartei erhalten hat, einen Schiedsrichter, der Staatsangehöriger der genannten Vertragspartei sein kann, schlägt bis zu vier
 Kandidaten für den Vorsitz des Gerichts vor und notifiziert der anderen Streitpartei
-schriftlich den Namen des Schiedsrichters und der vorgeschlagenen Kandidaten für
-den Vorsitz des Schiedsgerichts, einschliesslich sachdienlicher Hintergrundinformationen.
-3. Innert zehn Tagen, nachdem die beklagte Vertragspartei den Antrag auf Einsetzung eines Schiedsgerichts erhalten hat, bemühen sich die Streitparteien, sich aus
 60
 
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 0.632.316.411
 
+schriftlich den Namen des Schiedsrichters und der vorgeschlagenen Kandidaten für
+den Vorsitz des Schiedsgerichts, einschliesslich sachdienlicher Hintergrundinformationen.
+3. Innert zehn Tagen, nachdem die beklagte Vertragspartei den Antrag auf Einsetzung eines Schiedsgerichts erhalten hat, bemühen sich die Streitparteien, sich aus
 den von beiden Vertragsparteien vorgeschlagenen Kandidaten auf einen Vorsitzenden des Schiedsgerichts zu einigen und diesen zu ernennen.
 4. Wenn nicht alle drei Schiedsrichter innert 30 Tagen, nachdem die beklagte Vertragspartei, den Antrag auf Einsetzung des Schiedsgerichts erhalten hat, bezeichnet
 oder ernannt worden sind, werden auf Antrag einer jeglichen Streitpartei die erforderlichen Ernennungen vom Generaldirektor der WTO vorgenommen, nachdem er
@@ -2702,15 +2712,15 @@ und nehmen von ihnen keine Weisungen entgegen; und
 (d) entsprechen dem nach den Musterverfahrensregeln erstellten Verhaltenskodex.
 2. Hat eine Streitpartei berechtigte Zweifel an der Vereinbarkeit eines Schiedsrichters mit dem nach den Musterverfahrensregeln erstellten Verhaltenskodex, so kann
 sie der anderen Streitpartei die Abberufung des Schiedsrichters vorschlagen. Willigt
-die andere Streitpartei nicht ein oder tritt der Schiedsrichter nicht zurück, so obliegt
-der Entscheid dem Generaldirektor der WTO.
-
 61
 
 0.632.316.411
-Art. 12.10
 
 Zollbehandlung EFTA
+
+die andere Streitpartei nicht ein oder tritt der Schiedsrichter nicht zurück, so obliegt
+der Entscheid dem Generaldirektor der WTO.
+Art. 12.10
 
 Aufgabe des Schiedsgerichts
 
@@ -2751,16 +2761,17 @@ und Gegendarstellungen einzureichen;
 Schiedsparteien nicht anders vereinbart;
 (c) den Schutz von Informationen, die von einer Vertragspartei als vertraulich
 bezeichnet worden sind;
-(d) sofern die Streitpartien nichts anderes vereinbaren, finden die Anhörungen
-in Washington D.C. statt;
-(e) bei Vorbringung mündlicher Argumente haben die Streitparteien das Recht,
-entweder ihre eigene Sprache oder das Englische zu verwenden. Schriftliche
+
 62
 
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 0.632.316.411
 
+(d) sofern die Streitpartien nichts anderes vereinbaren, finden die Anhörungen
+in Washington D.C. statt;
+(e) bei Vorbringung mündlicher Argumente haben die Streitparteien das Recht,
+entweder ihre eigene Sprache oder das Englische zu verwenden. Schriftliche
 Eingaben sind in Spanisch mit englischer Übersetzung oder in Englisch mit
 spanischer Übersetzung einzureichen;
 (f) auf Antrag einer Streitpartei oder aus eigener Initiative kann das Schiedsgericht von Sachverständigen Informationen und technischen Rat einholen, die
@@ -2796,16 +2807,18 @@ Pflichten nach diesem Abkommen nicht nachgekommen ist, oder jeglicher
 anderer nach dem Mandat beantragter Feststellung;
 (b) Empfehlungen zur Beilegung der Streitigkeit und zur Umsetzung des
 Schiedsspruchs;
+
+63
+
+0.632.316.411
+
+Zollbehandlung EFTA
+
 (c) falls beantragt, Feststellungen über die Höhe der nachteiligen Handelsauswirkungen, die der beschwerdeführenden Vertragspartei dadurch entstanden
 sind, dass die Vertragspartei, gegen die sich die Beschwerde richtete, die
 Pflichten nach dem Abkommen nicht erfüllt hat; und
 (d) falls beantragt, eine angemessene Frist zur Umsetzung des Schiedsspruchs.
-63
-
-0.632.316.411
 Art. 12.14
-
-Zollbehandlung EFTA
 
 Antrag auf Klärung des Schiedsspruchs
 
@@ -2839,11 +2852,6 @@ Umsetzung des Schiedsspruchs und Ausgleich
 
 1. Die Entscheide des Schiedsgerichts in Angelegenheiten nach Artikel 12.13 (Bericht des Schiedsgerichts) Absatz 3 Buchstaben (a) und (d) sind endgültig und für
 die Streitparteien bindend.
-2. Die beklagte Vertragspartei notifiziert der anderen Vertragspartei innert 30 Tagen
-nach Bekanntmachung des Schiedsspruchs, wann und wie sie den Entscheid umsetzen wird. Die beklagte Vertragspartei setzt den Entscheid unverzüglich oder, falls
-undurchführbar, innerhalb einer angemessenen Zeitdauer um, sofern der Schiedsspruch keine Zeitdauer für die Umsetzung des Entscheids gemäss Artikel 12.13
-(Bericht des Schiedsgerichts) Absatz 3 Buchstabe (d) festlegt oder die Streitparteien
-eine andere Zeitdauer vereinbaren. Die beklagte Vertragspartei berücksichtigt für die
 
 64
 
@@ -2851,6 +2859,11 @@ Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 0.632.316.411
 
+2. Die beklagte Vertragspartei notifiziert der anderen Vertragspartei innert 30 Tagen
+nach Bekanntmachung des Schiedsspruchs, wann und wie sie den Entscheid umsetzen wird. Die beklagte Vertragspartei setzt den Entscheid unverzüglich oder, falls
+undurchführbar, innerhalb einer angemessenen Zeitdauer um, sofern der Schiedsspruch keine Zeitdauer für die Umsetzung des Entscheids gemäss Artikel 12.13
+(Bericht des Schiedsgerichts) Absatz 3 Buchstabe (d) festlegt oder die Streitparteien
+eine andere Zeitdauer vereinbaren. Die beklagte Vertragspartei berücksichtigt für die
 Beilegung der Streitigkeit und die Umsetzung des Entscheids alle Empfehlungen des
 Schiedsgerichts.
 3. Die beklagte Vertragspartei kann der beschwerdeführenden Vertragspartei innert
@@ -2881,17 +2894,18 @@ das Schiedsgericht für mit den Pflichten aus diesem Abkommen unvereinbar befund
 dieses Abkommens befunden wurde, mit den Entscheiden des Schiedsgerichts in
 Übereinstimmung gebracht worden ist oder bis die Streitparteien die Streitigkeit
 anderweitig beigelegt haben.
-4. Die beschwerdeführende Vertragspartei notifiziert spätestens 30 Tage vor dem
-Zeitpunkt, zu dem die Aussetzung wirksam werden soll, der beklagten Vertragspartei die Vorteile, die sie auszusetzen beabsichtigt, die Gründe für die Aussetzung
-und deren Beginn. Innert 15 Tagen nach dieser Notifikation kann die beklagte Vertragspartei dem ursprünglichen Schiedsgericht beantragen, über jede Uneinigkeit in
-Bezug auf die notifizierte Aussetzung zu entscheiden, einschliesslich der Frage, ob
-die Aussetzung von Vorteilen gerechtfertigt ist und ob die Vorteile, welche die
+
 65
 
 0.632.316.411
 
 Zollbehandlung EFTA
 
+4. Die beschwerdeführende Vertragspartei notifiziert spätestens 30 Tage vor dem
+Zeitpunkt, zu dem die Aussetzung wirksam werden soll, der beklagten Vertragspartei die Vorteile, die sie auszusetzen beabsichtigt, die Gründe für die Aussetzung
+und deren Beginn. Innert 15 Tagen nach dieser Notifikation kann die beklagte Vertragspartei dem ursprünglichen Schiedsgericht beantragen, über jede Uneinigkeit in
+Bezug auf die notifizierte Aussetzung zu entscheiden, einschliesslich der Frage, ob
+die Aussetzung von Vorteilen gerechtfertigt ist und ob die Vorteile, welche die
 beschwerdeführende Vertragspartei auszusetzen beabsichtigt, übertrieben sind. Der
 Entscheid des Schiedsgerichts ergeht innert 45 Tagen ab diesem Antrag und ist
 endgültig und bindend. Vorteile werden nicht ausgesetzt, bis das Schiedsgericht
@@ -2927,17 +2941,16 @@ Inkrafttreten
 Bestimmungen der Vertragsparteien. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Depositar hinterlegt.
 2. Dieses Abkommen tritt am 1. Juni 2011 in Kraft, falls Peru und mindestens ein
 EFTA-Staat mindestens zwei Monate zuvor ihre Ratifikations-, Annahme- oder
-Genehmigungsurkunden beim Depositar hinterlegt oder ihm die vorläufige Anwendung notifiziert haben.
-3. Tritt dieses Abkommen nicht am 1. Juni 2011 in Kraft, so tritt es am ersten Tag
-des dritten Monats in Kraft, nachdem sowohl Peru als auch mindestens ein EFTAStaat ihre Ratifikations-, Annahme- oder Genehmigungsurkunden beim Depositar
-hinterlegt oder ihm die vorläufige Anwendung notifiziert haben.
-
 66
 
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 0.632.316.411
 
+Genehmigungsurkunden beim Depositar hinterlegt oder ihm die vorläufige Anwendung notifiziert haben.
+3. Tritt dieses Abkommen nicht am 1. Juni 2011 in Kraft, so tritt es am ersten Tag
+des dritten Monats in Kraft, nachdem sowohl Peru als auch mindestens ein EFTAStaat ihre Ratifikations-, Annahme- oder Genehmigungsurkunden beim Depositar
+hinterlegt oder ihm die vorläufige Anwendung notifiziert haben.
 4. Für einen EFTA-Staat, der seine Ratifikations-, Annahme- oder Genehmigungsurkunde nach Inkrafttreten dieses Abkommens hinterlegt, tritt dieses Abkommen am
 ersten Tag des dritten Monates nach der Hinterlegung seiner Urkunde in Kraft.
 5. Hat Peru dieses Abkommen ratifiziert, so kann ein EFTA-Staat bei ausstehender
@@ -2967,7 +2980,13 @@ Vertragsparteien in Kraft tritt, die ihre innerstaatlichen Bestimmungen erfüllt
 falls sich Peru und mindestens ein EFTA-Staat unter diesen Vertragsparteien befinden. Eine Vertragspartei kann bei ausstehender Ratifikation, Annahme oder Genehmigung der Änderung unter Vorbehalt ihrer innerstaatlichen Bestimmungen und ab
 Notifikation des Depositars die Änderung vorläufig anwenden.
 5. Der Änderungstext sowie die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Depositar hinterlegt.
+
+67
+
+0.632.316.411
 Art. 13.4
+
+Zollbehandlung EFTA
 
 Beitritt
 
@@ -2975,13 +2994,6 @@ Beitritt
 kann vorbehältlich der Genehmigung des Beitritts durch den Gemischten Ausschuss
 diesem Abkommen zu Bedingungen beitreten, die zwischen dem beitretenden Staat
 und den bisherigen Vertragsparteien ausgehandelt werden können.
-
-67
-
-0.632.316.411
-
-Zollbehandlung EFTA
-
 2. Für einen beitretenden Staat tritt dieses Abkommen am ersten Tag des dritten
 Monats nach Hinterlegung der letzten Zustimmungsurkunde der Vertragsparteien
 und der Beitrittsurkunde des beitretenden Staates in Kraft.
@@ -3018,8 +3030,6 @@ Texte dieses Abkommens gleichermassen gültig und verbindlich. Im Abweichungsfal
 und verbindlich:
 (a) in Englisch:
 (i) die Tabelle in Anhang II (Ausgenommene Erzeugnisse),
-(ii) Appendix 1 zu Anhang III (Landwirtschaftliche Verarbeitungserzeugnisse), und
-(iii) die Tabellen 1 und 2 in Anhang IV (Fische und andere Meeresprodukte).
 
 68
 
@@ -3027,6 +3037,8 @@ Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 0.632.316.411
 
+(ii) Appendix 1 zu Anhang III (Landwirtschaftliche Verarbeitungserzeugnisse), und
+(iii) die Tabellen 1 und 2 in Anhang IV (Fische und andere Meeresprodukte).
 (b) in Spanisch:
 (i) die Appendizes 2 und 3 zu Anhang III (Landwirtschaftliche Verarbeitungserzeugnisse),
 (ii) die Tabelle 3 in Anhang IV (Fische und andere Meeresprodukte), und
@@ -3326,7 +3338,7 @@ Art. 13.8 Depositar
 
 Zollbehandlung EFTA
 
-Liste der Anhänge70
+Liste der Anhänge71
 Annex I
 Annex II
 Annex III
@@ -3343,7 +3355,7 @@ Annex XI
 
 Annex XII
 
-70
+71
 
 74
 
@@ -3404,7 +3416,7 @@ Referred to in Paragraph 5 of Article 6.18 regarding Contact Points for Scientif
 
 Die Anhänge und die Protokolle sind nur in englischer Originalsprache verfügbar und
 können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
-http://www.efta.int/free-trade/free-trade-agreements/peru/
+www.efta.int/free-trade/free-trade-agreements/peru/
 
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
