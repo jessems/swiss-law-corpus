@@ -4,20 +4,20 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Verordnung des WBF vom 21. April 2011 über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung"
 lang: "de"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20120401-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 822.115.4
-Verordnung des EVD
+Verordnung des WBF
 über die Ausnahmen vom Verbot von Nacht- und
 Sonntagsarbeit während der beruflichen Grundbildung
-vom 21. April 2011 (Stand am 1. April 2012)
+vom 21. April 2011 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement (EVD),
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf Artikel 14 der Jugendarbeitsschutzverordnung vom
-28. September 20071,
+28. September 20072,
 verordnet:
 Art. 1
 
@@ -81,6 +81,9 @@ An Tagen vor Besuchen der Berufsfachschule oder vor Besuchen von überbetrieblic
 
 AS 2011 1661
 1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+2
 SR 822.115
 
 1
@@ -158,8 +161,6 @@ Detailhandelsassistentin EBA/Detailhandelsassistent EBA in der Ausbildungs- und 
 
 2 Lernende dürfen wie folgt an Sonntagen arbeiten:
 
-2
-
 a.
 
 ab dem vollendeten 16. Altersjahr: höchstens einen Sonntag pro Monat;
@@ -168,12 +169,7 @@ b.
 
 ab dem vollendeten 17. Altersjahr: höchstens 2 Sonntage pro Monat.
 
-Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
-während der beruflichen Grundbildung
-
 Art. 5
-
-822.115.4
 
 Milchtechnologiebranche
 
@@ -181,9 +177,16 @@ Milchtechnologiebranche
 
 a.
 
+2
+
 Milchtechnologin EFZ/Milchtechnologe EFZ;
 
+Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
+während der beruflichen Grundbildung
+
 b.
+
+822.115.4
 
 Milchpraktikerin EBA/Milchpraktiker EBA.
 
@@ -259,12 +262,7 @@ d.
 
 Auf Nachtarbeit folgt Tagesarbeit von mindestens gleicher Dauer.
 
-3
-
-822.115.4
 Art. 7
-
-Arbeitnehmerschutz
 
 Bereich Produktions- und Verpackungsanlagen
 
@@ -274,6 +272,11 @@ a.
 
 Lernende ab dem vollendeten 16. Altersjahr dürfen höchstens 5 Nächte pro
 Woche und höchstens 30 Nächte pro Jahr arbeiten.
+3
+
+822.115.4
+
+Arbeitnehmerschutz
 
 b.
 
@@ -330,10 +333,6 @@ Gesundheitswesen
 
 1 Die Bestimmungen gelten für folgende berufliche Grundbildungen:
 
-2
-
-4
-
 a.
 
 Fachfrau Gesundheit EFZ/Fachmann Gesundheit EFZ;
@@ -354,17 +353,9 @@ e.
 
 tiermedizinische Praxisassistentin EFZ/tiermedizinischer Praxisassistent EFZ;
 
-f.2
+f.3
 
 Assistentin Gesundheit und Soziales EBA/Assistent Gesundheit und Soziales EBA.
-
-Eingefügt durch Ziff. I der V des EVD vom 3. Febr. 2012, in Kraft seit 1. April 2012
-(AS 2012 927).
-
-Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
-während der beruflichen Grundbildung
-
-822.115.4
 
 2 Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 2 Nächte pro Woche
 
@@ -373,7 +364,20 @@ und höchstens 10 Nächte pro Jahr arbeiten.
 
 einen den Sonntagen gleichgestellten Feiertag pro Monat arbeiten, jedoch höchstens
 2 Feiertage pro Jahr, die nicht auf einen Sonntag fallen.
+
+3
+
+4
+
+Eingefügt durch Ziff. I der V des WBF vom 3. Febr. 2012, in Kraft seit 1. April 2012
+(AS 2012 927).
+
+Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
+während der beruflichen Grundbildung
+
 Art. 11
+
+822.115.4
 
 Gleisbau
 
@@ -430,16 +434,11 @@ Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 2 Sonn- oder
 Feiertage pro Monat arbeiten, jedoch höchstens 2 Feiertage pro Jahr, die
 nicht auf einen Sonntag fallen.
 
-5
-
-822.115.4
 Art. 13
-
-Arbeitnehmerschutz
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EVD vom 29. Mai 20083 über die Ausnahmen vom Verbot von
+Die Verordnung des WBF vom 29. Mai 20084 über die Ausnahmen vom Verbot von
 Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
 Art. 14
 
@@ -447,8 +446,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. Mai 2011 in Kraft.
 
-3
+4
+
+[AS 2008 2473, 2009 1613, 2010 533 1507]
+
+5
+
+822.115.4
 
 6
 
-[AS 2008 2473, 2009 1613, 2010 533 1507]
+Arbeitnehmerschutz

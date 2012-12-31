@@ -4,19 +4,19 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordinanza del DEFR del 21 aprile 2011 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20120401-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 822.115.4
-Ordinanza del DFE
+Ordinanza del DEFR
 sulle deroghe al divieto del lavoro notturno e domenicale
 durante la formazione professionale di base
-del 21 aprile 2011 (Stato 1° aprile 2012)
+del 21 aprile 2011 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia (DFE),
-visto l’articolo 14 dell’ordinanza del 28 settembre 20071 sulla protezione
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
+visto l’articolo 14 dell’ordinanza del 28 settembre 20072 sulla protezione
 dei giovani lavoratori,
 ordina:
 Art. 1
@@ -81,6 +81,10 @@ massimo 10 notti all’anno fino alle 01.00;
 
 RU 2011 1661
 1
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+2
 RS 822.115
 
 1
@@ -381,7 +385,7 @@ e.
 
 assistente di studio veterinario AFC;
 
-f.2
+f.3
 
 addetta alle cure sociosanitarie CFP/addetto alle cure sociosanitarie CFP.
 
@@ -399,7 +403,7 @@ Costruzione di binari
 Per l’occupazione di persone che seguono la formazione professionale di base di
 costruttrice di binari AFC/costruttore di binari AFC (campo professionale Costruzione delle vie di traffico) si applicano le seguenti disposizioni:
 
-2
+3
 
 a.
 
@@ -417,7 +421,7 @@ c.
 
 una settimana di lavoro notturno deve essere seguita da almeno una settimana di lavoro diurno.
 
-Introdotta dal n. I dell'O del DFE del 3 feb. 2012, in vigore dal 1° apr. 2012
+Introdotta dal n. I dell'O del DEFR del 3 feb. 2012, in vigore dal 1° apr. 2012
 (RU 2012 927).
 
 5
@@ -466,14 +470,15 @@ Art. 13
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFE del 29 maggio 20083 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base è abrogata.
+L’ordinanza del DEFR del 29 maggio 20084 sulle deroghe al divieto del lavoro
+notturno e domenicale durante la formazione professionale di base è abrogata.
 Art. 14
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 maggio 2011.
 
-3
+4
 
 6
 
