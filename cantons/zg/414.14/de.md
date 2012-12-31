@@ -3,18 +3,20 @@ jurisdiction: "ZG"
 number: "414.14"
 title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/104847/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/104860/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "pdf"
 ---
+
+Kanton Zug
 
 414.14
 
 Reglement
 über die Maturitätsprüfungen an den kantonalen und an
 den anerkannten privaten Gymnasien
-Vom 2. Mai 2008 (Stand 1. August 2012)
+Vom 2. Mai 2008 (Stand 1. Januar 2013)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 gestützt auf die Verordnung des Bundesrates bzw. das Reglement der
@@ -51,18 +53,18 @@ GS 29, 737
 § 2
 Zeitpunkt
 1
-Die Maturitätsprüfungen finden grundsätzlich am Ende der Ausbildung
-der betreffenden Schule statt. (6-jähriges Gymnasium: am Ende des 6. Jahreskurses, 4-jähriges Gymnasium: am Ende des 4. Jahreskurses). Einzelne
-Prüfungen können im Rahmen des MAR auf Antrag der Schulleitung von
-der Maturitätskommission früher angesetzt werden.
+Die Maturitätsprüfungen finden grundsätzlich am Ende der Ausbildung der
+betreffenden Schule statt. (6-jähriges Gymnasium: am Ende des 6. Jahreskurses, 4-jähriges Gymnasium: am Ende des 4. Jahreskurses). Einzelne Prüfungen können im Rahmen des MAR auf Antrag der Schulleitung von der
+Maturitätskommission früher angesetzt werden.
 
 2. Organe
 § 3
 Maturitätskommission
 1
 Die Direktion für Bildung und Kultur wählt die Maturitätskommission. Sie
-setzt sich zusammen aus dem Leiter des Amtes für Mittelschulen (Präsident), drei Vertreterinnen und Vertretern der Schulkommission der
-Kantonsschule und des Kantonalen Gymnasiums Menzingen, zwei Vertreterinnen und Vertretern der Schulleitungen sowie einer Vertretung der Hochschulen.
+setzt sich zusammen aus dem Leiter des Amtes für Mittelschulen (Präsident)
+und jeweils zwei Vertreterinnen und Vertretern der Schulkommission der
+kantonalen Mittelschulen, der Schulleitungen sowie der Hochschulen. *
 2
 Die Maturitätskommission hat insbesondere folgende Aufgaben:
 a) beaufsichtigt die Maturitätsprüfungen;
@@ -91,12 +93,12 @@ Fachlehrpersonen und Expertinnen bzw. Experten
 1
 Die Fachlehrperson nimmt als Examinierende die Prüfungen ab.
 2
-
-414.14
+Die Expertinnen und Experten sind in der Regel Fachleute des entsprechenden Prüfungsfachs.
 2
 
-Die Expertinnen und Experten sind in der Regel Fachleute des entsprechenden Prüfungsfachs.
+414.14
 3
+
 Fachlehrperson und Expertin bzw. Experte setzen gemeinsam sowohl die
 Prüfungsnoten als auch die Maturanote.
 
@@ -152,8 +154,9 @@ einzelne Fächer eine Dauer von 20 Minuten festlegen.
 Die Maturandinnen und Maturanden sind in der Regel in mindestens zwei
 Teilgebieten zu prüfen.
 4
-Die Expertinnen und Experten überwachen den ordnungsgemässen Verlauf der mündlichen Prüfungen. Sie halten den Ablauf der Prüfung schriftlich fest. Die Beteiligung an den Prüfungen erfolgt in Absprache mit der
-Fachlehrperson.
+Die Expertinnen und Experten überwachen den ordnungsgemässen Verlauf
+der mündlichen Prüfungen. Sie halten den Ablauf der Prüfung schriftlich
+fest. Die Beteiligung an den Prüfungen erfolgt in Absprache mit der Fachlehrperson.
 
 4. Anforderungen
 § 9
@@ -331,8 +334,8 @@ a) Die Aufschrift «Schweizerische Eidgenossenschaft» sowie die Bezeichnung «K
 b) den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des
 Bundesrats und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995»;
 c) die Bezeichnung der Schule;
-d) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der
-Inhaberin bzw. des Inhabers;
+d) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer:
+Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin bzw. des Inhabers;
 e) die Angabe der Zeit, während der die Inhaberin bzw. der Inhaber die
 Schule besucht hat, mit Datum des Eintritts und des Austritts;
 f)
@@ -382,6 +385,7 @@ BGS 412.11
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+02.05.2008
 24.04.2009
 24.04.2009
 22.10.2010
@@ -391,10 +395,12 @@ Beschluss
 04.09.2012
 04.09.2012
 04.09.2012
+26.02.2013
 
 10
 
 Inkrafttreten
+02.05.2008
 01.05.2009
 01.05.2009
 01.08.2011
@@ -404,8 +410,10 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.01.2013
 
 Element
+Erlass
 § 21 Abs. 1, b)
 § 21 Abs. 1, c)
 § 6 Abs. 1
@@ -415,8 +423,10 @@ Element
 § 12 Abs. 2
 § 13 Abs. 2
 § 13 Abs. 3
+§ 3 Abs. 1
 
 Änderung
+Erstfassung
 geändert
 eingefügt
 geändert
@@ -426,8 +436,10 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 
 GS Fundstelle
+GS 29, 737
 GS 30, 109
 GS 30, 109
 GS 30, 617
@@ -437,11 +449,14 @@ GS 31, 135
 GS 31, 683
 GS 31, 683
 GS 31, 683
+GS 2013/008
 
 414.14
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
+§ 3 Abs. 1
 § 6 Abs. 1
 § 12 Abs. 2
 § 13 Abs. 2
@@ -453,6 +468,8 @@ Element
 § 21 Abs. 1, c)
 
 Beschluss
+02.05.2008
+26.02.2013
 22.10.2010
 04.09.2012
 04.09.2012
@@ -464,6 +481,8 @@ Beschluss
 24.04.2009
 
 Inkrafttreten
+02.05.2008
+01.01.2013
 01.08.2011
 01.08.2012
 01.08.2012
@@ -475,6 +494,8 @@ Inkrafttreten
 01.05.2009
 
 Änderung
+Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -486,6 +507,8 @@ geändert
 eingefügt
 
 GS Fundstelle
+GS 29, 737
+GS 2013/008
 GS 30, 617
 GS 31, 683
 GS 31, 683
