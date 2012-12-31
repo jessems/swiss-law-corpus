@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.14"
 title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.14/versions/1092/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.14/versions/1143/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien
 
-Vom 2. Mai 2008 (Stand 1. August 2012)
+Vom 2. Mai 2008 (Stand 1. Januar 2013)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -39,7 +39,7 @@ verfügt:
 
 ###### § 3 Maturitätskommission
 
-<sup>1</sup> Die Direktion für Bildung und Kultur wählt die Maturitätskommission. Sie setzt sich zusammen aus dem Leiter des Amtes für Mittelschulen (Präsident), drei Vertreterinnen und Vertretern der Schulkommission der Kantonsschule und des Kantonalen Gymnasiums Menzingen, zwei Vertreterinnen und Vertretern der Schulleitungen sowie einer Vertretung der Hochschulen.
+<sup>1</sup> Die Direktion für Bildung und Kultur wählt die Maturitätskommission. Sie setzt sich zusammen aus dem Leiter des Amtes für Mittelschulen (Präsident) und jeweils zwei Vertreterinnen und Vertretern der Schulkommission der kantonalen Mittelschulen, der Schulleitungen sowie der Hochschulen. \*
 
 <sup>2</sup> Die Maturitätskommission hat insbesondere folgende Aufgaben:
 
@@ -234,12 +234,14 @@ GS 29, 737
 | 04.09.2012 | 01.08.2012 | § 12 Abs. 2 | geändert | GS 31, 683 |
 | 04.09.2012 | 01.08.2012 | § 13 Abs. 2 | geändert | GS 31, 683 |
 | 04.09.2012 | 01.08.2012 | § 13 Abs. 3 | geändert | GS 31, 683 |
+| 26.02.2013 | 01.01.2013 | § 3 Abs. 1 | geändert | GS 2013/008 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2008 | 02.05.2008 | Erstfassung | GS 29, 737 |
+| § 3 Abs. 1 | 26.02.2013 | 01.01.2013 | geändert | GS 2013/008 |
 | § 6 Abs. 1 | 22.10.2010 | 01.08.2011 | geändert | GS 30, 617 |
 | § 12 Abs. 2 | 04.09.2012 | 01.08.2012 | geändert | GS 31, 683 |
 | § 13 Abs. 2 | 04.09.2012 | 01.08.2012 | geändert | GS 31, 683 |
