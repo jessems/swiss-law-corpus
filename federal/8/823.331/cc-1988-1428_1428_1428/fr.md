@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1428_1428_1428"
 title: "Ordonnance du 9 août 1988 relative à la constitution de réserves de crise bénéficiant d'allégements fiscaux (OCRC)"
 short: "OCRC"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1428_1428_1428/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1428_1428_1428-20090101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1428_1428_1428/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1428_1428_1428-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+823.331
 Ordonnance
 relative à la constitution de réserves de crise
 bénéficiant d’allégements fiscaux
-
-823.331
-
 (OCRC)
-du 9 août 1988 (Etat le 1er janvier 2009)
+du 9 août 1988 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 22 de la loi fédérale du 20 décembre 1985 sur la constitution de réserves de
@@ -62,11 +60,6 @@ c.
 
 Les plus-values immobilières réalisées par commercialisation ou par réévaluation comptable;
 
-d.
-
-les bénéfices et rendements qui, en vertu de la jurisprudence du Tribunal fédéral en matière de répartition fiscale intercantonale, ne sont imposables que
-dans le canton où est situé le bien immobilier.
-
 RO 1988 1428
 1
 RS 823.33
@@ -74,20 +67,26 @@ RS 823.33
 1
 
 823.331
+d.
+
 Art. 4
 
 Marché du travail et possibilités de travail
 
+les bénéfices et rendements qui, en vertu de la jurisprudence du Tribunal
+fédéral en matière de répartition fiscale intercantonale, ne sont imposables
+que dans le canton où est situé le bien immobilier.
 Versements annuels
 (art. 4 et LCRC)
 
 1 L’entreprise qui souhaite alimenter ses réserves doit effectuer le versement en
 
 question à la Confédération ou sur un compte bancaire bloqué dans les six mois qui
-suivent le terme de l’exercice comptable durant lequel il est comptabilisé. Sur requête motivée, le Secrétariat d’Etat à l’économie2 (seco) peut prolonger ce délai de
+suivent le terme de l’exercice comptable durant lequel il est comptabilisé. Sur requête motivée, le Secrétariat d’Etat à l’économie2 (SECO) peut prolonger ce délai de
 six mois au maximum.
-2 Le Département fédéral de l’économie3 (Département) peut conclure avec les banques des conventions relatives à l’acceptation et à la rémunération de fonds déposés
-à titre de réserves.
+2 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)3
+peut conclure avec les banques des conventions relatives à l’acceptation et à la
+rémunération de fonds déposés à titre de réserves.
 3 Les dépôts ne peuvent être effectués qu’auprès de banques ayant signé la conven-
 
 tion du 29 juillet 1988 avec la Confédération. Le compte bloqué est établi au nom de
@@ -112,39 +111,38 @@ d’intérêt moyens des obligations de caisse des grandes banques.5
 d’intérêt. Les nouveaux taux s’appliquent à l’ensemble des réserves existantes.
 3 L’Association suisse des banquiers calcule la rémunération et la communique à
 
-l’Administration fédérale des finances, au seco et aux banques participant à la convention (art. 4, al. 3).
+l’Administration fédérale des finances, au SECO et aux banques participant à la convention (art. 4, al. 3).
 4 A la fin de l’année, l’entreprise peut disposer des intérêts. Ceux-ci ne sont pas portés au crédit du compte bloqué. Ils constituent un rendement imposable.
+2
+
+3
+
+4
+5
+
+2
+
+Nouvelle dénomination selon l’art. 22 al. 2 ch. 3 de l’O du 17 nov. 1999, en vigueur
+depuis le 1er juil. 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le
+présent texte.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2004
+(RO 2004 3435).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2004
+(RO 2004 3435).
+
+Constitution de réserves de crise bénéficiant d'allégements fiscaux. O
 
 Art. 6a6
+
+823.331
 
 Rémunération des versements effectués depuis le 1er janvier 2004
 
 1 Les versements sur des comptes bloqués en banque effectués à partir du 1er janvier
 2004 sont rémunérés individuellement selon entente entre la banque et son client.
-2
-
-3
-4
-5
-6
-
-2
-
-Nouvelle dénomination selon l’art. 22 al. 2 ch. 3 de l’O du 17 nov. 1999, en vigueur
-depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans
-tout le présent texte.
-Nouvelle dénomination selon l’ACF du 19 déc. 1998 (non publié).
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2004
-(RO 2004 3435).
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2004
-(RO 2004 3435).
-Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2004
-(RO 2004 3435).
-
-Constitution de réserves de crise bénéficiant d'allégements fiscaux – O
-
-823.331
-
 2 Les versements sur des comptes bloqués auprès de la Confédération
 
 effectués à
@@ -169,11 +167,12 @@ Art. 8
 Délai pour la réalisation
 (art. 11 LCRC)
 
-1 Le délai final pour la réalisation des mesures de relance est fixé par le Département
+1 Le délai final pour la réalisation des mesures de relance est fixé par le DEFR en cas
 
-en cas de libération générale et par le seco en cas de libération individuelle. D’autre
-part, en cas de libération générale, le Département peut fixer un délai pour l’attribution des commandes à des tiers.
-2 Sur requête motivée, le seco peut proroger ces délais pour une entreprise.
+de libération générale et par le SECO en cas de libération individuelle. D’autre part,
+en cas de libération générale, le DEFR peut fixer un délai pour l’attribution des
+commandes à des tiers.
+2 Sur requête motivée, le SECO peut proroger ces délais pour une entreprise.
 
 Art. 9
 
@@ -186,6 +185,9 @@ affecté l’ensemble des réserves au financement de mesures de relance conform
 aux dispositions en la matière.7
 2 La preuve doit contenir notamment les indications suivantes:
 
+6
+7
+
 a.
 
 confirmation du respect des délais fixés selon l’art. 8;
@@ -197,21 +199,18 @@ spécification des coûts des commandes passées à des tiers et du prix de revi
 c.
 
 relevé de compte de l’Administration fédérale des finances ou de la banque.
-
-3 …8
-
-7
-8
-
+Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2004
+(RO 2004 3435).
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6479).
-Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6479).
 
 3
 
 823.331
 
 Marché du travail et possibilités de travail
+
+3 …8
 
 Section 3
 
@@ -270,20 +269,23 @@ Obligation d’annoncer
 (art. 18 LCRC)
 
 Art. 13
-L’entreprise est tenue d’annoncer dans un délai d’un mois au seco tout changement
-de nom, de forme juridique, de siège et de but, ainsi que d’appartenance à une branche.
+L’entreprise est tenue d’annoncer dans un délai d’un mois au SECO tout changement de nom, de forme juridique, de siège et de but, ainsi que d’appartenance à
+une branche.
+8
 
 4
 
-Constitution de réserves de crise bénéficiant d'allégements fiscaux – O
+Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6479).
 
-Section 59
+Constitution de réserves de crise bénéficiant d'allégements fiscaux. O
+
+Section 5
 
 823.331
 
 …
 
-Art. 14 et 15
+Art. 14 et 159
 …
 
 Section 6
@@ -296,39 +298,15 @@ Modification de l’ordonnance sur les réserves de crise
 par l’économie privée
 (art. 26 LCRC)
 
-L’ordonnance du 11 mars 1952 sur les réserves de crise10 est modifiée comme il
-suit:
-Art. 1, 2 et 6 à 8
-Abrogés
-Art. 9
-…
-Art. 13
-Abrogé
-Art. 14
-…
-Art. 18 et 19
-Abrogés
-
-9
-10
-
-Abrogée par le ch. 16 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
-procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
-RS 823.321. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-5
-
-823.331
+…10
 Art. 16a11
-
-Marché du travail et possibilités de travail
 
 Dernière libération générale des réserves de crise
 
 1 Les réserves de crise de l’économie privée sont libérées pour la dernière fois pour
 
-toutes les branches économiques dans l’ensemble de la Suisse et affectées au financement de mesures de relance.
+toutes les branches économiques dans l’ensemble de la Suisse et affectées au
+financement de mesures de relance.
 2 Elles sont intégralement utilisées pour le financement de mesures de relance.
 
 Art. 17
@@ -337,9 +315,22 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1988.
 
+9
+
+10
 11
+
+Abrogés par le ch. 16 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
+procédure des commissions fédérales de recours et d’arbitrage, avec effet au 1er mars
+1993 (RO 1993 879).
+Les mod. peuvent être consultés au RO 1988 1428.
+Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6479).
+
+5
+
+823.331
 
 6
 
-Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6479).
+Marché du travail et possibilités de travail

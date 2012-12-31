@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1428_1428_1428"
 title: "Verordnung vom 9. August 1988 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven (ABRV)"
 short: "ABRV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1428_1428_1428/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1428_1428_1428-20090101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1428_1428_1428/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1428_1428_1428-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Arbeitsbeschaffungsreserven
 823.331
 
 (ABRV)
-vom 9. August 1988 (Stand am 1. Januar 2009)
+vom 9. August 1988 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22 des Bundesgesetzes vom 20. Dezember 19851
@@ -85,13 +85,10 @@ Jährliche Einlagen
 Monaten nach Abschluss des Geschäftsjahres, in dem die Reserven verbucht worden
 sind, den entsprechenden Betrag dem Bund oder auf ein Sperrkonto einer Bank
 überweisen. Auf begründetes Gesuch hin kann das Staatssekretariat für Wirtschaft
-(seco)2 die Frist um höchstens sechs Monate verlängern.
-2 Das
-
-Eidgenössische Volkswirtschaftsdepartement (Departement) kann mit den
-Banken Vereinbarungen über die Entgegennahme von Einlagen und die Verzinsung
-von Reservevermögen abschliessen.
-
+(SECO)2 die Frist um höchstens sechs Monate verlängern.
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)3
+kann mit den Banken Vereinbarungen über die Entgegennahme von Einlagen und
+die Verzinsung von Reservevermögen abschliessen.
 3 Unternehmen dürfen die Einlagen nur bei den Banken vornehmen, die die Verein-
 
 barung vom 29. Juli 1988 mit dem Bund unterzeichnet haben. Das Sperrkonto lautet
@@ -103,32 +100,33 @@ Sperrfrist für die Bildung von Reserven
 Der Reingewinn von Geschäftsjahren, in welchen das Unternehmen Arbeitsbeschaffungsmassnahmen durchführt, darf nicht zur Bildung von Reserven verwendet werden.
 Art. 6
 
-Verzinsung von Einlagen bis 31. Dezember 20033
+Verzinsung von Einlagen bis 31. Dezember 20034
 (Art. 6 ABRG)
 
 1 Der Zinssatz für Einlagen bis zum 31. Dezember 2003 entspricht dem arithmeti-
 
 schen Mittel, auf- bzw. abgerundet auf 1/8 Prozent, aus dem Kassazinssatz für Obligationen der Eidgenossenschaft für 10 Jahre und den durchschnittlichen Zinssätzen
-für Kassenobligationen der Grossbanken.4
+für Kassenobligationen der Grossbanken.5
 2 Der Zinssatz wird auf Beginn jedes Vierteljahres der Zinsentwicklung angepasst.
 
 Die neuen Sätze gelten für den gesamten Reservenbestand.
 3 Die Schweizerische Bankiervereinigung ermittelt den Zinssatz und teilt diesen der
 
-Eidgenössischen Finanzverwaltung, dem seco und den an der Vereinbarung (Art. 4
+Eidgenössischen Finanzverwaltung, dem SECO und den an der Vereinbarung (Art. 4
 Abs. 3) beteiligten Banken mit.
-4 Das Unternehmen kann am Jahresende über die Zinsen verfügen. Sie werden nicht
-
-dem Sperrkonto gutgeschrieben und sind steuerbarer Ertrag.
 
 2
 3
+
 4
+5
 
 2
 
 Ausdruck gemäss Art. 22 Abs. 2 Ziff. 3 der V vom 17. Nov. 1999, in Kraft seit 1. Juli
 1999 (AS 2000 187). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2004
 (AS 2004 3435).
 Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2004
@@ -136,9 +134,12 @@ Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2004
 
 Bildung steuergünstiger Arbeitsbeschaffungsreserven
 
-Art. 6a5
-
 823.331
+
+4 Das Unternehmen kann am Jahresende über die Zinsen verfügen. Sie werden nicht
+
+dem Sperrkonto gutgeschrieben und sind steuerbarer Ertrag.
+Art. 6a6
 
 Verzinsung von Einlagen ab 1. Januar 2004
 
@@ -166,11 +167,11 @@ Art. 8
 Frist für die Durchführung
 (Art. 11 ABRG)
 
-1 Bei einer allgemeinen Freigabe setzt das Departement, bei einer Freigabe für ein-
+1 Bei einer allgemeinen Freigabe setzt das WBF, bei einer Freigabe für einzelne
 
-zelne Unternehmen das seco die Frist für die Durchführung der Arbeitsbeschaffungsmassnahmen fest. Das Departement kann zudem bei allgemeinen Freigaben
-eine Frist festsetzen, innert der die Aufträge an Dritte vergeben werden müssen.
-2 Das seco kann auf begründetes Gesuch hin einem einzelnen Unternehmen diese
+Unternehmen das SECO die Frist für die Durchführung der Arbeitsbeschaffungsmassnahmen fest. Das WBF kann zudem bei allgemeinen Freigaben eine Frist
+festsetzen, innert der die Aufträge an Dritte vergeben werden müssen.
+2 Das SECO kann auf begründetes Gesuch hin einem einzelnen Unternehmen diese
 
 Fristen verlängern.
 Art. 9
@@ -181,16 +182,14 @@ Verwendungsnachweis
 1 Innert einem Jahr nach Ablauf der Frist für die Durchführung der Arbeitsbeschaf-
 
 fungsmassnahmen muss das Unternehmen nachweisen, dass diese ordnungsgemäss
-im Umfang des gesamten Reservevermögens durchgeführt worden sind.6
+im Umfang des gesamten Reservevermögens durchgeführt worden sind.7
 2 Der Nachweis hat insbesondere folgende Angaben zu enthalten:
 
 a.
-
-5
 6
+7
 
 die Bestätigung, dass die Fristen (Art. 8) eingehalten worden sind;
-
 Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2004
 (AS 2004 3435).
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
@@ -210,7 +209,7 @@ c.
 
 den Kontoauszug der Eidgenössischen Finanzverwaltung oder der Bank.
 
-3 ...7
+3 ...8
 
 3. Abschnitt: Steuerliche Behandlung
 Art. 10
@@ -261,7 +260,7 @@ Interkantonale Steuerausscheidung
 Für die interkantonale Ausscheidung der Steuervergünstigung gelten die Grundsätze
 für die Ausscheidung des steuerrechtlichen Gewinns.
 
-7
+8
 
 4
 
@@ -276,10 +275,10 @@ Bildung steuergünstiger Arbeitsbeschaffungsreserven
 (Art. 18 ABRG)
 
 Art. 13
-Das Unternehmen muss Änderungen von Namen, Rechtsform, Sitz und Zweck sowie Branchenzugehörigkeit innert Monatsfrist dem seco melden.
+Das Unternehmen muss Änderungen von Namen, Rechtsform, Sitz und Zweck sowie Branchenzugehörigkeit innert Monatsfrist dem SECO melden.
 
-5. Abschnitt:8 ...
-Art. 14–15
+5. Abschnitt: ...
+Art. 14–159
 ...
 
 6. Abschnitt: Schlussbestimmungen
@@ -288,33 +287,8 @@ Art. 16
 Änderung der Verordnung über die Arbeitsbeschaffungsreserven
 (Art. 26 ABRG)
 
-Die Verordnung vom 11. März 19529 über die Arbeitsbeschaffungsreserven wird
-wie folgt geändert:
-Art. 1, 2 und 6-8
-Aufgehoben
-Art. 9
-...
-Art. 13
-Aufgehoben
-Art. 14
-...
-
-8
-9
-
-Aufgehoben durch Anhang 3 Ziff. 16 der V vom 3. Febr. 1993 über Organisation und
-Verfahren eidgenössischer Rekurs- und Schiedskommissionen (SR 173.31).
-SR 823.321. Die hienach aufgeführten Änd. sind eingefügt in der genannten V.
-
-5
-
-823.331
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
-Art. 18 und 19
-Aufgehoben
-Art. 16a10
+... 10
+Art. 16a11
 
 Letztmalige allgemeine Freigabe der Arbeitsbeschaffungsreserven
 
@@ -330,9 +304,22 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1988 in Kraft.
 
+9
+
 10
+11
+
+Aufgehoben durch Anhang 3 Ziff. 16 der V vom 3. Febr. 1993 über Organisation und
+Verfahren eidgenössischer Rekurs- und Schiedskommissionen, mit Wirkung seit 1. März
+1993 (AS 1993 879).
+Die Änderung kann unter AS 1988 1428 konsultiert werden.
+Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6479).
+
+5
+
+823.331
 
 6
 
-Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6479).
+Arbeitsmarkt und Arbeitsbeschaffung
