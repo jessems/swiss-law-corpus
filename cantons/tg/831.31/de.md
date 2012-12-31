@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/92527/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/92529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "pdf"
 ---
@@ -12,385 +12,554 @@ format: "pdf"
 831.31
 
 Verordnung des Regierungsrates zum Gesetz über
-Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung
-vom 11. Dezember 2007 1)
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung
+vom 11. Dezember 2007 (Stand 1. Januar 2013)
 
-I. Allgemeine Bestimmungen
+1. Allgemeine Bestimmungen
 § 1
-1
-Krankheits- und Behinderungskosten werden für das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
-2
-Die kantonale Ausgleichskasse ist ermächtigt, allgemein auf das Datum
-der Rechnungsstellung abzustellen. Vorbehalten bleibt Absatz 3.
-3
-Fällt die jährliche Ergänzungsleistung (EL) für Berechtigte oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden
-Kosten nach Absatz 1 zu erfolgen.
+Zeitlich massgebende Kosten
+1 Krankheits- und Behinderungskosten werden für das Kalenderjahr vergütet, in dem
+die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt
+sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
+2 Die kantonale Ausgleichskasse ist ermächtigt, allgemein auf das Datum der Rechnungsstellung abzustellen. Vorbehalten bleibt Absatz 3.
+3 Fällt die jährliche Ergänzungsleistung (EL) für Berechtigte oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden Kosten nach Absatz 1 zu erfolgen.
 § 2
-Im Ausland entstandene Krankheits- und Behinderungskosten werden
-ausnahmsweise vergütet, wenn sie während eines Auslandaufenthaltes
-notwendig werden oder wenn die medizinisch indizierten Massnahmen
-nur im Ausland durchgeführt werden können.
-2
-Im Ausland entstandene Kosten für Kuraufenthalte werden nicht vergütet.
-1
-
+Kosten im Ausland
+1 Im Ausland entstandene Krankheits- und Behinderungskosten werden ausnahmsweise vergütet, wenn sie während eines Auslandaufenthaltes notwendig werden oder
+wenn die medizinisch indizierten Massnahmen nur im Ausland durchgeführt werden
+können.
+2 Im Ausland entstandene Kosten für Kuraufenthalte werden nicht vergütet.
 § 3
-Ungeachtet der gewählten Franchise wird höchstens eine Kostenbeteiligung im Rahmen von Artikel 103 der Verordnung über die Krankenversicherung (KVV) 2) vergütet.
-1
+Kostenbeteiligung in der Krankenversicherung
+1 Ungeachtet der gewählten Franchise wird höchstens eine Kostenbeteiligung im
+Rahmen von Artikel 103 der Verordnung über die Krankenversicherung (KVV) 1)
+vergütet.
+2 Bei vorübergehendem Aufenthalt in einem Spital wird die Kostenbeteiligung nach
+Artikel 64 Absatz 5 des Bundesgesetzes über die Krankenversicherung 2) nicht vergütet.
 
-Zeitlich
-massgebende
-Kosten
+1)
+2)
 
-Kosten im
-Ausland
+SR 832.102
+SR 832.10
 
-Kostenbeteiligung in der
-Krankenversicherung
-
-1) Vom Bund genehmigt am 10. März 2008.
-2) SR 832.102
-
-2/2011
+* Änderungstabelle am Schluss des Erlasses
 
 1
 
 831.31
 
-Ergänzungsleistungen zur AHV/IV - RRV
-
-Bei vorübergehendem Aufenthalt in einem Spital wird die Kostenbeteiligung nach Artikel 64 Absatz 5 des Bundesgesetzes über die Krankenversicherung 1) nicht vergütet.
-2
-
-Transportkosten
-
-Vergütung nach
-dem Tod
-
-Auszahlung der
-Vergütung
+RRV Ergänzungsleistungen zur AHV/IV
 
 § 4
-Vergütet werden Kosten bis insgesamt höchstens 4 800 Franken pro Jahr:
-1. für einen Notfalltransport in der Schweiz;
-2. für eine notwendige Verlegung;
-3. für den Transport zum nächstgelegenen medizinischen Behandlungsort oder zu Tagesstrukturen. Es werden nur die Kosten vergütet, die
-dem günstigsten Tarif der öffentlichen Transportmittel für Fahrten auf
-dem direkten Weg entsprechen, sofern die versicherte Person wegen
-ihrer Behinderung nicht auf die Benützung eines anderen Transportmittels angewiesen ist.
+Transportkosten
+1 Vergütet werden Kosten bis insgesamt höchstens 4 800 Franken pro Jahr:
+1.
+für einen Notfalltransport in der Schweiz;
+2.
+für eine notwendige Verlegung;
+3. * für den Transport zum nächstgelegenen medizinischen Behandlungsort oder
+zu Tagesstrukturen.
+2 Für den Transport zum nächstgelegenen medizinischen Behandlungsort oder zu
+Tagesstrukturen werden nur die Kosten vergütet, die dem günstigsten Tarif der öf fentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen, sofern die
+versicherte Person wegen ihrer Behinderung nicht auf die Benützung eines anderen
+Transportmittels angewiesen ist. *
+3 Für Personenwagen werden pauschal höchstens 70 Rp./km vergütet. Erfolgen Abgabe und Amortisation durch die IV, beträgt der Ansatz höchstens 25 Rp./km. Ist ein
+Rollstuhltaxi nötig, werden neben den Ansätzen für Personenwagen zusätzlich pauschal 10 Franken pro Tag für das Ein- und Ausladen eines Rollstuhls vergütet. *
 § 5
-Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden ihre Krankheitsund Behinderungskosten vergütet, wenn ihre Rechtsnachfolger dies innert
-zwölf Monaten nach dem Tod verlangen.
-§ 5a 2)
-1
-Die Vergütung für ausgewiesene Krankheits- und Behinderungskosten ist
-an die anspruchsberechtigten Bezügerinnen und Bezüger einer jährlichen
-Ergänzungsleistung auszurichten.
+Vergütung nach dem Tod
+1 Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden ihre Krankheits- und Behinderungskosten vergütet, wenn ihre Rechtsnachfolger dies innert zwölf Monaten nach dem
+Tod verlangen.
+§ 5a *
+Auszahlung der Vergütung
+1 Die Vergütung für ausgewiesene Krankheits- und Behinderungskosten ist an die
+anspruchsberechtigten Bezügerinnen und Bezüger einer jährlichen Ergänzungsleistung auszurichten.
+2 Von Zahnärzten und Zahnärztinnen, Hörzentren und Elektrobetten-Lieferanten in
+Rechnung gestellte Kosten, die ausgewiesen und noch nicht bezahlt sind, können
+diesen direkt vergütet werden.
+
+2. Heim-, Spital- oder Kuraufenthalte
+§ 6
+Heim, Spital
+1 Bei Aufenthalt in einer inner- oder ausserkantonalen Institution werden höchstens
+folgende Tagestaxen für Hotellerie und Betreuung vergütet: *
+1. * Kinderheim oder heimähnliche Institution wie Pflegefamilie, die eine professionelle Betreuung von Kindern garantiert:
+Fr. 205.–
+2. * andere Pflegefamilie:
+Fr. 120.–
+3. * Alters- und Pflegeheim ohne Pflegeeinstufung:
+Fr. 135.–
+
 2
-Von Zahnärzten und Zahnärztinnen, Hörzentren und Elektrobetten-Lieferanten in Rechnung gestellte Kosten, die ausgewiesen und noch nicht
-bezahlt sind, können diesen direkt vergütet werden.
 
-1) SR 832.10
-2) Fassung gemäss RRV vom 14. Dezember 2010, vom Bund genehmigt, in Kraft
-
-gesetzt auf den 1. Januar 2011.
-
-2
-
-2/2011
-
-Ergänzungsleistungen zur AHV/IV - RRV
+RRV Ergänzungsleistungen zur AHV/IV
 
 831.31
 
-II. Heim-, Spital- oder Kuraufenthalte
-§ 6 1)
-Bei Aufenthalt in einer inner- oder ausserkantonalen Institution werden
-höchstens folgende Tagestaxen vergütet:
-1. Kinderheim oder heimähnliche Institution
-wie Pflegefamilie, die eine professionelle
-Betreuung von Kindern garantiert:
-Fr. 205.–
-2. andere Pflegefamilie:
-Fr. 120.–
-3. Alters- und Pflegeheim ohne BESA- oder
-RAI/RUG-Einstufung:
+4. *
+
+von der Politischen Gemeinde bewilligtes Betreuungs- und Pflegeangebot: Fr.
+120.–
+5. * Wohnheim für Invalide (Menschen mit Behinderung), exklusive Hilflosenentschädigung:
 Fr. 135.–
-4. von der Politischen Gemeinde bewilligtes
-Betreuungs- und Pflegeangebot:
-Fr. 120.–
-5. Wohnheim für Invalide (Menschen mit Behinderung),
-exklusive Hilflosenentschädigung:
-Fr. 135.–
-6. Heim oder Spital bei Pflegebedürftigkeit nach
-6.1 BESA- oder RAI/RUG-Stufe 1:
+6. * Heim oder Spital bei Pflegebedürftigkeit nach Artikel 7a Absatz 3 Buchstaben
+a bis l Krankenpflege-Leistungsverordnung (KLV), die den Pflegestufen 1 bis
+12 entsprechen:
+6.1. * Pflegestufen 1-2:
 Fr. 170.–
-6.2 BESA-Stufe 2 oder RAI/RUG-Stufe 2-3:
+6.2. * Pflegestufen 3-4:
 Fr. 175.–
-6.3 BESA-Stufe 3 oder RAI/RUG-Stufe 4-5:
+6.3. * Pflegestufen 5-6:
 Fr. 185.–
-6.4 BESA-Stufe 4 oder RAI/RUG-Stufe 6-12:
+6.4. * Pflegestufen 7-12:
 Fr. 210.–
-7. Frauen-/Männerhaus
-7.1. volljährige Person:
+7. * Frauen-/Männerhaus
+7.1. * volljährige Person:
 Fr. 135.–
-7.2 zusätzlich pro minderjähriges Kind:
+7.2. * zusätzlich pro minderjähriges Kind:
 Fr. 45.–
+2 Bestandteil der maximalen Tagestaxe gemäss Absatz 1 Ziffer 6 bilden die Leistungen der Hotellerie und Betreuung sowie der Eigenanteil der versicherten Person an
+die Pflege. Beiträge der Versicherer aus der obligatorischen Krankenpflegeversicherung an die Pflegeleistungen werden bei den Ergänzungsleistungen einnahmeseitig
+nicht angerechnet. *
 § 7
-Kosten für ärztlich angeordnete Erholungskuren werden nur vergütet,
-wenn die Kur in einem anerkannten Heim oder Spital durchgeführt wurde.
-2
-Kosten für ärztlich angeordnete Badekuren in einem Heilbad werden nur
-vergütet, wenn die versicherte Person während des Kuraufenthaltes unter
-ärztlicher Kontrolle stand.
-1)3 Für Kuraufenthalte wird höchstens eine Tagestaxe von 120 Franken
-und insgesamt maximal 4 800 Franken pro Jahr vergütet.
-1
-
-Heim, Spital
-
 Kuraufenthalte
+1 Kosten für ärztlich angeordnete Erholungskuren werden nur vergütet, wenn die
+Kur in einem anerkannten Heim oder Spital durchgeführt wurde.
+2 Kosten für ärztlich angeordnete Badekuren in einem Heilbad werden nur vergütet,
+wenn die versicherte Person während des Kuraufenthaltes unter ärztlicher Kontrolle
+stand.
+3 Für Kuraufenthalte wird höchstens eine Tagestaxe von 120 Franken und insgesamt
+maximal 4 800 Franken pro Jahr vergütet. *
+§ 8
+Verpflegungsbeitrag
+1 Bei vorübergehendem Aufenthalt in einem Heim, Spital oder Heilbad wird für die
+Verpflegung ein Betrag abgezogen. Der Abzug richtet sich nach Artikel 11 der Verordnung über die Alters- und Hinterlassenenversicherung 1).
 
-1) Fassung gemäss RRV vom 14. Dezember 2010, vom Bund genehmigt, in Kraft
+1)
 
-gesetzt auf den 1. Januar 2011.
-
-2/2011
+SR 831.101
 
 3
 
 831.31
 
-Verpflegungsbeitrag
+RRV Ergänzungsleistungen zur AHV/IV
 
-Ergänzungsleistungen zur AHV/IV - RRV
-
-§ 8
-Bei vorübergehendem Aufenthalt in einem Heim, Spital oder Heilbad
-wird für die Verpflegung ein Betrag abgezogen. Der Abzug richtet sich
-nach Artikel 11 der Verordnung über die Alters- und Hinterlassenenversicherung 1).
-
-III. Hilfe, Pflege und Betreuung zu Hause und in
-Tagesstrukturen
-Spitexorganisationen
-
-Direkt
-angestelltes
-Personal
-
-Familienangehörige
-
+3. Hilfe, Pflege und Betreuung zu Hause und in Tagesstrukturen
 § 9
-Kosten von nach Artikel 51 KVV 2) anerkannten Spitexorganisationen für
-die Behandlungs- und Grundpflege werden zum Tarif vergütet, welcher
-zwischen den Versicherern und den Leistungserbringern vereinbart wurde.
+Spitexorganisationen
+1 Kosten von nach Artikel 51 KVV2) anerkannten Spitexorganisationen für die Behandlungs- und Grundpflege werden zum Tarif vergütet, welcher zwischen den Versicherern und den Leistungserbringern vereinbart wurde.
+§ 9a *
+Eigenanteil an ambulante Pflegeleistungen
+1 An die Kosten der ambulanten Pflegeleistungen werden maximal 10 % des Beitrags des Krankenversicherers vergütet, höchstens aber die nach Abzug des Beitrags
+des Krankenversicherers verbleibenden Kosten.
 § 10
-1
-Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für
-mittelschwere oder schwere Hilflosigkeit nur für den Teil der Pflege und
-Betreuung vergütet, der nicht durch eine anerkannte Spitexorganisation
-erbracht werden kann.
-2
-Das Gesundheitsamt legt die Pflege und Betreuung, die im konkreten
-Fall nicht von einer anerkannten Spitexorganisation erbracht werden kann,
-sowie das Anforderungsprofil und den maximalen Stundenansatz der
-anzustellenden Person fest. Wird das Gesundheitsamt nicht beigezogen
-oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten
-nicht vergütet.
+Direkt angestelltes Personal
+1 Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder
+schwere Hilflosigkeit nur für den Teil der Pflege und Betreuung vergütet, der nicht
+durch eine anerkannte Spitexorganisation erbracht werden kann.
+2 Das Gesundheitsamt legt die Pflege und Betreuung, die im konkreten Fall nicht
+von einer anerkannten Spitexorganisation erbracht werden kann, sowie das Anforderungsprofil und den maximalen Stundenansatz (einschliesslich der Sozialversicherungsabgaben) der anzustellenden Person fest. Wird das Gesundheitsamt nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten
+nicht vergütet. *
+3 Bezügerinnen und Bezüger einer Hilflosenentschädigung der IV haben vorgängig
+den Anspruch auf einen Assistenzbeitrag bei der IV zu prüfen. Dem Gesuch um
+Kostenübernahme durch die Ergänzungsleistung ist die Verfügung der IV-Stelle
+über die Ablehnung des Assistenzbeitrages beizulegen. *
 § 11
-1
-Kosten für Pflege und Betreuung von zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit durch Familienangehörige werden nur
-vergütet, wenn die betreffenden Familienangehörigen:
-1. nicht in der EL-Berechnung eingeschlossen sind und
-2. durch die Pflege und Betreuung eine länger dauernde, wesentliche
-Erwerbseinbusse erleiden.
-
-1) SR 831.101
-2) SR 832.102
+Familienangehörige
+1 Kosten für Pflege und Betreuung von zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit durch Familienangehörige werden nur vergütet, wenn die betreffenden Familienangehörigen:
+1.
+nicht in der EL-Berechnung eingeschlossen sind und
+2.
+durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
+2 Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens jedoch mit
+40 000 Franken pro Jahr (einschliesslich der Sozialversicherungsabgaben).
+2)
 
 4
 
-2/2011
+SR 832.102
 
-Ergänzungsleistungen zur AHV/IV - RRV
+RRV Ergänzungsleistungen zur AHV/IV
 
 831.31
 
-Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens
-jedoch mit 40 000 Franken pro Jahr (einschliesslich der Sozialversicherungsabgaben).
-1)3 Kosten für hauswirtschaftliche Leistungen durch Familienangehörige,
-Spitexorganisationen oder Dritte werden nicht zusätzlich vergütet.
-1)4 Eine Vergütung darf erst ausgerichtet werden, nachdem das Gesundheitsamt die Kosten geprüft und genehmigt hat.
-2
+Kosten für hauswirtschaftliche Leistungen durch Familienangehörige, Spitexorganisationen oder Dritte werden nicht zusätzlich vergütet. *
+4 Eine Vergütung darf erst ausgerichtet werden, nachdem das Gesundheitsamt die
+Kosten geprüft und genehmigt hat. *
+3
 
 § 12
-1
-Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im
-Sinne von Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die
-Institutionen zur Förderung der Eingliederung von invaliden Personen 2)
-oder in Tagesstrukturen von anerkannten Heimen werden bei einem
-Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit 25 Franken und ab fünf zusammenhängenden Stunden mit 50 Franken pro Tag
-vergütet, sofern die Notwendigkeit der Beanspruchung ärztlich bescheinigt ist.
-2
-Keine Kosten werden vergütet:
-1. bei Beschäftigung mit einer Entlöhnung von über 100 Franken pro
-Monat;
-2. bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 des
-Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) 3).
-§ 13 1)
-1
-Kosten für die notwendige Hilfe und Betreuung im Haushalt durch
-anerkannte Spitexorganisationen werden vergütet. Bei einem abgestuften
-Tarif wird nur der tiefste Tarif angerechnet, höchstens jedoch 25 Franken
-pro Stunde und Haushalt.
-2
-Kosten für die notwendige Hilfe und Betreuung im Haushalt werden mit
-höchstens 25 Franken pro Stunde und Haushalt und 4 800 Franken pro
-Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet,
-wenn die Hilfe von einer Person erbracht wird, welche:
-1. nicht im gleichen Haushalt lebt oder
-2 nicht über eine anerkannte Spitexorganisation eingesetzt wird.
-
 Tagesstrukturen
-
+1 Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von
+Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen 1) oder in Tagesstrukturen von anerkannten Heimen werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit 25 Franken und ab fünf zusammenhängenden Stunden mit 50 Franken pro Tag vergütet, sofern die Notwendigkeit der Beanspruchung ärztlich bescheinigt ist.
+2 Keine Kosten werden vergütet:
+1.
+bei Beschäftigung mit einer Entlöhnung von über 100 Franken pro Monat;
+2.
+bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)2).
+§ 13
 Haushaltshilfe
+1 Kosten für die notwendige Hilfe und Betreuung im Haushalt durch anerkannte Spitexorganisationen werden vergütet. Bei einem abgestuften Tarif wird nur der tiefste
+Tarif angerechnet, höchstens jedoch 25 Franken pro Stunde und Haushalt. *
+2 Kosten für die notwendige Hilfe und Betreuung im Haushalt werden mit höchstens
+25 Franken pro Stunde und Haushalt und 4 800 Franken pro Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von einer Person
+erbracht wird, welche: *
+1.
+nicht im gleichen Haushalt lebt oder
+2.
+nicht über eine anerkannte Spitexorganisation eingesetzt wird.
+§ 14
+Begleitetes oder betreutes Wohnen
+1 Die Kosten für begleitetes oder betreutes Wohnen zu Hause werden mit höchstens
+25 Franken pro Stunde und 4 800 Franken pro Jahr vergütet, wenn die Begleitung
+oder Betreuung durch eine von der kantonalen Ausgleichskasse anerkannte Organisation erfolgt.
 
-1) Fassung gemäss RRV vom 14. Dezember 2010, vom Bund genehmigt, in Kraft
+1)
+2)
 
-gesetzt auf den 1. Januar 2011.
-
-2) SR 831.26
-3) SR 831.30
-
-2/2011
+SR 831.26
+SR 831.30
 
 5
 
 831.31
 
-Begleitetes oder
-betreutes Wohnen
+RRV Ergänzungsleistungen zur AHV/IV
 
-Anrechnung der
-Hilflosenentschädigung
-
-Ergänzungsleistungen zur AHV/IV - RRV
-
-§ 14
-1
-Die Kosten für begleitetes oder betreutes Wohnen zu Hause werden mit
-höchstens 25 Franken pro Stunde und 4 800 Franken pro Jahr vergütet,
-wenn die Begleitung oder Betreuung durch eine von der kantonalen
-Ausgleichskasse anerkannte Organisation erfolgt.
-1)2 Die Kosten für die Bereitstellung von Grundleistungen für begleitetes
-oder betreutes Wohnen zu Hause werden zusätzlich mit höchstens 3 600
-Franken pro Jahr und Wohnung vergütet, wenn:
-1. die Wohnung an ein kantonal anerkanntes Heim angegliedert ist,
-2. das Heim die Richtlinien des Kantons für begleitetes oder betreutes
-Wohnen erfüllt und
-3. die Notwendigkeit im Einzelfall ärztlich bescheinigt ist.
-§ 15
-1
-Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4
-ELG 2), so wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den Pflege- und Betreuungskosten nach den §§ 9 bis 11
-abgezogen. Der Mindestbeitrag nach Artikel 14 Absatz 3 ELG darf jedoch
-nicht unterschritten werden.
+Die Kosten für die Bereitstellung von Grundleistungen für begleitetes oder betreutes Wohnen zu Hause werden zusätzlich mit höchstens 3 600 Franken pro Jahr und
+Wohnung vergütet, wenn: *
+1.
+die Wohnung an ein kantonal anerkanntes Heim angegliedert ist,
+2.
+das Heim die Richtlinien des Kantons für begleitetes oder betreutes Wohnen
+erfüllt und
+3.
+die Notwendigkeit im Einzelfall ärztlich bescheinigt ist.
 2
-Hat die Krankenversicherung für ihre Vergütung von Pflege- und
-Betreuungskosten zu Hause die Hilflosenentschädigung der Invalidenoder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den Kosten abgezogen.
-3
-Bei Anwendung von Artikel 14 Absatz 5 ELG gelten die Absätze 1 und 2
-sinngemäss.
 
-IV. Hilfsmittel
-Anschaffungen
+§ 15
+Anrechnung der Hilflosenentschädigung
+1 Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG1), so
+wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den
+Pflege- und Betreuungskosten nach den §§ 9 bis 11 abgezogen. Der Mindestbeitrag
+nach Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden.
+2 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung
+angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht
+von den Kosten abgezogen.
+3 Bei Anwendung von Artikel 14 Absatz 5 ELG gelten die Absätze 1 und 2 sinngemäss.
 
+4. Hilfsmittel
 § 16
-1
-Vergütet werden die Kosten für:
-1. kostspielige orthopädische Schuhzurichtungen an Konfektionsschuhen;
-2. automatische Zusätze zu Sanitäreinrichtungen, sofern eine zu Hause
-lebende Person ohne diese Zusätze allein nicht zur betreffenden
-Körperhygiene fähig ist;
-1) Fassung gemäss RRV vom 14. Dezember 2010, vom Bund genehmigt, in Kraft
+Anschaffungen
+1 Vergütet werden die Kosten für:
+1.
+kostspielige orthopädische Schuhzurichtungen an Konfektionsschuhen;
+2.
+automatische Zusätze zu Sanitäreinrichtungen, sofern eine zu Hause lebende
+Person ohne diese Zusätze allein nicht zur betreffenden Körperhygiene fähig
+ist;
+3.
+Nachtstühle bei zu Hause lebenden Personen.
+2 Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV
+besteht zudem bei Hilfsmitteln:
+1.
+die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die
+Altersversicherung aufgeführt sind und
+2.
+an welche die AHV einen Kostenbeitrag geleistet hat.
 
-gesetzt auf den 1. Januar 2011.
-
-2) SR 831.30
+1)
 
 6
 
-2/2011
+SR 831.30
 
-Ergänzungsleistungen zur AHV/IV - RRV
+RRV Ergänzungsleistungen zur AHV/IV
 
 831.31
 
-3. Nachtstühle bei zu Hause lebenden Personen.
-2
-Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages
-der AHV besteht zudem bei Hilfsmitteln:
-1. die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln
-durch die Altersversicherung aufgeführt sind und
-2. an welche die AHV einen Kostenbeitrag geleistet hat.
 § 17
-Vergütet werden im Rahmen der Hauspflege die Kosten für die leihweise
-Abgabe von Elektrobetten, Krankenheber und Aufzugständer (Bettgalgen), sofern die Notwendigkeit dieser Hilfsmittel ärztlich bescheinigt
-ist.
-
-Leihweise
-Abgabe
-
+Leihweise Abgabe
+1 Vergütet werden im Rahmen der Hauspflege die Kosten für die leihweise Abgabe
+von Elektrobetten, Krankenheber und Aufzugständer (Bettgalgen), sofern die Notwendigkeit dieser Hilfsmittel ärztlich bescheinigt ist.
 § 18
-Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten
-gelten sinngemäss die Vorschriften der Invalidenversicherung.
-
-Reparaturen,
-Anpassungen und
-Erneuerungen
-
+Reparaturen, Anpassungen und Erneuerungen
+1 Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten gelten
+sinngemäss die Vorschriften der Invalidenversicherung.
 § 19
-Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel
-nicht aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abgegeben werden.
+Verhältnis zu Leistungen anderer Versicherungen
+1 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel nicht
+aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abgegeben werden.
 
-Verhältnis zu
-Leistungen
-anderer Versicherungen
-
-V. Andere Vergütungen
+5. Andere Vergütungen
 § 20
-1
-Für die Vergütung von Zahnbehandlungskosten ist der Unfall-, Militärund Invalidenversicherungs-Tarif (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
-2
-Liegen die Kosten einer Zahnbehandlung (inklusive Labor) voraussichtlich höher als 1 000 Franken, ist der kantonalen Ausgleichskasse vor
-der Behandlung ein detaillierter Kostenvoranschlag einzureichen.
-3
-Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen nach UV/MV/IV-Tarif einzureichen.
-4
-Wird eine Zahnbehandlung ohne medizinisch indizierten Grund abgebrochen, werden die Kosten nicht vergütet.
-
-2/2011
-
 Zahnbehandlungen
+1 Für die Vergütung von Zahnbehandlungskosten ist der Unfall-, Militär- und Invalidenversicherungs-Tarif (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher
+Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
+2 Liegen die Kosten einer Zahnbehandlung (inklusive Labor) voraussichtlich höher
+als 1 000 Franken, ist der kantonalen Ausgleichskasse vor der Behandlung ein detaillierter Kostenvoranschlag einzureichen.
+3 Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen nach
+UV/MV/IV-Tarif einzureichen.
+4 Wird eine Zahnbehandlung ohne medizinisch indizierten Grund abgebrochen, wer den die Kosten nicht vergütet.
+§ 21
+Diäten
+1 Mehrkosten für vom Arzt angeordnete lebensnotwendige Diäten von Personen, die
+weder in einem Heim noch Spital leben, werden mit höchstens 2 400 Franken pro
+Jahr vergütet.
 
 7
 
 831.31
 
-Diäten
+RRV Ergänzungsleistungen zur AHV/IV
 
-Ergänzungsleistungen zur AHV/IV - RRV
-
-§ 21
-Mehrkosten für vom Arzt angeordnete lebensnotwendige Diäten von Personen, die weder in einem Heim noch Spital leben, werden mit höchstens
-2 400 Franken pro Jahr vergütet.
-
-VI. Schlussbestimmung
+6. Schlussbestimmung
+§ 22
 Inkrafttreten
+1 Diese Verordnung tritt am 1. Januar 2008 in Kraft. 1)
+
+1)
 
 8
 
-§ 22
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+vom Bund genehmigt am 10. März 2008.
 
-2/2011
+831.31
+
+RRV Ergänzungsleistungen zur AHV/IV
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 4 Abs. 1, 3.
+§ 4 Abs. 2
+§ 4 Abs. 3
+§ 5a
+§ 6 Abs. 1
+§ 6 Abs. 1, 1.
+§ 6 Abs. 1, 2.
+§ 6 Abs. 1, 3.
+§ 6 Abs. 1, 4.
+§ 6 Abs. 1, 5.
+§ 6 Abs. 1, 6.
+§ 6 Abs. 1, 6.
+§ 6 Abs. 1, 6.,
+6.1.
+§ 6 Abs. 1, 6.,
+6.1.
+§ 6 Abs. 1, 6.,
+6.2.
+§ 6 Abs. 1, 6.,
+6.2.
+§ 6 Abs. 1, 6.,
+6.3.
+§ 6 Abs. 1, 6.,
+6.3.
+§ 6 Abs. 1, 6.,
+6.4.
+§ 6 Abs. 1, 6.,
+6.4.
+§ 6 Abs. 1, 7.
+§ 6 Abs. 1, 7.,
+7.1.
+§ 6 Abs. 1, 7.,
+7.2.
+§ 6 Abs. 2
+§ 7 Abs. 3
+§ 9a
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 11 Abs. 3
+§ 11 Abs. 4
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 14 Abs. 2
+
+Beschluss
+27.11.2012
+27.11.2012
+27.11.2012
+14.12.2010
+27.11.2012
+14.12.2010
+14.12.2010
+27.11.2012
+14.12.2010
+14.12.2010
+14.12.2010
+27.11.2012
+14.12.2010
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2011
+
+Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+
+Amtsblatt
+48/2012
+48/2012
+48/2012
+50/2010
+48/2012
+50/2010
+50/2010
+48/2012
+50/2010
+50/2010
+50/2010
+48/2012
+50/2010
+
+27.11.2012
+
+01.01.2013
+
+geändert
+
+48/2012
+
+14.12.2010
+
+01.01.2011
+
+eingefügt
+
+50/2010
+
+27.11.2012
+
+01.01.2013
+
+geändert
+
+48/2012
+
+14.12.2010
+
+01.01.2011
+
+eingefügt
+
+50/2010
+
+27.11.2012
+
+01.01.2013
+
+geändert
+
+48/2012
+
+14.12.2010
+
+01.01.2011
+
+eingefügt
+
+50/2010
+
+27.11.2012
+
+01.01.2013
+
+geändert
+
+48/2012
+
+14.12.2010
+14.12.2010
+
+01.01.2011
+01.01.2011
+
+eingefügt
+eingefügt
+
+50/2010
+50/2010
+
+14.12.2010
+
+01.01.2011
+
+eingefügt
+
+50/2010
+
+27.11.2012
+14.12.2010
+27.11.2012
+27.11.2012
+27.11.2012
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+
+01.01.2013
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+48/2012
+50/2010
+48/2012
+48/2012
+48/2012
+50/2010
+50/2010
+50/2010
+50/2010
+50/2010
+
+9
+
+831.31
+
+10
+
+RRV Ergänzungsleistungen zur AHV/IV
