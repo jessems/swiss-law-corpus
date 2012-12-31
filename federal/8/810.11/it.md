@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Legge federale del 18 dicembre 1998 concernente la procreazione con assistenza medica (Legge sulla medicina della procreazione, LPAM)"
 short: "LPAM"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-554-20070101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-554-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la procreazione con assistenza medica
 810.11
 
 (Legge sulla medicina della procreazione, LPAM)
-del 18 dicembre 1998 (Stato 13 giugno 2006)
+del 18 dicembre 1998 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24novies capoversi 1 e 2, 64 e 64bis della Costituzione federale1;
@@ -65,6 +65,11 @@ e.
 
 cellule.germinali.(gameti): spermatozoi e oociti;
 
+f.
+
+cellule della via germinale: gameti (incluse le cellule primitive), oociti
+impregnati e cellule embrionali il cui materiale genetico può essere trasmesso alla discendenza;
+
 RU 2000 3055
 1
 [CS 1 3; RU 1992 1979].Queste disposizioni corrispondono agli art. 119, 122 e 123 della
@@ -77,11 +82,6 @@ FF 1996 III 189
 810.11
 
 Medicina e dignità umana
-
-f.
-
-cellule della via germinale: gameti (incluse le cellule primitive), oociti
-impregnati e cellule embrionali il cui materiale genetico può essere trasmesso alla discendenza;
 
 g.
 
@@ -137,22 +137,23 @@ a.
 con le quali insorge un rapporto di filiazione nel senso degli articoli 252–263
 del Codice civile (CC)3; e
 
-b.
-
-che a ragione dell’età e della situazione personale sono in grado di provvedere al mantenimento e all’educazione del nascituro, presumibilmente sino
+b.4 che a ragione dell’età e della situazione personale sono in grado di provvedere al mantenimento e all’educazione del nascituro, presumibilmente sino
 al raggiungimento della maggiore età.
-
 3 Gli spermatozoi donati si possono usare soltanto tra coniugi.
 4 È vietato l’uso di gameti od oociti impregnati dopo il decesso della persona dalla
 quale provengono.
 
 3
+4
 
 2
 
 RS 210
+La mod. giusta il n. 20 dell’all alla LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013, concerne soltanto il
+testo tedesco (RU 2011 725; FF 2006 7001).
 
-Medicina della procreazione – LF
+Medicina della procreazione. LF
 
 Art. 4
 
@@ -317,7 +318,7 @@ b.
 assicurare, unitamente ai collaboratori, una selezione accurata dei donatori di
 sperma; e
 
-Medicina della procreazione – LF
+Medicina della procreazione. LF
 
 c.
 
@@ -375,7 +376,7 @@ scio dell’autorizzazione e l’adempimento di eventuali oneri.
 2 Effettua ispezioni senza preavviso.
 3 Revoca l’autorizzazione se rileva gravi violazioni della presente legge.
 
-Art. 134
+Art. 135
 Art. 14
 
 Disposizioni d’esecuzione
@@ -391,7 +392,7 @@ Conservazione di gameti
 1 I gameti si possono conservare soltanto previo consenso scritto della persona dalla
 
 quale provengono, e per la durata massima di cinque anni.
-4
+5
 
 Abrogato dal n. 87 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RS 173.32).
@@ -465,7 +466,7 @@ zione giuridica, segnatamente sul diritto che avrà il nascituro di consultare i
 
 6
 
-Medicina della procreazione – LF
+Medicina della procreazione. LF
 
 Art. 19
 
@@ -506,7 +507,7 @@ massimo.
 3 Tra le persone che donano cellule germinali in vista dell’applicazione di un metodo
 
 di procreazione non possono sussistere impedimenti al matrimonio secondo
-l’articolo 95 del CC5.
+l’articolo 95 del CC6.
 4 Nella scelta degli spermatozoi donati si possono prendere in considerazione sol-
 
 tanto il gruppo sanguigno e la compatibilità delle caratteristiche fisiche dell’uomo
@@ -518,15 +519,15 @@ Rapporto di filiazione
 1 Il figlio concepito mediante dono di spermatozoi secondo la presente legge non
 
 può impugnare il rapporto di filiazione rispetto al marito della madre. L’azione di
-contestazione promossa dal marito è retta dal CC6.
+contestazione promossa dal marito è retta dal CC7.
 2 L’azione di paternità (art. 261 segg. CC) contro il donatore è esclusa qualora il
 
 figlio sia stato concepito mediante dono di spermatozoi; l’azione è tuttavia ammissibile se il dono degli spermatozoi è effettuato scientemente presso una persona che
 non è titolare dell’autorizzazione per i metodi di procreazione o per la conservazione
 e la mediazione di spermatozoi donati.
 
-5
 6
+7
 
 RS 210
 RS 210
@@ -609,14 +610,14 @@ ai diritti di protezione della sua famiglia. Se il figlio mantiene la sua domand
 
 8
 
-Medicina della procreazione – LF
+Medicina della procreazione. LF
 
 810.11
 
 4 Il Consiglio federale può affidare il disbrigo delle domande d’informazione a una
 
 commissione federale specializzata.
-5 ...7
+5 ...8
 
 Capitolo 3: Commissione nazionale di etica
 Art. 28
@@ -649,7 +650,7 @@ discussione di questioni etiche in seno alla società.
 
 della medicina umana ed emana le disposizioni d’esecuzione.
 
-Capitolo 4: Disposizioni penali8
+Capitolo 4: Disposizioni penali9
 Art. 29
 
 Produzione abusiva di embrioni
@@ -669,8 +670,8 @@ Sviluppo di embrioni all’esterno del corpo materno
 
 periodo che eccede il tempo nel quale è ancora possibile l’annidamento nell’utero è
 punito con la detenzione.
-7
 8
+9
 
 Abrogato dal n. 87 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RS 173.32).
@@ -748,7 +749,7 @@ radioterapia, oppure da un altro provvedimento medico al quale si sottopone una
 persona.
 10
 
-Medicina della procreazione – LF
+Medicina della procreazione. LF
 
 Art. 36
 
@@ -819,11 +820,11 @@ Il perseguimento e il giudizio dei reati secondo la presente legge spettano ai C
 Capitolo 5: Disposizioni finali
 Sezione 1: Modifica del diritto vigente
 Art. 39
-Il Codice civile9 è modificato come segue:
+Il Codice civile10 è modificato come segue:
 Art. 256 cpv. 3
 ...
 
-9
+10
 
 RS 210. La modifica qui appresso è inserita nel Codice menzionato.
 
@@ -864,47 +865,26 @@ all’entrata in vigore della presente legge, conserva embrioni deve
 comunicarlo entro tre mesi all’autorità preposta all’autorizzazione. È applicabile
 l’articolo 11.
 
-2 Gli embrioni possono essere conservati a scopo di procreazione al massimo fino al
+2 ...11
 
-31 dicembre 2005. Gli embrioni che non vengano più utilizzati a tale scopo o il cui
-termine di conservazione sia scaduto possono essere nondimeno conservati a scopi
-di ricerca fino al 31 dicembre 2008, e utilizzati secondo le disposizioni della nuova
-pertinente legislazione, ammesso ch’essa entri in vigore e sempreché la coppia
-interessata vi acconsenta per scritto dopo esserne stata debitamente informata. La
-coppia interessata può esigere di essere nuovamente consultata prima che gli
-embrioni vengano effettivamente utilizzati a scopi di ricerca.10
 Art. 43
 
 Rapporto di filiazione
 
 L’articolo 23 si applica anche ai figli concepiti, nell’ambito di un metodo di procreazione, con spermatozoi donati prima dell’entrata in vigore della presente legge.
 
-10
-
-12
-
-Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore fino al 31 dic. 2008
-(RU 2003 3681; FF 2003 1045).
-
-Medicina della procreazione – LF
-
-810.11
-
 Sezione 3: Referendum ed entrata in vigore
 Art. 44
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200111
+Data dell’entrata in vigore: 1° gennaio 200112
 
 11
+12
 
+12
+
+Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore fino al 31 dic. 2008
+(RU 2003 3681; FF 2003 1045).
 DCF del 4 dic. 2000 (RU 2000 3067).
-
-13
-
-810.11
-
-14
-
-Medicina e dignità umana
