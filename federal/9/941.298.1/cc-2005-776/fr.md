@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/776"
 title: "Ordonnance du 23 novembre 2005 sur les émoluments de vérification et de contrôle en métrologie (Ordonnance sur les émoluments de vérification, OEmV)"
 short: "OEmV"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20110701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,32 +17,31 @@ de contrôle en métrologie
 941.298.1
 
 (Ordonnance sur les émoluments de vérification, OEmV1)
-du 23 novembre 2005 (Etat le 1er juillet 2011)
+du 23 novembre 2005 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
-vu l’art. 20 de la loi fédérale du 9 juin 1977 sur la métrologie2,
+vu l’art. 19 de la loi fédérale du 17 juin 2011 sur la métrologie (LMétr)2,3
 arrête:
-Art. 1
+Art. 14
 
 Objet
 
-1 La
+1 La présente ordonnance règle les émoluments que prélèvent les services cantonaux
 
-présente ordonnance règle les émoluments que les services cantonaux de
-métrologie (offices de vérification) et que les laboratoires de vérification habilités en
-vertu de l’ordonnance du 25 juin 1980 sur les laboratoires de vérification3 prélèvent:
+de métrologie (offices de vérification) et les laboratoires de vérification autorisés en
+vertu de l’ordonnance du 7 décembre 2012 sur les compétences en matière de métrologie5:
 a.
 
-pour vérifier et pour contrôler les instruments de mesure;
+pour la vérification et le contrôle d’instruments de mesure;
 
 b.
 
 lorsque les contrôles révèlent que les dispositions sur les préemballages et
 sur la vente en vrac sont enfreintes.
 
-2 Lorsqu’une vérification est effectuée par l’Office fédéral de métrologie (METAS),
+2 Lorsqu’une vérification est effectuée par l’Institut fédéral de métrologie (METAS),
 
-les émoluments sont calculés selon l’ordonnance du 5 juillet 2006 sur les émoluments de l’Office fédéral de métrologie4.5
+les émoluments sont calculés selon l’ordonnance du 5 juillet 2006 sur les émoluments de l’Institut fédéral de métrologie6.
 Art. 2
 
 Régime des émoluments
@@ -58,11 +57,8 @@ b.
 pour les contrôles réalisés dans le cadre de l’examen de la stabilité de
 mesure des instruments de mesure;
 
-c.
-
-pour l’inspection générale ou le contrôle ultérieur (surveillance du marché)
-des instruments de mesure en cas d’infraction;
-
+c.7 pour le contrôle ultérieur des instruments de mesure visé à l’art. 12 LMétr en
+cas d’infraction aux prescriptions;
 RO 2005 5655
 1
 Abréviation introduite par le ch. I de l’O du 11 sept. 2009, en vigueur depuis le
@@ -70,23 +66,27 @@ Abréviation introduite par le ch. I de l’O du 11 sept. 2009, en vigueur depui
 2
 RS 941.20
 3
-[RO 1980 932, 1983 1055 art. 4 let. f, 1997 2761. RO 2006 1643 art. 13]. Voir actuellement l’O du 15 fév. 2006 (RS 941.293).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7243).
 4
-RS 941.298.2
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7243).
 5
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011
-(RO 2009 4787).
+RS 941.206
+6
+RS 941.298.2
+7
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
 
 1
 
 941.298.1
-d.
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-en cas d’infraction visée à l’art. 30 de l’ordonnance du 8 juin 1998 sur les
-déclarations6, pour les contrôles préventifs ou le contrôle ultérieur (surveillance du marché) des préemballages ainsi que pour la surveillance de la vente en vrac.
-
+d.8 pour les contrôles visés aux art. 35 et 36 de l’ordonnance du 5 septembre
+2012 sur les déclarations de quantité (ODQua)9 en cas d’infraction aux prescriptions.
 2 Est tenu d’acquitter des émoluments:
 
 a.
@@ -94,11 +94,8 @@ a.
 l’utilisateur d’un instrument de mesure aux cas visés à l’al. 1, let. a, b et c.
 Le propriétaire répond solidairement;
 
-b.
-
-le fabricant ou l’importateur de préemballages ou le responsable du point de
-vente public aux cas visés à l’al. 1, let. d.
-
+b.10 les personnes responsables en vertu de l’art. 32 ODQua, dans les cas visés à
+l’al. 1, let. d.
 Art. 3
 
 Fixation des émoluments
@@ -110,7 +107,7 @@ travail.
 3 Si l’instrument de mesure n’est pas mentionné dans l’annexe, l’émolument perçu
 
 est fonction de la durée du travail.
-Art. 3a7
+Art. 3a11
 
 Adaptation au renchérissement
 
@@ -137,20 +134,27 @@ Majoration pour les heures supplémentaires
 
 l’assujetti en dehors de l’horaire de travail habituellement suivi sur place peuvent
 être frappés d’une majoration.
-2 Cette majoration s’élève à:
 
-6
-7
+8
+9
+10
+11
 
 2
 
-RS 941.281
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+RS 941.204
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
 Introduit par le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011
 (RO 2009 4787).
 
 Ordonnance sur les émoluments de vérification
 
 941.298.1
+
+2 Cette majoration s’élève à:
 
 a.
 
@@ -232,9 +236,9 @@ pour les heures supplémentaires et les débours peuvent être facturés.
 941.298.1
 Art. 8
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Rétrocessions aux cantons et à METAS8
+Rétrocessions aux cantons et à METAS12
 
 1 Du montant des émoluments qu’ils ont perçus, les offices de vérification rétrocè-
 
@@ -256,7 +260,7 @@ prestations qu’il leur accorde en leur assurant l’encadrement ordinaire.
 
 METAS des émoluments perçus au titre de la présente ordonnance. METAS peut
 vérifier la légalité et la régularité de la perception des émoluments ou en charger un
-tiers; il peut également édicter des directives concernant leur rétrocession. 9
+tiers; il peut également édicter des directives concernant leur rétrocession. 13
 Art. 9
 
 Avance
@@ -289,29 +293,26 @@ Prescription
 2 La prescription est interrompue par tout acte administratif réclament la créance de
 
 l’assujetti.
-8
-
-9
+3 Un nouveau délai commence à courir dès l’interruption.
+12
+13
 
 4
 
 Nouvelle expression selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le
-1er janv. 2011 (RO 2009 4787). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er janv. 2011 (RO 2009 4787). Il a été tenu compte de cette mod. dans tout le texte.
 Introduit par le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011
 (RO 2009 4787).
 
 Ordonnance sur les émoluments de vérification
 
-941.298.1
-
-3 Un nouveau délai commence à courir dès l’interruption.
-
 Art. 13
+
+941.298.1
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 30 octobre 1985 sur les émoluments de vérification10 est abrogée.
+L’ordonnance du 30 octobre 1985 sur les émoluments de vérification14 est abrogée.
 Art. 14
 
 Disposition transitoire
@@ -324,7 +325,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-10
+14
 
 [RO 1985 1740, 1993 134, 1999 133, 2003 3531]
 
@@ -332,9 +333,9 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 
 941.298.1
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe11
+Annexe15
 (art. 3, 4 et 8)
 
 Emoluments de vérification et de contrôle
@@ -432,7 +433,7 @@ jusqu’à
 
 catégorie en dm3
 
-11
+15
 
 6
 
@@ -454,7 +455,7 @@ par pièce, en francs
 par pièce, en francs
 
 Nouvelle teneur selon le ch. II de l’O du 11 sept. 2009 (RO 2009 4787). Mise à jour selon
-le ch. I de l'O du 4 mai 2011, en vigueur depuis le 1er juillet 2011 (RO 2011 2191).
+le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2191).
 
 941.298.1
 
@@ -557,7 +558,7 @@ Ensembles de mesurage pour le lait
 
 941.298.1
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 3.2.4.1 Ensembles de mesurage sur camions-citernes, sur chariots
 ou dans les fromageries (installations compactes):
@@ -837,7 +838,7 @@ Instruments de pesage à échelons multiples
 
 941.298.1
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 5.1.7
 
@@ -1113,7 +1114,7 @@ Compteurs sur transformateur de mesure
 
 941.298.1
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Compteurs de précision (1 % ou mieux)
 Courant maximum dépassant 80 A
@@ -1383,7 +1384,7 @@ plus de 1000
 
 941.298.1
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 8.4
 
@@ -1586,7 +1587,7 @@ mesures de contrôle pour jusqu’à 5 nucléides
 
 941.298.1
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 par pièce,
 en francs
@@ -1843,4 +1844,4 @@ Rétrocession à METAS
 
 18
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles

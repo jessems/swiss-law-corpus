@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/776"
 title: "Ordinanza del 23 novembre 2005 sugli emolumenti di verificazione e di controllo in materia di metrologia (Ordinanza sugli emolumenti di verificazione, OEm-V)"
 short: "OEm-V"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20110701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ materia di metrologia
 941.298.1
 
 (Ordinanza sugli emolumenti di verificazione, OEm-V1)
-del 23 novembre 2005 (Stato 1° luglio 2011)
+del 23 novembre 2005 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
-visto l’articolo 20 della legge federale del 9 giugno 19772 sulla metrologia,
+visto l’articolo 19 della legge federale del 17 giugno 20112 sulla metrologia
+(LMetr),3
 ordina:
-Art. 1
+Art. 14
 
 Oggetto
 
@@ -30,8 +31,8 @@ Oggetto
 
 presente ordinanza stabilisce gli emolumenti riscossi dai servizi cantonali
 competenti in materia di metrologia (uffici di verificazione) e dai laboratori di
-verificazione autorizzati conformemente all’ordinanza del 25 giugno 19803 sui
-laboratori di verificazione:
+verificazione autorizzati conformemente all’ordinanza del 7 dicembre 20125 sulle
+competenze in materia di metrologia:
 a.
 
 per la verificazione e il controllo di strumenti di misurazione;
@@ -41,9 +42,9 @@ b.
 per controlli dai quali risulta che per gli imballaggi preconfezionati e per la
 vendita di merce sfusa sono state violate prescrizioni.
 
-2 Se la verificazione viene effettuata dall’Ufficio federale di metrologia (METAS),
+2 Se la verificazione viene effettuata dall’Istituto federale di metrologia (METAS),
 
-gli emolumenti sono stabiliti secondo l’ordinanza del 5 luglio 20064 sugli emolumenti dell’Ufficio federale di metrologia.5
+gli emolumenti sono stabiliti secondo l’ordinanza del 5 luglio 20066 sugli emolumenti dell’Istituto federale di metrologia.
 Art. 2
 
 Assoggettamento
@@ -59,11 +60,6 @@ b.
 per i controlli nell’ambito dell’esame della stabilità di misura di strumenti di
 misurazione;
 
-c.
-
-per l’ispezione generale o il controllo successivo (sorveglianza del mercato)
-di strumenti di misurazione in caso di violazioni delle disposizioni;
-
 RU 2005 5655
 1
 Abbreviazione introdotta dal n. I dell'O dell'11 set. 2009, in vigore dal 1° gen. 2011
@@ -71,24 +67,26 @@ Abbreviazione introdotta dal n. I dell'O dell'11 set. 2009, in vigore dal 1° ge
 2
 RS 941.20
 3
-[RU 1980 932, 1983 1055 art. 4 lett. f, 1997 2761. RU 2006 1643 art. 13.]. Vedi ora
-l'O del 15 feb. 2006 sui laboratori di verificazione (RS 941.293).
+Nuovo testo giusta il n. I dell'O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7243).
 4
-RS 941.298.2
+Nuovo testo giusta il n. I dell'O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7243).
 5
-Nuovo testo giusta il n. I dell'O dell'11 set. 2009, in vigore dal 1° gen. 2011
-(RU 2009 4787).
+RS 941.206
+6
+RS 941.298.2
 
 1
 
 941.298.1
-d.
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-in caso di violazioni di cui all’articolo 30 dell’ordinanza dell’8 giugno 19986
-sulle dichiarazioni per i controlli preventivi o il controllo successivo (sorveglianza del mercato) di imballaggi preconfezionati nonché per la sorveglianza della vendita di merce sfusa.
-
+c.7 per il controllo successivo secondo l’articolo 12 LMetr in caso di violazioni
+delle disposizioni;
+d.8 per i controlli secondo gli articoli 35 e 36 dell’ordinanza del 5 settembre
+20129 sulle indicazioni di quantità (OIQ) in caso di violazioni delle disposizioni.
 2 Sono tenuti a pagare gli emolumenti:
 
 a.
@@ -96,12 +94,7 @@ a.
 l’utilizzatore dello strumento di misurazione nei casi di cui al capoverso 1
 lettere a, b e c. Il proprietario risponde in solido;
 
-b.
-
-il produttore o l’importatore di imballaggi preconfezionati o la persona
-responsabile del punto di vendita pubblico nei casi di cui al capoverso 1
-lettera d.
-
+b.10 le persone responsabili secondo l’articolo 32 OIQ nei casi di cui al capoverso 1 lettera d.
 Art. 3
 
 Determinazione degli emolumenti
@@ -114,7 +107,7 @@ to per il lavoro.
 
 lo strumento di misurazione non figura nell’allegato, l’emolumento è
 riscosso in ragione del tempo impiegato per il lavoro.
-Art. 3a7
+Art. 3a11
 
 Adeguamento al rincaro
 
@@ -139,26 +132,36 @@ Supplemento per straordinari
 1 Per le verificazioni e i controlli eseguiti, su richiesta dell’assoggettato, fuori degli
 
 orari di lavoro usuali può essere riscosso un supplemento.
-2 Tale supplemento è del:
 
-a.
-
-6
 7
+8
+9
+10
+11
 
 2
 
-25 per cento dell’emolumento, per le prestazioni eseguite dalle 06.00
-all’inizio usuale del lavoro e dalla fine usuale del lavoro fino alle 20.00;
-
-RS 941.281
+Nuovo testo giusta il n. I dell'O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7243).
+Nuovo testo giusta il n. I dell'O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7243).
+RS 941.204
+Nuovo testo giusta il n. I dell'O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7243).
 Introdotto dal n. I dell'O dell'11 set. 2009, in vigore dal 1° gen. 2011 (RU 2009 4787).
 
 Ordinanza sugli emolumenti di verificazione
 
-b.
-
 941.298.1
+
+2 Tale supplemento è del:
+
+a.
+
+25 per cento dell’emolumento, per le prestazioni eseguite dalle 06.00
+all’inizio usuale del lavoro e dalla fine usuale del lavoro fino alle 20.00;
+
+b.
 
 50 per cento dell’emolumento, per le prestazioni eseguite nei giorni feriali
 tra le 20.00 e le 06.00, la domenica e nei giorni festivi.
@@ -235,10 +238,9 @@ caso, un supplemento per straordinari e i disborsi.
 941.298.1
 Art. 8
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Devoluzioni ai Cantoni e all'Ufficio federale di metrologia
-(METAS)8
+Devoluzioni ai Cantoni e al METAS12
 
 1 Degli emolumenti riscossi, gli uffici di verificazione devolvono:
 
@@ -260,7 +262,7 @@ l’assistenza ordinaria dal METAS.
 
 degli emolumenti riscossi secondo la presente ordinanza. Il METAS può verificare
 la legalità e la regolarità della riscossione degli emolumenti o farle verificare da terzi
-e può inoltre emanare direttive relative al versamento degli emolumenti.9
+e può inoltre emanare direttive relative al versamento degli emolumenti.13
 Art. 9
 
 Anticipo
@@ -291,31 +293,27 @@ Art. 12
 Prescrizione
 
 1 Il diritto d’esigibilità dell’emolumento si prescrive in cinque anni.
-
-8
-
-9
+2 La prescrizione è interrotta da qualsiasi atto procedurale con cui il credito è fatto
+valere presso l’assoggettato.
+3 A ogni interruzione ricomincia un nuovo termine di prescrizione.
+12
+13
 
 4
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Di detta modifica è stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell'O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7243).
 Introdotto dal n. I dell'O dell'11 set. 2009, in vigore dal 1° gen. 2011 (RU 2009 4787).
 
 Ordinanza sugli emolumenti di verificazione
 
-941.298.1
-
-2 La prescrizione è interrotta da qualsiasi atto procedurale con cui il credito è fatto
-valere presso l’assoggettato.
-3 A ogni interruzione ricomincia un nuovo termine di prescrizione.
-
 Art. 13
+
+941.298.1
 
 Diritto vigente: abrogazione
 
-L’ordinanza del 30 ottobre 198510 sulle tasse di verificazione è abrogata.
+L’ordinanza del 30 ottobre 198514 sulle tasse di verificazione è abrogata.
 Art. 14
 
 Disposizione transitoria
@@ -327,7 +325,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-10
+14
 
 [RU 1985 1740, 1993 134, 1999 133, 2003 3531]
 
@@ -335,9 +333,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 
 941.298.1
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato11
+Allegato15
 (art. 3, 4 e 8)
 
 Emolumenti di verificazione e di controllo
@@ -428,7 +426,7 @@ fr. 94.60
 Emolumento supplementare:
 categoria in dm3
 
-11
+15
 
 10 per cento
 15 per cento
@@ -547,7 +545,7 @@ in base al tempo impiegato
 
 941.298.1
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Supplemento per conversione della quantità
 con sonda della temperatura,
@@ -802,7 +800,7 @@ fino a 100 000 kg
 
 941.298.1
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 5.1.2
 
@@ -1045,7 +1043,7 @@ il pezzo fr. 45.10
 
 941.298.1
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 n=1
 
@@ -1365,7 +1363,7 @@ ogni qualvolta la partita in questione è sottoposta al controllo per campionatu
 
 941.298.1
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 L’ammontare dell’emolumento dipende dal numero di contatori di un mandante in una partita e si compone del relativo emolumento iniziale e degli
 emolumenti per pezzo secondo la tabella qui appresso.
@@ -1572,7 +1570,7 @@ indumenti, monitor per il corpo)
 
 10.4
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Strumenti di misurazione elettronici della concentrazione di radon
 il pezzo fr.
@@ -1846,7 +1844,7 @@ effettuata fr.
 
 941.298.1
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Termometro per i gas di scarico
 Termometro per l’aria di combustione
