@@ -3,256 +3,211 @@ jurisdiction: "SG"
 number: "911.51"
 title: "Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/71040/de"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.51/versions/1142/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14071"
-format: "pdf"
+format: "lexwork"
 ---
 
 911.51
 
-Gesetz
-über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge
-vom 28. Juni 19791
+Gesetz<br>über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge
+
+(GIVU)
+
+vom 28.06.1979 (Stand 01.01.2013)
+
 Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft des Regierungsrates vom 11. Juli 1978 2 Kenntnis
-genommen und
+
+hat von der Botschaft des Regierungsrates vom 11. Juli 1978[^1] Kenntnis genommen und
+
 erlässt
-in Anwendung von Art. 131 Abs. 1 3 sowie Art. 290 und Art. 293 Abs. 2 des
-Schweizerischen Zivilgesetzbuches vom 10. Dezember 190745
-als Gesetz:
 
-I. Inkassohilfe
-Zuständigkeit
-Art. 1.6
-1 Die politische Gemeinde leistet Inkassohilfe zur Vollstreckung des
-Unterhaltsanspruchs:
-a) des Kindes;
-b) der aus Scheidungs-, Trennungs- oder Auflösungsurteil berechtigten
-Person.
-2 Zuständig ist die politische Gemeinde am zivilrechtlichen Wohnsitz 7 des
-Kindes oder der berechtigten Person.
-3 Die politischen Gemeinden können das Inkasso gemeinsam durchführen
-oder es öffentlichen oder privaten Beratungsstellen übertragen.
+in Anwendung von Art. 131 Abs. 1[^2] sowie Art. 290 und Art. 293 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^3]\*
 
-II. Vorschüsse8
-Anspruch
-a) Grundsatz
-Art. 2.9
-1 Das Kind hat für die Dauer der Unterhaltspflicht der Eltern, längstens bis
-zum vollendeten 25. Altersjahr, Anspruch auf Vorschüsse für elterliche
-Unterhaltsbeiträge, wenn diese:
-a)10 in einem vollstreckbaren Urteil oder in einem Unterhaltsvertrag nach
-Art. 287 des Schweizerischen Zivilgesetzbuches festgesetzt sind;
-b) trotz angemessener Inkassoversuche nicht rechtzeitig eingehen.
-2 Bevorschusst werden Unterhaltsbeiträge, die:
-1. ab Beginn des Monats fällig werden, in dem die Anmeldung des
-Anspruchs erfolgt;
-2. in den letzten drei Monaten vor Anmeldung des Anspruchs fällig
-geworden sind.
-3
-Die Bestimmungen dieses Gesetzes über anrechenbares Einkommen und
-Mindesteinkommen werden sachgemäss angewendet, wenn das
-anspruchsberechtigte Kind mündig ist.
-b) Ausschluss
-Art. 3.
-1 Kein Anspruch auf Vorschüsse besteht, wenn:
-a) das Kind wirtschaftlich selbständig ist;
-b) der Unterhalt des Kindes anderweitig gesichert ist;
-c)11
-d) das Kind sich dauernd im Ausland aufhält;
-e)12
-f) die Eltern zusammenwohnen;
-g) die erforderlichen Auskünfte vorenthalten werden.
-Höhe
-a) Grundsatz
-Art. 4.13
-1
-Der Unterhaltsbeitrag wird bis zum Betrag der höchsten Waisenrente der
-eidgenössischen Alters- und Hinterlassenenversicherung14 bevorschusst: 15
-a) wenn das anrechenbare Einkommen das Mindesteinkommen nicht
+als Gesetz:[^4]
 
-übersteigt;
-b) teilweise, wenn das anrechenbare Einkommen die Bevorschussungsgrenze
-nicht übersteigt.
+# (1.) I. Inkassohilfe
 
-b) anrechenbares Einkommen
-Art. 4bis.16
-1 Anrechenbar ist das Einkommen des obhutsberechtigten Elternteils, des
-Konkubinatspartners, des Stiefelternteils und des eingetragenen Partners17.
-2 Als Einkommen werden angerechnet:
-a) Nettoerwerbseinkommen;
-b) Kinder- und Familienzulagen;
-c) Unterhaltsbeiträge;
-d) Kapitalerträge;
-e) Sozialversicherungsrenten;
-f) Erwerbsersatzleistungen;
-g) ein Fünfzehntel des Fr. 30 000.- übersteigenden Reinvermögens.
-3
-Der Betrag wird herabgesetzt um:
-1. die Kosten aus einer notwendigen Betreuung des anspruchsberechtigten
-Kindes durch Dritte;
-2. die ungedeckten Kosten aus Krankheit und für medizinische Hilfsmittel;
-3. die Schuldzinsen, ausgenommen Hypothekarzinsen;
-4. die um die Stipendien verminderten Aus- und Weiterbildungskosten des
-obhutsberechtigten Elternteils, des Konkubinatspartners, des
-Stiefelternteils und des eingetragenen Partners;
-5. die Unterhaltsbeiträge, die obhutsberechtigter Elternteil,
-Konkubinatspartner, Stiefelternteil und eingetragener Partner leisten
-müssen.
-c) Mindesteinkommen
-Art. 4ter. 18
-1 Das Mindesteinkommen entspricht:
-a) beim alleinstehenden obhutsberechtigten Elternteil dem doppelten Betrag
-des für Alleinstehende massgebenden allgemeinen Lebensbedarfs für
-ordentliche Ergänzungsleistungen, erhöht um einen Zwanzigstel;
-b) beim verheirateten, in einer eingetragenen Partnerschaft 19 oder im
-Konkubinat lebenden obhutsberechtigten Elternteil dem doppelten Betrag
-des für Ehepaare und für eingetragene Partner massgebenden allgemeinen
-Lebensbedarfs für ordentliche Ergänzungsleistungen, erhöht um einen
-Zwanzigstel.
-2 Leben Kinder, für die eine Unterhaltspflicht der Eltern besteht, mit dem
-obhutsberechtigten Elternteil im gleichen Haushalt, wird das
-Mindesteinkommen erhöht für das erste Kind um einen Viertel, für das zweite
-Kind um einen Fünftel und für jedes weitere Kind um einen Sechstel des
-doppelten Betrags des für Alleinstehende massgebenden allgemeinen
-Lebensbedarfs für ordentliche Ergänzungsleistungen, erhöht um einen
-Zwanzigstel.
-d) Bevorschussungsgrenze
-Art. 4quater. 20
-1
-Die Bevorschussungsgrenze entspricht dem Mindesteinkommen zuzüglich
-des um einen Zwanzigstel erhöhten Betrags des für Alleinstehende
-massgebenden allgemeinen Lebensbedarfs für ordentliche
-Ergänzungsleistungen.
-e) teilweise Bevorschussung
-Art. 4quinquies. 21
-1 Bei teilweiser Bevorschussung werden Bevorschussungsgrenze und
-anrechenbares Einkommen je um das Mindesteinkommen vermindert.
-2
-Der Unterhaltsbeitrag wird im Verhältnis des verminderten anrechenbaren
-Einkommens zur verminderten Bevorschussungsgrenze gekürzt.
-Zuständigkeit
-Art. 5.
-1
-Die Vorschusspflicht obliegt der politischen Gemeinde am zivilrechtlichen
-Wohnsitz22 des Kindes.
-2 Sie kann die Durchführung der Bevorschussung einer öffentlichen oder
-privaten sozialen Beratungsstelle übertragen. Bei Anständen entscheidet die
-zuständige Gemeindebehörde durch Verfügung.
-Inkassovollmacht und Abtretung
-Art. 6.
+###### Art. 1\* Zuständigkeit
 
-1 Die politische Gemeinde kann die Bevorschussung davon abhängig machen,
+<sup>1</sup> Die politische Gemeinde leistet Inkassohilfe zur Vollstreckung des Unterhaltsanspruchs:
 
-dass der gesetzliche Vertreter des Kindes sie zum Inkasso der gesamten
-Unterhaltsbeiträge ermächtigt oder ihr die Unterhaltsbeiträge im Umfang der
-Vorschüsse abtritt.
+- a) des Kindes;
+- b) der aus Scheidungs-, Trennungs- oder Auflösungsurteil berechtigten Person.
 
-Rückerstattung
-Art. 7.
-1
-Bezahlt der Schuldner bevorschusste Unterhaltsbeiträge, so sind die
-Vorschüsse zurückzuerstatten.
-2
-Solange sie nicht zurückerstattet sind, entfällt der Anspruch auf weitere
-Vorschüsse.
-Erlass und Stundung
-Art. 7bis. 23
-1 Die für die Bevorschussung zuständige Stelle der Gemeinde kann
-Unterhaltspflichtigen im Rahmen von Schuldensanierungen Zahlungen, auf
-welche die Gemeinde aus Bevorschussung Anspruch hat, ganz oder teilweise
-erlassen oder stunden.
+<sup>2</sup> Zuständig ist die politische Gemeinde am zivilrechtlichen Wohnsitz[^5] des Kindes oder der berechtigten Person.
 
-III. Schlussbestimmungen
-Änderung bisherigen Rechts
-a) EG zum ZGB 24
-Art. 8.
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 194225 wird wie folgt geändert:
+<sup>3</sup> Die politischen Gemeinden können das Inkasso gemeinsam durchführen oder es öffentlichen oder privaten Beratungsstellen übertragen.
 
-Art. 54 wird aufgehoben.
-b) VRP26
-Art. 9.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 27 wird wie
-folgt geändert:
+# (2.) II. Vorschüsse[^6]
 
-Art. 42 lit. a ter (neu).
-1
-Beim Versicherungsgericht können mit Rekurs angefochten
-werden:
-ater)Verfügungen und Entscheide des Gemeinderates über
-Bevorschussung von Unterhaltsbeiträgen;
-Vollzugsvorschriften
-Art. 10.
-1
-Der Regierungsrat erlässt durch Verordnung Vorschriften über das
-Verfahren. 28
-Gegenrechtsvereinbarungen
-Art. 11.
-1 Der Regierungsrat kann mit anderen Kantonen Gegenrechtsvereinbarungen
-abschliessen.
-Vollzugsbeginn
-Art. 12.
-1
-Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.
+###### Art. 2\* Anspruch a) Grundsatz
 
-Schlussbestimmungen des Nachtragsgesetzes vom 10. Januar 199129
-II.30
-III.
-1. Dieses Nachtragsgesetz wird ab 1. Januar 1991 angewendet.
-2. Laufende Vorschüsse nach dem Gesetz über Inkassohilfe und Vorschüsse
-für Unterhaltsbeiträge werden bis zur nächsten periodischen Überprüfung
-ausgerichtet.
+<sup>1</sup> Das Kind hat für die Dauer der Unterhaltspflicht der Eltern, längstens bis zum vollendeten 25. Altersjahr, Anspruch auf Vorschüsse für elterliche Unterhaltsbeiträge, wenn diese:
 
-Schlussbestimmungen des II. Nachtragsgesetzes vom 11. November
-199931
-II.
+- a)\* in einem vollstreckbaren Urteil oder in einem Unterhaltsvertrag nach Art. 287 des Schweizerischen Zivilgesetzbuches festgesetzt sind;
+- b) trotz angemessener Inkassoversuche nicht rechtzeitig eingehen.
 
-Laufende Vorschüsse nach dem Gesetz über Inkassohilfe und Vorschüsse für
-Unterhaltsbeiträge werden bis zur nächsten periodischen Überprüfung
-ausgerichtet.
+<sup>2</sup> Bevorschusst werden Unterhaltsbeiträge, die:
 
-1 Vom Grossen Rat erlassen am 9. Mai 1979; nach unbenützter
-Referendumsfrist rechtsgültig geworden am 28. Juni 1979; in Vollzug ab 1.
-Januar 1980. Geändert durch NG vom 10. Januar 1991, nGS 26-25; Art. 52
-des SHG vom 27. September 1998, nGS 33-104 (sGS 381.1); II. NG vom 11.
-November 1999, nGS 34-117; Abschnitt II Ziff. 25 des V. Nachtrags zur
-VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
-2 ABl 1978, 1135.
-3 Fassung gemäss Änderung des Schweizerischen Zivilgesetzbuches vom
-26. Juni 1998, in Kraft ab 1. Januar 2000 (AS 1999, 1118 ff.).
-4 SR 210.
-5 Fassung gemäss II. NG.
-6 Geändert durch V. Nachtrag zur VRP.
-7 Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember
-1907, SR 210.
-8 Art. 293 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember
-1907, SR 210.
-9 Fassung gemäss NG.
-10 Geändert durch SHG.
-11 Aufgehoben durch NG.
-12 Aufgehoben durch NG.
-13 Fassung gemäss NG.
-14 Art. 25 und 37 Abs. 1 des BG über die Alters- und
-Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10.
-15 Fassung gemäss II. NG.
-16 Geändert durch V. Nachtrag zur VRP.
-17 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
-Paare vom 18. Juni 2004, SR 211.231.
-18 Geändert durch V. Nachtrag zur VRP.
-19 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
-Paare vom 18. Juni 2004, SR 211.231.
-20 Eingefügt durch NG; Fassung gemäss II. NG.
-21 Eingefügt durch NG.
-22 Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember
-1907, SR 210.
-23 Eingefügt durch II. NG.
-24 sGS 911.1.
-25 sGS 911.1.
-26 sGS 951.1.
-27 sGS 951.1.
-28 VV zum GIVU, sGS 911.511.
-29 nGS 26-25.
-30 Überholt durch SHG, sGS 381.1.
-31 nGS 34-117.
+- 1. ab Beginn des Monats fällig werden, in dem die Anmeldung des Anspruchs erfolgt;
+- 2. in den letzten drei Monaten vor Anmeldung des Anspruchs fällig geworden sind.
+
+<sup>3</sup> Die Bestimmungen dieses Gesetzes über anrechenbares Einkommen und Mindesteinkommen werden sachgemäss angewendet, wenn das anspruchsberechtigte Kind volljährig ist.\*
+
+###### Art. 3 b) Ausschluss
+
+<sup>1</sup> Kein Anspruch auf Vorschüsse besteht, wenn:
+
+- a) das Kind wirtschaftlich selbständig ist;
+- b) der Unterhalt des Kindes anderweitig gesichert ist;
+- c)\* …
+- d) das Kind sich dauernd im Ausland aufhält;
+- e)\* …
+- f) die Eltern zusammenwohnen;
+- g) die erforderlichen Auskünfte vorenthalten werden.
+
+###### Art. 4\* Höhe a) Grundsatz
+
+<sup>1</sup> Der Unterhaltsbeitrag wird bis zum Betrag der höchsten Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherung[^7] bevorschusst:\*
+
+- a) wenn das anrechenbare Einkommen das Mindesteinkommen nicht übersteigt;
+- b) teilweise, wenn das anrechenbare Einkommen die Bevorschussungsgrenze nicht übersteigt.
+
+###### Art. 4<sup>bis</sup>\* b) anrechenbares Einkommen
+
+<sup>1</sup> Anrechenbar ist das Einkommen des obhutsberechtigten Elternteils, des Konkubinatspartners, des Stiefelternteils und des eingetragenen Partners.[^8]
+
+<sup>2</sup> Als Einkommen werden angerechnet:
+
+- a) Nettoerwerbseinkommen;
+- b) Kinder- und Familienzulagen;
+- c) Unterhaltsbeiträge;
+- d) Kapitalerträge;
+- e) Sozialversicherungsrenten;
+- f) Erwerbsersatzleistungen;
+- g) ein Fünfzehntel des Fr. 30 000.– übersteigenden Reinvermögens.
+
+<sup>3</sup> Der Betrag wird herabgesetzt um:
+
+- 1. die Kosten aus einer notwendigen Betreuung des anspruchsberechtigten Kindes durch Dritte;
+- 2. die ungedeckten Kosten aus Krankheit und für medizinische Hilfsmittel;
+- 3. die Schuldzinsen, ausgenommen Hypothekarzinsen;
+- 4. die um die Stipendien verminderten Aus- und Weiterbildungskosten des obhutsberechtigten Elternteils, des Konkubinatspartners, des Stiefelternteils und des eingetragenen Partners;
+- 5. die Unterhaltsbeiträge, die obhutsberechtigter Elternteil, Konkubinatspartner, Stiefelternteil und eingetragener Partner leisten müssen.
+
+###### Art. 4<sup>ter</sup>\* c) Mindesteinkommen
+
+<sup>1</sup> Das Mindesteinkommen entspricht:
+
+- a) beim alleinstehenden obhutsberechtigten Elternteil dem doppelten Betrag des für Alleinstehende massgebenden allgemeinen Lebensbedarfs für ordentliche Ergänzungsleistungen, erhöht um einen Zwanzigstel;
+- b) beim verheirateten, in einer eingetragenen Partnerschaft[^9] oder im Konkubinat lebenden obhutsberechtigten Elternteil dem doppelten Betrag des für Ehepaare und für eingetragene Partner massgebenden allgemeinen Lebensbedarfs für ordentliche Ergänzungsleistungen, erhöht um einen Zwanzigstel.
+
+<sup>2</sup> Leben Kinder, für die eine Unterhaltspflicht der Eltern besteht, mit dem obhutsberechtigten Elternteil im gleichen Haushalt, wird das Mindesteinkommen erhöht für das erste Kind um einen Viertel, für das zweite Kind um einen Fünftel und für jedes weitere Kind um einen Sechstel des doppelten Betrags des für Alleinstehende massgebenden allgemeinen Lebensbedarfs für ordentliche Ergänzungsleistungen, erhöht um einen Zwanzigstel.
+
+###### Art. 4<sup>quater</sup>\* d) Bevorschussungsgrenze
+
+<sup>1</sup> Die Bevorschussungsgrenze entspricht dem Mindesteinkommen zuzüglich des um einen Zwanzigstel erhöhten Betrags des für Alleinstehende massgebenden allgemeinen Lebensbedarfs für ordentliche Ergänzungsleistungen.
+
+###### Art. 4<sup>quinquies</sup>\* e) teilweise Bevorschussung
+
+<sup>1</sup> Bei teilweiser Bevorschussung werden Bevorschussungsgrenze und anrechenbares Einkommen je um das Mindesteinkommen vermindert.
+
+<sup>2</sup> Der Unterhaltsbeitrag wird im Verhältnis des verminderten anrechenbaren Einkommens zur verminderten Bevorschussungsgrenze gekürzt.
+
+###### Art. 5 Zuständigkeit
+
+<sup>1</sup> Die Vorschusspflicht obliegt der politischen Gemeinde am zivilrechtlichen Wohnsitz[^10] des Kindes.
+
+<sup>2</sup> Sie kann die Durchführung der Bevorschussung einer öffentlichen oder privaten sozialen Beratungsstelle übertragen. Bei Anständen entscheidet die zuständige Gemeindebehörde durch Verfügung.
+
+###### Art. 6 Inkassovollmacht und Abtretung
+
+<sup>1</sup> Die politische Gemeinde kann die Bevorschussung davon abhängig machen, dass der gesetzliche Vertreter des Kindes sie zum Inkasso der gesamten Unterhaltsbeiträge ermächtigt oder ihr die Unterhaltsbeiträge im Umfang der Vorschüsse abtritt.
+
+###### Art. 7 Rückerstattung
+
+<sup>1</sup> Bezahlt der Schuldner bevorschusste Unterhaltsbeiträge, so sind die Vorschüsse zurückzuerstatten.
+
+<sup>2</sup> Solange sie nicht zurückerstattet sind, entfällt der Anspruch auf weitere Vorschüsse.
+
+###### Art. 7<sup>bis</sup>\* Erlass und Stundung
+
+<sup>1</sup> Die für die Bevorschussung zuständige Stelle der Gemeinde kann Unterhaltspflichtigen im Rahmen von Schuldensanierungen Zahlungen, auf welche die Gemeinde aus Bevorschussung Anspruch hat, ganz oder teilweise erlassen oder stunden.
+
+# (3.) III. Schlussbestimmungen
+
+###### Art. 8 [^11]
+
+###### Art. 9 [^12]
+
+###### Art. 10 Vollzugsvorschriften
+
+<sup>1</sup> Der Regierungsrat erlässt durch Verordnung Vorschriften über das Verfahren.[^13]
+
+###### Art. 11 Gegenrechtsvereinbarungen
+
+<sup>1</sup> Der Regierungsrat kann mit anderen Kantonen Gegenrechtsvereinbarungen abschliessen.
+
+###### Art. 12 Vollzugsbeginn
+
+<sup>1</sup> Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.
+
+nGS 34–118
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 34–118 | 28.06.1979 | 01.01.1980 |
+| Ingress | geändert | 34–117 | 11.11.1999 | *keine Angabe* |
+| Art. 1 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
+| Art. 2 | geändert | 26–25 | 10.01.1991 | *keine Angabe* |
+| Art. 2, Abs. 1, a) | geändert | 33–104 | 27.09.1998 | *keine Angabe* |
+| Art. 2, Abs. 3 | geändert | 47–149 | 24.04.2012 | *keine Angabe* |
+| Art. 3, Abs. 1, c) | aufgehoben | 26–25 | 10.01.1991 | *keine Angabe* |
+| Art. 3, Abs. 1, e) | aufgehoben | 26–25 | 10.01.1991 | *keine Angabe* |
+| Art. 4 | geändert | 26–25 | 10.01.1991 | *keine Angabe* |
+| Art. 4, Abs. 1 | geändert | 34–117 | 11.11.1999 | *keine Angabe* |
+| Art. 4<sup>bis</sup> | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
+| Art. 4<sup>ter</sup> | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
+| Art. 4<sup>quater</sup> | eingefügt | 26–25 | 10.01.1991 | *keine Angabe* |
+| Art. 4<sup>quater</sup> | geändert | 34–117 | 11.11.1999 | *keine Angabe* |
+| Art. 4<sup>quinquies</sup> | eingefügt | 26–25 | 10.01.1991 | *keine Angabe* |
+| Art. 7<sup>bis</sup> | eingefügt | 34–117 | 11.11.1999 | *keine Angabe* |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 28.06.1979 | 01.01.1980 | Erlass | Grunderlass | 34–118 |
+| 10.01.1991 | *keine Angabe* | Art. 2 | geändert | 26–25 |
+| 10.01.1991 | *keine Angabe* | Art. 3, Abs. 1, c) | aufgehoben | 26–25 |
+| 10.01.1991 | *keine Angabe* | Art. 3, Abs. 1, e) | aufgehoben | 26–25 |
+| 10.01.1991 | *keine Angabe* | Art. 4 | geändert | 26–25 |
+| 10.01.1991 | *keine Angabe* | Art. 4<sup>quater</sup> | eingefügt | 26–25 |
+| 10.01.1991 | *keine Angabe* | Art. 4<sup>quinquies</sup> | eingefügt | 26–25 |
+| 27.09.1998 | *keine Angabe* | Art. 2, Abs. 1, a) | geändert | 33–104 |
+| 11.11.1999 | *keine Angabe* | Ingress | geändert | 34–117 |
+| 11.11.1999 | *keine Angabe* | Art. 4, Abs. 1 | geändert | 34–117 |
+| 11.11.1999 | *keine Angabe* | Art. 4<sup>quater</sup> | geändert | 34–117 |
+| 11.11.1999 | *keine Angabe* | Art. 7<sup>bis</sup> | eingefügt | 34–117 |
+| 23.01.2007 | *keine Angabe* | Art. 1 | geändert | 42–55 |
+| 23.01.2007 | *keine Angabe* | Art. 4<sup>bis</sup> | geändert | 42–55 |
+| 23.01.2007 | *keine Angabe* | Art. 4<sup>ter</sup> | geändert | 42–55 |
+| 24.04.2012 | *keine Angabe* | Art. 2, Abs. 3 | geändert | 47–149 |
+
+[^1]: ABl 1978, 1135.
+[^2]: Fassung gemäss Änderung des Schweizerischen Zivilgesetzbuches vom 26. Juni 1998, in Kraft ab 1. Januar 2000 (AS 1999, 1118 ff.).
+[^3]: SR 210.
+[^4]: Abgekürzt GIVU. Vom Grossen Rat erlassen am 9. Mai 1979; nach unbenützter Referendumsfrist rechtsgültig geworden am 28. Juni 1979; in Vollzug ab 1. Januar 1980.
+[^5]: Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^6]: Art. 293 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^7]: Art. 25 und 37 Abs. 1 des BG über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10.
+[^8]: Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004, SR 211.231.
+[^9]: Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004, SR 211.231.
+[^10]: Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^13]: VV zum GIVU, sGS 911.511.
