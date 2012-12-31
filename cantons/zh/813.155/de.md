@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.155"
 title: "Taxordnung des Universitätsspitals Zürich"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/132760/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/132762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23649"
 format: "pdf"
 ---
@@ -31,9 +31,8 @@ c.11
 2 Die Gebührenordnung für die Verwaltungsbehörden3 kommt ergänzend zur Anwendung.
 § 2. 1 Patientinnen und Patienten im Sinne dieser Verordnung sind Patientinnen
 Personen, die im Spital behandelt werden. Ihnen gleichgestellt sind und Patienten
-Personen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung
-im Spital aufhalten oder dort im Rahmen eines Massnahmenvollzugs
-gemäss StGB8 behandelt werden.
+Personen, die sich aufgrund einer fürsorgerischen Unterbringung12 im
+Spital aufhalten oder dort im Rahmen eines Massnahmenvollzugs gemäss StGB8 behandelt werden.
 2 Als Behandlung gelten alle medizinischen, pflegerischen und
 betreuerischen Massnahmen zur Untersuchung und Therapie.
 § 3. 1 Die Patientinnen und Patienten werden nach ihrem Wohn- Patientengruppen
@@ -41,7 +40,7 @@ sitz wie folgt unterschieden:
 a. Zürcherische Patientinnen und Patienten sind Personen, die zivilrechtlichen Wohnsitz im Kanton haben oder die wirtschaftliche
 Hilfe gemäss dem Sozialhilfegesetz6 des Kantons Zürich beanspruchen können.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 1
 
@@ -126,7 +125,7 @@ und Gegenstände.
 2 Von diesen Regelwerken nicht erfasste Leistungen werden wie
 jene Leistungen verrechnet, denen sie nach Anforderungen und Aufwand am nächsten kommen.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 3
 
@@ -214,7 +213,7 @@ Leistungskategorie geltenden Taxen inkl. Arzthonorare vom Übertrittstag an. Die
 ermässigt, soweit die Zusatzleistungen aus betrieblichen Gründen erst
 mit Verspätung zur Verfügung gestellt werden.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 5
 
@@ -283,7 +282,8 @@ c. von Dritten für Leistungen, die in ihrem Auftrag erbracht wurden.
 solidarisch:
 a. der in rechtlich ungetrennter Ehe lebende Ehegatte,
 b. die Inhaber der elterlichen Sorge,
-c. die in registrierter oder eingetragener Partnerschaft lebenden Partnerinnen oder Partner
+c.12 die in eingetragener Partnerschaft lebenden Partnerinnen oder
+Partner.
 § 27. 1 Die Fälligkeit der Taxforderung und die Verzugszinse rich- Fälligkeit, Verrechnung und
 ten sich nach § 29 a des Verwaltungsrechtspflegegesetzes2.
 Verjährung
@@ -303,7 +303,7 @@ Verordnung abgewichen wird.
 soweit sie von dieser Taxordnung abweichen.
 § 29. Die Spitaldirektion vollzieht diese Verordnung. Sie bestimmt Vollzug
 insbesondere die Einzelheiten bei der Berechnung der Taxen.
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 7
 
@@ -333,6 +333,8 @@ LS 175.2.
 seit 1. Januar 2012.
 11 Aufgehoben durch B vom 28. Oktober 2011 (OS 66, 942; ABl 2011, 3200). In
 Kraft seit 1. Januar 2012.
+12 Fassung gemäss B vom 24. Oktober 2012 (OS 68, 8; ABl 2012-11-16). In Kraft
+seit 1. Januar 2013.
 2
 
 8
