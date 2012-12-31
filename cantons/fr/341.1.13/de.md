@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.1.13"
 title: "Reglement über die Arbeitsdauer und die Arbeitszeit bestimmter Kategorien von Mitarbeitern der Anstalten von Bellechasse"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/21758/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/21761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4964"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 19. Dezember 1995
 
 über die Arbeitsdauer und die Arbeitszeit bestimmter
 Kategorien von Mitarbeitern der Anstalten von Bellechasse
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Artikel 58 Abs. 2 des Gesetzes vom 17. Oktober 2001 über
 das Staatspersonal (StPG);
@@ -28,7 +27,9 @@ auf Antrag der Justiz-, Polizei- und Militärdirektion,
 
 beschliesst:
 Art. 1
+
 Zweck
+
 Dieses Reglement setzt für die Mitarbeiter der Anstalten von Bellechasse
 besondere Bestimmungen fest über:
 a) der Arbeitsdauer der dem Landwirtschaftsbetrieb unterstellten
@@ -44,12 +45,8 @@ c) den Pikett- und den Präsenzdienst;
 d) die Entschädigung für Nachtdienst, Sonntagsdienst oder Dienst an
 dienstfreien Tagen.
 Art. 2
-
 Grundsätze
-
-1
-
-Die Direktion der Anstalten legt die Arbeitszeit entsprechend den
+1 Die Direktion der Anstalten legt die Arbeitszeit entsprechend den
 Bedürfnissen fest, so dass der Dienst rund um die Uhr gewährleistet ist.
 
 1
@@ -62,8 +59,8 @@ Anstalten von Bellechasse, Arbeitsdauer und Arbeitszeit – R
 
 ganz oder teilweise während der Nacht, an Samstagen, Sonntagen und
 dienstfreien Tagen zu leisten.
-3 Der nachts zwischen 20 Uhr und 6 Uhr geleistete Dienst wird gemäss
-Artikel 47a StPR kompensiert.
+3 Der nachts von 23 bis 6 Uhr geleistete Dienst wird gemäss Artikel 47a
+StPR kompensiert.
 Art. 3
 
 Arbeitsdauer der dem Landwirtschaftsbetrieb unterstellten
@@ -79,9 +76,10 @@ während der Nacht, an Samstagen, Sonntagen und dienstfreien Tagen zu
 leisten.
 2 Die wöchentliche Arbeitsdauer verteilt sich auf ganze und halbe Tage.
 3…
+
 Art. 5
 b) Nachtwächter und Aussenwächter
-Die Nachtwächter und die Aussenwächter leisten ihre ordentliche
+1 Die Nachtwächter und die Aussenwächter leisten ihre ordentliche
 Arbeitszeit hauptsächlich während der Nacht. Für einen Teil des Personals
 beginnt oder endet die Arbeitszeit am Tag, und zwar nach einem
 bestimmten Turnus.
@@ -92,8 +90,6 @@ Tagen zu leisten.
 höchstens acht aufeinanderfolgenden Nächten zu arbeiten. Sie haben
 durchschnittlich zweimal je Monat die Nacht von Samstag und Sonntag
 frei.
-1
-
 Art. 6
 
 Entschädigung für Nachtdienst, Dienst an Sonntagen oder
@@ -118,12 +114,8 @@ b) die Nachtwächter und die Aussenwächter.
 3 Der Betrag der Entschädigung wird gemäss Artikel 110 StPR der
 Teuerung angepasst.
 Art. 7
-
 Pikett- und Präsenzdienst
-
-1
-
-Die der Direktion der Anstalten unterstellten Mitarbeiter können
+1 Die der Direktion der Anstalten unterstellten Mitarbeiter können
 verpflichtet werden, während drei aufeinanderfolgenden Wochen
 Pikettdienst zu leisten; sie können zu einem Präsenzdienst von höchstens
 acht aufeinanderfolgenden Tagen oder Nächten verpflichtet werden.
@@ -133,7 +125,9 @@ Anstalten verpflichtet werden.
 3 Die Kompensation und die Vergütung dieser Dienste richten sich nach
 den Artikeln 57, 58 und 110 StPR.
 Art. 8
+
 Inkrafttreten
+
 1 Dieses Reglement tritt am 1. Januar 1996 in Kraft.
 2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
 aufgenommen und im Sonderdruck herausgegeben.

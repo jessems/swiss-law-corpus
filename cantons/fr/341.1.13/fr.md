@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.1.13"
 title: "Reglement über die Arbeitsdauer und die Arbeitszeit bestimmter Kategorien von Mitarbeitern der Anstalten von Bellechasse"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/21758/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/21761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4964"
 format: "pdf"
 ---
@@ -16,7 +16,6 @@ du 19 décembre 1995
 concernant la durée du travail et l’horaire de certaines
 catégories de collaborateurs rattachés aux Etablissements
 de Bellechasse
-
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 58 al. 2 de la loi du 17 octobre 2001 sur le personnel de l’Etat
 (LPers) ;
@@ -30,7 +29,9 @@ militaires,
 
 Arrête :
 Art. 1
+
 Objet
+
 Le présent règlement établit, pour les collaborateurs des Etablissements de
 Bellechasse, des dispositions particulières concernant :
 a) la durée du travail des surveillants rattachés à l’exploitation agricole ;
@@ -40,11 +41,8 @@ c) les services de piquet et de garde ;
 d) l’indemnité due pour le travail accompli la nuit, le dimanche ou un jour
 chômé.
 Art. 2
-
 Principes
-
 1 L’horaire de travail est fixé par la direction des Etablissements de manière
-
 à assurer, compte tenu des besoins, la permanence du service.
 
 1
@@ -57,7 +55,7 @@ Etablissements de Bellechasse, durée et horaire de travail – R
 
 horaire ordinaire de travail la nuit, le samedi, le dimanche et les jours
 chômés.
-3 Le travail accompli la nuit entre 20 heures et 6 heures est compensé
+3 Le travail accompli la nuit entre 23 heures et 6 heures est compensé
 conformément à l’article 47a RPers.
 Art. 3
 
@@ -75,12 +73,10 @@ de travail la nuit, le samedi, le dimanche et les jours chômés.
 2 La durée hebdomadaire de travail est répartie sur des jours entiers et des
 demi-jours.
 3…
+
 Art. 5
-
 b) Gardes de nuit et des extérieurs
-
 1 Les gardes de nuit et des extérieurs accomplissent leur horaire ordinaire
-
 de travail principalement la nuit. Pour une partie de l’effectif, l’horaire de
 travail débute ou se termine le jour, selon un système de rotation.
 2 Les gardes de nuit et des extérieurs sont tenus d’accomplir une partie de
@@ -98,6 +94,7 @@ pro rata temporis, de 44 francs par nuit, par dimanche ou par jour chômé.
 Ces indemnités sont cumulées pour le travail de nuit accompli un dimanche
 ou un jour chômé.
 2 N’ont pas droit à l’indemnité de nuit :
+
 a) les collaborateurs rattachés à l’exploitation agricole ;
 b) les gardes de nuit et des extérieurs.
 2
@@ -124,7 +121,9 @@ extraordinaire de travail.
 3 La compensation et la rémunération de ces services se font conformément
 aux articles 57, 58 et 110 RPers.
 Art. 8
+
 Entrée en vigueur
+
 1 Le présent règlement entre en vigueur le 1er janvier 1996.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.
