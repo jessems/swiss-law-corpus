@@ -4,21 +4,21 @@ sr: "412.101.220.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/494"
 title: "Ordinanza della SEFRI del 23 aprile 2008 d'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio degli impiegati di aerotrasporti e del relativo programma d'insegnamento professionale"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/494/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-494-20090101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/494/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-494-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-412.101.220.82
+Ordinanza della SEFRI
 
-Ordinanza
+412.101.220.82
 
 d’abrogazione del regolamento concernente il tirocinio
 e l’esame finale di tirocinio degli impiegati di aerotrasporti
 e del relativo programma d’insegnamento professionale
-del 23 aprile 2008 (Stato 1° gennaio 2009)
+del 23 aprile 2008 (Stato 1° gennaio 2013)
 
-L’Ufficio federale della formazione professionale e della tecnologia
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)1
 ordina:
 Art. 1
 
@@ -27,12 +27,12 @@ Diritto previgente: abrogazione
 Sono abrogati:
 a.
 
-il regolamento del 10 maggio 19851 concernente il tirocinio e l’esame finale
+il regolamento del 10 maggio 19852 concernente il tirocinio e l’esame finale
 di tirocinio degli impiegati di aerotrasporti;
 
 b.
 
-il relativo programma d’insegnamento professionale del 10 maggio 19852.
+il relativo programma d’insegnamento professionale del 10 maggio 19853.
 
 Art. 2
 
@@ -53,8 +53,12 @@ La presente ordinanza entra in vigore il 1° gennaio 2009.
 
 RU 2008 3719
 1
-FF 1985 II 700
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
+FF 1985 II 700
+3
 FF 1985 II 700
 
 1
