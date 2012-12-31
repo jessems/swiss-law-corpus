@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/1330/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/1333/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über Raumentwicklung und Bauwesen 1) *
 (Baugesetz, BauG)
-Vom 19. Januar 1993 (Stand 1. August 2012)
+Vom 19. Januar 1993 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf §§ 42–47 der Kantonsverfassung,
@@ -279,7 +279,12 @@ Verfahren bei der kommunalen Raumentwicklung.
 Ausscheidung von Nutzungszonen
 1
 Die Gemeinden erlassen allgemeine Nutzungspläne (Zonenpläne), die das Gemeindegebiet in verschiedene Nutzungszonen einteilen und Art und Mass der Nutzung regeln.
+
+6
+
+713.100
 2
+
 Sie können insbesondere ausscheiden:
 a)
 Bauzonen, namentlich Wohn-, Kern-, Gewerbe-, Industriezonen und Zonen
@@ -290,12 +295,7 @@ c)
 Landwirtschaftszonen;
 d)
 Weilerzonen;
-
-6
-
-713.100
 e)
-
 Schutzzonen, namentlich Landschafts-, Natur- und Ortsbildschutzzonen sowie
 Zonen zum Schutz der Gewässer;
 f)
@@ -334,16 +334,15 @@ Die Gemeinden können in den allgemeinen Nutzungsvorschriften vorsehen, dass
 im allgemeinen Nutzungsplan bezeichnete Gebiete nur überbaut werden dürfen,
 wenn von bestimmten Instrumenten der Sondernutzungsplanung Gebrauch gemacht
 oder eine Landumlegung oder Grenzbereinigung durchgeführt worden ist.
-§ 17
-Erschliessungsplan
-Der Erschliessungsplan bezweckt, Lage und Ausdehnung von Erschliessungsanlagen und Bahngleisen festzulegen und das hiezu erforderliche Land auszuscheiden.
-1
 
 7
 
 713.100
+§ 17
+Erschliessungsplan
+1
+Der Erschliessungsplan bezweckt, Lage und Ausdehnung von Erschliessungsanlagen und Bahngleisen festzulegen und das hiezu erforderliche Land auszuscheiden.
 2
-
 Erschliessungspläne können Baulinien, Strassen-, Niveau- und Leitungslinien sowie Sichtzonen enthalten.
 3
 Private können in Zusammenarbeit mit der Gemeinde den Entwurf zu einem Erschliessungsplan selber erstellen.
@@ -384,8 +383,11 @@ Private können den Entwurf zu einem Gestaltungsplan selber erstellen. *
 2.3.4. Verfahren
 § 22 *
 
+8
+
 …
 
+713.100
 § 23
 Vorprüfung und Beratung
 1
@@ -393,15 +395,9 @@ Der Gemeinderat legt die Entwürfe dem zuständigen Departement zur Vorprüfung
 vor. Der Regierungsrat bestimmt, welche weiteren Departemente und Amtsstellen
 einzubeziehen sind. Der Grosse Rat beschliesst durch Dekret, innert welcher Frist
 die Vorprüfung abgeschlossen sein muss.
-
-8
-
-713.100
 2
-
 Das zuständige Departement berät in Zusammenarbeit mit weiteren kantonalen
 Amtsstellen die Gemeinden bei der Nutzungsplanung.
-
 § 24
 Einwendungsverfahren *
 Der Gemeinderat legt die Entwürfe mit den nötigen Erläuterungen und mit dem
@@ -575,7 +571,7 @@ nur wenige Grundeigentümer betreffen, kann die öffentliche Auflage entweder
 durch eine auf die Beteiligten beschränkte Auflage oder durch Einzelverfügungen
 mit Zustellung des Kostenverteilers ersetzt werden.
 2
-Gegen den Beitragsplan kann während der Auflagefrist, gegen andere Abgabeverfügungen innert 30 Tagen seit Zustellung, beim verfügenden Organ Einsprache erhoben werden. Einspracheentscheide können mit Beschwerde bei der Schätzungskommission angefochten werden. *
+Gegen den Beitragsplan kann während der Auflagefrist, gegen andere Abgabeverfügungen innert 30 Tagen seit Zustellung, beim verfügenden Organ Einsprache erhoben werden. Einspracheentscheide können mit Beschwerde beim Spezialverwaltungsgericht angefochten werden. *
 3
 …*
 4
@@ -613,9 +609,9 @@ Benutzung der durch Grundeigentümer erstellten Erschliessungsanlagen
 Eigentümer von Grundstücken, die im Einzugsgebiet der durch andere Grundeigentümer erstellten Erschliessungsanlagen liegen, sind zur Mitbenutzung berechtigt.
 Über die Ausgestaltung des Anspruchs auf Mitbenutzung entscheidet der Gemeinderat.
 2
-Auf Begehren der Grundeigentümer setzt die Schätzungskommission die Höhe der
-vorläufigen Kostenbeteiligung bis zur Übernahme der Erschliessungsanlagen durch
-die Gemeinde fest.
+Auf Begehren der Grundeigentümer setzt das Spezialverwaltungsgericht die Höhe
+der vorläufigen Kostenbeteiligung bis zur Übernahme der Erschliessungsanlagen
+durch die Gemeinde fest. *
 
 4. Nutzungs-, Bau- und Schutzvorschriften
 4.1. Schutz von Natur und Heimat, Landschaft, Ortsbildern und
@@ -694,7 +690,7 @@ das Bauvorhaben verändert wird. Bei Materialabbaustellen kann der ökologische
 Ausgleich während des Abbaus geleistet werden.
 3
 Die Gemeinden können zweckgebundene Ersatzabgaben einführen. Entscheide
-über Ersatzabgaben können bei der Schätzungskommission angefochten werden.
+über Ersatzabgaben können beim Spezialverwaltungsgericht angefochten werden. *
 § 40b * Schutz der Kulturgüter
 1
 Die Erhaltung und Pflege von Kulturgütern (Baudenkmälern, beweglichen Kulturgütern und archäologischen Hinterlassenschaften) richtet sich nach den Bestimmungen des Kulturgesetzes (KG) vom 31. März 2009 2). Vorbehalten sind die Bestimmungen über die Raumentwicklung und Enteignung.
@@ -896,7 +892,7 @@ Gemeinden, die ein Parkleitsystem einführen, können die Eigentümer öffentlic
 zugänglicher Parkierungsanlagen im Verfahren nach § 95 verpflichten, Daten über
 den Belegungsgrad zu liefern und sich angemessen an den Kosten zu beteiligen.
 2
-Gegen die Entscheide des Gemeinderats über die Kostenbeteiligung kann Einsprache und dann Beschwerde bei der Schätzungskommission geführt werden.
+Gegen die Entscheide des Gemeinderats über die Kostenbeteiligung kann Einsprache und dann Beschwerde beim Spezialverwaltungsgericht geführt werden. *
 § 55
 Pflicht zur Erstellung von Parkfeldern *
 Bei Erstellung und eingreifender Umgestaltung, Erweiterung oder Zweckänderung
@@ -1005,8 +1001,8 @@ Vor Veröffentlichung des Baugesuches sind Profile aufzustellen.
 
 § 61
 Vereinfachtes Verfahren
-Der Gemeinderat kann Bauvorhaben, die weder nachbarliche noch öffentliche
-Interessen berühren, nach schriftlicher Mitteilung an direkte Anstösser ohne Auflage, Veröffentlichung und Profilierung bewilligen.
+Der Gemeinderat kann Bauvorhaben von geringer Bedeutung ohne Auflage, Veröffentlichung und Profilierung bewilligen. Den direkten Anstössern ist Gelegenheit zu
+geben, innert 30 Tagen Einwendungen zu erheben, wenn sie nicht im Voraus schriftlich dem Bauvorhaben zugestimmt haben. *
 
 1
 
@@ -1261,12 +1257,12 @@ die Anordnungsverfügung des Gemeinderates
 2.
 den Bereinigungsplan.
 2
-Einspracheentscheide können mit Beschwerde an die Schätzungskommission weitergezogen werden.
+Einspracheentscheide können mit Beschwerde an das Spezialverwaltungsgericht
+weitergezogen werden. *
 § 79
 Kosten
-Die Kosten des Verfahrens werden den Beteiligten nach Massgabe der ihnen erwachsenden Vor- und Nachteile auferlegt. Das durchführende Organ kann Abschlagszahlungen festsetzen.
-
 1
+Die Kosten des Verfahrens werden den Beteiligten nach Massgabe der ihnen erwachsenden Vor- und Nachteile auferlegt. Das durchführende Organ kann Abschlagszahlungen festsetzen.
 
 27
 
@@ -1631,7 +1627,7 @@ Bei Verkehrsunterbrechungen auf öffentlichen Strassen kann der Verkehr auf ande
 2
 Der Eigentümer einer unterbrochenen Strasse hat die Eigentümer der durch die
 Umleitung beanspruchten Strassen für den entstandenen Schaden zu entschädigen.
-Im Streitfall entscheidet die Schätzungskommission.
+Im Streitfall entscheidet das Spezialverwaltungsgericht. *
 
 6.6. Öffentliche Strassen und benachbartes Grundeigentum
 § 109 Grundsatz
@@ -1646,7 +1642,13 @@ Zustände näher umschreiben.
 3
 Der Kanton leistet Beiträge an Investitionen von Anstössern für Wohn- und Gewerbebauten an stark belasteten Verkehrsachsen, wenn die Investitionen zu Einsparungen bei der gesetzlich vorgeschriebenen Lärmsanierung führen. Der Grosse Rat
 bestimmt durch Dekret Voraussetzungen und Höhe der Beitragsleistungen. *
+
+35
+
+713.100
+
 § 110 Duldungspflichten der Anstösser
+1
 Die Anstösser müssen folgende Eingriffe dulden:
 a)
 Massnahmen des Strassenbaues und -unterhaltes, wenn diese sonst nur mit
@@ -1654,16 +1656,9 @@ unverhältnismässigem Aufwand erfolgen könnten;
 b)
 mit der Benutzung der Strassen notwendig verbundene, vom Bundesrecht
 zugelassene Einwirkungen;
-
-1
-
-35
-
-713.100
 c)
-d)
-
 Vorkehren für die Abwendung von unmittelbar drohenden Gefahren;
+d)
 das Anbringen von Strassenbestandteilen für die Verkehrsführung und sicherheit und für die Ableitung des Wassers, namentlich Verkehrssignale,
 Strassentafeln, Beleuchtungsanlagen, Vermessungszeichen und Leitungen.
 2
@@ -1698,16 +1693,17 @@ oder aufgehoben werden. *
 3
 Die Strasseneigentümer haben auf Verlangen der Grundeigentümer den Unterhalt
 von Landstreifen zwischen Einfriedigungen und Strassengrenzen zu übernehmen.
-4
-Die für einzelne Bäume gegenüber Kantonsstrassen vorgeschriebenen Abstände
-ermässigen sich um 1 m und der Abstand für Einfriedigungen wird aufgehoben, wo
-neben der Fahrbahn Geh- und Radwege liegen. *
 
 36
 
 713.100
+4
+
+Die für einzelne Bäume gegenüber Kantonsstrassen vorgeschriebenen Abstände
+ermässigen sich um 1 m und der Abstand für Einfriedigungen wird aufgehoben, wo
+neben der Fahrbahn Geh- und Radwege liegen. *
+
 § 112 Bestehende Bauten und Anlagen
-1
 Wenn es die Verkehrssicherheit erfordert, kann der Strasseneigentümer, bei dem
 Gemeingebrauch zugänglichen Privatstrassen auch der Gemeinderat, verlangen, dass
 bereits bestehende Bauten, Anlagen, Einfriedigungen, Bäume und andere Pflanzen,
@@ -1716,6 +1712,8 @@ Verbot der Beeinträchtigung widersprechen, innert angemessener Frist beseitigt 
 angepasst werden.
 2
 Im Übrigen gelten die Bestimmungen über die Besitzstandsgarantie.
+1
+
 § 113 Zugänge, Zufahrten
 1
 Zugänge, Zufahrten, Weganschlüsse und Ausmündungen aller Art auf öffentliche
@@ -1746,20 +1744,23 @@ c)
 Weiher, die aus öffentlichen Gewässern gespiesen werden;
 d)
 Bachquellen.
-3
-Das Eigentum an anderen Quellen und weitere bestehende Privatrechte bleiben
-vorbehalten.
 
 37
 
 713.100
+3
+
+Das Eigentum an anderen Quellen und weitere bestehende Privatrechte bleiben
+vorbehalten.
+
 § 115 Ausschluss des Erwerbs privater Rechte
-1
 An einem öffentlichen Gewässer können weder Eigentum noch andere dingliche
 Rechte ersessen werden.
 2
 Natürliche oder künstliche Veränderungen des Laufes, namentlich das Eindolen,
 sind ohne Einfluss auf die Rechtsnatur eines öffentlichen Gewässers.
+1
+
 § 116 Eigentum
 Alle öffentlichen Gewässer sind Eigentum des Kantons, soweit an ihnen nicht
 Eigentum Dritter nachgewiesen oder das Eigentum von Gemeinden durch den Regierungsrat nicht ausdrücklich anerkannt worden ist.
@@ -1997,26 +1998,28 @@ Der Ausdehnungsanspruch steht in jedem Fall sowohl dem Enteigneten als auch
 dem Enteigner zu, wenn die Teilenteignung den Wert des betroffenen Rechtes um
 mehr als zwei Drittel vermindert.
 3
-Die Schätzungskommission entscheidet über den Anspruch. Wird er bejaht, so
-setzt sie die bei Teil- und Gesamtenteignung zu leistenden Entschädigungen fest und
+Das Spezialverwaltungsgericht entscheidet über den Anspruch. Wird er bejaht, so
+setzt es die bei Teil- und Gesamtenteignung zu leistenden Entschädigungen fest und
 eröffnet sie den Parteien. Der Gesuchsteller hat innert 60 Tagen zu erklären, ob er
 die Teilenteignung oder die Enteignung des ganzen Rechts bzw. die vorübergehende
-oder die dauernde Enteignung wählt.
+oder die dauernde Enteignung wählt. *
 1
 
 § 135 Zueignung
-1
 Restgrundstücke und für den Enteignungszweck nicht benötigte Teilflächen kann
-die Schätzungskommission den Eigentümern angrenzender Grundstücke gegen angemessene Vergütung zuteilen, sofern dadurch keine übermässige Belastung entsteht und eine selbstständige Verwendung nicht möglich ist.
+das Spezialverwaltungsgericht den Eigentümern angrenzender Grundstücke gegen
+angemessene Vergütung zuteilen, sofern dadurch keine übermässige Belastung entsteht und eine selbstständige Verwendung nicht möglich ist. *
 2
-Unter den gleichen Voraussetzungen kann die Schätzungskommission Flächen
+Unter den gleichen Voraussetzungen kann das Spezialverwaltungsgericht Flächen
 aufgehobener oder verlegter Strassen und Gewässer den Eigentümern angrenzender
-Grundstücke zuteilen.
+Grundstücke zuteilen. *
+1
+
 § 136 Verzicht
 Der Enteigner kann innert 60 Tagen seit der rechtskräftigen Festsetzung der Entschädigung dem Enteigneten schriftlich den Verzicht auf die Enteignung erklären,
 sofern er nicht von einer vorzeitigen Besitzeinweisung Gebrauch gemacht hat. Über
-Gesuche um Fristerstreckung von höchstens nochmals 60 Tagen entscheidet die
-Schätzungskommission endgültig.
+Gesuche um Fristerstreckung von höchstens nochmals 60 Tagen entscheidet das
+Spezialverwaltungsgericht endgültig. *
 
 1
 
@@ -2033,8 +2036,8 @@ kann er das im Grundbuch angemerkte Veränderungsverbot löschen lassen.
 Der Enteignete kann die Rückübertragung seines Rechts verlangen, wenn feststeht,
 dass es nicht zweckentsprechend verwendet wird. Er hat die erhaltene Entschädigung dem Enteigner zurückzuerstatten.
 2
-Der Enteignete kann die Rückübertragung seines Rechts innert 25 Jahren seit dessen Erwerb durch den Enteigner verlangen. Die Rückübertragung ist bei der Schätzungskommission innerhalb eines Jahres seit dem Zeitpunkt geltend zu machen, in
-dem der Enteignete erkennen konnte, dass ein Anspruch auf Rückübertragung besteht.
+Der Enteignete kann die Rückübertragung seines Rechts innert 25 Jahren seit dessen Erwerb durch den Enteigner verlangen. Die Rückübertragung ist beim Spezialverwaltungsgericht innerhalb eines Jahres seit dem Zeitpunkt geltend zu machen, in
+dem der Enteignete erkennen konnte, dass ein Anspruch auf Rückübertragung besteht. *
 1
 
 9.1.2. Materielle Enteignung
@@ -2070,8 +2073,8 @@ so hat sein Träger die Entschädigung samt Zins zurückzuerstatten.
 713.100
 2
 
-Die Rückerstattung ist bei der Schätzungskommission innert eines Jahres seit der
-Aufhebung oder Milderung des Eingriffs geltend zu machen.
+Die Rückerstattung ist beim Spezialverwaltungsgericht innert eines Jahres seit der
+Aufhebung oder Milderung des Eingriffs geltend zu machen. *
 
 9.2. Entschädigung
 § 142 Arten
@@ -2141,43 +2144,41 @@ Er ist befugt, den Eintrag des Rechtserwerbs im Grundbuch zu veranlassen.
 
 9.3. Organisation und Verfahren
 9.3.1. Allgemeines
-§ 148 Schätzungskommission
+§ 148 Spezialverwaltungsgericht *
 1
-Der Grosse Rat wählt auf die Dauer seiner Amtsperiode eine Schätzungskommission, bestehend aus dem Präsidenten, dem Stellvertreter und 10 Mitgliedern.
+Das Spezialverwaltungsgericht vollzieht die Vorschriften über die Enteignung. *
 2
-Die Schätzungskommission verhandelt in der Besetzung von 5 Mitgliedern unter
-der Leitung des Präsidenten oder seines Stellvertreters.
+…*
 3
-Die Schätzungskommission vollzieht die Vorschriften über die Enteignung. Ihre
-Entscheide können beim Verwaltungsgericht angefochten werden. *
+…*
 § 149 Organisations- und Verfahrensvorschriften
-Für die Organisation und das Verfahren der Schätzungskommission sind die für
-das Verwaltungsgericht geltenden Vorschriften anwendbar, soweit keine anders
-lautende Regelung besteht.
+Für die Organisation und das Verfahren des Spezialverwaltungsgerichts sind die
+für das Verwaltungsgericht geltenden Vorschriften anwendbar, soweit keine anders
+lautende Regelung besteht. *
+2
+In Enteignungsverfahren, in denen Entschädigungen zugesprochen werden, sind
+die Kosten des Verfahrens in der Regel vom entschädigungspflichtigen Gemeinwesen zu tragen.
 1
 
 46
 
 713.100
-2
-
-In Enteignungsverfahren, in denen Entschädigungen zugesprochen werden, sind
-die Kosten des Verfahrens in der Regel vom entschädigungspflichtigen Gemeinwesen zu tragen.
-
 9.3.2. Verfahren der formellen Enteignung
 § 150 Vorbereitende Handlungen
 1
 Die nötigen vorbereitenden Handlungen, wie Begehungen, Planaufnahmen, Bodenproben, Aussteckungen und Vermessungen haben die Grundeigentümer zu dulden. Sie sind rechtzeitig zu benachrichtigen.
 2
-Auf Begehren der betroffenen Grundeigentümer entscheidet die Schätzungskommission oder ihr Präsident endgültig über die Zulässigkeit der vorbereitenden Handlungen.
+Auf Begehren der betroffenen Grundeigentümer entscheidet das Spezialverwaltungsgericht oder die Abteilungspräsidentin beziehungsweise der Abteilungspräsident endgültig über die Zulässigkeit der vorbereitenden Handlungen. *
 3
 Für den Schaden aus vorbereitenden Handlungen ist Ersatz zu leisten.
 § 151 Verfahrenseinleitung
-Gesuche um Anordnung der Enteignung sowie um Einleitung des Enteignungsverfahrens und Festsetzung der Entschädigung sind bei der Schätzungskommission
-einzureichen.
+Gesuche um Anordnung der Enteignung sowie um Einleitung des Enteignungsverfahrens und Festsetzung der Entschädigung sind beim Spezialverwaltungsgericht
+einzureichen. *
 2
-Der Präsident der Schätzungskommission ordnet an, dass die Werkpläne, die Enteignungspläne und Erwerbstabellen während 30 Tagen in den betroffenen Gemeinden öffentlich aufgelegt werden. Er kann überdies anordnen, dass Veränderungen im
-Gelände markiert und profiliert werden.
+Die Abteilungspräsidentin oder der Abteilungspräsident des Spezialverwaltungsgerichts ordnet an, dass die Werkpläne, die Enteignungspläne und Erwerbstabellen
+während 30 Tagen in den betroffenen Gemeinden öffentlich aufgelegt werden. Er
+kann überdies anordnen, dass Veränderungen im Gelände markiert und profiliert
+werden. *
 3
 Personen, deren Rechte voraussichtlich in Anspruch genommen werden, sind vor
 Beginn der öffentlichen Auflage vom Enteigner zu benachrichtigen.
@@ -2186,7 +2187,7 @@ Die öffentliche Auflage kann durch eine persönliche Anzeige mit den erforderli
 1
 
 § 152 Eingaben der Betroffenen
-Innerhalb der Auflagefrist sind beim Gemeinderat zuhanden der Schätzungskommission anzumelden:
+Innerhalb der Auflagefrist sind beim Gemeinderat zuhanden des Spezialverwaltungsgerichts anzumelden: *
 a) * Einwendungen gegen die Enteignung oder deren Umfang und Begehren um
 Planänderung; Anträge, die bereits mit Einwendungen gegen den Nutzungsplan oder das Bauprojekt hätten gestellt werden können, sind unzulässig;
 b)
@@ -2205,21 +2206,21 @@ sind, werden von Amtes wegen berücksichtigt.
 713.100
 § 153 * Einigungsverhandlung, Einigungsvertrag
 1
-Die Schätzungskommission oder ihr Präsident versucht zunächst, eine Einigung
-zwischen Enteigner und Enteigneten über die Einwendungen gegen die Enteignung,
-über Planänderungsbegehren, Entschädigungsforderungen und die weiteren Begehren herbeizuführen. Gelingt sie, so hat das unterzeichnete Einigungsprotokoll die
-Wirkung eines rechtskräftigen Entscheids. Die gleiche Wirkung kommt dem während des Verfahrens abgeschlossenen schriftlichen Enteignungsvertrag zu.
+Das Spezialverwaltungsgericht oder die Abteilungspräsidentin beziehungsweise
+der Abteilungspräsident versucht zunächst, eine Einigung zwischen Enteigner und
+Enteigneten über die Einwendungen gegen die Enteignung, über Planänderungsbegehren, Entschädigungsforderungen und die weiteren Begehren herbeizuführen.
+Gelingt sie, so hat das unterzeichnete Einigungsprotokoll die Wirkung eines rechtskräftigen Entscheids. Die gleiche Wirkung kommt dem während des Verfahrens
+abgeschlossenen schriftlichen Enteignungsvertrag zu. *
 § 154 Entscheid
+1
 Der Regierungsrat entscheidet über die unerledigten Einwendungen gegen die
 Enteignung und Planänderungsbegehren. Der Entscheid des Regierungsrats kann mit
 Beschwerde beim Verwaltungsgericht angefochten werden. *
 2
-Die Schätzungskommission entscheidet über die unerledigten Entschädigungsforderungen und Begehren um Ausdehnung der Enteignung sowie um Sachleistung. Die Höhe der Entschädigung ist nach den Verhältnissen im Zeitpunkt des
-Entscheides zu bemessen.
-1
-
+Das Spezialverwaltungsgericht entscheidet über die unerledigten Entschädigungsforderungen und Begehren um Ausdehnung der Enteignung sowie um Sachleistung. Die Höhe der Entschädigung ist nach den Verhältnissen im Zeitpunkt des
+Entscheides zu bemessen. *
 § 155 Nachträgliche Forderungen
-Der Enteignete kann nachträgliche Forderungen und Begehren bei der Schätzungskommission geltend machen, wenn
+Der Enteignete kann nachträgliche Forderungen und Begehren beim Spezialverwaltungsgericht geltend machen, wenn *
 a)
 ihm der Bestand eines beanspruchten Rechtes erst nach der Auflagefrist zur
 Kenntnis gelangt oder ihm die Geltendmachung seiner Ansprüche wegen unverschuldeter Hindernisse unmöglich gewesen ist;
@@ -2250,17 +2251,17 @@ Für Schaden aus dem Enteignungsbann hat der Enteigner Ersatz zu leisten.
 713.100
 § 157 Vorzeitige Besitzeinweisung
 1
-Entstünden durch Zuwarten für das Werk bedeutende Nachteile, so kann die Schätzungskommission oder ihr Präsident den Enteigner nach Anhörung des Enteigneten
-vorzeitig in den Besitz einweisen, sofern sichergestellt ist, dass die Festsetzung der
-Entschädigung trotz der Besitzergreifung möglich ist. *
+Entstünden durch Zuwarten für das Werk bedeutende Nachteile, so kann das Spezialverwaltungsgericht oder die Abteilungspräsidentin beziehungsweise der Abteilungspräsident den Enteigner nach Anhörung des Enteigneten vorzeitig in den Besitz
+einweisen, sofern sichergestellt ist, dass die Festsetzung der Entschädigung trotz der
+Besitzergreifung möglich ist. *
 2
 Der Enteigner hat auf Verlangen des Enteigneten eine angemessene Abschlagszahlung zu leisten.
 
 9.3.3. Verfahren der materiellen Enteignung
 § 158 Entscheid über Pflicht zur Entschädigung
 1
-Die Schätzungskommission entscheidet darüber, ob eine materielle Enteignung
-vorliegt. Bejaht sie die Frage, so setzt sie die Höhe der Entschädigung fest.
+Das Spezialverwaltungsgericht entscheidet darüber, ob eine materielle Enteignung
+vorliegt. Bejaht es die Frage, so setzt es die Höhe der Entschädigung fest. *
 2
 Für die Beurteilung ist der Zeitpunkt des Eingriffs oder des Inkrafttretens der Eigentumsbeschränkung massgebend. *
 
@@ -2280,8 +2281,6 @@ oder unter Verletzung von Vorschriften beseitigt, wer sonst wie diesem Gesetz, d
 gestützt darauf erlassenen Vorschriften, Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis zu Fr. 50'000.– bestraft. *
 2
 Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung, begangen durch Bauherren, Eigentümer, sonstige Berechtigte, Projektverfasser, Unternehmer und Bauleiter.
-3
-Erfolgt die Widerhandlung aus Gewinnsucht, so ist das Gericht an den Höchstbetrag der Busse nicht gebunden.
 1
 
 1)
@@ -2291,8 +2290,10 @@ SAR 271.200
 49
 
 713.100
-4
+3
 
+Erfolgt die Widerhandlung aus Gewinnsucht, so ist das Gericht an den Höchstbetrag der Busse nicht gebunden.
+4
 An Stelle einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt haben
 oder hätten handeln sollen. Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, wird die juristische Person oder die Gesellschaft
 zur Bezahlung der Busse verurteilt.
@@ -2399,10 +2400,6 @@ Text im betreffenden Erlass eingefügt. 10)
 2
 Das Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969 11), mit Abänderung vom 22. August 1972, wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt. 10)
-3
-Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (EG GSchG)
-vom 11. Januar 1977 8) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt. 10) *
 1
 
 1)
@@ -2432,6 +2429,11 @@ SAR 873.700
 52
 
 713.100
+3
+
+Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (EG GSchG)
+vom 11. Januar 1977 1) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt. 2) *
 § 168 Wirkung auf bestehende Pläne
 1
 Die vor Inkrafttreten dieses Gesetzes aufgestellten Richt- und Nutzungspläne des
@@ -2467,16 +2469,19 @@ kommunalen Bau- und Nutzungsordnungen festgesetzte Frist abgelaufen ist, bleiben
 die Gemeinden befugt vorzusehen, dass Dach- und Untergeschosse bei der Berechnung der Ausnützungsziffer nicht berücksichtigt werden. *
 1
 
-§ 170 Übergangsrecht zur Nutzungsplanung
-Auf laufende kantonale Nutzungsplanungen ist das neue Recht anzuwenden.
+1)
+2)
 
-1
+AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
+In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
 
 53
 
 713.100
+§ 170 Übergangsrecht zur Nutzungsplanung
+1
+Auf laufende kantonale Nutzungsplanungen ist das neue Recht anzuwenden.
 2
-
 Die Gemeinden können Grundstücke, die zur Anpassung an das Bundesgesetz über
 die Raumplanung 1) von der Bauzone ausgeschlossen werden müssen, in eine Übergangszone einweisen, wenn sie nicht aus überwiegenden Interessen einer andern
 Zone zuzuordnen sind. Bauten und Anlagen sind nur nach Art. 24 des Bundesgesetzes über die Raumplanung 1) zulässig. Die Eigentümer können frühestens 10 Jahre
@@ -2488,6 +2493,15 @@ Recht zu Ende geführt.
 Kantonale und kommunale Nutzungspläne, die vor Inkrafttreten dieses Gesetzes in
 Kraft getreten sind, können dem Verwaltungsgericht nicht mehr zur Überprüfung
 unterbreitet werden.
+
+1)
+
+54
+
+SR 700
+
+713.100
+
 § 171 * Übergangsrecht betreffend NFA
 1
 Die Zuständigkeiten für die vor dem 1. Januar 2008 von den Bundesbehörden genehmigten Ausbauten von Nationalstrassen richten sich nach bisherigem Recht.
@@ -2501,22 +2515,19 @@ i.V. MEIER
 
 Angenommen in der Volksabstimmung vom 6. Juni 1993,
 23. November 1997, 28. November 1999.
-Inkrafttreten: 1. April 1994 2) (mit Ausnahme der §§ 34 und 35) 3)
-§§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993 4)
-
+Inkrafttreten: 1. April 1994 1) (mit Ausnahme der §§ 34 und 35) 2)
+§§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993 3)
 § 34 Abs. 5 vom Bund genehmigt am 13. Dezember 1999.
 
 1)
 2)
 3)
-4)
 
-54
-
-SR 700
 RRB vom 14. Juli 1993 (AGS Bd. 14 S. 454).
 RRB vom 16. Februar 1994 (AGS Bd. 14 S. 566).
 RRB vom 16. Juni 1993 (AGS Bd. 14 S. 370).
+
+55
 
 713.100
 
@@ -2585,6 +2596,8 @@ Beschluss
 10.03.2009
 10.03.2009
 
+56
+
 Inkrafttreten
 01.03.1999
 01.03.1999
@@ -2841,8 +2854,6 @@ AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
 
-55
-
 713.100
 Beschluss
 10.03.2009
@@ -2912,8 +2923,6 @@ Beschluss
 10.03.2009
 10.03.2009
 10.03.2009
-
-56
 
 Inkrafttreten
 01.01.2010
@@ -3191,6 +3200,8 @@ AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
 
+57
+
 713.100
 Beschluss
 10.03.2009
@@ -3220,8 +3231,37 @@ Beschluss
 24.05.2011
 24.05.2011
 24.05.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 13.12.2011
 13.12.2011
+17.01.2012
+
+58
 
 Inkrafttreten
 01.01.2010
@@ -3251,8 +3291,35 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.08.2012
 01.08.2012
+01.09.2012
 
 Element
 § 132
@@ -3282,8 +3349,35 @@ Titel 4.1.
 § 163 Abs. 1, lit. a)
 § 163 Abs. 1, lit. c)
 § 163 Abs. 2
+§ 35 Abs. 2
+§ 38 Abs. 2
+§ 40a Abs. 3
+§ 54b Abs. 2
+§ 78 Abs. 2
+§ 108 Abs. 2
+§ 134 Abs. 3
+§ 135 Abs. 1
+§ 135 Abs. 2
+§ 136 Abs. 1
+§ 137 Abs. 2
+§ 141 Abs. 2
+§ 148
+§ 148 Abs. 1
+§ 148 Abs. 2
+§ 148 Abs. 3
+§ 149 Abs. 1
+§ 150 Abs. 2
+§ 151 Abs. 1
+§ 151 Abs. 2
+§ 152 Abs. 1
+§ 153 Abs. 1
+§ 154 Abs. 2
+§ 155 Abs. 1
+§ 157 Abs. 1
+§ 158 Abs. 1
 § 72 Abs. 1, lit. e)
 § 72 Abs. 3
+§ 61 Abs. 1
 
 Änderung
 totalrevidiert
@@ -3313,8 +3407,35 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
+geändert
 
 AGS Fundstelle
 AGS 2009 S. 237
@@ -3344,10 +3465,35 @@ AGS 2011/6-7
 AGS 2011/6-7
 AGS 2011/6-7
 AGS 2011/6-7
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
 AGS 2012/4-3
 AGS 2012/4-3
-
-57
+AGS 2012/5-3
 
 713.100
 
@@ -3403,20 +3549,18 @@ Erlasstitel
 § 34 Abs. 2bis
 § 35
 § 35 Abs. 2
+§ 35 Abs. 2
 § 35 Abs. 3
+§ 38 Abs. 2
 Titel 4.1.
 § 39
 § 40
 § 40 Abs. 1
 § 40a
+§ 40a Abs. 3
 § 40b
 § 44
 § 46
-§ 47 Abs. 2
-§ 47 Abs. 3
-§ 48 Abs. 1
-
-58
 
 Beschluss
 10.03.2009
@@ -3469,18 +3613,18 @@ Beschluss
 10.03.2009
 31.08.1999
 04.12.2007
+06.12.2011
 04.12.2007
+06.12.2011
 31.03.2009
 04.09.2007
 31.03.2009
 31.03.2009
 10.03.2009
+06.12.2011
 31.03.2009
 10.03.2009
 10.03.2009
-10.03.2009
-10.03.2009
-01.07.1997
 
 Inkrafttreten
 01.01.2010
@@ -3533,18 +3677,18 @@ Inkrafttreten
 01.01.2010
 01.01.2000
 01.01.2009
+01.01.2013
 01.01.2009
+01.01.2013
 01.01.2010
 01.09.2008
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2013
 01.01.2010
 01.01.2010
 01.01.2010
-01.01.2010
-01.01.2010
-01.03.1999
 
 Änderung
 geändert
@@ -3597,18 +3741,18 @@ geändert
 eingefügt
 totalrevidiert
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 aufgehoben
 Titel geändert
 geändert
 eingefügt
+geändert
 eingefügt
 totalrevidiert
 totalrevidiert
-geändert
-eingefügt
-geändert
 
 AGS Fundstelle
 AGS 2009 S. 237
@@ -3661,21 +3805,26 @@ AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 1999 S. 387
 AGS 2008 S. 368
+AGS 2012/5-2
 AGS 2008 S. 368
+AGS 2012/5-2
 AGS 2009 S. 304
 AGS 2008 S. 201
 AGS 2009 S. 304
 AGS 2009 S. 304
 AGS 2009 S. 237
+AGS 2012/5-2
 AGS 2009 S. 304
 AGS 2009 S. 237
 AGS 2009 S. 237
-AGS 2009 S. 237
-AGS 2009 S. 237
-AGS 1999 S. 14
+
+59
 
 713.100
 Element
+§ 47 Abs. 2
+§ 47 Abs. 3
+§ 48 Abs. 1
 § 48 Abs. 1, lit. b)
 § 48 Abs. 1, lit. c)
 § 48 Abs. 2
@@ -3690,6 +3839,7 @@ Element
 Titel 4.5.
 § 54a
 § 54b
+§ 54b Abs. 2
 § 55
 § 55 Abs. 1
 § 55 Abs. 2
@@ -3702,6 +3852,7 @@ Titel 4.5.
 § 58 Abs. 2
 § 58 Abs. 3
 § 60 Abs. 2
+§ 61 Abs. 1
 § 63 Abs. 1, lit. f)
 § 65
 § 65 Abs. 1
@@ -3713,6 +3864,7 @@ Titel 4.5.
 § 71
 § 72 Abs. 1, lit. e)
 § 72 Abs. 3
+§ 78 Abs. 2
 § 79 Abs. 2
 § 81 Abs. 1
 § 81 Abs. 2
@@ -3731,20 +3883,19 @@ Titel 4.5.
 § 101 Abs. 1, lit. a)
 § 104 Abs. 2, lit. a)
 § 105 Abs. 3, lit. a)
+§ 108 Abs. 2
 § 109 Abs. 3
 § 111 Abs. 1
 § 111 Abs. 1, lit. b)
 § 111 Abs. 1bis
 § 111 Abs. 2
-§ 111 Abs. 4
-§ 113 Abs. 1
-§ 121 Abs. 1
-§ 121 Abs. 3
-§ 121 Abs. 4
-§ 127 Abs. 1
-§ 127 Abs. 3
+
+60
 
 Beschluss
+10.03.2009
+10.03.2009
+01.07.1997
 10.03.2009
 10.03.2009
 10.03.2009
@@ -3759,6 +3910,7 @@ Beschluss
 10.03.2009
 10.03.2009
 10.03.2009
+06.12.2011
 10.03.2009
 10.03.2009
 10.03.2009
@@ -3771,6 +3923,7 @@ Beschluss
 10.03.2009
 10.03.2009
 10.03.2009
+17.01.2012
 31.03.2009
 10.03.2009
 10.03.2009
@@ -3782,6 +3935,7 @@ Beschluss
 26.03.2002
 13.12.2011
 13.12.2011
+06.12.2011
 31.08.1999
 26.06.2007
 10.03.2009
@@ -3800,13 +3954,7 @@ Beschluss
 26.06.2007
 26.06.2007
 26.06.2007
-10.03.2009
-10.03.2009
-10.03.2009
-10.03.2009
-10.03.2009
-10.03.2009
-10.03.2009
+06.12.2011
 10.03.2009
 10.03.2009
 10.03.2009
@@ -3814,6 +3962,9 @@ Beschluss
 10.03.2009
 
 Inkrafttreten
+01.01.2010
+01.01.2010
+01.03.1999
 01.01.2010
 01.01.2010
 01.01.2010
@@ -3828,6 +3979,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2013
 01.01.2010
 01.01.2010
 01.01.2010
@@ -3840,6 +3992,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.09.2012
 01.01.2010
 01.01.2010
 01.01.2010
@@ -3851,6 +4004,7 @@ Inkrafttreten
 01.12.2002
 01.08.2012
 01.08.2012
+01.01.2013
 01.01.2000
 01.01.2008
 01.01.2010
@@ -3869,13 +4023,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
+01.01.2013
 01.01.2010
 01.01.2010
 01.01.2010
@@ -3888,6 +4036,9 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
 totalrevidiert
 eingefügt
 totalrevidiert
@@ -3897,6 +4048,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 Titel geändert
 geändert
 geändert
@@ -3910,48 +4062,47 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-eingefügt
-totalrevidiert
 geändert
 Titel geändert
 geändert
 eingefügt
+eingefügt
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
 geändert
 geändert
 geändert
 geändert
 aufgehoben
+totalrevidiert
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 eingefügt
 geändert
 aufgehoben
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
 geändert
 
 AGS Fundstelle
+AGS 2009 S. 237
+AGS 2009 S. 237
+AGS 1999 S. 14
 AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
@@ -3966,6 +4117,7 @@ AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
+AGS 2012/5-2
 AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
@@ -3978,6 +4130,7 @@ AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
+AGS 2012/5-3
 AGS 2009 S. 304
 AGS 2009 S. 237
 AGS 2009 S. 237
@@ -3989,6 +4142,7 @@ AGS 2002 S. 305
 AGS 2002 S. 305
 AGS 2012/4-3
 AGS 2012/4-3
+AGS 2012/5-2
 AGS 1999 S. 387
 AGS 2007 S. 334
 AGS 2009 S. 237
@@ -4007,31 +4161,50 @@ AGS 2009 S. 237
 AGS 2007 S. 335
 AGS 2007 S. 335
 AGS 2007 S. 335
+AGS 2012/5-2
 AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
-AGS 2009 S. 237
-AGS 2009 S. 237
-AGS 2009 S. 237
-AGS 2009 S. 237
-AGS 2009 S. 237
-AGS 2009 S. 237
-AGS 2009 S. 237
-
-59
 
 713.100
 Element
+§ 111 Abs. 4
+§ 113 Abs. 1
+§ 121 Abs. 1
+§ 121 Abs. 3
+§ 121 Abs. 4
+§ 127 Abs. 1
+§ 127 Abs. 3
 § 127 Abs. 4
 § 132
+§ 134 Abs. 3
+§ 135 Abs. 1
+§ 135 Abs. 2
+§ 136 Abs. 1
+§ 137 Abs. 2
+§ 141 Abs. 2
+§ 148
+§ 148 Abs. 1
+§ 148 Abs. 2
 § 148 Abs. 3
+§ 148 Abs. 3
+§ 149 Abs. 1
+§ 150 Abs. 2
+§ 151 Abs. 1
+§ 151 Abs. 2
+§ 152 Abs. 1
 § 152 Abs. 1, lit. a)
 § 153
+§ 153 Abs. 1
 § 154 Abs. 1
+§ 154 Abs. 2
+§ 155 Abs. 1
 § 156 Abs. 2
 § 157 Abs. 1
+§ 157 Abs. 1
+§ 158 Abs. 1
 § 158 Abs. 2
 § 160 Abs. 1
 § 162 Abs. 2
@@ -4054,17 +4227,42 @@ Element
 § 170 Abs. 5
 § 171
 
-60
-
 Beschluss
 10.03.2009
 10.03.2009
+10.03.2009
+10.03.2009
+10.03.2009
+10.03.2009
+10.03.2009
+10.03.2009
+10.03.2009
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 04.12.2007
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 10.03.2009
 10.03.2009
+06.12.2011
 10.03.2009
+06.12.2011
+06.12.2011
 24.05.2011
 10.03.2009
+06.12.2011
+06.12.2011
 10.03.2009
 18.03.2008
 18.03.2008
@@ -4090,12 +4288,39 @@ Beschluss
 Inkrafttreten
 01.01.2010
 01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2010
 01.01.2010
+01.01.2013
 01.01.2010
+01.01.2013
+01.01.2013
 01.01.2012
 01.01.2010
+01.01.2013
+01.01.2013
 01.01.2010
 01.01.2009
 01.01.2009
@@ -4119,11 +4344,38 @@ Inkrafttreten
 01.01.2008
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 eingefügt
 totalrevidiert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4152,12 +4404,39 @@ eingefügt
 AGS Fundstelle
 AGS 2009 S. 237
 AGS 2009 S. 237
+AGS 2009 S. 237
+AGS 2009 S. 237
+AGS 2009 S. 237
+AGS 2009 S. 237
+AGS 2009 S. 237
+AGS 2009 S. 237
+AGS 2009 S. 237
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
 AGS 2008 S. 368
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
 AGS 2009 S. 237
 AGS 2009 S. 237
+AGS 2012/5-2
 AGS 2009 S. 237
+AGS 2012/5-2
+AGS 2012/5-2
 AGS 2011/6-7
 AGS 2009 S. 237
+AGS 2012/5-2
+AGS 2012/5-2
 AGS 2009 S. 237
 AGS 2008 S. 418
 AGS 2008 S. 418
@@ -4179,3 +4458,5 @@ AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2007 S. 335
+
+61
