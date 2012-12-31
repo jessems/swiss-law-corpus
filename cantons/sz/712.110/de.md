@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "712.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/83531/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/83532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16915"
 format: "pdf-layout"
 ---
@@ -205,15 +205,13 @@ Unter Vorbehalt des Bundesrechts und abweichender Schutzbestimmungen gelten für
 
 # IV. Weitere Schutzmassnahmen
 
-###### § 25 1. Schadenwehr
+###### § 25[^7] 1. Schadenwehr
 
-<sup>1</sup> Der Gemeinde obliegt die Sorge für die Gewässer vor Ort und die örtliche Schadenwehr bei drohenden oder eingetretenen Gewässerverschmutzungen.
+<sup>1</sup> Der Gemeinde obliegt die Sorge für die Gewässer vor Ort und die örtliche Hilfeleistung bei drohenden oder eingetretenen Gewässerverschmutzungen.
 
 <sup>2</sup> Der Regierungsrat regelt im Einzelnen diese Aufgaben und bestimmt, wieweit kantonale Amtsstellen oder Organisationen diese Aufgaben erfüllen.
 
-7
-
-<sup>3</sup> Im Übrigen gilt die Verordnung über die Schadenwehr sowie die Vollzugsverordnung zur Verordnung über Massnahmen bei schweren Unglücksfällen und Katastrophen.[^8]
+<sup>3</sup> Im Übrigen gilt die Verordnung über den Feuerschutz vom 12. Dezember 2012[^8] sowie das Gesetz über den Bevölkerungsschutz und den Zivilschutz vom 16. März 2005[^9].
 
 ###### § 26 2. Treibgut bei Stauanlagen und auf Seen
 
@@ -231,7 +229,7 @@ Unter Vorbehalt des Bundesrechts und abweichender Schutzbestimmungen gelten für
 
 <sup>3</sup> Lieferanten von wassergefährdenden Flüssigkeiten und Revisionsunternehmen sind verpflichtet, die kantonale Gewässerschutzfachstelle über Anlagen mit Mängeln und mit abgelaufener Sanierungs- oder Revisionsfrist zu informieren.
 
-###### § 28[^9] 4. Erhaltung natürlicher Oberflächengewässer
+###### § 28[^10] 4. Erhaltung natürlicher Oberflächengewässer
 
 <sup>1</sup> Die Oberflächengewässer, deren Verlauf sowie deren Ufer müssen möglichst natürlich beibehalten werden.
 
@@ -337,7 +335,7 @@ Alle durch Massnahmen zum Schutz der Gewässer entstehenden Kosten sind in der R
 
 # VI. Verfahrensbestimmungen
 
-###### § 39[^10] 1. Allgemeines
+###### § 39[^11] 1. Allgemeines
 
 <sup>1</sup> Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
@@ -381,7 +379,7 @@ Die kantonale Gewässerschutzfachstelle kann gegen Verfügungen und Entscheide d
 
 <sup>2</sup> Aufwendungen für Massnahmen zum Schutze der Gewässer werden durch den Verursacher getragen.
 
-###### § 46[^11] 8. Ersatzvornahme
+###### § 46[^12] 8. Ersatzvornahme
 
 <sup>1</sup> Für die Kosten einer Ersatzvornahme besteht auf dem Grundstück, auf dem sie durchgeführt wird, zu Gunsten des Gemeinwesens ein gesetzliches Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch.
 
@@ -409,7 +407,9 @@ Die kantonale Gewässerschutzfachstelle kann gegen Verfügungen und Entscheide d
 
 <sup>2</sup> Die kantonale Gewässerschutzfachstelle kann im Strafverfahren Parteirechte ausüben.
 
-###### § 49 2. Übergangsbestimmungen – a) Generelles Kanalisationsprojekt (GKP)
+###### § 49 2. Übergangsbestimmungen
+
+- a) Generelles Kanalisationsprojekt (GKP)
 
 Bis zur Genehmigung des generellen Entwässerungsplanes bleiben für die Gemeinden das generelle Kanalisationsprojekt (GKP) und der kantonale Sanierungsplan, die beim Inkrafttreten dieser Verordnung gültig sind, in Rechtskraft.
 
@@ -431,9 +431,9 @@ Abwasserreglemente, die Bestimmungen dieser Verordnung, insbesondere dem Verursa
 
 ###### § 53 3. Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 1973[^12] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 1973[^13] aufgehoben.
 
-<sup>2</sup> Das Wasserrechtsgesetz[^13] wird wie folgt geändert:
+<sup>2</sup> Das Wasserrechtsgesetz[^14] wird wie folgt geändert:
 
 § 9 Abs. 3 wird aufgehoben
 
@@ -441,7 +441,9 @@ Abwasserreglemente, die Bestimmungen dieser Verordnung, insbesondere dem Verursa
 
 <sup>2</sup> Innerhalb von 20 Tagen nach der Veröffentlichung der Auflage im Amtsblatt kann wegen Verletzung öffentlicher oder privater Rechte gegen die nachgesuchte Konzession Einsprache erhoben werden.
 
-§ 43 und Überschrift 2. Erhaltung und Wiederherstellung des natürlichen Zustandes
+###### § 43 und Überschrift
+
+- 2. Erhaltung und Wiederherstellung des natürlichen Zustandes
 
 <sup>1</sup> Behörden und Amtsstellen des Kantons, der Bezirke und Gemeinden sorgen dafür, dass öffentliche und private Gewässer als Lebensräume für einheimische Tier- und Pflanzenarten sowie als Landschaftselemente erhalten und wenn möglich verbessert werden.
 
@@ -463,19 +465,20 @@ Der bisherige Absatz wird zu Absatz 2.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^14]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^15]
 
-[^1]: GS 19-580 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115h), vom 19. September 2007 (PBG, GS 21-146c) und vom 24. Oktober 2007 (VRP, GS 21-148i).
+[^1]: GS 19-580 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115h), vom 19. September 2007 (PBG, GS 21-146c), vom 24. Oktober 2007 (VRP, GS 21-148i) und vom 12. Dezember 2012 (Verordnung über den Feuerschutz, GS 23-61d).
 [^2]: SR 814.20.
 [^3]: SRSZ 100.000.
 [^4]: Abs. 2 in der Fassung vom 28. März 2007.
 [^5]: SRSZ 210.100.
 [^6]: SRSZ 400.100.
-[^7]: SRSZ 530.110.
-[^8]: SRSZ 513.111.
-[^9]: Abs. 3 in der Fassung vom 19. September 2007.
-[^10]: Abs. 1 in der Fassung vom 19. September 2007.
-[^11]: Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
-[^12]: GS 16-347.
-[^13]: SRSZ 451.100.
-[^14]: 1. Januar 2001 (Abl 2000 1900). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) in Kraft getreten.
+[^7]: Überschrift, Abs. 1, 3 in der Fassung vom 12. Dezember 2012.
+[^8]: SRSZ 530.110.
+[^9]: SRSZ 512.100.
+[^10]: Abs. 3 in der Fassung vom 19. September 2007.
+[^11]: Abs. 1 in der Fassung vom 19. September 2007.
+[^12]: Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
+[^13]: GS 16-347.
+[^14]: SRSZ 451.100.
+[^15]: 1. Januar 2001 (Abl 2000 1900). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) und vom 12. Dezember 2012 am 1. Januar 2013 (Abl 2013 813) in Kraft getreten.
