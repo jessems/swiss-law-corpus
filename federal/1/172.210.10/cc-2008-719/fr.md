@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordonnance du 29 octobre 2008 sur l'organisation de la Chancellerie fédérale (Org ChF)"
 short: "Org ChF"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20100101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de la Chancellerie fédérale
 172.210.10
 
 (Org ChF)
-du 29 octobre 2008 (Etat le 1er janvier 2010)
+du 29 octobre 2008 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 47, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -88,13 +88,9 @@ elle publie les textes juridiques et les autres documents à publier en vertu de
 la législation sur les publications officielles dans les plus brefs délais et dans
 la qualité requise;
 
-c.
-
-elle fournit les prestations de traduction, de terminologie et de coordination
-prévues par l’ordonnance du 19 juin 1995 sur la traduction au sein de
-l’administration générale de la Confédération4 et exécute les tâches qui lui
-sont déléguées par la législation sur les langues.
-
+c.4 elle fournit les prestations linguistiques et de coordination prévues par
+l’ordonnance du 14 novembre 2012 sur les services linguistiques5 et exécute
+les tâches qui lui sont déléguées par la législation sur les langues.
 Art. 2
 
 Principes d’action
@@ -135,10 +131,13 @@ tion et à celle d’autres textes importants.
 
 3
 4
+5
 
 2
 
 RS 101
+Nouvelle teneur selon l’art. 17 de l’O du 14 nov. 2012 sur les services linguistiques, en
+vigueur depuis le 1er janv. 2013 (RO 2012 6457).
 RS 172.081
 
 Organisation de la Chancellerie fédérale
@@ -269,7 +268,7 @@ données la concernant.
 Art. 6
 
 Publication de la Jurisprudence des autorités administratives de
-la Confédération et d’études, d’évaluations et de rapports externes5
+la Confédération et d’études, d’évaluations et de rapports externes6
 
 1 La Chancellerie fédérale publie, en collaboration avec les services concernés, les
 
@@ -282,8 +281,8 @@ des autorités fédérales, JAAC). Elle publie périodiquement la JAAC sous form
 des études, des évaluations et des rapports élaborés à l’extérieur de l’administration
 fédérale. La publication s’accompagne d’indications, notamment sur le donneur
 d’ouvrage, le mandataire, les coûts et le budget auquel ces derniers sont imputés.
-Elle a lieu de façon décentralisée et relève des départements et des offices. 6
-Art. 6a7
+Elle a lieu de façon décentralisée et relève des départements et des offices.7
+Art. 6a8
 
 Portail des autorités
 
@@ -293,9 +292,9 @@ communales, de même que par d’autres organisations qui accomplissent des tâc
 étatiques. La collaboration entre la Confédération et les cantons et la participation
 financière de ceux-ci sont réglées dans des conventions de droit public.
 
-5
 6
 7
+8
 
 4
 
@@ -340,7 +339,7 @@ tâches publiques dans l’intérêt du pays tout entier;
 
 b.
 
-l’établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers8 et de l’arrêté fédéral du 27 avril 19729
+l’établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers9 et de l’arrêté fédéral du 27 avril 197210
 approuvant ladite convention.
 
 Art. 9
@@ -365,8 +364,8 @@ Art. 10
 1 Le Préposé à la protection des données et à la transparence (PFPDT) est rattaché
 
 administrativement à la Chancellerie fédérale.
-8
 9
+10
 
 RS 0.172.030.4
 RO 1973 346
@@ -389,7 +388,7 @@ Art. 11
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale10 est
+L’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale11 est
 abrogée.
 Art. 12
 
@@ -402,7 +401,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
 
-10
+11
 
 6
 
@@ -415,47 +414,15 @@ Annexe
 (art. 12)
 
 Modification du droit en vigueur
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
+…12
 
-1. Ordonnance du 17 novembre 2004 sur les publications officielles11
-Art. 16a
-…
-Art. 29, al. 3
-…
-
-2. Ordonnance du 10 septembre 1969 sur les frais et
-indemnités en procédure administrative12
-Art. 18
-…
-
-3. Ordonnance du 19 juin 1995 sur la traduction
-au sein de l’administration générale de la Confédération13
-Titre précédant l’art. 12a
-…
-Art. 12a
-…
-Titre précédant l’art. 13
-…
-
-11
 12
-13
 
-RS 170.512.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 172.041.0. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 172.081. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Les mod. peuvent être consultées au RO 2008 5153.
 
 7
 
 172.210.10
-Art. 13, titre
-Abrogé
-Titre précédant l’art. 14
-…
-Titre précédant l’art. 16
-…
 
 8
 
