@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordonnance 2 du 11 août 1999 sur l'asile relative au financement (Ordonnance 2 sur l'asile, OA 2)"
 short: "OA 2"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au financement
 142.312
 
 (Ordonnance 2 sur l’asile, OA 2)
-du 11 août 1999 (Etat le 1er janvier 2012)
+du 11 août 1999 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (LAsi)
@@ -97,7 +97,7 @@ Bureau de coordination
 1 Les cantons désignent un bureau de coordination pour assurer la liaison avec la
 
 Confédération.
-2 ...7
+2 …7
 
 Art. 58
 
@@ -1291,7 +1291,6 @@ O 2 sur l’asile
 Chapitre 2
 
 Frais administratifs42
-
 (art. 91, al. 2bis, LAsi)
 
 Art. 3143
@@ -1340,7 +1339,6 @@ des salaires (gain nominal des employés sur la base de 1939 = 100 en %). Le rem
 Chapitre 3
 
 Financement des logements collectifs
-
 (art. 90)
 
 Section 1
@@ -1588,7 +1586,6 @@ O 2 sur l’asile
 Section 2
 
 Préparation des décisions par les cantons50
-
 (art. 31 et 91, al. 6 LAsi)
 
 Art. 46
@@ -1696,14 +1693,13 @@ frais prévus.
 Section 3
 
 Collaboration internationale52
-
 (art. 91, al. 7 LAsi)
 
 Art. 51
 
 Subventions fédérales
 
-1 ...53
+1 …53
 2 L’ODM peut verser des subventions pour:
 
 52
@@ -1747,7 +1743,6 @@ veille à une gestion professionnelle du projet.
 Chapitre 5
 
 Frais d’entrée et de départ
-
 (art. 92 LAsi)
 
 Section 1
@@ -1910,20 +1905,20 @@ b.
 300 francs par jour et par accompagnant pour l’accompagnement de l’aéroport au pays d’origine, de provenance ou dans un Etat tiers, à titre de contribution aux frais de repas, de logement et autres dépenses; les salaires du personnel d’accompagnement et les éventuels émoluments ou indemnités ne
 sont pas remboursés.
 
-3 Lorsqu’un accompagnement médical requis par le canton chargé d’exécuter le
+3 …61
+4 Lorsque le lieu de destination se trouve dans le canton de séjour de l’étranger, le
 
-renvoi ou l’expulsion est approuvé par l’ODM, celui-ci accorde un forfait global
-maximum de 1200 francs par jour et par accompagnant à titre d’indemnisation, si
-l’accompagnant est autorisé à pratiquer la profession médicale en Suisse (ou dans un
-Etat voisin). L’ODM accorde au maximum 800 francs par jour et par accompagnant
+forfait d’accompagnement au sens des al. 1 et 2, let. a est réduit à 50 francs.
 
 59
 60
+61
 
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 933).
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 933).
+Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 6951).
 
 27
 
@@ -1931,11 +1926,6 @@ Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1
 
 Droit de cité. Etablissement. Séjour
 
-à titre d’indemnisation, si l’accompagnant est titulaire du diplôme d’ambulancier
-professionnel IAS délivré par la Croix-Rouge Suisse (CRS).61
-4 Lorsque le lieu de destination se trouve dans le canton de séjour de l’étranger, le
-
-forfait d’accompagnement au sens des al. 1 et 2, let. a est réduit à 50 francs.
 5 Si un canton veut faire accompagner une autre catégorie de personnes que celles
 
 mentionnées à l’al. 1, let. b, et sollicite à cet effet un forfait d’accompagnement, il
@@ -1966,14 +1956,6 @@ Frais remboursables
 
 1 La Confédération prend à sa charge:
 
-61
-62
-63
-64
-65
-
-28
-
 a.
 
 le trajet par la voie la plus économique et la plus rationnelle entre le domicile
@@ -1981,10 +1963,7 @@ de l’intéressé en Suisse et un aéroport international de son Etat d’origi
 de provenance, ou un port international ou une gare principale de son Etat
 d’origine ou de provenance;
 
-b.
-
-...65
-
+b.65 …
 c.
 
 l’expédition des bagages, pour autant qu’aucune aide au retour n’ait été octroyée, jusqu’à concurrence de 200 francs par adulte et de 50 francs par enfant, mais au maximum de 500 francs par famille;
@@ -1995,37 +1974,42 @@ un forfait de 300 francs pour chaque nuitée nécessaire dans le centre
 d’hébergement de la prison d’un aéroport; ce montant comprend les frais de
 détention, conformément à l’art. 15, al. 1, OERE66;
 
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
+e.67 …
+2 L’ODM ne prend pas à sa charge, en règle générale, les frais de transfert dans le
+
+pays de destination.
+
+62
+63
+64
+65
+66
+67
+
+28
+
 Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 933).
 RS 142.281
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 933).
 Abrogée par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
+RS 142.281
+Abrogée par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 6951).
 
 142.312
 
 O 2 sur l’asile
 
-e.
-
-l’intervention des autorités aéroportuaires cantonales par un forfait de
-250 francs par personne lorsqu’une escorte policière jusqu’à l’aéroport se
-révèle nécessaire.
-
-2 L’ODM ne prend pas à sa charge, en règle générale, les frais de transfert dans le
-
-pays de destination.
 3 Si une personne contrainte au départ ne se présente pas à la date prévue, l’ODM
 
 facture les frais d’annulation du vol au canton, lorsque celui-ci aurait pu éviter
 l’annulation.
-4 ...67
+4 …68
 5 L’ODM règle les modalités de commande des billets de voyage et du choix de
 
 l’itinéraire.
-Art. 59a68
+Art. 59a69
 
 Indemnités de voyage
 
@@ -2042,7 +2026,7 @@ notamment des motifs spécifiques à leur pays ou des impératifs de santé.
 3 Les montants forfaitaires mentionnés aux al. 1 et 2 sont directement versés par
 
 l’ODM aux personnes concernées.
-Art. 59b69
+Art. 59b70
 
 Transports intercantonaux de détenus
 
@@ -2053,35 +2037,14 @@ transports intercantonaux de détenus.
 
 subvention de la Confédération est indépendante du nombre de personnes
 transportées sur mandat de la Confédération et s’élève à un tiers du total des coûts
-du système de transport. L’ODM verse la subvention annuelle à la CCDJP.70
+du système de transport. L’ODM verse la subvention annuelle à la CCDJP.71
 
 3 S’agissant du transport intercantonal de personnes qui peuvent être déplacées au
 moyen des transports de détenus intercantonaux conformément aux normes des
 sociétés d’exploitation, mais qui sont malgré tout escortées par la police, l’ODM ne
 verse pas de forfait d’accompagnement au titre de l’art. 58, al. 2, let. a.
 
-66
-67
-68
-69
-70
-
-RS 142.281
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
-Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2011
-(RO 2011 6087).
-
-29
-
-142.312
-
-Droit de cité. Etablissement. Séjour
-
-Art. 6071
+Art. 6072
 Art. 61
 
 Contrôle
@@ -2089,6 +2052,27 @@ Contrôle
 1 L’ODM examine les demandes de remboursement. A cet effet, il peut exiger, si
 
 nécessaire, des indications ou des justificatifs supplémentaires.
+68
+69
+70
+71
+72
+
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
+Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2011
+(RO 2011 6087).
+Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 933).
+
+29
+
+142.312
+
+Droit de cité. Etablissement. Séjour
+
 2 En cas d’organisation insuffisante du départ ou de non-respect des présentes pres-
 
 criptions, l’ODM refuse tout remboursement partiel ou intégral.
@@ -2096,7 +2080,6 @@ criptions, l’ODM refuse tout remboursement partiel ou intégral.
 Chapitre 6
 
 Aide au retour et réintégration
-
 (art. 93 LAsi)
 
 Section 1
@@ -2113,32 +2096,42 @@ l’art. 63 à retourner de leur gré, dans les délais impartis, dans leur Etat
 de provenance ou à se rendre dans un Etat tiers.
 2 Par retour autonome, on entend tout départ de Suisse effectué par une personne de
 
-son propre chef ou suite à une décision de renvoi prononcée à son égard.72
+son propre chef ou suite à une décision de renvoi prononcée à son égard.73
 3 Les mesures d’aide au retour peuvent également comprendre des prestations four-
 
-nies dans le but de soutenir le processus de réintégration du rapatrié.73
+nies dans le but de soutenir le processus de réintégration du rapatrié.74
 4 L’aide au retour n’est accordée qu’une seule fois. Les bénéficiaires qui ne quittent
 
 finalement pas la Suisse ou qui y reviennent doivent rembourser les montants qui
-leur ont été versés à ce titre.74
-Art. 6375
+leur ont été versés à ce titre.75
+Art. 6376
 
 Bénéficiaires
 
 Les bénéficiaires des prestations fournies à titre d’aide au retour sont des personnes
 dont les conditions de séjour sont réglementées par la LAsi ou par les dispositions de
-la LEtr76 relatives à l’admission provisoire.
+la LEtr77 relatives à l’admission provisoire.
 
-71
-72
+Art. 64
+
+Limitations
+
+1 Sont exclues de l’aide au retour financière les personnes:78
+
+a.79 …
+b.
 73
 74
 75
 76
+77
+78
+79
 
 30
 
-Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 933).
+qui ont commis un crime ou qui ont commis des délits à plusieurs reprises;
+
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5585).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
@@ -2148,24 +2141,13 @@ Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5585).
 RS 142.20
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 933).
+Abrogée par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
 
 142.312
 
 O 2 sur l’asile
-
-Art. 64
-
-Limitations
-
-1 Sont exclues de l’aide au retour financière les personnes:77
-
-a.
-
-...78
-
-b.
-
-qui ont commis un crime ou qui ont commis des délits à plusieurs reprises;
 
 c.
 
@@ -2176,15 +2158,14 @@ de la loi;
 3. refusent un travail acceptable;
 4. font un usage abusif des prestations d’assistance;
 
-d.79 qui disposent manifestement de moyens financiers suffisants ou d’importantes valeurs patrimoniales.
-2 ...80
+d.80 qui disposent manifestement de moyens financiers suffisants ou d’importantes valeurs patrimoniales.
+2 …81
 3 L’obtention de prestations d’aide au retour ne doit pas retarder le départ.
-4 ...81
+4 …82
 
 Section 2
 
-Conseil en vue du retour82
-
+Conseil en vue du retour83
 (art. 93, al. 1, let. a, LAsi)
 
 Art. 65
@@ -2197,19 +2178,25 @@ Les services-conseils en vue du retour situés dans les cantons, dans les centre
 d’enregistrement et dans les aéroports de Zurich-Kloten et de Genève-Cointrin
 veillent à diffuser des informations portant sur le retour et l’aide au retour à
 l’intention des autorités cantonales, des institutions privées intéressées et des personnes relevant du domaine de l’asile, ainsi que de celles sous le coup de l’art. 60
-LEtr83. Ils fournissent également aux intéressés des conseils en vue de leur retour.
+LEtr84. Ils fournissent également aux intéressés des conseils en vue de leur retour.
+Art. 67
 
-77
-78
-79
+Compétences
+
+1 Les bureaux chargés du conseil en vue du retour sont désignés par les cantons et
+
+sont les interlocuteurs exclusifs de l’ODM.
+2 Les cantons peuvent se regrouper dans le but de créer et d’entretenir les structures
+
+nécessaires pour dispenser les conseils en vue du retour ou confier cette mission à
+des tiers. Ils s’assurent que les services-conseils en vue du retour ont accès aux
+
 80
 81
 82
 83
+84
 
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 933).
-Abrogée par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
 Introduite par le ch. I de l’O du 1er mars 2006, avec effet au 1er avril 2006
 (RO 2006 933).
 Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 933).
@@ -2221,19 +2208,9 @@ RS 142.20
 31
 
 142.312
-Art. 67
 
 Droit de cité. Etablissement. Séjour
 
-Compétences
-
-1 Les bureaux chargés du conseil en vue du retour sont désignés par les cantons et
-
-sont les interlocuteurs exclusifs de l’ODM.
-2 Les cantons peuvent se regrouper dans le but de créer et d’entretenir les structures
-
-nécessaires pour dispenser les conseils en vue du retour ou confier cette mission à
-des tiers. Ils s’assurent que les services-conseils en vue du retour ont accès aux
 données dont ils ont besoin pour exécuter leur travail, notamment les données personnelles et les stades de la procédure.
 3 Les
 
@@ -2320,20 +2297,24 @@ francs
 4 Le forfait lié aux prestations fournies s’élève à 600 francs par personne ayant quitté
 
 la Suisse l’année précédente.
-
-32
-
-142.312
-
-O 2 sur l’asile
-
 5 80 % du montant des forfaits mentionnés aux al. 3 et 4 sont versés au cours du
 
 premier trimestre de l’année civile en cours sur les comptes de compensation des
 cantons auprès des Services fédéraux de caisse et comptabilité. Le solde est réglé à
 la fin de l’année civile, pour autant que la subvention n’ait pas été réduite ou qu’elle
 ne doive pas être restituée en vertu de la loi fédérale du 5 octobre 1990 sur les aides
-financières et les indemnités84.
+financières et les indemnités85.
+
+85
+
+32
+
+RS 616.1
+
+142.312
+
+O 2 sur l’asile
+
 6 Les subventions fédérales aux termes de l’al. 5 sont allouées aux cantons à condition qu’ils remettent un rapport d’activité portant sur l’année civile précédente.
 7 Le DFJP peut adapter les forfaits mentionnés aux al. 3 et 4 en cas de hausse ou de
 
@@ -2357,10 +2338,9 @@ s’exprime sur le bien-fondé desdits projets et décide de leur financement.
 Art. 69 et 70
 Abrogés
 
-Section 385
+Section 386
 
 Programmes à l’étranger
-
 (art. 93, al. 1, let. c, LAsi)
 
 Art. 71
@@ -2375,20 +2355,6 @@ programmes peuvent se dérouler avant le départ de Suisse des intéressés.
 2 Les programmes à l’étranger peuvent notamment comprendre une ou plusieurs des
 
 mesures prises en faveur des rapatriés et décrites ci-après:
-
-84
-85
-
-RS 616.1
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-
-33
-
-142.312
-
-Droit de cité. Etablissement. Séjour
-
 a.
 
 la préparation et l’organisation du voyage de retour et l’accompagnement
@@ -2404,6 +2370,17 @@ le soutien à la réintégration scolaire, professionnelle et sociale.
 
 autorités ou de la population de l’Etat d’origine sous forme d’aides destinées à
 l’amélioration des infrastructures.
+86
+
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+
+33
+
+142.312
+
+Droit de cité. Etablissement. Séjour
+
 4 Font également partie des programmes à l’étranger les mesures prises dans les pays
 
 de provenance ou de transit en vue de contribuer à la prévention de la migration
@@ -2422,10 +2399,9 @@ vront atteindre les programmes au sens de l’art. 71.
 affaires étrangères planifie les programmes à l’étranger et les met en oeuvre,
 d’entente avec l’ODM.
 
-Section 486
+Section 487
 
 Aide au retour individuelle
-
 (art. 93, al. 1, let. d, LAsi)
 
 Art. 73
@@ -2449,8 +2425,17 @@ maximum à 1000 francs par personne. Il peut varier en fonction de l’individu,
 peut être complété par une aide complémentaire matérielle. Cette dernière consiste
 en des mesures individuelles prises notamment dans les domaines du travail, de la
 formation et du logement.
+4 L’aide complémentaire matérielle s’élève à 3000 francs au maximum par personne
 
-86
+ou famille. Dans des cas particuliers, notamment dans le cas des personnes dites
+vulnérables en raison de leur situation familiale, de leur âge ou de leur état de santé,
+l’ODM peut augmenter cette aide dans les limites du crédit accordé.
+5 En présence de cas de rigueur, notamment dans le cas des personnes vulnérables au
+
+sens de l’al. 4, l’aide complémentaire matérielle peut être accordée à des personnes
+qui séjournent en Suisse depuis moins de trois mois.
+
+87
 
 34
 
@@ -2461,15 +2446,6 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 
 O 2 sur l’asile
 
-4 L’aide complémentaire matérielle s’élève à 3000 francs au maximum par personne
-
-ou famille. Dans des cas particuliers, notamment dans le cas des personnes dites
-vulnérables en raison de leur situation familiale, de leur âge ou de leur état de santé,
-l’ODM peut augmenter cette aide dans les limites du crédit accordé.
-5 En présence de cas de rigueur, notamment dans le cas des personnes vulnérables au
-
-sens de l’al. 4, l’aide complémentaire matérielle peut être accordée à des personnes
-qui séjournent en Suisse depuis moins de trois mois.
 Art. 74a
 
 Frais de départ
@@ -2519,19 +2495,19 @@ d’exclusion et décident de l’octroi du forfait aux termes de l’art. 74.
 2 L’ODM décide, à la demande des services cantonaux compétents, de l’octroi d’une
 
 aide complémentaire matérielle selon l’art. 74.
-
-35
-
-142.312
 Art. 78
-
-Droit de cité. Etablissement. Séjour
 
 Versement
 
 L’ODM peut verser des montants relatifs aux aides au retour individuelles dans les
 aéroports internationaux de Zurich-Kloten et de Genève-Cointrin ou dans le pays de
 destination et confier cette mission à des tiers.
+
+35
+
+142.312
+
+Droit de cité. Etablissement. Séjour
 
 Chapitre 7
 Subventions versées aux œuvres d’entraide pour leur participation
@@ -2545,7 +2521,7 @@ Missions des œuvres d’entraide
 1 L’Organisation suisse d’aide aux réfugiés (OSAR) coordonne et veille à assurer
 
 l’exécution des missions qui ont été déléguées aux organisations d’aide aux réfugiés
-autorisées (œuvres d’entraide) en vertu de l’art. 24 OA 187.
+autorisées (œuvres d’entraide) en vertu de l’art. 24 OA 188.
 2 Les œuvres d’entraide sont responsables du recrutement, de la formation et du
 
 suivi de leurs représentants.
@@ -2559,8 +2535,8 @@ de personnel occasionnés par les missions définies à l’art. 79, al. 1. L’
 montant du forfait.
 2 Les œuvres d’entraide reçoivent une indemnité forfaitaire de 350 francs par audi-
 
-tion.88 Ce forfait est adapté au renchérissement du coût de la vie au même taux que
-celui accordé au personnel de la Confédération.89
+tion.89 Ce forfait est adapté au renchérissement du coût de la vie au même taux que
+celui accordé au personnel de la Confédération.90
 3 L’OSAR facture tous les trimestres à l’ODM les indemnités forfaitaires visées à
 
 l’al. 2. L’ODM vérifie le décompte et ordonne le versement du forfait.
@@ -2574,26 +2550,7 @@ Art. 81
 
 Abrogation du droit actuel
 
-L’ordonnance 2 du 22 mai 1991 sur l’asile90 est abrogée.
-
-87
-88
-89
-90
-
-36
-
-RS 142.311
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6087).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009
-(RO 2009 1563).
-[RO 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
-
-142.312
-
-O 2 sur l’asile
-
+L’ordonnance 2 du 22 mai 1991 sur l’asile91 est abrogée.
 Art. 82
 
 Dispositions transitoires
@@ -2608,6 +2565,24 @@ art. 16, al. 1, et 17, al. 2, est tenu d’établir le décompte final ou interm
 
 visoire ou les personnes à protéger ont déjà remboursés comme prévu à l’art. 11,
 al. 1, au moment de l’attribution ou de la prorogation d’une autorisation provisoire
+88
+89
+90
+91
+
+36
+
+RS 142.311
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6087).
+Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009
+(RO 2009 1563).
+[RO 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
+
+O 2 sur l’asile
+
+142.312
+
 d’exercer une activité lucrative sont déduits du montant visé à l’art. 9, al. 2 et 3. Si la
 somme remboursée est supérieure à ce montant, la différence n’est pas restituée.
 3 L’ancien droit s’applique jusqu’à l’entrée en vigueur des art. 41 à 43. Conformé-
@@ -2647,13 +2622,6 @@ assume les frais d’encadrement et d’assistance malgré l’octroi de l’aut
 d’établissement.
 10 Avant l’entrée en vigueur de la présente ordonnance, la Confédération rembourse
 aux cantons les bourses accordées et celles à verser au prorata.
-
-37
-
-142.312
-
-Droit de cité. Etablissement. Séjour
-
 11 Avant l’entrée en vigueur de la présente ordonnance, les subventions versées aux
 cantons, en vue du financement des logements doivent être remboursées, à l’exception des intérêts, en vertu de l’art. 40, dans la mesure où elles ne sont pas encore
 amorties aux termes de la législation actuelle. L’ODM détermine, pour chaque
@@ -2661,6 +2629,13 @@ subvention, le montant à rembourser ainsi que, pour chaque canton, le montant t
 et les acomptes dus chaque trimestre.
 12 Pour déterminer le montant à rembourser en vertu de l’al. 11, dans le cas de
 l’acquisition de terrain à bâtir, les frais d’acquisition et les charges accessoires fixés
+
+37
+
+142.312
+
+Droit de cité. Etablissement. Séjour
+
 dans la décision de garantie font l’objet d’une majoration égale à la différence existant entre le niveau de l’indice national des prix à la consommation au moment où
 ladite décision a été prise et celui du même indice au moment de l’entrée en vigueur
 de la présente ordonnance.
@@ -2678,13 +2653,7 @@ Entrée en vigueur
 art. 41 à 43.
 2 Les art. 41 à 43 entrent en vigueur le 1er janvier 2001
 
-38
-
-O 2 sur l’asile
-
-142.312
-
-Dispositions finales de la modification du 24 mars 200491
+Dispositions finales de la modification du 24 mars 200492
 Pour les personnes frappées d’une décision de non-entrée en matière en application
 des art. 32 à 34 de la loi et dont la décision de renvoi, prise en vertu de l’art. 44 de la
 loi, est passée en force avant l’entrée en vigueur de la présente modification, la
@@ -2692,19 +2661,39 @@ Confédération verse aux cantons un forfait pour les frais d’assistance confo
 à l’art. 88, al. 1, let. a, de la loi au plus tard jusqu’à l’échéance du délai de départ. Si
 elle s’est engagée à continuer à rembourser les frais d’assistance dans le cadre du
 soutien à l’exécution du renvoi au sens de l’art. 22a de la loi fédérale du 26 mars
-1931 sur le séjour et l'établissement des étrangers (LSEE)92, la Confédération verse
+1931 sur le séjour et l'établissement des étrangers (LSEE)93, la Confédération verse
 aux cantons les forfaits définis à l’art. 88, al. 1, let. a, de la loi, à condition que les
 cantons aient présenté leur demande de soutien à l’exécution du renvoi et de prise en
 charge des frais avant la fin du mois au cours duquel la présente ordonnance est
 entrée en vigueur; le versement a lieu pendant neuf mois au maximum à compter de
 l’entrée en vigueur de la présente modification.
 
-Dispositions finales de la modification du 3 décembre 200493
+Dispositions finales de la modification du 3 décembre 200494
 Le forfait selon l’art. 30, al. 3, est adapté pour l’année 2005 au renchérissement du
 coût de la vie en fonction de l’état de l’indice suisse des prix à la consommation du
 31 octobre 2004.
 
-Disposition transitoire de la modification du 24 octobre 200794
+92
+93
+
+94
+
+38
+
+RO 2004 1657
+[RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
+1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
+ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
+ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3
+3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch.
+I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
+RO 2004 5007
+
+O 2 sur l’asile
+
+142.312
+
+Disposition transitoire de la modification du 24 octobre 200795
 1 La Confédération verse aux cantons une contribution unique de 15 000 francs pour
 
 chaque personne dont la décision d’asile ou de renvoi est entrée en force avant le
@@ -2719,29 +2708,6 @@ cette contribution est effectué au 1er trimestre 2008.
 3 Les forfaits des art. 22 et 26 sont adaptés pour l’année 2008 au renchérissement du
 
 coût de la vie.
-
-91
-92
-
-93
-94
-
-RO 2004 1657
-[RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
-1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
-ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
-ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3
-3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch.
-I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
-RO 2004 5007
-RO 2007 5585
-
-39
-
-142.312
-
-Droit de cité. Etablissement. Séjour
-
 4 Le facteur relatif à la structure familiale par canton au sens des art. 23 et 27 et la
 
 part de la prime d’assurance-maladie, de la franchise minimale et des participations
@@ -2760,29 +2726,39 @@ depuis la première activité lucrative sujette au prélèvement de sûretés ou
 en compte dans la durée de l’obligation de s’acquitter de la taxe spéciale.
 7 Les remboursements effectués sur la base d’un décompte intermédiaire conformé-
 
-ment à l’art. 16 OA 2, dans sa version du 11 août 199995, sont intégralement pris en
+ment à l’art. 16 OA 2, dans sa version du 11 août 199996, sont intégralement pris en
 compte dans l’obligation de s’acquitter de la taxe spéciale incombant aux personnes
 concernées par ce décompte.
-8 Les sûretés aux termes des art. 86 LAsi, dans sa version du 26 juin 199896, et 14c,
+8 Les sûretés aux termes des art. 86 LAsi, dans sa version du 26 juin 199897, et 14c,
 
-al. 6, LSEE97 sont saisies par la Confédération à hauteur du montant maximum de la
+al. 6, LSEE98 sont saisies par la Confédération à hauteur du montant maximum de la
 taxe spéciale, à savoir 15 000 francs, et intégralement prises en compte dans
 l’obligation de s’acquitter de ladite taxe, les éventuels remboursements conformément à l’al. 6 étant pris en considération. Les sûretés dépassant le montant de 15 000
 francs sont versées au détenteur du compte ou prises en compte dans l’obligation de
 s’acquitter de la taxe spéciale incombant au conjoint.
-
-Disposition transitoire de la modification du 12 décembre 200898
-Les forfaits prévus aux art. 22 et 23a sont adaptés rétroactivement dès le 1er juillet
-2008 au renchérissement du coût de la vie (indice au 31 oct. 2007).
 
 95
 96
 97
 98
 
-40
-
+RO 2007 5585
 RO 1999 2318
 RO 1999 2262
 RO 1999 2262
+
+39
+
+142.312
+
+Droit de cité. Etablissement. Séjour
+
+Disposition transitoire de la modification du 12 décembre 200899
+Les forfaits prévus aux art. 22 et 23a sont adaptés rétroactivement dès le 1er juillet
+2008 au renchérissement du coût de la vie (indice au 31 oct. 2007).
+
+99
+
+40
+
 RO 2009 235
