@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.31"
 title: "Justizgesetz"
 lang: "de"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/9506/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/9507/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2654"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 145.31
 
 Justizgesetz
-vom 13. September 2010 (Stand 1. Juni 2011)
+vom 13. September 2010 (Stand 1. Januar 2013)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf die Schweizerische Zivilprozessordnung vom 19. Dezember
@@ -52,7 +52,7 @@ VRPG (bGS 143.1)
 6)
 ATSG (SR 830.1)
 * vgl. Änderungstabelle am Schluss des Erlasses
-1173
+Lf. Nr. / Abl. 1173
 2)
 
 1
@@ -641,17 +641,14 @@ Der Einzelrichter oder die Einzelrichterin des Obergerichtes entscheidet:
 
 a)
 
-b)
-c)
-d)
-
 über Beschwerden und Klagen in vermögensrechtlichen Streitigkeiten
 bis zu einem Streitwert von Fr. 15 000.--, ausgenommen in Steuersachen;
-über Beschwerden gegen die vorsorgliche Einweisung im Bereiche der
-fürsorgerischen Freiheitsentziehung;1)
-über Zwangsmassnahmen im Ausländerrecht;2)
+b) * über Beschwerden gegen die Anordnung einer fürsorgerischen Unterbringung, gegen die Zurückbehaltung in einer Einrichtung und die Abweisung von Entlassungsgesuchen, gegen die Behandlung einer psychischen Störung ohne Zustimmung sowie gegen Massnahmen zur
+Einschränkung der Bewegungsfreiheit (Art. 439 ZGB);
+c)
+über Zwangsmassnahmen im Ausländerrecht;1)
+d)
 über Beschwerden im öffentlichen Beschaffungswesen.
-
 III. Gemeinsame Bestimmungen
 Art. 30
 
@@ -679,9 +676,7 @@ Dritte in einem Verfahren gesetzliche Vorschriften, Anordnungen des Gerichtes od
 Geschäftsgang stört, kann vom Gericht mit Verweis oder mit Ordnungsbusse bis zu Fr. 2 000.-- und bei Wiederholung bis zu Fr. 5 000.-- bestraft werden.
 
 1)
-2)
 
-vgl. Art. 17 V über die fürsorgerische Freiheitsentziehung (bGS 212.42)
 vgl. Art. 3 V zur Bundesgesetzgebung über Ausländerinnen und Ausländer (bGS
 122.21)
 
@@ -796,7 +791,8 @@ Anstellung, Kündigung, fachliche Voraussetzungen
 
 1
 
-Der Regierungsrat ist zuständig für die Anstellung und Kündigung des leitenden Staatsanwaltes oder der leitenden Staatsanwältin.
+Der Regierungsrat ist zuständig für die Anstellung und Kündigung des
+leitenden Staatsanwaltes oder der leitenden Staatsanwältin.
 2
 
 Angestellt werden kann, wer über eine abgeschlossene juristische Ausbildung an einer schweizerischen Universität (Lizentiat, Master) oder über eine
@@ -1963,7 +1959,8 @@ Baugesetz (bGS 721.1)
 
 Ausserrhodische Gesetzessammlung
 
-Gesetz vom 25. September 2006 über den Wasserbau und die Gewässernutzung15);
+Gesetz vom 25. September 2006 über den Wasserbau und die
+Gewässernutzung15);
 Energiegesetz vom 24. September 20012);
 Gesundheitsgesetz vom 25. November 20073);
 Gesetz vom 14. September 2009 über die Einführung des Bundesgesetzes über die Krankenversicherung4);
@@ -2029,13 +2026,20 @@ Art. 23
 
 eingefügt
 
+20.02.2012
+
+01.01.2013
+
+Art. 29 Abs. 1, b)
+
+geändert
+
 Lf. Nr. / Abl.
-1173 / Abl.
-2010, S. 1124,
+1173 / 2010, S. 1124,
 1419
-1173 / Abl.
-2010, S. 1124,
+1173 / 2010, S. 1124,
 1419
+1206 / 2012, S. 246
 
 33
 
@@ -2056,20 +2060,23 @@ Inkrafttreten
 Änderung
 eingefügt
 
+Art. 29 Abs. 1, b)
 Art. 45 Abs. 3
 
+20.02.2012
 13.09.2010
 
+01.01.2013
 01.06.2011
 
+geändert
 eingefügt
 
 34
 
 Lf. Nr. / Abl.
-1173 / Abl.
-2010, S. 1124,
+1173 / 2010, S. 1124,
 1419
-1173 / Abl.
-2010, S. 1124,
+1206 / 2012, S. 246
+1173 / 2010, S. 1124,
 1419
