@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/30037/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/30041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 27 mars 2007
 
 sur l’agriculture (RAgri)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 29 avril 1998 sur l’agriculture et ses ordonnances
 d’exécution ;
@@ -26,14 +25,12 @@ Arrête :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
-
 Objet
-
 1 Le présent règlement a pour objet l’exécution des dispositions de la loi
-
 fédérale sur l’agriculture et des ordonnances qui en découlent ainsi que de
 la loi sur l’agriculture.
 2 Dans ce cadre, il détermine en particulier :
+
 a) l’organisation et les compétences des organes chargés de mettre en
 œuvre la politique agricole fédérale et cantonale ;
 b) la procédure d’évaluation des projets pour lesquels l’aide du Fonds
@@ -49,11 +46,11 @@ agricole, les méthodes et techniques culturales et l’aide aux
 exploitations paysannes en difficulté.
 1
 
+910.11
+
 Agriculture – R
 
 Art. 2
-
-910.11
 
 Dénominations
 
@@ -64,46 +61,59 @@ protection des appellations d’origine et des indications
 géographiques des produits agricoles et des produits
 agricoles transformés (ordonnance sur les AOP et les IGP)
 LAgr
+
 la loi fédérale du 29 avril 1998 sur l’agriculture
+
 LAgri
-la loi du 3 octobre 2006 sur l’agriculture
 LIAG
+
+la loi du 3 octobre 2006 sur l’agriculture
 la loi du 23 juin 2006 sur l’Institut agricole de l’Etat de
 Fribourg
-OAS
 l’ordonnance fédérale du 7 décembre 1998 sur les
 améliorations structurelles dans l’agriculture (ordonnance
 sur les améliorations structurelles)
-OBB
 l’ordonnance fédérale du 26 novembre 2003 sur les marchés
 du bétail de boucherie et de la viande (ordonnance sur le
 bétail de boucherie)
-OMAS
 l’ordonnance fédérale du 26 novembre 2003 sur les mesures
 d’accompagnement social dans l’agriculture
-OPPr
 l’ordonnance fédérale du 23 novembre 2005 sur la
 production primaire
-OQE
 l’ordonnance fédérale du 4 avril 2001 sur la promotion
 régionale de la qualité et de la mise en réseau des surfaces
 de compensation écologique dans l’agriculture (ordonnance
 sur la qualité écologique)
-OQL
 l’ordonnance fédérale du 23 novembre 2005 sur la qualité
 du lait
-OTerm
 l’ordonnance fédérale du 7 décembre 1998 sur la
 terminologie agricole et la reconnaissance des formes
 d’exploitation (ordonnance sur la terminologie agricole)
+
+OAS
+OBB
+OMAS
+OPPr
+OQE
+
+OQL
+OTerm
 Direction
+
 la Direction des institutions, de l’agriculture et des forêts
+
 Service
+
 le Service de l’agriculture
+
 IAG
+
 l’Institut agricole de l’Etat de Fribourg, à Grangeneuve
+
 OFAG
+
 l’Office fédéral de l’agriculture.
+
 Art. 3
 
 Compétences financières
@@ -132,16 +142,16 @@ Art. 4
 
 Assurance de la qualité (art. 11 LAgr et 12 OQL)
 
-1 Les tâches en relation avec l’assurance de la qualité sont en principe
-
+Les tâches en relation avec l’assurance de la qualité sont en principe
 exécutées par l’IAG.
 2 Les contrôles du respect des règles d’hygiène dans les unités d’élevage et
-
 des exigences en matière de protection des animaux doivent être
 coordonnés avec les autres contrôles sur l’exploitation, conformément aux
 principes fixés à l’article 42.
 3 La législation cantonale sur le contrôle de l’hygiène des denrées
 alimentaires est réservée.
+1
+
 Art. 5
 
 Participation cantonale aux mesures d’allégement du marché
@@ -181,10 +191,13 @@ Art. 8
 
 b) Contributions fédérales pour les marchés publics situés dans
 la région de montagne (art. 50 al. 2 LAgr et OBB)
+
 1 La Direction examine les demandes de contributions à l’infrastructure.
 2 Elle transmet les demandes de contributions à l’OFAG pour décision,
+
 accompagnées de sa proposition et d’un exposé des éventuelles conditions
 et charges cantonales.
+
 C. Production végétale (art. 54ss LAgr)
 Art. 9
 
@@ -199,6 +212,7 @@ Art. 10
 
 Autorités et compétences
 a) Direction
+
 La Direction est chargée en particulier :
 a) de définir et de reconnaître les désignations des vins ;
 b) d'arrêter les conditions générales de reconnaissance et d'utilisation des
@@ -207,7 +221,6 @@ c) de fixer par cépage, chaque année, au plus tard à la fin du mois de
 juillet, les teneurs minimales en sucre des lots de vendanges et les
 rendements maximaux par unité de surface pour les vins d'appellation
 d'origine ;
-
 4
 
 Agriculture – R
@@ -224,22 +237,19 @@ Art. 11
 
 b) Unité administrative
 
-1 Le Service exerce toutes les activités de nature administrative liées à
-
+Le Service exerce toutes les activités de nature administrative liées à
 l'exécution des tâches et des compétences attribuées à la Direction.
 2 Il est responsable, en particulier, de la tenue et de la mise à jour des divers
-
 registres, notamment du cadastre viticole, de l'application des mesures
 fédérales d'aide en faveur de la viticulture ainsi que de l'organisation et de
 la surveillance des contrôles de la vendange.
 3 Il décide du déclassement des apports de vendange, conformément à
 l'article 27 de l'ordonnance fédérale du 14 novembre 2007 sur le vin.
+1
+
 Art. 12
-
 c) Commission de viticulture
-
 1 Il est institué une Commission de viticulture composée de sept membres,
-
 nommés par le Conseil d’Etat, dont deux représentent les associations
 professionnelles des vignerons et encaveurs pour chacun des vignobles du
 Vully et de Cheyres/Font.
@@ -264,8 +274,11 @@ Agriculture – R
 SECTION 2
 Paiements directs et contributions (art. 56ss et 70ss LAgr et 7 LAgri)
 Art. 13
+
 Inscriptions et conditions
+
 1 Pour bénéficier des paiements directs et des contributions prévus par le
+
 droit fédéral, l’exploitant ou l’exploitante doit en faire la demande au
 Service au moyen des formules ad hoc, dûment remplies et signées.
 2 Le Service fixe les délais et modalités d’inscription pour les demandes de
@@ -290,6 +303,7 @@ Art. 16
 
 Contrôles
 a) Compétences
+
 1 Le Service est responsable de l’exécution des contrôles.
 2 Il dispose des préposés locaux à l’agriculture et peut requérir l’appui des
 autres unités administratives de l’Etat pour assurer l’exécution de certains
@@ -298,6 +312,7 @@ contrôles spécialisés.
 ou des organismes accrédités conformément aux exigences fédérales ou
 présentant toutes les garanties de compétence et d’indépendance.
 4 L’article 42 est réservé.
+
 Art. 17
 b) Contestation des contrôles
 En cas de contestation des faits établis lors d’un contrôle, un nouveau
@@ -309,21 +324,15 @@ présence de la personne qui a effectué le contrôle contesté.
 
 Agriculture – R
 
-Art. 18
-
 910.11
 
+Art. 18
 c) Surveillance des contrôles
-
 Le Service surveille le bon déroulement des contrôles délégués, notamment
 en procédant par sondage à des contrôles subséquents sur les exploitations.
 Art. 19
-
 Décision du Service
-
-1
-
-Le Service détermine si le requérant ou la requérante a droit aux
+1 Le Service détermine si le requérant ou la requérante a droit aux
 paiements directs ou à la contribution requise et, le cas échéant, en fixe le
 montant.
 2 Les Directives sur la réduction des paiements directs, établies par la
@@ -370,6 +379,7 @@ Aide fédérale à la reconversion professionnelle des agriculteurs
 domiciliés dans le canton de Fribourg, effectue le suivi des dossiers en
 cours et communique les données utiles à l’OFAG.
 2 Il est notamment compétent pour :
+
 a) recevoir les demandes d’aide et adopter le préavis du canton à
 l’intention de l’OFAG ;
 b) procéder au versement des aides en faveur des bénéficiaires ;
@@ -423,30 +433,22 @@ expresse du Service.
 d’investissements.
 Art. 26
 c) Garanties et rang des garanties
-Les crédits d’investissements sont, si possible, consentis contre des
+1 Les crédits d’investissements sont, si possible, consentis contre des
 garanties réelles.
 2 Le Service peut accepter que les garanties de l’Etat soient placées à un
 rang inférieur à celui d’autres créances.
-1
-
 Art. 27
-
 Crédits d’investissements minimaux
-
 Il n’est pas accordé de crédits inférieurs à 20 000 francs pour les mesures
 individuelles et inférieurs à 30 000 francs pour les mesures collectives.
 Art. 28
-
 Remboursements
-
 Les remboursements annuels des crédits d’investissements sont compensés
 avec les contributions de la Confédération ou du canton versées à
 l’emprunteur ou à l’emprunteuse.
 Art. 29
 
 Décision
-
-1
 
 Le Conseil d’Etat statue, conformément à l’article 3, sur l’octroi des
 crédits d’investissements dont le montant excède 500 000 francs.
@@ -455,8 +457,9 @@ n’excèdent pas 500 000 francs. Elle peut déléguer au Service la compétence
 de statuer sur ces aides lorsque leur montant n’excède pas 50 000 francs.
 3 Si des hypothèques doivent être établies, la décision sert d’attestation pour
 la constitution de l’hypothèque au registre foncier, conformément à l’article
-318bis de la loi du 22 novembre 1911 d’application du code civil suisse
-pour le canton de Fribourg.
+70 de la loi du 10 février 2012 d’application du code civil suisse pour le
+canton de Fribourg.
+1
 
 9
 
@@ -471,13 +474,18 @@ Frais de procédure (art. 112 LAgr)
 Il n’est pas perçu de frais de procédure.
 C. Dispositions communes (art. 87ss LAgr)
 Art. 31
+
 Limites de charge (art. 89 al. 1 let. d LAgr)
+
 En cas de besoin, le Service se fait produire la limite de charge. Il peut
 reconnaître les limites de charge calculées par la Chambre fribourgeoise
 d’agriculture.
 Art. 32
+
 Surveillance (art. 92 LAgr)
+
 1 Le Service surveille la conformité de l’utilisation des aides versées pour
+
 l’amélioration des structures.
 2 Dans la mesure du possible, il coordonne ses inspections avec d’autres
 contrôles sur l’exploitation, conformément à l’article 42.
@@ -485,7 +493,9 @@ SECTION 5
 Recherche et vulgarisation, encouragement de la sélection végétale et
 animale (art. 113ss LAgr)
 Art. 33
+
 Vulgarisation (art. 136 LAgr et 8 al. 2 LAgri)
+
 Les tâches en matière de vulgarisation sont exercées par l’IAG,
 conformément à la loi sur l’Institut agricole de l’Etat de Fribourg, à
 Grangeneuve.
@@ -493,7 +503,9 @@ SECTION 6
 Protection des végétaux et moyens de production (art. 148ss LAgr)
 A. Protection des végétaux (art. 149ss LAgr)
 Art. 34
+
 Direction
+
 La Direction favorise et surveille la mise en œuvre des dispositions
 fédérales relatives à la protection des végétaux. En particulier, elle édicte
 les mesures d’exécution nécessaires à la lutte contre les ravageurs,
@@ -528,24 +540,24 @@ b) Composition et organisation
 a) le Service de l’agriculture ;
 b) le Service de l’environnement ;
 c) le Service des forêts et de la faune ;
-d) le Laboratoire cantonal ;
+d) le Service de la sécurité alimentaire et des affaires vétérinaires, par le
+ou la chimiste cantonal-e ;
 e) l’IAG ;
 f) les milieux agricoles.
 2 La présidence de la CPV est assurée par le ou la chef-fe du Service de
 l’agriculture.
 3 Son secrétariat est assuré par l’IAG.
 4 Pour le surplus, son fonctionnement et son organisation sont régis par le
+
 règlement sur l’organisation et le fonctionnement des commissions de
 l’Etat.
+
 Art. 37
-
 IAG
-
-1
-
-L’IAG fait office de Service phytosanitaire cantonal au sens de la
+1 L’IAG fait office de Service phytosanitaire cantonal au sens de la
 législation fédérale.
 2 Il dispose notamment des attributions et compétences suivantes :
+
 a) il exécute les tâches qui lui sont confiées en matière de protection des
 végétaux ;
 b) il procède aux recherches scientifiques et techniques concernant les
@@ -553,15 +565,16 @@ mesures de protection et de lutte contre les maladies, les ravageurs et
 les mauvaises herbes constituant un danger général ;
 c) il collabore avec les services fédéraux et les organes cantonaux
 concernés ;
-d) il coordonne l’activité des autres unités administratives de
-l’administration cantonale, dans la mesure où elles sont concernées par
-les mesures envisagées ;
+
 11
 
 Agriculture – R
 
 910.11
 
+d) il coordonne l’activité des autres unités administratives de
+l’administration cantonale, dans la mesure où elles sont concernées par
+les mesures envisagées ;
 e) il est habilité à prendre toutes les mesures utiles prescrites par la
 législation fédérale ou cantonale pour détecter, prévenir ou lutter contre
 une contamination ou une infection, notamment par des enquêtes,
@@ -593,7 +606,6 @@ Procédure de reconnaissance
 communautés.
 Les demandes sont adressées au Service, accompagnées de tous les
 documents requis. Elles doivent être motivées.
-
 2
 
 Art. 40
@@ -604,30 +616,26 @@ Vérification de la reconnaissance
 
 reconnues satisfont aux conditions posées par l’ordonnance fédérale sur la
 terminologie agricole et la reconnaissance des formes d’exploitation.
-2 Il vérifie sans délai la reconnaissance des communautés d’exploitation,
-notamment lorsque les circonstances laissent supposer :
-– qu’il y a eu un changement des exploitants ou exploitantes impliqués,
-ou,
+
 12
 
 Agriculture – R
 
-–
-–
-
 910.11
 
-pour les unités de production concernées, qu’une modification des
+2 Il vérifie sans délai la reconnaissance des communautés d’exploitation,
+
+notamment lorsque les circonstances laissent supposer :
+– qu’il y a eu un changement des exploitants ou exploitantes impliqués,
+ou,
+– pour les unités de production concernées, qu’une modification des
 rapports de propriété s’est produite depuis la reconnaissance, ou
-que les contrats de bail à ferme agricole existant au moment de la
+– que les contrats de bail à ferme agricole existant au moment de la
 reconnaissance sont modifiés.
 
 Art. 41
-
 Décision du Service
-
 1 Le Service décide si les exploitations ou les communautés satisfont aux
-
 conditions de reconnaissance posées par l’ordonnance fédérale sur la
 terminologie agricole et la reconnaissance des formes d’exploitation.
 2 Si une exploitation ou une communauté reconnue ne satisfait plus aux
@@ -637,11 +645,7 @@ révocation prend effet.
 B. Exécution et coordination des contrôles (art. 181 al. 1 LAgr et 7 al. 2
 LAgri)
 Art. 42
-
 Compétences
-
-1
-
 Le Service est chargé de l’ensemble des contrôles qui doivent être
 effectués sur les exploitations agricoles.
 2 Si des contrôles exigent la présence de spécialistes, le Service coordonne
@@ -652,13 +656,14 @@ programmée.
 accrédités ou reconnus.
 4 Lorsque les contrôleurs ou contrôleuses constatent des manquements
 graves, ils les signalent aux unités spécialisées de l’Etat.
+1
+
 C. Autres tâches d’exécution
 Art. 43
 Délégation (art. 6 et 7 al. 2 LAgri)
 Les autres tâches et compétences confiées au canton par la loi fédérale sur
 l'agriculture et ses ordonnances d’exécution font l’objet d’une ordonnance
 de la Direction.
-
 13
 
 Agriculture – R
@@ -670,8 +675,11 @@ Mise en œuvre de la politique agricole cantonale
 SECTION 1
 Organisation (art. 5ss LAgri)
 Art. 44
+
 Conseil d’Etat (art. 5 et 6 LAgri)
+
 1 Les objectifs généraux de la politique agricole cantonale sont fixés en
+
 fonction du programme quadriennal de la politique agricole fédérale. Ils
 doivent être adoptés dans l’année qui suit la fixation par les Chambres
 fédérales de l’enveloppe financière quadriennale.
@@ -685,6 +693,7 @@ d) les perspectives d’évolution ;
 e) les buts à atteindre, les mesures à mettre en œuvre et les moyens y
 relatifs.
 3 Les tâches mentionnées à l’alinéa 2 ci-dessus sont exécutées par l’IAG.
+
 Art. 45
 
 Commissions (art. 11 et 12 LAgri)
@@ -698,11 +707,8 @@ de la nature ;
 d) une personne issue des milieux de la protection des consommateurs ;
 e) une personne issue des milieux de l’économie et/ou du tourisme.
 Art. 46
-
 b) Commission pour l’amélioration des structures en agriculture
-
 1 Les membres de la Commission pour l’amélioration des structures en
-
 agriculture (CASA) sont choisis en fonction de leurs compétences
 
 14
@@ -730,15 +736,15 @@ Organisation et fonctionnement de la CAgri et de la CASA
 1 La CAgri et la CASA se réunissent aussi souvent que le traitement des
 
 affaires l’exige, sur convocation du Service ou de la présidence.
+
 2 Le secrétariat de la CAgri et de la CASA est assuré par le Service.
 3 Pour le surplus, le fonctionnement et l’organisation de la CAgri et de la
 
 CASA sont régis par le règlement sur l’organisation et le fonctionnement
 des commissions de l’Etat.
+
 Art. 48
-
 Institut agricole de l’Etat de Fribourg (art. 8 et 15 LAgri)
-
 En plus des tâches qui lui sont confiées par la législation sur l’agriculture et
 les législations spéciales, l’IAG prête son concours à l’examen des
 questions techniques ou économiques dans les affaires qui exigent des
@@ -756,7 +762,6 @@ individuellement ou en communauté.
 fermières s’ils sont au bénéfice d’un contrat de bail à ferme agricole de
 longue durée. Les conditions fixées à l’alinéa 1 doivent en outre être
 remplies.
-
 15
 
 Agriculture – R
@@ -795,9 +800,9 @@ Prêt minimal et maximal
 
 1 Il n’est pas accordé de prêts inférieurs à 20 000 francs.
 2 La somme maximale des prêts, y compris le solde des prêts non encore
-
 entièrement remboursés, est fixée à 500 000 francs. Le Conseil d’Etat peut
 décider des exceptions.
+
 Art. 53
 
 Autres conditions (art. 18 et 19 LAgri)
@@ -809,7 +814,6 @@ l’aménagement du territoire et à une production respectueuse de la nature
 sont prises en compte.
 2 En outre, le prêt est refusé si des engagements ont été conclus ou des
 mesures exécutées avant qu’une décision formelle n’ait été rendue.
-
 16
 
 Agriculture – R
@@ -829,6 +833,7 @@ c) la réalisation de projets de construction ou de rénovation
 d’infrastructures de mise en valeur, d’écoulement et de
 commercialisation des produits agricoles.
 3 Le taux d’intérêt est de 1 % au moins et ne peut excéder 3 %.
+
 Art. 55
 
 Garanties et rang des garanties (art. 22 LAgri)
@@ -838,6 +843,7 @@ Garanties et rang des garanties (art. 22 LAgri)
 formes de garanties peuvent être liées à l’allocation du prêt, notamment :
 a) la production d’une police d’assurance,
 b) un cautionnement, ou
+
 c) un engagement solidaire.
 2 Le Service peut accepter que les garanties de l’Etat soient placées à un
 rang inférieur à celui d’autres créances.
@@ -848,21 +854,16 @@ Procédure (art. 22 LAgri)
 1 Les demandes de prêt doivent être adressées au Service.
 2 Dans le dispositif de la décision, l’autorité compétente fixe en particulier :
 
-a)
-b)
-c)
-d)
-
-le montant du prêt ;
-la nature des garanties ;
-les modalités d’amortissement ;
-d’éventuelles autres conditions et charges, en particulier un éventuel
+a) le montant du prêt ;
+b) la nature des garanties ;
+c) les modalités d’amortissement ;
+d) d’éventuelles autres conditions et charges, en particulier un éventuel
 remboursement anticipé ;
 e) les modalités de versement du prêt.
 3 Si des hypothèques doivent être établies, la décision sert d’attestation pour
 la constitution de l’hypothèque au registre foncier, conformément à l’article
-318bis de la loi du 22 novembre 1911 d’application du code civil suisse
-pour le canton de Fribourg.
+70 de la loi du 10 février 2012 d’application du code civil suisse pour le
+canton de Fribourg
 4 Si le prêt est octroyé moyennant le versement d’un intérêt réduit,
 l’autorité compétente fixe, en outre, ce taux d’intérêt.
 
@@ -870,32 +871,23 @@ l’autorité compétente fixe, en outre, ce taux d’intérêt.
 
 Agriculture – R
 
-Art. 57
-
 910.11
 
+Art. 57
 Décision
-
 1 Le Conseil d’Etat statue, conformément à l’article 3, sur l’octroi des prêts
-
 dont le montant excède 500 000 francs.
-La Direction statue sur les demandes portant sur des montants qui
+2 La Direction statue sur les demandes portant sur des montants qui
 n’excèdent pas 500 000 francs. Elle peut déléguer au Service la compétence
 de statuer sur ces aides lorsque leur montant n’excède pas 50 000 francs.
-
-2
-
 Art. 58
 Contrôle
 Le Service peut procéder, pour vérifier l’affectation des prêts, à des
 contrôles sur l’exploitation. Il les coordonne avec d’autres contrôles,
 conformément aux principes fixés à l’article 42.
 Art. 59
-
 Remboursement
-
 1 Les modalités de remboursement sont fixées d’après le genre de la mesure
-
 proposée et elles tiennent compte de la situation économique du ou de la
 bénéficiaire.
 2 Les prêts doivent être remboursés dans un délai maximal de quinze ans,
@@ -923,15 +915,11 @@ d) les études et travaux préparatoires.
 
 Agriculture – R
 
-Art. 61
-
 910.11
 
+Art. 61
 b) Aides à la promotion des produits agricoles
-
-1
-
-Le développement de la promotion des produits agricoles peut se
+1 Le développement de la promotion des produits agricoles peut se
 concrétiser au travers d’aides accordées à des produits dont les ambitions
 commerciales vont au-delà du marché local ou au travers d’un programme
 de développement des produits agricoles de proximité.
@@ -954,6 +942,7 @@ concernée ; elles doivent en outre concourir au renforcement de l’image du
 canton en matière de produits agricoles. Elles peuvent aussi encourager la
 promotion de projets auprès d’autres organismes de financement.
 2 Elles sont en particulier destinées à appuyer :
+
 a) la notoriété des produits agricoles ;
 b) des manifestations de promotion de l’élevage et des techniques de
 sélection ;
@@ -964,7 +953,7 @@ e) des projets ponctuels de recherche en relation avec la promotion des
 produits agricoles.
 Art. 63
 d) Manifestations événementielles
-Les manifestations événementielles sont destinées à faire connaître le
+1 Les manifestations événementielles sont destinées à faire connaître le
 canton pour ses qualités dans le domaine des produits agricoles, en
 particulier au-delà de ses frontières, et de renforcer son image. De même,
 elles doivent contribuer à engendrer un dynamisme local dans le but de
@@ -972,18 +961,14 @@ motiver les acteurs du monde agricole à améliorer leurs produits et leur
 promotion.
 2 Elles consistent notamment en l’organisation de foires, de concours ou de
 salons destinés à promouvoir les produits agricoles.
-1
-
 19
 
 Agriculture – R
 
-Art. 64
-
 910.11
 
+Art. 64
 e) Etudes et travaux préparatoires
-
 Les études et travaux préparatoires sont destinés à favoriser le démarrage
 d’initiatives relatives à des projets stratégiques pour le développement des
 produits agricoles du canton.
@@ -1007,30 +992,27 @@ Art. 67
 
 Modalités procédurales
 a) Demande
+
 1 La demande est adressée au Service.
-2 Elle est accompagnée d’un dossier complet justifiant les mesures de
+
+Elle est accompagnée d’un dossier complet justifiant les mesures de
 promotion requises.
 3 En principe, elle doit être déposée au plus tard à la fin de l’année, pour
 l’année suivante.
+2
+
 Art. 68
 
 b) Dossier de la demande
 
 1 Le dossier précise notamment :
 
-a)
-b)
-c)
-d)
-e)
-f)
-
-les objectifs du projet ;
-la planification de sa réalisation ;
-l’usage, par tâche, des aides requises ;
-le montant total de l’aide requise ;
-le budget global du projet ;
-le financement du projet et l’apport personnel du requérant ou de la
+a) les objectifs du projet ;
+b) la planification de sa réalisation ;
+c) l’usage, par tâche, des aides requises ;
+d) le montant total de l’aide requise ;
+e) le budget global du projet ;
+f) le financement du projet et l’apport personnel du requérant ou de la
 requérante.
 2 Les objectifs du projet doivent être précisés de la manière suivante :
 
@@ -1053,6 +1035,7 @@ c) Analyse de la demande
 2 En tenant compte des spécificités de chacun des domaines d’intervention,
 
 il examine chaque projet notamment sous l’angle :
+
 a) de la stratégie commerciale et des objectifs de ventes ;
 b) du potentiel commercial ;
 c) des capacités de production ;
@@ -1065,6 +1048,7 @@ Fixation du montant de l’aide
 1 L’aide financière n’excède en principe pas 40 % du total du budget du
 
 projet.
+
 2 L’aide financière ne peut en principe pas excéder 50 000 francs par projet.
 
 Art. 71
@@ -1076,11 +1060,8 @@ Direction fixe le montant de l’aide ainsi que les modalités relatives à son
 octroi. Elle peut déléguer au Service la compétence de statuer sur ces aides
 lorsque leur montant n’excède pas 50 000 francs.
 Art. 72
-
 Suivi et contrôle
-
 1 Le Service peut en tout temps se faire renseigner par le ou la bénéficiaire
-
 sur l’état de réalisation du projet. A ces fins, il peut prendre part aux
 opérations conduisant à sa réalisation.
 2 Au terme du projet, le ou la bénéficiaire remet au Service un rapport sur la
@@ -1092,12 +1073,10 @@ cette analyse.
 
 Agriculture – R
 
-Art. 73
-
 910.11
 
+Art. 73
 Réduction et/ou restitution de l’aide
-
 La Direction peut réduire le montant de l’aide octroyée et/ou en exiger la
 restitution totale ou partielle en application des dispositions y relatives de la
 loi cantonale sur les subventions.
@@ -1123,11 +1102,15 @@ a) elles font partie du complexe d’estivage de l’alpage, et
 b) elles représentent moins de la moitié de la surface totale située dans la
 région d’estivage.
 Art. 75
+
 Volume des productions
+
 Le volume des productions est calculé sur la base du volume déclaré à
 « TSM – Treuhand Stelle Milch ».
 Art. 76
+
 Renseignements et contrôles
+
 Toute personne qui souhaite bénéficier des contributions autorise le
 Service à obtenir les renseignements nécessaires, notamment auprès des
 organisations laitières compétentes.
@@ -1139,17 +1122,13 @@ organisations laitières compétentes.
 
 Agriculture – R
 
-Art. 77
-
 910.11
 
+Art. 77
 Procédure et octroi
-
 1 La demande est adressée au Service dans le cadre de la procédure en
-
 matière de paiements directs.
 2 La décision sur l’octroi est notifiée par le Service simultanément à la
-
 décision rendue en matière de paiements directs.
 B. Innovation (art. 34 LAgri)
 Art. 78
@@ -1160,17 +1139,24 @@ Organisation
 2 Elle lance le concours par publication dans la Feuille officielle ainsi que
 
 dans les autres médias qu’elle juge appropriés.
+
 3 Le prix à l’innovation est attribué par le jury désigné par la Direction.
 4 Le jury est présidé par le conseiller d’Etat ou la conseillère d’Etat en
 
 charge de la Direction.
+
 5 Le ou les projets vainqueurs sont désignés à la majorité des voix. En cas
 
 d’égalité, la voix de la présidence est prépondérante.
 Art. 79
+
 Objet
+
 Les projets et réalisations présentés au prix à l’innovation doivent
 notamment concerner :
+
+1
+
 a) les équipements et l’infrastructure des exploitations rurales, ou
 b) l’adaptation des exploitations aux conditions nouvelles de production,
 de commercialisation et de détention des animaux, ou
@@ -1181,8 +1167,6 @@ renouvelables, ou
 e) le développement de l’espace rural.
 2 Le prix à l’innovation est réservé à des projets qui ont été réalisés ou
 développés de manière prépondérante dans le canton de Fribourg.
-1
-
 Art. 80
 
 Critères d’évaluation
@@ -1195,17 +1179,13 @@ c) intérêt technique, économique et/ou écologique.
 
 Agriculture – R
 
-Art. 81
-
 910.11
 
+Art. 81
 Prix
-
 1 Le prix est attribué tous les deux ans à un ou plusieurs projets et consiste
-
 en un montant en espèces de 20 000 francs au total et un diplôme.
 2 Si aucun projet ne présente un intérêt suffisant, le prix n’est pas attribué
-
 ou peut être réduit.
 C. Méthodes et techniques culturales (art. 35ss LAgri)
 Art. 82
@@ -1220,14 +1200,10 @@ d) la mise en place et le maintien de la bande herbeuse, aussi longtemps
 qu’elle ne constitue pas un élément des paiements directs de la
 Confédération.
 Art. 83
-
 Conditions d’octroi
-
 1 Les contributions peuvent être octroyées aux exploitants ou exploitantes
-
 ayant conclu avec le Service un contrat d’une durée minimale de cinq ans.
 2 Par exploitant ou exploitante, on entend toute personne définie comme tel-le
-
 par l’ordonnance fédérale sur la terminologie agricole et la reconnaissance
 des formes d’exploitation.
 3 L’exploitant ou l’exploitante doit en particulier s’engager à appliquer des
@@ -1257,6 +1233,7 @@ Agriculture – R
 
 surfaces concernées et de l’impact présumé des méthodes et techniques
 culturales convenues.
+
 Art. 85
 
 Contrôles et octroi
@@ -1264,6 +1241,7 @@ Contrôles et octroi
 1 Le Service procède aux contrôles sur l’exploitation, conformément à la
 
 procédure prévue en matière de paiements directs et de contributions.
+
 2 Les contributions sont versées par le Service, en principe simultanément
 
 aux paiements directs.
@@ -1309,14 +1287,16 @@ Agriculture – R
 
 910.11
 
-3
-
 Pour ses activités de conseil et d’accompagnement, la Cellule peut
 notamment requérir l’appui :
+
+3
+
 a) des services médicaux ;
 b) du Service psycho-social ;
 c) du service social régional concerné ;
-d) du Service vétérinaire cantonal ;
+d) du Service de la sécurité alimentaire et des affaires vétérinaires, par le
+ou la vétérinaire cantonal-e ;
 e) du Service de l’environnement ;
 f) de la Police cantonale ;
 g) de la justice de paix ;
@@ -1327,8 +1307,11 @@ j) de l’Association fribourgeoise d’entraide et de dépannage en agriculture
 4 La Cellule est présidée par la personne représentant l’IAG. L’IAG en
 assume aussi le secrétariat.
 Art. 89
+
 b) Procédure
+
 1 Les unités administratives de l’Etat annoncent sans retard à la Cellule les
+
 exploitations agricoles susceptibles de pouvoir bénéficier des mesures
 d’assistance cantonales.
 2 La Cellule examine si les exploitations annoncées peuvent bénéficier des
@@ -1343,15 +1326,13 @@ c) Mise en œuvre
 1 Le plan d’assainissement est mis en œuvre avec l’aide de toutes les unités
 
 administratives intéressées.
-Sous réserve des procédures urgentes, les unités administratives qui
+2 Sous réserve des procédures urgentes, les unités administratives qui
 envisagent de rendre des décisions contraignantes à l’encontre d’une
 exploitation annoncée informent préalablement la Cellule du contenu de la
 mesure envisagée.
 3 La Cellule coordonne alors l’intervention des unités administratives
 susceptibles d’être concernées. En cas de besoin, elle prend notamment
 contact avec la Police cantonale, la justice de paix, le préfet, l’office des
-2
-
 26
 
 Agriculture – R
@@ -1385,7 +1366,9 @@ structures et de mesures d’accompagnement social qui sont pendantes lors
 de l’entrée en vigueur du présent règlement sont soumises au nouveau
 droit.
 Art. 93
+
 Abrogations
+
 Sont abrogés :
 a) l’arrêté du 3 mai 1994 d’exécution des législations fédérale et cantonale
 instituant des mesures de politique agricole (RSF 910.21) ;
@@ -1436,16 +1419,12 @@ Directions du Conseil d’Etat et de la Chancellerie d’Etat (RSF 122.0.13) est
 modifiée comme il suit :
 …
 Art. 96
-
 c) Mensuration officielle
-
 Le règlement du 22 mars 2005 sur la mensuration officielle (RMO) (RSF
 214.6.11) est modifié comme il suit :
 …
 Art. 97
-
 d) Subventions
-
 Le règlement du 22 août 2000 sur les subventions (RSub) (RSF 616.11) est
 modifié comme il suit :
 28
@@ -1474,31 +1453,19 @@ L’ordonnance du 2 juillet 2002 sur les études d’impact sur l’environnemen
 et les procédures décisives (OEIEP) (RSF 810.15) est modifiée comme il
 suit :
 …
-Art. 101
-
-h) Protection des sols
-
+Art. 101 h) Protection des sols
 L’ordonnance du 20 août 2002 sur la protection des sols (RSF 811.11) est
 modifiée comme il suit :
 …
-Art. 102
-
-i) Entreposage des engrais de ferme
-
+Art. 102 i) Entreposage des engrais de ferme
 L’arrêté du 20 janvier 1998 relatif à l’entreposage des engrais de ferme
 (RSF 812.19) est modifié comme il suit :
 …
-Art. 103
-
-j) Améliorations foncières
-
+Art. 103 j) Améliorations foncières
 Le règlement du 11 août 1992 d’exécution de la loi sur les améliorations
 foncières (RSF 917.11) est modifié comme il suit :
 …
-Art. 104
-
-k) Subventions en faveur d’améliorations foncières
-
+Art. 104 k) Subventions en faveur d’améliorations foncières
 L’arrêté du 19 décembre 1995 concernant les subventions cantonales en
 faveur d’améliorations foncières (RSF 917.16) est modifié comme il suit :
 …
@@ -1506,12 +1473,9 @@ faveur d’améliorations foncières (RSF 917.16) est modifié comme il suit :
 
 Agriculture – R
 
-Art. 105
-
 910.11
 
-Adaptations terminologiques dans des lois
-
+Art. 105 Adaptations terminologiques dans des lois
 Les organes chargés des publications officielles procèdent, conformément à
 l’article 24 de la loi du 16 octobre 2001 sur la publication des actes
 législatifs (LPAL), au remplacement de la dénomination « Service des
@@ -1522,7 +1486,10 @@ immobiliers (RSF 635.1.1) :
 – …
 b) loi du 14 février 1961 d’application de la loi fédérale du 8 mars 1960
 sur les routes nationales (RSF 741.8) :
-– …
+–
+
+…
+
 Art. 106 Entrée en vigueur
 Le présent règlement entre en vigueur avec effet rétroactif au 1er mars
 2007.
