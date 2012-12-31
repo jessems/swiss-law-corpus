@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/72186/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/72187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14283"
 format: "pdf"
 ---
@@ -151,24 +151,13 @@ rich.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2013
 
 3
 
 410.100
 
 Unentgeltlichkeit des Unterrichtes, Schulgeld
-
-Schulärztlicher
-Dienst,
-Schulzahnklinik
-
-Sozialer und
-jugendpsychologischer Dienst
-
-Berufsberatung
-
-4
 
 Schulgesetz
 Art. 10
@@ -186,28 +175,28 @@ dagogischen Hochschule Zürich.
 1
 
 Art. 11
-1
-Der Kanton richtet für alle Schulen einen schulärztlichen Dienst
-55)
-und eine Schulzahnklinik ein.
-2 ....56) Die Aufgaben der Schulzahnklinik können im Einvernehmen
-mit den betroffenen Gemeinden Privatzahnärzten übertragen werden. Der Anspruch auf Behandlung in der Schulzahnklinik besteht
-während der Dauer des Kindergartens und der Schulpflicht.
-3 Die Aufgaben, die Einrichtung und die Stellung des schulärztlichen Dienstes werden durch Verordnung des Regierungsrates ge8)
-regelt.
+
+Sozialer und
+jugendpsychologischer Dienst
+
+Berufsberatung
+
+Schülerversicherung
+
+4
+
+59)
+
 Art. 12
+1
 Der Kanton richtet einen Dienst für Schul- und Erziehungsbera55)
 tung ein. Der Abteilung
 werden Aufgaben des sozialen und jugendpsychologischen Dienstes übertragen.
-2
-Der Dienst für Schul- und Erziehungsberatung steht der Schule,
+2 Der Dienst für Schul- und Erziehungsberatung steht der Schule,
 den Eltern und den Jugendlichen zur Verfügung.
-3
-Die Aufgaben, die Organisation und die Stellung der Dienststelle
+3 Die Aufgaben, die Organisation und die Stellung der Dienststelle
 werden auf Antrag des Erziehungsrates durch Verordnung des
 Regierungsrates geregelt.
-1
-
 Art. 13
 Die allgemeine Berufsberatung wird aufgrund des Bundesgesetzes
 2)
@@ -216,6 +205,10 @@ Die allgemeine Berufsberatung wird aufgrund des Bundesgesetzes
 durch besondere gesetzliche Erlasse
 geregelt. Die Führung der Berufsberatung für Mittelschüler wird
 durch Verordnung des Regierungsrates geregelt.
+Art. 14
+Die Schulträger versichern die Schüler der öffentlichen Schulen
+gegen die Folgen von Unfällen auf dem Schulweg, während des
+Unterrichts und bei Schulveranstaltungen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -223,9 +216,6 @@ Schulgesetz
 
 410.100
 
-Art. 14
-Die Schulträger versichern die Schüler der öffentlichen Schulen Schülergegen die Folgen von Unfällen auf dem Schulweg, während des versicherung
-Unterrichts und bei Schulveranstaltungen.
 Art. 15
 Private Schulen und privater Unterricht bedürfen der Bewilligung Private Schulen,
 des Erziehungsrates. Während der Dauer der Schulpflicht müssen privater
@@ -239,8 +229,7 @@ Art. 15a
 der öffentlichen Hand zu beanspruchen, wenn:
 a) ihr Angebot einem ausgewiesenen öffentlichen Bedürfnis entspricht und nicht einen unverhältnismässig hohen Aufwand erfordert;
 b) sie grundsätzlich allen Bevölkerungskreisen offen steht.
-2
-Voraussetzungen und Umfang der Unterstützung richten sich
+2 Voraussetzungen und Umfang der Unterstützung richten sich
 sinngemäss nach den für die öffentlichen Sonderschulen geltenden Regelungen. Die Einzelheiten werden in einer Leistungsvereinbarung zwischen der Schule und dem Erziehungsdepartement
 geregelt, die der Genehmigung durch den Regierungsrat bedarf.
 
@@ -266,27 +255,26 @@ Art. 17
 1
 Alle Kinder mit tatsächlichem Aufenthalt im Kanton unterstehen Kindergartenund Schulpflicht
 der Kindergarten- und Schulpflicht.
+2
+Vor der Schulpflicht ist der Besuch des 2. Kindergartenjahres für
+alle Kinder obligatorisch. Vorbehalten bleibt der vorzeitige Schuleintritt in die Primarschule.
+3 Die Schulpflicht nach dem Kindergarten dauert 9 Jahre. Die Entlassung aus der Schulpflicht ist in der Regel erst nach Abschluss
+der Orientierungsschule möglich. Der Austritt aus der dreijährigen
 
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2013
 
 5
 
 410.100
 
 Schulgesetz
-Vor der Schulpflicht ist der Besuch des 2. Kindergartenjahres für
-alle Kinder obligatorisch. Vorbehalten bleibt der vorzeitige Schuleintritt in die Primarschule.
-3
-Die Schulpflicht nach dem Kindergarten dauert 9 Jahre. Die Entlassung aus der Schulpflicht ist in der Regel erst nach Abschluss
-der Orientierungsschule möglich. Der Austritt aus der dreijährigen
 Orientierungsschule kann nur mit Bewilligung der Schulbehörde erfolgen, in der Regel auf Ende des Schulhalbjahres.
-4 Der Erziehungsrat entscheidet über die vorzeitige Entlassung aus
+4
+Der Erziehungsrat entscheidet über die vorzeitige Entlassung aus
 der Schulpflicht auf Antrag der zuständigen Schulbehörde. Der
 Klassenlehrer und die Eltern bzw. Erziehungsberechtigten sind anzuhören.
-2
-
 43)
 
 Erfüllung der
@@ -310,21 +298,21 @@ genügend besorgt, werden sie von den zuständigen Behörden zur
 Verantwortung gezogen.
 2 Die Kinder erfüllen ihre Kindergarten- bzw. Schulpflicht an der
 Schule ihres Wohnortes bzw. des Schulkreises, zu dem ihr Wohnort gehört. Besondere Fälle und die entsprechenden Entschädigungsansprüche werden durch Dekret des Kantonsrates geregelt.
-3
-Kinder, die in ihrer Bildungsfähigkeit erheblich benachteiligt oder
+3 Kinder, die in ihrer Bildungsfähigkeit erheblich benachteiligt oder
 in ihrer Entwicklung wesentlich gefährdet sind, erfüllen ihre Kindergarten- und Schulpflicht in Sonderschulen.
 4
 Die Kindergarten- bzw. Schulpflicht kann auch durch Besuch bewilligter privater Schulen oder bewilligten privaten Unterrichts erfüllt
 werden.
 Art. 19
-1 Die beiden Geschlechter haben Anspruch auf gleiche Bildungsmöglichkeiten.
+1
+Die beiden Geschlechter haben Anspruch auf gleiche Bildungsmöglichkeiten.
 2 Die Schüler mit tatsächlichem Aufenthalt im Kanton haben Anspruch darauf, dass sie, im Rahmen der gesetzlichen Bestimmungen und Vorschriften, an den öffentlichen Schulen unterrichtet
 werden.
-3
-Nach Erfüllen der Schulpflicht oder beim Besuch einer Mittelschule haben die im Kanton wohnhaften Schüler Anspruch auf Ausbil12)
+3 Nach Erfüllen der Schulpflicht oder beim Besuch einer Mittelschule haben die im Kanton wohnhaften Schüler Anspruch auf Ausbil12)
 dungsbeiträge im Rahmen des Stipendiendekretes
 , sofern die
 wirtschaftlichen Verhältnisse und die persönliche Eignung die Gewährung solcher Beiträge rechtfertigen.
+
 Schaffhauser Rechtsbuch 1997
 
 Schulgesetz
@@ -552,15 +540,13 @@ Sie ermöglicht es den Schülern, ihre Fähigkeiten zu erfahren und
 zu entwickeln, um Bildungs- und Berufsentscheidungen vorzubereiten.
 
 Art. 38
-Der Unterricht an der Orientierungsschule umfasst drei Schuljah- Dauer
+1 Der Unterricht an der Orientierungsschule umfasst drei Schuljah- Dauer
 6)
 re. Er kann mit Genehmigung des Erziehungsdepartementes um
 ein Schuljahr erweitert werden, wenn das Bedürfnis nachgewiesen
 und ein Klassenbestand von mindestens zwölf Schülern gesichert
 ist.
 2 Die vierte Klasse ist ein Teil der öffentlichen Schule.
-1
-
 Art. 39
 1 Die Orientierungsschule umfasst alle Schüler, die nicht in Son- Schüler
 derschulen unterrichtet werden.
@@ -1350,7 +1336,6 @@ Fussnoten:
 1. Januar 1987 (Amtsblatt 1986, S. 1043).
 7) Fassung gemäss G vom 20. September 1993, in Kraft getreten am
 1. Mai 1994 (Amtsblatt 1994, S. 275).
-8) SHR 410.611.
 9) SHR 412.100, 412.101.
 11) SHR 410.110.
 12) SHR 416.010.
@@ -1371,6 +1356,8 @@ werden (vgl. Amtsblatt 1985, S. 104).
 26) Fassung gemäss GRB vom 18. Mai 1998, in Kraft getreten am
 1. Januar 1999 (Amtsblatt 1998, S. 1804).
 27) Eingefügt durch GRB vom 18. Mai 1998, in Kraft getreten am 1. Januar 1999 (Amtsblatt 1998, S. 1804).
+28) Fassung gemäss G vom 20. Februar 1995, in Kraft getreten am
+1. August 1995 (Amtsblatt 1995, S. 901).
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1381,8 +1368,6 @@ Schaffhauser Rechtsbuch 1997
 410.100
 
 Schulgesetz
-28) Fassung gemäss G vom 20. Februar 1995, in Kraft getreten am
-1. August 1995 (Amtsblatt 1995, S. 901).
 29) Fassung gemäss G vom 27. September 1993, in Kraft getreten am
 1. Mai 1994 (Amtsblatt 1994, S. 275).
 30) SHR 410.620.
@@ -1418,6 +1403,10 @@ der beiden Seminare weiterhin anwendbar.
 47) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar
 2005 (Amtsblatt 2004, S. 1825, S. 1875).
 48) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
+49) Sonderschulen, die bis anhin nach Art. 15a dieses Gesetzes Gelder
+der öffentlichen Hand beanspruchen konnten, wird dieser Anspruch
+auf den 31. Juli 2005 entzogen, wenn bis zu diesem Zeitpunkt keine
+Leistungsvereinbarung zustande gekommen ist (Übergangsbestimmung gemäss G vom 19. Januar 2004, Amtsblatt 2004, S. 1319).
 
 26
 
@@ -1427,10 +1416,6 @@ Schulgesetz
 
 410.100
 
-49) Sonderschulen, die bis anhin nach Art. 15a dieses Gesetzes Gelder
-der öffentlichen Hand beanspruchen konnten, wird dieser Anspruch
-auf den 31. Juli 2005 entzogen, wenn bis zu diesem Zeitpunkt keine
-Leistungsvereinbarung zustande gekommen ist (Übergangsbestimmung gemäss G vom 19. Januar 2004, Amtsblatt 2004, S. 1319).
 50) Aufgehoben durch G vom 8. Mai 2006, in Kraft getreten am 1. Januar 2007 (Amtsblatt 2006, S. 611, 1160).
 51) Fassung gemäss G vom 8. Mai 2006, in Kraft getreten am 1. Januar
 2007 (Amtsblatt 2006, S. 611, S. 1160).
@@ -1441,15 +1426,22 @@ Leistungsvereinbarung zustande gekommen ist (Übergangsbestimmung gemäss G vom 
 54) Fassung gemäss G vom 8. Mai 2006, in Kraft getreten am 1. August
 2007 (Amtsblatt 2006, S. 611, S. 1160).
 55) Fassung gemäss V vom 10. Juli 2007, in Kraft getreten am 1. Januar 2008 (Amtsblatt 2007, S. 1025).
-56) Satz 1 aufgehoben durch V vom 10. Juli 2007, in Kraft getreten am
-1. Januar 2008 (Amtsblatt 2007, S. 1025).
 57) Fassung gemäss RRB vom 15. Dezember 2009, in Kraft getreten
 am 1. Februar 2010 (Amtsblatt 2009, S. 1922).
 58) Fassung gemäss G vom 4. Juli 2011, in Kraft getreten am 1. Januar
 2012 (Amtsblatt 2011, S. 905, S. 1470).
+59) Aufgehoben durch G vom 21. Mai 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1929, S. 1948).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 27
+
+410.100
+
+28
+
+Schulgesetz
+
+Schaffhauser Rechtsbuch 1997
