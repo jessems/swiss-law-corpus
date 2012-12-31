@@ -3,624 +3,1216 @@ jurisdiction: "FR"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/22667/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/22674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5166"
 format: "pdf"
 ---
 
 836.1
-Gesetz
-vom 26. September 1990
-
-über die Familienzulagen
+Gesetz über die Familienzulagen (FZG)
+vom 26.09.1990 (Fassung in Kraft getreten am 01.01.2013)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 24. März 2006 über die
-Familienzulagen (FamZG);
+gestützt auf das Bundesgesetz vom 24. März 2006 über die Familienzulagen
+(FamZG);
 gestützt auf das Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen
 Teil des Sozialversicherungsrechts (ATSG);
 nach Einsicht in die Botschaft des Staatsrates vom 22. August 1989;
 auf Antrag dieser Behörde,
 
 beschliesst:
-I. Anwendungsbereich
+1
+
+Anwendungsbereich
+
 Art. 1
-
-1. Anwendungsbereich
-
-Dieses Gesetz regelt die Gewährung von Leistungen in Form von
-Familienzulagen an entlöhnte Personen einerseits und an nichterwerbstätige
-Personen in bescheidenen Verhältnissen andererseits.
+Anwendungsbereich
+1
+Dieses Gesetz regelt die Gewährung von Leistungen in Form von Familienzulagen an Arbeitnehmende und Selbstständigerwerbende einerseits und
+an nichterwerbstätige Personen in bescheidenen Verhältnissen andererseits.
 Art. 2
-
-2. Unterstellung
-a) Grundsatz
-1 Diesem Gesetz unterstellt sind natürliche oder juristische Personen, die im
-Kanton einen Wohnsitz, einen Sitz, eine Zweigstelle oder eine
-Niederlassung haben.
-2 Als Arbeitgeber, entlöhnte Person oder nichterwerbstätige Person gilt in
-der Regel, wer nach den Bundesvorschriften über die Alters- und
-Hinterlassenenversicherung (AHV) und über die Familienzulagen (FamZG)
-als solche betrachtet wird.
+Unterstellung – Grundsatz
+1
+Diesem Gesetz unterstellt sind natürliche oder juristische Personen, die im
+Kanton einen Wohnsitz, einen Sitz, eine Zweigstelle oder eine Niederlassung haben.
+2
+Als Arbeitgeber, Arbeitnehmende, Selbstständigerwerbende oder nichterwerbstätige Personen gelten in der Regel alle Personen, die nach den Bundesvorschriften über die Alters- und Hinterlassenenversicherung (AHV) und
+über die Familienzulagen (FamZG) als solche betrachtet werden.
 Art. 3
-
-b) Ausnahmen
-
+Unterstellung – Ausnahmen
+1
 Diesem Gesetz sind nicht unterstellt:
 a) der Bund und seine Einrichtungen;
 
 1
 
-Familienzulagen – G
-
 836.1
 
-b) die Arbeitgeber der in Artikel 1 Abs. 2 Bst. a und b des Bundesgesetzes
-vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft
-genannten Personen;
-c) der Ehegatte als Arbeitgeber des eigenen Ehegatten.
-II. Familienzulagen
-Art. 4
+Familienzulagen – G
 
-1. Allgemeine Bestimmungen
-a) Art und Zweck
-1 Familienzulagen werden einmal oder periodisch in Form von sozialen
+b)
+
+c)
+2
+
+die Arbeitgeber der in Artikel 1 Abs. 2 Bst. a und b des Bundesgeset zes vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft
+genannten Personen;
+…
+Familienzulagen
+
+Art. 4
+Allgemeine Bestimmungen – Art und Zweck
+1
+Familienzulagen werden einmal oder periodisch in Form von sozialen
 Geldleistungen ausgerichtet, um die finanzielle Belastung durch ein oder
 mehrere Kinder teilweise auszugleichen.
-2 Sie sind unabhängig vom Lohn oder Einkommen, unabtretbar, unpfändbar
-und jeder Zwangsvollstreckung entzogen. Vorbehalten bleibt der
-Artikel 12.
-3 Sie sind ausschliesslich für den Unterhalt des oder der Kinder zu
-verwenden.
+2
+Sie sind unabhängig vom Lohn oder Einkommen, unabtretbar, unpfändbar
+und jeder Zwangsvollstreckung entzogen. Vorbehalten bleibt der Artikel 12.
+3
+Sie sind ausschliesslich für den Unterhalt des oder der Kinder zu verwenden.
 Art. 5
-
-b) Arten
-
+Allgemeine Bestimmungen – Arten
+1
 Die Familienzulagen umfassen:
 a) die Kinderzulage;
 b) die Ausbildungszulage;
 c) die Geburtszulage oder die Zulage bei der Aufnahme eines Kindes zur
 Adoption.
 Art. 6
-
-c) Kreis der Anspruchsberechtigten
-
+Allgemeine Bestimmungen – Kreis der Anspruchsberechtigten
+1
 Anspruch auf Familienzulagen haben:
-a) entlöhnte Personen;
-b) nichterwerbstätige Personen in bescheidenen Verhältnissen, mit
-Ausnahme der Personen, die durch die eidgenössische öffentliche
-Fürsorge finanziell unterstützt werden.
+a) Arbeitnehmende;
+b) Selbstständigerwerbende;
+c) nichterwerbstätige Personen in bescheidenen Verhältnissen, mit Ausnahme der Personen, die von der eidgenössischen öffentlichen Fürsorge finanziell unterstützt werden.
 Art. 7
-
-d) Bezugsberechtigte Kinder
-
-1 Der Anspruch auf Familienzulagen besteht für:
-
+Allgemeine Bestimmungen – Bezugsberechtigte Kinder
+1
+Der Anspruch auf Familienzulagen besteht für:
 a) Kinder verheirateter oder nicht verheirateter Eltern;
 b) anerkannte oder gerichtlich zugesprochene Kinder;
-c) Kinder des Ehegatten oder des eingetragenen
-Anspruchsberechtigten;
-
-Partners
-
-des
-
+c) Kinder des Ehegatten oder des eingetragenen Partners des Anspruchsberechtigten;
 2
-
-Familienzulagen – G
 
 836.1
 
-d) Adoptiv- und Pflegekinder;
-e) Geschwister und Enkelkinder des Anspruchsberechtigten, sofern er für
+Familienzulagen – G
+
+d)
+e)
+
+Adoptiv- und Pflegekinder;
+Geschwister und Enkelkinder des Anspruchsberechtigten, sofern er für
 deren Unterhalt dauernd und in überwiegendem Mass aufkommt.
-2 Für im Ausland wohnende Kinder gelten die Bundesbestimmungen.
+2
+Für im Ausland wohnende Kinder gelten die Bundesbestimmungen.
 Art. 8
 
-e) Kumulative Anspruchsmöglichkeit und
-Anspruchskonkurrenz
-1 Für jedes Kind besteht höchstens ein Anspruch auf eine ganze Zulage
-derselben Art.
-1bis Für die Kinder landwirtschaftlicher Arbeitnehmer, für die ein Anspruch
+Allgemeine Bestimmungen – Kumulative Anspruchsmöglichkeit und Anspruchskonkurrenz
+1
+Für jedes Kind besteht höchstens ein Anspruch auf eine ganze Zulage derselben Art.
+1bis
+Für die Kinder landwirtschaftlicher Arbeitnehmer, für die ein Anspruch
 auf die Kinderzulagen nach dem Bundesgesetz vom 20. Juni 1952 über die
-Familienzulagen in der Landwirtschaft geltend gemacht werden kann,
-besteht zusätzlich zu den Leistungen nach Bundesrecht der Anspruch auf
+Familienzulagen in der Landwirtschaft geltend gemacht werden kann, besteht zusätzlich zu den Leistungen nach Bundesrecht der Anspruch auf
 einen Ergänzungsbetrag, der der Differenz zwischen der kantonalen und der
 eidgenössischen Zulage entspricht, sofern letztere tiefer ist. Ebenso besteht
 ein Anspruch auf die Geburts- oder Aufnahmezulage.
-2 Die Anspruchskonkurrenz wird durch die Bestimmungen des FamZG und
+2
+Die Anspruchskonkurrenz wird durch die Bestimmungen des FamZG und
 der dazugehörigen Verordnung geregelt.
-3…
+3
+…
 Art. 9
-f) Geltendmachung des Anspruchs
-Um den Anspruch auf Familienzulagen geltend zu machen, muss der
-Bezugsberechtigte der zuständigen Ausgleichskasse ein vollständig
-ausgefülltes Gesuchsformular zustellen.
-2 Der Anspruch kann durch den Bezugsberechtigten oder seinen
-gesetzlichen Vertreter, seinen Ehegatten, seinen eingetragenen Partner,
-seine Eltern oder Grosseltern sowie durch Drittpersonen oder Behörden
-geltend gemacht werden, die gemäss Artikel 12 verlangen können, dass die
-Familienzulagen ihnen ausgerichtet werden.
-3 Es sind alle notwendigen Beweismittel beizubringen.
+Allgemeine Bestimmungen – Geltendmachung des Anspruchs
 1
-
+Um den Anspruch auf Familienzulagen geltend zu machen, muss der Bezugsberechtigte der zuständigen Ausgleichskasse ein vollständig ausgefülltes Gesuchsformular zustellen.
+2
+Der Anspruch kann durch den Bezugsberechtigten oder seinen gesetzlichen Vertreter, seinen Ehegatten, seinen eingetragenen Partner, seine Eltern
+oder Grosseltern sowie durch Drittpersonen oder Behörden geltend gemacht
+werden, die gemäss Artikel 12 verlangen können, dass die Familienzulagen
+ihnen ausgerichtet werden.
+3
+Es sind alle notwendigen Beweismittel beizubringen.
 Art. 10
-
-g) Auskunftspflicht
-
+Allgemeine Bestimmungen – Auskunftspflicht
+1
 Der Bezugsberechtigte hat jede wichtige Änderung zu melden, die einen
 Einfluss auf den Anspruch auf Familienzulagen haben kann.
 Art. 11
-
-h) Ausrichtung der Zulagen
-
-1 Ohne Rücksicht auf die Bezahlung der Beiträge und unter Vorbehalt von
-
+Allgemeine Bestimmungen – Ausrichtung der Zulagen
+1
+Ohne Rücksicht auf die Bezahlung der Beiträge und unter Vorbehalt von
 Artikel 12 dieses Gesetzes werden die Familienzulagen in der Regel dem
 Bezugsberechtigten ausgerichtet.
-
 3
-
-Familienzulagen – G
 
 836.1
 
-2 Auf Verlangen eines Kindes, welches das 18. Altersjahr zurückgelegt hat,
+Familienzulagen – G
+2
 
+Auf Verlangen eines Kindes, welches das 18. Altersjahr zurückgelegt hat,
 können ihm aus triftigen Gründen die Zulagen direkt ausbezahlt werden.
 Art. 12
 
-i) Gewährleistung zweckmässiger Verwendung
-
+Allgemeine Bestimmungen – Gewährleistung zweckmässiger
+Verwendung
+1
 Auf begründetes Gesuch hin können die Familienzulagen einer Drittperson
 oder einer Behörde ausbezahlt werden, wenn der Anspruchsberechtigte sie
 nicht oder voraussichtlich nicht für den Unterhalt des Kindes verwendet.
 Art. 13
 
-j) Nachzahlung nicht bezogener Zulagen
-
-1 Der Anspruch auf Nachzahlung nicht bezogener Zulagen erlischt mit dem
-
-Ablauf von 5 Jahren seit Ende des Monats, für welchen sie geschuldet
-waren.
-2 Reicht der Bezugsberechtigte sein Gesuch später als 24 Monate nach
-Entstehung des Anspruchs ein, so werden die Zulagen lediglich für 24
-Monate vor der Einreichung des Gesuches gewährt. Für eine weitergehende
-Periode werden sie gewährt, sofern der Berechtigte vom
-anspruchsbegründenden Sachverhalt keine Kenntnis haben konnte und sein
-Gesuch innert 12 Monaten nach Kenntnis dieses Sachverhaltes nachreicht.
+Allgemeine Bestimmungen – Nachzahlung nicht bezogener Zulagen
+1
+Der Anspruch auf Nachzahlung nicht bezogener Zulagen erlischt mit dem
+Ablauf von 5 Jahren seit Ende des Monats, für welchen sie geschuldet waren.
+2
+Reicht der Bezugsberechtigte sein Gesuch später als 24 Monate nach Ent stehung des Anspruchs ein, so werden die Zulagen lediglich für 24 Monate
+vor der Einreichung des Gesuches gewährt. Für eine weitergehende Periode
+werden sie gewährt, sofern der Berechtigte vom anspruchsbegründenden
+Sachverhalt keine Kenntnis haben konnte und sein Gesuch innert 12 Monaten nach Kenntnis dieses Sachverhaltes nachreicht.
 Art. 14
 
-k) Rückerstattung unrechtmässig bezogener Zulagen
-
-1 Unrechtmässig bezogene Zulagen sind zurückzuerstatten. Hätte dies eine
-
+Allgemeine Bestimmungen – Rückerstattung unrechtmässig bezogener Zulagen
+1
+Unrechtmässig bezogene Zulagen sind zurückzuerstatten. Hätte dies eine
 grosse Härte zur Folge, so kann bei gutem Glauben auf die Rückforderung
 verzichtet werden.
-2 Der Rückforderungsanspruch verjährt mit Ablauf des Jahres, nachdem die
+2
+Der Rückforderungsanspruch verjährt mit Ablauf des Jahres, nachdem die
 Ausgleichskasse davon Kenntnis erhalten hat, spätestens aber mit Ablauf
-von 5 Jahren seit der Auszahlung der Zulagen. Wird der
-Rückforderungsanspruch aus einer strafbaren Handlung hergeleitet, für
-welche das Strafrecht eine längere Verjährungsfrist festsetzt, so ist diese
-Frist massgebend.
+von 5 Jahren seit der Auszahlung der Zulagen. Wird der Rückforderungsanspruch aus einer strafbaren Handlung hergeleitet, für welche das Strafrecht
+eine längere Verjährungsfrist festsetzt, so ist diese Frist massgebend.
 Art. 15
 
-l) Familienzulagen und Unterhaltsbeiträge
-
+Allgemeine Bestimmungen – Familienzulagen und Unterhaltsbeiträge
+1
 Der Anspruchsberechtigte, der aufgrund eines gerichtlichen Urteils oder
-einer Übereinkunft Unterhaltsbeiträge für ein oder mehrere Kinder
-bezahlen muss, hat die Familienzulagen darüber hinaus zu entrichten.
-Vorbehalten bleibt eine ausdrückliche gegenteilige Anordnung des
-Zivilrichters.
-Art. 16
+einer Übereinkunft Unterhaltsbeiträge für ein oder mehrere Kinder bezahlen
+muss, hat die Familienzulagen darüber hinaus zu entrichten. Vorbehalten
+bleibt eine ausdrückliche gegenteilige Anordnung des Zivilrichters.
 
-2. Die Zulagen
-a) Die Kinderzulage
-1 Die Kinderzulage wird monatlich und vom Beginn des Geburtsmonats
-eines Kindes an bis zum Ablauf des Monats gewährt, in dem es das 16.
-Altersjahr zurückgelegt hat.
 4
-
-Familienzulagen – G
 
 836.1
 
-2 Ist das Kind erwerbsunfähig (Art. 7 ATSG), so wird die Zulage bis zum
+Familienzulagen – G
 
+Art. 16
+Die Zulagen – Die Kinderzulage
+1
+Die Kinderzulage wird monatlich und vom Beginn des Geburtsmonats eines Kindes an bis zum Ablauf des Monats gewährt, in dem es das 16. Altersjahr zurückgelegt hat.
+2
+Ist das Kind erwerbsunfähig (Art. 7 ATSG), so wird die Zulage bis zum
 Ablauf des Monats gewährt, in dem es das 20. Altersjahr vollendet.
 Art. 17
-
-b) Die Ausbildungszulage
-
+Die Zulagen – Die Ausbildungszulage
+1
 Die Ausbildungszulage wird monatlich und vom Ende des Monats an
 gewährt, in dem das Kind das 16. Lebensjahr vollendet, aber nur bis zum
 Abschluss seiner Ausbildung und längstens bis zum Ende des Monats, in
 dem es das 25. Altersjahr zurückgelegt hat.
 Art. 18
 
-c) Die Geburtszulage oder die Zulage bei der Aufnahme
-eines Kindes zur Adoption
-1 Die Geburtszulage oder Zulage bei der Aufnahme eines Kindes zur
-Adoption ist eine einmalige Leistung, die im ersten Falle für jedes nach
-mindestens 23 Wochen Schwangerschaft geborene Kind ausgerichtet wird,
-im zweiten Falle für jedes minderjährige, im Hinblick auf eine Adoption im
+Die Zulagen – Die Geburtszulage oder die Zulage bei der Aufnahme eines Kindes zur Adoption
+1
+Die Geburtszulage oder Zulage bei der Aufnahme eines Kindes zur Adoption ist eine einmalige Leistung, die im ersten Falle für jedes nach mindestens 23 Wochen Schwangerschaft geborene Kind ausgerichtet wird, im
+zweiten Falle für jedes minderjährige, im Hinblick auf eine Adoption im
 Sinne des Schweizerischen Zivilgesetzbuches (ZGB) aufgenommene Kind.
-Keinen Anspruch gibt die Adoption des Kindes der Ehefrau oder des
-Ehemannes.
-2 Die Voraussetzungen der Ausrichtung werden durch das FamZG und die
+Keinen Anspruch gibt die Adoption des Kindes der Ehefrau oder des Ehemannes.
+2
+Die Voraussetzungen der Ausrichtung werden durch das FamZG und die
 dazugehörige Verordnung geregelt.
-Art. 19 1)
-
-d) Höhe der Zulagen
-
-1 Die monatliche Kinderzulage beträgt mindestens:
-
-–
-–
-
-230 Franken für jedes der beiden ersten Kinder;
-250 Franken für das dritte und jedes weitere Kind.
-2 Die monatliche Ausbildungszulage beträgt mindestens:
-– 290 Franken für jedes der beiden ersten Kinder;
-– 310 Franken für das dritte und jedes weitere Kind.
-2bis Für im Ausland wohnende Kinder reduziert sich die Kinder- und
-Ausbildungszulage im Verhältnis zur Kaufkraft im Wohnstaat.
-3 Die Geburts- und die Zulage bei der Aufnahme eines Kindes zur Adoption
+Art. 19
+Die Zulagen – Höhe der Zulagen 1)
+1
+Die monatliche Kinderzulage beträgt mindestens:
+a) 245 Franken für jedes der beiden ersten Kinder;
+b) 265 Franken für das dritte und jedes weitere Kind.
+2
+Die monatliche Ausbildungszulage beträgt mindestens:
+a) 305 Franken für jedes der beiden ersten Kinder;
+b) 325 Franken für das dritte und jedes weitere Kind.
+2bis
+Für im Ausland wohnende Kinder reduziert sich die Kinder- und Ausbildungszulage im Verhältnis zur Kaufkraft im Wohnstaat.
+3
+Die Geburts- und die Zulage bei der Aufnahme eines Kindes zur Adoption
 betragen mindestens 1500 Franken.
-4 Der Staatsrat kann die in diesem Gesetz festgelegten Beträge im
-Einvernehmen mit den interessierten Kreisen erhöhen.
-1) Die in diesem Artikel festgelegten Beträge sind vom Staatsrat nach Absatz 4 im
+1)
 
-Beschluss SGF 836.14 erhöht worden.
-
-Art. 20
-…
-
-e) Teilzulagen
+Die in diesem Artikel festgelegten Beträge sind vom Staatsrat nach Absatz 4 in der Verordnung SGF 836.14 erhöht worden.
 
 5
 
-Familienzulagen – G
-
 836.1
 
-Art. 21
+Familienzulagen – G
+4
 
-3. Der Kreis der Anspruchsberechtigten
-a) Entlöhnte Personen
-1 Anspruch auf Familienzulagen hat jede entlöhnte Person.
-2 Der Zulagenanspruch entsteht und erlischt mit dem Lohnanspruch.
-3 Die Dauer des Anspruchs auf Zulagen nach dem Erlöschen des
-Lohnanspruchs wird durch das FamZG und die dazugehörige Verordnung
-geregelt.
+Der Staatsrat kann die in diesem Gesetz festgelegten Beträge im Einvernehmen mit den interessierten Kreisen erhöhen.
+Art. 20
+
+…
+
+Art. 21
+Der Kreis der Anspruchsberechtigten – Erwerbstätige
+1
+Anspruch auf Familienzulagen haben alle Arbeitnehmenden und Selbstständigerwerbenden.
+2
+Für Arbeitnehmende entsteht und erlischt der Anspruch auf Familienzulagen mit dem Lohnanspruch. Für Selbstständigerwebende entsteht der Anspruch am ersten Tag des Monats, in dem die selbstständige Erwerbstätig keit aufgenommen wird und erlischt am letzten Tag des Monats, in dem sie
+beendet wird.
+3
+Die Dauer des Anspruchs auf Familienzulagen nach dem Erlöschen des
+Lohnanspruchs und die Anspruchskonkurrenz für eine Person, die gleichzeitig sowohl selbstständigerwerbend als auch arbeitnehmend ist, oder Fälle
+unregelmässiger Erwerbstätigkeit werden durch das FamZG und die dazugehörige Verordnung geregelt.
 Art. 22
 
-b) Nichterwerbstätige Personen in bescheidenen Verhältnissen
-
-1 Anspruch auf Familienzulagen haben alle nichterwerbstätigen Personen,
-
+Der Kreis der Anspruchsberechtigten – Nichterwerbstätige Personen in bescheidenen Verhältnissen
+1
+Anspruch auf Familienzulagen haben alle nichterwerbstätigen Personen,
 die im Kanton wohnen und deren massgebendes Einkommen die Grenzen
 nach Artikel 19 Abs. 1 FamZG nicht erreicht.
-2 Der Anspruch auf Familienzulagen entsteht am ersten Tag des Monats, in
+2
+Der Anspruch auf Familienzulagen entsteht am ersten Tag des Monats, in
 welchem die Bedingungen für nichterwerbstätige Personen in bescheidenen
-Verhältnissen erfüllt sind. Er erlischt am letzten Tag des Monats, in
-welchem sie nicht mehr gegeben sind.
-III. Finanzierung
-Art. 23
-
-1. Finanzierung der Familienzulagen
-a) Zugunsten der entlöhnten Personen
-Die Finanzierung der Familienzulagen zugunsten der entlöhnten Personen
-wird gewährleistet durch Barbeiträge der Arbeitgeber, die diesem Gesetz
-unterstellt sind, und der Arbeitnehmerinnen und Arbeitnehmer, deren
-Arbeitgeber nach Artikel 6 des Bundesgesetzes vom 20. Dezember 1946
-über die Alters- und Hinterlassenenversicherung (AHVG) nicht
-beitragspflichtig ist; die Beiträge werden in Prozenten der AHV-pflichtigen
-Löhne festgesetzt.
-Art. 24
-
-b) Zugunsten der nichterwerbstätigen Personen in bescheidenen
-Verhältnissen
-1 Die Finanzierung der Familienzulagen zugunsten der nichterwerbstätigen
-Personen in bescheidenen Verhältnissen wird zur einen Hälfte vom Staat,
-zur anderen Hälfte von den Gemeinden übernommen.
-2 Die Beiträge zu Lasten der Gemeinden werden im Verhältnis zu ihrer
-zivilrechtlichen Bevölkerung, die aufgrund der letzten vom Staatsrat
-erlassenen Zahlen bestimmt wird, aufgeteilt.
+Verhältnissen erfüllt sind. Er erlischt am letzten Tag des Monats, in welchem sie nicht mehr gegeben sind.
+3
+Personen, die als Arbeitnehmende oder Selbständigerwerbende in der AHV
+obligatorisch versichert sind und das Mindesteinkommen nach Artikel 13
+Abs. 3 FamZG nicht erreichen, gelten ebenfalls als nichterwerbstätige Per sonen.
 
 6
 
-Familienzulagen – G
-
-Art. 25
-
 836.1
 
-2. Verwendung der Beiträge
+Familienzulagen – G
 
-Die Beiträge dürfen nur für die Ausrichtung von Familienzulagen, zur
-Deckung der Verwaltungskosten und zur Bildung eines Reservefonds
-verwendet werden.
-IV. Organisation
+3
+
+Finanzierung
+
+Art. 23
+
+Finanzierung der Familienzulagen zugunsten von Erwerbstätigen
+1
+Die Finanzierung der Familienzulagen zugunsten der entlöhnten Personen
+wird gewährleistet durch Barbeiträge der Arbeitgeber, die diesem Gesetz
+unterstellt sind, und der Arbeitnehmerinnen und Arbeitnehmer, deren Arbeitgeber nach Artikel 6 des Bundesgesetzes vom 20. Dezember 1946 über die
+Alters- und Hinterlassenenversicherung (AHVG) nicht beitragspflichtig ist;
+die Beiträge werden in Prozenten der AHV-pflichtigen Löhne festgesetzt.
+2
+Die Finanzierung der Familienzulagen zugunsten der Selbstständigerwerbenden wird durch deren Barbeiträge sichergestellt; diese werden in Prozen ten des Lohns, für den Beiträge an die AHV/IV/EO bezahlt werden müssen,
+jedoch höchstens des in der obligatorischen Unfallversicherung versicherten
+Verdiensts, festgesetzt.
+3
+Auf den Einkommen und den Verdiensten der Arbeitnehmenden und der
+Selbständigerwerbenden wird innerhalb der gleichen Ausgleichskasse der
+gleiche Beitragssatz erhoben.
+Art. 24
+
+Finanzierung der Familienzulagen zugunsten der nichterwerbstätigen Personen in bescheidenen Verhältnissen
+1
+Die Finanzierung der Familienzulagen zugunsten der nichterwerbstätigen
+Personen in bescheidenen Verhältnissen wird zur einen Hälfte vom Staat,
+zur anderen Hälfte von den Gemeinden übernommen.
+2
+Die Beiträge zu Lasten der Gemeinden werden im Verhältnis zu ihrer zivilrechtlichen Bevölkerung, die aufgrund der letzten vom Staatsrat erlassenen Zahlen bestimmt wird, aufgeteilt.
+Art. 25
+Verwendung der Beiträge
+1
+Die Beiträge dürfen nur für die Ausrichtung von Familienzulagen, zur Deckung der Verwaltungskosten und zur Bildung eines Reservefonds verwendet werden.
+4
+
+Organisation
+
 Art. 26
 
-1. Die für die entlöhnten Personen geltende Ordnung
-a) Durchführungsorgane
-Die Durchführung der für die entlöhnte Personen geltenden
-Familienzulagenordnung obliegt den Ausgleichskassen nach Artikel 14
-FamZG.
-Art. 27
-
-b) Zuständigkeiten
-
-1 Die Hauptaufgabe der Durchführungsorgane besteht in der Erhebung der
-
-Beiträge und Auszahlung der Familienzulagen.
-2 Sie können Arbeitgeber mit dieser Auszahlung beauftragen, solange diese
-
-die Bestimmungen des vorliegenden Gesetzes beachten.
-Art. 28
-
-c) Ausgleich zwischen den Kassen
-
+Für die Erwerbstätigen geltende Ordnung – Durchführungsorgane
 1
-
-Um die Lasten, die sich aus der Ausrichtung von Familienzulagen
-ergeben, gleichmässig zu verteilen, wird zwischen den im Kanton tätigen
-Kassen ein angemessener Ausgleich geschaffen.
-2 Der Staatsrat überträgt die Durchführung dieser Aufgabe einer
-privatrechtlichen Organisation, die alle freiburgischen Kassen umfasst.
-3 Fehlt diese, so erlässt er die notwendigen Vorschriften zur Organisation
-und Verwaltung eines kantonalen Fonds, der den gleichen Zweck verfolgt.
-Art. 29
-
-d) Die beruflichen und zwischenberuflichen Kassen –
-Bedingungen für die Anerkennung
-Eine berufliche oder zwischenberufliche Ausgleichskasse kann vom
-Staatsrat anerkannt werden, wenn sie:
-a) von einem oder mehreren beruflichen oder zwischenberuflichen
-Verbänden errichtet wird, die nach den Bestimmungen des
-Schweizerischen Zivilgesetzbuches und des Obligationenrechts
-körperschaftlich organisiert sind;
-b) mindestens 100 freiburgische Arbeitgeber umfasst, die 400
-Lohnbezüger mit 200 anspruchsbegründenden Kindern beschäftigen;
-c) die vom Gesetz oder Staatsrat festgelegten Mindestzulagen ausrichtet;
+Der Vollzug der Familienzulagenordnung für die erwerbstätigen Personen
+obliegt den Ausgleichskassen nach Artikel 14 FamZG.
 
 7
 
-Familienzulagen – G
-
 836.1
 
+Familienzulagen – G
+
+Art. 27
+Für die Erwerbstätigen geltende Ordnung – Zuständigkeiten
+1
+Die Hauptaufgabe der Durchführungsorgane besteht in der Erhebung der
+Beiträge und Auszahlung der Familienzulagen.
+2
+Sie können Arbeitgeber mit dieser Auszahlung beauftragen, solange diese
+die Bestimmungen des vorliegenden Gesetzes beachten.
+Art. 28
+
+Für die Erwerbstätigen geltende Ordnung – Ausgleich zwischen
+den Kassen
+1
+Um die Lasten, die sich aus der Ausrichtung von Familienzulagen ergeben,
+gleichmässig zu verteilen, wird zwischen den im Kanton tätigen Kassen ein
+angemessener Ausgleich geschaffen.
+2
+Der Staatsrat überträgt die Durchführung dieser Aufgabe einer privatrechtlichen Organisation, die alle freiburgischen Kassen umfasst.
+3
+Fehlt diese, so erlässt er die notwendigen Vorschriften zur Organisation
+und Verwaltung eines kantonalen Fonds, der den gleichen Zweck verfolgt.
+Art. 29
+
+Für die Erwerbstätigen geltende Ordnung – Die beruflichen und
+zwischenberuflichen Kassen – Bedingungen für die Anerkennung
+1
+Eine berufliche oder zwischenberufliche Ausgleichskasse kann vom
+Staatsrat anerkannt werden, wenn sie:
+a) von einem oder mehreren beruflichen oder zwischenberuflichen Verbänden errichtet wird, die nach den Bestimmungen des Schweizeri schen Zivilgesetzbuches und des Obligationenrechts körperschaftlich
+organisiert sind;
+b) mindestens 100 freiburgische Mitglieder oder Arbeitgeber umfasst, die
+400 Arbeitnehmende mit mindestens 200 anspruchsbegründenden Kindern beschäftigen.
+c) die vom Gesetz oder Staatsrat festgelegten Mindestzulagen ausrichtet;
 d) für eine gesunde Verwaltung Gewähr bietet.
 Art. 30
 Anerkennungsverfahren
-Verbände, die eine Ausgleichskasse anerkennen lassen wollen, haben dem
-Staatsrat ein schriftliches Gesuch zu unterbreiten und die Statuten der
-Kasse beizulegen.
-Art. 31
-
-Auflösung und Entzug der Anerkennung
-
 1
+Verbände, die eine Ausgleichskasse anerkennen lassen wollen, haben dem
+Staatsrat ein schriftliches Gesuch zu unterbreiten und die Statuten der Kasse
+beizulegen.
 
-Der Beschluss, eine Kasse aufzulösen, muss vom zuständigen Organ
-gefasst und unverzüglich dem Staatsrat mitgeteilt werden, der das
-Auflösungsdatum festsetzt.
-2 Kann eine in Artikel 29 genannte Bedingung nicht mehr auf Dauer erfüllt
+8
+
+836.1
+
+Familienzulagen – G
+
+Art. 31
+Auflösung und Entzug der Anerkennung
+1
+Der Beschluss, eine Kasse aufzulösen, muss vom zuständigen Organ gefasst und unverzüglich dem Staatsrat mitgeteilt werden, der das Auflösungsdatum festsetzt.
+2
+Kann eine in Artikel 29 genannte Bedingung nicht mehr auf Dauer erfüllt
 werden oder haben die Organe einer Ausgleichskasse wiederholt schwere
 Pflichtverletzungen begangen, so wird ihr die Anerkennung entzogen; die
 Kasse wird durch den Staatsrat aufgelöst.
-3 Der Saldo wird in jedem Fall einem von der kantonalen Ausgleichskasse
+3
+Der Saldo wird in jedem Fall einem von der kantonalen Ausgleichskasse
 für Familienzulagen verwalteten Fonds zugunsten des Kostenausgleichs
 zwischen den Kassen zugewiesen. Vorbehalten bleibt die Zuweisung dieses
 Saldos an eine Kasse wegen Fusion mit der anderen Kasse oder wegen
 Übernahme der anderen Kasse.
 Art. 32
 Kontrolle und Revision
-Die Kassen stellen der für Sozialhilfe zuständigen Direktion 1) (die
-Direktion) den jährlichen Geschäftsbericht, die Jahresrechnung und den
-Revisorenbericht zu.
-2 Die Kassen müssen jedes Jahr von einem neutralen Revisionsorgan
-kontrolliert werden.
-3 Die Direktion kann den Revisorenorganen alle ihr notwendig
-erscheinenden Instruktionen erteilen.
 1
-
-1) Heute: Direktion für Gesundheit und Soziales.
-
+Die Kassen stellen der für Sozialhilfe zuständigen Direktion 2) (die Direktion) den jährlichen Geschäftsbericht, die Jahresrechnung und den Revisorenbericht zu.
+2
+Die Kassen müssen jedes Jahr von einem neutralen Revisionsorgan
+kontrolliert werden.
+3
+Die Direktion kann den Revisorenorganen alle ihr notwendig erscheinen den Instruktionen erteilen.
 Art. 33
 
-e) Die kantonale Kasse – Rechtsstellung
-
+Für die Erwerbstätigen geltende Ordnung – Die kantonale Kasse – Rechtsstellung
 1
-
-Die kantonale Ausgleichskasse für Familienzulagen ist eine autonome
-juristische Person öffentlichen Rechts, die der Kantonalen
-Sozialversicherungsanstalt administrativ zugewiesen ist.
-2 Sie wird vom Staatsrat auf dem Reglementsweg errichtet.
+Die kantonale Ausgleichskasse für Familienzulagen ist eine autonome juristische Person öffentlichen Rechts, die der Kantonalen Sozialversiche rungsanstalt administrativ zugewiesen ist.
+2
+Sie wird vom Staatsrat auf dem Reglementsweg errichtet.
 Art. 34
-
 Obligatorischer Anschluss
-
+1
 Der kantonalen Ausgleichskasse für Familienzulagen werden obligatorisch
 angeschlossen:
+a) die Arbeitgeber der landwirtschaftlichen Arbeitnehmer, die dem Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft (FLG) unterstellt sind;
 
-8
+2)
 
-Familienzulagen – G
+Heute: Direktion für Gesundheit und Soziales.
+
+9
 
 836.1
 
-a) die Arbeitgeber der landwirtschaftlichen Arbeitnehmer, die dem
-Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der
-Landwirtschaft (FLG) unterstellt sind;
-b) die öffentlich-rechtlichen Körperschaften (Kanton, Gemeinden,
-Pfarreien) und die von ihnen abhängigen Einrichtungen, sofern sie nicht
+Familienzulagen – G
+
+b)
+
+c)
+
+die öffentlich-rechtlichen Körperschaften (Kanton, Gemeinden, Pfarreien) und die von ihnen abhängigen Einrichtungen, sofern sie nicht
 einer anderen Kasse angeschlossen bleiben;
-c) die Arbeitgeber, die nicht einer Kasse für Familienzulagen nach Artikel
-14 Bst. a oder c FamZG angeschlossen sind.
+Arbeitgeber und Selbstständigerwerbende, die keiner Kasse für Familienzulagen nach Artikel 14 Bst. a oder c FamZG angeschlossen sind.
+
 Art. 35
-
-f) Zentralregister
-
-1 Die Kantonale Sozialversicherungsanstalt ist für die Erfassungskontrolle
-
-aller Arbeitgeber verantwortlich, die diesem Gesetz unterstellt sind.
-2 Die anerkannten beruflichen und zwischenberuflichen Kassen stellen ihr
-
-ein Mitgliederverzeichnis zu und melden regelmässig die eingetretenen
-Änderungen.
-Art. 36
-
-g) Freizügigkeit
-
-1 Die Freizügigkeit zwischen den Kassen ist unter Vorbehalt von Artikel 34
-
-gewährleistet.
-Das Ausführungsreglement bestimmt die Frist und die Einzelheiten,
-welche beim Übertritt von einer Kasse in eine andere zu beachten sind.
-
+Für die Erwerbstätigen geltende Ordnung – Zentralregister
+1
+Die Kantonale Sozialversicherungsanstalt ist verantwortlich für die
+Kontrolle der Mitgliedschaft der Arbeitgeber und der Selbstständigerwerbenden, die diesem Gesetz unterstellt sind.
 2
-
+Die anerkannten beruflichen und zwischenberuflichen Kassen stellen ihr
+ein Mitgliederverzeichnis zu und melden regelmässig die eingetretenen Änderungen.
+Art. 36
+Für die Erwerbstätigen geltende Ordnung – Freizügigkeit
+1
+Die Freizügigkeit zwischen den Kassen ist unter Vorbehalt von Artikel 34
+gewährleistet.
+2
+Das Ausführungsreglement bestimmt die Frist und die Einzelheiten, welche beim Übertritt von einer Kasse in eine andere zu beachten sind.
 Art. 37
-
-h) Steuerfreiheit
-
-1 Die anerkannten beruflichen und zwischenberuflichen Ausgleichskassen
-
-sowie die kantonale Ausgleichskasse für Familienzulagen sind für die
-direkten Kantons- und Gemeindesteuern von der Steuerpflicht befreit.
-2 Die den Kassen entrichteten Beiträge gelten als abziehbare Unkosten nach
+Für die Erwerbstätigen geltende Ordnung – Steuerfreiheit
+1
+Die anerkannten beruflichen und zwischenberuflichen Ausgleichskassen
+sowie die kantonale Ausgleichskasse für Familienzulagen sind für die direk ten Kantons- und Gemeindesteuern von der Steuerpflicht befreit.
+2
+Die den Kassen entrichteten Beiträge gelten als abziehbare Unkosten nach
 dem Gesetz über die direkten Kantonssteuern.
 Art. 38
 
-2. Die für nichterwerbstätige Personen in bescheidenen
-Verhältnissen geltende Ordnung
+Die für nichterwerbstätige Personen in bescheidenen Verhältnissen geltende Ordnung
+1
 Die Durchführung der für nichterwerbstätige Personen in bescheidenen
 Verhältnissen geltenden Familienzulagenordnung obliegt der kantonalen
 Ausgleichskasse für Familienzulagen.
-V. Rechtspflege
-Art. 39
-1. Rechtsmittel
-1 Bei den Kassen kann innert dreissig Tagen nach Mitteilung gegen deren
-Verfügungen Einsprache erhoben werden. Die Einsprache muss schriftlich
-9
-
-Familienzulagen – G
-
-836.1
-
-eingelegt und kurz begründet werden sowie die Anträge des Einsprechers
-enthalten. Die Einsprache kann auch im Protokoll eines persönlichen
-Gesprächs, das vom Einsprecher unterzeichnet werden muss, festgehalten
-werden.
-1bis Gegen die Einspracheentscheide ist die Beschwerde an das
-Kantonsgericht zulässig.
-2 Jeder Streitfall, der die Anwendung dieses Gesetzes betrifft und nicht
-Gegenstand einer Verfügung bilden kann, kann auf dem Klageweg direkt
-vor das Kantonsgericht gebracht werden.
-Art. 40
-2. Rechtsmittelbefugnis
-Wer durch eine Verfügung oder einen Streitfall betroffen ist und ein
-schützenswertes Interesse daran hat, dass sie aufgehoben, geändert oder
-darüber entschieden wird, ist befugt, eine Beschwerde oder Klage
-einzureichen.
-2 Das gleiche Recht haben unter denselben Bedingungen die in Artikel 9
-Absatz 2 genannten Personen.
-1
-
-Art. 41
-…
-
-3. Rechtskraft und Vollstreckung
-
-VI. Strafbestimmungen
-Art. 42
-
-1. Übertretungen und Vergehen
-
-1 Mit Busse wird bestraft, wer:
-
-a) in Verletzung seiner Auskunftspflicht wissentlich oder grobfahrlässig
-unwahre Auskunft erteilt oder die Auskunft verweigert;
-b) sich einer von der zuständigen Behörde angeordneten Kontrolle
-widersetzt oder diese auf andere Weise verunmöglicht;
-c) die vorgeschriebenen Formulare nicht oder nicht wahrheitsgetreu
-ausfüllt.
-2 Für Verstösse gegen das Bundesrecht gilt der Artikel 23 FamZG.
-Art. 43
-
-2. Verfolgung und Beurteilung
-
-Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
 
 10
 
-Familienzulagen – G
-
 836.1
 
-VII. Übergangs- und Schlussbestimmungen
-Art. 44
-1. Ersatzrecht
-1 Für alles, was im vorliegenden Gesetz nicht ausdrücklich geregelt ist,
-wird auf die Bestimmungen der Bundesgesetzgebung über die
-Familienzulagen verwiesen.
-2 Vorbehalten bleiben Sonderregelungen oder Vereinbarungen über
-Kompetenzkonflikte, die der Staatsrat ermächtigt ist zu erlassen oder mit
-anderen Kantonen abzuschliessen.
-Art. 45
+Familienzulagen – G
 
-2. Übergangsrecht
-a) Beitrittsaufschub
+5
 
-...
-Art. 46
+Rechtspflege
 
-b) Hängige Streitfälle
-
-Das bisherige Recht bleibt für Streitfälle anwendbar, die beim Inkrafttreten
-dieses Gesetzes hängig sind.
-Art. 47
-
-c) Wohlerworbene Rechte
-
+Art. 39
+Rechtsmittel
 1
+Bei den Kassen kann innert dreissig Tagen nach Mitteilung gegen deren
+Verfügungen Einsprache erhoben werden. Die Einsprache muss schriftlich
+eingelegt und kurz begründet werden sowie die Anträge des Einsprechers
+enthalten. Die Einsprache kann auch im Protokoll eines persönlichen Gesprächs, das vom Einsprecher unterzeichnet werden muss, festgehalten werden.
+1bis
+Gegen die Einspracheentscheide ist die Beschwerde an das Kantonsgericht zulässig.
+2
+Jeder Streitfall, der die Anwendung dieses Gesetzes betrifft und nicht Gegenstand einer Verfügung bilden kann, kann auf dem Klageweg direkt vor
+das Kantonsgericht gebracht werden.
+Art. 40
+Rechtsmittelbefugnis
+1
+Wer durch eine Verfügung oder einen Streitfall betroffen ist und ein schützenswertes Interesse daran hat, dass sie aufgehoben, geändert oder darüber
+entschieden wird, ist befugt, eine Beschwerde oder Klage einzureichen.
+2
+Das gleiche Recht haben unter denselben Bedingungen die in Artikel 9 Absatz 2 genannten Personen.
+Art. 41
+6
 
-Berufliche oder zwischenberufliche Ausgleichskassen, die beim
-Inkrafttreten dieses Gesetzes schon anerkannt waren, bleiben im Genuss
-des erworbenen Rechts und können weiterhin tätig sein, selbst wenn sie die
-nach dem neuen Recht geltenden Anerkennungsbedingungen nicht mehr
-erfüllen.
-2 Kinder unter 16 Jahren, die vor Inkrafttreten dieses Gesetzes am 1. Januar
-2009 Anspruch auf Ausbildungszulagen hatten, bleiben im Genuss des
-erworbenen Rechts.
-Art. 48
+…
 
-3. Aufhebung
+Strafbestimmungen
 
-Das Gesetz vom 14. Februar 1945 betreffend die Schaffung einer
-kantonalen Ausgleichskasse für Familienzulagen an die Lohnbezüger wird
-aufgehoben.
-Art. 49
-
-4. Vollzug
-
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes und dem Erlass der
-erforderlichen Ausführungsbestimmungen beauftragt.
-Art. 50
-
-5. Inkrafttreten
-
-Der Staatsrat bestimmt das Datum des Inkrafttretens dieses Gesetzes. 1)
-1) Datum des Inkrafttretens: 1. März 1991 (StRB 29.1.1991).
+Art. 42
+Übertretungen und Vergehen
+1
+Mit Busse wird bestraft, wer:
+a) in Verletzung seiner Auskunftspflicht wissentlich oder grobfahrlässig
+unwahre Auskunft erteilt oder die Auskunft verweigert;
+b) sich einer von der zuständigen Behörde angeordneten Kontrolle widersetzt oder diese auf andere Weise verunmöglicht;
+c) die vorgeschriebenen Formulare nicht oder nicht wahrheitsgetreu ausfüllt.
+2
+Für Verstösse gegen das Bundesrecht gilt der Artikel 23 FamZG.
+Art. 43
+Verfolgung und Beurteilung
+1
+Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
 
 11
 
+836.1
+
 Familienzulagen – G
+
+7
+
+Übergangs- und Schlussbestimmungen
+
+Art. 44
+Ersatzrecht
+1
+Für alles, was im vorliegenden Gesetz nicht ausdrücklich geregelt ist, wird
+auf die Bestimmungen der Bundesgesetzgebung über die Familienzulagen
+verwiesen.
+2
+Vorbehalten bleiben Sonderregelungen oder Vereinbarungen über Kompetenzkonflikte, die der Staatsrat ermächtigt ist zu erlassen oder mit anderen
+Kantonen abzuschliessen.
+Art. 45
+
+…
+
+Art. 46
+Übergangsrecht – Hängige Streitfälle
+1
+Das bisherige Recht bleibt für Streitfälle anwendbar, die beim Inkrafttreten
+dieses Gesetzes hängig sind.
+Art. 47
+Übergangsrecht – Wohlerworbene Rechte
+1
+Berufliche oder zwischenberufliche Ausgleichskassen, die beim Inkrafttreten dieses Gesetzes schon anerkannt waren, bleiben im Genuss des erworbenen Rechts und können weiterhin tätig sein, selbst wenn sie die nach dem
+neuen Recht geltenden Anerkennungsbedingungen nicht mehr erfüllen.
+2
+Kinder unter 16 Jahren, die vor Inkrafttreten dieses Gesetzes am 1. Januar
+2009 Anspruch auf Ausbildungszulagen hatten, bleiben im Genuss des erworbenen Rechts.
+Art. 48
+Aufhebung
+1
+Das Gesetz vom 14. Februar 1945 betreffend die Schaffung einer kantonalen Ausgleichskasse für Familienzulagen an die Lohnbezüger wird aufgehoben.
+
+12
 
 836.1
 
-12
+Familienzulagen – G
+
+Art. 49
+Vollzug
+1
+Der Staatsrat wird mit dem Vollzug dieses Gesetzes und dem Erlass der erforderlichen Ausführungsbestimmungen beauftragt.
+Art. 50
+Inkrafttreten
+1
+Der Staatsrat bestimmt das Datum des Inkrafttretens dieses Gesetzes. 3)
+
+3)
+
+Datum des Inkrafttretens: 1. März 1991 (StRB 29.01.1991).
+
+13
+
+836.1
+
+Familienzulagen – G
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+26.09.1990
+25.09.1991
+25.09.1991
+25.09.1991
+23.11.1994
+23.11.1994
+14.11.1997
+15.09.1998
+15.09.1998
+06.06.2000
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+10.02.2004
+13.01.2006
+12.05.2006
+26.06.2006
+26.06.2006
+06.10.2006
+14.11.2007
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+16.11.2009
+31.05.2010
+12.06.2012
+12.06.2012
+12.06.2012
+12.06.2012
+
+Berührtes Element
+Erlass
+Art. 39
+Art. 40
+Art. 41
+Art. 39
+Art. 40
+Art. 8
+Art. 6
+Art. 24
+Art. 37
+Art. 31
+Art. 32
+Art. 33
+Art. 34
+Art. 35
+Art. 8
+Art. 12
+Art. 18
+Art. 7
+Art. 9
+Art. 42
+Art. 39
+Ingress
+Art. 2
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
+Art. 23
+Art. 26
+Art. 27
+Art. 28
+Art. 32
+Art. 34
+Art. 42
+Art. 44
+Art. 47
+Art. 24
+Art. 43
+Art. 1
+Art. 2
+Art. 3
+Art. 6
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+14
+
+Inkrafttreten
+01.03.1991
+01.01.1992
+01.01.1992
+01.01.1992
+01.04.1995
+01.04.1995
+01.03.1998
+01.01.1999
+01.01.1999
+01.01.2001
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.04.2004
+01.03.1991
+01.07.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Quelle (ASF seit 2002)
+BL/AGS 1990 f 428 / d 436
+BL/AGS 1991 f 448 / d 455
+AGS 1991 d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1994 f 596 / d 601
+AGS 1994 d 601
+BL/AGS 1997 f 522 / d 530
+BL/AGS 1998 f 452 / d 459
+BL/AGS 1998 f 452 / d 459
+BL/AGS 2000 f 267 / d 159
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2004_021
+2006/2 (f)
+2006_036
+2006_058
+2006_058
+2006_120
+2007_107 + 2008_001
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2008_117
+2009_123
+2010_066
+2012_050
+2012_050
+2012_050
+2012_050
+
+836.1
+
+Familienzulagen – G
+Beschluss
+12.06.2012
+12.06.2012
+12.06.2012
+12.06.2012
+12.06.2012
+12.06.2012
+12.06.2012
+
+Berührtes Element
+Art. 21
+Art. 22
+Art. 23
+Art. 26
+Art. 29
+Art. 34
+Art. 35
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Quelle (ASF seit 2002)
+2012_050
+2012_050
+2012_050
+2012_050
+2012_050
+2012_050
+2012_050
+
+Inkrafttreten
+01.03.1991
+01.01.2009
+01.01.2013
+01.01.2009
+01.01.2013
+01.01.2013
+01.01.2009
+01.01.1999
+01.01.2009
+01.01.2013
+01.01.2007
+01.01.2009
+01.03.1998
+01.04.2004
+01.01.2009
+01.01.2007
+01.03.1991
+01.01.2009
+01.01.2009
+01.07.2006
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2013
+01.01.2009
+01.01.2013
+01.01.2009
+01.01.2013
+01.01.1999
+01.01.2011
+01.01.2009
+01.01.2013
+01.01.2009
+01.01.2009
+01.01.2013
+01.01.2003
+01.01.2003
+
+Quelle (ASF seit 2002)
+BL/AGS 1990 f 428 / d 436
+2008_117
+2012_050
+2008_117
+2012_050
+2012_050
+2008_117
+BL/AGS 1998 f 452 / d 459
+2008_117
+2012_050
+2006_058
+2008_117
+BL/AGS 1997 f 522 / d 530
+2004_021
+2008_117
+2006_058
+2006/2 (f)
+2008_117
+2008_117
+2006_036
+2008_117
+2008_117
+2008_117
+2008_117
+2012_050
+2008_117
+2012_050
+2008_117
+2012_050
+BL/AGS 1998 f 452 / d 459
+2009_123
+2008_117
+2012_050
+2008_117
+2008_117
+2012_050
+2002_120
+2002_120
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Ingress
+Art. 1
+Art. 2
+Art. 2
+Art. 3
+Art. 5
+Art. 6
+Art. 6
+Art. 6
+Art. 7
+Art. 7
+Art. 8
+Art. 8
+Art. 8
+Art. 9
+Art. 12
+Art. 16
+Art. 17
+Art. 18
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 21
+Art. 22
+Art. 22
+Art. 23
+Art. 23
+Art. 24
+Art. 24
+Art. 26
+Art. 26
+Art. 27
+Art. 28
+Art. 29
+Art. 31
+Art. 32
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+26.09.1990
+08.10.2008
+12.06.2012
+08.10.2008
+12.06.2012
+12.06.2012
+08.10.2008
+15.09.1998
+08.10.2008
+12.06.2012
+26.06.2006
+08.10.2008
+14.11.1997
+10.02.2004
+08.10.2008
+26.06.2006
+13.01.2006
+08.10.2008
+08.10.2008
+12.05.2006
+08.10.2008
+08.10.2008
+08.10.2008
+08.10.2008
+12.06.2012
+08.10.2008
+12.06.2012
+08.10.2008
+12.06.2012
+15.09.1998
+16.11.2009
+08.10.2008
+12.06.2012
+08.10.2008
+08.10.2008
+12.06.2012
+14.11.2002
+14.11.2002
+
+15
+
+836.1
+
+Familienzulagen – G
+Berührtes Element
+Art. 32
+Art. 33
+Art. 34
+Art. 34
+Art. 34
+Art. 35
+Art. 35
+Art. 37
+Art. 39
+Art. 39
+Art. 39
+Art. 40
+Art. 40
+Art. 41
+Art. 42
+Art. 42
+Art. 43
+Art. 44
+Art. 47
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+08.10.2008
+14.11.2002
+14.11.2002
+08.10.2008
+12.06.2012
+14.11.2002
+12.06.2012
+06.06.2000
+25.09.1991
+23.11.1994
+14.11.2007
+25.09.1991
+23.11.1994
+25.09.1991
+06.10.2006
+08.10.2008
+31.05.2010
+08.10.2008
+08.10.2008
+
+16
+
+Inkrafttreten
+01.01.2009
+01.01.2003
+01.01.2003
+01.01.2009
+01.01.2013
+01.01.2003
+01.01.2013
+01.01.2001
+01.01.1992
+01.04.1995
+01.01.2008
+01.01.1992
+01.04.1995
+01.01.1992
+01.01.2007
+01.01.2009
+01.01.2011
+01.01.2009
+01.01.2009
+
+Quelle (ASF seit 2002)
+2008_117
+2002_120
+2002_120
+2008_117
+2012_050
+2002_120
+2012_050
+BL/AGS 2000 f 267 / d 159
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1994 f 596 / d 601
+2007_107 + 2008_001
+AGS 1991 d 455
+AGS 1994 d 601
+BL/AGS 1991 f 448 / d 455
+2006_120
+2008_117
+2010_066
+2008_117
+2008_117
