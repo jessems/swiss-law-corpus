@@ -4,22 +4,23 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/821"
 title: "Ordonnance du 23 novembre 2011 concernant les éléments de protection industrielle et les éléments mobiles applicables à l'importation de produits agricoles transformés"
 lang: "fr"
-version: "2012-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20120201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-821-20120201-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-821-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 632.111.722
 Ordonnance
-concernant les éléments de protection industrielle
-et les éléments mobiles applicables à l’importation
-de produits agricoles transformés
-du 23 novembre 2011 (Etat le 1er février 2012)
+concernant les éléments de protection industrielle et les
+éléments mobiles applicables à l’importation de produits
+agricoles transformés
+du 23 novembre 2011 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
-vu les art. 1 et 10 de la loi fédérale du 13 décembre 1974 sur l’importation
-et l’exportation de produits agricoles transformés1,
+vu les art. 1 et 10 de la loi fédérale du 13 décembre 1974 sur l’importation et
+l’exportation de produits agricoles transformés1,
 arrête:
+
 Art. 1
 
 Principe
@@ -39,7 +40,8 @@ Fixation des éléments mobiles
 
 1 Les éléments mobiles sont fixés par le Département fédéral des finances (DFF) en
 
-accord avec le Département fédéral de l’économie (DFE).
+accord avec le Département fédéral de l’économie, de la formation et de la recherche
+(DEFR)2.
 2 Ils sont vérifiés une fois par an et nouvellement fixés s’il y a lieu, à moins que des
 
 variations importantes de prix ou une modification des droits de douane perçus sur
@@ -52,15 +54,16 @@ membres de l’UE et bénéficiant d’un traitement préférentiel
 1 L’élément mobile applicable aux importations provenant d’Etats membres de l’UE
 et bénéficiant d’un traitement préférentiel est calculé conformément aux dispositions
 figurant dans le tableau IV du protocole no 2 du 22 juillet 1972 concernant certains
-produits agricoles transformés2.
-2 En accord avec le DFE, le DFF peut adapter à titre provisoire les éléments mobiles,
+produits agricoles transformés3.
 
-en se fondant sur la différence entre les prix suisses et ceux du marché de l’UE ou
-sur une modification des droits de douane perçus sur les produits de base correspondants; il veille à ce que les montants de base figurant dans le tableau IV du protocole
 RO 2011 5927
 1
 RS 632.111.72
 2
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+3
 RS 0.632.401.2
 
 1
@@ -69,12 +72,16 @@ RS 0.632.401.2
 
 Tarif douanier suisse
 
-no 2 du 22 juillet 1972 concernant certains produits agricoles transformés ne soient
-pas dépassés.
+2 En accord avec le DEFR, le DFF peut adapter à titre provisoire les éléments mo-
+
+biles, en se fondant sur la différence entre les prix suisses et ceux du marché de l’UE
+ou sur une modification des droits de douane perçus sur les produits de base correspondants; il veille à ce que les montants de base figurant dans le tableau IV du
+protocole no 2 du 22 juillet 1972 concernant certains produits agricoles transformés
+ne soient pas dépassés.
 Art. 5
 
-Calcul des éléments mobiles pour les importations autres
-que celles provenant d’Etats membres de l’UE et bénéficiant
+Calcul des éléments mobiles pour les importations autres que
+celles provenant d’Etats membres de l’UE et bénéficiant
 d’un traitement préférentiel
 
 1 Pour les importations autres que celles provenant d’Etats membres de l’UE et
@@ -94,7 +101,7 @@ des parts moyennes de produits de base contenues dans le produit transformé
 
 pour le calcul des éléments mobiles ne doit pas dépasser les droits de douane perçus
 à l’importation des produits de base concernés, à moins que les intérêts de l’économie suisse n’exigent des éléments mobiles plus élevés.
-3 Le DFE procède au relevé des prix représentatifs des produits de base pour le
+3 Le DEFR procède au relevé des prix représentatifs des produits de base pour le
 
 calcul des éléments mobiles.
 4 Le prix de la farine de blé tendre sur le marché mondial est calculé sur la base du
@@ -104,7 +111,8 @@ prix du blé tendre sur le marché mondial.
 
 entre les prix suisses et étrangers des produits de base correspond aux droits perçus à
 l’importation des œufs en coquille du no 0407.2110, de l’huile de tournesol ou de
-carthame du no 1512.1998 et du sucre cristallisé du no 1701.9999 du tarif des douanes.
+carthame du no 1512.1998 et du sucre cristallisé du no 1701.9999 du tarif des
+douanes.
 Art. 6
 
 Publication
@@ -117,16 +125,16 @@ Art. 7
 Abrogation du droit en vigueur
 
 L’ordonnance du 22 décembre 2004 concernant les éléments de protection industrielle et les éléments mobiles applicables à l’importation de produits agricoles
-transformés3 est abrogée.
+transformés4 est abrogée.
 
-3
+4
 
 2
 
 [RO 2005 523, 2006 2861, 2010 3543]
 
 Eléments de protection industrielle et éléments mobiles applicables à
-l’importation de produits agricoles transformés
+l’importation de produits agricoles transformés. O
 
 Art. 8
 
@@ -209,8 +217,8 @@ brut
 
 Graisse végétale
 
-Pommes de terre
-à l’état frais
+Pommes de terre à
+l’état frais
 
 Œufs
 
@@ -241,8 +249,8 @@ suisses
 Elément de protection
 industrielle
 
-Eléments de protection industrielle et recettes standard
-applicables
+Eléments de protection industrielle et recettes
+standard applicables
 
 Quantité de produits de base en kilos par 100 kg de poids du produit fini
 
@@ -413,13 +421,13 @@ No du tarif
 des douanes
 suisses
 
-Pommes de terre
-à l’état frais
+Pommes de terre à
+l’état frais
 
 632.111.722
 
 Eléments de protection industrielle et éléments mobiles applicables à
-l’importation de produits agricoles transformés
+l’importation de produits agricoles transformés. O
 
 Quantité de produits de base en kilos par 100 kg de poids du produit fini
 
@@ -577,8 +585,8 @@ brut
 
 Graisse végétale
 
-Pommes de terre
-à l’état frais
+Pommes de terre à
+l’état frais
 
 Œufs
 
@@ -836,13 +844,13 @@ No du tarif
 des douanes
 suisses
 
-Pommes de terre
-à l’état frais
+Pommes de terre à
+l’état frais
 
 632.111.722
 
 Eléments de protection industrielle et éléments mobiles applicables à
-l’importation de produits agricoles transformés
+l’importation de produits agricoles transformés. O
 
 Quantité de produits de base en kilos par 100 kg de poids du produit fini
 
@@ -1041,8 +1049,8 @@ brut
 
 Graisse végétale
 
-Pommes de terre
-à l’état frais
+Pommes de terre à
+l’état frais
 
 Œufs
 
@@ -1277,13 +1285,13 @@ No du tarif
 des douanes
 suisses
 
-Pommes de terre
-à l’état frais
+Pommes de terre à
+l’état frais
 
 632.111.722
 
 Eléments de protection industrielle et éléments mobiles applicables à
-l’importation de produits agricoles transformés
+l’importation de produits agricoles transformés. O
 
 Quantité de produits de base en kilos par 100 kg de poids du produit fini
 
@@ -1424,8 +1432,8 @@ brut
 
 Graisse végétale
 
-Pommes de terre
-à l’état frais
+Pommes de terre à
+l’état frais
 
 Œufs
 
@@ -1625,13 +1633,13 @@ No du tarif
 des douanes
 suisses
 
-Pommes de terre
-à l’état frais
+Pommes de terre à
+l’état frais
 
 632.111.722
 
 Eléments de protection industrielle et éléments mobiles applicables à
-l’importation de produits agricoles transformés
+l’importation de produits agricoles transformés. O
 
 Quantité de produits de base en kilos par 100 kg de poids du produit fini
 
