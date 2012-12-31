@@ -4,8 +4,8 @@ sr: "413.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/157"
 title: "Ordonnance du 2 février 2011 relative à l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse d'être admis aux hautes écoles universitaires"
 lang: "fr"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/157/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-157-20120401-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/157/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-157-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance
 relative à l’examen complémentaire permettant aux titulaires
 d’un certificat fédéral de maturité professionnelle
 d’être admis aux hautes écoles universitaires
-du 2 février 2011 (Etat le 1er avril 2012)
+du 2 février 2011 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 39, al. 2, de la loi du 4 octobre 1991 sur les EPF1,
@@ -165,9 +165,9 @@ la répartition des disciplines si l’examen est présenté en deux sessions.
 
 Commission fédérale de la maturité professionnelle et la Conférence des recteurs des
 universités suisses.
-3 Les directives sont soumises à l’approbation du Département fédéral de l’intérieur,
+3 Les directives sont soumises à l’approbation du Département fédéral de
+l’économie, de la formation et de la recherche7 et du comité de la CDIP.
 
-du Département fédéral de l’économie et du comité de la CDIP.
 Art. 7
 
 Disciplines faisant l’objet d’un examen
@@ -229,6 +229,18 @@ seule session (examen complet) ou réparti sur deux sessions (examens partiels).
 2 L’examen présenté dans une école de maturité l’est en une seule session (examen
 
 complet).
+
+7
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+3
+
+413.14
+
+Ecole moyenne
+
 Art. 10
 
 Notes, total des points et pondération des notes
@@ -237,13 +249,6 @@ Notes, total des points et pondération des notes
 
 en demi-notes. La meilleure note est 6, la plus mauvaise est 1; les notes en dessous
 de 4 sanctionnent des résultats insuffisants.
-
-3
-
-413.14
-
-Ecole moyenne
-
 2 Les notes des épreuves orales sont attribuées conjointement par l’expert et par
 
 l’examinateur. Dans les disciplines soumises à deux épreuves, la note finale est la
@@ -296,7 +301,7 @@ Sanctions, décision, certificat, dérogations et recours
 Les dispositions ci-après régissent par analogie les sanctions, la décision, le certificat, les dérogations en faveur notamment de personnes handicapées et les recours:
 a.
 
-l’ordonnance du 7 décembre 1998 sur l’examen suisse de maturité7, si
+l’ordonnance du 7 décembre 1998 sur l’examen suisse de maturité8, si
 l’examen complémentaire est présenté devant la Commission suisse de
 maturité;
 
@@ -315,8 +320,7 @@ l’examen en deux sessions, il peut repasser une fois chaque partie de l’exam
 2 Les disciplines dans lesquelles il a obtenu au moins la note 5 lors de la première
 
 tentative sont considérées comme acquises.
-
-7
+8
 
 4
 
@@ -336,7 +340,7 @@ Abrogation du droit en vigueur
 413.14
 
 L’ordonnance du 19 décembre 2003 relative à la reconnaissance des certificats de
-maturité professionnelle pour l’admission aux hautes écoles universitaires8 est
+maturité professionnelle pour l’admission aux hautes écoles universitaires9 est
 abrogée.
 Art. 15
 
@@ -356,7 +360,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2012.
 
-8
+9
 
 [RO 2004 629]
 

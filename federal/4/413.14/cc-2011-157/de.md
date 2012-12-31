@@ -4,8 +4,8 @@ sr: "413.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/157"
 title: "Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen"
 lang: "de"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/157/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-157-20120401-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/157/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-157-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen
 und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses
 zu den universitären Hochschulen
-vom 2. Februar 2011 (Stand am 1. April 2012)
+vom 2. Februar 2011 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 39 Absatz 2 des ETH-Gesetzes vom 4. Oktober 19911
@@ -124,7 +124,6 @@ Richtlinien
 1 Die Schweizerische Maturitätskommission erlässt in Ergänzung zu dieser Verord-
 
 nung Richtlinien. Diese regeln insbesondere:
-a.
 
 4
 5
@@ -132,14 +131,9 @@ a.
 
 2
 
+a.
+
 die Einzelheiten über die Zulassung;
-
-SR 413.12
-AS 2012 3625
-SR 172.044.13
-
-Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines
-eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen
 
 b.
 
@@ -148,6 +142,12 @@ die Prüfungsziele und -inhalte für die einzelnen Fächer;
 c.
 
 das Prüfungsverfahren und die Beurteilungskriterien;
+SR 413.12
+AS 2012 3625
+SR 172.044.13
+
+Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines
+eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen
 
 d.
 
@@ -166,8 +166,8 @@ mit der Eidgenössischen Berufsmaturitätskommission und der Rektorenkonferenz
 der Schweizer Universitäten.
 3 Die Richtlinien bedürfen der Genehmigung des Eidgenössischen Departements des
 
-Innern, des Eidgenössischen Volkswirtschaftsdepartements und des Vorstands der
-EDK.
+Innern, des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung7
+und des Vorstands der EDK.
 Art. 7
 
 Prüfungsfächer
@@ -229,6 +229,11 @@ Prüfungssession als Gesamtprüfung abgelegt oder auf zwei Sessionen verteilt we
 2 Die Prüfung an einer Schule muss in einer Prüfungssession als Gesamtprüfung
 
 abgelegt werden.
+
+7
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 
 3
 
@@ -297,14 +302,14 @@ Beschwerdeverfahren
 Für die Sanktionen, den Prüfungsentscheid, das Zeugnis, die Ausnahmeregelung
 namentlich zugunsten von Menschen mit Behinderungen sowie für das Beschwerdeverfahren gelten:
 
-7
+8
 
 4
 
 a.
 
 für Ergänzungsprüfungen vor der Schweizerischen Maturitätskommission:
-sinngemäss die Bestimmungen der Verordnung vom 7. Dezember 19987
+sinngemäss die Bestimmungen der Verordnung vom 7. Dezember 19988
 über die schweizerische Maturitätsprüfung;
 
 b.
@@ -334,7 +339,7 @@ Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. Dezember 20038 über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen wird aufgehoben.
+Die Verordnung vom 19. Dezember 20039 über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen wird aufgehoben.
 Art. 15
 
 Übergangsbestimmungen
@@ -351,7 +356,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2012 in Kraft.
 
-8
+9
 
 [AS 2004 629]
 
