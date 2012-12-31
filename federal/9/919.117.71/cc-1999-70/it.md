@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Ordinanza del 7 dicembre 1998 concernente la rilevazione e il trattamento di dati agricoli (Ordinanza sui dati agricoli)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di dati agricoli
 919.117.71
 
 (Ordinanza sui dati agricoli)
-del 7 dicembre 1998 (Stato 1° gennaio 2012)
+del 7 dicembre 1998 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 177 capoverso 1, 181 capoverso 1bis e 185 capoversi 2 e 3 della
@@ -90,7 +90,10 @@ per l’attuazione delle rilevazioni conformemente all’ordinanza del 30 giugno
 
 d.9 che servono per i miglioramenti strutturali e gli aiuti per la conduzione aziendale come misura sociale collaterale (all. 2, n. XX e XXI);
 e.10 relativi alle aziende detentrici di animali ad unghia fessa, equidi, volatili da
-cortile, pesci, ad eccezione dei pesci ornamentali o api ai sensi degli articoli 7 e 18a dell’ordinanza del 27 giugno 199511 sulle epizoozie, che servono per l’esecuzione della legge del 1° luglio 196612 sulle epizoozie, a condizione che non siano stati già registrati nel quadro del capoverso 1 lettere a
+cortile, animali acquatici, eccettuati i pesci ornamentali, o api ai sensi degli
+articoli 7, 18a e 21 dell’ordinanza del 27 giugno 199511 sulle epizoozie, che
+servono per l’esecuzione della legge del 1° luglio 196612 sulle epizoozie, se
+non sono già stati registrati nel quadro del rilevamento di cui alle lettere a
 e b (all. 2, parte A, n. I e II);
 f.13 relativi alle aziende che, conformemente all’ordinanza del 23 novembre
 200514 concernente la produzione primaria, sottostanno all’obbligo di notifica, sempre che non siano state già registrate nel quadro del capoverso 1 lettere a, b oppure e (all. 2, n. I–V);
@@ -119,8 +122,8 @@ Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 201
 (RU 2010 2551).
 RS 431.012.1
 Introdotta dal n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3554).
-Introdotta dal n. I dell’O del 1° mar. 2006 (RU 2006 897). Nuovo testo giusta il n. 4
-dell’all. all’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
+Introdotta dal n. I dell’O del 1° mar. 2006 (RU 2006 897). Nuovo testo giusta il n. 3
+dell’all. all’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
 RS 916.401
 RS 916.40
 Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6443).
@@ -146,8 +149,9 @@ XIX);
 
 b.
 
-il rendimento delle colture di mele e pere in Svizzera secondo l’ordinanza
-sull’esecuzione di rilevazioni statistiche federali (all. 2, n. XVIII).
+il rendimento delle colture di mele e pere in Svizzera secondo l’ordinanza 30
+giugno 1993 sull’esecuzione di rilevazioni statistiche federali (all. 2, n.
+XVIII).
 
 4 ...17
 5 Il Servizio d’amministrazione di cui all’articolo 12 dell’ordinanza del 25 giugno
@@ -325,7 +329,7 @@ per i dati relativi alla trasformazione, una volta alla settimana o secondo nece
 e.
 
 per le rilevazioni secondo l’ordinanza del 30 giugno 199335 sull’esecuzione
-di statistiche federali, una volta all’anno.
+di rilevazioni statistiche federali, una volta all’anno.
 
 3 ...36
 4 I dati di cui all’articolo 2 capoverso 5 sono rilevati conformemente alla sezione 3
@@ -505,8 +509,7 @@ dell’esercizio dei propri sistemi d’informazione. Coordina le sue attività 
 3 Il
 
 fornitore di prestazioni di servizio informatiche del Dipartimento federale
-dell’economia presta all’Ufficio federale assistenza tecnica per lo sviluppo e
-l’esercizio dei sistemi d’informazione.54
+dell’economia, della formazione e della ricerca54 presta all’Ufficio federale assistenza tecnica per lo sviluppo e l’esercizio dei sistemi d’informazione.55
 
 Art. 12
 
@@ -525,10 +528,10 @@ sistemi
 3 Il Servizio d’amministrazione del settore lattiero rileva i dati online o, dopo averli
 
 controllati, li introduce nel suo sistema d’informazione. Esso è responsabile delle
-modifiche.55
+modifiche.56
 4 L’Ufficio federale stabilisce, d’intesa con l’Ufficio federale di veterinaria, i termini
 
-per la trasmissione dei dati di cui all’articolo 2 capoverso 1 lettera g.56
+per la trasmissione dei dati di cui all’articolo 2 capoverso 1 lettera g.57
 Art. 13
 
 Dati dei sistemi d’informazione
@@ -539,14 +542,16 @@ e 3.
 2 I dati del sistema d’informazione relativo ai contratti d’acquisto di latte e alla
 
 produzione lattiera sono elencati nell’allegato 2, numero VII, quelli relativi alla
-valorizzazione del latte nell’allegato 3, numeri I–V.57
+valorizzazione del latte nell’allegato 3, numeri I–V.58
 
 52
 53
 54
+
 55
 56
 57
+58
 
 8
 
@@ -554,6 +559,9 @@ Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 20
 (RU 2006 897).
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2551).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
 Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
 (RU 2006 897).
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
@@ -584,7 +592,7 @@ b.
 amministrazione della suddivisione in zone e del riconoscimento delle forme
 aziendali;
 
-c.58 amministrazione dei supplementi per il latte trasformato in formaggio e dei
+c.59 amministrazione dei supplementi per il latte trasformato in formaggio e dei
 supplementi per il foraggiamento senza insilati;
 d.
 
@@ -599,32 +607,32 @@ f.
 
 valutazione dei provvedimenti esistenti e preparazione di nuovi provvedimenti;
 
-g.59 allestimento di valutazioni importanti dal profilo della trasparenza del mercato.
+g.60 allestimento di valutazioni importanti dal profilo della trasparenza del mercato.
 2 Il
 
 Servizio d’amministrazione del settore lattiero utilizza i dati del sistema
 d’informazione per adempiere i compiti ai sensi dell’articolo 12 capoverso 2
-dell’ordinanza del 25 giugno 200860 sul sostegno del prezzo del latte.61
+dell’ordinanza del 25 giugno 200861 sul sostegno del prezzo del latte.62
 
 Art. 15
 
-Trasmissione dei dati62
+Trasmissione dei dati63
 
-1 L’Ufficio federale può, conformemente agli allegati 1–3, trasmettere a:63
+1 L’Ufficio federale può, conformemente agli allegati 1–3, trasmettere a:64
 
-a.64 l’Ufficio federale di statistica: tutti i dati dei sistemi d’informazione per
+a.65 l’Ufficio federale di statistica: tutti i dati dei sistemi d’informazione per
 l’esecuzione del programma pluriennale delle attività statistiche e per scopi
 amministrativi conformemente agli allegati 2 e 3, tuttavia senza dati relativi
 ai provvedimenti di miglioramento strutturale, agli aiuti per la conduzione
 aziendale, ai controlli e ai risultati dei controlli (all. 2, n. XX–XXII);
 
-58
 59
 60
 61
 62
 63
 64
+65
 
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2551).
@@ -645,38 +653,38 @@ Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 201
 
 Agricoltura
 
-b.65 l’Ufficio federale per l’approvvigionamento economico del Paese: i dati relativi all’identificazione dell’azienda, all’effettivo del bestiame, all’estivazione, alle superfici coltivabili e alla manodopera (all. 2, n. I e III–VI) nonché i dati sul latte (all. 3, n. I–V) e i dati relativi all’immagazzinamento della
+b.66 l’Ufficio federale per l’approvvigionamento economico del Paese: i dati relativi all’identificazione dell’azienda, all’effettivo del bestiame, all’estivazione, alle superfici coltivabili e alla manodopera (all. 2, n. I e III–VI) nonché i dati sul latte (all. 3, n. I–V) e i dati relativi all’immagazzinamento della
 frutta e dei suoi derivati (all. 2, n. XIX) per la pianificazione del fabbisogno
 alimentare;
-c.66 la Regìa federale degli alcool: i dati relativi all’identificazione dell’azienda,
+c.67 la Regìa federale degli alcool: i dati relativi all’identificazione dell’azienda,
 all’identificazione delle persone, all’effettivo del bestiame, alle superfici coltivabili compresi i vigneti in zone in forte pendenza e in zone terrazzate, gli
 alberi da frutto ad alto fusto e alla manodopera (all. 2, n. I–III, V, VI e IX)
 per l’attribuzione e la sorveglianza del fabbisogno di acquavite esente da
 imposte;
-d.67 la Direzione generale delle dogane: i dati relativi all’identificazione
+d.68 la Direzione generale delle dogane: i dati relativi all’identificazione
 dell’azienda, all’identificazione delle persone, all’effettivo del bestiame,
 all’estivazione e alle superfici coltivabili (all. 2, n. I–V) per il rimborso
 dell’imposta sugli oli minerali;
-e.68 l’Ufficio federale dell’ambiente e ai servizi cantonali preposti alla protezione
+e.69 l’Ufficio federale dell’ambiente e ai servizi cantonali preposti alla protezione
 dell’ambiente: i dati relativi all’identificazione dell’azienda, all’identificazione delle persone, all’effettivo del bestiame, all’estivazione, alle superfici coltivabili e ai dati concernenti i versamenti (all. 2 n. I–V, IX, XI, XIII–
 XVII), il registro delle emissioni di sostanze inquinanti e dei trasferimenti di
 rifiuti e di sostanze inquinanti nelle acque di scarico nonché dati dei controlli
 e risultati dei controlli (all. 2, n. XXII);
-f.69 l’Ufficio federale di veterinaria, l’Istituto svizzero per gli agenti terapeutici,
+f.70 l’Ufficio federale di veterinaria, l’Istituto svizzero per gli agenti terapeutici,
 l’Unità federale per la filiera alimentare, l’Istituto di virologia e d’immunoprofilassi, gli Uffici cantonali di veterinaria e al gestore della banca dati sul
 traffico di animali: i dati relativi all’identificazione dell’azienda, all’identificazione delle persone, all’effettivo del bestiame, all’estivazione e i dati relativi alla quantità di latte valorizzato in azienda (all. 2 n. I–IV, XVI e XXII;
 all. 3 n. I–IV) per i provvedimenti in base alle norme veterinarie e l’aiuto
-all’esecuzione (BDTA) nonché i dati per l’esecuzione della legge del 9 ottobre 199270 sulle derrate alimentari e dell’allegato 11 dell’accordo del
-21 giugno 199971 tra la Confederazione Svizzera e la Comunità europea sul
+all’esecuzione (BDTA) nonché i dati per l’esecuzione della legge del 9 ottobre 199271 sulle derrate alimentari e dell’allegato 11 dell’accordo del
+21 giugno 199972 tra la Confederazione Svizzera e la Comunità europea sul
 commercio di prodotti agricoli (all. 2 n. I–V, VII, XVI e XXII; all. 3
 n. I–VII);
-65
 66
 67
 68
 69
 70
 71
+72
 
 10
 
@@ -701,29 +709,28 @@ g.
 
 l’Ufficio federale delle assicurazioni sociali: dati relativi all’identificazione
 dell’azienda e all’identificazione delle persone (all. 2, n. I e II) per
-l’esecuzione della legge federale del 20 giugno 195272 sugli assegni familiari nell’agricoltura;
+l’esecuzione della legge federale del 20 giugno 195273 sugli assegni familiari nell’agricoltura;
 
-h.73 il Servizio d’amministrazione del settore lattiero: i dati relativi all’identificazione dell’azienda e all’identificazione delle persone, all’effettivo del bestiame, all’estivazione e alla superficie agricola utile (all. 2, n. I–V) per
-l’esecuzione dell’ordinanza del 25 giugno 200874 sul sostegno del prezzo del
+h.74 il Servizio d’amministrazione del settore lattiero: i dati relativi all’identificazione dell’azienda e all’identificazione delle persone, all’effettivo del bestiame, all’estivazione e alla superficie agricola utile (all. 2, n. I–V) per
+l’esecuzione dell’ordinanza del 25 giugno 200875 sul sostegno del prezzo del
 latte;
-i.75 le Stazioni federali di ricerche e le scuole universitarie svizzere nonché
+i.76 le Stazioni federali di ricerche e le scuole universitarie svizzere nonché
 l’Unione svizzera dei contadini: i dati dei sistemi d’informazione ai sensi
 degli allegati 2 e 3 in forma anonima, a scopo di ricerca e di studio;
-j.76 gli uffici cantonali dell’agricoltura: i dati relativi all’identificazione
+j.77 gli uffici cantonali dell’agricoltura: i dati relativi all’identificazione
 dell’azienda, all’identificazione delle persone e alla valorizzazione del latte
 (all. 2, n. I, II e VII) per l’esecuzione dei pagamenti diretti, i dati relativi
 all’effettivo delle colture frutticole (all. 2, n. XVIII) per l’esecuzione dei
 provvedimenti legati alla frutticoltura, nonché i dati relativi ai controlli e i risultati dei controlli (all. 2, n. XXII);
-k.77 gli ECBIO: i dati secondo l’allegato 2, ad eccezione dei dati dei numeri VI,
+k.78 gli ECBIO: i dati secondo l’allegato 2, ad eccezione dei dati dei numeri VI,
 X, XII, XVIII–XXI;
-l.78 le organizzazioni di produttori e di categoria indicate dai gestori: i dati relativi all’azienda, ai gestori, agli animali e alle superfici secondo l’allegato 2;
+l.79 le organizzazioni di produttori e di categoria indicate dai gestori: i dati relativi all’azienda, ai gestori, agli animali e alle superfici secondo l’allegato 2;
 la portata precisa dei dati è definita di volta in volta in funzione dell’organizzazione in un accordo con l’Ufficio federale;
-m.79 l’Ufficio federale della sanità pubblica e i servizi cantonali competenti per
+m.80 l’Ufficio federale della sanità pubblica e i servizi cantonali competenti per
 l’esecuzione della legge sulle derrate alimentari: i dati del sistema d’informazione per l’esecuzione della legge del 9 ottobre 1992 sulle derrate alimentari e dell’allegato 11 dell’accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli,
 nonché per l’esecuzione di relative ordinanze di competenza cantonale
-(all. 2, n. I–V, VII, XVI e XXII; all. 3, n. I–VII80);
+(all. 2, n. I–V, VII, XVI e XXII; all. 3, n. I–VII81);
 
-72
 73
 74
 75
@@ -732,6 +739,7 @@ nonché per l’esecuzione di relative ordinanze di competenza cantonale
 78
 79
 80
+81
 
 RS 836.1
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
@@ -755,23 +763,23 @@ Ora: all. 3, n. I - VI
 
 Agricoltura
 
-n.81 i competenti servizi cantonali e le organizzazioni di controllo da essi incaricate della vigilanza dei flussi di concime aziendale: i dati di cui all’allegato
+n.82 i competenti servizi cantonali e le organizzazioni di controllo da essi incaricate della vigilanza dei flussi di concime aziendale: i dati di cui all’allegato
 2, numeri I–IV;
-o.82 le organizzazioni di controllo: i dati di cui all’allegato 2, ad eccezione dei
+o.83 le organizzazioni di controllo: i dati di cui all’allegato 2, ad eccezione dei
 dati dei numeri VI, VII, X, XII e XVIII–XXI;
-p.83 i titolari dei marchi, o i rispettivi organi di controllo oppure enti di certificazione, indicati dai gestori: i dati di cui all’allegato 2 che secondo una convenzione specifica ai marchi e ai prodotti conclusa con l’Ufficio federale sono necessari alla loro attività di controllo;
-q.84 il Servizio di accreditamento svizzero: dati secondo l’allegato 2, ad eccezione dei dati dei numeri VI, XVIII–XXI.
-1bis L’Ufficio federale può concedere un accesso online ai dati per i servizi autorizzati di cui all’allegato 2.85
+p.84 i titolari dei marchi, o i rispettivi organi di controllo oppure enti di certificazione, indicati dai gestori: i dati di cui all’allegato 2 che secondo una convenzione specifica ai marchi e ai prodotti conclusa con l’Ufficio federale sono necessari alla loro attività di controllo;
+q.85 il Servizio di accreditamento svizzero: dati secondo l’allegato 2, ad eccezione dei dati dei numeri VI, XVIII–XXI.
+1bis L’Ufficio federale può concedere un accesso online ai dati per i servizi autorizzati di cui all’allegato 2.86
 1ter Il gestore ha diritti di lettura dei propri dati. In determinati periodi il gestore può
 
-acquisire il diritto di elaborare i propri dati.86
+acquisire il diritto di elaborare i propri dati.87
 2 L’Ufficio federale dell’ambiente come pure le stazioni federali di ricerche agro-
 
-nomiche possono utilizzare i dati soltanto per scopi non inerenti alle persone.87
+nomiche possono utilizzare i dati soltanto per scopi non inerenti alle persone.88
 3 I destinatari dei dati di cui al capoverso 1 sono responsabili della protezione dei
 
 dati nel loro settore di competenze.
-Art. 1688
+Art. 1689
 
 Pubblicazione dei dati
 
@@ -784,7 +792,6 @@ Archiviazione
 I dati dei sistemi d’informazione sono conservati dal servizio incaricato della loro
 elaborazione tecnica durante almeno cinque anni.
 
-81
 82
 83
 84
@@ -792,6 +799,7 @@ elaborazione tecnica durante almeno cinque anni.
 86
 87
 88
+89
 
 12
 
@@ -818,13 +826,13 @@ Rettifica dei dati inesatti
 
 Gli organi federali competenti o gli organi di rilevazione sono tenuti a rettificare i
 dati errati.
-Art. 1989
+Art. 1990
 
 Sicurezza dei dati
 
 La sicurezza dei dati è garantita dalle disposizioni dell’ordinanza del 14 giugno
-199390 relativa alla legge federale sulla protezione dei dati e dall’ordinanza del
-26 settembre 200391 sull’informatica nell’Amministrazione federale.
+199391 relativa alla legge federale sulla protezione dei dati e dall’ordinanza del
+26 settembre 200392 sull’informatica nell’Amministrazione federale.
 
 Capitolo 5: Disposizioni finali
 Art. 20
@@ -838,22 +846,23 @@ non siano stati incaricati della sua esecuzione.
 3 Le spese causate da provvedimenti presi in seguito a indicazioni false o mancanti
 
 sono a carico del responsabile.
-Art. 20a92
+Art. 20a93
 Art. 21
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-89
 90
 91
 92
+93
 
 Nuovo testo giusta il n. II 5 dell’all. all’O del 26 set. 2003 sull’informatica
-nell’amministrazione federale (RU 2003 3687).
+nell’amministrazione federale, in vigore dal 1° ott. 2003 (RU 2003 3687).
 RS 235.11
-RS 172.010.58
+[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093
+art. 29 cpv. 1]. Vedo ora l’O del 9 dic. 2011 (RS 172.010.58).
 Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 4963). Abrogato dal n. I dell’O del
 1° mar. 2006, con effetto dal 1° mag. 2006 (RU 2006 897).
 
@@ -863,7 +872,7 @@ Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 4963). Abrogato dal n. I 
 
 Agricoltura
 
-Allegato 193
+Allegato 194
 
 1
 
@@ -876,11 +885,11 @@ ECBIO
 Banca dati sul traffico di animali
 Direzione generale delle dogane
 Enti di certificazione accreditati secondo l’articolo 28 dell’ordinanza
-del 22 settembre 199794 sull’agricoltura biologica
+del 22 settembre 199795 sull’agricoltura biologica
 Enti di certificazione accreditati secondo l’articolo 19 dell’ordinanza
-DOP/IGP del 28 maggio 199795
+DOP/IGP del 28 maggio 199796
 Enti di certificazione accreditati secondo l’articolo 12 dell’ordinanza
-dell’8 novembre 200696 sulle designazioni «montagna» e «alpe»
+dell’8 novembre 200697 sulle designazioni «montagna» e «alpe»
 Istituto svizzero per gli agenti terapeutici (Swissmedic)
 Istituto di virologia e di immunologia
 Laboratori cantonali
@@ -928,10 +937,10 @@ UFAL
 UFAM
 UFSP
 
-93
 94
 95
 96
+97
 
 14
 
@@ -1020,7 +1029,7 @@ Registro delle imprese e degli stabilimenti
 
 Agricoltura
 
-Allegato 297
+Allegato 298
 (art. 13)
 
 Contenuto e modalità d’accesso ai sistemi d’informazione (Parte A)
@@ -1043,7 +1052,7 @@ Descrizione del contenuto
 –
 II
 
-97
+98
 
 16
 
@@ -3920,7 +3929,7 @@ D,L
 
 Dati agricoli
 
-Allegato 398
+Allegato 399
 (art. 15)
 
 Contenuto e modalità d’accesso ai sistemi d’informazione (Parte B)
@@ -3941,7 +3950,7 @@ I
 II
 
 III
-98
+99
 
 Nome dell’azienda
 Indirizzo
