@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230.31"
 title: "Vollziehungsverordnung zum Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/230.31-062.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/230.31-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23591"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,35 +12,24 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Vollziehungsverordnung zum Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen
 
-(vom 13. August 2008)[^1]
+(vom 7. November 2012)[^1][^2]
 
-Der Regierungsrat,
+Der Regierungsrat beschliesst:
 
-gestützt auf das Bundesgesetz vom 17. Dezember 2004 über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz)[^2],
+###### § 1 Zuständige Kindes- und Erwachsenenschutzbehörde
 
-beschliesst:
+Die örtliche Zuständigkeit der Kindes- und Erwachsenenschutzbehörde (KESB), welche die Voraussetzungen einer Sterilisation gemäss Art. 8 des Bundesgesetzes vom 17. Dezember 2004 über Voraussetzungen und Verfahren bei Sterilisationen[^3] zu prüfen hat, richtet sich sinngemäss nach Art. 315 Abs. 1 und 2 sowie Art. 442 Abs. 1 und 2 ZGB[^4]. § 3 bleibt vorbehalten.
 
-###### § 1 Zuständige vormundschaftliche Aufsichtsbehörde
+###### § 2 Verfahren und gerichtliche Beurteilung
 
-<sup>1</sup> Der Bezirksrat ist die zuständige vormundschaftliche Aufsichtsbehörde im Sinne des Sterilisationsgesetzes[^2].
-
-<sup>2</sup> Die örtliche Zuständigkeit richtet sich sinngemäss nach Art. 315 Abs. 1 und 2 sowie Art. 376 Abs. 1 ZGB[^3]. § 3 bleibt vorbehalten.
-
-###### § 2 Gerichtliche Beurteilung
-
-<sup>1</sup> Entscheide der Bezirksräte können innert 30 Tagen seit der schriftlichen Mitteilung des Entscheides an das Obergericht weitergezogen werden.
-
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach den Bestimmungen zum Rekurs gegen familienrechtliche Entscheide der Bezirksräte gemäss Zivilprozessordnung vom 13. Juni 1976[^4].
+Auf die gerichtliche Beurteilung von Beschwerden sind die Bestimmungen des ZGB[^4] und des Einführungsgesetzes zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012[^5] sinngemäss anwendbar.
 
 ###### § 3 Berichterstattung
 
-Meldungen nach Art. 10 Abs. 1 und 2 des Sterilisationsgesetzes[^2] erfolgen an den Bezirksrat des Ortes, wo der Eingriff durchgeführt worden ist.
+Meldungen nach Art. 10 Abs. 1 und 2 des Sterilisationsgesetzes[^3] erfolgen an die KESB, die zuständig ist für den Ort, an dem der Eingriff durchgeführt worden ist.
 
-###### § 4 Inkrafttreten
-
-Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
-
-[^1]: OS 63, 484; Begründung siehe ABl 2008, 1414.
-[^2]: SR 211.111.1.
-[^3]: SR 210.
-[^4]: LS 271.
+[^1]: OS 67, 595; Begründung siehe ABl 2012-11-16.
+[^2]: Inkrafttreten: 1. Januar 2013.
+[^3]: SR 211.111.1.
+[^4]: SR 210.
+[^5]: LS 232.3.
