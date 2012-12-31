@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Ordinanza del DFI del 29 novembre 1976 sulla consegna di mezzi ausiliari da parte dell'assicurazione per l'invalidità (OMAI)"
 short: "OMAI"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20110701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,20 +17,20 @@ dell’assicurazione per l’invalidità
 831.232.51
 
 (OMAI)1
-del 29 novembre 1976 (Stato 1° luglio 2011)
+del 29 novembre 1976 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale dell’interno,
-visto l’articolo 14 dell’ordinanza del 17 gennaio 19612 sull’assicurazione per
-l’invalidità (OAI),
+visti gli articoli 14 e 14bis dell’ordinanza del 17 gennaio 19612 sull’assicurazione
+per l’invalidità (OAI),3
 ordina:
 
 Sezione 1: Campo d’applicazione
 Art. 1
 1 La presente ordinanza definisce il diritto degli assicurati all’assegnazione di mezzi
 
-ausiliari o di prestazioni sostitutive conformemente agli articoli 21 e 21bis della legge
-federale del 19 giugno 19593 sull’assicurazione per l’invalidità (detta qui di seguito
-«LAI»).
+ausiliari o di prestazioni sostitutive conformemente agli articoli 21–21ter della legge
+federale del 19 giugno 19594 sull’assicurazione per l’invalidità (LAI) e il rimborso
+di mezzi ausiliari conformemente all’articolo 21quater capoverso 1 lettere a–c LAI.5
 2 Gli articoli 3 a 9 sono applicabili per analogia alla consegna di apparecchi di cura,
 
 elementi indispensabili di provvedimenti sanitari d’integrazione, ai sensi degli articoli 12 e 13 della LAI e non figuranti nell’elenco annesso.
@@ -46,7 +46,7 @@ diritto alla consegna di mezzi ausiliari è subordinato, nei limiti tracciati
 dall’elenco allegato, alla necessità per l’assicurato di farne uso per spostarsi, stabilire
 contatti con l’ambiente o ampliare la propria autonomia.
 2 L’assicurato ha diritto ai mezzi ausiliari designati nel citato elenco da un asterisco
-(*) solamente se gli sono indispensabili per esercitare un’attività lucrativa o adempiere le mansioni consuete, per studiare, per imparare una professione, a scopo di
+(*) solamente se gli sono indispensabili per esercitare un’attività lucrativa o adem-
 
 RU 1976 2664
 1
@@ -56,7 +56,13 @@ mezzi ausiliari da parte dell’assicurazione per la vecchiaia, in vigore dal 1�
 2
 RS 831.201
 3
+Nuovo testo giusta il n. I dell’O del DFI del 28 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6849).
+4
 RS 831.20
+5
+Nuovo testo giusta il n. I dell’O del DFI del 28 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6849).
 
 1
 
@@ -64,20 +70,21 @@ RS 831.20
 
 Assicurazione per l’invalidità
 
+piere le mansioni consuete, per studiare, per imparare una professione, a scopo di
 assuefazione funzionale o per svolgere l’attività esplicitamente citata nel numero
-corrispondente dell’allegato.4
+corrispondente dell’allegato.6
 3 Il diritto si estende agli accessori e agli adeguamenti resi necessari dall’invalidità.
-4 L’assicurato ha diritto soltanto a mezzi ausiliari di tipo semplice e adeguato. Se
+4 L’assicurato ha diritto soltanto a mezzi ausiliari di tipo semplice, adeguato ed
 
-desidera un modello più sofisticato, la differenza è a suo carico. Per i casi non retti
-da convenzioni tariffali giusta l’articolo 27 capoverso 1 LAI5, si applicano gli importi massimi fissati nell’allegato. In assenza di importi massimi, sono coperte le spese
-effettive.6
+economico. Se desidera un modello più sofisticato, la differenza è a suo carico. Se
+nell’elenco in allegato non è menzionato alcuno degli strumenti previsti dall’articolo 21quater LAI7, sono rimborsate le spese effettive.8
 5 Se un assicurato ha diritto a un mezzo ausiliario figurante nell’elenco allegato ma
 
-si accontenta di un altro mezzo più economico, che ha la stessa funzione, quest’ultimo dev’essergli consegnato anche se non è menzionato nell’elenco.7
+si accontenta di un altro mezzo più economico, che ha la stessa funzione, quest’ultimo dev’essergli consegnato anche se non è menzionato nell’elenco.9
+Art. 310
+
 Forma della consegna
 
-Art. 38
 1 Per
 
 quanto la presente ordinanza non disponga altrimenti, l’assicurato diventa
@@ -86,7 +93,7 @@ proprietario dei mezzi ausiliari consegnatigli.
 2 I mezzi ausiliari costosi che per le loro caratteristiche possono essere utili anche ad
 
 altri assicurati sono consegnati in prestito.
-Art. 3bis 9
+Art. 3bis 11
 
 Rimborso di mezzi ausiliari
 
@@ -108,20 +115,20 @@ presi in locazione.
 
 2 L’importo dei rimborsi è fissato nell’allegato.
 
-4
-5
 6
 7
 8
 9
+10
+11
 
 2
 
 Nuovo testo giusta il n. I dell’O del DFI del 21 set. 1982, in vigore dal 1° gen. 1983
 (RU 1982 1931).
 RS 831.20
-Nuovo testo giusta il n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6039).
+Nuovo testo giusta il n. I dell’O del DFI del 28 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6849).
 Introdotto dal n. I dell’O del DFI del 24 nov. 1988 (RU 1988 2236). Nuovo testo giusta il
 n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6039).
 Nuovo testo giusta il n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008
@@ -139,8 +146,8 @@ Mantenimento dell’assegnazione per impiego ulteriore
 
 1 Se le condizioni poste per l’assegnazione in prestito di mezzi ausiliari secondo l’ar-
 
-ticolo 21 capoverso 1 della LAI10 non sono più adempite, l’assicurato può continuare a farne uso fintanto che gli sono indispensabili per spostarsi, stabilire contatti
-nel proprio ambiente o sviluppare un’autonomia più estesa.11
+ticolo 21 capoverso 1 della LAI12 non sono più adempite, l’assicurato può continuare a farne uso fintanto che gli sono indispensabili per spostarsi, stabilire contatti
+nel proprio ambiente o sviluppare un’autonomia più estesa.13
 2 L’assicurato ha sempre il diritto di acquistare, a prezzo equo, i mezzi consegnatigli
 
 in prestito.
@@ -151,7 +158,7 @@ Ripresa per riutilizzazione
 I mezzi ausiliari consegnati in prestito cui l’assicurato non ha più diritto e che non
 gli sono lasciati per uso ulteriore devono essere restituiti. L’assicurazione s’incarica
 di accumularli in un deposito speciale fino al momento del loro reimpiego.
-Art. 612
+Art. 614
 
 Debita cura
 
@@ -162,7 +169,7 @@ cura.
 
 mezzo ausiliario risulta prematuramente inutilizzabile a causa di violazioni del
 dovere di diligenza.
-Art. 6bis 13
+Art. 6bis 15
 
 Uso conforme allo scopo previsto
 
@@ -174,7 +181,7 @@ conformemente allo scopo previsto.
 dirne l’uso improprio. Se un mezzo ausiliario diventa prematuramente inutilizzabile
 a causa dell’inadempienza delle condizioni, l’assicurato ha l’obbligo di versare
 all’assicurazione un indennizzo adeguato.
-Art. 714
+Art. 716
 
 Preparazione all’uso, riparazione e manutenzione
 
@@ -182,11 +189,11 @@ Preparazione all’uso, riparazione e manutenzione
 
 l’assicurazione ne assume le spese.
 
-10
-11
 12
 13
 14
+15
+16
 
 RS 831.20
 Nuovo testo giusta il n. I dell’O del DFI del 13 nov. 1985, in vigore dal 1° gen. 1986
@@ -218,7 +225,7 @@ veicoli a motore non sono assunte dall’assicurazione.
 sussidio mensile. L’importo del sussidio è fissato nell’allegato.
 
 Sezione 3: Le prestazioni sostitutive
-Art. 815
+Art. 817
 
 Diritto al rimborso delle spese per mezzi ausiliari
 
@@ -244,8 +251,8 @@ Diritto alla rifusione delle spese cagionate da servizi di terzi
 comprovate e causate da servizi speciali di terze persone, di cui necessita al posto di
 mezzi ausiliari, per
 
-15
-16
+17
+18
 
 4
 
@@ -260,7 +267,7 @@ esercitare un’attività lucrativa;
 c.
 
 acquisire particolari attitudini che permettono di mantenere i contatti con il
-proprio ambiente.16
+proprio ambiente.18
 
 Nuovo testo giusta il n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6039).
@@ -273,33 +280,43 @@ Consegna di mezzi ausiliari
 
 2 Il rimborso mensile non può superare né l’importo del reddito mensile dell’attività
 lucrativa svolta dell’assicurato, né quello pari a una volta e mezzo l’importo minimo
-della rendita ordinaria di vecchiaia.17
+della rendita ordinaria di vecchiaia.19
 
 Sezione 4: Disposizione finale
 Art. 10
-1 L’ordinanza del 4 agosto 197218 sulla consegna in casi speciali di mezzi ausiliari
+1 L’ordinanza del 4 agosto 197220 sulla consegna in casi speciali di mezzi ausiliari
 
 da parte dell’assicurazione per l’invalidità (OMA) è abrogata.
 2 La presente ordinanza entra in vigore il 10 gennaio 1977.
 
-Disposizione transitoria della modifica del 22 novembre 200719
-Per i letti azionati elettricamente noleggiati prima del 1° gennaio 2008, l’assicurazione rimborsa le spese di locazione alle condizioni attuali fino al 31 dicembre 2008.
-
-Disposizione transitoria della modifica del 25 maggio 201120
+Disposizione transitoria della modifica del 22 novembre 200721
+Disposizione transitoria della modifica del 25 maggio 201122
 Per le richieste di protesizzazione con apparecchi acustici inoltrate prima dell’entrata
 in vigore della modifica del 25 maggio 2011, quest’ultima si applica alla scadenza di
 un periodo di sei anni a contare dalla consegna dell’apparecchio.
 
-17
-18
+Disposizioni transitorie della modifica del 28 novembre 201223
+1 Le richieste di macchine da scrivere, apparecchi telefonici scriventi, telefoni cellu-
+
+lari con programma speciale o fax inoltrate prima dell’entrata in vigore della modifica del 28 novembre 2012 sono valutate secondo il diritto anteriore.
+2 In caso di sostituzione o di riparazione degli apparecchi accordati, le spese sono
+
+assunte dall’assicurazione conformemente all’articolo 7 capoverso 2, anche dopo
+l’entrata in vigore della modifica del 28 novembre 2012.
+
 19
 20
+21
+22
+23
 
 Nuovo testo giusta il n. I dell’O del DFI del 6 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1998 3024).
 [RU 1972 1956]
-RU 2007 6039
+RU 2007 6039. Abrogata dal n. I dell’O del DFI del 28 nov. 2012, con effetto dal
+1° gen. 2013 (RU 2012 6849).
 RU 2011 2665
+RU 2012 6849
 
 5
 
@@ -307,7 +324,7 @@ RU 2011 2665
 
 Assicurazione per l’invalidità
 
-Allegato21
+Allegato24
 
 Lista dei mezzi ausiliari
 1
@@ -360,7 +377,7 @@ Ortesi cervicali
 
 …
 
-21
+24
 
 6
 
@@ -370,8 +387,8 @@ del 9 ott. 1992 (RU 1992 2406), dell’8 gen. 1996 (RU 1996 768), dal n. II dell
 del 19 dic. 1996 (RU 1997 563), dai n. I delle O del DFI del 16 dic. 1999 (RU 2000 616),
 del 18 dic. 2000 (RU 2000 3085), del 17 nov. 2003 (RU 2003 4069), dal n. II dell’O del
 DFI del 22 nov. 2007 (RU 2007 6039), dai n. I delle O del DFI del 24 nov. 2009 (RU
-2009 6555), del 17 mar. 2010 (RU 2010 1053) e del 25 mag. 2011, in vigore dal 1° lug.
-2011 (RU 2011 2665).
+2009 6555), del 17 mar. 2010 (RU 2010 1053), del 25 mag. 2011 (RU 2011 2665) e dal n.
+II dell’O del DFI del 28 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6849).
 
 Consegna di mezzi ausiliari
 
@@ -394,8 +411,8 @@ ammonta a 70 franchi l’anno.
 
 4.02
 
-Modifiche o rifiniture ortopediche costose di scarpe confezionate o scarpe
-speciali ortopediche
+Modifiche o rifiniture ortopediche di scarpe confezionate o scarpe speciali
+ortopediche
 
 4.03
 
@@ -417,9 +434,8 @@ sanitario d’integrazione.
 
 Mezzi ausiliari per il cranio e la testa
 Protesi dell’occhio
-rimborso secondo la convenzione conclusa tra l’Ufficio federale delle assicurazioni sociali e i fornitori di protesi dell’occhio (sussidi massimi:
-645 franchi IVA inclusa per protesi di vetro e 2000 franchi IVA inclusa per
-protesi in materia plastica). È fatto salvo l’articolo 24 capoverso 3 OAI.
+rimborso secondo la convenzione tra l’Ufficio federale delle assicurazioni
+sociali e i fornitori di protesi dell’occhio. È fatto salvo l’articolo 24 capoverso 3 OAI.
 
 5.02
 
@@ -501,7 +517,7 @@ compresa. Il contributo può essere chiesto al massimo ogni 6 anni, a meno
 che una modifica sostanziale dell’acutezza uditiva renda necessaria la sostituzione dell’apparecchio prima del termine.
 Il contributo è versato direttamente agli audioprotesisti specializzati in
 acustica pediatrica abilitati conformemente all’ordinanza del 25 maggio
-201122 sull’abilitazione degli audioprotesisti specializzati in acustica pediatrica.
+201125 sull’abilitazione degli audioprotesisti specializzati in acustica pediatrica.
 Il sussidio annuo per le batterie ammonta a 60 franchi per gli apparecchi
 monoauricolari e a 120 per gli apparecchi biauricolari.
 Le spese per le riparazioni sono rimborsate conformemente al N. 5.07.
@@ -520,7 +536,7 @@ Occhiali e lenti a contatto
 7.01* Occhiali
 se costituiscono un complemento importante di provvedimenti sanitari
 d’integrazione. Il sussidio massimo per la montatura ammonta a 150 franchi.
-7.02* Lenti a contatto23
+7.02* Lenti a contatto26
 in caso di sostituzione indispensabile di occhiali e se sono subordinate alla
 condizione di costituire un complemento importante di provvedimenti
 sanitari d’integrazione.
@@ -536,8 +552,8 @@ Carrozzelle
 Rimborso secondo la convenzione tariffale conclusa con la Federazione delle associazioni svizzere del commercio e dell’industria della tecnologia medica (FASMED)
 e l’ASTO.
 
-22
-23
+25
+26
 
 RS 831.201.26
 RU 1996 2448
@@ -582,19 +598,19 @@ una porta di garage automatica è di 1500 franchi.
 
 11
 
-Mezzi ausiliari per ciechi e grandi invalidi della vista
+Mezzi ausiliari per ciechi e ipovedenti gravi
 
-11.01 Bastoni lunghi per ciechi
+11.01 Bastoni bianchi e navigatori per pedoni
 11.02 Cani da guida per ciechi
 Se è comprovato che l’assicurato sa occuparsi di un cane da guida e grazie a
 quest’ultimo può spostarsi da solo fuori di casa sua. L’assicurazione assume
-le spese secondo la convenzione tariffale con le scuole di addestramento di
-cani da guida.
-Il sussidio per le spese per il cibo e il veterinario ammonta, rispettivamente,
-a 80 e a 30 franchi al mese. Se le spese annue per il veterinario superano i
-360 franchi, la differenza è rimborsata soltanto dietro presentazione dei
-documenti giustificativi.
+le spese secondo la convenzione tariffale con le scuole di addestramento
+di cani da guida. Il sussidio mensile per le spese per il cibo ammonta a
+80 franchi, quello per le spese veterinarie a 30 franchi. Se le spese annue
+per il veterinario superano i 360 franchi, la differenza è rimborsata soltanto
+dietro presentazione dei documenti giustificativi.
 11.03 …
+
 10
 
 Consegna di mezzi ausiliari
@@ -702,12 +718,11 @@ soppressione di soglie o costruzione di rampe di soglie, installazione di
 impianti segnaletici per sordi e persone affette da ipoacusia grave e per
 sordomuti. Il sussidio massimo per gli impianti segnaletici ammonta a
 1300 franchi.
-14.05 Carrozzelle cingolate per salire le scale e rampe
-per gli assicurati che senza questi apparecchi non possono lasciare le loro
-abitazioni.
-Se, anziché una carrozzella cingolata, viene installato un elevatore per scale,
-il sussidio massimo ammonta a 8000 franchi. In questo caso le spese di
-riparazione non sono rimborsate dall’AI. Consegna in prestito.
+14.05 Montascale e rampe
+per gli assicurati che senza questi apparecchi non possono lasciare la loro
+abitazione.
+Se anziché un montascale mobile viene installato un montascale fisso, il
+sussidio massimo ammonta a 8000 franchi. In questo caso le spese di riparazione non sono rimborsate dall’AI. Consegna in prestito.
 14.06 Cani d’accompagnamento per disabili motori
 se è comprovato che l’assicurato sa occuparsi di un cane d’accompagnamento e grazie a quest’ultimo può vivere a casa sua in modo più autonomo.
 Vi hanno diritto soltanto gli adulti disabili motori che ricevono un assegno
@@ -722,10 +737,7 @@ richiesta al massimo ogni otto anni, ma una sola volta per lo stesso cane.
 
 Mezzi ausiliari per stabilire contatti con l’ambiente
 
-15.01 Macchine da scrivere
-se un assicurato non può scrivere a mano e dispone delle capacità
-intellet-tuali e motorie necessarie all’uso di una tale macchina. Consegna in
-prestito.
+15.01 ...
 15.02 Apparecchi di comunicazione elettrici ed elettronici
 per assicurati affetti da gravi difficoltà nel parlare o nello scrivere che
 dipendono da un tale apparecchio per mantenere i contatti quotidiani con il
@@ -752,14 +764,12 @@ ospedale né in un istituto specializzato per malati cronici, può stabilire
 contatti con l’ambiente solo grazie a un tale dispositivo o se questo gli
 permette di spostarsi in modo autonomo nell’abitazione con la carrozzella
 con motore elettrico. Consegna in prestito.
-15.06 Apparecchi telefonici scriventi e videofoni
-se una persona gravemente audiolesa, sorda o che soffre di gravi difficoltà di
-eloquio non può altrimenti stabilire i necessari contatti con l’ambiente, o non
-si può esigere che lo faccia, e dispone delle capacità intellettuali e motorie
-necessarie all’uso di un tale apparecchio. Consegna in prestito. Il sussidio
-massimo ammonta a 2200 franchi per il primo apparecchio, a 1700 franchi
-per il secondo, a 700 franchi per un fax e a 1700 franchi per un telefono
-cellulare con programma speciale.
+15.06 Videotelefono SIP
+se una persona sorda o gravemente audiolesa che comunica nella lingua dei
+segni non può altrimenti stabilire i necessari contatti con l’ambiente, o non si
+può esigere che lo faccia, e dispone delle capacità intellettuali e motorie
+necessarie all’uso di un tale apparecchio. Il videotelefono è dato in prestito.
+Il sussidio massimo ammonta a 1700 franchi, IVA inclusa.
 15.07 Contributi per vestiti confezionati su misura
 se un assicurato non può indossare vestiti confezionati in serie purché affetto
 da nanismo, gigantismo o da altre deformazioni dello scheletro.
