@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.111"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/998/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/1625/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Vollzug von Strafen und Massnahmen
 
 (Strafvollzugsverordnung, SMV)
 
-Vom 09.07.2003 (Stand 01.01.2011)
+Vom 09.07.2003 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -65,9 +65,9 @@ beschliesst:
 
 <sup>1</sup> Die Leitung des Amts für Justizvollzug erteilt die schriftliche Ermächtigung zur Information von Personen, Institutionen und Amtsstellen, die mit der Behandlung, Betreuung oder Kontrolle von Personen im Straf- und Massnahmenvollzug betraut sind. \*
 
-###### § 6 \* 5. Gerichts-, Amts- und Gemeindekassen
+###### § 6 \* 5. Gerichte, Amts- und Gemeindekassen \*
 
-<sup>1</sup> Die Gerichts-, Amts- und Gemeindekassen ziehen ausgefällte Geldstrafen, Bussen und auferlegte Verfahrenskosten ein.
+<sup>1</sup> Die Gerichte, die Amts- und die Gemeindekassen ziehen ausgefällte Geldstrafen, Bussen und auferlegte Verfahrenskosten ein. \*
 
 ###### § 7 \* 6. Jugendanwaltschaft
 
@@ -188,9 +188,7 @@ beschliesst:
 
 <sup>2</sup> In allen anderen Fällen kann die Vollzugsbehörde von sich aus oder auf begründetes Gesuch hin die aufschiebende Wirkung erteilen, wenn das Begnadigungsgesuch innert 30 Tagen seit der Zustellung der ersten Vorladung zum Vollzugantritt eingereicht wird oder die Aufschubsgründe erst danach eintreten. \*
 
-###### § 22 6. Mitteilung an die Vormundschaftsbehörde
-
-<sup>1</sup> Tritt eine mündige Person eine Freiheitsstrafe von über einem Jahr (nach Abzug der angerechneten Untersuchungshaft) oder eine freiheitsentziehende Massnahme an, macht die Vollzugsbehörde oder die von ihr beauftragte Anstaltsleitung der zuständigen Vormundschaftsbehörde Mitteilung, um die Errichtung einer Vormundschaft gemäss Art. 371 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^8] prüfen zu lassen.
+###### § 22 \* …
 
 # 5. Vollzug der gemeinnützigen Arbeit
 
@@ -754,7 +752,7 @@ beschliesst:
 
 ###### § 88 1. Geldstrafen, Bussen und Gerichtskosten \*
 
-<sup>1</sup> Die Gerichtskassen vollziehen die Geldstrafen und Bussen und besorgen den Einzug der Gerichtskosten. Hierfür teilen ihnen die Gerichte die rechtskräftigen Urteile mit. \*
+<sup>1</sup> Die Gerichte vollziehen die Geldstrafen und Bussen und besorgen den Einzug der Gerichtskosten. \*
 
 <sup>2</sup> Die durch die Staatsanwaltschaft mit Strafbefehlen ausgefällten Geldstrafen, Bussen und Kosten werden durch deren Amtskassen oder, nach Überweisung zum Vollzug der Ersatzfreiheitsstrafen, durch das Departement Volkswirtschaft und Inneres eingezogen. Hierfür sind die rechtskräftigen Strafbefehle weiterzuleiten. \*
 
@@ -788,7 +786,7 @@ beschliesst:
 
 <sup>1</sup> Die Behörden gemäss § 92 können zur Erfüllung ihrer gesetzlichen Aufgaben beim Bundesamt oder bei der kantonalen Koordinationsstelle einen Auszug aus dem Register einholen, soweit sie nicht direkt am Register angeschlossen sind.
 
-<sup>2</sup> Dieses Bezugsrecht steht überdies den Bezirksämtern und Gerichten für die Belange der Vormundschaft und der fürsorgerischen Freiheitsentziehung sowie dem Gemeinderat beziehungsweise der Vormundschaftskommission in Vormundschaftsbelangen zu.
+<sup>2</sup> Dieses Bezugsrecht steht überdies den Familiengerichten sowie dem Ober- und Verwaltungsgericht in Belangen des Kindes- und Erwachsenenschutzes und der fürsorgerischen Unterbringung zu. \*
 
 ###### § 95 4. Löschung von Urteilen
 
@@ -887,13 +885,13 @@ beschliesst:
 
 <sup>1</sup> Mit Inkrafttreten dieser Verordnung sind folgende Erlasse aufgehoben:
 
-- a) Verordnung über die Eintragung und die Bearbeitung der Strafregisterdaten vom 17. November 1999[^9];
-- b) Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsordnung) vom 23. Januar 1964[^10];
-- c) Verordnung über den Vollzug kurzer Freiheitsstrafen vom 23. November 1981[^11];
-- d) Verordnung über die Erhebung von Gebühren für die Gewährung besonderer Vollzugsformen bei kurzen Freiheitsstrafen vom 16. Mai 2001[^12];
-- e) Verordnung über den Vollzug von kurzen Freiheitsstrafen in der Form der gemeinnützigen Arbeit vom 20. Dezember 1995[^13];
-- f) Verordnung über die Schutzaufsicht vom 11. August 1999[^14];
-- g) Verordnung über die Bezirksgefängnisse vom 7. Juli 1961[^15].
+- a) Verordnung über die Eintragung und die Bearbeitung der Strafregisterdaten vom 17. November 1999[^8];
+- b) Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsordnung) vom 23. Januar 1964[^9];
+- c) Verordnung über den Vollzug kurzer Freiheitsstrafen vom 23. November 1981[^10];
+- d) Verordnung über die Erhebung von Gebühren für die Gewährung besonderer Vollzugsformen bei kurzen Freiheitsstrafen vom 16. Mai 2001[^11];
+- e) Verordnung über den Vollzug von kurzen Freiheitsstrafen in der Form der gemeinnützigen Arbeit vom 20. Dezember 1995[^12];
+- f) Verordnung über die Schutzaufsicht vom 11. August 1999[^13];
+- g) Verordnung über die Bezirksgefängnisse vom 7. Juli 1961[^14].
 
 ###### § 105 Inkrafttreten und Publikation
 
@@ -1139,6 +1137,11 @@ Pfirter
 | 23.06.2010 | 01.01.2011 | § 101 Abs. 2 | aufgehoben | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | § 102 Abs. 1 | geändert | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | § 103 Abs. 3 | eingefügt | 2010/5-12 |
+| 30.05.2012 | 01.01.2013 | § 22 | aufgehoben | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 94 Abs. 2 | geändert | 2012/6-07 |
+| 27.06.2012 | 01.01.2013 | § 6 | Titel geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 6 Abs. 1 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 88 Abs. 1 | geändert | 2012/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1156,6 +1159,8 @@ Pfirter
 | § 5 | 23.06.2010 | 01.01.2011 | Titel geändert | 2010/5-12 |
 | § 5 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 6 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 337 |
+| § 6 | 27.06.2012 | 01.01.2013 | Titel geändert | 2012/5-09 |
+| § 6 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 7 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 337 |
 | § 8 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 337 |
 | § 9 | 23.06.2010 | 01.01.2011 | Titel geändert | 2010/5-12 |
@@ -1198,6 +1203,7 @@ Pfirter
 | § 20 Abs. 4 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 21 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 362 |
 | § 21 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 22 | 30.05.2012 | 01.01.2013 | aufgehoben | 2012/6-07 |
 | Titel 5.1. | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 339 |
 | § 23 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 339 |
 | § 23 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
@@ -1332,6 +1338,7 @@ Pfirter
 | Titel 10. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 350 |
 | § 88 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 350 |
 | § 88 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 350 |
+| § 88 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 88 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 350 |
 | § 88 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 89 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 351 |
@@ -1341,6 +1348,7 @@ Pfirter
 | § 91 | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 351 |
 | § 92 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 366 |
 | § 92 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 94 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 95 Abs. 2 | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 351 |
 | § 96 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 351 |
 | § 97 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
@@ -1370,11 +1378,10 @@ Pfirter
 [^5]: SAR 253.020
 [^6]: Dekret über die Begnadigung vom 17. März 1981 (SAR 253.710)
 [^7]: Dekret über die Jugendstrafrechtspflege (DJStP) vom 14. November 2006 (SAR 251.150)
-[^8]: SR 210
-[^9]: AGS 1999 S. 377; 2000 S. 55
-[^10]: AGS Bd. 6 S. 6; 1999 S. 187; 2002 S. 408
-[^11]: AGS Bd. 10 S. 506; Bd. 11 S. 437; Bd. 12 S. 58; Bd. 13 S. 271; 1996 S. 378; 1998 S. 227
-[^12]: AGS 2001 S. 137
-[^13]: AGS 1996 S. 47; 1998 S. 229
-[^14]: AGS 1999 S. 185
-[^15]: AGS Bd. 5 S.188; Bd. 6 S. 302; Bd. 7 S. 449; Bd. 8 S. 322; Bd. 9 S. 103; Bd. 10 S. 265, 503; Bd. 13 S. 325; 1996 S. 379
+[^8]: AGS 1999 S. 377; 2000 S. 55
+[^9]: AGS Bd. 6 S. 6; 1999 S. 187; 2002 S. 408
+[^10]: AGS Bd. 10 S. 506; Bd. 11 S. 437; Bd. 12 S. 58; Bd. 13 S. 271; 1996 S. 378; 1998 S. 227
+[^11]: AGS 2001 S. 137
+[^12]: AGS 1996 S. 47; 1998 S. 229
+[^13]: AGS 1999 S. 185
+[^14]: AGS Bd. 5 S.188; Bd. 6 S. 302; Bd. 7 S. 449; Bd. 8 S. 322; Bd. 9 S. 103; Bd. 10 S. 265, 503; Bd. 13 S. 325; 1996 S. 379
