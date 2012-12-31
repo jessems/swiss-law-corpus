@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "840.110"
 title: "Verordnung zum Brandschutzgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52111/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/52123/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9825"
 format: "pdf"
 ---
@@ -12,578 +12,578 @@ format: "pdf"
 840.110
 
 Verordnung zum Brandschutzgesetz
-Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1)
+Vom 26. Oktober 2010 (Stand 1. Januar 2013)
+
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 26. Oktober 2010
 
-I.
-
-Vorbeugender Brandschutz
-
-1.
-
-ALLGEMEINE BESTIMMUNGEN
-
+1. Vorbeugender Brandschutz
+1.1. ALLGEMEINE BESTIMMUNGEN
 Art. 1
-Als verbindliche Vorschriften für den vorbeugenden Brandschutz gelten Brandschutzdie Brandschutzvorschriften der Vereinigung Kantonaler Feuerversiche- vorschriften
-rungen, die von ihr für verbindlich erklärten Richtlinien und Leitsätze von
-Fachorganisationen sowie die von der Gebäudeversicherung erlassenen
-Weisungen gemäss Anhang 1 in der jeweils aktuellen Fassung.
+Brandschutzvorschriften
+1
+Als verbindliche Vorschriften für den vorbeugenden Brandschutz gelten die Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen, die von ihr für
+verbindlich erklärten Richtlinien und Leitsätze von Fachorganisationen sowie die
+von der Gebäudeversicherung erlassenen Weisungen gemäss Anhang 1 in der jeweils
+aktuellen Fassung.
 Art. 2
+
 Definition
+1. Gebäude und Anlagen ohne besondere Gefährdung
+1
 Als Gebäude und Anlagen ohne besondere Gefährdung gelten:
-1. Gebäude und
-a) Wohnbauten in massiver Bauart bis zur Hochhausgrenze;
-Anlagen ohne
-b) Wohnbauten brennbarer Bauart mit nicht mehr als drei Geschossen; besondere
-Gefährdung
-c) Einstellräume für Motorfahrzeuge mit einer Grundfläche bis 600 m2;
-d) Landwirtschaftliche Ökonomie- und Betriebsbauten mit einem
-Rauminhalt bis 3 000 m3;
-e) Kleingewerbebetriebe, welche nicht feuer- oder explosionsgefährlich
-sind;
-f) Gastwirtschaftsbetriebe mit einer Belegung bis maximal 100 Personen;
-g) Nebenbauten (z.B. Gartenhäuser, Velounterstände, Kleintierställe,
-Kleinlager).
-h) technische Brandschutzeinrichtungen und haustechnische Anlagen
-für die Gebäude und Anlagen gemäss litera a bis g.
+a)
+Wohnbauten in massiver Bauart bis zur Hochhausgrenze;
+b)
+Wohnbauten brennbarer Bauart mit nicht mehr als drei Geschossen;
+c)
+Einstellräume für Motorfahrzeuge mit einer Grundfläche bis 600 m²;
+d)
+Landwirtschaftliche Ökonomie- und Betriebsbauten mit einem Rauminhalt bis
+3000 m³;
+e)
+Kleingewerbebetriebe, welche nicht feuer- oder explosionsgefährlich sind;
+f)
+Gastwirtschaftsbetriebe mit einer Belegung bis maximal 100 Personen;
+g)
+Nebenbauten (z.B. Gartenhäuser, Velounterstände, Kleintierställe, Kleinlager);
+h)
+technische Brandschutzeinrichtungen und haustechnische Anlagen für die Gebäude und Anlagen gemäss Litera a bis g.
+1)
+
+BR 110.100
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+840.110
 Art. 3
-2. Gebäude und
+2. Gebäude und Anlagen mit besonderer Gefährdung
+1
 Als Gebäude oder Anlagen mit besonderer Gefährdung gelten:
-Anlagen mit
-a) Gebäude und Anlagen, die nicht in Artikel 2 aufgeführt sind;
-besonderer
-b) Gebäude und Anlagen, die von den Standardmassnahmen der Gefährdung
-Brandschutznorm und den Brandschutzrichtlinien der Vereinigung
-Kantonaler Feuerversicherungen abweichen.
-1) BR 110.100
+a)
+Gebäude und Anlagen, die nicht in Artikel 2 aufgeführt sind;
+b)
+Gebäude und Anlagen, die von den Standardmassnahmen der Brandschutznorm und den Brandschutzrichtlinien der Vereinigung Kantonaler Feuerversicherungen abweichen.
 
-1.01.2011
-
-1
-
-840.110
-
-Brandschutzverordnung
-
-2.
-Veranstaltungen
-mit besonderer
-Gefährdung
-
-Bewilligungsfreie
-Lagermengen
-
-Lagerung in
-begrenzten
-Mengen
-
-Übertragung
-Brandschutztätigkeit
-
+1.2. BRANDSCHUTZBEWILLIGUNG
 Art. 4
-Veranstaltungen mit besonderer Gefährdung für Personen, Tiere, Sachen
-und die Umwelt sind insbesondere:
-a) Anlässe mit einer Personenbelegung, welche die für die Festlegung
-der erforderlichen Fluchtwege massgebende Personenbelegung der
-Räume übersteigt;
-b) Anlässe mit Aktivitäten, welche nicht auf die Fluchtwege der Räume
-abgestimmt sind;
-c) Anlässe im Freien ab 500 Personen und in Fahrnisbauten ab 200 Personen.
+Veranstaltungen mit besonderer Gefährdung
+1
+Veranstaltungen mit besonderer Gefährdung für Personen, Tiere, Sachen und die
+Umwelt sind insbesondere:
+a)
+Anlässe mit einer Personenbelegung, welche die für die Festlegung der erforderlichen Fluchtwege massgebende Personenbelegung der Räume übersteigt;
+b)
+Anlässe mit Aktivitäten, welche nicht auf die Fluchtwege der Räume abgestimmt sind;
+c)
+Anlässe im Freien ab 500 Personen und in Fahrnisbauten ab 200 Personen.
 Art. 5
+Bewilligungsfreie Lagermengen
 1
-Ohne feuerpolizeiliche Bewilligung dürfen in Räumen beliebiger Bauart,
-wenn darin keine Stoffe mit erhöhter Gefährdung enthalten sind, gelagert
-werden:
-a) brennbare Flüssigkeiten: in den Gefahrklassen F1 und F2 bis fünf Liter und in den Gefahrklassen F3 bis F5 bis 30 Liter;
-b) Flüssiggas: maximal 50 kg;
-c) feste Stoffe, die nicht zur Selbstentzündung neigen, in Verbindung
-mit Wasser keine brennbaren Gase entwickeln und nicht explosiv
-sind.
+Ohne feuerpolizeiliche Bewilligung dürfen in Räumen beliebiger Bauart, wenn
+darin keine Stoffe mit erhöhter Gefährdung enthalten sind, gelagert werden:
+a)
+brennbare Flüssigkeiten: in den Gefahrklassen F1 und F2 bis fünf Liter und in
+den Gefahrklassen F3 bis F5 bis 30 Liter;
+b)
+Flüssiggas: maximal 50 kg;
+c)
+feste Stoffe, die nicht zur Selbstentzündung neigen, in Verbindung mit Wasser
+keine brennbaren Gase entwickeln und nicht explosiv sind.
 2
-Für die Lagerung gelten die in den Brandschutzvorschriften festgelegten
-Anforderungen.
+Für die Lagerung gelten die in den Brandschutzvorschriften festgelegten Anforderungen.
 Art. 6
-Als Lagerung von feuer- und explosionsgefährlichen Stoffen und Waren
-in begrenzten Mengen gelten:
-a) die Lagerung von brennbaren Flüssigkeiten der Gefahrklassen F1 und
-F2 in Gebinden oder Kleintanks bis 450 Litern je Gebäude;
-b) die Lagerung von brennbaren Flüssigkeiten der Gefahrklassen F3 und
-F4 in Gebinden oder Tanks bis 250 000 Liter je Gebäude.
-Art. 7
-Für die Entschädigung der Gebäudeversicherung für Leistungen, welche
-im Auftrag der Gemeinde erbracht werden, gelten die Verrechnungsansätze des Kantons für Dienstleistungen an Dritte.
-
-3.
-Abnahmekontrolle
+Lagerung in begrenzten Mengen
+1
+Als Lagerung von feuer- und explosionsgefährlichen Stoffen und Waren in begrenzten Mengen gelten:
+a)
+die Lagerung von brennbaren Flüssigkeiten der Gefahrklassen F1 und F2 in
+Gebinden oder Kleintanks bis 450 Litern je Gebäude;
+b)
+die Lagerung von brennbaren Flüssigkeiten der Gefahrklassen F3 und F4 in
+Gebinden oder Tanks bis 250 000 Liter je Gebäude.
 
 2
-
-BRANDSCHUTZBEWILLIGUNG
-
-BRANDSCHUTZKONTROLLEN
-
-Art. 8
-1
-Die Bauherrschaft hat der Bewilligungsbehörde rechtzeitig vor der Inbetriebnahme die Fertigstellung des Bauvorhabens anzuzeigen.
-1.01.2011
-
-Brandschutzverordnung
 
 840.110
+Art. 7
+Übertragung Brandschutztätigkeit
+1
+Für die Entschädigung der Gebäudeversicherung für Leistungen, welche im Auftrag der Gemeinde erbracht werden, gelten die Verrechnungsansätze des Kantons für
+Dienstleistungen an Dritte.
 
-Die Bewilligungsbehörde kann für die Erteilung der Bezugs- oder Betriebsbewilligung Atteste anerkannter Prüfstellen über die Verwendung
-der vorgeschriebenen Brandschutzprodukte verlangen.
+1.3. BRANDSCHUTZKONTROLLEN
+Art. 8
+Abnahmekontrolle
+1
+Die Bauherrschaft hat der Bewilligungsbehörde rechtzeitig vor der Inbetriebnahme
+die Fertigstellung des Bauvorhabens anzuzeigen.
 2
-
+Die Bewilligungsbehörde kann für die Erteilung der Bezugs- oder Betriebsbewilligung Atteste anerkannter Prüfstellen über die Verwendung der vorgeschriebenen
+Brandschutzprodukte verlangen.
 Art. 9
-1
-Gegenstand der periodischen Brandschutzkontrollen bildet die Prüfung Periodische
-randschutzder Einhaltung der Brandschutzvorschriften. Dabei ist insbesondere zu B
-kontrollen
-prüfen ob:
-1. Kontrolla) die Feuerungs- und Rauchabzugsanlagen den Vorschriften entspre- umfang
-chen und ordnungsgemäss unterhalten sind;
-b) allfälliges brennbares Material in einem genügenden Abstand von
-Feuerungseinrichtungen gelagert ist;
-c) Feuerungsabfälle, Asche, Rauchzeugabfälle und dergleichen vorschriftsgemäss gelagert werden;
-d) die Treppenhäuser und alle sonstigen Fluchtwege frei begehbar sind
-oder zweckentfremdet benutzt werden;
-e) Brandmauern, Brandabschnitte und Brandabschlüsse vorschriftskonform sind;
-f) die vorgeschriebenen Löscheinrichtungen und -geräte einsatzbereit
-oder funktionstüchtig sind;
-g) Treibstoffe oder andere feuergefährliche Stoffe vorschriftsgemäss gelagert werden;
-h) Fahrzeuge, Geräte oder Maschinen mit Verbrennungsmotoren vorschriftsgemäss abgestellt sind;
-i) die bestimmungsgemässe Nutzung der Räume eingehalten wird und
-keine Fremdnutzung stattfindet;
-k) die Betriebsbereitschaft der technischen Brandschutzeinrichtungen
-sowie der haustechnischen Anlagen gewährleistet ist.
-2
-Die Bewilligungsbehörde führt ein Verzeichnis über die ihrer Kontrolle
-unterstellten Bauten oder Anlagen. Das Verzeichnis enthält die für die
-Brandverhütung wichtigen Angaben, insbesondere über die Kontrollen,
-die festgestellten Mängel und die zu deren Behebung angeordneten Massnahmen.
-Art. 10
-1
-2. KontrollAlle zwei Jahre sind zu kontrollieren:
-perioden
-a) Gebäude, welche feuer- und explosionsgefährdet sind;
-b) Beherbergungsbetriebe wie Spitäler, Alters- und Pflegeheime, in denen zehn oder mehr Personen aufgenommen werden, die auf fremde
-Hilfe angewiesen sind;
-c) Verkaufsgeschäfte mit einer gesamten Verkaufsfläche von mehr als
-1 200 m2;
-d) Bauten und Anlagen mit Räumen mit grosser Personenbelegung, insbesondere Mehrzweck-, Sport- und Ausstellungshallen, Schulbauten
 
-1.01.2011
+Periodische Brandschutzkontrollen
+1. Kontrollumfang
+1
+Gegenstand der periodischen Brandschutzkontrollen bildet die Prüfung der Einhaltung der Brandschutzvorschriften. Dabei ist insbesondere zu prüfen ob:
+a)
+die Feuerungs- und Rauchabzugsanlagen den Vorschriften entsprechen und
+ordnungsgemäss unterhalten sind;
+b)
+allfälliges brennbares Material in einem genügenden Abstand von Feuerungseinrichtungen gelagert ist;
+c)
+Feuerungsabfälle, Asche, Rauchzeugabfälle und dergleichen vorschriftsgemäss gelagert werden;
+d)
+die Treppenhäuser und alle sonstigen Fluchtwege frei begehbar sind oder
+zweckentfremdet benutzt werden;
+e)
+Brandmauern, Brandabschnitte und Brandabschlüsse vorschriftskonform sind;
+f)
+die vorgeschriebenen Löscheinrichtungen und -geräte einsatzbereit oder funktionstüchtig sind;
+g)
+Treibstoffe oder andere feuergefährliche Stoffe vorschriftsgemäss gelagert
+werden;
+h)
+Fahrzeuge, Geräte oder Maschinen mit Verbrennungsmotoren vorschriftsgemäss abgestellt sind;
+i)
+die bestimmungsgemässe Nutzung der Räume eingehalten wird und keine
+Fremdnutzung stattfindet;
+k)
+die Betriebsbereitschaft der technischen Brandschutzeinrichtungen sowie der
+haustechnischen Anlagen gewährleistet ist.
+2
+Die Bewilligungsbehörde führt ein Verzeichnis über die ihrer Kontrolle unterstellten Bauten oder Anlagen. Das Verzeichnis enthält die für die Brandverhütung wichtigen Angaben, insbesondere über die Kontrollen, die festgestellten Mängel und die
+zu deren Behebung angeordneten Massnahmen.
 
 3
 
 840.110
-
-Brandschutzverordnung
-mit Sälen, Bahnhofgebäude, Theater, Kinos, Restaurants und ähnliche Gebäuden mit Räumen, in denen sich mehr als 100 Personen
-aufhalten können;
-e) Gewerbe- und Industriebetriebe.
+Art. 10
+2. Kontrollperioden
+1
+Alle zwei Jahre sind zu kontrollieren:
+a)
+Gebäude, welche feuer- und explosionsgefährdet sind;
+b)
+Beherbergungsbetriebe wie Spitäler, Alters- und Pflegeheime, in denen zehn
+oder mehr Personen aufgenommen werden, die auf fremde Hilfe angewiesen
+sind;
+c)
+Verkaufsgeschäfte mit einer gesamten Verkaufsfläche von mehr als 1200 m²;
+d)
+Bauten und Anlagen mit Räumen mit grosser Personenbelegung, insbesondere
+Mehrzweck-, Sport- und Ausstellungshallen, Schulbauten mit Sälen, Bahnhofgebäude, Theater, Kinos, Restaurants und ähnliche Gebäuden mit Räumen, in
+denen sich mehr als 100 Personen aufhalten können;
+e)
+Gewerbe- und Industriebetriebe.
 2
 Alle fünf Jahre sind zu kontrollieren:
-a) Beherbergungsbetriebe wie Hotels, Pensionen und Ferienheime, in
-denen 15 oder mehr Personen aufgenommen werden, die nicht auf
-fremde Hilfe angewiesen sind;
-b) abgelegene Beherbergungsbetriebe;
-c) Hochhäuser, deren oberstes Geschoss mehr als 22 m über dem der
-Feuerwehr dienenden angrenzenden Terrain liegt beziehungsweise
-mehr als 25 m Traufhöhe aufweist;
-d) Landwirtschaftliche Ökonomie- und Betriebsbauten mit einem
-Rauminhalt von mehr als 3 000m3;
-e) Verkaufsräume mit einer Verkaufsfläche von weniger als 1 200 m2,
-sofern die maximale Personenanzahl 100 Personen übersteigt;
-f) Einstellräume für Motorfahrzeuge mit einer Grundfläche von mehr
-als 600 m2;
-g) Kleingewerbebetriebe, welche nicht feuer- oder explosionsgefährlich
-sind;
-h) Gastwirtschaftsbetriebe bis maximal 100 Personen.
+a)
+Beherbergungsbetriebe wie Hotels, Pensionen und Ferienheime, in denen 15
+oder mehr Personen aufgenommen werden, die nicht auf fremde Hilfe angewiesen sind;
+b)
+abgelegene Beherbergungsbetriebe;
+c)
+Hochhäuser, deren oberstes Geschoss mehr als 22 m über dem der Feuerwehr
+dienenden angrenzenden Terrain liegt beziehungsweise mehr als 25 m Traufhöhe aufweist;
+d)
+Landwirtschaftliche Ökonomie- und Betriebsbauten mit einem Rauminhalt
+von mehr als 3000 m³;
+e)
+Verkaufsräume mit einer Verkaufsfläche von weniger als 1200 m², sofern die
+maximale Personenanzahl 100 Personen übersteigt;
+f)
+Einstellräume für Motorfahrzeuge mit einer Grundfläche von mehr als
+600 m²;
+g)
+Kleingewerbebetriebe, welche nicht feuer- oder explosionsgefährlich sind;
+h)
+Gastwirtschaftsbetriebe bis maximal 100 Personen.
 3
 Alle zehn Jahre sind zu kontrollieren:
-a) Wohngebäude mit Einzelfeuerungen;
-b) Parkhäuser und Einstellräume für Motorfahrzeuge mit einer Grundfläche bis 600 m2;
-c) Büro- und Verwaltungsgebäude;
-d) Verkaufsräume mit einer Verkaufsfläche von weniger als 1 200 m2,
-sofern die maximale Personenzahl 100 Personen nicht übersteigt.
+a)
+Wohngebäude mit Einzelfeuerungen;
+b)
+Parkhäuser und Einstellräume für Motorfahrzeuge mit einer Grundfläche bis
+600 m²;
+c)
+Büro- und Verwaltungsgebäude;
+d)
+Verkaufsräume mit einer Verkaufsfläche von weniger als 1200 m², sofern die
+maximale Personenzahl 100 Personen nicht übersteigt.
 4
-Die zuständige Kontrollbehörde kann den Zeitabstand der periodischen
-Kontrolle für Gebäude und Anlagen mit einer günstigen feuerpolizeilichen
-Risikobeurteilung beziehungsweise brandschutztechnisch einwandfreier
-Ordnung erhöhen und für Gebäude und Anlagen mit einer ungünstigen
-Risikobeurteilung beziehungsweise mit mangelhafter brandschutztechnischer Ordnung verkleinern.
+Die zuständige Kontrollbehörde kann den Zeitabstand der periodischen Kontrolle
+für Gebäude und Anlagen mit einer günstigen feuerpolizeilichen Risikobeurteilung
+beziehungsweise brandschutztechnisch einwandfreier Ordnung erhöhen und für Gebäude und Anlagen mit einer ungünstigen Risikobeurteilung beziehungsweise mit
+mangelhafter brandschutztechnischer Ordnung verkleinern.
 5
-Die Brandschutzbehörde kann Dritte mit den erforderlichen Kenntnissen
-mit der Kontrolle beauftragen.
-
-4.
-Feuerpolizeigebühren
+Die Brandschutzbehörde kann Dritte mit den erforderlichen Kenntnissen mit der
+Kontrolle beauftragen.
 
 4
-
-GEBÜHREN
-
-Art. 11
-Die Gebühren für die Leistungen der Feuerpolizei werden im Anhang 2
-geregelt.
-
-1.01.2011
-
-Brandschutzverordnung
-
-5.
 
 840.110
-
-KAMINFEGERWESEN
-
-Art. 12
+1.4. GEBÜHREN
+Art. 11
+Feuerpolizeigebühren
 1
-Die Entschädigung für Kaminfegerarbeiten setzt sich zusammen aus Kaminfegertarif
-einer Grundtaxe und einer Aufwandentschädigung.
+Die Gebühren für die Leistungen der Feuerpolizei werden im Anhang 2 geregelt.
+
+1.5. KAMINFEGERWESEN
+Art. 12
+Kaminfegertarif
+1
+Die Entschädigung für Kaminfegerarbeiten setzt sich zusammen aus einer Grundtaxe und einer Aufwandentschädigung.
 2
 In der Grundtaxe sind die Kosten enthalten, welche dem einzelnen Reinigungsobjekt nicht direkt zugerechnet werden können.
 3
-Mit der Aufwandentschädigung werden die objektbezogenen Reinigungskosten einschliesslich Benutzung von Geräten, Werkzeugen und
-Maschinen, die Beratung, die Administration sowie die allfälligen Aufwendungen für die Meldung von Brandschutzmängeln abgegolten.
+Mit der Aufwandentschädigung werden die objektbezogenen Reinigungskosten
+einschliesslich Benutzung von Geräten, Werkzeugen und Maschinen, die Beratung,
+die Administration sowie die allfälligen Aufwendungen für die Meldung von Brandschutzmängeln abgegolten.
 4
-Der maximal verrechenbare Aufwand wird in Anhang 3 geregelt. Die
-Zeitaufwandvorgaben entsprechen dem durchschnittlichen Aufwand bei
-einem normalen Verschmutzungsgrad.
+Der maximal verrechenbare Aufwand wird in Anhang 3 geregelt. Die Zeitaufwandvorgaben entsprechen dem durchschnittlichen Aufwand bei einem normalen Verschmutzungsgrad.
 
-II.
-
-Feuerwehrwesen
-
-1.
-
-GEBÄUDEVERSICHERUNG
-
+2. Feuerwehrwesen
+2.1. GEBÄUDEVERSICHERUNG
 Art. 13
-1
 Zuständigkeit
-Die Gebäudeversicherung ist im Feuerwehrwesen zuständig für:
-a) den Erlass von Vorgaben für die Ausbildung, Ausrüstung, Personalbestände, Leistungsstandards der Feuerwehren;
-b) die dem Kanton obliegende Aus- und Weiterbildung der Feuerwehrspezialisten und -kader sowie des Feuerwehrinstruktorenkorps;
-c) die Errichtung und den Betrieb eines Feuerwehrausbildungszentrums;
-d) die Sicherstellung der dauernden Alarmbereitschaft der Feuerwehren
-mittels flächendeckendem Mannschaftsalarmierungssystem;
-e) die konzeptionelle Planung der Organisation des Feuerwehrwesens
-und die Koordination bei der Umsetzung auf kommunaler Ebene;
-f) den Abschluss von Stützpunktverträgen mit den Trägern der Stützpunktfeuerwehren im Auftrag des Kantons;
-g) die gemeinsame Beschaffung von Geräten und Mitteln.
-2
-Sie berücksichtigt beim Erlass von Vorgaben an die Feuerwehren und
-bei der Aus- und Weiterbildung die von der zuständigen kantonalen Direktorenkonferenz beschlossenen Richtlinien.
-Art. 14
 1
-Die Gebäudeversicherung führt folgende Kurse durch:
-1. Kantonale Grundkurse
-a) Unteroffizierskurse;
-b) Offizierskurse;
-c) Kommandantenkurse;
-1.01.2011
-
-Aus- und
-Weiterbildung
+Die Gebäudeversicherung ist im Feuerwehrwesen zuständig für:
+a)
+den Erlass von Vorgaben für die Ausbildung, Ausrüstung, Personalbestände,
+Leistungsstandards der Feuerwehren;
+b)
+die dem Kanton obliegende Aus- und Weiterbildung der Feuerwehrspezialisten und -kader sowie des Feuerwehrinstruktorenkorps;
+c)
+die Errichtung und den Betrieb eines Feuerwehrausbildungszentrums;
+d)
+die Sicherstellung der dauernden Alarmbereitschaft der Feuerwehren mittels
+flächendeckendem Mannschaftsalarmierungssystem;
+e)
+die konzeptionelle Planung der Organisation des Feuerwehrwesens und die
+Koordination bei der Umsetzung auf kommunaler Ebene;
+f)
+den Abschluss von Stützpunktverträgen mit den Trägern der Stützpunktfeuerwehren im Auftrag des Kantons;
+g)
+die gemeinsame Beschaffung von Geräten und Mitteln.
 
 5
 
 840.110
+2
 
-Brandschutzverordnung
-d) Einsatzleitung Grossereignisse;
-e) Kaderkurse in Spezialbereichen;
-f) Instruktorenausbildung.
-2. Spezialistenkurse
-a) Atemschutz;
-b) Öl-Chemiewehr;
-c) Strassen-, Bahn- und Tunnelbereich.
-3. Weiterbildungskurse
-Für alle Bereiche werden Weiterbildungskurse durchgeführt.
+Sie berücksichtigt beim Erlass von Vorgaben an die Feuerwehren und bei der Ausund Weiterbildung die von der zuständigen kantonalen Direktorenkonferenz beschlossenen Richtlinien.
+Art. 14
+Aus- und Weiterbildung
+1
+Die Gebäudeversicherung führt folgende Kurse durch:
+1.
+Kantonale Grundkurse
+a)
+Unteroffizierskurse;
+b)
+Offizierskurse;
+c)
+Kommandantenkurse;
+d)
+Einsatzleitung Grossereignisse;
+e)
+Kaderkurse in Spezialbereichen;
+f)
+Instruktorenausbildung.
+2.
+Spezialistenkurse
+a)
+Atemschutz;
+b)
+Öl-Chemiewehr;
+c)
+Strassen-, Bahn- und Tunnelbereich.
+3.
+Weiterbildungskurse: Für alle Bereiche werden Weiterbildungskurse durchgeführt.
 2
 Das Kursangebot kann je nach Bedarf erweitert oder angepasst werden.
 
-2.
-Mannschaftsalarmierung
-
-Vorsorgliche
-Einsatzplanung
-
-Schadenplatzorganisation
-
-Sorgfaltspflicht
-
-6
-
-FEUERWEHREN
-
+2.2. FEUERWEHREN
 Art. 15
+Mannschaftsalarmierung
+1
 Die Gemeinden haben sich dem Mannschaftsalarmierungssystem der Gebäudeversicherung anzuschliessen und die Endgeräte gemäss den Vorgaben der Gebäudeversicherung zu beschaffen und zu unterhalten.
 Art. 16
-Die Gemeinden haben die Feuer-, Umwelt- und Elementargefahren in ihrem Einsatzgebiet zu beurteilen und den Risiken entsprechende Einsatzpläne zu erstellen. Für hohe Risiken sind spezielle Einsatzpläne zu erstellen. Die Einsatzpläne sind zu beüben.
-Art. 17
+Vorsorgliche Einsatzplanung
 1
-Der Einsatzleiter Feuerwehr ist auf dem Schadenplatz für den Bereich
-Feuerwehr zuständig. Er kann bei Einsätzen, welche spezielle Fachkenntnisse erfordern, Sachverständige anfordern. Der Einsatzleiter Feuerwehr
-ist Teil der Gesamteinsatzleitung.
+Die Gemeinden haben die Feuer-, Umwelt- und Elementargefahren in ihrem Einsatzgebiet zu beurteilen und den Risiken entsprechende Einsatzpläne zu erstellen.
+Für hohe Risiken sind spezielle Einsatzpläne zu erstellen. Die Einsatzpläne sind zu
+beüben.
+Art. 17
+Schadenplatzorganisation
+1
+Der Einsatzleiter Feuerwehr ist auf dem Schadenplatz für den Bereich Feuerwehr
+zuständig. Er kann bei Einsätzen, welche spezielle Fachkenntnisse erfordern, Sachverständige anfordern. Der Einsatzleiter Feuerwehr ist Teil der Gesamteinsatzleitung.
 2
-Nach Abschluss des Feuerwehreinsatzes übergibt er die Verantwortung
-über den Schadenplatz im Bereich Feuerwehr der Polizei.
-3
-Der Einsatzleiter Feuerwehr kann die Räumung des Schadenplatzes veranlassen, soweit dies für das vollständige Löschen des Feuers oder für die
-Beseitigung von Gefahren für Menschen, Tiere, Umwelt oder Sachwerte
-notwendig ist. Weitergehende Aufräumarbeiten sind mit der Gebäudeversicherung und der Polizei abzusprechen.
-Art. 18
-Die Feuerwehr hat darauf zu achten, dass durch ihre Einsatz- oder
-Übungstätigkeiten keine unnötigen Schäden an Gebäuden und anderen
-Sachen verursacht werden. Im Speziellen sind Folgeschäden durch Löschwasser mit geeigneten Massnahmen zu vermindern.
-
-1.01.2011
-
-Brandschutzverordnung
+Nach Abschluss des Feuerwehreinsatzes übergibt er die Verantwortung über den
+Schadenplatz im Bereich Feuerwehr der Polizei.
+6
 
 840.110
-
-Art. 19
-Die Einsatzbereitschaft der Feuerwehr muss auch während eines Ereig- Sicherstellung der
-insatznisses sichergestellt werden, allenfalls unter Einbezug anderer Feuer- Ebereitschaft
-wehren.
-
-III.
-
-Beiträge
-
-1.
-
-ALLGEMEINE BESTIMMUNGEN
-
-Art. 20
-Die Beitragsempfänger oder dessen Rechtsnachfolger haben die Anla- Auflagen
-gen, Einrichtungen, Fahrzeuge, Geräte und Gebäude
-a) einwandfrei zu unterhalten;
-b) dauernd betriebsbereit zu halten;
-c) dem Zweck entsprechend einzusetzen.
-Art. 21
-Werden die Auflagen nicht eingehalten oder die Anlagen, Einrichtun- Rückerstattung
-gen, Fahrzeuge, Geräte und Gebäude, an deren Anschaffung oder Miete
-der Kanton Beiträge entrichtet hat, ihrer Zweckbestimmung entzogen, ist
-für jedes fehlende Jahr der üblichen Nutzungsdauer seit der Beitragsgewährung ein entsprechender Anteil des ausgerichteten Beitrages zu erstatten.
-Art. 22
-Bei Erneuerung von mit Beiträgen des Kantons erstellten beziehungs- Beitragskürzung
-weise angeschafften Anlagen, Einrichtungen, Fahrzeugen, Geräten und
-Gebäuden vor Ablauf der üblichen Nutzungsdauer werden allfällige Beiträge anteilmässig gekürzt.
-
-2.
-
-VORBEUGENDER BRANDSCHUTZ
-
-Art. 23
-1
-Beitragsberechtigte Brandschutzmassnahmen sind die Anschaffung Beitragsbeund Montage von Brandmelde-, Sprinkler- und Blitzschutzanlagen, die rechtigte
-Massnahmen
-von Vereinigung Kantonaler Feuerversicherungen anerkannt sind.
-2
-Beiträge werden nur für Gebäude ausgerichtet, die dem Versicherungsobligatorium unterstehen.
 3
-Keine Beiträge ausgerichtet werden:
-a) für Anlagen, die feuerpolizeilich vorgeschrieben sind oder als Ersatz
-für eine andere Brandschutzmassnahme errichtet werden;
 
-1.01.2011
+Der Einsatzleiter Feuerwehr kann die Räumung des Schadenplatzes veranlassen,
+soweit dies für das vollständige Löschen des Feuers oder für die Beseitigung von
+Gefahren für Menschen, Tiere, Umwelt oder Sachwerte notwendig ist. Weitergehende Aufräumarbeiten sind mit der Gebäudeversicherung und der Polizei abzusprechen.
+Art. 18
+Sorgfaltspflicht
+1
+Die Feuerwehr hat darauf zu achten, dass durch ihre Einsatz- oder Übungstätigkeiten keine unnötigen Schäden an Gebäuden und anderen Sachen verursacht werden.
+Im Speziellen sind Folgeschäden durch Löschwasser mit geeigneten Massnahmen zu
+vermindern.
+Art. 19
+Sicherstellung der Einsatzbereitschaft
+1
+Die Einsatzbereitschaft der Feuerwehr muss auch während eines Ereignisses sichergestellt werden, allenfalls unter Einbezug anderer Feuerwehren.
+
+3. Beiträge
+3.1. ALLGEMEINE BESTIMMUNGEN
+Art. 20
+Auflagen
+1
+Die Beitragsempfänger oder dessen Rechtsnachfolger haben die Anlagen, Einrichtungen, Fahrzeuge, Geräte und Gebäude
+a)
+einwandfrei zu unterhalten;
+b)
+dauernd betriebsbereit zu halten;
+c)
+dem Zweck entsprechend einzusetzen.
+Art. 21
+Rückerstattung
+1
+Werden die Auflagen nicht eingehalten oder die Anlagen, Einrichtungen, Fahrzeuge, Geräte und Gebäude, an deren Anschaffung oder Miete der Kanton Beiträge entrichtet hat, ihrer Zweckbestimmung entzogen, ist für jedes fehlende Jahr der übli chen Nutzungsdauer seit der Beitragsgewährung ein entsprechender Anteil des ausgerichteten Beitrages zu erstatten.
+Art. 22
+Beitragskürzung
+1
+Bei Erneuerung von mit Beiträgen des Kantons erstellten beziehungsweise angeschafften Anlagen, Einrichtungen, Fahrzeugen, Geräten und Gebäuden vor Ablauf
+der üblichen Nutzungsdauer werden allfällige Beiträge anteilmässig gekürzt.
 
 7
 
 840.110
-
-Brandschutzverordnung
-b)
-
-Höhe des
-Beitrages
-
-Art. 24
+3.2. VORBEUGENDER BRANDSCHUTZ
+Art. 23
+Beitragsberechtigte Massnahmen
 1
-Der Beitrag beträgt 25 Prozent der anrechenbaren Kosten für Apparate,
-Leitungen und Montage.
+Beitragsberechtigte Brandschutzmassnahmen sind die Anschaffung und Montage
+von Brandmelde-, Sprinkler- und Blitzschutzanlagen, die von Vereinigung Kantonaler Feuerversicherungen anerkannt sind.
 2
-Erstreckt sich die freiwillig erstellte Anlage nur auf einen Teil des als
-Einheit versicherten Gebäudes, ist der Beitrag anteilmässig zu kürzen.
+Beiträge werden nur für Gebäude ausgerichtet, die dem Versicherungsobligatorium
+unterstehen.
+3
+Keine Beiträge ausgerichtet werden:
+a)
+für Anlagen, die feuerpolizeilich vorgeschrieben sind oder als Ersatz für eine
+andere Brandschutzmassnahme errichtet werden;
+b)
+für Anlagen, die betriebsnotwendig sind oder der Überwachung und dem
+Schutz von technischen Einrichtungen dienen.
+Art. 24
+Höhe des Beitrages
+1
+Der Beitrag beträgt 25 Prozent der anrechenbaren Kosten für Apparate, Leitungen
+und Montage.
+2
+Erstreckt sich die freiwillig erstellte Anlage nur auf einen Teil des als Einheit ver sicherten Gebäudes, ist der Beitrag anteilmässig zu kürzen.
 
-3.
-Beiträge an die
-Feuerwehren
+3.3. FEUERWEHREN
+Art. 25
+
+Beiträge an die Feuerwehren
 1. Investitionsbeiträge
-
-2. Mietbeiträge
-
+1
+Die Gebäudeversicherung leistet folgende Investitionsbeiträge an die Feuerwehren:
+a)
+Gemeindefeuerwehren
+1.
+Grundbeitrag Feuerwehrmagazine: 15 Prozent; Übrige Investitionen: 20
+Prozent
+2.
+Zusatzbeitrag nach finanzieller Leistungsfähigkeit: 0 – 10 Prozent
+b)
+Interkommunale Feuerwehren
+1.
+Grundbeitrag Feuerwehrmagazine: 15 Prozent; Übrige Investitionen: 20
+Prozent
+2.
+Zusatzbeitrag nach finanzieller Leistungsfähigkeit: 0 – 10 Prozent
+3.
+Verbandszuschlag: 2.5 – 7.5 Prozent. Der Verbandszuschlag wird nach
+Zweckmässigkeit der Investitionen für die Erhöhung der Einsatzbereitschaft abgestuft. Der Beitrag kann an neu gegründete interkommunale
+Feuerwehren während maximal drei Jahren um bis zu 20 Prozent auf
+höchstens 50 Prozent erhöht werden.
+c)
+Betriebsfeuerwehren
+1.
+Feuerwehrmagazine: 15 Prozent
+2.
+Übrige Investitionen: 20 Prozent
 8
 
-für Anlagen, die betriebsnotwendig sind oder der Überwachung und
-dem Schutz von technischen Einrichtungen dienen.
-
-FEUERWEHREN
-
-Art. 25
-1
-Die Gebäudeversicherung leistet folgende Investitionsbeiträge an die
-Feuerwehren:
-a) Gemeindefeuerwehren
-– Grundbeitrag
-Feuerwehrmagazine
-15 Prozent
-Übrige Investitionen
-20 Prozent
-– Zusatzbeitrag
-0 – 10 Prozent
-Nach finanzieller Leistungsfähigkeit
-b) Interkommunale Feuerwehren
-– Grundbeitrag
-Feuerwehrmagazine
-15 Prozent
-Übrige Investitionen
-20 Prozent
-– Zusatzbeitrag
-nach finanzieller Leistungsfähigkeit
-0 – 10 Prozent
-– Verbandszuschlag
-2.5 – 7.5 Prozent
-Der Verbandszuschlag wird nach Zweckmässigkeit der Investitionen
-für die Erhöhung der Einsatzbereitschaft abgestuft.
-Der Beitrag kann an neu gegründete interkommunale Feuerwehren
-während maximal drei Jahren um bis zu 20 Prozent auf höchstens 50
-Prozent erhöht werden.
-c) Betriebsfeuerwehren
-– Feuerwehrmagazine
-15 Prozent
-– Übrige Investitionen
-20 Prozent
-2
-Der Zusatzbeitrag an die Feuerwehren wird ausschliesslich Gemeinden
-mit durchschnittlicher oder schwacher finanzieller Leistungsfähigkeit gewährt.
-3
-Feuerwehren von fusionierten Gemeinden gelten während drei Jahren
-nach der Fusion als interkommunale Feuerwehren.
-Art. 26
-Für Feuerwehrlokale kann anstelle eines Investitionsbeitrages ein pauschalierter Beitrag an die Mietkosten geleistet werden, wenn:
-1
-
-1.01.2011
-
-Brandschutzverordnung
-
 840.110
-
-a)
-b)
-
-ein Neubau in nützlicher Zeit nicht möglich ist;
-der Mietvertrag auf mindestens zehn Jahre abgeschlossen und im
-Grundbuch vorgemerkt ist.
 2
-Der Beitrag wird auf dem Neuwert der gemieteten Räume nach deren
-Umbau unter Einbezug der Kosten für die notwendigen Betriebseinrichtungen und die Erstellung des Vorplatzes berechnet.
-Art. 27
-An die Aus- und Weiterbildung der Feuerwehrkader werden folgende 3. Aus- und WeiterbildungsbeiBeiträge ausgerichtet:
-träge
-– Kurse gemäss Artikel 14
-100 Prozent
-– Taggeldbeitrag pro Teilnehmer an kantonalen Grundkursen
-Fr. 150.–
 
-4.
-
-LÖSCHWASSER
-
-Art. 28
-1
-Löschwasserversorgungen sind beitragsberechtigt, wenn sie bezüglich BeitragsvorausMenge und Druck dem Bedarf der Feuerwehr und der Löschanlagen in setzungen
-Gebäuden genügen.
-2
-Für Wasserverteilnetzanlagen mit den notwendigen Überflurhydranten
-werden Beiträge ab Nennweite 100 Millimeter gewährt. Ab Nennweite
-100 Millimeter bis Nennweite 200 Millimeter wird der volle Beitrag geleistet, ab Nennweite 200 Millimeter wird der Beitrag anteilig im Verhältnis von Löschwasser- zu Brauchwassernutzung der Wasserversorgung
-geleistet.
+Der Zusatzbeitrag an die Feuerwehren wird ausschliesslich Gemeinden mit durchschnittlicher oder schwacher finanzieller Leistungsfähigkeit gewährt.
 3
-Die Anforderungen an die Ausgestaltung der Löschwasserversorgung
-sind in Erhaltungszonen, für ständig bewohnte Gebäude ausserhalb des
-Baugebietes und für Landwirtschaftgebäude so festzulegen, dass die daraus entstehenden Kosten den Gemeinden beziehungsweise den betroffenen Gebäudeeigentümern zugemutet werden können.
+Feuerwehren von fusionierten Gemeinden gelten während drei Jahren nach der Fu sion als interkommunale Feuerwehren.
+Art. 26
+2. Mietbeiträge
+1
+Für Feuerwehrlokale kann anstelle eines Investitionsbeitrages ein pauschalierter
+Beitrag an die Mietkosten geleistet werden, wenn:
+a)
+ein Neubau in nützlicher Zeit nicht möglich ist;
+b)
+der Mietvertrag auf mindestens zehn Jahre abgeschlossen und im Grundbuch
+vorgemerkt ist.
+2
+Der Beitrag wird auf dem Neuwert der gemieteten Räume nach deren Umbau unter
+Einbezug der Kosten für die notwendigen Betriebseinrichtungen und die Erstellung
+des Vorplatzes berechnet.
+Art. 27
+3. Aus- und Weiterbildungsbeiträge
+1
+An die Aus- und Weiterbildung der Feuerwehrkader werden folgende Beiträge ausgerichtet:
+a)
+Kurse gemäss Artikel 14: 100 Prozent
+b)
+Taggeldbeitrag pro Teilnehmer an kantonalen Grundkursen: Fr. 150.–
+
+3.4. LÖSCHWASSER
+Art. 28
+Beitragsvoraussetzungen
+1
+Löschwasserversorgungen sind beitragsberechtigt, wenn sie bezüglich Menge und
+Druck dem Bedarf der Feuerwehr und der Löschanlagen in Gebäuden genügen.
+2
+Für Wasserverteilnetzanlagen mit den notwendigen Überflurhydranten werden Beiträge ab Nennweite 100 Millimeter gewährt. Ab Nennweite 100 Millimeter bis
+Nennweite 200 Millimeter wird der volle Beitrag geleistet, ab Nennweite 200 Milli meter wird der Beitrag anteilig im Verhältnis von Löschwasser- zu Brauchwassernutzung der Wasserversorgung geleistet.
+3
+Die Anforderungen an die Ausgestaltung der Löschwasserversorgung sind in Erhaltungszonen, für ständig bewohnte Gebäude ausserhalb des Baugebietes und für
+Landwirtschaftgebäude so festzulegen, dass die daraus entstehenden Kosten den
+Gemeinden beziehungsweise den betroffenen Gebäudeeigentümern zugemutet werden können.
 4
 Hydrantenanlagen sind beitragsberechtigt, wenn sie nach den schweizweit anerkannten Normen erstellt werden.
-5
-Erneuerungsinvestitionen sind beitragsberechtigt, wenn die Anlage die in
-den Richtlinien des Schweizerischen Vereins des Gas- und Wasserfaches
-festgelegte Betriebsdauer erreicht hat. Die Gebäudeversicherung kann in
-begründeten Fällen auch Beiträge an die Erneuerung von Anlagen gewähren, welche die in den Richtlinien festgelegte Betriebsdauer nicht erreicht
-haben.
-Art. 29
-1
-Die Gebäudeversicherung leistet an die anrechenbaren Erstellungskos- Beiträge
-ten von Löschwasserversorgungsanlagen folgende Beiträge:
-1.01.2011
 
 9
 
 840.110
+5
 
-Brandschutzverordnung
-Erstinvestitionen
-15 Prozent
-Grundbeitrag
-Zusatzbeitrag
-0 – 10 Prozent
-nach finanzieller Leistungsfähigkeit
-b) Erneuerungsinvestitionen
-10 Prozent
-Grundbeitrag
-Zusatzbeitrag
-nach finanzieller Leistungsfähigkeit
-0 – 10 Prozent
-2
-Der Zusatzbeitrag wird ausschliesslich Gemeinden mit durchschnittlicher oder schwacher finanzieller Leistungsfähigkeit gewährt.
-3
-Für Gebiete mit geringer baulicher Entwicklung und für Bauten ausserhalb der Baugebiete, ausgenommen landwirtschaftliche Ökonomie- und
-Betriebsbauten mit mehr als 3 000 m3 umbautem Raum, dürfen die Beiträge zwei Prozent der Gebäudeversicherungswerte nicht übersteigen.
-a)
-
-IV.
-Inkrafttreten,
-Aufhebung
-bisherigen Rechts
-
-Schlussbestimmungen
-
-Art. 30
+Erneuerungsinvestitionen sind beitragsberechtigt, wenn die Anlage die in den
+Richtlinien des Schweizerischen Vereins des Gas- und Wasserfaches festgelegte
+Betriebsdauer erreicht hat. Die Gebäudeversicherung kann in begründeten Fällen
+auch Beiträge an die Erneuerung von Anlagen gewähren, welche die in den Richtlinien festgelegte Betriebsdauer nicht erreicht haben.
+Art. 29
+Beiträge
 1
-Diese Verordnung tritt mit dem Gesetz über den vorbeugenden Brandschutz und die Feuerwehr im Kanton Graubünden vom 15. Juni 2010 1) in
-Kraft 2).
+Die Gebäudeversicherung leistet an die anrechenbaren Erstellungskosten von
+Löschwasserversorgungsanlagen folgende Beiträge:
+a)
+Erstinvestitionen
+1.
+Grundbeitrag: 15 Prozent
+2.
+Zusatzbeitrag nach finanzieller Leistungsfähigkeit: 0 – 10 Prozent
+b)
+Erneuerungsinvestitionen
+1.
+Grundbeitrag: 10 Prozent
+2.
+Zusatzbeitrag nach finanzieller Leistungsfähigkeit: 0 – 10 Prozent
+2
+Der Zusatzbeitrag wird ausschliesslich Gemeinden mit durchschnittlicher oder
+schwacher finanzieller Leistungsfähigkeit gewährt.
+3
+Für Gebiete mit geringer baulicher Entwicklung und für Bauten ausserhalb der
+Baugebiete, ausgenommen landwirtschaftliche Ökonomie- und Betriebsbauten mit
+mehr als 3000 m³ umbautem Raum, dürfen die Beiträge zwei Prozent der Gebäude versicherungswerte nicht übersteigen.
+
+4. Schlussbestimmungen
+Art. 30
+Inkrafttreten, Aufhebung bisherigen Rechts
+1
+Diese Verordnung tritt mit dem Gesetz über den vorbeugenden Brandschutz und
+die Feuerwehr im Kanton Graubünden vom 15. Juni 20101) in Kraft2).
 2
 Auf diesen Zeitpunkt werden folgende Erlasse aufgehoben:
-a) Ausführungsbestimmungen zur Feuerpolizeiverordnung vom 19. September 2000 3);
-b) Gebührenverordnung für die Feuerpolizei vom 7. März 1995 4);
-c) Kaminfegertarif vom 17. Oktober 1995 5).
+a)
+Ausführungsbestimmungen zur Feuerpolizeiverordnung vom 19. September
+20003);
+b)
+Gebührenverordnung für die Feuerpolizei vom 7. März 19954);
+c)
+Kaminfegertarif vom 17. Oktober 19955).
 
-1) BR 840.100
-2) 1. Januar 2011
-3) AGS 2000, 3906; BR 838.150
-4) AGS 1995, 3278; BR 838.200
-5) AGS 1995, 3449; BR 838.350
+1)
+2)
+3)
+4)
+5)
 
 10
 
-1.01.2011
-
-Brandschutzverordnung
+BR 840.100
+1. Januar 2011
+AGS 2000, 3906; BR 838.150
+AGS 1995, 3278; BR 838.200
+AGS 1995, 3449; BR 838.350
 
 840.110
 
-Anhang 1
-(Art. 1)
+Änderungstabelle - Nach Beschluss
+Beschluss
+26.10.2010
 
-I.
+Inkrafttreten
+01.01.2011
 
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
+
+11
+
+840.110
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+12
+
+Beschluss
+26.10.2010
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
+
+840.110-A1
+
+Anhang 1: Art. 1
+(Stand 1. Januar 2013)
+
+1.
 Brandschutzvorschriften der Vereinigung Kantonaler
 Feuerversicherungen
 
@@ -612,9 +612,7 @@ BRANDSCHUTZRICHTLINIEN
 –
 –
 
-II.
-
-Brandverhütung, Sicherheit in Betrieben und auf Baustellen, Nr. 1103
+Brandverhütung, Sicherheit in Betrieben und auf Baustellen, Nr. 11-03
 Baustoffe und Bauteile – Klassierung, Nr. 12-03
 Verwendung brennbarer Baustoffe, Nr. 13-03
 Tragwerke, Nr. 14-03
@@ -633,6 +631,11 @@ Lufttechnische Anlagen, Nr. 26-03
 Gefährliche Stoffe, Nr. 27-03
 Brennbare Flüssigkeiten, Nr. 28-03
 
+1
+
+840.110-A1
+
+2.
 Von der Vereinigung Kantonaler Feuerversicherungen
 verbindlich erklärte Richtlinien und Leitsätze von
 Fachorganisationen
@@ -644,40 +647,20 @@ FLÜSSIGGAS-RICHTLINIEN DER EIDG. KOORDINATIONSKOMMISSION FÜR ARBEITSSICHERHEIT
 Teil 1: Behälter, Lagern, Umschlagen und Abfüllen
 Teil 2: Verwendung von Flüssiggas in Haushalt, Gewerbe und Industrie
 
-1.01.2011
-
-11
-
-840.110
-
-Brandschutzverordnung
-
-RICHTLINIEN DES SCHWEIZERISCHEN VEREINS DES
-GAS- UND WASSERFACHES (SVGW) ÜBER:
+RICHTLINIEN DES SCHWEIZERISCHEN VEREINS DES GASUND WASSERFACHES (SVGW) ÜBER:
 –
 –
 –
 
 Gasleitsätze (Gasinstallationen, Aufstellung von Gasapparaten, Hausanschlussleitungen), G1
-Gasheizungen mit Nennwärmeleistung grösser als 70 KW und einem
-Betriebsdruck bis 5 bar, G3
+Gasheizungen mit Nennwärmeleistung grösser als 70 KW und einem Betriebsdruck bis 5 bar, G3
 Gasstrahler und Gaslufterhitzer-Anlagen, G5
 
 LEITSÄTZE DES SCHWEIZERISCHEN ELEKTROTECHNISCHEN VEREINS (ELECTROSUISSE) ÜBER:
 –
 –
 
-III.
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+3.
 –
 –
 –
@@ -687,7 +670,7 @@ III.
 –
 –
 
-12
+2
 
 4022: Blitzschutzsysteme
 4113: Fundamenterder
@@ -698,147 +681,151 @@ Weisung GR Nr. 02 „Schutzabstände“
 Weisung GR Nr. 03 „Holzschindeldächer“
 Weisung GR Nr. 04 „Löscheinrichtungen“
 Weisung GR Nr. 05 „Aufdoppelung bei EI 30 Türen“
-Weisung GR Nr. 06 „Ausrichtung von Beiträgen an Brandmelde-,
-Feuerlösch- und Blitzschutzanlagen“
+Weisung GR Nr. 06 „Ausrichtung von Beiträgen an Brandmelde-, Feuerlöschund Blitzschutzanlagen“
 Weisung GR Nr. 07 „Brandschutz auf Baustellen“
 Weisung GR Nr. 08 „Brandschutzklappen bei Wohn- und Bürobauten“
-Weisung GR Nr. 09 „Projektprüfung, Abnahme und periodische Kontrolle von Sprinkleranlagen“
+
+840.110-A1
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+Weisung GR Nr. 09 „Projektprüfung, Abnahme und periodische Kontrolle von
+Sprinkleranlagen“
 Weisung GR Nr. 10 „Kontroll- und Reinigungsfristen von Feuerungsanlagen“
-Weisung GR Nr. 11 „Pflichtenheft für Sicherheitsbeauftragte in Hotels, Heimen, Anstalten, Spitäler und dergleichen"
-Weisung GR Nr. 12 „Maschinelle Rauch- und Wärmeabzugsanlagen
-(RWA) in Parkhäusern und Einstellräumen für Motorfahrzeuge“
+Weisung GR Nr. 11 „Pflichtenheft für Sicherheitsbeauftragte in Hotels, Heimen,
+Anstalten, Spitäler und dergleichen"
+Weisung GR Nr. 12 „Maschinelle Rauch- und Wärmeabzugsanlagen (RWA) in
+Parkhäusern und Einstellräumen für Motorfahrzeuge“
 Weisung GR Nr. 13 „Zeltbauten / Temporäre Bauten“
-Weisung GR Nr. 14 „Garagen und Unterstände für Motorfahrzeuge
-mit einer Grundrissfläche bis 150 m2“
-Weisung GR Nr. 15 „Rauch- und Wärmeabzugsanlagen (RWA) in
-Räumen mit grosser Personenbelegung und in Verkaufsräumen“
+Weisung GR Nr. 14 „Garagen und Unterstände für Motorfahrzeuge mit einer
+Grundrissfläche bis 150 m2“
+Weisung GR Nr. 15 „Rauch- und Wärmeabzugsanlagen (RWA) in Räumen mit
+grosser Personenbelegung und in Verkaufsräumen“
 Weisung GR Nr. 16 „Ausbau von Kombi- und Grossraumbüros“
 Weisung GR Nr. 17 „Rauch- und Wärmeabzugsanlagen in Verkaufsgeschäften“
-Weisung GR Nr. 18 „Rauch- und Wärmeabzugsanlagen (RWA) in Industrie-, Gewerbe- und Lagerräumen“
-
-1.01.2011
-
-Brandschutzverordnung
-–
-–
-
-840.110
-
-Weisung GR Nr. 19 „Dimensionierung und Konstruktion von Treppen in Wohnbauten“
+Weisung GR Nr. 18 „Rauch- und Wärmeabzugsanlagen (RWA) in Industrie-,
+Gewerbe- und Lagerräumen“
+Weisung GR Nr. 19 „Dimensionierung und Konstruktion von Treppen in
+Wohnbauten“
 Weisung GR Nr. 20 „Schaltgerätekombinationen in Fluchtwegen“
 
-1.01.2011
+3
 
-13
+840.110-A2
 
-840.110
+Anhang 2: Art. 11 Feuerpolizei
+(Stand 1. Januar 2013)
 
-Brandschutzverordnung
-
-Anhang 2
-(Art. 11)
-
-Feuerpolizei
-I.
+1.
+1
 
 Bewilligungsgebühren
 
 Für die Erteilung von Bewilligungen werden folgende Gebühren erhoben:
 a) Beherbergungsbetriebe,
-Fr. 100.– bis Fr. 8 000.–
+Fr. 100.– bis Fr.
+8000.–
 Verkaufsgeschäfte, Bauten
 und Räume mit grosser
 Personenbelegung, Gastwirtschaftsbetriebe, Büround Verwaltungsgebäude
-b) Gewerbe- und IndustriebeFr. 100.– bis Fr. 7 000.–
+b) Gewerbe- und IndustriebeFr. 100.– bis Fr.
+7000.–
 triebe
 c) Hochhäuser
-Fr. 100.– bis Fr. 6 000.–
+Fr. 100.– bis Fr.
+6000.–
 d) Parkhäuser, Tiefgaragen,
-Fr. 100.– bis Fr. 5 000.–
+Fr. 100.– bis Fr.
+5000.–
 Einstellräume für Motorfahrzeuge
-e) Wohnbauten, VerkaufsFr. 100.– bis Fr. 3 000.–
+e) Wohnbauten, VerkaufsFr. 100.– bis Fr.
+3000.–
 räume, Kleingewerbe
 f)
-Landwirtschaftliche OekoFr. 100.– bis Fr. 2 000.–
+Landwirtschaftliche OekoFr. 100.– bis Fr.
+2000.–
 nomie- und Betriebsbauten
 g) Klein- und Nebenbauten
 Fr. 100.– bis Fr.
 300.–
-Fr. 100.– bis Fr. 1 500.–
 h) Anlagen zur Verarbeitung,
+Fr. 100.– bis Fr.
+1500.–
 zum Umschlag oder zur
 Lagerung von feuer- und
 explosionsgefährlichen
 Stoffen sowie Lager brennbarer Flüssigkeiten
-Fr. 100.– bis Fr. 1 500.–
 i)
 Anlagen des technischen
+Fr. 100.– bis Fr.
+1500.–
 Brandschutzes sowie haustechnische Anlagen
 k) Stationäre Anlagen für den
 Fr. 100.– bis Fr.
-1'000.–
+1000.–
 Gebrauch von Gasen
 l)
 Feuerungsanlagen
 Fr. 100.– bis Fr.
 500.–
-2
-In der Bewilligungsgebühr sind zusätzlich die Kosten für die Bau-, die
-Abnahme- und die erste Nachkontrolle enthalten. Für weitere Nachkontrollen werden Gebühren nach Zeitaufwand gemäss den Verrechnungsansätzen für Dienstleistungen der kantonalen Verwaltung an Dritte erhoben.
+
 1
 
-14
+840.110-A2
+2
 
-1.01.2011
+In der Bewilligungsgebühr sind zusätzlich die Kosten für die Bau-, die Abnahmeund die erste Nachkontrolle enthalten. Für weitere Nachkontrollen werden Gebühren
+nach Zeitaufwand gemäss den Verrechnungsansätzen für Dienstleistungen der kantonalen Verwaltung an Dritte erhoben.
 
-Brandschutzverordnung
-
-II.
-
-840.110
+2.
 
 Gebühren für periodische Kontrollen
 
-Für die Vornahme der periodischen Kontrollen gemäss Artikel 10 wird
-eine Gebühr nach Zeitaufwand gemäss den Verrechnungsansätzen für
-Dienstleistungen der kantonalen Verwaltung an Dritte erhoben.
+Für die Vornahme der periodischen Kontrollen gemäss Artikel 10 wird eine Gebühr
+nach Zeitaufwand gemäss den Verrechnungsansätzen für Dienstleistungen der kantonalen Verwaltung an Dritte erhoben.
 
-III.
+3.
 
 Kosten für Untersuchungen und Gutachten
 
-Die Kosten für Untersuchungen und Gutachten durch Fachstellen, die zur
-Abklärung von Bewilligungsgesuchen notwendig sind, sind von den Gesuchstellern zu tragen.
+Die Kosten für Untersuchungen und Gutachten durch Fachstellen, die zur Abklärung
+von Bewilligungsgesuchen notwendig sind, sind von den Gesuchstellern zu tragen.
 
-1.01.2011
-
-15
-
-840.110
-
-Brandschutzverordnung
-
-Anhang 3
-(Art. 12 Abs. 3)
-
-Kaminfegerwesen
-I.
-
-Grundtaxe
-
-Die Grundtaxe beträgt 17 Minuten. Sie darf grundsätzlich nur einmal pro
-Gebäude beziehungsweise pro Feuerungsanlage verrechnet werden.
 2
-Bei Gebäuden, in denen einzelne Betriebe oder Wohnungen über eigene
-Feuerungsanlagen verfügen, die im gleichen Arbeitsgang gereinigt werden, beträgt die Grundtaxe 5 Minuten pro Betrieb oder Wohnung, mindestens aber 17 Minuten pro Gebäude.
-1
 
-II.
+840.110-A3
 
-Zeitaufwandvorgaben
+Anhang 3: Art. 12 Abs. 4: Kaminfegerwesen
+(Stand 1. Januar 2013)
 
 1.
 
+Grundtaxe
+
+1
+
+Die Grundtaxe beträgt 17 Minuten. Sie darf grundsätzlich nur einmal pro Gebäude
+beziehungsweise pro Feuerungsanlage verrechnet werden.
+2
+Bei Gebäuden, in denen einzelne Betriebe oder Wohnungen über eigene Feuerungsanlagen verfügen, die im gleichen Arbeitsgang gereinigt werden, beträgt die
+Grundtaxe 5 Minuten pro Betrieb oder Wohnung, mindestens aber 17 Minuten pro
+Gebäude.
+
+2.
+
+Zeitaufwandvorgaben
+
+2.1.
 ZENTRALHEIZUNGEN (INKL. KAMIN UND
 VERBINDUNGSWEGE BIS ZU 3 M LÄNGE)
 
@@ -853,24 +840,7 @@ Leistung
 100.1
 150.1
 200.1
-250.1
-300.1
-350.1
-400.1
-450.1
-500.1
-600.1
-700.1
-16
 
-bis
-bis
-bis
-bis
-bis
-bis
-bis
-bis
 bis
 bis
 bis
@@ -894,14 +864,6 @@ bis
 150 kW
 200 kW
 250 kW
-300 kW
-350 kW
-400 kW
-450 kW
-500 kW
-600 kW
-700 kW
-800 kW
 
 Vorgabezeit
 50 Minuten
@@ -915,6 +877,49 @@ Vorgabezeit
 110 Minuten
 125 Minuten
 140 Minuten
+
+1
+
+840.110-A3
+250.1
+300.1
+350.1
+400.1
+450.1
+500.1
+600.1
+700.1
+800.1
+900.1
+
+1.2
+
+1.3
+
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+über
+
+300 kW
+350 kW
+400 kW
+450 kW
+500 kW
+600 kW
+700 kW
+800 kW
+900 kW
+1000 kW
+1000 kW
+
 155 Minuten
 170 Minuten
 180 Minuten
@@ -923,104 +928,64 @@ Vorgabezeit
 210 Minuten
 220 Minuten
 230 Minuten
-1.01.2011
+240 Minuten
+250 Minuten
+nach Aufwand
 
-840.110
-
-Brandschutzverordnung
-
-800.1
-900.1
-
-1.2
-
-1.3
-
-2.
-
-bis
-bis
-über
-
-900 kW
-1 000 kW
-1 000 kW
-
-Zuschlag für Verbrennungshilfen
+Zuschlag für Verbrennungshilfen in der Heizungsvorgabezeit
 und Einbauten bis 5
+inbegriffen
 ab 6 1/10
+Heizungsvorgabezeit
 Reinigung von Filteranlagen
+nach Aufwand
 
-(2 Züge unter je 50 cm gelten als 1 Zug)
+2.2.
+KOCHHERD-, KACHEL- UND BACKOFENZENTRALHEIZUNGEN, INKL. DREI ZÜGE
+bis 20 kW
+ab 20,1 kW
+Zuschlag für jeden weite- (2 Züge unter je 50 cm gelten als
+ren Zug
+1 Zug)
+Zuschlag für Bratöfen
 
 45 Minuten
 55 Minuten
 4 Minuten
 4 Minuten
 
+2.3.
 HEIZ-, SITZ-, TRAG-, KACHEL-, BADE-, BACKÖFEN
 UND DERGLEICHEN ANLAGEN
-
-Grundansatz inkl. 1
-Zug
-Zuschlag für jeden weiteren Zug
+Grundansatz inkl. 1 Zug
+Zuschlag für jeden weite- (2 Züge unter je 50 cm gelten als 1
+ren Zug
+Zug)
 Zuschlag je Aufsatz
 
-4.
-
-in der Heizungsvorgabezeit
-inbegriffen
-Heizungsvorgabezeit
-nach Aufwand
-
-KOCHHERD-, KACHEL- UND BACKOFENZENTRALHEIZUNGEN, INKL. DREI ZÜGE
-
-bis 20 kW
-ab 20,1 kW
-Zuschlag für jeden
-weiteren Zug
-Zuschlag für Bratöfen
-
-3.
-
-240 Minuten
-250 Minuten
-nach Aufwand
+2
 
 12 Minuten
-(2 Züge unter je 50 cm gelten als 1 Zug)
-
 4 Minuten
 6 Minuten
 
+840.110-A3
+
+2.4.
+
 LOCHHERDE
 
-Grundansatz inkl. 3
-Kochlöcher
-Zuschlag für jedes
-weitere Kochloch
+Grundansatz inkl. 3 Kochlöcher
+Zuschlag für jedes weitere (als ein Kochloch gelten auch
+Kochloch
+Bratöfen, aushebbare und eingebaute Schiffe und Kochplatten)
+Zuschlag für Warmwasserund Boilereinbauten
 
-Zuschlag für Warmwasser- und Boilereinbauten
-
-1.01.2011
-
-10 Minuten
-(als ein Kochloch gelten
-auch Bratöfen, aushebbare
-und eingebaute Schiffe und
-Kochplatten)
+2.5.
 
 4 Minuten
 
 4 Minuten
-
-17
-
-840.110
-
-Brandschutzverordnung
-
-5.
 
 PLATTENHERDE
 
@@ -1029,7 +994,14 @@ Zuschlag für weitere 10 dm2 je
 Zuschlag für Warmwasser- und Boilereinbauten
 Zuschlag für Bratöfen
 
-6.
+2.6.
+
+10 Minuten
+
+18 Minuten
+4 Minuten
+4 Minuten
+4 Minuten
 
 ÖLÖFEN
 
@@ -1038,75 +1010,66 @@ ab 10,1 kW, 1 Brenner
 Zuschlag für Ein- und Ausbau elektr. Zündung
 Verbrennungsluftventilator
 
-7.
-
-18 Minuten
-4 Minuten
-4 Minuten
-4 Minuten
-
 20 Minuten
 25 Minuten
 5 Minuten
 10 Minuten
 
+2.7.
 CHEMINÉES, RAUCHKAMMERN, RAUCHKÜCHEN
 UND DERGLEICHEN ANLAGEN
 nach Aufwand
 
-8.
+2.8.
 
 KAMINE UND VERBINDUNGSWEGE
 
-Bei Zentralheizungen (Ziff. 1) sind Kontrolle und Reinigung der Kamine
-und bis 3 m lange Verbindungswege in der Vorgabezeit eingeschlossen.
-Längere Verbindungswege werden nach Pos. 8.4 verrechnet. Bei allen
-speziellen Zentralheizungen (Ziff. 2) und Einzelfeuerstellen (Ziff. 3–7)
-werden Kontrolle und Reinigung des Kamins und von über 1 m langen
-Verbindungswegen separat berechnet.
+Bei Zentralheizungen (Ziff. 1) sind Kontrolle und Reinigung der Kamine und bis 3
+m lange Verbindungswege in der Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach Pos. 8.4 verrechnet. Bei allen speziellen Zentralheizungen
+(Ziff. 2) und Einzelfeuerstellen (Ziff. 3–7) werden Kontrolle und Reinigung des
+Kamins und von über 1 m langen Verbindungswegen separat berechnet.
+
+3
+
+840.110-A3
+
 8.1 Kamine
 bis 9,00 m Länge
-12 Minuten
 9,01–15,00 m Länge
-16 Minuten
 15,01 und mehr m Länge
-20 Minuten
 8.2 Steigbare Kamine
-Kamine, die zur Reinigung innen bestiegen wernach Aufwand
-den müssen
+Kamine, die zur Reinigung innen bestiegen werden müssen
 8.3 Ausbrennen
-nach Aufwand
 8.4 Verbindungswege
 1,00–5,00 m Länge
-6 Minuten
 5,01–8.00 m Länge
+8,01 und mehr m Länge (für die Berechnung gelten
+zwei Winkel als 1 m Länge)
+
+2.9.
+
+12 Minuten
+16 Minuten
+20 Minuten
+nach Aufwand
+nach Aufwand
+6 Minuten
 10 Minuten
-8,01 und mehr m Länge (für die Berechnung gelnach Aufwand
-ten zwei Winkel als 1 m Länge)
-
-18
-
-1.01.2011
-
-840.110
-
-Brandschutzverordnung
-
-9.
+nach Aufwand
 
 GASFEUERUNGEN
 
 Feuerungs- und Rauchabzugsanlagen
 
-10.
-
-nach Aufwand
+2.10.
 
 GEWERBLICHE FEUERUNGSANLAGEN
 
 Nicht der Raumheizung dienend, in gewerblichen, industriellen und dergleichen Betrieben
 
-11.
+2.11.
+
+nach Aufwand
 
 nach Aufwand
 
@@ -1114,70 +1077,50 @@ KONTROLLARBEITEN
 
 nach Aufwand
 
-12.
+2.12.
 
 ÜBERSCHREITUNG DER VORGABEZEIT
 
-Wird die Vorgabezeit aus Gründen, die in der Anlage liegen, um mehr als
-20 Prozent, mindestens aber 10 Minuten über- oder unterschritten, ist
-nach effektivem Zeitaufwand und Grundtaxe abzurechnen.
+Wird die Vorgabezeit aus Gründen, die in der Anlage liegen, um mehr als 20 Prozent, mindestens aber 10 Minuten über- oder unterschritten, ist nach effektivem
+Zeitaufwand und Grundtaxe abzurechnen.
 
-III.
+4
 
-Entschädigungsansätze
+840.110-A3
+3.
 
-Zeitaufwand
-pro Minute
+Entschädigungsansatz
 
-Meister und Geselle
-Fr.
-1.22
+Der Entschädigungsansatz für Meister und Geselle beträgt 1.30 Franken pro Minute.
 
-Lehrling
-Fr.
-–.48
-
-Für die durch Lehrlinge ausgeführten Arbeiten gilt Folgendes:
-a) bei der Rechnungsstellung nach Vorgabezeit kann der Entschädigungsansatz Meister und Geselle verrechnet werden.
-b) bei der Rechnungsstellung nach Aufwand ist der Entschädigungsansatz Lehrling zu verrechnen.
-
-IV.
+4.
 
 Zuschläge
 
-1.
-
+4.1.
 REINIGUNG IN NICHT MIT MOTORFAHRZEUGEN
 ERREICHBAREN GEBÄUDE
+Bei Reinigungsarbeiten in Siedlungen abseits von mit Motorfahrzeugen erreichbaren
+beziehungsweise befahrbaren Strassen kann der entsprechende Fussweg nach Zeitaufwand verrechnet werden. Die Kosten für den Zeitaufwand zur Bewältigung des
+Fussweges sowie allfällige Fahrbewilligungsgebühren und Transportkosten sind auf
+die gereinigten Objekte aufzuteilen.
 
-Bei Reinigungsarbeiten in Siedlungen abseits von mit Motorfahrzeugen
-erreichbaren beziehungsweise befahrbaren Strassen kann der entsprechende Fussweg nach Zeitaufwand verrechnet werden. Die Kosten für den
-Zeitaufwand zur Bewältigung des Fussweges sowie allfällige Fahrbewilligungsgebühren und Transportkosten sind auf die gereinigten Objekte aufzuteilen.
-
-1.01.2011
-
-19
-
-840.110
-
-Brandschutzverordnung
-
-2.
-
+4.2.
 ANGEKÜNDIGTE REINIGUNG KANN NICHT
 DURCHGEFÜHRT WERDEN
+Der Kaminfegermeister hat die Reinigung der Feuerungsanlage mindestens sieben
+Tage vorher der Eigentümerin beziehungsweise dem Eigentümer oder der Mieterin
+beziehungsweise dem Mieter anzuzeigen. Verschiebt die Eigentümerin beziehungsweise der Eigentümer oder die Mieterin beziehungsweise der Mieter den Termin
+nicht mindestens 24 Stunden im Voraus, kann die Grundtaxe verrechnet werden.
 
-Der Kaminfegermeister hat die Reinigung der Feuerungsanlage mindestens sieben Tage vorher der Eigentümerin beziehungsweise dem Eigentümer oder der Mieterin beziehungsweise dem Mieter anzuzeigen. Verschiebt die Eigentümerin beziehungsweise der Eigentümer oder die Mieterin beziehungsweise der Mieter den Termin nicht mindestens 24 Stunden im Voraus, kann die Grundtaxe verrechnet werden.
-
-V.
+5.
 
 Alkalische Heizkesselreinigung
 
-Die Reinigung der Öl- und Gasfeuerungsanlagen hat, soweit möglich, alkalisch zu erfolgen.
-Die Mehrkosten der Reinigung mit alkalischen Hilfsmitteln dürfen die
-Kosten der ordentlichen Reinigung ohne Grundtaxe um 50 Prozent übersteigen. In den Kosten sind der zeitliche Mehraufwand und das Material
-eingeschlossen. Die Entsorgungskosten können zu Selbstkosten verrechnet werden.
+Die Reinigung der Öl- und Gasfeuerungsanlagen hat, soweit möglich, alkalisch zu
+erfolgen.
+Die Mehrkosten der Reinigung mit alkalischen Hilfsmitteln dürfen die Kosten der
+ordentlichen Reinigung ohne Grundtaxe um 50 Prozent übersteigen. In den Kosten
+sind der zeitliche Mehraufwand und das Material eingeschlossen. Die Entsorgungskosten können zu Selbstkosten verrechnet werden.
 
-20
-
-1.01.2011
+5
