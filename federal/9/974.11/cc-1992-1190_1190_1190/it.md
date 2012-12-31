@@ -4,8 +4,8 @@ sr: "974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1190_1190_1190"
 title: "Ordinanza del 6 maggio 1992 concernente la cooperazione con gli Stati dell'Europa dell'Est"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1190_1190_1190/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1190_1190_1190-20120401-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1190_1190_1190/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1190_1190_1190-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dell’Europa dell’Est1
 
 974.11
 
-del 6 maggio 1992 (Stato 1° aprile 2012)
+del 6 maggio 1992 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 19 della legge federale del 24 marzo 20062 sulla cooperazione con
@@ -23,6 +23,7 @@ gli Stati dell’Europa dell’Est;
 visto l’articolo 47 capoverso 2 della legge del 21 marzo 19973 sull’organizzazione
 del Governo e dell’Amministrazione,4
 ordina:
+
 Art. 1
 
 Scopo
@@ -43,20 +44,18 @@ Concezione dei provvedimenti
 1 Il
 
 Dipartimento federale degli affari esteri (DFAE) e il Dipartimento federale
-dell’economia6 (DFE) elaborano in comune le linee direttrici dell’aiuto svizzero a
-favore degli Stati dell’Europa dell’Est. Il DFAE provvede al coordinamento generale
-dei provvedimenti d’aiuto.
-
-2 Il DFAE e il DFE preparano in comune la posizione della Svizzera in caso di
+dell’economia, della formazione e della ricerca (DEFR)6 elaborano in comune le
+linee direttrici dell’aiuto svizzero a favore degli Stati dell’Europa dell’Est. Il DFAE
+provvede al coordinamento generale dei provvedimenti d’aiuto.
+2 Il DFAE e il DEFR preparano in comune la posizione della Svizzera in caso di
 
 negoziati internazionali relativi a provvedimenti di aiuto a favore degli Stati dell’Europa dell’Est per i quali si prevede l’impiego di mezzi finanziari provenienti dai crediti quadro.
-
 RU 1992 1190
 1
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 848).
 2
-RS 974.1
+[RU 2007 2387]. Vedi ora l’art. 18 cpv. 2 della LF del 30 set. 2016 (RS 974.1).
 3
 RS 172.010
 4
@@ -66,7 +65,9 @@ Nuovo testo giusta il n. I dell’O del 15 feb. 2012, in vigore dal 1° mar. 201
 Nuovo termine giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 848). Di detta mod. è tenuto conto in tutto il presente testo.
 6
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 1
 
@@ -141,8 +142,8 @@ alla cooperazione con l’Europa dell’Est.
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 848).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
-è tenuto conto in tutto il presente testo.
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta
+mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 848).
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
@@ -169,21 +170,21 @@ Competenze finanziarie
 20 milioni di franchi.
 2 I provvedimenti che comportano una spesa superiore ai 10 milioni di franchi ma
 
-inferiore ai 20 milioni di franchi sono ordinati dal DFAE o dal DFE d’intesa con il
+inferiore ai 20 milioni di franchi sono ordinati dal DFAE o dal DEFR d’intesa con il
 Dipartimento federale delle finanze.15
 3 I provvedimenti che comportano una spesa superiore a 1 milione di franchi ma
 
 inferiore ai 10 milioni di franchi sono ordinati dalla DSC o dalla SECO.16
 4 I provvedimenti che comportano una spesa massima di 1 milione di franchi sono
 
-ordinati dal responsabile del programma globale del DFAE o del DFE.
+ordinati dal responsabile del programma globale del DFAE o del DEFR.
 Art. 8
 
 Sorpassi di credito
 
 Qualora il costo dei provvedimenti decisi superi per meno di un quarto l’importo
 preventivato, i competenti Dipartimenti, uffici o responsabili del programma globale
-del DFAE o del DFE possono, nell’ambito delle loro competenze finanziarie, assumere i costi suppletivi.
+del DFAE o del DEFR possono, nell’ambito delle loro competenze finanziarie, assumere i costi suppletivi.
 Art. 917
 
 Modifiche
@@ -267,7 +268,7 @@ Controllo degli impegni
 1 La DSC effettua il controllo degli impegni a carico del credito quadro.
 2 La SECO annuncia tempestivamente alla DSC gli impegni che esso stesso o il
 
-DFE hanno preso.
+DEFR hanno preso.
 
 18
 19
@@ -301,7 +302,7 @@ Art. 14
 
 Controllo dell’impiego dei mezzi finanziari
 
-1 Il DFAE o il DFE controllano l’impiego dei mezzi finanziari assegnati a enti es-
+1 Il DFAE o il DEFR controllano l’impiego dei mezzi finanziari assegnati a enti es-
 
 terni all’amministrazione o ad altri servizi federali.
 2 Se del caso essi emanano in collaborazione con il Controllo federale delle finanze
@@ -341,8 +342,8 @@ aiuto finanziario) (di regola
 meno di 1,5 mio. fr. di beni
 d’investimento per progetto)
 
-– Politica, organizzazione dello Stato,
 DSC
+– Politica, organizzazione dello Stato,
 cultura, amministrazione pubblica,
 politica budgetaria
 – Previdenza sociale, istruzione, scienza,
@@ -358,17 +359,23 @@ dell’artigianato
 delle sostanze nocive industriali,
 acqua/acque luride, impianti di tecnica
 ambientale
-– Energia, energia nucleare, carichi residui
+– Energia, energia nucleare, carichi
+residui
 – Telecomunicazioni
 – Trasporti
 – Impianti industriali, privatizzazione
 – Fondi trust
 per sostegno tecnico di
 progetti multilaterali
-– Promozione del commercio
-– Promozione degli investimenti
-– Sdebitamento
-– Aiuto vincolato alla bilancia dei
+–
+–
+–
+–
+
+Promozione del commercio
+Promozione degli investimenti
+Sdebitamento
+Aiuto vincolato alla bilancia dei
 pagamenti
 – Garanzie di crediti
 – Settore finanziario transfrontaliero
