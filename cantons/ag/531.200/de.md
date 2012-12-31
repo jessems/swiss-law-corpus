@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/4494/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/4495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Gewährleistung der öffentlichen Sicherheit
 (Polizeigesetz, PolG)
-Vom 6. Dezember 2005 (Stand 1. Januar 2011)
+Vom 6. Dezember 2005 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 27 und 89 Abs. 2 lit. a der Verfassung des Kantons Aargau vom
@@ -246,8 +246,8 @@ SAR 165.100
 § 17
 Aufnahme in die Polizeischule
 1
-In die Polizeischule kann aufgenommen werden, wer mündig ist, das Schweizer
-Bürgerrecht besitzt, charakterlich, geistig und körperlich geeignet ist sowie die deutsche Sprache in Wort und Schrift beherrscht.
+In die Polizeischule kann aufgenommen werden, wer volljährig ist, das Schweizer
+Bürgerrecht besitzt, charakterlich, geistig und körperlich geeignet ist sowie die deutsche Sprache in Wort und Schrift beherrscht. *
 2
 Über die Zulassung zur Polizeischule entscheidet die Polizeikommandantin oder
 der Polizeikommandant.
@@ -532,6 +532,12 @@ wenn Anzeichen bestehen, dass es zu strafbaren Handlungen kommen könnte.
 Die Aufzeichnungen sind sofort auszuwerten. Sie dürfen ausschliesslich weiter
 bearbeitet werden, wenn Delikte begangen worden sind, und sind zu vernichten,
 sobald der Grund für die Aufzeichnung weggefallen ist.
+§ 37
+Erkennungsdienstliche Massnahmen
+Die Polizei kann, wenn dies zur Erfüllung ihrer Aufgaben notwendig ist, erkennungsdienstliche Massnahmen vornehmen an Personen, deren Identität sich auf
+andere Weise nicht oder nur mit erheblichen Schwierigkeiten feststellen lässt.
+
+1
 
 1)
 
@@ -540,13 +546,8 @@ SR 312.0
 11
 
 531.200
-
-§ 37
-Erkennungsdienstliche Massnahmen
-1
-Die Polizei kann, wenn dies zur Erfüllung ihrer Aufgaben notwendig ist, erkennungsdienstliche Massnahmen vornehmen an Personen, deren Identität sich auf
-andere Weise nicht oder nur mit erheblichen Schwierigkeiten feststellen lässt.
 2
+
 Zulässige erkennungsdienstliche Massnahmen sind
 a)
 die Abnahme von Finger- und Handflächenabdrücken,
@@ -601,6 +602,7 @@ Ersatzperson beigezogen werden.
 12
 
 531.200
+
 § 40
 
 Sicherstellungen
@@ -739,8 +741,8 @@ Das Verfahren richtet sich nach den Bestimmungen des VRPG. *
 § 48bis * Rechtsschutz; Besonderes
 Gegen Massnahmen gemäss den Art. 4–9 des Konkordats über Massnahmen gegen
 Gewalt anlässlich von Sportveranstaltungen kann die betroffene Person Beschwerde
-bei der Präsidentin oder beim Präsidenten des Rekursgerichts im Ausländerrecht als
-einziger und letzter kantonaler Instanz erheben.
+bei der zuständigen Kammerpräsidentin oder dem zuständigen Kammerpräsidenten
+des Verwaltungsgerichts als einziger und letzter kantonaler Instanz erheben. *
 1
 
 2.3. Bearbeitung von Personendaten
@@ -1010,6 +1012,8 @@ Beschluss
 16.03.2010
 16.03.2010
 16.03.2010
+06.12.2011
+06.12.2011
 
 Inkrafttreten
 01.01.2009
@@ -1025,6 +1029,8 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2013
+01.01.2013
 
 Element
 § 24 Abs. 2
@@ -1040,6 +1046,8 @@ Element
 § 35
 § 35 Abs. 2
 § 35 Abs. 5
+§ 17 Abs. 1
+§ 48bis Abs. 1
 
 Änderung
 geändert
@@ -1053,6 +1061,8 @@ Titel geändert
 eingefügt
 eingefügt
 Titel geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -1070,6 +1080,8 @@ AGS 2010/5-3
 AGS 2010/5-3
 AGS 2010/5-3
 AGS 2010/5-3
+AGS 2012/6-3
+AGS 2012/5-2
 
 21
 
@@ -1079,6 +1091,7 @@ AGS 2010/5-3
 Element
 § 2 Abs. 4
 § 3 Abs. 1, lit. k)
+§ 17 Abs. 1
 § 24 Abs. 2
 § 35
 § 35 Abs. 2
@@ -1086,6 +1099,7 @@ Element
 § 48
 § 48 Abs. 2
 § 48bis
+§ 48bis Abs. 1
 § 51 Abs. 2bis
 § 56 Abs. 1
 § 56 Abs. 2
@@ -1096,6 +1110,7 @@ Element
 Beschluss
 16.03.2010
 30.06.2009
+06.12.2011
 04.12.2007
 16.03.2010
 16.03.2010
@@ -1103,6 +1118,7 @@ Beschluss
 30.06.2009
 04.12.2007
 30.06.2009
+06.12.2011
 08.01.2008
 24.03.2009
 24.03.2009
@@ -1111,6 +1127,7 @@ Beschluss
 Inkrafttreten
 01.01.2011
 01.01.2010
+01.01.2013
 01.01.2009
 01.01.2011
 01.01.2011
@@ -1118,6 +1135,7 @@ Inkrafttreten
 01.01.2010
 01.01.2009
 01.01.2010
+01.01.2013
 01.07.2009
 01.03.2010
 01.03.2010
@@ -1127,12 +1145,14 @@ Inkrafttreten
 eingefügt
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
 Titel geändert
 geändert
 eingefügt
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -1141,6 +1161,7 @@ geändert
 AGS Fundstelle
 AGS 2010/5-3
 AGS 2009 S. 314
+AGS 2012/6-3
 AGS 2008 S. 367
 AGS 2010/5-3
 AGS 2010/5-3
@@ -1148,6 +1169,7 @@ AGS 2010/5-3
 AGS 2009 S. 314
 AGS 2008 S. 367
 AGS 2009 S. 314
+AGS 2012/5-2
 AGS 2009 S. 100
 AGS 2010 S. 18
 AGS 2010 S. 18
