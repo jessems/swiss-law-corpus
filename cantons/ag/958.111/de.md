@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "958.111"
 title: "Verordnung über den Betrieb von Geschicklichkeitsspielautomaten und die Kursaalabgabe"
 lang: "de"
-version: "2005-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/958.111/versions/1400/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/958.111/versions/1651/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/286"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Betrieb von Geschicklichkeitsspielautomaten und die Kurs
 
 (Spielbetriebsverordnung, SpBV)
 
-Vom 22.11.2000 (Stand 01.09.2005)
+Vom 22.11.2000 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -103,9 +103,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt zusammen mit den §§ 1–17 und 19 des Gesetzes über den Betrieb von Geschicklichkeitsspielautomaten und die Kursaalabgabe (Spielbetriebsgesetz, SpBG) vom 20. Juni 2000[^5] am 1. Januar 2001 in Kraft.
 
-###### § 14 Altrechliche Geldspielautomaten
-
-<sup>1</sup> Die Bezirksämter beaufsichtigen die altrechtlichen Geldspielautomaten in Gaststätten und Spiellokalen gemäss § 19 des Spielbetriebsgesetzes und erheben die Abgaben.
+###### § 14 \* …
 
 Aarau, 22. November 2000
 
@@ -129,6 +127,7 @@ Pfirter
 | 10.08.2005 | 01.09.2005 | § 3 | totalrevidiert | 2005 S. 456 |
 | 10.08.2005 | 01.09.2005 | § 8 | totalrevidiert | 2005 S. 456 |
 | 10.08.2005 | 01.09.2005 | § 11 Abs. 1 | geändert | 2005 S. 456 |
+| 29.08.2012 | 01.01.2013 | § 14 | aufgehoben | 2012/6-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -138,6 +137,7 @@ Pfirter
 | § 3 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 456 |
 | § 8 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 456 |
 | § 11 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 456 |
+| § 14 | 29.08.2012 | 01.01.2013 | aufgehoben | 2012/6-12 |
 
 [^1]: SAR 958.100
 [^2]: SAR 661.110
