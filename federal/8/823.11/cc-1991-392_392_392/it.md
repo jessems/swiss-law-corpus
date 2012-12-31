@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Legge federale del 6 ottobre 1989 sul collocamento e il personale a prestito (Legge sul collocamento, LC)"
 short: "LC"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20110401-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul collocamento e il personale a prestito
 823.11
 
 (Legge sul collocamento, LC)
-del 6 ottobre 1989 (Stato 1° aprile 2011)
+del 6 ottobre 1989 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2, 34ter capoverso 1 lettere a ed e, 64 capoverso 2 e
@@ -94,7 +94,7 @@ a.
 
 b.
 
-dispone di un locale d’affari adeguato;
+dispone di un locale d’affari adeguato; w
 
 c.
 
@@ -142,8 +142,8 @@ zazione.
 
 2
 
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 Nuova espressione giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2744; FF 2000 205). Di detta mod. è tenuto conto in tutto il presente testo.
 
@@ -898,8 +898,9 @@ relativa al diritto di famiglia o successorio;
 d.
 
 ai tribunali penali e alle autorità istruttorie penali, qualora ne necessitino per
-accertare un crimine o un delitto.
+accertare un crimine o un delitto;
 
+e.20 alle autorità di protezione dei minori e degli adulti, conformemente all’articolo 448 capoverso 4 del Codice civile21.
 2 Purché nessun interesse privato preponderante vi si opponga, i dati possono essere
 
 comunicati:
@@ -917,7 +918,7 @@ sia sancito da una legge federale;
 c.
 
 agli organi della statistica federale, conformemente alla legge federale del
-9 ottobre 199220 sulla statistica federale;
+9 ottobre 199222 sulla statistica federale;
 
 d.
 
@@ -931,10 +932,29 @@ garantito.
 
 a.
 
+18
+19
+20
+21
+22
+
 per i dati non personali: se la comunicazione è giustificata da un interesse
 preponderante;
 
+Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744;
+FF 2000 205).
+RS 831.20
+Introdotta dal n. 25 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
+persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+RS 210
+RS 431.01
+
+13
+
+823.11
 b.
+
+Mercato del lavoro e occasioni di lavoro
 
 per i dati personali: se, nel caso specifico, la persona interessata ha dato il suo
 consenso scritto o, qualora non sia possibile ottenerlo, le circostanze permettono di presumere che la comunicazione dei dati sia nell’interesse della
@@ -944,26 +964,11 @@ persona in cerca di lavoro.
 6 Il Consiglio federale disciplina le modalità di comunicazione e d’informazione della
 
 persona interessata.
-18
-19
-20
-
-Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744;
-FF 2000 205).
-RS 831.20
-RS 431.01
-
-13
-
-823.11
-
-Mercato del lavoro e occasioni di lavoro
-
 7 I dati sono di norma comunicati per scritto e gratuitamente. Il Consiglio federale può
 
 prevedere la riscossione di un emolumento qualora sia necessario un particolare
 dispendio di lavoro.
-Art. 34b21
+Art. 34b23
 
 Consultazione degli atti
 
@@ -993,11 +998,17 @@ presente legge, per i dati necessari all’adempimento di tale compito.
 
 negativamente sulla salute della persona autorizzata a consultare gli atti, questa può
 essere tenuta a designare un medico che glieli comunichi.
-Art. 3522
+Art. 3524
 
 Sistema d’informazione
 
 1 La SECO gestisce un sistema d’informazione che serve a:
+
+23
+24
+25
+
+14
 
 a.
 
@@ -1005,7 +1016,7 @@ facilitare il collocamento;
 
 b.
 
-rendere esecutiva la legge federale del 25 giugno 198223 sull’assicurazione
+rendere esecutiva la legge federale del 25 giugno 198225 sull’assicurazione
 contro la disoccupazione;
 
 c.
@@ -1017,31 +1028,21 @@ d.
 agevolare la collaborazione fra gli organi del servizio pubblico di collocamento, dell’assicurazione contro la disoccupazione, dell’assicurazione per
 l’invalidità e dell’orientamento professionale;
 
-e.24 agevolare la collaborazione fra gli organi dell’assicurazione contro la disoccupazione, il servizio pubblico di collocamento, i collocatori privati e i datori
-di lavoro.
-2 Il sistema d’informazione può trattare dati personali, compresi quelli degni di par-
-
-ticolare protezione conformemente all’articolo 33a capoverso 2, e profili della personalità.
-
-21
-22
-23
-24
-
-14
-
 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744;
 FF 2000 205).
 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2744; FF 2000 205).
 RS 837.0
-Introdotta dal n. II 1 della LF del 19 mar. 2010 sull'assicurazione contro la disoccupazione,
-in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 
 Collocamento e personale a prestito. LF
 
 823.11
 
+e.26 agevolare la collaborazione fra gli organi dell’assicurazione contro la disoccupazione, il servizio pubblico di collocamento, i collocatori privati e i datori
+di lavoro.
+2 Il sistema d’informazione può trattare dati personali, compresi quelli degni di par-
+
+ticolare protezione conformemente all’articolo 33a capoverso 2, e profili della personalità.
 3 I seguenti uffici possono accedere al sistema d’informazione mediante procedura di
 
 richiamo al fine di adempiere i loro compiti legali:
@@ -1051,7 +1052,7 @@ la SECO;
 
 b.
 
-UFM25;
+UFM27;
 
 c.
 
@@ -1083,17 +1084,16 @@ l’Ufficio svizzero del lavoro a domicilio.
 
 3bis Se necessario all’esecuzione della presente legge e della legge federale del 25
 
-giugno 198226 sull’assicurazione contro la disoccupazione, lo scambio di dati personali, compresi quelli degni di particolare protezione e profili della personalità, tra i
+giugno 198228 sull’assicurazione contro la disoccupazione, lo scambio di dati personali, compresi quelli degni di particolare protezione e profili della personalità, tra i
 sistemi d’informazione del servizio pubblico di collocamento e dell’assicurazione
-contro la disoccupazione (art. 83 cpv. 1 lett. i della LF del 25 giu. 1982 sull’assicurazione contro la disoccupazione) è autorizzato.27
-4 La Confederazione partecipa alle spese, nella misura in cui siano dovute all’adem-
-
-pimento di compiti federali.
+contro la disoccupazione (art. 83 cpv. 1 lett. i della LF del 25 giu. 1982 sull’assicurazione contro la disoccupazione) è autorizzato.4 La Confederazione partecipa alle
+spese, nella misura in cui siano dovute all’adempimento di compiti federali.29
 5 Il Consiglio federale disciplina:
 
-25
 26
 27
+28
+29
 
 a.
 
@@ -1119,30 +1119,30 @@ l’organizzazione e la gestione del sistema d’informazione;
 f.
 
 la collaborazione fra le autorità interessate;
-
-g.
-
-la sicurezza dei dati.
-
+Introdotta dal n. II 1 della LF del 19 mar. 2010 sull'assicurazione contro la disoccupazione,
+in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 RS 837.0
-Introdotto dal n. II 1 della LF del 19 mar. 2010 sull'assicurazione contro la disoccupazione,
+Introdotta dal n. II 1 della LF del 19 mar. 2010 sull'assicurazione contro la disoccupazione,
 in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 
 15
 
 823.11
+g.
 
 Mercato del lavoro e occasioni di lavoro
 
-Art. 35a28
+la sicurezza dei dati.
+
+Art. 35a30
 
 Collaborazione interistituzionale e collaborazione
-con collocatori privati29
+con collocatori privati31
 
 1 Ai fini della collaborazione interistituzionale prevista nell’articolo 85f della legge
-del 25 giugno 198230 sull’assicurazione contro la disoccupazione, gli uffici di orientamento professionale, i servizi sociali dei Cantoni e dei Comuni, gli organi di
+del 25 giugno 198232 sull’assicurazione contro la disoccupazione, gli uffici di orientamento professionale, i servizi sociali dei Cantoni e dei Comuni, gli organi di
 esecuzione delle leggi cantonali di aiuto ai disoccupati, dell’assicurazione invalidità,
 dell’assicurazione contro le malattie e della legislazione sull’asilo, le autorità cantonali incaricate della formazione professionale, l’Istituto nazionale svizzero di assicurazione contro gli infortuni, nonché altre istituzioni private o pubbliche importanti
 per la reintegrazione degli assicurati possono essere autorizzati nel caso specifico a
@@ -1156,7 +1156,7 @@ consenso; e
 b.
 
 gli organi menzionati accordano la reciprocità agli organi di esecuzione
-dell’assicurazione contro la disoccupazione.31
+dell’assicurazione contro la disoccupazione.33
 
 1bis Gli organi di esecuzione dell’assicurazione contro la disoccupazione e gli uffici
 dell’assicurazione invalidità sono reciprocamente esonerati dall’obbligo del segreto
@@ -1172,24 +1172,22 @@ le informazioni e i documenti sono utilizzati nei casi in cui non è ancora stab
 1. per decidere qual è il provvedimento di reintegrazione adeguato per
 l’interessato, e
 2. per stabilire le pretese dell’interessato nei confronti dell’assicurazione
-contro la disoccupazione e dell’assicurazione invalidità.32
+contro la disoccupazione e dell’assicurazione invalidità.34
 
 1ter Lo scambio di dati ai sensi del capoverso 1bis può aver luogo anche senza il
 
 consenso dell’interessato e, in casi specifici, anche oralmente. Occorre in seguito
-informare l’interessato sullo scambio di dati e sul suo contenuto.33
+informare l’interessato sullo scambio di dati e sul suo contenuto.35
 2 I collocatori privati che dispongono di un’autorizzazione di collocamento possono
 
 accedere ai dati del sistema d’informazione mediante un’adeguata procedura di
-richiamo. A tal fine i dati devono essere resi anonimi. L’obbligo d’anonimato viene
-meno soltanto se la persona in cerca di lavoro dà il proprio consenso scritto.
 
-28
-29
 30
 31
 32
 33
+34
+35
 
 16
 
@@ -1207,9 +1205,11 @@ FF 2001 254).
 
 Collocamento e personale a prestito. LF
 
-Art. 35b34
-
 823.11
+
+richiamo. A tal fine i dati devono essere resi anonimi. L’obbligo d’anonimato viene
+meno soltanto se la persona in cerca di lavoro dà il proprio consenso scritto.
+Art. 35b36
 
 Elenco delle imprese private di collocamento e di fornitura
 di personale a prestito autorizzate
@@ -1227,19 +1227,19 @@ Osservazione del mercato del lavoro
 
 1 Il Consiglio federale ordina le rilevazioni necessarie per l’osservazione del mercato
 
-del lavoro.35
+del lavoro.37
 2 Gli uffici del lavoro osservano la situazione e l’evoluzione del mercato del lavoro
 
 nel loro Cantone. Presentano rapporto alla SECO sulla situazione del mercato del
 lavoro, come anche sul collocamento pubblico e privato e sulla fornitura di personale
 a prestito.
-3 I risultati sono pubblicati in modo tale da escludere qualsiasi riferimento alle persone interessate.36
+3 I risultati sono pubblicati in modo tale da escludere qualsiasi riferimento alle persone interessate.38
 4 I dati raccolti per l’osservazione del mercato del lavoro possono essere utilizzati
 
 soltanto a scopi statistici.
 Art. 37
 
-Commissione per la politica economica37
+Commissione per la politica economica39
 
 Il Consiglio federale istituisce una Commissione per la politica economica. Nella
 commissione sono rappresentati la Confederazione, i Cantoni, le cerchie scientifiche,
@@ -1249,15 +1249,10 @@ Capitolo 7: Protezione giuridica
 Art. 38
 1 Contro le decisioni prese in virtù della presente legge è ammissibile il ricorso.
 2 Sono autorità di ricorso:
-
-a.
-
-34
-35
 36
 37
-
-almeno un’autorità cantonale, per le decisioni degli uffici del lavoro;
+38
+39
 
 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744;
 FF 2000 205).
@@ -1272,22 +1267,25 @@ conto in tutto il presente testo.
 17
 
 823.11
+a.
 
 Mercato del lavoro e occasioni di lavoro
 
-b.38 il Tribunale amministrativo federale per le decisioni di prima istanza delle
+almeno un’autorità cantonale, per le decisioni degli uffici del lavoro;
+
+b.40 il Tribunale amministrativo federale per le decisioni di prima istanza delle
 autorità federali;
-c.39 il Tribunale federale conformemente alla legge del 17 giugno 2005 40 sul
+c.41 il Tribunale federale conformemente alla legge del 17 giugno 2005 42 sul
 Tribunale federale.
 d.
 
-…41
+…43
 
 3 Il procedimento dinanzi alle autorità cantonali è retto dal diritto procedurale canto-
 
 nale, sempreché il diritto federale non disponga altrimenti. La procedura davanti alle
 autorità federali è retta dalle disposizioni generali sull’amministrazione della giustizia
-federale.42
+federale.44
 
 Capitolo 8: Disposizioni penali
 Art. 39
@@ -1300,16 +1298,16 @@ procura lavoro o fornisce personale a prestito senza possedere l’autorizzazion
 b.
 
 in qualità di collocatore o prestatore, colloca stranieri o li assume come lavoratori in violazione delle prescrizioni legali in materia di manodopera straniera. Rimane salva una pena suppletiva secondo l’articolo 23 della legge
-federale del 26 marzo 193143 sulla dimora e il domicilio degli stranieri.
+federale del 26 marzo 193145 sulla dimora e il domicilio degli stranieri.
 
 2 È punito con la multa sino a 40000 franchi chiunque, intenzionalmente:
 
-38
-39
 40
 41
 42
 43
+44
+45
 
 18
 
@@ -1366,10 +1364,10 @@ da ogni pena.
 4 Chiunque ottiene un’autorizzazione fornendo indicazioni inesatte o fallaci o dissi-
 
 mulando fatti essenziali è punito con una pena detentiva sino a tre anni o con una pena
-pecuniaria.44
+pecuniaria.46
 5 Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge
 
-del 22 marzo 197445 sul diritto penale amministrativo.
+del 22 marzo 197447 sul diritto penale amministrativo.
 6 Il perseguimento penale incombe ai Cantoni.
 
 Capitolo 9: Disposizioni finali
@@ -1392,22 +1390,22 @@ Art. 42
 
 Modificazioni e abrogazioni
 
-1 …46
+1 …48
 2 Sono abrogate:
 
-44
-45
 46
 47
 48
+49
+50
 
 a.
 
-la legge federale del 22 giugno 195147 sul servizio di collocamento;
+la legge federale del 22 giugno 195149 sul servizio di collocamento;
 
 b.
 
-la legge federale del 22 marzo 188848 sulle operazioni delle agenzie di emigrazione.
+la legge federale del 22 marzo 188850 sulle operazioni delle agenzie di emigrazione.
 
 Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
 in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
@@ -1423,7 +1421,7 @@ diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 
 Mercato del lavoro e occasioni di lavoro
 
-Art. 4349
+Art. 4351
 Art. 44
 
 Referendum ed entrata in vigore
@@ -1431,12 +1429,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 199150
-Art. 42 capoverso 1: 1° gennaio 199251
+Data dell’entrata in vigore: 1° luglio 199152
+Art. 42 capoverso 1: 1° gennaio 199253
 
-49
-50
 51
+52
+53
 
 20
 
