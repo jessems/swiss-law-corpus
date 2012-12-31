@@ -4,8 +4,8 @@ sr: "0.424.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/70"
 title: "Convention du 16 décembre 1988 relative à la construction et à l'exploitation d'une Installation européenne de rayonnement synchrotron (avec annexes)"
 lang: "fr"
-version: "2004-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/70/20040709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-70-20040709-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/70/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-70-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ Texte original
 0.424.10
 
 Convention
-relative à la construction et à l’exploitation européenne
-de rayonnement synchrotron
+relative à la construction et à l’exploitation
+d’une Installation européenne de rayonnement synchrotron
 Conclue à Paris le 16 décembre 1988
 Instrument de ratification déposé par la Suisse le 16 décembre 1989
 Entrée en vigueur pour la Suisse le 9 juillet 2004
 
-(Etat le 14 février 2006)
+(Etat le 1er janvier 2013)
 
 Le Gouvernement de la République fédérale d’Allemagne,
 le Gouvernement du Royaume de Belgique,
@@ -105,7 +105,7 @@ d’équipements scientifiques et d’échantillons destinés à être utilisés
 
 2
 
-Construction et exploitation d'une installation européenne
+Construction et exploitation d’une installation européenne
 de rayonnement synchrotron
 
 Art. 5
@@ -135,8 +135,7 @@ b)
 
 La partie des dépenses exposées pendant la phase II qui sont dues à
 l’achèvement de la mise en service de la source, à la construction des lignes
-de lumière complémentaires et à la modification correspondante de la
-source.
+de lumière complémentaires et à la modification correspondante de la source.
 
 4. Les coûts de construction ne doivent pas excéder, en prix de référence 1er janvier
 1987:
@@ -187,8 +186,7 @@ Les augmentations de contributions des Parties contractantes ou les contribution
 des Gouvernements adhérant à la présente Convention conformément à l’art. 12
 doivent être affectées, d’un montant proportionnel à leur contribution du moment, à
 la réduction des contributions des Membres de chaque Partie contractante versant
-une contribution de plus de 4 %, la prime de site de 10 % n’étant pas prise en
-compte.
+une contribution de plus de 4 %, la prime de site de 10 % n’étant pas prise en compte.
 3. Les Membres contribuent aux dépenses de fonctionnement, T.V.A. exclue, dans
 les proportions suivantes:
 27,5 % pour les Membres de la République française (prime de site de 2 %
@@ -213,7 +211,7 @@ inférieure à 4 %.
 
 4
 
-Construction et exploitation d'une installation européenne
+Construction et exploitation d’une installation européenne
 de rayonnement synchrotron
 
 0.424.10
@@ -316,7 +314,7 @@ Société et leurs délégués au Conseil.
 
 RS 0.193.212
 
-Construction et exploitation d'une installation européenne
+Construction et exploitation d’une installation européenne
 de rayonnement synchrotron
 
 Art. 12
@@ -376,12 +374,12 @@ Plan du site
 8
 
 Les annexes ne sont pas publiées au RO. Elles peuvent être obtenues auprès du Secrétariat
-d’Etat de l’éducation et de la recherche, Organisations internationales de recherche,
-3003 Berne.
+d’Etat à la formation, à la recherche et à l’innovation, Organisations internationales de
+recherche, 3003 Berne (voir RO 2012 3631).
 
 0.424.10
 
-Construction et exploitation d'une installation européenne
+Construction et exploitation d’une installation européenne
 de rayonnement synchrotron
 
 Champ d’application le 19 septembre 2005

@@ -4,8 +4,8 @@ sr: "0.424.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/70"
 title: "Übereinkommen vom 16. Dezember 1988 über den Bau und Betrieb einer europäischen Synchrotronstrahlungsanlage (mit Anhängen)"
 lang: "de"
-version: "2004-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/70/20040709/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-70-20040709-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/70/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-70-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Paris am 16. Dezember 1988
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Dezember 1989
 In Kraft getreten für die Schweiz am 9. Juli 2004
 
-(Stand am 14. Februar 2006)
+(Stand am 1. Januar 2013)
 
 Die Regierung des Königreichs Belgien,
 die Regierung des Königreichs Dänemark,
@@ -89,8 +89,7 @@ Organe
 1. Die Organe der Gesellschaft sind der Rat und der Generaldirektor.
 2. Die Delegierten im Rat werden nach einem durch die jeweilige Vertragspartei
 festgelegten Verfahren ernannt und abberufen. Dieses Verfahren soll sicherstellen,
-dass der Rat als Mitgliederversammlung der Gesellschaft handeln kann. Jede Vertragspartei trifft dafür Vorkehrungen, das Ratssekretariat schriftlich von jeder
-Ernennung oder Abberufung zu unterrichten.
+dass der Rat als Mitgliederversammlung der Gesellschaft handeln kann. Jede Vertragspartei trifft dafür Vorkehrungen, das Ratssekretariat schriftlich von jeder Ernennung oder Abberufung zu unterrichten.
 3. Die Gesellschaft erhält einen durch den Rat ernannten angesehenen Wissenschaftler als Generaldirektor.
 Art. 4
 
@@ -152,8 +151,7 @@ beigefügt.
 6. Der Rat überprüft wenigstens einmal jährlich die tatsächlichen und die vorausgeschätzten Baukosten. Gewinnt der Rat zu irgendeinem Zeitpunkt den Eindruck,
 dass die Quelle und die Strahlrohre unter Berücksichtigung der in Absatz 4 festgelegten Kostengrenzen und der in Anhang 2 enthaltenen Zielspezifikationen möglicherweise nicht zufriedenstellend fertiggestellt werden, so legt der Rat auf Anraten
 des Generaldirektors Massnahmen zur Eindämmung der Kosten fest, um sicherzustellen, dass die Grenzen nicht überschritten werden.
-7. Unter aussergewöhnlichen Umständen kann der Rat durch einstimmigen
-Beschluss eine Änderung der Baukosten genehmigen.
+7. Unter aussergewöhnlichen Umständen kann der Rat durch einstimmigen Beschluss eine Änderung der Baukosten genehmigen.
 Art. 6
 
 Beiträge
@@ -222,8 +220,7 @@ Steuern
 Mitgliedern mit Sitz ausserhalb Frankreichs unterliegen nicht der Mehrwertsteuer in
 Frankreich. Diese Bestimmung beschränkt nicht das Recht der Gesellschaft, Abzüge
 vorzunehmen.
-2. Durch die Gesellschaft aus anderen Ländern eingeführte Waren geniessen
-Befreiung von Zöllen im Einklang mit den Vorschriften der Europäischen Gemeinschaft.
+2. Durch die Gesellschaft aus anderen Ländern eingeführte Waren geniessen Befreiung von Zöllen im Einklang mit den Vorschriften der Europäischen Gemeinschaft.
 Art. 8
 
 Absprachen mit anderen Nutzern
@@ -259,6 +256,7 @@ Streitigkeit beteiligten Vertragspartei ist, als Obmann, der die Aufgaben des
 Schiedsgerichts übernimmt und dessen Stimme bei Stimmengleichheit der Schiedsrichter den Ausschlag gibt. Die Schiedsrichter werden innerhalb von zwei Monaten
 nach der Beantragung einer schiedsgerichtlichen Regelung bestellt, der Vorsitzende
 innerhalb von drei Monaten nach diesem Zeitpunkt.
+
 5
 
 0.424.10
@@ -290,10 +288,9 @@ haben, dass die erforderlichen verfassungsrechtlichen Verfahren abgeschlossen si
 oder zwei Monate nach dem Tag, an dem Unterzeichnerregierungen, die wenigstens
 80 % der in Artikel 5 aufgeführten Baukosten tragen, der Regierung der Französischen Republik notifiziert haben, dass sie beschlossen haben, das Übereinkommen
 untereinander in Kraft zu setzen.
-2. Die Regierung der Französischen Republik unterrichtet umgehend alle
-Unterzeichnerregierungen vom Zeitpunkt jeder in Absatz 1 vorgesehenen Notifikation sowie vom Tag des Inkrafttretens dieses Übereinkommens.
-3. Vor Inkrafttreten dieses Übereinkommens kann jede Vertragspartei die
-Bestimmungen der Artikel 1 und 3 in Kraft setzen, um Mitglieder der Gesellschaft zu
+2. Die Regierung der Französischen Republik unterrichtet umgehend alle Unterzeichnerregierungen vom Zeitpunkt jeder in Absatz 1 vorgesehenen Notifikation
+sowie vom Tag des Inkrafttretens dieses Übereinkommens.
+3. Vor Inkrafttreten dieses Übereinkommens kann jede Vertragspartei die Bestimmungen der Artikel 1 und 3 in Kraft setzen, um Mitglieder der Gesellschaft zu
 benennen und Delegierte für den Rat zu ernennen.
 Art. 12
 
@@ -363,9 +360,9 @@ Lageplan
 
 8
 
-Die Anhänge werden in der AS nicht veröffentlicht. Sie können beim Staatssekretariat für
-Bildung und Forschung, Internationale Forschungsorganisationen, 3003 Bern, eingesehen
-werden.
+Die Anhänge werden in der AS nicht veröffentlicht. Sie können beim Staatsekretariat für
+Bildung, Forschung und Innovation, Internationale Forschungsorganisationen, 3003 Bern,
+eingesehen werden (siehe AS 2012 3631).
 
 0.424.10
 
@@ -402,7 +399,7 @@ Vereinigtes Königreich
 6. Juli
 14. März
 
-In-Kraft-Treten
+Inkrafttreten
 
 2004
 1990

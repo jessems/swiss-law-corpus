@@ -4,8 +4,8 @@ sr: "0.424.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/70"
 title: "Convenzione del 16 dicembre 1988 sulla costruzione e sulla gestione di un laboratorio europeo di radiazione di sincrotrone (con All.)"
 lang: "it"
-version: "2004-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/70/20040709/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-70-20040709-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/70/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-70-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclusa a Parigi il 16 dicembre 1988
 Strumento di ratifica depositato dalla Svizzera il 16 dicembre 1989
 Entrata in vigore per la Svizzera il 9 luglio 2004
 
-(Stato 14 febbraio 2006)
+(Stato 1° gennaio 2013)
 
 Il Governo del Regno del Belgio,
 Il Governo del Regno di Danimarca,
@@ -350,18 +350,6 @@ Previsione dell’incidenza annuale di spesa
 Allegato 4
 
 Mappa
-
-3
-
-8
-
-Gli all. non sono pubblicati nella RU. Possono essere ottenuti presso la Segreteria di Stato
-per l’educazione e la ricerca, Organizzazioni internazionali di ricerca, 3003 Berna.
-
-Costruzione e gestione di un laboratorio europeo di radiazione di sincrotrone
-
-0.424.10
-
 Campo d’applicazione il 19 settembre 2005
 Stati parte
 
@@ -392,6 +380,10 @@ Svizzera
 6 luglio
 10 novembre
 16 dicembre
+
+3
+
+8
 
 Entrata in vigore
 
@@ -434,10 +426,6 @@ Entrata in vigore
 2004
 2004
 
-9
-
-0.424.10
-
-10
-
-Scienza e ricerca
+Gli All. non sono pubblicati nella RU. Possono essere ottenuti presso la Segretaria di
+Stato per la formazione, la ricerca e l’innovazione, Organizzazioni internazionali di
+ricerca, 3003 Berna (vedi RU 2012 3631).
