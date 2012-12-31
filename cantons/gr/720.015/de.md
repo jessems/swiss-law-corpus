@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/43108/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/43113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ steuerpflichtig.
 7) BR 720.000
 8) BR 720.000
 
-1.07.2011
+01.01.2013
 
 1
 
@@ -124,7 +124,7 @@ Kraft getreten
 
 2
 
-1.07.2011
+01.01.2013
 
 Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
 
@@ -171,7 +171,7 @@ Gewinnungskosten sind insgesamt nachzuweisen.
 
 1) BR 720.000
 
-1.07.2011
+01.01.2013
 
 3
 
@@ -235,7 +235,7 @@ für ältere Gebäude.
 
 4
 
-1.07.2011
+01.01.2013
 
 Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
 
@@ -244,14 +244,14 @@ Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
 Art. 17
 Bei Unternutzung ist die Unterhaltspauschale von dem um den Unternut- 2. Unternutzung
 zungsabzug gekürzten Eigenmietwert zu berechnen.
-Art. 18
-In Konkubinatsverhältnissen wird vermutet, dass der Konkubinatspartner VIII. KinderKonkubimit dem höheren Reineinkommen den Unterhalt der Kinder zur Hauptsa- abzug:
+Art. 18 1)
+In Konkubinatsverhältnissen mit gemeinsamen Kindern wird vermutet, VIII. KinderKonkubidass der Konkubinatspartner mit dem höheren Reineinkommen den abzug:
 nat (Art. 38 Abs. 1
-che bestreitet.
+Unterhalt der Kinder zur Hauptsache bestreitet.
 lit. d StG)
 Art. 19
 Lebt das Kind abwechslungsweise im Haushalt der Mutter beziehungs- IX. Verheiratetenweise des Vaters und kann kein Elternteil Kinderalimente in Abzug brin- tarif
-gen, wird die Entlastung im Sinne von Artikel 39 Absatz 3 StG 1) in der
+gen, wird die Entlastung im Sinne von Artikel 39 Absatz 3 StG 2) in der
 Regel dem Elternteil mit dem höheren Einkommen gewährt.
 Art. 20
 1
@@ -262,7 +262,7 @@ Kanton und Gemeinden je 45 Prozent;
 Landeskirchen 10 Prozent.
 2
 Die Verteilung auf die Gemeinden erfolgt nach Massgabe von Artikel
-105d Absatz 2 StG 2).
+105d Absatz 2 StG 3).
 3
 Für die Zuteilung der Steuererträge auf die beiden Landeskirchen wird
 der gleiche Schlüssel verwendet wie für die Zuteilung der Kultussteuern.
@@ -279,16 +279,19 @@ schoben, soweit das Entgelt den Anlagewert des bisherigen Eigentümers Rechtsges
 nicht übersteigt.
 2
 Für den Erwerber findet im Falle des Steueraufschubes Artikel 46 Absatz
-2 StG 3) Anwendung. Andernfalls gilt das Entgelt als Erwerbspreis.
+2 StG 4) Anwendung. Andernfalls gilt das Entgelt als Erwerbspreis.
 3
 Der Besitzesdauerabzug bemisst sich nach der mittleren Eigentumsdauer
 unter Berücksichtigung der Anlagewerte.
 
-1) BR 720.000
+1) Fassung gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
+
+getreten
 2) BR 720.000
 3) BR 720.000
+4) BR 720.000
 
-1.07.2011
+01.01.2013
 
 5
 
@@ -304,6 +307,8 @@ Erwerbstätigkeit
 
 2. Verschiebung
 des Geschäftsabschlusses
+
+ZEITLICHE BEMESSUNG
 
 Art. 22
 1
@@ -325,8 +330,6 @@ II.
 I. Gesellschaften
 mit Passiveinkünften 1)
 
-ZEITLICHE BEMESSUNG
-
 Die Steuern der juristischen Personen
 
 Art. 24
@@ -336,19 +339,21 @@ Prämien aus Rückversicherung.
 2
 Die Quote der Auslanderträge wird nach dem Umfang und der Bedeutung der Verwaltungstätigkeit in der Schweiz von der Steuerverwaltung
 bestimmt.
+Art.
+
+24a 3)
 
 1) Fassung gemäss RB vom 22. Dezember 2009; am 1. Januar 2010 in Kraft getreten.
 2) BR 720.000
+3) Aufgehoben gemäss RB vom 1. März 2011; rückwirkend am 1. Januar 2011 in
+
+Kraft getreten
 
 6
 
-1.07.2011
+01.01.2013
 
 Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
-
-Art.
-
-24a 1)
 
 III.
 
@@ -386,21 +391,19 @@ Art. 26
 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der II. Ermittlung des
 Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Steuerabzuges
 Leistung.
-1) Aufgehoben gemäss RB vom 1. März 2011; rückwirkend am 1. Januar 2011 in
-
-Kraft getreten
-1.07.2011
+2
+Für die Ermittlung des Steuerabzuges bei hauptberuflicher Tätigkeit
+werden der effektive Bruttolohn für die volle Zahltagsperiode von einem
+Monat (30 Tage), zuzüglich weitere in der betreffenden Zahltagsperiode
+ausbezahlte, überwiesene, gutgeschriebene oder verrechnete steuerbare
+Leistungen berücksichtigt. Unvollständige Zahltagsperioden (Eintritts01.01.2013
 
 7
 
 720.015
 
 Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
-Für die Ermittlung des Steuerabzuges bei hauptberuflicher Tätigkeit
-werden der effektive Bruttolohn für die volle Zahltagsperiode von einem
-Monat (30 Tage), zuzüglich weitere in der betreffenden Zahltagsperiode
-ausbezahlte, überwiesene, gutgeschriebene oder verrechnete steuerbare
-Leistungen berücksichtigt. Unvollständige Zahltagsperioden (Eintrittsund Austrittsmonate) werden zur Satzbestimmung auf Monatsbasis umgerechnet.
+und Austrittsmonate) werden zur Satzbestimmung auf Monatsbasis umgerechnet.
 3
 Bei Stundenlohn sind für die Berechnung des Steuersatzes grundsätzlich
 die effektiv geleisteten Stunden pro Monat massgebend. Wird eine monatliche Stundenanzahl von 180 für einzelne Zahltagsperioden, namentlich
@@ -414,7 +417,6 @@ Durchschnittsverdienstes des Steuerpflichtigen oder aber aufgrund des
 Bei Ersatzeinkünften, welche vom Arbeitgeber direkt an den Steuerpflichtigen ausbezahlt werden, sind zur Bestimmung des Steuerabzuges
 die rückwirkend ausbezahlten Einkünfte auf die entsprechenden Monate
 aufzuteilen.
-2
 
 III. Nebenerwerbstarif
 
@@ -444,76 +446,71 @@ V. Wechsel zwiErhält ein bisher an der Quelle besteuerter alleinstehender Pflic
 schen QuellenNiederlassungsbewilligung, so wird er ab Beginn des folgenden Monats
 steuer und ordentim ordentlichen Verfahren veranlagt. Ist er verheiratet, wird er ab demsellicher Veranlagung
 ben Zeitpunkt zusammen mit dem Ehegatten veranlagt.
-
-8
-
-1.07.2011
-
-Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
-
-720.015
-
+2
 Heiratet ein bisher an der Quelle besteuerter Pflichtiger eine Person mit
 Schweizer Bürgerrecht oder mit Niederlassungsbewilligung, so wird er ab
 Beginn des folgenden Monats im ordentlichen Verfahren veranlagt.
 3
 Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem Ehepartner mit Schweizer Bürgerrecht oder Niederlassungsbewilligung löst für eine ausländische Arbeitnehmerin oder einen ausländischen
+8
+
+01.01.2013
+
+Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
+
+720.015
+
 Arbeitnehmer ohne Niederlassungsbewilligung ab Beginn des folgenden
 Monats wieder die Besteuerung an der Quelle aus.
-2
-
 Art. 30
-Erhält
-der
-Steuerpflichtige
-die
-Vergütungen
-von
-einem VI. Ordentliche
+Erhält der Steuerpflichtige die Vergütungen von einem Leistungsschuldner VI. Ordentliche
 bei
-Leistungsschuldner im Ausland, und werden diese nicht von einer Veranlagung
+im Ausland, und werden diese nicht von einer Betriebsstätte oder einer Veranlagung
 Vergütungen aus
-Betriebsstätte oder einer festen Einrichtung in der Schweiz getragen, so dem Ausland
-wird er im ordentlichen Verfahren veranlagt.
+festen Einrichtung in der Schweiz getragen, so wird er im ordentlichen dem Ausland
+Verfahren veranlagt.
 Art. 31
 1 1)
-Steuerpflichtige nach Artikel 98 Absatz 1 Litera a StG können, soweit VII. Tarifkein fester Steuersatz zur Anwendung gelangt, bis Ende März des auf die korrektur
+Steuerpflichtige nach Artikel 98 Absatz 1 Litera a sowie unter Artikel VII. Tarif98 Absatz 1 Litera b StG fallende Quasi-Ansässige können, soweit kein korrektur
+fester Steuersatz zur Anwendung gelangt, bis Ende März des auf die
 Fälligkeit der Leistung folgenden Kalenderjahres bei der Kantonalen
 Steuerverwaltung schriftlich ein Begehren um Tarifkorrektur stellen.
-Damit können mit dem Einkommen zusammenhängende Abzüge, die
-Schuldzinsen, Unterhaltsbeiträge, Beiträge in die gebundene
-Selbstvorsorge, Krankheits- und Unfallkosten, behinderungsbedingte
-Kosten sowie Kinderbetreuungskosten geltend gemacht werden, soweit
-diese nicht im Tarif berücksichtigt sind.
+Damit können mit dem Einkommen zusammenhängende Abzüge, erhöhte
+Berufsauslagen, Schuldzinsen, Unterhaltsbeiträge, Beiträge in die
+gebundene Selbstvorsorge, Krankheits- und Unfallkosten, behinderungsbedingte Kosten sowie Kinderbetreuungskosten geltend gemacht werden,
+soweit diese nicht im Tarif berücksichtigt sind.
 2
 Keine Tarifkorrektur wird vorgenommen für Steuerpflichtige mit einer
 nachträglichen ordentlichen Veranlagung.
-3 2)
-Absatz 1 gilt auch für Steuerpflichtige nach Artikel 98 Absatz 1 Litera
-b StG, wenn diese als Quasi-Ansässige qualifiziert werden.
+3
+... 2)
 4 3)
 Für das Verfahren gilt im Übrigen Artikel 42 sinngemäss.
 
-1) Fassung gemäss RB vom 1. März 2011; rückwirkend am 1. Januar 2011 in Kraft
+2.
+
+NATÜRLICHE UND JURISTISCHE PERSONEN OHNE
+STEUERRECHTLICHEN WOHNSITZ ODER
+AUFENTHALT IN DER SCHWEIZ
+
+Art. 32
+Als im Ausland wohnhafte Steuerpflichtige gelten natürliche Personen I. Begriff
+ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz.
+
+1) Fassung gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
 
 getreten
-2) Fassung gemäss RB vom 1. März 2011; rückwirkend am 1. Januar 2011 in Kraft
+2) Aufgehoben gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
 
 getreten
 3) Fassung gemäss RB vom 1. März 2011; rückwirkend am 1. Januar 2011 in Kraft
 
 getreten
-1.07.2011
+01.01.2013
 
 9
 
 720.015
-
-Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
-
-2.
-
-I. Begriff
 
 II. Bewertung
 von Naturalleistungen
@@ -525,13 +522,10 @@ IV. Renten
 V. Empfänger von
 Kapitalleistungen
 
-NATÜRLICHE UND JURISTISCHE PERSONEN OHNE
-STEUERRECHTLICHEN WOHNSITZ ODER
-AUFENTHALT IN DER SCHWEIZ
+VI. Bezugsminima
 
-Art. 32
-Als im Ausland wohnhafte Steuerpflichtige gelten natürliche Personen
-ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz.
+Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
+
 Art. 33
 Naturalleistungen werden nach den für die eidgenössische Alters- und
 Hinterlassenenversicherung geltenden Ansätzen bewertet.
@@ -558,26 +552,25 @@ a) innerhalb von drei Jahren seit deren Fälligkeit einen entsprechenden
 Antrag stellt und
 b) dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der
 Kapitalleistung Kenntnis hat.
-
-1) BR 720.000
-
-10
-
-1.07.2011
-
-Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
-
-720.015
-
 Art. 37
-Der Steuerabzug an der Quelle entfällt, wenn die steuerbaren Einkünfte VI. Bezugsminima
+Der Steuerabzug an der Quelle entfällt, wenn die steuerbaren Einkünfte
 weniger betragen als:
 a) 300 Franken insgesamt bei Künstlern etc.;
 b) 300 Franken im Kalenderjahr bei Verwaltungsräten;
 c) 300 Franken im Kalenderjahr bei Hypothekargläubigern;
 d) 1 000 Franken im Kalenderjahr bei Empfängern von Vorsorgeleistungen.
 
+1) BR 720.000
+
+10
+
+01.01.2013
+
+Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
+
 3.
+
+720.015
 
 GEMEINSAME BESTIMMUNGEN
 
@@ -606,22 +599,26 @@ b) für verheiratete weibliche Arbeitnehmer den Tarif C;
 c) für verheiratete männliche Arbeitnehmer den Tarif C0.
 2
 Dem Schuldner der steuerbaren Leistung obliegt die Prüfung, ob der Tarif mit oder ohne Kirchensteuer anwendbar ist. Weist sich der Steuerpflichtige in dieser Hinsicht nicht zuverlässig über seine persönlichen Verhältnisse aus, gelangt der Tarif mit Kirchensteuer zur Anwendung.
-1) BR 720.000
+3
+Der Schuldner der steuerbaren Leistung ist verpflichtet, der Bezugsbehörde jeweils gesonderte Abrechnungen für Steuerpflichtige mit und ohne
+Kirchensteuer sowie auf Nebenerwerb erhobene Steuern einzureichen.
+Art. 42
+3)Sind der Steuerpflichtige oder der Schuldner der steuerbaren Leistung 3. Verfügung über
+mit dem Steuerabzug nicht einverstanden, so können sie bis Ende März Steuerpflicht
+des auf die Fälligkeit der Leistung folgenden Kalenderjahres von der Kan1) BR 720.000
 2) BR 720.000
+3) Fassung gemäss RB vom 1. März 2011; rückwirkend am 1. Januar 2011 in Kraft
 
-1.07.2011
+getreten
+01.01.2013
 
 11
 
 720.015
 
 Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
-Der Schuldner der steuerbaren Leistung ist verpflichtet, der Bezugsbehörde jeweils gesonderte Abrechnungen für Steuerpflichtige mit und ohne
-Kirchensteuer sowie auf Nebenerwerb erhobene Steuern einzureichen.
-3
-
-3. Verfügung über
-Steuerpflicht
+tonalen Steuerverwaltung eine Verfügung über Bestand und Umfang der
+Steuerpflicht verlangen. Im Übrigen findet Artikel 133 StG Anwendung.
 
 4. Nachforderung
 und Rückerstattung
@@ -631,13 +628,8 @@ und Rückerstattung
 IV. Erhebung und
 Bezug
 
-Art. 42
-1)Sind der Steuerpflichtige oder der Schuldner der steuerbaren Leistung
-mit dem Steuerabzug nicht einverstanden, so können sie bis Ende März
-des auf die Fälligkeit der Leistung folgenden Kalenderjahres von der
-Kantonalen Steuerverwaltung eine Verfügung über Bestand und Umfang
-der Steuerpflicht verlangen. Im Übrigen findet Artikel 133 StG
-Anwendung.
+V. Weisungen
+
 Art. 43
 1
 Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder
@@ -646,8 +638,7 @@ vorbehalten.
 2
 Das Recht, die Nachforderung geltend zu machen, erlischt 10 Jahre
 nach Ablauf des Kalenderjahres, in dem der Steuerabzug hätte erfolgen
-müssen. Das Verfahren wird durch die kantonale Steuerverwaltung
-durchgeführt. Im Übrigen sind die Artikel 145 - 147 StG 2) sinngemäss anwendbar.
+müssen. Das Verfahren wird durch die kantonale Steuerverwaltung durchgeführt. Im Übrigen sind die Artikel 145 - 147 StG 1) sinngemäss anwendbar.
 3
 Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug
 vorgenommen, so muss er dem Steuerpflichtigen die Differenz zurückzahlen. Hat er hierüber bereits mit der zuständigen Bezugsbehörde abgerechnet, so kann diese den Differenzbetrag direkt dem Steuerpflichtigen zurückerstatten.
@@ -655,32 +646,26 @@ vorgenommen, so muss er dem Steuerpflichtigen die Differenz zurückzahlen. Hat e
 Im Übrigen richtet sich die Rückerstattungspflicht nach Artikel 157 StG.
 Art. 44
 Gegen eine Verfügung über die Quellensteuer kann neben dem Steuerpflichtigen auch der Schuldner der steuerbaren Leistung Einsprache nach
-Artikel 137 StG 3) erheben.
+Artikel 137 StG 2) erheben.
 Art. 45
 1
 Der Schuldner der steuerbaren Leistung erhebt die Quellensteuer und liefert sie der zuständigen Bezugsbehörde ab.
+2
+Die nach Artikel 98 und Artikel 100 StG erhobenen Quellensteuern sind
+der anspruchsberechtigten Gemeinde (Art. 105d StG) 3), die übrigen Quellensteuern der kantonalen Steuerverwaltung abzuliefern.
+Art. 46
+Die kantonale Steuerverwaltung erlässt ergänzende Weisungen an die
+Schuldner der steuerbaren Leistung und an die Gemeinden.
 
-1) Fassung gemäss RB vom 1. März 2011; rückwirkend am 1. Januar 2011 in Kraft
-
-getreten
+1) BR 720.000
 2) BR 720.000
 3) BR 720.000
 
 12
 
-1.07.2011
+01.01.2013
 
 Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
-
-720.015
-
-Die nach Artikel 98 und Artikel 100 StG erhobenen Quellensteuern sind
-der anspruchsberechtigten Gemeinde (Art. 105d StG) 1), die übrigen Quellensteuern der kantonalen Steuerverwaltung abzuliefern.
-2
-
-Art. 46
-Die kantonale Steuerverwaltung erlässt ergänzende Weisungen an die V. Weisungen
-Schuldner der steuerbaren Leistung und an die Gemeinden.
 
 IV.
 
@@ -689,6 +674,8 @@ Verfahrensrecht
 1.
 
 ALLGEMEINE VERFAHRENSGRUNDSÄTZE
+
+720.015
 
 Art. 47
 Die Frist zur Unterzeichnung der Steuererklärung durch den zweiten Ehe- Stellung der
@@ -703,8 +690,22 @@ VERANLAGUNGSVERFAHREN
 
 Art. 48
 Die Steuererklärung ist auch dann einzureichen, wenn eine natürliche oder Steuererklärung
-(Art. 127 Abs. 1 StG)
+1. Pflicht zur
 juristische Person im Kanton nur beschränkt steuerpflichtig ist.
+Einreichung
+(Art. 127
+Abs. 1 StG) 1)
+
+Art. 48a 2)
+1
+Die Kantonale Steuerverwaltung ist berechtigt, ab Steuerperiode 2012 2. Elektronische
+die elektronische Einreichung der Steuererklärung zuzulassen. Der Einreichung
+(Art. 127
+Steuerpflichtige kann zwischen der Einreichung in Papierform und der Abs. 2 StG)
+elektronischen Einreichung wählen.
+2
+Für die Steuererklärung 2012 kann die Kantonale Steuerverwaltung
+einen Testbetrieb einrichten.
 
 3.
 
@@ -722,83 +723,117 @@ Die zweite Rate der Einkommens- und Vermögenssteuer für das jeweilige Steuerja
 3
 Mittlerer Verfall der Einkommens- und Vermögenssteuer des jeweiligen
 Steuerjahres ist der 31. März des dem Steuerjahr folgenden Jahres.
-4
-Die Steuerverwaltung kann bei tiefen Beträgen darauf verzichten, eine
-provisorische Steuerrechnung zu stellen.
 
-1) BR 720.000
+1) Fassung gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
 
-1.07.2011
+getreten
+2) Einfügung gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
+
+getreten
+01.01.2013
 
 13
 
 720.015
 
-II. Mahn- und
+Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
+Die Steuerverwaltung kann bei tiefen Beträgen darauf verzichten, eine
+provisorische Steuerrechnung zu stellen.
+
+4
+
+II. Elektronische
+Rechnungstellung
+(Art. 152
+Abs. 5 StG)
+
+III. Vorauszahlung Grundstückgewinnsteuer (Art. 153
+Abs. 4 StG)
+
+IV. Mahn- und
 Betreibungsgebühren
 (Art. 154a Abs. 2,
-155 Abs. 1 StG)
-III. Nullveranlagung
-(Art. 156a StG)
+155 Abs. 1
+StG) 3)
+V. Nullveranlagung
+(Art. 156a
+StG) 4)
 
-Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
-
-Art. 50
+Art. 49a 1)
+Die Kantonale Steuerverwaltung ist berechtigt, ab Kalenderjahr 2013 und
+nach Anmeldung des Steuerpflichtigen Rechnungen elektronisch
+zuzustellen.
+Art. 49b 2)
 1
+Ein Vorauszahlungszins im Sinne von Artikel 153 Absatz 4 StG und ein
+allfälliger Überschuss werden der Verkäuferschaft gutgeschrieben
+beziehungsweise ausbezahlt.
+2
+Resultiert aus einem Verkauf nicht eine Grundstückgewinnsteuer,
+sondern eine Einkommenssteuer, wird die Vorauszahlung nicht verzinst.
+Art. 50
 Die Gebühr für die zweite Mahnung beträgt 30 Franken.
 2
 Die Betreibungsgebühr beträgt 50 Franken.
+1
+
 Art. 51
-1)Für Bezüger von Ergänzungsleistungen im Sinne des Bundesgesetzes
-über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 2) sowie für Bezüger von Unterstützungsleistungen im Sinne
-von Artikel 1 des kantonalen Gesetzes über die Unterstützung
-Bedürftiger 3) kann auf Antrag hin eine Nullveranlagung erlassen werden,
-sofern das massgebende Vermögen weniger als 25 000 Franken
-(Alleinstehende) beziehungsweise 40 000 Franken (Verheiratete) beträgt.
+5)Für Bezüger von Ergänzungsleistungen im Sinne des Bundesgesetzes
+über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 6) sowie für Bezüger von Unterstützungsleistungen im Sinne
+von Artikel 1 des kantonalen Gesetzes über die Unterstützung Bedürftiger 7) kann auf Antrag hin eine Nullveranlagung erlassen werden, sofern das massgebende Vermögen weniger als 25 000 Franken (Alleinstehende) beziehungsweise 40 000 Franken (Verheiratete) beträgt.
 2
 Das massgebende Vermögen setzt sich zusammen aus dem Reinvermögen plus der Differenz zwischen dem Steuerwert von Liegenschaften und
 deren Verkehrswert gemäss letzter amtlicher Schätzung.
+1
+
+1) Einfügung gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
+
+getreten
+2) Einfügung gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
+
+getreten
+3) Fassung gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
+
+getreten
+4) Fassung gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
+
+getreten
+5) Fassung gemäss RB vom 22. Dezember 2009; am 1. Januar 2010 in Kraft getreten.
+6) SR 831.30
+7) BR 546.250
+
+14
+
+01.01.2013
+
+Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
+
+720.015
+
 3
 Mit dem Antrag gemäss Absatz 1 verzichtet der Steuerpflichtige auf die
 Geltendmachung seines Verrechnungssteueranspruchs.
-1
 
 4.
 
 BEHÖRDEN
 
 Art. 52
-Kantonale Steuer- 1 Der Kantonalen Steuerverwaltung obliegt:
+1
+Kantonale SteuerDer Kantonalen Steuerverwaltung obliegt:
 verwaltung und
-4)
-Gemeindesteuer- a) die Erhebung der Quellensteuern nach DBG , soweit dies nicht in
-ämter (Art. 104
+1)
+a) die Erhebung der Quellensteuern nach DBG , soweit dies nicht in Gemeindesteuerämter (Art. 104
 den Zuständigkeitsbereich der Gemeinden fällt;
 Abs. 4 DBG)
-b) ... 5)
+b) ... 2)
 c) die Verfolgung von Steuerhinterziehungen und von Verletzungen von
 Verfahrenspflichten gemäss Artikel 182 Absatz 4 DBG;
 2
 Den Gemeindesteuerämtern obliegt die Erhebung der Quellensteuern
 nach Artikel 83, 91, 92 und 97 DBG.
 
-1) Fassung gemäss RB vom 22. Dezember 2009; am 1. Januar 2010 in Kraft getreten.
-2) SR 831.30
-3) BR 546.250
-4) SR 642.11
-5) Aufgehoben gemäss RB vom 22. Dezember 2009; am 1. Januar 2010 in Kraft
-
-getreten
-
-14
-
-1.07.2011
-
-Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
-
 5.
-
-720.015
 
 MITARBEIT UND ENTSCHÄDIGUNG DER
 GEMEINDEN
@@ -823,44 +858,53 @@ Die Gemeinde muss pro Gemeindemitarbeiter mindestens 500 Fälle veranlagen.
 3
 Die Steuerverwaltung kann in fachlich begründeten Fällen Ausnahmen
 bewilligen.
+
+1) SR 642.11
+2) Aufgehoben gemäss RB vom 22. Dezember 2009; am 1. Januar 2010 in Kraft
+
+getreten
+01.01.2013
+
+15
+
+720.015
+
+III. Wahlmöglichkeiten
+(Art. 170 Abs. 2 StG)
+
+IV. Mitarbeit bei
+der Veranlagung
+(Art. 170 Abs. 1 StG)
+
+Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
+
 Art. 55
 1
-Die Gemeinde kann beantragen, 50, 60, 70 oder 80 Prozent der Fälle zu III. Wahlmöglichveranlagen. Die Wahl muss für die Dauer von drei Jahren gefällt werden. keiten
-(Art. 170 Abs. 2 StG)
+Die Gemeinde kann beantragen, 50, 60, 70 oder 80 Prozent der Fälle zu
+veranlagen. Die Wahl muss für die Dauer von drei Jahren gefällt werden.
 In den ersten drei Jahren ist eine Änderung auf das folgende Steuerjahr
 möglich.
 2
 Die Steuerverwaltung kann in fachlich begründeten Fällen eine höhere
 Quote bewilligen, wenn die Arbeitsabläufe dadurch nicht erschwert werden.
 Art. 56
-Gemeinden, die bei der Veranlagung mitarbeiten, haben nach Weisung der IV. Mitarbeit bei
-der Veranlagung
+Gemeinden, die bei der Veranlagung mitarbeiten, haben nach Weisung der
 Steuerverwaltung:
-(Art. 170 Abs. 1 StG)
 a) alle für die Veranlagung erheblichen Tatsachen und Unterlagen zu ermitteln und abzulegen sowie die Selbstangaben auf den eingehenden
 Haupt- und Nebenformularen formell zu prüfen;
 b) die unselbständig Erwerbenden, die beschränkt Steuerpflichtigen sowie die Nichterwerbstätigen zu veranlagen und die Grundlagen für
 die Veranlagung Selbständigerwerbender zu prüfen;
-c) für den Steuerkommissär und seine Mitarbeiter geeignete Arbeitsräume mit EDV Infrastruktur sowie das notwendige, qualifizierte
-Personal für die Erledigung der Sekretariatsarbeiten zur Verfügung zu
-stellen.
-1.07.2011
-
-15
-
-720.015
-
-Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
-
-V. Entschädigung
-1. Eingangskontrolle
-
+c) für den Steuerkommissär und seine Mitarbeiter geeignete Arbeitsräume mit EDV Infrastruktur sowie das notwendige, qualifizierte Personal für die Erledigung der Sekretariatsarbeiten zur Verfügung zu stellen.
 Art. 57
-1
 Wird die elektronische Archivierung vorgeschrieben, erfolgt die Eingangskontrolle zusammen mit der Archivierung.
 2
 Die Gemeinde erhält für die Eingangskontrolle eine Entschädigung von
 7 Franken pro Fall am Register, mindestens jedoch 1 000 Franken.
+
+V. Entschädigung
+1. Eingangskontrolle
+
+1
 
 2. Vorerfassen
 
@@ -873,14 +917,11 @@ Gemeinde
 
 1
 
+16
+
 Art. 58
-Die mitveranlagenden Gemeinden sind verpflichtet, alle Daten sämtlicher
-eingehender
-Steuererklärungen
-vorzuerfassen.
-Nicht
-mitveranlagende Gemeinden können die Vorerfassung übernehmen, wenn
-sie an das elektronische Veranlagungssystem (EVA) angeschlossen sind.
+Die mitveranlagenden Gemeinden sind verpflichtet, alle Daten sämtlicher eingehender Steuererklärungen vorzuerfassen. Nicht mitveranlagende
+Gemeinden können die Vorerfassung übernehmen, wenn sie an das elektronische Veranlagungssystem (EVA) angeschlossen sind.
 2
 Für die manuelle Vorerfassung erhält die Gemeinde 7 Franken pro Fall.
 Die Entschädigung wird nicht zusätzlich zur Veranlagungsentschädigung
@@ -893,6 +934,12 @@ Die Gemeinde erhält pro selbständig veranlagten Fall eine Entschädigung von
 bei 50% der Fälle
 50 Franken
 bei 60% der Fälle
+01.01.2013
+
+Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
+
+720.015
+
 55 Franken
 bei 70% der Fälle
 60 Franken
@@ -908,27 +955,16 @@ nach Artikel 171 Absatz 1 StG 1) zur Verfügung stehenden Betrag, sind die
 Ansätze nach Absatz 1 prozentual zu kürzen.
 
 6.
-I. Einkommensund Vermögenssteuern
 
 ENTSCHÄDIGUNG DES KANTONS
 
 Art. 60
 1
-Für die Veranlagung der Einkommens- und Vermögenssteuern durch die
-Kantonale Steuerverwaltung werden von den Gemeinden keine Entschädigungen verlangt.
+Für die Veranlagung der Einkommens- und Vermögenssteuern durch die I. EinkommensVermögensKantonale Steuerverwaltung werden von den Gemeinden keine Entschädi- und
+steuern
+gungen verlangt.
 2
 Für die Veranlagung der nach dem Aufwand besteuerten natürlichen Personen bezahlen die Gemeinden 150 Franken pro Fall.
-
-1) BR 720.000
-
-16
-
-1.07.2011
-
-Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
-
-720.015
-
 Art. 61
 1
 Die Gemeinden entschädigen die kantonale Steuerverwaltung für die II. GrundstückVeranlagung und den Bezug der Grundstückgewinnsteuer mit einer Fall- gewinnsteuer
@@ -938,141 +974,134 @@ GKStG)
 2
 Die Fallpauschale ist auch bei einer Nullveranlagung und bei einer Ersatzbeschaffung zu bezahlen.
 3
-Eine Nachforderung im Sinne von Artikel 52 Absatz 2 StG 1) löst keine
+Eine Nachforderung im Sinne von Artikel 52 Absatz 2 StG 2) löst keine
 Entschädigung aus.
 
 V.
 
 Verrechnungssteuer, pauschale Steueranrechnung,
 Rückerstattung und Verrechnung des zusätzlichen
-Steuerrückbehalts USA 2)
+Steuerrückbehalts USA 3)
 
 Art. 62
 Der Rückerstattungsantrag auf dem Wertschriftenverzeichnis beziehungs- I. Rückerstattung
 weise auf dem entsprechenden Formular ist gleichzeitig mit der Steuererk- 1. Antrag
 lärung einzureichen.
+
+1) BR 720.000
+2) BR 720.000
+3) Vgl. Art. 73 Abs. 1 VStG (SR 642.21), Art. 15 ff. der Verordnung über die pau-
+
+schale Steueranrechnung (SR 672.201) sowie Art. 11 ff. der Verordnung zum
+schweizerisch amerikanischen Doppelbesteuerungsabkommen (SR 672.933.61)
+01.01.2013
+
+17
+
+720.015
+
+2. Entscheid
+
+II. Rückerstattung
+oder Verrechnung
+(Art. 72 StG)
+
+Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
+
 Art. 63
 1
-Die kantonale Steuerverwaltung prüft die bei ihr eingegangenen Rücker- 2. Entscheid
-stattungsanträge, untersucht den Sachverhalt, trifft alle zur richtigen Ermittlung des Rückerstattungsanspruchs erforderlichen Massnahmen und
+Die kantonale Steuerverwaltung prüft die bei ihr eingegangenen Rückerstattungsanträge, untersucht den Sachverhalt, trifft alle zur richtigen Ermittlung des Rückerstattungsanspruchs erforderlichen Massnahmen und
 fällt einen Entscheid.
 2
 Die kantonale Steuerverwaltung kann bei der Verrechnungssteuer eine
 provisorische Rückerstattung vornehmen. Der entsprechende Entscheid ist
 nicht zu begründen und nicht anfechtbar.
 Art. 64
-Die Rückerstattung der anrechenbaren Beträge (pauschale Steueranrech- II. Rückerstattung
-Verrechnung
-nung) sowie des zusätzlichen Steuerrückbehalts USA erfolgt nach Mass- oder
-(Art. 72 StG)
-gabe des kantonalen Steuergesetzes.
+Die Rückerstattung der anrechenbaren Beträge (pauschale Steueranrechnung) sowie des zusätzlichen Steuerrückbehalts USA erfolgt nach Massgabe des kantonalen Steuergesetzes.
+
 Art. 65
-Der dem Bund gemäss Artikel 20 der bundesrätlichen Verordnung über III. Belastung von
-und
-die pauschale Steueranrechnung 3) nicht zu belastende Teilbetrag der pau- Kanton
-Gemeinden
+III. Belastung von Der dem Bund gemäss Artikel 20 der bundesrätlichen Verordnung über
+Kanton und
+die pauschale Steueranrechnung 1) nicht zu belastende Teilbetrag der pauGemeinden
 schalen Steueranrechnung wird zwischen Kanton und Wohnsitzgemeinde
 des Antragstellers zu gleichen Teilen aufgeteilt.
-1) BR 720.000
-2) Vgl. Art. 73 Abs. 1 VStG (SR 642.21), Art. 15 ff. der Verordnung über die pau-
-
-schale Steueranrechnung (SR 672.201) sowie Art. 11 ff. der Verordnung zum
-schweizerisch amerikanischen Doppelbesteuerungsabkommen (SR 672.933.61)
-3) SR 672.201
-1.07.2011
-
-17
-
-720.015
-
-Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
 
 VI.
 
-... 1)
+... 2)
 
 Art.
 
-66 2)
+66 3)
 
-Art.
-
-67 3)
-
-Art.
-
-68 4)
-
-VII.
-
-Schlussbestimmungen
-
-I. Übergangsrecht
-1. Allgemeines 5)
-
-Art. 69
-Auf die Fälle der Steuerperiode 2007 sowie früherer Steuerperioden finden die materiellrechtlichen Bestimmungen der Ausführungsbestimmungen zum Steuergesetz vom 13. Februar 2001 Anwendung.
-
-2. Kommunale
-Grundstückgewinnsteuer (Art.
-6 Abs. 4 GKStG)
-
-Art. 69a 6)
-Veranlagung und Bezug der kommunalen Grundstückgewinnsteuer, deren
-steuerbegründender Tatbestand vor dem 1. Januar 2009 eingetreten ist, erfolgen durch die zuständige Gemeinde. Gleiches gilt für Einsprache-,
-Rechtsmittel- und weitere Entscheide.
-
-3. Liegenschaftensteuer (Art. 19
-Abs. 1 GKStG)
-
-Art. 69b 7)
-Die Veranlagung der Liegenschaftensteuer der Steuerperiode 2008 und
-früherer Steuerperioden erfolgt für die juristischen Personen durch die
-Gemeinde, für die natürlichen Personen durch die nach Steuergesetz für
-die direkten Steuern zuständige Behörde.
-
-II. Inkrafttreten
-
-Art. 70
-1
-Diese Ausführungsbestimmungen treten auf den 1. Januar 2008 in Kraft.
-1) Aufgehoben gemäss RB vom 22. Dezember 2009; am 1. Januar 2010 in Kraft
-
-getreten.
+1) SR 672.201
 2) Aufgehoben gemäss RB vom 22. Dezember 2009; am 1. Januar 2010 in Kraft
 
 getreten.
 3) Aufgehoben gemäss RB vom 22. Dezember 2009; am 1. Januar 2010 in Kraft
 
 getreten.
-4) Aufgehoben gemäss RB vom 22. Dezember 2009; am 1. Januar 2010 in Kraft
-
-getreten.
-5) Fassung gemäss RB vom 22. Dezember 2009; rückwirkend auf den 1. Januar
-
-2009 in Kraft gesetzt.
-6) Einfügung gemäss RB vom 22. Dezember 2009; rückwirkend auf den 1. Januar
-
-2009 in Kraft gesetzt.
-7) Einfügung gemäss RB vom 22. Dezember 2009; rückwirkend auf den 1. Januar
-
-2009 in Kraft gesetzt.
 
 18
 
-1.07.2011
+01.01.2013
 
 Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG)
 
+Art.
+
+67 1)
+
+Art.
+
+68 2)
+
+VII.
+
+Schlussbestimmungen
+
 720.015
 
-Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die
-Ausführungsbestimmungen vom 13. Februar 2001 1) unter Vorbehalt von
-Artikel 69 aufgehoben.
+Art. 69
+Auf die Fälle der Steuerperiode 2007 sowie früherer Steuerperioden fin- I. Übergangsrecht
+den die materiellrechtlichen Bestimmungen der Ausführungsbestimmun- 1. Allgemeines 3)
+gen zum Steuergesetz vom 13. Februar 2001 Anwendung.
+Art. 69a 4)
+Veranlagung und Bezug der kommunalen Grundstückgewinnsteuer, deren 2. Kommunale
+steuerbegründender Tatbestand vor dem 1. Januar 2009 eingetreten ist, er- Grundstückgewinnsteuer (Art.
+folgen durch die zuständige Gemeinde. Gleiches gilt für Einsprache-, 6 Abs. 4 GKStG)
+Rechtsmittel- und weitere Entscheide.
+Art. 69b 5)
+Die Veranlagung der Liegenschaftensteuer der Steuerperiode 2008 und 3. Liegenschaf(Art. 19
+früherer Steuerperioden erfolgt für die juristischen Personen durch die tensteuer
+Abs. 1 GKStG)
+Gemeinde, für die natürlichen Personen durch die nach Steuergesetz für
+die direkten Steuern zuständige Behörde.
+Art. 70
+1
+Diese Ausführungsbestimmungen treten auf den 1. Januar 2008 in Kraft. II. Inkrafttreten
 2
+Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die
+Ausführungsbestimmungen vom 13. Februar 2001 6) unter Vorbehalt von
+Artikel 69 aufgehoben.
 
-1) AGS 2001 im KA 2001, 914 und Änderungen gemäss Register AGS
+1) Aufgehoben gemäss RB vom 22. Dezember 2009; am 1. Januar 2010 in Kraft
 
-1.07.2011
+getreten.
+2) Aufgehoben gemäss RB vom 22. Dezember 2009; am 1. Januar 2010 in Kraft
+
+getreten.
+3) Fassung gemäss RB vom 22. Dezember 2009; rückwirkend auf den 1. Januar
+
+2009 in Kraft gesetzt.
+4) Einfügung gemäss RB vom 22. Dezember 2009; rückwirkend auf den 1. Januar
+
+2009 in Kraft gesetzt.
+5) Einfügung gemäss RB vom 22. Dezember 2009; rückwirkend auf den 1. Januar
+
+2009 in Kraft gesetzt.
+6) AGS 2001 im KA 2001, 914 und Änderungen gemäss Register AGS
+
+01.01.2013
 
 19
