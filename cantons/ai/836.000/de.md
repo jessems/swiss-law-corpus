@@ -3,136 +3,116 @@ jurisdiction: "AI"
 number: "836.000"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/3622/de"
+version: "2013-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/836.000/versions/1344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1079"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-1
-
 836.000
 
-Gesetz über die
-Familienzulagen (FZG)
-vom 27. April 2008
+Gesetz über die Familienzulagen
 
-Die Landsgemeinde des Kantons Appenzell I. Rh.,
+(FZG)
+
+vom 27.04.2008 (Stand 01.01.2013)
+
+Die Landsgemeinde des Kantons Appenzell I.Rh.,
+
 gestützt auf das Bundesgesetz über die Familienzulagen vom 24. März 2006 (Familienzulagengesetz; FamZG) sowie gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
 
-l. Ausrichtung von Familienzulagen
-Art. 1
-Die Ausrichtung von Familienzulagen richtet sich nach der Bundesgesetzgebung
-über die Familienzulagen.
+# l. Ausrichtung von Familienzulagen
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-Art. 2
-1
+<sup>1</sup> Die Ausrichtung von Familienzulagen richtet sich nach der Bundesgesetzgebung über die Familienzulagen.
 
-Es werden Kinder- und Ausbildungszulagen in Höhe der Mindestansätze gemäss
-der Bundesgesetzgebung ausgerichtet.
+###### Art. 2 Zulagenarten und -höhe
 
-Zulagenarten
-und -höhe
+<sup>1</sup> Es werden Kinder- und Ausbildungszulagen in Höhe der Mindestansätze gemäss der Bundesgesetzgebung ausgerichtet.
 
-2
+<sup>2</sup> Der Grosse Rat kann höhere Kinder- und Ausbildungszulagen festlegen.
 
-Der Grosse Rat kann höhere Kinder- und Ausbildungszulagen festlegen.
-Art. 3
+###### Art. 3 \* …
 
-Arbeitnehmende, deren Einkommen unterhalb der Anspruchsgrenze für Familienzulagen liegt, sind den Nichterwerbstätigen gleichgestellt.
+# II. Organisation
 
-Arbeitnehmende
-mit tiefen Einkommen
+###### Art. 4 \* Durchführungsstellen
 
-II. Organisation
-Art. 4
-Durchführungsstelle ist die kantonale Familienausgleichskasse. Sie ist berechtigt,
-den Beitragsbezug bei den Arbeitgebenden an Verbandsausgleichskassen zu delegieren.
+<sup>1</sup> Durchführungsstellen sind die Familienausgleichskassen nach Art. 14 des Bundesgesetzes über die Familienzulagen (FamZG).
 
-Durchführungsstelle
+<sup>2</sup> Die kantonale Familienausgleichskasse ist berechtigt, die Ausrichtung der Familienzulagen oder die Erhebung der Beiträge an Verbandsausgleichskassen zu übertragen.
 
-Art. 5
-1
+<sup>3</sup> Der kantonalen Familienausgleichskasse gelten alle diesem Gesetz Unterstellten als angeschlossen, welche nicht einer anderen Familienausgleichskasse angehören.
 
-Die kantonale Familienausgleichskasse ist eine öffentlich-rechtliche Anstalt mit Sitz
-in Appenzell.
-2
+###### Art. 5 Kantonale Familienausgleichskasse
 
-Der Grosse Rat regelt die Organisation.
+<sup>1</sup> Die kantonale Familienausgleichskasse ist eine öffentlich-rechtliche Anstalt mit Sitz in Appenzell.
 
-Kantonale Familienausgleichskasse
+<sup>2</sup> Der Grosse Rat regelt die Organisation.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+<sup>3</sup> Mit der Geschäftsführung wird die AHV-Ausgleichskasse des Kantons Appenzell I.Rh. beauftragt.
 
-836.000
+# III. Finanzierung
 
-2
+###### Art. 6 \* Beiträge Arbeitnehmende
 
-3
+<sup>1</sup> Zur Deckung der Aufwendungen für die Ausrichtung der Familienzulagen an die Arbeitnehmenden wird von den Arbeitgebenden ein Beitrag in Prozenten der AHV-pflichtigen Lohnsumme erhoben. Der Grosse Rat kann die Erhebung von Beiträgen der Arbeitnehmenden beschliessen.
 
-Mit der Geschäftsführung wird die AHV-Ausgleichskasse des Kantons Appenzell
-I.Rh. beauftragt.
+<sup>2</sup> Der Mittelbedarf ergibt sich aus den Zulagenzahlungen und den Verwaltungskosten der Durchführungsstelle.
 
-III. Finanzierung
-Art. 6
-Beiträge
+<sup>3</sup> Beitragspflichtig sind Arbeitgebende, die auf dem Gebiet des Kantons Appenzell I.Rh. einen Geschäftssitz haben oder eine Zweigniederlassung unterhalten und Arbeitnehmende beschäftigen, ferner die öffentlichen Verwaltungen, Anstalten und Betriebe sowie die Hausdienstarbeitgebenden.
 
-1
+<sup>4</sup> Nichterwerbstätige sind von der Beitragspflicht befreit.
 
-Zur Deckung der Aufwendungen für die Ausrichtung der Familienzulagen an die
-Arbeitnehmenden wird von den Arbeitgebenden ein Beitrag in Prozenten der AHVpflichtigen Lohnsumme erhoben. Der Grosse Rat kann die Erhebung von Beiträgen
-der Arbeitnehmenden beschliessen.
-2
+###### Art. 6a \* Beiträge Selbständigerwerbende
 
-Der Beitragssatz wird von der Standeskommission auf Antrag des zuständigen Organs der Durchführungsstelle festgelegt.
-3
+<sup>1</sup> Bei Selbständigerwerbenden erfolgt die Finanzierung durch Beiträge in Prozenten des AHV-pflichtigen Einkommens. Höchstes anrechenbares Einkommen ist der maximal versicherbare Verdienst gemäss Unfallversicherungsgesetz (UVG).
 
-Der Mittelbedarf ergibt sich aus den Zulagenzahlungen und den Verwaltungskosten
-der Durchführungsstelle.
-4
+<sup>2</sup> Auf dem AHV-pflichtigen Einkommen der Selbständigerwerbenden kann ein anderer Beitragssatz zur Anwendung gelangen als auf jene der Arbeitnehmer.
 
-Beitragspflichtig sind Arbeitgebende, die auf dem Gebiet des Kantons Appenzell
-I.Rh. einen Geschäftssitz haben oder eine Zweigniederlassung unterhalten und Arbeitnehmende beschäftigen, ferner die öffentlichen Verwaltungen, Anstalten und
-Betriebe sowie die Hausdienstarbeitgebenden.
-5
+###### Art. 7 \* Kantonale Familienausgleichskasse
 
-Nichterwerbstätige sind von der Beitragspflicht befreit.
-Art. 7
+<sup>1</sup> Der Beitragssatz für die kantonale Familienausgleichskasse wird von der Standeskommission auf Antrag des zuständigen Organs der Durchführungsstelle festgelegt.
 
-Kantonsbeitrag
+<sup>2</sup> Der Kanton richtet einen jährlichen Beitrag für die nicht gedeckten Aufwendungen für Nichterwerbstätige aus. Dabei werden auch die entsprechenden Anteile an den Verwaltungskosten berücksichtigt.
 
-Der Kanton richtet einen jährlichen Beitrag für die nicht gedeckten Aufwendungen
-für Nichterwerbstätige aus; dabei werden auch die entsprechenden Anteile an den
-Verwaltungskosten berücksichtigt.
-IV. Schlussbestimmungen
+# IV. Schlussbestimmungen
 
-Art. 8
-Ausführungsbestimmungen
+###### Art. 8 Ausführungsbestimmungen
 
-Der Grosse Rat erlässt die zu diesem Gesetz erforderlichen Ausführungsbestimmungen.
-Art. 9
+<sup>1</sup> Der Grosse Rat erlässt die zu diesem Gesetz erforderlichen Ausführungsbestimmungen.
 
-Interkantonale
-Vereinbarungen
+###### Art. 9 Interkantonale Vereinbarungen
 
-Die Standeskommission ist ermächtigt, mit anderen Kantonen im Sinne von Art. 12
-Abs. 2 FamZG abweichende Regelungen betreffend die anwendbare Familienzulagenordnung zu vereinbaren.
+<sup>1</sup> Die Standeskommission ist ermächtigt, mit anderen Kantonen im Sinne von Art. 12 Abs. 2 FamZG abweichende Regelungen betreffend die anwendbare Familienzulagenordnung zu vereinbaren.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-3
+###### Art. 10 Inkrafttreten
 
-836.000
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde am 1. Januar 2009 in Kraft.
 
-Art. 10
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde am 1. Januar 2009 in
-Kraft.
+cGS -
 
-Appenzell, 27. April 2008
-Namens der Landsgemeinde
-(Unterschriften)
+# Änderungstabelle – Nach Beschluss
 
-Inkrafttreten
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 27.04.2008 | 01.01.2009 | Erlass | Erstfassung | - |
+| 29.04.2012 | 01.01.2013 | Art. 3 | aufgehoben | - |
+| 29.04.2012 | 01.01.2013 | Art. 4 | geändert | - |
+| 29.04.2012 | 01.01.2013 | Art. 6 | geändert | - |
+| 29.04.2012 | 01.01.2013 | Art. 6a | eingefügt | - |
+| 29.04.2012 | 01.01.2013 | Art. 7 | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 27.04.2008 | 01.01.2009 | Erstfassung | - |
+| Art. 3 | 29.04.2012 | 01.01.2013 | aufgehoben | - |
+| Art. 4 | 29.04.2012 | 01.01.2013 | geändert | - |
+| Art. 6 | 29.04.2012 | 01.01.2013 | geändert | - |
+| Art. 6a | 29.04.2012 | 01.01.2013 | eingefügt | - |
+| Art. 7 | 29.04.2012 | 01.01.2013 | geändert | - |
