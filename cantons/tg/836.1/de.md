@@ -3,205 +3,143 @@ jurisdiction: "TG"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/88258/de"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.1/versions/603/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17874"
-format: "pdf"
+format: "lexwork"
 ---
 
 836.1
 
 Gesetz über die Familienzulagen
-vom 10. September 2008 1)
 
-I. Allgemeine Bestimmungen
-§ 1
-Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Familienzulagen 2).
-§ 2
-1
-Berufliche und zwischenberufliche Familienausgleichskassen werden
-anerkannt, wenn ihnen mindestens fünf Arbeitgeber angehören, welche
-insgesamt mindestens 1 000 Arbeitnehmerinnen oder Arbeitnehmer beschäftigen.
-2
-Das Departement für Inneres und Volkswirtschaft ist für die Anerkennung zuständig.
-§ 3
-Das Departement kann die Anerkennung aus wichtigen Gründen widerrufen, namentlich wenn die Voraussetzungen für die Anerkennung nicht
-mehr gegeben sind oder eine Familienausgleichskasse ihren finanziellen
-Verpflichtungen nicht nachkommt.
+vom 10.09.2008 (Stand 01.01.2013)
 
-Grundsatz
+# 1. Allgemeine Bestimmungen
 
-Anerkennung von
-Familienausgleichskassen
+###### § 1 Grundsatz
 
-Widerruf der
-Anerkennung
+<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Familienzulagen[^1].
 
-§ 4
-Die von den AHV-Ausgleichskassen geführten Familienausgleichskassen,
-welche im Kanton tätig sein wollen, haben sich bei der kantonalen Familienausgleichskasse zu melden.
+###### § 2 Anerkennung von Familienausgleichskassen
 
-Familienausgleichskassen
-von AHV-Ausgleichskassen
+<sup>1</sup> Berufliche und zwischenberufliche Familienausgleichskassen werden anerkannt, wenn ihnen mindestens fünf Arbeitgeber angehören, welche insgesamt mindestens 1 000 Arbeitnehmerinnen oder Arbeitnehmer beschäftigen.
 
-§ 5
-Die kantonale Familienausgleichskasse ist eine selbständige öffentlichrechtliche Anstalt.
+<sup>2</sup> Das Departement für Inneres und Volkswirtschaft ist für die Anerkennung zuständig.
 
-Kantonale
-Familienausgleichskasse
+###### § 3 Widerruf der Anerkennung
 
-1
+<sup>1</sup> Das Departement kann die Anerkennung aus wichtigen Gründen widerrufen, namentlich wenn die Voraussetzungen für die Anerkennung nicht mehr gegeben sind oder eine Familienausgleichskasse ihren finanziellen Verpflichtungen nicht nachkommt.
 
-1) In Kraft gesetzt auf den 1. Januar 2009.
-2) SR 836.2
+###### § 4 Familienausgleichskassen von AHV-Ausgleichskassen
 
-1/2012
+<sup>1</sup> Die von den AHV-Ausgleichskassen geführten Familienausgleichskassen, welche im Kanton tätig sein wollen, haben sich bei der kantonalen Familienausgleichskasse zu melden.
 
-1
+###### § 5 Kantonale Familienausgleichskasse
 
-836.1
+<sup>1</sup> Die kantonale Familienausgleichskasse ist eine selbständige öffentlich-rechtliche Anstalt.
 
-Familienzulagen - G
+<sup>2</sup> Ihr haben beizutreten:
 
-2
-Ihr haben beizutreten:
-1. Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger
-Arbeitgeber;
-2. Arbeitgeber, die nicht einer zugelassenen Familienausgleichskasse
-angeschlossen sind;
-3. die kantonale Verwaltung;
-4. die öffentlichen Verwaltungen, Anstalten und Betriebe der Gemeinden.
+- 1. Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber;
+- 2. \* Arbeitgeber und Selbständigerwerbende, die nicht einer zugelassenen Familienausgleichskasse angeschlossen sind;
+- 3. die kantonale Verwaltung;
+- 4. die öffentlichen Verwaltungen, Anstalten und Betriebe der Gemeinden.
 
-Aufsicht
+###### § 6 Aufsicht
 
-Anschluss an eine
-ausserkantonale
-Familienausgleichskasse
+<sup>1</sup> Die kantonale Familienausgleichskasse untersteht der Aufsicht des Regierungsrates.
 
-§ 6
-Die kantonale Familienausgleichskasse untersteht der Aufsicht des Regierungsrates.
-2
-Das Departement beaufsichtigt die übrigen Familienausgleichskassen.
-1
+<sup>2</sup> Das Departement beaufsichtigt die übrigen Familienausgleichskassen.
 
-§ 7
-1
-Der Anschluss einer Zweigniederlassung an eine ausserkantonale Familienausgleichskasse bedarf der Bewilligung des Departementes.
-2
-Die Bewilligung wird erteilt, wenn die Abrechnung für die in einer
-Zweigniederlassung beschäftigten Arbeitnehmerinnen und Arbeitnehmer
-über die Familienausgleichskasse erfolgt, bei welcher der Hauptsitz angeschlossen ist. Die Familienzulagen sind mindestens nach thurgauischem
-Recht auszurichten.
+###### § 7 Anschluss an eine ausserkantonale Familienausgleichskasse
 
-Auflösungen, Zusammenschlüsse,
-Kassenwechsel
+<sup>1</sup> Der Anschluss einer Zweigniederlassung an eine ausserkantonale Familienausgleichskasse bedarf der Bewilligung des Departementes.
 
-§ 8
-1
-Auflösungen oder Zusammenschlüsse von Familienausgleichskassen bedürfen der Genehmigung des Departementes.
-2
-Für den Kassenwechsel sind die Bestimmungen der AHV-Gesetzgebung
-sinngemäss anwendbar.
+<sup>2</sup> Die Bewilligung wird erteilt, wenn die Abrechnung für die in einer Zweigniederlassung beschäftigten Arbeitnehmerinnen und Arbeitnehmer über die Familienausgleichskasse erfolgt, bei welcher der Hauptsitz angeschlossen ist. Die Familienzulagen sind mindestens nach thurgauischem Recht auszurichten.
 
-Revision
+###### § 8 Auflösungen, Zusammenschlüsse, Kassenwechsel
 
-§ 9
-Die Familienausgleichskassen sind jährlich durch eine Revisionsstelle zu
-prüfen, welche vom Bundesamt für Sozialversicherungen anerkannt ist.
+<sup>1</sup> Auflösungen oder Zusammenschlüsse von Familienausgleichskassen bedürfen der Genehmigung des Departementes.
 
-Kontrolle der
-Arbeitgeber
+<sup>2</sup> Für den Kassenwechsel sind die Bestimmungen der AHV-Gesetzgebung sinngemäss anwendbar.
 
-2
+###### § 9 Revision
 
-§ 10
-1
-Jede Familienausgleichskasse kontrolliert periodisch, ob die ihr angeschlossenen Arbeitgeber die gesetzlichen Bestimmungen einhalten.
-2
-Die Kontrolle kann einer vom Bundesamt für Sozialversicherungen anerkannten Revisionsstelle übertragen werden.
+<sup>1</sup> Die Familienausgleichskassen sind jährlich durch eine Revisionsstelle zu prüfen, welche vom Bundesamt für Sozialversicherungen anerkannt ist.
 
-1/2012
+###### § 10 Kontrolle der Arbeitgeber
 
-Familienzulagen - G
+<sup>1</sup> Jede Familienausgleichskasse kontrolliert periodisch, ob die ihr angeschlossenen Arbeitgeber die gesetzlichen Bestimmungen einhalten.
 
-836.1
+<sup>2</sup> Die Kontrolle kann einer vom Bundesamt für Sozialversicherungen anerkannten Revisionsstelle übertragen werden.
 
-II. Familienzulagen für Arbeitnehmerinnen und Arbeitnehmer
-§ 11
-Die Familienzulagen für Arbeitnehmerinnen und Arbeitnehmer sowie die
-Verwaltungskosten werden durch Beiträge der Arbeitgeber sowie der
-Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber finanziert.
-§ 12
-Der Arbeitgeber hat seine Beiträge und die ausbezahlten Familienzulagen
-mindestens auf das Ende eines Kalenderjahres mit der Familienausgleichskasse abzurechnen.
-§ 13
-Werden Familienzulagen mit dem Lohn ausbezahlt, sind sie ziffernmässig
-auszuscheiden und als solche zu bezeichnen.
+# 2. Familienzulagen für Selbständigerwerbende, Arbeitnehmerinnen und Arbeitnehmer \*
 
-Finanzierung
+###### § 11 \* Finanzierung
 
-Abrechnung
+<sup>1</sup> Die Familienzulagen für Selbständigerwerbende, Arbeitnehmerinnen und Arbeitnehmer sowie die Verwaltungskosten werden durch Beiträge der Selbständigerwerbenden, der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber finanziert.
 
-Auszahlung
+###### § 12 Abrechnung
 
-III. Familienzulagen für Nichterwerbstätige
-§ 14
-1
-Die kantonale Familienausgleichskasse vollzieht die Bestimmungen über
-die Familienzulagen für Nichterwerbstätige, sofern diese nicht bereits von
-einer Familienausgleichskasse erfasst sind, welche von einer AHV-Ausgleichskasse geführt wird.
-2
-Die Familienausgleichskassen sind insbesondere für die Festsetzung,
-Ausrichtung und allfällige Rückforderung der Zulagen sowie für die Beitragserhebung zuständig.
+<sup>1</sup> Der Arbeitgeber hat seine Beiträge und die ausbezahlten Familienzulagen mindestens auf das Ende eines Kalenderjahres mit der Familienausgleichskasse abzurechnen.
 
-1/2012
+###### § 13 Auszahlung
 
-Vollzug
+<sup>1</sup> Werden Familienzulagen mit dem Lohn ausbezahlt, sind sie ziffernmässig auszuscheiden und als solche zu bezeichnen.
 
-3
+# 3. Familienzulagen für Nichterwerbstätige
 
-836.1
+###### § 14 Vollzug
 
-Zusätzliche
-Unterstellungen
+<sup>1</sup> Die kantonale Familienausgleichskasse vollzieht die Bestimmungen über die Familienzulagen für Nichterwerbstätige, sofern diese nicht bereits von einer Familienausgleichskasse erfasst sind, welche von einer AHV-Ausgleichskasse geführt wird.
 
-Finanzierung
+<sup>2</sup> Die Familienausgleichskassen sind insbesondere für die Festsetzung, Ausrichtung und allfällige Rückforderung der Zulagen sowie für die Beitragserhebung zuständig.
 
-Familienzulagen - G
+###### § 14a \* Zusätzliche Unterstellungen
 
-§ 14a 1)
-Den Bestimmungen über die Familienzulagen für Nichterwerbstätige sind
-zusätzlich unterstellt:
-1. Arbeitnehmerinnen und Arbeitnehmer, die nach Artikel 13 Absatz 3
-Satz 2 des Bundesgesetzes 2) keinen Anspruch auf Familienzulagen
-haben;
-2. nichterwerbstätige Versicherte, die vor dem 1. Januar nach Vollendung des 20. Altersjahres keine Beiträge an die AHV schulden.
-§ 15
-1
-Nichterwerbstätige haben einen Anteil von 20 Prozent ihrer AHV-Beiträge zu leisten, sofern diese den Mindestbeitrag nach Artikel 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung 3) übersteigen.
-1)2 Der Regierungsrat kann den Anteil der Beiträge der Nichterwerbstätigen reduzieren, wenn ein tieferer Ansatz ausreicht.
-1)3 Der Kanton trägt allfällige weitere Kosten.
+<sup>1</sup> Den Bestimmungen über die Familienzulagen für Nichterwerbstätige sind zusätzlich unterstellt:
 
-IV. Übergangs- und Schlussbestimmungen
-Übergangsbestimmung
+- 1. Arbeitnehmerinnen und Arbeitnehmer, die nach Artikel 13 Absatz 3 Satz 2 des Bundesgesetzes[^2] keinen Anspruch auf Familienzulagen haben;
+- 2. nichterwerbstätige Versicherte, die vor dem 1. Januar nach Vollendung des 20. Altersjahres keine Beiträge an die AHV schulden.
 
-Aufhebung bisherigen Rechtes
+###### § 15 Finanzierung
 
-Inkrafttreten
+<sup>1</sup> Nichterwerbstätige haben einen Anteil von 20 Prozent ihrer AHV-Beiträge zu leisten, sofern diese den Mindestbeitrag nach Artikel 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^3] übersteigen.
 
-§ 16
-Die Anerkennung bestehender beruflicher oder zwischenberuflicher Familienausgleichskassen wird widerrufen, wenn sie die Voraussetzungen gemäss § 2 Absatz 1 nicht innert drei Jahren nach Inkrafttreten dieses Gesetzes erfüllen.
-§ 17
-Das Gesetz über die Kinder- und Ausbildungszulagen vom 29. September
-1986 wird aufgehoben.
-§ 18
-Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden
-Zeitpunkt in Kraft.
+<sup>2</sup> Der Regierungsrat kann den Anteil der Beiträge der Nichterwerbstätigen reduzieren, wenn ein tieferer Ansatz ausreicht. \*
 
-1) Fassung gemäss G vom 29. Juni 2011, in Kraft gesetzt auf den 1. Juli 2011.
-2) SR 836.2
-3) SR 831.10
+<sup>3</sup> Der Kanton trägt allfällige weitere Kosten. \*
 
-4
+# 4. Übergangs- und Schlussbestimmungen
 
-1/2012
+###### § 16 Übergangsbestimmung
+
+<sup>1</sup> Die Anerkennung bestehender beruflicher oder zwischenberuflicher Familienausgleichskassen wird widerrufen, wenn sie die Voraussetzungen gemäss § 2 Absatz 1 nicht innert drei Jahren nach Inkrafttreten dieses Gesetzes erfüllen.
+
+###### § 17 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Das Gesetz über die Kinder- und Ausbildungszulagen vom 29. September 1986 wird aufgehoben.
+
+###### § 18 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^4].
+
+ABl. 38/2008
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 10.09.2008 | 01.01.2009 | Erstfassung | ABl. 38/2008 |
+| § 5 Abs. 2, 2. | 29.06.2012 | 01.01.2013 | geändert | 36/2012 |
+| Titel 2. | 29.06.2012 | 01.01.2013 | geändert | 36/2012 |
+| § 11 | 29.06.2012 | 01.01.2013 | geändert | 36/2012 |
+| § 14a | 29.06.2011 | 01.07.2011 | eingefügt | 27/2011 |
+| § 15 Abs. 2 | 29.06.2011 | 01.07.2011 | geändert | 27/2011 |
+| § 15 Abs. 3 | 29.06.2011 | 01.07.2011 | geändert | 27/2011 |
+
+[^1]: SR 836.2
+[^2]: SR 836.2
+[^3]: SR 831.10
+[^4]: In Kraft gesetzt auf den 1. Januar 2009.
