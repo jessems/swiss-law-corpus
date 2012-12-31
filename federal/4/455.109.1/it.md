@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/609"
 title: "Ordinanza del DFI del 5 settembre 2008 concernente le formazioni per la detenzione e il trattamento degli animali (Ordinanza sulla formazione in protezione degli animali, OFPAn)"
 short: "OFPAn"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-609-20081001-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-609-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 455.109.1
-Ordinanza del DFE
+Ordinanza del DFI
 concernente le formazioni per la detenzione e il trattamento
 degli animali
-del 5 settembre 2008 (Stato 1° ottobre 2008)
+del 5 settembre 2008 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia,
+Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 190 capoversi 3 e 4, 197 capoverso 3, 198 capoverso 3,
-202 capoverso 2 e 203 capoverso 1 dell’ordinanza del 23 aprile 20081
+202 capoverso 2 e 203 capoverso 1 dell’ordinanza del 23 aprile 20082
 sulla protezione degli animali (OPAn),
 ordina:
 
@@ -72,12 +72,12 @@ e.
 
 la decornazione e la castrazione di agnelli, capretti, vitelli e lattonzoli.
 
-4 Essa contiene i criteri di riconoscimento del perfezionamento per gli impiegati del
-
-commercio al dettaglio nel commercio specializzato di animali.
-
 RU 2008 4303
 1
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
+2
 RS 455.1
 
 1
@@ -86,6 +86,9 @@ RS 455.1
 
 Protezione della natura e del paesaggio
 
+4 Essa contiene i criteri di riconoscimento del perfezionamento per gli impiegati del
+
+commercio al dettaglio nel commercio specializzato di animali.
 5 Essa disciplina la forma dell’aggiornamento e la procedura per lo svolgimento dei
 
 corsi di formazione, di perfezionamento e di aggiornamento.
@@ -106,7 +109,7 @@ dei formatori dei detentori di animali.
 7 Essa non è applicabile alla formazione con un attestato di competenza per il tratta-
 
 mento di pesci e decapodi di cui all’articolo 5a dell’ordinanza del 24 novembre
-19932 concernente la legge federale sulla pesca.
+19933 concernente la legge federale sulla pesca.
 
 Capitolo 2: Formazione specialistica non legata a una professione
 Sezione 1:
@@ -137,7 +140,7 @@ pratica. Il periodo di pratica comprende almeno 3 mesi.
 gnia deve comprendere almeno 10 ore di insegnamento teorico nei settori di cui
 all’articolo 4 capoverso 2 lettere d–g.
 
-2
+3
 
 2
 
@@ -309,9 +312,10 @@ Contenuto della parte pratica
 1 La parte pratica si svolge in modo specifico per ognuno dei seguenti gruppi di
 
 animali:
-a.
 
 4
+
+a.
 
 giovani bovini o torelli;
 
@@ -994,7 +998,8 @@ Art. 42
 Obiettivo di apprendimento
 
 L’obiettivo della formazione di cui all’articolo 32 OPAn è di insegnare al detentore
-di animali a castrare o a decornare gli animali giovani in un modo che rispetti l’animale e a regola d’arte.
+di animali a castrare o a decornare gli animali giovani in un modo che rispetti
+l’animale e a regola d’arte.
 
 13
 
@@ -1473,7 +1478,7 @@ Art. 70
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 22 agosto 19863 concernente l’ottenimento del certificato di capacità di guardiano d’animali (OGA) è abrogata.
+L’ordinanza del 22 agosto 19864 concernente l’ottenimento del certificato di capacità di guardiano d’animali (OGA) è abrogata.
 Art. 71
 
 Disposizioni transitorie
@@ -1481,11 +1486,11 @@ Disposizioni transitorie
 1 Le
 
 formazioni che permettono di ottenere il certificato di capacità di cui
-all’articolo 13 OGA4 e che sono state iniziate prima del 1° ottobre 2008 si svolgono
+all’articolo 13 OGA5 e che sono state iniziate prima del 1° ottobre 2008 si svolgono
 conformemente al diritto previgente.
 
-3
 4
+5
 
 20
 

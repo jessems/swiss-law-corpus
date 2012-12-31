@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/609"
 title: "Ordonnance du DFI du 5 septembre 2008 sur les formations à la détention d'animaux et à la manière de les traiter (Ordonnance sur les formations en matière de protection des animaux, OFPAn)"
 short: "OFPAn"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-609-20081001-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-609-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DFE
+Ordonnance du DFI
 sur les formations à la détention d’animaux
 et à la manière de les traiter
 
 455.109.1
 
-du 5 septembre 2008 (Etat le 1er octobre 2008)
+du 5 septembre 2008 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie,
+Le Département fédéral de l’intérieur (DFI) 1,
 vu les art. 190, al. 3 et 4, 197, al. 3, 198, al. 3, 202, al. 2, et 203, al. 1, de
-l’ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)1,
+l’ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)2,
 arrête:
 
 Chapitre 1
@@ -77,12 +77,11 @@ e.
 à la castration de porcelets ainsi qu’à l’écornage et à la castration d’agneaux,
 de chevreaux et de veaux.
 
-4 Elle définit les critères de reconnaissance de la formation qualifiante pour les
-
-détaillants des commerces zoologiques.
-
 RO 2008 4303
 1
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+2
 RS 455.1
 
 1
@@ -91,6 +90,9 @@ RS 455.1
 
 Protection de la nature et du paysage
 
+4 Elle définit les critères de reconnaissance de la formation qualifiante pour les
+
+détaillants des commerces zoologiques.
 5 Elle fixe la forme de la formation continue et la procédure d’exécution des forma-
 
 tions de base, qualifiantes et continues.
@@ -112,7 +114,7 @@ des formateurs de détenteurs d’animaux.
 
 tences portant sur la manière de traiter les poissons et les décapodes marcheurs visée
 à l’art. 5a de l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la
-pêche2.
+pêche3.
 
 Chapitre 2 Formations spécifiques indépendantes de la profession
 Section 1
@@ -141,7 +143,7 @@ stage dans un établissement au sens de l’art. 206 OPAn.
 sionnel comprend au moins 10 heures de théorie dans les domaines visés à l’art. 4,
 al. 2, let. d à g.
 
-2
+3
 
 2
 
@@ -228,6 +230,12 @@ La partie pratique doit comporter des exercices sur la manière de traiter les a
 de leur prodiguer des soins, d’observer leur comportement, d’aménager un enclos et
 de respecter les règles d’hygiène.
 
+3
+
+455.109.1
+
+Protection de la nature et du paysage
+
 Section 2
 
 Formation des transporteurs d’animaux
@@ -238,13 +246,7 @@ Objectif
 
 L’objectif de la formation visée à l’art. 150 OPAn est que les transporteurs
 d’animaux traitent les animaux avec ménagement et les gardent de manière adéquate.
-
-3
-
-455.109.1
 Art. 7
-
-Protection de la nature et du paysage
 
 Forme et ampleur
 
@@ -283,8 +285,7 @@ anatomie et physiologie des animaux.
 
 a.
 
-manière d’effectuer le chargement, le déchargement et le rabattage d’animaux; de les héberger avec ménagement durant le transport en tenant
-compte des conditions climatiques et de la composition du groupe d’animaux;
+manière d’effectuer le chargement, le déchargement et le rabattage d’animaux; de les héberger avec ménagement durant le transport en tenant compte des conditions climatiques et de la composition du groupe d’animaux;
 
 b.
 
@@ -317,12 +318,13 @@ Contenu de la partie pratique
 
 partie pratique est donnée spécifiquement par groupe d’animaux, selon la
 répartition suivante:
+a.
 
 4
 
-a.
-
 jeunes bovins ou taurillons;
+
+Détention d’animaux et manière de les traiter
 
 b.
 
@@ -339,8 +341,6 @@ petits ruminants; et
 e.
 
 volaille.
-
-Détention d’animaux et manière de les traiter
 
 455.109.1
 
@@ -410,6 +410,13 @@ anatomie et physiologie des animaux.
 2 La partie théorique de la formation visée à l’art. 177, al. 2, let. a, OPAn permet
 
 d’acquérir des connaissances approfondies dans les domaines suivants:
+
+5
+
+455.109.1
+
+Protection de la nature et du paysage
+
 a.
 
 manière de décharger, de rabattre, d’héberger et de garder les animaux, et
@@ -418,12 +425,6 @@ b.
 
 responsabilités, devoirs et attributions des personnes chargées de décharger,
 de rabattre, d’héberger et de garder les animaux à l’abattoir.
-
-5
-
-455.109.1
-
-Protection de la nature et du paysage
 
 3 La partie théorique de la formation visée à l’art. 177, al. 2, let. b, OPAn permet
 
@@ -489,7 +490,6 @@ Ampleur
 
 La formation dure au total au moins 140 heures; la partie théorique dure 50 heures
 au minimum et 70 heures au maximum.
-
 6
 
 Détention d’animaux et manière de les traiter
@@ -1493,12 +1493,12 @@ Art. 70
 Abrogation du droit en vigueur
 
 L’ordonnance du 22 août 1986 concernant l’obtention du certificat de capacité de
-gardien d’animaux (OGAn)3 est abrogée.
+gardien d’animaux (OGAn)4 est abrogée.
 Art. 71
 
 Dispositions transitoires
 
-1 Les formations pour obtenir le certificat de capacité visé à l’art. 13 OGAn4 qui ont
+1 Les formations pour obtenir le certificat de capacité visé à l’art. 13 OGAn5 qui ont
 
 débuté avant le 1er octobre 2008 sont régies par l’ancien droit.
 2 Les formations pour devenir formateur de détenteurs d’animaux achevées avant le
@@ -1512,8 +1512,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
-3
 4
+5
 
 20
 
