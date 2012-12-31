@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 26"
 title: "Loi cantonale sur les Hautes écoles spécialisées"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/171396/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/171397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31032"
 format: "pdf"
 ---
@@ -95,12 +95,9 @@ b) dans leurs organes légaux et statutaires.
 4 Elles prennent des mesures visant à éliminer les inégalités frappant les personnes handicapées.
 5 L’organisation des programmes d’enseignements et de recherche, de même que la promotion de la relève, prennent en compte les spécificités de la condition féminine.
 
-Chapitre II Adhésion au Concordat HES-SO
-Art. 7 Autorisation
-1 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, au Concordat intercantonal créant une HES-SO, du 9 janvier 1997 (ci-après : concordat).
+Chapitre II(16) Participation à la HES-SO
+Art. 7 (16)
 
-2 Le Conseil d'Etat est autorisé à approuver l'adhésion du canton de Berne au concordat créant une HES-SO, du 9 janvier 1997, formulée par avenant, du 29 novembre 2002, dont le
-texte est joint à la présente loi.(3)
 Art. 8 (2) Ecoles participant à la HES-SO
 1 La HES-SO comprend à Genève :
 a) la Haute école du paysage, d’ingénierie et d’architecture de Genève (HEPIA); (11)
@@ -183,9 +180,9 @@ c) la directrice ou le directeur de la Haute école du paysage, d’ingénierie 
 d) (11)
 e) la directrice ou le directeur de la Haute école de gestion et d'information documentaire de Genève;
 f) la directrice ou le directeur de la Haute école d'art et de design; (6)
-
 g) (6)
 h) la directrice ou le directeur de la Haute école de travail social;
+
 i) la directrice ou le directeur de la Haute école de santé;
 j) la directrice ou le directeur de la Haute école de musique – Conservatoire supérieur de musique de Genève. (7)
 2 En fonction de l’ordre du jour, les responsables des services communs de la Haute école de Genève participent aux séances du conseil de direction, avec voix consultative.
@@ -269,8 +266,8 @@ Art. 20 Approbation des statuts
 Les statuts de la fondation, tels qu’ils sont annexés à la présente loi, sont approuvés.
 
 Chapitre IVA(7) Haute école de musique – Conservatoire supérieur de musique de Genève
-
 Art. 20A(7) Création d'une fondation de droit public
+
 1 Sous le nom de « Haute école de musique – Conservatoire supérieur de musique de Genève (HEM-CSMG) », il est créé une fondation de droit public dotée de la personnalité
 juridique.
 2 La fondation est placée sous le contrôle du Conseil d'Etat.
@@ -346,8 +343,8 @@ s’appliquent par analogie.
 Art. 23B(5) Sanctions disciplinaires du corps professoral en période probatoire et du corps intermédiaire
 Pour le corps professoral en période probatoire et le corps intermédiaire, le blâme peut être infligé selon les articles 130, 130A, alinéa 1, et 131, alinéa 5, de la loi sur l'instruction
 publique, du 6 novembre 1940.
-
 Art. 24(2) Propriété intellectuelle et droit d’usage
+
 1 Sous réserve des dispositions émises par les autorités intercantonales HES compétentes, les manuels, le matériel didactique, les œuvres, les créations et les inventions (ci-après :
 inventions), brevetables ou non, réalisés par un membre du corps enseignant dans le cadre de ses fonctions, sont propriété du canton, qui acquiert également les droits de propriété
 intellectuelle afférents et en dispose librement, dans les limites de la législation fédérale y relative.
@@ -422,8 +419,8 @@ f) adresser chaque année au Grand Conseil un rapport portant sur la participati
 Art. 36(2)
 
 Chapitre XI Compétences du Grand Conseil
-
 Art. 37(2) Contrôle parlementaire
+
 1 Le Grand Conseil participe aux commissions interparlementaires prévues par l’article 2 de la convention relative au contrôle parlementaire sur la HES-SO, du 13 septembre 2002, et
 par l’article 57 de la convention intercantonale créant la HES-S2, du 6 juillet 2001.
 2 Il exerce la haute surveillance sur les écoles de la Haute école de Genève.
@@ -523,11 +520,13 @@ L cantonale sur les Hautes écoles spécialisées
 07.05.2010
 18.05.2010
 31.08.2010
+16.03.2012
 
 01.06.2012
 06.07.2010
 18.05.2010
 31.08.2010
+01.01.2013
 
 Modifications :
 1. n.t. : 32; a. : 33
@@ -553,3 +552,4 @@ a. : 8/1b (d. : 8/1c-d >> 8/1b-c), 9D/2, 9E/3, 12/1d, 20D
 13. n.t. : 23A
 14. n.t. : rectification selon 7C/1, B 2 05 (9, 9C, 11/4b, 11/4j, 12A/1, 12A/3c, 21A/2, 22A/1, 23/1, 23/4, 28/3, 28/5, 31 (note), 31/1, 38/2, 39A/1)
 15. n.t. : rectification selon 7C/1, B 2 05 (21/2, 21/3, 21/4)
+16. n.t. : chap. II; a. : 7
