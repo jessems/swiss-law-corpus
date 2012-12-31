@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.371"
 title: "Verordnung über die Organisation des Jugendheims Aarburg"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/1064/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/1065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/345"
 format: "pdf"
 ---
@@ -13,41 +13,35 @@ format: "pdf"
 
 Verordnung
 über die Organisation des Jugendheims Aarburg
-Vom 21. Januar 2004 (Stand 1. Januar 2011)
+Vom 21. Januar 2004 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 16 Abs. 2 des Einführungsgesetzes zur Schweizerischen
-Strafprozessordnung (EG StPO) vom 16. März 2010 1) und § 50 Abs. 2 des Gesetzes
-über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom
-4. Dezember 2007 2), 3)
+gestützt auf § 16 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010 1) und § 50 Abs. 2 des Gesetzes über die
+Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember
+2007 2), *
 beschliesst:
 
 1. Zweck
 § 1
 1. Strafrechtlicher und administrativer Freiheitsentzug
 1
-Der Kanton Aargau unterhält auf der Aarburg ein Jugendheim für männliche
-Jugendliche, die gerichtlich zum Vollzug strafrechtlicher Sanktionen oder
-administrativ zum Vollzug vormundschaftlicher Massnahmen eingewiesen werden.
+Der Kanton Aargau unterhält auf der Aarburg ein Jugendheim für männliche Jugendliche, die gerichtlich zum Vollzug strafrechtlicher Sanktionen oder administrativ zum Vollzug von Massnahmen des Kindes- und Erwachsenenschutzes eingewiesen werden. *
 2
 In das Jugendheim werden aufgenommen:
 a)
 Jugendliche vom 14. bis zum 18. Altersjahr;
-b) 3) junge Erwachsene bis zum vollendeten 22. Altersjahr, sofern sich deren
-Unterbringung in einem Erziehungsheim für Jugendliche erzieherisch
-rechtfertigt.
+b) * junge Erwachsene bis zum vollendeten 22. Altersjahr, sofern sich deren Unterbringung in einem Erziehungsheim für Jugendliche erzieherisch rechtfertigt.
 3
 Sofern es die Platzverhältnisse erlauben, können auch ausserkantonale Jugendliche
 aufgenommen werden.
 
 1)
 2)
-3)
 
 SAR 251.200
 SAR 271.200
-Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2004 S. 8
 
 1
@@ -56,12 +50,11 @@ AGS 2004 S. 8
 § 2
 2. Ausbildung und Betreuung
 1
-Das Jugendheim betreibt eine Schule, Lehrwerkstätten und Ateliers. Es bietet
-folgende Ausbildungsmöglichkeiten an:
+Das Jugendheim betreibt eine Schule, Lehrwerkstätten und Ateliers. Es bietet folgende Ausbildungsmöglichkeiten an:
 a)
 Abschluss der obligatorischen Schulpflicht;
-b) 1) Vorlehren;
-c) 1) Berufliche Grundbildung.
+b) * Vorlehren;
+c) * Berufliche Grundbildung.
 2
 Das Jugendheim bietet Plätze insbesondere in geschlossenen Gruppen, in internen
 Wohngruppen, in Aussenwohngruppen, in begleiteten Jugendwohnungen und in
@@ -72,46 +65,26 @@ Externaten an. Zusätzlich kann es Tagesaufenthalter aufnehmen.
 Erziehung und Besserung
 1
 Durch eine enge erzieherische und therapeutische Betreuung und das Anbieten von
-schulischen und beruflichen Ausbildungsmöglichkeiten soll bessernd auf die
-Eingewiesenen eingewirkt und ihnen die Fähigkeit vermittelt werden, sich nach der
-Entlassung selbstverantwortlich in die soziale und berufliche Ordnung
-einzugliedern.
+schulischen und beruflichen Ausbildungsmöglichkeiten soll bessernd auf die Eingewiesenen eingewirkt und ihnen die Fähigkeit vermittelt werden, sich nach der Entlassung selbstverantwortlich in die soziale und berufliche Ordnung einzugliedern.
 2
 Bei den durch eine Strafbehörde Eingewiesenen wird die Aufarbeitung der Tat,
-ihrer Ursachen und Folgen, insbesondere für das Opfer, gefördert. Die
-Eingewiesenen werden zur Wiedergutmachung angehalten und in ihren
-entsprechenden Bemühungen unterstützt.
+ihrer Ursachen und Folgen, insbesondere für das Opfer, gefördert. Die Eingewiesenen werden zur Wiedergutmachung angehalten und in ihren entsprechenden Bemühungen unterstützt.
 
 3. Organisation
 § 4
-1. Direktorin oder Direktor 1)
-Die Direktorin oder der Direktor 1)
+1. Direktorin oder Direktor *
+1
+Die Direktorin oder der Direktor *
 a)
 leitet das Heim und führt das Personal;
 b)
 führt den Vorsitz in der Leitungskonferenz und vertritt das Heim nach aussen;
 c)
-entscheidet über den Erlass, die Änderung und die Aufhebung der
-Hausordnungen, Konzepte und Reglemente und legt sie der Aufsichtsbehörde
-zur Genehmigung vor;
-d) 2) bestimmt seine Stellvertretung mit Genehmigung des Departements
-Volkswirtschaft und Inneres;
-
-1
-
-1)
-2)
-
-2
-
-Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
-Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 368).
-
-253.371
-e) 1) ist für den richtigen Vollzug der angeordneten strafrechtlichen Sanktionen und
-vormundschaftlichen Massnahmen, für die Aufrechterhaltung von Ordnung
-und Sicherheit sowie für das Disziplinarwesen im Heim verantwortlich;
+entscheidet über den Erlass, die Änderung und die Aufhebung der Hausordnungen, Konzepte und Reglemente und legt sie der Aufsichtsbehörde zur Genehmigung vor;
+d) * bestimmt seine Stellvertretung mit Genehmigung des Departements Volkswirtschaft und Inneres;
+e) * ist für den richtigen Vollzug der angeordneten strafrechtlichen Sanktionen und
+Massnahmen des Kindes- und Erwachsenenschutzes, für die Aufrechterhaltung von Ordnung und Sicherheit sowie für das Disziplinarwesen im Heim
+verantwortlich;
 f)
 sorgt für effiziente und kostengünstige Betriebsabläufe;
 g)
@@ -119,74 +92,65 @@ leitet das Bau- und Unterhaltswesen;
 h)
 beantragt die Aufhebung bestehender und die Einführung neuer pädagogischer
 Betreuungsformen, Gewerbe und Ausbildungseinrichtungen;
+2
+
+253.371
 i)
+
 koordiniert und überwacht die Aufgabenerfüllung der Mitarbeitenden, leitet
-deren Einsatz und sorgt für die berufliche Aus- und Weiterbildung des
-Personals;
-k) 2) ist Anstellungsbehörde gemäss § 2 der Personal- und Lohnverordnung 3) unter
-Vorbehalt der Genehmigung durch das Departement Volkswirtschaft und
-Inneres bei Anstellung der Mitglieder der Leitungskonferenz;
-l) 4) erstellt die Voranschläge und Jahresrechnungen;
-m) 1) erstattet die Jahresberichte und die alle zwei Jahre erscheinenden Jahrbücher
+deren Einsatz und sorgt für die berufliche Aus- und Weiterbildung des Personals;
+k) * ist Anstellungsbehörde gemäss § 2 der Personal- und Lohnverordnung 1) unter
+Vorbehalt der Genehmigung durch das Departement Volkswirtschaft und Inneres bei Anstellung der Mitglieder der Leitungskonferenz;
+l) * erstellt die Voranschläge und Jahresrechnungen;
+m) * erstattet die Jahresberichte und die alle zwei Jahre erscheinenden Jahrbücher
 zuhanden des Departements Volkswirtschaft und Inneres.
+
 § 5
-2. Erziehungsleiterin oder Erziehungsleiter 1)
-1
-Die Erziehungsleiterin oder der Erziehungsleiter 1)
+2. Erziehungsleiterin oder Erziehungsleiter *
+Die Erziehungsleiterin oder der Erziehungsleiter *
 a)
 ist für die sozialpädagogischen Belange verantwortlich;
 b)
 leitet und koordiniert die Arbeiten in allen Bereichen des pädagogischen
 Betreuungsangebotes;
-c) 1) bearbeitet Disziplinarfälle und stellt hierfür Anträge bei der Direktorin oder
+c) * bearbeitet Disziplinarfälle und stellt hierfür Anträge bei der Direktorin oder
 dem Direktor;
-d) 1) wirkt beim Anstellungsverfahren beratend mit, soweit es Personen in ihrem
+d) * wirkt beim Anstellungsverfahren beratend mit, soweit es Personen in ihrem
 oder seinem Zuständigkeitsbereich betrifft.
+1
+
 § 6
-3. Ausbildungsleiterin oder Ausbildungsleiter 1)
-Die Ausbildungsleiterin oder der Ausbildungsleiter 1)
+3. Ausbildungsleiterin oder Ausbildungsleiter *
+1
+Die Ausbildungsleiterin oder der Ausbildungsleiter *
 a)
 leitet den Bereich der Schule und Berufsausbildung sowie die Lehrbetriebe;
 b)
 unterstützt und berät die Eingewiesenen bei der Wahl der Ausbildung;
-c) 1) wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in ihrem
+c) * wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in ihrem
 oder seinem Zuständigkeitsbereich betrifft.
-
-1
-
-1)
-2)
-
-3)
-4)
-
-Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
-Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 368).
-Personal- und Lohnverordnung (PLV) vom 25. September 2000 (SAR 165.111)
-Fassung gemäss § 23 Abs. 2 der Verordnung über das Rechnungswesen und die übrige
-Führungsunterstützung (VRF) vom 29. Juni 2005, in Kraft seit 1. September 2005
-(AGS 2005 S. 334).
-
-3
-
-253.371
 § 7
 4. Leitungskonferenz
 1
 Die Leitungskonferenz setzt sich zusammen aus der Direktorin oder dem Direktor,
 der Erziehungsleiterin oder dem Erziehungsleiter und der Ausbildungsleiterin oder
-dem Ausbildungsleiter. Die Direktorin oder der Direktor führt den Vorsitz. 1)
+dem Ausbildungsleiter. Die Direktorin oder der Direktor führt den Vorsitz. *
 2
 Die Mitglieder der Leitungskonferenz beraten und unterstützen die Direktorin oder
 den Direktor in Fragen des richtigen Vollzugs der angeordneten strafrechtlichen
-Sanktionen und vormundschaftlichen Massnahmen, insbesondere in Bezug auf die
-Ausbildung und den Arbeitseinsatz der Eingewiesenen, sowie in Fragen der
-Aufrechterhaltung von Ordnung und Sicherheit im Heim. 1)
+Sanktionen und Massnahmen des Kindes- und Erwachsenenschutzes, insbesondere
+in Bezug auf die Ausbildung und den Arbeitseinsatz der Eingewiesenen, sowie in
+Fragen der Aufrechterhaltung von Ordnung und Sicherheit im Heim. *
 3
-Bei Bedarf können weitere von der Direktorin oder dem Direktor bestimmte
-Mitarbeitende mit beratender Stimme an den Sitzungen der Leitungskonferenz
-teilnehmen. 1)
+Bei Bedarf können weitere von der Direktorin oder dem Direktor bestimmte Mitarbeitende mit beratender Stimme an den Sitzungen der Leitungskonferenz teilnehmen. *
+
+1)
+
+Personal- und Lohnverordnung (PLV) vom 25. September 2000 (SAR 165.111)
+
+3
+
+253.371
 § 8
 5. Übrige Angestellte
 1
@@ -201,229 +165,152 @@ Sie verhalten sich gegenüber Vorgesetzten und Mitarbeitenden jederzeit korrekt
 und unterstützen sich im Dienst gegenseitig.
 3
 Sie sind durch ihr Verhalten und ihre korrekte Pflichterfüllung den Eingewiesenen
-ein Vorbild. Sie begegnen den Eingewiesenen mit Respekt und vermeiden jede
-unangemessene Vertraulichkeit. Jede körperliche oder seelische Misshandlung der
+ein Vorbild. Sie begegnen den Eingewiesenen mit Respekt und vermeiden jede unangemessene Vertraulichkeit. Jede körperliche oder seelische Misshandlung der
 Eingewiesenen ist untersagt.
 4
-Die Angestellten haben über die Eingewiesenen und den Heimbetrieb
-Verschwiegenheit zu wahren (Art. 320 StGB 2)).
+Die Angestellten haben über die Eingewiesenen und den Heimbetrieb Verschwiegenheit zu wahren (Art. 320 StGB 1)).
 5
 Das Vorgehen bei arbeitsrechtlichen Pflichtverletzungen durch Angestellte richtet
-sich nach den Bestimmungen des Personalgesetzes 3).
+sich nach den Bestimmungen des Personalgesetzes 2).
 1
 
 § 10
 7. Aufsichtsbehörde
 Das Jugendheim Aarburg ist eine unselbstständige Anstalt. Es ist im Departement
-Volkswirtschaft und Inneres eingegliedert, welches die Aufsicht wahrnimmt. 4)
-
+Volkswirtschaft und Inneres eingegliedert, welches die Aufsicht wahrnimmt. *
+2
+Dem Departement Volkswirtschaft und Inneres obliegen insbesondere: *
+a)
+die Genehmigung des Erlasses neuer oder der Änderung bestehender Reglemente, Konzepte und Hausordnungen;
+b) * die Genehmigung der Bestimmung der Stellvertretung der Direktorin oder des
+Direktors und der Anstellung der Mitglieder der Leitungskonferenz;
+c) * der Entscheid über Anträge der Direktorin oder des Direktors betreffend die
+Aufhebung bestehender oder die Einführung neuer pädagogischer Betreuungsformen, Gewerbe und Ausbildungseinrichtungen;
+d) * die Prüfung der Budgets und der Jahresberichte;
+e)
+die Behandlung der Beschwerden von Eingewiesenen.
+3
+Die fachliche Aufsicht über den Schulunterricht erfolgt durch das Inspektorat gemäss Schulgesetzgebung 3).
 1
 
 1)
 2)
-3)
 
-4)
+3)
 
 4
 
-Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0)
 Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000
 (SAR 165.100)
-Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 369).
+Schulgesetz vom 17. März 1981 (SAR 401.100)
 
 253.371
-2
-
-Dem Departement Volkswirtschaft und Inneres obliegen insbesondere: 1)
-a)
-die Genehmigung des Erlasses neuer oder der Änderung bestehender
-Reglemente, Konzepte und Hausordnungen;
-b) 2) die Genehmigung der Bestimmung der Stellvertretung der Direktorin oder des
-Direktors und der Anstellung der Mitglieder der Leitungskonferenz;
-c) 2) der Entscheid über Anträge der Direktorin oder des Direktors betreffend die
-Aufhebung bestehender oder die Einführung neuer pädagogischer
-Betreuungsformen, Gewerbe und Ausbildungseinrichtungen;
-d) 3) die Prüfung der Budgets und der Jahresberichte;
-e)
-die Behandlung der Beschwerden von Eingewiesenen.
-3
-Die fachliche Aufsicht über den Schulunterricht erfolgt durch das Inspektorat
-gemäss Schulgesetzgebung 4).
-
 4. Kosten
 § 11
 1. Kostgeld
 1
 Das Departement Volkswirtschaft und Inneres legt die Kostgeldansätze und die
 Nebenkosten als Pauschalen fest. Es ist zuständig, mit dem Bund Vereinbarungen
-über Pauschalabgeltungen abzuschliessen. 5)
+über Pauschalabgeltungen abzuschliessen. *
 2
-Mit dem Kostgeld, das die Betriebskosten decken soll, sind insbesondere die
-Verpflegung sowie die Betreuung und die Ausbildung abgegolten.
+Mit dem Kostgeld, das die Betriebskosten decken soll, sind insbesondere die Verpflegung sowie die Betreuung und die Ausbildung abgegolten.
 § 12
 2. Kostenverlegung
-Die einweisende Behörde hat vor der Aufnahme der Jugendlichen
-Kostengutsprache für die Dauer des Heimaufenthaltes zu erteilen.
+Die einweisende Behörde hat vor der Aufnahme der Jugendlichen Kostengutsprache für die Dauer des Heimaufenthaltes zu erteilen.
 2
 Die Beiträge der Eingewiesenen, der Eltern oder der unterstützungspflichtigen
-Gemeinwesen richten sich nach den einschlägigen Bestimmungen und
-interkantonalen Vereinbarungen.
-1
-
-1)
-
-2)
-3)
-
-4)
-5)
-
-Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 369).
-Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
-Fassung gemäss § 23 Abs. 2 der Verordnung über das Rechnungswesen und die übrige
-Führungsunterstützung (VRF) vom 29. Juni 2005, in Kraft seit 1. September 2005
-(AGS 2005 S. 334).
-Schulgesetz vom 17. März 1981 (SAR 401.100)
-Fassung gemäss Ziff. I./3. der Verordnung über die Umsetzung der neuen
-Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November 2006, in Kraft
-seit 1. Januar 2007 (AGS 2006 S. 353).
-
-5
-
-253.371
+Gemeinwesen richten sich nach den einschlägigen Bestimmungen und interkantonalen Vereinbarungen.
 2bis
-
-Die Kostenverlegung bei Aufenthalten von administrativ zum Vollzug
-vormundschaftlicher Massnahmen Eingewiesenen erfolgt nach den einschlägigen
-Bestimmungen der Betreuungsgesetzgebung über die Kostenverteilung bei
-Aufenthalten in stationären Kinder- und Jugendeinrichtungen. 1)
+Die Kostenverlegung bei Aufenthalten von administrativ zum Vollzug von
+Massnahmen des Kindes- und Erwachsenenschutzes Eingewiesenen erfolgt nach
+den einschlägigen Bestimmungen der Betreuungsgesetzgebung über die Kostenverteilung bei Aufenthalten in stationären Kinder- und Jugendeinrichtungen. *
 3
 Nicht vom Kostgeld gedeckte Auslagen sind von den Eingewiesenen, deren Eltern
 oder den unterstützungspflichtigen Gemeinwesen zu tragen. Die Deckung dieser
 Kosten ist nach Möglichkeit vorgängig sicherzustellen.
+1
 
 5. Disziplinarwesen
 § 13
 1. Zuständigkeiten und Sanktionen
 1
 Die Disziplinarbefugnis gegenüber Eingewiesenen steht der Direktorin oder dem
-Direktor zu. 2)
+Direktor zu. *
 2
-Der Direktorin oder dem Direktor stehen folgende Disziplinarsanktionen zur
-Verfügung: 2)
+Der Direktorin oder dem Direktor stehen folgende Disziplinarsanktionen zur Verfügung: *
 a)
 mündlicher oder schriftlicher Verweis;
-b) 2) Entzug oder Einschränkung von Vergünstigungen;
-c) 2) Bussen für Schüler nach Beendigung des Grundschulunterrichts;
-d) 2) Einschliessung auf dem Zimmer;
-e) 2) leichter und strenger Arrest bis 7 Tage.
+b) * Entzug oder Einschränkung von Vergünstigungen;
+c) * Bussen für Schüler nach Beendigung des Grundschulunterrichts;
+d) * Einschliessung auf dem Zimmer;
+e) * leichter und strenger Arrest bis 7 Tage.
 2bis
-Die Direktorin oder der Direktor kann die Disziplinarbefugnis in einem
-Reglement an die Gruppenleiterin oder den Gruppenleiter, die Ausbildungsleiterin
-oder den Ausbildungsleiter sowie die Erziehungsleiterin oder den Erziehungsleiter
-delegieren. Von der Delegation ausgenommen ist die Verfügung von Arrest. 3)
+Die Direktorin oder der Direktor kann die Disziplinarbefugnis in einem Reglement an die Gruppenleiterin oder den Gruppenleiter, die Ausbildungsleiterin oder
+den Ausbildungsleiter sowie die Erziehungsleiterin oder den Erziehungsleiter delegieren. Von der Delegation ausgenommen ist die Verfügung von Arrest. *
 3
-Aus Sicherheitsgründen und bei Verdunklungsgefahr kann vor Erlass der
-Disziplinarverfügung Sicherheitshaft bis höchstens 24 Stunden angeordnet werden.
-4
-Mehrere disziplinarische Sanktionen können gleichzeitig verfügt werden.
+Aus Sicherheitsgründen und bei Verdunklungsgefahr kann vor Erlass der Disziplinarverfügung Sicherheitshaft bis höchstens 24 Stunden angeordnet werden.
 5
-Die strafrechtliche Ahndung eines Disziplinarverstosses bleibt vorbehalten.
-§ 14
-2. Verfahren und Rechtsmittel
-Gegen Sanktionen der Gruppenleiterin oder des Gruppenleiters, der
-Ausbildungsleiterin oder des Ausbildungsleiters sowie der Erziehungsleiterin oder
-des Erziehungsleiters können die Eingewiesenen innert drei Tagen seit Eröffnung
-der Disziplinarverfügungen schriftlich und begründet Beschwerde bei der Direktorin
-oder dem Direktor erheben. 2)
-1
-
-1)
-
-2)
-3)
-
-6
-
-Eingefügt durch Ziff. II./2. der Verordnung über die Einrichtungen für Menschen mit
-besonderen Betreuungsbedürfnissen (Betreuungsverordnung) vom 8. November 2006, in
-Kraft seit 1. Januar 2007 (AGS 2006 S. 214).
-Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
-Eingefügt am 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
 
 253.371
-2
-
-Gegen Disziplinarverfügungen der Direktorin oder des Direktors können
-Eingewiesene innert drei Tagen seit Eröffnung der Disziplinarverfügung schriftlich
-und begründet Beschwerde beim Departement Volkswirtschaft und Inneres erheben.
-Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem Heimpersonal
-übergeben wird. 1)
-3
-Bei Gutheissung der Beschwerde kann das Departement Volkswirtschaft und
-Inneres eine andere Disziplinarsanktion gemäss § 13 Abs. 2 anordnen. 1)
 4
-Beschwerdeentscheide des Departements Volkswirtschaft und Inneres in
-Disziplinarsachen können innert 30 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde angefochten werden. 2)
 5
-Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes 3).
+
+Mehrere disziplinarische Sanktionen können gleichzeitig verfügt werden.
+Die strafrechtliche Ahndung eines Disziplinarverstosses bleibt vorbehalten.
+
+§ 14
+2. Verfahren und Rechtsmittel
+Gegen Sanktionen der Gruppenleiterin oder des Gruppenleiters, der Ausbildungsleiterin oder des Ausbildungsleiters sowie der Erziehungsleiterin oder des Erziehungsleiters können die Eingewiesenen innert drei Tagen seit Eröffnung der Disziplinarverfügungen schriftlich und begründet Beschwerde bei der Direktorin oder dem
+Direktor erheben. *
+2
+Gegen Disziplinarverfügungen der Direktorin oder des Direktors können Eingewiesene innert drei Tagen seit Eröffnung der Disziplinarverfügung schriftlich und
+begründet Beschwerde beim Departement Volkswirtschaft und Inneres erheben. Die
+Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem Heimpersonal übergeben wird. *
+3
+Bei Gutheissung der Beschwerde kann das Departement Volkswirtschaft und Inneres eine andere Disziplinarsanktion gemäss § 13 Abs. 2 anordnen. *
+4
+Beschwerdeentscheide des Departements Volkswirtschaft und Inneres in Disziplinarsachen können innert 30 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde angefochten werden. *
+5
+Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes 1).
+1
 
 6. Rechtsschutz
 § 15
 1. Rechtsschutz für Eingewiesene
 1
-Gegen Anordnungen und Verfügungen von Angestellten können die
-Eingewiesenen Beschwerde bei der Direktorin oder dem Direktor erheben. 1)
+Gegen Anordnungen und Verfügungen von Angestellten können die Eingewiesenen Beschwerde bei der Direktorin oder dem Direktor erheben. *
 2
 Gegen Verfügungen und Beschwerdeentscheide der Direktorin oder des Direktors
 kann beim Departement Volkswirtschaft und Inneres Beschwerde erhoben werden.
-Dessen Entscheide können mit Verwaltungsgerichtsbeschwerde angefochten
-werden. 1)
+Dessen Entscheide können mit Verwaltungsgerichtsbeschwerde angefochten werden. *
 3
-Es gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. Vorbehalten
-bleiben die abweichenden Bestimmungen im Disziplinarwesen.
+Es gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. Vorbehalten bleiben die abweichenden Bestimmungen im Disziplinarwesen.
 § 16
 2. Rechtsschutz für Angestellte
-Der Rechtsschutz der Angestellten richtet sich nach den Bestimmungen des
-Personalgesetzes.
-
 1
+Der Rechtsschutz der Angestellten richtet sich nach den Bestimmungen des Personalgesetzes.
 
+1)
+
+6
+
+SAR 271.200
+
+253.371
 7. Schluss- und Übergangsbestimmungen
 § 17
 1. Inkrafttreten
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt mit
-Ausnahme des § 10 am 1. März 2004 in Kraft. § 10 tritt am 1. April 2005 in Kraft.
-
-1)
-2)
-
-3)
-
-Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
-Fassung gemäss Ziff. 7. der Verordnung über die Anpassung der kantonalen Verordnungen
-an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 455).
-SAR 271.200
-
-7
-
-253.371
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt mit Ausnahme des § 10 am 1. März 2004 in Kraft. § 10 tritt am 1. April 2005 in Kraft.
 § 18
 2. Aufhebung bisherigen Rechts
-1
-Mit Inkrafttreten dieser Verordnung werden die §§ 1–3, 4 lit. b und 8–14 des
-Dekrets über die Organisation des kantonalen Jugendheims Aarburg vom
-27. Oktober 1959 1) aufgehoben.
+Mit Inkrafttreten dieser Verordnung werden die §§ 1–3, 4 lit. b und 8–14 des Dekrets über die Organisation des kantonalen Jugendheims Aarburg vom 27. Oktober
+1959 1) aufgehoben.
 2
 Die §§ 1a, 4 lit. a, 5–7 und 18 des Dekrets über die Organisation des kantonalen
-Jugendheims Aarburg vom 27. Oktober 1959 1) werden per 1. April 2005
-aufgehoben.
+Jugendheims Aarburg vom 27. Oktober 1959 2) werden per 1. April 2005 aufgehoben.
+1
 
 Aarau, 21. Januar 2004
 
@@ -434,7 +321,549 @@ Staatsschreiber
 PFIRTER
 
 1)
+2)
+
+AGS Bd. 4 S. 777; 2001 S. 101 (SAR 253.370)
+AGS Bd. 4 S. 777; 2001 S. 101 (SAR 253.370)
+
+7
+
+253.371
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+29.06.2005
+29.06.2005
+29.06.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+08.11.2006
+22.11.2006
+21.05.2008
+21.05.2008
+21.05.2008
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
 
 8
 
-AGS Bd. 4 S. 777; 2001 S. 101 (SAR 253.370)
+Inkrafttreten
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 4 Abs. 1, lit. l)
+§ 4 Abs. 1, lit. m)
+§ 10 Abs. 2, lit. d)
+§ 4 Abs. 1, lit. d)
+§ 4 Abs. 1, lit. k)
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 12 Abs. 2bis
+§ 11 Abs. 1
+Ingress
+§ 14 Abs. 4
+§ 15 Abs. 2
+Ingress
+§ 1 Abs. 2, lit. b)
+§ 2 Abs. 1, lit. b)
+§ 2 Abs. 1, lit. c)
+§4
+§ 4 Abs. 1
+§ 4 Abs. 1, lit. e)
+§ 4 Abs. 1, lit. m)
+§5
+§ 5 Abs. 1
+§ 5 Abs. 1, lit. c)
+§ 5 Abs. 1, lit. d)
+§6
+§ 6 Abs. 1
+§ 6 Abs. 1, lit. c)
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 10 Abs. 2, lit. b)
+§ 10 Abs. 2, lit. c)
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 2, lit. b)
+§ 13 Abs. 2, lit. c)
+§ 13 Abs. 2, lit. d)
+§ 13 Abs. 2, lit. e)
+§ 13 Abs. 2bis
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 1 Abs. 1
+§ 4 Abs. 1, lit. e)
+§ 7 Abs. 2
+§ 12 Abs. 2bis
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2005 S. 334
+AGS 2005 S. 334
+AGS 2005 S. 334
+AGS 2005 S. 368
+AGS 2005 S. 368
+AGS 2005 S. 369
+AGS 2005 S. 369
+AGS 2005 S. 369
+AGS 2005 S. 369
+AGS 2005 S. 369
+AGS 2006 S. 214
+AGS 2006 S. 353
+AGS 2008 S. 455
+AGS 2008 S. 455
+AGS 2008 S. 455
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+
+253.371
+
+Änderungstabelle - Nach Paragraph
+Element
+Ingress
+Ingress
+§ 1 Abs. 1
+§ 1 Abs. 2, lit. b)
+§ 2 Abs. 1, lit. b)
+§ 2 Abs. 1, lit. c)
+§4
+§ 4 Abs. 1
+§ 4 Abs. 1, lit. d)
+§ 4 Abs. 1, lit. e)
+§ 4 Abs. 1, lit. e)
+§ 4 Abs. 1, lit. k)
+§ 4 Abs. 1, lit. l)
+§ 4 Abs. 1, lit. m)
+§ 4 Abs. 1, lit. m)
+§5
+§ 5 Abs. 1
+§ 5 Abs. 1, lit. c)
+§ 5 Abs. 1, lit. d)
+§6
+§ 6 Abs. 1
+§ 6 Abs. 1, lit. c)
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 2, lit. b)
+§ 10 Abs. 2, lit. c)
+§ 10 Abs. 2, lit. d)
+§ 11 Abs. 1
+§ 12 Abs. 2bis
+§ 12 Abs. 2bis
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 2, lit. b)
+§ 13 Abs. 2, lit. c)
+§ 13 Abs. 2, lit. d)
+§ 13 Abs. 2, lit. e)
+§ 13 Abs. 2bis
+§ 14 Abs. 1
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 14 Abs. 3
+§ 14 Abs. 4
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 15 Abs. 2
+
+Beschluss
+21.05.2008
+23.06.2010
+30.05.2012
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+10.08.2005
+23.06.2010
+30.05.2012
+10.08.2005
+29.06.2005
+29.06.2005
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+30.05.2012
+23.06.2010
+10.08.2005
+10.08.2005
+23.06.2010
+23.06.2010
+29.06.2005
+22.11.2006
+08.11.2006
+30.05.2012
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+10.08.2005
+23.06.2010
+10.08.2005
+23.06.2010
+10.08.2005
+23.06.2010
+21.05.2008
+23.06.2010
+21.05.2008
+23.06.2010
+
+Inkrafttreten
+01.01.2009
+01.01.2011
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.09.2005
+01.01.2011
+01.01.2013
+01.09.2005
+01.09.2005
+01.09.2005
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2011
+01.09.2005
+01.09.2005
+01.01.2011
+01.01.2011
+01.09.2005
+01.01.2007
+01.01.2007
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.09.2005
+01.01.2011
+01.09.2005
+01.01.2011
+01.09.2005
+01.01.2011
+01.01.2009
+01.01.2011
+01.01.2009
+01.01.2011
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2008 S. 455
+AGS 2010/5-12
+AGS 2012/6-7
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2005 S. 368
+AGS 2010/5-12
+AGS 2012/6-7
+AGS 2005 S. 368
+AGS 2005 S. 334
+AGS 2005 S. 334
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2012/6-7
+AGS 2010/5-12
+AGS 2005 S. 369
+AGS 2005 S. 369
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2005 S. 334
+AGS 2006 S. 353
+AGS 2006 S. 214
+AGS 2012/6-7
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2005 S. 369
+AGS 2010/5-12
+AGS 2005 S. 369
+AGS 2010/5-12
+AGS 2005 S. 369
+AGS 2010/5-12
+AGS 2008 S. 455
+AGS 2010/5-12
+AGS 2008 S. 455
+AGS 2010/5-12
+
+9
