@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.12"
 title: "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/3883/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/4047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16290"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern[^1]
 
-Vom 28.01.1986 (Stand 01.01.2012)
+Vom 28.01.1986 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -37,7 +37,7 @@ beschliesst:[^3]
 
 ###### § 2 Persönliche Zugehörigkeit § 8
 
-<sup>1</sup> Bevormundete Personen haben ihren steuerrechtlichen Wohnsitz am Sitz der zuständigen Vormundschaftsbehörde.
+<sup>1</sup> Bevormundete Kinder und Volljährige unter umfassender Beistandschaft haben ihren steuerrechtlichen Wohnsitz in jener Einwohnergemeinde der zuständigen Kindes- und Erwachsenenschutzbehörde, in der sie sich gewöhnlich aufhalten oder, bei Aufenthalt ausserhalb ihres Zuständigkeitsbereiches, zu der die engsten Beziehungen bestehen.\*
 
 <sup>2</sup> …\*
 
@@ -721,6 +721,7 @@ GS 90, 355
 | 28.09.2010 | 01.01.2011 | § 71 | Sachüberschrift geändert | - |
 | 28.09.2010 | 01.01.2011 | § 71 Abs. 1<sup>bis</sup> | eingefügt | - |
 | 22.08.2011 | 01.01.2012 | § 52 Abs. 3 | geändert | GS 2011, 39 |
+| 03.09.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | GS 2012, 55 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -728,6 +729,7 @@ GS 90, 355
 |---|---|---|---|---|
 | Erlass | 28.01.1986 | 01.01.1986 | Erstfassung | GS 90, 355 |
 | § 1 | 22.08.2000 | 01.01.2001 | totalrevidiert | - |
+| § 2 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 2 Abs. 2 | 10.01.1995 | 01.01.1995 | aufgehoben | - |
 | § 3 Abs. 1 | 23.09.1997 | 01.01.1998 | geändert | - |
 | § 3<sup>bis</sup> | 29.10.2007 | 01.01.2008 | aufgehoben | - |
