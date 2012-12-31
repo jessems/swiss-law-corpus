@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "814.11"
 title: "LOI sur la gestion des déchets"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/124994/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/125008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22411"
 format: "pdf"
 ---
@@ -28,7 +28,6 @@ décrète
 TITRE I
 
 DISPOSITIONS GENERALES
-
 Art. 1
 Champ d'application
 1
@@ -87,6 +86,10 @@ dont il désigne les emplacements possibles.
 
 Le plan sert de base de décision pour les mesures prises en application de la loi.
 
+814.11
+
+L.gestion des déchets
+
 Art. 5
 Participation des communes
 1
@@ -95,12 +98,8 @@ la technique.
 Art. 6
 Compétence
 1
-Le département compétent Aexerce la haute police en matière de gestion des déchets.
-
-814.11
+Le département compétentAexerce la haute police en matière de gestion des déchets.
 2
-
-L.gestion des déchets
 
 Il veille à une gestion des déchets conforme au plan.
 
@@ -168,27 +167,29 @@ Interdictions
 Il est interdit de déposer des déchets en dehors des lieux prévus à cet effet.
 2
 
+3
+
 Il est également interdit de déposer des déchets dans des installations d'élimination si :
 a. ils peuvent nuire à l'existence, au fonctionnement ou au rendement de ces installations ou en aggraver l'impact
 sur l'environnement;
 b. ils ne peuvent pas être admis pour d'autres raisons dans l'installation en question.
 
-3
-
 Les exploitants des installations informent le public de manière appropriée sur les déchets admis ou non dans leurs
 installations.
+
+Élimination et recyclage des déchets
 
 TITRE II
 
 ELIMINATION DES DÉCHETS
 
 Chapitre I
-
-Des catégories de déchets
-
 SECTION I
 
+Des catégories de déchets
 DÉCHETS URBAINS, DÉCHETS DE VOIRIE ET BOUES D'ÉPURATION
+
+814.11
 
 Art. 14
 Tâches des communes
@@ -203,10 +204,7 @@ toute autre disposition adéquate.
 
 Elles informent leurs administrés sur l'organisation qu'elles mettent en place.
 
-Élimination et recyclage des déchets
 4
-
-814.11
 
 Elles veillent à l'accessibilité du dispositif pour l'ensemble de la population.
 
@@ -280,7 +278,11 @@ Prescriptions particulières
 1
 Le Conseil d'Etat édicte les prescriptions applicables à certaines catégories de déchets A. Il règle l'exportation des déchets
 lorsqu'elle n'est pas soumise à une autorisation de la Confédération.
+
+814.11
 2
+
+L.gestion des déchets
 
 Les dispositions de la législation fédérale concernant certains types de déchets particuliers sont réservées.
 
@@ -305,11 +307,6 @@ Le Conseil d'Etat peut ordonner au besoin la construction d'une installation d'�
 
 Les terrains nécessaires à l'aménagement d'une installation d'élimination des déchets peuvent être acquis par voie
 d'expropriation.
-
-814.11
-
-L.gestion des déchets
-
 Art. 24
 Autorisation d'exploiter
 1
@@ -381,6 +378,9 @@ Pour délivrer les autorisations de preneur au sens de la législation fédéral
 compétente peut astreindre les preneurs de déchets spéciaux à contracter une garantie financière couvrant les coûts
 d'élimination des déchets pris en charge. Le montant de la garantie est notamment établi en fonction de la quantité
 maximale de déchets en stock, telle que définie dans l'autorisation de preneur.
+
+Élimination et recyclage des déchets
+
 4
 
 Le montant des garanties financières peut être réadapté en tout temps.
@@ -392,6 +392,8 @@ Le règlement d'application Bdéfinit l'assujettissement et les conditions de la
 6
 
 Sont réservées les dispositions de la LPE Crelatives à la garantie financière pour les décharges contrôlées.
+
+814.11
 
 Art. 28
 Assurances
@@ -416,18 +418,29 @@ Art. 30
 Principes
 1
 Le coût de l'élimination des déchets est supporté par leur détenteur, conformément au droit fédéral.
-
-Élimination et recyclage des déchets
-
-814.11
-
 2
 
 Quiconque construit une installation d'élimination en finance la construction et l'exploitation ; est réservé le financement
 selon l'article 32a LPE A. Il en va de même pour l'acquisition et l'exploitation de l'équipement et des véhicules du service de
 collecte.
+Art. 30a
+Taxes d'élimination des déchets urbains 3
+1
+Les communes financent les coûts d'élimination des déchets urbains par le biais de taxes.
+2
+
+Le 40 % de ces coûts, au minimum, doit être financé par une taxe proportionnelle à la quantité de déchets urbains.
+
+3
+
+Les communes prévoient des mesures d'accompagnement, notamment en faveur des familles.
+
+4
+
+Le département en charge peut accorder des dérogations aux communes qui ne peuvent atteindre les objectifs de
+l'alinéa 2 à cause d'une forte variation saisonnière de la population.
 Art. 31
-Subventions cantonales 4
+Subventions cantonales
 1
 Pour contribuer à la mise en œuvre du plan, le service en charge du domaine de la gestion des déchets (ci-après : le
 service) Apeut octroyer une subvention aux personnes physiques, aux personnes morales, aux communes et aux
@@ -452,7 +465,7 @@ prévue par la législation sur les épizooties.
 Sont réservées les dispositions légales régissant les subventions.
 
 Art. 31a
-Suivi et contrôle 4
+Suivi et contrôle
 1
 Le service effectue le suivi et le contrôle des subventions qu'il octroie.
 2
@@ -464,12 +477,17 @@ soumises sont respectées par le bénéficiaire de la subvention. A cette fin, i
 Le Conseil d'Etat définit les règles applicables au suivi et au contrôle des subventions.
 
 Art. 31b
-Obligation de renseigner 4
+Obligation de renseigner
 1
 Le bénéficiaire de la subvention est soumis à l'obligation de renseigner, conformément à l'article 19 de la loi sur les
 subventions A.
+
+814.11
+
+L.gestion des déchets
+
 Art. 32
-Taux de la subvention 4
+Taux de la subvention
 1
 Le taux de la subvention cantonale est déterminé par le service.
 2
@@ -477,7 +495,7 @@ Le taux de la subvention cantonale est déterminé par le service.
 Le taux est au maximum de 32 %.
 
 Art. 33
-Suppression ou réduction 4
+Suppression ou réduction
 1
 Le service supprime ou réduit la subvention ou en exige la restitution totale ou partielle aux conditions des
 articles 29 à 31 de la loi sur les subventions A.
@@ -525,11 +543,7 @@ La poursuite a lieu conformément à la loi sur les contraventions A.
 Demeurent réservées les dispositions du Code pénal B, relatives notamment à la confiscation de l'avantage illicite, ainsi
 que les autres dispositions pénales du droit fédéral et du droit cantonal.
 
-814.11
-
 TITRE V
-
-L.gestion des déchets
 
 DISPOSITIONS TRANSITOIRES
 
@@ -567,8 +581,19 @@ Art. 39
 Application par analogie
 1
 En cas de participation de l'Etat au sens de l'article 37, les articles 32, 33 et 35 sont applicables par analogie.
+
+Élimination et recyclage des déchets
+
+814.11
+
 Art. 39a
-Adaptation à la loi sur les subventions 4
+Taxes d'élimination des déchets urbains 3
+1
+Le Conseil d'Etat s'assure de la mise en conformité des règlements communaux avec l'article 32a LPE et l'article 30a de la
+présente loi ; il prend, conformément aux articles 137 et suivants de la loi sur les communes, toutes les mesures utiles à cet
+effet.
+Art. 39b
+Adaptation à la loi sur les subventions
 1
 Dès l'entrée en vigueur de la loi du 28 août 2012 modifiant la présente loi, les dispositions suivantes sont applicables :
 a.
@@ -600,12 +625,12 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.01.2007
 
+en vigueur
+Etat au 01.01.2013
+
 Tableau des modifications ( LGD )
 
 814.11
-
-en vigueur
-Etat au 01.01.2013
 
 Loi sur la gestion des déchets (LGD)
 du 05.09.2006
@@ -685,24 +710,27 @@ bloc le 03.07.2012
 Actes liés
 Art.
 30a
-39a
 
 Alinéa(s)
 
-814.11-04
-
 En vigueur le
+
+39a
+
+814.11-04
 
 modif. en
 
 Etat
 Introduction
+
+historique
+
 Introduction
 
-(RA/FAO 11.09.2012)
+historique
 
-historique
-historique
+(RA/FAO 11.09.2012)
 
 ev le 01.11.2012
 
@@ -710,43 +738,109 @@ ev le 01.11.2012
 
 bloc le 28.08.2012
 Actes liés
+En raison d'un article 39a introduit par la loi du 3 juillet 2012, l'article 39a est décalé et devient l'article 39b (erratum publié dans la FAO
+du 06.11.2012).
 Art.
 31
-31
-31a
-31b
-32
-33
-33
-39a
 
 Alinéa(s)
 1
-1bis,1ter
 
-1
-t,1
-2
+31
+
+1bis,1ter
 
 En vigueur le
 
 Etat
 Modification
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Abrogation
+
+historique
+
 Introduction
 
 historique
+
+31a
+
+Introduction
+
 historique
+
+31b
+
+Introduction
+
 historique
+
+32
+
+1
+
+Modification
+
 historique
+
+33
+
+t,1
+
+Modification
+
 historique
+
+33
+
+2
+
+Abrogation
+
 historique
+
+Introduction
+
 historique
+
+39b
+
+814.11-05
+
+modif. en
+
+(RA/FAO 27.05.2014)
+
+ev le 01.09.2014
+
+(RA/FAO 26.08.2014)
+
+bloc le 13.05.2014
+Actes liés
+Art.
+37
+
+Alinéa(s)
+2
+
+38
+38
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+1,2
+
+Modification
+
+historique
+
+3
+
+Introduction
+
 historique
 
 Tableau des commentaires (LGD)
@@ -759,6 +853,7 @@ lien vers acte en vigueur
 
 Loi sur la gestion des déchets (LGD)
 du 05.09.2006
+
 Préambule
 Comm. A : Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
 Comm. B : Actuellement ordonnance du 22.06.2005 sur les mouvements de déchets (RS 814.610)
@@ -783,7 +878,7 @@ Art. 6
 
 lien vers article
 
-Comm. A : Département de la sécurité et de l'environnement
+Comm. A : Actuellement Département du territoire et de l'environnement
 
 Art. 10
 
@@ -803,7 +898,7 @@ Art. 22
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 27
 
@@ -824,19 +919,19 @@ Art. 31
 
 lien vers article
 
-Comm. A : Actuellement Service des eaux, sols et assainissement
+Comm. A : Actuellement Direction générale de l'environnement
 
 Art. 31b
 
 lien vers article
 
-Comm. A : Loi du 22.02.2005 sur les subventions ( RSV 610.15)
+Comm. A : Loi du 22.02.2005 sur les subventions (RSV 610.15)
 
 Art. 33
 
 lien vers article
 
-Comm. A : Loi du 22.02.2005 sur les subventions ( RSV 610.15)
+Comm. A : Loi du 22.02.2005 sur les subventions (RSV 610.15)
 
 Art. 34
 
@@ -848,17 +943,17 @@ Art. 35
 
 lien vers article
 
-Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
+Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
 
 Art. 36
 
 lien vers article
 
-Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
 Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
 
-Art. 39a
+Art. 39b
 
 lien vers article
 
-Comm. A : Loi du 22.02.2005 sur les subventions ( RSV 610.15)
+Comm. A : Loi du 22.02.2005 sur les subventions (RSV 610.15)
