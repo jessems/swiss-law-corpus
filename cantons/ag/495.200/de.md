@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "495.200"
 title: "Kulturgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/495.200/versions/448/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/495.200/versions/1515/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1425"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kulturgesetz
 
 (KG)
 
-Vom 31.03.2009 (Stand 01.01.2010)
+Vom 31.03.2009 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -389,7 +389,7 @@ beschliesst:
 
 <sup>1</sup> Eigentümerinnen und Eigentümer von land- und forstwirtschaftlichen Flächen über archäologischen Fundstellen werden vom Kanton finanziell entschädigt für Ertragsminderungen beziehungsweise Ertragsausfälle, die sich aus den vereinbarten oder vom zuständigen Departement verfügten Nutzungsbeschränkungen ergeben.
 
-<sup>2</sup> Über streitige Ansprüche entscheidet die Schätzungskommission nach Baugesetz abschliessend.
+<sup>2</sup> Über streitige Ansprüche entscheidet das Spezialverwaltungsgericht. \*
 
 ###### § 47 Beiträge des Kantons
 
@@ -481,12 +481,14 @@ i.V. Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 31.03.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 288 |
+| 06.12.2011 | 01.01.2013 | § 46 Abs. 2 | geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.03.2009 | 01.01.2010 | Erstfassung | 2009 S. 288 |
+| § 46 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 
 [^1]: SAR 150.700
 [^2]: SR 451
