@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/431"
 title: "Ordinanza del DFGP del 28 maggio 2011 sugli strumenti di misurazione dell'alcol nell'aria espirata (OMAA)"
 short: "OMAA"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/431/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-431-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/431/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-431-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,12 @@ format: "pdf"
 Ordinanza del DFGP
 sugli strumenti di misurazione dell’alcol nell’aria espirata
 (OMAA)
-del 28 maggio 2011 (Stato 1° gennaio 2012)
+del 28 maggio 2011 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
-visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771
-sulla metrologia;
-visti gli articoli 5 capoverso 2, 7 capoverso 1, 8 capoverso 2, 11 capoverso 2,
-24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20062 sugli strumenti
-di misurazione (ordinanza sugli strumenti di misurazione);
+visti gli articoli 5 capoverso 2, 8 capoverso 2, 11 capoverso 2, 24 capoverso 3 e 33
+dell’ordinanza del 15 febbraio 20061 sugli strumenti di misurazione (ordinanza sugli
+strumenti di misurazione),2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -62,9 +60,10 @@ stradale;
 
 RU 2011 3275
 1
-RS 941.20
-2
 RS 941.210
+2
+Nuovo testo giusta il n. I 5 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 3
 RS 510.710
 4
@@ -74,7 +73,7 @@ RS 741.13
 
 941.210.4
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 c.
 
@@ -182,8 +181,8 @@ a.
 
 verificazione successiva secondo l’allegato 7 numero 1 dell’ordinanza sugli
 strumenti di misurazione e l’allegato 3 numero 1 della presente ordinanza,
-eseguita una volta l’anno dall’Ufficio federale di metrologia (METAS) o da
-un laboratorio di verificazione legittimato;
+eseguita una volta l’anno dall’Istituto federale di metrologia11 (METAS) o
+da un laboratorio di verificazione legittimato;
 
 b.
 
@@ -208,11 +207,17 @@ In caso di contestazioni ai sensi dell’articolo 29 capoverso 1 dell’ordinanz
 strumenti di misurazione o in occasione di controlli ufficiali di strumenti di misurazione fuori della verificazione successiva, sono tollerati gli errori massimi definiti
 negli allegati 1 e 3 della presente ordinanza.
 
+11
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
+è tenuto conto in tutto il presente testo.
+
 3
 
 941.210.4
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Sezione 4: Disposizioni finali
 Art. 9
@@ -254,7 +259,7 @@ A
 Requisiti metrologici
 Le prescrizioni riguardanti la costruzione e le caratteristiche metrologiche
 sono considerate adempite se gli apparecchi di rilevazione dell’alcolemia
-soddisfano i requisiti della Norma EN 1596411 e le esigenze del presente allegato.
+soddisfano i requisiti della Norma EN 1596412 e le esigenze del presente allegato.
 
 1
 
@@ -301,15 +306,17 @@ Per la pressione ambiente:
 – I valori minimo e massimo della pressione ambiente sono per entrambe
 le classi: pmin ≤ 860 hPa, pmax ≥ 1060 hPa.
 
-11
+12
 
 Norma europea EN 15964: 2011, «Atemalkohol-Testgeräte zur Mehrfachverwendung –
 Anforderungen und Prüfverfahren». Le norme possono essere ottenute presso
-l’Associazione svizzera di normalizzazione (SNV), 8400 Winterthur, o consultate gratuitamente presso l’Ufficio federale di metrologia, 3003 Berna.
+l’Associazione svizzera di normalizzazione (SNV), 8400 Winterthur, o consultate gratuitamente presso l’Istituto federale di metrologia, 3003 Berna.
 
 5
 
 941.210.4
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 3
 
@@ -318,9 +325,6 @@ Errori massimi tollerati
 3.1
 
 Sono tollerati i seguenti errori massimi:
-
-Commercio
-
 Per ciascuna concentrazione d’alcol nell’aria espirata misurato, il valore
 massimo ammesso dello scarto in condizioni di funzionamento nominali
 secondo il numero 2 è, nel campo inferiore o pari allo 0,20 mg/l 0,02 mg/l,
@@ -335,7 +339,7 @@ del 10 % del valore del tasso alcolemico convertito nel campo superiore allo
 Strumenti di misurazione dell’alcol nell’aria espirata
 
 941.210.4
-Allegato 2
+Allegato 213
 (art. 6)
 
 Marcature di conformità e iscrizioni supplementari richiesti
@@ -356,20 +360,21 @@ CH
 2.
 
 b.
+
 c.
 
 1.2
 
 il(i) numero(i) d’identificazione dell’(degli) organismo(i) di valutazione della conformità che ha (hanno) eseguito le operazioni di
 verifica;
-di un contrassegno quadrato di almeno 12,5 mm di lato, verde, recante
-la lettera M in carattere di stampa maiuscolo, nero (marchio metrologico);
+della seguente marcatura metrologica: lettera «M» e ultime due cifre
+dell’anno di apposizione della marcatura, iscritti in un rettangolo dove
+l’altezza del rettangolo corrisponde all’altezza della marcatura di conformità; la marcatura metrologica è posta immediatamente dopo la
+marcatura di conformità;
 delle seguenti iscrizioni:
 1. il nome del fabbricante,
-2. il numero dell’organismo di valutazione della conformità,
-3. il modello e il numero di serie dello strumento,
-4. le due ultime cifre dell’anno in cui è stato apposta il marchio di
-conformità.
+2. ...
+3. il modello e il numero di serie dello strumento.
 
 Apposizione del marchio di conformità
 Gli apparecchi di rilevazione dell’alcolemia devono essere muniti del marchio di conformità e delle iscrizioni richiesti. Il marchio e le iscrizioni devono essere apposti sullo strumento in modo che sia impossibile rimuoverli
@@ -385,11 +390,16 @@ Se si utilizza una targhetta di supporto, questa deve essere assicurata mediante
 comporti il danneggiamento della medesima. Se la targhetta di supporto va
 assicurata mediante sigillatura, deve essere possibile apporvi un sigillo di garanzia.
 
+13
+
+Aggiornato dal n. I 5 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia di
+metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
+
 7
 
 941.210.4
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 3
 (art. 7 e 8)
@@ -411,7 +421,7 @@ verificazione.
 1.2
 
 Per produrre la miscela etanolo-acqua si applica la formula Dubowski
-descritta nella Raccomandazione OIML R12612 .
+descritta nella Raccomandazione OIML R12614 .
 
 2
 
@@ -456,10 +466,10 @@ o ‰.
 Occorre utilizzare una miscela certificata etanolo-acqua dell’1,03 g/l etanolo
 nell’acqua se si applica il metodo descritto nel numero 1.2.
 
-12
+14
 
 8
 
 Raccomandazione Internazionale OIML R 126, Éthylomètres, edizione 1998. Il testo
-francese o inglese della Norma può essere ordinato presso l’Ufficio federale di metrologia, 3003 Berna, contro pagamento, consultato gratuitamente o scaricato sull’indirizzo
-Internet http://www.oiml.org/publications/.
+francese o inglese della Norma può essere ordinato presso l’Istituto federale di metrologia, 3003 Berna, contro pagamento, consultato gratuitamente o scaricato sull’indirizzo
+Internet www.oiml.org/publications/.

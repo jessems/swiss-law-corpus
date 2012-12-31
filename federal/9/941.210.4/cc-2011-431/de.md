@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/431"
 title: "Verordnung des EJPD vom 28. Mai 2011 über Atemalkoholmessmittel (AAMV)"
 short: "AAMV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/431/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-431-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/431/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-431-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,11 @@ Verordnung des EJPD
 941.210.4
 
 (AAMV)
-vom 28. Mai 2011 (Stand am 1. Januar 2012)
+vom 28. Mai 2011 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
-gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771
-über das Messwesen
-und die Artikel 5 Absatz 2, 7 Absatz 1, 8 Absatz 2, 11 Absatz 2, 24 Absatz 3 und 33
-der Messmittelverordnung vom 15. Februar 20062 (Messmittelverordnung),
+gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 11 Absatz 2, 24 Absatz 3 und 33 der
+Messmittelverordnung vom 15. Februar 20061 (Messmittelverordnung),2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -66,9 +64,9 @@ der Fahrlehrerverordnung vom 28. September 20075;
 
 AS 2011 3275
 1
-SR 941.20
-2
 SR 941.210
+2
+Fassung gemäss Ziff. I 5 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
 3
 SR 510.710
 4
@@ -80,7 +78,7 @@ SR 741.522
 
 941.210.4
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 d.
 
@@ -173,7 +171,7 @@ ständigkeit unterzogen werden:
 a.
 
 Nacheichung nach Anhang 7 Ziffer 1 der Messmittelverordnung und nach
-Anhang 3 Ziffer 1 der vorliegenden Verordnung jährlich durch das Bundesamt für Metrologie (METAS) oder eine ermächtigte Eichstelle;
+Anhang 3 Ziffer 1 der vorliegenden Verordnung jährlich durch das Eidgenössische Institut für Metrologie (METAS)11 oder eine ermächtigte Eichstelle;
 
 b.
 
@@ -196,6 +194,17 @@ Bei Beanstandungen im Sinne von Artikel 29 Absatz 1 der Messmittelverordnung
 oder bei der amtlichen Kontrolle von Messmitteln ausserhalb der Nacheichung
 gelten die in den Anhängen 1 und 3 festgelegten Fehlergrenzen.
 
+11
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+3
+
+941.210.4
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 4. Abschnitt: Schlussbestimmungen
 Art. 9
 
@@ -204,12 +213,6 @@ Art. 9
 1 Atemalkoholtestgeräte dürfen bis zum 31. Dezember 2012 nach bisherigem Recht
 
 in Verkehr gebracht werden. Solche Geräte müssen spätestens sechs Monate, nachdem sie in Verkehr gebracht wurden, nach Artikel 7 Absatz 1 Buchstabe a nachgeeicht werden.
-3
-
-941.210.4
-
-Handel
-
 2 Atemalkoholtestgeräte, die vor dem 1. Januar 2012 in Verkehr gebracht wurden,
 
 müssen bis zum 30. Juni 2012 nach Artikel 7 Absatz 1 Buchstabe a nachgeeicht
@@ -236,7 +239,7 @@ Spezifische Anforderungen an Atemalkoholtestgeräte
 A
 
 Messtechnische Anforderungen
-Atemalkoholtestgeräte müssen die Anforderungen der Norm EN 1596411
+Atemalkoholtestgeräte müssen die Anforderungen der Norm EN 1596412
 und dieses Anhangs an den Aufbau und die messtechnischen Eigenschaften
 erfüllen.
 
@@ -284,15 +287,18 @@ Für den Umgebungsdruck:
 – Die Mindest- und Höchstwerte des Umgebungsdrucks betragen:
 pmin ≤ 860 hPa, pmax ≥ 1060 hPa.
 
-11
+12
 
 Europäische Norm EN 15964: 2011, Atemalkohol-Testgeräte zur Mehrfachverwendung –
-Anforderungen und Prüfverfahren. Die Norm kann bei der Schweizerischen Normenvereinigung (SNV), 8400 Winterthur, bezogen oder beim Bundesamt für Metrologie, 3003
-Bern, kostenlos eingesehen werden.
+Anforderungen und Prüfverfahren. Die Norm kann beim Eidgenössischen Institut für
+Metrologie, 3003 Bern kostenlos eingesehen oder bei der Schweiz. Normen-Vereinigung
+(SNV), 8400 Winterthur (www.snv.ch) bezogen werden.
 
 5
 
 941.210.4
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 3
 
@@ -301,9 +307,6 @@ Fehlergrenzen
 3.1
 
 Es gelten die folgenden Fehlergrenzen:
-
-Handel
-
 Für jede gemessene Atemalkoholkonzentration beträgt die unter Nennbetriebsbedingungen nach Ziffer 2 zugelassene höchste Abweichung im Bereich ≤ 0,20 mg/l 0,02 mg/l, im Bereich > 0,20 mg/l 10 % des Wertes der
 Atemalkoholkonzentration.
 Dies entspricht der höchsten zugelassenen Abweichung für den umgerechneten Blutalkoholmassengehalt von 0,04 g/kg oder ‰ im Bereich ≤ 0,4 g/kg
@@ -315,7 +318,7 @@ oder ‰ und 10 % des Wertes des Blutalkoholmassengehaltes im Bereich
 Atemalkoholmessmittel
 
 941.210.4
-Anhang 2
+Anhang 213
 (Art. 6)
 
 Konformitätskennzeichen und zusätzliche erforderliche
@@ -334,19 +337,20 @@ CH
 2.
 
 b.
+
 c.
 
 1.2
 
 Kennnummer(n) der Konformitätsbewertungsstelle(n), die die
 Produktprüfung(en) vorgenommen hat (haben);
-folgendem Metrologie-Kennzeichen: grüne, quadratische Marke mit einer Kantenlänge von mindestens 12,5 mm, die als schwarzen Aufdruck
-den Grossbuchstaben M trägt;
+folgendem Metrologie-Kennzeichen: Buchstabe «M» und die letzten
+beiden Ziffern des Jahres, in dem das Kennzeichen angebracht wurde,
+eingerahmt durch ein Rechteck, wobei die Höhe des Rechtecks der Höhe des Konformitätskennzeichens entspricht; das Metrologie-Kennzeichen steht unmittelbar hinter dem Konformitätskennzeichen;
 folgenden Aufschriften:
 1. Name der Herstellerin,
-2. Nummer der Konformitätsbescheinigung,
-3. Modell und Seriennummer des Geräts,
-4. den letzten beiden Ziffern des Jahres, in dem das Konformitätskennzeichen angebracht wurde.
+2. …
+3. Modell und Seriennummer des Geräts.
 
 Einrichtung zum Anbringen des Konformitätskennzeichens
 An den Atemalkoholtestgeräten sind geeignete Einrichtungen zum Anbringen des Konformitätskennzeichens und der Aufschriften vorzusehen. Sie
@@ -362,11 +366,15 @@ können, es sei denn, es lässt sich nicht entfernen, ohne zerstört zu werden.
 Ist das Kennzeichnungsschild zu sichern, so muss ein Sicherungsstempel
 angebracht werden können.
 
+13
+
+Bereinigt gemäss Ziff. I 5 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+
 7
 
 941.210.4
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 3
 (Art. 7 und 8)
@@ -385,7 +393,7 @@ Fehlergrenzen unter Nennbetriebsbedingungen. Das METAS legt das Vorgehen bei der
 1.2
 
 Für die Erzeugung der Ethanolgemische muss die Methode nach Dubowski,
-wie sie in der Empfehlung OIML R12612 beschrieben ist, angewendet werden.
+wie sie in der Empfehlung OIML R12614 beschrieben ist, angewendet werden.
 
 2
 
@@ -425,13 +433,14 @@ Wird das Ethanolgemisch gemäss der Methode nach Ziffer 1.2 erzeugt, ist
 ein zertifiziertes Ethanol-Wasser-Gemisch mit 1,03 g/l Ethanol in Wasser zu
 verwenden.
 
-12
+14
 
 8
 
 Recommandation Internationale OIML R 126, Éthylomètres, Edition 1998. Der Text der
-Norm kann in französischer oder englischer Sprache beim Bundesamt für Metrologie,
-3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse http://www.oiml.org/publications/ abgerufen werden.
+Norm kann in französischer oder englischer Sprache beim Eidgenössischen Institut für
+Metrologie, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter
+www.oiml.org/publications/ abgerufen werden.
 
 Atemalkoholmessmittel
 
@@ -450,4 +459,4 @@ Dieser Einfluss muss gegebenenfalls vom Messmittel automatisch berücksichtigt u
 
 10
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
