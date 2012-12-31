@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.112"
 title: "Verordnung über Landumlegung, Grenzbereinigung und Enteignung"
 lang: "de"
-version: "2011-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.112/versions/1147/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.112/versions/3779/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/916"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Landumlegung, Grenzbereinigung und Enteignung
 
 (LEV)
 
-Vom 23.02.1994 (Stand 01.09.2011)
+Vom 23.02.1994 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -71,7 +71,7 @@ beschliesst:
 
 ###### § 6 Änderungen des Perimeterplanes
 
-<sup>1</sup> Nach Rechtskraft des Einleitungsbeschlusses kann die Schätzungskommission nach Anhören der Beteiligten Änderungen des Perimeterplanes verfügen, soweit der Zweck des Unternehmens es erfordert.
+<sup>1</sup> Nach Rechtskraft des Einleitungsbeschlusses kann das Spezialverwaltungsgericht nach Anhören der Beteiligten Änderungen des Perimeterplanes verfügen, soweit der Zweck des Unternehmens es erfordert. \*
 
 ## 1.3. Verfahrensgrundlagen
 
@@ -108,13 +108,13 @@ beschliesst:
 
 ###### § 9 Neuer Rechtszustand, Änderungen im Grundbuch
 
-<sup>1</sup> Mit der Rechtskraft des Umlegungsplanes wird der frühere durch den neuen Rechtszustand ersetzt. Die Schätzungskommission bescheinigt auf Gesuch des durchführenden Organs die Rechtskraft des Umlegungsplanes.
+<sup>1</sup> Mit der Rechtskraft des Umlegungsplanes wird der frühere durch den neuen Rechtszustand ersetzt. Das Spezialverwaltungsgericht bescheinigt auf Gesuch des durchführenden Organs die Rechtskraft des Umlegungsplanes. \*
 
 <sup>2</sup> Das Original des rechtskräftigen Umlegungsplanes dient als Ausweis für die Anmeldung der Rechtsänderungen im Grundbuch. Bei der Nachführungsgeometerstelle ist die entsprechende Projektmutationstabelle anzufordern.
 
 <sup>3</sup> Nach Verteilung der Geldausgleiche und Entschädigungen nimmt das Grundbuchamt, gestützt auf die Anmeldung und den Umlegungsplan, die erforderlichen Eintragungen vor.
 
-<sup>4</sup> Die Präsidentin oder der Präsident der Schätzungskommission kann die vorzeitige Eintragung neuer Rechte bewilligen, sofern diese von hängigen Rechtsmitteln nicht berührt werden.
+<sup>4</sup> Die zuständige Abteilungspräsidentin oder der zuständige Abteilungspräsident des Spezialverwaltungsgerichts kann die vorzeitige Eintragung neuer Rechte bewilligen, sofern diese von hängigen Rechtsmitteln nicht berührt werden. \*
 
 ###### § 10 Vermessung
 
@@ -150,7 +150,7 @@ beschliesst:
 
 <sup>2</sup> Die Auflagen sind unter Hinweis auf die Einsprachemöglichkeit öffentlich bekannt zu machen und den Beteiligten im Voraus durch eingeschriebenen Brief anzuzeigen.
 
-<sup>3</sup> In Verfahren, die nur wenige Grundeigentümer betreffen, kann mit Bewilligung der Präsidentin oder des Präsidenten der Schätzungskommission die öffentliche Auflage entweder durch eine auf die Beteiligten beschränkte Auflage oder durch Zustellung der Unterlagen ersetzt werden.
+<sup>3</sup> In Verfahren, die nur wenige Grundeigentümer betreffen, kann mit Bewilligung der zuständigen Abteilungspräsidentin oder dem zuständigen Abteilungspräsidenten des Spezialverwaltungsgerichts die öffentliche Auflage entweder durch eine auf die Beteiligten beschränkte Auflage oder durch Zustellung der Unterlagen ersetzt werden. \*
 
 ## 1.6. Grenzbereinigung
 
@@ -168,7 +168,7 @@ beschliesst:
 - b) bei Änderung von Dienstbarkeiten und Grundlasten, Vormerkungen und Anmerkungen: ein Verzeichnis derselben nach altem und neuem Zustand;
 - c) die erforderlichen Bewertungen.
 
-<sup>2</sup> Die Schätzungskommission bescheinigt auf Ersuchen des Gemeinderates die Rechtskraft des Bereinigungsplanes.
+<sup>2</sup> Das Spezialverwaltungsgericht bescheinigt auf Ersuchen des Gemeinderats die Rechtskraft des Bereinigungsplanes. \*
 
 <sup>3</sup> Im Übrigen gelten sinngemäss die Vorschriften über die Landumlegung.
 
@@ -180,7 +180,7 @@ beschliesst:
 
 ###### § 18 Enteigungsvertrag (§ 153 BauG)
 
-<sup>1</sup> Dem Enteignungsvertrag, der nach Rechtskraft des Enteignungstitels abgeschlossen und von der Präsidentin oder vom Präsidenten der Schätzungskommission genehmigt wurde, kommt die Wirkung eines rechtskräftigen Entscheides zu.
+<sup>1</sup> Dem Enteignungsvertrag, der nach Rechtskraft des Enteignungstitels abgeschlossen und von der zuständigen Abteilungspräsidentin oder dem zuständigen Abteilungspräsidenten des Spezialverwaltungsgerichts genehmigt wurde, kommt die Wirkung eines rechtskräftigen Entscheides zu. \*
 
 <sup>2</sup> Für die Anmeldung der Rechtsänderungen im Grundbuch ist bei der Nachführungsgeometerstelle die entsprechende Projektmutationstabelle anzufordern.
 
@@ -253,6 +253,12 @@ Bd. 14 S. 589
 | 23.02.1994 | 01.04.1994 | Erlass | Erstfassung | Bd. 14 S. 589 |
 | 10.08.2005 | 01.09.2005 | § 2 | totalrevidiert | 2005 S. 426 |
 | 25.05.2011 | 01.09.2011 | Ingress | geändert | 2011/4-02 |
+| 27.06.2012 | 01.01.2013 | § 6 Abs. 1 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 9 Abs. 1 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 9 Abs. 4 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 14 Abs. 3 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 16 Abs. 2 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 18 Abs. 1 | geändert | 2012/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -261,6 +267,12 @@ Bd. 14 S. 589
 | Erlass | 23.02.1994 | 01.04.1994 | Erstfassung | Bd. 14 S. 589 |
 | Ingress | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 2 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 426 |
+| § 6 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 9 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 9 Abs. 4 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 14 Abs. 3 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 16 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 18 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 
 [^1]: SAR 713.100
 [^2]: SR 210
