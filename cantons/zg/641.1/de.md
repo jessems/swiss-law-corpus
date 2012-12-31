@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "641.1"
 title: "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/1023/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/1133/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20564"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen
 
 (Verwaltungsgebührentarif)
 
-Vom 11. März 1974 (Stand 1. Januar 2011)
+Vom 11. März 1974 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -167,16 +167,7 @@ beschliesst: die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwalt
 - 91. Bürgschaftserklärungen: 1 Promille des Betrages, im Rahmen von 105 bis 2 200
 - 92. Wenn die Verhandlungen, Rechtsberatungen und die Ausfertigung der Urkunde mehr als eine Stunde beanspruchen, so kann ein Zuschlag von 10 bis 50 Prozent erhoben werden.
 
-###### § 10 K. Vormundschaftssachen
-
-<sup>1</sup>
-
-- 93. Anordnung und Aufhebung von Vormundschaften, Beiratschaften und Beistandschaften: 50 bis 440
-- 94. Ernennung eines Beistandes: 25 bis 105
-- 95. Führung einer Vormundschaft, Beiratschaft oder Beistandschaft: eine jährliche Entschädigung nach Massgabe der Bemühungen (Art. 416 ZGB), mindestens: 45
-- 96. Ist kein Vermögen oder Erwerb vorhanden, so wird dem Vormund, Beirat oder Beistand zu Lasten der Gemeinde eine jährliche Entschädigung nach Massgabe der Bemühungen ausgerichtet, mindestens: 45
-- 97. Mitwirkung bei der Inventaraufnahme eine Entschädigung nach Zeitaufwand, pro Stunde: 45
-- 98. Prüfung einer Vormundschaft, Beistandschafts- oder Beiratschaftsrechnung, sofern Vermögen oder Erwerb vorhanden sind: 50 bis 440
+###### § 10 \* …
 
 ###### § 11 L. Erbschaftssachen
 
@@ -213,7 +204,7 @@ beschliesst: die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwalt
 - 111. Die von den kantonalen Behörden bezogenen Gebühren fallen in die Staatskasse.
 - 112. Die von den Gemeindebehörden bezogenen Gebühren fallen in die Gemeindekasse; durch Gemeindebeschluss können jedoch bestimmte Gebühren den Behördemitgliedern oder Beamten als sogenannte Sporteln überlassen werden.
 - 113. In Fällen nachgewiesener Bedürftigkeit können die festgesetzten Gebühren von der Behörde oder vom Beamten, welche sie zu beziehen haben, von Amtes wegen oder auf Gesuch hin herabgesetzt oder ganz erlassen werden, was in der Kontrolle vorzumerken ist.
-- 114. Keine Gebühren dürfen bezogen werden für Amtshandlungen zum Schutze von Kindern, in Unterstützungssachen sowie für alle in diesem Tarif nicht erwähnten vormundschaftlichen Amtshandlungen.
+- 114. \* In Unterstützungssachen dürfen keine Gebühren bezogen werden.
 - 115. Gegen die Ansetzung von Gebühren durch die Gemeindekanzlei kann beim vorgesetzten Gemeinderat, gegen dessen Entscheid sowie gegen die Gebührenfestsetzung der kantonalen Behörden und Beamten beim Regierungsrat binnen 20 Tagen nach der Mitteilung Beschwerde geführt werden.
 - 116. Die besonderen, vom Kantonsrat oder vom Regierungsrat erlassenen Vorschriften über folgende Gebühren werden vorbehalten: (Der Regierungsrat ist befugt, in einzelnen Fällen weitere besondere Gebühren festzusetzen.)
   -  Zivilstandswesen;
@@ -270,6 +261,8 @@ GS 20, 403
 | 27.09.2007 | 22.12.2007 | § 8 Abs. 1, 68. | geändert | GS 29, 577 |
 | 27.09.2007 | 22.12.2007 | § 9 Abs. 1, 89.<sup>bis</sup> | eingefügt | GS 29, 577 |
 | 30.09.2010 | 01.01.2011 | § 4 Abs. 1, 38.<sup>quinquies</sup> | eingefügt | GS 30, 755 |
+| 26.01.2012 | 01.01.2013 | § 10 | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 13 Abs. 1, 114. | geändert | GS 31, 441 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -301,11 +294,13 @@ GS 20, 403
 | § 8 Abs. 1, 68. | 27.09.2007 | 22.12.2007 | geändert | GS 29, 577 |
 | § 8 Abs. 1, 73. | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
 | § 9 Abs. 1, 89.<sup>bis</sup> | 27.09.2007 | 22.12.2007 | eingefügt | GS 29, 577 |
+| § 10 | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
 | § 11 Abs. 1, 101.<sup>bis</sup> | 30.08.2001 | 17.11.2001 | eingefügt | GS 27, 203 |
 | § 11 Abs. 1, 104. | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
 | § 11 Abs. 1, 105.<sup>bis</sup> | 30.08.2001 | 17.11.2001 | eingefügt | GS 27, 203 |
 | § 12 Abs. 1, 106. | 28.08.2003 | 01.01.2004 | geändert | GS 27, 837 |
 | § 12 Abs. 1, 107. | 28.08.2003 | 01.01.2004 | geändert | GS 27, 837 |
+| § 13 Abs. 1, 114. | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
 | § 13 Abs. 1, 116., c) | 26.11.2006 | 01.01.2008 | geändert | GS 29, 33 |
 
 [^1]: BGS 111.1
