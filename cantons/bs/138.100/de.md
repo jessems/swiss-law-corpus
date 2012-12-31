@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "138.100"
 title: "Gesetz betreffend den Austritt in Behörden, die Beschränkung der Stimmgebung bei Wahlen und die Ausschliessung der Wählbarkeit von Verwandten zu Mitgliedern von Behörden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/138.100/versions/2306/show_as_json"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/138.100/versions/2363/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3363"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz betreffend den Austritt in Behörden, die Beschränkung der Stimmgebung bei Wahlen und die Ausschliessung der Wählbarkeit von Verwandten zu Mitgliedern von Behörden
 
-Vom 4. März 1872 (Stand 1. Januar 2007)
+Vom 4. März 1872 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt
 
@@ -33,7 +33,7 @@ beschlossen, was folgt:
 - 2. Bei Beteiligung seiner Verwandten in der geraden Linie und in der Seitenlinie bis zum dritten Grad (Geschwister, Onkel, Tante, Neffe und Nichte), ebenso bei Beteiligung von Personen, welche im Verhältnisse von Gegenschwähern stehen.
 - 3. \* Bei Beteiligung von Personen, mit welchen seine Ehefrau, seine Verlobte, sein eingetragener Partner oder die mit ihm in faktischer Lebensgemeinschaft Lebende oder mit deren Ehegatten, Verlobten, eingetragenen Partnern oder mit ihnen in faktischer Lebensgemeinschaft Lebenden er nach Ziff. 2 verwandt ist, auch wenn die betreffende Ehe durch Tod oder Scheidung oder die eingetragene Partnerschaft aufgelöst ist.
 - 4. \* Bei Beteiligung seiner (auch der geschiedenen) Ehefrau, seiner Verlobten, seines eingetragenen Partners (auch nach Auflösung der Partnerschaft) oder der mit ihm eine faktische Lebensgemeinschaft führenden Person.
-- 5. Bei Beteiligung einer Person, deren Vormund er ist.
+- 5. \* Bei Beteiligung einer Person, deren umfassender Beistand oder Vormund er ist.
 - 6. Bei Beteiligung einer Person, mit welcher er gemeinschaftlich ein Geschäft betreibt oder in deren Lohn oder Dienst er steht.
 - 7. Bei Beteiligung einer Korporation, Stiftung oder Anstalt, sofern er Mitglied ihrer Vorsteherschaft ist; ausserdem in den Gerichten bei Beteiligung des Staats oder einer Staatsverwaltung, einer Gemeinde oder Gemeindeverwaltung, sofern er Mitglied der betreffenden Gemeindebehörde oder Verwaltungsbehörde ist.
 
@@ -103,21 +103,23 @@ KB 09.03.1872
 |---|---|---|---|---|
 | 04.03.1872 | 04.03.1872 | Erlass | Erstfassung | KB 09.03.1872 |
 | 26.11.1925 | *keine Angabe* | § 7a | eingefügt | - |
-| 18.10.2006 | 01.01.2007 | § 1 Abs. 1, lit. 3. | geändert | - |
-| 18.10.2006 | 01.01.2007 | § 1 Abs. 1, lit. 4. | geändert | - |
 | 18.10.2006 | 01.01.2007 | § 2 | totalrevidiert | - |
 | 18.10.2006 | 01.01.2007 | § 4 Abs. 1 | geändert | - |
 | 18.10.2006 | 01.01.2007 | § 6 Abs. 2 | geändert | - |
 | 18.10.2006 | 01.01.2007 | Titel III. | geändert | - |
 | 18.10.2006 | 01.01.2007 | § 7 | totalrevidiert | - |
+| 12.09.2012 | 01.01.2013 | § 1 Abs. 1, lit. 3. | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 1 Abs. 1, lit. 4. | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 1 Abs. 1, lit. 5. | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.03.1872 | 04.03.1872 | Erstfassung | KB 09.03.1872 |
-| § 1 Abs. 1, lit. 3. | 18.10.2006 | 01.01.2007 | geändert | - |
-| § 1 Abs. 1, lit. 4. | 18.10.2006 | 01.01.2007 | geändert | - |
+| § 1 Abs. 1, lit. 3. | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 1 Abs. 1, lit. 4. | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 1 Abs. 1, lit. 5. | 12.09.2012 | 01.01.2013 | geändert | - |
 | § 2 | 18.10.2006 | 01.01.2007 | totalrevidiert | - |
 | § 4 Abs. 1 | 18.10.2006 | 01.01.2007 | geändert | - |
 | § 6 Abs. 2 | 18.10.2006 | 01.01.2007 | geändert | - |
