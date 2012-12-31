@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.200"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/890/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/1510/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1522"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung
 
 (EG StPO)
 
-Vom 16.03.2010 (Stand 01.01.2011)
+Vom 16.03.2010 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -96,7 +96,7 @@ beschliesst:
 
 <sup>2</sup> Der Grosse Rat wählt auf Antrag des Regierungsrats die leitenden Staatsanwältinnen oder leitenden Staatsanwälte.
 
-<sup>3</sup> Der Regierungsrat stellt die Stellvertretungen der Leitungen an. Wird eine gemeinsame Leitung für zwei Bezirke eingesetzt, wählt der Grosse Rat auf Antrag des Regierungsrats die Stellvertretung.
+<sup>3</sup> Der Regierungsrat stellt die Stellvertretungen der Leitungen an. Wird eine gemeinsame Leitung für zwei Staatsanwaltschaften für die Bezirke eingesetzt, wählt der Grosse Rat auf Antrag des Regierungsrats die Stellvertretung. \*
 
 <sup>4</sup> Gewählt oder angestellt werden kann, wer ein juristisches Studium abgeschlossen und das Anwaltspatent erworben hat sowie stimmberechtigt ist.
 
@@ -108,13 +108,18 @@ beschliesst:
 
 <sup>2</sup> Die Staatsanwältinnen und Staatsanwälte führen die einzelnen Strafverfahren im Rahmen der Weisungen der Oberstaatsanwaltschaft und der Leitung ihrer Staatsanwaltschaft.
 
-<sup>3</sup> Der Regierungsrat kann ausserordentliche Staatsanwältinnen und Staatsanwälte einsetzen, wenn
+<sup>3</sup> Der Regierungsrat kann ausserordentliche Staatsanwältinnen und Staatsanwälte einsetzen, wenn ein Strafverfahren gegen Mitglieder des Obergerichts, der Bezirksgerichtspräsidien oder wegen Verdachts auf strafbare Handlungen im Amt innerhalb der kantonalen Justizbehörden geführt werden muss. \*
 
-- a) ein Strafverfahren gegen Mitglieder des Obergerichts, der Bezirksgerichtspräsidien oder der Staatsanwaltschaft geführt werden soll,
-- b) alle Mitglieder der Staatsanwaltschaft in den Ausstand treten,
-- c) ein Strafverfahren gegen unbekannte Täterschaft wegen Verdachts auf strafbare Handlungen im Amt innerhalb der kantonalen Justizbehörden geführt werden muss.
+- a) \* …
+- b) \* …
+- c) \* …
 
-<sup>4</sup> Das Obergericht kann ausserordentliche Staatsanwältinnen und Staatsanwälte einsetzen, wenn ein Strafverfahren gegen Mitglieder des Regierungsrats oder gegen unbekannte Täterschaft wegen Verdachts auf Amtspflichtverletzung innerhalb kantonaler Verwaltungsbehörden geführt werden muss.
+<sup>4</sup> Die Aufsichtskommission der Justiz kann ausserordentliche Staatsanwältinnen und Staatsanwälte einsetzen, wenn ein Strafverfahren gegen Mitglieder des Regierungsrats oder wegen Verdachts auf strafbare Handlungen im Amt innerhalb der kantonalen Verwaltungsbehörden geführt werden muss. \*
+
+<sup>4<sup>bis</sup></sup> Sind alle Mitglieder der Staatsanwaltschaft im Ausstand, ist eine ausserordentliche Staatsanwältin oder ein ausserordentlicher Staatsanwalt zu ernennen durch \*
+
+- a) den Regierungsrat,
+- b) die Aufsichtskommission der Justiz, wenn ein Strafverfahren gegen Mitglieder des Regierungsrats oder Mitarbeitende der Verwaltung geführt werden muss.
 
 <sup>5</sup> Für ausserordentliche Staatsanwältinnen und Staatsanwälte gelten die §§ 4 Abs. 5, 35 und 40 Abs. 2 nicht.
 
@@ -134,7 +139,7 @@ beschliesst:
 
 ###### § 10 Zwangsmassnahmengericht
 
-<sup>1</sup> Das Zwangsmassnahmengericht setzt sich aus den Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten zusammen. Sie entscheiden als Einzelrichterin und Einzelrichter im ganzen Kanton.
+<sup>1</sup> … \*
 
 <sup>2</sup> Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist gemäss Art. 13 Abs. 1 lit. b des ViCLAS-Konkordats.
 
@@ -152,7 +157,7 @@ beschliesst:
 
 <sup>1</sup> Das Obergericht ist Beschwerdeinstanz und Berufungsgericht in Strafsachen.
 
-<sup>2</sup> Es bildet dafür eine Beschwerdekammer und Berufungskammern.
+<sup>2</sup> … \*
 
 ## 2.3. Vollzugsbehörden
 
@@ -187,6 +192,8 @@ beschliesst:
 ###### § 17 Grundsatz
 
 <sup>1</sup> Der Regierungsrat beaufsichtigt die Strafverfolgungsbehörden.
+
+<sup>2</sup> Die ernennende Behörde gemäss § 7 Abs. 3, 4 und 4bis beaufsichtigt die ausserordentlichen Staatsanwältinnen und Staatsanwälte. § 18 gilt sinngemäss. \*
 
 ###### § 18 Staatsanwaltschaften
 
@@ -524,6 +531,10 @@ beschliesst:
 
 <sup>2</sup> Die vom Volk oder vom Grossen Rat gewählten Amtspersonen haben für die Dauer der im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Amtsperiode Anspruch auf die gleiche Entlöhnung wie nach altem Recht, wenn für die von ihnen neu übernommene Funktion neurechtlich ein tieferer Lohn vorgesehen ist. Ist der Lohn für die neu übernommene Funktion höher, gilt dieser.
 
+###### § 57a \* Konkordate
+
+<sup>1</sup> Der Regierungsrat ist zuständig, den Beitritt zu interkantonalen Konkordaten, welche die Strafrechtspflege betreffen, zu erklären.
+
 ###### § 58 Publikation und Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
@@ -553,12 +564,34 @@ Inkrafttreten: 1. Januar 2011[^7]
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 16.03.2010 | 01.01.2011 | Erlass | Erstfassung | 2010/5-03 |
+| 06.12.2011 | 01.01.2013 | § 6 Abs. 3 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 7 Abs. 3 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 7 Abs. 3, lit. a) | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 7 Abs. 3, lit. b) | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 7 Abs. 3, lit. c) | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 7 Abs. 4 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 7 Abs. 4<sup>bis</sup> | eingefügt | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 10 Abs. 1 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 13 Abs. 2 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 17 Abs. 2 | eingefügt | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 57a | eingefügt | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.03.2010 | 01.01.2011 | Erstfassung | 2010/5-03 |
+| § 6 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 7 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 7 Abs. 3, lit. a) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 7 Abs. 3, lit. b) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 7 Abs. 3, lit. c) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 7 Abs. 4 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 7 Abs. 4<sup>bis</sup> | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 10 Abs. 1 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 13 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 17 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 57a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 
 [^1]: SR 312.0
 [^2]: SAR 253.050
