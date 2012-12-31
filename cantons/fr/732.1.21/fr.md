@@ -1,21 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "732.1.21"
-title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2012"
+title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2013"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/22609/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/22612/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5157"
 format: "pdf"
 ---
 
 732.1.21
 Ordonnance
-du 22 novembre 2011
+du 20 novembre 2012
 
 fixant le taux des primes, des surprimes et des
-contributions de l’assurance des bâtiments pour 2012
-
+contributions de l’assurance des bâtiments pour 2013
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 45 et suivants de la loi du 6 mai 1965 sur l’assurance des
 bâtiments contre l’incendie et les autres dommages ;
@@ -35,34 +34,36 @@ L’article 47 prescrit que le propriétaire d’un bâtiment paie une surprime
 ainsi qu’une contribution pour les risques spéciaux ; ceux-ci ont fait l’objet
 de la classification approuvée par le Conseil d’Etat et qui a été mise en
 vigueur en 1971.
-Aucun changement concernant les taux des primes n’est envisagé pour
-2012.
-Les taux des primes et des contributions appliqués en 2011 restent les
-mêmes pour 2012, soit :
-a) pour les bâtiments de la classe 1 (incombustibles)
-b) pour les bâtiments de la classe 2 (mixtes)
-
-2011
-
+Aucun changement concernant le taux des primes n’est envisagé pour 2013.
+Les taux des primes et des contributions appliqués en 2012 restent les
+mêmes pour 2013, soit :
 2012
 
-0,42 ‰
-0,52 ‰
+2013
+
+a) pour les bâtiments de la classe 1 (incombustibles)
 
 0,42 ‰
+
+0,42 ‰
+
+b) pour les bâtiments de la classe 2 (mixtes)
+
 0,52 ‰
 
-1
+0,52 ‰
 
-732.1.21
 c) pour les bâtiments de la classe 3 (combustibles)
 
 0,62 ‰
 
 0,62 ‰
 
+1
+
+732.1.21
 Le conseil d’administration de l’ECAB propose en outre de maintenir, pour
-2012, les taux des surprimes pour risques spéciaux fixés par l’arrêté du
+2013, les taux des surprimes pour risques spéciaux fixés par l’arrêté du
 Conseil d’Etat du 19 octobre 1971 et de fixer la prime et la contribution
 minimales à 10 francs, montant comprenant la prime, la contribution pour
 la prévention, les frais de gestion de la police et le timbre fédéral.
@@ -72,13 +73,19 @@ Arrête :
 Art. 1
 Les taux de la prime d’assurance des bâtiments et de la contribution pour la
 prévention contre l’incendie et les autres dommages sont fixés comme il
-suit pour 2012 :
+suit pour 2013 :
 a) pour les bâtiments de la classe 1 (incombustibles)
+
 0,42 ‰
+
 b) pour les bâtiments de la classe 2 (mixtes)
+
 0,52 ‰
+
 c) pour les bâtiments de la classe 3 (combustibles)
+
 0,62 ‰
+
 Art. 2
 Les taux des surprimes pour risques spéciaux restent inchangés et
 déterminés par l’arrêté du 19 octobre 1971 fixant le taux des surprimes
@@ -88,8 +95,8 @@ La prime et la contribution minimales sont fixées à 10 francs, y compris les
 frais de gestion de la police et le timbre fédéral.
 Art. 4
 La perception des primes, des surprimes et des contributions aura lieu du
-1er janvier au 31 mars 2012.
+1er janvier au 31 mars 2013.
 Art. 5
-Cette ordonnance entre en vigueur le 1er janvier 2012.
+Cette ordonnance entre en vigueur le 1er janvier 2013.
 
 2
