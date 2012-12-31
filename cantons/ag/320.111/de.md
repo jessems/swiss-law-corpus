@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.111"
 title: "Verordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen"
 lang: "de"
-version: "2010-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.111/versions/1307/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.111/versions/1705/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen
 
-Vom 02.06.1980 (Stand 01.03.2010)
+Vom 02.06.1980 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -135,7 +135,7 @@ beschliesst:
 
 <sup>1</sup> Der Amtsarzt erfüllt die in Art. 9 und 11 Abs. 1 der Verordnung über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland vom 17. Juni 1974[^2] bezeichneten Aufgaben. \*
 
-<sup>2</sup> Die in Art. 16 Abs. 3 der Bundesverordnung[^3] bezeichnete Amtsstelle ist das Bezirksamt.
+<sup>2</sup> … \*
 
 <sup>3</sup> Der Transport einer ansteckungsgefährlichen Leiche sowie die Exhumation einer ansteckungsgefährlichen Leiche zum Zwecke des Transportes bedürfen der Bewilligung des Kantonsarztes.
 
@@ -151,13 +151,13 @@ beschliesst:
 
 ###### § 24 \* Strafbestimmung
 
-<sup>1</sup> Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des Art. 35 des Eidgenössischen Epidemiengesetzes vom 18. Dezember 1970[^4] mit Busse bestraft.
+<sup>1</sup> Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des Art. 35 des Eidgenössischen Epidemiengesetzes vom 18. Dezember 1970[^3] mit Busse bestraft.
 
 ###### § 25 Inkrafttreten, aufgehobenes Recht
 
 <sup>1</sup> Diese Verordnung tritt acht Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
 
-<sup>2</sup> Die Verordnung über die Bekämpfung übertragbarer Krankheiten vom 14. April 1951[^5] ist aufgehoben.
+<sup>2</sup> Die Verordnung über die Bekämpfung übertragbarer Krankheiten vom 14. April 1951[^4] ist aufgehoben.
 
 Aarau, den 2. Juni 1980
 
@@ -199,6 +199,7 @@ Bd. 10 S. 271
 | 11.11.2009 | 01.01.2010 | § 19 Abs. 1 | geändert | 2009 S. 414 |
 | 11.11.2009 | 01.01.2010 | § 21 Abs. 1 | geändert | 2009 S. 414 |
 | 13.01.2010 | 01.03.2010 | § 17 Abs. 1 | geändert | 2010 S. 31 |
+| 14.11.2012 | 01.01.2013 | § 21 Abs. 2 | aufgehoben | 2012/7-33 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -219,12 +220,12 @@ Bd. 10 S. 271
 | § 18 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 414 |
 | § 19 Abs. 1 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 414 |
 | § 21 Abs. 1 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 414 |
+| § 21 Abs. 2 | 14.11.2012 | 01.01.2013 | aufgehoben | 2012/7-33 |
 | § 22 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 388 |
 | § 23 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 388 |
 | § 24 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 353 |
 
 [^1]: SR 818.101
 [^2]: SR 818.61
-[^3]: SR 818.61
-[^4]: SR 818.101
-[^5]: AGS Bd. 3 S. 671
+[^3]: SR 818.101
+[^4]: AGS Bd. 3 S. 671
