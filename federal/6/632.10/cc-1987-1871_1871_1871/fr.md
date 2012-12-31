@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Loi du 9 octobre 1986 sur le tarif des douanes (LTaD)"
 short: "LTaD"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur le tarif des douanes
 632.10
 
 (LTaD)
-du 9 octobre 1986 (Etat le 1er janvier 2012)
+du 9 octobre 1986 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 28 et 29 de la constitution1,
@@ -69,7 +69,7 @@ RO 1987 1871
 FF 1985 III 341
 3
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis
-le 1er juillet 1995 (RO 1995 1826; FF 1994 IV 995).
+le 1er juil. 1995 (RO 1995 1826; FF 1994 IV 995).
 
 1
 
@@ -185,8 +185,8 @@ des marchandises14 et à adapter le tarif général en conséquence.
 14
 
 Anciennement section 5.
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis
-le 1er juillet 1995 (RO 1995 1826; FF 1994 IV 995).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juil. 1995
+(RO 1995 1826; FF 1994 IV 995).
 Anciennement art. 10.
 Anciennement section 6.
 Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997
@@ -227,16 +227,17 @@ nées qui concernent les quantités importées et les prix des produits agricole
 indispensables pour fixer le taux du droit.
 3 Si la situation sur les marchés exige de fréquentes adaptations, le Conseil fédéral
 
-peut déléguer cette compétence au Département fédéral de l’économie.18
+peut déléguer cette compétence au Département fédéral de l’économie, de la formation et de la recherche (DEFR)18.19
 4 Sous réserve de l’art. 13, al. 1, let. c et d, de la présente loi, les art. 20 à 22 de la loi
 
-du 29 avril 1998 sur l’agriculture19 règlent les principes et compétences suivants:
+du 29 avril 1998 sur l’agriculture20 règlent les principes et compétences suivants:
 
 15
 16
 
 17
 18
+
 19
 20
 
@@ -254,20 +255,19 @@ l’annexe 2;
 c.
 
 fixation, modification et répartition des contingents tarifaires de produits
-agricoles prévus à l’art. 4, al. 3, let. c.20
-
+agricoles prévus à l’art. 4, al. 3, let. c.21
 Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997
 (RO 1997 2236; FF 1997 II 1).
-La liste LIX-Suisse-Liechtenstein n’a pas été publiée au RO. Commande: Administration
-fédérale des douanes, Direction générale des douanes, Division principale Tarif douanier,
-3003 Berne.
-Introduite par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995
+La liste LIX-Suisse-Liechtenstein n’est publiée ni au RO ni au RS. Commande: Administration fédérale des douanes, Direction générale des douanes, Division principale
+Tarif douanier, 3003 Berne.
+Introduite par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juil. 1995
 (RO 1995 1826; FF 1994 IV 995).
+Nouvelle expression selon le ch. I 16 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
+de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 29 avril 1998 sur l’agriculture,
 en vigueur depuis le 1er janv. 1999 (RO 1998 3033; FF 1996 IV 1).
 RS 910.1
-Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 29 avril 1998 sur l’agriculture,
-en vigueur depuis le 1er janv. 1999 (RO 1998 3033; FF 1996 IV 1).
 
 Tarif des douanes. LF
 
@@ -281,10 +281,10 @@ Clauses de sauvegarde
 
 naux relatifs au secteur agricole, le Conseil fédéral peut majorer temporairement les
 taux du tarif général pour des produits agricoles.
-2 Dans les cas urgents, le Département fédéral de l’économie21 décide.
-3 Le Département fédéral de l’économie peut instituer une commission consultative
+2 Dans les cas urgents, le DEFR décide.
+3 Le DEFR peut instituer une commission consultative pour l’application des clauses
 
-pour l’application des clauses de sauvegarde en matière de prix et de quantités.
+de sauvegarde en matière de prix et de quantités.
 
 Section 722
 Rapport, approbation et modification du tarif des douanes
@@ -333,15 +333,15 @@ modifiées.
 
 28
 
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 29 avril 1998 sur l’agriculture,
+en vigueur depuis le 1er janv. 1999 (RO 1998 3033; FF 1996 IV 1).
 Anciennement section 4.
 Anciennement art. 8.
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis
-le 1er juillet 1995 (RO 1995 1826; FF 1994 IV 995).
+le 1er juil. 1995 (RO 1995 1826; FF 1994 IV 995).
 Anciennement art. 9.
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis
-le 1er juillet 1995 (RO 1995 1826; FF 1994 IV 995).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juil. 1995
+(RO 1995 1826; FF 1994 IV 995).
 Nouvelle teneur selon le ch. I 1 de la LF du 24 mars 2006 relative à la nouvelle
 réglementation concernant le rapport sur la politique économique extérieure, en vigueur
 depuis le 1er janv. 2007 (RO 2006 4097; FF 2006 1797).
@@ -406,7 +406,7 @@ Anciennement section 7. Les anciens art. 12 à 15 deviennent les art. 14 à 17.
 [RO 1959 1397]
 Art. 1 de l’O du 4 nov. 1987 (RO 1987 2309).
 Ch. IV de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1539; FF 1999 8599).
+le 1er juil. 2001 (RO 2001 1539; FF 1999 8599).
 
 Tarif des douanes. LF
 
