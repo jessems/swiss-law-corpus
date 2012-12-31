@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20121201-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 9. Januar 2012 (Stand am 1. Dezember 2012)
+vom 9. Januar 2012 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 6 Absätze 2–4 und 7 Absatz 1 der
 Ausfuhrbeitragsverordnung vom 23. November 20111
-sowie im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement,
+sowie im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft,
+Bildung und Forschung2,
 verordnet:
 Art. 1
 
@@ -41,7 +42,7 @@ Art. 3
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EFD vom 27. Januar 20052 über die Ausfuhrbeitragsansätze für
+Die Verordnung des EFD vom 27. Januar 20053 über die Ausfuhrbeitragsansätze für
 landwirtschaftliche Grundstoffe wird aufgehoben.
 Art. 4
 
@@ -53,6 +54,10 @@ AS 2012 451
 1
 SR 632.111.723
 2
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013
+angepasst.
+3
 [AS 2005 1045, 2009 3465, 2011 4457 4791]
 
 1
@@ -61,7 +66,7 @@ SR 632.111.723
 
 Schweizerischer Zolltarif
 
-Anhang3
+Anhang4
 (Art. 1)
 
 A
@@ -70,7 +75,7 @@ Die Methoden zur Berechnung der Ausfuhrbeitragsansätze
 für Milchgrundstoffe
 
 1. Zur Berechnung der Ausfuhrbeitragsansätze für Milchgrundstoffe gelten folgende Anteile an Milchfett und Milchprotein:
-Zolltarifnummer4
+Zolltarifnummer5
 
 Referenzprodukt (Kurzbezeichnung)
 
@@ -159,27 +164,27 @@ MMP
 VMP
 BUT
 
-92.60
-247.75
-604.555
+82.35
+246.50
+604.556
 
-100.80
-239.35
-716.55
+92.80
+289.05
+713.30
 
-92.60
-247.75
+82.35
+246.50
 604.55
 
-100.80
-239.35
-716.55
+92.80
+289.05
+713.30
 
 EU
 
-3
 4
 5
+6
 
 2
 
@@ -187,8 +192,8 @@ EU
 0.00
 0.00
 
-Bereinigt gemäss Ziff. I der V des EFD vom 8. Okt. 2012 (AS 2012 5421) und vom
-13. Dez. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 7271).
+Bereinigt gemäss Ziff. I der V des EFD vom 8 vom 13. Dez. 2012 (AS 2012 7271) und
+vom 17. Jan. 2013, in Kraft seit 1. Jan. 2013 (AS 2013 301).
 SR 632.10 Anhang
 Der Preisunterschied Schweiz – EU entspricht der Preisdifferenz für Butter gemäss Prot.
 Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse vom 22. Juli 1972
@@ -229,13 +234,13 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-699.40
+723.70
 
 =
 
-263.60
+233.40
 
-Andere Ausfuhren6
+Andere Ausfuhren7
 
 Ansatz Milchfett Welt 
 
@@ -263,11 +268,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-868.80
+859.30
 
 =
 
-285.80
+262.60
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -304,9 +309,9 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-227.10
+222.10
 
-Andere Ausfuhren7
+Andere Ausfuhren8
 
 Ansatz Milchfett Welt 
 
@@ -322,8 +327,8 @@ a BUT  b VMP  a VMP  b BUT
 
 Ansatz Milchprotein Welt 
 
-6
 7
+8
 
 BUT
 BUT
@@ -335,11 +340,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-870.40
+866.80
 
 =
 
-284.20
+254.80
 
 Unter Vorbehalt von Art. 2 Abs. 2.
 Unter Vorbehalt von Art. 2 Abs. 2.
@@ -405,24 +410,24 @@ nach EU-Mitgliedstaaten
 Für Ausfuhren
 nach anderen Ländern
 
-37.35a
-37.35a
-37.35a
-37.35a
-37.35a
-37.35a
-37.35a
-37.35°
+35.30a
+35.30a
+35.30a
+35.30a
+35.30a
+35.30a
+35.30a
+35.30°
 28.80c
 
-35.50b
-35.50b
-35.50b
-35.50b
-35.50b
-35.50b
-35.50b
-35.50b
+37.00b
+37.00b
+37.00b
+37.00b
+37.00b
+37.00b
+37.00b
+37.00b
 28.80c
 
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
