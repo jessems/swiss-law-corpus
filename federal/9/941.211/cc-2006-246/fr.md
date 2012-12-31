@@ -4,8 +4,8 @@ sr: "941.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/246"
 title: "Ordonnance du DFJP du 19 mars 2006 sur les mesures de volume"
 lang: "fr"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/246/20061030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-246-20061030-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/246/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-246-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,16 +14,12 @@ sur les mesures de volume
 
 941.211
 
-du 19 mars 2006 (Etat le 2 mai 2006)
+du 19 mars 2006 (Etat le 1er janvier 2013)
 
-Le Département fédéral de justice et police,
-vu l’art. 9, al. 2, de la loi fédérale du 9 juin 1977 sur la métrologie1,
-vu les art. 5, al. 2, 7, al. 1, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33 de
-l’ordonnance du 15 février 2006 sur les instruments de mesure2 (ordonnance sur
-les instruments de mesure),
-vu l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté
-européenne relatif à la reconnaissance mutuelle en matière d’évaluations
-de la conformité3,
+Le Département fédéral de justice et police (DFJP),
+vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33
+de l’ordonnance du 15 février 2006 sur les instruments de mesure (ordonnance
+sur les instruments de mesure)1,2
 arrête:
 
 Section 1
@@ -66,20 +62,7 @@ c.
 les autres mesures de volume, pour autant qu’elles soient utilisées pour les
 transactions commerciales et pour la détermination officielle de faits matériels.
 
-RO 2006 1525
-1
-RS 941.20
-2
-RS 941.210
-3
-RS 0.946.526.81
-
-1
-
-941.211
 Art. 3
-
-Commerce
 
 Définitions
 
@@ -92,6 +75,19 @@ volumes;
 b.
 
 mesures de capacité de service: les mesures de volume destinées à la détermination du volume du débit de boissons en vrac;
+
+RO 2006 1525
+1
+RS 941.210
+2
+Nouvelle teneur selon le ch. I 6 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+
+1
+
+941.211
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 c.
 
@@ -163,10 +159,6 @@ b.
 
 déclaration de conformité sur la base d’une vérification du produit (module F1);
 
-Mesures de volume
-
-941.211
-
 c.
 
 déclaration de conformité sur la base d’une assurance de la qualité du procédé de fabrication (module D1);
@@ -181,6 +173,10 @@ e.
 examen de type (module B) complété par la déclaration de conformité au
 type sur la base d’une assurance de la qualité du procédé de fabrication
 (module D);
+
+Mesures de volume
+
+941.211
 
 f.
 
@@ -222,7 +218,7 @@ mesure.
 Par le marquage, le fabricant confirme que le fût répond aux exigences essentielles.
 3 Le respect des prescriptions relatives aux fûts marqués est contrôlé par échantil-
 
-lonnage par l’autorité ou l’organisme compétent. Ce contrôle a lieu, selon les directives de l’Office fédéral de métrologie (office fédéral), chez le fabricant, voire chez
+lonnage par l’autorité ou l’organisme compétent. Ce contrôle a lieu, selon les directives de l’Institut fédéral de métrologie (METAS)3, chez le fabricant, voire chez
 l’importateur.
 Art. 9
 
@@ -235,16 +231,22 @@ classe d’exactitude A est illimitée.
 
 ultérieure selon l’annexe 7, ch. 1, de l’ordonnance sur les instruments de mesure,
 effectuée tous les quatre ans par un office cantonal de vérification.
-3
-
-941.211
-
-Commerce
-
 3 La durée de validité de la vérification ou du marquage expire en cas de modifica-
 
 tion permanente de la chambre mesureuse ou après une réparation.
 4 Le volume ou la tare des fûts et des citernes mobiles peuvent être vérifiés.
+
+3
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+3
+
+941.211
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Section 4
 
@@ -260,9 +262,9 @@ Art. 11
 Procédures de mise sur le marché
 
 Les mesures de volume selon l’art. 2, let. c, sont soumises à une vérification initiale
-selon l’annexe 5, ch. 2, de l’ordonnance sur les instruments de mesure. L’office
-fédéral fixe dans chaque cas particulier les exigences auxquelles les mesures de
-volume doivent répondre lors de la vérification.
+selon l’annexe 5, ch. 2, de l’ordonnance sur les instruments de mesure. METAS fixe
+dans chaque cas particulier les exigences auxquelles les mesures de volume doivent
+répondre lors de la vérification.
 Art. 12
 
 Procédures de maintien de la stabilité de mesure
@@ -293,17 +295,6 @@ Dispositions transitoires
 la présente ordonnance peuvent continuer de subir une vérification ultérieure. Lors
 de la vérification ultérieure, les mesures de volume doivent respecter les erreurs
 maximales tolérées conformément aux dispositions antérieures.
-
-4
-
-4
-
-[RO 1999 3048]
-
-Mesures de volume
-
-941.211
-
 2 Les mesures de volume conformes au droit antérieur peuvent être mises sur le
 
 marché et vérifiées initialement selon l’annexe 5, ch. 2, de l’ordonnance sur les
@@ -314,7 +305,17 @@ ultérieurement.
 
 au lieu de la vérification initiale était permis, peuvent être mises sur les marché
 marquées, pendant dix ans à partir de l’entrée en vigueur de la présente ordonnance.
+4
+
+4
+
+[RO 1999 3048]
+
+Mesures de volume
+
 Art. 15
+
+941.211
 
 Entrée en vigueur
 
@@ -324,7 +325,7 @@ La présente ordonnance entre en vigueur le 30 octobre 2006.
 
 941.211
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 1
 (art. 5)
@@ -382,11 +383,11 @@ mesure à ras bord*
 mesures de transfert
 Vn < 100 ml
 
-± 2 ml
+ 2 ml
 
 Vn ≥ 100 ml
 
-±3%
+3%
 
 0
 + 4 ml
@@ -396,11 +397,11 @@ Vn ≥ 100 ml
 mesures à boire
 Vn < 200 ml
 
-±5%
+5%
 
 Vn ≥ 200 ml
 
-± (5 ml + 2,5 % de Vn)
+ (5 ml + 2,5 % de Vn)
 
 *
 
@@ -455,7 +456,7 @@ pour garantir que les EMT ne sont pas dépassées pendant l’utilisation.
 
 941.211
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 2
 (art. 7)
@@ -470,12 +471,12 @@ Erreurs maximales tolérées (EMT)
 Classe d’exactitude A:
 
 Les EMT pour les fûts et les citernes sont les suivantes:
-± 0,5 % de la capacité nominale, mais pas moins de 0,10 L pour les fûts et
+ 0,5 % de la capacité nominale, mais pas moins de 0,10 L pour les fûts et
 les citernes en métal.
 1.2
 
 Classe d’exactitude B:
-± 1,0 % de la capacité nominale, mais pas moins de 0,15 L pour les fûts et
+ 1,0 % de la capacité nominale, mais pas moins de 0,15 L pour les fûts et
 les citernes constitués de matériaux autres que le métal.
 
 2
