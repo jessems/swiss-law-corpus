@@ -4,8 +4,8 @@ sr: "420.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/847"
 title: "Ordonnance du 22 novembre 2006 relative aux mesures d'accompagnement pour la participation de la Suisse aux programmes-cadres de recherche des Communautés européennes"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/847/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-847-20081001-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/847/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-847-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance
 relative aux mesures d’accompagnement pour la participation
 de la Suisse aux programmes-cadres de recherche des Communautés
 européennes
-du 22 novembre 2006 (Etat le 1er octobre 2008)
+du 22 novembre 2006 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 32, al. 1, de la loi du 7 octobre 1983 sur la recherche1,
@@ -80,30 +80,42 @@ Art. 3
 
 Information et conseil
 
-1 Le Secrétariat d’Etat à l’éducation et à la recherche (Secrétariat d’Etat5) informe et
+1 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)5
 
-conseille les organes de recherche, les organisations et les entreprises concernant les
-programmes-cadres de recherche.
-2 Le Département fédéral de l’intérieur (département) peut charger des institutions
+informe et conseille les organes de recherche, les organisations et les entreprises
+concernant les programmes-cadres de recherche.
+2 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)6
 
-d’assumer des tâches d’information et de conseil concernant les programmes-cadres
-de recherche. Il convient avec ces institutions des prestations à fournir en contrepartie des subsides fédéraux.
+peut charger des institutions d’assumer des tâches d’information et de conseil
+concernant les programmes-cadres de recherche. Il convient avec ces institutions des
+prestations à fournir en contre-partie des subsides fédéraux.
 Art. 4
 
 Evaluation de l’efficacité et rapport
 
-1 Le Secrétariat d’Etat veille à ce que l’efficacité de la participation suisse aux
+1 Le SEFRI veille à ce que l’efficacité de la participation suisse aux programmes-
 
-programmes-cadres de recherche soit régulièrement évaluée.
+cadres de recherche soit régulièrement évaluée.
 2 Il fait périodiquement rapport au Conseil fédéral.
 
 Art. 5
 
 Représentation des intérêts suisses
 
-1 Le Secrétariat d’Etat, en association avec les services fédéraux concernés, peut
+1 Le SEFRI, en association avec les services fédéraux concernés, peut s’adjoindre
 
-s’adjoindre des experts pour participer à :
+des experts pour participer à :
+
+3
+4
+5
+
+6
+
+7
+
+2
+
 a.
 
 la défense des intérêts suisses dans les comités et institutions des Communautés européennes du domaine de la recherche, du développement technologique et de la démonstration;
@@ -112,58 +124,50 @@ b.
 
 la préparation administrative des structures au sens des art. 169 ou 171 du
 Traité instituant la Communauté européenne dans la version du 24 décembre
-20026 à laquelle un organe de recherche, une organisation ou une entreprise
+20027 à laquelle un organe de recherche, une organisation ou une entreprise
 dont le siège se trouve en Suisse participe;
-
-c.7 la défense des intérêts suisses dans les organes et institutions du projet international ITER/Approche élargie et à la préparation technique ou administrative de projets de recherche et développement dans le cadre du projet international ITER/Approche élargie.
-3
-4
-5
-
-6
-7
-
-2
 
 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4143).
 Introduite par le ch. I de l’O du 3 sept. 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4143).
-Nouvelle expression selon le ch. I de l’O du 3 sept. 2008, en vigueur depuis le
-1er oct. 2008 (RO 2008 4143). Il a été tenu compte de cette modification dans tout le
-présent texte.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 JOCE N° C 325 du 24.12.2002, p. 33, Internet:
 (Internet: http://eur-lex.europa.eu/fr/treaties/index.htm).
-Introduite par le ch. I de l’O du 3 sept. 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 4143).
 
 Mesures d’accompagnement pour la participation de la Suisse
 aux programmes-cadres de recherche des Communautés européennes
 
 420.132
 
+c.8 la défense des intérêts suisses dans les organes et institutions du projet international ITER/Approche élargie et à la préparation technique ou administrative de projets de recherche et développement dans le cadre du projet international ITER/Approche élargie.
 2 Les
 
-frais additionnels occasionnés peuvent être remboursés par le Secrétariat
-d’Etat. L’indemnité est calculée conformément:
+frais additionnels occasionnés peuvent être remboursés par le SEFRI.
+L’indemnité est calculée conformément:
 a.
 
 à la section 6 du chapitre 4 (art. 41 à 54) de l’ordonnance du DFF du
-6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération8, et
+6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération9, et
 
 b.
 
 aux directives du Conseil fédéral du 1er février 2006 concernant l’envoi de
-délégations à des conférences internationales, ainsi que les travaux de préparation et de suivi qui s’y rapportent9.
+délégations à des conférences internationales, ainsi que les travaux de préparation et de suivi qui s’y rapportent10.
 
 Art. 6
 
 Octroi de subsides pour la préparation de propositions de projet
 
-1 Sur demande, le Secrétariat d’Etat peut octroyer ultérieurement par voie de déci-
+1 Sur demande, le SEFRI peut octroyer ultérieurement par voie de décision un subsi-
 
-sion un subside forfaitaire de 7000 francs pour la préparation d’une proposition de
-projet dans le cadre des programmes-cadres de recherche:
+de forfaitaire de 7000 francs pour la préparation d’une proposition de projet dans le
+cadre des programmes-cadres de recherche:
 a
 
 aux organes de recherche, organisations et entreprises dont le siège se trouve
@@ -185,34 +189,34 @@ par d’autres entreprises, des organismes publics ou des corporations de droit 
 3 Sont réputées microentreprises ou petites et moyennes entreprises, les entreprises
 
 comptant 249 postes à plein temps au plus et dont le chiffre d’affaires annuel
-n’excède pas 77,5 millions de francs ou dont le bilan annuel n’excède pas 66,7 millions de francs.
-4 Le Secrétariat d’Etat rédige un guide pour le dépôt des demandes et fournit les
+n’excède pas 77,5 millions de francs ou dont le bilan annuel n’excède pas
+66,7 millions de francs.
+4 Le SEFRI rédige un guide pour le dépôt des demandes et fournit les formulaires
 
-formulaires nécessaires.
-Art. 6a10
+nécessaires.
 
-Octroi de subsides dans le cadre de la participation de la Suisse
-au projet international ITER/Approche élargie
-
-1 Le département ou le Secrétariat d’Etat peut octroyer des subsides pour des travaux
-
-de recherche et de développement dans le cadre de la participation de la Suisse au
-projet international ITER/Approche élargie.
 8
 9
 10
 
+Introduite par le ch. I de l’O du 3 sept. 2008, en vigueur depuis le 1er oct. 2008
+(RO 2008 4143).
 RS 172.220.111.31
 FF 2006 2407
-Introduit par le ch. I de l’O du 3 sept. 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 4143).
 
 3
 
 420.132
+Art. 6a11
 
 Science et recherche
 
+Octroi de subsides dans le cadre de la participation de la Suisse
+au projet international ITER/Approche élargie
+
+1 Le DEFR ou le SEFRI peut octroyer des subsides pour des travaux de recherche et
+
+de développement dans le cadre de la participation de la Suisse au projet international ITER/Approche élargie.
 2 Les subsides sont octroyés sur demande à des institutions de recherche, à des
 
 organisations et à des entreprises dont le siège se trouve en Suisse et qui répondent
@@ -265,44 +269,45 @@ f.
 frais de sous-traitance occasionnés par la préparation ou l’exécution de travaux de recherche et de développement dans le cadre de la participation de
 la Suisse au projet international ITER/Approche élargie.
 
-4 Les demandes de subside sont présentées au Secrétariat d’Etat moyennant le for-
+4 Les demandes de subside sont présentées au SEFRI moyennant le formulaire prévu
 
-mulaire prévu à cet effet.
+à cet effet.
 5 Les dépenses doivent être indiquées dans la demande de subside en francs suisses
 
 et sont présentées hors TVA, sauf pour les coûts de sous-traitance.
-6 Le
+6 Le SEFRI décide de l’octroi des subsides jusqu’à concurrence de 1 million de
 
-Secrétariat d’Etat décide de l’octroi des subsides jusqu’à concurrence de
-1 million de francs. Les subsides supérieurs à 1 million de francs sont alloués par le
-département. L’octroi de subsides supérieurs à 2 millions de francs nécessite
-l’approbation préalable de l’Administration fédérale des finances.
-
-7 Le Secrétariat d’Etat rédige un guide pour le dépôt des demandes et fournit les
-
-formulaires nécessaires.
+francs. Les subsides supérieurs à 1 million de francs sont alloués par le DEFR.
+L’octroi de subsides supérieurs à 2 millions de francs nécessite l’approbation préalable de l’Administration fédérale des finances.
+11
 
 4
+
+Introduit par le ch. I de l’O du 3 sept. 2008, en vigueur depuis le 1er oct. 2008
+(RO 2008 4143).
 
 Mesures d’accompagnement pour la participation de la Suisse
 aux programmes-cadres de recherche des Communautés européennes
 
-Art. 7
-
 420.132
+
+7 Le SEFRI rédige un guide pour le dépôt des demandes et fournit les formulaires
+
+nécessaires.
+Art. 7
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 19 novembre 2003 relative aux mesures d’accompagnement pour
 la participation de la Suisse aux Sixièmes programmes-cadres des Communautés
-européennes dans les années 2002 à 200611 est abrogée.
+européennes dans les années 2002 à 200612 est abrogée.
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-11
+12
 
 [RO 2003 4595, 2004 5293]
 
