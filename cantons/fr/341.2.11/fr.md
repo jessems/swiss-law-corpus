@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.2.11"
 title: "Gefängnisreglement"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/19077/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/19082/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4428"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 12 décembre 2006
 
 des prisons
-
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 74 à 85, 91, 92 et 373 à 380 du code pénal suisse du
 21 décembre 1937, dans sa teneur selon les modifications du 13 décembre
@@ -29,8 +28,11 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
+
 Champ d’application
+
 1 Le présent règlement régit :
+
 a) l’affectation des prisons ;
 b) la gestion des prisons ;
 c) les droits et les devoirs des personnes qui sont détenues dans les
@@ -55,7 +57,9 @@ Art. 2
 
 Affectation
 a) En général
+
 1 Les prisons peuvent être affectées :
+
 a) à la détention avant jugement (y compris la détention pour motif de
 sûreté et la détention en vue d’extradition) ;
 b) à l’exécution ferme des courtes peines privatives de liberté ;
@@ -70,11 +74,8 @@ g) aux arrêts militaires.
 2 La Direction de la sécurité et de la justice règle par des directives
 l’affectation de chaque prison.
 Art. 3
-
 b) Séparation des catégories de personnes détenues
-
 1 Les personnes qui se trouvent en détention avant jugement, les personnes
-
 qui exécutent une peine privative de liberté ou une mesure et les personnes
 détenues en application de la législation sur les étrangers doivent être
 séparées les unes des autres.
@@ -137,21 +138,15 @@ Au terme de la période probatoire, les collaborateurs et collaboratrices des
 prisons prêtent serment ou font la promesse solennelle devant le conseiller
 d’Etat-Directeur ou la conseillère d’Etat-Directrice.
 Art. 8
-
 d) Habillement
-
 1 Les collaborateurs et collaboratrices des prisons portent un uniforme ou
-
 un habit de service.
 2 Ils ne sont pas armés pour leur service.
 
 Art. 9
 e) Mesures de contrainte
-Les collaborateurs et collaboratrices chargés de la surveillance et de
+1 Les collaborateurs et collaboratrices chargés de la surveillance et de
 l’encadrement peuvent prendre, à l’encontre des personnes détenues, des
-
-1
-
 3
 
 341.2.11
@@ -170,11 +165,8 @@ détenues.
 CHAPITRE 2
 Droits et devoirs généraux des personnes détenues
 Art. 10
-
 Droits
-
 1 Les personnes détenues ont droit à un traitement correct et respectueux de
-
 leur personne. Elles bénéficient en outre de tous les droits que leur
 confèrent le présent règlement ou d’autres dispositions légales.
 2 Chaque personne détenue a le droit de s’entretenir avec le surveillant-chef
@@ -213,12 +205,16 @@ Prisons – R
 CHAPITRE 3
 Accueil des personnes détenues
 Art. 13
+
 Communications
-1 Les autorités judiciaires communiquent par écrit au Service leurs
+
+Les autorités judiciaires communiquent par écrit au Service leurs
 décisions et les éventuelles particularités du régime de détention applicable
 à la personne détenue, conformément aux dispositions de l’article 247 CPP.
 2 Elles peuvent exceptionnellement communiquer oralement leurs
 décisions ; celles-ci devront ensuite être confirmées par écrit.
+1
+
 Art. 14
 
 Formalités d’entrée
@@ -255,7 +251,9 @@ Contrôle d’entrée
 1 Lors de son arrivée, la personne détenue est fouillée, et ses effets sont
 
 contrôlés. L’article 29 al. 2 et 3 s’applique à la fouille.
+
 2 Le ou la chef-fe du Service détermine par directives les objets qui peuvent
+
 être emportés dans la cellule. Sont réservées les directives émises par le
 5
 
@@ -286,7 +284,9 @@ en vertu de la législation sur les armes et les munitions.
 CHAPITRE 4
 Service intérieur et travail
 Art. 18
+
 Cellule
+
 En règle générale, les personnes qui se trouvent en détention avant
 jugement disposent d’une cellule individuelle. Les personnes détenues en
 exécution de peine peuvent être placées dans des cellules communes.
@@ -299,12 +299,12 @@ Art. 19
 
 Habillement
 
-1
-
 Les personnes détenues portent leurs propres habits ; les règles de
 l’hygiène doivent être respectées.
 2 Celles qui ne possèdent pas de linge de corps en quantité suffisante
 doivent pouvoir en obtenir.
+1
+
 Art. 20
 Tranquillité
 Les personnes détenues ne doivent pas perturber le repos des autres et la
@@ -330,18 +330,14 @@ possibilité.
 travail et le logement externes au sens du code pénal sont réservées.
 Art. 22
 b) Personnes en détention avant jugement
-Les personnes en détention avant jugement ne sont pas astreintes à
+1 Les personnes en détention avant jugement ne sont pas astreintes à
 travailler.
 2 Sur demande, elles peuvent se procurer un travail adéquat à l’intérieur de
 l’établissement, dans les limites compatibles avec la bonne marche de la
 prison, avec l’autorisation du magistrat ou de la magistrate compétent-e.
-1
-
 Art. 23
 
 c) Rémunération
-
-1
 
 Pour leur travail, les personnes détenues reçoivent une rémunération,
 conformément à l’article 83 du code pénal. La réglementation du concordat
@@ -349,18 +345,21 @@ s’applique pour le surplus.
 2 Le ou la chef-fe du Service est autorisé-e à prélever sur le compte de la
 personne détenue les montants nécessaires à la réparation du préjudice
 causé intentionnellement ou par négligence.
+1
+
 Art. 24
 
 Repas
 
 1 Les personnes détenues reçoivent trois repas par jour.
-2
 
 Le cuisinier ou la cuisinière établit chaque semaine une planification
 équilibrée des menus. Les modifications éventuelles doivent être notées sur
 le plan. Sont réservées les prisons qui se procurent les repas à l’extérieur.
 3 Il est interdit aux personnes détenues de se faire livrer des repas ou des
 boissons de l’extérieur.
+2
+
 Art. 25
 
 Alimentation particulière
@@ -378,21 +377,16 @@ Prisons – R
 b) aux personnes détenues qui, selon leurs convictions religieuses,
 observent certaines règles alimentaires.
 Art. 26
-
 Achats privés
-
 L’approvisionnement au kiosque de la prison et les achats à l’extérieur sont
 réglés par des directives du ou de la chef-fe du Service.
 Art. 27
-
 Médicaments, alcool, drogues
-
-1
-
-La consommation et la détention de médicaments non prescrits, de
+1 La consommation et la détention de médicaments non prescrits, de
 boissons alcooliques, de drogues ainsi que d’autres substances ayant des
 effets analogues sont interdites.
 2 Les médicaments prescrits par le médecin sont administrés sous contrôle.
+
 Art. 28
 
 Hygiène
@@ -401,7 +395,6 @@ Hygiène
 
 de faire chaque jour sa toilette, notamment le matin au lever.
 2 Elle doit utiliser au moins une fois par semaine les douches mises à sa
-
 disposition aux heures fixées.
 Art. 29
 
@@ -430,22 +423,19 @@ Mesures de sécurité spéciales
 personnes détenues qui présentent un risque élevé d’évasion ou que l’on
 soupçonne de vouloir faire usage de violence, se blesser intentionnellement
 ou endommager des objets.
+
 2 Sont notamment considérés comme mesures de sécurité spéciales :
+
 8
 
 341.2.11
 
 Prisons – R
 
-a)
-b)
-c)
-d)
-
-le retrait d’objets utilitaires et d’objets faisant partie des installations ;
-le transfert dans une cellule aménagée à cet effet (cellule de sécurité) ;
-le changement périodique de cellule ;
-le transfert dans une autre prison.
+a) le retrait d’objets utilitaires et d’objets faisant partie des installations ;
+b) le transfert dans une cellule aménagée à cet effet (cellule de sécurité) ;
+c) le changement périodique de cellule ;
+d) le transfert dans une autre prison.
 3 Les mesures sont prononcées par le ou la chef-fe du Service, par le
 surveillant-chef ou la surveillante-cheffe ou par l’une des personnes
 chargées de les remplacer. Elles sont appliquées aussi longtemps qu’elles
@@ -464,19 +454,22 @@ s’annoncent au personnel de service qui en informe l’infirmier ou
 l’infirmière de prison. Dans les cas d’urgence, le médecin et le ou la chef-fe
 du Service sont informés immédiatement.
 4 L’article 14 al. 2 est réservé.
+
 Art. 32
 
 Cas particuliers
 
 1 Le médecin de prison peut faire appel à des spécialistes.
-2
 
 Les personnes détenues qui doivent être hospitalisées en raison de
 souffrances physiques ou psychiques sont transférées sur ordre du médecin
 de prison dans un établissement hospitalier. En cas d’urgence, le ou la
 chef-fe du Service peut ordonner l’hospitalisation. L’autorité qui a ordonné
 la détention sera informée sans délai.
+2
+
 3 Des soins dentaires ne sont dispensés qu’en cas d’urgence.
+
 Art. 33
 
 Frais
@@ -491,13 +484,14 @@ couvrir ou lorsqu’aucune autre prise en charge n’est possible.
 341.2.11
 
 Prisons – R
-2
 
 Dans les cas de semi-détention, de travail externe ou de travail et
 logement externes, il n’y a aucune prise en charge, la législation sur les
 assurances sociales étant applicable.
 3 Les dispositions concordataires concernant la prise en charge des frais
 lors de l’exécution de peines s’appliquent par analogie.
+2
+
 Art. 34
 
 Dossier de santé
@@ -528,17 +522,14 @@ problèmes relatifs à leur situation matérielle et familiale ainsi que de rég
 les relations des personnes détenues avec les autorités et avec les tiers, en
 particulier avec l’employeur.
 Art. 36
-
 b) Autres institutions et personnes
-
 1 Le Service de l’enfance et de la jeunesse prend en charge les personnes
-
 détenues mineures, en tenant compte des besoins particuliers de cette
 catégorie de personnes détenues.
-2 Avec l’autorisation de l’autorité qui a ordonné la détention, les tuteurs ou
-tutrices généraux et les collaborateurs et collaboratrices des services
-sociaux peuvent rendre visite aux personnes détenues en dehors des heures
-des visites.
+2 Avec l’autorisation de l’autorité qui a ordonné la détention, les curateurs
+ou curatrices et les collaborateurs et collaboratrices des services sociaux
+peuvent rendre visite aux personnes détenues en dehors des heures des
+visites.
 10
 
 341.2.11
@@ -548,6 +539,7 @@ Prisons – R
 3 L’arrêté du 18 novembre 1986 fixant le statut des visiteurs des détenus
 
 s’applique en outre aux visiteurs bénévoles.
+
 Art. 37
 
 Encadrement spirituel
@@ -589,11 +581,8 @@ permet, cette sortie se fait en plein air.
 3 Les personnes détenues qui présentent un risque d’évasion font leur
 promenade individuellement.
 Art. 41
-
 Loisirs en commun
-
 1 Les personnes détenues en exécution de peine peuvent, dans la mesure où
-
 la configuration des lieux le permet, passer leur temps libre ensemble.
 
 11
@@ -605,6 +594,7 @@ Prisons – R
 2 Toutefois, pour des raisons de sécurité, les personnes détenues peuvent
 
 être consignées en cellule.
+
 Art. 42
 
 Lecture
@@ -613,7 +603,6 @@ Lecture
 
 de la prison.
 2 Elles peuvent, à leurs frais, commander des livres et s’abonner à des
-
 journaux ou à des revues.
 Art. 43
 
@@ -624,28 +613,29 @@ Appareils et instruments
 d’appareils et d’instruments tels que :
 a) ordinateurs portables, machines à écrire, appareils de photos ou
 caméras vidéo ;
+
 b) radios, télévisions, lecteurs de disques compacts, etc. ;
 c) instruments de musique.
 2 L’utilisation d’un enregistreur est soumise à autorisation.
 3 L’article 53 al. 2 est réservé.
+
 Art. 44
 Travaux d’agrément
-Les personnes détenues peuvent, à leurs frais, exécuter des travaux
+1 Les personnes détenues peuvent, à leurs frais, exécuter des travaux
 artistiques, du bricolage ou d’autres travaux d’agrément dans leur cellule ou
 dans des locaux prévus à cet effet.
 2 Les outils et les matériaux qui peuvent être utilisés sont déterminés de cas
 en cas.
-1
-
 Art. 45
 
 Cours par correspondance
 
-1
-
 Les personnes détenues peuvent, à leurs frais, suivre des cours par
 correspondance.
+1
+
 2 La réglementation concordataire s’applique pour le surplus.
+
 Art. 46
 
 Autorisations et restrictions
@@ -666,8 +656,11 @@ Prisons – R
 CHAPITRE 8
 Relations avec l’extérieur
 Art. 47
+
 Principes
+
 1 Les personnes détenues peuvent, dans les limites du présent règlement,
+
 recevoir des visites dans les locaux prévus à cet effet, envoyer et recevoir
 des lettres ou des paquets et utiliser le téléphone.
 2 Pour les personnes en détention avant jugement, les relations avec
@@ -699,7 +692,6 @@ Autorités et défenseur-e-s
 
 et les défenseur-e-s ne sont pas contrôlées.
 2 Les autres relations avec les autorités et les défenseur-e-s ne peuvent être
-
 restreintes que pour de justes motifs.
 Art. 50
 
@@ -724,8 +716,6 @@ Art. 51
 
 b) Modalités
 
-1
-
 En règle générale, le nombre de visiteurs ou visiteuses, par personne
 détenue, ne doit pas dépasser deux personnes.
 2 Les visiteurs ou visiteuses doivent se conformer aux instructions du
@@ -735,6 +725,8 @@ indiquer le motif de leur visite.
 du personnel de la prison.
 4 Pour des raisons de sécurité, la visite peut être soumise à la condition que
 le visiteur ou la visiteuse accepte de se laisser fouiller.
+1
+
 Art. 52
 Paquets
 Les objets contenus dans les paquets ne sont remis à la personne détenue
@@ -749,11 +741,8 @@ les appels téléphoniques urgents sont transmis aux personnes détenues.
 2 L’usage de téléphones mobiles est interdit.
 
 Art. 54
-
 Argent
-
 1 Les visiteurs ou visiteuses sont autorisés à donner de l’argent liquide aux
-
 personnes détenues. L’argent est remis au personnel contre quittance.
 2 La gestion de cet argent est régie par l’article 16 al. 4 et 5.
 
@@ -762,8 +751,10 @@ Exercice des droits civiques
 Les personnes détenues qui entendent exercer leur droit de vote par
 correspondance se procurent, par leurs propres soins, les documents
 nécessaires.
-2 Le vote par correspondance n’est soumis à aucun contrôle.
+
 1
+
+2 Le vote par correspondance n’est soumis à aucun contrôle.
 
 Art. 56
 
@@ -780,13 +771,18 @@ Prisons – R
 CHAPITRE 9
 Dispositions disciplinaires
 Art. 57
+
 Infractions
+
 1 Toute personne détenue qui contrevient de manière fautive au présent
+
 règlement ou aux directives et instructions y relatives, qui désobéit aux
 ordres du personnel ou qui entrave le bon fonctionnement de la prison est
 passible d’une sanction disciplinaire. La complicité et l’instigation sont
 également punissables.
+
 2 Sont notamment considérés comme fautes disciplinaires :
+
 a) l’évasion et la tentative d’évasion ;
 b) la consommation et la détention de drogues, d’alcool et d’autres
 substances ayant des effets analogues ;
@@ -798,6 +794,7 @@ f) les contacts interdits avec des personnes extérieures à la prison ou avec
 d’autres personnes détenues ;
 g) tout acte qui constitue une infraction pénale.
 3 La responsabilité civile et pénale est réservée.
+
 Art. 58
 
 Sanctions disciplinaires
@@ -816,7 +813,6 @@ extérieur. Ces restrictions peuvent être prononcées contre une personne
 détenue subissant des arrêts en cellule forte.
 3 Aucune restriction ne peut être apportée à l’assistance médicale, sociale et
 spirituelle, à la correspondance ainsi qu’à la promenade en plein air. Les
-
 15
 
 341.2.11
@@ -826,13 +822,10 @@ Prisons – R
 personnes détenues subissant des arrêts en cellule forte ne peuvent
 cependant bénéficier de la promenade qu’après le troisième jour.
 4 Les sanctions disciplinaires peuvent être cumulées.
+
 Art. 59
-
 Compétence
-
-1
-
-Les sanctions disciplinaires sont prononcées par le ou la chef-fe du
+1 Les sanctions disciplinaires sont prononcées par le ou la chef-fe du
 Service ou par le surveillant-chef ou la surveillante-cheffe. Toutefois, les
 arrêts en cellule forte d’une durée de dix jours et plus sont prononcées par
 la Direction de la sécurité et de la justice.
@@ -882,7 +875,9 @@ Prisons – R
 
 fermé auprès de celui-ci, à l’attention de la Direction de la sécurité et de la
 justice.
+
 4 La plainte fait l’objet d’une décision.
+
 Art. 62
 
 Recours
@@ -890,11 +885,11 @@ Recours
 1 Les décisions du ou de la chef-fe du Service peuvent faire l’objet d’un
 
 recours auprès de la Direction de la sécurité et de la justice.
+
 2 Le recours n’a pas d’effet suspensif, sauf décision contraire du ou de la
 
 chef-fe du Service ou de l’autorité de recours.
 3 Pour le surplus, le code de procédure et de juridiction administrative est
-
 applicable.
 CHAPITRE 11
 Dispositions finales
@@ -916,9 +911,7 @@ a) le règlement du 4 juillet 1995 des prisons de district (RPD) (RSF
 341.2.11) ;
 b) le règlement du 6 juillet 1993 de la Prison centrale (RSF 341.2.21).
 Art. 65
-
 Modifications
-
 Les textes suivants sont modifiés selon les dispositions figurant dans
 l’annexe 1, qui fait partie intégrante du présent règlement :
 1. le règlement du 8 avril 1997 concernant la détention en matière de droit
@@ -967,9 +960,3 @@ La liste des prisons du canton de Fribourg comprend :
 de Fribourg et de Bulle ne parviennent plus à faire face aux besoins).
 
 18
-
-Prisons – R
-
-341.2.11
-
-19
