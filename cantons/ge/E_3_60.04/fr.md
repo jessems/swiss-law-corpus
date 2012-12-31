@@ -1,32 +1,31 @@
 ---
 jurisdiction: "GE"
 number: "E 3 60.04"
-title: "Normes d’insaisissabilité pour l’année 2011"
+title: "Normes d’insaisissabilité pour l’année 2013"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172457/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/172458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31145"
 format: "pdf"
 ---
 
-Normes d’insaisissabilité
-pour l’année 2011
-(NI-2011)
+Normes d’insaisissabilité pour l’année 2013
+(NI-2013)
 
 E 3 60.04
 
 Tableau historique
-du 14 octobre 2010
-(Entrée en vigueur : 1 er janvier 2011)
+du 25 octobre 2012
+(Entrée en vigueur : 1 er janvier 2013)
 
-La Commission de surveillance des Offices des poursuites et des faillites de la République et canton de Genève,
+La Chambre de surveillance des Offices des poursuites et des faillites de la République et canton de Genève,
 vu les « Lignes directrices pour le calcul du minimum d’existence en matière de poursuite (minimum vital) selon l’article 93 LP » établies le 1 er juillet 2009 par la Conférence des
 préposés aux poursuites et faillites de Suisse, calculées sur l'indice fédéral (indice total) des prix à la consommation (base : décembre 2005 = 100 points) de fin décembre 2008 avec un
 indice de 103.4 points, compensant le renchérissement jusqu'à l'indice de 110 points et ne prévoyant une nouvelle adaptation des montants que si l'indice dépasse 115 points ou
-s'établit en-dessous de 95 points (BlSchK 2009, p. 192 et ss);
+s'établit en dessous de 95 points (BlSchK 2009 p. 192 et ss);
 vu l’article 93, alinéa 1, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889,
 arrête :
-Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2011 sont les suivantes :
+Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2013 sont les suivantes :
 
 I. Montant de base mensuel
 Les frais pour l’alimentation, les vêtements et le linge y compris leur entretien, les soins corporels et de santé, l’entretien du logement, les assurances privées, les frais culturels ainsi
@@ -42,8 +41,8 @@ suivant qui doit être exclu de la saisie au sens de l’article 93 LP :
 
 3. pour un couplemarié, deux personnes
 vivant en partenariat enregistré ou
-1 700 F
 un couple avec des enfants
+1 700 F
 4. entretien des enfants
 par enfant
 jusqu’à l’âge de 10 ans
@@ -72,10 +71,10 @@ aux dépenses de logement.
 La moyenne des dépenses annuelles réparties sur douze mois pour le chauffage et les charges accessoires du logement.
 3. Cotisations sociales
 Les cotisations sociales (pour autant qu’elles n’aient pas été déjà déduites du salaire) telles que les cotisations ou les primes :
-– à l'AVS, AI, APG, assurance maternité et aux AF;
+– à l'AVS, AI, APG, assurance-maternité et aux AF;
 – à l’assurance-chômage;
 – à la caisse maladie;
-– à l’assurance-accident;
+– à l’assurance-accidents;
 – à la caisse de pension et de prévoyance;
 – aux associations professionnelles.
 Les primes à payer pour des assurances non obligatoires ne peuvent pas être prises en compte (ATF 134 III 323 et ss).
@@ -88,15 +87,15 @@ sur présentation de justificatifs de dépenses supplémentaires pour les repas 
 c) dépenses supérieures à la moyenne pour l'entretien des vêtements ou de blanchissage , par exemple pour le personnel de service, les voyageurs de commerce, etc. :
 jusqu'à 50 F par mois;
 d) déplacements du domicile au lieu de travail
-– en cas d’utilisation des transports publics :
+en cas d’utilisation des transports publics :
 le coût effectif;
-– pour un vélo :
+pour un vélo :
 15 F par mois pour l’usure;
-– pour un scooter / vélomoteur :
+pour un scooter / vélomoteur :
 30 F par mois pour l’usure, le carburant, etc.;
-– pour une moto :
+pour une moto :
 55 F par mois pour l’usure, le carburant, etc.;
-– pour un véhicule automobile :
+pour un véhicule automobile :
 dans la mesure où un véhicule automobile a la qualité d'objet de stricte nécessité, les coûts fixes et variables doivent être calculés sans tenir compte de l'amortissement.
 Pour un véhicule automobile qui n'est pas indispensable : remboursement des frais comme pour l'utilisation des transports publics.
 5. Pensions alimentaires dues en vertu de la loi que le débiteur a payées de manière avérée à des personnes qui ne font pas ménage commun avec lui dans la période précédant la
@@ -109,8 +108,8 @@ scolaire ou du premier apprentissage, jusqu'à la maturité ou diplôme de forma
 Selon le contrat de vente, ils doivent être pris en considération aussi longtemps que le débiteur est tenu contractuellement de payer des acomptes et justifie des paiements. A une
 condition : le vendeur doit s’être réservé la propriété de l’objet et ladite réserve doit être inscrite au registre des pactes de réserves de propriété.
 La même règle est aussi applicable aux objets de stricte nécessité pour lesquels il existe un contrat de location / de leasing (ATF 82 III 26 et ss).
-
 8. Animaux domestiques
+
 Les frais d'entretien à hauteur d'un montant maximal de 50 F par mois.
 9. Dépenses diverses
 Si, au moment de la saisie, le débiteur doit faire face de manière imminente à des dépenses supplémentaires telles que frais médicaux, médicaments, franchise, naissance et soins
@@ -138,7 +137,7 @@ tenir compte d’une participation de l’enfant majeur aux frais de logement (l
 3. Prestations / indemnités payées par des tiers telles que primes, bourses, soutiens, etc. doivent être additionnées aux revenus.
 
 V. Réduction du minimum vital
-1. Les rémunérations en nature telles que le gîte, la nourriture, les vêtements de travail, etc. doivent être soustraites du minimum vital pour leur prix :
+1. Les rémunérations en nature telles que le gîte, la nourriture, les vêtements de travail, etc., doivent être soustraites du minimum vital pour leur prix :
 – la nourriture : à la moitié de sa valeur;
 – les vêtements de travail : 30 F par mois.
 2. Le remboursement des frais de voyage que le débiteur reçoit de son employeur dans la mesure où ces montants lui permettent de s’épargner les frais de repas de manière
@@ -150,8 +149,8 @@ examen de toutes les circonstances.
 
 VII. Saisie des gains
 La saisie de gains (revenu de l’activité indépendante, pourboires dans la restauration, etc.) : les présentes normes sont aussi applicables par analogie.
-Genève, le 14 octobre 2010
-Commission de surveillance des
+Genève, le 25 octobre 2012
+Chambre de surveillance des
 Offices des poursuites et des faillites
 La présidente : Ariane Weyeneth
 
@@ -161,12 +160,12 @@ Intitulé
 
 E 3 60.04
 
-Normes d'insaisissabilité pour l'année 2011
+Normes d'insaisissabilité pour l'année 2013
 
 Modification : néant
 
 Date d'adoption
-14.10.2010
+25.10.2012
 
 Entrée en vigueur
-01.01.2011
+01.01.2013
