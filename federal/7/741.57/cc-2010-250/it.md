@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/250"
 title: "Ordinanza del 14 aprile 2010 sul registro degli incidenti stradali (ORIStr)"
 short: "ORIStr"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/250/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-250-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/250/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-250-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul registro degli incidenti stradali
 741.57
 
 (ORIStr)1
-del 14 aprile 2010 (Stato 1° gennaio 2012)
+del 14 aprile 2010 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 106 capoverso 1 della legge federale del 19 dicembre 19582
@@ -97,8 +97,10 @@ allestire la statistica degli incidenti stradali;
 
 d.
 
-preparare, eseguire e verificare misure volte a migliorare la sicurezza stradale.
+preparare, eseguire e verificare misure volte a migliorare la sicurezza stradale;
 
+e.6 ad analizzare le conseguenze e i costi degli incidenti, con particolare
+riguardo al tipo e alla gravità delle lesioni subite dalle persone coinvolte.
 Art. 3
 
 Autorità partecipanti e competenze
@@ -106,7 +108,7 @@ Autorità partecipanti e competenze
 1 Il registro di rilevazione è tenuto dall’Ufficio federale delle strade (USTRA) in
 
 collaborazione con i Cantoni e il Centro danni del Dipartimento federale della
-difesa, della protezione della popolazione e dello sport (Centro danni DDPS).6
+difesa, della protezione della popolazione e dello sport (Centro danni DDPS).7
 2 Il registro di valutazione è tenuto dall’USTRA.
 3 L’USTRA assegna, modifica e revoca i diritti di accesso al registro di rilevazione e
 al registro di valutazione.
@@ -147,12 +149,12 @@ Comunicazione di dati a terzi
 1 Sulla base di convenzioni sulle prestazioni e sulla protezione dei dati, l’USTRA
 
 mette a disposizione dell’Ufficio federale di statistica e dell’Ufficio svizzero di
-prevenzione degli infortuni, in forma anonimizzata, i dati di cui detti uffici necessitano per adempiere i loro compiti legali.
-
 6
+7
 
 2
 
+Introdotta dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7153).
 Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
 (RU 2011 4945).
 
@@ -160,6 +162,7 @@ Registro degli incidenti stradali
 
 741.57
 
+prevenzione degli infortuni, in forma anonimizzata, i dati di cui detti uffici necessitano per adempiere i loro compiti legali.
 2 Sulla base di convenzioni sulle prestazioni e sulla protezione dei dati, l’USTRA
 
 può mettere i dati anonimizzati a disposizione delle autorità, delle organizzazioni e
@@ -170,9 +173,9 @@ interessati diritti di accesso ai dati contenuti nel registro di valutazione.
 pubblicati nella statistica svizzera degli incidenti stradali.
 4 La comunicazione dei dati a fini statistici o di ricerca è disciplinata dalle disposi-
 
-zioni della legge federale del 19 giugno 1992 sulla protezione dei dati, dell’ordinanza del 14 giugno 19937 relativa alla legge federale sulla protezione dei dati, della
+zioni della legge federale del 19 giugno 1992 sulla protezione dei dati, dell’ordinanza del 14 giugno 19938 relativa alla legge federale sulla protezione dei dati, della
 legge del 9 ottobre 1992 sulla statistica federale e dell’ordinanza del 30 giugno
-19938 sulle rilevazioni statistiche.
+19939 sulle rilevazioni statistiche.
 Art. 6
 
 Provvedimenti tecnici e organizzativi
@@ -185,8 +188,8 @@ L’USTRA provvede affinché i dati comunicati secondo l’articolo 5 capoverso 
 permettano di risalire all’identità delle persone coinvolte in un incidente.
 2 Per garantire la sicurezza dei dati, i servizi con diritto di accesso al registro degli
 
-incidenti stradali osservano le disposizioni dell’ordinanza del 14 giugno 19939
-relativa alla legge federale sulla protezione dei dati e quelle della sezione riguardante la sicurezza informatica dell’ordinanza del 26 settembre 200310 sull’informatica nell’Amministrazione federale.
+incidenti stradali osservano le disposizioni dell’ordinanza del 14 giugno 199310
+relativa alla legge federale sulla protezione dei dati e quelle della sezione riguardante la sicurezza informatica dell’ordinanza del 26 settembre 200311 sull’informatica nell’Amministrazione federale.
 3 Nell’ambito del trattamento dei dati devono essere registrati automaticamente i
 nomi degli utenti che hanno effettuato operazioni, nonché la data e il genere delle
 operazioni effettuate.
@@ -203,15 +206,16 @@ stradali. In collaborazione con l’Ufficio federale di statistica, mette tale s
 forma adeguata, a disposizione delle autorità cantonali competenti e in seguito del
 pubblico.
 
-7
 8
 9
 10
+11
 
 RS 235.11
 RS 431.012.1
 RS 235.11
-RS 172.010.58
+RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093
+art. 29 cpv. 1]. Vedo ora l’O del 9 dic. 2011 (RS 172.010.58).
 
 3
 
@@ -269,7 +273,7 @@ i rapporti di denuncia.
 
 Art. 9
 
-Registrazione dei dati11
+Registrazione dei dati12
 
 1 Gli organi di polizia cantonali competenti registrano direttamente nel registro di
 
@@ -280,7 +284,7 @@ registra direttamente nel registro di rilevazione:
 
 a.
 
-11
+12
 
 4
 
@@ -300,14 +304,14 @@ condurre (FABER) dei conducenti coinvolti nell’incidente; e
 
 c.
 
-il numero di matricola dei veicoli coinvolti negli incidenti.12
+il numero di matricola dei veicoli coinvolti negli incidenti.13
 
 2 L’USTRA stabilisce con quali variabili e modalità vanno registrati o notificati i
 
 dati di cui all’articolo 8 lettere a–d.
 3 Gli organi di polizia cantonali competenti e il Centro danni DDPS registrano o
 
-notificano i dati progressivamente, in ogni caso al più tardi:13
+notificano i dati progressivamente, in ogni caso al più tardi:14
 a.
 
 entro il 20 agosto dell’anno corrente, per i dati del primo semestre dell’anno;
@@ -326,11 +330,11 @@ Inserimento di dati contenuti in altri registri
 
 1 All’inserimento dei dati contenuti in FABER si applica l’articolo 5a capoverso 4
 
-lettera a dell’ordinanza del 23 agosto 200014 concernente il registro delle autorizzazioni a condurre.15
+lettera a dell’ordinanza del 23 agosto 200015 concernente il registro delle autorizzazioni a condurre.16
 2 All’inserimento dei dati del registro automatizzato dei veicoli e dei detentori di
 
 veicoli (MOFIS) si applica l’articolo 7 capoverso 2 lettera a dell’ordinanza del
-3 settembre 200316 sul registro MOFIS.
+3 settembre 200317 sul registro MOFIS.
 Art. 11
 
 Trasferimento di dati al registro di valutazione
@@ -353,11 +357,11 @@ per i dati del veicolo, utilizzando il relativo numero di matricola.
 veicolo a motore possono essere trasferiti al registro di valutazione soltanto in forma
 anonimizzata.
 
-12
 13
 14
 15
 16
+17
 
 Introdotto dal n. I dell'O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4945).
 Nuovo testo giusta il n. I dell'O del 12 ott. 2011, in vigore dal 1° gen. 2012
@@ -398,7 +402,7 @@ ai dati che esso stesso ha registrato;
 b.
 
 ai dati relativi agli incidenti che rientrano nel suo ambito di competenza e
-che sono registrati dagli organi di polizia cantonali.17
+che sono registrati dagli organi di polizia cantonali.18
 
 2 L’USTRA ha accesso al registro di rilevazione nella misura necessaria per adem-
 
@@ -434,7 +438,7 @@ offre all’Archivio federale i dati non più necessari e destinati alla
 
 distruzione.
 
-17
+18
 
 6
 
@@ -483,7 +487,7 @@ ai dati che esso stesso ha registrato nel registro di rilevazione;
 
 b.
 
-ai dati relativi agli incidenti che rientrano nel suo ambito di competenza.18
+ai dati relativi agli incidenti che rientrano nel suo ambito di competenza.19
 
 2 I Cantoni hanno accesso:
 
@@ -510,11 +514,11 @@ Valutazione
 1 L’USTRA può valutare i dati per gli scopi di cui all’articolo 2 capoverso 2 oppure
 
 metterli a disposizione di terzi che intendono effettuare valutazioni per questi scopi.
-1bis Il Centro danni DDPS può valutare i dati per gli scopi di cui all’articolo 2 capoverso 2 lettere b e d.19
+1bis Il Centro danni DDPS può valutare i dati per gli scopi di cui all’articolo 2 capoverso 2 lettere b e d.20
 2 I Cantoni possono valutare i dati di cui all’articolo 16 capoverso 2.
 
-18
 19
+20
 
 Introdotto dal n. I dell'O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4945).
 Introdotto dal n. I dell'O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4945).
@@ -542,42 +546,47 @@ c.
 con i dati contenuti nel sistema d’informazione per la gestione delle strade e
 del traffico, per esaminare il fattore d’influenza «infrastruttura».
 
+4 Per un’analisi più approfondita delle conseguenze e dei costi degli incidenti, i dati
+
+del registro possono essere collegati:
+a.
+
+con i dati dell’Ufficio federale di statistica (UST);
+
+b.
+
+con i dati del Servizio centrale delle statistiche dell’assicurazione contro gli
+infortuni.21
+
 Art. 18
 
 Collegamento con dati contenuti in altre fonti
 
 1 Al collegamento con i dati contenuti in FABER si applica l’articolo 5a capoverso 4
 
-lettera b dell’ordinanza del 23 agosto 200020 concernente il registro delle autorizzazioni a condurre.
+lettera b dell’ordinanza del 23 agosto 200022 concernente il registro delle autorizzazioni a condurre.
 2 Al collegamento con i dati contenuti in MOFIS si applica l’articolo 7 capoverso 2
 
-lettera b dell’ordinanza del 3 settembre 200321 sul registro MOFIS.
+lettera b dell’ordinanza del 3 settembre 200323 sul registro MOFIS.
 3 Al collegamento con i dati contenuti in ADMAS si applica l’articolo 12 capo-
 
-verso 2 dell’ordinanza del 18 ottobre 200022 sul registro ADMAS.
+verso 2 dell’ordinanza del 18 ottobre 200024 sul registro ADMAS.
 4 L’accesso ai dati contenuti nel sistema d’informazione per la gestione delle strade
-
 e del traffico e il loro utilizzo sono disciplinati:
+
 a.
 
-per quanto attiene ai geodati, dalla legge del 5 ottobre 200723 sulla geoinformazione e dall’ordinanza del 21 maggio 200824 sulla geoinformazione;
+per quanto attiene ai geodati, dalla legge del 5 ottobre 200725 sulla geoinformazione e dall’ordinanza del 21 maggio 200826 sulla geoinformazione;
 
 b.
 
 per quanto attiene ai dati tecnici concernenti l’infrastruttura, dalla legge
-federale dell’8 marzo 196025 sulle strade nazionali e dall’ordinanza del
-7 novembre 200726 sulle strade nazionali.
+federale dell’8 marzo 196027 sulle strade nazionali e dall’ordinanza del
+7 novembre 200728 sulle strade nazionali.
 
-Art. 19
+5 Al collegamento con i dati dell’UST si applica l’articolo 14a della legge del
+9 ottobre 1992 sulla statistica federale.29
 
-Inserimento dei dati della rilevazione degli incidenti della
-circolazione stradale
-
-I dati raccolti nel quadro della rilevazione degli incidenti della circolazione stradale
-conformemente all’allegato dell’ordinanza del 30 giugno 199327 sulle rilevazioni
-statistiche, sono inseriti nel registro di valutazione.
-
-20
 21
 22
 23
@@ -585,9 +594,12 @@ statistiche, sono inseriti nel registro di valutazione.
 25
 26
 27
+28
+29
 
 8
 
+Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7153).
 RS 741.53
 RS 741.56
 RS 741.55
@@ -595,13 +607,25 @@ RS 510.62
 RS 510.620
 RS 725.11
 RS 725.111
-RS 431.012.1
+Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7153).
 
 Registro degli incidenti stradali
 
-Art. 20
-
 741.57
+
+6 L’accesso ai dati del Servizio centrale delle statistiche dell’assicurazione contro gli
+
+infortuni e il loro utilizzo sono disciplinati dall’ordinanza del DFI del 15 agosto
+199430 sulle statistiche dell’assicurazione contro gli infortuni.31
+Art. 19
+
+Inserimento dei dati della rilevazione degli incidenti della
+circolazione stradale
+
+I dati raccolti nel quadro della rilevazione degli incidenti della circolazione stradale
+conformemente all’allegato dell’ordinanza del 30 giugno 199332 sulle rilevazioni
+statistiche, sono inseriti nel registro di valutazione.
+Art. 20
 
 Distruzione e archiviazione dei dati
 
@@ -625,6 +649,14 @@ Entrata in vigore
 
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° giugno 2010.
 2 L’articolo 7 entra in vigore il 1° gennaio 2011.
+
+30
+31
+32
+
+RS 431.835
+Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7153).
+RS 431.012.1
 
 9
 

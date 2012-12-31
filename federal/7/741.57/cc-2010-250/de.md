@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/250"
 title: "Verordnung vom 14. April 2010 über das Strassenverkehrsunfall-Register (SURV)"
 short: "SURV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/250/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-250-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/250/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-250-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 741.57
 
 (SURV)
-vom 14. April 2010 (Stand am 1. Januar 2012)
+vom 14. April 2010 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 106 Absatz 1 des Strassenverkehrsgesetzes
@@ -96,8 +96,10 @@ dem Erstellen der Strassenverkehrsunfall-Statistik;
 d.
 
 der Vorbereitung, Durchführung und Überprüfung von Massnahmen zur
-Verbesserung der Strassenverkehrssicherheit.
+Verbesserung der Strassenverkehrssicherheit;
 
+e.5 der Analyse der Unfallfolgen und -kosten unter spezieller Berücksichtigung
+von Verletzungsart und -schwere der am Unfall beteiligten Personen.
 Art. 3
 
 Beteiligte Behörden und Zuständigkeiten
@@ -105,7 +107,7 @@ Beteiligte Behörden und Zuständigkeiten
 1 Das Erfassungsregister wird vom Bundesamt für Strassen (ASTRA) in Zusammen-
 
 arbeit mit den Kantonen und dem Schadenzentrum des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (Schadenzentrum VBS)
-geführt.5
+geführt.6
 2 Das Auswertungsregister wird vom ASTRA geführt.
 3 Das ASTRA ist zuständig für die Erteilung, die Änderung und den Entzug von
 
@@ -140,7 +142,22 @@ oder fehlerhafte Daten festgestellt, so ergänzt, berichtigt oder vernichtet sie
 
 und Plausibilität. Bei unvollständigen oder unplausiblen Daten veranlasst es deren
 Ergänzung, Berichtigung oder Vernichtung.
+
+5
+6
+
+2
+
+Eingefügt durch Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7153).
+Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4945).
+
+Strassenverkehrsunfall-Register
+
 Art. 5
+
+741.57
 
 Bekanntgabe von Daten an Dritte
 
@@ -148,17 +165,6 @@ Bekanntgabe von Daten an Dritte
 
 tungsstelle für Unfallverhütung die Daten, die diese Stellen für die Erfüllung ihrer
 gesetzlichen Aufgaben benötigen, gestützt auf Leistungs- und Datenschutzvereinbarungen in anonymisierter Form zur Verfügung.
-5
-
-2
-
-Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4945).
-
-Strassenverkehrsunfall-Register
-
-741.57
-
 2 Das ASTRA kann interessierten Behörden, Organisationen und Privaten gestützt
 
 auf Leistungs- und Datenschutzvereinbarungen anonymisierte Daten für eigene
@@ -169,9 +175,9 @@ Zugriffsberechtigungen für Daten des Auswertungsregisters erteilen.
 in der schweizerischen Strassenverkehrsunfall-Statistik publiziert worden sind.
 4 Die Bekanntgabe von Daten zu Statistik- oder Forschungszwecken richtet sich
 
-nach dem Bundesgesetz vom 19. Juni 1992 über den Datenschutz und der Verordnung vom 14. Juni 19936 zum Bundesgesetz über den Datenschutz sowie nach dem
+nach dem Bundesgesetz vom 19. Juni 1992 über den Datenschutz und der Verordnung vom 14. Juni 19937 zum Bundesgesetz über den Datenschutz sowie nach dem
 Bundesstatistikgesetz vom 9. Oktober 1992 und der Statistikerhebungsverordnung
-vom 30. Juni 19937.
+vom 30. Juni 19938.
 Art. 6
 
 Technische und organisatorische Massnahmen
@@ -185,9 +191,9 @@ Identität von am Unfall beteiligten Personen geschlossen werden kann.
 
 2 Für die Gewährleistung der Datensicherheit müssen die zugriffsberechtigten Stel-
 
-len die Verordnung vom 14. Juni 19938 zum Bundesgesetz über den Datenschutz
+len die Verordnung vom 14. Juni 19939 zum Bundesgesetz über den Datenschutz
 und den Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung
-vom 26. September 20039 beachten.
+vom 26. September 200310 beachten.
 3 Im Rahmen der Datenbearbeitung ist automatisch zu protokollieren, welche Benut-
 
 zerin oder welcher Benutzer wann welchen Datenstand herbeigeführt hat.
@@ -200,24 +206,27 @@ Art. 7
 Strassenverkehrsunfall-Statistik
 
 Das ASTRA erstellt halbjährlich eine standardisierte Strassenverkehrsunfall-Statistik. Es stellt diese in Zusammenarbeit mit dem Bundesamt für Statistik vorab den
-zuständigen kantonalen Behörden und danach der Öffentlichkeit in geeigneter Weise
-zur Verfügung.
 
-6
 7
 8
 9
+10
 
 SR 235.11
 SR 431.012.1
 SR 235.11
-SR 172.010.58
+[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491. AS 2011
+6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom 9. Dez. 2011
+(SR 172.010.58).
 
 3
 
 741.57
 
 Strassenverkehr
+
+zuständigen kantonalen Behörden und danach der Öffentlichkeit in geeigneter Weise
+zur Verfügung.
 
 2. Abschnitt: Erfassungsregister
 Art. 8
@@ -269,21 +278,16 @@ Verzeigungsrapporte.
 
 Art. 9
 
-Datenerfassung10
+Datenerfassung11
 
 1 Die kantonal zuständigen Polizeiorgane erfassen die Daten nach Artikel 8 Buch-
 
 staben a–d von allen polizeilich registrierten Strassenverkehrsunfällen direkt im
 Erfassungsregister oder melden sie über ein Transferverzeichnis ins Erfassungsregister.
-1bis Das Schadenzentrum VBS erfasst die folgenden Daten von allen militärpolizeilich registrierten Strassenverkehrsunfällen direkt im Erfassungsregister:
 
-a.
-
-10
+11
 
 4
-
-die Daten nach Artikel 8 Buchstaben a–d;
 
 Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 4945).
@@ -291,6 +295,12 @@ Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
 Strassenverkehrsunfall-Register
 
 741.57
+
+1bis Das Schadenzentrum VBS erfasst die folgenden Daten von allen militärpolizeilich registrierten Strassenverkehrsunfällen direkt im Erfassungsregister:
+
+a.
+
+die Daten nach Artikel 8 Buchstaben a–d;
 
 b.
 
@@ -300,14 +310,14 @@ haben; und
 
 c.
 
-die Stammnummer der am Unfall beteiligten Fahrzeuge.11
+die Stammnummer der am Unfall beteiligten Fahrzeuge.12
 
 2 Das ASTRA legt fest, mit welchen Variabeln und Ausprägungen die Daten nach
 
 Artikel 8 Buchstaben a–d zu erfassen oder zu melden sind.
 3 Die kantonal zuständigen Polizeiorgane und das Schadenzentrum VBS erfassen
 
-oder melden die Daten fortlaufend, spätestens aber:12
+oder melden die Daten fortlaufend, spätestens aber:13
 a.
 
 die Daten der ersten Jahreshälfte: bis zum 20. August des laufenden Jahres;
@@ -325,12 +335,12 @@ Art. 10
 
 1 Für die Übernahme von Daten aus dem FABER gilt Artikel 5a Absatz 4 Buchstabe
 
-a der Verordnung vom 23. August 200013 über das Fahrberechtigungsregister.14
+a der Verordnung vom 23. August 200014 über das Fahrberechtigungsregister.15
 2 Für
 
 die Übernahme von Daten aus dem Fahrzeug- und Fahrzeughalterregister
 (MOFIS) gilt Artikel 7 Absatz 2 Buchstabe a der MOFIS-Register-Verordnung vom
-3. September 200315.
+3. September 200316.
 Art. 11
 
 Übertragung von Daten ins Auswertungsregister
@@ -351,21 +361,13 @@ für Fahrzeugdaten: unter Verwendung der jeweiligen Stammnummer.
 3 Daten von am Unfall beteiligten Personen, die kein Motorfahrzeug geführt haben,
 
 dürfen nur in anonymisierter Form ins Auswertungsregister übertragen werden.
-Art. 12
 
-Zugriffsberechtigung
-
-1 Zugriffsberechtigt sind Personen, die gemäss der kantonalen Polizeigesetzgebung
-
-für die Erfassung von Verkehrsunfällen zuständig sind. Sie haben Zugriff auf:
-a.
-11
 12
 13
 14
 15
+16
 
-die von ihnen erfassten Daten; und
 Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 4945).
 Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
@@ -378,9 +380,20 @@ SR 741.56
 5
 
 741.57
-b.
+Art. 12
 
 Strassenverkehr
+
+Zugriffsberechtigung
+
+1 Zugriffsberechtigt sind Personen, die gemäss der kantonalen Polizeigesetzgebung
+
+für die Erfassung von Verkehrsunfällen zuständig sind. Sie haben Zugriff auf:
+a.
+
+die von ihnen erfassten Daten; und
+
+b.
 
 die Daten, die Unfälle in ihrem Kantonsgebiet betreffen.
 
@@ -392,7 +405,7 @@ die von ihm erfassten Daten;
 
 b.
 
-die durch kantonale Polizeiorgane erfassten Daten von Unfällen im Zuständigkeitsbereich des Schadenzentrums VBS.16
+die durch kantonale Polizeiorgane erfassten Daten von Unfällen im Zuständigkeitsbereich des Schadenzentrums VBS.17
 
 2 Das ASTRA hat Zugriff im Umfang seiner Aufgaben nach Artikel 3 Absätze 1
 
@@ -434,8 +447,19 @@ Inhalt
 
 a.
 
+17
+
+6
+
 Daten der am Unfall beteiligten Personen und Fahrzeuge nach Artikel 8
 Buchstaben a und b in pseudonymisierter oder anonymisierter Form;
+
+Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4945).
+
+Strassenverkehrsunfall-Register
+
+741.57
 
 b.
 
@@ -447,18 +471,6 @@ die im Erfassungsregister aufgenommenen Unfallskizzen nach Artikel 8
 Buchstabe e.
 
 2 Die Daten werden nach Artikel 11 aus dem Erfassungsregister übernommen.
-
-16
-
-6
-
-Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4945).
-
-Strassenverkehrsunfall-Register
-
-741.57
-
 3 FABER-PIN und Stammnummer sind bei der Datenbearbeitung im Auswertungs-
 
 register nicht sichtbar.
@@ -475,7 +487,7 @@ die von ihm im Erfassungsregister erfassten Daten;
 
 b.
 
-die Daten von Unfällen in seinem Zuständigkeitsbereich.17
+die Daten von Unfällen in seinem Zuständigkeitsbereich.18
 
 2 Die Kantone haben Zugriff auf:
 
@@ -505,11 +517,15 @@ oder sie Dritten zur Auswertung zu diesen Zwecken zur Verfügung stellen.
 1bis Das
 
 Schadenzentrum VBS kann die Daten zu den Zwecken nach Artikel 2
-Absatz 2 Buchstaben b und d auswerten.18
+Absatz 2 Buchstaben b und d auswerten.19
 2 Die Kantone können die Daten nach Artikel 16 Absatz 2 auswerten.
 3 Für eine vertiefte Analyse der Unfallursachen können die Registerdaten verknüpft
 
 werden mit:
+
+18
+19
+
 a.
 
 Daten aus dem FABER und dem Administrativmassnahmen-Register
@@ -523,23 +539,10 @@ c.
 
 Daten aus dem Managementinformationssystem Strasse und Strassenverkehr
 zur Beurteilung des Einflussfaktors Infrastruktur.
-
-Art. 18
-
-Verknüpfung mit Daten aus anderen Datenquellen
-
-1 Für die Verknüpfung mit Daten aus FABER gilt Artikel 5a Absatz 4 Buchstabe b
-
-der Verordnung vom 23. August 200019 über das Fahrberechtigungsregister.
-17
-18
-19
-
 Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 4945).
 Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 4945).
-SR 741.53
 
 7
 
@@ -547,35 +550,95 @@ SR 741.53
 
 Strassenverkehr
 
+4 Für eine vertiefte Analyse der Unfallfolgen und -kosten können die Registerdaten
+
+verknüpft werden mit:
+a.
+
+Daten des Bundesamtes für Statistik (BFS);
+
+b.
+
+Daten der Sammelstelle für die Statistik der Unfallversicherung.20
+
+Art. 18
+
+Verknüpfung mit Daten aus anderen Datenquellen
+
+1 Für die Verknüpfung mit Daten aus FABER gilt Artikel 5a Absatz 4 Buchstabe b
+
+der Verordnung vom 23. August 200021 über das Fahrberechtigungsregister.
 2 Für die Verknüpfung mit Daten aus MOFIS gilt Artikel 7 Absatz 2 Buchstabe b
 
-der MOFIS-Register-Verordnung vom 3. September 200320.
+der MOFIS-Register-Verordnung vom 3. September 200322.
 3 Für
 
 die Verknüpfung mit Daten aus ADMAS gilt Artikel 12 Absatz 2 der
-ADMAS-Register-Verordnung vom 18. Oktober 200021.
+ADMAS-Register-Verordnung vom 18. Oktober 200023.
 
 4 Der Zugang zu und die Nutzung von Daten aus dem Managementinformations-
 
 system Strasse und Strassenverkehr richtet sich:
 a.
 
-für Geodaten: nach dem Geoinformationsgesetz vom 5. Oktober 200722 und
-der Geoinformationsverordnung vom 21. Mai 200823;
+für Geodaten: nach dem Geoinformationsgesetz vom 5. Oktober 200724 und
+der Geoinformationsverordnung vom 21. Mai 200825;
 
 b.
 
 für Fachdaten betreffend die Infrastruktur: nach dem Bundesgesetz vom
-8. März 196024 über die Nationalstrassen und der Nationalstrassenverordnung vom 7. November 200725.
+8. März 196026 über die Nationalstrassen und der Nationalstrassenverordnung vom 7. November 200727.
 
+5 Für die Verknüpfung mit Daten des BFS gilt Artikel 14a des Bundesstatistik-
+
+gesetzes vom 9. Oktober 1992.28
+6 Der Zugang zu und die Nutzung von Daten der Sammelstelle für die Statistik der
+
+Unfallversicherung richtet sich nach der Verordnung des EDI vom 15. August
+199429 über die Statistiken der Unfallversicherung.30
 Art. 19
 
 Übernahme von Daten aus der Erhebung Strassenverkehrsunfälle
 
 Die Daten, die im Rahmen der Erhebung Strassenverkehrsunfälle nach dem Anhang
-zur Statistikerhebungsverordnung vom 30. Juni 199326 erhoben wurden, werden ins
+zur Statistikerhebungsverordnung vom 30. Juni 199331 erhoben wurden, werden ins
 Auswertungsregister aufgenommen.
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+
+8
+
+Eingefügt durch Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7153).
+SR 741.53
+SR 741.56
+SR 741.55
+SR 510.62
+SR 510.620
+SR 725.11
+SR 725.111
+Eingefügt durch Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7153).
+SR 431.835
+Eingefügt durch Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7153).
+SR 431.012.1
+
+Strassenverkehrsunfall-Register
+
 Art. 20
+
+741.57
 
 Vernichten und Archivieren von Daten
 
@@ -599,20 +662,10 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juni 2010 in Kraft.
 2 Artikel 7 tritt am 1. Januar 2011 in Kraft.
 
-20
-21
-22
-23
-24
-25
-26
+9
 
-8
+741.57
 
-SR 741.56
-SR 741.55
-SR 510.62
-SR 510.620
-SR 725.11
-SR 725.111
-SR 431.012.1
+10
+
+Strassenverkehr

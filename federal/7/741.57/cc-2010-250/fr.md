@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/250"
 title: "Ordonnance du 14 avril 2010 sur le registre des accidents de la route (ORAR)"
 short: "ORAR"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/250/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-250-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/250/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-250-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur le registre des accidents de la route
 741.57
 
 (ORAR)
-du 14 avril 2010 (Etat le 1er janvier 2012)
+du 14 avril 2010 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
-vu l’art. 106, al. 1, de la loi fédérale du 19 décembre 1958 sur la circulation
-routière1,
+vu l’art. 106, al. 1, de la loi fédérale du 19 décembre 1958 sur la
+circulation routière1,
 vu l’art. 79, al. 1, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents2,
 vu les art. 5, al. 1, et 7, al. 1, de la loi du 9 octobre 1992 sur la statistique fédérale3,
 vu les art. 7, al. 2, 16, al. 2, et 36, al. 1, de la loi fédérale du 19 juin 1992
@@ -66,6 +66,13 @@ c.
 
 alimenter le registre d’analyse.
 
+2 Le registre d’analyse sert à:
+
+a.
+
+repérer, analyser et éliminer les points noirs et les endroits dangereux du
+réseau routier;
+
 RO 2010 1659
 1
 RS 741.01
@@ -79,17 +86,9 @@ RS 235.1
 1
 
 741.57
+b.
 
 Circulation routière
-
-2 Le registre d’analyse sert à:
-
-a.
-
-repérer, analyser et éliminer les points noirs et les endroits dangereux du
-réseau routier;
-
-b.
 
 étudier les causes des accidents, en examinant en particulier le rôle joué par
 l’homme, le véhicule et l’infrastructure;
@@ -101,8 +100,10 @@ c.
 d.
 
 élaborer des mesures visant à améliorer la sécurité routière, les réaliser et les
-contrôler.
+contrôler;
 
+e.5 analyser les conséquences et les coûts des accidents, compte tenu en particulier de la nature et de la gravité des blessures des personnes impliquées dans
+un accident.
 Art. 3
 
 Autorités concernées et compétences
@@ -111,7 +112,7 @@ Autorités concernées et compétences
 
 ration avec les cantons et le Centre de dommages du Département fédéral de la
 défense, de la protection de la population et des sports (Centre de dommages du
-DDPS).5
+DDPS).6
 2 Le registre d’analyse est géré par l’OFROU.
 3 L’OFROU est responsable de l’octroi, de la modification et du retrait des autorisa-
 
@@ -147,19 +148,7 @@ les complète, les rectifie ou les détruit.
 
 plètes et plausibles. Lorsque des données se révèlent lacunaires ou erronées, il les
 complète, les rectifie ou les détruit.
-
-5
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4945).
-
-Registre des accidents de la route
-
 Art. 5
-
-741.57
 
 Communication de données à des tiers
 
@@ -167,6 +156,20 @@ Communication de données à des tiers
 
 suisse de prévention des accidents les données dont ils ont besoin pour s’acquitter
 des tâches que la loi leur confie; au préalable, il rend ces données anonymes et
+5
+6
+
+2
+
+Introduite par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7153).
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4945).
+
+Registre des accidents de la route. O
+
+741.57
+
 conclut des conventions de prestations et des conventions sur la protection des
 données.
 2 L’OFROU peut mettre à la disposition des autorités, des organisations et des
@@ -180,8 +183,8 @@ qu’après leur publication dans la statistique suisse des accidents de la rout
 4 La communication de données à des fins de statistique ou de recherche est régie
 
 par les dispositions pertinentes de la loi fédérale du 19 juin 1992 sur la protection
-des données, de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données6, de la loi du 9 octobre 1992 sur la statistique fédérale et de
-l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux7.
+des données, de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données7, de la loi du 9 octobre 1992 sur la statistique fédérale et de
+l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux8.
 Art. 6
 
 Mesures techniques et organisationnelles
@@ -195,8 +198,8 @@ pas de déduire l’identité des personnes impliquées dans l’accident.
 2 Pour assurer la sécurité des données, les services ayant accès au registre des acci-
 
 dents de la route sont tenus d’observer les dispositions de l’ordonnance du 14 juin
-1993 relative à la loi fédérale sur la protection des données8 et de la section consacrée à la sécurité informatique de l’ordonnance du 26 septembre 2003 sur
-l’informatique dans l’administration fédérale9.
+1993 relative à la loi fédérale sur la protection des données9 et de la section consacrée à la sécurité informatique de l’ordonnance du 26 septembre 2003 sur
+l’informatique dans l’administration fédérale10.
 3 Lors du traitement des données, toute modification doit être enregistrée automa-
 
 tiquement dans un journal avec le nom de l’utilisateur et l’heure de la modification.
@@ -204,16 +207,24 @@ tiquement dans un journal avec le nom de l’utilisateur et l’heure de la modi
 
 notamment la structure, l’organisation et l’exploitation du registre des accidents de
 la route.
+Art. 7
 
-6
+Statistique des accidents de la route
+
+L’OFROU établit chaque semestre une statistique normalisée des accidents de la
+route. Il la met, en collaboration avec l’Office fédéral de la statistique, à la disposi-
+
 7
 8
 9
+10
 
 RS 235.11
 RS 431.012.1
 RS 235.11
-RS 172.010.58
+[RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491.
+RO 2011 6093 art. 29 al. 1]. Voir actuellement l’O du 9 déc. 2011 sur l’informatique dans
+l’administration fédérale (SR 172.010.58).
 
 3
 
@@ -221,12 +232,7 @@ RS 172.010.58
 
 Circulation routière
 
-Art. 7
-
-Statistique des accidents de la route
-
-L’OFROU établit chaque semestre une statistique normalisée des accidents de la
-route. Il la met, en collaboration avec l’Office fédéral de la statistique, à la disposition des autorités cantonales compétentes avant de l’ouvrir au public sous une forme
+tion des autorités cantonales compétentes avant de l’ouvrir au public sous une forme
 appropriée.
 
 Section 2
@@ -281,25 +287,25 @@ rapports de dénonciation.
 
 Art. 9
 
-Saisie des données10
+Saisie des données11
 
 1 Les organes de police cantonaux compétents saisissent les données visées à l’art. 8,
+
 let. a à d, pour tous les accidents de la route faisant l’objet d’un constat de police; ils
 le font directement dans le registre de saisie ou annoncent les données via un répertoire de transfert.
-10
+1bis Pour tous les accidents de la route enregistrés par la police militaire, le Centre de
+dommages du DDPS inscrit les données suivantes directement dans le registre de
+saisie:
+11
 
 4
 
 Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4945).
 
-Registre des accidents de la route
+Registre des accidents de la route. O
 
 741.57
-
-1bis Pour tous les accidents de la route enregistrés par la police militaire, le Centre de
-dommages du DDPS inscrit les données suivantes directement dans le registre de
-saisie:
 
 a.
 
@@ -312,15 +318,14 @@ conduire (FABER) des personnes impliquées dans l’accident qui conduisaient un
 
 c.
 
-le numéro de matricule des véhicules impliqués dans l’accident.11
+le numéro de matricule des véhicules impliqués dans l’accident.12
 
 2 L’OFROU définit avec quelles indications et caractéristiques les données visées à
-
 l’art. 8, let. a à d, doivent être saisies ou annoncées.
 3 Les organes de police compétents à l’échelon cantonal et le Centre de dommages
 
 du DDPS saisissent ou annoncent les données au fur et à mesure, mais au plus
-tard:12
+tard:13
 a.
 
 le 20 août de l’année en cours pour les données du premier semestre;
@@ -338,8 +343,8 @@ Reprise de données d’autres registres
 
 1 L’art. 5a, al. 4, let. a, de l’ordonnance du 23 août 2000 sur le registre des autorisa-
 
-tions de conduire13 régit la reprise des données de FABER.14
-2 L’art. 7, al. 2, let. a, de l’ordonnance du 3 septembre 2003 sur le registre MOFIS15
+tions de conduire14 régit la reprise des données de FABER.15
+2 L’art. 7, al. 2, let. a, de l’ordonnance du 3 septembre 2003 sur le registre MOFIS16
 
 régit la reprise des données du registre des véhicules et des détenteurs de véhicules
 (MOFIS).
@@ -352,12 +357,6 @@ Transfert de données dans le registre d’analyse
 au registre d’analyse sous une forme anonyme ou avec des pseudonymes.
 2 Les pseudonymes sont les suivants:
 
-11
-12
-13
-14
-15
-
 a.
 
 pour les données personnelles, le numéro d’identification personnelle utilisé
@@ -366,6 +365,17 @@ dans FABER;
 b.
 
 pour les données du véhicule, le numéro matricule.
+
+3 Les données concernant des personnes impliquées dans un accident qui n’étaient
+
+pas au volant d’un véhicule à moteur ne peuvent être transférées dans le registre
+d’analyse que sous une forme anonyme.
+
+12
+13
+14
+15
+16
 
 Introduit par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4945).
@@ -379,14 +389,9 @@ RS 741.56
 5
 
 741.57
+Art. 12
 
 Circulation routière
-
-3 Les données concernant des personnes impliquées dans un accident qui n’étaient
-
-pas au volant d’un véhicule à moteur ne peuvent être transférées dans le registre
-d’analyse que sous une forme anonyme.
-Art. 12
 
 Autorisation d’accès
 
@@ -412,7 +417,7 @@ les données saisies par ses soins;
 b.
 
 les données saisies par les organes de police cantonaux relatives aux accidents survenus dans le domaine relevant de la compétence du Centre de
-dommages du DDPS.16
+dommages du DDPS.17
 
 2 L’OFROU a uniquement accès au registre de saisie pour accomplir les tâches
 
@@ -446,14 +451,14 @@ après l’accident.
 
 qui doivent être détruites.
 
-16
+17
 
 6
 
 Introduit par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4945).
 
-Registre des accidents de la route
+Registre des accidents de la route. O
 
 Section 3
 
@@ -500,7 +505,7 @@ les données versées par ses soins dans le registre de saisie;
 b.
 
 les données relatives aux accidents survenus dans le domaine relevant de sa
-compétence.17
+compétence.18
 
 2 Les cantons ont accès aux données suivantes du registre d’analyse:
 
@@ -527,11 +532,11 @@ Analyse
 à la disposition de tiers pour leur propre analyse.
 1bis Le Centre de dommages du DDPS peut analyser les données aux fins prévues à
 
-l’art. 2, al. 2, let. b et d.18
+l’art. 2, al. 2, let. b et d.19
 2 Les cantons peuvent analyser les données en vertu de l’art. 16, al. 2.
 
-17
 18
+19
 
 Introduit par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4945).
@@ -561,17 +566,28 @@ c.
 les données du système d’information pour la gestion des routes et du trafic,
 afin d’évaluer le rôle joué par l’infrastructure.
 
+4 Les données du registre d’analyse peuvent être recoupées avec les données sui-
+
+vantes aux fins d’une analyse approfondie des conséquences et des coûts des accidents:
+a.
+
+les données de l’Office fédéral de la statistique (OFS);
+
+b.
+
+les données du service de centralisation des statistiques de l’assuranceaccidents.20
+
 Art. 18
 
 Recoupement avec d’autres données
 
 1 L’art. 5a, al. 4, let. b, de l’ordonnance du 23 août 2000 sur le registre des autori-
 
-sations de conduire19 régit les recoupements avec les données de FABER.
-2 L’art. 7, al. 2, let. b, de l’ordonnance du 3 septembre 2003 sur le registre MOFIS20
+sations de conduire21 régit les recoupements avec les données de FABER.
+2 L’art. 7, al. 2, let. b, de l’ordonnance du 3 septembre 2003 sur le registre MOFIS22
 
 régit les recoupements avec les données de MOFIS.
-3 L’art. 12, al. 2, de l’ordonnance du 18 octobre 2000 sur le registre ADMAS21 régit
+3 L’art. 12, al. 2, de l’ordonnance du 18 octobre 2000 sur le registre ADMAS23 régit
 
 les recoupements avec les données d’ADMAS.
 4 L’accès aux données du système d’information pour la gestion des routes et du
@@ -579,22 +595,58 @@ les recoupements avec les données d’ADMAS.
 trafic et l’utilisation de celles-ci sont régis par les bases légales suivantes:
 a.
 
-pour les géodonnées, la loi du 5 octobre 2007 sur la géoinformation22 et
-l’ordonnance du 21 mai 2008 sur la géoinformation23;
+pour les géodonnées, la loi du 5 octobre 2007 sur la géoinformation24 et
+l’ordonnance du 21 mai 2008 sur la géoinformation25;
 
 b.
 
 pour les données techniques relatives à l’infrastructure, la loi fédérale du
-8 mars 1960 sur les routes nationales24 et l’ordonnance du 7 novembre 2007
-sur les routes nationales25.
+8 mars 1960 sur les routes nationales26 et l’ordonnance du 7 novembre 2007
+sur les routes nationales27.
 
+5 L’art. 14a de la loi du 9 octobre 1992 sur la statistique fédérale régit les recoupe-
+
+ments avec les données de l’OFS.28
+
+20
+21
+22
+23
+24
+25
+26
+27
+28
+
+8
+
+Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7153).
+RS 741.53
+RS 741.56
+RS 741.55
+RS 510.62
+RS 510.620
+RS 725.11
+RS 725.111
+Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7153).
+
+Registre des accidents de la route. O
+
+741.57
+
+6 L’accès aux données du service de centralisation des statistiques de l’assurance-
+
+accidents et l’utilisation de ces données sont régis par l’ordonnance du DFI du
+15 août 1994 sur les statistiques de l’assurance-accidents29.30
 Art. 19
 
 Reprise de données de la statistique des accidents de
 la circulation routière
 
 Les données collectées dans le cadre de la statistique des accidents de la circulation
-routière en vertu de l’annexe de l’ordonnance du 30 juin 1993 sur les relevés statistiques26 sont reprises dans le registre d’analyse.
+routière en vertu de l’annexe de l’ordonnance du 30 juin 1993 sur les relevés statistiques31 sont reprises dans le registre d’analyse.
 Art. 20
 
 Destruction et archivage de données
@@ -605,27 +657,6 @@ plus utiles.
 2 L’OFROU propose aux Archives fédérales les données qui ne sont plus utiles et
 
 qui doivent être détruites.
-19
-20
-21
-22
-23
-24
-25
-26
-
-8
-
-RS 741.53
-RS 741.56
-RS 741.55
-RS 510.62
-RS 510.620
-RS 725.11
-RS 725.111
-RS 431.012.1
-
-Registre des accidents de la route
 
 Section 4
 
@@ -635,8 +666,6 @@ Art. 21
 
 Disposition transitoire
 
-741.57
-
 Les cantons peuvent saisir et annoncer en vertu de l’ancien droit les données relatives aux accidents de la route jusqu’au 31 décembre 2010.
 Art. 22
 
@@ -644,6 +673,15 @@ Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er juin 2010, sous réserve de l’al. 2.
 2 L’art. 7 entre en vigueur le 1er janvier 2011.
+
+29
+30
+31
+
+RS 431.835
+Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7153).
+RS 431.012.1
 
 9
 
