@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/132"
 title: "Verordnung vom 14. Februar 2007 über genetische Untersuchungen beim Menschen (GUMV)"
 short: "GUMV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 810.122.1
 
 (GUMV)
-vom 14. Februar 2007 (Stand am 1. Januar 2012)
+vom 14. Februar 2007 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8 Absätze 2 und 3 Buchstabe b, 12 Absatz 4 und 35 Absatz 1
@@ -178,7 +178,6 @@ Qualifikation des Laborpersonals
 
 Mindestens die Hälfte des mit Analysen beauftragten Laborpersonals muss sich
 ausweisen können über:
-a.
 
 7
 8
@@ -188,6 +187,9 @@ a.
 12
 13
 14
+15
+
+a.
 
 einen der folgenden Abschlüsse nach dem Berufsbildungsgesetz vom
 13. Dezember 200214 (BBG):
@@ -195,6 +197,12 @@ einen der folgenden Abschlüsse nach dem Berufsbildungsgesetz vom
 biomedizinischer Analytiker,
 2. eine Berufsausbildung als Laborantin oder Laborant EFZ (Biologie),
 3. einen gestützt auf Artikel 68 des BBG als gleichwertig mit den Abschlüssen nach den Ziffern 1 und 2 anerkannten ausländischen Berufsabschluss;
+
+b.
+
+ein abgeschlossenes Studium einer universitären Hochschule im Sinne von
+Artikel 3 Absatz 1 des Universitätsförderungsgesetzes vom 8. Oktober 199915
+oder einer staatlich anerkannten oder akkreditierten ausländischen Hoch-
 
 Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 (AS 2010 3829).
@@ -210,6 +218,7 @@ Aufgehoben durch Ziff. I der V vom 18. Aug. 2010, mit Wirkung seit 15. Sept. 201
 Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 (AS 2010 3829).
 SR 412.10
+SR 414.20
 
 3
 
@@ -217,13 +226,8 @@ SR 412.10
 
 Medizin und Menschenwürde
 
-b.
-
-ein abgeschlossenes Studium einer universitären Hochschule im Sinne von
-Artikel 3 Absatz 1 des Universitätsförderungsgesetzes vom 8. Oktober 199915
-oder einer staatlich anerkannten oder akkreditierten ausländischen Hochschule im Bereich der Chemie, der Biochemie, der Mikrobiologie oder der
+schule im Bereich der Chemie, der Biochemie, der Mikrobiologie oder der
 Biologie;
-
 c.
 
 ein abgeschlossenes Diplomstudium einer Fachhochschule im Sinne des
@@ -280,14 +284,13 @@ Geltungsdauer der Bewilligung
 
 Ablauf einzureichen. Es muss die Angaben nach Artikel 9 Absatz 2 enthalten oder
 bestätigen.
-15
+
 16
 17
 18
 
 4
 
-SR 414.20
 SR 414.71
 SR 811.11
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
@@ -779,13 +782,7 @@ Nachführung von Anhängen
 
 Das EDI kann die Anhänge entsprechend der internationalen oder der technischen
 Entwicklung nachführen. Es nimmt Nachführungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen
-Volkswirtschaftsdepartement vor.
-Art. 37
-
-Änderung bisherigen Rechts
-
-Die nachstehenden Verordnungen werden wie folgt geändert:
-…33
+Departement für Wirtschaft, Bildung und Forschung33 vor.
 
 29
 30
@@ -797,14 +794,21 @@ SR 172.010.1
 Fassung gemäss Ziff. I 2.6 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 Fassung gemäss Ziff. I 2.6 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 SR 172.010.1
-Die Änderungen können unter AS 2007 651 konsultiert werden.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 
 11
 
 810.122.1
-Art. 38
+Art. 37
 
 Medizin und Menschenwürde
+
+Änderung bisherigen Rechts
+
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…34
+Art. 38
 
 Übergangsbestimmung
 
@@ -812,7 +816,7 @@ Das BAG kann Laboratorien, die vor Inkrafttreten dieser Verordnung genetische
 Untersuchungen durchgeführt haben und die Anforderungen nach Artikel 6 Absätze
 1–3 und Artikel 7 nicht erfüllen, für höchstens drei Jahre eine Bewilligung erteilen,
 sofern sie den weiteren Bewilligungsvoraussetzungen genügen.
-Art. 38a34
+Art. 38a35
 
 Übergangsbestimmungen zur Änderung vom 18. August 2010
 
@@ -840,24 +844,26 @@ Inkrafttreten
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 
 34
+35
 
 12
 
+Die Änderungen können unter AS 2007 651 konsultiert werden.
 Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 (AS 2010 3829).
 
 Genetische Untersuchungen beim Menschen. V
 
 810.122.1
-Anhang 135
+Anhang 136
 (Art. 15 Abs. 1)
 
 Qualitätsmanagementsystem
 Europäische Norm ISO/IEC 17025:2005 (Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien) oder ISO 15189:2007 (Medizinische
-Laboratorien – besondere Anforderungen an die Qualität und Kompetenz).36
+Laboratorien – besondere Anforderungen an die Qualität und Kompetenz).37
 
-35
 36
+37
 
 Fassung gemäss Ziff. II der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 (AS 2010 3829).
@@ -871,15 +877,15 @@ Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 Medizin und Menschenwürde
 
-Anhang 237
+Anhang 238
 (Art. 15 Abs. 2)
 
 Externe Qualitätskontrolle
 Konzept QUALAB für Qualitätssicherung im medizinischen Labor (Version 1.1,
-1999)38 oder eine gleichwertige externe Qualitätskontrolle.
+1999)39 oder eine gleichwertige externe Qualitätskontrolle.
 
-37
 38
+39
 
 14
 
