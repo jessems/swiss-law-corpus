@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.211"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2012-08-01"
-source: "https://zh.odat.ch/cc/413.211-078.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/413.211-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21693"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -151,7 +151,9 @@ Die Präsidentin oder der Präsident kann für einzelne Geschäfte dem Gesamtkon
 
 ###### § 19 Zusammenarbeit
 
-Eltern mündiger Schülerinnen und Schüler werden auch ohne deren Zustimmung über wichtige Schulangelegenheiten informiert, sofern sie für den Unterhalt dieser Schülerinnen und Schüler aufkommen.
+Eltern volljähriger[^5]
+
+Schülerinnen und Schüler werden auch ohne deren Zustimmung über wichtige Schulangelegenheiten informiert, sofern sie für den Unterhalt dieser Schülerinnen und Schüler aufkommen.
 
 # 5. Schulbetrieb
 
@@ -161,11 +163,11 @@ Eltern mündiger Schülerinnen und Schüler werden auch ohne deren Zustimmung ü
 
 <sup>2</sup> Das Mittelschul- und Berufsbildungsamt entscheidet über die Umteilung, wenn keine Einigung erzielt werden kann. Massgebend sind dabei Kriterien wie das gewählte Profil, die Verbindungen mit öffentlichen Verkehrsmitteln oder das Alter der Schülerinnen und Schüler.
 
-# 6. Finanzen[^5]
+# 6. Finanzen[^6]
 
-###### § 20a[^5] Kostenbeitrag der Gemeinden
+###### § 20a[^6] Kostenbeitrag der Gemeinden
 
-<sup>1</sup> Die Beiträge gemäss § 31 Abs. 2 des Mittelschulgesetzes[^6] werden vom Mittelschul- und Berufsbildungsamt bei den für das Oberstufenschulwesen zuständigen Gemeinden erhoben.
+<sup>1</sup> Die Beiträge gemäss § 31 Abs. 2 des Mittelschulgesetzes[^7] werden vom Mittelschul- und Berufsbildungsamt bei den für das Oberstufenschulwesen zuständigen Gemeinden erhoben.
 
 <sup>2</sup> Bei der Berechnung der Freigrenze von 5 Prozent werden nur Schülerinnen und Schüler der öffentlichen Volks- und Mittelschulen berücksichtigt.
 
@@ -175,7 +177,7 @@ Eltern mündiger Schülerinnen und Schüler werden auch ohne deren Zustimmung ü
 
 <sup>5</sup> Die Bildungsdirektion erlässt Weisungen über die Berechnungsmodalitäten und den Verfahrensablauf.
 
-###### § 20b[^7] Entschädigung
+###### § 20b[^8] Entschädigung
 
 Die Bildungsdirektion regelt die Entschädigung für die Mitwirkung bei den Aufnahme- und Abschlussprüfungen an Mittelschulen.
 
@@ -183,7 +185,7 @@ Die Bildungsdirektion regelt die Entschädigung für die Mitwirkung bei den Aufn
 
 ###### § 21 Professortitel
 
-Lehrpersonen kantonaler Mittelschulen, denen der Regierungsrat gestützt auf § 197 des Unterrichtsgesetzes[^8] den Titel einer Professorin oder eines Professors verliehen hat, können diesen weiterhin führen.
+Lehrpersonen kantonaler Mittelschulen, denen der Regierungsrat gestützt auf § 197 des Unterrichtsgesetzes[^9] den Titel einer Professorin oder eines Professors verliehen hat, können diesen weiterhin führen.
 
 ###### § 22 Zugehörigkeit zum Gesamtkonvent
 
@@ -201,8 +203,9 @@ Diese Verordnung tritt auf Beginn des Frühlingssemesters 2000 in Kraft.
 [^2]: Fassung gemäss RRB vom 18. Juni 2003 (OS 58, 152). In Kraft seit 1. Juli 2003.
 [^3]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 230; ABl 2012, 1053). In Kraft seit 1. August 2012.
 [^4]: LS 413.111.
-[^5]: Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
-[^6]: LS 413.21.
-[^7]: Eingefügt durch RRB vom 25. Mai 2005 (OS 60, 166). In Kraft seit 1. Mai 2005.
-[^8]: Aufgehoben.
-[^9]: Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
+[^5]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 607; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^6]: Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
+[^7]: LS 413.21.
+[^8]: Eingefügt durch RRB vom 25. Mai 2005 (OS 60, 166). In Kraft seit 1. Mai 2005.
+[^9]: Aufgehoben.
+[^10]: Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
