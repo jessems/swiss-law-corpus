@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/102127/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/102162/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -85,9 +85,84 @@ biais d'une réglementation.
 
 (SAP) décide si le service social satisfait à ces exigences.
 
-Art. 4 [Teneur du 22. 11. 2011]
+Art. 3a [Introduit le 2. 11. 2011]
+Personnel spécialisé des services sociaux
+1. Généralités
+Sont considérés comme personnel spécialisé les travailleurs sociaux et travailleuses sociales ainsi que le
+personnel de direction des services sociaux.
+Art. 3b [Introduit le 2. 11. 2011]
+2. Travailleurs sociaux et travailleuses sociales
+1 Sont considérées comme travailleurs sociaux et travailleuses sociales les personnes qui accomplissent
+
+les tâches définies à l'article 3c et disposent d'une formation reconnue en travail social ou en éducation
+sociale accomplie dans une université, une haute école spécialisée, une école supérieure ou une école
+professionnelle, ainsi que les personnes qui suivent une telle formation en cours d'emploi.
+2 Dans des cas particuliers justifiés, sont également considérées comme travailleurs sociaux et
+
+travailleuses sociales les personnes titulaires d'un autre diplôme de niveau tertiaire, à condition que le
+contenu de la formation soit en lien manifeste avec le travail social et qu'elle soit reconnue comme
+équivalente par l'OAS. Celui-ci peut lier la reconnaissance à des exigences en matière de formation
+continue.
+3 La connaissance de la méthodologie du travail social, du droit de l'aide sociale, du droit des assurances
+
+sociales et du droit de la protection de l'enfant et de l'adulte ainsi que les stages effectués sont notamment
+des critères d'appréciation.
+4 Sont également considérées comme travailleurs sociaux et travailleuses sociales les personnes ne
+
+bénéficiant pas de la formation requise qui
+a
+
+étaient employées par une commune au 1er janvier 2002 et
+
+b
+
+peuvent attester d'au moins trois ans d'expérience pratique dans un service social dans le
+domaine du conseil et de l'encadrement ainsi que de 120 heures de cours de perfectionnement
+au minimum, entre le 1er janvier 1995 et le 1er janvier 2005.
+
+Art. 3c [Introduit le 2. 11. 2011]
+3. Tâches des travailleurs sociaux et travailleuses sociales
+1 Le travailleur social ou la travailleuse sociale
+
+a
+
+assume la responsabilité principale de la gestion des cas;
+
+b
+
+conseille et encadre les personnes sollicitant de l'aide;
+
+c
+
+examine leur situation personnelle et économique;
+
+d
+
+fixe avec elles des objectifs individuels par voie de convention;
+
+e
+
+assume des tâches dans le cadre de la CII;
+
+f
+
+ordonne des mesures;
+
+g
+
+décide des prestations;
+
+h
+
+remplit des tâches relevant de la législation spéciale, notamment dans le domaine de la
+protection de l'enfant et de l'adulte ainsi que dans celui de la surveillance du placement d'enfants.
+
+2 Des tâches liées à la gestion des cas peuvent être déléguées au personnel administratif dès lors qu'elles
+
+ne requièrent pas de conseil spécialisé ni d'encadrement régulier.
+Art. 4 [Teneur du 2. 11. 2011]
 Commission pour la politique sociale et la politique de couverture du minimum vital
-1. Objectifs [Teneur du 22. 11. 2011]
+1. Objectifs [Teneur du 2. 11. 2011]
 1 La commission conseille le Conseil-exécutif, l'administration et les communes dans le cadre de la mise
 
 en œuvre de la loi sur l'aide sociale et axe son activité sur une politique sociale et une politique de
@@ -96,6 +171,7 @@ couverture du minimum vital applicables à l'échelle du canton.
 
 transversalité de la législation sur l'aide sociale avec d'autres domaines juridiques et politiques ayant une
 influence directe ou indirecte sur les conditions d'existence de la population, notamment les législations
+
 sur la formation, les impôts et le marché du travail.
 Art. 5 [Teneur du 2. 11. 2011]
 2. Tâches [Teneur du 2. 11. 2011]
@@ -163,7 +239,6 @@ Art. 8 [Teneur du 2. 11. 2011]
 Concepts et normes de calcul [Teneur du 21. 9. 2005]
 Les concepts et normes de calcul de l'aide sociale édictés par la Conférence suisse des institutions
 d'action sociale (normes CSIAS, 4e édition d'avril 2005 avec les compléments 12/05, 12/07, 12/08 et
-
 12/10) [Les normes CSIAS peuvent être obtenues auprès de la Conférence suisse des institutions d'action
 sociale, Monbijoustrasse 22, case postale, 3000 Berne 14.] ont force obligatoire pour l'exécution de l'aide
 sociale individuelle, pour autant que la LASoc et la présente ordonnance n'en disposent pas autrement.
@@ -173,6 +248,7 @@ Suppléments d'intégration
 
 révolus ont droit à un supplément minimal d'intégration de 100 francs par mois dès lors qu'elles prouvent
 ne pas être en mesure de fournir une prestation d'intégration.
+
 2 Les personnes dans le besoin sans activité lucrative ayant achevé l'école obligatoire ou ayant 16 ans
 
 révolus ont droit à un supplément d'intégration pour personnes sans activité lucrative de
@@ -235,7 +311,6 @@ d'intégration au sens de l'article 8a, alinéa 2, lettre c. [Teneur du 27. 10. 
 
 revenu à prendre en compte. [Introduit le 17. 1. 2007]
 Art. 8e [Introduit le 21. 9. 2005]
-
 2. Montant
 1 La franchise s'élève à 200 francs par mois jusqu'à un taux d'occupation de 20 pour cent et augmente de
 
@@ -308,13 +383,13 @@ Saisie de revenu
 Lorsqu'une personne tributaire de l'aide sociale fait l'objet d'une saisie de revenu, le montant de l'aide
 matérielle est calculé sur la base du minimum vital prescrit par le droit sur la poursuite pour dettes et la
 faillite s'il est inférieur au montant prévu par les normes CSIAS.
-
 Art. 10
 Règlement de dettes
 1 En principe, aucune aide matérielle n'est allouée pour le règlement de dettes.
 2 Si le règlement de dettes permet de pallier ou d'éviter une situation de dénuement existante ou
 
 imminente, il peut, exceptionnellement, être pris en compte dans le calcul de l'aide matérielle.
+
 Art. 10a [Introduit le 2. 11. 2011]
 Hypothèque légale
 Il n'existe pas d'obligation d''inscrire une hypothèque légale au registre foncier au sens de l'article 34,
@@ -383,12 +458,12 @@ paraît disproportionné compte tenu de la situation financière et personnelle.
 
 2.2 Compétence
 Art. 11d [Introduit le 2. 11. 2011]
-
 Domicile
 La commune dans laquelle la personne dans le besoin a déposé ses papiers est, sauf preuve contraire,
 réputée commune de domicile.
 Art. 12
 Commune de séjour
+
 1 Est considérée comme commune de séjour compétente au sens de l'article 46, alinéa 2 LASoc [RSB
 
 860.1] la commune dans laquelle la personne s'est trouvée en situation de dénuement.
@@ -441,7 +516,6 @@ Art. 18
 2 La commune ou corporation bourgeoise est tenue de payer des contributions de biens de bourgeoisie
 
 dès l'extinction de l'aide sociale bourgeoise.
-
 3 Le retour à l'aide sociale bourgeoise est exclu.
 
 Art. 19
@@ -449,6 +523,7 @@ Art. 19
 1 L'OAS peut retirer le droit d'exercer l'aide sociale bourgeoise à une commune ou corporation bourgeoise
 
 si, en dépit d'avertissements, celle-ci manque à ses devoirs ou ne satisfait pas aux exigences légales.
+
 2 Le retrait entraîne les mêmes conséquences que la renonciation.
 
 Art. 20 [Teneur du 21. 9. 2005]
@@ -508,7 +583,6 @@ dans le domaine de la sécurité.
 2 Ils doivent disposer des connaissances juridiques requises, en particulier dans le domaine de l'aide
 
 sociale et du droit de la procédure.
-
 Art. 23b [Introduit le 2. 11. 2011]
 Mandat d'inspection sociale
 1 Les mandats d'inspection sociale sont établis en la forme écrite.
@@ -579,13 +653,15 @@ subventions cantonales (LCSu) [RSB 641.1] et par l'ordonnance du 23 mars 1994 su
 cantonales (OCSu) [RSB 641.111].
 Art. 25a [Introduit le 2. 11. 2011]
 Coûts des soins en mode résidentiel
-
 1. Contribution du canton
 1 L'Office des personnes âgées et handicapées (OPAH) rémunère les fournisseurs de prestations pour
 
 les soins résidentiels qui ne sont pas couverts par les assurances sociales ni par les bénéficiaires de
-prestations et qui sont prodigués à des personnes domiciliées dans le canton de Berne:
-CHF
+prestations et qui sont prodigués à des personnes domiciliées dans le canton de Berne comme suit:
+[Teneur du 29. 5. 2013]
+
+CHF par jour
+
 a
 
 degré de soins 1
@@ -602,61 +678,61 @@ c
 
 degré de soins 3
 
-2.80
+3.45
 
 d
 
 degré de soins 4
 
-14.45
+15.30
 
 e
 
 degré de soins 5
 
-26.10
+27.15
 
 f
 
 degré de soins 6
 
-37.75
+39.00
 
 g
 
 degré de soins 7
 
-49.40
+50.90
 
 h
 
 degré de soins 8
 
-61.05
+62.75
 
 i
 
 degré de soins 9
 
-72.70
+74.60
 
 k
 
 degré de soins 10
 
-84.35
+86.45
 
 l
 
 degré de soins 11
 
-96.00
+98.35
 
 m
 
 degré de soins 12
 
-107.65
+110.20
 
 2 Les factures établies par les fournisseurs de prestations doivent comporter les indications suivantes:
 
@@ -715,7 +791,6 @@ Art. 25d [Introduit le 2. 11. 2011]
 
 mesure de leur capacité financière.
 2 La participation ne doit pas dépasser le pourcentage fixé à l'article 25a, alinéa 5 LAMal.
-
 3 Les bénéficiaires de prestations sont exemptés de participer aux coûts jusqu'à concurrence d'un revenu
 
 déterminant de 50 000 francs.
@@ -789,6 +864,7 @@ Art. 31
 Essais-pilotes
 La SAP ou, avec son autorisation, les communes peuvent expérimenter des formes particulières de
 rétribution des prestations dans le cadre d'essais ou de projets-pilotes.
+
 4. Compensation des charges (art. 78 à 83 LASoc)
 4.1 Charges du canton
 Art. 32
@@ -852,10 +928,10 @@ Art. 32c [Introduit le 2. 11. 2011]
 3. Montant admis à la compensation des charges
 L'OAS porte à la compensation des charges les dépenses engagées au sens des articles 32a et 32b ainsi
 que les rémunérations versées aux tiers mandatés pour effectuer des inspections sociales.
-
 4.2 Charges des communes
 Art. 33
 Aide matérielle
+
 1 Les prestations de l'aide sociale matérielle allouées aux personnes dans le besoin sont admises à la
 
 compensation des charges pour autant qu'elles aient été versées conformément aux dispositions légales
@@ -922,18 +998,27 @@ Art. 34
 Frais de traitement et de perfectionnement
 1 Les dépenses consenties par les communes pour les frais de traitement et de perfectionnement du
 
-personnel spécialisé ainsi que pour les frais de traitement du personnel administratif employés par les
-services sociaux sont portées à la compensation des charges sur une base forfaitaire.
-2 Le forfait par poste de personnel spécialisé approuvé est de 183 900 francs [Teneur du 27. 3. 2012] . Il est
+personnel spécialisé et du personnel administratif employés par les services sociaux dans le domaine de
+l'aide sociale individuelle [Teneur du 19. 9. 2012] sont portées à la compensation des charges sur une base
+forfaitaire. [Teneur du 2. 11. 2011]
+2 Les forfaits par poste approuvé sont les suivants: [Teneur du 2. 4. 2013]
 
-réduit de 22 900 francs [Teneur du 27. 3. 2012] pour le personnel spécialisé suivant une formation en cours
-d'emploi. [Teneur du 4. 3. 2009]
-3 La SAP adapte les forfaits le 1er janvier en fonction de l'évolution des salaires du personnel cantonal
+a
 
-arrêtée annuellement par le Conseil-exécutif. [Teneur du 21. 9. 2005]
-4 Le forfait couvre les frais de traitement et de perfectionnement du personnel spécialisé ainsi que les
+travailleurs sociaux et travailleuses sociales 129 900 francs
 
-frais de traitement du personnel administratif qui lui est subordonné. [Teneur du 21. 9. 2005]
+b
+
+personnel administratif 108 000 francs
+
+3 Le forfait est réduit de 22 900 francs [Teneur du 2. 4. 2013] pour les travailleurs sociaux et travailleuses
+
+sociales suivant une formation en cours d'emploi. [Teneur du 2. 11. 2011]
+4 Un montant par poste approuvé de travailleur social ou de travailleuse sociale équivalant à dix pour cent
+
+du forfait prévu à l'alinéa 2, lettre a peut être porté à la compensation des charges pour le personnel de
+direction. [Teneur du 2. 11. 2011]
+
 5 Les montants effectivement versés au personnel spécialisé au titre d'allocations pour enfants et
 
 d'allocations d'entretien sont admis à la compensation des charges en sus des forfaits.
@@ -942,89 +1027,86 @@ Stagiaires
 Les dépenses effectives consenties pour les frais de traitement des personnes accomplissant un stage
 dans un service social dans le cadre d'une formation sociale spécialisée sont admis à la compensation des
 charges.
-Art. 36
-Personnel spécialisé
-1 Sont considérées comme personnel spécialisé les personnes qui, dans un service social, conseillent ou
+Art. 36 [Teneur du 2. 11. 2011]
+Détermination des forfaits [Teneur du 2. 11. 2011]
+La SAP adapte les forfaits selon l'article 34, alinéa 2 le 1er janvier en fonction de l'évolution des salaires
+du personnel cantonal arrêtée annuellement par le Conseil-exécutif.
+Art. 36a [Introduit le 2. 11. 2011]
+Personnel administratif
+1 Sont considérées comme personnel administratif les personnes qui accomplissent des tâches
 
-encadrent la clientèle et disposent d'une formation en travail social ou en pédagogie sociale accomplie
-dans une université, une école spécialisée, une école supérieure spécialisée ou une haute école
-spécialisée, ainsi que les personnes qui suivent une telle formation en cours d'emploi. Le personnel
-spécialisé d'un service de tutelle est assimilé à celui d'un service social.
-2 Dans des cas particuliers justifiés, sont également considérées comme personnel spécialisé les
+administratives pour le service social et y sont rattachées au niveau organisationnel.
+2 Dans des cas dûment motivés, l'OAS peut admettre à la compensation des charges les frais de
 
-personnes titulaires d'un autre diplôme de niveau tertiaire, à condition que le contenu de la formation soit
-en lien manifeste avec le travail social et qu'elle soit reconnue comme équivalente par l'OAS. Celui-ci peut
-lier la reconnaissance à des exigences en matière de formation continue. [Teneur du 27. 10. 2010]
-3 La connaissance de la méthodologie du travail social, du droit de l'aide sociale, du droit des assurances
-
-sociales et du droit de la protection de l'adulte et de l'enfant ainsi que les stages effectués sont notamment
-des critères d'appréciation. [Teneur du 27. 10. 2010]
-4 Sont également considérées comme personnel spécialisé les personnes ne bénéficiant pas de la
-
-formation requise qui [Ancien alinéa 2]
-a
-
-sont employées par une commune au 1er janvier 2002 et
-
-b
-
-peuvent attester d'au moins trois ans d'expérience pratique dans un service social dans le
-domaine du conseil et de l'encadrement ainsi que de 120 heures de cours de perfectionnement
-au minimum entre le 1er janvier 1995 et le 1er janvier 2005.
-
-Les personnes satisfaisant aux conditions fixées à la lettre b après le 1er janvier 2005 ne sont pas
-considérées comme personnel spécialisé.
-Art. 37
-Personnel de direction
-1 Les dépenses consenties par les communes pour les frais de traitement et de perfectionnement du
-
-personnel de direction des services sociaux ne sont pas admises à la compensation des charges.
-2 Si la direction du service social est assurée par le personnel spécialisé, une somme forfaitaire
-
-déterminée en fonction de la taille du service social est décomptée au moment de la fixation du nombre de
-postes.
+traitement et de perfectionnement de membres du personnel administratif non rattachés au service social
+au niveau organisationnel.
+Art. 37 [Teneur du 2. 11. 2011]
+Compensation des charges selon la nouvelle répartition des tâches [Teneur du 2. 11. 2011]
+Conformément à l'article 29b de la loi du 27 novembre 2000 sur la péréquation financière et la
+compensation des charges (LPFC) [RSB 631.1], les coûts supplémentaires générés pour le canton par
+l'article 34, alinéa 4 en raison d'une nouvelle répartition des tâches sont portés à la compensation des
+charges par la SAP.
 Art. 38 [Teneur du 20. 10. 2004]
 Fixation du nombre de postes
-1 L'OAS fixe au début de chaque année civile le nombre de postes de personnel spécialisé pour lesquels
+1 L'OAS fixe au début de chaque année civile le nombre de postes de personnel spécialisé et de
 
-un forfait peut être porté à la compensation des charges.
+personnel administratif nécessaires dans le domaine de l'aide sociale individuelle et [Teneur du 19. 9. 2012]
+pour lesquels un forfait peut être porté à la compensation des charges. [Teneur du 2. 11. 2011]
 2 Les organes responsables des services sociaux soumettent le plan des postes à l'OAS pour approbation
 
 à fin septembre au plus tard pour l'année suivante et fournissent les indications nécessaires à l'évaluation
 du besoin.
 3 L'OAS examine le plan des postes documenté par les organes responsables des services sociaux et
 
-évalue le besoin en tenant compte du nombre de cas pris en charge, de sa composition et de son
-évolution, ainsi que des particularités régionales.
-4 Est considérée comme valeur indicative pour une charge de travail raisonnable la prise en charge de 80
+évalue le besoin dans le domaine de l'aide sociale individuelle [Teneur du 19. 9. 2012] en tenant compte du
+nombre de cas pris en charge, de sa composition et de son évolution, ainsi que des particularités
+régionales.
+4 ... [Abrogé le 2. 11. 2011]
+5 ... [Abrogé le 2. 11. 2011]
 
-à 100 cas par poste de personnel spécialisé et par année. Si le nombre de cas est dépassé, l'OAS peut,
-sur demande de la commune concernée et après examen de la situation globale, accorder une
-augmentation du nombre de postes. S'il est inférieur, l'OAS peut réduire le nombre de postes déterminant
-
-pour l'admission à la compensation des charges.
-5 La détermination de l’effectif en personnel spécialisé dépend du pourcentage de postes de personnel
-
-administratif dont dispose le service social. Un minimum de 50 pour cent de postes de personnel
-administratif est attribué à chaque poste de personnel spécialisé. [Teneur du 4. 3. 2009]
-Art. 39
-... [Abrogé le 20. 10. 2004]
-Art. 40 [Teneur du 27. 10. 2010]
-Suppression ou réduction du forfait
-1 Les forfaits sont réduits au prorata des frais des traitements versés au personnel spécialisé ou au
-
-personnel administratif dès lors que les postes approuvés ou attribués ne sont pas ou que partiellement
-occupés. Les réductions sont opérées en proportion des pourcentages de postes non occupés.
-2 Les forfaits peuvent également être réduits si
+Art. 38a [Introduit le 2. 11. 2011]
+Calcul des postes
+1 Est considéré comme valeur indicative pour une charge de travail raisonnable le traitement de
 
 a
 
-le personnel spécialisé ne satisfait pas aux qualifications requises, ou si
+80 à 100 cas par travailleur social ou travailleuse sociale et par année,
 
 b
 
+160 à 200 cas par poste de personnel administratif et par année.
+
+2 ... [Abrogé le 19. 9. 2012]
+3 Dans le domaine de l'aide sociale, la proportion de cas de consultations préventives et d'aide à
+
+l'insertion admis à la preuve du besoin est limitée à 20 pour cent dans les agglomérations et à 33,3 pour
+cent dans les régions rurales.
+
+4 Le calcul des postes dans le domaine de la collaboration interinstitutionnelle est fixé par l'OAS sur la
+
+base d'une planification cantonale.
+Art. 39
+... [Abrogé le 20. 10. 2004]
+Art. 40 [Teneur du 19. 9. 2012]
+Suppression ou réduction du forfait
+1 Les forfaits sont réduits ou supprimés si
+
+a
+
+les postes autorisés ne sont pas occupés;
+
+b
+
+un travailleur social ou une travailleuse sociale ne satisfait pas aux qualifications requises;
+
+c
+
 les postes sont financés par des fonds de tiers.
 
+2 Les forfaits sont réduits ou supprimés proportionnellement au nombre de postes affectés au domaine de
+
+l'aide sociale individuelle d'une part et à la mise en oeuvre du droit de la protection de l'enfant et de l'adulte
+d'autre part.
 Art. 40a [Introduit le 2. 11. 2011]
 Registre du personnel des services sociaux
 1 Les services sociaux annoncent les personnes pour lesquelles leurs organismes responsables font
@@ -1055,9 +1137,12 @@ diplôme obtenu ou formation en cours suivie par les travailleurs sociaux et les
 sociales.
 
 3 L'OAS tient un registre des personnes employées par les services sociaux.
-4 Le registre a pour unique but de contrôler si les conditions requises pour l'imputation de leurs frais de
+4 Le registre sert uniquement au contrôle du respect des conditions requises d'une part pour l'imputation
 
-traitement à la compensation des charges sont remplies.
+des frais de traitement de ces personnes à la compensation des charges et d'autre part pour le versement
+d'indemnités concernant les frais de traitement en application de l'ordonnance du 19 septembre 2012 sur
+la collaboration des services communaux avec les autorités de protection de l'enfant et de l'adulte et
+l'indemnisation des communes (OCInd) [RSB 213.318]. [Teneur du 19. 9. 2012]
 Art. 41
 Autres charges
 1. avec autorisation [Teneur du 20. 10. 2004]
@@ -1077,10 +1162,10 @@ l'institution dans le cadre d'une formation spécialisée. [Teneur du 20. 10. 20
 Art. 41a [Introduit le 20. 10. 2004]
 2. sans autorisation
 Sont considérés comme dépenses admises à la compensation des charges découlant de la législation
-spéciale les remboursements au sens de la législation sur l'exécution des peines et des mesures ainsi que
-sur la privation de liberté à des fins d'assistance et les dépenses résultant de la législation sur l'aide au
 
-recouvrement et l'avance de contributions d'entretien.
+spéciale les remboursements au sens de la législation sur l'exécution des peines et des mesures ainsi que
+[Teneur du 19. 9. 2012] les dépenses résultant de la législation sur l'aide au recouvrement et l'avance de
+contributions d'entretien.
 Art. 41b [Introduit le 2. 11. 2011]
 Evaluation de l'efficience des services sociaux
 1 Les facteurs structurels suivants sont déterminants pour calculer le bonus ou le malus respectivement
@@ -1153,10 +1238,10 @@ Comptabilité
 
 de l'Office des affaires communales et de l'organisation du territoire (OACOT) sur la gestion financière des
 communes.
+
 2 Les adaptations des directives de l'OACOT en matière de comptabilisation de l'aide sociale sont
 
 effectuées d'entente avec l'OAS.
-
 Art. 44
 Données à fournir
 1 Les communes sont tenues de fournir à l'OAS avant la fin du mois de mars de chaque année les
@@ -1213,9 +1298,9 @@ Art. 48
 Modification d'un acte législatif
 Ne concerne que le texte allemand.
 Art. 49
+
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
-
 1. ordonnance du 28 juin 1995 sur le tarif des prestations médicales à la charge des autorités
 sociales (tarif médical social; RSB 811.923),
 2. ordonnance du 28 juin 1978 portant exécution de la loi fédérale sur la compétence en matière
@@ -1276,9 +1361,9 @@ Annexe 2 [Introduite le 2. 11. 2011]
 à l'article 41b, alinéa 4
 Calcul du bonus et du malus (art. 41b)
 Esta = 843 * (Péta) + 7892 * (PPCa) + 7 * (Dpopa) – 38
+
 (Effa en moyenne sur trois ans) < (Esta en moyenne sur trois ans) * 0.7 = bonus
 (Effa en moyenne sur trois ans) > (Esta en moyenne sur trois ans) * 1.3 = malus
-
 Dpopa Densité de population dans la région du service social a
 Effa
 
@@ -1346,7 +1431,6 @@ au 31 décembre 2010 au plus tard pour les personnes entrées en Suisse jusqu'au
 
 4.3.2009 O
 ROB 09–31; en vigueur dès le 1. 1. 2009
-
 1.7.2009 O
 ROB 09–73; en vigueur dès le 1. 8. 2009
 14.10.2009 Oi
@@ -1361,7 +1445,7 @@ ROB 10–100; en vigueur dès le 1. 1. 2011
 1.3.2011 O
 ROB 11–26; en vigueur dès le 1. 1. 2011
 2.11.2011 O
-ROB 11–132; en vigueur dès le 1. 1. 2012 et le 1. 4. 2012 (art. 25c et 25d)
+ROB 11–132; en vigueur dès le 1. 1. 2012, le 1. 4. 2012 (art. 25c et 25d) et le 1. 1. 2013 [ROB 12–9]
 Disposition transitoire
 En 2012, l'OAS verse aux communes disposant de leur propre service d'inspection sociale un forfait de
 128 200 francs pour les frais de traitement par poste imputable.
@@ -1382,3 +1466,10 @@ Entrée en vigueur
 sur les publications officielles (LPO) [RSB 103.1] (publication extraordinaire).
 27.3.2012 O
 ROB 12–31; en vigueur dès le 1. 1. 2012
+19.9.2012 O
+ROB 12–78 (art. 19); O sur la collaboration des services communaux avec les autorités de protection de
+l'enfant et de l'adulte et l'indemnisation des communes (OCInd); en vigueur dès le 1. 1. 2013
+2.4.2013 O
+ROB 13–35; en vigueur dès le 1. 1. 2013
+29.5.2013 O
+ROB 13–44; en vigueur dès le 1. 1. 2013

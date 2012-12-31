@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/102127/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/102162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -83,6 +83,78 @@ Fachleuten gewährleistet werden.
 
 diesen Anforderungen genügt.
 
+Art. 3a [Eingefügt am 2. 11. 2011]
+Fachpersonal des Sozialdienstes
+1. Allgemeines
+Als Fachpersonal gelten die Sozialarbeiterinnen und Sozialarbeiter sowie das leitende Personal des
+Sozialdienstes.
+Art. 3b [Eingefügt am 2. 11. 2011]
+2. Sozialarbeiterinnen und Sozialarbeiter
+1 Als Sozialarbeiterinnen und Sozialarbeiter gelten Personen, die Aufgaben gemäss Artikel 3c erfüllen und
+
+über eine abgeschlossene und anerkannte Ausbildung in Sozialarbeit oder Sozialpädagogik an einer
+Hochschule, Fachhochschule, Höheren Fachschule oder Fachschule verfügen, sowie Personen, die eine
+solche Ausbildung berufsbegleitend absolvieren.
+2 In begründeten Einzelfällen gelten auch Personen als Sozialarbeiterinnen und Sozialarbeiter, die eine
+
+andere Ausbildung auf Tertiärstufe mit einem klaren inhaltlichen Bezug zu sozialer Arbeit abgeschlossen
+haben, wenn die Ausbildung vom SOA als gleichwertig anerkannt wird. Das SOA kann die Anerkennung
+mit Auflagen zur Weiterbildung verbinden.
+3 Als Beurteilungskriterien gelten insbesondere Kenntnisse in der Methodik sozialer Arbeit, im Sozialhilfe-,
+
+Sozialversicherungs-, Erwachsenen- und Kindesschutzrecht sowie absolvierte Ausbildungspraktika.
+4 Ebenfalls als Sozialarbeiterinnen und Sozialarbeiter gelten Personen ohne die erforderliche
+
+Fachausbildung, die
+a
+
+am 1. Januar 2002 bei einer Gemeinde tätig waren und
+
+b
+
+sich zwischen dem 1. Januar 1995 und dem 1. Januar 2005 über mindestens drei Jahre
+erfolgreiche praktische Tätigkeit in Beratung und Betreuung in einem Sozialdienst sowie über
+mindestens 120 Lektionen fachliche Weiterbildung ausweisen können.
+
+Art. 3c [Eingefügt am 2. 11. 2011]
+3. Aufgaben der Sozialarbeiterinnen und Sozialarbeiter
+1 Die Sozialarbeiterin oder der Sozialarbeiter
+
+a
+
+trägt die Hauptverantwortung für die Fallführung,
+
+b
+
+berät und betreut hilfesuchende Personen,
+
+c
+
+klärt die persönlichen und wirtschaftlichen Verhältnisse ab,
+
+d
+
+legt individuelle Ziele mit der hilfesuchenden Person in einer Zielvereinbarung fest,
+
+e
+
+nimmt Aufgaben im Rahmen der IIZ wahr,
+
+f
+
+ordnet Massnahmen an,
+
+g
+
+verfügt Leistungen,
+
+h
+
+erfüllt Aufgaben nach der besonderen Gesetzgebung, namentlich im Bereich des Erwachsenenund Kindesschutzes und im Bereich der Pflegekinderaufsicht.
+
+2 Aufgaben der Fallführung können an das Administrativpersonal delegiert werden, soweit keine
+
+regelmässige fachliche Beratung und Betreuung erforderlich ist.
 Art. 4 [Fassung vom 2. 11. 2011]
 Kommission für Sozial- und Existenzsicherungspolitik
 1. Ziele
@@ -96,6 +168,7 @@ Sozialhilfegesetzgebung mit anderen Rechts- und Politikbereichen, die direkte od
 Auswirkungen auf die Existenzsicherung der Bevölkerung haben, namentlich die Bildungs-, Steuer- oder
 Arbeitsmarktgesetzgebung.
 Art. 5 [Fassung vom 2. 11. 2011]
+
 2. Aufgaben
 Die Kommission
 a
@@ -161,7 +234,6 @@ Organisations- und Geschäftsreglement geregelt.
 2.1 Wirtschaftliche Hilfe
 Art. 8 [Fassung vom 2. 11. 2011]
 Ausrichtung und Bemessung der wirtschaftlichen Hilfe
-
 Die Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der Schweizerischen Konferenz für
 Sozialhilfe (SKOS-Richtlinien) [Die SKOS-Richtlinien können bei der Schweizerischen Konferenz für Sozialhilfe, Monbijoustrasse 22, Postfach, 3000 Bern 14, bezogen werden.] in der Fassung der vierten überarbeiteten
 Ausgabe vom April 2005 mit den Ergänzungen 12/05, 12/07, 12/08 und 12/10 sind für den Vollzug der
@@ -232,7 +304,6 @@ Anspruch auf eine Integrationszulage gemäss Artikel 8a Absatz 2 Buchstabe c. [F
 3 Der Einkommensfreibetrag wird bei der Berechnung, ob eine Bedürftigkeit vorliegt, als Abzug vom
 
 anrechenbaren Einkommen berücksichtigt. [Eingefügt am 17. 1. 2007]
-
 Art. 8e [Eingefügt am 21. 9. 2005]
 2. Bemessung
 1 Der Freibetrag beträgt bis zu einem Beschäftigungsgrad von 20 Prozent 200 Franken pro Monat und
@@ -305,7 +376,6 @@ Krankenpflegeversicherung, welche die ordentliche Prämienverbilligung und den B
 direkt dem Krankenversicherer aus.
 Art. 9
 Einkommenspfändung
-
 Die wirtschaftliche Hilfe wird bei einer laufenden Einkommenspfändung nach dem betreibungsrechtlichen
 Existenzminimum bemessen, sofern dieses unter dem Ansatz der SKOS-Richtlinien liegt.
 Art. 10
@@ -316,6 +386,7 @@ Schuldentilgung
 getilgt werden, wenn dadurch eine bestehende oder drohende Notlage behoben oder vermieden werden
 kann.
 Art. 10a [Eingefügt am 2. 11. 2011]
+
 Gesetzliche Grundpfandrechte
 Keine Verpflichtung gemäss Artikel 34 Absatz 4 SHG zur Eintragung eines gesetzlichen
 Grundpfandrechts besteht, wenn
@@ -390,6 +461,7 @@ Aufenthaltsgemeinde
 1 Als Aufenthaltsgemeinde gemäss Artikel 46 Absatz 2 SHG [BSG 860.1] zuständig ist diejenige
 
 Gemeinde, in der die Bedürftigkeit aufgetreten ist.
+
 2 Die Zuständigkeit der Aufenthaltsgemeinde bleibt bestehen, bis ein Wohnsitz oder neuer Aufenthalt
 
 begründet wird oder bis die Wohnsitzgemeinde Hilfe zu gewähren imstande ist. Die Unterbringung in einer
@@ -438,7 +510,6 @@ Art. 18
 1 Der Rücktritt von der burgerlichen Sozialhilfe erfolgt durch Abgabe einer entsprechenden Erklärung an
 
 das SOA.
-
 2 Mit dem Rücktritt wird die Burgergemeinde und die burgerliche Korporation burgergutsbeitragspflichtig.
 3 Die Wiederaufnahme der burgerlichen Sozialhilfe nach dem Rücktritt ist nicht zulässig.
 
@@ -451,6 +522,7 @@ burgerlichen Sozialhilfe nach vorgängiger Mahnung entziehen.
 2 Die Folgen des Entzugs sind die gleichen wie beim Rücktritt.
 
 Art. 20 [Fassung vom 21. 9. 2005]
+
 Burgergutsbeiträge
 1. Beitrags- und Bemessungsperiode
 1 Das SOA setzt die Burgergutsbeiträge jeweils für eine vierjährige Beitragsperiode fest.
@@ -514,9 +586,9 @@ im Sicherheitsbereich.
 und des Verfahrensrechts.
 Art. 23b [Eingefügt am 2. 11. 2011]
 Sozialinspektionsauftrag
-1 Aufträge für Sozialinspektionen werden schriftlich erteilt. 2 Sie müssen namentlich folgende Angaben
+1 Aufträge für Sozialinspektionen werden schriftlich erteilt.
+2 Sie müssen namentlich folgende Angaben enthalten:
 
-enthalten:
 a
 
 die erforderlichen Personendaten der betroffenen Person,
@@ -538,10 +610,10 @@ e
 
 bei Beweismitteln gemäss Artikel 50c Absatz 2 SHG eine zeitliche Begrenzung.
 
-2 Treten im Verlauf einer Sozialinspektion neue Verdachtsmomente auf, die ebenfalls anhand einer
+3 Treten im Verlauf einer Sozialinspektion neue Verdachtsmomente auf, die ebenfalls anhand einer
 
 Sozialinspektion abgeklärt werden sollen, so ist dafür ein neuer Auftrag erforderlich.
-3 Es ist zu gewährleisten, dass die zur Beweisaufnahme ermächtigten Sozialinspektorinnen und
+4 Es ist zu gewährleisten, dass die zur Beweisaufnahme ermächtigten Sozialinspektorinnen und
 
 Sozialinspektoren über die im betreffenden Fall erforderlichen Sprachkenntnisse verfügen.
 Art. 23c [Eingefügt am 2. 11. 2011]
@@ -577,7 +649,6 @@ Beiträgen abgegolten.
 2 Die Gewährung der kantonalen und kommunalen Beiträge richtet sich nach den Bestimmungen des
 
 Staatsbeitragsgesetzes vom 16. September 1992 [BSG 641.1] (StBG) und der Staatsbeitragsverordnung
-
 vom 23. März 1994 [BSG 641.111] (StBV).
 Art. 25a [Eingefügt am 2. 11. 2011]
 Pflegekosten im stationären Bereich
@@ -586,7 +657,7 @@ Pflegekosten im stationären Bereich
 
 die nicht von den Sozialversicherungen und den Leistungsempfängerinnen und Leistungsempfängern
 gedeckten Pflegekosten der Leistungsempfängerinnen und Leistungsempfänger mit Wohnsitz im Kanton
-Bern:
+Bern: [Fassung vom 29. 5. 2013]
 CHF
 a
 
@@ -604,61 +675,61 @@ c
 
 bei Pflegestufe 3
 
-2.80
+3.45
 
 d
 
 bei Pflegestufe 4
 
-14.45
+15.30
 
 e
 
 bei Pflegestufe 5
 
-26.10
+27.15
 
 f
 
 bei Pflegestufe 6
 
-37.75
+39.00
 
 g
 
 bei Pflegestufe 7
 
-49.40
+50.90
 
 h
 
 bei Pflegestufe 8
 
-61.05
+62.75
 
 i
 
 bei Pflegestufe 9
 
-72.70
+74.60
 
 k
 
 bei Pflegestufe 10
 
-84.35
+86.45
 
 l
 
 bei Pflegestufe 11
 
-96.00
+98.35
 
 m
 
 bei Pflegestufe 12
 
-107.65
+110.20
 
 2 Die Leistungserbringer müssen für ihre Leistungen folgende Angaben separat ausweisen:
 
@@ -721,6 +792,7 @@ sich im Rahmen ihrer finanziellen Leistungsfähigkeit an den Pflegekosten.
 3 Bis zu einem massgebenden Einkommen von 50 000 Franken sind die Leistungsempfängerinnen und
 
 Leistungsempfänger von der Kostenbeteiligung befreit.
+
 4 Ab einem massgebenden Einkommen von 100 000 Franken wird die maximale Kostenbeteiligung
 
 erhoben.
@@ -778,7 +850,6 @@ Eigenmittel der Leistungserbringer.
 
 Eigenmittel zu erlassen.
 Art. 29
-
 Tarife
 1 Die Modalitäten der Tarifanwendung sind in den Leistungsverträgen zu regeln.
 2 Die GEF wird zum Erlass von Tarifvorschriften ermächtigt.
@@ -789,6 +860,7 @@ Rechnungsführung
 2 Die GEF wird zum Erlass entsprechender Vorschriften ermächtigt.
 
 Art. 31
+
 Pilotversuche
 Die GEF, oder mit ihrer Ermächtigung die Gemeinden, können im Rahmen von Versuchen und
 Pilotprojekten besondere Formen der Leistungsabgeltung erproben.
@@ -855,6 +927,7 @@ Art. 32c [Eingefügt am 2. 11. 2011]
 Die Aufwendungen des SOA gemäss Artikel 32a und 32b sowie die Abgeltungen des SOA für Leistungen
 Dritter, die in ihrem Auftrag Sozialinspektionen durchführen, sind lastenausgleichsberechtigt.
 4.2 Aufwand der Gemeinden
+
 Art. 33
 Wirtschaftliche Hilfe
 1 Die Leistungen der wirtschaftlichen Hilfe für bedürftige Personen sind lastenausgleichsberechtigt, soweit
@@ -919,22 +992,30 @@ sowie Zahnärztinnen und Zahnärzte sind lastenausgleichsberechtigt, soweit sie 
 Sozialversicherungen getragen werden.
 Art. 34
 Besoldungs- und Weiterbildungsaufwendungen
+1 Die Aufwendungen der Gemeinden für die Besoldung und Weiterbildung des im Bereich der
 
-1 Die Aufwendungen der Gemeinden für die Besoldung und Weiterbildung des Fachpersonals und für die
+individuellen Sozialhilfe tätigen Fach- und Administrativpersonals [Fassung vom 19. 9. 2012] der
+Sozialdienste werden mit Pauschalbeträgen in den Lastenausgleich einbezogen. [Fassung vom 2. 11. 2011]
+2 Die Pauschale beträgt für jede bewilligte Stelle [Fassung vom 2. 4. 2013]
 
-Besoldung des Administrativpersonals der Sozialdienste werden mit Pauschalbeträgen in den
-Lastenausgleich einbezogen.
-2 Die Pauschale beträgt für jede bewilligte Fachpersonalstelle 183 900 Franken [Fassung vom 27. 3.2012] .
+a
 
-Für das Fachpersonal in berufsbegleitender Ausbildung wird die Pauschale um 22 900 Franken [Fassung
-vom 27. 3.2012] gekürzt.
-3 Die GEF setzt die Pauschalen jeweils auf Jahresbeginn im Umfang der vom Regierungsrat für das
+für Sozialarbeiterinnen und Sozialarbeiter
+129 900 Franken
 
-Kantonspersonal beschlossenen Anpassung der Gehälter neu fest. [Fassung vom 21. 9. 2005]
-4 Die Pauschale deckt die Besoldungs- und Weiterbildungsaufwendungen für die Fachpersonalstelle
+b
 
-sowie die Besoldungsaufwendungen für das dem Fachpersonal zugeordnete Administrativpersonal ab.
-[Fassung vom 21. 9. 2005]
+für Administrativpersonal
+108 000 Franken
+
+3 Für Sozialarbeiterinnen und Sozialarbeiter in berufsbegleitender Ausbildung wird die Pauschale um 22
+
+900 Franken gekürzt. [Fassung vom 2. 4. 2013]
+4 Für das leitende Personal wird für jede bewilligte Stelle einer Sozialarbeiterin oder eines Sozialarbeiters
+
+pauschal ein Betrag von zehn Prozent einer Pauschale gemäss Absatz 2 Buchstabe a zum
+
+Lastenausgleich zugelassen. [Fassung vom 2. 11. 2011]
 5 Zusätzlich zu den Pauschalen sind die effektiv ausgerichteten Kinder- und Betreuungszulagen des
 
 Fachpersonals lastenausgleichsberechtigt.
@@ -942,86 +1023,83 @@ Art. 35
 Praktikantinnen und Praktikanten
 Lastenausgleichsberechtigt sind auch die effektiven Besoldungsaufwendungen für Personen, welche in
 einer Fachausbildung im Sozialbereich stehen und bei einem Sozialdienst ein Praktikum absolvieren.
-Art. 36
-Fachpersonal
-1 Als Fachpersonal gelten Personen, welche in einem Sozialdienst Klienten beraten oder betreuen und
+Art. 36 [Fassung vom 2. 11. 2011]
+Festlegung der Pauschalen
+Die GEF setzt die Pauschalen gemäss Artikel 34 Absatz 2 jeweils auf Jahresbeginn im Umfang der vom
+Regierungsrat für das Kantonspersonal beschlossenen Anpassung der Gehälter neu fest.
+Art. 36a [Eingefügt am 2. 11. 2011]
+Administrativpersonal
+1 Als Administrativpersonal gelten Personen, die für einen Sozialdienst administrative Arbeiten verrichten
 
-über eine abgeschlossene Ausbildung in Sozialarbeit oder Sozialpädagogik an einer Hochschule,
-Fachhochschule, Höheren Fachschule oder Fachschule verfügen, sowie Personen, die eine solche
-Ausbildung berufsbegleitend absolvieren. Dem Fachpersonal eines Sozialdienstes gleichgestellt ist das
-Fachpersonal eines Vormundschaftsdienstes.
-2 In begründeten Einzelfällen gelten auch Personen, welche eine andere Ausbildung auf Tertiärstufe mit
+und organisatorisch im Sozialdienst eingegliedert sind.
+2 Das SOA kann die Besoldungs- und Weiterbildungsaufwendungen von Administrativpersonal, das
 
-einem klaren inhaltlichen Bezug zu sozialer Arbeit abgeschlossen haben, als Fachpersonen, wenn die
-Ausbildung vom SOA als gleichwertig anerkannt wird. Das SOA kann die Anerkennung mit Auflagen zur
-Weiterbildung verbinden. [Fassung vom 27. 10. 2010]
-3 Als Beurteilungskriterien gelten insbesondere Kenntnisse in der Methodik Sozialer Arbeit, im Sozialhilfe-,
-
-Sozialversicherungs-, Erwachsenen- und Kindesschutzrecht sowie absolvierte Ausbildungspraktika.
-[Fassung vom 27. 10. 2010]
-4 Ebenfalls als Fachpersonal gelten Personen ohne die erforderliche Fachausbildung, welche
-
-a
-
-am 1. Januar 2002 bei einer Gemeinde tätig sind und
-
-b
-
-sich zwischen dem 1. Januar 1995 und dem 1. Januar 2005 über mindestens drei Jahre
-erfolgreiche praktische Tätigkeit in Beratung und Betreuung in einem Sozialdienst sowie über
-mindestens 120 Lektionen fachliche Weiterbildung ausweisen können.
-
-Wer die Bedingungen von Buchstabe b erst nach dem 1. Januar 2005 erfüllt, wird nicht als Fachpersonal
-anerkannt. [Absatz 4 entspricht dem bisherigen Absatz 2]
-Art. 37
-Leitendes Personal
-1 Die Besoldungs- und Weiterbildungsaufwendungen der Gemeinden für das leitende Personal der
-
-Sozialdienste sind nicht lastenausgleichsberechtigt.
-2 Obliegt die Leitung des Sozialdienstes dem Fachpersonal, wird bei Festlegung der Stellen ein nach der
-
-Grösse des Sozialdienstes abgestufter pauschaler Leitungsabzug vorgenommen.
+organisatorisch nicht im Sozialdienst eingegliedert ist, in begründeten Fällen zum Lastenausgleich
+zulassen.
+Art. 37 [Fassung vom 2. 11. 2011]
+Lastenausgleich neue Aufgabenteilung
+Die GEF führt die Mehrkosten des Kantons, die sich aus Artikel 34 Absatz 4 ergeben, dem
+Lastenausgleich neue Aufgabenteilung gemäss Artikel 29b des Gesetzes vom 27. November 2000 über
+den Finanz- und Lastenausgleich (FILAG [BSG 631.1]) zu.
 Art. 38 [Fassung vom 20. 10. 2004]
 Festlegung der Stellen
-1 Das SOA legt jährlich, jeweils auf Beginn des Kalenderjahres, die Zahl der Fachpersonalstellen fest, für
+1 Das SOA legt jährlich, jeweils auf Beginn des Kalenderjahres, die Zahl der im Bereich der individuellen
 
-die eine Pauschale dem Lastenausgleich zugeführt werden kann.
+Sozialhilfe benötigten Fach- und Administrativpersonalstellen [Fassung vom 19. 9. 2012] , für die eine
+Pauschale dem Lastenausgleich zugeführt werden kann. [Fassung vom 2. 11. 2011]
 2 Die Trägerschaften der Sozialdienste reichen dem SOA für das Folgejahr bis spätestens Ende
 
-September einen Stellenplan für das Fachpersonal zur Genehmigung ein. Der Stellenplan hat die für die
-Bedarfsbeurteilung notwendigen Angaben zu enthalten.
+September einen Stellenplan zur Genehmigung ein. [Fassung vom 2. 11. 2011] Der Stellenplan hat die für
+die Bedarfsbeurteilung notwendigen Angaben zu enthalten.
+3 Das SOA überprüft den von den Trägerschaften der Sozialdienste nachzuweisenden Stellenbedarf im
 
-3 Das SOA überprüft den von den Trägerschaften der Sozialdienste nachzuweisenden Stellenbedarf. Es
+Bereich der individuellen Sozialhilfe. [Fassung vom 19. 9. 2012] Es berücksichtigt die Zahl der bearbeiteten
+Fälle, deren Zusammensetzung und Veränderung sowie spezifische regionale Verhältnisse.
+4 ... [Aufgehoben am 2. 11. 2011]
+5 ... [Aufgehoben am 2. 11. 2011]
 
-berücksichtigt die Zahl der bearbeiteten Fälle, deren Zusammensetzung und Veränderung sowie
-spezifische regionale Verhältnisse.
-4 Als Richtgrösse für eine angemessene Belastung gilt die Bearbeitung von 80 bis 100 Fällen pro
-
-Fachstelle und Jahr. Ist die Belastung höher, kann das SOA unter Würdigung der Gesamtsituation auf
-Antrag der Gemeinde eine Erhöhung, ist sie geringer, kann es eine Reduktion des für den Lastenausgleich
-massgeblichen Stellenplanes vornehmen.
-5 Für die Festlegung des Bedarfs an Fachpersonalstellen wird berücksichtigt, ob dem Fachpersonal
-
-genügend Administrativpersonal zugeordnet ist. Pro Stelle Fachpersonal werden mindestens 50
-Stellenprozente Administrativpersonal im Sozialdienst vorausgesetzt. [Fassung vom 4. 3. 2009]
-Art. 39
-... [Aufgehoben am 20. 10. 2004]
-Art. 40 [Fassung vom 27. 10. 2010]
-Streichung oder Kürzung der Pauschalen
-1 Die Pauschalen werden entsprechend dem Besoldungskostenanteil für das Fachpersonal oder für das
-
-Administrativpersonal in der Pauschale gekürzt, sofern die bewilligten oder die zugeordneten Stellen nicht
-oder nicht vollständig besetzt sind. Die Kürzungen erfolgen im Umfang der unbesetzten Stellenprozente.
-2 Die Pauschalen können weiter gekürzt werden, wenn
+Art. 38a [Eingefügt am 2. 11. 2011]
+Stellenbemessung
+1 Als Richtgrösse für eine angemessene Belastung gilt die Bearbeitung von
 
 a
 
-das Fachpersonal die erforderliche Qualifikation nicht aufweist oder
+80 bis 100 Fällen pro Sozialarbeiterin oder Sozialarbeiter und Jahr,
 
 b
 
-die Stellen durch Drittmittel finanziert werden.
+160 bis 200 Fällen pro Administrativstelle und Jahr.
 
+2 ... [Aufgehoben am 19. 9. 2012]
+3 Im Bereich Sozialhilfe ist die Anzahl der zum Bedarfsnachweis zugelassenen Fälle im Bereich
+
+präventive Beratung und Förderung der Integration in städtischen Agglomerationen auf 20 Prozent und in
+ländlichen Gebieten auf 33,3 Prozent der Fälle begrenzt.
+4 Die Stellenbemessung im Bereich der interinstitutionellen Zusammenarbeit legt das SOA aufgrund einer
+
+gesamtkantonalen Planung fest.
+
+Art. 39
+... [Aufgehoben am 20. 10. 2004]
+Art. 40 [Fassung vom 19. 9. 2012]
+Streichung oder Kürzung der Pauschalen
+1 Die Pauschalen werden gestrichen oder gekürzt, sofern
+
+a
+
+die bewilligten Stellen nicht besetzt sind,
+
+b
+
+eine Sozialarbeiterin oder ein Sozialarbeiter die erforderliche Qualifikation nicht aufweist,
+
+c
+
+die Stellen durch Drittmittel finanziert sind.
+
+2 Die Streichung oder Kürzung erfolgt im Verhältnis des Anteils der Stellen, die für Vollzugsaufgaben in
+
+den Bereichen individuelle Sozialhilfe und Kindes- und Erwachsenenschutz festgelegt wurden.
 Art. 40a [Eingefügt am 2. 11. 2011]
 Personalregister Sozialdienste
 1 Die Sozialdienste melden zur Kontrolle der lastenausgleichsberechtigten Aufwendungen dem SOA die
@@ -1051,9 +1129,14 @@ für die Sozialarbeiterinnen und Sozialarbeiter den Berufsabschluss oder die lau
 Fachausbildung.
 
 3 Das SOA führt ein Register der in den Sozialdiensten tätigen Personen.
-4 Das Register ist ausschliesslich zur Kontrolle der Voraussetzungen für den Einbezug der
+4 Das Register dient ausschliesslich zur Kontrolle der Voraussetzungen für den Einbezug der
 
-Besoldungskosten dieser Personen in den Lastenausgleich bestimmt.
+Besoldungskosten dieser Personen in den Lastenausgleich und zur Kontrolle der Voraussetzungen für die
+Abgeltung der Besoldungskosten gemäss der Verordnung vom 19. September 2012 über die
+Zusammenarbeit der kommunalen Dienste mit den Kindes- und Erwachsenenschutzbehörden und die
+Abgeltung der den Gemeinden anfallenden Aufwendungen (ZAV [BSG 213.318]). [Fassung vom 19. 9.
+2012]
+
 Art. 41
 Übrige Aufwendungen
 1. Mit Ermächtigung [Fassung vom 20. 10. 2004]
@@ -1070,12 +1153,12 @@ Besoldungsaufwendungen für Personen, die in der entsprechenden Institution für
 Fachausbildung Praktika absolvieren, zu berücksichtigen. [Fassung vom 20. 10. 2004]
 Art. 41a [Eingefügt am 20. 10. 2004]
 2. Ohne Ermächtigung
-
 Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die
 Kostenvergütungen gemäss der Gesetzgebung über den Straf- und Massnahmenvollzug sowie die
-fürsorgerische Freiheitsentziehung und die Aufwendungen im Rahmen der Gesetzgebung über die
-Alimentenbevorschussung und die Inkassohilfe.
+Aufwendungen im Rahmen der Gesetzgebung über die Alimentenbevorschussung und die Inkassohilfe
+[Fassung vom 19. 9. 2012] .
 Art. 41b [Eingefügt am 2. 11. 2011]
+
 Berechnung Kosteneffizienz Sozialdienste
 1 Massgebend für die Ermittlung der Bonus-Malus-Ergebnisse pro Sozialdienst sind folgende strukturelle
 
@@ -1148,13 +1231,13 @@ für Gemeinden und Raumordnung (AGR) über den Finanzhaushalt der Gemeinden einh
 2 Die Weiterentwicklung der Buchungsweisungen des AGR im Bereich der Sozialhilfe erfolgt im
 
 Einvernehmen mit dem SOA.
-
 Art. 44
 Datenlieferung
 1 Die Gemeinden sind verpflichtet, dem SOA bis Ende März jedes Jahres die statistischen Angaben über
 
 die Sozialhilfefälle und die Sozialhilfeaufwendungen des abgelaufenen Jahres zu liefern, die für die
 Abrechnung des Lastenausgleichs sowie für die Abfassung der Berichte an eidgenössische Amtsstellen
+
 über die Verwendung von Bundesbeiträgen erforderlich sind.
 2 Das SOA kann von den Gemeinden Budgets der Sozialhilfeaufwendungen und Halbjahresabschlüsse
 
@@ -1208,11 +1291,11 @@ Sprachheilschule Münchenbuchsee, BSG 862.61] (Schulheimverordnung, SHV) wird wi
 Art. 49
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
-
 1. Verordnung vom 28. Juni 1995 über den Tarif für ärztliche Leistungen auf Kosten der
 Fürsorgebehörden (Ärztlicher Fürsorgetarif, AFT),
 2. Verordnung vom 28. Juni 1978 zum Bundesgesetz über die Zuständigkeit für die Unterstützung
 Bedürftiger (ZUG-Verordnung, ZUGV),
+
 3. Verordnung vom 20. September 2000 über die Bemessung der fürsorgerechtlichen
 Unterstützung (Bemessungsverordnung, BemV),
 4. Verordnung vom 27. Oktober 1999 über die Zulassung von Besoldungskosten zur
@@ -1262,11 +1345,11 @@ Berechnung Bonus-Malus
 Ga = 843 * (AAusa) + 7892 * (AELa) + 7 * (BevDa) – 38
 Wenn (Ea im Dreijahresdurchschnitt) < (Ga im Dreijahresdurchschnitt) *
 0.7 = Bonus
-
 Wenn (Ea im Dreijahresdurchschnitt) > (Ga im Dreijahresdurchschnitt) *
 1.3 = Malus
 AAusa Anteil Ausländerinnen und Ausländer der Sozialdienstregion a
 AELa Anteil Ergänzungsleistungsbezügerinnen und -bezüger der Sozialdienstregion a
+
 BevDa Bevölkerungsdichte der Sozialdienstregion a
 Ga
 
@@ -1326,11 +1409,11 @@ bis spätestens 31. Dezember 2010 für vorläufig Aufgenommene, die bis am 31. D
 eingereist sind.
 
 4.3.2009 V
-
 BAG 09–31, in Kraft am 1. 1. 2009
 1.7.2009 V
 BAG 09–73, in Kraft am 1. 8. 2009
 14.10.2009 EV
+
 zum Ausländer- und zum Asylgesetz, BAG 09–123 (Art. 16), in Kraft am 1. 1. 2010
 18.1.2010 V
 BAG 10–18, in Kraft am 1. 1. 2010
@@ -1346,7 +1429,7 @@ BAG 11–132, in Kraft am 1. 1. 2012
 Das SOA vergütet den Gemeinden, die eigene Sozialinspektorate führen, im Jahre 2012 eine
 Besoldungskostenpauschale im Betrag von 128 200 Franken pro anrechenbare Stelle.
 14.12.2011 V
-BAG 12–9, in Kraft am 1. 1. 2012 bzw. 1. 4. 2012
+BAG 12–9, in Kraft am 1. 1. 2012 bzw. 1. 4. 2012 und 1. 1. 2013
 Die Änderung vom 2. November 2011 (BAG 11–132) der Verordnung vom 24. Oktober 2001 über die
 öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV) wird wie folgt geändert:
 Inkrafttreten
@@ -1357,3 +1440,11 @@ Inkrafttreten
 1993 (PuG) [BSG 103.1] amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 27.3.2012 V
 BAG 12–31, in Kraft am 1. 1. 2012
+19.9.2012 V
+über die Zusammenarbeit der kommunalen Dienste mit den Kindes- und Erwachsenenschutzbehörden
+und die Abgeltung der den Gemeinden anfallenden Aufwendungen, BAG 12–78 (Art. 19), in Kraft am 1. 1.
+2013
+2.4.2013 V
+BAG 13–35, in Kraft am 1. 1. 2013
+29.5.2013 V
+BAG 13–44, in Kraft am 1. 1. 2013
