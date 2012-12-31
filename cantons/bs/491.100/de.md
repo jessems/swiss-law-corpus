@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "491.100"
 title: "Gesetz betreffend Ausbildungsbeiträge"
 lang: "de"
-version: "2004-08-08"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/491.100/versions/2182/show_as_json"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/491.100/versions/2374/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3505"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz betreffend Ausbildungsbeiträge[^1]
 
-Vom 12. Oktober 1967 (Stand 8. August 2004)
+Vom 12. Oktober 1967 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -39,7 +39,7 @@ auf den Antrag seiner Kommission, beschliesst in Ausführung der §§ 11 und 12 
 
 <sup>1</sup> Als Kantonsangehörige im Sinne dieses Gesetzes gelten und sind zum Bezuge von Ausbildungsbeiträgen berechtigt:[^4]
 
-- 1.1. Schweizer Bürgerinnen und Bürger, deren Eltern im Kanton Basel-Stadt ihren zivilrechtlichen Wohnsitz haben, sowie bevormundete Schweizer Bürgerinnen und Bürger, für welche die Vormundschaftsbehörde des Kantons Basel-Stadt zuständig ist.
+- 1.1. \* Schweizer Bürgerinnen und Bürger, deren Eltern im Kanton Basel-Stadt ihren zivilrechtlichen Wohnsitz haben, sowie Personen unter umfassender Beistandschaft oder Vormundschaft, für welche die Kindes- und Erwachsenenschutzbehörde des Kantons Basel-Stadt zuständig ist.
 - 1.2. Hat eine Bewerberin oder ein Bewerber, deren oder dessen Eltern im Kanton Basel-Stadt Wohnsitz haben, seit zwei oder mehr Jahren durch eigene Erwerbstätigkeit in einem andern Kanton seinen Wohnsitz begründet, so können ihr oder ihm nur in Ausnahmefällen Ausbildungsbeiträge gewährt werden.
 - 2.1. Schweizer Bürgerinnen und Bürger, die nach erster Ausbildung vor Beginn der Aus- oder Weiterbildung, für welche sie Beiträge wünschen, mindestens zwei Jahre im Kanton Basel-Stadt Wohnsitz hatten und durch eigene Erwerbstätigkeit finanziell unabhängig waren.
 - 2.2. Schweizer Bürgerinnen und Bürger, deren Eltern nicht im Kanton Basel-Stadt Wohnsitz haben, sofern sie vor Beginn der Ausbildung, für welche sie Beiträge wünschen, mindestens zwei Jahre im Kanton Basel-Stadt Wohnsitz hatten und während dieser Zeit einen eigenen Haushalt für unmündige Jugendliche oder Pflegebedürftige geführt haben.
@@ -220,6 +220,7 @@ KB 14.10.1967
 | 26.08.2003 | 01.01.2004 | § 14 Abs. 1 | geändert | - |
 | 26.08.2003 | 01.01.2004 | § 19 | totalrevidiert | - |
 | 23.06.2004 | 08.08.2004 | § 4 Abs. 1, lit. 3. | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 4 Abs. 1, lit. 1.1. | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -229,6 +230,7 @@ KB 14.10.1967
 | § 3 | 08.01.1981 | *keine Angabe* | totalrevidiert | - |
 | Titel II. | 08.01.1981 | *keine Angabe* | geändert | - |
 | § 4 | 08.01.1981 | *keine Angabe* | totalrevidiert | - |
+| § 4 Abs. 1, lit. 1.1. | 12.09.2012 | 01.01.2013 | geändert | - |
 | § 4 Abs. 1, lit. 3. | 23.06.2004 | 08.08.2004 | geändert | - |
 | § 5 | 08.01.1981 | *keine Angabe* | totalrevidiert | - |
 | Titel II. A. | 08.01.1981 | *keine Angabe* | aufgehoben | - |
