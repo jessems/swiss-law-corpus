@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/18510/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/18516/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Loi
 du 10 mai 1963
 
 sur les impôts communaux
-
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d’Etat, du 9 novembre 1962 ;
 Sur la proposition de cette autorité,
@@ -23,8 +22,11 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
+
 Autonomie fiscale
+
 1 Les communes politiques ont en propre la faculté d’imposer les personnes
+
 et les biens.
 2 Le droit d’imposition est reconnu aux cercles scolaires créés en
 conformité des lois sur l’instruction.
@@ -32,6 +34,7 @@ conformité des lois sur l’instruction.
 4 Les règles générales de la loi sur les impôts cantonaux directs sont
 applicables par analogie, sous réserve des prononcés d’amendes et des
 dispositions particulières de la présente loi.
+
 Art. 2
 Exonération
 1 L’exonération de l’impôt cantonal entraîne l’exonération de l’impôt
@@ -50,8 +53,6 @@ Impôts communaux – L
 
 632.1
 
-4
-
 Les institutions de prévoyance professionnelle sont assujetties à la
 contribution immobilière conformément à l’article 13.
 5 Les personnes morales qui poursuivent des buts de service public ou de
@@ -64,11 +65,16 @@ contributions de droit public prévues à l’article 25.
 7 Les allégements fiscaux accordés par le Conseil d’Etat aux entreprises
 nouvellement créées s’étendent aux impôts communaux et des cercles
 scolaires.
+4
+
 CHAPITRE II
 Impôts communaux ordinaires
 Art. 3
+
 Impôts ordinaires
+
 1 Les impôts communaux ordinaires sont :
+
 1. pour les personnes physiques :
 a) l’impôt sur le revenu ;
 b) l’impôt sur la fortune.
@@ -76,6 +82,7 @@ b) l’impôt sur la fortune.
 a) l’impôt sur le bénéfice ;
 b) l’impôt sur le capital.
 2 Les personnes physiques et les personnes morales ne peuvent pas être
+
 imposées les unes à l’exclusion des autres; il en est de même du revenu et
 de la fortune, du bénéfice et du capital.
 3 Le coefficient des impôts communaux ordinaires est fixé en pour-cent de
@@ -98,23 +105,18 @@ Impôts communaux – L
 3 Les coefficients de l’impôt sur le revenu et sur la fortune ne peuvent être
 
 différents.
+
 Art. 5
-
 b) de l’impôt sur le bénéfice et sur le capital
-
 1 Le coefficient de l’impôt sur le bénéfice et sur le capital est fixé dans les
-
 limites de l’article 4 al. 1.
 2 Les coefficients de l’impôt sur le bénéfice et sur le capital ne peuvent être
 différents.
 Art. 6 à 8
 ...
 Art. 9
-
 Relations intercommunales
-
 1 Est assimilé au domicile le séjour d’un contribuable en dehors de son
-
 domicile. Dans ce cas, les impôts annuels sur le revenu et sur la fortune
 sont répartis entre la commune du domicile et celle du séjour, au prorata du
 temps.
@@ -157,16 +159,16 @@ Répartition des dettes
 
 ...
 Art. 11
-
 Droit réservé
-
 La répartition des impôts entre les diverses communes se détermine
 subsidiairement d’après les principes admis en matière de double
 imposition intercantonale.
 CHAPITRE III
 Impôts communaux spéciaux
 Art. 12
+
 Condition de prélèvement
+
 Les communes ne peuvent recourir aux impôts spéciaux que si elles lèvent
 des impôts ordinaires.
 Art. 13
@@ -177,8 +179,10 @@ Contribution immobilière
 
 sur leur territoire, à un taux proportionnel unique et sans défalcation de
 dette, sur la base de leur valeur fiscale.
+
 2 Le taux ne peut dépasser 3 ‰.
 3 Cette contribution est due par le propriétaire ou par l’usufruitier inscrit au
+
 registre foncier le 1er janvier de la période fiscale. Elle est calculée sur la
 valeur fiscale fixée au 31 décembre de l’année civile précédant la période
 fiscale.
@@ -190,8 +194,11 @@ Impôt personnel
 
 …
 Art. 15
+
 Impôt sur les successions et les donations
+
 1 Les communes peuvent décider le prélèvement de centimes additionnels à
+
 l’impôt sur les successions et les donations perçu sur les libéralités entre
 vifs ou pour cause de mort, jusqu’à concurrence du taux fixé par la loi sur
 l’impôt sur les successions et les donations.
@@ -201,18 +208,19 @@ Impôts communaux – L
 
 632.1
 
-2
-
 Une attribution faite à titre de capital constitutif de fondation est
 assimilable à une libéralité.
 3 Les centimes additionnels sont dus à la commune du dernier domicile du
-défunt ou du donateur ou, s’il s’agit d’une personne sous tutelle, à la
+défunt ou du donateur ou, s’il s’agit d’une personne protégée par une
+curatelle de portée générale ou par un mandat pour cause d’inaptitude, à la
 commune de son dernier domicile de fait, à l’exclusion de la commune de
 son dernier séjour, pour autant que ce dernier domicile soit situé dans le
 canton.
 4 Si une succession, un legs ou une libéralité porte sur un immeuble, les
 centimes additionnels sont dus proportionnellement à la commune de son
 lieu de situation.
+2
+
 Art. 16
 
 Droits de mutation
@@ -222,14 +230,12 @@ aux droits de mutation pour les transferts immobiliers portant sur des
 immeubles situés sur leur territoire, jusqu’à concurrence du taux fixé par la
 loi sur les droits de mutation et les droits sur les gages immobiliers.
 Art. 17
-…
 
 Impôt spécial des immeubles
 
+…
 Art. 18
-
 Impôts sur les gains immobiliers
-
 Les communes perçoivent des centimes additionnels à l’impôt sur les gains
 immobiliers à raison de 60 centimes par franc de l’impôt perçu par l’Etat.
 Art. 19 et 20
@@ -269,6 +275,7 @@ ne peut dépasser 200 francs par an et par appareil ;
 d) un impôt sur le commerce ambulant ou temporaire ;
 e) un impôt sur les chiens.
 2 Le Conseil d’Etat peut les autoriser à prélever d’autres taxes.
+
 Art. 24
 
 Règlements communaux
@@ -279,12 +286,8 @@ communes 1).
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
 
 Art. 25
-
 Contribution temporaire
-
-1
-
-Les communes peuvent percevoir une contribution temporaire pour
+1 Les communes peuvent percevoir une contribution temporaire pour
 couvrir les frais d’exécution de travaux, tels que voies de communication,
 endiguements, assainissements, adduction d’eau.
 2 Cette contribution atteint les propriétaires, en proportion des avantages
@@ -316,22 +319,29 @@ scolaires ;
 b) au paiement du traitement des instituteurs et institutrices.
 2 ...
 3 Toutes les autres dépenses scolaires non couvertes par les revenus de
+
 fondations spéciales sont prélevées sur la caisse communale et ne peuvent,
 en aucun cas, faire l’objet d’un impôt spécial.
+
 Art. 35 à 37
 ...
 CHAPITRE VI
 Dispositions communes
 Art. 38
+
 Compétence et règles diverses
-1 Il appartient à l’assemblée communale ou au conseil général et à
+
+Il appartient à l’assemblée communale ou au conseil général et à
 l’assemblée du cercle scolaire de décider le prélèvement d’un impôt et d’en
 fixer le coefficient ou le taux.
 2 La convocation de l’assemblée ou du conseil général contient le projet
 d’imposition.
 3 La décision de l’assemblée ou du conseil général est prise pour une durée
 indéterminée.
+1
+
 4 Le référendum prévu à l’article 52 de la loi sur les communes est réservé.
+
 Art. 39
 
 Communication au Service des communes
@@ -358,8 +368,6 @@ Impôts communaux – L
 
 632.1
 
-2
-
 Ils établissent chaque année le rôle de perception et notifient les
 bordereaux d’impôts.
 3 Les impôts communaux peuvent être prélevés par le Service cantonal des
@@ -368,6 +376,8 @@ intéressées.
 4 La taxation et la perception des centimes additionnels aux droits de
 mutation pour les transferts immobiliers et aux droits de succession et de
 donation sont régies par la législation spéciale.
+2
+
 Art. 42
 
 Voies de droit
@@ -381,6 +391,7 @@ contributions, les voies de droit sont celles qui s’appliquent aux impôts
 cantonaux correspondants.
 2 La décision sur réclamation est sujette à recours au Tribunal cantonal.
 3 La procédure est régie par l’application analogique des dispositions de la
+
 loi sur les impôts cantonaux relatives aux voies de droit et, pour le surplus,
 par le code de procédure et de juridiction administrative.
 4 Les décisions concernant les droits d’enregistrement sont attaquables
@@ -409,12 +420,10 @@ sont applicables par analogie.
 
 Impôts communaux – L
 
-Art. 45
-
 632.1
 
+Art. 45
 b) Exception
-
 Pour la perception des impôts exclusivement communaux, le conseil
 communal fixe les échéances, les intérêts étant fixés conformément aux
 règles relatives aux impôts ordinaires.
@@ -427,12 +436,12 @@ Art. 47
 
 Hypothèque légale
 
-1 Les immeubles imposables sont grevés d’une hypothèque légale (art. 324
+1 Les immeubles imposables sont grevés d’une hypothèque légale (art. 73
 
 LACC) correspondant à celle des impôts cantonaux de même nature.
 2 Le paiement de la contribution immobilière est garanti pour les deux
 dernières années et pour l’année courante par une hypothèque légale (art.
-324 LACC).
+73 LACC).
 Art. 47a
 
 Dispositions transitoires
@@ -448,19 +457,33 @@ Le conseil communal peut décider que les règles concernant la perception
 des impôts ordinaires en vigueur avant le 1er janvier 2001 restent
 applicables au plus tard jusqu’au 31 décembre 2002.
 Art. 48
+
 Abrogation
+
 Sont abrogées toutes dispositions contraires à la présente loi, en particulier :
-– l’article 56 de la loi du 17 mai 1884 sur l’instruction primaire ;
-– la loi du 2 mai 1922 sur les impôts communaux et paroissiaux, révisée
+–
+–
+–
+–
+–
+
+l’article 56 de la loi du 17 mai 1884 sur l’instruction primaire ;
+la loi du 2 mai 1922 sur les impôts communaux et paroissiaux, révisée
 par celle du 7 mai 1926 ;
-– la loi du 8 mai 1930 modifiant l’article 14 de la loi révisée du 2 mai
+la loi du 8 mai 1930 modifiant l’article 14 de la loi révisée du 2 mai
 1922 sur les impôts communaux et paroissiaux ;
-– la loi du 8 mai 1945 modifiant les articles 5 et 20 de la loi du 7 mai
+la loi du 8 mai 1945 modifiant les articles 5 et 20 de la loi du 7 mai
 1926 sur les impôts communaux et paroissiaux ;
-– la loi du 9 mai 1946 complétant celle du 7 mai 1926 sur les impôts
+la loi du 9 mai 1946 complétant celle du 7 mai 1926 sur les impôts
 communaux et paroissiaux ;
-– l’article 93 de la loi du 11 mai 1950 sur les impôts cantonaux ;
-– l’article 9, al. 3 et 4, du tarif des droits d’enregistrement du 4 mai 1934.
+
+–
+
+l’article 93 de la loi du 11 mai 1950 sur les impôts cantonaux ;
+
+–
+
+l’article 9, al. 3 et 4, du tarif des droits d’enregistrement du 4 mai 1934.
 9
 
 Impôts communaux – L
