@@ -4,8 +4,8 @@ sr: "951.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/138"
 title: "Legge federale del 6 ottobre 2006 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese"
 lang: "it"
-version: "2007-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20070715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20070715-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concedono fideiussioni alle piccole e medie imprese
 
 951.25
 
-del 6 ottobre 2006 (Stato 15 luglio 2007)
+del 6 ottobre 2006 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 103 della Costituzione federale1;
@@ -150,7 +150,7 @@ RS 901.2
 RS 837.0
 
 Aiuti finanziari alle organizzazioni che concedono
-fideiussioni alle piccole e medie imprese – LF
+fideiussioni alle piccole e medie imprese. LF
 
 Art. 7
 
@@ -191,21 +191,27 @@ Art. 9
 
 Riconoscimento e sorveglianza
 
-1 Il Dipartimento federale dell’economia (Dipartimento) riconosce su richiesta le
+1 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)7
 
-organizzazioni che adempiono le condizioni di cui agli articoli 3 e 4. Il riconoscimento può essere vincolato a oneri.
-2 Il Dipartimento sorveglia il rispetto delle condizioni e degli oneri. Le organizza-
+riconosce su richiesta le organizzazioni che adempiono le condizioni di cui agli
+articoli 3 e 4. Il riconoscimento può essere vincolato a oneri.
+2 Il DEFR sorveglia il rispetto delle condizioni e degli oneri. Le organizzazioni
 
-zioni beneficiarie gli mettono a disposizione le informazioni necessarie a tal fine.
-3 Se un’organizzazione non adempie più le condizioni, il Dipartimento può revocarle
+beneficiarie gli mettono a disposizione le informazioni necessarie a tal fine.
+3 Se un’organizzazione non adempie più le condizioni, il DEFR può revocarle il
 
-il riconoscimento.
+riconoscimento.
 Art. 10
 
 Rimedi giuridici
 
-Le decisioni del Dipartimento sono impugnabili dinanzi al Tribunale amministrativo
-federale.
+Le decisioni del DEFR sono impugnabili dinanzi al Tribunale amministrativo federale.
+
+7
+
+Nuova espressione giusta il n. I 37 dell’O del 15 giu. 2012 (Riorganizzazione dei
+dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in
+tutto il presente testo.
 
 3
 
@@ -223,48 +229,22 @@ Art. 12
 Esecuzione
 
 1 Il Consiglio federale emana le disposizioni esecutive.
-2 Il Dipartimento è incaricato dell’esecuzione della presente legge. Può delegare a
+2 Il DEFR è incaricato dell’esecuzione della presente legge. Può delegare a terzi
 
-terzi compiti relativi all’esecuzione.
+compiti relativi all’esecuzione.
 3 La delega di compiti d’esecuzione è effettuata mediante mandati di prestazioni.
 
 Art. 13
 
 Abrogazione e modifica del diritto vigente
 
-1 Il decreto federale del 22 giugno 19497 inteso a promuovere le cooperative di fide-
+1 Il decreto federale del 22 giugno 19498 inteso a promuovere le cooperative di fide-
 
 iussione delle arti e mestieri è abrogato.
 2 Le leggi qui appresso sono modificate come segue:
 
-1. Legge federale del 25 giugno 19768 sulla concessione di fideiussioni
-e di contributi sui costi di interesse nelle regioni montane
-Art. 10 cpv. 4
-...
-2. Legge del 25 giugno 19829 sull’assicurazione contro la disoccupazione
-Art. 71a cpv. 2
-...
-Art. 71b cpv. 2
-...
-Art 71d cpv. 1
-...
-
-7
-8
-9
-
-4
-
-RU 1949 II 1691, 1968 105
-RS 901.2. La modifica qui appresso é inserita nella L menzionata.
-RS 837.0. Le modifiche qui appresso sono inserite nella L menzionata.
-
-Aiuti finanziari alle organizzazioni che concedono
-fideiussioni alle piccole e medie imprese – LF
-
+…9
 Art. 14
-
-951.25
 
 Disposizione transitoria
 
@@ -282,18 +262,16 @@ Data dell’entrata in vigore:
 Art. 1–12: 15 marzo 200711
 Art. 13–15: 15 luglio 200712
 
+8
+9
 10
 11
 12
 
-RU 1949 II 1691, 1968 105
-DCF del 28 feb. 2007 (RU 2007 697).
+4
+
+[RU 1949 II 1691, 1968 105]
+Le mod. possono essere consultate alla RU 2007 693.
+[RU 1949 II 1691, 1968 105]
+DCF del 28 feb. 2007.
 Art. unico cpv. 1 dell’O del 27 giu. 2007 (RU 2007 3363).
-
-5
-
-951.25
-
-6
-
-Credito
