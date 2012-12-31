@@ -3,112 +3,60 @@ jurisdiction: "GR"
 number: "618.170"
 title: "Gebührentarif für arbeitsmarktliche Überprüfung von Ausländergesuchen"
 lang: "de"
-version: "1995-02-01"
-source: "https://www.lexfind.ch/tolv/43852/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/263337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8163"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-618.170
+Gebührentarif für arbeitsmarktliche Überprüfung von Ausländergesuchen
 
-Gebührentarif für arbeitsmarktliche Überprüfung
-von Ausländergesuchen
-Gestützt auf Art. 12 Abs. 2 lit. 1 und Abs. 3 der bundesrätlichen Verordnung über die Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer vom 20. Mai 1987 1)
-von der Regierung erlassen am 20. Dezember 1994
-Art. 1
-Die Gebühren für Arbeitgeber für Kontingentszuteilungen betragen:
-a) bei Jahresbewilligungen
-1 Kontingentseinheit
-Fr. 250.–
-für jede weitere Kontingentseinheit
-Fr. 100.–
-b) bei Saisonnierbewilligungen
-1 Kontingentseinheit
-Fr. 80.–
-für jede weitere Kontingentseinheit
-Fr. 30.–
-für das Baugewerbe je Verfügung, unabhängig
-von der Anzahl der zugeteilten Kontingentseinheiten
-Fr. 100.–
-c) bei Kurzaufenthaltsbewilligungen (Art. 20 BVO)
-1 Kontingentseinheit
-Fr. 80.–
-für jede weitere Kontingentseinheit
-Fr. 50.–
-Art. 2
-Die Gebühren für Arbeitgeber betragen:
-a) für die Überprüfung von Gesuchen um Jahresbewilligungen, je Gesuch
-b) für die Überprüfung von Gesuchen um Saisonbewilligungen, je Gesuch
-c) für die Überprüfung von Gesuchen um Kurzaufenthaltsbewilligungen, je Gesuch
-d) für die Überprüfung von Gesuchen um Grenzgängerbewilligungen, je Gesuch
-e) für die Überprüfung von Gesuchen zur Beschäftigung von Asylbewerbern, vorläufig aufgenommene
-etc., je Gesuch
+Vom 27. November 2012 (Stand 1. Januar 2013)
 
-Kontingentszuteilungen an
-Betriebe
+Gestützt auf Art. 9 der bundesrätlichen Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer vom 24. Oktober 2007 (GebV-AuG)[^1]
 
-Behandlungsgebühren
+von der Regierung erlassen am 27. November 2012
 
-Fr. 200.–
-Fr.
+###### Art. 1 Gesuche um erstmalige Erteilung von Bewilligungen
 
-30.–
+<sup>1</sup> Für die Überprüfung von Gesuchen werden je Gesuch folgende Gebühren erhoben:
 
-Fr.
+- a) Aufenthaltsbewilligungen Fr. 200.–
+- b) Kurzaufenthaltsbewilligungen Fr. 100.–
+- c) Kurzaufenthaltsbewilligungen für die Erbringung einer grenzüberschreitenden Dienstleistung
+  - 1. betreffend die erste Person Fr. 80.–
+  - 2. für jede weitere Person Fr. 30.–
 
-30.–
+###### Art. 2 Gesuche um Verlängerung von Bewilligungen
 
-Fr.
+<sup>1</sup> Für Gesuche um Verlängerung einer Aufenthaltsbewilligung sowie um Verlängerung oder Erneuerung einer Kurzaufenthaltsbewilligung wird eine Gebühr von 80 Franken je Gesuch erhoben.
 
-30.–
+###### Art. 3 Besonders aufwendige Fälle
 
-Fr.
+<sup>1</sup> Bei besonders aufwendigen Fällen im Zusammenhang mit der erstmaligen Erteilung oder mit der Verlängerung oder Erneuerung von Aufenthalts- und Kurzaufenthaltsbewilligung erfolgt ein Zuschlag von 50 Prozent.
 
-30.–
+###### Art. 4 Weitere Verfügungen
 
-1) SR 142.241
+<sup>1</sup> Die Gebühren für weitere Verfügungen werden nach Zeitaufwand bemessen.
 
-1
+###### Art. 5 Aufhebung bisherigen Rechts
 
-618.170
+<sup>1</sup> Der Gebührentarif für die arbeitsmarktliche Überprüfung von Ausländergesuchen vom 20. Dezember 1994 wird aufgehoben.
 
-G für arbeitsmarktliche Überprüfung von Ausländergesuchen
-f)
-g)
-h)
-i)
-k)
-Art.
+###### Art. 6 Inkrafttreten
 
-Inkrafttreten
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-für die Überprüfung von Gesuchen um Verlängerungen, Stellenwechsel, Stellenantritt und Kantonswechsel und Einverständnis, je Gesuch
-für die Überprüfung von Gesuchen um Umwandlung von Saisonnierbewilligungen in Jahresbewilligungen, je Gesuch
-für Ablehnungsverfügungen
-je nach Zeitaufwand max.
-für die Überprüfung von Gesuchen um vorzeitige
-Einreise im Baugewerbe, je Gesuch
-für Massnahmen gemäss Art. 55 BVO
-je nach Zeitaufwand max.
-3
+Änderungstabelle - Nach Beschluss
 
-Diese Verordnung tritt am 1. Februar 1995 in Kraft 1).
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 27.11.2012 | 01.01.2013 | Erlass | Erstfassung | - |
 
-1) Im KA vom 13. Januar 1995 publiziert
+Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.11.2012 | 01.01.2013 | Erstfassung | - |
 
-Fr.
-
-30.–
-
-Fr.
-
-70.–
-
-Fr. 250.–
-Fr.
-
-50.–
-
-Fr. 250.–
+[^1]: SR 142.209
