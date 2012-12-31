@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 25.01"
 title: "Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée"
 lang: "fr"
-version: "2012-11-14"
-source: "https://www.lexfind.ch/tolv/170674/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/170676/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30970"
 format: "pdf"
 ---
@@ -31,14 +31,15 @@ Art. 1 (19) Départements compétents
 1 Le département chargé de la sécurité civile et le département chargé de l'environnement sont chargés de l'application du présent règlement.
 Département chargé de la sécurité civile
 
-2 Le département chargé de la sécurité civile, soit pour lui le service de la sécurité civile, est compétent pour la gestion des arrondissements et les travaux de ramonage.
+2 Le département chargé de la sécurité civile, soit pour lui l'office cantonal de la protection de la population et des affaires militaires, est compétent pour la gestion des arrondissements
+et les travaux de ramonage. (21)
 Département chargé de l'environnement
 
 3 Le département chargé de l'environnement, soit pour lui le service de l’air, du bruit et des rayonnements non ionisants (20), est compétent pour les contrôles spécifiques des
 émanations de fumée.
 Art. 2 Commission consultative
 1 Sont membres de la commission consultative :
-a) le directeur du service de la sécurité civile (15);
+a) le directeur général de l'office cantonal de la protection de la population et des affaires militaires; (21)
 b) le directeur du service de l’air, du bruit et des rayonnements non ionisants (20);
 c) le chef du service de l’énergie de la Ville de Genève;
 d) le président de l’Association des maîtres ramoneurs du canton de Genève;
@@ -48,11 +49,11 @@ g) un membre de la commission technique de l’Association professionnelle des g
 h) le président du rassemblement en faveur d’une politique sociale du logement;
 i) un représentant d’associations de techniciens en chauffage et en climatisation; (12)
 j) un représentant de l’Association genevoise des entreprises de chauffage et de ventilation. (13)
-2 La présidence de la commission est assurée de droit par le directeur du service de la sécurité civile (15).(11)
+2 La présidence de la commission est assurée de droit par le directeur général de l'office cantonal de la protection de la population et des affaires militaires. (21)
 3 La commission est convoquée par son président lorsque les circonstances le justifient, mais au moins une fois par année.
 4 La commission rend ses préavis à la majorité des membres présents. Le président départage en cas d’égalité des voix.
 5 Elle peut demander des avis extérieurs.
-6 Le secrétariat est tenu par le service de la sécurité civile (15).(11)
+6 Le secrétariat est tenu par l'office cantonal de la protection de la population et des affaires militaires. (21)
 
 Chapitre II Concession et arrondissements
 Art. 3 (19) Requête
@@ -92,8 +93,8 @@ Le maître ramoneur officiel doit, dans les limites de sa concession :
 a) procéder aux ramonages obligatoires;
 b) procéder aux contrôles spécifiques;
 c) vérifier les cheminées et les chaufferies avant leur mise en service;
-d) tenir l’inventaire des installations de chauffage de l’arrondissement quant à leur nombre et à leurs caractéristiques principales;
 
+d) tenir l’inventaire des installations de chauffage de l’arrondissement quant à leur nombre et à leurs caractéristiques principales;
 e) donner suite à toute requête d’un intéressé ou d’un service public; (19)
 f) annoncer son passage aux intéressés 48 heures à l’avance au moins; (19)
 g) inscrire au fur et à mesure, dans un carnet à souche, les travaux effectués en précisant leur nature, leur date et le prix détaillé et remettre le bulletin détachable aux
@@ -176,11 +177,10 @@ Le ramonage d’une chaudière mixte est effectué à la fréquence correspondan
 § 2(12)
 [Art. 19, 20] (12)
 
-§ 3 Installations professionnelles de production de chaleur (12)
-
 tous les 2 ans
 1
 
+§ 3 Installations professionnelles de production de chaleur (12)
 Art. 21(12) Définition
 Les installations professionnelles de production de chaleur sont destinées à l’exécution d’opérations de nature artisanale, cette chaleur pouvant être utilisée directement ou transportée
 à l’aide de fluides caloporteurs (eau chaude – eau surchauffée – vapeur d’eau – fluide organique – air, notamment).
@@ -288,7 +288,6 @@ Art. 29 Brûlage de cheminée
 Autorisation
 
 2 L'autorisation doit être demandée au département chargé de la sécurité civile au moins 48 heures avant l'exécution des travaux. (19)
-
 3 Elle est délivrée contre un émolument administratif de 15 F.
 4 Elle est établie en 3 exemplaires, à charge par le requérant d’en transmettre 1 exemplaire au service du feu, 1 au poste de gendarmerie du quartier ou de la commune, au plus tard 24
 heures avant le brûlage.
@@ -478,6 +477,7 @@ tarif à l’heure
 
 Chauffages centraux et services d’eaux chaudes
 18° Appareil de chauffage à foyer non surpressé
+
 L’unité de tarif est un nombre obtenu en multipliant la surface de chauffe par un facteur correctif variable en fonction de la durée et de la difficulté du travail. Pour chaque type de
 chaudière, cette unité est déterminée et le tableau en est publié par la Société suisse des maîtres ramoneurs, dans un fascicule périodique. Lorsqu’un appareil ne peut être tarifé
 selon le présent règlement, ni selon les publications de la Société suisse des maîtres ramoneurs, on calcule :
@@ -708,8 +708,10 @@ R d’application de la loi sur le ramonage et les contrôles spécifiques des �
 13.06.2012
 
 07.11.2012
+19.12.2012
 
 14.11.2012
+01.01.2013
 
 Modifications :
 1. n. : 13A; n.t. : 58/d 24°
@@ -741,3 +743,4 @@ a. : paragraphe 2 de la section 2 du chap. IV, 19, 20
 19. n.t. : 1, 3, 4, 5/1, 6/1, 7/2, 7/3, 8/2, 9/1, 10/i, 10/k, 11/1, 11/3, 12/2, 13/3, 14, 15, 24/1, 24/2, 26/1, 26/2, 29/1, 29/2, 30, 30A, 30B, 30C, 55, 56/2;
 a. : 10/e (d. : 10/f-m >> 10/e-l)
 20. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 1/3, 2/1b
+21. n.t. : 1/2, 2/1a, 2/2, 2/6
