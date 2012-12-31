@@ -5,28 +5,29 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Ordinanza del 4 dicembre 2000 sulla medicina della procreazione (OMP)"
 short: "OMP"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20010101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
 sulla medicina della procreazione
 
-814.902.2
+810.112.2
 
 (OMP)
-del 4 dicembre 2000 (Stato 28 dicembre 2000)
+del 4 dicembre 2000 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
-visti gli articoli 14 e 25 capoverso 3 della legge federale del 18 dicembre 19981 sulla
-medicina della procreazione (legge),
+visti gli articoli 14 e 25 capoverso 3 della legge federale del 18 dicembre 19981
+sulla medicina della procreazione (legge),
 ordina:
 
 Capitolo 1: Autorizzazione
 Sezione 1: Oggetto
 Art. 1
-Necessita dell’autorizzazione di cui all’articolo 8 capoverso 1 della legge chi, a titolo indipendente o quale responsabile di un’équipe:
+Necessita dell’autorizzazione di cui all’articolo 8 capoverso 1 della legge chi, a
+titolo indipendente o quale responsabile di un’équipe:
 a.
 
 applica metodi di procreazione;
@@ -53,32 +54,33 @@ professionale indipendente disponga del titolo federale di perfezionamento in gi
 
 RU 2000 3068
 1
-RS 814.90
+RS 810.11
 
 1
 
-814.902.2
+810.112.2
 
-Protezione dell’equilibrio ecologico
+Medicina e dignità umana
 
 3 Sino all’entrata in vigore della revisione della legge federale del 19 dicembre
+
 18772 sul libero esercizio delle arti salutari nella Confederazione Svizzera, i relativi
 titoli di perfezionamento FMH sono considerati equivalenti ai titoli federali di perfezionamento secondo i capoversi 1 e 2.
-
 Art. 3
 
 Qualifiche richieste per la conservazione e la mediazione di gameti
 
 1 Chi prende in consegna gameti od oociti impregnati allo scopo di conservarli o
 
-procura spermatozoi donati, senza applicare egli stesso metodi di procreazione, abbisogna di un titolo federale di perfezionamento in medicina o di un titolo estero di
-perfezionamento riconosciuto. Inoltre, è necessaria l’autorizzazione cantonale per
+procura spermatozoi donati, senza applicare egli stesso metodi di procreazione,
+abbisogna di un titolo federale di perfezionamento in medicina o di un titolo estero
+di perfezionamento riconosciuto. Inoltre, è necessaria l’autorizzazione cantonale per
 svolgere un’attività professionale indipendente
 2 Sino all’entrata in vigore della revisione della legge federale del 19 dicembre
+
 18773 sul libero esercizio delle arti salutari nella Confederazione Svizzera, per
 l’esercizio della professione ai sensi del capoverso 1 è sufficiente il diploma federale
 di medico o un attestato scientifico equivalente.
-
 Art. 4
 
 Laboratori
@@ -118,12 +120,7 @@ dell’articolo 24 della legge e dell’articolo 17 della presente ordinanza.
 
 3 Qualsiasi modifica va annunciata all’autorità di vigilanza.
 
-Art. 6
-
-Consulenza e cure
-
-Alla domanda d’autorizzazione per l’applicazione di metodi di procreazione vanno
-acclusi il piano di consulenza e di cure socio-psicologiche di cui all’articolo 9 capo2
+2
 3
 
 2
@@ -131,11 +128,16 @@ acclusi il piano di consulenza e di cure socio-psicologiche di cui all’articol
 RS 811.11
 RS 811.11
 
-Medicina della procreazione - O
+Medicina della procreazione. O
 
-814.902.2
+Art. 6
 
-verso 2 lettera c della legge e il piano di consulenza genetica di cui all’articolo 9
+810.112.2
+
+Consulenza e cure
+
+Alla domanda d’autorizzazione per l’applicazione di metodi di procreazione vanno
+acclusi il piano di consulenza e di cure socio-psicologiche di cui all’articolo 9 capoverso 2 lettera c della legge e il piano di consulenza genetica di cui all’articolo 9
 capoverso 3 della legge.
 Art. 7
 
@@ -157,8 +159,10 @@ Competenza
 
 bile della sanità pubblica nel Cantone in cui è esercitata l’attività di cui all’articolo 8
 capoverso 1 della legge.
-2 I Cantoni possono designare un’altra autorità che disponga della competenza necessaria.
+2I
 
+Cantoni possono designare un’altra autorità che disponga della competenza
+necessaria.
 Art. 9
 
 Autorizzazione
@@ -168,10 +172,10 @@ Autorizzazione
 metodi determinati.
 2 L’autorizzazione può essere limitata nel tempo nonché vincolata a oneri e condizioni.
 3 Se l’autorità di vigilanza non ne limita la durata e il diritto cantonale relativo
+
 all’esercizio di un’attività professionale indipendente non fissa un limite d’età inferiore, l’autorizzazione è valida sino al raggiungimento del 70° anno d’età da parte
 del richiedente. Su richiesta, essa può essere prolungata per una durata determinata,
 purché sussistano le condizioni per il rilascio.
-
 Art. 10
 
 Vigilanza
@@ -184,20 +188,18 @@ luogo ogni qualvolta ve ne sia la necessità, ma almeno una volta ogni due anni.
 3 Alle persone incaricate dell’ispezione va garantito in qualsiasi momento l’accesso
 ai locali e alle installazioni destinati all’esercizio della professione.
 
+3
+
+810.112.2
 Art. 11
+
+Medicina e dignità umana
 
 Revoca
 
 L’autorità di vigilanza revoca l’autorizzazione se, posteriormente al suo rilascio,
 risulta che le condizioni di quest’ultimo non erano adempiute.
-
-3
-
-814.902.2
-
 Art. 12
-
-Protezione dell’equilibrio ecologico
 
 Ritiro
 
@@ -212,8 +214,7 @@ la violazione grave o ripetuta, nonostante una diffida, dei doveri professionali
 
 b.
 
-la violazione grave o ripetuta, nonostante una diffida, della legge o della
-presente ordinanza;
+la violazione grave o ripetuta, nonostante una diffida, della legge o della presente ordinanza;
 
 c.
 
@@ -230,49 +231,208 @@ Art. 14
 
 Rapporto sull’operato
 
-1 I titolari di un’autorizzazione devono presentare ogni anno all’autorità di vigi-
+1 I titolari di un’autorizzazione devono presentare ogni anno all’autorità di vigilanza,
 
-lanza, al più tardi entro il 1° maggio dell’anno successivo, il rapporto di cui
-all’articolo 11 della legge.
-2 Al più tardi entro il 1° luglio dell’anno in questione, l’autorità di vigilanza tra-
-
-smette i dati in forma anonima all’Ufficio federale di statistica, perché li valuti e li
-pubblichi. I dati non devono permettere di identificare i centri di medicina della riproduzione.
+al più tardi entro il 1° maggio dell’anno successivo, il rapporto di cui all’articolo 11
+della legge.
+2 Al più tardi entro il 1° luglio dell’anno in questione, l’autorità di vigilanza trasmette i dati in forma anonima all’Ufficio federale di statistica, perché li valuti e li pubblichi. I dati non devono permettere di identificare i centri di medicina della riproduzione.
 3 Al fine di garantire l’uniformità della registrazione dei dati, l’Ufficio federale di
 statistica mette a disposizione delle autorità di vigilanza un modulo. Quest’ultimo
 può essere utilizzato anche per il rapporto annuo secondo il capoverso 1.
 
 Capitolo 2: Dati genetici
 Sezione 1: Registro dei donatori di sperma
-Art. 15
+Art. 154
 
 Autorità competente
 
-1 L’Ufficio federale dello stato civile (Ufficio) allestisce un registro (registro dei do-
+1 L’Ufficio federale dello stato civile (Ufficio) tiene un registro (registro dei donatori
 
-natori di sperma) nel quale conserva i dati di cui all’articolo 24 della legge.
-2 In un regolamento per il trattamento, l’Ufficio disciplina l’istituzione e la gestione
-del registro dei donatori di sperma, definendo in particolare la struttura, le procedure
-e le persone autorizzate ad accedere al registro.
+di sperma) nel quale conserva i dati di cui all’articolo 24 della legge.
+4
 
 4
 
-Medicina della procreazione - O
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6097).
 
-Art. 16
+Medicina della procreazione. O
 
-814.902.2
+810.112.2
 
-Trasmissione all’Ufficio di dati concernenti i donatori
+2 In un regolamento per il trattamento, l’Ufficio disciplina l’istituzione e la tenuta
 
-1 La persona tenuta a trasmettere i dati secondo l’articolo 25 della legge deve utiliz-
+del registro dei donatori di sperma, definendo in particolare la struttura, le procedure
+e le persone autorizzate ad accedere al registro.
+Art. 15a5
 
-zare il modulo figurante in appendice. Altri dati vanno trasmessi in allegato.
-2 I risultati dell’esame medico vanno comunicati contemporaneamente agli altri dati,
-ma in una busta chiusa separata che designi chiaramente il proprio contenuto.
+Tenuta elettronica
+
+1 Il registro dei donatori di sperma è tenuto sotto forma elettronica.
+2 I dati trasmessi sono conservati sotto forma elettronica.
+3 Il sistema elettronico per la tenuta del registro e per la conservazione dei dati
+
+rispetta le esigenze seguenti:
+a.
+
+l’integrità e la qualità dei dati sono garantite a lungo termine;
+
+b.
+
+la salvaguardia dei dati è conforme alle norme riconosciute e allo stato
+attuale della tecnica;
+
+c.
+
+la programmazione e il formato dei dati sono documentati.
+
+Art. 15b6
+
+Struttura del registro dei donatori di sperma
+
+1 Il registro contiene un elenco dei donatori di sperma.
+2 A ogni dossier di dono di sperma sono allegate le informazioni seguenti:
+
+a.
+
+i dati trasmessi dal medico curante mediante modulo per l’iscrizione dei dati
+del donatore di sperma (art. 16 cpv. 1);
+
+b.
+
+i risultati degli esami medici (art. 16 cpv. 1);
+
+c.
+
+se del caso, gli altri dati da conservare su richiesta del donatore di sperma
+(art. 17).
+
+Art. 167
+
+Trasmissione di dati all’Ufficio
+
+1 La trasmissione da parte del medico all’Ufficio dei dati concernenti i donatori
+
+secondo gli articoli 24 e 25 della legge avviene contemporaneamente alla comunicazione cartacea (art. 16a) o elettronica (art. 16b) mediante modulo per l’iscrizione
+allestito dall’Ufficio.
+2 Gli altri dati possono essere comunicati in un secondo momento rispetto alla data
+
+stabilita dal capoverso 1.
+3 Il modulo per l’iscrizione contiene i dati seguenti:
+
+a.
+
+5
+6
+7
+
+in merito al donatore:
+1. cognome e nome, data e luogo di nascita, domicilio, luogo d’origine o
+nazionalità, professione e formazione,
+2. data del dono di sperma,
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6097).
+
+5
+
+810.112.2
+
+Medicina e dignità umana
+
+3.
+4.
+
+risultati degli esami medici,
+informazioni relative all’aspetto fisico: corporatura, altezza, colore dei
+capelli, colore degli occhi, colore della pelle, segni particolari;
+
+b.
+
+in merito alla donna che riceve gli spermatozoi donati e al marito:
+1. cognome e nome, data e luogo di nascita, domicilio, luogo d’origine o
+nazionalità,
+2. data dell’inseminazione o del trasferimento embrionale;
+
+c.
+
+in merito al figlio, se il medico curante è informato della nascita: cognome e
+nome, data e luogo di nascita, sesso, domicilio; se non è informato della
+nascita: la data presunta;
+
+d.
+
+in merito al medico che ha conservato o ha procurato lo sperma, se non si
+tratta del medico curante: nome e indirizzo.
+
+Art. 16a8
+
+Trasmissione per via cartacea
+
+1 Se compilato a mano, il modulo cartaceo deve essere redatto in modo leggibile, in
+
+stampatello e firmato.
+2 Se il modulo è illeggibile, incompleto, non è firmato oppure presenta altre irregola-
+
+rità, l’Ufficio può rispedirlo al medico con l’avviso che, in caso di mancato rimedio
+alle irregolarità constatate, viola l’obbligo di trasmissione dei dati previsto dall’articolo 25 della legge.
 3 I dati di cui all’articolo 24 della legge e all’articolo 17 della presente ordinanza
-vanno trasmessi all’Ufficio mediante lettera raccomandata o per il tramite di un corriere privato.
 
+vanno trasmessi all’Ufficio mediante lettera raccomandata o per il tramite di un
+corriere privato.
+Art. 16b9
+
+Trasmissione per via elettronica
+
+1 L’Ufficio può chiedere ai medici che intendono trasmettere i dati per via elettro-
+
+nica di registrarsi su una piattaforma riconosciuta per la trasmissione sicura ai sensi
+dell’articolo 2 dell’ordinanza del 18 giugno 201010 sulla comunicazione per via
+elettronica nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento.
+2I
+
+medici utilizzano il modulo messo a disposizione dall’Ufficio sul suo sito
+Internet, sulla piattaforma per la trasmissione sicura oppure per invio postale.
+
+3 Il modulo deve essere munito di una firma elettronica qualificata, basata su un
+
+certificato rilasciato da un prestatore di servizi di certificazione riconosciuto ai sensi
+della legge federale del 19 dicembre 200311 sulla firma elettronica.
+4 La firma elettronica qualificata non è richiesta se l’identificazione del mittente e
+
+l’integrità della trasmissione sono adeguatamente garantite per altri mezzi.
+8
+9
+10
+11
+
+6
+
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+RS 272.1
+RS 943.03
+
+Medicina della procreazione. O
+
+810.112.2
+
+5 I risultati degli esami medici sono trasmessi all’Ufficio in formato PDF/A.
+6 I medici inviano all’Ufficio, per lettera raccomandata o per il tramite di un corriere
+privato, i documenti che non sono stati trasmessi per via elettronica.
+7I
+
+documenti elettronici sono trasmessi all’indirizzo elettronico dell’Ufficio e
+criptati mediante la chiave pubblica di quest’ultimo.
+
+8 L’iscrizione sulla piattaforma riconosciuta per la trasmissione sicura vale quale
+
+consenso a ricevere comunicazioni dell’Ufficio per via elettronica. Il consenso può
+essere revocato in qualsiasi momento.
+9 Si applicano per analogia i principi relativi alla costatazione e alla soppressione di
+
+irregolarità sui moduli trasmessi per via cartacea (art. 16a cpv. 2).
 Art. 17
 
 Conservazione di altri dati sui donatori
@@ -285,24 +445,55 @@ Aggiornamento dei dati
 
 Su richiesta della coppia interessata, si aggiornano i dati figuranti nel registro dei
 donatori di sperma. La coppia fornisce le indicazioni relative.
-Art. 19
+Art. 1912
 
 Sicurezza nella conservazione dei dati
 
-1 L’Ufficio provvede affinché le iscrizioni nel registro dei donatori di sperma e gli
+1 L’Ufficio provvede affinché le iscrizioni nel registro dei donatori di sperma e i dati
 
-allegati relativi siano conservati in modo sicuro secondo i principi del diritto sulla
-protezione dei dati. Esso provvede in particolare a proteggerli dal fuoco, dall’acqua,
-dal furto e dal trattamento abusivo.
-2 A intervalli regolari, l’Ufficio trasferisce i dati del registro su microfilm e deposita
-quest’ultimo in luogo sicuro.
+di cui all’articolo 15b capoverso 2 siano conservati in modo sicuro secondo i principi del diritto sulla protezione dei dati.
+2 Provvede in particolare a proteggere i dati dal fuoco, dall’acqua, dal furto e dal
 
-Art. 20
+trattamento abusivo.
+Art. 19a13
 
-Distruzione dei dati
+Supporti elettronici
 
-I dati del registro dei donatori di sperma e gli allegati relativi vanno distrutti dopo
-80 anni a contare dalla loro trasmissione all’Ufficio (art. 26 della legge).
+1 I dossier cartacei trasmessi sono digitalizzati e conservati sotto forma elettronica.
+
+Dopo la digitalizzazione, il supporto cartaceo è distrutto.
+2 L’Ufficio può affidare questo compito a un’impresa esterna che, nel quadro di un
+
+accordo scritto, s’impegna a digitalizzare tutti i dati e a garantirne la confidenzialità
+e la sicurezza. Si applica per analogia l’articolo 10a della legge federale del
+19 giugno 199214 sulla protezione dei dati.
+3 Su richiesta, l’Ufficio conferma che i documenti digitalizzati corrispondono agli
+
+originali cartacei.
+
+12
+13
+14
+
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6097).
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+RS 235.1
+
+7
+
+810.112.2
+Art. 2015
+
+Medicina e dignità umana
+
+Archiviazione e distruzione dei dati
+
+1 Scaduto il termine di conservazione di 80 anni (art. 26 della legge), i dati del
+
+registro dei donatori di sperma e i dati di cui all’articolo 15b capoverso 2 sono
+offerti all’Archivio federale per l’archiviazione.
+2 I dati che secondo l’Archivio federale non hanno valore archivistico sono distrutti.
 
 Sezione 2: Procedura in caso di domanda di informazioni
 Art. 21
@@ -311,20 +502,16 @@ Domanda di informazioni
 
 1 Il figlio che vuole ottenere informazioni in merito al donatore di sperma deve inol-
 
-trare per scritto all’Ufficio la domanda d’informazioni di cui all’articolo 27 capoverso 1
-o 2 della legge, dietro indicazione delle generalità della madre.
-2 Il figlio deve provare la sua identità e l’adempimento delle condizioni di cui all’articolo 27 capoverso 1 o 2 della legge.
+trare per scritto all’Ufficio la domanda d’informazioni di cui all’articolo 27 capoverso
+1 o 2 della legge, dietro indicazione delle generalità della madre.
+2 Il figlio deve provare la sua identità e l’adempimento delle condizioni di cui all’ar-
+
+ticolo 27 capoverso 1 o 2 della legge.
 3 Se il figlio non è manifestamente in grado di condurre da sé la sua causa, l’Ufficio
+
 può invitarlo a designare un rappresentante. Se non lo fa entro il termine assegnato,
 l’Ufficio ne designa uno.
-
-5
-
-814.902.2
-
 Art. 22
-
-Protezione dell’equilibrio ecologico
 
 Informazione del donatore di sperma
 
@@ -336,9 +523,10 @@ possibile, di rivelare il motivo della ricerca.
 2 Le autorità federali, cantonali e comunali che possono fornire informazioni utili
 
 sono tenute a prestare assistenza all’Ufficio se esso ne fa richiesta.
-3 L’Ufficio informa il donatore di sperma in merito al fatto che le sue generalità sono comunicate al figlio. Esso gli impartisce un termine adeguato per dichiarare se è
-disposto a incontrare il figlio.
+3 L’Ufficio informa il donatore di sperma in merito al fatto che le sue generalità
 
+sono comunicate al figlio. Esso gli impartisce un termine adeguato per dichiarare se
+è disposto a incontrare il figlio.
 Art. 23
 
 Modalità di comunicazione delle generalità del donatore
@@ -348,9 +536,21 @@ Modalità di comunicazione delle generalità del donatore
 l’identità, un rapporto scritto sulle generalità del donatore di sperma. La comunicazione avviene, nella misura del possibile, in presenza di una persona con formazione
 in psicologia sociale.
 2 In via eccezionale, l’informazione può essere fornita secondo altre modalità, in
+
 particolare nel caso in cui il figlio, per motivi di salute, sia impossibilitato a presentarsi presso l’Ufficio.
 
+15
+
+8
+
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6097).
+
+Medicina della procreazione. O
+
 Art. 24
+
+810.112.2
 
 Reiezione della domanda
 
@@ -358,8 +558,8 @@ Reiezione della domanda
 
 dizioni di cui all’articolo 27 capoverso 1 o 2 della legge, l’Ufficio ne informa immediatamente il figlio.
 2 L’Ufficio informa il figlio che ha diritto ad ottenere una decisione impugnabile con
-ricorso.
 
+ricorso.
 Art. 25
 
 Protezione dei dati
@@ -374,32 +574,14 @@ Art. 26
 Emolumenti
 
 Gli emolumenti e i disborsi della procedura di rilascio delle informazioni sono retti
-dall’ordinanza del 27 ottobre 19994 sugli emolumenti in materia di stato civile.
-
-4
-
-6
-
-RS 172.042.110
-
-Medicina della procreazione - O
-
-814.902.2
+dall’ordinanza del 27 ottobre 199916 sugli emolumenti in materia di stato civile.
 
 Capitolo 3: Disposizioni finali
 Art. 27
 
 Modifica del diritto vigente
 
-L’ordinanza del 27 ottobre 19995 sugli emolumenti in materia di stato civile è modificata come segue:
-Ingresso
-...
-Art. 1 cpv. 1 secondo periodo
-...
-Art. 10 cpv. 3
-...
-Allegato 4 n. 7
-...
+…17
 Art. 28
 
 Disposizione transitoria
@@ -417,136 +599,22 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
-5
+16
+17
 
-RS 172.042.110. Le modificazioni qui appresso sono inserite nel testo menzionato.
-
-7
-
-814.902.2
-
-Protezione dell’equilibrio ecologico
-
-Allegato
-(art. 24 e 25)
-
-Confidenziale
-Modulo per l’iscrizione dei dati del donatore di sperma
-presso l’Ufficio federale dello stato civile, secondo gli articoli 24 e 25 della
-legge del 18 dicembre 1998 sulla medicina della procreazione
-
-R
-
-(data di ricezione)
-
-Da compilare, in modo completo e leggibile, dal medico curante ai sensi dell’articolo 25 LMP:
-Donatore di sperma
-Cognome
-
-Nome(i)
-
-Luogo di nascita (Comune, Cantone /
-Provincia, Stato)
-
-Data di nascita (giorno, mese, anno)
-
-Comune d’origine
-
-Nazionalità
-
-Indirizzo esatto
-Formazione
-Professione
-Data del dono di sperma
-Aspetto fisico
-Corporatura:
-Colore dei capelli:
-
-Colore degli occhi:
-
-Altezza in cm:
-
-Colore della pelle:
-
-Segni particolari:
-Risultati dell’esame medico, allegato busta chiusa (n.):
-Altri dati (ev. rinvio agli allegati):
-
-8
-
-814.902.2
-
-Medicina della procreazione - O
-
-Madre
-Cognome
-
-Nome(i)
-
-Luogo di nascita (Comune, Cantone /
-Provincia, Stato)
-
-Data di nascita (giorno, mese, anno)
-
-Comune d’origine
-
-Nazionalità
-
-Indirizzo esatto
-Data dell’inseminazione
-
-Coniuge della madre
-Cognome
-
-Nome(i)
-
-Luogo di nascita (Comune, Cantone /
-Provincia, Stato)
-
-Data di nascita (giorno, mese, anno)
-
-Comune d’origine
-
-Nazionalità
-
-Indirizzo esatto
-
-Figlio (se noto)
-Cognome
-Luogo di nascita (Comune, Cantone /
-Provincia, Stato)
-
-Nome(i)
-Data di nascita (giorno, mese, anno)
-
- effettiva:
- presunta:
-
-Indirizzo esatto
-
-Nome e indirizzo del medico che ha conservato o ha procurato lo sperma (se diverso
-dal medico curante):
-
-Luogo e data dell’invio dei dati:
-
-Timbro e firma del medico:
+RS 172.042.110
+Le mod. possono essere consultate alla RU 2000 3068.
 
 9
 
-814.902.2
+810.112.2
 
-Protezione dell’equilibrio ecologico
+Medicina e dignità umana
 
-Indirizzo (per lettera raccomandata o mediante corriere privato)
-Ufficio federale dello stato civile
-a.c.a. del caposezione (personale)
-3003 Berna
+Allegato18
 
-Da compilare dall’Ufficio federale dello stato civile
-Data di registrazione:
-
-Numero di registrazione:
-
-Timbro e firma
+18
 
 10
+
+Abrogato dal n. II dell’O del 31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6097).
