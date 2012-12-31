@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Tierseuchen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/27132/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27134/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 9 février 1971
 
 d’application de la législation fédérale sur les épizooties
 (AAE)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 1er juillet 1966 sur les mesures à prendre pour
 combattre les épizooties (ci-après : loi sur les épizooties) ;
@@ -49,25 +48,26 @@ Epizooties – A
 
 Art. 2
 Les organes d’exécution sont :
-a) le Service vétérinaire et le vétérinaire cantonal en ce qui concerne la
-lutte contre les épizooties et, pour autant qu’une tâche particulière ne
-soit pas confiée à une autre autorité, le trafic d’animaux, de produits
-animaux et d’autres objets ;
+a) le Service de la sécurité alimentaire et des affaires vétérinaires, par le
+vétérinaire cantonal en ce qui concerne la lutte contre les épizooties et,
+pour autant qu’une tâche particulière ne soit pas confiée à une autre
+autorité, le trafic d’animaux, de produits animaux et d’autres objets ;
 b) l’Etablissement d’assurance des animaux de rente en ce qui concerne
 l’allocation des indemnités prescrite par la législation fédérale ;
 c) le Service de l’agriculture en ce qui concerne les enregistrements
 prévus aux articles 7 et 18a de l’ordonnance fédérale du 27 juin 1995
 sur les épizooties.
-II. Service vétérinaire et vétérinaire cantonal
+II. Service de la sécurité alimentaire et des affaires vétérinaires et
+vétérinaire cantonal
 Art. 3
-Le Service vétérinaire est l’autorité compétente pour rendre les décisions
-ou prendre les mesures que la législation fédérale confie aux cantons, à
-moins qu’une disposition spéciale n’attribue une tâche particulière à une
-autre autorité.
+Le Service de la sécurité alimentaire et des affaires vétérinaires, par le
+vétérinaire cantonal (ci-après : le Service), est l’autorité compétente pour
+rendre les décisions ou prendre les mesures que la législation fédérale
+confie aux cantons, à moins qu’une disposition spéciale n’attribue une
+tâche particulière à une autre autorité.
 Art. 4
 Les attributions du vétérinaire cantonal sont fixées par la législation
-fédérale ainsi que par son cahier des charges. Il est le chef du Service
-vétérinaire.
+fédérale ainsi que par son cahier des charges.
 Art. 5
 ...
 III. Vétérinaires officiels
@@ -76,20 +76,21 @@ Les vétérinaires officiels et leurs suppléants sont nommés par le Conseil
 d’Etat et sont placés sous la surveillance du vétérinaire cantonal.
 Art. 7
 1 Chaque vétérinaire officiel se voit confier un cercle d’activité. Le nombre
-
 et l’étendue des cercles d’activité sont définis dans une ordonnance
 particulière.
-2 Les tâches des vétérinaires officiels sont celles qui ressortent de la
-législation fédérale sur les épizooties.
+
 2
 
 Epizooties – A
 
 914.10.11
 
+Les tâches des vétérinaires officiels sont celles qui ressortent de la
+législation fédérale sur les épizooties.
 3 Les vétérinaires officiels exécutent en outre les mandats qui leur sont
+confiés par le Service dans le domaine :
+2
 
-confiés par le Service vétérinaire dans le domaine :
 a) de la protection des animaux ;
 b) de la surveillance du relevé des antibiotiques administrés conformément
 à l’article 160 al. 8 de la loi fédérale du 29 avril 1998 sur l’agriculture.
@@ -100,33 +101,26 @@ V. Inspecteurs des ruchers
 Art. 11
 1 Le territoire du canton est divisé en cercles d’inspection des ruchers ; le
 
-nombre et la délimitation de ces cercles sont arrêtés par le Conseil d’Etat.
-Les inspecteurs des ruchers et leurs suppléants sont nommés par le
-Conseil d’Etat sur proposition de la Fédération cantonale d’apiculture.
-Leurs tâches sont celles qui ressortent de la législation fédérale ainsi que de
-leur cahier des charges.
-3 ...
-4 Les inspecteurs des ruchers sont indemnisés par l’Etablissement
-d’assurance des animaux de rente.
-2
-
+nombre et la délimitation de ces cercles sont arrêtés par la Direction.
+2 Les inspecteurs des ruchers ainsi que leurs suppléants sont nommés par la
+Direction, sur la proposition du Service. Leur statut, leurs tâches et leur
+rémunération sont définis par la Direction.
 VI. Destruction des cadavres
 Art. 12 et 13
 ...
 VII. Professions para-vétérinaires
 Art. 14
 ...
-
+Trafic d’animaux, de produits d’animaux et d’autres objets
+VIII. Identification
+Art. 15
+...
 3
 
 Epizooties – A
 
 914.10.11
 
-Trafic d’animaux, de produits d’animaux et d’autres objets
-VIII. Identification
-Art. 15
-...
 IX. Laissez-passer
 Animaux des espèces équine, bovine, ovine, caprine ou porcine
 Art. 16 à 19
@@ -138,8 +132,13 @@ surveillance du transport des animaux au sens de l’ordonnance fédérale sur
 les épizooties.
 XI. Foires, marchés, expositions de bétail et autres manifestations
 Art. 21
-...
+1 Le Service est compétent pour délivrer les autorisations relatives à des
 
+manifestations, de portée régionale ou suprarégionale, qui impliquent
+l’utilisation d’animaux vivants.
+2 Les autorisations peuvent être subordonnées à des conditions et liées à des
+charges relevant, notamment, de la législation sur la protection des
+animaux.
 XII. Transhumance
 Art. 22
 ...
@@ -148,15 +147,16 @@ XIII. Viandes et déchets destinés à l’affouragement
 Art. 23
 ...
 
+XIV. Indemnités pour pertes de bétail
+Art. 24
+...
+
 4
 
 Epizooties – A
 
 914.10.11
 
-XIV. Indemnités pour pertes de bétail
-Art. 24
-...
 XV. Dispositions pénales et voies de recours
 Art. 25
 La poursuite et le jugement des infractions à la législation sur la lutte contre
