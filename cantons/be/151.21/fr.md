@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.21"
 title: "Gesetz über den Grossen Rat"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128764/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/128767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22934"
 format: "pdf"
 ---
@@ -662,9 +662,10 @@ elle préavise les recours en grâce et les demandes de poursuites pénales;
 
 f
 
-elle décide, sous réserve du droit d'évocation du Grand Conseil, de la création, de la suppression
-et de la modification du territoire de communes selon les prescriptions de la législation sur les
-communes;
+elle préavise les affaires relatives à la création, à la suppression et à la modification du territoire
+ou à la fusion de communes lorsque le Conseil-exécutif s'y est opposé, ainsi que les affaires
+concernant les fusions ordonnées au sens de l'article 108, alinéa 3 de la Constitution cantonale;
+[Teneur du 23. 9. 2012]
 
 g
 
@@ -1629,3 +1630,5 @@ ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur d
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 19.1.2009 L
 ROB 09–86; en vigueur dès le 1. 6. 2010 et le 1. 1. 2011 (art. 23, 35, 37 et 68f)
+23.9.2012 L
+ROB 12–83 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2013
