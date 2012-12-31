@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/775"
 title: "Ordinanza del 29 ottobre 2008 concernente il Sistema d'informazione per il Servizio veterinario pubblico (O-SISVet)"
 short: "O-SISVet"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/775/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-775-20090101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/775/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-775-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per il Servizio veterinario pubblico
 916.408
 
 (O-SISVet)
-del 29 ottobre 2008 (Stato 1° gennaio 2009)
+del 29 ottobre 2008 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 54a della legge del 1° luglio 19661 sulle epizoozie (LFE),
@@ -280,7 +280,8 @@ per l’utilizzo del sistema.
 
 a.
 
-i nomi e gli indirizzi delle persone nonché le informazioni riguardanti l’ubicazione delle aziende;
+i nomi e gli indirizzi delle persone nonché le informazioni riguardanti
+l’ubicazione delle aziende;
 
 b.
 
@@ -354,7 +355,8 @@ dell’esecuzione
 
 collaboratori delle autorità cantonali d’esecuzione come pure i collaboratori
 dell’UFV, dell’UFSP, dell’UFAG e dell’UFAL di cui all’articolo 11 lettera b hanno
-accesso mediante procedura di richiamo ai seguenti dati raccolti nell’ambito dell’esecuzione:
+accesso mediante procedura di richiamo ai seguenti dati raccolti nell’ambito
+dell’esecuzione:
 a.
 
 dati che hanno inserito personalmente nel sistema;
@@ -508,15 +510,16 @@ importo annuo pari a 100 000 franchi.
 2 Gli importi a carico dei singoli Cantoni sono calcolati in base al numero di posta-
 
 zioni d’accesso di cui dispongono. I Cantoni con oltre due postazioni d’accesso
-beneficiano della riduzione dell’importo a loro carico per le postazioni d’accessso
-supplementari.
 
 3
 4
+
 5
 
 RS 235.1
-RS 172.010.58
+[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2. RU 2011 6093 art. 29 cpv.
+1]. Vedi ora l’O del 9 dic. 2011 concernente l’informatica e la telecomunicazione
+nell’Amministrazione federale (RS 172.010.58).
 RS 152.1
 
 7
@@ -525,6 +528,8 @@ RS 152.1
 
 Agricoltura
 
+beneficiano della riduzione dell’importo a loro carico per le postazioni d’accessso
+supplementari.
 3 Il pagamento degli importi a carico dei Cantoni per le postazioni d’accesso è
 
 disciplinato negli accordi di utilizzazione.
@@ -538,20 +543,17 @@ Art. 24
 
 Esecuzione
 
-Il DFE può emanare disposizioni esecutive.
+Il Dipartimento federale dell’interno6 può emanare disposizioni esecutive.
 Art. 25
 
 Abrogazione del diritto previgente
 
-L’articolo 65b dell’ordinanza del 27 giugno 19956 sulle epizoozie è abrogato.
+L’articolo 65b dell’ordinanza del 27 giugno 19957 sulle epizoozie è abrogato.
 Art. 26
 
 Modifica del diritto vigente
 
-L’ordinanza del 23 aprile 20087 sulla protezione degli animali è modificata come
-segue:
-Art. 212a
-...
+...8
 Art. 27
 
 Entrata in vigore
@@ -559,12 +561,17 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
 6
+
 7
+8
 
 8
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 RS 916.401
-RS 455.1. La modifica qui appresso è inserita nel testo menzionato.
+La mod. può essere consultata alla RU 2008 5589.
 
 Sistema d’informazione per il Servizio veterinario pubblico
 
@@ -605,7 +612,7 @@ UFSP-Coll.
 
 Collaboratore dell’UFSP che si occupa di compiti concernenti le
 autorizzazioni per aziende secondo l’articolo 13 dell’ordinanza del
-23 novembre 20058 sulle derrate alimentari e gli oggetti d’uso
+23 novembre 20059 sulle derrate alimentari e gli oggetti d’uso
 (ODerr)
 
 UFAG-Coll.
@@ -621,28 +628,31 @@ Fonti di dati
 1
 
 Dati secondo l’articolo 15 capoverso 1 lettera f dell’ordinanza del
-7 dicembre 19989 sui dati agricoli;
+7 dicembre 199810 sui dati agricoli;
 
 2
 
 Banca dati sul traffico di animali (BDTA) secondo gli articoli 3 e 4
-dell’ordinanza del 23 novembre 200510 BDTA;
+dell’ordinanza del 23 novembre 200511 BDTA;
 
 3
 
 Registro delle imprese e degli stabilimenti (RIS) secondo l’allegato
-dell’ordinanza del 30 giugno 199311 sul Registro delle imprese e
+dell’ordinanza del 30 giugno 199312 sul Registro delle imprese e
 degli stabilimenti;
 
-8
 9
 10
 11
 
 RS 817.02
 RS 919.117.71
-RS 916.404
+[RU 2005 5573, 2007 4477 4659 n. II 6167 all. n. 3, 2008 2275 n. II 2 3579 5879, 2009
+4255 all. n. 1, 2010 2531 n. II. RU 2011 5453 n. I dell’all. n. 2] . Vedi ora l’O del 26 ott.
+2011 (RS 916.404.1).
 RS 431.903
+
+12
 
 9
 
@@ -658,12 +668,12 @@ autorità veterinaria cantonale);
 5
 
 Banca dati di laboratorio dell’UFV secondo l’articolo 312
-capoverso 4 dell’ordinanza del 27 giugno 199512 sulle epizoozie;
+capoverso 4 dell’ordinanza del 27 giugno 199513 sulle epizoozie;
 
 6
 
 Carte nazionali e carte geotecniche secondo l’allegato 1,
-identificatori 42 e 48 dell’ordinanza del 21 maggio 200813 sulla
+identificatori 42 e 48 dell’ordinanza del 21 maggio 200814 sulla
 geoinformazione;
 
 7
@@ -729,8 +739,8 @@ Peculiarità che caratterizza un’unità; le categorie riportate nel
 SISVet si basano sulle definizioni contenute nella legislazione sulle
 epizoozie, sulla protezione degli animali o sulle derrate alimentari.
 
-12
 13
+14
 
 10
 
@@ -750,8 +760,8 @@ Formulario
 Formulario standard per la registrazione di dati.
 per l’inserimento dei dati
 Liste di riferi- – liste dei termini (ad es. qualifiche, epizoozie, professioni
-mento
 veterinarie, tipi di aziende) tratti dalla legislazione sulle epizoozie,
+mento
 sulla protezione degli animali e sulle derrate alimentari, che
 servono a caratterizzare le unità e i processi d’esecuzione nel
 settore veterinario (ad es. tipo di autorizzazione, lista delle
@@ -778,10 +788,10 @@ Restrizione
 
 Ordine di un’autorità a intraprendere o a non intraprendere un intervento soltanto a partire da un determinato momento.
 
-Risposta a un «Outbreak response»; funzione del sistema che consente di amministrare le misure disposte dalle autorità in caso di focolaio di
-focolaio di
-un’epizoozia.
+Risposta a un «Outbreak response»; funzione del sistema che consente di amminifocolaio di
+strare le misure disposte dalle autorità in caso di focolaio di
 epizoozia
+un’epizoozia.
 Stato
 epizootico
 
@@ -795,34 +805,141 @@ con animali da reddito, un macello o un detentore di animali.
 
 11
 
+916.408
+
+Agricoltura
+
+3
+
 Diritti di accesso
 
-7
-
-1.2 Numero di identificazione
-Numero ID SISVet (generato automaticamente)
-
-12
-
-1, 2, 4
-2, 4
-
-1, 2, 3, 4
-4
-1, 3, 4
-1,4
-1
-8
-1
-1, 4
-7
-1, 4
-1, 4
-1, 4
+Tipologia d’accesso e contenuto
 
 Provenienza
 dei dati
 
+Utente
+UFVAmmin.
+
+UFVColl.
+
+AVCAmmin.
+
+AVCColl.
+
+Altri coll.
+
+UFALColl.
+
+UFSPColl.
+
+UFAGColl.
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+B
+A
+A
+A
+
+A
+B
+A
+A
+A
+
+A
+B
+A
+A
+A
+
+A
+B
+A
+A
+A
+
+B
+B
+A
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+1. Dati di base
 1.1 Informazioni generiche concernenti l’unità (azienda o
 persona):
 Denominazione dell’unità1
@@ -842,189 +959,39 @@ Indirizzo per la corrispondenza (persona o azienda)1
 Stato dell’unità nel sistema
 – attivo
 – non attivo
+1.2 Numero di identificazione
+Numero ID SISVet (generato automaticamente)
 
-1. Dati di base
+12
 
-Tipologia d’accesso e contenuto
+1, 2, 3, 4
+4
+1, 3, 4
+1,4
+1
+8
+1
+1, 4
+7
+1, 4
+1, 4
+1, 4
 
-3
-
-Agricoltura
-
-A
-
-A
-
-B
-
-A
-B
-A
-A
-A
-
-A
-B
-A
-A
-A
-
-B
-
-A
-A
-
-UFVColl.
-
-A
-A
-
-UFVAmmin.
-
-Utente
-
-B
-
-A
-
-A
-B
-A
-A
-A
-
-A
-A
-
-AVCAmmin.
-
-B
-
-A
-
-A
-B
-A
-A
-A
-
-A
-A
-
-AVCColl.
-
-B
-
-B
-
-B
-B
-A
-B
-B
-
-B
-B
-
-Altri coll.
-
-B
-
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-
-UFALColl.
-
-B
-
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-
-UFSPColl.
-
-B
-
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-
-UFAGColl.
+1, 2, 4
+2, 4
+7
 
 916.408
 
-13
+Sistema d’informazione per il Servizio veterinario pubblico
 
-1.4 Denominazione dell’unità: azienda (categoria)
-Categoria: azienda BDTA/azienda AGIS/SIPA
-Categoria d’azienda secondo la legislazione sulle epizoozie, la
-protezione degli animali, le derrate alimentari o l’agricoltura
-(ad es. macello, allevamento animali da compagnia, locale
-preparazione alimenti per animali)
-
-Utente
-
-A
-
-4
-B
-A
-
-A
-
-1, 4
-
-1, 2
-1, 4
-
-B
-A
-
-B
-A
-A
-B
-B
-
-UFVAmmin.
-
-1, 2
-4
-
-2
-1
-4
-3
-1
+Tipologia d’accesso e contenuto
 
 Numero BDTA1
 Numero d’identificazione cantonale1 della persona o dell’azienda
 Numero attribuito dall’autorità veterinaria
 Numero RIS1
 Numero AGIS/SIPA1 della persona o del tipo di azienda
-
 1.3 Denominazione dell’unità: persona (categoria)
 Categoria: persona BDTA/persona AGIS/SIPA
 Tipo di funzione ufficiale secondo la legislazione sulle epizoozie,
@@ -1035,144 +1002,287 @@ epizoozie, la protezione degli animali, le derrate alimentari o
 l’agricoltura (ad es. responsabile dell’alpeggio, consulente in
 agricoltura)
 Altre denominazioni (unità amministrativa, risorsa del progetto)
+1.4 Denominazione dell’unità: azienda (categoria)
+Categoria: azienda BDTA/azienda AGIS/SIPA
+Categoria d’azienda secondo la legislazione sulle epizoozie, la
+protezione degli animali, le derrate alimentari o l’agricoltura
+(ad es. macello, allevamento animali da compagnia, locale
+preparazione alimenti per animali)
+
+13
 
 Provenienza
 dei dati
 
-Tipologia d’accesso e contenuto
-
-Sistema d’informazione per il Servizio veterinario pubblico
-
-B
-A
-
-A
-
-A
-
-B
-A
-
-B
-B
-A
-B
-B
+Utente
+UFVAmmin.
 
 UFVColl.
 
-B
-A
-
-A
-
-A
-
-B
-A
-
-B
-A
-A
-B
-B
-
 AVCAmmin.
-
-B
-A
-
-A
-
-A
-
-B
-A
-
-B
-A
-A
-B
-B
 
 AVCColl.
 
-B
-D
-
-D
-
-D
-
-B
-D
-
-B
-B
-B
-B
-B
-
 Altri coll.
-
-B
-B
-
-B
-
-B
-
-B
-B
-
-B
-B
-B
-B
-B
 
 UFALColl.
 
-B
-B
-
-B
-
-B
-
-B
-B
-
-B
-B
-B
-B
-B
-
 UFSPColl.
-
-B
-B
-
-B
-
-B
-
-B
-B
-
-B
-B
-B
-B
-B
 
 UFAGColl.
 
+2
+1
+4
+3
+1
+
+B
+A
+A
+B
+B
+
+B
+B
+A
+B
+B
+
+B
+A
+A
+B
+B
+
+B
+A
+A
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+1, 2
+4
+
+B
+A
+
+B
+A
+
+B
+A
+
+B
+A
+
+B
+D
+
+B
+B
+
+B
+B
+
+B
+B
+
+1, 4
+
+A
+
+A
+
+A
+
+A
+
+D
+
+B
+
+B
+
+B
+
+4
+
+A
+
+A
+
+A
+
+A
+
+D
+
+B
+
+B
+
+B
+
+1, 2
+1, 4
+
+B
+A
+
+B
+A
+
+B
+A
+
+B
+A
+
+B
+D
+
+B
+B
+
+B
+B
+
+B
+B
+
 916.408
 
-14
+Agricoltura
 
+Tipologia d’accesso e contenuto
+
+Provenienza
+dei dati
+
+Utente
+UFVAmmin.
+
+UFVColl.
+
+AVCAmmin.
+
+AVCColl.
+
+Altri coll.
+
+UFALColl.
+
+UFSPColl.
+
+UFAGColl.
+
+1.5 Peculiarità della categoria (persona)
+Informazioni utili per l’esecuzione afferenti a una determinata
+categoria (ad es. corsi frequentati, data di conseguimento del
+diploma, professione)
+
+4
+
+A
+
+A
+
+A
+
+A
+
+F
+
+F
+
+F
+
+F
+
+1.6 Cartine geografiche
+Cartine geografiche con le aziende rappresentate secondo le loro
+coordinate
+
+6, 4
+
+A
+
+A
+
+A
+
+A
+
+E
+
+B
+
+B
+
+B
+
+4
+
+A
+
+A
+
+A
+
+A
+
+F
+
+F
+
+F
+
+F
+
+4
+
+B
+
+B
+
+B
+
+B
+
+F
+
+B
+
+F
+
+F
+
+2. Dati raccolti nell’ambito dell’esecuzione
 2.1 Dettagli complementari riguardanti l’unità
 2.1.1 Osservazioni
 Soltanto osservazioni riguardanti l’esecuzione
@@ -1183,124 +1293,14 @@ Progetti ai quali partecipa l’unità
 – Data di elaborazione del progetto
 – Data d’inizio del progetto
 – Data di chiusura del progetto
-B
 
-4
-
-A
-
-A
-
-A
-
-6, 4
-
-1.6 Cartine geografiche
-Cartine geografiche con le aziende rappresentate secondo le loro
-coordinate
-
-Utente
-UFVAmmin.
-
-4
-
-4
-
-1.5 Peculiarità della categoria (persona)
-Informazioni utili per l’esecuzione afferenti a una determinata
-categoria (ad es. corsi frequentati, data di conseguimento del
-diploma, professione)
-
-2. Dati raccolti nell’ambito dell’esecuzione
-
-Provenienza
-dei dati
-
-Tipologia d’accesso e contenuto
-
-Agricoltura
-
-B
-
-A
-
-A
-
-A
-
-UFVColl.
-
-B
-
-A
-
-A
-
-A
-
-AVCAmmin.
-
-B
-
-A
-
-A
-
-A
-
-AVCColl.
-
-F
-
-F
-
-E
-
-F
-
-Altri coll.
-
-B
-
-F
-
-B
-
-F
-
-UFALColl.
-
-F
-
-F
-
-B
-
-F
-
-UFSPColl.
-
-F
-
-F
-
-B
-
-F
-
-UFAGColl.
+14
 
 916.408
 
-B
+Sistema d’informazione per il Servizio veterinario pubblico
 
-7
-
-15
-
-A, B
-
-2, 5, 9
+Tipologia d’accesso e contenuto
 
 2.1.2 Informazioni riguardanti gli animali affetti da diarrea
 virale bovina (BVD)
@@ -1330,61 +1330,69 @@ vaccinazione)
 dell’intervento
 – Data entro cui va concluso l’adempimento
 
-Utente
-UFVAmmin.
+15
 
 Provenienza
 dei dati
 
-Tipologia d’accesso e contenuto
-
-Sistema d’informazione per il Servizio veterinario pubblico
-
-B
-
-A, B
+Utente
+UFVAmmin.
 
 UFVColl.
 
-B
-
-A, B
-
 AVCAmmin.
-
-B
-
-A, B
 
 AVCColl.
 
-F
-
-B
-
 Altri coll.
-
-B
-
-F
 
 UFALColl.
 
-F
-
-F
-
 UFSPColl.
-
-F
-
-F
 
 UFAGColl.
 
+2, 5, 9
+
+A, B
+
+A, B
+
+A, B
+
+A, B
+
+B
+
+F
+
+F
+
+F
+
+7
+
+B
+
+B
+
+B
+
+B
+
+F
+
+B
+
+F
+
+F
+
 916.408
 
-16
+Agricoltura
+
+Tipologia d’accesso e contenuto
 
 2.2 Dettagli riguardanti il compito
 2.2.1 Animali
@@ -1411,96 +1419,87 @@ autorità veterinarie cantonali
 – Numero di controllo delle carni (soltanto per controllori delle
 carni o macelli)
 
-Tipologia d’accesso e contenuto
-
-Agricoltura
-
-Utente
-
-A
-
-A
-
-A
-
-4
-
-1, 2, 4
-
-UFVAmmin.
-
-1, 2, 4
+16
 
 Provenienza
 dei dati
 
-C
-
-A
-
-A
+Utente
+UFVAmmin.
 
 UFVColl.
 
-C
-
-A, B
-
-A
-
 AVCAmmin.
-
-C
-
-A, B
-
-A
 
 AVCColl.
 
-B
-
-B2
-
-B2
-
-B
+Altri coll.
 
 UFALColl.
 
-B
-
-F
-
-Altri coll.
-
-B2
-
-F
-
-F
-
 UFSPColl.
-
-B2
-
-F
-
-B
 
 UFAGColl.
 
+1, 2, 4
+
+A
+
+A
+
+A
+
+A
+
+F
+
+B
+
+F
+
+B
+
+4
+
+A
+
+A
+
+A, B
+
+A, B
+
+B
+
+B
+
+F
+
+F
+
+1, 2, 4
+
+A
+
+C
+
+C
+
+C
+
+B2
+
+B2
+
+B2
+
+B2
+
 916.408
 
-A
+Sistema d’informazione per il Servizio veterinario pubblico
 
-4
-
-17
-
-A
-
-4
+Tipologia d’accesso e contenuto
 
 2.2.4 Casi (maschera principale e maschera panoramica)
 – Numero d’identificazione del caso
@@ -1526,61 +1525,69 @@ d’autorizzazione
 – Nome e cognome della persona che ha chiuso la pratica
 – Indicazione del tipo di inadempimento e degli interventi
 
-Utente
-UFVAmmin.
+17
 
 Provenienza
 dei dati
 
-Tipologia d’accesso e contenuto
-
-Sistema d’informazione per il Servizio veterinario pubblico
-
-A
-
-A
+Utente
+UFVAmmin.
 
 UFVColl.
 
-A
-
-A
-
 AVCAmmin.
-
-A
-
-A
 
 AVCColl.
 
-C
-
-C, E
-
 Altri coll.
-
-B
-
-B
 
 UFALColl.
 
+UFSPColl.
+
 UFAGColl.
+
+4
+
+A
+
+A
+
+A
+
+A
+
+C, E
+
+B
+
+B3
 
 B4
 
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+B
+
+B3
+
 F
-
-UFSPColl.
-
-B3
-
-B3
 
 916.408
 
-4
+Agricoltura
+
+Tipologia d’accesso e contenuto
 
 2.2.4.2 Casi – Informazioni dettagliate (livello 2): richiesta di
 autorizzazione di spostare gli animali
@@ -1606,55 +1613,46 @@ autorizzazione di spostare gli animali
 Provenienza
 dei dati
 
-Tipologia d’accesso e contenuto
-
-Agricoltura
+4
 
 Utente
-
-A
-
 UFVAmmin.
-
-A
 
 UFVColl.
 
-A
-
 AVCAmmin.
-
-A
 
 AVCColl.
 
-C
-
 Altri coll.
-
-B
 
 UFALColl.
 
-F
-
 UFSPColl.
-
-F
 
 UFAGColl.
 
+A
+
+A
+
+A
+
+A
+
+C
+
+B
+
+F
+
+F
+
 916.408
 
-A
+Sistema d’informazione per il Servizio veterinario pubblico
 
-4
-
-19
-
-A
-
-4
+Tipologia d’accesso e contenuto
 
 2.2.4.3 Casi – Informazioni dettagliate (livello 2):
 inadempimenti
@@ -1686,77 +1684,69 @@ caso/l’evento scatenante
 – Risposta scelta per fronteggiare il focolaio d’epizoozia
 – Caso convalidato: sì/no
 
-Utente
-UFVAmmin.
+19
 
 Provenienza
 dei dati
 
-Tipologia d’accesso e contenuto
-
-Sistema d’informazione per il Servizio veterinario pubblico
-
-A
-
-A
+Utente
+UFVAmmin.
 
 UFVColl.
 
-A
-
-A
-
 AVCAmmin.
-
-A
-
-A
 
 AVCColl.
 
-C
-
-C
-
 Altri coll.
-
-B
-
-C
 
 UFALColl.
 
-F
-
-F
-
 UFSPColl.
-
-F
-
-F
 
 UFAGColl.
 
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+C
+
+F
+
+F
+
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+B
+
+F
+
+F
+
 916.408
 
-A
+Agricoltura
 
-A
-
-A
-
-4
-
-4
-
-4
-
-20
-
-A
-
-4
+Tipologia d’accesso e contenuto
 
 2.2.4.5 Casi – Informazioni dettagliate (livello 2): altro caso
 – Nome e cognome della persona che ha annunciato il
@@ -1788,105 +1778,105 @@ l’autorizzazione
 – Esito del test
 – Osservazioni
 
-Utente
-UFVAmmin.
+20
 
 Provenienza
 dei dati
 
-Tipologia d’accesso e contenuto
-
-Agricoltura
-
-A
-
-A
-
-A
-
-A
+Utente
+UFVAmmin.
 
 UFVColl.
 
-A
-
-A
-
-A
-
-A
-
 AVCAmmin.
-
-A
-
-A
-
-A
-
-A
 
 AVCColl.
 
-F
-
-F, E
-
-C
-
-C
-
 Altri coll.
-
-B
-
-F, E
-
-B
-
-C
 
 UFALColl.
 
-F
+UFSPColl.
+
+UFAGColl.
+
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+C
 
 F
 
 F
 
-F
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+B
 
 B4
 
 F
 
-F
-
-UFAGColl.
-
-F
-
-UFSPColl.
-
-916.408
+4
 
 A
+
+A
+
+A
+
+A
+
+F, E
+
+F, E
+
+F
+
+F
+
+4
+
+A
+
+A
+
+A
+
+A
+
+F
 
 B
 
-A, C
+F
 
-4
+F
 
-7
+916.408
 
-4
+Sistema d’informazione per il Servizio veterinario pubblico
 
-21
-
-A
-
-4
+Tipologia d’accesso e contenuto
 
 2.2.8 Unità d’origine dell’epizoozia
 – Tipo di risposta alla comparsa del focolaio
@@ -1920,100 +1910,105 @@ A
 Documenti riguardanti un’unità elaborati nell’ambito di casi
 d’esecuzione
 
-Utente
-UFVAmmin.
+21
 
 Provenienza
 dei dati
 
-Tipologia d’accesso e contenuto
-
-Sistema d’informazione per il Servizio veterinario pubblico
-
-C
-
-B
-
-A
-
-A
+Utente
+UFVAmmin.
 
 UFVColl.
 
-C
-
-B
-
-A
-
-A
-
 AVCAmmin.
-
-C
-
-B
-
-A
-
-A
 
 AVCColl.
 
-F
-
-F
-
-F, E
-
-F, E
-
 Altri coll.
-
-F
-
-F
-
-F, E
-
-F, E
 
 UFALColl.
 
-F
-
-F
-
-F
-
-F
-
 UFSPColl.
-
-F
-
-F
-
-F
-
-F
 
 UFAGColl.
 
+4
+
+A
+
+A
+
+A
+
+A
+
+F, E
+
+F, E
+
+F
+
+F
+
+4
+
+A
+
+A
+
+A
+
+A
+
+F, E
+
+F, E
+
+F
+
+F
+
+7
+
+B
+
+B
+
+B
+
+B
+
+F
+
+F
+
+F
+
+F
+
+4
+
+A, C
+
+C
+
+C
+
+C
+
+F
+
+F
+
+F
+
+F
+
 916.408
 
-22
+Agricoltura
 
-2.4 Progetto d’esecuzione relativo alla campagna di
-vaccinazione Bluetongue
-– Numero di ovini e caprini nonché data di vaccinazione e
-vaccino impiegato
-– Identificazione (n. BDTA) dei bovini
-– Nome
-– Data di nascita
-– Stato vaccinale dell’animale
-– Informazioni sulle date di vaccinazione e sui vaccini impiegati
-– Osservazioni in merito all’animale
+Tipologia d’accesso e contenuto
 
 2.3 Animali (BDTA)
 2.3.1 Elenco dei singoli animali presenti nell’azienda
@@ -2031,187 +2026,176 @@ si trova è sconosciuto)
 destinazione
 – Direzione dello spostamento
 – Identificazione degli animali
+2.4 Progetto d’esecuzione relativo alla campagna di
+vaccinazione Bluetongue
+– Numero di ovini e caprini nonché data di vaccinazione e
+vaccino impiegato
+– Identificazione (n. BDTA) dei bovini
+– Nome
+– Data di nascita
+– Stato vaccinale dell’animale
+– Informazioni sulle date di vaccinazione e sui vaccini impiegati
+– Osservazioni in merito all’animale
 
-Tipologia d’accesso e contenuto
+22
 
-Agricoltura
+Provenienza
+dei dati
 
 Utente
+UFVAmmin.
 
-A
+UFVColl.
+
+AVCAmmin.
+
+AVCColl.
+
+Altri coll.
+
+UFALColl.
+
+UFSPColl.
+
+UFAGColl.
+
+2, 4
+
+B
+
+B
+
+B
+
+B
+
+F
+
+B
+
+F
 
 B
 
 2
 
-4, 9
+B
 
 B
 
-UFVAmmin.
+B
 
-2, 4
+B
 
-Provenienza
-dei dati
+F
+
+B
+
+F
+
+B
+
+4, 9
+
+A
 
 C
 
-B
-
-B
-
-UFVColl.
+A
 
 A
 
-B
-
-B
-
-AVCAmmin.
-
-A
-
-B
-
-B
-
-AVCColl.
-
 F
 
 F
 
 F
 
-Altri coll.
-
 F
-
-B
-
-B
-
-UFALColl.
-
-F
-
-F
-
-F
-
-UFSPColl.
-
-F
-
-B
-
-B
-
-UFAGColl.
 
 916.408
+
+Sistema d’informazione per il Servizio veterinario pubblico
+
+Tipologia d’accesso e contenuto
 
 Provenienza
 dei dati
 
-4
+3. Dati di sistema
+– Liste di riferimento
+– Configurazione del sistema per processi d’esecuzione (profili)
+– Formulari per l’inserimento di dati
 
 Utente
-
-A
-
-A
-
-A
-
 UFVAmmin.
-
-A
-
-F
-
-B
 
 UFVColl.
 
-A
-
-A
-
-B
-
 AVCAmmin.
-
-A
-
-F
-
-B
 
 AVCColl.
 
-F
-
-F
-
-B
-
 Altri coll.
-
-A
-
-F
-
-B
 
 UFALColl.
 
-A
-
-F
-
-B
-
 UFSPColl.
-
-A
-
-F
-
-B
 
 UFAGColl.
 
-916.408
-
-23
-
-4.3 Configurazione utente da parte dell’amministratore
-Impostazione della configurazione utente per i collaboratori da
-4
 A
-F
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
 A
-F
-F
-F
-F
-F
-parte dell’amministratore
-1 Nessun diritto di modifica dei dati importati dalla banca dati dell’UFAG (AGIS/SIPA), dalla BDTA o dal RIS o che provengono dall’Ufficio federale di statistica.
-2 Sono visualizzabili esclusivamente le relazioni che provengono dall’AGIS/SIPA o dalla BDTA.
-3 Accesso solo ai dati concernenti le autorizzazioni secondo l’articolo 13 ODerr.
-4 Accesso solo ai dati concernenti i casi di inadempimento nell’ambito della protezione degli animali.
 
-4.2 Propria configurazione utente
-Impostazione della configurazione utente da parte dell’utente
-stesso
+F
 
+A
+
+F
+
+F
+
+F
+
+F
+
+F
+
+A
+
+A
+
+A
+
+A
+
+F
+
+A
+
+A
+
+A
+
+4. Dati utenti
 4.1 Gestione utenti
-– Impostazioni del login: nome utente, campo, attività,
 4
+– Impostazioni del login: nome utente, campo, attività,
 – Dettagli personali: cognome, nome, lingua, autorità veterinaria
 responsabile dell’utente
 – Impostazioni di base per utilizzare i filtri del sistema (funzioni
@@ -2220,17 +2204,30 @@ di ricerca)
 visualizzazione dei risultati della ricerca
 – Impostazione di sicurezza (attribuzione dei ruoli utente nel
 sistema)
+4.2 Propria configurazione utente
+Impostazione della configurazione utente da parte dell’utente
+stesso
 
-4. Dati utenti
+4
 
-3. Dati di sistema
-– Liste di riferimento
-– Configurazione del sistema per processi d’esecuzione (profili)
-– Formulari per l’inserimento di dati
+4.3 Configurazione utente da parte dell’amministratore
+4
+A
+F
+A
+F
+F
+F
+F
+F
+Impostazione della configurazione utente per i collaboratori da
+parte dell’amministratore
+1 Nessun diritto di modifica dei dati importati dalla banca dati dell’UFAG (AGIS/SIPA), dalla BDTA o dal RIS o che provengono dall’Ufficio federale di statistica.
+2 Sono visualizzabili esclusivamente le relazioni che provengono dall’AGIS/SIPA o dalla BDTA.
+3 Accesso solo ai dati concernenti le autorizzazioni secondo l’articolo 13 ODerr.
+4 Accesso solo ai dati concernenti i casi di inadempimento nell’ambito della protezione degli animali.
 
-Tipologia d’accesso e contenuto
-
-Sistema d’informazione per il Servizio veterinario pubblico
+23
 
 916.408
 
