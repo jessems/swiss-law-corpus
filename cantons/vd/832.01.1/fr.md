@@ -3,528 +3,1556 @@ jurisdiction: "VD"
 number: "832.01.1"
 title: "RÈGLEMENT concernant la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f1ebf14c-4c99-4d9b-9ad3-207b9a03211c/html"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/96699/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19046"
-format: "portal-html"
+format: "pdf"
 ---
 
+Adopté le 18.09.1996, entrée en vigueur le 01.01.1997 - Etat au 01.01.2013 (en vigueur)
+
 RÈGLEMENT
-
-concernant la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie
-
+concernant la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur
+l'assurance-maladie
 (RLVLAMal)
+
+832.01.1
 
 du 18 septembre 1996
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 9 novembre 2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises
-
-vu la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie
-
-vu le préavis du Département de la santé et de l'action sociale
-
+vu la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie (LAVAMal) A
+vu le préavis du Département de la prévoyance sociale et des assurances B
 arrête
 
-###### Art. 1[^1]
+Art. 1 6
+1
 
-<sup>1</sup> Le présent règlement fixe :
+Le présent règlement fixe :
+a.
+b.
+c.
 
-- a. l'organisation et les tâches de l'Organe cantonal de contrôle de l'assurance en cas de maladie et d'accidents (ci-après : l'OCC) ;
-- b. les tâches et obligations des assureurs ;
-- c. la procédure relative au subside individuel et au recouvrement des primes et de la participation aux coûts.
+l'organisation et les tâches de l'Office vaudois de l'assurance-maladie (ci-après : l'OVAM) ;
+les tâches et obligations des assureurs ;
+la procédure relative aux subsides individuels et au non-paiement des primes et participations aux coûts
+arriérées.
 
-# Titre I Organe cantonal de contrôle de l'assurance en cas de maladie et d'accidents (OCC)[^2]
+TITRE I
 
-## Chapitre I Organisation
+OFFICE VAUDOIS DE L'ASSURANCE-MALADIE (OVAM)6
 
-###### Art. 2 Obligation des assureurs envers l'OCC (art. 3, al. 3 loi)[^3]
+Chapitre I
 
-<sup>1</sup> Les assureurs ont l'obligation :
+Organisation
 
-- a. de fournir à l'OCC, gratuitement et en tout temps, tous renseignements ou documents généraux ou individuels utiles à l'exécution de ses tâches, tels que statuts, règlements et barèmes des primes de l'assurance obligatoire des soins et des formes particulières d'assurances prévues par la LAMal ;
-- b. d'utiliser les documents émanant de l'OCC ou, d'entente avec celui-ci, de les remplacer par tout autre support adéquat, pour toutes les obligations découlant de la loi et de son règlement ;
-- c. de se conformer aux directives administratives émises par l'OCC ;
-- d. de désigner un seul répondant résidant dans le canton pour l'ensemble de leurs assurés du canton, qui représente l'assureur dans toutes ses relations avec l'OCC.
+Art. 2
+Obligation des assureurs envers l'OVAM (art. 3, al. 3 loi) 1, 6
+1
+Les assureurs ont l'obligation :
+a.
 
-###### Art. 3 Statut de l'OCC (art. 4 loi)[^4]
+b.
+c.
+d.
 
-<sup>1</sup> L'OCC est un office rattaché au Département de la santé et de l'action sociale et dépend du Service des assurances sociales et de l'hébergement. Il est placé sous la responsabilité d'un directeur.
+de fournir à l'OVAM, gratuitement et en tout temps, tous renseignements ou documents généraux ou
+individuels utiles à l'exécution de ses tâches, tels que statuts, règlements et barèmes des primes de l'assurance
+obligatoire des soins et des formes particulières d'assurances prévues par la loi fédérale du 18 mars 1994 sur
+l'assurance-maladie (ci-après : LAMalA) ;
+d'utiliser les documents émanant de l'OVAM ou, d'entente avec celui-ci, de les remplacer par tout autre support
+adéquat, pour toutes les obligations découlant de la loi et de son règlement ;
+de se conformer aux directives administratives émises par l'OVAM ;
+de désigner un seul répondant pour l'ensemble de leurs assurés du canton, qui représente l'assureur dans toutes
+ses relations avec l'OVAM.
 
-###### Art. 4 …[^5]
+Art. 3
+Statut de l'OVAM (art. 4 loi)6
+1
+L'OVAM est un office rattaché au Département de la santé et de l'action sociale (ci-après : le département) et dépend du
+Service des assurances sociales et de l'hébergement (ci-après : SASH). Il est placé sous la responsabilité d'un directeur.
+Art. 4 3
 
-###### Art. 5 …[^6]
+…
 
-###### Art. 6 …[^7]
+Art. 5 3
 
-###### Art. 7 e) circulaires[^8]
+…
 
-<sup>1</sup> L'OCC édicte des directives d'application concernant l'ensemble de ses tâches.
+Art. 6 3
 
-## Chapitre II Tâches
+…
 
-###### Art. 8 Tâches de l'OCC (art. 4, al. 1 loi)[^9]
+Art. 7
+Directives6
+1
+L'OVAM édicte des directives d'application concernant l'ensemble de ses tâches.
 
-<sup>1</sup> L'OCC est chargé de :
+Chapitre II
 
-- a. veiller à ce que toutes les personnes soumises à l'obligation de s'assurer soient affiliées auprès d'un assureur ; l'OCC ne peut être rendu responsable de la non-affiliation d'une personne soumise à l'obligation de s'assurer ;
-- b. affilier d'office auprès d'un assureur les personnes soumises à l'obligation de s'assurer lorsque celles-ci, ou leurs représentants légaux, n'ont pas manifesté leur choix ou refusent toute affiliation ;
-- c. décider des exceptions à l'obligation de s'assurer, sur requête des catégories de personnes qui remplissent les conditions posées par l'Ordonnance du 27 juin 1995 sur l'assurance-maladie (ci-après : OAMal) ;
-- d. statuer sur le droit au subside et ordonner le paiement des subsides en application de la loi ;
-- e. appliquer la procédure de recouvrement prévue par la loi ;
-- f. ...
+Tâches
 
-###### Art. 9 …[^10]
+Art. 8
+Tâches de l'OVAM (art. 4, al. 1 loi)6
+1
+L'OVAM est chargé de :
+a.
 
-###### Art. 10[^11]
+veiller à ce que toutes les personnes soumises à l'obligation de s'assurer soient affiliées auprès d'un assureur ;
 
-<sup>1</sup> La Caisse cantonale de compensation, le cas échéant la commune de domicile, doit fournir gratuitement à l'OCC la liste des bénéficiaires de prestations complémentaires AVS/AI ou d'aides complémentaires communales AVS/AI.
+832.01.1
+b.
+c.
+d.
+e.
+f.
+2
 
-<sup>2</sup> La Caisse cantonale de compensation fournit en outre gratuitement à l'OCC les renseignements nécessaires à l'application de ses tâches.
+R. d'applic. LVLAMal
 
-## Chapitre III ...
+affilier d'office auprès d'un assureur les personnes soumises à l'obligation de s'assurer lorsque celles-ci, ou leurs
+représentants légaux, n'ont pas manifesté leur choix ou refusent toute affiliation ;
+décider des exceptions à l'obligation de s'assurer, sur requête des catégories de personnes qui remplissent les
+conditions posées par l'ordonnance fédérale du 27 juin 1995 sur l'assurance-maladie (ci-après : OAMalA) ;
+statuer sur le droit au subside et ordonner le paiement des subsides en application de la loiB ;
+appliquer la procédure prévue par la loi en cas de non-paiement des primes et des participations aux coûts
+arriérées ;
+...
 
-###### Art. 11 …[^12]
+Il ne peut être rendu responsable de la non-affiliation d'une personne soumise à l'obligation de s'assurer.
 
-###### Art. 12 …[^13]
+Art. 9 1
 
-## Chapitre IV Affiliation, dispenses et données statistiques
+…
 
-###### Art. 13 Affiliation des personnes entrant dans le canton (art. 6 loi)[^14]
+Art. 10 6
+1
 
-<sup>1</sup> Les personnes tenues d'annoncer leur arrivée au contrôle des habitants, et qui répondent aux conditions de l'obligation de s'assurer, pourvoient à leur affiliation auprès d'un assureur dans les trois mois suivant leur déclaration d'arrivée. Passé ce délai, s'applique l'article 6 de la loi[^15] .
+La Caisse cantonale vaudoise de compensation, le cas échéant la commune de domicile, doit fournir gratuitement à
+l'OVAM la liste des bénéficiaires de prestations complémentaires AVS/AI, de prestations complémentaires cantonales pour
+familles, de prestations cantonales de la rente-pont ou d'aides complémentaires communales AVS/AI.
+2
 
-<sup>2</sup> Les bureaux communaux de contrôle des habitants ainsi que les employeurs informent les personnes concernées selon les directives de l'OCC.
+Elle fournit en outre gratuitement à l'OVAM les renseignements sur les bénéficiaires dont ce dernier a besoin pour
+accomplir ses tâches.
 
-<sup>3</sup> La preuve de l'affiliation doit être remise par l'assuré à l'agence d'assurances sociales de sa commune de domicile, notamment sous forme de copie de son attestation d'assurance.
+Chapitre III
+Art. 11 3
 
-###### Art. 14 Disparition[^16]
+…
 
-<sup>1</sup> Lorsqu'une personne soumise à l'assurance obligatoire disparaît du canton, son affiliation est suspendue jusqu'à son retour, mais au plus durant une période de douze mois après son départ. Si elle n'avait en réalité jamais quitté le canton, la suspension est annulée.
+Art. 12 3
 
-<sup>2</sup> Si la personne disparue réintègre son domicile durant la période de suspension, ses droits et obligations envers son assureur prennent effet dès le jour de son retour.
+…
 
-<sup>3</sup> Si la personne disparue n'a pas réintégré son domicile durant la période de suspension, elle est radiée de l'effectif de son assureur avec effet au premier jour qui suit cette période.
+Chapitre IV
 
-###### Art. 15 Dissolution d'un assureur (art. 7 loi)[^17]
+...
 
-<sup>1</sup> Lorsqu'un assureur prévoit sa dissolution sans reprise par un autre assureur, il est tenu d'aviser immédiatement, par écrit, tous les assurés et l'OCC.
+Affiliation, dispenses et données statistiques6
 
-<sup>2</sup> Au plus tard à la date de dissolution, l'assureur transmet à l'OCC la liste de tous ses assurés dont il n'a pas obtenu la preuve de leur réaffiliation auprès d'un autre assureur.
+Art. 13
+Affiliation des personnes entrant dans le canton (art. 6 loi) 1, 6
+1
+Les personnes tenues d'annoncer leur arrivée au contrôle des habitants, et qui répondent aux conditions de l'obligation de
+s'assurer, pourvoient à leur affiliation auprès d'un assureur dans les trois mois suivant leur arrivée. Passé ce délai,
+l'article 6 de la loi s'applique.
+2
 
-<sup>3</sup> L'OCC fixe un délai de trois mois à ces assurés afin qu'ils pourvoient à leur réaffiliation. A l'échéance de ce délai, les personnes non assurées sont affiliées d'office auprès d'autres assureurs par le département. Le département tient notamment compte des coûts et des effectifs desdits assureurs.
+Les bureaux communaux de contrôle des habitants ainsi que les employeurs informent les personnes concernées selon les
+directives de l'OVAM.
+3
 
-###### Art. 15a Dispense de l'obligation d'assurance[^18] – a) principe
+La preuve de l'affiliation doit être remise par l'assuré à l'agence d'assurances sociales de sa commune de domicile, par
+exemple sous la forme d'une copie de son attestation d'assurance.
+Art. 14
+Disparition6
+1
+Lorsqu'une personne soumise à l'assurance obligatoire disparaît du canton, son affiliation et l'échéance de ses primes sont
+suspendues. Si elle n'avait en réalité jamais quitté le canton, la suspension est annulée avec effet rétroactif.
+1bis
 
-<sup>1</sup> Pour obtenir la dispense de l'obligation d'assurance en Suisse, conformément aux dispositions de l'OAMal, les personnes concernées doivent respecter la procédure fixée aux articles 15b à 15e.
+La suspension dure jusqu'au retour de l'assuré, mais au plus durant une période maximale de douze mois, calculée
+a.
+b.
 
-###### Art. 15b b) conditions[^19]
+après son départ, qu'il ait ou non été annoncé au contrôle des habitants ; ou
+dès l'impossibilité de notifier le commandement de payer requis par l'assureur.
 
-<sup>1</sup> La demande de dispense est adressée à l'OCC, accompagnée d'une formule officielle éditée par cet office, établissant que le requérant bénéficie auprès d'un assureur étranger d'une couverture garantissant :
+2
 
-- a. la prise en charge totale des frais d'hospitalisation en division commune des hôpitaux publics et reconnus d'intérêt public du canton, aux tarifs prévus par ceux-ci pour les patients non bénéficiaires de la convention d'hospitalisation en vigueur;
-- b. la prise en charge des traitements ambulatoires;
-- c. la prise en charge totale des frais liés à la maternité, y compris la grossesse, notamment les frais d'accouchement en division commune des hôpitaux publics et reconnus d'intérêt public du canton, aux tarifs prévus par ceux-ci pour les patientes non bénéficiaires de la convention d'hospitalisation en vigueur.
+Si, durant la période de suspension, la personne disparue réintègre son domicile ou demande des prestations, ses droits et
+obligations envers son assureur prennent effet dès le jour de son retour, respectivement dès celui où les prestations sont
+fournies.
+3
 
-<sup>2</sup> Lorsque l'attestation de garantie signée de l'assureur étranger comporte des réserves, la dispense est refusée.
+Si la personne disparue n'a pas réintégré son domicile ou demandé de prestations au terme de la période de suspension,
+elle est radiée de l'effectif de son assureur avec effet au premier jour de la période de suspension. L'assureur procède à la
+radiation sur accord de l'OVAM.
+Art. 15
+Dissolution d'un assureur (art. 7 loi)6
+1
+Lorsqu'un assureur prévoit sa dissolution sans reprise par un autre assureur, il est tenu d'aviser immédiatement, par écrit,
+tous les assurés et l'OVAM.
+2
 
-###### Art. 15c c) délai[^20]
+Au plus tard à la date de dissolution, l'assureur transmet à l'OVAM la liste de tous ses assurés dont il n'a pas obtenu la
+preuve de leur réaffiliation auprès d'un autre assureur.
 
-<sup>1</sup> La demande de dispense doit être présentée dans les trois mois dès l'arrivée dans le canton, accompagnée de la formule d'attestation de garantie prévue à l'article 15b.
+Assurance-maladie
 
-###### Art. 15d d) durée[^21]
+832.01.1
 
-<sup>1</sup> Lorsque les conditions d'octroi sont remplies, l'OCC délivre une dispense qui en précise la durée de validité.
+3
 
-<sup>2</sup> La durée de validité d'une dispense est de 5 ans au maximum.
+L'OVAM fixe un délai de trois mois à ces assurés afin qu'ils pourvoient à leur réaffiliation. A l'échéance de ce délai, les
+personnes non assurées sont affiliées d'office auprès d'autres assureurs par l'OVAM, en tenant notamment compte des
+effectifs desdits assureurs.
+Art. 15a
 
-<sup>3</sup> A l'échéance de la dispense, l'OCC examine si les conditions d'octroi d'une nouvelle dispense sont remplies.
+Dispense de l'obligation d'assurance 1
+a) principe
 
-###### Art. 15e e) caducité[^22]
+1
 
-<sup>1</sup> Les personnes au bénéfice d'une dispense dont les conditions d'octroi ne sont plus remplies sont tenues de s'affilier sans délai conformément à la loi.
+Pour obtenir la dispense de l'obligation d'assurance en Suisse, conformément aux dispositions de l'OAMal A, les personnes
+concernées doivent respecter la procédure fixée aux articles 15b à 15e.
+Art. 15b
 
-###### Art. 16 Données statistiques (art. 8 loi)[^23]
+b) conditions 1, 6
 
-<sup>1</sup> Les assureurs communiquent au SASH les données statistiques requises par l'Office fédéral des assurances sociales, pour la part qui concerne leurs assurés dans le canton.
+1
 
-# Titre II Subsides individuels et recouvrement des primes, franchises et quotes-parts de l'assurance obligatoire des soins[^24]
+La demande de dispense est adressée à l'OVAM, accompagnée d'une formule officielle éditée par cet office, établissant
+que le requérant bénéficie auprès d'un assureur étranger d'une couverture garantissant :
+a.
 
-## Chapitre I Bénéficiaires
+b.
+c.
 
-###### Art. 17 Restriction à la condition économique modeste (art. 9 loi)[^25]
+2
 
-<sup>1</sup> Au sens de l'article 9, alinéa 3 de la loi, n'est notamment pas considérée comme étant de condition économique modeste la personne qui, par choix personnel :
+la prise en charge totale des frais d'hospitalisation en division commune des hôpitaux publics et reconnus
+d'intérêt public du canton, aux tarifs prévus par ceux-ci pour les patients non bénéficiaires des conventions
+d'hospitalisation en vigueur ;
+la prise en charge des traitements ambulatoires ;
+la prise en charge totale des frais liés à la maternité, y compris la grossesse, notamment les frais
+d'accouchement et les soins accordés au nouveau-né en bonne santé et son séjour en division commune des
+hôpitaux publics et reconnus d'intérêt public du canton, aux tarifs prévus par ceux-ci pour les patientes non
+bénéficiaires des conventions d'hospitalisation en vigueur.
 
-- a contracté des dettes en vue d'investissement, a utilisé une partie de son patrimoine pour se constituer une rente viagère ou s'est dessaisie de tout ou partie de ses biens sans contrepartie équitable,
-- est au bénéfice de prestations d'entretien accordées par une communauté religieuse ou apparentée,
-- a intentionnellement renoncé, en fonction de conditions librement choisies, à mettre toute sa capacité de gain à contribution.
+Lorsque l'attestation signée de l'assureur étranger comporte des réserves, la dispense est refusée.
 
-###### Art. 18 Couple[^26]
+Art. 15c
 
-<sup>1</sup> L'on entend par couple, les conjoints, les partenaires enregistrés et les personnes qui vivent durablement en ménage commun. Sont assimilés aux couples, les célibataires, veuves, veufs, divorcées, divorcés qui ont un ou plusieurs enfants mineurs, en apprentissage ou aux études et dont ils assument l'entretien complet.
+c) délai 1, 6
 
-###### Art. 19 Conjoint et enfants[^27]
+1
 
-<sup>1</sup> Pour le conjoint ou le partenaire enregistré qui n'est pas contribuable distinct, le revenu déterminant est celui des époux ou des partenaires enregistrés vivant en ménage commun. Toutefois, pour les enfants au sens de l'article 11, alinéa 2 de la loi qui, à raison de leur propre gain régulier ou de leur fortune, paient un impôt conformément à la loi sur les impôts directs cantonaux, et dont la famille a elle-même droit au subside, le revenu déterminant est celui qui résulte de leur propre taxation.
+La demande de dispense doit être présentée dans les trois mois dès l'arrivée dans le canton, accompagnée de la formule
+d'attestation prévue à l'article 15b.
+2
 
-###### Art. 20 Subside aux enfants (art. 11, al. 2 loi)[^28]
+En cas de demande tardive, la dispense sera accordée aux conditions de l'article 15b et prendra effet le premier jour du
+mois au cours duquel le requérant a déposé sa demande.
+Art. 15d
 
-<sup>1</sup> Conformément à l'article 11, alinéa 2 de la loi, donnent droit au subside les enfants :
+d) durée 1, 6
 
-- a. dont le ou les parents vivant avec eux remplissent les conditions de l'article 9 de la loi,
-- b. ou dont la tutelle a été instituée ou transférée dans le canton et dont les parents réalisent les conditions de l'article 9 de la loi.
+1
 
-## Chapitre II Calcul du subside et cas spéciaux
+Lorsque les conditions d'octroi sont remplies, l'OVAM délivre une dispense qui en précise la durée de validité.
 
-###### Art. 21 Calcul du subside (art. 17 loi)[^29]
+2
 
-<sup>1</sup> Conformément à l'article 17 de la loi, le subside est calculé au moyen des formules suivantes, dont les valeurs des paramètres sont arrêtées par le Conseil d'Etat (le montant ainsi calculé est arrondi au franc supérieur) :
+La durée de validité d'une dispense est de 5 ans au maximum.
 
-Pour les personnes seules : Voir formule 1
+3
 
-Paramètres :
+A l'échéance de la dispense, l'OVAM examine si les conditions d'octroi d'une nouvelle dispense sont remplies.
 
-E1 est le subside minimum pour une personne seule,
+Art. 15e
 
-F1 est le subside maximum pour une personne seule,
+e) caducité 1
 
-C1 est la limite inférieure de revenu déterminant pour une personne seule, au-dessous duquel le subside est maximum,
+1
 
-A1 est la limite supérieure de revenu déterminant pour une personne seule, à partir duquel l'assuré ne bénéficie plus de subside,
+Les personnes au bénéfice d'une dispense dont les conditions d'octroi ne sont plus remplies sont tenues de s'affilier sans
+délai conformément à la loi A.
+Art. 16
+Données statistiques (art. 8 loi)6
+1
+Les assureurs communiquent au SASH les données statistiques requises par l'Office fédéral de la santé publique, pour la
+part qui concerne leurs assurés dans le canton.
+Art. 16a
+Communication des données (art. 6a loi)6
+1
+Dans le cadre des tâches qui lui sont confiées, l'OVAM traite les données communiquées par les assureurs notamment
+pour contrôler le respect de l'obligation d'assurance, éviter les affiliations d'office inutiles, détecter d'une manière précoce
+les doubles affiliations et garantir un octroi efficace et rapide des subsides.
+2
 
-P est le coefficient de progressivité de la courbe.
+A la demande de l'OVAM, les assureurs communiquent à celui-ci notamment les informations suivantes :
+a.
+b.
+c.
+d.
 
-Revenu déterminant = revenu déterminant du requérant.
+les mutations des données concernant un rapport d'assurance ;
+l'existence ou l'absence d'un rapport d'assurance ;
+les rapports d'assurance de tous les assurés domiciliés dans le canton ;
+la liste des assurés n'ayant pas pu changer d'assureur en raison de l'article 64a, alinéa 6, LAMal.
 
-Pour les adultes en famille (couples avec ou sans enfant(s) et personnes seules avec enfant(s)) : Voir formule 2
+832.01.1
 
-Paramètres :
+R. d'applic. LVLAMal
 
-E2 est le subside minimum pour un adulte dans une famille,
+TITRE II
 
-F2 est le subside maximum pour un adulte dans une famille,
+SUBSIDES
+ET NON-PAIEMENT DES ARRIÉRÉS DE PRIMES ET DE PARTICIPATION AUX
+6
+COÛTS
 
-C2 est la limite inférieure de revenu déterminant applicable à un adulte dans une famille, au-dessous duquel le subside est maximum,
+Chapitre I
 
-A2 est la limite supérieure de revenu déterminant applicable à un adulte dans une famille, à partir duquel l'assuré ne bénéficie plus de subside,
+Bénéficiaires
 
-P est le coefficient de progressivité de la courbe.
+Art. 17
+Restriction à la condition économique modeste (art. 9 loi)6
+1
+Au sens de l'article 9, alinéa 3, de la loi, n'est notamment pas considérée comme étant de condition économique modeste
+la personne qui, par choix personnel :
+a.
+b.
+c.
+d.
 
-Revenu déterminant = revenu déterminant applicable au requérant.
+a contracté des dettes en vue d'investissement, a utilisé une partie de son patrimoine pour se constituer une
+rente viagère ou s'est dessaisie de tout ou partie de ses biens sans contrepartie équitable ;
+est au bénéfice de prestations d'entretien accordées par une communauté religieuse ou apparentée ;
+a intentionnellement et librement renoncé à mettre toute sa capacité de gain à contribution ;
+renonce sciemment à des prestations auxquelles elle pourrait avoir droit en vertu d'une autre assurance sociale.
 
-Pour les enfants :
+Art. 18 4, 5
+1
 
-Si le revenu déterminant du ménage auquel appartient l'enfant est inférieur ou égal à C3, le subside est maximum et vaut F3.
+L'on entend par couple, les conjoints, les partenaires enregistrés et les personnes qui vivent en ménage commun au sens
+des dispositions de la loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et
+au logement cantonales vaudoises (art. 10, al. 1, lit. d) A. Lorsque les conditions d'octroi sont remplies, les célibataires,
+veuves, veufs, divorcées, divorcés qui ont un ou plusieurs enfants mineurs, en apprentissage ou aux études et dont ils
+assument l'entretien complet, bénéficient du subside applicable à un adulte en famille.
+Art. 19
+Conjoint et enfants 4
+1
+Pour le conjoint ou le partenaire enregistré qui n'est pas contribuable distinct, le revenu déterminant est celui des époux ou
+des partenaires enregistrés vivant en ménage commun. Toutefois, pour les enfants au sens de l'article 11, alinéa 2 de la loi
+A
+qui, à raison de leur propre gain régulier ou de leur fortune, paient un impôt conformément à la loi sur les impôts directs
+cantonaux B, et dont la famille a elle-même droit au subside, le revenu déterminant est celui qui résulte de leur propre
+taxation.
+Art. 20
+Déduction pour enfants à charge (art. 11, al. 2 loi)6
+1
+Conformément à l'article 11, alinéa 2, de la loi, les enfants dont la tutelle a été instituée ou transférée dans le canton
+donnent également droit à la déduction pour enfant à charge aux parents nourriciers.
 
-Si le revenu déterminant du ménage auquel appartient l'enfant est supérieur à C3 et inférieur ou égal à A3, le subside est déterminé par la formule : Voir formule 3
+Chapitre II
+Art. 21
 
-Si le revenu déterminant du ménage auquel appartient l'enfant est supérieur à A3 et inférieur ou égal à B3, le subside est déterminé par la formule : Voir formule 4
+Calcul du subside et cas spéciaux
+Calcul du subside (art. 17 loi) 1, 2, 6, 7
 
-Si le revenu déterminant du ménage auquel appartient l'enfant est supérieur à B3, aucun subside n'est accordé.
+Art. 22
+1
 
-Paramètres :
+Le montant du subside ne peut être supérieur à la prime exigée par l'assureur.
+
+Art. 23
+Calcul du revenu déterminant (art. 11, 12 loi) 1, 4, 5, 6
+1
+Le calcul du revenu déterminant pour l'octroi de la prestation s'effectue selon les principes établis par la loi sur
+l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales
+vaudoises Aet par le règlement d'application y relatif (ci-après : RLHPS)B.
+2
+
+En présence d'un changement de la situation économique réelle du requérant, l'OVAM calcule le revenu déterminant sur
+la base de pièces justificatives fournies par le requérant conformément à l'article 6 RLHPS. Si le revenu déterminant qui en
+résulte s'écarte, conformément à l'article 12 de la loi, de 20 % ou plus du revenu déterminant au sens de l'article 11 de la loi,
+l'OVAM se fonde sur cette situation pour l'octroi du subside.
+3
+
+Sont notamment à prendre en compte les situations suivantes :
+a.
+b.
+c.
+d.
+
+lorsque le requérant est au chômage ;
+lors d'un changement de la composition du ménage ;
+lors de la fin ou du début d'une activité lucrative ;
+lorsque, nonobstant la taxation fiscale, la situation réelle du requérant ne répond pas aux critères de condition
+économique modeste fixés par l'article 17.
+
+832.01.1
+
+Assurance-maladie
+
+Art. 23a
+Subside intégral octroyé en cours d'année (art. 18 loi ) 1, 6
+1
+Conformément à l'article 18, alinéa 3, de la loi, le subside octroyé en cours d'année peut exceptionnellement couvrir la
+prime effective facturée par l'assureur, et ce, au plus tard jusqu'au prochain terme de résiliation de l'assurance au sens de la
+LAMalA.
+2
 
-E3 est le subside minimum pour un enfant lorsque le revenu déterminant est inférieur ou égal à A3,
+Passé ce délai, le subside est limité à la prime cantonale de référence prévue par l'article 17 de la loi.
 
-F3 est le subside maximum pour un enfant,
+Art. 24 2
 
-C3 est la limite inférieure de revenu déterminant, au-dessous de laquelle le subside est maximum,
+…
 
-A3 est une limite intermédiaire de revenu déterminant,
+Chapitre III
 
-P est le coefficient de progressivité de la courbe pour la formule qui s'applique lorsque le revenu déterminant est inférieur ou égal à A3,
+Octroi des subsides
 
-G3 est le subside minimum pour un enfant lorsque le revenu déterminant est supérieur à A3,
+Art. 25
+Naissance du droit au subside et décision d'octroi (art. 15 et 21 loi)6
+1
+Le droit au subside prend naissance le premier jour du mois au cours duquel le requérant a déposé sa demande. Lorsque le
+requérant établit avoir été empêché sans sa faute de déposer plus tôt sa demande, il peut être accordé exceptionnellement un
+subside avec effet rétroactif, mais au plus tôt dès le début de la période de subside en cours.
+2
 
-B3 est la limite supérieure de revenu à partir de laquelle l'assuré ne bénéficie plus de subside,
+Aucun subside n'est payé pour une fraction de mois.
 
-Q est un coefficient qui détermine la progressivité de la courbe pour la formule qui s'applique lorsque le revenu déterminant est supérieur à A3.
+3
 
-Revenu déterminant = revenu déterminant du ménage auquel appartient l'enfant.
+Sauf décision de modification subséquente, la décision d'octroi couvre la période allant jusqu'à la fin de l'année civile.
 
-Pour les personnes seules âgées de 19 à 25 ans : Voir formule 5
+4
 
-Paramètres :
+Le requérant en provenance d'un autre canton au cours de l'année ne peut bénéficier d'un subside pour l'année considérée,
+à moins qu'il bénéficie de prestations complémentaires à l'AVS/AI ou du revenu d'insertion.
+Art. 25a
+Modification en cours d'année (art. 21a loi)6
+1
+Toute modification du droit au subside entraînant une augmentation du montant de ce dernier prend effet le premier jour
+du mois au cours duquel le requérant en a fait la demande.
+2
 
-E4 est le subside minimum pour un jeune adulte seul,
+Toute modification entraînant une réduction du montant du subside prend effet le premier jour du mois qui suit le nouvel
+état de fait modifiant le droit au subside.
+Art. 26
+Fin du droit au subside6
+1
+Le droit au subside prend fin le dernier jour du mois au cours duquel les conditions d'octroi cessent d'être remplies.
+2
 
-F4 est le subside maximum pour un jeune adulte seul,
+L'assuré quittant le canton, que son départ ait été ou non annoncé au contrôle des habitants, perd tout droit au subside.
+L'alinéa 3 est réservé.
+3
 
-C4 est la limite inférieure de revenu déterminant pour un jeune adulte seul, au-dessous duquel le subside est maximum,
+L'assuré qui transfère son domicile dans un autre canton, et qui répond aux conditions d'octroi de la présente législation,
+conserve son droit au subside jusqu'à la fin de l'année civile, à moins qu'il ne soit aussi bénéficiaire de prestations
+complémentaires à l'AVS/AI ou de l'aide sociale dans son nouveau canton de domicile. Dans tous les cas, le montant du
+subside ne dépassera pas la prime effective de l'assuré.
+Art. 27
+Renouvellement du subside (art. 22 loi)6
+1
+Si, à la fin de la période de subside, il apparaît que les conditions d'octroi pour la période suivante sont réalisées, l'assuré
+reçoit d'office une décision pour la nouvelle période. Dans le cas où il ne dispose pas de tous les éléments permettant
+l'établissement d'une telle décision, l'OVAM invite préalablement l'assuré à lui fournir les renseignements utiles.
+Art. 28
+Montant de la prime subsidiable (art. 16 loi)1, 6
+1
+A réception du prononcé d'octroi d'un subside, l'assureur communique sans retard à l'OVAM le montant de la
+prime subsidiable, ainsi que toute modification ultérieure de celle-ci. En outre, il communique également toute
+modification d'éléments figurant sur la décision de l'OVAM.
+2
 
-A4 est la limite supérieure de revenu déterminant pour un jeune adulte seul, à partir duquel l'assuré ne bénéficie plus de subside,
+S'il appert qu'un subside a été accordé à tort par l'OVAM, sans faute de l'assuré, la rectification est faite, en principe, pour
+les seules primes futures. Cette rectification intervient dès le mois qui suit la connaissance de ce fait.
+3
 
-P est le coefficient de progressivité de la courbe.
+Les taxes fédérales redistribuées à la population par l'intermédiaire des assureurs ne sont pas déduites de la
+prime subsidiable communiquée à l'OVAM.
+Art. 29
+Facturation de la part de prime restant à la charge de l'assuré (art. 17, al. 4 loi)6
+1
+Après déduction du subside, l'assureur facture sans délai à son assuré la part de prime restant à sa charge.
+Art. 30
+Versement du subside (art. 20 loi)6
+1
+L'OVAM adresse à chaque assureur le bordereau des subsides pour l'exercice écoulé.
+2
 
-Revenu déterminant = revenu déterminant applicable au requérant.
+L'assureur dispose d'un délai de trente jours pour présenter ses observations éventuelles. A l'échéance de ce délai, l'Etat
+verse les subsides aux assureurs.
 
-Pour les personnes âgées de 19 à 25 ans vivant en famille (couples, avec ou sans enfant(s) et personnes seules avec enfant(s)) : Voir formule 6
+832.01.1
 
-Paramètres :
+R. d'applic. LVLAMal
 
-E5 est le subside minimum pour un jeune adulte dans une famille,
+3
 
-F5 est le subside maximum pour un jeune adulte dans une famille,
+Demeurent réservés, les articles 31 et 32 de la loi Aconcernant la restitution des subsides indûment perçus.
 
-C5 est la limite inférieure de revenu déterminant applicable à un jeune adulte dans une famille, au-dessous duquel le subside est maximum,
+4
 
-A5 est la limite supérieure de revenu déterminant applicable à un jeune adulte dans une famille, à partir duquel l'assuré ne bénéficie plus de subside,
+Sur demande, les assureurs peuvent obtenir des acomptes trimestriels en cours d'année.
 
-P est le coefficient de progressivité de la courbe.
+Chapitre IV
+Art. 31
 
-Revenu déterminant = revenu déterminant applicable au requérant.
+Non-paiement des primes et des participations aux coûts6
 
-Pour les jeunes adultes en formation, âgés de 19 à 25 ans vivant seuls : Voir formule 7
+Procédure en cas de non-paiement des primes et des participations aux coûts arriérées
+(art. 23 et 23a loi)1, 6
+a) rappel et sommation
 
-Paramètres :
+1
 
-E6 est le subside minimum pour un jeune adulte en formation vivant seul,
+Lorsque l'assuré n'a pas payé des primes ou des participations aux coûts échues, l'assureur lui adresse un rappel. A défaut
+de paiement à son échéance, l'assureur adresse à l'assuré une sommation et l'invite à prendre contact avec l'agence
+d'assurances sociales de sa région de domicile afin de déposer si nécessaire une demande de subside.
+2
 
-F6 est le subside maximum pour un jeune adulte en formation vivant seul,
+…
 
-C6 est la limite inférieure de revenu déterminant pour un jeune adulte en formation vivant seul au-dessous de laquelle le subside est maximum,
+Art. 32
 
-A6 est la limite supérieure de revenu déterminant pour un jeune adulte en formation vivant seul, à partir de laquelle l'assuré ne bénéficie plus de subside,
+b) poursuite6
 
-P est le coefficient de progressivité de la courbe,
+1
 
-Revenu déterminant = revenu déterminant du requérant.
+A défaut de paiement à l'échéance de la sommation, l'assureur doit engager des poursuites, sauf à l'égard des personnes
+annoncées par l'OVAM au titre de l'article 23a, alinéa 1bis, de la loi.
+2
 
-Pour les jeunes adultes en formation âgés de 19 à 25 ans vivant en famille :
+Toute poursuite entreprise contre les personnes faisant l'objet de l'annonce de l'OVAM au titre de l'article 23a, alinéa 1bis,
+de la loi doit être retirée par l'assureur auprès de l'office des poursuites. Si la poursuite a été ouverte après l'annonce de
+l'OVAM, l'assureur ne pourra pas inclure les frais de poursuite et les intérêts moratoires dans son décompte final.
+3
 
-Si le revenu déterminant du ménage auquel appartient le jeune adulte en formation vivant en famille est inférieur ou égal à C7, le subside est maximum et vaut F7.
+En principe, l'assureur regroupe ses poursuites au titre de l'assurance obligatoire des soins à l'égard d'un même assuré de
+sorte de ne pas requérir plus de quatre poursuites par année civile.
+Art. 32a
 
-Si le revenu déterminant du ménage auquel appartient le jeune adulte en formation vivant en famille est supérieur à C7 et inférieur ou égal à A7, le subside est déterminé par la formule : Voir formule 8
+c) actes de défaut de biens et titres équivalents1, 6
 
-Si le revenu déterminant du ménage auquel appartient le jeune adulte en formation vivant en famille est supérieur à A7 et inférieur ou égal à B7, le subside est déterminé par la formule : Voir formule 9
+1
 
-Si le revenu déterminant du ménage auquel appartient le jeune adulte en formation vivant en famille est supérieur à B7, aucun subside n'est accordé.
+La créance de l'assureur est établie par l'acte de défaut de biens (art. 149 et 265 de la loi fédérale du 11 avril 1889 sur la
+poursuite pour dettes et la faillite, LPA) délivré par les organes compétents vaudois au sens de la législation sur l'exécution
+forcée ou par un autre titre considéré comme équivalent à un acte de défaut de biens.
+2
 
-Paramètres :
+Sont considérés comme titres équivalents à un acte de défaut de biens :
+a.
+b.
+c.
 
-E7 est le subside minimum pour un jeune adulte en formation vivant en famille lorsque le revenu déterminant est inférieur ou égal à A7,
+Procès-verbal de saisie s'il n'y a pas de biens saisissables (art. 115, al. 1, LP) ou si les biens saisissables sont
+insuffisants (art. 115, al. 2, LP) ;
+Prononcé de suspension de la faillite ou de la liquidation d'une succession faute d'actifs (art. 230 LP) ;
+Attestations officielles d'insolvabilité émises par des pays de l'Union européenne, de l'Islande et de la Norvège
+selon l'article 105m, alinéa 1, OAMal.
 
-F7 est le subside maximum pour un jeune adulte en formation vivant en famille,
+3
 
-C7 est la limite inférieure de revenu déterminant, au-dessous de laquelle le subside est maximum,
+Sont assimilées à un acte de défaut de biens conformément à l'article 105i OAMalB, les décisions octroyant des prestations
+financières, sous réserve du remboursement d'aides ponctuelles, en application :
+a.
+b.
 
-A7 est une limite intermédiaire de revenu déterminant,
+de la loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV)C ;
+de la loi fédérale du 6 octobre 2006 sur les prestations fédérales complémentaires à l'AVS et à l'AI (LPC).
 
-P est le coefficient de progressivité de la courbe pour la formule qui s'applique lorsque le revenu déterminant est inférieur ou égal à A7,
+4
 
-G7 est le subside minimum pour un jeune adulte en formation vivant en famille lorsque le revenu déterminant est supérieur à A7,
+L'assureur doit poursuivre séparément les créances liées à l'assurance obligatoire des soins de celles relevant d'une autre
+assurance.
+5
 
-B7 est la limite supérieure de revenu à partir de laquelle l'assuré ne bénéficie plus de subside,
+Lorsque l'assureur constate que la créance faisant l'objet d'un acte de défaut de biens ou établie par un titre équivalent au
+sens de l'alinéa 2 est opposable à un autre débiteur solvable, il doit engager des poursuites à l'égard de ce dernier.
+Art. 32b
 
-Q est un coefficient qui détermine la progressivité de la courbe pour la formule qui s'applique lorsque le revenu déterminant est supérieur à A7,
+d) rapport trimestriel1, 6
 
-Revenu déterminant = le revenu déterminant applicable au requérant.
+1
 
-[Bild]
+L'assureur renseigne l'OVAM par courrier chaque fin de trimestre (31.03., 30.06., 30.09., 31.12.) sur l'évolution globale
+du contentieux depuis le début de l'année considérée. Simultanément, l'assureur transmet par voie électronique les fichiers
+informatiques correspondants selon un format défini par l'office.
+2
 
-832.01.1.formule1.jpg
+…
 
-[Bild]
+Art. 32c
 
-832.01.1.formule2.jpg
+e) décompte final1, 6
 
-[Bild]
+1
 
-832.01.1.formule3.jpg
+L'assureur fournit à l'OVAM, jusqu'au 31 mars, le décompte final des créances attestées par des actes de défaut de biens
+ou des titres équivalents établis l'année précédente, à l'aide de fichiers informatiques selon un format défini par l'office.
+2
 
-[Bild]
+Le décompte final est accompagné du rapport de l'organe de révision externe garantissant l'exactitude des informations
+transmises par l'assureur ainsi que le respect des conditions posées par la législation fédérale en la matière.
+3
 
-832.01.1.formule4.jpg
+Le décompte final intègre par ailleurs un décompte des montants que l'assureur doit rétrocéder à l'OVAM au titre :
 
-[Bild]
+Assurance-maladie
 
-832.01.1.formule5.jpg
+a.
+b.
+c.
+Art. 32d
 
-[Bild]
+832.01.1
 
-832.01.1.formule6.jpg
+de l'article 64a, alinéa 5, LAMalA ;
+de subsides rétroactifs accordés pour une période couverte par une créance prise en charge par l'OVAM dans
+un décompte final antérieur ;
+d'affiliations annulées pour lesquelles des créances ont été prises en charge par l'OVAM.
+f) contrôles1, 6
 
-[Bild]
+1
 
-832.01.1.formule7.jpg
+L'organe de révision externe de l'assureur, au sens de l'article 86 OAMalA, exerce en principe la fonction d'organe de
+contrôle au sens de l'article 64a, alinéa 3, LAMalB. Afin de garantir la bonne et fidèle exécution de cette tâche, l'OVAM
+peut désigner une autre instance comme organe de contrôle.
+2
 
-[Bild]
+L'OVAM peut effectuer des contrôles des décomptes de contentieux de l'assureur, directement dans les locaux de ce
+dernier. Le contrôle se fait en principe par pointage. L'assureur est tenu de collaborer en fournissant à l'OVAM tous les
+documents et informations nécessaires au contrôle.
+Art. 32e
 
-832.01.1.formule8.jpg
+g) devoir de renseigner des assureurs (art. 3 loi)6
 
-[Bild]
+1
 
-832.01.1.formule9.jpg
+Dans le cadre de la procédure en cas de non-paiement des primes et des participations aux coûts arriérées prévue aux
+articles 31 et 32a à 32f, les assureurs sont tenus de renseigner l'OVAM et de mettre gratuitement à disposition de celui-ci
+tout justificatif utile.
+2
 
-###### Art. 22
+En l'absence de directives fédérales pour l'échange de données (art. 105h OAMal), l'OVAM fixe par voie de directive les
+modalités techniques et organisationnelles en matière d'échange de données entre lui et les assureurs.
+Art. 33 6
 
-<sup>1</sup> Le montant du subside ne peut être supérieur à la prime exigée par l'assureur.
+…
 
-###### Art. 23 Cas spéciaux (art. 12 loi)[^30]
+TITRE III
 
-<sup>1</sup> Conformément à l'article 12 de la loi, l'OCC procède au cumul des revenus lorsque le subside est requis par une personne vivant durablement en ménage commun.
+DISPOSITIONS FINALES
+Art. 34
+Abrogation
+1
+Le règlement du 13 novembre 1992 d'application de la loi du 3 mars 1992 sur l'assurance-maladie dans le Canton de Vaud
+est abrogé.
+Art. 35
+Entrée en vigueur
+1
+Le Département de la prévoyance sociale et des assurances Aest chargé de l'exécution du présent règlement qui entre en
+vigueur le 1er janvier 1997.
 
-<sup>2</sup> L'OCC peut s'écarter du revenu déterminant lorsque la situation financière réelle du requérant s'écarte de 20% ou plus de celui-ci, notamment :
+en vigueur
+Etat au 01.01.2013
 
-- a. lorsqu'un assuré est au chômage,
-- b. lors du décès du conjoint ou du partenaire enregistré,
-- c. lors de la fin ou du début d'une activité lucrative,
-- d. lors d'une taxation fiscale intermédiaire,
-- e. lorsque, nonobstant la taxation fiscale, la situation réelle de l'assuré ne répond pas aux critères de condition économique modeste fixés par l'article 17.
+Tableau des modifications ( RLVLAMal )
 
-###### Art. 23a Subside intégral octroyé en cours d'année (art. 18 loi )[^31]
+832.01.1
 
-<sup>1</sup> Conformément à l'article 18, alinéa 3, de la loi, le subside intégral octroyé en cours d'année peut exceptionnellement couvrir la prime effective facturée par l'assureur, ce au plus tard jusqu'au prochain terme de résiliation de l'assurance au sens de la LAMal.
+Règlement concernant la loi du 25 juin 1996 d'application vaudoise
+de la loi fédérale sur l'assurance-maladie (RLVLAMal)
 
-<sup>2</sup> Passé ce délai, le subside intégral est limité à la prime cantonale de référence prévue par l'article 17 de la loi.
+832.01.1-01
 
-###### Art. 24 …[^32]
+du 18.09.1996
 
-## Chapitre III Octroi des subsides
+(RA/FAO 1996 305)
 
-###### Art. 25 Naissance du droit au subside (art. 15 loi)[^33]
+ev le 01.01.1997
 
-<sup>1</sup> Le droit au subside prend naissance le premier jour du mois au cours duquel l'assuré a déposé sa demande. Lorsque l'assuré établit avoir été empêché sans sa faute de déposer plus tôt sa demande, il peut être accordé exceptionnellement un subside avec effet rétroactif, mais au plus tôt dès le début de la période de subside en cours.
+(RA/FAO 1996 305)
 
-<sup>2</sup> Aucun subside n'est payé pour une fraction de mois.
+modif. en
 
-###### Art. 26 Fin du droit au subside[^34]
+(RA/FAO 2001 534)
 
-<sup>1</sup> Le droit au subside prend fin le dernier jour du mois au cours duquel les conditions d'octroi cessent d'être remplies, mais au plus tard à la fin de la période de subside.
+ev le 01.01.2002
 
-<sup>2</sup> L'ayant droit quittant le canton, que son départ ait été ou non annoncé au contrôle des habitants, perd tout droit au subside. L'alinéa 3 est réservé.
+(RA/FAO 2001 534)
 
-<sup>3</sup> Sur demande, l'assuré qui transfère son domicile dans un autre canton, et qui répond aux conditions d'octroi de la présente législation, peut maintenir son droit au subside au plus tard jusqu'à la fin de l'année civile. Il doit en outre fournir une attestation de l'autorité de réduction des primes du canton de domicile, certifiant que le droit dudit canton exclut toute réduction des primes durant l'année de transfert. Dans tous les cas, il sera tenu compte de la prime effective de l'assuré.
+bloc le 10.09.2001
+Art.
+2
 
-###### Art. 27 Renouvellement du subside (art. 22 loi)[^35]
+Alinéa(s)
+1 b,c
 
-<sup>1</sup> Si les conditions d'octroi sont encore réalisées à la fin de la période de subside, l'ayant droit reçoit d'office une nouvelle décision pour la période suivante. Dans le cas où il ne dispose pas de tous les éléments permettant l'établissement d'une telle décision, l'OCC invite préalablement l'assuré à lui fournir les renseignements utiles.
+2
 
-###### Art. 28 Montant de la prime subsidiable (art. 20 loi)[^36]
+1d
 
-<sup>1</sup> A réception du prononcé d'octroi d'un subside, l'assureur communique sans retard à l'OCC le montant de la prime subsidiable, ainsi que toute modification ultérieure de celle-ci. En outre, il communique également toute modification d'éléments figurant sur la décision de l'OCC.
+Etat
+Modification
 
-<sup>2</sup> S'il appert qu'un subside a été accordé à tort, sans faute de l'assuré, la rectification est faite, en principe, pour les seules primes futures. Cette rectification intervient dès le mois qui suit la connaissance de ce fait.
+historique
 
-###### Art. 29 Facturation de la part de prime restant à la charge de l'ayant droit (art. 20 loi)[^37]
+Introduction
 
-<sup>1</sup> Après déduction du subside, l'assureur facture sans délai à son assuré la part de prime restant à sa charge.
+historique
 
-###### Art. 30 Versement du subside (art. 20 loi)[^38]
+3
 
-<sup>1</sup> L'OCC adresse à chaque assureur le bordereau des subsides pour l'exercice écoulé.
+Modification
 
-<sup>2</sup> L'assureur dispose d'un délai de trente jours pour présenter ses observations éventuelles. A l'échéance de ce délai, l'Etat verse les subsides aux assureurs.
+historique
 
-<sup>3</sup> Demeurent réservés, les articles 31 et 32 de la loi concernant la restitution des subsides indûment perçus.
+7
 
-<sup>4</sup> Sur demande, les assureurs peuvent obtenir des acomptes trimestriels en cours d'année.
+Modification
 
-## Chapitre IV Recouvrement des primes, franchises et quotes-parts[^39]
+historique
 
-###### Art. 31 Procédure de recouvrement (art. 23 et 23a loi)[^40] – a) rappel, sommation et suspension des prestations
+Modification
 
-<sup>1</sup> Lorsque l'assuré est en retard dans le paiement de ses primes ou de sa participation aux coûts, l'assureur lui adresse un rappel. A défaut de paiement à son échéance, l'assureur adresse à l'assuré une sommation et l'invite à prendre contact avec l'agence d'assurances sociales de sa commune de domicile.
+historique
 
-<sup>2</sup> Les assureurs ne peuvent suspendre leurs prestations avant la délivrance d'un acte de défaut de biens ou de la déclaration d'insolvabilité notoire.
+Abrogation
 
-###### Art. 32 b) poursuite[^41]
+historique
 
-<sup>1</sup> A défaut de paiement à l'échéance de la sommation, l'assureur agit par la voie des poursuites et transmet le dossier à l'OCC dès l'obtention d'un acte de défaut de biens définitif portant exclusivement sur les primes de l'assurance obligatoire des soins.
+8
 
-<sup>2</sup> Lorsqu'un assuré au bénéfice d'un subside est notoirement insolvable, l'assureur peut requérir de l'OCC l'autorisation de renoncer à la procédure de poursuite.
+En vigueur le
 
-###### Art. 32a c) titre de créance[^42]
+1 c,d
 
-<sup>1</sup> La créance de l'assureur est établie par l'acte de défaut de biens délivré par les organes compétents au sens de la législation sur l'exécution forcée ou, s'il s'agit d'un assuré notoirement insolvable, par son décompte individuel.
+9
+11
 
-###### Art. 32b d) prise en charge par l'OCC[^43]
+1
 
-<sup>1</sup> Conformément à l'article 23 de la loi, l'OCC prend en charge les primes et la participation aux coûts des assurés, si l'assureur a fait preuve de diligence et pour autant que le cas soit digne d'intérêt au sens des critères de la condition économique modeste, tels que définis par les articles 9 de la loi et 17 du présent règlement.
+Modification
 
-<sup>2</sup> L'OCC définit la notion de diligence dans une directive.
+historique
 
-###### Art. 32c e) limitation du montant des primes recouvrées[^44]
+13
 
-<sup>1</sup> Conformément à l'article 23a de la loi, l'assuré qui bénéficie d'un subside partiel ou qui n'est pas subsidié, peut se voir rembourser l'arriéré effectif de primes facturées par l'assureur, sous réserve des limitations fixées à l'alinéa suivant.
+2
 
-<sup>2</sup> Lorsque la prime est supérieure à la prime cantonale de référence prévue par l'article 17 de la loi, elle est en principe remboursée jusqu'au terme de l'année civile durant laquelle l'arriéré a pris naissance mais au plus tard jusqu'au prochain terme de résiliation de l'assurance au sens de la LAMal. Passés ces délais, un éventuel recouvrement est limité à la prime cantonale de référence.
+Modification
 
-###### Art. 32d f) obligation de renseigner (art. 3 loi)[^45]
+historique
 
-<sup>1</sup> Dans le cadre de la procédure de recouvrement des primes, franchises et quote-parts prévue aux articles 31, 32a et 32b, les assureurs sont tenus de mettre à disposition de l'OCC tout justificatif qu'il peut exiger. Si nécessaire, l'OCC peut procéder à toute vérification utile, notamment comptable, auprès des assureurs.
+15a
 
-###### Art. 33 g) détermination de l'OCC[^46]
+Modification
 
-<sup>1</sup> Dans les trois mois qui suivent la réception du cas, l'OCC transmet sa détermination à l'assureur et à l'assuré.
+historique
 
-<sup>2</sup> L'assureur restitue à l'OCC tout montant versé par l'assuré, par un tiers, ou récupéré ultérieurement par les procédures de poursuite qu'il doit engager, conformément aux directives de l'OCC.
+15b
 
-# Titre III Dispositions finales
+Introduction
 
-###### Art. 34 Abrogation
+historique
 
-<sup>1</sup> Le règlement du 13 novembre 1992 d'application de la loi du 3 mars 1992 sur l'assurance-maladie dans le Canton de Vaud est abrogé.
+15c
 
-###### Art. 35 Entrée en vigueur
+Introduction
 
-<sup>1</sup> Le Département de la prévoyance sociale et des assurances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 1997.
+historique
 
-[^1]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1 a,c; entrée en vigueur au 01.01.2012; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^2]: Historique: Modif. 6 du 01.05.2013 (Modification ; entrée en vigueur au 01.01.2012)
-[^3]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 1 b,c; entrée en vigueur au 01.01.2002; Introduction Al. 1 d; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^4]: Historique: Modif. 1 du 10.09.2001 (Modification Art. 3; entrée en vigueur au 01.01.2002) / Modif. 3 du 13.12.2006 (Modification Art. 3; entrée en vigueur au 01.01.2007) / Modif. 6 du 01.05.2013 (Modification Art. 3; entrée en vigueur au 01.01.2012; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^5]: Historique: Modif. 3 du 13.12.2006 (Abrogation Art. 4; entrée en vigueur au 01.01.2007)
-[^6]: Historique: Modif. 3 du 13.12.2006 (Abrogation Art. 5; entrée en vigueur au 01.01.2007)
-[^7]: Historique: Modif. 3 du 13.12.2006 (Abrogation Art. 6; entrée en vigueur au 01.01.2007)
-[^8]: Historique: Modif. 1 du 10.09.2001 (Modification Art. 7; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Art. 7; entrée en vigueur au 01.01.2012; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^9]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 1 c,d; entrée en vigueur au 01.01.2002) / Modif. 3 du 13.12.2006 (Abrogation Al. 1 f; entrée en vigueur au 01.01.2007) / Modif. 6 du 01.05.2013 (Modification Al. t,1 a,c,e,2; entrée en vigueur au 01.01.2012; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^10]: Historique: Modif. 1 du 10.09.2001 (Abrogation Art. 9; entrée en vigueur au 01.01.2002)
-[^11]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^12]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 1; entrée en vigueur au 01.01.2002) / Modif. 3 du 13.12.2006 (Abrogation Art. 11; entrée en vigueur au 01.01.2007)
-[^13]: Historique: Modif. 3 du 13.12.2006 (Abrogation Art. 12; entrée en vigueur au 01.01.2007)
-[^14]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1-3; entrée en vigueur au 01.01.2012; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^15]: Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie ( BLV 832.01)
-[^16]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1-3; entrée en vigueur au 01.01.2012; Introduction Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^17]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Modification Al. 1-3; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^18]: Historique: Modif. 1 du 10.09.2001 (Modification Art. 15a; entrée en vigueur au 01.01.2002)
-[^19]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 15b; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Modification Art. 15b; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^20]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 15c; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^21]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 15d; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Modification Al. 1,3; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^22]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 15e; entrée en vigueur au 01.01.2002)
-[^23]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^24]: Historique: Modif. 6 du 01.05.2013 (Modification ; entrée en vigueur au 01.01.2012)
-[^25]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012) / Modif. 13 du 07.10.2026 (Introduction Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Introduction Art. 25a, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
-[^26]: Historique: Modif. 4 du 18.04.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 5 du 30.05.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^27]: Historique: Modif. 4 du 18.04.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007)
-[^28]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^29]: Historique: Modif. 1 du 10.09.2001 (Modification Art. 21; entrée en vigueur au 01.01.2002) / Modif. 2 du 20.09.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012) / Modif. 7 du 01.05.2013 (Modification Art. 21; entrée en vigueur au 01.01.2013) / Modif. 8 du 24.09.2014 (Modification Al. 1; entrée en vigueur au 01.01.2015) / Modif. 10 du 09.05.2018 (Modification Al. 1a Tiret 5,1b Tiret 6,1c Tiret 5,1d Tiret 5,1e Tiret 6,1f Tiret 5,1g Tiret 5; entrée en vigueur au 01.01.2018; Introduction Al. 1 h; entrée en vigueur au 01.01.2018; Introduction Art. 24a; entrée en vigueur au 01.01.2018; Introduction Art. 33a; entrée en vigueur au 01.01.2018) / Modif. 11 du 10.10.2018 (Modification Al. 1, f-h; entrée en vigueur au 01.01.2019)
-[^30]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 4 du 18.04.2007 (Modification Al. 2 b; entrée en vigueur au 01.01.2007) / Modif. 5 du 30.05.2012 (Modification Art. 23; entrée en vigueur au 01.01.2013) / Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Abrogation tArt; entrée en vigueur au 01.01.2027; Abrogation Al. 1-3; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Introduction Art. 25a, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
-[^31]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 23a; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Modification Art. 23a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^32]: Historique: Modif. 2 du 20.09.2006 (Abrogation Art. 24; entrée en vigueur au 01.01.2007)
-[^33]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Modification Al. t,1; entrée en vigueur au 01.01.2012; Introduction Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012) / Modif. 9 du 28.09.2016 (Modification Al. 1; entrée en vigueur au 01.12.2016; Introduction Al. 1bis; entrée en vigueur au 01.12.2016; Abrogation Al. 2; entrée en vigueur au 01.12.2016; Introduction Art. 25a, Al. 1bis; entrée en vigueur au 01.12.2016) / Modif. 10 du 09.05.2018 (Introduction Art. 21, Al. 1 h; entrée en vigueur au 01.01.2018; Introduction Art. 24a; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 33a; entrée en vigueur au 01.01.2018) / Modif. 12 du 01.10.2025 (Modification Al. 1,1bis; entrée en vigueur au 01.11.2025; Introduction Art. 28, Al. 4; entrée en vigueur au 01.11.2025; Introduction Art. 33b; entrée en vigueur au 01.11.2025) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Modification tArt; entrée en vigueur au 01.01.2027; Modification Al. 1,4; entrée en vigueur au 01.01.2027; Introduction Art. 25a, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
-[^34]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Modification Al. 1-3; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Introduction Art. 25a, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
-[^35]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^36]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 1; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012) / Modif. 12 du 01.10.2025 (Modification Al. 1,3; entrée en vigueur au 01.11.2025; Introduction Al. 4; entrée en vigueur au 01.11.2025; Introduction Art. 33b; entrée en vigueur au 01.11.2025)
-[^37]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^38]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^39]: Historique: Modif. 6 du 01.05.2013 (Modification ; entrée en vigueur au 01.01.2012)
-[^40]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Modification Al. t,1; entrée en vigueur au 01.01.2012; Abrogation Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^41]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^42]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32a; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^43]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32b; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Abrogation Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^44]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32c; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^45]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32d; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^46]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2012; Introduction Art. 15c, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 16a; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 3-4; entrée en vigueur au 01.01.2012; Introduction Art. 25a; entrée en vigueur au 01.01.2012; Introduction Art. 28, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32a, Al. 2-5; entrée en vigueur au 01.01.2012; Introduction Art. 32c, Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 32d, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 32e; entrée en vigueur au 01.01.2012; Abrogation Art. 33; entrée en vigueur au 01.01.2012)
-[^47]: Loi du 25.06.1996 d'application vaudoise de la loi fédérale du 18.03.1994 sur l'assurance-maladie (BLV 832.01)
-[^48]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[^49]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^50]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[^51]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^52]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
-[^53]: Ordonnance du 27.06.1995 sur l’assurance-maladie (RS 832.102)
-[^54]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-[^55]: Voir l'organigramme de l'Etat de Vaud
-[^56]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+15d
+
+Introduction
+
+historique
+
+15e
+
+Introduction
+
+historique
+
+21
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+23
+
+2
+
+23a
+28
+
+1
+
+Modification
+
+historique
+
+31
+
+2
+
+Modification
+
+historique
+
+32a
+
+Introduction
+
+historique
+
+32b
+
+Introduction
+
+historique
+
+32c
+
+Introduction
+
+historique
+
+32d
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+33
+
+2
+
+832.01.1-02
+
+modif. en
+
+(RA/FAO 10.10.2006)
+
+ev le 01.01.2007
+
+(RA/FAO 10.10.2006)
+
+bloc le 20.09.2006
+Art.
+21
+
+Alinéa(s)
+1
+
+En vigueur le
+
+24
+
+832.01.1-03
+
+modif. en
+
+Etat
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+(RA/FAO 22.12.2006)
+
+ev le 01.01.2007
+
+(RA/FAO 22.12.2006)
+
+bloc le 13.12.2006
+Art.
+3
+
+Etat
+Modification
+
+historique
+
+4
+
+Abrogation
+
+historique
+
+5
+
+Abrogation
+
+historique
+
+6
+
+Abrogation
+
+historique
+
+Abrogation
+
+historique
+
+11
+
+Abrogation
+
+historique
+
+12
+
+Abrogation
+
+historique
+
+8
+
+Alinéa(s)
+
+En vigueur le
+
+1f
+
+832.01.1-04
+
+modif. en
+bloc le 18.04.2007
+
+(RA/FAO 01.05.2007)
+
+ev le 01.01.2007
+
+(RA/FAO 01.05.2007)
+
+Actes liés
+Art.
+18
+
+Alinéa(s)
+1
+
+19
+23
+
+Etat
+Modification
+
+historique
+
+1
+
+Modification
+
+historique
+
+2b
+
+Modification
+
+historique
+
+832.01.1-05
+
+En vigueur le
+
+modif. en
+
+(RA/FAO 19.06.2012)
+
+ev le 31.12.2012
+
+(RA/FAO 19.06.2012)
+
+bloc le 30.05.2012
+Actes liés
+Art.
+18
+
+Alinéa(s)
+1
+
+En vigueur le
+01.01.2013
+
+Etat
+Modification
+
+historique
+
+23
+
+01.01.2013
+
+Modification
+
+historique
+
+832.01.1-06
+
+modif. en
+
+(RA/FAO 17.05.2013)
+
+ev le 01.01.2012
+
+(RA/FAO 17.05.2013)
+
+bloc le 01.05.2013
+Actes liés
+Art.
+T1
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+T2
+
+Modification
+
+historique
+
+T2, C4
+
+Modification
+
+historique
+
+1
+
+1 a,c
+
+Modification
+
+historique
+
+2
+
+1
+
+Modification
+
+historique
+
+3
+
+Modification
+
+historique
+
+7
+
+Modification
+
+historique
+
+8
+
+t,1 a,c,e,2
+
+Modification
+
+historique
+
+10
+
+1,2
+
+Modification
+
+historique
+
+13
+
+1-3
+
+Modification
+
+historique
+
+14
+
+1-3
+
+Modification
+
+historique
+
+14
+
+1bis
+
+Introduction
+
+historique
+
+15
+
+1-3
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+15b
+15c
+
+1
+
+Modification
+
+historique
+
+15c
+
+2
+
+Introduction
+
+historique
+
+15d
+
+1,3
+
+Modification
+
+historique
+
+16
+
+1
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+16a
+17
+
+1
+
+Modification
+
+historique
+
+20
+
+1
+
+Modification
+
+historique
+
+21
+
+1
+
+Modification
+
+historique
+
+23
+
+1,2
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+23a
+25
+
+t,1
+
+Modification
+
+historique
+
+25
+
+3-4
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+25a
+26
+
+1-3
+
+Modification
+
+historique
+
+27
+
+1
+
+Modification
+
+historique
+
+28
+
+1,2
+
+Modification
+
+historique
+
+28
+
+3
+
+Introduction
+
+historique
+
+29
+
+1
+
+Modification
+
+historique
+
+30
+
+1
+
+Modification
+
+historique
+
+31
+
+t,1
+
+Modification
+
+historique
+
+31
+
+2
+
+Abrogation
+
+historique
+
+32
+
+1,2
+
+Modification
+
+historique
+
+32
+
+3
+
+Introduction
+
+historique
+
+32a
+
+1
+
+Modification
+
+historique
+
+32a
+
+2-5
+
+Introduction
+
+historique
+
+32b
+
+1
+
+Modification
+
+historique
+
+32b
+
+2
+
+Abrogation
+
+historique
+
+32c
+
+1,2
+
+Modification
+
+historique
+
+32c
+
+3
+
+Introduction
+
+historique
+
+32d
+
+1
+
+Modification
+
+historique
+
+32d
+
+2
+
+Introduction
+
+historique
+
+32e
+
+Introduction
+
+historique
+
+33
+
+Abrogation
+
+historique
+
+832.01.1-07
+
+modif. en
+
+(RA/FAO 17.05.2013)
+
+ev le 01.01.2013
+
+(RA/FAO 17.05.2013)
+
+bloc le 01.05.2013
+Actes liés
+Les modiﬁcations 5 et 7 entrent en vigueur au 1er janvier 2013. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
+Art.
+21
+
+Alinéa(s)
+
+832.01.1-08
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 14.10.2014)
+
+historique
+
+ev le 01.01.2015
+
+(RA/FAO 14.10.2014)
+
+bloc le 24.09.2014
+Actes liés
+Art.
+21
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+832.01.1
+
+Tableau des commentaires (RLVLAMal)
+
+en vigueur
+
+lien vers acte en vigueur
+
+Règlement concernant la loi du 25 juin 1996 d'application vaudoise de la loi
+fédérale sur l'assurance-maladie (RLVLAMal)
+du 18.09.1996
+
+Préambule
+Comm. A : Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie (
+RSV 832.01)
+Comm. B : Actuellement Département de la santé et de l'action sociale
+
+Art. 2
+
+lien vers article
+
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+
+Art. 8
+
+lien vers article
+
+Comm. A : Ordonnance du 27.06.1995 sur l’assurance-maladie (RS 832.102)
+Comm. B : Loi du 25.06.1996 d'application vaudoise de la loi fédérale du 18.03.1994 sur l'assurancemaladie (RSV 832.01)
+
+Art. 13
+
+lien vers article
+
+Comm. A : Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie (
+RSV 832.01)
+
+Art. 15a
+
+lien vers article
+
+Comm. A : Ordonnance du 27.06.1995 sur l’assurance-maladie (RS 832.102)
+
+Art. 15e
+
+lien vers article
+
+Comm. A : Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie (
+RSV 832.01)
+
+Art. 18
+
+lien vers article
+
+Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
+
+Art. 19
+
+lien vers article
+
+Comm. A : Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie (
+RSV 832.01)
+Comm. B : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
+
+Art. 23
+
+lien vers article
+
+Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
+Comm. B : Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
+coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
+cantonales vaudoises (RSV 850.03.1)
+
+Art. 23a
+
+lien vers article
+
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+
+Art. 30
+
+lien vers article
+
+Comm. A : Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie (
+RSV 832.01)
+
+Art. 32b
+
+lien vers article
+
+Comm. A : Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie (
+RSV 832.01)
+
+Art. 32a
+
+lien vers article
+
+Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+Comm. B : Ordonnance du 27.06.1995 sur l’assurance-maladie (RS 832.102)
+Comm. C : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
+
+Art. 32c
+
+lien vers article
+
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+
+Art. 32d
+
+lien vers article
+
+Comm. A : Ordonnance du 27.06.1995 sur l’assurance-maladie (RS 832.102)
+Comm. B : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+
+Art. 35
+
+lien vers article
+
+Comm. A : Actuellement Département de la santé et de l'action sociale
