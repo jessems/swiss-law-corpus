@@ -4,15 +4,15 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/429"
 title: "Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Myanmar"
 lang: "fr"
-version: "2012-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/429/20120510/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-429-20120510-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/429/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-429-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.157.5
 Ordonnance
 instituant des mesures à l’encontre du Myanmar
-du 28 juin 2006 (Etat le 10 mai 2012)
+du 28 juin 2006 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -77,7 +77,8 @@ Interdiction de satisfaire certaines créances
 
 Il est interdit de satisfaire les créances des personnes physiques, entreprises et entités
 suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont
-l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance:
+l’exécution a été empêchée ou affectée directement ou indirectement par des
+mesures imposées par la présente ordonnance:
 a.
 
 le gouvernement du Myanmar;
@@ -126,7 +127,7 @@ Abrogé par le ch. I de l’O du 9 mai 2012, avec effet au 10 mai 2012 (RO 2012 
 Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 10 mai 2012
 (RO 2012 2885).
 
-Mesures à l’encontre du Myanmar
+Mesures à l’encontre du Myanmar. O
 
 946.231.157.5
 
@@ -181,79 +182,70 @@ Biens susceptibles d’être utilisés à des fins de répression interne
 
 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
 du 25 février 1998 sur le matériel de guerre (OMG)13 et dans l’annexe 3 de
-l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)14.
+l’ordonnance du 3 juin 201614 sur le contrôle des biens (OCB)15.
 
 2
 
 Véhicules autres que ceux spécialement conçus pour la lutte contre
 l’incendie, comme suit:
-2.1
-véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à des fins anti-émeutes;
-2.2
-véhicules spécialement conçus ou modifiés pour être électrifiés en
-vue de repousser des assaillants;
-2.3
-véhicules spécialement conçus ou modifiés pour l’enlèvement de
-barricades;
-2.4
-véhicules spécialement conçus pour le transport ou le transfèrement
-de prisonniers et/ou de détenus;
-2.5
-véhicules et remorques spécialement conçus pour la mise en place de
+2.1 véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à
+des fins anti-émeutes;
+2.2 véhicules spécialement conçus ou modifiés pour être électrifiés en vue
+de repousser des assaillants;
+2.3 véhicules spécialement conçus ou modifiés pour l’enlèvement de barricades;
+2.4 véhicules spécialement conçus pour le transport ou le transfèrement de
+prisonniers et/ou de détenus;
+2.5 véhicules et remorques spécialement conçus pour la mise en place de
 barrages mobiles;
-2.6
-composants des véhicules mentionnés aux ch. 2.1 à 2.5 spécialement
+2.6 composants des véhicules mentionnés aux ch. 2.1 à 2.5 spécialement
 conçus pour lutter contre les troubles et les débordements.
 
 3
 
 Explosifs et dispositifs connexes, autres que ceux cités dans l’annexe 1 de
 l’OMG et dans l’annexe 3 de l’OCB, comme suit:
-3.1
-appareils et dispositifs spécialement conçus pour déclencher des
-explosions par des moyens électriques ou non électriques, y compris
-les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et cordeaux détonants, et leurs composants spécialement conçus;
-font exception les appareils et dispositifs qui sont utilisés dans les
-produits industriels, par exemple les gonfleurs de coussins d’air de
-voiture;
+3.1 appareils et dispositifs spécialement conçus pour déclencher des explosions par des moyens électriques ou non électriques, y compris les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et
+cordeaux détonants, et leurs composants spécialement conçus; font exception les appareils et dispositifs qui sont utilisés dans les produits industriels, par exemple les gonfleurs de coussins d’air de voiture;
+3.2 explosifs et substances connexes, comme suit:
+a) amatol,
+b) nitrocellulose (contenant plus de 12,5 % d’azote),
+c) nitroglycol,
+d) pentaérythritol tétranitrate (PETN),
+e) chlorure de picryle,
 
 12
 13
 14
+15
 
 4
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 26 sept. 2008, en vigueur depuis le
 27 sept. 2008 (RO 2008 4549).
 RS 514.511
-L’annexe 3 de l’OCB (RS 946.202.1) peut être consultée sur le site du SECO:
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
-l’exportation > Produits industriels> Bases légales/listes des biens.
+Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du
+18 juin 2004 sur les publications officielles (RS 170.512).
+RS 946.202.1. L’annexe 3 de l’OCB (peut être consultée sur le site du SECO:
+www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
+l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases
+légales et listes des biens.
 
-Mesures à l’encontre du Myanmar
+Mesures à l’encontre du Myanmar. O
 
-3.2
+f)
 
 946.231.157.5
 
-explosifs et substances connexes, comme suit:
-a) amatol,
-b) nitrocellulose (contenant plus de 12,5 % d’azote),
-c) nitroglycol,
-d) pentaérythritol tétranitrate (PETN),
-e) chlorure de picryle,
-f) 2,4,6-trinitrotoluène (TNT).
+2,4,6-trinitrotoluène (TNT).
 
 4
 
 Equipements de protection autres que ceux cités dans la rubrique ML13 de
 l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la protection au travail, comme suit:
-4.1
-vêtements blindés offrant une protection balistique et/ou une protection contre les armes blanches;
-4.2
-casques offrant une protection balistique et/ou une protection contre
-les éclats, casques anti-émeutes, boucliers anti-émeutes et boucliers
-balistiques.
+4.1 vêtements blindés offrant une protection balistique et/ou une protection
+contre les armes blanches;
+4.2 casques offrant une protection balistique et/ou une protection contre les
+éclats, casques anti-émeutes, boucliers anti-émeutes et boucliers balistiques.
 
 5
 
@@ -279,60 +271,53 @@ l’annexe 5 de l’OCB.
 9
 
 Biens conçus pour exécuter des êtres humains, comme suit:
-9.1
-potences et guillotines;
-9.2
-chaises électriques;
-9.3
-chambres hermétiques, en acier ou en verre par exemple, conçues
-pour l’exécution d’êtres humains par l’administration d’un gaz ou
-d’un agent mortel;
-9.4
-systèmes d’injection automatique conçus pour l’exécution d’êtres
-humains par l’administration d’un agent chimique mortel.
+9.1 potences et guillotines;
+9.2 chaises électriques;
+9.3 chambres hermétiques, en acier ou en verre par exemple, conçues pour
+l’exécution d’êtres humains par l’administration d’un gaz ou d’un agent
+mortel;
+9.4 systèmes d’injection automatique conçus pour l’exécution d’êtres humains par l’administration d’un agent chimique mortel.
 
 10
 
 Ceinturons à décharge électrique conçus pour immobiliser des êtres humains
-par l’administration de décharges électriques et ayant une tension à vide
-supérieure à 10 000 V.
-
-5
-
-946.231.157.5
-
-Commerce extérieur
+par l’administration de décharges électriques et ayant une tension à vide supérieure à 10 000 V.
 
 11
 
 Biens conçus pour immobiliser des êtres humains, comme suit:
-11.1 chaises de contrainte et panneaux équipés de menottes; ne sont pas
-visées les chaises conçues pour les personnes handicapées;
+11.1 chaises de contrainte et panneaux équipés de menottes; ne sont pas visées les chaises conçues pour les personnes handicapées;
 11.2 fers à entraver, chaînes multiples, manilles et menottes ou bracelets à
-manille individuels; ne sont pas visées les menottes dont la dimension totale, chaîne comprise, mesurée depuis le bord extérieur d’une
-menotte jusqu’au bord extérieur de l’autre menotte est comprise
-entre 150 et 280 mm en position verrouillée et qui n’ont pas été
-modifiées de façon à provoquer une douleur physique ou des souffrances;
+manille individuels; ne sont pas visées les menottes dont la dimension
+totale, chaîne comprise, mesurée depuis le bord extérieur d’une menotte
+jusqu’au bord extérieur de l’autre menotte est comprise entre 150 et 280
+mm en position verrouillée et qui n’ont pas été modifiées de façon à
+provoquer une douleur physique ou des souffrances;
 11.3 poucettes et vis pour les pouces, y compris les poucettes dentelées.
 
+5
+
+946.231.157.5
 12
 
-Dispositifs portatifs à décharge électrique, notamment les matraques à décharge électrique, les boucliers à décharges électriques, les armes
+Commerce extérieur
+
+Dispositifs portatifs à décharge électrique, notamment les matraques à
+décharge électrique, les boucliers à décharges électriques, les armes
 d’étourdissement et les armes à fléchettes à décharge électrique et ayant une
 tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de
 l’annexe 5 de l’OCB;
-ne sont pas visés les dispositifs individuels à décharge électrique lorsqu’ils
-accompagnent leur utilisateur aux fins de la protection personnelle de celuici.
 
+ne sont pas visés les dispositifs individuels à décharge électrique lorsqu’ils accompagnent leur utilisateur aux fins de la protection personnelle de celui-ci.
 13
 
 Agents utilisés à des fins de lutte contre les émeutes ou d’autoprotection et
 équipement portatif de projection associé, comme suit:
 13.1 dispositifs portatifs conçus à des fins de lutte contre les émeutes ou
-d’autoprotection par l’administration ou la projection d’un agent
-chimique incapacitant autres que ceux cités au ch. 1 de l’annexe 5 de
+d’autoprotection par l’administration ou la projection d’un agent chimique incapacitant autres que ceux cités au ch. 1 de l’annexe 5 de
 l’OCB;
-Ce point ne s’applique pas aux dispositifs portatifs individuels lorsqu’ils accompagnent leur utilisateur à des fins de protection de celuici, même s’ils renferment un agent chimique;
+Ce point ne s’applique pas aux dispositifs portatifs individuels lorsqu’ils accompagnent leur utilisateur à des fins de protection de celui-ci,
+même s’ils renferment un agent chimique;
 13.2 vanillylamide de l’acide pélargonique (PAVA) (CAS 2444-46-4);
 13.3 capsicum oléorésine (OC) (CAS 8023-77-6).
 
@@ -348,12 +333,12 @@ l’utilisation des biens cités dans la présente liste.
 
 6
 
-Mesures à l’encontre du Myanmar
+Mesures à l’encontre du Myanmar. O
 
 946.231.157.5
-Annexes 2 et 315
+Annexes 2 et 316
 
-15
+16
 
 Abrogées par le ch. II de l’O du 9 mai 2012, avec effet au 10 mai 2012 (RO 2012 2885).
 
@@ -363,11 +348,11 @@ Abrogées par le ch. II de l’O du 9 mai 2012, avec effet au 10 mai 2012 (RO 20
 
 Commerce extérieur
 
-Annexes 4 et 516
+Annexes 4 et 517
 
-16
+17
 
 8
 
-Introduites par le ch. II al. 2 de l’O du 26 sept. 2008 (RO 2008 4549). Abrogées par le ch.
-II de l’O du 9 mai 2012, avec effet au 10 mai 2012 (RO 2012 2885).
+Introduites par le ch. II al. 2 de l’O du 26 sept. 2008 (RO 2008 4549). Abrogées par
+le ch. II de l’O du 9 mai 2012, avec effet au 10 mai 2012 (RO 2012 2885).
