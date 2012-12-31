@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.511"
 title: "Verordnung über das Sammeln und Verwerten von Abfällen als Tierfutter"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/19383/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/19387/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4497"
 format: "pdf"
 ---
@@ -34,21 +34,23 @@ comme aliments pour les porcs.
 Art. 2
 Les exploitations qui récoltent et traitent des déchets destinés à nourrir des
 animaux doivent être au bénéfice d’une autorisation délivrée par le Service
-vétérinaire.
+de la sécurité alimentaire et des affaires vétérinaires, par le vétérinaire
+cantonal.
 Art. 3
 Ces exploitations doivent disposer :
 a) de récipients fermés pour le transport, étanches et résistant à la
 corrosion, ou de véhicules équipés de façon adéquate;
 b) d’un local pour la préparation des aliments pour animaux, séparé du
 local de détention des animaux, pourvu d’un sol et de parois faciles à
-nettoyer, d’un écoulement pour les eaux usées, d’un lavabo, d’une
-penderie ainsi que d’une alimentation suffisante en eau chaude;
+
 1
 
 Collecte et valorisation de déchets comme aliments pour animaux – O
 
 914.10.511
 
+nettoyer, d’un écoulement pour les eaux usées, d’un lavabo, d’une
+penderie ainsi que d’une alimentation suffisante en eau chaude;
 c) d’une chaudière avec un système de brassage garantissant un
 échauffement des déchets à la température d’ébullition.
 Art. 4
@@ -79,16 +81,17 @@ contrôles officiels est requise à cet effet.
 Art. 9
 Les frais de contrôle par le vétérinaire de cantonnement sont à la charge du
 requérant.
-Art. 10
-Les infractions à la présente ordonnance seront punies conformément aux
-articles 47 et suivants de la loi fédérale du 1er juillet 1966 sur les épizooties
-(RS 916.40). Les exploitants pourront être rendus civilement responsables
+
 2
 
 Collecte et valorisation de déchets comme aliments pour animaux – O
 
 914.10.511
 
+Art. 10
+Les infractions à la présente ordonnance seront punies conformément aux
+articles 47 et suivants de la loi fédérale du 1er juillet 1966 sur les épizooties
+(RS 916.40). Les exploitants pourront être rendus civilement responsables
 des dommages résultant de l’inobservation des présentes dispositions. En
 outre, conformément à l’article 44 de la loi du 22 novembre 1985 sur
 l’assurance du bétail, leurs droits aux indemnités d’assurance pourront être
