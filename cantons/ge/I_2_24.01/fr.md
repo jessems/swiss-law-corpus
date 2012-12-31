@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 24.01"
 title: "Règlement d’exécution de la loi sur la vente à l'emporter des boissons alcooliques"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177197/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/177199/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31579"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Art. 2 Requête
 1 Celui qui requiert une autorisation de vente à l'emporter de boissons alcooliques au sens de l'article 5 de la loi doit déposer, au moins deux mois à l'avance, une requête en bonne et
 due forme au moyen de la formule adéquate édictée par le service.(3)
 2 Le requérant doit joindre à sa requête les documents suivants :
-a) une attestation du Tribunal tutélaire certifiant qu'il a le plein exercice des droits civils (art. 6, lettre b, de la loi);
+a) une attestation du Tribunal de protection de l'adulte et de l'enfant certifiant qu'il a le plein exercice des droits civils (art. 6, lettre b, de la loi); (6)
 b) un extrait du casier judiciaire central (art. 6, lettre c, de la loi);
 c) le contrat de bail relatif aux locaux s'il n'en est lui-même propriétaire (art. 6, lettre d, de la loi);
 d) l'accord du propriétaire du fonds de commerce, s'il n'en est lui-même propriétaire (art. 6, lettre d, de la loi).
@@ -62,7 +62,7 @@ Intitulé
 
 I 2 24.01
 
-R d’exécution de la loi la vente à l'emporter des boissons alcooliques
+R d’exécution de la loi sur la vente à l'emporter des boissons alcooliques
 
 Date d'adoption
 
@@ -77,12 +77,14 @@ Entrée en vigueur
 17.10.2007
 10.12.2007
 18.05.2010
+12.12.2012
 
 30.05.2006
 01.12.2006
 01.12.2007
 01.01.2008
 18.05.2010
+01.01.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -90,3 +92,4 @@ Modifications :
 3. n.t. : 1, 2/1, 3, 4/1, 5
 4. n.t. : 3/d
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
+6. n.t. : 2/2a
