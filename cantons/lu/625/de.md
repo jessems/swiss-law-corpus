@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "625"
 title: "Mietwertverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/51714/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/51719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9789"
 format: "pdf"
 ---
 
 Nr. 625
 Mietwertverordnung
-vom 31. Oktober 2000* (Stand 1. Januar 2012)
+vom 31. Oktober 2000* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 28 Absätze 1b sowie 2–4 des Steuergesetzes vom 22. November 1999 1,
@@ -124,6 +124,10 @@ Der Staatsschreiber: Viktor Baumeler
 4
 
 Nr. 625
+
+Nr. 625
+
+5
 Anhang 1 7
 
 Zuordnung der Gemeinden zu den Gemeindegruppen 1 bis 9
@@ -157,17 +161,17 @@ Hildisrieden
 7
 6
 
-Reiden
-Rickenbach
-Roggliswil
-Römerswil
 Romoos
+Root
+Rothenburg
+Ruswil
+Schenkon
 
-5
-5
-6
-6
 7
+2
+2
+6
+4
 
 Altwis
 Ballwil
@@ -193,16 +197,16 @@ Horw
 3
 2
 
-Root
-Rothenburg
-Ruswil
-Schenkon
 Schlierbach
+Schongau
+Schötz
+Schüpfheim
+Schwarzenberg
 
-2
-2
 6
-4
+7
+6
+5
 6
 
 Buttisholz
@@ -229,17 +233,17 @@ Luzern
 7
 1
 
-Schongau
-Schötz
-Schüpfheim
-Schwarzenberg
 Sempach
+Sursee
+Triengen
+Udligenswil
+Ufhusen
 
-7
-5
-5
-6
 4
+1
+5
+3
+7
 
 Ebikon
 Egolzwil
@@ -254,64 +258,57 @@ Entlebuch
 6
 
 Malters
-Marbach
 Mauensee
 Meggen
 Meierskappel
+Menznau
 
 6
-7
 4
 9
 4
+6
 
-Sursee
-Triengen
-Udligenswil
-Ufhusen
 Vitznau
+Wauwil
+Weggis
+Werthenstein
+Wikon
 
-1
-5
-3
-7
 8
+6
+8
+6
+5
 
 Ermensee
 Eschenbach
-Escholzmatt
+EscholzmattMarbach
 Ettiswil
 Fischbach
 
 4
 5
-6
-6
-4
 
-Menznau
 Nebikon
-Neudorf
 Neuenkirch
 Nottwil
+Oberkirch
+Pfaffnau
 
-6
+5
 5
 6
+4
 5
-6
 
-Wauwil
-Weggis
-Werthenstein
-Wikon
 Willisau
+Wolhusen
+Zell
 
-6
-8
-6
 5
 5
+6
 
 Flühli
 Gettnau
@@ -325,34 +322,32 @@ Greppen
 3
 4
 
-Oberkirch
-Ohmstal
-Pfaffnau
-Pfeffikon
 Rain
+Reiden
+Rickenbach
+Roggliswil
+Römerswil
 
-4
 6
 5
-4
-6
-
-Wolhusen
-Zell
-
 5
+6
 6
 
 7
 
-Fassung gemäss Änderung vom 6. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 382).
+6
+6
+4
+
+Fassung gemäss Änderung vom 20. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 281).
+
+6
 
 Nr. 625
 
-5
-
 Mietwertansätze Einfamilienhäuser und Eigentumswohnungen
-ab 2012 (§ 1 Absatz 1)
+ab 2013 (§ 1 Absatz 1)
 Gemeinden Gruppe 1:
 Luzern, Sursee
 Gebäude erstellt:
@@ -504,9 +499,9 @@ Wertes
 –
 –
 
-6
-
 Nr. 625
+
+7
 
 Gebäude erstellt:
 
@@ -679,14 +674,13 @@ ab 2011
 
 Von den Mietwerten sind 70 Prozent steuerbar.
 
-Nr. 625
+8
 
-7
+Nr. 625
 
 Gemeinden Gruppe 4:
 Alberswil, Ballwil, Büron, Egolzwil, Eich, Ermensee, Fischbach, Gettnau, Geuensee,
-Greppen, Inwil, Knutwil, Mauensee, Meierskappel, Oberkirch, Pfeffikon, Schenkon,
-Sempach
+Greppen, Inwil, Knutwil, Mauensee, Meierskappel, Oberkirch, Schenkon, Sempach
 Gebäude erstellt:
 
 1986 oder früher
@@ -785,8 +779,7 @@ ab 2011
 Von den Mietwerten sind 70 Prozent steuerbar.
 Gemeinden Gruppe 5:
 Altishofen, Dagmersellen, Eschenbach, Hitzkirch, Hochdorf, Nebikon, Neuenkirch,
-Pfaffnau, Reiden, Rickenbach, Schötz, Schüpfheim, Triengen, Wikon, Willisau,
-Wolhusen
+Pfaffnau, Reiden, Rickenbach, Schüpfheim, Triengen, Wikon, Willisau, Wolhusen
 Gebäude erstellt:
 
 1986 oder früher
@@ -842,9 +835,9 @@ Wertes
 –
 –
 
-8
-
 Nr. 625
+
+9
 
 Gebäude erstellt:
 
@@ -916,9 +909,9 @@ ab 2011
 Von den Mietwerten sind 70 Prozent steuerbar.
 Gemeinden Gruppe 6:
 Aesch, Altbüron, Altwis, Beromünster, Buttisholz, Doppleschwand, Entlebuch,
-Escholzmatt, Ettiswil, Flühli, Grossdietwil, Grosswangen, Hasle, Hildisrieden,
-Hohenrain, Malters, Menznau, Neudorf, Nottwil, Ohmstal, Rain, Roggliswil,
-Römerswil, Ruswil, Schlierbach, Schwarzenberg, Wauwil, Werthenstein, Zell
+Escholzmatt-Marbach, Ettiswil, Flühli, Grossdietwil, Grosswangen, Hasle, Hildisrieden,
+Hohenrain, Malters, Menznau, Nottwil, Rain, Roggliswil, Römerswil, Ruswil,
+Schlierbach, Schötz, Schwarzenberg, Wauwil, Werthenstein, Zell
 Gebäude erstellt:
 
 1986 oder früher
@@ -1016,12 +1009,12 @@ ab 2011
 
 Von den Mietwerten sind 70 Prozent steuerbar.
 
+10
+
 Nr. 625
 
-9
-
 Gemeinden Gruppe 7:
-Ebersecken, Hergiswil, Luthern, Marbach, Romoos, Schongau, Ufhusen
+Ebersecken, Hergiswil, Luthern, Romoos, Schongau, Ufhusen
 Gebäude erstellt:
 
 1986 oder früher
@@ -1187,9 +1180,9 @@ Wertes
 126,6
 126,7
 
-10
-
 Nr. 625
+
+11
 
 Gebäude erstellt:
 
@@ -1346,12 +1339,12 @@ ab 2011
 
 Von den Mietwerten sind 70 Prozent steuerbar.
 
-Nr. 625
+12
 
-11
+Nr. 625
 Anhang 2 8
 
-Mietwertansätze selbstgenutzter landwirtschaftlicher Betriebswohnungen ab 2010 (§ 1 Absatz 2)
+Mietwertansätze selbstgenutzter landwirtschaftlicher Betriebswohnungen ab 2013 (§ 1 Absatz 2)
 Mietwertansatz (100%) pro Punkt und Raumeinheit (gemäss Schatzungsprotokoll)
 Wohnraum
 
@@ -1435,31 +1428,29 @@ landwirtschaftlichen Normalbedarf zu 100 Prozent.
 SAK = Standardarbeitskraft nach Artikel 3 der Landwirtschaftlichen Begriffsverordnung
 (SR 910.91)
 Gemeinden Gruppe 1
-Doppleschwand, Ebersecken, Entlebuch, Escholzmatt, Beromünster (Gemeindeteil
-Gunzwil), Hitzkirch (Gemeindeteil Hämikon), Hasle, Luthern, Ohmstal, Romoos,
-Schlierbach, Ufhusen
+Beromünster (Gemeindeteil Gunzwil), Doppleschwand, Ebersecken, Entlebuch,
+Escholzmatt-Marbach (Gemeindeteil Escholzmatt), Hitzkirch (Gemeindeteil Hämikon),
+Hasle, Luthern, Romoos, Schlierbach, Schötz (Gemeindeteil Ohmstal), Ufhusen
 Gemeinden Gruppe 2
 Aesch, Alberswil, Altbüron, Altishofen, Altwis, Ballwil, Beromünster (ohne Gemeindeteil
 Gunzwil), Buchrain, Büron, Buttisholz, Dagmersellen, Dierikon, Egolzwil, Emmen,
-Ermensee, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen,
-Hergiswil, Hitzkirch (ohne Gemeindeteile Hämikon, Mosen und Retschwil), Hohenrain,
-Honau, Inwil, Knutwil, Luzern (Gemeindeteil Littau), Marbach, Mauensee, Meierskappel,
-Menznau, Nebikon, Neudorf, Pfaffnau, Pfeffikon, Reiden, Rickenbach, Roggliswil,
-
+Ermensee, Escholzmatt-Marbach (Gemeindeteil Marbach), Ettiswil, Fischbach, Flühli,
+Gettnau, Geuensee, Grossdietwil, Grosswangen, Hergiswil, Hitzkirch (ohne Gemeindeteile Hämikon, Mosen und Retschwil), Hohenrain, Honau, Inwil, Knutwil, Luzern
+(Gemeindeteil Littau), Mauensee, Meierskappel, Menznau, Nebikon, Pfaffnau, Reiden,
+Rickenbach, Roggliswil, Römerswil, Ruswil, Schenkon, Schötz (ohne Gemeindeteil
 8
 
-Fassung gemäss Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 404).
-
-12
+Fassung gemäss Änderung vom 20. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 281).
 
 Nr. 625
 
-Römerswil, Ruswil, Schenkon, Schötz, Schüpfheim, Sursee, Triengen, Wauwil,
-Werthenstein, Wikon, Willisau, Wolhusen, Zell
+13
+
+Ohmstal), Schüpfheim, Sursee, Triengen, Wauwil, Werthenstein, Wikon, Willisau,
+Wolhusen, Zell
 Gemeinden Gruppe 3
 Adligenswil, Ebikon, Eich, Eschenbach, Gisikon, Hildisrieden, Hitzkirch (Gemeindeteile
 Mosen und Retschwil), Hochdorf, Horw, Kriens, Luzern (ohne Gemeindeteil Littau),
-Malters, Neuenkirch, Nottwil, Oberkirch, Rain, Root, Rothenburg, Schongau,
-Schwarzenberg, Sempach, Vitznau
+Malters, Neuenkirch, Nottwil, Oberkirch, Rain, Root, Rothenburg, Schongau, Schwarzenberg, Sempach, Vitznau
 Gemeinden Gruppe 4
 Greppen, Meggen, Udligenswil, Weggis
