@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "913.761"
 title: "Verordnung über die Strukturverbesserungen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/6035/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/6038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1588"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Strukturverbesserungen (VSV)
-Vom 23. Mai 2012 (Stand 1. August 2012)
+Vom 23. Mai 2012 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 7 Abs. 3 des Landwirtschaftsgesetzes des Kantons Aargau (LwG AG)
@@ -27,23 +27,18 @@ Gegenstand
 Diese Verordnung regelt den Vollzug der beitragsberechtigten Strukturverbesserungen.
 § 2
 Zuständigkeit
-Gesuche sind an das Departement Finanzen und Ressourcen (DFR) zu richten.
-
 1
-
+Gesuche sind an das Departement Finanzen und Ressourcen (DFR) zu richten.
 § 3
 Grenzübergreifende Strukturverbesserungen
+1
 Erstreckt sich eine Strukturverbesserung auf das Gebiet mehrerer Gemeinden,
 übernimmt eine Gemeinde die Führung im Projekt. Im Streitfall wird die Führung
 durch das DFR festgelegt.
-
-1
-
 § 4
 Beizugsgebiet
-Das Beizugsgebiet umfasst die Gesamtheit der in einer Bodenverbesserung einbezogenen Grundstücke. Dabei dürfen auch Teile von Grundstücken einbezogen werden.
-
 1
+Das Beizugsgebiet umfasst die Gesamtheit der in einer Bodenverbesserung einbezogenen Grundstücke. Dabei dürfen auch Teile von Grundstücken einbezogen werden.
 
 1)
 
@@ -89,17 +84,12 @@ Erstreckt sich das Beizugsgebiet über mehrere Gemeinden, bemisst sich deren
 Anteil am Gesamtgemeindebeitrag in der Regel nach der beteiligten Fläche.
 § 6
 Grundbuchanmerkung
-Nach
-Rechtskraft
-des
-Einleitungsbeschlusses
-und
-Konstituierung
-des durchführenden Organs meldet dieses dem Grundbuchamt die Bodenverbesserung zur Anmerkung an. Das Grundbuchamt informiert das durchführende Organ
-über sämtliche Handänderungen im Beizugsgebiet.
+1
+Nach Rechtskraft des Einleitungsbeschlusses und Konstituierung des durchführenden Organs meldet dieses dem Grundbuchamt die Bodenverbesserung zur Anmerkung an. Das Grundbuchamt informiert das durchführende Organ über sämtliche
+Handänderungen im Beizugsgebiet.
 2
 Mit der vorzeitigen Grundbuchanmeldung oder der Generalanmeldung sind die
-aufgrund der durchgeführten Struktuverbesserungsmassnahmen anzumerkenden
+aufgrund der durchgeführten Strukturverbesserungsmassnahmen anzumerkenden
 Tatbestände durch das durchführende Organ dem Grundbuchamt zur Eintragung
 anzumelden.
 3
@@ -107,8 +97,6 @@ Fehlt das durchführende Organ, meldet das DFR die Anmerkungen im Grundbuch
 an.
 4
 Die Löschung einer Anmerkung bedarf der schriftlichen Erklärung des DFR.
-1
-
 § 7
 Dokumentation, Daten
 1
@@ -134,18 +122,17 @@ haben in der Regel auf Grund der neu erhobenen amtlichen Grundstücksflächen zu
 erfolgen.
 § 9
 Eigentümerbeiträge
-Das durchführende Organ kann von den beteiligten Grundeigentümerinnen und eigentümern Akontozahlungen verlangen.
-
 1
-
+Das durchführende Organ kann von den beteiligten Grundeigentümerinnen und
+-eigentümern Akontozahlungen verlangen.
 § 10
 Zahlungspflicht
-Die Eingentümerbeiträge sind von denjenigen Personen zu bezahlen, die im Zeitpunkt der Zustellung der Verfügung beziehungsweise der öffentlichen Auflage des
+1
+Die Eigentümerbeiträge sind von denjenigen Personen zu bezahlen, die im Zeitpunkt der Zustellung der Verfügung beziehungsweise der öffentlichen Auflage des
 Kostenverteilplans Grundeigentümerinnen und -eigentümer sind.
 2
 Allfällige Verrechnungsabreden mit vorgängig kostenpflichtigen Grundeigentümerinnen und -eigentümern über geleistete Akontozahlungen werden berücksichtigt,
 sofern diese Abmachungen dem durchführenden Organ vor der Rechtskraft des Kostenverteilers gemeldet werden.
-1
 
 2. Öffentlich-rechtliche Verfahren
 2.1. Landwirtschaftliche Landumlegungen
@@ -156,20 +143,17 @@ Soweit diese Verordnung nichts anderes bestimmt, gelten für den Vollzug von
 landwirtschaftlichen Landumlegungen die Bestimmungen der Verordnung über
 Landumlegung, Grenzbereinigung und Enteignung (LEV) vom 23. Februar 1994 1).
 2
-Anstelle der in der LEV genannten Schätzungskommission ist die Landwirtschaftliche Rekurskommission zuständig.
+Anstelle der in der LEV genannten Schätzungskommission ist das Verwaltungsgericht zuständig. *
 § 12
 Einleitung durch Gemeinderat oder Grundeigentümerschaft
+1
 Der Gemeinderat reicht die geprüften vorbereitenden Unterlagen dem DFR zur
 Unterbreitung an die kantonalen Fachstellen ein. Das DFR fasst gestützt auf die
 geprüften Unterlagen und die eingegangenen Stellungnahmen den Vorentscheid.
-
-1
-
 § 13
 Bewertung der Grundstücke
-Die Bewertung der Grundstücke erfolgt gemäss § 22 Abs. 1.
-
 1
+Die Bewertung der Grundstücke erfolgt gemäss § 22 Abs. 1.
 
 1)
 
@@ -186,23 +170,18 @@ nach Anhören der Beteiligten Änderungen des Perimeterplans, soweit der Zweck d
 Projekts dies erfordert.
 § 15
 Genehmigung des Projekts
-Das DFR genehmigt die Neuzuteilung.
-
 1
-
+Das DFR genehmigt die Neuzuteilung.
 § 16
 Neuer Rechtszustand, Änderungen im Grundbuch
+1
 Für Besitzantritt und Eigentumsübergang gelten die Bestimmungen des kantonalen
 Landwirtschaftsrechts.
-
-1
-
 § 17
 Öffentliche Auflagen
+1
 Die persönliche Anzeige der öffentlichen Auflagen für die Grundeigentümerinnen
 und -eigentümer muss nicht durch eingeschriebenen Brief erfolgen.
-
-1
 
 2.2. Übrige Bodenverbesserungen
 2.2.1. Verfahren der Gesamtmelioration
@@ -216,13 +195,12 @@ wird der Vorentscheid gefasst. Darin wird auch die voraussichtliche Höhe des Ge
 Ein Projekt gilt als nicht zustande gekommen, wenn ein negativer Einleitungsbeschluss vorliegt.
 § 19
 Einleitung durch Beschluss der Grundeigentümerschaft
+1
 Vorbereitung, Einladung und Durchführung der Einleitungsversammlung erfolgen
 durch den Gemeinderat.
 2
 Zur Einleitungsversammlung lädt der Gemeinderat die Grundeigentümerinnen und
--eigentümer mit eingeschriebenem Brief und unter Angabe der Verhandlungsgegenstände mindestens 20 Tage im Voraus ein. Vom Zeitpunkt des Versands der
-Einladung bis zur Versammlung sind die vorbereitenden Unterlagen für die Beteiligten bei der Gemeindeverwaltung zur Einsichtnahme aufzulegen.
-1
+-eigentümer mit eingeschriebenem Brief und unter Angabe der Verhandlungsgegenstände mindestens 20 Tage im Voraus ein. Vom Zeitpunkt des Versands der Einladung bis zur Versammlung sind die vorbereitenden Unterlagen für die Beteiligten bei der Gemeindeverwaltung zur Einsichtnahme aufzulegen.
 
 4
 
@@ -249,30 +227,30 @@ kann.
 Das Abstimmungsresultat der Einleitungsversammlung ist in den amtlichen Publikationsorganen von Kanton und Gemeinde bekannt zu machen.
 § 20
 Generelles Projekt
+1
 Das DFR bestimmt die inhaltlichen und formellen Anforderungen an das Generelle
 Projekt.
 2
 Der Beitragssatz der Gemeinde ist Teil des Generellen Projekts.
 3
 Das Generelle Projekt wird aufgelegt, nachdem die Stellungnahmen der zuständigen Stellen von Bund, Kanton und Gemeinden eingeholt worden sind.
-1
-
 § 21
 Auflageverfahren
+1
 Das DFR prüft die Pläne und Akten und gibt sie zur öffentlichen Auflage frei.
 2
 Öffentliche Auflagen werden in den amtlichen Publikationsorganen von Kanton
-und Gemeinde bekannt gemacht sowie den Grundeigentümerinnen und -eigentümern persönlich angezeigt. Diese erhalten betreffend ihres Grundeigentums Auszüge aus den Auflageakten.
+und Gemeinde bekannt gemacht sowie den Grundeigentümerinnen und
+-eigentümern persönlich angezeigt. Diese erhalten betreffend ihres Grundeigentums
+Auszüge aus den Auflageakten.
 3
 Das Ergebnis der Einspracheverhandlung ist schriftlich festzuhalten.
-1
-
 § 22
 Bewertung
+1
 Die Bewertung der Grundstücke erfolgt auf Grund der natürlichen Nutzungseignung unter angemessener Berücksichtigung des Ertragswerts. Nutzungseinschränkungen werden bei der Neuzuteilung berücksichtigt.
 2
 Bonitierungsanleitung, Bonitätsgrenzen und Bonitätswerte sind öffentlich aufzulegen.
-1
 
 1)
 
@@ -293,23 +271,21 @@ Die bereinigten beschränkten dinglichen Rechte, Vor- und Anmerkungen sind
 Bestandteil der Generalanmeldung.
 § 24
 Neuzuteilung
+1
 Vor der öffentlichen Auflage des Neuzuteilungsplans sind die neuen Grundstücke
 provisorisch abzustecken (Angabe der Grenzrichtungen).
-1
-
 § 25
 Besitzantritt
 1
 Die Verfügung des Besitzantritts ist durch das DFR im Amtsblatt zu publizieren.
 § 26
 Eigentumsübergang
+1
 Das durchführende Organ meldet den Eigentumsübergang gemäss § 27 Abs. 1
 LwG AG sowie die Bereinigung gemäss § 23 dieser Verordnung mittels Generalanmeldung oder bei vorzeitigem Eigentumsübergang mit vorzeitiger Grundbuchanmeldung zur Eintragung an.
 2
 Das Grundbuchamt bestätigt dem durchführenden Organ den erfolgten Grundbucheintrag. Das durchführende Organ informiert die Grundeigentümerinnen und
 -eigentümer darüber.
-1
-
 § 27
 Bauprojekte
 1
@@ -320,6 +296,7 @@ Bei Baubeginn ohne Freigabe durch das DFR können die in Aussicht gestellten
 Beiträge gekürzt oder gestrichen werden.
 § 28
 Auflösung altrechtlicher Unterhaltsgenossenschaften
+1
 Fehlt es einer altrechtlichen, öffentlich-rechtlichen Unterhaltsgenossenschaft an
 einem rechtmässig zusammengesetzten Vorstand, kann der Gemeinderat mit Genehmigung des Regierungsrats die Auflösung der Genossenschaft verfügen. Die
 Auflösung ist in den ordentlichen Publikationsorganen von Kanton und Gemeinde
@@ -329,7 +306,6 @@ Mit Eintritt der Rechtskraft der Auflösungsverfügung geht das Vermögen der Ge
 3
 Die rechtskräftige Auflösungsverfügung dient als Rechtsgrundausweis für die vom
 Gemeinderat vorzunehmende Grundbuchanmeldung.
-1
 
 6
 
@@ -354,14 +330,13 @@ Gründungsbeschluss
 Der Einleitungsbeschluss gilt als Gründungsbeschluss.
 § 32
 Konstituierende Versammlung
+1
 Der Gemeinderat lädt zur konstituierenden Versammlung ein.
 2
 Diese beschliesst die Statuten, bestellt die Organe und fasst die weiteren Beschlüsse.
 3
 Die Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefasst.
 Verfügen mehrere Personen über gemeinschaftliches Eigentum, kommt ihnen gemeinsam eine Stimme zu.
-1
-
 § 33
 Statuten
 1
@@ -401,6 +376,7 @@ c)
 Rechnungsprüfungskommission.
 § 36
 Generalversammlung
+1
 Oberstes Organ der Genossenschaft ist die Generalversammlung der Genossenschafter.
 2
 Ihr stehen folgende unübertragbare Befugnisse zu:
@@ -409,7 +385,7 @@ Festsetzung und Änderung der Statuten,
 b)
 Wahl der Ausführungs- und der Rechnungsprüfungskommission,
 c)
-Wahl der Präsidentin beziehungweise des Präsidenten der Ausführungskommission,
+Wahl der Präsidentin beziehungsweise des Präsidenten der Ausführungskommission,
 d)
 Festlegen der Ansätze und der Pauschalen zur Abgeltung des Aufwands der
 Mitglieder von Ausführungs- und Rechnungsprüfungskommission,
@@ -423,10 +399,9 @@ h)
 Beschlussfassung über die Auflösung der Genossenschaft,
 i)
 Entlastung der Mitglieder der Ausführungskommission.
-1
-
 § 37
 Mitgliedschaft und Stimmrecht
+1
 Wer über Grundeigentum im Beizugsgebiet verfügt, ist Genossenschaftsmitglied
 und hat eine Stimme. Verfügen mehrere Personen über gemeinschaftliches Eigentum, kommt ihnen gemeinsam eine Stimme zu.
 2
@@ -438,8 +413,6 @@ Genossenschaftsmitglieder, welche über gemeinschaftliches Eigentum verfügen,
 bestellen zur Abgabe ihrer gemeinsamen Stimme eine Vertreterin oder einen Vertreter.
 5
 Dieselbe stimmberechtigte Person kann nicht mehr als drei Stimmen abgeben.
-1
-
 8
 
 913.761
@@ -458,6 +431,7 @@ Der Gemeinderat delegiert ein Gemeinderatsmitglied in die Ausführungskommission
 An Sitzungen der Ausführungskommission sind das DFR und die Technische Leitung unter vorgängiger Zusendung der Traktandenliste einzuladen.
 § 39
 Aufgaben der Ausführungskommission
+1
 Die Ausführungskommission nimmt sämtliche Aufgaben wahr, die nicht einem
 anderen Organ zugewiesen sind. Der Ausführungskommission obliegen insbesondere folgende Aufgaben:
 a)
@@ -470,24 +444,19 @@ Kassiers; die jeweilige Person muss nicht Mitglied der Genossenschaft oder
 der Ausführungskommission sein,
 d)
 die Einberufung und Vorbereitung der Generalversammlung.
-
-1
-
 § 40
 Beschlussfassung der Ausführungskommission
+1
 Die Ausführungskommission ist beschlussfähig, wenn die Mehrheit der Mitglieder
 anwesend ist.
 2
 Die Mehrheit der Anwesenden beschliesst. Bei Stimmengleichheit gibt die Präsidentin beziehungsweise der Präsident den Stichentscheid.
-1
-
 § 41
 Zeichnungsberechtigung
+1
 Mitglieder der Ausführungskommission, die Aktuarin oder der Aktuar sowie die
 Kassierin oder der Kassier verpflichten die Genossenschaft durch Kollektivunterschrift zu zweien. Mindestens eine der unterzeichnenden Personen muss Mitglied
 der Ausführungskommission sein.
-1
-
 § 42
 Amtsdauer
 1
@@ -517,6 +486,7 @@ Der Vertrag mit der Technischen Leitung und die Verträge im Zusammenhang mit
 den baulichen Massnahmen sind vom DFR zu genehmigen.
 § 45
 Auflösung der Genossenschaft
+1
 Für die Auflösung nach Erreichung des Genossenschaftszwecks genügt die Mehrheit der anwesenden Mitglieder. Bei Auflösung der Genossenschaft vor Erreichung
 des Genossenschaftszwecks bedarf es der Zustimmung der Mehrheit der Mitglieder,
 denen zugleich mehr als die Hälfte der beteiligten Fläche gehört.
@@ -524,15 +494,17 @@ denen zugleich mehr als die Hälfte der beteiligten Fläche gehört.
 Vor der Auflösung muss insbesondere ein Rechnungsruf stattgefunden haben, der
 Unterhalt der gemeinsamen Anlagen geregelt sowie das nicht verteilte Vermögen an
 die Gemeinden übergeben worden sein.
-1
-
 § 46
 Abschluss des Verfahrens
+1
 Nach erfolgter Genehmigung der Schlussrechnung und Auflösung der Genossenschaft durch die Generalversammlung genehmigt das DFR die Auflösung der Genossenschaft und erklärt das Verfahren für abgeschlossen.
 2
 Die Auflösung ist in den Publikationsorganen der betroffenen Gemeinden sowie
 im kantonalen Amtsblatt zu publizieren.
-1
+
+10
+
+913.761
 
 3. Privatrechtliche Projekte
 § 47
@@ -543,10 +515,6 @@ a)
 alter Bestand auf Plan mit zugehörigem Grundeigentümer- und Flächenverzeichnis,
 b)
 Neuzuteilung auf Plan mit zugehörigem Grundeigentümer- und Flächenverzeichnis,
-
-10
-
-913.761
 c)
 Bereinigung der beschränkten dinglichen Rechte, Vor- und Anmerkungen,
 d)
@@ -574,3 +542,43 @@ Staatsschreiber
 GRÜNENFELDER
 
 11
+
+913.761
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+27.06.2012
+
+12
+
+Inkrafttreten
+01.01.2013
+
+Element
+§ 11 Abs. 2
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2012/5-9
+
+913.761
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 11 Abs. 2
+
+Beschluss
+27.06.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2012/5-9
+
+13
