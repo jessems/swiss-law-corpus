@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/124226/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/124231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -1208,7 +1208,7 @@ der Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeu
 
 d
 
-der Rekurskommission für fürsorgerische Freiheitsentziehungen,
+... [Aufgehoben am 1. 2. 2012]
 
 e
 
@@ -2029,3 +2029,5 @@ am 1. 1. 2011
 Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
 9.6.2010 G
 Kantonales Anwaltsgesetz, BAG 10–115 (II.), in Kraft am 1. 1. 2011
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
