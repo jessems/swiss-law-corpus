@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.30.16"
 title: "Beschluss über die Gebühren des Kantonalen Laboratoriums"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/22632/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/22634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5162"
 format: "pdf"
 ---
@@ -13,8 +13,9 @@ format: "pdf"
 Beschluss
 vom 28. November 1995
 
-über die Gebühren des Kantonalen Laboratoriums
-
+über die Gebühren des Amts für Lebensmittelsicherheit
+und Veterinärwesen / Kantonschemikerin oder
+Kantonschemiker
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Artikel 45 Abs. 2 Bst. c und d des Bundesgesetzes vom
 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände;
@@ -28,9 +29,10 @@ auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
 
 beschliesst:
 Art. 1
-Die Gebühren des Kantonalen Laboratoriums werden nach dem
-Gebührentarif für die amtliche Lebensmittelkontrolle, herausgegeben vom
-Verband der Kantonschemiker der Schweiz, berechnet (Punktesystem nach
+Die Gebühren des Amts für Lebensmittelsicherheit und Veterinärwesen /
+Kantonschemikerin oder Kantonschemiker werden nach dem Gebührentarif
+für die amtliche Lebensmittelkontrolle, herausgegeben vom Verband der
+Kantonschemiker der Schweiz, berechnet (Punktesystem nach
 Zeitaufwand).
 Art. 2
 Die übrigen Verwaltungsgebühren richten sich nach dem geltenden
@@ -42,3 +44,7 @@ Art. 3
 aufgenommen und im Sonderdruck herausgegeben.
 
 1
+
+821.30.16
+
+2
