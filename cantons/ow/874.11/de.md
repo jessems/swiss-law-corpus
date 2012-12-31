@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "874.11"
 title: "Verordnung zum Gesetz über die Jugendhilfe"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/69118/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/69120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13507"
 format: "pdf"
 ---
@@ -12,15 +12,13 @@ format: "pdf"
 874.11
 Verordnung
 zum Gesetz über die Jugendhilfe
-vom 14. Dezember 19731
-
+vom 14. Dezember 1973 1
 Der Kantonsrat des Kantons Obwalden
 erlässt,
 gestützt auf Artikel 19 des Gesetzes über die Jugendhilfe vom 2. Dezember
-19732,
+1973 2,
 auf Antrag des Regierungsrates,
 folgende Verordnung:
-
 I. Jugendpflege
 Art. 1
 
@@ -55,89 +53,93 @@ Jugendbibliotheken und Musikschulen, Spielräume, Spielplätze und
 Sporteinrichtungen;
 d. Unterstützung von Bestrebungen zur Literatur-, Musik-, Film- und
 Fernseherziehung mit besonderer Berücksichtigung der Medienkunde;
-e. Aufklärung der Jugend über Suchtgefahren in Zusammenarbeit mit den
-Fachinstanzen der kantonalen Schulgesundheitspflege;
-f. Fragen der Hilfeleistung für die arbeitende und studierende Jugend;
-
 1
 
 2
 
 LB XIV, 338; geändert durch Nachtrag vom 10. November 1988, in Kraft seit 1. Januar
-1989 (LB XX, 255), und das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft
-seit 1. Januar 2011 (ABl 2010, 1030/1070 Ziff. III. 25. und 1327)
+1989 (LB XX, 255), das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit
+1. Januar 2011 (ABl 2010, 1030/1070 Ziff. III. 25. und 1327), und den Anhang zum
+Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen
+Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (ABl 2012, 798 und
+1177)
 LB XIV, 330
 
 Verordnung zum Gesetz über die Jugendhilfe
 
 874.11
 
+e. Aufklärung der Jugend über Suchtgefahren in Zusammenarbeit mit den
+Fachinstanzen der kantonalen Schulgesundheitspflege;
+f. Fragen der Hilfeleistung für die arbeitende und studierende Jugend;
 g. Erziehungshilfe für Erwachsene durch die Förderung von Ehe- und
 Elternschulung sowie durch Beratung bei neu auftretenden Jugendfragen
 in Zusammenarbeit mit den übrigen Fachberatern der Dienststellen für
 Jugendhilfe und mit den Institutionen der Erwachsenenbildung;
 h. Sammlung von Dokumentationen und Material für die gesamte
 Jugendhilfe in Zusammenarbeit mit bestehenden Institutionen.
-
 II. Sozial-kulturelle Hilfe
 A. Jugendfilm
 Art. 3
 
 Medienkunde, Filmförderung
 
-1
-
 Medienkunde mit besonderer Berücksichtigung von Film und Fernsehen ist
 in allen staatlichen und staatlich anerkannten Schulen systematisch und
 methodisch durchzuführen. Sie hat den Gesichtspunkten der Filmästhetik,
-der ethischen Bewertung und der Vorbereitung der Filmmündigkeit
+der ethischen Bewertung und der Vorbereitung der Filmvolljährigkeit
 besonders Rechnung zu tragen.
-
-2
-
-Die Jugendfilmförderung bezweckt die Förderung qualifizierter Jugendfilme
-und die Unterstützung öffentlicher Vorführungen von Jugendfilmen.
-Art. 4
-
-Filmmündigkeitsalter, Jugendfilmbesuch
 
 1
 
-Die Filmmündigkeit ist mit dem erfüllten 16. Altersjahr gegeben. Für
-bestimmte Filme kann das Filmmündigkeitsalter jedoch auf das
-18. Altersjahr heraufgesetzt werden.
+Die Jugendfilmförderung bezweckt die Förderung qualifizierter Jugendfilme
+und die Unterstützung öffentlicher Vorführungen von Jugendfilmen.
 
 2
+
+Art. 4
+
+Filmvolljährigkeitsalter, Jugendfilmbesuch
+
+Die Filmvolljährigkeit ist mit dem erfüllten 16. Altersjahr gegeben. Für
+bestimmte Filme kann das Filmvolljährigkeitsalter jedoch auf das
+18. Altersjahr heraufgesetzt werden.
+
+1
 
 Für Jugendliche vom 6. bis 16. Altersjahr kann die Kommission für
 Medienfragen Filme freigeben, die für diese Altersstufe geeignet sind.
 
-3
+2
 
 Jugendliche Kinobesucher haben sich auf Verlangen des Kinoinhabers
 oder der Polizei mit einer Identitäts- oder Legitimationskarte über ihr Alter
 auszuweisen.
+
+3
+
 Art. 5
 
 Aufgaben der kantonalen Kommission
 für Medienfragen
 
-1
-
 Die kantonale Kommission für Medienfragen versieht folgende Aufgaben:
 a. Einführung von Filmerziehung und Medienkunde in den Schulen,
 Ausbildung der Lehrerschaft in Zusammenarbeit mit den zuständigen
 Instanzen der kantonalen Lehrerfortbildung;
-b. Heraufsetzung des Filmmündigkeitsalters für bestimmte Filme auf das
+b. Heraufsetzung des Filmvolljährigkeitsalters für bestimmte Filme auf das
 18. Altersjahr;
 c. Vermittlung und Freigabe von Jugendfilmen, die das gesunde
 Filmerlebnis fördern und geeignet sind, zur seelischen, geistigen und
 sozialen Entwicklung des Jugendlichen beizutragen.
-2
+1
 
 Im Rahmen der Medienkunde können mit Zustimmung der Kommission für
 Medienfragen in der Schule auch Filme gezeigt werden, welche für die
 entsprechende Altersstufe nicht freigegeben sind.
+
+2
+
 B. Jugendliteratur
 Art. 6
 
@@ -147,24 +149,24 @@ Die Förderung der Jugendliteratur ist Aufgabe der Jugendberatungsstelle in
 Zusammenarbeit mit der Kommission für Medienfragen.
 
 Verordnung zum Gesetz über die Jugendhilfe
-
 Art. 7
 
 874.11
 
 Verbreitungsverbot
 
-1
-
 Jede Art Verbreitung von Büchern, Schriften, Darstellungen, Bildern,
 Plakaten, Fotografien, Filmen oder anderen Gegenständen an Kinder und
 Jugendliche ist untersagt, wenn sie:
 a. zu Verbrechen, Gewalt, Umsturz oder Rassenhass anreizen;
 b. unzüchtigen Charakter aufweisen.
-2
+1
 
 Die Kommission für Medienfragen kann die notwendigen Massnahmen
 verfügen.
+
+2
+
 C. Suchtgefahren
 Art. 8
 
@@ -195,16 +197,16 @@ Art. 11
 
 Abklärung des Bedürfnisses
 
-1
-
 Die Hilfeleistung erfolgt aufgrund der Abklärung, ob das Bedürfnis nach
 Beratung besteht oder ob Hilfe für Kinder und Jugendlichen in besonderen
 Lebenslagen gemäss Artikel 12 ff. dieser Verordnung zu gewährleisten ist.
 
-2
+1
 
 Die zuständigen kantonalen Dienststellen der Jugendhilfe können für die
 Abklärung und Beratung beansprucht werden.
+
+2
 
 III. Hilfe für Kinder und Jugendliche in besonderen Lebenslagen
 A. Allgemeine Bestimmungen
@@ -222,7 +224,6 @@ Hilfesuchende Jugendliche und deren Angehörige können die Dienstleistung
 des Sozialdienstes der Einwohnergemeinde ohne Vermittlung beanspruchen.
 
 Verordnung zum Gesetz über die Jugendhilfe
-
 Art. 14
 
 874.11
@@ -245,16 +246,17 @@ Art. 16
 
 Begriff, Methode
 
-1
-
 Die persönliche Hilfe erfolgt freiwillig und richtet sich nach den Methoden
 der Sozialarbeit, eingeschlossen die Erziehungsberatung und die
 sozialmedizinische Hilfe.
 
-2
+1
 
 Die persönliche Hilfe ist die grundlegende Methode für alle Arten der
 Hilfeleistung.
+
+2
+
 Art. 17
 
 Zusätzliche Hilfen
@@ -269,23 +271,24 @@ Art. 18
 
 Freiwillige Erziehungsbeistandschaft, Zweck
 
-1
-
 Wenn es das Wohl des Kindes oder Jugendlichen erfordert, bestellt der
 Sozialdienst der Gemeinde auf schriftlichen Antrag des Erziehungsberechtigten eine geeignete Persönlichkeit als Erziehungsbeistand.
 
-2
+1
 
 Der Erziehungsbeistand unterstützt den Erziehungsberechtigten bei der
 Erziehung. Er steht dem Kind oder Jugendlichen mit Rat und Hilfe zur Seite.
-Art. 19
 
-1
+2
+
+Art. 19
 
 Ende der Erziehungsbeistandschaft
 
 Die freiwillige
 18. Altersjahr.
+
+1
 
 Erziehungsbeistandschaft
 
@@ -297,13 +300,14 @@ dem
 
 erfüllten
 
-2
-
 Sie ist aufzuheben, wenn der Erziehungszweck erreicht oder anderweitig
 sichergestellt ist. Sie ist ferner aufzuheben, wenn freiwillige Erziehungshilfe,
 Platzierung oder Behandlungsmassnahmen der gesetzlichen Einzelhilfe
 angeordnet werden oder wenn der Erziehungsberechtigte die Aufhebung
 beantragt.
+
+2
+
 Art. 20
 
 Freiwillige Erziehungshilfe
@@ -315,23 +319,22 @@ Erziehungszweck nicht durch die freiwillige Erziehungsbeistandschaft
 sichergestellt werden kann.
 
 Verordnung zum Gesetz über die Jugendhilfe
-
 Art. 21
 
 874.11
 
 Platzierung
 
-1
-
 Wenn es das Wohl des Kindes oder Jugendlichen erfordert, ordnet der
 Sozialdienst der Einwohnergemeinde auf schriftlichen Antrag des
 Erziehungsberechtigten die Platzierung an.
-
-2
+1
 
 Die Platzierung besteht in Unterbringen in einer Pflegefamilie oder in der
 Heimbehandlung, eingeschlossen der Aufenthalt in einem Beobachtungsheim.
+
+2
+
 C. Gesetzliche Einzelhilfe
 Art. 22
 
@@ -367,17 +370,18 @@ Art. 25
 
 Einladung
 
-1
-
 Durch die Einladung gibt die zuständige Einwohnergemeinde den
 Erziehungsberechtigten eine mündliche Orientierung über die Aufgaben der
 gesetzlichen Einzelhilfe, nötigenfalls verbunden mit der Empfehlung, sich
 durch den Sozialdienst der Gemeinde beraten zu lassen.
 
-2
+1
 
 Die Einladung kann gleichzeitig für das Kind bzw. den Jugendlichen
 erfolgen oder an seine Person allein gerichtet sein.
+
+2
+
 Art. 26
 
 Ermahnung
@@ -400,12 +404,12 @@ Die zuständige Einwohnergemeinde kann nach erfolgloser Ermahnung dem
 Erziehungsberechtigten für die Person des Kindes bzw. Jugendlichen
 folgende Weisungen erteilen:
 a. eine bestimmte Arbeitsstelle anzutreten;
-b. bestimmte Orte und Beschäftigungen zu meiden;
 
 Verordnung zum Gesetz über die Jugendhilfe
 
 874.11
 
+b. bestimmte Orte und Beschäftigungen zu meiden;
 c. eine ärztliche, psychiatrische, psychologische
 Untersuchung und Beratung durchführen zu lassen;
 d. für eine alkoholfreie Lebensweise zu sorgen;
@@ -422,10 +426,10 @@ Einzelhilfe
 
 Aufhebung oder Weiterbehandlung
 
-1
-
 Ist der Behandlungserfolg
 aufzuheben.
+
+1
 
 erreicht,
 
@@ -433,31 +437,29 @@ ist
 
 die
 
+Soweit die gesetzliche Einzelhilfe durch die Einwohnergemeinde keinen
+Erfolg zeitigt oder erwarten lässt, erfolgt die Behandlung nach dem Kindesund Erwachsenenschutzrecht, insbesondere nach Artikel 307 ff. ZGB 3. 4
+
 2
 
-Soweit die gesetzliche Einzelhilfe durch die Einwohnergemeinde keinen
-Erfolg zeitigt oder erwarten lässt, erfolgt die Behandlung nach
-Vormundschaftsrecht, insbesondere nach Artikel 283 ff. ZGB3.
 D. Sonderhilfen
 1. Hilfe für das Pflegekind
-Art. 294
+Art. 29 5
 
 Bundesrecht
 
-Für die Aufnahme von Unmündigen ausserhalb des Elternhauses gelten die
-Vorschriften der eidgenössischen Verordnung über die Aufnahme von
-Pflegekindern5.
-Art. 306
+Für die Aufnahme von Minderjährigen ausserhalb des Elternhauses gelten
+die Vorschriften der eidgenössischen Verordnung über die Aufnahme von
+Pflegekindern 6. 7
+Art. 30 8
 
 Zuständigkeit
 
-1
-
 Zuständig für die Bewilligung und Aufsicht über die Aufnahme von
 Pflegekindern ist der Einwohnergemeinderat am Ort der Unterbringung des
-Unmündigen.
+Minderjährigen. 9
 
-2
+1
 
 Der Einwohnergemeinderat ist insbesondere zuständig für:
 a. die Bewilligung der Familienpflege (Art. 4 und 11 der eidgenössischen
@@ -465,90 +467,99 @@ Verordnung);
 b. die Aufsicht über die Tagespflege (Art. 12 der eidgenössischen Verordnung);
 c. die Bewilligung zur Führung von Kinderkrippen und Kinderhorten (Art. 13
 Abs. 1 Bst. b und Art. 20 der eidgenössischen Verordnung).
-3
+2
 
 Vor der Bewilligung der Aufnahme eines ausländischen Kindes zur
 späteren Adoption (Art. 6 Abs. 2 der eidgenössischen Verordnung) ist in der
 Regel zur Überprüfung der Eignung das Gutachten eines anerkannten
-Vermittlers gemäss Verordnung über die Adoptionsvermittlung7 einzuholen.
-Art. 318
+Vermittlers gemäss Verordnung über die Adoptionsvermittlung 10 einzuholen.
+
+3
+
+Art. 31 11
 
 Kinderkrippen und Kinderhorte
-
-1
 
 Kinderkrippen und Kinderhorte (Art. 13 Abs. 1 Bst. b der eidgenössischen
 Verordnung) liegen vor, wenn mehr als fünf Kinder unter zwölf Jahren
 regelmässig aufgenommen werden.
 
+1
+
 2
 
 Die Aufsicht richtet sich nach den Vorschriften über die Heimpflege.
 
-Art. 32 bis 419
-2. Hilfe für Kinder und Jugendliche in Heimen und Heimaufsicht
-
 3
+
+SR 210
+Geändert durch Anhang zum Nachtrag zum EG ZGB vom 3. Mai 2012
+Fassung gemäss Nachtrag vom 10. November 1988
+SR 211.222.338
+Geändert durch den Anhang zum Nachtrag zum EG ZGB vom 3. Mai 2012
+Fassung gemäss Nachtrag vom 10. November 1988
+Geändert durch den Anhang zum Nachtrag zum EG ZGB vom 3. Mai 2012
+SR 211.221.36
+Fassung gemäss Nachtrag vom 10. November 1988
+
 4
 5
 6
+
 7
 8
-9
 
-SR 210
-Fassung gemäss Nachtrag vom 10. November 1988
-SR 211.222.338
-Fassung gemäss Nachtrag vom 10. November 1988
-SR 211.221.36
-Fassung gemäss Nachtrag vom 10. November 1988
-Aufgehoben durch Nachtrag vom 10. November 1988
+9
+10
+11
 
 Verordnung zum Gesetz über die Jugendhilfe
 
-Art. 4210
-
 874.11
+
+Art. 32 bis 41 12
+2. Hilfe für Kinder und Jugendliche in Heimen und Heimaufsicht
+Art. 42 13
 
 Zuständigkeit und Verfahren
 
-1
-
 Für die Bewilligung zum Betrieb von Heimen, sozialpädagogischen
 Pflegefamilien, Institutionen und Einrichtungen, die dazu bestimmt sind,
-mehrere Unmündige zur Erziehung, Betreuung, Ausbildung, Beobachtung
+mehrere Minderjährige zur Erziehung, Betreuung, Ausbildung, Beobachtung
 oder Behandlung tags- und nachtsüber aufzunehmen (Art. 13 Abs. 1 Bst. a
-der eidgenössischen Verordnung), ist auf Antrag des Einwohnergemeinderates der Regierungsrat zuständig.
-2
+der eidgenössischen Verordnung), ist auf Antrag des Einwohnergemeinderates der Regierungsrat zuständig. 14
+1
 
 Bewilligungsgesuche sind beim Einwohnergemeinderat einzureichen, der
 sie mit seiner Begutachtung an den Regierungsrat weiterleitet.
-Art. 43 bis 4511
 
+2
+
+Art. 43 bis 45 15
 3. Jugendgerichtshilfe
 Art. 46
 
 Anwendbare Vorschriften
 
 Bezüglich der Jugendgerichtshilfe wird auf die einschlägigen Bestimmungen
-des Jugendstrafverfahrens verwiesen.12
-
+des Jugendstrafverfahrens verwiesen. 16
 IV. Rechtsmittel, Schlussbestimmungen
 A. Rechtsmittel
 Art. 47
 
 Beschwerde
 
-1
-
 Verfügungen der zuständigen Gemeindebehörde können beim
 Regierungsrat schriftlich und begründet innert 20 Tagen durch Beschwerde
 angefochten werden.
 
-2
+1
 
 Die Beschwerde hat keine aufschiebende Wirkung, es sei denn, sie werde
 ihr von der Beschwerdeinstanz auf Antrag hin ausdrücklich zuerkannt.
+
+2
+
 Art. 48
 
 Legitimation
@@ -564,6 +575,24 @@ Mitbenützungsrecht
 
 Der Regierungsrat sorgt nach Möglichkeit für das Mitbenützungsrecht an
 Einrichtungen, Kliniken und Heimen zur Gewährleistung der Jugendhilfe und
+12
+13
+
+14
+15
+
+16
+
+Aufgehoben durch Nachtrag vom 10. November 1988
+Fassung gemäss Nachtrag vom 10. November 1988
+Geändert durch den Anhang zum Nachtrag zum EG ZGB vom 3. Mai 2012
+Aufgehoben durch Nachtrag vom 10. November 1988
+Geändert durch das Gesetz über die Justizreform (Ziff. III. 25.)
+
+Verordnung zum Gesetz über die Jugendhilfe
+
+874.11
+
 schliesst nötigenfalls mit auswärtigen Institutionen und Behörden die hiefür
 erforderlichen Vereinbarungen ab.
 Art. 50
@@ -576,20 +605,7 @@ Diese Verordnung unterliegt dem fakultativen Referendum.
 
 2
 
-Der Regierungsrat setzt das Inkrafttreten fest.13
-
-10
-11
-
-12
-13
-
-Fassung gemäss Nachtrag vom 10. November 1988
-Aufgehoben durch Nachtrag vom 10. November 1988
-Geändert durch das Gesetz über die Justizreform (Ziff. III. 25.)
-Vom Regierungsrat auf 1. Januar 1974 in Kraft gesetzt
-
-Verordnung zum Gesetz über die Jugendhilfe
+Der Regierungsrat setzt das Inkrafttreten fest. 17
 
 Art. 51
 
@@ -597,4 +613,6 @@ Vollzug
 
 Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-874.11
+17
+
+Vom Regierungsrat auf 1. Januar 1974 in Kraft gesetzt
