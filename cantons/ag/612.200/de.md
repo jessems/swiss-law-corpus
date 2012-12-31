@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.200"
 title: "Gesetz über die Finanzkontrolle"
 lang: "de"
-version: "2005-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.200/versions/329/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.200/versions/1518/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/220"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Finanzkontrolle
 
 (GFK)
 
-Vom 11.01.2005 (Stand 01.08.2005)
+Vom 11.01.2005 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -87,7 +87,7 @@ beschliesst:
 <sup>1</sup> Die Finanzkontrolle nimmt folgende Sonderprüfungen und Beratungen vor:
 
 - a) ohne Auftrag: Prüfung der Verwendung von Staatsbeiträgen;
-- b) im Auftrag von parlamentarischen Untersuchungskommissionen, der für die Finanzkontrolle zuständigen Kommission des Grossen Rats, des Büros des Grossen Rats, des Regierungsrats oder des Leitungsorgans der Gerichte;
+- b) \* im Auftrag von parlamentarischen Untersuchungskommissionen, der für die Finanzkontrolle zuständigen Kommission des Grossen Rats, des Büros des Grossen Rats, des Regierungsrats oder der Justizleitung;
 - c) im Auftrag der Departemente oder der Staatskanzlei.
 
 <sup>2</sup> Die Finanzkontrolle kann Aufträge im Sinne von Absatz 1 ablehnen, wenn diese die Erfüllung der ständigen Aufgaben gefährden.
@@ -110,7 +110,7 @@ beschliesst:
 
 ###### § 12 Geschäftsverkehr mit dem Grossen Rat, dem Regierungsrat und den Gerichten
 
-<sup>1</sup> Die Leiterin oder der Leiter der Finanzkontrolle verkehrt direkt mit dem Büro des Grossen Rats, der für die Finanzkontrolle zuständigen Kommission des Grossen Rats beziehungsweise mit deren Ausschuss, mit dem Regierungsrat sowie dem Leitungsorgan der Gerichte.
+<sup>1</sup> Die Leiterin oder der Leiter der Finanzkontrolle verkehrt direkt mit dem Büro des Grossen Rats, der für die Finanzkontrolle zuständigen Kommission des Grossen Rats beziehungsweise mit deren Ausschuss, mit dem Regierungsrat sowie der Justizleitung. \*
 
 <sup>2</sup> Die Behörden gemäss Absatz 1 laden die Leiterin beziehungsweise den Leiter der Finanzkontrolle periodisch zu einer Aussprache ein.
 
@@ -140,7 +140,7 @@ beschliesst:
 
 <sup>1</sup> Bei laufenden Prüfungsverfahren dürfen bis zur endgültigen Erledigung einer Beanstandung ohne Zustimmung der Finanzkontrolle weder neue Verpflichtungen eingegangen noch Zahlungen geleistet werden, die Gegenstand des Verfahrens bilden.
 
-<sup>2</sup> Bestreitet die geprüfte Stelle die Beanstandungen oder behebt sie die Mängel nicht innert Frist, entscheidet auf Antrag der Finanzkontrolle der Regierungsrat oder, soweit deren Zuständigkeit gegeben ist, das Büro des Grossen Rats beziehungsweise das Leitungsorgan der Gerichte über die notwendigen Massnahmen.
+<sup>2</sup> Bestreitet die geprüfte Stelle die Beanstandungen oder behebt sie die Mängel nicht innert Frist, entscheidet auf Antrag der Finanzkontrolle der Regierungsrat oder, soweit deren Zuständigkeit gegeben ist, das Büro des Grossen Rats beziehungsweise die Justizleitung über die notwendigen Massnahmen. \*
 
 <sup>3</sup> Ist die Finanzkontrolle mit dem Entscheid nicht einverstanden, unterbreitet sie diesen mit ihrer Stellungnahme und einem Antrag der für die Finanzkontrolle zuständigen Kommission des Grossen Rats.
 
@@ -191,12 +191,18 @@ i.V. Meier
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 11.01.2005 | 01.08.2005 | Erlass | Erstfassung | 2005 S. 247 |
+| 06.12.2011 | 01.01.2013 | § 9 Abs. 1, lit. b) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 12 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 15 Abs. 2 | geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.01.2005 | 01.08.2005 | Erstfassung | 2005 S. 247 |
+| § 9 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 12 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 15 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 
 [^1]: Heute: Departement Finanzen und Ressourcen
 [^2]: Heute: Departement Finanzen und Ressourcen
