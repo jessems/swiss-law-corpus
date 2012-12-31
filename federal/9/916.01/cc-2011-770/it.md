@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20121201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° dicembre 2012)
+del 26 ottobre 2011 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -99,11 +99,12 @@ Aliquote di dazio sullo zucchero
 
 1 Le aliquote di dazio sulle voci di tariffa 1701 e 1702 (allegato 1 n. 18) sono stabi-
 
-lite dal Dipartimento federale dell’economia (DFE).
-2 Di norma il DFE stabilisce le aliquote di dazio ogni tre mesi in modo che i prezzi
+lite dal Dipartimento federale dell’economia, della formazione e della ricerca
+(DEFR)6.
+2 Di norma il DEFR stabilisce le aliquote di dazio ogni tre mesi in modo che i prezzi
 
 dello zucchero importato, compresi le aliquote di dazio e il contributo al fondo di
-garanzia (art. 10 della L dell’8 ott. 19826 sull’approvvigionamento del Paese; LAP),
+garanzia (art. 10 della L dell’8 ott. 19827 sull’approvvigionamento del Paese; LAP),
 corrispondano ai prezzi di mercato praticati nell’Unione europea.
 3 Se i prezzi, compresi le aliquote di dazio e il contributo al fondo di garanzia,
 
@@ -114,31 +115,36 @@ l’alto o verso il basso.
 
 lare sulla base delle informazioni borsistiche, dei prezzi franco dogana svizzera, non
 tassati, dei prezzi pubblicati dalla Commissione europea e delle informazioni rappresentative riguardanti i prezzi fornite da diversi partner commerciali.
+
+5
+6
+
+7
+
+2
+
+RS 632.10, allegato
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2013. Di detta modifica è stato tenuto conto in tutto il presente testo.
+RS 531
+
+O sulle importazioni agricole
+
 Art. 6
+
+916.01
 
 Aliquote di dazio sui cereali destinati all’alimentazione umana
 
 1 L’aliquota di dazio sui cereali del contingente doganale n. 27 delle voci di tariffa
 
 1001.9921, 1002.9021, 1007.9021, 1008.1021, 1008.2921, 1008.4021, 1008.5021,
-1008.6031 e 1008.9023 è stabilita dal DFE.
-5
-6
-
-2
-
-RS 632.10, allegato
-RS 531
-
-O sulle importazioni agricole
-
-916.01
-
-2 Il DFE stabilisce l’aliquota di dazio al 1° gennaio, al 1° aprile, al 1° luglio e al
-
+1008.6031 e 1008.9023 è stabilita dal DEFR.
+2 Il DEFR stabilisce l’aliquota di dazio al 1° gennaio, al 1° aprile, al 1° luglio e al
 1° ottobre in modo che il prezzo dei cereali importati destinati all’alimentazione
 umana, compresi l’aliquota di dazio e il contributo al fondo di garanzia (art. 10
-LAP7), corrisponda al prezzo di riferimento di 56 franchi il quintale.
+LAP8), corrisponda al prezzo di riferimento di 56 franchi il quintale.
 3 L’aliquota di dazio è adeguata soltanto se i prezzi del frumento importato, compre-
 
 si l’aliquota di dazio e il contributo al fondo di garanzia, superano una determinata
@@ -149,9 +155,9 @@ doganale) non può tuttavia essere superiore a 23 franchi il quintale.
 prezzo è determinato in particolare sulla base delle informazioni borsistiche, dei
 prezzi franco dogana svizzera, non tassati, e delle informazioni rappresentative
 riguardanti i prezzi fornite da diversi partner commerciali.
-5 Per le voci di tariffa 1101, 1102, 1103, 1104 e 1107 il DFE può stabilire le aliquote
+5 Per le voci di tariffa 1101, 1102, 1103, 1104 e 1107 il DEFR può stabilire le ali-
 
-di dazio sui cereali trasformati destinati all’alimentazione umana sulla base
+quote di dazio sui cereali trasformati destinati all’alimentazione umana sulla base
 dell’imposizione doganale sulle rispettive materie prime. Può aumentare le aliquote
 di dazio calcolate sulla base dei valori di resa di al massimo 20 franchi il quintale.
 Art. 7
@@ -181,15 +187,8 @@ svizzera.
 
 coli. Essi sono determinati in particolare sulla base di informazioni borsistiche e di
 informazioni rappresentative riguardanti i prezzi fornite da diversi partner commerciali.
-Art. 9
 
-Adeguamento delle aliquote di dazio
-
-L’UFAG adegua, di norma ogni tre mesi, le aliquote di dazio sui prodotti agricoli
-con prezzo soglia o valore indicativo d’importazione in base all’evoluzione dei
-prezzi franco dogana svizzera.
-
-7
+8
 
 RS 531
 
@@ -198,6 +197,14 @@ RS 531
 916.01
 
 Agricoltura
+
+Art. 9
+
+Adeguamento delle aliquote di dazio
+
+L’UFAG adegua, di norma ogni tre mesi, le aliquote di dazio sui prodotti agricoli
+con prezzo soglia o valore indicativo d’importazione in base all’evoluzione dei
+prezzi franco dogana svizzera.
 
 Capitolo 3: Contingenti doganali
 Sezione 1: Disposizioni generali
@@ -219,7 +226,7 @@ tamento o entro i termini del periodo di liberazione.
 3 Le
 
 deroghe alla norma del capoverso 2 sono disciplinate nell’articolo 16a
-dell’ordinanza del 26 novembre 20038 sul bestiame da macello.
+dell’ordinanza del 26 novembre 20039 sul bestiame da macello.
 Art. 12
 
 Definizioni
@@ -250,16 +257,8 @@ titolari di un PGI.
 
 PGI sono disciplinati nel capitolo 4, nell’allegato 1 o nelle ordinanze concernenti
 l’importazione di prodotti specifici.
-Art. 14
 
-Accordo sull’utilizzo di quote di contingente
-
-1 Il titolare di una quota di contingente può accordarsi con altri aventi diritto a una
-
-quota di contingente, affinché le importazioni di prodotti agricoli da parte degli
-aventi diritto a una quota di contingente siano computate sulla sua quota di contingente.
-
-8
+9
 
 4
 
@@ -267,8 +266,16 @@ RS 916.341
 
 O sulle importazioni agricole
 
+Art. 14
+
 916.01
 
+Accordo sull’utilizzo di quote di contingente
+
+1 Il titolare di una quota di contingente può accordarsi con altri aventi diritto a una
+
+quota di contingente, affinché le importazioni di prodotti agricoli da parte degli
+aventi diritto a una quota di contingente siano computate sulla sua quota di contingente.
 2 Gli accordi sull’utilizzo di quote di contingente espresse in percentuale devono
 
 essere notificati mediante l’applicazione Internet messa a disposizione dall’UFAG,
@@ -327,13 +334,6 @@ Bando
 
 L’UFAG pubblica il bando della vendita all’asta sul Foglio ufficiale svizzero di
 commercio.
-Art. 17
-
-Offerte
-
-1 Le offerte devono pervenire all’UFAG entro il termine fissato nel bando mediante
-
-l’apposito modulo o essere inoltrate mediante l’applicazione Internet messa a disposizione da esso.
 
 5
 
@@ -341,6 +341,13 @@ l’apposito modulo o essere inoltrate mediante l’applicazione Internet messa 
 
 Agricoltura
 
+Art. 17
+
+Offerte
+
+1 Le offerte devono pervenire all’UFAG entro il termine fissato nel bando mediante
+
+l’apposito modulo o essere inoltrate mediante l’applicazione Internet messa a disposizione da esso.
 2 Per la quantità oggetto del bando, ogni offerente può inoltrare al massimo cinque
 
 offerte.
@@ -380,7 +387,7 @@ Prezzo d’aggiudicazione e termine di pagamento
 1 Il prezzo d’aggiudicazione corrisponde al prezzo offerto.
 2 Il termine di pagamento è di 90 giorni a contare dalla data della decisione.
 3 L’importazione all’aliquota di dazio del contingente (ADC) o all’aliquota di dazio
-zero ai sensi dell’ordinanza del 18 giugno 20089 sul libero scambio 1 è autorizzata
+zero ai sensi dell’ordinanza del 18 giugno 200810 sul libero scambio 1 è autorizzata
 soltanto se il titolare della quota di contingente:
 
 a.
@@ -391,7 +398,7 @@ b.
 
 ha fornito all’UFAG, prima dell’importazione, una garanzia bancaria o
 un’altra garanzia prevista dall’articolo 49 capoverso 2 dell’ordinanza del
-5 aprile 200610 sulle finanze della Confederazione.
+5 aprile 200611 sulle finanze della Confederazione.
 
 4 La
 
@@ -401,14 +408,9 @@ d’aggiudicazione.
 5 Le deroghe sono disciplinate nelle ordinanze concernenti l’importazione di prodotti
 
 specifici.
-Art. 20
 
-Pubblicazione dell’attribuzione
-
-L’UFAG pubblica l’attribuzione delle quote di contingente sul suo sito Internet.
-
-9
 10
+11
 
 6
 
@@ -417,7 +419,13 @@ RS 611.01
 
 O sulle importazioni agricole
 
+Art. 20
+
 916.01
+
+Pubblicazione dell’attribuzione
+
+L’UFAG pubblica l’attribuzione delle quote di contingente sul suo sito Internet.
 
 Sezione 3: Prestazione all’interno del Paese
 Art. 21
@@ -463,7 +471,6 @@ Utilizzo parziale della quantità attribuita
 In relazione a contingenti con un’eccedenza di domanda, se durante il periodo di
 contingentamento un richiedente importa meno del 90 per cento della quantità
 attribuitagli, nel successivo periodo di contingentamento gli viene attribuita al massimo la quantità importata sotto il suo numero di PGI.
-
 7
 
 916.01
@@ -499,7 +506,7 @@ buite in funzione dell’ordine di accettazione della dichiarazione doganale.
 
 importati all’ADC, senza che l’importazione sia computata sul contingente doganale, se:
 
-11
+12
 
 8
 
@@ -511,7 +518,7 @@ temporanea; o
 b.
 
 il passaporto per equide di cui all’articolo 15c dell’ordinanza del 27 giugno
-199511 sulle epizoozie attesta che il puledro accompagna la madre.
+199512 sulle epizoozie attesta che il puledro accompagna la madre.
 
 RS 916.401
 
@@ -532,7 +539,7 @@ a.
 
 per le merci con prezzo soglia è determinante la differenza tra il prezzo soglia o il valore indicativo d’importazione da un lato e la somma tra il prezzo
 della merce franco dogana svizzera, non tassato, e il contributo al fondo di
-garanzia (art. 10 LAP12) dall’altro;
+garanzia (art. 10 LAP13) dall’altro;
 
 b.
 
@@ -542,14 +549,14 @@ in percentuale, di alimenti per animali prodotta.
 
 2 Contemporaneamente all’adeguamento delle aliquote di dazio di cui al capoverso
 
-1, la Direzione generale delle dogane adegua le aliquote di dazio di cui all’articolo 14 capoverso 3 della legge federale del 18 marzo 200513 sulle dogane.
-3 Per i prodotti agricoli e i prodotti trasformati, il DFE può stabilire valori di resa
+1, la Direzione generale delle dogane adegua le aliquote di dazio di cui all’articolo 14 capoverso 3 della legge federale del 18 marzo 200514 sulle dogane.
+3 Per i prodotti agricoli e i prodotti trasformati, il DEFR può stabilire valori di resa
 
 sulla base della loro composizione.
 4 Per i miscugli di foraggi delle voci di tariffa 2309.9011, 2309.9081, 2309.9082 e
 
-2309.9089, il DFE può prevedere che le aliquote di dazio siano stabilite sulla base di
-ricette standard.
+2309.9089, il DEFR può prevedere che le aliquote di dazio siano stabilite sulla base
+di ricette standard.
 5 L’UFAG stabilisce le aliquote di dazio sui miscugli di cereali per l’alimentazione
 
 di animali in modo che corrispondano all’aliquota di dazio più elevata sui cereali per
@@ -566,8 +573,8 @@ umana) non è disciplinata.
 importare cereali grezzi per l’alimentazione umana delle voci di tariffa 1003.9041,
 1004.9021 e 1005.9021 all’ADC, se:
 
-12
 13
+14
 
 a.
 
@@ -642,8 +649,8 @@ Versamento posticipato del dazio
 state dichiarate come destinate al foraggiamento, nella media di ogni anno civile, su
 100 chilogrammi lordi di merce importata possono esserne utilizzati quali foraggi al
 massimo 10; sono esclusi da tale disciplinamento i prodotti trasformati per i quali il
-DFE ha stabilito valori di resa. Se la quantità massima è superata, sulla differenza va
-versata posticipatamente l’aliquota di dazio determinante.
+DEFR ha stabilito valori di resa. Se la quantità massima è superata, sulla differenza
+va versata posticipatamente l’aliquota di dazio determinante.
 2 Se un’azienda di trasformazione non rispetta i valori minimi di resa di cui agli
 
 articoli 29 capoverso 2 lettera f e 30 capoverso 2, sulla differenza è percepita posticipatamente l’aliquota di dazio fuori contingente (ADFC) applicabile nel momento
@@ -693,7 +700,7 @@ Attribuzione delle quote del contingente doganale parziale
 
 1 Le quote del contingente doganale parziale n. 07.1 sono attribuite agli aventi diritto
 
-a una quota di contingente conformemente al regolamento del 22 dicembre 193314
+a una quota di contingente conformemente al regolamento del 22 dicembre 193315
 concernente le importazioni in Svizzera dei prodotti delle zone franche.
 2 Il contingente doganale parziale n. 07.2 è messo all’asta in due parti; la prima, pari
 
@@ -714,7 +721,7 @@ dell’ordine di accettazione della dichiarazione doganale.
 6 La ripartizione del contingente doganale parziale n. 07.6 non è disciplinata.
 7 La ripartizione del contingente doganale n. 08 non è disciplinata.
 
-14
+15
 
 RS 0.631.256.934.953
 
@@ -914,15 +921,15 @@ nale da ripartire se non superano le quantità massime di cui all’allegato 5.
 3 Le quantità che superano le quantità massime secondo il capoverso 2 sono soggette
 
 a dazio all’aliquota forfetaria massima del rispettivo gruppo tariffale conformemente
-all’allegato 1 dell’ordinanza del DFF del 4 aprile 200715 sulle dogane.
+all’allegato 1 dell’ordinanza del DFF del 4 aprile 200716 sulle dogane.
 Art. 48
 
 Modifica dell’allegato 5
 
-D’intesa con il Dipartimento federale delle finanze (AFD), il DFE può modificare
+D’intesa con il Dipartimento federale delle finanze (AFD), il DEFR può modificare
 l’allegato 5.
 
-15
+16
 
 14
 
@@ -958,13 +965,13 @@ Art. 51
 
 Provvedimenti di salvaguardia
 
-1 D’intesa con il Dipartimento federale delle finanze (AFD), il DFE adotta i provve-
+1 D’intesa con il Dipartimento federale delle finanze (AFD), il DEFR adotta i prov-
 
-dimenti organizzativi necessari per un’applicazione tempestiva ed efficace delle
+vedimenti organizzativi necessari per un’applicazione tempestiva ed efficace delle
 clausole di salvaguardia previste da accordi internazionali nel settore agricolo.
 2 Se l’applicazione è urgente ed è impossibile attendere la decisione del Consiglio
 
-federale, il DFE decide dell’applicazione.
+federale, il DEFR decide dell’applicazione.
 3 Se si deve supporre che tutte le relative condizioni siano soddisfatte, è possibile
 
 ricorrere alle clausole di salvaguardia in via eccezionale anche se tutte le informazioni relative all’accesso al mercato effettivamente accordato e i dati statistici necessari non sono ancora disponibili o valutati integralmente. Se mancano le basi statistiche riguardanti una voce di tariffa si possono utilizzare dati relativi a prodotti
@@ -995,7 +1002,7 @@ Agricoltura
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 7 dicembre 199816 sulle importazioni agricole è abrogata.
+1 L’ordinanza del 7 dicembre 199817 sulle importazioni agricole è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato 7.
 
 Art. 54
@@ -1011,7 +1018,7 @@ Entrata in vigore e scadenza
 1 La presente ordinanza entra in vigore il 1° gennaio 2012.
 2 Gli articoli 6, 36 e 39 sono applicabili fino al 31 dicembre 2018.
 
-16
+17
 
 16
 
@@ -1025,7 +1032,7 @@ Entrata in vigore e scadenza
 
 O sulle importazioni agricole
 
-Allegato 117
+Allegato 118
 (art. 1, 4, 5, 7, 10, 27, 32, 34 e 37)
 
 Elenco delle aliquote di dazio applicabili all’importazione
@@ -1060,7 +1067,7 @@ Voce di tariffa
 0101.9093
 0101.9099
 
-17
+18
 
 Aliquota di
 dazio per capo
@@ -1078,7 +1085,7 @@ Contingente doganale
 01
 01
 
-Aggiornato dal n. I dell’O del DFE del 17 sett. 2012 (RU 2012 5059), del 18 set. 2012
+Aggiornato dal n. I dell’O del DEFR del 17 sett. 2012 (RU 2012 5059), del 18 set. 2012
 (RU 2012 5063) e del 31 ott. 2012, in vigore dal 1° dic. 2012 (RU 2012 6229).
 
 17
@@ -2405,7 +2412,7 @@ aliquote di dazio applicabili.
 
 [4-1]
 
-L’aliquota di dazio è stabilita nell’ordinanza del DFE del 27 gennaio 2005
+L’aliquota di dazio è stabilita nell’ordinanza del DEFR del 27 gennaio 2005
 concernente gli elementi mobili (em) applicabili all’importazione di prodotti
 agricoli trasformati (RS 632.111.722.1).
 
@@ -3189,7 +3196,7 @@ aliquote di dazio applicabili.
 
 [9-1]
 
-L’aliquota di dazio è stabilita nell’ordinanza del DFE del 27 gennaio 2005
+L’aliquota di dazio è stabilita nell’ordinanza del DEFR del 27 gennaio 2005
 concernente gli elementi mobili (em) applicabili all’importazione di prodotti
 agricoli trasformati (RS 632.111.722.1).
 
@@ -5169,7 +5176,7 @@ frutta per l’alimentazione umana» (numero 15) con obbligo di PGI.
 [14-5]
 
 Le aliquote di dazio sono calcolate in funzione di ricette standard
-stabilite nell’ordinanza del DFE del 7 dicembre 1998 concernente
+stabilite nell’ordinanza del DEFR del 7 dicembre 1998 concernente
 le agevolazioni doganali, i valori di resa e le ricette standard
 (RS 916.112.231).
 
@@ -8268,7 +8275,7 @@ necessario un PGI
 
 Agricoltura
 
-Allegato 218
+Allegato 219
 (art. 4 e 28)
 
 Aliquote di dazio dei disciplinamenti di mercato:
@@ -8317,7 +8324,7 @@ tariffa
 1008.3031
 1008.4031
 1008.5031
-18
+19
 
 60
 
@@ -8328,47 +8335,89 @@ lordi
 (CHF)
 [1]
 
-4.70 * 0508.0091
-3.70 * 0708.9010
-0.00 0713.1012
-4.85 0713.2011
-0.00 0713.2092
-0.35 0713.3191
-0.00 0713.3213
-0.00 0713.3312
-4.85 0713.3411
-0.00 0713.3492
-1.25 0713.3591
-0.00 0713.3913
-0.00 0713.4012
-4.85 0713.5012
-0.00 0713.5092
-0.35 0713.6091
-0.00 0713.9023
-0.00 0714.2010
-0.00 0714.9020
-0.70 * 0802.2220
-0.70 * 0802.3220
-3.70 * 0813.5021
-0.00 1001.1100
-0.00 * 1001.1940
-3.00 * 1001.9939
-28.35 1002.9031
-51.50 1003.9010
-0.45 * 1003.9049
-0.30 * 1004.1000
-45.90 1004.9031
-43.00 1005.9010
-3.00 * 1005.9039
-3.00 * 1006.1029
-0.00 1006.3010
-3.35 1006.4021
-3.00 * 1007.9039
-3.00 * 1008.1039
-3.00 * 1008.2939
-3.00 * 1008.3039
-3.00 * 1008.4039
-3.00 * 1008.5039
+4.70
+3.70
+0.00
+4.85
+0.00
+0.35
+0.00
+0.00
+4.85
+0.00
+1.25
+0.00
+0.00
+4.85
+0.00
+0.35
+0.00
+0.00
+0.00
+0.70
+0.70
+3.70
+0.00
+0.00
+3.00
+28.35
+51.50
+0.45
+0.30
+45.90
+43.00
+3.00
+3.00
+0.00
+3.35
+3.00
+3.00
+3.00
+3.00
+3.00
+3.00
+
+0508.0091
+0708.9010
+0713.1012
+0713.2011
+0713.2092
+0713.3191
+0713.3213
+0713.3312
+0713.3411
+0713.3492
+0713.3591
+0713.3913
+0713.4012
+0713.5012
+0713.5092
+0713.6091
+0713.9023
+0714.2010
+0714.9020
+0802.2220
+0802.3220
+0813.5021
+1001.1100
+1001.1940
+1001.9939
+1002.9031
+1003.9010
+1003.9049
+1004.1000
+1004.9031
+1005.9010
+1005.9039
+1006.1029
+1006.3010
+1006.4021
+1007.9039
+1008.1039
+1008.2939
+1008.3039
+1008.4039
+1008.5039
 
 Aliquota di Voce di
 dazio per tariffa
@@ -8377,47 +8426,89 @@ lordi
 (CHF)
 [1]
 
-4.70 * 0511.9110
-0.00 0709.9991
-0.00 0713.1013
-0.00 0713.2012
-4.85 0713.3111
-0.00 0713.3192
-1.25 0713.3291
-0.00 0713.3313
-0.00 0713.3412
-4.85 0713.3511
-0.00 0713.3592
-1.25 0713.3991
-0.00 0713.4013
-0.00 0713.5013
-4.85 0713.6011
-0.00 0713.6092
-0.35 0713.9081
-0.00 0714.3010
-0.00 0802.2110
-0.00 0802.3110
-0.00 0813.4081
-3.70 * 0813.5081
-11.90 1001.1910
-0.00 * 1001.9100
-0.00 * 1001.9940
-3.00 * 1002.9039
-0.95 1003.9020
-51.00 1003.9051
-42.00 1004.9010
-3.00 * 1004.9039
-0.85 1005.9021
-3.00 * 1005.9040
-0.00 1006.2010
-3.35 1006.3021
-3.00 * 1006.4029
-1.70 * 1007.9040
-3.00 * 1008.1040
-0.00 1008.2940
-3.00 * 1008.3040
-0.00 * 1008.4040
-0.00 * 1008.5040
+4.70
+0.00
+0.00
+0.00
+4.85
+0.00
+1.25
+0.00
+0.00
+4.85
+0.00
+1.25
+0.00
+0.00
+4.85
+0.00
+0.35
+0.00
+0.00
+0.00
+0.00
+3.70
+11.90
+0.00
+0.00
+3.00
+0.95
+51.00
+42.00
+3.00
+0.85
+3.00
+0.00
+3.35
+3.00
+1.70
+3.00
+0.00
+3.00
+0.00
+0.00
+
+0511.9110
+0709.9991
+0713.1013
+0713.2012
+0713.3111
+0713.3192
+0713.3291
+0713.3313
+0713.3412
+0713.3511
+0713.3592
+0713.3991
+0713.4013
+0713.5013
+0713.6011
+0713.6092
+0713.9081
+0714.3010
+0802.2110
+0802.3110
+0813.4081
+0813.5081
+1001.1910
+1001.9100
+1001.9940
+1002.9039
+1003.9020
+1003.9051
+1004.9010
+1004.9039
+1005.9021
+1005.9040
+1006.2010
+1006.3021
+1006.4029
+1007.9040
+1008.1040
+1008.2940
+1008.3040
+1008.4040
+1008.5040
 
 Aliquota di Voce di
 dazio per tariffa
@@ -8427,7 +8518,7 @@ lordi
 [1]
 
 0.00 0511.9911
-3.00 * 0712.9070
+3.00 0712.9070
 1.25 0713.1091
 0.00 0713.2013
 0.00 0713.3112
@@ -8450,23 +8541,23 @@ lordi
 0.00 0813.5092
 3.35 1001.1931
 40.00 1001.9910
-0.00 * 1002.1000
-2.00 * 1002.9040
-1.00 * 1003.9030
-3.00 * 1003.9059
+0.00 1002.1000
+0.00 * 1002.9040
+1.00 1003.9030
+3.00 1003.9059
 0.95 1004.9021
 0.00 1004.9040
-0.75 * 1005.9029
-0.30 * 1006.1010
+0.75 1005.9029
+0.30 1006.1010
 0.95 1006.2021
-3.00 * 1006.3029
+3.00 1006.3029
 0.00 1007.9010
-0.05 * 1008.1010
-0.10 * 1008.2910
+0.05 1008.1010
+0.10 1008.2910
 0.00 1008.3010
-0.10 * 1008.4010
-0.00 * 1008.5010
-0.00 * 1008.6010
+0.10 1008.4010
+0.00 1008.5010
+0.00 1008.6010
 
 Aliquota di
 dazio per
@@ -8475,8 +8566,8 @@ lordi
 (CHF)
 [1]
 
-3.70 *
-3.00 *
+3.70
+3.00
 0.00
 0.35
 0.00
@@ -8496,18 +8587,18 @@ lordi
 0.00
 0.00
 0.00
-3.70 *
-3.00 *
+3.70
+3.00
 28.35
 55.00
-0.20 *
-0.05 *
-2.00 *
+0.00 *
+0.05
+2.00
 0.00
 0.00
 45.90
 0.95
-3.00 *
+3.00
 0.00
 0.95
 0.95
@@ -8517,8 +8608,8 @@ lordi
 0.95
 57.00
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 19 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6379).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 17 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7283).
 
 916.01
 
@@ -8590,8 +8681,8 @@ lordi
 
 28.35 1008.6041
 0.95 1008.9035
-5.00 * 1101.0059
-7.00 * 1102.9046
+2.00 * 1101.0059
+4.00 * 1102.9046
 4.85 1103.1112
 4.85 1103.1320
 10.35 1103.1922
@@ -8602,18 +8693,18 @@ lordi
 10.35 1104.2230
 37.00 1104.2912
 10.35 1104.2933
-2.70 * 1104.3081
-8.70 * 1105.2021
-9.70 * 1107.1011
-2.70 * 1107.2011
-4.70 * 1108.1110
+2.70 1104.3081
+8.70 1105.2021
+9.70 1107.1011
+2.70 1107.2011
+4.70 1108.1110
 0.00 1108.1310
-1.70 * 1108.1911
-3.70 * 1108.2010
+1.70 1108.1911
+3.70 1108.2010
 0.10 1201.9023
 0.10 1201.9091
 51.00 1202.4124
-6.70 * 1202.4221
+6.70 1202.4221
 0.10 1202.4227
 82.85 1203.0024
 0.00 1204.0021
@@ -8625,22 +8716,22 @@ lordi
 0.00 1205.9051
 0.10 1205.9057
 58.30 1206.0024
-1.70 * 1206.0041
+1.70 1206.0041
 0.10 1206.0057
 60.35 1207.1024
-3.70 * 1207.2921
+3.70 1207.2921
 0.10 1207.2927
 64.30 1207.3024
-6.70 * 1207.4021
+6.70 1207.4021
 0.10 1207.4027
 28.65 1207.5024
-3.70 * 1207.6021
+3.70 1207.6021
 0.10 1207.6027
 71.85 1207.7024
-4.70 * 1207.9113
+4.70 1207.9113
 0.10 1207.9117
 50.05 1207.9924
-10.70 * 1207.9983
+10.70 1207.9983
 
 Aliquota di Voce di
 dazio per tariffa
@@ -8649,22 +8740,22 @@ lordi
 (CHF)
 [1]
 
-3.00 * 1008.6049
-3.00 * 1008.9037
-2.00 * 1102.2020
-5.00 * 1102.9052
-5.00 * 1103.1191
-8.00 * 1103.1911
-7.70 * 1103.1931
-7.00 * 1103.2011
-8.00 * 1103.2091
-10.70 * 1104.1911
-10.00 * 1104.1991
-10.70 * 1104.2310
-4.00 * 1104.2921
-10.00 * 1104.2991
-2.70 * 1104.3091
-10.70 * 1106.1010
+3.00 1008.6049
+3.00 1008.9037
+0.00 * 1102.2020
+2.00 * 1102.9052
+2.00 * 1103.1191
+8.00 1103.1911
+7.70 1103.1931
+4.00 * 1103.2011
+5.00 * 1103.2091
+10.70 1104.1911
+10.00 1104.1991
+10.70 1104.2310
+1.00 * 1104.2921
+10.00 1104.2991
+2.70 1104.3091
+10.70 1106.1010
 0.00 1107.1013
 0.00 1107.2013
 10.35 1108.1120
@@ -8710,10 +8801,10 @@ lordi
 (CHF)
 [1]
 
-3.00 * 1008.6050
-0.00 * 1008.9040
-5.00 * 1102.9013
-1.70 * 1102.9062
+0.00 * 1008.6050
+0.00 1008.9040
+5.00 1102.9013
+1.70 1102.9062
 38.00 1103.1192
 38.00 1103.1912
 4.85 1103.1932
@@ -8725,18 +8816,18 @@ lordi
 10.35 1104.2923
 10.35 1104.2993
 10.35 1104.3093
-0.00 * 1106.2010
-1.70 * 1107.1091
-3.70 * 1107.2091
+0.00 1106.2010
+1.70 1107.1091
+3.70 1107.2091
 0.00 1108.1210
 0.00 1108.1410
-3.70 * 1108.1991
-4.70 * 1201.9010
+3.70 1108.1991
+4.70 1201.9010
 18.65 1201.9026
-5.70 * 1202.4121
+5.70 1202.4121
 0.10 1202.4127
 61.80 1202.4224
-6.70 * 1203.0021
+6.70 1203.0021
 0.10 1203.0027
 50.05 1204.0024
 0.00 1205.1021
@@ -8748,19 +8839,19 @@ lordi
 0.00 1206.0021
 0.10 1206.0027
 65.60 1206.0054
-1.70 * 1207.1021
+1.70 1207.1021
 0.10 1207.1027
 28.65 1207.2924
-8.70 * 1207.3021
+8.70 1207.3021
 0.10 1207.3027
 71.40 1207.4024
 0.00 1207.5021
 0.10 1207.5027
 35.75 1207.6024
-10.70 * 1207.7021
+10.70 1207.7021
 0.10 1207.7027
 57.15 1207.9115
-4.70 * 1207.9922
+4.70 1207.9922
 0.10 1207.9926
 71.85 1207.9985
 
@@ -8771,22 +8862,22 @@ lordi
 (CHF)
 [1]
 
-0.30 *
 0.00 *
-6.00 *
-5.00 *
-5.00 *
-8.00 *
-0.00 *
-5.00 *
-7.00 *
-5.00 *
-11.00 *
-9.70 *
-0.70 *
-10.00 *
 0.00
-0.00 *
+3.00 *
+2.00 *
+2.00 *
+5.00 *
+0.00
+2.00 *
+4.00 *
+2.00 *
+8.00 *
+9.70
+0.70
+7.00 *
+0.00
+0.00
 0.00
 0.00
 10.35
@@ -8878,39 +8969,39 @@ lordi
 [1]
 
 0.10 1207.9987
-2.70 * 1209.2911
-1.35 * 1209.9991
+2.70 1209.2911
+1.35 1209.9991
 0.00 1212.9310
 0.00 1213.0099
-4.70 * 1404.9010
+0.00 * 1404.9010
 0.00 1501.2019
 0.00 1502.1019
 0.00 1503.0010
 0.00 1505.0011
 0.00 1506.0019
-4.00 * 1508.1010
+4.00 1508.1010
 0.00 1509.9010
 0.00 1511.9091
-0.70 * 1512.2110
-20.70 * 1513.1991
-10.70 * 1514.1110
-10.70 * 1515.1110
-29.70 * 1515.3010
+0.70 1512.2110
+20.70 1513.1991
+10.70 1514.1110
+10.70 1515.1110
+29.70 1515.3010
 0.00 1515.9021
-9.70 * 1516.2010
+9.70 1516.2010
 0.00 1518.0081
 0.00 1702.4011
-1.70 * 1802.0010
+1.70 1802.0010
 0.00 2102.2021
 0.00 2301.2010
-4.70 * 2302.4091
-5.70 * 2303.1018
+4.00 * 2302.4091
+3.00 * 2303.1018
 0.00 2305.0010
 0.00 2306.4110
 0.00 2306.9011
 0.00 2308.0040
-0.00 * 2309.9041
-0.00 * 3505.1010
+0.00 2309.9041
+0.00 3505.1010
 0.00 3823.1210
 
 Aliquota di Voce di
@@ -8921,40 +9012,40 @@ lordi
 [1]
 
 0.10 1208.1010
-6.70 * 1209.2912
-14.70 * 1212.2910
+6.70 1209.2912
+14.70 1212.2910
 0.00 1212.9410
-0.00 * 1214.1010
+0.00 1214.1010
 0.00 1501.1011
 0.00 1501.9011
 0.00 1502.9011
-5.70 * 1504.1091
+5.70 1504.1091
 0.00 1505.0091
-10.70 * 1507.1010
+10.70 1507.1010
 0.00 1508.9011
-10.70 * 1510.0010
+10.70 1510.0010
 0.00 1512.1110
 0.00 1512.2910
 0.00 1513.2110
 0.00 1514.1910
 0.00 1515.1910
-29.70 * 1515.5011
-29.70 * 1515.9031
+29.70 1515.5011
+29.70 1515.9031
 0.00 1517.1010
 0.00 1518.0093
 0.00 1702.6022
 0.00 1905.9021
 0.00 2103.3011
 0.00 2302.1010
-0.70 * 2302.5010
+0.00 * 2302.5010
 0.00 2303.2010
 0.00 2306.1010
 0.00 2306.4910
-11.70 * 2306.9021
-8.70 * 2308.0050
+11.70 2306.9021
+8.70 2308.0050
 0.00 2309.9081
 0.00 3505.2010
-3.70 * 3823.1910
+3.70 3823.1910
 
 Aliquota di Voce di
 dazio per tariffa
@@ -8964,39 +9055,39 @@ lordi
 [1]
 
 0.00 1208.9010
-0.65 * 1209.9911
-2.70 * 1212.9110
-9.70 * 1212.9920
+0.65 1209.9911
+2.70 1212.9110
+9.70 1212.9920
 0.00 1214.9011
 0.00 1501.1019
 0.00 1501.9019
 0.00 1502.9012
 0.00 1504.2010
-10.70 * 1506.0011
+10.70 1506.0011
 0.00 1507.9011
-30.00 * 1508.9091
+30.00 1508.9091
 0.00 1511.1010
 0.00 1512.1911
-10.70 * 1513.1110
+10.70 1513.1110
 0.00 1513.2911
 0.00 1514.9110
-29.70 * 1515.2110
+29.70 1515.2110
 0.00 1515.5020
-29.70 * 1515.9091
-3.70 * 1517.9010
+29.70 1515.9091
+3.70 1517.9010
 0.00 1702.3021
 0.00 1702.9011
 0.00 2102.1091
-8.70 * 2301.1011
+8.70 2301.1011
 0.00 2302.3020
 0.00 2303.1011
-8.70 * 2303.3010
-0.00 * 2306.2010
+8.70 2303.3010
+0.00 2306.2010
 0.00 2306.5010
-0.00 * 2308.0020
-8.70 * 2308.0060
-160.45 * 2309.9082
-11.70 * 3809.1010
+0.00 2308.0020
+8.70 2308.0060
+160.35 * 2309.9082
+11.70 3809.1010
 0.00
 
 Aliquota di
@@ -9007,39 +9098,39 @@ lordi
 [1]
 
 0.00
-13.70 *
-5.70 *
+13.70
+5.70
 0.00
 4.00
 0.00
-10.70 *
+10.70
 0.00
 0.00
 0.00
-30.00 *
-11.00 *
+30.00
+11.00
 0.00
-24.70 *
+24.70
 0.00
-20.70 *
-0.00
-0.00
-29.70 *
-29.70 *
+20.70
 0.00
 0.00
-0.00
-0.00
-0.00
-0.70 *
+29.70
+29.70
 0.00
 0.00
 0.00
 0.00
-2.70 *
 0.00
 0.00 *
-17.70 *
+0.00
+0.00
+0.00
+0.00
+2.70
+0.00
+0.00
+17.70
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
 sono contrassegnate con «*».
@@ -9050,7 +9141,7 @@ sono contrassegnate con «*».
 
 O sulle importazioni agricole
 
-Allegato 319
+Allegato 320
 (art. 10)
 
 Contingenti doganali interi e parziali
@@ -9065,7 +9156,7 @@ Prodotto
 
 Animali della specie equina
 Aumento temporaneo del contingente doganale
-per il 201220
+per il 201221
 
 [1]
 
@@ -9121,9 +9212,9 @@ Volume del contingente doganale (capi)
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale
 
-19
-
 20
+
+21
 
 Aggiornato dai n. I delle O dell’UFAG del 23 apr. 2012 (RU 2012 2337), del 23 mag.
 2012 (RU 2012 3437) e dell’UFAG del 19 ott. 2012, in vigore dal 6 nov. 2012
@@ -9467,9 +9558,9 @@ Patate, patate da semina comprese e prodotti a base
 di patate, di cui:
 Patate, comprese patate da semina
 Aumento temporaneo del contingente doganale
-per il 201221
-Aumento temporaneo del contingente doganale
 per il 201222
+Aumento temporaneo del contingente doganale
+per il 201223
 Prodotti a base di patate
 
 14.1
@@ -9523,8 +9614,8 @@ Prodotto
 
 Ortaggi o legumi congelati
 
-21
 22
+23
 
 Volume del contingente doganale
 (tonnellate)
@@ -9873,9 +9964,10 @@ Allegato 7
 (art. 53)
 
 Modifica del diritto vigente
-…23
+Le seguenti ordinanze sono modificate come segue:
+…24
 
-23
+24
 
 Le mod. possono essere consultate alla RU 2011 5325.
 
