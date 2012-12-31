@@ -5,19 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/762"
 title: "Verordnung vom 5. Dezember 2003 über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit (VMBS)"
 short: "VMBS"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/762/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-762-20050701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/762/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-762-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 520.15
 Verordnung
-über die ärztliche Beurteilung der Schutzdienstpflichtigen
-(VABS)
-vom 5. Dezember 2003 (Stand am 12. Juli 2005)
+über die medizinische Beurteilung der
+Schutzdiensttauglichkeit und der Schutzdienstfähigkeit
+(VMBS)1
+vom 5. Dezember 2003 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021
+gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20022
 über den Bevölkerungsschutz und den Zivilschutz (BZG),
 verordnet:
 
@@ -26,37 +27,49 @@ Art. 1
 
 Gegenstand
 
-1 Diese Verordnung regelt:
+1 Diese
 
-a.
+Verordnung regelt das Verfahren für die medizinische Beurteilung der
+Schutzdiensttauglichkeit und der Schutzdienstfähigkeit.3
 
-die Beurteilung der Tauglichkeit zur Leistung von Schutzdienst (Diensttauglichkeit);
+2 Die Beurteilung der Schutzdiensttauglichkeit4 und der Schutzdienstfähigkeit5 erfolgt aufgrund ärztlicher Untersuchungsresultate, ärztlicher Zeugnisse sowie weiterer Berichte.
 
-b.
+Art. 1a6
 
-die Beurteilung der Fähigkeit von Schutzdienstpflichtigen, einen bevorstehenden Dienst aus medizinischer Sicht leisten zu können (Dienstfähigkeit).
+Schutzdiensttauglichkeit und Schutzdienstfähigkeit
 
-2 Die Beurteilung der Diensttauglichkeit und der Dienstfähigkeit erfolgt aufgrund
+1 Wer aus medizinischer Sicht körperlich, intellektuell und psychisch den Anforde-
 
-ärztlicher Untersuchungsresultate, ärztlicher Zeugnisse sowie weiterer Berichte.
+rungen des Schutzdienstes genügt, gilt als schutzdiensttauglich.
+2 Wer schutzdiensttauglich und aus medizinischer Sicht in der Lage ist, einen bevor-
+
+stehenden Schutzdienst zu leisten, gilt als schutzdienstfähig.
 Art. 2
 
 Zuständigkeiten
 
-1 Der Bund ist für die ärztliche Beurteilung der Diensttauglichkeit zuständig. Das
+1 Für die medizinische Beurteilung der Schutzdiensttauglichkeit sind die medizini-
 
-Verfahren richtet sich nach den Artikeln 27–45 der Verordnung vom 9. September
-19982 über die medizinische Beurteilung der Diensttauglichkeit und der Dienstfähigkeit (VMBDD).
-2 Für die ärztliche Beurteilung der Dienstfähigkeit der Schutzdienstpflichtigen sind
-
-die Kantone zuständig; sie bestimmen dafür Vertrauensärztinnen und Vertrauensärzte. Vorbehalten bleibt Artikel 15 Buchstabe b.
+schen Untersuchungskommissionen (UC) nach Artikel 4 Absatz 1 der Verordnung
 
 AS 2003 5179
 1
-SR 520.1
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
 2
-[AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1]. Heute: die V
-vom 24 Nov. 2004 (SR 511.12).
+SR 520.1
+3
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+4
+Ausdruck gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+5
+Ausdruck gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+6
+Eingefügt durch Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
 
 1
 
@@ -64,31 +77,89 @@ vom 24 Nov. 2004 (SR 511.12).
 
 Bevölkerungs- und Zivilschutz
 
-2. Kapitel: Ärztliche Beurteilung der Diensttauglichkeit
-1. Abschnitt:
-Feststellung der Diensttauglichkeit anlässlich der Rekrutierung
+vom 24. November 20047 über die medizinische Beurteilung der Militärdiensttauglichkeit und Militärdienstfähigkeit (VMBM) zuständig. Soweit die Bestimmungen
+dieser Verordnung nichts anderes vorsehen, richtet sich das Verfahren nach der
+VMBM.8
+2 Für
+
+die medizinische Beurteilung9 der Schutzdienstfähigkeit der Schutzdienstpflichtigen sind die Kantone zuständig; sie bestimmen dafür Vertrauensärztinnen
+und Vertrauensärzte. Vorbehalten bleibt Artikel 15 Buchstabe b.
+
+2. Kapitel: Medizinische Beurteilung der Schutzdiensttauglichkeit10
+1. Abschnitt:11 Feststellung der Schutzdiensttauglichkeit
 Art. 3
 
-Ärztlich zu Beurteilende
+Zu beurteilende Personen
 
-Anlässlich der Rekrutierung sind ärztlich auf ihre Diensttauglichkeit zu beurteilen:
+1 Anlässlich der Rekrutierung sind medizinisch auf ihre Schutzdiensttauglichkeit zu
+
+beurteilen:
 a.
 
-militärdienstuntaugliche Männer;
+militärdienstuntaugliche Schweizer;
 
 b.
 
-eingebürgerte Männer ab dem Jahr, in welchem sie 26 Jahre alt werden;
+nach Vollendung des 25. Altersjahres eingebürgerte Männer;
 
 c.
 
-Freiwillige.
+Personen, die freiwillig Schutzdienst leisten wollen, deren Gesuch für die
+Übernahme des freiwilligen Schutzdienstes angenommen worden ist und die
+noch an keiner Rekrutierung teilgenommen haben.
+
+2 Auf Gesuch hin sind im Rahmen eines Untersuchungs- und Beurteilungstages
+
+(MUB) auf ihre Schutzdiensttauglichkeit zu beurteilen:
+a.
+
+Schutzdienstpflichtige, wenn Zweifel an ihrer Schutzdiensttauglichkeit bestehen; das Gesuchsrecht richtet sich nach Artikel 7;
+
+b.
+
+Schutzdienstuntaugliche; das begründete Gesuch ist beim Militärärztlichen
+Dienst (Mil Az D) einzureichen.
+
+3 Ferner sind im Rahmen eines MUB auf ihre Schutzdiensttauglichkeit zu beurteilen:
+
+7
+8
+9
+10
+11
+
+2
+
+a.
+
+Militärdienstpflichtige, die nach der Rekrutierung für militärdienstuntauglich
+erklärt werden und noch keine 50 Militärdiensttage geleistet haben;
+
+b.
+
+Personen, die freiwillig Schutzdienst leisten wollen, deren Gesuch für die
+Übernahme des freiwilligen Schutzdienstes angenommen worden ist und die
+bereits an einer Rekrutierung teilgenommen haben.
+
+SR 511.12
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Ausdruck gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+
+Ärztliche Beurteilung der Schutzdienstpflichtigen
 
 Art. 4
 
-Ärztliche Entscheide
+520.15
 
-1 Die ärztlichen Entscheide lauten:
+Entscheide
+
+1 Die Entscheide der UC lauten:
 
 a.
 
@@ -96,64 +167,44 @@ schutzdiensttauglich;
 
 b.
 
-zurückgestellt bis … (höchstens zwei Jahre);
+zurückgestellt bis …;
 
 c.
 
-untauglich.
+schutzdienstuntauglich.
 
-2 Zurückgestellt
+2 Zurückgestellt werden Personen, deren Schutzdiensttauglichkeit zum Zeitpunkt der
 
-werden Personen, deren Diensttauglichkeit zum Zeitpunkt der
-Beurteilung unklar ist oder nicht abschliessend beurteilt werden kann.
+Beurteilung unklar ist oder nicht abschliessend beurteilt werden kann. Die Gesamtdauer der Zurückstellung darf nicht mehr als zwei Jahre betragen.
+3 Wer aus medizinischer Sicht körperlich, intellektuell und psychisch den Anforde-
 
-3 Untauglich
-
-sind Personen, welche die zwingenden Untauglichkeitskriterien für
-Dienstleistungen im Zivilschutz erfüllen und folglich auf Grund körperlicher oder
-psychischer Defizite nicht in der Lage sind, den Schutzdienst ordnungsgemäss zu
-leisten. Personen, welche als untauglich erklärt wurden, können auch nicht freiwillig
-Schutzdienst leisten.
+rungen des Schutzdienstes nicht genügt, gilt als schutzdienstuntauglich.
 Art. 5
 
 Zuständigkeit
 
-Zuständig für die ärztliche Beurteilung der Diensttauglichkeit ist die Untersuchungskommission Rekrutierung (UCR; Art. 25 Abs. 1 Bst. a VMBDD3) in den
-Rekrutierungszentren. Wenn die bei den Akten liegenden ärztlichen Zeugnisse oder
-weiteren Berichte zur ärztlichen Beurteilung genügen, kann auch die UC des Militärärztlichen Dienstes (UC UG San; Art. 25 Abs. 1 Bst. e VMBDD) im Einzelfall
-einen Entscheid in Abwesenheit der zu beurteilenden Person fällen.
+Für die medizinische Beurteilung der Schutzdiensttauglichkeit sind die UC nach
+Artikel 4 Absatz 1 VMBM12 zuständig.
 Art. 6
 
 Eröffnung des Entscheids
 
-1 Der Vorsitzende der UCR eröffnet der beurteilten Person den Entscheid mündlich
-
-mit Begründung und Hinweis auf ein allfälliges Leiden und klärt sie über ihre
-Rechtsmittel auf.
-2 Jeder UCR-Entscheid wird zudem schriftlich mittels Formular eröffnet.
-
-3
-
-2
-
-[AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1]. Heute: die V
-vom 24 Nov. 2004 (SR 511.12).
-
-Ärztliche Beurteilung der Schutzdienstpflichtigen
-
-520.15
-
-3 Mit dem Zugang des Formulars an die beurteilte Person beginnt die Beschwerde-
-
-frist von 30 Tagen zu laufen.
+Der Entscheid nach Artikel 4 Absatz 1 wird der beurteilten Person mündlich erläutert und schriftlich eröffnet sowie allenfalls der Person oder Stelle, die das Gesuch
+gestellt hat, mitgeteilt.
 
 2. Abschnitt:
-Überprüfung der Diensttauglichkeit der Schutzdienstpflichtigen
+Überprüfung der Schutzdiensttauglichkeit der Schutzdienstpflichtigen
 Art. 7
 
-Antragsrecht
+Gesuchsrecht13
 
-Die ärztliche Beurteilung zur Überprüfung der Diensttauglichkeit können verlangen:
+Die medizinische Beurteilung zur Überprüfung der Schutzdiensttauglichkeit können
+verlangen:14
+
+12
+13
+14
+
 a.
 
 die Schutzdienstpflichtigen, welche nicht im Dienst stehen;
@@ -175,46 +226,11 @@ e.
 die für den Zivilschutz zuständige Stelle des Kantons in Wahrnehmung ihrer
 Aufsichtspflicht;
 
-f.4
-
-die Militärversicherung für ihre Versicherten;
-
-g.
-
-der Militärärztliche Dienst (MAD) der Untergruppe Sanität (UG San) im
-Generalstab.
-
-Art. 8
-
-Antrag
-
-1 Die nach Artikel 7 Buchstaben a–d Berechtigten reichen ihren begründeten Antrag
-
-bei der für den Zivilschutz zuständigen Stelle des Kantons zuhanden des MAD ein.
-2 Dem Antrag ist das Dienstbüchlein und in verschlossenem Umschlag ein allfälliges
-
-Arztzeugnis beizulegen.
-Art. 9
-
-Entscheid
-
-1 Der MAD entscheidet über den Antrag.
-2 Wird der Antrag gutgeheissen, so leitet der MAD mittels Aufgebot das Verfahren
-
-der ärztlichen Beurteilung ein. Er bestimmt die für die Beurteilung zuständige
-Untersuchungskommission (UC). Wenn die bei den Akten liegenden ärztlichen
-Zeugnisse oder weiteren Berichte zur ärztlichen Beurteilung genügen, kann auch die
-UC UG San im Einzelfall einen Entscheid in Abwesenheit der zu beurteilenden
-Person fällen.
-3 Wird der Antrag gutgeheissen, so teilt der MAD dies der schutzdienstpflichtigen
-
-Person, dem Antragsteller sowie der für den Zivilschutz zuständigen Stelle des
-Kantons schriftlich mit.
-
-4
-
-Fassung gemäss Anhang Ziff. 6 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
-(AS 2005 2885).
+SR 511.12
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
 
 3
 
@@ -222,90 +238,117 @@ Fassung gemäss Anhang Ziff. 6 der V vom 27. April 2005, in Kraft seit 1. Juli 2
 
 Bevölkerungs- und Zivilschutz
 
-4 Wird dem Antrag nicht stattgegeben, so teilt der MAD dies der schutzdienstpflich-
+f.15 die Militärversicherung für ihre Versicherten;
+g.16 der Mil Az D der Sanität in der Logistikbasis der Armee.
+Art. 8
 
-tigen Person sowie dem Antragsteller schriftlich mit.
+Gesuch17
+
+1 Die nach Artikel 7 Buchstaben a–d Berechtigten reichen ihr begründetes Gesuch
+
+bei der für den Zivilschutz zuständigen Stelle des Kantons zuhanden des Mil Az D18
+ein.
+2 Dem Gesuch ist das Dienstbüchlein und in verschlossenem Umschlag ein allfälli-
+
+ges Arztzeugnis beizulegen.
+Art. 919
+
+Entscheid
+
+1 Der Mil Az D leitet das Verfahren der medizinischen Beurteilung mittels Aufgebot
+
+ein und bestimmt die für die medizinische Beurteilung zuständige UC.
+2 Der Entscheid der UC wird der beurteilten Person mündlich erläutert und schrift-
+
+lich eröffnet und allenfalls der Person oder Stelle, die das Gesuch gestellt hat, sowie
+nötigenfalls der für den Zivilschutz zuständigen Stelle des Kantons mitgeteilt.
+3 Reichen die ärztlichen Zeugnisse und weitere Berichte für die Beurteilung aus, so
+
+kann die zuständige UC im Einverständnis mit der betroffenen Person im Abwesenheitsverfahren entscheiden.
 Art. 10
 
 Aufgebot
 
-1 Wer vor eine UC vorgeladen wird, bekommt ein Aufgebot.
+1 Wer vor einer UC zu beurteilen ist, wird zu einem MUB aufgeboten.20
 2 Die Schutzdienstpflichtigen, welche ein Aufgebot vor eine UC erhalten, sind bis
 
-zur ärztlichen Beurteilung von weiteren Dienstleistungen dispensiert.
+zur ärztlichen Beurteilung von weiteren Schutzdienstleistungen21 dispensiert.
 3 Wer unentschuldigt nicht erscheint, wird disziplinarisch bestraft.
+
+15
+16
+17
+18
+19
+20
+21
+
+4
+
+Fassung gemäss Anhang Ziff. 6 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2885).
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Ausdruck gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Ausdruck gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+Ärztliche Beurteilung der Schutzdienstpflichtigen
+
+520.15
 
 3. Abschnitt: Rechtsmittel
 Art. 11
 
-Beschwerdebefugnis und Beschwerdeverfahren
+…22
 
-1 Gegen UCR- und UC-Entscheide kann Beschwerde geführt werden.
+1 Gegen den Entscheid der UC kann Beschwerde geführt werden.23
 2 Beschwerdeberechtigt sind:
 
 a.
 
 die beurteilte Person oder deren gesetzlicher Vertreter;
 
-b.5 die Militärversicherung;
+b.24
+
+die Militärversicherung;
+
 c.
 
-die medizinische Leitung der psychiatrischen Kliniken und Spitäler, der
-Anstalten für Epileptiker, der Heilanstalten für Alkoholiker sowie der Drogentherapiestationen;
+die medizinische Leitung der psychiatrischen Kliniken und Spitäler, der Anstalten für Epileptiker, der Heilanstalten für Alkoholiker sowie der Drogentherapiestationen;
 
 d.
 
-die Ärzte des MAD.
+die Ärzte des Mil Az D.
 
-3 Das Beschwerdeverfahren richtet sich nach den Artikeln 47–51 VMBDD6.
+3 Im Beschwerdeverfahren sind die Artikel 14 und 15 VMBM25 anwendbar.26
 
-Art. 12
+Art. 1227
 
-Revision
-
-1 Die Revision ist jederzeit zulässig, wenn:
-
-5
-6
-
-4
-
-a.
-
-neue medizinische Tatsachen oder Veränderungen des Gesundheitszustandes
-nach erfolgtem Entscheid eingetreten sind, die eine neue Beurteilung rechtfertigen;
-
-b.
-
-Tatsachen, die für den Entscheid massgebend sind, der UCR oder der UC
-nicht bekannt waren;
-
-c.
-
-im Verfahren der ärztlichen Beurteilung Vorschriften verletzt wurden, deren
-Beachtung aller Wahrscheinlichkeit nach zu einem anderen Entscheid
-geführt hätte.
-
-Fassung gemäss Anhang Ziff. 6 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
-(AS 2005 2885).
-[AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1]. Heute: die V
-vom 24 Nov. 2004 (SR 511.12).
-
-Ärztliche Beurteilung der Schutzdienstpflichtigen
-
-520.15
-
-2 Zur Einreichung eines Revisionsgesuchs sind alle Beschwerdeberechtigten befugt.
-3 Das Revisionsverfahren richtet sich nach Artikel 53 VMBDD7.
-
-3. Kapitel:
-Ärztliche Beurteilung der Dienstfähigkeit im Zusammenhang mit einer
-Dienstleistung
+3. Kapitel: Medizinische Beurteilung der Schutzdienstfähigkeit28
 Art. 13
 
-Ärztlich zu beurteilende Schutzdienstpflichtige
+Zu beurteilende Schutzdienstpflichtige29
 
-Ärztlich zu beurteilen sind die zu einer Dienstleistung des Zivilschutzes aufgebotenen Schutzdienstpflichtigen, welche:
+Medizinisch zu beurteilen sind zu einer Schutzdienstleistung aufgebotene Schutzdienstpflichtige, die:30
+
+22
+23
+24
+25
+26
+27
+28
+29
+30
+
 a.
 
 aus gesundheitlichen Gründen nicht einrücken können;
@@ -322,11 +365,34 @@ d.
 
 sich bei der sanitarischen Austrittsbefragung melden.
 
+Aufgehoben durch Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, mit Wirkung seit
+1. Jan. 2013 (AS 2012 6493).
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Fassung gemäss Anhang Ziff. 6 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2885).
+SR 511.12
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Aufgehoben durch Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, mit Wirkung seit
+1. Jan. 2013 (AS 2012 6493).
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+
+5
+
+520.15
 Art. 14
 
-Ärztliche Entscheide
+Bevölkerungs- und Zivilschutz
 
-1 Die ärztlichen Entscheide lauten wie folgt:
+Entscheide31
+
+1 Die Entscheide der UC lauten:32
 
 a.
 
@@ -357,8 +423,8 @@ Einrücken aus gesundheitlichen Gründen entlassen wird, wer beim Einrücken den
 
 4 In hausärztliche Behandlung entlassen oder in das Spital evakuiert wird, wer den
 
-Dienst aus gesundheitlichen Gründen nicht zu Ende leisten kann und einer ambulanten bzw. stationären ärztlichen Behandlung über das Ende der Dienstleistung hinaus
-bedarf.
+Dienst aus gesundheitlichen Gründen nicht zu Ende leisten kann und einer ambulanten bzw. stationären ärztlichen Behandlung über das Ende der Schutzdienstleistung
+hinaus bedarf.
 5 Als geheilt entlassen wird eine in hausärztliche Behandlung entlassene oder in das
 
 Spital evakuierte Person nach Abschluss der Behandlung.
@@ -366,44 +432,46 @@ Spital evakuierte Person nach Abschluss der Behandlung.
 
 Anweisung des zuständigen Arztes oder der zuständigen Ärztin zu betreuen oder
 von einzelnen Tätigkeiten zu dispensieren.
-7
-
-[AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1]. Heute: die V
-vom 24 Nov. 2004 (SR 511.12).
-
-5
-
-520.15
-
-Bevölkerungs- und Zivilschutz
-
-7 Ist eine Überprüfung der Diensttauglichkeit nötig, so stellen die zuständigen Ärzte
-und Ärztinnen nach Artikel 15 dem MAD einen entsprechenden Antrag und legen
-die ärztlichen Dokumente bei.
+7 Ist eine Überprüfung der Schutzdiensttauglichkeit nötig, so stellen die zuständigen
+Ärzte und Ärztinnen nach Artikel 15 dem Mil Az D ein entsprechendes Gesuch und
+legen die ärztlichen Dokumente bei.
 
 Art. 15
 
 Zuständigkeiten
 
-Zuständig für die ärztliche Beurteilung sind:
+Zuständig für die medizinische Beurteilung sind:
+
+31
+32
+
+6
+
 a.
 
-für Entscheide nach Artikel 14 Absatz 1 Buchstabe a: der Vertrauensarzt
-oder die Vertrauensärztin der aufbietenden Stelle;
+für Entscheide nach Artikel 14 Absatz 1 Buchstabe a: der Vertrauensarzt oder die Vertrauensärztin der aufbietenden Stelle;
 
 b.
 
 für Entscheide nach Artikel 14 Absatz 1 Buchstaben b–d: der Arzt oder die
 Ärztin, welcher oder welche für die ärztliche Versorgung anlässlich der
-Dienstleistung (auf Bundesebene oder auf kantonaler Ebene) verantwortlich
-ist;
+Schutzdienstleistung (auf Bundesebene oder auf kantonaler Ebene) verantwortlich ist;
 
 c.
 
 für Entscheide nach Artikel 14 Absatz 1 Buchstaben c und e: der zuständige
 Arzt oder die zuständige Ärztin des Spitals.
 
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+
+Ärztliche Beurteilung der Schutzdienstpflichtigen
+
 Art. 16
+
+520.15
 
 Vertrauensärzte und Vertrauensärztinnen
 
@@ -415,7 +483,7 @@ Untersuchung durch den Vertrauensarzt oder die Vertrauensärztin
 
 1 Kann der Vertrauensarzt oder die Vertrauensärztin nicht aufgrund der Unterlagen
 
-über die Dienstfähigkeit entscheiden, so sind die zu beurteilenden Schutzdienstpflichtigen zu untersuchen.
+über die Schutzdienstfähigkeit entscheiden, so sind die zu beurteilenden Schutzdienstpflichtigen zu untersuchen.
 2 Die Schutzdienstpflichtigen sind durch die für den Zivilschutz zuständige Stelle
 
 des Kantons zur ärztlichen Untersuchung aufzubieten.
@@ -440,13 +508,6 @@ Rechte und Pflichten der Schutzdienstpflichtigen
 
 Absatz 1 BZG vertrauens- und fachärztlichen Untersuchungen nach Anordnung der
 für den Zivilschutz zuständigen Stelle des Kantons zu unterziehen. Widerhandlungen sind nach Artikel 68 Absatz 1 Buchstabe a BZG strafbar.
-
-6
-
-Ärztliche Beurteilung der Schutzdienstpflichtigen
-
-520.15
-
 2 Vertrauens-
 
 und fachärztliche Untersuchungen ausserhalb eines Dienstanlasses
@@ -459,24 +520,29 @@ Verschwiegenheitspflicht
 
 Die an der ärztlichen Untersuchung und Beurteilung beteiligten bzw. anwesenden
 Personen sind verpflichtet, alle Wahrnehmungen als Dienst-, Amts- oder Berufsgeheimnis zu wahren.
+
+7
+
+520.15
 Art. 21
+
+Bevölkerungs- und Zivilschutz
 
 Datenbearbeitung
 
-1 Die
+1 Sanitätsdienstliche Daten, die aufgrund der medizinischen Beurteilung der Schutz-
 
-sanitätsdienstlichen Daten der Schutzdienstpflichtigen (insbesondere UCRund UC-Entscheide sowie Begründungen zu Begehren um ärztliche Beurteilungen)
-im Zusammenhang mit der Beurteilung der Diensttauglichkeit werden im Medizinischen Informationssystem der Armee (MEDISA) bearbeitet.
+diensttauglichkeit erfasst werden, werden im Medizinischen Informationssystem der
+Armee (MEDISA) bearbeitet.33
+2 Die sanitätsdienstlichen Daten im Zusammenhang mit der Schutzdienstfähigkeit
 
-2 Die sanitätsdienstlichen Daten im Zusammenhang mit der Dienstfähigkeit werden
+werden von den Vertrauensärzten oder den Vertrauensärztinnen der Kantone archiviert.
+3 Geht es um die Abklärung der Schutzdiensttauglichkeit, so sind die sanitätsdienst-
 
-von den Vertrauensärzten oder den Vertrauensärztinnen der Kantone archiviert.
-3 Geht es um die Abklärung der Diensttauglichkeit, so sind die sanitätsdienstlichen
+lichen Daten der Kantone dem Mil Az D zur Verfügung zu stellen.
+4 Die Bearbeitung der sanitätsdienstlichen Daten richtet sich nach den Artikeln 24–
 
-Daten der Kantone dem MAD zur Verfügung zu stellen.
-4 Die Bearbeitung der sanitätsdienstlichen Daten richtet sich nach den Artikeln 14–
-
-20 VMBDD8.
+29 des Bundesgesetzes vom 3. Oktober 200834 über die militärischen Informationssysteme.35
 
 5. Kapitel: Schlussbestimmungen
 Art. 22
@@ -489,39 +555,31 @@ Art. 23
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EJPD vom 19. Oktober 19949 über die ärztliche Beurteilung der
-Schutzdienstpflichtigen wird aufgehoben.
-
-8
-9
-
-[AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1]. Heute: die V
-vom 24 Nov. 2004 (SR 511.12).
-[AS 1994 2749]
-
-7
-
-520.15
+Die Verordnung des EJPD vom 19. Oktober 199436 über die ärztliche Beurteilung
+der Schutzdienstpflichtigen wird aufgehoben.
 Art. 24
-
-Bevölkerungs- und Zivilschutz
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 10. April 200210 über die Rekrutierung (VREK) wird wie folgt
-geändert:
-Art. 13 Abs. 4
-...
-Art. 27 Abs. 4
-...
+…37
 Art. 25
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-10
+33
+34
+35
+36
+37
 
 8
 
-SR 511.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+SR 510.91
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+[AS 1994 2749]
+Die Änderungen können unter AS 2003 5179 konsultiert werden.
