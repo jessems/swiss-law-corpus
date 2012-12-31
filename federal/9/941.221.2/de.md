@@ -4,623 +4,219 @@ sr: "941.221.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/2022_2022_2022"
 title: "Verordnung des EJPD vom 15. August 1986 über Gewichtstücke"
 lang: "de"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2022_2022_2022/20061030/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2022_2022_2022-20061030-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2022_2022_2022/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1986-2022_2022_2022-20130101-de-xml-9.xml"
+format: "akn"
 ---
 
 941.221.2
 
-Verordnung des EJPD
-über Gewichtstücke1
-vom 15. August 1986 (Stand am 24. Oktober 2006)
+Verordnung des EJPD<br>über Gewichtstücke<sup>[^1]</sup>
 
-Das Eidgenössische Justiz- und Polizeidepartement,
-gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19772 über
-das Messwesen (Gesetz)
-und die Artikel 5 Absatz 2, 7 Absatz 1, 8 Absatz 2, 16 Absatz 2, 24 Absatz 3 und
-Anhang 5 der Messmittelverordnung vom 15. Februar 20063,4
+vom 15. August 1986 (Stand am 1. Januar 2013)
+
+Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
+
+gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 16 Absatz 2, 24 Absatz 3 und 33 der Messmittelverordnung vom 15. Februar 2006[^2] (Messmittelverordnung),[^3]
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-1 Diese
+<sup>1</sup> Diese Verordnung regelt die Zulassung, Eichung und messtechnischen Eigenschaften von eichpflichtigen Gewichtstücken.
 
-Verordnung regelt die Zulassung, Eichung und messtechnischen Eigenschaften von eichpflichtigen Gewichtstücken.
+<sup>2</sup> …[^4]
 
-2 Das Bundesamt für Metrologie (Bundesamt) kann in besonderen Fällen, namentlich
-bei Gewichtstücken mit Nennwert über 20 kg, Ausnahmen von den Bestimmungen
-dieser Verordnung bewilligen.5
-
-Art. 2
-
-Bezugsbedingungen
+###### Art. 2 Bezugsbedingungen
 
 Es gelten folgende Werte:
-Temperatur der Gewichtstücke
-Dichte der Bezugs-Gewichtstücke
-Luftdichte
-Art. 3
 
-20°C
-8000 kg/m3
-1,2 kg/m3
+| Temperatur der Gewichtstücke | 20°C |
+|---|---|
+| Dichte der Bezugs-Gewichtstücke | 8000 kg/m<sup>3</sup> |
+| Luftdichte | 1,2 kg/m<sup>3</sup> |
 
-Gewichtstück, Gewichtstückreihe
+###### Art. 3 Gewichtstück, Gewichtstückreihe
 
-1 Ein Gewichtstück ist eine messtechnische Verkörperung der Masse, deren kon-
+<sup>1</sup> Ein Gewichtstück ist eine messtechnische Verkörperung der Masse, deren konstruktive und metrologische Eigenschaften wie Form, Abmessungen, Werkstoff, Oberflächengüte[^5], Nennwert und Fehlergrenzen vorgeschrieben sind.
 
-struktive und metrologische Eigenschaften wie Form, Abmessungen, Werkstoff,
-Oberflächengüte6, Nennwert und Fehlergrenzen vorgeschrieben sind.
-2 Eine Gewichtstückreihe oder ein Satz von Gewichtstücken ist so zusammengesetzt,
+<sup>2</sup> Eine Gewichtstückreihe oder ein Satz von Gewichtstücken ist so zusammengesetzt, dass die Wägung einer Last im Bereich zwischen dem kleinsten Nennwert und der Summe der Nennwerte aller Gewichtstücke des Satzes in einer Stufung durchgeführt werden kann, bei welcher die Masse des Gewichtstückes mit dem kleinsten Nennwert die Reihe bestimmt.
 
-dass die Wägung einer Last im Bereich zwischen dem kleinsten Nennwert und der
-Summe der Nennwerte aller Gewichtstücke des Satzes in einer Stufung durchgeführt
-AS 1986 2022
-1
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006 (AS 2006 4193).
-2
-SR 941.20
-3
-SR 941.210
-4
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006 (AS 2006 4193).
-5
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006 (AS 2006 4193).
-6
-Ausdruck gemäss Ziff. I der V des EJPD vom 21. Nov. 1995, in Kraft seit 1. Febr. 1996
-(AS 1995 5646).
+<sup>3</sup> …[^6]
 
-1
+###### Art. 4 Wägewert, Masse
 
-941.221.2
+<sup>1</sup> Der Wägewert ist der durch Wägung in Luft ohne Luftauftriebskorrektur ermittelte Näherungswert für die Masse.
 
-Handel
+<sup>2</sup> Der Wert der Masse wird aus dem Wägewert unter Berücksichtigung der Luftauftriebskorrektur ermittelt; in Handel und Verkehr wird für die Gewichtstücke die konventionelle Dichte von 8000 kg/m<sup>3</sup> angenommen, ohne Rücksicht auf ihre wahre Dichte. Der Fehler, mit dem der so berechnete Wert der Masse behaftet ist, darf in jedem Fall vernachlässigt werden.
 
-werden kann, bei welcher die Masse des Gewichtstückes mit dem kleinsten Nennwert die Reihe bestimmt.
-3 Bereitgehalten sind Gewichtstücke, wenn die äusseren Umstände erkennen lassen,
+###### Art. 5 Konventionelle Masse[^7]
 
-dass sie ohne weiteres für die Wägung einer Last oder für die amtliche Überprüfung
-einer Waage verwendet werden können.7
-Art. 4
+<sup>1</sup> Gewichtstücke werden durch ihre konventionelle Masse charakterisiert.[^8]
 
-Wägewert, Masse
+<sup>2</sup> Die konventionelle Masse[^9] eines Körpers ist gleich der Masse eines Massenormals von der Dichte 8000 kg/m<sup>3</sup>, das diesem Körper bei der Temperatur von 20° C und in der Luft der Dichte 1,2 kg/m<sup>3</sup> das Gleichgewicht hält.
 
-1 Der Wägewert ist der durch Wägung in Luft ohne Luftauftriebskorrektur ermittelte
+<sup>3</sup> Die konventionelle Masse[^10] m<sub>k</sub> eines Gewichtstückes der Masse m und der Dichte p ausgedrückt in Kilogramm je Kubikmeter beträgt bei 20°C:
 
-Näherungswert für die Masse.
-2 Der Wert der Masse wird aus dem Wägewert unter Berücksichtigung der Luftauf-
+m<sub>k</sub> = m <sub>[Bild]</sub>
 
-triebskorrektur ermittelt; in Handel und Verkehr wird für die Gewichtstücke die
-konventionelle Dichte von 8000 kg/m3 angenommen, ohne Rücksicht auf ihre wahre
-Dichte. Der Fehler, mit dem der so berechnete Wert der Masse behaftet ist, darf in
-jedem Fall vernachlässigt werden.
-Art. 5
+# 2. Abschnitt: Anforderungen an die Gewichtstücke
 
-Konventionelle Masse8
+###### Art. 6 Zulassung
 
-1 Gewichtstücke werden durch ihre konventionelle Masse charakterisiert.9
-2 Die konventionelle Masse10 eines Körpers ist gleich der Masse eines Massenormals
-von der Dichte 8000 kg/m3, das diesem Körper bei der Temperatur von 20° C und in
-der Luft der Dichte 1,2 kg/m3 das Gleichgewicht hält.
-3 Die konventionelle Masse11 mk eines Gewichtstückes der Masse m und der Dichte
+<sup>1</sup> Zur Eichung zugelassen sind Gewichtstücke von 1 mg bis 50 kg, die den Anforderungen nach Absatz 2 genügen. Sie unterstehen der allgemeinen Zulassung nach Anhang 5 Ziffer 1.2 der Messmittelverordnung vom 15. Februar 2006.[^11]
 
-p ausgedrückt in Kilogramm je Kubikmeter beträgt bei 20°C:
-p − 1,2kg / m 3
-mk = m
-0,999850 ⋅ p
+<sup>2</sup> Aufbau und messtechnische Eigenschaften der Gewichtstücke müssen dem Stand der Technik entsprechen, wie er insbesondere in den internationalen OIML-Empfehlungen im Anhang zum Ausdruck kommt (OIML: Organisation Internationale de Métrologie Légale).[^12]
 
-2. Abschnitt: Anforderungen an die Gewichtstücke
-Art. 6
+###### Art. 7 Nennwerte
 
-Zulassung
+<sup>1</sup> Die Nennwerte der Gewichtstücke können dezimale Vielfache oder Teile der nach Absatz 2 zulässigen Masseeinheiten oder das Doppelte oder die Hälfte von dezimalen Vielfachen oder Teilen jener Einheiten betragen.
 
-1 Zur Eichung zugelassen sind Gewichtstücke von 1 mg bis 50 kg, die den Anforde-
+<sup>2</sup> Für die Bezeichnung von Gewichtstücken sind nebst der Basiseinheit der Masse (kg) folgende Masseeinheiten zulässig: Tonne (t), Gramm (g) und Milligramm (mg).
 
-rungen nach Absatz 2 genügen. Sie unterstehen der allgemeinen Zulassung nach
-Anhang 5 Ziffer 1.2 der Messmittelverordnung vom 15. Februar 2006.12
+###### Art. 8 Reihen von Gewichtstücken
 
-7
-8
-9
-10
-11
-12
+Die nachstehenden Folgen von Nennwerten sind für die Reihen von Gewichtstücken zulässig:
 
-2
+| (1,1,2,5) | 10<sup>n</sup> kg |
+|---|---|
+| (1,1,1,2,5) | 10<sup>n</sup> kg |
+| (1,2,2,5) | 10<sup>n</sup> kg |
+| (1,1,2,2,5) | 10<sup>n</sup> kg |
 
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006 (AS 2006 4193).
-Fassung gemäss Ziff. I der V des EJPD vom 21. Nov. 1995, in Kraft seit 1. Febr. 1996
-(AS 1995 5646).
-Fassung gemäss Ziff. I der V des EJPD des EJPD vom 21. Nov. 1995, in Kraft seit 1.
-Febr. 1996 (AS 1995 5646).
-Ausdruck gemäss Ziff. I der V des EJPD vom 21. Nov. 1995, in Kraft seit 1. Febr. 1996
-(AS 1995 5646).
-Ausdruck gemäss Ziff. I der V des EJPD vom 21. Nov. 1995, in Kraft seit 1. Febr. 1996
-(AS 1995 5646).
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006 (AS 2006 4193).
-
-941.221.2
-
-Gewichtstücke – Verordnung
-
-2 Aufbau und messtechnische Eigenschaften der Gewichtstücke müssen dem Stand
-
-der Technik entsprechen, wie er insbesondere in den internationalen OIML-Empfehlungen im Anhang zum Ausdruck kommt (OIML: Organisation Internationale de
-Métrologie Légale).13
-Art. 7
-
-Nennwerte
-
-1 Die Nennwerte der Gewichtstücke können dezimale Vielfache oder Teile der nach
-
-Absatz 2 zulässigen Masseeinheiten oder das Doppelte oder die Hälfte von dezimalen Vielfachen oder Teilen jener Einheiten betragen.
-2 Für die Bezeichnung von Gewichtstücken sind nebst der Basiseinheit der Masse
-
-(kg) folgende Masseeinheiten zulässig: Tonne (t), Gramm (g) und Milligramm (mg).
-Art. 8
-
-Reihen von Gewichtstücken
-
-Die nachstehenden Folgen von Nennwerten sind für die Reihen von Gewichtstücken
-zulässig:
-(1,1,2,5)
-10n kg
-(1,1,1,2,5) 10n kg
-(1,2,2,5)
-10n kg
-(1,1,2,2,5) 10n kg
 wobei n die Zahl Null oder eine positive oder negative ganze Zahl ist.
-Art. 914
 
-Genauigkeitsklassen
+###### Art. 9[^13] Genauigkeitsklassen
 
 Die Gewichtstücke sind in neun Genauigkeitsklassen eingeteilt:
-E1, E2, F1, F2, M1, M1–2, M2, M2–3, M3.
-Fehlergrenzen
-
-Art. 1015
-
-1 Die Eichfehlergrenzen und die Verkehrsfehlergrenzen der Gewichtstücke, bezogen
-
-auf die konventionelle Masse, betragen:
-Nennwert
-
-50 kg
-20 kg
-10 kg
-5 kg
-2 kg
-1 kg
-500 g
-200 g
-13
-14
-15
-
-Genauigkeitsklasse, Eichfehlergrenzen in ± mg
-E1
-
-E2
-
-F1
-
-F2
-
-M1
-
-M2
-
-M3
-
-25
-10
-5
-2,5
-1,0
-0,50
-0,25
-0,10
-
-80
-30
-16
-8,0
-3,0
-1,6
-0,80
-0,30
-
-250
-100
-50
-25
-10
-5
-2,5
-1,0
-
-800
-300
-160
-80
-30
-16
-8,0
-3,0
-
-2 500
-1 000
-500
-250
-100
-50
-25
-10
-
-8 000
-3 000
-1 600
-800
-300
-160
-80
-30
-
-25 000
-10 000
-5 000
-2 500
-1 000
-500
-250
-100
-
-Fassung gemäss Ziff. I der V des EJPD vom 21. Nov. 1995, in Kraft seit 1. Febr. 1996
-(AS 1995 5646).
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006 (AS 2006 4193).
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006 (AS 2006 4193).
-
-3
-
-941.221.2
-
-Handel
-
-Genauigkeitsklasse, Eichfehlergrenzen in ± mg
-
-Nennwert
-
-100 g
-50 g
-20 g
-10 g
-5g
-2g
-1g
-500 mg
-200 mg
-100 mg
-50 mg
-20 mg
-10 mg
-5 mg
-2 mg
-1 mg
-
-E1
-
-E2
-
-0,05
-0,030
-0,025
-0,020
-0,016
-0,012
-0,010
-0,008
-0,006
-0,005
-0,004
-0,003
-0,003
-0,003
-0,003
-0,003
-
-0,16
-0,10
-0,08
-0,06
-0,05
-0,04
-0,03
-0,025
-0,020
-0,016
-0,012
-0,010
-0,008
-0,006
-0,006
-0,006
-
-F1
-
-F2
-
-0,5
-0,30
-0,25
-0,20
-0,16
-0,12
-0,10
-0,08
-0,06
-0,05
-0,040
-0,030
-0,025
-0,020
-0,020
-0,020
-
-M1
-
-1,6
-1,0
-0,8
-0,6
-0,5
-0,4
-0,3
-0,25
-0,20
-0,16
-0,12
-0,10
-0,08
-0,06
-0,06
-0,06
-
-M2
-
-5
-3,0
-2,5
-2,0
-1,6
-1,2
-1,0
-0,8
-0,6
-0,5
-0,40
-0,30
-0,25
-0,20
-0,20
-0,20
-
-M3
-
-16
-10
-8
-6
-5
-4
-3
-2,5
-2,0
-1,6
-–
-–
-–
-–
-–
-–
-
-50
-30
-25
-20
-16
-12
-10
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-2 Die Eich- und Verkehrsfehlergrenzen für Gewichtstücke von 50 kg der Zwischen-
-
-klassen M1–2 und M2–3, bezogen auf die konventionelle Masse, betragen:
-a.
-
-± 5 000 mg für die Genauigkeitsklasse M1–2;
-
-b.
-
-± 16 000 mg für die Genauigkeitsklasse M2–3.
-
-Art. 1116
-
-3. Abschnitt: Eichung
-Art. 12
-
-Durchführung der Eichung
-
-1 Die Eichung eines Gewichtstückes ist durch Vergleich mit einem Gewichtstück aus
-
-einer höheren Genauigkeitsklasse, mindestens M1, vorzunehmen. Das Messverfahren
-bei der Eichung der Gewichtstücke der höchsten Genauigkeitsklasse wird vom Bundesamt bestimmt.
-2 Gewichtstücke sind einzeln zu eichen. Die Prüfung ist entweder durch direkten
-
-Vergleich oder durch Substitution durchzuführen.
-Art. 13
-
-Zuständigkeit
-
-1 Zuständig
-
-sind für die Durchführung der Eichung von Gewichtstücken der
-Genauigkeitsklassen:
-a.17 M1–2 bis M3 die kantonalen Eichämter;
-
-16
-17
-
-4
-
-Aufgehoben durch Ziff. I der V des EJPD vom 21. Nov. 1995 (AS 1995 5646).
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006 (AS 2006 4193).
-
-Gewichtstücke – Verordnung
-
-941.221.2
-
-b.
-
-F1, F2 und M1 die besonders zu diesem Zweck ausgerüsteten kantonalen
-Eichämter;
-
-c.
-
-E1 und E2 das Bundesamt.
-
-2 Das Bundesamt kann für die Durchführung der Eichung der Gewichtstücke der
-
-Genauigkeitsklassen F1 und E2 Eichstellen ermächtigen (Art. 2 Abs. 1 der Eichstellenverordnung vom 15. Febr. 200618).19
-Art. 14
-
-Erfüllung der Eichpflicht
-
-1 Die Eichpflicht ist erfüllt, wenn das Gewichtstück den Vorschriften dieser Verord-
-
-nung genügt und wenn es geprüft und amtlich gestempelt ist; vorbehalten sind die
-Absätze 2 und 3.
-2 Für Gewichtstücke von 1 g oder weniger ist die Eichpflicht erfüllt, wenn die
-
-Gewichtstücke geprüft und der Gewichtstückkasten amtlich gestempelt worden ist.
-3 Für Gewichtstücke der Genauigkeitsklassen E1, E2 und F1 ist die Eichpflicht erfüllt,
-
-wenn nach der Prüfung der Gewichtstücke der Gewichtstückkasten amtlich gestempelt oder ein Eichzertifikat20 ausgestellt worden ist.
-Art. 15
-
-Gültigkeitsdauer der Eichung
-
-1 Die Eichung hat folgende Gültigkeitsdauer:
-
-a.21 vier Jahre für Gewichtstücke der Genauigkeitsklassen F1, F2, M1, M1–2, M2,
-M2–3 und M3;
-b.
-
-sechs Jahre für Gewichtstücke der Genauigkeitsklassen E1 und E2.
-
-2 ...22
-
-4. Abschnitt: Schlussbestimmungen
-Art. 16
-
-Vollzug
+
+E<sub>1</sub>, E<sub>2</sub>, F<sub>1</sub>, F<sub>2</sub>, M<sub>1</sub>, M<sub>1–2</sub>, M<sub>2</sub>, M<sub>2–3</sub>, M<sub>3</sub>.
+
+###### Art. 10[^14] Fehlergrenzen
+
+<sup>1</sup> Die Eichfehlergrenzen und die Verkehrsfehlergrenzen der Gewichtstücke, bezogen auf die konventionelle Masse, betragen:
+
+| Nennwert | Genauigkeitsklasse, Eichfehlergrenzen in ± mg |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+|  | E<sub>1</sub> | E<sub>2</sub> | F<sub>1</sub> | F<sub>2</sub> | M<sub>1</sub> | M<sub>2</sub> | M<sub>3</sub> |
+| 50 kg | 25 | 80 | 250 | 800 | 2 500 | 8 000 | 25 000 |
+| 20 kg | 10 | 30 | 100 | 300 | 1 000 | 3 000 | 10 000 |
+| 10 kg | 5 | 16 | 50 | 160 | 500 | 1 600 | 5 000 |
+| 5 kg | 2,5 | 8,0 | 25 | 80 | 250 | 800 | 2 500 |
+| 2 kg | 1,0 | 3,0 | 10 | 30 | 100 | 300 | 1 000 |
+| 1 kg | 0,50 | 1,6 | 5 | 16 | 50 | 160 | 500 |
+| 500 g | 0,25 | 0,80 | 2,5 | 8,0 | 25 | 80 | 250 |
+| 200 g | 0,10 | 0,30 | 1,0 | 3,0 | 10 | 30 | 100 |
+| 100 g | 0,05 | 0,16 | 0,5 | 1,6 | 5 | 16 | 50 |
+| 50 g | 0,030 | 0,10 | 0,30 | 1,0 | 3,0 | 10 | 30 |
+| 20 g | 0,025 | 0,08 | 0,25 | 0,8 | 2,5 | 8 | 25 |
+| 10 g | 0,020 | 0,06 | 0,20 | 0,6 | 2,0 | 6 | 20 |
+| 5 g | 0,016 | 0,05 | 0,16 | 0,5 | 1,6 | 5 | 16 |
+| 2 g | 0,012 | 0,04 | 0,12 | 0,4 | 1,2 | 4 | 12 |
+| 1 g | 0,010 | 0,03 | 0,10 | 0,3 | 1,0 | 3 | 10 |
+| 500 mg | 0,008 | 0,025 | 0,08 | 0,25 | 0,8 | 2,5 | – |
+| 200 mg | 0,006 | 0,020 | 0,06 | 0,20 | 0,6 | 2,0 | – |
+| 100 mg | 0,005 | 0,016 | 0,05 | 0,16 | 0,5 | 1,6 | – |
+| 50 mg | 0,004 | 0,012 | 0,040 | 0,12 | 0,40 | – | – |
+| 20 mg | 0,003 | 0,010 | 0,030 | 0,10 | 0,30 | – | – |
+| 10 mg | 0,003 | 0,008 | 0,025 | 0,08 | 0,25 | – | – |
+| 5 mg | 0,003 | 0,006 | 0,020 | 0,06 | 0,20 | – | – |
+| 2 mg | 0,003 | 0,006 | 0,020 | 0,06 | 0,20 | – | – |
+| 1 mg | 0,003 | 0,006 | 0,020 | 0,06 | 0,20 | – | – |
+
+<sup>2</sup>
+
+Die Eich- und Verkehrsfehlergrenzen für Gewichtstücke von 50 kg der Zwischenklassen M<sub>1–2</sub> <sub>und</sub>M<sub>2–3</sub>, bezogen auf die konventionelle Masse, betragen:
+
+- a. ± 5 000 mg für die Genauigkeitsklasse M<sub>1–2</sub>;
+- b. ± 16 000 mg für die Genauigkeitsklasse M<sub>2–3</sub>.
+
+###### Art. 11[^15]
+
+# 3. Abschnitt: Eichung
+
+###### Art. 12 Durchführung der Eichung
+
+<sup>1</sup> Die Eichung eines Gewichtstückes ist durch Vergleich mit einem Gewichtstück aus einer höheren Genauigkeitsklasse, mindestens M<sub>1</sub>, vorzunehmen. Das Messverfahren bei der Eichung der Gewichtstücke der höchsten Genauigkeitsklasse wird vom Eidgenössischen Institut für Metrologie (METAS)[^16] bestimmt.
+
+<sup>2</sup> Gewichtstücke sind einzeln zu eichen. Die Prüfung ist entweder durch direkten Vergleich oder durch Substitution durchzuführen.
+
+###### Art. 13[^17] Zuständigkeit
+
+Zuständig sind für die Durchführung der Eichung:
+
+- a. von Gewichtstücken der Genauigkeitsklassen M<sub>1–2</sub>, M<sub>2</sub>, M<sub>2–3</sub> und M<sub>3</sub>: ein kantonales Eichamt;
+- b. von Gewichtstücken der Genauigkeitsklassen F<sub>1</sub>, F<sub>2</sub> und M<sub>1</sub>: ein besonders zu diesem Zweck ausgerüstetes kantonales Eichamt oder, wenn ein solches nicht vorhanden ist, das METAS;
+- c. von Gewichtstücke der Genauigkeitsklassen E<sub>1</sub> und E<sub>2</sub>: das METAS oder eine Eichstelle.
+
+###### Art. 13a[^18] Nacheichung
+
+Die Nacheichung erfolgt:
+
+- a. für Gewichtstücke der Genauigkeitsklassen F<sub>1</sub>, F<sub>2</sub>, M<sub>1</sub>, M<sub>1–2</sub>, M<sub>2</sub>, M<sub>2–3</sub> und M<sub>3</sub>: alle vier Jahre;
+- b. für Gewichtstücke der Genauigkeitsklassen E<sub>1</sub> und E<sub>2</sub>: alle sechs Jahre.
+
+###### Art. 14 Erfüllung der Eichpflicht
+
+<sup>1</sup> Die Eichpflicht ist erfüllt, wenn das Gewichtstück den Vorschriften dieser Verordnung genügt und wenn es geprüft und amtlich gestempelt ist; vorbehalten sind die Absätze 2 und 3.
+
+<sup>2</sup> Für Gewichtstücke von 1 g oder weniger ist die Eichpflicht erfüllt, wenn die Gewichtstücke geprüft und der Gewichtstückkasten amtlich gestempelt worden ist.
+
+<sup>3</sup> Für Gewichtstücke der Genauigkeitsklassen E<sub>1</sub>, E<sub>2</sub> und F<sub>1</sub> ist die Eichpflicht erfüllt, wenn nach der Prüfung der Gewichtstücke der Gewichtstückkasten amtlich gestempelt oder ein Eichzertifikat[^19] ausgestellt worden ist.
+
+###### Art. 15[^20]
+
+# 4. Abschnitt: Schlussbestimmungen
+
+###### Art. 16 Vollzug
 
 Soweit im Gesetz und in dieser Verordnung keine besonderen Bestimmungen enthalten sind, obliegt die Ausführung dieser Verordnung und ihre Überwachung in Handel und Verkehr den Kantonen.
 
-18
-19
-20
-21
-22
+###### Art. 17 Aufhebung bisherigen Rechts
 
-SR 941.293
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006 (AS 2006 4193).
-Ausdruck gemäss Ziff. I der V des EJPD vom 21. Nov. 1995, in Kraft seit 1. Febr. 1996
-(AS 1995 5646).
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006 (AS 2006 4193).
-Aufgehoben durch Ziff. I der V des EJPD vom 2. Okt. 2006 (AS 2006 4193).
+Die Artikel 60–66 der Vollziehungsverordnung vom 12. Januar 1912[^21] betreffend die in Handel und Verkehr gebrauchten Längen- und Hohlmasse, Gewichte und Waagen werden aufgehoben.
 
-5
+###### Art. 18 Übergangsbestimmungen
 
-941.221.2
-Art. 17
+<sup>1</sup> Gewichtstücke, die den bisherigen Vorschriften entsprechen, können noch während fünf Jahren nach dem Inkrafttreten dieser Verordnung zur Ersteichung gestellt werden.
 
-Handel
+<sup>2</sup> Gewichtstücke, die bis zum Inkrafttreten dieser Verordnung geeicht worden sind, dürfen noch während zwölf Jahren nachgeeicht werden. Sie dürfen danach weiterhin geeicht werden, wenn sie die allgemeinen Zulassungsbedingungen erfüllen, andernfalls müssen sie entwertet und aus dem Verkehr gezogen werden.
 
-Aufhebung bisherigen Rechts
-
-Die Artikel 60–66 der Vollziehungsverordnung vom 12. Januar 191223 betreffend die
-in Handel und Verkehr gebrauchten Längen- und Hohlmasse, Gewichte und Waagen
-werden aufgehoben.
-Art. 18
-
-Übergangsbestimmungen
-
-1 Gewichtstücke, die den bisherigen Vorschriften entsprechen, können noch während
-
-fünf Jahren nach dem Inkrafttreten dieser Verordnung zur Ersteichung gestellt werden.
-2 Gewichtstücke, die bis zum Inkrafttreten dieser Verordnung geeicht worden sind,
-
-dürfen noch während zwölf Jahren nachgeeicht werden. Sie dürfen danach weiterhin
-geeicht werden, wenn sie die allgemeinen Zulassungsbedingungen erfüllen, andernfalls müssen sie entwertet und aus dem Verkehr gezogen werden.
-Art. 19
-
-Inkrafttreten
+###### Art. 19 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1987 in Kraft.
 
-23
+Anhang
 
-6
-
-[BS 10 11; AS 1970 937 Art. 35 Abs. 2, 1971 1792 Art. 15 Abs. 2, 1973 449 Art. 23 2228
-Art. 34, 1985 56 Art. 31 Abs. 1 Bst. b, 1986 2013 Art. 16 Bst. a . AS 1991 1306 Art. 9]
-
-Gewichtstücke – Verordnung
-
-941.221.2
-Anhang24
 (Art. 6 Abs. 2)
 
-OIML-Empfehlungen:25
+# OIML-Empfehlungen<sup>[^22]</sup>
 
-24
-25
+- – Recommandation Internationale OIML R 52: «Poids hexagonaux–Exigences métrologiques et techniques» (2004);
+- – Recommandation Internationale OIML R 111-1: «Poids des classes E<sub>1</sub>, E<sub>2</sub>, F<sub>1</sub>, F<sub>2</sub>, M<sub>1</sub>, M<sub>1–2</sub>, M<sub>2</sub>, M<sub>2–3</sub>, M<sub>3</sub>–Partie 1: Exigences métrologiques et techniques» (2004);
+- – International Document OIML D 28: «Conventional value of the result of weighing in air» (2004).
 
-–
-
-Recommandation Internationale OIML R 52:
-«Poids hexagonaux–Exigences métrologiques et techniques» (2004)
-
-–
-
-Recommandation Internationale OIML R 111-1:
-«Poids des classes E1, E2, F1, F2, M1, M1–2, M2, M2–3, M3–Partie 1: Exigences métrologiques et techniques» (2004);
-
-–
-
-International Document OIML D 28:
-«Conventional value of the result of weighing in air» (2004).
-
-Eingefügt durch Ziff. II der V des EJPD vom 21. Nov. 1995 (AS 1995 5646). Fassung
-gemäss Ziff. I der V des EJPD vom 2. Okt. 2006 (AS 2006 4193).
-OIML: Organisation Internationale de Métrologie Légale. Auskunft über OIMLEmpfehlungen erteilt das Bundesamt für Metrologie (METAS), 3003 Bern-Wabern.
-
-7
-
-941.221.2
-
-8
-
-Handel
+[^1]: Fassung gemäss Ziff. I der V des EJPD vom 2. Oktober 2006 (AS 2006 4193).
+[^2]: SR 941.210
+[^3]: Fassung gemäss Ziff. I 11 der V des EJPD vom 7. Dezember 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Januar 2013 (AS 2012 7183).
+[^4]: Aufgehoben durch Ziff. I 11 der V des EJPD vom 7. Dezember 2012 (Neue gesetzliche Grundlagen im Messwesen), mit Wirkung seit 1. Januar 2013 (AS 2012 7183).
+[^5]: Ausdruck gemäss Ziff. I der V des EJPD vom 21. November 1995, in Kraft seit 1. Februar 1996 (AS 1995 5646).
+[^6]: Aufgehoben durch Ziff. I 11 der V vom 7. Dezember 2012 (Neue gesetzliche Grundlagen im Messwesen), mit Wirkung seit 1. Januar 2013 (AS 2012 7183).
+[^7]: Fassung gemäss Ziff. I der V des EJPD vom 21. November 1995, in Kraft seit 1. Februar 1996 (AS 1995 5646).
+[^8]: Fassung gemäss Ziff. I der V des EJPD des EJPD vom 21. November 1995, in Kraft seit 1. Februar 1996 (AS 1995 5646).
+[^9]: Ausdruck gemäss Ziff. I der V des EJPD vom 21. November 1995, in Kraft seit 1. Februar 1996 (AS 1995 5646).
+[^10]: Ausdruck gemäss Ziff. I der V des EJPD vom 21. November 1995, in Kraft seit 1. Februar 1996 (AS 1995 5646).
+[^11]: Fassung gemäss Ziff. I der V des EJPD vom 2. Oktober 2006 (AS 2006 4193).
+[^12]: Fassung gemäss Ziff. I der V des EJPD vom 21. November 1995, in Kraft seit 1. Februar 1996 (AS 1995 5646).
+[^13]: Fassung gemäss Ziff. I der V des EJPD vom 2. Oktober 2006 (AS 2006 4193).
+[^14]: Fassung gemäss Ziff. I der V des EJPD vom 2. Oktober 2006 (AS 2006 4193).
+[^15]: Aufgehoben durch Ziff. I der V des EJPD vom 21. November 1995 (AS 1995 5646).
+[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^17]: Fassung gemäss Ziff. I 11 der V des EJPD vom 7. Dezember 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Januar 2013 (AS 2012 7183).
+[^18]: Eingefügt durch Ziff. I 11 der V des EJPD vom 7. Dezember 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Januar 2013 (AS 2012 7183).
+[^19]: Ausdruck gemäss Ziff. I der V des EJPD vom 21. November 1995, in Kraft seit 1. Februar 1996 (AS 1995 5646).
+[^20]: Aufgehoben durch Ziff. I 11 der V des EJPD vom 7. Dezember 2012 (Neue gesetzliche Grundlagen im Messwesen), mit Wirkung seit 1. Januar 2013 (AS 2012 7183).
+[^21]: [BS 10 11; AS 1970 937 Art. 35 Abs. 2, 1971 1792 Art. 15 Abs. 2, 1973 449 Art. 23 2228 Art. 34, 1985 56 Art. 31 Abs. 1 Bst. b, 1986 2013 Art. 16 Bst. a . AS 1991 1306 Art. 9]
+[^22]: OIML: Organisation Internationale de Métrologie Légale. Auskunft über OIML-Empfehlungen erteilt das Eidgenössische Institut für Metrologie (METAS), 3003 Bern-Wabern.
