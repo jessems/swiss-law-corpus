@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.1"
 title: "Gesetz über den Tourismus"
 lang: "fr"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/98344/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/98347/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19274"
 format: "pdf"
 ---
@@ -60,12 +60,13 @@ Tâches de l'association faîtière du tourisme
 L'association faîtière du tourisme a notamment pour tâches de:
 a) participer à l'élaboration de la politique cantonale du tourisme;
 b) représenter et défendre les intérêts du tourisme cantonal;
-c) assurer la promotion du tourisme cantonal;
 
 935.1
--2d) analyser l'évolution du marché touristique;
-e) collaborer avec les autres secteurs économiques à la promotion de
-l'économie valaisanne;
+-22
+
+c) abrogée
+d) analyser l'évolution du marché touristique;
+e) abrogée 2
 f) assurer les coordinations nécessaires avec les instances touristiques
 nationales et internationales.
 2
@@ -123,19 +124,29 @@ La reconnaissance de l'utilité publique de l'association faîtière résulte de
 l'approbation de ses statuts par le Conseil d'Etat. Les exigences de cette
 reconnaissance sont fixées par voie d'ordonnance.
 3
-L'Etat est représenté de droit dans les organes de l'association.
-Art. 11
-Surveillance
-L'association faîtière du tourisme soumet chaque année son budget et ses
-comptes au Conseil d'Etat pour approbation. Elle lui présente son programme
-d'activité et son rapport de gestion.
+Abrogé 2
+Art. 11 2
+
+Délégation de compétences
+
+1
+
+Le Conseil d’Etat peut confier à l’association faîtière des tâches d’exécution
+de la loi cantonale sur le tourisme supplémentaires aux tâches prévues à
+l’article 4.
+2
+Ces tâches, les modalités de délégation de compétences ainsi que le
+financement sont fixés sous la forme d’un contrat de prestations.
+3
+L’association faîtière remet au Conseil d’Etat chaque année un rapport
+d’activité.
 Art. 12
 Ressources
 Les ressources de l'association faîtière du tourisme proviennent:
-a) de sa part de la taxe d'hébergement ou de la taxe de promotion touristique;
+a) abrogée 2
 b) des cotisations de ses membres;
-c) d'une contribution annuelle de l'Etat s'élevant au moins à un tiers du
-montant selon lettre a) mais au minimum à 1 200 000 francs;
+c) des contributions de l’Etat sur la base de contrats de prestations
+conformément à l’article 11 alinéa 2; 2
 d) d'autres revenus prévus par ses statuts.
 
 2. Société de développement
@@ -160,7 +171,9 @@ Là où il n'existe pas de société de développement officiellement reconnue,
 une ou plusieurs communes peuvent demander la création d'un bureau local
 du tourisme subordonné aux conseils municipaux concernés. Les dispositions
 relatives à la société de développement sont applicables par analogie.
-Art. 14
+
+935.1
+-4Art. 14
 Surveillance
 1
 La société de développement soumet chaque année son budget et ses
@@ -169,9 +182,7 @@ programme d'activité et son rapport de gestion.
 2
 Si plusieurs communes sont concernées, chacune d'elles exerce son droit
 conformément à l'alinéa précédent.
-
-935.1
--4Art. 15
+Art. 15
 Reconnaissance et statuts
 1
 La reconnaissance de l'utilité publique de la société de développement résulte
@@ -216,7 +227,9 @@ demi-taxe;
 d) les élèves, apprentis et étudiants fréquentant les établissements
 d'enseignement reconnus et subventionnés par l'Etat du Valais durant la
 période scolaire;
-e) les patients et les pensionnaires des hôpitaux, homes pour personnes âgées,
+
+935.1
+-5e) les patients et les pensionnaires des hôpitaux, homes pour personnes âgées,
 établissements pour handicapés ou à caractère social autorisés par l'Etat du
 Valais;
 f) les personnes incorporées dans l'armée ou la protection civile, les
@@ -225,9 +238,7 @@ commandé.
 2
 Le Conseil d'Etat peut, par voie d'ordonnance, prévoir d'autres cas
 d'exonération.
-
-935.1
--5Art. 19
+Art. 19
 Montant
 1
 Le montant de la taxe de séjour varie en fonction de l'équipement de la
@@ -273,7 +284,9 @@ Le produit de la taxe de séjour est utilisé dans l'intérêt des assujettis.
 Il contribue à financer notamment:
 a) l'exploitation d'un service d'information et de réservation;
 b) l'animation locale;
-c) la création et l'exploitation d'installations touristiques, culturelles ou
+
+935.1
+-6c) la création et l'exploitation d'installations touristiques, culturelles ou
 sportives.
 
 2. Taxe d'hébergement
@@ -281,9 +294,7 @@ Art. 23
 Assujettissement
 Une taxe d'hébergement est perçue auprès des logeurs qui hébergent contre
 rémunération des hôtes assujettis au sens des articles 17 et 18.
-
-935.1
--6Art. 24
+Art. 24
 Montant
 1
 Le montant de la taxe d'hébergement est de 50 centimes par nuitée.
@@ -310,8 +321,7 @@ Le produit de la taxe d'hébergement est utilisé dans l'intérêt des assujetti
 2
 Il contribue à financer la promotion du tourisme.
 3
-Il est réparti à raison de deux tiers à l'association faîtière du tourisme et d'un
-tiers à la société de développement.
+Il est affecté intégralement à la société de développement concernée. 2
 
 3. Taxe de promotion touristique
 Art. 27
@@ -335,7 +345,9 @@ Assujettissement
 1
 Sont assujetties toute personne morale ainsi que toute personne physique
 ayant une activité lucrative indépendante et domiciliées en Valais, dans la
-mesure où l'activité qu'elles exercent a un lien avec le tourisme local.
+
+935.1
+-7mesure où l'activité qu'elles exercent a un lien avec le tourisme local.
 2
 Les assujettis domiciliés hors de la commune sont appelés à contribution
 selon les articles 185 et 188 de la loi fiscale cantonale du 10 mars 1976.
@@ -343,14 +355,8 @@ Art. 30
 Affectation
 Le produit de la taxe de promotion touristique est utilisé dans l'intérêt des
 assujettis.
-
-935.1
--7Art. 31
-Participation
-En cas d'introduction de la taxe de promotion touristique, la commune, le cas
-échéant la société de développement, versera à l'association faîtière un
-montant équivalent aux deux tiers du produit annuel que rapporterait la taxe
-d'hébergement.
+Art. 31 2
+Abrogé
 
 4. Aides publiques
 Art. 32
@@ -393,13 +399,12 @@ diverses voies de formation.
 4
 Il veille à intégrer l'économie touristique dans les programmes
 d'enseignement dès l'école obligatoire.
-Art. 35
+
+935.1
+-8Art. 35
 Collaboration et reconnaissance des titres
 L'Etat peut passer des conventions avec les institutions privées ou publiques et
 reconnaître des titres décernés par celles-ci.
-
-935.1
--8-
 
 Chapitre 6: Guides de montagne et professeurs de ski
 Art. 36 à 39 1
@@ -451,17 +456,15 @@ L'autorité cantonale compétente prononce l'amende. L'appel contre les
 décisions de l'autorité cantonale suit les règles du Code de procédure pénale.
 3
 Le paiement d'une amende ne dispense pas du versement des taxes éludées.
-Art. 45
+
+935.1
+-9Art. 45
 Prescription
 1
 La poursuite des infractions se prescrit par cinq ans dès la fin des
 agissements pouvant être réprimés par une amende.
-
-935.1
 2
-
--9L'amende se prescrit par cinq ans dès qu'elle est devenue exécutoire.
-
+L'amende se prescrit par cinq ans dès qu'elle est devenue exécutoire.
 Art. 46
 Voies de droit
 1
@@ -503,20 +506,27 @@ Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 9
 février 1996.
 Le président du Grand Conseil: Jean-René Fournier
 Les secrétaires: Florian Boisset, Herbert Marty
-Intitulé et modifications
-L sur le tourisme du 9 février 1996
+
+935.1
+- 10 Intitulé et modifications
 1
-Modification du 11 octobre 2007: a.: art. 36 à
-39
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+Modification du 11.10.2007
+2
+Nouvelle teneur selon le ch. II/2 de la loi sur
+la création de la société de promotion du
+Valais du 14.06.2012
 
 Powered by TCPDF (www.tcpdf.org)
 
 Publication
 RO/VS 1996, 131
 BO No 45/2007
+BO No 26 et
+51/2012
 
 Entrée en
 vigueur
 1.11.1996
-1.5.2008
+1.05.2008
+1.01.2013
