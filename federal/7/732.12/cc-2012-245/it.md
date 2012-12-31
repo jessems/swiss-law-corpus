@@ -4,8 +4,8 @@ sr: "732.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/245"
 title: "Ordinanza del 21 marzo 2012 sull'applicazione delle salvaguardie"
 lang: "it"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/245/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-245-20120501-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/245/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-245-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’applicazione delle salvaguardie
 
 732.12
 
-del 21 marzo 2012 (Stato 1° maggio 2012)
+del 21 marzo 2012 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 101 capoverso 1 della legge federale del 21 marzo 20031,
@@ -756,25 +756,25 @@ esigono, sono adeguati:
 
 10
 
+Applicazione delle salvaguardie
+
+732.12
+
 a.
 
-l’allegato 1, di comune accordo dal Dipartimento federale dell’economia
-(DFE) e dal Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
-delle comunicazioni (DATEC);
+l’allegato 1, di comune accordo dal Dipartimento federale dell’economia,
+della formazione e della ricerca (DEFR)12 e dal Dipartimento federale
+dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC);
 
 b.
 
-gli allegati 2 e 3, dal DFE;
+gli allegati 2 e 3, dal DEFR;
 
 c.
 
 gli allegati 4 e 5, dal DATEC.
 
-Applicazione delle salvaguardie
-
 Art. 35
-
-732.12
 
 Abrogazione e modifica del diritto vigente
 
@@ -784,6 +784,12 @@ Art. 36
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2012.
+
+12
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 11
 
@@ -3546,7 +3552,7 @@ campioni ambientali. In particolare, possono essere controllati:
 
 732.12
 
-12
+13
 
 60
 
@@ -3569,7 +3575,7 @@ misure di salvaguardia;
 –
 
 gli impianti in cui sono presenti materiali di cui all’articolo 1 capoverso 2
-lettere b, c OENu12;
+lettere b, c OENu13;
 
 –
 
@@ -3599,13 +3605,13 @@ Allegato 6
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 18 agosto 200413 sull’applicazione delle garanzie è abrogata.
+L’ordinanza del 18 agosto 200414 sull’applicazione delle garanzie è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
-…14
+…15
 
-13
 14
+15
 
 [RU 2005 267, 2007 1469 all. 4 n. 32 4477 n. IV 20]
 Le mod. possono essere consultate alla RU 2012 1703.

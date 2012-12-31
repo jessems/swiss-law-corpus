@@ -4,8 +4,8 @@ sr: "732.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/245"
 title: "Safeguardsverordnung vom 21. März 2012"
 lang: "de"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/245/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-245-20120501-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/245/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-245-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Safeguardsverordnung
 
 732.12
 
-vom 21. März 2012 (Stand am 1. Mai 2012)
+vom 21. März 2012 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 101 Absatz 1 des Kernenergiegesetzes vom 21. März 20031
@@ -88,8 +88,7 @@ nach Anhang 2;
 
 f.
 
-Herstellung und Anreicherung von Schwerwasser und Deuterium nach
-Anhang 2;
+Herstellung und Anreicherung von Schwerwasser und Deuterium nach Anhang 2;
 
 g.
 
@@ -217,7 +216,6 @@ Buchführungspflichten
 1 Der Bewilligungsinhaber hat für jede Materialbilanzzone über den Bestand von
 
 Kernmaterialien laufend nach Anhang 4 Buch zu führen.
-2 Die Buchführung besteht aus:
 
 7
 
@@ -228,6 +226,8 @@ SR 0.515.031
 732.12
 
 Kernenergie
+
+2 Die Buchführung besteht aus:
 
 a.
 
@@ -287,6 +287,9 @@ Festlegung von Zonen
 
 Die oder der Verfügungsberechtigte einer Anlage ohne Kernmaterialien (Verfügungsberechtigte) hat für die Anlagen nach Artikel 2 Absatz 1 Buchstabe d die
 Zonen festzulegen, in denen:
+
+4
+
 a.
 
 mit Kernmaterialien umgegangen werden kann oder umgegangen wurde
@@ -296,19 +299,17 @@ b.
 
 Forschungs- und Entwicklungsarbeiten im Zusammenhang mit dem Brennstoff-Kreislauf durchgeführt werden (Art. 2 Abs. 1 Bst. d Ziff. 3).
 
+Safeguardsverordnung
+
 Art. 13
+
+732.12
 
 Berichterstattungspflichten
 
 1 Die oder der Verfügungsberechtigte hat dem BFE die im Anhang 4 Ziffer 2 oder
 
 Ziffer 3 aufgeführten Berichte einzureichen.
-4
-
-Safeguardsverordnung
-
-732.12
-
 2 Das BFE wird beauftragt, die detaillierten Anforderungen an Inhalt, Form und
 
 Periodizität der Berichte in Richtlinien zu regeln.
@@ -356,14 +357,6 @@ von Kernmaterialien
 spätestens 30 Tage vor dem Transport die Menge, die chemische Zusammensetzung
 und die Verwendung zu melden. Vorbehalten bleiben die Bewilligungspflichten
 nach Artikel 6 Absatz 1 KEG.
-2 Wer Materialien nach Artikel 1 Absatz 2 Buchstabe b KEV8 ein- oder ausführt
-oder im Inland transportiert, hat dem BFE spätestens 30 Tage vor dem Transport die
-Menge, die chemische Zusammensetzung und die Verwendung zu melden, sofern
-der Reingehalt an Ausgangsmaterialien mehr als 1000 kg pro Quartal ausmacht.
-
-8
-
-SR 732.11
 
 5
 
@@ -371,6 +364,10 @@ SR 732.11
 
 Kernenergie
 
+2 Wer Materialien nach Artikel 1 Absatz 2 Buchstabe b KEV8 ein- oder ausführt
+oder im Inland transportiert, hat dem BFE spätestens 30 Tage vor dem Transport die
+Menge, die chemische Zusammensetzung und die Verwendung zu melden, sofern
+der Reingehalt an Ausgangsmaterialien mehr als 1000 kg pro Quartal ausmacht.
 3 Das BFE wird beauftragt, die detaillierten Anforderungen an Inhalt und Form der
 
 Meldungen in Richtlinien zu regeln.
@@ -421,14 +418,21 @@ Diplomatische oder konsularische Vertretungen, internationale
 Organisationen, Zolllager und Zollausschlussgebiete
 
 Den Ein- und Ausfuhren gleichgestellt sind Lieferungen:
+a.
 
+8
 9
 
 6
 
-a.
-
 von diplomatischen oder konsularischen Vertretungen und an diese;
+
+SR 732.11
+SR 946.202.1
+
+Safeguardsverordnung
+
+732.12
 
 b.
 
@@ -438,13 +442,7 @@ c.
 
 in offene Zolllager, Lager für Massengüter, Zollfreilager oder Zollausschlussgebiete oder aus diesen.
 
-SR 946.202.1
-
-Safeguardsverordnung
-
 Art. 21
-
-732.12
 
 Inspektionen
 
@@ -470,8 +468,7 @@ Menge, chemische Zusammensetzung, Standort und Verwendung oder beabsichtigte Ver
 b.
 
 Menge, Standort und Verwendung der von Safeguardsmassnahmen befreiten
-Kernmaterialien, welche die nichtnukleare Endform noch nicht erreicht
-haben und noch rückgewinnbar sind;
+Kernmaterialien, welche die nichtnukleare Endform noch nicht erreicht haben und noch rückgewinnbar sind;
 
 c.
 
@@ -498,6 +495,17 @@ mit dem Brennstoffkreislauf
 1 Wer ausserhalb von Anlagen Forschungs- und Entwicklungstätigkeiten im Zusam-
 
 menhang mit dem Brennstoffkreislauf durchführt, die den Anschein erwecken,
+
+10
+
+SR 732.11
+
+7
+
+732.12
+
+Kernenergie
+
 funktionsmässig mit einer Anlage in Verbindung zu stehen, hat dem BFE auf Verlangen:
 a.
 
@@ -508,15 +516,6 @@ b.
 die Identität der Personen, welche diese Tätigkeiten ausführen, offenzulegen.
 
 2 Diese Angaben können durch Inspektionen überprüft werden.
-10
-
-SR 732.11
-
-7
-
-732.12
-
-Kernenergie
 
 7. Abschnitt: Kontrollmassnahmen und Mitwirkungspflichten
 Art. 24
@@ -575,6 +574,10 @@ b.
 
 Kernmaterialien gezählt werden;
 
+SR 311.0
+
+Safeguardsverordnung
+
 c.
 
 Siegel angebracht und entfernt werden;
@@ -582,6 +585,8 @@ Siegel angebracht und entfernt werden;
 d.
 
 Überwachungsinstrumente installiert, gewartet und entfernt werden;
+
+732.12
 
 e.
 
@@ -596,10 +601,6 @@ g.
 
 Proben von Kernmaterialien sowie Umweltproben entnommen werden;
 
-SR 311.0
-
-Safeguardsverordnung
-
 h.
 
 Strahlungsmessgeräte eingesetzt werden;
@@ -609,8 +610,6 @@ i.
 Betriebsprotokolle und Unterlagen eingesehen werden.
 
 Art. 27
-
-732.12
 
 Inspektionsgrundsätze
 
@@ -661,14 +660,18 @@ verweigern, wenn:
 a.
 
 nötige von der IAEO zu liefernde Dokumente, insbesondere Personendaten
-der Inspektorinnen oder Inspektoren, nicht rechtzeitig eingetroffen oder
-erforderliche Abklärungen nicht erfolgt sind;
+der Inspektorinnen oder Inspektoren, nicht rechtzeitig eingetroffen oder erforderliche Abklärungen nicht erfolgt sind;
 
 b.
 
 Vorschriften der Arbeitssicherheit oder des Strahlenschutzes verletzt werden.
 
+9
+
+732.12
 Art. 29
+
+Kernenergie
 
 Ankündigung einer Inspektion
 
@@ -680,13 +683,7 @@ Teilnehmer der Inspektion bekannt.
 
 -Inspektoren ist innerhalb von zwei Stunden nach der Ankündigung Zutritt zur
 Anlage zu gewähren.
-
-9
-
-732.12
 Art. 30
-
-Kernenergie
 
 Rückerstattung von Kosten, Unterstützung im Schadenfall
 
@@ -712,8 +709,7 @@ gegen die Pflicht zur Festlegung einer Zone nach den Artikeln 8 und 12 verstöss
 
 b.
 
-gegen die Buchführungs-, Berichterstattungs- und Meldepflichten in den
-Artikeln 9, 10, 13, 16, 18 und 22 verstösst;
+gegen die Buchführungs-, Berichterstattungs- und Meldepflichten in den Artikeln 9, 10, 13, 16, 18 und 22 verstösst;
 
 c.
 
@@ -727,6 +723,9 @@ Strafbarkeit nach dem Güterkontrollgesetz
 
 Nach Artikel 15 des Güterkontrollgesetzes vom 13. Dezember 1996 wird bestraft,
 wer:
+
+10
+
 a.
 
 gegen die Meldepflicht nach den Artikeln 15 und 19 Absatz 1 verstösst;
@@ -735,15 +734,16 @@ b.
 
 Inspektionen nach Artikel 21 verhindert oder gegen Duldungs- und Mitwirkungspflichten nach Artikel 25 verstösst.
 
+Safeguardsverordnung
+
 Art. 33
+
+732.12
 
 Strafbarkeit nach dem Strahlenschutzgesetz
 
 Nach Artikel 44 Absatz 1 des Strahlenschutzgesetzes vom 22. März 1991 wird
 bestraft, wer:
-
-10
-
 a.
 
 gegen die Pflicht zur Lieferung von Angaben nach Artikel 23 Absatz 1 verstösst;
@@ -753,10 +753,6 @@ b.
 Inspektionen nach Artikel 23 Absatz 2 verhindert oder gegen Duldungs- und
 Mitwirkungspflichten nach Artikel 25 verstösst.
 
-Safeguardsverordnung
-
-732.12
-
 9. Abschnitt: Schlussbestimmungen
 Art. 34
 
@@ -765,13 +761,13 @@ Anpassung der Anhänge
 Wenn internationale Verpflichtungen der Schweiz auf dem Gebiet der Safeguardsmassnahmen es erfordern, werden angepasst:
 a.
 
-der Anhang 1 durch das Eidgenössische Volkswirtschaftsdepartement
-(EVD) und das Eidgenössische Departement für Umwelt, Verkehr, Energie
-und Kommunikation (UVEK) im gegenseitigen Einvernehmen;
+der Anhang 1 durch das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)12 und das Eidgenössische Departement für
+Umwelt, Verkehr, Energie und Kommunikation (UVEK) im gegenseitigen
+Einvernehmen;
 
 b.
 
-die Anhänge 2 und 3 durch das EVD;
+die Anhänge 2 und 3 durch das WBF;
 
 c.
 
@@ -787,6 +783,11 @@ Art. 36
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2012 in Kraft.
+
+12
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 11
 
@@ -840,8 +841,6 @@ Keine Forschungs- und Entwicklungsarbeiten im Zusammenhang mit dem
 Brennstoffkreislauf sind: Arbeiten zur theoretischen und wissenschaftlichen
 Grundlagenforschung und Entwicklung von industriellen Anwendungen,
 wie:
-1. der Einsatz von Radioisotopen, medizinischen, hydrologischen und
-landwirtschaftlichen Anwendungen;
 
 12
 
@@ -849,8 +848,11 @@ landwirtschaftlichen Anwendungen;
 
 Safeguardsverordnung
 
+1.
 2.
 
+der Einsatz von Radioisotopen, medizinischen, hydrologischen und
+landwirtschaftlichen Anwendungen;
 das Wiederverpacken, das Konditionieren oder das Aufteilen von
 Brennelementen;
 
@@ -893,15 +895,17 @@ Uran abgereichert
 Thorium
 
 75
+
+a
+b
+
 10 000
 20 000
 20 000
 
-a
-
 Material, das ohne weitere Kernumwandlung oder Anreicherung für den Bau eines
 nuklearen Sprengkörpers geeignet ist.
-b Falls die Konzentration von Pu-238 kleiner als 80 % ist.
+Falls die Konzentration von Pu-238 kleiner als 80 % ist.
 
 13
 
@@ -1002,8 +1006,7 @@ in Anhang 3.
 14.
 
 Herstellung von Brennelement-Zerschneidern
-Brennelement-Zerschneider sind Geräte im Sinne des Absatzes 3.1 in
-Anhang 3.
+Brennelement-Zerschneider sind Geräte im Sinne des Absatzes 3.1 in Anhang 3.
 
 15.
 
@@ -1149,8 +1152,7 @@ Vorbemerkung
 Bei der Wiederaufarbeitung bestrahlter Kernbrennstoffe wird Plutonium und Uran
 von hochradioaktiven Spaltprodukten und anderen Transuranelementen abgetrennt.
 Dies kann mit verschiedenen Verfahren erreicht werden. Mit der Zeit hat sich allerdings das Purex-Verfahren durchgesetzt. Dabei werden die bestrahlten Brennstäbe in
-Salpetersäure aufgelöst und danach Uran, Plutonium und Spaltprodukte durch
-Lösungsmittelextraktion mit einem Tributylphosphatgemisch in einem organischen
+Salpetersäure aufgelöst und danach Uran, Plutonium und Spaltprodukte durch Lösungsmittelextraktion mit einem Tributylphosphatgemisch in einem organischen
 Verdünnungsmittel abgetrennt.
 Sämtliche Purexeinrichtungen verwenden ähnliche Verfahren, darunter: Zerschneiden von bestrahlten Brennelementen, Auflösung von Brennelementen, Lösungsmittelextraktion und Lagerung der verwendeten Lösungen. Ferner können Geräte vorhanden sein für die thermische Denitrierung von Urannitrat, die Umwandlung von
 Plutoniumnitrat in Oxid oder Metall und die Umwandlung von Spaltproduktablaugen in für die langfristige Lagerung oder Entsorgung geeignete Formen. Die jeweiligen Gerätetypen und -konfigurationen für diese Arbeiten können jedoch aus verschiedenen Gründen von einer Purex-Einrichtung zur anderen unterschiedlich sein,
@@ -1352,8 +1354,7 @@ a.
 
 Rotierende Bauteile
 vollständige Rotorsysteme:
-Dünnwandige Zylinder oder verschiedene verbundene dünnwandige Zylinder, die aus einem oder mehreren in der Erläuterung zu Absatz 5.1.1.
-beschriebenen hochfesten Werkstoffen hergestellt sind. Wenn die Zylinder
+Dünnwandige Zylinder oder verschiedene verbundene dünnwandige Zylinder, die aus einem oder mehreren in der Erläuterung zu Absatz 5.1.1. beschriebenen hochfesten Werkstoffen hergestellt sind. Wenn die Zylinder
 verbunden sind, geschieht dies durch biegsame Sickenbänder oder Ringe,
 wie nachstehend unter Buchstabe c beschrieben. Der Rotor ist mit einem
 oder mehreren eingebauten Stauplatten und Enddeckeln ausgestattet, wenn
@@ -1396,8 +1397,7 @@ Oberer und unterer Deckel:
 Scheibenförmige Bauteile mit einem Durchmesser zwischen 75 mm (3 in)
 und 400 mm (16 in), die so ausgelegt und angefertigt sind, dass sie auf die
 Rotorrohrenden passen, so dass das UF6 nicht aus den Rohren entweichen
-kann, zuweilen zur Anbringung oder Befestigung eines Teils des oberen
-Lagers (oberer Deckel) bzw. zur Aufnahme der rotierenden Teile des Motors
+kann, zuweilen zur Anbringung oder Befestigung eines Teils des oberen Lagers (oberer Deckel) bzw. zur Aufnahme der rotierenden Teile des Motors
 und des unteren Lagers (unterer Deckel), hergestellt aus einem oder mehreren hochfesten Werkstoffen im Sinne der Erläuterung zu Absatz 5.1.1.
 
 Erläuterung
@@ -1450,9 +1450,7 @@ b.
 Gleitlager/Dämpfer:
 Speziell ausgelegte oder angefertigte Gleitlager, bestehend aus einem gerundeten Zapfen und einem Gegenlager (pivot-cup), montiert auf einen Dämpfer. Der Zapfen besteht in der Regel aus einem Schaft aus gehärtetem Stahl,
 der an einem Ende halbrund ist und am anderen Ende eine Befestigungsvorrichtung für den unteren Deckel besitzt (siehe Abs. 5.1.1 Bst. e). An dem
-Schaft kann jedoch ein hydrodynamisches Lager angebracht sein. Das
-Gegenlager ist tablettenförmig und hat eine halbrunde Vertiefung auf einer
-Seite. Diese Bauteile werden oft getrennt vom Dämpfer geliefert.
+Schaft kann jedoch ein hydrodynamisches Lager angebracht sein. Das Gegenlager ist tablettenförmig und hat eine halbrunde Vertiefung auf einer Seite. Diese Bauteile werden oft getrennt vom Dämpfer geliefert.
 
 c.
 
@@ -1485,8 +1483,7 @@ e.
 Zentrifugengehäuse:
 Speziell ausgelegte oder angefertigte Bauteile, in die der Rotor der Gaszentrifuge eingebaut wird. Das Gehäuse besteht aus einem festen Zylinder mit
 einer Wandstärke bis zu 30 mm (1,2 in) mit präzisionsgefertigten Enden für
-die Lager und mit einem oder mehreren Flanschen zur Befestigung. Die
-gefertigten Enden sind parallel zueinander und im rechten Winkel (Abweichung höchstens 0,05 Grad) zur Längsachse des Zylinders. Das Gehäuse
+die Lager und mit einem oder mehreren Flanschen zur Befestigung. Die gefertigten Enden sind parallel zueinander und im rechten Winkel (Abweichung höchstens 0,05 Grad) zur Längsachse des Zylinders. Das Gehäuse
 kann auch eine bienenwabenartige Struktur haben, in die mehrere Rotorrohre eingepasst werden können. Sie sind hergestellt aus oder beschichtet
 mit UF6-resistenten Materialien.
 
@@ -1533,8 +1530,7 @@ Zu den speziell ausgelegten oder angefertigten Prozesssystemen gehören:
 –
 
 Einspeiseautoklaven (oder Zugabestationen), über die UF6 mit bis zu
-100 kPa (15 psi) und einem Durchsatz von mindestens 1 kg/h zu den Zentrifugenkaskaden geleitet wird; Desublimierer (oder Kühlfallen) zur Entnahme von UF6 aus den Kaskaden mit einem Druck von 3 kPa (0,5 psi);
-Desublimierer können auf 203 K (–70 °C) abgekühlt und auf 343 K (70 °C)
+100 kPa (15 psi) und einem Durchsatz von mindestens 1 kg/h zu den Zentrifugenkaskaden geleitet wird; Desublimierer (oder Kühlfallen) zur Entnahme von UF6 aus den Kaskaden mit einem Druck von 3 kPa (0,5 psi); Desublimierer können auf 203 K (–70 °C) abgekühlt und auf 343 K (70 °C)
 erhitzt werden;
 
 –
@@ -1645,10 +1641,9 @@ sind; und
 b.
 
 speziell zubereitete Verbindungen oder Pulver für die Herstellung solcher
-Filter. Solche Verbindungen und Pulver sind beispielsweise Nickel oder
-Legierungen mit mindestens 60 % Nickel, Aluminiumoxid oder UF6-resistente fluorkohlenstoffhaltige Polymere mit einem Reinheitsgrad von mindestens 99,9 %, einer Partikelgrösse unter 10 m und einem hohen Grad an
-Einheitlichkeit der Partikelgrösse. Sie werden speziell für die Herstellung
-der Gasdiffusionstrennwände hergestellt.
+Filter. Solche Verbindungen und Pulver sind beispielsweise Nickel oder Legierungen mit mindestens 60 % Nickel, Aluminiumoxid oder UF6-resistente
+fluorkohlenstoffhaltige Polymere mit einem Reinheitsgrad von mindestens
+99,9 %, einer Partikelgrösse unter 10 m und einem hohen Grad an Einheitlichkeit der Partikelgrösse. Sie werden speziell für die Herstellung der Gasdiffusionstrennwände hergestellt.
 
 27
 
@@ -1708,8 +1703,7 @@ für die Gasdiffusionsanreicherung
 Vorbemerkung
 Zusatzsysteme, Ausrüstungen und Bauteile für die Gasdiffusionsanreicherung sind
 Systeme zur Einspeisung von UF6 in die Gasdiffusionsanlage, zur Hintereinanderschaltung mehrerer Anlagen, so dass Kaskaden (oder Stufen) mit zunehmender
-Anreicherung entstehen, und um das Produkt und die Tails von UF6 aus den Diffusionskaskaden zu entfernen. Auf Grund der grossen Inertialeigenschaften von Diffusionskaskaden hat jede Unterbrechung des Betriebsvorgangs und speziell die
-Abschaltung ernste Folgen. Daher ist die konsequente Erhaltung eines konstanten
+Anreicherung entstehen, und um das Produkt und die Tails von UF6 aus den Diffusionskaskaden zu entfernen. Auf Grund der grossen Inertialeigenschaften von Diffusionskaskaden hat jede Unterbrechung des Betriebsvorgangs und speziell die Abschaltung ernste Folgen. Daher ist die konsequente Erhaltung eines konstanten
 Vakuums in allen technischen Systemen, der automatische Unfallschutz und die
 genaue automatische Steuerung des Gasstroms in einer Gasdiffusionsanlage wichtig.
 Aus diesen Gründen muss die Anlage mit vielen speziellen Mess-, Regel- und Kontrollsystemen ausgestattet sein.
@@ -1920,8 +1914,7 @@ Speziell ausgelegte oder angefertigte Prozesssysteme oder -ausrüstung für Anre
 dazu gehören:
 a.
 
-Speiseautoklaven, Öfen oder Systeme, mit denen UF6 zur Anreicherung
-geleitet wird;
+Speiseautoklaven, Öfen oder Systeme, mit denen UF6 zur Anreicherung geleitet wird;
 
 b.
 
@@ -2081,9 +2074,8 @@ Flüssig-Flüssig-Zentrifugalkontaktoren
 Flüssig-Flüssig-Zentrifugalkontaktoren, speziell ausgelegt oder angefertigt zur
 Anreicherung von Uran durch chemische Austauschverfahren. Solche Kontaktoren
 verwenden Rotation zur Dispersion der organischen und wässrigen Ströme und
-anschliessend die Zentrifugalkraft zur Phasentrennung. Damit sie korrosionsbeständig gegen konzentrierte Salzsäurelösung sind, werden die Extraktoren aus geeigneten Kunststoffen (wie fluorkohlenstoffhaltigen Polymeren) hergestellt, damit
-beschichtet oder glasbeschichtet. Die Stufenverweilzeit der Zentrifugalextraktoren
-ist kurz ausgelegt (30 Sekunden oder weniger).
+anschliessend die Zentrifugalkraft zur Phasentrennung. Damit sie korrosionsbeständig gegen konzentrierte Salzsäurelösung sind, werden die Extraktoren aus geeigneten Kunststoffen (wie fluorkohlenstoffhaltigen Polymeren) hergestellt, damit beschichtet oder glasbeschichtet. Die Stufenverweilzeit der Zentrifugalextraktoren ist
+kurz ausgelegt (30 Sekunden oder weniger).
 
 35
 
@@ -2109,8 +2101,7 @@ geeigneten festen Leiter, beispielsweise Graphit.
 b.
 
 Speziell ausgelegte oder angefertigte Systeme am Produktende der Kaskade
-zur Entnahme von U4+ aus dem organischen Strom, wodurch der Säuregehalt und der Säurezusatz zu den elektrochemischen Reduktionszellen
-geregelt werden.
+zur Entnahme von U4+ aus dem organischen Strom, wodurch der Säuregehalt und der Säurezusatz zu den elektrochemischen Reduktionszellen geregelt werden.
 
 Erläuterung
 Diese Systeme bestehen aus Lösungsmittelextraktionsausrüstungen zum Abtreiben
@@ -2199,8 +2190,8 @@ Ionenaustausch-Rückflusssysteme (Ionenaustausch)
 
 a.
 
-Speziell ausgelegte oder angefertigte chemische oder elektrochemische
-Reduktionssysteme zur Wiederaufbereitung der chemischen Reduktionsmittel, die in Ionenaustausch-Urananreicherungskaskaden benutzt werden.
+Speziell ausgelegte oder angefertigte chemische oder elektrochemische Reduktionssysteme zur Wiederaufbereitung der chemischen Reduktionsmittel,
+die in Ionenaustausch-Urananreicherungskaskaden benutzt werden.
 
 b.
 
@@ -2274,10 +2265,9 @@ Handhabungssysteme für flüssiges Uranmetall (AVLIS)
 Speziell ausgelegte oder angefertigte Handhabungssysteme für geschmolzenes
 Uranmetall oder Uranmetallegierungen, bestehend aus Tiegeln und Kühlvorrichtungen.
 Erläuterung
-Die Tiegel und andere Teile dieses Systems, die in unmittelbaren Kontakt mit
-geschmolzenem Uran oder Uranlegierungen kommen, sind hergestellt aus Materialien mit geeigneter Hitze- und Korrosionsbeständigkeit oder damit beschichtet.
-Geeignete Werkstoff sind Tantal, yttriumoxidbeschichteter Graphit, Graphit
-beschichtet mit anderen Seltenerdoxiden oder Mischungen daraus.
+Die Tiegel und andere Teile dieses Systems, die in unmittelbaren Kontakt mit geschmolzenem Uran oder Uranlegierungen kommen, sind hergestellt aus Materialien
+mit geeigneter Hitze- und Korrosionsbeständigkeit oder damit beschichtet. Geeignete Werkstoff sind Tantal, yttriumoxidbeschichteter Graphit, Graphit beschichtet mit
+anderen Seltenerdoxiden oder Mischungen daraus.
 
 5.7.3
 
@@ -2337,10 +2327,8 @@ hergestellt oder damit beschichtet.
 
 Radialdichtringe (MLIS)
 
-Speziell ausgelegte oder angefertigte Radialdichtringe mit Einlass- und Auslassverbindungen zur Abdichtung der Welle, mit der der Kompressorrotor an den
-Antriebsmotor angeschlossen ist, um die Innenkammer des Kompressors, die mit
-einem UF6-Trägergasgemisch gefüllt ist, zuverlässig gegen das Ausströmen von
-Prozessgas oder das Eindringen von Luft oder Sperrgas abzudichten.
+Speziell ausgelegte oder angefertigte Radialdichtringe mit Einlass- und Auslassverbindungen zur Abdichtung der Welle, mit der der Kompressorrotor an den Antriebsmotor angeschlossen ist, um die Innenkammer des Kompressors, die mit einem
+UF6-Trägergasgemisch gefüllt ist, zuverlässig gegen das Ausströmen von Prozessgas oder das Eindringen von Luft oder Sperrgas abzudichten.
 
 40
 
@@ -2359,8 +2347,7 @@ Mit diesen Systemen wird das gesammelte UF5-Pulver zu UF6 fluoriert und dann in
 einen Produktbehälter geleitet oder in MLIS-Systeme zur zusätzlichen Anreicherung
 eingespeist. Die Fluorierungsreaktion erfolgt entweder im Isotopentrennsystem,
 wobei die Reaktion und die Produktentnahme direkt an den Sammlern stattfinden,
-oder das UF5-Pulver kann zur Fluorierung von den Produktsammlern in einen
-geeigneten Reaktionsbehälter geleitet werden (z.B. Wirbelbettreaktor, Schneckenfördereinrichtung oder Flame Tower). In beiden Fällen werden Ausrüstungen für die
+oder das UF5-Pulver kann zur Fluorierung von den Produktsammlern in einen geeigneten Reaktionsbehälter geleitet werden (z.B. Wirbelbettreaktor, Schneckenfördereinrichtung oder Flame Tower). In beiden Fällen werden Ausrüstungen für die
 Lagerung und den Transfer von Fluor (oder anderen geeigneten Fluorierungsmitteln)
 sowie zum Sammeln und zum Transfer von UF6 verwendet.
 
@@ -2396,8 +2383,7 @@ Speziell ausgelegte oder angefertigte Prozesssysteme oder Ausrüstungen von Anre
 Dazu gehören:
 a.
 
-Speiseautoklaven, Öfen oder Systeme, mit denen UF6 zur Anreicherung
-geleitet wird;
+Speiseautoklaven, Öfen oder Systeme, mit denen UF6 zur Anreicherung geleitet wird;
 
 b.
 
@@ -2567,8 +2553,7 @@ Edelstahl oder Kupfer und geeignet zur Erzeugung eines Ionenstroms von
 
 b.
 
-Ionenkollektoren Ionenkollektorplatten mit zwei oder mehr Schlitzen einschliesslich Sammelbehälter, speziell ausgelegt oder angefertigt zur Bündelung der Ionenstrahlen von angereichertem oder abgereichertem Uran,
-bestehend aus geeigneten Materialien wie Graphit oder Edelstahl.
+Ionenkollektoren Ionenkollektorplatten mit zwei oder mehr Schlitzen einschliesslich Sammelbehälter, speziell ausgelegt oder angefertigt zur Bündelung der Ionenstrahlen von angereichertem oder abgereichertem Uran, bestehend aus geeigneten Materialien wie Graphit oder Edelstahl.
 
 c.
 
@@ -2596,9 +2581,8 @@ des Magnetfelds zwischen nebeneinanderliegenden Isotopentrennern.
 
 Hochspannungsstromversorgung
 
-Speziell ausgelegte oder angefertigte Hochspannungsstromversorgung für Ionenquellen mit allen folgenden Eigenschaften: geeignet für den kontinuierlichen
-Betrieb, Ausgangsspannung 20 000 V oder mehr, Ausgangsstromstärke 1 A oder
-mehr sowie Spannungsstabilisierung besser als 0,01 % über eine Zeitdauer von acht
+Speziell ausgelegte oder angefertigte Hochspannungsstromversorgung für Ionenquellen mit allen folgenden Eigenschaften: geeignet für den kontinuierlichen Betrieb, Ausgangsspannung 20 000 V oder mehr, Ausgangsstromstärke 1 A oder mehr
+sowie Spannungsstabilisierung besser als 0,01 % über eine Zeitdauer von acht
 Stunden.
 
 5.9.3
@@ -2620,8 +2604,7 @@ ausgelegte oder angefertigte Ausrüstung hierfür
 Vorbemerkung
 Schweres Wasser kann durch viele verschiedene Verfahren gewonnen werden. Als
 rentabel haben sich jedoch zwei Verfahren herausgestellt: das SchwefelwasserstoffWasser-Austauschverfahren (GS-Verfahren) und das Ammoniak-WasserstoffAustauschverfahren. Das GS-Verfahren beruht auf dem Austausch von Wasserstoff
-und Deuterium zwischen Wasser und Schwefelwasserstoff in einer Reihe von
-Kolonnen, deren oberer Teil im Betrieb kalt und deren unterer Teil heiss ist. Wasser
+und Deuterium zwischen Wasser und Schwefelwasserstoff in einer Reihe von Kolonnen, deren oberer Teil im Betrieb kalt und deren unterer Teil heiss ist. Wasser
 fliesst von oben nach unten durch die Kolonnen, während das Schwefelwasserstoffgas von unten nach oben zirkuliert. Eine Reihe von Siebplatten trägt zur Mischung
 des Gases und des Wassers bei. Deuterium migriert bei niedrigen Temperaturen zu
 Wasser und bei hohen Temperaturen zu Schwefelwasserstoff. Deuteriumangereichertes Gas oder Wasser wird von den Kolonnen der ersten Stufe an dem
@@ -2651,9 +2634,8 @@ verwendet. Das trifft vor allem auf kleine Anlagen zu, die das GS-Verfahren verw
 beim Ammoniak-Wasserstoff-Austauschverfahren müssen grosse Mengen leicht
 entzündlicher, korrosiver und toxischer Flüssigkeiten bei hohem Druck gehandhabt
 werden. Daher müssen bei der Festlegung von Auslegungs- und Betriebsnormen für
-Anlagen und Ausrüstungen für diese Verfahren die Materialauswahl und die Spezifikationen sorgfältig geprüft werden, um eine lange Betriebsdauer mit hohen
-Sicherheits- und Zuverlässigkeitsstandards sicherzustellen. Die Wahl der Grösse ist
-in erster Linie eine Frage der Rentabilität und des Bedarfs. Daher dürfte der grösste
+Anlagen und Ausrüstungen für diese Verfahren die Materialauswahl und die Spezifikationen sorgfältig geprüft werden, um eine lange Betriebsdauer mit hohen Sicherheits- und Zuverlässigkeitsstandards sicherzustellen. Die Wahl der Grösse ist in
+erster Linie eine Frage der Rentabilität und des Bedarfs. Daher dürfte der grösste
 Teil der Ausrüstung nach den Bedürfnissen der Kunden hergestellt werden.
 Schliesslich wird darauf hingewiesen, dass sowohl beim GS- als auch beim Ammoniak-Wasserstoff-Austauschverfahren Ausrüstungen, die für sich genommen nicht
 speziell zur Erzeugung von schwerem Wasser ausgelegt oder angefertigt sind, zu
@@ -3446,7 +3428,7 @@ Kernmaterialien zu überprüfen. Falls vorhanden, können Auslegungs- und Zusatz
 
 732.12
 
-12
+13
 
 60
 
@@ -3467,7 +3449,7 @@ Anlagen, in denen Kernmaterialien vorhanden sind, die von Safeguardsmassnahmen b
 –
 
 Anlagen, in denen Materialien nach Artikel 1 Absatz 2 Buchstabe b und c
-KEV12 vorhanden sind
+KEV13 vorhanden sind
 
 –
 
@@ -3496,13 +3478,13 @@ Anhang 6
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Safeguardsverordnung vom 18. August 200413 wird aufgehoben.
+Die Safeguardsverordnung vom 18. August 200414 wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…14
+…15
 
-13
 14
+15
 
 [AS 2005 267, 2007 1469 Anhang 4 Ziff. 32 4477 Ziff. IV 20]
 Die Änderungen können unter AS 2012 1703 konsultiert werden.
