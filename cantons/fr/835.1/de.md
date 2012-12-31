@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "835.1"
 title: "Gesetz über die familienergänzenden Tagesbetreuungseinrichtungen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/25616/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/25621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5655"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 9. Juni 2011
 
 über die familienergänzenden
 Tagesbetreuungseinrichtungen (FBG)
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf Artikel 60 Abs. 3 der Verfassung des Kantons Freiburg vom
 16. Mai 2004;
@@ -24,8 +23,10 @@ auf Vorschlag dieser Behörde,
 
 beschliesst:
 Art. 1
+
 Zweck und Ziele
-1 Das Gesetz stellt eine genügende Zahl an familienergänzenden
+
+Das Gesetz stellt eine genügende Zahl an familienergänzenden
 Tagesbetreuungsplätzen sicher, dank denen Familien- und Berufsleben
 besser miteinander vereinbart werden können. Es gewährleistet eine gute
 Betreuung, die für alle finanziell tragbar ist.
@@ -35,8 +36,12 @@ Subventionen.
 3 Bei der Erfüllung der Aufgaben aus diesem Gesetz achten der Staat und
 die Gemeinden auf eine Umsetzung, die den regionalen Besonderheiten und
 dem ermittelten Betreuungsbedarf entspricht.
+1
+
 Art. 2
+
 Geltungsbereich
+
 Dieses Gesetz gilt für Betreuungseinrichtungen, die:
 a) eine familienergänzende Betreuung für Kinder bis zum Ende der
 Primarschulzeit anbieten;
@@ -49,12 +54,10 @@ c) Kinder tagsüber betreuen.
 
 Familienergänzende Tagesbetreuungseinrichtungen – G
 
-Art. 3
-
 835.1
 
+Art. 3
 Vorschulische Betreuung
-
 Kindertagesstätten, Tagesfamilien, Spielgruppen und andere Angebote zur
 Frühförderung von Kindern im Vorschulalter gelten als vorschulische
 Betreuung.
@@ -67,17 +70,12 @@ Spielgruppen und andere Angebote zur Förderung von Kindern im
 Schulalter sowie Mittagstische und Aufgabenhilfen gelten als
 ausserschulische Betreuung.
 Art. 5
-
 Koordination
-
 Die Betreuungszeiten für Schulkinder werden so eingerichtet, dass sie die
 Schulzeiten so gut wie möglich ergänzen.
 Art. 6
-
 Gemeinden
-
 1 Die Gemeinden oder die Gemeindeverbände beurteilen alle 4 Jahre die
-
 Zahl und die Art der Betreuungsplätze, die zur Deckung des
 familienergänzenden Betreuungsbedarfs nötig sind. Sie berücksichtigen
 dabei sowohl die Vereinbarkeit von Familien- und Berufsleben als auch die
@@ -92,6 +90,7 @@ bewilligten Betreuungseinrichtungen oder mit Dachverbänden Verträge ab.
 Die Verträge können alle oder nur einen Teil der anerkannten Plätze einer
 Einrichtung betreffen.
 5 Die Gemeinden können Dritten Aufgaben übertragen.
+
 Art. 7
 
 Staat
@@ -118,7 +117,8 @@ Betreuungseinrichtungen schaffen.
 
 Art. 8
 Elternbeitrag
-1 Die Eltern beteiligen sich entsprechend ihrer wirtschaftlichen
+1 Die
+Eltern beteiligen sich entsprechend ihrer wirtschaftlichen
 Leistungsfähigkeit
 an
 den
@@ -149,11 +149,15 @@ Gemeinden.
 5 Mit seinem Beitrag übernimmt der Staat 10 % der durchschnittlichen
 Kosten der subventionierten Einrichtungen.
 Art. 10
-b) der Arbeitgeber
-1 Die vom Staat unterstützten Einrichtungen erhalten zusätzlich einen
-Beitrag der Arbeitgeber.
+b) der Arbeitgeber und der Selbstständigerwerbenden
+Die vom Staat unterstützten Einrichtungen erhalten zusätzlich einen
+Beitrag der Arbeitgeber und der Selbstständigerwerbenden.
 2 Dieser Beitrag beläuft sich auf 0,4 ‰ der für die Familienzulagen
 massgeblichen Lohnsumme.
+3
+Der Beitrag wird bei den Arbeitgebern und bei den
+Selbstständigerwerbenden eingezogen und dem Staat überwiesen. Der Staat
+1
 
 3
 
@@ -161,10 +165,8 @@ massgeblichen Lohnsumme.
 
 Familienergänzende Tagesbetreuungseinrichtungen – G
 
-3 Er wird bei den Arbeitgebern eingezogen und dem Staat überwiesen. Der
-
-Staat teilt diesen dann nach dem gleichen Verhältnis wie beim staatlichen
-Beitrag unter den Einrichtungen auf.
+teilt diesen dann nach dem gleichen Verhältnis wie beim staatlichen Beitrag
+unter den Einrichtungen auf.
 4 Der Staat bezeichnet als Informationsplattform eine beratende
 Kommission, der Vertreterinnen und Vertreter der Arbeitgeber und des
 Staats angehören.
@@ -176,15 +178,16 @@ c) der Gemeinden
 
 einen finanziellen Beitrag, der die Einführung von degressiven
 Beitragsskalen ermöglicht. Dieser Beitrag deckt die Kosten, die weder von
-den Eltern noch vom Staat, noch von den Arbeitgebern gedeckt werden.
+den Eltern noch vom Staat, den Arbeitgebern oder den
+Selbstständigerwerbenden gedeckt werden.
 2 Für die ausserschulischen Betreuungseinrichtungen leisten die Gemeinden
 einen finanziellen Beitrag, der die Kosten deckt, die nicht von den Eltern
 übernommen werden. Die ausserschulischen Betreuungseinrichtungen
 wenden ebenfalls degressive Beitragsskalen an.
 Art. 12
 Voraussetzungen
-1 Der finanzielle Beitrag des Staates und der Arbeitgeber wird gewährt,
-wenn die Einrichtung:
+1 Der finanzielle Beitrag des Staates, der Arbeitgeber und der
+Selbstständigerwerbenden wird gewährt, wenn die Einrichtung:
 a) einen erwiesenen Bedarf deckt und einer tatsächlichen Nachfrage
 entspricht;
 b) eine Betreuung anbietet, dank der Familien- und Berufsleben der Eltern
@@ -197,8 +200,9 @@ f) von einem Gemeinwesen, einem gemeinnützigen Verein oder einer
 gemeinnützigen Stiftung geführt wird.
 2 Die Direktion definiert den Begriff der finanziellen Tragbarkeit des Tarifs
 mit einem Bezugssystem. Der Höchsttarif darf den kostendeckenden Preis
-der Leistung nach Abzug der Beiträge des Staates und der Arbeitgeber
-nicht übersteigen. Es wird ein Mindestpreis festgelegt.
+der Leistung nach Abzug der Beiträge des Staates, der Arbeitgeber und der
+Selbstständigerwerbenden nicht übersteigen. Es wird ein Mindestpreis
+festgelegt.
 Art. 13
 
 Beitrag für besondere Betreuung
@@ -218,7 +222,6 @@ psychischen
 oder
 
 körperlichen
-
 4
 
 Familienergänzende Tagesbetreuungseinrichtungen – G
@@ -248,6 +251,7 @@ pädagogische Fachpersonal der Betreuungseinrichtungen zur Erfüllung
 seiner Aufgaben braucht, beteiligen. Grundsätzlich gibt er kollektiven
 Weiterbildungsangeboten den Vorzug.
 2 Die Direktion legt die Einzelheiten der Weiterbildung fest.
+
 Art. 16
 
 Rechtsmittel
@@ -274,10 +278,11 @@ Familienergänzende Tagesbetreuungseinrichtungen – G
 
 835.1
 
-4
-
 Die Direktion verwaltet den Fonds und prüft die eingegangenen
 Verpflichtungen.
+
+4
+
 5 Das Finanzinspektorat kontrolliert den Fonds einmal im Jahr.
 1) Heute: Direktion für Gesundheit und Soziales.
 
@@ -304,9 +309,7 @@ Die Gemeinden, die bei Inkrafttreten des vorliegenden Gesetzes noch keine
 Bedarfsabklärung im Sinne von Artikel 6 vorgenommen haben, tun dies
 innert Jahresfrist.
 Art. 20
-
 Aufhebung bisherigen Rechts
-
 Das Gesetz vom 28. September 1995 über die Einrichtungen zur Betreuung
 von Kindern im Vorschulalter (SGF 835.1) wird aufgehoben.
 Art. 21
