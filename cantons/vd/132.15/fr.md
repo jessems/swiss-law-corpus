@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "132.15"
 title: "LOI sur le découpage territorial"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/133446/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/133453/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23776"
 format: "pdf"
 ---
@@ -55,54 +55,45 @@ Vully-les-Lacs.
 2
 Le chef-lieu du district est Payerne.
 Art. 4
-District du Gros-de-Vaud
+District du Gros-de-Vaud 3, 4
 1
 Le district du Gros-de-Vaud comprend les communes de :
-Assens, Bercher, Bettens, Bioley-Orjulaz, Bottens, Boulens, Bournens, Boussens, Bretigny-sur-Morrens,
-Chapelle-sur-Moudon, Correvon, Cugy, Daillens, Denezy, Echallens, Essertines-sur-Yverdon, Etagnières, Fey,
-Froideville, Goumoëns, Jorat-Menthue, Lussery-Villars, Martherenges, Mex, Montilliez, Morrens, Neyruz-sur-Moudon,
-Ogens, Oppens, Oulens-sous-Echallens, Pailly, Penthalaz, Penthaz, Penthéréaz, Peyres-Possens, Poliez-Pittet, Rueyres,
-Saint-Barthélemy, Saint-Cierges, Sullens, Thierrens, Villars-le-Terroir, Vuarrens et Vufflens-la-Ville.
+Assens, Bercher, Bettens, Bioley-Orjulaz, Bottens, Boulens, Bournens, Boussens, Bretigny-sur-Morrens, Cugy,
+Daillens, Echallens, Essertines-sur-Yverdon, Etagnières, Fey, Froideville, Goumoëns, Jorat-Menthue, Lussery-Villars,
+Mex, Montanaire, Montilliez, Morrens, Ogens, Oppens, Oulens-sous-Echallens, Pailly, Penthalaz, Penthaz, Penthéréaz,
+Poliez-Pittet, Rueyres, Saint-Barthélemy, Sullens, Villars-le-Terroir, Vuarrens et Vufflens-la-Ville.
 2
 Le chef-lieu du district est Echallens.
 Art. 5
-District du Jura-Nord vaudois 3
+District du Jura-Nord vaudois3, 4
 1
 Le district du Jura-Nord vaudois comprend les communes de :
 L'Abbaye, L'Abergement, Agiez, Arnex-sur-Orbe, Ballaigues, Baulmes, Bavois, Belmont-sur-Yverdon,
-Bioley-Magnoux, Bofflens, Bonvillars, Bretonnières, Bullet, Chamblon, Champagne, Champvent, Chanéaz,
-Chavannes-le-Chêne, Chavornay, Chêne-Pâquier, Le Chenit, Cheseaux-Noréaz, Les Clées, Concise,
-Corcelles-près-Concise, Corcelles-sur-Chavornay, Cronay, Croy, Cuarny, Démoret, Donneloye, Ependes, Essert-Pittet,
-Essert-sous-Champvent, Fiez, Fontaines-sur-Grandson, Giez, Grandevent, Grandson, Juriens, Le Lieu, Lignerolle,
-Mathod, Mauborget, Molondin, Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens, Orbe, Orges,
-Orzens, Pomy, Prahins, La Praz, Premier, Provence, Rances, Romainmôtier-Envy, Rovray, Sainte-Croix, Sergey,
-Suchy,
-Suscévaz,
-Tévenon,
-Treycovagnes,
-Ursins,
-Valeyres-sous-Montagny,
-Valeyres-sous-Rances,
-Valeyres-sous-Ursins, Vallorbe, Vaulion, Villars-Epeney, Villars-sous-Champvent, Vugelles-La Mothe, Vuiteboeuf,
-Yverdon-les-Bains et Yvonand.
+Bioley-Magnoux, Bofflens, Bonvillars, Bretonnières, Bullet, Chamblon, Champagne, Champvent, Chavannes-le-Chêne,
+Chavornay, Chêne-Pâquier, Le Chenit, Cheseaux-Noréaz, Les Clées, Concise, Corcelles-près-Concise,
+Corcelles-sur-Chavornay, Cronay, Croy, Cuarny, Démoret, Donneloye, Ependes, Essert-Pittet, Essert-sous-Champvent,
+Fiez, Fontaines-sur-Grandson, Giez, Grandevent, Grandson, Juriens, Le Lieu, Lignerolle, Mathod, Mauborget,
+Molondin, Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens, Orbe, Orges, Orzens, Pomy, Prahins, La
+Praz, Premier, Provence, Rances, Romainmôtier-Envy, Rovray, Sainte-Croix, Sergey, Suchy, Suscévaz, Tévenon,
+Treycovagnes, Ursins, Valeyres-sous-Montagny, Valeyres-sous-Rances, Valeyres-sous-Ursins, Vallorbe, Vaulion,
+Villars-Epeney, Villars-sous-Champvent, Vugelles-La Mothe, Vuiteboeuf, Yverdon-les-Bains et Yvonand.
 2
 Le chef-lieu du district est Yverdon-les-Bains.
-
-132.15
-
-L. découpage territorial
-
 Art. 6
 District de Lausanne
 1
 Le district de Lausanne comprend les communes de :
+
+132.15
 2
+
+L. découpage territorial
 
 Cheseaux-sur-Lausanne, Epalinges, Jouxtens-Mézery, Lausanne, Le Mont-sur-Lausanne et Romanel-sur-Lausanne.
 Le chef-lieu du district est Lausanne.
 
 Art. 7
-District de Lavaux-Oron 1
+District de Lavaux-Oron1
 1
 Le district de Lavaux-Oron comprend les communes de :
 Belmont-sur-Lausanne, Bourg-en-Lavaux, Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron, Chexbres, Les Cullayes,
@@ -183,16 +174,15 @@ général ou d'une initiative populaire.
 
 La décision positive du conseil communal ou général ou l'initiative populaire qui a abouti est soumise au vote du corps
 électoral communal.
-
-132.15
-
-Division du territoire
-
 Art. 14
 Procédure au niveau cantonal
 1
 Si le corps électoral communal accepte la demande de rattachement à un autre district, la municipalité la transmet sans
 délai au Conseil d'Etat.
+
+132.15
+
+Division du territoire
 2
 
 Le Conseil d'Etat transmet la demande au Grand Conseil avec son préavis sous la forme d'un projet de modification de la
@@ -238,133 +228,135 @@ Exécution
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1,
 lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Pour information : Le canton compte 339 communes au 1er juillet 2011.
 Entrée en vigueur : 01.09.2006
 
 Tableau des fusions de communes
+Au 1er janvier 2013 le canton compte 318 communes
 Nouvelles communes
 
 Localités des nouvelles communes
 
-Dès le
-
 Donneloye
 
-Donneloye, Gossens et Mézery-près-Donneloye
+*Donneloye, Gossens et Mézery-près-Donneloye
 
 01.01.2008
 
 Assens
 
-Assens et Malapalud
+*Assens et Malapalud
 
 01.01.2009
 
 Aubonne
 
-Aubonne et Pizy
+*Aubonne et Pizy
 
 01.07.2011
 
 Avenches
 
-Avenches et Oleyres
+*Avenches et Oleyres
 
 01.07.2011
 
 Bourg-en-Lavaux
 
-Cully, Epesses, Grandvaux, Riex et Villette
+*Cully, Epesses, Grandvaux, Riex et Villette
 
 01.07.2011
 
 Echichens
 
-Colombier, Echichens, Monnaz et Saint-Saphorin-sur-Morges
+Colombier, *Echichens, Monnaz et Saint-Saphorin-sur-Morges
 
 01.07.2011
 
 Goumoëns
 
-Eclagnens, Goumoens-la-Ville et Goumoens-le-Jux
+Eclagnens, *Goumoens-la-Ville et Goumoëns-le-Jux
 
 01.07.2011
 
 Jorat-Menthue
 
-Montaubion-Chardonney, Peney-le-Jorat, Sottens, Villars-Mendraz et
+Montaubion-Chardonney, Peney-le-Jorat, *Sottens, Villars-Mendraz et
 Villars-Tiercelin
 
 01.07.2011
 
 Lucens
 
-Lucens et Oulens-sur-Lucens
+*Lucens et Oulens-sur-Lucens
 
 01.07.2011
 
 Montilliez
 
-Dommartin, Naz, Poliez-le-Grand et Sugnens
+Dommartin, Naz, *Poliez-le-Grand et Sugnens
 
 01.07.2011
 
 Tévenon
 
-Fontanezier, Romairon, Vaugondry et Villars-Burquin
+Fontanezier, Romairon, Vaugondry et *Villars-Burquin
 
 01.07.2011
 
 Valbroye
 
-Cerniaz, Combremont-le-Grand, Combremont-le-Petit, Granges-prèsMarnand, Marnand, Sassel, Seigneux et Villars-Bramard
+Cerniaz, Combremont-le-Grand, Combremont-le-Petit, *Granges-prèsMarnand, Marnand, Sassel, Seigneux et Villars-Bramard
 
 01.07.2011
 
 Vully-les-Lacs
 
-Bellerive, Chabrey, Constantine, Montmagny, Mur, Vallamand et
-Villars-le-Grand
+*Bellerive (siège administratif à Salavaux), Chabrey, Constantine,
+Montmagny, Mur, Vallamand et Villars-le-Grand
 
 01.07.2011
 
 Yverdon-les-Bains
 
-Gressy et Yverdon-les-Bains
+Gressy et *Yverdon-les-Bains
 
 01.07.2011
 
 Champvent
 
-Champvent, Essert-sous-Champvent et Villars-sous-Champvent
+*Champvent, Essert-sous-Champvent et Villars-sous-Champvent
 
 01.01.2012
 
 Donneloye
 
-Donneloye et Prahins
+*Donneloye et Prahins
 
 01.01.2012
 
 Oron
 
-Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron, Ecoteaux, Oronla-Ville, Oron-le-Châtel, Palézieux, Les Tavernes, Les Thioleyres et
+Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron, Ecoteaux, Oron-laVille, Oron-le-Châtel, *Palézieux, Les Tavernes, Les Thioleyres et
 Vuibroye
 
 01.01.2012
 
 Servion
 
-Les Cullayes et Servion
+Les Cullayes et *Servion
 
 01.01.2012
 
 Montanaire
 
 Chanéaz, Chapelle-sur-Moudon, Correvon, Denezy, Martherenges,
-Neyruz-sur-Moudon, Peyres-Possens, Saint-Cierges et Thierrens
+Neyruz-sur-Moudon, Peyres-Possens, Saint-Cierges et *Thierrens
 
 01.01.2013
+
+*Siège administratif
+
+Dès le
 
 Tableau des modifications ( LDecTer )
 
@@ -396,7 +388,7 @@ ev le 01.09.2006
 
 (RA/FAO 15.08.2006)
 
-ev le 01.07.2011
+ev le 29.06.2011
 
 (RA/FAO 16.04.2010)
 
@@ -411,17 +403,18 @@ Alinéa(s)
 132.15-02
 
 En vigueur le
-
-modif. en
+01.07.2011
 
 Etat
 Modification
+
+modif. en
 
 (RA/FAO 19.02.2010)
 
 historique
 
-ev le 01.07.2011
+ev le 30.06.2011
 
 (RA/FAO 16.04.2010)
 
@@ -436,11 +429,12 @@ Alinéa(s)
 132.15-03
 
 En vigueur le
-
-modif. en
+01.07.2011
 
 Etat
 Modification
+
+modif. en
 
 (RA/FAO 21.06.2011)
 
@@ -452,36 +446,34 @@ ev le 01.07.2011
 
 bloc le 07.06.2011
 Actes liés
+Les modiﬁcations 1,2 et 3 entrent en vigueur au 1er juillet 2011. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
-3
-4
-5
-8
-
 Alinéa(s)
+En vigueur le
+Etat
 1
+Modification
+historique
+3
 1
+Modification
+historique
+4
 1
+Modification
+historique
+5
 1
+Modification
+historique
+8
 
 132.15-04
 
-En vigueur le
-
 modif. en
 
-Etat
-Modification
-Modification
-Modification
-Modification
-
 (RA/FAO 29.06.2012)
-
-historique
-historique
-historique
-historique
 
 ev le 01.01.2013
 
@@ -497,12 +489,44 @@ Alinéa(s)
 1
 1
 
+132.15-05
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 Modification
 
+(RA/FAO 04.12.2012)
+
+historique
+historique
+
+ev le 01.07.2013
+
+(RA/FAO 05.03.2013)
+
+bloc le 20.11.2012
+Actes liés
+Art.
+5
+7
+18
+
+Alinéa(s)
+1
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Abrogation
+
+historique
 historique
 historique
 
@@ -524,15 +548,15 @@ Comm. A :
 
 Art. 18
 
-Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 
-Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
+Loi du 16.05.1989 sur l'exercice des droits politiques (RSV 160.01)
 
 lien vers article
 
 Comm. A :
 
-Loi du 14.06.1803 sur la division du canton en districts ( RSV 132.11)
+Loi du 14.06.1803 sur la division du canton en districts (RSV 132.11)
 
 Comm. B :
 
@@ -541,126 +565,129 @@ Loi du 08.06.1803 sur la division du canton en cercles ( RSV 132.13)
 en vigueur
 
 Tableau des fusions de communes
+Au 1er janvier 2013 le canton compte 318 communes
 Nouvelles communes
 
 Localités des nouvelles communes
 
-Dès le
-
 Donneloye
 
-Donneloye, Gossens et Mézery-près-Donneloye
+*Donneloye, Gossens et Mézery-près-Donneloye
 
 01.01.2008
 
 Assens
 
-Assens et Malapalud
+*Assens et Malapalud
 
 01.01.2009
 
 Aubonne
 
-Aubonne et Pizy
+*Aubonne et Pizy
 
 01.07.2011
 
 Avenches
 
-Avenches et Oleyres
+*Avenches et Oleyres
 
 01.07.2011
 
 Bourg-en-Lavaux
 
-Cully, Epesses, Grandvaux, Riex et Villette
+*Cully, Epesses, Grandvaux, Riex et Villette
 
 01.07.2011
 
 Echichens
 
-Colombier, Echichens, Monnaz et Saint-Saphorin-sur-Morges
+Colombier, *Echichens, Monnaz et Saint-Saphorin-sur-Morges
 
 01.07.2011
 
 Goumoëns
 
-Eclagnens, Goumoens-la-Ville et Goumoens-le-Jux
+Eclagnens, *Goumoens-la-Ville et Goumoëns-le-Jux
 
 01.07.2011
 
 Jorat-Menthue
 
-Montaubion-Chardonney, Peney-le-Jorat, Sottens, Villars-Mendraz et
+Montaubion-Chardonney, Peney-le-Jorat, *Sottens, Villars-Mendraz et
 Villars-Tiercelin
 
 01.07.2011
 
 Lucens
 
-Lucens et Oulens-sur-Lucens
+*Lucens et Oulens-sur-Lucens
 
 01.07.2011
 
 Montilliez
 
-Dommartin, Naz, Poliez-le-Grand et Sugnens
+Dommartin, Naz, *Poliez-le-Grand et Sugnens
 
 01.07.2011
 
 Tévenon
 
-Fontanezier, Romairon, Vaugondry et Villars-Burquin
+Fontanezier, Romairon, Vaugondry et *Villars-Burquin
 
 01.07.2011
 
 Valbroye
 
-Cerniaz, Combremont-le-Grand, Combremont-le-Petit, Granges-prèsMarnand, Marnand, Sassel, Seigneux et Villars-Bramard
+Cerniaz, Combremont-le-Grand, Combremont-le-Petit, *Granges-prèsMarnand, Marnand, Sassel, Seigneux et Villars-Bramard
 
 01.07.2011
 
 Vully-les-Lacs
 
-Bellerive, Chabrey, Constantine, Montmagny, Mur, Vallamand et
-Villars-le-Grand
+*Bellerive (siège administratif à Salavaux), Chabrey, Constantine,
+Montmagny, Mur, Vallamand et Villars-le-Grand
 
 01.07.2011
 
 Yverdon-les-Bains
 
-Gressy et Yverdon-les-Bains
+Gressy et *Yverdon-les-Bains
 
 01.07.2011
 
 Champvent
 
-Champvent, Essert-sous-Champvent et Villars-sous-Champvent
+*Champvent, Essert-sous-Champvent et Villars-sous-Champvent
 
 01.01.2012
 
 Donneloye
 
-Donneloye et Prahins
+*Donneloye et Prahins
 
 01.01.2012
 
 Oron
 
-Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron, Ecoteaux, Oronla-Ville, Oron-le-Châtel, Palézieux, Les Tavernes, Les Thioleyres et
+Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron, Ecoteaux, Oron-laVille, Oron-le-Châtel, *Palézieux, Les Tavernes, Les Thioleyres et
 Vuibroye
 
 01.01.2012
 
 Servion
 
-Les Cullayes et Servion
+Les Cullayes et *Servion
 
 01.01.2012
 
 Montanaire
 
 Chanéaz, Chapelle-sur-Moudon, Correvon, Denezy, Martherenges,
-Neyruz-sur-Moudon, Peyres-Possens, Saint-Cierges et Thierrens
+Neyruz-sur-Moudon, Peyres-Possens, Saint-Cierges et *Thierrens
 
 01.01.2013
+
+*Siège administratif
+
+Dès le
