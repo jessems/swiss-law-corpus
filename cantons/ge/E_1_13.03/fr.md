@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.03"
 title: "Règlement sur l’état civil"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172617/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/172619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31161"
 format: "pdf"
 ---
@@ -146,13 +146,15 @@ données et à la transparence.
 Art. 17 Communications
 1 Outre les communications prescrites par l’ordonnance fédérale sur l’état civil (art. 49 à 56, OEC), les officiers de l’état civil doivent envoyer :
 a) à la direction cantonale de l’état civil :
-1° une copie de la déclaration concernant le nom en cas de mariage à l'étranger; (3)
-2° une photocopie du certificat de capacité matrimoniale; (3)
+1° une copie de la déclaration concernant le nom en cas de mariage à l'étranger, (3)
+2° une photocopie du certificat de capacité matrimoniale, (3)
 3° une communication pour chaque décès survenu dans le canton;
 b) à la direction de l’enregistrement et à la justice de paix, une communication de décès et cela dès la déclaration (art. 256 de la loi générale sur les contributions publiques, du 9
 novembre 1887).
 2 L'office cantonal d'état civil spécialisé est chargé de la communication, à la direction de l'enregistrement et à la justice de paix, des décès survenus dans un autre canton ou à
 l'étranger, en cas de domicile dans le canton et pour autant qu'il en ait connaissance.
+3 Sur demande du Tribunal de protection de l'adulte et de l'enfant, adressée par courriel, l'arrondissement de l'état civil du domicile de la personne concernée lui communique,
+également par courriel et dans les 4 jours ouvrables, l'existence ou l'inexistence d'un mandat pour cause d'inaptitude.(9)
 Art. 18(6) Recours
 Les décisions de l'officier de l'état civil peuvent faire l'objet d'un recours au département dans les 30 jours dès la notification de la décision ou la connaissance de l'acte (art. 90, al. 1,
 OEC et art. 5 de la loi sur l'état civil, du 19 décembre 1953).
@@ -200,9 +202,11 @@ R sur l’état civil
 
 21.12.2011
 03.09.2012
+19.12.2012
 
 29.12.2011
 03.09.2012
+01.01.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4, 8, 18, 19, 20, 23, 26, 27)
@@ -216,3 +220,4 @@ a. : 2/1, 2/4 ( d. : 2/2-3 >> 2/1-2), 13/2e
 a. : 20, 21, 22, 23, 24, 25 ( d. : 26 >> 20), 27 ( d. : 28-29 >> 21-22)
 7. n.t. : 16
 8. n.t. : rectification selon 7C/1, B 2 05 (4)
+9. n. : 17/3
