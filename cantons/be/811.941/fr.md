@@ -1,248 +1,377 @@
 ---
 jurisdiction: "BE"
 number: "811.941"
-title: "Verordnung über die Entschädigungsansätze für Verrichtungen der Tierärzte"
+title: "Verordnung über die Entschädigungsansätze für amtliche Verrichtungen im Rahmen der Tierseuchenbekämpfung"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/105644/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/105657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20160"
 format: "pdf"
 ---
 
+1
+
 811.941
-24 août 1994
 
 Ordonnance
-sur les barèmes des honoraires des vétérinaires (OHV)
-Le Conseil-exécutif du canton de Berne,
-vu l'article 42, alinéa 1 de la loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA) [RS
-455], l'article 59, alinéa 1 de la loi fédérale du 1er juillet 1966 sur les épizooties (LFE) [RS 916.40] ainsi que
-l'article 51, alinéa 1 de la loi cantonale du 16 juin 1997 sur l'agriculture (LCAB) [RSB 910.1], [Teneur du 14.
-1. 2009]
+sur les barèmes des indemnités perçues pour les actes accomplis dans
+le cadre de la lutte contre les épizooties (OHE)
+du 19.12.2012 (état au 01.01.2013)
 
-sur proposition de la Direction de l'économie publique,
+Le Conseil-exécutif du canton de Berne,
+vu l’article 59, alinéa 1 de la loi fédérale du 1 er juillet 1966 sur les épizooties
+(LFE)1) et l’article 51, alinéa 1 de la loi cantonale du 16 juin 1997 sur
+l’agriculture (LCAB)2),
+sur proposition de la Direction de l’économie publique,
 arrête:
-Article premier
-Champ d'application
-La présente ordonnance fixe les barèmes d'après lesquels les vétérinaires peuvent facturer les soins et
-travaux de leur art effectués sur l'ordre du canton.
+Art. 1
+Objet
+1
+La présente ordonnance fixe les barèmes d’après lesquels sont facturés les
+soins et travaux effectués par les vétérinaires et les inspecteurs et inspectrices
+d’abeilles pour la lutte contre les épizooties, sur l’ordre du Service vétérinaire
+cantonal (Svét).
+2
+
+Le Conseil-exécutif peut arrêter des barèmes particuliers lorsque des
+interventions de grande ampleur sont ordonnées dans une région ou dans
+l’ensemble du canton.
 Art. 2
 Principes
-1 Les honoraires sont calculés en fonction de la valeur du point.
-2 La valeur du point est basée sur l'indice suisse des prix à la consommation.
-3 Cette valeur est fixée chaque année par la Direction de l'économie publique, pour le 1er janvier, après
+1
+Les indemnités des vétérinaires et des inspecteurs et inspectrices d’abeilles
+pour les actes accomplis dans le cadre de la lutte contre les épizooties sur
+l’ordre du Svét sont fixées d’après les barèmes en annexe.
+2
 
-consultation de l'Association des vétérinaires bernois.
-4 Sert de base de calcul la valeur indicative du point fixée à 1 franc 29 centimes.
+Les indemnités versées conformément à ces barèmes couvrent tous les frais
+engendrés par les soins et travaux concernés, sous réserve de l’alinéa 3.
+3
 
-Art. 3
-Barèmes
-Les barèmes suivants sont applicables aux prestations vétérinaires: [Teneur du 3. 11. 1999]
-1.Teneur Indemnités horaires et de route
-du 14. 1.
-2009
-2. à
-2.2Abrogés
-le 14. 1.
-2009
-3.Teneur Activités officielles mandatées par le Service vétérinaire
-du 14. 1.
-2009
-Pour les prestations en dehors de l'horaire de travail normal (entre 20 h 00 et 07 h 00, ainsi que le
-dimanche et les jours fériés), il est accordé un supplément de 50 pour cent.
-6. Prestations spéciales
-Points
-1.1 [Teneur du 3. 11. 1999]
+La taxe sur la valeur ajoutée n’est pas incluse dans les barèmes. Les frais de
+médicaments doivent être présentés séparément. Les éventuels frais de port
+ne sont indemnisés que sur présentation d’une facture.
 
-Heure
+1)
 
-110
+RS 916.40
+RSB 910.1
+* Tableaux des modifications à la fin du document
+13-6
+2)
 
-1.2 [Teneur du 3. 11. 1999]
+811.941
 
-Kilomètre
-
-0,6
-
-1.3 [Introduit le 14. 1. 2009]
-
-Soins et travaux par sujet
-
-21
-
-1.4 [Introduit le 14. 1. 2009]
-
-A pied, par heure de marche en
-sus
-
-100
-
-Points
-3.1
-
-Heure
-
-110
-
-3.2
-
-Demi-journée
-
-200
-
-3.3
-
-Journée entière
-
-350
-
-4. [Teneur du 3. 11. 1999]
-
-Certificats et rapports
-
-8–15
-
-5.
-
-Frais de port
-
-selon taxe postale
-
-6.1 [Teneur du 14. 1. 2009]
-
-Prélèvement sanguin
-jusqu'à 50 animaux, par animal
-
-8
-
-dès 51 animaux, par animal
-
-6
-
-taureaux d'élevage, dès 18 mois 12
-6.2
-
-Prélèvement de lait par sujet
-– premier animal
-
-5
-
-– par animal en sus
+2
 
 4
 
-6.3
-
-Prélèvement de lait du troupeau
-
-12
-
-6.4
-
-Echantillon de lait du tank ou de
-la boille
-
+Les visites ordinaires d’exploitations dans la région où exerce le ou la
+vétérinaire ou dans les communes qui lui sont attribuées doivent être facturées
+selon le barème fixé au chiffre 1.1 de l’annexe; dans l’éventualité d’un
+déplacement à pied indispensable, celui-ci peut être indemnisé d’après le
+chiffre 2.3 de l’annexe.
 5
 
-6.5 [Teneur du 14. 1. 2009]
+Les indemnités d’après les barèmes des chiffres 2.1 et 2.2 de l’annexe ne
+peuvent être octroyées que pour des missions vétérinaires requérant un
+investissement de temps exceptionnel ou effectuées dans des conditions
+topographiques difficiles. En cas de réquisition en dehors des heures de travail
+normales (de 20 h à 7 h ainsi que les dimanches et les jours fériés), une
+majoration de 50 pour cent est appliquée à ces barèmes.
+Art. 3
+Réévaluation des barèmes d’indemnisation
+1
+La Direction de l’économie publique réévalue les présents barèmes
+d’indemnisation sur demande de la Société des vétérinaires bernois et soumet,
+le cas échéant, une proposition de modification au Conseil-exécutif.
+Art. 4
+Abrogation d’un acte législatif
+1
+L’ordonnance du 24 août 1994 sur les barèmes des honoraires des
+vétérinaires (OHV) (RSB 811.941) est abrogée.
+Art. 5
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1er janvier 2013.
+2
 
-Soins et travaux en série
+Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
+sur les publications officielles (LPO)1) (publication extraordinaire).
 
-16
+A1 Annexe 1: à l'article 2: Barèmes des indemnités
+Art. A1-1
+1
 
-6.6 [Teneur du 14. 1. 2009]
+CHF
+1.1
+
+1)
+
+RSB 103.1
+
+Taxe de base pour visite
+ordinaire d'une exploitation par
+un ou une vétérinaire (y c.
+indemnités de déplacement,
+horaire et frais de transport)
+
+41.90
+
+3
+
+811.941
+CHF
+
+1.2
+
+Taxes supplémentaires pour
+soins et travaux dans le cadre
+de la visite ordinaire
+
+1.2.1
+
+Certificats et attestations
+d'après formulaires
+
+21.45
+
+1.2.2
+
+Rapports et certificats sur
+mandat spécial
+
+en fonction du temps requis
+
+1.2.3
+
+Prélèvement sanguin
+
+1.2.3.1
+
+premier animal
+
+14.60
+
+1.2.3.2
+
+par animal en sus
+
+8.80
+
+1.2.4
+
+Injections
+
+4.90
+
+1.2.5
+
+Injections lors de campagnes
+de vaccination ou à la chaîne
+
+3.90
+
+1.2.6
+
+Prélèvement de lait par sujet
+
+7.80
+
+1.2.7
+
+Echantillon de lait du tank ou
+de la boille
+
+4.90
+
+1.2.8
 
 Echantillons cutanés d'oreilles
 BVD
 
-8
+11.50
 
-6.7 [Teneur du 14. 1. 2009]
+1.2.9
 
 Prélèvement cutané/biopsie
 cutanée
 
-6
+8.60
 
-6.8 [Anciens chiffres 6.5 à 6.9
+1.2.10
 
-Prélèvement d'arrière-faix
+Prélèvement d'arrière-faix en
+cas d'avortement
 
-11
+16.60
 
-deviennent les chiffres 6.8 à 6.12]
+1.2.11
 
-6.9
+Prélèvement de matières
+fécales/frottis anaux
 
-Prélèvement de matières fécales
-ou de frottis anaux
-– premier animal
+1.2.11.1
 
-6
+premier animal
 
-– par animal en sus
+8.60
+
+1.2.11.2
+
+par animal en sus
+
+7.20
+
+811.941
+
+4
+CHF
+
+2.
+
+Autre mandat vétérinaire
+ordonné par le Svét, dans la
+limite du plafond des coûts
+convenu
+
+2.1
+
+Par heure de travail
+
+2.2
+
+Frais de transport par kilomètre 0.68
+
+2.3
+
+Déplacement à pied, par heure 143.30
+
+3.
+
+Participation à des cours et
+manifestations vétérinaires
+
+3.1
+
+Demi-journée
+
+287.60
+
+3.2
+
+Journée entière
+
+502.00
+
+4.
+
+Indemnités pour l'inspection
+des ruchers
+
+4.1
+
+Frais de transport, par
+kilomètre
+
+0.70
+
+4.2
+
+Indemnité par heure de travail
+(séances, assainissements,
+etc.)
+
+30.00
+
+4.3
+
+Participation à des cours et
+manifestations, par journée
+
+240.00
+
+4.4
+
+Taxe de base par visite
+ordinaire
+
+25.00
+
+4.5
+
+Contrôle des colonies, par
+colonie
+
+10.00
+
+4.6
+
+Contrôle périodique des
+ruchers, par ruche
+
+40.00
+
+4.7
+
+Prélèvement sur une abeille/un 6.00
+rayon, par échantillon
+
+158.00
 
 5
+Berne, le 19 décembre 2012
 
-– matières fécales du troupeau
+811.941
+Au nom du Conseil-exécutif,
+le président: Rickenbacher
+le chancelier: Nuspliger
 
-10
+811.941
 
-– frottis du troupeau
+6
 
-10
+Tableau des modifications par date de décision
+Décision
+19.12.2012
 
-6.10
+Entrée en
+vigueur
+01.01.2013
 
-Tuberculinisation contrôle
-compris
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+
+première version
+
+13-6
 
 7
 
-6.11
+811.941
 
-Injection
+Tableau des modifications par disposition
+Elément
 
-3
+Décision
 
-6.12
+Texte législatif
 
-Autopsie
+19.12.2012
 
-25–70
+Entrée en
+vigueur
+01.01.2013
 
-6.13 [Ancien chiffre 6.11]
+Modification
 
-Euthanasie de grands animaux
+Référence ROB
 
-25
+première version
 
-7. [Introduit le 23. 5. 2007]
-
-Examen du comportement de
-chiens, par heure
-
-110
-
-Art. 4
-Abrogation d'un texte législatif
-L'ordonnance du 9 janvier 1985 sur les honoraires des vétérinaires est abrogée.
-Art. 5
-Entrée en vigueur
-La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier 1994.
-
-Berne, 24 août 1994
-Au nom du Conseil-exécutif,
-le président: Annoni
-le chancelier: Nuspliger
-Appendice
-24.8.1994 O
-ROB 94–87; en vigueur dès le 1. 1. 1994
-Modifications
-3.11.1999 O
-ROB 99–96 (art. 33); O cantonale sur les épizooties; en vigueur dès le 1. 1. 2000
-23.5.2007 Oi
-ROB 07–68 (II.); O portant introduction de la législation fédérale sur la protection des animaux (de durée
-limitée; OiPA); en vigueur dès le 1. 8. 2007
-14.1.2009 O
-ROB 09–17 (II.); O cantonale sur les épizooties (OCE); en vigueur dès le 1. 4. 2009
+13-6

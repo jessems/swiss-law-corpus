@@ -1,274 +1,348 @@
 ---
 jurisdiction: "BE"
 number: "811.941"
-title: "Verordnung über die Entschädigungsansätze für Verrichtungen der Tierärzte"
+title: "Verordnung über die Entschädigungsansätze für amtliche Verrichtungen im Rahmen der Tierseuchenbekämpfung"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/105644/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/105657/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20160"
 format: "pdf"
 ---
 
+1
+
 811.941
-24. August 1994
 
 Verordnung
-über die Entschädigungsansätze für Verrichtungen der Tierärzte
-(ETV)
-Der Regierungsrat des Kantons Bern,
-gestützt auf die Artikel 59 Absatz 1 des eidgenössischen Tierseuchengesetzes vom 1. Juli 1966 (TSG [SR
-916.40]), Artikel 32 Absatz 1 und Artikel 295 Absatz 2 der eidgenössischen Tierseuchenverordnung vom
-27. Juni 1995 (TSV [SR 916.401]), Artikel 40 Absatz 4 der eidgenössischen Verordnung vom 23. Juni 2004
-über die Entsorgung von tierischen Nebenprodukten (VTNP [SR 916.441.22]), Artikel 36 Absatz 1 des
-Gesetzes vom 18. Juni 2003 über die Abfälle (Abfallgesetz, AbfG [BSG 822.1]) sowie Artikel 12 Absatz 3
-und Artikel 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 (KLwG [BSG 910.1]), [Ingress
-Fassung vom 14. 1. 2009]
+über die Entschädigungsansätze für amtliche Verrichtungen im Rahmen
+der Tierseuchenbekämpfung (ETV)
+vom 19.12.2012 (Stand 01.01.2013)
 
+Der Regierungsrat des Kantons Bern,
+gestützt auf Artikel 59 Absatz 1 des eidgenössischen Tierseuchengesetzes
+vom 1. Juli 1966 (TSG)1) und Artikel 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 (KLwG)2),
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
 Art. 1
-Geltungsbereich
-Diese Verordnung bestimmt, nach welchen Ansätzen die tierärztlichen Verrichtungen im Auftrag des
-Kantons entschädigt werden.
+Gegenstand
+1
+Diese Verordnung regelt die Entschädigung der Tierärztinnen und Tierärzte
+sowie der Bieneninspektorinnen und Bieneninspektoren für amtliche Verrichtungen im Rahmen von Aufträgen des kantonalen Veterinärdienstes (VeD) bei
+der Tierseuchenbekämpfung.
+2
+
+Werden grossräumige Interventionen in einer Region oder im Kanton angeordnet, kann der Regierungsrat besondere Ansätze beschliessen.
 Art. 2
 Grundsätze
-1 Die Entschädigung erfolgt nach Taxpunktwerten.
-2 Der jeweilige Taxpunktwert basiert auf dem Landesindex der Konsumentenpreise.
-3 Er wird jeweils auf den 1. Januar von der Volkswirtschaftsdirektion nach Anhörung des Vereins
+1
+Die Entschädigungen der Tierärztinnen und Tierärzte sowie der Bieneninspektorinnen und Bieneninspektoren für amtliche Verrichtungen im Rahmen
+von Aufträgen des VeD werden nach den Ansätzen im Anhang festgelegt.
+2
 
-Bernischer Tierärzte festgelegt.
-4 Als Basis gilt ein Taxpunktwert von 1 Franken 29 Rappen.
+Mit den Entschädigungen gemäss diesen Ansätzen gilt unter Vorbehalt von
+Absatz 3 der gesamte Aufwand für die betreffenden Verrichtungen als abgegolten.
+3
 
-Art. 3
-Tarife
-Für die tierärztlichen Verrichtungen gelten folgende Tarife:
-1.
+Die Mehrwertsteuer ist in den Ansätzen nicht berücksichtigt. Aufwendungen
+für Medikamente müssen separat ausgewiesen werden. Ein Portoaufwand wird
+nur aufgrund von Rechnungsbelegen vergütet.
 
-Zeit- und Wegentschädigungen
+1)
 
-Taxpunkte
+SR 916.40
+BSG 910.1
+* Änderungstabellen am Schluss des Erlasses
+13-6
+2)
 
-[Titel Fassung vom 14. 1. 2009]
+811.941
 
-1.1. [Fassung vom 3. 11. 1999]
-
-Stunde
-
-110
-
-1.2. [Fassung vom 3. 11. 1999 .]
-
-Kilometer
-
-0,6
-
-1.3. [Eingefügt am 14. 1. 2009]
-
-Einzelverrichtung
-
-21
-
-1.4. [Eingefügt am 14. 1. 2009]
-
-Marschzeit pro Stunde zusätzlich 100
-
-2. bis 2.2.
-
-... [Aufgehoben am 14. 1. 2009]
-
-3. [Fassung vom 3. 11. 1999]
-
-Amtliche Tätigkeiten im Auftrag
-des Veterinärdienstes [Titel
-Fassung vom 14. 1. 2009]
-
-3.1.
-
-Stunde
-
-110
-
-3.2.
-
-Halbtag
-
-200
-
-3.3.
-
-Ganztag
-
-350
-
-Bei Beanspruchung ausserhalb
-der ordentlichen Arbeitszeit
-(20.00 bis 07.00 Uhr sowie an
-Sonn- und Feiertagen) wird ein
-Zuschlag von 50 Prozent
-gewährt.
-4. [Fassung vom 3. 11. 1999]
-
-Zeugnisse und Berichte
-
-8–15
-
-5.
-
-Porto
-
-nach Aufwand
-
-6.
-
-Spezielle Verrichtungen [Ziffer 6
-Fassung vom 14. 1. 2009]
-
-6.1.
-
-6.2.
-
-Blutentnahme
-–
-
-bis 50 Tiere, pro Tier
-
-8
-
-–
-
-ab 51 Tiere, pro Tier
-
-6
-
-–
-
-Zuchtstiere ab 18 Monaten
-
-12
-
-Einzelmilchprobe
-–
-
-erstes Tier
-
-5
-
-–
-
-jedes weitere
+2
 
 4
 
-6.3.
-
-Sammelmilchprobe
-
-12
-
-6.4.
-
-Tank- oder Kannenmilchprobe
-
+Reguläre Betriebsbesuche innerhalb des Praxisgebietes oder der zugeteilten
+Gemeinden sind mit dem Ansatz nach Ziffer 1.1 des Anhangs in Rechnung zu
+stellen; die allenfalls erforderliche Marschzeit wird zusätzlich nach Ziffer 2.3
+des Anhangs abgegolten.
 5
 
-6.5.
+Entschädigungen nach den Ansätzen gemäss den Ziffern 2.1 und 2.2 des Anhangs können nur für tierärztliche Aufträge ausgerichtet werden, die aussergewöhnlich zeitaufwendig sind oder unter erschwerten topografischen Bedingungen ausgeführt werden. Bei Beanspruchung ausserhalb der ordentlichen
+Arbeitszeit (20.00 bis 7.00 Uhr sowie an Sonn- und Feiertagen) kann ein Zu schlag von 50 Prozent dieser Ansätze gewährt werden.
+Art. 3
+Überprüfung der Entschädigungsansätze
+1
+Die Volkswirtschaftsdirektion überprüft die Entschädigungsansätze auf Antrag
+des Vereins Bernischer Tierärztinnen und Tierärzte und stellt gegebenenfalls
+dem Regierungsrat einen Änderungsantrag.
+Art. 4
+Aufhebung eines Erlasses
+1
+Die Verordnung vom 24. August 1994 über die Entschädigungsansätze für
+Verrichtungen der Tierärzte (ETV) (BSG 811.941) wird aufgehoben.
+Art. 5
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+2
 
-Reihenverrichtungen
+Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
+Januar 1993 (PuG1)) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
-16
+A1 Anhang 1: Zu Artikel 2: Ansätze für die Entschädigung
+amtlicher Verrichtungen
+Art. A1-1
+1
 
-6.6.
+CHF
+1.
 
-Ohrstanzproben BVD
+1)
 
-8
+Entschädigungen für reguläre
+tierärztliche Betriebsbesuche
 
-6.7.
-
-Geschabsel/Hautbiopsie
-
-6
-
-6.8.
-
-Nachgeburtsentnahme
-
-11
-
-6.9.
-
-Kotentnahme/Tupferproben
-–
-
-erstes Tier
-
-6
-
-–
-
-jedes weitere
-
-5
-
-–
-
-Sammelkotproben
-
-10
-
-–
-
-Schlepptupfer
-
-10
-
-6.10.
-
-Tuberkulinisierung inkl. Kontrolle 7
-
-6.11.
-
-Injektion
+BSG 103.1
 
 3
 
-6.12.
+811.941
+CHF
 
-Sektion
+1.1
 
-25–70
+Grundtaxe pro regulären
+Betriebsbesuch (inkl. Wegentschädigung, Zeit und Fahrspesen)
 
-6.13.
+41.90
 
-Euthanasie Grosstiere
+1.2
 
-25
+Zusatztaxen für Verrichtungen
+im Rahmen der regulären
+Betriebsbesuche
 
-7. [Eingefügt am 23. 5. 2007]
+1.2.1
 
-Verhaltensüberprüfung von
-Hunden pro Stunde
+Zeugnisse und Bestätigungen
+nach Formularvorlagen
 
-110
+21.45
 
-Art. 4
-Aufhebung eines Erlasses
-Die Verordnung vom 9. Januar 1985 über die Gebühren der Tierärzte wird aufgehoben.
-Art. 5
-Inkrafttreten
-Diese Verordnung tritt rückwirkend auf den 1. Januar 1994 in Kraft.
-Bern, 24. August 1994
+1.2.2
 
+Berichte und Zeugnisse gemäss Spezialauftrag
+
+nach Zeitaufwand
+
+1.2.3
+
+Blutentnahmen
+
+1.2.3.1
+
+erstes Tier
+
+14.60
+
+1.2.3.2
+
+jedes weitere Tier
+
+8.80
+
+1.2.4
+
+Injektionen
+
+4.90
+
+1.2.5
+
+Injektionen bei Impfkampagnen, Reihenimpfungen
+
+3.90
+
+1.2.6
+
+Einzelmilchproben
+
+7.80
+
+1.2.7
+
+Tank- oder Kannenmilchproben 4.90
+
+1.2.8
+
+Ohrstanzproben BVD
+
+11.50
+
+1.2.9
+
+Geschabsel/Hautbiopsie
+
+8.60
+
+1.2.10
+
+Probenahme von Nachgeburt
+anlässlich eines Abortes
+
+16.60
+
+1.2.11
+
+Kotentnahme/Tupferproben
+
+1.2.11.1
+
+erstes Tier
+
+8.60
+
+1.2.11.2
+
+jedes weitere Tier
+
+7.20
+
+811.941
+
+4
+CHF
+
+2.
+
+Entschädigungen für andere
+tierärztliche Aufträge des VeD,
+bis zum vereinbarten Kostendach
+
+2.1
+
+je Arbeitsstunde
+
+158.00
+
+2.2
+
+Fahrspesen, je Kilometer
+
+0.68
+
+2.3
+
+Marschzeit, pro Stunde
+
+143.30
+
+3.
+
+Tierärztliche Kurs- und Veranstaltungsbesuche
+
+3.1
+
+halbtägig
+
+287.60
+
+3.2
+
+ganztägig
+
+502.00
+
+4.
+
+Entschädigungen für die Bieneninspektionstätigkeit
+
+4.1
+
+Fahrspesen, je Kilometer
+
+0.70
+
+4.2
+
+Entschädigung je Arbeitsstunde (Sitzungen, Sanierungen
+usw.)
+
+30.00
+
+4.3
+
+Kurs- und Veranstaltungsbesu- 240.00
+che, pro Tag
+
+4.4
+
+Grundtaxe pro regulären
+Betriebsbesuch
+
+25.00
+
+4.5
+
+Völkerkontrolle, pro Volk
+
+10.00
+
+4.6
+
+Periodische Standkontrolle, pro 40.00
+Stand
+
+4.7
+
+Bienen-/Wabenprobe, pro Probe
+
+6.00
+
+5
+Bern, 19. Dezember 2012
+
+811.941
 Im Namen des Regierungsrates
-Der Präsident: Annoni
+Der Präsident: Rickenbacher
 Der Staatsschreiber: Nuspliger
-Anhang
-24.8.1994 V
-BAG 94–87, in Kraft am 1. 1. 1994
-Änderungen
-3.11.1999 V
-Kantonale Tierseuchenverordnung, BAG 99–96 (Art. 33), in Kraft am 1. 1. 2000
-23.5.2007 EV
-zur eidgenössischen Tierschutzgesetzgebung, BAG 07–68 (II.), in Kraft am 1. 8. 2007
-14.1.2009 V
-Kantonale Tierseuchenverordnung, BAG 09–17 (II.), in Kraft am 1. 4. 2009
+
+811.941
+
+6
+
+Änderungstabelle - nach Beschluss
+Beschluss
+19.12.2012
+
+Inkrafttreten
+01.01.2013
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+13-6
+
+7
+
+811.941
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+19.12.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+13-6
