@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/77042/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/77043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif
-KRB vom 24. Oktober 1979 (Stand 1. Januar 2012)
+KRB vom 24. Oktober 1979 (Stand 1. Januar 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 371 des Gesetzes über die Einführung des Schweizerischen
@@ -459,102 +459,82 @@ b) des Regierungsrates
 500-3'000
 100-1'000
 
+§ 22octies.10)
+Verfügungen über medizinische Staatshaftung nach
+§§ 19bis ff. des Spitalgesetzes (SpiG) vom 12. Mai 200411)
+
+100-5'000
+
 1
 
+________________
+
+1
+
+§§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
+2010.
+2
+) BGS 127.10.
+3
+) §§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
+2010.
+4
+) § 22quinquies Absatz 2 angefügt am 6. Juli 2005.
+5
+) § 22quinquies Absatz 3 angefügt am 10. März 2010.
+6
+) § 22quinquies Absatz 4 angefügt am 10. März 2010.
+7
+) § 22sexies Fassung vom 10. März 2010.
+8
+) §§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
+2010.
+9
+) §§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
+2010.
+10
+) § 22octies eingefügt am 29. August 2012.
+11)
+BGS 817.11.
+)
+
+7
+
+615.11
 2. Staatsarchiv
 Franken
 § 23.
 1
-...10)
+...1)
 2
 Archivalische und genealogische Nachforschungen
 3
 Abschriften, Übersetzungen, Transkriptionen sowie deren
 Bescheinigungen oder Beglaubigungen
 4-5
-...13)
+...4)
 
-50-5'00011)
-50-5'00012)
-
-________________
-
-1
-
-)
-
-2
-
-)
-)
-
-3
-
-4
-
-)
-)
-)
-7
-)
-8
-)
-5
-6
-
-9
-
-)
-
-10
-
-)
-)
-)
-13
-)
-11
-12
-
-§§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
-2010.
-BGS 127.10.
-§§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
-2010.
-§ 22quinquies Absatz 2 angefügt am 6. Juli 2005.
-§ 22quinquies Absatz 3 angefügt am 10. März 2010.
-§ 22quinquies Absatz 4 angefügt am 10. März 2010.
-§ 22sexies Fassung vom 10. März 2010.
-§§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
-2010.
-§§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
-2010.
-§ 23 Absatz 1 aufgehoben am 25. Januar 2006 Archivgesetz.
-§ 23 Absatz 2 Gebührenrahmen vom 25. Januar 2006 Archivgesetz.
-§ 23 Absatz 3 Gebührenrahmen vom 25. Januar 2006 Archivgesetz.
-§ 23 Absätze 4-5 aufgehoben am 25. Januar 2006 Archivgesetz.
-
-7
-
-615.11
+50-5'0002)
+50-5'0003)
 Franken
+
 6
 
-Rückvergrösserung ab Mikrofilmlesegerät1)
+Rückvergrösserung ab Mikrofilmlesegerät5)
 a) Format A4
 b) Format A3
 7
-Reproduktion von Archivgut2)
+Reproduktion von Archivgut6)
 8
 Ausleihe von Archivgut zu Ausstellungszwecken (pro
-Stück)3)
+Stück)7)
 
 1.50
 2
 30
 10-100
 
-3. Finanzdepartement4)
+3. Finanzdepartement8)
 Franken
 § 24.
 Untersuchungsmassnahmen der Steuerbehörden im Einspracheverfahren
@@ -570,8 +550,40 @@ Katasterschätzung
 
 300-1'500
 
-§ 26.
+________________
+
 1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+8
+)
+2
+3
+
+8
+
+§ 23 Absatz 1 aufgehoben am 25. Januar 2006 Archivgesetz.
+§ 23 Absatz 2 Gebührenrahmen vom 25. Januar 2006 Archivgesetz.
+§ 23 Absatz 3 Gebührenrahmen vom 25. Januar 2006 Archivgesetz.
+§ 23 Absätze 4-5 aufgehoben am 25. Januar 2006 Archivgesetz.
+§ 23 Absatz 6 eingefügt am 24. Oktober 1990.
+§ 23 Absatz 7 angefügt am 25. Januar 2006 Archivgesetz.
+§ 23 Absatz 8 angefügt am 25. Januar 2006 Archivgesetz.
+Neue Departementsbezeichnung ab 1. August 2000.
+
+615.11
+Franken
+§ 26.
 Beschwerdeentscheid der Verwaltungskommission der Solothurnischen Gebäudeversicherung (SGV)
 2
 Verkehrswertschätzung von Grundstücken durch eine
@@ -582,32 +594,13 @@ Patentprüfung für Kaminfeger
 Bewilligung zur berufsmässigen Ausführung von Gebäudeblitzschutzvorrichtungen
 5
 Die Gebühren nach § 26 gehen an die SGV.
-
-________________
-
 1
-
-)
-)
-)
-4
-)
-2
-3
-
-8
-
-§ 23 Absatz 6 eingefügt am 24. Oktober 1990.
-§ 23 Absatz 7 angefügt am 25. Januar 2006 Archivgesetz.
-§ 23 Absatz 8 angefügt am 25. Januar 2006 Archivgesetz.
-Neue Departementsbezeichnung ab 1. August 2000.
 
 50-2'000
 300-1'500
 400
 100
 
-615.11
 4. Forst-Departement1)
 Franken
 § 27.2) Bewilligungen im Waldbereich
@@ -654,7 +647,28 @@ c) Benützung von Planungsgrundlagen
 100-500
 100-2'000
 
-§ 28.5) Fischereibewilligungen
+________________
+
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+Heute Kantonsforstamt, Volkswirtschaftsdepartement.
+§ 27 Fassung vom 16. Dezember 1998.
+§ 27bis eingefügt am 16. Dezember 1998.
+§ 27ter Fassung vom 16. Dezember 1998.
+
+9
+
+615.11
+Franken
+§ 28.1) Fischereibewilligungen
 1
 Patente
 a) Jahrespatent
@@ -665,40 +679,7 @@ Jugendpatente
 a) Jahrespatent
 b) Wochenpatent
 c) Tagespatent
-
-140
-80
-20
-50
-30
-15
-
-________________
-
-1
-
-)
-)
-)
-4
-)
-5
-)
-2
 3
-
-Heute Kantonsforstamt, Volkswirtschaftsdepartement.
-§ 27 Fassung vom 16. Dezember 1998.
-§ 27bis eingefügt am 16. Dezember 1998.
-§ 27ter Fassung vom 16. Dezember 1998.
-§ 28 Fassung vom 12. März 2008.
-
-9
-
-615.11
-Franken
-3
-
 Für Personen mit Wohnsitz ausserhalb des Kantons Solothurn kann ein Zuschlag auf die Patentgebühren von bis zu
 100% erhoben werden.
 4
@@ -707,7 +688,7 @@ a) Bewilligungen für den Fang von Krebsen und Fischnährtieren
 b) Laichfischenfangbewilligungen
 c) Sonderfangbewilligungen
 d) Einsatzbewilligungen für Elektrofischfanggeräte
-§ 28bis.1) Weitere Gebühren im Fischereibereich
+§ 28bis.2) Weitere Gebühren im Fischereibereich
 1
 Prüfungsgebühren für die Fischerei- und die Elektrofisch
 fangprüfung
@@ -719,29 +700,19 @@ Ausstellen, Ändern und Aufheben des Pachtvertrages für
 Fischereigewässer
 4
 Bewilligungen für technische Eingriffe in Gewässer
-§ 29.2)
+§ 29.3)
 1
 Jägerprüfung
 2
 Wiederholung der praktischen oder der theoretischen Jägerprüfung
 3
 Duplikate für Prüfungsausweise
-§ 29bis.3) Jagdpass
+§ 29bis.4) Jagdpass
 1
 Ausstellen eines Jagdpasses
 a) für Jagdpächter mit Wohnsitz im Kanton
 b) für Jagdpächter mit Wohnsitz ausserhalb des Kantons
 c) für Jagdaufseher
-d) für Jagdgäste mit Wohnsitz im Kanton
-pro Jahr
-pro Woche
-pro Tag
-e) für Jagdgäste mit Wohnsitz ausserhalb des Kantons
-pro Jahr
-pro Woche
-pro Tag
-f) Dazu kommen die Auslagen für das Passformular und die
-Passkarte.
 
 ________________
 
@@ -749,15 +720,25 @@ ________________
 
 )
 )
-3
+)
+4
 )
 2
+3
 
 10
 
+§ 28 Fassung vom 12. März 2008.
 § 28bis Fassung vom 12. März 2008.
 § 29 Fassung vom 16. Dezember 1998.
 § 29bis eingefügt am 16. Dezember 1998.
+
+140
+80
+20
+50
+30
+15
 
 50-250
 50-250
@@ -776,17 +757,20 @@ ________________
 80
 160
 80
-160
-50
-20
-250
-80
-30
 
 615.11
 Franken
+d) für Jagdgäste mit Wohnsitz im Kanton
+pro Jahr
+pro Woche
+pro Tag
+e) für Jagdgäste mit Wohnsitz ausserhalb des Kantons
+pro Jahr
+pro Woche
+pro Tag
+f) Dazu kommen die Auslagen für das Passformular und die
+Passkarte.
 2
-
 Zuschlag für Wildschäden für Jagdgäste
 a) mit Wohnsitz im Kanton
 pro Jahr
@@ -820,10 +804,13 @@ Prüfungsgebühr für Schweisshunde
 Mitberichte im Bereich Wildschutz und Lebensraumerhaltung
 4
 Verfügung des Departementes betreffend Wildschaden
-§ 30.3) Mahngebühren im Wald-, Jagd- und Fischereibereich
-Mahngebühren
-§ 30bis.4)
-Andere wald-, jagd- und fischereirechtliche Verfügungen
+
+160
+50
+20
+250
+80
+30
 
 60
 20
@@ -846,88 +833,77 @@ Andere wald-, jagd- und fischereirechtliche Verfügungen
 50-5'000
 100-2'000
 
-50
-
-50-1'000
-
 ________________
 
 1
 
 )
 )
-3
-)
-4
-)
+
 2
 
 § 29ter eingefügt am 16. Dezember 1998.
 § 29quater eingefügt am 16. Dezember 1998.
-§ 30 Fassung vom 16. Dezember 1998.
-§ 30bis eingefügt am 16. Dezember 1998.
 
 11
 
 615.11
 Franken
-§ 30ter.1)
+§ 30.1) Mahngebühren im Wald-, Jagd- und Fischereibereich
+Mahngebühren
+
+50
+
+§ 30bis.2)
+Andere wald-, jagd- und fischereirechtliche Verfügungen
+
+50-1'000
+
+§ 30ter.3)
 Auslagen für forst-, jagd- und fischereitechnische Massnahmen, die durch Dritte verursacht oder in Auftrag gegeben
 werden
 
 50-15'000
 
-5. Departement des Innern
+5. Soziale Sicherheit4)
 § 31.
-1
 Bewilligung zur Bildung einer neuen Gemeinde und Genehmigung von Gebietsveränderungen (Grenzbereinigung
-oder Änderung im Bestand), soweit damit nicht ein Gemeindezusammenschluss bezweckt wird2)
+oder Änderung im Bestand), soweit damit nicht ein Gemeindezusammenschluss bezweckt wird5)
 2
-Revisionsbeanstandungen, Untersuchungen bei Unordnung und gesetzwidrigen Zuständen in Gemeinden3)
+Revisionsbeanstandungen, Untersuchungen bei Unordnung und gesetzwidrigen Zuständen in Gemeinden6)
 3
-Entzug der Selbstverwaltung4)
+Entzug der Selbstverwaltung7)
 
 200-10'000
 1'000-10'000
 
-§ 32.5)
+§ 32.8)
 Genehmigung der Formulare für Mietzinserhöhungen und
 Kündigungen
 
 50-200
 
-§ 33.
-Anerkennung eines Bankinstitutes zur Anlage von Mündelgeldern und Aufhebung der Anerkennung
-
-200
-
-§ 34.6)
-Verfügungen im Zusammenhang mit der Aufnahme von
-Pflegekindern nach § 92 EGZGB
-
-50-1'000
-
-§ 35.
 1
-Bewilligung zur Eröffnung oder Erweiterung eines Friedhofes
-2
-Bewilligung zur vorzeitigen Exhumierung
 
-100-1'000
-50-200
+1'000-10'000
 
-§ 35bis.7)
-1
-Betriebsbewilligung für Alters- und Pflegeheime
-2
-Anerkennung von Heimen nach der Jugendheimgesetzgebung
+§ 33.9)
+Bewilligung nach dem Sterilisationsgesetz10)
+
+100-1‘000
+
+§ 34.11)
+Bewilligung zur Aufnahme von Kindern zur Pflege oder zur
+Adoption
+
+100-1‘000
+
 ________________
 
 1
 
 )
 )
-3
 )
 4
 )
@@ -937,30 +913,143 @@ ________________
 )
 7
 )
-2
+8
+)
+9
+)
 
-12
-
+§ 30 Fassung vom 16. Dezember 1998.
+§ 30bis eingefügt am 16. Dezember 1998.
 § 30ter eingefügt am 16. Dezember 1998.
+Titel 5. Fassung vom 25. Januar 2012.
 § 31 Absatz 1 Fassung vom 26. Januar 2005.
 § 31 Absatz 2 Fassung vom 26. Januar 2005.
 § 31 Absatz 3 Fassung vom 26. Januar 2005.
 § 32 Fassung vom 4. Dezember 1991; GS 92, 267.
-§ 34 Fassung vom 16. März 2004.
-§ 35bis eingefügt am 4. Dezember 1991.
+§ 33 Fassung vom 25. Januar 2012.
+10
+) SR 211.111.1.
+11
+) § 34 Fassung vom 25. Januar 2012.
+2
+3
 
-1'000-10'000
-
-200-2'000
-200-2'000
+12
 
 615.11
-§§ 35ter-35quater...1)
-6. Volkswirtschaftsdepartement2)
+Franken
+§ 35.1)
+Betriebs- und Taxbewilligungen nach der Sozialgesetzgebung, insbesondere für ambulante, teilstationäre und stationäre Institutionen in den Bereichen Kinder- und Jugendbetreuung, Alter, Sucht, Behinderung, Pflege sowie soziale
+Notlagen
+
+100-1'000
+
+§ 35bis.2)
+Vollstreckungen von Verfügungen, Entscheiden oder Urteilen
+
+300-3‘000
+
+§ 35ter.3)
+Beglaubigung oder Einholen einer auswärtigen Beglaubigung
+
+50
+
+§ 35quater…4)
+§ 35quinquies. 5) Verrichtungen der Kindes- und Erwachsenenschutzbehörde
+Die Anordnung, Aufhebung und Abänderung von Massnahmen, einschliesslich vorsorglicher Massnahmen:
+a) Errichtung von Beistandschaften und Vormundschaften
+zum Schutze von Nettovermögen ab Fr. 50'000
+200-2‘000
+b) Anordnung zur Aufnahme eines öffentlichen Inventars
+100-1‘000
+nach Artikel 405 Absatz 3 ZGB
+c) Erteilung von Zustimmungen nach Artikel 416 Absatz 1
+Ziffer 3 bis 9 ZGB
+200-2‘000
+Von der Gebühr kann abgesehen werden, wenn die betroffene Person keinen finanziellen Vorteil aus dem Geschäft zieht
+d) Prüfung und Genehmigung der Rechnung bei Beistandschaften, Vormundschaften und anderen Vermögensverwaltungen sowie -kontrollen
+500-5‘000
+e) Vormundschaften und Beistandschaften im Zusammenhang mit Adoptionen einschliesslich die Ernennung von
+Mandatsträgerinnen und Mandatsträger
+100-1‘000
+f) Zustimmung zur Adoption gemäss Artikel 265 ZGB
+100-1‘000
+g) Verfahren zur Regelung des persönlichen Verkehrs
+500-5‘000
+
+________________
+
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+§ 35 Fassung vom 25. Januar 2012.
+§ 35bis Fassung vom 25. Januar 2012.
+§ 35ter eingefügt am 25. Januar 2012.
+§§ 35ter-35quater aufgehoben am 12. Juli 2005.
+§ 35quinquies eingefügt am 25. Januar 2012.
+
+13
+
+615.11
+Franken
+h) Genehmigung einer Abfindungsvereinbarung nach
+Artikel 288 ZGB
+i) Regelung der elterlichen Sorge gemäss Artikel 298a
+Absatz 2 ZGB
+
+200-2‘000
+500-5‘000
+
+§ 35sexies.1) Entschädigung für Mandatsträger und Mandatsträgerinnen
+1
+Die Entschädigung beträgt unter Vorbehalt der Absätze 3 und 4 pro Jahr:
+a) für die Einkommens- und Vermögensverwaltung
+300-3‘000
+b) für persönliche Betreuung
+300-3‘000
+c) für die Amtsführung ausserhalb der oben genannten
+Aufgaben
+500-5‘000
+2
+Die ausgewiesenen und notwendigen Auslagen sind zusätzlich in Rechnung zu stellen. Als Reiseauslage ist in der Regel der Preis eines Bahnbilletts 2. Klasse zu entschädigen. Wird das Auto benützt, kann die für das
+Staatspersonal geltende Kilometerentschädigung ausgerichtet werden.
+3
+Für die Entschädigung für Mandatsträgerinnen und Mandatsträger, die
+Angestellte einer Sozialregion sind, gilt ein Stundenansatz von Fr. 100.
+Auslagen, die im Rahmen der Amtsführung anfallen, sind mit dem Stundenansatz abgedeckt und dürfen nicht extra in Rechnung gestellt werden.
+Gleiches gilt für private Mandatsträger und Mandatsträgerinnen, die über
+eine anerkannte Fachausbildung verfügen, welche für die Mandatsführung unverzichtbar ist und für welche der genannte Stundenansatz gerechtfertigt erscheint.
+4
+Wer als Anwalt oder Anwältin, als Treuhänder oder Treuhänderin mit
+Fach- oder gleichwertigem Ausweis ein von der Kindes- und Erwachsenenschutzbehörde angeordnetes Mandat wahrnimmt, kann ein Honorar nach
+dem anwendbaren Berufstarif nur für diejenigen Verrichtungen beanspruchen, für die berufsspezifische Kenntnisse notwendig sind. Ansonsten
+erfolgt die Entschädigung nach Massgabe der Absätze 1 und 2.
+
+________________
+
+1
+
+)
+
+14
+
+§ 35sexies eingefügt am 25. Januar 2012.
+
+615.11
+6. Volkswirtschaftsdepartement1)
 Franken
 § 36.
 1
-Anordnung von Massnahmen nach Artikel 52 des Arbeitsgesetzes (ArG) vom 13. März 19643)
+Anordnung von Massnahmen nach Artikel 52 des Arbeitsgesetzes (ArG) vom 13. März 19642)
 2
 Arbeitszeitbewilligung, je nach Anzahl bewilligter Arbeitsstunden
 mindestens
@@ -971,8 +1060,8 @@ Entzug und Sperre von Arbeitszeitbewilligungen
 Entzug der Befugnis, Überzeit ohne Bewilligung anzuordnen
 5
 Bewilligung zur Beschäftigung von schulpflichtigen Jugendlichen
-§ 37.4)
-Verfügungen nach der Bundesgesetzgebung über den Konsumkredit5)
+§ 37.3)
+Verfügungen nach der Bundesgesetzgebung über den Konsumkredit4)
 § 38.
 1
 Plangenehmigung für industrielle Betriebe, je nach Grösse
@@ -1010,31 +1099,29 @@ Anordnung von Massnahmen zur Verhütung von Berufsunfällen
 100-500
 300-1'000
 
-§§ 39.-41. ...6)
+§§ 39.-41. ...5)
+
 ________________
 
 1
 
 )
 )
-3
 )
 4
 )
 5
 )
-6
-)
 2
+3
 
-§§ 35ter-35quater aufgehoben am 12. Juli 2005.
 Neue Departementsbezeichnung ab 1. August 2000.
 SR 822.11.
 § 37 Fassung vom 17. März 2004.
 SR 212.214.1.
 §§ 39-41 aufgehoben am 22. März 2006.
 
-13
+15
 
 615.11
 Franken
@@ -1055,8 +1142,8 @@ Meldebestätigungen für entsandte Arbeitnehmer
 
 25
 
-§ 43quater.5)
-1
+6bis. Zivilstand, Bürgerrecht und Gemeinden5)
+§ 43quater.6)
 Adoptionsverfügung
 2
 Bewilligung einer Namensänderung
@@ -1064,10 +1151,12 @@ Bewilligung einer Namensänderung
 500-1'000
 100-600
 
-§ 43quinquies.6) Erteilen des Kantonsbürgerrechtes
+§ 43quinquies.7) Erteilen des Kantonsbürgerrechtes
 Erteilen des Kantonsbürgerrechts, pro Gesuch
 
 200-3'000
+
+1
 
 ________________
 
@@ -1082,15 +1171,18 @@ ________________
 )
 6
 )
+7
+)
 2
 3
 
-14
+16
 
 § 42 Fassung vom 4. Dezember 1991.
 § 43 aufgehoben am 21. Juni 2011.
 § 43bis angefügt am 21. Oktober 2003.
 § 43ter eingefügt am 23. Juni 2004.
+Titel 6bis. eingefügt am 25. Januar 2012.
 § 43quater angefügt am 12. Juli 2005.
 § 43quinquies Fassung vom 24. September 2006 Bürgerrechtsgesetz.
 
@@ -1180,7 +1272,7 @@ BGS 927 52. Festlegung der Maximalgebühr am 4. Dezember 1991.
 § 48bis eingefügt am 2. April 1996; GS 93, 915.
 § 49 Fassung vom 2. April 1996; GS 93, 915.
 
-15
+17
 
 615.11
 Franken
@@ -1256,7 +1348,7 @@ ________________
 )
 2
 
-16
+18
 
 § 50bis eingefügt am 2. April 1996; GS 93, 915.
 § 50ter eingefügt am 2. April 1996; GS 93, 915.
@@ -1340,7 +1432,7 @@ Neue Departementsbezeichnung ab 1. August 2000.
 § 53 Absatz 1 Buchstabe b aufgehoben am 17. März 2010.
 § 54 Fassung vom 27. August 1996; GS 93, 1026.
 
-17
+19
 
 615.11
 Franken
@@ -1418,7 +1510,7 @@ ________________
 2
 3
 
-18
+20
 
 § 56 Fassung vom 27. August 1996; GS 93, 1027.
 § 56 Absatz 1 Buchstabe a Ziffer 1 letzter Satz Fassung vom 17. März 2010.
@@ -1509,7 +1601,7 @@ ________________
 § 56 Buchstabe a Ziffer 3 aufgehoben am 17. März 2010.
 § 56 Absatz 1 litera a Ziffer 5 Fassung vom 4. September 2001.
 
-19
+21
 
 615.11
 Franken
@@ -1563,7 +1655,7 @@ ________________
 )
 2
 
-20
+22
 
 § 56bis eingefügt am 22. März 2006.
 SR 814.011.
@@ -1680,7 +1772,7 @@ SR 814.912.
 2
 3
 
-21
+23
 
 615.11
 Franken
@@ -1734,7 +1826,7 @@ ________________
 2
 3
 
-22
+24
 
 SR 814.710.
 § 56ter eingefügt am 22. März 2006.
@@ -1841,7 +1933,7 @@ SR 916.171.
 SR 741.622.
 § 57 Fassung vom 4. Dezember 1991; GS 92, 267.
 
-23
+25
 
 615.11
 Franken
@@ -1912,7 +2004,7 @@ ________________
 2
 3
 
-24
+26
 
 § 57 Absatz 1 Fassung vom 4. September 2001.
 § 57 Absatz 2 Fassung vom 4. September 2001.
@@ -1996,7 +2088,7 @@ Bezeichnung 'Justizdepartement' gestrichen am 21. Oktober 2003.
 Heute Amt für öffentliche Sicherheit, Departement des Innern.
 § 72 Fassung vom 4. Dezember 1991; GS 92, 267.
 
-25
+27
 
 615.11
 Franken
@@ -2056,7 +2148,7 @@ ________________
 2
 3
 
-26
+28
 
 § 73–75 aufgehoben am 28. August 1996; GS 93, 1037.
 § 77 aufgehoben am 28. August 1996, GS 93, 1037.
@@ -2128,7 +2220,7 @@ GS 90, 899 (BGS 615.155.6).
 § 80-82 aufgehoben am 25. Juni 1996; GS 93, 999.
 BGS 513.431.
 
-27
+29
 
 615.11
 Franken
@@ -2204,7 +2296,7 @@ ________________
 2
 3
 
-28
+30
 
 § 86 aufgehoben am 6. Mai 2003.
 § 86bis eingefügt am 4. Dezember 1991; GS 92, 267.
@@ -2283,7 +2375,7 @@ BGS 511.11.
 § 92 Absatz 3 Fassung vom 8. September 1999.
 § 93 Fassung vom 8. September 1999.
 
-29
+31
 
 615.11
 Franken
@@ -2358,7 +2450,7 @@ ________________
 2
 3
 
-30
+32
 
 § 94 Fassung vom 8. September 1999.
 § 95 Fassung vom 8. September 1999.
@@ -2444,7 +2536,7 @@ ________________
 BGS 511.11.
 § 103ter eingefügt am 10. März 2010.
 
-31
+33
 
 615.11
 Gerichtsorganisation vom 13. März 19771))
@@ -2489,7 +2581,7 @@ ________________
 2
 3
 
-32
+34
 
 BGS 125.12.
 Ziffer 12 Fassung vom 8. September 1999.
@@ -2586,7 +2678,7 @@ Neue Departementsbezeichnung ab 1. August 2000.
 § 107 Fassung vom 3. September 2008 GBB.
 BGS 413.111.
 
-33
+35
 
 615.11
 Franken
@@ -2609,98 +2701,19 @@ Wiedererteilung der Unterrichtsberechtigung
 
 200-1'000
 
-14. Oberämter
-Franken
-§ 111.
-1
-Bevormundung oder Verbeiratung sowie deren Aufhebung
-
-50-500
-
-2
-
-Anordnung zur Aufnahme eines öffentlichen Inventars über
-das Vermögen eines Bevormundeten bei Anordnung oder
-Übernahme der Vormundschaft3)
-3
-Beschwerdeentscheide in Vormundschaftssachen4)
-§ 112.
-1
-Vollstreckung von Verfügungen, Entscheiden oder Urteilen
-2
-...5)
-
-50-500
-50-500
-
-50-3'000
-
-§ 113. ...6)
-§ 114.
-Beglaubigung oder Einholen einer auswärtigen Beglaubigung
-
-10
-
-§ 115.
-Ausstellen eines Leichenpasses
-
-10
-
-________________
-
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-2
-3
-
-34
-
-§ 107 Absatz 2 eingefügt am 24. Oktober 1990; GS 91, 788.
-§ 110bis eingefügt am 27. Juni 2006.
-Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
-BGS 413.111.
-§ 112 Absatz 2 aufgehoben am 24. August 2010.
-§ 113 aufgehoben am 25. Juni 1996; GS 93, 999.
-
-615.11
-Franken
-§ 116.
-Verfügungen und Entscheide im Rahmen der Stiftungsaufsicht
-
-50-300
-
-§ 117. ...1)
-§ 118.
-Massnahmen nach der Gesetzgebung über das Halten von
-Hunden
-
-50-500
-
-§ 119.
-Bewilligung zur Heimpflege, einer Kinderkrippe, eines Kinderhortes oder einer Spielgruppe
-
-50-200
-
-§§ 120–134. ...2)
-15. Amtschreibereien3)
+14. …3)
+§§ 111-119. …4)
+§§ 120–134. ...5)
+15. Amtschreibereien6)
 Franken
 a) Personenrecht
-§ 135.4)
+§ 135.7)
 Errichtung oder Änderung einer Stiftungsurkunde
 
 300-3'000
 
 b) Familienrecht
-§ 136.5)
+§ 136.8)
 1
 Güterausscheidung in einer besonderen Urkunde
 2
@@ -2726,16 +2739,25 @@ ________________
 )
 5
 )
+6
+)
+7
+)
+8
+)
 2
 3
 
-§ 117 aufgehoben am 11. Mai 1999.
+36
+
+§ 107 Absatz 2 eingefügt am 24. Oktober 1990; GS 91, 788.
+§ 110bis eingefügt am 27. Juni 2006.
+Titel 14. aufgehoben am 25. Januar 2012.
+§§ 111-119 aufgehoben am 25. Januar 2012.
 §§ 120-134 aufgehoben am 26. April 1989; GS 91, 329.
 Abschnitt III. mit §§ 135-154 Fassung vom 22. Januar 1986; GS 90, 334.
 § 135 Fassung vom 10. November 2010.
 § 136 Fassung vom 10. November 2010.
-
-35
 
 615.11
 Franken
@@ -2822,8 +2844,6 @@ ________________
 6
 7
 
-36
-
 § 137 Absatz 1 Fassung vom 10. November 2010.
 § 137 Absatz 3 Fassung vom 10. November 2010.
 § 137 Absatz 4 Fassung vom 10. November 2010.
@@ -2833,6 +2853,8 @@ ________________
 § 140 Fassung vom 10. November 2010.
 § 141 Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
 § 141 Absatz 2 Fassung vom 4. Dezember 1991.
+
+37
 
 615.11
 4
@@ -2915,7 +2937,7 @@ Festlegung der Maximalgebühr am 4. Dezember 1991.
 2
 3
 
-37
+38
 
 615.11
 Franken
@@ -2969,6 +2991,14 @@ oder Gegenständen
 § 153.6)
 Aufbewahrung einer letztwilligen Verfügung oder einer
 Mitteilung nach § 18 EG ZGB
+
+3
+5
+2'000
+10-400
+
+50
+
 ________________
 
 1
@@ -2985,8 +3015,6 @@ ________________
 2
 3
 
-38
-
 § 147 Fassung vom 10. November 2010.
 Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
 § 148 Absatz 2 Fassung vom 10. November 2010.
@@ -2994,12 +3022,7 @@ Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
 § 151 aufgehoben am 10. November 2010.
 § 153 Fassung vom 10. November 2010.
 
-3
-5
-2'000
-10-400
-
-50
+39
 
 615.11
 Franken
@@ -3011,19 +3034,19 @@ Schriftliche oder mündliche Auskünfte aus Registern an
 Auskunftssuchende, welche sie regelmässig oder geschäftsmässig verlangen (Banken, Kreditauskunfteien, usw.), je
 Auskunft
 
-15-500
-
-15-500
-
 ________________
 
 1
 
 )
 
+40
+
 § 154 Fassung vom 10. November 2010.
 
-39
+15-500
+
+15-500
 
 615.11
 III. Gerichte
@@ -3052,6 +3075,8 @@ a) ... )
 § 158.6)
 Pauschale für das Schlichtungsverfahren vor den Schlichtungsbehörden
 
+200-1'500
+
 ________________
 
 1
@@ -3068,8 +3093,6 @@ ________________
 2
 3
 
-40
-
 § 155 Fassung vom 29. April 1985; GS 90, 54.
 § 156 Fassung vom 29. April 1985.
 § 157 aufgehoben am 10. März 2010.
@@ -3077,11 +3100,12 @@ ________________
 Titel a aufgehoben am 24. August 2010.
 § 158 Fassung vom 24. August 2010.
 
-200-1'500
+41
 
 615.11
 Franken
 § 159.1)
+1
 Entscheidgebühr, bei einem Streitwert von
 bis 30'000 Franken
 200-4'000
@@ -3105,8 +3129,6 @@ Kann der Streitwert nicht beziffert werden, beträgt die Entscheidgebühr
 Endet das Verfahren ohne Sachurteil oder ist keine schriftliche Urteilsbegründung erforderlich, so kann die Gebühr reduziert werden bis auf das
 Mass, das dem Aufwand entspricht, der bei Verfahrensbeendigung aufgelaufen ist. Die in Absatz 1 genannten Minimalgebühren dürfen in der
 Regel nicht unterschritten werden.
-1
-
 b) ...2)
 1. ...3)
 § 160. ...4)
@@ -3135,6 +3157,8 @@ ________________
 2
 3
 
+42
+
 § 159 Fassung vom 24. August 2010.
 Titel b aufgehoben am 24. August 2010.
 Titel 1. aufgehoben am 24. August 2010.
@@ -3143,8 +3167,6 @@ Titel 2. aufgehoben am 24. August 2010.
 § 161 aufgehoben am 24. August 2010.
 Titel c aufgehoben am 24. August 2010.
 §§ 162 und 163 aufgehoben am 24. August 2010.
-
-41
 
 615.11
 C. Strafsachen
@@ -3165,6 +3187,19 @@ f) Jugendrechtspflege
 2. Jugendgerichtspräsident9)
 3. Jugendgericht10)
 4. ...11)
+
+50-15'000
+80-50'000
+80-75'000
+80-75'000
+
+50-5'000
+50-5'000
+
+50-3'000
+50-2'000
+50-5'000
+
 b) Kosten der Untersuchungshaft
 § 165. ...12)
 
@@ -3206,19 +3241,7 @@ ________________
 2
 3
 
-42
-
-50-15'000
-80-50'000
-80-75'000
-80-75'000
-
-50-5'000
-50-5'000
-
-50-3'000
-50-2'000
-50-5'000
+43
 
 615.11
 D. Verwaltungsgerichtssachen
@@ -3258,8 +3281,6 @@ b) Zuschläge:
 - Vermögen und Kapital: 2 Promille des streitigen
 Vermögens/Kapitals
 
-50-500
-
 ________________
 
 1
@@ -3278,6 +3299,8 @@ ________________
 2
 3
 
+44
+
 § 166 Fassung vom 29. April 1985.
 BGS 125.12.
 § 167 Fassung vom 24. Oktober 1990; GS 91, 788.
@@ -3286,7 +3309,7 @@ Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
 § 169 Fassung vom 22. Januar 1986; GS 90, 334.
 § 169 litera a Fassung vom 4. Dezember 1991.
 
-43
+50-500
 
 615.11
 2. Gemeindesteuerrekurse1)
@@ -3313,6 +3336,8 @@ g) Schiedsgericht in der Kranken- und Unfallversicherung7)
 § 169quater .8)
 Vermittlungsvorschläge oder Schiedssprüche des Schiedsgerichtes in der Kranken- und Unfallversicherung
 
+500-10'000
+
 ________________
 
 1
@@ -3333,8 +3358,6 @@ ________________
 2
 3
 
-44
-
 § 169 litera b Ziffer 2 Fassung vom 4. Dezember 1991.
 BGS 125.12.
 BGS 614.11.
@@ -3344,7 +3367,7 @@ Titel aufgehoben am 6. Juli 2005.
 Titel Fassung vom 6. Juli 2005.
 § 169quater Fassung vom 6. Juli 2005.
 
-500-10'000
+45
 
 615.11
 IV. Weitere Gebühren
@@ -3403,6 +3426,8 @@ ________________
 2
 3
 
+46
+
 § 170 Fassung vom 29. April 1985; GS 90, 54.
 § 170 Absatz 1 Buchstabe b Einleitungssatz Fassung vom 10. März 2010.
 § 170 litera c Fassung vom 4. Dezember 1991; GS 92, 267.
@@ -3410,8 +3435,6 @@ ________________
 SR 220.
 § 171 Fassung vom 10. März 2010.
 § 172 Fassung vom 23. Juni 2004.
-
-45
 
 615.11
 B. Zeugen, Sachverständige, Liquidatoren, Übersetzer,
@@ -3476,8 +3499,6 @@ ________________
 2
 3
 
-46
-
 § 173 Fassung vom 29. April 1985; GS 90, 54.
 § 173 Absatz 2 Fassung vom 6. Juli 2005.
 § 174 Fassung vom 29. April 1985.
@@ -3487,6 +3508,8 @@ ________________
 § 176 aufgehoben am 29. April 1985.
 Titel C. Fassung vom 10. März 2010.
 § 177 Fassung vom 24. August 2010.
+
+47
 
 615.11
 einer Honorarnote. Wird keine detaillierte Honorarnote eingereicht,
@@ -3538,12 +3561,12 @@ ________________
 2
 3
 
+48
+
 § 178 aufgehoben am 24. August 2010.
 Titel D Fassung vom 24. August 2010.
 § 179 Fassung vom 24. August 2010.
 § 180 aufgehoben am 24. August 2010.
-
-47
 
 615.11
 Dbis. Parteientschädigungen und Entschädigungen der
@@ -3583,12 +3606,12 @@ ________________
 2
 3
 
-48
-
 § 181 Fassung vom 24. August 2010.
 §§ 182–188 aufgehoben am 24. August 2010.
 § 189 aufgehoben am 29. April 1985.
 § 190 Fassung vom 29. April 1985.
+
+49
 
 615.11
 G. Weibel usw.
@@ -3611,9 +3634,6 @@ a) Eintragung und Löschung im kantonalen Anwaltsregister
 oder in einer gesetzlich vorgesehenen Liste
 b) andere Entscheide
 
-400
-100-10'000
-
 ________________
 
 1
@@ -3626,12 +3646,15 @@ ________________
 2
 3
 
+50
+
 BGS 126.1.
 Titel eingefügt am 3. April 1996.
 § 193bis eingefügt am 3. April 1996.
 § 193ter eingefügt am 10. Mai 2000.
 
-49
+400
+100-10'000
 
 615.11
 V. Schlussbestimmungen
@@ -3695,16 +3718,17 @@ GS 87, 36.
 2
 3
 
-50
+51
 
 615.11
 Inkrafttreten am 13. Dezember 1979.1)
-
 ________________
 
 1
 
 )
+
+52
 
 Inkrafttreten der Änderungen vom:
 - 23. November 1983 am 1. Januar 1984;
@@ -3760,6 +3784,6 @@ Inkrafttreten der Änderungen vom:
 - 28. September 2010 am 1. Januar 2011;
 - 10. November 2010 am 1. April 2011 (§ 103) und übrige Bestimmungen am
 1. September 2011;
-- 21. Juni 2011 am 1. Januar 2012.
-
-51
+- 21. Juni 2011 am 1. Januar 2012;
+- 25. Januar 2012 am 1. Januar 2013;
+- 29. August 2012 am 1. Januar 2013.
