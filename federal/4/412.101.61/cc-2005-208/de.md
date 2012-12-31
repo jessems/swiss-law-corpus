@@ -5,31 +5,32 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/208"
 title: "Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF)"
 short: "MiVo-HF"
 lang: "de"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20101101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des EVD
-über Mindestvorschriften für die Anerkennung
+Verordnung des WBFüber Mindestvorschriften
+für die Anerkennung
 von Bildungsgängen und Nachdiplomstudien
 der höheren Fachschulen
 
 412.101.61
 
 (MiVo-HF)1
-vom 11. März 2005 (Stand am 1. November 2010)
+vom 11. März 2005 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement ,
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)2,
 gestützt auf Artikel 29 Absatz 3 des Berufsbildungsgesetzes vom
-13. Dezember 20022 (BBG)
+13. Dezember 20023 (BBG)
 und auf Artikel 46 Absatz 2 BBG in Verbindung mit Artikel 41 der
-Berufsbildungsverordnung vom 19. November 20033 (BBV),
+Berufsbildungsverordnung vom 19. November 20034 (BBV),
 verordnet:
 
 1. Kapitel: Gegenstand und Geltungsbereich
 Art. 1
 1 Diese Verordnung regelt die Voraussetzungen, unter denen Bildungsgänge und
+
 Nachdiplomstudien an höheren Fachschulen eidgenössisch anerkannt werden.
 2 Sie gilt für folgende Bereiche:
 
@@ -57,25 +58,22 @@ f.
 
 Soziales und Erwachsenenbildung;
 
-g.4
-
-Künste, Gestaltung und Design;
-
-h.5 Verkehr und Transport.
+g.5 Künste, Gestaltung und Design;
+h.6 Verkehr und Transport.
 
 AS 2005 1389
 1
-Abkürzung eingefügt durch Ziff. I der V des EVD vom 20. Sept. 2010, in Kraft seit
+Abkürzung eingefügt durch Ziff. I der V des WBF vom 20. Sept. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4555).
 2
-SR 412.10
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 3
-SR 412.101
+SR 412.10
 4
-Fassung gemäss Ziff. I der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
-(AS 2010 4555).
+SR 412.101
 5
-Eingefügt durch Ziff. I der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
+Fassung gemäss Ziff. I der V des WBF vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4555).
 
 1
@@ -85,6 +83,7 @@ Eingefügt durch Ziff. I der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov.
 Spezialausbildung
 
 3 Besondere Voraussetzungen, die für einzelne Bereiche nach Absatz 2 gelten, sind
+
 in den Anhängen dieser Verordnung geregelt.
 
 2. Kapitel: Voraussetzungen für die Anerkennung
@@ -98,11 +97,10 @@ Ausbildungsziele
 
 den Studierenden Kompetenzen, die sie befähigen, in ihrem Bereich selbständig
 Fach- und Führungsverantwortung zu übernehmen.
-
 2 Sie sind praxisorientiert und fördern insbesondere die Fähigkeit zu methodischem
-
 und vernetztem Denken, zur Analyse von berufsbezogenen Aufgabenstellungen und
 zur praktischen Umsetzung der erworbenen Kenntnisse.
+
 Art. 3
 
 Umfang
@@ -134,23 +132,28 @@ des Studium angeboten werden.
 
 Gebiet von mindestens 50 Prozent vorgeschrieben. Besondere Regelungen in den
 Anhängen bleiben vorbehalten.
-3 Die Berufstätigkeit wird beim berufsbegleitenden Bildungsgang wie folgt angerechnet:
+3 Die Berufstätigkeit wird beim berufsbegleitenden Bildungsgang wie folgt ange-
+
+rechnet:
+a.
+
+6
 
 2
 
-a.
-
 bei Bildungsgängen, die auf einem einschlägigen eidgenössischen Fähigkeitszeugnis aufbauen: als höchstens 720 Lernstunden;
-
-b.
-
-bei Bildungsgängen, die auf einem anderen Abschluss der Sekundarstufe II
-aufbauen: als höchstens 1080 Lernstunden.
+Eingefügt durch Ziff. I der V des WBF vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4555).
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen
 
+b.
+
 412.101.61
+
+bei Bildungsgängen, die auf einem anderen Abschluss der Sekundarstufe II
+aufbauen: als höchstens 1080 Lernstunden.
 
 4 Besondere
 
@@ -171,8 +174,8 @@ Erlass von Rahmenlehrplänen
 1 Die Bildungsgänge beruhen auf Rahmenlehrplänen.
 2 Die Rahmenlehrpläne werden von den Bildungsanbietern in Zusammenarbeit mit
 
-den Organisationen der Arbeitswelt entwickelt und erlassen; das Bundesamt für
-Berufsbildung und Technologie (BBT) genehmigt sie auf Antrag der eidgenössischen Kommission für höhere Fachschulen.
+den Organisationen der Arbeitswelt entwickelt und erlassen; das Staatssekretariat für
+Bildung, Forschung und Innovation (SBFI)7 genehmigt sie auf Antrag der eidgenössischen Kommission für höhere Fachschulen.
 3 Für Nachdiplomstudien können Rahmenlehrpläne erlassen werden, soweit dies in
 
 den Anhängen dieser Verordnung vorgesehen ist.
@@ -188,7 +191,7 @@ das Berufsprofil und die zu erreichenden Kompetenzen;
 
 b.
 
-…6
+…8
 
 c.
 
@@ -206,24 +209,31 @@ f.
 
 die allgemeinen inhaltlichen Themenbereiche wie: Genderfragen, nachhaltige Nutzung von Ressourcen, interkulturelle Kompetenz sowie Arbeitssicherheit, Umwelt- und Gesundheitsschutz.
 
-2 Sie können zudem festlegen, welche Fähigkeitszeugnisse oder gleichwertigen
+2 Sie
+
+können zudem festlegen, welche Fähigkeitszeugnisse oder gleichwertigen
 Abschlüsse der Sekundarstufe II Voraussetzung für die Zulassung zu den Bildungsgängen sind.
-3 Sie berücksichtigen international gültige Standards der Berufsausübung.
-4 Sie werden periodisch überprüft und den wirtschaftlichen, technologischen und
 
-didaktischen Entwicklungen angepasst.
+7
 
-6
+8
 
-Aufgehoben durch Ziff. I der V des EVD vom 20. Sept. 2010, mit Wirkung seit
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Aufgehoben durch Ziff. I der V des WBF vom 20. Sept. 2010, mit Wirkung seit
 1. Nov. 2010 (AS 2010 4555).
 
 3
 
 412.101.61
-Art. 8
 
 Spezialausbildung
+
+3 Sie berücksichtigen international gültige Standards der Berufsausübung.
+4 Sie werden periodisch überprüft und den wirtschaftlichen, technologischen und
+
+didaktischen Entwicklungen angepasst.
+Art. 8
 
 Promotionsordnung
 
@@ -246,12 +256,10 @@ mündlichen oder schriftlichen Prüfungen.
 2 Weitere Anforderungen an die abschliessenden Qualifikationsverfahren werden in
 
 den Rahmenlehrplänen geregelt.
-
 3 Die Bildungsanbieter regeln die Qualifikationsverfahren im Detail. Dabei berück-
 
 sichtigen sie in der Aufgabenstellung die Inhalte und Leistungsanforderungen des
 Unterrichts gemäss den jeweiligen Lehrplänen.
-
 4 Die Organisationen der Arbeitswelt wirken in den abschliessenden Qualifikations-
 
 verfahren durch Expertinnen und Experten mit.
@@ -261,11 +269,9 @@ Art. 10
 1 In Bildungsgängen mit Praktikum sind die Bildungsanbieter für die Auswahl der
 
 Praktikumsbetriebe verantwortlich.
-
 2 Die Anforderungen an die Praktikumsbetriebe werden von den Bildungsanbietern
 
 festgelegt.
-
 3 Die
 
 Praktika sind kompetenzorientiert, werden von Fachkräften begleitet und
@@ -280,24 +286,21 @@ Bildungsanbieter
 1 Die Leitung der Bildungsgänge und Nachdiplomstudien verfügt über die nötigen
 
 Fach- und Führungsqualifikationen.
-
 2 Die Einrichtungen, Lehrmittel und Unterrichtshilfen entsprechen den qualitativen
 
 Anforderungen an einen fachlich und berufspädagogisch hoch stehenden Unterricht.
-
-3 Die eidgenössische Kommission für höhere Fachschulen kann auch ausserhalb
-
-eines Anerkennungsverfahrens in geeigneter Form periodisch überprüfen, ob die
-Bildungsanbieter die Anforderungen erfüllen.
-
 4
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen
 
-Art. 12
-
 412.101.61
+
+3 Die eidgenössische Kommission für höhere Fachschulen kann auch ausserhalb
+
+eines Anerkennungsverfahrens in geeigneter Form periodisch überprüfen, ob die
+Bildungsanbieter die Anforderungen erfüllen.
+Art. 12
 
 Lehrkräfte
 
@@ -319,12 +322,12 @@ eine berufspädagogische und didaktische Bildung:
 kann der Bildungsanbieter für diesen spezifischen Unterricht Personen einsetzen, die
 über entsprechende Praxiserfahrung und Kenntnisse verfügen.
 3 Als nebenberuflich gilt eine Bildungstätigkeit nach Artikel 47 Absätze 1 und 2
+
 BBV.
 4 Wer weniger als durchschnittlich vier Wochenstunden unterrichtet, unterliegt nicht
 
 den Vorschriften nach Absatz 1 Buchstabe b.
-
-5 Das BBT erlässt Rahmenlehrpläne für die Qualifikation der Lehrkräfte. Es richtet
+5 Das SBFI erlässt Rahmenlehrpläne für die Qualifikation der Lehrkräfte. Es richtet
 
 sich dabei nach den Artikeln 48 und 49 Absatz 1 BBV.
 
@@ -348,7 +351,6 @@ eine Eignungsabklärung.
 2 Umfang und Inhalt der Eignungsabklärungen werden von den Bildungsanbietern
 
 geregelt.
-
 3 Vorbehalten bleibt eine Zulassung auf Grund gleichwertiger Qualifikationen.
 
 Art. 14
@@ -371,10 +373,10 @@ Art. 15
 1 Im Diplom werden der Bildungsgang oder das Nachdiplomstudium und der ent-
 
 sprechende Titel mit «dipl.» und den Ergänzungen «HF» bzw. «NDS HF» aufgeführt. Die Titel können mit der Bezeichnung der Fachrichtung ergänzt werden.
+2 Die Titel für die Bildungsgänge werden in den Anhängen geregelt.9
+3 Das SBFI führt ein Verzeichnis der anerkannten Nachdiplomstudien und der für sie
 
-2 Die Titel für die Bildungsgänge werden in den Anhängen geregelt.7
-3 Das BBT führt ein Verzeichnis der anerkannten Nachdiplomstudien und der für sie
-vergebenen geschützten Titel.8
+vergebenen geschützten Titel.10
 
 3. Kapitel: Anerkennungsverfahren
 Art. 16
@@ -387,11 +389,10 @@ muss ein Gesuch stellen.
 2 Das Gesuch ist der zuständigen kantonalen Behörde einzureichen. Diese nimmt
 
 zum Gesuch Stellung und leitet ihre Stellungnahme zusammen mit dem Gesuch an
-das BBT weiter.
+das SBFI weiter.
 3 Private, gesamtschweizerisch tätige Organisationen der Arbeitswelt reichen ihre
 
-Gesuche direkt dem BBT ein.
-
+Gesuche direkt dem SBFI ein.
 4 Das Gesuch gibt Auskunft über:
 
 a.
@@ -430,17 +431,16 @@ Art. 17
 
 Entscheid
 
-Das Bundesamt entscheidet über die Anerkennung auf Antrag der eidgenössischen
-Kommission für höhere Fachschulen.
+Das SBFI entscheidet über die Anerkennung auf Antrag der eidgenössischen Kommission für höhere Fachschulen.
 
-7
-8
+9
+10
 
 6
 
-Fassung gemäss Ziff. I der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
+Fassung gemäss Ziff. I der V des WBF vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4555).
-Eingefügt durch Ziff. I der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
+Eingefügt durch Ziff. I der V des WBF vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4555).
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
@@ -452,19 +452,18 @@ Art. 18
 
 Entzug der Anerkennung
 
-1 Werden die Mindestvorschriften nicht eingehalten, so setzt das BBT eine Frist zur
+1 Werden die Mindestvorschriften nicht eingehalten, so setzt das SBFI eine Frist zur
 
 Mängelbehebung an.
-
 2 Verstreicht diese Frist ungenutzt oder werden die Mängel nicht entsprechend der
 
-Mindestvorschriften behoben, so entzieht das BBT die Anerkennung. Die zuständige
-kantonale Behörde wird vorher angehört.
+Mindestvorschriften behoben, so entzieht das SBFI die Anerkennung. Die
+zuständige kantonale Behörde wird vorher angehört.
 Art. 19
 
 Statistische Angaben
 
-1 Die Bildungsanbieter stellen dem BBT für nicht personenbezogene Zwecke die
+1 Die Bildungsanbieter stellen dem SBFI für nicht personenbezogene Zwecke die
 
 notwendigen Daten oder Kennzahlen zur Verfügung:
 a.
@@ -479,8 +478,9 @@ c.
 
 zur Finanzierung, einschliesslich Drittmittel, sowie zur Ausgaben- und Kostenstruktur.
 
-2 Das Departement legt in Absprache mit dem Bundesamt für Statistik einheitliche
-Erfassungsmodalitäten bezüglich Merkmalslisten und -definitionen, Häufigkeit und
+2 Das WBF legt in Absprache mit dem Bundesamt für Statistik einheitliche Erfas-
+
+sungsmodalitäten bezüglich Merkmalslisten und -definitionen, Häufigkeit und
 Fristen fest.
 
 4. Kapitel: Eidgenössische Kommission für höhere Fachschulen
@@ -494,16 +494,17 @@ Zusammensetzung
 
 sowie die Sprachregionen und die Geschlechter müssen angemessen vertreten sein.
 4 Die Kommission konstituiert sich selbst.
-5 Das BBT führt das Sekretariat der Kommission.
+5 Das SBFI führt das Sekretariat der Kommission.
 
 Art. 21
 
 Aufgaben
 
-1 Die Kommission begutachtet zuhanden des BBT die Rahmenlehrpläne sowie die
+1 Die Kommission begutachtet zuhanden des SBFI die Rahmenlehrpläne sowie die
 
 Gesuche um eidgenössische Anerkennung von Bildungsgängen und Nachdiplomstudien.
-2 Sie überprüft in Zusammenarbeit mit den Kantonen zuhanden des BBT, ob die
+2 Sie überprüft in Zusammenarbeit mit den Kantonen zuhanden des SBFI, ob die
+
 Anerkennungsvoraussetzungen nach dieser Verordnung eingehalten werden.
 
 7
@@ -519,8 +520,6 @@ Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
 
-9
-10
 11
 12
 13
@@ -530,58 +529,60 @@ Folgende Verordnungen werden aufgehoben:
 17
 18
 19
+20
+21
 
 8
 
 a.
 
-Verordnung vom 15. März 20019 über die Mindestvorschriften für die Anerkennung von höheren Fachschulen für Technik;
+Verordnung vom 15. März 200111 über die Mindestvorschriften für die Anerkennung von höheren Fachschulen für Technik;
 
 b.
 
-Verordnung vom 14. Dezember 198310 über die Mindestvorschriften für die
+Verordnung vom 14. Dezember 198312 über die Mindestvorschriften für die
 Anerkennung von höheren Fachschulen für Gestaltung;
 
 c.
 
-Verordnung vom 10. Juli 199811 über die Mindestvorschriften für die Anerkennung von höheren hauswirtschaftlichen Fachschulen;
+Verordnung vom 10. Juli 199813 über die Mindestvorschriften für die Anerkennung von höheren hauswirtschaftlichen Fachschulen;
 
 d.
 
-Verordnung vom 18. Dezember 198612 über die Mindestvorschriften für die
+Verordnung vom 18. Dezember 198614 über die Mindestvorschriften für die
 Anerkennung von höheren Fachschulen für Tourismus;
 
 e.
 
-Verordnung vom 15. März 200113 über die Mindestvorschriften für die
+Verordnung vom 15. März 200115 über die Mindestvorschriften für die
 Anerkennung von höheren gastgewerblichen Fachschulen;
 
 f.
 
-Verordnung vom 15. März 200114 über die Mindestvorschriften für die
+Verordnung vom 15. März 200116 über die Mindestvorschriften für die
 Anerkennung von höheren Fachschulen für Wirtschaft;
 
 g.
 
-Verordnung vom 17. August 199215 über die Mindestvorschriften für die
+Verordnung vom 17. August 199217 über die Mindestvorschriften für die
 Anerkennung von höheren Fachschulen für Wirtschaftsinformatik;
 
 h.
 
-Verordnung vom 15. Juli 199316 über die Mindestvorschriften für die Anerkennung von höheren forstlichen Fachschulen;
+Verordnung vom 15. Juli 199318 über die Mindestvorschriften für die Anerkennung von höheren forstlichen Fachschulen;
 
 i.
 
-Verordnung vom 15. August 199617 über die Mindestvorschriften für die
+Verordnung vom 15. August 199619 über die Mindestvorschriften für die
 Anerkennung von höheren Fachschulen für Drogisten und Drogistinnen;
 
 j.
 
-Verordnung vom 15. Juni 199418 über Mindestvorschriften für die Ausbildung in Berufsberatung.
+Verordnung vom 15. Juni 199420 über Mindestvorschriften für die Ausbildung in Berufsberatung.
 
 k.
 
-Verordnung vom 3. März 199419 über die Verleihung des Titels «Önologe/
+Verordnung vom 3. März 199421 über die Verleihung des Titels «Önologe/
 Önologin» an Absolventen und Absolventinnen der Ausbildungsrichtung
 Önologie der Ingenieurschulen HTL.
 
@@ -608,9 +609,9 @@ Art. 23
 
 1 Die Bildungsgänge und Nachdiplomstudien von höheren Fachschulen, die nach
 
-bisherigem Recht durch das Departement anerkannt wurden, gelten weiterhin als
-anerkannt. Dies gilt auch für Bildungsgänge und Nachdiplomstudien an höheren
-Fachschulen, die bisher nach interkantonalem Recht geregelt wurden.
+bisherigem Recht durch das WBF anerkannt wurden, gelten weiterhin als anerkannt.
+Dies gilt auch für Bildungsgänge und Nachdiplomstudien an höheren Fachschulen,
+die bisher nach interkantonalem Recht geregelt wurden.
 2 Bildungsgänge und Nachdiplomstudien, die vor dem Inkrafttreten dieser Verord-
 
 nung und der Genehmigung entsprechender Rahmenlehrpläne gestützt auf interkantonales oder auf Bundesrecht begonnen worden sind, werden nach bisherigem Recht
@@ -635,7 +636,7 @@ Diese Verordnung tritt am 1. April 2005 in Kraft.
 
 Spezialausbildung
 
-Anhang 120
+Anhang 122
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Technik
@@ -718,11 +719,11 @@ Sekundarstufe II werden aufgenommen, wenn sie sich in einer Eignungsabklärung
 über die erforderlichen Grundkenntnisse ausweisen und vor dem Eintritt in den
 Bildungsgang in einem einschlägigen Berufsfeld eine praktische Tätigkeit von
 mindestens einem Jahr ausgeübt haben.
-20
+22
 
 10
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov.
+Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010, in Kraft seit 1. Nov.
 2010 (AS 2010 4555).
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
@@ -734,6 +735,7 @@ und Nachdiplomstudien der höheren Fachschulen
 
 berufsbegleitende Bildungsgänge kann das Aufnahmeverfahren durch eine
 sechsmonatige Probezeit ersetzt werden.
+
 4 Die Bildungsanbieter können zusätzliche Aufnahmebedingungen vorsehen.
 
 3
@@ -756,7 +758,7 @@ der Fachrichtung als Ergänzung vergeben.
 
 Spezialausbildung
 
-Anhang 221
+Anhang 223
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Gastgewerbe, Tourismus
@@ -788,14 +790,12 @@ Zulassung
 1 Prüfungsfrei in einen Bildungsgang aufgenommen wird, wer über ein einschlägi-
 
 ges Fähigkeitszeugnis verfügt.
-
 2 Inhaberinnen und Inhaber anderer Fähigkeitszeugnisse und anderer Abschlüsse der
 
 Sekundarstufe II werden aufgenommen, wenn sie sich in einer Eignungsabklärung
 über die erforderlichen Grundkenntnisse ausweisen und vor dem Eintritt in den
 Bildungsgang in einem einschlägigen Berufsfeld eine praktische Tätigkeit von
 mindestens einem Jahr ausgeübt haben.
-
 3 Für
 
 berufsbegleitende Bildungsgänge kann das Aufnahmeverfahren durch eine
@@ -810,11 +810,11 @@ Qualifikationsverfahren
 Zum Qualifikationsverfahren wird zugelassen, wer den Bildungsgang vollständig
 besucht hat.
 
-21
+23
 
 12
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov.
+Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010, in Kraft seit 1. Nov.
 2010 (AS 2010 4555).
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
@@ -852,7 +852,7 @@ c. hauswirtschaftliche Betriebsleitung:
 
 Spezialausbildung
 
-Anhang 322
+Anhang 324
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Wirtschaft
@@ -908,8 +908,11 @@ Zollverwaltung.
 
 Zulassung
 
-1 Zum Bildungsgang «Betriebswirtschaft» wird zugelassen, wer zusätzlich zum
+1 Zum
+
+Bildungsgang «Betriebswirtschaft» wird zugelassen, wer zusätzlich zum
 Abschluss der Sekundarstufe II über mindestens 2 Jahre einschlägige Berufserfahrung verfügt.
+
 2 Zum
 
 Bildungsgang «Drogerieführung» wird zugelassen, wer zusätzlich zum
@@ -923,13 +926,13 @@ Qualifikationsverfahren
 Das Qualifikationsverfahren für Bildungsgänge und Nachdiplomen besteht mindestens aus:
 a.
 
-22
+24
 
 14
 
 einer praxisorientierten Diplomarbeit;
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit
+Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4555).
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
@@ -1006,7 +1009,7 @@ j. Zollverwaltung:
 
 Spezialausbildung
 
-Anhang 423
+Anhang 425
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Land- und Waldwirtschaft
@@ -1033,7 +1036,6 @@ Zulassung
 1 Prüfungsfrei in einen Bildungsgang aufgenommen wird, wer über ein einschlägi-
 
 ges Fähigkeitszeugnis verfügt.
-
 2 Zu
 
 den Bildungsgängen Waldwirtschaft wird zugelassen, wer zusätzlich zum
@@ -1066,11 +1068,11 @@ b. Waldwirtschaft:
 «dipl. Försterin HF»/
 «dipl. Förster HF»
 
-23
+25
 
 16
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit
+Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4555).
 
 412.101.61
@@ -1078,7 +1080,7 @@ Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft sei
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen
 
-Anhang 524
+Anhang 526
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Gesundheit
@@ -1154,9 +1156,9 @@ einem Prüfungsgespräch.
 
 gespräch und mindestens einer praxisorientierten Diplom- oder Projektarbeit.
 
-24
+26
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit
+Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4555).
 
 17
@@ -1226,7 +1228,7 @@ i. Rettungssanität:
 
 gefachmann DN I» sind nicht berechtigt, den entsprechenden neuen Titel «dipl.
 Pflegefachfrau HF»/«dipl. Pflegefachmann HF» zu führen. Vorbehalten bleibt ein
-Verfahren zur Feststellung der Äquivalenz. Dieses muss vom BBT genehmigt sein
+Verfahren zur Feststellung der Äquivalenz. Dieses muss vom SBFI genehmigt sein
 und wird durch die Bildungsanbieter durchgeführt. Es ist bis zum 31. Dezember
 2011 befristet.
 
@@ -1237,7 +1239,7 @@ und Nachdiplomstudien der höheren Fachschulen
 
 412.101.61
 
-Anhang 625
+Anhang 627
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Soziales und Erwachsenenbildung
@@ -1303,9 +1305,9 @@ einem Prüfungsgespräch.
 gespräch und mindestens einer praxis- resp. projektorientierten Diplom- oder
 Abschlussarbeit.
 
-25
+27
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov.
+Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010, in Kraft seit 1. Nov.
 2010 (AS 2010 4555).
 
 19
@@ -1350,7 +1352,7 @@ d. sozialpädagogische Werkstattleitung:
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen
 
-Anhang 726
+Anhang 728
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Künste, Gestaltung und Design
@@ -1420,9 +1422,9 @@ einem Prüfungsgespräch oder einer Präsentation.
 
 gespräch und mindestens einer praxisorientierten Diplom- oder Projektarbeit.
 
-26
+28
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit
+Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4555).
 
 21
@@ -1477,7 +1479,7 @@ und Nachdiplomstudien der höheren Fachschulen
 
 412.101.61
 
-Anhang 827
+Anhang 829
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Verkehr und Transport
@@ -1525,6 +1527,7 @@ einem Jahr ausgeübt haben.
 
 berufsbegleitende Bildungsgänge kann das Aufnahmeverfahren durch eine
 sechsmonatige Probezeit ersetzt werden.
+
 3 Die Bildungsanbieter können zusätzliche Aufnahmebedingungen vorsehen.
 
 3
@@ -1534,9 +1537,9 @@ Qualifikationsverfahren
 Zum Qualifikationsverfahren wird zugelassen, wer den Bildungsgang vollständig
 besucht hat.
 
-27
+29
 
-Eingefügt durch Ziff. II Abs. 2 der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov.
+Eingefügt durch Ziff. II Abs. 2 der V des WBF vom 20. Sept. 2010, in Kraft seit 1. Nov.
 2010 (AS 2010 4555).
 
 23
