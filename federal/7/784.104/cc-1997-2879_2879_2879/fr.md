@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Ordonnance du 6 octobre 1997 sur les ressources d'adressage dans le domaine des télécommunications (ORAT)"
 short: "ORAT"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20100101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le domaine des télécommunications
 784.104
 
 (ORAT)
-du 6 octobre 1997 (Etat le 1 janvier 2010)
+du 6 octobre 1997 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 12b, 28, al. 2 et 2bis, 59, al. 3, 62 et 64, al. 2, de la loi du 30 avril 1997
@@ -58,10 +58,11 @@ RO 1997 2879
 1
 RS 784.10
 2
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
 3
 Nouveau terme selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845). Il a été tenu compte de cette modification dans tout le présent texte.
+(RO 2009 5845). Il a été tenu compte de cette mod. dans tout le texte.
 
 1
 
@@ -121,27 +122,29 @@ tant que les émoluments ne sont pas payés.
 
 en Suisse à laquelle des communications, des citations et des décisions peuvent
 notamment leur être valablement notifiées.7
-5 …8
 4
 5
 6
 7
-8
 
 2
 
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-Introduite par le ch. I de l’O du 19 fév. 2003 (RO 2003 397).
-Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Introduit par le ch. I de l’O du 19 janv. 2005 (RO 2005 691). Abrogé par le ch. I de l’O du
-9 mars 2007 (RO 2007 1039).
+Introduit par le ch. I de l’O du 5 avril 2000, en vigueur depuis le 1er mai 2000
+(RO 2000 1093).
+Introduit par le ch. I de l’O du 5 avril 2000, en vigueur depuis le 1er mai 2000
+(RO 2000 1093).
+Introduite par le ch. I de l’O du 19 fév. 2003, en vigueur depuis le 1er mars 2003
+(RO 2003 397).
+Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
 
 Ressources d’adressage dans le domaine des télécommunications
 
-Art. 4a9
-
 784.104
+
+5 …8
+
+Art. 4a9
 
 Prétention à une ressource d’adressage déterminée
 
@@ -194,23 +197,28 @@ Affectation
 1 Le titulaire ne peut utiliser les ressources d’adressage qui lui sont attribuées qu’aux
 
 seules fins définies dans la décision d’attribution.
-2 Il peut demander à l’OFCOM l’autorisation de changer l’affectation des ressources
-
-qui lui sont attribuées. L’autorisation est accordée uniquement si la nouvelle affectation remplit les conditions requises pour l’attribution des ressources d’adressage
-correspondantes.
-
+8
 9
 10
 
-Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
+Introduit par le ch. I de l’O du 19 janv. 2005 (RO 2005 691). Abrogé par le ch. I de l’O du
+9 mars 2007, avec effet au 1er avril 2007 (RO 2007 1039).
+Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
 
 3
 
 784.104
-Art. 9
 
 Télécommunications
+
+2 Il peut demander à l’OFCOM l’autorisation de changer l’affectation des ressources
+
+qui lui sont attribuées. L’autorisation est accordée uniquement si la nouvelle affectation remplit les conditions requises pour l’attribution des ressources d’adressage
+correspondantes.
+Art. 9
 
 Informations sur les ressources d’adressage
 
@@ -257,7 +265,6 @@ sources d’adressage concernées.
 3 Une ressource d’adressage est réputée révoquée lorsque le titulaire décède ou est
 
 radié du registre du commerce à la suite d’une faillite ou d’une liquidation.15
-
 11
 12
 13
@@ -266,13 +273,16 @@ radié du registre du commerce à la suite d’une faillite ou d’une liquidati
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
+Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
 Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093). Nouvelle teneur selon
 le ch. I de l’O du 19 fév. 2003, en vigueur depuis le 1er avril 2003 (RO 2003 397).
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001, en vigueur depuis le 1er avril 2002
 (RO 2002 273).
-Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
+Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
 
 Ressources d’adressage dans le domaine des télécommunications
 
@@ -324,28 +334,29 @@ fixe cette durée en fonction du genre et de l’importance de la gestion et de
 l’attribution des ressources d’adressage déléguées.
 2 Il peut renouveler l’autorisation ou le contrat.
 
-Art. 13c
-
-Transfert de tâches essentielles
-
-Le transfert de tout ou partie des tâches essentielles prévues par une autorisation ou
-un contrat n’est possible qu’avec l’accord de l’OFCOM.
-
 16
 17
 18
 
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001, en vigueur depuis le 1er avril 2002
 (RO 2002 273).
 
 5
 
 784.104
-Art. 13d
+Art. 13c
 
 Télécommunications
+
+Transfert de tâches essentielles
+
+Le transfert de tout ou partie des tâches essentielles prévues par une autorisation ou
+un contrat n’est possible qu’avec l’accord de l’OFCOM.
+Art. 13d
 
 Modification de l’autorisation ou du contrat
 
@@ -388,26 +399,23 @@ Obligation d’informer
 
 les documents nécessaires à l’exécution de la présente ordonnance et de ses dispositions d’application. L’OFCOM peut en particulier exiger la liste des ressources
 d’adressage attribuées et une copie du journal des activités.
+
+19
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+
+Ressources d’adressage dans le domaine des télécommunications
+
+784.104
+
 2 Les délégataires sont tenus de transmettre gratuitement à l’OFCOM les renseigne-
 
 ments nécessaires à l’établissement d’une statistique officielle. Pour le surplus, les
 art. 97 à 103 de l’ordonnance du 9 mars 2007 sur les services de télécommunication20 sont applicables par analogie.21
-
-19
-20
-21
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-RS 784.101.1
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-
-Ressources d’adressage dans le domaine des télécommunications
-
 Art. 13h22
-
-784.104
 
 Prix
 
@@ -447,9 +455,27 @@ b.23 l’obliger à céder à la Confédération ou à rembourser à la communau
 concernée des titulaires de ressources d’adressage l’avantage financier illicitement acquis;
 c.
 
+20
+21
+22
+23
+
 assortir l’autorisation ou le contrat de charges;
 
+RS 784.101.1
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+
+7
+
+784.104
 d.
+
+Télécommunications
 
 restreindre ou suspendre l’autorisation ou le contrat, ou encore, avec effet
 immédiat, révoquer l’autorisation ou résilier le contrat au sens de l’art. 13k,
@@ -465,20 +491,6 @@ Fin de l’activité déléguée
 
 délégataire ne remplit plus les conditions d’exercice de l’activité déléguée, cesse
 toute activité ou fait faillite.
-22
-23
-24
-
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-
-7
-
-784.104
-
-Télécommunications
-
 2 Il peut révoquer l’autorisation ou résilier le contrat en indemnisant de façon appro-
 
 priée le délégataire si les conditions de fait ou de droit ont changé et si la révocation
@@ -517,7 +529,19 @@ tâche déléguée.
 
 quels ils ont attribué des ressources d’adressage aient connaissance de la cessation
 de leurs activités et des démarches à entreprendre pour sauvegarder leurs prétentions.
+
+24
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+
+Ressources d’adressage dans le domaine des télécommunications
+
 Art. 13l
+
+784.104
 
 Données personnelles
 
@@ -530,18 +554,7 @@ d’exécution ainsi qu’à l’obtention du paiement dû pour leurs prestation
 
 exercée sur eux sont régis par les dispositions de la loi fédérale du 19 juin 1992 sur
 la protection des données25 applicables aux organes fédéraux.
-
-25
-
-8
-
-RS 235.1
-
-Ressources d’adressage dans le domaine des télécommunications
-
 Art. 13m
-
-784.104
 
 Prescriptions techniques et administratives
 
@@ -571,6 +584,8 @@ Registre
 1 L’OFCOM désigne le registre. Il conclut avec lui un contrat de droit administratif.
 2 Les tâches du registre sont notamment les suivantes:
 
+25
+
 a.
 
 assurer l’installation, la gestion et la mise à jour de l’infrastructure technique
@@ -592,6 +607,14 @@ assurer l’installation, la gestion et la mise à jour d’une banque de donné
 centralisée publique qui garantisse à toute personne intéressée un accès en
 temps réel à des données relatives aux titulaires de noms de domaine conformément à l’art. 14h, al. 1;
 
+RS 235.1
+
+9
+
+784.104
+
+Télécommunications
+
 e.
 
 prendre les mesures propres à assurer la fiabilité, l’accessibilité, la disponibilité, la sécurité et l’exploitation de l’infrastructure mentionnée aux let. a et d;
@@ -606,12 +629,7 @@ g.
 veiller, dans le cadre de ses tâches d’attribution et de gestion des domaines
 «.ch», à contribuer à la stabilité du système des noms de domaine.
 
-9
-
-784.104
 Art. 14b
-
-Télécommunications
 
 Obligations du registre
 
@@ -659,33 +677,31 @@ lorsque des circonstances extraordinaires l’exigent.28
 
 règle les modalités techniques et administratives. Il approuve le
 contrat entre le registre et son mandataire avant qu’il ne soit conclu.29
+26
+27
+28
+29
+
+10
+
+RS 784.101.1
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+
+Ressources d’adressage dans le domaine des télécommunications
+
+784.104
+
 5 Sous réserve de dispositions contraires de la loi fédérale du 18 décembre 1987 sur
 
 le droit international privé30 et de la Convention du 16 septembre 1988 concernant la
 compétence judiciaire et l’exécution des décisions en matière civile et commerciale31, il soumet au droit et à la juridiction suisses tout litige relatif à la gestion et à
 l’attribution des noms de domaine qui lui ont été déléguées.
-
-26
-27
-28
-29
-30
-31
-
-10
-
-RS 784.101.1
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-RS 291
-RS 0.275.11
-
-Ressources d’adressage dans le domaine des télécommunications
-
 Art. 14c32
-
-784.104
 
 Relations juridiques et approbation des conditions générales
 
@@ -720,7 +736,26 @@ avantageux sans être parmi les plus bas sur le plan international.
 3 Le registre examine au moins tous les 18 mois si le prix de ses services correspond
 
 à ces critères de calcul. Il communique le résultat de son examen à l’OFCOM.
+
+30
+31
+32
+33
+
+RS 291
+[RO 1991 2435 2436, 1993 2058, 1998 1469, 2005 3567, 2007 1339). Voir actuellement
+la Conv. du 30 oct. 2007 (RS 0.275.12).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039). Nouvelle teneur selon le
+ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5845).
+
+11
+
+784.104
 Art. 14cter34
+
+Télécommunications
 
 Affectation d’éventuels excédents
 
@@ -741,24 +776,8 @@ prix en application de l’art. 14cbis, al. 2.
 2 L’OFCOM affecte l’excédent qui lui est versé au financement de tâches ou projets
 
 d’intérêt public dans le cadre de la gestion du système des noms de domaine.
-
-32
-33
-34
-
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039). Nouvelle teneur selon le
-ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5845).
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845). Les al. 1 à 3 restent en vigueur jusqu'au 31 mars 2015.
-
-11
-
-784.104
-
-Télécommunications
-
 3 Lors de chaque examen et approbation des prix au sens des art. 14c, al. 2, et 14cbis,
+
 al. 3, l’OFCOM détermine le montant qui doit lui être versé. Il désigne les tâches ou
 projets bénéficiant d’un financement, fixe les conditions mises au financement et en
 surveille la bonne exécution. Il publie la liste des tâches ou projets désignés avec les
@@ -786,6 +805,24 @@ Relations internationales
 
 noms de domaine au niveau international. L’OFCOM approuve le contrat avant sa
 signature.36
+
+34
+35
+36
+
+12
+
+Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845). Les al. 1 à 3 restent en vigueur jusqu'au 31 mars 2015.
+Anciennement art. 14cter. Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis
+le 1er avril 2007, sauf les al. 2 et 3, en vigueur depuis le 1er janv. 2008 (RO 2007 1039).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+
+Ressources d’adressage dans le domaine des télécommunications
+
+784.104
+
 2 Conjointement avec l’OFCOM, le registre participe aux travaux des forums et
 
 organismes internationaux appropriés qui s’occupent de questions touchant aux
@@ -806,21 +843,6 @@ avant l’expiration de celui-ci.37
 4 L’OFCOM peut résilier le contrat à tout moment, moyennant un délai minimum de
 
 douze mois, à condition que les besoins avérés de la société et du monde économique ou que l’état de la technique l’exigent (art. 14i).
-35
-36
-37
-
-12
-
-Anciennement art. 14cter. Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis
-le 1er avril 2007 (RO 2007 1039). Les al. 2 et 3 entrent en vigueur le 1er janv. 2008.
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-
-Ressources d’adressage dans le domaine des télécommunications
-
-784.104
-
 5 L’OFCOM fournit le contrat aux tiers qui en font la demande; il peut aussi le
 
 rendre accessible par procédure d’appel ou le publier d’une autre manière. Les
@@ -845,6 +867,29 @@ le requiert, le registre demande au titulaire d’un nom de domaine qui ne poss�
 d’adresse de correspondance valable en Suisse d’indiquer une telle adresse dans les
 30 jours. Le registre révoque le nom de domaine si le titulaire ne s’exécute pas dans
 le délai imparti.41
+37
+38
+39
+40
+41
+
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+
+13
+
+784.104
+
+Télécommunications
+
 4 L’OFCOM peut réserver l’attribution de certaines catégories de dénominations si
 
 un intérêt public prépondérant le requiert ou s’il apparaît nécessaire de se conformer
@@ -859,28 +904,7 @@ bases légales correspondantes.
 simultanément à un nouveau titulaire (transfert), le montant exigé par le registre
 pour la gestion annuelle doit être crédité au nouveau titulaire au prorata de la période
 d’abonnement en cours non écoulée.42
-
-38
-39
-40
-41
-42
-
-Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er sept. 2007
-(RO 2007 1039).
-
-13
-
-784.104
 Art. 14fbis43
-
-Télécommunications
 
 Blocage d’un nom de domaine en cas de soupçon d’abus
 
@@ -912,6 +936,12 @@ domaine si le titulaire ne s’exécute pas dans le délai imparti.
 4 L’Office fédéral de la police (fedpol) rend une décision sur le blocage si, dans les
 
 30 jours suivant ce blocage, le titulaire:
+
+42
+43
+
+14
+
 a.
 
 demande une telle décision;
@@ -924,6 +954,14 @@ c.
 
 si besoin est, indique une adresse de correspondance valable en Suisse ou
 s’engage à établir une telle adresse.
+Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er sept. 2007
+(RO 2007 1039).
+Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+
+Ressources d’adressage dans le domaine des télécommunications
+
+784.104
 
 5 Le registre lève le blocage du nom de domaine et le réassigne à un serveur de noms
 30 jours après l’exécution d’une demande de blocage au sens de l’al. 1, let. b, à
@@ -943,17 +981,6 @@ Service de règlement des différends
 
 geuse. Les règles régissant la résolution des litiges doivent s’inspirer des meilleures
 pratiques en la matière.
-43
-
-14
-
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-
-Ressources d’adressage dans le domaine des télécommunications
-
-784.104
-
 3 La structure de l’organisation, les règles régissant la résolution des litiges, les
 
 règles de procédure et la nomination des membres appelés à trancher requièrent
@@ -989,6 +1016,23 @@ représenter;
 
 e.46 la langue déterminante pour le contrat d’attribution entre le titulaire et le
 registre;
+44
+45
+46
+
+Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er août 2005
+(RO 2005 691).
+
+15
+
+784.104
+
+Télécommunications
+
 f.47 le nom et l’adresse postale du responsable technique, indiquant le nom de la
 rue ou un numéro de case postale, la localité, le code postal, l’Etat ou la province (le canton pour la Suisse) et le pays;
 g.48 l’information selon laquelle un nom de domaine est ou non sécurisé par le
@@ -997,28 +1041,7 @@ système DNSSEC (Domain Name System Security Extensions).
 
 des données mises à la disposition du public, en particulier leur utilisation à des fins
 de publicité ou de promotion commerciale.
-
-44
-45
-46
-47
-48
-
-Introduit par le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er août 2005
-(RO 2005 691).
-Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er août 2005
-(RO 2005 691).
-Abrogée par le ch. I de l’O du 9 mars 2007 (RO 2007 1039). Nouvelle teneur selon le
-ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5845).
-
-15
-
-784.104
 Art. 14i
-
-Télécommunications
 
 Réexamen
 
@@ -1054,7 +1077,28 @@ fres dont le premier est compris entre 1 et 9.
 2 Lorsqu’ils correspondent à des numéros courts au sens de l’art. 31b, ils peuvent en
 
 revêtir le format et être constitués de plus de cinq chiffres.50
+
+47
+48
+49
+50
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er août 2005
+(RO 2005 691).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+Introduite par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+
+Ressources d’adressage dans le domaine des télécommunications
+
 Art. 15c
+
+784.104
 
 Délégation
 
@@ -1072,22 +1116,6 @@ Obligations
 1 Les titulaires d’une autorisation de gérer et d’attribuer des numéros courts pour
 
 services SMS et MMS ont les obligations suivantes:
-
-49
-50
-51
-
-16
-
-Introduite par le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-En vigueur depuis le 1er oct. 2005.
-
-Ressources d’adressage dans le domaine des télécommunications
-
-784.104
-
 a.
 
 mettre en place des procédures de gestion et d’attribution transparentes, non
@@ -1130,6 +1158,25 @@ Données mises à la disposition du public
 1 Les titulaires d’une autorisation doivent mettre à la disposition du public au moins
 
 les données suivantes visées à l’art. 15d, al. 1, let. b:
+51
+52
+53
+54
+55
+
+En vigueur depuis le 1er oct. 2005.
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Abrogé par le ch. I de l’O du 9 mars 2007, avec effet au 1er avril 2007 (RO 2007 1039).
+En vigueur depuis le 1er oct. 2005.
+En vigueur depuis le 1er oct. 2005.
+
+17
+
+784.104
+
+Télécommunications
+
 a.
 
 le numéro court pour services SMS et MMS;
@@ -1153,22 +1200,6 @@ peut impliquer la transmission de plusieurs unités d’informations (services
 «push»), les mots-clés permettant la désactivation desdits services.
 
 2 Ces données doivent être accessibles par procédure d’appel.
-
-52
-53
-54
-55
-
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Abrogé par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-En vigueur depuis le 1er oct. 2005.
-En vigueur depuis le 1er oct. 2005.
-
-17
-
-784.104
-
-Télécommunications
 
 Chapitre 2
 Ressources d’adressage du plan de numérotation E.16456
@@ -1213,29 +1244,30 @@ Utilisation d’indicatifs sans attribution formelle
 1 L’OFCOM détermine les indicatifs qui peuvent ou doivent être utilisés par les
 
 fournisseurs de services de télécommunication sans attribution formelle.59
-2 Aucun émolument n’est perçu pour la gestion des indicatifs utilisés sans attribution
-
-formelle.60
-3 L’OFCOM édicte les prescriptions techniques et administratives nécessaires.61
-
 56
 57
 58
 59
-60
-61
 
 18
 
 Recommandation de l’UIT-T. Cette recommandation peut être obtenue auprès de l’Union
 internationale des télécommunications, Place des Nations, 1211 Genève 20.
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Introduite par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Introduite par le ch. I de l’O du 5 avril 2000, en vigueur depuis le 1er mai 2000
+(RO 2000 1093).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001, en vigueur depuis le 15 nov. 2001
+(RO 2001 2726).
 
 Ressources d’adressage dans le domaine des télécommunications
+
+784.104
+
+2 Aucun émolument n’est perçu pour la gestion des indicatifs utilisés sans attribution
+
+formelle.60
+3 L’OFCOM édicte les prescriptions techniques et administratives nécessaires.61
 
 Section 2
 
@@ -1244,8 +1276,6 @@ Numéros d’appel attribués sous forme de blocs62
 Art. 19
 
 Blocs de numéros
-
-784.104
 
 1 Les numéros d’appel destinés aux usagers sont attribués par blocs de 10 000 numé-
 
@@ -1279,6 +1309,12 @@ Art. 21
 Contenu de la demande
 
 La demande doit comporter:
+
+60
+61
+62
+63
+
 a.
 
 le genre de service de télécommunication que le requérant entend fournir;
@@ -1300,17 +1336,26 @@ e.
 la planification de l’utilisation des numéros sur une période d’au moins trois
 ans.
 
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Abrogé par le ch. I de l’O du 22 juin 2005, avec effet au 1er août 2005 (RO 2005 3385).
+
+19
+
+784.104
 Art. 22
+
+Télécommunications
 
 Obligation d’informer
 
 1 Le titulaire de blocs de numéros doit fournir à l’OFCOM, pour la fin de chaque
 
 année civile, les informations suivantes sur chaque bloc de numéros:
-
-62
-63
-
 a.
 
 le nombre de numéros attribués à ses usagers;
@@ -1327,16 +1372,8 @@ d.
 
 le nombre de numéros libres.
 
-Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Abrogé par le ch. I de l’O du 22 juin 2005, avec effet au 1er août 2005 (RO 2005 3385).
-
-19
-
-784.104
-
-Télécommunications
-
 1bis L’OFCOM peut exiger que des informations soient fournies en sus de celles
+
 indiquées à l’al. 1.64
 2 Ces informations doivent être relevées le 20 novembre de chaque année ou le der-
 
@@ -1375,6 +1412,18 @@ L’OFCOM peut révoquer l’attribution de blocs de numéros si, sur une pério
 deux années civiles consécutives, moins de 5 pour cent des numéros attribués ont été
 utilisés par les usagers du fournisseur de services de télécommunication.
 
+64
+65
+
+20
+
+Introduit par le ch. I de l’O du 5 avril 2000, en vigueur depuis le 1er mai 2000
+(RO 2000 1093).
+Introduit par le ch. I de l’O du 19 fév. 2003, en vigueur depuis le 1er mars 2003
+(RO 2003 397).
+
+Ressources d’adressage dans le domaine des télécommunications
+
 Section 2a
 
 Numéros d’appel utilisés sans attribution formelle66
@@ -1382,6 +1431,8 @@ Numéros d’appel utilisés sans attribution formelle66
 Art. 24a67
 
 …68
+
+784.104
 
 1 L’OFCOM détermine les numéros d’appel qui peuvent ou doivent être utilisés sans
 
@@ -1391,22 +1442,6 @@ matière.
 
 attribution formelle.
 
-64
-65
-66
-67
-68
-
-20
-
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-Introduit par le ch. I de l’O du 19 fév. 2003 (RO 2003 397).
-Introduit par le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-Abrogé par le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-
-Ressources d’adressage dans le domaine des télécommunications
-
 Section 2b
 
 Numéros d’appel attribués individuellement69
@@ -1414,8 +1449,6 @@ Numéros d’appel attribués individuellement69
 Art. 24b70
 
 Dispositions générales
-
-784.104
 
 1 …71
 2 L’OFCOM détermine les plages de numéros dont les numéros sont attribués individuellement, ainsi que leur utilisation.
@@ -1436,8 +1469,39 @@ d’attribution sont traitées dans l’ordre de leur arrivée.
 2 La demande d’attribution doit au moins comporter:
 
 a.
+66
+67
+68
+69
+70
+71
+72
+73
+74
 
 le nom et l’adresse;
+Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Introduit par le ch. I de l’O du 5 avril 2000, en vigueur depuis le 1er mai 2000
+(RO 2000 1093).
+Abrogé par le ch. I de l’O du 19 janv. 2005, avec effet au 1er fév. 2005 (RO 2005 691).
+Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093). Nouvelle teneur selon
+le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005 (RO 2005 691).
+Abrogé par le ch. I de l’O du 9 mars 2007, avec effet au 1er avril 2007 (RO 2007 1039).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Introduit par le ch. I de l’O du 31 oct. 2001 (RO 2001 2726). Nouvelle teneur selon
+le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005 (RO 2005 691).
+
+21
+
+784.104
+
+Télécommunications
 
 b.
 
@@ -1454,34 +1518,7 @@ l’OFCOM et les dispositions de la décision d’attribution.75
 3 Le titulaire d’un numéro attribué individuellement doit, sur demande, indiquer à
 
 l’OFCOM quelles prestations il fournissait à un moment déterminé.76
-
-69
-70
-71
-72
-73
-74
-75
-76
-
-Introduit par le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093). Nouvelle teneur selon
-le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Abrogé par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Introduit par le ch. I de l’O du 31 oct. 2001(RO 2001 2726). Nouvelle teneur selon
-le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-
-21
-
-784.104
 Art. 24d77
-
-Télécommunications
 
 Désignation alphanumérique
 
@@ -1511,6 +1548,33 @@ de facturer des biens et des services. 80
 numéros internationaux du type 00800 doivent être gratuites pour l’appelant. Sont
 réservées les taxes éventuelles perçues pour l’utilisation d’un raccordement sans
 contrat d’abonnement, comme un poste téléphonique payant public ou un raccordement mobile avec prépaiement des frais de communication.
+
+75
+76
+77
+78
+79
+80
+
+22
+
+Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Cette recommandation peut être obtenue auprès de l’Union internationale des
+télécommunications, Place des Nations, 1211 Genève.
+Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3385).
+
+Ressources d’adressage dans le domaine des télécommunications
+
+784.104
+
 3 L’OFCOM
 
 détermine les autres conditions d’utilisation des numéros attribués
@@ -1525,27 +1589,6 @@ individuellement est mis en service doit annoncer à l’OFCOM la date prévue p
 mise en service. Si le numéro n’est pas mis en service 180 jours après l’attribution, il
 est considéré comme révoqué et peut dès lors être immédiatement réattribué par
 l’OFCOM. Sur demande fondée, l’OFCOM peut prolonger ce délai.
-
-77
-78
-79
-80
-81
-
-22
-
-Introduit par le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Cette recommandation peut être obtenue auprès de l’Union internationale des
-télécommunications, Place des Nations, 1211 Genève.
-Introduit par le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
-(RO 2005 3385).
-Introduit par le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-
-Ressources d’adressage dans le domaine des télécommunications
-
-784.104
-
 2 Le fournisseur de services de télécommunication auprès duquel un numéro attribué
 
 individuellement est mis hors service doit annoncer à l’OFCOM la date de la mise
@@ -1578,29 +1621,32 @@ techniques et administratives nécessaires.
 l’accès aux numéros internationaux qui sont composés automatiquement au moyen
 de PC-dialers ou de webdialers. Ils doivent vérifier au moins tous les 30 jours si le
 blocage se justifie encore.
+
+81
+82
+83
+84
+
+Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3385).
+Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+
+23
+
+784.104
 Art. 24i85
+
+Télécommunications
 
 Réattribution
 
 Si le titulaire d’un numéro attribué individuellement est d’accord, ce dernier peut
 être immédiatement réattribué à un autre titulaire.
-
-82
-83
-84
-85
-
-Introduit par le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
-(RO 2005 3385).
-Introduit par le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Introduit par le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-
-23
-
-784.104
-
-Télécommunications
 
 Section 3
 
@@ -1641,21 +1687,34 @@ en service de nouveaux numéros courts.
 2 Les autres fournisseurs de services de télécommunication doivent offrir l’accès aux
 
 numéros courts à leurs abonnés au plus tard à la date de mise en service communiquée.
+
+85
+86
+87
+88
+
+24
+
+Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+Introduit par le ch. I de l’O du 19 fév. 2003, en vigueur depuis le 1er mars 2003
+(RO 2003 397).
+Nouvelle teneur selon le ch. I de l’O du 19 fév. 2003, en vigueur depuis le 1er mars 2003
+(RO 2003 397).
+
+Ressources d’adressage dans le domaine des télécommunications
+
 Art. 28
+
+784.104
 
 Services d’appel d’urgence
 
 1 Les numéros courts des services d’appel d’urgence, qui doivent être exploités par
 
 des organisations reconnues par les autorités compétentes, sont les suivants:89
-
-86
-87
-88
-89
-
-24
-
 a.
 
 112: service d’urgence européen;
@@ -1672,21 +1731,14 @@ d.
 
 143: main tendue;
 
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-Introduit par le ch. I de l’O du 19 fév. 2003 (RO 2003 397).
-Nouvelle teneur selon le ch. I de l’O du 19 fév. 2003 (RO 2003 397).
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-
-Ressources d’adressage dans le domaine des télécommunications
-
 e.
-
-784.104
 
 144: ambulances, appel d’urgence;
 
-f.90 147: secours téléphonique pour les enfants et les jeunes.
+f.90
+
+147: secours téléphonique pour les enfants et les jeunes.
+
 2 Aucun émolument n’est prélevé pour l’attribution et la gestion de ces numéros
 
 courts.
@@ -1715,7 +1767,29 @@ tives, le numéro court est révoqué.
 
 lière pour la sécurité publique, l’OFCOM peut admettre un nombre d’appels inférieur.
 Art. 3193
+
+89
+90
+91
+92
+93
+
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000, en vigueur depuis le 1er mai 2000
+(RO 2000 1093).
+Introduite par le ch. I de l’O du 5 avril 2000, en vigueur depuis le 1er mai 2000
+(RO 2000 1093).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+Abrogé par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 4775).
+
+25
+
+784.104
 Art. 31a94
+
+Télécommunications
 
 Services de renseignements sur les annuaires
 
@@ -1725,29 +1799,6 @@ de renseignements sur les annuaires suisses des abonnés au service téléphoniq
 public.
 1bis Le numéro attribué peut servir à la fourniture de services connexes offerts en sus
 des services de renseignements. L’OFCOM fixe les services connexes autorisés.95
-
-90
-91
-92
-93
-94
-95
-
-Introduite par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-Abrogé par le ch. I de l’O du 5 déc. 2003 (RO 2003 4775).
-Introduit par le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
-Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-
-25
-
-784.104
-
-Télécommunications
-
 2 Lors du dépôt de sa requête, le fournisseur doit établir de manière vraisemblable
 
 que son service enregistrera un nombre d’appels par année correspondant au moins à
@@ -1782,7 +1833,36 @@ sociale harmonisés au niveau européen doivent être gratuites pour l’appelan
 4 L’OFCOM peut édicter des conditions d’utilisation pour les numéros courts utilisés
 
 pour fournir des services harmonisés au niveau européen.
+
+94
+
+Introduit par le ch. I de l’O du 31 oct. 2001, en vigueur depuis le 15 nov. 2001
+(RO 2001 2726).
+95
+Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+96
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+97
+Nouvelle teneur selon le ch. I de l’O du 19 fév. 2003, en vigueur depuis le 1er mars 2003
+(RO 2003 397).
+98
+Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 1039).
+99
+Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+100 Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+
+26
+
+Ressources d’adressage dans le domaine des télécommunications
+
 Art. 32101
+
+784.104
 
 Annuaire et service de commutation pour malvoyants et
 personnes à mobilité réduite
@@ -1795,30 +1875,7 @@ les services de télécommunication102 doit être assuré par le biais du numér
 2 Aucun émolument n’est prélevé pour l’attribution et la gestion du numéro court
 
 1145.
-
-96
-
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-97
-Nouvelle teneur selon le ch. I de l’O du 19 fév. 2003 (RO 2003 397).
-98
-Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-99
-Introduit par le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-100 Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-101 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-102 RS 784.101.1
-
-26
-
-Ressources d’adressage dans le domaine des télécommunications
-
 Art. 33
-
-784.104
 
 Libre choix des fournisseurs des liaisons nationales et internationales
 
@@ -1867,6 +1924,22 @@ d.
 
 les divers services offerts.
 
+101
+
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+102 RS 784.101.1
+103 Nouvelle teneur selon le ch. I de l’O du 19 fév. 2003, en vigueur depuis le 1er mars 2003
+(RO 2003 397).
+104 Recommandation de l’UIT-T. Cette recommandation peut être obtenue auprès de l’Union
+internationale des télécommunications, Place des Nations, 1211 Genève 20.
+
+27
+
+784.104
+
+Télécommunications
+
 3 Les neuf dixièmes de DNIC restants sont réservés pour des besoins futurs, en prin-
 
 cipe ceux du titulaire du premier dixième.
@@ -1884,19 +1957,6 @@ Réattribution
 
 Tout DNIC ou dixième de DNIC attribué peut être immédiatement réattribué par
 l’OFCOM à un autre titulaire avec l’accord du titulaire actuel.
-103
-104
-
-Nouvelle teneur selon le ch. I de l’O du 19 fév. 2003 (RO 2003 397).
-Recommandation de l’UIT-T. Cette recommandation peut être obtenue auprès de l’Union
-internationale des télécommunications, Place des Nations, 1211 Genève 20.
-105 Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-
-27
-
-784.104
-
-Télécommunications
 
 Chapitre 4
 
@@ -1938,11 +1998,20 @@ attribué à un autre utilisateur en Suisse.
 lui est subordonnée.
 4 S’il entend exploiter un first level DSA, il est tenu de:
 
-28
-
 a.
 
+105
+
+28
+
 garantir la liaison entre les first level DSA en Suisse et ceux d’autres pays;
+
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000, en vigueur depuis le 1er mai 2000
+(RO 2000 1093).
+
+Ressources d’adressage dans le domaine des télécommunications
+
+784.104
 
 b.
 
@@ -1959,11 +2028,7 @@ d.
 faire en sorte que les données relatives aux adresses actualisées des exploitants de second level DSA soient accessibles en tout temps par le mode «on
 line».
 
-Ressources d’adressage dans le domaine des télécommunications
-
 Art. 40
-
-784.104
 
 Attribution d’adresses NSAP
 
@@ -2000,24 +2065,13 @@ Attribution d’un ICD
 1 Quiconque désire utiliser un code ICD selon la norme 6523 de l’ISO/IEC112 doit en
 
 faire la demande à l’OFCOM.113
-2 Si la demande remplit les conditions requises, l’OFCOM la transmet à l’organisme
 
-international compétent pour l’attribution.
-Art. 43
-
-Attribution d’un identificateur d’objet
-
-1 L’OFCOM attribue au requérant un identificateur d’objet qui dépend des branches
-
-attribuées à la Suisse lorsque:
 106
 107
 108
 109
 110
 111
-112
-113
 
 Cette recommandation peut être obtenue auprès de l’Union internationale des
 télécommunications, Place des Nations, 1211 Genève 20.
@@ -2031,10 +2085,6 @@ Cette norme peut être obtenue auprès du Secrétariat central de l’Organisati
 internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
 (RO 1999 378).
-Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation
-internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
-(RO 1999 378).
 
 29
 
@@ -2042,6 +2092,16 @@ Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1
 
 Télécommunications
 
+2 Si la demande remplit les conditions requises, l’OFCOM la transmet à l’organisme
+
+international compétent pour l’attribution.
+Art. 43
+
+Attribution d’un identificateur d’objet
+
+1 L’OFCOM attribue au requérant un identificateur d’objet qui dépend des branches
+
+attribuées à la Suisse lorsque:
 a.
 
 celui-ci est utilisé conformément aux normes internationales;
@@ -2074,6 +2134,45 @@ Attribution d’un ISPC
 1 Sur demande, l’OFCOM attribue un ISPC à quiconque offre un service de télécom-
 
 munication international public interconnecté avec des services internationaux équivalents.
+
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+
+30
+
+Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation
+internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
+(RO 1999 378).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001, en vigueur depuis le 15 nov. 2001
+(RO 2001 2726).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001, en vigueur depuis le 15 nov. 2001
+(RO 2001 2726).
+Cette recommandation peut être obtenue auprès de l’Union internationale des
+télécommunications, Place des Nations, 1211 Genève 20.
+Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation
+internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
+Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Cette recommandation peut être obtenue auprès de l’Union internationale des
+télécommunications, Place des Nations, 1211 Genève 20
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
+(RO 1999 378).
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
+(RO 1999 378).
+
+Ressources d’adressage dans le domaine des télécommunications
+
+784.104
+
 1bis Il peut attribuer un ISPC à l’exploitant d’un réseau radio privé GSM-R lorsque
 celui-ci n’offre aucun service de télécommunication international public.122
 2 Il traite les demandes d’attribution d’ISPC dans l’ordre d’arrivée des requêtes,
@@ -2088,41 +2187,6 @@ Attribution d’un NSPC
 1 L’OFCOM attribue et gère les points sémaphores nationaux du réseau intermédiai-
 
 re (NI=11).
-
-114
-115
-116
-117
-118
-119
-120
-121
-122
-123
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
-Cette recommandation peut être obtenue auprès de l’Union internationale des
-télécommunications, Place des Nations, 1211 Genève 20.
-Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation
-internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
-Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Cette recommandation peut être obtenue auprès de l’Union internationale des
-télécommunications, Place des Nations, 1211 Genève 20
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
-(RO 1999 378).
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
-(RO 1999 378).
-Introduit par le ch. I de l’O du 19 janv. 2005 (RO 2005 691).
-Cette recommandation peut être obtenue auprès de l’Union internationale des
-télécommunications, Place des Nations, 1211 Genève 20
-
-Ressources d’adressage dans le domaine des télécommunications
-
-784.104
-
 2 L’exploitant d’une installation de télécommunication gère les points sémaphores
 
 de son propre réseau (NI=10) selon la recommandation Q.705 de l’UIT-T124.
@@ -2155,7 +2219,39 @@ celui-ci n’offre aucun service de télécommunication.128
 3 Il traite les demandes d’attribution d’un MNC dans l’ordre d’arrivée des requêtes,
 
 jusqu’à épuisement des MNC attribués à la Suisse.129
+
+122
+123
+124
+125
+126
+127
+128
+129
+
+Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005
+(RO 2005 691).
+Cette recommandation peut être obtenue auprès de l’Union internationale des
+télécommunications, Place des Nations, 1211 Genève 20
+Cette recommandation peut être obtenue auprès de l’Union internationale des
+télécommunications, Place des Nations, 1211 Genève 20
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
+(RO 1999 378).
+Cette recommandation peut être obtenue auprès de l’Union internationale des
+télécommunications, Place des Nations, 1211 Genève 20.
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4775).
+Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er mars 2003
+(RO 2003 4775).
+
+31
+
+784.104
 Art. 47a130
+
+Télécommunications
 
 Attribution d’un seizième de code de verrouillage de groupe fermé
 d’utilisateurs (CUG IC)
@@ -2168,37 +2264,7 @@ recommandation Q.763 de l’UIT-T131.
 
 fermé d’utilisateurs dans l’ordre d’arrivée des requêtes, jusqu’à épuisement des
 codes attribués à la Suisse.
-
-124
-125
-126
-127
-128
-129
-130
-131
-
-Cette recommandation peut être obtenue auprès de l’Union internationale des
-télécommunications, Place des Nations, 1211 Genève 20
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
-(RO 1999 378).
-Cette recommandation peut être obtenue auprès de l’Union internationale des
-télécommunications, Place des Nations, 1211 Genève 20.
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 4775).
-Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 4775).
-Introduit par le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
-(RO 1999 378).
-Cette recommandation peut être obtenue auprès de l’Union internationale des
-télécommunications, Place des Nations, 1211 Genève 20.
-
-31
-
-784.104
 Art. 47b132
-
-Télécommunications
 
 Attribution d’un T-MNC pour les réseaux de radiocommunication
 PMR/PAMR
@@ -2207,21 +2273,61 @@ PMR/PAMR
 
 tion un Tetra Mobile Network Code selon la norme ETS 300 392-1 de l’ETSI133.
 2 Il traite les demandes d’attribution de T-MNC dans l’ordre d’arrivée des requêtes,
-
 jusqu’à épuisement des T-MNC attribués à la Suisse.
+
+Art. 47c134
+
+Attribution d’un indicatif d’appel pour la transmission de données
+sur les fréquences des radiocommunications à usage général
+
+Sur demande, l’OFCOM attribue un indicatif d’appel selon l’appendice 42 du
+règlement des radiocommunications du 17 novembre 1995135 pour la transmission
+de données sur les fréquences des radiocommunications à usage général, comme
+l’exige le protocole de transmission de données par paquets (packet radio).
 Art. 48
 
 Attribution d’un code de prestataire
 
 Sur demande, l’OFCOM attribue un code de prestataire selon la recommandation
-T.35 de l’UIT-T134.
-Art. 49135
+T.35 de l’UIT-T136.
+Art. 49137
 
 Attribution d’un code d’exploitant
 
-1 Quiconque désire utiliser un code d’exploitant selon la recommandation M.1400136
+1 Quiconque désire utiliser un code d’exploitant selon la recommandation M.1400138
 
 de l’UIT-T doit en faire la demande à l’OFCOM.
+130
+131
+132
+133
+134
+135
+136
+137
+
+32
+
+Introduit par le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
+(RO 1999 378).
+Cette recommandation peut être obtenue auprès de l’Union internationale des
+télécommunications, Place des Nations, 1211 Genève 20.
+Introduit par le ch. I de l’O du 31 oct. 2001, en vigueur depuis le 15 nov. 2001
+(RO 2001 2726).
+Cette norme peut être obtenue auprès de l’Institut européen des normes de
+télécommunication, 650, route des Lucioles, 06921 Sophia Antipolis, France.
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6581).
+RS 0.784.403.1
+Cette recommandation peut être obtenue auprès de l’Union internationale des
+télécommunications, Place des Nations, 1211 Genève 20
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000, en vigueur depuis le 1er mai 2000
+(RO 2000 1093).
+
+Ressources d’adressage dans le domaine des télécommunications
+
+784.104
+
 2 Si la demande remplit les conditions requises, l’OFCOM la transmet à l’organisme
 
 international compétent pour l’attribution.
@@ -2243,26 +2349,8 @@ paramètre de communication.
 est également tenu d’annoncer à l’OFCOM toute modification des données
 déterminantes pour l’attribution.
 
-132
-133
-
-Introduit par le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
-Cette norme peut être obtenue auprès de l’Institut européen des normes de
-télécommunication, 650, route des Lucioles, 06921 Sophia Antipolis, France.
-134 Cette recommandation peut être obtenue auprès de l’Union internationale des
-télécommunications, Place des Nations, 1211 Genève 20
-135 Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-136 Cette recommandation peut être obtenue auprès de l’Union internationale des
-télécommunications, Place des Nations, 1211 Genève.
-
-32
-
-Ressources d’adressage dans le domaine des télécommunications
-
 Chapitre 5
 Section 1
-
-784.104
 
 Dispositions finales
 Exécution
@@ -2275,13 +2363,13 @@ la présente ordonnance s’applique en Suisse.
 2 Il est habilité à conclure des accords internationaux portant sur des questions tech-
 
 niques ou administratives relatives à la présente ordonnance.
-3 …137
+3 …139
 
 Section 2
 
 Dispositions transitoires
 
-Art. 53138
+Art. 53140
 
 Adaptation des conditions générales du registre des noms
 de domaine dépendant du domaine «.ch»
@@ -2289,7 +2377,21 @@ de domaine dépendant du domaine «.ch»
 Le registre adapte les conditions générales de son offre de services et les soumet
 pour approbation à l’OFCOM (art. 14c, al. 2) dans les trois mois qui suivent l’entrée
 en vigueur des art. 14f, al. 3bis, et 14fbis.
-Art. 54139
+
+138
+
+Cette recommandation peut être obtenue auprès de l’Union internationale des
+télécommunications, Place des Nations, 1211 Genève.
+139 Abrogé par le ch. I de l’O du 9 mars 2007, avec effet au 1er avril 2007 (RO 2007 1039).
+140 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+
+33
+
+784.104
+Art. 54141
+
+Télécommunications
 
 Numéros courts
 
@@ -2299,26 +2401,10 @@ doivent être utilisés conformément à la décision d’attribution. Si le nom
 500 000 appels n’est pas atteint durant une année civile, le numéro concerné est
 définitivement mis hors service dans le délai d’un an. Les numéros ne peuvent être
 ni repris ni transférés à d’autres titulaires.
-
-137
-138
-
-Abrogé par le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-139 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5845).
-
-33
-
-784.104
-
-Télécommunications
-
-Art. 54a140
-Art. 55 et 56141
-Art. 56a142
-Art. 56b et 56c143
+Art. 54a142
+Art. 55 et 56143
+Art. 56a144
+Art. 56b et 56c145
 
 Section 3
 
@@ -2327,22 +2413,28 @@ Entrée en vigueur
 Art. 57
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-140
-
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093). Abrogé le ch. I de l’O du
-9 mars 2007 (RO 2007 1039).
-141 Abrogés le ch. I de l’O du 9 mars 2007 (RO 2007 1039).
-142 Introduit par le ch. I de l’O du 19 déc. 2001 (RO 2002 273). Abrogé le ch. I de l’O du
-9 mars 2007 (RO 2007 1039).
-143 Introduits par le ch. I de l’O du 19 janv. 2005 (RO 2005 691). Abrogés le ch. I de l’O du
-9 mars 2007 (RO 2007 1039).
+141
+142
+143
+144
+145
 
 34
+
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5845).
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093). Abrogé le ch. I de l’O du
+9 mars 2007, avec effet au 1er avril 2007 (RO 2007 1039).
+Abrogés le ch. I de l’O du 9 mars 2007, avec effet au 1er avril 2007 (RO 2007 1039).
+Introduit par le ch. I de l’O du 19 déc. 2001 (RO 2002 273). Abrogé le ch. I de l’O du
+9 mars 2007, avec effet au 1er avril 2007 (RO 2007 1039).
+Introduits par le ch. I de l’O du 19 janv. 2005 (RO 2005 691). Abrogés le ch. I de l’O du
+9 mars 2007, avec effet au 1er avril 2007 (RO 2007 1039).
 
 Ressources d’adressage dans le domaine des télécommunications
 
 784.104
-Annexe144
+Annexe146
 (art. 1)
 
 Termes et abréviations
@@ -2371,7 +2463,7 @@ DNSSEC (Domain Name System Security Extensions): protocole standardisé de
 l’IETF (Internet Engineering Task Force) permettant de sécuriser les données
 envoyées par le système des noms de domaine Internet (DNS).
 
-144
+146
 
 Nouvelle teneur selon le ch. II de l’O du 19 fév. 2003 (RO 2003 397). Mise à jour selon le
 ch. II des O du 5 déc. 2003 (RO 2003 4775), du 19 janv. 2005 (RO 2005 691) et du
