@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.11"
 title: "Justizreglement"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/30424/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/30428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6324"
 format: "pdf"
 ---
@@ -33,23 +33,27 @@ beschliesst:
 I. TITEL
 Verschiedene Bestimmungen
 Art. 1
+
 Gegenstand
-1 Dieses Reglement führt das Justizgesetz aus und enthält die
+
+Dieses Reglement führt das Justizgesetz aus und enthält die
 Verfahrenstarife.
+
+1
+
 2 Die Mediation wird in einer eigenen Verordnung geregelt.
+
 Art. 2
-
 Offizierinnen und Offiziere der Gerichtspolizei (Art. 65 JG)
-
 Mit den Aufgaben, die das Justizgesetz den Offizierinnen und Offizieren
 der Gerichtspolizei überträgt, werden beauftragt:
 a) die Kommandantin oder der Kommandant der Kantonspolizei und ihre
 oder seine Adjunktin oder ihr oder sein Adjunkt;
 1
 
-130.11
-
 Justizreglement
+
+130.11
 
 b) die Chefin oder der Chef und die Offizierinnen und Offiziere der
 Gendarmerie;
@@ -86,11 +90,8 @@ b) Einsichtnahme in die Daten
 1 In den Gerichtsakten enthaltene Veranlagungsanzeigen dürfen nur von der
 
 beschuldigten Person und ihrer Vertretung eingesehen werden.
-Im Übrigen sind die strafprozessualen Bestimmungen über die
+2 Im Übrigen sind die strafprozessualen Bestimmungen über die
 Aufbewahrung, die Vernichtung und die Archivierung anwendbar.
-
-2
-
 Art. 6
 c) Benutzungsreglement
 Die Kantonale Steuerverwaltung erlässt ein Benutzungsreglement und
@@ -98,9 +99,9 @@ unterbreitet es dem Staatsrat zur Genehmigung.
 
 2
 
-130.11
-
 Justizreglement
+
+130.11
 
 Art. 7
 
@@ -116,17 +117,12 @@ Betrag darf jedoch das Doppelte des ordentlichen Höchstbetrags nicht
 3 Gegen den Entscheid über die Ausrichtung und den Betrag der Belohnung
 kann keine Beschwerde geführt werden.
 Art. 8
-
 b) Auszahlung
-
 Die Verfahrensleitung teilt ihren Entscheid dem Amt für Justiz mit, das für
 die Auszahlung der Belohnung zuständig ist.
 Art. 9
-
 Rechtshilfe (Art. 196 ZPO)
-
 1 Begehren um Rechtshilfe sind an die Präsidentin oder den Präsidenten des
-
 Gerichts des Gerichtskreises zu richten, in dem sich die vom
 Rechtshilfebegehren betroffene Person oder Sache befindet.
 2 Die Behandlung des Rechtshilfebegehrens kann einer Gerichtsschreiberin
@@ -153,6 +149,7 @@ die
 von
 den
 Gerichtsschreibereien verlangten Leistungen auferlegt werden können.
+
 2 Die Gerichtskosten umfassen:
 
 3
@@ -161,8 +158,15 @@ Gerichtsschreibereien verlangten Leistungen auferlegt werden können.
 
 Justizreglement
 
-a) die Gerichtsgebühren, namentlich die Pauschalen für das
+a) die Gerichtsgebühren, namentlich die
 Schlichtungsverfahren und den Entscheid;
+
+Pauschalen
+
+für
+
+das
+
 b) die Kosten der Beweisführung;
 c) die Kosten für die Übersetzung;
 d) die Kosten für die Vertretung des Kindes (Art. 299 und 300 ZPO);
@@ -179,15 +183,13 @@ von der zuständigen Richterin oder vom zuständigen Richter festgesetzt,
 wobei namentlich der Streitwert, die Kompliziertheit des Verfahrens und
 die wirtschaftlichen Verhältnisse der zur Bezahlung der Kosten verurteilten
 Partei berücksichtigt werden.
-3 Die Gerichtsgebühren gehören dem Staat.
 1
+
+3 Die Gerichtsgebühren gehören dem Staat.
 
 Art. 12
-
 Kosten der Beweisführung
-
 1
-
 Die Kosten der Beweisführung umfassen sämtliche von der
 Gerichtsschreiberei
 bezahlten
@@ -211,29 +213,21 @@ Mitglieder der Gerichtsbehörden hinzugerechnet werden.
 
 4
 
-130.11
-
 Justizreglement
 
+130.11
+
 Art. 13
-
 Gerichtskostenliste
-
-1
-
-Die Gerichtskostenliste wird am Ende jedes Rechtsstreites oder jedes
+1 Die Gerichtskostenliste wird am Ende jedes Rechtsstreites oder jedes
 Verfahrens festgesetzt und den Gerichtsakten beigelegt.
 2 Die Gerichtskosten werden dem Konto derjenigen Partei belastet, die sie
 durch ihre Begehren veranlasst hat. Wurde die Prozesshandlung von beiden
 Parteien gemeinsam verlangt, so werden die Gerichtskosten zu gleichen
 Teilen auf die Parteien verteilt.
 Art. 14
-
 Verfahren
-
-1
-
-Kommt es zu einem Urteil, so wird der Gesamtbetrag der
+1 Kommt es zu einem Urteil, so wird der Gesamtbetrag der
 Gerichtskostenliste jeder Partei im Dispositiv angeführt.
 2 In den übrigen Fällen wird die Liste von der Präsidentin oder vom
 Präsidenten der zuständigen Behörde und von der Gerichtsschreiberin oder
@@ -241,9 +235,7 @@ vom Gerichtsschreiber unterzeichnet.
 3 Die Gerichtsschreiberin oder der Gerichtsschreiber der betreffenden
 Gerichtsbehörde kassiert den auf der Liste aufgeführten Betrag ein.
 Art. 15
-
 Beschwerde
-
 Wer den Grundsatz, die Höhe oder die Verteilung der Gerichtskosten (Art.
 13 Abs. 2) bestreitet, kann nach den Artikeln 110 und 319 ff. der
 Zivilprozessordnung Beschwerde beim Moderationshof erheben.
@@ -251,14 +243,14 @@ Art. 16
 
 Überprüfung durch den Moderationshof
 
-1
-
 Der Moderationshof kann die Festsetzung der in diesem Kapitel
 vorgesehenen Gebühren überprüfen; die Befugnisse des Kantonsgerichts
 bleiben vorbehalten.
 2 Er kann, so oft er es als nützlich erachtet, verlangen, dass ihm der Stand
 der Gerichtsgebühren in Zivilsachen mitgeteilt und die entsprechenden
 Akten herausgegeben werden.
+1
+
 Art. 17
 
 Gebühren der Gerichtsschreiberei
@@ -266,18 +258,18 @@ Gebühren der Gerichtsschreiberei
 1 Die Gebühren der Gerichtsschreiberei sind Abgaben für Amtshandlungen,
 
 die auf Verlangen:
+
 a) ausserhalb eines hängigen Rechtsstreites vorgenommen werden;
 b) im Verlauf des Verfahrens vorgenommen werden, aber ohne dass sie
 gesetzlich vorgesehen sind oder von der Richterin oder vom Richter
 angeordnet wurden.
 2 Sie werden gemäss diesem Kapitel von der Gerichtsschreiberei
 festgesetzt; sie müssen in der Regel von der Person, die sie veranlasst hat,
-
 5
 
-130.11
-
 Justizreglement
+
+130.11
 
 unverzüglich bezahlt werden. Diese Person kann verlangen, dass der Betrag
 auf dem betreffenden Aktenstück eingetragen wird.
@@ -286,70 +278,59 @@ dem Staat.
 2. Kantonsgericht und Gerichtsbehörden der Bezirke
 2.1 Gerichtsgebühren
 Art. 18
+
 Pauschale für das Schlichtungsverfahren
+
 Die angerufene Gerichtsbehörde erhebt eine Schlichtungsgebühr von 50 bis
-1000 Franken.
+10 000 Franken.
 Art. 19
 
 Pauschale für den Entscheid
 a) Kantonsgericht
 1 Das Kantonsgericht oder einer seiner Gerichtshöfe erhebt für jede
-Streitsache eine Gebühr von 100 bis 50 000 Franken.
-2 Der Höchstbetrag kann auf 100 000 Franken erhöht werden, wenn es sich
-um Streitsachen handelt, die in einziger kantonaler Instanz behandelt
+Streitsache eine Gebühr von 100 bis 200 000 Franken.
+2 Der Höchstbetrag kann auf 1 000 000 Franken erhöht werden, wenn es
+sich um Streitsachen handelt, die in einziger kantonaler Instanz behandelt
 werden oder die besonders bedeutend sind.
 Art. 20
 
 b) Zivilgericht
 
-1 Das Zivilgericht erhebt eine Gebühr von 100 bis 50 000 Franken.
+1 Das Zivilgericht erhebt eine Gebühr von 100 bis 500 000 Franken.
+
+Bei besonderen Schwierigkeiten oder bei einem sehr hohen Streitwert
+kann der Höchstbetrag verdoppelt werden.
+
 2
 
-Bei besonderen Schwierigkeiten oder bei einem Streitwert von über
-250 000 Franken kann der Höchstbetrag verdoppelt werden.
 Art. 21
 
 c) Vormundschaftskammer des Bezirks
 
-1 Die Vormundschaftskammer des Bezirks erhebt eine Gebühr von 30 bis
-
-5000 Franken.
-2 Aus Gründen der Billigkeit oder bei besonderen Umständen
-
-kann die
-Vormundschaftskammer mit einem begründeten Entscheid auf eine Gebühr
-verzichten.
+…
 Art. 22
-
 d) Arbeitsgericht
-
-1
-
 Soweit Gerichtsgebühren auferlegt werden können, setzt das
 Arbeitsgericht oder dessen Präsidentin oder Präsident eine Gebühr von 50
 bis 3000 Franken fest.
 2 Bei besonderen Schwierigkeiten kann der Höchstbetrag verdoppelt
 werden.
-
-6
-
-130.11
-
-Justizreglement
+1
 
 Art. 23
-
 e) Präsidentin oder Präsident des Zivilgerichts
-
 Präsidentinnen und Präsidenten des Zivilgerichts erheben in den
 Angelegenheiten aus ihrer Zuständigkeit eine Gebühr nach Artikel 20 Abs.
 1 dieses Reglements.
+6
+
+Justizreglement
+
+130.11
+
 Art. 24
-
 f) Hinterlegung
-
 1 Bei Hinterlegung erhebt die Präsidentin oder der Präsident eine Gebühr,
-
 die in Prozenten des Wertes der hinterlegten Sache berechnet wird. Die
 Gebühr beträgt 1 %, mindestens jedoch 30 und höchstens 1000 Franken.
 2 Die Gebühr muss von der Person bezahlt werden, die die hinterlegte
@@ -372,9 +353,7 @@ d) für die Registrierung einer Hinterlegung.
 zahlreiche Fotokopien gleichzeitig gemacht werden, so kann dieser Betrag
 herabgesetzt werden.
 Art. 26
-
 Sonderfälle
-
 Für Amtshandlungen bei öffentlichem Inventar, bei amtlichen
 Liquidationen und bei Versteigerungen werden die Gebühren entsprechend
 den Bestimmungen berechnet, die für analoge Verrichtungen im
@@ -387,24 +366,26 @@ Gebühren der Friedensrichterin oder des Friedensrichters
 
 1 Die Friedensrichterin oder der Friedensrichter erhebt für jede Rechtssache
 
-eine Gebühr von 50 bis 1000 Franken.
-7
-
-130.11
-
-Justizreglement
-2
-
-Bei besonderen Schwierigkeiten kann der Höchstbetrag verdoppelt
+eine Gebühr von 50 bis 2000 Franken.
+2 Bei besonderen Schwierigkeiten kann der Höchstbetrag verdoppelt
 werden.
 Art. 28
 
 Gebühren des Friedensgerichts
 
-1 Das Friedensgericht erhebt eine Gebühr von 70 bis 2000 Franken.
-2 Bei besonderen Schwierigkeiten oder einem Streitwert von über 40 000
+1 Das Friedensgericht erhebt eine Gebühr von 70 bis 7000 Franken.
 
-Franken kann der Höchstbetrag verdoppelt werden.
+7
+
+Justizreglement
+
+130.11
+
+2 Bei besonderen Schwierigkeiten oder bei einem hohen Streitwert kann der
+
+Höchstbetrag verdoppelt werden.
+3 Wird das Friedensgericht als Kindes- und Erwachsenenschutzbehörde
+tätig, so erhebt es eine Gebühr von 70 bis 5000 Franken.
 Art. 29
 
 Gebühren für besondere Verfahren
@@ -417,20 +398,24 @@ a) 1,5 ‰ für den Teil des Werts, der 100 000 Franken nicht übersteigt,
 jedoch mindestens 50 Franken;
 b) 0,75 ‰ für den Teil des Werts, der 100 000 Franken übersteigt, jedoch
 höchstens 3000 Franken.
-2 Für die Prüfung und die Genehmigung der Abrechnung eines Vormunds,
-Beirats oder Beistands wird unabhängig von der Zahl der Sitzungen im
-Verhältnis zum Vermögen eine Gebühr erhoben von:
+2 Für die Prüfung und die Genehmigung der Abrechnung eines Vormunds
+oder Beistands wird unabhängig von der Zahl der Sitzungen im Verhältnis
+zum Vermögen eine Gebühr erhoben von:
 a) 1,5 ‰ für den Teil des Vermögens, der 30 000 Franken nicht
 übersteigt;
 b) 0,75 ‰ für den Teil des Vermögens von 30 000 bis 100 000 Franken;
 c) 0,35 ‰ für den Teil des Vermögens, der 100 000 Franken übersteigt,
 jedoch höchstens 250 Franken.
+3 Beträgt das Reinvermögen der betroffenen Person weniger als 10 000
+Franken und ist ihr Einkommen bescheiden, so wird für die Prüfung und
+Genehmigung der Beistandschaftsrechnung keine Gebühr erhoben.
+4 Für Entscheide der gerichtlichen Beurteilung nach Artikel 3 Abs. 2 KESG
+wird eine Gebühr von 30 bis 1000 Franken erhoben.
 Art. 30
-
-e) Gebührenfreiheit
-
-Beträgt das Reinvermögen der betroffenen Person weniger als 10 000
-Franken und ist ihr Einkommen bescheiden, so wird keine Gebühr erhoben.
+Gebührenfreiheit
+Aus Gründen der Billigkeit oder unter besonderen Umständen kann die
+Friedensrichterin oder der Friedensrichter oder das Friedensgericht mit
+einem begründeten Entscheid auf eine Gebühr verzichten.
 Art. 31
 
 Gebühren der Gerichtsschreiberei
@@ -442,39 +427,24 @@ Mitteilung;
 b) für jede Auskunft, die Nachforschungen mit einer Dauer von bis zu
 einer Viertelstunde erfordert, sowie zusätzlich für jede weitere
 Viertelstunde;
-c) für die Übertragung einer Amtshandlung in ein Protokoll oder ein
-Register, je halbe Seite.
-
 8
+
+Justizreglement
 
 130.11
 
-Justizreglement
-2
-
-Für Fotokopien beträgt die Gebühr 40 Rappen je Kopie. Können
+c) für die Übertragung einer Amtshandlung in ein Protokoll oder ein
+Register, je halbe Seite.
+2 Für Fotokopien beträgt die Gebühr 40 Rappen je Kopie. Können
 zahlreiche Fotokopien gleichzeitig gemacht werden, so kann dieser Betrag
 herabgesetzt werden.
 3 Für die Registrierung und Aufbewahrung von Wertschriften und
 Wertsachen wird jährlich eine Gebühr von ½ ‰ des Werts erhoben.
 4 Für jede andere Amtshandlung wird je nach Bedeutung und Zeitaufwand
 eine Gebühr von 15 bis 40 Franken erhoben.
-4. Gebühren im Bereich der fürsorgerischen Freiheitsentziehung
+4. …
 Art. 32
-1 Für einen Entscheid im Bereich der fürsorgerischen Freiheitsentziehung
-
-erhebt:
-a) die Oberamtsperson oder die Ärztin oder der Arzt eine Gebühr von 30
-bis 100 Franken;
-b) die
-Aufsichtskommission
-im
-Bereich
-der
-fürsorgerischen
-Freiheitsentziehung eine Gebühr von 30 bis 750 Franken.
-2 Die Gebühr des Friedensgerichts wird nach Artikel 28 dieses Reglements
-festgesetzt.
+…
 2. KAPITEL
 Verfahrenskosten in Strafsachen (Art. 124 JG und 424 StPO)
 1. Allgemeine Bestimmungen
@@ -488,41 +458,37 @@ die von den Gerichtsbehörden behandelten Strafsachen und für die von den
 Gerichtsschreibereien dieser Behörden verlangten Leistungen auferlegt
 werden können.
 2 Diese Kosten umfassen:
+
 a) die Gerichtsgebühren;
 b) die Auslagen.
 3 Die Bestimmungen des Bundesrechts oder der interkantonalen
 Konkordate über Tarife sowie die Bestimmungen der kantonalen
 Spezialgesetzgebung bleiben vorbehalten.
-
-9
-
-130.11
-
-Justizreglement
-
 Art. 34
 
 Gerichtsgebühren
 
 Die Gerichtsgebühren werden für Amtshandlungen erhoben, die von der
 Strafrichterin oder vom Strafrichter vorgenommen oder angeordnet wurden.
+
+9
+
+Justizreglement
+
+130.11
+
 Art. 35
-
 Auslagen
-
 Die Auslagen umfassen die von der Gerichtsschreiberei bezahlten Beträge,
 namentlich die Kosten für die amtliche Verteidigung und unentgeltliche
 Verbeiständung sowie für Übersetzungen, Gutachten, die Mitwirkung
 anderer Behörden und Post-, Telefon- und ähnliche Spesen nach Artikel
 422 StPO.
 Art. 36
-
 Festsetzungsbehörde
-
 1 Die Kosten werden von der Richterin oder vom Richter oder von der
-
 Präsidentin oder vom Präsidenten der Entscheidbehörde festgesetzt.
-Die Präsidentin oder der Präsident des Kantonsgerichts oder des
+2 Die Präsidentin oder der Präsident des Kantonsgerichts oder des
 angerufenen Gerichtshofs des Kantonsgerichts setzt nur die Kosten für das
 von dieser Behörde durchgeführte Verfahren fest. Die übrigen Kosten
 werden festgesetzt:
@@ -532,9 +498,6 @@ anderen Richter übertragen wird;
 b) von der neu angerufenen Richterin oder vom neu angerufenen Richter,
 wenn die Angelegenheit einer anderen Richterin oder einem anderen
 Richter übertragen wird.
-
-2
-
 Art. 37
 
 Bestreitung
@@ -543,11 +506,8 @@ Die Richtigkeit der Strafkostenliste und ihre Übereinstimmung mit diesem
 Kapitel können nach den Bestimmungen der Strafprozessordnung
 angefochten werden.
 Art. 38
-
 Inkasso
-
 1 Die Gerichtsschreiberin oder der Gerichtsschreiber der Gerichtsbehörde,
-
 die die Kosten festgesetzt hat, kassiert diese ein. Die von der Strafkammer
 festgesetzten Kosten werden zu den von der Gerichtsschreiberin oder vom
 Gerichtsschreiber der betreffenden Gerichtsbehörde einzuziehenden Kosten
@@ -556,13 +516,6 @@ ausschliesslich vor der Strafkammer stattfand.
 2 Wenn ein Straffall einer anderen Gerichtsbehörde übertragen wird,
 vergütet deren Gerichtsschreiberin oder Gerichtsschreiber die Auslagen der
 früher angerufenen Gerichtsbehörde sofort zurück.
-
-10
-
-130.11
-
-Justizreglement
-
 Art. 39
 
 Gebühren der Gerichtsschreiberei
@@ -570,6 +523,13 @@ Gebühren der Gerichtsschreiberei
 1 Die Gebühren der Gerichtsschreiberei sind Abgaben für Amtshandlungen,
 
 die auf Verlangen:
+
+10
+
+130.11
+
+Justizreglement
+
 a) ausserhalb eines hängigen Rechtsstreites vorgenommen werden;
 b) im Verlauf des Verfahrens vorgenommen werden, aber ohne dass sie
 gesetzlich vorgesehen sind oder von der Richterin oder vom Richter
@@ -578,77 +538,72 @@ angeordnet wurden.
 festgesetzt.
 2. Gerichtsgebühren
 Art. 40
-
 Untersuchungsbehörden
-
 Es werden folgende Gebühren erhoben für einen Straffall, der endgültig
 erledigt wurde von:
 Fr.
 
 a) der Staatsanwaltschaft
-b) der Jugendrichterin oder vom Jugendrichter
-Art. 41
 
 25 – 10 000.–
+
+b) der Jugendrichterin oder vom Jugendrichter
+
 20 – 1000.–
 
+Art. 41
 Zwangsmassnahmengericht
-
 Das Zwangsmassnahmengericht erhebt für einen Straffall eine Gebühr von
 20 bis 1000 Franken.
 Art. 42
-
 Erstinstanzliche Behörden
-
 Es werden folgende Gebühren erhoben für einen Straffall, der abgeurteilt
 wurde:
 Fr.
 
-a)
-b)
-c)
-d)
-e)
+a) vom Wirtschaftsstrafgericht
 
-vom Wirtschaftsstrafgericht
-vom Bezirksstrafgericht
-vom Jugendstrafgericht
-von der Polizeirichterin oder vom Polizeirichter
-von der Übertretungsstrafbehörde
+250 – 100 000.–
+
+b) vom Bezirksstrafgericht
+
+150 – 50 000.–
+
+c) vom Jugendstrafgericht
+
+25 – 1500.–
+
+d) von der Polizeirichterin oder vom Polizeirichter
+
+20 – 10 000.–
+
+e) von der Übertretungsstrafbehörde
+
+20 – 1500.–
 
 Art. 43
-
-250 – 30 000.–
-150 –10 000.–
-25 – 1250.–
-20 – 5000.–
-20 – 1250.–
-
 Kantonsgericht
-
 Für jeden Entscheid des Kantonsgerichts oder eines seiner Gerichtshöfe
-wird eine Gebühr von 150 bis 7500 Franken erhoben.
-
+wird eine Gebühr von 150 bis 10 000 Franken erhoben.
+Art. 44
+Erhöhung der Gebühr
+1 Die Gerichtsbehörde ist an die in den Artikeln 40–43 dieses Reglements
+festgesetzten Höchstbeträge nicht gebunden, wenn:
+a) der Fall besonders bedeutend oder besonders schwierig ist;
 11
-
-130.11
 
 Justizreglement
 
-Art. 44
+130.11
 
-Erhöhung der Gebühr
-
-1 Die Gerichtsbehörde ist an die in den Artikeln 40–43 dieses Reglements
-
-festgesetzten Höchstbeträge nicht gebunden, wenn:
-a) der Fall besonders bedeutend oder besonders schwierig ist;
 b) in den Straffall mehrere beschuldigte Personen verwickelt sind.
 2 Die Gebühr darf jedoch für jede beschuldigte Person das Doppelte des
 vorgesehenen Höchstbetrages nicht übersteigen.
 3. Auslagen
 Art. 45
+
 Angemessene Entschädigung
+
 Die Anzeigerin oder der Anzeiger, die Klägerin oder der Kläger, die
 Dolmetscherin oder der Dolmetscher und die Zeugin oder der Zeuge, die
 gerichtlich vorgeladen wurden, sowie die sachverständige Person erhalten
@@ -662,17 +617,12 @@ berechnet.
 1
 
 Art. 46
-
 Gerichtspolizei
-
 Die Gerichtspolizei stellt gegebenenfalls ihre Kostenrechnung nach ihren
 Tarifen auf.
 Art. 47
-
 Fahrkosten- und Verpflegungsentschädigungen
-
 1 Die Richterinnen und Richter und die Mitarbeitenden des Gerichtswesens
-
 haben bei Reisen im Verlauf eines Strafverfahrens Anspruch auf eine
 Fahrkostenentschädigung, die nach dem Reglement über das Staatspersonal
 berechnet wird.
@@ -683,36 +633,37 @@ b) 65 Franken für Reisen zwischen 22 und 7 Uhr oder an Sonn- und
 Feiertagen.
 3 Diese Entschädigung kann nicht zur Entschädigung für eine Abendsitzung
 nach Artikel 7 des Beschlusses vom 5. Dezember 1977 betreffend die
-
-12
-
-130.11
-
-Justizreglement
-
 Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden für
 eine Abendsitzung hinzugerechnet werden.
 4 Die Verpflegungsentschädigung der Richterinnen und Richter und der
 Mitarbeitenden des Gerichtswesens im Falle von Reisen im Verlauf des
 Strafverfahrens beträgt 23 Franken pro Mahlzeit. Diese Entschädigung
+12
+
+Justizreglement
+
+130.11
+
 kann nicht zur Entschädigung nach den Artikeln 5 und 8 des Beschlusses
 vom 5. Dezember 1977 betreffend die Festsetzung der Entschädigungen der
 Mitglieder der Gerichtsbehörden hinzugerechnet werden.
 Art. 48
+
 Tatsächliche Kosten
+
 Decken die vorgesehenen Entschädigungen die Verpflegungs- und
 Unterkunftskosten nicht, so können an Stelle dieser Entschädigungen die
 tatsächlichen Kosten in Rechnung gestellt werden.
 Art. 49
-
 Festsetzungsbehörde
-
 Die Richterin oder der Richter oder die Präsidentin oder der Präsident der
 angerufenen Gerichtsbehörde setzt die Entschädigungen und Kosten für die
 Personen nach den Artikeln 45–48 dieses Reglements und für die übrigen
 vorgeladenen Personen fest.
 Art. 50
+
 Amtliche Verteidigung
+
 Die Entschädigungen der amtlichen Verteidigung werden nach dem
 Justizgesetz und den Artikeln 56 ff. dieses Reglements festgesetzt.
 4. Gebühren der Gerichtsschreiberei
@@ -733,9 +684,9 @@ ausserhalb der Gerichtsschreiberei, so beträgt die Gebühr 50 Franken.
 
 13
 
-130.11
-
 Justizreglement
+
+130.11
 
 3. KAPITEL
 Mediation (Art. 127 Abs. 3 JG)
@@ -747,10 +698,9 @@ a) Allgemeines
 gerichtlichen Verfahrens wird von der in der Sache zuständigen Behörde
 aufgrund eines Stundentarifs von 150 Franken festgesetzt.
 2 Die Auslagen werden zusätzlich in Rechnung gestellt.
+
 Art. 53
-
 b) Bei unentgeltlicher Mediation
-
 Bei unentgeltlicher Mediation beträgt die Entschädigung der Mediatorin
 oder des Mediators 130 Franken pro Stunde.
 Art. 54
@@ -775,13 +725,13 @@ Art. 56
 
 Gegenstand
 
-1
-
 Die folgenden Bestimmungen regeln den Tarif für die unentgeltliche
 Rechtspflege in Zivil- und Strafsachen und für die Hilfe an Opfer von
 Straftaten.
 2 Die unentgeltliche Rechtspflege in Verwaltungssachen richtet sich nach
 dem Gesetz über die Verwaltungsrechtspflege.
+1
+
 Art. 57
 
 Angemessene Entschädigung
@@ -793,15 +743,17 @@ und des Schwierigkeitsgrads der Angelegenheit festgesetzt.
 
 14
 
-130.11
-
 Justizreglement
-2
+
+130.11
 
 Wird die Entschädigung auf Grund einer detaillierten Kostenliste
 festgesetzt, so beträgt der Stundenansatz 180 Franken. Dieser
 Stundenansatz wird herabgesetzt, wenn die Angelegenheit hauptsächlich
 von einer Praktikantin oder einem Praktikanten behandelt worden ist.
+
+2
+
 Art. 58
 
 Auslagen
@@ -820,14 +772,14 @@ Art. 59
 
 Rückforderung (Art. 123 Abs. 3 JG)
 
-1
-
 Das Amt für Justiz kann die Rückerstattung der Kosten für die
 unentgeltliche Rechtspflege verlangen.
 2 Es kann alle Unterlagen anfordern, die für die Feststellung der
 wirtschaftlichen Situation der rückgabepflichtigen Person notwendig sind.
 3 Im Falle einer Bestreitung erlässt es eine Verfügung nach dem Gesetz
 über die Verwaltungsrechtspflege.
+1
+
 Art. 60
 
 Bereitschaftsdienst (Art. 144 JG)
@@ -835,18 +787,14 @@ Bereitschaftsdienst (Art. 144 JG)
 1 Die Anwältin oder der Anwalt im Bereitschaftsdienst muss erreichbar und
 
 in der Lage sein, unverzüglich tätig zu werden.
+2
 Für einen Einsatz während des Bereitschaftsdiensts hat die Anwältin oder
 der Anwalt Anspruch auf eine zusätzliche Entschädigung von 60 Franken
 pro Stunde.
 
-2
-
 Art. 61
-
 Angemessene Entschädigung nach OHG
-
 1 Für die Festsetzung der angemessenen Entschädigung, die der Staat den
-
 Anwältinnen und Anwälten gemäss den Artikeln 3 und 4 OHG ausrichtet,
 gelten die Artikel 57 und 58 dieses Reglements.
 2 Die angemessene Pauschalentschädigung wird gestützt auf eine
@@ -855,26 +803,30 @@ Anwalts detailliert aufgeführt werden.
 
 15
 
-130.11
-
 Justizreglement
+
+130.11
 
 5. KAPITEL
 Parteientschädigung in Zivilsachen (Art. 124 JG und 96 ZPO)
 1. Geltungsbereich
 Art. 62
 1 Die folgenden Bestimmungen regeln die Festsetzung des Anwaltshonorars
+
 und der Anwaltsauslagen, die in Zivilsachen als Parteientschädigung
 geschuldet werden.
-2 Sie gelten für Vormundschaftssachen sinngemäss.
+2 Sie gelten für Kindes- und Erwachsenenschutzsachen sinngemäss.
+
 3 Sie gelten ebenfalls sinngemäss für die Parteientschädigungen, die von
+
 den Organen der Ziviljustiz zugesprochen werden, wenn sie über
 Streitsachen des Schuldbetreibungsrechts urteilen; die Spezialtarife bleiben
 vorbehalten.
 2. Honorar
+
 Art. 63
 Allgemeines
-Das als Parteientschädigung geschuldete Anwaltshonorar wird global
+1 Das als Parteientschädigung geschuldete Anwaltshonorar wird global
 (Art. 64) oder detailliert (Art. 65) festgesetzt.
 2 Bei globaler Festsetzung berücksichtigt die Behörde namentlich Art,
 Schwierigkeit und Umfang des Verfahrens sowie die notwendige Arbeit der
@@ -886,15 +838,9 @@ und die auf dem Spiel stehenden Interessen.
 4 Die in diesem Kapitel erwähnten Beträge schliessen die Mehrwertsteuer
 nicht ein; diese wird auf der Kostenliste der Anwältin oder des Anwalts und
 im Festsetzungsentscheid getrennt aufgeführt.
-1
-
 Art. 64
-
 Globale Festsetzung
-
-1
-
-In den folgenden Fällen wird das als Parteientschädigung geschuldete
+1 In den folgenden Fällen wird das als Parteientschädigung geschuldete
 Anwaltshonorar in Form einer globalen Entschädigung festgesetzt:
 a) bei Streitigkeiten, die in die Zuständigkeit des Einzelgerichts fallen, mit
 Ausnahme derjenigen, die ihm nach Artikel 56 des Gesetzes vom 28.
@@ -903,16 +849,16 @@ Entschädigung: 6000 Franken;
 
 16
 
-130.11
-
 Justizreglement
+
+130.11
 
 b) bei Streitigkeiten, die in die Zuständigkeit des Arbeitsgerichts fallen,
 wenn der Streitwert 30 000 Franken nicht übersteigt: Höchstbetrag der
 Entschädigung: 6000 Franken;
-c) bei Streitigkeiten, in denen eine Vormundschaftsbehörde eine
-Parteientschädigung zuspricht: Höchstbetrag der Entschädigung: 3000
-Franken;
+c) bei Streitigkeiten, in denen die Kindes- und Erwachsenenschutzbehörde
+eine Parteientschädigung zuspricht: Höchstbetrag der Entschädigung:
+3000 Franken;
 d) bei Intervention als Zivilpartei im Strafprozess:
 – vor Untersuchungsbehörden und erstinstanzlichen Behörden:
 Höchstbetrag der Entschädigung: 15 000 Franken,
@@ -939,23 +885,20 @@ In den nicht in Artikel 64 dieses Reglements geregelten Streitigkeiten wird
 das als Parteientschädigung geschuldete Honorar aufgrund eines
 Stundentarifs von 230 Franken festgesetzt. Artikel 66 bleibt vorbehalten.
 Art. 66
-
 b) Zuschlag
-
-1
-
 Ein angemessener Zuschlag kann gewährt werden, wenn besondere
 Umstände, die ohne Einfluss auf die Anzahl der geleisteten Arbeitsstunden
 waren, es rechtfertigen. Die gesamte Entschädigung darf jedoch den
 doppelten Betrag des nach Artikel 65 festgesetzten Honorars nicht
 übersteigen.
 
+1
+
 17
 
-130.11
-
 Justizreglement
-2
+
+130.11
 
 In vermögensrechtlichen Streitigkeiten werden die gemäss Artikel 65
 festgesetzten Honorare nach folgender Abstufung um höchstens 350 %
@@ -976,6 +919,8 @@ d) um 250 % für einen Streitwert von 3 000 000 Franken; dieser Satz
 erhöht sich je weitere 500 000 Franken bis zum Betrag von 17 000 000
 Franken gemäss Abstufung im Anhang 2; der Streitwert wird auf die
 nächsttieferen 500 000 Franken abgerundet;
+2
+
 e) um 350 % für einen Streitwert von 17 000 000 Franken und mehr.
 3 Der Streitwert nach Absatz 2 ist der nach den Artikeln 91 ff. ZPO
 berechnete Streitwert.
@@ -996,20 +941,15 @@ Betrags herabgesetzt werden, wenn der Prozess ohne Urteil erledigt wird,
 die zur Parteientschädigung verurteilte Partei säumig war, das Verfahren
 besonders kurz war oder ein offensichtliches Missverhältnis zwischen dem
 Streitwert und dem Interesse der Parteien am Prozess besteht.
-
 18
-
-130.11
 
 Justizreglement
 
+130.11
+
 Art. 67
-
 c) Korrespondenz
-
-1
-
-Korrespondenz und Telefongespräche, die zur Führung des Prozesses
+1 Korrespondenz und Telefongespräche, die zur Führung des Prozesses
 notwendig waren und den Rahmen einer einfachen Aktenverwaltung nicht
 überschreiten, insbesondere Übermittlungsschreiben, Gesuche um
 Fristerstreckung oder um Verschiebung einer Verhandlung, geben einzig
@@ -1019,7 +959,7 @@ Anspruch auf ein Pauschalhonorar von höchstens 500 Franken.
 ausserordentlich umfangreich war.
 3. Auslagen
 Art. 68
-Die zur Führung des Prozesses notwendigen Auslagen werden zum
+1 Die zur Führung des Prozesses notwendigen Auslagen werden zum
 Selbstkostenpreis verrechnet; die folgenden Bestimmungen bleiben
 vorbehalten.
 2 Für Fotokopien beträgt die Gebühr 40 Rappen je Kopie. Können
@@ -1031,8 +971,6 @@ Artikeln 76 ff. dieses Reglements festgesetzt.
 4 Wird das Honorar ohne Vorlage einer Kostenliste global festgesetzt, so
 berücksichtigt die Behörde die Auslagen bei der Festsetzung der
 Entschädigung angemessen.
-1
-
 4. Verfahren
 Art. 69
 
@@ -1049,16 +987,13 @@ zugesprochen wird, eine detaillierte Liste vorlegen.
 
 19
 
-130.11
-
 Justizreglement
 
+130.11
+
 Art. 70
-
 b) Kostenliste
-
 1 Die Kostenliste gibt in chronologischer Reihenfolge die von der Anwältin
-
 oder vom Anwalt erbrachten Leistungen, ihren Gegenstand und ihre Dauer
 an; sie beziffert das Honorar und die Auslagen für jede Leistung.
 2 Die Kostenliste kann durch eine Kopie der Buchhaltungskarte ersetzt
@@ -1088,11 +1023,7 @@ Festsetzungsbehörde ist die Behörde, die die Parteientschädigung endgültig
 zugesprochen hat; bei einer Kollegialbehörde ist es ihre Präsidentin oder ihr
 Präsident.
 Art. 73
-
 b) Entscheid
-
-1
-
 Die Festsetzungsbehörde entscheidet aufgrund der Gerichtsakten und
 gegebenenfalls der detaillierten Kostenliste. Sie prüft, ob die Handlungen
 vorgenommen wurden und ob sie für die Führung des Prozesses
@@ -1105,12 +1036,13 @@ die vorgelegten Belege.
 3 Bei detaillierter Festsetzung wird der Festsetzungsentscheid grundsätzlich
 unmittelbar auf der Kostenliste vermerkt, indem das Total der
 zugesprochenen Beträge sowie die Höhe der Parteientschädigung, die sich
+1
 
 20
 
-130.11
-
 Justizreglement
+
+130.11
 
 daraus ergibt, angegeben wird; die Festsetzungsbehörde gibt auf der Liste
 ausserdem an, in welchem Umfang sie Auslagen oder Honorare nicht
@@ -1132,6 +1064,7 @@ c) Beschwerde
 2 Die Festsetzungsentscheide können nach den Artikeln 110 und 319 ff.
 
 ZPO mit Beschwerde beim Moderationshof angefochten werden.
+
 Art. 75
 
 d) Verfahren
@@ -1150,11 +1083,8 @@ Ortschaft, in der sie ihr Büro haben, werden nach den Bestimmungen dieses
 Kapitels festgesetzt und umfassen sämtliche Auslagen (Transport,
 Mahlzeiten, aufgewendete Zeit usw.).
 Art. 77
-
 Reisen
-
 1 Für Reisen innerhalb des Kantons haben die Anwältinnen und Anwälte
-
 oder ihre Praktikantinnen und Praktikanten Anspruch auf eine
 Entschädigung von 2.50 Franken je Kilometer.
 2 Die Entfernung wird nach der kürzesten Strassenstrecke berechnet;
@@ -1162,19 +1092,16 @@ massgebend ist der Distanzenanzeiger im Anhang 1 dieses Reglements.
 3 Für Reisen ausserhalb des Kantons wird die Entschädigung gemäss
 Absatz 1 festgesetzt.
 Art. 78
-
 Bei unentgeltlicher Rechtspflege
-
 1 Entschädigt der Staat eine amtliche Rechtsbeiständin oder einen amtlichen
-
 Rechtsbeistand, so ist Artikel 77 dieses Reglements anwendbar. Die
 Entschädigung entspricht bei Reisen ausserhalb des Kantons ab dem 61.
 
 21
 
-130.11
-
 Justizreglement
+
+130.11
 
 Kilometer dem Bahnbillett erster Klasse zuzüglich 160 Franken für jeden
 halben Tag und 90 Franken je Nacht.
@@ -1184,13 +1111,13 @@ Art. 79
 
 Anwältinnen und Anwälte aus andern Kantonen
 
-1
-
 Die Reiseentschädigungen für Anwältinnen und Anwälte aus andern
 Kantonen werden gemäss Artikel 77 dieses Reglements festgesetzt.
 2 Die Entschädigungen gehen zu Lasten der Klientin oder des Klienten,
 sofern die Richterin oder der Richter sie nicht ausdrücklich im Rahmen von
 Artikel 104 ff. ZPO teilweise oder ganz der Gegenpartei auferlegt.
+1
+
 III. TITEL
 Schlussbestimmungen
 Art. 80 Übergangsbestimmung
@@ -1199,7 +1126,9 @@ Kantonsgerichts richtet sich nach den Artikeln 2 und 2bis des Beschlusses
 vom 5. Dezember 1977 betreffend die Festsetzung der Entschädigungen der
 Mitglieder der Gerichtsbehörden.
 Art. 81
+
 Aufhebung bisherigen Rechts
+
 Es werden aufgehoben:
 a) die Verordnung vom 16. Dezember 2003 über die Mediation in der
 Jugendstrafrechtspflege (JSRMV) (SGF 132.62);
@@ -1216,12 +1145,11 @@ f) der Beschluss vom 4. Juni 1974 betreffend die Festsetzung der
 Reiseentschädigungen der Rechtsanwälte (SGF 137.25);
 g) der Ausführungsbeschluss vom 9. Juli 1996 zum Bundesgesetz über die
 Gleichstellung von Frau und Mann (SGF 222.5.21);
-
 22
 
-130.11
-
 Justizreglement
+
+130.11
 
 h) der Beschluss vom 23. November 1998 zur Bezeichnung der Offiziere
 der Kantonspolizei, denen die Aufgaben von Offizieren der
@@ -1244,11 +1172,7 @@ einfachen und raschen Verfahrens für Streitigkeiten aus
 Zusatzversicherungen zur sozialen Krankenversicherung (SGF
 842.1.19).
 Art. 82
-
 Änderung bisherigen Rechts
-
-1
-
 Die folgenden verordnungsrechtlichen Erlasse werden gemäss dem
 Anhang 3, der Bestandteil dieses Reglements ist, geändert:
 1. das Reglement vom 8. April 1997 über den Vollzug der Haft im
@@ -1265,12 +1189,13 @@ Staatskanzlei (SGF 122.0.13);
 (SGF 122.70.11);
 6. der Beschluss vom 19. November 1990 über die Einreihung der
 Funktionen des Staatspersonals (SGF 122.72.21);
+1
 
 23
 
-130.11
-
 Justizreglement
+
+130.11
 
 7. der Tarif vom 9. Januar 1968 der Verwaltungsgebühren (SGF 126.21);
 8. der Beschluss vom 8. Weinmonat (Oktober) 1832 betreffend die
@@ -1311,9 +1236,9 @@ Beförderung der Beamten und der Beamtinnen der Kantonspolizei
 der Beamten der Kantonspolizei (SGF 551.33);
 24
 
-130.11
-
 Justizreglement
+
+130.11
 
 24. der Ausführungsbeschluss vom 15. Dezember 1998 zum Konkordat
 über die Sicherheitsunternehmen (SGF 559.61);
@@ -1354,9 +1279,9 @@ Einführung des Bundesgesetzes vom 25. Juni 1982 über die berufliche
 Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) (SGF 841.4.12);
 25
 
-130.11
-
 Justizreglement
+
+130.11
 
 41. das Ausführungsreglement vom 5. Februar 1990 zum Gesetz über die
 Schaffung einer Einigungsstelle für kollektive Arbeitsstreitigkeiten
@@ -1417,9 +1342,7 @@ Murten
 
 Romont
 
-Estavayer-le-Lac
-
-Châtel-Saint-Denis
+Estavayer-le-Lac Châtel-Saint-Denis
 
 Freiburg
 
@@ -1536,15 +1459,14 @@ Châtel-Saint-Denis
 27
 
 130.11
+
+Justizreglement
+
 ANHANG 2
 Honorare in vermögensrechtlichen Streitigkeiten (Art. 66)
 Streitwert
 
 Zuschlag
-
-Fr.
-
-%
 
 0
 41 000
@@ -1603,6 +1525,11 @@ Fr.
 23,28
 23,64
 24,00
+
+Fr.
+
+%
+
 28
 
 130.11
@@ -1612,10 +1539,6 @@ Justizreglement
 Streitwert
 
 Zuschlag
-
-Fr.
-
-%
 
 68 000
 69 000
@@ -1680,6 +1603,11 @@ Fr.
 34,44
 34,80
 35,16
+
+Fr.
+
+%
+
 29
 
 130.11
@@ -1689,10 +1617,6 @@ Justizreglement
 Streitwert
 
 Zuschlag
-
-Fr.
-
-%
 
 99 000
 100 000
@@ -1757,6 +1681,11 @@ Fr.
 45,60
 45,96
 46,32
+
+Fr.
+
+%
+
 30
 
 130.11
@@ -1766,10 +1695,6 @@ Justizreglement
 Streitwert
 
 Zuschlag
-
-Fr.
-
-%
 
 130 000
 131 000
@@ -1834,6 +1759,11 @@ Fr.
 66,02
 66,91
 67,80
+
+Fr.
+
+%
+
 31
 
 130.11
@@ -1843,10 +1773,6 @@ Justizreglement
 Streitwert
 
 Zuschlag
-
-Fr.
-
-%
 
 245 000
 250 000
@@ -1911,6 +1837,11 @@ Fr.
 93,61
 94,50
 95,39
+
+Fr.
+
+%
+
 32
 
 130.11
@@ -1920,10 +1851,6 @@ Justizreglement
 Streitwert
 
 Zuschlag
-
-Fr.
-
-%
 
 400 000
 405 000
@@ -1988,6 +1915,11 @@ Fr.
 121,20
 122,09
 122,98
+
+Fr.
+
+%
+
 33
 
 130.11
@@ -1997,10 +1929,6 @@ Justizreglement
 Streitwert
 
 Zuschlag
-
-Fr.
-
-%
 
 555 000
 560 000
@@ -2065,6 +1993,11 @@ Fr.
 148,79
 150,00
 154,35
+
+Fr.
+
+%
+
 34
 
 130.11
@@ -2074,10 +2007,6 @@ Justizreglement
 Streitwert
 
 Zuschlag
-
-Fr.
-
-%
 
 900 000
 1 000 000
@@ -2142,6 +2071,11 @@ Fr.
 274,99
 278,56
 282,13
+
+Fr.
+
+%
+
 35
 
 130.11
@@ -2151,10 +2085,6 @@ Justizreglement
 Streitwert
 
 Zuschlag
-
-Fr.
-
-%
 
 8 000 000
 8 500 000
@@ -2195,6 +2125,10 @@ Fr.
 342,82
 346,39
 350,00
+
+Fr.
+
+%
 
 36
 
