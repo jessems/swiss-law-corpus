@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.41.24"
 title: "Verordnung über die Hygiene in öffentlichen Schwimm- und Strandbädern"
 lang: "fr"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/23215/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/23218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5287"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 29 juin 2004
 
 concernant l’hygiène des piscines et des plages de baignade
 publiques
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 16 novembre 1999 sur la santé ;
 Vu la loi fédérale du 18 décembre 1970 sur la lutte contre les maladies
@@ -31,8 +30,12 @@ Sur la proposition de la Direction de la santé et des affaires sociales,
 Arrête :
 1. Piscines publiques
 Art. 1
+
 Définitions
-1 Sont considérées comme des piscines publiques les piscines disposant
+
+1 Sont considérées comme
+
+des piscines publiques les piscines disposant
 d’un bassin artificiel et équipées d’installations de régénération et de
 traitement de l’eau, telles les piscines couvertes ou les piscines en plein air
 qui sont accessibles au public, ainsi que les piscines d’écoles, d’hôtels,
@@ -49,15 +52,16 @@ Hygiène des piscines et des plages de baignade publiques – O
 
 821.41.24
 
-la norme SIA 385/1 « Eau et installations de régénération de l’eau dans les
-piscines publiques » (ci-après : la norme SIA 385/1).
+la norme SIA 385/9 « Eau et installations de régénération de l’eau dans les
+piscines publiques » (ci-après : la norme SIA 385/9).
 4 Les piscines des maisons individuelles ne sont pas soumises à la présente
 ordonnance.
 Art. 2
 
 Permis de construire
 
-Le Laboratoire cantonal et le Service du médecin cantonal délivrent leurs
+Le Service de la sécurité alimentaire et des affaires vétérinaires, par le ou la
+chimiste cantonal-e, et le Service du médecin cantonal délivrent leurs
 préavis lors de la procédure de permis de construire, conformément à la
 législation sur l’aménagement du territoire et les constructions. A cet effet,
 ils doivent disposer des documents suivants :
@@ -65,10 +69,8 @@ a) une description du traitement de l’eau de la piscine ainsi que du
 stockage et de la manipulation des produits chimiques ;
 b) les données relatives à la capacité d’accueil de visiteurs et visiteuses.
 Art. 3
-
 Construction et exploitation
-
-La norme SIA 385/1 est applicable à la construction et à l’exploitation des
+La norme SIA 385/9 est applicable à la construction et à l’exploitation des
 piscines, à l’exception des piscines médicales pour lesquelles les procédés
 techniques doivent être adaptés aux caractéristiques particulières
 d’exploitation de la piscine.
@@ -77,7 +79,7 @@ Art. 4
 Qualité de l’eau
 
 La qualité de l’eau des piscines doit correspondre aux exigences fixées dans
-la norme SIA 385/1.
+la norme SIA 385/9.
 Art. 5
 
 Produits chimiques
@@ -88,22 +90,15 @@ conservés dans un endroit inaccessible aux personnes non autorisées.
 Les emballages et récipients contenant de tels produits doivent
 correspondre aux exigences de la législation fédérale sur le commerce des
 toxiques.
-
 2
 
 Art. 6
 Personnel qualifié
 Seules les personnes spécialement formées et celles qui bénéficient
-d’instructions complètes, conformément à la norme SIA 385/1, peuvent être
+d’instructions complètes, conformément à la norme SIA 385/9, peuvent être
 mises en contact avec des produits chimiques et effectuer des travaux avec
 des appareils techniques particuliers (installations de désinfection,
 installations de dosage, etc.).
-Art. 7
-Entretien et contrôle
-L’exploitant ou l’exploitante est tenu-e d’entretenir la piscine
-conformément à la norme SIA 385/1.
-
-1
 
 2
 
@@ -111,20 +106,21 @@ Hygiène des piscines et des plages de baignade publiques – O
 
 821.41.24
 
+Art. 7
+Entretien et contrôle
+1 L’exploitant ou l’exploitante est tenu-e d’entretenir la piscine
+conformément à la norme SIA 385/9.
 2 Les résultats des contrôles ainsi que les événements particuliers doivent
-
 être consignés, avec l’indication de la date, dans un carnet de contrôle. Le
 carnet doit être produit à la demande des autorités de surveillance et
 conservé au moins cinq ans à compter de la dernière inscription.
 Art. 8
 Interdiction et restriction d’accès
-Le personnel des établissements de bains applique les instructions du
+1 Le personnel des établissements de bains applique les instructions du
 Service du médecin cantonal relatives à l’interdiction d’accéder aux
 piscines.
 2 Des panneaux doivent attirer l’attention des usagers et usagères sur les
 risques liés à la baignade.
-1
-
 Art. 9
 
 Vidange
@@ -135,16 +131,16 @@ Art. 10
 Cours de perfectionnement
 
 Le personnel de surveillance des piscines est tenu de suivre des cours de
-perfectionnement, conformément aux instructions du Laboratoire cantonal.
+perfectionnement, conformément aux instructions du Service de la sécurité
+alimentaire et des affaires vétérinaires, par le ou la chimiste cantonal-e.
 Art. 11
-
 Inspections et prélèvements
-
-1 Le Laboratoire cantonal inspecte les piscines, contrôle leur entretien et
-
+1 Le Service de la sécurité alimentaire et des affaires vétérinaires, par le ou
+la chimiste cantonal-e, inspecte les piscines, contrôle leur entretien et
 prélève des échantillons d’eau, en principe deux à quatre fois par année. En
 cas de nécessité, des prélèvements supplémentaires peuvent être ordonnés.
-2 Le Laboratoire cantonal peut :
+2 Le Service de la sécurité alimentaire et des affaires vétérinaires, par le ou
+la chimiste cantonal-e, peut :
 a) imposer des mesures d’assainissement et de réorganisation ;
 b) ordonner la fermeture de la piscine en cas de risque pour la santé ou de
 graves lacunes d’entretien et de contrôle ;
@@ -157,17 +153,19 @@ Emoluments
 Les émoluments en matière de construction et d’analyse d’échantillons et
 ceux qui sont fixés lors des décisions prises en application de l’article 11 al.
 2 sont perçus auprès de la personne qui requiert ou provoque la décision.
-2. Plages de baignade
-Art. 13
-Définition
-Sont considérés comme plages de baignade les lieux propres à la baignade
-situés au bord des lacs et des fleuves et appartenant au domaine public,
 3
 
 Hygiène des piscines et des plages de baignade publiques – O
 
 821.41.24
 
+2. Plages de baignade
+Art. 13
+
+Définition
+
+Sont considérés comme plages de baignade les lieux propres à la baignade
+situés au bord des lacs et des fleuves et appartenant au domaine public,
 lorsqu’ils sont équipés d’une infrastructure correspondante fournie par la
 collectivité publique propriétaire du fonds (douches, cabines et services
 sanitaires).
@@ -180,32 +178,38 @@ hygiénique des eaux de baignade, de lacs et de rivières, de l’Office fédér
 de l’environnement, des forêts et du paysage et de l’Association des
 chimistes cantonaux sont applicables.
 Art. 15
-
 Prélèvements et analyse de l’eau
-
 La collectivité publique prélève des échantillons d’eau une ou deux fois par
-année pendant la saison des baignades et les fait analyser par le Laboratoire
-cantonal, selon ses instructions. Celui-ci joint à son rapport d’analyse les
+année pendant la saison des baignades et les fait analyser par le Service de
+la sécurité alimentaire et des affaires vétérinaires, par le ou la chimiste
+cantonal-e, selon ses instructions. Celui-ci joint à son rapport d’analyse les
 mesures prévues par les recommandations applicables selon l’article 14 de
 la présente ordonnance.
 Art. 16
 
 Obligation de la collectivité publique
 
-La collectivité publique exécute les mesures prescrites par le Laboratoire
-cantonal, notamment en matière d’information des usagers et usagères sur
+La collectivité publique exécute les mesures prescrites par le Service de la
+sécurité alimentaire et des affaires vétérinaires, par le ou la chimiste
+cantonal-e, notamment en matière d’information des usagers et usagères sur
 les risques liés à la baignade.
 Art. 17
-
 Information du public
-
-Le Laboratoire cantonal informe régulièrement le public sur la qualité des
+Le Service de la sécurité alimentaire et des affaires vétérinaires, par le ou la
+chimiste cantonal-e, informe régulièrement le public sur la qualité des
 plages du canton.
 Art. 18
 
 Emoluments
 
 L’article 12 de la présente ordonnance est applicable par analogie.
+
+4
+
+Hygiène des piscines et des plages de baignade publiques – O
+
+821.41.24
+
 3. Dispositions finales
 Art. 19
 
@@ -221,19 +225,10 @@ Abrogations
 Sont abrogés :
 a) l’arrêté du 26 décembre 1973 sur l’hygiène des établissements de bains
 (piscines et eaux de baignade) (RSF 821.41.24) ;
-
-4
-
-Hygiène des piscines et des plages de baignade publiques – O
-
-821.41.24
-
 b) les directives du 26 décembre 1973 concernant l’hygiène des
 établissements de bains (RSF 821.41.241).
 Art. 21
-
 Entrée en vigueur
-
 La présente ordonnance entre en vigueur avec effet rétroactif au 1er juin
 2004.
 
