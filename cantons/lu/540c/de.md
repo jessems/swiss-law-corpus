@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "540c"
 title: "Reglement über den Zertifikatsstudiengang «Haftpflicht- und Versicherungsrecht» an der Universität Luzern"
 lang: "de"
-version: "2008-04-15"
-source: "https://www.lexfind.ch/tolv/61915/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/61919/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11702"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 540c
 Reglement
 über den Zertifikatsstudiengang «Haftpflicht- und
 Versicherungsrecht» an der Universität Luzern
-vom 9. April 2008* (Stand 15. April 2008)
+vom 9. April 2008 (Stand 1. Januar 2013)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf die §§ 6 Absatz 1 und 16 Absatz 1g des Universitätsgesetzes vom 17. Januar
@@ -21,35 +21,38 @@ gestützt auf die §§ 6 Absatz 1 und 16 Absatz 1g des Universitätsgesetzes vom
 auf Antrag des Senats,
 beschliesst:
 
-I. Allgemeines
-§1
+1 Allgemeines
+§ 1*
 
 Trägerschaft und Zertifikat
 Die Rechtswissenschaftliche Fakultät der Universität Luzern führt in Zusammenarbeit
-mit der Universität Zürich sowie dem Schweizerischen Anwaltsverband (SAV) einen
-Zertifikatsstudiengang im Haftpflicht- und Versicherungsrecht durch und übernimmt die
-Federführung.
+mit dem Schweizerischen Anwaltsverband (SAV) einen Zertifikatsstudiengang im Haftpflicht- und Versicherungsrecht durch.
 1
 
 2
-Die Zusammenarbeit wird in der Vereinbarung zwischen der Universität Luzern und
-dem SAV vom 4. Oktober 2006 sowie der Vereinbarung zwischen den Universitäten
-Luzern und Zürich vom 5. Juni 2007 geregelt.
+
+Die Zusammenarbeit wird in einer Vereinbarung zwischen der Universität Luzern und
+dem SAV geregelt.
 3
 
-Den erfolgreichen Teilnehmenden wird das «Certificate of Advanced Studies der Universität Luzern im Haftpflicht- und Versicherungsrecht» verliehen. Im Zertifikat wird
-vermerkt, dass der Studiengang in Zusammenarbeit mit der Universität Zürich sowie
-dem Schweizerischen Anwaltsverband durchgeführt worden ist.
+Den erfolgreichen Teilnehmenden wird das «Certificate of Advanced Studies (CAS) im
+Haftpflicht- und Versicherungsrecht» verliehen. Im Zertifikat wird vermerkt, dass der
+Studiengang in Zusammenarbeit mit dem Schweizerischen Anwaltsverband durchgeführt worden ist.
 
-* G 2008 156
 1
+
+*
+
 SRL Nr. 539. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2008 156
 
 2
 
 Nr. 540c
 
-§2
+§ 2
 
 Zielsetzung
 Der Studiengang hat eine vertiefte theoretische und insbesondere praktische Aufarbeitung der Kenntnisse im Fachgebiet Haftpflicht- und Versicherungsrecht zum Inhalt. Er
@@ -62,7 +65,7 @@ Tätigkeit.
 
 Der Studiengang verbindet akademische Lehre und Forschung mit der Praxis und fördert gleichzeitig fachliche, methodische sowie soziale Kompetenzen.
 
-§3
+§ 3
 
 Zulassungsvoraussetzungen
 Der Studiengang richtet sich an Personen mit universitärem Master oder einem gleichwertigen Abschluss, welche seit mindestens drei Jahren hauptberuflich als Anwältinnen
@@ -75,39 +78,42 @@ Dritte, die eine enge fachliche Beziehung zum Ausbildungsgegenstand haben, aber
 nicht praktizierende Anwältinnen oder Anwälte sind (wie Richterinnen oder Richter,
 Versicherungsjuristinnen und Versicherungsjuristen usw.), können ausnahmsweise zu
 den Ausbildungskursen zugelassen werden, sofern sie eine gleichwertige Qualifikation
-nachweisen und pro Kurs nicht mehr als 15 Prozent der Teilnehmenden ausmachen.
+nachweisen und pro Kurs nicht mehr als 20 Prozent der Teilnehmenden ausmachen. *
 3
 
-Pro Studiengang werden maximal 25 Teilnehmende zugelassen. Damit ein Studiengang durchgeführt wird, sind grundsätzlich mindestens 20 Teilnehmende erforderlich.
+Pro Studiengang werden maximal 25 Teilnehmende zugelassen. Damit ein Studiengang
+durchgeführt wird, sind grundsätzlich mindestens 20 Teilnehmende erforderlich.
 
-II. Konzeption, Organisation und Durchführung
-§4
+2 Konzeption, Organisation und Durchführung
+§ 4*
 
 Allgemeines
-Die Rechtswissenschaftliche Fakultät der Universität Luzern erarbeitet in Zusammenarbeit mit dem SAV eine Wegleitung über die Konzeption, Organisation und Durchführung des Studienganges aus.
-
+Die Rechtswissenschaftliche Fakultät der Universität Luzern überwacht die Konzeption, Organisation und Durchführung des Studienganges.
 1
 
 2
-Sie
-a. erteilt auf Antrag der Direktion das Zertifikat;
-b. führt die Aufsicht über den Studiengang.
 
-§5
+Sie
+a.
+erteilt auf Antrag der Direktion das Zertifikat;
+b.
+führt die Aufsicht über den Studiengang und die Qualitätssicherung.
+
+§ 5
 
 Direktion
 Die Direktion besteht aus je zwei Professorinnen oder Professoren aus dem Fachgebiet
-Haftpflicht- und Versicherungsrecht der Universitäten Luzern und Zürich.
-
+Haftpflicht- und Versicherungsrecht bzw. Sozialversicherungsrecht der Universität Luzern. *
 1
+
+2
+
+Die Geschäftsführung wird durch ein Direktionsmitglied wahrgenommen. *
 
 Nr. 540c
 
 3
 
-2
-Die Geschäftsführung wird durch die Direktionsmitglieder der Universität Luzern
-wahrgenommen.
 3
 
 Die Direktion zeichnet sowohl für die fachliche Qualität als auch für die Durchführung
@@ -115,26 +121,36 @@ verantwortlich und bildet die fachliche Leitung.
 4
 
 Die Direktion hat insbesondere folgende Aufgaben:
-a. Entscheid über das Lehrkonzept und die Studienganggestaltung;
-b. Festlegung der Ausbildungsinhalte;
-c. Festlegung der Kriterien für die Zulassung;
-d. Auswahl der Dozierenden und Entscheidfällung zur Erteilung der erforderlichen
+a.
+Entscheid über das Lehrkonzept und die Studienganggestaltung;
+b.
+Festlegung der Ausbildungsinhalte;
+c.
+Festlegung der Kriterien für die Zulassung;
+d.
+Auswahl der Dozierenden und Entscheidfällung zur Erteilung der erforderlichen
 Aufträge;
-e. Festlegung der Detailausbildungsprogramme (Themenlisten mit Stundentafeln);
-f. Festlegung von Massnahmen zur Qualitätssicherung;
-g. Festlegung der zu erreichenden Prüfungsleistungen;
-h. Festlegung der Kreditpunkte;
-i. Antrag an die Rechtswissenschaftliche Fakultät der Universität Luzern zur Verleihung des Zertifikats;
-j. Genehmigung des Budgets und des jährlichen Rechenschaftsberichts.
+e.
+Festlegung der Detailausbildungsprogramme (Themenlisten mit Stundentafeln);
+f.
+Festlegung von Massnahmen zur Qualitätssicherung;
+g.
+Festlegung der zu erreichenden Prüfungsleistungen;
+h.
+Festlegung der Kreditpunkte;
+i.
+Antrag an die Rechtswissenschaftliche Fakultät der Universität Luzern zur Verleihung des Zertifikats;
+j.
+Genehmigung des Budgets und des jährlichen Rechenschaftsberichts.
 5
-
-Die geschäftsführenden Direktionsmitglieder der Universität Luzern haben für die administrative Abwicklung den Vorsitz. Sie erteilen die Aufträge an die Dozierenden.
+Das geschäftsführende Direktionsmitglied hat für die administrative Abwicklung den
+Vorsitz. Es erteilt die Aufträge an die Dozierenden. *
 6
 
-Die geschäftsführenden Direktionsmitglieder sind für alle Bereiche zuständig, soweit
-diese nicht in die Zuständigkeit eines anderen Organs fallen.
+Das geschäftsführende Direktionsmitglied ist für alle Bereiche zuständig, die nicht in
+die Zuständigkeit eines anderen Organs fallen. *
 
-§6
+§ 6
 
 Fachkommission
 Der Direktion steht eine vom Vorstand des SAV ernannte Fachkommission zur Seite.
@@ -147,39 +163,51 @@ allen fachlichen Belangen.
 In den Belangen gemäss § 5 Absatz 4 Ziffern 1–10 entscheidet die Direktion nach
 Rücksprache mit der Fachkommission.
 
-§7
+§ 7*
 
 Studiengangleitung
-Die geschäftsführenden Direktionsmitglieder können eine Studiengangleiterin oder einen Studiengangleiter einsetzen, die oder der für die operationelle Führung verantwortlich zeichnet, und ihr oder ihm folgende Aufgaben übertragen:
-a. Festlegung der Detailausbildungsprogramme (Themenlisten mit Stundentafeln);
-b. Pflege des Kontakts mit den Dozierenden;
-c. Unterstützung der Dozierenden bei der Durchführung der Studiengangeinheiten;
-d. Schaffung der Infrastruktur zur Durchführung der Studiengangeinheiten;
-e. Erstellung des Budgets und der Rechnungsabschlüsse pro Jahr und Studiengang sowie eines jährlichen Rechenschaftsberichtes.
+Das geschäftsführende Direktionsmitglied kann eine Studiengangleiterin oder einen
+Studiengangleiter einsetzen, die oder der für die operationelle Führung verantwortlich
+zeichnet, und ihr oder ihm folgende Aufgaben übertragen:
+a.
+Festlegung der Detailausbildungsprogramme (Themenlisten mit Stundentafeln);
+b.
+Pflege des Kontakts mit den Dozierenden;
+c.
+Unterstützung der Dozierenden bei der Durchführung der Studiengangeinheiten;
+d.
+Schaffung der Infrastruktur zur Durchführung der Studiengangeinheiten;
+e.
+Erstellung des Budgets und der Rechnungsabschlüsse pro Jahr und Studiengang
+sowie eines jährlichen Rechenschaftsberichtes.
+1
 
 4
 
 Nr. 540c
 
-§8
+§ 8
 
 Entscheid über die Zulassung
 Nicht-SAV-Mitglieder melden sich bei der Studiengangleitung, SAV-Mitglieder beim
-Generalsekretariat des SAV für den Studiengang an. Die Universität Luzern und das
-Generalsekretariat des SAV stellen sich gegenseitig die betreffenden Dossiers mit entsprechendem Antrag auf Zulassung oder Ablehnung zum Studiengang zu.
+Generalsekretariat des SAV für den Studiengang an. Die Universität Luzern und das Generalsekretariat des SAV stellen sich gegenseitig die betreffenden Dossiers mit entsprechendem Antrag auf Zulassung oder Ablehnung zum Studiengang zu.
 1
 
 2
-Bei Uneinigkeit über die Zulassung einer Kandidatin oder eines Kandidaten entscheidet bei Nicht-SAV-Mitgliedern die Dekanin oder der Dekan der Rechtswissenschaftlichen Fakultät der Universität Luzern, bei SAV-Mitgliedern der SAV.
+
+Bei Uneinigkeit über die Zulassung einer Kandidatin oder eines Kandidaten entscheidet bei Nicht-SAV-Mitgliedern die Direktion, bei SAV-Mitgliedern der SAV. *
 3
 
-Die Entscheide an Nicht-SAV-Mitglieder über deren Zulassung bzw. Ablehnung ergehen von der Direktion. Die Entscheide an die SAV-Mitglieder über deren Zulassung
-bzw. Ablehnung ergehen vom SAV.
+Die Entscheide an Nicht-SAV-Mitglieder über deren Zulassung bzw. Ablehnung ergehen von der Direktion. Die Entscheide an die SAV-Mitglieder über deren Zulassung bzw.
+Ablehnung ergehen vom SAV.
 
-§9
-Immatrikulation
+§ 9
+
+Einschreibung *
 Die zugelassenen Teilnehmenden werden – nach einem entsprechenden Beschluss der
 CRUS – an der Rechtswissenschaftlichen Fakultät der Universität Luzern eingeschrieben und erhalten Zugang zu den universitären Einrichtungen.
+1
+
 § 10
 
 Lehrkörper
@@ -188,13 +216,13 @@ Der Lehrkörper setzt sich vorwiegend aus erfahrenen Praktikerinnen und Praktike
 1
 
 2
-Soweit die Teilnehmenden selbst als Dozierende eingesetzt werden, sind sie durch
-Mitglieder des Lehrkörpers zu begleiten.
+
+Soweit die Teilnehmenden selbst als Dozierende eingesetzt werden, sind sie durch Mitglieder des Lehrkörpers zu begleiten.
 3
 
 Der Lehrkörper wird für seine Tätigkeit separat entschädigt.
 
-III. Studiengang
+3 Studiengang
 § 11
 
 Programm
@@ -202,6 +230,7 @@ Der Studiengang wird blockweise durchgeführt und dauert insgesamt 120 Unterrich
 1
 
 2
+
 Der Studiengang ist innert einer Frist von mindestens 12 Monaten und höchstens 18
 Monaten zu absolvieren.
 3
@@ -213,9 +242,12 @@ Nr. 540c
 5
 
 § 12
+
 Kreditpunkte
 Für die Verleihung des Zertifikats müssen mindestens 10 Kreditpunkte gemäss ECTSRichtlinien erworben worden sein. Ein Punkt entspricht dabei einer Arbeitsleistung von
 30 Stunden, welche die gesamte für die Erarbeitung des Stoffes und für die Prüfung aufzuwendende Zeit umfasst.
+1
+
 § 13
 
 Leistungsnachweis
@@ -226,15 +258,16 @@ schriftlichen Prüfung am Ende des Studienganges besteht.
 2
 
 Die Prüfung wird mit «bestanden» oder «nicht bestanden» bewertet. Die Bewertung erfolgt unter der Verantwortung der Direktion.
-
 3
-Eine nicht bestandene Prüfung kann einmal am Ende eines anderen Studienganges
-wiederholt werden.
+
+Eine nicht bestandene Prüfung kann einmal am Ende eines anderen Studienganges wiederholt werden.
 
 § 14
+
 Absenzen
-Absolviert jemand die angebotene Ausbildung nicht vollständig, so entscheidet die Direktion unter Berücksichtigung der Ausfalldauer und der dafür geltend gemachten
-Gründe endgültig über die Zulassung zur Prüfung.
+Absolviert jemand die angebotene Ausbildung nicht vollständig, so entscheidet die Direktion unter Berücksichtigung der Ausfalldauer und der dafür geltend gemachten Gründe endgültig über die Zulassung zur Prüfung.
+1
+
 § 15
 
 Unkorrektheiten
@@ -245,13 +278,14 @@ Prüfung unerlaubterweise unterhält oder die Zulassung gestützt auf unrichtige
 
 2
 
-Wurde aufgrund des für ungültig erklärten Ausweises ein Zertifikat verliehen, wird
-dieses aufgrund eines Beschlusses der Trägerschaft aberkannt. Allfällige Urkunden werden eingezogen.
+Wurde aufgrund des für ungültig erklärten Ausweises ein Zertifikat verliehen, wird dieses aufgrund eines Beschlusses der Trägerschaft aberkannt. Allfällige Urkunden werden
+eingezogen.
 
 § 16
 
 Rechtsmittel
 Gegen Verfügungen der Direktion kann gemäss § 34 des Universitätsgesetzes Beschwerde geführt werden.
+1
 
 § 17
 1
@@ -260,15 +294,16 @@ Finanzen
 Der Studiengang wird kostendeckend durchgeführt.
 
 2
+
 Die Gebühr für die Teilnahme am Studiengang beträgt zwischen 13 500 und 18 000
 Franken.
-
-6
 3
 
-Nr. 540c
-
 Die Rechnungsführung richtet sich nach dem Finanzreglement der Universität Luzern.
+
+6
+
+Nr. 540c
 
 4
 
@@ -282,12 +317,149 @@ wird. In jedem Fall werden 1000 Franken als Beitrag für die Kosten des Zulassun
 Kann der Studiengang mangels genügender Anzahl Anmeldungen nicht durchgeführt
 werden, werden sämtliche Studiengebühren zurückerstattet.
 
-IV. Schlussbestimmungen
+4 Schlussbestimmungen
 § 18
+1
+
 Inkrafttreten
 Das Reglement tritt am 15. April 2008 in Kraft. Es ist zu veröffentlichen.
 
-Luzern, 9. April 2008
-Im Namen des Universitätsrates
-Der Präsident: Dr. Anton Schwingruber
-Der Rektor: Prof. Dr. Rudolf Stichweh
+Nr. 540c
+
+7
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§1
+§ 3 Abs. 2
+§4
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 5
+§ 5 Abs. 6
+§7
+§ 8 Abs. 2
+§9
+
+Beschlussdatum
+09.04.2008
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+
+Inkrafttreten
+15.04.2008
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+
+Fundstelle G
+G 2008 156
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
+
+8
+
+Nr. 540c
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+09.04.2008
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+
+Inkrafttreten
+15.04.2008
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+Erlass
+§1
+§ 3 Abs. 2
+§4
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 5
+§ 5 Abs. 6
+§7
+§ 8 Abs. 2
+§9
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+
+Fundstelle G
+G 2008 156
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
+G 2013 9
