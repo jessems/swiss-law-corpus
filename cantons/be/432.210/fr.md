@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/115768/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/115774/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -544,9 +544,10 @@ d'appui après avoir consulté les parents, l'enseignant ou l'enseignante et la 
 du service de pédopsychiatrie ou du service médical scolaire.
 3 La commission scolaire veille à ce que les parents de l'enfant prennent en temps utile les mesures
 
-nécessaires. S'ils n'y pourvoient pas, elle avise l'autorité tutélaire.
-Art. 19
+nécessaires. S'ils n'y pourvoient pas, elle avise l'autorité de protection de l'enfant et de l'adulte [Teneur du
+1. 2. 2012].
 
+Art. 19
 Dispositions particulières, législation sur les œuvres sociales
 L'enseignement délivré dans les écoles spécialisées et dans les foyers, la nomination des enseignants et
 enseignantes qui l'assurent et la surveillance desdits foyers et écoles sont régis par des ordonnances
@@ -602,6 +603,7 @@ année supplémentaire.
 
 Art. 25
 Evaluation des aptitudes, du comportement et du travail de l'élève
+
 1 Des rapports d'évaluation ou des bulletins sont délivrés régulièrement à l'élève. Ils font état des
 
 aptitudes, du comportement et du travail de l'élève et sont déterminants pour son orientation. Ils
@@ -678,6 +680,7 @@ scolaire pendant 12 semaines au plus par année scolaire. [Introduit le 5. 9. 20
 
 coopération avec les parents et avec l’aide du corps enseignant et de la direction d’école. L’école prépare
 en temps utile la réintégration de l’élève. [Teneur du 29. 1. 2008]
+
 7 Il convient d'entendre l'élève concerné et ses parents avant de rendre une décision au sens des 3e, 4e
 
 et 5e alinéas. La commission scolaire peut décider qu'un éventuel recours contre une telle décision n'a pas
@@ -686,13 +689,15 @@ d'effet suspensif. [Introduit le 5. 9. 2001]
 
 Art. 29
 Négligence dans l'éducation et les soins donnés à l'enfant
-1 Si des signes de négligence apparaissent dans l’éducation ou les soins donnés à l’enfant ou si ce
+1 Si des signes de négligence apparaissent dans l'éducation ou les soins donnés à l'enfant ou si ce
 
-dernier semble être menacé de toute autre manière, l’enseignant, l’enseignante ou la direction d’école le
+dernier semble être menacé de toute autre manière, l'enseignant, l'enseignante ou la direction d'école le
 signale aux parents. [Teneur du 29. 1. 2008]
-2 Au besoin, la commission scolaire avise l'autorité tutélaire. Exceptionnellement, l'autorité tutélaire peut
+2 Au besoin, la commission scolaire avise l'autorité de protection de l'enfant et de l'adulte [Teneur du 1. 2.
 
-être avisée sans que les parents aient été préalablement informés si l'intérêt de l'enfant l'exige.
+2012]. Exceptionnellement, l'autorité tutélaire peut être avisée sans que les parents aient été
+
+préalablement informés si l'intérêt de l'enfant l'exige.
 Art. 30
 ... [Abrogé le 16. 6. 1997]
 VI. Parents
@@ -726,20 +731,20 @@ s'expose à des sanctions pénales. En pareil cas, la commission scolaire dénon
 juge après avoir entendu les intéressés.
 Art. 33
 Peine encourue en cas d'absence de l'élève, mesures
-1 La peine encourue si l’élève manque l’école est l’amende. Le juge en fixe le montant conformément aux
+1 La peine encourue si l'élève manque l'école est l'amende. Le juge en fixe le montant conformément aux
 
-principes généraux de la mesure de la peine en tenant compte, notamment, des heures d’enseignement
+principes généraux de la mesure de la peine en tenant compte, notamment, des heures d'enseignement
 manquées. [Teneur du 14. 12. 2004]
 2 Le jugement passé en force de chose jugée est communiqué sans délai à la commission scolaire et à la
 
-direction d’école [Teneur du 29. 1. 2008] . Les amendes perçues sont versées à la commune.
-3 Si le tribunal constate que l'enfant est en danger ou moralement abandonné, il en informe l'autorité
+direction d'école [Teneur du 29. 1. 2008] . Les amendes perçues sont versées à la commune.
+3 Si le tribunal constate que l'enfant est en danger ou moralement abandonné, il en informe l'autorité de
 
-tutélaire et signale sa démarche à la commission scolaire et la direction d’école [Teneur du 29. 1. 2008]
-compétente.
+protection de l'enfant et de l'adulte [Teneur du 1. 2. 2012] et signale sa démarche à la commission scolaire
+et la direction d'école [Teneur du 29. 1. 2008] compétente.
 VII. Organisation et conduite des écoles [Teneur du 29. 1. 2008]
-Art. 34 [Teneur du 29. 1. 2008]
 
+Art. 34 [Teneur du 29. 1. 2008]
 Organisation
 1 Les communes définissent les écoles comme les unités administratives chargées d’accomplir la mission
 
@@ -804,7 +809,6 @@ Classes primaires, classes générales et classes secondaires
 1 L'enseignement est donné dans des classes primaires, d'une part, dans des classes générales et des
 
 classes secondaires d'autre part.
-
 2 Si les particularités locales l'exigent, les élèves de l'école primaire et les élèves de l'école générale
 
 peuvent être réunis dans une même classe.
@@ -1705,3 +1709,5 @@ de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur d
 
 ROB 11–105 (II.); L sur la péréquation financière et la compensation des charges (LPFC); en vigueur dès
 le 1. 1. 2012 et le 1. 8. 2012 (art. 7, 7a et 74) [ACE no 2206 du 21.12.2011 – ROB 12–11]
+1.2.2012 L
+ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013

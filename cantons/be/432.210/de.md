@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/115768/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/115774/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -519,7 +519,8 @@ kantonalen Erziehungsberatungsstelle, gegebenenfalls des Kinder- und Jugendpsych
 oder des schulärztlichen Dienstes. [Fassung vom 29. 1. 2008]
 3 Die Schulkommission wacht darüber, dass die Eltern des Kindes innert nützlicher Frist das Nötige
 
-anordnen. Sind diese säumig, benachrichtigt sie die Vormundschaftsbehörde.
+anordnen. Sind diese säumig, benachrichtigt sie die Kindes- und Erwachsenenschutzbehörde [Fassung
+vom 1. 2. 2012].
 Art. 19
 Besondere Vorschriften, Fürsorgegesetzgebung
 Über den Unterricht an Sonderschulen und in Heimen, die Wählbarkeit der Lehrkräfte und die Aufsicht
@@ -669,10 +670,11 @@ Mängel in Erziehung und Pflege
 
 Schülerinnen und Schüler vorhanden, informiert die Lehrerschaft oder die Schulleitung die Eltern.
 [Fassung vom 29. 1. 2008]
-2 Nötigenfalls benachrichtigt die Schulkommission die Vormundschaftsbehörde. Zum Schutz des Kindes
+2 Nötigenfalls benachrichtigt die Schulkommission die Kindes- und Erwachsenenschutzbehörde. [Fassung
 
-kann in Ausnahmefällen die Benachrichtigung der Vormundschaftsbehörde ohne vorgängige Information
-der Eltern erfolgen.
+vom 1. 2. 2012] Zum Schutz des Kindes kann in Ausnahmefällen die Benachrichtigung der Kindes- und
+Erwachsenenschutzbehörde [Fassung vom 1. 2. 2012] ohne vorgängige Information der Eltern erfolgen.
+
 Art. 30
 ... [Aufgehoben am 16. 6. 1997]
 
@@ -715,8 +717,8 @@ der allgemeinen Strafzumessungsgrundsätze insbesondere die versäumte Unterrich
 zuzustellen. [Fassung vom 29. 1. 2008] Die eingegangenen Bussen sind den Gemeinden zu überweisen.
 3 Stellt das Gericht fest, dass eine Schülerin oder ein Schüler gefährdet oder verwahrlost ist,
 
-benachrichtigt es die zuständige Vormundschaftsbehörde; hievon gibt es der zuständigen
-Schulkommission und der Schulleitung [Fassung vom 29. 1. 2008] Kenntnis.
+benachrichtigt es die zuständige Kindes- und Erwachsenenschutzbehörde [Fassung vom 1. 2. 2012] ; hievon
+gibt es der zuständigen Schulkommission und der Schulleitung [Fassung vom 29. 1. 2008] Kenntnis.
 VII. Organisation und Führung der Schulen [Titel Fassung vom 29. 1. 2008]
 Art. 34 [Fassung vom 29. 1. 2008]
 Organisation
@@ -1654,3 +1656,5 @@ zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnu
 1.2.2011 G
 über den Finanz- und Lastenausgleich, BAG 11–105 (II.), in Kraft am 1. 1. 2012 bzw. 1. 8. 2012 (Art. 7,
 Art. 7a und Art. 74) [RRB Nr. 2206 vom 21. 12. 2011; BAG 12–11]
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
