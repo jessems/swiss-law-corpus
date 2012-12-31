@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "331.12"
 title: "Vollzugsverordnung zum Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung"
 lang: "de"
-version: "2011-02-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/331.12/versions/3336/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/331.12/versions/4027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16115"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung zum Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfrei
 
 (Strafvollzugsverordnung)
 
-Vom 05.11.1991 (Stand 01.02.2011)
+Vom 05.11.1991 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -300,9 +300,11 @@ beschliesst:
 
 ###### § 33<sup>octies</sup>\* Kosten
 
-<sup>1</sup> Die Kosten der Umrüstung des örtlichen Telefonanschlusses für den Vollzug des Electronic Monitorings trägt die verurteilte Person.
+<sup>1</sup> Die Kosten der Installation der Infrastruktur für den Vollzug des Electronic Monitoring trägt die verurteilte Person.\*
 
-<sup>2</sup> Erzielt die verurteilte Person während der Strafverbüssung ein Einkommen, hat sie pro Vollzugstag einen Kostenbeitrag von 22.50 Franken zu leisten.
+<sup>2</sup> Pro Vollzugstag hat die verurteilte Person höchstens 22.50 Franken zu leisten. Die Kostenbeteiligung richtet sich nach den finanziellen Verhältnissen.\*
+
+<sup>3</sup> Ist die Bezahlung der Kostenbeteiligung bis zum vereinbarten Termin nicht erfolgt, kann das Electronic Monitoring abgebrochen und die verurteilte Person in den Normalvollzug versetzt werden.\*
 
 # 5. Innerkantonale Übernahme der Kosten
 
@@ -558,6 +560,9 @@ GS 92, 236
 | 31.08.2010 | 01.01.2011 | § 61 | aufgehoben | - |
 | 31.08.2010 | 01.01.2011 | § 62 | aufgehoben | - |
 | 09.11.2010 | 01.02.2007 | § 37 Abs. 1<sup>bis</sup> | aufgehoben | - |
+| 21.08.2012 | 01.01.2013 | § 33<sup>octies</sup> Abs. 1 | geändert | GS 2012, 50 |
+| 21.08.2012 | 01.01.2013 | § 33<sup>octies</sup> Abs. 2 | geändert | GS 2012, 50 |
+| 21.08.2012 | 01.01.2013 | § 33<sup>octies</sup> Abs. 3 | eingefügt | GS 2012, 50 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -597,6 +602,9 @@ GS 92, 236
 | § 33<sup>sexies</sup> | 23.09.2002 | 01.06.2003 | eingefügt | - |
 | § 33<sup>septies</sup> | 23.09.2002 | 01.06.2003 | eingefügt | - |
 | § 33<sup>octies</sup> | 23.09.2002 | 01.06.2003 | eingefügt | - |
+| § 33<sup>octies</sup> Abs. 1 | 21.08.2012 | 01.01.2013 | geändert | GS 2012, 50 |
+| § 33<sup>octies</sup> Abs. 2 | 21.08.2012 | 01.01.2013 | geändert | GS 2012, 50 |
+| § 33<sup>octies</sup> Abs. 3 | 21.08.2012 | 01.01.2013 | eingefügt | GS 2012, 50 |
 | § 36 | 24.04.2007 | 01.01.2007 | totalrevidiert | - |
 | § 37 Abs. 1 | 24.04.2007 | 01.01.2007 | geändert | - |
 | § 37 Abs. 1, b) | 23.10.1995 | 01.01.1996 | geändert | - |
