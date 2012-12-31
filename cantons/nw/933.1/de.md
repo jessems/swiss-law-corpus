@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "933.1"
 title: "Gesetz über das Geldspiel in öffentlichen Lokalen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/62941/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/62942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11965"
 format: "pdf"
 ---
 
-933.1 Gesetz über das Geldspiel in öffentlichen Lokalen (Spielgesetz)
+933.1 Gesetz über das Geldspiel in öffentlichen Lokalen (Spielgesetz, SpG) 11
 vom 02. Juli 1997 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung,
@@ -37,7 +37,7 @@ den Betrieb von Spiellokalen mit Geldspielautomaten;
 
 4. 6
 
-...
+…
 
 Art. 2
 
@@ -57,14 +57,14 @@ Unterhaltungsautomaten aufgestellt werden.
 
 Art. 4
 
-... 6
+… 6
 
 Art. 5
 
 Zutrittsberechtigung
 
 1 Jugendlichen unter 16 Jahren ist das Spielen an Geldspielautomaten untersagt.
-2 ... 6
+2… 6
 3 Von Jugendlichen kann der Nachweis ihres Alters mittels Ausweis verlangt werden.
 
 II.
@@ -80,14 +80,13 @@ zugänglich sind.
 2 Bewilligungen können mit Auflagen und Bedingungen verbunden werden.
 3 Der gleichen Veranstalterin oder dem gleichen Veranstalter darf in einer Gemeinde je Jahr nur eine Bewilligung für
 die Durchführung eines Lottomatchs erteilt werden.
-4 Die Durchführung und die Bewilligung von Lottomatchs sind nicht
+4 Die Durchführung und die Bewilligung von Lottomatchs sind nicht übertragbar. 9
 
-übertragbar. 9
 Art. 7
 
 Abgaben
 
-1 Für Lottomatchs ist eine Abgabe von fünf Prozent der Bruttoeinnahmen, mindestens jedoch von Fr. 100.-, zu
+1 Für Lottomatchs ist eine Abgabe von fünf Prozent der Bruttoeinnahmen, mindestens jedoch von Fr. 100.–, zu
 bezahlen.
 2 Einzelheiten regelt der Regierungsrat in einer Verordnung. 6
 
@@ -126,8 +125,8 @@ Art. 11
 
 Höchsteinsatz
 
-1 Es dürfen nur Geldspielautomaten mit einem Höchsteinsatz bis Fr. 2.- aufgestellt und betrieben werden.
-2 ... 6
+1 Es dürfen nur Geldspielautomaten mit einem Höchsteinsatz bis Fr. 2.– aufgestellt und betrieben werden.
+2… 6
 
 Art. 12
 
@@ -137,29 +136,20 @@ Abgaben
 
 1.
 
-bis Fr.
+bis Fr. 1.– Höchsteinsatz
 
-1.-
-
-Höchsteinsatz
-
-Fr.
-
-1700.-
+Fr. 1700.–
 
 2.
 
-bis Fr.
+bis Fr. 2.– Höchsteinsatz
 
-2.-
+Fr. 2800.–
 
-Höchsteinsatz
+3.–5.
 
-Fr.
+… 6
 
-2800.-
-
-3.-5. ... 6
 2 Die Abgaben sind jährlich zum voraus auf den 1. Januar zu entrichten.
 3 Für Bewilligungen, die nicht für das ganze Kalenderjahr gültig sind, wird die Abgabe anteilsmässig erhoben.
 4 Erlischt die Bewilligung vor Ablauf des Kalenderjahres, ist die Abgabe anteilsmässig rückzuerstatten. Bei einem
@@ -198,10 +188,12 @@ Art. 15
 Voraussetzungen
 1. persönliche
 
-1 Die Bewilligung wird nur Personen erteilt, die mündig und gut beleumundet sind.
+1 Die Bewilligung wird Personen erteilt, die volljährig sind, nicht unter umfassender Beistandschaft stehen und gut
+
+beleumundet sind. 11
+
 2 Die verantwortliche Stellvertretung der Bewilligungsinhaberin beziehungsweise des Bewilligungsinhabers hat
 dieselben persönlichen Voraussetzungen zu erfüllen.
-
 3 Juristische Personen und Handelsgesellschaften haben ihren Betrieb durch eine persönlich verantwortliche
 Bewilligungsinhaberin oder einen Bewilligungsinhaber führen zu lassen.
 
@@ -249,7 +241,7 @@ Art. 21
 
 Abgaben
 
-1 Je Kalenderjahr ist eine Abgabe von Fr. 2000.- zu entrichten.
+1 Je Kalenderjahr ist eine Abgabe von Fr. 2000.– zu entrichten.
 2 Die Abgaben für die einzelnen Geldspielautomaten sind zusätzlich zu bezahlen.
 3 Die weiteren Bestimmungen von Art. 12 gelten sinngemäss.
 
@@ -270,8 +262,8 @@ verstossen hat;
 
 3.
 
-mit dem Betrieb des Spiellokals eine unzumutbare Ruhestörung für die Umgebung oder eine Gefährdung
-der öffentlichen Ordnung verbunden ist;
+mit dem Betrieb des Spiellokals eine unzumutbare Ruhestörung für die Umgebung oder eine Gefährdung der
+öffentlichen Ordnung verbunden ist;
 
 4.
 
@@ -279,12 +271,12 @@ die Abgaben trotz Mahnung und Fristansetzung nicht bezahlt werden.
 
 V.
 
-KURSAAL - CASINOS
+KURSAAL – CASINOS
 
-Art. 23 -31
+Art. 23 –31
 VI.
 
-... 6
+… 6
 
 KONTROLLE UND BESCHLAGNAHME
 
@@ -408,3 +400,7 @@ Fassung gemäss Landratsbeschluss vom 7. Juni 2006, A 2006, 951, 1356; in Kraft 
 10
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+11
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
