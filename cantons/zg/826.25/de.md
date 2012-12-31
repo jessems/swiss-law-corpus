@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "826.25"
 title: "Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/110117/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/110129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20615"
 format: "pdf"
 ---
+
+Kanton Zug
 
 826.25
 
 Gesetz
 über die Ausrichtung kantonaler Mutterschaftsbeiträge
-Vom 1. September 1988 (Stand 1. Januar 2011)
+Vom 1. September 1988 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -57,8 +59,8 @@ GS 23, 179
 Höhe und Dauer der Beiträge
 1
 Der Beitrag entspricht dem Differenzbetrag zwischen dem Lebensbedarf
-und dem anrechenbaren Einkommen, berechnet auf einen Monat. Der Beitrag für eine alleinstehende Mutter, die zusammen mit dem Vater des Kindes in einer Wohn-, Wirtschafts- und Lebensgemeinschaft oder mit ihrer
-eingetragenen Partnerin lebt, wird gleich berechnet wie bei Ehepaaren. *
+und dem anrechenbaren Einkommen, berechnet auf einen Monat. Der Beitrag für eine alleinstehende Mutter, die zusammen mit dem Vater des Kindes
+in einer Wohn-, Wirtschafts- und Lebensgemeinschaft oder mit ihrer eingetragenen Partnerin lebt, wird gleich berechnet wie bei Ehepaaren. *
 2
 Er wird in der Regel während eines Jahres ausgerichtet.
 3
@@ -71,15 +73,15 @@ Lebensbedarf
 1
 Der Lebensbedarf wird wie folgt ermittelt:
 a) * Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat
-Fr. 1588.– sowie für ein Ehepaar pro Monat Fr. 2381.–.
+Fr. 1600.– sowie für ein Ehepaar pro Monat Fr. 2401.–.1)
 b) * Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von
-Fr. 339.– berechnet.
+Fr. 342.– berechnet.2)
 2
 Zusätzlich werden folgende ausgewiesene Kosten im Zeitpunkt der Antragstellung aufgerechnet:
 a) die Miete inkl. Nebenkosten gemäss Mietvertrag, soweit sie angemessen erscheint. Die Situation auf dem Wohnungsmarkt ist gebührend zu
 berücksichtigen.
 b) * Prämien für Kranken- und Unfallversicherungen, höchstens jedoch
-Fr. 313.– pro Monat für eine erwachsene Person, für junge Erwachsene Fr. 269.– und Fr. 76.– pro Monat und Kind;
+Fr. 317.– pro Monat für eine erwachsene Person, für junge Erwachsene Fr. 280.– und Fr. 78.– pro Monat und Kind;3)
 c) ambulante Krankheits- und Hilfsmittelkosten während der Bezugszeit
 der Beiträge.
 § 6
@@ -88,8 +90,15 @@ Anrechenbares Einkommen
 Einkommen aus Erwerb (Bar- und Naturalleistungen), Kinder- und Familienzulagen, Kapitalerträge, Alimente, Leistungen von Versicherungen und
 alle übrigen Einkommensteile, die in die Beitragszeit fallen, werden bei der
 Ermittlung des anrechenbaren Einkommens vollumfänglich berücksichtigt.
+1)
+2)
+3)
 
 2
+
+Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
+Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
+Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
 
 826.25
 2
@@ -104,14 +113,14 @@ bei Ehepaaren oder eingetragenen Partnerschaften Fr. 30 000.– übersteigt. *
 § 7
 Vermögensgrenze
 1
-Bei einem Vermögen von mehr als Fr. 86 363.– besteht kein Anspruch auf
-Mutterschaftsbeiträge. *
+Die Vermögensgrenze, bei der kein Anspruch auf Mutterschaftsbeiträge
+besteht, beträgt Fr. 87'140.1) *
 § 8
 Anpassung an die Preisentwicklung
 1
 Die Volkswirtschaftsdirektion passt die in den §§ 4, 5 und 7 festgesetzten
 Beiträge in der Regel alle zwei Jahre analog der vom Bundesrat vorgenommenen Anpassung der Renten an die Preisentwicklung im Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-(AHVG)1) an. *
+(AHVG)2) an. *
 
 3. Organisation und Verfahren
 § 9
@@ -121,16 +130,18 @@ Wer Mutterschaftsbeiträge beansprucht, hat ein Antragsformular wahrheitsgetreu 
 Volkswirtschaftsdirektion die verlangten Unterlagen bis spätestens sechs
 Monate nach der Geburt einzureichen.
 2
-Das Antragsformular kann bei der Volkswirtschaftsdirektion, bei den Gemeindekanzleien und bei weiteren, von der Volkswirtschaftsdirektion bezeichneten Stellen bezogen werden.
+Das Antragsformular kann bei der Volkswirtschaftsdirektion, bei den
+Gemeindekanzleien und bei weiteren, von der Volkswirtschaftsdirektion bezeichneten Stellen bezogen werden.
 3
 Einkommensänderungen während der Bezugsdauer sind der Volkswirtschaftsdirektion unverzüglich zu melden.
 § 10
 Vollzug
 1
 Die Volkswirtschaftsdirektion hat dieses Gesetz zu vollziehen.
-
 1)
+2)
 
+Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
 SR 831.10
 
 3
@@ -169,6 +180,7 @@ Kantonsverfassung auf den 1. Januar 1989 in Kraft.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+01.09.1988
 17.02.1998
 17.02.1998
 23.11.1999
@@ -179,8 +191,13 @@ Beschluss
 20.11.2010
 20.11.2010
 20.11.2010
+21.12.2012
+21.12.2012
+21.12.2012
+21.12.2012
 
 Inkrafttreten
+01.01.1989
 01.03.1998
 01.03.1998
 01.01.2000
@@ -191,8 +208,13 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
+Erlass
 § 4 Abs. 1
 § 4 Abs. 3
 § 8 Abs. 1
@@ -203,8 +225,17 @@ Element
 § 5 Abs. 1, b)
 § 5 Abs. 2, b)
 § 7 Abs. 1
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, b)
+§ 5 Abs. 2, b)
+§ 7 Abs. 1
 
 Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -217,6 +248,7 @@ geändert
 geändert
 
 GS Fundstelle
+GS 23, 179
 GS 26, 9
 GS 26, 9
 GS 26, 471
@@ -227,6 +259,10 @@ GS 30, 827
 GS 30, 827
 GS 30, 827
 GS 30, 827
+GS 2013/004
+GS 2013/004
+GS 2013/004
+GS 2013/004
 
 5
 
@@ -234,44 +270,64 @@ GS 30, 827
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 § 2 Abs. 2
 § 4 Abs. 1
 § 4 Abs. 1
 § 4 Abs. 3
 § 5 Abs. 1, a)
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, b)
 § 5 Abs. 1, b)
 § 5 Abs. 2, b)
+§ 5 Abs. 2, b)
 § 6 Abs. 3
+§ 7 Abs. 1
 § 7 Abs. 1
 § 8 Abs. 1
 
 6
 
 Beschluss
+01.09.1988
 26.06.2003
 17.02.1998
 29.03.2007
 17.02.1998
 20.11.2010
+21.12.2012
 20.11.2010
+21.12.2012
 20.11.2010
+21.12.2012
 29.03.2007
 20.11.2010
+21.12.2012
 23.11.1999
 
 Inkrafttreten
+01.01.1989
 01.06.2002
 01.03.1998
 01.01.2007
 01.03.1998
 01.01.2011
+01.01.2013
 01.01.2011
+01.01.2013
 01.01.2011
+01.01.2013
 01.01.2007
 01.01.2011
+01.01.2013
 01.01.2000
 
 Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -284,13 +340,18 @@ geändert
 geändert
 
 GS Fundstelle
+GS 23, 179
 GS 27, 811
 GS 26, 9
 GS 29, 203
 GS 26, 9
 GS 30, 827
+GS 2013/004
 GS 30, 827
+GS 2013/004
 GS 30, 827
+GS 2013/004
 GS 29, 203
 GS 30, 827
+GS 2013/004
 GS 26, 471
