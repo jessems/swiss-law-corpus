@@ -4,8 +4,8 @@ sr: "172.044.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/820"
 title: "Ordonnance du 3 novembre 2010 sur les taxes et les indemnités pour l'examen suisse de maturité et les examens complémentaires"
 lang: "fr"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/820/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-820-20111101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/820/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-820-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur les taxes et les indemnités pour l’examen suisse
 de maturité et les examens complémentaires
-du 3 novembre 2010 (Etat le 1er novembre 2011)
+du 3 novembre 2010 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -54,7 +54,8 @@ Art. 3
 Taxe d’inscription
 
 1 Tout candidat est redevable d’une taxe d’inscription de 200 francs.
-2 La taxe d’inscription est payable au Secrétariat d’Etat à l’éducation et à la recherche (SER) avant le début de l’examen.
+2 La taxe d’inscription est payable au Secrétariat d’Etat à la formation, à la recherche
+et à l’innovation (SEFRI)3 avant le début de l’examen.
 3 Elle n’est pas remboursée.
 
 RO 2010 5787
@@ -62,6 +63,10 @@ RO 2010 5787
 RS 172.010
 2
 RS 172.041.1
+3
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application
+de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Il a été tenu compte de cette mod. dans tout le texte.
 
 1
 
@@ -123,15 +128,15 @@ b.
 
 e.
 
-2 Les taxes d’examen sont payables au SER avant le début de l’examen.
+2 Les taxes d’examen sont payables au SEFRI avant le début de l’examen.
 3 Le candidat qui se représente à un examen paie de nouveau la taxe correspondante.
 
 Art. 5
 
 Exonération des taxes d’examen
 
-Le SER peut, sur demande motivée, exonérer entièrement ou partiellement des taxes
-d’examen les candidats de condition modeste.
+Le SEFRI peut, sur demande motivée, exonérer entièrement ou partiellement des
+taxes d’examen les candidats de condition modeste.
 
 Section 3
 
@@ -311,7 +316,7 @@ Indemnités pour frais de repas, de déplacement et d’hôtel
 Les présidents de session, les experts et les examinateurs sont indemnisés de leurs
 frais de repas, de déplacement et d’hôtel conformément aux dispositions édictées par
 le Département fédéral des finances en vertu de l’ordonnance du 3 juillet 2001 sur le
-personnel de la Confédération3.
+personnel de la Confédération4.
 
 Section 4
 
@@ -323,10 +328,12 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 4 février 1970 sur les taxes et indemnités pour l’examen suisse de
 
-maturité4 est abrogée.
+maturité5 est abrogée.
+2 Les ordonnances ci-après sont modifiées comme suit:
 
-3
+…6
 4
+5
 
 4
 
@@ -336,20 +343,17 @@ RS 172.220.111.3
 Taxes et indemnités pour l’examen suisse de maturité et
 les examens complémentaires
 
-172.044.13
-
-2 Les ordonnances ci-après sont modifiées comme suit:
-
-…5
 Art. 12
+
+172.044.13
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 2011.
 
-5
+6
 
-Les modifications peuvent être consultées au RO 2010 5787.
+Les modi. peuvent être consultées au RO 2010 5787.
 
 5
 
