@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2012-02-21"
-source: "https://www.lexfind.ch/tolv/175748/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/175754/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -82,18 +82,19 @@ par le contribuable ou sur la situation de son compte d’impôts est passible d
 Art. 12(2) Exceptions au secret fiscal
 En faveur des autorités cantonales
 
-1 Le département est autorisé à communiquer les renseignements nécessaires à l’application de la loi sur les bourses et prêts d’études, du 17 décembre 2009 (16); de la loi sur la
-formation continue des adultes, du 18 mai 2000; de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des
-locataires, du 4 décembre 1977 (chapitre III); de la loi générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et autres lois fédérales
-en matière civile, du 28 novembre 2010 (20); de la loi sur la statistique publique cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions fiscales fédérales, du
-30 décembre 1958; de la présente loi; de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007(26); de la loi sur les allocations familiales, du 1 er mars 1996; de la loi sur le
-service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assuranceinvalidité, du 14 octobre 1965; de la loi sur les prestations complémentaires cantonales,du 25 octobre 1968(23); de la loi relative à l'office cantonal des assurances sociales, du 20
+1 Le département est autorisé à communiquer les renseignements nécessaires à l'application de la loi sur les bourses et prêts d'études, du 17 décembre 2009; de la loi sur la formation
+continue des adultes, du 18 mai 2000; de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des
+locataires, du 4 décembre 1977 (chapitre III); de la loi générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et d’autres lois fédérales
+en matière civile, du 11 octobre 2012; de la loi sur la statistique publique cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions fiscales fédérales, du 30
+décembre 1958; de la présente loi; de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1 er mars 1996; de la loi sur le service
+de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du
+14 octobre 1965; de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de
+la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le
 
-septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution (9); de la loi sur l'énergie, du 18 septembre 1986; de la loi sur
-l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en
-matière civile, administrative et pénale, du 28 juillet 2010(21); de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008 (11); de la loi sur le revenu déterminant le droit
-aux prestations sociales cantonales, du 19 mai 2005; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance
-d'application, du 6 septembre 2006; de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006(14), respectivement :(8)
+recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile,
+administrative et pénale, du 28 juillet 2010; de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; de la loi sur le revenu déterminant le droit aux prestations sociales
+cantonales, du 19 mai 2005; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre
+2006; de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(27)
 a) au personnel du service des bourses et prêts d'études; (16)
 b) au personnel du service de l’assurance-maladie;
 c) à la commission des allocations spéciales, à la chambre des assurances sociales et à la chambre administrative de la Cour de justice pour l'instruction des cas dont ils sont
@@ -102,7 +103,7 @@ d) au personnel du service du logement et du service de la surtaxe chargé du co
 e) au personnel des communes genevoises, chargé du traitement des bordereaux de la taxe professionnelle communale;
 f) au personnel du registre foncier et du service de la mensuration officielle (13);
 g) au personnel de l’office cantonal de la statistique chargé de l'élaboration des statistiques fiscales cantonales; (1)
-h) au Tribunal administratif de première instance (21) pour l'instruction des cas en matière fiscale dont elle est saisie; (12)
+h) au Tribunal administratif de première instance (21) pour l'instruction des cas en matière fiscale dont il est saisi; (12)
 i) au personnel de l'Hospice général chargé de l'application de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007; (22)
 j) au personnel des caisses d’allocations familiales;
 k) aux magistrats communaux qui ont accès au rôle des contribuables domiciliés ou exerçant une activité sur le territoire de leur commune ainsi qu’au personnel désigné par eux;
@@ -177,8 +178,8 @@ donné connaissance, oralement ou par écrit, du contenu essentiel de la pièce 
 Art. 18 Droit d’être entendu et offre de preuves
 1 Tout contribuable qui a fait une déclaration peut demander à être entendu par le département et à justifier du contenu de sa déclaration par la production de ses livres et de sa
 comptabilité ou par tous autres moyens. Il doit être fait droit à sa demande.
+2 Les offres de preuve du contribuable doivent être acceptées, à condition qu’elles soient propres à établir des faits pertinents pour la taxation.
 
-2 Les offres de preuve du contribuable doivent être acceptées, à condition qu’elles soient propres à établir des faits pertinents pour la taxation
 Art. 19 Notification
 1 Les décisions de taxation sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés.
 2 Toutes les communications à faire au contribuable lui sont adressées sous pli fermé. Elles sont recommandées lorsque la loi l’exige.
@@ -209,7 +210,7 @@ paiement de l’impôt;
 b) lorsque le contribuable ou une personne solidairement responsable avec lui reconnaît expressément la dette d’impôt;
 c) lorsqu’une demande tendant à l’obtention d’une remise d’impôt est déposée;
 d) lorsqu’une poursuite pénale est introduite ensuite de soustraction d’impôt consommée ou de délit fiscal.
-4 La prescription du droit de procéder à la taxation est acquise dans tous les cas quinze ans après la fin de la période fiscale.
+4 La prescription du droit de procéder à la taxation est acquise dans tous les cas 15 ans après la fin de la période fiscale.
 Art. 23(10)
 
 Titre III Procédure de taxation ordinaire
@@ -258,9 +259,9 @@ c) l’état complet des titres et des créances ainsi que celui des dettes.
 extraits de comptes signés (bilan, compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d’une comptabilité tenue conformément à l’usage commercial,
 un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
 Art. 29A(3) Déclaration sur un autre support ou par des moyens électroniques
-
 1 Le contribuable peut également déposer sa déclaration par des moyens de transmission électronique des données ou sur un autre support que la formule officielle.
 2 Le Conseil d'Etat arrête les conditions que le contribuable doit respecter.
+
 Art. 30 Obligations propres aux propriétaires d’immeubles
 1 Le contribuable propriétaire d’un immeuble est tenu de communiquer au département l’état des revenus bruts de chacun des immeubles qu’il possède ou exploite, ainsi que tous
 autres renseignements jugés nécessaires pour déterminer la situation et la valeur exacte de chaque immeuble et de son revenu.
@@ -343,9 +344,9 @@ représentation diplomatique ou consulaire suisse à l’étranger le dernier jo
 férié officiel, le délai expire le premier jour ouvrable qui suit.
 2 La réclamation adressée à une autorité incompétente doit être transmise sans retard au département. Le délai de réclamation est considéré comme respecté lorsque la réclamation a
 été remise à une autorité incompétente ou à un office de poste suisse le dernier jour ouvrable du délai au plus tard.
-
 3 Passé le délai de 30 jours, une réclamation tardive n’est recevable que si le contribuable établit que, par suite de service militaire, de service civil, de maladie, d’absence du pays ou
 pour d’autres motifs sérieux, il a été empêché de présenter sa réclamation en temps utile et qu’il l’a déposée dans les 30 jours après la fin de l’empêchement.
+
 Art. 42 Compétence du département
 1 Le département jouit des mêmes compétences dans la procédure de réclamation que dans celle de taxation.
 2 Aucune suite n’est donnée au retrait de la réclamation s’il apparaît, au vu des circonstances, que la taxation était inexacte.
@@ -394,8 +395,8 @@ Art. 53(12) Recours à la chambre administrative de la Cour de justice (21)
 En cas de recours du contribuable ou du département à la chambre administrative de la Cour de justice (21), si le contribuable n'a pas encore acquitté la somme qu'il reconnaît devoir,
 l'Etat peut, à la première audience, obtenir par provision jugement pour la somme reconnue. Ce jugement est immédiatement exécutoire.
 Art. 54(12) Pouvoir de décision de la chambre administrative de la Cour de justice (21)
-La chambre administrative de la Cour de justice (21) prend sa décision après instruction du recours. Il peut à nouveau déterminer tous les éléments imposables et, après avoir entendu
-le contribuable, il peut également modifier la taxation au désavantage de ce dernier.
+La chambre administrative de la Cour de justice (21) prend sa décision après instruction du recours. Elle peut à nouveau déterminer tous les éléments imposables et, après avoir
+entendu le contribuable, elle peut également modifier la taxation au désavantage de ce dernier.
 
 Titre VI Modification des décisions et prononcés entrés en force
 Chapitre I Révision
@@ -408,7 +409,7 @@ c) lorsqu’un crime ou un délit a influé sur la décision ou le prononcé.
 2 La révision est exclue lorsque le requérant a invoqué des motifs qu’il aurait déjà pu faire valoir au cours de la procédure ordinaire s’il avait fait preuve de toute la diligence qui pouvait
 raisonnablement être exigée de lui.
 Art. 56 Délai
-La demande de révision doit être déposée dans les 90 jours qui suivent la découverte du motif de révision, mais au plus tard dans les dix ans qui suivent la notification de la décision ou
+La demande de révision doit être déposée dans les 90 jours qui suivent la découverte du motif de révision, mais au plus tard dans les 10 ans qui suivent la notification de la décision ou
 du prononcé.
 Art. 57 Procédure et décision
 1 La révision d’une décision ou d’un prononcé est de la compétence de l’autorité qui a rendu cette décision ou ce prononcé.
@@ -418,7 +419,6 @@ Art. 57 Procédure et décision
 
 Chapitre II Correction d’erreurs de calcul et de transcription
 Art. 58 Principe et délai
-
 1 Les erreurs de calcul et de transcription figurant dans une décision ou un prononcé entré en force peuvent, sur demande ou d’office, être corrigées dans les cinq ans qui suivent la
 notification par l’autorité qui les a commises.
 2 La correction de l’erreur ou le refus d’y procéder peuvent être attaqués par les mêmes voies de droit que la décision ou le prononcé.
@@ -460,8 +460,8 @@ fortune.
 4 Le département procède à l’inventaire de la succession ou y fait procéder en demandant à la Justice de paix de commettre un notaire à cette fin. Les héritiers connus sont convoqués
 au moins 48 heures à l’avance. La convocation précise que les héritiers ont le droit de se faire assister par un mandataire professionnellement qualifié.
 5 Les héritiers peuvent proposer au juge de paix la désignation d’un notaire de leur choix.
-6 Le département ou le notaire procède conformément aux articles 70 à 73 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, et
-consigne toutes observations faites par les héritiers ou l'Etat.(20)
+6 Le département ou le notaire procède conformément aux articles 106 à 109 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012,
+et consigne toutes observations faites par les héritiers ou l'Etat.(27)
 7 L’inventaire est dressé sous le contrôle du département.
 8 L’inventaire peut être complété et corrigé en tout temps.
 9 L’inventaire est signé par les personnes ayant assisté à l’opération, le notaire et le fonctionnaire membre du département. Les héritiers doivent déclarer, avant la signature, que
@@ -469,7 +469,7 @@ l’inventaire est sincère, exact et complet. La signature de l’inventaire of
 10 L’inventaire dressé par le département est conservé auprès de celui-ci. Une expédition timbrée de l’inventaire dressé par le notaire est remise au département, si celui-ci le
 demande.
 11 Les frais, débours, émoluments et vacations, soit pour les inventaires dressés par le département, soit pour les inventaires dressés par le notaire, sont supportés par la succession.
-12 L’inventaire doit être clos dans les trente jours qui suivent le décès; ce délai peut être prolongé par le département.
+12 L’inventaire doit être clos dans les 30 jours qui suivent le décès; ce délai peut être prolongé par le département.
 
 Chapitre II Objet de l’inventaire
 Art. 63
@@ -491,25 +491,26 @@ c) donner accès à tous les locaux et meubles dont disposait le défunt.
 permettre la visite de leurs propres locaux et meubles.
 3 Les héritiers, les représentants légaux d’héritiers, ainsi que leur mandataire, l’administrateur de la succession ou l’exécuteur testamentaire qui, après l’établissement de l’inventaire,
 apprennent l’existence de biens successoraux qui n’y figurent pas, doivent en informer l’autorité compétente dans les dix jours.
-4 Au moins un des héritiers ayant l’exercice des droits civils et le représentant légal des héritiers mineurs ou interdits doivent assister à l’inventaire.
-5 En cas d’absence de tout héritier et des représentants légaux des héritiers mineurs ou interdits et à défaut d’un mandataire désigné par la Justice de paix, le département fait procéder
-à l’inventaire, en demandant à la Justice de paix de commettre un notaire à cette fin. Lorsque les héritiers sont connus, l’administration fiscale procède au préalable à une nouvelle
-convocation.
+4 Au moins un des héritiers ayant l’exercice des droits civils ainsi que le représentant légal des héritiers mineurs ou sous curatelle de portée générale ou le mandataire pour cause
+d’inaptitude doivent assister à l’inventaire. (27)
+5 En cas d’absence de tout héritier et des représentants légaux des héritiers mineurs ou sous curatelle de portée générale et à défaut d’un mandataire désigné par la Justice de paix, le
+département fait procéder à l’inventaire, en demandant à la Justice de paix de commettre un notaire à cette fin. Lorsque les héritiers sont connus, l’administration fiscale procède au
+préalable à une nouvelle convocation. (27)
 6 L’autorité chargée de dresser l’inventaire attire l’attention des personnes qui assistent à la prise d’inventaire sur :
 a) les obligations de collaboration qui leur sont imposées;
 b) les suites pénales qu’entraînent leur violation;
 c) l’obligation des tiers de leur fournir des renseignements.
 Art. 66 Obligation de renseigner et de délivrer des attestations
 1 Les tiers qui avaient la garde ou l’administration de biens du défunt ou contre lesquels le défunt avait des droits ou des prétentions appréciables en argent sont tenus de donner à
-
 l’héritier qui en fait la demande, à l’intention de l’autorité compétente, tous les renseignements écrits s’y rapportant.
+
 2 Si des motifs sérieux s’opposent à ce que le tiers remplisse l’obligation de renseigner celui-ci, le tiers peut fournir directement à l’autorité compétente les renseignements demandés.
 3 Au surplus, les articles 32 et 33 sont applicables par analogie.
 Art. 67 Autorités
 1 L’inventaire est établi et les scellés apposés par l’autorité cantonale compétente du lieu où, au regard du droit fiscal, le défunt avait son dernier domicile ou se trouvait en séjour au
 moment de son décès ou du lieu où il possédait des éléments imposables.
-2 Lorsque l’inventaire est ordonné par l’autorité tutélaire ou par le juge, une copie doit en être communiquée à l’autorité compétente. Celle-ci peut reprendre cet inventaire tel quel, à la
-condition qu’elle soit appelée à son ouverture et à toutes les vacations ultérieures, ou, s’il y a lieu, ordonner qu’il soit complété.
+2 Lorsque l’inventaire est ordonné par le Tribunal de protection de l’adulte et de l’enfant ou par le juge, une copie doit en être communiquée à l’autorité compétente. Celle-ci peut
+reprendre cet inventaire tel quel, à la condition qu’elle soit appelée à son ouverture et à toutes les vacations ultérieures, ou, s’il y a lieu, ordonner qu’il soit complété. (27)
 3 Les offices d’état civil signalent sans retard tout décès à l’autorité fiscale compétente du lieu où, au regard du droit fiscal, le défunt avait son dernier domicile ou se trouvait en séjour
 au moment de son décès.
 4 Le Conseil d’Etat arrête les dispositions d’exécution du présent titre.
@@ -585,8 +586,8 @@ sur la fusion), par la nouvelle personne morale, en ce qui concerne les soustrac
 c) après une absorption (art. 3, al. 1, lettre a, loi sur la fusion) ou une scission (art. 29, lettre b, loi sur la fusion), par la personne morale qui subsiste, en ce qui concerne les
 soustractions d’impôt commises avant l’absorption ou la scission.
 3 La dénonciation spontanée non punissable doit être déposée par les organes ou les représentants de la personne morale. La responsabilité solidaire de ces organes ou de ces
-
 représentants est supprimée et il est renoncé à la poursuite pénale.
+
 4 Lorsque d’anciens membres des organes ou d’anciens représentants de la personne morale dénoncent pour la première fois une soustraction d’impôt dont aucune autorité fiscale n’a
 connaissance, il est renoncé à la poursuite pénale de la personne morale, ainsi que de tous les membres et représentants anciens ou actuels. Leur responsabilité solidaire est
 supprimée.
@@ -732,6 +733,7 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 24. n.t. : 12/1t
 25. n.t. : 80/2
 26. n.t. : rectification selon 7C/1, B 2 05 (12/1 phr. 1)
+27. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2
 
 01.01.2007
 30.05.2006
@@ -751,6 +753,7 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 18.03.2011
 27.05.2011
 21.02.2012
+11.10.2012
 
 01.06.2012
 18.05.2010
@@ -764,3 +767,4 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 01.01.2012
 27.09.2011
 21.02.2012
+01.01.2013
