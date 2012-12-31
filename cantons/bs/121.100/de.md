@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "121.100"
 title: "Bürgerrechtsgesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.100/versions/2177/show_as_json"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.100/versions/2360/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3542"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bürgerrechtsgesetz \*
 
 (BüRG)
 
-Vom 29. April 1992 (Stand 1. Juli 2012)
+Vom 29. April 1992 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -126,7 +126,7 @@ durch behördlichen Beschluss.
 
 <sup>1</sup> Kinder, die im Zeitpunkt der Einreichung des Gesuches noch unmündig sind, werden in der Regel in die Einbürgerung der Eltern oder eines Elternteils einbezogen.
 
-<sup>2</sup> Sind die Bewerberinnen oder Bewerber nicht oder nicht allein Inhaberinnen oder Inhaber der elterlichen Sorge[^2], ist die Einwilligung des (Mit-)Inhabers bzw. der (Mit-)Inhaberin der elterlichen Sorge[^3] bzw. der Person, welche die Vormundschaft übernommen hat, und der vormundschaftlichen Aufsichtsbehörde (Art. 422 Ziff. 2 ZGB) erforderlich.
+<sup>2</sup> Sind die Bewerberinnen oder Bewerber nicht oder nicht allein Inhaberinnen oder Inhaber der elterlichen Sorge, ist die Einwilligung der (Mit-)Inhaberin bzw. des (Mit-)Inhabers der elterlichen Sorge bzw. der Person, welche die Vormundschaft übernommen hat, und der Kindes- und Erwachsenenschutzbehörde (Art. 265 Abs. 3 ZGB) erforderlich. \*
 
 <sup>3</sup> Über 16 Jahre alte Kinder haben zudem ihren Willen auf Erwerb des Kantons- und Gemeindebürgerrechts schriftlich zu erklären.
 
@@ -172,7 +172,7 @@ durch behördlichen Beschluss.
 
 <sup>3</sup> Erklären die Bewerberinnen oder Bewerber bei der Einreichung des Gesuches, auf ihre bisherigen Kantons- und Gemeindebürgerrechte zu verzichten, so reduziert sich die Höhe der kantonalen Kanzleigebühr.
 
-<sup>4</sup> Die Wiedereinbürgerung von Kindern, die mit der Inhaberin oder dem Inhaber der elterlichen Sorge[^4] aus dem Schweizerbürgerrecht entlassen worden sind, richtet sich nach Bundesrecht.
+<sup>4</sup> Die Wiedereinbürgerung von Kindern, die mit der Inhaberin oder dem Inhaber der elterlichen Sorge[^2] aus dem Schweizerbürgerrecht entlassen worden sind, richtet sich nach Bundesrecht.
 
 ### 3.I.C. Verfahren
 
@@ -252,7 +252,7 @@ durch behördlichen Beschluss.
 
 <sup>2</sup> Eheleute und eingetragene Partnerinnen und Partner werden gemeinsam oder einzeln entlassen. \*
 
-<sup>3</sup> In die Entlassung werden die unter der elterlichen Sorge[^5] der Gesuchstellerin oder des Gesuchstellers stehenden Kinder einbezogen, über 16 Jahre alte Kinder jedoch nur mit ihrer Zustimmung.
+<sup>3</sup> In die Entlassung werden die unter der elterlichen Sorge[^3] der Gesuchstellerin oder des Gesuchstellers stehenden Kinder einbezogen, über 16 Jahre alte Kinder jedoch nur mit ihrer Zustimmung.
 
 ###### § 34 3. Verfahren, Wirksamkeit
 
@@ -326,7 +326,7 @@ durch behördlichen Beschluss.
 
 <sup>1</sup> Die bei Eintritt der Wirksamkeit dieses Gesetzes noch nicht erledigten Gesuche werden nach dem bisherigen Recht behandelt. Sofern die Bestimmungen des neuen Rechts günstiger sind, sind diese anzuwenden.
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird nach Eintritt der Rechtskraft rückwirkend auf den 1. Januar 1992 wirksam.[^6]
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird nach Eintritt der Rechtskraft rückwirkend auf den 1. Januar 1992 wirksam.[^4]
 
 KB 06.05.1992
 
@@ -356,6 +356,7 @@ KB 06.05.1992
 | 08.02.2012 | 01.07.2012 | § 30 Abs. 1 | geändert | - |
 | 08.02.2012 | 01.07.2012 | § 30 Abs. 2 | geändert | - |
 | 08.02.2012 | 01.07.2012 | § 38 | totalrevidiert | - |
+| 12.09.2012 | 01.01.2013 | § 15 Abs. 2 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -368,6 +369,7 @@ KB 06.05.1992
 | § 9 | 08.02.2012 | 01.07.2012 | totalrevidiert | - |
 | § 13 Abs. 1, lit. d) | 08.06.2011 | 01.07.2012 | eingefügt | - |
 | § 14 | 18.10.2006 | 01.01.2007 | totalrevidiert | - |
+| § 15 Abs. 2 | 12.09.2012 | 01.01.2013 | geändert | - |
 | § 17 | 08.02.2012 | 01.07.2012 | totalrevidiert | - |
 | § 18 | 08.02.2012 | 01.07.2012 | aufgehoben | - |
 | § 19 | 08.02.2012 | 01.07.2012 | aufgehoben | - |
@@ -385,8 +387,6 @@ KB 06.05.1992
 | § 38 | 08.02.2012 | 01.07.2012 | totalrevidiert | - |
 
 [^1]: SG 111.100.
-[^2]: § 15 Abs. 2: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
-[^3]: § 15 Abs. 2: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
-[^4]: § 23 Abs. 4: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
-[^5]: § 33 Abs. 3: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
-[^6]: Publiziert am 6. 5. 1992.
+[^2]: § 23 Abs. 4: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
+[^3]: § 33 Abs. 3: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
+[^4]: Publiziert am 6. 5. 1992.
