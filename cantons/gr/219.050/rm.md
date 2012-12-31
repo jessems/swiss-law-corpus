@@ -3,360 +3,221 @@ jurisdiction: "GR"
 number: "219.050"
 title: "Pflegekindergesetz"
 lang: "rm"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/51310/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/263078/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9740"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-219.050
-
 Lescha davart ils uffants confidads
-dals 14 da favrer 2007
-Il cussegl grond dal chantun Grischun 1),
-sa basond sin l'art. 31 al. 1 da la constituziun chantunala 2),
-suenter avair gì invista da la missiva da la regenza dals 31 d'october
-2006 3),
+
+dals 14-02-2007 (versiun dals 01-01-2013)
+
+Il cussegl grond dal chantun Grischun[^1],
+
+sa basond sin l'art. 31 al. 1 da la constituziun chantunala[^2], suenter avair gì invista da la missiva da la regenza dals 31 d'october 2006[^3],
+
 concluda:
 
-I.
+# 1. Disposiziuns generalas
 
-Disposiziuns generalas
+###### Art. 1 Cuntegn
 
-Art. 1
-Questa lescha regla – cumplettond il dretg federal 4) – la recepziun e l'in- Cuntegn
-termediaziun d'uffants e da giuvenils ordaifer la chasa dals geniturs per la
-tgira, per l'educaziun e per l'assistenza sco er per l'adopziun posteriura.
-Art. 2
-1
-L'uffizi dal servetsch social dat a la persuna responsabla la permissiun Post da permissiun e d'annunzia
-per:
-a) la tgira en famiglia e la tgira en chasas da dimora;
-b) la recepziun d'uffants confidads cun l'intent d'ina adopziun posteriura;
-c) l'intermediaziun d'uffants confidads e da plazzas da tgira.
-2
-L'uffizi dal servetsch social è il post d'annunzia per relaziuns da tgira da
-di e da tgira da notg.
-3
-El po publitgar ils nums e las adressas da las chasas da dimora che porschan plazzas da tgira u da las persunas che intermedieschan uffants
-confidads e plazzas da tgira.
-Art. 3
-1
-L'uffizi dal servetsch social surveglia la tgira en famiglia, la tgira da di, Post da
-la tgira da notg e la tgira en chasas da dimora, la recepziun d'uffants confi- surveglianza
-dads cun l'intent d'ina adopziun posteriura sco er l'intermediaziun d'uffants
-confidads e da plazzas da tgira.
-1) PCG 2006/2007, 814
-2) DG 110.100
-3) pagina 1587
-4) CS 211.222.338
+<sup>1</sup> Questa lescha regla – cumplettond il dretg federal[^4] – la recepziun e l'intermediaziun d'uffants e da giuvenils ordaifer la chasa dals geniturs per la tgira, per l'educaziun e per l'assistenza sco er per l'adopziun posteriura.
 
-1-7-2007
+###### Art. 2 Post da permissiun e d'annunzia
 
-1
+<sup>1</sup> L'Uffizi da fatgs socials dat a la persuna responsabla la permissiun per:
 
-219.050
+- a) la tgira en famiglia e la tgira en chasas da dimora;
+- b) la recepziun d'uffants confidads cun l'intent d'ina adopziun posteriura;
+- c) l'intermediaziun d'uffants confidads e da plazzas da tgira.
 
-Lescha davart ils uffants confidads
-En spezial po el:
-a) far da tut temp visitas da controlla, sch'i dat in suspect ch'il bain da
-l'uffant saja periclità, e quai senza annunziar ordavant questas visitas;
-b) ordinar ina controlla medicinala per laschar sclerir il stadi da sanadad
-da l'uffant confidà.
-3
-Geniturs e geniturs da tgira ston dar a l'uffizi dal servetsch social las infurmaziuns ch'èn necessarias per ademplir la surveglianza.
-2
+<sup>2</sup> L'Uffizi da fatgs socials è il post d'annunzia per relaziuns da tgira da di e da tgira da notg.
 
-Dimensiun da la
-permissiun
+<sup>3</sup> El po publitgar ils nums e las adressas da las chasas da dimora che porschan plazzas da tgira u da las persunas che intermedieschan uffants confidads e plazzas da tgira.
 
-Retratga da la
-permissiun
+###### Art. 3 Post da surveglianza
 
-Scumond da
-recepziun e
-d'assistenza
+<sup>1</sup> L'Uffizi da fatgs socials surveglia la tgira en famiglia, la tgira da di, la tgira da notg e la tgira en chasas da dimora, la recepziun d'uffants confidads cun l'intent d'ina adopziun posteriura sco er l'intermediaziun d'uffants confidads e da plazzas da tgira.
 
-Delegaziun
-d'incumbensas a
-terzas persunas
+<sup>2</sup> En spezial po el:
 
-Taxas
+- a) far da tut temp visitas da controlla, sch'i dat in suspect ch'il bain da l'uffant saja periclità, e quai senza annunziar ordavant questas visitas;
+- b) ordinar ina controlla medicinala per laschar sclerir il stadi da sanadad da l'uffant confidà.
 
-2
+<sup>3</sup> Geniturs e geniturs da tgira ston dar a l'Uffizi da fatgs socials las infurmaziuns ch'èn necessarias per ademplir la surveglianza.
 
-Art. 4
-1
-La permissiun vala mo per l'abitaziun da la famiglia da tgira che vegn
-menziunada en la permissiun respectivamain per il lieu da staziunament
-dal manaschi che vegn menziunà en la permissiun.
-2
-La durada da la permissiun sto vegnir limitada.
-Art. 5
-L'uffizi dal servetsch social retira la permissiun, sche:
-a) igl èn avant maun grevas cuntravenziuns cunter questa lescha; u
-b) la taxa ch'è vegnida fixada da la regenza vegn surpassada.
-2
-La permissiun d'intermediar uffants e giuvenils sco er plazzas per la tgira
-e per l'educaziun sto ultra da quai vegnir retratga, sche:
-a) las premissas ch'èn stadas decisivas per la concessiun n'èn betg pli
-ademplidas;
-b) la procedura, ch'è cuntegnida en il concept, per sclerir la
-qualificaziun dals geniturs da tgira respectivamain da la plazza da
-tgira na vegn betg observada;
-c) la permissiun è vegnida retratga en in auter chantun.
-3
-L'uffizi dal servetsch social po publitgar uffizialmain la retratga d'ina
-permissiun.
-1
+###### Art. 4 Dimensiun da la permissiun
 
-Art. 6
-Tar relaziuns da tgira da di respectivamain da notg scumonda l'uffizi dal
-servetsch social da recepir e d'assister uffants, sche la taxa ch'è vegnida fixada da la regenza vegn surpassada.
-Art. 7
-L'uffizi dal servetsch social po delegar singulas da sias incumbensas a terzas persunas e las indemnisar per quai. Exceptadas da quai èn incumbensas suveranas.
-Art. 8
-1
-La taxa per conceder e per renovar ina permissiun vegn incassada tenor
-ils custs ch'èn colliads cun quai. Ella importa:
+<sup>1</sup> La permissiun vala mo per l'abitaziun da la famiglia da tgira che vegn menziunada en la permissiun respectivamain per il lieu da staziunament dal manaschi che vegn menziunà en la permissiun.
 
-1-7-2007
+<sup>2</sup> La durada da la permissiun sto vegnir limitada.
 
-Lescha davart ils uffants confidads
+###### Art. 5 Retratga da la permissiun
 
-219.050
+<sup>1</sup> L'Uffizi da fatgs socials retira la permissiun, sche:
 
-a)
-b)
-c)
+- a) igl èn avant maun grevas cuntravenziuns cunter questa lescha; u
+- b) la taxa ch'è vegnida fixada da la regenza vegn surpassada.
 
-per la tgira en famiglia maximalmain 1 000 francs;
-per la tgira en chasas da dimora maximalmain 2 000 francs;
-per l'intermediaziun d'uffants confidads u da plazzas da tgira maximalmain 2 500 francs.
-2
-Per la concessiun e per la renovaziun d'ina permissiun per la tgira en famiglia na ston vegnir pajadas naginas taxas, sch'i vegnan mess a quint mo
-ils agens custs.
-3
-Tar la tgira en famiglia poi vegnir renunzià d'incassar ina taxa:
-a) en cas da plazzaments ch'èn vegnids fatgs sin cumond d'ina autoritad;
-b) en cas che la permissiun vegn renovada.
-4
-Sche la tgira en famiglia, sche la tgira da di, sche la tgira da notg u sche
-la tgira en chasas da dimora chaschuna repetidamain reclamaziuns u chaschuna grevas reclamaziuns, vegn incassada – tenor il temp impundì – ina
-taxa d'inspecziun e d'elavuraziun da 150 francs per ura.
-5
-Ils custs indirects ston vegnir mess a quint a las persunas petentas per ils
-custs effectivs.
-Art. 9
-1
-La regenza fixescha taxas maximalas liantas per las purschidas da tgira, Taxas
-d'educaziun e d'assistenza d'uffants e da giuvenils ch'èn suttamessas a
-l'obligaziun da dumandar ina permissiun ed a l'obligaziun d'annunzia sco
-er per l'intermediaziun d'uffants confidads e da plazzas da tgira.
-2
-Decisivs per fixar questas taxas èn – tar chasas da dimora, tar l'intermediaziun d'uffants confidads, tar la tgira da di e tar la tgira da notg – ils
-custs che resultan tar ina gestiun economica. Tar la tgira en famiglia è decisiva l'indemnisaziun che vegn normalmain pajada per la tgira, per l'educaziun, per l'assistenza sco er per l'alloschi e per l'alimentaziun.
-Art. 10
-Promoziun dals
-Il chantun promova ils fatgs dals uffants confidads:
-fatgs dals uffants
-a) cun cussegliar ils geniturs da tgira;
-confidads
-b) cun metter a disposiziun purschidas da furmaziun supplementara per
-geniturs da tgira;
-c) cun sustegnair la creaziun e l'intermediaziun da plazzas da tgira;
-d) cun edir contracts da model.
+<sup>2</sup> La permissiun d'intermediar uffants e giuvenils sco er plazzas per la tgira e per l'educaziun sto ultra da quai vegnir retratga, sche:
 
-II.
+- a) las premissas ch'èn stadas decisivas per la concessiun n'èn betg pli ademplidas;
+- b) la procedura, ch'è cuntegnida en il concept, per sclerir la qualificaziun dals geniturs da tgira respectivamain da la plazza da tgira na vegn betg observada;
+- c) la permissiun è vegnida retratga en in auter chantun.
 
-Tgira en famiglia
+<sup>3</sup> L'Uffizi da fatgs socials po publitgar uffizialmain la retratga d'ina permissiun.
 
-Art. 11
-La recepziun d'uffants e da giuvenils per la tgira e per l'educaziun è sutta- Obligaziun da
-ina
-messa a l'obligaziun da dumandar ina permissiun, e quai a partir d'ina du- dumandar
-permissiun
-rada da dapli ch'in mais e fin a la vegliadetgna da 18 onns.
+###### Art. 6 Scumond da recepziun e d'assistenza
 
-1-7-2007
+<sup>1</sup> Tar relaziuns da tgira da di respectivamain da notg scumonda l'Uffizi da fatgs socials da recepir e d'assister uffants, sche la taxa ch'è vegnida fixada da la Regenza vegn surpassada.
 
-3
+###### Art. 7 Delegaziun d'incumbensas a terzas persunas
 
-219.050
+<sup>1</sup> L'Uffizi da fatgs socials po delegar singulas da sias incumbensas a terzas persunas e las indemnisar per quai. Exceptadas da quai èn incumbensas suveranas.
 
-Vischnancas
+###### Art. 8 Taxas
 
-Lescha davart ils uffants confidads
+<sup>1</sup> La taxa per conceder e per renovar ina permissiun vegn incassada tenor ils custs ch'èn colliads cun quai. Ella importa:
 
-Art. 12
-Las vischnancas ston communitgar a l'uffizi dal servetsch social ils uffants
-ed ils giuvenils che vivan en ina famiglia da tgira cun l'intent da tgira e
-d'educaziun, e quai fin ch'els han cumplenì 18 onns. Ellas ston er communitgar a l'uffizi dal servetsch social, sch'ils uffants u sch'ils giuvenils
-dischlocheschan lur domicil.
+- a) per la tgira en famiglia maximalmain 1000 francs;
+- b) per la tgira en chasas da dimora maximalmain 2000 francs;
+- c) per l'intermediaziun d'uffants confidads u da plazzas da tgira maximalmain 2500 francs.
 
-III.
-Obligaziun
-d'annunzia
+<sup>2</sup> Per la concessiun e per la renovaziun d'ina permissiun per la tgira en famiglia na ston vegnir pajadas naginas taxas, sch'i vegnan mess a quint mo ils agens custs.
 
-Art. 13
-1
-Tgi che sa metta en general a disposiziun d'assister uffants sut 12 onns
-durant il di u durant la notg en l'atgna chasada, e quai cunter ina indemnisaziun e senza constituir ina relaziun da tgira en famiglia, è obligà da s'annunziar.
-2
-Per la tgira da notg valan las disposiziuns ch'èn decisivas per la tgira da
-di tenor il dretg federal.
+<sup>3</sup> Tar la tgira en famiglia poi vegnir renunzià d'incassar ina taxa:
 
-IV.
-Obligaziun da
-dumandar ina
-permissiun
+- a) en cas da plazzaments ch'èn vegnids fatgs sin cumond d'ina autoritad;
+- b) en cas che la permissiun vegn renovada.
 
-Premissas per la
-permissiun
+<sup>4</sup> Sche la tgira en famiglia, sche la tgira da di, sche la tgira da notg u sche la tgira en chasas da dimora chaschuna repetidamain reclamaziuns u chaschuna grevas reclamaziuns, vegn incassada – tenor il temp impundì – ina taxa d'inspecziun e d'elavuraziun da 150 francs per ura.
 
-4
+<sup>5</sup> Ils custs indirects ston vegnir mess a quint a las persunas petentas per ils custs effectivs.
 
-Tgira da di e tgira da notg
+###### Art. 9 Taxas
 
-Tgira en chasas da dimora
+<sup>1</sup> La regenza fixescha taxas maximalas liantas per las purschidas da tgira, d'educaziun e d'assistenza d'uffants e da giuvenils ch'èn suttamessas a l'obligaziun da dumandar ina permissiun ed a l'obligaziun d'annunzia sco er per l'intermediaziun d'uffants confidads e da plazzas da tgira.
 
-Art. 14
-1
-La recepziun d'uffants e da giuvenils è suttamessa a l'obligaziun da dumandar ina permissiun, sche:
-a) i vegnan purschidas durant il di e durant la notg quatter e dapli plazzas a persunas minorennas per l'educaziun, per l'assistenza, per la
-scolaziun, per l'observaziun u per il tractament;
-b) i vegnan assistids durant il di u durant la notg il medem mument
-quatter u dapli uffants da la vegliadetgna prescolara u da la
-vegliadetgna da scola.
-2
-Da l'obligaziun da dumandar ina permissiun èn exceptads servetschs che
-guardan d'uffants en instituziuns da vacanzas e da temp liber, en gronds
-negozis ed en centers da cumpra.
-Art. 15
-En cumplettaziun dal dretg federal vegn la permissiun concedida mo, sche
-l'uffizi dal servetsch social è sa persvadì che la direcziun responsabla haja
-fixà l'adempliment da las incumbensas d'educaziun e d'assistenza en moda
-adequata ed en scrit, e quai uschia che questa fixaziun è accessibla per terzas persunas. Exceptadas da questas premissas per la permissiun èn las
-maisas da mezdi.
+<sup>2</sup> Decisivs per fixar questas taxas èn – tar chasas da dimora, tar l'intermediaziun d'uffants confidads, tar la tgira da di e tar la tgira da notg – ils custs che resultan tar ina gestiun economica. Tar la tgira en famiglia è decisiva l'indemnisaziun che vegn normalmain pajada per la tgira, per l'educaziun, per l'assistenza sco er per l'alloschi e per l'alimentaziun.
 
-1-7-2007
+###### Art. 10 Promoziun dals fatgs dals uffants confidads
 
-Lescha davart ils uffants confidads
+<sup>1</sup> Il chantun promova ils fatgs dals uffants confidads:
 
-V.
+- a) cun cussegliar ils geniturs da tgira;
+- b) cun metter a disposiziun purschidas da furmaziun supplementara per geniturs da tgira;
+- c) cun sustegnair la creaziun e l'intermediaziun da plazzas da tgira;
+- d) cun edir contracts da model.
 
-219.050
+# 2. Tgira en famiglia
 
-Intermediaziun d'uffants confidads u da plazzas da
-tgira
+###### Art. 11 Obligaziun da dumandar ina permissiun
 
-Art. 16
-1
-L'intermediaziun d'uffants e da giuvenils per la tgira e per l'educaziun u Obligaziun da
-ina
-l'intermediaziun da plazzas da tgira è suttamessa a l'obligaziun da duman- dumandar
-permissiun
-dar ina permissiun, e quai fin ch'els han cumplenì 18 onns.
-2
-L'intermediaziun tras in'autoritad sco er l'intermediaziun da plazzas da
-tgira da di e da tgira da notg èn exceptadas da l'obligaziun da dumandar
-ina permissiun.
-Art. 17
-1
-La permissiun per l'intermediaziun vegn concedida, sche la persuna re- Premissas per la
-permissiun
-sponsabla:
-a) è abla d'agir tenor il dretg civil;
-b) n'ha commess nagins acts chastiabels ch'èn relevants per l'activitad
-d'intermediaziun;
-c) preschenta in concept adequat per sclerir la qualificaziun dals geniturs da tgira respectivamain da la plazza da tgira;
-d) cumprova che collavuraturas e che collavuraturs che intermedieschan
-adempleschian las premissas tenor las literas a e b.
-2
-L'intermediaziun è limitada al territori da la Svizra.
-Art. 18
-En il cas singul po l'uffizi dal servetsch social permetter ina intermedia- Intermediaziun a
-ziun a l'exteriur, sch'i vegn cumprovà ch'ils uffants e ch'ils giuvenils inter- l'exteriur
-mediads vegnian assistids da persunas qualifitgadas.
-Art. 19
-1
-Persunas che possedan ina permissiun d'intermediaziun ston manar ina Glista da las
-glista dals uffants e dals giuvenils ch'ellas han intermedià inclusiv dals intermediaziuns
-lieus d'intermediaziun sco er da las plazzas ch'ellas han intermedià.
-Questa glista sto vegnir inoltrada mintga onn a l'uffizi dal servetsch social
-fin il pli tard la fin da schaner.
-2
-La permissiun d'intermediaziun vegn retratga, sche la glista na vegn betg
-manada, sch'ella na vegn betg manada endretg u sch'ella na vegn betg
-inoltrada a l'uffizi dal servetsch social.
+<sup>1</sup> La recepziun d'uffants e da giuvenils per la tgira e per l'educaziun è suttamessa a l'obligaziun da dumandar ina permissiun, e quai a partir d'ina durada da dapli ch'in mais e fin a la vegliadetgna da 18 onns.
 
-VI.
+###### Art. 12 Vischnancas
 
-Disposiziun penala
+<sup>1</sup> Las vischnancas ston communitgar a l'Uffizi da fatgs socials ils uffants ed ils giuvenils che vivan en ina famiglia da tgira cun l'intent da tgira e d'educaziun, e quai fin ch'els han cumplenì 18 onns. Ellas ston er communitgar a l'Uffizi da fatgs socials, sch'ils uffants u sch'ils giuvenils dischlocheschan lur domicil.
 
-Art. 20
-1
-Cuntravenziuns che vegnan fatgas intenziunadamain u per Disposiziun
-negligientscha cunter questa lescha u cunter las disposiziuns che sa basan penala
-1-7-2007
+# 3. Tgira da di e tgira da notg
 
-5
+###### Art. 13 Obligaziun d'annunzia
 
-219.050
+<sup>1</sup> Tgi che sa metta en general a disposiziun d'assister uffants sut 12 onns durant il di u durant la notg en l'atgna chasada, e quai cunter ina indemnisaziun e senza constituir ina relaziun da tgira en famiglia, è obligà da s'annunziar.
 
-Lescha davart ils uffants confidads
-sin ella vegnan chastiadas – uschenavant che disposiziuns penalas
-spezialas n'èn betg applitgablas – tras l'uffizi dal servetsch social cun ina
-multa da fin a 10 000 francs.
-2
-Persunas che ageschan da professiun vegnan chastiadas cun ina multa da
-fin a 50 000 francs.
-3
-En cas levs poi vegnir pronunzià in avertiment.
+<sup>2</sup> Per la tgira da notg valan las disposiziuns ch'èn decisivas per la tgira da di tenor il dretg federal.
 
-VII.
-Disposiziuns
-transitoricas
+# 4. Tgira en chasas da dimora
 
-Midada da
-relaschs
+###### Art. 14 Obligaziun da dumandar ina permissiun
 
-Disposiziuns finalas
+<sup>1</sup> La recepziun d'uffants e da giuvenils è suttamessa a l'obligaziun da dumandar ina permissiun, sche:
 
-Art. 21
-1
-Instituziuns ch'èn suttamessas a las disposiziuns davart la tgira en chasas
-da dimora ston ademplir las premissas per la permissiun respectivamain
-dumandar ina permissiun entaifer dudesch mais, suenter che questa lescha
-è entrada en vigur.
-2
-Per relaziuns da tgira en famiglia senza ina permissiun valaivla sto vegnir dumandada ina permissiun entaifer sis mais, suenter che questa
-lescha è entrada en vigur.
-3
-Las relaziuns da tgira da di e da tgira da notg existentas ston vegnir annunziadas a l'uffizi dal servetsch social entaifer sis mais, suenter che questa lescha è entrada en vigur
-Art. 22
-La lescha introductiva tar il cudesch civil svizzer dals 12 da zercladur
-1994 1) vegn midada sco suonda:
-Art.
-abolì
+- a) \* i vegnan purschidas durant il di e durant la notg quatter e dapli plazzas a persunas minorennas per l'educaziun, per l'assistenza, per la scolaziun, per l'observaziun u per il tractament;
+- b) i vegnan assistids durant il di u durant la notg il medem mument quatter u dapli uffants da la vegliadetgna prescolara u da la vegliadetgna da scola.
 
-36 al. 1 e 3
+<sup>2</sup> Da l'obligaziun da dumandar ina permissiun èn exceptads servetschs che guardan d'uffants en instituziuns da vacanzas e da temp liber, en gronds negozis ed en centers da cumpra.
 
-Art. 41 al. 4
-La regenza relascha in'ordinaziun davart la collavuraziun en la protecziun da la giuventetgna (art. 317).
+###### Art. 15 Premissas per la permissiun
 
-Referendum,
-entrada en vigur
+<sup>1</sup> En cumplettaziun dal dretg federal vegn la permissiun concedida mo, sche l'Uffizi da fatgs socials è sa persvadì che la direcziun responsabla haja fixà l'adempliment da las incumbensas d'educaziun e d'assistenza en moda adequata ed en scrit, e quai uschia che questa fixaziun è accessibla per terzas persunas. Exceptadas da questas premissas per la permissiun èn las maisas da mezdi.
 
-Art. 23
-1
-Questa lescha è suttamessa al referendum facultativ.
-2
-La regenza fixescha l'entrada en vigur da questa lescha 2).
+# 5. Intermediaziun d'uffants confidads u da plazzas da tgira
 
-1) CS 210
-2) messa en vigur cun CR dals 5 da zercladur 2007 per il 1. da fanadur 2007
+###### Art. 16 Obligaziun da dumandar ina permissiun
 
-6
+<sup>1</sup> L'intermediaziun d'uffants e da giuvenils per la tgira e per l'educaziun u l'intermediaziun da plazzas da tgira è suttamessa a l'obligaziun da dumandar ina permissiun, e quai fin ch'els han cumplenì 18 onns.
 
-1-7-2007
+<sup>2</sup> L'intermediaziun tras in'autoritad sco er l'intermediaziun da plazzas da tgira da di e da tgira da notg èn exceptadas da l'obligaziun da dumandar ina permissiun.
+
+###### Art. 17 Premissas per la permissiun
+
+<sup>1</sup> La permissiun per l'intermediaziun vegn concedida, sche la persuna responsabla:
+
+- a) è abla d'agir tenor il dretg civil;
+- b) n'ha commess nagins acts chastiabels ch'èn relevants per l'activitad d'intermediaziun;
+- c) preschenta in concept adequat per sclerir la qualificaziun dals geniturs da tgira respectivamain da la plazza da tgira;
+- d) cumprova che collavuraturas e che collavuraturs che intermedieschan adempleschian las premissas tenor las literas a e b.
+
+<sup>2</sup> L'intermediaziun è limitada al territori da la Svizra.
+
+###### Art. 18 Intermediaziun a l'exteriur
+
+<sup>1</sup> En il cas singul po l'Uffizi da fatgs socials permetter ina intermediaziun a l'exteriur, sch'i vegn cumprovà ch'ils uffants ed ils giuvenils intermediads vegnian assistids da persunas qualifitgadas.
+
+###### Art. 19 Glista da las intermediaziuns
+
+<sup>1</sup> Persunas che possedan ina permissiun d'intermediaziun ston manar ina glista dals uffants e dals giuvenils ch'ellas han intermedià inclusiv dals lieus d'intermediaziun sco er da las plazzas ch'ellas han intermedià. Questa glista sto vegnir inoltrada mintga onn a l'Uffizi da fatgs socials fin il pli tard la fin da schaner.
+
+<sup>2</sup> La permissiun d'intermediaziun vegn retratga, sche la glista na vegn betg manada, sch'ella na vegn betg manada endretg u sch'ella na vegn betg inoltrada a l'Uffizi da fatgs socials.
+
+# 6. Disposiziun penala
+
+###### Art. 20 Disposiziun penala
+
+<sup>1</sup> Cuntravenziuns che vegnan fatgas intenziunadamain u per negligientscha cunter questa lescha u cunter las disposiziuns che sa basan sin ella vegnan chastiadas – uschenavant che disposiziuns penalas spezialas n'èn betg applitgablas – tras l'Uffizi da fatgs socials cun ina multa da fin a 10 000 francs.
+
+<sup>2</sup> Persunas che ageschan da professiun vegnan chastiadas cun ina multa da fin a 50 000 francs.
+
+<sup>3</sup> En cas levs poi vegnir pronunzià in avertiment.
+
+# 7. Disposiziuns finalas
+
+###### Art. 21 Disposiziuns transitoricas
+
+<sup>1</sup> Instituziuns ch'èn suttamessas a las disposiziuns davart la tgira en chasas da dimora ston ademplir las premissas per la permissiun respectivamain dumandar ina permissiun entaifer dudesch mais, suenter che questa lescha è entrada en vigur.
+
+<sup>2</sup> Per relaziuns da tgira en famiglia senza ina permissiun valaivla sto vegnir dumandada ina permissiun entaifer sis mais, suenter che questa lescha è entrada en vigur.
+
+<sup>3</sup> Las relaziuns da tgira da di e da tgira da notg existentas ston vegnir annunziadas a l'Uffizi da fatgs socials entaifer sis mais, suenter che questa lescha è entrada en vigur.
+
+###### Art. 22 Midada da relaschs[^5]
+
+###### Art. 23 Referendum, entrada en vigur
+
+<sup>1</sup> Questa lescha è suttamessa al referendum facultativ.
+
+<sup>2</sup> La regenza fixescha l'entrada en vigur da questa lescha[^6].
+
+Tabella da las modificaziuns - tenor conclus
+
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 14-02-2007 | 01-07-2007 | relasch | emprima versiun | - |
+| 11-12-2012 | 01-01-2013 | Art. 14 al. 1, a) | midada | - |
+
+Tabella da las modificaziuns - tenor element
+
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 14-02-2007 | 01-07-2007 | emprima versiun | - |
+| Art. 14 al. 1, a) | 11-12-2012 | 01-01-2013 | midada | - |
+
+[^1]: PCG 2006/2007, 814
+[^2]: DG 110.100
+[^3]: pagina 1587
+[^4]: CS 211.222.338
+[^5]: Las midadas dal dretg vertent na vegnan betg inditgadas.
+[^6]: messa en vigur cun CR dals 5 da zercladur 2007 per il 1. da fanadur 2007
