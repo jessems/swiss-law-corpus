@@ -1,531 +1,387 @@
 ---
 jurisdiction: "VS"
 number: "643.1"
-title: "Stempelgesetz"
+title: "Gesetz über die Handänderungssteuer"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/94165/de"
+version: "2013-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/643.1/versions/1928/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18696"
-format: "pdf"
+format: "lexwork"
 ---
 
 643.1
--1-
 
-Stempelgesetz
-vom 14. November 1953
+Gesetz<br>über die Handänderungssteuer
+
+(HG)
+
+vom 15.03.2012 (Stand 01.01.2013)
+
 Der Grosse Rat des Kantons Wallis
-eingesehen den Artikel 23 der Kantonsverfassung;
-eingesehen die Notwendigkeit, die gesetzlichen Bestimmungen des
-Stempelrechtes zu revidieren und den heutigen Anforderungen anzupassen;
+
+eingesehen die Artikel 23, 31 und 42 der Kantonsverfassung;
+
 auf Antrag des Staatsrates,
-beschliesst:
 
-1. Allgemeine Bestimmungen
-Art. 1
-Der Staat erhebt eine Stempelabgabe in Form von:
-a) Stempelpapier,
-b) einem festen Stempel und
-c) einem Wertstempel.
-Art. 2
-Der Stempelabgabe unterliegen die zivilen, die gerichtlichen und alle in
-diesem Gesetz bezeichneten Urkunden, mit Ausnahme derjenigen, welche die
-kantonale Gesetzgebung durch eine ausdrückliche Verfügung davon enthebt,
-sowie derjenigen, deren Steuerpflicht oder Steuerbefreiung durch die
-Bundesgesetzgebung geregelt ist.
-Art. 3
-Der Stempelabgabe unterliegen die im Wallis abgefassten öffentlichen und
-privaten Urkunden, die ihre Wirkung ausserhalb des Kantons zeitigen, sowie
-die Urkunden, die ausserhalb des Kantons verfasst werden, jedoch im Kanton
-Wirkung haben sollen. Die Stempel- und Einregistrierungsabgabe, die
-ausserhalb des Kantons bezahlt wurden, gelangen dabei zum Abzug.
+verordnet:[^1]
 
-2. Das Stempelpapier
-Art. 4
-Das Stempelpapier, dessen Preis sich nach dem Format richtet, wird vom
-Staate geliefert.
-Art. 5
-Der Preis des normalisierten Stempelpapiers (Format A) ist festgesetzt auf:
-120 Rappen das Doppelblatt Format A 3;
-60 Rappen das einfache Blatt Format A 4;
-30 Rappen das einfache Blatt Format A 4, einseitig verwendbar oder das
-einfache Blatt Format A 5, beidseitig verwendbar.
+# 1 Allgemeine Bestimmungen
 
-643.1
--22
+###### Art. 1 Steuerhoheit - Staat
 
-Art. 6
-Auf Stempelpapier müssen geschrieben werden, soweit keine gegenteiligen
-Sonderbestimmungen vorliegen:
-a) aufgehoben;
-b) alle von einer Polizei- oder Gerichtsbehörde, einem Polizei- oder
-Gerichtsbeamten verfassten oder ausgestellten Aktenstücke, inbegriffen
-die Protokolle in Verwaltungsstreitigkeiten;
-c) alle von einem Notaren oder Steuerregisterhalter abgefassten öffentlichen
-Urkunden, die Ausfertigungen, Abschriften und Auszüge aus Urkunden;
-d) alle dem festen oder Wertstempel unterworfenen Schriftstücke unter
-Vorbehalt der in diesem Gesetz vorgesehenen Ausnahmen;
-e) alle Anmeldungen zur Behandlung in folgenden Registern:
-Grundbuch,
-Handelsregister,
-Güterrechtsregister,
-Register über Eigentumsvorbehalte;
-f) die Heimatscheine, die von der kantonalen Behörde erteilten Akten,
-Bewilligungen und Patente;
-g) die von einer kantonalen Verwaltungsbehörde ausgefertigten Abschriften
-und Auszüge;
-h) die Inventare und privaten Teilungsakte;
-i) die Vollmachten und Aufträge.
-Art. 7
-Vom Gebrauch des Stempelpapiers sind enthoben:
-a) die
-Begnadigungsgesuche,
-die
-Unterstützungsgesuche,
-die
-Armenaus-weise;
-b) die Bekanntmachungen, Protokolle, Register, Abschriften, Auszüge,
-Ausfertigungen
-der
-vormundschaftlichen
-Behörden
-und
-Gemeindebehörden;
-c) die Fragebogen zur Erlangung des unentgeltlichen Rechtsbeistandes.
-Art. 8
-Die öffentlichen Urkunden und deren Ausfertigungen werden auf
-Stempelpapier zu 120 Rappen abgefasst, mit Ausnahme der für das
-Grundbuch bestimmten Abschriften.
-Die Wechselproteste und die Abschriften für das Grundbuch werden auf
-Stempelpapier zu 60 Rappen abgefasst.
-Abschriften
-in
-parte
-qua
-der
-Verteilungsakte,
-sowie
-der
-Versteigerungsprotokolle, können auf Blättern von 60 Rappen ausgefertigt
-werden.
-Art. 9
-Es kann auf demselben Stempelblatt nicht mehr als eine Urkunde, ein Auszug
-oder ein Gesuch aufgenommen oder ausgefertigt werden, es sei denn, es
-handelt sich um einen Zusatz zu einer Urkunde, um ein
-Versteigerungsprotokoll oder um eine Urkunde, mittels welcher ein und
-dieselbe Person gleichzeitig mehrere Parzellen kauft oder verkauft.
+<sup>1</sup> Der Staat erhebt nach diesem Gesetz eine Handänderungs-, Pfandrechts- und Einregistrierungssteuer.
 
-643.1
--3-
+###### Art. 2 Steuerhoheit - Gemeinden
 
-3. Der Wertstempel
-Art. 10
-Der Wertstempel ist derjenige, welcher der Höhe des im Schriftstücke
-angegebenen Wertes entspricht.
-Sofern der Wert zahlenmässig nicht beziffert ist, muss er den Bestimmungen
-dieses Gesetzes gemäss ermittelt werden.
-Art. 11 2
-Dem Wertstempel unterliegen:
-a) die Schuld- und Rententitel,
-die Schuldanerkennungen,
-die Kontokorrentkredite,
-die Erkenntnis- und Ersatzakte,
-die Abtretungen von Schuldforderungen und Renten,
-die Mietverträge, einbegriffen die vorübergehende Vermietung von
-Wasserkräften,
-die Begründungsakten von Nutzniessungs-, Gebrauchs-, Nutzungs- und
-Wohnrechten,
-...aufgehoben,
-die Hypothekarakte, Verpfändungen und Bürgschaften, sofern der Schuldtitel
-oder der zu sichernde Gegenstand nicht die verhältnismässige Stempelgebühr
-entrichtet hat,
-die Urkunden betreffend die Errichtung einer gesetzlichen Hypothek, wenn
-der Verkaufspreis nicht innert Jahresfrist fällig ist,
-die Urkunden, welche eine Schuld begründen;
-b) die Vereinsverträge, bei denen der Wert angegeben oder berechenbar ist,
-die Auflösung der Gemeinderschaften,
-die Eheverträge mit Anerkennung des eingebrachten Gutes, die
-Güterstandsvereinbarungen.
-Art. 12
-Dem Wertstempel unterliegen ebenfalls:
-a) die Urkunden, durch welche bewegliches oder unbewegliches Eigentum
-übertragen wird, nämlich:
-die Kaufs- und Zuschlagsurkunden,
-die Bestellscheine mit Eigentumsvorbehalt,
-die Tauschverträge,
-die Schenkungs-, Vermächtnis- und Stiftungsakte,
-die Mitgiftzuwendungen,
-die Verpfründungsverträge,
-die Erbschaftsvorausbezüge, die Erbanfälle und Verteilungen von
-Erbschaften,
-die Übertragungen von Aktien oder Gesellschaftsanteilen einer
-Immobiliengesellschaft, wenn die Käufer dadurch rechtlich und wirtschaftlich
-frei über einen Teil oder die Gesamtheit einer Liegenschaft verfügen können;
-b) die Urkunden zur Errichtung von Dienstbarkeiten, Grundlasten oder
-andern dringlichen Rechten,
-die Wasserkraftkonzessionen und deren Übertragung,
-die Minen- und Steinbruchkonzessionen und deren Übertragung;
+<sup>1</sup> Die Gemeinden können für die auf ihrem Gebiet gelegenen Grundstücke eine Zusatzabgabe auf den Handänderungssteuern erheben und den Steuersatz festlegen. Dieser Entscheid liegt in der Kompetenz des gesetzgebenden Organs.
 
-643.1
--4c) die Einbürgerungsurkunden, die Gesellschaftsverträge bei denen der Wert
-angegeben oder berechenbar ist.
-Art. 13
-Der Wertstempel ist wie folgt festgesetzt:
-1. für die in Artikel 11 angeführten Akte:
-von Fr.
-100 bis
-10 000
-10 Rappen %;
-von Fr.
-10 001 bis
-30 000
-20 Rappen %;
-von Fr.
-30 001 bis
-100 000
-30 Rappen %;
-über Fr.
-100 000 bis
-40 Rappen %.
-Die Mindestgebühr beträgt Fr. 0.50;
-2. für die in Artikel 12 angeführten Akte:
-von Fr.
-100 bis
-10 000
-40 Rappen %;
-von Fr.
-10 001 bis
-30 000
-60 Rappen %;
-von Fr.
-30 001 bis
-50 000
-80 Rappen %;
-von Fr.
-50 001 bis
-100 000
-100 Rappen %;
-über Fr.
-100 000 bis
-120 Rappen %.
-Die Mindestgebühr beträgt Fr. 1.--;
-3. Jeder Teilbetrag von 100 zählt für 100 Franken.
-4. Vom Wertstempel sind befreit die Akte, deren Wert Fr. 100.-- nicht
-erreicht.
+<sup>2</sup> Betrifft ein Geschäft zwei oder mehrere Gemeinden und wird der Wert der verschiedenen Grundstücke nicht aufgeteilt, wird die Steuer in jeder Gemeinde im Verhältnis zu den Katasterwerten aufgeteilt.
 
-4. Der feste Stempel
-Art. 14
-Es bezahlen einen festen Stempel von Fr. 1.--:
-die vorläufigen Einregistrierungen,
-die vorläufigen Eintragungen,
-die zu Gunsten von eigenen Dienstboten und Angestellten errichteten
-Vermächtnisse und Schenkungen, die Fr. 1000.- nicht übersteigen,
-die Vermächtnisse und Schenkungen an Erziehungsanstalten und
-Wohltätigkeitsinstitutionen,
-die zu frommen Zwecken gemachten Vermächtnisse, Schenkungen und
-Stiftungen,
-die von den Gemeinden für öffentliche Zwecke getätigten Immobilienkäufe,
-insofern dieser Zweck anerkannt worden ist.
-Art. 15
-Es bezahlen einen festen Stempel von Fr. 3.--:
-die Schuldübernahmen und Schulderlasse sowie die öffentlich verurkundeten
-Quittungen,
-die Verkaufsverträge,
-die Abkommen, wonach bei Vorversterben des Beschenkten die Schenkungen
-an den Schenker zurückfallen,
-die Rückerübereignungsverträge und Abkommen über die Auflösung von
-Verträgen, deren Wert Fr. 5000.-- nicht übersteigt,
+<sup>3</sup> Entscheide über Handänderungssteuern sind auch für die Zusatzabgaben verbindlich.
 
-643.1
--5die Testamentswiderrufe und Testamentsabänderungen,
-die Notarietätsurkunden, Zusatz- und Berichtigungsakte.
-Art. 16
-Es bezahlen einen festen Stempel von Fr. 10.--:
-die Kindesannahmeverträge,
-die Eheverträge mit Regelung des Güterstandes,
-die Testamente und Erbfolgeverträge nach deren Eröffnung,
-die Gesellschafts- und Vereinsverträge, deren Wert nicht angegeben oder
-berechenbar ist,
-die Abkommen über die Auflösung von Verträgen, deren Wert Fr. 5000.-übersteigt,
-die Kaufs- und Schenkungsversprechen, Kauf- und Rückkaufsrechtsverträge.
-Die Vollstreckung der Testamente und Erbfolgeverträge unterliegt zudem der
-verhältnismässigen Stempelabgabe.
-Art. 16bis 1
-Die Gründung von Stockwerkeigentum durch einen Begründungsvertrag im
-Sinne von Artikel 712d des Zivilgesetzbuches unterliegt einer festen
-Stempelgebühr in Höhe von 100 Franken.
-Art. 17
-Es bezahlen einen festen Stempel von:
-50 Rappen: die in öffentlichen Betrieben benützten Spielkarten,
-1 Franken: die Familienbüchlein und Heimatscheine,
-2 Franken: die Reisepässe.
-Art. 18
-Von jedwelchem festen oder Wertstempel sind befreit, müssen aber auf
-Stempelpapier abgefasst werden:
-die der eidgenössischen Stempelabgabe unterworfenen Urkunden,
-die zu Gunsten des kantonalen Hilfsfonds für notleidende Landwirte, sowie
-der Schweizerischen Hotel-Treuhandgesellschaft für Sanierungs- und
-Erneuerungszwecke der Hotelbetriebe aufgestellten Schuldanerkennungstitel
-und Grundpfandverschreibungen,
-die Tausch- und Kaufverträge zum Zwecke der Abrundung
-landwirtschaftlicher Betriebe oder der Gütergruppierung, gemäss den vom
-Staatsrat erlassenen Bestimmungen.
+###### Art. 3 Materieller Geltungsbereich
 
-5. Die Stempelmarken
-Art. 19
-Die Stempelmarken werden vom Staat geliefert.
-Art. 20
-Jedermann ist berechtigt auf freiem Papier den dem Format entsprechenden
-Stempel anzubringen und es als Stempelpapier zu benutzen.
-Ebenso kann jedermann den feuchten Stempel vom Staate anbringen lassen.
+<sup>1</sup> Der Steuer unterliegen alle im vorliegenden Gesetz bezeichneten Urkunden und Schriftstücke.
 
-643.1
--6Art. 21
-Alle Urkunden, welche dem Wertstempel oder festen Stempel unterworfen
-sind, müssen mit wertentsprechenden Stempelmarken versehen sein.
-Art. 22
-Die Stempelmarken werden angebracht und entwertet:
-durch den Einregistrierungsbeamten für die Urkunden, die ihm vorgelegt
-werden,
-durch die Behörde für die von ihr ausgehenden Urkunden,
-durch die Parteien für die selbstgefertigten Urkunden.
-Die Entwertung der Stempelmarken erfolgt durch den Amtsstempel oder
-durch Unterschrift der Person, die sie anbringt, unter Angabe des Datums der
-Kraftloserklärung.
+<sup>2</sup> Von der Steuerpflicht ausgenommen sind die Rechtsgeschäfte, welche das Bundesrecht oder die kantonale Gesetzgebung von der Steuerpflicht befreit.
 
-6. Die Einregistrierung
-Art. 23
-Die Einregistrierung besteht in der Eintragung der öffentlichen oder privaten
-Urkunden in ein besonderes Register. Sie verleiht denselben ein sicheres
-Datum.
-Art. 24
-Der Einregistrierung unterliegen:
-die öffentlichen Urkunden,
-die Verfügung von Todes wegen,
-die das unbewegliche Eigentum übertragenden Akten,
-die Übertragungen von Aktien und Gesellschaftsanteilen der
-Immobiliengesellschaften,
-die Wasserkrafts-, Minen- und Steinbruchkonzessionen und deren
-Übertragung,
-die Einbürgerungsurkunden,
-die Gesellschaftsverträge.
-Alle übrigen Akten, denen die Parteien ein sicheres Datum zu geben
-wünschen, können zur Einregistrierung vorgelegt werden.
+###### Art. 4 Territorialer Geltungsbereich
 
-7. Die Festsetzung der Aktenwerte
-Art. 25
-Der Wertstempel wird auf folgender Grundlage berechnet:
-a) für Schuldforderungen und ähnliche Titel: die in der Urkunde genannte
-Summe;
-b) für die Miet- und Pachtverträge: der gesamte Zinsbetrag. Wenn die Dauer
-unbestimmt ist, der Zinsbetrag für die Dauer von fünf Jahren;
-c) Nutzniessung und ähnliche Rechte: der kapitalisierte Wert, berechnet auf
-Grund der für die Versicherungen in der Schweiz allgemein
-angenommenen Lebenserwartungstafel; der Anfangswert wird von den
-Parteien oder durch Expertise festgestellt;
-d) Urteile,
-gerichtliche
-Vergleiche,
-Abstandserklärungen
-und
-Anerkennungen: der anerkannte oder zuerkannte Betrag. In den andern
+<sup>1</sup> Der Steuer unterliegen die im Kanton errichteten Urkunden und Schriftstücke.
 
-643.1
--7Fällen wird der Stempel vom Instruktionsgerichte festgesetzt oder vom
-Kantonsgericht, wenn der Handel in dessen Zuständigkeit liegt;
-e) Kontokorrent-Kredite: der Nominalwert des Kredites; bei Sicherstellung:
-die garantierte Summe;
-f) Abtretungen und Fahrnispfänder usw.: der Preis der Abtretung oder die
-gesicherte Summe;
-g) Grundpfandverschreibungen mit Bürgschaft: der höchste sichergestellte
-Betrag;
-h) Verkäufe: der vereinbarte Preis und der Wert der Belastungen, die zum
-Preis hinzukommen können;
-i) Tauschverträge: der tatsächliche Wert der ausgetauschten Grundstücke
-oder Lose;
-j) Schenkungen, Vermächtnisse und Erbschaftsvorausbezüge: der
-tatsächliche Wert der übergebenen Vermögenswerte nach Abzug der
-Lasten;
-k) Verpfründungsverträge und Leibrenten: die Höhe des verpfründeten
-Kapitals, wenn dasselbe bekannt ist; ansonst gilt lit. j;
-l) Erbgänge und Erbverteilungen: der Wert der Erbschaft, nach Abzug der
-Schulden laut einer ausführlichen und belegten Aufstellung. Als Wert der
-Grundstücke gilt der von den Parteien angegebene; ohne Begründung darf
-er in keinem Fall unter der Katasterschatzung stehen;
-m) Grundlasten- und Dienstbarkeitsverträge: der von den Parteien
-angenommene oder durch Expertise ermittelte Wert;
-n) Übertragungen von Anteilen einer Immobiliengesellschaft: der Anteil am
-tatsächlichen Wert des Grundstückes;
-o) Wasserkraftskonzessionen: der mit zwanzig kapitalisierte gesamte
-jährliche Wasserzins, berechnet auf Grund der theoretischen Pferdekraft,
-mehr den einmalig bezahlten Betrag für den Konzessionserwerb. Die
-Berechnung wird vom zuständigen Departement aufgestellt;
-p) Bergwerks- und Steinbruchkonzessionen: der von den Parteien
-angenommene oder durch Expertise festgestellte Wert;
-q) Einbürgerungen: der gesamte vom Kanton und der Burgergemeinde
-verlangte Betrag.
-Das Verfahren für die Expertise wird im Ausführungsreglement zu diesem
-Gesetz bestimmt.
-Art. 26
-Die Umwandlung und Neuerung einer Anleihe, die beim gleichen Bankinstitut
-vorgenommen wird, ist bis zur Höhe des Betrages, für den der frühere
-Schuldtitel erfasst worden war, vom Wertstempel befreit.
-Art. 27
-Bei den Versteigerungen werden die Gebühren für jeden Zuschlag getrennt
-berechnet.
-Art. 28
-Wenn eine Urkunde oder ein Schriftstück, welche dem Wertstempel oder
-festen Stempel unterworfen sind, in mehreren Exemplaren ausgefertigt
-werden, wird die Gebühr nur einmal geschuldet.
+<sup>2</sup> Der Steuer unterliegen ebenfalls Urkunden und Schriftstücke, die ausserhalb des Kantons errichtet werden, jedoch Auswirkungen im Kanton zeitigen.
 
-643.1
--8Art. 29
-Wenn die Summe oder der Wert einer Urkunde, welche dem Wertstempel
-unterworfen ist, nicht bestimmt ist, haben die Parteien vor der Einregistrierung
-am Ende der Urkunde denselben schätzungsweise anzugeben und diese
-Erklärung unterschriftlich zu bestätigen.
-Bei Meinungsverschiedenheiten wird der Wert durch Expertise ermittelt.
-Art. 30
-Wenn die Erben vor der Erbteilung die Erbübertragung verlangt haben,
-werden die hiefür bezahlten Stempelabgaben bei der Einregistrierung des
-Teilungsvertrages in Abzug gebracht.
+###### Art. 5 Grundsatz
 
-8. Die Fristen
-Art. 31
-Die Stempelmarken müssen bei der Abfassung des Aktes oder des
-Schriftstückes angebracht und entwertet werden.
-Art. 32
-Alle der Einregistrierung unterworfenen Akten müssen innert sechzig Tagen,
-seitdem sie endgültig geworden sind, vorgelegt werden.
-Art. 33
-Die Testamente und Erbverträge sind innert sechzig Tagen seit deren
-Eröffnung zur Einregistrierung vorzulegen.
-Die auf gewöhnlichem Papier abgefassten eigenhändigen Testamente werden
-bei ihrer Einregistrierung gestempelt.
-Art. 34
-Wurden auf den Urkunden, die dem Stempel unterworfen sind, bei deren
-Ausstellung die Stempelmarken nicht angebracht oder nicht entwertet, so hat
-jeder Beteiligte eine Frist von sechzig Tagen, um die Stempelmarken
-anzubringen und zu entwerten.
-Art. 35
-Die Pflicht, die Akten mit Stempelmarken zu versehen oder sie zur
-Einregistrierung vorzulegen, obliegt:
-für die Urteile, gerichtlichen Vergleiche, Anerkennungen und
-Abstandserklärungen: dem Gerichtsschreiber;
-für die öffentlichen Urkunden: dem Notaren oder dem Registerhalter;
-für die Verfügungen von Todes wegen: dem Schreiber des Richters, vor dem
-sie eröffnet wurden;
-für Wasserkrafts-, Bergwerks- und Steinbruchkonzessionen: dem zuständigen
-Departement;
-für die Bewilligung: den Behörden, die sie erteilen;
-für die Privaturkunden: solidarisch den Personen, die sie unterschrieben haben
-und denjenigen, welche sie inne haben, um daraus Rechte abzuleiten.
+<sup>1</sup> Die Steuer bemisst sich nach der Höhe des in der Urkunde oder im Schriftstück angegebenen Werts, unter Vorbehalt der besonderen Bestimmungen des vorliegenden Gesetzes.
 
-643.1
--9-
+# 2 Steuerobjekt
 
-9. Strafbestimmungen
-Art. 36
-Wer die Pflicht, Stempelpapier zu verwenden, missachtet, unterliegt einer
-Busse von Fr. 5.--.
-Art. 37
-Zuwiderhandelnde gegen die Bestimmungen des Artikels 35 unterliegen für
-jede Zuwiderhandlung einer Busse von Fr. 10.-- bis 100.--.
-Art. 38
-Wenn der in einer dem Wertstempel unterworfenen Urkunde angegebene
-Wert tiefer ist, als er tatsächlich von den Parteien vereinbart worden war, so
-wird der Unterschied einer besonderen zusätzlichen Abgabe in fünffacher
-Höhe des hinterzogenen Betrages unterworfen, unbekümmert einer allfälligen
-Busse von Fr. 10.-- bis 100.--. Diese zusätzliche Abgabe darf jedoch das
-zehnfache des hinterzogenen Betrages nicht übersteigen. Die Parteien haften
-solidarisch für diese besondere Gebühr, die Busse aber kann jeder derselben
-auferlegt werden.
-Art. 39
-Der Inhaber eines öffentlichen Betriebes, der den Gebrauch ungestempelter
-Spielkarten duldet, wird mit einer Busse von Fr. 5.-- bestraft.
-Art. 40
-Bei Rückfällen kann die Strafe verdoppelt werden.
-Art. 41
-Die genannten Strafen werden vom Finanzdepartement ausgesprochen unter
-Vorbehalt des Rekurses an den Staatsrat, in der ordentlichen Form, innert
-zwanzig Tagen.
-Art. 42
-Die Verwaltungs- und Vollziehungsbehörden, die Beamten des Kantons sowie
-die Betreibungs- und Konkursbeamten sind gehalten:
-festzustellen, ob jene Person, die rechtlich an den Urkunden, welche diesen
-Amtsstellen unterbreitet werden, interessiert sind, die vom Gesetz
-vorgesehenen Abgaben entrichtet haben;
-alle von ihnen bei der Ausübung ihres Amtes festgestellten Übertretungen des
-vorliegenden Gesetzes unverzüglich dem Finanzdepartemente mitzuteilen.
+###### Art. 6 Handänderungsurkunden und ähnliche Schriftstücke
 
-10. Verjährung
-Art. 43
-Die erhobenen Stempelgebühren können nicht zurückerstattet werden wenn
-der Rechtsgrund, weswegen eine Urkunde einregistriert wurde, in Augenblick
-der Einregistrierung vorhanden war.
+<sup>1</sup> Der Steuer unterliegen Urkunden und Schriftstücke, mit denen rechtlich oder wirtschaftlich Eigentum übertragen wird, namentlich:
 
-643.1
-- 10 Art. 44
-Alle Gesuche um Rückerstattung der zu Unrecht bezogenen Abgaben
-verjähren in zwei Jahren nach der Einregistrierung. Alle nicht erhobenen
-Abgaben und Zuschläge verjähren in fünf Jahren nach Ausfertigung der
-Urkunde.
-Art. 45
-Für die in Artikel 38 aufgezählten Fälle beträgt die Verjährungsfrist fünf
-Jahre.
-Art. 46
-Die auf Grund dieses Gesetzes ausgesprochenen Bussen verjähren in einem
-Jahr.
+- a) Kauf und Zuschlag;
+- b) Tausch;
+- c) Schenkung;
+- d) Verpfründungs- und Leibrentenverträge;
+- e) Erbschaftsvorausbezüge, Erbanfälle, Erbteilungen und Vermächtnisse;
+- f) alle Übertragungen von Anteilen an Immobiliengesellschaften, auch Minderheitsbeteiligungen ohne Verfügungsmacht über die Gesellschaftsgrundstücke, die anteilsmässig besteuert werden;
+- g) Übertragung von Kaufsrechten;
+- h) Errichtung von Dienstbarkeiten und Grundlasten oder anderen dinglichen Rechten und deren Übertragung;
+- i) Wasserkraftkonzessionen und deren Übertragung;
+- j) Minen- und Steinbruchkonzessionen und deren Übertragung;
+- k) Gerichtsurteile.
 
-11. Schlussbestimmungen
-Art. 47
-Das Gesetz vom 11. März 1875, die Zusatzgesetze vom 25. Mai 1878 und
-13. November 1908 sind widerrufen.
-Art. 48
-Durch ein Ausführungsreglement, das dem Grossen Rat zur Genehmigung zu
-unterbreiten ist, wird der Staatsrat namentlich regeln:
-1. die Organisation der Einregistrierungsstellen;
-2. die Art und Beschaffenheit der Stempel und Marken, sowie deren
-Kraftloserklärung;
-3. die Voraussetzungen der Anwendung des letzten Alineas von Artikel 18;
-4. die Bezeichnung des Departements, welches dieses Gesetz zu vollziehen
-hat und welches aus Gründen der Billigkeit den vollständigen oder
-teilweisen Erlass der Stempelabgaben anordnen kann.
-Art. 49
-Der Staatsrat wird mit der öffentlichen Bekanntmachung dieses Gesetzes
-beauftragt.
-So angenommen in zweiter Lesung, in der Sitzung des Grossen Rates vom 14.
-November 1953.
-Der Präsident des Grossen Rates: M. Revaz
-Der Schriftführer: Dr. L. Stoffel, Al. Theytaz
+<sup>2</sup> Weitere Urkunden, namentlich:
 
-643.1
-- 11 -
+- a) vorgemerkte Miet- und Pachtverträge;
+- b) Bestellung von Nutzniessungs- und Wohnrechten;
+- c) Auflösung von Miteigentum und Gesamteigentum.
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>3</sup> Bei der blossen Eintragung der Erbengemeinschaft ohne Eigentumsübertragung wird die Handänderungssteuer aufgeschoben.
 
-Titel und Änderungen
+###### Art. 7 Immobiliengesellschaften
 
-Veröffentlichung
+<sup>1</sup> Immobiliengesellschaften im Sinne von Artikel 6 Absatz 1 Buchstabe f sind:
 
-Inkrafftreten
+- a) Gesellschaften, deren Zweck oder tatsächliche Tätigkeit ausschliesslich oder mindestens zur Hauptsache im Erwerb, Besitz, Betrieb, in der Verwaltung und im Verkauf von Grundstücken im Sinne von Artikel 655 ZGB besteht; die Aktiven müssen im Allgemeinen zu zwei Dritteln aus Grundstücken bestehen und der Ertrag mindestens zu zwei Dritteln aus diesen Tätigkeiten stammen;
+- b) Gesellschaften mit direkter oder indirekter Beteiligung an Gesellschaften gemäss Buchstabe a;
+- c) Trustvermögen im Sinne der Buchstaben a und b.
 
-Stempelgesetz vom 14. November 1953
-1
-EG zum ZGB vom 24. März 1998: n.: Art.
-16bis
-2
-G betreffend den Tarif der Kosten und
-Entschädigungen vom 14. Mai 1998: a.: Art. 6
-Bst. a, 11 Bst. a Abs. 8
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+###### Art. 8 Pfandrechtsurkunden und ähnliche Schriftstücke
 
-GS/VS 1953, 196
-GS/VS 1998, 28
+<sup>1</sup> Der Steuer unterliegen namentlich:
 
-1.7.1954
-1.1.1999
+- a) Urkunden zur Errichtung, Umwandlung und Erhöhung eines Grundpfandrechts sowie Pfandauswechslung;
+- b) Urkunden zur Errichtung eines gesetzlichen Grundpfands des Verkäufers, sofern der Kaufpreis nicht innert Jahresfrist seit dem Beurkundungsdatum fällig ist;
+- c) Urkunden zur Errichtung einer Bürgschaft, sofern für das zu sichernde Pfandobjekt die Steuer nicht schon entrichtet wurde.
 
-GS/VS 1998, 161
+###### Art. 9 Andere Geschäfte
 
-1.1.1999
+<sup>1</sup> Der Steuer unterliegen ebenfalls die in Artikel 17 aufgeführten Geschäfte.
+
+# 3 Steuerpflicht
+
+###### Art. 10 Steuersubjekt
+
+<sup>1</sup> Steuersubjekt ist der Erwerber oder der Pfandeigentümer.
+
+<sup>2</sup> Die Vertragsparteien sind für die Bezahlung der Steuer solidarisch haftbar.
+
+# 4 Bemessungsgrundlage
+
+###### Art. 11 Steuerbemessung
+
+<sup>1</sup> Die Steuer wird auf folgender Grundlage berechnet:
+
+- a) für Miet- und Pachtverträge gilt der Zinsbetrag für die Dauer des Vertrags, aber höchstens für eine Dauer von fünf Jahren;
+- b) für Nutzniessung, Wohnrechte und ähnliche Rechte:
+  -  ist ein einmaliger Betrag vereinbart worden, gilt dieser Betrag als Gegenleistung,
+  -  sind zeitlich wiederkehrende Leistungen vereinbart worden, gilt als Gegenleistung die Summe aller zu erbringenden wiederkehrenden Leistungen,
+  -  sind wiederkehrende Leistungen bis zum Ableben der berechtigten Person vereinbart worden, wird die Jahresleistung mit der Anzahl Jahre der Lebenserwartung gemäss Rententabelle (4%) multipliziert. Die Jahresleistung beträgt in allen Fällen mindestens vier Prozent des Katasterwerts des Grundstücks;
+- c) für Grundpfandrechte gilt der Pfandbetrag;
+- d) für Grundpfandrechte mit Bürgschaften gilt der höchste sichergestellte Betrag, unter Vorbehalt von Artikel 17 Absatz 2 Buchstabe p;
+- e) für den Kauf gilt die Gegenleistung des Grundstückserwerbs. Diese besteht aus allen Leistungen, die der Erwerber dem Veräusserer oder Dritten für das Grundstück zu erbringen hat, entspricht aber mindestens dem Katasterwert der Grundstücke, ausser bei gegenteiliger Begründung;
+- f) für den Tausch gilt der tatsächliche Wert der ausgetauschten Grundstücke, mindestens jedoch der Katasterwert der Grundstücke, ausser bei gegenteiliger Begründung. Werden die Tauschgegenstände ohne Angabe eines Betrags als gleichwertig bezeichnet, dient das Doppelte des höheren Werts als Berechnungsgrundlage. Erfolgt ein Tausch mit Aufpreis und ohne Wertangabe, gilt das Doppelte des tieferen Werts als Berechnungsgrundlage und der Aufpreis wird addiert;
+- g) für Kaufverträge über eine schlüsselfertige Baute oder Stockwerkeinheit und bei Kaufverträgen, die mit einem Werkvertrag so verbunden sind, dass eine schlüsselfertige Baute oder Stockwerkeinheit erworben wird, ist die Steuer auf dem Gesamtpreis (Landpreis und Werklohn) zu bemessen;
+- h) für Schenkungen, Vermächtnisse, Erbvorausbezüge und Erbteilungen gilt der Katasterwert der Grundstücke;
+- i) für die Eintragung der Erbengemeinschaft gilt der Katasterwert der Grundstücke;
+- j) für Grunddienstbarkeiten und Grundlasten gilt der von den Parteien angegebene tatsächliche Wert. Bei wiederkehrenden Leistungen gilt die Summe der jährlichen Gegenleistungen, aber höchstens die jährlichen Gegenleistungen für 20 Jahre;
+- k) für Verpfründungs- und Leibrentenverträge mit Grundstücksübertragungen gilt der von den Parteien angegebene Wert für die Grundstücke, mindestens jedoch deren Katasterwert;
+- l) für Übertragungen von Anteilen an Immobiliengesellschaften gilt die Gegenleistung für den Grundstückserwerb, mindestens jedoch der Katasterwert;
+- m) für Wasserkraftkonzessionen gilt der mit Koeffizient 20 kapitalisierte jährlich zu erwartende Wasserzins, die einmalige Anfangskonzessionsgebühr und andere Leistungen (u.a. Gratisenergie). Die Berechnung wird von der Dienststelle für Grundbuchämter und Geomatik (nachstehend: Dienststelle) vorgenommen;
+- n) für Bergwerks- und Steinbruchkonzessionen gilt der tatsächliche Wert. Die Berechnung wird von der Dienststelle vorgenommen;
+- o) für Sacheinlagen und Sachübernahmen gilt die Gegenleistung für den Grundstückserwerb, mindestens jedoch der Katasterwert;
+- p) für selbständige und dauernde Rechte gilt die zwanzigfache jährliche Gegenleistung oder bei einer einmaligen Leistung deren Gegenwert;
+- q) für Zwangsverwertungen und Versteigerungen gilt die Gegenleistung für den Grundstückserwerb.
+
+###### Art. 12 Versteigerungen
+
+<sup>1</sup> Bei Versteigerungen wird die Steuer für jeden Zuschlag getrennt berechnet.
+
+###### Art. 13 Erbteilung
+
+<sup>1</sup> Bei der Erbteilung wird der Steuerbetrag, welcher bei der Eintragung der Erbengemeinschaft entrichtet wurde, angerechnet.
+
+# 5 Steuersätze
+
+###### Art. 14 Verhältnismässige Steuer für Handänderungsurkunden und ähnliche Schriftstücke
+
+<sup>1</sup> Die verhältnismässige Steuer beträgt für die in Artikel 6 Absatz 1 genannten Fälle:
+
+- a) 20 Franken für Werte von 1'001 Franken bis 50'000 Franken;
+- b) 1 Prozent des Werts von 50'001 Franken bis 500'000 Franken;
+- c) 1.3 Prozent des Werts von 500'001 Franken bis 1'000'000 Franken;
+- d) 1.5 Prozent des Werts ab 1'000'001 Franken.
+
+<sup>2</sup> Jeder Wert wird auf 100 Franken aufgerundet.
+
+###### Art. 15 Zusatzabgabe der Gemeinden
+
+<sup>1</sup> Die Zusatzabgabe darf 50 Prozent der kantonalen Handänderungssteuer nicht übersteigen.
+
+<sup>2</sup> Anwendbar ist der bei der Einregistrierung des Rechtsgeschäfts geltende Gemeindesatz.
+
+<sup>3</sup> Jede Gemeinde teilt dem Grundbuchamt ihres Kreises und der Dienststelle den Satz ihrer Zusatzabgabe und jede Änderung dieses Satzes mit.
+
+###### Art. 16 Verhältnismässige Steuer für Pfandrechtsurkunden und ähnliche Schriftstücke
+
+<sup>1</sup> Die verhältnismässige Steuer beträgt für die in Artikel 6 Absatz 2 und Artikel 8 genannten Fälle:
+
+- a) 20 Franken für Werte von 1'001 Franken bis 20'000 Franken;
+- b) 0.2 Prozent des Werts ab 20'001 Franken.
+
+<sup>2</sup> Jeder Wert wird auf 100 Franken aufgerundet.
+
+###### Art. 17 Feste Steuer
+
+<sup>1</sup> Der festen Steuer von 20 Franken unterliegen namentlich:
+
+- a) die vorläufigen Eintragungen;
+- b) die vorläufigen Einregistrierungen;
+- c) die von den Munizipalgemeinden und Burgerschaften für öffentliche Zwecke erworbenen Grundstücke und errichteten Grundpfänder; die Gesuche sind an die Grundbuchämter zu richten;
+- d) die im öffentlichen, gemeinnützigen, wohltätigen oder religiösen Interesse erworbenen Grundstücke und errichteten Grundpfänder, sofern die Grundstücke unmittelbar und unwiderruflich für diese Zwecke bestimmt sind; die Gesuche sind an die Dienststelle zu richten.
+
+<sup>2</sup> Der festen Steuer von 50 Franken unterliegen namentlich:
+
+- a) die Errichtung einer Stiftung;
+- b) die Schuldübernahmen;
+- c) das Rückfallsrecht des Schenkers;
+- d) die Eheverträge;
+- e) die Gesellschafts- und Vereinsverträge;
+- f) die Annullation von Verträgen, die der Steuerpflicht unterliegen;
+- g) die Vorverträge;
+- h) die Kaufs-, Vorkaufs- und Rückkaufsrechtsverträge;
+- i) die Rückübereignungsverträge;
+- j) die Zusatz- und Berichtigungsurkunden;
+- k) die Feststellungsurkunden;
+- l) die Abänderung von Stockwerkeigentum;
+- m) die gesetzlichen Grundpfandrechte;
+- n) die Landwirtschaftskredite;
+- o) die Wirtschaftsförderungsdarlehen;
+- p) die Errichtung einer Bürgschaft bis zum Höchstbetrag von 100'000 Franken.
+
+<sup>3</sup> Wird mit diesen Urkunden Eigentum übertragen, unterliegen sie zudem der verhältnismässigen Steuer.
+
+<sup>4</sup> Gläubigerwechsel und ähnliche Tatbestände unterliegen der festen Steuer von 50 Franken.
+
+<sup>5</sup> Die Begründung von Stockwerkeigentum im Sinne von Artikel 712d ZGB und ähnliche Tatbestände unterliegen der festen Steuer von 200 Franken.
+
+###### Art. 18 Befreiung von der verhältnismässigen Steuer
+
+<sup>1</sup> Von der Steuer befreit sind:
+
+- a) Urkunden, deren Wert 1'000 Franken nicht übersteigt;
+- b) Rechtsgeschäfte auf Eigentumsübertragungen in gerader Linie, zwischen Ehegatten, eingetragenen Partnern, einschliesslich solcher zur Auflösung des Güterstands oder der eingetragenen Partnerschaft.
+
+# 6 Einregistrierung
+
+###### Art. 19 Register
+
+<sup>1</sup> Die Einregistrierung besteht in der Eintragung der öffentlichen oder privaten Urkunden in ein besonderes Register. Sie verleiht diesen ein sicheres Datum.
+
+###### Art. 20 Einregistrierungsobjekte
+
+<sup>1</sup> Der Einregistrierung unterliegen:
+
+- a) öffentliche Urkunden, ausgenommen Verfügungen von Todes wegen;
+- b) Schriftstücke, mit denen unbewegliches Eigentum übertragen und Grundpfandrechte errichtet werden;
+- c) Übertragungen von Anteilen an Immobiliengesellschaften;
+- d) Wasserkraft-, Bergwerk- und Steinbruchkonzessionen sowie deren Übertragung.
+
+###### Art. 21 Übrige Schriftstücke
+
+<sup>1</sup> Alle übrigen Schriftstücke, denen die Parteien ein sicheres Datum geben wollen, können zur Einregistrierung vorgelegt werden.
+
+###### Art. 22 Frist zur Einregistrierung
+
+<sup>1</sup> Alle der Einregistrierung unterworfenen Schriftstücke müssen innert einer Frist von höchstens 90 Tagen nach Abschluss des Rechtsgeschäfts vorgelegt werden.
+
+###### Art. 23 Meldepflicht
+
+<sup>1</sup> Die Pflicht, die Schriftstücke zur Einregistrierung vorzulegen, obliegt:
+
+- a) für die öffentlichen Urkunden: dem Notar und dem Registerhalter;
+- b) für Wasserkraft-, Bergwerk- und Steinbruchkonzessionen: der zuständigen Dienststelle oder dem mit dem Rechtsgeschäft beauftragten Notar;
+- c) für die Übertragungen von Anteilen an Immobiliengesellschaften: den Vertragsparteien.
+
+# 7 Veranlagung
+
+###### Art. 24 Veranlangungs- und Einregistrierungsbehörden
+
+<sup>1</sup> Die Veranlagungs- und Einregistrierungsbehörden sind die Grundbuchämter.
+
+<sup>2</sup> Bei Übertragungen von Anteilen an Immobiliengesellschaften wird die Steuer durch die Dienststelle veranlagt.
+
+<sup>3</sup> Bei Übertragungen von Beteiligungsrechten an Mieter-Aktiengesellschaften wird die Steuer durch die Grundbuchämter veranlagt.
+
+###### Art. 25 Verfahren beim Grundbuchamt
+
+<sup>1</sup> Die Steuer wird aufgrund der Selbstdeklaration der steuerpflichtigen Person und der bei der Grundbuchanmeldung eingereichten Ausweise veranlagt. Die Grundbuchämter können ergänzende Unterlagen verlangen.
+
+<sup>2</sup> Hat die steuerpflichtige Person die verlangten Unterlagen trotz Mahnung nicht eingereicht und kann die Gegenleistung mangels zuverlässiger Angaben nicht einwandfrei ermittelt werden, nimmt das Grundbuchamt die Veranlagung nach pflichtgemässem Ermessen vor.
+
+###### Art. 26 Veranlagungsverfahren bei der Dienststelle
+
+<sup>1</sup> Bei Übertragungen von Anteilen an Immobiliengesellschaften sind die mit dem Rechtsgeschäft beauftragten Verwaltungsräte, Hausverwalter, Treuhänder, Trustees, Anwälte und Notare verpflichtet, die Parteien auf die Steuerpflicht hinzuweisen.
+
+<sup>2</sup> Die Vertragsparteien melden der Dienststelle innert 30 Tagen nach dem Erwerb der Anteile an Immobiliengesellschaften den Steuertatbestand und legen die nötigen Ausweise vor.
+
+<sup>3</sup> Die kantonale Steuerverwaltung meldet jede von ihr festgestellte Änderung von Beteiligungen an Immobiliengesellschaften der Dienststelle und erteilt die zur Veranlagung erforderlichen Auskünfte.
+
+<sup>4</sup> Hat die steuerpflichtige Person die verlangten Unterlagen trotz Mahnung nicht eingereicht und kann die Gegenleistung mangels zuverlässiger Angaben nicht einwandfrei ermittelt werden, nimmt die Dienststelle die Veranlagung nach pflichtgemässem Ermessen vor.
+
+###### Art. 27 Nachsteuerveranlagung
+
+<sup>1</sup> Ergibt sich aus Beweismitteln oder Tatsachen, die dem Grundbuchamt oder der Dienststelle vorher auch bei pflichtgemässer Sorgfalt nicht bekannt sein konnten, dass eine Veranlagung unvollständig ist, findet eine Nachsteuerveranlagung statt.
+
+###### Art. 28 Vertretung
+
+<sup>1</sup> Im Veranlagungs- und Bezugsverfahren bei der zuständigen Behörde wird der Steuerpflichtige durch den Gesuchsteller vertreten.
+
+<sup>2</sup> Der Vertreter kann vom Steuerpflichtigen einen Kostenvorschuss verlangen.
+
+# 8 Bezug und Sicherung der Steuer
+
+###### Art. 29 Fälligkeit der Steuer
+
+<sup>1</sup> Die Steuer wird mit der Eröffnung der Veranlagungsverfügung fällig und ist innert 30 Tagen zu entrichten.
+
+<sup>2</sup> Die Inkassoprovision für die von der Gemeinde erhobene Zusatzabgabe beträgt zwei Prozent dieser Steuer.
+
+###### Art. 30 Verzugszins und Mahnung
+
+<sup>1</sup> Bei verspäteter Zahlung der Steuer ist ab dem Zeitpunkt der Fälligkeit ein Verzugszins geschuldet. Dem Steuerpflichtigen wird nach Ablauf der Zahlungsfrist eine Mahnung zugestellt.
+
+<sup>2</sup> Für die Höhe des Verzugszinses gilt der Satz, der vom Staatsrat für den Verzugszins bei der Kantonssteuer festgesetzt wird.
+
+###### Art. 31 Sicherung der Steuer
+
+<sup>1</sup> Vor der Bezahlung der Steuer können die Steuerunterlagen zurückbehalten werden.
+
+<sup>2</sup> In keinem Fall kann der Grundbuchverwalter aus Gründen, die mit der Anwendung des vorliegenden Gesetzes zusammenhängen, eine Anmeldung abweisen oder eine Tagebucheinschreibung verweigern.
+
+###### Art. 32 Ausschluss der Rückerstattung
+
+<sup>1</sup> Die Steuer wird nicht zurückerstattet, wenn der Rechtsgrund zum Zeitpunkt der Einregistrierung rechtsgültig vorhanden war.
+
+###### Art. 33 Verwirkung der Rückerstattungsforderung
+
+<sup>1</sup> Alle Gesuche um Rückerstattung zu Unrecht bezogener Steuern verwirken fünf Jahre nach Einregistrierung. Die Gesuche sind bei der Dienststelle einzureichen.
+
+###### Art. 34 Verjährung der Steuerforderung
+
+<sup>1</sup> Das Recht, eine Steuer zu veranlagen, verjährt fünf Jahre nach der Einregistrierung.
+
+<sup>2</sup> Die absolute Verjährung beträgt 15 Jahre nach Abschluss des Rechtsgeschäfts.
+
+# 9 Widerhandlungen
+
+###### Art. 35 Sanktionen
+
+<sup>1</sup> Auskunftspflichtige Personen im Sinne von Artikel 26 Absatz 2 des vorliegenden Gesetzes, die ihrer Meldepflicht nicht nachkommen, werden nach erfolgter Mahnung mit einer Busse von mindestens 1'000 Franken und in schweren Fällen oder bei Rückfall mit einer Busse bis zu 50'000 Franken bestraft.
+
+<sup>2</sup> Im Übrigen sind die Bestimmungen über das Steuerstrafrecht des Steuergesetzes anwendbar.
+
+# 10 Rechtsweg
+
+###### Art. 36 Rechtsmittel
+
+<sup>1</sup> Gegen Verfügungen der Grundbuchämter und der Dienststelle kann innert 30 Tagen ab Zustellung beim Staatsrat Beschwerde erhoben werden.
+
+###### Art. 37 Revision
+
+<sup>1</sup> Rechtskräftige Entscheide können aus den Gründen und nach dem Verfahren, die im Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vorgesehen sind, durch Revision abgeändert werden.
+
+# 11 Übergangs- und Schlussbestimmungen
+
+###### Art. 38 Übergangsbestimmungen
+
+<sup>1</sup> Auf Einregistrierungen, die vor dem Inkrafttreten des vorliegenden Gesetzes vorgenommen wurden, bleiben die bisherigen Bestimmungen anwendbar. Das Verfahren richtet sich jedoch in jedem Fall nach den neuen Vorschriften.
+
+###### Art. 39 Katasterwerte
+
+<sup>1</sup> Bis zur Totalrevision der Katasterschatzungen entsprechen die Katasterwerte der landwirtschaftlichen Grundstücke den Steuerwerten (15% der Katasterwerte).
+
+###### Art. 40 Umwandlung von Grundpfandrechten
+
+<sup>1</sup> Bei der Umwandlung einer Grundpfandverschreibung oder einer Inhaberobligation mit Grundpfandverschreibung in einen Schuldbrief wird die Steuer bis zur Höhe der Einschreibung angerechnet, sofern Gläubiger und Pfandobjekt gleich bleiben.
+
+<sup>2</sup> Für die Änderung eines Papier-Schuldbriefs in einen Register-Schuldbrief wird die minimale feste Steuer erhoben.
+
+###### Art. 41 Ausführungsbestimmungen
+
+<sup>1</sup> Der Staatsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+###### Art. 42 Vollzug
+
+<sup>1</sup> Die Dienststelle ist für den einheitlichen Vollzug des vorliegenden Gesetzes verantwortlich.
+
+<sup>2</sup> Sie erteilt die nötigen Weisungen an die mit dem Vollzug des vorliegenden Gesetzes beauftragten Verwaltungsorgane und führt die Kontrollen durch.
+
+###### Art. 43 Aufhebung
+
+<sup>1</sup> Das Stempelgesetz vom 14. November 1953 wird aufgehoben.
+
+###### Art. 44 Inkrafttreten
+
+<sup>1</sup> Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
+
+<sup>2</sup> Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest.
+
+CSW BO/Abl. 14/2012, 41/2012
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 15.03.2012 | 01.01.2013 | Erlass | Erstfassung | BO/Abl. 14/2012, 41/2012 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 15.03.2012 | 01.01.2013 | Erstfassung | BO/Abl. 14/2012, 41/2012 |
+
+[^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.

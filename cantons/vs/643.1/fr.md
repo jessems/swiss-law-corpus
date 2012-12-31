@@ -1,460 +1,387 @@
 ---
 jurisdiction: "VS"
 number: "643.1"
-title: "Stempelgesetz"
+title: "Gesetz über die Handänderungssteuer"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/94165/fr"
+version: "2013-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/643.1/versions/1928/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18696"
-format: "pdf"
+format: "lexwork"
 ---
 
 643.1
--1-
 
-Loi
-sur le timbre
-du 14 novembre 1953
+Loi<br>sur les droits de mutations
+
+(LDM)
+
+du 15.03.2012 (état 01.01.2013)
+
 Le Grand Conseil du canton du Valais
-vu l'article 23 de la Constitution cantonale;
-vu la nécessité de réviser les dispositions légales relatives au droit de timbre et
-de les adapter aux exigences actuelles;
-sur la proposition du Conseil d'Etat,
-arrête:
 
-1. Généralités
-Article premier
-Il est perçu un droit de timbre sous les formes suivantes:
-a) de papier timbré,
-b) de timbre fixe,
-c) de timbre proportionnel.
-Art. 2
-Sont soumis au droit de timbre les actes civils, les actes judiciaires et les écrits
-spécifiés dans la présente loi, à l'exception de ceux qui sont exonérés par une
-disposition expresse de la législation cantonale et de ceux dont l'imposition ou
-l'exécution est réglée par le droit fédéral.
-Art. 3
-Sont également soumis au droit de timbre les actes passés dans le canton qui
-doivent produire leurs effets hors du canton, ainsi que les actes passés hors du
-canton, s'ils sont destinés à produire leurs effets dans le canton, sous
-déduction des droits de timbre et d'enregistrement perçus dans le canton où ils
-ont été passés.
+vu les articles 23, 31 et 42 de la Constitution cantonale;
 
-2. Du papier timbré
-Art. 4
-Le papier timbré, tarifé à raison du format, est fourni par l'Etat.
-Art. 5
-Le prix du papier timbré normalisé (format A) est fixé à:
-120 centimes la feuille A 3,
-60 centimes la feuille simple A 4,
-30 centimes la feuille A 4 utilisable sur une seule face, ou A 5 utilisable sur
-les deux faces.
+sur la proposition du Conseil d’Etat,
 
-643.1
--22
+ordonne:[^1]
 
-Art. 6
-Doivent être écrits sur papier timbré, sous réserve des dispositions spéciales
-contraires:
-a) abrogé;
-b) toutes les pièces dressées ou délivrées par une autorité ou un fonctionnaire
-judiciaire ou de police, y compris les protocoles du contentieux de
-l'administration;
-c) tous les actes authentiques instrumentés par les notaires ou les teneurs de
-registres d'impôt, les expéditions, les copies et les copies de ces actes;
-d) toutes les pièces soumises au droit de timbre fixe ou proportionnel, sauf les
-exceptions prévues par la présente loi;
-e) toutes les réquisitions d'opération dans les registres suivants:
-registre foncier,
-registre du commerce,
-registre des régimes matrimoniaux,
-registre des pactes de réserve de propriété;
-f) le certificat d'origine, les actes, permis et patentes délivrés par l'autorité
-cantonale;
-g) les copies et les extraits délivrés par une autorité administrative cantonale;
-h) les inventaires et les actes de partage sous seing privé;
-i) les procurations et les mandats.
-Art. 7
-L'utilisation du papier timbré n'est pas obligatoire pour:
-a) les recours en grâce, les demandes de secours, les certificats d'indigence;
-b) les publications, procès-verbaux, registres, copies, extraits, expéditions des
-autorités communales et tutélaires;
-c) les formules d'assistance judiciaire.
-Art. 8
-Les actes authentiques et leurs expéditions, à l'exception des bordereaux
-destinés au registre foncier, sont reçus sur feuille de papier timbré de 120
-centimes.
-Les protêts et les bordereaux sont reçus sur feuille de 60 centimes.
-Les expéditions in parte qua d'actes de partage et de procès-verbaux
-d'enchères peuvent être faits sur feuille de 60 centimes.
-Art. 9
-Il ne peut être fait ou expédié plus d'un acte, extrait ou réquisition sur la même
-feuille de papier timbré, à moins qu'il ne s'agisse d'un acte accessoire de l'acte
-principal, d'un procès-verbal d'enchères, ou d'un acte dans lequel une personne
-vend ou achète plusieurs parcelles.
+# 1 Dispositions générales
 
-3. Du timbre proportionnel
-Art 10
-Le timbre proportionnel est celui dont le montant varie d'après la valeur
-constatée par l'écrit.
+###### Art. 1 Souveraineté - Etat
 
-643.1
--3Si la valeur n'est pas exprimée, elle doit être fixée conformément aux
-prescriptions de la présente loi.
-Art. 11 2
-Sont soumis au droit de timbre proportionnel:
-a) les titres de créance et de rente,
-les reconnaissances de dette,
-les crédits en compte courant,
-les actes de reconnaissance d'apports ou de récompense,
-les cessions de créances et de rente,
-les contrats de bail, y compris la location temporaire des forces hydrauliques,
-les constitutions de droit d'usufruit, de jouissance, d'usage, d'habitation;
-...abrogé,
-les actes constitutifs d'hypothèque, de nantissement, de cautionnement,
-lorsque la créance ou l'objet à garantir n'ont pas acquitté le timbre
-proportionnel,
-les actes constitutifs d'hypothèque légale, lorsque le prix de vente n'est pas
-exigible dans l'année,
-les actes ayant pour effet de constituer une créance;
-b) les contrats d'association dont la valeur est indiquée ou estimable,
-les partages d'indivision contractuelle,
-les contrats de mariage avec reconnaissance d'apports, les conventions
-matrimoniales.
-Art. 12
-Sont également soumis au droit de timbre proportionnel:
-a) les actes ayant pour effet de transférer la propriété mobilière ou
-immobilière, notamment:
-les actes d'achat et d'adjudication,
-les bulletins de commande avec réserve de propriété,
-les échanges,
-les donations, les legs, les fondations et les constitutions de dot,
-les contrats d'entretien viager,
-les avancements d'hoirie, les actes de dévolution et de partage de succession,
-les transferts d'actions ou de parts sociales d'une société immobilière,
-conférant aux acquéreurs la libre disposition juridique ou économique d'une
-part ou de la totalité d'un immeuble;
-b) les actes constitutifs des servitudes, charges foncières ou d'autres droits
-réels,
-les concessions de forces hydrauliques et leur transfert,
-les concessions de mine et de carrière et leur transfert;
-c) les actes d'agrégation,
-les contrats de société dont la valeur est indiquée ou estimable.
-Art. 13
-Le droit de timbre proportionnel est fixé comme suit:
-1. pour les actes énumérés à l'article 11:
-de 100 francs à
-10 000 francs
-10 centimes %
-de 10 001 francs à
-30 000 francs
-20 centimes %
+<sup>1</sup> L’Etat perçoit sur la base de cette loi un impôt sur les mutations, les gages immobiliers et les enregistrements.
 
-643.1
--4de 30 001 francs à
-100 000 francs
-30 centimes %
-au-delà de
-100 000 francs
-40 centimes %
-le droit minimum est de 50 centimes;
-2. pour les actes énumérées à l'article 12:
-de 100 francs à
-10 000 francs
-40 centimes %
-de 10 001 francs à
-30 000 francs
-60 centimes %
-de 30 001 francs à
-50 000 francs
-80 centimes %
-de 50 001 francs à
-100 000 francs 100 centimes %
-au-delà de
-100 000 francs 120 centimes %
-3. toute fraction de 100 compte pour 100 francs;
-4. sont exemptés du droit de timbre proportionnel les actes dont la valeur est
-inférieure à 100 francs.
+###### Art. 2 Souveraineté - Communes
 
-4. Du timbre fixe
-Art. 14
-Sont frappés du timbre fixe de 1 franc:
-les enregistrements provisoires,
-les legs et donations qui n'excèdent pas 1000 francs en faveur du domestique
-ou de l'employé du disposant,
-les legs et donations en faveur des établissements d'instruction ou des
-institutions de charité,
-les legs pies, donations et fondations de même nature,
-les actes d'achat d'immeubles par les communes dans un but d'utilité publique,
-lorsque la déclaration d'utilité publique aura été accordée.
-Art. 15
-Sont frappés du timbre fixe de 3 francs:
-les reprises et les remises de dette, les quittances authentiques,
-les pactes de préemption,
-les actes par lesquels les biens donnés retournent au donateur en cas de
-prédécès du donataire,
-les actes de rétrocession et de résolution de contrats dont la valeur ne dépasse
-pas 5000 (cinq mille) francs,
-les actes de révocation ou de modification de testament,
-les actes de notoriété, les actes additionnels, les actes rectificatifs.
-Art. 16
-Sont frappés du timbre fixe de 10 francs:
-les actes d'adoption,
-les contrats de mariage fixant le régime matrimonial adopté,
-les testaments et pactes successoraux après leur ouverture,
-les contrats de société, d'association, sans valeur indiquée ou estimable,
-les actes de rétrocession et de résolution de contrats dont la valeur dépasse
-5000 francs,
-les promesses de vente, de donation, les pactes d'emption et de réméré.
-L'exécution des testaments et des pactes successoraux est soumise au timbre
-proportionnel.
+<sup>1</sup> Les communes peuvent prélever un impôt additionnel sur les mutations des immeubles situés sur leur territoire et en fixer le taux. Cette décision est de la compétence de l’organe législatif.
 
-643.1
--51
+<sup>2</sup> Lorsque deux ou plusieurs communes sont concernées par une même opération, sans répartition de valeur entre les différents objets, l’assiette de l’impôt dans chaque commune correspond à la proportion de la valeur cadastrale.
 
-Art. 16bis
-Est frappée d'un timbre fixe de 100 francs la création de la propriété par
-étages par acte constitutif au sens de l'article 712d CCS.
-Art. 17
-Sont frappés du timbre fixe de:
-50 centimes: les jeux de cartes utilisés dans un établissement public,
-1 franc: les livrets de famille et les actes d'origine,
-2 francs: les passeports.
-Art. 18
-Sont exempts de tout timbre fixe ou proportionnel, mais doivent être écrits sur
-papier timbré:
-les actes soumis au droit de timbre fédéral,
-les actes de reconnaissance de dette et de constitution d'hypothèque souscrits
-auprès du Fonds cantonal de secours en faveur des agriculteurs dans la gêne,
-ainsi qu'auprès de la Société fiduciaire suisse pour l'hôtellerie aux fins
-d'assainissement ou de rénovation,
-les actes d'échange et d'achat ayant pour but d'arrondir une exploitation
-agricole ou de regrouper des parcelles agricoles, conformément aux
-dispositions édictées par le Conseil d'Etat.
+<sup>3</sup> Les décisions relatives aux droits de mutations ont force obligatoire dans la même mesure pour l’impôt additionnel.
 
-5. Des estampilles
-Art. 19
-Les estampilles sont fournies par l'Etat.
-Art. 20
-Toute personne peut apposer sur du papier libre l'estampille correspondante au
-format et s'en servir comme papier timbré. Elle peut également faire apposer
-le timbre humide par l'Etat.
-Art. 21
-Les actes et écrits soumis au timbre proportionnel ou au timbre fixe doivent
-être munis d'estampilles correspondant à la valeur du droit.
-Art. 22
-Les estampilles sont apposées et annulées:
-par le préposé à l'enregistrement pour les actes qui lui sont soumis,
-par l'autorité pour les actes qu'elle délivre,
-par les parties pour les actes qu'elles créent.
-L'annulation s'opère par l'oblitération des estampilles au moyen du sceau de
-l'autorité ou de la signature de la personne qui les appose, avec l'indication de
-la date de leur annulation.
+###### Art. 3 Champ d'application matériel
 
-643.1
--6-
+<sup>1</sup> Sont assujettis à l’impôt tous les actes et les écrits spécifiés dans la présente loi.
 
-6. De l'enregistrement
-Art. 23
-L'enregistrement est la mention des actes dans un registre spécial. Il leur
-donne date certaine.
-Art. 24
-Sont soumis à l'enregistrement:
-les actes authentiques,
-les dispositions pour cause de mort,
-les actes translatifs de propriété immobilière,
-les transferts d'actions ou de parts sociales de sociétés immobilières,
-les concessions de forces hydrauliques, de mines, de carrières et leur transfert,
-les actes d'agrégation,
-les contrats de société.
-Les autres actes auxquels les parties désirent donner date certaine peuvent être
-présentés à l'enregistrement.
+<sup>2</sup> Sont exonérées de l’impôt les affaires qui en sont dispensées par le droit fédéral ou la législation cantonale.
 
-7. Du mode de fixer la valeur des actes
-Art. 25
-L'assiette du timbre proportionnel est fixée comme suit:
-a) pour les créances et titres semblables: le capital indiqué par l'écrit;
-b) baux: le prix total du loyer pour cinq ans si la durée est indéterminée;
-c) usufruits et droits semblables: la valeur capitalisée calculée conformément
-aux tables de probabilité de vie généralement admises en Suisse en
-matière d'assurance, la valeur initiale étant établie par les parties ou par
-voie d'expertise;
-d) jugements, transactions judiciaires, désistements, acquiescements: le
-montant reconnu ou alloué en capital; dans les autres cas, la valeur
-passible du timbre proportionnel sera fixée par le juge instructeur ou par
-le Tribunal cantonal, dans les affaires relevant de sa compétence;
-e) crédits en compte courant: la valeur nominale du crédit; en cas de
-garantie: la somme garantie;
-f) cessions et nantissements, etc.: le prix de cession ou la somme garantie;
-g) constitutions d'hypothèque avec cautionnement: la plus haute somme
-garantie;
-h) ventes: le prix convenu et la valeur des charges qui peuvent s'ajouter au
-prix;
-i) échanges: la valeur réelle de chaque immeuble ou de chaque lot échangé;
-j) donations, legs, avances d'hoirie: la valeur réelle des biens donnés, après
-déduction des charges;
-k) entretiens viagers et rentes viagères: le montant du capital aliéné, si ce
-capital est connu; sinon, conformément à la lettre j ci-dessus;
-l) dévolutions, partages de successions: la valeur de la succession, après
-déduction des dettes, selon état détaillé et justifié. La valeur des
-immeubles sera celle indiquée par les parties: sauf justification, elle ne
-sera pas inférieure à la taxe cadastrale;
-m) charges foncières et servitudes: la valeur admise par les parties ou établie
-par expertise;
+###### Art. 4 Champ d'application territorial
 
-643.1
--7n) transferts de parts de société immobilière: la quote-part de la valeur réelle
-de l'immeuble;
-o) concessions de forces hydrauliques: capitalisation par 20 de la redevance
-totale annuelle calculée sur le nombre de chevaux théoriques, plus le
-montant versé à titre de prestation unique; le calcul sera établi par le
-département compétent;
-p) concessions de mines et de carrières; la valeur admise par les parties ou
-établie par expertise;
-q) agrégations et naturalisations: la somme totale réclamée par le canton et
-par la bourgeoisie.
-La procédure d'expertise sera réglée dans les dispositions d'exécution de la
-présente loi.
-Art. 26
-Les actes de conversion d'emprunt et de novation dans le même établissement
-bancaire sont exonérés du timbre proportionnel à concurrence du montant du
-droit acquitté pour les dettes antérieures.
-Art. 27
-Dans les actes d'enchères, les droits fiscaux sont perçus séparément pour
-chaque adjudication.
-Art. 28
-Si un acte ou un écrit soumis au timbre fixe ou proportionnel est établi en
-plusieurs exemplaires, le droit est dû une seule fois.
-Art. 29
-Si les sommes ou valeurs ne sont pas déterminées dans un acte ou un contrat
-soumis au droit de timbre proportionnel, les parties sont tenues d'y suppléer,
-avant l'enregistrement, par une déclaration estimative, rectifiée et signée au
-bas de l'acte.
-En cas de désaccord, la valeur sera déterminée par expertise.
-Art. 30
-Au cas où les héritiers auraient demandé la dévolution avant le partage, les
-droits payés à cette occasion seront déduits lors de l'enregistrement de l'acte
-de partage.
+<sup>1</sup> Sont assujettis à l’impôt les actes et les écrits passés dans le canton.
 
-8. Des délais
-Art. 31
-Les estampilles doivent être apposées et annulées lors de la création de l'acte
-ou de l'écrit.
-Art. 32
-Tous les actes soumis à l'enregistrement doivent être présentés dans les
-soixante jours, dès qu'ils sont devenus définitifs.
+<sup>2</sup> Sont également soumis à l’impôt les actes et les écrits passés hors du canton s’ils sont destinés à produire leurs effets dans le canton.
 
-643.1
--8Art. 33
-Les testaments et pactes successoraux seront présentés à l'enregistrement dans
-les soixante jours suivant leur ouverture.
-Les testaments olographes sur papier libre seront timbrés lors de leur
-enregistrement.
-Art. 34
-Lorsqu'un acte soumis au timbre n'a pas été muni d'estampilles au moment de
-sa création ou lorsque celles-ci n'ont pas été annulées, tout intéressé a un délai
-de soixante jours pour les apposer et les annuler.
-Art. 35
-L'obligation d'estampiller les actes ou de les présenter à l'enregistrement
-incombe pour:
-les jugements, transactions judiciaires, acquiescements, désistements: au
-greffier;
-les actes authentiques: au notaire ou au teneur des registres;
-les dispositions pour cause de mort: au greffier du juge ayant procédé à leur
-ouverture;
-les concessions de forces hydrauliques, les mines et carrières: au département
-compétent;
-les permis: à l'autorité qui les délivre;
-les actes sous seing privé: solidairement aux signataires et aux personnes qui
-les détiennent pour en déduire un droit.
+###### Art. 5 Principe
 
-9. Des pénalités
-Art. 36
-Est passible d'une amende de 5 francs celui qui contrevient à l'obligation
-d'utiliser le papier timbré.
-Art. 37
-Le contrevenant aux prescriptions de l'article 35 est passible, pour chaque
-contravention, d'une amende de 10 à 100 francs.
-Art. 38
-Si le prix stipulé dans un acte soumis au droit proportionnel est inférieur à
-celui qui a été réellement convenu par les parties, la différence est soumise à
-un droit spécial supplémentaire de cinq fois le droit détourné, non comprise
-l'amende de 10 à 100 francs qui pourrait être prononcée. Toutefois, la pénalité
-ne pourra pas excéder dix fois la valeur du droit détourné. Les parties
-répondent solidairement du droit spécial, mais l'amende peut leur être infligée
-à chacune séparément.
-Art. 39
-Le tenancier d'un établissement public qui y permet l'utilisation de cartes non
-timbrées est frappé d'une amende de 5 francs.
+<sup>1</sup> L’impôt est calculé d’après la valeur indiquée dans l’acte ou l’écrit, sous réserve des dispositions particulières de la présente loi.
 
-643.1
--9Art. 40
-Dans tous les cas de récidive, l'amende peut être doublée.
-Art. 41
-Les pénalités sont prononcées par le Département des finances sous réserve de
-recours au Conseil d'Etat, en la forme ordinaire, dans les 20 jours.
-Art. 42
-Les autorités et fonctionnaires administratifs et exécutifs du canton, les
-préposés aux poursuites et aux faillites sont tenus:
-de vérifier que les actes ou écrits qui leur sont présentés aient préalablement
-acquitté les droits prévus par la loi;
-de signaler immédiatement au Département des finances les contraventions à
-la présente loi qu'ils constatent dans l'exercice de leurs fonctions.
+# 2 Objet de l'impôt
 
-10. De la prescription
-Art. 43
-Les droits de timbre perçus ne peuvent être restitués si la cause juridique de
-l'acte enregistré existait valablement au moment de l'enregistrement.
-Art. 44
-Toute demande en restitution de droits perçus irrégulièrement se prescrit par
-deux ans dès le jour de l'enregistrement.
-Les droits ou suppléments non perçus se prescrivent dans le délai de cinq ans
-dès le jour de la stipulation de l'acte.
-Art. 45
-La prescription est de cinq ans dans le cas de l'article 38.
-Art. 46
-Les amendes prononcées conformément à la présente loi se prescrivent par
-une année.
+###### Art. 6 Actes de mutations et actes analogues
 
-11. Dispositions finales
-Art. 47
-La loi du 1er mars 1875, les lois additionnelles du 25 mai 1878 et du 13
-novembre 1908 sont abrogées.
-Art. 48
-Le Conseil d'Etat fixera notamment par un règlement d'exécution qui sera
-soumis au Grand Conseil:
-1. l'organisation des bureaux d'enregistrement,
-2. le genre et la nature des timbres et estampilles ainsi que le mode de leur
-annulation,
-3. les conditions d'application du dernier alinéa de l'article 18,
-4. le département compétent pour exécuter la présente loi et accorder les
-exonérations totales ou partielles requises par l'équité.
+<sup>1</sup> Sont soumis à l’impôt les actes et les écrits ayant pour effet de transférer juridiquement ou économiquement la propriété, notamment:
 
-643.1
-- 10 Art. 49
-Le Conseil d'Etat est chargé de la promulgation de la présente loi.
-Ainsi adopté en seconds débats, au Grand Conseil, à Sion, le 14 novembre
-1953.
-Le président du Grand Conseil: M. Revaz
-Les secrétaires: A. Theytaz, Dr. L. Stoffel
-Intitulé et modifications
-L sur le timbre du 14 novembre 1953
-1
-LACCS du 24 mars 1998: n.: art. 16bis
-2
-L fixant le tarif des frais et dépens du 14 mai
-1998: a.: art. 6 lit a, 11 lit a al. 8
-a.: abrogé; n.: nouveau; n.t: nouvelle teneur
+- a) ventes et les adjudications;
+- b) les échanges;
+- c) les donations;
+- d) les contrats d'entretien viager et de rente viagère;
+- e) les avancements d'hoirie, les actes de dévolution et de partage successoral et les legs;
+- f) tous les transferts de parts dans des sociétés immobilières, y compris les participations minoritaires sans pouvoir de disposition sur les immeubles de la société, qui sont imposés proportionnellement;
+- g) les transferts de droits d'emption;
+- h) la constitution de servitudes, de charges foncières ou d'autres droits réels et leur transfert;
+- i) les concessions de forces hydrauliques et leur transfert;
+- j) les concessions de mine et de carrière et leur transfert;
+- k) les jugements.
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>2</sup> Autres actes, notamment:
 
-Publication
-RO/VS 1953, 197
-RO/VS 1998, 27
-RO/VS 1998, 149
+- a) les baux annotés;
+- b) la constitution de droits d'usufruit et d'habitation;
+- c) la dissolution d'une copropriété et d'une propriété commune.
 
-Entrée en
-vigueur
-1.7.1954
-1.1.1999
-1.1.1999
+<sup>3</sup> En cas de simple inscription de l’hoirie sans transfert de propriété, l’impôt sur les mutations est différé.
+
+###### Art. 7 Sociétés immobilières
+
+<sup>1</sup> Les sociétés immobilières au sens de l’article 6 alinéa 1 lettre f sont:
+
+- a) les sociétés dont le but ou l'activité effective consiste exclusivement ou principalement dans l'acquisition, la détention, l'exploitation, la gestion et la vente de biens immobiliers au sens de l'article 655 CC; les actifs doivent en général être constitués à raison de deux tiers de biens immobiliers et le bénéfice provenir à raison de deux tiers au moins de ces activités;
+- b) les sociétés avec participation directe ou indirecte à des sociétés visées à la lettre a;
+- c) les avoirs de trusts au sens des lettres a et b.
+
+###### Art. 8 Actes constitutifs de gages immobiliers et actes analogues
+
+<sup>1</sup> Sont soumis à l’impôt notamment:
+
+- a) les actes de constitution, de transformation et d'augmentation d'un droit de gage immobilier ainsi que le remplacement de l'objet du gage;
+- b) les actes de constitution d'une hypothèque légale du vendeur pour autant que le prix d'achat ne soit pas dû dans un délai d'une année à partir de la date de la signature de l'acte;
+- c) les actes de constitution d'un cautionnement pour autant que l'objet garantissant le gage n'ait pas déjà été imposé.
+
+###### Art. 9 Autres opérations
+
+<sup>1</sup> Sont également soumises à l’impôt les opérations mentionnées à l’article 17.
+
+# 3 Assujettissement à l'impôt
+
+###### Art. 10 Sujet de l'impôt
+
+<sup>1</sup> Le sujet de l’impôt est l’acquéreur ou le propriétaire de l’objet du gage.
+
+<sup>2</sup> Les parties au contrat sont solidairement responsables du paiement de l’impôt.
+
+# 4 Bases de calcul
+
+###### Art. 11 Calcul de l'impôt
+
+<sup>1</sup> L’impôt est calculé sur les bases suivantes:
+
+- a) pour les baux, l'impôt est calculé sur le montant du loyer pour la durée du contrat, mais au maximum pour une durée de cinq ans;
+- b) pour les usufruits, les droits d'habitation et autres droits semblables:
+  -  si un montant unique a été convenu, ce montant est considéré comme contre-prestation,
+  -  si des prestations périodiques ont été convenues, la somme de toutes les prestations périodiques à verser est considérée comme contre-prestation,
+  -  lorsque des prestations périodiques ont été convenues jusqu'au décès de l'ayant droit, la prestation annuelle est multipliée par le nombre des années d'espérance de vie selon les tables de calcul de rentes (taux de rente de 4%); la prestation annuelle s'élève dans tous les cas à au moins quatre pour cent de la valeur cadastrale de l'immeuble;
+- c) pour les droits de gage, l'impôt est calculé sur le montant du gage;
+- d) pour les droits de gage avec des cautionnements, l'impôt est calculé sur le montant garanti le plus haut, sous réserve de l'article 17 alinéa 2 lettre p;
+- e) pour la vente, l'impôt est calculé sur la contre-prestation de l'acquisition de l'immeuble. Celle-ci comprend toutes les prestations auxquelles l'acquéreur s'oblige à l'égard de l'aliénateur ou de tiers pour l'acquisition de l'immeuble, mais correspond, sauf justification contraire, au minimum à la valeur cadastrale des immeubles;
+- f) pour l'échange, l'impôt est calculé sur la valeur effective des immeubles échangés, mais au minimum sur la valeur cadastrale des immeubles, sauf justification contraire. Si les immeubles échangés sans indication de montant ont été désignés comme étant de valeur égale, le double de la valeur la plus élevée sert de base de calcul. Pour un échange avec soulte et sans montant indiqué, le double de la valeur la moins élevée sert de base de calcul et la soulte est ajoutée;
+- g) pour les contrats de vente d'une construction ou d'une unité de propriété par étages clés en main ou lors de contrats de vente, qui sont liés à un contrat d'entreprise de telle manière que l'opération est assimilable à l'acquisition d'une construction ou d'une unité de propriété par étages clés en main, l'impôt est calculé sur le prix global (prix du terrain et prix de l'ouvrage);
+- h) pour les donations, les legs, les avances d'hoirie et les partages successoraux, l'impôt est calculé sur la valeur cadastrale des immeubles;
+- i) pour les dévolutions au nom de l'hoirie, l'impôt est calculé sur la valeur cadastrale des immeubles;
+- j) pour les servitudes et les charges foncières, l'impôt est calculé sur la valeur effective indiquée par les parties. En cas de prestations périodiques, l'impôt est calculé sur la somme des contre-prestations annuelles, mais au maximum sur les contre-prestations annuelles pour 20 ans;
+- k) pour les contrats d'entretien viager et de rente viagère liés aux transferts immobiliers, l'impôt est calculé sur la valeur indiquée par les parties pour les immeubles, mais au minimum sur leur valeur cadastrale;
+- l) pour les transferts de parts de sociétés immobilières, l'impôt est calculé sur la contre-prestation pour l'acquisition de l'immeuble, mais au minimum sur la valeur cadastrale;
+- m) pour les concessions hydrauliques, l'impôt est calculé sur la capitalisation par un coefficient de 20 de la redevance annuelle attendue, sur la taxe de la concession initiale unique et sur d'autres prestations (énergie gratuite entre autres). Le calcul est effectué par le Service des registres fonciers et de la géomatique (ci-après: le service);
+- n) pour les concessions de mine et de carrière, l'impôt est calculé sur la valeur réelle. Le calcul est effectué par le service;
+- o) pour les apports en nature et les reprises de biens, l'impôt est calculé sur la contre-prestation pour l'acquisition de l'immeuble, mais au minimum sur la valeur cadastrale;
+- p) pour les droits distincts et permanents, l'impôt est calculé sur 20 fois la contre-prestation annuelle en cas de prestation unique sur celle-ci;
+- q) pour les réalisations forcées et les enchères, l'impôt est calculé sur la contre-prestation pour l'acquisition de l'immeuble.
+
+###### Art. 12 Enchères
+
+<sup>1</sup> Lors d’enchères, l’impôt est calculé séparément pour chaque adjudication.
+
+###### Art. 13 Partage successoral
+
+<sup>1</sup> En cas de partage successoral, le montant de l’impôt payé lors de l’inscription de l’hoirie est déduit.
+
+# 5 Taux d'imposition
+
+###### Art. 14 Impôt proportionnel pour les actes de mutations et les actes analogues
+
+<sup>1</sup> L’impôt proportionnel est, pour les cas mentionnés à l’article 6 alinéa 1, de:
+
+- a) 20 francs pour des valeurs de 1'001 francs jusqu'à 50'000 francs;
+- b) 1 pour cent pour une valeur de 50'001 francs jusqu'à 500'000 francs;
+- c) 1.3 pour cent pour une valeur de 500'001 francs jusqu'à 1'000'000 de francs;
+- d) 1.5 pour cent pour une valeur à partir de 1'000'001 francs.
+
+<sup>2</sup> Chaque valeur est arrondie à la centaine de francs supérieure.
+
+###### Art. 15 Impôt additionnel communal
+
+<sup>1</sup> Le taux de l’impôt additionnel ne peut excéder 50 pour cent des droits de mutations cantonaux.
+
+<sup>2</sup> Est applicable le taux communal en vigueur lors de l’enregistrement de l’acte.
+
+<sup>3</sup> Chaque commune informe l’office du registre foncier de son arrondissement et le service du taux de son impôt additionnel ainsi que de chaque modification de ce taux.
+
+###### Art. 16 Impôt proportionnel pour les droits de gage et les actes analogues
+
+<sup>1</sup> L’impôt proportionnel est, pour les cas mentionnés à l’article 6 alinéa 2 et à l’article 8, de:
+
+- a) 20 francs pour des valeurs de 1'001 francs jusqu'à 20'000 francs;
+- b) 0.2 pour cent pour une valeur à partir de 20'001 francs.
+
+<sup>2</sup> Chaque valeur est arrondie à la centaine de francs supérieure.
+
+###### Art. 17 Impôt fixe
+
+<sup>1</sup> Sont soumis à l’impôt fixe de 20 francs, notamment:
+
+- a) les inscriptions provisoires;
+- b) les enregistrements provisoires;
+- c) les immeubles acquis pour un but d'utilité publique par des communes municipales et bourgeoisiales ainsi que les gages constitués; les demandes doivent être adressées aux offices du registre foncier;
+- d) les immeubles acquis dans un but d'intérêt public, général, de bienfaisance ou religieux et les gages constitués pour autant que ces immeubles soient affectés immédiatement et irrévocablement à ces buts; les demandes doivent être adressées au service.
+
+<sup>2</sup> Sont soumis à l’impôt fixe de 50 francs, notamment:
+
+- a) la création d'une fondation;
+- b) les reprises de dettes;
+- c) le droit de retour du donateur;
+- d) les contrats de mariage;
+- e) les contrats de sociétés et d'associations;
+- f) l'annulation de contrats assujettis;
+- g) les promesses de vente;
+- h) les pactes d'emption, de préemption et de réméré;
+- i) les contrats de rétrocession;
+- j) les actes complémentaires et rectificatifs;
+- k) les actes de constat;
+- l) la modification de la propriété par étages;
+- m) les droits de gage légaux;
+- n) les crédits agricoles;
+- o) les prêts pour la promotion économique;
+- p) la constitution d'un cautionnement jusqu'à un montant maximal de 100'000 francs.
+
+<sup>3</sup> Si des transferts de propriété ont lieu par ces actes, ceux-ci sont soumis en sus à l’impôt proportionnel.
+
+<sup>4</sup> Le changement de créancier ainsi que les situations similaires sont soumis à un impôt fixe de 50 francs.
+
+<sup>5</sup> La constitution de propriété par étages au sens de l’article 712d CC ainsi que les situations similaires sont soumises à l’impôt fixe de 200 francs.
+
+###### Art. 18 Exemption de l'impôt proportionnel
+
+<sup>1</sup> Sont exemptés de l’impôt:
+
+- a) les actes dont la valeur ne dépasse pas 1'000 francs;
+- b) les actes portant sur des transferts de propriété en ligne directe, entre époux ou entre partenaires enregistrés y compris en exécution de liquidation du régime matrimonial ou du partenariat enregistré.
+
+# 6 Enregistrement
+
+###### Art. 19 Registre
+
+<sup>1</sup> L’enregistrement consiste en l’inscription d’actes authentiques ou sous seing privé dans un registre spécial. Il leur donne une date certaine.
+
+###### Art. 20 Objets de l'enregistrement
+
+<sup>1</sup> Sont soumis à enregistrement:
+
+- a) les actes authentiques sauf les dispositions pour cause de mort;
+- b) les écrits translatifs de propriété immobilière et la constitution des gages immobiliers;
+- c) les transferts de parts de sociétés immobilières;
+- d) les concessions hydrauliques, de mine et de carrière ainsi que leur transfert.
+
+###### Art. 21 Autres écrits
+
+<sup>1</sup> Tous les autres écrits auxquels les parties veulent donner une date certaine peuvent être présentés à l’enregistrement.
+
+###### Art. 22 Délai d'enregistrement
+
+<sup>1</sup> Tous les écrits soumis à l’enregistrement doivent être présentés dans un délai ne dépassant pas 90 jours dès la passation de l’acte.
+
+###### Art. 23 Obligation d'annonce
+
+<sup>1</sup> Sont soumis à l’obligation de présenter les écrits à l’enregistrement:
+
+- a) pour les actes authentiques: le notaire et le teneur de registre;
+- b) pour les concessions hydrauliques, de mine et de carrière: le service compétent ou le notaire en charge de l'acte;
+- c) pour les transferts de parts de sociétés immobilières: les parties au contrat.
+
+# 7 Taxation
+
+###### Art. 24 Autorités de taxation et d'enregistrement
+
+<sup>1</sup> Les offices du registre foncier sont les autorités de taxation et d’enregistrement.
+
+<sup>2</sup> Lors de transferts de parts de sociétés immobilières, l’imposition est faite par le service.
+
+<sup>3</sup> Lors de transferts de participations à des sociétés d’actionnaires-locataires, l’imposition est faite par les offices du registre foncier.
+
+###### Art. 25 Procédure par l'office du registre foncier
+
+<sup>1</sup> La taxation est faite sur la base de la déclaration de la personne imposable et des pièces justificatives jointes à la réquisition d’inscription. Les offices du registre foncier peuvent exiger des pièces complémentaires.
+
+<sup>2</sup> Si la personne imposable n’a pas fourni les pièces demandées malgré un rappel et que la contre-prestation ne peut pas être calculée de manière sûre faute de données fiables, l’office du registre foncier procède à la taxation sur la base d’une appréciation consciencieuse.
+
+###### Art. 26 Procédure de taxation par le Service
+
+<sup>1</sup> Lors de transferts de parts de sociétés immobilières, les conseils d’administration, les gérants d’immeubles, les fiduciaires, les trustees, les avocats et les notaires chargés de l’affaire ont l’obligation d’informer les parties de leurs obligations fiscales.
+
+<sup>2</sup> Les parties au contrat annoncent au service dans les 30 jours suivant l’acquisition de parts de sociétés immobilières le cas d’assujettissement et présentent les pièces justificatives nécessaires.
+
+<sup>3</sup> Le Service cantonal des contributions annonce au service toute modification de participation à des sociétés immobilières qu’il a constatée et communique les renseignements nécessaires à la taxation.
+
+<sup>4</sup> Si la personne imposable n’a pas fourni les pièces demandées malgré un rappel et que pour cette raison la contre-prestation ne peut pas être calculée de manière sûre faute de données fiables, le service procède à la taxation sur la base d’une appréciation consciencieuse.
+
+###### Art. 27 Rappel d'impôt
+
+<sup>1</sup> Lorsque des moyens de preuve ou des faits sont restés inconnus de l’office du registre foncier ou du Service malgré toute l'attention requise ou lorsqu'une taxation a été faite de manière incomplète, il est procédé à un rappel d’impôt.
+
+###### Art. 28 Représentation
+
+<sup>1</sup> Dans le cadre de la procédure de taxation et d’encaissement de l’autorité compétente, le contribuable est censé être représenté par le requérant.
+
+<sup>2</sup> Le représentant peut exiger du contribuable une avance de frais.
+
+# 8 Perception de l'impôt et garantie
+
+###### Art. 29 Echéance de l'impôt
+
+<sup>1</sup> L’impôt est exigible dès la notification de la décision de taxation et il doit être versé dans un délai de 30 jours.
+
+<sup>2</sup> Le taux de commission d’encaissement de l’impôt additionnel communal est de deux pour cent de cet impôt.
+
+###### Art. 30 Intérêt de retard et sommation
+
+<sup>1</sup> Pour les impôts non payés dans le délai, il est dû dès l’échéance un intérêt moratoire. Une sommation est adressée au contribuable à l’expiration du délai de paiement.
+
+<sup>2</sup> Le taux de l’intérêt moratoire correspond à celui fixé par le Conseil d’Etat pour l’impôt cantonal.
+
+###### Art. 31 Sûreté de l'impôt
+
+<sup>1</sup> Avant le paiement de l’impôt, les documents fiscaux peuvent être retenus.
+
+<sup>2</sup> En aucun cas, le conservateur du registre foncier n'est autorisé à rejeter la réquisition ou refuser l'inscription d'une réquisition au journal pour des motifs qui ne tiennent qu'à l'application de la présente loi.
+
+###### Art. 32 Remboursement exclu
+
+<sup>1</sup> L’impôt n’est pas remboursé si le motif juridique existait valablement au moment de l’enregistrement.
+
+###### Art. 33 Péremption de la créance de remboursement
+
+<sup>1</sup> Toutes les demandes de remboursement d’impôts perçus à tort se périment dans les cinq ans après l’enregistrement. Les demandes doivent être adressées au service.
+
+###### Art. 34 Prescription de la créance fiscale
+
+<sup>1</sup> Le droit de taxer se prescrit par cinq ans à compter de l’enregistrement.
+
+<sup>2</sup> La prescription absolue est de 15 ans dès la conclusion de l’affaire.
+
+# 9 Infractions
+
+###### Art. 35 Sanctions
+
+<sup>1</sup> Les personnes tenues de fournir des renseignements au sens de l’article 26 alinéa 2 de la présente loi qui ne donnent pas suite à leur obligation d’annonce sont punies, après sommation, d’une amende d’au minimum 1'000 francs et, dans les cas graves ou de récidive, d’une amende jusqu’à 50'000 francs.
+
+<sup>2</sup> En outre, les dispositions pénales de la loi fiscale sont applicables.
+
+# 10 Voies de droit
+
+###### Art. 36 Voie de recours
+
+<sup>1</sup> Contre les décisions des offices du registre foncier et du service, un recours peut être formé auprès du Conseil d’Etat dans les trente jours qui suivent la notification.
+
+###### Art. 37 Révision
+
+<sup>1</sup> Les décisions passées en force peuvent être révisées pour des motifs et selon la procédure prévus par la loi sur la procédure et la juridiction administratives.
+
+# 11 Dispositions finales et transitoires
+
+###### Art. 38 Dispositions transitoires
+
+<sup>1</sup> Les dispositions antérieures restent applicables aux enregistrements effectués avant l’entrée en vigueur de la présente loi. Toutefois, la procédure est régie dans tous les cas par les nouvelles dispositions.
+
+###### Art. 39 Valeurs cadastrales
+
+<sup>1</sup> Jusqu’à la révision générale des estimations cadastrales, les valeurs cadastrales des immeubles agricoles correspondent aux valeurs fiscales (15% des taxes cadastrales).
+
+###### Art. 40 Transformation des gages immobiliers
+
+<sup>1</sup> Lors de la transformation d’une hypothèque ou d’une obligation hypothécaire au porteur en une cédule, l’impôt est exonéré à concurrence du montant de l’inscription, pour autant que le créancier et l’objet de gage restent identiques.
+
+<sup>2</sup> Pour la modification d’une cédule hypothécaire sur papier en une cédule hypothécaire de registre, l’impôt minimal fixe est prélevé.
+
+###### Art. 41 Dispositions d'application
+
+<sup>1</sup> Le Conseil d’Etat édicte les dispositions d’exécution nécessaires.
+
+###### Art. 42 Exécution
+
+<sup>1</sup> Le service est responsable de l’exécution uniforme de la présente loi.
+
+<sup>2</sup> Il donne les directives nécessaires aux organes administratifs chargés de l’application de la présente loi et effectue les contrôles.
+
+###### Art. 43 Abrogation
+
+<sup>1</sup> La loi sur le timbre du 14 novembre 1953 est abrogée.
+
+###### Art. 44 Entrée en vigueur
+
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
+
+<sup>2</sup> Le Conseil d’Etat fixe la date de l’entrée en vigueur de la présente loi.
+
+RCV BO/Abl. 14/2012, 41/2012
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 15.03.2012 | 01.01.2013 | Acte législatif | première version | BO/Abl. 14/2012, 41/2012 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 15.03.2012 | 01.01.2013 | première version | BO/Abl. 14/2012, 41/2012 |
+
+[^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
