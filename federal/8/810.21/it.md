@@ -4,18 +4,15 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Legge federale dell' 8 ottobre 2004 sul trapianto di organi, tessuti e cellule (Legge sui trapianti)"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20070701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Legge federale
 sul trapianto di organi, tessuti e cellule
-
-810.21
-
 (Legge sui trapianti)
-dell’8 ottobre 2004 (Stato 1° luglio 2007)
+dell’8 ottobre 2004
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 119a capoversi 1 e 2 della Costituzione federale1;
@@ -70,8 +67,6 @@ RS 101
 FF 2002 15
 
 1
-
-810.21
 
 Medicina e dignità umana
 
@@ -139,8 +134,6 @@ Gratuità della donazione
 
 donazione di organi, tessuti o cellule di origine umana.
 2
-
-810.21
 
 L sui trapianti
 
@@ -219,8 +212,6 @@ raggiungibili.
 
 3
 
-810.21
-
 Medicina e dignità umana
 
 5 La volontà della persona deceduta prevale sulla volontà dei congiunti.
@@ -293,8 +284,6 @@ tentare di influire in qualsiasi altra maniera sulle persone che curano il morib
 ne accertano la morte.
 
 4
-
-810.21
 
 L sui trapianti
 
@@ -384,8 +373,6 @@ stessa sia adeguatamente assicurata contro le possibili gravose conseguenze del
 prelievo.
 5
 
-810.21
-
 Medicina e dignità umana
 
 2 L’assicuratore che, in mancanza di donazione da parte di una persona vivente,
@@ -463,8 +450,6 @@ ti in modo uguale.
 iscritta nella lista d’attesa secondo l’articolo 21 capoverso 1 se:
 
 6
-
-810.21
 
 L sui trapianti
 
@@ -545,10 +530,9 @@ medico. La notifica deve essere fatta anche se viene effettuata una terapia sost
 
 7
 
-810.21
-Art. 21
-
 Medicina e dignità umana
+
+Art. 21
 
 Lista d’attesa
 
@@ -614,8 +598,6 @@ lo all’Ufficio federale.
 
 ne soggette all’obbligo di notifica.
 8
-
-810.21
 
 L sui trapianti
 
@@ -697,10 +679,9 @@ Cantoni, tenendo conto dell’evoluzione nel campo della medicina dei trapianti.
 
 9
 
-810.21
-Art. 29
-
 Medicina e dignità umana
+
+Art. 29
 
 Obbligo di notifica
 
@@ -772,8 +753,6 @@ Gli organi, i tessuti e le cellule come pure i relativi campioni sono caratteriz
 modo da poter essere identificati inequivocabilmente.
 10
 
-810.21
-
 L sui trapianti
 
 Art. 34
@@ -837,8 +816,6 @@ della legge del 15 dicembre 20003 sugli agenti terapeutici (LATer).
 RS 812.21
 
 11
-
-810.21
 
 Medicina e dignità umana
 
@@ -924,8 +901,6 @@ trapianto, di tessuti o cellule di un embrione soprannumerario soltanto dopo che
 l’esistenza dell’embrione soprannumerario è stata accertata.
 12
 
-810.21
-
 L sui trapianti
 
 2 È consentito effettuare trapianti di tessuti o cellule di embrioni soprannumerari
@@ -1007,8 +982,6 @@ a.
 sottoporre regolarmente e a lungo termine il ricevente a test per rilevare la
 presenza di agenti patogeni o di loro indicatori;
 13
-
-810.21
 
 Medicina e dignità umana
 
@@ -1097,8 +1070,6 @@ le esigenze relative alla qualità di organi, tessuti o cellule di origine anima
 
 L sui trapianti
 
-810.21
-
 c.
 
 i requisiti relativi ai test per il controllo della salute dei riceventi e degli
@@ -1178,8 +1149,6 @@ RS 812.21
 
 15
 
-810.21
-
 Medicina e dignità umana
 
 5 L’articolo 86 capoverso 1 lettera d LATer è applicabile anche all’impiego di
@@ -1249,8 +1218,6 @@ il controllo di cui all’articolo 63.
 3 Il Consiglio federale provvede al finanziamento dei compiti da lui delegati.
 
 16
-
-810.21
 
 L sui trapianti
 
@@ -1326,8 +1293,6 @@ I dati raccolti in virtù della presente legge che vanno tenuti segreti in virt�
 interesse degno di protezione devono essere trattati confidenzialmente.
 
 17
-
-810.21
 
 Medicina e dignità umana
 
@@ -1407,8 +1372,6 @@ tale comunicazione consente di scoprire traffici illeciti o altre gravi violazio
 
 L sui trapianti
 
-810.21
-
 Sezione 4: Informazione del pubblico
 Art. 61
 1 L’Ufficio federale e i Cantoni provvedono a informare regolarmente il pubblico in
@@ -1457,8 +1420,6 @@ dei dati che la concernono.
 6 Il Consiglio federale stabilisce per quali tipi di cellule staminali è tenuto il registro.
 
 19
-
-810.21
 
 Medicina e dignità umana
 
@@ -1536,8 +1497,6 @@ federale. Questo procede a ulteriori accertamenti e prende le necessarie misure.
 
 20
 
-810.21
-
 L sui trapianti
 
 Sezione 7: Finanziamento
@@ -1570,31 +1529,45 @@ l’adozione e l’esecuzione di provvedimenti.
 autorità federali.
 
 Sezione 8: Protezione giuridica
-Art. 68
-1 Contro le decisioni pronunciate in virtù della presente legge o delle sue disposizioni d’esecuzione è ammissibile il ricorso alla Commissione di ricorso per gli
-agenti terapeutici.
-2 Se un ricorso contro una decisione relativa all’attribuzione di organi è fondato, la
+Art. 685
+1 Contro le decisioni pronunciate in virtù della presente legge o delle sue disposizio-
 
-Commissione di ricorso accerta soltanto in qual misura la decisione impugnata viola
-il diritto federale.
-3 La decisione della Commissione di ricorso sui ricorsi contro decisioni relative
+ni d’esecuzione è ammissibile il ricorso al Tribunale amministrativo federale.
+2 Se un ricorso contro una decisione relativa all’attribuzione di organi è fondato, il
 
-all’iscrizione nella lista d’attesa e all’attribuzione di organi è definitiva.
+Tribunale amministrativo federale accerta soltanto in quale misura la decisione
+impugnata viola il diritto federale.
+3 Per il rimanente, la tutela giurisdizionale è retta dalle disposizioni generali sull’am-
 
-Capitolo 6: Disposizioni penali
+ministrazione della giustizia federale.
+
+Capitolo 6: Disposizioni penali6
 Art. 69
 
 Delitti
 
 1 È punito con la detenzione o con la multa fino a 200 000 franchi, sempreché non si
 
-tratti d’un reato più grave secondo il Codice penale5, chiunque intenzionalmente:
+tratti d’un reato più grave secondo il Codice penale7, chiunque intenzionalmente:
+a.
 
 5
 
-a.
+6
+
+7
 
 concede o accetta un profitto finanziario o un altro vantaggio per la donazione di organi, tessuti o cellule di origine umana (art. 6 cpv. 1);
+Nuovo testo giusta il n. I 11 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
+federale, in vigore dal 1° lug. 2007 (RU 2006 5599; FF 2006 7109).
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+RS 311.0
+
+21
+
+Medicina e dignità umana
 
 b.
 
@@ -1602,14 +1575,6 @@ esercita il commercio di organi, tessuti o cellule all’interno della Svizzera 
 dalla Svizzera all’estero, oppure effettua trapianti o prelievi di organi, tessuti
 o cellule di origine umana acquistati verso compenso in denaro o mediante
 la concessione di vantaggi (art. 7 cpv. 1);
-
-RS 311.0
-
-21
-
-810.21
-
-Medicina e dignità umana
 
 c.
 
@@ -1685,6 +1650,8 @@ mente o per negligenza e senza che vi sia delitto ai sensi dell’articolo 69:
 
 22
 
+L sui trapianti
+
 a.
 
 viola le prescrizioni sul prelievo di organi, tessuti e cellule per scopi diversi
@@ -1694,14 +1661,11 @@ b.
 
 viola le prescrizioni sull’indipendenza del personale medico (art. 11 e 41);
 
-810.21
-
-L sui trapianti
-
 c.
 
 effettua prelievi di organi, tessuti o cellule da persone viventi anche se il
-ricevente può essere curato con un altro metodo terapeutico di efficacia comparabile (art. 12 lett. d);
+ricevente può essere curato con un altro metodo terapeutico di efficacia
+comparabile (art. 12 lett. d);
 
 d.
 
@@ -1718,7 +1682,7 @@ non soddisfa gli oneri connessi a un’autorizzazione (art. 25, 27, 38 e 43);
 
 g.
 
-viola il segreto professionale, sempre che non siano applicabili gli articoli 320 o 321 del Codice penale6 (art. 57);
+viola il segreto professionale, sempre che non siano applicabili gli articoli 320 o 321 del Codice penale8 (art. 57);
 
 h.
 
@@ -1747,45 +1711,39 @@ Competenza e diritto penale amministrativo
 2 Sono applicabili gli articoli 6 e 7 (infrazioni commesse nell’azienda) nonché 15
 
 (falsità in documenti; conseguimento fraudolento di una falsa attestazione) della
-legge federale del 22 marzo 19747 sul diritto penale amministrativo.
+legge federale del 22 marzo 19749 sul diritto penale amministrativo.
 
-Capitolo 7: Disposizioni finali8
+Capitolo 7: Disposizioni finali
 Art. 72
 
 Diritto previgente: abrogazione
 
-Il decreto federale del 22 marzo 19969 concernente il controllo del sangue, dei suoi
+Il decreto federale del 22 marzo 199610 concernente il controllo del sangue, dei suoi
 derivati e degli espianti è abrogato.
 
-6
-7
 8
-
 9
+10
 
 RS 311.0
 RS 313.0
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
 [RU 1996 2296, 2001 1505 2790 all. n. 7, 2002 3335 art. 1, 2005 4779]
 
 23
 
-810.21
-Art. 73
-
 Medicina e dignità umana
+
+Art. 73
 
 Modifica del diritto vigente
 
 Le seguenti leggi federali sono modificate come segue:
-1. Legge federale del 18 giugno 199310 sulla responsabilità per danno da prodotti
+1. Legge federale del 18 giugno 199311 sulla responsabilità per danno da prodotti
 Art. 3 cpv. 2
 ...
 Art. 5 cpv. 1bis
 ...
-2. Legge federale del 16 dicembre 194311 sull’organizzazione giudiziaria
+2. Legge federale del 16 dicembre 194312 sull’organizzazione giudiziaria
 Art. 100 cpv. 1 lett. z
 ...
 Art. 74
@@ -1801,13 +1759,13 @@ deve chiedere l’autorizzazione necessaria all’Ufficio federale entro sei mes
 fino alla notifica della decisione dell’Ufficio federale.
 3 Le autorizzazioni rilasciate ai sensi degli articoli 18 e 18a del decreto federale del
 
-22 marzo 199612 concernente il controllo del sangue, dei suoi derivati e degli espianti restano valide fino alla scadenza della durata di autorizzazione.
+22 marzo 199613 concernente il controllo del sangue, dei suoi derivati e degli espianti restano valide fino alla scadenza della durata di autorizzazione.
 4 Sono fatti salvi i provvedimenti dell’Ufficio federale secondo l’articolo 65.
 
-10
 11
-
 12
+
+13
 
 24
 
@@ -1825,8 +1783,6 @@ n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 
 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
 [RU 2001 1505]
 
-810.21
-
 L sui trapianti
 
 Art. 75
@@ -1836,16 +1792,14 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 200713
+Data dell’entrata in vigore: 1° luglio 200714
 
-13
+14
 
 DCF del 16 mar. 2007 (RU 2007 1960).
 
 25
 
-810.21
+Medicina e dignità umana
 
 26
-
-Medicina e dignità umana
