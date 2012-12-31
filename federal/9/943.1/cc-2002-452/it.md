@@ -4,8 +4,8 @@ sr: "943.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/452"
 title: "Legge federale del 23 marzo 2001 sul commercio ambulante"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/452/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-452-20070101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/452/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-452-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul commercio ambulante
 
 943.1
 
-del 23 marzo 2001 (Stato 1° gennaio 2007)
+del 23 marzo 2001 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 e 97 della Costituzione federale1
@@ -41,7 +41,8 @@ stabilisce, a tutela del pubblico, i requisiti minimi per l’esercizio del comm
 
 3 Le collette a scopo di utilità pubblica o caritatevoli e le aste pubbliche volontarie
 
-sottostanno al diritto cantonale.
+sottostanno al diritto cantonale. Sono fatte salve le disposizioni del Codice civile4
+relative alle collette pubbliche.5
 
 Sezione 2: Autorizzazione
 Art. 2
@@ -51,12 +52,6 @@ Obbligo d’autorizzazione
 1 Necessita dell’autorizzazione dell’autorità cantonale competente chi, a titolo pro-
 
 fessionale:
-a.
-
-offre ai consumatori l’ordinazione o la vendita di merci, in forma ambulante,
-visitando economie domestiche private senza essere stato chiamato o
-gestendo per un periodo limitato un punto vendita mobile all’aperto, in un
-locale o da un veicolo;
 
 RU 2002 3080
 1
@@ -65,12 +60,25 @@ RS 101
 RS 101 disp. fin.
 3
 FF 2000 3629
+4
+RS 210
+5
+Per. introdotto dal n. 35 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
+diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
 
 1
 
 943.1
 
 Esercizio del commercio
+
+a.
+
+offre ai consumatori l’ordinazione o la vendita di merci, in forma ambulante,
+visitando economie domestiche private senza essere stato chiamato o
+gestendo per un periodo limitato un punto vendita mobile all’aperto, in un
+locale o da un veicolo;
 
 b.
 
@@ -119,6 +127,8 @@ delitto o un crimine in relazione al quale l’esercizio del commercio ambulante
 implichi un pericolo di recidiva. In caso di pena detentiva scontata, il periodo considerato decorre dal momento della scarcerazione.
 2 La domanda di autorizzazione deve essere corredata dei seguenti documenti:
 
+2
+
 a.
 
 l’estratto del registro di commercio relativo all’impresa per la quale il richiedente svolge l’attività oppure un documento d’identità nei casi in cui il
@@ -134,25 +144,17 @@ c.
 
 l’attestato di domicilio;
 
-d.
-
-l’approvazione del rappresentante legale qualora il richiedente sia minorenne
-o interdetto.
-
-3 Il limite di età per i giovani commercianti ambulanti è disciplinato negli articoli 29
-segg. della legge federale del 20 marzo 19984 sul lavoro nell’industria, nell’artigianato e nel commercio.
-4 Il Consiglio federale disciplina i particolari.
-4
-
-2
-
-RS 822.11
-
-Commercio ambulante - LF
-
-Art. 5
+Commercio ambulante. LF
 
 943.1
+
+d.6 l’approvazione del rappresentante legale qualora il richiedente sia minorenne
+o sotto curatela generale.
+3 Il limite di età per i giovani commercianti ambulanti è disciplinato negli articoli 29
+segg. della legge federale del 20 marzo 19987 sul lavoro nell’industria, nell’artigianato e nel commercio.
+4 Il Consiglio federale disciplina i particolari.
+
+Art. 5
 
 Condizioni d’autorizzazione per proprietari di baracconi
 da fiera e di circhi
@@ -202,6 +204,22 @@ Rilascio dell’autorizzazione
 
 agli articoli 4 o 5 sono adempite. L’autorizzazione riveste la forma di una tessera di
 legittimazione, eccetto quella per baracconisti e impresari circensi.
+
+6
+
+7
+
+Nuovo testo giusta il n. 35 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
+diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+RS 822.11
+
+3
+
+943.1
+
+Esercizio del commercio
+
 2 Se entra in linea di conto un rifiuto del rilascio conformemente all’articolo 4 capo-
 
 verso 1, l’autorità cantonale competente chiede un preavviso all’autorità federale
@@ -218,12 +236,6 @@ legittimazione ai propri dipendenti se l’impresa garantisce che i dipendenti a
 cantonale competente autorizza un’associazione di categoria a consegnare la tessera
 di legittimazione ai propri soci. Se il socio non è un commerciante individuale, la
 tessera è consegnata direttamente ai dipendenti del socio.
-3
-
-943.1
-
-Esercizio del commercio
-
 2 L’impresa o associazione di categoria notifica all’autorità cantonale competente i
 
 propri dipendenti, soci o dipendenti di questi ultimi che ricevono una tessera di
@@ -257,7 +269,14 @@ un’autorizzazione valida durante un periodo più breve.
 5 Il Consiglio federale emana le prescrizioni di dettaglio relative al rilascio e al rin-
 
 novo dell’autorizzazione, come pure alla consegna della tessera di legittimazione.
+
+4
+
+Commercio ambulante. LF
+
 Art. 10
+
+943.1
 
 Revoca dell’autorizzazione
 
@@ -280,14 +299,7 @@ sono revocate dalla stessa.
 4 L’autorizzazione a consegnare tessere di legittimazione è revocata all’impresa o
 
 associazione di categoria che non garantisce più il rispetto delle condizioni legali.
-
-4
-
-Commercio ambulante - LF
-
 Art. 11
-
-943.1
 
 Merci e servizi esclusi
 
@@ -295,7 +307,7 @@ Merci e servizi esclusi
 
 eccettuate le ordinazioni di bevande fermentate nonché le ordinazioni e la vendita di
 bevande fermentate al mercato (art. 3 cpv. 1 lett. a). Sono fatte salve le disposizioni
-della legge del 21 giugno 19325 sull’alcool.
+della legge del 21 giugno 19328 sull’alcool.
 2 Il Consiglio federale può limitare o escludere, per motivi di polizia, la vendita di
 
 altre merci e servizi da parte del commercio ambulante.
@@ -318,6 +330,17 @@ Art. 13
 novo e alla revoca dell’autorizzazione. Essa è l’unica autorizzata ad accedere a tali
 dati; rimane salva l’autorizzazione all’accesso dell’autorità federale competente nel
 quadro della sua funzione di vigilanza.
+
+8
+
+RS 680
+
+5
+
+943.1
+
+Esercizio del commercio
+
 2 Il capoverso 1 primo periodo si applica per analogia anche nel caso di associazioni
 
 di categoria e imprese.
@@ -331,22 +354,12 @@ suoi compiti, segnatamente la domanda, l’estratto del casellario giudiziale e 
 
 di dati da registrare, la durata della conservazione e la sicurezza dei dati.
 
-5
-
-RS 680
-
-5
-
-943.1
-
-Esercizio del commercio
-
 Sezione 5: Disposizioni penali
 Art. 14
 
 Contravvenzioni
 
-1 È punito con una multa sino a 20 000 franchi chiunque intenzionalmente:6
+1 È punito con una multa sino a 20 000 franchi chiunque intenzionalmente:9
 
 a.
 
@@ -382,12 +395,25 @@ Art. 15
 Infrazioni commesse nell’azienda
 
 Per le infrazioni commesse nell’azienda, da mandatari e simili, sono applicabili gli
-articoli 6 e 7 della legge federale del 22 marzo 19747 sul diritto penale amministrativo.
+articoli 6 e 7 della legge federale del 22 marzo 197410 sul diritto penale amministrativo.
 Art. 16
 
 Perseguimento penale
 
 Il perseguimento penale compete ai Cantoni.
+
+9
+10
+
+6
+
+Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+RS 313.0
+
+Commercio ambulante. LF
+
+943.1
 
 Sezione 6: Disposizioni finali
 Art. 17
@@ -405,23 +431,8 @@ Tessera internazionale di legittimazione industriale per viaggiatori
 grossisti
 
 Il Consiglio federale disciplina il rilascio della tessera internazionale di legittimazione industriale internazionale per viaggiatori grossisti ai sensi della Convenzione
-internazionale del 3 novembre 19238 per la semplificazione delle formalità doganali.
-6
-7
-8
-
-6
-
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-RS 313.0
-RS 0.631.121.1
-
-Commercio ambulante - LF
-
+internazionale del 3 novembre 192311 per la semplificazione delle formalità doganali.
 Art. 19
-
-943.1
 
 Disposizioni d’esecuzione del Consiglio federale
 
@@ -430,7 +441,7 @@ Art. 20
 
 Diritto previgente: abrogazione
 
-La legge federale del 4 ottobre 19309 sui viaggiatori di commercio è abrogata.
+La legge federale del 4 ottobre 193012 sui viaggiatori di commercio è abrogata.
 Art. 21
 
 Disposizioni transitorie
@@ -438,7 +449,7 @@ Disposizioni transitorie
 1 Le
 
 tessere di legittimazione e le autorizzazioni per l’esercizio del commercio
-ambulante rilasciate in virtù della legge federale del 4 ottobre 193010 sui viaggiatori
+ambulante rilasciate in virtù della legge federale del 4 ottobre 193013 sui viaggiatori
 di commercio o del diritto cantonale previgente rimangono valide fino alla loro scadenza.
 2 Il Consiglio federale disciplina i requisiti materiali e temporali per l’attestato rela-
 
@@ -451,15 +462,17 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200311
+Data dell’entrata in vigore: 1° gennaio 200314
 
-9
-10
 11
+12
+13
+14
 
+RS 0.631.121.1
 [CS 10 216; RU 2000 2355 all. n. 26]
 [CS 10 216; RU 2000 2355 all. n. 26]
-DCF del 4 set. 2002 (RU 2002 3086)
+DCF del 4 set. 2002.
 
 7
 

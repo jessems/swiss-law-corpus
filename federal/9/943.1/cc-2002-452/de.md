@@ -4,8 +4,8 @@ sr: "943.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/452"
 title: "Bundesgesetz vom 23. März 2001 über das Gewerbe der Reisenden"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/452/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-452-20070101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/452/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-452-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Bundesgesetz
 
 943.1
 
-vom 23. März 2001 (Stand am 1. Januar 2007)
+vom 23. März 2001 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 und 97 der Bundesverfassung1
@@ -41,7 +41,26 @@ legt zum Schutze des Publikums die Mindestanforderungen für die Ausübung des R
 
 3 Sammlungen mit gemeinnützigem oder wohltätigem Zweck und freiwillige öffent-
 
-liche Versteigerungen unterstehen kantonalem Recht.
+liche Versteigerungen unterstehen kantonalem Recht. Vorbehalten sind die Bestimmungen des Zivilgesetzbuches4 über die Sammelvermögen.5
+
+AS 2002 3080
+1
+SR 101
+2
+SR 101 SchlB
+3
+BBl 2000 4186
+4
+SR 210
+5
+Zweiter Satz eingefügt durch Anhang Ziff. 35 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725;
+BBl 2006 7001).
+
+1
+
+943.1
+
+Ausübung des Handels
 
 2. Abschnitt: Bewilligung
 Art. 2
@@ -56,20 +75,6 @@ Konsumentinnen oder Konsumenten Waren zur Bestellung oder zum Kauf
 anbietet, sei es im Umherziehen, durch das ungerufene Aufsuchen privater
 Haushalte oder durch den Betrieb eines befristeten Wanderlagers im Freien,
 in einem Lokal oder von einem Fahrzeug aus;
-
-AS 2002 3080
-1
-SR 101
-2
-SR 101 SchlB
-3
-BBl 2000 4186
-
-1
-
-943.1
-
-Ausübung des Handels
 
 b.
 
@@ -117,6 +122,8 @@ birgt eine Wiederholungsgefahr in sich. Bei einer vollzogenen Freiheitsstrafe wi
 die Frist vom Zeitpunkt der Entlassung an gerechnet.
 2 Zusammen mit dem Bewilligungsgesuch sind folgende Dokumente einzureichen:
 
+2
+
 a.
 
 der Handelsregisterauszug des Unternehmens, für das die gesuchstellende
@@ -128,31 +135,26 @@ b.
 der Strafregisterauszug der zuständigen Bundesstelle für in der Schweiz ansässige beziehungsweise eine gleichwertige Urkunde, Bescheinigung oder
 amtliche Beglaubigung für im Ausland ansässige gesuchstellende Personen;
 
+Gewerbe der Reisenden. BG
+
 c.
-
-der Wohnsitznachweis;
-
-d.
-
-die Zustimmung des gesetzlichen Vertreters oder der gesetzlichen Vertreterin, sofern die gesuchstellende Person unmündig oder entmündigt ist.
-
-3 Die Altersgrenze für jugendliche Reisende richtet sich nach Artikel 29 ff. des
-
-Arbeitsgesetzes vom 20. März 19984.
-4 Der Bundesrat regelt die Einzelheiten.
-4
-
-2
-
-SR 822.11
-
-Gewerbe der Reisenden - BG
 
 943.1
 
+der Wohnsitznachweis;
+
+d.6 die Zustimmung des gesetzlichen Vertreters oder der gesetzlichen Vertreterin, sofern die gesuchstellende Person minderjährig ist oder unter umfassender Beistandschaft steht.
+3 Die Altersgrenze für jugendliche Reisende richtet sich nach Artikel 29 ff. des
+
+Arbeitsgesetzes vom 20. März 19987.
+4 Der Bundesrat regelt die Einzelheiten.
+
 Art. 5
+
 Bewilligungsvoraussetzungen für Schausteller und Zirkusse
+
 1 Unternehmen des Schausteller- und Zirkusgewerbes wird die Bewilligung erteilt,
+
 wenn:
 a.
 
@@ -200,7 +202,21 @@ Erteilung der Bewilligung
 
 gen nach Artikel 4 oder 5 erfüllt sind. Die Bewilligung wird in der Form einer
 Ausweiskarte erteilt; ausgenommen davon ist die Bewilligung für das Schaustellerund Zirkusgewerbe.
-2 Kommt eine Verweigerung nach Artikel 4 Absatz 1 in Frage, so holt die zuständige kantonale Behörde vorgängig bei der vom Bundesrat bezeichneten Bundesbehörde einen Vorbescheid ein. Die Bundesbehörde kann zur Entscheidfindung Einblick
+6
+7
+
+Fassung gemäss Anhang Ziff. 35 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+SR 822.11
+
+3
+
+943.1
+
+Ausübung des Handels
+
+2 Kommt eine Verweigerung nach Artikel 4 Absatz 1 in Frage, so holt die zuständi-
+
+ge kantonale Behörde vorgängig bei der vom Bundesrat bezeichneten Bundesbehörde einen Vorbescheid ein. Die Bundesbehörde kann zur Entscheidfindung Einblick
 in die Strafakten der gesuchstellenden Person nehmen.
 Art. 8
 
@@ -213,12 +229,6 @@ tenden die Ausweiskarte abzugeben, wenn das Unternehmen Gewähr dafür bietet,
 dass seine Mitarbeitenden die Voraussetzungen nach diesem Gesetz erfüllen. Unter
 den gleichen Voraussetzungen ermächtigt die zuständige kantonale Behörde einen
 Branchenverband, seinen Mitgliedern die Ausweiskarte abzugeben. Ist das Mitglied
-3
-
-943.1
-
-Ausübung des Handels
-
 des Branchenverbandes kein Einzelkaufmann, so werden die Ausweise direkt den
 Personen abgegeben, die für das Mitglied tätig sind.
 2 Das Unternehmen oder der Branchenverband meldet der zuständigen kantonalen
@@ -251,7 +261,14 @@ Bewilligung mit kürzerer Gültigkeitsdauer abgegeben werden.
 5 Der Bundesrat erlässt die näheren Vorschriften über die Erteilung und Erneuerung
 
 der Bewilligung sowie über die Abgabe der Ausweiskarte.
+
+4
+
+Gewerbe der Reisenden. BG
+
 Art. 10
+
+943.1
 
 Entzug der Bewilligung
 
@@ -278,21 +295,14 @@ ben wurden, werden auch von diesen entzogen.
 Unternehmen oder einem Branchenverband wird die Ermächtigung zur
 Abgabe der Ausweiskarten entzogen, wenn sie die Einhaltung der gesetzlichen
 Voraussetzungen nicht mehr gewährleisten.
-
-4
-
-Gewerbe der Reisenden - BG
-
 Art. 11
-
-943.1
 
 Ausgeschlossene Waren und Dienstleistungen
 
 1 Der Vertrieb von alkoholhaltigen Getränken durch Reisende ist verboten. Erlaubt
 
 sind jedoch die Bestellungsaufnahme für vergorene Getränke sowie die Bestellungsaufnahme und der Verkauf vergorener Getränke auf dem Markt (Art. 3 Abs. 1 Bst. a).
-Die Bestimmungen des Alkoholgesetzes vom 21. Juni 19325 bleiben vorbehalten.
+Die Bestimmungen des Alkoholgesetzes vom 21. Juni 19328 bleiben vorbehalten.
 2 Der Bundesrat kann aus polizeilichen Gründen den Vertrieb weiterer Waren und
 
 Dienstleistungen durch das Reisendengewerbe einschränken oder ausschliessen.
@@ -307,6 +317,16 @@ Art. 12
 
 ligung eine Gebühr.
 2 Der Bundesrat regelt die Höhe der Gebühr.
+
+8
+
+SR 680
+
+5
+
+943.1
+
+Ausübung des Handels
 
 4. Abschnitt: Datenschutz
 Art. 13
@@ -329,22 +349,12 @@ allfällige Strafakten der gesuchstellenden Person.
 
 erfassenden Daten, die Aufbewahrungsdauer und die Datensicherheit.
 
-5
-
-SR 680
-
-5
-
-943.1
-
-Ausübung des Handels
-
 5. Abschnitt: Strafbestimmungen
 Art. 14
 
 Übertretungen
 
-1 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:6
+1 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:9
 
 a.
 
@@ -374,12 +384,24 @@ die Bewilligung bei der Ausübung des Reisendengewerbes nicht auf sich
 trägt.
 2 Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Busse bis zu
 5000 Franken.
+
+9
+
+6
+
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+
+Gewerbe der Reisenden. BG
+
 Art. 15
+
+943.1
 
 Widerhandlungen in Geschäftsbetrieben
 
 Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte oder andere Personen in ähnlichen Funktionen sind die Artikel 6 und 7 des Bundesgesetzes vom
-22. März 19747 über das Verwaltungsstrafrecht anwendbar.
+22. März 197410 über das Verwaltungsstrafrecht anwendbar.
 Art. 16
 
 Strafverfolgung
@@ -396,23 +418,10 @@ Vollzug
 erklärt.
 2 Der Bundesrat beaufsichtigt den Vollzug des Gesetzes durch die Kantone.
 
-6
-7
-
-6
-
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-SR 313.0
-
-Gewerbe der Reisenden - BG
-
-943.1
-
 Art. 18
 Internationale Gewerbelegitimationskarte für Grossreisende
 Der Bundesrat regelt die Abgabe der internationalen Gewerbelegitimationskarte für
-Grossreisende im Sinne des Internationalen Abkommens vom 3. November 19238
+Grossreisende im Sinne des Internationalen Abkommens vom 3. November 192311
 zur Vereinfachung der Zollförmlichkeiten.
 Art. 19
 
@@ -423,42 +432,43 @@ Art. 20
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 4. Oktober 19309 über die Handelsreisenden wird aufgehoben.
+Das Bundesgesetz vom 4. Oktober 193012 über die Handelsreisenden wird aufgehoben.
 Art. 21
 
 Übergangsbestimmungen
 
 1 Ausweiskarten und Wandergewerbebewilligungen, die auf Grund des Bundesge-
 
-setzes vom 4. Oktober 193010 über die Handelsreisenden oder auf Grund bisherigen
+setzes vom 4. Oktober 193013 über die Handelsreisenden oder auf Grund bisherigen
 kantonalen Rechts ausgestellt worden sind, bleiben bis zu ihrem Verfall gültig.
 2 Der Bundesrat regelt die sachlichen und zeitlichen Anforderungen an den Nach-
 
 weis der Sicherheit von Anlagen im Sinne von Artikel 5 Absatz 1 Buchstabe b, die
 beim Inkrafttreten dieses Gesetzes bereits in Betrieb sind.
-Art. 22
 
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Januar 200311
-
-8
-9
 10
 11
+12
+13
 
+SR 313.0
 SR 0.631.121.1
 [BS 10 219; AS 2000 2355 Anhang Ziff. 26]
 [BS 10 219; AS 2000 2355 Anhang Ziff. 26]
-BRB vom 4. Sept. 2002 (AS 2002 3087)
 
 7
 
 943.1
+Art. 22
+Referendum und Inkrafttreten
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt das Inkrafttreten.
+Datum des Inkrafttretens: 1. Januar 200314
+
+14
 
 8
+
+BRB vom 4. Sept. 2002
 
 Ausübung des Handels
