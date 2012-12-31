@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.1"
 title: "Organisationsverordnung der Direktion der Justiz und des Innern"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/172.110.1-076.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/172.110.1-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23692"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -244,7 +244,7 @@ Die Verwaltungseinheiten
 - a. in eigenem Namen: in Fällen gemäss § 66 Abs. 1 VOG RR[^2],
 - b. im Namen der Direktion: in den Aufgabenbereichen gemäss Anhang 2.
 
-<sup>2</sup> Wird in Fällen nach Abs. 1 lit. b den Begehren der Betroffenen nicht voll entsprochen, ist diesen mit der Eröffnung des Entscheids anzuzeigen, dass sie Einsprache nach § 10 a Abs. 2 lit. b des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^8] erheben können.
+<sup>2</sup> Wird in Fällen nach Abs. 1 lit. b den Begehren der Betroffenen nicht voll entsprochen, ist diesen mit der Eröffnung des Entscheids anzuzeigen, dass sie Einsprache nach § 10 a lit. c des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^8] erheben können.[^9]
 
 <sup>3</sup> Wird Einsprache erhoben, entscheidet die Direktionsvorsteherin oder der Direktionsvorsteher.
 
@@ -277,7 +277,7 @@ Die Verwaltungseinheiten nehmen die in den Querschnittbereichen Planung und Steu
 <sup>1</sup> Die Verwaltungseinheiten und das Generalsekretariat beschliessen über
 
 - a. neue und gebundene Ausgaben bis zu den in Anhang 3 genannten Beträgen,
-- b. gebundene Ausgaben im Rahmen der Ausgabenkompetenz der Direktion ( § 39 Finanzcontrollingverordnung[^9]), wenn sie sich aus dem Vollzug einer Gesetzesbestimmung ergeben, die in Anhang 4 aufgeführt ist,
+- b. gebundene Ausgaben im Rahmen der Ausgabenkompetenz der Direktion ( § 39 Finanzcontrollingverordnung[^10]), wenn sie sich aus dem Vollzug einer Gesetzesbestimmung ergeben, die in Anhang 4 aufgeführt ist,
 - c. Ausgaben gemäss Spezialbestimmungen in einzelnen Sacherlassen.
 
 <sup>2</sup> Eine Ausgabe bedarf unabhängig ihrer Höhe der Zustimmung der Direktionsvorsteherin oder des Direktionsvorstehers, wenn sie
@@ -474,37 +474,37 @@ Führungskräfte und Mitarbeitende kommunizieren aktiv und holen sich die für i
 
 <sup>2</sup> Die Anfragen werden vertraulich behandelt.
 
-# 4. Abschnitt: Elektronischer Rechtsverkehr[^10]
+# 4. Abschnitt: Elektronischer Rechtsverkehr[^11]
 
-###### § 40a[^10] Geltungsbereich
+###### § 40a[^11] Geltungsbereich
 
-Die Bestimmungen dieses Abschnitts gelten für Verwaltungseinheiten, die Verfahren durchführen, auf welche die Schweizerische Zivilprozessordnung vom 19. Dezember 2008[^11] oder die Schweizerische Strafprozessordnung vom 5. Oktober 2007[^12]
+Die Bestimmungen dieses Abschnitts gelten für Verwaltungseinheiten, die Verfahren durchführen, auf welche die Schweizerische Zivilprozessordnung vom 19. Dezember 2008[^12] oder die Schweizerische Strafprozessordnung vom 5. Oktober 2007[^13]
 
 Anwendung findet.
 
-###### § 40b[^10] Behördenadressen
+###### § 40b[^11] Behördenadressen
 
-<sup>1</sup> Das Generalsekretariat legt nach Rücksprache mit der betreffenden Verwaltungseinheit deren Behördenadresse gemäss Art. 5 der Verordnung über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren vom 18. Juni 2010 (VeÜ-ZSSchK)[^13] fest.
+<sup>1</sup> Das Generalsekretariat legt nach Rücksprache mit der betreffenden Verwaltungseinheit deren Behördenadresse gemäss Art. 5 der Verordnung über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren vom 18. Juni 2010 (VeÜ-ZSSchK)[^14] fest.
 
 <sup>2</sup> Die Hauptabteilung LFC führt ein Verzeichnis der Behördenadressen. Sie meldet die Adressen und ihre Änderungen umgehend der Bundeskanzlei.
 
-###### § 40c[^10] Signaturberechtigte Person
+###### § 40c[^11] Signaturberechtigte Person
 
-<sup>1</sup> In jeder Verwaltungseinheit verfügen mindestens eine Person und eine Stellvertretung über eine qualifizierte elektronische Signatur nach Art. 7 VeÜ-ZSSchK[^13] (signaturberechtigte Personen).
+<sup>1</sup> In jeder Verwaltungseinheit verfügen mindestens eine Person und eine Stellvertretung über eine qualifizierte elektronische Signatur nach Art. 7 VeÜ-ZSSchK[^14] (signaturberechtigte Personen).
 
 <sup>2</sup> Die Verwaltungseinheiten melden die signaturberechtigten Personen der Hauptabteilung LFC. Sie führt eine Liste über diese Personen.
 
-###### § 40d[^10] Elektronische Eingabe an die Verwaltung
+###### § 40d[^11] Elektronische Eingabe an die Verwaltung
 
 <sup>1</sup> Die signaturberechtigte Person prüft regelmässig, ob elektronische Eingaben eingegangen sind.
 
-<sup>2</sup> Erfolgt eine elektronische Eingabe, führt sie den Trägerwandel nach Art. 13 VeÜ-ZSSchK[^13] durch und stellt den Papierausdruck der zuständigen Person auf dem üblichen Postweg zu.
+<sup>2</sup> Erfolgt eine elektronische Eingabe, führt sie den Trägerwandel nach Art. 13 VeÜ-ZSSchK[^14] durch und stellt den Papierausdruck der zuständigen Person auf dem üblichen Postweg zu.
 
-###### § 40e[^10] Elektronische Zustellung durch die Verwaltung
+###### § 40e[^11] Elektronische Zustellung durch die Verwaltung
 
-<sup>1</sup> Verlangt eine Person die elektronische Zustellung von Mitteilungen gemäss Art. 9 Abs. 3 oder Art. 12 Abs. 1 VeÜ-ZSSchK[^13], bestätigt die signaturberechtigte Person mit einem Vermerk in der elektronischen Version der Mitteilung, dass diese mit der Originalversion der Mitteilung übereinstimmt. Sie übermittelt die elektronische Version der Mitteilung im Format PDF/A.
+<sup>1</sup> Verlangt eine Person die elektronische Zustellung von Mitteilungen gemäss Art. 9 Abs. 3 oder Art. 12 Abs. 1 VeÜ-ZSSchK[^14], bestätigt die signaturberechtigte Person mit einem Vermerk in der elektronischen Version der Mitteilung, dass diese mit der Originalversion der Mitteilung übereinstimmt. Sie übermittelt die elektronische Version der Mitteilung im Format PDF/A.
 
-<sup>2</sup> Personen, die in allen Verfahren die Mitteilungen auf elektronischem Weg wünschen (Art. 9 Abs. 3 VeÜ-ZSSchK[^13]), werden in der Geschäftskontrolle entsprechend gekennzeichnet.
+<sup>2</sup> Personen, die in allen Verfahren die Mitteilungen auf elektronischem Weg wünschen (Art. 9 Abs. 3 VeÜ-ZSSchK[^14]), werden in der Geschäftskontrolle entsprechend gekennzeichnet.
 
 # 5. Abschnitt: Aussenkontakte und Medien[^3]
 
@@ -575,9 +575,9 @@ Diese Verordnung tritt am 1. November 2009 in Kraft.
 
 (§ 17 Abs. 1 lit. b)
 
-| Verwaltungseinheit Sachbereiche mit Entscheidbefugnis im Namen der Direktion |  |  |
-|---|---|---|
-| Gemeindeamt | a. b.<sup>[^3]</sup> c. | Antragstellung an das Eidgenössische Justiz- und Polizeidepartement betreffend erleichterte Einbürgerung und Wiedereinbürgerung, Beschwerdeentscheide gemäss Art. 90 Abs. 1 der eidgenössischen Zivilstandsverordnung vom 28. April 2004<sup>[^14]</sup> bei Rechtsmitteln gegen Anordnungen kommunaler Zivilstandsämter, Geschäfte als vormundschaftliche Aufsichtsbehörde zweiter Instanz, soweit nicht der Rekurs an das Obergericht gegeben ist. |
+| Verwaltungseinheit | Sachbereiche mit Entscheidbefugnis im Namen der Direktion |
+|---|---|
+| Gemeindeamt | a. Antragstellung an das Eidgenössische Justiz- und Polizeidepartement betreffend erleichterte Einbürgerung und Wiedereinbürgerung, b.<sup>[^3]</sup> Beschwerdeentscheide gemäss Art. 90 Abs. 1 der eidgenössischen Zivilstandsverordnung vom 28. April 2004<sup>[^15]</sup> bei Rechtsmitteln gegen Anordnungen kommunaler Zivilstandsämter, c.<sup>[^9]</sup> Geschäfte als Aufsichtsbehörde über die Kindes- und Erwachsenenschutzbehörden. |
 
 ## Anhang 3: Allgemeine Ausgabenkompetenzen
 
@@ -621,10 +621,11 @@ Diese Verordnung tritt am 1. November 2009 in Kraft.
 [^6]: LS 170.4.
 [^7]: LS 611.
 [^8]: LS 175.2.
-[^9]: LS 611.2.
-[^10]: Eingefügt durch Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In Kraft seit 1. Januar 2011.
-[^11]: SR 272.
-[^12]: SR 312.0.
-[^13]: SR 272.1.
-[^14]: SR 211.112.2.
-[^15]: SR 210.
+[^9]: Fassung gemäss Vfg. vom 21. Januar 2013 (OS 68, 125; ABl 2013-02-01). In Kraft seit 1. Januar 2013.
+[^10]: LS 611.2.
+[^11]: Eingefügt durch Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In Kraft seit 1. Januar 2011.
+[^12]: SR 272.
+[^13]: SR 312.0.
+[^14]: SR 272.1.
+[^15]: SR 211.112.2.
+[^16]: SR 210.
