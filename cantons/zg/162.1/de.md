@@ -3,18 +3,20 @@ jurisdiction: "ZG"
 number: "162.1"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/114423/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/114435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21054"
 format: "pdf"
 ---
+
+Kanton Zug
 
 162.1
 
 Gesetz
 über den Rechtsschutz in Verwaltungssachen
 (Verwaltungsrechtspflegegesetz)
-Vom 1. April 1976 (Stand 1. Januar 2011)
+Vom 1. April 1976 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 55bis der Kantonsverfassung1),
@@ -426,8 +428,7 @@ Fr. 5000.– geahndet werden. *
 § 34
 Begriff
 1
-Die Einsprache verpflichtet die erstinstanzliche Verwaltungsbehörde, ihren
-angefochtenen Entscheid zu überprüfen und nochmals über die Sache zu
+Die Einsprache verpflichtet die erstinstanzliche Verwaltungsbehörde, ihren angefochtenen Entscheid zu überprüfen und nochmals über die Sache zu
 entscheiden.
 2
 Die Prüfungsbefugnis der Einspracheinstanz ist unbeschränkt.
@@ -870,52 +871,42 @@ Vorbehalten bleiben abweichende und ergänzende Vorschriften des Bundesrechtes.
 
 …
 
-4.3.4. Beschwerden gegen die fürsorgerische Freiheitsentziehung
-oder gegen die Abweisung eines Gesuches um Entlassung aus einer
-Anstalt (Art. 397a ff. ZGB) *
+4.3.4. … *
 § 79a *
-Zuständigkeit
-1
-Das Verwaltungsgericht beurteilt als einzige kantonale Instanz Beschwerden gegen eine fürsorgerische Freiheitsentziehung oder gegen die Abweisung eines Entlassungsgesuches (Art. 397 d ZGB).
+
+…
+
 § 79b *
-Beschwerdegründe
-1
-Mit der Beschwerde können alle Mängel des Verfahrens und des angefochtenen Entscheides gerügt werden.
+
+…
+
 § 79c *
-Beschwerdeschrift
-1
-Aus der Beschwerdeschrift muss hervorgehen, dass die betroffene Person
-gerichtliche Beurteilung der Freiheitsentziehung verlangt.
+
+…
+
+§ 79d *
+
+…
+
+§ 79e *
+
+…
+
+§ 79f *
+
+…
+
+§ 79g *
+
+…
+
+§ 79h *
+
+…
 
 21
 
 162.1
-§ 79d *
-Rechtsbeistand
-1
-Als Rechtsbeistand (Art. 397 f Abs. 2 ZGB) können im Kanton Zug zugelassene Rechtsanwälte, Sachverständige oder Personen, die in öffentlichen
-oder privaten Sozialdiensten tätig sind, beigezogen oder bestellt werden.
-§ 79e *
-Einvernahme
-1
-Die betroffene Person wird vom Gericht mündlich einvernommen
-(Art. 397 f Abs. 3 ZGB). *
-§ 79f *
-Überprüfungsbefugnis
-1
-Das Gericht ist an die Parteianträge nicht gebunden.
-§ 79g *
-Kosten
-1
-Auf die Erhebung von Verfahrenskosten wird ganz oder teilweise verzichtet, wenn die Beschwerde nicht mutwillig erfolgte.
-2
-Ein Kostenvorschuss darf nicht verlangt werden.
-§ 79h *
-Ergänzende Vorschriften
-1
-Im Übrigen sind die Vorschriften über die Verwaltungsgerichtsbeschwerde
-sinngemäss anzuwenden. Vorbehalten bleiben die Art. 397 d–f ZGB.
-
 4.4. Die verwaltungsgerichtliche Klage
 § 80
 
@@ -927,10 +918,6 @@ Das Verwaltungsgericht beurteilt als einzige Instanz:
 vermögensrechtliche Streitigkeiten zwischen Gemeinden, Gemeindeverbänden und Zweckverbänden;
 2.
 vermögensrechtliche Streitigkeiten zwischen dem Kanton und Gemeinden, Gemeindeverbänden oder Zweckverbänden, soweit die Gesetzgebung nichts anderes vorsieht.
-
-22
-
-162.1
 § 81
 
 Zuständigkeit – Streitigkeiten zwischen Privaten und
@@ -960,7 +947,16 @@ einen Antrag und eine Begründung enthalten.
 Genügt die Klageschrift diesen Erfordernissen nicht, so wird dem Kläger
 eine kurze Frist zur Behebung des Mangels angesetzt unter der Androhung,
 dass sonst auf die Klage nicht eingetreten wird.
+
+1)
+
+22
+
+BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
+
+162.1
 3
+
 Die Beweismittel, auf die sich der Kläger beruft, sind zu bezeichnen und
 soweit möglich der Klageschrift beizufügen.
 § 84
@@ -970,14 +966,6 @@ Der Beklagte erhält Gelegenheit zur schriftlichen Beantwortung der Klage.
 Die Klageantwort ist in zweifacher Ausfertigung einzureichen. Die Beweismittel sind zu bezeichnen und soweit möglich beizufügen.
 2
 Es kann ein weiterer Schriftenwechsel angeordnet oder zu einer mündlichen Verhandlung vorgeladen werden.
-
-1)
-
-BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
-
-23
-
-162.1
 § 85
 Verfahren – Schlussverhandlungen und Urteil
 1
@@ -1008,6 +996,10 @@ den Entscheid eingewirkt wurde. Die Verurteilung durch den Strafrichter ist nich
 kann der Beweis auf andere Weise erbracht werden;
 2.
 wenn der Gesuchsteller nachträglich neue erhebliche Tatsachen erfährt oder entscheidende Beweismittel auffindet, die er trotz zumutbarer Sorgfalt im früheren Verfahren nicht rechtzeitig beibringen konnte.
+
+23
+
+162.1
 § 88
 Frist
 1
@@ -1016,10 +1008,6 @@ Das Revisionsgesuch ist innert 30 Tagen seit dem Bekanntwerden des Revisionsgrun
 Inhalt des Revisionsgesuches
 1
 Im Revisionsgesuch sind der Revisionsgrund und die rechtzeitige Geltendmachung darzulegen und die Anträge für den Fall eines neuen Sachentscheides zu stellen.
-
-24
-
-162.1
 § 90
 Einstellung des Vollzugs
 1
@@ -1027,7 +1015,8 @@ Das Verwaltungsgericht kann den Vollzug des angefochtenen Urteils einstellen ode
 § 91
 Entscheid
 1
-Wenn die Voraussetzungen für eine Revision erfüllt sind, hebt das Verwaltungsgericht das angefochtene Urteil auf und entscheidet neu über die Sache.
+Wenn die Voraussetzungen für eine Revision erfüllt sind, hebt das Verwaltungsgericht das angefochtene Urteil auf und entscheidet neu über die
+Sache.
 
 5. Vollstreckung
 § 92
@@ -1044,6 +1033,14 @@ Geld- und Sicherheitsleistungen
 1
 Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide von Verwaltungsbehörden stehen vollstreckbaren gerichtlichen Urteilen im Sinne
 von Art. 80 des Schuldbetreibungs- und Konkursgesetzes1) gleich.
+
+1)
+
+24
+
+BG vom 11. April 1889 über Schuldbetreibung und Konkurs (SR 281.1).
+
+162.1
 § 95
 Sonstige Leistungen
 1
@@ -1056,13 +1053,6 @@ unter Fristansetzung eine entsprechende Androhung vorangehen. In dringenden Fäl
 3
 Ist Ersatzvornahme auf Kosten des Pflichtigen angeordnet worden, so sind
 die Kostenentscheide einem vollstreckbaren Urteil gleichgestellt.
-1)
-
-BG vom 11. April 1889 über Schuldbetreibung und Konkurs (SR 281.1).
-
-25
-
-162.1
 § 96
 Strafen
 1
@@ -1079,12 +1069,24 @@ Folgende Erlasse werden geändert:2)
 § 98
 Generalklausel
 1
-Hinweise in der geltenden Gesetzgebung auf das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat3) gelten als Hinweise auf das vorliegende Gesetz.
+Hinweise in der geltenden Gesetzgebung auf das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat3) gelten als Hinweise auf das
+vorliegende Gesetz.
 2
 Wo in der geltenden Gesetzgebung die kantonale Rekurskommission oder
 die Steuerrekurskommission genannt werden, sind diese Ausdrücke durch
 «Verwaltungsgericht» zu ersetzen.
 
+1)
+2)
+3)
+
+SR 311.0
+Die Änderungen wurden in die einzelnen Erlasse publiziert.
+G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
+
+25
+
+162.1
 6.2. Aufgehobene Erlasse
 § 99
 1
@@ -1092,35 +1094,19 @@ Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in
 Widerspruch stehenden Bestimmungen aufgehoben, insbesondere:
 1.
 das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat vom
-25. April 19494);
+25. April 19491);
 2.
-die Verordnung über das Verfahren vor der kantonalen Rekurskommission vom 30. Januar 19625);
-1)
-2)
-3)
-4)
-5)
-
-26
-
-SR 311.0
-Die Änderungen wurden in die einzelnen Erlasse publiziert.
-G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
-G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
-GS 18, 247
-
-162.1
+die Verordnung über das Verfahren vor der kantonalen Rekurskommission vom 30. Januar 19622);
 3.
-
 die Verordnung über die Organisation und das Verfahren des kantonalen Versicherungsgerichtes in Militärversicherungssachen vom
-23. Dezember 19491).
+23. Dezember 19493).
 
 6.3. Übergangsbestimmungen
 § 100
 Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Januar 1977 in Kraft.
-2 2)
+2 4)
 
 § 101
 Anhängige Verfahren
@@ -1134,6 +1120,20 @@ Für den Weiterzug solcher Entscheide gelten die Vorschriften dieses Gesetzes.
 Auflösung der Rekurskommission
 1
 Auf den 1. Januar 1977 gehen alle vor der kantonalen Steuer-Rekurskommission beziehungsweise Rekurskommission pendenten Fälle auf das Verwaltungsgericht über, womit die beiden Kommissionen aufgelöst sind.
+
+1)
+2)
+3)
+4)
+
+26
+
+G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
+GS 18, 247
+GS 16, 359
+Gegenstandslose UeB.
+
+162.1
 § 103
 Rechtsmittelfristen
 1
@@ -1142,16 +1142,12 @@ abgelaufen sind, richten sich nach dem für den Rechtsuchenden günstigeren
 Recht.
 § 104
 
-Volksabstimmung3)
+Volksabstimmung1)
 
 Angenommen in der Volksabstimmung vom 13. Juni 1976 (GS 20, 726).
 
 1)
-2)
-3)
 
-GS 16, 359
-Gegenstandslose UeB.
 Gegenstandslose UeB.
 
 27
@@ -1160,6 +1156,7 @@ Gegenstandslose UeB.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+01.04.1976
 28.06.1982
 28.06.1982
 28.06.1982
@@ -1195,11 +1192,11 @@ Beschluss
 28.08.2008
 28.08.2008
 28.08.2008
-28.08.2008
 
 28
 
 Inkrafttreten
+01.01.1977
 01.07.1982
 01.07.1982
 01.07.1982
@@ -1235,9 +1232,9 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2009
 
 Element
+Erlass
 Titel 4.3.4.
 § 79a
 § 79b
@@ -1273,9 +1270,9 @@ Titel 4.3.4.
 § 19
 § 20 Abs. 2
 § 20 Abs. 3
-§ 21a
 
 Änderung
+Erstfassung
 eingefügt
 eingefügt
 eingefügt
@@ -1309,11 +1306,11 @@ eingefügt
 eingefügt
 geändert
 totalrevidiert
-eingefügt
 eingefügt
 eingefügt
 
 GS Fundstelle
+GS 20, 693
 GS 22, 211
 GS 22, 211
 GS 22, 211
@@ -1349,7 +1346,6 @@ GS 29, 933
 GS 29, 933
 GS 29, 933
 GS 29, 933
-GS 29, 933
 
 162.1
 Beschluss
@@ -1365,8 +1361,18 @@ Beschluss
 28.08.2008
 28.08.2008
 28.08.2008
+28.08.2008
 26.08.2010
 26.08.2010
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
 
 Inkrafttreten
 01.01.2009
@@ -1381,10 +1387,21 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2009
 01.01.2011
 01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
+§ 21a
 § 25
 § 27 Abs. 2
 § 27 Abs. 3
@@ -1399,8 +1416,18 @@ Element
 § 79e Abs. 1
 §9
 § 55 Abs. 1
+Titel 4.3.4.
+§ 79a
+§ 79b
+§ 79c
+§ 79d
+§ 79e
+§ 79f
+§ 79g
+§ 79h
 
 Änderung
+eingefügt
 totalrevidiert
 eingefügt
 eingefügt
@@ -1415,6 +1442,15 @@ totalrevidiert
 geändert
 totalrevidiert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 29, 933
@@ -1429,8 +1465,18 @@ GS 29, 933
 GS 29, 933
 GS 29, 933
 GS 29, 933
+GS 29, 933
 GS 30, 619
 GS 30, 619
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
 
 29
 
@@ -1438,6 +1484,7 @@ GS 30, 619
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 §9
 § 10 Abs. 3
 § 10 Abs. 4
@@ -1473,11 +1520,11 @@ Element
 § 76 Abs. 1, 2.
 § 76 Abs. 1, 3.
 § 76 Abs. 1, 4.
-§ 76 Abs. 1, 5.
 
 30
 
 Beschluss
+01.04.1976
 26.08.2010
 28.08.2008
 28.08.2008
@@ -1513,9 +1560,9 @@ Beschluss
 26.11.1998
 26.11.1998
 26.11.1998
-26.11.1998
 
 Inkrafttreten
+01.01.1977
 01.01.2011
 01.01.2009
 01.01.2009
@@ -1551,9 +1598,9 @@ Inkrafttreten
 01.01.2000
 01.01.2000
 01.01.2000
-01.01.2000
 
 Änderung
+Erstfassung
 totalrevidiert
 eingefügt
 eingefügt
@@ -1587,11 +1634,11 @@ geändert
 totalrevidiert
 totalrevidiert
 geändert
-aufgehoben
 aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 20, 693
 GS 30, 619
 GS 29, 933
 GS 29, 933
@@ -1627,86 +1674,135 @@ GS 29, 933
 GS 26, 423
 GS 26, 423
 GS 26, 423
-GS 26, 423
 
 162.1
 Element
+§ 76 Abs. 1, 5.
 § 78
 § 79
 Titel 4.3.4.
+Titel 4.3.4.
+§ 79a
 § 79a
 § 79b
+§ 79b
+§ 79c
 § 79c
 § 79d
+§ 79d
+§ 79e
 § 79e
 § 79e Abs. 1
 § 79f
+§ 79f
 § 79g
+§ 79g
+§ 79h
 § 79h
 § 81 Abs. 1, 2.
 § 96 Abs. 2
 
 Beschluss
+26.11.1998
 01.09.1994
 01.09.1994
 28.06.1982
+26.01.2012
 28.06.1982
+26.01.2012
 28.06.1982
+26.01.2012
 28.06.1982
+26.01.2012
 28.06.1982
+26.01.2012
 28.06.1982
+26.01.2012
 28.08.2008
 28.06.1982
+26.01.2012
 28.06.1982
+26.01.2012
 28.06.1982
+26.01.2012
 01.09.1994
 22.12.2006
 
 Inkrafttreten
+01.01.2000
 01.01.1995
 01.01.1995
 01.07.1982
+01.01.2013
 01.07.1982
+01.01.2013
 01.07.1982
+01.01.2013
 01.07.1982
+01.01.2013
 01.07.1982
+01.01.2013
 01.07.1982
+01.01.2013
 01.01.2009
 01.07.1982
+01.01.2013
 01.07.1982
+01.01.2013
 01.07.1982
+01.01.2013
 01.01.1995
 01.01.2007
 
 Änderung
 aufgehoben
 aufgehoben
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 aufgehoben
 geändert
 
 GS Fundstelle
+GS 26, 423
 GS 24, 535
 GS 24, 535
 GS 22, 211
+GS 31, 441
 GS 22, 211
+GS 31, 441
 GS 22, 211
+GS 31, 441
 GS 22, 211
+GS 31, 441
 GS 22, 211
+GS 31, 441
 GS 22, 211
+GS 31, 441
 GS 29, 933
 GS 22, 211
+GS 31, 441
 GS 22, 211
+GS 31, 441
 GS 22, 211
+GS 31, 441
 GS 24, 535
 GS 28, 635
 
