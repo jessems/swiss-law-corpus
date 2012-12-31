@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.223"
 title: "Pflegekinderverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/121810/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/121824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22002"
 format: "pdf"
 ---
@@ -20,16 +20,16 @@ Adoption (PAVO [SR 211.222.338]),
 auf Antrag der Justizdirektion, [Ingress Fassung vom 3. 12. 2003]
 beschliesst:
 I. Grundsatz
-Art. 1
-Schutz des Unmündigen
-1 Diese Verordnung bezweckt den Schutz unmündiger Personen, die ausserhalb des elterlichen
+Art. 1 [Fassung vom 24. 10. 2012]
+Schutz von Minderjährigen
+1 Diese Verordnung bezweckt den Schutz minderjähriger Personen, die ausserhalb des elterlichen
 
 Haushaltes [Fassung vom 14. 11. 1990] untergebracht sind. Sie wird in Ergänzung der Verordnung des
 Bundesrates vom 19. Oktober 1977 über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO
 [SR 211.222.338]) [Fassung vom 3. 12. 2003] (im folgenden eidgenössische Verordnung genannt) erlassen.
 2 Wer solche Kinder oder Jugendliche aufnimmt, bedarf einer Bewilligung und untersteht der Aufsicht der
 
-Vormundschaftsbehörde.
+Kindes- und Erwachsenenschutzbehörde.
 II. Familienpflege
 Art. 2
 Begriff und Geltungsbereich
@@ -53,11 +53,9 @@ Voraussetzungen erfüllen und bedarf einer Bewilligung. [Fassung vom 14. 11. 199
 Absatz 2 der eidgenössischen Verordnung genannten Fälle.
 3 Das Gesuch um Erteilung der Bewilligung ist vor der Aufnahme des Pflegekindes von den Pflegeeltern
 
-bei der Vormundschaftsbehörde ihres Wohnortes schriftlich oder mündlich einzureichen.
-4 Die Vormundschaftsbehörde kann mit der Erteilung der Pflegekinderbewilligung für inländische
-
-Pflegekinder eine Fachkommission oder einen hauptamtlich tätigen öffentlichen Sozialdienst beauftragen.
-[Fassung vom 14. 11. 1990]
+bei der Kindes- und Erwachsenenschutzbehörde ihres Wohnortes bzw. bei der burgerlichen Kindes- und
+Erwachsenenschutzbehörde schriftlich oder mündlich einzureichen. [Fassung vom 24. 10. 2012]
+4 … [Aufgehoben am 24. 10. 2012]
 5 Die Bewilligungsbehörde hat die Verhältnisse nach Massgabe von Artikel 7 der eidgenössischen
 
 Verordnung zu untersuchen. Die Bewilligung wird für ein bestimmtes Kind erteilt; sie ist weder auf andere
@@ -70,12 +68,13 @@ persönlich anzuhören, soweit nicht sein Alter oder andere wichtige Gründe dag
 am 30. 1. 2008]
 
 Art. 4 [Fassung vom 14. 11. 1990]
+
 Verfahren bei der Aufnahme ausländischer Kinder
 1 Das Gesuch um Erteilung der Bewilligung für die Aufnahme ausländischer Kinder, die bisher im Ausland
 
-gelebt haben, ist von den künftigen Pflegeeltern vor der Aufnahme des Pflegekindes bei der
-Vormundschaftsbehörde, beim zuständigen Sozialdienst oder bei der Pflegekinderaufsicht ihres
-Wohnortes schriftlich zuhanden des Kantonalen Jugendamtes einzureichen.
+gelebt haben, ist von den künftigen Pflegeeltern vor der Aufnahme des Pflegekindes bei der Kindes- und
+Erwachsenenschutzbehörde schriftlich zuhanden des Kantonalen Jugendamtes einzureichen. [Fassung
+vom 24. 10. 2012]
 2 Das Kantonale Jugendamt beauftragt einen Sachverständigen mit der Sozialabklärung und mit der
 
 Sammlung der massgeblichen Unterlagen bei den Gesuchstellern. Es kann zusätzliche Abklärungen
@@ -85,8 +84,9 @@ Verfahren bei der Aufnahme zur Adoption
 1 Das Gesuch um Erteilung der Bewilligung für die Aufnahme eines Kindes zur späteren Adoption ist von
 
 den künftigen Adoptiveltern beim Kantonalen Jugendamt einzureichen.
-2 Das Verfahren richtet sich nach den Artikeln 11a ff. der eidgenössischen Verordnung.
+2 Das Verfahren richtet sich nach der eidgenössischen Verordnung vom 29. Juni 2011 über die Adoption
 
+(Adoptionsverordnung, AdoV) [SR 211.221.36] . [Fassung vom 24. 10. 2012]
 Art. 5
 Widerruf der Bewilligung
 1 Der Widerruf der Bewilligung richtet sich nach Artikel 11 bzw. Artikel 11j der eidgenössischen
@@ -100,7 +100,8 @@ Art. 6 [Fassung vom 14. 11. 1990]
 Meldepflicht [Fassung vom 26. 10. 2005]
 1 Wer sich allgemein anbietet, Kinder unter zwölf Jahren gegen Entgelt regelmässig tagsüber in seinem
 
-Haushalt zu betreuen, muss dies der Vormundschaftsbehörde melden. [Fassung vom 26. 10. 2005]
+Haushalt zu betreuen, muss dies der Kindes- und Erwachsenenschutzbehörde [Fassung vom 24. 10. 2012]
+melden. [Fassung vom 26. 10. 2005]
 2 ... [Aufgehoben am 26. 10. 2005]
 3 Die Bestimmungen über die Familien- und Heimpflege bleiben vorbehalten.
 
@@ -109,12 +110,11 @@ Art. 6a... [Aufgehoben am 26. 10. 2005]
 Art. 7
 Aufsicht
 1 Die Tagespflege untersteht der Pflegekinderaufsicht.
-2 Die Vormundschaftsbehörde untersagt den Tagespflegeeltern, unter Anzeige an die gesetzliche
+2 Die Kindes- und Erwachsenenschutzbehörde [Fassung vom 24. 10. 2012] untersagt den
 
-Vertretung, die weitere Aufnahme von Kindern, wenn andere Massnahmen zur Behebung von Mängeln
-oder Schwierigkeiten erfolglos geblieben sind oder von vornherein als ungenügend erscheinen. [Fassung
-vom 26. 10. 2005]
-
+Tagespflegeeltern, unter Anzeige an die gesetzliche Vertretung, die weitere Aufnahme von Kindern, wenn
+andere Massnahmen zur Behebung von Mängeln oder Schwierigkeiten erfolglos geblieben sind oder von
+vornherein als ungenügend erscheinen. [Fassung vom 26. 10. 2005]
 IV. Heimpflege
 Art. 8
 Begriff und Geltungsbereich
@@ -212,7 +212,7 @@ oder eine gleichwertige Ausbildung verfügen;
 g
 
 die Leiterin oder der Leiter der Organisation mindestens drei Jahre Berufserfahrung in der
-sozialpädagogischen Betreuung von Unmündigen aufweist;
+sozialpädagogischen Betreuung von Minderjährigen [Fassung vom 24. 10. 2012] aufweist;
 
 h
 
@@ -298,76 +298,43 @@ Widerruf der Bewilligung
 Der Widerruf der Betriebsbewilligung durch das Kantonale Jugendamt richtet sich nach Artikel 20 der
 eidgenössischen Verordnung [SR 211.222.338].
 V. Organisation und Aufgaben der zuständigen Organe
-Art. 15
-Die Vormundschaftsbehörde und Pflegekinderaufsicht
-1 Die Vormundschaftsbehörde führt über alle in der Gemeinde untergebrachten Pflegekinder im Sinne der
+Art. 15 [Fassung vom 24. 10. 2012]
+Aufsichtsbehörden
+1 Die kantonalen Kindes- und Erwachsenenschutzbehörden führen die Aufsicht über die in ihrem
 
-Artikel 1–7 dieser Verordnung die Aufsicht. Sie richtet sich in Erfüllung dieser Aufgaben nach den
-Weisungen des Kantonalen Jugendamtes.
+Zuständigkeitsgebiet wohnhaften Pflegeeltern.
+2 Die burgerliche Kindes- und Erwachsenenschutzbehörde führt die Aufsicht über jene Pflegeeltern, die
 
-2 Die Vormundschaftsbehörde beauftragt eine geeignete Person (Aufsichtsperson) oder Fachkommission
+Angehörige der Burgergemeinden im Sinne von Artikel 4 Absatz 1 des Gesetzes vom 1. Februar 2012
+über den Kindes- und Erwachsenenschutz (KESG) [BSG 213.316] sind.
+3 Die Aufsichtsbehörden richten sich bei der Erfüllung ihrer Aufgaben nach den Weisungen des
 
-mit der Aufsicht und Fürsorge über die Pflegekinder.
-3 Wenn die Gemeinden über eigene Sozialdienste verfügen oder wenn sie sich einem regionalen,
-
-öffentlichen Sozialdienst angeschlossen haben, können die Aufgaben der Pflegekinderaufsicht und fürsorge diesem Dienst übertragen werden. Für einzelne unmittelbare Aufsichts- und Betreuungsaufgaben
-können dabei gleichzeitig freiwillige Helfer eingesetzt werden.
-4 Die Aufsicht kann sich auf die Entgegennahme der An- und Abmeldung des Pflegekindes beschränken,
-
-wenn das Kind vom Sozialdienst seiner Wohnsitzgemeinde, vom Vormund oder einem andern der
-Jugendhilfe dienenden öffentlichen Sozialdienst genügend betreut wird. Eine gegenseitige Absprache bei
-der Unterbringung des Kindes ist nötig. Die Verantwortlichen können verpflichtet werden, der
-Pflegekinderaufsicht am Pflegeort mindestens jährlich einmal über das Pflegeverhältnis zu berichten.
-5 Für die Lösung schwieriger Aufgaben steht den Gemeinden das Kantonale Jugendamt in beratender
-
-Weise zur Verfügung. [Fassung vom 3. 7. 1985]
+Kantonalen Jugendamts.
 Art. 16
-Aktenführung
-1 Die geordnete Aktenführung für das Bewilligungsverfahren obliegt der zuständigen Bewilligungsbehörde,
-
-für die Ausübung der Aufsicht der zuständigen Aufsichtsbehörde. [Fassung vom 14. 11. 1990]
-2 ... [Aufgehoben am 14. 11. 1990]
-
+… [Aufgehoben am 24. 10. 2012]
 Art. 17
 Die Pflegekinderinspektoren
 ... [Aufgehoben am 3. 7. 1985]
-Art. 18
+Art. 18 [Fassung vom 24. 10. 2012]
 Das Kantonale Jugendamt
-1 Das Kantonale Jugendamt führt die Oberaufsicht über die Anwendung aller in dieser und der
+1 Das Kantonale Jugendamt führt die Oberaufsicht über die Anwendung aller in dieser und den
 
-eidgenössischen Verordnung [SR 211.222.338] erlassenen Bestimmungen.
-2 Das Kantonale Jugendamt kann Fachleute (Ärzte, Psychologen, Feuerpolizei, Lebensmittelinspektoren
+eidgenössischen Verordnungen erlassenen Bestimmungen.
+2 Es kann Fachleute (Ärzte, Psychologen, Feuerpolizei, Lebensmittelinspektoren usw.) zur Mitwirkung
 
-usw.), und die Pflegekinderaufsicht (Aufsichtspersonen, Fachkommissionen und Sozialdienste) zur
-Mitwirkung beiziehen. [Fassung vom 3. 7. 1985]
-3 Dem Kantonalen Jugendamt obliegt die Förderung von Bestrebungen zum Schutze unmündiger
+beiziehen.
+3 Dem Kantonalen Jugendamt obliegt die Förderung von Bestrebungen zum Schutze minderjähriger
 
 Personen im Sinne dieser Verordnung sowie von Artikel 3 Absatz 2 der eidgenössischen Verordnung.
-VI. Rechtsschutz
+VI. … [Aufgehoben am 24. 10. 2012]
 Art. 19
-Beschwerdeverfahren
-1 Verfügungen der Organe der Pflegekinderaufsicht (Aufsichtspersonen, Fachkommissionen,
-
-Sozialdienste) unterliegen der Beschwerde an die Vormundschaftsbehörde.
-2 Verfügungen und Entscheide der Vormundschaftsbehörden sowie Verfügungen des Kantonalen
-
-Jugendamtes unterliegen der Beschwerde an die Justiz-, Gemeinde- und Kirchendirektion [Fassung vom
-10. 11. 1993].
-3 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können an das Obergericht
-
-[Fassung vom 27. 10. 2010] weitergezogen werden (Art. 26c Abs. 3 des Gesetzes vom 28. Mai 1911
-betreffend die Einführung des Schweizerischen Zivilgesetzbuches [EG ZGB [BSG 211.1]]). [Fassung vom
-3. 12. 2003]
-4 Im übrigen richtet sich das Verfahren nach den Vorschriften des Gesetzes über die
-
-Verwaltungsrechtspflege [BSG 155.21]. [Fassung vom 3. 7. 1985]
+… [Aufgehoben am 24. 10. 2012]
 VII. Strafbestimmungen
 Art. 20 [Fassung vom 14. 11. 1990]
 Widerhandlungen
 1 Vorsätzliche und fahrlässige Widerhandlungen gegen die vorliegende Verordnung sowie gegen darauf
 
 sich stützende Einzelverfügungen werden mit Busse bis zu 1000 Franken bestraft.
-
 2 Widerhandlungen gemäss Artikel 26 der eidgenössischen Verordnung [SR 211.222.338] und gemäss
 
 Absatz 1 dieses Artikels werden vom Strafrichter beurteilt.
@@ -388,6 +355,7 @@ Bern, 4. Juli 1979
 Im Namen des Regierungsrates
 Der Präsident: Blaser
 Der Staatsschreiber: Josi
+
 Anhang
 4.7.1979 V
 GS 1979/112, in Kraft am 4. 7. 1979
@@ -421,3 +389,5 @@ BAG 08–29, in Kraft am 1. 5. 2008
 BAG 08–128, in Kraft am 1. 2. 2009
 27.10.2010 V
 BAG 10–108, in Kraft am 1. 1. 2011
+24.10.2012 V
+über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
