@@ -3,202 +3,136 @@ jurisdiction: "OW"
 number: "870.12"
 title: "Verordnung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/67480/de"
+version: "2013-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/870.12/versions/663/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13154"
-format: "pdf"
+format: "lexwork"
 ---
 
 870.12
-Verordnung
-über das Inkasso und die Bevorschussung von
-Unterhaltsbeiträgen1
-vom 10. November 19832
 
-Der Kantonsrat des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 293 Absatz 2 des Schweizerischen Zivilgesetzbuches3
-sowie Artikel 29 Absatz 2 des Sozialhilfegesetzes vom 23. Oktober 19834,
+Verordnung<br>über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen \*
+
+vom 10.11.1983 (Stand 01.01.2013)
+
+Der Kantonsrat des Kantons Obwalden erlässt,
+
+gestützt auf Artikel 293 Absatz 2 des Schweizerischen Zivilgesetzbuches[^1] sowie Artikel 29 Absatz 2 des Sozialhilfegesetzes vom 23. Oktober 1983[^2],
+
 als Verordnung:
-Art. 1
 
-Anspruch
+###### Art. 1 Anspruch
 
-Das unterhaltsberechtigte Kind hat Anspruch auf Bevorschussung von
-Unterhaltsbeiträgen, wenn der zu Unterhaltsbeiträgen verpflichtete Elternteil
-seiner Unterhaltspflicht nicht oder nicht rechtzeitig nachkommt und wenn
-kein Ausschlussgrund gemäss Art. 3 vorliegt.
-Art. 2
+<sup>1</sup> Das unterhaltsberechtigte Kind hat Anspruch auf Bevorschussung von Unterhaltsbeiträgen, wenn der zu Unterhaltsbeiträgen verpflichtete Elternteil seiner Unterhaltspflicht nicht oder nicht rechtzeitig nachkommt und wenn kein Ausschlussgrund gemäss Art. 3 vorliegt.
 
-Gegenstand
+###### Art. 2 Gegenstand
 
-1
+<sup>1</sup> Bevorschusst werden die seit Antragstellung auf Bevorschussung neu fällig gewordenen Unterhaltsbeiträge. Sie sind der Sozialbehörde abzutreten.
 
-Bevorschusst werden die seit Antragstellung auf Bevorschussung neu fällig
-gewordenen Unterhaltsbeiträge. Sie sind der Sozialbehörde abzutreten.
-2
+<sup>2</sup> Vorschüsse werden nur aufgrund eines Rechtstitels gewährt, der den Unterhaltsbeitrag festlegt.
 
-Vorschüsse werden nur aufgrund eines Rechtstitels gewährt, der den
-Unterhaltsbeitrag festlegt.
-3
+<sup>3</sup> Rechtstitel im Sinne dieser Verordnung sind rechtskräftige Urteile und vorsorgliche Massnahmenentscheide schweizerischer Gerichte, die in Anwesenheit der Pflichtigen ergangen sind.
 
-Rechtstitel im Sinne dieser Verordnung sind rechtskräftige Urteile und
-vorsorgliche Massnahmenentscheide schweizerischer Gerichte, die in
-Anwesenheit der Pflichtigen ergangen sind.
-4
+<sup>4</sup> Rechtstitel anderer Art erfordern vorgängig einen Entscheid der zuständigen Kindes- und Erwachsenenschutzbehörde auf Anerkennung, wobei die Kindes- und Erwachsenenschutzbehörde berechtigt ist, die Höhe der Bevorschussung im Rahmen von Art. 4 dieser Verordnung festzulegen. Es sind dies insbesondere: \*
 
-Rechtstitel anderer Art erfordern vorgängig einen Entscheid der
-zuständigen Vormundschaftsbehörde auf Anerkennung, wobei die
-Vormundschaftsbehörde berechtigt ist, die Höhe der Bevorschussung im
-Rahmen von Art. 4 dieser Verordnung festzulegen. Es sind dies
-insbesondere:
-a. schriftliche Vereinbarungen oder schriftliche Schuldanerkennungen über
-Unterhaltsbeiträge an unterhaltsberechtigte Kinder ohne richterliche
-Genehmigung,
-b. Urteile, die in Abwesenheit des unterhaltspflichtigen Elternteils gefällt
-wurden,
-c. ausländische Urteile.
-5
-Die Bevorschussung ist keine wirtschaftliche Hilfe im Sinne der
-Sozialhilfegesetzgebung.
+- a. schriftliche Vereinbarungen oder schriftliche Schuldanerkennungen über Unterhaltsbeiträge an unterhaltsberechtigte Kinder ohne richterliche Genehmigung;
+- b. Urteile, die in Abwesenheit des unterhaltspflichtigen Elternteils gefällt wurden;
+- c. ausländische Urteile.
 
-Art. 3
+<sup>5</sup> Die Bevorschussung ist keine wirtschaftliche Hilfe im Sinne der Sozialhilfegesetzgebung.
 
-Ausschluss
+###### Art. 3 Ausschluss
 
-Kein Anspruch auf Bevorschussung besteht, wenn:
-a. das Kind wirtschaftlich selbständig ist;
-b. der Unterhalt des Kindes anderweitig gesichert ist;
-c. das Kind sich dauernd im Ausland aufhält;
-d. die Eltern zusammenwohnen;
-e. die erforderlichen Auskünfte vorenthalten werden;
+<sup>1</sup> Kein Anspruch auf Bevorschussung besteht, wenn:
 
-V über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen 870.12
+- a. das Kind wirtschaftlich selbständig ist;
+- b. der Unterhalt des Kindes anderweitig gesichert ist;
+- c. das Kind sich dauernd im Ausland aufhält;
+- d. die Eltern zusammenwohnen;
+- e. die erforderlichen Auskünfte vorenthalten werden;
+- f. aus den Umständen zu entnehmen ist, dass durch ausdrückliche oder stillschweigende Übereinkunft zwischen den beiden Elternteilen eine Bevorschussung angestrebt wird, obwohl die entsprechenden eigenen finanziellen Mittel zum Unterhalt des Kindes vorhanden wären.
 
-f. aus den Umständen zu entnehmen ist, dass durch ausdrückliche oder
-stillschweigende Übereinkunft zwischen den beiden Elternteilen eine
-Bevorschussung angestrebt wird, obwohl die entsprechenden eigenen
-finanziellen Mittel zum Unterhalt des Kindes vorhanden wären.
-Art. 4
+###### Art. 4 Umfang
 
-Umfang
+<sup>1</sup> Die Höhe eines Vorschusses richtet sich nach der im massgeblichen Rechtstitel festgesetzten Summe. Sie darf jedoch den Betrag der höchsten einfachen Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherung nicht übersteigen.
 
-1
+<sup>2</sup> Ein Vorschuss wird ausgerichtet, soweit der Elternteil, der für das Kind sorgt, den Lebensbedarf mit seinem Einkommen nicht zu decken vermag. Bei der Berechnung des Lebensbedarfs sind das anrechenbare Einkommen und die anrechenbaren Ausgaben eines beistandspflichtigen Stiefelternteils bzw. eines Partners oder einer Partnerin in einer faktischen Lebensgemeinschaft zu berücksichtigen. Massgebend sind anrechenbare Einkommen und Ausgaben nach den Bestimmungen über die Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung. \*
 
-Die Höhe eines Vorschusses richtet sich nach der im massgeblichen
-Rechtstitel festgesetzten Summe. Sie darf jedoch den Betrag der höchsten
-einfachen Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherung nicht übersteigen.
-2
+<sup>3</sup> Bei einer notwendigen Fremdplatzierung des Kindes kann ein angemessener Zuschlag gewährt werden.
 
-Ein Vorschuss wird ausgerichtet, soweit der Elternteil, der für das Kind
-sorgt, den Lebensbedarf mit seinem Einkommen nicht zu decken vermag.
-Bei der Berechnung des Lebensbedarfs sind das anrechenbare Einkommen
-und die anrechenbaren Ausgaben eines beistandspflichtigen Stiefelternteils
-bzw. eines Partners oder einer Partnerin in einer faktischen
-Lebensgemeinschaft zu berücksichtigen. Massgebend sind anrechenbare
-Einkommen und Ausgaben nach den Bestimmungen über die
-Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und
-Invalidenversicherung.5
-3
+###### Art. 5 Zuständigkeit
 
-Bei einer notwendigen Fremdplatzierung
-angemessener Zuschlag gewährt werden.
-Art. 5
+<sup>1</sup> Die Pflicht zur Bevorschussung obliegt der Einwohnergemeinde am zivilrechtlichen Wohnsitz des anspruchsberechtigten Kindes. \*
 
-des
+<sup>2</sup> Höhe und Dauer des Vorschusses werden von der Sozialbehörde festgelegt.
 
-Kindes
+###### Art. 6 Rückforderung und Rückerstattung
 
-kann
+<sup>1</sup> Bevorschusste Unterhaltsbeiträge werden beim pflichtigen Elternteil zurückgefordert.
 
-ein
+<sup>2</sup> Bezahlt der Schuldner bevorschusste Unterhaltsbeiträge an das Kind oder den berechtigten Elternteil, so sind die Vorschüsse zurückzuerstatten.
 
-Zuständigkeit
+<sup>3</sup> Vorbehalten bleibt die Pflicht zur Rückerstattung, wenn ein Vorschuss unrechtmässig bezogen wurde oder das Kind durch Beerben des pflichtigen Elternteils zu Vermögen kommt.
 
-1
+<sup>4</sup> Der Rückerstattungsanspruch ist unverzinslich, wenn der Vorschuss rechtmässig bezogen wurde.
 
-Die Pflicht zur Bevorschussung obliegt der Einwohnergemeinde am
-zivilrechtlichen Wohnsitz des anspruchsberechtigten Kindes.6
-2
+###### Art. 6a \* Inkasso \*
 
-Höhe und Dauer des Vorschusses werden von der Sozialbehörde
-festgelegt.
-Art. 6
+<sup>1</sup> Erfüllt die verpflichtete Person die Unterhaltspflicht gegenüber Kindern oder dem Ehegatten nicht, so ist der berechtigten Person auf Gesuch hin bei der Vollstreckung des Unterhaltsanspruchs in geeigneter Weise und unentgeltlich zu helfen.
 
-Rückforderung und Rückerstattung
+<sup>2</sup> Bei der unentgeltlichen Inkassohilfe werden insbesondere Kostenvorschüsse für Betreibungskosten geleistet.
 
-1
-Bevorschusste Unterhaltsbeiträge werden beim pflichtigen Elternteil
-zurückgefordert.
-2
+<sup>3</sup> Die Pflicht zur Führung des Inkassos für das anspruchsberechtigte Kind und für anspruchsberechtigte Ehegatten obliegt der Einwohnergemeinde am zivilrechtlichen Wohnsitz des anspruchsberechtigten Ehegatten oder Kindes. \*
 
-Bezahlt der Schuldner bevorschusste Unterhaltsbeiträge an das Kind oder
-den berechtigten Elternteil, so sind die Vorschüsse zurückzuerstatten.
-3
+###### Art. 7 Ergänzende Erlasse
 
-Vorbehalten bleibt die Pflicht zur Rückerstattung, wenn ein Vorschuss
-unrechtmässig bezogen wurde oder das Kind durch Beerben des pflichtigen
-Elternteils zu Vermögen kommt.
-4
+<sup>1</sup> Im übrigen sind die Regelungen des Sozialhilfegesetzes und der Sozialhilfeverordnung sinngemäss anwendbar.
 
-Der Rückerstattungsanspruch ist unverzinslich, wenn der Vorschuss
-rechtmässig bezogen wurde.
-Art. 6a7
+###### Art. 8 Inkrafttreten
 
-Inkasso8
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^3]
 
-1
+**Informationen zum Erlass**
 
-Erfüllt die verpflichtete Person die Unterhaltspflicht gegenüber Kindern oder
-dem Ehegatten nicht, so ist der berechtigten Person auf Gesuch hin bei der
-Vollstreckung des Unterhaltsanspruchs in geeigneter Weise und
-unentgeltlich zu helfen.
-2
-Bei der unentgeltlichen Inkassohilfe werden insbesondere Kostenvorschüsse für Betreibungskosten geleistet.
-3
+Ursprüngliche Fundstelle: OGS 1983, 114
 
-Die Pflicht zur Führung des Inkassos für das anspruchsberechtigte Kind
-und für anspruchsberechtigte Ehegatten obliegt der Einwohnergemeinde am
-zivilrechtlichen Wohnsitz des anspruchsberechtigten Ehegatten oder
-Kindes.9
+geändert durch
 
-V über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen 870.12
+- Nachtrag vom 15. Oktober 1999, in Kraft seit 1. Januar 2000 (OGS 1999, 106),
+- Nachtrag vom 5. Mai 2006, in Kraft seit 1. Juli 2006 (OGS 2006, 33),
+- das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 65),
+- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43)
 
-Art. 7
+OGS 1983, 114
 
-Ergänzende Erlasse
+# Änderungstabelle - Nach Beschluss
 
-Im übrigen sind die Regelungen des Sozialhilfegesetzes und der
-Sozialhilfeverordnung sinngemäss anwendbar.
-Art. 8
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.11.1983 | 01.01.1985 | Erlass | Erstfassung | OGS 1983, 114 |
+| 15.10.1999 | 01.01.2000 | Art. 6a | eingefügt | OGS 1999, 106 |
+| 05.05.2006 | 01.07.2006 | Erlasstitel | geändert | OGS 2006, 33 |
+| 05.05.2006 | 01.07.2006 | Art. 4 Abs. 2 | geändert | OGS 2006, 33 |
+| 05.05.2006 | 01.07.2006 | Art. 5 Abs. 1 | geändert | OGS 2006, 33 |
+| 05.05.2006 | 01.07.2006 | Art. 6a | Titel geändert | OGS 2006, 33 |
+| 05.05.2006 | 01.07.2006 | Art. 6a Abs. 3 | geändert | OGS 2006, 33 |
+| 25.10.2007 | 01.01.2008 | Art. 4 Abs. 2 | geändert | OGS 2007, 65 |
+| 03.05.2012 | 01.01.2013 | Art. 2 Abs. 4 | geändert | OGS 2012, 29 |
 
-Inkrafttreten
+# Änderungstabelle - Nach Artikel
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.10
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.11.1983 | 01.01.1985 | Erstfassung | OGS 1983, 114 |
+| Erlasstitel | 05.05.2006 | 01.07.2006 | geändert | OGS 2006, 33 |
+| Art. 2 Abs. 4 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 4 Abs. 2 | 05.05.2006 | 01.07.2006 | geändert | OGS 2006, 33 |
+| Art. 4 Abs. 2 | 25.10.2007 | 01.01.2008 | geändert | OGS 2007, 65 |
+| Art. 5 Abs. 1 | 05.05.2006 | 01.07.2006 | geändert | OGS 2006, 33 |
+| Art. 6a | 15.10.1999 | 01.01.2000 | eingefügt | OGS 1999, 106 |
+| Art. 6a | 05.05.2006 | 01.07.2006 | Titel geändert | OGS 2006, 33 |
+| Art. 6a Abs. 3 | 05.05.2006 | 01.07.2006 | geändert | OGS 2006, 33 |
 
-1
-2
-
-3
-4
-5
-6
-7
-8
-9
-10
-
-Geändert durch Nachtrag vom 5. Mai 2006
-LB XVIII, 280; geändert durch Nachtrag vom 15. Oktober 1999, in Kraft seit 1. Januar
-2000 (LB XXV, 351), Nachtrag vom 5. Mai 2006, in Kraft seit 1. Juli 2006 (ABl 2006,
-682), und das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in
-Kraft seit 1. Januar 2008 (ABl 2007, 1755)
-SR 210
-GDB 870.1
-Geändert durch EG zum Partnerschaftsgesetz vom 25. Oktober 2007 (Anhang,
-Ziff. II. 12.)
-Geändert durch Nachtrag vom 5. Mai 2006
-Eingefügt durch Nachtrag vom 15. Oktober 1999
-Geändert durch Nachtrag vom 5. Mai 2006
-Geändert durch Nachtrag vom 5. Mai 2006
-Vom Regierungsrat auf 1. Januar 1985 in Kraft gesetzt
+[^1]: SR 210
+[^2]: GDB 870.1
+[^3]: Vom Regierungsrat auf 1. Januar 1985 in Kraft gesetzt
