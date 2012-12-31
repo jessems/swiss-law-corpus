@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/1426/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/1679/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.01.2011)
+Vom 17.03.1981 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -354,7 +354,7 @@ beschliesst:
 
 <sup>2</sup> Bei vorsätzlichem unentschuldigtem Fernhalten des Kinds von der Schule bis höchstens drei Schultage werden die Eltern beziehungsweise Pflegeeltern von der Schulpflege gemahnt und im Wiederholungsfall mit einer Busse bestraft.
 
-<sup>3</sup> Wenn das Fernhalten gemäss Absatz 2 länger als drei Schultage dauert, erstattet die Schulpflege von Amtes wegen Strafanzeige bei der Staatsanwaltschaft für die Bezirke und nötigenfalls Meldung an die Vormundschaftsbehörde gemäss Art. 307 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907[^3]. Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.– bis höchstens Fr. 1'000.–, im Wiederholungsfall mit einer Busse von mindestens Fr. 1'000.– bis höchstens Fr. 2'000.–, zu bestrafen. \*
+<sup>3</sup> Wenn das Fernhalten gemäss Absatz 2 länger als drei Schultage dauert, erstattet die Schulpflege von Amtes wegen Strafanzeige bei der Staatsanwaltschaft für die Bezirke und nötigenfalls Meldung an die Kindes- und Erwachsenenschutzbehörde gemäss Art. 307 ff. des Schweizerischen Zivilgesetzbuchs (ZGB) vom 10. Dezember 1907[^3]. Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.– bis höchstens Fr. 1'000.–, im Wiederholungsfall mit einer Busse von mindestens Fr. 1'000.– bis höchstens Fr. 2'000.–, zu bestrafen. \*
 
 ###### § 37a \* Strafkompetenz der Schulpflege; Rechtsmittel
 
@@ -413,7 +413,7 @@ beschliesst:
 
 <sup>1</sup> Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege einen befristeten vollständigen oder teilweisen Schulausschluss bis höchstens zwölf Schulwochen pro Schuljahr verfügen.
 
-<sup>2</sup> Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege in Abstimmung mit der Vormundschaftsbehörde beziehungsweise der Jugendanwaltschaft eine Schülerin oder einen Schüler für die Dauer eines Verfahrens um Einweisung in ein Erziehungsheim vom Unterrichtsbesuch ausschliessen, wenn der ordentliche Schulbetrieb auf andere Weise nicht gewährleistet werden kann.
+<sup>2</sup> Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege in Abstimmung mit der Kindes- und Erwachsenenschutzbehörde beziehungsweise der Jugendanwaltschaft eine Schülerin oder einen Schüler für die Dauer eines Verfahrens um Einweisung in ein Erziehungsheim vom Unterrichtsbesuch ausschliessen, wenn der ordentliche Schulbetrieb auf andere Weise nicht gewährleistet werden kann. \*
 
 ###### § 38e \* 5. Beschäftigung während des Schulausschlusses; Finanzierung
 
@@ -682,15 +682,7 @@ beschliesst:
 
 ###### § 67 \* …
 
-###### § 67a \* Leistungen des Kantons an die Schulausgaben für Oberstufenzentren
-
-<sup>1</sup> Der Kanton gewährt Beiträge an Neu- und Umbauten von Oberstufenzentren. Diese betragen 5–20 % der subventionsberechtigten Ausgaben.
-
-<sup>2</sup> Der Kanton gewährt Beiträge an Massnahmen zur Bildung von Oberstufenzentren, wie Organisationskosten, Umnutzung von Schulraum und Einrichtungen für unterrichtsunabhängige Betreuungsangebote. Diese betragen bis zu 50 % der subventionsberechtigten Ausgaben.
-
-<sup>3</sup> Der Regierungsrat legt die als subventionsberechtigt anerkannten Ausgaben fest. Es dürfen nur Ausgaben anerkannt werden, welche die Umsetzung der regionalen Planung begünstigen, die Oberstufenzentren fördern, für eine einwandfreie Erfüllung der kommunalen Aufgaben sachlich erforderlich sind und sich auf Investitionen stützen, die einen lehrplangerechten und wirtschaftlichen Schulbetrieb gewährleisten. Die Beitragshöhe richtet sich nach dem Nutzen, der durch die Regionalisierung erreicht werden kann.
-
-<sup>4</sup> … \*
+###### § 67a \* …
 
 ###### § 67b \* Leistungen des Kantons an die Strukturen der ausserschulischen Jugendarbeit
 
@@ -1047,6 +1039,9 @@ Bd. 10 S. 529
 | 16.03.2010 | 01.01.2011 | § 51a | eingefügt | 2010/5-3, AGS 2010/5-4 |
 | 16.03.2010 | 01.01.2011 | § 75 Abs. 1 | geändert | 2010/5-3, AGS 2010/5-4 |
 | 16.03.2010 | 01.01.2011 | § 77 Abs. 3 | geändert | 2010/5-3, AGS 2010/5-4 |
+| 08.11.2011 | 01.01.2013 | § 67a | aufgehoben | 2012/7-04 |
+| 06.12.2011 | 01.01.2013 | § 37 Abs. 3 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 38d Abs. 2 | geändert | 2012/6-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1103,6 +1098,7 @@ Bd. 10 S. 529
 | § 36a Abs. 3 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-3, AGS 2010/5-4 |
 | § 37 | 01.03.2005 | 01.08.2005 | totalrevidiert | 2005 S. 254 |
 | § 37 Abs. 3 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-3, AGS 2010/5-4 |
+| § 37 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 37a | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 37a Abs. 5 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-3, AGS 2010/5-4 |
 | § 38 | 17.03.1998 | 01.08.1998 | Titel geändert | 1998 S. 175 |
@@ -1115,6 +1111,7 @@ Bd. 10 S. 529
 | § 38b Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 363 |
 | § 38c | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 38d | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 38d Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 38e | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 38e Abs. 3 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 363 |
 | § 38f | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
@@ -1163,6 +1160,7 @@ Bd. 10 S. 529
 | § 66 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 568 |
 | § 67 | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 568 |
 | § 67a | 11.01.2000 | 01.01.2003 | eingefügt | 2002 S. 329 |
+| § 67a | 08.11.2011 | 01.01.2013 | aufgehoben | 2012/7-04 |
 | § 67a Abs. 4 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 390 |
 | § 67b | 31.03.2009 | 01.01.2010 | eingefügt | 2009 S. 303 |
 | § 68 | 02.05.2006 | 01.01.2007 | totalrevidiert | 2006 S. 133 |
