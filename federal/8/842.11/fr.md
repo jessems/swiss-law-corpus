@@ -4,56 +4,37 @@ sr: "842.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/59"
 title: "Ordonnance du DEFR du 27 janvier 2004 sur le montant d'investissement minimum et les coûts immobiliers à prendre en compte"
 lang: "fr"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/59/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-59-20040201-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/59/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-59-20130101-fr-xml-6.xml"
+format: "akn"
 ---
 
 842.11
-Ordonnance du DFE
-sur le montant d’investissement minimum et les coûts
-immobiliers à prendre en compte
-du 27 janvier 2004 (Etat le 3 février 2004)
 
-Le Département fédéral de l’économie,
-vu les art. 3, al. 2, et 8, al. 6, de l’ordonnance du 26 novembre 2003 encourageant
-le logement à loyer ou à prix modérés (OLOG)1,
+Ordonnance du DEFR<br>sur le montant d’investissement minimum et les coûts immobiliers à prendre en compte
+
+du 27 janvier 2004 (État le 1<sup>er</sup> janvier 2013)
+
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^1],
+
+vu les art. 3, al. 2, et 8, al. 6, de l’ordonnance du 26 novembre 2003 encourageant le logement à loyer ou à prix modérés (OLOG)[^2],
+
 arrête:
-Art. 1
 
-Montant d’investissement minimum pour les rénovations
+###### Art. 1 Montant d’investissement minimum pour les rénovations
 
-En règle générale, les investissements doivent s’élever en moyenne à 50 000 francs
-par logement.
-Art. 2
+En règle générale, les investissements doivent s’élever en moyenne à 50 000 francs par logement.
 
-Coûts immobiliers à prendre en compte
+###### Art. 2 Coûts immobiliers à prendre en compte
 
 Pour les immeubles neufs et pour les rénovations complètes impliquant une importante modification des plans, les montants forfaitaires sont fixés à:
-a.
 
-0,9 % du coût de revient, pour les frais d’entretien et les contributions au
-fonds de rénovation, pour le supplément-risque ainsi que pour les charges et
-les impôts liés à la chose;
+- a. 0,9 % du coût de revient, pour les frais d’entretien et les contributions au fonds de rénovation, pour le supplément-risque ainsi que pour les charges et les impôts liés à la chose;
+- b. 4 % du loyer net avant réduction, pour les frais de gestion.
 
-b.
+###### Art. 3 Entrée en vigueur
 
-4 % du loyer net avant réduction, pour les frais de gestion.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> février 2004.
 
-Art. 3
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er février 2004.
-
-RO 2004 657
-1
-RS 842.1
-
-1
-
-842.11
-
-2
-
-Habitat
+[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^2]: RS 842.1
