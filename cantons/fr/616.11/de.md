@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/23011/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/23014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -403,12 +403,15 @@ Subventionsreglement
 420.1
 
 …
-Einführungsgesetz vom 22. November 1911 zum
-Schweizerischen Zivilgesetzbuch für den Kanton
-Freiburg
-Art. 55: Subventionen an die Ehe- und
+Einführungsgesetz vom 10. Februar 2012 zum
+Schweizerischen Zivilgesetzbuch (EGZGB)
+Art. 6 Abs. 5: Beitrag an die Finanzierung von
+Organisationen, die Urheberinnen und Urheber und
+Opfer von Gewalt, Drohungen oder Nachstellungen
+betreuen, sowie der von ihnen angebotenen Therapien
+Art. 10: Subventionen an die Ehe- und
 Familienberatungsstellen
-Art. 86 Abs. 3: Subventionen für die Aufsicht über die
+Art. 12 Abs. 2: Subventionen für die Aufsicht über die
 Aufnahmeplätze von Pflegekindern
 Gesetz vom 23. Mai 1985 über den Kindergarten, die
 Primarschule
@@ -449,12 +452,11 @@ Infrastrukturen für die betrieblich organisierte
 Weiterbildung
 Art. 67 Abs. 1: Beitrag des Staates für den Erwerb und
 den Bau neuer Infrastrukturen
-Art. 71 Abs. 1: Beiträge für die überbetrieblichen
-Kurse, die berufliche Weiter- und Fortbildung
 
 616.11
 
 FH
+FH
 A
 
 A
@@ -467,8 +469,6 @@ FH
 
 A
 A
-FH
-
 8
 
 Subventionsreglement
@@ -486,6 +486,8 @@ Subventionsreglement
 
 482.1
 
+Art. 71 Abs. 1: Beiträge für die überbetrieblichen
+Kurse, die berufliche Weiter- und Fortbildung
 Gesetz vom 14. Februar 2008 über die Stipendien und
 Studiendarlehen (StiG)
 Art. 1: Stipendien und Studiendarlehen für Personen in
@@ -519,10 +521,9 @@ Gesetz vom 7. November 1991 über den Schutz der
 Kulturgüter
 Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
 Kosten der Erhaltung geschützter Kulturgüter
-Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
-Kosten der Restauration geschützter Kulturgüter
 
 616.11
+FH
 
 IB
 
@@ -540,7 +541,6 @@ FH
 FH
 
 A
-FH
 
 9
 
@@ -560,6 +560,8 @@ Subventionsreglement
 
 780.1
 
+Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
+Kosten der Restauration geschützter Kulturgüter
 Art. 33 Bst. d: Beteiligung des Staates an der
 Finanzierung der Einrichtung und des Baus von
 Schutzräumen, die für geschützte Kulturgüter
@@ -603,10 +605,9 @@ für
 Investitionen
 der
 Transportunternehmen des Regionalverkehrs
-Art. 37: Beiträge für die von regionalen
-Verkehrsverbunden vorgesehenen Investitionen
 
 616.11
+FH
 
 A
 FH
@@ -624,7 +625,6 @@ FH
 
 FH
 FH
-FH
 10
 
 Subventionsreglement
@@ -637,6 +637,8 @@ Subventionsreglement
 822.0.1
 823.1
 
+Art. 37: Beiträge für die von regionalen
+Verkehrsverbunden vorgesehenen Investitionen
 Art. 39 und 40 Abs. 1: Betriebsbeiträge an
 Transportunternehmen des Regionalverkehrs
 Art.
@@ -686,10 +688,9 @@ Gesetz vom 8. September 2005 über die Hilfe und
 Pflege zu Hause (HPflG)
 Art. 16 Abs. 2: Beiträge für die Hilfe und Pflege zu
 Hause
-Art. 17: Subventionen für weitere Massnahmen für den
-Verbleib zu Hause
 
 616.11
+FH
 A
 
 FH
@@ -708,7 +709,6 @@ FH
 FH
 
 A
-FH
 
 11
 
@@ -725,6 +725,8 @@ Subventionsreglement
 
 835.5
 
+Art. 17: Subventionen für weitere Massnahmen für den
+Verbleib zu Hause
 Sozialhilfegesetz vom 14. November 1991
 Art. 32: Sozialhilfebeiträge an die Gemeinden für
 Personen mit Wohnsitz im Kanton
@@ -761,16 +763,9 @@ des
 pädagogischen Fachpersonals der familienergänzenden
 Tagesbetreuungseinrichtungen
 Jugendgesetz vom 12. Mai 2006 (JuG)
-Art.
-11
-Bst.
-e:
-Subventionen
-an
-die
-Jugendorganisationen
 
 616.11
+FH
 
 A
 A
@@ -784,8 +779,6 @@ IB
 FH
 
 FH
-FH
-
 FH
 
 FH
@@ -808,8 +801,14 @@ Subventionsreglement
 866.1.4
 87.2
 
-900.1
-
+Art.
+11
+Bst.
+e:
+Subventionen
+an
+die
+Jugendorganisationen
 Art. 27 Abs. 1: Finanzielle Unterstützung von
 Massnahmen der sozialpädagogischen Betreuung im
 Familienumfeld
@@ -851,16 +850,9 @@ Stellensuchenden und Arbeitslosen
 Gesetz vom 26. September 1985 über die
 Sozialwohnbauförderung
 Art. 5 Abs. 1: Zusatzhilfe zur Sozialwohnbauförderung
-Gesetz
-vom
-3.
-Oktober
-1996
-über
-die
-Wirtschaftsförderung (WFG)
 
 616.11
+FH
 
 FH
 
@@ -881,6 +873,8 @@ FH
 
 Subventionsreglement
 
+900.1
+
 900.3
 
 901.1
@@ -890,8 +884,14 @@ Subventionsreglement
 
 914.10.6
 
-914.20.1
-
+Gesetz
+vom
+3.
+Oktober
+1996
+über
+die
+Wirtschaftsförderung (WFG)
 Art. 7 Abs. 1 und 11: Finanzielle Beiträge für die
 Gründung, die Ansiedlung und die Erweiterung von
 Unternehmen und für die Innovationsförderung
@@ -924,8 +924,6 @@ Ausführungsgesetz vom 22. Mai 1997 zur
 Bundesgesetzgebung über die Entsorgung tierischer
 Abfälle
 Art. 14 Abs. 1: Beiträge an die Infrastruktur-, Betriebsund Entsorgungskosten tierischer Abfälle
-Gesetz vom 13. Februar 2003 über die
-Nutztierversicherung (NTVG)
 
 616.11
 
@@ -953,12 +951,16 @@ A
 
 Subventionsreglement
 
+914.20.1
+
 917.1
 
 921.1
 
 923.1
 
+Gesetz vom 13. Februar 2003 über die
+Nutztierversicherung (NTVG)
 Art. 21 Abs. 2: Beteiligung des Staats an den Kosten
 der Tierseuchenbekämpfung und der ausgerichteten
 Entschädigungen sowie an den Verwaltungskosten der
@@ -1007,8 +1009,6 @@ Art. 64d: Subventionen für die biologische Vielfalt des
 Waldes
 Art. 64e: Subventionen für die Waldwirtschaft
 Gesetz vom 15. Mai 1979 über die Fischerei
-Art. 41 Bst. d: Finanzielle Massnahmen zur Förderung
-des Absatzes inländischer Fische
 
 616.11
 
@@ -1025,8 +1025,6 @@ A
 FH
 FH
 
-FH
-
 15
 
 Subventionsreglement
@@ -1037,6 +1035,8 @@ Subventionsreglement
 
 97.1
 
+Art. 41 Bst. d: Finanzielle Massnahmen zur Förderung
+des Absatzes inländischer Fische
 Gesetz vom 17. März 2010 über die Ausübung der
 Prostitution
 Art. 15 und Art. 16: Subventionen für Institutionen,
@@ -1057,6 +1057,7 @@ privater und öffentlicher Institutionen, die den Zielen
 des Gesetzes entsprechen
 
 616.11
+FH
 
 FH
 

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/23011/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/23014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -325,8 +325,6 @@ contribution individuelle
 141.1.1
 210.1
 
-411.0.1
-
 Loi du 24 mars 2011 sur l’intégration des migrants et
 des migrantes et la prévention du racisme
 Art. 12 al. 1 : aides financières pour des projets
@@ -345,17 +343,16 @@ Art. 6 al. 1 et 2 : prise en charge des frais des
 institutions d’aide aux victimes d’infractions
 …
 …
-Loi du 22 novembre 1911 d’application du code civil
-suisse pour le canton de Fribourg
-Art. 55 : subventions aux offices de consultation
+Loi du 10 février 2012 d’application du code civil
+suisse (LACC)
+Art. 6 al. 5 : contribution au financement
+d’organisations prenant en charge les auteurs et les
+victimes d’actes de violence, de menaces ou de
+harcèlement ainsi qu’aux thérapies qu’elles dispensent
+Art. 10 : subventions aux offices de consultation
 conjugale ou familiale
-Art. 86 al. 3 : subventions pour la surveillance des
+Art. 12 al. 2 : subventions pour la surveillance des
 placements d’enfants
-Loi du 23 mai 1985 sur l’école enfantine, l’école
-primaire et l’école du cycle d’orientation (loi scolaire)
-Art. 108 al. 2 : subventions aux communes pour les
-frais afférents aux services de psychologie scolaire, de
-logopédie et de psychomotricité
 
 AF
 
@@ -366,12 +363,14 @@ I
 I
 
 AF
+AF
 I
 
-I
 7
 
 Subventions – R
+
+411.0.1
 
 412.0.1
 
@@ -384,8 +383,11 @@ Subventions – R
 
 45.1
 
-460.1
-
+Loi du 23 mai 1985 sur l’école enfantine, l’école
+primaire et l’école du cycle d’orientation (loi scolaire)
+Art. 108 al. 2 : subventions aux communes pour les
+frais afférents aux services de psychologie scolaire, de
+logopédie et de psychomotricité
 Loi du 11 avril 1991 sur l’enseignement secondaire
 supérieur
 Art. 71 al. 1 : subventions aux écoles privées
@@ -418,11 +420,10 @@ Loi du 21 novembre 1997 sur la formation des adultes
 (LFAd)
 Art. 6 al. 1 et art. 7 al. 1 : subventions pour la
 formation des adultes
-Loi du 16 juin 2010 sur le sport (LSport)
-Art. 5 : participation de l’Etat aux frais du sport
-scolaire facultatif
 
 616.11
+
+I
 
 AF
 
@@ -438,12 +439,11 @@ AF
 CI
 
 AF
-
-AF
-
 8
 
 Subventions – R
+
+460.1
 
 461.11
 480.1
@@ -456,8 +456,9 @@ Subventions – R
 
 514.2
 
-52.1
-
+Loi du 16 juin 2010 sur le sport (LSport)
+Art. 5 : participation de l’Etat aux frais du sport
+scolaire facultatif
 Art. 7 : participation de l’Etat aux frais d’écolage pour
 des jeunes sportifs appartenant à un cadre régional ou
 national
@@ -494,10 +495,10 @@ Art. 8 : subventions de l’Etat pour les frais de
 conservation des chalets d’alpage protégés
 Loi du 31 décembre 1913 sur la subvention des
 exercices de tir
-Art. 1 : subventions pour les exercices de tir
-…
 
 616.11
+
+AF
 
 CI
 AF
@@ -516,12 +517,11 @@ AF
 
 AF
 
-AF
-
 9
 
 Subventions – R
 
+52.1
 616.12
 
 741.1
@@ -531,8 +531,8 @@ Subventions – R
 
 780.1
 
-812.1
-
+Art. 1 : subventions pour les exercices de tir
+…
 Ordonnance du 10 octobre 2006 relative à diverses
 subventions de moindre importance
 Art. 1 : aides financières de moindre importance
@@ -567,9 +567,9 @@ communautés tarifaires intercantonales
 Art. 43 al. 1 : contributions financières pour
 l’acquisition de véhicules spéciaux pour le transport de
 personnes handicapées
-Loi du 18 décembre 2009 sur les eaux (LCEaux)
 
 616.11
+AF
 
 AF
 
@@ -595,6 +595,8 @@ AF
 
 Subventions – R
 
+812.1
+
 812.18
 821.0.1
 
@@ -603,6 +605,7 @@ Subventions – R
 
 831.0.1
 
+Loi du 18 décembre 2009 sur les eaux (LCEaux)
 Art. 16 al. 3 : indemnités pour les mesures prises
 par l’agriculture pour la protection des eaux
 I
@@ -657,7 +660,6 @@ I
 
 I
 CI
-
 11
 
 Subventions – R
