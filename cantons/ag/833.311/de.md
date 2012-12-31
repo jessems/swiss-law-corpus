@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "833.311"
 title: "Verordnung über die berufliche Vorsorge"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/833.311/versions/1137/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/833.311/versions/1538/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1006"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die berufliche Vorsorge
 
-Vom 19.12.1983 (Stand 01.01.2012)
+Vom 19.12.1983 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -37,35 +37,7 @@ beschliesst:
 
 <sup>2</sup> Die BVSA kann für die Berichterstattung die Verwendung bestimmter Formulare vorschreiben. \*
 
-###### § 4
-
-<sup>1</sup> Die BVSA erhebt für ihre Tätigkeit nach Massgabe des Aufwandes folgende Gebühren: \*
-
-- a) \* eine jährliche Grundgebühr für die Ausübung der Aufsicht bei einem Bruttovermögen (ohne Rückkaufswerte von Versicherungen)
-  -  bis Fr. 100'000.–
-  -  bis Fr. 500'000.–
-  -  bis Fr. 1'000'000.–
-  -  bis Fr. 5'000'000.–
-  -  bis Fr. 10'000'000.–
-  -  bis Fr. 15'000'000.–
-  -  über Fr. 15'000'000.–
-- a<sup>bis</sup>) \* sowie einen Zuschlag für Jahresprämien aus Versicherungsverhältnissen, welche die Einrichtung in eigenem Namen zu Gunsten ihrer Destinatärinnen und Destinatäre eingegangen ist,
-  -  bis Fr. 50'000.–
-  -  bis Fr. 100'000.–
-  -  über Fr. 100'000.–
-- b) \* Übernahme der Aufsicht
-- c) \* Registrierung
-- d) Änderung oder Löschung eines Registereintrages
-- e) Abgabe eines Registerauszuges
-- f) Genehmigung des Schlussberichtes
-- g) Aufhebung einer Vorsorgeeinrichtung
-- h) \* Aufwendungen für nicht angeschlossene Arbeitgeberinnen und Arbeitgeber
-- i) Urkundenänderung
-- k) Anordnung von Massnahmen zur Behebung von Mängeln
-- l) \* Zulassung von Firmen und Personen als Kontrollstellen und Expertinnen und Experten gemäss Art. 33 lit. d BVV 2[^4]
-- m) \* Reglementsprüfung
-- n) \* Wechsel zu einer anderen Aufsichtsbehörde
-- o) \* Mitwirkung bei Gesamt- oder Teilliquidationen
+###### § 4 \* …
 
 ###### § 5
 
@@ -109,6 +81,7 @@ Bd. 11 S. 127
 | 29.06.2011 | 01.01.2012 | § 2 Abs. 2 | geändert | 2011/4-05 |
 | 29.06.2011 | 01.01.2012 | § 3 Abs. 2 | geändert | 2011/4-05 |
 | 29.06.2011 | 01.01.2012 | § 4 Abs. 1 | geändert | 2011/4-05 |
+| 27.06.2012 | 01.01.2013 | § 4 | aufgehoben | 2012/5-08 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -123,6 +96,7 @@ Bd. 11 S. 127
 | § 2 Abs. 2 | 29.06.2011 | 01.01.2012 | geändert | 2011/4-05 |
 | § 3 Abs. 2 | 14.07.1999 | 01.09.1999 | eingefügt | 1999 S. 175 |
 | § 3 Abs. 2 | 29.06.2011 | 01.01.2012 | geändert | 2011/4-05 |
+| § 4 | 27.06.2012 | 01.01.2013 | aufgehoben | 2012/5-08 |
 | § 4 Abs. 1 | 14.07.1999 | 01.09.1999 | geändert | 1999 S. 175 |
 | § 4 Abs. 1 | 29.06.2011 | 01.01.2012 | geändert | 2011/4-05 |
 | § 4 Abs. 1, lit. a) | 14.07.1999 | 01.09.1999 | geändert | 1999 S. 175 |
@@ -138,4 +112,3 @@ Bd. 11 S. 127
 [^1]: SR 831.40
 [^2]: SAR 210.100
 [^3]: SAR 661.110
-[^4]: SR 831.441.1
