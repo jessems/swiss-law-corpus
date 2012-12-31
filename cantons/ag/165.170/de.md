@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.170"
 title: "Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen"
 lang: "de"
-version: "2001-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.170/versions/537/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.170/versions/1613/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über Spesen, Sitzungsgelder und übrige Entschädigungen
 
-Vom 14.03.2000 (Stand 01.04.2001)
+Vom 14.03.2000 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -54,7 +54,7 @@ beschliesst:
 
 <sup>2</sup> Für Präsidium und Aktuariat wird das Sitzungsgeld verdoppelt.
 
-<sup>3</sup> Der Regierungsrat, die Departementsleitung oder das Obergericht kann:
+<sup>3</sup> Der Regierungsrat, die Departementsleitung oder die Justizleitung kann: \*
 
 - a) für besonders anspruchsvolle oder zeitaufwendige Präsidien und Spezialfunktionen zusätzlich zum Sitzungsgeld eine Pauschalentschädigung bis zur Höhe des dreifachen Sitzungsgeldes festlegen;
 - b) für qualifizierte Fachkräfte an Stelle des Sitzungsgeldes eine Entschädigung nach Zeitaufwand und/oder branchenüblichen Ansätzen festlegen;
@@ -110,12 +110,14 @@ i.V. Meier
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 14.03.2000 | 01.04.2001 | Erlass | Erstfassung | 2001 S. 1 |
+| 06.12.2011 | 01.01.2013 | § 4 Abs. 3 | geändert | 2012/6-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.03.2000 | 01.04.2001 | Erstfassung | 2001 S. 1 |
+| § 4 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
 
 [^1]: AGS Bd. 2 S. 297; Bd. 6 S. 298; Bd. 7 S. 308; Bd. 8 S. 774; Bd. 10 S. 526; Bd. 12 S. 489
 [^2]: RRB vom 20. Dezember 2000 (AGS 2001 S. 4)
