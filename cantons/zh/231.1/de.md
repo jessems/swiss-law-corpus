@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/231.1-071.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/231.1-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -181,7 +181,7 @@ Das Gemeindeamt[^3] kann Aus- und Weiterbildungskurse für obligatorisch erklär
 
 <sup>1</sup> Wer ein ausgesetztes Kind unbekannter oder unsicherer Herkunft findet, macht der Polizei des Fundortes sofort Anzeige.
 
-<sup>2</sup> Diese benachrichtigt umgehend das Zivilstandsamt und den Gemeinderat des Fundortes und Letzterer die Vormundschaftsbehörde.
+<sup>2</sup> Diese benachrichtigt umgehend das Zivilstandsamt und den Gemeinderat des Fundortes und Letzterer die Kindes- und Erwachsenenschutzbehörde[^10].
 
 <sup>3</sup> Der Gemeinderat gibt dem Kind Familien- und Vorname, bestimmt dessen Geburtstermin und erteilt ihm das Gemeindebürgerrecht.
 
@@ -197,7 +197,7 @@ Das Gemeindeamt[^3] kann Aus- und Weiterbildungskurse für obligatorisch erklär
 
 <sup>1</sup> Für die Todesbescheinigung verwendet die Ärztin oder der Arzt das entsprechende Formular.
 
-<sup>2</sup> Das Zivilstandsamt übermittelt dem Bestattungsamt der letzen Wohnsitzgemeinde der oder des Verstorbenen eine Kopie der Todesbescheinigung, wenn die Person in einem Spital oder in einem Pflegeheim starb oder wenn es sich um einen Fall von § 20 handelt.
+<sup>2</sup> Das Zivilstandsamt übermittelt dem Bestattungsamt der letzten Wohnsitzgemeinde der oder des Verstorbenen eine Kopie der Todesbescheinigung, wenn die Person in einem Spital oder in einem Pflegeheim starb oder wenn es sich um einen Fall von § 20 handelt.
 
 ###### § 20 Tod einer unbekannten Person, aussergewöhnlicher Todesfall
 
@@ -233,7 +233,7 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 
 ###### § 24 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung[^10] durch den Bund auf den 1. Januar 2005 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung[^11] durch den Bund auf den 1. Januar 2005 in Kraft.
 
 <sup>2</sup> § 15 tritt mit Art. 22 und 43 Abs. 1–3 ZStV[^5] in Kraft.
 
@@ -247,7 +247,7 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 
 <sup>3</sup> Sämtliche Beschwerdeentscheide, die vor Inkrafttreten der Verordnungsänderung gefällt werden, sind unabhängig vom Datum ihrer Eröffnung oder dem Ablauf der Rechtsmittelfrist mit Rekurs bei der Direktion anzufechten.
 
-# Anhang[^11]
+# Anhang[^12]
 
 (§§ 1 und 21)
 
@@ -256,7 +256,7 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 | Name: | Sitz: | Beteiligte Gemeinden: |
 |---|---|---|
 | Affoltern | Affoltern a. A. | Aeugst a. A., Affoltern a. A., Bonstetten, Hausen a. A., Hedingen, Kappel a. A., Knonau, Maschwanden, Mettmenstetten, Obfelden, Ottenbach, Rifferswil, Stallikon und Wettswil a. A. |
-| Bauma | Bauma | Bäretswil, Bauma, Fischenthal, Sternenberg und Wila |
+| Bauma<sup>[^13]</sup> | Bauma | Bäretswil, Bauma, Fischenthal und Wila |
 | Bezirk Andelfingen | Kleinandelfingen | Adlikon, Andelfingen, Benken, Berg a. I., Buch a. I., Dachsen, Dorf, Feuerthalen, Flaach, Flurlingen, Henggart, Humlikon, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Oberstammheim, Ossingen, Rheinau, Thalheim a. d. Th., Trüllikon, Truttikon, Unterstammheim, Volken und Waltalingen |
 | Bülach | Bülach | Bachenbülach, Bülach, Eglisau, Embrach, Freienstein-Teufen, Glattfelden, Hochfelden, Höri, Hüntwangen, Lufingen, Oberembrach, Rafz, Rorbas, Wasterkingen, Wil, Winkel, Stadel und Weiach |
 | Dielsdorf | Dielsdorf | Bachs, Dielsdorf, Neerach, Niederglatt, Niederhasli, Niederweningen, Oberglatt, Oberweningen, Regensberg, Schleinikon, Schöfflisdorf und Steinmaur |
@@ -276,7 +276,7 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 | Volketswil | Volketswil | Greifensee, Schwerzenbach und Volketswil |
 | Wädenswil | Wädenswil | Hütten, Richterswil, Schönenberg und Wädenswil |
 | Wetzikon | Wetzikon | Gossau, Grüningen, Hinwil, Seegräben und Wetzikon |
-| Winterthur | Winterthur | Altikon, Bertschikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon an der Thur, Elsau, Hagenbuch, Hettlingen, Hofstetten, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell |
+| Winterthur<sup>[^14]</sup> | Winterthur | Altikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon an der Thur, Elsau, Hagenbuch, Hettlingen, Hofstetten, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell |
 | Zollikon | Zollikon | Zollikon |
 | Zürich | Zürich | Zürich |
 
@@ -289,7 +289,10 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 [^7]: LS 211.17.
 [^8]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
 [^9]: Aufgehoben durch RRB vom 24. November 2010 (OS 65, 1008; ABl 2010, 2666). In Kraft seit 1. Januar 2011.
-[^10]: Vom Bund genehmigt am 22. Dezember 2004.
-[^11]: Fassung gemäss RRB vom 7. Dezember 2010 (OS 65, 1014; ABl 2010, 2965). In Kraft seit 1. Januar 2011.
-[^12]: Eingefügt durch RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
-[^13]: Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
+[^10]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 601; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^11]: Vom Bund genehmigt am 22. Dezember 2004.
+[^12]: Fassung gemäss RRB vom 7. Dezember 2010 (OS 65, 1014; ABl 2010, 2965). In Kraft seit 1. Januar 2011.
+[^13]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^14]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^15]: Eingefügt durch RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
+[^16]: Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
