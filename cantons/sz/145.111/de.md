@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/83026/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/83028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16814"
 format: "pdf-layout"
 ---
@@ -197,9 +197,7 @@ Arbeitsfrei sind:
 
 <sup>2</sup> Die Mitarbeiterinnen und Mitarbeiter mit regelmässiger Teilzeitarbeit leisten den ihrem Beschäftigungsgrad entsprechenden Teil der jährlichen Soll-Arbeitszeit.
 
-###### § 17 Überstunden
-
-- a) Grundsätze
+###### § 17 Überstunden – a) Grundsätze
 
 <sup>1</sup> Als Überstunden zählt die Arbeitszeit, die auf schriftliche Anordnung der oder des Vorgesetzten über die persönliche Arbeitsverpflichtung hinaus geleistet wird.
 
@@ -325,7 +323,7 @@ Ferientage können nachbezogen werden, soweit Krankheits- oder Unfalltage währe
 
 <sup>4</sup> In besonderen Fällen, namentlich bei Naturereignissen, kann der Regierungsrat einem bestimmten Personenkreis für die erforderliche Dauer einen Kurzurlaub bewilligen.
 
-###### § 33 Dienstabwesenheit – a) Begriffe
+###### § 33[^4] Dienstabwesenheit – a) Begriffe
 
 Als Dienstabwesenheit werden anerkannt:
 
@@ -335,7 +333,7 @@ Als Dienstabwesenheit werden anerkannt:
 - d) Leiterkurse und Leitertätigkeit von «Jugend und Sport»;
 - e) freiwillige Dienstleistungen, sofern dafür ein Anspruch auf Erwerbsersatz besteht;
 - f) Kurse, Übungen und Rapporte ziviler Führungsstäbe;
-- g) Schadenwehrdienst.
+- g) Feuerwehrdienst.
 
 ###### § 34 b) Meldung
 
@@ -512,7 +510,7 @@ Die Mitarbeiterbeurteilung dient dazu,
 - a) Unterhalt durch Pflege und Erziehung für mindestens ein Kind;
 - b) Unterhaltsbeiträge an mindestens ein Kind.
 
-<sup>2</sup> Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem Gesetz über die Familienzulagen[^4] überein. Der Anspruch, der Unterhaltsbeiträge voraussetzt, entsteht nur, wenn diese insgesamt mindestens Fr. 6000.-- pro Kalenderjahr betragen.
+<sup>2</sup> Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem Gesetz über die Familienzulagen[^5] überein. Der Anspruch, der Unterhaltsbeiträge voraussetzt, entsteht nur, wenn diese insgesamt mindestens Fr. 6000.-- pro Kalenderjahr betragen.
 
 ###### § 55 b) Höhe
 
@@ -625,8 +623,7 @@ Wenn sich Mitarbeiterinnen und Mitarbeiter aus dienstlichen Gründen ausserhalb 
 
 | a) | Aussendienst je Halbtag | Fr. 5.-- |
 |---|---|---|
-
-- b) Hauptmahlzeit Fr. 25.--.
+| b) | Hauptmahlzeit | Fr. 25.--. |
 
 ###### § 72 Auswärtige Übernachtung
 
@@ -659,15 +656,15 @@ Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf eine angemessene Kleider
 
 ###### § 77 Übergangsbestimmung zur Änderung vom 3. Dezember 1991
 
-Die bis zum 31. Dezember 1991 anrechenbaren Dienstjahre werden nach demjenigen Recht berechnet, welches bis zum Inkrafttreten der Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 3. Dezember 1991[^5] Geltung hatte. Seither gelten als Dienstjahre zwölf Monate öffentlich-rechtlichen Dienstes beim Kanton.
+Die bis zum 31. Dezember 1991 anrechenbaren Dienstjahre werden nach demjenigen Recht berechnet, welches bis zum Inkrafttreten der Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 3. Dezember 1991[^6] Geltung hatte. Seither gelten als Dienstjahre zwölf Monate öffentlich-rechtlichen Dienstes beim Kanton.
 
 ###### § 78 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 3. Dezember 1991[^6] aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 3. Dezember 1991[^7] aufgehoben.
 
 ###### § 79 Änderung bisherigen Rechts
 
-- a) Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000:[^7]
+- a) Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000:[^8]
 
 | § 4 | Stellenplan |
 |---|---|
@@ -676,62 +673,61 @@ In Bezug auf den Stellenplan gelten die Bestimmungen der Personal- und Besoldung
 
 Abs. 2 wird aufgehoben.
 
-| § 5 | Anstellungsbehörde |
-|---|---|
+###### § 5 Anstellungsbehörde
 
-<sup>1</sup> In den Berufsfachschulen richtet sich die Zuständigkeit zur Anstellung nach der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung.[^8]
+<sup>1</sup> In den Berufsfachschulen richtet sich die Zuständigkeit zur Anstellung nach der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung.[^9]
 
 <sup>2</sup> In den Mittelschulen stellt der Regierungsrat den Rektor an. Die übrigen Mitglieder der Schulleitung bestimmt der Regierungsrat auf Vorschlag des Rektors. Der Rektor stellt die Lehrpersonen und die übrigen Mitarbeitenden im Rahmen der kantonalen Vorschriften an.
 
-- b) Reglement über die kantonalen Spezialdienste der Volksschule vom 14. Juni 2006:[^9]
+- b) Reglement über die kantonalen Spezialdienste der Volksschule vom 14. Juni 2006:[^10]
 
 § 10 Abs. 2
 
 <sup>2</sup> Anstellungsbehörde ist bis 30. Juni 2008 das Amt für Schuldienste, danach das Amt für Volksschulen und Sport.
 
-- c) Verordnung über die Gebühren und Entschädigungen für die amtliche Fleisch-
-
-kontrolle vom 16. Dezember 1997:[^10]
+- c) Verordnung über die Gebühren und Entschädigungen für die amtliche Fleischkontrolle vom 16. Dezember 1997:[^11]
 
 § 5 Nebenamtliche Fleischkontrolleure werden mit 120 Franken je Arbeitsstunde entlöhnt. Für die Benützung des Privatfahrzeuges erhalten sie 75 Rappen pro Kilometer.
 
 ###### § 80 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.[^11]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.[^12]
 
 <sup>2</sup> Sie wird zusammen mit dem Einreihungsplan im Anhang im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 # Anhang: Einreihung der Funktionen zu den Lohnklassen und Funktionskategorien
 
-Kaderlohnsystem[^12]
+Kaderlohnsystem[^13]
 
-| Kader- Allgemeine Verwaltung | Technik und Handwerk | Erziehung und Soziales Gerichte, Justiz und |  |
-|---|---|---|---|
+Kader- Allgemeine Verwaltung Technik und Handwerk Erziehung und Soziales Gerichte, Justiz und
+
 | lohnklasse |  |  | Polizei |
-| K11 Staatsschreiber |  | Kantons- und Verwal- |  |
-| Führungskraft I | Führungskraft I | tungsgerichtspräsident Führungskraft I |  |
-| K10 Führungskraft I | Führungskraft I | Führungskraft I |  |
-| K09 Führungskraft I | Führungskraft I | Gerichtspräsident Richter Führungskraft I |  |
-| K08 Führungskraft I | Führungskraft I | Richter Führungskraft I |  |
-| K07 Führungskraft I | Führungskraft I | Rektor Führungskraft I |  |
-| Führungskraft II | Führungskraft II | Führungskraft II |  |
-| K06 Führungskraft II | Führungskraft II | Rektor Führungskraft II |  |
-| K05 Führungskraft II | Führungskraft II | Rektor Führungskraft II |  |
-| K04 Führungskraft II | Führungskraft II | Schulleitungsmitglieder Führungskraft II |  |
-| Führungskraft III | Führungskraft III | Führungskraft III |  |
-| K03 Führungskraft III | Führungskraft III | Schulleitungsmitglieder Führungskraft III |  |
-| K02 Führungskraft III | Führungskraft III | Führungskraft III |  |
-| K01 Führungskraft III | Führungskraft III | Führungskraft III |  |
+|---|---|---|---|
+| K11 Staatsschreiber |  |  | Kantons- und Verwal- |
+| Führungskraft I | Führungskraft I |  | tungsgerichtspräsident Führungskraft I |
+| K10 Führungskraft I | Führungskraft I |  | Führungskraft I |
+| K09 Führungskraft I | Führungskraft I |  | Gerichtspräsident Richter Führungskraft I |
+| K08 Führungskraft I | Führungskraft I |  | Richter Führungskraft I |
+| K07 Führungskraft I | Führungskraft I | Rektor | Führungskraft I |
+| Führungskraft II | Führungskraft II |  | Führungskraft II |
+| K06 Führungskraft II | Führungskraft II | Rektor | Führungskraft II |
+| K05 Führungskraft II | Führungskraft II | Rektor | Führungskraft II |
+| K04 Führungskraft II | Führungskraft II | Schulleitungsmitglieder | Führungskraft II |
+| Führungskraft III | Führungskraft III |  | Führungskraft III |
+| K03 Führungskraft III | Führungskraft III | Schulleitungsmitglieder | Führungskraft III |
+| K02 Führungskraft III | Führungskraft III |  | Führungskraft III |
+| K01 Führungskraft III | Führungskraft III |  | Führungskraft III |
 
-Allgemeines Lohnsystem[^13]
+Allgemeines Lohnsystem[^14]
 
-| Lohn- Allgemeine Verwaltung | Technik und Handwerk | Erziehung und Soziales Gerichte, Justiz und |
-|---|---|---|
+Lohn- Allgemeine Verwaltung Technik und Handwerk Erziehung und Soziales Gerichte, Justiz und
+
 | klasse |  | Polizei |
+|---|---|---|
 | 29 Wiss. Fachspezialist | Techn. Fachspezialist |  |
 | 28 Wiss. Fachspezialist | Techn. Fachspezialist |  |
-| 27 Wiss. Fachspezialist Techn. Fachspezialist |  | Richter Leitender Staatsanwalt |
-| 26 Wiss. Fachspezialist Techn. Fachspezialist |  | Richter Leitender Staatsanwalt |
+| 27 Wiss. Fachspezialist | Techn. Fachspezialist | Richter Leitender Staatsanwalt |
+| 26 Wiss. Fachspezialist | Techn. Fachspezialist | Richter Leitender Staatsanwalt |
 | 25 Wissenschaftlicher | Techn. Fachspezialist | Staatsanwalt |
 | Sachbearbeiter Chefrevisor |  |  |
 | 24 Chefrevisor | Techn. Spezialist | Staatsanwalt |
@@ -835,16 +831,17 @@ Angestellter Equipenchef Hauswirtschaftl. Angestellter
 | 1 Bürohilfe | Techn. Gehilfe Betriebsgehilfe Baugehilfe Forst-/Landwirtschaftl. Gehilfe Hauswirtschaftl. Gehilfe |
 |---|---|
 
-[^1]: GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1) und 26. Mai 2010 (GS 22-104).
+[^1]: GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1), vom 26. Mai 2010 (GS 22-104) und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69d).
 [^2]: SRSZ 145.110.
 [^3]: SR 832.20.
-[^4]: SRSZ 370.100.
-[^5]: GS 19-624.
-[^6]: GS 18-175.
-[^7]: SRSZ 145.112; GS 19-624.
-[^8]: SRSZ 622.110.
-[^9]: SRSZ 614.211; GS 21-76.
-[^10]: SRSZ 582.312; GS 19-270.
-[^11]: Abl 2007 2387. Änderungen vom 19. Februar 2008 sind am 1. Januar 2008 und vom 26. Mai 2010 am 1. Januar 2011 (Abl 2010 1222) in Kraft getreten.
-[^12]: Fassung vom 26. Mai 2010.
+[^4]: Bst. g in der Fassung vom 26. März 2013.
+[^5]: SRSZ 370.100.
+[^6]: GS 19-624.
+[^7]: GS 18-175.
+[^8]: SRSZ 145.112; GS 19-624.
+[^9]: SRSZ 622.110.
+[^10]: SRSZ 614.211; GS 21-76.
+[^11]: SRSZ 582.312; GS 19-270.
+[^12]: Abl 2007 2387. Änderungen vom 19. Februar 2008 sind am 1. Januar 2008, vom 26. Mai 2010 am 1. Januar 2011 (Abl 2010 1222) und vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812) in Kraft getreten.
 [^13]: Fassung vom 26. Mai 2010.
+[^14]: Fassung vom 26. Mai 2010.
