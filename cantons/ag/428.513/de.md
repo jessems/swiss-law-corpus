@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2012-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/1429/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/1686/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die integrative Schulung von Kindern und Jugendlichen mit Be
 
 (V Sonderschulung)
 
-Vom 08.11.2006 (Stand 01.08.2012)
+Vom 08.11.2006 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -177,7 +177,7 @@ beschliesst:
 
 <sup>1</sup> Die Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen entscheidet über die Zuweisung in einen Tagessonderkindergarten oder in eine Tagessonderschule.
 
-<sup>2</sup> Die Schulpflege am zivilrechtlichen Wohnsitz des Kinds oder Jugendlichen entscheidet mit dem Einverständnis der Inhaber der elterlichen Sorge über die Zuweisung in einen stationären Sonderkindergarten oder in eine stationäre Sonderschule. Unterbringungen gegen den Willen der Inhaber der elterlichen Sorge erfolgen nach den Bestimmungen des Kindsschutzrechts durch die Vormundschaftsbehörden.
+<sup>2</sup> Die Schulpflege am zivilrechtlichen Wohnsitz des Kinds oder Jugendlichen entscheidet mit dem Einverständnis der Inhaber der elterlichen Sorge über die Zuweisung in einen stationären Sonderkindergarten oder in eine stationäre Sonderschule. Unterbringungen gegen den Willen der Inhaber der elterlichen Sorge erfolgen nach den Bestimmungen des Kindsschutzrechts durch die Kindes- und Erwachsenenschutzbehörde. \*
 
 <sup>3</sup> Bei ausserkantonalen Platzierungen ist die zuweisende Behörde zuständig für das rechtzeitige Einholen der erforderlichen Bewilligung des Departements Bildung, Kultur und Sport. \*
 
@@ -350,7 +350,7 @@ beschliesst:
 
 <sup>1</sup> Beim Sprachheilunterricht werden die notwendigen Transportkosten im Sinne von § 53 Abs. 4 lit. c des Schulgesetzes von den Gemeinden ab dem Kindergarten übernommen.
 
-<sup>1<sup>bis</sup></sup> Bei heilpädagogischer Früherziehung, die in den Räumlichkeiten des Früherziehungsdiensts durchgeführt wird, werden den Eltern die notwendigen Transportkosten vom Departement Bildung, Kultur und Sport vergütet. Die Modalitäten des Transports und der Kostenersatz werden vom Früherziehungsdienst festgelegt. Kommt keine Einigung zustande, erlässt das Departement eine Verfügung. \*
+<sup>1<sup>bis</sup></sup> Bei heilpädagogischer Früherziehung sowie bei Logopädie für Säuglinge und Kleinkinder, die in den Räumlichkeiten des Früherziehungsdiensts beziehungsweise der Durchführungsstelle von Logopädie für Säuglinge und Kleinkinder stattfinden, werden den Eltern die notwendigen Transportkosten vom Departement Bildung, Kultur und Sport vergütet. Die Modalitäten des Transports und der Kostenersatz werden vom Früherziehungsdienst beziehungsweise von der Durchführungsstelle festgelegt. Kommt keine Einigung zustande, erlässt das Departement eine Verfügung. \*
 
 <sup>2</sup> Bei den übrigen besonderen Förder- und Stützmassnahmen tragen die Eltern allfällige Transportkosten.
 
@@ -514,6 +514,8 @@ Dr. Grünenfelder
 | 27.04.2011 | 01.08.2011 | § 38 Abs. 2, lit. c) | geändert | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 38 Abs. 4 | geändert | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 45 | aufgehoben | 2011/3-22 |
+| 30.05.2012 | 01.01.2013 | § 16 Abs. 2 | geändert | 2012/6-07 |
+| 27.06.2012 | 01.01.2013 | § 36 Abs. 1<sup>bis</sup> | geändert | 2012/7-16 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -556,6 +558,7 @@ Dr. Grünenfelder
 | § 15 Abs. 1, lit. b) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 15 Abs. 1, lit. c) | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 15 Abs. 2 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
+| § 16 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 16 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 17 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 475 |
 | § 17 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
@@ -579,6 +582,7 @@ Dr. Grünenfelder
 | § 33 Abs. 2 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 33 Abs. 2<sup>bis</sup> | 27.04.2011 | 01.08.2012 | eingefügt | 2011/3-22 |
 | § 36 Abs. 1<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
+| § 36 Abs. 1<sup>bis</sup> | 27.06.2012 | 01.01.2013 | geändert | 2012/7-16 |
 | § 37 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 37 Abs. 1, lit. e) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 38 Abs. 2, lit. c) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
