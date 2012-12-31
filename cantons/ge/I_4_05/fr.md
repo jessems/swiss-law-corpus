@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173199/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/173200/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
@@ -538,10 +538,10 @@ responsables.(30)
 Art. 35 Sûretés
 1 Les immeubles admis au bénéfice de la présente loi sont grevés des restrictions de droit public (art. 962 du code civil) prévues par la présente loi et son règlement d’application;
 mention en est faite au registre foncier.
-2 Les créances de l’Etat de Genève pour inexécution des restrictions de droit public sont au bénéfice d’une hypothèque légale assimilée à celle prévue à l’article 160, alinéa 1, lettre d,
-chiffre 3, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. Cette hypothèque prend naissance sans inscription dès l’exigibilité
-des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80%, respectivement 95% dans les cas d’application de
-l’article 17, alinéa 3, de la valeur de l’immeuble, à dire d’expert. Elle peut être inscrite au registre foncier à titre déclaratif. (39)
+2 Les créances de l'Etat de Genève pour inexécution des restrictions de droit public sont au bénéfice d'une hypothèque légale assimilée à celle prévue à l'article 147, alinéa 1, lettre d,
+chiffre 3, de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. Cette hypothèque prend naissance sans inscription dès l'exigibilité
+des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80%, respectivement 95% dans les cas d'application de
+l'article 17, alinéa 3, de la valeur de l'immeuble, à dire d'expert. Elle peut être inscrite au registre foncier à titre déclaratif. (40)
 3 Le Conseil d’Etat peut renoncer à l’inscription de l’hypothèque légale visée à l’alinéa 2 pour des immeubles propriété de collectivités publiques. (25)
 Art. 36(35) Recouvrement
 Le recouvrement des impôts, subventions, créances et amendes prévus par l'article 34, s'effectue selon le mode fixé à l'article 36 de la loi relative à la perception et aux garanties des
@@ -820,6 +820,7 @@ n.t. : 14F/1
 37. n. : 2A; n.t. : chap. II, 2
 38. n.t. : 31C/1a
 39. n.t. : 35/2, 44/5, 46/1
+40. n.t. : 35/2
 
 30.08.2001 27.10.2001
 
@@ -836,3 +837,4 @@ n.t. : 14F/1
 14.05.2009 31.10.2009
 27.09.2009 01.01.2010
 28.11.2010 01.01.2011
+11.10.2012 01.01.2013
