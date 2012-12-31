@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente i requisiti per l'omologazione di medicamenti (Ordinanza per l'omologazione di medicamenti, OOMed)"
 short: "OOMed"
 lang: "it"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20061001-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ Ordinanza
 dell’Istituto svizzero per gli agenti terapeutici
 concernente i requisiti per l’omologazione di medicamenti
 (Ordinanza per l’omologazione di medicamenti, OOMed)
-del 9 novembre 2001 (Stato 12 settembre 2006)
+del 9 novembre 2001 (Stato 1° gennaio 2013)
 
-L’Istituto svizzero per gli agenti terapeutici (Istituto),
+Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 visti gli articoli 11 capoverso 3, 17 capoverso 2 e 60 della legge del
 15 dicembre 20001 sugli agenti terapeutici (LATer);
 visto l’articolo 6 dell’ordinanza del 28 settembre 20012 concernente
@@ -57,13 +57,13 @@ RS 812.216
 3
 RS 946.51
 4
-Nuovo testo giusta il n. I dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 22 giu. 2006, in vigore dal
+1° ott. 2006 (RU 2006 3587).
 5
 RS 812.212.24
 6
-Introdotto dal n. I dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
+Introdotto dal n. I dell’O del Consiglio dell’Istituto del 22 giu. 2006, in vigore dal
+1° ott. 2006 (RU 2006 3587).
 
 1
 
@@ -414,8 +414,8 @@ b.
 che le analisi sull’animale sono state compiute nei limiti posti dalle prescrizioni e dalle raccomandazioni pertinenti per la protezione degli animali
 impiegati e per la garanzia dei risultati di analisi ineccepibili;
 
-Nuovo testo giusta il n. I dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 22 giu. 2006, in vigore dal
+1° ott. 2006 (RU 2006 3587).
 RS 812.212.27
 
 5
@@ -464,7 +464,36 @@ cui all’allegato 2.
 3 La dichiarazione delle sostanze ausiliarie farmaceutiche avviene conformemente
 
 all’allegato 3.
+Art. 12a12
+
+Designazione e aspetto in caso di rischio di confusione
+
+Se sussiste il rischio che medicamenti con designazione o aspetto simili vengano
+confusi e che questa confusione possa avere gravi conseguenze, l’Istituto ordina
+provvedimenti adeguati, segnatamente l’impiego di lettere maiuscole in una parte
+della designazione («Tall Man Letter») oppure la modifica della designazione o
+dell’aspetto grafico.
+
+9
+10
+11
+12
+
+6
+
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 22 giu. 2006, in vigore dal 1°
+ott. 2006 (RU 2006 3587).
+RS 812.212.24
+Introdotto dal n. I dell’O del Consiglio dell’Istituto del 22 giu. 2006, in vigore dal
+1° ott. 2006 (RU 2006 3587).
+Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
+1° gen. 2013 (RU 2012 5651).
+
+Ordinanza per l’omologazione di medicamenti
+
 Art. 13
+
+812.212.22
 
 Informazione professionale sui medicamenti per uso umano
 
@@ -478,24 +507,7 @@ adeguato.
 3 L’Istituto può designare medicamenti o gruppi di medicamenti per i quali non è
 
 necessaria un’informazione professionale sul medicamento.
-
-9
-10
-11
-
-6
-
-Nuovo testo giusta il n. I dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
-RS 812.212.24
-Introdotto dal n. I dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
-
-Ordinanza per l’omologazione di medicamenti
-
 Art. 14
-
-812.212.22
 
 Informazione sui medicamenti per uso umano destinata ai pazienti
 
@@ -536,6 +548,12 @@ I testi e le forme grafiche dell’informazione professionale sul medicamento e
 dell’informazione destinata ai pazienti nonché le loro modifiche e aggiunte vanno
 trasmessi all’Istituto in forma elettronica nel formato da esso stabilito.
 
+7
+
+812.212.22
+
+Sostanze terapeutiche
+
 Sezione 5: Liberazione ufficiale delle partite
 Art. 18
 
@@ -554,12 +572,6 @@ i vaccini;
 c.
 
 i sieri di origine animale per l’applicazione sull’uomo.
-
-7
-
-812.212.22
-
-Sostanze terapeutiche
 
 2 L’Istituto può sottoporre altri prodotti alla liberazione ufficiale delle partite, se
 
@@ -601,28 +613,21 @@ commercio di una partita liberata per lo smercio dall’Istituto.
 
 nologici per uso umano smerciato in Svizzera.
 
-Sezione 5a:12 Modifiche secondo gli art. 10–12 OM
-Art. 22a
-La definizione delle modifiche soggette ad autorizzazione secondo l’articolo 10
-capoverso 3 dell’ordinanza del 17 ottobre 2001 13 sui medicamenti (OM), delle
-modifiche soggette all’obbligo di notificazione secondo l’articolo 11 capoverso 3,
-nonché i cambiamenti principali che richiedono una nuova omologazione si trova
-negli allegati 7–9.
-
-12
-13
-
 8
-
-Introdotta dal n. I dell’O dell’Istituto svizzero per gli agenti terapeutici del 12 set. 2002,
-in vigore dal 1° nov. 2002 (RU 2002 3660).
-RS 812.212.21
 
 Ordinanza per l’omologazione di medicamenti
 
 812.212.22
 
-Sezione 6: Disposizioni transitorie e finali14
+Sezione 5a:13 Modifiche secondo gli art. 10–12 OM
+Art. 22a
+La definizione delle modifiche soggette ad autorizzazione secondo l’articolo 10
+capoverso 3 dell’ordinanza del 17 ottobre 2001 14 sui medicamenti (OM), delle
+modifiche soggette all’obbligo di notificazione secondo l’articolo 11 capoverso 3,
+nonché i cambiamenti principali che richiedono una nuova omologazione si trova
+negli allegati 7–9.
+
+Sezione 6: Disposizioni transitorie e finali15
 Art. 23
 
 Ispezioni
@@ -632,72 +637,46 @@ Ispezioni
 ritiene necessario.
 2 L’esecuzione di ispezioni all’estero e le competenze degli ispettori sono rette dagli
 
-articoli 42 capoversi 2 e 3 e 43 dell’ordinanza del 17 ottobre 200115 sull’autorizzazione dei medicamenti.
-Art. 23a16
+articoli 42 capoversi 2 e 3 e 43 dell’ordinanza del 17 ottobre 200116 sull’autorizzazione dei medicamenti.
+Art. 23a17
+Art. 23b18
 
-Disposizione transitoria
+Disposizione transitoria relativa alla modifica del 7 settembre 2012
 
-1 Durante il periodo di transizione di cui all’articolo 95 capoverso 1 della LATer,
+1 In casi giustificati, l’Istituto può concedere su domanda un termine transitorio per
 
-chiunque chieda la prima omologazione per un medicamento registrato dall’Ufficio
-intercantonale di controllo dei medicamenti o dall’Ufficio federale della sanità
-pubblica, deve presentare, prima della scadenza della registrazione, oltre ai dati e alle
-prove richiesti per una proroga secondo l’articolo 9 capoverso 2 dell’OM17, anche i
-dati e le prove richiesti dai nuovi requisiti introdotti dalla LATer e dalle relative
-disposizioni d’esecuzione.
-2 Per i medicamenti per uso umano, l’Istituto riscuote i seguenti emolumenti:
+l’attuazione dei nuovi requisiti introdotti con la modifica del 7 settembre 2012, a
+condizione che la domanda di omologazione si basi sui documenti dell’omologazione
+di un altro medicamento omologato dall’Istituto.
+2 Le domande di modifica necessarie per attuare i nuovi requisiti del 7 settembre 2012
 
-a.
+devono essere presentate all’Istituto entro il 31 dicembre 2013 per i medicamenti per
+uso umano per via parenterale ed entro il 31 dicembre 2014 per gli altri medicamenti.
+Art. 24
 
-500 franchi per l’esame dei dati e delle prove di cui all’articolo 9 capoverso 2
-dell’OM;
+Entrata in vigore
 
-b.
+La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-200 franchi per l’esame degli elementi d’imballaggio;
-
-c.
-
-300 franchi per l’esame dell’informazione ai pazienti;
-
-d.
-
-500 franchi per l’esame dell’informazione professionale sui medicamenti
-generici;
-
-e.
-
-800 franchi per l’esame dell’informazione professionale sui preparati originali.
-
-3 Per i medicamenti per uso animale, l’Istituto riscuote i seguenti emolumenti:
-
+13
 14
 15
 16
 17
 
-a.
+18
 
-250 franchi per l’esame dei dati e delle prove di cui all’articolo 9 capoverso 2
-dell’OM;
-
-b.
-
-100 franchi per l’esame degli elementi d’imballaggio;
-
-c.
-
-250 franchi per l’esame dell’informazione professionale sui medicamenti
-generici rika;
-
-d.
-
-400 franchi per l’esame dell’informazione professionale sui preparati originali.
-
-Nuovo testo giusta il n. I dell’O dell’Istituto del 3 giu. 2002 (RU 2002 2502).
-RS 812.212.1
-Introdotto dal n. I dell’O dell’Istituto del 3 giu. 2002 (RU 2002 2502).
+Introdotta dal n. I dell’O del Consiglio dell’Istituto del 12 set. 2002, in vigore dal
+1° nov. 2002 (RU 2002 3660).
 RS 812.212.21
+Nuovo testo giusta il n. I dell’O dell’Istituto del 3 giu. 2002, in vigore il 1° lug. 2002
+(RU 2002 2502).
+RS 812.212.1
+Introdotto dal n. I dell’O dell’Istituto del 3 giu. 2002 (RU 2002 2502). Abrogato dal n. I
+dell’O del Consiglio dell’Istituto del 7 set. 2012, con effetto dal 1° gen. 2013
+(RU 2012 5651).
+Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
+1° gen. 2013 (RU 2012 5651).
 
 9
 
@@ -705,26 +684,6 @@ RS 812.212.21
 
 Sostanze terapeutiche
 
-4 I nuovi requisiti sui testi sui contenitori e sulle confezioni nonché sulle informazioni
-
-destinate ai pazienti e ai professionisti vanno eseguiti entro un anno dall’entrata in
-vigore della modifica del 22 giugno 2006.18
-Art. 24
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2002.
-
-18
-
-10
-
-Introdotto dal n. I dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
-
-Ordinanza per l’omologazione di medicamenti
-
-812.212.22
 Allegato 119
 (art. 12 cpv. 1)
 
@@ -733,112 +692,220 @@ Dati e testi apposti su contenitori e confezioni
 
 Requisiti generali
 
-1 Sul contenitore destinato alla dispensazione (barattolo, bottiglia, ampolla, iniettore,
+1 Sul contenitore destinato alla dispensazione (barattolo, bottiglia, tubetto di pomata,
 
-tubetto di pomata, tubetti per pastiglie, blister sfilabili, blister a pressione ecc.) devono
-figurare:
+tubetti per pastiglie ecc.) devono figurare:
 a.
 
-la designazione, se necessario indicando la posologia; la forma farmaceutica e
-la quantità del contenuto della singola confezione; in caso di medicamenti per
-uso veterinario la specie animale cui è destinato o l’indicazione «ad us. vet.»
-come distinzione rispetto ai medicamenti per uso umano nonché
-all’occorrenza il periodo d’attesa;
+per i medicamenti per uso umano, la designazione, se necessario indicando la
+posologia, la forma farmaceutica e la quantità del contenuto della confezione
+singola;
 
 b.
 
-il tipo e la quantità di principi attivi; inoltre, l’Istituto può esigere che una
-sostanza sia dichiarata con una determinata designazione;
+per i medicamenti per uso veterinario, oltre i dati di cui alla lettera a, la specie
+animale cui sono destinati e l’indicazione «ad. us. vet.» nonché all’occorrenza
+il periodo d’attesa;
 
 c.
+
+il tipo e la quantità di principi attivi; la concentrazione deve essere indicata in
+unità di misura riconosciute a livello internazionale, per esempio in milligrammi per millilitro; si deve rinunciare a indicare la concentrazione in percentuale, a meno che sia necessario, per esempio, per i medicamenti complementari; l’Istituto può esigere che un principio attivo sia dichiarato con una
+determinata designazione;
+
+d.
 
 il titolare dell’omologazione (ragione sociale e sede secondo l’estratto del
 registro di commercio);
 
-d.
+e.
 
 il contrassegno per ogni serie di produzione (numero della partita);
 
-e.
-
-dati medici indispensabili per l’uso (istruzioni per l’uso, avvertenze, termine
-d’attesa ecc.);
-
 f.
 
-la data di scadenza aperta, le indicazioni per la conservazione (indicazione
-concernente il deposito) e, se necessario, il termine di consumo una volta
-aperta la confezione;
+i dati medici indispensabili per l’uso (istruzioni per l’uso, avvertenze, termine
+d’attesa, ecc.);
 
 g.
 
-il numero dell’omologazione;
+la data di scadenza aperta;
 
 h.
+
+le indicazioni per la conservazione (indicazione concernente il deposito) e, se
+necessario, il termine di consumo una volta aperta la confezione;
+
+i.
+
+il numero dell’omologazione;
+
+j.
 
 l’avvertenza per i bambini nonché l’indicazione per osservare il foglietto
 illustrativo.
 
 2 Con l’autorizzazione dell’Istituto, in via eccezionale si può rinunciare ai dati di cui
 
-alle lettere b, c, e, f, g e h nel caso in cui per motivi tecnici la menzione di tutti i dati
-non sia possibile (p. es. su piccole ampolle); questo si applica anche all’indicazione
-del periodo d’attesa conformemente alla lettera a.
-3 Se esiste una confezione esterna (p. es. una scatola pieghevole) essa deve recare,
+al capoverso 1 lettere c, d, f, h, i e j nel caso in cui per motivi tecnici la menzione di
+tutti i dati non sia possibile (p. es. su piccoli contenitori); questo si applica anche
+all’indicazione del periodo d’attesa secondo la lettera b.
+
+19
+
+10
+
+Aggiornato dai n. II cpv. 3 delle O del Consiglio dell’Istituto del 22 giu. 2006
+(RU 2006 3587) e dal n. II cpv. 2 dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore
+dal 1° gen. 2013 (RU 2012 5651).
+
+Ordinanza per l’omologazione di medicamenti
+
+812.212.22
+
+3 Se esiste una confezione esterna (p. es. una scatola pieghevole), essa deve recare,
+
 indipendentemente dal tipo di recipiente, tutti i dati di cui al capoverso 1. In questi
-casi si può rinunciare a menzionare il numero dell’omologazione sul contenitore.
-4 Sono ammessi ulteriori dati o illustrazioni soltanto se sono in rapporto diretto con
+casi, si può rinunciare a menzionare il numero dell’omologazione sul contenitore.
+4 Sulla confezione esterna di medicamenti per uso umano, che contengono fino a tre
+
+principi attivi, devono figurare i nomi dei principi attivi con la denominazione
+comune internazionale (INN) direttamente sotto la denominazione commerciale, nel
+caso dei generici prima del nome commerciale o della ragione sociale. In casi giustificati, l’Istituto può autorizzare deroghe per i generici. Inoltre sono fatte salve le
+deroghe autorizzate dall’Istituto per i medicamenti complementari e fitoterapeutici
+nonché per i medicamenti che contengono una combinazione di principi attivi complementari o fitoterapeutici e di altro tipo.
+5 I caratteri impiegati per indicare i principi attivi devono essere grandi almeno la
+
+metà rispetto a quelli impiegati per indicare il nome commerciale o la ragione sociale.
+6 Sulla confezione esterna di medicamenti per uso umano i caratteri impiegati per
+
+indicare il dosaggio devono essere grandi almeno il doppio rispetto a quelli impiegati
+per indicare le quantità contenute nella singola confezione e grandi almeno quanto
+quelli impiegati per indicare i principi attivi. L’indicazione del dosaggio e quella della
+quantità contenuta nella singola confezione non possono essere adiacenti.
+7 Sul blister a pressione («blister») devono almeno figurare la designazione, la data di
+
+scadenza, il numero della partita e, quando sono autorizzati più dosaggi, i dosaggi.
+8 Sono ammessi ulteriori dati o illustrazioni soltanto se sono in rapporto diretto con
 
 l’uso dei medicamenti, sono importanti per l’informazione sulla salute e non sono in
 conflitto con i dati degli allegati 4, 5.1, 5.2, 5.3 e 6.
 
-19
-
-Aggiornato dal n. II cpv. 3 dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
-
-11
-
-812.212.22
-
 2
-
-Sostanze terapeutiche
 
 Requisiti speciali
 
-1 Si deve indicare il titolare dell’omologazione con «titolare dell’omologazione:» o
+1 Si deve indicare il titolare dell’omologazione con «titolare dell’omologazione:». Se
 
-«distribuito da:» oppure «distribuzione:». L’indicazione supplementare del fabbricante è facoltativa. Se il titolare dell’omologazione desidera indicare il fabbricante,
-deve indicarlo in modo chiaro precisando il suo statuto («fabbricante:» o «fabbricato
-da:» oppure «fabbricazione:»). Se tutte le fasi di fabbricazione (inclusi i controlli della
-qualità) sono eseguite dalla stessa ditta, questa può figurare come fabbricante. Se le
-fasi di fabbricazione sono eseguite da diverse ditte, solo la ditta che ha rilasciato il
-certificato dei lotti può essere indicata come fabbricante.
-2 Se
+per motivi di spazio non è possibile apporre questa designazione, si deve utilizzare
+l’abbreviazione «tit. omol.».
+2 L’indicazione sul fabbricante è facoltativa. Se il titolare dell’omologazione desidera
+
+indicare il fabbricante, deve indicarlo in modo chiaro precisando il suo statuto
+(«fabbricante:» o «fabbricato da:» oppure «fabbricazione:»). Se tutte le fasi di fabbricazione (inclusi i controlli della qualità) sono eseguite dalla stessa ditta, questa può
+figurare come fabbricante. Se le fasi di fabbricazione sono eseguite da diverse ditte,
+solo la ditta che ha rilasciato il certificato dei lotti può essere indicata come fabbricante.
+3 Se
 
 il titolare dell’omologazione e il fabbricante sono identici e il titolare
-dell’omologazione desidera indicare il fabbricante, deve indicarlo nel modo corrispondente («titolare dell’omologazione e fabbricante:» o «distribuito e fabbricato
-da:» oppure «distribuzione e fabbricazione:»).
+dell’omologazione desidera indicare il fabbricante, deve indicarlo nel modo corrispondente («titolare dell’omologazione e fabbricante:»).
 
-3 Nel caso in cui per motivi tecnici non sia possibile apporre i dati completi sui
+4 Nel caso in cui per motivi tecnici non sia possibile apporre i dati completi sui
 
 contenitori destinati alla dispensazione ai pazienti, occorre prevedere una confezione
 esterna (p. es. una scatola pieghevole) recante tutti i dati conformemente al numero 1
 capoverso 1.
-4 Non sono ammesse etichette facilmente staccabili o etichette perforate dalle quali si
+11
 
-possono staccare parti dei dati richiesti conformemente al numero 1 capoverso 1.
-5 Le confezioni che contengono una quantità di medicamenti destinata alla dispensa-
+812.212.22
 
-zione a più pazienti devono essere composte di confezioni separate. Sono escluse da
+Sostanze terapeutiche
+
+5 Non sono ammesse etichette facilmente staccabili o etichette perforate dalle quali si
+
+possono staccare parti dei dati richiesti conformemente al numero 1 al capoverso 1.
+6 Le confezioni che contengono una quantità di medicamenti destinata alla dispen-
+
+sazione a più pazienti devono essere composte di confezioni separate. Sono escluse da
 questa disposizione le confezioni che sono destinate esclusivamente agli ospedali e
 alle farmacie veterinarie private. Le confezioni separate devono soddisfare i requisiti
-conformemente ai numeri 1 e 2 capoverso 4. I medicamenti per uso veterinario per i
+conformemente ai numeri 1 e 2 capoverso 5. I medicamenti per uso veterinario per i
 quali, per il trattamento di un animale, non esiste alcuna unità più piccola omologata,
-devono adempire i requisiti di cui ai numeri 1 lettere a, c, e, f e 2 capoverso 4.
+devono adempire i requisiti di cui ai numeri 1 lettere a, b, d, f, g e 2 capoverso 5.
+
+2bis
+
+Requisiti speciali per i medicamenti per uso umano per via
+parenterale
+
+1 Sulle etichette di medicamenti per uso umano per via parenterale devono figurare
+
+almeno:
+a.
+
+la designazione;
+
+b.
+
+la via di somministrazione (abbreviata i.v., s.c. ecc.);
+
+c.
+
+il volume globale;
+
+d.
+
+la data di scadenza;
+
+e.
+
+il numero della partita.
+
+2 Per i medicamenti che non contengono più di due principi attivi, devono figurare,
+
+oltre ai dati di cui al capoverso 1, almeno:
+a.
+
+l’INN dei principi attivi;
+
+b.
+
+la quantità totale del principio attivo o dei principi attivi; e
+
+c.
+
+la concentrazione.
+
+3 Il nome del titolare dell’omologazione e le indicazioni per la conservazione, sempre
+
+che questa non deroghi alla norma (15–25°C), devono figurare solo se non compromettono la leggibilità dei dati e all’occorrenza del codice d’identificazione. Per i
+parenterali destinati all’uso negli ospedali si rinuncia in linea di massima
+all’indicazione di osservare il foglietto illustrativo.
+4 I dati apposti sull’etichetta devono essere ben leggibili. In particolare, i caratteri
+devono essere almeno di 1,4 mm e senza grazie. I dati che figurano su una riga devono
+essere ben leggibili senza dover girare il contenitore. I dati non possono essere
+stampati direttamente sul contenitore.
+5 L’Istituto può autorizzare deroghe alle disposizioni dei capoversi 1 a 4 se:
+
+12
+
+a.
+
+si tratta di medicamenti complementari e fitoterapeutici;
+
+b.
+
+l’approvvigionamento di medicamenti importanti è a rischio; oppure
+
+c.
+
+è necessario per motivi di leggibilità.
+
+Ordinanza per l’omologazione di medicamenti
 
 3
+
+812.212.22
 
 Caratterizzazione della categoria di dispensazione
 
@@ -849,11 +916,12 @@ esterna o, in sua assenza, sul contenitore.
 
 zione separata.
 
-12
-
-Ordinanza per l’omologazione di medicamenti
+13
 
 812.212.22
+
+Sostanze terapeutiche
+
 Allegato 1a20
 (art. 12 cpv. 1bis)
 
@@ -861,21 +929,23 @@ Dati e testi apposti su contenitori e confezione di medicamenti
 omeopatici e antroposofici senza indicazione
 1
 
-Requisiti
+Requisiti generali
 
-1 Sul contenitore (barattolo, bottiglia, ampolla, tubetto di pomata, ecc.) e sulle con-
-
-fezioni (scatola pieghevole, ecc.) destinati alla dispensazione devono figurare:
+Sul contenitore (barattolo, bottiglia, ampolla, tubetto di pomata, ecc.) e sulle confezioni (scatola pieghevole, ecc.) destinati alla dispensazione devono figurare:
 
 20
+
 21
+
+14
 
 a.
 
 la designazione, che deve soddisfare i seguenti criteri:
 1. per i rimedi unitari si deve utilizzare esclusivamente il nome del principio attivo in uso nel relativo settore (nomenclatura secondo la letteratura
-specialistica riconosciuta sull’omeopatia e o sulla medicina antroposofica con, se non è identica, tra parentesi la designazione secondo la HAB,
-la Ph.F. o la Farmacopea) e indicarne la potenza,
+specialistica riconosciuta sull’omeopatia o sulla medicina antroposofica
+con, se non è identica, tra parentesi la designazione secondo la HAB, la
+Ph.F. o la Farmacopea) e indicarne la potenza,
 2. per i rimedi complessi si deve utilizzare esclusivamente il nome di
 almeno un componente principale in uso nel relativo settore, completato
 da un’aggiunta corrispondente come «comp.» o «complesso»; non è
@@ -901,8 +971,8 @@ la forma farmaceutica e la quantità del contenuto della confezione singola;
 
 d.
 
-per i medicamenti veterinari la specie animale o l’indicazione «ad. us. vet.»
-come distinzione rispetto ai medicamenti per uso umano nonché
+per i medicamenti per uso veterinario la specie animale o l’indicazione «ad.
+us. vet.» come distinzione rispetto ai medicamenti per uso umano nonché
 all’occorrenza il periodo d’attesa;
 
 e.
@@ -911,19 +981,17 @@ la composizione del medicamento: la dichiarazione qualitativa e quantitativa
 di tutti i componenti attivi; si deve indicare la concentrazione dei principi
 attivi omeopatici con la potenza corrispondente (oppure come tintura madre)
 e le quantità devono riferirsi alle relative potenze finali contenute nel prodotto
-finito; inoltre, l’indicazione della farmacopea su cui si basa nonché la preIntrodotto dal n. II cpv. 1 dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
+Introdotto dal n. II cpv. 1 dell’O del Consiglio dell’Istituto del 22 giu. 2006
+(RU 2006 3587). Nuovo testo giusta il n. II cpv. 1 dell’O del Consiglio dell’Istituto del 7
+set. 2012, in vigore dal 1° gen. 2013 (RU 2012 5651).
 RS 812.212.24
 
-13
+Ordinanza per l’omologazione di medicamenti
 
 812.212.22
 
-Sostanze terapeutiche
-
-scrizione di fabbricazione applicata e all’occorrenza una specificazione più
-dettagliata relativa al materiale di partenza (p. es. parte di pianta) devono
-figurare in modo completo (p. es. Aralia racemosa e radice 3CH Ph.F,
+finito; inoltre, l’indicazione della farmacopea su cui si basa nonché la prescrizione di fabbricazione applicata e all’occorrenza una specificazione più
+dettagliata relativa al materiale di partenza (p. es. parte di pianta) devono figurare in modo completo (p. es. Aralia racemosa e radice 3CH Ph.F,
 Anthoxantum odoratum e planta tota D4 HAB 3); se nel caso di un rimedio
 unitario questi dati sono già contenuti nella designazione del preparato, non
 occorre ripeterli nella rubrica «composizione»; se il costituente attivo si basa
@@ -935,6 +1003,9 @@ secondo la HAB o una disposizione di fabbricazione riconosciuta dall’Istituto
 dichiarazione delle sostanze ausiliarie di cui all’allegato 3 o come dichiarazione completa di tutte le sostanze ausiliarie tenuto conto delle disposizioni di
 cui all’allegato 3; per i medicamenti contenenti alcol assunti per via orale,
 devono essere osservate le disposizioni dell’allegato 2 numero 2;
+
+2
+
 f.
 
 il titolare dell’omologazione (ragione sociale e sede secondo l’estratto del
@@ -972,55 +1043,57 @@ l.
 
 il numero dell’omologazione.
 
-2 Si deve indicare il titolare dell’omologazione con «titolare dell’omologazione:» o
+Requisiti speciali
 
-«distribuito da:» oppure «distribuzione:». L’indicazione supplementare del fabbricante è facoltativa. Se il titolare dell’omologazione desidera indicare il fabbricante,
-deve indicarlo in modo chiaro precisando il suo statuto («fabbricante:» o «fabbricato
-da:» oppure «fabbricazione:»). Se tutte le fasi di fabbricazione (inclusi i controlli della
-qualità) sono eseguite dalla stessa ditta, questa può figurare come fabbricante. Se le
-fasi di fabbricazione sono eseguite da diverse ditte, solo la ditta che ha rilasciato il
-certificato dei lotti può essere indicata come fabbricante.
+1 Si deve indicare il titolare dell’omologazione con «titolare dell’omologazione:». Se
 
-14
+per motivi di spazio non è possibile apporre questa designazione, si deve utilizzare
+l’abbreviazione «tit. omol.».
+2 L’indicazione sul fabbricante è facoltativa. Se il titolare dell’omologazione desidera
 
-Ordinanza per l’omologazione di medicamenti
+indicare il fabbricante, deve indicarlo in modo chiaro precisando il suo statuto
+(«fabbricante:» o «fabbricato da:» oppure «fabbricazione:»). Se tutte le fasi di fabbricazione (inclusi i controlli della qualità) sono eseguite dalla stessa ditta, questa può
+figurare come fabbricante. Se le fasi di fabbricazione sono eseguite da diverse ditte,
+15
 
 812.212.22
 
+Sostanze terapeutiche
+
+solo la ditta che ha rilasciato il certificato dei lotti può essere indicata come fabbricante.
 3 Se
 
 il titolare dell’omologazione e il fabbricante sono identici e il titolare
-dell’omologazione desidera indicare il fabbricante, deve indicarlo nel modo corrispondente («titolare dell’omologazione e fabbricante:» o «distribuito e fabbricato
-da:» oppure «distribuzione e fabbricazione:»).
+dell’omologazione desidera indicare il fabbricante, deve indicarlo nel modo corrispondente («titolare dell’omologazione e fabbricante:»).
 
-4 Nel
+4 Nel caso in cui per motivi tecnici non sia possibile apporre i dati secondo il numero 1
 
-caso in cui per motivi tecnici non sia possibile apporre i dati elencati
-nel capoverso 1 sui contenitori destinati alla dispensazione, si può rinunciare ai dati di
-cui alle lettere c-e, h-j e l, ma in questo caso i dati completi di cui alle lettere a–l
-devono figurare su una confezione esterna (p. es. una scatola pieghevole).
+sui contenitori destinati alla dispensazione, si può rinunciare ai dati di cui alle lettere
+c–e, h–j e l, ma in questo caso i dati completi di cui alle lettere a–l devono figurare su
+una confezione esterna (p. es. una scatola pieghevole).
+5 Nel caso in cui tutti i dati di cui al numero 1 lettere a–l possano figurare sui conte-
 
-5 Nel caso in cui tutti i dati di cui alle lettere a–l possano figurare sui contenitori
-destinati alla dispensazione, si può rinunciare ad un imballaggio esterno.
+nitori destinati alla dispensazione, si può rinunciare ad un imballaggio esterno.
 6 Non sono ammesse etichette facilmente staccabili o etichette perforate dalle quali si
 
-possono staccare parti dei dati richiesti di cui al capoverso 1.
-7 Le confezioni che contengono una quantità di medicamenti destinata alla dispensa-
+possono staccare parti dei dati richiesti di cui al numero 1.
+7 Le confezioni che contengono una quantità di medicamenti destinata alla dispen-
 
-zione a più pazienti devono essere composte di confezioni separate. Sono escluse da
+sazione a più pazienti devono essere composte di confezioni separate. Sono escluse da
 questa disposizione le confezioni che sono destinate esclusivamente agli ospedali. Le
-confezioni separate devono soddisfare i requisiti di cui ai capoversi 1–6.
+confezioni separate devono soddisfare i requisiti di cui ai numeri 1 e 2 capoversi 1–6.
 8 Se più medicamenti omologati come medicamenti omeopatici o antroposofici per la
 
 terapia individuale senza indicazione vengono imballati collettivamente per la dispensazione (p. es. come farmacia da viaggio omeopatica), questo imballaggio
-secondario non deve contenere alcuna designazione che fornisca un’indicazione o un
-settore di applicazione. La designazione deve contenere i dati di cui al capoverso 1
+secondario non deve contenere alcuna denominazione che fornisca un’indicazione o
+un settore di applicazione. La designazione deve contenere i dati di cui al numero 1
 lettera b e la caratterizzazione di tutti i medicamenti contenuti deve soddisfare i
-requisiti di cui ai capoversi 1 lettere a, d–g, i–l, 2, 3 e 6. Se non è possibile apporre il
-dato di cui al capoverso 1 lettera h su ogni singolo medicamento contenuto, tale dato
-deve figurare durevolmente sull’imballaggio secondario (p. es. sull’astuccio).
+requisiti di cui ai numeri 1 lettere a, d–g, i–l, e 2 capoversi 1–3 e 6. Se non è possibile
+apporre il dato di cui al numero 1 lettera h su ogni singolo medicamento contenuto,
+tale dato deve figurare durevolmente sull’imballaggio secondario (p. es.
+sull’astuccio).
 
-2
+3
 
 Caratterizzazione della categoria di dispensazione
 
@@ -1031,11 +1104,11 @@ esterna o, in sua assenza, sul contenitore.
 
 zione separata.
 
-15
+16
 
 812.212.22
 
-Sostanze terapeutiche
+Ordinanza per l’omologazione di medicamenti
 
 Allegato 1b22
 (art. 12 cpv. 1bis)
@@ -1044,22 +1117,20 @@ Dati e testi apposti su contenitori e confezione di medicamenti
 asiatici senza indicazione
 1
 
-Requisiti
+Requisiti generali
 
-1 Sul contenitore (barattolo, bottiglia, ecc.) e sulle confezioni (scatola pieghevole,
-
-ecc.) destinati alla dispensazione devono figurare:
+Sul contenitore (barattolo, bottiglia, ecc.) e sulle confezioni (scatola pieghevole, ecc.)
+destinati alla dispensazione devono figurare:
 
 22
-23
 
-16
+23
 
 a.
 
 la designazione, che deve soddisfare i seguenti criteri:
 1. per i preparati con un solo principio attivo, il nome del preparato corrisponde alla designazione farmaceutica e al nome del principio attivo in
-uso nel relativo settore (p. es. nome Pin Yin per i medicamenti cinesi),
+uso nel relativo settore (p. es. nome «Pin Yin» per i medicamenti cinesi),
 2. per le combinazioni fisse di medicamenti, si deve utilizzare la designazione in uso nelle opere di riferimento che figurano nella letteratura
 specialistica e nell’allegato 3 dell’OMCF23 (p. es. «Chai Ling Tang»),
 3. nessuna indicazione per un eventuale settore di applicazione;
@@ -1070,16 +1141,15 @@ il testo fisso: «medicamento tradizionale cinese (o «tibetano» oppure «ayurv
 
 c.
 
-per i medicamenti veterinari la specie animale o l’indicazione «ad. us. vet.»
-come distinzione rispetto ai medicamenti per uso umano nonché
+per i medicamenti ad uso veterinario la specie animale o l’indicazione «ad. us.
+vet.» come distinzione rispetto ai medicamenti per uso umano nonché
 all’occorrenza il periodo d’attesa;
 
 d.
 
 la composizione del medicamento: la dichiarazione qualitativa e quantitativa
 di tutti i principi attivi (dichiarazione completa) impiegando la designazione
-farmaceutica, all’occorrenza completata dalla designazione Pin Yin; la
-dichiarazione delle sostanze ausiliarie deve essere effettuata conformemente
+farmaceutica, all’occorrenza completata dalla designazione Pin Yin; la dichiarazione delle sostanze ausiliarie deve essere effettuata conformemente
 all’allegato 3 o come dichiarazione completa tenuto conto delle disposizioni
 di cui all’allegato 3; per i medicamenti contenenti alcol assunti per via orale,
 devono essere osservate le disposizioni dell’allegato 2 numero 2; per le preparazioni è raccomandata l’indicazione del rapporto estratto/droga (E/D);
@@ -1101,18 +1171,21 @@ h.
 
 i dati medici indispensabili per l’uso, cioè quelli concernenti le limitazioni
 d’uso e le avvertenze necessarie (p. es. «solo per uso esterno»); indicazione di
-una dose massima, qualora figuri nella lista delle sostanze asiatiche tradizionali documentate oppure sia necessario per motivi di sicurezza; se una dose
+una dose massima, qualora figuri nella lista delle sostanze asiatiche tradi-
 
-Introdotto dal n. II cpv. 1 dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
+Introdotto dal n. II cpv. 1 dell’O del Consiglio dell’Istituto del 22 giu. 2006
+(RU 2006 3587). Nuovo testo giusta il n. II cpv. 1 dell’O del Consiglio dell’Istituto del
+7 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 5651).
 RS 812.212.24
 
-Ordinanza per l’omologazione di medicamenti
+17
 
 812.212.22
 
-massima non è necessaria, facoltativamente il testo fisso: «per la terapia
-individuale, utilizzazione e posologia secondo la direttiva dello specialista
+Sostanze terapeutiche
+
+zionali documentate oppure sia necessario per motivi di sicurezza; se una dose
+massima non è necessaria, facoltativamente il testo fisso: «per la terapia individuale, utilizzazione e posologia secondo la direttiva dello specialista
 consulente»;
 i.
 
@@ -1124,49 +1197,59 @@ j.
 
 il numero dell’omologazione.
 
-2 Si deve indicare il titolare dell’omologazione con «titolare dell’omologazione:» o
+2
 
-«distribuito da:» oppure «distribuzione:». L’indicazione supplementare del fabbricante è facoltativa. Se il titolare dell’omologazione desidera indicare il fabbricante,
-deve indicarlo in modo chiaro precisando il suo statuto («fabbricante:» o «fabbricato
-da:» oppure «fabbricazione:»). Se tutte le fasi di fabbricazione (inclusi i controlli della
-qualità) sono eseguite dalla stessa ditta, questa può figurare come fabbricante. Se le
-fasi di fabbricazione sono eseguite da diverse ditte, solo la ditta che ha rilasciato il
-certificato dei lotti può essere indicata come fabbricante.
+Requisiti speciali
+
+1 Si deve indicare il titolare dell’omologazione con «titolare dell’omologazione:». Se
+
+per motivi di spazio non è possibile apporre questa designazione, si deve utilizzare
+l’abbreviazione «tit. omol.».
+2 L’indicazione sul fabbricante è facoltativa. Se il titolare dell’omologazione desidera
+
+indicare il fabbricante, deve indicarlo in modo chiaro precisando il suo statuto
+(«fabbricante:» o «fabbricato da:» oppure «fabbricazione:»). Se tutte le fasi di fabbricazione (inclusi i controlli della qualità) sono eseguite dalla stessa ditta, questa può
+figurare come fabbricante. Se le fasi di fabbricazione sono eseguite da diverse ditte,
+solo la ditta che ha rilasciato il certificato dei lotti può essere indicata come fabbricante.
 3 Se
 
 il titolare dell’omologazione e il fabbricante sono identici e il titolare
-dell’omologazione desidera indicare il fabbricante, deve indicarlo nel modo corrispondente («titolare dell’omologazione e fabbricante:» o «distribuito e fabbricato
-da:» oppure «distribuzione e fabbricazione:»).
+dell’omologazione desidera indicare il fabbricante, deve indicarlo nel modo corrispondente («titolare dell’omologazione e fabbricante:»).
 
-4 Nel caso in cui per motivi di spazio non sia possibile apporre i dati elencati nel
+4 Nel caso in cui per motivi di spazio non sia possibile apporre i dati secondo il
 
-capoverso 1 sui contenitori destinati alla dispensazione, si può eccezionalmente
-rinunciare ai dati di cui alle lettere b, d, e, h e j, ma in questo caso i dati completi di cui
-alle lettere a–j devono figurare su una confezione esterna.
-5 Nel caso in cui tutti i dati di cui alle lettere a–j possano figurare in caratteri ben
-
-leggibili sui contenitori destinati alla dispensazione, si può rinunciare ad una confezione esterna.
+numero 1 sui contenitori destinati alla dispensazione, si può eccezionalmente rinunciare ai dati di cui alle lettere b, d, e, h e j, ma in questo caso i dati completi devono
+figurare su una confezione esterna.
+5 Nel caso in cui tutti i dati di cui al numero 1 possano figurare in modo ben leggibile
+sui contenitori destinati alla dispensazione, si può rinunciare ad un imballaggio
+esterno.
 6 Non sono ammesse etichette facilmente staccabili o etichette perforate dalle quali si
 
-possono staccare parti dei dati richiesti di cui al capoverso 1.
+possono staccare parti dei dati richiesti di cui al numero 1.
 7 Le confezioni che contengono una quantità di medicamenti destinata alla dispensa-
 
 zione a più pazienti devono essere composte di confezioni separate. Sono escluse da
 questa disposizione le confezioni che sono destinate esclusivamente agli ospedali. Le
-confezioni separate devono soddisfare i requisiti di cui ai capoversi 1–6.
+confezioni separate devono soddisfare i requisiti di cui ai numeri 1 e 2.
 
-2
+3
 
 Caratterizzazione della categoria di dispensazione
 
 1 La categoria di dispensazione attribuita dall’Istituto deve figurare sulla confezione
 
 esterna o, in sua assenza, sul contenitore.
+18
+
+Ordinanza per l’omologazione di medicamenti
+
+812.212.22
+
 2 La caratterizzazione della categoria di dispensazione deve figurare su ogni confe-
 
 zione separata.
 
-17
+19
 
 812.212.22
 
@@ -1240,7 +1323,7 @@ indicazioni relative alla posologia: in ml.
 
 2 Preparati confezionati in boccette a contagocce o in boccette con pipetta graduata:
 
-18
+20
 
 a.
 
@@ -1333,7 +1416,7 @@ d.
 laddove esiste anche un’informazione professionale sul medicamento, nella
 rubrica «Altre indicazioni» va indicata la quantità di alcol in g assunta per
 ogni dose.
-19
+21
 
 812.212.22
 
@@ -1391,7 +1474,7 @@ Nel caso dei parenterali, nell’informazione specializzata sul medicamento, nel
 rubrica «Altre raccomandazioni», va indicata la quantità di alcol in g applicata per
 ogni dose.
 
-20
+22
 
 812.212.22
 
@@ -1469,8 +1552,8 @@ qualiquanti- tutti2
 tativo
 tativo
 –
-conforme- qualimente al
-tativo
+conforme- qualitativo
+mente al
 numero 22,
 gli altri: per
 tutti «Aromi»
@@ -1533,10 +1616,10 @@ Conformemente al capitolo 17.4 Coloranti per preparazioni medicinali, Pharmacopo
 Helvetica
 Le piccole quantità di acidi o basi per la regolazione del valore pH di soluzioni da
 iniettare non sono soggette a dichiarazione.
-Nuovo testo giusta il n. II cpv. 2 dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
+Nuovo testo giusta il n. II cpv. 2 dell’O del Consiglio dell’Istituto del 22 giu. 2006, in
+vigore dal 1° ott. 2006 (RU 2006 3587).
 
-21
+23
 
 812.212.22
 
@@ -1658,7 +1741,7 @@ Numero E: numero dell’Unione europea o delle Comunità europee
 EINECS:
 European Inventory of Existing Commercial Chemical Substances
 
-22
+24
 
 Coloranti
 monoazoici
@@ -1737,7 +1820,7 @@ Magrocol con massa molecolare fino a 900
 
 Propilenglicolo
 
-23
+25
 
 812.212.22
 
@@ -1784,10 +1867,11 @@ richiedente deve confermare all’Istituto l’avvenuta pubblicazione dei testi,
 
 25
 
-24
+26
 
-Aggiornato dal n. II cpv. 3 dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
+Aggiornato dai n. II cpv. 3 delle O del Consiglio dell’Istituto del 22 giu. 2006
+(RU 2006 3587) e dal n. II cpv. 2 dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore
+dal 1° gen. 2013 (RU 2012 5651).
 
 Ordinanza per l’omologazione di medicamenti
 
@@ -1825,13 +1909,11 @@ Posologia/impiego
 
 6.
 
-Controindicazioni (controindicazioni assolute)
+Controindicazioni
 
 7.
 
 Avvertenze e misure precauzionali
-– controindicazioni relative
-– avvertenze e misure precauzionali
 
 8.
 
@@ -1879,7 +1961,8 @@ Altre indicazioni
 – stabilità
 – indicazioni particolari concernenti l’immagazzinamento
 – indicazioni per la manipolazione
-25
+
+27
 
 812.212.22
 
@@ -1906,7 +1989,7 @@ registro di commercio)
 
 Stato dell’informazione
 
-26
+28
 
 812.212.22
 
@@ -1954,10 +2037,11 @@ richiedente deve confermare all’Istituto l’avvenuta pubblicazione dei testi,
 
 26
 
-Aggiornato dal n. II cpv. 3 dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
+Aggiornato dai n. II cpv. 3 delle O del Consiglio dell’Istituto del 22 giu. 2006 (RU 2006
+3587) e dal n. II cpv. 2 dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
+1° gen. 2013 (RU 2012 5651).
 
-27
+29
 
 812.212.22
 
@@ -2005,8 +2089,8 @@ Per i medicamenti soggetti all’obbligo di prescrizione:
 4.
 
 «Di che cosa occorre inoltre tener conto durante il trattamento?»
-Avvertenza per i diabetici, se il tenore di zucchero per singola dose lo
-esige: «… unità pane/equivalenti pane»
+Avvertenza per i diabetici: «Questo medicamento contiene … g
+di carboidrati digeribili per singola dose».
 
 5.
 
@@ -2024,7 +2108,7 @@ Se del caso:
 «Questo medicamento può ridurre la capacità di reazione, la capacità di
 condurre un veicolo e la capacità di utilizzare attrezzi o macchine!»
 
-28
+30
 
 Ordinanza per l’omologazione di medicamenti
 
@@ -2079,7 +2163,7 @@ troppo forte ne parli al suo medico, al suo farmacista (o al suo
 droghiere*).»
 * solo per i preparati della categoria di dispensazione D
 
-29
+31
 
 812.212.22
 
@@ -2142,7 +2226,7 @@ Per i medicamenti contenenti alcol: indicazioni di cui all’allegato 2
 numero 21 capoverso 1 lettera f, capoverso 2 lettera e nonché
 capoverso 3 lettera e
 
-30
+32
 
 Ordinanza per l’omologazione di medicamenti
 
@@ -2183,7 +2267,7 @@ destinata ai pazienti
 (mese/anno) dall’autorità competente in materia di medicamenti
 (Swissmedic).»
 
-31
+33
 
 812.212.22
 
@@ -2238,14 +2322,14 @@ medicamento.
 Questo medicamento le è stato prescritto personalmente e quindi non deve
 essere consegnato ad altre persone, anche se i sintomi sono gli stessi. Il
 medicamento potrebbe nuocere alla loro salute.
-Conservi il foglietto illustrativo per poterlo rileggere all’occorrenza.»
 
 27
 
-32
+34
 
-Aggiornato dal n. II cpv. 3 dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
+Aggiornato dai n. II cpv. 3 delle O del Consiglio dell’Istituto del 22 giu. 2006
+(RU 2006 3587) e dal n. II cpv. 2 dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore
+dal 1° gen. 2013 (RU 2012 5651).
 
 Ordinanza per l’omologazione di medicamenti
 
@@ -2255,6 +2339,7 @@ Successione
 
 Titolo/testo fisso
 
+Conservi il foglietto illustrativo per poterlo rileggere all’occorrenza.»
 Per i medicamenti non soggetti all’obbligo di prescrizione:
 «Legga attentamente il foglietto illustrativo che contiene importanti
 informazioni.
@@ -2302,20 +2387,20 @@ presente medicamento può essere usato.»
 
 «Di che cosa occorre inoltre tener conto durante il trattamento?»
 «Se il suo medico le ha prescritto altri medicamenti, chieda al suo
-medico o al suo farmacista se simultaneamente può assumere/usare …»
-Avvertenza per i diabetici, se il tenore di zucchero per singola dose lo
-esige: «… unità pane/equivalenti pane»
+medico o al suo farmacista se simultaneamente può assumere/usare …».
 
-33
+35
 
 812.212.22
 
-Sostanze terapeutiche
-
 Successione
+
+Sostanze terapeutiche
 
 Titolo/testo fisso
 
+Avvertenza per i diabetici: «Questo medicamento contiene … g
+di carboidrati digeribili per singola dose».
 5./6.
 
 «Quando non si può assumere/usare … e quando la sua
@@ -2360,7 +2445,7 @@ medico o farmacista (o droghiere*).»
 Sono fatte salve indicazioni più restrittive in singoli casi, ad esempio per i
 medicamenti contenenti alcol
 
-34
+36
 
 Ordinanza per l’omologazione di medicamenti
 
@@ -2418,7 +2503,7 @@ corretto di …»
 medico o il suo farmacista (o il suo droghiere*).»
 * solo per i preparati della categoria di dispensazione D
 
-35
+37
 
 812.212.22
 
@@ -2475,7 +2560,7 @@ rinnovabile.»
 – «In farmacia, senza prescrizione medica.»
 – «In farmacia e in drogheria, senza prescrizione medica.»
 
-36
+38
 
 Ordinanza per l’omologazione di medicamenti
 
@@ -2502,7 +2587,7 @@ destinata ai pazienti
 (mese/anno) dall’autorità competente in materia di medicamenti
 (Swissmedic).»
 
-37
+39
 
 812.212.22
 
@@ -2551,24 +2636,23 @@ richiedente deve confermare all’Istituto l’avvenuta pubblicazione dei testi,
 
 28
 
-38
+40
 
-Aggiornato dal n. II cpv. 3 dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
+Aggiornato dai n. II cpv. 3 delle O del Consiglio dell’Istituto del 22 giu. 2006
+(RU 2006 3587) e n. II cpv. 2 dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
+1° gen. 2013 (RU 2012 5651).
 
 Ordinanza per l’omologazione di medicamenti
 
 4
+Successione
+
+1.
 
 812.212.22
 
 Requisiti
-
-Successione
-
 Titolo/testo fisso
-
-1.
 
 «Informazione destinata ai pazienti»
 Per i medicamenti soggetti all’obbligo di prescrizione:
@@ -2616,10 +2700,10 @@ Per i medicamenti soggetti all’obbligo di prescrizione:
 4.
 
 «Di che cosa occorre inoltre tener conto durante il trattamento?»
-Avvertenza per i diabetici, se il tenore di zucchero per singola dose lo
-esige: «… unità pane/equivalenti pane»
+Avvertenza per i diabetici: «Questo medicamento contiene … g
+di carboidrati per singola dose».
 
-39
+41
 
 812.212.22
 
@@ -2673,7 +2757,7 @@ medico o farmacista (o droghiere*).»
 Sono fatte salve indicazioni più restrittive in singoli casi, ad esempio per i
 medicamenti contenenti alcol
 
-40
+42
 
 Ordinanza per l’omologazione di medicamenti
 
@@ -2700,17 +2784,13 @@ troppo forte ne parli al suo medico, al suo farmacista (o al suo droghiere*).»
 9.
 
 «Quali effetti collaterali può avere …?»
-«Se osserva effetti collaterali qui non descritti dovrebbe informare il suo
-medico o il suo farmacista.»
+«Se osserva effetti collaterali qui non descritti, dovrebbe informare il suo
+medico o il suo farmacista (o il suo droghiere*).»
 Per i medicamenti contenenti una sostanza colorante azoica1:
-«Può provocare reazioni di ipersensibilità della pelle e del sistema
-respiratorio, in particolare nei pazienti affetti da asma, orticaria (orticaria
+«Può provocare reazioni di ipersensibilità della pelle e del sistema respiratorio, in particolare nei pazienti affetti da asma, orticaria (orticaria
 cronica), ipersensibilità agli acidi acetilsalicilici e ad altri antireumatici o
 analgesici.»
-1 Questa indicazione può essere tralasciata, di regola, per i rimedi contro
-
-malattie cutanee.
-
+1 Questa indicazione è tralasciata, di regola, per i rimedi contro malattie cutanee.
 Se non sono noti effetti collaterali, scegliere la formulazione seguente:
 «Finora non sono stati osservati effetti collaterali in seguito all’uso
 corretto di …»
@@ -2734,7 +2814,7 @@ informazioni.»
 2 Questo inciso non è necessario per i preparati recanti solo un’informazione
 destinata ai pazienti.
 
-41
+43
 
 812.212.22
 
@@ -2792,7 +2872,7 @@ destinata ai pazienti
 (mese/anno) dall’autorità competente in materia di medicamenti
 (Swissmedic).»
 
-42
+44
 
 812.212.22
 
@@ -2839,11 +2919,11 @@ di altre malattie o allergie.
 29
 30
 
-Introdotto dal n. II cpv. 1 dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
+Introdotto dal n. II cpv. 1 dell’O del Consiglio dell’Istituto del 22 giu. 2006, in vigore dal 1°
+ott. 2006 (RU 2006 3587).
 RS 812.212.24
 
-43
+45
 
 812.212.22
 
@@ -2886,7 +2966,7 @@ di pesantezza allo stomaco, riflussi gastrici, costipazione o diarrea, allergie,
 cutanee e mal di testa. Gli effetti collaterali severi possono essere evitati perlopiù con
 l’uso corretto ed osservando le precauzioni descritte. È importante che lei segnali gli
 
-44
+46
 
 Ordinanza per l’omologazione di medicamenti
 
@@ -2908,7 +2988,7 @@ informazioni.
 Titolare dell’omologazione
 [Ragione sociale e sede del titolare dell’omologazione]
 
-45
+47
 
 812.212.22
 
@@ -2950,6 +3030,11 @@ all’utilizzazione su animali da cui si ricavano derrate alimentari.
 
 Limitazione d’uso, 9. Effetti indesiderati e 11. Interazioni), se i dati che si riferiscono
 ad esse non sono necessari.
+5 Se uno Stato membro dell’UE o dell’AELS ha rilasciato un’omologazione, l’Istituto
+
+può approvare la struttura dell’informazione sul medicamento per uso veterinario
+valida anche per l’immissione in commercio del medicamento per uso veterinario in
+Svizzera.
 
 2
 
@@ -2967,6 +3052,20 @@ Nome del preparato (marchio depositato)
 
 Breve caratterizzazione (con l’indicazione degli animali cui è destinato)
 
+31
+
+Aggiornato dai n. II cpv. 3 delle O del Consiglio dell’Istituto del 22 giu. 2006
+(RU 2006 3587) e dal n. II cpv. 2 dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore
+dal 1° gen. 2013 (RU 2012 5651).
+
+48
+
+Ordinanza per l’omologazione di medicamenti
+
+Successione
+
+Rubrica/titolo/contenuto
+
 3.
 
 Composizione:
@@ -2977,19 +3076,6 @@ Composizione:
 4.
 
 Proprietà/effetti
-
-31
-
-46
-
-Aggiornato dal n. II cpv. 3 dell’O dell’Istituto svizzero per gli agenti terapeutici
-del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
-
-Ordinanza per l’omologazione di medicamenti
-
-Successione
-
-Rubrica/titolo/contenuto
 
 5.
 
@@ -3049,7 +3135,7 @@ registro di commercio)
 
 Stato dell’informazione
 
-47
+49
 
 812.212.22
 
@@ -3063,23 +3149,25 @@ Modifiche soggette ad autorizzazione secondo l’articolo 10 OM33
 
 Definizioni
 
-1 Sono considerate collettive le domande nelle quali viene richiesta contemporaneamente la stessa modifica per diversi medicamenti.
+1 Sono considerate collettive le domande nelle quali viene richiesta contemporaneamente la stessa modifica per diversi medicamenti e per tutti i medicamenti interessati
+è presentata per perizia l’identica documentazione.
 2 Sono considerate multiple le domande nelle quali vengono richieste contempora-
 
 neamente diverse modifiche per uno o più medicinali.
-3 Sono considerati collettivi i testi nei quali un detentore di omologazione presenta per
+3 Sono considerati collettivi i testi nei quali un titolare dell’omologazione presenta per
 
 diverse forme di somministrazione dello stesso principio attivo un’informazione
-comune per il personale sanitario o i pazienti.
+comune per il personale sanitario o, se questa non è disponibile, un’informazione
+comune per i pazienti o un’informazione comune sul medicamento per uso veterinario.
 
 2
 
 Modifiche soggette ad autorizzazione con perizia
 scientifica
 
-1 Sono considerate soggette ad autorizzazione con perizia scientifica le modifiche
+1 Sono considerate soggette ad autorizzazione che richiedono una perizia scientifica le
 
-seguenti:
+modifiche seguenti:
 1.
 
 tutte le modifiche della qualità di un medicamento, sempre che non si tratti di
@@ -3087,24 +3175,21 @@ una modifica soggetta all’obbligo di notificazione conformemente all’allegat
 
 2.
 
-modifiche dell’informazione professionale sul medicamento oppure dell’informazione destinata ai pazienti con presentazione di documentazione;.
+modifiche dell’informazione professionale sul medicamento o dell’informazione destinata ai pazienti oppure dell’informazione sul medicamento per uso
+veterinario per le quali deve essere presentata una documentazione;
 
 3.
 
 modifiche, rilevanti per la sicurezza, dell’informazione professionale sul
-medicamento oppure dell’informazione destinata ai pazienti;
+medicamento o dell’informazione destinata ai pazienti oppure dell’informazione sul medicamento per uso veterinario;
 
-4.
+4. a 6. ...
 
-...
+32
 
-5.
+33
 
-...
-
-6.
-
-la modifica o il completamento di un tipo di animale target;
+50
 
 7.
 
@@ -3114,45 +3199,41 @@ la modifica del termine di vendita;
 
 Proroga della protezione complementare del primo richiedente da 3 a 5 anni.
 
-2 Domande collettive sono ammesse per modifiche secondo le cifre 1, 2 e 3; per le
-
-ultime due, tuttavia, solo quando si tratta di testi collettivi.
-
-32
-
-33
-
-48
-
-Introdotto dal n. II dell’O dell’Istituto svizzero per gli agenti terapeutici del 12 set. 2002
-(RU 2002 3660). Aggiornato dal n. II cpv. 3 dell’O dell’Istituto svizzero per gli agenti
-terapeutici del 22 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 3587).
+Introdotto dal n. II dell’O del Consiglio dell’Istituto del 12 set. 2002 (RU 2002 3660).
+Aggiornato dai n. II cpv. 3 delle O del Consiglio dell’Istituto del 22 giu. 2006 (RU 2006
+3587) e dal n. II cpv. 2 dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
+1° gen. 2013 (RU 2012 5651).
 RS 812.212.21
 
 Ordinanza per l’omologazione di medicamenti
 
-3
-
 812.212.22
+
+2 Domande collettive sono ammesse per modifiche secondo le cifre 1, 2 e 3; per le
+
+ultime due, tuttavia, solo quando si tratta di testi collettivi.
+
+3
 
 Modifiche soggette ad autorizzazione senza perizia
 scientifica
 
-1 Sono considerate soggette ad autorizzazione senza perizia scientifica le modifiche
+1 Sono considerate modifiche soggette ad autorizzazione che non richiedono una
+perizia scientifica le modifiche seguenti:
 
-seguenti:
 1.
 
-modifiche dell’informazione professionale sul medicamento oppure dell’informazione destinata ai pazienti senza presentazione di documentazione,
+modifiche dell’informazione professionale sul medicamento o dell’informazione destinata ai pazienti oppure dell’informazione sul medicamento per uso
+veterinario per le quali non deve essere presentata una documentazione,
 sempre che non si tratti di una modifica soggetta all’obbligo di notificazione
 conformemente all’allegato 8;
 
 2.
 
-adattamento dell’informazione professionale sul medicamento oppure
-dell’informazione destinata ai pazienti di un medicamento generico a quella
-del preparato originale, sempre che non si tratti di una modifica soggetta
-all’obbligo di notificazione conformemente all’allegato 8;
+adattamento dell’informazione professionale sul medicamento o dell’informazione destinata ai pazienti oppure dell’informazione sul medicamento per
+uso veterinario di un medicamento generico a quella del preparato originale,
+sempre che non si tratti di una modifica soggetta all’obbligo di notificazione
+conformemente all’allegato 8;
 
 3.
 
@@ -3175,17 +3256,17 @@ nessuna documentazione sulla qualità;
 
 7.
 
-invece di distribuzione in Svizzera: nuova omologazione di un medicamento
-solamente per la messa in circolazione all’estero;
+omologazione solo per l’esportazione di un medicamento in precedenza
+omologato per la distribuzione in Svizzera;
 
 8.
 
-oltre all’omologazione di un medicamento per la messa in circolazione
-all’estero, anche omologazione per la distribuzione in Svizzera;
+omologazione anche per la distribuzione in Svizzera di un medicamento in
+precedenza omologato solo per l’esportazione;
 
 9.
 
-. trasmissione dell’omologazione, cambiamento del nome, della sede o del
+trasmissione dell’omologazione, cambiamento del nome, della sede o del
 domicilio del titolare dell’omologazione;
 
 10. modifica della confezione purché non si tratti di una modifica soggetta
@@ -3196,7 +3277,7 @@ delle sostanze.
 
 quando si tratta di testi collettivi.
 
-49
+51
 
 812.212.22
 
@@ -3205,22 +3286,23 @@ Sostanze terapeutiche
 Allegato 834
 (art. 22a)
 
-Modifiche soggette all’obbligo di notificazione
-secondo l’articolo 11 OM35
+Modifiche soggette all’obbligo di notificazione secondo
+l’articolo 11 OM35
 1
 
 Definizioni
 
 1 Sono considerate collettive le notificazioni nelle quali viene richiesta contempora-
 
-neamente la stessa modifica per diversi medicamenti.
+neamente la stessa modifica per diversi medicamenti e per tutti i medicamenti interessati è presentata per perizia l’identica documentazione.
 2 Sono considerate multiple le notificazioni nelle quali vengono richieste contempo-
 
 raneamente diverse modifiche per uno o più medicamenti.
 3 Sono considerati collettivi i testi nei quali un titolare dell’omologazione presenta per
 
 diverse forme di somministrazione dello stesso principio attivo un’informazione
-comune destinata ai professionisti o ai pazienti.
+comune per il personale sanitario o, se questa non è disponibile, un’informazione
+comune per i pazienti o un’informazione comune sul medicamento per uso veterinario.
 
 2
 
@@ -3234,189 +3316,192 @@ modifiche regolamentatrici
 
 35
 
-50
+52
 
 1.
 
 modifica del testo fisso per l’indicazione di conservabilità sull’elemento della
-confezione («EXP» invece di «utilizzabile sino a», oppure «utilizzabile sino
-a» invece di «EXP»),
+confezione («EXP» invece di «utilizzabile sino a » oppure «utilizzabile sino
+a» invece di «EXP»);
 
 2.
 
-nuovo design, per esempio, per tutte le confezioni di altri preparati (Corporate
-Identity) di un titolare dell’omologazione, dopo che la prima confezione è
-stata presentata come domanda soggetta ad autorizzazione ed è stata autorizzata,
+nuovo design, per esempio, per tutte le confezioni di altri preparati («Corporate Identity») di un titolare dell’omologazione, dopo che la prima confezione
+è stata presentata come domanda soggetta ad autorizzazione ed è stata autorizzata;
 
 3.
 
-rinuncia ad una misura di una confezione, purché in tal modo non sia eliminata una sequenza intera,
+rinuncia ad una misura di una confezione, purché in tal modo non sia eliminata una sequenza intera;
 
 4.
 
 adattamento dell’informazione professionale e dell’informazione destinata ai
 pazienti di un medicamento generico a quella del preparato originale con testo
 identico salvo in caso di modifiche che riguardano la protezione del primo
-richiedente per il preparato originale,
+richiedente per il preparato originale;
 
-5.
-
-adattamento dell’informazione professionale e dell’informazione destinata ai
-pazienti di un medicamento importato a quella del preparato originale con
-testo identico secondo l’articolo 14 capoverso 2 LATer,
-
-Introdotto dal n. II dell’O dell’Istituto svizzero per gli agenti terapeutici del 12 set. 2002,
-(RU 2002 3660). Nuovo testo giusta il n. II dell’O dell’Istituto svizzero per gli agenti
-terapeutici del 31 mar. 2005, in vigore dal 1° giu. 2005 (RU 2005 2129).
+Introdotto dal n. II dell’O del Consiglio dell’Istituto del 12 set. 2002 (RU 2002 3660).
+Nuovo testo giusta il n. II dell’O del Consiglio dell’Istituto del 31 mar. 2005 (RU 2005
+2129). Aggiornato dal n. II cpv. 2 dell’O del Consiglio dell’Istituto del 7 set. 2012, in
+vigore dal 1° gen. 2013 (RU 2012 5651).
 RS 812.212.21
 
 Ordinanza per l’omologazione di medicamenti
 
 812.212.22
 
-6.
+5.
 
 adattamento dell’informazione professionale e dell’informazione destinata ai
-pazienti di un medicamento in co-marketing a quella del preparato di base con
-testo identico,
+pazienti di un medicamento importato a quella del preparato originale con
+testo identico secondo l’articolo 14 capoverso 2 LATer;
+
+6.
+
+adattamento di un medicamento in co-marketing al suo preparato di base
+(p. es. in seguito a modifiche dei testi dell’informazione sul medicamento o
+della qualità);
 
 7.
 
 eliminazione, inserimento oppure modifica dell’indicazione del fornitore
-sugli elementi della confezione,
+sugli elementi della confezione;
 
 8.
 
-modifica del codice ATC,
+modifica del codice ATC / modifica del codice ATCvet;
 
 modifica relativa ai nomi
 9.
 
-modifica del nome del principio attivo,
+modifica del nome del principio attivo;
 
-10. modifica del nome o del domicilio del fabbricante di un principio attivo,
-11. modifica del nome o del domicilio del fabbricante di un medicamento pronto
-per l’uso,
-12. modifica del nome o del domicilio di un laboratorio di prova per il controllo
-della qualità o di un fabbricante responsabile della liberazione delle partite del
-medicamento pronto per l’uso,
+10. modifica della ragione sociale o del domicilio del fabbricante del principio
+attivo;
+11. modifica della ragione sociale o del domicilio del fabbricante di un medicamento pronto per l’uso;
+12. modifica della ragione sociale o del domicilio del laboratorio di prova per il
+controllo della qualità o di un fabbricante responsabile della liberazione delle
+partite del medicamento pronto per l’uso;
 modifica relativa al fabbricante / laboratorio di prova
-13. sito di fabbricazione nuovo o supplementare per l’imballaggio primario o
-secondario di un medicamento pronto per l’uso. Sono esclusi gli imballaggi
-primari di medicamenti finiti sterili, vaccini, sieri, allergeni, prodotti del
-sangue e plasma sanguigno, medicamenti immunologici nonché medicamenti
-fabbricati tramite tecnologia ricombinante, ibridomi e anticorpi monoclonali
-nonché medicamenti per terapie avanzate che si basano sui metodi del trasferimento genico (medicamenti per terapia genica),
+13. sito di fabbricazione nuovo o supplementare per l’imballaggio primario,
+secondario o di sovraimballaggio di un medicamento pronto per l’uso. Sono
+esclusi gli imballaggi primari di medicamenti finiti sterili, vaccini, sieri,
+allergeni, prodotti del sangue e plasma sanguigno, medicamenti immunologici nonché medicamenti fabbricati tramite tecnologia ricombinate, ibridomi
+e anticorpi monoclonali nonché medicamenti per terapie avanzate che si
+basano sui metodi del trasferimento genico (medicamenti per terapia genica);
 14. laboratorio di prova nuovo o supplementare per il controllo della qualità
 oppure fabbricante nuovo o supplementare responsabile della liberazione
-delle partite del medicamento pronto per l’uso. È fatto salvo il capoverso 5,
-15. eliminazione di un sito di fabbricazione,
+delle partite del medicamento pronto per l’uso. È fatto salvo il capoverso 5;
+15. eliminazione di un sito di fabbricazione;
 modifica relativa ai principi attivi
 16. altro fabbricante o fabbricante supplementare di un principio attivo nel caso
-che esista un Certificate of Suitability della Pharmacopoea Europea per il
-principio attivo del nuovo fabbricante. È fatto salvo il capoverso 5,
+che esista un «Certificate of Suitability» della Pharmacopoea Europea per il
+principio attivo del nuovo fabbricante. È fatto salvo il capoverso 5;
 17. altro fabbricante o fabbricante supplementare per un prodotto intermedio per
-la fabbricazione di un principio attivo. È fatto salvo il capoverso 5,
+la fabbricazione di un principio attivo. È fatto salvo il capoverso 5;
 18. modifica minore del procedimento di fabbricazione del principio attivo ad
 eccezione delle modifiche nell’ultimo stadio della fabbricazione. È fatto salvo
-il capoverso 5,
-19. modifica delle dimensioni della partita di un principio attivo o di un prodotto
-intermedio necessario per la fabbricazione del principio attivo. È fatto salvo il
-capoverso 5,
-20. modifica delle specifiche o inserimento di un esame supplementare nelle
-specifiche di una materia prima o di un prodotto intermedio per la fabbricazione di un principio attivo. È fatto salvo il capoverso 5,
-51
+il capoverso 5;
 
-812.212.22
-
-Sostanze terapeutiche
-
-21. limitazione delle specifiche o inserimento di un esame supplementare nelle
-specifiche di un principio attivo. In caso di introduzione di un esame supplementare è fatto salvo il capoverso 5,
-22. modifica minore della procedura d’esame per un principio attivo o di una
-procedura d’esame autorizzata per una materia prima, un prodotto intermedio
-oppure un reagente necessari per il processo di fabbricazione del principio
-attivo. È fatto salvo il capoverso 5,
-23. presentazione di un Certificate of Suitability della Pharmacopoea Europea
-nuovo o aggiornato per un principio attivo di un fabbricante autorizzato al
-momento della presentazione del certificato,
-24. presentazione di un certificato di conformità nuovo o aggiornato della Pharmacopoea Europea riguardante il rischio di TSE per un principio attivo o una
-materia prima/un prodotto intermedio/un reagente utilizzati durante il procedimento di fabbricazione del principio attivo per un fabbricante e per un
-processo di fabbricazione autorizzati al momento della presentazione del
-certificato,
-25. modifica del periodo di ripetizione o delle condizioni di immagazzinamento
-per un principio attivo. È fatto salvo il capoverso 5,
-modifica relativa alle sostanze ausiliarie
-26. limitazione delle specifiche o inserimento di un esame supplementare nelle
-specifiche di una sostanza ausiliaria del medicamento,
-27. modifica minore della procedura d’esame di sostanze ausiliarie che non corrispondono ad una farmacopea,
-28. presentazione di un certificato d’idoneità nuovo o aggiornato della Pharmacopoea Europea riguardante il rischio di TSE per una sostanza ausiliaria,
-29. modifiche dell’origine di una sostanza ausiliaria o di un reagente: sostituzione
-di un materiale a rischio TSE con un materiale vegetale o sintetico,
-30. modifica minore della fabbricazione di sostanze ausiliarie che non corrispondono ad una farmacopea e che sono state descritte nella documentazione
-originale,
-modifica relativa alla Farmacopea
-31. modifica dei principi attivi per essere in conformità alla Pharmacopoea
-Europea, alla Pharmacopoea Helvetica o ad un’altra farmacopea riconosciuta
-in caso di nuovi principi attivi iscritti o aggiornamenti,
-32. modifica delle sostanze ausiliarie per essere in conformità alla Pharmacopoea
-Europea, alla Pharmacopoea Helvetica o ad un’altra farmacopea riconosciuta
-in caso di nuove sostanze ausiliarie iscritte,
-modifica relativa ai medicamenti pronti per l’uso
-33. limitazione delle specifiche o inserimento di un esame supplementare nelle
-specifiche dell’imballaggio primario di un medicamento,
-34. modifica della procedura d’esame per l’imballaggio primario,
-52
-
-Ordinanza per l’omologazione di medicamenti
-
-812.212.22
-
-35. modifica di una parte del materiale d’imballaggio che non è a contatto con il
-medicamento (p. es. il colore del tappo a pressione, il codice a colori
-dell’anello sulle ampolle, una modifica della protezione dell’ago [plastica
-diversa]),
-36. modifica della composizione qualitativa o quantitativa del materiale d’imballaggio primario a condizione che non si tratti di un prodotto sterile, una
-forma farmaceutica semisolida o liquida, che il materiale d’imballaggio
-proposto sia almeno equivalente al materiale autorizzato quanto alle sue
-proprietà rilevanti e che la modifica riguardi solo lo stesso tipo d’imballaggio
-e lo stesso materiale d’imballaggio. È fatto salvo il capoverso 5,
-37. limitazione delle specifiche o inserimento di un esame supplementare nelle
-specifiche del medicamento,
-38. limitazione delle specifiche o inserimento di un esame supplementare nel
-controllo in corso di fabbricazione del medicamento,
-39. modifica delle dimensioni della partita del medicamento. È fatto salvo il
-capoverso 5,
-40. modifica del peso del rivestimento delle compresse o modifica del peso
-dell’involucro delle capsule nelle forme farmaceutiche orali a rilascio
-immediato,
-41. modifica della forma o della dimensione del contenitore primario o del sistema di chiusura,
-42. modifica minore della procedura d’esame per un medicamento. È fatto salvo
-il capoverso 5,
-43. modifica o aggiunta di un’impressione o altri contrassegni (eccetto le linee di
-divisione) di compresse o capsule, compresa la sostituzione o l’aggiunta di
-inchiostri usati per marcare il prodotto,
-44. modifica delle dimensioni di compresse, capsule, supposte o pessari senza
-modifica della composizione quantitativa e del peso medio. Sono escluse le
-forme farmaceutiche a rilascio modificato/prolungato o gastroresistenti,
-45. modifica della procedura d’esame di dispositivi necessari per somministrare il
-medicamento,
-46. aggiunta o sostituzione di un dispositivo di misurazione o di applicazione che
-non fa parte dell’imballaggio primario (esclusi i dispositivi per inalatori a
-dose controllata),
-modifica relativa ai medicamenti per uso veterinario
-47. modifica delle specifiche di un dispositivo di misurazione o di somministrazione per medicamenti per uso veterinario,
-48. modifica della procedura d’esame per un dispositivo di misurazione o di
-somministrazione per medicamenti per uso veterinario.
-2 Se viene presentata una modifica soggetta all’obbligo di notificazione, che comporta
-
-come conseguenza diretta altre modifiche soggette all’obbligo di notificazione, tutte
 53
 
 812.212.22
 
 Sostanze terapeutiche
 
+19. modifica delle dimensioni della partita di un principio attivo o di un prodotto
+intermedio necessario per la fabbricazione del principio attivo. È fatto salvo il
+capoverso 5;
+20. modifica delle specifiche o inserimento di un esame supplementare nelle
+specifiche di una materia prima o di un prodotto intermedio per la fabbricazione di un principio attivo. È fatto salvo il capoverso 5;
+21. limitazione delle specifiche o inserimento di un esame supplementare nelle
+specifiche di un principio attivo. In caso di introduzione di un esame supplementare è fatto salvo il capoverso 5;
+22. modifica minore della procedura d’esame per un principio attivo o di una
+procedura d’esame autorizzata per una materia prima, un prodotto intermedio
+oppure un reagente necessari per il processo di fabbricazione. È fatto salvo il
+capoverso 5;
+23. presentazione di un «Certificate of Suitability» della Pharmacopoea Europea
+nuovo o aggiornato per un principio attivo di un fabbricante autorizzato al
+momento della presentazione del certificato;
+24. presentazione di un certificato di conformità nuovo o aggiornato della
+Pharmacopoea Europea riguardante il rischio di TSE per un principio attivo o
+una materia prima/un prodotto intermedio/un reagente utilizzati durante il
+procedimento di fabbricazione del principio attivo per un fabbricante e per un
+processo di fabbricazione autorizzati al momento della presentazione del
+certificato;
+25. modifica del periodo di ripetizione o delle condizioni di immagazzinamento
+per un principio attivo. È fatto salvo il capoverso 5;
+modifica relativa alle sostanze ausiliarie
+26. limitazione delle specifiche o inserimento di un esame supplementare nelle
+specifiche di una sostanza ausiliaria del medicamento;
+27. modifica minore della procedura d’esame di sostanze ausiliarie che non corrispondono ad una farmacopea;
+28. presentazione di un certificato d’idoneità nuovo o aggiornato della Pharmacopoea Europea riguardante il rischio di TSE per una sostanza ausiliaria;
+29. modifiche dell’origine di una sostanza ausiliaria o di un reagente: sostituzione
+di un materiale a rischio TSE con un materiale vegetale o sintetico;
+30. modifica minore della fabbricazione di sostanze ausiliarie che non corrispondono ad una farmacopea e che sono state descritte nella documentazione
+originale;
+modifica relativa alla Farmacopea
+31. modifica dei principi attivi per essere in conformità alla Pharmacopoea
+Europaea, della Pharmacopoea Helvetica o ad un’altra farmacopea riconosciuta in caso di nuovi principi attivi iscritti o aggiornamenti;
+
+54
+
+Ordinanza per l’omologazione di medicamenti
+
+812.212.22
+
+32. modifica delle sostanze ausiliarie per essere in conformità alla Pharmacopoea
+Europea, della Pharmacopoea Helvetica o ad un’altra farmacopea riconosciuta in caso di nuove sostanze ausiliarie iscritte;
+modifica relativa ai medicamenti pronti per l’uso
+33. limitazione delle specifiche o inserimento di un esame supplementare nelle
+specifiche dell’imballaggio primario del medicamento;
+34. modifica della procedura d’esame per l’imballaggio primario;
+35. modifica di una parte del materiale d’imballaggio che non è a contatto con il
+medicamento (p. es. il colore del tappo a pressione, il codice a colori
+dell’anello sulle ampolle, una modifica della protezione dell’ago [plastica
+diversa]);
+36. modifica della composizione qualitativa o quantitativa del materiale
+d’imballaggio primario a condizione che non si tratti di un prodotto sterile,
+una forma farmaceutica semisolida o liquida, che il materiale d’imballaggio
+sia almeno equivalente al materiale autorizzato quanto alle sue proprietà
+rilevanti e che la modifica riguardi solo lo stesso tipo d’imballaggio e lo stesso
+materiale d’imballaggio. È fatto salvo il capoverso 5;
+37. limitazione delle specifiche o inserimento di un esame supplementare nelle
+specifiche del medicamento;
+38. limitazione delle specifiche o inserimento di un esame supplementare nel
+controllo in corso di fabbricazione del medicamento;
+39. modifica delle dimensioni della partita del medicamento. È fatto salvo il
+capoverso 5;
+40. modifica del peso del rivestimento delle compresse o modifica del peso
+dell’involucro delle capsule nelle forme farmaceutiche orali a rilascio immediato;
+41. modifica della forma o della dimensione del contenitore primario o del
+sistema di chiusura;
+42. modifica minore della procedura d’esame per un medicamento. È fatto salvo
+il capoverso 5;
+43. modifica o aggiunta di un’impressione o altri contrassegni (eccetto le linee di
+divisione) di compresse o capsule, compresa la sostituzione o l’aggiunta di
+inchiostri usati per marcare il prodotto;
+44. modifica delle dimensioni di compresse, capsule, supposte o pessari senza
+modifica delle composizione quantitativa e del peso medio. Sono escluse le
+forme farmaceutiche a rilascio modificato/prolungato o gastroresistenti;
+45. modifica della procedura d’esame di dispositivi necessari per somministrare il
+medicamento;
+46. aggiunta o sostituzione di un dispositivo di misurazione o di applicazione che
+non fa parte dell’imballaggio primario (esclusi i dispositivi per inalatori a
+dose controllata);
+55
+
+812.212.22
+
+Sostanze terapeutiche
+
+modifica relativa ai medicamenti per uso veterinario
+47. modifica delle specifiche di un dispositivo di misurazione o di somministrazione per medicamenti per uso veterinario;
+48. modifica della procedura d'esame per un dispositivo di misurazione o di
+somministrazione per medicamenti per uso veterinario.
+2 Se viene presentata una modifica soggetta all’obbligo di notificazione, che comporta
+
+come conseguenza diretta altre modifiche soggette all’obbligo di notificazione, tutte
 le modifiche sono esaminate collettivamente. Nella notificazione comune si deve
 spiegare per quale ragione le altre modifiche soggette all’obbligo di notificazione
 sono una diretta conseguenza della prima modifica soggetta all’obbligo di notificazione.
@@ -3433,7 +3518,7 @@ prodotti del sangue e il plasma sanguigno, i medicamenti immunologici nonché i
 medicamenti fabbricati tramite tecnologia ricombinante, ibridomi e anticorpi monoclonali nonché i medicamenti per terapie avanzate che si basano sui metodi del
 trasferimento genico (medicamenti per terapia genica).
 
-54
+56
 
 Ordinanza per l’omologazione di medicamenti
 
@@ -3458,7 +3543,8 @@ la modifica della forma galenica;
 
 3.
 
-la modifica di un organismo geneticamente modificato in un medicamento;
+la modifica di un organismo geneticamente modificato in un medicamento o
+di principi attivi fabbricati con tecnologie o procedure ricombinanti;
 
 4.
 
@@ -3474,18 +3560,22 @@ la modifica o il completamento di un’indicazione;
 
 7.
 
-la modifica o il completamento di una posologia raccomandata.
+la modifica o il completamento di una posologia raccomandata;
 
-Introdotto dal n. II dell’O dell’Istituto svizzero per gli agenti terapeutici del 12 set. 2002,
-in vigore dal 1° nov. 2002 (RU 2002 3660). Aggiornato dal n. II cpv. 3 dell’O dell’Istituto
-svizzero per gli agenti terapeutici del 22 giu. 2006, in vigore dal 1° ott. 2006
-(RU 2006 3587).
+8.
+
+la modifica o il completamento di un tipo animale target.
+
+Introdotto dal n. II dell’O del Consiglio dell’Istituto del 12 set. 2002 (RU 2002 3660).
+Aggiornato dai n. II cpv. 3 delle O del Consiglio dell’Istituto del 22 giu. 2006 (RU 2006
+3587) e dal n. II cpv. 2 dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
+1° gen. 2013 (RU 2012 5651).
 RS 812.212.21
 
-55
+57
 
 812.212.22
 
-56
+58
 
 Sostanze terapeutiche
