@@ -3,15 +3,15 @@ jurisdiction: "UR"
 number: "3.8111"
 title: "POLIZEIGESETZ"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/90554/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/90556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18232"
 format: "pdf"
 ---
 
 3.8111
 POLIZEIGESETZ (PolG)
-(vom 30. November 2008 1 ; Stand am 1. Januar 2011)
+(vom 30. November 2008 1 ; Stand am 1. Januar 2013)
 
 Das Volk des Kantons Uri,
 gestützt auf Artikel 90 Absatz 1 der Kantonsverfassung 2 ,
@@ -640,7 +640,8 @@ beziehen, über die Folgen der Missachtung der amtlichen Wegweisung
 nach Artikel 292 des Schweizerischen Strafgesetzbuches 12 und über die
 Tatsache, dass die Wegweisung auf Antrag der weggewiesenen Person
 vom zuständigen Landgerichtspräsidium genehmigt werden muss. Im gleichen Sinn informiert sie die gefährdete Person.
-3 Erscheinen vormundschaftliche Massnahmen angezeigt, meldet die Kantonspolizei die Wegweisung so bald als möglich der Vormundschaftsbehörde am Wohnort oder bei Dringlichkeit jener am Aufenthaltsort der betroffenen Person.
+3 Erscheinen Massnahmen des Kindes- und Erwachsenenschutzrechts angezeigt, meldet die Kantonspolizei die Wegweisung so bald als möglich der
+Kindes- und Erwachsenenschutzbehörde. 13
 Artikel 41
 
 Genehmigung
@@ -662,16 +663,19 @@ Gerichtliche Schutzmassnahmen
 
 die gefährdete Person innert sieben Tagen nach der Wegweisung
 beim zuständigen Gericht um Schutzmassnahmen nach Artikel 28 ff., 137
-oder 175 ff. ZGB 13 ersucht, verlängert sich das Rückkehrverbot ohne Weiteres bis zu dessen Entscheid.
+oder 175 ff. ZGB 14 ersucht, verlängert sich das Rückkehrverbot ohne Weiteres bis zu dessen Entscheid.
 2 Das Gericht informiert die Kantonspolizei über den Eingang des Gesuchs
 und teilt die Verlängerung den betroffenen Personen mit.
 
 ___________
 12
-13
 
 SR 311.0
+Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 9. September 2011).
+14
 SR 210
+13
 
 13
 
@@ -684,9 +688,9 @@ Artikel 43
 
 Grundsatz
 
-Soweit dieses Gesetz oder die Schweizerische Strafprozessordnung 14
+Soweit dieses Gesetz oder die Schweizerische Strafprozessordnung 15
 nichts anderes bestimmen, gelten die Vorschriften des Gesetzes über den
-Schutz von Personendaten 15 .
+Schutz von Personendaten 16 .
 Artikel 44
 
 Datenbearbeitung und Datenbearbeitungssysteme
@@ -725,8 +729,8 @@ a) wenn feststeht, dass sie nicht mehr benötigt werden;
 b) spätestens nach einem Jahr, soweit sie nicht weiterhin für ein Straf-, Zivil- oder Verwaltungsverfahren benötigt werden.
 
 ___________
-14
 15
+16
 
 SR 312.0
 RB 2.2511
@@ -762,7 +766,7 @@ fe, wenn diese darum ersuchen.
 2 Die Rechtmässigkeit der Massnahme, für die Vollzugshilfe geleistet wer-
 
 den soll, richtet sich nach dem Recht der ersuchenden Behörde, die Durchführung der Massnahme nach dem für die Kantonspolizei geltenden Recht.
-6a. Kapitel: 16 POLIZEILICHE ERMITTLUNG
+6a. Kapitel: 17 POLIZEILICHE ERMITTLUNG
 Artikel 49a
 
 Polizeiliches Ermittlungsverfahren als Teil
@@ -770,7 +774,7 @@ des Strafverfahrens
 
 1 Das polizeiliche Ermittlungsverfahren als Teil des Strafverfahrens richtet
 
-sich nach den Bestimmungen der Schweizerischen Strafprozessordnung 17 .
+sich nach den Bestimmungen der Schweizerischen Strafprozessordnung 18 .
 2 Die Polizei hat die Anweisungen der Staatsanwaltschaft zu befolgen und
 deren Aufträge zu erfüllen.
 7. Kapitel:
@@ -786,17 +790,17 @@ Grundsatz
 ben unter Berücksichtigung der regionalen Gegebenheiten zweckmässig
 erfüllen kann.
 ___________
-16
+17
 
 Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 16. Juli 2010).
-17
+18
 SR 312.0
 
 15
 
 3.8111
-2 Die Kantonspolizei ist der zuständigen Direktion 18 unterstellt und wird von
+2 Die Kantonspolizei ist der zuständigen Direktion 19 unterstellt und wird von
 
 der Polizeikommandantin oder dem Polizeikommandanten geführt.
 3 In gerichtspolizeilichen Angelegenheiten handelt die Kantonspolizei nach
@@ -825,7 +829,7 @@ Artikel 53
 
 Verwaltungsgebühren
 
-Die Kantonspolizei erhebt Gebühren nach den Bestimmungen der Gebührenverordnung 19 und des Gebührenreglements 20 .
+Die Kantonspolizei erhebt Gebühren nach den Bestimmungen der Gebührenverordnung 20 und des Gebührenreglements 21 .
 Artikel 54
 
 Abgeltung polizeilicher Leistungen
@@ -846,9 +850,9 @@ e) von Personen, die die Kantonspolizei missbräuchlich alarmiert haben.
 3 Der Umfang des Kostenersatzes entspricht in der Regel den Vollkosten
 des Aufwands. Der Regierungsrat legt die Ansätze in einem Reglement fest.
 ___________
-18
 19
 20
+21
 
 Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
 RB 3.2512
@@ -861,7 +865,7 @@ Artikel 55
 
 Belohnung und Vorzeigegeld
 
-Die zuständige Direktion 21 kann eine angemessene Belohnung in Aussicht
+Die zuständige Direktion 22 kann eine angemessene Belohnung in Aussicht
 und Vorzeigegeld zur Verfügung stellen, wenn dies für die Rettung von
 Menschenleben oder für besondere Ermittlungsformen notwendig ist.
 Artikel 56
@@ -911,7 +915,7 @@ deln, Unterlassen oder Dulden vorschreibt und dieses Verhalten rechtmässig durc
 2 Private Sicherheitskräfte verfügen über keine hoheitlichen Befugnisse.
 Ihnen können keine hoheitlichen Befugnisse übertragen werden.
 ___________
-21
+22
 
 Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
 
@@ -928,7 +932,7 @@ Bewilligungspflicht
 
 1 Wer gewerbsmässig private Sicherheitsdienste anbieten oder leisten will,
 
-benötigt dazu eine Bewilligung der zuständigen Direktion 22 .
+benötigt dazu eine Bewilligung der zuständigen Direktion 23 .
 2 Eine Bewilligung benötigt insbesondere, wer gewerbsmässig:
 a) als Privatdetektiv oder Privatdetektivin tätig ist;
 b) Objekt- oder Personenschutz anbietet;
@@ -956,12 +960,12 @@ e) eine genügende Betriebshaftpflichtversicherung abgeschlossen hat; und
 f) nur entsprechend ihrer Aufgabe ausgebildete Sicherheitskräfte einsetzt.
 2 Juristische Personen bezeichnen für die Erteilung der Bewilligung eine
 Vertreterin oder einen Vertreter. Diese müssen jederzeit nachweisen können, dass das mit gewerbsmässigen Sicherheitsdiensten beauftragte Personal die Bewilligungsvoraussetzungen erfüllt.
-3 Die Bewilligung kann unter Auflagen erteilt werden. Die zuständige Direktion 23 kann sie entziehen, wenn die Voraussetzungen nicht mehr erfüllt sind
+3 Die Bewilligung kann unter Auflagen erteilt werden. Die zuständige Direktion 24 kann sie entziehen, wenn die Voraussetzungen nicht mehr erfüllt sind
 oder wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin gegen
 
 ___________
-22
 23
+24
 
 Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
 Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
@@ -969,7 +973,7 @@ Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
 18
 
 3.8111
-die Auflagen verstossen hat. In leichten Fällen kann die zuständige Direktion 24 eine Verwarnung aussprechen.
+die Auflagen verstossen hat. In leichten Fällen kann die zuständige Direktion 25 eine Verwarnung aussprechen.
 Artikel 62
 
 Rechte und Pflichten aus der Bewilligung
@@ -979,8 +983,8 @@ a) ist, soweit zumutbar, zur Zusammenarbeit mit der Kantonspolizei verpflichtet.
 b) hat alles zu unterlassen, was zu Verwechslungen mit der Kantonspolizei
 führen könnte;
 c) hat den Mitarbeitenden einen aussagekräftigen Firmenausweis auszustellen, der der Kantonspolizei auf Verlangen jederzeit vorzuweisen ist.
-Artikel 62a 25 Gerichtliche Verbote
-Allgemeine gerichtliche Verbote, die nach Artikel 239 der Zivilprozessordnung des Kantons Uri vom 23. März 1994 26 rechtskräftig verfügt worden
+Artikel 62a 26 Gerichtliche Verbote
+Allgemeine gerichtliche Verbote, die nach Artikel 239 der Zivilprozessordnung des Kantons Uri vom 23. März 1994 27 rechtskräftig verfügt worden
 sind, gelten als unbefristete gerichtliche Verbote im Sinne von Artikel 258
 ZPO, wenn sie nicht ausdrücklich befristet worden sind.
 Artikel 63
@@ -1011,14 +1015,14 @@ auf öffentlichem Grund einen Anlass veranstaltet, der gesteigerten
 Gemeingebrauch bedeutet oder die öffentliche Ruhe, Ordnung und Sicher-
 
 ___________
-24
+25
 
 Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
 Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 16. Juli 2010).
-26
+27
 RB 9.2211
-25
+26
 
 19
 
@@ -1069,7 +1073,7 @@ Verfügungen nach diesem Gesetz oder der darauf gestützten Rechtserlasse
 können nach den Bestimmungen der Verordnung über die Verwaltungs20
 
 3.8111
-rechtspflege 27 angefochten werden, soweit die besondere Gesetzgebung
+rechtspflege 28 angefochten werden, soweit die besondere Gesetzgebung
 nichts anderes bestimmt.
 Artikel 69
 
@@ -1083,7 +1087,7 @@ Der Landammann: Isidor Baumann
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-27
+28
 
 RB 2.2345
 
