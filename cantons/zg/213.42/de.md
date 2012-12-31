@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "213.42"
 title: "Verordnung zum Gesetz über die familienergänzende Kinderbetreuung"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/213.42/versions/512/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/213.42/versions/1115/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21082"
 format: "lexwork"
 ---
@@ -13,58 +13,64 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die familienergänzende Kinderbetreuung
 
-(Kinderbetreuungsverordnung)
+(Kinderbetreuungsverordnung, KiBeV)
 
-Vom 14. November 2006 (Stand 1. Januar 2009)
+Vom 14. November 2006 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
-in Vollziehung des Gesetzes über die familienergänzende Kinderbetreuung vom 29. September 2005[^1] sowie gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung[^2],
+in Vollziehung der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977[^1], des Gesetzes über die familienergänzende Kinderbetreuung vom 29. September 2005[^2] sowie gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung[^3], \*
 
 beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung betrifft folgende Einrichtungen mit mehr als drei Kindern:
+<sup>1</sup> Diese Verordnung betrifft folgende Angebote der Tagesbetreuung, in denen Kinder unter zwölf Jahren regelmässig tagsüber betreut werden: \*
 
-- a) Tages- und Halbtagesstätten: Tages- und Halbtagesstätten sind Einrichtungen, die regelmässig an fünf Tagen pro Woche mindestens 5 Stunden täglich geöffnet sind und eine Mittagsverpflegung anbieten. Aufgenommen werden in den pädagogisch geführten Betreuungsinstitutionen Kinder ab Säuglingsalter bis zum vollendeten 12. Lebensjahr. Sie bieten folgende Angebote an:
-  -  Kinderkrippe: Sie nimmt Kleinkinder, teilweise auch Säuglinge, bis zum Kindergarten- oder Schuleintritt auf.
-  -  Kinderhaus/Tagesheim: Es nimmt Kinder in der Regel im Alter von 3 Monaten bis 12 Jahren auf.
-  -  Schülerhort: Er nimmt in der Regel Schulkinder im Alter von 6 bis 12 Jahren auf.
-- b) Tagesfamilien: Tagesfamilien betreuen Kinder tagsüber in der eigenen Familie.
-- c) Mittagstische: Mittagstische übernehmen an Werktagen während der Schulzeit die Betreuung und Verpflegung von Schulkindern über die Mittagszeit. In den Schulferien ist dieses Angebot in der Regel nicht vorhanden.
-- d) Randzeitenbetreuung für Schulkinder: In der Randzeitenbetreuung werden Schulkinder vor Unterrichtsbeginn oder nach Unterrichtsende während der Schulzeit betreut.
+- a) \* Kindertagesstätten (Kinderkrippen, Horte usw.): Kindertagesstätten sind Einrichtungen, die mehr als 14 Wochen pro Jahr mehr als 25 Stunden pro Woche geöffnet sind und Kinder auch über Mittag betreuen.
+  -  …
+  -  …
+  -  …
+- b) \* Tagesfamilien: Tagesfamilien betreuen Kinder tagsüber im eigenen Haushalt.
+- c) \* Mittagstische: Mittagstische sind Einrichtungen, die Betreuung und Verpflegung für Schulkinder während der Mittagszeit anbieten.
+- d) \* Randzeitenbetreuung: Die Randzeitenbetreuung ist eine Einrichtung zur Betreuung von Schulkindern ausserhalb der Unterrichtszeit.
 
-<sup>2</sup> Nicht unter diese Verordnung fällt die Kinderbetreuung durch Verwandte und durch Personen ohne Erwerbsabsichten (z.B. Nachbardienste).
+<sup>2</sup> Nicht unter diese Verordnung fallen: \*
 
-###### § 2 Gesuche um eine Betriebsbewilligung
+- a) \* die Kinderbetreuung durch Verwandte und durch Personen ohne Erwerbsabsicht (z.B. Nachbardienste);
+- b) \* die Kinderbetreuung in sozialen Einrichtungen gemäss dem Gesetz über soziale Einrichtungen (SEG)[^4] (z.B. Tagesbetreuung in Kinderheimen und Internaten); sowie
+- c) \* die schulergänzende Betreuung in anerkannten privaten Tagesschulen gemäss dem Schulgesetz[^5] mit integriertem Betreuungskonzept.
 
-<sup>1</sup> Der Betrieb einer Einrichtung zu einer familienergänzenden Kinderbetreuung bedarf einer Bewilligung. Das Gesuch ist bei der Einwohnergemeinde (Standortgemeinde) einzureichen.
+###### § 2 Gesuche um eine Betriebsbewilligung und Aufsicht \*
 
-<sup>2</sup> Für das Verfahren und die Erteilung von Betriebsbewilligungen sowie für die Aufsicht finden die Bestimmungen der eidgenössischen[^3] und der kantonalen Pflege- und Adoptionskinderverordnung[^4] Anwendung.
+<sup>1</sup> Bewilligungspflichtige Angebote der Tagesbetreuung, die mehr als drei Kinder gleichzeitig betreuen, reichen das Gesuch bei der Einwohnergemeinde (Standortgemeinde) ein (§ 4 Abs. 1 und 2 Kinderbetreuungsgesetz[^6]). \*
+
+<sup>2</sup> Für das Verfahren und die Erteilung von Betriebsbewilligungen sowie für die Aufsicht finden die Bestimmungen der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)[^7] Anwendung. Für Einrichtungen gelten die Bestimmungen über die Heimpflege (Art. 13–20 PAVO[^8]), für Tagesfamilien finden die Bestimmungen über die Familienpflege sinngemäss Anwendung (Art. 5, Art. 7, Art. 8 Abs. 1 und 3, Art. 9, Art. 10 Abs. 1 und 2 PAVO[^9]). \*
+
+<sup>3</sup> Der Gemeinderat hat die erteilten Bewilligungen und jährlich einen Bericht über die Aufsichtsbesuche der Direktion des Innern einzureichen (§ 3 Abs. 1 Bst. a Kinderbetreuungsgesetz[^10]). \*
 
 ###### § 3 Qualitätsanforderungen
 
-<sup>1</sup> Einrichtungen müssen folgende Nachweise erbringen:
+<sup>1</sup> Private und gemeindliche Einrichtungen, die mehr als drei Kinder gleichzeitig betreuen, müssen die Qualitätsanforderungen im Anhang dieser Verordnung und folgende Voraussetzungen für den Betrieb erfüllen: \*
 
-- a) geregelte Trägerschaft;
-- b) Finanzierung;
-- c) schriftliche Festlegung der Aufnahmebedingungen;
-- d) pädagogische Betreuung und ein Notfallkonzept;
-- e) Auskunft über die Hygienepflege;
-- f) Gewährleistung des Datenschutzes;
-- g) die gesetzlichen Bau- und Brandschutzvorschriften sind eingehalten und ein Evakuationsplan ist mit der Feuerwehr abgesprochen;
-- h) Haftpflicht- und Sachversicherungen.
+- a) \* die Betriebsorganisation ist geregelt;
+- b) \* die Startfinanzierung ist gesichert;
+- c) \* ein pädagogisches Konzept liegt vor;
+- d) \* Vorkehrungen für den Notfall wurden getroffen (Notfallkonzept);
+- e) \* die notwendigen Hygienemassnahmen wurden getroffen (Hygienekonzept);
+- f) \* ein ausreichender Versicherungsschutz ist gewährleistet.
+- g) \* …
+- h) \* …
 
-<sup>2</sup> Private und gemeindliche Angebote haben die im Anhang festgelegten abgestuften Qualitätsanforderungen zu erfüllen.
+<sup>2</sup> Tagesfamilien müssen die Qualitätsanforderungen im Anhang dieser Verordnung erfüllen. \*
 
-<sup>3</sup> Die zuständige Gemeinde kann in begründeten Fällen Abweichungen von den obigen Qualitätsanforderungen bewilligen, sofern das Wohl der Kinder nicht gefährdet ist.
+<sup>3</sup> Der zuständige Gemeinderat kann in begründeten Fällen Abweichungen von den Qualitätsanforderungen bewilligen, sofern das Wohl der Kinder trotzdem gewährleistet ist. \*
 
-<sup>4</sup> Die zuständige Gemeinde kontrolliert die Einrichtungen.
+<sup>4</sup> Die zuständige Einwohnergemeinde überprüft regelmässig, ob die Qualitätsanforderungen eingehalten werden. \*
 
 ###### § 4 \* …
 
-###### § 5 Mitwirkungspflicht
+###### § 5 Mitwirkungspflicht in gemeindlichen und subventionierten Angeboten \*
 
 <sup>1</sup> Die Erziehungsberechtigten sind verpflichtet, den zuständigen Organen die zur Berechnung der Beiträge erforderlichen Auskünfte vollständig und wahrheitsgemäss zu erteilen sowie die entsprechenden Unterlagen einzureichen.
 
@@ -76,7 +82,7 @@ beschliesst:
 
 ###### § 7 Inkrafttreten
 
-<sup>1</sup> Das Gesetz über die familienergänzende Kinderbetreuung vom 29. September 2005[^5] tritt zusammen mit dieser Verordnung am 1. Januar 2007 in Kraft.
+<sup>1</sup> Das Gesetz über die familienergänzende Kinderbetreuung vom 29. September 2005[^11] tritt zusammen mit dieser Verordnung am 1. Januar 2007 in Kraft.
 
 GS 28, 849
 
@@ -86,16 +92,82 @@ GS 28, 849
 |---|---|---|---|---|
 | 14.11.2006 | 01.01.2007 | Erlass | Erstfassung | GS 28, 849 |
 | 11.11.2008 | 01.01.2009 | § 4 | aufgehoben | GS 29, 971 |
+| 18.12.2012 | 01.01.2013 | Ingress | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, a) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, a), 1. | aufgehoben | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, a), 2. | aufgehoben | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, a), 3. | aufgehoben | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, b) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, c) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, d) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 2 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 2, a) | eingefügt | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 2, b) | eingefügt | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 2, c) | eingefügt | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 2 | Titel geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 2 Abs. 2 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 2 Abs. 3 | eingefügt | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, a) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, b) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, c) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, d) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, e) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, f) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, g) | aufgehoben | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, h) | aufgehoben | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 2 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 3 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 4 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 5 | Titel geändert | GS 31, 713 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.11.2006 | 01.01.2007 | Erstfassung | GS 28, 849 |
+| Ingress | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 1 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 1 Abs. 1, a) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 1 Abs. 1, a), 1. | 18.12.2012 | 01.01.2013 | aufgehoben | GS 31, 713 |
+| § 1 Abs. 1, a), 2. | 18.12.2012 | 01.01.2013 | aufgehoben | GS 31, 713 |
+| § 1 Abs. 1, a), 3. | 18.12.2012 | 01.01.2013 | aufgehoben | GS 31, 713 |
+| § 1 Abs. 1, b) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 1 Abs. 1, c) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 1 Abs. 1, d) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 1 Abs. 2 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 1 Abs. 2, a) | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 713 |
+| § 1 Abs. 2, b) | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 713 |
+| § 1 Abs. 2, c) | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 713 |
+| § 2 | 18.12.2012 | 01.01.2013 | Titel geändert | GS 31, 713 |
+| § 2 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 2 Abs. 2 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 2 Abs. 3 | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 713 |
+| § 3 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1, a) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1, b) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1, c) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1, d) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1, e) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1, f) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1, g) | 18.12.2012 | 01.01.2013 | aufgehoben | GS 31, 713 |
+| § 3 Abs. 1, h) | 18.12.2012 | 01.01.2013 | aufgehoben | GS 31, 713 |
+| § 3 Abs. 2 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 3 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 4 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
 | § 4 | 11.11.2008 | 01.01.2009 | aufgehoben | GS 29, 971 |
+| § 5 | 18.12.2012 | 01.01.2013 | Titel geändert | GS 31, 713 |
 
-[^1]: BGS 213.4
-[^2]: BGS 111.1
-[^3]: SR 211.222.338
-[^4]: BGS 213.41
-[^5]: GS 28, 565 (BGS 213.4)
+[^1]: SR 211.222.338
+[^2]: BGS 213.4
+[^3]: BGS 111.1
+[^4]: BGS 861.5
+[^5]: BGS 412.11
+[^6]: BGS 213.4
+[^7]: SR 211.222.338
+[^8]: SR 211.222.338
+[^9]: SR 211.222.338
+[^10]: BGS 213.4
+[^11]: GS 28, 565 (BGS 213.4)
