@@ -1,50 +1,62 @@
 ---
 jurisdiction: "FR"
 number: "413.1.12"
-title: "Verordnung über die Einführung von kostenpflichtigen Leistungen des Amtes für Berufsberatung und Erwachsenenbildung"
+title: "Verordnung über die kostenpflichtigen Leistungen des Amtes für Berufsberatung und Erwachsenenbildung"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/22001/fr"
+version: "2013-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.1.12/versions/5178/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5022"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.1.12
-Ordonnance
-du 7 décembre 2004
 
-relative à l’introduction de prestations payantes par le
-Service de l’orientation professionnelle et de la formation
-des adultes
+Ordonnance relative aux prestations payantes du Service de l'orientation professionnelle et de la formation des adultes
 
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle ;
-Vu l’article 2 de la loi du 22 novembre 1985 sur l’orientation scolaire et
-professionnelle ;
-Considérant :
-La nouvelle loi fédérale sur la formation professionnelle, entrée en vigueur
-le 1er janvier 2004, ne prévoit plus la gratuité pour les prestations
-d’orientation professionnelle. Aussi, et dans la mesure où la législation
-cantonale sur l’orientation scolaire et professionnelle actuellement en
-vigueur ne s’y oppose pas, le Service de l’orientation professionnelle et de
-la formation des adultes souhaite-t-il introduire de nouvelles prestations en
-matière d’orientation professionnelle pour les adultes et percevoir des
-émoluments à cet effet.
-Sur la proposition de la Direction de l’instruction publique, de la culture et
-du sport,
+du 22.01.2013 (version entrée en vigueur le 01.01.2013)
 
-Arrête :
-Art. 1
-Le Service de l’orientation professionnelle et de la formation des adultes
-peut proposer des prestations payantes, sous forme de bilans de
-compétences, à l’intention des adultes.
-Art. 2
-Les bilans de compétences sont facturés au prix de 800 francs.
-Art. 3
-Cette ordonnance entre en vigueur le 1er janvier 2005.
+Le Conseil d'Etat du canton de Fribourg
 
-1
+Vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle;
 
-413.1.12
+Vu les articles 3 et 6 de la loi du 14 mars 2007 sur l'orientation professionnelle, universitaire et de carrière;
 
-2
+Considérant:
+
+Le Service de l'orientation professionnelle et de la formation des adultes propose, depuis 2004, des prestations payantes en matière d'orientation professionnelle pour adultes.
+
+L'introduction de la validation des acquis pour les personnes désirant obtenir un certificat fédéral de capacité nécessite la mise en place d'un bilan de compétences ciblé sur les expériences professionnelles et personnelles. Les tarifs doivent dès lors être adaptés aux prestations fournies et correspondre aux forfaits définis dans les autres cantons.
+
+Sur la proposition de la Direction de l'instruction publique, de la culture et du sport,
+
+Arrête:
+
+###### Art. 1
+
+<sup>1</sup> Le Service de l'orientation professionnelle et de la formation des adultes peut proposer des prestations payantes, sous forme de bilans de compétences, à l'intention des adultes.
+
+###### Art. 2
+
+<sup>1</sup> Le tarif des bilans de compétences se situe entre 1300 et 1500 francs.
+
+###### Art. 3
+
+<sup>1</sup> L'ordonnance du 7 décembre 2004 relative à l'introduction de prestations payantes par le Service de l'orientation professionnelle et de la formation des adultes (RSF 413.1.12) est abrogée.
+
+###### Art. 4
+
+<sup>1</sup> La présente ordonnance entre en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2013.
+
+2013_002
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 22.01.2013 | Acte | acte de base | 01.01.2013 | 2013_002 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 22.01.2013 | 01.01.2013 | 2013_002 |
