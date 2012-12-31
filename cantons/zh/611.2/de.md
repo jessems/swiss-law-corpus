@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/132213/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/132218/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ a. der Einhaltung des Haushaltsgleichgewichts,
 b. des sparsamen und wirtschaftlichen Mitteleinsatzes,
 c. des Erhalts der kantonalen Vermögenswerte,
 
-1. 4. 12 - 76
+1. 1. 13 - 79
 
 1
 
@@ -157,7 +157,7 @@ Nachtragskredit dem Kantonsrat beantragt werden.
 Nachtragskrediten, die in seine Zuständigkeit fallen, spätestens im
 Zeitpunkt des Nachtragskreditsantrages.
 
-1. 4. 12 - 76
+1. 1. 13 - 79
 
 3
 
@@ -249,7 +249,7 @@ dar:
 a. die Ursachen der Verzögerung der Vorhaben,
 b. die Höhe der beantragten Kreditübertragungen,
 
-1. 4. 12 - 76
+1. 1. 13 - 79
 
 5
 
@@ -313,15 +313,13 @@ b. die entsprechenden Rechnungswerte.
 begründet.
 
 G. Kosten-Leistungs-Rechnung
-§ 25. 1 Die Kosten-Leistungs-Rechnung wird im Sinne einer Leis- Kostentungserfassung mit Aufwandausweis (LEA) als Ist-Rechnung geführt. LeistungsRechnung
-2 Die LEA hat folgenden Mindestanforderungen zu genügen:
+§ 25.9 1 Die Kosten-Leistungs-Rechnung wird im Sinne einer Leis- Kostentungserfassung mit Aufwandausweis (LEA) als Ist-Rechnung geführt. LeistungsDie Ergebnisse werden für das vergangene Jahr nach dem Rechnungs- Rechnung
 (§ 28 CRG)
+abschluss bereitgestellt.
+2 Die LEA hat folgenden Mindestanforderungen zu genügen:
 a. Den Leistungen werden jene Aufwendungen und Erträge zugeordnet, die unmittelbar im Rahmen ihrer Erbringung anfallen.
-b. Die nicht direkt den Leistungen zuordenbaren Aufwendungen
-werden summarisch ausgewiesen.
-c. Die nicht betrieblichen und ausserordentlichen Aufwendungen
-und Erträge, insbesondere die Beiträge an Dritte und von Dritten,
-werden separat ausgewiesen.
+b. Die nicht direkt den Leistungen zuordenbaren Aufwendungen und
+Erträge werden summarisch ausgewiesen.
 3 Die Anwendung von Branchenstandards ist erlaubt. Sofern sie
 den Mindestanforderungen der LEA nicht genügen, bewilligt der
 Regierungsrat auf Antrag der Finanzdirektion ihre Anwendung.
@@ -334,7 +332,7 @@ mit den Richtlinien für die Erarbeitung des KEF Umlageschlüssel fest. und
 2 Die Verrechnung der übrigen intern erbrachten Leistungen regeln
 Leistungserbringer und -bezüger miteinander.
 
-1. 4. 12 - 76
+1. 1. 13 - 79
 
 7
 
@@ -426,7 +424,7 @@ sing) werden als wiederkehrend, jene für Leasing mit Kaufabsicht für Leasing
 (Finanzierungsleasing) als einmalig behandelt.
 2 Im Antrag ist die Wirtschaftlichkeit der Ausgaben für Leasing auszuweisen.
 
-1. 4. 12 - 76
+1. 1. 13 - 79
 
 9
 
@@ -521,7 +519,7 @@ c. gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000,
 sofern sie zulasten eines der im Anhang 1 aufgeführten Konten des
 kantonalen Kontenplans zu verbuchen sind,
 
-1. 4. 12 - 76
+1. 1. 13 - 79
 
 11
 
@@ -614,7 +612,7 @@ Zuwendungen
 Erbschaften, wenn der Kanton gesetzlicher Erbe ist.
 Dritter
 
-1. 4. 12 - 76
+1. 1. 13 - 79
 
 13
 
@@ -676,9 +674,15 @@ In Kraft seit 1. März 2011.
 Kraft seit 1. Januar 2012.
 8 Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In
 Kraft seit 1. Januar 2012.
+9 Fassung gemäss RRB vom 19. September 2012 (OS 67, 561; ABl 2012-10-05).
+In Kraft seit 1. Januar 2013.
+10 Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28).
+In Kraft seit 1. Januar 2013.
+11 Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In
+Kraft seit 1. Januar 2013.
 2
 
-1. 4. 12 - 76
+1. 1. 13 - 79
 
 15
 
@@ -769,13 +773,16 @@ LS 341
 
 LS 410.3
 
+LS 412.100
+
+1. 1. 13 - 79
+
 Einführungsgesetz zum Opferhilfegesetz
 – Kostenanteile an Opferhilfeberatungsstellen
 Gesetz über den Beitritt des Kantons Zürich
 zum Konkordat über die Schulkoordination
 – Beitrag an Kosten des Konkordats
-
-LS 412.100 Volksschulgesetz
+Volksschulgesetz
 – Betriebsbeiträge an die Besoldungen
 der Volksschullehrkräfte
 – Investitionsbeiträge an Schulhausbauten
@@ -789,7 +796,8 @@ von Asylsuchenden
 – Investitionsbeiträge an kommunale Tagessonderschulen
 – Beiträge an die auswärtige Sonderschulung
 und -erziehung
-– Beiträge an den Schulpsychologischen Dienst
+– Beiträge an den Schulpsychologischen
+Dienst
 
 3 Abs. 2
 
@@ -805,76 +813,86 @@ und -erziehung
 65 Abs. 2 lit. b 3
 1 ÜB VSG
 
-LS 413.21 Mittelschulgesetz
-Staatsbeiträge an ausserkantonale Mittelschulen 34
-aufgrund von Vereinbarungen gemäss § 34
-
-1. 4. 12 - 76
-
 17
 
 611.2
-Nr.
 
 Finanzcontrollingverordnung (FCV)
+
+Nr.
+
 Erlass
 
-LS 413.30 Gesetz über die Trägerschaft der Berufsschulen
-– Staatsbeiträge an nichtstaatliche Berufsfachschulen
+§§
+
+LS 413.21
+
+Mittelschulgesetz
+– Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen
+gemäss § 34
+
+34
+
+LS 413.30
+
+Gesetz über die Trägerschaft der Berufsschulen
+– Staatsbeiträge an nichtstaatliche Berufs2
+fachschulen
 – Kostenanteile an übrige Einrichtungen
+4 Abs. 1
 und Veranstaltungen der Berufsschulen
-LS 413.316 Einführungsgesetz zum Bundesgesetz
-über die Berufsbildung (EG BBG)
-– Staatsbeiträge an nichtkantonalen
-Berufsfachschul- und
-Berufsmaturitätsunterricht
-LS 413.41 Gesetz über die hauswirtschaftliche Fortbildung
-– Staatsbeiträge an die hauswirtschaftliche
-Fortbildung
-LS 414.12 Interkantonale Fachhochschulvereinbarung
-ab 2005
-– Beiträge an die Ausbildungskosten
-der Studierenden
-LS 414.418 Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich
-– Jährlicher Beitrag an die Hochschule
-LS 415.17 Interkantonale Universitätsvereinbarung
-– Beiträge an die Ausbildungskosten
-der Studierenden
-LS 415.171 Interkantonales Konkordat
-über universitäre Koordination
-– Beitrag an Kosten der Schweiz. Universitätskonferenz
-LS 415.22 Verordnung über das Ruhegehalt
-der Professorinnen und Professoren
-der Universität Zürich
-– Ruhegehälter der Professorinnen und
-Professoren
-LS 440.28
 
-Opernhausgesetz
+LS 413.3111
 
-SR 613.216 Verordnung über den
-Finanz- und Lastenausgleich (FiLaV)
-– Beiträge an den Ressourcenausgleich
+Einführungsgesetz zum Bundesgesetz über die
+Berufsbildung vom 14. Januar 2008 (EG BBG)
+– Staatsbeiträge an nichtkantonale Berufsfachschulen und Berufsmaturitätsunterricht
+– Staatsbeiträge an überbetriebliche Kurse
+und vergleichbare dritte Lernorte
+– Staatsbeiträge an vorbereitende Kurse für
+die eidgenössischen Berufsprüfungen und
+eidgenössischen höheren Fachprüfungen
+– Staatsbeiträge an die Bildungsgänge an
+höheren Fachschulen
+
+36 Abs. 1
+36 Abs. 2 lit. d
+36 Abs. 1 lit. a
+
+37 Abs. 1 lit. b
+
+LS 413.31210 Verordnung über die Finanzierung von Leistungen der Berufsbildung vom 24. November
+2010 (VFin BBG)
+– Kostenanteile für überbetriebliche Kurse
+5a
+und dritte Lernorte
+– Subventionen an vorbereitende Kurse
+5b
+– Subventionen an Bildungsgänge an höheren 5 c
+Fachschulen
+LS 413.41
+
+LS 414.12
+
+LS 414.418
 
 18
 
-§§
-2
-4 Abs. 1
-36 Abs. 1
+Gesetz über die hauswirtschaftliche Fortbildung
+– Staatsbeiträge an die hauswirtschaftliche
+Fortbildung
+Interkantonale Fachhochschulvereinbarung
+ab 2005
+– Beiträge an die Ausbildungskosten
+der Studierenden
+Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich
+– Jährlicher Beitrag an die Hochschule
 
 8
 
 3
 
 33 Ziff. 1
-3
-
-4 Abs. 3
-
-Verordnung
-4 Abs. 3
-Art. 25 und 50
 
 611.2
 
@@ -882,17 +900,55 @@ Finanzcontrollingverordnung (FCV)
 Nr.
 
 Erlass
-6
 
 §§
 
-LS 700.1
+LS 415.17
+
+Interkantonale Universitätsvereinbarung
+– Beiträge an die Ausbildungskosten
+der Studierenden
+
+3
+
+LS 415.171
+
+LS 415.22
+
+Interkantonales Konkordat
+über universitäre Koordination
+– Beitrag an Kosten der Schweiz. Universitätskonferenz
+Verordnung über das Ruhegehalt
+der Professorinnen und Professoren
+der Universität Zürich
+– Ruhegehälter der Professorinnen und
+Professoren
+
+LS 440.28
+
+4 Abs. 3
+
+Verordnung
+
+Opernhausgesetz
+
+4 Abs. 3
+
+SR 613.21
+
+Verordnung über den
+Finanz- und Lastenausgleich (FiLaV)
+– Beiträge an den Ressourcenausgleich
+
+Art. 25 und 50
+
+LS 700.16
 
 Planungs- und Baugesetz (PBG)
 217 Abs. 1
 – Kostenanteile für Massnahmen zur Erhaltung
-oder Pflege von Ortsbildern von kantonaler und
-regionaler Bedeutung
+oder Pflege von Ortsbildern von kantonaler
+und regionaler Bedeutung
 
 LS 722.1
 
@@ -904,48 +960,23 @@ von Gemeindestrassen
 Winterthur für den Bau und Unterhalt von
 Strassen mit überkommunaler Bedeutung
 
+6
+
+LS 832.01
+
+1. 1. 13 - 79
+
 29 Abs. 1
 30 Abs. 1
 46 und 47
 
-LS 832.01 Einführungsgesetz
+Einführungsgesetz
 Krankenversicherungsgesetz
 – Beiträge an Gemeinden für die Prämien14 Abs. 3
 übernahme der Bezügerinnen und Bezüger
 von Ergänzungsleistungen und Beihilfen
 – Beiträge an Gemeinden für die Prämien18 Abs. 4
 übernahme für Personen unter dem Existenzminimum und aufgrund von Verlustscheinen
-SR 836.1
-
-SR 837.0
-
-LS 851.1
-LS 852.2
-
-1. 4. 12 - 76
-
-Bundesgesetz über die Familienzulagen
-in der Landwirtschaft
-– Beitrag an den Bund für Familienzulagen
-in der Landwirtschaft
-Arbeitslosenversicherungsgesetz des Bundes
-– Kantonsbeitrag an den Bund für den AVIGVollzug
-Sozialhilfegesetz
-– Wirtschaftliche Hilfe
-Gesetz über Jugendheime und Pflegekinderfürsorge
-– Kostenanteile an von Gemeinden oder
-privaten Trägern geführte Jugendheime
-– Beiträge für zürcherische Kinder und
-Jugendliche in ausserkantonalen Heimen
-
-Art. 21
-
-Art. 92 Abs. 7bis
-
-44
-
-7
-9b
 
 19
 
@@ -954,17 +985,40 @@ Art. 92 Abs. 7bis
 Finanzcontrollingverordnung (FCV)
 
 Nr.
-LS 855.1
 
 Erlass
-6
 
-LS 855.2
+SR 836.1
 
-LS 915.3
+Bundesgesetz über die Familienzulagen
+in der Landwirtschaft
+– Beitrag an den Bund für Familienzulagen
+in der Landwirtschaft
 
-20
+§§
 
+Art. 21
+
+SR 837.0
+
+Arbeitslosenversicherungsgesetz des Bundes
+– Kantonsbeitrag an den Bund für den AVIG- Art. 92 Abs. 7bis
+Vollzug
+
+LS 851.1
+
+Sozialhilfegesetz
+– Wirtschaftliche Hilfe
+
+LS 852.2
+
+LS 855.16
+
+Gesetz über Jugendheime und Pflegekinderfürsorge
+– Kostenanteile an von Gemeinden oder
+privaten Trägern geführte Jugendheime
+– Beiträge für zürcherische Kinder und
+Jugendliche in ausserkantonalen Heimen
 Pflegegesetz
 – Kostenanteile für Leistungen
 der Akut- und Übergangspflege
@@ -973,19 +1027,31 @@ von Pflegeheimen und ambulanten
 Leistungserbringern
 – Kostenanteile für nichtpflegerische
 Spitex-Leistungen
-Gesetz über Invalideneinrichtungen
-für Erwachsene
-– Beiträge an die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen
 
-§§
+44
+
+7
+9b
+
 10 Abs. 3
 15 Abs. 4,
 i.V. m. 9 Abs. 4
 13 Abs. 3,
 18 Abs. 1
 
-16 Abs. 1 lit. b
+LS 855.2
 
-Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft
+Gesetz über Invalideneinrichtungen
+für Erwachsene
+– Beiträge an die Kosten der bewilligten Leis- 16 Abs. 1 lit. b
+tungen von ausserkantonalen Einrichtungen
+
+LS 915.3
+
+Konkordat betreffend die Schweizerische
+Hochschule für Landwirtschaft
 – Beitrag an Betriebskosten der Hochschule
+
+20
+
 7
