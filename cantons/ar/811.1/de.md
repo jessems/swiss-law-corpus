@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/9163/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/9166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2536"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 811.1
 
 Gesundheitsgesetz
-vom 25. November 2007 (Stand 1. Januar 2012)
+vom 25. November 2007 (Stand 1. Januar 2013)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 gestützt auf Art. 48 und Art. 74 Abs. 2 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 19951),
@@ -51,7 +51,7 @@ Jede Person trägt im Umfang ihrer Fähigkeiten und Möglichkeiten Verantwortung
 KV (bGS 111.1)
 Art. 39 BG über die Krankenversicherung (KVG; SR 832.10)
 * vgl. Änderungstabelle am Schluss des Erlasses
-1037
+Lf. Nr. / Abl. 1037
 2)
 
 1
@@ -612,7 +612,7 @@ a) Urteilsfähige Personen
 
 Medizinische und pflegerische Massnahmen dürfen nur vorgenommen
 werden, wenn die urteilsfähige Patientin oder der urteilsfähige Patient – ob
-mündig oder nicht – zugestimmt hat.
+volljährig oder nicht – zugestimmt hat. *
 2
 
 Ist mit der Massnahme kein Eingriff in den Körper verbunden, genügt eine
@@ -680,8 +680,7 @@ Ausserrhodische Gesetzessammlung
 
 6
 
-Der Arzt oder die Ärztin erstattet der Vormundschaftsbehörde Meldung,
-wenn: *
+Der Arzt oder die Ärztin erstattet der Kindes- und Erwachsenenschutzbehörde Meldung, wenn: *
 a)
 b)
 c)
@@ -701,7 +700,8 @@ Ausdehnung von Eingriffen
 1
 
 Die Ausdehnung eines Eingriffs über das Mass hinaus, dem die Patientin
-oder der Patient zugestimmt hat, ist zulässig, wenn sie dringlich und unaufschiebbar ist sowie im Interesse und mit mutmasslicher Zustimmung der betreffenden Person erfolgt.
+oder der Patient zugestimmt hat, ist zulässig, wenn sie dringlich und unaufschiebbar ist sowie im Interesse und mit mutmasslicher Zustimmung der
+betreffenden Person erfolgt.
 Art. 27
 
 Patientenverfügung
@@ -741,82 +741,14 @@ des Patienten entspricht. Die Ärztin oder der Arzt kann im Zweifel die Ethikkom
 2
 
 Im Patientendossier ist festzuhalten, aus welchen Gründen der Patientenverfügung nicht entsprochen wird. *
-Art. 29
+Art. 29 *
 
-Zwangsmassnahmen
-a) Grundsatz und zulässige Massnahmen
+…
 
-1
+Art. 30 *
 
-Zwangsmassnahmen gegenüber Patientinnen und Patienten sind nur zulässig,
-a)
-b)
-c)
-2
+…
 
-wenn diese behördlich eingewiesen sind und
-wenn ihnen die Fähigkeit fehlt, nach erfolgter Aufklärung der Behandlung zuzustimmen und
-die Behandlung in ihrem überwiegenden Interesse liegt, mit dem Einweisungsgrund sachlich zusammenhängt und verhältnismässig ist.
-
-Als Massnahmen kommen in Frage:
-
-a)
-b)
-c)
-d)
-
-die Beschränkung des Aufenthaltes im Freien;
-die Einschliessung;
-die mehr als vorübergehende Fixierung;
-die medikamentöse Behandlung.
-
-3
-
-Ausnahmsweise können die frei praktizierende Ärztin oder der frei praktizierende Arzt oder die ärztliche Leitung einer Institution Zwangsmassnahmen anordnen, wenn dies für die Betreuung einer Person unumgänglich ist
-und sofern
-a)
-b)
-
-14
-
-andere, die persönliche Freiheit weniger beeinträchtigende Massnahmen versagt haben oder nicht existieren und
-das Verhalten der Person ihre eigene Sicherheit oder Gesundheit oder
-diejenige anderer Personen erheblich gefährdet oder die Pflege erheblich stört.
-
-Ausserrhodische Gesetzessammlung
-
-Art. 30
-
-811.1
-
-b) Patientenschutz
-
-1
-
-Unter Vorbehalt von Notfällen ist die betroffene Person im Voraus über die
-Gründe von Zwangsmassnahmen zu informieren. Die Zwangsmassnahmen
-sind zu befristen, schriftlich zu dokumentieren und unverzüglich aufzuheben,
-wenn ihr Grund weggefallen ist. *
-1bis
-
-Die betroffene Person, nächste Angehörige, gegebenenfalls die gesetzliche Vertreterin oder der gesetzliche Vertreter und andere nahestehende
-Personen sowie die Ethikkommission können eine schriftliche Begründung
-der Zwangsmassnahme und eine Rechtsmittelbelehrung verlangen. *
-2
-
-Während der Dauer einer Zwangsmassnahme ist die betroffene Person
-sorgfältig zu überwachen. *
-3
-
-Die Anordnung von Zwangsmassnahmen nach Art. 29 Abs. 2 ist der Ethikkommission bekannt zu geben. *
-4
-
-Die betroffene Person, nächste Angehörige, gegebenenfalls die gesetzliche Vertreterin oder der gesetzliche Vertreter und andere nahestehende
-Personen, das Betreuungs- und Pflegepersonal sowie Medizinalpersonen
-können die Ethikkommission ersuchen, eine Zwangsmassnahme zu überprüfen. *
-5
-
-Erhebt die Ethikkommission Einspruch, ist die Zwangsmassnahme abzusetzen.
 Art. 31
 
 Obduktion
@@ -836,28 +768,33 @@ Im Interesse der öffentlichen Gesundheit kann das Departement Gesundheit auch g
 
 Die Bestimmungen der Schweizerischen Strafprozessordnung1) bleiben
 vorbehalten.
-
-1)
-
-Strafprozessordnung (StPO; SR 312.0)
-
-15
-
-811.1
 Art. 32
-
-Ausserrhodische Gesetzessammlung
 
 Entnahme von Organen, Geweben oder Zellen
 
 1
 
-Die Entnahme von Organen, Geweben und Zellen zu Transplantationszwecken richtet sich nach dem eidgenössischen Transplantationsgesetz1).
+Die Entnahme von Organen, Geweben und Zellen zu Transplantationszwecken richtet sich nach dem eidgenössischen Transplantationsgesetz2).
 2
 
-Bei urteilsunfähigen oder unmündigen Personen ist vor der Entnahme die
-Zustimmung der Ethikkommission einzuholen2).
+Bei urteilsunfähigen oder minderjährigen Personen ist vor der Entnahme
+die Zustimmung der Ethikkommission einzuholen3). *
+
+1)
+2)
+3)
+
+14
+
+Strafprozessordnung (StPO; SR 312.0)
+SR 810.21
+Art. 13 Abs. 2 lit. i Transplantationsgesetz (SR 810.21)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 33
+
+811.1
 
 Forschung
 
@@ -890,20 +827,7 @@ Der Regierungsrat legt auf dem Verordnungsweg fest, welche Berufe unter
 dieses Gesetz fallen und unter welchen Bedingungen sie ausgeübt werden
 dürfen. Er umschreibt insbesondere die für die Berufsausübung erforderlichen Fähigkeitsausweise und Ausbildungsgänge. Er kann Regelungen
 schweizerischer oder kantonaler Behörden und Fachorganisationen allgemeinverbindlich erklären.
-
-1)
-2)
-
-16
-
-SR 810.21
-Art. 13 Abs. 2 lit. i Transplantationsgesetz (SR 810.21)
-
-Ausserrhodische Gesetzessammlung
-
 Art. 35
-
-811.1
 
 Berufsausübungsbewilligungen
 a) Grundsätze
@@ -918,13 +842,19 @@ a)
 b)
 c)
 d)
-e)
-f)
 
 Krankheiten, Verletzungen und andere krankhafte Störungen der körperlichen und psychischen Gesundheit feststellen und behandeln sowie Untersuchungen an Patientinnen und Patienten vornehmen;
 Krankheiten und Verletzungen von Tieren behandeln;
 medizinische Leistungen zu Lasten der Sozialversicherung erbringen;
 Geburtshilfe ausüben;
+15
+
+811.1
+e)
+f)
+
+Ausserrhodische Gesetzessammlung
+
 Verrichtungen zur Veränderung der Empfängnis- und Zeugungsfähigkeit vornehmen;
 im Bereich der kantonalen Zuständigkeit Arzneimittel herstellen, weiterverarbeiten, abgeben oder anwenden.
 
@@ -961,12 +891,7 @@ eine ausreichende Berufshaftpflichtversicherung abgeschlossen hat.
 
 Personen, denen in einem anderen Kanton aus gesundheitspolizeilichen
 Gründen die Bewilligung verweigert oder entzogen wurde, darf keine Berufsausübungsbewilligung erteilt werden.
-17
-
-811.1
 Art. 37
-
-Ausserrhodische Gesetzessammlung
 
 c) Bedingungen und Auflagen; Erlöschen
 
@@ -981,8 +906,17 @@ bei vorübergehender Einstellung der Tätigkeit erlischt sie nach zwei Jahren.
 
 Stellt eine Gesundheitsfachperson ihre Tätigkeit ganz oder vorübergehend
 ein, hat sie dies dem Departement Gesundheit zu melden.
+
+16
+
+Ausserrhodische Gesetzessammlung
+
 Art. 38
 1
+
+811.1
+
+d) Entzug
 
 Die Bewilligung ist ganz oder teilweise zu entziehen:
 
@@ -1003,25 +937,19 @@ wiederholter Verletzung der Berufspflichten oder wegen des Berufes
 unwürdigen Verhaltens sowie wegen vorsätzlich begangener strafbarer Handlungen oder schwerwiegender oder trotz Verwarnung wiederholter Verstösse gegen die Gesundheitsgesetzgebung sowie bei Gesundheitsfachpersonen, welche Tiere behandeln, auch gegen die Tierschutz- und Tierseuchengesetzgebung.
 
 Art. 39
-1
-
-d) Entzug
 
 Stellvertretung und Assistenztätigkeit
+
+1
 
 Das Departement Gesundheit regelt die Voraussetzungen, unter denen
 Stellvertretungen, Assistenztätigkeit und die Weiterführung einer Praxis im
 Fall der Verhinderung oder des Todes einer Gesundheitsfachperson zulässig sind.
 
-18
-
-Ausserrhodische Gesetzessammlung
-
 VIII. Rechte und Pflichten der Gesundheitsfachpersonen
 Art. 40
 1
 
-811.1
 (8.)
 
 Sorgfaltspflicht
@@ -1032,12 +960,19 @@ a)
 b)
 c)
 d)
-e)
 
 ihren Beruf sorgfältig und den berufsethischen Richtlinien entsprechend auszuüben,
 die erforderlichen Weiter- und Fortbildungen zu betreiben,
 die Rechte und Pflichten der Patientinnen und Patienten nach Massgabe der Art. 20 ff. zu beachten,
 sich an die Grenzen ihrer Kompetenzen zu halten,
+
+17
+
+811.1
+e)
+
+Ausserrhodische Gesetzessammlung
+
 mit anderen Gesundheitsfachpersonen zusammenzuarbeiten, wenn es
 die Interessen einer Patientin oder eines Patienten erfordern.
 
@@ -1069,17 +1004,7 @@ Zahnärztinnen und Zahnärzte ist Sache der Berufsverbände. Die Gesundheitsfach
 2
 
 Der Regierungsrat kann Organisationsvorgaben machen. Ist die Gesundheitsversorgung der Bevölkerung oder der Tierbestände durch die Organisation nicht gewährleistet, trifft er die erforderlichen Massnahmen.
-
-1)
-
-StGB (SR 311.0)
-
-19
-
-811.1
 Art. 43
-
-Ausserrhodische Gesetzessammlung
 
 Beistandspflicht
 
@@ -1087,7 +1012,18 @@ Beistandspflicht
 
 Gesundheitsfachpersonen sind verpflichtet, in dringenden Fällen Beistand
 zu leisten. Darüber hinaus besteht keine Verpflichtung zur Annahme von Patientinnen oder Patienten.
+
+1)
+
+18
+
+StGB (SR 311.0)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 44
+
+811.1
 
 Aufzeichnungspflicht
 
@@ -1125,14 +1061,7 @@ auf grobe Missachtung der Tierschutzgesetzgebung dem Veterinärdienst bekannt zu
 Die Gesundheitsfachpersonen sind auch ohne Entbindung von der Schweigepflicht berechtigt, den zuständigen Behörden Beobachtungen zu melden,
 die auf ein Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche
 Gesundheit oder die sexuelle Integrität schliessen lassen.
-
-20
-
-Ausserrhodische Gesetzessammlung
-
 Art. 46
-
-811.1
 
 Werbung
 
@@ -1140,6 +1069,13 @@ Werbung
 
 Werbung für eigene Dienstleistungen auf dem Gebiet des Gesundheitswesens darf nur machen, wer die zur Berufsausübung erforderliche Bewilligung
 besitzt.
+
+19
+
+811.1
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Die Werbung darf nicht aufdringlich, übertrieben oder anstössig sein und
@@ -1186,12 +1122,7 @@ medizinische Laboratorien;
 Einrichtungen zur Bekämpfung der Suchtmittelabhängigkeit;
 Einrichtungen für Gesundheitsförderung, Prävention und Rehabilitation.
 
-21
-
-811.1
 Art. 49
-
-Ausserrhodische Gesetzessammlung
 
 Bewilligung
 
@@ -1203,10 +1134,18 @@ Die Institutionen des Gesundheitswesens bedürfen einer Betriebsbewilligung des 
 Die Bewilligung wird erteilt, wenn die Institution
 
 a)
+
+20
+
+über eine Leitung mit der erforderlichen Ausbildung und über qualifiziertes Personal in genügender Zahl verfügt,
+
+Ausserrhodische Gesetzessammlung
+
 b)
 c)
 
-über eine Leitung mit der erforderlichen Ausbildung und über qualifiziertes Personal in genügender Zahl verfügt,
+811.1
+
 zweckmässig organisiert ist,
 über geeignete Räumlichkeiten und die erforderliche Ausrüstung verfügt sowie den Anforderungen an Hygiene und Sicherheit der Patientinnen und Patienten genügt.
 
@@ -1228,6 +1167,8 @@ Der Regierungsrat kann in der Verordnung Einzelheiten regeln.
 Art. 50
 1
 
+Einschränkung und Entzug der Bewilligung
+
 Die Bewilligung ist einzuschränken oder zu entziehen:
 
 a)
@@ -1237,12 +1178,6 @@ c)
 d)
 e)
 
-1)
-
-22
-
-Einschränkung und Entzug der Bewilligung
-
 wenn nicht mehr alle Voraussetzungen für die Erteilung erfüllt sind;
 bei schwerwiegenden oder trotz Verwarnung wiederholten Verstössen
 der verantwortlichen Personen gegen die Berufspflichten;
@@ -1251,19 +1186,24 @@ Patientinnen und Patienten oder deren Kostenträgerinnen und Kostenträgern;
 bei schwerwiegenden Mängeln in der Organisation oder der angebotenen Leistungen;
 bei Missachtung von Auflagen oder Bedingungen, die im Zusammenhang mit der Bewilligung verfügt wurden.
 
-Vgl. Art. 46 Abs. 2
-
-Ausserrhodische Gesetzessammlung
-
 Art. 51
-
-811.1
 
 Aufnahmepflichten *
 
 1
 
 Die Institutionen des Gesundheitswesens sind verpflichtet, Personen aufzunehmen, die notfallmässig einer Behandlung bedürfen.
+
+1)
+
+Vgl. Art. 46 Abs. 2
+
+21
+
+811.1
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Spitäler und ähnliche Einrichtungen stationärer medizinischer und pflegerischer Versorgung sind im Rahmen des Leistungsauftrags und ihrer Kapazitäten verpflichtet: *
@@ -1303,16 +1243,17 @@ Art. 52b * b) Spitalplanung und Pflegeheimplanung
 Der Kanton erstellt nach dem Bundesgesetz über die Krankenversicherung
 eine mittel- und langfristige, jährlich fortgeschriebene Planung der stationären medizinischen und pflegerischen Versorgung der Einwohnerinnen und
 Einwohner. Er koordiniert nach dem Bundesgesetz über die Krankenversicherung die Planung mit den anderen Kantonen.
-23
-
-811.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Die Planung umfasst insbesondere die Bereiche Untersuchung, Behandlung und Pflege von Kranken einschliesslich medizinische Prävention und
 Rehabilitation.
+
+22
+
+Ausserrhodische Gesetzessammlung
+
+811.1
+
 3
 
 Als Planungsgrundlage dienen insbesondere der aktuelle Stand der Versorgung, der absehbare Bedarf, die voraussichtlichen Angebote und die Entwicklungsziele.
@@ -1346,13 +1287,7 @@ und entsprechenden Kostenberechnungen dem Departement Gesundheit innert Frist ei
 Der Regierungsrat kann bei Bedarf für bestimmte Leistungen ausserkantonale Spitäler und ähnliche Institutionen des Gesundheitswesens zum Angebot einladen.
 5
 
-24
-
 Die Spital- und die Pflegeheimliste wird veröffentlicht.
-
-Ausserrhodische Gesetzessammlung
-
-811.1
 
 Art. 52d * d) Voraussetzungen für die Aufnahme in die Spital- und die
 Pflegeheimliste
@@ -1362,6 +1297,12 @@ In die Spitalliste aufgenommen werden Leistungserbringer im Kanton, die
 
 a)
 b)
+
+nach der Evaluation der beanspruchten Leistungen einen entsprechenden Leistungsauftrag bekommen (Art. 52e);
+die Aufnahmepflichten nach Art. 51 erfüllen;
+23
+
+811.1
 c)
 
 d)
@@ -1369,8 +1310,8 @@ e)
 
 f)
 
-nach der Evaluation der beanspruchten Leistungen einen entsprechenden Leistungsauftrag bekommen (Art. 52e);
-die Aufnahmepflichten nach Art. 51 erfüllen;
+Ausserrhodische Gesetzessammlung
+
 für bestimmte medizinische Behandlungen und Pflegeleistungen eine
 Mindestfallzahl vorweisen oder Qualitätskriterien der Behandlungen erfüllen, soweit solche Mindestfallzahlen oder Qualitätskriterien einheitlich vereinbart werden oder allgemein anerkannt sind;
 ihre Leistungsaufträge wirtschaftlich und wirksam erfüllen sowie über
@@ -1392,6 +1333,9 @@ c)
 d)
 
 e)
+f)
+g)
+3
 
 von einem Leistungserbringer ein bestimmtes, integrales Leistungsspektrum zur Sicherstellung der Grundversorgung einer Region fordert;
 von einem Leistungserbringer zur Sicherstellung der akutstationären
@@ -1400,23 +1344,19 @@ die nicht angeboten wurde;
 die Sicherstellung des ärztlichen Dienstes im Haus während 24 Stunden fordert;
 einen Leistungserbringer verpflichtet, mit einem oder mehreren anderen Leistungserbringern im Kanton oder ausserhalb des Kantons Leistungen in Kooperation zu erbringen;
 einen Leistungserbringer verpflichtet, einen Seelsorgedienst anzubieten;
-
-25
-
-811.1
-f)
-g)
-
-Ausserrhodische Gesetzessammlung
-
 einen Leistungserbringer verpflichtet, einen Sozialdienst für die Beratung der Patientinnen und Patienten anzubieten;
 einen Leistungserbringer verpflichten, die Rechte der Patientinnen und
 Patienten sowie den Datenschutz sicherzustellen.
 
-3
-
 Der Regierungsrat bestimmt die Voraussetzungen und allfälligen Auflagen
 für die Aufnahme in die Pflegeheimliste im Einzelnen.
+
+24
+
+Ausserrhodische Gesetzessammlung
+
+811.1
+
 4
 
 Er kann bei Bedarf ausserkantonale Leistungserbringer in die Spital- oder
@@ -1456,23 +1396,24 @@ Streitschlichtung und -entscheidung.
 
 Der Regierungsrat kann mit ausserkantonalen Leistungserbringern Vereinbarungen abschliessen und ihnen darin Leistungsaufträge erteilen.
 Art. 52f *
-1
 
 f) Verpflichtung
 
+1
+
 Der Regierungsrat kann, soweit dies zur Sicherstellung der Gesundheitsversorgung nötig ist, Institutionen des Gesundheitswesens im Kanton verpflichten, bestimmte Leistungen zu erbringen.
-
-26
-
-Ausserrhodische Gesetzessammlung
-
-811.1
-
 Art. 52g * g) Einschränkung oder Entzug eines Leistungsauftrages
 1
 
 Der Regierungsrat kann in begründeten Fällen nach vorausgehender Mahnung an den Leistungserbringer einen laufenden Leistungsauftrag
 einschränken oder mit sofortiger Wirkung aufheben.
+
+25
+
+811.1
+
+Ausserrhodische Gesetzessammlung
+
 Art. 52h * Weitere Anforderungen
 a) Offenlegungspflicht
 1
@@ -1512,12 +1453,13 @@ Die Informationen der Leistungserbringer werden soweit möglich anonymisiert üb
 
 Das Departement Gesundheit evaluiert periodisch die erbrachten Leistungen und erstattet dem Regierungsrat darüber Bericht.
 
-27
-
-811.1
-Art. 52j *
+26
 
 Ausserrhodische Gesetzessammlung
+
+Art. 52j *
+
+811.1
 
 Finanzielles
 a) Finanzierung
@@ -1560,19 +1502,18 @@ c)
 
 1)
 
-28
-
 versorgungspolitisch sinnvolle ambulante Pflichtleistungen der obligatorischen Krankenversicherung in der Pädiatrie und der Psychiatrie;
 versorgungspolitisch sinnvolle ambulante oder stationäre Pflichtleistungen der Unfall-, Invaliden- und Militärversicherung;
 Leistungen innovativer Versorgungsmodelle der Pädiatrie und Psychiatrie;
 
 KVG (SR 832.10)
 
-Ausserrhodische Gesetzessammlung
-
-d)
+27
 
 811.1
+d)
+
+Ausserrhodische Gesetzessammlung
 
 Nichtpflichtleistungen im Rahmen neuer Untersuchungs- und Behandlungsmethoden.
 
@@ -1631,16 +1572,17 @@ Betriebskontrollen zuständig.
 2)
 3)
 
+28
+
 HMG (SR 812.21)
 SR 812.21)
 HMG (SR 812.21)
 
-29
+Ausserrhodische Gesetzessammlung
 
-811.1
 Art. 55
 
-Ausserrhodische Gesetzessammlung
+811.1
 
 Marktüberwachung und Inspektion
 
@@ -1690,10 +1632,11 @@ Der Regierungsrat erlässt die erforderlichen Vorschriften zum Vollzug der
 gesundheitspolizeilichen Bestimmungen des Bundes, insbesondere in folgenden Bereichen:
 a)
 b)
-1)
 
 Übertragbare Krankheiten;4)
 Betäubungsmittel;5)
+
+1)
 
 SR 812.21
 bGS 233.2)
@@ -1705,15 +1648,14 @@ Vgl. Epidemiengesetz (EpG; SR 818.101)
 Vgl. Betäubungsmittelgesetz (BetmG; SR 812.121)
 2)
 
-30
+29
 
-Ausserrhodische Gesetzessammlung
-
+811.1
 c)
 d)
 e)
 
-811.1
+Ausserrhodische Gesetzessammlung
 
 Lebensmittel und Gebrauchsgegenstände;1)
 Tierseuchen;2)
@@ -1768,15 +1710,14 @@ bGS 511.2
 Art. 23 Epidemiengesetz (EpG; SR 818.101)
 2)
 
-31
-
-811.1
+30
 
 Ausserrhodische Gesetzessammlung
 
 XIV. Bestattungswesen
 Art. 62
 
+811.1
 (14.)
 
 Zuständigkeit
@@ -1818,22 +1759,23 @@ darum ersucht haben, oder den Erbberechtigten Rechnung gestellt werden.
 
 XV. Verwaltungsmassnahmen
 Art. 65
-1
 
 (15.)
 
 Ausübung der Aufsicht
+
+1
 
 Das Departement Gesundheit kann jederzeit Inspektionen und Kontrollen
 durchführen oder durchführen lassen. Ihren Organen ist der unbeschränkte
 Zutritt zu Praxis- und Geschäftsräumen zu gewähren. Das Amtsgeheimnis
 und die Bestimmungen des Datenschutzes sind dabei zu beachten.
 
-32
-
-Ausserrhodische Gesetzessammlung
+31
 
 811.1
+
+Ausserrhodische Gesetzessammlung
 
 2
 
@@ -1870,11 +1812,11 @@ des Gesundheitswesens oder Dritter
 Entscheide der Gesundheitsbehörden gegenüber Gesundheitsfachpersonen, Institutionen des Gesundheitswesens oder betroffenen Dritten unterliegen dem Rekurs an das Departement, oder, wenn dieses entscheidet, an
 den Regierungsrat.
 
-33
-
-811.1
+32
 
 Ausserrhodische Gesetzessammlung
+
+811.1
 
 2
 
@@ -1933,8 +1875,6 @@ a)
 1)
 2)
 
-34
-
 Aufhebung bisherigen Rechts
 
 Gesetz vom 24. April 1965 über das Gesundheitswesen2);
@@ -1942,8 +1882,9 @@ Gesetz vom 24. April 1965 über das Gesundheitswesen2);
 VRPG (bGS 143.1)
 bGS 811.1 (lf. Nr. 222)
 
-Ausserrhodische Gesetzessammlung
+33
 
+811.1
 b)
 c)
 d)
@@ -1954,7 +1895,7 @@ h)
 i)
 j)
 
-811.1
+Ausserrhodische Gesetzessammlung
 
 Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz1);
 Prüfungsreglement für kantonal approbierte Zahnärzte vom 8. Juni
@@ -2004,1531 +1945,878 @@ Von den Stimmberechtigten am 25. November 2007 angenommen.
 1. Januar 2008.
 2)
 
-35
-
-811.1
+34
 
 Ausserrhodische Gesetzessammlung
+
+811.1
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
 
 Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 
 Element
 Art. 1 Abs. 2bis
-
-19.09.2011
-
-01.01.2012
-
-19.09.2011
-
-01.01.2012
-
-Art. 4 Abs. 1,
-eingefügt
-abis)
-Art. 4 Abs. 1, h) aufgehoben
-
-19.09.2011
-
-01.01.2012
-
-19.09.2011
-
-01.01.2012
-
-Art. 4 Abs. 1,
-eingefügt
-hbis)
-Art. 6 Abs. 1, b) aufgehoben
-
-19.09.2011
-
-01.01.2012
-
-Art. 6 Abs. 1, c) aufgehoben
-
-19.09.2011
-
-01.01.2012
-
-Art. 6 Abs. 1, d) eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 6 Abs. 1, e) eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 6 Abs. 1, f) eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 6 Abs. 1, g) eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 7 Abs. 1, c) geändert
-
-19.09.2011
-
-01.01.2012
-
-19.09.2011
-
-01.01.2012
-
-Art. 7 Abs. 1,
-eingefügt
-cbis)
-Art. 7 Abs. 1, d) geändert
-
-19.09.2011
-
-01.01.2012
-
-Art. 7 Abs. 1, e) geändert
-
-19.09.2011
-
-01.01.2012
-
-Art. 7 Abs. 1, f) aufgehoben
-
-19.09.2011
-
-01.01.2012
-
+Art. 4 Abs. 1, abis)
+Art. 4 Abs. 1, h)
+Art. 4 Abs. 1, hbis)
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 1, c)
+Art. 6 Abs. 1, d)
+Art. 6 Abs. 1, e)
+Art. 6 Abs. 1, f)
+Art. 6 Abs. 1, g)
+Art. 7 Abs. 1, c)
+Art. 7 Abs. 1, cbis)
+Art. 7 Abs. 1, d)
+Art. 7 Abs. 1, e)
+Art. 7 Abs. 1, f)
 Art. 7 Abs. 1, i)
-
-19.09.2011
-
-01.01.2012
-
-Art. 8 Abs. 2, d) geändert
-
-19.09.2011
-
-01.01.2012
-
-19.09.2011
-
-01.01.2012
-
-Art. 8 Abs. 2,
-ebis)
+Art. 8 Abs. 2, d)
+Art. 8 Abs. 2, ebis)
 Art. 8 Abs. 3
+Art. 8 Abs. 3, a)
+Art. 8 Abs. 3, b)
+Art. 8 Abs. 3, c)
+Art. 8 Abs. 3, d)
+Art. 8 Abs. 3, e)
+Art. 8 Abs. 3, f)
+Art. 8 Abs. 4
+Art. 11
+Art. 12 Abs. 3
+Art. 23
+Art. 23 Abs. 5
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 25 Abs. 2, a)
+Art. 25 Abs. 2, b)
+Art. 25 Abs. 2, c)
+Art. 25 Abs. 2, d)
+Art. 25 Abs. 2, e)
+Art. 25 Abs. 3
+Art. 25 Abs. 4
+Art. 25 Abs. 5
+Art. 25 Abs. 6
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Art. 27 Abs. 4
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+Art. 30 Abs. 1
+Art. 30 Abs. 1bis
 
+Änderung
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+
+Lf. Nr. / Abl.
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1199 / 2011, S. 1104
+1198 / 2011, S. 1091
+1199 / 2011, S. 1104
+1199 / 2011, S. 1104
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1199 / 2011, S. 1104
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+
+35
+
+811.1
+Beschluss
 19.09.2011
-
-01.01.2012
-
-Art. 8 Abs. 3, a) eingefügt
-
 19.09.2011
-
-01.01.2012
-
-Art. 8 Abs. 3, b) eingefügt
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+20.02.2012
+20.02.2012
+20.02.2012
+20.02.2012
+20.02.2012
 
 36
 
-Änderung
-eingefügt
-
-eingefügt
-
-eingefügt
-geändert
-
-Lf. Nr. / Abl.
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1199 / 2011, S.
-1104
-1198 / 2011, S.
-1091
-1199 / 2011, S.
-1104
-1199 / 2011, S.
-1104
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1199 / 2011, S.
-1104
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-
 Ausserrhodische Gesetzessammlung
-
-Beschluss
-19.09.2011
 
 Inkrafttreten
 01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
-Änderung
-Art. 8 Abs. 3, c) eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 8 Abs. 3, d) eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 8 Abs. 3, e) eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 8 Abs. 3, f) eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 8 Abs. 4
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 11
-
-aufgehoben
-
-19.09.2011
-
-01.01.2012
-
-Art. 12 Abs. 3
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 23
-
-Titel geändert
-
-19.09.2011
-
-01.01.2012
-
-Art. 23 Abs. 5
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 25 Abs. 1
-
-geändert
-
-19.09.2011
-
-01.01.2012
-
-Art. 25 Abs. 2
-
-geändert
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-19.09.2011
-
-01.01.2012
-
-19.09.2011
-
-01.01.2012
-
-19.09.2011
-
-01.01.2012
-
-19.09.2011
-
-01.01.2012
-
-Art. 25 Abs. 2,
-a)
-Art. 25 Abs. 2,
-b)
-Art. 25 Abs. 2,
-c)
-Art. 25 Abs. 2,
-d)
-Art. 25 Abs. 2,
-e)
-Art. 25 Abs. 3
-
-19.09.2011
-
-01.01.2012
-
-Art. 25 Abs. 4
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 25 Abs. 5
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 25 Abs. 6
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 27 Abs. 1
-
-geändert
-
-19.09.2011
-
-01.01.2012
-
-Art. 27 Abs. 2
-
-geändert
-
-19.09.2011
-
-01.01.2012
-
-Art. 27 Abs. 3
-
-geändert
-
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-811.1
-Lf. Nr. / Abl.
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-
-37
-
-811.1
-
-Ausserrhodische Gesetzessammlung
-
-Beschluss
-19.09.2011
-
-Inkrafttreten
-01.01.2012
-
-Element
-Art. 27 Abs. 4
-
-Änderung
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 28 Abs. 1
-
-geändert
-
-19.09.2011
-
-01.01.2012
-
-Art. 28 Abs. 2
-
-geändert
-
-19.09.2011
-
-01.01.2012
-
-Art. 30 Abs. 1
-
-geändert
-
-19.09.2011
-
-01.01.2012
-
-Art. 30 Abs. 1bis eingefügt
-
-19.09.2011
-
-01.01.2012
-
 Art. 30 Abs. 2
-
-geändert
-
-19.09.2011
-
-01.01.2012
-
 Art. 30 Abs. 3
-
-geändert
-
-19.09.2011
-
-01.01.2012
-
 Art. 30 Abs. 4
-
-geändert
-
-19.09.2011
-
-01.01.2012
-
 Art. 33 Abs. 1
-
-geändert
-
-19.09.2011
-
-01.01.2012
-
 Art. 33 Abs. 2
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
 Art. 51
-
-Titel geändert
-
-19.09.2011
-
-01.01.2012
-
 Art. 51 Abs. 2
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
 Titel 10.
-
-geändert
-
-19.09.2011
-
-01.01.2012
-
 Art. 52
-
-aufgehoben
-
-19.09.2011
-
-01.01.2012
-
 Art. 52 Abs. 3
-
-aufgehoben
-
-19.09.2011
-
-01.01.2012
-
 Art. 52 Abs. 4
-
-aufgehoben
-
-19.09.2011
-
-01.01.2012
-
 Art. 52 Abs. 5
-
-aufgehoben
-
-19.09.2011
-
-01.01.2012
-
 Art. 52a
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
 Art. 52b
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
 Art. 52c
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
 Art. 52d
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
 Art. 52e
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
 Art. 52f
-
-eingefügt
-
-38
-
-Lf. Nr. / Abl.
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1199 / 2011, S.
-1104
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-
-Ausserrhodische Gesetzessammlung
-
-Beschluss
-19.09.2011
-
-Inkrafttreten
-01.01.2012
-
-Element
 Art. 52g
+Art. 52h
+Art. 52i
+Art. 52j
+Art. 52k
+Art. 52l
+Titel 15a.
+Art. 66a
+Art. 66b
+Art. 24 Abs. 1
+Art. 25 Abs. 6
+Art. 29
+Art. 30
+Art. 32 Abs. 2
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 52h
-
+Titel geändert
 eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 52i
-
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 52j
-
 eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 52k
-
 eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 52l
-
 eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Titel 15a.
-
 eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 66a
-
 eingefügt
-
-19.09.2011
-
-01.01.2012
-
-Art. 66b
-
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 
-811.1
 Lf. Nr. / Abl.
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-
-39
-
-811.1
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1199 / 2011, S. 1104
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1206 / 2012, S. 246
+1206 / 2012, S. 246
+1206 / 2012, S. 246
+1206 / 2012, S. 246
+1206 / 2012, S. 246
 
 Ausserrhodische Gesetzessammlung
+
+811.1
 
 Änderungstabelle - Nach Artikel
 Element
 Art. 1 Abs. 2bis
-
-Inkrafttreten
-01.01.2012
-
-Änderung
-eingefügt
-
-Art. 4 Abs. 1,
-19.09.2011
-abis)
-Art. 4 Abs. 1, h) 19.09.2011
-
-01.01.2012
-
-eingefügt
-
-01.01.2012
-
-aufgehoben
-
-Art. 4 Abs. 1,
-19.09.2011
-hbis)
-Art. 6 Abs. 1, b) 19.09.2011
-
-01.01.2012
-
-eingefügt
-
-01.01.2012
-
-aufgehoben
-
-Art. 6 Abs. 1, c) 19.09.2011
-
-01.01.2012
-
-aufgehoben
-
-Art. 6 Abs. 1, d) 19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 6 Abs. 1, e) 19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 6 Abs. 1, f) 19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 6 Abs. 1, g) 19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 7 Abs. 1, c) 19.09.2011
-
-01.01.2012
-
-geändert
-
-Art. 7 Abs. 1,
-19.09.2011
-cbis)
-Art. 7 Abs. 1, d) 19.09.2011
-
-01.01.2012
-
-eingefügt
-
-01.01.2012
-
-geändert
-
-Art. 7 Abs. 1, e) 19.09.2011
-
-01.01.2012
-
-geändert
-
-Art. 7 Abs. 1, f) 19.09.2011
-
-01.01.2012
-
-aufgehoben
-
+Art. 4 Abs. 1, abis)
+Art. 4 Abs. 1, h)
+Art. 4 Abs. 1, hbis)
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 1, c)
+Art. 6 Abs. 1, d)
+Art. 6 Abs. 1, e)
+Art. 6 Abs. 1, f)
+Art. 6 Abs. 1, g)
+Art. 7 Abs. 1, c)
+Art. 7 Abs. 1, cbis)
+Art. 7 Abs. 1, d)
+Art. 7 Abs. 1, e)
+Art. 7 Abs. 1, f)
 Art. 7 Abs. 1, i)
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 8 Abs. 2, d) 19.09.2011
-
-01.01.2012
-
-geändert
-
-Art. 8 Abs. 2,
-ebis)
+Art. 8 Abs. 2, d)
+Art. 8 Abs. 2, ebis)
 Art. 8 Abs. 3
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-geändert
-
-Art. 8 Abs. 3, a) 19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 8 Abs. 3, b) 19.09.2011
-
-01.01.2012
-
-eingefügt
-
-40
-
-Beschluss
-19.09.2011
-
-Lf. Nr. / Abl.
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1199 / 2011, S.
-1104
-1198 / 2011, S.
-1091
-1199 / 2011, S.
-1104
-1199 / 2011, S.
-1104
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1199 / 2011, S.
-1104
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-
-Ausserrhodische Gesetzessammlung
-
-Element
-Beschluss
-Art. 8 Abs. 3, c) 19.09.2011
-
-Inkrafttreten
-01.01.2012
-
-Änderung
-eingefügt
-
-Art. 8 Abs. 3, d) 19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 8 Abs. 3, e) 19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 8 Abs. 3, f) 19.09.2011
-
-01.01.2012
-
-eingefügt
-
+Art. 8 Abs. 3, a)
+Art. 8 Abs. 3, b)
+Art. 8 Abs. 3, c)
+Art. 8 Abs. 3, d)
+Art. 8 Abs. 3, e)
+Art. 8 Abs. 3, f)
 Art. 8 Abs. 4
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
 Art. 11
-
-19.09.2011
-
-01.01.2012
-
-aufgehoben
-
 Art. 12 Abs. 3
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
 Art. 23
-
-19.09.2011
-
-01.01.2012
-
-Titel geändert
-
 Art. 23 Abs. 5
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
+Art. 24 Abs. 1
 Art. 25 Abs. 1
-
-19.09.2011
-
-01.01.2012
-
-geändert
-
 Art. 25 Abs. 2
-
-19.09.2011
-
-01.01.2012
-
-geändert
-
-Art. 25 Abs. 2,
-a)
-Art. 25 Abs. 2,
-b)
-Art. 25 Abs. 2,
-c)
-Art. 25 Abs. 2,
-d)
-Art. 25 Abs. 2,
-e)
+Art. 25 Abs. 2, a)
+Art. 25 Abs. 2, b)
+Art. 25 Abs. 2, c)
+Art. 25 Abs. 2, d)
+Art. 25 Abs. 2, e)
 Art. 25 Abs. 3
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
 Art. 25 Abs. 4
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
 Art. 25 Abs. 5
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
 Art. 25 Abs. 6
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
+Art. 25 Abs. 6
 Art. 27 Abs. 1
-
-19.09.2011
-
-01.01.2012
-
-geändert
-
 Art. 27 Abs. 2
-
-19.09.2011
-
-01.01.2012
-
-geändert
-
 Art. 27 Abs. 3
-
-19.09.2011
-
-01.01.2012
-
-geändert
-
-811.1
-Lf. Nr. / Abl.
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-
-41
-
-811.1
-
-Ausserrhodische Gesetzessammlung
-
-Element
 Art. 27 Abs. 4
-
-Beschluss
-19.09.2011
-
-Inkrafttreten
-01.01.2012
-
-Änderung
-eingefügt
-
 Art. 28 Abs. 1
-
-19.09.2011
-
-01.01.2012
-
-geändert
-
 Art. 28 Abs. 2
 
-19.09.2011
-
-01.01.2012
-
-geändert
-
-Art. 30 Abs. 1
-
-19.09.2011
-
-01.01.2012
-
-geändert
-
-Art. 30 Abs. 1bis 19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 30 Abs. 2
-
-19.09.2011
-
-01.01.2012
-
-geändert
-
-Art. 30 Abs. 3
-
-19.09.2011
-
-01.01.2012
-
-geändert
-
-Art. 30 Abs. 4
-
-19.09.2011
-
-01.01.2012
-
-geändert
-
-Art. 33 Abs. 1
-
-19.09.2011
-
-01.01.2012
-
-geändert
-
-Art. 33 Abs. 2
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 51
-
-19.09.2011
-
-01.01.2012
-
-Titel geändert
-
-Art. 51 Abs. 2
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Titel 10.
-
-19.09.2011
-
-01.01.2012
-
-geändert
-
-Art. 52
-
-19.09.2011
-
-01.01.2012
-
-aufgehoben
-
-Art. 52 Abs. 3
-
-19.09.2011
-
-01.01.2012
-
-aufgehoben
-
-Art. 52 Abs. 4
-
-19.09.2011
-
-01.01.2012
-
-aufgehoben
-
-Art. 52 Abs. 5
-
-19.09.2011
-
-01.01.2012
-
-aufgehoben
-
-Art. 52a
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 52b
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 52c
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 52d
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 52e
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 52f
-
-19.09.2011
-
-01.01.2012
-
-eingefügt
-
-42
-
-Lf. Nr. / Abl.
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1199 / 2011, S.
-1104
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-
-Ausserrhodische Gesetzessammlung
-
-Element
-Art. 52g
-
 Beschluss
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+20.02.2012
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+20.02.2012
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
 19.09.2011
 
 Inkrafttreten
 01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 
 Änderung
 eingefügt
-
-Art. 52h
-
-19.09.2011
-
-01.01.2012
-
 eingefügt
-
-Art. 52i
-
-19.09.2011
-
-01.01.2012
-
+aufgehoben
 eingefügt
-
-Art. 52j
-
-19.09.2011
-
-01.01.2012
-
+aufgehoben
+aufgehoben
 eingefügt
-
-Art. 52k
-
-19.09.2011
-
-01.01.2012
-
 eingefügt
-
-Art. 52l
-
-19.09.2011
-
-01.01.2012
-
 eingefügt
-
-Titel 15a.
-
-19.09.2011
-
-01.01.2012
-
 eingefügt
-
-Art. 66a
-
-19.09.2011
-
-01.01.2012
-
+geändert
 eingefügt
-
-Art. 66b
-
-19.09.2011
-
-01.01.2012
-
+geändert
+geändert
+aufgehoben
 eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1199 / 2011, S. 1104
+1198 / 2011, S. 1091
+1199 / 2011, S. 1104
+1199 / 2011, S. 1104
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1199 / 2011, S. 1104
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1206 / 2012, S. 246
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1206 / 2012, S. 246
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+
+37
 
 811.1
-Lf. Nr. / Abl.
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
-1198 / 2011, S.
-1091
+Element
+Art. 29
+Art. 30
+Art. 30 Abs. 1
+Art. 30 Abs. 1bis
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 30 Abs. 4
+Art. 32 Abs. 2
+Art. 33 Abs. 1
+Art. 33 Abs. 2
+Art. 51
+Art. 51 Abs. 2
+Titel 10.
+Art. 52
+Art. 52 Abs. 3
+Art. 52 Abs. 4
+Art. 52 Abs. 5
+Art. 52a
+Art. 52b
+Art. 52c
+Art. 52d
+Art. 52e
+Art. 52f
+Art. 52g
+Art. 52h
+Art. 52i
+Art. 52j
+Art. 52k
+Art. 52l
+Titel 15a.
+Art. 66a
+Art. 66b
 
-43
+38
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+20.02.2012
+20.02.2012
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+20.02.2012
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+19.09.2011
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Lf. Nr. / Abl.
+1206 / 2012, S. 246
+1206 / 2012, S. 246
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1206 / 2012, S. 246
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1199 / 2011, S. 1104
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
+1198 / 2011, S. 1091
