@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.21"
 title: "Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/124.21/versions/3631/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/124.21/versions/4088/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15932"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen
 
 (Verantwortlichkeitsgesetz)
 
-Vom 26.06.1966 (Stand 01.01.2011)
+Vom 26.06.1966 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -86,13 +86,15 @@ beschliesst:
 
 ###### § 11 Schadenersatzbegehren Verfahren
 
-<sup>1</sup> Das Schadenersatzbegehren ist bei Verantwortlichkeit des Staates beim zuständigen Departement, bei Gemeinden beim Ammannamt zuhanden des Gemeinderates und bei Körperschaften und Anstalten beim geschäftsleitenden Organ einzureichen.
+<sup>1</sup> Das Schadenersatzbegehren ist bei Verantwortlichkeit des Staates beim zuständigen Departement, bei Verantwortlichkeit der Gemeinden beim Gemeindepräsidium und bei Verantwortlichkeit von Körperschaften und Anstalten beim geschäftsleitenden Organ schriftlich und begründet einzureichen.\*
 
-<sup>2</sup> Wird zum Anspruch innert 3 Monaten seit seiner Geltendmachung nicht oder ablehnend Stellung genommen, so kann beim Verwaltungsgericht als einziger Instanz nach § 50[^1] Absatz 1 Ziffer 1 des Gesetzes über die Gerichtsorganisation vom 5. März 1961 innert 6 Monaten Klage eingereicht werden.
+<sup>2</sup> Wird zum Schadenersatzbegehren innert 3 Monaten seit seiner Einreichung nicht oder ablehnend Stellung genommen, so kann beim Verwaltungsgericht Klage eingereicht werden. Wird beim Verwaltungsgericht vorher Klage eingereicht, so überweist es die Angelegenheit dem zuständigen Departement, Gemeindepräsidium oder geschäftsleitenden Organ.\*
 
-<sup>3</sup> Die Haftung des Staates nach den §§ 2 ff. erlischt, wenn der Geschädigte sein Begehren auf Schadenersatz oder Genugtuung nicht innert eines Jahres seit Kenntnis des Schadens einreicht, auf alle Fälle nach 10 Jahren seit dem Tage der schädigenden Handlung.
+<sup>3</sup> Durch die Einreichung des Schadenersatzbegehrens wird die Verjährung unterbrochen.\*
 
-<sup>4</sup> Bei Schadenersatzbegehren aus zivilrechtlichen Streitigkeiten bleiben die zivilrechtlichen Bestimmungen und die Schweizerische Zivilprozessordnung[^2] vorbehalten.\*
+<sup>4</sup> Bei Schadenersatzbegehren aus zivilrechtlichen Streitigkeiten bleiben die zivilrechtlichen Bestimmungen und die Schweizerische Zivilprozessordnung[^1] vorbehalten.\*
+
+<sup>5</sup> Vorbehalten bleiben abweichende Bestimmungen zum Verfahren nach der Spezialgesetzgebung.\*
 
 ###### § 12 Versicherung gegen Folgen der Haftung
 
@@ -114,25 +116,23 @@ beschliesst:
 
 <sup>1</sup> Dem Staate, der nach diesem Gesetz oder nach anderen Vorschriften Ersatz geleistet hat, steht der Rückgriff auf die Beamten zu, die den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
 
-<sup>2</sup> Der Staat hat den Beamten, die von einer Rückgriffsklage bedroht sind, von einem Schadenersatzbegehren unverzüglich Kenntnis zu geben und im Sinne der Schweizerischen Zivilprozessordnung[^3] den Streit zu verkünden.\*
+<sup>2</sup> Der Staat hat den Beamten, die von einer Rückgriffsklage bedroht sind, von einem Schadenersatzbegehren unverzüglich Kenntnis zu geben und im Sinne der Schweizerischen Zivilprozessordnung[^2] den Streit zu verkünden.\*
 
 <sup>3</sup> Bei obligationenrechtlich angestellten oder beauftragten Personen richtet sich der Rückgriff nach Privatrecht.
 
-###### § 15 OR als ergänzendes Recht Verantwortlichkeit mehrerer
+###### § 15 OR als ergänzendes Recht Verantwortlichkeit mehrerer und Verjährung\*
 
 <sup>1</sup> Auf die Ansprüche des Staates nach den §§ 13 und 14 sind im übrigen die Bestimmungen des Schweizerischen Obligationenrechtes über die Entstehung von Obligationen durch unerlaubte Handlungen anwendbar.
 
 <sup>2</sup> Haben mehrere Beamte einen Schaden gemeinsam verschuldet, so haben sie in Abweichung von Artikel 50 des Schweizerischen Obligationenrechtes je nach der Grösse des Verschuldens anteilmässig dafür aufzukommen.
 
+<sup>3</sup> Die Verjährung der Rückgriffsforderung beginnt mit der Anerkennung oder der rechtskräftigen Feststellung der Schadenersatzpflicht.\*
+
 ###### § 16 Geltendmachung und Verfahren
 
-<sup>1</sup> Über streitige Ansprüche des Staates gegenüber Beamten urteilt das Verwaltungsgericht als einzige Instanz im Sinne von § 50[^4] Absatz 1 Ziffer 1 des Gesetzes über die Gerichtsorganisation. Vorbehalten bleibt § 11 Absatz 4.
+<sup>1</sup> Über streitige Ansprüche des Staates gegenüber Beamten urteilt das Verwaltungsgericht als einzige Instanz im Sinne von § 50[^3] Absatz 1 Ziffer 1 des Gesetzes über die Gerichtsorganisation. Vorbehalten bleibt § 11 Absatz 4.
 
-###### § 17 Verwirkung und Verjährung
-
-<sup>1</sup> Schadenersatzklagen gegen Beamte sind innerhalb eines Jahres anzubringen, nachdem das klageberechtigte Organ von der Schädigung Kenntnis erhalten hat, spätestens aber 10 Jahre nach der schädigenden Handlung. Wird der Anspruch nicht in den angegebenen Fristen geltend gemacht, so tritt Verwirkung beziehungsweise Verjährung ein.
-
-<sup>2</sup> Rückgriffsklagen sind innerhalb eines Jahres, nachdem Bestand und Umfang der Schadenersatzpflicht des Staates anerkannt oder gerichtlich festgestellt sind, einzureichen.
+###### § 17\* …
 
 ###### § 18 Instanzen
 
@@ -182,7 +182,7 @@ beschliesst:
 
 ###### § 25 Disziplinarstrafen
 
-<sup>1</sup> Die Disziplinarstrafen sind:[^5]
+<sup>1</sup> Die Disziplinarstrafen sind:[^4]
 
 - a) Verweis;
 - b) Busse bis 3000 Franken;
@@ -239,7 +239,7 @@ beschliesst:
 
 <sup>1</sup> Disziplinarvergehen verjähren innert 5 Jahren seit ihrer Begehung. Sieht das Strafrecht eine längere Verjährung vor, so gilt diese auch für das Disziplinarrecht.
 
-<sup>2</sup> Für die Dauer einer strafrechtlichen Untersuchung ruht die disziplinarrechtliche Verjährung. Im übrigen sind Artikel 71 und 72 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^6] (Beginn, Ruhen und Unterbrechung der Verjährung) sinngemäss anzuwenden.
+<sup>2</sup> Für die Dauer einer strafrechtlichen Untersuchung ruht die disziplinarrechtliche Verjährung. Im übrigen sind Artikel 71 und 72 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^5] (Beginn, Ruhen und Unterbrechung der Verjährung) sinngemäss anzuwenden.
 
 # 4. Übergangs- und Schlussbestimmungen
 
@@ -247,9 +247,9 @@ beschliesst:
 
 <sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Vorschriften in Gesetzen und Verordnungen werden aufgehoben. Insbesondere treten ausser Kraft:
 
-- a) die §§ 29-39 des Gesetzes über das Staatspersonal vom 23. November 1941[^7];
-- b) die §§ 149 Absätze 2-4, 150, 151 Absätze 2-3, 154-158 des Gemeindegesetzes vom 27. März 1949[^8];
-- c) die §§ 29-32 der Vollzugsverordnung zum Gemeindegesetz vom 13. September 1949[^9].
+- a) die §§ 29-39 des Gesetzes über das Staatspersonal vom 23. November 1941[^6];
+- b) die §§ 149 Absätze 2-4, 150, 151 Absätze 2-3, 154-158 des Gemeindegesetzes vom 27. März 1949[^7];
+- c) die §§ 29-32 der Vollzugsverordnung zum Gemeindegesetz vom 13. September 1949[^8].
 
 <sup>2</sup> …\*
 
@@ -262,6 +262,14 @@ beschliesst:
 <sup>3</sup> Wurde eine Dienstpflichtverletzung vor Inkrafttreten dieses Gesetzes verübt, das Disziplinarverfahren aber erst nachher eingeleitet, so wird dasjenige Recht angewendet, das für den Betroffenen das mildere ist.
 
 <sup>4</sup> Anstände über die Anwendung alten oder neuen Rechtes entscheidet das Verwaltungsgericht in Fünferbesetzung.
+
+###### § 32<sup>bis</sup>\* Übergangsbestimmung zur Gesetzesänderung vom 29. August 2012
+
+<sup>1</sup> Auf alle Schadenersatzbegehren, welche bei Inkrafttreten des geänderten § 11 beim zuständigen Departement, der zuständigen Gemeindebehörde oder dem zuständigen geschäftsleitenden Organ hängig sind, ist das neue Recht anwendbar. Für Staatshaftungsverfahren, bei welchen die Klagefrist nach dem bisherigen § 11 Absatz 2 noch läuft, gilt das bisherige Recht. Ist die Verwirkung nach dem bisherigen Recht bereits eingetreten, so ist sie weiterhin beachtlich.
+
+<sup>2</sup> Vorbehalten bleibt das Übergangsrecht für den Bereich der medizinischen Staatshaftung gemäss Spezialgesetzgebung.
+
+<sup>3</sup> Auf Schadenersatz- und Rückgriffsklagen gegen Beamte, die nach Inkrafttreten des geänderten § 15 anhängig gemacht werden, ist das neue Recht anwendbar.
 
 ###### § 33 Inkrafttreten
 
@@ -293,6 +301,14 @@ GS 83, 299
 | 10.03.2010 | 01.01.2011 | § 11 Abs. 4 | geändert | - |
 | 10.03.2010 | 01.01.2011 | § 14 Abs. 2 | geändert | - |
 | 10.03.2010 | 01.01.2011 | § 28 Abs. 2 | geändert | - |
+| 29.08.2012 | 01.01.2013 | § 11 Abs. 1 | geändert | GS 2012, 52 |
+| 29.08.2012 | 01.01.2013 | § 11 Abs. 2 | geändert | GS 2012, 52 |
+| 29.08.2012 | 01.01.2013 | § 11 Abs. 3 | geändert | GS 2012, 52 |
+| 29.08.2012 | 01.01.2013 | § 11 Abs. 5 | eingefügt | GS 2012, 52 |
+| 29.08.2012 | 01.01.2013 | § 15 | Sachüberschrift geändert | GS 2012, 52 |
+| 29.08.2012 | 01.01.2013 | § 15 Abs. 3 | eingefügt | GS 2012, 52 |
+| 29.08.2012 | 01.01.2013 | § 17 | aufgehoben | GS 2012, 52 |
+| 29.08.2012 | 01.01.2013 | § 32<sup>bis</sup> | eingefügt | GS 2012, 52 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -300,8 +316,15 @@ GS 83, 299
 |---|---|---|---|---|
 | Erlass | 26.06.1966 | 01.07.1966 | Erstfassung | GS 83, 299 |
 | § 1 Abs. 3 | 12.05.2004 | 01.01.2006 | geändert | - |
+| § 11 Abs. 1 | 29.08.2012 | 01.01.2013 | geändert | GS 2012, 52 |
+| § 11 Abs. 2 | 29.08.2012 | 01.01.2013 | geändert | GS 2012, 52 |
+| § 11 Abs. 3 | 29.08.2012 | 01.01.2013 | geändert | GS 2012, 52 |
 | § 11 Abs. 4 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 11 Abs. 5 | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
 | § 14 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 15 | 29.08.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 52 |
+| § 15 Abs. 3 | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
+| § 17 | 29.08.2012 | 01.01.2013 | aufgehoben | GS 2012, 52 |
 | § 18 Abs. 2 | 01.12.1985 | 01.01.1986 | geändert | - |
 | § 22 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 24 | 05.04.1981 | 01.01.1982 | totalrevidiert | - |
@@ -316,13 +339,13 @@ GS 83, 299
 | § 26 Abs. 2 | 16.02.1992 | 01.07.1992 | geändert | - |
 | § 28 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 31 Abs. 2 | 13.03.1977 | 01.05.1977 | aufgehoben | - |
+| § 32<sup>bis</sup> | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
 
-[^1]: Aufgehoben. Es gilt § 48 Buchstabe a GO vom 13. März 1977; BGS 125.12..
+[^1]: SR 272.
 [^2]: SR 272.
-[^3]: SR 272.
-[^4]: Aufgehoben. Es gilt § 48 Buchstabe a GO vom 13. März 1977; BGS 125.12.
-[^5]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^6]: SR 311.0.
-[^7]: GS 75, 337 (BGS 126.1).
-[^8]: GS 78,21 (BGS 131.1).
-[^9]: GS 78, 50.
+[^3]: Aufgehoben. Es gilt § 48 Buchstabe a GO vom 13. März 1977; BGS 125.12.
+[^4]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^5]: SR 311.0.
+[^6]: GS 75, 337 (BGS 126.1).
+[^7]: GS 78,21 (BGS 131.1).
+[^8]: GS 78, 50.
