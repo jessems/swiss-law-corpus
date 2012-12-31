@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/296"
 title: "Ordinanza del DFGP del 22 aprile 2011 sugli strumenti di misurazione dei gas di scarico degli impianti a combustione (OMGC)"
 short: "OMGC"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/296/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-296-20110701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/296/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-296-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,12 @@ degli impianti a combustione
 941.210.3
 
 (OMGC)
-del 22 aprile 2011 (Stato 1° luglio 2011)
+del 22 aprile 2011 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
-visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771
-sulla metrologia;
 visti gli articoli 5 capoverso 2, 8 capoverso 2, 16 capoverso 2, 24 capoverso 3 e 33
-dell’ordinanza del 15 febbraio 20062 sugli strumenti di misurazione (ordinanza sugli
-strumenti di misurazione),
+dell’ordinanza del 15 febbraio 20061 sugli strumenti di misurazione (ordinanza sugli
+strumenti di misurazione),2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -63,9 +61,10 @@ pari o inferiore a 70 kW.
 
 RU 2011 2177
 1
-RS 941.20
-2
 RS 941.210
+2
+Nuovo testo giusta il n. I 4 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 3
 RS 814.318.142.1
 
@@ -74,7 +73,7 @@ RS 814.318.142.1
 941.210.3
 Art. 3
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Definizioni
 
@@ -157,7 +156,7 @@ Procedure per l’immissione in commercio
 
 Per gli strumenti di misurazione dei gas di scarico degli impianti a combustione
 alimentati con olio o gas sono prescritte l’ammissione ordinaria, eseguita
-dall’Ufficio federale di metrologia (METAS), e la verificazione iniziale conformemente all’allegato 5 dell’ordinanza sugli strumenti di misurazione, eseguita dal
+dall’Istituto federale di metrologia5 (METAS), e la verificazione iniziale conformemente all’allegato 5 dell’ordinanza sugli strumenti di misurazione, eseguita dal
 METAS o da un laboratorio di verificazione legittimato.
 Art. 6
 
@@ -188,11 +187,16 @@ eseguita annualmente da una persona competente.
 menti di uno specifico fabbricante se le caratteristiche metrologiche degli strumenti
 di misurazione utilizzati lo consentono o lo esigono.
 
+5
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+
 3
 
 941.210.3
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Sezione 3:
 Strumenti di misurazione dei gas di scarico degli impianti
@@ -271,9 +275,9 @@ La presente ordinanza entra in vigore il 1° luglio 2011.
 
 941.210.3
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 1
+Allegato 16
 (art. 4)
 
 Requisiti specifici per gli strumenti di misurazione dei gas di
@@ -282,7 +286,7 @@ A
 
 Norme applicabili
 Se non sono indicati altri requisiti specifici, si applicano quelli definiti dalle
-norme SN EN 50379-1:20045 e SN EN 50379-2:20046.
+norme SN EN 50379-1:20047 e SN EN 50379-2:20048.
 
 B
 
@@ -299,11 +303,12 @@ Componente (analita)
 
 1.2
 
-5
-
 6
-
 7
+
+8
+
+9
 
 6
 
@@ -331,20 +336,22 @@ da 0 a 20 %
 
 Indice di fuliggine
 – L’indice di fuliggine è determinato conformemente all’allegato A della
-norma SN EN 267:2009 (D)7. Compreso tra 1 e 10, è determinato mediante una scala comparativa ed è indicato in cifre intere.
-
+norma SN EN 267:2009 (D)9. Compreso tra 0 e 9, è determinato
+mediante una scala comparativa ed è indicato in cifre intere.
+Aggiornato dal n. I 4 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia di
+metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 SN EN 50379-1:2004, Specifica per apparecchi elettrici portatili per la misurazione dei
 parametri dei gas combusti di apparecchi per riscaldamento – Parte 1: Requisiti generali e
 metodi di prova. La norma è disponibile (in tedesco e francese) presso l’Associazione
 svizzera di normalizzazione (SNV), 8400 Winterthur. È inoltre consultabile gratuitamente
-presso l’Ufficio federale di metrologia, 3003 Berna.
+presso l’Istituto federale di metrologia, 3003 Berna.
 SN EN 50379-2:2004, Specifica per apparecchi elettrici portatili per la misurazione dei
 parametri dei gas combusti di apparecchi per riscaldamento – Parte 2: Requisiti specifici
 per apparecchi impiegati in misurazioni e analisi aventi valore legale. La norma è disponibile (in tedesco e francese) presso l’Associazione svizzera di normalizzazione (SNV),
-8400 Winterthur. È inoltre consultabile gratuitamente presso l’Ufficio federale di metrologia, 3003 Berna.
+8400 Winterthur. È inoltre consultabile gratuitamente presso l’Istituto federale di metrologia, 3003 Berna.
 SN EN 267:2010, Bruciatori automatici per combustibili liquidi ad aria soffiata. Il testo
-della norma è disponibile (in tedesco e francese) presso l’Associazione svizzera di normalizzazione (SNV), 8400 Winterthur. È inoltre consultabile gratuitamente presso l’Ufficio
-federale di metrologia, 3003 Berna.
+della norma è disponibile (in tedesco e francese) presso l’Associazione svizzera di normalizzazione (SNV), 8400 Winterthur; www.snv.ch. È inoltre consultabile gratuitamente
+presso l’Istituto federale di metrologia, 3003 Berna-Wabern.
 
 Strumenti di misurazione dei gas di scarico e degli impianti a combustione
 
@@ -428,7 +435,7 @@ di ±0,4 dm3 a condizioni ambiente per cm2 della superficie utile del filtro.
 941.210.3
 3.3
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Temperatura del gas di scarico e dell’aria di combustione
 Errori massimi tollerati per la temperatura del gas di scarico:
@@ -539,7 +546,7 @@ l’identificazione dello strumento, la data e il tipo di lavori svolti, gli str
 
 941.210.3
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 menti di misurazione e di controllo utilizzati, la persona che li ha effettuati e
 la sua firma.
@@ -586,7 +593,7 @@ A
 
 Norme applicabili
 Se non sono indicati altri requisiti specifici, si applicano quelli definiti dalle
-norme SN EN 50379-1:20048 e SN EN 50379-2:20049.
+norme SN EN 50379-1:200410 e SN EN 50379-2:200411.
 
 B
 
@@ -619,9 +626,9 @@ Il fabbricante deve indicare i valori delle condizioni di funzionamento nominali
 
 2.1
 
-8
+10
 
-9
+11
 
 per le grandezze d’influenza negli ambienti climatico, meccanico ed elettromagnetico:
 – temperatura ambiente da +5 °C a +40 °C,
@@ -633,17 +640,17 @@ SN EN 50379-1:2004, Specifica per apparecchi elettrici portatili per la misurazi
 parametri dei gas combusti di apparecchi per riscaldamento – Parte 1: Requisiti generali e
 metodi di prova. La norma è disponibile (in tedesco e francese) presso l’Associazione
 svizzera di normalizzazione (SNV), 8400 Winterthur. È inoltre consultabile gratuitamente
-presso l’Ufficio federale di metrologia, 3003 Berna.
+presso l’Istituto federale di metrologia, 3003 Berna.
 SN EN 50379-2:2004, Specifica per apparecchi elettrici portatili per la misurazione dei
 parametri dei gas combusti di apparecchi per riscaldamento – Parte 2: Requisiti specifici
 per apparecchi impiegati in misurazioni e analisi aventi valore legale. La norma è disponibile (in tedesco e francese) presso l’Associazione svizzera di normalizzazione (SNV),
-8400 Winterthur. È inoltre consultabile gratuitamente presso l’Ufficio federale di metrologia, 3003 Berna.
+8400 Winterthur. È inoltre consultabile gratuitamente presso l’Istituto federale di metrologia, 3003 Berna.
 
 11
 
 941.210.3
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 2.2
 
@@ -683,7 +690,7 @@ combustione alimentati con legna.
 
 4.2
 
-I tempi di reazione indicati nella norma SN EN 50379-1:200410 si applicano
+I tempi di reazione indicati nella norma SN EN 50379-1:200412 si applicano
 ai cambiamenti positivi e negativi bruschi della concentrazione volumetrica.
 
 4.3
@@ -709,7 +716,7 @@ che ne risultino influenzati i valori di misurazione.
 Dopo una misurazione e prima di spegnere lo strumento di misurazione, i
 sensori devono essere puliti in modo adeguato con aria fresca.
 
-10
+12
 
 12
 
@@ -717,7 +724,7 @@ SN EN 50379-1:2004, Specifica per apparecchi elettrici portatili per la misurazi
 parametri dei gas combusti di apparecchi per riscaldamento – Parte 1: Requisiti generali e
 metodi di prova. La norma è disponibile (in tedesco e francese) presso l’Associazione
 svizzera di normalizzazione (SNV), 8400 Winterthur. È inoltre consultabile gratuitamente
-presso l’Ufficio federale di metrologia, 3003 Berna.
+presso l’Istituto federale di metrologia, 3003 Berna.
 
 Strumenti di misurazione dei gas di scarico e degli impianti a combustione
 
@@ -776,7 +783,7 @@ degli strumenti di misurazione dei gas di scarico degli impianti a combustione a
 
 941.210.3
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 3
 
