@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "817.11"
 title: "Spitalgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/817.11/versions/3881/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/817.11/versions/4092/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15460"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Spitalgesetz
 
 (SpiG)
 
-Vom 12.05.2004 (Stand 01.01.2012)
+Vom 12.05.2004 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -205,11 +205,29 @@ beschliesst:
 
 ###### § 19\* Rechtsbeziehungen zu Dritten
 
-<sup>1</sup> Die Leistungsvereinbarung zwischen der Aktiengesellschaft und dem Kanton ist ein Vertrag nach öffentlichem Recht. Die Haftung der Aktiengesellschaft und ihres Personals richtet sich nach dem Verantwortlichkeitsgesetz.
+<sup>1</sup> Die Leistungsvereinbarung zwischen der Aktiengesellschaft und dem Kanton ist ein Vertrag nach öffentlichem Recht.\*
 
 <sup>2</sup> Für die Vergütung von Leistungen, die durch die Sozialversicherung nicht gedeckt sind, gilt öffentliches Recht. Auf diese Leistungen finden die Tarifbestimmungen der Solothurner Spitäler AG Anwendung.
 
 <sup>3</sup> Die Rechtsbeziehungen zum Personal richten sich nach dem Gesetz über das Staatspersonal. Die Verbände des im Spital tätigen Personals können mit der Aktiengesellschaft einen Gesamtarbeitsvertrag auf der Grundlage des Gesetzes über das Staatspersonal oder des Obligationenrechts abschliessen.
+
+###### § 19<sup>bis</sup>\* Haftung; Grundsatz
+
+<sup>1</sup> Die Haftung der Aktiengesellschaft und ihres Personals richtet sich nach dem Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter (Verantwortlichkeitsgesetz) vom 26. Juni 1966[^5].
+
+###### § 19<sup>ter</sup>\* Einreichung und Behandlung des Schadenersatzbegehrens
+
+<sup>1</sup> Das Schadenersatzbegehren aus medizinischer Staatshaftung ist bei der Aktiengesellschaft schriftlich und begründet einzureichen. Diese kann Vergleichsverhandlungen führen. Kommt innert 3 Monaten seit Einreichung des Schadenersatzbegehrens keine Einigung zustande, so kann das Schadenersatzbegehren schriftlich und begründet bei der Staatskanzlei eingereicht werden.
+
+<sup>2</sup> Die Staatskanzlei erlässt über das Schadenersatzbegehren eine Verfügung. Gegen diese Verfügung kann innert 10 Tagen Beschwerde beim Verwaltungsgericht geführt werden.
+
+<sup>3</sup> Bei der Behandlung des Schadenersatzbegehrens ist die Staatskanzlei unabhängig und allein dem Recht verpflichtet.
+
+###### § 19<sup>quater</sup>\* Weitere Verfahrensbestimmungen
+
+<sup>1</sup> Im Verfahren vor der Staatskanzlei und dem Verwaltungsgericht können Verfahrens- und Gerichtskosten auferlegt und Parteientschädigungen zugesprochen werden, wofür § 76<sup>bis</sup> und § 77 Satz 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^6] sinngemäss anwendbar sind und der Gebührentarif (GT) vom 24. Oktober 1979[^7] massgebend ist. Der Aktiengesellschaft wird in der Regel keine Parteientschädigung zugesprochen.
+
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz vom 15. November 1970[^8].
 
 # 5. Übergangs- und Schlussbestimmungen
 
@@ -229,9 +247,13 @@ beschliesst:
 
 <sup>2</sup> Fallen die Immobilien öffentlicher Spitäler, welche nicht in die Aktiengesellschaft überführt werden können, nicht in das Eigentum des Kantons, schulden die Eigentümer dem Kanton den Restwert der vom Kanton finanzierten Investitionen im Zeitpunkt des Wegfalles des Anspruchs auf Beiträge nach diesem Gesetz. In der Höhe dieser Schuld besteht ein gesetzliches Grundpfandrecht nach Artikel 836 des Zivilgesetzbuches. Der Regierungsrat legt die Einzelheiten der Bewertung fest.
 
+###### § 22<sup>bis</sup>\* Übergangsbestimmung zur Gesetzesänderung vom 29. August 2012
+
+<sup>1</sup> Auf alle zum Zeitpunkt des Inkrafttretens von §§ 19<sup>bis</sup>-19<sup>quater</sup> bei der Staatskanzlei hängigen Verfahren medizinischer Staatshaftung ist das neue Recht anwendbar, mit Ausnahme des Vorverfahrens gemäss § 19<sup>ter</sup> Absatz 1. Ist die Verwirkung nach dem bisherigen Recht bereits eingetreten, so ist sie weiterhin beachtlich.
+
 ###### § 23 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Spitalvorlage IV vom 26. Mai 1963[^5] und die Spitalvorlage VI vom 23. Juni 1974[^6] sind aufgehoben.
+<sup>1</sup> Die Spitalvorlage IV vom 26. Mai 1963[^9] und die Spitalvorlage VI vom 23. Juni 1974[^10] sind aufgehoben.
 
 <sup>2</sup> Die unter dem bisherigen Recht zulasten des Fonds der Spezialfinanzierung Spitalbauten bewilligten Verpflichtungskredite und die entsprechenden Beschlüsse behalten ihre Gültigkeit. Der Aufwand wird ab Inkrafttreten des Gesetzes der allgemeinen Staatsrechnung belastet.
 
@@ -304,6 +326,11 @@ GS 99, 127
 | 24.08.2011 | 01.01.2012 | § 15 | aufgehoben | GS 2011, 21 |
 | 24.08.2011 | 01.01.2012 | § 16 Abs. 2<sup>bis</sup> | eingefügt | GS 2011, 43 |
 | 24.08.2011 | 01.01.2012 | § 16 Abs. 2<sup>ter</sup> | eingefügt | GS 2011, 43 |
+| 29.08.2012 | 01.01.2013 | § 19 Abs. 1 | geändert | GS 2012, 52 |
+| 29.08.2012 | 01.01.2013 | § 19<sup>bis</sup> | eingefügt | GS 2012, 52 |
+| 29.08.2012 | 01.01.2013 | § 19<sup>ter</sup> | eingefügt | GS 2012, 52 |
+| 29.08.2012 | 01.01.2013 | § 19<sup>quater</sup> | eingefügt | GS 2012, 52 |
+| 29.08.2012 | 01.01.2013 | § 22<sup>bis</sup> | eingefügt | GS 2012, 52 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -352,10 +379,19 @@ GS 99, 127
 | § 16 Abs. 2<sup>bis</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 43 |
 | § 16 Abs. 2<sup>ter</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 43 |
 | § 19 | 28.10.2008 | 01.03.2009 | totalrevidiert | - |
+| § 19 Abs. 1 | 29.08.2012 | 01.01.2013 | geändert | GS 2012, 52 |
+| § 19<sup>bis</sup> | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
+| § 19<sup>ter</sup> | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
+| § 19<sup>quater</sup> | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
+| § 22<sup>bis</sup> | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
 
 [^1]: BGS 111.11.
 [^2]: SR 832.10.
 [^3]: SR 832.10.
 [^4]: BGS 115.1.
-[^5]: GS 82, 406 (BGS 817.12).
-[^6]: GS 86, 398 (BGS 817.11).
+[^5]: BGS 124.21.
+[^6]: BGS 124.11.
+[^7]: BGS 615.11.
+[^8]: BGS 124.11.
+[^9]: GS 82, 406 (BGS 817.12).
+[^10]: GS 86, 398 (BGS 817.11).
