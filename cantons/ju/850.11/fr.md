@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.11"
 title: "Décret concernant les institutions sociales"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49874/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/49875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9423"
 format: "pdf"
 ---
@@ -80,7 +80,6 @@ base d’un contrat de prestations ou d’octroi d’une enveloppe budgétaire.
 
 Le Gouvernement règle, par voie d’ordonnance, les conditions et les
 modalités pour l’octroi de subventions.
-
 Approbation des
 tarifs
 
@@ -99,9 +98,9 @@ Département.
 2
 
 Pour le placement d’enfants chez des parents nourriciers, l’autorisation est
-délivrée par l’autorité tutélaire du lieu d’accueil ou par une autre autorité
-désignée par le Gouvernement. Ce dernier règle, par voie d’ordonnance, le
-placement d’enfants.
+délivrée par l’autorité de protection de l'enfant et de l'adulte ou par une autre
+autorité désignée par le Gouvernement. Ce dernier règle, par voie
+d’ordonnance, le placement d’enfants.4)
 2. Institutions
 soumises
 
@@ -239,6 +238,7 @@ demandée auparavant.
 Le Département constate par une décision que l’autorisation s’est éteinte de
 plein droit. Il accorde les prolongations de délai prévues à l’alinéa 1, lettres b
 et c, s’il existe des motifs justifiés pour cela.
+
 Reconnaissance
 d’utilité publique
 1. Conditions
@@ -286,13 +286,14 @@ de précarité;
 de proposer des permanences téléphoniques pour les situations de
 détresse;
 d’héberger et d’accueillir des personnes en difficulté;
-d’assumer des mandats tutélaires ou d'assistance de probation2);
+d’assumer des mandats de protection de l'enfant ou de l'adulte ou
+d'assistance de probation2);4)
 d’effectuer des expertises en matière sociale pour les autorités
 administratives et judiciaires;
-d’aider les victimes d’infractions;
 5
 
 850.11
+d’aider les victimes d’infractions;
 de favoriser l’intégration des migrants;
 d’accueillir les requérants d’asile.
 2. Les institutions d’entraide et de prévention qui ont pour but :
@@ -335,11 +336,10 @@ de les héberger.3)
 6. Les institutions d’aide aux personnes dépendantes qui ont pour but :
 de leur fournir, ainsi qu’à leur entourage, des conseils et un soutien
 qualifié;
-d’organiser des cours et des mesures préventives;
-
 6
 
 850.11
+d’organiser des cours et des mesures préventives;
 de gérer des ateliers de réadaptation;
 de les héberger et de les accueillir.
 2
@@ -379,7 +379,6 @@ et d'un collège de direction.
 
 Ils sont placés sous la surveillance directe de la commission de l’action
 sociale.
-
 3
 
 Chaque antenne est dirigée par un responsable d'antenne. Ensemble, ils
@@ -397,11 +396,11 @@ a) elle nomme les membres du conseil de gestion;
 b) elle organise le collège de direction et en nomme le responsable;
 c) elle nomme les responsables d'antenne;
 d) elle est seule compétente pour résilier, s'il y a lieu, les contrats des
-membres du collège de direction;
-e) elle désigne l'organe de contrôle;
 7
 
 850.11
+membres du collège de direction;
+e) elle désigne l'organe de contrôle;
 f) elle adopte le budget et les comptes;
 g) elle arrête le cahier des charges du collège de direction et des
 responsables d'antenne;
@@ -455,12 +454,15 @@ régionaux.
 Statut du
 personnel
 
-Art. 31 1 L'ensemble du personnel est engagé sur la base de contrats de
-droit administratif.
+Art. 31
 
+1
+
+L'ensemble du personnel est engagé sur la base de contrats de
 8
 
 850.11
+droit administratif.
 2
 
 La réglementation concernant les traitements, le remboursement des
@@ -514,7 +516,6 @@ a) les initiatives, les actions et les institutions ayant pour but de renseigner
 population sur les dangers de l’alcoolisme et des autres dépendances et
 de la prévenir de l’abus d’alcool, de la consommation d’autres substances
 et de pratiques engendrant la dépendance;
-
 9
 
 850.11
@@ -548,6 +549,7 @@ son intention les questions et les demandes de subvention en la matière.
 Elle est également au service des autorités et des institutions actives dans
 son domaine d’activité.
 SECTION 6 : Dispositions transitoires et finales
+
 Disposition
 transitoire
 
@@ -583,11 +585,16 @@ Le vice-chancelier : Jean-Claude Montavon
 
 3)
 
+4)
+
 RSJU 850.1
 Nouvelle teneur selon le ch. XXlV de la loi du 22 novembre 2006 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
-Nouvelle teneur selon l'article 46 de la loi du 16 juin 2010 sur l'organisation gérontologique
-(RSJU 810.41), en vigueur depuis le 1er janvier 2011
+Nouvelle teneur selon l'article 46 de la loi du 16 juin 2010 sur l'organisation gérontologique,
+en vigueur depuis le 1er janvier 2011 (RSJU 810.41)
+Nouvelle teneur selon le ch. XXIII de la loi du 23 mai 2012 portant modification des actes
+législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
+l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 
 11
 
