@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "212.120.10"
 title: "Loi sur le partenariat enregistré"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/56679/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/226038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10722"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur le partenariat enregistré
 
 Etat au
-er
-1 janvier 2011
+1er janvier 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 8 de la Constitution fédérale de la Confédération suisse, du 18 avril
@@ -58,35 +57,33 @@ Déclaration de partenariat et enregistrement
 Section 1: Conditions et empêchements
 Conditions
 
-Art. 3 1Les deux partenaires doivent être âgés de 18 ans révolus et capables
-de discernement.
+Art. 33) 1Les deux partenaires doivent être âgés de 18 ans révolus et
+capables de discernement.
 2
 
-L'interdit doit avoir le consentement de son représentant légal; en cas de
-refus, il peut saisir l'autorité tutélaire.
+Abrogé.
+
 3
 
 L'un des partenaires doit avoir son domicile civil dans le canton.
 
+FO 2004 No 10
+1) RS 101
+2) RSN 101
+3) Teneur selon L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier
+2013
+
+1
+
+212.120.10
 4
 
 Sous réserve des dispositions de la section 2 du présent chapitre, chacun des
 partenaires doit établir qu'il n'est ni marié ni déjà lié par une déclaration de
 partenariat, en Suisse ou à l'étranger.
-o
-
-FO 2004 N 10
-1)
-RS 101
-2)
-RSN 101
-
-1
-
-212.120.10
 Pièces à produire
 
-Art. 4 1Les dispositions de l'ordonnance fédérale sur l'état civil (OEC)3) sont
+Art. 4 1Les dispositions de l'ordonnance fédérale sur l'état civil (OEC)4) sont
 applicables par analogie pour établir que les partenaires ne sont pas mariés.
 2
 
@@ -95,7 +92,7 @@ partenaires doivent faire une déclaration sous serment faisant partie de la
 déclaration de partenariat reçue par le notaire.
 Empêchements
 
-Art. 54) 1Le partenariat est prohibé entre parents en ligne directe ainsi
+Art. 55) 1Le partenariat est prohibé entre parents en ligne directe ainsi
 qu’entre frères et sœurs germains, consanguins ou utérins, que la parenté
 repose sur la descendance ou sur l’adoption.
 2
@@ -147,14 +144,9 @@ Art. 9 La déclaration de partenariat est reçue en la forme authentique par un
 notaire habilité à instrumenter dans le canton.
 Art. 10 1La chancellerie d'Etat tient un registre cantonal des déclarations de
 partenariat ou de leur reconnaissance.
-2
 
-Le notaire requiert d'office l'inscription de la déclaration de partenariat à la
-chancellerie d'Etat en produisant une expédition de l'acte authentique délivrée
-à celle-ci.
-
-3)
 4)
+5)
 
 2
 
@@ -162,6 +154,11 @@ RS 211.112.1
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 212.120.10
+2
+
+Le notaire requiert d'office l'inscription de la déclaration de partenariat à la
+chancellerie d'Etat en produisant une expédition de l'acte authentique délivrée
+à celle-ci.
 2. Partenariats
 reconnus
 
@@ -237,15 +234,14 @@ unilatérale
 
 Art. 18 1Lorsque l'un des partenaires demande unilatéralement la radiation du
 partenariat, la chancellerie d'Etat notifie sa requête à l'autre partenaire.
+3
+
+212.120.10
 2
 
 Le partenariat prend fin à l'expiration d'un délai de trente jours à compter de la
 notification, à moins que la requête de radiation ne soit retirée dans le même
 délai par les deux partenaires.
-
-3
-
-212.120.10
 3
 
 Si une requête unilatérale de radiation du partenariat a été déposée et
@@ -281,12 +277,12 @@ CHAPITRE 5
 Voies de droit
 Recours
 
-Art. 225) 1Les décisions de la chancellerie d'Etat peuvent faire l'objet d'un
+Art. 226) 1Les décisions de la chancellerie d'Etat peuvent faire l'objet d'un
 recours au Tribunal cantonal.
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19796).
+administratives (LPJA), du 27 juin 19797).
 
 CHAPITRE 6
 Dispositions transitoires et finales
@@ -313,30 +309,28 @@ Le Conseil d'Etat règle les modalités d'application de la présente loi.
 
 Il arrête les divers émoluments et débours de chancellerie y relatifs.
 
-5)
 6)
+7)
 
 4
 
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 RSN 152.130
 
 212.120.10
 Modification du
 Art. 25 La loi instituant un impôt sur les successions et sur les donations
 droit antérieur
-entre vifs, du 1er octobre 20027), est modifiée comme suit:
+entre vifs, du 1er octobre 20028), est modifiée comme suit:
 1. Loi instituant un
 impôt sur les
 successions et
-Art. 9, al. 1, let. a8)
+Art. 9, al. 1, let. a9)
 sur les
 donations entre
 vifs
 
-Art. 26 à 279)
+Art. 26 à 2710)
 4. Loi sur la
 procédure et la
 juridiction
@@ -344,15 +338,15 @@ administratives
 (LPJA)
 
 Art. 28 La loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 197910), est modifiée comme suit:
-Art. 16, let. a11)
+juin 197911), est modifiée comme suit:
+Art. 16, let. a12)
 
 5. Loi concernant Art. 29 La loi concernant la perception de droits de mutation sur les transferts
-la perception de immobiliers, du 20 novembre 199112), est modifiée comme suit:
+la perception de immobiliers, du 20 novembre 199113), est modifiée comme suit:
 droits de
 mutation sur les
 transferts
-Art. 8, let. f13)
+Art. 8, let. f14)
 immobiliers
 6. Loi concernant
 la Caisse de
@@ -362,7 +356,7 @@ Neuchâtel
 (LCP)
 
 Art. 30 La loi concernant la Caisse de pensions de l'Etat de Neuchâtel (LCP),
-du 19 mars 199014), est modifiée comme suit:
+du 19 mars 199015), est modifiée comme suit:
 
 Référendum
 facultatif
@@ -372,46 +366,31 @@ Art. 31 La présente loi est soumise au référendum facultatif.
 Publication et
 entrée en vigueur
 
-Art. 32
-
-Art. 58a (nouveau)15)
-
-1
-
-Le Conseil d'Etat fixe la date de l'entrée en vigueur de la présente loi.
-
+Art. 32 1Le Conseil d'Etat fixe la date de l'entrée en vigueur de la présente loi.
 2
-
 Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+
+Art. 58a (nouveau)16)
 
 Loi promulguée par le Conseil d'Etat le 23 juin 2004. L'entrée en vigueur est
 fixée avec effet au 1er juillet 2004.
 
-7)
+8)
 
 RSN 633.0
 Texte inséré dans ladite L
+10) Abrogés par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+11) RSN 152.130
+12) Texte inséré dans ladite L
+13) RSN 635.0
+14) Texte inséré dans ladite L
+15) RSN 152.551
+16) Texte inséré dans ladite L
 9)
-er
-Abrogés par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-10)
-RSN 152.130
-11)
-Texte inséré dans ladite L
-12)
-RSN 635.0
-13)
-Texte inséré dans ladite L
-14)
-RSN 152.551
-15)
-Texte inséré dans ladite L
-8)
 
 5
 
 212.120.10
-
 LOI SUR LE PARTENARIAT ENREGISTRÉ
 TABLE DES MATIERES
 Articles
@@ -506,13 +485,13 @@ Durée de la vie commune .......................................................
 Conseil d'Etat ............................................................................
 24
 Modification du droit antérieur
+1. Loi instituant un impôt sur les successions et
+sur les donations entre vifs ....................................................
+25
 
 6
 
 212.120.10
-1. Loi instituant un impôt sur les successions et
-sur les donations entre vifs ....................................................
-25
 2. Abrogé ..................................................................................
 26
 3. Abrogé ..................................................................................
