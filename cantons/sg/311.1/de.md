@@ -3,496 +3,801 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/77175/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/77179/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "pdf"
 ---
 
+Gesetzessammlung des Kantons St.Gallen
+
 311.1
 
 Gesundheitsgesetz
-vom 28. Juni 19791
+vom 28. Juni 1979 (Stand 1. Januar 2013)
+
 Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft des Regierungsrates vom 4. April 1978 2 Kenntnis
-genommen und
+hat von der Botschaft des Regierungsrates vom 4. April 19781 Kenntnis genommen und
 erlässt
-in Ausführung von Art. 11 der Kantonsverfassung vom 16. November 1890 3,
-in Vollzug der eidgenössischen Gesundheitsgesetzgebung4, 5
-als Gesetz:
+in Ausführung von Art. 11 der Kantonsverfassung vom 16. November 18902, in
+Vollzug der eidgenössischen Gesundheitsgesetzgebung, 3*
+als Gesetz:4
 
 I. Allgemeine Bestimmungen
+Art. 1
+
+(1.)
+
 Geltungsbereich
-Art. 1.
-1 Dieses Gesetz regelt die öffentliche Gesundheitspflege und die
-Gesundheitspolizei.
-2 Vorbehalten bleiben die besonderen Vorschriften eidgenössischer,
-interkantonaler und kantonaler Erlasse.
+
+1
+
+Dieses Gesetz regelt die öffentliche Gesundheitspflege und die Gesundheitspolizei.
+2
+
+Vorbehalten bleiben die besonderen Vorschriften eidgenössischer, interkantonaler und kantonaler Erlasse.
+Art. 2*
+1
+
 Organe des Staates
 a) Regierung
-Art. 2.6
-1 Der Regierung steht die oberste Leitung und Aufsicht zu.
-2 Sie wählt:
+
+Der Regierung steht die oberste Leitung und Aufsicht zu.
+
+2
+
+Sie wählt:
 a) den Gesundheitsrat;
-b) ...;
-c) ...;
+b) …
+c) …
+
+1
+2
+3
+4
+
+ABl 1978, 747.
+Aufgehoben, nGS 25–61 (sGS 111.1).
+Gesundheit, SR 81.
+Abgekürzt GesG. nGS 15–33; nGS 26–127. Vom Grossen Rat erlassen am 9. Mai 1979; nach
+unbenützter Referendumsfrist rechtsgültig geworden am 28. Juni 1979; in Vollzug ab 1. Juli
+1980.
+
+nGS 15–33
+
+311.1
 d) die Vertretung des Staates in Organen von Spitälern und psychiatrischen
-Diensten, wenn eine Vertretung durch Beschluss des Grossen Rates,
-Stiftungsurkunde oder Vereinbarung vorgesehen ist.
+Diensten, wenn eine Vertretung durch Beschluss des Grossen Rates, Stiftungsurkunde oder Vereinbarung vorgesehen ist.
+Art. 3*
+
 b) Departement
-Art. 3.7
-1 Das zuständige Departement8:
-a) leitet und überwacht die öffentliche Gesundheitspflege und die
-Gesundheitspolizei;
-abis) wählt Amtsärzte in der erforderlichen Anzahl und bestimmt ihren
-Zuständigkeitsbereich;
+
+1
+
+Das zuständige Departement:5
+a) leitet und überwacht die öffentliche Gesundheitspflege und die Gesundheitspolizei;
+abis) wählt Amtsärzte in der erforderlichen Anzahl und bestimmt ihren Zuständigkeitsbereich;
 b) beaufsichtigt die Spitäler, die psychiatrischen Kliniken, die Heilstätten für
-Suchtkranke, die Laboratorien, die medizinischen Institute, die
-Ausbildungsstätten für medizinische Berufe und andere Berufe der
-Gesundheitspflege sowie die Personen, welche medizinische Berufe und
-andere Berufe der Gesundheitspflege ausüben;
-c) erteilt und entzieht die gesundheitspolizeilichen Bewilligungen, soweit
-nicht andere Organe zuständig sind;
+Suchtkranke, die Laboratorien, die medizinischen Institute, die Ausbildungsstätten für medizinische Berufe und andere Berufe der Gesundheitspflege sowie die Personen, welche medizinische Berufe und andere Berufe der Gesundheitspflege ausüben;
+c) erteilt und entzieht die gesundheitspolizeilichen Bewilligungen, soweit nicht
+andere Organe zuständig sind;
 d) trifft zur Abwehr und Bekämpfung übertragbarer Krankheiten und anderer
-Gefährdungen der Gesundheit befristete gesundheitspolizeiliche
-Massnahmen.
-2 Im Übrigen vollzieht das zuständige Departement 9 die eidgenössischen,
-interkantonalen und kantonalen Erlasse, soweit kein anderes Organ zuständig
-ist.
+Gefährdungen der Gesundheit befristete gesundheitspolizeiliche Massnahmen.
+2
+
+Im Übrigen vollzieht das zuständige Departement 6 die eidgenössischen, interkantonalen und kantonalen Erlasse, soweit kein anderes Organ zuständig ist.
+Art. 4
+1
+
 c) Gesundheitsrat
 aa) Zusammensetzung
-Art. 4.
-1 Der Gesundheitsrat besteht aus elf Mitgliedern.
+
+Der Gesundheitsrat besteht aus elf Mitgliedern.
+
 2
-Ihm gehören vier Ärzte, ein Zahnarzt, ein Tierarzt, ein Apotheker, ein
-Drogist und je ein Vertreter der Pflegeberufe und der Krankenkassen an. Der
-Vorsteher des zuständigen Departementes10 ist Präsident.
+
+Ihm gehören vier Ärzte, ein Zahnarzt, ein Tierarzt, ein Apotheker, ein Drogist
+und je ein Vertreter der Pflegeberufe und der Krankenkassen an. Der Vorsteher
+des zuständigen Departementes7 ist Präsident.
 3
+
 Vor der Wahl sind die Berufs- und die Krankenkassenverbände anzuhören.
-4 Der Präventivmediziner und der Kantonsarzt sowie nach Bedarf der
-Kantonstierarzt und der Kantonsapotheker nehmen an den Sitzungen mit
-beratender Stimme teil.
+
+4
+
+Der Präventivmediziner und der Kantonsarzt sowie nach Bedarf der Kantonstierarzt und der Kantonsapotheker nehmen an den Sitzungen mit beratender
+Stimme teil.
+
+5
+6
+7
+
+2
+
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+
+311.1
+Art. 5*
 
 bb) Aufgaben
-Art. 5.11
-1 Der Gesundheitsrat:
-a) berät das zuständige Departement in der Gesundheitsvorsorge und der
-Gesundheitspolizei und nimmt zu entsprechenden Gesetzes- und
-Verordnungsvorlagen Stellung;
-b) ...
-c) unterbreitet dem zuständigen Departement Programme für die
-Gesundheitsvorsorge und für die Tätigkeit des Präventivmediziners sowie
-Vorschläge für gesundheitspolizeiliche Massnahmen;
-d) ...
-e) ...
-2 In Geschäften mit erheblichen Auswirkungen auf die politischen
-Gemeinden gibt der Gesundheitsrat diesen Gelegenheit, ihre Interessen zu
-vertreten.
-cc) Ausschüsse
-Art. 6.
+
 1
+
+Der Gesundheitsrat:
+a) berät das zuständige Departement in der Gesundheitsvorsorge und der Gesundheitspolizei und nimmt zu entsprechenden Gesetzes- und Verordnungsvorlagen Stellung;
+b) …
+c) unterbreitet dem zuständigen Departement Programme für die Gesundheitsvorsorge und für die Tätigkeit des Präventivmediziners sowie Vorschläge für
+gesundheitspolizeiliche Massnahmen;
+d) …
+e) …
+2
+
+In Geschäften mit erheblichen Auswirkungen auf die politischen Gemeinden gibt
+der Gesundheitsrat diesen Gelegenheit, ihre Interessen zu vertreten.
+Art. 6
+
+cc) Ausschüsse
+
+1
+
 Ausschüsse des Gesundheitsrates mit drei bis fünf Mitgliedern:
 a) erteilen Bewilligungen zur Offenlegung eines Berufsgeheimnisses gemäss
-Art. 321 Ziff. 2 des Schweizerischen Strafgesetzbuches12;
-b) begutachten strittige Forderungen aus selbständiger Ausübung
-medizinischer Berufe und anderer Berufe der Gesundheitspflege.
+Art. 321 Ziff. 2 des Schweizerischen Strafgesetzbuches; 8
+b) begutachten strittige Forderungen aus selbständiger Ausübung medizinischer
+Berufe und anderer Berufe der Gesundheitspflege.
 2
-Die Berufsgruppe des Betroffenen muss im Ausschuss vertreten sein. Der
-Gesundheitsrat zieht wenn nötig einen Aussenstehenden bei. Dieser hat
-beratende Stimme.
+
+Die Berufsgruppe des Betroffenen muss im Ausschuss vertreten sein. Der Gesundheitsrat zieht wenn nötig einen Aussenstehenden bei. Dieser hat beratende
+Stimme.
+Art. 7
+
 d) Präventivmediziner
-Art. 7.
-1 Der Präventivmediziner erfüllt Aufgaben der Gesundheitsvorsorge. Er berät
-das zuständige Departement13.
+
+1
+
+Der Präventivmediziner erfüllt Aufgaben der Gesundheitsvorsorge. Er berät das
+zuständige Departement.9
+Art. 8
+
 e) Kantonsarzt
-Art. 8.
+
 1
+
 Der Kantonsarzt erfüllt die ihm durch die Bundesgesetzgebung übertragenen
-Aufgaben. Er berät das zuständige Departement14 in medizinischen Fragen.
+Aufgaben. Er berät das zuständige Departement 10 in medizinischen Fragen.
 2
-Durch Verordnung können ihm selbständige Befugnisse übertragen werden,
-vor allem in der Aufsicht über die Ausübung medizinischer Berufe und
-anderer Berufe der Gesundheitspflege.
+
+Durch Verordnung können ihm selbständige Befugnisse übertragen werden, vor
+allem in der Aufsicht über die Ausübung medizinischer Berufe und anderer Berufe der Gesundheitspflege.
+
+8
+9
+10
+
+Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+
+3
+
+311.1
+Art. 9*
+
 f) Amtsärzte
-Art. 9.15
+
 1
-Die Amtsärzte sind die gesundheitspolizeilichen Aufsichts- und
-Vollzugsorgane des zuständigen Departementes.
+
+Die Amtsärzte sind die gesundheitspolizeilichen Aufsichts- und Vollzugsorgane
+des zuständigen Departementes.
 2
-Sie erfüllen die gerichtsärztlichen und andere amtsärztliche Aufgaben;
-vorbehalten bleiben gerichtsmedizinische Gutachten.
+
+Sie erfüllen die gerichtsärztlichen und andere amtsärztliche Aufgaben; vorbehalten bleiben gerichtsmedizinische Gutachten.
+Art. 10
+
 g) Gerichtsmediziner
-Art. 10.
+
 1
+
 Der Gerichtsmediziner ist Leiter des Instituts für gerichtliche Medizin am
 Kantonsspital St.Gallen. Er erstattet gerichtsmedizinische Gutachten.
-Art. 11.16
+Art. 11*
+
+…
+
+Art. 12
+
 i) Kantonschemiker
-Art. 12.
-1 Der Kantonschemiker ist Leiter des Amtes für Lebensmittelkontrolle. 17
-2 Er erfüllt die ihm durch die Bundesgesetzgebung übertragenen Aufgaben
-und berät das zuständige Departement18 in besonderen
-gesundheitspolizeilichen Fragen.
+
+1
+
+Der Kantonschemiker ist Leiter des Amtes für Lebensmittelkontrolle.*
+
+2
+
+Er erfüllt die ihm durch die Bundesgesetzgebung übertragenen Aufgaben und
+berät das zuständige Departement11 in besonderen gesundheitspolizeilichen Fragen.
 3
+
 Durch Verordnung können ihm selbständige Befugnisse übertragen werden.
+
+Art. 13
+
 Organe der politischen Gemeinde
 a) Gemeinderat
-Art. 13.
-1 Dem Gemeinderat obliegen die Aufgaben der örtlichen öffentlichen
-Gesundheitspflege und der Gesundheitspolizei, die der politischen Gemeinde
-durch eidgenössische Erlasse und kantonale Gesetze übertragen sind.
-Art. 14. 19
+
 1
 
-Art. 15. 20
-1
+Dem Gemeinderat obliegen die Aufgaben der örtlichen öffentlichen Gesundheitspflege und der Gesundheitspolizei, die der politischen Gemeinde durch eidgenössische Erlasse und kantonale Gesetze übertragen sind.
+Art. 14*
+
+…
+
+Art. 15*
+
+…
+
+Art. 16
 
 Schulgemeinde
-Art. 16.
-1 Der Schulrat wählt mindestens einen Schularzt und einen Schulzahnarzt.
+
+1
+
+Der Schulrat wählt mindestens einen Schularzt und einen Schulzahnarzt.
+
 2
-Schularzt und Schulzahnarzt unterstützen Schulbehörden und Lehrer in der
-Gesundheitserziehung. Sie untersuchen die Schüler und erfüllen die ihnen
-durch die Gesetzgebung übertragenen weiteren Aufgaben.
+
+Schularzt und Schulzahnarzt unterstützen Schulbehörden und Lehrer in der Gesundheitserziehung. Sie untersuchen die Schüler und erfüllen die ihnen durch die
+Gesetzgebung übertragenen weiteren Aufgaben.
+
+11
+
+4
+
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+
+311.1
 3
-Die näheren Vorschriften werden nach Anhören des Gesundheits- und des
-Erziehungsrates durch Verordnung erlassen.
+
+Die näheren Vorschriften werden nach Anhören des Gesundheits- und des Erziehungsrates durch Verordnung erlassen.
+Art. 17
+
 Zusammenarbeit
-Art. 17.
-1 Behörden und Stellen, denen Aufgaben zum Schutz der Gesundheit von
-Mensch und Tier obliegen, arbeiten zusammen.
+
+1
+
+Behörden und Stellen, denen Aufgaben zum Schutz der Gesundheit von Mensch
+und Tier obliegen, arbeiten zusammen.
 
 II. Öffentliche Gesundheitspflege
 1. Aufgabenteilung
+Art. 18*
+1
+
+(2.)
+(2.1.)
+
 Staat
 a) Spitäler, Laboratorien, Institute
-Art. 18.21
-1 Der Staat kann Spitäler, Laboratorien und medizinische Institute errichten.
-2 Er kann sich daran beteiligen oder nach Massgabe des Bundesrechts
-Errichtung und Betrieb durch Beiträge unterstützen.
-abis) Rettung
-Art. 18bis.22
-1
-Der Staat stellt die sanitätsdienstliche Rettung sicher.
-2 Staat und beauftragte Spitalträger können mit Rettungsorganisationen
-Vereinbarungen abschliessen.
-b) Ausbildungsstätten
-Art. 19.
-1 Der Staat errichtet und betreibt Ausbildungsstätten für medizinisches Fachund Hilfspersonal.
-2
-Er kann sich daran beteiligen oder Errichtung und Betrieb durch Beiträge
-unterstützen.
-b bis) Hilfe und Pflege zu Hause
-Art. 19bis.23
-1
-Der Staat fördert die Hilfe und Pflege zu Hause.
-c) Forschung
-Art. 20.
-1
-Der Staat kann selbständig oder zusammen mit öffentlich-rechtlichen
-Körperschaften und Anstalten sowie mit Privaten Forschung im Dienst der
-Gesundheit betreiben oder unterstützen.
-d) Vorsorge
-Art. 21.
-1 Der Staat trifft Massnahmen der Gesundheitsvorsorge.
-2 Er kann sich an Massnahmen beteiligen oder sie durch Beiträge
-unterstützen.
-e) Gesundheitswesen in ausserordentlichen Lagen
-Art. 21bis.24
-1
-Der Staat sorgt für:
-a) die medizinische Versorgung, die psychologische Betreuung und die
-sanitätsdienstliche Rettung in ausserordentlichen Lagen;
-b) Bau, Betrieb und Unterhalt von geschützten Sanitätsstellen und
-geschützten Spitälern. Der Staat trägt die nach Abzug des Bundesbeitrags
-verbleibenden Kosten.
-2 Der Staat kann Schutzdienstpflichtige und Laien für die Unterstützung des
-Pflegepersonals ausbilden und einsetzen.
-f) gemeinsame Vorschriften
-Art. 22.25
-1
-Leistungen des Staates nach Art. 18 bis 21bis dieses Gesetzes erfolgen
 
-aufgrund von besonderen Gesetzen oder Beschlüssen des Kantonsrates. Das
-Finanzreferendum bleibt vorbehalten.
+Der Staat kann Spitäler, Laboratorien und medizinische Institute errichten.
+
+2
+
+Er kann sich daran beteiligen oder nach Massgabe des Bundesrechts Errichtung
+und Betrieb durch Beiträge unterstützen.
+Art. 18bis*
+1
+
+abis) Rettung
+
+Der Staat stellt die sanitätsdienstliche Rettung sicher.
+
+2
+
+Staat und beauftragte Spitalträger können mit Rettungsorganisationen Vereinbarungen abschliessen.
+Art. 19
+
+b) Ausbildungsstätten
+
+1
+
+Der Staat errichtet und betreibt Ausbildungsstätten für medizinisches Fach- und
+Hilfspersonal.
+2
+
+Er kann sich daran beteiligen oder Errichtung und Betrieb durch Beiträge unterstützen.
+Art. 19bis*
+1
+
+bbis) Hilfe und Pflege zu Hause
+
+Der Staat fördert die Hilfe und Pflege zu Hause.
+
+Art. 20
+
+c) Forschung
+
+1
+
+Der Staat kann selbständig oder zusammen mit öffentlich-rechtlichen Körperschaften und Anstalten sowie mit Privaten Forschung im Dienst der Gesundheit
+betreiben oder unterstützen.
+
+5
+
+311.1
+Art. 21
+
+d) Vorsorge
+
+1
+
+Der Staat trifft Massnahmen der Gesundheitsvorsorge.
+
+2
+
+Er kann sich an Massnahmen beteiligen oder sie durch Beiträge unterstützen.
+
+Art. 21bis*
+
+e) Gesundheitswesen in ausserordentlichen Lagen
+
+1
+
+Der Staat sorgt für:
+a) die medizinische Versorgung, die psychologische Betreuung und die sanitätsdienstliche Rettung in ausserordentlichen Lagen;
+b) Bau, Betrieb und Unterhalt von geschützten Sanitätsstellen und geschützten
+Spitälern. Der Staat trägt die nach Abzug des Bundesbeitrags verbleibenden
+Kosten.
+2
+
+Der Staat kann Schutzdienstpflichtige und Laien für die Unterstützung des Pflegepersonals ausbilden und einsetzen.
+Art. 22*
+
+f) gemeinsame Vorschriften
+
+1
+
+Leistungen des Staates nach Art. 18 bis 21bis dieses Gesetzes erfolgen aufgrund
+von besonderen Gesetzen oder Beschlüssen des Kantonsrates. Das Finanzreferendum bleibt vorbehalten.
+Art. 23*
 
 Politische Gemeinde
 a) Hilfe und Pflege zu Hause
-Art. 23.26
+
 1
-Die politische Gemeinde sorgt für die Hilfe und Pflege zu Hause, soweit
-diese Aufgabe nicht durch andere öffentlich-rechtliche Körperschaften,
-öffentlich-rechtliche Anstalten oder Private erfüllt wird.
-b) Hauskrankenpflege
-Art. 24. 27
-1
+
+Die politische Gemeinde sorgt für die Hilfe und Pflege zu Hause, soweit diese
+Aufgabe nicht durch andere öffentlich-rechtliche Körperschaften, öffentlich-rechtliche Anstalten oder Private erfüllt wird.
+Art. 24*
+
+…
+
+Art. 25
 
 c) Gesundheitsvorsorge
-Art. 25.
+
 1
-Die politische Gemeinde fördert Aufklärung, Beratung und Hilfe in der
-Gesundheitsvorsorge. Soweit notwendige Aufgaben nicht erfüllt werden,
-sorgt sie für die Durchführung.
+
+Die politische Gemeinde fördert Aufklärung, Beratung und Hilfe in der Gesundheitsvorsorge. Soweit notwendige Aufgaben nicht erfüllt werden, sorgt sie für die
+Durchführung.
+Art. 26*
+1
+
 Politische Gemeinde
 d) andere Einrichtungen der Gesundheitspflege
-Art. 26.28
-1
-Die politische Gemeinde kann Spitäler, Laboratorien und medizinische
-Institute sowie Ausbildungsstätten für Pflegeberufe errichten und betreiben,
-sich daran beteiligen oder nach Massgabe des Bundesrechts Errichtung und
-Betrieb durch Beiträge unterstützen.
-Andere öffentlich-rechtliche Körperschaften und Private
-Art. 27.
-1 Orts- und Kirchgemeinden, andere öffentlich-rechtliche Körperschaften
-sowie Private können Aufgaben der öffentlichen Gesundheitspflege erfüllen.
 
+Die politische Gemeinde kann Spitäler, Laboratorien und medizinische Institute
+sowie Ausbildungsstätten für Pflegeberufe errichten und betreiben, sich daran beteiligen oder nach Massgabe des Bundesrechts Errichtung und Betrieb durch Beiträge unterstützen.
+
+6
+
+311.1
+Art. 27
+
+Andere öffentlich-rechtliche Körperschaften und Private
+
+1
+
+Orts- und Kirchgemeinden, andere öffentlich-rechtliche Körperschaften sowie
+Private können Aufgaben der öffentlichen Gesundheitspflege erfüllen.
 2. Einrichtungen der Gesundheitspflege
-Art. 28.29
+Art. 28*
+
+…
+
+Art. 29*
+
 Staatliche Einrichtungen
 a) Bestand
-Art. 29.30
+
 1
+
+(2.2.)
+
 Der Staat führt das Kantonale Laboratorium.
-Art. 30.31
-Art. 31.32
-Art. 32.33
+
+Art. 30*
+
+…
+
+Art. 31*
+
+…
+
+Art. 32*
+
+…
+
+Art. 32bis*
+
 Patientenrechte und -pflichten
-Art. 32bis.34
+
 1
-Die Regierung regelt durch Verordnung Rechte und Pflichten der Patienten
-von Spitälern auf der Spitalliste des Kantons.
+
+Die Regierung regelt durch Verordnung Rechte und Pflichten der Patienten von
+Spitälern auf der Spitalliste des Kantons.
+Art. 33*
+
 Aufnahmepflicht
-Art. 33.35
+
 1
-Spitäler auf der Spitalliste des Kantons müssen im Rahmen ihrer
-Leistungsaufträge und ihrer Kapazitäten über die Nothilfe hinaus Personen
-aufnehmen, deren Behandlung unaufschiebbar ist.
+
+Spitäler auf der Spitalliste des Kantons müssen im Rahmen ihrer Leistungsaufträge und ihrer Kapazitäten über die Nothilfe hinaus Personen aufnehmen, deren
+Behandlung unaufschiebbar ist.
 2
+
 Über die Unaufschiebbarkeit entscheidet die ärztliche Leitung.
+
+Art. 34
+
 Obduktion
-Art. 34.
+
 1
-An verstorbenen Spital- und Klinikpatienten kann eine Obduktion
-ausgeführt werden.
+
+An verstorbenen Spital- und Klinikpatienten kann eine Obduktion ausgeführt
+werden.
 2
+
 Die Obduktion unterbleibt, wenn der Patient oder die nächsten Angehörigen
-Einspruch erhoben haben. Das zuständige Departement36 kann die Obduktion
-anordnen, wenn Verdacht auf eine übertragbare Krankheit besteht.
+Einspruch erhoben haben. Das zuständige Departement 12 kann die Obduktion anordnen, wenn Verdacht auf eine übertragbare Krankheit besteht.
+
+12
+
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+
+7
+
+311.1
 3
-Die Gesetzgebung über die Strafrechtspflege 37 bleibt vorbehalten.
-Zustimmung zu Gewebe- oder Zellentnahme nach dem eidgenössischen
-Transplantationsgesetz
-Art. 35.38
 
-1 Die Aufsichtsbehörde in Vormundschaftssachen 39 ist für die Zustimmung
+Die Gesetzgebung über die Strafrechtspflege 13 bleibt vorbehalten.
 
-zur Entnahme regenerierbarer Gewebe oder Zellen bei urteilsunfähigen oder
-unmündigen Personen nach dem eidgenössischen Transplantationsgesetz vom
-8. Oktober 200440zuständig41.
+Art. 35*
+
+Zustimmung zu Gewebe- oder Zellentnahme nach dem eidgenössischen Transplantationsgesetz
+
+1
+
+Die Kindes- und Erwachsenenschutzbehörde ist für die Zustimmung zur Entnahme regenerierbarer Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen nach dem eidgenössischen Transplantationsgesetz vom 8. Oktober
+200414 zuständig.
+Art. 36
 
 Benützungsgebühren
-Art. 36.
-1
-Die Benützungsgebühren decken einen angemessenen Anteil an den
-Betriebsausgaben.
-2
-Die Regierung 42 erlässt die Tarife für die Benützung der staatlichen
-Einrichtungen im Rahmen des vom Grossen Rat beschlossenen
-Voranschlages.
-3 Die Tarife gelten auch für die Einrichtungen der Gemeinden. Die
-Regierung43 kann die kantonalen Tarife für Einrichtungen verbindlich
-erklären, denen der Staat Betriebsbeiträge gewährt.
 
-2bis. Hilfe und Pflege zu Hause44
-Begriffe
-Art. 36bis.45
 1
+
+Die Benützungsgebühren decken einen angemessenen Anteil an den Betriebsausgaben.
+2
+
+Die Regierung erlässt die Tarife für die Benützung der staatlichen Einrichtungen
+im Rahmen des vom Grossen Rat beschlossenen Voranschlages.*
+3
+
+Die Tarife gelten auch für die Einrichtungen der Gemeinden. Die Regierung
+kann die kantonalen Tarife für Einrichtungen verbindlich erklären, denen der
+Staat Betriebsbeiträge gewährt.*
+2bis. Hilfe und Pflege zu Hause*
+Art. 36bis*
+
+(2.2bis.)
+
+Begriffe
+
+1
+
 Die Hilfe und Pflege zu Hause umfasst:
 a) Hilfe zu Hause;
 b) Pflege zu Hause;
 c) ergänzende Dienstleistungen.
-2 Die Hilfe zu Hause umfasst:
+2
+
+Die Hilfe zu Hause umfasst:
 1. die stellvertretende Haushaltsführung;
 2. die sozial-begleitende Unterstützung;
 3. die Betreuung von Kindern.
 3
-Pflege zu Hause umfasst Massnahmen der Abklärung und Beratung, der
-Untersuchung und der Behandlung oder der Grundpflege nach der
-Bundesgesetzgebung über die Krankenversicherung 46.
+
+Pflege zu Hause umfasst Massnahmen der Abklärung und Beratung, der Untersuchung und der Behandlung oder der Grundpflege nach der Bundesgesetzgebung
+über die Krankenversicherung.15
+
+13
+14
+15
+
+8
+
+sGS 962.1.
+SR 810.21.
+SR 832.
+
+311.1
+Art. 36ter*
+
 Aufgaben
 a) Staat
-Art. 36ter.47
+
 1
+
 Der Staat:
 a) sorgt für Beratung und Information;
-b) fördert die Zusammenarbeit zwischen politischen Gemeinden und
-Organisationen der Hilfe und Pflege zu Hause;
-c) ... .
-Art. 36quater.48
-
+b) fördert die Zusammenarbeit zwischen politischen Gemeinden und Organisationen der Hilfe und Pflege zu Hause;
+c) …
+Art. 36quater* …
 3. Gesundheitsvorsorge
+Art. 37
+
+(2.3.)
+
 Zweck
-Art. 37.
+
 1
+
 Die Gesundheitsvorsorge dient:
 a) der Gesundheitserziehung;
 b) der Verhütung von Krankheiten und Unfällen;
 c) der Früherkennung von Krankheiten.
+Art. 38
+
 Aufgaben
 a) Gesundheitserziehung und Krankheitsverhütung
-Art. 38.
-1 Der Präventivmediziner erfüllt in der Gesundheitserziehung und in der
-Krankheitsverhütung folgende Aufgaben:
-a) Ausarbeitung von Vorschlägen zuhanden des zuständigen
-Departementes49und des Gesundheitsrates. Er kann bei der Durchführung
-mitwirken;
+
+1
+
+Der Präventivmediziner erfüllt in der Gesundheitserziehung und in der Krankheitsverhütung folgende Aufgaben:
+a) Ausarbeitung von Vorschlägen zuhanden des zuständigen Departementes 16
+und des Gesundheitsrates. Er kann bei der Durchführung mitwirken;
 b) Beratung von kantonalen und Gemeindeorganen;
 c) Unterstützung und Koordination von Aufklärung, Beratung und Schulung;
 d) Zusammenarbeit mit Dritten, insbesondere mit freipraktizierenden Ärzten,
 Zahnärzten und Apothekern.
-2 Er führt keine Krankenbehandlungen durch. Vorbehalten bleiben
-Gruppentherapien im Einvernehmen mit den behandelnden Ärzten.
-b) Früherkennung von Krankheiten
-Art. 39.
-1
-Die Früherkennung von Krankheiten ist Sache der praktizierenden Ärzte
-und Zahnärzte.
-
 2
 
-Der Präventivmediziner kann im Einvernehmen mit dem Gesundheitsrat bei
-der Früherkennung von Krankheiten mitwirken.
+Er führt keine Krankenbehandlungen durch. Vorbehalten bleiben Gruppentherapien im Einvernehmen mit den behandelnden Ärzten.
+Art. 39
+
+b) Früherkennung von Krankheiten
+
+1
+
+Die Früherkennung von Krankheiten ist Sache der praktizierenden Ärzte und
+Zahnärzte.
+2
+
+Der Präventivmediziner kann im Einvernehmen mit dem Gesundheitsrat bei der
+Früherkennung von Krankheiten mitwirken.
+
+16
+
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+
+9
+
+311.1
+Art. 40
+1
 
 Beratungsstellen
-Art. 40.
-1
+
 Die politische Gemeinde unterstützt Beratungsstellen.
+
 2
-Wo sie fehlen, fördert die politische Gemeinde ihre Gründung oder errichtet
-sie selbst.
+
+Wo sie fehlen, fördert die politische Gemeinde ihre Gründung oder errichtet sie
+selbst.
 
 III. Gesundheitspolizei
 1. Medizinische Berufe und andere Berufe der Gesundheitspflege
+Art. 41*
+
+(3.)
+(3.1.)
+
 Begriff
 a) medizinische Berufe
-Art. 41.50
+
 1
-Medizinische Berufe sind die universitären Medizinalberufe nach der
-Bundesgesetzgebung über die Medizinalberufe51.
+
+Medizinische Berufe sind die universitären Medizinalberufe nach der Bundesgesetzgebung über die Medizinalberufe.17
+Art. 42*
+
 b) andere Berufe der Gesundheitspflege
-Art. 42.52
+
 1
-Andere Berufe der Gesundheitspflege im Sinn dieses Gesetzes sind
-berufliche Tätigkeiten, die im Interesse der öffentlichen Gesundheit der
-Kontrolle bedürfen.
+
+Andere Berufe der Gesundheitspflege im Sinn dieses Gesetzes sind berufliche Tätigkeiten, die im Interesse der öffentlichen Gesundheit der Kontrolle bedürfen.
 2
+
 Die Regierung bezeichnet die Berufe durch Verordnung.
+
+Art. 43*
+
 Bewilligungen
 a) Grundsatz
-Art. 43.53
-1 Einer Bewilligung bedürfen:
-a) die Abklärung und Behandlung von Krankheiten, von Verletzungen und
-von anderen körperlichen oder seelischen Gesundheitsstörungen;
+
+1
+
+Einer Bewilligung bedürfen:
+a) die Abklärung und Behandlung von Krankheiten, von Verletzungen und von
+anderen körperlichen oder seelischen Gesundheitsstörungen;
 b) die Geburtshilfe;
-c) die Abgabe von Arzneimitteln im Detailhandel 54.
-2 Die Regierung kann durch Verordnung Ausnahmen von der
-Bewilligungspflicht vorsehen.
+c) die Abgabe von Arzneimitteln im Detailhandel.18
+2
+
+Die Regierung kann durch Verordnung Ausnahmen von der Bewilligungspflicht
+vorsehen.
+Art. 44*
+
 b) medizinische Berufe
-Art. 44.55
-1 Die selbständige Ausübung der medizinischen Berufe richtet sich nach der
-Bundesgesetzgebung über die Medizinalberufe56.
-2
-Wer einen medizinischen Beruf unselbständig ausübt, bedarf der
-Bewilligung. Die Regierung kann durch Verordnung Ausnahmen von der
-Bewilligungspflicht vorsehen. Im Übrigen richtet sich die Berufsausübung
-nach der Bundesgesetzgebung über die Medizinalberufe für die selbständige
-Berufsausübung.
-3 Die Regierung erlässt durch Verordnung Vorschriften:
-a) zumVollzug der Bundesgesetzgebung über die Medizinalberufe;
-b) über Anstellung, Beschäftigung und Berufsausübung von Assistenten,
-Stellvertretern und anderen Mitarbeitern.
-Art. 45.57
-d) andere Berufe der Gesundheitspflege
-Art. 46.58
+
 1
-Die Bewilligung für die selbständige Ausübung anderer Berufe der
-Gesundheitspflege wird erteilt, wenn der Gesuchsteller:
-a) die fachlichen Voraussetzungen zur Ausübung seines Berufs erfüllt;
-b) vertrauenswürdig ist sowie insbesondere physisch und psychisch Gewähr
-für eine einwandfreie Berufsausübung bietet.
-2 Die Regierung regelt durch Verordnung Tätigkeitsbereiche, fachliche
-Voraussetzungen und Berufspflichten für die einzelnen Berufe. Sie kann
-Regelungen von Behörden und privaten Fachorganisationen
-allgemeinverbindlich erklären.
-3 Erteilung, Einschränkung und Entzug der Bewilligung sowie
-Berufspflichten und Disziplinarmassnahmen richten sich im Übrigen nach
-den Bestimmungen dieses Erlasses über die selbständige Ausübung der
-medizinischen Berufe.
-Art. 47.59
 
-Art. 48.60
-Art. 49.61
-Beistandspflicht und Notfalldienst
-Art. 50.62
-1 Personen, die einen medizinischen Beruf ausüben, haben in dringenden
-Fällen Beistand zu leisten und für eine zweckmässige Organisation des
-Notfalldienstes zu sorgen.
+Die selbständige Ausübung der medizinischen Berufe richtet sich nach der Bundesgesetzgebung über die Medizinalberufe. 19
 
-2. Private Einrichtungen
-Bewilligung
-Art. 51.63
-1 Der Betrieb privater Spitäler, psychiatrischer Kliniken, medizinischer
-Laboratorien, medizinischer Institute, Rettungs- und Transportdienste sowie
-Organisationen der Hilfe und Pflege zu Hause bedarf einer Bewilligung.
+17
+18
+19
+
+10
+
+BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
+Art. 30 Abs. 2 des BG über Arzneimittel und Medizinprodukte vom 1. Dezember 2000, SR
+812.21.
+BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
+
+311.1
 2
-Die Bewilligung wird erteilt, wenn sich Leiter und Mitarbeiter über die
-notwendigen fachlichen Fähigkeiten ausweisen, die erforderlichen
-Ausrüstungen vorhanden sind und eine gute Betriebsführung gewährleistet
-ist. Sind diese Voraussetzungen nicht mehr erfüllt, so wird die Bewilligung
-nach Verwarnung entzogen.
-3 Im Übrigen regelt die Regierung Erteilung und Entzug durch Verordnung.
-Von der Bewilligungspflicht kann sie Einrichtungen ausnehmen, die der
-Kanton durch Beiträge unterstützt oder die über einen Leistungsauftrag einer
-politischen Gemeinde verfügen.
 
-3. Übertragbare Krankheiten
-Massnahmen
-Art. 52.
-1
-Der Staat kann die Durchführung von Massnahmen zur Abwehr und
-Bekämpfung übertragbarer Krankheiten den Gesundheitsbehörden der
-Gemeinden, Ärzten, Apothekern und gemeinnützigen Organisationen
-übertragen.
-2 Der Staat leistet Beiträge an die Kosten, die den Gemeinden oder den
-gemeinnützigen Organisationen entstehen.
+Wer einen medizinischen Beruf unselbständig ausübt, bedarf der Bewilligung.
+Die Regierung kann durch Verordnung Ausnahmen von der Bewilligungspflicht
+vorsehen. Im Übrigen richtet sich die Berufsausübung nach der Bundesgesetzgebung über die Medizinalberufe für die selbständige Berufsausübung.
 3
+
+Die Regierung erlässt durch Verordnung Vorschriften:
+a) zumVollzug der Bundesgesetzgebung über die Medizinalberufe;
+b) über Anstellung, Beschäftigung und Berufsausübung von Assistenten, Stellvertretern und anderen Mitarbeitern.
+Art. 45*
+
+…
+
+Art. 46*
+
+d) andere Berufe der Gesundheitspflege
+
+1
+
+Die Bewilligung für die selbständige Ausübung anderer Berufe der Gesundheitspflege wird erteilt, wenn der Gesuchsteller:
+a) die fachlichen Voraussetzungen zur Ausübung seines Berufs erfüllt;
+b) vertrauenswürdig ist sowie insbesondere physisch und psychisch Gewähr für
+eine einwandfreie Berufsausübung bietet.
+2
+
+Die Regierung regelt durch Verordnung Tätigkeitsbereiche, fachliche Voraussetzungen und Berufspflichten für die einzelnen Berufe. Sie kann Regelungen von
+Behörden und privaten Fachorganisationen allgemeinverbindlich erklären.
+3
+
+Erteilung, Einschränkung und Entzug der Bewilligung sowie Berufspflichten und
+Disziplinarmassnahmen richten sich im Übrigen nach den Bestimmungen dieses
+Erlasses über die selbständige Ausübung der medizinischen Berufe.
+Art. 47*
+
+…
+
+Art. 48*
+
+…
+
+Art. 49*
+
+…
+
+Art. 50*
+
+Beistandspflicht und Notfalldienst
+
+1
+
+Personen, die einen medizinischen Beruf ausüben, haben in dringenden Fällen
+Beistand zu leisten und für eine zweckmässige Organisation des Notfalldienstes zu
+sorgen.
+
+11
+
+311.1
+2. Private Einrichtungen
+Art. 51*
+
+(3.2.)
+
+Bewilligung
+
+1
+
+Der Betrieb privater Spitäler, psychiatrischer Kliniken, medizinischer Laboratorien, medizinischer Institute, Rettungs- und Transportdienste sowie Organisationen der Hilfe und Pflege zu Hause bedarf einer Bewilligung.
+2
+
+Die Bewilligung wird erteilt, wenn sich Leiter und Mitarbeiter über die notwendigen fachlichen Fähigkeiten ausweisen, die erforderlichen Ausrüstungen vorhanden sind und eine gute Betriebsführung gewährleistet ist. Sind diese Voraussetzungen nicht mehr erfüllt, so wird die Bewilligung nach Verwarnung entzogen.
+3
+
+Im Übrigen regelt die Regierung Erteilung und Entzug durch Verordnung. Von
+der Bewilligungspflicht kann sie Einrichtungen ausnehmen, die der Kanton durch
+Beiträge unterstützt oder die über einen Leistungsauftrag einer politischen Gemeinde verfügen.
+3. Übertragbare Krankheiten
+Art. 52
+
+(3.3.)
+
+Massnahmen
+
+1
+
+Der Staat kann die Durchführung von Massnahmen zur Abwehr und Bekämpfung übertragbarer Krankheiten den Gesundheitsbehörden der Gemeinden,
+Ärzten, Apothekern und gemeinnützigen Organisationen übertragen.
+2
+
+Der Staat leistet Beiträge an die Kosten, die den Gemeinden oder den gemeinnützigen Organisationen entstehen.
+3
+
 Die Teilnahme an öffentlichen Impfungen ist freiwillig.
 
 4. Vorkehren gegen Gesundheitsschädigungen
+Art. 52bis*
+1
+
+(3.4.)
+
 Werbung für Tabakerzeugnisse und für Raucherwaren mit Tabakersatzstoffen
-Art. 52bis.64
-1 Werbung für Tabakerzeugnisse und für Raucherwaren mit
-Tabakersatzstoffen ist verboten:
+
+Werbung für Tabakerzeugnisse und für Raucherwaren mit Tabakersatzstoffen ist
+verboten:
 a) auf öffentlichem Grund;
 b) auf privatem, von öffentlichem Grund her einsehbarem Grund;
 c) in und an öffentlichen Gebäuden von Kanton und Gemeinden;
 d) in und an Sportstätten;
 e) an öffentlich zugänglichen Filmvorführungen.
+
+12
+
+311.1
+Art. 52ter*
+
 Abgabe von Tabakerzeugnissen und Raucherwaren mit Tabakersatzstoff
-Art. 52ter.65
-1 Es ist verboten, Tabakerzeugnisse und Raucherwaren mit
-Tabakersatzstoffen abzugeben:
+
+1
+
+Es ist verboten, Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen abzugeben:
 a) an Personen unter 16 Jahren;
 b) durch Automaten, die Personen unter 16 Jahren zugänglich sind.
-Schutz vor dem Passivrauchen
+Art. 52quater* Schutz vor dem Passivrauchen
 a) Grundsatz
-Art. 52quater.66
 1
-Das Rauchen ist in allgemein zugänglichen, geschlossenen Räumen
-verboten, ausgenommen in Rauchzimmern. Räume gelten als allgemein
-zugänglich, wenn sie nicht nur einem bestimmten, eng umgrenzten
-Personenkreis offenstehen.
+
+Das Rauchen ist in allgemein zugänglichen, geschlossenen Räumen verboten,
+ausgenommen in Rauchzimmern. Räume gelten als allgemein zugänglich, wenn
+sie nicht nur einem bestimmten, eng umgrenzten Personenkreis offenstehen.
 2
+
 Als allgemein zugänglich gelten insbesondere:
 a) Gebäude der öffentlichen Verwaltung;
 b) Spitäler und andere Gesundheitseinrichtungen;
@@ -500,362 +805,940 @@ c) Kinder- und Jugendheime, Behinderteneinrichtungen sowie Betagten- und
 Pflegeheime;
 d) Schulen und andere Bildungseinrichtungen;
 e) Museen, Theater und Kinos;
-
 f) Sportstätten;
 g) Geschäfte und Einkaufszentren;
-h) gastgewerbliche Betriebe, einschliesslich Bars, Diskotheken, Kantinen und
-Besenbeizen;
+h) gastgewerbliche Betriebe, einschliesslich Bars, Diskotheken, Kantinen und Besenbeizen;
 i) Messe- und Ausstellungsräume;
 j) Festzelte und Festwirtschaften.
 3
-Rauchzimmer sind unbediente Räume, die von anderen Räumen des
-Gebäudes und deren Belüftung und Entlüftung getrennt und als solche
-gekennzeichnet sind sowie keinem anderen Zweck dienen.
 
-Art. 52quinquies. 67
-Vorschriften der Regierung68
-Art. 53.
+Rauchzimmer sind unbediente Räume, die von anderen Räumen des Gebäudes
+und deren Belüftung und Entlüftung getrennt und als solche gekennzeichnet sind
+sowie keinem anderen Zweck dienen.
+Art. 52quinquies* …
+Art. 53*
+
+Vorschriften der Regierung
+
 1
-Die Regierung 69 erlässt durch Verordnung die zur Verhütung von
-Gesundheitsschädigungen erforderlichen gesundheitspolizeilichen
-Vorschriften, insbesondere über:
+
+Die Regierung erlässt durch Verordnung die zur Verhütung von Gesundheitsschädigungen erforderlichen gesundheitspolizeilichen Vorschriften, insbesondere
+über:
 a) Unterhalt und Benützung allgemein zugänglicher Einrichtungen;
 b) die Ausübung von Gewerben.
-Schutz vor Schall und Laser
-Art. 53bis.70
-1 Die politische Gemeinde vollzieht die Bundesgesetzgebung über den Schutz
-des Publikums von Veranstaltungen vor gesundheitsgefährdenden
-Schalleinwirkungen und Laserstrahlen.71
-Örtliche Vorkehren
-Art. 54.
-1
-Die politische Gemeinde trifft durch Reglement die in ihrem Bereich
-notwendigen Vorkehren gegen Gesundheitsschädigungen.
 
-5. Heilmittel72
-Vollzug
-Art. 54bis.73
-1 Die eidgenössische Heilmittelgesetzgebung 74 wird vollzogen durch:
-a) die Kantonsapotheke;
-b) das Amt für Gesundheits- und Verbraucherschutz, soweit dies die
-eidgenössische Heilmittelgesetzgebung vorsieht75.
-2
-Das zuständige Departement kann Vollzugsaufgaben regionalen oder
-anderen kantonalen Inspektoraten übertragen.
-Verordnungsrecht
-Art. 54ter.76
+13
+
+311.1
+Art. 53bis*
+
+Schutz vor Schall und Laser
+
 1
-Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen
-Heilmittelgesetzgebung77, namentlich:
-a) Abgabe von Arzneimitteln im Detailhandel 78;
-b) Abgabe und Anwendung bei der Berufsausübung 79;
-c) Abgabe von Tierarzneimitteln 80;
-d) Herstellung von Arzneimitteln in kleinen Mengen 81;
-e) Lagerung von Blut und Blutprodukten 82;
-f) klinische Versuche mit Heilmitteln 83.
-2 Zum Detailhandel gehören:
+
+Die politische Gemeinde vollzieht die Bundesgesetzgebung über den Schutz des
+Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen.20
+Art. 54
+
+Örtliche Vorkehren
+
+1
+
+Die politische Gemeinde trifft durch Reglement die in ihrem Bereich notwendigen Vorkehren gegen Gesundheitsschädigungen.
+5. Heilmittel*
+Art. 54bis*
+
+(3.5.)
+
+Vollzug
+
+1
+
+Die eidgenössische Heilmittelgesetzgebung 21 wird vollzogen durch:
+a) die Kantonsapotheke;
+b) das Amt für Gesundheits- und Verbraucherschutz, soweit dies die eidgenössische Heilmittelgesetzgebung vorsieht.22
+2
+
+Das zuständige Departement kann Vollzugsaufgaben regionalen oder anderen
+kantonalen Inspektoraten übertragen.
+Art. 54ter*
+
+Verordnungsrecht
+
+1
+
+Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen Heilmittelgesetzgebung23, namentlich:
+a) Abgabe von Arzneimitteln im Detailhandel; 24
+b) Abgabe und Anwendung bei der Berufsausübung; 25
+c) Abgabe von Tierarzneimitteln; 26
+d) Herstellung von Arzneimitteln in kleinen Mengen;27
+e) Lagerung von Blut und Blutprodukten;28
+f) klinische Versuche mit Heilmitteln.29
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+
+14
+
+EidgV über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden
+Schalleinwirkungen und Laserstrahlen vom 28. Februar 2007, SR 814.49.
+SR 812.2.
+Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August 2004, SR 812.212.27.
+SR 812.2.
+Art. 30 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21;
+Art. 6 der eidg Arzneimittelbewilligungsverordnung vom 17. Oktober 2001, SR 812.212.1.
+Art. 27a der eidg Arzneimittelverordnung vom 17. Oktober 2001, SR 812.212.21.
+SR 812.212.27.
+Art. 9 Abs. 2 Bst. a, b und c des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
+Art. 34 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR
+812.21.
+Art. 57 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR
+
+311.1
+2
+
+Zum Detailhandel gehören:
 1. öffentliche Apotheken;
 2. ärztliche und zahnärztliche Privatapotheken zur Abgabe von Arzneimitteln
 an Patienten;
 3. tierärztliche Privatapotheken zur Abgabe von Arzneimitteln an Tiere und
 Tiergruppen;
-4. Spital- und Heimapotheken zur Abgabe an Spitalpatienten oder
-Heimbewohner;
+4. Spital- und Heimapotheken zur Abgabe an Spitalpatienten oder Heimbewohner;
 5. Drogerien.
 3
-Die Regierung kann durch Verordnung zur Gewährleistung der
-Arzneimittelsicherheit und -versorgung bauliche und betriebliche
-Anforderungen für Detailhandelsbetriebe festlegen.
 
-6. Anbau von Hanf84
-Meldepflicht
-Art. 54quater.85
+Die Regierung kann durch Verordnung zur Gewährleistung der Arzneimittelsicherheit und -versorgung bauliche und betriebliche Anforderungen für Detailhandelsbetriebe festlegen.
+6. Anbau von Hanf*
+
+(3.6.)
+
+Art. 54quater* Meldepflicht
 1
-Der Anbau von Hanf ist meldepflichtig. Ausgenommen sind Anpflanzungen
 
-von weniger als zehn Pflanzen.
-2 Die Meldung ist der zuständigen Behörde vor der Aussaat oder Aufzucht zu
-erstatten.
+Der Anbau von Hanf ist meldepflichtig. Ausgenommen sind Anpflanzungen von
+weniger als zehn Pflanzen.
+2
 
-Kontrollbefugnisse und Massnahmen
-Art. 54quinquies. 86
-1 Die Kontrollorgane können jederzeit und ohne Voranmeldung Proben
-erheben sowie in Bestell- und Lieferscheine, Buchhaltungen, Anbau- und
-Abnahmeverträge und weitere Unterlagen, die im Zusammenhang mit dem
-Hanfanbau stehen, Einsicht nehmen.
-2 Unabhängig von einem Strafverfahren nach Art. 55 Bst. d dieses Erlasses
-oder wegen Verstössen gegen das eidgenössische Betäubungsmittelgesetz
-vom 3. Oktober 195187 kann die zuständige Behörde den angepflanzten Hanf
-bei einer Verletzung der Meldepflicht:
+Die Meldung ist der zuständigen Behörde vor der Aussaat oder Aufzucht zu erstatten.
+Art. 54quinquies* Kontrollbefugnisse und Massnahmen
+1
+
+Die Kontrollorgane können jederzeit und ohne Voranmeldung Proben erheben
+sowie in Bestell- und Lieferscheine, Buchhaltungen, Anbau- und Abnahmeverträge und weitere Unterlagen, die im Zusammenhang mit dem Hanfanbau stehen,
+Einsicht nehmen.
+2
+
+Unabhängig von einem Strafverfahren nach Art. 55 Bst. d dieses Erlasses oder
+wegen Verstössen gegen das eidgenössische Betäubungsmittelgesetz vom 3. Oktober 195130 kann die zuständige Behörde den angepflanzten Hanf bei einer Verletzung der Meldepflicht:
 a) beschlagnahmen;
 b) vernichten, wenn keine oder keine sofortige gesetzeskonforme Verwertung
 möglich ist.
-Verordnungsrecht
-Art. 54sexies.88
+
+30
+
+812.21.
+SR 812.121.
+
+15
+
+311.1
+Art. 54sexies* Verordnungsrecht
 1
+
 Die Regierung regelt durch Verordnung:
 a) die für Meldungen, Kontrollen und Massnahmen zuständigen Behörden;
-b) den Inhalt der Meldung. Diese umfasst namentlich Sorte der Pflanze,
-Herkunft des Saatguts, zu erwartender THC-Gehalt, Ort und Grösse der
-Anbaufläche, verantwortlicher Produzent, Verwendungszweck sowie
-Abnehmer;
-c) den Austausch von Informationen über Hanfanpflanzungen zwischen den
-zuständigen Behörden und den Strafverfolgungsbehörden.
+b) den Inhalt der Meldung. Diese umfasst namentlich Sorte der Pflanze, Herkunft des Saatguts, zu erwartender THC-Gehalt, Ort und Grösse der Anbaufläche, verantwortlicher Produzent, Verwendungszweck sowie Abnehmer;
+c) den Austausch von Informationen über Hanfanpflanzungen zwischen den zuständigen Behörden und den Strafverfolgungsbehörden.
 
 IV. Schlussbestimmungen
+Art. 55*
+
+(4.)
+
 Strafbestimmungen
-Art. 55.89
+
 1
+
 Mit Busse wird bestraft:
-a) wer ohne behördliche Bewilligung einen medizinischen Beruf, einen
-anderen Beruf der Gesundheitspflege oder eine Heiltätigkeit ausübt;
+a) wer ohne behördliche Bewilligung einen medizinischen Beruf, einen anderen
+Beruf der Gesundheitspflege oder eine Heiltätigkeit ausübt;
 b) wer sich dafür empfiehlt;
 c) wer dabei Hilfe leistet;
-d) wer sonstwie den gesundheitspolizeilichen Vorschriften dieses Gesetzes
-oder der gestützt darauf erlassenen Verordnung zuwiderhandelt.
+d) wer sonstwie den gesundheitspolizeilichen Vorschriften dieses Gesetzes oder
+der gestützt darauf erlassenen Verordnung zuwiderhandelt.
+Art. 56
+
 Beschlagnahme
-Art. 56.
+
 1
-Das zuständige Departement90 kann bei Gefahr für die öffentliche
-Gesundheit beschlagnahmen:
-a) Einrichtungen oder Geräte, die einer verbotenen Tätigkeit dienen oder
-gedient haben;
-b) Stoffe, die unrechtmässig abgegeben worden oder zur unrechtmässigen
-Abgabe bestimmt sind.
-2 Es verfügt die Rückgabe, sobald keine Gefahr mehr besteht. Ist mit einer
-dauernden Gefahr zu rechnen, so verfügt es die Verwertung oder die
-Vernichtung. Der Eigentümer erhält den Verwertungserlös nach Abzug der
-Kosten.
-3 Die Gesetzgebung über die Strafrechtspflege 91 bleibt vorbehalten.
+
+Das zuständige Departement31 kann bei Gefahr für die öffentliche Gesundheit
+beschlagnahmen:
+a) Einrichtungen oder Geräte, die einer verbotenen Tätigkeit dienen oder gedient haben;
+b) Stoffe, die unrechtmässig abgegeben worden oder zur unrechtmässigen Abgabe bestimmt sind.
+2
+
+Es verfügt die Rückgabe, sobald keine Gefahr mehr besteht. Ist mit einer dauern den Gefahr zu rechnen, so verfügt es die Verwertung oder die Vernichtung. Der
+Eigentümer erhält den Verwertungserlös nach Abzug der Kosten.
+3
+
+Die Gesetzgebung über die Strafrechtspflege 32 bleibt vorbehalten.
+
+Art. 57
+
 Aufhebung bisherigen Rechts
-Art. 57.
+
 1
+
 Es werden aufgehoben:
-a) das Gesetz über das Sanitätswesen vom 1. Januar 1894 92;
-b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27.
-Dezember 192693;
-c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886 94;
+a) das Gesetz über das Sanitätswesen vom 1. Januar 1894; 33
+31
+32
+33
+
+16
+
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+sGS 962.
+bGS 2, 3 (sGS 311.1).
+
+311.1
+b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27. Dezember
+1926;34
+c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886; 35
 d) der Grossratsbeschluss betreffend Einteilung der Physikatsbezirke vom 14.
-Mai 194595.
-Änderung bisherigen Rechts
-a) Erziehungsgesetz
-Art. 58. 96
-1
+Mai 1945.36
+Art. 58
 
-b) Gesetz über die Staatsbeiträge an die Gemeindekrankenhäuser
+37
 
-Art. 59.
-97
+Art. 59
 
-c) Gesetz über die Verwaltungsrechtspflege
-Art. 60.
-98
+38
+
+Art. 60
+
+39
+
+Art. 61
 
 Übergangsbestimmungen
 a) Privatapotheken
-Art. 61.
-1 Ärzte und Zahnärzte, die eine Privatapotheke geführt haben und sie gemäss
-Art. 45 dieses Gesetzes weiterführen wollen, haben innert sechs Monaten
-nach Vollzugsbeginn dieses Gesetzes um die Bewilligung nachzusuchen.
+
+1
+
+Ärzte und Zahnärzte, die eine Privatapotheke geführt haben und sie gemäss
+Art. 45 dieses Gesetzes weiterführen wollen, haben innert sechs Monaten nach
+Vollzugsbeginn dieses Gesetzes um die Bewilligung nachzusuchen.
+Art. 62
+
 b) andere Berufe der Gesundheitspflege sowie private Einrichtungen
-Art. 62.
-1 Innert dreier Monate nach Vollzugsbeginn dieses Gesetzes hat um eine
-Bewilligung nachzusuchen, wer:
+
+1
+
+Innert dreier Monate nach Vollzugsbeginn dieses Gesetzes hat um eine Bewilligung nachzusuchen, wer:
 a) einen anderen Beruf der Gesundheitspflege ausgeübt hat und ihn gemäss
 Art. 46 dieses Gesetzes weiterhin ausüben will;
-b) eine private Einrichtung betrieben hat und sie gemäss Art. 51 dieses
-Gesetzes weiterhin betreiben will.
+b) eine private Einrichtung betrieben hat und sie gemäss Art. 51 dieses Gesetzes
+weiterhin betreiben will.
+Art. 63
+
 Vereinbarungen und Verträge
-Art. 63.
+
 1
-Die Regierung 99 kann im Rahmen ihrer Vollzugskompetenz mit anderen
-Kantonen und Staaten Vereinbarungen sowie mit privaten Organisationen
-Verträge abschliessen.
+
+Die Regierung kann im Rahmen ihrer Vollzugskompetenz mit anderen Kantonen und Staaten Vereinbarungen sowie mit privaten Organisationen Verträge abschliessen.*
+Art. 64
+1
+
 Vollzugsbeginn
-Art. 64.
-1
-Die Regierung 100 bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-Übergangsbestimmung des IX. Nachtrags vom 15. April 2008101
-II.
-Rauchzimmer müssen innert drei Jahren ab Vollzugsbeginn dieses Erlasses
-über eine von anderen Innenräumen des Gebäudes getrennte Be- und
-Entlüftung verfügen.
+Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.*
 
-1 nGS 15-33; nGS 26-127. Vom Grossen Rat erlassen am 9. Mai 1979; nach
-unbenützter Referendumsfrist rechtsgültig geworden am 28. Juni 1979; in
-Vollzug ab 1. Juli 1980. Geändert durch Ziff. 4 des GRB über die Übernahme
-des Gemeindespitals Flawil durch den Staat vom 20. Juni 1986, nGS 21-128
-(sGS 321.24); Ziff. 4 des GRB über die Übernahme des Gemeindespitals
-Rorschach durch den Staat vom 26. Mai 1988, nGS 23-75 (sGS 321.21); Ziff.
-4 des GRB über die Übernahme des Gemeindespitals Altstätten durch den
-Staat vom 11. Januar 1990, nGS 25-78 (sGS 321.22); NG vom 21. Juni 1990,
-nGS 25-47; II. NG vom 2. Juni 1991; nGS 26-126; III. NG vom 16. Juni
-1994, nGS 29-81; Art. 19 lit. b des EG zur Bundesgesetzgebung über die
-Krankenversicherung vom 9. November 1995, nGS 30-121 (sGS 331.11);
-Abschnitt II Ziff. 8 des III. NG zum VRP vom 9. November 1995, nGS 31-27
-(sGS 951.1); Art. 8 des EG zur eidgenössischen Lebensmittelgesetzgebung
-vom 9. Juni 1996, nGS 31-79 (sGS 315.1); IV. NG vom 18. Juni 1998, nGS
-33-68; Art. 16 des Suchtgesetzes vom 14. Januar 1999, nGS 34-24 (sGS
-311.2); Abschnitt II Ziff. 2 des NG zum GG vom 1. Juni 2000, nGS 35-49
-(sGS 151.2); Art. 20 des G über die Spitalverbunde vom 21. Juni 2002, nGS
-37-84 (sGS 320.2); Art. 19 des Bevölkerungsschutzgesetzes vom 29. Juni
-2004, nGS 39-117 (sGS 421.1); Abschnitt I der V über die Änderung des
-Gesundheitsgesetzes vom 6. Dezember 2005, nGS 41-5 (sGS 311.110); V.
-Nachtrag vom 1. August 2006, nGS 41-51; Abschnitt II Ziff. 4 des III.
-Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1);
-Abschnitt II Ziff. 8 des V. Nachtrags zum VRP vom 23. Januar 2007, nGS
-42-55 (sGS 951.1); Art. 3 des G über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
-vom 23. September 2007, nGS 43-40 (sGS 813.6); VI. Nachtrag vom
-22. Januar 2008, nGS 43-56; VIII. Nachtrag vom 22. Januar 2008, nGS 4357; IX. Nachtrag vom 15. April 2008, nGS 43-94; X. Nachtrag vom 15. April
+34
+35
+36
+37
+38
+39
 
-2008, nGS 43-95; Abschnitt II Ziff. 1 des Nachtrags zum EG zur eidg
-Lebensmittelgesetzgebung vom 28. Juli 2009, nGS 44-81 (sGS 315.1); XI.
-Nachtrag vom 27. September 2009, nGS 45-44; Art. 14 des G über das
-Zentrum für Labormedizin vom 26. Januar 2010, nGS 45-88 (sGS 320.22);
-Anhang (bzw. Art. 20 des G über die Pflegefinanzierung) der V über den
-Vollzug des G über die Pflegefinanzierung vom 14. Dezember 2010, nGS 467 (sGS 331.200); Art. 20 des G über die Pflegefinanzierung vom 13. Februar
-2011, nGS 46-71 (sGS 331.2); Art. 20 des G über die Psychiatrieverbunde
-vom 25. Januar 2011, nGS 46-108 (sGS 320.5); Art. 26 des G über die
-Spitalplanung und -finanzierung vom 31. Januar 2012, nGS 47-44 (sGS
-320.1).
-2 ABl 1978, 747.
-3 Aufgehoben, nGS 25-61 (sGS 111.1).
-4 Gesundheit, SR 81.
-5 Fassung gemäss NG.
-6 Geändert durch G über die Spitalplanung und -finanzierung.
-7 Geändert durch V. Nachtrag zur VRP.
-8 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-9 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-10 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-11 Geändert durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-12 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
-13 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-14 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-15 Geändert durch V. Nachtrag zurm VRP.
-16 Aufgehoben durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-17 Geändert durch EG zur eidgenössischen Lebensmittelgesetzgebung.
-18 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-19 Aufgehoben durch EG zur eidgenössischen Lebensmittelgesetzgebung.
-20 Aufgehoben durch EG zur eidgenössischen Lebensmittelgesetzgebung.
-21 Geändert durch G über die Spitalplanung und -finanzierung.
-22 Eingefügt durch BevSG.
-23 Geändert durch G über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
-24 Eingefügt durch Bevölkerungsschutzgesetz, sGS 421.1.
-25 Geändert durch G über die Spitalplanung und -finanzierung.
-26 Geändert durch G über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
-27 Aufgehoben durch II. NG.
-28 Geändert durch G über die Spitalplanung und -finanzierung.
-29 Aufgehoben durch G über die Spitalplanung und -finanzierung.
-30 Geändert durch G über die Psychiatrieverbunde (sGS 320.5).
-31 Aufgehoben durch G über die Psychiatrieverbunde (sGS 320.5).
-32 Aufgehoben durch VIII. Nachtrag.
-33 Aufgehoben durch G über die Psychiatrieverbunde (sGS 320.5).
-34 Geändert durch G über die Spitalplanung und -finanzierung.
-35 Geändert durch G über die Spitalplanung und -finanzierung.
-36 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-37 sGS 962.1.
-38 Fassung gemäss X. Nachtrag.
-39 Art. 63 des EG zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 1942, sGS 911.1.
-40 SR 810.21.
-41 Art. 13 Abs. 2 Bst. i des eidg Transplantationsgesetzes, BBl 2004, 5453.
-42 Fassung gemäss IV. NG.
-43 Fassung gemäss IV. NG.
-44 Geändert durch G über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
-45 Geändert durch G über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
-46 SR 832.
-47 Geändert durch G über die Pflegefinanzierung.
-48 Aufgehoben durch G über die Pflegefinanzierung.
-49 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-50 Geändert durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-51 BG über die universitären Medizinalberufe vom 23. Juni 2006, SR
-811.11.
-52 Geändert durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
+bGS 2, 14 (sGS 311.11).
+bGS 2, 55 (sGS 313.3).
+bGS 2, 15 (sGS 311.15).
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 
-53 Geändert durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-54 Art. 30 Abs. 2 des BG über Arzneimittel und Medizinprodukte vom
-1. Dezember 2000, SR 812.21.
-55 Geändert durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-56 BG über die universitären Medizinalberufe vom 23. Juni 2006, SR
-811.11.
-57 Aufgehoben durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-58 Geändert durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-59 Aufgehoben durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-60 Aufgehoben durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-61 Aufgehoben durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-62 Geändert durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-63 Geändert durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-64 Fassung gemäss VI. Nachtrag.
-65 Eingefügt durch V. Nachtrag.
-66 Fassung gemäss XI. Nachtrag.
-67 Aufgehoben durch XI. Nachtrag.
-68 Fassung gemäss IV. NG.
-69 Fassung gemäss IV. NG.
-70 Eingefügt durch VI. Nachtrag.
-71 EidgV über den Schutz des Publikums von Veranstaltungen vor
-gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom
-28. Februar 2007, SR 814.49.
-72 Geändert durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-73 Geändert durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-74 SR 812.2.
-75 Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August
-2004, SR 812.212.27.
-76 Eingefügt durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-77 SR 812.2.
-78 Art. 30 des BG über Arzneimittel und Medizinprodukte vom
-15. Dezember 2000, SR 812.21; Art. 6 der eidg
-Arzneimittelbewilligungsverordnung vom 17. Oktober 2001, SR 812.212.1.
-79 Art. 27a der eidg Arzneimittelverordnung vom 17. Oktober 2001, SR
-812.212.21.
-80 SR 812.212.27.
-81 Art. 9 Abs. 2 Bst. a, b und c des BG über Arzneimittel und
-Medizinprodukte vom 15. Dezember 2000, SR 812.21.
-82 Art. 34 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom
-15. Dezember 2000, SR 812.21.
-83 Art. 57 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom
-15. Dezember 2000, SR 812.21.
-84 Eingefügt durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-85 Eingefügt durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-86 Eingefügt durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-87 SR 812.121.
-88 Eingefügt durch Nachtrag zum EG zur eidgenössischen
-Lebensmittelgesetzgebung.
-89 Geändert durch III. Nachtrag zum StP.
-90 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-91 sGS 962.
-92 bGS 2, 3 (sGS 311.1).
-93 bGS 2, 14 (sGS 311.11).
-94 bGS 2, 55 (sGS 313.3).
-95 bGS 2, 15 (sGS 311.15).
-96 Überholt durch Art. 139 lit. a VSG, sGS 213.1.
-97 Überholt durch Abschnitt II des VIII. Nachtrags, nGS 43-57.
+17
 
-98 Überholt durch V. Nachtrag zum VRP.
-99 Fassung gemäss IV. NG.
-100 Fassung gemäss IV. NG.
-101 nGS 43-94.
+311.1
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+Ingress
+Art. 2
+Art. 3
+Art. 5
+Art. 9
+Art. 11
+Art. 12, Abs. 1
+Art. 14
+Art. 15
+Art. 18
+Art. 18bis
+Art. 19bis
+Art. 21bis
+Art. 22
+Art. 23
+Art. 24
+Art. 26
+Art. 28
+Art. 29
+Art. 30
+Art. 31
+Art. 32
+Art. 32bis
+Art. 33
+Art. 35
+Art. 35
+Art. 36, Abs. 2
+Art. 36, Abs. 3
+Gliederungstitel 2.2bis.
+Art. 36bis
+Art. 36ter
+Art. 36quater
+Art. 41
+Art. 42
+Art. 43
+
+18
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+15–33
+25–47
+47–44
+42–55
+44–81
+42–55
+44–81
+31–79
+31–79
+31–79
+47–44
+39–117
+43–40
+39–117
+47-44
+43–40
+26–126
+47–44
+47–44
+46–108
+46–108
+43–57
+46–108
+47–44
+47–44
+43–95
+47-149
+33–68
+33–68
+43–40
+43–40
+46–7
+46–71
+44–81
+44–81
+44–81
+
+Erlassdatum
+28.06.1979
+21.06.1990
+31.01.2012
+23.01.2007
+28.07.2009
+23.01.2007
+28.07.2009
+09.06.1996
+09.06.1996
+09.06.1996
+31.01.2012
+29.06.2004
+23.09.2007
+29.06.2004
+31.01.2012
+23.09.2007
+02.06.1991
+31.01.2012
+31.01.2012
+25.01.2011
+25.01.2011
+22.01.2008
+25.01.2011
+31.01.2012
+31.01.2012
+15.04.2008
+24.04.2012
+18.06.1998
+18.06.1998
+23.09.2007
+23.09.2007
+14.12.2010
+13.02.2011
+28.07.2009
+28.07.2009
+28.07.2009
+
+Vollzugsbeginn
+01.07.1980
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+311.1
+Bestimmung
+Art. 44
+Art. 45
+Art. 46
+Art. 47
+Art. 48
+Art. 49
+Art. 50
+Art. 51
+Art. 52bis
+Art. 52ter
+Art. 52quater
+Art. 52quinquies
+Art. 53
+Art. 53bis
+Gliederungstitel 3.5.
+Art. 54bis
+Art. 54ter
+Gliederungstitel 3.6.
+Art. 54quater
+Art. 54quinquies
+Art. 54sexies
+Art. 55
+Art. 63, Abs. 1
+Art. 64, Abs. 1
+
+Änderungstyp
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+44–81
+44–81
+44–81
+44–81
+44–81
+44–81
+44–81
+44–81
+43–56
+41–51
+45–44
+45–44
+33–68
+43–56
+44-81
+44–81
+44–81
+44-81
+44–81
+44–81
+44–81
+42–30
+33–68
+33–68
+
+Erlassdatum
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+22.01.2008
+01.08.2006
+27.09.2009
+27.09.2009
+18.06.1998
+22.01.2008
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+21.11.2006
+18.06.1998
+18.06.1998
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+15–33
+25–47
+26–126
+31–79
+31–79
+31–79
+33–68
+33–68
+33–68
+33–68
+33–68
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+28.06.1979
+21.06.1990
+02.06.1991
+09.06.1996
+09.06.1996
+09.06.1996
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+
+Vollzugsbeginn
+01.07.1980
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
+Erlass
+Ingress
+Art. 24
+Art. 12, Abs. 1
+Art. 14
+Art. 15
+Art. 36, Abs. 2
+Art. 36, Abs. 3
+Art. 53
+Art. 63, Abs. 1
+Art. 64, Abs. 1
+
+19
+
+311.1
+Erlassdatum
+29.06.2004
+29.06.2004
+01.08.2006
+21.11.2006
+23.01.2007
+23.01.2007
+23.09.2007
+23.09.2007
+23.09.2007
+23.09.2007
+22.01.2008
+22.01.2008
+22.01.2008
+15.04.2008
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+28.07.2009
+27.09.2009
+27.09.2009
+14.12.2010
+25.01.2011
+25.01.2011
+
+20
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
+Art. 18bis
+Art. 21bis
+Art. 52ter
+Art. 55
+Art. 3
+Art. 9
+Art. 19bis
+Art. 23
+Gliederungstitel 2.2bis.
+Art. 36bis
+Art. 31
+Art. 52bis
+Art. 53bis
+Art. 35
+Art. 5
+Art. 11
+Art. 41
+Art. 42
+Art. 43
+Art. 44
+Art. 45
+Art. 46
+Art. 47
+Art. 48
+Art. 49
+Art. 50
+Art. 51
+Gliederungstitel 3.5.
+Art. 54bis
+Art. 54ter
+Gliederungstitel 3.6.
+Art. 54quater
+Art. 54quinquies
+Art. 54sexies
+Art. 52quater
+Art. 52quinquies
+Art. 36ter
+Art. 29
+Art. 30
+
+Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+39–117
+39–117
+41–51
+42–30
+42–55
+42–55
+43–40
+43–40
+43–40
+43–40
+43–57
+43–56
+43–56
+43–95
+44–81
+44–81
+44–81
+44–81
+44–81
+44–81
+44–81
+44–81
+44–81
+44–81
+44–81
+44–81
+44–81
+44-81
+44–81
+44–81
+44-81
+44–81
+44–81
+44–81
+45–44
+45–44
+46–7
+46–108
+46–108
+
+311.1
+Erlassdatum
+25.01.2011
+13.02.2011
+31.01.2012
+31.01.2012
+31.01.2012
+31.01.2012
+31.01.2012
+31.01.2012
+31.01.2012
+24.04.2012
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+
+Bestimmung
+Art. 32
+Art. 36quater
+Art. 2
+Art. 18
+Art. 22
+Art. 26
+Art. 28
+Art. 32bis
+Art. 33
+Art. 35
+
+Änderungstyp
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+46–108
+46–71
+47–44
+47–44
+47-44
+47–44
+47–44
+47–44
+47–44
+47-149
+
+21
