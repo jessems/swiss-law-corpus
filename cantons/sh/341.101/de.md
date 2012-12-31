@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "341.101"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/72628/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/72632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14375"
 format: "pdf"
 ---
@@ -462,13 +462,9 @@ Beurteilung des mutmasslichen künftigen Wohlverhaltens (Legal- bedingte
 Entlassung (Art.
 prognose) zu fällen, d.h. es ist eine Gesamtwürdigung sämtlicher 86 Abs. 1 StGB;
 86 Abs. 5
-prognostisch
-relevanter
-Umstände
-vorzunehmen.
-Legal- Art.
+prognostisch relevanter Umstände vorzunehmen. Legalprognos- Art.
 StGB)
-prognostisch relevante Umstände sind insbesondere
+tisch relevante Umstände sind insbesondere
 a) das gesamte deliktische Vorleben wie Häufigkeit und Dauer
 von Vorstrafen, frühere Straf- oder Massnahmenvollzüge,
 vorzeitige Entlassungen, Rückfälligkeit während Probezeiten,
@@ -483,7 +479,7 @@ das künftige Verhalten erlauben;
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 9
 
@@ -496,8 +492,8 @@ einzubeziehen ist;
 – neben der Wahrscheinlichkeit der Begehung neuer Straftaten das bedrohte Rechtsgut zu würdigen ist.
 d) die nach der Entlassung zu erwartenden Lebensverhältnisse
 der verurteilten Person, namentlich der soziale Empfangsraum, die Arbeits- und Wohnsituation sowie die mutmasslichen Auswirkungen der Anordnung einer Bewährungshilfe
-oder von vormundschaftlichen oder fremdenpolizeilichen
-Massnahmen.
+oder von Massnahmen im Bereich des Erwachsenenschutz5)
+rechts oder des Asyl- und Ausländerrechts.
 2 Von der Gewährung der frühestmöglichen bedingten Entlassung
 ist – sofern nicht anderen, legalprognostisch ungünstigen Faktoren
 nach Abs. 1 ein überwiegendes Gewicht zukommt – in der Regel
@@ -610,7 +606,8 @@ bei Gemeingefährlichkeit
 Unter Vorbehalt der nachfolgenden Bestimmungen richtet sich die
 Beurteilung der Gemeingefährlichkeit von Straftäterinnen und Straftätern im Sinne von Art. 75a StGB nach der im Anhang bezeichneten Richtlinie der Ostschweizerischen Strafvollzugskommission.
 § 29
-Die Strafverfolgungsbehörden informieren die Vollzugsbehörde über die Gemeingefährlichkeit von angeschuldigten Personen. Es
+Die Strafverfolgungsbehörden informieren die Vollzugsbehörde
+über die Gemeingefährlichkeit von angeschuldigten Personen. Es
 gilt der Tatbestandskatalog der Richtlinie der Ostschweizerischen
 Strafvollzugskommission.
 § 30
@@ -853,10 +850,12 @@ den eingewiesenen Personen weder Schriftstücke, Bargeld noch
 andere Gegenstände übergeben oder von ihnen entgegennehmen.
 
 § 45
-Der freie Verkehr mit dem Vormund, in der Schweiz ansässigen Privilegierte
-Personen, welche zur Wahrung eines Berufs- oder Amtsgeheim- Kontakte
-nisses verpflichtet sind, sowie mit schweizerischen Amtspersonen
-und Amtsstellen oder konsularischen Vertretern ist zu gewährleisten.
+Der freie Verkehr mit in der Schweiz ansässigen Personen, wel- Privilegierte
+che zur Wahrung eines Berufs- oder Amtsgeheimnisses verpflichtet Kontakte
+sind, sowie mit schweizerischen Amtspersonen und Amtsstellen
+oder konsularischen Vertretern ist zu gewährleisten. Dies gilt auch
+für den Kontakt zum Mandatsträger beim Vorliegen einer umfas5)
+senden Beistandschaft.
 2 Im Übrigen gelten die üblichen Sicherheitskontrollen.
 1
 
@@ -865,16 +864,17 @@ Mobiltelefone und andere, der drahtlosen Übermittlung dienende Mobiltelefon
 Geräte sind im Gefängnis verboten. Sie sind beim Eintritt ins Gefängnis dem Personal ohne Aufforderung abzugeben. Dies gilt
 auch für Amtspersonen und Rechtsvertreter.
 § 47
-1 Die eingewiesenen Personen erhalten eine ausreichende und ge- Verpflegung,
+Die eingewiesenen Personen erhalten eine ausreichende und ge- Verpflegung,
 und
 sunde Verpflegung, bei deren Zusammensetzung ihrer Glaubens- ArzneiGenussmittel
 zugehörigkeit Rechnung getragen wird. Spezialkost und zusätzliche Verpflegung werden nur auf gefängnisärztliche Anweisung abgegeben.
-2 Sie dürfen nur die von der Ärztin oder dem Arzt der Vollzugseinrichtung zugelassenen oder verschriebenen Medikamente besitzen
+2
+Sie dürfen nur die von der Ärztin oder dem Arzt der Vollzugseinrichtung zugelassenen oder verschriebenen Medikamente besitzen
 und einnehmen. Bei Halbgefangenschaft ist für Medikamente ein
 ärztliches Zeugnis vorzuweisen.
-3
-Der Besitz und Konsum von und der Handel mit alkoholischen
+3 Der Besitz und Konsum von und der Handel mit alkoholischen
 Getränken, nicht verordneten Medikamenten sowie Betäubungsmitteln oder ähnlich wirkenden Stoffen ist verboten. Die Gefängnisverwaltung veranlasst die notwendigen Kontrollen.
+1
 
 § 48
 Einkäufe können im Rahmen der Hausordnung getätigt werden.
@@ -882,13 +882,14 @@ Einkäufe können im Rahmen der Hausordnung getätigt werden.
 Einkäufe
 
 § 49
-1 Die Gefängnisverwaltung sorgt für die körperliche und geistige Gesundheit und
+Die Gefängnisverwaltung sorgt für die körperliche und geistige Gesundheit und
 Gesundheit der eingewiesenen Personen. Zur Vermeidung von ge- Körperpflege
 sundheitlichen Risiken können ärztliche oder psychiatrische Untersuchungen und Abklärungen veranlasst werden.
+1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2013
 
 17
 
@@ -1060,9 +1061,8 @@ Schulden;
 d) für Zahnbehandlungen.
 2 Das Guthaben wird am Entlassungstag nach Vereinbarung mit
 den zuständigen Betreuungsorganen der zu entlassenden Person
-oder zu seinen Gunsten dem Vormund oder dem Bewährungsdienst auf ein Konto überwiesen oder ausnahmsweise ausbezahlt.
-Vorbehalten bleibt eine von den zuständigen Behörden verfügte
-Kostenbeteiligung. Ergeben sich Anstände, entscheidet die Gefängnisverwaltung.
+oder zu seinen Gunsten dem Bewährungsdienst respektive bei umfassender Beistandschaft dem Beistand ausbezahlt oder überwiesen. Vorbehalten bleibt eine von den zuständigen Behörden verfügte Kostenbeteiligung. Ergeben sich Anstände, entscheidet die Ge5)
+fängnisverwaltung.
 
 d)
 
@@ -1084,7 +1084,7 @@ a) Flucht, Fluchtversuch und Fluchthilfe;
 
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2013
 
 21
 
@@ -1264,15 +1264,15 @@ Zustimmung der Verfahrensleitung untersagt. Diese kann weitere
 2)
 Einschränkungen verfügen.
 2 Das Recht auf unkontrollierten Verkehr und Besuch steht nur der
-zugelassenen Rechtsvertreterin oder dem zugelassenen Rechtsvertreter, dem Vormund sowie schweizerischen Amtspersonen oder konsularischen Vertretungen zu.
+zugelassenen Rechtsvertreterin oder dem zugelassenen Rechtsvertreter sowie schweizerischen Amtspersonen oder konsularischen Vertretungen zu. Dies gilt auch für den Kontakt zum Man5)
+datsträger beim Vorliegen einer umfassenden Beistandschaft.
 
 f)
 
 Haft gestützt auf das Asyl- und Ausländerrecht
 
 § 74
-1
-Die Durchführung der Haft gestützt auf das Asyl- und Ausländer- Anwendbare
+1 Die Durchführung der Haft gestützt auf das Asyl- und Ausländer- Anwendbare
 recht erfolgt nach den Bestimmungen über den Eintritt und Aufent- Bestimmungen
 halt im kantonalen Gefängnis (§ 35ff.), soweit nachfolgend nicht
 abweichende Regelungen getroffen werden.
@@ -1282,23 +1282,28 @@ abweichende Regelungen getroffen werden.
 Die Aufnahme und die Entlassung erfolgt aufgrund einer schriftli- Aufnahme und
 chen Anordnung der gemäss ausländerrechtlichen Bestimmungen Entlassung
 von Bund und Kanton dafür zuständigen Behörde.
-§ 76
 
-2)
-
-Die Haft gestützt auf das Asyl- und Ausländerrecht erfolgt getrennt Trennung von
-von der Untersuchungs- und Sicherheitshaft und dem Vollzug von anderen
-Haftarten
-Freiheitsstrafen oder Massnahmen.
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 25
 
 341.101
 
 Justizvollzugsverordnung (JVV)
+
+§ 76
+
+2)
+
+Trennung von
+anderen
+Haftarten
+
+Die Haft gestützt auf das Asyl- und Ausländerrecht erfolgt getrennt
+von der Untersuchungs- und Sicherheitshaft und dem Vollzug von
+Freiheitsstrafen oder Massnahmen.
 
 Unterbringung
 
@@ -1317,7 +1322,8 @@ Gemeinschaftsund Einzelhaft
 die Freizeit im Rahmen der Hausordnung gemeinsam verbringen.
 Sie halten sich gemeinsam im Freien auf.
 2 Inhaftierte Personen können vorübergehend von der Gemeinschaft ausgeschlossen werden, wenn sie andere Inhaftierte gefährden oder den Gemeinschaftsbetrieb erheblich stören.
-3 Die Hausordnung regelt, in welchem Umfang bestimmte Gruppen
+3
+Die Hausordnung regelt, in welchem Umfang bestimmte Gruppen
 inhaftierter Personen ihr Essen selbst zubereiten können.
 
 § 79
@@ -1325,32 +1331,20 @@ Arbeitsangebot
 und
 Arbeitspflicht
 
+1
 Den inhaftierten Personen wird die Möglichkeit gegeben, entschädigte Arbeit zu leisten, soweit das Arbeitsangebot dies erlaubt.
 Die Bemessung des Arbeitsentgelts erfolgt wie bei der Untersuchungshaft.
-2
-Reicht das Arbeitsangebot nicht aus, wird den inhaftierten Personen andere sinnvolle Beschäftigung ermöglicht.
+2 Reicht das Arbeitsangebot nicht aus, wird den inhaftierten Personen andere sinnvolle Beschäftigung ermöglicht.
 3 Mit Ausnahme der Mitwirkung bei den für die Verpflegung und
 Reinigung erforderlichen Arbeiten sind die inhaftierten Personen
 nicht zur Arbeit verpflichtet.
-1
 
 § 80
 Selbstbeschäftigung
 
-Die inhaftierten Personen sind berechtigt, sich selbst zu beschäftigen. Die selbstgewählte Arbeit ist in der Zelle zu verrichten.
-§ 81
-
-Arbeitsentgelt
-und
-Verwendung
-
 26
 
-1 Die Gefängnisverwaltung führt für jede inhaftierte Person ein Konto, dem die bei Eintritt vorhandene Barschaft, das Arbeitsentgelt
-und die während der Haft eingehenden Beträge gutgeschrieben
-werden.
-2 Vom Guthaben wird ein minimaler Betrag bis zum Austritt für die
-Deckung von Schäden zurückbehalten. Im Übrigen können die inhaftierten Personen frei über ihre Konten verfügen. Mit ihrem Ein-
+Die inhaftierten Personen sind berechtigt, sich selbst zu beschäftigen. Die selbstgewählte Arbeit ist in der Zelle zu verrichten.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1358,10 +1352,19 @@ Justizvollzugsverordnung (JVV)
 
 341.101
 
-verständnis oder auf Anordnung des zuständigen Betreibungsamts
+§ 81
+1
+Die Gefängnisverwaltung führt für jede inhaftierte Person ein Kon- Arbeitsentgelt
+to, dem die bei Eintritt vorhandene Barschaft, das Arbeitsentgelt und
+Verwendung
+und die während der Haft eingehenden Beträge gutgeschrieben
+werden.
+2 Vom Guthaben wird ein minimaler Betrag bis zum Austritt für die
+Deckung von Schäden zurückbehalten. Im Übrigen können die inhaftierten Personen frei über ihre Konten verfügen. Mit ihrem Einverständnis oder auf Anordnung des zuständigen Betreibungsamts
 oder Richters können auch Zahlungen an Dritte erfolgen.
 3 Das Guthaben wird den inhaftierten Personen bei der Entlassung
 ausbezahlt.
+
 § 82
 Die einweisende Behörde ist dafür verantwortlich, dass vor der Kosten der
 oder
@@ -1376,7 +1379,8 @@ der Kanton die deswegen anfallenden Mehrkosten.
 1 Die inhaftierten Personen können sich durch Ärztinnen und Ärzte Freie Arztwahl
 betreuen lassen, bei denen sie vor der Haft in Behandlung standen,
 wenn deren Bezahlung sichergestellt ist.
-2 Die Behandlung erfolgt sofern möglich im kantonalen Gefängnis.
+2
+Die Behandlung erfolgt sofern möglich im kantonalen Gefängnis.
 3 Die verschriebenen Medikamente werden bei Zulassung durch
 die Gefängnisärztin oder den Gefängnisarzt vom Personal abgegeben.
 
@@ -1386,20 +1390,14 @@ Probleme im Zusammenhang mit der Haft oder der Vorbereitung
 der Ausschaffung Sozialberatung beantragen.
 2 Die Gefängnisverwaltung informiert den Bewährungsdienst, wenn
 eine inhaftierte Person sozialer Beratung bedarf.
-3 Auf Wunsch der inhaftierten Personen wird ihnen der Kontakt mit
+3
+Auf Wunsch der inhaftierten Personen wird ihnen der Kontakt mit
 nicht dem Justizvollzug angehörenden Betreuungsorganisationen
 ermöglicht. Besuche von Mitarbeitenden solcher Organisationen
-unterliegen keinen zeitlichen Einschränkungen, soweit die Belegung der Besuchsräumlichkeiten dies zulässt.
-
-§ 85
-1 Die inhaftierten Personen dürfen auf eigene Kosten ohne Be- Verkehr mit der
-Aussenwelt;
-schränkung des Umfangs Briefe versenden und empfangen.
-1. Briefe
 
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2013
 
 27
 
@@ -1407,32 +1405,40 @@ Schaffhauser Rechtsbuch 1997
 
 Justizvollzugsverordnung (JVV)
 
+unterliegen keinen zeitlichen Einschränkungen, soweit die Belegung der Besuchsräumlichkeiten dies zulässt.
+§ 85
+Verkehr mit der
+Aussenwelt;
+1. Briefe
+
+Die inhaftierten Personen dürfen auf eigene Kosten ohne Beschränkung des Umfangs Briefe versenden und empfangen.
 2 Die Briefe dürfen keine unzulässigen Gegenstände enthalten.
 Solche werden im Beisein der inhaftierten Person entnommen und
 zu ihren Effekten gelegt.
+1
 
 § 86
 2. Telefon
 
-Gespräche mit Amtsstellen sind zu ermöglichen. Zudem haben
+1 Gespräche mit Amtsstellen sind zu ermöglichen. Zudem haben
 die inhaftierten Personen die Möglichkeit, auf eigene Kosten Telefongespräche zu führen.
 2 Bestehen konkrete Hinweise, dass Telefongespräche die Sicherheit oder den Haftzweck gefährden oder zur Fluchthilfe missbraucht werden, kann vorübergehend der Telefonverkehr mit bestimmten Personen ausgeschlossen oder auf bestimmte Personen
 beschränkt werden.
-1
 
 § 87
 3. Besuche
 
+1
 Die inhaftierten Personen können entsprechend der Verfügbarkeit
 der Besuchsräumlichkeiten besucht werden. Die Besuchszeit beträgt mindestens eine Stunde pro Woche.
 2
 Besucherinnen und Besucher haben bei der Gefängnisverwaltung
 eine Besuchsbewilligung einzuholen. Diese kann generell erteilt
 werden.
-3 Besuche werden nicht überwacht, doch wird die Identität der Besucherinnen und Besucher festgehalten. Die Kleider der Besucherinnen und Besucher sowie die Effekten, die in die Besuchsräume
+3
+Besuche werden nicht überwacht, doch wird die Identität der Besucherinnen und Besucher festgehalten. Die Kleider der Besucherinnen und Besucher sowie die Effekten, die in die Besuchsräume
 mitgenommen werden, werden vorgängig mit technischen Mitteln
 kontrolliert oder durchsucht. Die Durchsuchung wird von einer Person gleichen Geschlechts vorgenommen.
-1
 
 § 88
 4. Vorführung
@@ -1445,8 +1451,7 @@ a) den Kontakt mit schwer kranken Angehörigen;
 b) Teilnahme an der Bestattung von Angehörigen;
 c)
 nur persönlich zu erledigende Angelegenheiten.
-2
-Die einweisende Behörde sorgt für die erforderliche Begleitung.
+2 Die einweisende Behörde sorgt für die erforderliche Begleitung.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1874,7 +1879,9 @@ und die Behandlungsphasen.
 § 113
 Die Einweisungsbehörde trägt die Kosten gemäss Leistungsver- Kosten
 einbarung beziehungsweise soweit sie Kostengutsprache geleistet
-hat und soweit nicht die eingewiesene Person selbst, ihre Angehörigen, die Sozialhilfebehörde oder eine Versicherung Kosten zu übernehmen haben. Bei einem Massnahmeabbruch oder einer Entweichung wird die Tagespauschale für maximal sieben nachfolgende Tage übernommen.
+hat und soweit nicht die eingewiesene Person selbst, ihre Angehörigen, die Sozialhilfebehörde oder eine Versicherung Kosten zu
+übernehmen haben. Bei einem Massnahmeabbruch oder einer
+Entweichung wird die Tagespauschale für maximal sieben nachfolgende Tage übernommen.
 
 IV.
 
@@ -1990,10 +1997,10 @@ von
 wenn bereits ein soziales Netz beziehungsweise entsprechende Anordnung
 Bewährungssoziale Einrichtungen vorhanden sind, welche sich der Problem- hilfe
 stellungen und Defizite im Einzelfall annehmen.
-2 Eine bestehende Vormundschaft entbindet nicht von der Prüfung,
-ob Bewährungshilfe anzuordnen ist. Der Bewährungsdienst kann
-das Betreuungsmandat nach Absprache soweit sinnvoll und
-zweckmässig der Vormundschaft übertragen.
+2 Eine bestehende umfassende Beistandschaft entbindet nicht von
+der Prüfung, ob Bewährungshilfe anzuordnen ist. Der Bewährungsdienst kann das Betreuungsmandat nach Absprache soweit
+sinnvoll und zweckmässig dem Beistand übertragen. Dieser erstat5)
+tet gegenüber dem Bewährungsdienst Bericht.
 
 § 118
 Bewährungshilfe wird in der Regel für die Dauer der Probezeit, je- Dauer der
@@ -2015,20 +2022,20 @@ Straftäterinnen und Straftätern, die schwerwiegende Delikte
 verübt haben und deren Aufarbeitung während des Vollzugs
 nicht abgeschlossen werden konnte.
 § 119
-1 Die Vollzugsbehörde des Urteilskantons beauftragt stets die in ih- Zusammenzwischen
+Die Vollzugsbehörde des Urteilskantons beauftragt stets die in ih- Zusammenzwischen
 rem Kanton zuständige Stelle mit der Bewährungshilfe und der arbeit
 VollzugsWeisungskontrolle. Wohnt die entlassene Person nicht im Urteils- behörde und
 kanton, überträgt diese Stelle den Auftrag an die zuständige Stelle Bewährungsdienst
 des Wohnsitzkantons. Der Wohnsitz richtet sich nach Art. 23 ff.
 ZGB.
-2
-Die Bewährungshilfe und die Weisungskontrolle können an einen
+2 Die Bewährungshilfe und die Weisungskontrolle können an einen
 anderen als den Wohnsitzkanton übertragen werden, wenn der
 Auftrag so besser erfüllt werden kann, beispielsweise bei geregeltem Wochenaufenthalt der zu betreuenden beziehungsweise kontrollierenden Person.
+1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2013
 
 39
 
@@ -2199,17 +2206,21 @@ Inkrafttreten
 1)
 2
 Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
-
 Fussnoten:
 1) Amtsblatt 2006, S. 1851.
 2) Fassung gemäss RRB vom 21. Dezember 2010, in Kraft getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
 3) Eingefügt durch RRB vom 21. Dezember 2010, in Kraft getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
 4) Aufgehoben durch RRB vom 21. Dezember 2010, in Kraft
 getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
-
+5) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1817).
+6) Heute Richtlinie der Ostschweizer Strafvollzugskommission
+über den Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen bei potentiell gefährlichen Straftätern und
+Straftäterinnen vom 26. Oktober 2012.
+7) Heute Richtlinie der Ostschweizerischen Strafvollzugskommission über den Vollzug von stationären Suchttherapien
+vom 8. April 2011.
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 43
 
@@ -2230,14 +2241,15 @@ Richtlinie der Ostschweizerischen Strafvollzugskommission
 April 2006;
 d) Richtlinie der Ostschweizerischen Strafvollzugskommission
 über den Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen bei gemeingefährlichen Straftätern und
+6)
 Straftäterinnen vom 7. April 2006;
 e) Richtlinie der Ostschweizerischen Strafvollzugskommission
 über die Gewährung des Arbeitsexternats und des Wohnexternats sowie über die Beschäftigung von eingewiesenen
-Personen bei einem privaten Arbeitgeber vom 27. Oktober
-2006;
+Personen bei einem privaten Arbeitgeber vom 7. April 2006;
 f)
 Richtlinie der Ostschweizerischen Strafvollzugskommission
 über den Vollzug von stationären Suchttherapien vom 7. April
+7)
 2006.
 
 44
