@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "311.41"
 title: "Vollziehungsverordnung zum Gesetz über die Ausbildungsbeiträge"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/181234/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/181237/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32132"
 format: "pdf"
 ---
 
 311.41 Vollziehungsverordnung zum Gesetz über die Ausbildungsbeiträge
-(Stipendienverordnung)
+(Stipendienverordnung, StipV 9 )
 vom 27. März 1996 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 21 des Gesetzes vom 30. April 1995 über die
@@ -164,7 +164,7 @@ kann die zuständige Direktion eine kürzere Ausbildung anerkennen.
 
 Ordentliche Ausbildungsdauer
 
-1 Als ordentliche Ausbildungsdauer im Sinne von Art. 14 des Stipen-diengesetzes gilt die für die gewählte Ausbildung
+1 Als ordentliche Ausbildungsdauer im Sinne von Art. 14 des Stipendiengesetzes gilt die für die gewählte Ausbildung
 reglementarisch festgelegte ordentliche Ausbildungsdauer bis zum Erwerb des Diploms, des Lizentiats oder des
 Fähigkeitsausweises; für die Beitragsgewährung ist die bereits absolvierte Ausbildungszeit mitzuberücksichtigen,
 unabhängig davon, ob dafür Ausbildungsbeiträge ausgerichtet wurden oder nicht.
@@ -188,7 +188,7 @@ beziehungsweise der Partnerin oder des Partners aus eingetragenen Partnerschaft 
 
 § 14
 
-... 6
+… 6
 
 § 15
 
@@ -273,9 +273,9 @@ Gesuches notwendig sind. 7
 
 § 23
 
-Gesuchstellende Person
+Gesuchstellende Person 9
 
-Gesuchstellende Person ist bei unmündigen Gesuchstellern der Inhaber der elterlichen Gewalt.
+Minderjährige stellen ihr Gesuch durch die Inhaberin oder den Inhaber der elterlichen Sorge.
 § 24
 
 Verfügung
@@ -369,3 +369,7 @@ Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in
 8
 
 Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+9
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
