@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)"
 short: "ADR"
 lang: "fr"
-version: "2012-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20120810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20120810-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,16 +24,16 @@ Entré en vigueur pour la Suisse le 20 juillet 1972
 Annexes A et B amendées les 29 janvier 1968, 26 octobre 1970 et le
 30 décembre 1971
 
-(Etat le 10 août 2012)
+(Etat le 1er janvier 2013)
 
 Les Parties contractantes,
 désireuses d’accroître la sécurité des transports internationaux par route,
 sont convenues de ce qui suit:
 Art. 1
-Aux fins du présent Accord, on entend –
+Aux fins du présent Accord, on entend:
 a)
 
-Par «véhicules», les automobiles, les véhicules articulés, les remorques et les
+par «véhicules», les automobiles, les véhicules articulés, les remorques et les
 semi-remorques, tels qu’ils sont définis par l’art. 4 de la Convention sur la
 circulation routière en date du 19 septembre 1949 à l’exception des véhicules
 qui appartiennent aux Forces armées d’une Partie contractante ou se trouvent
@@ -41,13 +41,13 @@ sous la responsabilité de ces Forces armées;
 
 b)
 
-Par «marchandises dangereuses», les matières et objets dont les annexes A et
+par «marchandises dangereuses», les matières et objets dont les annexes A et
 B2 interdisent le transport international par route ou ne l’autorisent que sous
 certaines conditions;
 
 c)
 
-Par «transport international», tout transport effectué sur le territoire d’au
+par «transport international», tout transport effectué sur le territoire d’au
 moins deux Parties contractantes par des véhicules définis en a ci-dessus.
 
 Art. 2
@@ -58,8 +58,8 @@ RO 1972 1085; FF 1969 II 1
 1
 RO 1972 1081
 2
-Les annexes A et B ne sont plus publiées au RO, ni dans le présent recueil. Des tirés à part
-peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
+Les annexes A et B ne sont publiées ni RO ni au RS. Des tirés à part peuvent être obtenus
+auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
 
 1
 
@@ -68,15 +68,14 @@ peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3
 Circulation routière
 
 2. Les transports internationaux des autres marchandises dangereuses sont autorisés,
-si sont remplies –
+si sont remplies:
 a)
 
-Les conditions qu’impose l’annexe A pour les marchandises en cause,
-notamment pour leur emballage et leur étiquetage, et
+les conditions qu’impose l’annexe A pour les marchandises en cause, notamment pour leur emballage et leur étiquetage; et
 
 b)
 
-Les conditions qu’impose l’annexe B, notamment pour la construction,
+les conditions qu’impose l’annexe B, notamment pour la construction,
 l’équipement et la circulation du véhicule transportant les marchandises en
 cause, sous réserve des prescriptions du par. 2 de l’art. 4.
 
@@ -111,18 +110,18 @@ Transport international de marchandises dangereuses. Ac. européen
 Art. 6
 1. Les pays membres de la Commission économique pour l’Europe et les pays
 admis à la Commission à titre consultatif conformément au par. 8 du mandat de cette
-Commission peuvent devenir Parties contractantes au présent Accord –
+Commission peuvent devenir Parties contractantes au présent Accord:
 a)
 
-En le signant;
+en le signant;
 
 b)
 
-En le ratifiant après l’avoir signé sous réserve de ratification;
+en le ratifiant après l’avoir signé sous réserve de ratification;
 
 c)
 
-En y adhérant.
+en y adhérant.
 
 2. Les pays susceptibles de participer à certains travaux de la Commission économique pour l’Europe en application du par. 11 du mandat de cette Commission peuvent devenir Parties contractantes au présent Accord en y adhérant après son entrée
 en vigueur.
@@ -233,15 +232,16 @@ Circulation routière
 
 a)
 
-Au cas où des amendements analogues ont été apportés ou seront vraisemblablement apportés aux autres accords internationaux visés au par. 1 du présent article, l’amendement entrera en vigueur à l’expiration d’un délai qui
-sera fixé par le Secrétaire général de façon à permettre dans toute la mesure
-du possible l’entrée en vigueur simultanée dudit amendement et de ceux qui
-ont été ou seront vraisemblablement apportés à ces autres accords; le délai
-ne pourra, toutefois, être inférieur à un mois;
+au cas où des amendements analogues ont été apportés ou seront vraisemblablement apportés aux autres accords internationaux visés au par. 1 du présent
+article, l’amendement entrera en vigueur à l’expiration d’un délai qui sera
+fixé par le Secrétaire général de façon à permettre dans toute la mesure du
+possible l’entrée en vigueur simultanée dudit amendement et de ceux qui ont
+été ou seront vraisemblablement apportés à ces autres accords; le délai ne
+pourra, toutefois, être inférieur à un mois;
 
 b)
 
-La Partie contractante qui soumet le projet d’amendement pourra spécifier
+la Partie contractante qui soumet le projet d’amendement pourra spécifier
 dans sa proposition un délai d’une durée supérieure à trois mois pour l’entrée
 en vigueur de l’amendement au cas où il serait accepté.
 
@@ -252,15 +252,15 @@ général son accord sur le projet, une réunion de toutes les Parties contracta
 tous les pays visés au par. 1 de l’art. 6 sera convoquée par le Secrétaire général dans
 un délai de trois mois à compter de l’expiration du délai de trois mois prévu par le
 par. 3 du présent article pour s’opposer à l’amendement. Le Secrétaire général peut
-inviter également à cette réunion des représentants –
+inviter également à cette réunion des représentants:
 a)
 
-Des organisations internationales gouvernementales ayant compétence en
+des organisations internationales gouvernementales ayant compétence en
 matière de transport;
 
 b)
 
-Des organisations internationales non gouvernementales dont les activités
+des organisations internationales non gouvernementales dont les activités
 sont liées directement aux transports de marchandises dangereuses sur les
 territoires des Parties contractantes.
 
@@ -269,30 +269,30 @@ décidées lors de ladite réunion par la majorité des Parties contractantes pr
 à la réunion.
 Art. 15
 Outre les notifications prévues aux art. 13 et 14, le Secrétaire général de l’Organisation des Nations Unies notifiera aux pays visés au par. 1 de l’art. 6, ainsi
-qu’aux pays devenus Parties contractantes en application du par. 2 de l’art. 6 –
+qu’aux pays devenus Parties contractantes en application du par. 2 de l’art. 6:
 
 6
 
 a)
 
-Les signatures, ratifications et adhésions conformément à l’art. 6;
+les signatures, ratifications et adhésions conformément à l’art. 6;
 
 b)
 
-Les dates auxquelles le présent Accord et ses annexes entreront en vigueur
+les dates auxquelles le présent Accord et ses annexes entreront en vigueur
 conformément à l’art. 7;
 
 c)
 
-Les dénonciations conformément à l’art. 8;
+les dénonciations conformément à l’art. 8;
 
 d)
 
-L’abrogation de l’Accord conformément à l’art. 9;
+l’abrogation de l’Accord conformément à l’art. 9;
 
 e)
 
-Les notifications et dénonciations reçues conformément à l’art. 10;
+les notifications et dénonciations reçues conformément à l’art. 10;
 
 Transport international de marchandises dangereuses. Ac. européen
 
@@ -300,12 +300,12 @@ Transport international de marchandises dangereuses. Ac. européen
 
 f)
 
-Les déclarations et notifications reçues conformément aux par. 1 et 2 de
-l’art. 12;
+les déclarations et notifications reçues conformément aux par. 1 et 2 de l’art.
+12;
 
 g)
 
-L’acceptation et la date d’entrée en vigueur des amendements conformément
+l’acceptation et la date d’entrée en vigueur des amendements conformément
 aux par. 3 et 6 de l’art. 14.
 
 Art. 16
@@ -331,23 +331,23 @@ traduction des annexes en langue anglaise faisant autorité et à joindre cette 
 Circulation routière
 
 Protocole de signature
-Au moment de signer l’Accord européen relatif au transport international des marchandises dangereuses par route (ADR), les soussignés, dûment autorisés, –
+Au moment de signer l’Accord européen relatif au transport international des marchandises dangereuses par route (ADR), les soussignés, dûment autorisés:
 1.
 
-Considérant que les conditions de transport des marchandises dangereuses
+considérant que les conditions de transport des marchandises dangereuses
 par mer à destination ou en provenance du Royaume-Uni diffèrent essentiellement de celles qui sont prescrites par l’annexe A de l’ADR et qu’il est
 impossible de les modifier dans un proche avenir pour les rendre conformes
-à celles-ci,
-Tenant compte de ce que le Royaume-Uni s’est engagé à soumettre, à titre
+à celles-ci;
+tenant compte de ce que le Royaume-Uni s’est engagé à soumettre, à titre
 d’amendement à l’annexe A, un appendice spécial de ladite annexe A qui
 contiendra les dispositions spéciales applicables aux transports route-mer des
-marchandises dangereuses entre le Continent et le Royaume-Uni,
-Décident que, jusqu’à l’entrée en vigueur de cet appendice spécial, les marchandises dangereuses qui seront transportées sous le régime de l’ADR à
+marchandises dangereuses entre le Continent et le Royaume-Uni;
+décident que, jusqu’à l’entrée en vigueur de cet appendice spécial, les marchandises dangereuses qui seront transportées sous le régime de l’ADR à
 destination ou en provenance du Royaume-Uni devront satisfaire aux dispositions de l’annexe A de l’ADR et, en outre, aux prescriptions du RoyaumeUni en ce qui concerne le transport par mer des marchandises dangereuses;
 
 2.
 
-Prennent note d’une déclaration du représentant de la France selon laquelle
+prennent note d’une déclaration du représentant de la France selon laquelle
 le Gouvernement de la République française se réserve, par dérogation au
 par. 2 de l’art. 4, le droit de n’autoriser les véhicules en service sur le territoire d’une autre Partie contractante, quelle que soit la date de leur mise en
 service, à effectuer des transports de marchandises dangereuses sur le territoire français que si ces véhicules répondent soit aux conditions imposées
@@ -357,10 +357,11 @@ transport par route des marchandises dangereuses;
 
 3.
 
-Recommandent que, dans toute la mesure du possible, avant d’être présentées conformément au par. 1 de l’art. 14 ou au par. 2 de l’art. 13, les propositions d’amendement au présent Accord ou à ses annexes fassent l’objet
-d’une discussion préalable au sein de réunion d’experts des Parties contractantes et, si nécessaire, des autres pays visés au par. 1 de l’art. 6 de
-l’Accord, ainsi que des organisations internationales visées au par. 5 de
-l’art. 14 de l’Accord.
+recommandent que, dans toute la mesure du possible, avant d’être présentées
+conformément au par. 1 de l’art. 14 ou au par. 2 de l’art. 13, les propositions
+d’amendement au présent Accord ou à ses annexes fassent l’objet d’une discussion préalable au sein de réunion d’experts des Parties contractantes et, si
+nécessaire, des autres pays visés au par. 1 de l’art. 6 de l’Accord, ainsi que
+des organisations internationales visées au par. 5 de l’art. 14 de l’Accord.
 
 (Suivent les signatures)
 
@@ -373,12 +374,12 @@ Annexes A et B4
 
 4
 
-Les annexes A et B et leurs modifications ne sont plus publiées au RO, ni dans le présent
-recueil. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications
-fédérales, 3003 Berne (voir RO 1972 1093 1382, 1973 1339, 1974 843 1395,
+Les annexes A et B et leurs mod. ne sont publiées ni au RO ni au RS. Des tirés à part
+peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne
+(voir RO 1972 1093 1382, 1973 1339, 1974 843 1395,
 1975 1607, 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625,
 1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201,
-2007 69, 2008 5123 et 2011 3553).
+2007 69, 2008 5123, 2011 3553 et 2012 6657).
 
 9
 
