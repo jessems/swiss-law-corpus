@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "423.11"
 title: "Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/423.11/versions/642/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/423.11/versions/1070/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20599"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Denkmalpflege, Archäologie und Kulturgüterschutz
 
 (Denkmalschutzgesetz)
 
-Vom 26. April 1990 (Stand 1. Januar 2012)
+Vom 26. April 1990 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -49,6 +49,10 @@ beschliesst:
 
 <sup>1</sup> Objekte, deren Schutz erwogen wird, sind im Inventar der schützenswerten Denkmäler festzuhalten.
 
+###### § 5a \*
+
+<sup>1</sup> Das Verzeichnis nach § 4 und das Inventar nach § 5 sind ins GIS Zug gemäss Gesetz über Geoinformation im Kanton Zug[^6] aufzunehmen.
+
 ###### § 6 Ortsbildschutz
 
 <sup>1</sup> Die Gemeinden erlassen im Rahmen ihrer Bauordnungen Vorschriften zur Erhaltung der Eigenart und der Schönheit schützenswerter Siedlungsgebiete. \*
@@ -65,7 +69,7 @@ beschliesst:
 
 ###### § 9 Kulturgüterschutz bei bewaffneten Konflikten
 
-<sup>1</sup> Die Sicherung und Respektierung von Kulturgütern bei bewaffneten Konflikten ist im Sinne des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^6] und der Kulturgüterschutzverordnung vom 17. Oktober 1984[^7] zu gewährleisten.
+<sup>1</sup> Die Sicherung und Respektierung von Kulturgütern bei bewaffneten Konflikten ist im Sinne des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^7] und der Kulturgüterschutzverordnung vom 17. Oktober 1984[^8] zu gewährleisten.
 
 # 2. Zuständigkeiten
 
@@ -78,7 +82,7 @@ beschliesst:
 - c) Massnahmen des Kulturgüterschutzes bei bewaffneten Konflikten und bei Katastrophenfällen;
 - d) die kantonalen Beiträge.
 
-<sup>2</sup> Er ist zuständig für den Abschluss von Programmvereinbarungen im Sinne des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966[^8]. \*
+<sup>2</sup> Er ist zuständig für den Abschluss von Programmvereinbarungen im Sinne des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966[^9]. \*
 
 <sup>3</sup> Er wählt die kantonale Denkmalkommission. \*
 
@@ -226,11 +230,11 @@ beschliesst:
 
 <sup>1</sup> Der Eigentümer und die Standortgemeinde eines geschützten Denkmals können die Änderung oder Aufhebung des Schutzes bei der Direktion des Innern beantragen und geltend machen, der Schutz sei nicht länger begründet.
 
-<sup>2</sup> Der Regierungsrat[^9] kann ein Denkmal aus dem Verzeichnis streichen oder den Umfang des Schutzes neu umschreiben, wenn ein überwiegendes öffentliches Interesse dies verlangt oder wichtige Gründe der Unterschutzstellung nicht mehr gegeben sind.
+<sup>2</sup> Der Regierungsrat[^10] kann ein Denkmal aus dem Verzeichnis streichen oder den Umfang des Schutzes neu umschreiben, wenn ein überwiegendes öffentliches Interesse dies verlangt oder wichtige Gründe der Unterschutzstellung nicht mehr gegeben sind.
 
 ###### § 32 Materielle Enteignung und Heimschlagsrecht
 
-<sup>1</sup> Wenn die Unterschutzstellung oder der Umgebungsschutz gemäss § 29 den Eigentümer wie eine Enteignung trifft, ist volle Entschädigung zu leisten. Im Streitfall wird die Entschädigung von der Schätzungskommission nach den Bestimmungen des Planungs- und Baugesetzes festgesetzt[^10].
+<sup>1</sup> Wenn die Unterschutzstellung oder der Umgebungsschutz gemäss § 29 den Eigentümer wie eine Enteignung trifft, ist volle Entschädigung zu leisten. Im Streitfall wird die Entschädigung von der Schätzungskommission nach den Bestimmungen des Planungs- und Baugesetzes festgesetzt[^11].
 
 <sup>2</sup> Der Eigentümer eines unter Schutz gestellten Denkmals kann nach Ablauf von zwei Jahren seit der rechtskräftigen Unterschutzstellung verlangen, dass das Denkmal, bei Gebäuden mit Einschluss eines angemessenen Umgeländes, vom Kanton erworben wird, wenn ihn die Unterschutzstellung wie eine Enteignung trifft. Der Erwerbspreis entspricht der Entschädigung, die bei Enteignung zu leisten wäre.
 
@@ -238,7 +242,7 @@ beschliesst:
 
 ###### § 33 Ersatzvornahme
 
-<sup>1</sup> Kommt der Eigentümer eines geschützten Denkmals seinen Verpflichtungen gemäss § 26 trotz Mahnung nicht nach, kann der Regierungsrat die Ersatzvornahme nach den Bestimmungen des Planungs- und Baugesetzes für den Kanton Zug[^11] zu Lasten des Eigentümers anordnen. Der Kanton hat für seine Forderungen und Schadenersatzansprüche ein gesetzliches Grundpfandrecht im Sinne von § 137 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^12].
+<sup>1</sup> Kommt der Eigentümer eines geschützten Denkmals seinen Verpflichtungen gemäss § 26 trotz Mahnung nicht nach, kann der Regierungsrat die Ersatzvornahme nach den Bestimmungen des Planungs- und Baugesetzes für den Kanton Zug[^12] zu Lasten des Eigentümers anordnen. Der Kanton hat für seine Forderungen und Schadenersatzansprüche ein gesetzliches Grundpfandrecht im Sinne von § 137 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^13].
 
 # 4. Finanzielle Leistungen
 
@@ -262,7 +266,7 @@ beschliesst:
 
 ###### § 37 Beiträge an Massnahmen des Kulturgüterschutzes
 
-<sup>1</sup> An die baulichen und nichtbaulichen Massnahmen des Kulturgüterschutzes bei bewaffneten Konflikten und Katastrophenfällen gemäss Art. 24 des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^13] leisten der Kanton und die Standortgemeinde gleich hohe Beiträge, die zusammen dem Bundesbeitrag entsprechen.
+<sup>1</sup> An die baulichen und nichtbaulichen Massnahmen des Kulturgüterschutzes bei bewaffneten Konflikten und Katastrophenfällen gemäss Art. 24 des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^14] leisten der Kanton und die Standortgemeinde gleich hohe Beiträge, die zusammen dem Bundesbeitrag entsprechen.
 
 ###### § 38 Bewilligung der finanziellen Mittel
 
@@ -274,17 +278,17 @@ beschliesst:
 
 ###### § 39 Rechtsschutz
 
-<sup>1</sup> Ein nach diesem Gesetz getroffener behördlicher Entscheid kann von den Parteien gemäss Verwaltungsrechtspflegegesetz[^14] mit Beschwerden an den Regierungsrat bzw. an das Verwaltungsgericht weitergezogen werden.
+<sup>1</sup> Ein nach diesem Gesetz getroffener behördlicher Entscheid kann von den Parteien gemäss Verwaltungsrechtspflegegesetz[^15] mit Beschwerden an den Regierungsrat bzw. an das Verwaltungsgericht weitergezogen werden.
 
 <sup>2</sup> Das Beschwerderecht gegen Entscheide des Regierungsrates im Verfahren der Unterschutzstellung von Denkmälern gemäss den §§ 25 ff. steht auch den in § 12 Abs. 1 genannten kantonalen Vereinigungen zu. Der Regierungsrat bezeichnet diese Vereinigungen zu Beginn jeder Legislaturperiode.
 
 ###### § 40 Strafbestimmung
 
-<sup>1</sup> Wer eine in diesem Gesetz angeordnete Meldepflicht verletzt, wer ein Verbot missachtet, das der Regierungsrat gestützt auf dieses Gesetz erlassen hat, wer eine bei der Gewährung eines Beitrages an die Erhaltung oder Instandstellung eines geschützten Denkmals gestellte Bedingung nicht erfüllt, wird nach § 8 des Polizeistrafgesetzes[^15] bestraft. Die Bestrafung gemäss dem Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^16] bleibt vorbehalten.
+<sup>1</sup> Wer eine in diesem Gesetz angeordnete Meldepflicht verletzt, wer ein Verbot missachtet, das der Regierungsrat gestützt auf dieses Gesetz erlassen hat, wer eine bei der Gewährung eines Beitrages an die Erhaltung oder Instandstellung eines geschützten Denkmals gestellte Bedingung nicht erfüllt, wird nach § 8 des Polizeistrafgesetzes[^16] bestraft. Die Bestrafung gemäss dem Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^17] bleibt vorbehalten.
 
 ###### § 41 Bedeutung der bisherigen Verzeichnisse
 
-<sup>1</sup> Die nach dem Gesetz über den Schutz historischer Baudenkmäler vom 27. Februar 1964[^17] unter Schutz gestellten Denkmäler bleiben nach dem vorliegenden Gesetz geschützt.
+<sup>1</sup> Die nach dem Gesetz über den Schutz historischer Baudenkmäler vom 27. Februar 1964[^18] unter Schutz gestellten Denkmäler bleiben nach dem vorliegenden Gesetz geschützt.
 
 <sup>2</sup> Die im kantonalen Richtplan 1987 aufgeführten regionalen Kulturobjekte sowie die aus den Ortsplanungen hervorgehenden gemeindlichen Kulturobjekte gelten nebst den archäologischen Fundstätten bis auf weiteres als schützenswerte Denkmäler im Sinne von § 5.
 
@@ -292,11 +296,11 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) das Gesetz über den Schutz historischer Baudenkmäler vom 27. Februar 1964[^18];
-- b) der Kantonsratsbeschluss betreffend die Gründung einer Stiftung zur Förderung der urgeschichtlichen Forschung und eines urgeschichtlichen Museums im Kanton Zug vom 13. September 1928[^19];
-- c) die Verordnung betreffend wissenschaftliche Funde im Kanton Zug und Gründung eines urgeschichtlichen Museums vom 17. September 1928[^20].
+- a) das Gesetz über den Schutz historischer Baudenkmäler vom 27. Februar 1964[^19];
+- b) der Kantonsratsbeschluss betreffend die Gründung einer Stiftung zur Förderung der urgeschichtlichen Forschung und eines urgeschichtlichen Museums im Kanton Zug vom 13. September 1928[^20];
+- c) die Verordnung betreffend wissenschaftliche Funde im Kanton Zug und Gründung eines urgeschichtlichen Museums vom 17. September 1928[^21].
 
-<sup>2</sup> Das Gesetz über die Organisation der Staatsverwaltung vom 10. April 1967 wird wie folgt geändert:[^21]
+<sup>2</sup> Das Gesetz über die Organisation der Staatsverwaltung vom 10. April 1967 wird wie folgt geändert:[^22]
 
 ###### § 43 Inkrafttreten
 
@@ -323,6 +327,7 @@ GS 23, 545
 | 28.08.2008 | 01.01.2009 | § 25 Abs. 1, a) | geändert | GS 29, 925 |
 | 30.06.2011 | 01.01.2012 | § 6 Abs. 1 | geändert | GS 31, 221 |
 | 27.10.2011 | 01.01.2012 | § 27 | aufgehoben | GS 31, 377 |
+| 29.03.2012 | 01.01.2013 | § 5a | eingefügt | GS 31, 507 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -331,6 +336,7 @@ GS 23, 545
 | Erlass | 26.04.1990 | 01.01.1991 | Erstfassung | GS 23, 545 |
 | § 2 Abs. 1 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 925 |
 | § 4 Abs. 1 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 925 |
+| § 5a | 29.03.2012 | 01.01.2013 | eingefügt | GS 31, 507 |
 | § 6 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
 | § 10 Abs. 2 | 05.07.2007 | 01.01.2008 | geändert | GS 29, 332 |
 | § 10 Abs. 3 | 05.07.2007 | 01.01.2008 | eingefügt | GS 29, 332 |
@@ -349,19 +355,20 @@ GS 23, 545
 [^3]: SR 520.3
 [^4]: SR 520.31
 [^5]: SR 520.3
-[^6]: SR 520.3
-[^7]: SR 520.31
-[^8]: SR 451
-[^9]: Vgl. Vorbehalt von § 11 Abs. 3
-[^10]: BGS 721.11 (Fassung gemäss § 75 Bst. b PBG)
+[^6]: BGS 215.71
+[^7]: SR 520.3
+[^8]: SR 520.31
+[^9]: SR 451
+[^10]: Vgl. Vorbehalt von § 11 Abs. 3
 [^11]: BGS 721.11 (Fassung gemäss § 75 Bst. b PBG)
-[^12]: BGS 211.1
-[^13]: SR 520.3
-[^14]: BGS 162.1
-[^15]: BGS 311.1
-[^16]: SR 520.3
-[^17]: GS 18, 575
+[^12]: BGS 721.11 (Fassung gemäss § 75 Bst. b PBG)
+[^13]: BGS 211.1
+[^14]: SR 520.3
+[^15]: BGS 162.1
+[^16]: BGS 311.1
+[^17]: SR 520.3
 [^18]: GS 18, 575
-[^19]: GS 12, 343
-[^20]: GS 12, 345
-[^21]: Die Änderungen sind im entsprechenden Erlass eingebaut (vgl. BGS 153.1).
+[^19]: GS 18, 575
+[^20]: GS 12, 343
+[^21]: GS 12, 345
+[^22]: Die Änderungen sind im entsprechenden Erlass eingebaut (vgl. BGS 153.1).
