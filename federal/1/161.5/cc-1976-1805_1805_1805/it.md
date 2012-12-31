@@ -4,8 +4,8 @@ sr: "161.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805"
 title: "Legge federale del 19 dicembre 1975 sui diritti politici degli Svizzeri all'estero"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1805_1805_1805-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1805_1805_1805-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sui diritti politici degli Svizzeri all’estero
 
 161.5
 
-del 19 dicembre 1975 (Stato 1° gennaio 2010)
+del 19 dicembre 1975 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 40 della Costituzione federale1;2
@@ -53,24 +53,24 @@ RU 1976 1805
 2
 Nuovo testo giusta il n. I 1 della LF del 20 mar. 2009 sull’istituzione di basi legali per il
 sostegno finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010
-(RU 2009 5685 5688; FF 2008 3009).
+(RU 2009 5685; FF 2008 3009).
 3
 FF 1975 I 1281
 4
 Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° lug. 1992
-(RU 1991 2388 2390; FF 1990 III 393).
+(RU 1991 2388; FF 1990 III 393).
 5
 RS 161.1
 6
 Per. introdotto dal n. II della LF del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3193 3199; FF 2001 5665).
+(RU 2002 3193; FF 2001 5665).
 7
 Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° lug. 1992
-(RU 1991 2388 2390; FF 1990 III 393).
+(RU 1991 2388; FF 1990 III 393).
 8
 Nuovo testo giusta il n. I 1 della LF del 20 mar. 2009 sull’istituzione di basi legali per il
 sostegno finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010
-(RU 2009 5685 5688; FF 2008 3009).
+(RU 2009 5685; FF 2008 3009).
 
 1
 
@@ -78,20 +78,21 @@ sostegno finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 
 
 Diritti politici
 
-Art. 4
+Art. 49
 
-Esclusione
+Esclusione dal diritto di voto
 
-È escluso dal diritto di voto in materia federale:
+Per persone interdette escluse dal diritto di voto ai sensi dell’articolo 136 capoverso 1 della Costituzione federale s’intendono le persone che:
 a.
 
-chi, secondo il diritto svizzero, è interdetto per infermità o debolezza di
-mente (art. 369 CC9);
+secondo il diritto svizzero, sono sottoposte a curatela generale, o rappresentate da una persona che hanno designato con mandato precauzionale, a causa
+di durevole incapacità di discernimento;
 
 b.
 
-chi, per gli stessi motivi, è stato interdetto all’estero, in quanto l’interdizione
-avrebbe potuto essere pronunciata anche in virtù del diritto svizzero.
+secondo il diritto straniero, sono sottoposte, a causa di durevole incapacità di
+discernimento, a una misura di protezione degli adulti che inibisce l’esercizio
+dei diritti civili.
 
 Art. 510
 
@@ -123,9 +124,9 @@ tralmente dall’amministrazione cantonale o dall’amministrazione della capita
 2 Possono essere tenuti cataloghi decentrati se:
 
 9
+
 10
 11
-
 12
 13
 
@@ -139,19 +140,19 @@ b.
 
 i dati sono trasmessi periodicamente per via elettronica a un catalogo elettorale centrale degli Svizzeri all’estero.
 
-RS 210
+Nuovo testo giusta il n. 4 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
 Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° lug. 1992
-(RU 1991 2388 2390; FF 1990 III 393).
+(RU 1991 2388; FF 1990 III 393).
 Abrogato dal n. I 2 della LF del 23 mar. 2007 che modifica la legislazione federale in
-materia di diritti politici, con effetto dal 1° gen. 2008 (RU 2007 4635 4637;
-FF 2006 4815).
-Introdotto dal n. 1 della LF del 22 mar. 1991, in vigore dal 1° lug. 1992
-(RU 1991 2388 2390; FF 1990 III 393).
+materia di diritti politici, con effetto dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
+Introdotto dal n. 1 della LF del 22 mar. 1991, in vigore dal 1° lug. 1992 (RU 1991 2388;
+FF 1990 III 393).
 Introdotto dal n. I 2 della LF del 23 mar. 2007 che modifica la legislazione federale in
-materia di diritti politici, con effetto dal 1° gen. 2008 (RU 2007 4635 4637;
-FF 2006 4815).
+materia di diritti politici, con effetto dal 1° gen. 2008 (RU 2007 4635; FF 2006 4815).
 
-Svizzeri all’estero – LF
+Svizzeri all’estero. LF
 
 Art. 6
 
@@ -210,11 +211,11 @@ della Confederazione.15
 15
 
 Introdotto dal n. I 1 della LF del 20 mar. 2009 sull’istituzione di basi legali per il sostegno
-finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010 (RU 2009 5685 5688;
+finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010 (RU 2009 5685;
 FF 2008 3009).
 Abrogato dal n. I della LF del 9 ott. 1987 (RU 1988 353; FF 1987 II 709, III 73).
 Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° lug. 1992
-(RU 1991 2388 2390; FF 1990 III 393).
+(RU 1991 2388; FF 1990 III 393).
 
 3
 
@@ -234,4 +235,4 @@ Data dell’entrata in vigore: 1° gennaio 197716
 
 4
 
-DCF del 25 ago. 1976 (RU 1976 1808).
+DCF del 25 ago. 1976.
