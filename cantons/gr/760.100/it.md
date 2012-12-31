@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "760.100"
 title: "Kantonales Fischereigesetz"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/42486/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/42489/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8004"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ La presente legge vale per tutti i corsi d'acqua pubblici e privati.
 2
 Per le piscicolture e i corsi d'acqua creati artificialmente nei quali i pesci
 e i gamberi non possono penetrare in modo naturale, fanno stato le disposizioni del diritto federale.
-Art. 2
+Art. 2.
 Scopo
 La presente legge si prefigge di:
 a) salvaguardare, migliorare o a seconda delle possibilità ripristinare la
@@ -56,7 +56,7 @@ di pesca.
 
 1) M del 14 dic. 1999/413, PGC 1999/2000, 939
 
-1.1.2011
+1.1.2013
 
 1
 
@@ -78,9 +78,8 @@ Il Governo emana le necessarie disposizioni sul rilascio, sulla compilazione e i
 2
 
 Art. 6
-Diritto di pescare 1 Il diritto di pescare sotto sorveglianza autorizza i giovani di età fino a 13
-sotto sorveglianza anni ad esercitare la pesca sotto sorveglianza di un titolare adulto della
-licenza. Per il limite d'età fa stato l'anno civile.
+Diritto di pescare 1 3)Il diritto di pescare sotto sorveglianza autorizza i giovani di età fino a
+sotto sorveglianza 13 anni ad esercitare la pesca sotto sorveglianza di un titolare maggiorenne della licenza. Per il limite d'età fa stato l'anno civile.
 2
 L'esercizio del diritto di pescare sotto sorveglianza deve avvenire con
 l'attrezzo da pesca del titolare della licenza tenuto alla sorveglianza. I
@@ -113,21 +112,24 @@ della validità; per le persone domiciliate nel Cantone valgono le seguenti
 aliquote:
 a) licenza annuale
 fr. 200.–
-b) licenza mensile
-fr. 150.–
-c) licenza per mezzo mese
-fr. 120.–
 1) CSC 760.110
 2) CSC 760.180
+3) Testo giusta art. 163 cpv. 1 della legge d'introduzione al Codice civile svizzero,
+
+CSC 210.100; entrato in vigore il 1° gennaio 2013
 
 2
 
-1.1.2011
+1.1.2013
 
 Legge sulla pesca
 
 760.100
 
+b) licenza mensile
+fr. 150.–
+c) licenza per mezzo mese
+fr. 120.–
 d) licenza settimanale
 fr. 80.–
 e) licenza giornaliera
@@ -184,16 +186,16 @@ c) le lunghezze e il numero di catture;
 d) gli attrezzi e gli ausili per la cattura e il loro uso;
 e) i metodi di cattura e le esche;
 f) la cattura e l'impiego di pesci da esca;
-g) la cattura della microfauna predata;
-h) la reimmissione di pesci e gamberi protetti;
 
-1.1.2011
+1.1.2013
 
 3
 
 760.100
 
 Legge sulla pesca
+g) la cattura della microfauna predata;
+h) la reimmissione di pesci e gamberi protetti;
 i) la tenuta di pesci;
 j) la cattura del fregolo;
 k) il ripopolamento dei corsi d'acqua;
@@ -257,7 +259,7 @@ Il Governo può limitare o vietare l'esercizio di attività ricreative e di
 sport acquatici su corsi d'acqua, se la protezione di questi corsi d'acqua,
 delle rive, delle piante e degli animali o di altri interessi pubblici importanti lo richiedono.
 
-1.1.2011
+1.1.2013
 
 Legge sulla pesca
 
@@ -310,7 +312,7 @@ gen. 2007
 2) Testo giusta art. 55 della legge sulla caccia, CSC 740.000; entrato in vigore il 1°
 
 gen. 2007
-1.1.2011
+1.1.2013
 
 5
 
@@ -384,7 +386,7 @@ gen. 2007
 
 6
 
-1.1.2011
+1.1.2013
 
 Legge sulla pesca
 
@@ -448,7 +450,7 @@ gen. 2007
 4) Testo giusta art. 55 della legge sulla caccia, CSC 740.000; entrato in vigore il 1°
 
 gen. 2007
-1.1.2011
+1.1.2013
 
 7
 
@@ -510,7 +512,7 @@ AGS 2006, FUC 3415; entrata in vigore il 1° gen. 2007
 
 8
 
-1.1.2011
+1.1.2013
 
 Legge sulla pesca
 
@@ -566,7 +568,7 @@ vigore il 1° gennaio 2011
 
 e delle prestazioni per il risanamento delle finanze cantonali dell'11 mar. 2003,
 3; PGC 2003/04, 299; entra in vigore il 1° feb. 2004
-1.1.2011
+1.1.2013
 
 9
 
@@ -602,4 +604,4 @@ giusta il DG del 5 dic. 2000; tutte le altre disposizioni entrano in vigore il
 
 10
 
-1.1.2011
+1.1.2013
