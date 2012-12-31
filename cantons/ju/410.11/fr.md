@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.11"
 title: "Loi sur l’école obligatoire"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/47324/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/47325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8887"
 format: "pdf"
 ---
@@ -1050,9 +1050,9 @@ faire appel aux services auxiliaires (art. 127 à 137).
 2
 
 Si les parents n’y remédient pas eux-mêmes ou sont hors d’état de le
-faire, les enseignants et les autorités scolaires dénoncent à l’autorité
-tutélaire les menaces qui pèsent sur le développement et la santé des
-élèves.
+faire, les enseignants et les autorités scolaires dénoncent à l’autorité de
+protection de l'enfant et de l'adulte les menaces qui pèsent sur le
+développement et la santé des élèves.46)
 3
 
 Les autorités scolaires veillent à ce que les locaux scolaires soient
@@ -2588,6 +2588,10 @@ Introduit par le ch. I de la loi du 1er février 2012, en vigueur depuis le 1er 
 RSJU 410.103
 45)
 RSJU 850.1
+46)
+Nouvelle teneur selon le ch. XIV de la loi du 23 mai 2012 portant modification des
+actes législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la
+protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 
 45
 
