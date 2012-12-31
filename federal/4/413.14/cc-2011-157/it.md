@@ -4,8 +4,8 @@ sr: "413.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/157"
 title: "Ordinanza del 2 febbraio 2011 concernente l'esame complementare per l'ammissione dei titolari di un attestato di maturità professionale federale o di un attestato di maturità specializzata riconosciuto a livello nazionale alle università cantonali e ai politecnici federali"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/157/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-157-20120401-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/157/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-157-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente l’esame complementare per l’ammissione
 dei titolari di un attestato di maturità professionale federale
 alle università cantonali e ai politecnici federali
-del 2 febbraio 2011 (Stato 1° aprile 2012)
+del 2 febbraio 2011 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 39 capoverso 2 della legge del 4 ottobre 19911 sui PF;
@@ -159,7 +159,8 @@ di maturità professionale federale alle università cantonali e ai politecnici 
 federale di maturità professionale e alla Conferenza dei rettori delle scuole universitarie svizzere.
 3 Le direttive sottostanno all’approvazione del Dipartimento federale dell’interno,
 
-del Dipartimento federale dell’economia e del Comitato della CDPE.
+del Dipartimento federale dell'economia, della formazione e della ricerca7 e del
+Comitato della CDPE.
 Art. 7
 
 Materie d’esame
@@ -227,18 +228,25 @@ Note, totale dei punti e ponderazione delle note
 1 Le prestazioni in ognuna delle cinque materie sono espresse in punti e mezzi punti.
 
 La nota migliore è 6, la peggiore 1; le note inferiori al 4 indicano prestazioni insufficienti.
-2 Le note delle prove orali sono attribuite congiuntamente dall’esperto e dall’esami-
 
-natore. Nelle materie oggetto di una prova scritta e di una prova orale, la nota finale
-è la media aritmetica arrotondata al mezzo punto.
-3 Il totale dei punti è dato dalla somma delle note nelle cinque materie.
-4 Tutte le note hanno lo stesso peso.
+7
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 
 3
 
 413.14
 
 Scuole medie
+
+2 Le note delle prove orali sono attribuite congiuntamente dall’esperto e dall’esami-
+
+natore. Nelle materie oggetto di una prova scritta e di una prova orale, la nota finale
+è la media aritmetica arrotondata al mezzo punto.
+3 Il totale dei punti è dato dalla somma delle note nelle cinque materie.
+4 Tutte le note hanno lo stesso peso.
 
 Art. 11
 
@@ -287,7 +295,7 @@ favore delle persone con disabilità, e alla procedura di ricorso si applicano p
 analogia:
 a.
 
-le disposizioni dell’ordinanza del 7 dicembre 19987 sull’esame svizzero di
+le disposizioni dell’ordinanza del 7 dicembre 19988 sull’esame svizzero di
 maturità, se l’esame complementare è organizzato dalla Commissione svizzera di maturità;
 
 b.
@@ -305,7 +313,7 @@ ogni parte può essere ripetuta una volta.
 
 tentativo non devono essere ripetute.
 
-7
+8
 
 4
 
@@ -321,7 +329,7 @@ Art. 14
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 19 dicembre 20038 concernente il riconoscimento degli attestati di
+L’ordinanza del 19 dicembre 20039 concernente il riconoscimento degli attestati di
 maturità professionale per l’ammissione alle scuole universitarie è abrogata.
 Art. 15
 
@@ -339,7 +347,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2012.
 
-8
+9
 
 [RU 2004 629]
 
