@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "730.111"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Enteignung"
 lang: "de"
-version: "2005-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/730.111/versions/483/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/730.111/versions/1566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/810"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung zum Bundesgesetz über die Enteignung
 
-Vom 18.12.1931 (Stand 01.09.2005)
+Vom 18.12.1931 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -34,7 +34,7 @@ ist der Bezirksgerichtspräsident, in dessen Bezirk sich die geschädigte Sache 
 
 ###### § 2
 
-<sup>1</sup> Das Beschwerdeverfahren gemäss Art. 12 der bundesgerichtlichen Verordnung richtet sich nach den §§ 337 ff. der Zivilprozessordnung[^3].
+<sup>1</sup> Das Beschwerdeverfahren gemäss Art. 12 der bundesgerichtlichen Verordnung richtet sich nach dem Zivilprozessrecht. \*
 
 <sup>2</sup> Die Erteilung aufschiebender Wirkung gemäss Art. 11 derselben Verordnung ist Sache des Obergerichtspräsidenten.
 
@@ -73,15 +73,16 @@ Bd. 2 S. 451
 | 18.12.1931 | 01.01.1932 | Erlass | Erstfassung | Bd. 2 S. 451 |
 | 10.08.2005 | 01.09.2005 | § 3 Abs. 2 | geändert | 2005 S. 428 |
 | 10.08.2005 | 01.09.2005 | § 4 | totalrevidiert | 2005 S. 428 |
+| 27.06.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | 2012/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.12.1931 | 01.01.1932 | Erstfassung | Bd. 2 S. 451 |
+| § 2 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 3 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 428 |
 | § 4 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 428 |
 
 [^1]: SR 711
 [^2]: SR 711.2
-[^3]: SAR 221.200
