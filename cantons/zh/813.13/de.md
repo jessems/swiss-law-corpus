@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.13"
 title: "Patientinnen- und Patientengesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/813.13-071.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/813.13-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23053"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -31,17 +31,32 @@ beschliesst:
 
 <sup>2</sup> Der 3. Abschnitt dieses Gesetzes gilt unter Vorbehalt der Bundesgesetzgebung auch für ambulante Institutionen sowie für Institutionen des Justizvollzuges.
 
-<sup>3</sup> Vorbehalten bleibt die Gesetzgebung über die fürsorgerische Freiheitsentziehung sowie über den Straf- und Massnahmenvollzug.
+<sup>3</sup> Vorbehalten bleibt die Gesetzgebung über den Kindes- und Erwachsenenschutz, insbesondere über die fürsorgerische Unterbringung und über den Straf- und Massnahmenvollzug.[^4]
 
-###### § 2 Begriffe – a. Bezugspersonen
+###### § 2[^4] Begriffe – a. Gesetzliche Vertretung
 
-<sup>1</sup> Als Bezugspersonen gelten die von urteilsfähigen Patientinnen und Patienten bezeichneten Personen.
+<sup>1</sup> Die gesetzliche Vertretung im Sinne dieses Gesetzes wird ausgeübt
 
-<sup>2</sup> Wurden von Patientinnen oder Patienten keine oder mehrere Personen bezeichnet, gelten als Bezugspersonen in erster Linie die Lebenspartnerin oder der Lebenspartner sowie in zweiter Linie nahe Angehörige.
+- a. bei minderjährigen Patientinnen und Patienten durch:
+  - 1. die Inhaberinnen und Inhaber der elterlichen Sorge,
+  - 2. die Vormundin oder den Vormund,
+  - 3. die Beiständin oder den Beistand, die oder der zur Vertretung bei medizinischen Massnahmen bestimmt ist,
+- b. bei Patientinnen und Patienten unter umfassender Beistandschaft durch die Beiständin oder den Beistand,
+- c. bei urteilsunfähigen Patientinnen und Patienten durch die gemäss Art. 378 ZGB[^5] zur Vertretung bei medizinischen Massnahmen berechtigten Personen, soweit keine gesetzliche Vertretung gemäss lit. a oder b besteht.
 
-<sup>3</sup> Aus medizinischen oder betrieblichen Gründen kann die Anzahl der von den Patientinnen und Patienten bezeichneten Bezugspersonen beschränkt werden.
+<sup>2</sup> Ist bei medizinischen Massnahmen keine gesetzliche Vertretung gewährleistet, informieren die verantwortlichen Ärztinnen und Ärzte unverzüglich die zuständige Kindes- und Erwachsenenschutzbehörde (KESB).
 
-###### § 3 b. Direktion
+###### § 2a[^6] b. Bezugspersonen
+
+<sup>1</sup> Urteilsfähige Patientinnen und Patienten können Bezugspersonen bezeichnen.
+
+<sup>2</sup> Haben die Patientinnen und Patienten keine Bezugspersonen bezeichnet, gelten als solche in erster Linie die Lebenspartnerin oder der Lebenspartner sowie in zweiter Linie nahe Angehörige, die mit den Patientinnen und Patienten persönlich eng verbunden sind.
+
+<sup>3</sup> Den Bezugspersonen stehen die in diesem Gesetz aufgeführten Informationsrechte zu.
+
+<sup>4</sup> Aus betrieblichen Gründen kann die Anzahl der von den Patientinnen und Patienten bezeichneten Bezugspersonen beschränkt werden.
+
+###### § 3 c. Direktion
 
 Direktion im Sinne dieses Gesetzes ist die für das Gesundheitswesen zuständige Direktion des Regierungsrates.
 
@@ -55,9 +70,9 @@ Die Behandlung richtet sich nach den anerkannten Regeln der Berufsausübung.
 
 <sup>2</sup> Wird eine Patientin oder ein Patient in einer privatrechtlichen Institution behandelt, so werden Streitigkeiten über Rechte und Pflichten nach diesem Gesetz auf dem Zivilrechtsweg beurteilt.
 
-<sup>3</sup> Vorbehalten bleibt das besondere Verfahren bei der Anordnung von Zwangsmassnahmen.
+<sup>3</sup> Vorbehalten bleiben die besonderen Verfahren bei der Anordnung von Zwangsmassnahmen.[^4]
 
-<sup>4</sup> Gegen Entscheide der Kantonalen Ethikkommission kann Rekurs an den Regierungsrat erhoben werden.[^4]
+<sup>4</sup> Gegen Entscheide der Kantonalen Ethikkommission kann Rekurs an den Regierungsrat erhoben werden.[^7]
 
 # 2. Abschnitt: Behandlungsverhältnis im Allgemeinen
 
@@ -67,7 +82,7 @@ Die Behandlung richtet sich nach den anerkannten Regeln der Berufsausübung.
 
 <sup>1</sup> Über die Aufnahme von Patientinnen und Patienten entscheiden die Institutionen gemäss ihrem Leistungs- und Versorgungsauftrag. Dabei berücksichtigen sie die Beurteilung der einweisenden Ärztinnen und Ärzte.
 
-<sup>2</sup> Vorbehalten bleiben die Aufnahme- und Beistandspflichten gemäss Gesundheitsgesetz[^5].
+<sup>2</sup> Vorbehalten bleiben die Aufnahme- und Beistandspflichten gemäss Gesundheitsgesetz[^8].
 
 ###### § 7 Eintrittsorientierung
 
@@ -78,6 +93,13 @@ Die Behandlung richtet sich nach den anerkannten Regeln der Berufsausübung.
 - c. über die von ihnen persönlich zu übernehmenden voraussichtlichen Kosten der Behandlung in Kenntnis gesetzt.
 
 <sup>2</sup> Soweit möglich, bestätigen die Patientinnen und Patienten schriftlich, im Sinne von Abs. 1 lit. c orientiert worden zu sein.
+
+<sup>3</sup> Urteilsfähige Patientinnen und Patienten werden beim Eintritt gefragt, ob sie[^6]
+
+- a. eine Patientenverfügung erlassen haben,
+- b. in einer Patientenverfügung oder in einem Vorsorgeauftrag eine vertretungsberechtigte Person bezeichnet haben.
+
+<sup>4</sup> Werden die Unterlagen gemäss Abs. 3 nicht eingereicht, ist der Hinterlegungsort in der Patientendokumentation festzuhalten.[^6]
 
 ###### § 8 Besondere Anliegen der Patientinnen und Patienten
 
@@ -106,23 +128,24 @@ Im Rahmen der betrieblichen Möglichkeiten und des Gesundheitszustandes nehmen d
 
 <sup>3</sup> Bei schweren Pflichtverletzungen sowie bei Selbst- und Fremdgefährdung können Patientinnen und Patienten aus der sie behandelnden Institution weggewiesen oder in eine geeignete Institution verlegt werden.
 
-###### § 12 Entlassung, Verlegung und vorzeitiger Austritt
+###### § 12[^4] Entlassung, Verlegung und vorzeitiger Austritt
 
-<sup>1</sup> Über die Entlassung oder die Verlegung entscheiden die zuständigen Ärztinnen und Ärzte nach Rücksprache mit dem Behandlungsteam und nach Anhörung der Patientinnen und Patienten und gegebenenfalls ihrer gesetzlichen Vertretung und Bezugspersonen. Die Nachbetreuung ist gebührend zu berücksichtigen.
+<sup>1</sup> Über die Entlassung oder die Verlegung entscheiden die zuständigen Ärztinnen und Ärzte nach Rücksprache mit dem Behandlungsteam und nach Anhörung der Patientinnen und Patienten und gegebenenfalls der gesetzlichen Vertretung. Die Nachbetreuung ist gebührend zu berücksichtigen.
 
 <sup>2</sup> Urteilsfähige Patientinnen und Patienten können die Institutionen jederzeit verlassen. Bestehen sie entgegen dem ärztlichen Rat und nach erfolgter Aufklärung über Risiken und mögliche Folgen auf dem vorzeitigen Austritt, bestätigen sie dies mit ihrer Unterschrift. Die Verweigerung der Unterschrift wird dokumentiert.
 
-<sup>3</sup> Der vorzeitige Austritt von nicht urteilsfähigen Patientinnen oder Patienten bedarf der Zustimmung ihrer gesetzlichen Vertretung. Fehlt eine gesetzliche Vertretung, braucht es die Zustimmung der nachbetreuenden Bezugsperson. Ist die Nachbetreuung nicht gewährleistet, können sich die Ärztinnen und Ärzte zwecks allfälliger Anordnung vormundschaftlicher Massnahmen an die Vormundschaftsbehörden wenden.
+<sup>3</sup> Der vorzeitige Austritt von urteilsunfähigen Patientinnen oder Patienten bedarf der Zustimmung ihrer gesetzlichen Vertretung. Ist die Nachbetreuung nicht gewährleistet, können die verantwortlichen Ärztinnen und Ärzte bei der zuständigen KESB Massnahmen beantragen.
 
 ## B. Aufklärung und Information
 
-###### § 13 Aufklärung
+###### § 13[^4] Aufklärung
 
-<sup>1</sup> Die behandelnden Personen klären im Rahmen ihrer Verantwortlichkeit Patientinnen und Patienten rechtzeitig, angemessen und in verständlicher Form über die Vor- und Nachteile sowie die Risiken der Behandlung und möglicher Alternativen auf. Sie beantworten Fragen zum Gesundheitszustand und dessen voraussichtlicher Entwicklung.
+<sup>1</sup> Die behandelnden Personen klären im Rahmen ihrer Verantwortlichkeit Patientinnen und Patienten rechtzeitig, angemessen und in verständlicher Form über die Vor- und Nachteile sowie die Risiken der medizinischen Behandlung und möglicher Alternativen auf. Sie beantworten Fragen zum Gesundheitszustand und dessen voraussichtlicher Entwicklung.
 
-<sup>2</sup> Bei unmündigen oder entmündigten Patientinnen und Patienten erfolgt diese Aufklärung auch gegenüber der gesetzlichen Vertretung, soweit die urteilsfähigen Patientinnen oder Patienten zustimmen.
+<sup>2</sup> Soweit die urteilsfähigen Patientinnen und Patienten zustimmen, erfolgt diese Aufklärung auch gegenüber der gesetzlichen Vertretung bei
 
-<sup>3</sup> Bei nicht urteilsfähigen Patientinnen und Patienten ohne gesetzliche Vertretung steht dieses Recht auf Aufklärung auch den Bezugspersonen zu.
+- a. minderjährigen Patientinnen und Patienten,
+- b. Patientinnen und Patienten, die mit Bezug auf Fragen der medizinischen Behandlung unter Beistandschaft stehen.
 
 ###### § 14 Ausnahmen
 
@@ -136,9 +159,9 @@ Im Rahmen der betrieblichen Möglichkeiten und des Gesundheitszustandes nehmen d
 
 <sup>1</sup> Informationen an Dritte über Patientinnen und Patienten dürfen nur mit deren Einverständnis erteilt werden.
 
-<sup>2</sup> Das Einverständnis für Informationen über den Gesundheitszustand an die gesetzliche Vertretung, die Bezugspersonen sowie die vorbehandelnde Ärztin oder den vorbehandelnden Arzt wird vermutet, ausser die Patientin oder der Patient äussert sich dagegen.
+<sup>2</sup> Das Einverständnis für Informationen über den Gesundheitszustand an die gesetzliche Vertretung, die Bezugspersonen sowie die vorbehandelnde Ärztin oder den vorbehandelnden Arzt wird vermutet, soweit die Patientin oder der Patient sich nicht dagegen ausgesprochen hat.[^4]
 
-<sup>3</sup> Informationen aufgrund besonderer gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^6] bleiben vorbehalten.
+<sup>3</sup> Informationen aufgrund besonderer gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^9] bleiben vorbehalten.
 
 ###### § 16 Vor- und Nachbehandlung
 
@@ -168,9 +191,9 @@ Vor- und nachbehandelnde Ärztinnen und Ärzte sowie in geeigneter Weise auch an
 
 <sup>1</sup> Patientinnen und Patienten wird auf Wunsch Einsicht in die Patientendokumentation gewährt. Das Einsichtsrecht der gesetzlichen Vertretung richtet sich nach ihrem Recht auf Aufklärung. Die Akteneinsicht kann mit Rücksicht auf schutzwürdige Interessen Dritter eingeschränkt werden.
 
-<sup>2</sup> Bezugspersonen und Dritten darf Einsicht in die Patientendokumentation nur mit dem Einverständnis der Patientinnen und Patienten oder aufgrund besonderer gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^6] gewährt werden.
+<sup>2</sup> Bezugspersonen und Dritten darf Einsicht in die Patientendokumentation nur mit dem Einverständnis der Patientinnen und Patienten oder aufgrund besonderer gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^9] gewährt werden.
 
-<sup>3</sup> Das Verfahren richtet sich nach der Datenschutzgesetzgebung[^7].
+<sup>3</sup> Das Verfahren richtet sich nach der Datenschutzgesetzgebung[^10].
 
 <sup>4</sup> Für die Abgabe von Kopien aus Patientendokumentationen wird eine kostendeckende Gebühr verlangt.
 
@@ -180,21 +203,13 @@ Vor- und nachbehandelnde Ärztinnen und Ärzte sowie in geeigneter Weise auch an
 
 <sup>1</sup> Urteilsfähige Patientinnen und Patienten dürfen nur mit deren Einwilligung behandelt werden.
 
-<sup>2</sup> Ein in urteilsfähigem Zustand zum Voraus geäusserter Wille wird berücksichtigt, wenn er klar dokumentiert ist und keine Anhaltspunkte dafür bestehen, dass er sich seit seiner Äusserung geändert hat.
+<sup>2</sup> ...[^11]
 
-###### § 21 Nicht urteilsfähige Patientinnen und Patienten
+###### § 21[^11]
 
-<sup>1</sup> Bei nicht urteilsfähigen Patientinnen und Patienten ersuchen die Ärztinnen und Ärzte um die Einwilligung der gesetzlichen Vertretung. Verweigert diese ihre Einwilligung, können sich die Ärztinnen und Ärzte zur Prüfung vormundschaftlicher Massnahmen an die Vormundschaftsbehörde wenden.
+###### § 21a[^4] Unabhängige Instanz für Transplantationen
 
-<sup>2</sup> Haben nicht urteilsfähige Patientinnen und Patienten keine gesetzliche Vertretung, entscheiden die behandelnden Ärztinnen und Ärzte in deren Interesse und entsprechend deren mutmasslichem Willen. Wenn möglich werden die Bezugspersonen angehört.
-
-<sup>3</sup> In Notfällen wird die Einwilligung vermutet.
-
-###### § 21a[^8] Unabhängige Instanz für Transplantationen
-
-<sup>1</sup> Unabhängige Instanz für die Zustimmung zur Entnahme regenerierbarer Gewebe oder Zellen urteilsunfähiger oder unmündiger Personen gemäss Art. 13 Abs. 2 lit. i des Transplantationsgesetzes vom 8. Oktober 2004[^9] ist die Kantonale Ethikkommission.
-
-<sup>2</sup> ...[^10]
+Unabhängige Instanz gemäss Art. 13 Abs. 2 Bst. i des Transplantationsgesetzes vom 8. Oktober 2004[^12] für die Zustimmung zur Entnahme regenerierbarer Gewebe oder Zellen urteilsunfähiger oder minderjähriger Personen ist die Kantonale Ethikkommission.
 
 ###### § 22 Ausdehnung von operativen Eingriffen
 
@@ -202,7 +217,7 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 
 ###### § 23 Uneinigkeit über Behandlungen
 
-<sup>1</sup> Lehnen Patientinnen oder Patienten, ihre gesetzliche Vertretung oder die vormundschaftlichen Organe eine Behandlung nach erfolgter Aufklärung ab, bestätigen sie dies auf Verlangen unterschriftlich. Die Verweigerung der Unterschrift wird dokumentiert.
+<sup>1</sup> Lehnen Patientinnen oder Patienten, ihre gesetzliche Vertretung oder die KESB eine Behandlung nach erfolgter Aufklärung ab, bestätigen sie dies auf Verlangen unterschriftlich. Die Verweigerung der Unterschrift wird dokumentiert.[^4]
 
 <sup>2</sup> Die behandelnden Personen können die Durchführung von Behandlungen ablehnen, die weder aus medizinischen noch aus ethischen Gründen geboten sind.
 
@@ -210,21 +225,23 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 
 ## A. Zwangsmassnahmen
 
-###### § 24 Voraussetzungen
+###### § 24[^4] Voraussetzungen
 
-<sup>1</sup> Freiheitseinschränkende Massnahmen und Zwangsbehandlungen nach diesem Abschnitt sind gegen den Willen der Patientinnen und Patienten nur zulässig bei
+<sup>1</sup> Freiheitseinschränkende Massnahmen und Zwangsbehandlungen nach diesem Gesetz sind gegen den Willen der Patientinnen und Patienten nur zulässig bei
 
-- a. Personen in fürsorgerischer Freiheitsentziehung,
+- a. fürsorgerisch untergebrachten Personen, soweit nicht die Bestimmungen über die Behandlung einer psychischen Störung ohne Zustimmung gemäss Art. 434 ZGB[^5] oder Massnahmen zur Einschränkung der Bewegungsfreiheit gemäss Art. 438 ZGB[^5] zur Anwendung gelangen,
 - b. Personen im Straf- oder Massnahmevollzug,
-- c. nicht urteilsfähigen Personen, wenn die Zustimmung der gesetzlichen Vertretung oder der vormundschaftlichen Organe nicht rechtzeitig eingeholt werden kann.
+- c. in Fällen gemäss Art. 379 ZGB[^5].
 
-<sup>2</sup> Die aufgrund allgemeiner Rechtsgrundsätze bestehenden Berechtigungen zu kurzfristig zwangsweisen Hilfeleistungen und Abwehrmassnahmen bei drohenden Übergriffen auf Leib und Leben bleiben vorbehalten.
+<sup>2</sup> Bei urteilsunfähigen Patientinnen und Patienten in Pflegeeinrichtungen richtet sich die Zulässigkeit von Massnahmen zur Einschränkung der Bewegungsfreiheit nach Art. 383 ff. ZGB[^5].
+
+<sup>3</sup> Die aufgrund allgemeiner Rechtsgrundsätze bestehenden Berechtigungen zu kurzfristig zwangsweisen Hilfeleistungen und Abwehrmassnahmen bei drohenden Übergriffen auf Leib und Leben bleiben vorbehalten.
 
 ###### § 25 Freiheitseinschränkende Massnahmen
 
 <sup>1</sup> Massnahmen, welche die Bewegungsfreiheit einschränken, dürfen nur bei Selbst- oder Drittgefährdung ergriffen werden oder wenn dies für eine Zwangsbehandlung zwingend erforderlich ist. Solche Massnahmen müssen Patientinnen und Patienten oder Dritte vor einer unmittelbaren und ernsthaften Gefahr schützen und sind so kurz wie möglich zu halten.
 
-<sup>2</sup> Der mündliche oder schriftliche Verkehr mit Bezugspersonen oder Dritten kann eingeschränkt werden, sofern dies zum Schutz von Patientinnen und Patienten oder Dritten notwendig ist.
+<sup>2</sup> Der mündliche oder schriftliche Verkehr mit Dritten kann eingeschränkt werden, sofern dies zum Schutz von Patientinnen und Patienten oder Dritten notwendig ist.[^4]
 
 ###### § 26 Zwangsbehandlungen
 
@@ -235,15 +252,11 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 - a. dies nach Massgabe des Einweisungsgrundes medizinisch indiziert ist und die nötige persönliche Fürsorge nicht durch eine mildere Massnahme erbracht werden kann oder
 - b. damit eine ernsthafte und unmittelbare Gefahr für die Gesundheit oder das Leben Dritter abgewendet werden kann.
 
-###### § 27 Verfahren und Rechtsschutz
+###### § 27[^4] Zuständigkeit, Verfahren und Rechtsschutz
 
-<sup>1</sup> Zuständig für die Anordnung von Zwangsmassnahmen sind die verantwortlichen Ärztinnen und Ärzte sowie in Notsituationen bis zum Eintreffen der verantwortlichen Ärztinnen und Ärzte das zuständige Fachpersonal.
+<sup>1</sup> Zuständig für die Anordnung von Zwangsmassnahmen nach diesem Gesetz sind die verantwortlichen Ärztinnen und Ärzte sowie in Notsituationen bis zu deren Eintreffen das zuständige Fachpersonal.
 
-<sup>2</sup> Die Patientinnen und Patienten werden über die Gründe der Anordnung unterrichtet und darauf aufmerksam gemacht, dass sie das Gericht anrufen können.
-
-<sup>3</sup> Die Beschreibung und der Ablauf der Zwangsmassnahmen werden separat dokumentiert und in die Patientendokumentation aufgenommen.
-
-<sup>4</sup> Gegen die Anordnung von Zwangsmassnahmen können die Patientinnen und Patienten sowie ihre Bezugspersonen innert zehn Tagen gerichtliche Beurteilung beim Einzelgericht gemäss § 30 GOG[^11] verlangen. Für das Verfahren sind die Bestimmungen betreffend fürsorgerische Freiheitsentziehung analog anwendbar.[^12]
+<sup>2</sup> Für das Verfahren und den Rechtsschutz sind die Bestimmungen des ZGB[^5] sowie des Einführungsgesetzes zum Kindes- und Erwachsenenschutz vom 25. Juni 2012[^13] zu den freiheitseinschränkenden Massnahmen und den Zwangsbehandlungen im Rahmen fürsorgerischer Unterbringungen sinngemäss anwendbar.
 
 ## B. Lehrveranstaltungen und Forschung
 
@@ -251,7 +264,7 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 
 <sup>1</sup> Urteilsfähige Patientinnen und Patienten dürfen nur mit ihrer Einwilligung in Lehrveranstaltungen einbezogen werden. Die Einwilligung kann jederzeit ohne Begründung und ohne Nachteile widerrufen werden.
 
-<sup>2</sup> Bei nicht urteilsfähigen Patientinnen und Patienten ist die Einwilligung der gesetzlichen Vertretung notwendig. Fehlt eine gesetzliche Vertretung, ist die Einwilligung der Bezugspersonen notwendig.
+<sup>2</sup> Bei urteilsunfähigen Patientinnen und Patienten ist die Einwilligung der gesetzlichen Vertretung notwendig.[^4]
 
 <sup>3</sup> Nicht als Lehrveranstaltungen gelten der klinische Unterricht und Visitationen durch das Fachpersonal, soweit Letztere auch im Behandlungsinteresse stehen.
 
@@ -261,9 +274,9 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 
 <sup>2</sup> Forschungsuntersuchungen bedürfen der schriftlichen Einwilligung der entsprechend aufgeklärten urteilsfähigen Patientinnen und Patienten. Die Einwilligung kann jederzeit ohne Begründung und ohne Nachteile widerrufen werden.
 
-<sup>3</sup> Bei urteilsfähigen entmündigten oder unmündigen Patientinnen und Patienten ist zusätzlich die schriftliche Einwilligung der gesetzlichen Vertretung notwendig.
+<sup>3</sup> Bei urteilsfähigen, minderjährigen Patientinnen oder Patienten und urteilsfähigen, unter umfassender Beistandschaft stehenden Patientinnen oder Patienten ist zusätzlich die Einwilligung der gesetzlichen Vertretung notwendig.[^4]
 
-<sup>4</sup> Bei nicht urteilsfähigen Patientinnen und Patienten ist die schriftliche Einwilligung der gesetzlichen Vertretung notwendig. Fehlt eine gesetzliche Vertretung, kann die Kantonale Ethikkommission in begründeten Fällen die schriftliche Einwilligung erteilen.
+<sup>4</sup> Bei urteilsunfähigen Patientinnen und Patienten ist die schriftliche Einwilligung der gesetzlichen Vertretung notwendig. Bei medizinischen Notfallsituationen ist Art. 56 des Bundesgesetzes vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte[^14] sinngemäss anzuwenden.[^4]
 
 <sup>5</sup> Für die Forschung an Toten gelten die Bestimmungen über die Obduktion.
 
@@ -275,36 +288,21 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 
 <sup>2</sup> Den Angehörigen und Bezugspersonen wird eine würdevolle Sterbebegleitung und ein würdevolles Abschiednehmen von der verstorbenen Person ermöglicht.
 
-###### § 31 Verzicht auf lebensverlängernde Massnahmen
-
-<sup>1</sup> Bei tödlich erkrankten, nicht urteilsfähigen Patientinnen und Patienten können die Ärztinnen und Ärzte die kurative Behandlung einschränken oder einstellen, wenn
-
-- a. das Grundleiden mit aussichtsloser Prognose einen irreversiblen Verlauf genommen hat und
-- b. ein Hinausschieben des Todes für die Sterbenden eine nicht zumutbare Verlängerung des Leidens bedeutet und
-- c. der Verzicht auf eine Weiterführung der Behandlung dem mutmasslichen Willen der Patientinnen und Patienten entspricht.
-
-<sup>2</sup> Die Bezugspersonen oder die gesetzliche Vertretung sind von den behandelnden Ärztinnen und Ärzten für ihren Entscheid mit einzubeziehen. Bei unmündigen oder entmündigten Patientinnen und Patienten darf die Behandlung nicht gegen den Willen der gesetzlichen Vertretung eingeschränkt oder eingestellt werden.
-
-<sup>3</sup> Eine von der Patientin oder vom Patienten früher verfasste Verfügung bezüglich lebensverlängernder Massnahmen ist zu beachten. Sie ist unbeachtlich, wenn sie gegen die Rechtsordnung verstösst oder Anhaltspunkte dafür bestehen, dass die oder der Sterbende in der Zwischenzeit die Einstellung geändert hat.
+###### § 31[^11]
 
 ## D. Obduktion und Transplantation
 
-###### § 32 Obduktion
+###### § 32[^4] Obduktion
 
 <sup>1</sup> Eine Obduktion kann durchgeführt werden, wenn die verstorbene Person vor ihrem Tod im Zustand der Urteilsfähigkeit dazu eingewilligt hat. Liegt keine Einwilligung oder Ablehnung vor, so sind die Bezugspersonen anzufragen, ob ihnen eine solche Erklärung bekannt ist.
 
-<sup>2</sup> Ist den Bezugspersonen keine Erklärung bekannt, darf eine Obduktion erfolgen
+<sup>2</sup> Ist der gesetzlichen Vertretung keine Erklärung bekannt, darf eine Obduktion mit Einwilligung der gesetzlichen Vertretung erfolgen. Diese hat bei ihrer Entscheidung den mutmasslichen Willen der verstorbenen Person zu beachten.
 
-- a. mit Einwilligung der gesetzlichen Vertretung, wenn die verstorbene Person unmündig oder entmündigt war,
-- b. mit Einwilligung der Bezugspersonen in den übrigen Fällen.
+<sup>3</sup> Vorbehalten bleibt die Anordnung einer Obduktion durch die Strafverfolgungsbehörden zur Aufdeckung strafbarer Handlungen und durch die Direktion zur Sicherung der Diagnose, insbesondere bei Verdacht auf eine Krankheit, die eine Gefahr für die Allgemeinheit darstellt.
 
-<sup>3</sup> Sind weder Bezugspersonen noch gesetzliche Vertretung vorhanden oder erreichbar, ist die Obduktion unzulässig.
+<sup>4</sup> Die gesetzliche Vertretung und die Bezugspersonen können Einsicht in den Obduktionsbefund verlangen.
 
-<sup>4</sup> Vorbehalten bleibt die Anordnung einer Obduktion durch die Strafverfolgungsbehörden zur Aufdeckung strafbarer Handlungen und durch die Direktion zur Sicherung der Diagnose, insbesondere bei Verdacht auf eine Krankheit, die eine Gefahr für die Allgemeinheit darstellt.
-
-<sup>5</sup> Die gesetzliche Vertretung und die Bezugspersonen können Einsicht in den Obduktionsbefund verlangen.
-
-###### § 33[^13]
+###### § 33[^15]
 
 # 4. Abschnitt: Schlussbestimmungen
 
@@ -317,13 +315,15 @@ Dieses Gesetz tritt spätestens auf den 1. Januar 2005 in Kraft[^2].
 [^1]: OS 59, 180.
 [^2]: In Kraft seit 1. Januar 2005 (OS 59, 360).
 [^3]: ABl 2002, 273.
-[^4]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^5]: LS 810.1.
-[^6]: SR 311.0.
-[^7]: LS 170.4, LS 170.41.
-[^8]: Eingefügt durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft seit 1. Juli 2008.
-[^9]: SR 810.21.
-[^10]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^11]: LS 211.1.
-[^12]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 586; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^13]: Aufgehoben durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft seit 1. Juli 2008.
+[^4]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^5]: SR 210.
+[^6]: Eingefügt durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^7]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^8]: LS 810.1.
+[^9]: SR 311.0.
+[^10]: LS 170.4, LS 170.41.
+[^11]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^12]: SR 810.21.
+[^13]: LS 232.3.
+[^14]: SR 812.21.
+[^15]: Aufgehoben durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft seit 1. Juli 2008.
