@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.1"
 title: "Loi sur les communes"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/61423/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/61425/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11606"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur les communes (LCo)
 
 Etat au
-er
-1 janvier 2012
+1er janvier 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -39,16 +38,14 @@ Art. 21) Les communes du canton sont:
 1. District de Neuchâtel (9 communes):
 Neuchâtel, Hauterive, Saint-Blaise, La Tène, Cornaux, Cressier, Enges, Le
 Landeron, Lignières;
-2. District de Boudry (15 communes):
-Boudry, Cortaillod, Colombier, Auvernier, Peseux, Corcelles-Cormondrèche,
-Bôle, Rochefort, Brot-Dessous, Bevaix, Gorgier, Saint-Aubin-Sauges,
-Fresens, Montalchez, Vaumarcus;
+2. District de Boudry (13 communes):
+Boudry, Cortaillod, Milvignes, Peseux, Corcelles-Cormondrèche, Rochefort,
+Brot-Dessous, Bevaix, Gorgier, Saint-Aubin-Sauges, Fresens, Montalchez,
+Vaumarcus;
 3. District du Val-de-Travers (3 communes):
 Val-de-Travers, La Côte-aux-Fées, Les Verrières;
-4. District du Val-de-Ruz (16 communes):
-Cernier, Chézard-Saint-Martin, Dombresson, Villiers, Le Pâquier,
-Savagnier, Fenin-Vilars-Saules, Fontaines, Engollon, Fontainemelon, Les
-Hauts-Geneveys, Boudevilliers, Valangin, Coffrane, les Geneveys-surCoffrane, Montmollin;
+4. District du Val-de-Ruz (2 communes):
+Val-de-Ruz, Valangin;
 5. District du Locle (7 communes):
 Le Locle, Les Brenets, Le Cerneux-Péquignot, La Brévine, La Chaux-duMilieu, Les Ponts-de-Martel, Brot-Plamboz;
 6. District de La Chaux-de-Fonds (3 communes):
@@ -60,18 +57,19 @@ commune
 Art. 3 La commune réunit sous ce nom tous les habitants qui y sont
 domiciliés et tous les biens appartenant à la communauté.
 
-RLN III 493
-1)
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52)
-
-1
-
-171.1
 Ressortissants
 
 Art. 4 La qualité de ressortissant de la commune est constatée par inscription
 dans le registre des familles.
 
+RLN III 493
+1)
+Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) et L du 5 décembre 2012 (FO 2012 N°
+50) avec effet au 1er janvier 2013
+
+1
+
+171.1
 Garantie
 
 Art. 52) 1La présente loi garantit l'existence des communes, leur territoire tel
@@ -148,6 +146,10 @@ Les frais incombent à la commune défaillante.
 
 Le Conseil d'Etat informe le Grand Conseil, à bref délai, des mesures qu'il a
 prises par voie de substitution.
+Dissolution
+
+Art. 12 1Le Conseil d'Etat convoque les électeurs pour un renouvellement
+intégral du Conseil général lorsque, du fait de vacances, celui-ci a
 2)
 3)
 4)
@@ -162,10 +164,6 @@ Teneur selon L du 24 juin 1996 (FO 1996 N 49)
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
 
 171.1
-Dissolution
-
-Art. 12 1Le Conseil d'Etat convoque les électeurs pour un renouvellement
-intégral du Conseil général lorsque, du fait de vacances, celui-ci a
 simultanément perdu la majorité de ses membres et ne peut pas être
 entièrement complété sans recourir à une élection complémentaire.
 2
@@ -223,18 +221,18 @@ autoriser des dérogations.
 Les membres du Conseil d'Etat et le chancelier d'Etat ne peuvent faire partie
 du Conseil communal ni du Conseil général. Les fonctionnaires et les
 employés communaux, à l'exception du corps enseignant, ne peuvent faire
+partie du Conseil communal. Ils peuvent faire partie du Conseil général dans la
+mesure où le règlement de la commune leur en reconnaît le droit.
+
 5)
 6)
 7)
 8)
 9)
 
-o
-
-Teneur selon L du 24 juin 1996 (FO 1996 N 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
-o
-Teneur selon L du 31 janvier 2007 (FO 2007 N 11) avec effet au 15 août 2007
+Teneur selon L du 31 janvier 2007 (FO 2007 No 11) avec effet au 15 août 2007
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85), L du 25 juin 2008 (FO 2008 N° 33) et L
 du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire 2011-2012
@@ -242,8 +240,6 @@ du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire 201
 3
 
 171.1
-partie du Conseil communal. Ils peuvent faire partie du Conseil général dans la
-mesure où le règlement de la commune leur en reconnaît le droit.
 3
 
 Les membres du Conseil communal ont voix consultative dans le Conseil
@@ -297,6 +293,8 @@ Art. 22 Le Conseil général se réunit aux époques fixes déterminées par le
 règlement; il s'assemble en outre lorsqu'il est convoqué par son bureau ou par
 le Conseil communal. Le bureau est tenu de faire la convocation si le quart des
 membres du Conseil général en fait au président la demande écrite. La
+convocation du Conseil général doit toujours être rendue publique et contenir
+l'ordre du jour.
 
 10)
 
@@ -312,8 +310,6 @@ Abrogé par L du 17 octobre 1984 (RLN XI 90)
 4
 
 171.1
-convocation du Conseil général doit toujours être rendue publique et contenir
-l'ordre du jour.
 Délibérations
 
 Art. 2314) 1Le Conseil général ne peut prendre de décisions valables que si
@@ -370,6 +366,8 @@ annuellement par le Conseil communal.
 Conseil communal.
 5. Il délibère et vote sur toutes les propositions qui lui sont faites et qui se
 rapportent:
+a) aux impositions communales;
+b) aux traitements des fonctionnaires, employés et agents communaux;
 14)
 15)
 
@@ -384,8 +382,6 @@ effet au 1 janvier 2002 et L du 25 juin 2008 (FO 2008 N° 33)
 5
 
 171.1
-a) aux impositions communales;
-b) aux traitements des fonctionnaires, employés et agents communaux;
 c) à la création de nouveaux emplois;
 d) à l'acceptation des dons et legs faits à la commune;
 e) aux participations et garanties financières prévues aux articles 50 et 51;
@@ -450,19 +446,18 @@ ensemble; il ne peut, par conséquent, pas être fait de rapport de minorité.
 
 Les procès-verbaux des séances sont régulièrement tenus et signés.
 
-16)
-
-6
-
-er
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-
-171.1
 Attributions
 
 Art. 3017) Le Conseil communal exerce, dans les limites des lois, des
 décisions du Conseil général et du budget, les attributions suivantes:
+
+16)
+
+6
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+
+171.1
 1. Il représente la commune à l'égard des tiers.
 2. a) Il administre et conserve les biens de la commune et fait dans ce but
 tous les actes nécessaires;
@@ -501,6 +496,8 @@ h) il veille à la destruction des animaux nuisibles.
 6. Il est compétent pour:
 a) prendre les mesures conservatoires dans les litiges intéressant la
 commune;
+b) défendre les intérêts de la commune dans les procès qui lui sont
+intentés;
 
 17)
 
@@ -514,8 +511,6 @@ juin 2008 (FO 2008 N° 33) et L du 27 janvier 2010 (FO 2010 N°5) avec effet au 
 7
 
 171.1
-b) défendre les intérêts de la commune dans les procès qui lui sont
-intentés;
 c) introduire action, transiger, acquiescer et se désister lorsque les
 tribunaux ordinaires du canton sont compétents pour juger la cause
 souverainement;
@@ -537,7 +532,7 @@ scolaire
 1. Principe
 
 Art. 3119) La commune se dote d’un ou plusieurs Conseil-s d’établissement-s
-scolaire-s consultatif-s pour les cycles la scolarité obligatoire.
+scolaire-s consultatif-s pour les cycles de la scolarité obligatoire.
 
 2. Composition
 
@@ -574,7 +569,9 @@ a) par le Conseil communal pour son délégué;
 b) par le Conseil général pour son délégué;
 c) par les parents d’élèves fréquentant l’établissement pour le délégué des
 parents d’élèves;
-
+d) cas échéant, par le Conseil communal pour le délégué des autres
+professionnels de l'établissement;
+e) par le corps enseignant de l'établissement pour son délégué;
 18)
 
 Introduit par L du 25 juin 2008 (FO 2008 N° 33)
@@ -589,9 +586,6 @@ Introduit par L du 25 juin 2008 (FO 2008 N° 33)
 8
 
 171.1
-d) cas échéant, par le Conseil communal pour le délégué des autres
-professionnels de l'établissement;
-e) par le corps enseignant de l'établissement pour son délégué;
 f) cas échéant, par la direction de l'établissement pour son délégué.
 2
 
@@ -644,6 +638,10 @@ commune.
 
 Il est tenu, dans chaque arrondissement de l'état civil, un répertoire des actes
 d'origine délivrés.
+3
+
+Le Conseil d'Etat édicte la réglementation d'application du droit fédéral sur
+l'acte d'origine.
 
 22)
 
@@ -656,10 +654,6 @@ Teneur selon L du 19 octobre 1982 (RLN VIII 105)
 9
 
 171.1
-3
-
-Le Conseil d'Etat édicte la réglementation d'application du droit fédéral sur
-l'acte d'origine.
 Contrôle fiduciaire
 
 Art. 3525) 1Le Conseil communal est tenu de faire procéder, au moins une fois
@@ -723,11 +717,12 @@ couvrir une dépense importante et extraordinaire exigée par une entreprise
 d'intérêt général notoire, pour autant que cette dernière ne puisse être financée
 par les ressources ordinaires du budget. Cette dépense extraordinaire est
 soumise au référendum financier obligatoire. Les contributions spéciales ne
+sauraient dépasser au total, pour chaque contribuable, dix pour-cent de son
+impôt communal.
+
 25)
 
-o
-
-Teneur selon L du 24 juin 1996 (FO 1996 N 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 Teneur selon L du 9 octobre 1989 (RLN XV 24) et L du 22 février 2011 (RSN 442.20; FO
 er
 2011 N° 10) avec effet au 1 janvier 2012
@@ -738,9 +733,6 @@ RSN 442.20
 10
 
 171.1
-sauraient dépasser au total, pour chaque contribuable, dix pour-cent de son
-impôt communal.
-
 TITRE V
 Gestion communale
 CHAPITRE PREMIER
@@ -803,14 +795,14 @@ billets et bons de dépôt, à l'exception des cédules sous seing privé, des
 obligations hypothécaires proprement dites et des livrets d'épargne,
 appartenant aux communes, doivent être déposés à la Banque cantonale
 neuchâteloise.
+
 28)
 29)
 
 o
 
 Teneur selon L du 24 juin 1996 (FO 1996 N 49)
-o
-Teneur selon L du 24 juin 1996 (FO 1996 N 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 
 11
 
@@ -889,13 +881,12 @@ fonds communaux
 Art. 55 1Les transferts d'immeubles ou de droits immobiliers entre différents
 fonds appartenant à une commune sont soumis à l'autorisation du Conseil
 d'Etat.
+
 30)
 
 12
 
-o
-
-Teneur selon L du 24 juin 1996 (FO 1996 N 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 
 171.1
 2
@@ -965,17 +956,14 @@ l'approbation de ce dernier.
 
 31)
 
-o
-
-Teneur selon L du 24 juin 1996 (FO 1996 N 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 o
 Teneur selon L du 24 juin 1996 (FO 1996 N 49)
 33)
 o
 Teneur selon L du 24 juin 1996 (FO 1996 N 49)
 34)
-o
-Teneur selon L du 24 juin 1996 (FO 1996 N 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 32)
 
 13
@@ -1045,9 +1033,7 @@ Des lois spéciales peuvent déclarer obligatoire l'adhésion à un syndicat.
 
 35)
 
-o
-
-Teneur selon L du 24 juin 1996 (FO 1996 N 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 Teneur selon L du 23 mars 1999 (FO 1999 N° 26)
 37)
 Teneur selon L du 23 mars 1999 (FO 1999 N° 26)
@@ -1063,8 +1049,7 @@ Abrogé par L du 23 mars 1999 (FO 1999 N° 26)
 o
 Teneur selon L du 24 juin 1996 (FO 1996 N 49)
 43)
-o
-Teneur selon L du 24 juin 1996 (FO 1996 N 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 36)
 
 14
@@ -1141,8 +1126,7 @@ Teneur selon L du 26 juin 1989 (RSN 150.10)
 o
 Teneur selon L du 24 juin 1996 (FO 1996 N 49) et L du 4 septembre 2007 (FO 2007 N° 68)
 47)
-o
-Teneur selon L du 24 juin 1996 (FO 1996 N 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 45)
 
 15
@@ -1228,8 +1212,7 @@ d'un Conseil général. En particulier, il nomme les membres du comité; il adop
 o
 
 Teneur selon L du 24 juin 1996 (FO 1996 N 49)
-o
-Teneur selon L du 24 juin 1996 (FO 1996 N 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 50)
 o
 Teneur selon L du 31 janvier 2007 (FO 2007 N 11) avec effet au 15 août 2007, L du 4
@@ -1324,8 +1307,7 @@ la scolarité obligatoire.
 o
 
 Teneur selon L du 24 juin 1996 (FO 1996 N 49)
-o
-Introduit par L du 24 juin 1996 (FO 1996 N 49)
+Introduit par L du 24 juin 1996 (FO 1996 No 49)
 53)
 Teneur selon L du 31 janvier 2007 (FO 2007 N° 11) avec effet au 15 août 2007 et L du 25
 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire 2011-2012
@@ -1400,7 +1382,6 @@ b) préaviser les règlements internes de l'établissement;
 c) soutenir les professionnels de l'établissement, en particulier dans les tâches
 de prévention, d'éducation, de projets d'école et d'activités sportives et
 culturelles;
-
 57)
 
 Introduit par L du 25 juin 2008 (FO 2008 N° 33)
@@ -1491,8 +1472,7 @@ Introduit par L du 25 juin 2008 (FO 2008 N° 33)
 o
 Teneur selon L du 24 juin 1996 (FO 1996 N 49)
 63)
-o
-Teneur selon L du 24 juin 1996 (FO 1996 N 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 62)
 
 19
@@ -1571,7 +1551,7 @@ Art. 91 Sont abrogées toutes les dispositions contraires à la présente loi,
 notamment:
 a) la loi sur les communes, du 5 mars 1888, et ses modifications ultérieures;
 b) sous réserve de l'article 89 de la présente loi, les articles 104, 112, 148 et
-149 de la loi sur l'exercice des droits politiques, du 21 novembre 194465).
+149 de la loi sur l'exercice des droits politiques, du 21 novembre 1944 65).
 64)
 65)
 
@@ -1796,7 +1776,7 @@ Garanties financières .........................................................
 CHAPITRE 3
 Transactions immobilières
 Achats ........................................................................................
-Ventes .......................................................................................
+Ventes ........................................................................................
 Servitudes ..................................................................................
 Adjudication ...............................................................................
 Droits d'emption, de préemption et de réméré ............................
