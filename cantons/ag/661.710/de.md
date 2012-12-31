@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.710"
 title: "Dekret über Gebühren für Amtshandlungen der Gemeinden"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.710/versions/1091/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.710/versions/1605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/920"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über Gebühren für Amtshandlungen der Gemeinden \*
 
 (Gemeindegebührendekret, GGebD)
 
-Vom 28.10.1975 (Stand 01.07.2011)
+Vom 28.10.1975 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### § 3
 
-<sup>1</sup> Für die Prüfung der Rechnungen in Vormundschafts-, Beistandschafts- und Beiratschaftssachen wird eine Gebühr von 0,5 ‰ des Reinvermögens erhoben, sofern dieses mehr als Fr. 100'000.– beträgt.
+<sup>1</sup> … \*
 
 ###### § 4 \* …
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### § 6 \*
 
-<sup>1</sup> Für die Entgegennahme, Prüfung und Aufbewahrung des Inventars über das Kindesvermögen (Art. 318 Abs. 2 des Zivilgesetzbuches[^3] sowie für andere Fälle, bei welchen nur Rechenschaft über einen Vermögensbestand, nicht aber über die Verwaltung gegeben werden muss, wird eine Gebühr von 0,5 ‰ des Reinvermögens erhoben, sofern dieses mehr als Fr. 20'000.– beträgt.
+<sup>1</sup> … \*
 
 ###### § 7
 
@@ -88,7 +88,7 @@ beschliesst:
 
 ###### § 14
 
-<sup>1</sup> Für die Zustellung aussergerichtlicher Vorkehren, wie Kündigungen, Aufforderungen und Anzeigen, die auf amtlichem Wege durch die Betreibungsämter vorgenommen werden, findet sinngemäss die Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^4] Anwendung. \*
+<sup>1</sup> Für die Zustellung aussergerichtlicher Vorkehren, wie Kündigungen, Aufforderungen und Anzeigen, die auf amtlichem Wege durch die Betreibungsämter vorgenommen werden, findet sinngemäss die Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^3] Anwendung. \*
 
 - a) \* …
 - b) \* …
@@ -123,7 +123,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Dekret tritt acht Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
 
-<sup>2</sup> Der Gebührentarif für die Amtshandlungen der Gemeindebehörden, ihrer Beamten, Angestellten und Kommissionen vom 26. September 1967[^5] ist aufgehoben.
+<sup>2</sup> Der Gebührentarif für die Amtshandlungen der Gemeindebehörden, ihrer Beamten, Angestellten und Kommissionen vom 26. September 1967[^4] ist aufgehoben.
 
 Aarau, den 28. Oktober 1975
 
@@ -176,6 +176,8 @@ Bd. 9 S. 221
 | 03.05.2011 | 01.07.2011 | § 14 Abs. 1, lit. c) | aufgehoben | 2011/3-25 |
 | 03.05.2011 | 01.07.2011 | § 14 Abs. 1, lit. d) | aufgehoben | 2011/3-25 |
 | 03.05.2011 | 01.07.2011 | § 14 Abs. 2 | aufgehoben | 2011/3-25 |
+| 06.12.2011 | 01.01.2013 | § 3 Abs. 1 | aufgehoben | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 6 Abs. 1 | aufgehoben | 2012/6-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -188,9 +190,11 @@ Bd. 9 S. 221
 | § 1 | 16.11.1999 | 01.01.2000 | totalrevidiert | 1999 S. 374 |
 | § 2 Abs. 1 | 03.05.2011 | 01.07.2011 | geändert | 2011/3-25 |
 | § 2a | 03.05.2011 | 01.07.2011 | eingefügt | 2011/3-25 |
+| § 3 Abs. 1 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-04 |
 | § 4 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 398 |
 | § 5 | 06.12.1988 | 01.02.1989 | aufgehoben | Bd. 12 S. 733 |
 | § 6 | 06.12.1988 | 01.02.1989 | totalrevidiert | Bd. 12 S. 733 |
+| § 6 Abs. 1 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-04 |
 | § 7 Abs. 1 | 03.05.2011 | 01.07.2011 | geändert | 2011/3-25 |
 | § 8 | 24.11.2009 | 01.01.2010 | totalrevidiert | 2009 S. 501 |
 | § 9 | 11.11.1997 | 01.03.1998 | aufgehoben | 1997 S. 374 |
@@ -217,6 +221,5 @@ Bd. 9 S. 221
 
 [^1]: SAR 210.100
 [^2]: SAR 251.200
-[^3]: SR 210
-[^4]: SR 281.35
-[^5]: AGS Bd. 6 S. 685
+[^3]: SR 281.35
+[^4]: AGS Bd. 6 S. 685
