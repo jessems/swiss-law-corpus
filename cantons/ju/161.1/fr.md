@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "161.1"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/47094/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/47098/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8856"
 format: "pdf"
 ---
@@ -49,10 +49,10 @@ domiciliés depuis trente jours dans la commune.2)
 2
 
 Possèdent le droit de vote en matière bourgeoise tous les bourgeois et
-bourgeoises domiciliés dans la commune ou section de commune et qui ont
-le droit de vote en matière cantonale. Le règlement de la commune
-bourgeoise peut accorder le droit de vote à tous les bourgeois et bourgeoises
-jouissant des droits civiques et domiciliés hors de la commune.
+bourgeoises domiciliés dans la commune ou section de commune et qui ont le
+droit de vote en matière cantonale. Le règlement de la commune bourgeoise
+peut accorder le droit de vote à tous les bourgeois et bourgeoises jouissant
+des droits civiques et domiciliés hors de la commune.
 
 1
 
@@ -62,6 +62,7 @@ jouissant des droits civiques et domiciliés hors de la commune.
 Les gens du voyage ont le droit de vote en matière cantonale s’ils
 s’inscrivent dans le registre des électeurs de leur commune d’origine où ils
 exercent leur droit de vote.5)
+
 4
 
 Les Suisses de l'étranger sont électeurs en matière cantonale s'ils
@@ -71,8 +72,10 @@ de la loi fédérale sur les droits politiques des Suisses de l'étranger6) et p
 présente loi.7)
 5
 
-Les personnes interdites pour cause de maladie mentale ou de faiblesse
-d'esprit ne sont pas électeurs.
+Les personnes qui, en raison d'une incapacité durable de discernement,
+sont protégées par une curatelle de portée générale ou par un mandat pour
+cause d'inaptitude ne sont pas électeurs.36)
+
 Etrangers
 
 Art. 3 1 Les étrangers domiciliés en Suisse depuis dix ans et dans le Canton
@@ -81,11 +84,13 @@ depuis un an sont électeurs en matière cantonale.28)
 
 Les étrangers ne participent pas au scrutin touchant la matière
 constitutionnelle (art. 77, lettres a, b et f, de la Constitution cantonale).
+
 3
 
-Les étrangers domiciliés en Suisse depuis dix ans, dans le Canton depuis
-un an et dans la commune depuis trente jours sont électeurs en matière
+Les étrangers domiciliés en Suisse depuis dix ans, dans le Canton depuis un
+an et dans la commune depuis trente jours sont électeurs en matière
 communale.8)28)
+
 Registre des
 électeurs
 
@@ -97,6 +102,7 @@ Les électeurs sont enregistrés d'office lorsqu'ils réunissent les conditions
 légales. Ils sont également enregistrés s'ils établissent qu'ils réuniront ces
 conditions au jour du plus prochain scrutin. Nul ne peut être enregistré dans
 plus d'une commune.
+
 2bis
 
 Pour le vote des Suisses de l'étranger, un registre est tenu par chaque
@@ -111,13 +117,15 @@ Le registre des électeurs est public.
 
 Art. 5 1 La personne qui n'est pas enregistrée et qui estime qu'elle devrait
 l'être peut demander au préposé de compléter le registre.
+
+2
+
+161.1
+
 2
 
 La décision du préposé peut être attaquée dans les dix jours auprès du
 conseil communal. Celui-ci statue sans retard.
-2
-
-161.1
 3
 
 Tout électeur qui estime qu'une personne est enregistrée à tort peut
@@ -126,8 +134,8 @@ l'enregistrement est contesté est, si possible, mise en mesure de se défendre.
 Eligibilité
 
 Art. 6 1 Sont éligibles à toutes les fonctions publiques les Suisses, hommes
-et femmes, âgés de dix-huit ans, qui ne sont pas interdits pour cause de
-maladie mentale ou de faiblesse d'esprit.
+et femmes, âgés de dix-huit ans, qui ne sont pas protégés par une curatelle
+de portée générale ou par un mandat pour cause d'inaptitude.36)
 2
 
 Les personnes âgées de seize ans au moins peuvent siéger dans toutes les
@@ -165,18 +173,17 @@ Art. 13 1 La qualité d'électeur est établie par la présentation de la carte
 d'électeur.
 1bis
 
-2
-
 …13)
-
-Le droit de vote est exercé au moyen d'un bulletin officiel.
 
 3
 
 161.1
+2
 
 Fourniture du
 matériel de vote
+
+Le droit de vote est exercé au moyen d'un bulletin officiel.
 
 Art. 14 1 Les communes font parvenir à tous les électeurs de leur ressort, au
 moins dix jours avant celui du scrutin, leur carte d'électeur, ainsi que le ou les
@@ -185,10 +192,12 @@ bulletins officiels et, s'il s'agit d'un référendum, le texte soumis au vote.
 
 Des bulletins officiels sont mis à la disposition des électeurs dans les
 administrations communales et dans les locaux de vote.
+
 3
 
 L'Etat ou la commune prend en charge les frais d'impression et de
 distribution des bulletins officiels.7)
+
 3bis
 
 Lors d'élections selon le système proportionnel, l'alinéa 3 n'est applicable
@@ -204,6 +213,7 @@ qu'aux candidats ayant obtenu un nombre de suffrages équivalant à trois pour
 cent au moins du nombre des bulletins valables. Les frais d'impression et de
 distribution des bulletins des candidats n'ayant pas obtenu ce résultat sont à
 leur charge.14)28)
+
 4
 
 Les bulletins supplémentaires sont à la charge des personnes ou
@@ -228,15 +238,15 @@ former un bureau électoral.8)
 
 La participation au bureau électoral est un devoir auquel nul ne peut se
 soustraire sans justes motifs.
-3
-
-Le bureau électoral veille à la régularité du scrutin et procède au
-dépouillement.
 
 4
 
 161.1
 
+3
+
+Le bureau électoral veille à la régularité du scrutin et procède au
+dépouillement.
 Vote personnel à
 l’urne
 
@@ -289,14 +299,15 @@ Timbre
 Art. 20 Tous les bulletins doivent recevoir le timbre du bureau électoral avant
 d'être introduits dans l'urne.
 
+5
+
+161.1
+
 Bulletins nuls
 
 Art. 21 Sont nuls :
 a) les bulletins qui ne sont pas officiels;
 b) les bulletins qui ne portent pas le timbre du bureau électoral;
-5
-
-161.1
 c) lors d'un vote, les bulletins qui ne sont pas remplis à la main; lors d'une
 élection, les bulletins blancs qui ne sont pas remplis à la main et les
 bulletins imprimés qui sont modifiés autrement qu'à la main;
@@ -307,6 +318,7 @@ f) les bulletins qui portent des mentions étrangères au scrutin;
 g) …16)
 h) …34)
 SOUS-TITRE III : Autres dispositions
+
 Calendrier des
 élections
 
@@ -320,10 +332,12 @@ présidents et vice-présidents des assemblées a lieu le même jour, soit l'ava
 
 Le règlement de la commune bourgeoise fixe le calendrier des élections
 bourgeoises.
+
 4
 
 L'élection des conseillers aux Etats a lieu le même jour que celle du Conseil
 national.
+
 Commencement
 de la
 législature33)
@@ -339,20 +353,21 @@ Le Gouvernement se constitue le lendemain.
 
 Les autres autorités se constituent dans les quinze premiers jours de l'année
 civile qui suit le jour de l'élection.
+
 4
 
 Les charges des anciennes autorités prennent fin la veille de la séance
 constitutive des nouvelles autorités.
-5
-
-L'autorité de recours peut, au besoin, prolonger la période de fonction des
-anciennes autorités en cas de recours dirigé contre l'élection des nouvelles
-autorités.
 
 6
 
 161.1
 
+5
+
+L'autorité de recours peut, au besoin, prolonger la période de fonction des
+anciennes autorités en cas de recours dirigé contre l'élection des nouvelles
+autorités.
 Organisation des
 scrutins
 
@@ -408,13 +423,12 @@ consécutivement.
 
 En cas d'accession à la fonction de suppléant en cours de législature, la
 période n'est pas prise en considération.
-3
-
-Toute période entamée est réputée complète.
-
 7
 
 161.1
+3
+
+Toute période entamée est réputée complète.
 
 4
 
@@ -474,6 +488,7 @@ Chaque liste doit porter la signature manuscrite d'au moins trente électeurs
 domiciliés dans le district, dont deux mandataires et un suppléant; si ceux-ci
 ne sont pas désignés, sont considérés comme tels les électeurs dont le nom
 figure en tête de liste.8)
+
 6
 
 Un électeur ne peut apposer sa signature sur plus d'une liste.
@@ -635,8 +650,7 @@ celui-ci refuse de siéger, le suivant prend sa place.
 
 S'il ne reste aucun candidat, la majorité des électeurs qui ont signé la liste
 peuvent désigner un candidat supplémentaire, qui est élu sans vote; faute de
-désignation dans le délai imparti, on procède à une élection
-complémentaire.8)
+désignation dans le délai imparti, on procède à une élection complémentaire.8)
 Election
 complémentaire
 
@@ -669,10 +683,12 @@ plénières.
 
 Les suppléants ont les mêmes droits et obligations que les titulaires. Ils
 peuvent être désignés pour représenter leur groupe dans les commissions.
+
 4
 
 Toutefois, ils ne peuvent être ni président du Parlement, ni vice-président, ni
 scrutateur.18)
+
 Listes
 
 Art. 48 Il sera établi une seule liste pour l'élection des députés et des
@@ -787,6 +803,7 @@ Art. 59 1 Chaque électeur dispose de cinq suffrages.
 
 Il ne peut donner ses suffrages qu'à des candidats et n'en peut donner qu'un
 à chaque candidat.
+
 3
 
 Les candidats en surnombre sont annulés comme suit :
@@ -812,11 +829,13 @@ supérieur à la moitié du nombre des bulletins valables (majorité absolue).
 
 Si plus de cinq candidats ont obtenu la majorité absolue, sont élus ceux
 d'entre eux qui ont obtenu le plus grand nombre de suffrages.
+
 3
 
 En cas d'égalité des suffrages pour le dernier siège, une élection
 complémentaire départage les candidats ayant obtenu le même nombre de
 suffrages.
+
 Ballottage
 
 Art. 62 1 Si moins de cinq candidats ont obtenu la majorité absolue (ballottage),
@@ -825,6 +844,7 @@ il est procédé à un second tour de scrutin pour les sièges qui restent à po
 
 Le second tour du scrutin a lieu le troisième dimanche après le premier
 tour.15)
+
 Candidatures
 pour le second
 tour
@@ -928,8 +948,9 @@ plus tard le lundi de la sixième semaine qui précède l'élection, à 18 heure
 
 Chaque liste doit porter la signature manuscrite du ou des candidats et celle
 d'au moins cinquante électeurs domiciliés dans le Canton, dont deux
-mandataires et un suppléant; si ceux-ci ne sont pas désignés, sont
-considérés comme tels les électeurs dont le nom figure en tête de liste.8)
+mandataires et un suppléant; si ceux-ci ne sont pas désignés, sont considérés
+comme tels les électeurs dont le nom figure en tête de liste.8)
+
 3
 
 La candidature, une fois signée, ne peut plus être déclinée.
@@ -1034,11 +1055,13 @@ proportionnelle.
 
 Sous réserve de l'article 82a, les dispositions qui régissent l'élection du
 Parlement sont applicables par analogie.7)
+
 3
 
 Le règlement d'organisation peut prévoir la possibilité de supprimer le cumul
 des candidats; il peut aussi prévoir l’élection de suppléants pour le conseil
 général.
+
 Listes,
 corrections et
 compléments
@@ -1050,6 +1073,7 @@ plus tard le lundi de la sixième semaine qui précède l'élection, à 18 heure
 Les personnes qui déclinent leur candidature le font savoir au conseil
 communal au plus tard le vendredi de la sixième semaine qui précède
 l'élection, à 18 heures.33)
+
 3
 
 Les mandataires de la liste la corrigent, ou la complètent s'il y a lieu, au plus
@@ -1160,6 +1184,7 @@ Art. 87 1 Les signatures doivent être attestées par l'administration communale
 L'attestation n'est pas donnée lorsque le signataire ne peut pas être identifié
 ou lorsqu'il n'est pas inscrit dans le registre des électeurs de la commune
 politique qui est indiquée sur la liste de signatures.
+
 Signatures nulles
 
 Art. 88 Sont nulles :
@@ -1178,6 +1203,7 @@ en la forme; si elle l'est, il la soumet sans retard au Parlement.8)
 
 Le Parlement constate si l'initiative est valable au fond, après avoir pris
 contact avec les représentants du comité d'initiative.
+
 Traitement de
 l’initiative
 a) En général
@@ -1189,6 +1215,7 @@ Gouvernement.
 
 Le Parlement doit traiter l’initiative dans les deux ans qui suivent le jour où il
 l'a déclarée valide.28)
+
 3
 
 Avant de traiter l'initiative, il entend les représentants du comité d'initiative.28)
@@ -1288,6 +1315,7 @@ suivent le vote populaire.
 Les normes constitutionnelles ou légales consécutives à une initiative
 conçue en termes généraux ou à un contre-projet sont adoptées selon la
 procédure législative ordinaire applicable à ces normes.
+
 Initiative rédigée
 de toutes pièces
 ou contre-projet
@@ -1318,6 +1346,7 @@ valide par le Parlement, si celui-ci ne l'a pas traitée dans ce délai.
 
 Le retrait est décidé par le comité d'initiative statuant à la majorité de ses
 membres.
+
 Information
 
 Art. 928) Un message explicatif du Gouvernement est adressé aux électeurs;
@@ -1409,6 +1438,7 @@ communal, par l'assemblée communale ou par le conseil général.
 
 En cas de demande de référendum, la décision de la commune est prise par
 l'assemblée communale ou par le conseil général.
+
 Retrait d’une
 initiative
 
@@ -1420,6 +1450,7 @@ ou par le conseil général.
 
 Le délai prescrit pour le retrait d'une initiative populaire vaut pour le retrait
 d'une initiative de communes.
+
 TITRE XIV : Initiative populaire dans les communes
 Principe
 
@@ -1437,6 +1468,7 @@ communal, après avoir constaté que l'initiative est valable en la forme, la so
 
 L'initiative doit contenir un texte formulé. L'assemblée communale se
 prononce également sur d'éventuels contre-projets.
+
 Communes à
 conseil général
 
@@ -1451,12 +1483,13 @@ L'initiative peut contenir un texte formulé. Dans ce cas, le conseil général
 doit, dans le délai d'un an, l'approuver sans modification ou le soumettre au
 vote populaire en lui opposant, s'il le juge opportun, un contre-projet.
 L'électeur peut alors voter pour l'un et pour l'autre.
+
 3
 
 Si l'initiative ne contient qu'une proposition générale, les dispositions sur
 l'initiative populaire cantonale sont applicables par analogie. Le conseil
-général a un an pour se déterminer et, dans le cas où les électeurs
-acceptent l'initiative ou un contre-projet, un an pour y satisfaire.
+général a un an pour se déterminer et, dans le cas où les électeurs acceptent
+l'initiative ou un contre-projet, un an pour y satisfaire.
 
 24
 
@@ -1747,13 +1780,18 @@ Nouvelle teneur selon le ch. l de la loi du 1er septembre 2010, en vigueur depui
 34)
 Abrogé(e) par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le 1er décembre
 2010
-35)
-Titre introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le
-1er décembre 2010
 2)
 
 29
 
 161.1
+35)
+
+Titre introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le
+1er décembre 2010
+36)
+Nouvelle teneur selon le ch. IV de la loi du 23 mai 2012 portant modification des actes
+législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
+l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 
 30
