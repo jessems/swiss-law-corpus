@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2011-12-10"
-source: "https://bgs.zg.ch/api/de/texts_of_law/512.1/versions/721/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/512.1/versions/1132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19802"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Polizeigesetz
 
-Vom 30. November 2006 (Stand 10. Dezember 2011)
+Vom 30. November 2006 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -230,7 +230,7 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 <sup>4</sup> Die Polizei nimmt der gewaltbereiten Person die Schlüssel zur Wohnung ab und händigt sie der gefährdeten Person aus.
 
-<sup>5</sup> Kommen vormundschaftliche Massnahmen in Betracht, meldet die Polizei die verfügte Massnahme umgehend der Vormundschaftsbehörde.
+<sup>5</sup> Kommen Massnahmen des Kindes- oder Erwachsenenschutzes in Betracht oder sind Kinder betroffen, meldet die Polizei die verfügte Massnahme der Kindes- und Erwachsenenschutzbehörde. \*
 
 ### 2.2.3. Durchsuchung von Personen
 
@@ -495,6 +495,7 @@ GS 29, 11
 | 29.09.2011 | 10.12.2011 | § 16 Abs. 2 | eingefügt | GS 31, 329 |
 | 29.09.2011 | 10.12.2011 | § 16 Abs. 3 | eingefügt | GS 31, 329 |
 | 29.09.2011 | 10.12.2011 | § 45 Abs. 2 | geändert | GS 31, 329 |
+| 26.01.2012 | 01.01.2013 | § 18 Abs. 5 | geändert | GS 31, 441 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -514,6 +515,7 @@ GS 29, 11
 | § 16 Abs. 1, f) | 29.09.2011 | 10.12.2011 | eingefügt | GS 31, 329 |
 | § 16 Abs. 2 | 29.09.2011 | 10.12.2011 | eingefügt | GS 31, 329 |
 | § 16 Abs. 3 | 29.09.2011 | 10.12.2011 | eingefügt | GS 31, 329 |
+| § 18 Abs. 5 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
 | § 43 Abs. 4 | 07.07.2011 | 07.09.2011 | eingefügt | GS 31, 249 |
 | § 45 Abs. 2 | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
 
