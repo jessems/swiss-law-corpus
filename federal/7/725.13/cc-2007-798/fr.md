@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/798"
 title: "Loi fédérale du 6 octobre 2006 sur le fonds d'infrastructure pour le trafic d'agglomération, le réseau des routes nationales de même que pour les routes principales dans les régions de montagne et les régions périphériques (Loi sur le fonds d'infrastructure, LFInfr)"
 short: "LFInfr"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20110701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ sur le fonds d’infrastructure pour le trafic d’agglomération,
 le réseau des routes nationales de même que pour les routes principales
 dans les régions de montagne et les régions périphériques
 (Loi sur le fonds d’infrastructure, LFInfr)
-du 6 octobre 2006 (Etat le 1er juillet 2011)
+du 6 octobre 2006 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 86, al. 3, et 173, al. 2, de la Constitution (Cst.)1,
@@ -75,7 +75,7 @@ RS 101
 FF 2006 753
 3
 Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le
-1er juillet 2011 (RO 2011 1753; FF 2010 3099 3111).
+1er juil. 2011 (RO 2011 1753; FF 2010 3099 3111).
 
 1
 
@@ -84,16 +84,18 @@ Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le
 Travaux publics
 
 c.4 chaque année par une partie des produits nets prévus à l’art. 86, al. 3, Cst. et
-alloués par l’Assemblée fédérale dans le budget.
+alloués par l’Assemblée fédérale dans le budget;
+d.5 par le produit de la sanction prévue à l’art. 13 de la loi du 23 décembre 2011
+sur le CO26.
 2 Les versements prévus à l’al. 1, let. a et b, sont exclusivement destinés au finance-
 
 ment des tâches prévues à l’art. 1, al. 2, let. a, b et d. Les versements annuels prévus
 à l’al. 1, let. c, sont destinés au financement des tâches prévues à l’art. 1, al. 2,
-let. c.5
+let. c.7
 3 Les versements au fonds d’infrastructure sont définis de manière à ce que les
 
 tâches financées par le fonds et les autres tâches prévues à l’art. 86, al. 3, Cst. disposent de moyens suffisants.
-Art. 36
+Art. 38
 
 Crédit d’ensemble
 
@@ -137,27 +139,31 @@ Achèvement du réseau des routes nationales
 1 Le réseau des routes nationales doit être achevé pour l’essentiel d’ici à 2015. Le
 
 Conseil fédéral peut prolonger ce délai dans des cas dûment motivés.
-2 L’Assemblée fédérale alloue les moyens nécessaires à l’achèvement du réseau des
-
-routes nationales pour l’entrée en vigueur de la présente loi.
-
 4
 5
 6
+7
+8
 
 2
 
-Introduite par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er juillet 2011
+Introduite par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er juil. 2011
 (RO 2011 1753; FF 2010 3099 3111).
+Introduite par l’art. 47 de la LF du 23 déc. 2011 sur la réduction des émissions de CO2, en
+vigueur depuis le 1er janv. 2013 (RO 2012 6989; FF 2009 6723, 2010 885).
+RS 641.71
 Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le
-1er juillet 2011 (RO 2011 1753; FF 2010 3099 3111).
+1er juil. 2011 (RO 2011 1753; FF 2010 3099 3111).
 RO 2008 1889
 
 Loi sur le fonds d'infrastructure
 
-Art. 6
-
 725.13
+
+2 L’Assemblée fédérale alloue les moyens nécessaires à l’achèvement du réseau des
+
+routes nationales pour l’entrée en vigueur de la présente loi.
+Art. 6
 
 Elimination des goulets d’étranglement du réseau des
 routes nationales
@@ -188,7 +194,7 @@ la mise en œuvre du projet n’a pas commencé à la fin de 2008.
 2 Au surplus, l’aide accordée au trafic d’agglomération est régie par les art. 17a à
 
 17d de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les
-huiles minérales à affectation obligatoire7.
+huiles minérales à affectation obligatoire9.
 3 Au plus tard deux ans après l’entrée en vigueur de la présente loi, le Conseil fédé-
 
 ral soumet à l’Assemblée fédérale un programme de cofinancement de projets
@@ -212,8 +218,7 @@ autorisées pour autant qu’elles génèrent une plus-value pour une ville ou u
 
 mies significatives en matière d’infrastructure, les contributions peuvent également
 servir à couvrir les frais supplémentaires de ce matériel.
-
-7
+9
 
 RS 725.116.2
 
@@ -241,7 +246,7 @@ Art. 9
 Endettement et intérêts
 
 1 Le fonds ne doit pas s’endetter.
-2 Les créances envers la Confédération ne portent pas intérêt.8
+2 Les créances envers la Confédération ne portent pas intérêt.10
 
 Art. 10
 
@@ -271,13 +276,13 @@ b.
 en tant que charges:
 1. les sommes prélevées pour le financement des tâches prévues à l’art. 1,
 al. 2,
-2. la réévaluation des routes nationales en construction et des prêts affectés à des projets ferroviaires dans le cadre du trafic d’agglomération.9
+2. la réévaluation des routes nationales en construction et des prêts affectés à des projets ferroviaires dans le cadre du trafic d’agglomération.11
 
 3 Le bilan présente:
 
-8
-9
 10
+11
+12
 
 4
 
@@ -287,7 +292,7 @@ a.
 
 b.
 
-au passif: les fonds étrangers et les fonds propres.10
+au passif: les fonds étrangers et les fonds propres.12
 
 Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
@@ -332,11 +337,11 @@ montagne et les régions périphériques. L’art. 8 est applicable.
 
 celle-ci n’est que partielle, le financement sera assuré par le fonds d’infrastructure.
 Le Conseil fédéral peut augmenter le crédit d’ensemble prévu à l’art. 3 de la somme
-correspondante.11
+correspondante.13
 3 A l’entrée en vigueur de la loi du 6 octobre 2006 concernant l’adoption et la modi-
 
 fication d’actes dans le cadre de la péréquation financière et de la répartition des
-tâches entre la Confédération et les cantons (RPT)12, le Conseil fédéral calcule les
+tâches entre la Confédération et les cantons (RPT)14, le Conseil fédéral calcule les
 montants globaux affectés aux routes principales en accordant au facteur de
 l’altitude et du caractère de route de montagne un poids quatre fois plus élevé
 qu’aux autres facteurs.
@@ -352,8 +357,8 @@ Les moyens du fonds d’infrastructure peuvent servir à financer des investisse
 destinés aux infrastructures ferroviaires pour le trafic d’agglomération, conformément à l’art. 7, al. 1, et réalisés avant l’entrée en vigueur de la loi. Ces montants sont
 imputés au financement prévu par la Confédération.
 
-11
-12
+13
+14
 
 RO 2008 1889
 Cette loi entre en vigueur le 1er janv. 2008 (RO 2007 5779 5817).
@@ -372,8 +377,8 @@ Art. 17
 
 Coordination de l’entrée en vigueur
 
-Si la RPT13 n’entre pas en vigueur au plus tard avec la présente loi, celle-ci entre en
-vigueur avec les nouvelles dispositions de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire14 telles
+Si la RPT15 n’entre pas en vigueur au plus tard avec la présente loi, celle-ci entre en
+vigueur avec les nouvelles dispositions de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire16 telles
 qu’elles figurent dans l’annexe.
 Art. 18
 
@@ -382,11 +387,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200815
+Date de l’entrée en vigueur: 1er janvier 200817
 
-13
-14
 15
+16
+17
 
 6
 
@@ -401,11 +406,11 @@ Annexe
 (art. 17)
 
 Modification du droit en vigueur
-...16
+...18
 
-16
+18
 
-La modification peut être consultée au RO 2007 6017.
+La mod. peut être consultée au RO 2007 6017.
 
 7
 

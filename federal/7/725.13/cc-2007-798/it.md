@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/798"
 title: "Legge federale del 6 ottobre 2006 concernente il fondo infrastrutturale per il traffico d'agglomerato, la rete delle strade nazionali, nonché le strade principali nelle regioni di montagna e nelle regioni periferiche (Legge sul fondo infrastrutturale, LFIT)"
 short: "LFIT"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20110701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ d’agglomerato, la rete delle strade nazionali,
 nonché le strade principali nelle regioni di montagna
 e nelle regioni periferiche
 (Legge sul fondo infrastrutturale, LFIT)
-del 6 ottobre 2006 (Stato 1° luglio 2011)
+del 6 ottobre 2006 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 86 capoverso 3 e 173 capoverso 2 della Costituzione federale
@@ -83,12 +83,14 @@ b.3 mediante il trasferimento di 850 milioni di franchi dagli accantonamenti per
 il finanziamento speciale del traffico stradale, quale versamento unico nel
 2011;
 c.4 mediante una quota del prodotto netto secondo l’articolo 86 capoverso 3
-Cost. assegnata annualmente dall’Assemblea federale nell’ambito del preventivo.
+Cost. assegnata annualmente dall’Assemblea federale nell’ambito del preventivo;
+d.5 mediante il provento della sanzione di cui all’articolo 13 della legge del
+23 dicembre 20116 sul CO2.
 2 I versamenti di cui al capoverso 1 lettere a e b sono destinati esclusivamente al
 
 finanziamento dei compiti di cui all’articolo 1 capoverso 2 lettere a, b e d. I compiti
 di cui all’articolo 1 capoverso 2 lettera c sono finanziati mediante i versamenti annui
-secondo il capoverso 1 lettera c.5
+secondo il capoverso 1 lettera c.7
 3 I versamenti al fondo infrastrutturale sono stabiliti in modo che per i compiti
 
 finanziati dal fondo e gli altri compiti previsti nell’articolo 86 capoverso 3 Cost.
@@ -112,6 +114,8 @@ rispettoso dell’ambiente la mobilità necessaria a una società e un’economi
 3
 4
 5
+6
+7
 
 2
 
@@ -127,6 +131,20 @@ c.
 
 tenga conto della capacità di finanziamento a lungo termine e della situazione finanziaria dell’ente pubblico;
 
+Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° lug. 2011
+(RU 2011 1753; FF 2010 2973 2985).
+Introdotta dal n. I della LF del 1° ott. 2010, in vigore dal 1° lug. 2011 (RU 2011 1753;
+FF 2010 2973 2985).
+Introdotta dall’art 47 della LF del 23 dic. 2011 sulla riduzione delle emissioni di CO2, in
+vigore dal 1° gen. 2013 (RU 2012 6989; FF 2009 6467 2010 855).
+RS 641.71
+Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° lug. 2011
+(RU 2011 1753; FF 2010 2973 2985).
+
+Legge sul fondo infrastrutturale
+
+725.13
+
 d.
 
 includa il coordinamento con lo sviluppo degli insediamenti e la protezione
@@ -136,18 +154,7 @@ e.
 
 miri a tener conto in modo adeguato di tutte le parti del Paese.
 
-Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° lug. 2011
-(RU 2011 1753; FF 2010 2973 2985).
-Introdotta dal n. I della LF del 1° ott. 2010, in vigore dal 1° lug. 2011 (RU 2011 1753;
-FF 2010 2973 2985).
-Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° lug. 2011
-(RU 2011 1753; FF 2010 2973 2985).
-
-Legge sul fondo infrastrutturale
-
 Art. 5
-
-725.13
 
 Completamento della rete delle strade nazionali
 
@@ -182,7 +189,7 @@ in vigore della presente legge. Il diritto a tali fondi si estingue se l’esecu
 progetto di costruzione non è iniziata entro la fine del 2008.
 2 Il traffico d’agglomerato è inoltre sostenuto conformemente agli articoli 17a–17d
 
-della legge federale del 22 marzo 19856 concernente l’utilizzazione dell’imposta
+della legge federale del 22 marzo 19858 concernente l’utilizzazione dell’imposta
 sugli oli minerali a destinazione vincolata.
 3 Il Consiglio federale sottopone all’Assemblea federale, al più tardi due anni dopo
 
@@ -194,13 +201,8 @@ stato di realizzazione del programma e chiede di liberare i fondi per il periodo
 
 in un agglomerato sono concessi se tali infrastrutture comportano un miglioramento
 del traffico d’agglomerato.
-6 Gli investimenti per le infrastrutture ferroviarie destinate al traffico d’agglomerato
 
-sono in linea di massima finanziati con gli strumenti previsti dalla legislazione sulle
-ferrovie. Contributi ai sensi della presente legge sono tuttavia ammessi se generano
-un plusvalore per una città o un agglomerato e consentono di decongestionare direttamente il traffico stradale.
-
-6
+8
 
 RS 725.116.2
 
@@ -210,6 +212,11 @@ RS 725.116.2
 
 Lavori pubblici
 
+6 Gli investimenti per le infrastrutture ferroviarie destinate al traffico d’agglomerato
+
+sono in linea di massima finanziati con gli strumenti previsti dalla legislazione sulle
+ferrovie. Contributi ai sensi della presente legge sono tuttavia ammessi se generano
+un plusvalore per una città o un agglomerato e consentono di decongestionare direttamente il traffico stradale.
 7 Se l’utilizzazione di materiale rotabile speciale permette di realizzare considerevoli
 
 risparmi nell’infrastruttura, contributi possono essere versati anche per coprire i
@@ -228,7 +235,7 @@ Art. 9
 Indebitamento e remunerazione
 
 1 Il fondo non può indebitarsi.
-2 I crediti nei confronti della Confederazione non sono remunerati.7
+2 I crediti nei confronti della Confederazione non sono remunerati.9
 
 Art. 10
 
@@ -243,6 +250,10 @@ Contabilità del fondo
 1 La contabilità del fondo si compone del conto economico e del bilancio.
 2 Il conto economico contempla:
 
+9
+
+4
+
 a.
 
 come ricavi;
@@ -256,15 +267,20 @@ b.
 
 come spese:
 1. i prelievi per il finanziamento dei compiti di cui all’articolo 1 capoverso 2,
-2. la rettificazione di valore delle strade nazionali in costruzione e dei
-mutui per progetti ferroviari concernenti il traffico negli agglomerati.8
+
+Nuovo testo giusta il n. 4 dell’all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+
+Legge sul fondo infrastrutturale
+
+2.
+
+725.13
+
+la rettificazione di valore delle strade nazionali in costruzione e dei
+mutui per progetti ferroviari concernenti il traffico negli agglomerati.10
 
 3 Il bilancio contempla:
-
-7
-8
-
-4
 
 a.
 
@@ -272,18 +288,9 @@ tra gli attivi: la sostanza circolante e la sostanza fissa;
 
 b.
 
-tra i passivi: il capitale di terzi e il capitale proprio.9
-
-Nuovo testo giusta il n. 4 dell'all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5003; FF 2009 6281).
-Nuovo testo giusta il n. 4 dell'all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5003; FF 2009 6281).
-
-Legge sul fondo infrastrutturale
+tra i passivi: il capitale di terzi e il capitale proprio.11
 
 Art. 12
-
-725.13
 
 Approvazione della contabilità e pianificazione finanziaria
 
@@ -314,7 +321,7 @@ montagna e nelle regioni periferiche. È applicabile l’articolo 8.
 2 Se dal 2008 la TTPCP non viene aumentata o viene aumentata solo parzialmente, i
 mezzi mancanti sono versati dal fondo infrastrutturale. Il Consiglio federale può
 aumentare di conseguenza il credito complessivo di cui all’articolo 3.
-3 A partire dall’entrata in vigore della legge federale del 6 ottobre 200610 che emana
+3 A partire dall’entrata in vigore della legge federale del 6 ottobre 200612 che emana
 
 e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e
 della ripartizione dei compiti tra Confederazione e Cantoni (NPC), nel calcolo dei
@@ -324,26 +331,28 @@ fattori.
 4 Il mantenimento del sostrato qualitativo dell’infrastruttura ferroviaria nelle regioni
 
 di montagna e nelle regioni periferiche è garantito con gli strumenti di finanziamento previsti dalla legislazione sulle ferrovie.
-Art. 15
-
-Finanziamento degli investimenti già effettuati
-
-I mezzi del fondo infrastrutturale possono servire a finanziare gli investimenti per le
-infrastrutture ferroviarie destinate al traffico d’agglomerato conformemente all’articolo 7 capoverso 1, effettuati prima dell’entrata in vigore della presente legge. Questi contributi sono computati nel finanziamento previsto dalla Confederazione.
-
-9
 10
+11
+12
 
-Nuovo testo giusta il n. 4 dell'all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. 4 dell’all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5003; FF 2009 6281).
 Entra in vigore il 1° gen. 2008 (RU 2007 5779).
 
 5
 
 725.13
-Art. 16
+Art. 15
 
 Lavori pubblici
+
+Finanziamento degli investimenti già effettuati
+
+I mezzi del fondo infrastrutturale possono servire a finanziare gli investimenti per le
+infrastrutture ferroviarie destinate al traffico d’agglomerato conformemente all’articolo 7 capoverso 1, effettuati prima dell’entrata in vigore della presente legge. Questi contributi sono computati nel finanziamento previsto dalla Confederazione.
+Art. 16
 
 Esecuzione
 
@@ -352,9 +361,9 @@ Art. 17
 
 Coordinamento con l’entrata in vigore della NPC
 
-Se la NPC11 non entra in vigore al più tardi contemporaneamente alla presente
+Se la NPC13 non entra in vigore al più tardi contemporaneamente alla presente
 legge, con l’entrata in vigore di quest’ultima sono messe in vigore conformemente
-all’allegato le nuove disposizioni della legge federale del 22 marzo 198512 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata.
+all’allegato le nuove disposizioni della legge federale del 22 marzo 198514 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata.
 Art. 18
 
 Referendum ed entrata in vigore
@@ -362,11 +371,11 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 200813
+Data dell'entrata in vigore: 1° gennaio 200815
 
-11
-12
 13
+14
+15
 
 6
 
@@ -381,11 +390,11 @@ Allegato
 (art. 17)
 
 Modifica del diritto vigente
-...14
+...16
 
-14
+16
 
-La modifica può essere consultata alla RU 2007 6017.
+La mod. può essere consultata alla RU 2007 6017.
 
 7
 

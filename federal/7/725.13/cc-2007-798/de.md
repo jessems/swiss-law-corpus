@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/798"
 title: "Bundesgesetz vom 6. Oktober 2006 über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen (Infrastrukturfondsgesetz, IFG)"
 short: "IFG"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20110701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 Agglomerationsverkehr, das Nationalstrassennetz
 sowie Hauptstrassen in Berggebieten und Randregionen
 (Infrastrukturfondsgesetz, IFG)
-vom 6. Oktober 2006 (Stand am 1. Juli 2011)
+vom 6. Oktober 2006 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 86 Absatz 3 und 173 Absatz 2 der Bundesverfassung (BV)1,
@@ -79,12 +79,14 @@ Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Juli 2011
 Öffentliche Werke
 
 c.4 jährlich mit dem Voranschlag aus einem von der Bundesversammlung
-zugewiesenen Teil der Reinerträge nach Artikel 86 Absatz 3 der BV.
+zugewiesenen Teil der Reinerträge nach Artikel 86 Absatz 3 der BV;
+d.5 mit dem Ertrag aus der Sanktion nach Artikel 13 des CO2-Gesetzes vom
+23. Dezember 20116.
 2 Die Einlagen nach Absatz 1 Buchstaben a und b sind ausschliesslich zur Finan-
 
 zierung der Aufgaben nach Artikel 1 Absatz 2 Buchstaben a, b und d bestimmt. Die
 Aufgaben nach Artikel 1 Absatz 2 Buchstabe c werden mit den jährlichen Einlagen
-nach Absatz 1 Buchstabe c finanziert.5
+nach Absatz 1 Buchstabe c finanziert.7
 3 Die Einlagen in den Infrastrukturfonds sind so festzulegen, dass sowohl die über
 
 den Fonds finanzierten Aufgaben wie auch die übrigen Aufgaben nach Artikel 86
@@ -137,25 +139,29 @@ Fertigstellung des Nationalstrassennetzes
 Nationalstrassennetz soll bis 2015 weitgehend fertig gestellt werden. In
 begründeten Fällen kann die Frist verlängert werden.
 
-2 Die Bundesversammlung gibt auf den Zeitpunkt des Inkrafttretens dieses Gesetzes
-
-die Mittel für die Fertigstellung des Nationalstrassennetzes frei.
-
 4
 5
+6
+7
 
 2
 
 Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Juli 2011
 (AS 2011 1753; BBl 2010 3419 3431).
+Eingefügt durch Art. 47 des CO2-Gesetzes vom 23. Dez. 2011, in Kraft seit 1. Jan. 2013
+(AS 2012 6989; BBl 2009 7433, 2010 973).
+SR 641.71
 Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Juli 2011
 (AS 2011 1753; BBl 2010 3419 3431).
 
 Infrastrukturfondsgesetz
 
-Art. 6
-
 725.13
+
+2 Die Bundesversammlung gibt auf den Zeitpunkt des Inkrafttretens dieses Gesetzes
+
+die Mittel für die Fertigstellung des Nationalstrassennetzes frei.
+Art. 6
 
 Beseitigung von Engpässen im Nationalstrassennetz
 
@@ -182,7 +188,7 @@ Gesetzes die Mittel dafür frei. Der Anspruch auf die Mittel erlischt, wenn mit 
 Ausführung des Bauvorhabens nicht bis Ende 2008 begonnen wird.
 2 Im Übrigen richtet sich die Unterstützung des Agglomerationsverkehrs nach den
 
-Artikeln 17a–17d des Bundesgesetzes vom 22. März 19856 über die Verwendung
+Artikeln 17a–17d des Bundesgesetzes vom 22. März 19858 über die Verwendung
 der zweckgebundenen Mineralölsteuer.
 3 Der Bundesrat unterbreitet der Bundesversammlung spätestens zwei Jahre nach
 
@@ -206,7 +212,7 @@ eine Stadt oder Agglomeration führen und die Strasse unmittelbar entlasten.
 eingespart werden, können auch Beiträge an die entsprechenden Mehrkosten des
 Rollmaterials geleistet werden.
 
-6
+8
 
 SR 725.116.2
 
@@ -229,7 +235,7 @@ Art. 9
 Verschuldung und Verzinsung
 
 1 Der Fonds darf sich nicht verschulden.
-2 Die Forderungen gegenüber dem Bund werden nicht verzinst.7
+2 Die Forderungen gegenüber dem Bund werden nicht verzinst.9
 
 Art. 10
 
@@ -259,13 +265,13 @@ als Aufwand:
 1. die Entnahmen für die Finanzierung der Aufgaben nach Artikel 1
 Absatz 2,
 2. die Wertberichtigung der Nationalstrassen im Bau und der Darlehen für
-Schienenprojekte des Agglomerationsverkehrs.8
+Schienenprojekte des Agglomerationsverkehrs.10
 
 3 Die Bilanz weist aus:
 
-7
-8
 9
+10
+11
 
 4
 
@@ -275,7 +281,7 @@ unter den Aktiven: das Umlauf- und das Anlagevermögen;
 
 b.
 
-unter den Passiven: das Fremd- und das Eigenkapital.9
+unter den Passiven: das Fremd- und das Eigenkapital.11
 
 Fassung gemäss Anhang Ziff. 4 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5003; BBl 2009 7207).
@@ -319,7 +325,7 @@ die Vorgaben von Artikel 8.
 
 Mittel aus dem Infrastrukturfonds finanziert. Der Bundesrat kann den Gesamtkredit
 nach Artikel 3 entsprechend erhöhen.
-3 Ab Inkrafttreten des Bundesgesetzes vom 6. Oktober 200610 über die Schaffung
+3 Ab Inkrafttreten des Bundesgesetzes vom 6. Oktober 200612 über die Schaffung
 und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der
 Aufgabenteilung zwischen Bund und Kantonen (NFA) gewichtet der Bundesrat bei
 der Bemessung der Globalbeiträge für Hauptstrassen den Faktor Höhenlage und
@@ -339,7 +345,7 @@ Vollzug
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-10
+12
 
 Dieses BG tritt am 1. Jan. 2008 in Kraft (AS 2007 5779).
 
@@ -352,8 +358,8 @@ Art. 17
 
 Koordination des Inkrafttretens
 
-Tritt die NFA11 nicht spätestens mit diesem Gesetz in Kraft, werden mit Inkrafttreten dieses Gesetzes die neuen Bestimmungen des Bundesgesetzes vom 22. März
-198512 über die Verwendung der zweckgebundenen Mineralölsteuer gemäss Anhang
+Tritt die NFA13 nicht spätestens mit diesem Gesetz in Kraft, werden mit Inkrafttreten dieses Gesetzes die neuen Bestimmungen des Bundesgesetzes vom 22. März
+198514 über die Verwendung der zweckgebundenen Mineralölsteuer gemäss Anhang
 in Kraft gesetzt.
 Art. 18
 
@@ -362,11 +368,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200813
+Datum des Inkrafttretens: 1. Januar 200815
 
-11
-12
 13
+14
+15
 
 6
 
@@ -381,9 +387,9 @@ Anhang
 (Art. 17)
 
 Änderung bisherigen Rechts
-…14
+…16
 
-14
+16
 
 Die Änderung kann unter AS 2007 6017 konsultiert werden.
 
