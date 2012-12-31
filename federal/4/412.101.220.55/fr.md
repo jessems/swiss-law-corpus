@@ -4,21 +4,21 @@ sr: "412.101.220.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/27"
 title: "Ordonnance du SEFRI du 15 juin 2007 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage d'agente de train/agent de train et du programme d'enseignement professionnel correspondant"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/27/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-27-20100101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/27/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-27-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
+Ordonnance du SEFRI
 
 412.101.220.55
 
 d’abrogation du règlement d’apprentissage et
 d’examen de fin d’apprentissage d’agente de train/agent de train et
 du programme d’enseignement professionnel correspondant
-du 15 juin 2007 (Etat le 1er janvier 2010)
+du 15 juin 2007 (Etat le 1er janvier 2013)
 
-L’Office fédéral de la formation professionnelle et de la technologie
+Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)1
 arrête:
 Art. 1
 
@@ -28,7 +28,7 @@ Sont abrogés:
 a.
 
 le règlement d’apprentissage et d’examen de fin d’apprentissage du
-16 février 1998 d’agente de train/agent de train1 (74301);
+16 février 1998 d’agente de train/agent de train2 (74301);
 
 b.
 
@@ -54,6 +54,10 @@ La présente ordonnance entre en vigueur le 1er janvier 2010.
 
 RO 2008 67
 1
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+2
 FF 1998 2351
 
 1
