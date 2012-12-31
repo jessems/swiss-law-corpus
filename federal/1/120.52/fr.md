@@ -5,22 +5,25 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Ordonnance du 4 décembre 2009 sur les mesures de police administrative de l'Office fédéral de la police et sur le système d'information HOOGAN (OMAH)"
 short: "OMAH"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-847-20100101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-847-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-120.52
 Ordonnance
-sur les mesures de police administrative et les systèmes
-d’information de l’Office fédéral de la police
-du 4 décembre 2009 (Etat le 1er janvier 2010)
+sur les mesures de police administrative de
+l’Office fédéral de la police et sur le système
+d’information HOOGAN
+
+120.52
+
+(OMAH)1
+du 4 décembre 2009 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
-vu les art. 5, al. 2, 11, al. 1, 15, al. 3 et 5, 24a, al. 7 et 8, 26, al. 3, et 30
-de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien
-de la sécurité intérieure (LMSI)1,
-vu les art. 31c, 32a et 32b de la loi du 20 juin 1997 sur les armes (LArm)2,
+vu les art. 5, al. 2, 11, al. 1, 15, al. 3 et 5, 24a, al. 7 et 8, 26, al. 3, et 30 de
+la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de
+la sécurité intérieure (LMSI)2,3
 arrête:
 
 Section 1
@@ -41,27 +44,27 @@ b.
 
 le système d’information HOOGAN de fedpol;
 
-c.
+c.4
 
-les banques de données de l’Office central des armes et de l’Office central
-pour les explosifs et la pyrotechnie au sein de fedpol.
+…
 
-Art. 2
-
-Collaboration scientifique et technique
-
-1 Fedpol peut collaborer avec des organes scientifiques et techniques, notamment
-
-avec le Service scientifique et de recherches de la ville de Zurich (WFD). La collaboration est réglée par contrat.
-2 Les dispositions du droit fédéral relatives à la protection des données s’appliquent
-
-aux mandats attribués à des organes scientifiques et techniques. Les organes mandatés sont tenus au secret de fonction.
+Art. 25
 
 RO 2009 6925
 1
-RS 120
+Nouvelle teneur selon le ch. 1 de l’appendice 2 à l’O du 21 nov. 2012, en vigueur depuis
+le 1er janv. 2013 (RO 2012 6781).
 2
-RS 514.54
+RS 120
+3
+Nouvelle teneur selon le ch. 1 de l’appendice 2 à l’O du 21 nov. 2012, en vigueur depuis
+le 1er janv. 2013 (RO 2012 6781).
+4
+Abrogée par le ch. 1 de l’appendice 2 à l’O du 21 nov. 2012, avec effet au 1er janv. 2013
+(RO 2012 6781).
+5
+Abrogé par le ch. 1 de l’appendice 2 à l’O du 21 nov. 2012, avec effet au 1er janv. 2013
+(RO 2012 6781).
 
 1
 
@@ -99,7 +102,7 @@ commettre une des infractions suivantes:
 a.
 
 les infractions contre la vie et l’intégrité corporelle visées aux art. 111 à 113,
-117, 122, 123, 125, al. 2, 129, 133 et 134, du code pénal (CP)3;
+117, 122, 123, 125, al. 2, 129, 133 et 134, du code pénal (CP)6;
 
 b.
 
@@ -137,14 +140,14 @@ guerre ou des engins pyrotechniques sur les lieux de manifestations sportives, d
 leurs environs ainsi que lors des déplacements en direction ou en provenance de ces
 lieux.
 
-3
+6
 
 2
 
 RS 311.0
 
-Mesures de police administrative et systèmes
-d’information de l’Office fédéral de la police
+Mesures de police administrative de l’Office fédéral de la police
+et sur le système d’information HOOGAN
 
 Art. 5
 
@@ -295,17 +298,14 @@ d’informations prévu par la loi, ainsi que l’évaluation de l’analyse et
 l’appréciation de la situation,
 2. la centrale d’engagement de fedpol: pour l’identification des personnes
 en cas de violence lors de manifestations sportives,
-
-Mesures de police administrative et systèmes
-d’information de l’Office fédéral de la police
-
-3.
-
-120.52
-
-le préposé de fedpol à la protection des données et à la protection des
+3. le préposé de fedpol à la protection des données et à la protection des
 informations: pour le traitement des demandes de renseignement et
 d’effacement liées à HOOGAN;
+
+Mesures de police administrative de l’Office fédéral de la police
+et sur le système d’information HOOGAN
+
+120.52
 
 b.
 
@@ -376,16 +376,16 @@ d’accès et les conditions de raccordement à HOOGAN des autorités.
 7 Le directeur de fedpol, ou son suppléant, statue sur les demandes d’accès indivi-
 
 duelles.
-5
-
-120.52
-
-Sécurité de la Confédération
-
 8 La responsabilité du système HOOGAN incombe au domaine Hooliganisme de
 
 fedpol.
+
+5
+
+120.52
 Art. 10
+
+Sécurité de la Confédération
 
 Utilisation et communication des données par les organisateurs
 de manifestations sportives
@@ -432,19 +432,13 @@ fedpol se réserve le droit de se renseigner sur l’utilisation qui en aura ét
 faite.
 
 Art. 12
-1 Les
 
 Durée de conservation et effacement des données
 
+1 Les
+
 données personnelles et les informations concernant chaque mesure sont
 effacées trois ans après que la mesure a pris fin.
-
-6
-
-Mesures de police administrative et systèmes
-d’information de l’Office fédéral de la police
-
-120.52
 
 2 Si, durant ces trois années, une nouvelle mesure est prononcée contre la même
 
@@ -452,7 +446,14 @@ personne, la durée de la première inscription est prolongée de trois ans, à 
 la date d’inscription de la deuxième mesure.
 3 Les données relatives à une mesure donnée sont effacées au plus tard après dix ans.
 
+6
+
+Mesures de police administrative de l’Office fédéral de la police
+et sur le système d’information HOOGAN
+
 Art. 13
+
+120.52
 
 Dispositions relatives à l’organisation
 
@@ -460,11 +461,11 @@ Dispositions relatives à l’organisation
 
 a.
 
-l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)4;
+l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)7;
 
 b.
 
-l’ordonnance du 26 septembre 2003 sur l’informatique et la télécommunication dans l’administration fédérale (OIAF)5.
+l’ordonnance du 26 septembre 2003 sur l’informatique et la télécommunication dans l’administration fédérale (OIAF)8.
 
 2 Fedpol précise dans un règlement de traitement:
 
@@ -482,364 +483,10 @@ c.
 les exigences techniques auxquelles doivent satisfaire les terminaux des utilisateurs.
 
 Section 5
-Les banques de données de l’Office central des armes et
-de l’Office central pour les explosifs et la pyrotechnie
-Art. 14
 
-Banques de données
+…
 
-L’Office central des armes et l’Office central pour les explosifs et la pyrotechnie au
-sein de fedpol travaillent avec les banques de données et les informations associées
-suivantes:
-
-4
-5
-
-a.
-
-«Acquisition d’armes par des étrangers» (DEWA): informations personnelles concernant l’acquisition d’armes par des ressortissants étrangers non titulaires d’un permis d’établissement en Suisse;
-
-b.
-
-«Acquisition d’armes par des personnes domiciliées dans un autre Etat
-Schengen» (DEWS): informations personnelles concernant l’acquisition
-d’armes ou d’éléments essentiels d’armes par des personnes domiciliées
-dans un autre Etat lié par l’un des accords d’association à Schengen;
-
-c.
-
-«Révocation d’autorisations et mise sous séquestre d’armes» (DEBBWA):
-informations personnelles concernant la révocation d’autorisations et la mise
-sous séquestre d’armes en Suisse;
-
-RS 235.11
-RS 172.010.58
-
-7
-
-120.52
-
-Sécurité de la Confédération
-
-d.
-
-«Remise et retrait d’armes de l’armée» (DAWA): informations relatives aux
-personnes qui se sont vu remettre une arme en toute propriété lorsqu’elles
-ont été libérées de leurs obligations militaires ou qui se sont vu retirer en
-vertu de la législation militaire leur arme personnelle ou l’arme qui leur avait
-été remise en prêt;
-
-e.
-
-«Exploitation des traces laissées par des armes à feu» (ASWA): informations personnelles destinées à l’exploitation des traces laissées par des armes
-à feu sur des armes, sur des munitions, en particulier des munitions utilisées
-pour la commission d’actes punissables, et sur des personnes impliquées
-dans des actes punissables ou concernées par de tels actes;
-
-f.
-
-«BARBARA»: informations relatives aux événements, tirées du domaine
-d’activité de l’Office central pour les explosifs et la pyrotechnie.
-
-Art. 15
-
-Définitions
-
-Concernant les banques de données des offices centraux, on entend par:
-a.
-
-données: les informations mémorisées dans les banques des offices centraux;
-
-b.
-
-objet: le regroupement de données se rapportant à une ou plusieurs personnes, faits ou événements;
-
-c.
-
-communication: toute nouvelle information relative à un ou plusieurs objets;
-
-d.
-
-relation: le lien entre un objet et une communication;
-
-e.
-
-bloc de données: l’ensemble des communications et des relations relatives à
-un objet;
-
-f.
-
-données OCR: les documents saisis de telle manière qu’une recherche plein
-texte est possible;
-
-g.
-
-données d’image: les documents saisis sous forme d’image;
-
-h.
-
-accès complet: la possibilité de consulter, de saisir, de modifier et d’effacer
-des données.
-
-Art. 16
-
-Droits d’accès
-
-Les services de fedpol indiqués ci-après disposent d’un accès complet aux banques
-de données des offices centraux aux fins suivantes:
-
-8
-
-a.
-
-concernant les banques de données visées à l’art. 14, let. a à e: le personnel
-de l’Office central des armes, pour l’exécution de la législation sur les
-armes, la recherche et l’analyse des données saisies;
-
-b.
-
-concernant la banque de données visée à l’art. 14, let. f: le personnel de
-l’Office central pour les explosifs et la pyrotechnie, pour l’exécution de la
-législation sur les explosifs, la recherche et l’analyse des données saisies.
-
-Mesures de police administrative et systèmes
-d’information de l’Office fédéral de la police
-
-Art. 17
-
-120.52
-
-Données traitées
-
-1 Les données enregistrées dans les banques de données des offices centraux sont
-
-classées en catégories en fonction des domaines spécialisés, dans la mesure où cette
-classification est judicieuse pour la gestion des accès.
-2 Les banques de données des offices centraux sont structurées selon les critères
-
-suivants: communications, objets et relations.
-3 Le DFJP règle les différents champs de données et les droits d’accès.
-
-Art. 18
-
-Saisie des données et contrôle de qualité
-
-1 Seules peuvent être traitées dans les banques de données des offices centraux des
-
-informations qui répondent aux buts définis à l’art. 16, al. 1.
-2 Les collaborateurs des offices centraux saisissent les données dans les banques de
-
-données des offices centraux et fixent la catégorie de communications.
-3 Le directeur de fedpol, ou son suppléant, peut charger l’organe compétent auprès
-
-de fedpol de vérifier les banques de données des offices centraux dans leur domaine
-de compétence selon l’art. 34 OLPD6.
-Art. 19
-
-Classement des dossiers
-
-1 Le classement des dossiers doit garantir leur gestion et leur archivage conformé-
-
-ment aux instructions.
-2 Les dossiers relatifs aux objets et aux communications peuvent être saisis comme
-
-données OCR, sauf dans la banque de données BARBARA. Dans la banque de
-données BARBARA, ils sont saisis uniquement comme données d’image.
-3 Il est possible de renoncer au classement-papier des dossiers dans la mesure où les
-
-objets et les communications à la base des dossiers sont saisis comme données OCR
-ou comme données d’image.
-Art. 20
-
-Consultation des données
-
-1 Les données peuvent être consultées suivant les critères suivants: objets, relations,
-
-communications, mandats et recherche plein texte. Les données d’image ne peuvent
-pas être consultées séparément.
-2 La consultation simultanée des communications mémorisées dans les banques de
-
-données DEWA, DEWS, DEBBWA DAWA et ASWA, d’une part et dans la banque
-de données BARBARA, d’autre part, n’est pas autorisée.
-3 Les collaborateurs des offices centraux spécialement formés peuvent procéder à
-
-des appréciations dans leur domaine d’activité.
-4 Les objets et leurs relations peuvent être représentés et enregistrés visuellement.
-
-6
-
-RS 235.11
-
-9
-
-120.52
-
-Sécurité de la Confédération
-
-Art. 21
-
-Communication de données par l’Office central des armes
-
-1 La communication de données issues des banques DEWA, DEWS, DEBBWA,
-
-DAWA et ASWA est régie par les art. 63 et 64 de l’ordonnance du 2 juillet 2008 sur
-les armes (OArm)7.
-2 La communication de données n’est pas autorisée lorsque des intérêts prépondé-
-
-rants publics ou privés s’y opposent.
-3 Lors de toute communication, le destinataire doit être renseigné sur la fiabilité et
-
-l’actualité des données.
-4 Il doit être:
-
-a.
-
-informé du but dans lequel il peut exclusivement utiliser les données;
-
-b.
-
-rendu attentif au fait que l’autorité qui communique les données se réserve le
-droit de se renseigner sur l’utilisation qui en aura été faite.
-
-5 La communication, ainsi que son destinataire, son objet et ses motifs doivent être
-enregistrés.
-
-Art. 22
-
-Copies de données dans des fichiers
-
-1 Les données des banques de données des offices centraux ne peuvent être reportées
-
-dans d’autres fichiers ni par le biais d’installations de communication ni au moyen
-de supports de données. L’archivage électronique des données d’ISIS aux Archives
-fédérales n’est pas soumis à la présente disposition.
-2 Des données issues des banques de données des offices centraux peuvent être
-
-passagèrement transférées dans des banques de données de travail aux fins de travaux d’exploitation particuliers. Ceux-ci terminés, les données doivent être détruites.
-Art. 23
-
-Droit d’être renseigné
-
-Le droit d’être renseigné sur les banques de données DEWA, DEWS, DEBBWA,
-DAWA et ASWA est régi par l’art. 32g LArm.
-Art. 24
-
-Durée de conservation
-
-1 Les données des banques DEWA, DEWS, DEBBWA, DAWA et ASWA sont
-
-régies par l’art. 66 OArm8.
-2 Les données de la banque BARBARA peuvent être conservées pendant une durée
-
-illimitée.
-
-7
-8
-
-10
-
-RS 514.541
-RS 514.541
-
-Mesures de police administrative et systèmes
-d’information de l’Office fédéral de la police
-
-Art. 25
-
-120.52
-
-Effacement des données
-
-1 A l’expiration de leur durée de conservation, les données sont effacées dans un
-
-délai de trois mois, à moins que le directeur de fedpol, ou son suppléant, ne décide, à
-la lumière des risques et des dangers existants, qu’elles sont indispensables à
-l’accomplissement de tâches légales.
-2 Dans les cas visés à l’al. 1, la durée de conservation ultérieure des données s’élève
-à trois ans. Elle ne peut être prolongée qu’une fois.
-3 Tout le bloc de données est supprimé avec l’effacement de la dernière communication, y compris les relations et données d’image correspondantes.
-4 Les données destinées à être supprimées sont transférées dans le module d’archi-
-
-vage.
-Art. 26
-
-Obligation de proposer des documents aux Archives fédérales
-
-1 Les données et les dossiers devenus inutiles ou destinés à être effacés ou détruits
-
-sont proposés aux Archives fédérales aux fins d’archivage.
-2 Les données que les Archives fédérales jugent sans valeur archivistique sont élimi-
-
-nées du module d’archivage. Les dossiers jugés sans valeur archivistiques sont
-détruits. Les autres dispositions légales en matière de destruction des données sont
-réservées.
-Art. 27
-
-Sécurité des données et journalisation
-
-1 Pour assurer la sécurité des données, sont applicables:
-
-a.
-
-l’art. 20 OLPD9;
-
-b.
-
-l’OIAF10.
-
-2 Fedpol précise dans un règlement de traitement:
-
-a.
-
-les mesures organisationnelles et techniques contre le traitement non autorisé
-des données;
-
-b.
-
-les modalités de la journalisation automatique des données;
-
-c.
-
-les exigences techniques auxquelles doivent satisfaire les terminaux des utilisateurs.
-
-3 Les données des banques de données des offices centraux ne peuvent être transmi-
-
-ses que sous forme chiffrée durant toute l’opération de transmission.
-
-9
-10
-
-RS 235.11
-RS 172.010.58
-
-11
-
-120.52
-Art. 28
-
-Sécurité de la Confédération
-
-Responsabilités et compétences
-
-1 Fedpol assume la responsabilité des données pour les banques de données des
-
-offices centraux. Il en édicte le règlement de traitement.
-2 Le service compétent de fedpol est chargé de la formation et de l’assistance aux
-
-utilisateurs et veille à la mise en œuvre du règlement de traitement.
-3 La responsabilité technique intégrale des banques de données des offices centraux
-
-incombe au Département fédéral de la défense, de la protection de la population et
-des sports (DDPS).
-4 Le prestataire de services TED du DDPS veille à l’exploitation, à l’entretien et à la
-
-sécurité des banques de données. Les développements ultérieurs s’effectuent en
-accord avec le responsable de l’application au sein de fedpol. Les détails de la collaboration sont réglés dans un accord administratif.
-5 Le préposé de fedpol à la protection des données et à la protection des informations
-
-peut vérifier au cas par cas que le traitement de données des banques de données des
-offices centraux est bien conforme aux dispositions relatives à la protection des
-données.
+Art. 14 à 289
 
 Section 6
 
@@ -848,4 +495,19 @@ Entrée en vigueur
 Art. 29
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-12
+7
+8
+9
+
+RS 235.11
+RS 172.010.58
+Abrogé par le ch. 1 de l’appendice 2 à l’O du 21 nov. 2012, avec effet au 1er janv. 2013
+(RO 2012 6781).
+
+7
+
+120.52
+
+8
+
+Sécurité de la Confédération
