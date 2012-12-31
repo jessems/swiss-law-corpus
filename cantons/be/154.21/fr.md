@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/124862/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/124884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -597,7 +597,10 @@ le 18. 9. 2002; ROB 02–62]:
 23. Ordonnance du 2 octobre 1985 sur l'autorisation d'exploiter un hôpital privé ou une autre
 institution de soins aux malades (RSB 812.131.11) [Abrogée par O du 30. 11. 2005 sur les soins
 hospitaliers (OSH); RSB 812.112]:
-24. Ordonnance du 1er mai 1985 relative à la loi fédérale sur les stupéfiants (RSB 813.131):
+24. Ordonnance du 1er mai 1985 relative à la loi fédérale sur les stupéfiants (RSB 813.131) [Abrogée
+par O du 20. 6. 2012 portant introduction de la législation fédérale sur les stupéfiants (OiLStup); RSB
+813.131]:
+
 25. Ordonnance d'introduction du 27 octobre 1993 de la loi fédérale sur le commerce des toxiques
 (RSB 813.151) [Abrogée par O du 24. 5. 2006 portant introduction de la loi fédérale sur les produits
 chimiques (OiLChim); RSB 813.151]:
@@ -639,9 +642,9 @@ animaux (RSB 916.812) [Abrogée par O cantonale du 21. 1. 2009 sur la protection
 (OCPA); RSB 916.812]:
 44. Ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier et des oiseaux (RSB
 922.111) [Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111] :
+
 45. Ordonnance du 4 juin 1975 concernant les examens d'aptitude des chasseurs (RSB 922.21)
 [Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111] :
-
 46. Ordonnance du 14 octobre 1992 sur l'examen complémentaire pour les chasseurs (RSB 922.25)
 [Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111] :
 47. Ordonnance du 17 mai 1977 sur la pêche professionnelle (RSB 923.21):
@@ -1273,33 +1276,32 @@ par la législation fédérale.
 
 2009]
 
-3.1.12 [Introduit le 23. 5. 2007]
+3.1.12 [Teneur du 19. 9. 2012]
 
 Emoluments pour les enquêtes
 et les mesures concernant des
-chiens dangereux
+chiens au comportement
+frappant
 a
 
-Prise de mesures
+Ediction de mesures sans
+enquête préalable sur
+place
 
-100 à 500
+de 100 à 500
 
 b
 
-Enquête du Service
-vétérinaire réalisée avec
-l'aide de tiers
+Enquête sur place
 
-selon les coûts facturés par les
-tiers
+en fonction du temps requis
 
 c
 
-Enquête du Service
-vétérinaire réalisée sans
-l'aide de tiers
+Enquêtes déléguées à des
+tiers
 
-gratuit
+d'après les coûts facturés
 
 3.2 [Abrogé le 9. 11. 2011]
 
@@ -1388,9 +1390,135 @@ protection des animaux et les
 60 à 250
 
 3.5 et 3.6 [Abrogés le 9. 11. 2011] ...
-3.7 [Abrogés le 21. 10. 2009]
+3.7 [Introduit le 4. 7. 2012]
 
-...
+Emoluments pour l'inspection du
+bétail de boucherie et des
+viandes
+
+3.7.1 [Introduit le 4. 7. 2012]
+
+Emoluments pour l'inspection du selon le temps requis
+bétail de boucherie et des
+viandes dans les grands
+établissements, dans le cadre de
+l'article 63, alinéa 2 de
+l'ordonnance fédérale du 23
+novembre 2005 concernant
+l'abattage d'animaux et le
+contrôle des viandes (OAbCV)
+[RS 817.190]
+
+3.7.2 [Introduit le 4. 7. 2012]
+
+Emoluments pour l'inspection du
+bétail de boucherie et des
+viandes dans les établissements
+de faible capacité, par animal de
+boucherie
+a
+
+Animaux de l'espèce
+bovine âgés de plus de 6
+semaines
+
+12
+
+b
+
+Animaux de l'espèce
+bovine âgés de moins de 6
+semaines
+
+6
+
+c
+
+Mouton et chèvre
+
+6
+
+d
+
+Porc
+
+6
+
+e
+
+Cheval
+
+12
+
+f
+
+Autre bétail de boucherie
+
+6
+
+g
+
+Volaille domestique, lapin
+domestique
+
+0.10
+
+h
+
+Gibier d'élevage
+
+6
+
+i
+
+Gibier à plumes, lièvres
+
+0.10
+
+k
+
+Autre gibier
+
+6
+
+3.7.3 [Introduit le 4. 7. 2012]
+
+Emolument de base par visite
+d'abattoir
+
+3.7.4 [Introduit le 4. 7. 2012]
+
+Emolument pour le contrôle du
+bétail de boucherie dans le
+troupeau de provenance, par
+animal de boucherie
+
+20
+
+a
+
+Porc
+
+1.50
+
+b
+
+Volaille domestique, lapin
+domestique
+
+0.01
+
+c
+
+Gibier d'élevage, oiseaux
+coureurs
+
+0.75
+
+3.7.5 [Introduit le 4. 7. 2012]
+
+Emolument de base par troupeau 30
+de provenance contrôlé
 
 3.8 [Teneur du 9. 11. 2011]
 
@@ -8510,24 +8638,21 @@ Assurance immobilière
 5000
 
 cTeneur Communes
-du 14.
+du 17.
 10.
-2009
-La base de calcul est le nombre
+2012
+La base de calcul est le nombre 150 + P*0.30
 de membres (P) de la commune
 au 31 décembre de l'année
 précédente. Pour les communes
-municipales, le nombre de
-membres (P) se fonde sur le
-dernier recensement de la
-population.
-
-150 + P*0.30
-
+municipales, P correspond à la
+population résidente moyenne au
+sens de l'article 7 de la loi du 27
+novembre 2000 sur la
+péréquation financière et la
+compensation des charges
+(LPFC) [RSB 631.1]
 L'émolument est au plus de
-
-10 000
-
 L'accès est gratuit pour les
 syndicats de communes dans la
 mesure où toutes les communes
@@ -8537,44 +8662,50 @@ Si certaines communes ne
 disposent pas d'un tel accès, le
 syndicat de communes doit
 s'acquitter de leurs émoluments.
-d
 
-Géomètres conservateurs
-et géomètres
+10 000
+
+dTeneur Géomètres
+du 17. conservateurs ou
+10.
+géomètres
+2012
 conservatrices
-
-La base de calcul est la somme
-du nombre d'habitants (P) de
-toutes les communes dont la
+La base de calcul est la somme P*0.065
+du nombre d'habitants et
+d'habitantes (P) au 31 décembre
+de l'année précédente de toutes
+les communes dont la
 mensuration officielle est
 exécutée par le géomètre
 conservateur ou la géomètre
-conservatrice. Le nombre
-d'habitants est le résultat du
-dernier recensement de la
-population. Le nombre de
-communes se fonde sur la
-situation au 31 décembre de
-l'année précédente.
-e
-
-Notaires
-
-12* √ Ρ
-
-2000
-
-Si plusieurs notaires d'une étude
-avec comptabilité commune ont
-accès à GRUDIS, l'émolument se
-calcule pour chaque notaire selon
-la formule suivante:
-2000: (√ N)
-Nest le nombre de notaires de
-l'étude commune avec accès à
-GRUDIS. Sont déterminantes les
-conditions au 31 décembre de
-l'année précédente.
+conservatrice. P correspond à la
+population résidente moyenne au
+sens de l'article 7 LPFC.
+eTeneur Notaires
+du 17.
+10.
+2012
+Si plusieurs notaires exercent leur
+activité dans une étude
+commune, l'émolument est
+calculé en fonction du nombre de
+notaires inscrits au registre des
+notaires dans cette étude. Une
+part égale de l'émolument est
+facturée à chaque notaire
+requérant. Des notaires exercent
+leur activité dans une étude
+commune s'ils collaborent,
+utilisent au moins partiellement
+une infrastructure et des
+ressources communes, ou se
+présentent comme une entité
+unique vis-à-vis des tiers. Les
+notaires qui exercent leur activité
+également dans une autre étude
+ou une étude annexe ne paient
+l'émolument qu'une seule fois.
 fTeneur Centrales
 du 4. 5. d'approvisionnement et
 2011
@@ -8588,10 +8719,14 @@ L'émolument se
 calcule selon la
 formule suivante:
 36* √ Ρ
+
 Sont déterminantes les conditions
 au 31 décembre de l'année
 précédente pour le nombre de
 personnes approvisionnées.
+
+1500
+
 L'émolument est au moins de
 
 5 000
@@ -8619,10 +8754,6 @@ h
 Caisse de compensation
 du canton de Berne (CCB)
 
-5000
-
-gratuit
-
 iIntroduite Unités
 le 14. 10. administratives de la
 2009
@@ -8644,6 +8775,10 @@ Frais de préparation par heure
 2.11
 
 3.
+
+5000
+
+gratuit
 
 3 000
 
@@ -8704,15 +8839,15 @@ d
 remise de données en
 petites quantités
 
+Emoluments de l'Office des
+eaux et des déchets [Teneur du
+9. 11. 2011]
+
 5 à 25
 5 à 25
 50 à 250 par jour
 
 10 à 50
-
-Emoluments de l'Office des
-eaux et des déchets [Teneur du
-9. 11. 2011]
 
 3.1
 
@@ -8738,8 +8873,6 @@ forces hydrauliques et de l'eau
 d'usage au sens de la loi sur
 l'utilisation des eaux (LUE)
 
-120 à 580
-
 3.3.1
 
 Approbation du tracé des
@@ -8757,6 +8890,8 @@ b
 
 traitement d'oppositions
 téméraires
+
+120 à 580
 
 selon le temps requis
 460 à 4590
@@ -8824,6 +8959,8 @@ a
 émolument forfaitaire de
 base
 
+138
+
 b
 
 émolument de traitement
@@ -8851,19 +8988,16 @@ b
 
 avec utilisation du treuil
 
-138
+c
+
+avec utilisation du treuil et
+des stabilisateurs
 
 120 à 2300
 gratuit
 
 290
 360
-
-c
-
-avec utilisation du treuil et
-des stabilisateurs
-
 390
 
 Les utilisations de longue durée
@@ -8916,11 +9050,6 @@ du Jura, par heure d'exploitation
 
 Actionnement des vannes sur
 demande spéciale
-
-3.6
-
-3.7
-
 a
 
 émolument forfaitaire de
@@ -8931,6 +9060,14 @@ b
 frais supplémentaires
 durant les heures de travail
 (8 h à 17 h), par heure
+
+170
+
+140
+
+3.6
+
+3.7
 
 c
 
@@ -8947,10 +9084,6 @@ par heure
 
 170
 
-140
-
-170
-
 230
 
 Autorisations de forage (à
@@ -8962,8 +9095,6 @@ a
 Autorisations en matière de
 protection des eaux
 
-120 à 4590
-
 b
 
 Contrôles effectués par
@@ -8972,6 +9103,8 @@ aucune contestation et ne
 faisant pas l'objet d'une
 réglementation particulière
 ci-après
+
+120 à 4590
 
 gratuit
 
@@ -8985,8 +9118,6 @@ des dispositions légales.
 3.8
 
 3.9
-
-3.10
 
 Conseils et contrôles STEP: sont
 gratuits les contrôles périodiques
@@ -9025,6 +9156,17 @@ Autorisations au sens de
 l'article 19 de la loi sur les
 déchets [RSB 822.1]
 
+230 à 580
+230 à 920
+350 à 920
+120 à 920
+
+120 à 3440
+
+230 à 1720
+
+3.10
+
 c
 
 Autorisations d'exploiter
@@ -9043,16 +9185,6 @@ e
 Autorisations de postes de
 collecte communaux
 
-230 à 580
-230 à 920
-350 à 920
-
-120 à 920
-
-120 à 3440
-
-230 à 1720
-
 1150 à 3440
 
 120 à 860
@@ -9065,8 +9197,6 @@ L'émolument est de 500 points au 2 à 6
 moins et de 20 000 points au plus
 
 3.11
-
-3.12 à 3.12.7 [Abrogés le 9. 11.
 
 Installations de citernes
 a
@@ -9111,7 +9241,16 @@ intégralement en
 considération dans le
 décompte final.
 
+130 à 3100
+
+290
+
+350
+120
+
 f
+
+3.12 à 3.12.7 [Abrogés le 9. 11.
 
 Extraits de registres et de
 répertoires électroniques,
@@ -9138,15 +9277,6 @@ denrées alimentaires en
 Suisse, en vigueur au
 moment où le mandat est
 donné.
-
-130 à 3100
-
-290
-
-350
-120
-
-0,2 à 0,6
 
 b
 
@@ -9187,6 +9317,8 @@ analyses qu'elle
 subventionne sont
 réservées.
 
+0,2 à 0,6
+
 e
 
 Les travaux effectués à
@@ -9214,7 +9346,6 @@ dénoncés au juge pénal.
 
 Emoluments de l'Office des
 ponts et chaussées
-
 aTeneur Décisions en matière
 du 29. de police de
 10.
@@ -9224,6 +9355,7 @@ routes et de
 circulation routière,
 rapports officiels,
 rapports techniques
+
 120
 –
 
@@ -9259,6 +9391,8 @@ c
 Approbation de plans
 d'aménagement des eaux
 
+300 à 2000
+
 d
 
 Décisions concernant les
@@ -9266,9 +9400,6 @@ contributions d'une
 commune au coût des eaux
 d'une autre commune au
 sens de l'article 37 LAE
-
-300 à 2000
-
 [RSB 751.11]
 
 120
@@ -9324,6 +9455,11 @@ du 29. de la surface de la
 10.
 route, points par mètre
 2008 carré
+
+10–40
+
+5–30
+
 k
 
 Emolument de prélèvement
@@ -9356,10 +9492,6 @@ base
 
 Emolument de traitement
 
-10–40
-
-5–30
-
 5 à 15
 
 120
@@ -9390,8 +9522,6 @@ Tarifs de l'Office des
 immeubles et des
 constructions
 
-30 à 1000
-
 7.1 [Introduit le 20. 10. 2004]
 
 Autorisation de poser une
@@ -9410,6 +9540,8 @@ d'une conduite
 Décisions concernant l'utilisation
 de voies d'eau publiques
 
+30 à 1000
+
 200 à 2000
 
 Annexe IX
@@ -9421,8 +9553,8 @@ Points
 1.
 
 Droit foncier rural
-Autorisations et autres décisions 50 à 100
 
+Autorisations et autres décisions 50 à 100
 2.
 
 Acquisition d'immeubles par
@@ -9475,114 +9607,15 @@ de requérir une autorisation
 
 110 à 1200
 
-3.
+3. [Abrogé le 24. 10. 2012]
 
-Tutelle
+...
 
-3.1
+3.1 à 3.4.3 [Abrogés le 24. 10.
 
-Institution ou révocation d'une
-tutelle ou d'un conseil légal
+...
 
-100
-
-3.2
-
-Publication de l'institution ou de 50
-la révocation d'une tutelle ou d'un
-conseil légal ordonnées par le
-juge et publication en cas de
-changement de domicile
-
-3.3
-
-L'obligation de verser des
-émoluments en vertu des chiffres
-3.1 et 3.2 ne concerne pas les
-personnes dans le besoin au
-sens de la législation sur les
-uvres sociales.
-
-3.4
-
-Examen d'un compte ou d'un
-rapport de tutelle pour chaque
-pupille capable d'exercer une
-activité lucrative, apurement et
-transcription
-
-3.4.1
-
-Chaque pupille verse en outre un
-supplément calculé en fonction
-de sa fortune nette selon le
-barème suivant:
-
-20
-
-de plus de 10 000 francs à 20
-000 francs
-
-15
-
-de plus de 20 000 francs à 30
-000 francs
-
-30
-
-de plus de 30 000 francs à 50
-000 francs
-
-40
-
-de plus de 50 000 francs à 100
-000 francs
-
-80
-
-de plus de 100 000 francs à 200 140
-000 francs
-de plus de 200 000 francs à 300 160
-000 francs
-de plus de 300 000 francs à 400 220
-000 francs
-de plus de 400 000 francs à 500 270
-000 francs
-de plus de 500 000 francs à 600 330
-000 francs
-de plus de 600 000 francs à 700 380
-000 francs
-de plus de 700 000 francs à 800 430
-000 francs
-de plus de 800 000 francs à 900 490
-000 francs
-de plus de 900 000 francs à 1
-000 000 francs
-Le ou la pupille verse en outre
-l'équivalent de 150 points par
-tranche supplémentaire d'un
-million de francs, mais au
-maximum de 1500 points, toute
-fraction supérieure à 500 000
-francs étant comptée pour un
-million de francs.
-
-540
-
-3.4.2
-
-Lorsque les fortunes de plusieurs
-pupilles sont gérées en commun
-et qu'elles ne font l'objet que d'un
-seul compte de tutelle,
-l'émolument est calculé pour
-chaque fortune séparément.
-
-3.4.3
-
-Ces dispositions s'appliquent
-également en matière de
-curatelle et de conseil légal.
+2012]
 
 4.
 
@@ -9635,6 +9668,10 @@ Autorisation d'un appel aux
 créanciers indépendamment de
 tout inventaire officiel
 
+30
+
+50
+
 4.8 [Teneur du 19. 10. 2005]
 
 Décision ordonnant un inventaire
@@ -9644,10 +9681,6 @@ d'inventaires [RSB 214.431.1] )
 pour une fortune brute
 de plus de 25 000 francs à 200
 000 francs
-
-30
-
-50
 
 100
 
@@ -9724,9 +9757,6 @@ de plus de 200 000 francs à 500 225
 
 4.11 [Teneur du 19. 10. 2005]
 
-5. [Teneur du 18. 9. 2002]
-5.1 [Teneur du 19. 10. 2005]
-
 de plus de 500 000 francs à 1
 000 000 francs
 
@@ -9750,6 +9780,8 @@ gratuit
 
 de plus de 25 000 francs à 100
 000 francs
+5. [Teneur du 18. 9. 2002]
+5.1 [Teneur du 19. 10. 2005]
 
 50
 
@@ -9843,9 +9875,6 @@ Commerce et artisanat
 Autorisations d'exploiter des
 distributeurs automatiques, par
 an
-
-20 à 400
-
 Aucun émolument n'est prélevé
 pour les distributeurs de
 seringues destinés aux
@@ -9853,6 +9882,9 @@ toxicomanes (ordonnance sur
 l'exploitation de distributeurs
 automatiques de marchandises
 et de prestations de services)
+
+20 à 400
+
 8.2
 
 ... [Abrogé le 12. 5. 1999]
@@ -9980,17 +10012,270 @@ faveur de sociétés d'assurance
 
 ...
 
-40
-
 10.6 [Abrogé le 25. 10. 1995]
 
 ...
+
+40
+
+Annexe X [Introduite le 24. 10. 2012]
+Emoluments des autorités de protection de l'enfant et de l'adulte
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
+nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
+en fonction du temps sont régis par l'article 8 de la partie générale.
+Points
+1.
+
+Protection de l'enfant
+
+1.1
+
+Interventions dans le cadre de
+procédures de protection de
+l'union conjugale et de
+procédures de divorce
+
+1.1.1
+
+Rapports concernant l'attribution 250 à 1000
+des enfants
+
+1.1.2
+
+Réglementation des relations
+personnelles
+
+1.1.3
+
+Modification de jugements
+50 à 750
+relevant du droit du mariage (art.
+134 CCS)
+
+1.1.4
+
+Représentation en justice de
+75 à 150 par heure
+l'enfant au sens des articles
+314abis CCS et 299 du code de
+procédure civile du 19 décembre
+2008 (CPC) [RS 272]
+
+1.2
+
+Droit de l'adoption et de la
+filiation
+
+1.2.1
+
+Mesures prises et ordonnances
+rendues en droit de l'adoption et
+de la filiation (art. 264 à 327
+CCS), pour autant qu'elles ne
+soient pas exemptes
+d'émolument (art. 63, al. 3, lit. d
+LPEA)
+
+100 à 1500
+
+50 à 500
+
+1.2.2
+
+Attribution de l'autorité parentale 50 à 750
+conjointe (art. 298a CCS),
+élaboration et approbation de la
+convention incluses
+
+1.2.3
+
+Etablissement de la paternité et
+détermination des contributions
+d'entretien
+
+50 à 750
+
+1.2.4
+
+Inventaire des biens de l'enfant
+et autorisation de prélèvements
+sur les biens de l'enfant
+
+50 à 500
+
+2.
+
+Protection de l'adulte
+
+2.1
+
+Décisions en relation avec des
+50 à 1000
+mesures personnelles anticipées
+(mandat pour cause d'inaptitude,
+directives anticipées du patient)
+
+2.2
+
+Mesures appliquées de plein
+droit aux personnes incapables
+de discernement
+
+2.3
+
+Curatelle
+
+2.3.1
+
+Décisions en relation avec
+50 à 1000
+l'institution, la modification ou la
+levée d'une curatelle, pour autant
+qu'elles ne soient pas exemptes
+d'émolument (art. 63, al. 3, lit. c
+LPEA) ou réglées par l'un des
+points ci-après
+
+2.3.2
+
+Prise d'inventaire au sens de
+l'article 405, alinéa 2 CCS
+
+2.3.3
+
+Examen et approbation des
+comptes au sens de l'article 415,
+alinéa 1 CCS lorsque les biens
+ont une valeur
+
+50 à 1000
+
+100 à 250 par demi-journée
+
+de 15 000 francs au plus
+
+50
+
+située entre 15 000 et 50 000
+francs
+
+100
+
+de plus de 50 000 à 100 000
+francs
+
+200
+
+de plus de 100 000 à 250 000
+francs
+
+300
+
+de plus de 250 000 à 500 000
+francs
+
+500
+
+de plus de 500 000 à 750 000
+francs
+
+750
+
+de plus de 750 000 à 1 000 000
+francs
+
+1000
+
+Le nombre de points progresse
+de 300 par million de francs
+supplémentaire jusqu'à
+concurrence de 3000 points,
+toute fraction supérieure à 500
+000 francs étant arrondie à un
+million de francs.
+
+Lorsque les biens de plusieurs
+personnes sont gérés en
+commun et qu'ils ne font l'objet
+que d'un seul compte,
+l'émolument est calculé pour
+chaque fortune séparément.
+2.3.4
+
+Examen et approbation du
+rapport au sens de l'article 415,
+alinéa 2 CCS
+
+50 à 500
+
+2.3.5
+
+Consentement aux actes
+mentionnés aux articles 416 et
+417 CCS
+
+50 à 500
+
+Si le consentement est donné
+lors de l'examen et de
+l'approbation du rapport (ch.
+2.3.4), il est possible de renoncer
+à la facturation d'émoluments
+distincts.
+2.3.6
+
+Saisine de l'autorité de protection 50 à 500
+de l'enfant et de l'adulte dans les
+cas prévus à l'article 419 CCS,
+pour autant qu'elle ne soit pas
+exempte d'émolument (art. 63, al.
+3, lit. e LPEA)
+
+2.3.7
+
+Dispense de l'obligation de
+remettre un inventaire, d'établir
+des rapports et des comptes
+périodiques, et de requérir le
+consentement de l'autorité de
+protection de l'enfant et de
+l'adulte pour certains actes (art.
+420 CCS)
+
+3.
+
+Exonération et réduction des
+émoluments
+
+3.1
+
+Les émoluments figurant dans la
+présente annexe sont
+équitablement réduits lorsque les
+opérations sont de la
+compétence du président ou de
+la présidente ou du membre
+instructeur (art. 55 à 57 et 59
+LPEA).
+
+3.2
+
+Une exonération totale ou
+partielle est possible en présence
+de circonstances particulières,
+notamment lorsque la perception
+des émoluments ne respecterait
+pas le principe de
+proportionnalité.
 
 Appendice
 22.2.1995 O
 ROB 95–24; en vigueur dès le 1. 5. 1995
 Modifications
 9.8.1995 O
+
+50 à 500
+
 ROB 95–48 (art. 15); O sur la formation du personnel enseignant et des spécialistes germanophones en
 sciences de l'éducation et de la formation; en vigueur dès le 1. 10. 1995
 20.9.1995 O
@@ -10034,7 +10319,6 @@ ROB 97–28; en vigueur dès le 1. 5. 1997
 17.9.1997 O
 ROB 97–75 (art. 13); O sur le transport de personnes; en vigueur dès le 1. 1. 1998
 8.10.1997 O
-
 ROB 97–76 (II.); O sur l'apprentissage; en vigueur dès le 1. 1. 1998
 29.10.1997 O
 ROB 97–103; en vigueur dès le 1. 1. 1998
@@ -10044,6 +10328,7 @@ ROB 98–2; en vigueur dès le 1. 2. 1998
 ROB 98–7; en vigueur dès le 1. 4. 1998
 1.4.1998 O
 ROB 98–20; en vigueur dès le 1. 7. 1998
+
 17.6.1998 O
 ROB 98–44 (art.25); O concernant la recherche expérimentale sur l'homme; en vigueur dès le 1. 9. 1998
 24.6.1998 O
@@ -10087,7 +10372,6 @@ ROB 00–84; en vigueur dès le 1. 1. 2001
 25.10.2000 O
 ROB 00–110 (art. 26); O cantonale sur l'assurance-maladie; en vigueur dès le 1. 1. 2001
 25.10.2000 O
-
 ROB 00–112 (art. 144); O sur la formation et l'orientation professionnelles; en vigueur dès le 1. 1. 2001
 25.10.2000 O
 ROB 00–114; en vigueur dès le 1. 1. 2001
@@ -10097,6 +10381,7 @@ de la Direction de la police et des affaires militaires; en vigueur dès le 1. 1
 24.1.2001 O
 ROB 01–16; en vigueur dès le 1. 2. 2001
 24.10.2001 O
+
 ROB 01–75; en vigueur dès le 1. 1. 2001, le 1. 8. 2001 et le 1. 1. 2002
 Dispositions transitoires
 1. La réglementation en vigueur jusqu'au 31 décembre 2001 reste applicable aux participants au
@@ -10141,7 +10426,6 @@ ROB 03–31 (II.); O sur l'organisation et les tâches de la Direction de l'éco
 ECO, OO ECO); en vigueur dès le 1. 5. 2003
 7.5.2003 O
 ROB 03–40; en vigueur dès le 1. 8. 2003
-
 25.6.2003 O
 ROB 03–68 (art. 31); O sur la formation et l'obtention du diplôme de conseiller ou de conseillère
 d'éducation — psychologue scolaire; en vigueur dès le 1. 8. 2003
@@ -10150,6 +10434,7 @@ ROB 03–70 (II.); O sur les communes (OCo); en vigueur dès le 1. 9. 2003
 6.8.2003 O
 ROB 03–79 (II.); O sur les Archives de l'Etat de Berne; en vigueur dès le 1. 1. 2004
 17.9.2003 O
+
 ROB 03–88; O sur la mise en uvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction de la police et des affaires militaires; en
 vigueur dès le 1. 1. 2004
@@ -10195,7 +10480,6 @@ ROB 05–104; en vigueur dès le 1. 11. 2005
 Disposition transitoire
 L'émolument annuel pour les droits d'accès déjà octroyés sur le système d'information sur les données
 relatives aux immeubles selon chiffre 2.6 sera exigible le 1er novembre 2005. En 2005, un sixième de
-
 l'émolument annuel sera dû.
 19.10.2005 O
 ROB 05–120; en vigueur dès le 1. 1. 2006
@@ -10204,6 +10488,7 @@ ROB 05–129 (II.); O sur l'organisation et les tâches de la Direction des trav
 de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 9.11.2005 O
 ROB 05–136 (art. 151); O sur la formation professionnelle, la formation continue et l'orientation
+
 professionnelle (OFOP); en vigueur dès le 1. 1. 2006
 1.3.2006 O
 ROB 06–36 (art. 20); O sur la procédure de naturalisation et d'admission au droit de cité (O sur la
@@ -10249,7 +10534,6 @@ CHA); en vigueur dès le 1. 8. 2008
 ROB 08–94; en vigueur dès le 1. 11. 2008
 17.9.2008 O
 ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en vigueur dès le 1. 1. 2009
-
 22.10.2008 O
 ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès le 1. 1. 2009
 29.10.2008 O
@@ -10258,6 +10542,7 @@ ROB 08–124 (art. 62); O sur les routes (OR); en vigueur dès le 1. 1. 2009
 ROB 08–125 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
 de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
 26.11.2008 O
+
 ROB 09–2; en vigueur dès le 1. 2. 2009
 21.1.2009 O
 ROB 09–19 (art. 41); O cantonale sur la protection des animaux (OCPA); en vigueur dès le 1. 4. 2009
@@ -10302,7 +10587,6 @@ OSP); en vigueur dès le 1. 1. 2011
 27.10.2010 O
 ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
 tribunaux; en vigueur dès le 1. 1. 2011
-
 24.11.2010 O
 ROB 10–104; en vigueur dès le 1. 2. 2011
 15.12.2010 O
@@ -10311,6 +10595,7 @@ ROB 11–5 (II.); O sur la viticulture (OVit); en vigueur dès le 1. 3. 2011
 ROB 11–44; en vigueur dès le 1. 8. 2011
 29.6.2011 O
 ROB 11–63 (II.); O sur la production et la commercialisation dans l'agriculture (OPCA); en vigueur dès le
+
 1. 8. 2011
 21.9.2011 O
 ROB 11–111 (art. 17); O cantonale sur les médicaments vétérinaires (OCMédV); en vigueur dès le 1. 1.
@@ -10335,3 +10620,12 @@ GRUDIS); en vigueur dès le 1. 4. 2012
 23.5.2012 Oi
 ROB 12–45 (II.); O portant introduction de la loi fédérale sur les documents d'identité (OiLDI); en vigueur
 dès le 1. 8. 2012
+4.7.2012 O
+ROB 12–60 (II.); O sur le contrôle des viandes (OCoV); en vigueur dès le 1. 1. 2013
+19.9.2012 O
+ROB 12–92 (II.); O sur la protection des animaux et les chiens (OPAC); en vigueur dès le 1. 1. 2013
+17.10.2012 O
+ROB 12–86 (II.); O concernant le système d'information sur les données relatives aux immeubles (O
+GRUDIS); en vigueur dès le 1. 1. 2013
+24.10.2012 O
+ROB 12–97 (art. 15); O sur la protection de l'enfant et de l'adulte (OPEA); en vigueur dès le 1. 1. 2013
