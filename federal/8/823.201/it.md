@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordinanza del 21 maggio 2003 sui lavoratori distaccati in Svizzera (ODist)"
 short: "ODist"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui lavoratori distaccati in Svizzera
 823.201
 
 (ODist)
-del 21 maggio 2003 (Stato 1° gennaio 2010)
+del 21 maggio 2003 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2, 4, 6, 7, 9, 14 e 15 della legge federale dell’8 ottobre 19991
@@ -331,7 +331,7 @@ l’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla mi
 (RS 142.513).
 RS 142.513
 Introdotto dal n. 11 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
-d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 1945).
 
 Lavoratori distaccati. O
 
@@ -559,9 +559,9 @@ SECO.21
 Direzione del lavoro della SECO. Alla Direzione del lavoro incombe pure il segretariato della commissione. Per il resto la commissione si costituisce autonomamente.
 Essa emana un regolamento che fissa i dettagli della sua organizzazione, in particolare delle proprie competenze, di quelle delle sottocommissioni, dei membri e della
 presidenza. Il suo regolamento è sottoposto all’approvazione del Dipartimento
-federale dell’economia.22
+federale dell’economia, della formazione e della ricerca (DEFR)22.23
 
-Sezione 4:23 Ispettori
+Sezione 4:24 Ispettori
 Art. 16a
 
 Entità dell’attività d’ispezione
@@ -592,7 +592,7 @@ f.
 
 collaborazione esistente tra il Cantone e gli interlocutori sociali ai fini di
 un’esecuzione comune della legge e dell’osservazione della situazione sul
-mercato del lavoro secondo l’articolo 360b capoverso 3 CO24;
+mercato del lavoro secondo l’articolo 360b capoverso 3 CO25;
 
 g.
 
@@ -602,18 +602,17 @@ Art. 16b
 
 Convenzione sulle prestazioni
 
-1 La
+1 La convenzione sulle prestazioni è conclusa tra il DEFR e i singoli Cantoni in virtù
 
-convenzione sulle prestazioni è conclusa tra il Dipartimento federale
-dell’economia (DFE) e i singoli Cantoni in virtù dell’articolo 7a capoverso 3 della
-legge.
-
+dell’articolo 7a capoverso 3 della legge.
 2 La convenzione sulle prestazioni precisa in particolare:
 
 21
 22
+
 23
 24
+25
 
 8
 
@@ -625,16 +624,20 @@ b.
 
 il finanziamento da parte della Confederazione;
 
-c.
-
-l’attuazione degli obiettivi d’esecuzione della legge;
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5655).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
 Introdotta dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
 RS 220
 
 Lavoratori distaccati. O
+
+c.
+
+l’attuazione degli obiettivi d’esecuzione della legge;
 
 d.
 
@@ -651,8 +654,8 @@ la durata della convenzione e la denuncia.
 823.201
 
 3 La convenzione sulle prestazioni può inoltre stabilire indicatori a cui riferirsi per
-
 valutare le prestazioni e i risultati.
+
 Art. 16c
 
 Compiti ispettivi
@@ -709,20 +712,16 @@ non sono invece prese in considerazione.
 
 tra le autorità cantonali e gli interlocutori sociali.
 
-Sezione 5:25 Numero di controlli
-Art. 16e
-Gli organi paritetici incaricati dell’esecuzione di contratti collettivi di lavoro e le
-commissioni tripartite incaricate dell’attività di ispezione conformemente all’articolo 7a della legge devono eseguire in totale 27 000 controlli all’anno. Il numero di
-25
-
-Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
-
 9
 
 823.201
 
 Mercato del lavoro e occasioni di lavoro
 
+Sezione 5:26 Numero di controlli
+Art. 16e
+Gli organi paritetici incaricati dell’esecuzione di contratti collettivi di lavoro e le
+commissioni tripartite incaricate dell’attività di ispezione conformemente all’articolo 7a della legge devono eseguire in totale 27 000 controlli all’anno. Il numero di
 controlli indennizzabili è stabilito nelle convenzioni sulle prestazioni previste
 nell’articolo 9 capoverso 3 della presente ordinanza e nell’articolo 7a capoverso 3
 della legge.
@@ -731,11 +730,13 @@ Capitolo 4: Autorità federali competenti
 Art. 17
 1 L’autorità federale competente ai sensi degli articoli 9 capoverso 3 e 14 della legge
 è la Direzione del lavoro della SECO.
-2 Il Dipartimento federale dell’economia è l’autorità federale competente per trattare
+2 Il
 
-i litigi che sorgono dall’esecuzione di controlli da parte della commissione tripartita
-ai sensi dell’articolo 360b capoverso 5 CO26.27
-Art. 17a28
+DEFR è l’autorità federale competente per trattare i litigi che sorgono
+dall’esecuzione di controlli da parte della commissione tripartita ai sensi
+dell’articolo 360b capoverso 5 CO27.28
+
+Art. 17a29
 
 Elenco dei datori di lavoro sanzionati
 
@@ -756,51 +757,33 @@ divieto temporaneo di offrire i propri servizi in Svizzera.
 Capitolo 5: Disposizioni finali
 Sezione 1: Modifica del diritto previgente
 Art. 18
-Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 23 novembre 199429 sul Registro centrale degli stranieri
-(Ordinanza RCS)
-Art 2 cpv. 1 lett. e
-…
+…30
 
 26
 27
-
 28
+
 29
+30
 
 10
 
+Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
 RS 220
 Nuovo testo giusta il n. II 86 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
 federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Introdotto dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-[RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2004 1569
-n. II 3 4813 all. n. 4, 2005 1321. RU 2006 1945 art. 23]
+Le mod. possono essere consultate alla RU 2003 1380.
 
 Lavoratori distaccati. O
 
 823.201
 
-Art. 4 cpv. 1 lett. m
-…
-Art. 7 cpv. 2 lett. h
-…
-2. Ordinanza del 20 maggio 198730 sulle tasse da riscuotere in applicazione
-della legge federale concernente la dimora e il domicilio degli stranieri
-(Ordinanza sulle tasse LDDS)
-Art. 12 cpv. 1 lett. n
-…
-
 Sezione 2: Entrata in vigore
 Art. 19
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° giugno 2003.
 2 Gli articoli 1–9 e 17–18 entrano in vigore il 1° giugno 2004.
-
-30
-
-[RU 1987 784, 1995 5266, 1998 847, 2002 3985, 2004 1569 n. II 4,
-2006 1945 all. 3 n. 3 3363 4869 n. I 1. RU 2007 5561 art. 14]
 
 11
 
@@ -815,4 +798,4 @@ Allegato31
 12
 
 Abrogato dal n. 11 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
-d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
+d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
