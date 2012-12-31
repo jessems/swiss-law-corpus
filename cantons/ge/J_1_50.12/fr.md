@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.12"
 title: "Contrat-type de travail des travailleurs au pair"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/174160/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/174162/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31306"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 13 décembre 2011 (a)
 (Entrée en vigueur : 1 er janvier 2012)
 
-Etat au 1 er janvier 2012
+Etat au 1 er janvier 2014
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360 du Code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
@@ -83,8 +83,8 @@ Art. 11 Absence de l’employeur
 En cas d’absence de l’employeur, le travailleur a droit à son salaire en espèces et en nature; à sa demande, l’employeur lui verse une indemnité de nourriture calculée au minimum
 selon les normes AVS en vigueur.
 Art. 12 Maladie (art. 324a CO)
-1 Le travailleur est assuré pour la perte de gain en cas de maladie, en vue d’une couverture de 80% du salaire pendant 720 jours dans une période de 900 jours, si les primes sont
-payées paritairement chaque mois, sauf accord écrit mettant la totalité des primes à la charge de l’employeur.
+1 Le travailleur est assuré pour la perte de gain en cas de maladie. La couverture est de 80% du salaire pendant 720 jours dans une période de 900 jours. Les primes sont payées
+paritairement chaque mois, sauf accord écrit mettant la totalité des primes à la charge de l’employeur.(1)
 2 En l’absence d’assurance perte de gain, lorsque les rapports de travail ont duré plus de 3 mois ou ont été conclus pour plus de 3 mois, l’employeur verse au travailleur le salaire pour
 un temps limité s’il est empêché de travailler pour un motif visé à l’article 324a, alinéas 1 et 3, CO, selon le barème ci-après :
 a) 3 semaines au cours de la première année de service chez le même employeur;
@@ -92,14 +92,13 @@ b) 1 mois, après 1 an de service chez le même employeur;
 c) 2 mois, après 2 ans de service chez le même employeur;
 d) 3 mois, après 5 ans de service chez le même employeur;
 e) 4 mois, après 10 ans de service chez le même employeur.
-3 L'employeur qui a conclu l'assurance perte de gain est libéré des obligations prévues à l'alinéa 2.
 
+3 L'employeur qui a conclu l'assurance perte de gain est libéré des obligations prévues à l'alinéa 2.
 4 L’employeur veille à ce que son personnel soit assuré pour les frais médicaux et pharmaceutiques; il n’est pas responsable du défaut d’assurance.
 Art. 13 Accidents (art. 324b CO)
 1 L’employeur assure son personnel contre les accidents professionnels et, si le travailleur est occupé au moins 8 heures par semaine, contre les accidents non professionnels.
 2 Les primes pour les accidents professionnels sont à la charge de l’employeur, les primes pour les accidents non professionnels à la charge de l’employé.
-Art. 14 Service militaire, service civil et protection civile
-(art. 324b CO)
+Art. 14 Service militaire, service civil et protection civile (art. 324b CO)
 En cas de service militaire, civil ou dans la protection civile en Suisse, l’employeur ne doit, à titre de salaire, que la différence entre les prestations d’assurance et les 4/5 du salaire,
 pendant 3 semaines au cours de la première année de service, 1 mois après 1 an de service, 2 mois après 2 ans de service, 3 mois après 5 ans de service et 4 mois après 10 ans de
 service.
@@ -163,10 +162,10 @@ Le contrat-type de travail pour les travailleurs au pair, du 18 janvier 2000, es
 Art. 25 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1 er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
-NOTE
+Annexe
 Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation/rsg/f/rsg_j1_50p12.html
 Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
-Au 1 er janvier 2012, les montants sont les suivants :
+Au 1 er janvier 2013, les montants sont les suivants :
 Par jour
 – petit déjeuner
 
@@ -195,17 +194,23 @@ Intitulé
 Date
 d'adoption
 
+Entrée en
+vigueur
+
 J 1 50.12
 
 CTT des travailleurs au pair
 
 13.12.2011
 
+01.01.2012
+
+18.12.2012
+
+01.01.2013
+
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 17/2g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
-Modification : néant
-
-Entrée en
-vigueur
-01.01.2012
+Modification :
+1. n.t. : 12/1
