@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.4"
 title: "Gesetz über die Sanitätsnotruf-Zentrale 144"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/20703/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/20707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4740"
 format: "pdf"
 ---
@@ -13,7 +13,8 @@ format: "pdf"
 Loi
 du 4 décembre 2008
 
-relative à la centrale 144 d’appels d’urgence sanitaire
+relative à la centrale 144 d’appels d’urgence sanitaire 1)
+1) Prorogé jusqu’au 31 décembre 2015 par l’ordonnance du 18.12.2012.
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi du 16 novembre 1999 sur la santé ;
@@ -22,7 +23,9 @@ Sur la proposition de cette autorité,
 
 Décrète :
 Art. 1
+
 Objet
+
 La présente loi règle l’organisation, le fonctionnement et le financement de
 la centrale 144 d’appels d’urgence sanitaire (la centrale).
 Art. 2
@@ -52,18 +55,16 @@ Tâches des associations de communes
 Les associations de communes pour les services médico-sociaux
 organisent, seules ou en collaboration, par district ou par région, les
 services d’ambulance. En particulier, elles définissent, en accord avec la
-Commission cantonale pour les mesures sanitaires d’urgence, les zones
-d’intervention.
 1
 
 Centrale 144 d'appels d'urgence sanitaire – L
 
-Art. 6
-
 821.0.4
 
+Commission cantonale pour les mesures sanitaires d’urgence, les zones
+d’intervention.
+Art. 6
 Financement
-
 Les charges d’exploitation de la centrale sont financées par le versement
 d’une enveloppe budgétaire à la charge de l’Etat, après déduction des
 participations de tiers.
@@ -85,6 +86,7 @@ pour toutes les questions liées à la gestion de la centrale. Elle veille à ce
 que celle-ci exerce sa mission d’une manière efficace, rationnelle et
 économique.
 3 Elle a en particulier les tâches suivantes :
+
 a) organiser la centrale pour tout ce qui concerne l’aménagement,
 l’équipement et le personnel ;
 b) se prononcer sur les budgets et les comptes de la centrale ;
@@ -108,15 +110,11 @@ au budget de la centrale.
 
 Centrale 144 d'appels d'urgence sanitaire – L
 
-Art. 9
-
 821.0.4
 
+Art. 9
 Dispositions finales
-
-1
-
-La présente loi est soumise au referendum législatif. Elle n’est pas
+1 La présente loi est soumise au referendum législatif. Elle n’est pas
 soumise au referendum financier.
 2 Elle déploie ses effets jusqu’au 31 décembre 2012. Le Conseil d’Etat est
 autorisé à en prolonger la durée de trois ans.
