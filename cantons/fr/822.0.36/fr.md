@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.36"
 title: "Verordnung über die provisorischen Tarife der Spitäler und Geburtshäuser"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/31546/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/31547/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6496"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 14 février 2012
 
 fixant les tarifs provisoires des hôpitaux et des maisons de
 naissance
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) ;
 Considérant :
@@ -48,9 +47,9 @@ financement hospitalier ne permet pas non plus la prolongation des tarifs
 négociations n’ont pas abouti, de leur fixation.
 1
 
-822.0.36
-
 Hôpitaux et maisons de naissance, tarifs provisoires – O
+
+822.0.36
 
 Afin d’éviter un vide juridique et un manque de liquidités pour les
 établissements hospitaliers en attente de pouvoir facturer les tarifs
@@ -81,37 +80,12 @@ Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
 Art. 1
-Les tarifs provisoires pour les hospitalisations somatiques aiguës (baserate)
-sont fixés comme il suit :
-tarifsuisse
-
-Helsana,
-Sanitas, KPT
-
-Autres assureurs
-
-Fr.
-
-Fr.
-
-Fr.
-
-hôpital fribourgeois (HFR)
-
-10 150.–
-
-10 150.–
-
-10 150.–
-
-Hôpital intercantonal
-de la Broye (HIB Payerne)
-
-9 756.–
-
-9 756.–
-
-9 756.–
+…
+Art. 2
+…
+Art. 3
+Les tarifs provisoires pour les hospitalisations psychiatriques sont des
+forfaits journaliers et sont fixés comme il suit :
 
 2
 
@@ -119,118 +93,6 @@ de la Broye (HIB Payerne)
 
 Hôpitaux et maisons de naissance, tarifs provisoires – O
 
-Hôpital Daler
-
-8 850.–
-
-8 850.–
-
-8 850.–
-
-Clinique Générale –
-Sainte-Anne SA
-
-9 200.–
-
-9 200.–
-
-9 200.–
-
-Maison de naissance
-Le Petit Prince
-
-9 830.–
-
-9 830.–
-
-9 830.–
-
-Art. 2
-Les tarifs provisoires pour les hospitalisations somatiques non aiguës
-(réadaptation, soins palliatifs) sont des forfaits journaliers et sont fixés
-comme il suit :
-tarifsuisse
-
-Helsana,
-Sanitas, KPT
-
-Autres
-assureurs
-
-Fr.
-
-Fr.
-
-Fr.
-
-hôpital fribourgeois HFR
-–
-
-réadaptation générale
-
-705.–
-
-705.–
-
-705.–
-
-–
-
-réadaptation cardiovasculaire
-
-636.–
-
-636.–
-
-636.–
-
-–
-
-réadaptation gériatrique
-
-699.–
-
-699.–
-
-699.–
-
-–
-
-neuroréhabilitation
-intensive
-
-763.–
-
-763.–
-
-763.–
-
-–
-
-soins palliatifs
-
-778.–
-
-778.–
-
-778.–
-
-638.–
-
-657.–
-
-638.–
-
-HIB Estavayer-le-Lac
-–
-
-prestations non aiguës
-
-Durée du séjour (en jours) = date de sortie – date d’entrée – jours de congé
-(application des règles et définitions pour la facturation SwissDRG).
-Art. 3
-Les tarifs provisoires pour les hospitalisations psychiatriques sont des
-forfaits journaliers et sont fixés comme il suit :
 tarifsuisse
 
 Helsana,
@@ -243,12 +105,6 @@ Fr.
 Fr.
 
 Fr.
-
-3
-
-822.0.36
-
-Hôpitaux et maisons de naissance, tarifs provisoires – O
 
 Forfait journalier primaire
 (durée inférieure à 180 jours)
@@ -278,4 +134,4 @@ n’aura pas d’effet suspensif.
 Art. 5
 Cette ordonnance entre en vigueur avec effet rétroactif au 1er janvier 2012.
 
-4
+3
