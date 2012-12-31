@@ -1,503 +1,379 @@
 ---
 jurisdiction: "TI"
 number: "951.100"
-title: "Legge sull'avvocatura"
+title: "Legge sull’avvocatura"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/102363/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/102373/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19843"
 format: "pdf"
 ---
 
 3.2.1.1
 Legge
-sull'avvocatura
-(del 16 settembre 2002)
+sull’avvocatura (LAvv)
+(del 13 febbraio 2012)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
--
+–
+–
 
-richiamata la legge federale sulla libera circolazione degli avvocati del 23 giugno 2000
-(LLCA);
-visto il messaggio 5 marzo 2002 n. 5215 del Consiglio di Stato;
-visto il rapporto 4 settembre 2002 n. 5215 R della Commissione della legislazione,
-d e c r e t a :
-Capitolo I
-Monopolio dell'avvocato
+visto il messaggio 12 ottobre 2010 n. 6406 del Consiglio di Stato;
+visto il rapporto 28 novembre 2011 n. 6406R della Commissione della legislazione,
+decreta:
+Capitolo primo
+Disposizioni generali
 
-Definizione ed estensione
-1Il monopolio dell'avvocato consiste nel diritto di rappresentare e di assistere una
+Oggetto
 Art. 1
-parte davanti ai tribunali civili, penali e di applicazione della pena e davanti alle autorità
-inquirenti o di accusa, a meno che la legge non disponga altrimenti.[1]
-2Possono svolgere attività soggetta al monopolio:
-a) gli avvocati che sono iscritti nel registro cantonale degli avvocati;
-b)
-gli avvocati iscritti nell'albo pubblico degli avvocati degli Stati membri dell'Unione
-europea (in seguito EU) o dell'Associazione europea di libero scambio (in seguito AELS),
-autorizzati a esercitare permanentemente la rappresentanza in giudizio in Svizzera con il
-loro titolo professionale di origine;
-c)
-gli avvocati membri di uno Stato dell'UE o dell'AELS che forniscono in Svizzera una
-prestazione di servizio ai sensi della Legge federale sulla libera circolazione degli avvocati
-(LLCA).
-3La qualiﬁca di avvocato, nel libero esercizio professionale, spetta unicamente a chi soddisfa
-una delle condizioni poste dal capoverso precedente e soggiace di conseguenza alle autorità
-cantonali di sorveglianza.
-Praticanti
+
+La presente legge disciplina la professione di avvocato e applica la legge federale del 23 giugno 2000
+sulla libera circolazione degli avvocati (LLCA).
+
+Rappresentanza professionale
+1La rappresentanza professionale davanti alle autorità giudiziarie e di conciliazione in
 Art. 2
-I praticanti di uno studio di avvocatura nel Cantone, iscritti nell'apposito elenco,
-sono ammessi a rappresentare od assistere le parti nell'ambito delle disposizioni speciali della
-presente legge e del relativo regolamento.
-Capitolo II
-Presupposti per l'esercizio della professione
-Registro cantonale degli avvocati
-1L'iscrizione al registro cantonale degli avvocati è accordata dalla Camera per
-Art. 3
-l'avvocatura e il notariato, su richiesta, a coloro che:
-a)
-dispongono di un indirizzo professionale nel territorio cantonale e adempiono ai requisiti
-fissati dagli art. 7 e 8 della legge federale sulla libera circolazione degli avvocati;
-b)
-abbiano rilasciato la dichiarazione di fedeltà davanti alla Camera per l'avvocatura e il
-notariato;
-c)
-dimostrino di avere una copertura assicurativa per la responsabilità civile, le cui
-prestazioni minime sono ﬁssate dal Tribunale di appello; la copertura assicurativa si
-estende anche ad eventuali praticanti.
-2Le iscrizioni nel registro cantonale degli avvocati possono essere impugnate mediante ricorso
-alla stessa Camera per l'avvocatura e il notariato, nel termine di 15 giorni dall'intimazione.
-3Per le modalità di tenuta del registro cantonale degli avvocati fa stato l'art. 5 cpv. 2 LLCA.
-4Per l'iscrizione degli avvocati degli Stati membri dell'UE o dell'AELS nel registro cantonale
-degli avvocati fanno stato gli art. 30, 31 e 32 LLCA.
-Albo pubblico degli avvocati degli
-Stati membri dell'UE o dell'AELS
-1L'iscrizione all'albo pubblico degli avvocati degli Stati membri dell'UE o dell'AELS
-Art. 4
-autorizzati ad esercitare permanentemente la rappresentanza in giudizio in Svizzera con il loro
-
-titolo originario avviene ad opera della Camera per l'avvocatura e il notariato se sono
-adempiute le condizioni di cui all'art. 28 cpv. 2 LLCA.
-2L'albo contiene i seguenti dati personali:
-a) il cognome, il nome, la data di nascita e il luogo di origine o la cittadinanza;
-b) il o gli indirizzi professionali e, se del caso, il nome dello studio legale;
-c) le misure disciplinari non cancellate.
-Elenco dei praticanti
-1La Camera per l'avvocatura e il notariato iscrive nell'elenco dei praticanti i
-Art. 5
-richiedenti che adempiono le condizioni previste dall'art. 8 lett. a, b e c LLCA e per i quali si
-assume la responsabilità un avvocato iscritto presso il registro cantonale degli avvocati con
-uno studio nel Cantone.
-2L'iscrizione nell'elenco è limitata a due anni e può essere prolungata per ulteriori due anni al
-massimo.
-Radiazione
-1La Camera per l'avvocatura e il notariato radia dal registro cantonale o dall'albo
-Art. 6
-pubblico degli avvocati chi non adempie più le condizioni richieste conformemente all'art. 9
-LLCA, chi espressamente vi rinuncia o chi è stato oggetto del divieto definitivo di esercitare.
-2La rinuncia non esclude l'apertura di un procedimento disciplinare. Il procedimento di
-radiazione è avviato d'uﬃcio; le norme concernenti il procedimento disciplinare si applicano
-per analogia.
-3La radiazione dall'elenco dei praticanti avviene per analogia, ad opera della Camera per
-l'avvocatura e il notariato.
-4I capoversi 1, 2 e 3 si applicano per analogia anche agli avvocati iscritti all'albo pubblico.
-Domanda di riammissione
-1Il radiato dal registro cantonale o dall'albo pubblico può chiedere la riammissione
-Art. 7
-all'esercizio dell'avvocatura dimostrando di soddisfare i requisiti previsti per l'iscrizione. Non
-può presentare domanda di riammissione chi è stato radiato poiché oggetto di divieto
-definitivo di esercitare.
-2La domanda è presentata alla Camera per l'avvocatura e per il notariato.
-3I capoversi 1 e 2 si applicano per analogia anche agli avvocati iscritti all'albo pubblico.
-Esami di capacità
-I. Condizioni di ammissione
-Art. 8
-La Camera per l'avvocatura e il notariato ammette all'esame di capacità il
-richiedente che:
-a)
-è in possesso di una licenza o di un master, ottenuti dopo studi in giurisprudenza,
-rilasciati da un'università svizzera, oppure di un diploma equivalente conferito da
-un'università di uno Stato cui la svizzera è vincolata da un accordo sul riconoscimento
-reciproco dei diplomi.
-È parimenti riconosciuto il diploma estero equivalente alla licenza o al master ottenuto
-dopo studi in giurisprudenza in lingua italiana;[2]
-b)
-ha compiuto un periodo biennale di praticantato, di cui almeno uno in uno studio legale
-nel Cantone; egli può compiere la parte rimanente presso un'autorità giudiziaria
-cantonale, federale o di un altro Cantone o presso un'amministrazione pubblica del
-Cantone o della Confederazione, nel settore del contenzioso, sotto competente guida
-professionale o in uno studio legale in Svizzera; nel computo della pratica non sono
-considerati i periodi di pratica già considerati per l'ammissione all'esame di capacità in un
-altro Cantone;[3]
-c) ha l'esercizio dei diritti civili;
-d) gode di ottima reputazione e garantisce un'attività irreprensibile;
-e) non è gravato da attestati di carenza di beni.
-II. Modalità di esame
-1L'esame di capacità ha lo scopo di accertare se il candidato ha conoscenze
-Art. 9
-giuridiche teoriche e pratiche per l'esercizio corretto della professione.
-2Il Tribunale di appello rilascia al candidato il certiﬁcato di capacità ticinese quando il
-candidato ha superato l'esame di capacità; il candidato che non supera l'esame di capacità ha
-la possibilità di ripeterlo al massimo per due volte.
-3La Camera per l'avvocatura e il notariato può revocare il certiﬁcato di capacità ticinese se
-risulta che sia stato conseguito traendo in inganno l'autorità esaminatrice.
-4Il Tribunale di appello emana, nell'ambito del regolamento, le norme esecutive per gli esami
-e designa l'autorità esaminatrice; quest'ultima è pure competente per svolgere la prova
-
-attitudinale e il colloquio di verifica ai sensi degli art. 31 e 32 LLCA e ne determina le modalità.
-5La prova attitudinale verte sulle medesime materie dell'esame di capacità.
-Denominazione professionale
-Art. 10
-Nell'esercizio della professione l'avvocato deve menzionare la sua iscrizione nel
-registro degli avvocati del Cantone Ticino.
-Capitolo III
-Doveri dell'avvocato
-In generale
-1L'avvocato è tenuto ad esercitare la professione con cura e diligenza, in piena
-Art. 11
-indipendenza e a dimostrarsi degno della considerazione che questa esige, tanto nell'esercizio
-delle funzioni di cui gli è riservato il monopolio, quanto nell'ulteriore sua attività professionale
-e in genere nel suo comportamento.
-2Egli ossequia segnatamente la LLCA, la presente legge e il relativo regolamento, rispetta le
-norme deontologiche e lo statuto dell'Ordine degli avvocati.[4]
-Lingua
-Art. 12
-Nella corrispondenza, negli allegati e nelle esposizioni orali davanti ad autorità
-ticinesi l'avvocato usa la lingua italiana.
-Difesa e patrocinio d'ufficio
-1Ogni avvocato iscritto nel registro cantonale degli avvocati è tenuto ad assumere
-Art. 13
-le difese d'ufficio e accettare i mandati di gratuito patrocinio nel Cantone.
-2Il regolamento stabilisce le condizioni dell'aﬃdamento di difese e patrocini d'uﬃcio a
-praticanti.
-3La rimunerazione è stabilita dalla Legge sul patrocinio d'ufficio e sull'assistenza giudiziaria.[5]
-Valori e atti
-1L'avvocato custodisce, conformemente all'art. 12 lett. h LLCA, le somme di
-Art. 14
-denaro, le carte valori e le altre cose fungibili aﬃdategli in modo da poterle restituire in ogni
-momento. Restano riservati i diritti di compensazione e ritenzione previsti dalla legge.
-2Gli atti che gli sono aﬃdati sono restituiti all'avente diritto alla prima richiesta, siano o meno
-coperti i di lui onorari.
-3Gli atti aﬃdati, di cui non è richiesta la restituzione e gli altri atti degli incarti sono conservati
-per almeno dieci anni dopo la conclusione deﬁnitiva della causa o in caso di soluzione
-extragiudiziale dopo l'invio della nota onorario.
-Rendiconto
-1L'avvocato tiene le registrazioni necessarie per stabilire in ogni momento la
-Art. 15
-distinta delle sue prestazioni nonché degli impegni e dei crediti che ne derivano.
-2A richiesta egli presenta in ogni momento al mandante la distinta delle spese, degli incassi e
-degli onorari.
-3I giustificativi sono conservati per almeno dieci anni.
-Onorario
-1L'onorario dell'avvocato è retto dall'accordo tra l'avvocato e il cliente, con la
-Art. 15a[6]
-riserva del rispetto delle regole professionali e deontologiche.
-2Per la determinazione dell'onorario l'avvocato ha riguardo alla complessità e all'importanza
-del caso, a valore e all'estensione della pratica, alla sua competenza professionale e alla sua
-responsabilità, al tempo e alla diligenza impiegati, alla situazione personale e patrimoniale
-delle parti, all'esito conseguito e alla sua prevedibilità.
-Obbligo del segreto professionale
-Art. 16
-L'avvocato è tenuto al segreto professionale ai sensi dell'art. 13 LLCA.
-Capitolo IV
+materia civile e davanti alle autorità giudiziarie e di perseguimento in materia penale è riservata
+agli avvocati iscritti nel registro cantonale o che beneficiano della libera circolazione secondo la
+LLCA, salvo diversa disposizione della legge.
+2I praticanti di uno studio di avvocatura nel cantone, iscritti nell’apposito elenco, sono ammessi a
+rappresentare e ad assistere le parti nell’ambito delle disposizioni speciali della presente legge e
+del relativo regolamento.
+Capitolo secondo
 Organizzazione
-In generale
-Art. 17[7]
-L'Ordine degli avvocati, con i suoi organi, e il Tribunale di appello con la Camera
-per l'avvocatura e per il notariato garantiscono un corretto esercizio della professione,
-secondo le rispettive competenze fissate dalla presente legge.
+Ordine degli avvocati
+1L’Ordine degli avvocati del Cantone Ticino è una corporazione di diritto pubblico, della
+Art. 3
+quale possono far parte gli avvocati iscritti nel registro cantonale e all’albo pubblico degli avvocati
+degli Stati membri dell’UE o dell’AELS; possono essere membri dell’ordine anche gli avvocati con
+indirizzo professionale nel cantone iscritti in un altro registro cantonale.
+2L’Ordine degli avvocati promuove la dignità e l’esercizio corretto della professione e viene
+coinvolto dallo Stato, in particolare, per:
+–
+discutere i problemi generali dell’avvocatura e dell’amministrazione della giustizia;
+–
+preparare atti legislativi nel settore dell’amministrazione della giustizia;
+–
+organizzare gli esami di avvocatura e la formazione di avvocati e praticanti;
+–
+garantire l’intervento di un avvocato in caso di necessità (assistenza giudiziaria, picchetto
+penale, eccetera);
+–
+formulare le proposte di nomina degli avvocati nelle commissioni;
+–
+emanare norme deontologiche.
+3L’Ordine degli avvocati è l’organismo competente a ricorrere ai sensi dell’articolo 6 capoverso 4
+LLCA.
+Commissione per l’avvocatura
+I. Composizione
+1La Commissione per l’avvocatura si compone di tre membri e tre supplenti nominati
+Art. 4
+dal Tribunale di appello per il periodo di due anni:
+–
+il presidente e il suo supplente sono nominati tra i giudici del Tribunale di appello;
+–
+un membro e un supplente sono nominati tra i magistrati e gli ex magistrati non iscritti nel
+registro degli avvocati;
+–
+un membro e un supplente sono nominati tra gli avvocati iscritti nel registro cantonale,
+interessati ad assumere la carica.
+2Il Tribunale di appello cura il segretariato.
+II. Competenze
 
-Autorità cantonale di sorveglianza
-Art. 18
-La sorveglianza ai sensi dell'art. 14 LLCA è esercitata dalla Camera per
-l'avvocatura e il notariato e dalla Commissione di disciplina dell'Ordine degli avvocati.
-I. Ordine degli avvocati
-Art. 19
-Gli avvocati iscritti al registro cantonale degli avvocati e che hanno domicilio o
-studio nel Cantone formano l'Ordine degli avvocati. Questo è riconosciuto quale corporazione
-di diritto pubblico del diritto cantonale.
-Compiti
-1L'Ordine degli avvocati promuove la dignità della professione e l'esercizio corretto
-Art. 20
-di questa da parte dei suoi membri, tutela gli interessi della corporazione e dei suoi membri,
-veglia all'osservanza della collegialità fra gli avvocati e presta concorso all'autorità circa i
-problemi della legislazione.
-2L'Ordine degli avvocati esercita il potere disciplinare non espressamente assegnato dalla
-presente legge ad altra autorità.
-3…[8]
-Organi: in generale
-Art. 21[9]
-Gli organi dell'Ordine degli avvocati sono l'Assemblea dell'Ordine, il Consiglio
-dell'Ordine e la Commissione di disciplina.
-A. Assemblea
-Art. 22[10] 1L'Assemblea dell'Ordine è l'organo superiore dell'Ordine.
-2Essa si riunisce ordinariamente almeno una volta all'anno.
-3Essa adotta gli statuti, ﬁssa i contributi annui, emana le norme deontologiche e nomina il
-Consiglio dell'Ordine e la Commissione di disciplina al primo scrutinio a maggioranza assoluta
-e al secondo scrutinio a maggioranza relativa dei presenti.
-4Gli statuti e le norme deontologiche soggiacciono all'approvazione del Tribunale di appello. In
-casi di inadempienza o di insanabile disaccordo, il Tribunale di appello svolge funzioni
-sostitutive dell'assemblea nell'emanazione di tutte o di parte delle predette norme.
-B. Consiglio dell'Ordine
-1Il Consiglio dell'Ordine è l'organo esecutivo dell'Ordine.
-Art. 23
-2Esso è composto di un presidente, un vice-presidente e di 5 membri appartenenti all'Ordine.
-3I membri del Consiglio rimangono in carica due anni e sono al massimo rieleggibili per due
-periodi di mandato.
-4Il presidente può essere nominato oltre questo limite.
-C. Commissione di disciplina
-a. Composizione
-1La Commissione di disciplina è l'autorità di prima istanza in materia disciplinare; è
-Art. 24
-composta del presidente dell'Ordine, di due membri e due supplenti ed è sempre rieleggibile.
-2Il presidente, i membri e i supplenti sono nominati dall'Assemblea dell'Ordine.
-b. Compiti
-1Alla Commissione di disciplina vanno trasmessi tutti i reclami e le segnalazioni
-Art. 25
-riguardanti le infrazioni commesse da avvocati.
-2Essa esercita quale istanza inferiore il potere disciplinare sugli avvocati e sui praticanti per
-tutte le violazioni da essi commesse alla LLCA, alla presente legge, e ad altre leggi cantonali e
-federali, al regolamento, alle norme deontologiche e allo statuto.[11]
-3Le decisioni della Commissione di disciplina cresciute in giudicato sono equiparate a sentenze
-esecutive.
-D.
-Art. 26
-Art. 27
+1
 
-…[12]
-…[13]
+1La Commissione per l’avvocatura:
+Art. 5
+a) tiene il registro cantonale degli avvocati, l’albo pubblico degli avvocati degli Stati membri
+dell’UE o dell’AELS e l’elenco dei praticanti e degli alunni giudiziari;
+b) decide le iscrizioni e le radiazioni nel registro cantonale degli avvocati, all’albo pubblico e
+nell’elenco dei praticanti;
+c) decide la qualità di avvocato ai sensi dell’articolo 22 LLCA;
+d) ammette agli esami di capacità;
+e) revoca il certificato di capacità;
+f) sospende a titolo cautelare gli avvocati e i praticanti dall’esercizio della professione e adotta
+le altre misure cautelari conformemente all’articolo 31;
+g) funge da autorità di vigilanza in materia di segreto professionale di cui all’articolo 321 del
+codice penale svizzero del 21 dicembre 1937.
+2Il presidente può decidere i casi non controversi di cui al capoverso 1 lettere b, c e d; l’interessato
+può domandare il riesame della decisione presidenziale alla Commissione per l’avvocatura.
 
-E. Diritto suppletorio
-Art. 28
-Per tutto quanto non previsto dalla presente legge, l'Ordine degli avvocati si
-organizza liberamente e attribuisce liberamente le competenze nel proprio interno.
-II. Tribunale di appello
-Competenze
-1Il Tribunale di appello emana il regolamento di cui all'art. 50 e rilascia i certiﬁcati
-Art. 29
+Commissione esaminatrice
+1La Commissione esaminatrice è competente per la tenuta degli esami e per svolgere
+Art. 6
+la prova attitudinale e il colloquio di verifica ai sensi degli articoli 31 e 32 LLCA.
+2La Commissione per l’avvocatura stabilisce la composizione della Commissione esaminatrice e
+ne designa i membri per un periodo di due anni.
+Commissione di disciplina
+1La Commissione di disciplina è l’autorità cantonale di sorveglianza ai sensi dell’articolo
+Art. 7
+14 LLCA.
+2Essa esercita il potere disciplinare sugli avvocati e sui praticanti per tutte le violazioni da essi
+commesse alla LLCA.
+3Si compone di tre membri e di tre supplenti e si avvale di un segretario cui può essere delegata
+l’istruttoria designati dalla Commissione per l’avvocatura per un periodo di due anni tra gli avvocati
+iscritti nel registro cantonale.
+4La Commissione di disciplina si organizza liberamente.
+Capitolo terzo
+Esercizio della professione
+Registro cantonale degli avvocati
+Art. 8
+La Commissione per l’avvocatura iscrive nel registro cantonale degli avvocati il
+richiedente che:
+a) dispone di un indirizzo professionale nel cantone e adempie i requisiti fissati dagli articoli 7 e
+8 LLCA;
+b) ha rilasciato la dichiarazione di fedeltà davanti al Tribunale di appello.
+Albo pubblico degli avvocati degli
+Stati membri dell’UE o dell’AELS
+Art. 9
+La Commissione per l’avvocatura iscrive all’albo pubblico degli avvocati degli Stati
+membri dell’Unione europea (UE) o dell’Associazione europea di libero scambio (AELS)
+autorizzati ad esercitare permanentemente la rappresentanza in giudizio in Svizzera con il loro
+titolo professionale di origine il richiedente che adempie le condizioni di cui all’articolo 28
+capoverso 2 LLCA.
+Elenco dei praticanti e degli alunni giudiziari
+1Nell’elenco sono iscritti i richiedenti che adempiono le condizioni di cui all’articolo 7
+Art. 10
+capoverso 1 lettera a e capoverso 3 e all’articolo 8 capoverso 1 lettere a-c LLCA; per i praticanti in
+uno studio di avvocatura vi deve essere l’assunzione di responsabilità da parte di un avvocato
+iscritto nel registro cantonale degli avvocati.
+2L’iscrizione nell’elenco è limitata a due anni e può essere prolungata per ulteriori due anni al
+massimo.
+Radiazione e revoca del certificato di capacità
+1La Commissione per l’avvocatura radia dal registro chi non adempie più le condizioni
+Art. 11
+di iscrizione (art. 9 LLCA), chi vi rinuncia o chi è oggetto del divieto definitivo di esercitare.
 
-di capacità.
-2Esso approva gli statuti e le norme deontologiche e determina la copertura assicurativa
-minima.[14]
-III. Camera per l'avvocatura e il notariato
-Competenze
-1La Camera per l'avvocatura e il notariato è l'autorità superiore in materia di
-Art. 30
-segreto professionale ai sensi dell'art. 321 CPS.
-2La Camera per l'avvocatura e il notariato:
-a) allestisce il registro cantonale degli avvocati, l'albo pubblico e l'elenco dei praticanti;
-b) decide le iscrizioni e le radiazioni nel registro cantonale degli avvocati, nell'albo pubblico
-e nell'elenco dei praticanti;
-c) decide la qualità di avvocato giusta l'art. 22 LLCA;
-d)
-decide l'ammissione agli esami di capacità e promulga le disposizioni per l'esame dei
-candidati;
-e) riceve la dichiarazione di fedeltà di chi chiede di essere iscritto al registro cantonale;
-f)
-decide la revoca del certificato di capacità;
-g) decide la sospensione a titolo cautelare degli avvocati e dei praticanti dall'esercizio della
-professione conformemente all'art. 40;
-h) ...[15]
-IV. Commissione di ricorso
-sulla magistratura[16]
-Art. 31[17]
-Contro le decisioni della Camera per l'avvocatura e per il notariato è dato
-ricorso alla Commissione di ricorso sulla magistratura entro il termine di quindici giorni.
-Art. 32
-
-…[18]
-Capitolo V
-Procedimento disciplinare
-
-Misure disciplinari
-1Le misure disciplinari sono rette esclusivamente dall'art. 17 LLCA.
-Art. 33
-2Colui che si rende punibile disciplinarmente può essere esentato dalla pena ove debba
-comunque essere stralciato dal registro o rinunci all'iscrizione.
-Apertura del procedimento
-1Il procedimento è avviato presso la Commissione di disciplina su denuncia scritta
-Art. 34
-del cliente o di un terzo, degli uﬃci dell'amministrazione pubblica, di un tribunale, d'uﬃcio
-oppure su richiesta dell'avvocato stesso.
-2Al denunciante deve essere data ampia possibilità di provare la denuncia; per il resto, egli
-non ha qualità di parte nel procedimento.
-3Se la denuncia risulta manifestamente infondata, al denunciante possono essere accollate
-spese di procedura; in tal caso egli è legittimato a ricorrere.
-4La Commissione di disciplina notiﬁca alla Camera per l'avvocatura e il notariato ogni apertura
-di un procedimento disciplinare.
-5La procedura deve essere condotta in modo sollecito.
-Diritto di essere sentito
-Art. 35
-L'avvocato oggetto del procedimento deve essere sentito sugli addebiti che gli
-vengono mossi e deve essergli offerta la possibilità di prendere conoscenza degli atti.
-Prove e verbali
-1La Commissione di disciplina su richiesta o d'uﬃcio può ordinare la produzione
-Art. 36
-d'incarti o di documenti e sentire testimoni.
-2Di tutti gli atti di procedura deve essere tenuto verbale.
-Decisione
-1Le decisioni della Commissione di disciplina devono essere motivate ed emanate,
-Art. 37
-di regola, entro 30 giorni dalla chiusura dell'istruttoria.
-2Le tasse di giustizia e le spese sono devolute all'Ordine degli avvocati.
-Ricorso
-1Contro le decisioni della Commissione di disciplina è dato ricorso nel termine di 15
-Art. 38
-giorni dall'intimazione alla Camera per l'avvocatura e il notariato.
 2
 
-2Il ricorso, debitamente motivato, va presentato in forma scritta.
-3Per il resto sono applicabili, per analogia, le disposizioni della legge di procedura per le cause
+2Il procedimento di radiazione è avviato d’ufficio o su segnalazione; le norme concernenti il
 
-amministrative.
-Trasmissione d'ufficio
-1Tutte le decisioni della Commissione di disciplina vanno intimate alla Camera per
-Art. 39
-l'avvocatura e il notariato.
-2Questa riesamina d'uﬃcio le decisioni della Commissione di disciplina, indipendentemente
-dal diritto di ricorso di cui all'art. 38.
-3Accertati fondati motivi di modiﬁca della decisione, la Camera per l'avvocatura e il notariato
-riapre il procedimento disciplinare entro due mesi dal ricevimento della decisione; entro lo
-stesso termine ne dà comunicazione all'interessato e alla Commissione di disciplina.
-Quest'ultima deve essere sentita.
-4Valgono per la procedura le disposizioni di cui agli art. 35, 36 e, in via analogetica, l'art. 37
-della presente legge.
-Misure cautelari
-1Se un avvocato è soggetto ad un procedimento penale, oppure pende contro di lui
-Art. 40
-un procedimento per la radiazione dal registro cantonale o dall'albo pubblico, la Camera per
-l'avvocatura e il notariato può sospenderlo a titolo cautelare dall'esercizio della professione in
-attesa della decisione deﬁnitiva, ove comprovate circostanze consentono di concludere che il
-divieto di esercitare la professione non potrà essere evitato.
-2I magistrati dell'Ordine penale comunicano d'uﬃcio alla Camera per l'avvocatura e il
-notariato l'apertura di un procedimento penale contro un avvocato.
-3La Camera per l'avvocatura e il notariato può prendere anche altre misure provvisionali per la
-tutela degli interessi dei clienti.
-4Nell'ambito di un procedimento disciplinare la sospensione a titolo cautelare è di competenza
-della Commissione di disciplina conformemente all'art. 17 cpv. 3 LLCA.
-5I ricorsi giusta l'art. 38 non hanno eﬀetto sospensivo, salvo decisione contraria del presidente
-della Camera per l'avvocatura e il notariato.
+procedimento disciplinare si applicano per analogia.
+3La Commissione per l’avvocatura può revocare il certificato di capacità se è stato conseguito con
+l’inganno, in caso di esercizio abusivo della professione o per altri motivi gravi; per le stesse
+ragioni la Commissione può vietare l’uso nel Cantone del titolo di avvocato conseguito all’estero o
+in altri cantoni.
+4I capoversi precedenti si applicano per analogia anche agli avvocati iscritti all’albo pubblico e ai
+praticanti.
+Domanda di riammissione
+1L’interessato può domandare alla Commissione per l’avvocatura la riammissione nel
+Art. 12
+registro se dimostra di soddisfare i requisiti previsti per l’iscrizione; chi è stato radiato poiché
+oggetto di divieto definitivo di esercitare non può presentare la domanda di riammissione.
+2Il capoverso 1 si applica per analogia anche agli avvocati iscritti all’albo pubblico e ai praticanti.
+Esami di capacità
+I. Condizioni di ammissione
+Art. 13
+La Commissione per l’avvocatura ammette all’esame di capacità il richiedente che:
+a) adempie le condizioni dell’articolo 7 capoverso 1 lettera a o capoverso 2 e dell’articolo 8
+capoverso 1 lettere a-c LLCA;
+b) ha compiuto un periodo biennale di praticantato, di cui almeno uno in uno studio legale nel
+Cantone; egli può compiere la parte rimanente presso un’autorità giudiziaria cantonale,
+federale o di un altro Cantone o presso un’amministrazione pubblica del Cantone o della
+Confederazione, nel settore del contenzioso, sotto competente guida professionale o in uno
+studio legale in Svizzera; nel computo della pratica non sono considerati i periodi di pratica
+già considerati per l’ammissione all’esame di capacità in un altro Cantone.
+II. Modalità di esame
+1L’esame di capacità è condotto dalla Commissione esaminatrice e ha lo scopo di
+Art. 14
+accertare se il candidato ha conoscenze giuridiche teoriche e pratiche per l’esercizio corretto della
+professione.
+2Il Tribunale di appello rilascia il certificato di capacità al candidato che ha superato l’esame; il
+candidato che non supera l’esame ha la possibilità di ripeterlo al massimo per due volte.
+3La prova attitudinale verte sulle medesime materie dell’esame di capacità.
+Denominazione professionale
+1Nell’esercizio della professione l’avvocato deve menzionare la sua iscrizione nel
+Art. 15
+registro degli avvocati del Cantone Ticino; analogo obbligo incombe all’avvocato iscritto all’albo
+pubblico degli avvocati degli Stati membri dell’UE o dell’AELS.
+2La qualifica di avvocato, nel libero esercizio professionale, spetta unicamente a chi soddisfa una
+delle condizioni poste dal capoverso precedente e soggiace di conseguenza all’autorità cantonale
+di sorveglianza.
+Capitolo quarto
+Doveri dell’avvocato
+In generale
+Art. 16
+L’avvocato esercita la professione nel rispetto delle leggi, con cura e diligenza, in piena
+indipendenza e si dimostra degno della considerazione che questa esige, tanto nell’esercizio delle
+funzioni di cui gli è riservato il monopolio, quanto nell’ulteriore sua attività professionale e in
+genere nel suo comportamento.
+Lingua
+Art. 17
+Nella corrispondenza, negli allegati e nelle esposizioni orali davanti ad autorità ticinesi
+l’avvocato usa la lingua italiana.
+Difesa e patrocinio d’ufficio
+1Ogni avvocato iscritto nel registro cantonale degli avvocati è tenuto ad assumere le
+Art. 18
+difese d’ufficio e accettare i mandati di gratuito patrocinio nel Cantone.
+
+3
+
+2Il regolamento stabilisce le condizioni dell’affidamento di difese e patrocini d’ufficio a praticanti,
+
+ritenuto che questi hanno l’obbligo di assumere le difese d’ufficio, accettare i mandati di gratuito
+patrocinio e partecipare al picchetto penale.
+3La remunerazione è stabilita dal Consiglio di Stato mediante regolamento.
+Valori e atti
+1L’avvocato custodisce, conformemente all’articolo 12 lettera h LLCA, le somme di
+Art. 19
+denaro, le carte valori e le altre cose fungibili affidategli in modo da poterle restituire in ogni
+momento. Restano riservati i diritti di compensazione e ritenzione previsti dalla legge.
+2Gli atti che gli sono affidati sono restituiti all’avente diritto alla prima richiesta, sia o meno coperto
+l’onorario dell’avvocato.
+3Gli atti affidati, di cui non è richiesta la restituzione e gli altri atti degli incarti sono conservati per
+almeno dieci anni dopo la conclusione definitiva della causa o in caso di soluzione extragiudiziale
+dopo l’invio della nota d’onorario.
+Rendiconto
+1L’avvocato tiene le registrazioni necessarie per stabilire in ogni momento la distinta
+Art. 20
+delle sue prestazioni nonché degli impegni e dei crediti che ne derivano.
+2A richiesta egli presenta in ogni momento al mandante la distinta delle spese, degli incassi e degli
+onorari.
+3I giustificativi sono conservati per almeno dieci anni.
+Onorario
+1L’onorario dell’avvocato è retto dall’accordo tra l’avvocato e il cliente.
+Art. 21
+2Per la determinazione dell’onorario l’avvocato ha riguardo alla complessità e all’importanza del
+caso, al valore e all’estensione della pratica, alla sua competenza professionale e alla sua
+responsabilità, al tempo e alla diligenza impiegati, alla situazione personale e patrimoniale delle
+parti, all’esito conseguito e alla sua prevedibilità.
+Segreto professionale
+Art. 22
+L’avvocato è tenuto al segreto professionale ai sensi dell’articolo 13 LLCA.
+Capitolo quinto
+Procedimento disciplinare
+Misure disciplinari
+1Le misure disciplinari sono rette dall’articolo 17 LLCA.
+Art. 23
+2Chi si rende punibile disciplinarmente può essere esentato dalla pena ove debba comunque
+essere stralciato dal registro o rinunci all’iscrizione.
+3Con la rinuncia all’iscrizione o lo stralcio dal registro, dall’albo o dall’elenco dei praticanti la
+procedura disciplinare di regola decade; essa può essere aperta o continuata se vi è un interesse
+preminente all’accertamento della violazione.
+Apertura del procedimento
+1Il procedimento è avviato dalla Commissione di disciplina, su segnalazione di terzi, di
+Art. 24
+autorità o dell’Ordine degli avvocati o su domanda dell’avvocato stesso.
+2Al segnalante è data la possibilità di provare la segnalazione; per il resto, egli non ha qualità di
+parte nel procedimento.
+3Se la segnalazione risulta manifestamente infondata, al segnalante possono essere addossate le
+spese della procedura; in tal caso egli è legittimato a interporre ricorso.
+Prove
+Art. 25
+La Commissione di disciplina su richiesta o d’ufficio può ordinare la produzione di
+incarti o di documenti e sentire testimoni.
+Trasmissione d’ufficio
+Art. 26
+Le decisioni della Commissione di disciplina sono trasmesse all’Ordine degli avvocati
+qualora riguardino suoi membri.
 Obbligo di notifica
-1Le autorità e i funzionari sono obbligati a notiﬁcare senza indugio alla
-Art. 41
-Commissione di disciplina le violazioni della LLCA, delle disposizioni della presente legge, del
-relativo regolamento, delle norme deontologiche e dello statuto di cui hanno avuto
-conoscenza nell'esercizio delle loro funzioni.[19]
-2Le sentenze penali contro avvocati vanno trasmesse dal magistrato che le ha prolate alla
-Commissione di disciplina e alla Camera per l'avvocatura e il notariato.
-Libro dei ruoli
-1La Commissione di disciplina tiene un libro dei ruoli in cui vengono iscritte tutte le
-Art. 42
-denunce contro un avvocato e lo stadio della procedura.
-2Il libro dei ruoli viene trasmesso semestralmente per quanto di sua competenza alla Camera
-per l'avvocatura e il notariato.
-3Il libro dei ruoli può essere informatizzato.
-Assunzione del procedimento
-1La Camera per l'avvocatura e il notariato avoca a sé le competenze della
-Art. 43
-Commissione di disciplina in caso di inazione di quest'ultima.
-2L'inazione è presunta se la Commissione di disciplina non procede ad atti istruttori entro sei
-mesi dalla denuncia.
-3Se la Camera per l'avvocatura e il notariato avoca a sé la competenza della Commissione di
-disciplina, quest'ultima è tenuta a trasmetterle immediatamente l'incarto.
-Capitolo VI
-Procedimento di verifica delle note professionali
-Art. 44
-Art. 45
 
-…[20]
-…[21]
-Capitolo VII
+4
+
+1Le autorità e i funzionari notificano senza indugio alla Commissione di disciplina le
+Art. 27
+violazioni della LLCA, delle disposizioni della presente legge e delle norme di applicazione e delle
+norme deontologiche di cui hanno avuto conoscenza nell’esercizio delle loro funzioni.
+2Le autorità penali comunicano d’ufficio alla Commissione per l’avvocatura l’apertura di un
+procedimento penale contro un avvocato; esse le trasmettono inoltre un esemplare della decisione
+o della sentenza.
+
+Capitolo sesto
+Rimedi giuridici
+Rimedi di diritto
+1Contro le decisioni della Commissione per l’avvocatura, della Commissione
+Art. 28
+esaminatrice e della Commissione di disciplina è dato ricorso nel termine di quindici giorni al
+Tribunale cantonale amministrativo.
+2I ricorsi in materia cautelare non hanno effetto sospensivo, salvo decisione contraria dell’autorità
+di ricorso.
+Capitolo settimo
 Disposizioni penali
-
-Violazione del monopolio dell'avvocato
-1Chi senza adempiere i requisiti della LLCA esercita la professione di avvocato nel
-Art. 46
-
-Cantone Ticino è punito con la multa sino a fr. 20'000.--; in caso di recidiva la pena è la multa
-fino a franchi 100'000.--.[22]
-2Allegati scritti che recano la ﬁrma di un rappresentante non autorizzato a svolgere la
-professione di avvocato secondo i dettami della LLCA o di un praticante non iscritto all'elenco
-dei praticanti sono stralciati dagli atti.
-Capitolo VIII
+Esercizio abusivo della professione
+Art. 29
+Chi senza adempiere i requisiti della LLCA o della presente legge, oppure abusando
+della qualifica di avvocato, esercita la professione di avvocato, oppure avvalendosi del titolo di
+avvocato o in altro modo suscita l’impressione presso terzi di essere autorizzato all’esercizio della
+professione di avvocato nel Cantone Ticino, è punito con la multa fino a 100’000 franchi.
+Capitolo ottavo
 Disposizioni varie
-Assenze, ricuse ed esclusione
-1In mancanza di uno o più membri, la Commissione di disciplina si completa a cura
-Art. 47
-del presidente rispettivamente del vicepresidente in primo luogo con i supplenti e in caso di
-mancanza con altri membri dell'Ordine degli avvocati.[23]
-2Per la ricusa si applicano per analogia le disposizioni del CPC; la commissione decide sulla
-ricusa senza il membro ricusato e completandosi secondo le modalità del capoverso 1.[24]
+Procedura applicabile
+Art. 30
+A tutte le procedure in prima istanza e su ricorso è applicabile la legge di procedura per
+le cause amministrative.
+Misure cautelari
+1Se un avvocato è soggetto ad un procedimento penale oppure se contro di lui è
+Art. 31
+pendente un procedimento di radiazione dal registro cantonale, la Commissione per l’avvocatura
+può sospenderlo a titolo cautelare dall’esercizio della professione in attesa della decisione
+definitiva.
+2La Commissione per l’avvocatura può adottare anche altre misure cautelari per la tutela degli
+interessi dei clienti.
+3I capoversi 1 e 2 si applicano per analogia anche agli avvocati iscritti all’albo pubblico e ai
+praticanti.
 Tasse
-Art. 48
-Per gli atti e le prestazioni previste da questa legge, sono esatte tasse secondo
-una tariffa emanata dal Tribunale di appello, nell'ambito del regolamento.
-Notifica e pubblicazione di decisioni
-1Le decisioni prese in applicazione di questa legge sono notiﬁcate agli interessati
-Art. 49
-con motivazione scritta e indicazione dei termini di ricorso.
-2L'iscrizione al registro cantonale o all'albo pubblico, la rinuncia all'iscrizione e la radiazione
-degli avvocati sono pubblicate sul Foglio uﬃciale. La sospensione temporanea dell'esercizio
-della professione vi può essere pubblicata se le circostanze lo esigono.
-Regolamento
-1Il Tribunale di appello emana il regolamento di applicazione della presente
-Art. 50[25]
-legge, che comprenderà segnatamente le disposizioni concernenti gli esami e l'autorità
-esaminatrice (art. 9 cpv. 4), le condizioni dell'aﬃdamento di difese e patrocini d'uﬃcio ai
-praticanti (art. 13 cpv. 2), ulteriori norme procedurali relative ai procedimenti disciplinari (art.
-33 e segg.) e di iscrizione e radiazione dal registro cantonale e dall'albo degli avvocati e
-dall'elenco dei praticanti (art. 3 e segg.), le prestazioni minime dell'assicurazione per la
-responsabilità civile (art. 3 cpv. 1 lett. c), come pure la tariﬀa per gli atti e le prestazioni
-previste dalla presente legge (art. 48).
-2Il Consiglio di Stato, sentiti il Tribunale di appello e l'Ordine degli avvocati, emana la tariﬀa
-per i casi di assistenza giudiziaria e di difesa d'ufficio e per la fissazione delle ripetibili.
-Capitolo IX
-Disposizioni intertemporali e finali
-Diritto intertemporale
-1Le iscrizioni all'Albo degli avvocati del Cantone Ticino avvenute giusta la legge
-Art. 51
-sull'avvocatura del 15 marzo 1983 rimangono valide per sei mesi dall'entrata in vigore della
-presente legge.
-2L'avvocato che intende iscriversi nel registro cantonale degli avvocati deve inoltrare alla
-Camera per l'avvocatura e il notariato l'istanza corredata dai dati e dai documenti previsti
-dagli art. 5 lett. a-d e 8 LLCA entro sei mesi dall'entrata in vigore della presente legge.
-Decorso infruttuoso tale termine, l'iscrizione nell'attuale albo degli avvocati non ha più
-rilevanza giuridica.
-3Le iscrizioni nell'elenco dei praticanti avvenute giusta la precedente legge rimangono in
-vigore con gli effetti previsti dalla presente legge.
-4Le iscrizioni degli avvocati domiciliati in altri cantoni, autorizzati ad esercitare in modo
-continuativo nel Cantone Ticino, rimangono valide per sei mesi dall'entrata in vigore della
-presente legge.
-Entrata in vigore
-Art. 52
-Trascorsi i termini per l'esercizio del diritto di referendum la presente legge,
-unitamente al suo allegato, è pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi
-ed entra immediatamente in vigore.[26]
-Pubblicata nel BU 2002, 365.
+1La tassa per le decisioni della Commissione per l’avvocatura, della Commissione
+Art. 32
+esaminatrice e della Commissione di disciplina è fissata tra 100 e 5’000 franchi.
+2Il Consiglio di Stato può emanare una tariffa.
+Incasso
+Art. 33
 
-[1] Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
-[2] Lett. modificata dalla L 10.3.2008; in vigore dal 2.5.2008 - BU 2008, 221.
-[3] Lett. modificata dalla L 30.1.2007; in vigore dal 23.3.2007 - BU 2007, 111.
-[4] Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[5] Cpv. modificato dalla L 3.11.2003; in vigore dal 30.12.2003 - BU 2003, 440.
-[6] Art. introdotto dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[7] Art. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[8] Cpv. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[9] Art. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[10] Art. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[11] Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[12] Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[13] Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[14] Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[15] Lett. abrogata dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 253.
-[16] Nota marginale modificata dalla L 21.10.2009; in vigore dal 15.12.2009 - BU 2009, 545.
-[17] Art. modificato dalla L 21.10.2009; in vigore dal 15.12.2009 - BU 2009, 545.
-[18] Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[19] Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[20] Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[21] Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[22] Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
-[23] Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[24] Cpv. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 319.
-[25] Art. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-[26] Entrata in vigore: 8 novembre 2002 - BU 2002, 315.
+Ogni autorità è legittimata a incassare le tasse, le spese e le multe.
+
+Pubblicazione di decisioni
+Art. 34
+L’iscrizione nel registro cantonale o all’albo pubblico, la rinuncia all’iscrizione e la
+radiazione degli avvocati sono pubblicate nel Foglio ufficiale; la sospensione temporanea
+dall’esercizio della professione è pubblicata se le circostanze lo esigono.
+Disposizioni di esecuzione
+1Il Consiglio di Stato, sentiti il Tribunale di appello e l’Ordine degli avvocati, emana le
+Art. 35
+disposizioni di applicazione della presente legge e stabilisce in particolare:
+–
+le condizioni dell’affidamento delle difese e dei patrocini d’ufficio ai praticanti (art. 18 cpv. 2);
+–
+le norme che disciplinano l’alunnato giudiziario;
+
+5
+
+–
+
+le indennità ai membri della Commissione per l’avvocatura, della Commissione esaminatrice
+e della Commissione di disciplina;
+–
+la tariffa per gli atti e le decisioni adottate in base alla legge (art. 32);
+–
+la tariffa per i casi di assistenza giudiziaria e di difesa d’ufficio e per la fissazione delle
+ripetibili.
+2La Commissione per l’avvocatura, sentiti il Tribunale di appello e l’Ordine degli avvocati, emana
+le norme per la tenuta del registro cantonale, dell’albo degli avvocati e dell’elenco dei praticanti,
+compresa la procedura di iscrizione e di radiazione, il regolamento della Commissione
+esaminatrice, quello degli esami, della prova attitudinale, del colloquio di verifica e il regolamento
+della Commissione di disciplina.
+3L’Ordine degli avvocati può emanare delle norme deontologiche; esse sono sottoposte al
+Consiglio di Stato per l’approvazione.
+Capitolo nono
+Disposizioni transitorie e finali
+Norma transitoria
+Art. 36
+I procedimenti disciplinari pendenti al momento dell’entrata in vigore della legge sono
+deferiti alle autorità previste dalla stessa.
+Abrogazione
+Art. 37
+
+La legge del 16 settembre 2002 sull’avvocatura è abrogata.
+
+Entrata in vigore
+1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
+Art. 38
+pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne fissa l’entrata in vigore.
+IL CONSIGLIO DI STATO, visto l’art. 38 della legge che precede,
+ordina:
+La Legge sull’avvocatura del 13 febbraio 2012 è pubblicata nel Bollettino ufficiale delle leggi e
+degli atti esecutivi ed entra in vigore il 1° gennaio 2013.
+
+Pubblicata nel BU 2012, 593.
+
+6
