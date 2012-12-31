@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "621.111"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/621.111/versions/1007/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/621.111/versions/1558/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die direkte Bundessteuer
 
-Vom 07.12.1994 (Stand 01.01.2011)
+Vom 07.12.1994 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 - a) dem Kantonalen Steueramt;
 - b) den Steuerkommissionen der Gemeinden;
-- c) dem Steuerrekursgericht;
+- c) \* dem Spezialverwaltungsgericht;
 - d) dem Verwaltungsgericht;
 - e) den Gemeinderäten.
 
@@ -57,19 +57,19 @@ beschliesst:
 
 <sup>1</sup> Die Zustimmung des Einsprechers oder der Einsprecherin und der übrigen Antragsteller gemäss Art. 132 Abs. 2 DBG hat schriftlich zu erfolgen.
 
-<sup>2</sup> Die Einsprache ist zusammen mit den Zustimmungserklärungen von der Veranlagungsbehörde an das Steuerrekursgericht weiterzuleiten.
+<sup>2</sup> Die Einsprache ist zusammen mit den Zustimmungserklärungen von der Veranlagungsbehörde an das Spezialverwaltungsgericht weiterzuleiten. \*
 
 <sup>3</sup> Die Veranlagungsbehörde hat die Einsprache in eine Kontrolle einzutragen und den Eingang dem Kantonalen Steueramt zu melden.
 
 # 3. Beschwerdeverfahren
 
-###### § 6 Steuerrekursgericht als untere Beschwerdeinstanz
+###### § 6 Spezialverwaltungsgericht als untere Beschwerdeinstanz \*
 
-<sup>1</sup> Das Steuerrekursgericht ist untere kantonale Beschwerdeinstanz.
+<sup>1</sup> Das Spezialverwaltungsgericht ist untere kantonale Beschwerdeinstanz. \*
 
 ###### § 7 \* Verwaltungsgericht als obere kantonale Beschwerdeinstanz
 
-<sup>1</sup> Beschwerdeentscheide des Steuerrekursgerichts können an das kantonale Verwaltungsgericht weitergezogen werden.
+<sup>1</sup> Beschwerdeentscheide des Spezialverwaltungsgerichts können an das kantonale Verwaltungsgericht weitergezogen werden. \*
 
 ###### § 8 Organisation der Gerichte
 
@@ -77,7 +77,7 @@ beschliesst:
 
 ###### § 9 Kosten
 
-<sup>1</sup> Die Kosten des Verfahrens vor dem Steuerrekursgericht und dem Verwaltungsgericht bestimmen sich nach dem Dekret über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^3].
+<sup>1</sup> Die Kosten des Verfahrens vor dem Spezialverwaltungsgericht und dem Verwaltungsgericht bestimmen sich nach dem Dekret über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^3]. \*
 
 # 4. Quellensteuer
 
@@ -208,6 +208,12 @@ Bd. 14 S. 721
 | 21.05.2008 | 01.01.2009 | § 7 | totalrevidiert | 2008 S. 467 |
 | 12.11.2008 | 01.01.2009 | § 18a | eingefügt | 2008 S. 515 |
 | 23.06.2010 | 01.01.2011 | § 25 Abs. 1 | geändert | 2010/5-12 |
+| 27.06.2012 | 01.01.2013 | § 2 Abs. 1, lit. c) | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 5 Abs. 2 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 6 | Titel geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 6 Abs. 1 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 7 Abs. 1 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 9 Abs. 1 | geändert | 2012/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -215,8 +221,14 @@ Bd. 14 S. 721
 |---|---|---|---|---|
 | Erlass | 07.12.1994 | 01.01.1995 | Erstfassung | Bd. 14 S. 721 |
 | Ingress | 18.11.1998 | 01.01.1999 | geändert | 1998 S.315 |
+| § 2 Abs. 1, lit. c) | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 2a | 28.06.2000 | 01.01.2001 | eingefügt | 2000 S.157 |
+| § 5 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 6 | 27.06.2012 | 01.01.2013 | Titel geändert | 2012/5-09 |
+| § 6 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 7 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 467 |
+| § 7 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 9 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 18a | 12.11.2008 | 01.01.2009 | eingefügt | 2008 S. 515 |
 | § 20a | 18.11.1998 | 01.01.1999 | eingefügt | 1998 S. 315 |
 | § 25 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
