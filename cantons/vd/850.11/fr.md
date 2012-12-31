@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/126779/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/126786/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ décrète
 TITRE I
 
 GÉNÉRALITÉS
-3, 7
+3, 7, 8
 
 Art. 1
 But
@@ -37,8 +37,8 @@ La loi a pour but de garantir l'accès à un encadrement médico-social de quali
 
 Sont réservées les législations sur la planification et le financement des établissements sanitaires d’intérêt public (LPFES)
 , sur la santé publique (LSP) B, sur l’Association vaudoise d’aide et de soins à domicile (LAVASAD) C, sur les mesures
-d’aide et d’intégration pour personnes handicapées (LAIH) Det sur le financement résiduel des soins de longue durée en
-EMS (LFR-EMS) E.
+d’aide et d’intégration pour personnes handicapées (LAIH) D, sur le financement résiduel des soins de longue durée en
+EMS (LFR-EMS) E, ainsi que la loi d'application du droit fédéral de la protection de l'adulte et de l'enfant (LVPAE) F.
 A
 
 Art. 2
@@ -89,9 +89,11 @@ département édicte des normes qui comprennent, entre autres, la liste et le ba
 notamment sur l'aide à la famille, les repas à domicile, l'aide au ménage et les veilles et présences.
 2
 
-Les prestations sont fournies sur la base d'une évaluation de la situation du requérant et de son entourage. Le revenu
-déterminant donnant droit à la réduction est fixé par analogie à celui qui ouvre le droit au subside tel que prévu par la
-législation d'application vaudoise de la loi fédérale sur l'assurance-maladie (LVLAMal).
+Les prestations sont fournies sur la base d'une évaluation de la situation du requérant et de son entourage. La loi sur
+l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales
+vaudoises A est applicable en ce qui concerne le calcul du revenu déterminant et la composition de l'unité économique de
+référence. Les articles 9, alinéa 3, 11, alinéas 2 et 4 et 12, alinéas 1 à 3 de la loi d'application vaudoise de la loi fédérale sur
+l'assurance-maladie B sont également applicables par analogie.
 
 850.11
 
@@ -243,7 +245,7 @@ Art. 13
 Définition 5
 1
 Une Unité d'accueil temporaire (ci-après : UAT) est une "structure de soins de jour ou de nuit", au sens de l’article 26h
-LPFES A , reconnue d’intérêt public et assurant, en coordination avec un établissement médico-social ou un
+LPFES A, reconnue d’intérêt public et assurant, en coordination avec un établissement médico-social ou un
 organisme favorisant le maintien à domicile, une prise en charge pour personnes âgées ou handicapées vivant à domicile.
 2
 
@@ -659,7 +661,7 @@ modif. en
 
 (RA/FAO 20.05.2008)
 
-ev le 01.01.2009
+ev le 31.12.2008
 
 (RA/FAO 12.09.2008)
 
@@ -676,12 +678,14 @@ Alinéa(s)
 850.11-02
 
 En vigueur le
-
-modif. en
+01.01.2009
+01.01.2009
 
 Etat
 Modification
 Abrogation
+
+modif. en
 
 (RA/FAO 11.11.2008)
 
@@ -694,23 +698,21 @@ ev le 01.01.2009
 
 bloc le 28.10.2008
 Actes liés
+Les modiﬁcations 1 et 2 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
-34
-
 Alinéa(s)
+En vigueur le
+Etat
+Modification
+historique
+34
 
 850.11-03
 
-En vigueur le
-
 modif. en
 
-Etat
-Modification
-
 (RA/FAO 16.10.2009)
-
-historique
 
 ev le 01.01.2010
 
@@ -752,7 +754,7 @@ historique
 historique
 historique
 
-ev le 01.01.2013
+ev le 31.12.2012
 
 (RA/FAO 19.06.2012)
 
@@ -767,11 +769,12 @@ Alinéa(s)
 850.11-05
 
 En vigueur le
-
-modif. en
+01.01.2013
 
 Etat
 Modification
+
+modif. en
 
 (RA/FAO 14/17.06.2011)
 
@@ -855,10 +858,10 @@ Actes liés
 Art.
 1
 
+850.11-08
+
 Alinéa(s)
 2
-
-850.11-08
 
 En vigueur le
 
@@ -877,18 +880,16 @@ ev le 01.01.2013
 
 bloc le 29.05.2012
 Actes liés
+Les modiﬁcations 4 et 8 entrent en vigueur au 1er janvier 2013. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
-1
-
 Alinéa(s)
-2
-
 En vigueur le
-
 Etat
+2
 Modification
-
 historique
+1
 
 850.11
 
@@ -905,27 +906,27 @@ Art. 1
 lien vers article
 
 Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissements sanitaires d'intérêt
-public et des réseaux de soins ( RSV 810.01)
+public et des réseaux de soins (RSV 810.01)
 Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
-public ( RSV 810.01)
-Comm. B : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-Comm. C : Loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à domicile ( RSV 801.11)
+public (RSV 810.01)
+Comm. B : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
+Comm. C : Loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à domicile (RSV 801.11)
 Comm. D : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour les personnes handicapées ( RSV
 417.51)
 Comm. E : Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS ( RSV 810.04)
-Comm. F : Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (
-RSV 211.251)
+Comm. F : Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant
+(RSV 211.251)
 
 Art. 4
 
 lien vers article
 
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 4a lien vers article
 Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-d'aide à la formation et au logement cantonales vaudoises ( RSV 850.03)
+d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
 Comm. B : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 7
@@ -933,7 +934,7 @@ Art. 7
 lien vers article
 
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 8
 
@@ -944,85 +945,85 @@ Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique
 Art. 10 lien vers article
 Comm. A : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour les personnes handicapées ( RSV
 417.51)
-Comm. B : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. B : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 Comm. C : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 11 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 12 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 13 lien vers article
 Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
-public ( RSV 810.01)
+public (RSV 810.01)
 
 Art. 14 lien vers article
 Comm. A : Règlement du 10.07.1992 d’application de la loi du 11.12.1991 d'aide aux personnes recourant à
-l'hébergement médico-social ( RSV 850.11.1)
+l'hébergement médico-social (RSV 850.11.1)
 
 Art. 15 lien vers article
 Comm. A : Règlement du 10.07.1992 d’application de la loi du 11.12.1991 d'aide aux personnes recourant à
-l'hébergement médico-social ( RSV 850.11.1)
+l'hébergement médico-social (RSV 850.11.1)
 
 Art. 16 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 17 lien vers article
 Comm. A : Règlement du 10.07.1992 d’application de la loi du 11 décembre 1991 d'aide aux personnes
-recourant à l'hébergement médico-social ( RSV 850.11.1)
+recourant à l'hébergement médico-social (RSV 850.11.1)
 
 Art. 18 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 19 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 20 lien vers article
 Comm. A : Règlement du 10.07.1992 d’application de la loi du 11.12.1991 d'aide aux personnes recourant à
-l'hébergement médico-social ( RSV 850.11.1)
+l'hébergement médico-social (RSV 850.11.1)
 
 Art. 20a lien vers article
-Comm. A : Loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à domicile ( RSV 801.11)
+Comm. A : Loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à domicile (RSV 801.11)
 Comm. B : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
-public ( RSV 810.01)
+public (RSV 810.01)
 Comm. C : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 21 lien vers article
 
 Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissements sanitaires d'intérêt
-public et des réseaux de soins ( RSV 810.01)
+public et des réseaux de soins (RSV 810.01)
 
 Art. 23 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 26 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 29 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 30 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 31 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 Comm. B : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale ( RSV 850.11.1)
+l'action médico-sociale (RSV 850.11.1)
 
 Art. 34 lien vers article
 Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 40 lien vers article
-Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
