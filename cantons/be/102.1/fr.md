@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/130039/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/130042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Le Grand Conseil du canton de Berne,
 en application des articles 4 et 5 de la Constitution cantonale [RSB 101.1],
 sur proposition du Conseil-exécutif,
 arrête:
-1. Objectifs d’effet
+1. Objectifs d'effet
 Art. 1
 1 La présente loi crée un statut particulier pour la population du Jura bernois devant lui permettre
 
@@ -167,25 +167,29 @@ financiers nécessaires à leur fonctionnement.
 2 Ces moyens financiers sont déterminés en fonction des possibilités financières du canton et inscrits au
 
 budget de la Chancellerie d’Etat.
-3.5 Compétences du Conseil du Jura bernois
+3.5 Compétences du Conseil du Jura bernois et enveloppe financière pour le Jura bernois [Teneur
+du 12. 6. 2012]
+
 3.5.1 Subventions cantonales aux activités culturelles
-Art. 15
-Etendue des compétences
-1 Le Conseil du Jura bernois octroie, à la place de l’autorité compétente selon l’article 14 de la loi du 11
+Art. 15 [Teneur du 12. 6. 2012]
+Etendue des compétences et répartition des coûts [Teneur du 12. 6. 2012]
+1 Le Conseil du Jura bernois octroie, à la place de la Direction de l'instruction publique ou d'un service qui
 
-février 1975 sur l’encouragement des activités culturelles (LEAC) [RSB 423.11] , les subventions
-cantonales aux activités culturelles se déroulant soit dans le Jura bernois, soit en Suisse romande
-lorsqu’elles représentent un intérêt particulier pour le Jura bernois, pour autant que le montant envisagé de
-la subvention dépasse 20000 francs mais n’excède pas les compétences de la Direction de l’instruction
-publique en matière d’autorisation de dépenses.
-2 Le Conseil du Jura bernois statue, à la place de la Direction de l’instruction publique, sur les demandes
+lui est subordonné, les subventions cantonales aux activités culturelles se déroulant dans le Jura bernois
+ou ayant un lien particulier avec le Jura bernois, prélevées sur le Fonds d'encouragement des activités
+culturelles, pour autant que la subvention ne soit pas utilisée pour des projets présentant un intérêt pour le
+pays, plusieurs cantons ou l'ensemble du canton, à l'exception des projets interjurassiens.
+2 Si le montant envisagé de la subvention cantonale dépasse la compétence de la Direction de
 
-de subventions à prélever sur le Fonds pour les actions culturelles lorsqu’elles proviennent du Jura
-bernois.
-3 Si le montant envisagé de la subvention dépasse les compétences en matière d’autorisation de
+l'instruction publique, le Conseil du Jura bernois transmet l'affaire à l'autorité compétente en joignant
+éventuellement une proposition. L'alinéa 3 est réservé.
+3 Le Conseil du Jura bernois statue, à la place du Conseil-exécutif, sur les contrats de prestations au sens
 
-dépenses de la Direction de l’instruction publique, le Conseil du Jura bernois lui transmet l’affaire à
-l’intention de l’autorité compétente et peut émettre une proposition.
+de l'article 22 de la loi du 12 juin 2012 sur l'encouragement des activités culturelles (LEAC) [RSB 423.11]
+conclus avec des institutions culturelles qui se trouvent dans le Jura bernois. Il décide des dépenses liées
+aux contrats de prestations en même temps qu'il statue sur ces contrats. Il peut déroger à la répartition
+des coûts définie à l'article 19 LEAC moyennant l'accord des organes compétents de la commune-siège et
+des organisations régionales représentant les communes.
 Art. 16
 Procédure
 1 Le Conseil du Jura bernois mène la procédure administrative en collaboration avec le service compétent
@@ -194,20 +198,15 @@ de la Direction de l’instruction publique qui peut émettre des propositions.
 2 Il consulte le Conseil des affaires francophones du district bilingue de Bienne lorsque l’affaire concerne
 
 également la population francophone du district bilingue de Bienne.
-Art. 17
+Art. 17 [Teneur du 12. 6. 2012]
 Enveloppe financière
-1 Le Conseil du Jura bernois dispose chaque année d’une part des moyens budgétaires attribués à la
 
-Direction de l’instruction publique pour l’octroi de subventions aux activités culturelles, ainsi que d’une part
+1 Chaque année, une part des ressources financières du canton est mise à disposition pour
 
-des recettes du Fonds pour les actions culturelles.
-2 Chacune des parts attribuées au Conseil du Jura bernois équivaut au pourcentage de la population du
+l'encouragement des activités culturelles dans le Jura bernois.
+2 Cette part est déterminée en fonction de la part que représente la population du Jura bernois dans la
 
-Jura bernois par rapport à celle de l’ensemble du canton.
-3 Les subventions au sens de l’article 15 sont prélevées sur les parts attribuées au Conseil du Jura
-
-bernois conformément aux alinéas 1 et 2 sauf si en raison de leurs montants elles relèvent de la
-compétence en matière d’autorisation de dépenses du Grand Conseil.
+population totale du canton.
 Art. 18
 Gestion des affaires
 La gestion administrative des affaires incombe au service compétent de la Direction de l’instruction
@@ -257,8 +256,8 @@ coordination scolaire.
 l’instruction publique, la compétence de décision est attribuée au Conseil du Jura bernois et au Conseil
 des affaires francophones du district bilingue de Bienne conjointement.
 Art. 24
-
 Traitement et gestion des affaires
+
 1 Le Conseil du Jura bernois et le Conseil des affaires francophones du district bilingue de Bienne traitent
 
 les affaires en collaboration avec les services compétents de la Direction de l’instruction publique qui
@@ -277,19 +276,20 @@ bernois dans les institutions suivantes:
 a
 
 commissions instituées par la législation dans les domaines des écoles moyennes, de la
-formation et de l’orientation professionnelles, [Teneur du 27. 3. 2007]
+formation et de l'orientation professionnelles, [Teneur du 27. 3. 2007]
 
 b
 
-Commission francophone chargée des affaires culturelles générales,
+les commissions francophones qui sont instituées dans le cadre de la législation sur
+l'encouragement des activités culturelles, [Teneur du 12. 6. 2012]
 
 c
 
-conseil d’administration du Centre interrégional de perfectionnement,
+conseil d'administration du Centre interrégional de perfectionnement,
 
 d
 
-organes de la Fondation Mémoires d’Ici,
+organes de la Fondation Mémoires d'Ici,
 
 e
 
@@ -301,7 +301,7 @@ institutions transfrontalières,
 
 g
 
-groupes de projet de l’Espace Mittelland.
+groupes de projet de l'Espace Mittelland.
 
 3.5.6 Relations transfrontalières
 Art. 27
@@ -336,8 +336,8 @@ les modifications de la Constitution cantonale;
 b
 
 les actes législatifs au sens des articles 2 à 4 de la loi du 18 janvier 1993 sur les publications
-officielles (LPO) [RSB 103.1], pour autant qu’ils fassent l’objet d’une procédure de consultation ou
-qu’ils concernent spécifiquement le Jura bernois;
+officielles (LPO) [RSB 103.1], pour autant qu'ils fassent l'objet d'une procédure de consultation ou
+qu'ils concernent spécifiquement le Jura bernois;
 
 c
 
@@ -345,23 +345,31 @@ les arrêtés de principe du Grand Conseil;
 
 d
 
-les arrêtés du Grand Conseil portant sur une autorisation de dépense, l’octroi d’une concession
-ou la prise de connaissance d’un rapport, pour autant qu’ils concernent spécifiquement le Jura
+les arrêtés du Grand Conseil portant sur une autorisation de dépense, l'octroi d'une concession
+ou la prise de connaissance d'un rapport, pour autant qu'ils concernent spécifiquement le Jura
 bernois;
 
 e
 
-les arrêtés du Conseil-exécutif pour autant qu’ils concernent spécifiquement le Jura bernois;
+les fusions ordonnées au sens de l'article 108, alinéa 3 de la Constitution cantonale, pour autant
+que des communes du Jura bernois soient concernées; [Teneur du 23. 9. 2012]
 
 f
 
-les affaires relevant de la compétence des Directions définies par voie d’ordonnance;
+les arrêtés du Conseil-exécutif pour autant qu'ils concernent spécifiquement le Jura bernois;
+[Anciennes lettres e à g]
 
 g
 
-les décisions de nomination définies par voie d’ordonnance concernant des agents ou des
-agentes de l’administration cantonale qui ont, de par la législation sur l’organisation, pour tâche
+les affaires relevant de la compétence des Directions définies par voie d'ordonnance; [Anciennes
+lettres e à g]
+
+h
+
+les décisions de nomination définies par voie d'ordonnance concernant des agents ou des
+agentes de l'administration cantonale qui ont, de par la législation sur l'organisation, pour tâche
 principale de traiter à un niveau hiérarchique supérieur des affaires concernant le Jura bernois.
+[Anciennes lettres e à g]
 
 Art. 32
 Contenu
@@ -400,10 +408,10 @@ Conseil de ville. La commune détermine l’organe compétent et la procédure �
 
 commune détermine la procédure électorale dans un règlement.
 Art. 36
+
 Durée de fonction
 Les membres du Conseil des affaires francophones du district bilingue de Bienne sont élus pour la même
 durée que ceux du Conseil du Jura bernois.
-
 4.2 Organisation
 Art. 37
 Constitution
@@ -457,11 +465,11 @@ Financement par le canton
 1 Le canton met à la disposition du Conseil des affaires francophones du district bilingue de Bienne et de
 
 son secrétariat général les moyens financiers nécessaires à leur fonctionnement.
+
 2 Ces moyens financiers sont déterminés en fonction des possibilités financières du canton et inscrits au
 
 budget de la Chancellerie d’Etat.
 Art. 44
-
 Contribution communale
 Les communes municipales de Bienne et d’Evilard contribuent au financement du Conseil des affaires
 francophones du district bilingue de Bienne et de son secrétariat général dans la mesure où elles leur
@@ -484,35 +492,35 @@ Participation politique au niveau cantonal
 porte
 a
 
-sur les affaires énoncées à l’article 31, lettres a à f, pour autant qu’elles concernent
+sur les affaires énoncées à l'article 31, lettres a à f, pour autant qu'elles concernent
 spécifiquement la population francophone du district bilingue de Bienne;
 
 b
 
-sur les affaires relatives à l’octroi de subventions cantonales aux activités culturelles se déroulant
+sur les affaires relatives à l'octroi de subventions cantonales aux activités culturelles se déroulant
 dans le district bilingue de Bienne;
 
 c
 
-sur les affaires relatives à l’octroi de subventions cantonales prélevées sur le Fonds de loterie,
-sur le Fonds pour les actions culturelles ou sur le Fonds du sport, pour autant qu’elles concernent
-le district bilingue de Bienne;
+sur les affaires relatives à l'octroi de subventions cantonales prélevées sur le Fonds de loterie,
+sur le Fonds d'encouragement des activités culturelles [Teneur du 12. 6. 2012] ou sur le Fonds du
+sport, pour autant qu'elles concernent le district bilingue de Bienne;
 
 d
 
-sur les décisions de nomination au sens de l’article 31, lettre g, pour autant que la personne à
+sur les décisions de nomination au sens de l'article 31, lettre g, pour autant que la personne à
 nommer ait pour tâche principale de traiter à un niveau hiérarchique supérieur des affaires
 concernant le district bilingue de Bienne;
 
 e
 
 sur les nominations de personnes provenant du district bilingue chargées de représenter le
-canton dans les organes énoncés à l’article 26, lettres a, b, f et g.
+canton dans les organes énoncés à l'article 26, lettres a, b, f et g.
 
 2 Le Conseil des affaires francophones du district bilingue de Bienne peut demander à être entendu par le
 
 Conseil du Jura bernois.
-3 Les articles 32 et 33 s’appliquent par analogie au contenu et à l’exercice de la participation politique par
+3 Les articles 32 et 33 s'appliquent par analogie au contenu et à l'exercice de la participation politique par
 
 le Conseil des affaires francophones du district bilingue de Bienne.
 Art. 47
@@ -520,7 +528,7 @@ Participation politique au niveau communal
 Les communes municipales de Bienne et d’Evilard peuvent désigner le Conseil des affaires francophones
 du district bilingue de Bienne comme leur interlocuteur représentant la minorité francophone du district
 bilingue de Bienne dans le cadre des consultations et procédures de consultation qu’elles organisent.
-5. Unités administratives francophones de l’administration cantonale pour les districts du Jura
+5. Unités administratives francophones de l'administration cantonale pour les districts du Jura
 bernois et le district bilingue de Bienne
 Art. 48
 1 Le canton entretient une unité administrative francophone décentralisée pour accomplir en langue
@@ -534,7 +542,6 @@ coordination francophone au sein de la Direction de l’instruction publique.
 
 d’autres domaines.
 6. Bilinguisme
-
 Art. 49
 Libre choix de la langue
 Toute personne peut s’adresser dans la langue officielle de son choix aux autorités compétentes pour le
@@ -548,7 +555,7 @@ Bilinguisme communal
 Les communes municipales de Bienne et d’Evilard tiennent compte du bilinguisme dans
 l’accomplissement de leurs tâches et peuvent prendre des mesures pour en assurer la sauvegarde et le
 développement.
-7. Attribution de tâches publiques à la Fondation Mémoires d’Ici
+7. Attribution de tâches publiques à la Fondation Mémoires d'Ici
 Art. 52
 1 La Fondation Mémoires d’Ici contribue à la préservation de l’identité du Jura bernois en assumant
 
@@ -594,11 +601,11 @@ de la présente loi.
 
 Art. 55
 Objet
+
 L’initiative régionale porte sur les mêmes objets que ceux admis pour l’initiative populaire (art. 58, al.1 de
 la Constitution cantonale), à l’exception de la demande de révision totale de la Constitution cantonale.
 Art. 56
 Examen préalable
-
 Avant le début de la collecte de signatures, la Chancellerie d’Etat examine la validité de l’initiative
 régionale quant à son lien à l’identité ou à la spécificité linguistique ou culturelle du Jura bernois et émet un
 avis indicatif à l’intention du comité d’initiative.
@@ -648,11 +655,11 @@ Conférence régionale
 administratives du Jura bernois et du Seeland selon les dispositions de la loi du 16 mars 1998 sur les
 communes (LCo) [RSB 170.11], la Conférence des maires peut, par voie d'arrêté, se constituer en une
 sous-conférence pour accomplir les tâches prévues à l'article 60.
+
 2 Le transfert d'autres tâches est régi par les dispositions de la loi sur les communes.
 3 Pour le surplus, les articles 137 ss LCo sont applicables à la sous-conférence.
 
 11. Aides financières
-
 11.1 Diffuseurs radiophoniques locaux et régionaux
 Art. 63
 Bénéficiaires
@@ -682,8 +689,8 @@ particulier sur les affaires publiques du canton et des communes.
 
 Art. 65
 Montant
-Le montant annuel de l’aide financière ne peut excéder, pour chaque diffuseur, ni la compétence du
-Conseil-exécutif en matière d’autorisation de dépenses ni la somme des prestations des communes de la
+Le montant annuel de l'aide financière ne peut excéder, pour chaque diffuseur, ni la compétence du
+Conseil-exécutif en matière d'autorisation de dépenses ni la somme des prestations des communes de la
 zone de diffusion concernée.
 Art. 66
 Procédure
@@ -697,9 +704,19 @@ d’Etat.
 Art. 67
 Le canton peut octroyer une aide financière à un organe de statistique du Jura bernois pour
 l’établissement de statistiques qui concernent le Jura bernois.
-12. Exécution
+12. Exécution et voies de droit [Teneur du 12. 6. 2012]
 Art. 68
-Le Conseil-exécutif édicte les dispositions d’exécution nécessaires.
+Exécution [Teneur du 12. 6. 2012]
+Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
+Art. 68a [Introduit le 12. 6. 2012]
+Voies de droit
+1 La procédure et la protection juridique sont régies par la loi du 23 mai 1989 sur la procédure et la
+
+juridiction administratives (LPJA) [RSB 155.21].
+2 Les dispositions dérogatoires de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)
+
+[RSB 641.1] relatives aux voies de droit ne sont pas applicables.
+
 13. Dispositions transitoires et dispositions finales
 Art. 69
 Dissolution du Conseil régional
@@ -710,7 +727,6 @@ du Conseil du Jura bernois.
 Art. 70
 Dossiers en cours, budget
 1 Le Conseil du Jura bernois reprend les dossiers en suspens du Conseil régional.
-
 2 Il reprend également le budget du Conseil régional jusqu’à la fin de l’année en cours.
 
 Art. 71
@@ -740,3 +756,7 @@ Modifications
 ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
 17.6.2007 L
 ROB 07–103 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2008
+23.9.2012 L
+ROB 12–83 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2013
+12.6.2012 L
+ROB 12–91 (art. 43); L sur l'encouragement des activités culturelles (LEAC); en vigueur dès le 1. 1. 2013
