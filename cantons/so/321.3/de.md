@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/81171/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/81173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsgesetz zur Schweizerischen
 Strafprozessordnung und zur
 Schweizerischen
 Jugendstrafprozessordnung (EG StPO)
-Vom 10. März 2010 (Stand 1. Juli 2012)
+Vom 10. März 2010 (Stand 1. Januar 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 445 der Schweizerischen Strafprozessordnung (StPO)
@@ -92,16 +92,13 @@ kantonalen Rechts Rechtshilfe gewähren.
 2
 Die nationale Rechtshilfe für den Bund, andere Kantone sowie Gemeindebehörden wird im Vorverfahren von der Staatsanwaltschaft, bei jugendlichen beschuldigten Personen von der Jugendanwaltschaft sowie im Gerichtsverfahren vom zuständigen Gericht geleistet.
 § 5
-
 Internationale Rechtshilfe (Art. 54 und 55 StPO)
-
+1
 Ist die Staatsanwaltschaft mit einem Fall von internationaler Rechtshilfe
 befasst, so ist der Oberstaatsanwalt oder die Oberstaatsanwältin zuständig.
 2
 Vorbehalten bleiben die Zuständigkeiten der Jugendanwaltschaft, des
 Departements des Innern als Strafvollzugsbehörde sowie der Kantonspolizei im direkten polizeilichen Rechtshilfeverkehr.
-1
-
 § 6
 Delegation
 1
@@ -156,8 +153,8 @@ d)
 die zuständige Schulbehörde sowie öffentliche oder in öffentlichem
 Auftrag handelnde private Fachstellen der Jugendhilfe über Strafverfahren gegen Jugendliche.
 1ter
-Die Strafbehörden dürfen zudem andere Behörden von Bund, Kantonen oder Gemeinden über ein Strafverfahren informieren, soweit diese zur
-Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen sind
+Die Strafbehörden dürfen zudem andere Behörden von Bund, Kantonen
+oder Gemeinden über ein Strafverfahren informieren, soweit diese zur Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen sind
 und das Interesse an der Information gegenüber den Persönlichkeitsrechten der Parteien überwiegt.*
 1)
 
@@ -166,7 +163,7 @@ BGS 511.515.
 3
 
 321.3
-Bei Informationen, die gestützt auf die Absätze 1bis und 1ter erfolgen,
+Bei Informationen, die gestützt auf die Absätze 1 bis und 1ter erfolgen,
 informieren die Strafbehörden die Betroffenen in der Regel gleichzeitig
 mit der Information an die andere Behörde.*
 2
@@ -201,7 +198,7 @@ in der Strafsache als letzte Instanz entschieden hat.
 Ausserprozessualer Schutz von Personen (Art. 156 StPO)
 1
 Die zuständige Stelle des Departements des Innern trifft für Personen im
-Sinne von Artikel 149 Absatz 1 StPO ausserhalb eines Verfahrens die geeig neten Schutzmassnahmen.
+Sinne von Artikel 149 Absatz 1 StPO ausserhalb eines Verfahrens die geeigneten Schutzmassnahmen.
 2
 Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
 § 13
@@ -291,16 +288,16 @@ werden.
 2
 Die Anzeigepflicht von Gesundheitsfachpersonen, insbesondere bei aussergewöhnlichen Todesfällen, richtet sich nach der Gesundheitsgesetzgebung.
 3
-Vorbehalten bleiben Anzeigepflichten und -rechte sowie Befreiungen
-von der Anzeigepflicht für Behörden, Angestellte und Private gemäss anderen Erlassen.
+Vorbehalten bleiben Anzeigepflichten und -rechte sowie Befreiungen von
+der Anzeigepflicht für Behörden, Angestellte und Private gemäss anderen
+Erlassen.
 § 21
 
 Antragsrecht der Sozialhilfebehörden und weiterer Behörden bei
 Vernachlässigung von Unterhaltspflichten (Art. 217 StGB)
 1
-Bei Vernachlässigung von Unterhaltspflichten können im Sinne von Artikel 217 Absatz 2 StGB das Departement des Innern, die Vorstehenden der
-Oberämter, die Sozialhilfekommissionen und die Vormundschaftsbehörden
-Strafantrag stellen.
+Bei Vernachlässigung von Unterhaltspflichten können im Sinne von Artikel 217 Absatz 2 StGB 1) das Departement des Innern, die Vorstehenden der
+Oberämter, die Sozialkommissionen der Sozialregionen sowie die Kindesund Erwachsenenschutzbehörden Strafantrag stellen.*
 § 22
 
 Genehmigung von Nichtanhandnahme-, Sistierungs und Einstellungsverfügungen; Rechtsmittel (Art. 310, 314 und 322 StPO)
@@ -317,7 +314,16 @@ Die Friedensrichter und Friedensrichterinnen sowie die zur Ahndung von
 Übertretungen zuständigen Verwaltungsstellen und Behörden wenden bei
 Ausübung ihrer Strafkompetenz sinngemäss die Vorschriften des Strafbefehlsverfahrens nach Artikel 352-357 StPO an.
 
+1)
+
+6
+
+SR 311.0.
+
 1.9. Rechtsmittel
+
+321.3
+
 § 24
 
 Einlegung von Rechtsmitteln durch die Staatsanwaltschaft
@@ -325,17 +331,13 @@ Einlegung von Rechtsmitteln durch die Staatsanwaltschaft
 1
 Der Oberstaatsanwalt oder die Oberstaatsanwältin ist zum Einlegen der
 Rechtsmittel beim Obergericht und den eidgenössischen Rechtsmittelinstanzen befugt.
-6
-
-321.3
-Dasselbe Recht steht bei Übertretungen nach eidgenössischem und
-kantonalem Nebenstrafrecht dem sachlich zuständigen Departement zu,
-welches Strafanzeige erstattet hat.
+2
+Dasselbe Recht steht bei Übertretungen nach eidgenössischem und kantonalem Nebenstrafrecht dem sachlich zuständigen Departement zu, welches
+Strafanzeige erstattet hat.
 3
 Der Staatsanwalt oder die Staatsanwältin, der oder die die Anklage vor
 dem erstinstanzlichen Gericht vertritt, kann die Berufung im Sinne von Artikel 399 Absatz 1 StPO erklären und nach Artikel 231 Absatz 2 StPO dem
 erstinstanzlichen Gericht zu Handen der Verfahrensleitung des Berufungsgerichts die Fortsetzung der Sicherheitshaft beantragen.
-2
 
 1.10. Kosten
 § 25
@@ -366,14 +368,7 @@ vorbehalten werden.
 Eintreibung von finanziellen Leistungen (Art. 442 Abs. 3 StPO)
 1
 Die Eintreibung von finanziellen Leistungen, namentlich von Verfahrenskosten, Geldstrafen und Bussen, erfolgt durch die Zentrale Gerichtskasse.
-2
-Der Regierungsrat regelt die Einzelheiten sowie Ausnahmen in einer Verordnung.
-§ 29
 
-Verwertung von Gegenständen und Vermögenswerten
-(Art. 374 StGB)
-1
-Der Regierungsrat erlässt eine Verordnung über die Aufbewahrung, Vernichtung und Verwertung eingezogener Gegenstände und Vermögenswerte.
 1)
 2)
 
@@ -383,6 +378,15 @@ BGS 331.11.
 7
 
 321.3
+Der Regierungsrat regelt die Einzelheiten sowie Ausnahmen in einer Verordnung.
+2
+
+§ 29
+
+Verwertung von Gegenständen und Vermögenswerten
+(Art. 374 StGB)
+1
+Der Regierungsrat erlässt eine Verordnung über die Aufbewahrung, Vernichtung und Verwertung eingezogener Gegenstände und Vermögenswerte.
 § 30
 Amtliche Bekanntmachungen (Art. 444 StPO)
 1
@@ -397,7 +401,7 @@ Zuständigkeitskonflitke
 Konflikte zwischen der Staatsanwaltschaft und der Jugendanwaltschaft
 betreffend die innerkantonale Zuständigkeit und die Trennung von Verfahren (Art. 11 JStPO) entscheidet die Beschwerdekammer.
 2
-Sie entscheidet auch Zuständigkeitskonflikte zwischen der Jugendanwaltschaft und Vormundschaftsbehörden.
+Sie entscheidet auch Zuständigkeitskonflikte zwischen der Jugendanwaltschaft und der Kindesschutzbehörde.*
 § 32
 Polizeiliche Erledigung
 1
@@ -405,7 +409,7 @@ In den durch die Gesetzgebung des Bundes und des Kantons vorgesehenen Fällen is
 verhängen und einzuziehen.
 2
 Anerkennt der oder die betroffene Jugendliche die strafbare Handlung
-nicht oder ist er oder sie mit dem Ordnungsbussenverfahren nicht einverstanden, ist eine Anzeige an die Jugendanwaltschaft zu erstatten.
+nicht oder ist er oder sie mit dem Ordnungsbussenverfahren nicht einver standen, ist eine Anzeige an die Jugendanwaltschaft zu erstatten.
 1.12.2. Verfahren
 § 33
 
@@ -414,6 +418,10 @@ im Strafbefehlsverfahren (Art. 32 Abs. 2 JStPO)
 1
 Im Einverständnis der Jugendlichen sowie von deren Vertretung kann der
 Jugendanwalt oder die Jugendanwältin in denjenigen Fällen, welche zu einem Strafbefehl führen, eine mündliche Verhandlung ohne förmliche Einvernahme durchführen.
+
+8
+
+321.3
 1.12.3. Vollstreckung
 § 34
 Nachträgliche Entscheide
@@ -427,11 +435,7 @@ in eine geschlossene Unterbringung;
 b)
 Widerruf eines bedingt ausgesprochenen Freiheitsentzugs von mehr
 als drei Monaten;
-8
-
-321.3
 c)
-
 Rückversetzung in den Strafvollzug nach bedingter Entlassung,
 wenn die Reststrafe mehr als drei Monate beträgt;
 d)
@@ -468,6 +472,9 @@ und 6 JStPO)
 Die Behörde, welche Schutzmassnahmen anordnet, entscheidet über die
 Kostenbeteiligung der oder des Jugendlichen und der Eltern.
 
+9
+
+321.3
 2. Begnadigung
 § 38
 Begnadigungsbehörde
@@ -481,10 +488,6 @@ a)
 dem Kantonsrat gegen Urteile, durch die eine zwei Jahre übersteigende Freiheitsstrafe ausgesprochen wurde;
 b)
 dem Regierungsrat in allen übrigen Fällen.
-
-9
-
-321.3
 § 39
 Legitimation
 1
@@ -511,7 +514,7 @@ Verfahren und Entscheid
 1
 Der Regierungsrat lässt in allen Fällen die nötigen Erhebungen durchführen.
 2
-In den Fällen, die er nicht selber zu entscheiden hat, überweist er das Gesuch mit seinem Bericht und Antrag dem Kantonsrat.
+In den Fällen, die er nicht selber zu entscheiden hat, überweist er das Ge such mit seinem Bericht und Antrag dem Kantonsrat.
 3
 Die Begnadigung kann sich nicht auf den Entscheid über eine Zivilklage
 beziehen, der in einem Strafurteil getroffen wurde.
@@ -519,8 +522,13 @@ beziehen, der in einem Strafurteil getroffen wurde.
 Im Übrigen regelt der Regierungsrat das Begnadigungsverfahren durch
 Verordnung.
 
+10
+
 3. Aufhebung von bisherigem Recht;
 Inkrafttreten
+
+321.3
+
 § 42
 Aufhebung und Entfernung von Erlassen
 1
@@ -539,21 +547,18 @@ Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsa
 Inkrafttreten
 1
 Der Regierungsrat bestimmt das Inkrafttreten.
-1)
-2)
-3)
-
-10
-
-GS 85, 73 (BGS 321.1).
-GS 93, 120 (BGS 329.21).
-GS 93, 122 (BGS 329.22).
-
-321.3
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 2. Juli 2010 unbenutzt abgelaufen.
 Inkrafttreten am 1. Januar 2011.
 Publiziert im Amtsblatt vom 5. November 2010.
+
+1)
+2)
+3)
+
+GS 85, 73 (BGS 321.1).
+GS 93, 120 (BGS 329.21).
+GS 93, 122 (BGS 329.22).
 
 11
 
@@ -563,6 +568,8 @@ Beschluss
 09.11.2011
 09.11.2011
 09.11.2011
+25.01.2012
+25.01.2012
 11.03.2012
 11.03.2012
 
@@ -572,6 +579,8 @@ Inkrafttreten
 01.03.2012
 01.03.2012
 01.03.2012
+01.01.2013
+01.01.2013
 01.07.2012
 01.07.2012
 
@@ -579,6 +588,8 @@ Element
 § 9 Abs. 1bis
 § 9 Abs. 1ter
 § 9 Abs. 1quater
+§ 21 Abs. 1
+§ 31 Abs. 2
 § 9bis
 § 9ter
 
@@ -586,6 +597,8 @@ Element
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 
@@ -593,6 +606,8 @@ GS Fundstelle
 GS 2011, 28
 GS 2011, 28
 GS 2011, 28
+GS 2012, 8
+GS 2012, 8
 GS 2012, 16
 GS 2012, 16
 
@@ -604,6 +619,8 @@ Element
 § 9 Abs. 1quater
 § 9bis
 § 9ter
+§ 21 Abs. 1
+§ 31 Abs. 2
 
 Beschluss
 09.11.2011
@@ -611,6 +628,8 @@ Beschluss
 09.11.2011
 11.03.2012
 11.03.2012
+25.01.2012
+25.01.2012
 
 Inkrafttreten
 01.03.2012
@@ -618,6 +637,8 @@ Inkrafttreten
 01.03.2012
 01.07.2012
 01.07.2012
+01.01.2013
+01.01.2013
 
 Änderung
 eingefügt
@@ -625,6 +646,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 2011, 28
@@ -632,5 +655,7 @@ GS 2011, 28
 GS 2011, 28
 GS 2012, 16
 GS 2012, 16
+GS 2012, 8
+GS 2012, 8
 
 13
