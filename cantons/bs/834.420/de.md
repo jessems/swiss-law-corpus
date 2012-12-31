@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/10534/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/10535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Pflegeheimliste: RRB
 
 Beschluss des Regierungsrates betreffend Liste der
 Pflegeheime für den Kanton Basel-Stadt
-Vom 12. Dezember 1995 (Stand 1. Januar 2012)
+Vom 12. Dezember 1995 (Stand 1. Januar 2013)
 Der Regierungsrat des Kantons Basel-Stadt erlässt,
 1. gestützt auf Art. 35 Abs. 2 lit. k und Art. 39 Abs. 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1) sowie § 6 der Verordnung über die Krankenversicherung im Kanton
 Basel-Stadt (KVO) vom 7. November 1995 2), die Liste der Pflegeheime für den Kanton Basel-Stadt gemäss Anhang.
@@ -50,7 +50,7 @@ Anhang
 834.420
 
 Anhang 1
-Liste der Pflegeheime für den Kanton Basel-Stadt 2012
+Liste der Pflegeheime für den Kanton Basel-Stadt 2013
 Heim
 
 Adresse
@@ -134,7 +134,7 @@ Alterszentrum zum Lamm
 Rebgasse 16
 4058 Basel
 
-67
+69
 
 CasaVita
 Hasenbrunnen
@@ -178,7 +178,7 @@ Fischerweg 2
 
 1
 
-Anhang in der Fassung des RRB vom 24. 1. 2012 (wirksam seit 1. 1. 2012, publiziert am 28. 1. 2012).
+Anhang in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 1. 1. 2013).
 1
 
 834.420
@@ -191,23 +191,13 @@ Adresse
 
 Plätze
 
-City-Gate
-
-St. Jakobs-Strasse 197
-4052 Basel
-
-56
-per
-1.Januar
-2013
-
 Dandelion
 Pflegezentrum
 
 Sperrstrasse 100
 4057 Basel
 
-59
+60
 
 APH Dominikushaus
 
@@ -268,6 +258,13 @@ Inzlingerstrasse 50
 
 68
 
+Hildegard Hospiz
+
+St. Alban-Ring 151
+4052 Basel
+
+5
+
 Hirzbrunnenhaus
 Alterspflegeheim
 
@@ -295,7 +292,7 @@ APH Johanniter
 Mülhauserstrasse 35
 4056 Basel
 
-138
+137
 
 Ländliheim
 
@@ -312,11 +309,11 @@ Horburgstrasse 54
 77
 
 APH Marienhaus
-PWG 3 Markgräflerstrasse 47/49
-
-c/o Marienhaus, Horburgstrasse 54, 4057 Basel
+PWG 3 Markgräflerstrasse
+47/49
 
 34
+c/o Marienhaus, Horburgstrasse 54, 4057 Basel
 
 2
 3
@@ -350,6 +347,13 @@ Murtengasse 2
 
 23
 
+Senevita Gellertblick
+
+St. Jakobs-Strasse 197
+4052 Basel
+
+56 4
+
 APH St. Christophorus
 
 Dorfstrasse 38
@@ -358,7 +362,7 @@ Dorfstrasse 38
 57
 
 APH St. Christophorus
-PGA 4
+PGA 5
 
 Dorfstrasse 26
 4057 Basel
@@ -388,7 +392,7 @@ Sternengasse 27
 58
 
 Sternenhof
-PWG 5 Hirschgässlein
+PWG 6 Hirschgässlein
 
 c/o Sternenhof
 4051 Basel
@@ -396,7 +400,7 @@ c/o Sternenhof
 15
 
 Sternenhof
-PWG 6 Laufenstrasse
+PWG 7 Laufenstrasse
 
 Laufenstrasse 46
 4053 Basel
@@ -404,7 +408,7 @@ Laufenstrasse 46
 24
 
 Sternenhof
-PWG 7 Vogesenstrasse
+PWG 8 Vogesenstrasse
 
 Vogesenstrasse 111
 4056 Basel
@@ -412,19 +416,17 @@ Vogesenstrasse 111
 30
 
 Sternenhof
-PWG 8 Riehen-Dorf
+PWG 9 Riehen-Dorf
 
-Bahnhofstrasse 26
+Bahnhofstrasse 23
 4125 Riehen
 
 28
 
 Südpark
 
-Meret Oppenheim-Str. 62
+Meret Oppenheim-Str. 62 28
 4053 Basel
-
-28 9
 
 Tertianum St. Jakob-Park
 
@@ -448,27 +450,19 @@ Drahtzugstrasse 51
 
 10
 
-Alterszentrum Wesley-Haus
-PWG 11 Bethesda
-
-Gellerstrasse 144
-4020 Basel
-
-6
-
 834.420
 
 4
 
+Eröffnung im Laufe des Jahres 2013.
 PGA: Psychogeriatrische Abteilung
-PWG: Pflegewohngruppe
 PWG: Pflegewohngruppe
 7
 PWG: Pflegewohngruppe
 8
 PWG: Pflegewohngruppe
 9
-Eröffnung per 1. Juni 2012
+PWG: Pflegewohngruppe
 10
 PWG: Pflegewohngruppe
 5
@@ -486,6 +480,14 @@ Adresse
 
 Plätze
 
+Alterszentrum Wesley-Haus
+PWG 11 Bethesda
+
+Gellerstrasse 144
+4020 Basel
+
+6
+
 Alterszentrum Wiesendamm
 
 Wiesendamm 20
@@ -493,20 +495,19 @@ Wiesendamm 20
 
 72
 
-Betagtenzentrum zum Wasserturm
-
-Giornicostrasse 144
+Betagtenzentrum zum Wasser- Giornicostrasse 144
+turm
 4059 Basel
-
-54
-
-Jahr 2012: Total 2’844
+Jahr 2013: Total
 
 11
 
 4
 
 PWG: Pflegewohngruppe
+
+54
+2’907
 
 Pflegeheimliste: RRB
 
