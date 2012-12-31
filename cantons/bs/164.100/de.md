@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/180610/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/180613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Lohngesetz
 Gesetz betreffend Einreihung und Entlöhnung der
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
 (Lohngesetz)
-Vom 18. Januar 1995 (Stand 1. Januar 2012)
+Vom 18. Januar 1995 (Stand 1. Januar 2013)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -622,10 +622,8 @@ Anhang 1
 164.100
 
 Anhang 1 1)
-Lohntabelle 2012
-(Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf CHF –.25;
-Basis: Index der Basler Konsumentenpreise; Stand November 2010
-(104,4 Punkte)
+Lohntabelle 2013
+(Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf CHF –.25)
 Lohnklasse
 
 1)
@@ -644,7 +642,7 @@ CHF
 
 1
 
-37'865.70
+37'865.75
 
 43'030.00
 
@@ -752,7 +750,7 @@ CHF
 
 82'553.25
 
-111'878.50
+118'878.50
 
 15
 
@@ -838,7 +836,7 @@ CHF
 
 162'204.25
 
-184'323’75
+184'323.75
 
 265'424.25
 
@@ -862,12 +860,12 @@ CHF
 
 199'988.75
 
-227.262.75
+227’262.75
 
-327.255.50
+327’255.50
 
 Anhang 1: Lohnansätze um real 0,5% erhöht gemäss GRB vom 12. 12. 2001
-(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 20. 12. 2011.
+(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 18. 12. 2012.
 1
 
 Lohngesetz
