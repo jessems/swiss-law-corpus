@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.3"
 title: "Gesetz über die Hundehaltung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/30099/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/30104/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6275"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Loi
 du 2 novembre 2006
 
 sur la détention des chiens (LDCh)
-
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 9 mars 1978 sur la protection des animaux (LPA) ;
 Vu la loi fédérale du 1er juillet 1966 sur les épizooties (LFE) ;
@@ -25,7 +24,9 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
+
 Objet
+
 La présente loi a pour objet :
 a) de déterminer les obligations liées à l’élevage, au commerce et à la
 détention de chiens ;
@@ -76,16 +77,14 @@ communaux sur les chiens.
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
 
 Art. 6
-
 Direction en charge de la gestion financière de l'Etat
-
 La Direction en charge de la gestion financière de l'Etat 1) est chargée de
 l’imposition des chiens sur le plan cantonal.
 1) Actuellement : Direction des finances.
 
 Art. 7
 
-Service vétérinaire
+Service en charge des affaires vétérinaires
 
 1 Le service en charge des affaires vétérinaires 1) (ci-après : le Service) est
 
@@ -107,7 +106,8 @@ Détention des chiens – L
 3 Le Service est l’autorité désignée pour recueillir les annonces de chiens
 
 trouvés au sens de l’article 720a du code civil suisse.
-1) Actuellement : Service vétérinaire.
+
+1) Actuellement : Service de la sécurité alimentaire et des affaires vétérinaires.
 
 Art. 8
 
@@ -118,15 +118,15 @@ par la présente loi.
 CHAPITRE III
 Définitions
 Art. 9
+
 Elevage
+
 Est considérée comme élevage toute détention de chiens conduisant à leur
 reproduction, que cette reproduction soit volontairement favorisée – avec
 ou sans but lucratif – ou non et que le détenteur ou la détentrice soit un
 particulier ou un éleveur ou une éleveuse professionnel-le.
 Art. 10
-
 Commerce
-
 Par commerce, il faut entendre les achats, ventes et échanges professionnels
 ainsi que le courtage de chiens. Font exception les institutions reconnues
 d’utilité publique chargées du placement de chiens.
@@ -160,15 +160,11 @@ de la personne qui le détient.
 
 Détention des chiens – L
 
-Art. 15
-
 725.3
 
+Art. 15
 Chien perdu et trouvé
-
-1
-
-Est considéré comme perdu le chien dont le ou la propriétaire a été
+1 Est considéré comme perdu le chien dont le ou la propriétaire a été
 dessaisi-e sans sa volonté et qui n’est actuellement en la possession de
 personne.
 2 Est considéré comme trouvé le chien perdu qui est en la possession de la
@@ -177,11 +173,8 @@ CHAPITRE IV
 Police des chiens
 1. Identification et enregistrement
 Art. 16
-
 Identification
-
 1 Tout chien doit être identifié au moyen d’une puce électronique au plus
-
 tard trois mois après sa naissance et dans tous les cas avant d’être cédé par
 le détenteur ou la détentrice chez qui il est né.
 2 Le Conseil d’Etat détermine les données qui doivent être relevées ainsi
@@ -239,6 +232,7 @@ distinction de race.
 avant la survenance d’un des cas visés aux alinéas 1 et 2 ou la naissance du
 chien.
 4 Le Service délivre une autorisation si :
+
 a) la personne qui en fait la demande est âgée de 18 ans au moins, apporte
 la preuve qu’elle a les connaissances nécessaires concernant la
 détention des chiens et la manière de les traiter et jouit d’une bonne
@@ -259,6 +253,7 @@ Interdiction de détention
 
 d’introduire sur le territoire du canton et de commercialiser les chiens des
 groupes suivants :
+
 a) les chiens de type pitbull ;
 b) les chiens issus de croisement avec des chiens de type pitbull ;
 
@@ -275,11 +270,8 @@ l’alinéa 1 let. c pour un séjour temporaire de trente jours au maximum, à l
 condition que l’animal soit tenu en laisse et muni d’une muselière.
 3. Signalement et mesures de protection
 Art. 21
-
 Chien trouvé
-
 1 La personne qui trouve un chien perdu doit en informer le détenteur ou la
-
 détentrice ou, à défaut, le Service. Si la police recueille des informations
 relatives à un chien perdu, elle en informe sans délai le Service.
 2 Le Service en recherche le détenteur ou la détentrice. Au besoin, il
@@ -303,11 +295,8 @@ prendre, à l’encontre du détenteur ou de la détentrice d’un chien errant,
 sanctions pénales, conformément aux articles 84 et 86 de la loi du 25
 septembre 1980 sur les communes.
 Art. 23
-
 b) Mesures du Service
-
 1 Lorsqu’un chien errant lui est signalé par la commune, le Service le fait
-
 saisir et en recherche le détenteur ou la détentrice. Le cas échéant, il
 ordonne la mise en fourrière ; si la saisie ou la mise en fourrière présente un
 sérieux danger pour les personnes ou se révèle impossible, le Service peut
@@ -332,6 +321,7 @@ a) Mesures de prévention
 commune prend envers le détenteur ou la détentrice domicilié-e sur son
 territoire les mesures de prévention nécessaires.
 2 Elle peut, notamment :
+
 a) entendre la ou les personnes victimes du comportement du chien ;
 b) entendre le détenteur ou la détentrice et examiner avec cette personne
 s’il y a lieu de prendre des mesures particulières ;
@@ -348,6 +338,7 @@ b) Signalement
 
 agentes de la force publique, les éducateurs et éducatrices canins sont tenus
 de signaler au Service tout chien :
+
 a) ayant blessé une personne ;
 b) ayant gravement blessé un animal ;
 c) présentant des signes d’un comportement d’agression supérieur à la
@@ -361,14 +352,12 @@ c) Enquête et expertise
 1 A réception d’un signalement, le Service fait une enquête. Il contrôle ou
 
 fait contrôler le chien et les conditions dans lesquelles celui-ci est détenu.
-Tout chien ayant blessé une personne par morsure fait l’objet d’une
+2 Tout chien ayant blessé une personne par morsure fait l’objet d’une
 expertise. Le Service peut également soumettre à expertise un chien suspect
 d’agressivité.
 3 La personne qui détient le chien est tenue de donner au Service les
 renseignements relatifs à l’origine du chien faisant l’objet d’une enquête ou
 d’une expertise.
-2
-
 7
 
 Détention des chiens – L
@@ -379,7 +368,7 @@ Détention des chiens – L
 
 Art. 27
 d) Mesures du Service
-Le Service prend les mesures appropriées aux circonstances. Il peut
+1 Le Service prend les mesures appropriées aux circonstances. Il peut
 notamment :
 a) ordonner, également pendant l’enquête, le séquestre et le placement en
 fourrière d’un chien dangereux ;
@@ -397,9 +386,10 @@ h) prononcer une interdiction de détention, de commerce ou d’élevage ;
 i) ordonner la stérilisation ou la castration du chien ;
 j) ordonner l’euthanasie du chien.
 2 Le Service peut requérir l’aide de la police.
-3 Les frais d’exécution des mesures prises par le Service sont mis à la
+3 Les
+
+frais d’exécution des mesures prises par le Service sont mis à la
 charge du détenteur ou de la détentrice du chien.
-1
 
 Art. 28
 Liste des chiens dangereux
@@ -419,26 +409,29 @@ Détention des chiens – L
 
 4. Mesures de prévention
 Art. 29
+
 Sensibilisation et information
-1 Le Service organise, à la demande de la Direction en charge de
+
+Le Service organise, à la demande de la Direction en charge de
 l’instruction publique 1), des cours de sensibilisation dans les écoles
 primaires sur les thèmes suivants :
+
+1
+
 a) comportement à adopter en présence d’un chien ;
 b) signes d’un comportement agressif chez le chien ;
 c) prévention des agressions et comportement à adopter en cas
 d’agression.
 2 Il peut déléguer l’organisation de ces cours à des institutions.
 3 Le Service encourage en outre l’information des détenteurs et détentrices
+
 de chiens ainsi que de la population, et plus particulièrement des personnes
 âgées et des enfants, sur les mêmes thèmes.
 1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
 
 Art. 30
-
 Espaces interdits aux chiens et tenue en laisse
-
 1 Les communes peuvent, par un règlement, délimiter des espaces interdits
-
 aux chiens ainsi que des zones dans lesquelles les chiens doivent être tenus
 en laisse. Elles pourvoient, au besoin, à leur signalisation.
 2 Ces restrictions ne sont pas applicables aux chiens d'aide ni aux chiens
@@ -449,6 +442,7 @@ sécurité.
 3 Une commune ne peut rendre le port de la laisse obligatoire sur tout son
 territoire.
 4 La législation sur la chasse est réservée.
+
 5. Obligations liées à l’élevage, au commerce et à l’éducation de chiens
 Art. 31
 
@@ -464,14 +458,11 @@ refuser d’aliéner l’animal.
 
 Détention des chiens – L
 
-Art. 32
-
 725.3
 
+Art. 32
 b) Elevage et socialisation
-
 1 La sélection, l’élevage des chiots et l’éducation des chiens doivent viser à
-
 obtenir des animaux au caractère équilibré, pouvant être bien socialisés et
 dont les dispositions agressives envers les êtres humains et les animaux
 sont faibles. Les dispositions agressives ne doivent pas être accentuées chez
@@ -485,18 +476,17 @@ fédérale sur la protection des animaux.
 3 Le Service contrôle l’élevage ou le fait contrôler par un club suisse de
 race reconnu.
 Art. 33
-
 c) Patente de commerce de chiens
-
 Les commerçants et commerçantes doivent demander à la Direction la
 délivrance d’une patente contre émoluments.
 Art. 34 Formation des éducateurs et éducatrices
-1
-
 Tout éducateur ou éducatrice doit justifier auprès du Service d’une
 formation reconnue par le canton ; le Conseil d’Etat définit les critères de
 reconnaissance.
+1
+
 2 Le Service tient à jour une liste des éducateurs et éducatrices.
+
 6. Obligations du détenteur ou de la détentrice
 Art. 35
 
@@ -536,8 +526,6 @@ Art. 37
 
 Salubrité publique
 
-1
-
 Le détenteur ou la détentrice empêche son chien de salir le domaine
 public et de souiller les cultures et les pâturages. Il lui incombe de ramasser
 les déjections de son animal.
@@ -545,6 +533,8 @@ les déjections de son animal.
 publique autorisant notamment le conseil communal à prendre, à l’encontre
 du détenteur ou de la détentrice, des sanctions pénales, conformément aux
 articles 84 et 86 de la loi du 25 septembre 1980 sur les communes.
+1
+
 Art. 38
 
 Impact sur les cultures, les animaux de rente, les animaux de
@@ -557,10 +547,13 @@ cultures, aux animaux de rente ou à la faune et à la flore sauvages. Il édict
 également les restrictions auxquelles sont soumis les détenteurs ou
 détentrices de chiens dans les cultures et les espaces naturels.
 3 La législation sur la chasse est réservée.
+
 CHAPITRE V
 Assurance responsabilité civile
 Art. 39
+
 Principe
+
 Le détenteur ou la détentrice habituel-le du chien doit être au bénéfice
 d’une assurance responsabilité civile qui couvre les prétentions des
 personnes lésées pour les préjudices causés par son chien. Le Conseil
@@ -571,12 +564,10 @@ réservé.
 
 Détention des chiens – L
 
-Art. 40
-
 725.3
 
+Art. 40
 Assurance responsabilité civile collective
-
 Le Conseil d’Etat peut conclure une assurance collective couvrant la
 responsabilité civile des détenteurs et détentrices de chiens. Chaque
 personne détenant un chien y sera obligatoirement assurée, même si elle a
@@ -600,12 +591,12 @@ personnes lésées ne bénéficient pas d’une couverture d’assurance suffisa
 (garantie subsidiaire).
 3 L’Etat dispose d’une action récursoire contre le détenteur ou la détentrice.
 4 Le Conseil d’Etat est autorisé à contracter une assurance responsabilité
+
 civile dont la prime est répartie entre tous les détenteurs et détentrices de
 chiens soumis à l’impôt cantonal.
+
 Art. 43
-
 Entreprise d’assurance
-
 L’assurance responsabilité civile doit être conclue auprès d’entreprises
 d’assurance autorisées à pratiquer en Suisse, conformément à la législation
 fédérale concernant la surveillance des entreprises privées en matière
@@ -614,6 +605,7 @@ CHAPITRE VI
 Sanctions pénales
 Art. 44
 1 Est passible de l’amende la personne qui contrevient intentionnellement
+
 aux dispositions des articles 16, 19 al. 1, 2 et 3, 20 al. 1 et 2, 21 al. 1, 25 al.
 1, 26 al. 3, 31, 34 al. 1, 35, 36 al. 1, 38 al. 1 et 39.
 12
@@ -626,13 +618,14 @@ Détention des chiens – L
 
 sur la justice.
 3 Le Conseil d’Etat est autorisé à prévoir la répression d’infractions aux
-
 dispositions d’exécution de la présente loi.
 CHAPITRE VII
 Redevances
 1. Impôt cantonal
 Art. 45
+
 Principe
+
 Le détenteur ou la détentrice habituel-le de chien domicilié-e sur le
 territoire du canton doit s’acquitter d’un impôt cantonal annuel par animal,
 dont le montant est fixé par le Conseil d’Etat. Toutefois, cet impôt ne peut
@@ -645,13 +638,13 @@ Art. 46
 
 Commerçants et commerçantes
 
-1
-
 Les personnes au bénéfice d’une patente pour commerce de chiens
 s’acquittent d’un impôt cantonal unique, quel que soit le nombre de chiens
 détenus.
 2 L’impôt est calculé selon les modalités fixées dans la convention
 intercantonale du 13 septembre 1943 sur le commerce du bétail.
+1
+
 Art. 47
 
 Exonération
@@ -679,21 +672,23 @@ Détention des chiens – L
 
 2. Impôt communal
 Art. 50
+
 Principe
+
 1 Les communes sont autorisées à prélever un impôt sur les chiens dont le
+
 détenteur ou la détentrice habituel-le est domicilié-e sur leur territoire.
 2 L’impôt ne peut dépasser 200 francs par an et par animal. Il ne peut être
 ni progressif, ni dégressif.
+
 Art. 51
 Commerçants et commerçantes
-Les personnes au bénéfice d’une patente pour commerce de chiens
+1 Les personnes au bénéfice d’une patente pour commerce de chiens
 s’acquittent d’un impôt communal unique, quel que soit le nombre de
 chiens détenus.
 2 L’impôt est calculé selon les modalités fixées dans la convention
 intercantonale du 13 septembre 1943 sur le commerce du bétail. Pour le
 surplus, le Conseil d’Etat arrête les modalités de calcul de l’impôt.
-1
-
 Art. 52
 Exonération
 Les cas d’exonération prévus à l’article 47 sont applicables à l’impôt
@@ -759,9 +754,7 @@ canton de Fribourg (RSF 210.1) est modifiée comme il suit :
 …
 
 Art. 58
-
 b) Loi d’application du code pénal
-
 La loi du 9 mai 1974 d’application du code pénal (RSF 31.1) est modifiée
 comme il suit :
 …
