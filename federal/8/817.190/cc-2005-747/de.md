@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/747"
 title: "Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle (VSFK)"
 short: "VSFK"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 817.190
 
 (VSFK)
-vom 23. November 2005 (Stand am 1. Januar 2012)
+vom 23. November 2005 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 37 und 46 des Lebensmittelgesetzes vom 9. Oktober 19921,
@@ -186,9 +186,9 @@ genügen.
 3 Die Untersuchungsplätze für die Schlachttier- und Fleischuntersuchung müssen so
 
 eingerichtet sein, dass die Untersuchungen vorschriftgemäss und rationell durchgeführt werden können.
-4 Das Eidgenössische Volkswirtschaftsdepartement (EVD) regelt Zahl und Ausstat-
+4 Das Eidgenössische Departement des Innern (EDI)10 regelt Zahl und Ausstattung
 
-tung der Räume.
+der Räume.
 Art. 5
 
 Umgebung
@@ -197,14 +197,19 @@ Schlachtanlagen dürfen nicht in der Nähe von Emissionsquellen errichtet werden
 nachteilige Auswirkungen auf die Lebensmittelhygiene haben.
 
 2. Abschnitt:
-Betriebsbewilligung für Schlachtanlagen10
-Art. 6 und 711
+Betriebsbewilligung für Schlachtanlagen11
+Art. 6 und 712
 
 9
 10
+
 11
+12
 
 SR 916.341
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. II 1 der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2711).
 Aufgehoben durch Ziff. II 1 der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007
@@ -217,7 +222,7 @@ Art. 8
 
 Lebensmittel und Gebrauchsgegenstände
 
-…12
+…13
 
 1 Vor der Betriebsaufnahme beantragt der Schlachtbetrieb bei der zuständigen kan-
 
@@ -226,7 +231,7 @@ a.
 
 das Hazard Analysis and Critical Control Point (HACCP) - Konzept nach
 Artikel 51 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
-23. November 200513 oder ein entsprechendes Verfahren nach Artikel 52 der
+23. November 200514 oder ein entsprechendes Verfahren nach Artikel 52 der
 Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November
 2005; und
 
@@ -239,15 +244,15 @@ Schlachtfrequenz pro Tierart.
 
 Schlachtanlage ergeben hat, dass diese den Anforderungen von Artikel 4 entspricht
 und lässt sie nach den Vorschriften von Artikel 7 der Tierseuchenverordnung vom
-27. Juni 1995 14 registrieren, sofern sie für die Schlachtung von Schlachtvieh bestimmt ist. Das Bundesamt erlässt technische Weisungen für die Registrierung von
+27. Juni 1995 15 registrieren, sofern sie für die Schlachtung von Schlachtvieh bestimmt ist. Das Bundesamt erlässt technische Weisungen für die Registrierung von
 Anlagen für andere Tierarten.
 3 Sie legt mit der Betriebsbewilligung die höchstzulässige stündliche und tägliche
 Schlachtfrequenz für jede bewilligte Tierart fest. Sie berücksichtigt dabei insbesondere die Betäubungseinrichtung, die Arbeitsplätze für die Fleischkontrolle sowie die
-Kapazität der Kühlräume.15
+Kapazität der Kühlräume.16
 4 Betriebsbewilligung und Betriebsnummer gelten für die betreffende Schlachtanlage
 
 und bleiben auch nach einem Wechsel des Betriebsinhabers oder der Betriebsinhaberin gültig.
-5 …16
+5 …17
 6 Beim Bezug von Neu- oder Umbauten kann vor der endgültigen Betriebsbewilli-
 
 gung eine provisorische, auf längstens drei Monate befristete Betriebsbewilligung
@@ -256,19 +261,19 @@ kann, dass sie die Vorschriften über die Infrastruktur und Ausrüstung erfüllt
 provisorische Bewilligung kann einmal um längstens drei Monate verlängert werden.
 7 Die Betriebsbewilligung kann entzogen werden, wenn:
 
-12
 13
 14
 15
-
 16
+
 17
+18
 
 4
 
 a.
 
-…17
+…18
 
 b.
 
@@ -379,7 +384,7 @@ für bestimmte Eingeweide noch nicht abgelaufen, sind diese zu entsorgen.
 
 Lebensmittel und Gebrauchsgegenstände
 
-3 Die amtliche Tierärztin oder der amtliche Tierarzt 18 kann ausnahmsweise das
+3 Die amtliche Tierärztin oder der amtliche Tierarzt 19 kann ausnahmsweise das
 Schlachten oder Töten von Tieren nach Absatz 1 Buchstaben a–g erlauben.
 4 Die Kantonstierärztin oder der Kantonstierarzt kann das Schlachten oder Töten von
 
@@ -410,7 +415,7 @@ gelegentliche Schlachtungen von Hausgeflügel, Hauskaninchen und Laufvögeln.
 3 Gehegewild kann im Freien getötet und entblutet werden, muss aber anschliessend
 
 in eine bewilligte Schlachtanlage verbracht werden. Es kann auch im Freien ausgeweidet werden, wenn dies unter Aufsicht einer Tierärztin oder eines Tierarztes
-erfolgt.19
+erfolgt.20
 4 Anderes Wild als Zucht-Schalenwild und andere Tiere als Säugetiere und Vögel
 
 können auch ausserhalb von bewilligten Schlachtanlagen geschlachtet werden.
@@ -431,9 +436,9 @@ geschlachtet werden.
 
 Schlachtvieh gereinigt und desinfiziert werden.
 
-18
-
 19
+
+20
 
 6
 
@@ -515,14 +520,14 @@ werden. Der Schlachtprozess muss kontinuierlich und ohne Verzögerung zwischen
 den einzelnen Arbeitsschritten erfolgen.
 2 Das Betäuben, Entbluten, Enthäuten und Ausschlachten der Tiere muss so vor-
 
-genommen werden, dass jede Kontamination der Schlachttierkörper und Schlachterzeugnisse vermieden wird.20
-3 Die tierischen Nebenprodukte sind nach der Verordnung vom 23. Juni 200421 über
+genommen werden, dass jede Kontamination der Schlachttierkörper und Schlachterzeugnisse vermieden wird.21
+3 Die tierischen Nebenprodukte sind nach der Verordnung vom 23. Juni 200422 über
 
 die Entsorgung von tierischen Nebenprodukten zu entsorgen.
 4 Beschlagnahmtes Fleisch und tierische Nebenprodukte dürfen nicht mit Schlacht-
 
 tierkörpern und Schlachterzeugnissen in Berührung kommen.
-5 Das EVD regelt die Hygienemassnahmen in den Schlachtanlagen.
+5 Das EDI regelt die Hygienemassnahmen in den Schlachtanlagen.
 
 Art. 18
 
@@ -539,18 +544,18 @@ Hausgeflügel und Hauskaninchen 4 °C und bei Schlachterzeugnissen 3 °C erreich
 dass sich auf dem Fleisch kein Kondenswasser bildet.
 3 Schlachtwarme Schlachttierkörper dürfen vom Schlachtbetrieb zur weiteren Ver-
 
-arbeitung während längstens zwei Stunden ungekühlt transportiert werden.22
+arbeitung während längstens zwei Stunden ungekühlt transportiert werden.23
 Art. 19
 
 Chemische und physikalische Behandlungen
 
 Tiere, Schlachttierkörper und Schlachterzeugnisse dürfen vor der Fleischuntersuchung weder chemisch noch physikalisch behandelt werden. Zulässig sind:
 
-20
 21
-
 22
+
 23
+24
 
 8
 
@@ -564,7 +569,7 @@ die Elektrostimulation der Schlachttierkörper;
 
 c.
 
-die Verwendung von Verarbeitungshilfsstoffen nach Artikel 16 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 200523 für
+die Verwendung von Verarbeitungshilfsstoffen nach Artikel 16 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 200524 für
 das Brühen von Schweinen und Rupfen von Geflügel.
 
 Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5169).
@@ -585,22 +590,22 @@ Selbstkontrolle
 1 Der Betrieb muss die Hygiene systematisch überwachen. Die Überwachung umfasst
 
 namentlich:
-a.24 Sauberkeitskontrollen an jedem Arbeitstag, periodisch ergänzt durch mikrobiologische Untersuchungen von Schlachttierkörpern sowie von Oberflächen
+a.25 Sauberkeitskontrollen an jedem Arbeitstag, periodisch ergänzt durch mikrobiologische Untersuchungen von Schlachttierkörpern sowie von Oberflächen
 von Geräten und Einrichtungen;
 b.
 
 die ununterbrochene Aufzeichnung der Temperatur in Räumen mit mehr als
 200 m3 Inhalt, in denen gekühltes oder tiefgekühltes Fleisch gelagert wird.
 
-2 Als Referenzverfahren für die Probenahme sind die ISO-Normen 17604 25 und
-1859326 heranzuziehen; die Verordnung (EG) Nr. 2073/200527 regelt die mikrobiologischen Kriterien.28
+2 Als Referenzverfahren für die Probenahme sind die ISO-Normen 17604 26 und
+1859327 heranzuziehen; die Verordnung (EG) Nr. 2073/200528 regelt die mikrobiologischen Kriterien.29
 3 Der Betrieb muss das Ergebnis der Sauberkeitskontrollen schriftlich festhalten, die
 
 Unterlagen nach Absatz 1 drei Jahre lang aufbewahren und auf Verlangen den
 amtlichen Kontrollorganen vorweisen.
 4 Im Übrigen gelten die Bestimmungen der Artikel 49–55 der Lebensmittel- und
 
-Gebrauchsgegenständeverordnung vom 23. November 200529.
+Gebrauchsgegenständeverordnung vom 23. November 200530.
 Art. 21
 
 Selbstkontrolle beim Wild
@@ -616,14 +621,14 @@ Person durchzuführen.
 
 erworben werden über:
 
-24
 25
-
 26
 
 27
+
 28
 29
+30
 
 a.
 
@@ -637,10 +642,10 @@ die menschliche Gesundheit bei Verzehr von dessen Fleisch schädigen können;
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4807).
 ISO 17604 (Ausgabe 2003): Mikrobiologie von Lebensmitteln und Futtermitteln – Probennahme von Schlachttierkörpern zur mikrobiologischen Untersuchung. Der Text dieser
-Norm kann bezogen werden beim Schweiz. Informationszentrum für technische Regeln
-(switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Norm kann bezogen werden bei der Schweizerischen Normen-Vereinigung, Bürglistrasse
+29, 8400 Winterthur; www.snv.ch.
 ISO 18593 (Ausgabe 2004): Mikrobiologie von Lebensmitteln und Futtermitteln – Horizontales Verfahren für Probenahmetechniken von Oberflächen mittels Abklatschplatten
-und Tupfer. Der Text dieser Norm kann bezogen werden beim Schweiz. Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+und Tupfer. Der Text dieser Norm kann bezogen werden bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 Verordnung (EG) Nr. 2073/2005 vom 15. Nov. 2005 über mikrobiologische Kriterien für
 Lebensmittel (ABl. L 338, 22.12.2005, S. 1).
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4807).
@@ -686,7 +691,7 @@ d.
 
 die verabreichten Arzneimittel und die erforderlichen Aufzeichnungen nach
 den Artikeln 26 und 28 der Tierarzneimittelverordnung vom 18. August
-200430 sowie die sonstigen Behandlungen;
+200431 sowie die sonstigen Behandlungen;
 
 e.
 
@@ -717,10 +722,10 @@ Anmeldung zur Schlachtung
 
 1 Zur Schlachtung vorgesehene Tiere müssen von der Tierhalterin oder dem Tier-
 
-halter dem Schlachtbetrieb angemeldet werden.31
+halter dem Schlachtbetrieb angemeldet werden.32
 
-30
 31
+32
 
 10
 
@@ -746,7 +751,7 @@ c.
 
 die voraussichtliche Anzahl der zur Schlachtung angemeldeten Tiere;
 
-d.e. …32
+d.e. …33
 f.
 
 die obligatorischen Gesundheitsmeldungen.
@@ -787,17 +792,17 @@ Fleisch Rückstände in unzulässigen Konzentrationen verursachen können.
 Unfall, die Arzneimittel und die Absetzfrist oder der Wirkstoff angegeben werden.
 3 Ist ein Begleitdokument nach Artikel 12 der Tierseuchenverordnung vom 27. Juni
 
-199533 vorgeschrieben, so ist die Gesundheitsmeldung durch die Tierhalterin oder
+199534 vorgeschrieben, so ist die Gesundheitsmeldung durch die Tierhalterin oder
 den Tierhalter auf diesem Dokument und für Equiden im Equidenpass zu machen. Bei
 Equiden, die vor dem 31. Dezember ihres Geburtsjahres geschlachtet werden, sind
 diese Angaben in der Aufnahmebestätigung nach Artikel 22 Absatz 2 der Verordnung
-vom 26. Oktober 2011 34 über die Tierverkehrsdatenbank (TVD-Verordnung) zu
-machen.35
+vom 26. Oktober 2011 35 über die Tierverkehrsdatenbank (TVD-Verordnung) zu
+machen.36
 
-32
 33
 34
 35
+36
 
 Aufgehoben durch Ziff. I der V vom 15. Nov. 2006, mit Wirkung seit 1. Jan. 2007
 (AS 2006 4807).
@@ -849,7 +854,7 @@ Massnahmen aufgrund der Eingangskontrolle
 den.
 2 Die amtliche Tierärztin oder der amtliche Tierarzt kann ausnahmsweise gestatten,
 
-dass Tiere, für die keine oder eine lückenhafte Meldung vorliegt, geschlachtet werden.36
+dass Tiere, für die keine oder eine lückenhafte Meldung vorliegt, geschlachtet werden.37
 3 Solange keine Gesundheitsmeldung vorliegt und bis zum Entscheid über die Ge-
 
 nusstauglichkeit sind solche Schlachttierköper und die entsprechenden Schlachterzeugnisse zu beschlagnahmen.
@@ -860,7 +865,7 @@ Gesundheitsmeldung nicht vor, sind der Schlachttierkörper und die Schlachterzeu
 
 Ankunft zu töten und als tierisches Nebenprodukt zu entsorgen.
 
-36
+37
 
 12
 
@@ -899,16 +904,16 @@ Laufvögel;
 
 e.
 
-Gehegewild.37
+Gehegewild.38
 
 2 Bei
 
-Hausgeflügel, Hauskaninchen und Laufvögeln muss die Schlachttieruntersuchung bei gelegentlichen Schlachtungen nur stichprobenweise durchgeführt werden.38
+Hausgeflügel, Hauskaninchen und Laufvögeln muss die Schlachttieruntersuchung bei gelegentlichen Schlachtungen nur stichprobenweise durchgeführt werden.39
 
 3 Die Untersuchung hat innerhalb von 24 Stunden nach Ankunft der Tiere in der
 
 Schlachtanlage und innerhalb von 24 Stunden vor der Schlachtung zu erfolgen.
-4 Das EVD regelt:
+4 Das EDI regelt:
 
 a.
 
@@ -924,25 +929,25 @@ Schlachttieruntersuchung im Herkunftsbestand
 
 1 Bei Schweinen, Hausgeflügel, Hauskaninchen, Laufvögeln und Gehegewild kann
 
-die Schlachttieruntersuchung im Herkunftsbestand durchgeführt werden.39
+die Schlachttieruntersuchung im Herkunftsbestand durchgeführt werden.40
 2 Die
 
 Schlachttieruntersuchung im Herkunftsbestand muss durch eine amtliche
-Tierärztin oder einen amtlichen Tierarzt durchgeführt und mit einer Gesundheitsbescheinigung bestätigt werden.40
+Tierärztin oder einen amtlichen Tierarzt durchgeführt und mit einer Gesundheitsbescheinigung bestätigt werden.41
 3 Die Tiere sind nach der Schlachttieruntersuchung auf direktem Weg zur Schlacht-
 
 anlage zu bringen und dürfen während des Transports und in der Schlachtanlage
-keinen Kontakt mit anderen, nicht untersuchten Tieren haben.41 Die Schlachtung hat
+keinen Kontakt mit anderen, nicht untersuchten Tieren haben.42 Die Schlachtung hat
 innerhalb von drei Tagen zu erfolgen. In der Schlachtanlage ist durch die amtliche
 Tierärztin oder den amtlichen Tierarzt vor der Schlachtung nur eine Überprüfung der
 Identität und eine Übersichtskontrolle vorzunehmen.
 
-37
 38
 39
 40
-
 41
+
+42
 
 Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5169).
 Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5169).
@@ -971,14 +976,14 @@ Gegenstand der Untersuchung
 
 1 Bei Schlachtvieh und Gehegewild muss die Fleischuntersuchung in jedem Fall
 
-unmittelbar nach der Schlachtung durchgeführt werden.42
+unmittelbar nach der Schlachtung durchgeführt werden.43
 2 Bei Hausgeflügel, Hauskaninchen und Laufvögeln muss die Fleischuntersuchung in
 
 Schlachtanlagen in jedem Fall unmittelbar nach der Schlachtung, bei gelegentlichen
 Schlachtungen nur stichprobenweise durchgeführt werden.
 3 Bei anderem Wild als Gehegewild muss die Fleischuntersuchung in Grossbetrieben
 
-in jedem Fall, in Betrieben mit geringer Kapazität und bei gelegentlichen Schlachtungen nur stichprobenweise durchgeführt werden.43
+in jedem Fall, in Betrieben mit geringer Kapazität und bei gelegentlichen Schlachtungen nur stichprobenweise durchgeführt werden.44
 4 Soweit eine Trichinellenuntersuchung nach Artikel 31 durchgeführt werden muss,
 
 sind auch in Betrieben mit geringer Kapazität und bei gelegentlichen Schlachtungen
@@ -1015,7 +1020,7 @@ f.
 
 Verunreinigungen.
 
-2 Das EVD regelt die Durchführung der Fleischuntersuchung und die Art der Bestä-
+2 Das EDI regelt die Durchführung der Fleischuntersuchung und die Art der Bestä-
 
 tigung der Genusstauglichkeit.
 Art. 31
@@ -1024,8 +1029,8 @@ Laboruntersuchungen
 
 1 Proben für Laboruntersuchungen werden erhoben:
 
-42
 43
+44
 
 14
 
@@ -1083,15 +1088,15 @@ die Untersuchung von Fleisch auf Trichinellen sowie über die mikrobiologische
 Fleischuntersuchung.
 4 Die Kantonstierärztin oder der Kantonstierarzt kann auf Gesuch des Betriebes hin
 
-die amtliche Tierärztin oder den amtlichen Tierarzt ermächtigen, auf die Durchführung der Trichinellenuntersuchung bei Hausschweinen zu verzichten.44
+die amtliche Tierärztin oder den amtlichen Tierarzt ermächtigen, auf die Durchführung der Trichinellenuntersuchung bei Hausschweinen zu verzichten.45
 5 Diese Ermächtigung kann nur an amtliche Tierärztinnen oder amtliche Tierärzte in
 
-Betrieben mit geringer Kapazität erteilt werden und gilt bis auf Widerruf.45
+Betrieben mit geringer Kapazität erteilt werden und gilt bis auf Widerruf.46
 6 Der
 
 Betrieb ist verpflichtet, die Empfänger von Schweinefleisch aus seinen
 Schlachtungen darüber zu informieren, dass Fleisch, daraus hergestellte Fleischzubereitungen und -erzeugnisse aus seinem Betrieb nur für den nationalen Markt
-bestimmt sind. Der Betrieb hat laufend ein Verzeichnis der Empfänger von Schweinefleisch aus seinen Schlachtungen zu führen.46
+bestimmt sind. Der Betrieb hat laufend ein Verzeichnis der Empfänger von Schweinefleisch aus seinen Schlachtungen zu führen.47
 
 Art. 32
 
@@ -1103,10 +1108,10 @@ und die Schlachterzeugnisse nach Abschluss der Fleischuntersuchung als genusstau
 sind und:
 a.
 
-44
-
 45
+
 46
+47
 
 von einem Tier stammen, das:
 1. in einer Schlachtanlage nach Artikel 8 geschlachtet worden ist,
@@ -1150,7 +1155,7 @@ Art. 34
 
 Beanstandungen
 
-1 Das EVD legt fest, unter welchen Voraussetzungen Schlachttierkörper und Teile
+1 Das EDI legt fest, unter welchen Voraussetzungen Schlachttierkörper und Teile
 
 davon durch die amtliche Tierärztin oder den amtlichen Tierarzt aufgrund von
 Feststellungen bei der Fleischuntersuchung beanstandet werden.
@@ -1236,7 +1241,7 @@ Massnahmen im Herkunftsbestand
 
 Herkunftsbestand oder im Jagdgebiet zurückzuführen sind, müssen von der amtlichen
 Tierärztin oder dem amtlichen Tierarzt der Kantonstierärztin oder dem Kantonstierarzt gemeldet werden. Stammen die Tiere aus dem Ausland, geht die Meldung an das
-Bundesamt; dieses veranlasst das Nötige.47
+Bundesamt; dieses veranlasst das Nötige.48
 2 Die zuständige kantonale Behörde kann nötigenfalls anordnen, dass:
 
 a.
@@ -1253,7 +1258,7 @@ Fremdstoffe verbleiben können, erhoben werden.
 
 dungen und Informationen über die Lebensmittelkette nicht den Tatsachen entsprechen.
 
-47
+48
 
 Fassung gemäss Anhang 2 Ziff. 2 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
 Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
@@ -1269,7 +1274,7 @@ Lebensmittel und Gebrauchsgegenstände
 
 die Vorschriften über Registrierung, Kennzeichnung und Verkehr mit
 Klauentieren missachtet, gilt Artikel 15 der Tierseuchenverordnung vom 27. Juni
-199548.
+199549.
 
 Art. 39
 
@@ -1281,7 +1286,7 @@ sicherstellen, dass die Schlachttier- und Fleischuntersuchung unter angemessenen
 Bedingungen erfolgt.
 2 Er muss insbesondere:
 
-a.49 der amtlichen Tierärztin oder dem amtlichen Tierarzt wöchentlich das Programm mit den vorgesehenen Schlachtzeiten und der Zahl der erwarteten
+a.50 der amtlichen Tierärztin oder dem amtlichen Tierarzt wöchentlich das Programm mit den vorgesehenen Schlachtzeiten und der Zahl der erwarteten
 Tiere mitteilen und ihr oder ihm wesentliche Änderungen des Programms am
 Vortag melden;
 b.
@@ -1323,7 +1328,7 @@ i.
 
 für die unverzügliche Entfernung und sachgemässe Aufbewahrung von beanstandeten Schlachttierkörpern und Teilen sorgen.
 
-3 Das EVD legt fest, in welcher Form die Schlachttierkörper und die dazugehörenden
+3 Das EDI legt fest, in welcher Form die Schlachttierkörper und die dazugehörenden
 
 Teile zur Fleischuntersuchung präsentiert werden müssen.
 4 Soweit die Fleischkontrolle nicht obligatorisch ist, muss der Schlachtbetrieb die
@@ -1331,8 +1336,8 @@ Teile zur Fleischuntersuchung präsentiert werden müssen.
 hergestellten Lebensmittel selbst kontrollieren und sie entsorgen, wenn sie nicht den
 Vorschriften entsprechen.
 
-48
 49
+50
 
 18
 
@@ -1354,20 +1359,20 @@ Art. 41
 
 Formulare und Stempel
 
-Das EVD legt die Ausgestaltung der Formulare und Stempel fest.
+Das EDI legt die Ausgestaltung der Formulare und Stempel fest.
 
 5. Kapitel: Kontrolle anderer Tiere als Säugetiere und Vögel
 Art. 42
 1 Andere Tiere als Säugetiere und Vögel werden von den amtlichen Tierärztinnen und
 
-Tierärzten stichprobenweise kontrolliert.50
+Tierärzten stichprobenweise kontrolliert.51
 2 Das Bundesamt erlässt die technischen Weisungen über die Kontrolle anderer Tiere
 
 als Säugetiere und Vögel.
 
 6. Kapitel: Ermittlung des Schlachtgewichtes
 Art. 43
-Das EVD regelt im Einzelnen, wie die Tiere der Rinder-, Schaf-, Ziegen-, Schweineund Pferdegattung auszuschlachten sind und wie das Schlachtgewicht zu ermitteln ist.
+Das EDI regelt im Einzelnen, wie die Tiere der Rinder-, Schaf-, Ziegen-, Schweineund Pferdegattung auszuschlachten sind und wie das Schlachtgewicht zu ermitteln ist.
 
 7. Kapitel: Vollzug, Kontrollorgane
 1. Abschnitt: Allgemeine Bestimmungen
@@ -1378,16 +1383,16 @@ Zuständigkeiten, Akkreditierung
 1 Der Kanton regelt die Zuständigkeit der amtlichen Tierärztin oder des amtlichen
 
 Tierarztes sowie der Fachassistentin Schlachttier- und Fleischuntersuchung oder des
-Fachassistenten Schlachttier- und Fleischuntersuchung.51
+Fachassistenten Schlachttier- und Fleischuntersuchung.52
 2 Die Bestimmungen von Artikel 62 der Lebensmittel- und Gebrauchsgegenstände-
 
-verordnung vom 23. November 2005 52 über die Akkreditierung der Inspektorate
+verordnung vom 23. November 2005 53 über die Akkreditierung der Inspektorate
 gelten für die Vollzugsorgane nach Absatz 1 nicht.
-50
-
 51
 
 52
+
+53
 
 Fassung gemäss Anhang 2 Ziff. 2 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
 Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
@@ -1407,7 +1412,7 @@ Lebensmittel und Gebrauchsgegenstände
 Ausstand von der Amtstätigkeit
 
 Die Kontrollorgane müssen von den Betrieben, die sie kontrollieren, unabhängig sein.
-In den Fällen nach Artikel 10 des Bundesgesetzes vom 20. Dezember 196853 über das
+In den Fällen nach Artikel 10 des Bundesgesetzes vom 20. Dezember 196854 über das
 Verwaltungsverfahren müssen sie in den Ausstand treten.
 Art. 46
 
@@ -1417,13 +1422,13 @@ Kontrollen durch Betriebspersonal
 
 hörde gestatten, dass das Betriebspersonal teilweise die Aufgaben der amtlichen
 Fachassistentinnen und Fachassistenten Schlachttier- und Fleischuntersuchung
-(Art. 57) übernimmt, wenn:54
+(Art. 57) übernimmt, wenn:55
 a.
 
 der Betrieb mindestens zwölf Monate lang erfolgreich die gute Hygienepraxis
 und die HACCP-Verfahren angewandt hat;
 
-b.55 das betreffende Betriebspersonal die Ausbildung für amtlichen Fachassistentinnen und Fachassistenten Schlachttier- und Fleischuntersuchung erfolgreich
+b.56 das betreffende Betriebspersonal die Ausbildung für amtlichen Fachassistentinnen und Fachassistenten Schlachttier- und Fleischuntersuchung erfolgreich
 absolviert hat;
 c.
 
@@ -1439,7 +1444,7 @@ der Betrieb Gewähr für die Einhaltung der lebensmittelrechtlichen Vorschriften
 
 2 Während der gesamten Dauer der Schlachtung muss mindestens eine amtliche
 
-Tierärztin oder ein amtlicher Tierarzt anwesend sein.56
+Tierärztin oder ein amtlicher Tierarzt anwesend sein.57
 Art. 47
 
 Tests und Probenahmen durch Betriebspersonal
@@ -1457,12 +1462,12 @@ Entlöhnung der Kontrollorgane
 
 Die Kontrollorgane werden durch den Kanton oder die Gemeinde entlöhnt.
 
-53
 54
-
 55
 
 56
+
+57
 
 20
 
@@ -1491,11 +1496,11 @@ Schlachttier- und Fleischuntersuchung.
 2 Die amtlichen Laboratorien sowie die mit amtlichen Untersuchungen beauftragten
 
 privaten Laboratorien müssen nach der europäischen Norm EN ISO/IEC 17025 über
-«Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»57 betrieben, bewertet und akkreditiert sein.
+«Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»58 betrieben, bewertet und akkreditiert sein.
 3 Die
 
 Akkreditierung und Bewertung von Prüflaboratorien richtet sich nach der
-Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199658.
+Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199659.
 
 2. Abschnitt: Aufgaben des Bundesamtes
 Art. 50
@@ -1536,11 +1541,10 @@ Das Bundesamt kann im Rahmen der Ziele dieser Verordnung die Durchführung von
 Pilotprojekten zur Erprobung neuer Konzepte der Hygienekontrolle von Tieren,
 Fleisch und Anlagen ermöglichen.
 
-57
 58
+59
 
-Der Text dieser Norm kann beim Schweiz. Informationszentrum für technische Regeln
-(switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Der Text dieser Norm kann bezogen werden bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 SR 946.512
 
 21
@@ -1549,7 +1553,7 @@ SR 946.512
 
 Lebensmittel und Gebrauchsgegenstände
 
-3. Abschnitt:59
+3. Abschnitt:60
 Stellung und Aufgaben der Kantonstierärztinnen und Kantonstierärzte
 Art. 53
 
@@ -1557,7 +1561,7 @@ Stellung
 
 1 Die Kantonstierärztin oder der Kantonstierarzt ist die Person, die vom Kanton nach
 
-Artikel 40 Absatz 5 des Lebensmittelgesetzes vom 9. Oktober 199260 eingesetzt ist.
+Artikel 40 Absatz 5 des Lebensmittelgesetzes vom 9. Oktober 199261 eingesetzt ist.
 2 Sie oder er ist den amtlichen Tierärztinnen und Tierärzten fachtechnisch vorgesetzt.
 
 Art. 54
@@ -1602,16 +1606,16 @@ die Anlagen und Einrichtungen einwandfrei unterhalten.
 
 c.
 
-…61
+…62
 
 3 Art und Umfang der Überprüfung der einzelnen Schlachtanlagen richten sich nach
 
 den Ergebnissen der Risikobewertung. Bei der Risikobewertung werden berücksichtigt:
 
-59
-
 60
+
 61
+62
 
 22
 
@@ -1638,17 +1642,17 @@ Schlachten und Fleischkontrolle
 
 817.190
 
-4. Abschnitt:62
+4. Abschnitt:63
 Aufgaben der amtlichen Tierärztinnen und Tierärzte sowie der
 amtlichen Fachassistentinnen und Fachassistenten Schlachttier- und
-Fleischuntersuchung63
+Fleischuntersuchung64
 Art. 55
 
 Organisation
 
 1 Der Kanton setzt für jede Schlachtanlage die erforderliche Anzahl von amtlichen
 
-Tierärztinnen und Tierärzten sowie Stellvertreterinnen und Stellvertretern ein.64
+Tierärztinnen und Tierärzten sowie Stellvertreterinnen und Stellvertretern ein.65
 2 Bei der Festlegung der Anzahl Kontrollorgane in einer Schlachtanlage berück-
 
 sichtigt der Kanton:
@@ -1656,7 +1660,7 @@ a.
 
 die Schlachtfrequenzen und die Untersuchungszeiten bei der Schlachttierund Fleischuntersuchung;
 
-b.65 den Zeitbedarf für die Erholungspausen der amtlichen Tierärztinnen und
+b.66 den Zeitbedarf für die Erholungspausen der amtlichen Tierärztinnen und
 Tierärzte;
 c.
 
@@ -1669,17 +1673,15 @@ die vorgeschriebenen Präsenzzeiten während den Schlachtungen.
 3 Der
 
 Kanton kann zusätzlich amtliche Fachassistentinnen und Fachassistenten
-Schlachttier- und Fleischuntersuchung einsetzen. Diese arbeiten nach den Anweisungen der amtlichen Tierärztinnen und Tierärzte.66
+Schlachttier- und Fleischuntersuchung einsetzen. Diese arbeiten nach den Anweisungen der amtlichen Tierärztinnen und Tierärzte.67
 
 Art. 56
 
-Amtliche Tierärztinnen und Tierärzte67
+Amtliche Tierärztinnen und Tierärzte68
 
-1 Die amtlichen Tierärztinnen und Tierärzte:68
+1 Die amtlichen Tierärztinnen und Tierärzte:69
 
-62
 63
-
 64
 
 65
@@ -1689,6 +1691,8 @@ Amtliche Tierärztinnen und Tierärzte67
 67
 
 68
+
+69
 
 a.
 
@@ -1757,7 +1761,7 @@ h.
 verifizieren die Massnahmen des Schlachtbetriebs:
 1. für den Tierschutz,
 2. für die Hygiene der Schlachtung,
-3. zur Entsorgung der tierischen Nebenprodukte.69
+3. zur Entsorgung der tierischen Nebenprodukte.70
 
 2 Sie müssen während der gesamten Dauer der Schlachttier- und Fleischuntersuchung
 
@@ -1768,17 +1772,17 @@ führen.
 Art. 57
 
 Amtliche Fachassistentinnen und Fachassistenten Schlachttier- und
-Fleischuntersuchung70
+Fleischuntersuchung71
 
 1 Die amtlichen Fachassistentinnen und Fachassistenten Schlachttier- und Fleisch-
 
-untersuchung sind befugt:71
-
-69
+untersuchung sind befugt:72
 
 70
 
 71
+
+72
 
 24
 
@@ -1820,7 +1824,7 @@ keinen erheblichen Anlass zu Beanstandungen geboten hat.
 2 Bei der Fleischuntersuchung können die amtlichen Fachassistentinnen und Fach-
 
 assistenten Schlachttier- und Fleischuntersuchung den Schlussentscheid treffen, wenn
-keine Beanstandungen erfolgen, oder bei den nachstehenden Feststellungen:72
+keine Beanstandungen erfolgen, oder bei den nachstehenden Feststellungen:73
 a.
 
 örtlich begrenzte Geschwülste, Zysten und Abszesse;
@@ -1868,7 +1872,7 @@ Kontrolle der Schlachthygiene
 
 entsprechend den Risiken, ob in der Schlachtanlage:
 
-72
+73
 
 a.
 
@@ -1934,7 +1938,7 @@ Vollzugsaufgaben in der Tierschutz- oder der Tierseuchengesetzgebung zu
 
 2 Die Kantonstierärztin oder der Kantonstierarzt kann die amtliche Tierärztin oder den
 
-amtlichen Tierarzt im Einzelfall beauftragen:73
+amtlichen Tierarzt im Einzelfall beauftragen:74
 a.
 
 Proben für Übersichtsuntersuchungen zu erheben;
@@ -1961,15 +1965,15 @@ Berichterstattung über die durchgeführten Kontrollen
 amtliche Tierärztin oder der amtliche Tierarzt muss die Ergebnisse der
 Schlachttier- und Fleischuntersuchung sowie der weiteren Kontrollen täglich aufzeichnen, diese in einer Statistik zusammenfassen und jährlich einen allgemeinen
 Bericht über die Tätigkeit zuhanden der Kantonstierärztin oder des Kantonstierarztes
-erstellen.74
+erstellen.75
 
 2 Die Ergebnisse der Schlachttier- und Fleischuntersuchung sind der Tierverkehrs-
 
-datenbank (TVD-Verordnung vom 26. Oktober 201175) mit Angabe der Betriebs73
-
-74
+datenbank (TVD-Verordnung vom 26. Oktober 201176) mit Angabe der Betriebs74
 
 75
+
+76
 
 26
 
@@ -1987,17 +1991,17 @@ Schlachten und Fleischkontrolle
 
 nummern (TVD-Nummern) in elektronischer Form zu übermitteln. Das Bundesamt
 erlässt eine technische Weisung über die erforderlichen Daten, die Art und Häufigkeit
-der Übermittlung.76
+der Übermittlung.77
 3 Die Unterlagen nach Absatz 1 sind während drei Kalenderjahren aufzubewahren.
 
-5. Abschnitt:77 Meldungen
+5. Abschnitt:78 Meldungen
 Art. 61
 
 Meldungen an die kantonale Behörde
 
 1 Die amtliche Tierärztin oder der amtliche Tierarzt erstattet der Kantonstierärztin
 
-oder dem Kantonstierarzt Meldung, wenn:78
+oder dem Kantonstierarzt Meldung, wenn:79
 a.
 
 Höchstkonzentrationen von Arzneimitteln überschritten sind;
@@ -2024,19 +2028,19 @@ Meldungen an das Bundesamt
 
 1 Die Kantonstierärztin oder der Kantonstierarzt übermittelt dem Bundesamt bis zum
 
-15. Februar jedes Jahres eine Zusammenfassung der allgemeinen Berichte der Kontrollorgane über die Tätigkeit im Vorjahr.79
+15. Februar jedes Jahres eine Zusammenfassung der allgemeinen Berichte der Kontrollorgane über die Tätigkeit im Vorjahr.80
 2 Sie oder er meldet dem Bundesamt bei der Fleischuntersuchung festgestellte An-
 
-wendungen von verbotenen Stoffen und Überschreitungen von Grenzwerten wenn:80
+wendungen von verbotenen Stoffen und Überschreitungen von Grenzwerten wenn:81
 
-76
 77
-
 78
 
 79
 
 80
+
+81
 
 a.
 
@@ -2067,7 +2071,7 @@ Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. Apr
 
 Lebensmittel und Gebrauchsgegenstände
 
-3 Sie oder er stellt dem Bundesamt auf Verlangen zur Verfügung:81
+3 Sie oder er stellt dem Bundesamt auf Verlangen zur Verfügung:82
 
 a.
 
@@ -2081,7 +2085,7 @@ c.
 
 die Ergebnisse der Abklärungen in den Herkunftsbeständen der Tiere;
 
-d.82
+d.83
 
 die Bewilligungen nach Artikel 8;
 
@@ -2092,7 +2096,7 @@ die Gesundheitsmeldungen.
 4 Die leitende Tierärztin oder der leitende Tierarzt übermittelt die Daten dem kanto-
 
 nalen Veterinäramt zur Eingabe in das zentrale Informationssystem nach Artikel 65a
-der Tierseuchenverordnung vom 27. Juni 199583.84
+der Tierseuchenverordnung vom 27. Juni 199584.85
 
 8. Kapitel: Gebühren
 Art. 63
@@ -2102,11 +2106,11 @@ Gebühren für die Schlachttier- und Fleischuntersuchung
 1 Die Kantone setzen die Gebühren für die Schlachttier- und Fleischuntersuchung
 
 fest. Diese richten sich nach dem Aufwand für die Untersuchung.
-2 Für die Untersuchung in der Schlachtanlage beträgt die Gebühr je Schlachttier:85
+2 Für die Untersuchung in der Schlachtanlage beträgt die Gebühr je Schlachttier:86
 
-a.86 Tiere der Rindergattung,
+a.87 Tiere der Rindergattung,
 die älter sind als 6 Wochen
-b.87 Tiere der Rindergattung, die jünger
+b.88 Tiere der Rindergattung, die jünger
 sind als 6 Wochen
 c. Schaf
 d. Ziege
@@ -2114,18 +2118,18 @@ e. Schwein
 f. Pferd
 g. anderes Schlachtvieh
 h. Hausgeflügel, Hauskaninchen
-i.88 Gehegewild
+i.89 Gehegewild
 j. Federwild, Hasen
 k. anderes Wild
-81
-
 82
+
 83
 84
 85
 86
 87
 88
+89
 
 28
 
@@ -2184,7 +2188,7 @@ Besuch der Schlachtanlage festlegen.
 3bis Sie können für die Schlachttieruntersuchung im Herkunftsbestand eine Grund-
 
 gebühr von höchstens 30 Franken festlegen sowie eine Gebühr je Schlachttier, welche
-die Mindestgebühr nach Absatz 2 nicht übersteigt.89
+die Mindestgebühr nach Absatz 2 nicht übersteigt.90
 4 Für die Tätigkeiten nach den Artikeln 58 und 59 sowie für die Laboruntersuchungen
 
 dürfen keine Gebühren erhoben werden. Vorbehalten bleibt Artikel 45 Absatz 2 des
@@ -2212,7 +2216,7 @@ Art. 66
 
 Übergangsbestimmung
 
-Nach der Fleischhygieneverordnung vom 1. März 1995 90 erteilte Betriebsbewilligungen müssen bis zum 30. Juni 2006 nach den Bestimmungen dieser Verordnung
+Nach der Fleischhygieneverordnung vom 1. März 1995 91 erteilte Betriebsbewilligungen müssen bis zum 30. Juni 2006 nach den Bestimmungen dieser Verordnung
 überprüft und angepasst werden.
 Art. 67
 
@@ -2222,11 +2226,11 @@ Inkrafttreten
 2 Die Artikel 21–23, 27 Absatz 1 Buchstaben c–f und Absatz 2, 29 Absätze 2 und 3,
 
 31 Absatz 2 Buchstaben a und b, 49 sowie 56 Absatz 2 werden auf einen späteren
-Zeitpunkt in Kraft gesetzt.91
+Zeitpunkt in Kraft gesetzt.92
 
-89
 90
 91
+92
 
 Eingefügt durch Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5169).
 [AS 1995 1666, 1998 1575 Anhang Ziff. 1, 1999 1523 Anhang Ziff. 1, 2003 4955 Art. 5,
@@ -2239,20 +2243,20 @@ Inkrafttreten am 1. Jan. 2007 gemäss V vom 15. Nov. 2006 (AS 2006 4809).
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang92
+Anhang93
 (Art. 65)
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Fleischhygieneverordnung vom 1. März 199593 wird aufgehoben.
+Die Fleischhygieneverordnung vom 1. März 199594 wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…94
-
-92
+…95
 
 93
+
 94
+95
 
 30
 
