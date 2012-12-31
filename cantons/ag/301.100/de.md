@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/541/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/1596/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/121"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 20.01.2009 (Stand 01.01.2010)
+Vom 20.01.2009 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -236,7 +236,7 @@ beschliesst:
 
 - a) Schutz des Kindeswohls,
 - b) Erwachsenenschutz,
-- c) Prüfung einer Fürsorgerischen Freiheitsentziehung,
+- c) \* Prüfung einer fürsorgerischen Unterbringung,
 - d) Anzeigeerstattung für Wahrnehmungen, die auf Verbrechen oder Vergehen schliessen lassen,
 - e) Inkasso von Forderungen aus dem Behandlungsverhältnis,
 - f) Wahrung der Verfahrensrechte bei von Patientinnen oder Patienten beziehungsweise deren gesetzlichen Vertretung gegen die schweigepflichtige Person angestrengten Verfahren,
@@ -328,17 +328,19 @@ beschliesst:
 
 ###### § 29 Einschränkung der Bewegungsfreiheit
 
-<sup>1</sup> Ausnahmsweise kann in stationären Einrichtungen die Bewegungsfreiheit von Patientinnen und Patienten eingeschränkt werden, wenn dies zur Abwendung einer ernsthaften und unmittelbaren Gefahr für die Gesundheit oder das Leben der betroffenen Person oder von Dritten erforderlich ist. Diese Massnahme muss befristet und verhältnismässig sein und in der Krankengeschichte dokumentiert werden.
+<sup>1</sup> Ausnahmsweise kann in Spitälern die Bewegungsfreiheit von Patientinnen und Patienten eingeschränkt werden, wenn dies zur Abwendung einer ernsthaften Gefahr für das Leben oder die körperliche Integrität der betroffenen Person oder Dritter oder zur Beseitigung einer schwerwiegenden Störung des Gemeinschaftslebens erforderlich ist. \*
 
-<sup>2</sup> Die betroffene oder eine ihr nahe stehende Person kann gegen eine Massnahme zur Einschränkung der Bewegungsfreiheit jederzeit schriftlich die vom Regierungsrat zu bezeichnende Stelle anrufen.
+<sup>2</sup> Für die Zuständigkeit und das Vorgehen bei Anordnung dieser Massnahme, ihre Protokollierung und die Information gelten die Bestimmungen über die Einschränkung der Bewegungsfreiheit in Wohn- oder Pflegeeinrichtungen (Art. 383–384 des Schweizerischen Zivilgesetzbuchs [ZGB] vom 10. Dezember 1907[^4], § 67t Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz [EG ZGB] vom 27. März 1911[^5]) sinngemäss. § 67t Abs. 2 EG ZGB gilt auch für Spitäler. \*
+
+<sup>3</sup> Die betroffene oder eine ihr nahe stehende Person kann gegen eine Massnahme zur Einschränkung der Bewegungsfreiheit jederzeit schriftlich die Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung anrufen. Art. 385 Abs. 2 und 3 ZGB sind sinngemäss anwendbar. \*
 
 ###### § 30 Forschung
 
 <sup>1</sup> Patientinnen und Patienten dürfen zu Forschungszwecken nur beansprucht werden, wenn sie zuvor entsprechend orientiert wurden und bei
 
-- a) Mündigkeit und Urteilsfähigkeit schriftlich zustimmen,
-- b) Unmündigkeit und Urteilsfähigkeit zusammen mit der gesetzlichen Vertretung schriftlich zustimmen,
-- c) Urteilsunfähigkeit die gesetzliche Vertretung schriftlich zustimmt.
+- a) \* Volljährigkeit und Urteilsfähigkeit schriftlich zustimmen,
+- b) \* Minderjährigkeit oder umfassender Beistandschaft sowie Urteilsfähigkeit zusammen mit der gesetzlichen Vertretung schriftlich zustimmen,
+- c) \* Urteilsunfähigkeit die zu ihrer Vertretung bei medizinischen Massnahmen berechtigte Person schriftlich zustimmt, wenn keine anderslautende Anordnung aufgrund eigener Vorsorge vorliegt.
 
 <sup>2</sup> Forschung am Menschen darf nur von wissenschaftlich qualifiziertem Personal bei Vorliegen zweckentsprechender betrieblicher Verhältnisse unter Leitung und Verantwortung einer Ärztin oder eines Arztes oder einer anderen geeigneten und qualifizierten Fachperson ausgeführt werden.
 
@@ -348,7 +350,7 @@ beschliesst:
 
 <sup>1</sup> Eine Obduktion kann durchgeführt werden, wenn ihr die verstorbene Person zugestimmt hat.
 
-<sup>2</sup> Liegt keine Willensäusserung der verstorbenen Person vor, ist die Zustimmung ihrer gesetzlichen Vertretung oder ihrer nächsten Angehörigen einzuholen.
+<sup>2</sup> Liegt keine Willensäusserung der verstorbenen Person vor, ist die Zustimmung der zu ihrer Vertretung bei medizinischen Massnahmen berechtigten Person einzuholen. \*
 
 <sup>3</sup> Eine Obduktion kann gegen den Willen der zustimmungsberechtigten Personen vorgenommen werden, wenn sie
 
@@ -403,7 +405,7 @@ beschliesst:
 
 <sup>2</sup> Der Verkauf von Tabakwaren durch Automaten ist zulässig, wenn deren Betreiber durch geeignete Massnahmen den Verkauf an Kinder und Jugendliche unter 16 Jahren verunmöglichen.
 
-<sup>3</sup> Die Gemeinden können zur Kontrolle der Einhaltung der Abgabevorschriften gemäss Absatz 1 und 2 beziehungsweise § 1 Abs. 2 lit. a und b des Gesetzes über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^4] Testkäufe durch Minderjährige vornehmen. Sie können den Vollzug mittels Leistungsvereinbarung Dritten übertragen. Der Regierungsrat legt zur Sicherstellung eines einheitlichen Vollzugs Rahmenbedingungen für die Durchführung der Testkäufe fest.
+<sup>3</sup> Die Gemeinden können zur Kontrolle der Einhaltung der Abgabevorschriften gemäss Absatz 1 und 2 beziehungsweise § 1 Abs. 2 lit. a und b des Gesetzes über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^6] Testkäufe durch Minderjährige vornehmen. Sie können den Vollzug mittels Leistungsvereinbarung Dritten übertragen. Der Regierungsrat legt zur Sicherstellung eines einheitlichen Vollzugs Rahmenbedingungen für die Durchführung der Testkäufe fest.
 
 <sup>4</sup> Die Abgabe von Tabakwaren und alkoholischen Getränken an Kinder und Jugendliche unter 16 Jahren oder von Spirituosen an Kinder und Jugendliche unter 18 Jahren ist verboten. Davon ausgenommen ist die Abgabe durch die Eltern. Vorbehalten bleiben die Bestimmungen des Gastgewerbegesetzes.
 
@@ -622,7 +624,7 @@ Schmid
 
 *Ablauf der Referendumsfrist: 6. Juli 2009*
 
-*Inkrafttreten: 1. Januar 2010*[^5]
+*Inkrafttreten: 1. Januar 2010*[^7]
 
 2009 S. 194
 
@@ -631,15 +633,33 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 20.01.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 194 |
+| 06.12.2011 | 01.01.2013 | § 21 Abs. 2, lit. c) | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 29 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 29 Abs. 2 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 29 Abs. 3 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 30 Abs. 1, lit. a) | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 30 Abs. 1, lit. b) | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 30 Abs. 1, lit. c) | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 31 Abs. 2 | geändert | 2012/6-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.01.2009 | 01.01.2010 | Erstfassung | 2009 S. 194 |
+| § 21 Abs. 2, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 29 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 29 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 29 Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 30 Abs. 1, lit. a) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 30 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 30 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 31 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 
 [^1]: SR 811.11
 [^2]: SR 0.142.112.681
 [^3]: SR 832.10
-[^4]: SAR 970.100
-[^5]: RRB vom 11. November 2009
+[^4]: SR 210
+[^5]: SAR 210.100
+[^6]: SAR 970.100
+[^7]: RRB vom 11. November 2009
