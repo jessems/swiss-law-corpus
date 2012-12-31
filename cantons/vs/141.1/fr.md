@@ -3,317 +3,324 @@ jurisdiction: "VS"
 number: "141.1"
 title: "Gesetz über das Walliser Bürgerrecht"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/97586/fr"
+version: "2013-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/141.1/versions/1574/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19162"
-format: "pdf"
+format: "lexwork"
 ---
 
 141.1
--1-
 
-Loi
-sur le droit de cité valaisan
-du 18 novembre 1994
+Loi<br>sur le droit de cité valaisan
+
+du 18.11.1994 (état 01.01.2013)
+
 Le Grand Conseil du canton du Valais
-vu les articles 28, 29, 30, alinéa 1, 38 et 42 de la Constitution cantonale;
-vu les dispositions de la loi fédérale sur la nationalité du 9 septembre 1952
-(LN);
+
+vu les articles 28, 29, 30 alinéa 1, 38 et 42 de la Constitution cantonale;
+
+vu les dispositions de la loi fédérale sur la nationalité du 9 septembre 1952 (LN);
+
 sur la proposition du Conseil d'Etat,
+
 ordonne:
 
-Chapitre 1: Dispositions générales
-Art.1 1
+# 1 Dispositions générales
 
-Champ d'application
+###### Art. 1 Champ d'application
 
-1
+<sup>1</sup> La présente loi règle les conditions d'acquisition et de perte de la citoyenneté cantonale et du droit de cité communal et contient les règles d'application du droit fédéral. \*
 
-La présente loi règle les conditions d'acquisition et de perte de la citoyenneté
-cantonale et du droit de cité communal et contient les règles d'application du
-droit fédéral.
-2
-Abrogé
-3
-Dans la présente loi, toute désignation de personne, de statut ou de fonction
-vise indifféremment l'homme ou la femme.
-Art. 1bis 1 Autorités compétentes
-Le Grand Conseil octroie la citoyenneté cantonale et le conseil municipal
-octroie le droit de cité communal. Le règlement communal d'organisation peut
-confier cette compétence au législatif communal.
-Art. 2 1
+<sup>2</sup> … \*
 
-Règles générales
+<sup>3</sup> Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme. \*
 
-1
+###### Art. 1a \* Autorités compétentes
 
-Nul ne peut bénéficier de la citoyenneté cantonale sans être ressortissant
-d'une commune du canton.
-2
-Nul ne peut être ressortissant d'une commune du canton sans bénéficier de la
-citoyenneté cantonale.
-3
-Le droit de cité communal accordé à un étranger ou à un confédéré n'est
-acquis qu'après l'octroi de la citoyenneté cantonale.
-4
-La perte de la citoyenneté cantonale entraîne la perte du droit de cité
-communal et du droit de bourgeoisie.
-5
-Abrogé
+<sup>1</sup> Le Grand Conseil octroie la citoyenneté cantonale et le conseil municipal octroie le droit de cité communal. Le règlement communal d'organisation peut confier cette compétence au législatif communal.
 
-Chapitre 2: Naturalisation ordinaire
-Art. 3 1
-1
+<sup>2</sup> Les autorités compétentes statuent avec plein pouvoir d’examen dans le cadre de la présente loi. \*
 
-Naturalisation ordinaire des étrangers - conditions
+###### Art. 2 Règles générales
 
-Pour demander le droit de cité communal, l'étranger doit:
+<sup>1</sup> Nul ne peut bénéficier de la citoyenneté cantonale sans être ressortissant d'une commune du canton. \*
 
-141.1
--21. avoir son domicile depuis trois ans dans la commune auprès de laquelle la
-requête est présentée et y rester en principe domicilié durant la procédure;
-2. avoir des connaissances suffisantes d'une des deux langues officielles du
-canton;
-3. être intégré dans la communauté valaisanne;
-4. apporter des preuves suffisantes de bonne conduite;
-5. s'être accoutumé au mode de vie et aux usages du pays;
-6. accepter et respecter les principes constitutionnels et l'ordre juridique de la
-Suisse.
-2
-Pour demander la citoyenneté cantonale, l'étranger doit, en plus:
-1. avoir été domicilié durant cinq ans dans le canton;
-2. avoir obtenu le droit de cité d'une commune valaisanne;
-3. être au bénéfice de l'autorisation fédérale de naturalisation.
-Art. 4 1
+<sup>2</sup> Nul ne peut être ressortissant d'une commune du canton sans bénéficier de la citoyenneté cantonale. \*
 
-Naturalisation ordinaire des confédérés - conditions
+<sup>3</sup> Le droit de cité communal accordé à un étranger ou à un confédéré n'est acquis qu'après l'octroi de la citoyenneté cantonale. \*
 
-1
+<sup>4</sup> La perte de la citoyenneté cantonale entraîne la perte du droit de cité communal et du droit de bourgeoisie. \*
 
-Pour demander le droit de cité communal, le Confédéré doit:
-1. avoir son domicile depuis une année dans la commune auprès de laquelle
-la requête est présentée;
-2. apporter des preuves suffisantes de bonne conduite.
-2
-Pour demander la citoyenneté cantonale, le Confédéré doit en plus:
-1. avoir été domicilié durant cinq ans dans le canton;
-2. avoir obtenu le droit de cité d'une commune valaisanne.
-Art. 5 1
+<sup>5</sup> … \*
 
-Dépôt de la demande
+# 2 Naturalisation ordinaire
 
-1
+###### Art. 3 Naturalisation ordinaire des étrangers - Conditions
 
-Le requérant présente une demande personnelle.
-2
-Le règlement fixe les conditions de présentation de la demande.
-3
-La demande ne sera soumise au Grand Conseil par le Conseil d'Etat que
-lorsque les conditions prévues aux articles 3 ou 4 seront remplies.
-Art. 6 1
-Emolument
-Les autorités cantonales et communales peuvent percevoir des émoluments
-couvrant les frais pour leurs décisions.
-Art. 7 1
-Assermentation
-Après avoir été naturalisés, les nouveaux citoyens valaisans, à l'exception des
-Confédérés, prêtent serment devant les représentants du Conseil d'Etat.
+<sup>1</sup> Pour demander le droit de cité communal, l'étranger doit: \*
 
-Chapitre 3: Dispositions particulières
-Art. 8 1
-1
+- a) \* avoir son domicile depuis trois ans dans la commune auprès de laquelle la requête est présentée et y rester en principe domicilié durant la procédure; cette condition est réputée remplie en cas de domicile de trois ans au total dans deux communes différentes, à charge alors pour la commune du second domicile de solliciter le préavis de celle du premier domicile;
+- b) \* avoir des connaissances suffisantes d'une des deux langues officielles du canton;
+- c) \* être intégré dans la communauté valaisanne;
+- d) \* apporter des preuves suffisantes de bonne conduite;
+- e) \* s'être accoutumé au mode de vie et aux usages du pays;
+- f) \* accepter et respecter les principes constitutionnels et l'ordre juridique de la Suisse.
 
-Réintégration
+<sup>2</sup> Pour demander la citoyenneté cantonale, l'étranger doit, en plus: \*
 
-Les femmes mariées avant le 1er janvier 1988, qui ont perdu leur droit de
-bourgeoisie et la citoyenneté cantonale à la suite de leur mariage avec un
-citoyen confédéré, peuvent, à leur demande, être réintégrées dans leurs droits
-bourgeoisiaux antérieurs et dans la citoyenneté cantonale par décision du
-département compétent (ci-après département). Elles acquièrent alors
-également le ou les droits de cité communaux correspondants.
+- a) \* avoir été domicilié durant cinq ans dans le canton;
+- b) \* avoir obtenu le droit de cité d'une commune valaisanne;
+- c) \* être au bénéfice de l'autorisation fédérale de naturalisation.
 
-141.1
--3Les femmes mariées avant le 1er janvier 1988, qui ont perdu leur droit de
-bourgeoisie à la suite de leur mariage avec un citoyen valaisan, peuvent, à leur
-demande, et par décision du département, être réintégrées dans leurs droits
-bourgeoisiaux antérieurs. Elles acquièrent alors également le ou les droits de
-cité communaux correspondants.
-3
-Les communes municipales et bourgeoisiales concernées sont entendues.
-2
+###### Art. 4 Naturalisation ordinaire des confédérés - Conditions
 
-Art. 8bis 1 Droit de bourgeoisie et droit de cité
-Si un droit de bourgeoisie est accordé à un citoyen valaisan, ce dernier
-acquiert également le droit de cité de la commune correspondante.
+<sup>1</sup> Pour demander le droit de cité communal, le Confédéré doit: \*
 
-Chapitre 4: Libération
-Art. 9 1
-Libération de la nationalité suisse
-La libération est prononcée par le département. Les communes municipales
-concernées sont entendues.
-Art. 10 1
+- a) \* avoir son domicile depuis une année dans la commune auprès de laquelle la requête est présentée;
+- b) apporter des preuves suffisantes de bonne conduite.
+- c) \* …
 
-Libération de la citoyenneté cantonale
+<sup>2</sup> Pour demander la citoyenneté cantonale, le Confédéré doit en plus: \*
 
-1
+- a) \* avoir été domicilié durant cinq ans dans le canton;
+- b) \* avoir obtenu le droit de cité d'une commune valaisanne.
 
-Toute personne est, à sa demande, libérée de la citoyenneté cantonale et du
-droit de cité communal si elle possède la citoyenneté d'un canton confédéré.
-2
-La décision appartient au département. Les communes municipales
-concernées sont entendues.
-Art. 11 1
+###### Art. 5 Dépôt de la demande
 
-Libération d'un droit de cité communal
+<sup>1</sup> Le requérant présente une demande personnelle.
 
-1
+<sup>2</sup> Le règlement fixe les conditions de présentation de la demande.
 
-Toute personne qui possède le droit de cité de plusieurs communes
-municipales du canton peut renoncer à un ou plusieurs droits de cité
-communaux, à condition qu'elle apporte la preuve d'en conserver au moins un.
-2
-La décision appartient au département. Les communes municipales
-concernées sont entendues.
-3
-La libération d'un droit de cité communal entraîne également la perte du droit
-de bourgeoisie correspondant.
-Art. 12
-Demande
-1
-Le requérant présente une demande personnelle.
-2
-Le règlement fixe les conditions de présentation de la demande.
+<sup>3</sup> La demande ne sera soumise au Grand Conseil par le Conseil d'Etat que lorsque les conditions prévues aux articles 3 ou 4 seront remplies. \*
 
-Chapite 5:
+###### Art. 6 \* Emolument
 
-Annulation
+<sup>1</sup> Les autorités cantonales et communales peuvent percevoir des émoluments couvrant les frais pour leurs décisions.
 
-Art. 13
-Etrangers
-Le département est habilité à prononcer l'annulation de la naturalisation ou de
-la réintégration d'un étranger au sens de l'article 41, alinéa 2 LN.
-Art. 14 1
-1
+###### Art. 7 Assermentation
 
-Confédérés
+<sup>1</sup> Après avoir été naturalisés, les nouveaux citoyens valaisans, à l'exception des Confédérés, prêtent serment devant les représentants du Conseil d'Etat. \*
 
-Après avoir entendu les communes municipales concernées, le département
-peut, dans un délai identique à celui prévu par la loi fédérale, annuler la
+# 3 Dispositions particulières
 
-141.1
--4naturalisation d'un confédéré obtenue par des déclarations mensongères ou par
-la dissimulation de faits essentiels.
-2
-Sauf décision expresse, l'annulation fait également perdre la citoyenneté
-cantonale et le droit de cité communal aux membres de la famille qui les ont
-acquis en vertu de la décision annulée.
+###### Art. 8 \* Réintégration
 
-Chapitre 6: Constatation de droit
-Art. 15 1
+<sup>1</sup> Les femmes mariées avant le 1<sup>er</sup> janvier 1988, qui ont perdu leur droit de bourgeoisie et la citoyenneté cantonale à la suite de leur mariage avec un citoyen confédéré, peuvent, à leur demande, être réintégrées dans leurs droits bourgeoisiaux antérieurs et dans la citoyenneté cantonale par décision du département compétent (ci-après: département). Elles acquièrent alors également le ou les droits de cité communaux correspondants.
 
-Constatation de la nationalité et de la citoyenneté cantonale
+<sup>2</sup> Les femmes mariées avant le 1<sup>er</sup> janvier 1988, qui ont perdu leur droit de bourgeoisie à la suite de leur mariage avec un citoyen valaisan, peuvent, à leur demande, et par décision du département, être réintégrées dans leurs droits bourgeoisiaux antérieurs. Elles acquièrent alors également le ou les droits de cité communaux correspondants.
 
-1
+<sup>3</sup> Les communes municipales et bourgeoisiales concernées sont entendues.
 
-En cas de doute sur la nationalité suisse et la citoyenneté cantonale d'une
-personne, le service compétent instruit la cause et entend la ou les communes
-municipales concernées. La décision est du ressort du département.
-2
-Si une personne prétend posséder le droit de cité de plusieurs communes
-municipales valaisannes et qu'il y a doute sur la possession de l'un de ces
-droits de cité, la commune municipale concernée se détermine soit d'office,
-soit à la requête de l'intéressé ou du département.
-Art. 16 1 Preuve du droit de cité communal
-En principe, l'inscription dans le registre de l'état civil constitue la preuve de
-l'acquisition et de l'existence du droit de cité.
+###### Art. 8a \* Droit de bourgeoisie et droit de cité
 
-Chapitre 7: Enfant trouvé
-Art. 17 1
+<sup>1</sup> Si un droit de bourgeoisie est accordé à un citoyen valaisan, ce dernier acquiert également le droit de cité de la commune correspondante.
 
-Enfant trouvé
+# 4 Libération
 
-1
+###### Art. 9 Libération de la nationalité suisse
 
-L'enfant trouvé reçoit le droit de cité de la commune valaisanne où il a été
-trouvé ainsi que la citoyenneté cantonale.
-2
-Lorsque la filiation est constatée, l'enfant perd la citoyenneté cantonale et le
-droit de cité communal ainsi acquis s'il est encore mineur.
+<sup>1</sup> La libération est prononcée par le département. Les communes municipales concernées sont entendues. \*
 
-Chapitre 8: Recours
-Art. 18 1
+###### Art. 10 \* Libération de la citoyenneté cantonale
 
-Recours
+<sup>1</sup> Toute personne est, à sa demande, libérée de la citoyenneté cantonale et du droit de cité communal si elle possède la citoyenneté d'un canton confédéré.
 
-1
+<sup>2</sup> La décision appartient au département. Les communes municipales concernées sont entendues.
 
-Les décisions prises par le département en vertu de la présente loi et de son
-règlement sont susceptibles de recours au Conseil d'Etat.
-2
-Abrogé
-Art. 19 1
-1
+###### Art. 11 \* Libération d'un droit de cité communal
 
-Autorités compétentes pour recourir
+<sup>1</sup> Toute personne qui possède le droit de cité de plusieurs communes municipales du canton peut renoncer à un ou plusieurs droits de cité communaux, à condition qu'elle apporte la preuve d'en conserver au moins un.
 
-Le département est l'autorité cantonale compétente pour recourir contre les
-décisions du Département fédéral de justice et police.
-2
-Le conseil municipal a qualité pour recourir et procéder au nom de la
-commune (art. 51 LN).
+<sup>2</sup> La décision appartient au département. Les communes municipales concernées sont entendues.
 
-141.1
--5-
+<sup>3</sup> La libération d'un droit de cité communal entraîne également la perte du droit de bourgeoisie correspondant.
 
-Chapitre 10:
+###### Art. 12 Demande
 
-Dispositions finales et transitoires
+<sup>1</sup> Le requérant présente une demande personnelle.
 
-Art. 20
-Attributions
-1
-Les attributions que la loi fédérale réserve à l'autorité cantonale sont exercées
-par le département compétent.
-2
-Demeurent réservées les dispositions contraires expresses de la présente loi.
-Art. 21
-Abrogation des dispositions antérieures
-Sont abrogés:
-- la loi du 17 novembre 1840 sur la naturalisation;
-- l'arrêté d'exécution du 31 décembre 1952, de la loi fédérale sur
-l'acquisition et la perte et de la nationalité suisse du 29 septembre 1952;
-- les articles 11, chiffres 4 et 12, chiffre 4 du décret du 20 juin 1972 sur
-l'état civil.
-Art. 22
-Droit transitoire
-Dès son entrée en vigueur, la nouvelle loi s'applique à toutes les demandes.
-Art. 23
-Référendum facultatif
-La présente loi est soumise au référendum facultatif.
-Art. 24
-Entrée en vigueur
-Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi1 .
-Ainsi adopté en seconds débats en séance du Grand Conseil à Sion, le 18
-novembre 1994.
-Le président du Grand Conseil: Raoul Lovisa
-Les secrétaires: Florian Boisset, Herbert Marty
-Intitulé et modifications
-L sur le droit de cité valaisan du 18
-novembre 1004
-1
-Modification du 12 septembre 2007: n.: art.
-1bis, 8bis; n.t.: art. 1 à 11, 14 à 19
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+<sup>2</sup> Le règlement fixe les conditions de présentation de la demande.
 
-Powered by TCPDF (www.tcpdf.org)
+# 5 Annulation
 
-Publication
-RO/VS 1995, 14
+###### Art. 13 Etrangers
 
-Entrée en
-vigueur
-1.5.1995
+<sup>1</sup> Le département est habilité à prononcer l'annulation de la naturalisation ou de la réintégration d'un étranger au sens de l'article 41 alinéa 2 LN.
 
-BO No 40/2007
+###### Art. 14 Confédérés
 
-1.1.2008
+<sup>1</sup> Après avoir entendu les communes municipales concernées, le département peut, dans un délai identique à celui prévu par la loi fédérale, annuler la naturalisation d'un confédéré obtenue par des déclarations mensongères ou par la dissimulation de faits essentiels. \*
+
+<sup>2</sup> Sauf décision expresse, l'annulation fait également perdre la citoyenneté cantonale et le droit de cité communal aux membres de la famille qui les ont acquis en vertu de la décision annulée. \*
+
+# 6 Constatation de droit
+
+###### Art. 15 \* Constatation de la nationalité et de la citoyenneté cantonale
+
+<sup>1</sup> En cas de doute sur la nationalité suisse et la citoyenneté cantonale d'une personne, le service compétent instruit la cause et entend la ou les communes municipales concernées. La décision est du ressort du département.
+
+<sup>2</sup> Si une personne prétend posséder le droit de cité de plusieurs communes municipales valaisannes et qu'il y a doute sur la possession de l'un de ces droits de cité, la commune municipale concernée se détermine soit d'office, soit à la requête de l'intéressé ou du département.
+
+###### Art. 16 \* Preuve du droit de cité communal
+
+<sup>1</sup> En principe, l'inscription dans le registre de l'état civil constitue la preuve de l'acquisition et de l'existence du droit de cité.
+
+# 7 Enfant trouvé
+
+###### Art. 17 Enfant trouvé
+
+<sup>1</sup> L'enfant trouvé reçoit le droit de cité de la commune valaisanne où il a été trouvé ainsi que la citoyenneté cantonale. \*
+
+<sup>2</sup> Lorsque la filiation est constatée, l'enfant perd la citoyenneté cantonale et le droit de cité communal ainsi acquis s'il est encore mineur. \*
+
+# 8 Recours
+
+###### Art. 18 \* Voies de droit
+
+<sup>1</sup> Les décisions de refus d’octroi du droit de cité communal ou de refus d’octroi de la citoyenneté cantonale sont sujettes à recours auprès du Tribunal cantonal. \*
+
+<sup>2</sup> Les décisions de refus rendues par la commune et le Grand Conseil sont sommairement motivées. Le requérant peut demander, dans les 30 jours, qu’une décision motivée lui soit notifiée. Le délai pour recourir court dès notification de la décision motivée. \*
+
+<sup>3</sup> Les décisions relevant de la compétence du département, prises en vertu de la présente loi et de son règlement, sont sujettes à recours auprès du Conseil d’Etat.
+
+<sup>4</sup> Pour le surplus, la procédure est régie par la loi sur la procédure et la juridiction administratives.
+
+###### Art. 19 Autorités compétentes pour recourir
+
+<sup>1</sup> Le département est l'autorité cantonale compétente pour recourir contre les décisions du Département fédéral de justice et police.
+
+<sup>2</sup> Le conseil municipal a qualité pour recourir et procéder au nom de la commune (art. 51 LN). \*
+
+# 9 Dispositions finales et transitoires
+
+###### Art. 20 Attributions
+
+<sup>1</sup> Les attributions que la loi fédérale réserve à l'autorité cantonale sont exercées par le département compétent.
+
+<sup>2</sup> Demeurent réservées les dispositions contraires expresses de la présente loi.
+
+###### Art. 21 Abrogation des dispositions antérieures
+
+<sup>1</sup> Sont abrogés:
+
+- a) la loi sur la naturalisation du 17 novembre 1840;
+- b) l'arrêté d'exécution du 31 décembre 1952 de la loi fédérale sur l'acquisition et la perte et de la nationalité suisse du 29 septembre 1952;
+- c) les articles 11 chiffres 4 et 12 chiffre 4 du décret sur l'état civil du 20 juin 1972.
+
+###### Art. 22 Droit transitoire
+
+<sup>1</sup> Dès son entrée en vigueur, la nouvelle loi s'applique à toutes les demandes.
+
+###### Art. 23 Référendum facultatif
+
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
+
+###### Art. 24 Entrée en vigueur
+
+<sup>1</sup> Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
+
+RCV RO/AGS 1995 f 14 | d 15
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 18.11.1994 | 01.05.1995 | Acte législatif | première version | RO/AGS 1995 f 14 \| d 15 |
+| 12.09.2007 | 01.01.2008 | Art. 1 al. 1 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 1 al. 2 | abrogé | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 1 al. 3 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 1a | introduit | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 2 al. 1 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 2 al. 2 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 2 al. 3 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 2 al. 4 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 2 al. 5 | abrogé | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 3 al. 1 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 3 al. 1, a) | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 3 al. 1, b) | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 3 al. 1, c) | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 3 al. 1, d) | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 3 al. 1, e) | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 3 al. 1, f) | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 3 al. 2 | introduit | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 3 al. 2, a) | introduit | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 3 al. 2, b) | introduit | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 3 al. 2, c) | introduit | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 4 al. 1 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 4 al. 1, a) | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 4 al. 1, c) | abrogé | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 4 al. 2 | introduit | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 4 al. 2, a) | introduit | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 4 al. 2, b) | introduit | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 5 al. 3 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 6 | révisé totalement | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 7 al. 1 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 8 | révisé totalement | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 8a | introduit | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 9 al. 1 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 10 | révisé totalement | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 11 | révisé totalement | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 14 al. 1 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 14 al. 2 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 15 | révisé totalement | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 16 | révisé totalement | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 17 al. 1 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 17 al. 2 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 18 al. 1 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 18 al. 2 | abrogé | BO/Abl. 40/2007, 2/2008 |
+| 12.09.2007 | 01.01.2008 | Art. 19 al. 2 | modifié | BO/Abl. 40/2007, 2/2008 |
+| 13.09.2012 | 01.01.2013 | Art. 1a al. 2 | modifié | BO/Abl. 39/2012, 3/2013 |
+| 13.09.2012 | 01.01.2013 | Art. 3 al. 1, a) | modifié | BO/Abl. 39/2012, 3/2013 |
+| 13.09.2012 | 01.01.2013 | Art. 18 | révisé totalement | BO/Abl. 39/2012, 3/2013 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 18.11.1994 | 01.05.1995 | première version | RO/AGS 1995 f 14 \| d 15 |
+| Art. 1 al. 1 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 1 al. 2 | 12.09.2007 | 01.01.2008 | abrogé | BO/Abl. 40/2007, 2/2008 |
+| Art. 1 al. 3 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 1a | 12.09.2007 | 01.01.2008 | introduit | BO/Abl. 40/2007, 2/2008 |
+| Art. 1a al. 2 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 3/2013 |
+| Art. 2 al. 1 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 2 al. 2 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 2 al. 3 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 2 al. 4 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 2 al. 5 | 12.09.2007 | 01.01.2008 | abrogé | BO/Abl. 40/2007, 2/2008 |
+| Art. 3 al. 1 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 3 al. 1, a) | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 3 al. 1, a) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 3/2013 |
+| Art. 3 al. 1, b) | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 3 al. 1, c) | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 3 al. 1, d) | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 3 al. 1, e) | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 3 al. 1, f) | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 3 al. 2 | 12.09.2007 | 01.01.2008 | introduit | BO/Abl. 40/2007, 2/2008 |
+| Art. 3 al. 2, a) | 12.09.2007 | 01.01.2008 | introduit | BO/Abl. 40/2007, 2/2008 |
+| Art. 3 al. 2, b) | 12.09.2007 | 01.01.2008 | introduit | BO/Abl. 40/2007, 2/2008 |
+| Art. 3 al. 2, c) | 12.09.2007 | 01.01.2008 | introduit | BO/Abl. 40/2007, 2/2008 |
+| Art. 4 al. 1 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 4 al. 1, a) | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 4 al. 1, c) | 12.09.2007 | 01.01.2008 | abrogé | BO/Abl. 40/2007, 2/2008 |
+| Art. 4 al. 2 | 12.09.2007 | 01.01.2008 | introduit | BO/Abl. 40/2007, 2/2008 |
+| Art. 4 al. 2, a) | 12.09.2007 | 01.01.2008 | introduit | BO/Abl. 40/2007, 2/2008 |
+| Art. 4 al. 2, b) | 12.09.2007 | 01.01.2008 | introduit | BO/Abl. 40/2007, 2/2008 |
+| Art. 5 al. 3 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 6 | 12.09.2007 | 01.01.2008 | révisé totalement | BO/Abl. 40/2007, 2/2008 |
+| Art. 7 al. 1 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 8 | 12.09.2007 | 01.01.2008 | révisé totalement | BO/Abl. 40/2007, 2/2008 |
+| Art. 8a | 12.09.2007 | 01.01.2008 | introduit | BO/Abl. 40/2007, 2/2008 |
+| Art. 9 al. 1 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 10 | 12.09.2007 | 01.01.2008 | révisé totalement | BO/Abl. 40/2007, 2/2008 |
+| Art. 11 | 12.09.2007 | 01.01.2008 | révisé totalement | BO/Abl. 40/2007, 2/2008 |
+| Art. 14 al. 1 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 14 al. 2 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 15 | 12.09.2007 | 01.01.2008 | révisé totalement | BO/Abl. 40/2007, 2/2008 |
+| Art. 16 | 12.09.2007 | 01.01.2008 | révisé totalement | BO/Abl. 40/2007, 2/2008 |
+| Art. 17 al. 1 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 17 al. 2 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 18 | 13.09.2012 | 01.01.2013 | révisé totalement | BO/Abl. 39/2012, 3/2013 |
+| Art. 18 al. 1 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
+| Art. 18 al. 2 | 12.09.2007 | 01.01.2008 | abrogé | BO/Abl. 40/2007, 2/2008 |
+| Art. 19 al. 2 | 12.09.2007 | 01.01.2008 | modifié | BO/Abl. 40/2007, 2/2008 |
