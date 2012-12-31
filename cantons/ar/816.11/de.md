@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "816.11"
 title: "Verordnung zum Bundesgesetz vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose"
 lang: "de"
-version: "1973-10-25"
-source: "https://ar.clex.ch/api/de/texts_of_law/816.11/versions/596/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/816.11/versions/793/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1878"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose
 
-vom 28.05.1931 (Stand 25.10.1973)
+vom 28.05.1931 (Stand 01.01.2013)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -31,7 +31,7 @@ verordnet:
 
 <sup>2</sup> Die kantonale Vollziehungsbehörde trifft alle wichtigeren Verfügungen in Verbindung mit einem mit den örtlichen Verhältnissen vertrauten Arzte.
 
-<sup>3</sup> Weitere Organe des Vollzuges sind die Ortsgesundheitskommissionen und ihre Subkommissionen, die Vormundschaftsbehörden, die Schul- und Fürsorgeärzte, der Stiftungsrat der Stiftung für Tuberkulosenfürsorge[^6] und die Appenzell A.Rh. Liga zur Bekämpfung der Tuberkulose mit ihren in allen Gemeinden zu unterhaltenden Fürsorgekommissionen (in der Folge Fürsorgestellen genannt). \*
+<sup>3</sup> Weitere Organe des Vollzuges sind die Ortsgesundheitskommissionen und ihre Subkommissionen, die Kindes- und Erwachsenenschutzbehörde, die Schul- und Fürsorgeärzte, der Stiftungsrat der Stiftung für die Bekämpfung der Tuberkulose und von Lungenkrankheiten[^6] und die Appenzell A.Rh. Liga zur Bekämpfung der Tuberkulose mit ihren in allen Gemeinden zu unterhaltenden Fürsorgekommissionen (in der Folge Fürsorgestellen genannt). \*
 
 <sup>4</sup> Die Befugnisse und Obliegenheiten der Vollzugsorgane ergeben sich aus den folgenden Bestimmungen dieser kantonalen Vollziehungsverordnung.
 
@@ -163,13 +163,13 @@ verordnet:
 
 <sup>1</sup> Als Pflegekinder gelten alle nicht bei ihren Eltern wohnenden Kinder im Alter bis zu 16 Jahren[^25].
 
-<sup>2</sup> Wer ein Pflegekind bei sich aufnehmen will, hat dafür die Bewilligung der Vormundschaftsbehörde seines Wohnorts[^26] einzuholen.
+<sup>2</sup> Wer ein Pflegekind bei sich aufnehmen will, hat dafür die Bewilligung der Kindes- und Erwachsenenschutzbehörde einzuholen. \*
 
-<sup>3</sup> Die Bewilligung wird erteilt, wenn die Voraussetzungen gemäss Bundesrecht[^27] erfüllt sind und Gewähr für gute Pflege besteht.
+<sup>3</sup> Die Bewilligung wird erteilt, wenn die Voraussetzungen gemäss Bundesrecht[^26] erfüllt sind und Gewähr für gute Pflege besteht.
 
-<sup>4</sup> Die Überwachung der Pflegekinder ist Sache der Vormundschaftsbehörde am Wohnsitz der Pflegeeltern[^28]. Die Gemeinden können als ausführendes Organ eine besondere Kommission oder eine Fürsorgestelle bestimmen, welche in Zusammenarbeit mit der Vormundschaftsbehörde die Bewilligung erteilt und die Überwachung besorgt.
+<sup>4</sup> Die Überwachung der Pflegekinder ist Sache der Kindes- und Erwachsenenschutzbehörde. \*
 
-<sup>5</sup> Die Schriftenkontrollbüros sind verpflichtet, neu in die Gemeinde eingezogene Pflegekinder der Vormundschaftsbehörde zu melden.
+<sup>5</sup> Die Schriftenkontrollbüros sind verpflichtet, neu in die Gemeinde eingezogene Pflegekinder der Kindes- und Erwachsenenschutzbehörde zu melden. \*
 
 <sup>6</sup> Die Gemeinden haben der Sanitätskommission alljährlich über die bestehenden Pflegekinderverhältnisse Bericht zu erstatten.
 
@@ -177,15 +177,15 @@ verordnet:
 
 <sup>1</sup> Bezüglich der Fürsorge zugunsten der gefährdeten Kinder siehe Art. 14 hiervor.
 
-<sup>2</sup> Das für die Entfernung von gefährdeten Kindern durch die Vormundschaftsbehörde zu beobachtende Verfahren richtet sich nach den einschlägigen Bestimmungen des EG zum ZGB[^29].
+<sup>2</sup> Das für die Entfernung von gefährdeten Kindern durch die Kindes- und Erwachsenenschutzbehörde zu beobachtende Verfahren richtet sich nach den einschlägigen Bestimmungen des Bundesrechts. \*
 
 <sup>3</sup> Die kantonale Vollziehungsbehörde ist befugt, in Verbindung mit den von ihr beigezogenen Ärzten auf Antrag des Schul- und Fürsorgearztes der Wohngemeinde des Kindes die provisorische Entfernung desselben in dringlichen Fällen anzuordnen.
 
-###### Art. 20 Bakteriologische Untersuchungen[^30]
+###### Art. 20 Bakteriologische Untersuchungen[^27]
 
 <sup>1</sup> Für die bakteriologischen Untersuchungen sind die Bestimmungen des Vertrages zwischen dem Kanton Appenzell A.Rh. und den Bezirkskrankenhäusern sowie des Vertrages zwischen der Regierung des Kantons Appenzell A.Rh. und dem Hygiene-Institut in Zürich betreffend die bakteriologischen Untersuchungen massgebend. Diese Untersuchungen sind gemäss Regierungsratsbeschluss vom 6. September 1919 unentgeltlich.
 
-###### Art. 21 ...[^31]
+###### Art. 21 ...[^28]
 
 ###### Art. 22 Wohnungshygiene
 
@@ -197,7 +197,7 @@ verordnet:
 
 ###### Art. 23 Aufklärung über die Tuberkulose
 
-<sup>1</sup> Die Aufklärung über die Tuberkulose ist Aufgabe des Stiftungsrates der Stiftung für Tuberkulosenfürsorge[^32] und der Fürsorgestellen, die in ihren Bestrebungen von der kantonalen Vollziehungsbehörde, der Sanitätskommission und dem Roten Kreuz unterstützt werden, insbesondere durch die unentgeltliche Abgabe von Merkblättern usw. sowie durch die Subventionierung belehrender Veranstaltungen.
+<sup>1</sup> Die Aufklärung über die Tuberkulose ist Aufgabe des Stiftungsrates der Stiftung für Tuberkulosenfürsorge[^29] und der Fürsorgestellen, die in ihren Bestrebungen von der kantonalen Vollziehungsbehörde, der Sanitätskommission und dem Roten Kreuz unterstützt werden, insbesondere durch die unentgeltliche Abgabe von Merkblättern usw. sowie durch die Subventionierung belehrender Veranstaltungen.
 
 ###### Art. 24 Geheimmittel
 
@@ -207,7 +207,7 @@ verordnet:
 
 <sup>1</sup> Ausser dem in Art. 19 (Entfernung von gefährdeten Kindern) hiervor geordneten Rekursverfahren ist dieses in der Weise festgesetzt, dass gegen die Massnahmen und Verfügungen des Schul- und Fürsorgearztes sowie der Fürsorgestellen und, soweit das BGT und die auf dieses sich beziehenden Erlasse in Frage kommen, auch der Ortsgesundheitskommissionen beim Präsidenten der Sanitätskommission Rekurs erhoben werden kann. Derselbe leitet in wichtigen Fällen den Rekurs zum Entscheid an die Sanitätskommission. Gegen Entscheide des Präsidenten der Sanitätskommission und der Sanitätskommission kann an den Regierungsrat rekurriert werden.
 
-<sup>2</sup> Die Rekursfristen betragen in allen Fällen 14 Tage und beginnen mit dem auf die Zustellung des schriftlichen Entscheides folgenden Tage. Im Weitern ist Art. 17 des Einführungsgesetzes zum ZGB[^33] massgebend.
+<sup>2</sup> Die Rekursfristen betragen in allen Fällen 14 Tage und beginnen mit dem auf die Zustellung des schriftlichen Entscheides folgenden Tage. Im Weitern ist Art. 17 des Einführungsgesetzes zum ZGB[^30] massgebend.
 
 ###### Art. 26 Bundesbeiträge
 
@@ -219,11 +219,11 @@ verordnet:
 
 <sup>1</sup> Vergehen gegen das BGT werden gemäss Art. 17 des BGT bestraft.
 
-<sup>2</sup> Zuständig für die Beurteilung dieser Vergehen sind in erster Instanz die Bezirksgerichte[^34].
+<sup>2</sup> Zuständig für die Beurteilung dieser Vergehen sind in erster Instanz die Bezirksgerichte[^31].
 
 ###### Art. 28
 
-<sup>1</sup> Diese Verordnung tritt nach der Annahme durch den Kantonsrat[^35] und der Genehmigung durch den Bundesrat[^36] in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach der Annahme durch den Kantonsrat[^32] und der Genehmigung durch den Bundesrat[^33] in Kraft.
 
 Vom Bundesrat genehmigt am 9. Juni 1931
 
@@ -236,6 +236,11 @@ Lf. Nr. / Abl. aGS II/243
 | 28.05.1931 | 09.06.1931 | Erlass | Erstfassung | aGS II/243 |
 | 25.10.1973 | *keine Angabe* | Art. 2 Abs. 3 | geändert | aGS IV/641 / 1973, S. 650 |
 | 25.10.1973 | *keine Angabe* | Art. 18 | totalrevidiert | aGS IV/641 / 1973, S. 650 |
+| 20.02.2012 | 01.01.2013 | Art. 2 Abs. 3 | geändert | 1207 / 2012, S. 262 |
+| 20.02.2012 | 01.01.2013 | Art. 18 Abs. 2 | geändert | 1207 / 2012, S. 262 |
+| 20.02.2012 | 01.01.2013 | Art. 18 Abs. 4 | geändert | 1207 / 2012, S. 262 |
+| 20.02.2012 | 01.01.2013 | Art. 18 Abs. 5 | geändert | 1207 / 2012, S. 262 |
+| 20.02.2012 | 01.01.2013 | Art. 19 Abs. 2 | geändert | 1207 / 2012, S. 262 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -243,14 +248,19 @@ Lf. Nr. / Abl. aGS II/243
 |---|---|---|---|---|
 | Erlass | 28.05.1931 | 09.06.1931 | Erstfassung | aGS II/243 |
 | Art. 2 Abs. 3 | 25.10.1973 | *keine Angabe* | geändert | aGS IV/641 / 1973, S. 650 |
+| Art. 2 Abs. 3 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 | Art. 18 | 25.10.1973 | *keine Angabe* | totalrevidiert | aGS IV/641 / 1973, S. 650 |
+| Art. 18 Abs. 2 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
+| Art. 18 Abs. 4 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
+| Art. 18 Abs. 5 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
+| Art. 19 Abs. 2 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 
 [^1]: SR 818.102
 [^2]: aGS I/1 (heute: KV (bGS 111.1)
 [^3]: SR 818.102.1
 [^4]: Heute: bundesrätliche V vom 11. Januar 1955 (SR 818.161.3)
 [^5]: Die Vollzugs- und Aufsichtsaufgaben werden in Wirklichkeit heute zum grössten Teil von der Stiftung für die Bekämpfung der Tuberkulose und von Lungenkrankheiten wahrgenommen; vgl. bGS 816.111. Der Kantonsarzt arbeitet mit dieser Organisation zusammen.
-[^6]: Heute: Stiftung für die Bekämpfung der Tuberkulose und von Lungenkrankheiten (vgl. aGS V/690)
+[^6]: Heute: Lungenliga Appenzell A.Rh. (vgl. V über die Stiftung "Lungenliga Appenzell A.Rh."; bGS 816.111)
 [^7]: Vgl. V über den ärztlichen Dienst in den Schulen und Heimen (bGS 411.4); ferner Art. 16 der V vom 16. Oktober 1967 über die Organe des Gesundheitswesens und über die medizinischen und pharmazeutischen Berufe (bGS 811.11)
 [^8]: Heute: Stiftung für die Bekämpfung der Tuberkulose und von Lungenkrankheiten (vgl. aGS V/690)
 [^9]: Heute: Stiftung für die Bekämpfung der Tuberkulose und von Lungenkrankheiten (vgl. aGS V/690)
@@ -270,14 +280,11 @@ Lf. Nr. / Abl. aGS II/243
 [^23]: Heute werden die Impflisten vom Schularzt geführt und die Schirmbilder vom Sekretariat der Liga gegen Tuberkulose und Lungenkrankheiten geführt.
 [^24]: bGS 412.22
 [^25]: Nach Art. 1 Abs. 1 der V über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO; SR 211.222.338) gelten als Pflegekinder «Unmündige ausserhalb des Elternhauses»
-[^26]: Heute: Vormundschaftsbehörde am Ort der Unterbringung des Unmündigen (Art. 2 Abs. 1 PAVO)
-[^27]: PAVO
-[^28]: Heute: Vormundschaftsbehörde am Ort der Unterbringung des Unmündigen (Art. 2 Abs. 1 PAVO)
-[^29]: bGS 211.1 (Art. 37 ff.)
-[^30]: Heute werden die bakteriologischen Untersuchungen im bakteriologischen Institut des Kantonsspitals St. Gallen durchgeführt.
-[^31]: Die Desinfektionen werden heute im Epidemiengesetz (SR 818.101) sowie in der bundesrätlichen V über Desinfektion und Entwesung (SR 818.138.2) geregelt. Art. 21 ist dadurch gegenstandslos geworden.
-[^32]: Heute: Stiftung für die Bekämpfung der Tuberkulose und von Lungenkrankheiten (vgl. aGS V/690)
-[^33]: aGS I/26. Heute gilt Art. 8 des EG zum ZGB vom 27. April 1969 (bGS 211.1) sowie das Fristenlaufgesetz vom 26. April 1970 (bGS 143.4).
-[^34]: Heute: Kantonsgericht (vgl. Art. 2 der V vom 18. Februar 1974 über die Zuständigkeit und die Organisation der kantonalen Gerichte, bGS 145.33)
-[^35]: 28. Mai 1931
-[^36]: 9. Juni 1931
+[^26]: PAVO
+[^27]: Heute werden die bakteriologischen Untersuchungen im bakteriologischen Institut des Kantonsspitals St. Gallen durchgeführt.
+[^28]: Die Desinfektionen werden heute im Epidemiengesetz (SR 818.101) sowie in der bundesrätlichen V über Desinfektion und Entwesung (SR 818.138.2) geregelt. Art. 21 ist dadurch gegenstandslos geworden.
+[^29]: Heute: Stiftung für die Bekämpfung der Tuberkulose und von Lungenkrankheiten (vgl. aGS V/690)
+[^30]: aGS I/26. Heute gilt Art. 8 des EG zum ZGB vom 27. April 1969 (bGS 211.1) sowie das Fristenlaufgesetz vom 26. April 1970 (bGS 143.4).
+[^31]: Heute: Kantonsgericht (vgl. Art. 2 der V vom 18. Februar 1974 über die Zuständigkeit und die Organisation der kantonalen Gerichte, bGS 145.33)
+[^32]: 28. Mai 1931
+[^33]: 9. Juni 1931
