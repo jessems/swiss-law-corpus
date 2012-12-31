@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10"
 title: "Loi sur les allocations familiales"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/170642/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/170643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30966"
 format: "pdf"
 ---
@@ -29,9 +29,9 @@ Sont soumis à la présente loi :
 a) les employeurs tenus de payer des cotisations au titre de l'article 12 de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et qui doivent s'affilier à
 une caisse d'allocations familiales en application de l'article 23, alinéa 1, de la présente loi;
 b) les salariés au service d'un employeur tenu de s'affilier à une caisse d'allocations familiales en application de l'article 23, alinéa 1, de la présente loi;
-c) les salariés domiciliés dans le canton dont l'employeur n'est pas tenu de payer des cotisations selon l'article 6 de la loi fédérale sur l'assurance-vieillesse et survivants, du
-20 décembre 1946;
-d) les personnes, domiciliées dans le canton, qui exercent une activité indépendante;
+c) les personnes qui paient des cotisations à l’AVS en tant que salariés dont l’employeur n’est pas tenu de cotiser, qui ont leur domicile dans le canton ou, à défaut de domicile en
+Suisse, qui exercent leur activité dans le canton; (19)
+d) les personnes de condition indépendante dont l’entreprise a un siège dans le canton ou, à défaut d’un tel siège, qui sont domiciliées dans le canton; (19)
 e) les personnes sans activité lucrative, domiciliées dans le canton et assujetties à la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946.
 Art. 2A (13) Définitions
 1 Est considérée comme personne active au sens de la présente loi la personne qui exerce une activité lucrative à titre de salarié ou d'indépendant et qui réalise à ce titre un revenu
@@ -270,8 +270,8 @@ b) les contributions des personnes physiques tenues de s'affilier à une caisse 
 Art. 27(6) Contributions
 1 Les employeurs visés à l’article 23, alinéa 1, paient la contribution fixée en pour-cent des salaires soumis à cotisations dans l’assurance-vieillesse et survivants fédérale, versés aux
 personnes dépendantes de l’établissement stable qu’ils possèdent dans le canton.
-2 Les personnes de condition indépendante et les salariés d’un employeur non tenu de cotiser à l’assurance-vieillesse et survivants paient la contribution fixée en pour-cent des revenus
-soumis à cotisations dans l’assurance-vieillesse et survivants jusqu’à un montant maximum de 243 000 F par année.
+2 Les personnes de condition indépendante paient la contribution fixée en pour-cent des revenus soumis à cotisations dans l’assurance-vieillesse et survivants sur la part de revenu à
+concurrencedu montant maximal du gain assuré dans l’assurance-accidents obligatoire.(19)
 3 Le taux de contribution est identique pour les employeurs, les indépendants et les salariés d’un employeur exempt de l’AVS, qu’ils soient affiliés auprès d’une caisse d’allocations
 familiales privée ou publique. Ce taux est fixé chaque année, en novembre, par le Conseil d’Etat, de manière à couvrir l’année suivante, les frais découlant de l’application de la
 présente loi. Il correspond au moins à 1,3% et au plus à 3% des revenus soumis à cotisation.(18)
@@ -467,12 +467,14 @@ L sur les allocations familiales
 26.09.2010
 01.01.2011
 23.06.2011
+16.11.2012
 
 01.01.2011
 31.08.2010
 01.01.2011
 01.01.2011
 01.01.2012
+01.01.2013
 
 Modifications et commentaire :
 a. ad 2/1b, 28 : (entrée en vigueur différée)
@@ -498,3 +500,4 @@ a. : 9, 31/7, 42
 16. n.t. : 38A, 38D/3
 17. n.t. : rectification selon 7C/1, B 2 05 (15/2, 16/2)
 18. n.t. : 8, 27/3
+19. n.t. : 2/c, 2/d, 27/2
