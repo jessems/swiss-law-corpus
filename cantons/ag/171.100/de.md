@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2012-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/1463/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/1672/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einwohnergemeinden
 
 (Gemeindegesetz)
 
-Vom 19.12.1978 (Stand 01.05.2012)
+Vom 19.12.1978 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -134,7 +134,7 @@ beschliesst:
 
 ###### § 14 VIII. Waldkorporationen usw.
 
-<sup>1</sup> Waldkorporationen, Gerechtigkeitsgenossenschaften und ähnliche Körperschaften unterstehen dem öffentlichen Recht, sofern nicht ihre privatrechtliche Natur nachgewiesen ist, worüber im Streitfall der Zivilrichter entscheidet.
+<sup>1</sup> Waldkorporationen, Gerechtigkeitsgenossenschaften und ähnliche Körperschaften unterstehen dem Privatrecht. \*
 
 # 2. Organisation
 
@@ -182,7 +182,7 @@ beschliesst:
 <sup>2</sup> Die Gemeindeordnung kann weiter namentlich bestimmen:
 
 - a) die Einsetzung einer Geschäftsprüfungskommission und die Zahl ihrer Mitglieder;
-- b) die Übertragung der Aufgaben im Vormundschaftswesen an eine selbstständige Vormundschaftskommission;
+- b) \* …
 - c) die Organisation von Gemeindeanstalten;
 - d) Wahlkreise für von der Gemeinde zu treffende Wahlen;
 - e) die Erhöhung der Zahl der Unterschriften beim fakultativen Referendum.
@@ -226,7 +226,7 @@ beschliesst:
 - b) die Mitglieder der Schulpflege, der Finanzkommission und allenfalls der Geschäftsprüfungskommission;
 - c) die Stimmenzähler und ihre Ersatzmitglieder;
 - d) die Mitglieder und Ersatzmitglieder der Steuerkommission;
-- e) die Mitglieder der Vormundschaftskommission.
+- e) \* …
 
 ###### § 22 4. Verfahren a) Einberufung, Initiativrecht, Verhandlungsfähigkeit
 
@@ -945,7 +945,7 @@ beschliesst:
 
 ###### § 105 I. Verwaltungsbeschwerde
 
-<sup>1</sup> Entscheide der Organe von Gemeinden, Gemeindeverbänden, öffentlich-rechtlichen Waldkorporationen, Gerechtigkeitsgenossenschaften und ähnlichen Körperschaften können innert 30 Tagen seit Eröffnung mit Verwaltungsbeschwerde angefochten werden. \*
+<sup>1</sup> Entscheide der Organe von Gemeinden und Gemeindeverbänden können innert 30 Tagen seit Eröffnung mit Verwaltungsbeschwerde angefochten werden. \*
 
 <sup>2</sup> Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^17], insbesondere betreffend Legitimation, Beschwerdeschrift und Beschwerdegründe.
 
@@ -962,7 +962,7 @@ beschliesst:
 - a) gegenüber Erlassen und Verwaltungsakten von Gemeinden und Gemeindeverbänden die Stimmberechtigten der betreffenden Gemeinden;
 - b) gegenüber Erlassen und Verwaltungsakten anderer Körperschaften deren Mitglieder.
 
-<sup>2</sup> Gegenüber Erlassen der Organe von Gemeindeverbänden kann auch der Gemeinderat einer angeschlossenen Gemeinde, gegenüber solchen von öffentlich-rechtlichen Waldkorporationen, Gerechtigkeitsgenossenschaften oder ähnlichen Körperschaften der Gemeinderat der Sitzgemeinde Beschwerde führen.
+<sup>2</sup> Gegenüber Erlassen der Organe von Gemeindeverbänden kann auch der Gemeinderat einer angeschlossenen Gemeinde Beschwerde führen. \*
 
 <sup>3</sup> Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege sind auf die Gemeindebeschwerde insoweit anwendbar, als dies mit deren besonderer Natur vereinbar ist.
 
@@ -1047,9 +1047,7 @@ beschliesst:
 
 <sup>1</sup> Dem Regierungsrat obliegt der Vollzug dieses Gesetzes. Er erlässt die erforderlichen Vorschriften.
 
-###### § 119 \* VI. Übergangsbestimmung der Änderung vom 21. September 2010
-
-<sup>1</sup> Kanton und Gemeinden erheben für bis am 31. Dezember 2012 erfolgte Umwandlungen von Waldkorporationen, Gerechtigkeitsgenossenschaften und ähnlichen Körperschaften in eine Körperschaft oder Stiftung des Bundesprivatrechts keine Abgaben.
+###### § 119 \* …
 
 ###### § 120 \* VII. Übergangsbestimmung der Änderung vom 8. November 2011
 
@@ -1130,6 +1128,7 @@ Bd. 10 S. 169
 | 16.03.2010 | 01.01.2012 | § 101 Abs. 2 | aufgehoben | 2010/5-03 |
 | 16.03.2010 | 01.01.2011 | § 112 Abs. 3 | geändert | 2010/5-03 |
 | 16.03.2010 | 01.01.2011 | § 112 Abs. 4 | geändert | 2010/5-03 |
+| 21.09.2010 | 01.01.2013 | § 14 Abs. 1 | geändert | 2011/3-05 |
 | 21.09.2010 | 01.07.2011 | § 16 Abs. 1, lit. e) | geändert | 2011/3-08 |
 | 21.09.2010 | 01.07.2011 | § 16a Abs. 1 | geändert | 2011/3-08 |
 | 21.09.2010 | 01.07.2011 | § 24 Abs. 1 | geändert | 2011/3-08 |
@@ -1161,7 +1160,10 @@ Bd. 10 S. 169
 | 21.09.2010 | 01.07.2011 | § 96 Abs. 4 | eingefügt | 2011/3-07 |
 | 21.09.2010 | 01.07.2011 | § 98 Abs. 2 | geändert | 2011/3-07 |
 | 21.09.2010 | 01.07.2011 | § 98 Abs. 3 | geändert | 2011/3-07 |
+| 21.09.2010 | 01.01.2013 | § 105 Abs. 1 | geändert | 2011/3-05 |
+| 21.09.2010 | 01.01.2013 | § 107 Abs. 2 | geändert | 2011/3-05 |
 | 21.09.2010 | 01.07.2011 | § 119 | eingefügt | 2011/3-05 |
+| 21.09.2010 | 01.01.2013 | § 119 | aufgehoben | 2011/3-05 |
 | 07.06.2011 | 01.05.2012 | § 65 Abs. 4 | geändert | 2012/2-02 |
 | 08.11.2011 | 01.01.2012 | § 8a Abs. 1 | geändert | 2012/3-01 |
 | 08.11.2011 | 01.01.2012 | § 8a Abs. 1, lit. a) | eingefügt | 2012/3-01 |
@@ -1172,6 +1174,8 @@ Bd. 10 S. 169
 | 08.11.2011 | 01.01.2012 | § 8b | eingefügt | 2012/3-03 |
 | 08.11.2011 | 01.01.2012 | § 120 | eingefügt | 2012/3-02 |
 | 08.11.2011 | 01.01.2012 | § 120 Abs. 2 | eingefügt | 2012/3-03 |
+| 06.12.2011 | 01.01.2013 | § 18 Abs. 2, lit. b) | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 21 Abs. 1, lit. e) | aufgehoben | 2012/6-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1187,10 +1191,13 @@ Bd. 10 S. 169
 | § 8a Abs. 1, lit. d) | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
 | § 8a Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-02 |
 | § 8b | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-03 |
+| § 14 Abs. 1 | 21.09.2010 | 01.01.2013 | geändert | 2011/3-05 |
 | § 16 Abs. 1, lit. e) | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 16a | 02.07.2002 | 01.01.2003 | eingefügt | 2002 S. 384 |
 | § 16a Abs. 1 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
+| § 18 Abs. 2, lit. b) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 20 Abs. 2, lit. k) | 22.12.1992 | 01.01.1994 | geändert | Bd. 14 S. 508 |
+| § 21 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 24 Abs. 1 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 24 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 25 Abs. 1 | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 318 |
@@ -1258,7 +1265,9 @@ Bd. 10 S. 169
 | § 101 Abs. 2 | 16.03.2010 | 01.01.2012 | aufgehoben | 2010/5-03 |
 | § 104 Abs. 3 | 02.07.2002 | 01.01.2003 | geändert | 2002 S. 384 |
 | § 105 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 359 |
+| § 105 Abs. 1 | 21.09.2010 | 01.01.2013 | geändert | 2011/3-05 |
 | § 106 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 359 |
+| § 107 Abs. 2 | 21.09.2010 | 01.01.2013 | geändert | 2011/3-05 |
 | § 108 | 20.05.2003 | 01.01.2004 | aufgehoben | 2003 S. 301 |
 | § 109 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 359 |
 | § 109 Abs. 3 | 04.12.2007 | 01.01.2009 | aufgehoben | 2008 S. 359 |
@@ -1270,6 +1279,7 @@ Bd. 10 S. 169
 | § 112 Abs. 4 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 117a | 20.05.2003 | 01.01.2004 | eingefügt | 2003 S. 300 |
 | § 119 | 21.09.2010 | 01.07.2011 | eingefügt | 2011/3-05 |
+| § 119 | 21.09.2010 | 01.01.2013 | aufgehoben | 2011/3-05 |
 | § 120 | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-02 |
 | § 120 Abs. 2 | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-03 |
 
