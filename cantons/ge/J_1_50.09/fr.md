@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.09"
 title: "Contrat-type de travail de l’agriculture"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/176521/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/176524/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31520"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 13 décembre 2011 (a)
 (Entrée en vigueur : 1 er janvier 2012)
 
-Etat au 1 er janvier 2012
+Etat au 1 er janvier 2014
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360 du Code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
@@ -45,8 +45,8 @@ de l’employeur restent valables, même si le travailleur ne peut pas fournir s
 
 Chapitre III Obligations du travailleur
 Art. 5 Durée du travail
-1 La durée hebdomadaire du travail est, en moyenne annuelle, de 47 heures et 30 minutes, mais au maximum de 50 heures par semaine.
-2 La durée hebdomadaire maximum du travail des travailleurs âgés de moins de 18 ans est de 43 heures 30 minutes.
+1 La durée hebdomadaire du travail est, en moyenne annuelle, de 45 heures, mais au maximum de 50 heures par semaine. (1)
+2 La durée hebdomadaire maximum du travail des travailleurs âgés de moins de 18 ans est de 42 heures. (1)
 3 Pendant les mois de décembre, janvier et février, la durée hebdomadaire du travail ne doit pas dépasser 9 heures par jour.
 4 La durée minimum du repos nocturne est de 12 heures.
 5 Une pause de 30 minutes au moins est accordée à la fin de la matinée.
@@ -121,8 +121,7 @@ mois. Cette assurance couvre 80% de la perte de gain pendant 720 jours dans une 
 Art. 12 Accidents (art. 324b CO)
 1 L’employeur assure son personnel contre les accidents professionnels et, si le travailleur est occupé au moins 8 heures par semaine, contre les accidents non professionnels.
 2 Les primes pour les accidents professionnels sont à la charge de l’employeur, les primes pour les accidents non professionnels à la charge de l’employé.
-Art. 13 Service militaire, service civil et protection civile
-(art. 324b CO)
+Art. 13 Service militaire, service civil et protection civile (art. 324b CO)
 En cas de service militaire, civil ou dans la protection civile en Suisse, l’employeur ne doit, à titre de salaire, que la différence entre les prestations d’assurance et les 4/5 du salaire,
 pendant 3 semaines au cours de la première année de service, 1 mois après 1 an de service, 2 mois après 2 ans de service, 3 mois après 5 ans de service et 4 mois après 10 ans de
 service.
@@ -168,7 +167,7 @@ Art. 18 Vacances (art. 329a CO)
 a) 5 semaines jusqu’à l’âge de 20 ans révolus;
 b) 4 semaines dès l’âge de 20 ans;
 c) 5 semaines après 20 ans de service;
-d) 5 semaines après l’âge de 50 ans révolus et 5 ans de service chez le même employeur.
+d) 5 semaines après l’âge de 50 ans révolus. (1)
 2 Pendant les vacances, le travailleur a droit à son salaire en espèces et à une indemnité équitable en compensation du salaire en nature, calculée, au minimum, selon les normes AVS
 en vigueur.
 
@@ -186,8 +185,8 @@ Chapitre VI Autorités
 Art. 21 Surveillance
 1 L'office cantonal de l'inspection et des relations du travail est l'organe de surveillance.
 2 Il est chargé notamment de contrôler les conditions de travail des jeunes gens et des personnes en formation ainsi que la sécurité des installations et les conditions de logement du
-personnel.
 
+personnel.
 Art. 22 Juridiction
 Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent contrat-type.
 
@@ -197,10 +196,10 @@ Le contrat-type de travail réglant les conditions de travail entre les employeu
 Art. 24 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1 er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
-NOTE
+Annexe
 Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation/rsg/f/rsg_j1_50p09.html
 Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
-Au 1 er janvier 2012, les montants sont les suivants :
+Au 1 er janvier 2013, les montants sont les suivants :
 Par jour
 – petit déjeuner
 
@@ -229,17 +228,23 @@ Intitulé
 Date
 d'adoption
 
+Entrée en
+vigueur
+
 J 1 50.09
 
 CTT de l’agriculture
 
 13.12.2011
 
+01.01.2012
+
+18.12.2012
+
+01.01.2013
+
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 16/1g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
-Modification : néant
-
-Entrée en
-vigueur
-01.01.2012
+Modifications :
+1. n.t. : 5/1, 5/2, 18/1d
