@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/123997/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/124010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -332,7 +332,7 @@ entsprechende Weisungen erteilen sowie die notwendigen Reglemente erlassen.
 
 k
 
-Sie leitet die Stabstelle für Ressourcen, regelt deren Organisation und Aufgaben durch
+Sie leitet die Stabsstelle für Ressourcen, regelt deren Organisation und Aufgaben durch
 Reglement und stellt deren Leitung sowie deren übriges Personal an.
 
 2 Die Justizleitung beschliesst über
@@ -350,12 +350,12 @@ c
 gebundene Ausgaben.
 
 Art. 19
-Stabstelle für Ressourcen
-1 Die Justizleitung verfügt über eine Stabstelle für Ressourcen, welche die Personaladministration, das
+Stabsstelle für Ressourcen
+1 Die Justizleitung verfügt über eine Stabsstelle für Ressourcen, welche die Personaladministration, das
 
 Finanz- und Rechnungswesen sowie das Informatikwesen für die Gerichtsbehörden und die
 Staatsanwaltschaft in Zusammenarbeit mit deren Ressourcenverantwortlichen besorgt.
-2 Die Leiterin oder der Leiter der Stabstelle für Ressourcen nimmt mit beratender Stimme an den
+2 Die Leiterin oder der Leiter der Stabsstelle für Ressourcen nimmt mit beratender Stimme an den
 
 Sitzungen der Justizleitung teil.
 3 Sie oder er arbeitet eng mit den Fachverantwortlichen für Ressourcen der Gerichtsbehörden und der
@@ -604,9 +604,9 @@ Stellung, Sitz und Gliederung
 
 rechtsprechende Behörde in Zivil- und Strafsachen. Es hat seinen Sitz in Bern.
 2 Es gliedert sich in eine zivilrechtliche und eine strafrechtliche Abteilung.
-3 Das Handelsgericht, die Aufsichtsbehörde in Betreibungs- und Konkurssachen und die
+3 Das Handelsgericht, die Aufsichtsbehörde in Betreibungs- und Konkurssachen und das Kindes- und
 
-Rekurskommission für fürsorgerische Freiheitsentziehungen gehören der Zivilabteilung an.
+Erwachsenenschutzgericht [Fassung vom 1. 2. 2012] gehören der Zivilabteilung an.
 4 Die Anwaltsaufsichtsbehörde sowie die Anwaltsprüfungskommission sind dem Obergericht administrativ
 
 angegliedert.
@@ -643,8 +643,8 @@ Gerichts sowie über die Aufsicht,
 c
 
 die Zuweisung der Richterinnen und Richter an die Abteilungen, an das Handelsgericht, die
-Aufsichtsbehörde in Betreibungs- und Konkurssachen und die Rekurskommission für
-fürsorgerische Freiheitsentziehungen,
+Aufsichtsbehörde in Betreibungs- und Konkurssachen und das Kindes- und
+Erwachsenenschutzgericht [Fassung vom 1. 2. 2012] .
 
 d
 
@@ -804,7 +804,7 @@ Art. 42
 Fachverantwortung für Ressourcen
 Die oder der Fachverantwortliche für Ressourcen ist zuständig für das Personal-, Finanz- und
 Rechungswesen sowie für die Informatik und die übrigen zentralen Dienste vorbehältlich der
-Zuständigkeiten der Stabstelle für Ressourcen der Justizleitung.
+Zuständigkeiten der Stabsstelle für Ressourcen der Justizleitung.
 Art. 43
 Abteilungen
 1 Die Abteilungen sorgen für die Einheitlichkeit der Rechtsprechung.
@@ -834,9 +834,23 @@ Fachrichterinnen oder Fachrichter. Auf Antrag aller Parteien im Schriftenwechsel
 Instruktionsrichterin oder des Instruktionsrichters wirken ein weiteres juristisches Mitglied und eine dritte
 Fachrichterin oder ein dritter Fachrichter mit. Für die Anordnung vorsorglicher Massnahmen vor Eintritt der
 Rechtshängigkeit ist die Präsidentin oder der Präsident zuständig.
-3 Die Urteile der Rekurskommission für fürsorgerische Freiheitsentziehungen werden durch drei
+3 Die Urteile des Kindes- und Erwachsenenschutzgerichts werden in der Regel durch drei Richterinnen
 
-Richterinnen oder Richter gefällt, davon zwei Fachrichterinnen oder Fachrichter.
+und Richter gefällt, davon zwei Fachrichterinnen und Fachrichter. Wo der Sachverhalt erstellt ist oder wo
+sich keine fachspezifischen Fragen stellen, kann auf den Beizug der Fachrichterinnen und Fachrichter
+verzichtet werden. In diesem Fall entscheidet [Absatz 3 Fassung vom 1. 2. 2012]
+a
+
+die Präsidentin oder der Präsident als Einzelrichterin oder Einzelrichter über Beschwerden gegen
+1. Zwischenverfügungen oder -entscheide, einschliesslich solcher betreffend die
+unentgeltliche Prozessführung,
+2. Nichteintretensverfügungen oder -entscheide,
+3. Abschreibungsverfügungen oder -entscheide;
+
+b
+
+ein Spruchkörper aus drei hauptamtlichen Richterinnen und Richtern in allen übrigen Fällen.
+
 4 Begehren um Abberufung von hauptamtlichen Behördenmitgliedern werden durch die Zivilabteilung in
 
 Fünferbesetzung behandelt.
@@ -884,7 +898,6 @@ oder Vertreter der Versicherer und der Leistungserbringer gemäss der Bundesgese
 Krankenversicherung, die Unfallversicherung, die Invalidenversicherung und die Militärversicherung. Die
 beiden Amtssprachen müssen angemessen vertreten sein. Die Vertreterinnen und Vertreter der
 Versicherer und der Leistungserbringer im Schiedsgericht in Sozialversicherungsstreitigkeiten müssen
-
 beide Amtssprachen verstehen und sprechen, jedoch nicht über eine abgeschlossene juristische
 Ausbildung verfügen. Den kantonalen Verbänden der Versicherer und der Leistungserbringer steht ein
 Vorschlagsrecht zu.
@@ -973,7 +986,6 @@ den Entscheid über die Aushilfe von Richterinnen und Richtern in anderen Abteil
 
 Art. 52
 Geschäftsleitung
-
 1 Die Geschäftsleitung des Verwaltungsgerichts setzt sich zusammen aus
 
 a
@@ -1055,11 +1067,12 @@ Organe der Gerichtsleitung bei der Wahrnehmung ihrer Aufgaben.
 2 Sie oder er führt das Sekretariat des Präsidiums sowie des Plenums und leitet das Generalsekretariat.
 
 Sie oder er ist zuständig für das Personal-, Finanz- und Rechnungswesen sowie die Infrastruktur des
-Verwaltungsgerichts vorbehältlich der Zuständigkeiten der Stabstelle für Ressourcen der Justizleitung.
+Verwaltungsgerichts vorbehältlich der Zuständigkeiten der Stabsstelle für Ressourcen der Justizleitung.
 3 Sie oder er koordiniert die Information der Öffentlichkeit.
 
 Art. 54
 Abteilungen
+
 1 Die Abteilungen sind wie folgt zuständig für die Beurteilung der Streitigkeiten, die dem
 
 Verwaltungsgericht übertragen sind:
@@ -1163,7 +1176,6 @@ beantragen, sowie die Geschäfte, welche die Gesetzgebung in die einzelrichterli
 5 Wo die Gesetzgebung die einzelrichterliche Zuständigkeit der Präsidentin oder des Präsidenten des
 
 Verwaltungsgerichts vorsieht, geht diese an die Präsidentin oder den Präsidenten der betreffenden
-
 Abteilung über. Eine in der Gesetzgebung vorgesehene einzelrichterliche Zuständigkeit einer
 Abteilungspräsidentin oder eines Abteilungspräsidenten kann einem Mitglied der Abteilung übertragen
 werden.
@@ -1209,6 +1221,7 @@ Art. 61
 Spruchkörper
 Das kantonale Zwangsmassnahmengericht entscheidet als Einzelgericht.
 Art. 62
+
 Ersatzmitglieder und Aushilfe
 1 Das Obergericht bezeichnet die Ersatzmitglieder; diese sind in der Regel Gerichtspräsidentinnen und
 
@@ -1222,7 +1235,6 @@ entscheidet die Geschäftsleitung des Obergerichts.
 9.2 Wirtschaftsstrafgericht
 Art. 63
 Zusammensetzung und Sitz
-
 1 Für das ganze Kantonsgebiet besteht ein Wirtschaftsstrafgericht. Es setzt sich zusammen aus
 
 Gerichtspräsidentinnen und Gerichtspräsidenten sowie aus Ersatzmitgliedern.
@@ -1282,7 +1294,6 @@ Zusammensetzung, Sitz und Gliederung
 2 Sie setzt sich zusammen aus zwei hauptamtlichen Richterinnen und Richtern als Präsidentin oder
 
 Präsident und als Vizepräsidentin oder Vizepräsident sowie Fachrichterinnen und Fachrichtern.
-
 3 Sie gliedert sich in zwei Kammern bestehend je aus einer Vorsitzenden oder einem Vorsitzenden sowie
 
 einer gleichen Anzahl von Fachrichterinnen und Fachrichtern.
@@ -1376,7 +1387,6 @@ d
 sämtliche weitere Verwaltungsangelegenheiten, die nicht in die Zuständigkeit des Plenums fallen.
 
 Art. 73
-
 Wählbarkeit
 Die Fachrichterinnen und Fachrichter müssen Sachverständige in den Bereichen des Steuerrechts, der
 Landwirtschaft oder des Bau- und Schätzwesens sein.
@@ -1421,6 +1431,7 @@ Vorsitz führt die Präsidentin, der Präsident, die Vizepräsidentin oder der V
 tragen.
 9.7 Bodenverbesserungskommission
 Art. 78
+
 Zusammensetzung
 1 Für das ganze Kantonsgebiet besteht eine Bodenverbesserungskommission.
 2 Sie setzt sich zusammen aus einer Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder
@@ -1433,7 +1444,6 @@ Art. 79
 Spruchkörper
 Die Bodenverbesserungskommission urteilt in Dreierbesetzung. Der Spruchkörper setzt sich zusammen
 aus einer oder einem Vorsitzenden sowie zwei Fachrichterinnen oder Fachrichtern. Den Vorsitz führt die
-
 Präsidentin, der Präsident, die Vizepräsidentin oder der Vizepräsident.
 10. Regionale Gerichtsbehörden
 10.1 Gerichtsregionen
@@ -1514,7 +1524,6 @@ Regionalgerichts stellen dem Obergericht Antrag.
 die Stellvertreterin oder den Stellvertreter des oder der Vorsitzenden der Geschäftsleitung, die leitende
 Gerichtsschreiberin oder den leitenden Gerichtsschreiber sowie die Ressourcenverantwortliche oder den
 Ressourcenverantwortlichen.
-
 10.3 Regionale Zwangsmassnahmengerichte
 Art. 83
 1 Das Obergericht bezeichnet aus dem Kreis der Gerichtspräsidentinnen und Gerichtspräsidenten der
@@ -1562,6 +1571,7 @@ Schlichtungsbehörden verpflichtet.
 2 Im Bedarfsfall verständigen sich die betroffenen Geschäftsleitungen. Kommen sie zu keiner Einigung,
 
 entscheidet die Geschäftsleitung des Obergerichts.
+
 Art. 88
 Spruchkörper
 1 Die Schlichtungsbehörde führt ihre Verfahren grundsätzlich in Einerbesetzung durch.
@@ -1576,7 +1586,6 @@ Vertreterin oder einem Vertreter der Mieter- und Vermieterseite oder der Pächte
 
 Fünferbesetzung. Der Spruchkörper besteht aus einer oder einem Vorsitzenden und einer paritätischen
 Vertretung der Arbeitgeber- und Arbeitnehmerseite und des öffentlichen und privaten Bereichs; die
-
 Geschlechter müssen paritätisch vertreten sein.
 11. Staatsanwaltschaft
 Art. 89
@@ -1629,7 +1638,7 @@ Obergerichts. Sie können diese Befugnisse im Einzelfall an ein anderes Mitglied
 5 Die Generalstaatsanwaltschaft verfügt über eine Fachverantwortliche oder einen Fachverantwortlichen
 
 für Ressourcen. Sie oder er ist zuständig für das Personal-, Finanz- und Rechnungswesen sowie für die
-Informatik und die übrigen zentralen Dienste vorbehältlich der Zuständigkeiten der Stabstelle für
+Informatik und die übrigen zentralen Dienste vorbehältlich der Zuständigkeiten der Stabsstelle für
 Ressourcen der Justizleitung.
 Art. 91
 Kantonale Staatsanwaltschaften
@@ -1715,6 +1724,7 @@ Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 Gesetzes eine Änderung in Bezug auf die Funktion, den Arbeitsbereich oder die organisatorische
 Einordnung, so finden die Vorschriften der Personalgesetzgebung betreffend die Folgen einer
+
 unverschuldeten Nichtwiederwahl keine Anwendung, wenn die betroffene Person
 a
 
@@ -1732,7 +1742,6 @@ Personalgesetzgebung. Der Regierungsrat kann in Einzelfällen von dieser Regelun
 Art. 97
 Jugendgerichtsschreiberinnen und Jugendgerichtsschreiber
 Die Jugendgerichtsschreiberinnen und Jugendgerichtsschreiber, die zum Zeitpunkt des Inkrafttretens
-
 dieses Gesetzes diese Funktion ausüben, sind als Jugendanwältinnen oder Jugendanwälte wählbar.
 Art. 98
 Voranschlag für das erste Jahr
@@ -1742,6 +1751,7 @@ verabschiedet. Gleiches gilt für den ersten Aufgaben- und Finanzplan, der dem G
 mit diesem Voranschlag unterbreitet wird.
 Art. 99
 Änderung von Erlassen
+Folgende Erlasse werden geändert:
 1. Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR) [BSG 141.1]
 2. Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz; OrG) [BSG 152.01]
@@ -1752,7 +1762,9 @@ Art. 99
 6. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [ BSG 155.21]
 7. Gemeindegesetz vom 16. März 1998 (GG) [BSG 170.11]
 8. Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere
-Massnahmen der persönlichen Fürsorge (FFEG) [BSG 213.316]
+Massnahmen der persönlichen Fürsorge (FFEG) [Aufgehoben durch G vom 1. 2. 2012 über den
+Kindes- und Erwachsenenschutz , BSG 213.316]
+
 9. Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug (SMVG) [BSG 341.1]
 10. Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG) [ BSG 620.0]
 11. Gesetz vom 23. November 1999 über die Steuerrekurskommission (StRKG) [BSG 661.611]
@@ -1767,6 +1779,7 @@ Unfall- und die Militärversicherung (EG KUMV) [BSG 842.11]
 17. Einführungsgesetz vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG AuG und
 AsylG) [BSG 122.20]
 Art. 100
+
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Verordnung vom 18. März 2009 über die richterliche Überprüfung von Zwangsmassnahmen im
@@ -1777,7 +1790,6 @@ Art. 101
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 11. Juni 2009
-
 Im Namen des Grossen Rates
 Die Präsidentin: Bornoz Flück
 Der Staatsschreiber: Nuspliger
@@ -1813,3 +1825,6 @@ vorzeitig in Kraft getreten.
 Anhang
 11.6.2009 G
 BAG 09–147, in Kraft am 1. 1. 2010 bzw. 1. 1. 2011
+Änderungen
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
