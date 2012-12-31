@@ -4,8 +4,8 @@ sr: "943.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/452"
 title: "Loi fédérale du 23 mars 2001 sur le commerce itinérant"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/452/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-452-20070101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/452/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-452-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le commerce itinérant
 
 943.1
 
-du 23 mars 2001 (Etat le 1er janvier 2007)
+du 23 mars 2001 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95 et 97 de la Constitution1,
@@ -45,7 +45,8 @@ l’exercice du commerce itinérant.
 
 3 Les collectes à des fins d’utilité publique ou de bienfaisance et les ventes aux
 
-enchères publiques volontaires sont soumises au droit cantonal.
+enchères publiques volontaires sont soumises au droit cantonal. Les dispositions du
+code civil4 sur les fonds recueillis sont réservées.5
 
 Section 2
 
@@ -58,12 +59,6 @@ Régime de l’autorisation
 1 Doit être titulaire d’une autorisation délivrée par l’autorité cantonale compétente
 
 toute personne qui, à titre lucratif:
-a.
-
-prend commande de marchandises auprès des consommateurs ou leur en
-vend, que ce soit par une activité itinérante, par la sollicitation spontanée de
-particuliers à domicile ou par un déballage de durée limitée en plein air, dans
-un local ou à partir d’un véhicule;
 
 RO 2002 3080
 1
@@ -72,12 +67,25 @@ RS 101
 RS 101 disp. fin.
 3
 FF 2000 3849
+4
+RS 210
+5
+Phrase introduite par le ch. 35 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte,
+droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
+(RO 2011 725; FF 2006 6635).
 
 1
 
 943.1
 
 Exercice du commerce
+
+a.
+
+prend commande de marchandises auprès des consommateurs ou leur en
+vend, que ce soit par une activité itinérante, par la sollicitation spontanée de
+particuliers à domicile ou par un déballage de durée limitée en plein air, dans
+un local ou à partir d’un véhicule;
 
 b.
 
@@ -127,6 +135,8 @@ risque de récidive. Si elle a subi une peine privative de liberté, le délai c
 du jour de sa libération.
 2 La demande d’autorisation doit être accompagnée des documents suivants:
 
+2
+
 a.
 
 un extrait du registre du commerce de l’entreprise pour laquelle le requérant
@@ -143,26 +153,17 @@ c.
 
 une attestation de domicile;
 
-d.
-
-l’accord écrit du représentant légal si le requérant est mineur ou interdit.
-
-3 La limite d’âge pour l’exercice du commerce itinérant est déterminée conformé-
-
-ment aux art. 29 ss de la loi du 20 mars 1998 sur le travail4.
-4 Le Conseil fédéral fixe les modalités.
-
-4
-
-2
-
-RS 822.11
-
 Commerce itinérant - LF
 
-Art. 5
-
 943.1
+
+d.6 l’accord écrit du représentant légal si le requérant est mineur ou sous curatelle de portée générale.
+3 La limite d’âge pour l’exercice du commerce itinérant est déterminée conformé-
+
+ment aux art. 29 ss de la loi du 20 mars 1998 sur le travail7.
+4 Le Conseil fédéral fixe les modalités.
+
+Art. 5
 
 Conditions d’octroi de l’autorisation aux forains et
 aux exploitants de cirque
@@ -218,6 +219,22 @@ Octroi de l’autorisation
 
 aux art. 4 ou 5 sont remplies. L’autorisation est accordée sous la forme d’une carte
 de légitimation, hormis aux forains et aux exploitants de cirque.
+
+6
+
+7
+
+Nouvelle teneur selon le ch. 35 de l’annexe à la LF du 19 déc. 2008 (Protection de
+l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
+(RO 2011 725; FF 2006 6635).
+RS 822.11
+
+3
+
+943.1
+
+Exercice du commerce
+
 2 L’autorité cantonale demande un préavis à l’autorité fédérale désignée par le Con-
 
 seil fédéral si elle envisage de refuser l’autorisation en vertu de l’art. 4, al. 1.
@@ -231,22 +248,14 @@ les associations économiques
 1 L’autorité cantonale compétente habilite une entreprise à remettre la carte de légi-
 
 timation à ses employés lorsque cette entreprise garantit qu’ils remplissent les conditions énoncées dans la présente loi. Elle habilite, aux mêmes conditions, une association économique à remettre une carte de légitimation à ses membres. Si un de ces
-membres n’exerce pas une activité commerciale à titre individuel, l’association éco-
-
-3
-
-943.1
-
-Exercice du commerce
-
-nomique remet elle-même la carte de légitimation aux personnes qui travaillent pour
+membres n’exerce pas une activité commerciale à titre individuel, l’association économique remet elle-même la carte de légitimation aux personnes qui travaillent pour
 ce membre.
 2 L’entreprise ou l’association économique communique à l’autorité cantonale com-
 
 pétente l’identité de l’employé, du membre ou de la personne travaillant pour ce
 membre qui reçoit une carte de légitimation. Elle joint une copie de l’extrait du
-casier judiciaire de la personne pratiquant le commerce itinérant. L’autorité cantonale compétente effectue des contrôles par sondage afin de vérifier si les entreprises
-et les associations économiques habilitées respectent les conditions fixées par la loi.
+casier judiciaire de la personne pratiquant le commerce itinérant. L’autorité cantonale compétente effectue des contrôles par sondage afin de vérifier si les entreprises et
+les associations économiques habilitées respectent les conditions fixées par la loi.
 3 Si l’entreprise ou l’association économique envisage de refuser l’autorisation en
 
 vertu de l’art. 4, al. 1, elle transmet la demande d’autorisation à l’autorité cantonale
@@ -273,7 +282,14 @@ tissants étrangers qui ont leur domicile ou leur siège à l’étranger ou qui
 5 Le Conseil fédéral édicte les dispositions relatives à l’octroi et au renouvellement
 
 de l’autorisation ainsi qu’à la remise de la carte de légitimation.
+
+4
+
+Commerce itinérant - LF
+
 Art. 10
+
+943.1
 
 Retrait de l’autorisation
 
@@ -297,14 +313,7 @@ ques sont retirées par celles-ci.
 
 l’association économique qui n’est plus à même de garantir le respect des conditions
 fixées par la loi.
-
-4
-
-Commerce itinérant - LF
-
 Art. 11
-
-943.1
 
 Marchandises et services exclus du commerce itinérant
 
@@ -312,7 +321,7 @@ Marchandises et services exclus du commerce itinérant
 
 la prise de commande de boissons fermentées ainsi que la prise de commande et la
 vente de boissons fermentées dans les marchés (art. 3, al. 1, let. a). La loi fédérale du
-21 juin 1932 sur l’alcool5 est réservée.
+21 juin 1932 sur l’alcool8 est réservée.
 2 Le Conseil fédéral peut, pour des motifs de police, restreindre l’offre d’autres mar-
 
 chandises ou services ou les exclure du commerce itinérant.
@@ -340,9 +349,19 @@ Art. 13
 
 cantonale compétente traite les données personnelles nécessaires à
 l’octroi, au renouvellement et au retrait des autorisations. Elle est seule autorisée à
+
+8
+
+RS 680
+
+5
+
+943.1
+
+Exercice du commerce
+
 accéder à ces données; le droit d’accès de l’autorité fédérale compétente en tant
 qu’autorité de surveillance est réservé.
-
 2 L’al. 1, 1re phrase, est applicable par analogie aux associations économiques et aux
 entreprises.
 3 L’autorité cantonale compétente peut communiquer à des tiers qui justifient d’un
@@ -358,16 +377,6 @@ du casier judiciaire ainsi que les éventuels actes judiciaires du requérant.
 5 Le Conseil fédéral règle l’exploitation du système d’information, les catégories de
 données à saisir, la durée de la conservation et la sécurité des données.
 
-5
-
-RS 680
-
-5
-
-943.1
-
-Exercice du commerce
-
 Section 5
 
 Dispositions pénales
@@ -378,7 +387,7 @@ Contraventions
 
 1 Est passible d’une amende de 20 000 francs au plus, quiconque, intentionnelle-
 
-ment:6
+ment:9
 a.
 
 donne des indications incomplètes, inexactes ou fallacieuses pour obtenir
@@ -412,10 +421,24 @@ Art. 15
 
 Infractions commises dans une entreprise
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif7
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif10
 s’appliquent aux infractions commises dans une entreprise par un mandataire ou une
 personne occupant une fonction analogue.
+
+9
+10
+
+6
+
+Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+RS 313.0
+
+Commerce itinérant - LF
+
 Art. 16
+
+943.1
 
 Poursuite pénale
 
@@ -434,27 +457,14 @@ Exécution
 confère cette compétence à la Confédération.
 2 Le Conseil fédéral surveille l’exécution de la loi par les cantons.
 
-6
-7
-
-6
-
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-RS 313.0
-
-Commerce itinérant - LF
-
 Art. 18
-
-943.1
 
 Carte internationale de légitimation pour les voyageurs de commerce
 en gros
 
 Le Conseil fédéral règle la remise de la carte internationale de légitimation pour les
 voyageurs de commerce en gros au sens de la Convention internationale du
-3 novembre 1923 pour la simplification des formalités douanières8.
+3 novembre 1923 pour la simplification des formalités douanières11.
 Art. 19
 
 Dispositions édictées par le Conseil fédéral
@@ -464,43 +474,44 @@ Art. 20
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 4 octobre 1930 sur les voyageurs de commerce9 est abrogée.
+La loi fédérale du 4 octobre 1930 sur les voyageurs de commerce12 est abrogée.
 Art. 21
 
 Dispositions transitoires
 
 1 Les cartes de légitimation délivrées en vertu de la loi fédérale du 4 octobre 1930
 
-sur les voyageurs de commerce10 ainsi que les autorisations octroyées en vertu du
+sur les voyageurs de commerce13 ainsi que les autorisations octroyées en vertu du
 droit cantonal sur la police du commerce restent valables jusqu’à leur expiration.
 2 Le Conseil fédéral fixe, en ce qui concerne les conditions de sécurité visées à
 l’art. 5, al. 1, let. b, les exigences techniques que les installations en exploitation à
 l’entrée en vigueur de la présente loi doivent respecter et les délais dans lesquels
 elles doivent les respecter.
 
+11
+12
+13
+
+RS 0.631.121.1
+[RS 10 214; RO 2000 2355 annexe ch. 26]
+[RS 10 214; RO 2000 2355 annexe ch. 26]
+
+7
+
+943.1
 Art. 22
+
+Exercice du commerce
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200311
+Date de l’entrée en vigueur: 1er janvier 200314
 
-8
-9
-10
-11
-
-RS 0.631.121.1
-[RS 10 214; RO 2000 2355 annexe ch. 26]
-[RS 10 214; RO 2000 2355 annexe ch. 26]
-ACF du 4 sept. 2002 (RO 2002 3087)
-
-7
-
-943.1
+14
 
 8
 
-Exercice du commerce
+ACF du 4 sept. 2002
