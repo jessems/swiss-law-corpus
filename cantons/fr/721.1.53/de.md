@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.53"
 title: "Beschluss über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23478/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/23481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5332"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 12. Oktober 1999
 
 über das Pilzreservat Moosboden, Gemeinde Cerniat,
 Staatswald Höllbach
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 1. Juli 1966 über den Natur- und
 Heimatschutz;
@@ -54,6 +53,7 @@ und abgegrenzte Versuchsfläche auf Artikel Nr. 262 des Grundbuchs von
 Cerniat im Gebiet Moosboden/Obere Tatüren, Staatswald Höllbach
 ausgeschieden.
 2 Dieses Pilzreservat dient wissenschaftlichen Studien.
+
 Art. 2
 Im Reservat ist das Sammeln, Ausreissen und Zerstören von Pilzen
 untersagt.
@@ -66,14 +66,27 @@ anzuzeigen. Dieses Recht kann an Personen übertragen werden, die an den
 Studien im Reservat mitwirken; zu diesem Zweck wird ihnen vom Amt für
 Wald, Wild und Fischerei eine Legitimationskarte ausgestellt.
 Art. 5
-Wer gegen ein Verbot nach Artikel 2 verstösst, wird mit Busse bestraft. Die
-Strafe wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
+1 Wer gegen ein Verbot nach Artikel 2 verstösst, wird nach den
+Bestimmungen des Bundesrechts mit Busse bestraft.
+2 Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+
 Art. 6
-1 Das Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieses
+1 Das
+
+Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieses
 Beschlusses beauftragt.
+
 2 Dieser Beschluss tritt am 1. Januar 2000 in Kraft.
 3
-Er wird im Amtsblatt veröffentlicht und in die Amtliche
+Er wird im Amtsblatt veröffentlicht
 Gesetzessammlung aufgenommen.
+
+und
+
+in
+
+die
+
+Amtliche
 
 2
