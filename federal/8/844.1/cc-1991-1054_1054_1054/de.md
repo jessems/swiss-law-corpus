@@ -4,577 +4,291 @@ sr: "844.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054"
 title: "Verordnung vom 17. April 1991 über die Verbesserung der Wohnverhältnisse in Berggebieten"
 lang: "de"
-version: "2006-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054/20060418/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1054_1054_1054-20060418-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1991-1054_1054_1054-20130101-de-xml-6.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Verbesserung der Wohnverhältnisse
-in Berggebieten
-
 844.1
 
-vom 17. April 1991 (Stand am 18. April 2006)
+Verordnung <br>über die Verbesserung der Wohnverhältnisse in Berggebieten
+
+vom 17. April 1991 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 22 Absatz 1 des Bundesgesetzes vom 20. März 19701
-über die Verbesserung der Wohnverhältnisse in Berggebieten
-(im folgenden Bundesgesetz genannt),
+
+gestützt auf Artikel 22 Absatz 1 des Bundesgesetzes vom 20. März 1970[^1] <br>über die Verbesserung der Wohnverhältnisse in Berggebieten <br>(im folgenden Bundesgesetz genannt),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-1 Eine Finanzhilfe wird jeweils für ein im Antrag umschriebenes Projekt zugesichert
+<sup>1</sup> Eine Finanzhilfe wird jeweils für ein im Antrag umschriebenes Projekt zugesichert und nach den anrechenbaren Kosten gemäss Voranschlag berechnet.
 
-und nach den anrechenbaren Kosten gemäss Voranschlag berechnet.
-2 Die nachträgliche Änderung der Projekte und der ausgeführten Arbeiten bedarf der
+<sup>2</sup> Die nachträgliche Änderung der Projekte und der ausgeführten Arbeiten bedarf der schriftlichen Zustimmung des Kantons. Die Zustimmung darf nur erteilt werden, wenn die Voraussetzungen und Bedingungen für die Gewährung der Bundeshilfe erfüllt bleiben.
 
-schriftlichen Zustimmung des Kantons. Die Zustimmung darf nur erteilt werden,
-wenn die Voraussetzungen und Bedingungen für die Gewährung der Bundeshilfe
-erfüllt bleiben.
-3 Im Einzelfall kann der Ansatz für die Finanzhilfe nach Artikel 5 Absatz 1 des
+<sup>3</sup> Im Einzelfall kann der Ansatz für die Finanzhilfe nach Artikel 5 Absatz 1 des Bundesgesetzes herabgesetzt werden, wenn die Finanzierung trotzdem sichergestellt bleibt und der Gesuchsteller nicht übermässig belastet wird.
 
-Bundesgesetzes herabgesetzt werden, wenn die Finanzierung trotzdem sichergestellt
-bleibt und der Gesuchsteller nicht übermässig belastet wird.
-4 Die Finanzhilfe kann auch als Pauschalbetrag festgesetzt werden. Der Pauschalbe-
+<sup>4</sup> Die Finanzhilfe kann auch als Pauschalbetrag festgesetzt werden. Der Pauschalbetrag darf jedoch die Höchstansätze nach den Artikeln 5, 6 und 8 des Bundesgesetzes nicht überschreiten.
 
-trag darf jedoch die Höchstansätze nach den Artikeln 5, 6 und 8 des Bundesgesetzes
-nicht überschreiten.
-Art. 2
+###### Art. 2 Abgrenzung des Berggebiets
 
-Abgrenzung des Berggebiets
+<sup>1</sup> Als Berggebiet im Sinne von Artikel 2 des Bundesgesetzes gelten das Sömmerungsgebiet, die Bergzonen I–IV und die Hügelzone gemäss den Absätzen 2, 3 und 4 von Artikel 1 der Verordnung vom 7. Dezember 1998[^2] über den landwirtschaftlichen Produktionskataster und die Ausscheidung von Zonen.[^3]
 
-1 Als Berggebiet im Sinne von Artikel 2 des Bundesgesetzes gelten das Sömme-
+<sup>2</sup> Bauzonen im Hauptsiedlungsgebiet von Gemeinden mit über 10 000 Einwohnern gelten nicht als Berggebiet.
 
-rungsgebiet, die Bergzonen I - IV und die Hügelzone gemäss den Absätzen 2, 3 und
-4 von Artikel 1 der Verordnung vom 7. Dezember 19982 über den landwirtschaftlichen Produktionskataster und die Ausscheidung von Zonen.3
-2 Bauzonen im Hauptsiedlungsgebiet von Gemeinden mit über 10 000 Einwohnern
+###### Art. 3 Beginn und Weiterführung der Arbeiten
 
-gelten nicht als Berggebiet.
+<sup>1</sup> An Arbeiten, die bereits in Ausführung begriffen oder abgeschlossen sind, wird keine Finanzhilfe zugesichert.
 
-AS 1991 1054
-1
-SR 844
-2
-SR 912.1
-3
-Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
-(AS 2001 1684).
+<sup>2</sup> Eine Finanzhilfe wird in der Regel nur gewährt, wenn die Arbeiten innerhalb von sechs Monaten seit der Zusicherung begonnen und möglichst ohne Unterbrechung weitergeführt werden.
 
-1
+<sup>3</sup> In besonderen Fällen kann der Kanton eine schriftliche Bewilligung zum vorzeitigen Beginn der Arbeiten oder für eine Fristverlängerung erteilen.
 
-844.1
-Art. 3
+<sup>4</sup> Die Zusicherung einer Finanzhilfe fällt dahin, wenn die Voraussetzungen über den Beginn und die ununterbrochene Weiterführung der Arbeiten nicht erfüllt sind.
 
-Wohnverhältnisse
+###### Art. 4 Vergebung der Arbeiten
 
-Beginn und Weiterführung der Arbeiten
+<sup>1</sup> Abmachungen über die Ausführung in Regie oder zu Pauschalpreisen bedürfen der Genehmigung des Kantons. Die Genehmigung darf nur erteilt werden, wenn die Prüfung der Unterlagen ergibt, dass die Bauausführung dadurch nicht verteuert wird.
 
-1 An Arbeiten, die bereits in Ausführung begriffen oder abgeschlossen sind, wird
+<sup>2</sup> Finanzhilfe wird nur gewährt, wenn der Wettbewerb mit freien Preiseingaben gesichert ist und wenn der Bauherr weder direkt noch indirekt verpflichtet ist, die Vergebung von Arbeiten und Lieferungen auf orts- und kantonsansässige Architekten, Handwerker, Unternehmer und Lieferanten zu beschränken.
 
-keine Finanzhilfe zugesichert.
-2 Eine Finanzhilfe wird in der Regel nur gewährt, wenn die Arbeiten innerhalb von
+###### Art. 5 Versicherung
 
-sechs Monaten seit der Zusicherung begonnen und möglichst ohne Unterbrechung
-weitergeführt werden.
-3 In besonderen Fällen kann der Kanton eine schriftliche Bewilligung zum vorzeiti-
+Wohnbauten, für deren Verbesserung oder Erstellung eine Finanzhilfe zugesichert wurde, sind vor Baubeginn gegen Feuer- und Elementarschäden angemessen zu versichern.
 
-gen Beginn der Arbeiten oder für eine Fristverlängerung erteilen.
-4 Die Zusicherung einer Finanzhilfe fällt dahin, wenn die Voraussetzungen über den
+###### Art. 6 Bearbeitung und Leistung in anderer Form
 
-Beginn und die ununterbrochene Weiterführung der Arbeiten nicht erfüllt sind.
-Art. 4
+Das Bundesamt für Wohnungswesen (Bundesamt) entscheidet darüber, welcher Barbeitrag besonderen Leistungen nach Artikel 10 des Bundesgesetzes entspricht.
 
-Vergebung der Arbeiten
-
-1 Abmachungen über die Ausführung in Regie oder zu Pauschalpreisen bedürfen der
-
-Genehmigung des Kantons. Die Genehmigung darf nur erteilt werden, wenn die
-Prüfung der Unterlagen ergibt, dass die Bauausführung dadurch nicht verteuert wird.
-2 Finanzhilfe wird nur gewährt, wenn der Wettbewerb mit freien Preiseingaben gesi-
-
-chert ist und wenn der Bauherr weder direkt noch indirekt verpflichtet ist, die Vergebung von Arbeiten und Lieferungen auf orts- und kantonsansässige Architekten,
-Handwerker, Unternehmer und Lieferanten zu beschränken.
-Art. 5
-
-Versicherung
-
-Wohnbauten, für deren Verbesserung oder Erstellung eine Finanzhilfe zugesichert
-wurde, sind vor Baubeginn gegen Feuer- und Elementarschäden angemessen zu versichern.
-Art. 6
-
-Bearbeitung und Leistung in anderer Form
-
-Das Bundesamt für Wohnungswesen (Bundesamt) entscheidet darüber, welcher
-Barbeitrag besonderen Leistungen nach Artikel 10 des Bundesgesetzes entspricht.
-Art. 7
-
-Baubewilligung
+###### Art. 7 Baubewilligung
 
 Die Finanzhilfe wird erst gewährt, wenn eine Baubewilligung vorliegt.
 
-2
+# 2. Abschnitt: Bauliche Anforderungen
 
-Verbesserung in Berggebieten – V
+###### Art. 8
 
-844.1
+<sup>1</sup> Die Wohnungsverbesserung ist an die Bedürfnisse der Bewohner anzupassen.
 
-2. Abschnitt: Bauliche Anforderungen
-Art. 8
-1 Die Wohnungsverbesserung ist an die Bedürfnisse der Bewohner anzupassen.
-2 Für umfassende Verbesserungen ist die Verordnung des Eidgenössischen Volks-
+<sup>2</sup> Für umfassende Verbesserungen ist die Verordnung vom 12. Mai 1989[^4] über Nettowohnflächen und Raumprogramm sowie über Ausstattung von Küche und Hygienebereich wegleitend.
 
-wirtschaftsdepartements vom 12. Mai 19894 über Nettowohnflächen und Raumprogramm sowie über Ausstattung von Küche und Hygienebereich wegleitend.
-3 Neubauten müssen die Anforderungen gemäss Absatz 2 erfüllen.
+<sup>3</sup> Neubauten müssen die Anforderungen gemäss Absatz 2 erfüllen.
 
-3. Abschnitt: Baukosten
-Art. 9
-1 Für Verbesserungen, deren Erstellungskosten weniger als 25 000 Franken je Woh-
+# 3. Abschnitt: Baukosten
 
-nung betragen, wird in der Regel keine Finanzhilfe gewährt.
-2 Die Kosten für umfassende Verbesserungen und Neubauten dürfen die Grenzen
+###### Art. 9
 
-gemäss der Verordnung des Eidgenössischen Volkswirtschaftsdepartements vom
-17. Dezember 19865 über die Erstellungskosten bei Wohnbauvorhaben nicht überschreiten.
-3 Die Kostengrenzen können im Einzelfall durch das Bundesamt, für ganze Landes-
+<sup>1</sup> Für Verbesserungen, deren Erstellungskosten weniger als 25 000 Franken je Wohnung betragen, wird in der Regel keine Finanzhilfe gewährt.
 
-gegenden durch das Eidgenössische Volkswirtschaftsdepartement (Departement)
-herab- oder heraufgesetzt werden, wenn besondere Verhältnisse dies rechtfertigen.
-4 Die in Absatz 2 festgelegten Kosten werden nach Artikel 51 Absatz 2 der Verord-
+<sup>2</sup> Die Kosten für umfassende Verbesserungen und Neubauten dürfen die Grenzen gemäss der Verordnung des Eidgenössischen Volkswirtschaftsdepartements vom 17. Dezember 1986[^5] über die Erstellungskosten bei Wohnbauvorhaben nicht überschreiten.
 
-nung vom 30. November 19816 zum Wohnbau- und Eigentumsförderungsgesetz angepasst.
+<sup>3</sup> Die Kostengrenzen können im Einzelfall durch das Bundesamt, für ganze Landesgegenden durch das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^6] herab- oder heraufgesetzt werden, wenn besondere Verhältnisse dies rechtfertigen.
 
-4. Abschnitt: Personelle und finanzielle Verhältnisse
-Art. 10
+<sup>4</sup> Die in Absatz 2 festgelegten Kosten werden nach Artikel 51 Absatz 2 der Verordnung vom 30. November 1981[^7] zum Wohnbau- und Eigentumsförderungsgesetz angepasst.
 
-Personelle Verhältnisse
+# 4. Abschnitt: Personelle und finanzielle Verhältnisse
 
-1 Die mit Finanzhilfe erstellten oder verbesserten Wohnungen dürfen nur von Perso-
+###### Art. 10 Personelle Verhältnisse
 
-nen in bescheidenen finanziellen Verhältnissen bewohnt werden.
-2 Nach der Verbesserung müssen für den Bewohner die Lasten im Verhältnis zu sei-
+<sup>1</sup> Die mit Finanzhilfe erstellten oder verbesserten Wohnungen dürfen nur von Personen in bescheidenen finanziellen Verhältnissen bewohnt werden.
 
-nem Einkommen tragbar sein.
-3 Finanzhilfen an Ergänzungsbauten im Sinne von Artikel 3 Absatz 1 Buchstabe e
+<sup>2</sup> Nach der Verbesserung müssen für den Bewohner die Lasten im Verhältnis zu seinem Einkommen tragbar sein.
 
-des Bundesgesetzes mit zwei Wohnungen werden nur gewährt, wenn ein längerfristiger Bedarf an Wohnraum für die Familie oder den Betrieb nachgewiesen ist.
-4
-5
-6
+<sup>3</sup> Finanzhilfen an Ergänzungsbauten im Sinne von Artikel 3 Absatz 1 Buchstabe e des Bundesgesetzes mit zwei Wohnungen werden nur gewährt, wenn ein längerfristiger Bedarf an Wohnraum für die Familie oder den Betrieb nachgewiesen ist.
 
-SR 843.142.3
-[AS 1987 375, 1991 2561. AS 1995 4266 Art. 6]. Siehe heute die V vom 29. Dez. 1997
-(SR 843.143.1).
-SR 843.1
+###### Art. 11 Einkommensgrenze
 
-3
+<sup>1</sup> Die Finanzhilfe wird nur für Wohnungen gewährt, deren Bewohner ein steuerbares Einkommen nach dem Bundesratsbeschluss vom 9. Dezember 1940[^8] über die Erhebung einer direkten Bundessteuer haben, das 40 600 Franken nicht übersteigt.
 
-844.1
-Art. 11
+<sup>2</sup> Der massgebende Betrag wird aufgrund einer Bescheinigung der Steuerbehörde festgestellt, die der Empfänger der Finanzhilfe beibringen muss. Hat sich das Einkommen seit der letzten Steuerveranlagung erheblich verändert, so muss dies der Empfänger nachweisen.
 
-Wohnverhältnisse
+<sup>3</sup> Für jedes Kind, das minderjährig ist oder sich noch in der Ausbildung befindet und für dessen Unterhalt die Familie oder der Alleinstehende aufkommt, erhöht sich die Grenze um 2100 Franken.
 
-Einkommensgrenze
+<sup>4</sup> Das WBF passt die Einkommensgrenze und den Zuschlag für Kinder entsprechend den Bestimmungen über den Ausgleich der Folgen der kalten Progression von Artikel 45 Absatz 2 des Bundesratsbeschlusses vom 9. Dezember 1940 über die Erhebung einer direkten Bundessteuer[^9] an. Änderungen des Bundesratsbeschlusses kann das WBF durch Anpassung der Bemessungsgrundlagen Rechnung tragen.
 
-1 Die Finanzhilfe wird nur für Wohnungen gewährt, deren Bewohner ein steuerbares
+<sup>5</sup> Die Einkommen von volljährigen Kindern bis zu 25 Jahren, die in Gemeinschaft mit ihren Eltern leben, bleiben unberücksichtigt.
 
-Einkommen nach dem Bundesratsbeschluss vom 9. Dezember 19407 über die Erhebung einer direkten Bundessteuer haben, das 40 600 Franken nicht übersteigt.
-2 Der massgebende Betrag wird aufgrund einer Bescheinigung der Steuerbehörde
+###### Art. 12 Vermögensgrenze
 
-festgestellt, die der Empfänger der Finanzhilfe beibringen muss. Hat sich das Einkommen seit der letzten Steuerveranlagung erheblich verändert, so muss dies der
-Empfänger nachweisen.
-3 Für jedes Kind, das minderjährig ist oder sich noch in der Ausbildung befindet und
+<sup>1</sup> Die Finanzhilfe wird für Wohnungen gewährt, deren Bewohner ein Vermögen haben, das 121 000 Franken nicht übersteigt. Vom Vermögen dürfen nur ausgewiesene Schulden abgezogen werden.
 
-für dessen Unterhalt die Familie oder der Alleinstehende aufkommt, erhöht sich die
-Grenze um 2100 Franken.
-4 Das Departement passt die Einkommensgrenze und den Zuschlag für Kinder ent-
+<sup>2</sup> Für jedes Kind, das minderjährig ist oder sich noch in der Ausbildung befindet und für dessen Unterhalt die Familie oder der Alleinstehende aufkommt, erhöht sich die Grenze um 14 300 Franken.
 
-sprechend den Bestimmungen über den Ausgleich der Folgen der kalten Progression
-von Artikel 45 Absatz 2 des Bundesratsbeschlusses vom 9. Dezember 1940 über die
-Erhebung einer direkten Bundessteuer8 an. Änderungen des Bundesratsbeschlusses
-kann das Departement durch Anpassung der Bemessungsgrundlagen Rechnung
-tragen.
-5 Die Einkommen von volljährigen Kindern bis zu 25 Jahren, die in Gemeinschaft
+<sup>3</sup> Betagten, Invaliden und Pflegebedürftigen wird <sup>1</sup>/<sub>20</sub> des die Grenze übersteigenden Vermögens als Einkommen angerechnet.
 
-mit ihren Eltern leben, bleiben unberücksichtigt.
-Art. 12
+<sup>4</sup> Das WBF passt die Vermögensgrenze und den Zuschlag für Kinder in gleichem Verhältnis wie die Einkommensgrenze an.
 
-Vermögensgrenze
+<sup>5</sup> Die Vermögen von volljährigen Kindern bis zu 25 Jahren, die in Gemeinschaft mit ihren Eltern leben, bleiben unberücksichtigt.
 
-1 Die Finanzhilfe wird für Wohnungen gewährt, deren Bewohner ein Vermögen ha-
+# 5. Abschnitt: Mietzinse
 
-ben, das 121 000 Franken nicht übersteigt. Vom Vermögen dürfen nur ausgewiesene
-Schulden abgezogen werden.
-2 Für jedes Kind, das minderjährig ist oder sich noch in der Ausbildung befindet und
+###### Art. 13
 
-für dessen Unterhalt die Familie oder der Alleinstehende aufkommt, erhöht sich die
-Grenze um 14 300 Franken.
-3 Betagten, Invaliden und Pflegebedürftigen wird 1/20 des die Grenze übersteigenden
+<sup>1</sup> Die für Mietwohnungen festgesetzten Mietzinse bedürfen der Genehmigung durch den Kanton.
 
-Vermögens als Einkommen angerechnet.
+<sup>2</sup> Der Kanton stellt dem Bundesamt laufend ein Doppel aller von ihm getroffenen Mietzinsentscheide zu.
 
-4 Das Departement passt die Vermögensgrenze und den Zuschlag für Kinder in glei-
+# 6. Abschnitt: Zweckerhaltung und Rückerstattung
 
-chem Verhältnis wie die Einkommensgrenze an.
-5 Die Vermögen von volljährigen Kindern bis zu 25 Jahren, die in Gemeinschaft mit
-
-ihren Eltern leben, bleiben unberücksichtigt.
-
-7
-
-8
-
-4
-
-[BS 6 350; AS 1950 1467, 1954 1316, 1958 398, 1971 947, 1973 1066, 1975 1213, 1977
-2103, 1978 2066, 1982 144, 1984 584, 1985 1222, 1988 878, 1992 1072.
-AS 1991 1184 Art. 201]. Heute: nach dem BG vom 14. Dez. 1990 über die direkte
-Bundessteuer (DBG - SR 642.11).
-Heute: von Art. 39 Abs. 2 DBG.
-
-Verbesserung in Berggebieten – V
-
-844.1
-
-5. Abschnitt: Mietzinse
-Art. 13
-1 Die für Mietwohnungen festgesetzten Mietzinse bedürfen der Genehmigung durch
-
-den Kanton.
-2 Der Kanton stellt dem Bundesamt laufend ein Doppel aller von ihm getroffenen
-
-Mietzinsentscheide zu.
-
-6. Abschnitt: Zweckerhaltung und Rückerstattung
-Art. 14
-
-Zweckentfremdung
+###### Art. 14 Zweckentfremdung
 
 Eine Zweckentfremdung liegt insbesondere vor, wenn:
-a.
 
-Räume nachträglich ganz oder teilweise zu andern als zu Wohnzwecken verwendet werden;
+- a. Räume nachträglich ganz oder teilweise zu andern als zu Wohnzwecken verwendet werden;
+- b. das massgebende Einkommen oder Vermögen der Bewohner beim Bezug der Wohnung die zulässigen Höchstsätze übersteigt;
+- c. wenn die Wohnbedürfnisse der Bewohner nicht mehr angemessen gedeckt sind;
+- d. die finanziellen Verhältnisse der Bewohner grundlegend und voraussichtlich dauernd verbessert sind;
+- e. die genehmigten Mietzinse überschritten werden.
 
-b.
+###### Art. 15 Folgen
 
-das massgebende Einkommen oder Vermögen der Bewohner beim Bezug
-der Wohnung die zulässigen Höchstsätze übersteigt;
+<sup>1</sup> Bei Zweckentfremdung gemäss Artikel 14 Buchstaben a und b ist die Finanzhilfe samt Zins zum mittleren Hypothekarzinssatz vom Zeitpunkt der Zweckentfremdung an zurückzuerstatten.
 
-c.
+<sup>2</sup> Bei Zweckentfremdung gemäss Artikel 14 Buchstabe c ist dem Eigentümer eine Frist zur Wiederherstellung der bestimmungsgemässen Belegung der Wohnung anzusetzen. Wird diese Frist nicht eingehalten, so ist die Finanzhilfe samt Zins zum mittleren Hypothekarzinssatz zurückzuerstatten.
 
-wenn die Wohnbedürfnisse der Bewohner nicht mehr angemessen gedeckt
-sind;
+<sup>3</sup> Eine grundlegende Verbesserung der finanziellen Verhältnisse im Sinne von Artikel 13 Absatz 2 des Bundesgesetzes und Artikel 14 Buchstabe d liegt dann vor, wenn das Einkommen die zulässige Höhe um mehr als 30 Prozent überschreitet.[^10] In bezug auf das Vermögen ist das Verhältnis des tatsächlichen zum zulässigen Einkommen zu würdigen. In beiden Fällen kann eine ganze oder teilweise Rückerstattung der Finanzhilfe gemäss Absatz 2 verlangt werden.
 
-d.
+<sup>4</sup> Bei Zweckentfremdung gemäss Artikel 14 Buchstabe e ist dem Eigentümer eine Frist von drei Monaten zur Berichtigung des Mietvertrages und zur Rückzahlung der zuviel bezogenen Beträge an den Mieter zu setzen. Kommt der Eigentümer bis dahin dieser Forderung nicht nach, so ist die Finanzhilfe mit Zins zum mittleren Hypothekarzinssatz zurückzuerstatten.
 
-die finanziellen Verhältnisse der Bewohner grundlegend und voraussichtlich
-dauernd verbessert sind;
+<sup>5</sup> Das Bundesamt setzt den anwendbaren mittleren Hypothekarzinssatz fest.
 
-e.
+<sup>6</sup> Massgebend für die Höhe der Rückerstattung ist das Verhältnis zwischen der tatsächlichen und der bestimmungsgemässen Verwendungsdauer (Art. 29 Abs. 1 des Subventionsgesetzes vom 5. Oktober 1990[^11]). Die bestimmungsgemässe Verwendungsdauer beträgt 30 Jahre. In Härtefällen kann die Rückforderung ermässigt oder auf sie verzichtet werden.[^12]
 
-die genehmigten Mietzinse überschritten werden.
+###### Art. 16 Überwachung der Zweckerhaltung durch die Kantone
 
-Art. 15
+<sup>1</sup> Die Kantone kontrollieren die Verwendung der Finanzhilfe. Sie überprüfen mindestens alle vier Jahre jeden Einzelfall. Die Kontrolle endet 20 Jahre nach der letzten Auszahlung von Finanzhilfen.
 
-Folgen
+<sup>2</sup> Bei Feststellung einer Zweckentfremdung treffen die zuständigen Behörden die Massnahmen gemäss Artikel 15.
 
-1 Bei Zweckentfremdung gemäss Artikel 14 Buchstaben a und b ist die Finanzhilfe
+###### Art. 17 Handänderung
 
-samt Zins zum mittleren Hypothekarzinssatz vom Zeitpunkt der Zweckentfremdung
-an zurückzuerstatten.
-2 Bei Zweckentfremdung gemäss Artikel 14 Buchstabe c ist dem Eigentümer eine
+Ein Gewinn im Sinne von Artikel 13 Absatz 2 des Bundesgesetzes liegt vor, wenn das Grundstück, auf welchem sich der verbesserte oder neu erstellte Wohnbau befindet, zu einem Preis die Hand ändert, der die Nettoanlagekosten (Bruttoanlagekosten abzüglich der Beiträge und Naturalleistungen der Gemeinwesen und Dritter) zuzüglich genehmigter wertvermehrender Aufwendungen und die marktüblichen Wohnrechte bzw. die Selbstkosten des Eigentümers übersteigt.
 
-Frist zur Wiederherstellung der bestimmungsgemässen Belegung der Wohnung anzusetzen. Wird diese Frist nicht eingehalten, so ist die Finanzhilfe samt Zins zum
-mittleren Hypothekarzinssatz zurückzuerstatten.
-3 Eine grundlegende Verbesserung der finanziellen Verhältnisse im Sinne von Arti-
+###### Art. 17a[^13] Verfügungen über die Rückerstattung
 
-kel 13 Absatz 2 des Bundesgesetzes und Artikel 14 Buchstabe d liegt dann vor,
-wenn das Einkommen die zulässige Höhe um mehr als 30 Prozent überschreitet.9 In
-bezug auf das Vermögen ist das Verhältnis des tatsächlichen zum zulässigen Einkommen zu würdigen. In beiden Fällen kann eine ganze oder teilweise Rückerstattung der Finanzhilfe gemäss Absatz 2 verlangt werden.
+Verfügungen über die Rückerstattung von Bundesbeiträgen (Art. 13 Abs. 6 des Bundesgesetzes) erlässt das Bundesamt.
 
-9
+# 7. Abschnitt: Verfahren
 
-Fassung gemäss Ziff. I der V vom 29. März 2006 (AS 2006 1261).
-
-5
-
-844.1
-
-Wohnverhältnisse
-
-4 Bei Zweckentfremdung gemäss Artikel 14 Buchstabe e ist dem Eigentümer eine
-
-Frist von drei Monaten zur Berichtigung des Mietvertrages und zur Rückzahlung der
-zuviel bezogenen Beträge an den Mieter zu setzen. Kommt der Eigentümer bis dahin
-dieser Forderung nicht nach, so ist die Finanzhilfe mit Zins zum mittleren Hypothekarzinssatz zurückzuerstatten.
-5 Das Bundesamt setzt den anwendbaren mittleren Hypothekarzinssatz fest.
-6 Massgebend
-
-für die Höhe der Rückerstattung ist das Verhältnis zwischen der
-tatsächlichen und der bestimmungsgemässen Verwendungsdauer (Art. 29 Abs. 1 des
-Subventionsgesetzes vom 5. Okt. 199010). Die bestimmungsgemässe Verwendungsdauer beträgt 30 Jahre. In Härtefällen kann die Rückforderung ermässigt oder auf sie
-verzichtet werden.11
-
-Art. 16
-
-Überwachung der Zweckerhaltung durch die Kantone
-
-1 Die Kantone kontrollieren die Verwendung der Finanzhilfe. Sie überprüfen minde-
-
-stens alle vier Jahre jeden Einzelfall. Die Kontrolle endet 20 Jahre nach der letzten
-Auszahlung von Finanzhilfen.
-2 Bei Feststellung einer Zweckentfremdung treffen die zuständigen Behörden die
-
-Massnahmen gemäss Artikel 15.
-Art. 17
-
-Handänderung
-
-Ein Gewinn im Sinne von Artikel 13 Absatz 2 des Bundesgesetzes liegt vor, wenn
-das Grundstück, auf welchem sich der verbesserte oder neu erstellte Wohnbau befindet, zu einem Preis die Hand ändert, der die Nettoanlagekosten (Bruttoanlagekosten abzüglich der Beiträge und Naturalleistungen der Gemeinwesen und Dritter)
-zuzüglich genehmigter wertvermehrender Aufwendungen und die marktüblichen
-Wohnrechte bzw. die Selbstkosten des Eigentümers übersteigt.
-Art. 17a12
-
-Verfügungen über die Rückerstattung
-
-Verfügungen über die Rückerstattung von Bundesbeiträgen (Art. 13 Abs. 6 des
-Bundesgesetzes) erlässt das Bundesamt.
-
-7. Abschnitt: Verfahren
-Art. 18
-
-Gesuche
+###### Art. 18 Gesuche
 
 Die Gesuche sind dem Kanton mit folgenden Beilagen einzureichen:
-a.
-10
-11
-12
 
-6
+- a. einer Katasterkopie oder einem Situationsplan;
+- b. den Plänen im Massstab 1:100 (Keller- und Geschossgrundrisse, bei Neubauten mit eingezeichneter Möblierungsmöglichkeit; Schnitte und Fassaden);
+- c. einem baubeschreibenden detaillierten Kostenvoranschlag;
+- d. bei Beanspruchung einer erhöhten Finanzhilfe nach Artikel 6 des Bundesgesetzes einen Ausweis über die Sicherstellung der gesamten Finanzierung (zugesicherte Konsolidierung mit Darlehensgebern, ferner Rang, Umfang und Zinssatz der Hypotheken, allfällige periodische Kommissionen wie auch Art und Ausmass der Amortisationspflicht);
+- e. allen übrigen für die Beurteilung des Gesuches zweckdienlichen Unterlagen.
 
-einer Katasterkopie oder einem Situationsplan;
-SR 616.1
-Eingefügt durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 3485).
-Eingefügt durch Anhang Ziff. 24 der V vom 3. Febr. 1993 über Vorinstanzen des
-Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft
-seit 1. Jan. 1994 (SR 173.51).
-
-Verbesserung in Berggebieten – V
-
-844.1
-
-b.
-
-den Plänen im Massstab 1:100 (Keller- und Geschossgrundrisse, bei Neubauten mit eingezeichneter Möblierungsmöglichkeit; Schnitte und Fassaden);
-
-c.
-
-einem baubeschreibenden detaillierten Kostenvoranschlag;
-
-d.
-
-bei Beanspruchung einer erhöhten Finanzhilfe nach Artikel 6 des Bundesgesetzes einen Ausweis über die Sicherstellung der gesamten Finanzierung
-(zugesicherte Konsolidierung mit Darlehensgebern, ferner Rang, Umfang
-und Zinssatz der Hypotheken, allfällige periodische Kommissionen wie auch
-Art und Ausmass der Amortisationspflicht);
-
-e.
-
-allen übrigen für die Beurteilung des Gesuches zweckdienlichen Unterlagen.
-
-Art. 19
-
-Auskunft über Einkommen und Vermögen
+###### Art. 19 Auskunft über Einkommen und Vermögen
 
 In Kantonen, in denen die zuständige Amtsstelle von den Steuerbehörden ohne besondere Ermächtigung keine Auskünfte über die Einkommens- und Vermögensverhältnisse der Gesuchsteller oder Bewohner erhält, ist den Gesuchen eine entsprechende Ermächtigung beizulegen.
-Art. 20
 
-Prüfung durch den Kanton
+###### Art. 20 Prüfung durch den Kanton
 
-1 Der Kanton prüft, ob die für die Gewährung der Finanzhilfe erforderlichen Bedin-
+<sup>1</sup> Der Kanton prüft, ob die für die Gewährung der Finanzhilfe erforderlichen Bedingungen erfüllt sind.
 
-gungen erfüllt sind.
-2 Nach erfolgter Prüfung stellt der Kanton beim Bundesamt einen Antrag auf Fi-
+<sup>2</sup> Nach erfolgter Prüfung stellt der Kanton beim Bundesamt einen Antrag auf Finanzhilfe.
 
-nanzhilfe.
-3 Bei Anträgen auf erhöhte Finanzhilfe nach Artikel 6 des Bundesgesetzes ist eine
+<sup>3</sup> Bei Anträgen auf erhöhte Finanzhilfe nach Artikel 6 des Bundesgesetzes ist eine detaillierte Aufstellung der Einkommens- und Vermögensbestandteile sowie der Verpflichtungen beizulegen.
 
-detaillierte Aufstellung der Einkommens- und Vermögensbestandteile sowie der
-Verpflichtungen beizulegen.
-Art. 21
+###### Art. 21 Zusicherung und Annahme der Beitragsbedingungen
 
-Zusicherung und Annahme der Beitragsbedingungen
+<sup>1</sup> Zuständig für die Zusicherung von Finanzhilfe ist das Bundesamt. Die Zusicherung wird dem Gesuchsteller durch den Kanton schriftlich eröffnet.
 
-1 Zuständig für die Zusicherung von Finanzhilfe ist das Bundesamt. Die Zusicherung
+<sup>2</sup> Binnen eines Monats seit der Eröffnung hat der Gesuchsteller dem Kanton mitzuteilen, ob er die an die Zusicherung geknüpften Bedingungen annimmt.
 
-wird dem Gesuchsteller durch den Kanton schriftlich eröffnet.
-2 Binnen eines Monats seit der Eröffnung hat der Gesuchsteller dem Kanton mitzu-
+<sup>3</sup> Werden die Bedingungen nicht angenommen, so hat der Kanton die Zusicherung aufzuheben. Das Bundesamt ist davon in Kenntnis zu setzen.
 
-teilen, ob er die an die Zusicherung geknüpften Bedingungen annimmt.
-3 Werden die Bedingungen nicht angenommen, so hat der Kanton die Zusicherung
+###### Art. 22 Abrechnung
 
-aufzuheben. Das Bundesamt ist davon in Kenntnis zu setzen.
-Art. 22
+<sup>1</sup> Nach Durchführung der Arbeiten hat der Bauherr dem Kanton die Bauabrechnung mit den entsprechenden Belegen einzureichen.
 
-Abrechnung
+<sup>2</sup> Der Abrechnung sind ferner Ausweise über die im Grundbuch erfolgte Anmerkung der öffentlich-rechtlichen Eigentumsbeschränkung beizulegen und eine Bestätigung, dass der Bauherr seine Versicherungspflicht gemäss Artikel 5 erfüllt hat.
 
-1 Nach Durchführung der Arbeiten hat der Bauherr dem Kanton die Bauabrechnung
+<sup>3</sup> Die Anmerkung der öffentlich-rechtlichen Eigentumsbeschränkung im Grundbuch ist durch den Kanton erst unmittelbar vor der Einreichung der Abrechnung zu veranlassen; im Falle von Abschlagszahlungen ist jedoch bereits dem Zahlungsgesuch eine Bestätigung über die erfolgte Anmeldung dieser Anmerkung beizulegen.
 
-mit den entsprechenden Belegen einzureichen.
-2 Der Abrechnung sind ferner Ausweise über die im Grundbuch erfolgte Anmerkung
+<sup>4</sup> Der Kanton prüft die Bauabrechnung und kontrolliert die beendigten Arbeiten und Gebäude. Er unterbreitet dem Bundesamt seinen Antrag auf Genehmigung.
 
-der öffentlich-rechtlichen Eigentumsbeschränkung beizulegen und eine Bestätigung,
-dass der Bauherr seine Versicherungspflicht gemäss Artikel 5 erfüllt hat.
+<sup>5</sup> Das Bundesamt setzt den endgültigen Umfang der Finanzhilfe anhand dieses Antrages fest.
 
-7
+###### Art. 23 Auszahlung
 
-844.1
+<sup>1</sup> Die Finanzhilfe wird in der Regel erst nach Fertigstellung der Arbeiten auf Grund der Abrechnung an den Kanton ausbezahlt.
 
-Wohnverhältnisse
+<sup>2</sup> Wenn sich die Ausführung der Arbeiten über einen längeren Zeitraum erstreckt, können dem Ansprecher Abschlagszahlungen bis zu 80 Prozent der jeweils auf die ausgeführten Arbeiten entfallenden Finanzhilfe gewährt werden, sofern die Kantonsleistung nach den Artikeln 7 und 8 des Bundesgesetzes gleichzeitig im selben Verhältnis ausgerichtet wird.
 
-3 Die Anmerkung der öffentlich-rechtlichen Eigentumsbeschränkung im Grundbuch
+###### Art. 24 Auszahlung von Gemeinde- und Drittleistungen
 
-ist durch den Kanton erst unmittelbar vor der Einreichung der Abrechnung zu veranlassen; im Falle von Abschlagszahlungen ist jedoch bereits dem Zahlungsgesuch
-eine Bestätigung über die erfolgte Anmeldung dieser Anmerkung beizulegen.
-4 Der Kanton prüft die Bauabrechnung und kontrolliert die beendigten Arbeiten und
+Barleistungen von Gemeinden und soweit sie eine gesetzliche Gegenleistung zur Finanzhilfe bilden, auch solche von Dritten, sind in der Regel dem Kanton zuzuweisen, der sie zusammen mit seiner eigenen Barleistung und dem Beitrag des Bundes an den Berechtigten ausrichtet.
 
-Gebäude. Er unterbreitet dem Bundesamt seinen Antrag auf Genehmigung.
-5 Das Bundesamt setzt den endgültigen Umfang der Finanzhilfe anhand dieses An-
+###### Art. 25 Prüfung durch das Bundesamt
 
-trages fest.
-Art. 23
+Das Bundesamt kann alle für die Behandlung der Gesuche und der Abrechnungen durch den Kanton dienlichen Unterlagen einfordern und prüfen.
 
-Auszahlung
+# 8. Abschnitt: Handwerkerpfandrecht
 
-1 Die Finanzhilfe wird in der Regel erst nach Fertigstellung der Arbeiten auf Grund
+###### Art. 26 Geltendmachung
 
-der Abrechnung an den Kanton ausbezahlt.
-2 Wenn sich die Ausführung der Arbeiten über einen längeren Zeitraum erstreckt,
+<sup>1</sup> Will ein Handwerker, Unternehmer, Lieferant oder Architekt das Pfandrecht nach Artikel 15 des Bundesgesetzes geltend machen, so hat er seinen Anspruch beim Kanton schriftlich anzumelden und glaubhaft zu machen, dass die Forderung gefährdet ist. Der Anmeldung sind die Ausweise über Bestand und Umfang der Forderung beizulegen.
 
-können dem Ansprecher Abschlagszahlungen bis zu 80 Prozent der jeweils auf die
-ausgeführten Arbeiten entfallenden Finanzhilfe gewährt werden, sofern die Kantonsleistung nach den Artikeln 7 und 8 des Bundesgesetzes gleichzeitig im selben
-Verhältnis ausgerichtet wird.
-Art. 24
+<sup>2</sup> Der Kanton setzt dem Bauherrn eine Frist für die Stellungnahme zur angemeldeten Forderung.
 
-Auszahlung von Gemeinde- und Drittleistungen
+<sup>3</sup> Erachtet der Kanton den Anspruch als berechtigt, so sperrt er die Auszahlung der zugesicherten Beiträge und fordert durch eingeschriebenen Brief den Bauherrn auf, die Forderung innert einer festgesetzten Frist zu begleichen. Mit dieser Aufforderung ist die Androhung zu verbinden, dass im Falle der Nichteinhaltung, unter Vorbehalt von Artikel 27, sämtliche Handwerker, Unternehmer, Lieferanten und Architekten auf Kosten des Bauherrn öffentlich aufgefordert werden, ihre Forderungen binnen 20 Tagen beim Kanton anzumelden.
 
-Barleistungen von Gemeinden und soweit sie eine gesetzliche Gegenleistung zur
-Finanzhilfe bilden, auch solche von Dritten, sind in der Regel dem Kanton zuzuweisen, der sie zusammen mit seiner eigenen Barleistung und dem Beitrag des Bundes
-an den Berechtigten ausrichtet.
-Art. 25
+###### Art. 27 Feststellung und Anfechtung der Forderung
 
-Prüfung durch das Bundesamt
+<sup>1</sup> Wird eine Forderung bestritten, so setzt der Kanton dem Ansprecher eine Frist von 20 Tagen zur gerichtlichen Geltendmachung an. Wird diese Frist nicht eingehalten, so erlischt das Pfandrecht.
 
-Das Bundesamt kann alle für die Behandlung der Gesuche und der Abrechnungen
-durch den Kanton dienlichen Unterlagen einfordern und prüfen.
+<sup>2</sup> Wird eine Forderung innert der gesetzten Frist weder bestritten noch bezahlt oder wird sie auf Klage hin rechtskräftig zugesprochen und innert 20 Tagen nicht bezahlt, so erfolgt die Bekanntmachung gemäss Artikel 26 Absatz 3. Sie ist im Schweizerischen Handelsamtsblatt, im kantonalen Amtsblatt und, nach Ermessen des Kantons, in weiteren Blättern zu veröffentlichen. Dabei ist anzudrohen, dass die innert einer festgesetzten Frist nicht angemeldeten Forderungen bei der Verteilung der noch nicht ausbezahlten Finanzhilfen nicht berücksichtigt werden.
 
-8. Abschnitt: Handwerkerpfandrecht
-Art. 26
+###### Art. 28 Verteilung
 
-Geltendmachung
+<sup>1</sup> Stehen die Handwerkerforderungen fest, so erstattet der Kanton dem Bundesamt im Sinne von Artikel 22 Bericht und Abrechnung über die bisher ausgeführten Arbeiten; er stellt ihm Antrag auf Auszahlung des der kantonalen Gegenleistung entsprechenden Bundesanteiles, soweit beide zusammen zur Deckung der Handwerkerforderungen nötig sind.
 
-1 Will ein Handwerker, Unternehmer, Lieferant oder Architekt das Pfandrecht nach
+<sup>2</sup> Nach Genehmigung des Antrages und Überweisung des Bundesanteils durch das Bundesamt verteilt der Kanton die verfügbare Gesamtsumme der Barbeiträge des Bundes unter die Anspruchsberechtigten im Verhältnis ihrer Forderungen.
 
-Artikel 15 des Bundesgesetzes geltend machen, so hat er seinen Anspruch beim
-Kanton schriftlich anzumelden und glaubhaft zu machen, dass die Forderung gefährdet ist. Der Anmeldung sind die Ausweise über Bestand und Umfang der Forderung beizulegen.
-2 Der Kanton setzt dem Bauherrn eine Frist für die Stellungnahme zur angemeldeten
+# 9. Abschnitt: Schlussbestimmungen
 
-Forderung.
+###### Art. 29 Vollzug durch den Bund
 
-8
+<sup>1</sup> Das WBF ist mit dem Vollzug beauftragt. Soweit es die Zielsetzung des Bundesgesetzes gestattet, kann es beim Vorliegen besonderer Verhältnisse in einzelnen Fällen ausnahmsweise von den Bestimmungen dieser Vollzugsverordnung abweichen.
 
-Verbesserung in Berggebieten – V
+<sup>2</sup> Das WBF kann seine Befugnisse ganz oder teilweise dem Bundesamt übertragen.
 
-844.1
+###### Art. 30 Vollzug durch die Kantone
 
-3 Erachtet der Kanton den Anspruch als berechtigt, so sperrt er die Auszahlung der
+<sup>1</sup> Die Kantone erlassen im Rahmen der Bestimmungen des Bundes die für das Verfahren erforderlichen Vorschriften und bezeichnen die mit dem Vollzug beauftragten Stellen.
 
-zugesicherten Beiträge und fordert durch eingeschriebenen Brief den Bauherrn auf,
-die Forderung innert einer festgesetzten Frist zu begleichen. Mit dieser Aufforderung ist die Androhung zu verbinden, dass im Falle der Nichteinhaltung, unter Vorbehalt von Artikel 27, sämtliche Handwerker, Unternehmer, Lieferanten und Architekten auf Kosten des Bauherrn öffentlich aufgefordert werden, ihre Forderungen
-binnen 20 Tagen beim Kanton anzumelden.
-Art. 27
+<sup>2</sup> Die kantonalen Erlasse sind dem WBF zur Kenntnis zu bringen.
 
-Feststellung und Anfechtung der Forderung
+###### Art. 31 Aufhebung bisherigen Rechts
 
-1 Wird eine Forderung bestritten, so setzt der Kanton dem Ansprecher eine Frist von
+Die Verordnung vom 13. Januar 1971[^14] über die Verbesserung der Wohnverhältnisse in Berggebieten wird aufgehoben.
 
-20 Tagen zur gerichtlichen Geltendmachung an. Wird diese Frist nicht eingehalten,
-so erlischt das Pfandrecht.
-2 Wird eine Forderung innert der gesetzten Frist weder bestritten noch bezahlt oder
+###### Art. 32 Übergangsbestimmung
 
-wird sie auf Klage hin rechtskräftig zugesprochen und innert 20 Tagen nicht bezahlt,
-so erfolgt die Bekanntmachung gemäss Artikel 26 Absatz 3. Sie ist im Schweizerischen Handelsamtsblatt, im kantonalen Amtsblatt und, nach Ermessen des Kantons,
-in weiteren Blättern zu veröffentlichen. Dabei ist anzudrohen, dass die innert einer
-festgesetzten Frist nicht angemeldeten Forderungen bei der Verteilung der noch
-nicht ausbezahlten Finanzhilfen nicht berücksichtigt werden.
-Art. 28
+Gesuche, die nach Inkrafttreten der Änderung vom 5. Oktober 1990[^15] des Bundesgesetzes eingereicht werden, werden nach den Bestimmungen dieser Verordnung behandelt.
 
-Verteilung
-
-1 Stehen die Handwerkerforderungen fest, so erstattet der Kanton dem Bundesamt
-
-im Sinne von Artikel 22 Bericht und Abrechnung über die bisher ausgeführten Arbeiten; er stellt ihm Antrag auf Auszahlung des der kantonalen Gegenleistung entsprechenden Bundesanteiles, soweit beide zusammen zur Deckung der Handwerkerforderungen nötig sind.
-2 Nach Genehmigung des Antrages und Überweisung des Bundesanteils durch das
-
-Bundesamt verteilt der Kanton die verfügbare Gesamtsumme der Barbeiträge des
-Bundes unter die Anspruchsberechtigten im Verhältnis ihrer Forderungen.
-
-9. Abschnitt: Schlussbestimmungen
-Art. 29
-
-Vollzug durch den Bund
-
-1 Das Departement ist mit dem Vollzug beauftragt. Soweit es die Zielsetzung des
-
-Bundesgesetzes gestattet, kann es beim Vorliegen besonderer Verhältnisse in einzelnen Fällen ausnahmsweise von den Bestimmungen dieser Vollzugsverordnung abweichen.
-2 Das
-
-Departement kann seine Befugnisse ganz oder teilweise dem Bundesamt
-übertragen.
-
-9
-
-844.1
-Art. 30
-
-Wohnverhältnisse
-
-Vollzug durch die Kantone
-
-1 Die Kantone erlassen im Rahmen der Bestimmungen des Bundes die für das Ver-
-
-fahren erforderlichen Vorschriften und bezeichnen die mit dem Vollzug beauftragten
-Stellen.
-2 Die kantonalen Erlasse sind dem Departement zur Kenntnis zu bringen.
-
-Art. 31
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 13. Januar 197113 über die Verbesserung der Wohnverhältnisse in Berggebieten wird aufgehoben.
-Art. 32
-
-Übergangsbestimmung
-
-Gesuche, die nach Inkrafttreten der Änderung vom 5. Oktober 199014 des Bundesgesetzes eingereicht werden, werden nach den Bestimmungen dieser Verordnung
-behandelt.
-Art. 33
-
-Inkrafttreten
+###### Art. 33 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 1991 in Kraft.
 
-13
-14
-
-10
-
-[AS 1971 182, 1975 1458, 1976 1534, 1979 152, 1981 99, 1989 233, 1991 370
-Anhang Ziff. 19]
-AS 1991 202
+[^1]: SR 844
+[^2]: SR 912.1
+[^3]: Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001 (AS 2001 1684).
+[^4]: SR 843.142.3
+[^5]: [AS 1987 375, 1991 2561. AS 1995 4266 Art. 6]. Siehe heute die V vom 29. Dez. 1997 (SR 843.143.1).
+[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^7]: SR 843.1
+[^8]: [BS 6 350; AS 1950 1467; 1954 1316; 1958 398; 1971 947; 1973 1066; 1975 1213; 1977 2103; 1978 2066; 1982 144; 1984 584; 1985 1222; 1988 878; 1992 1072. AS 1991 1184 Art. 201]. Heute: nach dem BG vom 14. Dez. 1990 über die direkte Bundessteuer (DBG – SR 642.11).
+[^9]: Heute: von Art. 39 Abs. 2 DBG.
+[^10]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 18. April 2006 (AS 2006 1261).
+[^11]: SR 616.1
+[^12]: Eingefügt durch Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Nov. 2002 (AS 2002 3485).
+[^13]: Eingefügt durch Anhang Ziff. 24 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994 (SR 173.51).
+[^14]: [AS 1971 182; 1975 1458; 1976 1534; 1979 152; 1981 99; 1989 233; 1991 370 Anhang Ziff. 19]
+[^15]: AS 1991 202
