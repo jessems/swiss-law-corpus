@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.1"
 title: "Loi sur l'accueil des enfants"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/53440/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/53442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10055"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur l'accueil des enfants (LAE)
 
 Etat au
-er
-1 janvier 2012
+1er janvier 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'initiative législative populaire cantonale "Pour un nombre approprié de
@@ -61,9 +60,7 @@ Art. 3 Dans la présente loi, on entend par:
 a) structures d'accueil préscolaire: les institutions qui accueillent les enfants de
 leur naissance jusqu'à leur scolarisation;
 
-o
-
-FO 2010 N 41
+FO 2010 No 41
 
 1
 
@@ -120,13 +117,25 @@ Art. 8 Le département désigné par le Conseil d'Etat (ci-après: le
 département) est chargé de l'application de la présente loi et de ses
 dispositions d'exécution.
 
-Service des
-mineurs et des
-tutelles
+Service de
+protection de
+l'adulte et de la
+jeunesse
 
-Art. 9 Le service des mineurs et des tutelles (ci-après: le service) est l'organe
-opérationnel du département; il est l'autorité au sens de la présente loi.
+Art. 91) Le service de protection de l'adulte et de la jeunesse (ci-après: le
+service) est l'organe opérationnel du département; il est l'autorité au sens de la
+présente loi.
 
+1)
+
+2
+
+er
+
+Teneur selon L du 6 décembre 2012 (RSN 231.32; FO 2012 N° 46) avec effet au 1 janvier
+2013
+
+400.1
 CHAPITRE 3
 Rôle des communes
 Principe
@@ -137,9 +146,6 @@ présente loi.
 
 A cet effet, elles peuvent se regrouper.
 
-2
-
-400.1
 Nombre de places
 
 Art. 11 Chaque commune veille à la réalisation des taux de couverture sur
@@ -186,7 +192,7 @@ Participation des employeurs
 Contribution
 
 Art. 14 1Les employeurs versent une contribution qui s’élève au plus à 0,18
-pour cent des salaires déterminants selon la loi fédérale sur l’assurancevieillesse et survivants (LAVS), du 20 décembre 19461), correspondant au
+pour cent des salaires déterminants selon la loi fédérale sur l’assurancevieillesse et survivants (LAVS), du 20 décembre 1946 2), correspondant au
 maximum à 10 millions de francs indexés à l'IPC, base janvier 2011.
 2
 
@@ -200,7 +206,16 @@ assujettis
 
 Art. 15 La contribution est due par les employeurs assujettis à la loi
 d'introduction de la loi fédérale sur les allocations familiales (LILAFam), du 3
-septembre 20082).
+septembre 20083).
+2)
+3)
+
+RS 831.10
+RSN 822.10
+
+3
+
+400.1
 
 Perception
 
@@ -212,15 +227,6 @@ compensation).
 Le Conseil d'Etat règle les modalités de la perception et du transfert au fonds
 des montants prélevés, ainsi que la rémunération des caisses de
 compensation.
-1)
-2)
-
-RS 831.10
-RSN 822.10
-
-3
-
-400.1
 Compétences
 
 Art. 17 Les caisses de compensation sont compétentes pour:
@@ -244,7 +250,7 @@ Titre exécutoire
 Art. 19 Les décisions des caisses de compensation fixant le montant de la
 contribution due par les employeurs, passées en force, valent titre exécutoire,
 au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite
-(LP), du 11 avril 18893).
+(LP), du 11 avril 18894).
 
 Réduction de la
 contribution
@@ -270,6 +276,13 @@ barème cantonal arrêté par le Conseil d'Etat pour chaque type d'accueil.
 Le Conseil d’Etat fixe les modalités de la participation des représentants
 légaux.
 
+4)
+
+4
+
+RS 281.1
+
+400.1
 CHAPITRE 6
 Structures d'accueil extrafamilial
 
@@ -286,13 +299,6 @@ subventionnement
 Art. 23 1Lorsque les taux de couverture prévus à l’article 1, lettre d sont
 atteints, le subventionnement au sens de la présente loi peut être refusé par
 l'autorité communale et/ou cantonale compétente.
-3)
-
-4
-
-RS 281.1
-
-400.1
 2
 
 Ces nouvelles places d'accueil extrafamilial n'ont pas un droit à l'obtention de
@@ -300,7 +306,7 @@ ces subventions.
 3
 
 Ces subventions sont des aides financières au sens de l'article 3, alinéa 1,
-lettre b, de la loi sur les subventions (LSub), du 1er février 19994).
+lettre b, de la loi sur les subventions (LSub), du 1er février 19995).
 Facturation
 
 Art. 24 1Les structures d’accueil extrafamilial subventionnées facturent aux
@@ -351,6 +357,13 @@ des enfants
 Art. 28 1Les enfants doivent être pris en charge selon un taux d’encadrement
 correspondant aux tranches d’âge suivantes:
 a) au moins un adulte pour 5 enfants accueillis de moins de 24 mois;
+5)
+
+RSN 601.8
+
+5
+
+400.1
 b) au moins un adulte pour 8 enfants accueillis de 24 à 48 mois;
 c) au moins un adulte pour 12 enfants accueillis de 48 mois à 72 mois;
 d) au moins un adulte pour 18 enfants accueillis dès 72 mois.
@@ -365,14 +378,6 @@ Art. 29 1Pour les structures d'accueil préscolaire et parascolaire ouvertes en
 continu, en équivalent plein temps, au moins deux tiers du personnel travaillant
 directement avec les enfants doit avoir une formation reconnue par l’autorité.
 Cette proportion doit être respectée en permanence auprès des enfants.
-
-4)
-
-RSN 601.8
-
-5
-
-400.1
 2
 
 Pour les structures d'accueil préscolaire et parascolaire ouvertes en continu,
@@ -432,13 +437,16 @@ Art. 34 Les subventions de l'Etat, sous forme d'indemnités au sens de l'article
 correspondent à la contribution du fonds après déduction de la contribution des
 employeurs.
 
+6
+
+des
+
+400.1
 Contributions des
 employeurs
 
 Art. 35 Les contributions des employeurs sont définies aux articles 14 et
 suivants de la présente loi.
-
-des
 
 Section 3: Conseil de gestion
 Principe
@@ -454,9 +462,6 @@ de gestion, sur proposition des communes et des employeurs.
 
 Le Conseil de gestion est composé de sept membres représentant:
 
-6
-
-400.1
 a) l'Etat (une personne);
 b) les communes (deux personnes);
 c) les employeurs (quatre personnes dont une représentant les employeurs
@@ -504,6 +509,9 @@ dispositions d'exécution, notamment:
 a) quiconque élude ou tente d'éluder le paiement de la contribution;
 b) quiconque s'oppose au contrôle prescrit pour assurer l'application de la
 présente loi ou l'empêche;
+7
+
+400.1
 c) quiconque, étant astreint à donner des renseignements, en fournit
 sciemment de faux ou d'incomplets ou refuse d'en fournir sera puni de
 l'amende jusqu'à 40.000 francs.
@@ -515,10 +523,6 @@ service
 
 Art. 42 1Les décisions du service peuvent faire l'objet d'un recours auprès du
 département.
-
-7
-
-400.1
 2
 
 Les décisions du département peuvent faire l'objet d'un recours au Tribunal
@@ -551,14 +555,18 @@ cantonal.
 Procédure
 
 Art. 46 Les procédures de recours sont régies par la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19795).
+juridiction administratives (LPJA), du 27 juin 19796).
 
 CHAPITRE 10
 Dispositions transitoires et finales
 Réalisation des
-Art. 47 1Les communes ou les groupements de communes veillent à la
-taux de couverture réalisation des taux de couverture prévus par la présente loi dans un délai de
+Art. 47
+taux de couverture
 
+1
+
+Les communes ou les groupements de communes veillent à la
+réalisation des taux de couverture prévus par la présente loi dans un délai de
 quatre ans dès son entrée en vigueur.
 2
 
@@ -579,6 +587,14 @@ d'impulsion
 Art. 48 1Pour atteindre les taux de couverture fixés par la loi, le Conseil de
 gestion met sur pied un programme d’impulsion visant à encourager la création
 de nouvelles places d’accueil extrafamilial.
+
+6)
+
+8
+
+RSN 152.130
+
+400.1
 2
 
 Le programme consiste à verser aux structures d'accueil extrafamilial une
@@ -596,13 +612,6 @@ créée entre le 1er juillet 2010 et le 31 décembre 2013.
 
 Le programme d'impulsion est financé par le fonds pour les structures
 d’accueil extrafamilial.
-5)
-
-8
-
-RSN 152.130
-
-400.1
 Reconnaissance
 
 Art. 49 Les structures d'accueil extrafamilial subventionnées au moment de
@@ -611,11 +620,11 @@ celle-ci pour bénéficier des subventions.
 
 Abrogation du droit Art. 50 La loi sur les structures d'accueil de la petite enfance, du 6 février
 en vigueur
-20016), est abrogée.
+20017), est abrogée.
 Promulgation et
 entrée en vigueur
 
-Art. 517)
+Art. 518)
 
 1
 
@@ -637,10 +646,10 @@ La loi, dans sa teneur modifiée par décret du 30 mars 2011 (FO 2011 N° 14), a
 été acceptée en votation populaire le 19 juin 2011, par 27.012 oui contre 9.043
 non.
 Loi promulguée par le Conseil d'Etat le 6 juillet 2011.
-L'entrée en vigueur est fixée avec effet au 1er janvier 2012.
+L'entrée en vigueur est fixée avec effet au 1 er janvier 2012.
 
-6)
 7)
+8)
 
 FO 2001 N° 35
 Teneur selon D du 30 mars 2011 (FO 2011 N° 14)
