@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "852.51"
 title: "Verordnung zur Interkantonalen Vereinbarung für Soziale Einrichtungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/9193/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/9194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2543"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zur Interkantonalen Vereinbarung für Soziale
 Einrichtungen
-vom 11. Dezember 2007 (Stand 1. Januar 2008)
+vom 11. Dezember 2007 (Stand 1. Januar 2013)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf die Interkantonale Vereinbarung für Soziale Einrichtungen1) und
@@ -55,9 +55,9 @@ IVSE (bGS 852.5)
 KV (bGS 111.1)
 3)
 Siehe Art. 1 Abs. 1 IVSE
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1056
 2)
-
-1056
 
 1
 
@@ -153,8 +153,8 @@ b)
 
 b) Wirtschaftlich
 
-Das Departement Gesundheit über die Einrichtungen nach Art. 3 lit. a
-– c mit Ausnahme des Teils Sonderschule der Sonderschulen mit Internat;
+Das Departement Gesundheit über die Einrichtungen nach
+Art. 3 lit. a – c mit Ausnahme des Teils Sonderschule der Sonderschulen mit Internat;
 das Departement Bildung über die Einrichtungen nach Art. 3 lit. d sowie über den Teil Sonderschule der Sonderschulen mit Internat; Art. 4
 bleibt vorbehalten. Das Departement Bildung informiert das Departement Gesundheit über die Ergebnisse.
 
@@ -221,8 +221,8 @@ Jugendliche):
 die Jugendanwaltschaft, soweit der Aufenthalt von ihr angeordnet worden ist;
 2.
 das Amt für Volksschule und Sport für Sonderschulen mit Internat, soweit der Aufenthalt von ihm angeordnet oder bewilligt worden ist;
-3.
-die betroffene Gemeinde, soweit der Aufenthalt aus vormundschaftlichen Gründen angeordnet oder im Rahmen von Kindesschutzmassnahmen erforderlich ist;
+3. * die betroffene Gemeinde, soweit der Aufenthalt aus kindes- oder
+erwachsenenschutzrechtlichen Gründen angeordnet ist;
 im Bereich B gemäss IVSE (Einrichtungen für erwachsene Personen
 mit Behinderung) das Amt für Soziale Einrichtungen;
 im Bereich C gemäss IVSE (Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich) die betreffende Gemeinde;
@@ -251,6 +251,7 @@ Art. 11
 Entscheid
 
 Die Verbindungsstelle entscheidet über Gesuche um Kostenübernahmegarantien gemäss Art. 19 IVSE. Vorbehalten bleibt Abs. 2.
+
 4
 
 Ausserrhodische Gesetzessammlung
@@ -276,9 +277,9 @@ Einzelfragen
 1
 
 Die Kostenübernahmegarantie wird in der Regel für die Aufenthaltsdauer
-erteilt. Dauert eine vor dem Eintritt der Mündigkeit begonnene Ausbildung
+erteilt. Dauert eine vor dem Eintritt der Volljährigkeit begonnene Ausbildung
 der Sekundarstufe II länger, gilt die Kostenübernahmegarantie grundsätzlich
-bis zum Abschluss dieser Ausbildung.
+bis zum Abschluss dieser Ausbildung. *
 2
 
 Im Bereich Sonderschulung wird die Kostenübernahmegarantie in der Regel befristet und kann maximal bis zum 20. Altersjahr erteilt werden.
@@ -286,13 +287,10 @@ Im Bereich Sonderschulung wird die Kostenübernahmegarantie in der Regel befrist
 
 Die Kostenübernahmegarantie für Kinder- und Jugendheime kann erteilt
 werden:
-a)
+a) * Bei der Unterbringung, wenn die Kindes- und Erwachsenenschutzbehörde die Unterbringung beschlossen hat;
 b)
-
-Bei der vormundschaftlichen Unterbringung, wenn die Vormundschaftsbehörde die Unterbringung beschlossen hat;
 ausnahmsweise bei der Unterbringung durch die Eltern, wenn die zuständige Behörde der Wohnsitzgemeinde Richtigkeit, Notwendigkeit
 sowie Dringlichkeit bestätigt hat.
-
 4
 
 Die Kostenbeteiligung beim Aufenthalt in Behinderteneinrichtungen nach
@@ -399,3 +397,67 @@ Die Verordnung tritt am 1. Januar 2008 in Kraft.
 ZUG (SR 851.1)
 
 7
+
+852.51
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.12.2012
+11.12.2012
+11.12.2012
+
+8
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+Art. 9 Abs. 1, a), 3.
+Art. 12 Abs. 1
+Art. 12 Abs. 3, a)
+
+Änderung
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1241 / 2012, S. 1504
+1241 / 2012, S. 1504
+1241 / 2012, S. 1504
+
+Ausserrhodische Gesetzessammlung
+
+852.51
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 9 Abs. 1, a), 3.
+Art. 12 Abs. 1
+Art. 12 Abs. 3, a)
+
+Beschluss
+11.12.2012
+11.12.2012
+11.12.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1241 / 2012, S. 1504
+1241 / 2012, S. 1504
+1241 / 2012, S. 1504
+
+9
