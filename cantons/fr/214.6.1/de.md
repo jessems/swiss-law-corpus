@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.6.1"
 title: "Gesetz über die amtliche Vermessung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/20045/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/20049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4614"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Gesetz
 vom 7. November 2003
 
 über die amtliche Vermessung (AVG)
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf Artikel 950 des Schweizerischen Zivilgesetzbuches und die
 Artikel 38–48 des Schlusstitels;
@@ -22,8 +21,6 @@ gestützt auf die Verordnung des Bundesrates vom 18. November 1992 über
 die amtliche Vermessung (VAV);
 gestützt auf die technische Verordnung vom 10. Juni 1994 über die
 amtliche Vermessung (TVAV);
-gestützt auf Artikel 208 des Einführungsgesetzes vom 22. November 1911
-zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg;
 nach Einsicht in die Botschaft des Staatsrates vom 16. April 2003;
 auf Antrag dieser Behörde,
 
@@ -38,11 +35,14 @@ Art. 1
 
 Grundsatz
 
-1
-
 Dieses Gesetz hat zum Ziel, die Beschaffung, die Verwaltung, die
 Nachführung und die Abgabe der Daten der amtlichen Vermessung für das
 gesamte Kantonsgebiet zu gewährleisten.
+2 Es definiert die Modalitäten der amtlichen Vermessung, die von der
+Bundesgesetzgebung der Kompetenz der Kantone überlassen wurden.
+1
+
+3 Auf diesem Gebiet regelt es namentlich die Befugnisse:
 
 1
 
@@ -50,21 +50,12 @@ Amtliche Vermessung – G
 
 214.6.1
 
-2
-
-Es definiert die Modalitäten der amtlichen Vermessung, die von der
-Bundesgesetzgebung der Kompetenz der Kantone überlassen wurden.
-3 Auf diesem Gebiet regelt es namentlich die Befugnisse:
 a) der patentierten Geometerinnen und Geometer nach Artikel 9;
 b) der amtlichen Geometerinnen und Geometer nach Artikel 32;
 c) der Aufbewahrungsgeometerinnen und –geometer nach Artikel 76.
 Art. 2
-
 Begriff
-
-1
-
-Als amtliche Vermessungen gelten die zur Anlage und Führung des
+1 Als amtliche Vermessungen gelten die zur Anlage und Führung des
 Grundbuches vom Bund provisorisch oder definitiv anerkannten
 Vermessungen.
 2 Die Daten der amtlichen Vermessung sollen als Grundlage für den
@@ -95,33 +86,34 @@ b) die Parzellarvermessung; diese besteht aus:
 3. der Katastererstellung; diese besteht aus der Erstellung des Plans
 und der technischen Dokumente, die für das Grundbuch bestimmt
 sind, insbesondere die Erstellung des Liegenschaftskatasters;
+c) die Erneuerung;
+d) die provisorische Numerisierung;
+e) die periodische Nachführung.
 2
 
 Amtliche Vermessung – G
 
 214.6.1
 
-c) die Erneuerung;
-d) die provisorische Numerisierung;
-e) die periodische Nachführung.
 2. ABSCHNITT
 Kantonale Organe
 Art. 4
+
 Staatsrat und zuständige Direktion
-1 Der Staatsrat übt die kantonale Oberaufsicht über die amtliche
+
+Der Staatsrat übt die kantonale Oberaufsicht über die amtliche
 Vermessung aus.
 2 Die Aufgaben, die das Gesetz auf dem Gebiet der amtlichen Vermessung
 dem Staat überträgt, fallen unter die Verantwortung der zuständigen
 Direktion 1) (Direktion). Diese verfügt zu diesem Zweck über ein
 spezialisiertes Amt.
+1
+
 1) Heute: Finanzdirektion.
 
 Art. 5
-
 Spezialisiertes Amt
-
 1 Das spezialisierte Amt 1) (das Amt) führt die allgemeinen Aufgaben aus,
-
 die ihm von der Bundesgesetzgebung direkt übertragen werden. Im
 Besonderen sorgt es für:
 a) die
@@ -173,21 +165,30 @@ Beisitzerinnen und Beisitzern, von denen mindestens eine Person amtliche
 Geometerin oder amtlicher Geometer sein muss.
 5 Die Kommission entscheidet als letzte kantonale Instanz.
 6 Die Kommission sorgt für die Information der Öffentlichkeit und für die
+
 Öffentlichkeit ihrer Urteile. Die Bestimmungen des Justizgesetzes gelten
 sinngemäss.
 Art. 7
+
 b) Unabhängigkeit und Aufsicht
+
 1 Die Kommission ist in der Ausübung ihrer Befugnisse unabhängig.
-2 Sie untersteht der Aufsicht des Justizrates und erstattet dieser Behörde
+
+Sie untersteht der Aufsicht des Justizrates und erstattet dieser Behörde
 jährlich Bericht gemäss der Spezialgesetzgebung.
+
+2
+
 Art. 8
 Nomenklaturkommission
-1 Für jede der beiden Amtssprachen wird eine Nomenklaturkommission
+Für jede der beiden Amtssprachen wird eine Nomenklaturkommission
 eingesetzt, die der Direktion administrativ zugewiesen ist.
 2
 Jede Kommission besteht aus drei Mitgliedern und zwei
 Ersatzmitgliedern, die einzeln vom Staatsrat gewählt werden. Sie
 konstituiert sich selbst.
+1
+
 3 Das Amt koordiniert die Arbeiten der Kommissionen.
 
 4
@@ -205,9 +206,7 @@ a) Bedingung
 Patentierte Geometerin oder patentierter Geometer ist, wer ein
 eidgenössisches Patent für Ingenieur-Geometerinnen oder IngenieurGeometer oder einen gleichwertigen, vom Bund anerkannten Titel hat.
 Art. 10
-
 b) Aufgaben
-
 Unter Vorbehalt der dem Amt erteilten Kompetenzen und des Artikels 13
 muss die amtliche Vermessung von einer patentierten Geometerin oder
 einem patentierten Geometer ausgeführt werden.
@@ -250,12 +249,10 @@ Gebiet.
 
 Amtliche Vermessung – G
 
-Art. 15
-
 214.6.1
 
+Art. 15
 Ausführungsprogramme
-
 Die Direktion erlässt die Liste der Gemeinden, für die die neue
 Parzellarvermessung, die Erneuerung, die provisorische Numerisierung
 oder die periodische Nachführung anzuordnen ist.
@@ -263,25 +260,29 @@ Art. 16
 
 Gebiete mit dauernden Bodenverschiebungen
 
-1
-
 Bei der Erstellung der Programme kann der Staat für die neu zu
 vermessenden Gemeinden den Perimeter der Gebiete mit dauernden
 Bodenverschiebungen von Amts wegen festlegen.
-2
-Für diese Festlegung findet das im Einführungsgesetz zum
-Zivilgesetzbuch vorgesehene Verfahren Anwendung.
+2 Für diese Festlegung gilt das Verfahren nach den Artikeln 31 ff. des
+Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch.
 3 Die Kosten dieser Festlegung sind in den Gesamtkosten für die
 Katastererstellung der betroffenen Gemeinden inbegriffen.
+1
+
 2. KAPITEL
 Gemeinsame Bestimmungen für die Neuvermessung und den Unterhalt
 1. ABSCHNITT
 Vermessungsfixpunkte
 Art. 17
+
 Erstellung
+
 1 Jede Person ist verpflichtet, die Erstellung von Vermessungsfixpunkten
+
 (Art. 46 TVAV) auf ihrem Grundstück zu dulden.
+
 2 Liegen Fixpunkte nicht auf der Grundstücksgrenze, so wendet sich das
+
 Organ der amtlichen Vermessung an die Eigentümerinnen und Eigentümer,
 deren Wünsche in Bezug auf den Standort des Punktes soweit als möglich
 zu berücksichtigen sind. Kommt keine Einigung zustande, so entscheidet
@@ -293,13 +294,12 @@ Art. 18
 
 Anmerkung
 
-1
-
 Fixpunkte, die sich weder auf einer Grenze noch auf einer zu den
 öffentlichen Sachen gehörenden Liegenschaften befinden, werden im
 Grundbuch angemerkt.
 2 Das mit der Erstellung von Fixpunkten beauftragte Organ nimmt die
 Anmeldung von Amtes wegen vor.
+1
 
 6
 
@@ -310,8 +310,11 @@ Amtliche Vermessung – G
 2. ABSCHNITT
 Vermarkung
 Art. 19
+
 Grenzfeststellung
+
 1 Gegenstand der Grenzfeststellung sind:
+
 a) die Hoheitsgrenzen;
 b) die Liegenschaften;
 c) die selbständigen und dauernden Rechte, sofern sie flächenmässig
@@ -362,10 +365,12 @@ Art. 21
 
 Gemeindegrenzen
 a) Grundsätze der Grenzfeststellung
+
 1 Die Gemeindegrenzen müssen mit Liegenschaftsgrenzen zusammenfallen.
 2 Sie dürfen in der Regel weder Gebäude durchqueren noch unnötigerweise
 wirtschaftliche oder funktionelle Einheiten in Liegenschaften von geringer
 Bedeutung aufteilen.
+
 Art. 22
 b) Änderung aus katastertechnischen Gründen
 1 Müssen Gemeindegrenzen in Anwendung von Artikel 21 den Grenzen der
@@ -405,18 +410,20 @@ Amtliche Vermessung – G
 
 214.6.1
 
-3
-
 Der Plan für das Grundbuch ist ein ergänzendes Dokument des
 Grundbuches; eine Kopie davon wird der Gemeindeschreiberei kostenlos
 übergeben.
 4 Das Ausführungsreglement setzt die Modalitäten für die grafische
 Darstellung des Planes fest.
+3
+
 Art. 24
 
 Liegenschaftskataster
 a) Inhalt
+
 1 Der Liegenschaftskataster umfasst:
+
 a) das beschreibende Register der Liegenschaften und der
 aufgenommenen
 selbständigen
@@ -459,14 +466,11 @@ Gemeinde- und Stationsnamen.
 
 Amtliche Vermessung – G
 
-Art. 26
-
 214.6.1
 
+Art. 26
 Gemeindezusammenschlüsse
-
 1 Bei Parzellarvermessungen, Erneuerungen und Numerisierungen werden
-
 die Katasterdokumente der zusammengeschlossenen Gemeinden der neuen
 Gemeinde angepasst; die daraus entstehenden Kosten werden in die
 Operatskosten integriert.
@@ -475,7 +479,7 @@ Gemeinde und auf ihre Kosten durchgeführt.
 4. ABSCHNITT
 Landinformationssystem
 Art. 27
-1 Das kantonale Landinformationssystem soll die rationelle Verwaltung,
+Das kantonale Landinformationssystem soll die rationelle Verwaltung,
 den Fortbestand und die optimale Nutzung der raumbezogenen Daten
 gewährleisten, namentlich durch Koordination zwischen den Dienststellen
 der Verwaltung, den Gemeinden und den Privaten bei der Produktion und
@@ -484,6 +488,7 @@ Benutzung dieser Daten.
 Systems; er berücksichtigt dabei die besonderen Befugnisse, die dem Amt
 für diese Daten der amtlichen Vermessung vom Bundesrecht und von
 diesem Gesetz übertragen werden.
+1
 
 5. ABSCHNITT
 Zutritt zu den Liegenschaften – Schutz der Vermessungszeichen
@@ -507,18 +512,18 @@ Oberamtfrau oder der Oberamtmann den Einsatz der Polizei an.
 
 Amtliche Vermessung – G
 
-Art. 29
-
 214.6.1
 
+Art. 29
 b) Entschädigung
-
 1 Eine Entschädigung wird nur geschuldet, wenn durch die Ausführung der
-
 Arbeiten erheblicher Schaden verursacht wird.
 2 Die Entschädigung geht zu Lasten der Person, die die Arbeit verlangt hat.
-3 Kommt keine Einigung zustande, so wird die Entschädigung im
+
+Kommt keine Einigung zustande, so wird die Entschädigung im
 Enteignungsverfahren festgesetzt.
+3
+
 Art. 30
 
 Schutz der Fixpunkte und Grenzzeichen
@@ -533,12 +538,14 @@ Strafgesetzbuches.
 6. ABSCHNITT
 Fonds der amtlichen Vermessung
 Art. 31
-1
-
 Für die Verwaltung der Kostenbeteiligungen, die an die amtliche
 Vermessung gebunden sind, und von Dritten Stammen, wird ein Fonds
 geschaffen.
+
+1
+
 2 Dieser Fonds wird geäufnet durch:
+
 a) die Abgeltungen des Bundes;
 b) die Beteiligungen der Grundeigentümerinnen und der Grundeigentümer
 und der Gemeinden;
@@ -556,11 +563,15 @@ Amtliche Vermessung – G
 1. ABSCHNITT
 Anwendungsbereich
 Art. 32
+
 Grundsatz
-1 Amtliche Geometerin oder amtlicher Geometer ist, wer eidgenössisch
+
+Amtliche Geometerin oder amtlicher Geometer ist, wer eidgenössisch
 patentierte Ingenieur-Geometerin oder Ingenieur-Geometer ist, ein
 genügend ausgerüstetes Büro im Kanton hat und Inhaberin oder Inhaber
 eines kantonalen Patentes ist. Ein kantonales Patent kann erlangen wer:
+1
+
 a) im Besitz der bürgerlichen Rechte ist;
 b) sich über einen guten Leumund ausweisen kann;
 c) nicht wegen Handlungen, die die Berufswürde verletzen, verurteilt
@@ -583,15 +594,11 @@ ausfertigen, die von einem Gesetz ausdrücklich vorgesehen sind. Als
 Ausschliessungsgründe gelten sinngemäss die Gründe nach Artikel 21 des
 Gesetzes vom 20. September 1967 über das Notariat.
 Art. 33
-
 Grenzbereinigungen
-
 1 Die amtlichen Geometerinnen und Geometer können eine Urkunde für
-
 eine Eigentumsübertragung ausfertigen, wenn damit eine Grenzbereinigung
 von geringer Bedeutung vorgenommen wird, um:
 a) die Grenze dem Zustand der örtlichen Verhältnisse anzupassen, oder
-
 12
 
 Amtliche Vermessung – G
@@ -608,6 +615,7 @@ nicht übersteigt und der Wertausgleich oder ein allfälliger Kaufpreis
 weniger als 13 000 Franken beträgt. Der Staatsrat kann diese Beträge der
 Entwicklung der Lebenshaltungskosten anpassen.
 4 Die Eigentumsübertragungen sind von Handänderungsgebühren befreit.
+
 Art. 33a Urkunden zur Errichtung einer Grunddienstbarkeit
 Die amtlichen Geometerinnen und Geometer können Urkunden zur
 Errichtung oder Änderung einer Dienstbarkeit ausfertigen:
@@ -628,13 +636,12 @@ Art. 34
 
 Im Allgemeinen
 
-1
-
 Die öffentliche Urkunde ist nur gültig, wenn sie von der amtlichen
 Geometerin oder vom amtlichen Geometer persönlich ausgefertigt wird.
 2 Sie wird in der ordentlichen Form ausgefertigt. Sie kann in vereinfachter
 Form ausgefertigt werden, wenn sie im Rahmen der neuen
 Parzellarvermessung erstellt wird.
+1
 
 13
 
@@ -649,6 +656,7 @@ a) Bei Eigentumsübertragung
 1 Die in der ordentlichen Form errichtete öffentliche Urkunde besteht aus
 einem Mutationsverbal und einer Vereinbarung.
 2 Das Mutationsverbal setzt sich zusammen aus:
+
 a) dem Mutationsplan und der Mutationstabelle, die in Anwendung von
 Artikel 66 TVAV erstellt wurden;
 b) der Liegenschaftsbeschreibung vor und nach einer Mutation;
@@ -686,22 +694,19 @@ Anwesenheit abgeschlossen worden ist, und unterzeichnen die Urkunde.
 
 Amtliche Vermessung – G
 
-Art. 36
-
 214.6.1
 
+Art. 36
 c) Zustimmungen
-
-1
-
-Die amtliche Geometerin oder der amtliche Geometer holt die
+1 Die amtliche Geometerin oder der amtliche Geometer holt die
 notwendigen Zustimmungen nach Artikel 964 des Schweizerischen
 Zivilgesetzbuches ein.
 2 Die Zustimmungen der Grundpfandgläubiger werden jedoch vom
-eingeholt, das
-auch
-allfällige
-Grundbuch führenden Amt 1)
+Grundbuch führenden
+Amt 1)
+eingeholt,
+das
+auch allfällige
 Pfandverteilungen vornimmt.
 1) Heute: Grundbuchämter der Bezirke.
 
@@ -731,13 +736,8 @@ unterzeichnen die Urkunde.
 Nachführung der Katasterdokumente und des Grundbuches werden nur
 vorgenommen, wenn die Eigentümerinnen oder die Eigentümer dies
 verlangen und die Kosten tragen.
-Art. 37a
-
-b) Bei Dienstbarkeiten
-
-1
-
-Die öffentliche Urkunde über Errichtung oder Änderung einer
+Art. 37a b) Bei Dienstbarkeiten
+1 Die öffentliche Urkunde über Errichtung oder Änderung einer
 Dienstbarkeit besteht in einer Vereinbarung und, soweit nach Artikel 732
 Abs. 2 ZGB erforderlich, in einem Plan.
 2 Artikel 37 Abs. 2 und 5 ist anwendbar. Der Dienstbarkeitsplan und die
@@ -751,9 +751,7 @@ Amtliche Vermessung – G
 Geometerinnen und Geometer bescheinigen, dass die Vereinbarung in ihrer
 Anwesenheit abgeschlossen worden ist, und unterzeichnen die Urkunde.
 Art. 38
-
 c) Zustimmungen
-
 Das mit der Führung des Grundbuches beauftragte Amt 1) holt die
 Zustimmungen im Sinne von Artikel 964 des Schweizerischen
 Zivilgesetzbuches ein.
@@ -767,7 +765,9 @@ Art. 39
 
 Fälle
 a) Im Allgemeinen
+
 1 Eine neue Parzellarvermessung muss ausgeführt werden, wenn:
+
 a) die Pläne und Liegenschaftsbeschreibungen des kantonalen Katasters
 im Hinblick auf die Anlegung eines eidgenössischen Grundbuches
 ersetzt werden müssen (Ersterhebung im Sinne von Artikel 18 Abs. 1
@@ -794,15 +794,11 @@ erstellt (neue Katastererstellung).
 
 Amtliche Vermessung – G
 
-Art. 41
-
 214.6.1
 
+Art. 41
 Surrogation
-
-1
-
-Die Erwerberin oder der Erwerber von dinglichen Rechten an einem
+1 Die Erwerberin oder der Erwerber von dinglichen Rechten an einem
 Grundstück, das von der neuen Parzellarvermessung betroffen ist, tritt in
 die Rechte und Pflichten der Veräusserin oder des Veräusserers ein, die
 sich aus den Vermessungsarbeiten ergeben.
@@ -811,8 +807,11 @@ Erwerbers enthalten, dass sie oder er über den Stand der Arbeiten sowie
 über die sich daraus ergebenden Rechte und Pflichten in Kenntnis gesetzt
 worden ist.
 Art. 42
+
 Mitteilung an die Geometerinnen und Geometer
+
 1 Das mit der Führung des Grundbuches beauftragte Amt 1) teilt der oder
+
 dem mit der Vermessung beauftragten Geometerin oder Geometer jede
 Eigentumsübertragung mit.
 2 Die Mitteilung muss innert 10 Tagen nach der Eintragung gemacht
@@ -826,8 +825,11 @@ Beschluss über die Durchführung
 Der Staatsrat ordnet die Durchführung der neuen Parzellarvermessung nach
 Anhören der betroffenen Gemeinde an.
 Art. 44
+
 Mitteilung an die Eigentümerinnen und Eigentümer
+
 1 Die Gemeinde teilt den Beginn der Arbeiten mit:
+
 a) den Eigentümerinnen und Eigentümern der im Perimeter gelegenen
 Liegenschaften sowie den Inhaberinnen und Inhabern der als
 Grundstücke aufgenommenen Dienstbarkeitsrechte;
@@ -836,8 +838,11 @@ Perimeter angrenzen.
 2 Das Ausführungsreglement legt die Anforderungen an Form und Inhalt
 der Mitteilung im Einzelnen fest.
 Art. 45
+
 Pflichten der Eigentümerinnen und Eigentümer
+
 1 Die Eigentümerinnen und Eigentümer sind verpflichtet, die vorhandenen
+
 Grenzzeichen innert der von der Geometerin oder vom Geometer
 festgesetzten Frist sichtbar zu machen.
 17
@@ -849,13 +854,10 @@ Amtliche Vermessung – G
 2 Die Eigentümerinnen und Eigentümer sind auf Ersuchen der Geometerin
 
 oder des Geometers gehalten, bei der Grenzfeststellung mitzuwirken.
+
 Art. 46
-
 Ausschreibung und Vergabe
-
-1
-
-Die Ausschreibung und die Vergabe der Vermessungsarbeiten werden
+1 Die Ausschreibung und die Vergabe der Vermessungsarbeiten werden
 gemäss der Gesetzgebung über das öffentliche Beschaffungswesen
 durchgeführt.
 2 Sie werden vom Amt durchgeführt; sind die Arbeiten jedoch mit einer
@@ -904,23 +906,17 @@ Amtliche Vermessung – G
 
 b) die Strassen, Wege und anderen Verkehrsverbindungen, die zu den
 öffentlichen Sachen des Staates und der Gemeinden gehören
-(inbegriffen die öffentlichen Flurwege nach Artikel 255 des
-Einführungsgesetzes zum Zivilgesetzbuch);
+(inbegriffen die öffentlichen Flurwege und Fusswege);
 c) die Durchgangsrechte, die zugunsten des Staates oder der betreffenden
 Gemeinde als Dienstbarkeiten im Grundbuch eingetragen sind;
-d) die öffentlichen Fusswege nach Artikel 258 des Einführungsgesetzes
-zum Zivilgesetzbuch.
+d) …
 2 Die Geometerkosten für die Erstellung des Inventarplanes über das
 öffentliche Gebiet und die öffentlichen Durchgänge werden vom Staat und
 den betroffenen Gemeinden getragen. Die Geometerin oder der Geometer
 verteilt die Kosten im Verhältnis zum Zeitaufwand.
 Art. 51
-
 Bereinigung
-
-1
-
-Die Geometerinnen und Geometer unterbreiten den Entwurf des
+1 Die Geometerinnen und Geometer unterbreiten den Entwurf des
 Inventarplanes der für die Raumplanung zuständigen Direktion 1) und der
 betreffenden Gemeinde mit der Aufforderung, die rechtliche Stellung sowie
 die Bezeichnung des zu den öffentlichen Sachen gehörenden Gebiets und
@@ -940,27 +936,26 @@ Nomenklatur
 1 Die Geometerin oder der Geometer kontrolliert die Orts- und Flurnamen,
 
 die Strassennamen und die Gebäudenummerierungen.
-
 2 Fehlen die Strassennamen und die Gebäudenummerierung, müssen sie auf
-
 Kosten der Gemeinde festgelegt werden.
 Art. 53
 
 Verbesserung und Bereinigung von Grenzen
 a) Begriff
+
 1 Grenzverbesserungen und -bereinigungen sind:
+
 a) die Grenzverbesserungen im Sinne der Gesetzgebung über die
 Bodenverbesserungen und über die Raumplanung, inbegriffen die
 Parzellenumlegungen;
-
+b) die Grenzbereinigungen zur Anpassung an die örtlichen Verhältnisse
+oder zur Verminderung der Anzahl der Grenzzeichen;
 19
 
 Amtliche Vermessung – G
 
 214.6.1
 
-b) die Grenzbereinigungen zur Anpassung an die örtlichen Verhältnisse
-oder zur Verminderung der Anzahl der Grenzzeichen;
 c) die Vereinigung benachbarter Grundstücke, die derselben Eigentümerin
 oder demselben Eigentümer gehören.
 2 Die Verbesserungen und Bereinigungen erstrecken sich ebenfalls auf das
@@ -970,8 +965,10 @@ Durchgänge sowie auf die Gemeinde- und Kantonsgrenzen.
 Verbesserung und Bereinigung von Grenzen zu gleichen Teilen von den
 betroffenen Eigentümerinnen und Eigentümern getragen.
 Art. 54
+
 b) Ausführung im Einzelnen
-1 Die Geometerinnen und Geometer fordern die Eigentümerinnen oder
+
+Die Geometerinnen und Geometer fordern die Eigentümerinnen oder
 Eigentümer, die Grenzverbesserungen oder -bereinigungen vornehmen
 wollen, auf, dies zu Beginn der Arbeiten anzumelden.
 2 Sind offensichtlich Grenzbereinigungen im Sinne von Artikel 33
@@ -980,6 +977,8 @@ betroffenen Eigentümerinnen und Eigentümern vor.
 3 Die Geometerinnen und Geometer nehmen unerhebliche und rein
 technische Bereinigungen von Amtes wegen vor; diese werden zusammen
 mit dem ganzen Vermessungswerk öffentlich aufgelegt.
+1
+
 Art. 55
 
 c) Vereinigung von Grundstücken
@@ -1001,6 +1000,8 @@ zu tragen.
 aufgehoben worden ist, setzen die Geometerinnen und Geometer die
 ursprüngliche Grenze wieder fest, wenn es bei der Anerkennung des
 Übergangskatasters nicht möglich ist, die Zustimmung der Inhaberinnen
+oder Inhaber von Rechten, insbesondere der Grundpfandgläubigerinnen und
+-gläubiger oder der Dienstbarkeitsberechtigten, zu erhalten.
 
 20
 
@@ -1008,14 +1009,9 @@ Amtliche Vermessung – G
 
 214.6.1
 
-oder Inhaber von Rechten, insbesondere der Grundpfandgläubigerinnen und
--gläubiger oder der Dienstbarkeitsberechtigten, zu erhalten.
 Art. 56
-
 Kontrolle und Wiederherstellung der Grenzpunkte
-
 1 Die Geometerinnen und Geometer kontrollieren die Lage der bestehenden
-
 Grenzpunkte und stellen sie von Amtes wegen wieder her, wenn sie falsch
 sind.
 2 Auf Verlangen der Eigentümerinnen und Eigentümer und auf Kosten der
@@ -1032,10 +1028,12 @@ a) Grundsatz
 Die mit der neuen Parzellarvermessung beauftragten Geometerinnen und
 Geometer erstellen einen Übergangskataster; Form und Inhalt richten sich
 nach dem Ausführungsreglement.
-
 Art. 58
+
 b) Dienstbarkeiten
+
 1 Stellen die Geometerinnen und Geometer fest, dass die auf dem neuen
+
 Plan dargestellten Objekte nicht mit dem Ausübungsort einer Dienstbarkeit,
 die sich wahrscheinlich auf diese Objekte bezieht, übereinstimmen, so
 schlagen sie die Änderung des Ausübungsortes dieser Dienstbarkeit vor.
@@ -1053,20 +1051,22 @@ a) Dokumente
 Geometer auf:
 a) den neuen Plan für das Grundbuch und das Liegenschaftsregister;
 b) den Übergangskataster;
+c) den Inventarplan des zu den öffentlichen Sachen gehörenden Gebietes
+und der öffentlichen Durchgänge;
 21
 
 Amtliche Vermessung – G
 
 214.6.1
 
-c) den Inventarplan des zu den öffentlichen Sachen gehörenden Gebietes
-und der öffentlichen Durchgänge;
 d) allfällige Modifikationsverbale der an den Perimeter angrenzenden
 Liegenschaften.
 2 Das Ausführungsreglement bestimmt, welche zusätzlichen Dokumente bei
 der Auflage zur Verfügung stehen müssen.
 Art. 60
+
 b) Gegenstand
+
 Die Auflage hat zum Gegenstand:
 a) die Übereinstimmung des Inventarplans des zu den öffentlichen Sachen
 gehörenden Gebiets und der öffentlichen Durchgänge mit dem noch
@@ -1084,14 +1084,11 @@ die
 Grundstücksvereinigungen;
 f) die Materialisierung, sofern sie erstellt wurde.
 Art. 61
-
 c) Veröffentlichung
-
-1
-
-Die Auflageakten werden während 30 Tagen in einem Raum der
+1 Die Auflageakten werden während 30 Tagen in einem Raum der
 Gemeindeverwaltung aufgelegt.
 2 Die Veröffentlichung erfolgt durch:
+
 a) Bekanntmachung im Amtsblatt vor der Auflage;
 b) persönliche Mitteilung spätestens in der Woche vor der Auflage an die
 Eigentümerinnen und Eigentümer der im Perimeter gelegenen oder an
@@ -1104,14 +1101,13 @@ direkten Steuern beauftragten Amt 2) ermittelt werden kann, gilt die
 Veröffentlichung im Amtsblatt als Mitteilung.
 4 Die Form und der Inhalt der Mitteilung richten sich nach Artikel 28 VAV.
 1) Heute: Grundbuchämter der Bezirke.
+2) Heute: Kantonale Steuerverwaltung.
 
 22
 
 Amtliche Vermessung – G
 
 214.6.1
-
-2) Heute: Kantonale Steuerverwaltung.
 
 Art. 62
 
@@ -1123,12 +1119,8 @@ Einsprache erheben.
 der Geometerin oder des Geometers gerichtet werden. Sie müssen
 begründet sein.
 Art. 63
-
 b) Erledigung
-
-1
-
-Die Geometerinnen und Geometer versuchen mit der einsprechenden
+1 Die Geometerinnen und Geometer versuchen mit der einsprechenden
 Person und nötigenfalls mit Zustimmung Dritter eine Einigung zu erzielen.
 2 Kommt keine Einigung zustande, so fällen die Geometerinnen und
 Geometer einen Entscheid und teilen diesen samt der Begründung den
@@ -1143,6 +1135,7 @@ a) Grundsatz
 der Rekurskommission für neue Parzellarvermessungen mit Beschwerde
 angefochten werden.
 2 Die Beschwerde muss begründet sein und Rechtsbegehren enthalten.
+
 Art. 65
 
 b) Instruktion
@@ -1152,28 +1145,37 @@ b) Instruktion
 zugestellt. Ist die Beschwerde nicht offensichtlich unzulässig oder
 unbegründet, so wird sie ebenfalls den Personen zugestellt, deren Interessen
 denjenigen des Beschwerdeführers entgegenstehen.
+
 2 Es wird ihnen eine Frist zur Stellungnahme gesetzt.
 3 Die Kommission kann Sachverständige beiziehen.
+
 Art. 66
 c) Vorladung und Nichterscheinen
-1 Unter Vorbehalt der Fälle, in denen die Beschwerde offensichtlich
+Unter Vorbehalt der Fälle, in denen die Beschwerde offensichtlich
 unzulässig oder unbegründet ist, werden die Beschwerdeführerin oder der
 Beschwerdeführer, die Geometerin oder der Geometer, die Betroffenen, die
 zur Stellungnahme aufgefordert worden sind, und allfällige Zeugen
 mindestens 10 Tage vor der Verhandlung mit eingeschriebenem Brief
 vorgeladen.
+
+1
+
 23
 
 Amtliche Vermessung – G
-2
 
 214.6.1
 
-Die Kommission
+Die
+Kommission
 verhandelt
 auch
-in Abwesenheit
+in
+Abwesenheit
 Beschwerdeführerinnen und -führer oder interessierter Drittpersonen.
+
+2
+
 Art. 67
 
 der
@@ -1191,6 +1193,7 @@ darüber zu entscheiden. Der Entscheid kann nicht weitergezogen werden.
 4 Hat die Beschwerde nicht die Bestreitung eines dinglichen Rechtes zum
 Gegenstand und kommt keine Einigung zustande, so fällt die Kommission
 einen Entscheid.
+
 Art. 68
 e) Entscheid
 1 Die Kommission kann mit einem summarisch begründeten Entscheid auf
@@ -1217,15 +1220,15 @@ Art. 70
 
 Technische Genehmigung und Hinterlegung beim Grundbuch
 führenden Amt
+
 Sind die Einsprachen erledigt und die Dokumente geprüft, so:
 a) unterbreitet das Amt diese Dokumente der Direktion zur technischen
 Genehmigung;
-
 24
 
-Amtliche Vermessung – G
-
 214.6.1
+
+Amtliche Vermessung – G
 
 b) holt das Amt die eidgenössische Anerkennung der neuen
 Parzellarvermessung ein;
@@ -1249,16 +1252,27 @@ gesetzt.
 zwischen dem Ende des zweiten Jahres nach der technischen Genehmigung
 und dem Inkraftsetzen der neuen Parzellarvermessung werden vom Staat
 getragen.
+
 5. KAPITEL
 Kosten
 Art. 72
 
 Verteilung zwischen dem Kanton, der Gemeinde und den
 Eigentümerinnen und Eigentümern
+
 1 Der Staat und die Gemeinde tragen ihre eigenen Verwaltungskosten.
-2
-Die übrigen Kosten werden nach Abzug einer allfälligen
+
+Die übrigen Kosten werden nach
 Kostenbeteiligung des Bundes getragen:
+
+2
+
+Abzug
+
+einer
+
+allfälligen
+
 a) zu einem Drittel vom Kanton;
 b) zu einem Drittel von der Gemeinde;
 c) zu einem Drittel von den jeweiligen Eigentümerinnen und Eigentümern
@@ -1283,8 +1297,6 @@ Art. 73
 
 Verteilung auf die Eigentümerinnen und Eigentümern
 
-1
-
 Die von den Eigentümerinnen und Eigentümern zu tragenden Kosten
 werden im Verhältnis zur Anzahl der Eigentümer, der Grundstücke, der
 Flächen und der Gebäude gemäss dem im Ausführungsreglement
@@ -1296,6 +1308,8 @@ werden durch die Anwendung von Gewichtungsfaktoren berücksichtigt.
 sind die von den Eigentümerinnen und Eigentümern zu tragenden Kosten in
 der Regel in denjenigen der Zusammenlegung inbegriffen und werden
 gemäss den von der Körperschaft beschlossenen Kriterien verteilt.
+1
+
 Art. 74
 
 Bezug
@@ -1313,9 +1327,12 @@ Eröffnung der Abrechnung bei der Direktion schriftlich Einsprache
 erheben; die Direktion entscheidet unter Vorbehalt der Beschwerde an das
 Kantonsgericht.
 Art. 75
+
 b) Wirkungen
+
 1…
 2 Die Rechnung ist innert 30 Tagen zu bezahlen. Nach Ablauf dieser Frist
+
 wird ein Verzugszins geschuldet, dessen Satz dem Satz nach Artikel 207
 Abs. 3 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern
 entspricht. Die Inkassokosten gehen ebenfalls zu Lasten der Schuldnerin
@@ -1327,14 +1344,14 @@ Amtliche Vermessung – G
 
 214.6.1
 
-3
-
 Die Forderungen werden durch ein gesetzliches Grundpfandrecht
-sichergestellt (Art. 324 EGZGB).
+sichergestellt (Art. 73 EGZGB).
 4 Die Einsprache und die Beschwerde schieben die Fälligkeit der
 Forderung, jedoch nicht den Lauf des Verzugzinses auf; der Entscheid kann
 auch zu Ungunsten der Beschwerdeführerin oder des Beschwerdeführers
 geändert werden.
+3
+
 3. TITEL
 Unterhalt
 1. KAPITEL
@@ -1343,8 +1360,6 @@ Bezeichnung und Befugnisse der Aufbewahrungsgeometerinnen und
 Art. 76
 
 Grundsatz
-
-1
 
 Jede Gemeinde bezeichnet nach Anhören des Amtes eine amtliche
 Geometerin oder einen amtlichen Geometer, die oder der die Dokumente
@@ -1365,13 +1380,11 @@ die Aufbewahrungsgeometerin oder den Aufbewahrungsgeometer.
 3 Das Amt führt die Liste der Aufbewahrungsgeometerinnen und
 Aufbewahrungsgeometer nach und veröffentlicht diese im Staatskalender.
 Im Übrigen gilt die Gesetzgebung über den Datenschutz.
-Art. 77
-
-Vereinbarung
-
 1
 
-Die Beziehungen zwischen der Aufbewahrungsgeometerin oder dem
+Art. 77
+Vereinbarung
+1 Die Beziehungen zwischen der Aufbewahrungsgeometerin oder dem
 Aufbewahrungsgeometer und dem Staat als Eigentümer des
 Vermessungswerkes werden durch eine öffentlich-rechtliche Vereinbarung
 zwischen
@@ -1387,16 +1400,12 @@ Amtliche Vermessung – G
 
 214.6.1
 
-2
-
 Die Vereinbarung ist erneuerbar und kann mit Auflagen verbunden
 werden.
+2
+
 Art. 78
-
 Änderungen
-
-1
-
 Die Zuteilung der Aufbewahrung der Dokumente wird neu geregelt,
 wenn:
 a) eine Aufbewahrungsgeometerin oder ein Aufbewahrungsgeometer die
@@ -1406,12 +1415,17 @@ Aufbewahrungsgeometerin oder einem Aufbewahrungsgeometer im
 Falle der Verletzung von Artikel 79 Abs. 1 entzogen werden muss;
 c) eine Geometerin oder Geometer darauf verzichtet, die Dokumente einer
 Gemeinde aufzubewahren;
+1
+
 d) die betroffene Gemeinde dies nach Anhören des Amtes beschliesst.
 2 Das Amt ergreift provisorische Massnahmen, ohne damit den Entscheid
 über die endgültige Änderung der Zuteilung vorwegzunehmen.
 Art. 79
+
 Büroeinrichtung und Übergabe der Dokumente
+
 1 Die Aufbewahrungsgeometerinnen und -geometer ergänzen wenn nötig
+
 innerhalb eines Jahres nach ihrer Bezeichnung die Einrichtung ihres Büros;
 andernfalls wird ihnen die Aufbewahrung der Dokumente einer oder
 mehrerer Gemeinden entzogen.
@@ -1463,12 +1477,10 @@ patentierten Geometer erstellt wurde.
 3 Die Geometerinnen und Geometer bescheinigen, dass sie das Verbal nach
 dem Willen der betroffenen Eigentümerinnen und Eigentümer erstellt
 haben. Diese anerkennen das Verbal mit ihrer Unterschrift.
+
 Art. 82
-
 b) Löschung oder Änderung von Rechten
-
 1 Die Geometerinnen und Geometer schlagen den Eigentümerinnen oder
-
 den Eigentümern der geänderten oder neu gebildeten Liegenschaften vor,
 anzugeben, welche Eintragungen übertragen und welche gelöscht werden
 müssen (Art. 974a Abs. 2 ZGB).
@@ -1514,23 +1526,20 @@ der Kosten für die Materialisierung und die spätere Einmessung gesichert
 ist.
 4 Sobald die Umstände es erlauben, bringt die Geometerin oder der
 Geometer die Grenzzeichen von Amtes wegen an.
+
 Art. 85
-
 b) Projektmutation
-
-1
-
 Die Geometerinnen und Geometer können das Verbal anhand eines
 Projektes erstellen, wenn die genaue Lage einer Grenze mit den Grenzen
 des geplanten Baus übereinstimmen muss.
 2 Sie vermerken dies auf dem Verbal und beantragen dem Grundbuch
+führenden
+Amt 1),
 eine
 diesbezügliche
 Bemerkung
 in
 der
-führenden
-Amt 1),
 Liegenschaftsbeschreibung des Grundbuches anzubringen.
 3 Die Bauabsteckung wird unter der Kontrolle der Geometerinnen und
 Geometers vorgenommen.
@@ -1543,6 +1552,8 @@ Zivilgericht.
 6 Die Geometerinnen und Geometer verlangen von Amts wegen die
 Löschung der Bemerkung, wenn die Lage der Grenze mit den Grenzen des
 Baus übereinstimmt und wenn eine Einigung der betroffenen
+1
+
 30
 
 Amtliche Vermessung – G
@@ -1556,8 +1567,9 @@ Artikel 84 Abs. 3 und 4 ist anwendbar.
 2. ABSCHNITT
 Gebäude
 Art. 86
+
 Gebäudeverbal
-1
+
 Anlässlich
 der
 Gebäudeschatzungen
@@ -1572,15 +1584,21 @@ Kataster zu erstellen oder das Gebäude zu löschen. Fehlt eine solche
 Bezeichnung oder trifft ein Fall nach Artikel 80 zu, so beauftragt es die
 Aufbewahrungsgeometerin oder den Aufbewahrungsgeometer mit diesen
 Arbeiten.
+1
+
 3 Die Geometerinnen und Geometer erstellen ein Gebäudeverbal.
 4 Hat das Amt Kenntnis von einem Bau, einer Änderung oder von einem
+
 Abbruch, die nicht katastriert wurden, so kann es die Erstellung eines
 Gebäudeverbals anordnen und gegebenenfalls bei der Kantonalen
 Gebäudeversicherung die Informationen nach Artikel 87 Abs. 4 und 5
 anfordern.
 Art. 87
+
 Kosten
+
 1 Der Staatsrat erlässt einen Tarif über die Kosten für die Katastererstellung
+
 der Gebäude.
 2 Diese Kosten berechnen sich nach dem Wert des Gebäudes. Für die Werte
 innerhalb einer Tranche von je 100 000 Franken ist der Betrag gleich.
@@ -1603,15 +1621,12 @@ Amtliche Vermessung – G
 patentierte Geometerin oder der patentierte Geometer die Katastererstellung
 vornimmt.
 Art. 88
-
 Bezug
-
-1
-
-Das Amt stellt die Kostenrechnung den Gebäudeeigentümerinnen und
+1 Das Amt stellt die Kostenrechnung den Gebäudeeigentümerinnen und
 -eigentümern zu.
 2 Die Artikel 74 und 75 sind sinngemäss anwendbar.
 3 Das Recht, eine Kostenrechnung aufzustellen, verjährt 5 Jahre nach der
+
 Erstellung des Gebäudeverbals; es verjährt auf alle Fälle 10 Jahre nach
 Beendigung der Bau- oder Umbauarbeiten.
 4 Die Forderung für die Kosten der Katasteraufnahme verjährt 5 Jahre,
@@ -1621,8 +1636,6 @@ Weitere Vermessungselemente
 Art. 89
 
 Änderungen
-
-1
 
 Die folgenden Organe beauftragen patentierte Geometerinnen und
 Geometer
@@ -1647,27 +1660,34 @@ Katastererstellung der Änderungen von Amtes wegen vor, wenn sie ein
 Mutations- oder Gebäudeverbal erstellen und auf den vom Verbal
 betroffenen Grundstücken Änderungen in der Umgebung des Objekts
 feststellen, das Gegenstand der Mutation ist.
+1
+
 Art. 90
 Kosten
-1 Die Kosten für die Katastererstellung der Änderungen werden von
+Die Kosten für die Katastererstellung der Änderungen werden von
 derjenigen Person getragen, die sie verlangt hat; werden
 Katastererstellungen von Amtes wegen vorgenommen, so werden die
 Kosten, sofern nichts anderes vereinbart wurde, von den betroffenen
 Eigentümerinnen und Eigentümern getragen.
+
+1
+
 32
 
 Amtliche Vermessung – G
 
 214.6.1
 
-2
-
 Bei Änderungen infolge privater Arbeiten, für die eine Bewilligung
 erforderlich ist, kann sich die Gemeinde die Kosten für die
 Katastererstellung von der Person, die die Bewilligung einholen musste,
 zurückerstatten lassen.
+2
+
 Art. 91
+
 Periodische Nachführung
+
 1 Der Staatsrat ordnet die Ausführung der periodischen Nachführung an.
 2 Die Kosten der periodischen Nachführung gehen nach Abzug eines
 allfälligen Bundesbeitrags zu Lasten des Staates.
@@ -1675,6 +1695,7 @@ allfälligen Bundesbeitrags zu Lasten des Staates.
 Änderungen infolge privater, der Bewilligung unterstehender Arbeiten
 hätten aufgenommen werden sollen, werden jedoch der Gemeinde
 auferlegt.
+
 4. ABSCHNITT
 Nachführung der Dokumente
 Art. 92
@@ -1684,9 +1705,7 @@ Verbals.
 1) Heute: Grundbuchämter der Bezirke.
 
 Art. 93
-
 Nachführungsbestimmung
-
 Sofern nicht eine laufende Nachführung gemacht wird, ordnet das Amt
 mindestens einmal pro Jahr die Nachführung der Pläne für das Grundbuch
 und der Gemeindepläne an.
@@ -1701,8 +1720,11 @@ seiner Erstellung im Grundbuch eingetragen wird.
 wieder zu entfernen und Änderungen in den Vermessungsdokumenten zu
 annullieren.
 3 Die Kosten trägt diejenige Person, die das Verbal bestellt hat.
-4 In begründeten Fällen kann das Amt die Frist um höchstens 3 Jahre
+
+In begründeten Fällen kann das Amt die Frist um höchstens 3 Jahre
 verlängern.
+
+4
 
 33
 
@@ -1713,11 +1735,15 @@ Amtliche Vermessung – G
 5. ABSCHNITT
 Berichtigungen
 Art. 95
+
 Grundsatz
+
 1 Stellen die patentierten Geometerinnen und Geometer einen Fehler in den
+
 Dokumenten der amtlichen Vermessung fest, so setzen sie das Amt davon
 in Kenntnis.
 2 Das Amt sorgt dafür, dass der Fehler behoben wird.
+
 Art. 96
 Grenzen
 1 Bezieht sich die Berichtigung auf die Grenze einer Liegenschaft oder
@@ -1729,11 +1755,8 @@ Entscheid herbeizuführen, mit dem die Berichtigung angeordnet wird.
 3 Zuständige Richterin oder zuständiger Richter ist die Präsidentin oder der
 Präsident des Bezirksgerichtes.
 Art. 97
-
 Andere Elemente
-
 1 Betrifft die Berichtigung andere Elemente der amtlichen Vermessung, so
-
 wird sie von Amtes wegen durchgeführt.
 2 Ändert die Berichtigung die Liegenschaftsbeschreibung, so wird das
 Grundbuch führende Amt 1) davon in Kenntnis gesetzt.
@@ -1746,13 +1769,12 @@ Art. 98
 
 Kosten
 
-1
-
 Führt die Urheberin oder der Urheber eines Fehlers die Berichtigung
 durch, trägt sie oder er allein die Kosten.
 2 In den übrigen Fällen trägt der Staat die Kosten der Berichtigung.
 Vorbehalten bleibt das Rückgriffsrecht gegen die Urheberin oder den
 Urheber.
+1
 
 34
 
@@ -1776,17 +1798,18 @@ a) Bewirtschaftungs- oder Bauarbeiten ausführen, die diese Punkte
 gefährden, oder
 b) feststellen, dass diese Punkte entfernt, versetzt oder beschädigt worden
 sind.
+
 2. ABSCHNITT
 Grenzzeichen
-Art. 100 Grundsatz
+Art. 100
+
+Grundsatz
+
 Die Eigentümerinnen und Eigentümer müssen die Grenzzeichen ihrer
 Grundstücke in gutem Zustand erhalten. Das Gleiche gilt für den Staat, die
 Gemeinden, die öffentlich-rechtlichen Anstalten und konzessionierten
 Unternehmen, wenn sie Arbeiten auf fremdem Grund ausführen.
-Art. 101
-
-Wiederherstellung
-
+Art. 101 Wiederherstellung
 Die Geometerinnen und Geometer stellen die Grenzzeichen wieder her,
 wenn sie damit beauftragt werden; sie tun dies von Amts wegen, wenn sich
 dies für die Erstellung eines Mutationsverbales als nötig erweist.
@@ -1799,8 +1822,12 @@ Amtliche Vermessung – G
 
 3. ABSCHNITT
 Erneuerung
-Art. 102 Grundsatz
+Art. 102
+
+Grundsatz
+
 1 Eine Erneuerung im Sinne von Artikel 18 Abs. 2 VAV und der Artikel 37
+
 ff. TVAV kann vom Staatsrat oder von den Gemeinden angeordnet werden.
 2 Sind die Rechte der Grundeigentümerinnen und Grundeigentümer
 betroffen, so gelten für die Auflage und das Inkrafttreten die
@@ -1809,8 +1836,6 @@ Genehmigung vom Amt erteilt.
 Art. 103
 
 Vom Kanton beschlossene Erneuerung
-
-1
 
 Genügen die Daten der Parzellarvermessung den Anforderungen des
 Bundes oder des Kantons nicht mehr, so kann der Staatsrat die Erneuerung
@@ -1821,13 +1846,10 @@ getragen.
 3 Sofern nichts anderes vereinbart wurde, wird der Beitrag der Gemeinde in
 vier jährlichen Raten fakturiert, wobei die erste Rate im Jahr nach dem
 Abschluss des Vertrages für die Erneuerung fällig ist.
-Art. 104
-
-Von den Gemeinden beschlossene Erneuerungen
-
 1
 
-Mit der Zustimmung des Staatsrates können die Gemeinden eine
+Art. 104 Von den Gemeinden beschlossene Erneuerungen
+1 Mit der Zustimmung des Staatsrates können die Gemeinden eine
 Erneuerung beschliessen, wenn sie die vom Bund nicht gedeckten Kosten
 übernehmen.
 2 Der Staatsrat kann ihnen einen Beitrag gewähren, der jedoch nach Abzug
@@ -1837,10 +1859,13 @@ darf.
 Provisorische Numerisierung
 Art. 105
 1 Die provisorische Numerisierung im Sinne von Artikel 56 Abs. 2 VAV
+
 und der Artikel 89 ff. TVAV wird vom Staatsrat angeordnet.
-2 Nach Abzug eines allfälligen Bundesbeitrags werden die Kosten einer
+werden die Kosten einer
 provisorischen Numerisierung zu einem Viertel vom Staat und zu drei
 Vierteln von der betreffenden Gemeinde getragen.
+
+2 Nach Abzug eines allfälligen Bundesbeitrags
 
 36
 
@@ -1854,7 +1879,9 @@ Amtliche Vermessung – G
 Öffentlichkeit der Dokumente – Abgabe von Auszügen und
 Auswertungen der amtlichen Vermessung
 Art. 106
-1 Nur das Amt und die amtlichen Geometerinnen und Geometer dürfen
+1 Nur das
+
+Amt und die amtlichen Geometerinnen und Geometer dürfen
 Auszüge und Auswertungen der amtlichen Vermessung abgeben.
 2 Das Reglement definiert den direkten Zugriff mit Computer zu den Daten
 der amtlichen Vermessung. Benützen Gemeinden diese Daten für ihre
@@ -1897,15 +1924,10 @@ Berechtigten aufgenommen.
 
 Amtliche Vermessung – G
 
-Art. 108
-
 214.6.1
 
-Kantonale Vermessungen
-
-1
-
-Besteht in einer Gemeinde nur der kantonale Kataster, der vor dem
+Art. 108 Kantonale Vermessungen
+1 Besteht in einer Gemeinde nur der kantonale Kataster, der vor dem
 Inkrafttreten des Zivilgesetzbuches erstellt wurde, so gilt der Plan, der auf
 dem Grundbuch führenden Amt 1) hinterlegt ist, provisorisch als
 Katasterplan.
@@ -1921,10 +1943,7 @@ kommen in den Genuss einer zusätzlichen kantonalen Beteiligung, die 45 %
 des Gesamtbetrages des Unternehmens entspricht.
 2 Diese Arbeiten müssen vor dem 31. Dezember 2011 beginnen.
 
-Art. 109
-
-In Ausführung begriffene neue Parzellarvermessungen
-
+Art. 109 In Ausführung begriffene neue Parzellarvermessungen
 Die neuen Parzellarvermessungen, für die eine Generalrevision der
 Grenzen gemacht wurde oder zum Zeitpunkt des Inkrafttretens des
 Gesetzes gemacht wird, werden nach der alten Gesetzgebung ausgeführt.
@@ -1939,6 +1958,7 @@ Inkrafttreten dieses Gesetzes einen entsprechenden Antrag stellen. Dabei
 muss nachgewiesen werden, dass alle Bedingungen für die Erteilung erfüllt
 sind.
 2 Die erhobene Gebühr beträgt pauschal 100 Franken.
+
 Art. 111
 
 Kosten für die Katasteraufnahme der Gebäude
@@ -1947,7 +1967,10 @@ Für die Kosten der Katasteraufnahme der Gebäude gilt der Tarif, der zum
 Zeitpunkt der Anordnung der Arbeiten durch das Amt in Kraft ist.
 2. KAPITEL
 Schlussbestimmungen
-Art. 112 Aufhebung bisherigen Rechts
+Art. 112
+
+Aufhebung bisherigen Rechts
+
 Das Gesetz vom 2. Februar 1988 über die Katastervermessung (SGF
 214.6.1) wird aufgehoben.
 
@@ -1972,10 +1995,7 @@ Das Einführungsgesetz vom 22. November 1911 zum Schweizerischen
 Zivilgesetzbuch für den Kanton Freiburg (SGF 210.1) wird wie folgt
 geändert:
 …
-Art. 115
-
-c) Raumplanungs- und Baugesetz
-
+Art. 115 c) Raumplanungs- und Baugesetz
 Das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1) wird wie
 folgt geändert:
 …
@@ -2017,7 +2037,9 @@ Inkrafttreten
 
 1 Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. 1)
 2 Er kann die für die Genehmigung der Bundesbehörden gegebenenfalls
+
 erforderlichen Änderungen vornehmen.
+
 1) Datum des Inkrafttretens: 1. Februar 2004 (StRB 6.1.2004).
 
 Genehmigung
