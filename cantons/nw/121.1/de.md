@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "121.1"
 title: "Gesetz über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/68408/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/68410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13343"
 format: "pdf"
 ---
 
-121.1 Gesetz über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts
-(Bürgerrechtsgesetz)
+121.1 Gesetz Über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts (Kantonales
+Bürgerrechtsgesetz, kBüG) 9
 vom 27. April 1969 1
 Die Landsgemeinde,
 gestützt auf Art. 12 der Kantonsverfassung,
@@ -33,16 +33,17 @@ Kantonales Recht
 1 Das im Kanton ausgesetzte Kind unbekannter Abstammung erwirbt zum Kantonsbürgerrecht das
 Gemeindebürgerrecht der Gemeinde, in der es ausgesetzt wurde.
 2 Die so erworbenen Bürgerrechte erlöschen, wenn die Abstammung des Kindes festgestellt wird, sofern es noch
-unmündig ist und nicht staatenlos wird.
+
+minderjährig ist und nicht staatenlos wird. 9
 3 Die Feststellung des Bürgerrechts erfolgt durch den Regierungsrat.
 
 Art. 3
 
-... 3
+… 3
 
 Art. 4
 
-... 4
+… 4
 
 Art. 5
 
@@ -72,34 +73,34 @@ Rechte und Pflichten der Eingebürgerten
 Die Einbürgerung begründet alle Rechte und Pflichten eines Bürgers des Bundes, des Kantons und der Gemeinde.
 Art. 7
 
-... 5
+… 5
 
 Art. 8
 
-Einbezug der Kinder 7
+Einbezug der Kinder 9
 
-1 Kinder, die im Zeitpunkt des Einbürgerungsbeschlusses gemäss Art. 20 unmündig sind, werden in der Regel
+1 Kinder, die im Zeitpunkt des Einbürgerungsbeschlusses gemäss Art. 20 minderjährig sind, werden in der Regel
 zusammen mit dem Vater oder der Mutter eingebürgert, sofern sie unter deren elterlichen Sorge stehen.
-2 Mit Einwilligung der Inhaberin oder des Inhabers der elterlichen Sorge können unmündige Kinder in die Einbürgerung
-des andern Elternteils einbezogen werden; mit der vorangehenden Zustimmung der vormundschaftlichen Behörden
-gemäss Art. 421 und 422 ZGB 6 können mit den Eltern auch Kinder eingebürgert werden, die nicht unter deren
-elterlichen Sorge stehen.
+2 Mit Zustimmung der Inhaberin oder des Inhabers der elterlichen Sorge können minderjährige Kinder in die
+Einbürgerung des andern Elternteils einbezogen werden.
+3 Mit Zustimmung ihrer gesetzlichen Vertretung können auch Kinder, die nicht unter elterlicher Sorge stehen, mit ihren
+Eltern eingebürgert werden.
 
 Art. 9
 
-Unmündige und Entmündigte 7
+Minderjährige und umfassend verbeiständete Personen 9
 
-1 Unmündige und Entmündigte können das Gesuch um selbstständige Einbürgerung nur durch ihre gesetzliche
-Vertretung einreichen; über 16 Jahre alte gesuchstellende Personen haben zudem ihren eigenen Willen auf Erwerb des
+1 Minderjährige und umfassend verbeiständete Personen können das Gesuch um selbständige Einbürgerung nur
 
-Bürgerrechts schriftlich zu erklären.
-2 Die Einbürgerung bevormundeter Personen bedarf ausserdem der vorangehenden Zustimmung der
-vormundschaftlichen Behörden.
+durch ihre gesetzliche Vertretung einreichen; über 16 Jahre alte gesuchstellende Personen haben zudem ihren eigenen
+Willen auf Erwerb des Bürgerrechts schriftlich zu erklären.
+2 Die Einbürgerung umfassend verbeiständeter Personen bedarf ausserdem der vorangehenden Zustimmung der
+Kindes- und Erwachsenenschutzbehörde.
 
 Art. 10
 2.
 
-... 7
+… 7
 
 Voraussetzungen
 
@@ -169,7 +170,7 @@ Art. 14
 
 Doppel-Bürgerrecht
 
-1 ... 5
+1… 5
 2 Die Erteilung des Kantons- und Gemeindebürgerrechts an Bürger anderer Kantone oder eines weiteren
 Gemeindebürgerrechts an Kantonsbürger darf nur erfolgen, wenn dadurch die Bürgerrechte von höchstens zwei
 Kantonen und höchstens zwei Gemeinden erlangt beziehungsweise die weitern Bürgerrechte aufgegeben werden.
@@ -194,7 +195,7 @@ Nichtigerklärung 5
 
 1 Der Regierungsrat kann eine Einbürgerung binnen fünf Jahren nichtig erklären, wenn sie durch falsche Angaben oder
 Verheimlichungen erheblicher Tatsachen erschlichen worden ist.
-2 ... 7
+2… 7
 
 Art. 17
 
@@ -220,17 +221,17 @@ Gemeindebürgerrecht 7
 
 Art. 18
 
-Zuständigkeit 7
+Zuständigkeit 9
 
 Über die Erteilung beziehungsweise die Zusicherung des Gemeindebürgerrechtes entscheidet:
 1.
 
-der Gemeinderat bei Gesuchen von Schweizer Bürgerinnen und Bürgern sowie unmündigen Ausländerinnen und
+der Gemeinderat bei Gesuchen von Schweizer Bürgerinnen und Bürgern sowie minderjährigen Ausländerinnen und
 Ausländern;
 
 2.
 
-die Gemeindeversammlung in einer Urnenabstimmung bei Gesuchen von mündigen Ausländerinnen und
+die Gemeindeversammlung in einer Urnenabstimmung bei Gesuchen von volljährigen Ausländerinnen und
 Ausländern.
 
 c)
@@ -277,22 +278,22 @@ Einsprache erheben.
 
 Art. 20
 
-Zuständigkeit
+Zuständigkeit 9
 
 Über die Erteilung des Kantonsbürgerrechtes entscheidet:
 1.
 
-die Direktion auf Antrag des Amtes bei Gesuchen von Schweizer Bürgerinnen und Bürgern sowie unmündigen
+die Direktion auf Antrag des Amtes bei Gesuchen von Schweizer Bürgerinnen und Bürgern sowie minderjährigen
 Ausländerinnen und Ausländern;
 
 2.
 
-der Landrat auf Antrag des Regierungsrates bei Gesuchen von mündigen Ausländerinnen und Ausländern.
+der Landrat auf Antrag des Regierungsrates bei Gesuchen von volljährigen Ausländerinnen und Ausländern.
 
-Art. 21 -22a
+Art. 21 –22a
 III.
 
-... 7
+… 7
 
 ENTLASSUNG UND ENTZUG
 
@@ -318,26 +319,24 @@ Nidwaldnergemeinde verzichten wollen, können vom Gemeinderat schriftlich die En
 
 Art. 25
 
-... 5
+… 5
 
 Art. 26
 
-Einbezug der Kinder
+Einbezug der Kinder 9
 
-1 Die Entlassung aus dem Kantons- und Gemeindebürgerrecht erstreckt sich auf die unmündigen Kinder des
-Verzichtenden, sofern sie unter seiner elterlichen Gewalt stehen; Kinder über 16 Jahre werden nur in die Entlassung
-einbezogen, wenn sie schriftlich zustimmen.
-2 Für den Einbezug von nicht unter der elterlichen Gewalt des Verzichtenden stehenden Kindern ist die Zustimmung
-ihres gesetzlichen Vertreters und, wenn sie bevormundet sind, der vormundschaftlichen Behörden erforderlich.
-3 ... 3
+1 Die Entlassung aus dem Kantons- und Gemeindebürgerrecht erstreckt sich auf die minderjährigen Kinder der oder
+des Verzichtenden, sofern sie unter ihrer oder seiner elterlichen Sorge stehen; Kinder über 16 Jahre werden nur in die
+Entlassung einbezogen, wenn sie schriftlich zustimmen.
+2 Für den Einbezug von nicht unter der elterlichen Sorge der oder des Verzichtenden stehenden Kindern ist die
+Zustimmung ihrer gesetzlichen Vertretung erforderlich.
 
 Art. 27
 
-Unmündige und Bevormundete
+Minderjährige und umfassend verbeiständete Personen 9
 
-1 Unmündige können nur mit vorangehender Zustimmung ihres gesetzlichen Vertreters aus dem Kantons- und
-Gemeindebürgerrecht entlassen werden.
-2 Bevormundete können nur mit vorangehender Zustimmung der vormundschaftlichen Behörden aus dem Kantonsund Gemeindebürgerrecht entlassen werden.
+1 Minderjährige und umfassend verbeiständete Personen können mit Zustimmung ihrer gesetzlichen Vertretung aus
+dem Kantons- und Gemeindebürgerrecht entlassen werden.
 
 Art. 28
 
@@ -364,10 +363,10 @@ V.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 
-Art. 30 -31
+Art. 30 –31
 Art. 32
 
-... 3
+… 3
 
 Hängige Gesuche
 
@@ -390,6 +389,7 @@ Einbürgerungstaxen 7
 
 Die vor dem Inkrafttreten der Änderung vom 15. Februar 2006 entrichteten Einbürgerungstaxen werden nicht
 zurückerstattet.
+
 Vollzug 7
 
 Art. 35
@@ -437,3 +437,7 @@ Fassung gemäss Landratsbeschluss vom 15. Februar 2006, A 2006, 238, 666; in Kra
 8
 
 Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+9
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
