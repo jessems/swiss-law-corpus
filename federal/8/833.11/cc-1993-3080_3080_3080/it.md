@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione militare
 833.11
 
 (OAM)
-del 10 novembre 1993 (Stato 1° gennaio 2011)
+del 10 novembre 1993 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -588,9 +588,9 @@ giornaliera e in caso di rendita di invalidità
 
 1 L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capo-
 
-verso 4 della legge necessario per determinare l’indennità giornaliera, e secondo
+verso 4 della legge necessario per determinare l’indennità giornaliera e, secondo
 l’articolo 40 capoverso 3 della legge, per determinare la rendita d’invalidità
-ammonta a 146 206 franchi.45
+ammonta a 149 423 franchi.45
 2 Il guadagno il cui importo supera il guadagno massimo assicurato non è preso in
 
 considerazione. È fatta salva la determinazione del grado dell’incapacità al lavoro
@@ -622,8 +622,8 @@ perdite e le riserve. Se il reddito netto, segnatamente nella fase di costituzio
 RS 832.10
 Nuovo testo giusta il n. 5 dell’all. all’O del 27 giu. 1995 sull’assicurazione militare,
 in vigore dal 1° gen. 1996 (RU 1995 3867).
-Nuovo testo giusta l’art. 5 dell'O AM del 17 nov. 2010 concernente l’adeguamento,
-in vigore dal 1° gen. 2011 (RU 2010 5527).
+Nuovo testo giusta l’art. 5 dell’O AM del 30 nov. 2012 concernente l’adeguamento,
+in vigore dal 1° gen. 2013 (RU 2012 7167).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3937).
 
@@ -880,7 +880,7 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 (RU 2002 3937).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3883).
-Nuovo testo giusta l’art. 7 dell'O AM del 29 ott. 2008 concernente l’adeguamento,
+Nuovo testo giusta l’art. 7 dell’O AM del 29 ott. 2008 concernente l’adeguamento,
 in vigore dal 1° gen. 2009 (RU 2008 5193).
 
 833.11
