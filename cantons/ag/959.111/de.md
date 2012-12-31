@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "959.111"
 title: "Verordnung über Lotterien und gewerbsmässige Wetten"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/959.111/versions/612/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/959.111/versions/1652/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1130"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Lotterien und gewerbsmässige Wetten \*
 
 (Lotterieverordnung)
 
-Vom 27.09.1976 (Stand 01.01.2009)
+Vom 27.09.1976 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -51,11 +51,11 @@ beschliesst:
 
 <sup>2</sup> Die Bewilligungsbehörde kann weitere zweckdienliche Auskünfte verlangen.
 
-###### § 4 Bewilligungsbehörden; zulässige Plansumme
+###### § 4 Bewilligungsbehörde \*
 
-<sup>1</sup> Den Bezirksämtern obliegt die Erteilung von Bewilligungen für Lotterieveranstaltungen in ihren Bezirken mit einer Plansumme bis zu Fr. 20'000.– pro veranstaltende Organisation und Kalenderjahr.
+<sup>1</sup> Das Departement Finanzen und Ressourcen ist zuständig für die Erteilung von Bewilligungen für Lotterien des kantonalen Rechts. \*
 
-<sup>2</sup> Die Erteilung von Bewilligungen für Lotterien mit einer Plansumme von mehr als Fr. 20'000.– oder an Organisationen mit Mitgliedern aus dem ganzen Kanton oder aus dem Kanton Aargau und andern Kantonen ist Sache des Departements Finanzen und Ressourcen. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Lottos mit einer Plansumme von mehr als Fr. 20'000.– können nur bewilligt werden, wenn mindestens 40 % der Plansumme direkt einem wohltätigen Zweck oder einem von Staat oder Gemeinde subventionierten Unternehmen zugutekommen.
 
@@ -68,7 +68,7 @@ beschliesst:
 - c) \* …
 - d) wenn für den gleichen Anlass bereits eine Lotterie bewilligt worden ist.
 
-<sup>2</sup> Gegen den Entscheid des Bezirksamts bzw. des Departements Finanzen und Ressourcen kann innert 30 Tagen seit der Zustellung schriftlich und begründet beim Regierungsrat Beschwerde geführt werden. \*
+<sup>2</sup> Gegen den Entscheid des Departements Finanzen und Ressourcen kann innert 30 Tagen seit der Zustellung schriftlich und begründet beim Regierungsrat Beschwerde geführt werden. \*
 
 ###### § 6 Bewilligungsgebühr; Ausfall der Lotterie
 
@@ -120,7 +120,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufsicht über das Lotteriewesen fällt in den Zuständigkeitsbereich des Departements Finanzen und Ressourcen.
 
-<sup>2</sup> Die Überwachung der einzelnen Lotterieveranstaltungen obliegt dem zuständigen Bezirksamt und in dessen Auftrag den Organen der Kantonspolizei. Es erhält eine Kopie der vom Departement Finanzen und Ressourcen erteilten Bewilligungen.
+<sup>2</sup> Die Überwachung der einzelnen Lotterieveranstaltungen obliegt den Organen der Kantonspolizei. Die Kantonspolizei erhält eine Kopie der erteilten Bewilligungen. \*
 
 # 2. Lotterien des eidgenössischen Rechts
 
@@ -179,7 +179,7 @@ beschliesst:
 
 ###### § 21 \* Überwachung
 
-<sup>1</sup> Die Überwachung der Lotterien ist Sache des Departements Finanzen und Ressourcen, welches zu diesem Zwecke die Bezirksämter und Organe der Kantonspolizei in Anspruch nehmen darf.
+<sup>1</sup> Die Überwachung der Lotterien ist Sache des Departements Finanzen und Ressourcen, das zu diesem Zweck die Organe der Kantonspolizei in Anspruch nehmen darf. \*
 
 <sup>2</sup> … \*
 
@@ -316,6 +316,12 @@ Bd. 9 S. 330
 | 26.03.2008 | 23.06.2008 | § 29 | aufgehoben | 2008 S. 114 |
 | 26.03.2008 | 23.06.2008 | § 30 | aufgehoben | 2008 S. 114 |
 | 21.05.2008 | 01.01.2009 | § 5 Abs. 2 | geändert | 2008 S. 475 |
+| 29.08.2012 | 01.01.2013 | § 4 | Titel geändert | 2012/6-12 |
+| 29.08.2012 | 01.01.2013 | § 4 Abs. 1 | geändert | 2012/6-12 |
+| 29.08.2012 | 01.01.2013 | § 4 Abs. 2 | aufgehoben | 2012/6-12 |
+| 29.08.2012 | 01.01.2013 | § 5 Abs. 2 | geändert | 2012/6-12 |
+| 29.08.2012 | 01.01.2013 | § 10 Abs. 2 | geändert | 2012/6-12 |
+| 29.08.2012 | 01.01.2013 | § 21 Abs. 1 | geändert | 2012/6-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -324,13 +330,18 @@ Bd. 9 S. 330
 | Erlass | 27.09.1976 | 01.11.1976 | Erstfassung | Bd. 9 S. 330 |
 | Erlasstitel | 26.03.2008 | 23.06.2008 | geändert | 2008 S. 114 |
 | § 1 Abs. 3 | 26.03.2008 | 23.06.2008 | eingefügt | 2008 S. 114 |
+| § 4 | 29.08.2012 | 01.01.2013 | Titel geändert | 2012/6-12 |
+| § 4 Abs. 1 | 29.08.2012 | 01.01.2013 | geändert | 2012/6-12 |
 | § 4 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 457 |
+| § 4 Abs. 2 | 29.08.2012 | 01.01.2013 | aufgehoben | 2012/6-12 |
 | § 5 Abs. 1, lit. c) | 26.03.2008 | 23.06.2008 | aufgehoben | 2008 S. 114 |
 | § 5 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 475 |
+| § 5 Abs. 2 | 29.08.2012 | 01.01.2013 | geändert | 2012/6-12 |
 | § 6 Abs. 1 | 26.03.2008 | 23.06.2008 | geändert | 2008 S. 114 |
 | § 7 Abs. 3 | 26.03.2008 | 23.06.2008 | geändert | 2008 S. 114 |
 | § 9 Abs. 1 | 26.03.2008 | 23.06.2008 | geändert | 2008 S. 114 |
 | § 10 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 457 |
+| § 10 Abs. 2 | 29.08.2012 | 01.01.2013 | geändert | 2012/6-12 |
 | § 13 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 457 |
 | § 13 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 457 |
 | § 14 Abs. 1 | 26.03.2008 | 23.06.2008 | geändert | 2008 S. 114 |
@@ -342,6 +353,7 @@ Bd. 9 S. 330
 | § 19 | 26.03.2008 | 23.06.2008 | aufgehoben | 2008 S. 114 |
 | § 20 | 26.03.2008 | 23.06.2008 | aufgehoben | 2008 S. 114 |
 | § 21 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 458 |
+| § 21 Abs. 1 | 29.08.2012 | 01.01.2013 | geändert | 2012/6-12 |
 | § 21 Abs. 2 | 26.03.2008 | 23.06.2008 | aufgehoben | 2008 S. 114 |
 | § 21 Abs. 3 | 26.03.2008 | 23.06.2008 | aufgehoben | 2008 S. 114 |
 | § 22 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 458 |
