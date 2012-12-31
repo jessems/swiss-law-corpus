@@ -1,28 +1,27 @@
 ---
 jurisdiction: "VD"
 number: "419.415"
-title: "DÉCRET accordant une subvention à l'Institut des Hautes études en administration publique"
+title: "DÉCRET accordant une subvention à l'Institut des hautes études en administration publique"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/135438/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/135441/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24211"
 format: "pdf"
 ---
 
-Adopté le 13.12.2011, entrée en vigueur le 01.01.2012 - Etat au 31.12.2012 (en vigueur)
+Adopté le 11.12.2012, entrée en vigueur le 01.01.2013 - Etat au 01.07.2016 (en vigueur)
 
 DÉCRET
 419.415
-accordant une subvention à l'Institut des Hautes études en administration publique
+accordant une subvention à l'Institut des hautes études en administration publique
 (DSubIDEAP)
-du 13 décembre 2011
+du 11 décembre 2012
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la loi fédérale du 8 octobre 1999 sur l'aide aux universités et la coopération dans le domaine des hautes écoles (ci-après :
-LAU)
-vu la loi du 22 février 2005 sur les subventions
-vu le décret du 10 mars 2009 accordant une subvention à l'Institut des Hautes études en administration publique
+vu la loi fédérale du 8 octobre 1999 sur l'aide aux universités et la coopération dans le domaine des hautes écolesA
+vu la loi du 22 février 2005 sur les subventionsB
+vu le décret du 13 décembre 2011 accordant une subvention à l'Institut des hautes études en administration publiqueC
 vu le projet de décret présenté par le Conseil d'Etat
 décrète
 
@@ -33,34 +32,27 @@ Dispositions générales
 Art. 1
 But
 1
-Le présent décret fixe les modalités d'allocation, de suivi et de contrôle de la subvention cantonale à l'Institut des Hautes
-études en administration publique (ci-après : IDHEAP) jusqu'au 31 décembre 2012.
+Le présent décret fixe les modalités d'allocation, de suivi et de contrôle de la subvention cantonale à l'Institut des hautes
+études en administration publique (ci-après : IDHEAP) jusqu'au 31 décembre 2013.
 Art. 2
 Statut juridique et siège
 1
 L'IDHEAP est constitué sous la forme d'une fondation de droit privé, conformément aux articles 80 et suivants du Code
-civil A.
+civilA.
 2
-
 Son siège est à Chavannes-près-Renens.
-
 Art. 3
 Convention d'objectifs
 1
 Une convention d'objectifs est conclue tous les quatre ans entre le Canton de Vaud, la Confédération et l'IDHEAP.
 2
-
 Elle détermine :
-a.
-b.
-
-les objectifs stratégiques de l'IDHEAP et les prestations qu'il s'engage à réaliser pendant la période définie ;
-les subventions que le Canton de Vaud et la Confédération s'engagent à allouer à cette fin, sous réserve de
+a. les objectifs stratégiques de l'IDHEAP et les prestations qu'il s'engage à réaliser pendant la période définie ;
+b. les subventions que le Canton de Vaud et la Confédération s'engagent à allouer à cette fin, sous réserve de
 l'approbation des budgets pertinents par les autorités compétentes ;
 c. les indicateurs-clés pour la mesure du degré d'atteinte de ces objectifs et prestations.
 3
-La convention d'objectifs en vigueur couvre la période 2008-2011. Elle a été prorogée d'une année, soit
-jusqu'au 31 décembre 2012.
+La convention d'objectifs en vigueur couvre la période 2013-2016.
 
 Chapitre II
 
@@ -81,18 +73,13 @@ Art. 6
 Prestations subventionnées
 1
 Les prestations subventionnées sont les suivantes :
-a.
-b.
-c.
-d.
-
-l'enseignement universitaire accrédité au niveau master et post-master, ainsi que la formation continue de
-qualité des élus et cadres publics ;
-la recherche fondamentale et appliquée en administration publique reconnue au niveau national et international,
-et valorisée dans le secteur public suisse ;
-l'expertise et le conseil indépendants appréciés par les organismes publics mandataires et enrichissant
-l'enseignement et la recherche ;
-les services à la Cité.
+a. l'enseignement universitaire accrédité au niveau master et post-master, ainsi que la formation continue de qualité des
+élus et cadres publics ;
+b. la recherche fondamentale et appliquée en administration publique reconnue au niveau national et international, et
+valorisée dans le secteur public suisse ;
+c. l'expertise et le conseil indépendants appréciés par les organismes publics mandataires et enrichissant l'enseignement
+et la recherche ;
+d. les services à la Cité.
 
 419.415
 Art. 7
@@ -102,13 +89,13 @@ La subvention cantonale consiste en une aide financière accordée sous forme de
 Art. 8
 Bases et modalités de calcul
 1
-Le montant de la subvention s'élève à CHF 3'165'000.-. Il se base sur la négociation de la prorogation de la convention
-d'objectifs.
+Le montant de la subvention s'élève à CHF 3'215'000.-. Il se base sur la négociation de la convention
+d'objectifs 2013-2016.
 Art. 9
 Autorité compétente
 1
 L'octroi, le suivi et le contrôle de la subvention cantonale sont de la compétence du service en charge de l'enseignement
-supérieur.
+supérieurA.
 Art. 10
 Procédures de suivi
 1
@@ -117,38 +104,32 @@ a. l'affectation de la subvention à la réalisation des objectifs fixés dans l
 b. l'efficience de l'utilisation de la subvention ;
 c. la garantie de la pérennité de l'IDHEAP.
 2
-A cette fin, le service en charge de l'enseignement supérieur :
+A cette fin, le service en charge de l'enseignement supérieurA :
 a. contrôle le suivi du budget de l'IDHEAP ;
 b. évalue le rapport annuel de gestion et les comptes de l'IDHEAP ;
 c. analyse les indicateurs-clés de performance.
 3
 Si les indicateurs-clés ne sont pas respectés, le service en charge de l'enseignement supérieur peut :
-a.
-b.
-
-réduire ou supprimer la subvention cantonale ;
-demander une révision de la convention d'objectifs.
-
+a. réduire ou supprimer la subvention cantonale ;
+b. demander une révision de la convention d'objectifs.
 Art. 11
 Durée de l'octroi
 1
-Conformément à la prorogation de la convention d'objectifs, la durée de l'octroi de la subvention est d'une année.
+La durée de l'octroi de la subvention est d'une année.
 Art. 12
 Organe de révision
 1
 Les comptes de l'IDHEAP font l'objet d'une révision annuelle par un organe indépendant désigné par le Conseil de
-Fondation, dont le rapport est transmis au service en charge de l'enseignement supérieur pour analyse.
+Fondation, dont le rapport est transmis au service en charge de l'enseignement supérieurApour analyse.
 Art. 13
 Obligation de renseigner
 1
-Avant fin mai 2012, l'IDHEAP transmet son rapport annuel de gestion, ses comptes et son budget au service en charge de
-l'enseignement supérieur.
+Avant fin mai 2013, l'IDHEAP transmet son rapport annuel de gestion, ses comptes et son budget au service en charge de
+l'enseignement supérieurA.
 2
-
 Par ailleurs, l'IDHEAP dispose d'un système de reporting interne. Son résultat est mis à la disposition du service en charge
 de l'enseignement supérieur aux fins d'analyse.
 3
-
 Le service en charge de l'enseignement supérieur peut solliciter toute autre information nécessaire à la bonne réalisation
 de sa mission de suivi et de contrôle.
 Art. 14
@@ -164,46 +145,81 @@ Mise en vigueur
 Art. 15
 1
 
-Le présent décret entre en vigueur le 1er janvier 2012. Il cessera de déployer ses effets le 31 décembre 2012.
+Le présent décret entre en vigueur le 1er janvier 2013. Il cessera de déployer ses effets le 31 décembre 2013.
 
 Art. 16
+Mise en vigueur
 1
-
 Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 84, alinéa 1,
 lettre a) de la Constitution cantonale et le mettra en vigueur, par voie d'arrêté, conformément à l'article 15 ci-dessus.
-Entrée en vigueur : 01.01.2012
+Entrée en vigueur : 01.01.2013
 
 419.415
 
+en vigueur
+Etat au 01.07.2016
+
 Tableau des modifications ( DSubIDEAP )
 
-en vigueur
-Etat au 31.12.2012
-
-Décret accordant une subvention à l'Institut des Hautes études en
+Décret accordant une subvention à l'Institut des hautes études en
 administration publique (DSubIDEAP)
-du 13.12.2011
+du 11.12.2012
 
-(RA/FAO 23.12.2011)
+(RA/FAO 21.12.2012)
 
-ev le 01.01.2012
+Abrogé par arrêté du 22.06.2016 épurant la législation vaudoise à fin 2015
 
-(RA/FAO 14.02.2012)
+ev le 01.01.2013
+
+Actes liés
+
+(RA/FAO 12.02.2013)
 
 Tableau des commentaires (DSubIDEAP)
 
 419.415
+
+en vigueur
+
 lien vers acte en vigueur
 
-Décret accordant une subvention à l'Institut des Hautes études en
+Décret accordant une subvention à l'Institut des hautes études en
 administration publique (DSubIDEAP)
-du 13.12.2011
+du 11.12.2012
+
+Préambule
+Comm. A : Loi fédérale du 08.10.1999 sur l’aide aux universités et la coopération dans le domaine des
+hautes écoles (RS 414.20)
+Comm. B : Loi du 22.02.2005 sur les subventions (RSV 610.15)
+Comm. C : Décret du 13.12.2011 accordant une subvention à l'Institut des Hautes études en
+administration publique (RSV 419.415)
+
 Art. 2
 
 lien vers article
 
-Comm. A :
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
-Code civil suisse du 10.12.1907 (RS 210)
+Art. 9
 
-en vigueur
+lien vers article
+
+Comm. A : Direction générale de l'enseignement supérieur
+
+Art. 10
+
+lien vers article
+
+Comm. A : Direction générale de l'enseignement supérieur
+
+Art. 12
+
+lien vers article
+
+Comm. A : Direction générale de l'enseignement supérieur
+
+Art. 13
+
+lien vers article
+
+Comm. A : Direction générale de l'enseignement supérieur
