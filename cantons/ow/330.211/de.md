@@ -3,595 +3,335 @@ jurisdiction: "OW"
 number: "330.211"
 title: "Ausführungsbestimmungen zur Gefängnisordnung"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/65128/de"
+version: "2013-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/330.211/versions/1183/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12597"
-format: "pdf"
+format: "lexwork"
 ---
 
 330.211
-Ausführungsbestimmungen
-zur Gefängnisordnung
-vom 6. Dezember 2010 1
+
+Ausführungsbestimmungen<br>zur Gefängnisordnung
+
+vom 06.12.2010 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968 2,
-Artikel 4 Absatz 5, Artikel 6a Absatz 4 und Artikel 9 Absatz 1 der
-Gefängnisordnung vom 24. Januar 1985 3 sowie Artikel 27a der Verordnung
-über den Straf- und Massnahmenvollzug sowie die Bewährungshilfe vom 19.
-Oktober 1989 4,
+
+gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^1], Artikel 4 Absatz 5, Artikel 6a Absatz 4 und Artikel 9 Absatz 1 der Gefängnisordnung vom 24. Januar 1985[^2] sowie Artikel 27a der Verordnung über den Straf- und Massnahmenvollzug sowie die Bewährungshilfe vom 19. Oktober 1989[^3],
+
 beschliesst:
 
-I. Einleitung
-Art. 1
+# 1. Einleitung
 
-Zweck
+###### Art. 1 Zweck
 
-Die Ausführungsbestimmungen ergänzen die Bestimmungen der
-Gefängnisordnung. Sie regeln insbesondere die Betriebsorganisation, die
-Einweisungs- und Entlassungsmodalitäten, die Massnahmen zur
-Gewährleistung der Sicherheit sowie die Hausordnung.
-Art. 2
+<sup>1</sup> Die Ausführungsbestimmungen ergänzen die Bestimmungen der Gefängnisordnung. Sie regeln insbesondere die Betriebsorganisation, die Einweisungs- und Entlassungsmodalitäten, die Massnahmen zur Gewährleistung der Sicherheit sowie die Hausordnung.
 
-Geltungsbereich
+###### Art. 2 Geltungsbereich
 
-1
+<sup>1</sup> Die Ausführungsbestimmungen gelten für das Gefängnis Sarnen und sinngemäss für die Polizeizellen in Engelberg.
 
-Die Ausführungsbestimmungen gelten für das Gefängnis Sarnen und
-sinngemäss für die Polizeizellen in Engelberg.
-2
+<sup>2</sup> Das Sicherheits- und Justizdepartement kann für die Polizeizellen in Engelberg abweichende Weisungen erlassen.
 
-Das Sicherheits- und Justizdepartement kann für die Polizeizellen in
-Engelberg abweichende Weisungen erlassen.
-Art. 3
+###### Art. 3 Gefängnisverwaltung
 
-Gefängnisverwaltung
+<sup>1</sup> Die Gefängnisverwaltung untersteht dem Amt Kantonspolizei[^4]. Zuständig für die Gefängnisverwaltung ist die Dienststelle[^5] Straf- und Massnahmenvollzug; sie führt das Gefängnis.
 
-1
+<sup>2</sup> Bei Abwesenheit der Dienststellenleitung erfolgt die Vertretung durch das Betreuungspersonal. \*
 
-Die Gefängnisverwaltung untersteht dem Amt für Justiz. Zuständig für die
-Gefängnisverwaltung ist die Abteilung Straf- und Massnahmenvollzug; sie
-führt das Gefängnis.
-2
-Bei Abwesenheit der Abteilungsleitung erfolgt die Vertretung durch das
-Betreuungspersonal. 5
-3
+<sup>3</sup> Die Vertretung der Dienststellenleitung ausserhalb der ordentlichen Arbeitszeiten wird durch den Pikettoffizier oder die Pikettoffizierin der Kantonspolizei wahrgenommen.
 
-Die Vertretung der Abteilungsleitung ausserhalb der ordentlichen
-Arbeitszeiten wird durch den Pikettoffizier oder die Pikettoffizierin der
-Kantonspolizei wahrgenommen.
+<sup>4</sup> Das Amt Kantonspolizei kann für das Gefängnis Sarnen eine Hausordnung erlassen.
 
-4
+# 2. Aufnahme von Gefangenen
 
-Das Amt für Justiz kann für das Gefängnis Sarnen eine Hausordnung
-erlassen.
-
-II. Aufnahme von Gefangenen
-Art. 4
-
-Entscheid
+###### Art. 4 Entscheid
 
-1
-Die Gefängnisverwaltung entscheidet über die von den Behörden
-angemeldeten Einweisungen.
+<sup>1</sup> Die Gefängnisverwaltung entscheidet über die von den Behörden angemeldeten Einweisungen.
 
-1
+<sup>2</sup> Die einweisende Behörde teilt der Gefängnisverwaltung insbesondere schriftlich mit:
 
-2
-3
-4
-5
+- a. die Anweisungen zum Haftregime;
+- b. Hinweise zum Gesundheitszustand, zur Fluchtgefahr sowie zur Gefährlichkeit;
+- c. Entscheide, wie Haftentlassungen und Besuchsbewilligungen;
+- d. Name und Erreichbarkeit der zuständigen Ansprechperson.
 
-ABl 2010, 2407, geändert durch Nachtrag zu den Ausführungsbestimmungen über die
-Aufgaben und Gliederung der Departemente vom 31. Januar 2012, in Kraft seit 1. April
-2012 (ABl 2012, 227)
-GDB 101
-GDB 330.21
-GDB 330.11
-Geändert durch Nachtrag zu den Ausführungsbestimmungen über die Aufgaben und
-Gliederung der Departemente vom 31. Januar 2012
+<sup>3</sup> Ist die neu eingetretene Person krank oder verletzt oder bestehen Zweifel an der Hafterstehungsfähigkeit, so kann die Gefängnisverwaltung den Kantonsarzt oder die Kantonsärztin beiziehen.
 
-AB zur Gefängnisordnung
+<sup>4</sup> Bei Gefahr im Verzug entscheidet die Gefängnisverwaltung über die Einweisung in eine geeignetere Anstalt.
 
-330.211
+<sup>5</sup> Der Kantonspolizei obliegen die Einweisungen in die Ausnüchterungszelle unter entsprechender Meldung an die Gefängnisverwaltung.
 
-2
+###### Art. 5 Formalitäten
 
-Die einweisende Behörde teilt der Gefängnisverwaltung insbesondere
-schriftlich mit:
-a. die Anweisungen zum Haftregime;
-b. Hinweise zum Gesundheitszustand, zur Fluchtgefahr sowie zur
-Gefährlichkeit;
-c. Entscheide, wie Haftentlassungen und Besuchsbewilligungen;
-d. Name und Erreichbarkeit der zuständigen Ansprechperson.
-3
+<sup>1</sup> Jeder Neueintritt ist im Insassenregister mit dem Vermerk der Personalien, des Einweisungsgrundes, des Datums und des Zeitpunkts des Eintritts sowie der notwendigen Angaben zur einweisenden Behörde einzutragen.
 
-Ist die neu eingetretene Person krank oder verletzt oder bestehen Zweifel
-an der Hafterstehungsfähigkeit, so kann die Gefängnisverwaltung den
-Kantonsarzt oder die Kantonsärztin beiziehen.
-4
-Bei Gefahr im Verzug entscheidet die Gefängnisverwaltung über die
-Einweisung in eine geeignetere Anstalt.
-5
+###### Art. 6 Eintrittskontrolle
 
-Der Kantonspolizei obliegen die Einweisungen in die Ausnüchterungszelle
-unter entsprechender Meldung an die Gefängnisverwaltung.
-Art. 5
+<sup>1</sup> Beim Eintritt werden die Insassen unter Beizug der Kantonspolizei einer Leibesvisitation durch eine Person des gleichen Geschlechts unterzogen; die Effekten werden kontrolliert.
 
-Formalitäten
+<sup>2</sup> Die Gefängnisverwaltung bezeichnet diejenigen Gegenstände, die in die Zelle mitgenommen werden dürfen. Erlaubt sind insbesondere Utensilien zur Körperpflege, Ersatzwäsche, Raucherwaren, Lektüre, eine Uhr sowie der Ehering.
 
-Jeder Neueintritt ist im Insassenregister mit dem Vermerk der Personalien,
-des Einweisungsgrundes, des Datums und des Zeitpunkts des Eintritts
-sowie der notwendigen Angaben zur einweisenden Behörde einzutragen.
-Art. 6
+<sup>3</sup> Medikamente werden den Insassen abgenommen; rezeptpflichtige Medikamente werden nur auf ärztliche Anordnung verabreicht.
 
-Eintrittskontrolle
+<sup>4</sup> Geld ist gegen Quittung zu hinterlegen. Die Insassen können im Rahmen der Gefängnisordnung frei darüber verfügen.
 
-1
+###### Art. 7 Zellenbelegung
 
-Beim Eintritt werden die Insassen unter Beizug der Kantonspolizei einer
-Leibesvisitation durch eine Person des gleichen Geschlechts unterzogen;
-die Effekten werden kontrolliert.
-2
+<sup>1</sup> Die Gefängnisverwaltung entscheidet über die Zellenbelegung.
 
-Die Gefängnisverwaltung bezeichnet diejenigen Gegenstände, die in die
-Zelle mitgenommen werden dürfen. Erlaubt sind insbesondere Utensilien zur
-Körperpflege, Ersatzwäsche, Raucherwaren, Lektüre, eine Uhr sowie der
-Ehering.
-3
-Medikamente werden den Insassen abgenommen; rezeptpflichtige
-Medikamente werden nur auf ärztliche Anordnung verabreicht.
-4
+<sup>2</sup> Die Untersuchungsgefangenen werden in der Regel in einer Einzelzelle untergebracht.
 
-Geld ist gegen Quittung zu hinterlegen. Die Insassen können ihm Rahmen
-der Gefängnisordnung frei darüber verfügen.
-Art. 7
-1
+<sup>3</sup> Gefangene im Strafvollzug sowie Personen, welche sich in Ausschaffungs-, Vorbereitungs- oder Durchsetzungshaft befinden, können in Gemeinschaftszellen untergebracht werden.
 
-Zellenbelegung
+<sup>4</sup> Die Belegung erfolgt unter Berücksichtigung der Vorrechte innerkantonaler Einweisungsbehörden. Der Staatsanwaltschaft steht eine Einzelzelle zu, den kantonalen Migrationsbehörden eine Gemeinschaftszelle.
 
-Die Gefängnisverwaltung entscheidet über die Zellenbelegung.
+# 3. Tagesordnung
 
-2
+###### Art. 8 Verpflegung
 
-Die Untersuchungsgefangenen werden in der Regel in einer Einzelzelle
-untergebracht.
-3
-Gefangene im Strafvollzug sowie Personen, welche sich in Ausschaffungs-,
-Vorbereitungsoder
-Durchsetzungshaft
-befinden,
-können
-in
-Gemeinschaftszellen untergebracht werden.
-4
+<sup>1</sup> Die Verpflegungszeiten werden von der Gefängnisverwaltung festgelegt.
 
-Die Belegung erfolgt unter Berücksichtigung der Vorrechte innerkantonaler
-Einweisungsbehörden. Der Staatsanwaltschaft steht eine Einzelzelle zu, den
-kantonalen Migrationsbehörden eine Gemeinschaftszelle.
+###### Art. 9 Weitere Bezüge
 
-III. Tagesordnung
-Art. 8
+<sup>1</sup> Die Insassen haben die Möglichkeit, folgende Bezüge gegen Entgelt vorzunehmen:
 
-Verpflegung
+- a. Briefmarken;
+- b. Benutzung des Telefons;
+- c. Miete eines Fernsehers;
+- d. Zigaretten;
+- e. Toilettenartikel;
+- f. Süsswaren und Süssgetränke.
 
-Die Verpflegungszeiten werden von der Gefängnisverwaltung festgelegt.
+###### Art. 10 Körperpflege
 
-AB zur Gefängnisordnung
+<sup>1</sup> Den Insassen wird in der Regel montags, mittwochs und freitags Gelegenheit zum Duschen gegeben.
 
-Art. 9
+###### Art. 11 Nachtzeit und Nachtruhe
 
-330.211
+<sup>1</sup> Die Nachtzeit beginnt nach dem Nachtessen und dauert bis 07.00 Uhr. Die Gegensprechanlage darf während dieser Zeit nur in Notfällen benutzt werden.
 
-Weitere Bezüge
+<sup>2</sup> Ab 21.00 Uhr bis 07.00 Uhr herrscht Nachtruhe. Das Rauchen in den Zellen ist während dieser Zeit verboten.
 
-Die Insassen haben die Möglichkeit, folgende Bezüge gegen Entgelt
-vorzunehmen:
-a. Briefmarken;
-b. Benutzung des Telefons;
-c. Miete eines Fernsehers;
-d. Zigaretten;
-e. Toilettenartikel;
-f. Süsswaren und Süssgetränke.
-Art. 10
+# 4. Sicherheitsmassnahmen
 
-Körperpflege
+###### Art. 12 Besondere Sicherheitsmassnahmen
 
-Den Insassen wird in der Regel montags, mittwochs und freitags
-Gelegenheit zum Duschen gegeben.
-Art. 11
+<sup>1</sup> Besteht bei Insassen eine erhöhte Fluchtgefahr oder ein Verdacht auf Fremd- oder Selbstgefährdung oder der Verdacht, dass die Zelleneinrichtung beschädigt wird, so kann die Gefängnisverwaltung besondere Sicherheitsmassnahmen anordnen.
 
-Nachtzeit und Nachtruhe
+<sup>2</sup> Als besondere Sicherheitsmassnahmen gelten namentlich:
 
-1
+- a. der Entzug von Gebrauchs- oder Einrichtungsgegenständen sowie von Kleidungsstücken;
+- b. der Beizug der Kantonspolizei zur Insassenbetreuung;
+- c. die Videoüberwachung der Zelle;
+- d. die Verlegung in eine andere Zelle oder in ein anderes Gefängnis.
 
-Die Nachtzeit beginnt nach dem Nachtessen und dauert bis 07.00 Uhr. Die
-Gegensprechanlage darf während dieser Zeit nur in Notfällen benutzt
-werden.
+<sup>3</sup> Die im Zusammenhang mit dem Disziplinarrecht erlassenen Anordnungen bleiben vorbehalten.
 
-2
+###### Art. 13 Kontrollen und Durchsuchungen
 
-Ab 21.00 Uhr bis 07.00 Uhr herrscht Nachtruhe. Das Rauchen in den
-Zellen ist während dieser Zeit verboten.
+<sup>1</sup> Die jederzeitige Durchsuchung von Insassen, deren Effekten sowie der Zelle ist erlaubt.
 
-IV. Sicherheitsmassnahmen
-Art. 12
+<sup>2</sup> Besteht der Verdacht, dass unerlaubte Gegenstände oder Stoffe ins Gefängnis gebracht worden sind, so können auch die intimen Körperpartien von einem Arzt bzw. einer Ärztin oder einer medizinischen Fachperson untersucht werden.
 
-Besondere Sicherheitsmassnahmen
+<sup>3</sup> Bei Verdacht auf Alkohol- oder Drogenkonsum kann die Gefängnisverwaltung einen Atemlufttest oder die Analyse einer Blut- oder Urinprobe anordnen. Die Kosten positiver Proben werden der fehlbaren Person auferlegt.
 
-1
+###### Art. 14 Videoüberwachung
 
-Besteht bei Insassen eine erhöhte Fluchtgefahr oder ein Verdacht auf
-Fremd- oder Selbstgefährdung oder der Verdacht, dass die
-Zelleneinrichtung beschädigt wird, so kann die Gefängnisverwaltung
-besondere Sicherheitsmassnahmen anordnen.
-2
+<sup>1</sup> Die Videoüberwachung dient insbesondere dem Schutze der Insassen, der Sicherheit des Betreuungspersonals sowie der Gewährleistung des ordentlichen Gefängnisbetriebs.
 
-Als besondere Sicherheitsmassnahmen gelten namentlich:
-a. der Entzug von Gebrauchs- oder Einrichtungsgegenständen sowie von
-Kleidungsstücken;
-b. der Beizug der Kantonspolizei zur Insassenbetreuung;
-c. die Videoüberwachung der Zelle;
-d. die Verlegung in eine andere Zelle oder in ein anderes Gefängnis.
-3
+<sup>2</sup> Die Überwachung durch die Polizei erfolgt personenbezogen und in Echtzeit. Die Polizei informiert die Gefängnisverwaltung, soweit sie Massnahmen ergriffen hat oder solche zu ergreifen sind.
 
-Die im Zusammenhang mit dem Disziplinarrecht erlassenen Anordnungen
-bleiben vorbehalten.
-Art. 13
+<sup>3</sup> Überwacht werden können nebst den Zugängen die Ausnüchterungszelle und die Zelle 1. Die Videoüberwachung erfasst den gesamten Zellenraum. Die Überwachung kann eingeschaltet werden, wenn sie dem Schutz der Insassen, der Sicherheit des Betreuungspersonals oder der Gewährleistung des ordentlichen Gefängnisbetriebs dient. Die übrigen Zellen dürfen nicht videoüberwacht werden. \*
 
-Kontrollen und Durchsuchungen
+<sup>4</sup> Die Videoaufnahmen werden gespeichert und innert 96 Stunden wieder gelöscht, soweit sie nicht mehr benötigt werden.
 
-1
+<sup>5</sup> Im Übrigen regelt das Amt Kantonspolizei die Videoüberwachung in einem Betriebskonzept. Dieses regelt insbesondere die Zugriffsberechtigung, die technischen und organisatorischen Massnahmen zum Schutz der Videoaufnahmen und die Vernichtung der Aufnahmen.
 
-Die jederzeitige Durchsuchung von Insassen, deren Effekten sowie der
-Zelle ist erlaubt.
-2
+# 5. Fürsorge
 
-Besteht der Verdacht, dass unerlaubte Gegenstände oder Stoffe ins
-Gefängnis gebracht worden sind, so können auch die intimen Körperpartien
-von einem Arzt bzw. einer Ärztin oder einer medizinischen Fachperson
-untersucht werden.
-3
-Bei
-Verdacht
-auf
-Alkoholoder
-Drogenkonsum
-kann
-die
-Gefängnisverwaltung einen Atemlufttest oder die Analyse einer Blut- oder
-Urinprobe anordnen. Die Kosten positiver Proben werden der fehlbaren
-Person auferlegt.
+###### Art. 15 Medizinische Versorgung
 
-AB zur Gefängnisordnung
+<sup>1</sup> Die medizinische Versorgung wird durch den Kantonsarzt oder die Kantonsärztin wahrgenommen. Es finden regelmässige Visiten statt.
 
-Art. 14
+<sup>2</sup> Die Anordnung einer Spitaleinweisung richtet sich nach Art. 20 Abs. 3 der Gefängnisordnung. Die einweisende Behörde ist darüber in Kenntnis zu setzen.
 
-330.211
+<sup>3</sup> Eine zahnärztliche Versorgung erfolgt nur in dringenden Fällen.
 
-Videoüberwachung
+###### Art. 16 Soziale Betreuung
 
-1
+<sup>1</sup> Die Insassen haben Anspruch auf eine soziale Betreuung. Zuständig ist der Bewährungsdienst der Dienststelle Straf- und Massnahmenvollzug. \*
 
-Die Videoüberwachung dient insbesondere dem Schutze der Insassen, der
-Sicherheit des Betreuungspersonals sowie der Gewährleistung des
-ordentlichen Gefängnisbetriebs.
-2
+<sup>2</sup> Die Aufgaben der Sozialbetreuung bestehen darin, die Insassen bei der Lösung ihrer persönlichen, wirtschaftlichen und familiären Probleme zu unterstützen sowie die Beziehungen der Insassen mit den Behörden und mit Dritten, insbesondere den Arbeitgebern, zu regeln.
 
-Die Überwachung durch die Polizei erfolgt personenbezogen und in
-Echtzeit. Die Polizei informiert die Gefängnisverwaltung, soweit sie
-Massnahmen ergriffen hat oder solche zu ergreifen sind.
+###### Art. 17 Seelsorge
 
-3
+<sup>1</sup> Die Seelsorge richtet sich nach Art. 21 der Gefängnisordnung.
 
-Überwacht werden nebst den Zugängen die Ausnüchterungszelle und die
-Zelle 1. Die Videoüberwachung erfasst den gesamten Zellenraum. Die
-Überwachung in der Zelle 1 ist auszuschalten, sobald der Zweck der
-Platzierung in dieser Zelle (Sicherheitszelle) erfüllt ist. Die übrigen Zellen
-dürfen nicht videoüberwacht werden.
+# 6. Beziehungen zur Aussenwelt
 
-4
+###### Art. 18 Grundsatz
 
-Die Videoaufnahmen werden gespeichert und innert 96 Stunden wieder
-gelöscht, soweit sie nicht mehr benötigt werden.
+<sup>1</sup> Untersuchungsgefangene dürfen nur entsprechend den Weisungen der zuständigen Behörde Beziehungen zur Aussenwelt pflegen.
 
-5
+###### Art. 19 Schriftlicher Verkehr
 
-Im Übrigen regelt das Amt für Justiz die Videoüberwachung in einem
-Betriebskonzept. Dieses regelt insbesondere die Zugriffsberechtigung, die
-technischen und organisatorischen Massnahmen zum Schutz der
-Videoaufnahmen und die Vernichtung der Aufnahmen.
+<sup>1</sup> Der schriftliche Verkehr der Untersuchungsgefangenen sowie der anderen Insassen richtet sich nach Art. 23 der Gefängnisordnung.
 
-V. Fürsorge
-Art. 15
+<sup>2</sup> Allfällige Übersetzungen gehen zulasten der Insassen.
 
-Medizinische Versorgung
+###### Art. 20 Telefonverkehr
 
-1
+<sup>1</sup> Der Telefonverkehr kann aus betrieblichen Gründen durch die Gefängnisverwaltung eingeschränkt werden.
 
-Die medizinische Versorgung wird durch den Kantonsarzt oder die
-Kantonsärztin wahrgenommen. Es finden regelmässige Visiten statt.
-2
+<sup>2</sup> Den Insassen werden nur in begründeten Fällen Anrufe übermittelt.
 
-Die Anordnung einer Spitaleinweisung richtet sich nach Art. 20 Abs. 3 der
-Gefängnisordnung. Die einweisende Behörde ist darüber in Kenntnis zu
-setzen.
-3
+###### Art. 21 Besuchswesen
 
-Eine zahnärztliche Versorgung erfolgt nur in dringenden Fällen.
+<sup>1</sup> Die schriftliche Besuchsbewilligung wird durch die einweisende Behörde nach Absprache mit der Gefängnisverwaltung erteilt. Unangemeldete Besuche werden nicht zugelassen.
 
-Art. 16
+<sup>2</sup> Die Insassen dürfen jede Woche während einer Stunde Besuche empfangen.
 
-Soziale Betreuung
+<sup>3</sup> Besuche sind von Montag bis Freitag zwischen 09.00 und 11.00 Uhr sowie zwischen 15.00 und 17.00 Uhr möglich. Besuche von Behörden und Verteidigern können ausnahmsweise ausserhalb dieser Zeiten stattfinden.
 
-1
+<sup>4</sup> Die Insassen dürfen in der Regel pro Besuch nur zwei Personen empfangen.
 
-Die Insassen haben Anspruch auf eine soziale Betreuung. Zuständig ist
-das Sozialamt.
-2
+<sup>5</sup> Die Besucher dürfen den Insassen keine Gegenstände direkt übergeben, zudem dürfen sie keine Gegenstände von den Gefangenen entgegennehmen. Verstösse werden der einweisenden Behörde gemeldet, zudem kann die Gefängnisverwaltung der entsprechenden Person das Besuchsrecht entziehen. Die disziplinarischen und strafrechtlichen Sanktionen bleiben in jedem Fall vorbehalten.
 
-Die Aufgaben der Sozialbetreuung bestehen darin, die Insassen bei der
-Lösung ihrer persönlichen, wirtschaftlichen und familiären Probleme zu
-unterstützen sowie die Beziehungen der Insassen mit den Behörden und mit
-Dritten, insbesondere den Arbeitgebern, zu regeln.
-Art. 17
+<sup>6</sup> Von der einweisenden Behörde können weitere Auflagen, insbesondere die Überwachung des Besuches oder die Aufzeichnung der Gespräche, angeordnet werden.
 
-Seelsorge
+# 7. Austritt
 
-Die Seelsorge richtet sich nach Art. 21 der Gefängnisordnung.
+###### Art. 22 Entlassung
 
-VI. Beziehungen zur Aussenwelt
-Art. 18
+<sup>1</sup> Entlassungen erfolgen nach Ablauf der Strafdauer oder aufgrund einer schriftlichen Entlassungsverfügung der einweisenden Behörde durch das Betreuungspersonal.
 
-Grundsatz
+<sup>2</sup> Ausserkantonal eingewiesene Untersuchungshäftlinge müssen von der zuständigen Behörde abgeholt werden.
 
-Untersuchungsgefangene dürfen nur entsprechend den Weisungen der
-zuständigen Behörde Beziehungen zur Aussenwelt pflegen.
+<sup>3</sup> Die Gefängnisverwaltung bestätigt die Entlassung unverzüglich. Trifft die Entlassungsbestätigung nicht innerhalb von fünf Tagen seit der Entlassung bei der einweisenden Behörde ein, so trifft diese die Pflicht zur Nachfrage.
 
-AB zur Gefängnisordnung
+# 8. Kostgeld
 
-Art. 19
+###### Art. 23 Untersuchungs- und Sicherheitshaft
 
-330.211
+<sup>1</sup> Für die Untersuchungs- und Sicherheitshaft beträgt das Kostgeld bei (Beträge in Fr. pro Tag):
 
-Schriftlicher Verkehr
+- a. Einweisung durch kantonale Amtsstelle
+- b. \* Einweisung durch ausserkantonale Amtsstelle
 
-1
+###### Art. 24 Strafvollzug
 
-Der schriftliche Verkehr der Untersuchungsgefangenen sowie der anderen
-Insassen richtet sich nach Art. 23 der Gefängnisordnung.
-2
+<sup>1</sup> Im Normalvollzug und tageweisen Vollzug beträgt das Kostgeld bei (Beträge in Fr. pro Tag):
 
-Allfällige Übersetzungen gehen zulasten der Insassen.
+- a. Einweisung durch kantonale Amtsstelle
+- b. \* Einweisung durch ausserkantonale Amtsstelle
 
-Art. 20
+<sup>2</sup> Für die Halbgefangenschaft beträgt das Kostgeld bei (Beträge in Fr. pro Tag):
 
-Telefonverkehr
+- a. Einweisung durch kantonale Amtsstelle
+- b. Einweisung durch ausserkantonale Amtsstelle
 
-1
+<sup>3</sup> An die Kosten der Halbgefangenschaft, auch bei Einweisung in eine ausserkantonale Institution, hat die betroffene Person der einweisenden Amtsstelle einen Beitrag von Fr. 35.– pro Tag zu bezahlen. In Härtefällen kann die betroffene Person ganz oder teilweise von der Beitragspflicht entbunden werden.
 
-Der Telefonverkehr kann aus betrieblichen
-Gefängnisverwaltung eingeschränkt werden.
-2
+###### Art. 25 \* Ausländerrechtliche Zwangsmassnahmen
 
-Gründen
+<sup>1</sup> Bei ausländerrechtlichen Zwangsmassnahmen beträgt das Kostgeld bei (Beträge in Fr. pro Tag):
 
-durch
+- a. Einweisung durch kantonale Amtsstelle
+- b. Einweisung durch ausserkantonale Amtsstelle
 
-die
+###### Art. 26 Ausnüchterungszelle
 
-Den Insassen werden nur in begründeten Fällen Anrufe übermittelt.
+<sup>1</sup> Für die Benützung der Ausnüchterungszelle ist ein Aufenthaltskostenbeitrag von Fr. 200.– pro Tag bzw. Nacht zu entrichten.
 
-Art. 21
+###### Art. 27 Nebenkosten
 
-Besuchswesen
+<sup>1</sup> Die gelegentliche Abgabe von Medikamenten und die Beiträge an die Unfallversicherung sowie an das Schweizerische Ausbildungszentrum für das Strafvollzugspersonal sind im Kostgeld inbegriffen.
 
-1
-Die schriftliche Besuchsbewilligung wird durch die einweisende Behörde
-nach Absprache mit der Gefängnisverwaltung erteilt. Unangemeldete
-Besuche werden nicht zugelassen.
-2
+<sup>2</sup> Die Kosten einer ärztlichen Behandlung sind darin nicht inbegriffen.
 
-Die Insassen dürfen jede Woche während einer Stunde Besuche
-empfangen.
-3
+<sup>3</sup> Die zusätzlichen Bezüge gehen zulasten der Insassen. Die Miete des Fernsehers beträgt Fr. 1.– pro Tag.
 
-Besuche sind von Montag bis Freitag zwischen 09.00 und 11.00 Uhr sowie
-zwischen 15.00 und 17.00 Uhr möglich. Besuche von Behörden und
-Verteidigern können ausnahmsweise ausserhalb dieser Zeiten stattfinden.
-4
-Die Insassen dürfen in der Regel pro Besuch nur zwei Personen
-empfangen.
-5
-Die Besucher dürfen den Insassen keine Gegenstände direkt übergeben,
-zudem dürfen sie keine Gegenstände von den Gefangenen
-entgegennehmen. Verstösse werden der einweisenden Behörde gemeldet,
-zudem kann die Gefängnisverwaltung der entsprechenden Person das
-Besuchsrecht entziehen. Die disziplinarischen und strafrechtlichen
-Sanktionen bleiben in jedem Fall vorbehalten.
-6
-Von der einweisenden Behörde können weitere Auflagen, insbesondere die
-Überwachung des Besuches oder die Aufzeichnung der Gespräche,
-angeordnet werden.
+<sup>4</sup> Mittellose Insassen haben die Möglichkeit, folgende Bezüge nach Art. 9 dieser Ausführungsbestimmungen auf Kredit vorzunehmen:
 
-VII. Austritt
-Art. 22
+- a. Briefmarken in beschränktem Rahmen;
+- b. Telefongespräche;
+- c. Miete eines Fernsehers;
+- d. 6 Zigaretten pro Tag.
 
-Entlassung
+###### Art. 28 Rechnungsstellung
 
-1
-Entlassungen erfolgen nach Ablauf der Strafdauer oder aufgrund einer
-schriftlichen Entlassungsverfügung der einweisenden Behörde durch das
-Betreuungspersonal.
-2
+<sup>1</sup> Die Beitragspflicht der Insassen an die Kosten der Halbgefangenschaft kann mittels Barvorschüssen sichergestellt werden.
 
-Ausserkantonal eingewiesene Untersuchungshäftlinge müssen von der
-zuständigen Behörde abgeholt werden.
-3
+<sup>2</sup> Die Rechnungsstellung an die kantonalen Amtsstellen erfolgt einmal jährlich. Den ausserkantonalen Einweisungsbehörden wird das Kostgeld monatlich in Rechnung gestellt.
 
-Die Gefängnisverwaltung bestätigt die Entlassung unverzüglich. Trifft die
-Entlassungsbestätigung nicht innerhalb von fünf Tagen seit der Entlassung
-bei der einweisenden Behörde ein, so trifft diese die Pflicht zur Nachfrage.
+<sup>3</sup> Bei durch eine militärische Behörde Eingewiesenen richtet sich die Rechnungsstellung nach dem Militärstrafrecht.
 
-AB zur Gefängnisordnung
+###### Art. 29 Kostengutsprache
 
-330.211
+<sup>1</sup> Die Gefängnisverwaltung kann von den ausserkantonal einweisenden Behörden eine Kostengutsprache verlangen.
 
-VIII. Kostgeld
-Art. 23
+###### Art. 30 Reservationsgebühr
 
-Untersuchungs- und Sicherheitshaft
+<sup>1</sup> Bei Reservationen kann die Gefängnisverwaltung eine Reservationsgebühr im Umfang des Kostgelds für längstens sieben Tage erheben.
 
-Für die Untersuchungs- und Sicherheitshaft beträgt das Kostgeld bei:
-a. Einweisung durch kantonale Amtsstelle
-Fr. 100.– pro Tag
-b. Einweisung durch ausserkantonale Amtsstelle
-Fr. 152.– pro Tag
-Art. 24
+# 9. Schlussbestimmungen
 
-Strafvollzug
+###### Art. 31 Sanktionen
 
-1
+<sup>1</sup> Das Disziplinarrecht richtet sich nach Art. 12 der Gefängnisordnung. Diese Ausführungsbestimmungen gelten als allgemeine Regelungen im Sinne von Art. 12 Abs. 2 Bst. a der Gefängnisordnung.
 
-Im Normalvollzug und tageweisen Vollzug beträgt das Kostgeld bei:
-a. Einweisung durch kantonale Amtsstelle
-Fr. 100.– pro Tag
-b. Einweisung durch ausserkantonale Amtsstelle
-Fr. 142.– pro Tag
+<sup>2</sup> Die zivil- und strafrechtliche Verfolgung bleibt vorbehalten.
 
-2
+<sup>3</sup> Die Geltendmachung von Schadenersatzansprüchen und Genugtuungsforderungen gegen die Gefängnisverwaltung richtet sich nach dem kantonalen Haftungsgesetz. Die entsprechenden Ansprüche sind bei der Aufsichtsbehörde geltend zu machen.
 
-Für die Halbgefangenschaft beträgt das Kostgeld bei:
-a. Einweisung durch kantonale Amtsstelle
-Fr.
-b. Einweisung durch ausserkantonale Amtsstelle
-Fr.
+###### Art. 32 Aufhebung bisherigen Rechts
 
-80.– pro Tag
-119.– pro Tag
+<sup>1</sup> Die Ausführungsbestimmungen über die Aufenthalts- und Verpflegungskosten der Gefängnisinsassen vom 26. November 1991[^6] werden aufgehoben.
 
-3
+###### Art. 33 Inkrafttreten
 
-An die Kosten der Halbgefangenschaft, auch bei Einweisung in eine
-ausserkantonale Institution, hat die betroffene Person der einweisenden
-Amtsstelle einen Beitrag von Fr. 35.– pro Tag zu bezahlen. In Härtefällen
-kann die betroffene Person ganz oder teilweise von der Beitragspflicht
-entbunden werden.
-Art. 25
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
 
-Ausländerrechtliche Zwangsmassnahmen
+**Informationen zum Erlass**
 
-Bei ausländerrechtlichen
-Fr. 100.– pro Tag.
-Art. 26
+Ursprüngliche Fundstelle: OGS 2010, 90
 
-Zwangsmassnahmen
+geändert durch
 
-beträgt
+- Nachtrag zu den Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente vom 31. Januar 2012, in Kraft seit 1. April 2012 (OGS 2012, 8),
+- die AB zur V betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 48),
+- Nachtrag vom 4. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 77)
 
-das
+OGS 2010, 90
 
-Kostgeld
+# Änderungstabelle - Nach Beschluss
 
-Ausnüchterungszelle
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 06.12.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 90 |
+| 31.01.2012 | 01.04.2012 | Art. 3 Abs. 2 | geändert | OGS 2012, 8 |
+| 26.06.2012 | 01.01.2013 | Art. 16 Abs. 1 | geändert | OGS 2012, 48 |
+| 04.12.2012 | 01.01.2013 | Art. 14 Abs. 3 | geändert | OGS 2012, 77 |
+| 04.12.2012 | 01.01.2013 | Art. 23 Abs. 1, b. | geändert | OGS 2012, 77 |
+| 04.12.2012 | 01.01.2013 | Art. 24 Abs. 1, b. | geändert | OGS 2012, 77 |
+| 04.12.2012 | 01.01.2013 | Art. 25 | totalrevidiert | OGS 2012, 77 |
 
-Für die Benützung der Ausnüchterungszelle ist ein Aufenthaltskostenbeitrag
-von Fr. 200.– pro Tag bzw. Nacht zu entrichten.
-Art. 27
+# Änderungstabelle - Nach Artikel
 
-Nebenkosten
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.12.2010 | 01.01.2011 | Erstfassung | OGS 2010, 90 |
+| Art. 3 Abs. 2 | 31.01.2012 | 01.04.2012 | geändert | OGS 2012, 8 |
+| Art. 14 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 77 |
+| Art. 16 Abs. 1 | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
+| Art. 23 Abs. 1, b. | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 77 |
+| Art. 24 Abs. 1, b. | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 77 |
+| Art. 25 | 04.12.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 77 |
 
-1
-
-Die gelegentliche Abgabe von Medikamenten und die Beiträge an die
-Unfallversicherung sowie an das Schweizerische Ausbildungszentrum für
-das Strafvollzugspersonal sind im Kostgeld inbegriffen.
-2
-
-Die Kosten einer ärztlichen Behandlung sind darin nicht inbegriffen.
-
-3
-
-Die zusätzlichen Bezüge gehen zulasten der Insassen. Die Miete des
-Fernsehers beträgt Fr. 1.– pro Tag.
-
-4
-Mittellose Insassen haben die Möglichkeit, folgende Bezüge nach Art. 9
-dieser Ausführungsbestimmungen auf Kredit vorzunehmen:
-a. Briefmarken in beschränktem Rahmen;
-b. Telefongespräche;
-c. Miete eines Fernsehers;
-d. 6 Zigaretten pro Tag.
-
-Art. 28
-
-Rechnungsstellung
-
-1
-Die Beitragspflicht der Insassen an die Kosten der Halbgefangenschaft
-kann mittels Barvorschüssen sichergestellt werden.
-2
-
-Die Rechnungsstellung an die kantonalen Amtsstellen erfolgt einmal
-jährlich. Den ausserkantonalen Einweisungsbehörden wird das Kostgeld
-monatlich in Rechnung gestellt.
-3
-
-Bei durch eine militärische Behörde Eingewiesenen richtet sich die
-Rechnungsstellung nach dem Militärstrafrecht.
-
-AB zur Gefängnisordnung
-
-Art. 29
-
-330.211
-
-Kostengutsprache
-
-Die Gefängnisverwaltung kann von den ausserkantonal einweisenden
-Behörden eine Kostengutsprache verlangen.
-Art. 30
-
-Reservationsgebühr
-
-Bei Reservationen kann die Gefängnisverwaltung eine Reservationsgebühr
-im Umfang des Kostgelds für längstens sieben Tage erheben.
-
-IX. Schlussbestimmungen
-Art. 31
-
-Sanktionen
-
-1
-Das Disziplinarrecht richtet sich nach Art. 12 der Gefängnisordnung. Diese
-Ausführungsbestimmungen gelten als allgemeine Regelungen im Sinne von
-Art. 12 Abs. 2 Bst. a der Gefängnisordnung.
-2
-
-Die zivil- und strafrechtliche Verfolgung bleibt vorbehalten.
-
-3
-
-Die Geltendmachung von Schadenersatzansprüchen und Genugtuungsforderungen gegen die Gefängnisverwaltung richtet sich nach dem
-kantonalen Haftungsgesetz. Die entsprechenden Ansprüche sind bei der
-Aufsichtsbehörde geltend zu machen.
-Art. 32
-
-Aufhebung bisherigen Rechts
-
-Die
-Ausführungsbestimmungen
-über
-die
-Aufenthaltsund
-Verpflegungskosten der Gefängnisinsassen vom 26. November 1991 6
-werden aufgehoben.
-Art. 33
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
-
-6
-
-LB XXI, 337, XXIV, 246, ABl 2005,73
+[^1]: GDB 101.0
+[^2]: GDB 330.21
+[^3]: GDB 330.11
+[^4]: Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) am 1. November 2016 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^5]: Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) am 1. November 2016 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^6]: OGS 1981, 89, OGS 1997, 61, OGS 2005, 7
