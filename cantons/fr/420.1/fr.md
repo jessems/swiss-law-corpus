@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.1"
 title: "Gesetz über die Berufsbildung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/19482/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/19486/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4513"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Loi
 du 13 décembre 2007
 
 sur la formation professionnelle (LFP)
-
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle
 (LFPr) ;
@@ -39,13 +38,10 @@ b) l’institution de mesures cantonales en matière de formation
 professionnelle initiale, supérieure et continue à des fins
 professionnelles.
 2 La législation spéciale est réservée.
+
 Art. 2
-
 Buts
-
-1
-
-La présente loi vise à appliquer et à développer le contenu de la
+1 La présente loi vise à appliquer et à développer le contenu de la
 législation fédérale sur la formation professionnelle, notamment la
 préparation à la formation professionnelle initiale, la maturité
 
@@ -90,7 +86,9 @@ disposent autrement.
 1) Actuellement : Direction de l’économie et de l’emploi.
 
 Art. 4
+
 b) Compétences particulières
+
 La Direction est en outre compétente pour :
 a) conclure, avec l'accord préalable du Conseil d'Etat, des mandats avec
 des prestataires de la formation professionnelle ;
@@ -117,14 +115,14 @@ Art. 6
 
 b) Tâches particulières
 
-1
-
 Le Service assure la mise en œuvre de mesures encourageant le
 développement de la formation professionnelle, en incitant notamment les
 partenaires de la formation professionnelle à la création de places de
 formation.
 2 Il informe, conseille et encadre en outre tous les partenaires de la
 formation professionnelle et les personnes en cours de formation.
+1
+
 Art. 7
 
 Commission de la formation professionnelle
@@ -141,30 +139,26 @@ représentés.
 adultes.
 
 Art. 8
-
 b) Fonctionnement
-
-1
-
-Le conseiller d’Etat-Directeur ou la conseillère d’Etat-Directrice
+1 Le conseiller d’Etat-Directeur ou la conseillère d’Etat-Directrice
 responsable de la formation professionnelle assure la présidence de la
 Commission cantonale.
 2 Le secrétariat est assuré par le Service.
-3 Pour le surplus, le fonctionnement de la Commission est régi par le
+
+Pour le surplus, le fonctionnement de la Commission est régi par le
 règlement sur l’organisation et le fonctionnement des commissions de
 l’Etat.
 3
 
-Formation professionnelle – L
+3
 
-Art. 9
+Formation professionnelle – L
 
 420.1
 
+Art. 9
 c) Rôle et attributions
-
 1 La Commission cantonale est un organe consultatif de la Direction et du
-
 Service, sous réserve des compétences décisionnelles attribuées par la
 présente loi.
 2 Les attributions de la Commission cantonale sont notamment les
@@ -189,6 +183,7 @@ qui a pour but d’aider au financement de la formation professionnelle dans
 le canton.
 2 Pour ce faire, elle crée et alimente un fonds en faveur de la formation
 professionnelle.
+
 Art. 11
 b) Membres et statuts
 L’Association réunit, en tant que membres, l’Etat, l’ensemble des
@@ -207,19 +202,22 @@ Formation professionnelle – L
 CHAPITRE 3
 Centres de formation professionnelle
 Art. 12
+
 Définition et subordination
-1 Les écoles professionnelles, les institutions telles que notamment les
+
+Les écoles professionnelles, les institutions telles que notamment les
 écoles de métiers et les écoles stages, ainsi que les centres de formation
 continue sont les centres de formation professionnelle du canton.
+1
+
 2 Les centres de formation professionnelle sont subordonnés au Service.
+
 Art. 13
 
 Offre de cours
 
 1 Le Service est compétent en matière d’offre de cours.
-2
-
-Les centres de formation professionnelle assurent l’enseignement
+2 Les centres de formation professionnelle assurent l’enseignement
 obligatoire défini par les ordonnances sur la formation professionnelle
 initiale (ci-après : ordonnances sur la formation), sous réserve des accords
 intercantonaux et d’autres conventions de prestations.
@@ -234,10 +232,9 @@ l’opportunité d’ouvrir des classes supplémentaires et peut, par mandats,
 confier à des tiers la tâche de dispenser l’enseignement obligatoire et les
 autres cours.
 5 Le Conseil d’Etat édicte des dispositions en matière d’offre de cours.
+
 Art. 14
-
 Autres tâches
-
 Les tâches des centres de formation professionnelle sont en outre les
 suivantes :
 a) dispenser l’enseignement professionnel ;
@@ -264,6 +261,7 @@ Conférence).
 2 La Conférence est subordonnée au Service.
 3 Elle édicte son propre règlement qu’elle soumet à l’approbation du
 Service et se charge d’organiser son secrétariat.
+
 Art. 16
 
 b) Tâches
@@ -283,11 +281,8 @@ l’année scolaire et les dates des procédures de qualification.
 CHAPITRE 4
 Personnes en formation
 Art. 18
-
 Droit d’information
-
 1 La personne en formation a le droit d’être informée par le Service et les
-
 autres prestataires de la formation professionnelle sur les questions la
 concernant.
 2 De même, elle peut demander à être consultée dans le cadre de ces
@@ -299,14 +294,11 @@ considération.
 
 Formation professionnelle – L
 
-Art. 19
-
 420.1
 
+Art. 19
 Obligations de la personne en formation
-
 1 La personne en formation est tenue de fréquenter les cours définis pour
-
 son cursus et de participer aux activités accessoires organisées par les
 centres de formation professionnelle.
 2 Le Conseil d’Etat édicte des dispositions en matière d’obligations des
@@ -322,6 +314,7 @@ Supports didactiques et moyens d’enseignement
 des frais d’acquisition des supports didactiques et des moyens
 d’enseignement nécessaires à la formation envisagée.
 2 Le Conseil d’Etat édicte les dispositions particulières.
+
 TITRE DEUXIÈME
 Structure de la formation
 CHAPITRE 5
@@ -352,10 +345,11 @@ Formation professionnelle – L
 
 420.1
 
-2
-
 A défaut de disposition spécifique, les articles relatifs à la formation
 initiale sont applicables.
+
+2
+
 Art. 23
 
 Personnes en difficulté majeure ou handicapées
@@ -379,11 +373,7 @@ formation à la pratique professionnelle.
 4 Le Conseil d’Etat édicte des dispositions complémentaires en matière
 d’aide financière directe.
 Art. 24
-
 Echange d’informations entre prestataires
-
-1
-
 Si la réussite de la formation d’une personne paraît compromise,
 notamment par des prestations insuffisantes ou un comportement inadéquat,
 les prestataires de la formation scolaire et les prestataires de la formation à
@@ -392,6 +382,8 @@ après avoir consulté la personne concernée et, le cas échéant, son
 représentant légal.
 2 Le Conseil d’Etat définit le cadre et les conditions de cet échange
 d’informations.
+1
+
 2. Formation à la pratique professionnelle
 Art. 25
 
@@ -400,7 +392,6 @@ a) Octroi
 1 Sur le préavis de la commission d’apprentissage concernée, le Service
 délivre une autorisation provisoire ou définitive de former des apprenti-e-s
 aux prestataires de la formation à la pratique professionnelle qui en ont fait
-
 8
 
 Formation professionnelle – L
@@ -415,9 +406,7 @@ limitée à une seule personne en formation.
 3 L’autorisation définitive de former des apprenti-e-s est accordée si toutes
 les conditions d’octroi sont remplies dans la durée.
 Art. 26
-
 b) Retrait
-
 Le Service peut retirer l’autorisation de former des apprenti-e-s notamment
 lorsque les conditions à la base de l’octroi d’une telle autorisation ne sont
 plus remplies.
@@ -430,25 +419,20 @@ c) Perte
 de personne en formation sous contrat d’apprentissage durant cinq années
 consécutives perdent automatiquement leur autorisation de former des
 apprenti-e-s.
+
 2 Le Service peut, sur demande, accorder des prolongations.
+
 Art. 28
-
 Contrat d’apprentissage
-
-1
-
-Le Service approuve le contrat d’apprentissage, sur le préavis de la
+1 Le Service approuve le contrat d’apprentissage, sur le préavis de la
 commission d’apprentissage concernée.
 2 En cas de cessation de l’activité du prestataire de la formation à la
 pratique professionnelle ou de difficultés rencontrées par ce dernier, le
 Service veille à ce que la formation initiale entamée puisse, autant que
 possible, être terminée normalement.
 Art. 29
-
 Formation des formateurs et formatrices
-
 1 Le Service assure la formation des formateurs et formatrices à la pratique
-
 professionnelle et délivre les attestations aux personnes qui remplissent les
 exigences définies par l’ordonnance fédérale sur la formation
 professionnelle.
@@ -463,14 +447,18 @@ Formation professionnelle – L
 
 3. Formation scolaire
 Art. 30
+
 Organisation
-1 La formation scolaire, y compris l’enseignement relatif à la maturité
+
+La formation scolaire, y compris l’enseignement relatif à la maturité
 professionnelle fédérale, est dispensée par les écoles professionnelles, les
 écoles de métiers, les écoles stages et les institutions liées par mandat à la
 Direction.
 2 L’organisation de ces écoles et institutions est établie par le Conseil
 d’Etat, sous réserve des dispositions particulières contenues dans la
 présente loi.
+1
+
 Art. 31
 
 Ecoles professionnelles
@@ -529,6 +517,7 @@ sensibilisent les personnes en formation notamment à la sécurité routière, �
 la prévention des accidents domestiques et à la prévention en matière de
 santé.
 2 Le Conseil d’Etat édicte les dispositions particulières.
+
 Art. 36
 
 f) Personnel
@@ -557,12 +546,10 @@ mois.
 2 La démission est présentée pour la fin d’une année scolaire.
 3 Elle peut être présentée pour un autre terme en cas de justes motifs ou si
 les parties en conviennent ainsi.
+
 Art. 39
-
 Lieu de formation
-
 1 Dans le canton, le Service décide du lieu de formation scolaire de la
-
 personne en formation, sans que cette dernière ait droit à une quelconque
 indemnité.
 2 Si l’enseignement obligatoire d’une formation n’est pas dispensé dans le
@@ -575,19 +562,20 @@ déplacement.
 
 Formation professionnelle – L
 
-Art. 40
-
 420.1
 
+Art. 40
 Application aux autres institutions
-
 Les dispositions relatives aux écoles professionnelles sont applicables
 notamment aux écoles de métiers, aux écoles stages et aux institutions liées
 par mandat à la Direction.
 4. Cours interentreprises
 Art. 41
+
 Organisation
+
 1 Les organisations du monde du travail concernées instituent, pour une ou
+
 plusieurs professions, une commission de cours interentreprises chargée
 d’organiser des cours interentreprises et d’en assurer le financement.
 2 Le Service assiste les commissions de cours interentreprises dans la mise
@@ -601,12 +589,11 @@ Art. 42
 Fréquentation
 
 1 La fréquentation des cours interentreprises est obligatoire.
-2
-
-A moins d'une dérogation accordée par le Service, les personnes en
+2 A moins d'une dérogation accordée par le Service, les personnes en
 formation qui suivent leur formation scolaire dans le canton ont l’obligation
 de suivre les cours interentreprises dans le canton, sauf si ces derniers n’y
 sont pas offerts.
+
 Art. 43
 Dérogations
 Le Service est compétent pour octroyer des dérogations, notamment si une
@@ -624,19 +611,20 @@ entre prestataire de la formation à la pratique professionnelle et personne en
 formation.
 3 Le Service peut confier tout ou partie de la surveillance à des
 commissions d’apprentissage ou à des tiers.
-
 12
 
 Formation professionnelle – L
 
-420.1
-
 Art. 45
+
+420.1
 
 Commissions d’apprentissage
 a) Institution et fonctionnement
+
 1 Le Service institue des commissions d’apprentissage.
 2 Le Conseil d’Etat édicte les dispositions relatives au fonctionnement des
+
 commissions d’apprentissage.
 Art. 46
 
@@ -686,18 +674,25 @@ Formation professionnelle – L
 CHAPITRE 6
 Formation professionnelle supérieure
 Art. 48
+
 Principe
-1 Le Service peut mettre sur pied des cours préparatoires aux examens
+
+Le Service peut mettre sur pied des cours préparatoires aux examens
 professionnels fédéraux et aux examens professionnels fédéraux supérieurs
 en confiant notamment la tenue de ces cours aux centres de formation
 continue, en collaboration avec les organisations du monde du travail.
 2 Avec l’accord du Conseil d’Etat, il peut mettre sur pied des filières de
 formation professionnelle supérieure reconnues par la Confédération.
+1
+
 CHAPITRE 7
 Formation continue à des fins professionnelles
 Art. 49
+
 Principe
+
 1 La formation continue à des fins professionnelles (ci-après : la formation
+
 continue) est dispensée notamment par les centres de formation continue,
 les organisations du monde du travail et les écoles professionnelles.
 2 Le Conseil d’Etat édicte les dispositions relatives aux centres de
@@ -714,15 +709,14 @@ certification reconnue.
 imposées aux institutions actives dans la formation continue.
 CHAPITRE 8
 Procédures de qualification, certificats et titres
+
 Art. 51
 Principe
-Le Service conduit toutes les procédures de qualification en vue de
+1 Le Service conduit toutes les procédures de qualification en vue de
 l’obtention de certificats, d’attestations ou de titres, y compris celles qui ont
 trait à la prise en compte des acquis notamment, sous réserve des
 conventions et des accords nationaux ou intercantonaux sur les procédures
 de qualification, et prend les décisions y relatives.
-
-1
 
 14
 
@@ -746,12 +740,9 @@ a) Institution
 1 Le Service institue des commissions de qualification et nomme les
 membres qui les composent.
 2 Les commissions de qualification sont rattachées au Service.
+
 Art. 53
-
 b) Composition
-
-1
-
 Chaque commission de qualification est composée d’un maximum de
 onze membres.
 2 Dans la mesure du possible, les organisations du monde du travail doivent
@@ -761,6 +752,8 @@ concerné.
 3 Chaque commission de qualification doit également comprendre, dans la
 mesure du possible, au moins un membre du corps enseignant des écoles
 professionnelles concernées par la procédure de qualification.
+1
+
 Art. 54
 c) Attributions
 Les attributions des commissions de qualification sont notamment les
@@ -782,25 +775,19 @@ proposition de promotion.
 
 Formation professionnelle – L
 
-Art. 56
-
 420.1
 
+Art. 56
 Centres de formation professionnelle
-
 1 Si aucune commission de qualification n’a pu être instituée, le Service
-
 peut confier aux centres de formation professionnelle ou à des tiers les
 tâches relevant des commissions de qualification.
 2 Le personnel qualifié des centres de formation professionnelle peut, dans
 tous les cas, être appelé, dans le cadre de son activité ordinaire, à officier en
 tant qu’expert aux procédures de qualification.
 Art. 57
-
 Prise en compte des acquis
-
 1 Les dispositions relatives aux procédures de qualification sont applicables
-
 aux procédures de prise en compte des acquis.
 2 Le Conseil d’Etat édicte les dispositions complémentaires.
 
@@ -814,8 +801,6 @@ Art. 59
 
 b) Exception
 
-1
-
 Lors des procédures de qualification liées à une formation initiale en
 entreprise, les frais y relatifs sont à la charge des prestataires de la
 formation à la pratique professionnelle lorsque la procédure de qualification
@@ -824,19 +809,17 @@ formation scolaire.
 2 Les coûts engendrés par l’achat de matériel et par la location des locaux
 sont pris en charge par les prestataires de la formation à la pratique
 professionnelle.
+1
+
 Art. 60
-
 Publication
-
 La publication des nom et prénom ainsi que de la profession apprise des
 personnes en formation qui ont obtenu un certificat, une attestation ou un
 autre titre au sens de la législation sur la formation professionnelle est
 autorisée, à la condition que le consentement préalable des personnes en
 formation concernées ait été obtenu.
 Art. 61
-
 Indication sur les titres
-
 Le Conseil d’Etat détermine les indications devant figurer sur les
 certificats, attestations ou titres délivrés au terme de la formation.
 
@@ -851,13 +834,17 @@ Financement
 CHAPITRE 9
 Principes
 Art. 62
+
 Forfaits versés par la Confédération
-1 Les forfaits versés par la Confédération servent uniquement au
+
+Les forfaits versés par la Confédération servent uniquement au
 financement des tâches définies par la législation fédérale.
 2 Le Conseil d’Etat, sur la base des critères contenus dans la législation
 fédérale, la présente loi et son règlement d’exécution, répartit ces forfaits
 entre les différents prestataires et mandataires reconnus en matière de
 formation professionnelle.
+1
+
 Art. 63
 
 Financement de l’Etat
@@ -866,7 +853,6 @@ Financement de l’Etat
 
 la formation professionnelle dans le canton.
 2 L’Etat peut participer également au financement de projets ou de toute
-
 autre mesure découlant d’accords ou de conventions et s’inscrivant dans la
 coopération intercantonale en matière de formation professionnelle.
 CHAPITRE 10
@@ -880,7 +866,6 @@ Financement et gestion des infrastructures
 
 entreprise et de la formation continue.
 2 Les dépenses de fonctionnement et d’investissement de ces infrastructures
-
 sont déterminées par l’Association, dans les limites des possibilités
 financières des collectivités publiques.
 3 Les dépenses engagées par l’Association sont soumises au contrôle
@@ -907,6 +892,7 @@ a) de fonctionnement
 infrastructures de la formation initiale en entreprise et de la formation
 continue sont déterminées par l’Association et réparties de la façon
 suivante :
+
 a) 25 % à la charge de l’Etat ;
 b) 25 % à la charge des communes du lieu de formation à la pratique
 professionnelle, proportionnellement au nombre de personnes en
@@ -933,20 +919,14 @@ Art. 68
 
 Contribution patronale
 a) Perception
-1 La contribution patronale est versée par tous les employeurs, au sens de la
+1 La contribution patronale est versée par tous les employeurs et toutes les
+personnes exerçant une activité lucrative indépendante, au sens de la
 législation sur les allocations familiales.
 2 Les salaires du personnel agricole ainsi que ceux des forestiers-bûcherons
 et forestières-bûcheronnes ne sont pas soumis à la contribution patronale.
 3 Cette contribution se calcule en pour-mille des salaires soumis à
 contribution pour les allocations familiales, et son taux est fixé par le
 Conseil d’Etat.
-Art. 69
-
-b) Excédent
-
-1 Le montant provenant de la perception de la contribution patronale qui
-
-excède la part à la charge des employeurs est rétrocédé à une fondation
 
 18
 
@@ -954,6 +934,10 @@ Formation professionnelle – L
 
 420.1
 
+Art. 69
+b) Excédent
+1 Le montant provenant de la perception de la contribution patronale qui
+excède la part à la charge des employeurs est rétrocédé à une fondation
 constituée en vue, notamment, de promouvoir la formation professionnelle,
 de compléter et de perfectionner l’équipement technique des centres de
 formation professionnelle et des ateliers de cours interentreprises, de
@@ -961,12 +945,17 @@ soutenir des actions d'information et de promotion de la formation
 professionnelle ainsi que de promouvoir la formation continue sous toutes
 ses formes.
 2
+
 L'Etat est représenté au sein du conseil de fondation.
-3
 La fondation bénéficiaire remet annuellement un rapport d’activité au
 Conseil d’Etat.
+
+3
+
 Art. 70
+
 c) Encaissement et réclamation
+
 Le Conseil d’Etat fixe le mode d’encaissement des contributions et la
 procédure de réclamation.
 CHAPITRE 11
@@ -984,15 +973,18 @@ des forfaits versés par la Confédération allouées pour ces objets.
 CHAPITRE 12
 Ecolages et émoluments
 Art. 72
+
 Principe
+
 A moins qu’une disposition de la législation fédérale, des accords
 intercantonaux ou de la présente loi n'instaure la gratuité, la fréquentation
 d’un centre de formation professionnelle est soumise à un écolage.
 2 Les procédures de qualification, sous réserve de l’article 41 LFPr, et les
 prestations particulières offertes par la Direction, le Service ou les centres
 de formation professionnelle font l’objet d’émoluments.
-3 Les écolages et les émoluments sont fixés par le Conseil d’Etat.
 1
+
+3 Les écolages et les émoluments sont fixés par le Conseil d’Etat.
 
 19
 
@@ -1020,7 +1012,7 @@ professionnelle principalement dans le canton, à moins qu’un tel
 enseignement n’y soit pas offert gratuitement.
 Art. 74
 b) Ecoles de métiers et écoles stages
-L’enseignement obligatoire d’une formation initiale, y compris
+1 L’enseignement obligatoire d’une formation initiale, y compris
 l’enseignement menant à la maturité professionnelle fédérale, dispensé par
 une école de métiers ou une école stages est gratuit pour les personnes en
 formation au bénéfice d’un contrat d’apprentissage.
@@ -1031,8 +1023,6 @@ personnes sans contrat d’apprentissage.
 dispensé par ces écoles, ou considérées comme telles, situées hors du
 canton, lorsque les écoles cantonales ou les institutions reconnues par la
 Direction le proposent.
-1
-
 Art. 75
 
 Prestations des tiers
@@ -1049,12 +1039,10 @@ l’encaissement de ces taxes directement auprès des bénéficiaires.
 
 Formation professionnelle – L
 
-Art. 76
-
 420.1
 
+Art. 76
 Paiement
-
 Sauf dispositions contraires contenues dans la législation fédérale, dans la
 législation cantonale ou dans les accords intercantonaux, le paiement des
 écolages, des émoluments ou des taxes est assuré par les bénéficiaires des
@@ -1125,10 +1113,11 @@ Art. 84
 Entrée en vigueur et referendum
 
 1 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
-2
 
 La présente loi est soumise au referendum législatif. Elle n’est pas
 soumise au referendum financier.
+2
+
 1) Date d’entrée en vigueur : 1er janvier 2008 (ACE 29.1.2008).
 
 22
