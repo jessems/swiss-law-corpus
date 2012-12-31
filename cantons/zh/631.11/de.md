@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/124549/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/124552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22362"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Erklärungen des Steuerpflichtigen oder eines Dritten festgehalten
 werden.
 2 Eingaben und Kopien der ausgehenden Mitteilungen an den
 Steuerpflichtigen werden geordnet aufbewahrt.
-1. 7. 11 - 73
+1. 1. 13 - 79
 
 1
 
@@ -133,7 +133,7 @@ tes wegen an die zuständige Behörde überwiesen. Für die Einhaltung eine unri
 der Fristen ist der Zeitpunkt der Einreichung bei der unzuständigen Amtsstelle
 Behörde massgebend.
 
-1. 7. 11 - 73
+1. 1. 13 - 79
 
 3
 
@@ -268,7 +268,7 @@ kommunalen
 lich derjenigen über die Höhe der Gebühren, sinngemäss auch in Verfahren vor kommunalen Steuerbehörden.
 3 Die Gebühren fallen in die Kasse der politischen Gemeinde.
 
-1. 7. 11 - 73
+1. 1. 13 - 79
 
 5
 
@@ -339,8 +339,8 @@ abgeschlossene Steuerperiode.
 Regel
 2 Ein weiteres Steuererklärungsformular wird zugestellt, wenn im
 laufenden Kalenderjahr die kantonale Steuerpflicht endet. Das Steuererklärungsformular bezieht sich diesfalls auf die laufende Steuerperiode bis zur Beendigung der kantonalen Steuerpflicht.
-§ 34. Steuerpflichtigen natürlichen Personen wird erstmals bis b. Mündigkeit
-Ende Januar des Kalenderjahres, in dem sie das 19. Altersjahr zurücklegen, ein Steuererklärungsformular für die vergangene Steuerperiode
+§ 34. Steuerpflichtigen natürlichen Personen wird erstmals bis b. VolljährigEnde Januar des Kalenderjahres, in dem sie das 19. Altersjahr zurück- keit13
+legen, ein Steuererklärungsformular für die vergangene Steuerperiode
 zugestellt. Vorbehalten bleibt § 52 Abs. 1 Satz 2 StG2.
 § 35. Zur Vornahme der ersten gemeinsamen Einschätzung nach c. Heirat
 der Heirat für die auf diese folgende Steuerperiode wird den Ehegatten erstmals im übernächsten Kalenderjahr ein gemeinsames Steuererklärungsformular zugestellt.
@@ -356,7 +356,7 @@ folgenden Kalenderjahres ein Steuererklärungsformular zugestellt,
 wie wenn er im Zeitpunkt des Todes des verstorbenen Ehegattens neu
 in die Steuerpflicht eingetreten wäre.
 
-1. 7. 11 - 73
+1. 1. 13 - 79
 
 7
 
@@ -449,7 +449,7 @@ dem die Steuerperiode endet,
 b. bei Beginn der Steuerpflicht nach dem 31. Dezember des Vorjahres
 der 30. September gemäss lit. a, sofern bis zum 30. Juni eine provisorische Rechnung zugestellt wird; in den übrigen Fällen verschiebt
 sich der Verfalltag auf den 1. Januar des folgenden Kalenderjahres,
-1. 7. 11 - 73
+1. 1. 13 - 79
 
 9
 
@@ -533,7 +533,7 @@ Fünfter Abschnitt: Das Inventar
 amt sowie in den Fällen, in denen eine andere Gemeinde als Einschätzungsgemeinde in Betracht kommt, an das Steueramt dieser
 Gemeinde weiter.
 
-1. 7. 11 - 73
+1. 1. 13 - 79
 
 11
 
@@ -569,13 +569,16 @@ der Inventaraufnahme ausgefertigt.
 2 Das kantonale Steueramt kann ausnahmsweise die Frist zur Einreichung des Inventars erstrecken.
 3 Mit dem Inventar sind dem kantonalen Steueramt alle zur Prüfung nötigen Belege einzureichen.
 
-6. Vormundschaftliches oder
-gerichtliches
-Inventar
+6. Inventare der
+Kindes- und
+Erwachsenenschutzbehörden
+oder der
+Gerichte
 
-§ 63. Stellt das kommunale oder kantonale Steueramt fest, dass
-ein vormundschaftliches oder gerichtliches Inventar unvollständig ist,
-macht es der Vormundschaftsbehörde oder dem Gericht Mitteilung.
+§ 63.13 Stellt das kommunale oder kantonale Steueramt fest, dass
+ein durch die Kindes- und Erwachsenenschutzbehörde oder das Gericht
+angeordnetes Inventar unvollständig ist, macht es der Behörde oder
+dem Gericht Mitteilung.
 
 Zweiter Teil: Gemeindesteuern
 Erster Abschnitt: Allgemeine Gemeindesteuern
@@ -637,7 +640,7 @@ festgehalten werden.
 dessen Verlangen das amtliche Formular für Auskünfte. Die Gemeindesteuerämter sind dem Erwerber zur Auskunft verpflichtet.
 5 Der Erwerber ist berechtigt, vom Veräusserer für den mutmasslichen Betrag der Grundstückgewinnsteuer Sicherstellung zu verlangen; die Notare sind verpflichtet, eine Sicherstellung auf Verlangen
 entgegenzunehmen.
-1. 7. 11 - 73
+1. 1. 13 - 79
 
 13
 
@@ -732,7 +735,7 @@ LS 631.1.
 1. Januar 2001.
 2
 
-1. 7. 11 - 73
+1. 1. 13 - 79
 
 15
 
@@ -752,5 +755,7 @@ Kraft seit 1. August 2010.
 Kraft seit 1. Januar 2011.
 12 Aufgehoben durch RRB vom 2. Februar 2011 (OS 66, 329; ABl 2011, 392). In
 Kraft seit 1. Juni 2011.
+13 Fassung gemäss RRB vom 7. November 2012 (OS 67, 613; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
 
 16
