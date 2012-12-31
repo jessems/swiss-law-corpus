@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "623.312"
 title: "Verordnung zum Bundesgesetz über die Verrechnungssteuer"
 lang: "de"
-version: "2001-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/623.312/versions/662/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/623.312/versions/3762/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/93"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die Verrechnungssteuer
 
-Vom 14.11.2001 (Stand 01.01.2001)
+Vom 14.11.2001 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -46,9 +46,9 @@ beschliesst:
 
 <sup>1</sup> Das Gemeindesteueramt nimmt Rückerstattungsanträge entgegen und leitet sie an das Kantonale Steueramt weiter.
 
-###### § 4 Steuerrekursgericht
+###### § 4 Spezialverwaltungsgericht \*
 
-<sup>1</sup> Rekurskommission ist das Steuerrekursgericht.
+<sup>1</sup> Rekurskommission ist das Spezialverwaltungsgericht. \*
 
 # 2. Steuerrückerstattung
 
@@ -94,11 +94,11 @@ beschliesst:
 
 ###### § 11 Beschwerde
 
-<sup>1</sup> Gegen Einspracheentscheide kann innert 30 Tagen nach der Eröffnung beim Steuerrekursgericht schriftlich Beschwerde erhoben werden.
+<sup>1</sup> Gegen Einspracheentscheide kann innert 30 Tagen nach der Eröffnung beim Spezialverwaltungsgericht schriftlich Beschwerde erhoben werden. \*
 
-<sup>2</sup> Die Beschwerde ist beim Kantonalen Steueramt einzureichen. Dieses überweist sie mit den Akten und seiner Vernehmlassung dem Steuerrekursgericht.
+<sup>2</sup> Die Beschwerde ist beim Kantonalen Steueramt einzureichen. Dieses überweist sie mit den Akten und seiner Vernehmlassung dem Spezialverwaltungsgericht. \*
 
-<sup>3</sup> Für das Beschwerdeverfahren gelten unter Vorbehalt von Art. 54 VStG die Bestimmungen der Verordnung über die Organisation der kantonalen Steuerrekurskommission[^4] und das Rekursverfahren vom 25. Juli 1968[^5].
+<sup>3</sup> Für das Beschwerdeverfahren gelten unter Vorbehalt von Art. 54 VStG die Bestimmungen des kantonalen Verfahrensrechts. \*
 
 # 3. Strafbestimmung
 
@@ -112,7 +112,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt unter Vorbehalt der Genehmigung durch den Bund rückwirkend auf den 1. Januar 2001 in Kraft.
 
-<sup>2</sup> Die Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer vom 18. Mai 1967[^6] ist aufgehoben.
+<sup>2</sup> Die Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer vom 18. Mai 1967[^4] ist aufgehoben.
 
 Aarau, 14. November 2001
 
@@ -135,16 +135,24 @@ Pfirter
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 14.11.2001 | 01.01.2001 | Erlass | Erstfassung | 2001 S. 256 |
+| 27.06.2012 | 01.01.2013 | § 4 | Titel geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 4 Abs. 1 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 11 Abs. 1 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 11 Abs. 2 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 11 Abs. 3 | geändert | 2012/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.11.2001 | 01.01.2001 | Erstfassung | 2001 S. 256 |
+| § 4 | 27.06.2012 | 01.01.2013 | Titel geändert | 2012/5-09 |
+| § 4 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 11 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 11 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 11 Abs. 3 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 
 [^1]: SR 642.21
 [^2]: SAR 651.100
 [^3]: SR 642.211
-[^4]: Heute: Steuerrekursgericht
-[^5]: SAR 271.161
-[^6]: AGS Bd. 6 S. 647; Bd. 7 S. 627
+[^4]: AGS Bd. 6 S. 647; Bd. 7 S. 627
