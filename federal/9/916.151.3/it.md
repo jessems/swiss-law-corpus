@@ -4,22 +4,22 @@ sr: "916.151.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/789"
 title: "Ordinanza del DEFR del 2 novembre 2006 concernente la produzione e la commercializzazione del materiale di moltiplicazione delle piante di vite (Ordinanza del DEFR sulle piante di vite)"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/789/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-789-20120701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/789/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-789-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.151.3
-Ordinanza del DFE
+Ordinanza del DEFR
 concernente la produzione e la commercializzazione
 del materiale di moltiplicazione delle piante di vite
-(Ordinanza del DFE sulle piante di vite)
-del 2 novembre 2006 (Stato 1° luglio 2012)
+(Ordinanza del DEFR sulle piante di vite)
+del 2 novembre 2006 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia,
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) 1
 visti gli articoli 9 capoversi 1 e 2, 11 capoverso 2, 12 capoverso 3, 13,
 14 capoverso 2, 15, 17 capoverso 6, 20 e 21 capoverso 1 dell’ordinanza
-del 7 dicembre 19981 sul materiale di moltiplicazione,2
+del 7 dicembre 19982 sul materiale di moltiplicazione,3
 ordina:
 
 Sezione 1: Campo d’applicazione
@@ -46,19 +46,15 @@ Materiale di moltiplicazione
 1 Per materiale di moltiplicazione si intendono parti di piante di vite e piante di vite.
 2 Per parti di piante di vite si intendono:
 
-a.
-
-sarmenti: tralci di un anno;
-
-b.
-
-tralci erbacei: tralci non lignificati;
-
 RU 2006 5193
 1
-RS 916.151
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
-Nuovo testo giusta il n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+RS 916.151
+3
+Nuovo testo giusta il n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
 
 1
@@ -66,6 +62,14 @@ Nuovo testo giusta il n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° 
 916.151.3
 
 Agricoltura
+
+a.
+
+sarmenti: tralci di un anno;
+
+b.
+
+tralci erbacei: tralci non lignificati;
 
 c.
 
@@ -98,14 +102,14 @@ mediante innesto la cui parte sotterranea è radicata.
 
 Art. 4
 
-Coltura, vigneto di viti-madri, vivaio di viti3
+Coltura, vigneto di viti-madri, vivaio di viti4
 
 1 Per coltura si intende una particella di moltiplicazione e il materiale di moltiplicazione che vi cresce.
 2 Per vigneto di viti-madri si intende una coltura di viti destinata alla produzione di
-parti di piante di vite.4
+parti di piante di vite.5
 3 Per vivaio di viti si intende una coltura di viti destinata alla produzione di piante di
 
-vite.5
+vite.6
 Art. 5
 
 Nucleo di conservazione
@@ -123,21 +127,19 @@ materiale di base ed il materiale certificato.
 2 Per materiale iniziale si intende il materiale di moltiplicazione:
 
 a.
-
-3
 4
 5
+6
 
 2
 
 ottenuto direttamente per via vegetativa dal materiale presente nel nucleo di
 conservazione;
-
-Nuovo testo giusta il n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
-Nuovo testo giusta il n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
-Nuovo testo giusta il n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
 
 916.151.3
@@ -245,10 +247,10 @@ Principio
 1 L’Ufficio federale dell’agricoltura (UFAG) pubblica il catalogo delle varietà di viti
 
 il cui materiale è ammesso alla certificazione e delle varietà di viti il cui materiale è
-ammesso alla produzione di materiale standard (catalogo delle varietà).6
+ammesso alla produzione di materiale standard (catalogo delle varietà).7
 2 I cloni ammessi alla certificazione sono riportati nel catalogo delle varietà sotto la
 corrispondente varietà.
-3 L’UFAG7, per tutte le varietà riportate nel catalogo delle varietà, compila un
+3 L’UFAG8, per tutte le varietà riportate nel catalogo delle varietà, compila un
 
 elenco delle principali caratteristiche distintive morfologiche e fisiologiche.
 4 Se è noto che il materiale di moltiplicazione di una determinata varietà è commer-
@@ -257,10 +259,10 @@ cializzato in un altro Paese sotto una denominazione diversa, pure quest’ultim
 dovrà figurare nel catalogo delle varietà.
 5 La denominazione di una varietà deve adempiere i requisiti di cui all’articolo 12
 
-della legge federale del 20 marzo 19758 sulla protezione delle novità vegetali. Le
+della legge federale del 20 marzo 19759 sulla protezione delle novità vegetali. Le
 varietà che al momento dell’entrata in vigore della presente ordinanza non sono
 protette vengono designate dalla denominazione che figura nel catalogo delle
-varietà.9
+varietà.10
 Art. 9
 
 Condizioni d’ammissione
@@ -290,19 +292,19 @@ il capoverso 1 se le condizioni giusta il capoverso 1 lettere b e c sono adempiu
 
 servizio ufficiale estero per stabilire se sono indenni da organismi nocivi secondo i
 
-6
 7
 8
 9
+10
 
 4
 
-Nuovo testo giusta il n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
-Nuova espr. giusta il n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Nuova espr. giusta il n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441). Di detta mod. é tenuto conto in tutto il presente testo.
 RS 232.16
-Nuovo testo giusta il n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
 
 916.151.3
@@ -326,7 +328,7 @@ del suo rappresentante.
 
 5 L’esame della varietà per stabilire se è distinta, stabile e omogenea è svolto secon-
 
-do le disposizioni della Direttiva 2004/29/CE della Commissione10. La descrizione
+do le disposizioni della Direttiva 2004/29/CE della Commissione11. La descrizione
 ufficiale delle varietà già commercializzate al 31 dicembre 1971 può far riferimento
 alla descrizione nelle pubblicazioni ampelografiche in cui è descritta la varietà.
 6 Una varietà la cui descrizione ufficiale è in preparazione può essere ammessa
@@ -350,25 +352,25 @@ Domanda di ammissione
 1 Le domande di ammissione nel catalogo delle varietà sono presentate all’UFAG
 
 dal costitutore o dal suo rappresentante. I richiedenti che non hanno domicilio o sede
-in Svizzera devono avere un rappresentante legale autorizzato in Svizzera.11
+in Svizzera devono avere un rappresentante legale autorizzato in Svizzera.12
 2 Il richiedente è tenuto a presentare un fascicolo di ammissione conforme alle
 
 indicazioni dell’UFAG.
 3 L’UFAG può, su richiesta di un gruppo di produttori o di un’organizzazione pro-
 
 fessionale, ammettere nel catalogo delle varietà una varietà non protetta dalla legge
-federale del 20 marzo 197512 sulla protezione delle novità vegetali, se la varietà
+federale del 20 marzo 197513 sulla protezione delle novità vegetali, se la varietà
 presenta un interesse particolare per la viticoltura.
 
-10
-
 11
+
 12
+13
 
 Direttiva 2004/29/CE della Commissione del 4 marzo 2004 relativa alla fissazione dei
 caratteri e delle condizioni minime per l’esame delle varietà di viti, GU L 71 del
 10.3.2004, pag. 22.
-Nuovo testo giusta il n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
 RS 232.16
 
@@ -403,7 +405,7 @@ l’ambiente;
 e.
 
 le condizioni per l’applicazione di misure preventive secondo l’articolo 148a
-capoverso 1 della legge del 29 aprile 199813 sull’agricoltura sono adempiute.
+capoverso 1 della legge del 29 aprile 199814 sull’agricoltura sono adempiute.
 
 Sezione 4: Certificazione del materiale di moltiplicazione
 Art. 13
@@ -412,7 +414,7 @@ Certificazione delle partite di materiale
 
 1 Una partita di materiale è certificata (s.l.) dall’UFAG se:
 
-a.14 la varietà in oggetto e, eventualmente, il rispettivo clone figurano nel catalogo delle varietà o, come passibili di riconoscimento, in un elenco riconosciuto equivalente;
+a.15 la varietà in oggetto e, eventualmente, il rispettivo clone figurano nel catalogo delle varietà o, come passibili di riconoscimento, in un elenco riconosciuto equivalente;
 b.
 
 il materiale di moltiplicazione è prodotto da un produttore riconosciuto;
@@ -440,20 +442,20 @@ all’allegato 1.
 2 Le domande di registrazione di colture vanno inoltrate all’UFAG entro il termine
 
 fissato da quest’ultimo.
-3 L’Ufficio federale incarica un laboratorio da esso riconosciuto di svolgere le anali-
+3 L’UFAG incarica un laboratorio da esso riconosciuto di svolgere le analisi previste
 
-si previste dall’allegato 1.
+dall’allegato 1.
 4 Il materiale presente nel nucleo di conservazione deve essere mantenuto in condi-
 
 zioni atte a:
 
-13
 14
+15
 
 6
 
 RS 910.1
-Nuovo testo giusta il n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
 
 916.151.3
@@ -469,10 +471,9 @@ b.
 
 garantire il mantenimento della varietà o del clone mediante selezione conservatrice.
 
-5 L’Ufficio federale può autorizzare, in deroga all’articolo 6 capoverso 2 lettera b,
+5 L’ UFAG può autorizzare, in deroga all’articolo 6 capoverso 2 lettera b, un produt-
 
-un produttore riconosciuto a produrre materiale iniziale; l’Ufficio federale stabilisce
-le esigenze relative a questa produzione.
+tore riconosciuto a produrre materiale iniziale; l’ UFAG stabilisce le esigenze relative a questa produzione.
 Art. 15
 
 Esigenze relative alle partite di materiale
@@ -482,15 +483,14 @@ Esigenze relative alle partite di materiale
 medesima categoria e della medesima varietà o, se del caso, dello stesso clone,
 prodotto dallo stesso produttore, nonché derivare da un unico raccolto. Il materiale
 di moltiplicazione deve adempiere le esigenze di cui all’allegato 2.
-2 L’Ufficio federale può autorizzare la moltiplicazione di una generazione supple-
-
-mentare di materiale di base se la disponibilità in materiale di moltiplicazione sul
-mercato non è sufficiente. Esso stabilisce le esigenze relative a questa produzione.
+2 L’ UFAG può autorizzare la moltiplicazione di una generazione supplementare di
+materiale di base se la disponibilità in materiale di moltiplicazione sul mercato non è
+sufficiente. Esso stabilisce le esigenze relative a questa produzione.
 
 Sezione 5: Produzione di materiale standard
 Art. 16
 Quale materiale standard può essere prodotto soltanto materiale di moltiplicazione:
-a.15 di una varietà registrata nel catalogo delle varietà o in un catalogo delle
+a.16 di una varietà registrata nel catalogo delle varietà o in un catalogo delle
 varietà riconosciuto equivalente;
 b.
 
@@ -509,26 +509,25 @@ Art. 17
 
 Procedura di riconoscimento
 
-1 Le domande di riconoscimento come produttore devono essere inoltrate all’Ufficio
+1 Le domande di riconoscimento come produttore devono essere inoltrate all’UFAG
 
-federale il quale accorda il riconoscimento e attribuisce un numero a ogni produttore.
+il quale accorda il riconoscimento e attribuisce un numero a ogni produttore.
 2 Per la produzione di materiale di moltiplicazione certificato (s.l.) e la produzione di
 
 materiale standard è necessario un riconoscimento specifico. I produttori che al
 momento dell’entrata in vigore della presente ordinanza sono già riconosciuti nel
-15
+quadro del passaporto delle piante sono considerati produttori riconosciuti di materiale standard.
+16
 
-Nuovo testo giusta il n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
 
 7
 
 916.151.3
+Art. 1817
 
 Agricoltura
-
-quadro del passaporto delle piante sono considerati produttori riconosciuti di materiale standard.
-Art. 1816
 
 Obblighi dei produttori
 
@@ -545,7 +544,7 @@ Art. 19
 Revoca del riconoscimento
 
 L’UFAG può revocare, parzialmente o totalmente, il riconoscimento di un produttore se constata che:
-a.17 le colture e la relativa documentazione non adempiono le esigenze della presente ordinanza;
+a.18 le colture e la relativa documentazione non adempiono le esigenze della presente ordinanza;
 b.
 
 la qualità del materiale di moltiplicazione commercializzato non adempie le
@@ -576,28 +575,29 @@ danneggiare il sistema di sicurezza o l’etichetta.
 3 Le esigenze relative all’imballaggio del materiale di moltiplicazione sono definite
 
 nell’allegato 3.
+4 Le etichette per il materiale certificato (s.l.) sono distribuite ai produttori secondo
 
-16
+le istruzioni dell’UFAG in base a una valutazione del potenziale di produzione,
+effettuata in occasione dell’ispezione ufficiale.
+
 17
+18
 
 8
 
-Nuovo testo giusta il n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
-Nuovo testo giusta il n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
 
 916.151.3
 
 Piante di vite
 
-4 Le etichette per il materiale certificato (s.l.) sono distribuite ai produttori secondo
-
-le istruzioni dell’Ufficio federale in base a una valutazione del potenziale di produzione, effettuata in occasione dell’ispezione ufficiale.
 5 L’apposizione delle etichette avviene sotto la responsabilità del produttore secondo
 
-le istruzioni dell’Ufficio federale; l’etichetta deve essere fissata mediante il sistema
-di chiusura. Il produttore deve tenere una contabilità degli imballaggi e delle etichette che deve essere costantemente aggiornata.
+le istruzioni dell’UFAG; l’etichetta deve essere fissata mediante il sistema di chiusura. Il produttore deve tenere una contabilità degli imballaggi e delle etichette che
+deve essere costantemente aggiornata.
 6 Gli imballaggi devono essere muniti, all’esterno, di un’etichetta ufficiale conforme
 
 alle esigenze di cui all’allegato 4.
@@ -626,13 +626,13 @@ marrone per il materiale di una categoria soggetta a requisiti ridotti.
 8 Le etichette devono essere conservate dal destinatario del materiale di moltiplica-
 
 zione per almeno un anno e devono essere messe a disposizione su richiesta
-dell’Ufficio federale.
-9 L’Ufficio federale può autorizzare la commercializzazione di diverse partite di
+dell’UFAG.
+9 L’UFAG può autorizzare la commercializzazione di diverse partite di barbatelle
 
-barbatelle innestate e barbatelle franche che abbiano le stesse caratteristiche, contrassegnate da una sola etichetta. In tal caso, le partite devono essere legate insieme
-in modo che all’atto della separazione il legaccio sia danneggiato e non possa essere
-riutilizzato. L’etichetta è fissata mediante tale legaccio. Non è autorizzata una nuova
-chiusura.
+innestate e barbatelle franche che abbiano le stesse caratteristiche, contrassegnate da
+una sola etichetta. In tal caso, le partite devono essere legate insieme in modo che
+all’atto della separazione il legaccio sia danneggiato e non possa essere riutilizzato.
+L’etichetta è fissata mediante tale legaccio. Non è autorizzata una nuova chiusura.
 
 Sezione 8: Commercializzazione
 Art. 22
@@ -651,15 +651,18 @@ materiale standard, a condizione che non sia destinato ad essere impiegato
 come portainnesto.
 
 1bis Esso può essere commercializzato con l’indicazione di un clone solo se è stato
-riconosciuto come materiale iniziale, materiale di base o materiale certificato.18
-2 Se
+riconosciuto come materiale iniziale, materiale di base o materiale certificato.19
+2 Se lo stato fitosanitario del materiale di moltiplicazione lo richiede, l’UFAG può
 
-lo stato fitosanitario del materiale di moltiplicazione lo richiede, l’Ufficio
-federale può ordinare che esso venga trattato con prodotti fitosanitari o con altri
+ordinare che esso venga trattato con prodotti fitosanitari o con altri procedimenti
+efficaci contro le malattie e i fitofagi trasmissibili attraverso il materiale di moltiplicazione.
+3 L’UFAG può autorizzare la commercializzazione di quantitativi adeguati di mate-
 
-18
+riale di moltiplicazione non conforme alle esigenze di cui al capoverso 1 lettera a, se
+il materiale è destinato a:
+19
 
-Introdotto dal n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Introdotto dal n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
 
 9
@@ -667,11 +670,6 @@ Introdotto dal n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 20
 916.151.3
 
 Agricoltura
-
-procedimenti efficaci contro le malattie e i fitofagi trasmissibili attraverso il materiale di moltiplicazione.
-3 L’Ufficio federale può autorizzare la commercializzazione di quantitativi adeguati
-di materiale di moltiplicazione non conforme alle esigenze di cui al capoverso 1
-lettera a, se il materiale è destinato a:
 
 a.
 
@@ -685,16 +683,16 @@ c.
 
 misure di conservazione della diversità genetica.
 
-4 L’Ufficio federale può autorizzare, in deroga al capoverso 1, la commercializza-
+4 L’UFAG può autorizzare, in deroga al capoverso 1, la commercializzazione di
 
-zione di materiale di moltiplicazione prodotto con tecniche di moltiplicazione in
-vitro.
-5 L’Ufficio federale può autorizzare, in deroga all’articolo 21, la commercializzazione di piccole quantità destinate al consumatore finale; esso stabilisce le corrispettive
+materiale di moltiplicazione prodotto con tecniche di moltiplicazione in vitro.
+5 L’UFAG può autorizzare, in deroga all’articolo 21, la commercializzazione di
+
+piccole quantità destinate al consumatore finale; esso stabilisce le corrispettive
 disposizioni.
+Art. 2320
 
-Art. 2319
-
-Sezione 8a:20 Procedura di opposizione
+Sezione 8a:21 Procedura di opposizione
 Art. 23a
 Contro le decisioni prese in base alla presente ordinanza può essere mossa opposizione presso l’UFAG entro il termine di dieci giorni.
 
@@ -703,32 +701,32 @@ Art. 24
 
 Esecuzione
 
-L’Ufficio federale è incaricato dell’esecuzione della presente ordinanza.
-Art. 2521
+L’UFAG è incaricato dell’esecuzione della presente ordinanza.
+Art. 2522
 Art. 26
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-19
 20
 21
+22
 
 10
 
-Abrogato dal n. I dell’O del DFE del 23 mag. 2012, con effetto dal 1° lug. 2012
+Abrogato dal n. I dell’O del DEFR del 23 mag. 2012, con effetto dal 1° lug. 2012
 (RU 2012 3441).
-Introdotta dal n. I dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Introdotta dal n. I dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
-Abrogato dal n. I dell’O del DFE del 23 mag. 2012, con effetto dal 1° lug. 2012
+Abrogato dal n. I dell’O del DEFR del 23 mag. 2012, con effetto dal 1° lug. 2012
 (RU 2012 3441).
 
 916.151.3
 
 Piante di vite
 
-Allegato 122
+Allegato 123
 (art. 6, 7, 14, 16 e 18)
 
 Esigenze relative alla coltura
@@ -780,9 +778,9 @@ stato di sviluppo della coltura devono consentire controlli sufficienti dell’i
 della purezza varietali e, se del caso, del clone, nonché dello stato sanitario della
 coltura.
 
-22
+23
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DFE del 23 mag. 2012, in vigore dal
+Nuovo testo giusta il n. II cpv. 1 dell’O del DEFR del 23 mag. 2012, in vigore dal
 1° lug. 2012 (RU 2012 3441).
 
 11
@@ -834,13 +832,13 @@ maculatura infettiva della vite (GFkV) (soltanto per i portainnesti).
 
 Per la prova dell’assenza di contaminazioni dei vigneti di viti-madri dal giallume
 della vite è fissato il regime di controllo nell’ambito del passaporto fitosanitario ai
-sensi dell’articolo 34 dell’ordinanza del 27 ottobre 201023 sulla protezione dei
+sensi dell’articolo 34 dell’ordinanza del 27 ottobre 201024 sulla protezione dei
 vegetali (OPV). Per i restanti organismi nocivi si effettuano i controlli negli intervalli riportati di seguito e conformemente alla procedura stabilita dall’UFAG. Le piante
 contaminate devono essere eliminate dalla coltura. I motivi della mancanza di ceppi,
 dovuta ai summenzionati organismi nocivi o ad altri fattori, devono figurare nelle
 registrazioni relative ai vigneti di viti-madri.
 
-23
+24
 
 12
 
@@ -984,7 +982,7 @@ una seconda ispezione in campo.
 
 Piante di vite
 
-Allegato 224
+Allegato 225
 (art. 6, 7, 15, 16)
 
 Esigenze relative al materiale di moltiplicazione
@@ -1027,9 +1025,9 @@ della stessa categoria sono classificate in detta categoria. Le barbatelle innes
 provenienti da combinazioni di materiale di moltiplicazione di categorie diverse
 sono classificate nella categoria inferiore.
 
-24
+25
 
-Aggiornato dal n. II cpv. 2 dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Aggiornato dal n. II cpv. 2 dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
 
 15
@@ -1184,7 +1182,7 @@ Non si applicano i criteri del numero di individui e della quantità massima.
 Piante di vite
 
 916.151.3
-Allegato 425
+Allegato 426
 (art. 21)
 
 Esigenze relative all’etichettatura
@@ -1261,9 +1259,9 @@ Un solo individuo
 Le seguenti indicazioni di cui al capitolo A non sono richieste:
 – tipo di materiale,
 
-25
+26
 
-Aggiornato dal n. II cpv. 2 dell’O del DFE del 23 mag. 2012, in vigore dal 1° lug. 2012
+Aggiornato dal n. II cpv. 2 dell’O del DEFR del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3441).
 
 19
