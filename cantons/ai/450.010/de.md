@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "450.010"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/3732/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/3736/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1108"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 1
 
 450.010
@@ -19,7 +19,7 @@ vom 13. März 19891
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf die Bundesgesetzgebung über den Natur- und Heimatschutz und
-Art. 26 Abs. 1 des Baugesetzes vom 28. April 1985 (BauG) ,2
+Art. 37 ff des Baugesetzes vom 29. April 2012 (BauG),2
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -36,9 +36,6 @@ Art. 23
 Die Erhaltung von Landschaft, Natur, Ufer und Ortsbild werden in erster Linie durch
 den Erlass von Schutzzonen, Pflanzen-, Pilz- und Tierarten sowie Einzelobjekten
 durch den Erlass von Schutzlisten und -registern sichergestellt.
-
-Schutzmassnahmen
-
 2
 
 Naturschutzgebiete und Einzelobjekte können auch durch eine Vereinbarung mit
@@ -51,27 +48,31 @@ Anordnungen sind so zu treffen, dass die Rechte des Eigentümers oder Bewirtscha
 
 Geschützte Gebiete und Gegenstände werden von der Standeskommission, gegebenenfalls auf Antrag der zuständigen Behörde entsprechend ihrer Schutzwürdigkeit in solche von regionaler oder von lokaler Bedeutung eingeteilt. Bewertungskriterien sind unter anderen: Seltenheit, Gefährdung, Eigenart, wissenschaftlicher oder
 pädagogischer Wert, Lage und Verteilung.
-Art. 3
-1
 
-Kanton und Bezirke haben bei der Erfüllung ihrer Aufgaben die Gesichtspunkte
-des Natur- und Heimatschutzes zu beachten. Die kantonalen Fachstellen übernehmen die Beratung und stellen geeignete Unterlagen zur Verfügung.
 1 Mit Revisionen vom 18. Juni 1990, 11. September 2000, 19. November 2001, 24. November 2003,
-23. Oktober 2006 und 5. Dezember 2011.
-2 Titel ergänzt und Ingress abgeändert durch GrRB vom 23. Oktober 2006.
+23. Oktober 2006, 5. Dezember 2011 und 22. Oktober 2012.
+2 Titel ergänzt und Ingress abgeändert durch GrRB vom 23. Oktober 2006. Ingress abgeändert durch
+Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 3 Abgeändert (Abs. 2) durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Aufgaben von
-Kanton und
-Bezirken
+Schutzmassnahmen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 450.010
 
 2
 
+Art. 3
+Aufgaben von
+Kanton und
+Bezirken
+
+1
+
+Kanton und Bezirke haben bei der Erfüllung ihrer Aufgaben die Gesichtspunkte
+des Natur- und Heimatschutzes zu beachten. Die kantonalen Fachstellen übernehmen die Beratung und stellen geeignete Unterlagen zur Verfügung.
 2
 
 Der Kanton und die Bezirke arbeiten nach Möglichkeit mit den örtlichen privaten
@@ -90,14 +91,13 @@ Art. 5
 Schutzziel
 
 Die Landschaftsschutzzone dient der Erhaltung des Landschaftsbildes und der dieses prägenden Elemente.
-Art. 6
+Art. 61
 
 Rechtswirkung
 
 1
 
-Die Landschaftsschutzzone ist eine überlagernde Zone (Art. 15 Abs. 2 BauG). Die
-grundsätzliche Zulässigkeit von Bauten und Anlagen richtet sich nach den Bestimmungen für die jeweilige Grundnutzungszone.
+Die Landschaftsschutzzone ist eine überlagernde Zone. Die grundsätzliche Zulässigkeit von Bauten und Anlagen richtet sich nach den Bestimmungen für die jeweilige Grundnutzungszone.
 2
 
 Nicht zulässig sind Materialentnahmestellen wie Kies- und Sandgruben, Steinbrüche und Kieswaschanlagen, Deponien und dergleichen sowie damit verbundene
@@ -112,32 +112,31 @@ Art. 7
 Begriff
 
 Besonders schöne und historisch bedeutsame Gebäude, Freiräume, Gebäudegruppen, Strassenzüge, Siedlungsteile oder Siedlungen werden Ortsbildschutzzonen zugewiesen.
+
+1 Abgeändert (Abs. 1) durch Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+3
+
+450.010
+
 Art. 81
-
-Rechtswirkung
-
 1
 
-Die Ortsbildschutzzone ist eine überlagernde Zone (Art. 15 Abs. 2 BauG).
+Die Ortsbildschutzzone ist eine überlagernde Zone.
+
+Rechtswirkung
 
 2
 
 Im Ortsbildschutzplan können verschiedene Kategorien von Schutzobjekten und
 Schutzbereichen mit abgestuften Schutzbestimmungen, welche in einem Reglement aufzuführen sind, festgelegt werden.
-
-1 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
 3
 
-450.010
-
-3
-
-Einzelverfügungen sind gestützt auf Art. 26 Abs. 2 BauG als öffentlich-rechtliche
-Eigentumsbeschränkungen im Grundbuch anzumerken.
+Einzelverfügungen sind als öffentlich-rechtliche Eigentumsbeschränkungen im
+Grundbuch anzumerken.
 IV. Naturschutzzonen
-Art. 91
+Art. 92
 1
 
 Naturkundlich wertvolle Gebiete oder solche, die einen Lebensraum für seltene
@@ -161,7 +160,7 @@ Als Trockenstandorte und Riedwiesen gelten trockene, ungedüngte, einmal gemäht
 
 Magerwiesen sind artenreiche, jährlich nicht mehr als zweimal geschnittene und
 nicht oder nur wenig gedüngte Wiesen.
-Art. 102
+Art. 103
 1
 
 In Naturschutzzonen sind Nutzungen und Massnahmen, die den Lebensraum der
@@ -173,7 +172,25 @@ c) das Beseitigen von Schilf, Hecken, Feld- und Ufergehölzen;
 d) das Aufforsten;
 e) das Ausbringen von Giftstoffen;
 f) das Umpflügen;
-g) das Abbrennen von Pflanzenbeständen.
+1 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006. Abgeändert durch Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
+2 Abgeändert (Abs. 2 lit. a und Abs. 1 lit. a) durch GrRB vom 23. Oktober 2006 und vom 5. Dezember
+2011.
+3 Aufgehoben (Abs. 4) durch GrRB vom 18. Juni 1990. Abgeändert (Abs. 1 lit. a) durch GrRB vom
+5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
+
+Rechtswirkung
+im Allgemeinen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+
+450.010
+
+g)
+
+4
+
+das Abbrennen von Pflanzenbeständen.
+
 2
 
 In Hochmooren ist der Weidgang verboten, in den übrigen Naturschutzzonen im
@@ -182,21 +199,6 @@ bisherigen Umfange gestattet.
 
 Bauten und Anlagen können nur bewilligt werden, wenn die land- und forstwirtschaftliche Nutzung der Naturschutzzone dies unbedingt erfordert und die Baute
 oder Anlage nicht ausserhalb der Schutzzone erstellt werden kann.
-
-1 Abgeändert (Abs. 2 lit. a und Abs. 1 lit. a) durch GrRB vom 23. Oktober 2006 und vom 5. Dezember
-2011.
-2 Aufgehoben (Abs. 4) durch GrRB vom 18. Juni 1990. Abgeändert (Abs. 1 lit. a) durch GrRB vom
-5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
-
-Rechtswirkung
-im Allgemeinen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
-
-450.010
-
-4
-
 Art. 111
 Besondere Bestimmungen für
 Feuchtgebiete
@@ -243,9 +245,15 @@ zu erhalten und schonend zu bewirtschaften. Vorbehalten bleiben notwendige Vorke
 AIs Ufer gilt bei Fliessgewässern ein Landstreifen von 2 m Breite, gemessen ab
 der Uferkrone, bei Seen ein solcher von 20 m Breite, gemessen ab der höchsten
 Wassergrenze. Von jedermann begehbare Fussweganlagen sind zulässig.
-Art. 162
-Bewirtschaftung
 
+1 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+5
+
+450.010
+
+Art. 161
 1
 
 Das Ausbringen von oder Einwirken mit natürlichen oder künstlichen Düngemitteln
@@ -253,13 +261,7 @@ oder Giftstoffen auf die Ufer offener Gewässer ist gemäss der Verordnung zur R
 Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung,
 ChemRRV) vom 18. Mai 2005 untersagt.
 
-1 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
-2 Abgeändert (Abs. 1) durch GrRB vom 23. Oktober 2006.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
-5
-
-450.010
+Bewirtschaftung
 
 2
 
@@ -287,23 +289,37 @@ Schutzgebiete
 2
 
 Die Schutzgebiete sind kenntlich zu machen.
-Art. 201
+Art. 202
 
 Die Wiederansiedlung lokal ausgestorbener Arten kann durch die Standeskommission bewilligt werden, falls sie von Fachleuten durchgeführt wird.
 
 Wiederansiedlung
 
-Art. 212
+Art. 213
 1
 
 Die Standeskommission erlässt als Anhang zu dieser Verordnung Listen vollständig oder teilweise geschützter Pflanzen und Tiere.
-
-Artenverzeichnisse
-
 2
 
 Die geschützten Arten sind der Bevölkerung und den Touristen in geeigneter Weise bekanntzumachen.
+
+1 Abgeändert (Abs. 1) durch GrRB vom 23. Oktober 2006.
+2 Abgeändert durch GrRB vom 23. Oktober 2006.
+3 Abgeändert (Abs. 1) durch GrRB vom 19. November 2001. Aufgehoben (Abs. 3) durch GrRB vom
+23. Oktober 2006.
+
+Artenverzeichnisse
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+
+450.010
+
+6
+
 Art. 22
+Pflanzen- und
+Pilzschutz
+
 1
 
 Das Ausgraben sowie das mutwillige Zerstören wildwachsender geschützter Alpen–, Moor- und Wasserpflanzen sowie Pilzen, wie auch deren Sammeln durch
@@ -311,22 +327,7 @@ organisierte Veranstaltungen sowie das gewerbliche Sammeln ist im ganzen Kantons
 2
 
 Die Standeskommission kann für wissenschaftliche sowie für Lehr- und Heilzwecke
-befristete Ausnahmen bewilligen. Diese sind nach Gebiet, Zeit und Menge zu be-
-
-1 Abgeändert durch GrRB vom 23. Oktober 2006.
-2 Abgeändert (Abs. 1) durch GrRB vom 19. November 2001. Aufgehoben (Abs. 3) durch GrRB vom
-23. Oktober 2006.
-
-Pflanzen- und
-Pilzschutz
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
-
-450.010
-
-6
-
-grenzen und dürfen nur erteilt werden, wenn der Fortbestand der Art in der betreffenden Gegend gesichert bleibt.
+befristete Ausnahmen bewilligen. Diese sind nach Gebiet, Zeit und Menge zu begrenzen und dürfen nur erteilt werden, wenn der Fortbestand der Art in der betreffenden Gegend gesichert bleibt.
 3
 
 Die Bewilligung kann unter denselben Voraussetzungen auch für geschützte Pflanzen oder Pilze gemäss der Bundesgesetzgebung erteilt werden.
@@ -383,28 +384,28 @@ Es dürfen nur ausgewachsene Pilze gepflückt werden.
 4
 
 Pilze sind schonend von Hand zu pflücken.
-Art. 26
-
-Schonzeiten für
-Pilze
-
-1
-
-Die Standeskommission kann für das ganze Kantonsgebiet Schonzeiten festlegen,
-in denen jedes Pflücken und Sammeln von Pilzen untersagt ist.
-2
-
-Für wissenschaftliche Zwecke ist das Pflücken einzelner Exemplare auch in
-Schonzeiten gestattet.
 
 1 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
 2 Abgeändert (Abs. 1) und aufgehoben (Abs. 2) durch GrRB vom 19. November 2001.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 7
 
 450.010
 
+Art. 26
+1
+
+Die Standeskommission kann für das ganze Kantonsgebiet Schonzeiten festlegen,
+in denen jedes Pflücken und Sammeln von Pilzen untersagt ist.
+
+Schonzeiten für
+Pilze
+
+2
+
+Für wissenschaftliche Zwecke ist das Pflücken einzelner Exemplare auch in
+Schonzeiten gestattet.
 Art. 271
 1
 
@@ -443,49 +444,53 @@ Art. 29
 Schützenswerte Objekte sind insbesondere:
 a) Naturobjekte mit besonderem Schönheits- oder Seltenheitswert wie Einzelbäume, Baumgruppen, Hecken, Feldgehölze, Waldränder, Quellen, Wasserfälle, Höhlen, geologische Aufschlüsse und Formationen, erratische Blöcke,
 Fundstellen von Mineralien, Weiher;
-b) Kulturobjekte wie Gebäude, Stätten und Einrichtungen, soweit sie von besonderem historischen, kunstgeschichtlichen, architektonischen oder handwerklichen Wert sind.
+
+1 Abgeändert (Abs. 5) durch GrRB vom 23. Oktober 2006.
 
 Schutzziele und
 Begriffe
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+
+450.010
+
+b)
+
+8
+
+Kulturobjekte wie Gebäude, Stätten und Einrichtungen, soweit sie von besonderem historischen, kunstgeschichtlichen, architektonischen oder handwerklichen Wert sind.
 Art. 30
+
+Schutzregister
+
 1
 
 Das Schutzregister enthält für jedes geschützte Objekt mindestens eine knappe
 Umschreibung und Wertung des Objektes, das Schutzziel und besondere Schutzmassnahmen.
-1 Abgeändert (Abs. 5) durch GrRB vom 23. Oktober 2006.
-
-Schutzregister
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
-
-450.010
-
-8
-
 2
 
 Die im Schutzregister aufgeführten Einzelobjekte sind im Zonen- oder im Ortsbildschutzplan zu bezeichnen.
-Art. 31
+Art. 311
 Rechtswirkung
 im Allgemeinen
 
 1
 
-Die registrierten Schutzobjekte sind zu schonen und, soweit nicht übergeordnete
-öffentliche Interessen entgegenstehen, ungeschmälert zu erhalten.
+Die registrierten Schutzobjekte sind zu schonen und sollen, soweit nicht übergeordnete öffentliche Interessen entgegenstehen, ungeschmälert erhalten werden.
 2
 
-Die Eigentümer haben die Schutzobjekte im Sinne der Schutzziele und allfälliger
-besonderer Anordnungen zu unterhalten.
+Die Eigentümer sollen die Schutzobjekte im Sinne der Schutzziele unterhalten. Für
+den Unterhalt können besondere Anordnungen erlassen werden.
 3
+
+Ist der Fortbestand eines Schutzobjekts ernsthaft gefährdet oder ist es zerstört,
+kann der Bezirksrat oder die Feuerschaukommission nach erfolgloser Mahnung die
+für den Fortbestand oder die Wiederherstellung zwingend nötigen Massnahmen
+vornehmen lassen. Dem Eigentümer wird höchstens der Mehrwert, unter Verrechnung mit allfälligen Beiträgen, in Rechnung gestellt.
+4
 
 Bauten und Anlagen in der Umgebung von Schutzobjekten sind so zu gestalten,
 dass diese in ihrer Eigenart und Wirkung nicht beeinträchtigt werden.
-4
-
-Für zerstörte Schutzobjekte sowie bei Beeinträchtigungen ist, soweit möglich und
-zumutbar, Ersatz zu schaffen respektive der ursprüngliche Zustand wieder herzustellen.
 Art. 32
 bei Naturobjekten
 
@@ -493,23 +498,32 @@ Alle Massnahmen, die an registrierten Naturobjekten oder an ihrer unmittelbaren
 Umgebung tatsächliche Veränderungen bewirken oder diese in ihrer Eigenart oder
 Wirkung beeinträchtigen, sind bewilligungspflichtig, insbesondere das Entfernen
 von geschützten Einzelbäumen, Baumgruppen, Hecken, Ufer- und anderen Gehölzen sowie des Waldmantels.
-Art. 33
+Art. 332
 
 bei Kulturobjekten
 
 An Kulturobjekten sind innere und äussere bauliche Änderungen, umfassende oder
-teilweise Renovationen (inklusive neue Fenster oder Farbgebung) sowie Zweckänderungen jeder Art bewilligungspflichtig. Bei archäologischen Schutzobjekten ist
-zudem jede Veränderung am Objekt sowie jeder Eingriff in das schutzwürdige Gelände bewilligungspflichtig.
+teilweise Renovationen (inklusive neue Fenster oder Farbgebung) sowie Zweckänderungen jeder Art bewilligungspflichtig.
+
+1 Neue Fassung durch Archäologieverordnung vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
+2 Abgeändert durch Archäologieverordnung vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+9
+
+450.010
+
 VIII. Zuständigkeit und Verfahren
 
 Art. 341
-Schutzzonen und
--register
-
 1
 
 Natur-, Landschafts- und Ortsbildschutzzonen sowie Objektschutzregister werden
-von den Bezirken nach dem Verfahren gemäss Art. 29 ff. BauG erlassen.
+von den Bezirken im Nutzungsplanverfahren erlassen.
+
+Schutzzonen und
+-register
+
 2
 
 Schutzzonen und -register bedürfen zu ihrer Rechtskraft der Genehmigung durch
@@ -518,53 +532,58 @@ die Standeskommission.
 
 Aufsichtsorgane für geschützte Gebiete, Objekte und Arten sind die jeweiligen Polizei-, Forst-, Jagd- und Fischereiaufsichtsorgane. Die Standeskommission kann im
 Einvernehmen mit den Bezirken freiwillige Naturschutzaufseher einsetzen. Aufsichtsorgane müssen sich bei der Vornahme einer Amtshandlung ausweisen.
-
-1 Abgeändert (Abs. 1) durch GrRB vom 23. Oktober 2006.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
-9
-
-450.010
-
-Art. 351
+Art. 352
 Vereinbarungen mit Grundeigentümern und Bewirtschaftern werden vom Bezirksrat
 oder von der Feuerschaukommission getroffen.
 
 Vereinbarungen
 
-Art. 362
+Art. 363
 1
 
-Das Baubewilligungsverfahren richtet sich grundsätzlich nach Art. 65 ff. BauG.
+Das Baubewilligungsverfahren richtet sich grundsätzlich nach der Baugesetzgebung.
+
+Baubewilligungen
 
 2
 
 Im Feuerschaukreis Appenzell verfügt die Feuerschaukommission Auflagen und
 Bedingungen, die zu Beitragsleistungen nach dieser Verordnung führen können,
 nur nach Rücksprache mit der Bezirksbehörde der gelegenen Sache.
-
-Baubewilligungen
-
 3
 
 Bei Bauvorhaben in Landschafts- und Ortsbildschutzzonen sowie an Kulturobjekten
 können die Baubewilligungsbehörden das Anbringen von Bemusterungen verfügen,
 die in Struktur und Farbe verbindlich sind.
-Art. 373
+Art. 374
 Art. 38
 Die Standeskommission wählt eine Denkmalpflegekommission von mindestens drei
 Mitgliedern und bestimmt deren Aufgabenbereiche.
 
+1 Abgeändert (Abs. 1) durch GrRB vom 23. Oktober 2006 und Verordnung zum Baugesetz vom
+22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
+2 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
+3 Abgeändert (Abs. 1 und 2) durch GrRB vom 23. Oktober 2006. Abgeändert (Abs. 1) durch Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
+4 Aufgehoben durch GrRB vom 24. November 2003.
+
 Denkmalpflegekommission
 
-Art. 394
-Die kantonale Fachstelle für Landschafts- und Naturschutz ist das Oberforstamt,
-diejenige für Heimatschutz sowie Denkmalpflege das Kulturamt.
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
+450.010
+
+10
+
+Art. 391
 Fachstellen
 
+Die kantonale Fachstelle für Landschafts- und Naturschutz ist das Oberforstamt,
+diejenige für Heimatschutz sowie Denkmalpflege das Kulturamt.
 IX. Beiträge der öffentlichen Hand
-Art. 405
+Art. 402
+
+Grundsatz
+
 1
 
 An die Pflege und den Unterhalt von Naturschutz- und Pufferzonen leistet der Kanton angemessene Beiträge.
@@ -574,22 +593,7 @@ An die Renovation von registrierten Kulturobjekten leisten der Kanton und die Be
 3
 
 Der Kanton und die Bezirke können an weitere, im Rahmen der Zielsetzungen dieser Verordnung liegende Massnahmen Beiträge leisten, sofern diese mit erheblichen Kosten verbunden sind.
-
-1 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
-2 Abgeändert (Abs. 1 und 2) durch GrRB vom 23. Oktober 2006.
-3 Aufgehoben durch GrRB vom 24. November 2003.
-4 Abgeändert durch GrRB vom 11. September 2000.
-5 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
-
-Grundsatz
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
-
-450.010
-
-10
-
-Art. 411
+Art. 413
 Beiträge an Naturschutzzonen
 
 1
@@ -644,39 +648,40 @@ Objekte
 3
 
 Allfällige Bundesbeiträge sind in diesen Ansätzen enthalten und können nicht zusätzlich geltend gemacht werden.
-Art. 41bis2
-Auszahlungsvoraussetzungen
 
+1 Abgeändert durch GrRB vom 11. September 2000.
+2 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
+3 Ergänzt und abgeändert durch GrRB vom 18. Juni 1990 (Abs. 3 und 4). Ergänzt (Abs. 1 lit. b) und
+abgeändert (Abs. 4) durch GrRB vom 11. September 2000. Abgeändert durch GrRB vom 23. Oktober 2006. Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+11
+
+450.010
+
+Art. 41bis1
 Die Beitragszahlungen gemäss Art. 41 dieser Verordnung erfolgen, wenn:
 a) der Bezirk die Einhaltung der geltenden Schutzvorschriften überprüft hat und
 deren Einhaltung feststeht;
 b) der zwischen den Vertragsparteien vereinbarte Pachtzins den amtlich berechneten Höchstpachtzins nicht übersteigt.
-Art. 423
 
-Beiträge an Kulturobjekte
+Auszahlungsvoraussetzungen
 
+Art. 422
 1
 
 Der Kanton und der Bezirk der gelegenen Sache übernehmen je zur Hälfte den zur
 Auslösung von Bundesbeiträgen gemäss dem Bundesgesetz über den Natur- und
 Heimatschutz vom 1. Juli 1966 (NHG) erforderlichen Kantonsbeitrag.
+
+Beiträge an Kulturobjekte
+
 2
 
 Die Beitragsvoraussetzungen und das Verfahren richten sich nach den einschlägigen Bundesbestimmungen. Beitragsgesuche sind nach Vorliegen des Kostenvoranschlages, spätestens jedoch zum Zeitpunkt der Einreichung des Baugesuches
 den Bezirksbehörden einzureichen. Diese leiten sie mit einem Antrag versehen der
 Standeskommission weiter.
-
-1 Ergänzt und abgeändert durch GrRB vom 18. Juni 1990 (Abs. 3 und 4). Ergänzt (Abs. 1 lit. b) und
-abgeändert (Abs. 4) durch GrRB vom 11. September 2000. Abgeändert durch GrRB vom 23. Oktober 2006. Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
-2 Eingefügt durch GrRB vom 11. September 2000. Abgeändert durch GrRB vom 23. Oktober 2006.
-3 Abgeändert (Abs. 1) durch GrRB vom 23. Oktober 2006.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
-11
-
-450.010
-
-Art. 431
+Art. 433
 1
 
 Beiträge im Sinne von Art. 40 Abs. 3 dieser Verordnung können insbesondere an
@@ -684,9 +689,6 @@ folgende Massnahmen gesprochen werden:
 a) besondere gestalterische, freiwillige oder aufgrund behördlicher Auflagen vorgenommene Aufwendungen bei Bauten, die nicht als Kulturobjekte registriert
 sind;
 b) Schutz und Pflege von registrierten Naturobjekten.
-
-Beiträge an andere Massnahmen
-
 2
 
 Die Beiträge betragen
@@ -704,17 +706,33 @@ Beitragsgesuche sind frühzeitig vor Inangriffnahme der Arbeiten, in Fällen, wo
 Baubewilligung erforderlich ist, spätestens mit der Einreichung des Baugesuches
 den Bezirksbehörden einzureichen. Diese leiten sie mit einem Antrag versehen der
 Standeskommission weiter.
-X. Schluss- und Übergangsbestimmungen
-Art. 442
-Wenn ausserordentliche Verhältnisse vorliegen, und wenn weder öffentliche noch
-nachbarliche Interessen erheblich beeinträchtigt werden, kann die Standeskommission im Sinne von Art. 64 BauG Ausnahmen von den Bestimmungen dieser Verordnung oder sich darauf abstützender Verfügungen bewilligen.
 
+1 Eingefügt durch GrRB vom 11. September 2000. Abgeändert durch GrRB vom 23. Oktober 2006.
+2 Abgeändert (Abs. 1) durch GrRB vom 23. Oktober 2006.
+3 Abgeändert (Abs. 1) durch GrRB vom 5. Dezember 2011.
+
+Beiträge an andere Massnahmen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+
+450.010
+
+12
+
+X. Schluss- und Übergangsbestimmungen
+Art. 441
 Ausnahmen
 
-Art. 453
+Wenn ausserordentliche Verhältnisse vorliegen, und wenn weder öffentliche noch
+nachbarliche Interessen erheblich beeinträchtigt werden, kann die Standeskommission im Sinne von Art. 77 BauG Ausnahmen von den Bestimmungen dieser Verordnung oder sich darauf abstützender Verfügungen bewilligen.
+Art. 452
+
+Widerhandlungen und
+Rechtsmittel
+
 1
 
-Widerhandlungen gegen diese Verordnung werden im Sinne von Art. 79 BauG mit
+Widerhandlungen gegen diese Verordnung werden im Sinne von Art. 91 BauG mit
 Busse bestraft.
 2
 
@@ -722,25 +740,8 @@ Der Bezirk veranlasst bei Beschädigung oder Zerstörung einer geschützten Sach
 deren Wiederherstellung, soweit dies noch möglich oder sinnvoll ist. Die Kosten
 trägt der Verursacher. Ist dieser unbekannt, übernimmt die öffentliche Hand die
 Wiederherstellungskosten.
-3
+Art. 463
 
-Für die Rechtsmittel gilt Art. 78 BauG sinngemäss.
-
-1 Abgeändert (Abs. 1) durch GrRB vom 5. Dezember 2011.
-2 Abgeändert durch GrRB vom 23. Oktober 2006.
-3 Abgeändert (Abs. 1 und 3) durch GrRB vom 23. Oktober 2006.
-
-Widerhandlungen
-und
-Rechtsmittel
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
-
-450.010
-
-12
-
-Art. 461
 Übergangsbestimmungen
 
 1
@@ -751,21 +752,26 @@ der Standeskommissionsbeschluss betreffend die vorläufige Errichtung von Naturs
 
 Bis rechtskräftige Schutzmassnahmen im Sinne dieser Verordnung vorliegen oder
 wenn bestehende überarbeitet werden, können Planungszonen erlassen werden.
-Zuständigkeit, Rechtswirkung und Verfahren richten sich nach Art. 43 BauG.
+Zuständigkeit, Rechtswirkung und Verfahren richten sich nach Art. 57 BauG.
 3
 
 Die Schutzzonen und die registrierten Einzelobjekte können in einem separaten
 Schutzzonenplan dargestellt werden.
-Art. 472
+Art. 474
 Art. 48
 Inkrafttreten
 
 Diese Verordnung tritt nach der Annahme durch den Grossen Rat in Kraft.
 
-1 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
-2 Aufgehoben durch GrRB vom 23. Oktober 2006.
+1 Abgeändert durch GrRB vom 23. Oktober 2006 und Verordnung zum Baugesetz vom 22. Oktober
+2012 (Inkrafttreten: 1. Januar 2013).
+2 Abgeändert (Abs. 1 und 3) durch GrRB vom 23. Oktober 2006. Abgeändert (Abs. 1) und aufgehoben
+(Abs. 3) durch Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
+3 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006 und Verordnung zum Baugesetz vom
+22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
+4 Aufgehoben durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 450.010
 
@@ -851,7 +857,7 @@ Orchidaceae
 22 Leberbalsam
 Erinus alpinus
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 450.010
 
@@ -927,7 +933,7 @@ Caltha palustris
 Trollius europaeus
 Eriophorum vaginatum
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 15
 
 450.010
@@ -1076,7 +1082,7 @@ Beschlagnahmung
 7
 7
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 450.010
 
