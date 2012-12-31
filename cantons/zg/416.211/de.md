@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "416.211"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/102063/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/102077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19824"
 format: "pdf"
 ---
+
+Kanton Zug
 
 416.211
 
 Verordnung
 zum Gesetz über Ausbildungsbeiträge
-Vom 7. August 1984 (Stand 1. März 2012)
+Vom 7. August 1984 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 18 des Gesetzes über Ausbildungsbeiträge vom 3. Mai 19841),
@@ -59,8 +61,8 @@ Der Bewerber hat jährlich sowie bei Beginn einer neuen Ausbildungsstufe
 auf dem amtlichen Formular zusammen mit den erforderlichen Unterlagen
 ein Gesuch an die Stipendienstelle einzureichen. Die Beschaffung der verlangten Unterlagen ist Sache des Bewerbers. *
 3
-Die Anmeldungen sind bis spätestens vier Wochen nach Ausbildungsbeginn einzureichen. Andernfalls erfolgt die Auszahlung nur noch für den
-Rest des laufenden Ausbildungsjahres. *
+Die Anmeldungen sind bis spätestens vier Wochen nach Ausbildungsbeginn einzureichen. Andernfalls erfolgt die Auszahlung nur noch für den Rest
+des laufenden Ausbildungsjahres. *
 4
 …*
 § 5
@@ -122,7 +124,9 @@ a) die Berufsmatura;
 b) das Masterstudium an Hochschulen als Fortsetzung eines Bachelorstudiums;
 c) eine Ausbildung, die weniger als drei Semester dauert;
 d) eine Ausbildung, die nach einem längeren Unterbruch zur Erfüllung
-von Familienpflichten dem Wiedereinstieg dient, oder die auf äusseren Umständen wie Krankheit, Invalidität oder Arbeitslosigkeit beruht, soweit nicht Leistungen der Sozial-, Kranken- und Unfallversicherung oder anderer Dritter erbracht werden.
+von Familienpflichten dem Wiedereinstieg dient, oder die auf äusseren
+Umständen wie Krankheit, Invalidität oder Arbeitslosigkeit beruht, soweit nicht Leistungen der Sozial-, Kranken- und Unfallversicherung
+oder anderer Dritter erbracht werden.
 3
 Für eine zweite Hochschul- oder Fachhochschulausbildung sind nur Darlehen, in den Fällen von Abs. 2 Bst. d auch Stipendien möglich.
 4
@@ -151,7 +155,9 @@ weiterer fünf Jahre zurückbezahlt sein muss. *
 3
 In Härtefällen kann die Direktion für Bildung und Kultur die Rückzahlungsfrist erstrecken oder auf eine Rückzahlung verzichten. Bis zu einer
 Höhe von Fr. 5’000.– entscheidet die Direktion für Bildung und Kultur
-selbst über den Verzicht. Bei Beträgen über Fr. 5’000.– bedarf der Entscheid der schriftlichen Zustimmung der Finanzdirektion, sofern kein Verlustschein vorliegt. *
+selbst über den Verzicht. Bei Beträgen über Fr. 5’000.– bedarf der Entscheid
+der schriftlichen Zustimmung der Finanzdirektion, sofern kein Verlustschein
+vorliegt. *
 § 10 *
 Anerkannte Ausbildungen
 1
@@ -218,7 +224,7 @@ e) Bewerbervermögen: 100 %
 
 3.
 
-4.
+4. *
 
 5.
 
@@ -241,14 +247,15 @@ b) Bewerbereinkommen während der Ausbildungszeit: 100 %
 c) Einkommen des Ehegatten: 100 %
 d) Elternvermögen: 15 % nach Abzug des Freibetrages gemäss
 § 13 Ziff. 2
-e) Bewerbervermögen: 100 %. War der Bewerber bis zu Beginn
-der Ausbildung, für die er ein Stipendium beantragt, während
-mindestens 4 Jahren erwerbstätig, so kann die Direktion für Bildung und Kultur unter Berücksichtigung des erzielten Erwerbseinkommens sowie der persönlichen und familiären Verhältnisse von einem fiktiven höheren Vermögen ausgehen.
+e) Bewerbervermögen: 100 %. War der Bewerber bis zu Beginn der
+Ausbildung, für die er ein Stipendium beantragt, während mindestens 4 Jahren erwerbstätig, so kann die Direktion für Bildung
+und Kultur unter Berücksichtigung des erzielten Erwerbseinkommens sowie der persönlichen und familiären Verhältnisse
+von einem fiktiven höheren Vermögen ausgehen.
 f)
 Vermögen des Ehegatten: 80 %
 Sofern die Eltern geschieden sind oder getrennt leben, sind in der Regel die finanziellen Verhältnisse des Inhabers der elterlichen Sorge
 bzw. des Elternteils, in dessen Obhut sich das Kind befindet, zuzüglich des Unterhaltsbeitrages des anderen Elternteils massgebend. Bei
-Mündigkeit des Bewerbers sind die finanziellen Verhältnisse beider
+Volljährigkeit des Bewerbers sind die finanziellen Verhältnisse beider
 Elternteile massgebend und zwar zu 100 % nach Abzug des Freibetrages von Fr. 20 000.–.
 Verzichtet ein Bewerber auf ein Stipendium und beantragt nur ein
 Darlehen, so werden die finanziellen Verhältnisse der Eltern nicht berücksichtigt, sofern er eine Erstausbildung abgeschlossen und danach
@@ -261,8 +268,8 @@ Bücher, Exkursionen)
 b) Lebenshaltungskosten (Verpflegung und Wohnen ausserhalb des
 Elternhauses, Reisekosten)
 Besondere persönliche Verhältnisse des Bewerbers können ausnahmsweise berücksichtigt werden, sofern sie wesentliche, unabwendbare finanzielle Belastungen darstellen.
-Die Bestimmungen betreffend Einkommen und Vermögen der Ehegatten finden sinngemäss Anwendung auf eingetragene Partnerinnen
-und Partner.
+Die Bestimmungen betreffend Einkommen und Vermögen der Ehegatten finden sinngemäss Anwendung auf eingetragene Partnerinnen und
+Partner.
 
 416.211
 § 13
@@ -291,8 +298,9 @@ abgezogen werden.
 b) Jeder volle Teil von Fr. 5000.– des Restbetrages bis
 Fr. 300 000.– ergibt einen Minuspunkt; über Fr. 300 000.– ergibt
 jeder volle Teil von Fr. 5000.– zwei Minuspunkte.
-c) Das Bewerbervermögen sowie das Vermögen des Ehegatten eines Bewerbers wird nach den gegenwärtigen Verhältnissen in
-die Berechnung einbezogen. Jeder volle Teil von Fr. 5000.– ergibt einen Minuspunkt.
+c) Das Bewerbervermögen sowie das Vermögen des Ehegatten eines Bewerbers wird nach den gegenwärtigen Verhältnissen in die
+Berechnung einbezogen. Jeder volle Teil von Fr. 5000.– ergibt
+einen Minuspunkt.
 
 7
 
@@ -317,17 +325,14 @@ zusätzlich 5 Punkte gerechnet. Für jedes Kind des Bewerbers
 werden 15 Punkte gerechnet.
 4a. * Ausbildungskosten – Schulungskosten:
 a) Für die ausgewiesenen Schulgeldkosten wird pro Fr. 300.– 1
-Pluspunkt gerechnet (maximal 45 Punkte). Für die übrigen
-Schulungskosten (Schul- und Lernmaterial, Besichtigungen und
-Exkursionen) wird für die Kategorie B, C und D ein Pauschalbetrag von 5 Punkten gerechnet.
+Pluspunkt gerechnet (maximal 45 Punkte). Für die übrigen Schulungskosten (Schul- und Lernmaterial, Besichtigungen und Exkursionen) wird für die Kategorie B, C und D ein Pauschalbetrag
+von 5 Punkten gerechnet.
 4b. * Ausbildungskosten – Lebenshaltungskosten:
 a) * Für die ausgewiesenen Reisekosten wird pro Fr. 300.– 1 Pluspunkt gerechnet (maximal 6 Punkte). Für eine auswärtige Mittagsverpflegung in der Woche werden pro Ausbildungsjahr 2
 Pluspunkte gewährt. Für jede weitere Mittagsverpflegung wird
 zusätzlich 1 Pluspunkt angerechnet (maximal 6 Punkte). Für Internatsaufenthalt wird pro Fr. 300.– 1 Pluspunkt gerechnet (maximal 30 Punkte). Auswärtiges Wohnen inkl. Verpflegung wird
 pauschal mit folgenden Punktebeträgen berücksichtigt: Kategorie A 150 Punkte; Kategorie B 87 Punkte; Kategorie C 55 Punkte; Kategorie D 49 Punkte.
-b) * Verheiratete Bewerber oder in eingetragener Partnerschaft
-lebende Bewerber mit Kindern oder alleinstehende Bewerber
-mit Kindern erhalten einen Zuschlag von 10 Punkten.
+b) * Verheiratete Bewerber oder in eingetragener Partnerschaft lebende Bewerber mit Kindern oder alleinstehende Bewerber mit Kindern erhalten einen Zuschlag von 10 Punkten.
 c) * Die Punkte für auswärtiges Wohnen werden nur gewährt, wenn
 sie nachgewiesen sind. Bei verheirateten oder in eingetragener
 Partnerschaft lebenden Bewerbern werden sie nur einmal berücksichtigt.
@@ -373,10 +378,8 @@ GS 22, 245 und 427
 416.211
 
 Änderungstabelle - Nach Beschluss
-
-10
-
 Beschluss
+07.08.1984
 24.06.1986
 24.06.1986
 27.08.1991
@@ -402,8 +405,21 @@ Beschluss
 12.12.2006
 12.12.2006
 12.12.2006
+12.12.2006
+12.12.2006
+02.10.2007
+02.10.2007
+02.10.2007
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+24.01.2012
+
+10
 
 Inkrafttreten
+01.07.1984
 24.06.1986
 24.06.1986
 27.08.1991
@@ -429,28 +445,19 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-
-12.12.2006
-
 01.01.2007
-
-12.12.2006
-02.10.2007
-02.10.2007
-
 01.01.2007
 01.01.2008
 01.01.2008
-
-02.10.2007
-
 01.01.2008
-
-07.07.2009
-
 01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.03.2012
 
 Element
+Erlass
 § 13 Abs. 1
 § 14
 §7
@@ -475,19 +482,20 @@ Element
 § 9 Abs. 1
 § 10 Abs. 1, b)
 § 10 Abs. 3
-§ 13 Abs. 1, 1.,
-a)
-§ 13 Abs. 1, 2.,
-a)
+§ 13 Abs. 1, 1., a)
+§ 13 Abs. 1, 2., a)
 § 15 Abs. 1
 § 12 Abs. 1, 9.
-§ 13 Abs. 1, 4b.,
-b)
-§ 13 Abs. 1, 4b.,
-c)
+§ 13 Abs. 1, 4b., b)
+§ 13 Abs. 1, 4b., c)
 § 7 Abs. 1
+§ 13 Abs. 1, 1., b)
+§ 13 Abs. 1, 1., d)
+§ 13 Abs. 1, 4b., a)
+§ 9 Abs. 2
 
 Änderung
+Erstfassung
 geändert
 Titel geändert
 totalrevidiert
@@ -513,8 +521,19 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
+GS 22, 501
 GS 22, 765
 GS 22, 765
 GS 23, 777
@@ -540,77 +559,37 @@ GS 28, 937
 GS 28, 937
 GS 28, 937
 GS 28, 937
-
-geändert
-
 GS 28, 937
-
-geändert
-eingefügt
-geändert
-
 GS 28, 937
 GS 29, 349
 GS 29, 349
-
-geändert
-
 GS 29, 349
-
-geändert
-
 GS 30, 223
+GS 30, 223
+GS 30, 223
+GS 30, 223
+GS 31, 395
 
 416.211
 Beschluss
-07.07.2009
+24.01.2012
+27.11.2012
 
 Inkrafttreten
-01.08.2009
-
-07.07.2009
-
-01.08.2009
-
-07.07.2009
-
-01.08.2009
-
-24.01.2012
-24.01.2012
-
 01.03.2012
-01.03.2012
+01.01.2013
 
 Element
-§ 13 Abs. 1, 1.,
-b)
-§ 13 Abs. 1, 1.,
-d)
-§ 13 Abs. 1, 4b.,
-a)
-§ 9 Abs. 2
 § 9 Abs. 3
+§ 12 Abs. 1, 4.
 
 Änderung
+eingefügt
 geändert
 
 GS Fundstelle
-GS 30, 223
-
-geändert
-
-GS 30, 223
-
-geändert
-
-GS 30, 223
-
-geändert
-eingefügt
-
 GS 31, 395
-GS 31, 395
+GS 31, 687
 
 11
 
@@ -618,6 +597,7 @@ GS 31, 395
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 §1
 §2
 §3
@@ -636,27 +616,28 @@ Element
 § 10 Abs. 1, b)
 § 10 Abs. 3
 § 12
+§ 12 Abs. 1, 4.
 § 12 Abs. 1, 6.
 § 12 Abs. 1, 7.
 § 12 Abs. 1, 8.
 § 12 Abs. 1, 9.
 § 13 Abs. 1
-§ 13 Abs. 1, 1.,
-a)
-§ 13 Abs. 1, 1.,
-b)
-§ 13 Abs. 1, 1.,
-d)
-§ 13 Abs. 1, 2.,
-a)
+§ 13 Abs. 1, 1., a)
+§ 13 Abs. 1, 1., b)
+§ 13 Abs. 1, 1., d)
+§ 13 Abs. 1, 2., a)
 § 13 Abs. 1, 3.
 § 13 Abs. 1, 4a.
 § 13 Abs. 1, 4b.
 § 13 Abs. 1, 4b.
+§ 13 Abs. 1, 4b., a)
+§ 13 Abs. 1, 4b., b)
+§ 13 Abs. 1, 4b., c)
 
 12
 
 Beschluss
+07.08.1984
 12.12.2006
 12.12.2006
 12.12.2006
@@ -675,14 +656,26 @@ Beschluss
 12.12.2006
 12.12.2006
 24.09.2002
+27.11.2012
 27.08.1991
 27.08.1991
 27.08.1991
 02.10.2007
 24.06.1986
 12.12.2006
+07.07.2009
+07.07.2009
+12.12.2006
+23.06.1993
+27.08.1991
+27.08.1991
+23.04.2002
+07.07.2009
+02.10.2007
+02.10.2007
 
 Inkrafttreten
+01.07.1984
 01.01.2007
 01.01.2007
 01.01.2007
@@ -701,14 +694,26 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.08.2002
+01.01.2013
 27.08.1991
 27.08.1991
 27.08.1991
 01.01.2008
 24.06.1986
 01.01.2007
+01.08.2009
+01.08.2009
+01.01.2007
+01.08.1993
+27.08.1991
+27.08.1991
+01.08.2002
+01.08.2009
+01.01.2008
+01.01.2008
 
 Änderung
+Erstfassung
 totalrevidiert
 totalrevidiert
 aufgehoben
@@ -730,11 +735,23 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
 GS Fundstelle
+GS 22, 501
 GS 28, 937
 GS 28, 937
 GS 28, 937
@@ -753,105 +770,42 @@ GS 27, 511
 GS 28, 937
 GS 28, 937
 GS 27, 511
+GS 31, 687
 GS 23, 777
 GS 23, 777
 GS 23, 777
 GS 29, 349
 GS 22, 765
 GS 28, 937
-
-07.07.2009
-
-01.08.2009
-
-geändert
-
 GS 30, 223
-
-07.07.2009
-
-01.08.2009
-
-geändert
-
 GS 30, 223
-
-12.12.2006
-
-01.01.2007
-
-geändert
-
 GS 28, 937
-
-23.06.1993
-27.08.1991
-27.08.1991
-23.04.2002
-
-01.08.1993
-27.08.1991
-27.08.1991
-01.08.2002
-
-geändert
-geändert
-geändert
-geändert
-
 GS 24, 247
 GS 23, 777
 GS 23, 777
 GS 27, 369
+GS 30, 223
+GS 29, 349
+GS 29, 349
 
 416.211
 Element
-§ 13 Abs. 1, 4b.,
-a)
-§ 13 Abs. 1, 4b.,
-b)
-§ 13 Abs. 1, 4b.,
-c)
 § 14
 § 15 Abs. 1
 
 Beschluss
-07.07.2009
-
-Inkrafttreten
-01.08.2009
-
-Änderung
-geändert
-
-GS Fundstelle
-GS 30, 223
-
-02.10.2007
-
-01.01.2008
-
-geändert
-
-GS 29, 349
-
-02.10.2007
-
-01.01.2008
-
-geändert
-
-GS 29, 349
-
 24.06.1986
 12.12.2006
 
+Inkrafttreten
 24.06.1986
 01.01.2007
 
+Änderung
 Titel geändert
 geändert
 
+GS Fundstelle
 GS 22, 765
 GS 28, 937
 
