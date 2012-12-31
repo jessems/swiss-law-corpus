@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.30"
 title: "Loi d'introduction de la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61013/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/61019/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11544"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'introduction de la loi fédérale sur les
 prestations complémentaires à l'AVS et à l'AI (LCPC)
 
 Etat au
-1er janvier 2011
+1er janvier 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (LPC),
@@ -59,16 +59,13 @@ d'exécution.
 
 b) en particulier
 
-Art. 4 1Le Conseil d'Etat fixe pour les personnes qui vivent en permanence ou
-pour une longue période dans un home ou dans un hôpital (art. 10, al. 2, LPC):
+Art. 43) 1Le Conseil d'Etat fixe pour les personnes qui vivent en permanence
+ou pour une longue période dans un home ou dans un hôpital (art. 10, al. 2,
+LPC):
 a) les taxes journalières, soit les limites maximales des frais à prendre en
 considération en raison du séjour dans un home ou dans un hôpital;
 b) le montant qui est laissé à la disposition des pensionnaires pour leurs
 dépenses personnelles.
-2
-
-Afin de déterminer les taxes journalières applicables aux homes privés
-autorisés à exploiter selon la loi de santé (LS), du 6 février 19953), le Conseil
 o
 
 FO 2007 N 86
@@ -76,13 +73,18 @@ FO 2007 N 86
 RS 831.30
 2)
 RS 831.301
+3)
+er
+Abrogé par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 janvier
+2013
 
 1
 
 820.30
-d'Etat applique par analogie les dispositions de la loi sur les établissements
-spécialisés pour personnes âgées (LESPA), du 21 mars 19724), ainsi que
-celles de son règlement d'exécution5).
+2
+
+Abrogé.
+
 3
 
 Il est autorisé à augmenter, jusqu'à concurrence d'un cinquième, le montant
@@ -150,19 +152,6 @@ Secret de fonction
 Art. 9 Les personnes chargées de l'application de la présente loi sont tenues
 de garder le secret à l'égard des tiers sur leurs constatations et observations.
 
-3)
-4)
-5)
-
-2
-
-RSN 800.1
-RSN 832.30
-RSN 832.301
-
-820.30
-1
-
 Décision et
 versement des
 prestations
@@ -170,20 +159,24 @@ complémentaires
 
 Art. 10
 
-Incessibilité et
-insaisissabilité
-
-Art. 11 1Les prestations complémentaires sont incessibles et ne peuvent être
-données en gage.
-
-Les prestations complémentaires font l'objet d'une décision écrite.
+2
 
 2
+
+1
+
+Les prestations complémentaires font l'objet d'une décision écrite.
 
 Elles sont versées par la Caisse cantonale de compensation en principe à
 l'ayant droit et, en règle générale, mensuellement par la poste ou par la
 banque.
 
+820.30
+Incessibilité et
+insaisissabilité
+
+Art. 11 1Les prestations complémentaires sont incessibles et ne peuvent être
+données en gage.
 2
 
 Elles sont soustraites à toute exécution forcée.
@@ -227,7 +220,7 @@ CHAPITRE 4
 Procédure et voies de droit
 Principes
 
-Art. 146) 1Les décisions portant sur des prestations complémentaires peuvent
+Art. 144) 1Les décisions portant sur des prestations complémentaires peuvent
 faire l’objet d’une opposition, dans les trente jours dès leur notification, auprès
 de la Caisse cantonale de compensation.
 2
@@ -238,26 +231,23 @@ leur notification, auprès du Tribunal cantonal.
 3
 
 La loi fédérale sur la partie générale du droit des assurances sociales (LPGA),
-du 6 octobre 20007), et la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19798), s'appliquent pour le surplus.
+du 6 octobre 20005), et la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 19796), s'appliquent pour le surplus.
 
 CHAPITRE 5
 Dispositions finales
-Abrogation du droit Art. 15
+Abrogation du droit Art. 15 La loi d'introduction de la loi fédérale sur les prestations
 antérieur
-
-La loi d'introduction de la loi fédérale sur les prestations
 complémentaires à l'assurance-vieillesse, survivants et invalidité (LCPC), du
-10 novembre 19999), est abrogée.
 
+10 novembre 19997), est abrogée.
+
+4)
+5)
 6)
 7)
-8)
-9)
 
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 RS 830.1
 RSN 152.130
 FO 1999 N° 89
@@ -278,9 +268,8 @@ La présente loi est soumise au référendum facultatif.
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
 fixe la date de son entrée en vigueur.
-
 Loi promulguée par le Conseil d'Etat le 19 décembre 2007.
-L'entrée en vigueur est fixée avec effet au 1er janvier 2008.
+L'entrée en vigueur est fixée avec effet au 1 er janvier 2008.
 
 Loi approuvée par le Département fédéral de l'intérieur le 22 janvier 2009.
 
