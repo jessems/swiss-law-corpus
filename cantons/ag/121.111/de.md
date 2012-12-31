@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.111"
 title: "Verordnung über Einbürgerungen und Bürgerrechtsentlassungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.111/versions/1015/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.111/versions/1618/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/103"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Einbürgerungen und Bürgerrechtsentlassungen
 
-Vom 08.12.1993 (Stand 01.01.2011)
+Vom 08.12.1993 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -54,7 +54,7 @@ beschliesst:
 <sup>1</sup> Dem Gesuch gemäss § 5 KBüG sind zusätzlich beizulegen:
 
 - 1. \* Fotokopie des Ausländerausweises der vom Gesuch betroffenen Personen,
-- 2. \* Auszug aus dem Betreibungsregister über die letzten zehn Jahre für Personen, die bei Gesuchseinreichung mündig sind,
+- 2. \* Auszug aus dem Betreibungsregister über die letzten zehn Jahre für Personen, die bei Gesuchseinreichung volljährig sind,
 - 3. \* Aufstellung über die Aufenthalts- und Schulorte sowie Arbeitsstellen in der Schweiz,
 - 4. \* eine Bestätigung über den registrierten Personenstand für ausländische Staatsangehörige und Staatenlose von Personen ohne Kinder,
 - 5. \* Ausweis über den registrierten Familienstand von Personen mit Kindern.
@@ -68,7 +68,7 @@ beschliesst:
 
 <sup>1</sup> Dem Gesuch gemäss § 6 KBüG sind zusätzlich beizulegen:
 
-- 1. Auszug aus dem Betreibungsregister über die letzten drei Jahre für Personen, die bei Gesuchseinreichung mündig sind;
+- 1. \* Auszug aus dem Betreibungsregister über die letzten drei Jahre für Personen, die bei Gesuchseinreichung volljährig sind;
 - 2. Nachweis betreffend Mehrfachbürgerrecht;
 - 3. \* Ausweis über den registrierten Familienstand.
 
@@ -132,6 +132,8 @@ Bd. 14 S. 511
 | 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. d) | aufgehoben | 2010/5-30 |
 | 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. e) | aufgehoben | 2010/5-30 |
 | 17.11.2010 | 01.01.2011 | § 7 Abs. 1, lit. 2. | geändert | 2010/5-30 |
+| 30.05.2012 | 01.01.2013 | § 5 Abs. 1, lit. 2. | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 6 Abs. 1, lit. 1. | geändert | 2012/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -141,6 +143,7 @@ Bd. 14 S. 511
 | § 1 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 347 |
 | § 5 Abs. 1, lit. 1. | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-30 |
 | § 5 Abs. 1, lit. 2. | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-30 |
+| § 5 Abs. 1, lit. 2. | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 5 Abs. 1, lit. 3. | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-30 |
 | § 5 Abs. 1, lit. 4. | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-30 |
 | § 5 Abs. 1, lit. 5. | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-30 |
@@ -151,6 +154,7 @@ Bd. 14 S. 511
 | § 5 Abs. 1, lit. d) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-30 |
 | § 5 Abs. 1, lit. e) | 13.09.2006 | 01.01.2007 | eingefügt | 2006 S. 177 |
 | § 5 Abs. 1, lit. e) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-30 |
+| § 6 Abs. 1, lit. 1. | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 6 Abs. 1, lit. 3. | 13.09.2006 | 01.01.2007 | geändert | 2006 S. 177 |
 | § 7 Abs. 1, lit. 2. | 17.11.2010 | 01.01.2011 | geändert | 2010/5-30 |
 | § 8 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 347 |
