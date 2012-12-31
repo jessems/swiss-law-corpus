@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/23678/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/23682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "pdf"
 ---
@@ -17,7 +17,6 @@ zum Gesetz vom 16. November 1965 über die
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung, abgeändert durch das Gesetz vom
 11. November 1970
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 16. November 1965 über die
 Ergänzungsleistungen
@@ -45,8 +44,11 @@ Gewerbes und des Sozialfürsorgewesens,
 
 beschliesst:
 Art. 1
+
 Geltendmachung des Anspruchs auf eine Ergänzungsleistung
+
 1 Zur Geltendmachung des Anspruchs auf eine Ergänzungsleistung befugt
+
 ist der Bezüger einer AHV- oder IV-Rente sowie einer
 Hilflosenentschädigung, sein gesetzlicher Vertreter, sein Ehegatte oder
 eingetragener Partner, seine Verwandten in direkter auf- oder absteigender
@@ -64,10 +66,12 @@ Ergänzungsleistungen zur AHV/IV – V
 Gemeinderat seiner zivilrechtlichen Wohngemeinde ein ordentlich
 ausgefülltes offizielles Gesuchsformular unter Beilage der nötigen
 Beweismittel einzureichen. Absätze 3 und 4 bleiben vorbehalten.
-3 Für entmündigte Personen und bevormundete Minderjährige ist das
-Gesuch beim Gemeinderat des Aufenthaltsortes einzureichen; handelt es
-sich jedoch um unterstützte und in einer Anstalt untergebrachte Personen,
-so ist der Gemeinderat zuständig, der ihre Einweisung angeordnet hat.
+3 Für
+unter umfassender Beistandschaft stehende Personen und
+bevormundete Minderjährige ist das Gesuch beim Gemeinderat des
+Aufenthaltsortes einzureichen; handelt es sich jedoch um unterstützte und
+in einer Anstalt untergebrachte Personen, so ist der Gemeinderat zuständig,
+der ihre Einweisung angeordnet hat.
 4 Für die Leistungsansprecher, welche durch das Kantonale Sozialamt in
 einer freiburgischen Anstalt untergebracht sind, ist das Gesuch bei dieser
 Amtsstelle einzureichen.
@@ -82,7 +86,9 @@ Beweismittel und nimmt gemäss Artikel 12 des Gesetzes die notwendigen
 Erhebungen vor. Er kann mit dieser Aufgabe auch eine Person oder
 Gemeindestelle beauftragen.
 2 Der Gemeinderat ist jedoch für die Bestätigung verantwortlich.
-3 Dem zuständigen Gemeinderat obliegt die Pflicht, der kantonalen AHVAusgleichskasse (die AHV-Kasse) unaufgefordert und unverzüglich
+3 Dem zuständigen Gemeinderat obliegt die Pflicht, der kantonalen AHV-
+
+Ausgleichskasse (die AHV-Kasse) unaufgefordert und unverzüglich
 folgende den Bezüger oder die beteiligten Angehörigen betreffenden
 Änderungen zu melden:
 a) jede Änderung in den persönlichen Verhältnissen;
@@ -98,20 +104,21 @@ Entscheid der AHV-Kasse
 
 in einer schriftlichen, mit einer Rechtsmittelbelehrung versehenen
 Verfügung zu eröffnen:
+
 a) dem Gesuchsteller oder seinem gesetzlichen Vertreter;
 b) der Drittperson oder der Behörde, die das Gesuch gestellt hat oder der
 die Leistung ausbezahlt wird;
 c) dem Gemeinderat oder der Amtsstelle, die das Gesuch bestätigt hat;
-d) der Leitung des Heims, in dem sich die anspruchsberechtigte Person
-aufhält, ohne das Berechnungsblatt.
+
 2
 
 Ergänzungsleistungen zur AHV/IV – V
 
 841.3.11
 
+d) der Leitung des Heims, in dem sich die anspruchsberechtigte Person
+aufhält, ohne das Berechnungsblatt.
 2 Das Heim nach Absatz 1 Bst. d trifft die nötigen Vorkehrungen, damit die
-
 Verfügungen nur zu internen Zwecken und durch einen beschränkten Kreis
 von Mitarbeitern, die dem Amtsgeheimnis unterstellt sind, verwendet
 werden. Es informiert die Heimbewohner bei ihrem Eintritt über die
@@ -138,48 +145,44 @@ Krankheits- und Behinderungskosten
 
 …
 Art. 5bis
-...
 
 Mietzinsabzug
 
-Art. 5ter
-
-Persönliche Auslagen
-
+...
+Art. 5ter Persönliche Auslagen
 Für die Berechnung der Ergänzungsleistung nach Artikel 2 Bst. b des
 Gesetzes wird der Betrag, welcher Heiminsassen für ihre persönlichen
 Auslagen zu überlassen ist, auf 320 Franken im Monat pro Person
 festgesetzt.
 Art. 5quater Kosten für den Heimaufenthalt
-1
-
 Die Tagestaxen werden bis zu den folgenden Höchstbeträgen
 berücksichtigt:
+
+1
+
 Fr.
 
 a) Pflegeheime für Betagte
 b) Sonderheime für Behinderte
 oder Schwererziehbare
-c) Andere Heime
 
 160.–
 140.–
-111.–
-
 3
 
 Ergänzungsleistungen zur AHV/IV – V
 
 841.3.11
 
+c) Andere Heime
+111.50
 2 Innerhalb der Höchstgrenzen nach Absatz 1 gelten auch die folgenden
-
 Kriterien:
 a) In anerkannten Pflegeheimen nach Artikel 5 PflHG sind für alle
-Pflegebedarfsstufen Pensionskosten bis zur Referenztagestaxe von
-102.50 Franken zulässig.
-Die Betreuungskosten werden bis zu dem Betrag berücksichtigt, der nach
-den Kriterien in Artikel 22 PflHG festgesetzt wird.
+Pflegebedarfsstufen Pensionskosten bis zur Referenztagestaxe von 103
+Franken zulässig.
+Die Betreuungskosten werden bis zu dem Betrag berücksichtigt, der
+nach den Kriterien in Artikel 22 PflHG festgesetzt wird.
 b) Für Heime, die dem Gesetz vom 20. Mai 1986 für Hilfe an
 Sonderheime für Behinderte oder Schwererziehbare unterstellt sind,
 wird die von der Direktion für Gesundheit und Soziales festgesetzte
@@ -189,9 +192,7 @@ für Personen, die eine Hilflosenrente der Alters-, der Invaliden- oder
 der Unfallversicherung beziehen, über die festgesetzte Grenze hinaus
 bis zum Betrag dieser Entschädigung berücksichtigt werden.
 Art. 5quinquies
-
 Angerechneter Vermögensanteil
-
 Bei Altersrentnern, die in einem Heim oder einer Heilanstalt leben, wird
 das Nettovermögen, das den nicht anrechenbaren Betrag übersteigt, zu
 einem Fünftel angerechnet.
@@ -217,30 +218,28 @@ Art. 8
 
 Buchhaltung, Revision und Geschäftsbericht
 
-1
-
 Die AHV-Kasse hat über die Ergänzungsleistungen gemäss den
 eidgenössischen Vorschriften Buch zu führen.
-2 Der Kontrollstelle der AHV-Kasse obliegt auch die Revision der
-Ergänzungsleistungen, welche einmal im Jahr gemäss den eidgenössischen
-Vorschriften stattfindet.
+1
+
 4
 
 Ergänzungsleistungen zur AHV/IV – V
 
 841.3.11
 
+Der Kontrollstelle der AHV-Kasse obliegt auch die Revision der
+Ergänzungsleistungen, welche einmal im Jahr gemäss den eidgenössischen
+Vorschriften stattfindet.
 3
-
 Die AHV-Kasse unterbreitet dem Staatsrat jedes Jahr einen
 Geschäftsbericht zuhanden des Grossen Rates und des Bundesamtes für
 Sozialversicherung.
+2
+
 Art. 9
-
 Finanzierung
-
 1 Der Anteil jeder Gemeinde wird jährlich im Verhältnis zur sogenannten
-
 zivilrechtlichen Bevölkerungszahl berechnet.
 2 Die Gemeinden entrichten der Finanzverwaltung spätestens bis Ende
 jedes der drei ersten Trimester des Jahres vorschussweise einen Betrag, der
@@ -248,10 +247,9 @@ einem Viertel ihres Anteils für das Vorjahr entspricht.
 3 Der Saldo ist innert drei Monaten nach Vorlegung der Jahresrechnung zu
 entrichten.
 4 Die AHV-Kasse reicht der Finanzverwaltung ihre Vorschussbegehren ein.
+
 Art. 10
-
 Übergangsbestimmungen
-
 Für die bis zum 30. Juni 1971 eingereichten Gesuche beginnt der Anspruch
 auf die Ergänzungsleistung am 1. Januar 1971, vorausgesetzt, dass die
 anderen gesetzlichen Bedingungen erfüllt sind.
@@ -261,19 +259,24 @@ die in Artikel 9 Abs. 2 dieses Beschlusses vorgesehenen Quartalvorschüsse
 der Gemeinden für 1971 auf Grund eines Viertels der um 75 % erhöhten
 Beteiligung für 1970 berechnet.
 Art. 12
-
 Inkrafttreten
-
 Dieser Beschluss tritt am 1. Januar 1971 in Kraft. Er setzt denjenigen vom
 21. Januar 1966, abgeändert durch die Beschlüsse vom 15. Juli 1966, 30.
 September 1966, 3. November 1967 und 7. Februar 1969, ausser Kraft. Er
 ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
 aufzunehmen und im Sonderdruck herauszugeben.
-
+
 
 Genehmigung
 Diese Verordnung ist vom Bundesrat am 16.4.1971 genehmigt worden.
+
+5
+
+Ergänzungsleistungen zur AHV/IV – V
+
+841.3.11
+
 Die Änderung vom 12.5.1975 ist vom Eidgenössischen Departement des
 Innern am 30.6.1975 genehmigt worden.
 
-5
+6
