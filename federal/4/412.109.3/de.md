@@ -5,33 +5,33 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/404"
 title: "Verordnung vom 16. Juni 2006 über die Gebühren im Aufgabenbereich des Staatssekretariates für Bildung, Forschung und Innovation (Gebührenverordnung SBFI, GebV-SBFI)"
 short: "GebV-SBFI"
 lang: "de"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/404/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-404-20060801-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/404/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-404-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 412.109.3
 Verordnung
-über die Gebühren im Aufgabenbereich des Bundesamtes
-für Berufsbildung und Technologie
-(Gebührenverordnung BBT, GebV-BBT)
-vom 16. Juni 2006 (Stand am 4. Juli 2006)
+über die Gebühren im Aufgabenbereich des
+Staatssekretariates für Bildung, Forschung und Innovation
+(Gebührenverordnung SBFI, GebV-SBFI)1
+vom 16. Juni 2006 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
-vom 21. März 19971,
+vom 21. März 19972,
 auf die Artikel 65 Absatz 1 und 67 des Berufsbildungsgesetzes
-vom 13. Dezember 20022
+vom 13. Dezember 20023
 sowie auf die Artikel 7 Absatz 5 und 23 des Fachhochschulgesetzes
-vom 6. Oktober 19953,
+vom 6. Oktober 19954,
 verordnet:
 Art. 1
 
 Gebührenerhebung
 
-1 Das Bundesamt für Berufsbildung und Technologie (BBT) erhebt für seine erst-
+1 Das SBFI5 erhebt für seine erstinstanzlichen Verfügungen und seine Dienstleistun-
 
-instanzlichen Verfügungen und seine Dienstleistungen Gebühren.
+gen Gebühren.
 2 Dritte erheben Gebühren nach dieser Verordnung, soweit ihnen der Erlass von
 
 Verfügungen oder die Erbringung von Dienstleistungen in einem der folgenden
@@ -62,32 +62,39 @@ c.
 Anerkennungen von Bildungsgängen und Nachdiplomstudien an höheren
 Fachschulen sowie von Berufsmaturitätslehrgängen;
 
+AS 2006 2639
+1
+Fassung gemäss Ziff. I 6 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3631).
+2
+SR 172.010
+3
+SR 412.10
+4
+SR 414.71
+5
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+
+1
+
+412.109.3
+
+Spezialausbildung
+
 d.
 
 Bewilligungen von interkantonalen Kursen;
 
 e.
 
-Tätigkeiten im Rahmen der Kommission für Technologie und Innovation.
+…6
 
-AS 2006 2639
-1
-SR 172.010
-2
-SR 412.10
-3
-SR 414.71
-
-1
-
-412.109.3
 Art. 3
-
-Spezialausbildung
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20044.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20047.
 Art. 4
 
 Gebührenbemessung
@@ -117,11 +124,40 @@ c.
 
 Nachträge der Geltungsdauer im Verzeichnis der Spreng- und Verwendungsausweise: 20 Franken.
 
-6 Das
+6 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung8 kann
 
-Eidgenössische Volkswirtschaftsdepartement kann den Stundenansatz, die
-Gebührenrahmen und die pauschalen Gebühren der Teuerung anpassen.
+den Stundenansatz, die Gebührenrahmen und die pauschalen Gebühren der Teuerung anpassen.
+Art. 4a9
+
+Gebühren für die schweizerische Maturitätsprüfung
+
+Für von der Schweizerischen Maturitätskommission abgenommene Prüfungen
+werden Gebühren nach der Verordnung vom 3. November 201010 über Gebühren
+und Entschädigungen für die schweizerische Maturitätsprüfung und die Ergänzungsprüfungen erhoben.
+
+6
+7
+8
+
+9
+10
+
+2
+
+Aufgehoben durch Ziff. I 6 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
+SR 172.041.1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Eingefügt durch Ziff. I 6 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3631).
+SR 172.044.13
+
+Gebührenverordnung SBFI
+
 Art. 5
+
+412.109.3
 
 Änderung bisherigen Rechts
 
@@ -132,67 +168,20 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2006 in Kraft.
 
-4
-
-2
-
-SR 172.041.1
-
-Gebührenverordnung BBT
-
-412.109.3
-Anhang
-(Art. 5)
-
-Änderung bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
-
-1. Allgemeine Gebührenverordnung vom 8. September 20045
-Erlasstitel
-...
-
-2. Berufsbildungsverordnung vom 19. November 20036
-Art. 38 Abs. 2 zweiter Satz und 69a
-Aufgehoben
-Art. 71a
-...
-
-3. Verordnung vom 7. September 19837
-über das Schweizerische Institut für Berufspädagogik
-Art. 19a
-...
-Art. 19b–19g
-Aufgehoben
-
-4. Fachhochschulverordnung vom 11. September 19968
-Art. 25
-...
-5
-6
-7
-8
-
-SR 172.041.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 412.101. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 412.104.7. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 414.711. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
 3
 
 412.109.3
 
 Spezialausbildung
 
-5. Sprengstoffverordnung vom 27. November 20009
-Art. 113 Abs. 1 Bst. f und 2
-f.
+Anhang
+(Art. 5)
 
-Aufgehoben
+Änderung bisherigen Rechts
+...11
 
-...
-
-9
+11
 
 4
 
-SR 941.411. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2006 2639 konsultiert werden.
