@@ -1,0 +1,66 @@
+---
+jurisdiction: "CH"
+sr: "916.111.311.2"
+eli: "https://fedlex.data.admin.ch/eli/cc/1989/72_72_72"
+title: "Ordonnance du 21 décembre 1988 concernant l'application de la Convention de 1986 relative à l'aide alimentaire de l'Accord international sur le blé"
+lang: "fr"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/72_72_72/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-1989-72_72_72-20130101-fr-xml-1.xml"
+format: "akn"
+---
+
+916.111.311.2
+
+Ordonnance <br>concernant l’application de la convention <br>de 1986**[^1]** relative à l’aide alimentaire <br>de l’accord international sur le blé
+
+du 21 décembre 1988 (Etat le 1<sup>er</sup> janvier 2013)
+
+Le Conseil fédéral suisse,
+
+en exécution de la convention du 13 mars 1986[^2] relative à l’aide alimentaire <br>de l’accord international sur le blé de 1986,
+
+arrête:
+
+###### Art. 1 Services fédéraux compétents pour l’application et l’exécution <br>de la convention
+
+<sup>1</sup> Les questions de principe se rapportant à l’application de la convention du 13 mars 1986[^3] relative à l’aide alimentaire de l’accord international sur le blé de 1986 (convention) sont traitées par le Comité interdépartemental de la coopération au développement et de l’aide humanitaire internationales (CICDA) en vertu de l’art. 24 de l’ordonnance du 12 décembre 1977[^4] concernant la coopération au développement et l’aide humanitaire internationales. L’Office fédéral de l'agriculture[^5] et les autres services fédéraux intéressés participent aux réunions relatives aux questions qui les concernent.
+
+<sup>2</sup>
+
+Au surplus sont chargés de l’application et de l’exécution de la convention:
+
+- a. La Direction de la coopération au développement et de l’aide humanitaire du Département fédéral des affaires étrangères;
+- b. L’Office fédéral de l'agriculture du Département fédéral de l’économie, de la formation et de la recherche[^6].
+
+###### Art. 2 Crédits
+
+Les crédits nécessaires à l’application de la convention sont inscrits au budget du Département fédéral des affaires étrangères et sont imputés sur le crédit de programme sur la poursuite de l’aide humanitaire internationale de la Confédération.
+
+###### Art. 3 Attribution de contributions d’aide alimentaire
+
+<sup>1</sup> Les contributions d’aide alimentaire sous forme de céréales ou de produits dérivés de celles-ci sont attribuées aux bénéficiaires soit directement, soit par l’intermédiaire d’organisations intergouvernementales et d’organisations d’entraide privées. La Direction de la coopération au développement et de l’aide humanitaire procède à l’attribution, d’entente avec l’Office fédéral de l'agriculture.
+
+<sup>2</sup> La compétence financière est réglée par l’art. 16, al. 2 et l’annexe 2 de l’ordonnance du 12 décembre 1977[^7] concernant la coopération au développement et l’aide humanitaire internationales.
+
+###### Art. 4 Conclusion de conventions
+
+Lorsque la Confédération acquiert elle-même des céréales ou des produits dérivés de celles-ci, l’Office fédéral de l'agriculture conclut les conventions s’y rapportant et en surveille l’exécution.
+
+###### Art. 5 Rapport
+
+D’entente avec la Direction de la coopération au développement et de l’aide humanitaire, l’Office fédéral de l'agriculture présente au Comité de l’aide alimentaire prévu par l’art. IX de la convention un rapport sur l’exécution des engagements de la Suisse. L’Office fédéral de l'agriculture représente la Suisse au sein dudit comité.
+
+###### Art. 6 Disposition finale
+
+<sup>1</sup> L’arrêté du Conseil fédéral du 26 janvier 1972[^8] concernant l’exécution de l’arrangement international sur les céréales de 1971 (Convention relative à l’aide alimentaire) est abrogé.
+
+<sup>2</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1989.
+
+[^1]: Actuellement: Accord international sur les céréales de 1995
+[^2]: [RO 1987 1362, 1994 357. AS 1996 2642]. Actuellement: Accord international sur les céréales de 1995 (RS 0.916.111.311).
+[^3]: [RO 1987 1362, 1994 357. AS 1996 2642]. Actuellement: Accord international sur les céréales de 1995 (RS 0.916.111.311).
+[^4]: RS 974.01
+[^5]: La désignation de l’unité administrative a été adaptée au 1er juin 1993 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^6]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^7]: RS 974.01
+[^8]: [RO 1972 243, 1983 1055 art. 14]
