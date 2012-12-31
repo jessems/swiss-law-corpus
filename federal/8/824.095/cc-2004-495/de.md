@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/495"
 title: "Verordnung vom 30. Juni 2004 über das Informationssystem des Zivildienstes"
 lang: "de"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20090401-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 824.095
 
-vom 30. Juni 2004 (Stand am 1. April 2009)
+vom 30. Juni 2004 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 80 Absatz 4 des Zivildienstgesetzes vom 6. Oktober 19951
@@ -314,7 +314,9 @@ SR 220
 Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
 (AS 2009 1119).
 SR 235.11
-SR 172.010.58
+[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
+AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom
+9. Dez. 2011 (SR 172.010.58).
 
 Informationssystem des Zivildienstes
 
@@ -445,125 +447,24 @@ Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
 [AS 1996 2461, 1997 2779 Ziff. II 57, 1998 2530]
 AS 2009 1119
 
-7
+824.095
 
-21
-
-2
-3
-4
-5
-
-1
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-A
-
-2
-
-B
-B
-B
-B
-
-A
-
-3
-
-B
-B
-B
-B
-
-A
-
-4
-
-B
-B
-B
-B
-
-A
-
-5
-
-A
-A
-A
-A
-
-A
-
-6
-
-A
-A
-A
-A
-
-A
-
-7
-
-Fassung gemäss Ziff. II der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1119).
-
-System-Nummer der gesuchstellenden/zivildienstpflichtigen
-Person
-Name
-Vorname
-Adresse
-Geburtsdatum
-
-1
+Informationssystem des Zivildienstes
 
 Anhang21
 (Art. 6 Abs. 2)
 
-824.095
+Personendaten im ZIVI+: Benützer/-innen und Berechtigung zur Abfrage und Bearbeitung
+Benützer/-in:
 
-A
-A
-A
-A
+1 = Mitarbeiter/-in Zulassung und Einsätze
+2 = Mitarbeiter/-in Inspektion
+3 = Mitarbeiter/-in Infrastruktur
+4 = Prozessverantwortung Einsätze
+5 = Prozessverantwortung Zulassung
+6 = Leiter/-in Regionalzentrum
 
-A
-
-8
-
-B
-B
-B
-B
-
-A
-
-9
-
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-10 11
+Daten
 
 7 = Geschäftsleitung Vollzugsstelle
 8 = Rechtsdienst Vollzugsstelle
@@ -575,25 +476,339 @@ Berechtigung der Benützer/-innen
 A = Abfrage
 B = Bearbeiten (Ersteintrag und Mutation)
 
-1 = Mitarbeiter/-in Zulassung und Einsätze
-2 = Mitarbeiter/-in Inspektion
-3 = Mitarbeiter/-in Infrastruktur
-4 = Prozessverantwortung Einsätze
-5 = Prozessverantwortung Zulassung
-6 = Leiter/-in Regionalzentrum
+1
 
-1. Personalien gesuchstellende/zivildienstpflichtige Person
+2
 
-Daten
+3
 
-Benützer/-in:
+4
 
-Personendaten im ZIVI+: Benützer/-innen und Berechtigung zur Abfrage und Bearbeitung
+5
 
-Informationssystem des Zivildienstes
+6
+
+7
 
 8
 
+9
+
+10 11
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+1. Personalien gesuchstellende/zivildienstpflichtige Person
+1
+2
+3
+4
+5
+
+21
+
+7
+
+System-Nummer der gesuchstellenden/zivildienstpflichtigen
+Person
+Name
+Vorname
+Adresse
+Geburtsdatum
+
+Fassung gemäss Ziff. II der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1119).
+
+824.095
+
+Arbeitsleistung im öffentlichen Interesse
+
+Daten
+
+6 Titel
+7 Zivilstand
+8 Heimatkanton
+9 AHV-Versichertennummer
+10 Berufliche Tätigkeiten
+11 Notizfeld für Kontaktinformationen
+
+Berechtigung der Benützer/-innen
+A = Abfrage
+B = Bearbeiten (Ersteintrag und Mutation)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10 11
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+B
+B
+
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+2. Zulassungsverfahren
 12 Zuständigkeit des Regionalzentrums bzw. der Zentralstelle
 für die gesuchstellende/zivildienstpflichtige Person
 13 Tauglichkeit
@@ -608,231 +823,91 @@ des Gesuchs
 20 Eingangsdatum des Zulassungsgesuchs und nachgereichter
 Unterlagen
 
-2. Zulassungsverfahren
+8
 
-6 Titel
-7 Zivilstand
-8 Heimatkanton
-9 AHV-Versichertennummer
-10 Berufliche Tätigkeiten
-11 Notizfeld für Kontaktinformationen
+A
+
+A
+
+824.095
+
+Informationssystem des Zivildienstes
 
 Daten
-
-Arbeitsleistung im öffentlichen Interesse
-
-B
-B
-
-B
-B
-
-B
-B
-B
-
-B
-
-B
-B
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-
-5
-
-B
-
-B
-B
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-
-4
-
-B
-B
-
-A
-A
-A
-
-B
-B
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-
-3
-
-B
-B
-
-A
-
-A
-A
-A
-A
-A
-A
-
-2
-
-B
-
-B
-B
-B
-B
-B
-B
-
-1
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-6
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-7
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-8
 
 Berechtigung der Benützer/-innen
 A = Abfrage
 B = Bearbeiten (Ersteintrag und Mutation)
 
+1
+21 Involvierung Militärjustiz
+B
+B
+22 Bemerkungen zum Zulassungsgesuch
+23 Bemerkungen zur Gesuchsistierung inkl. Zeitraum der Sistierung B
+24 Entscheid über Zulassungsgesuch
+B
+25 Zu leistende Zivildiensttage
+B
+26 Dossier der gesuchstellenden Person mit sämtlichen Dokumenten B
+des Zulassungsverfahrens
+
+2
+
+3
+
+A
+
+4
+
+B
+
+5
+
+6
+
+7
+
+8
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
 A
 A
 A
 
-B
+A
+A
+A
+A
+A
+A
 
-B
-B
-B
-B
-B
-B
+A
+A
+A
+A
+A
+A
 
 9
-
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
 
 10 11
 
-824.095
+A
 
-1
+A
+A
 
-9
-
+3. Einsätze
 27 Ausbildung der zivildienstpflichtigen Person
 28 Dienstart der pflichtigen Person: zivildienstpflichtige Person,
 zivildienstpflichtige Person aus Arbeitsleistung, Arbeitsleistung
@@ -847,180 +922,85 @@ zivildienstpflichtigen Person
 35 Neubeurteilung der Arbeitsfähigkeit
 36 Bemerkungen zur Arbeitsfähigkeit
 
-3. Einsätze
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-
-2
-
-A
-
-A
-
-A
-
-A
-A
-
-3
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-
-B
-
-4
-
-B
-
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-5
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-6
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-7
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-8
-
-Berechtigung der Benützer/-innen
-A = Abfrage
-B = Bearbeiten (Ersteintrag und Mutation)
-
-21 Involvierung Militärjustiz
-B
-B
-22 Bemerkungen zum Zulassungsgesuch
-23 Bemerkungen zur Gesuchsistierung inkl. Zeitraum der Sistierung B
-24 Entscheid über Zulassungsgesuch
-B
-25 Zu leistende Zivildiensttage
-B
-26 Dossier der gesuchstellenden Person mit sämtlichen Dokumenten B
-des Zulassungsverfahrens
-
-Daten
-
-Informationssystem des Zivildienstes
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-B
-A
-
-A
-
 9
 
+B
+B
+
 A
 A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+A
+
+A
+A
+
+A
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+
+B
+B
+B
+B
+B
+
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
 
 A
 A
@@ -1029,6 +1009,32 @@ A
 
 A
 A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
 
 A
 A
@@ -1039,26 +1045,16 @@ A
 
 A
 A
-A
-A
 
-A
-
-10 11
+B
+B
+B
 
 824.095
 
-10
+Arbeitsleistung im öffentlichen Interesse
 
-45 Name
-46 Adresse
-47 Ansprechperson
-48 System-Nummer
-49 Tätigkeitsbereich des Einsatzbetriebs nach Art. 4 ZDG
-50 Auflistung der Pflichtenhefte mit deren Tätigkeiten
-51 Besondere Anforderungen an den Leumund einer zivildienstpflichtigen Person
-
-4. Gesuchstellende Institutionen/Einsatzbetriebe
+Daten
 
 37 Vertrauensärztliche Untersuchung
 38 Ergebnis der Überprüfung des Leumunds der zivildienstpflichtigen Person
@@ -1070,188 +1066,188 @@ A
 44 Dossier mit sämtlichen Dokumenten der zivildienstpflichtigen
 Person ohne Zulassungsdokumente
 
-Daten
+Berechtigung der Benützer/-innen
+A = Abfrage
+B = Bearbeiten (Ersteintrag und Mutation)
 
-Arbeitsleistung im öffentlichen Interesse
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-A
-B
-B
-
-B
-B
-B
-A
-B
-B
-B
-
-A
-A
+1
 
 2
 
 B
 B
 
-1
-
+A
 A
 
+B
+B
+B
+A
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
 A
 
 3
 
-B
-B
-B
-A
-B
-B
-B
-
-B
-B
-B
-A
-B
-B
-
-B
 A
 
 4
 
 5
 
-A
-A
-A
-A
-A
-A
-A
-
-A
-B
-A
-A
-A
-A
-
-A
-A
-
 6
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
 
 7
 
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-B
-A
-A
-
-A
-A
-
 8
-
-Berechtigung der Benützer/-innen
-A = Abfrage
-B = Bearbeiten (Ersteintrag und Mutation)
-
-B
-B
-B
-A
-B
-B
-B
-
-B
-B
-B
-A
-B
-B
-
-B
-B
 
 9
 
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
 10 11
+
+B
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+
+B
+B
+B
+A
+B
+B
+
+A
+B
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+B
+A
+A
+
+B
+B
+B
+A
+B
+B
+
+B
+B
+B
+A
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+B
+B
+B
+
+A
+A
+A
+
+A
+
+4. Gesuchstellende Institutionen/Einsatzbetriebe
+45 Name
+46 Adresse
+47 Ansprechperson
+48 System-Nummer
+49 Tätigkeitsbereich des Einsatzbetriebs nach Art. 4 ZDG
+50 Auflistung der Pflichtenhefte mit deren Tätigkeiten
+51 Besondere Anforderungen an den Leumund einer zivildienstpflichtigen Person
+
+10
+
+A
+
+A
+A
+A
 
 824.095
 
-11
+Informationssystem des Zivildienstes
 
-62 Eingang und Anfechtungsgegenstand der Beschwerde
-63 Vernehmlassung
-64 Entscheid des Bundesverwaltungsgerichts
-
-5.1 Beschwerdeverfahren Zulassungen
-
-5. Beschwerdeverfahren
+Daten
 
 52 Interne Daten: Rechtsform, Rating, Finanzhilfe, Überprüfungen,
 Status, Beschreibung, Verfügungsadressat/-in
@@ -1267,195 +1263,212 @@ für den Einsatzbetrieb
 61 Dossier mit sämtlichen Dokumenten den Einsatzbetrieb
 betreffend
 
-Daten
+Berechtigung der Benützer/-innen
+A = Abfrage
+B = Bearbeiten (Ersteintrag und Mutation)
 
-Informationssystem des Zivildienstes
-
-A
-A
-A
-A
-A
-A
-B
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-
-A
+1
 
 2
 
 B
 
-1
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
 
 3
 
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-
 4
-
-B
-B
-B
 
 5
 
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
 6
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
 
 7
 
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
 8
 
-Berechtigung der Benützer/-innen
-A = Abfrage
-B = Bearbeiten (Ersteintrag und Mutation)
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-
 9
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+5. Beschwerdeverfahren
+5.1 Beschwerdeverfahren Zulassungen
+62 Eingang und Anfechtungsgegenstand der Beschwerde
+63 Vernehmlassung
+64 Entscheid des Bundesverwaltungsgerichts
+
+11
+
+B
+B
+B
+
+B
+B
+B
 
 10 11
 
 824.095
 
-1
+Arbeitsleistung im öffentlichen Interesse
 
-12
-
-2
-
-3
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-6
-
-A
-
-5
-
-B
-
-4
-
-A
-A
-A
-A
-
-A
-
-7
-
-A
-A
-A
-A
-
-A
-
-8
+Daten
 
 Berechtigung der Benützer/-innen
 A = Abfrage
 B = Bearbeiten (Ersteintrag und Mutation)
 
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+B
+
+A
+
+A
+
+A
+
+B
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+5.2 Beschwerdeverfahren Einsätze und Anerkennungen
 65 Beschwerdeführer/-in (zivildienstpflichtige Person, Einsatzbetrieb B
 oder kantonale Arbeitsmarktbehörde)
 66 Anfechtungsgegenstand der Beschwerde
@@ -1467,21 +1480,6 @@ B
 69 Entscheid des Bundesverwaltungsgerichts
 B
 
-5.2 Beschwerdeverfahren Einsätze und Anerkennungen
-
-Daten
-
-Arbeitsleistung im öffentlichen Interesse
-
-B
-B
-B
-B
-
-B
-
-9
+12
 
 10 11
-
-824.095
