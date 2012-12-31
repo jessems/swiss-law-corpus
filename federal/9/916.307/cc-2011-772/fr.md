@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/772"
 title: "Ordonnance du 26 octobre 2011 sur la production et la mise en circulation des aliments pour animaux (Ordonnance sur les aliments pour animaux, OSALA)"
 short: "OSALA"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-772-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-772-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des aliments pour animaux
 916.307
 
 (Ordonnance sur les aliments pour animaux, OSALA)
-du 26 octobre 2011 (Etat le 1er janvier 2012)
+du 26 octobre 2011 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 27a, al. 2, 148a, al. 3, 158, al. 2, 159a, 160, al. 1 à 5, 161, 164, 177 et
@@ -504,9 +504,9 @@ Art. 6
 1 Le présent chapitre ne s’applique pas à l’eau, qu’elle soit ingérée directement par
 
 les animaux ou incorporée intentionnellement aux aliments pour animaux.
-2 Il est applicable sous réserve de l’ordonnance du 23 juin 2004 concernant l’élimi-
+2 Il est applicable sous réserve de l’ordonnance du 25 mai 2011 concernant l’élimi-
 
-nation des sous-produits animaux8.
+nation des sous-produits animaux8.9
 
 Section 2
 
@@ -542,15 +542,24 @@ e.
 
 s’ils sont sains, non altérés, loyaux, adaptés à leur usage et de qualité marchande.
 
-2 Le Département fédéral de l’économie (DFE) établit des dispositions techniques
+2 Le
 
-relatives aux impuretés et aux autres déterminants chimiques que les matières premières, les aliments composés et les aliments diététiques doivent respecter.
-
+Département fédéral de l’économie, de la formation et de la recherche
+(DEFR)10 établit des dispositions techniques relatives aux impuretés et aux autres
+déterminants chimiques que les matières premières, les aliments composés et les
+aliments diététiques doivent respecter.
 8
+9
+10
 
 8
 
 RS 916.441.22
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6399).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 Ordonnance sur les aliments pour animaux
 
@@ -560,16 +569,16 @@ Art. 8
 
 Restrictions et interdictions
 
-1 Le DFE établit la liste des substances dont l’importation, la mise en circulation ou
+1 Le DEFR établit la liste des substances dont l’importation, la mise en circulation
 
-l’utilisation comme aliment pour animaux est interdite ou restreinte. Ces interdictions et restrictions sont également valables pour la production primaire.
+ou l’utilisation comme aliment pour animaux est interdite ou restreinte. Ces interdictions et restrictions sont également valables pour la production primaire.
 2 L’OFAG peut modifier la liste mentionnée à l’al. 1, compte tenu en particulier des
 
 données scientifiques disponibles, des progrès technologiques, des informations
 attestées du marché international ou des résultats des contrôles officiels.
-3 Il fixe la teneur maximale en additifs pour l’alimentation animale dans les matières
+3 Le DEFR fixe la teneur maximale en additifs pour l’alimentation animale dans les
 
-premières et les aliments complémentaires.
+matières premières et les aliments complémentaires.
 Art. 9
 
 Catalogue des matières premières et obligation d’annoncer
@@ -577,7 +586,7 @@ Catalogue des matières premières et obligation d’annoncer
 1 Quiconque importe ou met en circulation une matière première, pure ou mélangée
 
 dans un aliment composé ou diététique, qui ne figure ni sur le règlement (UE)
-no 575/20119 (Catalogue des matières premières), ni sur la liste de l’OFAG selon
+no 575/201111 (Catalogue des matières premières), ni sur la liste de l’OFAG selon
 l’al. 3 communique à l’OFAG dans les trois mois qui suivent la première importation ou mise en circulation les indications suivantes:
 a.
 
@@ -611,10 +620,10 @@ la législation sur les médicaments serait considérée comme un médicament, n
 pas être importée, mise en circulation ou utilisée comme matière première pour les
 aliments des animaux. L’OFAG peut prévoir des exceptions.
 
-9
+11
 
-Règlement (UE) no 575/2011 de la Commission du 16 juin 2011 relatif au catalogue des
-matières premières pour aliments des animaux, JO L 159 du 17.6.2011, p. 25.
+R (UE) no 575/2011 de la Commission du 16 juin 2011 relatif au catalogue des matières
+premières pour aliments des animaux, JO L 159 du 17.6.2011, p. 25.
 
 9
 
@@ -635,14 +644,14 @@ Section 3
 Aliments diététiques
 
 Art. 11
-1 Le DFE établit la liste des destinations prévues et des caractéristiques nutritionnel-
+1 Le DEFR établit la liste des destinations prévues et des caractéristiques nutrition-
 
-les afférentes, qui donnent droit à la désignation «aliment diététique pour animaux».
+nelles afférentes, qui donnent droit à la désignation «aliment diététique pour animaux».
 2 Un aliment diététique pour animaux ne peut être mis en circulation en tant que tel
 
 que si sa destination figure sur la liste des destinations autorisées et s’il satisfait aux
 caractéristiques nutritionnelles essentielles correspondant à la destination spécifique.
-3 Le DFE intègre dans la liste, de sa propre initiative ou sur la base d’une demande
+3 Le DEFR intègre dans la liste, de sa propre initiative ou sur la base d’une demande
 
 d’homologation, de nouvelles destinations nutritionnelles et les caractéristiques
 afférentes. La demande peut être présentée par une personne physique ou morale
@@ -663,7 +672,7 @@ les matières premières et aliments composés pour animaux n’ont pas d’effe
 négatifs sur la santé animale, la santé humaine, l’environnement ou le bienêtre des animaux.
 
 4 Lorsqu’il modifie la liste des destinations nutritionnelles des aliments diététiques,
-le DFE tient compte de la liste correspondante de l’Union Européenne (UE).
+le DEFR tient compte de la liste correspondante de l’Union Européenne (UE).
 
 Section 4
 
@@ -809,14 +818,14 @@ g.
 
 si cela est prévu, la teneur en eau.
 
-2 Le DFE fixe les exigences d’étiquetage complémentaires pour les différents types
+2 Le DEFR fixe les exigences d’étiquetage complémentaires pour les différents types
 
 d’aliments pour animaux.
 Art. 16
 
 Dérogations et données facultatives
 
-1 Le DFE fixe les dérogations pour l’étiquetage.
+1 Le DEFR fixe les dérogations pour l’étiquetage.
 2 Il prescrit les données et les étiquetages complémentaires facultatifs qui peuvent
 
 accompagner les matières premières, les aliments composés et diététiques pour
@@ -910,7 +919,7 @@ tions d’utilisation prévues dans l’homologation de chaque additif sont resp
 
 Agriculture
 
-3 Le DFE fixe les conditions générales applicables à l’utilisation des additifs et des
+3 Le DEFR fixe les conditions générales applicables à l’utilisation des additifs et des
 
 prémélanges pour l’alimentation animale.
 Art. 20
@@ -919,15 +928,15 @@ Liste des additifs homologués
 
 1 Les additifs selon l’art. 25, al. 1, let. a à c, sont homologués s’ils figurent sur la
 
-liste des additifs établie par le DFE. Le DFE tient compte des décisions de l’UE pour
-l’établissement de cette liste.
-2 Le DFE intègre dans la liste de nouveaux additifs de sa propre initiative ou suite à
+liste des additifs établie par le DEFR. Le DEFR tient compte des décisions de l’UE
+pour l’établissement de cette liste.
+2 Le DEFR intègre dans la liste de nouveaux additifs de sa propre initiative ou suite
 
-une demande d’homologation.
+à une demande d’homologation.
 3 Il peut fixer des conditions pour l’importation, la mise en circulation et l’utilisation
 
 des additifs.
-4 Si les conditions définies à l’art. 148a LAgr sont remplies, le DFE peut:
+4 Si les conditions définies à l’art. 148a LAgr sont remplies, le DEFR peut:
 
 a.
 
@@ -948,7 +957,7 @@ Autorisation d’additifs à des fins de recherche scientifique
 1 L’OFAG peut autoriser, à des fins de recherche scientifique, l’utilisation, en tant
 
 qu’additifs, de substances non autorisées, à l’exception des antibiotiques.
-2 Le DFE détermine les exigences relatives au dossier de la demande.
+2 Le DEFR détermine les exigences relatives au dossier de la demande.
 3 Les animaux qui ont consommé des additifs autorisés selon l’al. 1 ne peuvent être
 
 utilisés pour la production de denrées alimentaires que si l’OFAG confirme qu’il
@@ -998,11 +1007,7 @@ requises à l’art. 27, que l’additif satisfait lors de toute utilisation aux
 fixées à l’al. 2 et possède au moins une des caractéristiques visées à l’al. 3.
 2 L’additif ne doit pas:
 
-a.
-
-avoir un effet néfaste sur la santé animale, la santé humaine ou animale ou
-l’environnement;
-
+a.12 avoir un effet néfaste sur la santé humaine ou animale ou sur l’environnement;
 b.
 
 être présenté de manière telle que cela pourrait induire l’utilisateur en erreur;
@@ -1050,6 +1055,9 @@ Catégories d’additifs
 1 Selon leurs fonctions et leurs propriétés, les additifs sont classés dans une ou
 
 plusieurs des catégories suivantes:
+
+12
+
 a.
 
 catégorie 1: additifs technologiques: toutes les substances ajoutées aux aliments pour animaux à des fins technologiques;
@@ -1057,8 +1065,10 @@ catégorie 1: additifs technologiques: toutes les substances ajoutées aux alime
 b.
 
 catégorie 2: additifs sensoriels: toutes les substances qui, ajoutées à
-l’alimentation animale, améliorent ou modifient les propriétés organoleptiques des aliments pour animaux ou les caractéristiques visuelles des denrées
-alimentaires issues d’animaux;
+l’alimentation animale, améliorent ou modifient les propriétés organolepti-
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6399).
 
 15
 
@@ -1066,6 +1076,8 @@ alimentaires issues d’animaux;
 
 Agriculture
 
+ques des aliments pour animaux ou les caractéristiques visuelles des denrées
+alimentaires issues d’animaux;
 c.
 
 catégorie 3: additifs nutritionnels: substances qui présentent des propriétés
@@ -1083,10 +1095,10 @@ catégorie 5: coccidiostatiques et histomonostatiques.
 
 2 Au sein des catégories visées à l’al. 1, les additifs sont répartis dans un ou plusieurs
 
-groupes fonctionnels selon la nomenclature établie par le DFE.
+groupes fonctionnels selon la nomenclature établie par le DEFR.
 3 Le cas échéant, à la lumière de l’évolution des connaissances scientifiques ou des
 
-progrès technologiques, des catégories d’additifs et des groupes fonctionnels supplémentaires peuvent être établis par le DFE.
+progrès technologiques, des catégories d’additifs et des groupes fonctionnels supplémentaires peuvent être établis par le DEFR.
 Art. 26
 
 Demandes d’homologation ou d’autorisation
@@ -1132,17 +1144,17 @@ d.
 une description des études réalisées et tout autre matériel disponible qui
 démontrent que l’additif remplit les conditions d’homologation;
 
-e.
-
-les conditions proposées pour la mise en circulation de l’additif, y compris
-les exigences en matière d’étiquetage et, le cas échéant, des conditions spécifiques pour l’utilisation et la manipulation (y compris les incompatibilités
-
 Ordonnance sur les aliments pour animaux
 
 916.307
 
+e.
+
+les conditions proposées pour la mise en circulation de l’additif, y compris
+les exigences en matière d’étiquetage et, le cas échéant, des conditions spécifiques pour l’utilisation et la manipulation (y compris les incompatibilités
 connues), les teneurs dans les aliments complémentaires des animaux et les
 espèces et catégories animales auxquelles l’additif est destiné;
+
 f.
 
 en ce qui concerne les additifs qui, selon la proposition visée à la let. b,
@@ -1159,9 +1171,8 @@ si disponible, le dossier complet de l’autorisation accordée par l’UE, des
 évaluations déjà faites par cette dernière, ou toute information échangée dans
 le cadre de la procédure d’autorisation de l’UE.
 
-2 Le DFE fixe des exigences supplémentaires pour l’établissement et la présentation
+2 Le DEFR fixe des exigences supplémentaires pour l’établissement et la présentation des demandes.
 
-des demandes.
 Art. 28
 
 Examen des demandes d’homologation ou d’autorisation
@@ -1199,20 +1210,19 @@ notamment en ce qui concerne les sensibilités sanitaires de catégories spécif
 consommateurs. Le titulaire de l’autorisation informe immédiatement l’OFAG de
 toute interdiction ou restriction imposée par l’autorité compétente de tout pays tiers
 dans lequel l’additif est mis en circulation.
+
+17
+
+916.307
 Art. 30
+
+Agriculture
 
 Contrôle des additifs homologués
 
 1 L’OFAG peut contrôler en tout temps un additif homologué. Il décide de la néces-
 
 sité d’un réexamen en tenant compte des nouvelles découvertes scientifiques et
-
-17
-
-916.307
-
-Agriculture
-
 techniques et des données provenant de contrôles. L’OFAG tient compte des décisions de l’UE en la matière.
 2 L’OFAG demande au titulaire de l’autorisation tous les documents nécessaires
 
@@ -1220,9 +1230,9 @@ pour le contrôle de l’homologation et accorde un délai de six mois pour la r
 des documents.
 3 S’il arrive à la conclusion que les conditions d’homologation fixées à l’art. 24 ne
 
-sont plus remplies, ou si d’autres informations exigées en vertu de l’al. 2 ne sont pas
-fournies, l’OFAG révoque l’autorisation ou retire l’additif de la liste des additifs
-homologués. L’OFAG tient compte des décisions de l’UE en la matière.
+sont plus remplies, ou si les informations exigées en vertu de l’al. 2 ne sont pas
+fournies, l’OFAG révoque l’autorisation, retire l’additif de la liste des additifs homologués ou adapte la liste sur la base des nouvelles informations disponibles.
+L’OFAG tient compte des décisions de l’UE en la matière.13
 4 Si le titulaire de l’autorisation propose une modification des conditions d’homo-
 
 logation en déposant une demande avec les informations correspondantes auprès de
@@ -1233,14 +1243,13 @@ existante sur la base de son examen.
 révocation ou du non-renouvellement ne concernent pas un effet considéré comme
 inadmissible et potentiellement dangereux, un délai peut être accordé pour
 l’élimination, l’entreposage et la mise en circulation des stocks.
-6 Dans le cas des additifs homologués en vertu de l’art. 20, le DFE modifie la liste
-en fonction des nouvelles informations.
+6 …14
 
 Art. 31
 
 Renouvellement des homologations et autorisations
 
-1 Lors du renouvellement d’une homologation en vertu de l’art. 20, l’OFAG tient
+1 Lors du renouvellement d’une homologation en vertu de l’art. 20, le DEFR tient
 
 compte des nouvelles décisions de l’UE.
 2 Le détenteur d’une autorisation temporaire en vertu de l’art. 22 peut soumettre une
@@ -1249,6 +1258,11 @@ demande de renouvellement de l’autorisation à l’OFAG. Cette demande doit ê
 adressée à l’OFAG au plus tard un an avant la date de l’expiration de l’autorisation
 en cours.
 3 Le demandeur envoie les informations et documents suivants à l’OFAG:
+
+13
+14
+
+18
 
 a.
 
@@ -1264,6 +1278,14 @@ toute autre nouvelle information disponible concernant l’évaluation de la
 sécurité d’utilisation de l’additif et les risques pour les animaux, les êtres
 humains ou l’environnement liés à l’additif en question;
 
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6399).
+Abrogé par le ch. I de l’O du 31 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 6399).
+
+Ordonnance sur les aliments pour animaux
+
+916.307
+
 d.
 
 le cas échéant, une proposition visant à modifier ou à compléter les conditions de l’autorisation initiale, notamment les conditions relatives aux futures opérations de contrôle;
@@ -1274,13 +1296,6 @@ le cas échéant, le dossier pour le renouvellement de l’autorisation déposé
 dans l’UE.
 
 4 Les art. 26 et 28 s’appliquent au renouvellement des autorisations.
-
-18
-
-Ordonnance sur les aliments pour animaux
-
-916.307
-
 5 Lorsque, pour des raisons indépendantes de la volonté du demandeur, aucune
 
 décision n’est prise quant au renouvellement d’une autorisation avant la date
@@ -1338,6 +1353,13 @@ le numéro du lot et la date de fabrication.
 2 En ce qui concerne les prémélanges, les let. b, d, e et g ne s’appliquent pas aux
 
 additifs incorporés.
+
+19
+
+916.307
+
+Agriculture
+
 3 En ce qui concerne les substances aromatiques, la liste des additifs peut être rem-
 
 placée par les termes «mélange de substances aromatiques». Cette disposition n’est
@@ -1348,23 +1370,18 @@ utilisation dans l’alimentation animale et l’eau potable.
 ce qui concerne les prémélanges, le terme «prémélange» doit figurer sur
 l’étiquette. Les supports doivent être indiqués, en ce qui concerne les matières
 premières pour animaux, conformément à l’art. 15, et, dans les cas où l’eau est
-19
-
-916.307
-
-Agriculture
-
 utilisée comme support, la teneur en eau du prémélange doit être indiquée. Une seule
 date de durabilité minimale peut être indiquée pour chaque prémélange considéré
 dans son ensemble; cette date est déterminée en fonction de la date de durabilité du
 composant qui échoit le plus rapidement.
+
 5 Les additifs et prémélanges ne peuvent être commercialisés que dans des emballa-
 
 ges ou des récipients fermés et dont le système de fermeture est nécessairement
 endommagé lors de l’ouverture et ne peut servir à nouveau.
-6 Le DFE fixe les prescriptions particulières en matière d’étiquetage pour les prémé-
+6 Le DEFRfixe les prescriptions particulières en matière d’étiquetage pour les pré-
 
-langes et certains additifs.
+mélanges et certains additifs.
 
 Section 4
 
@@ -1383,6 +1400,8 @@ position concurrentielle. Dans de tels cas, une justification vérifiable doit �
 tions autres que celles mentionnées à l’al. 3 qui devraient rester confidentielles et
 elle informe le demandeur de sa décision.
 3 Ne sont en aucun cas considérées comme confidentielles:
+
+20
 
 a.
 
@@ -1413,18 +1432,15 @@ f.
 les informations qui doivent être fournies afin de protéger la santé humaine,
 la santé animale ou l’environnement.
 
+Ordonnance sur les aliments pour animaux
+
+916.307
+
 4 Si un demandeur retire ou a retiré sa demande, l’OFAG respecte le caractère confi-
 
 dentiel de toutes les informations commerciales et industrielles, y compris en
 matière de recherche et de développement.
-
-20
-
-Ordonnance sur les aliments pour animaux
-
 Art. 34
-
-916.307
 
 Protection des informations du dossier
 
@@ -1461,12 +1477,13 @@ Art. 36
 
 Substances indésirables dans les aliments pour animaux
 
-1 Le DFE établit la liste des substances qui ne peuvent être contenues dans les ali-
+1 Le DEFR établit la liste des substances qui ne peuvent être contenues dans les
 
-ments pour animaux que jusqu’à une valeur déterminée (substances indésirables). Il
-fixe les valeurs maximales tolérées pour ces substances ou les seuils d’intervention à
-partir desquelles des mesures spécifiques définies doivent être mises en œuvre.
-2 Lorsqu’il adapte la liste des substances indésirables selon l’al. 1, le DFE tient
+aliments pour animaux que jusqu’à une valeur déterminée (substances indésirables).
+Il fixe les valeurs maximales tolérées pour ces substances ou les seuils
+d’intervention à partir desquelles des mesures spécifiques définies doivent être mises
+en œuvre.
+2 Lorsqu’il adapte la liste des substances indésirables selon l’al. 1, le DEFR tient
 
 compte de la liste des valeurs maximales et des seuils d’intervention applicables
 dans l’UE.
@@ -1474,22 +1491,22 @@ dans l’UE.
 
 supérieures aux valeurs maximales définies à l’al. 1 ne peuvent pas être utilisés
 comme aliments pour animaux ou mis en circulation pour cette utilisation.
-Art. 37
-
-Interdiction de dilution et détoxification
-
-Les aliments pour animaux dont la teneur en substances indésirables dépasse la
-teneur maximale fixée par le DFE:
-a.
-
-ne peuvent pas être mélangés à des fins de dilution avec le même produit ou
-avec d’autres produits destinés aux aliments pour animaux;
 
 21
 
 916.307
+Art. 37
 
 Agriculture
+
+Interdiction de dilution et détoxification
+
+Les aliments pour animaux dont la teneur en substances indésirables dépasse la
+teneur maximale fixée par le DEFR:
+a.
+
+ne peuvent pas être mélangés à des fins de dilution avec le même produit ou
+avec d’autres produits destinés aux aliments pour animaux;
 
 b.
 
@@ -1511,7 +1528,7 @@ Révision de la valeur maximale
 peut réduire provisoirement la teneur maximale existante, fixer une
 teneur maximale ou interdire la présence d’une substance indésirable dans les
 aliments pour animaux si de nouvelles données ou une nouvelle évaluation des
-données existantes montrent qu’une teneur maximale fixée par le DFE ou qu’une
+données existantes montrent qu’une teneur maximale fixée par le DEFR ou qu’une
 substance indésirable non mentionnée présente un danger pour la santé humaine ou
 animale ou pour l’environnement.
 
@@ -1538,15 +1555,15 @@ Obligations générales
 Les entreprises du secteur de l’alimentation animale veillent à ce que toutes les
 étapes de la production, de la transformation et de la distribution placées sous leur
 contrôle soient mises en œuvre conformément à la législation en vigueur et aux
-bonnes pratiques. Elles veillent en particulier à ce qu’elles satisfassent aux prescriptions applicables en matière d’hygiène.
 
 22
 
 Ordonnance sur les aliments pour animaux
 
-Art. 42
-
 916.307
+
+bonnes pratiques. Elles veillent en particulier à ce qu’elles satisfassent aux prescriptions applicables en matière d’hygiène.
+Art. 42
 
 Obligations spéciales
 
@@ -1572,7 +1589,7 @@ autorités compétentes. Elles informent les utilisateurs de l’aliment pour an
 raisons du retrait et, au besoin, rappellent les aliments pour animaux produits déjà
 livrés lorsque les autres mesures sont insuffisantes pour atteindre un niveau élevé de
 protection de la santé.
-5 Le DFE fixe les obligations spéciales des entreprises du secteur de l’alimentation
+5 Le DEFR fixe les obligations spéciales des entreprises du secteur de l’alimentation
 
 animale concernant les différentes opérations.
 6 Il peut édicter des dispositions relatives à la production d’aliments pour animaux
@@ -1586,7 +1603,7 @@ Obligation de tenir un registre pour les animaux de rente
 
 rente tient à jour un registre où sont consignées les indications pertinentes pour la
 traçabilité des aliments pour animaux.
-2 Le DFE peut fixer des exigences relatives au registre.
+2 Le DEFR peut fixer des exigences relatives au registre.
 3 Les indications visées à l’al. 1 doivent être conservées pendant au moins trois ans
 
 et remises à l’OFAG sur demande.
@@ -1598,15 +1615,15 @@ Système d’analyse des risques et maîtrise des points critiques
 1 Les entreprises du secteur de l’alimentation animale qui produisent, importent,
 
 transportent, entreposent ou mettent en circulation des aliments pour animaux doivent appliquer et maintenir des procédures écrites permanentes fondées sur les
-principes HACCP. Cette exigence s’applique également aux exploitations de la
-production primaire qui doivent être enregistrées ou agréées selon l’art. 46, al. 2.
-2 Les procédures visées à l’al. 1 sont fondées sur les principes suivants:
-
 23
 
 916.307
 
 Agriculture
+
+principes HACCP. Cette exigence s’applique également aux exploitations de la
+production primaire qui doivent être enregistrées ou agréées selon l’art. 46, al. 2.
+2 Les procédures visées à l’al. 1 sont fondées sur les principes suivants:
 
 a.
 
@@ -1706,7 +1723,7 @@ agréée, lorsque l’agrément est requis conformément à l’art. 48.
 
 animaux, l’enregistrement obligatoire et la procédure de notification sont régies par
 les dispositions de l’art. 3 de l’ordonnance du 23 novembre 2005 sur la production
-primaire10.
+primaire15.
 Art. 47
 
 Obligation d’annoncer
@@ -1737,36 +1754,35 @@ Agrément des établissements
 1 Quiconque fabrique ou met en circulation un des aliments pour animaux ci-après
 
 doit être agréé par l’OFAG:
-
-10
-
 a.
+
+15
+16
 
 additifs:
 1. additifs nutritionnels,
 2. additifs zootechniques,
 3. additifs technologiques du groupe des antioxygènes pour lesquels est
 fixée une teneur maximale ou une autre limitation d’emploi,
-4. caroténoïdes et xanthophylles;
-
-b.
-
-prémélanges contenant les additifs suivants:
-1. coccidiostatiques et histomonostatiques,
-2. autres additifs zootechniques,
+4. caroténoïdes et xanthophylles,
+5.16 coccidiostatiques et histomonostatiques;
 
 RS 916.020
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6399).
 
 25
 
 916.307
-3.
-4.
+b.
 
 Agriculture
 
-vitamine A et vitamine D,
-les oligo-éléments que sont le cuivre et le sélénium.
+prémélanges contenant les additifs suivants:
+1. coccidiostatiques et histomonostatiques,
+2. autres additifs zootechniques,
+3. vitamine A et vitamine D,
+4. les oligo-éléments que sont le cuivre et le sélénium.
 
 2 Quiconque fabrique, pour la mise en circulation ou pour les besoins exclusifs de
 
@@ -1805,6 +1821,9 @@ Révocation de l’enregistrement ou de l’agrément
 
 L’OFAG révoque l’enregistrement ou l’agrément d’un établissement, pour une ou
 plusieurs de ses activités:
+
+26
+
 a.
 
 lorsque l’établissement cesse une ou plusieurs de ses activités;
@@ -1818,20 +1837,17 @@ c.
 lorsqu’il décèle des irrégularités graves ou a été contraint d’arrêter la production à plusieurs reprises dans un établissement et que l’entreprise du secteur de l’alimentation animale n’est toujours pas en mesure de fournir des
 garanties adéquates en ce qui concerne la production future.
 
+Ordonnance sur les aliments pour animaux
+
 Art. 52
+
+916.307
 
 Modifications de l’enregistrement ou de l’agrément
 
 L’OFAG modifie sur demande l’enregistrement ou l’agrément d’un établissement
 lorsqu’il est montré que ce dernier est en mesure d’assumer les activités supplémentaires souhaitées.
-
-26
-
-Ordonnance sur les aliments pour animaux
-
 Art. 53
-
-916.307
 
 Exemption des visites sur place
 
@@ -1850,7 +1866,7 @@ Registre des établissements enregistrés et agréés
 inscrit dans un registre national les établissements enregistrés selon
 l’art. 47 ou agréés selon l’art. 48. Les établissements obtiennent un numéro
 d’identification individuel établi selon le modèle figurant à l’annexe V, chapitres 1
-et 2, du règlement (CE) No 183/200511.
+et 2, du règlement (CE) No 183/200517.
 
 2 Il actualise les données relatives aux établissements inscrits dans le registre natio-
 
@@ -1880,16 +1896,24 @@ Guides nationaux
 
 guides nationaux de bonnes pratiques:
 a.
+17
 
 après entente avec les représentants des groupes d’utilisateurs intéressés;
+R (CE) no 183/2005 du Parlement européen et du Conseil du 12 janv. 2005 établissant des
+exigences en matière d’hygiène des aliments pour animaux, JO no L 35 du 8.2.2005, p. 1,
+modifié en dernier lieu par le R(CE) no 219/2009 du Parlement européen et du Conseil du
+11 mars 2009, JO L 87 du 31.3.2009, p. 109.
 
+27
+
+916.307
 b.
+
+Agriculture
 
 en tenant compte des codes d’usage pertinents du Codex Alimentarius.
 
 2 L’OFAG évalue les guides nationaux pour s’assurer:
-
-11
 
 a.
 
@@ -1899,17 +1923,7 @@ b.
 
 que leur contenu peut être mis en pratique dans les secteurs visés; et
 
-Règlement (CE) no 183/2005 du Parlement européen et du Conseil du 12 janv. 2005
-établissant des exigences en matière d’hygiène des aliments pour animaux, JO no L 35 du
-8.2.2005, p. 1, modifié en dernier lieu par le règlement (CE) no 219/2009 du Parlement
-européen et du Conseil du 11 mars 2009, JO L 87 du 31.3.2009, p. 109.
-
-27
-
-916.307
 c.
-
-Agriculture
 
 que leur mise en pratique soit effectuée dans le respect des art. 41, 42 et 44
 et des prescriptions applicables aux aliments pour animaux..
@@ -1932,7 +1946,7 @@ Importation d’aliments pour animaux
 
 1 Pour autant que l’UE ait édicté une liste des pays à partir desquels l’importation
 
-d’aliments pour animaux est autorisé, le DFE peut publier une liste équivalente des
+d’aliments pour animaux est autorisé, le DEFR peut publier une liste équivalente des
 pays à partir desquels des aliments pour animaux satisfaisant à l’art. 7 ou 19 peuvent
 être importés.
 2 L’OFAG peut édicter des exigences spéciales pour le contrôle des aliments pour
@@ -1942,13 +1956,13 @@ Art. 58
 
 Contrôles renforcés
 
-1 Le DFE peut établir une liste des aliments pour animaux qui doivent être soumis à
+1 Le DEFR peut établir une liste des aliments pour animaux qui doivent être soumis
 
-des contrôles renforcés et à des fréquences de contrôle plus élevées.
+à des contrôles renforcés et à des fréquences de contrôle plus élevées.
 2 Il peut fixer que ces aliments pour animaux ne peuvent être importés qu’à partir de
 
 postes de frontière déterminés et qu’ils doivent être annoncés à l’avance.
-3 L’OFAG peut modifier la liste établie par le DFE selon l’al. 1 pour autant que la
+3 L’OFAG peut modifier la liste établie par le DEFR selon l’al. 1 pour autant que la
 
 liste correspondante de l’UE soit aussi modifiée.
 4 Les lots d’aliments pour animaux ne sont libérés que lorsque les résultats du
@@ -1963,12 +1977,15 @@ Art. 59
 Système d’alerte rapide
 
 Lorsqu’un aliment pour animaux, même s’il est destiné à des animaux de compagnie, présente un risque sérieux pour la santé humaine ou animale ou pour
-l’environnement, l’OFAG peut transmettre cette information aux autorités des Etats
-Membres de l’UE lorsqu’un accord prévoit l’échange mutuel de ces informations.
 
 28
 
 Ordonnance sur les aliments pour animaux
+
+916.307
+
+l’environnement, l’OFAG peut transmettre cette information aux autorités des Etats
+Membres de l’UE lorsqu’un accord prévoit l’échange mutuel de ces informations.
 
 Chapitre 6
 
@@ -1977,8 +1994,6 @@ Aliments pour animaux génétiquement modifiés
 Art. 60
 
 Champ d’application
-
-916.307
 
 Le présent chapitre s’applique:
 a.
@@ -2039,31 +2054,33 @@ figurent dans la liste des aliments OGM pour animaux.
 2 L’OFAG inscrit sur la liste des aliments OGM pour animaux les aliments généti-
 
 quement modifiés lorsqu’ils:
-
-12
-
 a.
 
 remplissent les conditions fixées à l’art. 61, al. 1;
-
-b.
-
-remplissent les conditions fixées dans l’ordonnance du 10 septembre 2008
-sur la dissémination dans l’environnement12.
-
-RS 814.911
-
 29
 
 916.307
+b.
 
 Agriculture
 
-3 L’homologation est limitée à 10 ans. Sur demande, sa validité est prolongée cha-
+remplissent les conditions fixées dans l’ordonnance du 10 septembre 2008
+sur la dissémination dans l’environnement18.
 
-que fois de 10 ans si les conditions visées à l’al. 2 sont toujours remplies.
-L’homologation devient caduque si aucune demande de renouvellement n’a été
-déposée avant l’expiration de la durée de validité.
+3 Les matières premières et les additifs pour l’alimentation animale génétiquement
+
+modifiés peuvent être introduits pour 10 ans au maximum dans la liste des aliments
+OGM pour animaux. L’homologation est prolongée à chaque fois de 10 ans sans
+interruption, sur demande, si celle-ci:
+a.
+
+est déposée douze mois avant la date d’expiration; et
+
+b.
+
+contient les dernières connaissances scientifiques, sur la base desquelles
+aucune nouvelle évaluation de l’homologation ne s’avère nécessaire.19
+
 4 L’OFAG peut homologuer par procédure simplifiée les matières premières déjà
 
 homologuées à l’étranger, comprenant ou consistant en des OGM qui ne peuvent se
@@ -2081,11 +2098,11 @@ doivent être adressées à l’OFAG.
 2 Le
 
 dossier de demande doit contenir les données prévues par l’annexe 1 de
-l’ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires génétiquement modifiées13.
+l’ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires génétiquement modifiées20.
 
 3 Le dossier de demande doit en outre démontrer de manière adéquate et suffisante
 que les conditions fixées à l’art. 61 et dans l’ordonnance du 10 septembre 2008 sur
-la dissémination dans l’environnement14 sont remplies.
+la dissémination dans l’environnement21 sont remplies.
 4 S’il s’agit d’un additif, les documents et indications prévus à l’art. 27 doivent
 
 également être fournis.
@@ -2103,10 +2120,22 @@ pour séparer les flux des marchandises et empêcher les mélanges avec des orga
 
 notamment:
 
-13
-14
+18
+19
+20
+21
 
 30
+
+RS 814.911
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6399).
+RS 817.022.51
+RS 814.911
+
+Ordonnance sur les aliments pour animaux
+
+916.307
 
 a.
 
@@ -2125,13 +2154,6 @@ la mise en œuvre des mesures prévues;
 d.
 
 le contrôle régulier de l’adéquation du système mis en place;
-
-RS 817.022.51
-RS 814.911
-
-Ordonnance sur les aliments pour animaux
-
-916.307
 
 e.
 
@@ -2193,20 +2215,19 @@ que celle de la liste des aliments;
 b.
 
 en ce qui concerne les aliments pour animaux visés à l’art. 60, let. c, la mention «produit à partir de [nom de l’organisme] génétiquement modifié»
-apparaît entre parenthèses juste après le nom spécifique de l’aliment. Cette
-mention peut aussi figurer dans une note au bas de la liste des aliments. Elle
-est imprimée dans une police de caractères ayant au moins la même taille
-que celle de la liste des aliments;
-
-c.
-
-Toutes les caractéristiques d’un aliment pour animaux génétiquement modifié qui sont citées dans l’autorisation doivent être indiquées.
-
 31
 
 916.307
 
 Agriculture
+
+apparaît entre parenthèses juste après le nom spécifique de l’aliment. Cette
+mention peut aussi figurer dans une note au bas de la liste des aliments. Elle
+est imprimée dans une police de caractères ayant au moins la même taille
+que celle de la liste des aliments;
+c.
+
+Toutes les caractéristiques d’un aliment pour animaux génétiquement modifié qui sont citées dans l’autorisation doivent être indiquées.
 
 2 Ces exigences d’étiquetage ne s’appliquent pas aux aliments pour animaux renfer-
 
@@ -2241,18 +2262,18 @@ visant à empêcher la présence d’impuretés indésirables, et
 c.
 
 si ces OGM peuvent être mis en circulation conformément aux art. 19 à 23
-du règlement (CE) 1829/200315, si des traces de ces OGM sont tolérées dans
+du règlement (CE) 1829/200322, si des traces de ces OGM sont tolérées dans
 l’UE, ou si ces organismes sont tolérés conformément à l’art. 23 de
 l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets
-usuels16.
+usuels23.
 
 2 Lorsqu’un lot de matière première importée présente des traces fortuites d’OGM
 
 non homologués autres que ceux mentionnés à l’al. 1, l’OFAG peut autoriser exceptionnellement, sur demande, la mise en circulation d’aliments pour animaux contenant ces traces à condition que:
 
-15
+22
 
-16
+23
 
 32
 
@@ -2264,6 +2285,16 @@ b.
 
 ces organismes puissent légalement être mis en circulation comme aliments
 pour animaux au Canada ou aux Etats-Unis;
+
+R (CE) no 1829/2003 du Parlement européen et du Conseil du 22 sept. 2003 concernant
+les denrées alimentaires et les aliments pour animaux génétiquement modifiés, JO L 268
+du 18.10.2003, p. 1, modifié en dernier lieu par le R (CE) no 298/2008 du 11.3.2008, JO
+L 97 du 9.4.2008, p. 64.
+RS 817.02
+
+Ordonnance sur les aliments pour animaux
+
+916.307
 
 c.
 
@@ -2277,15 +2308,6 @@ le demandeur puisse exclure par des mesures appropriées toute contamination de 
 e.
 
 le demandeur fournisse les informations permettant de vérifier si les conditions visées aux let. a à d sont remplies.
-Règlement (CE) no 1829/2003 du Parlement européen et du Conseil du 22 sept. 2003
-concernant les denrées alimentaires et les aliments pour animaux génétiquement modifiés,
-JO L 268 du 18.10.2003, p. 1, modifié en dernier lieu par le règlement (CE) no 298/2008
-du 11.3.2008, JO L 97 du 9.4.2008, p. 64.
-RS 817.02
-
-Ordonnance sur les aliments pour animaux
-
-916.307
 
 3 L’OFAG fixe les tolérances admises pour les traces d’OGM dont l’homologation a
 
@@ -2297,9 +2319,9 @@ Exécution
 
 Art. 69
 
-Compétences du DFE
+Compétences du DEFR
 
-1 Le DFE fixe les tolérances pour les écarts entre la valeur mesurée et la teneur
+1 Le DEFR fixe les tolérances pour les écarts entre la valeur mesurée et la teneur
 
 déclarée en substances nutritives.
 2 Il peut édicter des prescriptions relatives au prélèvement d’échantillons et aux
@@ -2336,19 +2358,6 @@ animaux.
 ché. Il n’est pas versé d’indemnité aux entreprises ou aux personnes qui produisent,
 fabriquent, importent, réemballent, transforment ou conditionnent les aliments pour
 animaux soumis au contrôle.
-6 L’OFAG peut adapter les annexes de l’ordonnance du 26 octobre 2011 sur le Livre
-
-des aliments pour animaux17 au droit européen modifié, lorsque les modifications
-sont de portée limitée.
-7 L’OFAG peut modifier la liste des additifs pour l’alimentation animale homolo-
-
-gués selon l’art. 20, al. 1.
-8 En cas d’urgence touchant à la santé humaine, à la santé animale ou à l’environ-
-
-nement et sous réserve de dispositions relatives à la propriété intellectuelle, l’OFAG
-17
-
-RS 916.307.1
 
 33
 
@@ -2356,6 +2365,14 @@ RS 916.307.1
 
 Agriculture
 
+6 L’OFAG peut adapter les annexes de l’ordonnance du 26 octobre 2011 sur le Livre
+
+des aliments pour animaux24 au droit européen modifié, lorsque les modifications
+sont de portée limitée.
+7 …25
+8 En cas d’urgence touchant à la santé humaine, à la santé animale ou à l’environ-
+
+nement et sous réserve de dispositions relatives à la propriété intellectuelle, l’OFAG
 peut fournir à l’acheteur des informations dont il dispose selon l’al. 1 si, après avoir
 pesé les intérêts légitimes respectifs des fabricants et des acheteurs, il conclut que la
 fourniture des informations se justifie. Le cas échéant, l’OFAG fournit lesdites
@@ -2366,7 +2383,7 @@ Exigences applicables aux contrôles
 
 1 Sous réserve d’autres dispositions, les contrôles sont effectués en conformité avec
 
-les dispositions techniques des chapitres I à V du règlement (CE) No 882/200418.
+les dispositions techniques des chapitres I à V du règlement (CE) No 882/200426.
 2 L’OFAG veille notamment:
 
 a.
@@ -2405,9 +2422,26 @@ aliments pour animaux de manière efficace et effective.
 
 3 Il procède à des audits internes ou fait procéder à des audits externes, et il prend les
 mesures appropriées à la lumière de leurs résultats pour s’assurer que les objectifs
+
+24
+25
+26
+
+34
+
+RS 916.307.1
+Abrogé par le ch. I de l’O du 31 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 6399).
+R (CE) no 882/2004 du Parlement européen et du Conseil du 29 avril 2004 relatif aux
+contrôles officiels effectués pour s’assurer de la conformité avec la législation sur les aliments pour animaux et les denrées alimentaires et avec les dispositions relatives à la santé
+animale et au bien-être des animaux, JO L 165 du 30.4.2004, p. 1, modifié en dernier lieu
+par le R (UE) no 208/2011, JO L 58 du 3.3.2011, p. 29.
+
+Ordonnance sur les aliments pour animaux
+
+916.307
+
 fixés par la présente ordonnance sont atteints. Ces audits font l’objet d’un examen
 indépendant et sont exécutés de manière transparente.
-
 Art. 72
 
 Exigences applicables aux laboratoires
@@ -2416,22 +2450,7 @@ Les laboratoires chargés de l’analyse officielle des aliments pour animaux do
 être accrédités et exercer leurs activités conformément à la norme européenne EN
 ISO/IEC 17025 «Prescriptions générales concernant la compétence des laboratoires
 d’étalonnage et d’essais».
-
-18
-
-34
-
-Règlement (CE) no 882/2004 du Parlement européen et du Conseil du 29 avril 2004
-relatif aux contrôles officiels effectués pour s’assurer de la conformité avec la législation
-sur les aliments pour animaux et les denrées alimentaires et avec les dispositions relatives
-à la santé animale et au bien-être des animaux, JO L 165 du 30.4.2004, p. 1, modifié en
-dernier lieu par le règlement (UE) no 208/2011, JO L 58 du 3.3.2011, p. 29.
-
-Ordonnance sur les aliments pour animaux
-
 Art. 73
-
-916.307
 
 Collaboration entre autorités
 
@@ -2449,7 +2468,7 @@ accord avec l’OFEV et l’OFSP.
 
 autres que ceux visés à l’al. 3, la collaboration de l’OFEV est régie par les art. 62a et
 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration19.
+l’administration27.
 Art. 74
 
 Consultation de l’Institut suisse des produits thérapeutiques
@@ -2464,17 +2483,28 @@ Coopération avec des organismes de contrôle
 
 organismes de contrôle accrédités conformément à la norme européenne ISO/IEC
 17020 «Critères généraux pour le fonctionnement de différents types d’organismes
-procédant à l’inspection»20 ou à toute autre norme ayant un rapport plus étroit avec
+procédant à l’inspection»28 ou à toute autre norme ayant un rapport plus étroit avec
 les tâches déléguées en question.
 2 Il veille à ce que ces organismes:
 
 a.
 
+27
+28
+
 disposent du personnel qualifié et expérimenté, des infrastructures et des
 procédures opérationnelles leur permettant d’assurer un contrôle impartial et
 de qualité du respect des dispositions de la présente ordonnance;
+RS 172.010
+Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour: www.snv.ch; verkauf@snv.ch.
 
+35
+
+916.307
 b.
+
+Agriculture
 
 transmettent de manière adéquate les résultats de ces contrôles.
 
@@ -2486,19 +2516,7 @@ organismes et aux contrôles.
 ou d’une inspection qu’ils ne s’acquittent pas correctement des tâches qui leur ont
 été déléguées, la délégation peut être retirée. Le cas échéant, la délégation est retirée
 sans délai si l’organisme de contrôle ne prend pas en temps utile des mesures correctives adéquates.
-19
-20
-
-RS 172.010
-Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour: www.snv.ch; verkauf@snv.ch.
-
-35
-
-916.307
 Art. 76
-
-Agriculture
 
 Statistique de commercialisation
 
@@ -2515,7 +2533,7 @@ Art. 77
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 26 mai 1999 sur les aliments pour animaux21 est abrogée.
+L’ordonnance du 26 mai 1999 sur les aliments pour animaux29 est abrogée.
 Art. 78
 
 Dispositions transitoires
@@ -2536,7 +2554,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-21
+29
 
 36
 
