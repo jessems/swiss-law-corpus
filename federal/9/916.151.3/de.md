@@ -4,24 +4,24 @@ sr: "916.151.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/789"
 title: "Verordnung des WBF vom 2. November 2006 über die Produktion und das Inverkehrbringen von Vermehrungsmaterial von Reben (Rebenpflanzgutverordnung des WBF)"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/789/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-789-20120701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/789/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-789-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des EVD
+Verordnung des WBF
 über die Produktion und das Inverkehrbringen
 von Vermehrungsmaterial von Reben
 
 916.151.3
 
-(Rebenpflanzgutverordnung des EVD)
-vom 2. November 2006 (Stand am 1. Juli 2012)
+(Rebenpflanzgutverordnung des WBF)
+vom 2. November 2006 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf die Artikel 9 Absätze 1 und 2, 11 Absatz 2, 12 Absatz 3, 13,
 14 Absatz 2, 15, 17 Absatz 6, 20 und 21 Absatz 1
-der Vermehrungsmaterial-Verordnung vom 7. Dezember 19981,2
+der Vermehrungsmaterial-Verordnung vom 7. Dezember 19982,3
 verordnet:
 
 1. Abschnitt: Geltungsbereich
@@ -52,15 +52,14 @@ a.
 
 Ruten: einjährige Triebe;
 
-b.
-
-grüne Triebe: nicht verholzte Triebe;
-
 AS 2006 5193
 1
-SR 916.151
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 2
-Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+SR 916.151
+3
+Fassung gemäss Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3441).
 
 1
@@ -68,6 +67,10 @@ Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 20
 916.151.3
 
 Landwirtschaft
+
+b.
+
+grüne Triebe: nicht verholzte Triebe;
 
 c.
 
@@ -101,17 +104,17 @@ oder von grünen Trieben der Rebe, deren unterirdischer Teil bewurzelt ist.
 
 Art. 4
 
-Bestand, Mutterrebenbestand, Rebschule3
+Bestand, Mutterrebenbestand, Rebschule4
 
 1 Als Bestand gilt eine Vermehrungsparzelle und das darauf wachsende Vermeh-
 
 rungsmaterial.
 2 Als Mutterrebenbestand gilt ein Bestand von Reben, der zur Produktion von Teilen
 
-von Reben bestimmt ist.4
+von Reben bestimmt ist.5
 3 Als Rebschule gilt ein Bestand von Reben, der zur Produktion von Pflanzgut
 
-bestimmt ist.5
+bestimmt ist.6
 Art. 5
 
 Nuklearstock
@@ -130,23 +133,22 @@ zertifiziertes Material.
 
 a.
 
-3
 4
 5
+6
 
 2
 
 unmittelbar vegetativ aus im Nuklearstock vorhandenem Material gewonnen
 worden ist;
+Fassung gemäss Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
+Fassung gemäss Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
+Fassung gemäss Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3441).
 
-Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3441).
-Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3441).
-Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3441).
-
-Rebenpflanzgutverordnung des EVD
+Rebenpflanzgutverordnung des WBF
 
 916.151.3
 
@@ -248,11 +250,11 @@ Grundsatz
 1 Das Bundesamt für Landwirtschaft (BLW) erlässt die Liste der Rebsorten, deren
 
 Material zur Anerkennung zugelassen ist, und der Rebsorten, deren Material zur
-Produktion von Standardmaterial zugelassenen ist (Rebsortenliste).6
+Produktion von Standardmaterial zugelassenen ist (Rebsortenliste).7
 2 Die zur Anerkennung zugelassenen Klone werden in der Rebsortenliste unter der
 
 betreffenden Sorte aufgeführt.
-3 Das BLW7 führt für alle in der Rebsortenliste aufgeführten Sorten ein Verzeichnis
+3 Das BLW8 führt für alle in der Rebsortenliste aufgeführten Sorten ein Verzeichnis
 
 über die wichtigsten morphologischen und physiologischen Unterscheidungsmerkmale.
 4 Ist bekannt, dass Vermehrungsmaterial einer Sorte in einem anderen Land unter
@@ -261,9 +263,9 @@ einer anderen Bezeichnung im Verkehr ist, so wird auch diese Bezeichnung in der
 Rebsortenliste angegeben.
 5 Die Bezeichnung einer Sorte muss den Anforderungen nach Artikel 12 des Sorten-
 
-schutzgesetzes vom 20. März 19758 genügen. Die zum Zeitpunkt des Inkrafttretens
+schutzgesetzes vom 20. März 19759 genügen. Die zum Zeitpunkt des Inkrafttretens
 dieser Verordnung nicht geschützten Sorten werden mit der Bezeichnung benannt,
-die in der Rebsortenliste aufgeführt ist.9
+die in der Rebsortenliste aufgeführt ist.10
 Art. 9
 
 Aufnahmebedingungen
@@ -292,22 +294,22 @@ BLW auf ihre Befallsfreiheit von den im Anhang 1 genannten Schadorganismen gepr�
 sortenliste aufgenommen, wenn die Anforderungen nach Absatz 1 Buchstaben b und
 c erfüllt sind.
 
-6
 7
 8
 9
+10
 
 4
 
-Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+Fassung gemäss Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3441).
-Ausdruck gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+Ausdruck gemäss Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3441). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 SR 232.16
-Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+Fassung gemäss Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3441).
 
-Rebenpflanzgutverordnung des EVD
+Rebenpflanzgutverordnung des WBF
 
 916.151.3
 
@@ -330,7 +332,7 @@ Züchterin oder dessen oder deren Vertretung erfolgt.
 
 5 Die Prüfung der Rebsorten auf ihre Unterscheidbarkeit, Beständigkeit und Homo-
 
-genität wird nach den Bestimmungen der Richtlinie 2004/29/EG der Kommission10
+genität wird nach den Bestimmungen der Richtlinie 2004/29/EG der Kommission11
 durchgeführt. Bei den bereits am 31. Dezember 1971 in Verkehr gebrachten Rebsorten gilt als offizielle Beschreibung die Beschreibung in den offiziellen rebsortenkundlichen Publikationen.
 6 Eine Sorte, deren offizielle Beschreibung in Vorbereitung ist, kann bis zum Abschluss der Beschreibung provisorisch in die Rebsortenliste aufgenommen werden,
 wenn sie die Bedingung nach Absatz 1 Buchstabe b erfüllt.
@@ -354,7 +356,7 @@ Aufnahmegesuch
 
 oder dessen oder deren Vertretung beim BLW einzureichen. Gesuchsteller und
 Gesuchstellerinnen ohne Wohnsitz oder Sitz in der Schweiz müssen einen bevollmächtigten Verfahrensvertreter oder eine bevollmächtige Verfahrensvertreterin in
-der Schweiz haben.11
+der Schweiz haben.12
 2 Der Gesuchsteller oder die Gesuchstellerin hat ein Gesuchsdossier nach den An-
 
 weisungen des BLW einzureichen.
@@ -363,17 +365,16 @@ weisungen des BLW einzureichen.
 Gesuch einer Produzentengruppe oder einer Berufsorganisation kann das
 BLW eine Sorte in die Rebsortenliste aufnehmen, wenn die Sorte für den Weinbau
 ein besonderes Interesse darstellt und nicht nach dem Sortenschutzgesetz vom 20.
-März 197512 geschützt ist.
-
-10
+März 197513 geschützt ist.
 
 11
-12
 
-Richtlinie 2004/29/EG der Kommission vom 4. März 2004 zur Festlegung von
-Merkmalen und Mindestanforderungen für die Prüfung von Rebsorten, ABl. L 71 vom
-10.3.2004, S. 22.
-Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+12
+13
+
+Richtlinie 2004/29/EG der Kommission vom 4. März 2004 zur Festlegung von Merkmalen und Mindestanforderungen für die Prüfung von Rebsorten, ABl. L 71 vom 10.3.2004,
+S. 22.
+Fassung gemäss Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3441).
 SR 232.16
 
@@ -407,7 +408,7 @@ hat;
 
 e.
 
-die Voraussetzungen für die Ergreifung der Vorsorgemassnahmen nach Artikel 148a Absatz 1 Landwirtschaftsgesetzes vom 29. April 199813 erfüllt
+die Voraussetzungen für die Ergreifung der Vorsorgemassnahmen nach Artikel 148a Absatz 1 Landwirtschaftsgesetzes vom 29. April 199814 erfüllt
 sind.
 
 4. Abschnitt: Anerkennung von Vermehrungsmaterial
@@ -417,7 +418,7 @@ Anerkennung von Materialposten
 
 1 Ein Materialposten wird durch das BLW anerkannt, wenn:
 
-a.14 die betreffende Sorte und gegebenenfalls der betreffende Klon in der Rebsortenliste oder in einer als gleichwertig anerkannten Rebsortenliste als anerkennungsfähig aufgeführt ist;
+a.15 die betreffende Sorte und gegebenenfalls der betreffende Klon in der Rebsortenliste oder in einer als gleichwertig anerkannten Rebsortenliste als anerkennungsfähig aufgeführt ist;
 b.
 
 das Vermehrungsmaterial von einem zugelassenen Produzenten oder einer
@@ -448,16 +449,16 @@ festgelegten Frist einzureichen.
 
 anerkannten Labor durchführen.
 
-13
 14
+15
 
 6
 
 SR 910.1
-Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+Fassung gemäss Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3441).
 
-Rebenpflanzgutverordnung des EVD
+Rebenpflanzgutverordnung des WBF
 
 916.151.3
 
@@ -496,9 +497,9 @@ entscheidet über die entsprechenden Produktionsanforderungen.
 5. Abschnitt: Produktion von Standardmaterial
 Art. 16
 Als Standardmaterial produziert werden darf nur Vermehrungsmaterial:
-a.15 einer Sorte, die in der Rebsortenliste oder in einer als gleichwertig anerkannten Rebsortenliste eingetragen ist;
+a.16 einer Sorte, die in der Rebsortenliste oder in einer als gleichwertig anerkannten Rebsortenliste eingetragen ist;
 
-15
+16
 
 b.
 
@@ -513,7 +514,7 @@ d.
 
 das die Anforderungen nach Anhang 2 erfüllt.
 
-Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+Fassung gemäss Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3441).
 
 7
@@ -536,7 +537,7 @@ eine Nummer zu.
 Standardmaterial ist eine gesonderte Zulassung erforderlich. Produzenten und Produzentinnen, welche im Zeitpunkt des Inkrafttretens dieser Verordnung bereits im
 Rahmen des Pflanzenpasses zugelassen sind, gelten als zugelassene Produzenten
 und Produzentinnen von Standardmaterial.
-Art. 1816
+Art. 1817
 
 Pflichten der Produzenten und Produzentinnen
 
@@ -554,10 +555,10 @@ Aufhebung der Zulassung
 
 Das BLW kann die Zulassung eines Produzenten oder einer Produzentin teilweise
 oder vollständig aufheben, wenn es feststellt, dass:
-a.17 die Bestände und die zugehörigen Dokumentationen nicht den Anforderungen dieser Verordnung entsprechend geführt werden;
+a.18 die Bestände und die zugehörigen Dokumentationen nicht den Anforderungen dieser Verordnung entsprechend geführt werden;
 
-16
 17
+18
 
 8
 
@@ -569,12 +570,12 @@ c.
 
 die Pflichten nach Artikel 18 nicht erfüllt werden.
 
-Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+Fassung gemäss Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3441).
-Fassung gemäss Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+Fassung gemäss Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3441).
 
-Rebenpflanzgutverordnung des EVD
+Rebenpflanzgutverordnung des WBF
 
 916.151.3
 
@@ -666,7 +667,7 @@ b.
 Standardmaterial, sofern es nicht zur Verwendung als Unterlagsreben bestimmt ist.
 
 1bis Es darf mit der Angabe eines Klons nur in Verkehr gebracht werden, wenn es als
-Vorstufenmaterial, Basismaterial oder zertifiziertes Material anerkannt wurde.18
+Vorstufenmaterial, Basismaterial oder zertifiziertes Material anerkannt wurde.19
 2 Sofern es die phytosanitäre Qualität des Vermehrungsmaterials erfordert, kann das
 
 BLW die Behandlung mit Pflanzenschutzmitteln oder einem anderen wirksamen
@@ -696,27 +697,27 @@ ist.
 
 mengen zur Lieferung an den Endverbraucher oder die Endverbraucherin erlauben;
 es legt die entsprechenden Bestimmungen fest.
-Art. 2319
+Art. 2320
 
-8a. Abschnitt:20 Einspracheverfahren
+8a. Abschnitt:21 Einspracheverfahren
 Art. 23a
 Gegen Verfügungen, die gestützt auf diese Verordnung erlassen werden, kann innert
 zehn Tagen beim BLW Einsprache erhoben werden.
 
-18
 19
 20
+21
 
 10
 
-Eingefügt durch Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+Eingefügt durch Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3441).
-Aufgehoben durch Ziff. I der V des EVD vom 23. Mai 2012, mit Wirkung seit
+Aufgehoben durch Ziff. I der V des WBF vom 23. Mai 2012, mit Wirkung seit
 1. Juli 2012 (AS 2012 3441).
-Eingefügt durch Ziff. I der V des EVD vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+Eingefügt durch Ziff. I der V des WBF vom 23. Mai 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3441).
 
-Rebenpflanzgutverordnung des EVD
+Rebenpflanzgutverordnung des WBF
 
 916.151.3
 
@@ -726,16 +727,16 @@ Art. 24
 Vollzug
 
 Das BLW vollzieht diese Verordnung.
-Art. 2521
+Art. 2522
 Art. 26
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-21
+22
 
-Aufgehoben durch Ziff. I der V des EVD vom 23. Mai 2012, mit Wirkung seit
+Aufgehoben durch Ziff. I der V des WBF vom 23. Mai 2012, mit Wirkung seit
 1. Juli 2012 (AS 2012 3441).
 
 11
@@ -744,7 +745,7 @@ Aufgehoben durch Ziff. I der V des EVD vom 23. Mai 2012, mit Wirkung seit
 
 Landwirtschaft
 
-Anhang 122
+Anhang 123
 (Art. 6, 7, 14, 16 und 18)
 
 Anforderungen an den Bestand
@@ -782,14 +783,14 @@ Edelreisern, Blindholz, Wurzelreben und Pfropfreben verwendete Vermehrungsmateri
 Produktion von Standardmaterial verwendete Material muss anerkanntes
 Material oder Standardmaterial sein.
 
-22
+23
 
 12
 
-Fassung gemäss Ziff. II Abs. 1 der V des EVD vom 23. Mai 2012, in Kraft seit
+Fassung gemäss Ziff. II Abs. 1 der V des WBF vom 23. Mai 2012, in Kraft seit
 1. Juli 2012 (AS 2012 3441).
 
-Rebenpflanzgutverordnung des EVD
+Rebenpflanzgutverordnung des WBF
 
 2
 2.1
@@ -840,12 +841,12 @@ Blattrollkrankheit: Grapevine leafroll-associated virus 1 (GLRaV-1), Grapevine l
 Grapevine fleck virus (GFkV) (nur bei Unterlagsreben).
 
 Für den Nachweis der Befallsfreiheit der Mutterrebenbestände von der Vergilbungskrankheit der Weinrebe wird das Kontrollregime im Rahmen des Pflanzenpasses
-nach Artikel 34 der Pflanzenschutzverordnung vom 27. Oktober 201023 (PSV)
+nach Artikel 34 der Pflanzenschutzverordnung vom 27. Oktober 201024 (PSV)
 festgelegt. Für die übrigen Schadorganismen werden die Kontrollen in den unten
 aufgeführten Intervallen und nach den vom BLW festgelegten Verfahren durchgeführt. Befallene Pflanzen müssen aus dem Bestand entfernt werden. Die Gründe für
 die Fehlstellen, die durch die vorgenannten Schadorganismen oder durch andere
 
-23
+24
 
 SR 916.20
 
@@ -959,7 +960,7 @@ Fehlstellen, die durch die vorgenannten Schadorganismen oder durch andere Ein-
 
 14
 
-Rebenpflanzgutverordnung des EVD
+Rebenpflanzgutverordnung des WBF
 
 916.151.3
 
@@ -980,7 +981,7 @@ Weinrebe, der Reisigkrankheit und der Blattrollkrankheit befunden werden.
 
 Landwirtschaft
 
-Anhang 224
+Anhang 225
 (Art. 6, 7, 15, 16 und 25)
 
 Anforderungen an das Vermehrungsmaterial
@@ -1020,14 +1021,14 @@ Besondere Anforderungen für Pfropfreben
 Pfropfreben, die aus einer Kombination derselben Kategorie von Vermehrungsmaterial bestehen, werden in diese Kategorie eingestuft. Pfropfreben, die aus einer Kombination verschiedener Kategorien von Vermehrungsmaterial bestehen, werden in
 die niedrigste Kategorie, der einer der beiden Pfropfpartner angehört, eingestuft.
 
-24
+25
 
 16
 
-Bereinigt gemäss Ziff. II Abs. 2 der V des EVD vom 23. Mai 2012, in Kraft seit
+Bereinigt gemäss Ziff. II Abs. 2 der V des WBF vom 23. Mai 2012, in Kraft seit
 1. Juli 2012 (AS 2012 3441).
 
-Rebenpflanzgutverordnung des EVD
+Rebenpflanzgutverordnung des WBF
 
 3
 3.1
@@ -1103,7 +1104,7 @@ beschädigt wird, jedoch nicht mehr als 1 cm darunter.
 
 18
 
-Rebenpflanzgutverordnung des EVD
+Rebenpflanzgutverordnung des WBF
 
 916.151.3
 Anhang 3
@@ -1179,7 +1180,7 @@ Die Stückzahl und die Höchstmenge finden keine Anwendung.
 
 Landwirtschaft
 
-Anhang 425
+Anhang 426
 (Art. 21)
 
 Anforderungen an die Etikettierung
@@ -1247,14 +1248,14 @@ a.
 Mehr als ein Stück
 Die für die Etikette vorgeschriebenen Angaben nach Nummer 10 unter Abschnitt A lauten: «genaue Stückzahl je Posten»
 
-25
+26
 
 20
 
-Bereinigt gemäss Ziff. II Abs. 2 der V des EVD vom 23. Mai 2012, in Kraft seit
+Bereinigt gemäss Ziff. II Abs. 2 der V des WBF vom 23. Mai 2012, in Kraft seit
 1. Juli 2012 (AS 2012 3441).
 
-Rebenpflanzgutverordnung des EVD
+Rebenpflanzgutverordnung des WBF
 
 b.
 
