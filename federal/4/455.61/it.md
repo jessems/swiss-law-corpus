@@ -4,8 +4,8 @@ sr: "455.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/563"
 title: "Ordinanza del 1° settembre 2010 concernente il sistema di informazione nell’ambito della sperimentazione animale (Ordinanza animex-ch)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-563-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-563-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ per la gestione degli esperimenti sugli animali
 455.61
 
 (OGEA)
-del 1° settembre 2010 (Stato 1° gennaio 2012)
+del 1° settembre 2010 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32 capoverso 1 della legge del 16 dicembre 20051 sulla protezione
@@ -527,7 +527,8 @@ sull’archiviazione.
 5
 
 RS 235.1
-RS 172.010.58
+[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093
+art. 29 cpv. 1]. Vedo ora l’O del 9 dic. 2011 (RS 172.010.58).
 RS 152.1
 
 7
@@ -556,7 +557,7 @@ Art. 24
 
 Esecuzione
 
-Il Dipartimento federale dell’economia può emanare prescrizioni esecutive.
+Il Dipartimento federale dell’interno7 può emanare prescrizioni esecutive.
 Art. 25
 
 Modifica del diritto vigente
@@ -574,17 +575,22 @@ Entrata in vigore
 
 8
 
+8
+
 a.
 
 l’articolo 22;
 
 b.
 
-l’articolo 24b dell’ordinanza del 30 ottobre 19857 sulle tasse dell’Ufficio
+l’articolo 24b dell’ordinanza del 30 ottobre 19858 sulle tasse dell’Ufficio
 federale di veterinaria nella versione dell’allegato 2 cifra 2 della presente
 ordinanza.
 
 RS 916.472
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
 RS 916.472
 
 Sistema d’informazione elettronico per la gestione degli esperimenti sugli animali
@@ -935,10 +941,10 @@ Dati relativi all’istituto, al laboratorio o al centro di detenzione di animal
 
 Nome, indirizzo, lingua, telefono, fax, e-mail, n. RIS
 secondo l’articolo 3 capoverso 2 lettera c dell’ordinanza
-del 30 giugno 19938 sul Registro delle imprese e degli
+del 30 giugno 19939 sul Registro delle imprese e degli
 stabilimenti
 
-8
+9
 
 12
 
@@ -985,7 +991,7 @@ W
 
 W
 
-W9
+W10
 
 –
 
@@ -1003,29 +1009,29 @@ W
 
 –
 
-W10
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-R
-
-R
-
-R
-
-R
-
 W11
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+R
+
+R
+
+R
+
+R
+
+W12
 
 R
 
@@ -1118,9 +1124,9 @@ CT
 Domande dell’autorità cantonale o della Commissione per gli CT, COM
 esperimenti su animali (commissione) relative al modulo A
 
-9
 10
 11
+12
 
 13
 
@@ -2206,11 +2212,11 @@ W
 
 W
 
-W12
+W13
 
 W
 
-W13
+W14
 
 R
 
@@ -2300,8 +2306,8 @@ W
 
 –
 
-12
 13
+14
 
 18
 
@@ -3215,11 +3221,11 @@ Allegato 2
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-...14
+...15
 
-14
+15
 
-Le modifiche possono essere consultate alla RU 2010 3953.
+Le mod. possono essere consultate alla RU 2010 3953.
 
 23
 

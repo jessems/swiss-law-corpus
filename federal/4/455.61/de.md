@@ -4,8 +4,8 @@ sr: "455.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/563"
 title: "Verordnung vom 1. September 2010 über das Informationssystem im Bereich der Tierversuche (Animex-ch-Verordnung)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-563-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-563-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Verwaltung der Tierversuche
 455.61
 
 (VerTi-V)
-vom 1. September 2010 (Stand am 1. Januar 2012)
+vom 1. September 2010 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 Absatz 1 des Tierschutzgesetzes vom 16. Dezember 20051
@@ -518,12 +518,14 @@ Kosten für kantonsspezifische Funktionalitäten
 
 Kosten für spezielle kantonsspezifische Funktionalitäten im Informationssystem
 E-Tierversuche gehen zulasten des beantragenden Kantons.
-
 4
+
 5
 6
 
-SR 172.010.58
+[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491. AS 2011
+6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom 9. Dez. 2011
+(SR 172.010.58).
 SR 152.1
 SR 916.472
 
@@ -538,8 +540,7 @@ Art. 24
 
 Vollzug
 
-Das Eidgenössische Volkswirtschaftsdepartement kann Ausführungsvorschriften
-erlassen.
+Das Eidgenössische Departement des Innern7 kann Ausführungsvorschriften erlassen.
 Art. 25
 
 Änderung bisherigen Rechts
@@ -556,16 +557,20 @@ Inkrafttreten
 
 8
 
+8
+
 a.
 
 Artikel 22;
 
 b.
 
-Artikel 24b der Verordnung vom 30. Oktober 19857 über die Gebühren des
+Artikel 24b der Verordnung vom 30. Oktober 19858 über die Gebühren des
 Bundesamtes für Veterinärwesen in der Fassung von Anhang 2 Ziffer 2 der
 vorliegenden Verordnung.
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 SR 916.472
 
 Elektronisches Informationssystem zur Verwaltung der Tierversuche
@@ -924,7 +929,7 @@ Angaben zum Institut, Laboratorium oder zur Versuchstierhaltung (Art. 10 Abs. 1 
 
 Name, Adresse, Sprache, Telefon, Fax, E-Mail, BUR-Nr.
 INST, VH,
-nach Art. 3 Abs. 2 Bst. c der Verordnung vom 30. Juni 19938 KT
+nach Art. 3 Abs. 2 Bst. c der Verordnung vom 30. Juni 19939 KT
 über das Betriebs- und Unternehmensregister
 
 5.2
@@ -939,7 +944,7 @@ Fax, Mobiltelefon, E-Mail
 5.2.2
 5.2.3
 
-8
+9
 
 12
 
@@ -980,7 +985,7 @@ W
 
 W
 
-W9
+W10
 
 –
 
@@ -1006,7 +1011,7 @@ W
 
 –
 
-W10
+W11
 
 –
 
@@ -1035,7 +1040,7 @@ R
 
 R
 
-W11
+W12
 
 R
 
@@ -1119,9 +1124,9 @@ R
 
 –
 
-9
 10
 11
+12
 
 13
 
@@ -2127,11 +2132,11 @@ W
 
 W
 
-W12
+W13
 
 W
 
-W13
+W14
 
 R
 
@@ -2163,8 +2168,8 @@ R
 
 –
 
-12
 13
+14
 
 17
 
@@ -3145,9 +3150,9 @@ Anhang 2
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…14
+…15
 
-14
+15
 
 22
 

@@ -4,8 +4,8 @@ sr: "455.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/563"
 title: "Ordonnance du 1<sup>er</sup> septembre 2010 sur le système informatique relatif aux expériences sur animaux (Ordonnance animex-ch)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-563-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-563-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des expériences sur animaux
 455.61
 
 (O-SIGEXPA)
-du 1er septembre 2010 (Etat le 1er janvier 2012)
+du 1er septembre 2010 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 32, al. 1, de la loi du 16 décembre 2005 sur la protection des animaux
@@ -520,11 +520,14 @@ Archivage et effacement des données
 3
 4
 5
+
 6
 
 RO 2011 635
 RS 235.1
-RS 172.010.58
+[RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491. RO 2011
+6093 art. 29 al. 1]. Voir actuellement l’O du 9 déc. 2011 sur l’informatique dans
+l’administration fédérale (RS 172.010.58).
 RS 152.1
 
 7
@@ -558,7 +561,7 @@ Art. 24
 
 Exécution
 
-Le Département fédéral de l’économie peut édicter des dispositions d’exécution.
+Le Département fédéral de l’intérieur8 peut édicter des dispositions d’exécution.
 Art. 25
 
 Modification du droit en vigueur
@@ -573,6 +576,7 @@ Entrée en vigueur
 
 7
 8
+9
 
 8
 
@@ -583,10 +587,12 @@ l’art. 22;
 b.
 
 l’art. 24b de l’ordonnance du 30 octobre 1985 concernant les émoluments
-perçus par l’Office vétérinaire fédéral8 dans la version figurant à l’annexe 2,
+perçus par l’Office vétérinaire fédéral9 dans la version figurant à l’annexe 2,
 ch. 2 de la présente ordonnance.
 
 RS 916.472
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 916.472
 
 455.61
@@ -934,7 +940,7 @@ Informations sur l’institut, le laboratoire ou l’animalerie (art. 10, al. 1,
 
 Nom, adresse, langue, téléphone, fax, courriel, n° REE,
 conformément à l’art. 3, al. 2, let. c, de l’ordonnance du
-30 juin 1993 sur le Registre des entreprises et des établissements9.
+30 juin 1993 sur le Registre des entreprises et des établissements10.
 
 5.2
 
@@ -943,7 +949,7 @@ Informations sur les personnes (art. 10, al. 1, let. a)
 5.2.1
 5.2.2
 
-9
+10
 
 12
 
@@ -1053,9 +1059,9 @@ VC
 
 –
 
-10
 11
 12
+13
 
 13
 
@@ -1074,20 +1080,6 @@ Objet
 
 W
 
-W10
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 W11
 
 –
@@ -1098,15 +1090,29 @@ W11
 
 –
 
-R
+–
 
-R
-
-R
-
-R
+–
 
 W12
+
+–
+
+–
+
+–
+
+–
+
+R
+
+R
+
+R
+
+R
+
+W13
 
 R
 
@@ -2237,11 +2243,11 @@ W
 
 W
 
-W13
+W14
 
 W
 
-W14
+W15
 
 R
 
@@ -2299,7 +2305,7 @@ W
 
 –
 
-13
+14
 
 INST
 
@@ -2309,7 +2315,7 @@ INST
 
 Dans certains instituts, laboratoires et cantons, la personne chargée de la protection des animaux peut effectuer la gestion des formations de base, des formations
 qualifiantes et continues.
-14 Dans certains cantons, la commission de l’expérimentation animale effectue la gestion des formations de base, des formations qualifiantes et continues.
+15 Dans certains cantons, la commission de l’expérimentation animale effectue la gestion des formations de base, des formations qualifiantes et continues.
 
 18
 
@@ -3280,11 +3286,11 @@ Annexe 2
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...15
+...16
 
-15
+16
 
-Les modifications peuvent être consultées au RO 2010 3953.
+Les mod. peuvent être consultées au RO 2010 3953.
 
 23
 
