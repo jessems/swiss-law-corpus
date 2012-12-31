@@ -4,120 +4,74 @@ sr: "221.213.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/60"
 title: "Ordinanza del DEFR del 22 gennaio 2008 concernente il rilevamento del tasso ipotecario medio determinante per le pigioni (Ordinanza sul tasso ipotecario)"
 lang: "it"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/60/20080201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-60-20080201-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/60/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2008-60-20130101-it-xml-2.xml"
+format: "akn"
 ---
 
 221.213.111
-Ordinanza del DFE
-concernente il rilevamento del tasso ipotecario medio
-determinante per le pigioni
+
+Ordinanza del DEFR<br>concernente il rilevamento del tasso ipotecario medio<br>determinante per le pigioni
+
 (Ordinanza sul tasso ipotecario)
-del 22 gennaio 2008 (Stato 1° febbraio 2008)
 
-Il Dipartimento federale dell’economia,
-visto l’articolo 12a capoverso 4 dell’ordinanza del 9 maggio 19901 concernente la
-locazione e l’affitto di locali d’abitazione o commerciali (OLAL),
+del 22 gennaio 2008 (Stato 1° gennaio 2013)
+
+Il Dipartimento federale dell'economia, della formazione e della ricerca (DEFR)*[^1]*,
+
+visto l’articolo 12*a* capoverso 4 dell’ordinanza del 9 maggio 1990[^2] concernente la locazione e l’affitto di locali d’abitazione o commerciali (OLAL),
+
 ordina:
-Art. 1
 
-Scopo
+###### Art. 1 Scopo
 
 La presente ordinanza disciplina:
-a.
 
-la definizione tecnica del tasso ipotecario medio dei crediti ipotecari in Svizzera, determinante per il calcolo del tasso d’interesse di riferimento di cui
-all’articolo 12a OLAL;
+- a. la definizione tecnica del tasso ipotecario medio dei crediti ipotecari in Svizzera, determinante per il calcolo del tasso d’interesse di riferimento di cui all’articolo 12*a* OLAL;
+- b. il rilevamento dei dati di base per il calcolo del tasso ipotecario medio.
 
-b.
+###### Art. 2 Tasso ipotecario medio
 
-il rilevamento dei dati di base per il calcolo del tasso ipotecario medio.
+<sup>1</sup> Il tasso ipotecario medio corrisponde alla media dei tassi ipotecari praticati sull’intero volume dei crediti ipotecari concessi in franchi svizzeri dalle banche in Svizzera.
 
-Art. 2
+<sup>2</sup> Sono considerati crediti ipotecari i crediti che le banche, secondo le disposizioni sulla contabilità dell’ordinanza del 17 maggio 1972[^3] sulle banche, devono indicare nel bilancio quali crediti ipotecari.
 
-Tasso ipotecario medio
+<sup>3</sup> I crediti ipotecari sono reputati concessi sul mercato svizzero se il pegno immobiliare si trova in Svizzera.
 
-1 Il
+<sup>4</sup> È considerata banca in Svizzera ogni persona fisica o giuridica in possesso di un’autorizzazione ai sensi dell’articolo 3 della legge dell’8 novembre 1934[^4] sulle banche.
 
-tasso ipotecario medio corrisponde alla media dei tassi ipotecari praticati
-sull’intero volume dei crediti ipotecari concessi in franchi svizzeri dalle banche in
-Svizzera.
+###### Art. 3 Rilevamento dei dati e obbligo di notificazione
 
-2 Sono considerati crediti ipotecari i crediti che le banche, secondo le disposizioni
+<sup>1</sup> L’Ufficio federale delle abitazioni (UFAB) rileva ogni tre mesi i dati di base necessari per il calcolo del tasso ipotecario medio. Può delegare a terzi l’esecuzione tecnica del rilevamento dei dati e il calcolo del tasso ipotecario medio.
 
-sulla contabilità dell’ordinanza del 17 maggio 19722 sulle banche, devono indicare
-nel bilancio quali crediti ipotecari.
-3 I crediti ipotecari sono reputati concessi sul mercato svizzero se il pegno immobi-
+<sup>2</sup> Sono tenute a notificare i dati tutte le banche i cui crediti ipotecari concessi in franchi svizzeri sul mercato interno superano l’importo globale di 300 milioni di franchi.
 
-liare si trova in Svizzera.
-4 È considerata banca in Svizzera ogni persona fisica o giuridica in possesso di
+<sup>3</sup> Le banche notificano per la fine di ogni trimestre (giorno di riferimento) l’importo globale, suddiviso in base al tasso ipotecario, dei crediti ipotecari posti a bilancio da parte della loro sede e delle loro filiali in Svizzera e all’estero.
 
-un’autorizzazione ai sensi dell’articolo 3 della legge dell’8 novembre 19343 sulle
-banche.
+<sup>4</sup> Le banche notificano i dati in modo veritiero, tempestivo, gratuito e nella forma prescritta al più tardi entro un mese dal giorno di riferimento.
 
-RU 2008 195
-1
-RS 221.213.11
-2
-RS 952.02
-3
-RS 952.0
+<sup>5</sup> Su richiesta della banca sottoposta all’obbligo di notificazione o nel caso di dati non completi, l’UFAB emana una decisione sull’obbligo d’informazione e sulla sua estensione.
 
-1
+###### Art. 4 Pubblicazione del tasso d’interesse di riferimento
 
-221.213.111
-Art. 3
+Il tasso d’interesse di riferimento calcolato sulla base del tasso ipotecario medio è comunicato due mesi dopo il rispettivo giorno di riferimento.
 
-Disposizioni di complemento e d'applicazione del CO
+###### Art. 5 Riservatezza dei dati rilevati
 
-Rilevamento dei dati e obbligo di notificazione
+<sup>1</sup> Tutte le persone coinvolte nel rilevamento dei dati sottostanno all’obbligo di segretezza. Al fine di garantire la segretezza, i dati vengono raggruppati.
 
-1 L’Ufficio federale delle abitazioni (UFAB) rileva ogni tre mesi i dati di base
+<sup>2</sup> Le prescrizioni della legge federale del 19 giugno 1992[^5] sulla protezione dei dati sono applicabili.
 
-necessari per il calcolo del tasso ipotecario medio. Può delegare a terzi l’esecuzione
-tecnica del rilevamento dei dati e il calcolo del tasso ipotecario medio.
-2 Sono tenute a notificare i dati tutte le banche i cui crediti ipotecari concessi in
+###### Art. 6 Disposizioni finali
 
-franchi svizzeri sul mercato interno superano l’importo globale di 300 milioni di
-franchi.
-3 Le banche notificano per la fine di ogni trimestre (giorno di riferimento) l’importo
+<sup>1</sup> L’UFAB è incaricato dell’esecuzione della presente ordinanza.
 
-globale, suddiviso in base al tasso ipotecario, dei crediti ipotecari posti a bilancio da
-parte della loro sede e delle loro filiali in Svizzera e all’estero.
-4 Le banche notificano i dati in modo veritiero, tempestivo, gratuito e nella forma
+<sup>2</sup> I dati sono rilevati la prima volta per il 30 giugno 2008.
 
-prescritta al più tardi entro un mese dal giorno di riferimento.
-5 Su richiesta della banca sottoposta all’obbligo di notificazione o nel caso di dati
+<sup>3</sup> La presente ordinanza entra in vigore il 1° febbraio 2008.
 
-non completi, l’UFAB emana una decisione sull’obbligo d’informazione e sulla sua
-estensione.
-Art. 4
-
-Pubblicazione del tasso d’interesse di riferimento
-
-Il tasso d’interesse di riferimento calcolato sulla base del tasso ipotecario medio è
-comunicato due mesi dopo il rispettivo giorno di riferimento.
-Art. 5
-
-Riservatezza dei dati rilevati
-
-1 Tutte le persone coinvolte nel rilevamento dei dati sottostanno all’obbligo di segre-
-
-tezza. Al fine di garantire la segretezza, i dati vengono raggruppati.
-2 Le prescrizioni della legge federale del 19 giugno 19924 sulla protezione dei dati
-
-sono applicabili.
-Art. 6
-
-Disposizioni finali
-
-1 L’UFAB è incaricato dell’esecuzione della presente ordinanza.
-2 I dati sono rilevati la prima volta per il 30 giugno 2008.
-3 La presente ordinanza entra in vigore il 1° febbraio 2008.
-
-4
-
-2
-
-RS 235.1
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
+[^2]: RS 221.213.11
+[^3]: RS 952.02
+[^4]: RS 952.0
+[^5]: RS 235.1
