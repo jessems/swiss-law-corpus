@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.53"
 title: "Verordnung über den Anwaltstarif"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/145.53/versions/280/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/145.53/versions/1181/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2312"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Anwaltstarif
 
-vom 14.03.1995 (Stand 01.01.2011)
+vom 14.03.1995 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -128,15 +128,15 @@ verordnet:
 
 <sup>1</sup> Die pauschale Bemessung kommt zur Anwendung:
 
-- a) in Ehe-, Verwandtschafts- und Vormundschaftssachen,
+- a) \* in Ehe- und Verwandtschaftssachen und im Bereich des Kindes- und Erwachsenenschutzes,
 - b) im Strafverfahren,
-- c) vor Verwaltungsgericht.
+- c) vor Obergericht in Verwaltungssachen.
 
-<sup>2</sup> In Ehe-, Verwandtschafts- und Vormundschaftssachen sowie im Strafverfahren kann der Rechtsanwalt oder die Rechtsanwältin das Honorar nach Zeitaufwand bemessen.
+<sup>2</sup> In Ehe- und Verwandtschaftssachen und im Bereich des Kindes- und Erwachsenenschutzes sowie im Strafverfahren kann der Rechtsanwalt oder die Rechtsanwältin das Honorar nach Zeitaufwand bemessen. \*
 
 ###### Art. 14 b) Ehe-, Verwandtschafts- und Vormundschaftssachen
 
-<sup>1</sup> In Ehe-, Verwandtschafts- und Vormundschaftssachen beträgt das Honorar pauschal Fr. 1 200.– bis Fr. 6 500.–.
+<sup>1</sup> In Ehe- und Verwandtschaftssachen und im Bereich des Kindes- und Erwachsenenschutzes beträgt das Honorar pauschal Fr. 1 200.– bis Fr. 6 500.–. \*
 
 <sup>2</sup> Für vorsorgliche Massnahmen kann ein Zuschlag von 10 bis 40 Prozent erhoben werden.
 
@@ -280,12 +280,18 @@ Lf. Nr. / Abl. 555
 | 07.12.2010 | 01.01.2011 | Art. 16 | Titel geändert | 1180 / 2010, S. 1505 |
 | 07.12.2010 | 01.01.2011 | Art. 16 Abs. 1 | geändert | 1180 / 2010, S. 1505 |
 | 07.12.2010 | 01.01.2011 | Art. 18 Abs. 1, b) | geändert | 1180 / 2010, S. 1505 |
+| 11.12.2012 | 01.01.2013 | Art. 13 Abs. 1, a) | geändert | 1241 / 2012, S. 1504 |
+| 11.12.2012 | 01.01.2013 | Art. 13 Abs. 2 | geändert | 1241 / 2012, S. 1504 |
+| 11.12.2012 | 01.01.2013 | Art. 14 Abs. 1 | geändert | 1241 / 2012, S. 1504 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 14.03.1995 | 01.07.1995 | Erstfassung | 555 |
+| Art. 13 Abs. 1, a) | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
+| Art. 13 Abs. 2 | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
+| Art. 14 Abs. 1 | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
 | Art. 16 | 07.12.2010 | 01.01.2011 | Titel geändert | 1180 / 2010, S. 1505 |
 | Art. 16 Abs. 1 | 07.12.2010 | 01.01.2011 | geändert | 1180 / 2010, S. 1505 |
 | Art. 18 Abs. 1, b) | 07.12.2010 | 01.01.2011 | geändert | 1180 / 2010, S. 1505 |
