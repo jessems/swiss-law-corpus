@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/44444/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/44448/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -47,25 +47,24 @@ grondezza da la chasada
 pauschala per mais
 1 persuna
 fr.
-977.–
+986.–
 2 persunas
 fr.
-1 495.–
+1 509.–
 3 persunas
 fr.
-1 818.–
+1 834.–
 1) DG 110.100
 2) DG 546.250
-3) versiun tenor CR dals 14 da december 2010; entrà en vigur il 1. da schaner 2011
+3) versiun tenor CR dals 6 da november 2012; entrà en vigur il 1. da schaner 2013
 
-1-11-2012
+1-1-2013
 
 1
 
 546.270
 
 Disposiziuns executivas tar la lescha chantunala da sustegn
-grondezza da la chasada
 4 persunas
 per mintga ulteriura persuna
 
@@ -79,11 +78,11 @@ taglia
 Supplement
 d'integraziun
 
-pauschala per mais
 fr.
-2 092.–
 fr.
-274.–
+
+2 110.–
+276.–
 
 Art. 4
 1 1)
@@ -147,6 +146,7 @@ emna;
 – 300 francs per mais tar ina dimensiun da tschintg dis per emna;
 b) 2)sch'ellas exequeschan cumprovadamain ina lavur d'utilitad publica
 attribuida u renconuschida da la vischnanca cumpetenta:
+– 100 francs en cas d'ina activitad da 20 fin 40 uras per mais;
 1
 
 1) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
@@ -154,7 +154,7 @@ attribuida u renconuschida da la vischnanca cumpetenta:
 
 2
 
-1-11-2012
+1-1-2013
 
 Disposiziuns executivas tar la lescha chantunala da sustegn
 
@@ -162,9 +162,7 @@ Disposiziuns executivas tar la lescha chantunala da sustegn
 
 –
 –
-–
 
-100 francs en cas d'ina activitad da 20 fin 40 uras per mais;
 200 francs en cas d'ina activitad da 41 fin 70 uras per mais;
 300 francs en cas d'ina activitad da passa 70 uras per mais.
 2
@@ -210,17 +208,17 @@ Per calcular il dretg da sustegn da giuvenils e da persunas giuvnas Giuvenils e 
 creschidas fin il 25avel onn da vegliadetgna èn decisivs las relaziuns sunas
 creschidas
 finanzialas dals geniturs ed ils bains necessaris per viver da la chasada
+dals geniturs. En la calculaziun dals bains necessaris per viver dals
 1) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 2) integraziun tenor CR dals 24 da schaner 2012; entrà en vigur il 1. da favrer 2012
 
-1-11-2012
+1-1-2013
 
 3
 
 546.270
 
 Disposiziuns executivas tar la lescha chantunala da sustegn
-dals geniturs. En la calculaziun dals bains necessaris per viver dals
 geniturs na ston vegnir integrads – cun excepziun dals cas menziunads en
 l'artitgel 2 litera g e h – nagins custs d'abitaziun separads per giuvenils e
 per persunas giuvnas creschidas.
@@ -245,7 +243,8 @@ dumonda d'asil
 refusada 4)
 
 Art. 10a 1)
-2)A persunas che sa chattan en ina procedura d'asil sco er a persunas
+1 2)
+A persunas che sa chattan en ina procedura d'asil sco er a persunas
 admessas provisoricamain paja l'uffizi da migraziun e da dretg civil las
 prestaziuns da sustegn ch'èn necessarias. I vegn concedida maximalmain
 la pauschala d'agid social che la confederaziun paja als chantuns.
@@ -254,8 +253,6 @@ Persunas ch'èn admessas provisoricamain e che sa trategnan dapi passa 7
 onns en Svizra dapi lur entrada en Svizra, ston vegnir sustegnidas da la
 vischnanca cumpetenta tenor ils medems princips sco quels che la
 confederaziun applitgescha per requirentas e per requirents d'asil.
-1
-
 Art. 10b 3)
 1 5)
 A persunas, da las qualas la dumonda d'asil è vegnida refusada cun
@@ -269,6 +266,7 @@ elementar.
 3
 Sur quai ora n'exista nagin dretg sin prestaziuns da sustegn tenor questas
 disposiziuns executivas.
+
 1) versiun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner 2008
 2) versiun tenor la revisiun parziala da l'ordinaziun davart l'organisaziun da la
 
@@ -282,7 +280,7 @@ regenza e da l'administraziun, DG 170.310; entrada en vigur il 1. da november
 
 4
 
-1-11-2012
+1-1-2013
 
 Disposiziuns executivas tar la lescha chantunala da sustegn
 
@@ -318,6 +316,6 @@ Ils cas da sustegn pendents ston vegnir liquidads tenor questas disposiziuns exe
 
 1) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
-1-11-2012
+1-1-2013
 
 5
