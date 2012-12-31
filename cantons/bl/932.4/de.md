@@ -1,431 +1,277 @@
 ---
 jurisdiction: "BL"
 number: "932.4"
-title: "Vertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft über das Universitäts-Kinderspital beider Basel"
+title: "Staatsvertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft über das Universitäts-Kinderspital beider Basel"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/13654/de"
+version: "2013-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/932.4/versions/787/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3305"
-format: "pdf"
+format: "lexwork"
 ---
 
 932.4
 
-1
+Staatsvertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft über das Universitäts-Kinderspital beider Basel
 
-Vertrag
-zwischen den Kantonen Basel-Stadt und BaselLandschaft über das Universitäts-Kinderspital beider
-Basel (Kinderspitalvertrag)
-Vom 16. Februar 1998
-GS 33.0272
+(Kinderspitalvertrag)
 
-Die Regierungen der Kantone Basel-Stadt und Basel-Landschaft schliessen
-folgenden Vertrag:
-§1
-Name, Rechtsnatur und Sitz
-1
-Unter dem Namen "Universitäts-Kinderspital beider Basel" besteht eine
-öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und dem Recht der
-Selbstverwaltung.
-2
-Trägerkantone sind die Kantone Basel-Stadt und Basel-Landschaft.
-3
-Das Universitäts-Kinderspital beider Basel hat Sitz in Liestal.
-§2
-Aufgaben
-Das Universitäts-Kinderspital hat folgende Aufgaben:
-a. Es stellt die nachfragegerechte Versorgung des Gebietes der Trägerkantone
-mit einer qualitativ hochstehenden Kinder- und Jugendmedizin sicher.
-b. Es dient als Ort der universitären kinder- und jugendmedizinischen Lehre und
-Forschung.
-c. Es kann kinder- und jugendmedizinische Dienstleistungen für andere Kantone und das benachbarte Ausland erbringen.
+Vom 22.01.2013 (Stand 01.01.2013)
 
-1
+Die Regierungen der Kantone Basel-Stadt und Basel-Landschaft schliessen, gestützt auf § 27 der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^1] und § 64 Absatz 1 Buchstabe a sowie Absatz 2, § 80 Absatz 3, § 110 Absatz 3 und § 111 Absatz 2 und 4 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^2] folgenden Vertrag:
 
-2
-Die kinder- und jugendmedizinischen Dienstleistungen richten sich nach den
-Leistungsaufträgen der Regierungen der Trägerkantone.
+###### § 1 Name, Rechtsnatur und Sitz
 
-§ 31
-Standort
-Das Universitäts-Kinderspital hat seinen Betriebsstandort in Basel in unmittelbarer Nähe zum Universitäts-Frauenspital.
-§4
-Organe
-1
-Organe des Universitäts-Kinderspitals sind:
+<sup>1</sup> Unter dem Namen «Universitäts-Kinderspital beider Basel» (UKBB) besteht eine selbstständige öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit mit Sitz in Basel.
 
-1
+<sup>2</sup> Das UKBB ist im Handelsregister eingetragen.
 
-Fassung vom 28. Mai 2002 (GS 34.1059), in Kraft seit 1. Juli 2003.
+###### § 2 Aufgaben
 
-80 - 1.1.2008
+<sup>1</sup> Das UKBB dient der kantonalen, regionalen und überregionalen kinder- und jugendmedizinischen Versorgung im Rahmen der Leistungsaufträge gemäss dem Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG) .
 
-932.4
+<sup>2</sup> Es trägt im Rahmen von Leistungsvereinbarungen mit Hochschulen zur Lehre und Forschung bei.
 
-2
-a.
-b.
-c.
+<sup>3</sup> Es erbringt im Rahmen von Leistungsaufträgen gemeinwirtschaftliche Leistungen.
 
-der Kinderspitalrat,
-die Spitaldirektion,
-die Revisionsstelle.
+<sup>4</sup> Es kann weitere Leistungen erbringen, soweit dadurch die Erfüllung der Leistungsaufträge nicht beeinträchtigt wird.
 
-§ 51
-Kinderspitalrat, Zusammensetzung und Wahl
-1
-Der Kinderspitalrat setzt sich aus Persönlichkeiten aus dem Gesundheitswesen,
-der Wissenschaft, der Wirtschaft und der Politik zusammen. Er besteht aus
-sieben Mitgliedern.
-2
-Die Vorsteherinnen oder Vorsteher des Sanitätsdepartements Basel-Stadt und
-der Volkswirtschafts- und Sanitätsdirektion Basel-Landschaft gehören dem
-Kinderspitalrat von Amtes wegen an.
-3
-Die Regierungen der Trägerkantone wählen je zwei weitere Mitglieder. Sie
-bestimmen gemeinsam durch gleichlautende Wahlbeschlüsse die Präsidentin
-oder den Präsidenten.
-4
-Die Amtsperiode der gewählten Mitglieder und der Präsidentin oder des Präsidenten dauert vier Jahre.
-5
-Die Mitglieder des Kinderspitalrates können während der Amtsdauer abberufen
-und neu gewählt werden.
-6
-Die Spitaldirektion ist an den Sitzungen des Kinderspitalrates mit beratender
-Stimme und Antragsrecht vertreten.
-§6
-Kinderspitalrat, Aufgaben
-Der Kinderspitalrat ist das oberste Führungsorgan des Universitätskinderspitals.2
-2
-Er hat folgende Aufgaben:
-a. Er erlässt das Spitalstatut, das insbesondere die Leitungsstrukturen des
-Universitäts-Kinderspitals festlegt.
-b. Er legt im Rahmen der Leistungsaufträge die langfristigen Ziele und Schwerpunkte der Dienstleistung fest.
-c. Er sorgt in Koordination mit den zuständigen Gremien der Universität für die
-erforderlichen Rahmenbedingungen für Lehre und Forschung.
-d. Er erlässt Vorschriften über die Rechte und Pflichten der Patientinnen und
-Patienten und ihrer Angehörigen.
-e. Er kann mit den Arbeitnehmerorganisationen einen Kollektivvertrag über den
-Abschluss, den Inhalt und die Beendigung der einzelnen Arbeitsverhältnisse
-sowie über die betrieblichen Mitwirkungsrechte der Arbeitnehmerinnen und
-Arbeitnehmer abschliessen.
+###### § 3 Trägerschaft
 
-1
+<sup>1</sup> Trägerkantone sind die Kantone Basel-Stadt und Basel-Landschaft.
 
-1
-2
+<sup>2</sup> Es können sich weitere Kantone an der Trägerschaft des UKBB beteiligen.
 
-Fassung vom 28. Mai 2002 (GS 34.1059), in Kraft seit 1. Juli 2003.
-Fassung vom 28. Mai 2002 (GS 34.1059), in Kraft seit 1. Juli 2003.
+###### § 4 Organe
 
-932.4
+<sup>1</sup> Die Organe des UKBB sind:
 
-3
-f.
+- a. Verwaltungsrat;
+- b. Spitalleitung;
+- c. Revisionsstelle.
 
-Er erlässt Vorschriften über die Arbeitsverhältnisse des Personals, soweit
-diese nicht im Kollektivvertrag gemäss Buchstabe e. geregelt sind.
-g. Er ernennt das leitende Personal.
-h.1 Er beschliesst über den Finanzplan und den Voranschlag auf der Grundlage
-der Leistungsaufträge und der Beiträge der Trägerkantone.
-h. Er beschliesst über den Finanzplan und den Voranschlag.
-i. Er genehmigt den Jahresbericht der Spitaldirektion und die Jahresrechnung.
-k. Er nimmt den Bericht der Revisionsstelle zuhanden der Regierungen der
-Trägerkantone entgegen.
-l. Er bezeichnet eine Ombudsstelle für die Behandlung von Beanstandungen
-von Patientinnen und Patienten und ihrer Angehörigen, soweit diese Beanstandungen nicht durch die Spitalleitung erledigt werden können.
-m. Er entscheidet über Beschwerden gegen Verfügungen der Spitalleitung
-sowie über Beanstandungen, soweit diese nicht durch die Ombudsstelle
-erledigt werden können.
-n. Er erfüllt weitere Aufgaben, die ihm durch diesen Vertrag und das Spitalstatut
-übertragen sind.
-o.2 Er ist um frühzeitige und umfassende Information der Trägerkantone besorgt.
-§7
-Spitaldirektion
-Die Spitaldirektion ist das geschäftsführende Organ des Universitäts-Kinderspitals. Ihr obliegen alle Aufgaben, die durch diesen Vertrag oder das Spitalstatut
-nicht einem andern Organ übertragen werden.
-2
-Sie hat insbesondere folgende Aufgaben:
-a. Sie vertritt das Universitäts-Kinderspital nach aussen.
-b. Sie sorgt für die Einhaltung und Umsetzung der Leistungsaufträge und die
-Erreichung der festgelegten Ziele.
-c. Sie ist für die wirtschaftliche Verwendung der zur Verfügung stehenden Mittel
-verantwortlich.
-d. Sie entscheidet über die Stellendotation.
-e. Sie richtet ein Controlling ein und sorgt für die Qualitätssicherung der Leistungen des Universitäts-Kinderspitals.
-f. Sie legt dem Kinderspitalrat die Entwürfe für den Finanzplan und den Voranschlag vor.
-g. Sie erstellt zuhanden des Kinderspitalrates den Jahresbericht und die Jahresrechnung.
+###### § 5 Verwaltungsrat, Zusammensetzung und Wahl
 
-1
+<sup>1</sup> Der Verwaltungsrat besteht aus sieben bis neun Mitgliedern.
 
-§8
-1
-2
+<sup>2</sup> Die Mitglieder sollen wirtschaftliche Zusammenhänge kennen, unternehmerisch denken und über spezifische Kenntnisse des Gesundheitswesens oder andere für das UKBB wichtige Kompetenzen verfügen.
 
-Revisionsstelle
+<sup>3</sup> Die Präsidentin oder der Präsident sowie die weiteren Mitglieder des Verwaltungsrats werden von den Regierungen der Trägerkantone durch gleichlautende Beschlüsse gewählt.
 
-Fassung vom 28. Mai 2002 (GS 34.1059), in Kraft seit 1. Juli 2003.
-Ergänzung vom 28. Mai 2002 (GS 34.1059), in Kraft seit 1. Juli 2003.
+<sup>4</sup> Die Amtsperiode beträgt vier Jahre. Wiederwahl ist möglich.
 
-80 - 1.1.2008
+<sup>5</sup> Die Mitglieder des Verwaltungsrates können durch die Regierungen der Trägerkantone durch gleichlautende Beschlüsse jederzeit abberufen werden.
 
-4
+###### § 6 Verwaltungsrat, Aufgaben
 
-932.4
+<sup>1</sup> Der Verwaltungsrat ist das oberste Führungsorgan.
 
-Die Regierungen der Trägerkantone bezeichnen gemeinsam die Revisionsstelle.
-§9
-Personal
-Das Universitäts-Kinderspital begründet mit dem Personal öffentlich-rechtliche
-Arbeitsverhältnisse.
-2
-Soweit der Kollektivvertrag und die Vorschriften des Kinderspitalrates über die
-Arbeitsverhältnisse nichts anderes bestimmen, finden die Vorschriften des
-Schweizerischen Obligationenrechts sinngemäss Anwendung.
+<sup>2</sup> Er hat insbesondere folgende Aufgaben:
 
-1
+- a. Festlegung der strategischen Ausrichtung im Rahmen der von den Regierungen der Trägerkantone bestimmten Eigentümerstrategie und der Leistungsaufträge;
+- b. Genehmigung der Mehrjahresplanung und des Budgets inklusive Investitionen sowie des Jahresberichts und der Jahresrechnung;
+- c. Festlegung der Personalstrategie;
+- d. Vereinbarung eines Kollektivvertrages mit den Arbeitnehmerinnen- und Arbeitnehmerorganisationen über den Abschluss, den Inhalt und die Beendigung der einzelnen Arbeitsverhältnisse sowie über die betrieblichen Mitwirkungsrechte der Arbeitnehmerinnen und Arbeitnehmer;
+- e. Erlass der erforderlichen Vorschriften über die Arbeitsverhältnisse des Personals, soweit diese nicht im Kollektivvertrag gemäss Buchstabe d. geregelt sind;
+- f. Festlegung der Voraussetzungen zur Ausübung sowie der Grundlagen und Rahmenbedingungen der privatärztlichen Tätigkeit;
+- g. Wahl und Anstellung der Mitglieder der Spitalleitung sowie der Spitaldirektorin oder des Spitaldirektors;
+- h. Festlegung der Organisation;
+- i. Aufsicht über die Spitalleitung;
+- j. Durchführung einer angemessenen Risikokontrolle;
+- k. Erlass der erforderlichen Reglemente, insbesondere Finanz-, Preis- und Organisationsreglemente;
+- l. Bezeichnung einer Ombudsstelle für die Behandlung von Beanstandungen von Patientinnen und Patienten und ihrer Angehörigen, soweit diese Beanstandungen nicht durch die Spitalleitung erledigt werden können;
+- m. Vertretung des Spitals nach aussen, unter Vorbehalt anderer Regelungen im Organisationsreglement;
+- n. zeitgerechte Information und Konsultation der Regierungen der Trägerkantone in den für die Trägerkantone relevanten Fragen.
 
-§ 10
-Patientinnen und Patienten
-In erster Linie sind Kinder und Jugendliche mit Wohnsitz in den Trägerkantonen
-aufzunehmen.
-2
-Für andere Patientinnen und Patienten, mit deren Wohnsitzkanton oder -gebietskörperschaft das Universitäts-Kinderspital einen Vertrag abgeschlossen hat,
-gelten dessen Bestimmungen.
-3
-Gestatten es die räumlichen und personellen Verhältnisse, können weitere
-Patientinnen und Patienten aufgenommen werden.
-4
-Notfälle werden nicht abgewiesen.
+###### § 7 Spitalleitung, Zusammensetzung
 
-1
+<sup>1</sup> Die Spitalleitung besteht aus der Spitaldirektorin oder dem Spitaldirektor und den Spitalleitungsmitgliedern.
 
-§ 11
-Leistungsvereinbarung
-1
-Die von den Regierungen der Trägerkantone zu erteilenden Leistungsaufträge
-bilden den Hauptteil einer Leistungsvereinbarung mit dem Universitäts-Kinderspital. Die Vereinbarung umschreibt die Leistungsziele und legt Leistungsindikatoren fest. Sie wird jeweils auf eine Dauer von mindestens drei Jahren abgeschlossen.
-2
-Die Leistungsaufträge sind Grundlage für die Bemessung der Beiträge der
-Trägerkantone.
-3
-Die Leistungsvereinbarung regelt die Modalitäten der Finanzierung, des Controllings und des Berichtswesens.
-4
-Die in der Leistungsvereinbarung zugesicherten Beiträge der Trägerkantone
-stehen unter dem Vorbehalt der Genehmigung durch die beiden Parlamente.
-§ 12
-Finanzierung
-Das Universitäts-Kinderspital finanziert seine Aufwendungen durch
-a. Entgelte aus verrechneten Dienstleistungen,
-b. Beiträge der Trägerkantone an die Aufwendungen für Lehre und Forschung,
-c. Beiträge der Trägerkantone an nicht gedeckte Aufwendungen im Sinne einer
-Mitfinanzierung erbrachter Dienstleistungen,
-d. Beiträge und Zuwendungen Dritter sowie allfällige Zinserträge,
-e. allfällige Investitionsbeiträge gemäss § 15 Absatz 2 hiernach.
+<sup>2</sup> Die Spitaldirektorin oder der Spitaldirektor ist gegenüber den weiteren Spitalleitungsmitgliedern weisungsbefugt.
 
-932.4
+###### § 8 Spitalleitung, Aufgaben
 
-6
+<sup>1</sup> Die Spitalleitung ist das operative Führungsorgan.
 
-§ 13
-Tarife und Taxen
-1
-Für seine Leistungen erhebt das Universitäts-Kinderspital Pauschaltarife
-und/oder Taxen für Einzelleistungen.
-2
-Die Tarife und Taxen werden in Verträgen mit Versicherern, mit weiteren Kantonen oder mit anderen Institutionen festgelegt. Soweit keine vertragliche Tarifgrundlage besteht, gilt die vom Universitäts-Kinderspital erlassene Tarifordnung.
-Vorbehalten bleibt die behördliche Festsetzung des Tarifs gemäss Bundesgesetz
-über die Krankenversicherung.
-3
-Bei der Bemessung der Tarife und Taxen ist auf die Behandlungs- und Betriebskosten, abzustellen. Unter Berücksichtigung der Wettbewerbsfähigkeit ist Kostendeckung anzustreben. Vorbehalten bleiben die Bestimmungen des Sozialversicherungsrechts des Bundes zur Tarifgestaltung.
+<sup>2</sup> Die Spitalleitung hat unter Vorbehalt der Kompetenzen vorgesetzter Instanzen sämtliche Kompetenzen zur Führung des Spitals. Die Kompetenzen und Aufgaben der Spitalleitung sind im Organisationsreglement festgelegt.
 
-5
+###### § 9 Revisionsstelle
 
-5
+<sup>1</sup> Die Revisionsstelle wird von den Regierungen der Trägerkantone durch gleichlautende Beschlüsse für eine Amtsperiode von einem Jahr gewählt. Wiederwahl ist möglich.
 
-§ 14
-Liegenschaften
-1
-Die von den Trägerkantonen zur Verfügung gestellten Liegenschaften und
-Räumlichkeiten an den beiden Standorten werden dem Universitäts-Kinderspital
-mietweise überlassen.
-2
-Die in Rechnung gestellten Mietzinse beruhen auf Verkehrswertschätzungen.
-3
-Vorbehalten bleibt eine allfällige abweichende, separat zu vereinbarende Regelung bei künftigen Neubauten.
-§ 15
-Investitionen
-1
-Investitionen werden in der Regel der laufenden Betriebsrechnung belastet und
-nach kaufmännischen Grundsätzen abgeschrieben.
-2
-Zur Finanzierung grösserer Investitionsvorhaben kann das Universitäts-Kinderspital bei den Trägerkantonen separate Investitionsbeiträge beantragen.
-§ 16
-Beiträge der Trägerkantone
-1
-Die Trägerkantone gelten dem Universitäts-Kinderspital die Differenz zwischen
-den vereinbarten Kosten und den in Rechnung gestellten Tarifen für stationäre
-Dienstleistungen an Patientinnen und Patienten des eigenen Wohnkantons ab.
-2
-...1
-3
-An die nicht gedeckten Aufwendungen der übrigen Betriebsteile, die sich aus
-den gemeinwirtschaftlichen Leistungen des Universitäts-Kinderspitals als Notfallund Zentrumsspital ergeben, leisten die Trägerkantone ebenfalls einen festen,
-von den beiden Kantonen je zur Hälfte zu finanzierenden Beitrag.
-4
-Die Kantonsbeiträge werden in Form von globalen, auf ein oder mehrere Jahre
-festgelegten Beiträgen an das Universitäts-Kinderspital gewährt. Grundlagen sind
-Leistungsaufträge der Regierungen der Trägerkantone sowie Budget, Finanzund Investitionsplan des Universitäts-Kinderspitals.
-1
+<sup>2</sup> Die Revisionsstelle prüft die Buchführung und Jahresrechnung.
 
-Aufgehoben am 27. Juni 2006 (GS 36.86), rückwirkend ab 1. Januar 2007.
+<sup>3</sup> Sie erstattet dem Verwaltungsrat schriftlich über das Ergebnis ihrer Prüfung Bericht.
 
-80 - 1.1.2008
+###### § 10 Aufsicht
 
-932.4
+<sup>1</sup> Die Regierungen der Trägerkantone führen gemeinsam die Aufsicht über das UKBB.
 
-Allfällige Aufwandüberschüsse müssen vom Universitäts-Kinderspital finanziert
-oder auf neue Rechnung vorgetragen werden. Ertragsüberschüsse können
-jeweils am Jahresende auf die nächste Jahresrechnung vorgetragen werden.
-Erforderliche Korrekturen werden im Rahmen der nachfolgenden Beitragsperiode
-vorgenommen.
-6
-Die Regierungen der Trägerkantone legen den Parlamenten die Vorlagen
-betreffend die Beiträge an das Universitäts-Kinderspital jeweils rechtzeitig vor
-Genehmigung des Voranschlags der beiden Kantone vor. Diese Vorlagen werden
-als partnerschaftliches Geschäft gemäss Vereinbarung zwischen den Kantonen
-Basel-Stadt und Basel-Landschaft über die Zusammenarbeit der Behörden vom
-26. Mai 1977 1 behandelt.
-7
-Die Einzelheiten regeln die Regierungen der Trägerkantone mit dem
-Universitäts-Kinderspital in der Leistungsvereinbarung und allenfalls in ergänzenden Vereinbarungen.
-§ 17
-Rechnungswesen und Controlling
-1
-Das Rechnungswesen des Universitäts-Kinderspitals wird nach anerkannten
-kaufmännischen Grundsätzen geführt.
-2
-Im Sinne der Kostentransparenz und zur Ermöglichung eines effizienten Controllings gewährleistet das Universitäts-Kinderspital gemäss den bundesrechtlichen Vorgaben eine Kostenrechnung und Leistungsstatistik, die mindestens den
-Anforderungen der Vereinigung „H+, die Spitäler der Schweiz" entspricht.
-§ 18
-Steuerfreiheit
-Das Universitäts-Kinderspital ist in den Trägerkantonen von allen kantonalen und
-kommunalen Steuern befreit.
-§ 192
-Oberaufsicht der Trägerkantone
-Das verfassungsmässige Oberaufsichtsrecht der Parlamente der Trägerkantone
-über das Universitätskinderspital bleibt gewährleistet.
-§ 19a 3
-Interparlamentarische Geschäftsprüfungskommission
-1
-Die Trägerkantone setzen eine interparlamentarische Geschäftsprüfungskommission ein.
-2
-Die interparlamentarische Geschäftsprüfungskommission ist gemeinsames
-Organ der Oberaufsicht der Trägerkantone.
-3
-Das Parlament jedes Trägerkantons wählt für die Dauer der jeweiligen kantonalen Legislaturperiode sieben Parlamentsmitglieder in die interparlamentari1
-2
-3
+<sup>2</sup> Im Rahmen ihrer Aufsichtsbefugnisse sind die Regierungen der Trägerkantone berechtigt, Auskünfte zu verlangen und in Unterlagen Einsicht zu nehmen.
 
-GS 26.577, SGS 109.11
-Fassung vom 28. Mai 2002 (GS 34.1059), in Kraft seit 1. Juli 2003.
-Ergänzung vom 4. Juli 2006 (GS 36.277), in Kraft seit 14. Dezember 2006.
+<sup>3</sup> Sie nehmen Kenntnis vom Bericht der Revisionsstelle, genehmigen auf Antrag des Verwaltungsrates die Jahresrechnung und entscheiden auf Antrag des Verwaltungsrates durch gleichlautende Beschlüsse über die Verwendung des Bilanzgewinnes.
 
-7
+###### § 11 Interparlamentarische Geschäftsprüfungskommission
 
-932.4
+<sup>1</sup> Die Parlamente der Trägerkantone setzen eine interparlamentarische Geschäftsprüfungskommission ein.
 
-sche Geschäftsprüfungskommission.
-Die interparlamentarische Geschäftsprüfungskommission konstituiert sich
-selbst.
-5
-Sie hat folgende Aufgaben und Befugnisse:
-a. Sie prüft den Vollzug des Staatsvertrages und erstattet den Parlamenten
-Bericht;
-b. Sie prüft die Berichterstattung zum Leistungsauftrag und nimmt den Geschäftsbericht und den Revisionsbericht zur Kenntnis;
-c. Sie lässt sich vom Kinderspitalrat im Rahmen ihrer Zuständigkeiten rechtzeitig
-und umfassend informieren;
-d. Sie kann die Regierungen ersuchen, den Parlamenten der Trägerkantone
-Änderungen dieses Vertrages oder besondere oberaufsichtsrechtliche Massnahmen zu beantragen;
-e. Sie kann den Finanzkontrollen der Trägerkantone Aufträge erteilen.
+<sup>2</sup> Die interparlamentarische Geschäftsprüfungskommission ist gemeinsames Organ der Oberaufsicht der Trägerkantone.
 
-4
+<sup>3</sup> Das Parlament jedes Trägerkantons wählt für die Dauer der jeweiligen kantonalen Legislaturperiode je maximal sieben Parlamentsmitglieder in die interparlamentarische Geschäftsprüfungskommission.
 
-6
+<sup>4</sup> Die interparlamentarische Geschäftsprüfungskommission konstituiert sich selbst.
 
-Die Parlamente der Trägerkantone können ihr im Rahmen des Oberaufsichtsrechts gemeinsam weitere Zuständigkeiten und Kompetenzen übertragen.
-§ 20
-Haftung
-Die Haftung des Universitäts-Kinderspitals, seiner Organe sowie seiner Mitarbeiterinnen und Mitarbeiter richtet sich sinngemäss nach den Vorschriften des
-basellandschaftlichen Verantwortlichkeitsrechts.
-§ 21
+<sup>5</sup> Sie hat folgende Aufgaben und Kompetenzen:
 
-Rechtsschutz für Patientinnen und Patienten sowie für das
-Personal
-1
-Das Beschwerdeverfahren vor dem Kinderspitalrat richtet sich nach den Vorschriften des basellandschaftlichen Verwaltungsverfahrensrechts.
-2
-Die Verfahrensleitung obliegt der Volkswirtschafts- und Sanitatsdirektion des
-Kantons Basel-Landschaft.
-3
-Verfügungen und Entscheide des Kinderspitalrates können beim Verwaltungsgericht des Kantons Basel-Landschaft angefochten werden. Das Verfahren
-richtet sich nach den Vorschriften des basellandschaftlichen Verwaltungsprozessrechts.
-§ 22
-Streitigkeiten
-1
-Streitigkeiten zwischen den Trägerkantonen aus diesem Vertrag sollen möglichst unter Ausschluss des Rechtsweges beigelegt werden.
-2
-Ist eine Verständigung nicht möglich, so entscheidet ein aus drei Personen
-bestehendes Schiedsgericht endgültig.
-3
-Jede Partei bezeichnet im Streitfall eine Richterin oder einen Richter, die
-zusammen eine Vorsitzende oder einen Vorsitzenden bestimmen. Können sie
-80 - 1.1.2008
+- a. Sie prüft den Vollzug des Staatsvertrages und erstattet den Parlamenten Bericht;
+- b. Sie nimmt den Jahres- und den Revisionsbericht zur Kenntnis;
+- c. Sie kann die Regierungen ersuchen, den Parlamenten der Trägerkantone Änderungen dieses Vertrages oder besondere oberaufsichtsrechtliche Massnahmen zu beantragen;
+- d. Sie kann den Finanzkontrollen der Trägerkantone Aufträge erteilen.
 
-932.4
+<sup>6</sup> Die Parlamente der Trägerkantone können ihr im Rahmen des Oberaufsichtsrechts gemeinsam weitere Zuständigkeiten und Kompetenzen übertragen.
 
-8
+###### § 12 Personal
 
-sich nicht einigen, so wird die oder der Vorsitzende von der Präsidentin oder dem
-Präsidenten des Schweizerischen Bundesgerichts bestimmt.
-§ 23
-Übergangsbestimmungen
-1
-Auf den Zeitpunkt des Wirksamwerdens dieses Vertrages übertragen die
-Trägerkantone sämtliche bislang dem Betrieb des Basler Kinderspitals und der
-Kinderklinik am Kantonsspital Bruderholz dienenden Gerätschaften und übrigen
-Mobilien dem Universitäts-Kinderspital. Es werden keine Entschädigungen
-verrechnet. Ausgenommen sind die Be triebseinrichtungen der Kinder- und
-Jugendpsychiatrischen Universitätsklinik und -poliklinik (KJUP) in Basel, welche
-organisatorisch beim Kanton Basel-Stadt verbleibt.
-2
-Zur Sicherstellung der laufenden Verpflichtungen werden dem Universitäts-Kinderspital auf den Zeitpunkt der Betriebsaufnahme ausreichende finanzielle Mittel
-in Form eines verzinsbaren Betriebskredites zur Verfügung gestellt.
-3
-Auf den Zeitpunkt des Wirksamwerdens dieses Vertrages wird eine von den
-Regierungen der Trägerkantone zu genehmigende Eröffnungsbilanz für das
-Universitäts-Kinderspital erstellt. Diese gibt unter anderem Auskunft über die dem
-Universitäts-Kinderspital zur Verfügung stehenden Betriebsmittel, einschliesslich
-allfällig zu übertragender Debitoren und Kreditoren.
-§ 24
-Schlussbestimmungen
-1
-Dieser Vertrag bedarf der Genehmigung durch die Parlamente der Trägerkantone1 .
-2
-Er wird gleichzeitig mit dem Wirksamwerden der Änderung des Spitalgesetzes
-des Kantons Basel-Stadt und der Änderung vom 11. Juni 1998 des Spitalgesetzes des Kantons Basel-Landschaft wirksam 2 .
-3
-Er kann von jedem Kanton unter Einhaltung einer Kündigungsfrist von drei
-Jahren auf Ende eines Kalenderjahres, frühestens aber auf den 31. Dezember
-2005 gekündigt werden.
-4
-Im Falle der Auflösung des Universitäts-Kinderspitals beider Basel einigen sich
-die Trägerkantone über die Aufteilung der vorhandenen Vermögenswerte. Dabei
-ist der Höhe der von ihnen eingebrachten Güter und geleisteten Betriebs- und
-Investitionsbeiträge Rechnung zu tragen.
+<sup>1</sup> Das UKBB begründet mit dem Personal öffentlich-rechtliche Arbeitsverhältnisse. Absatz 3 bleibt vorbehalten.
 
-1
-2
+<sup>2</sup> Soweit der Kollektivvertrag und die Vorschriften des Verwaltungsrates über die Arbeitsverhältnisse nichts anderes bestimmen, finden die Vorschriften des Schweizerischen Obligationenrechts (OR) vom 30. März 1911 sinngemäss Anwendung.
 
-Vom Landrat am 11. Juni 1998 genehmigt.
-In Kraft seit 1. Januar 1999.
+<sup>3</sup> Vorbehalten bleiben die durch Drittmittel finanzierten Anstellungsverhältnisse
+
+###### § 13 Kooperationen, Beteiligungen und Veräusserungen
+
+<sup>1</sup> Das UKBB kann Kooperationen eingehen, Unternehmen gründen oder sich an Unternehmen beteiligen.
+
+<sup>2</sup> Der Erwerb von Beteiligungen, die Übertragung von Aktiven auf Dritte oder Verpfändung von Aktiven an Dritte, an welchen das UKBB nicht mehrheitlich beteiligt ist, bedarf der Zustimmung der Regierungen der Trägerkantone, wenn der von den Regierungen der Trägerkantone in der Eigentümerstrategie festgelegte Prozentsatz des Eigenkapitals überschritten wird.
+
+<sup>3</sup> Auslagerungen an privatrechtliche Unternehmen bedürfen der Genehmigung durch die Regierungen der Trägerkantone.
+
+###### § 14 Finanzierung
+
+<sup>1</sup> Das UKBB finanziert seine Aufwendungen insbesondere durch:
+
+- a. Entgelte für Dienstleistungen;
+- b. Entgelte für Lehr- und Forschungsleistungen von Hochschulen;
+- c. Entgelte für gemeinwirtschaftliche und weitere Leistungen;
+- d. Zinserträge.
+
+###### § 15 Eigenkapital
+
+<sup>1</sup> Zur Erfüllung seiner Aufgaben gewähren die Trägerkantone dem UKBB ein Dotationskapital.
+
+<sup>2</sup> Das UKBB verfügt über eine angemessene Eigenkapitalquote.
+
+###### § 16 Fremdkapital
+
+<sup>1</sup> Das UKBB kann Fremdkapital aufnehmen.
+
+<sup>2</sup> Die Trägerkantone können dem UKBB verzinsliche und rückzahlbare Darlehen aus dem Finanzvermögen gewähren.
+
+###### § 17 Vermögen
+
+<sup>1</sup> Das UKBB verfügt über eigenes Vermögen. Dieses beinhaltet insbesondere Umlaufvermögen, Immobilien, Mobilien und Immaterialgüterrechte.
+
+###### § 18 Rechnungslegung
+
+<sup>1</sup> Das UKBB wendet einen allgemein anerkannten Rechnungslegungsstandard an, der ein den tatsächlichen Verhältnissen entsprechendes Bild der Vermögens-, Finanz- und Ertragslage vermittelt.
+
+###### § 19 Steuern
+
+<sup>1</sup> Das UKBB ist von allen kantonalen und kommunalen Steuern befreit.
+
+###### § 20 Haftung
+
+<sup>1</sup> Die Haftung des UKBB sowie seiner Mitarbeiterinnen und Mitarbeiter richtet sich sinngemäss nach dem Haftungsgesetz des Kantons Basel-Stadt (Haftungsgesetz, HG) vom 17. November 1999 .
+
+<sup>2</sup> Das UKBB haftet für seine Verbindlichkeiten ausschliesslich mit dem eigenen Vermögen.
+
+<sup>3</sup> Das UKBB schliesst entsprechend der Art und des Umfanges der Risiken Versicherungen ab.
+
+<sup>4</sup> Für privatrechtlich organisierte Tochtergesellschaften des UKBB gelten ausschliesslich die Haftungsvorschriften des OR.
+
+###### § 21 Verantwortlichkeit
+
+<sup>1</sup> Für die Verantwortlichkeit der Mitglieder des Verwaltungsrates und der Spitalleitung sowie der Revisionsstelle des UKBB gelten sinngemäss die obligationenrechtlichen Bestimmungen über die aktienrechtliche Verantwortlichkeit.
+
+<sup>2</sup> Das Haftungsgesetz findet insoweit keine Anwendung.
+
+<sup>3</sup> Streitigkeiten aus Verantwortlichkeitsansprüchen gemäss Absatz 1 werden durch die Zivilgerichte beurteilt. Die Trägerkantone haben in einem solchen Verfahren die Stellung von Aktionären und Gesellschaftsgläubigern. Zuständig ist der Regierungsrat des Kantons Basel-Stadt.
+
+###### § 22 Benutzungsverhältnis
+
+<sup>1</sup> Das Rechtsverhältnis zwischen den Patientinnen und Patienten und dem UKBB ist öffentlich-rechtlicher Natur.
+
+###### § 23 Rechtspflege
+
+<sup>1</sup> Der Verwaltungsrat regelt die erstinstanzliche Entscheidbefugnis der Organe und Organisationseinheiten.
+
+<sup>2</sup> Gegen Verfügungen gemäss Abs. 1 kann gemäss dem Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 beim Verwaltungsrat Rekurs erhoben werden.
+
+<sup>3</sup> Gegen Verfügungen und Rekursentscheide des Verwaltungsrats kann gemäss dem Gesetz über die Verfassungs- und Verwaltungsrechtspflege des Kantons Basel-Stadt (VRPG) vom 14. Juni 1928 beim Verwaltungsgericht des Kantons Basel-Stadt Rekurs erhoben werden.
+
+###### § 24 Zusammenarbeit der Trägerkantone im Bereich des KVG
+
+<sup>1</sup> Der Regierungsrat des Kantons Basel-Stadt ist für alle hoheitlichen Aufgaben gemäss KVG zuständig. In der Ausübung seiner Kompetenzen konsultiert er die Regierungen der weiteren Trägerkantone.
+
+###### § 25 Streitigkeiten; Schiedsgericht
+
+<sup>1</sup> Streitigkeiten zwischen den Trägerkantonen aus diesem Vertrag sollen möglichst unter Ausschluss des Rechtsweges beigelegt werden.
+
+<sup>2</sup> Ist eine Verständigung nicht möglich, so entscheidet ein Schiedsgericht endgültig. Bei Stimmengleichheit obliegt der Vorsitzenden oder dem Vorsitzenden der Stichentscheid.
+
+<sup>3</sup> Jede Partei bezeichnet im Streitfall eine Richterin oder einen Richter, die zusammen eine Vorsitzende oder einen Vorsitzenden bestimmen. Können sie sich nicht einigen, so wird die oder der Vorsitzende von der Präsidentin oder dem Präsidenten des Schweizerischen Bundesgerichts bestimmt.
+
+###### § 26 Rechtsübertragung
+
+<sup>1</sup> Die Trägerkantone Basel-Stadt und Basel-Landschaft übertragen auf den Zeitpunkt der Wirksamkeit des Staatsvertrages das mit Baurechtsvertrag vom 4. Juli 2007 zwischen der Einwohnergemeinde der Stadt Basel und diesen Trägerkantonen errichtete selbständige und dauernde Baurecht mit allen Rechten und Pflichten auf das UKBB.
+
+<sup>2</sup> Das Eigentum am Neubau des UKBB wird auf den Zeitpunkt der Wirksamkeit des Staatsvertrages ohne Grund und Boden auf das UKBB übertragen.
+
+<sup>3</sup> Der Neubau wird zum Anlagenwert zum Zeitpunkt der Wirksamkeit des Staatsvertrages übertragen.
+
+<sup>4</sup> Die Trägerkantone übertragen den Neubau dem UKBB als Sacheinlage zu Eigenkapital in dem Umfang, dass zum Zeitpunkt der Wirksamkeit des Staatsvertrages in der Bilanz des UKBB eine Eigenkapitalquote von 35% erreicht wird.
+
+<sup>5</sup> Der nach Abzug des über Eigenkapital finanzierten Anteils verbleibende Anlagenwert wird durch die Trägerkantone dem UKBB veräussert.
+
+<sup>6</sup> Auf den Zeitpunkt der Wirksamkeit dieses Vertrages wird eine von den Regierungen der Trägerkantone durch gleichlautende Beschlüsse zu genehmigende Eröffnungsbilanz für das UKBB erstellt.
+
+###### § 27 Berufliche Vorsorge
+
+<sup>1</sup> Das UKBB entscheidet im Rahmen des Kollektivvertrages gemäss § 12 Absatz 2 des Staatsvertrages über den Anschluss an Vorsorgeeinrichtungen.
+
+<sup>2</sup> Die Trägerkantone übernehmen den Anteil der Ausfinanzierung des bestehenden Anschlussvertrages des UKBB an die Basellandschaftliche Pensionskasse (BLPK) per Ende 2013 im Umfang des am 1. Januar 2014 in Kraft tretenden Gesetzes über die berufliche Vorsorge durch die BLPK zu gleichen Teilen. Tritt das Gesetz zu einem späteren Zeitpunkt in Kraft, richten sich die Stichtage nach dem neuen Datum des Inkrafttretens.
+
+<sup>3</sup> Die Trägerkantone übernehmen den Anteil der Ausfinanzierung des bestehenden Anschlussvertrages des UKBB an die Pensionskasse des Kantons Basel-Stadt (PKBS) im per Stichtag des Inkrafttretens des neuen Pensionskassengesetzes erforderlichen Umfang zu gleichen Teilen.
+
+<sup>4</sup> Die Ausfinanzierungsmodalitäten werden zwischen dem UKBB und der BLPK sowie der PKBS vertraglich vereinbart. Diese Verträge sind durch die Regierungen der Trägerkantone zu genehmigen.
+
+###### § 28 Vertragsdauer, Kündigung
+
+<sup>1</sup> Dieser Vertrag wird auf unbestimmte Zeit geschlossen. Er kann von jedem Trägerkanton unter Einhaltung einer Kündigungsfrist von drei Jahren auf Ende eines Kalenderjahres gekündigt werden.
+
+<sup>2</sup> Im Falle der Auflösung des Vertrages einigen sich die Trägerkantone über die Aufteilung der vorhandenen Vermögenswerte. Dabei ist der Höhe der von ihnen eingebrachten Werte Rechnung zu tragen.
+
+###### § 29 Schlussbestimmung
+
+<sup>1</sup> Dieser Vertrag wird nach der Genehmigung durch die Parlamente der Trägerkantone[^3] und der Annahme in allfälligen Volksabstimmungen durch übereinstimmende Beschlüsse der Regierungen der Trägerkantone wirksam[^4].
+
+<sup>2</sup> Dieser Vertrag ersetzt den Vertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft über das Universitäts-Kinderspital beider Basel (Kinderspitalvertrag) vom 16. Februar 1998[^5].
+
+GS 38.0306
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 22.01.2013 | 01.01.2013 | Erlass | Erstfassung | GS 38.0306 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 22.01.2013 | 01.01.2013 | Erstfassung | GS 38.0306 |
+
+[^1]: GS 111.100
+[^2]: GS 29.276, SGS 100
+[^3]: Vom Landrat am 19. September 2013 genehmigt.
+[^4]: Vom Regierungsrat BL und BS am 26. November 2013 rückwirkend auf den 1. Januar 2013 in Kraft gesetzt.
+[^5]: GS 33.272, SGS 932.4
