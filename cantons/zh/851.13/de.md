@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.13"
 title: "Asylfürsorgeverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/124624/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/124628/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22372"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ d. das Verhalten der oder des Asylsuchenden gegenüber den zuständigen Behörde
 Betreuung, Unterbringung und Unterstützung der Asylsuchenden übertragenen Aufgaben. Vorbehalten bleibt die Zuständigkeit des Amtes
 für Jugend und Berufsberatung gemäss § 13.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 1
 
@@ -114,8 +114,8 @@ die Leistungen gemäss § 2 Abs. 1 erbracht werden.
 2 Die Unterbringung und Betreuung in einer Einrichtung für besondere Bedürfnisse bewirkt keine Änderung in der Sozialhilfezuständigkeit.
 § 13. 1 Das Amt für Jugend und Berufsberatung erfüllt die Auf- Unbegleitete
 gaben nach Art. 7 Abs. 2 der Asylverordnung 13. Entscheide in der minderjährige
-Asylsuchende
-Kompetenz der Vormundschaftsbehörde sind vorbehalten.
+Kompetenz der Kindes- und Erwachsenenschutzbehörde9 sind vorbe- Asylsuchende
+halten.
 2 Zur Finanzierung der Aufgaben gemäss Abs. 1 erhebt das Amt für
 Jugend und Berufsberatung von den Gemeinden einen nach der
 Bevölkerungszahl abgestuften Beitrag.
@@ -142,7 +142,7 @@ eine Hausordnung. Sie ergreifen Massnahmen, wenn dies zur Wahrung
 der Sicherheit des Betreuungspersonals, der Mitbewohnerinnen und
 Mitbewohner sowie zur Aufrechterhaltung der Ordnung in den Unterkünften notwendig ist.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 3
 
@@ -230,8 +230,10 @@ Kraft seit 1. Januar 2007.
 In Kraft seit 1. Januar 2007.
 8 Fassung gemäss RRB vom 26. Oktober 2011 (OS 66, 926; ABl 2011, 3171). In
 Kraft seit 1. Januar 2012.
+9 Fassung gemäss RRB vom 7. November 2012 (OS 67, 620; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
 2
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 5
