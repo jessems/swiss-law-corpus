@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.41.1"
 title: "RÈGLEMENT d'application de la loi du 4 mai 2004 sur la protection des mineurs"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/92939/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/92944/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18521"
 format: "pdf"
 ---
@@ -52,11 +52,9 @@ TITRE II
 PRÉVENTION DES FACTEURS DE MISE EN DANGER ET PROTECTION DES MINEURS
 
 Chapitre I
-
-Compétences et collaborations
-
 SECTION I
 
+Compétences et collaborations
 COMPÉTENCES
 
 Art. 3
@@ -85,23 +83,25 @@ Art. 5
 Haute surveillance 2
 1
 La haute surveillance sur les institutions et organismes privés visés à l'article 8 de la loi As'exerce :
-– par le régime de l'autorisation découlant de l'ordonnance fédérale réglant le placement d'enfants (ci-après :
-OPEE) B, pour les institutions soumises à ce régime
-– par le contrôle des conditions liées à l'octroi de la subvention ou au contrat de prestations pour les institutions et
-organismes relevant de la politique socio-éducative.
+a.
+b.
 2
-3
+
+par le régime de l'autorisation découlant de l'ordonnance fédérale réglant le placement d'enfants (ci-après :
+OPEE) B, pour les institutions soumises à ce régime
+par le contrôle des conditions liées à la convention de subventionnement ou au contrat de prestations.
 
 Ces deux modalités de surveillance peuvent être cumulées.
-
-Pour les institutions et organismesprivés accomplissant des tâches de prévention primaire ou secondaire dans le domaine
-socio-éducatif ou de protection des mineurs non soumis au régimede l'autorisation et non subventionnés, le SPJ peut
-intervenir sur demande ou de sa propre initiative pour toute question relevant de sa compétence.
 
 850.41.1
 
 RLprotection des mineurs
 
+3
+
+Pour les institutions et organismesprivés accomplissant des tâches de prévention primaire ou secondaire dans le domaine
+socio-éducatif ou de protection des mineurs non soumis au régimede l'autorisation et non subventionnés, le SPJ peut
+intervenir sur demande ou de sa propre initiative pour toute question relevant de sa compétence.
 4
 
 …
@@ -119,13 +119,16 @@ mission.
 
 Les modalités de la collaboration peuvent notamment prendre la forme de :
 a.
+b.
 
 rencontres multidisciplinaires organisées par d'autres instances que le SPJ, auxquelles ce dernier peut participer
 à titre consultatif ;
-b. réseaux de professionnels, connaissant la situation d'un mineur déterminé ou y intervenant, que le SPJ peut
+réseaux de professionnels, connaissant la situation d'un mineur déterminé ou y intervenant, que le SPJ peut
 organiser soit pour l'appréciation interdisciplinaire (art. 12 c) soit pour la coordination de l'action
 socio-éducative en faveur du mineur (art. 13).
+
 3
+
 Le SPJ peut conclure des protocoles de collaboration avec d'autre entités étatiques, notamment celles qui travaillent dans
 les domaines de la pédo-psychiatrie, de la néo-natalité, de la médecine des adolescents, de la médecine de la violence, de
 l'enseignement et de la pédagogie spécialisée, de la tutelle des mineurs et de la justice des mineurs.
@@ -135,30 +138,46 @@ Lorsque les organes de police interviennent dans le cadre d'une situation de vio
 en informent le SPJ. La procédure de signalement est réservée.
 Commission de coordination 2
 a) Composition, nomination
+
+Art. 7
 1
+
 La Commission de coordination est composée des membres suivants désignés par le Conseil d'Etat pour un mandat de
 cinq ans renouvelable :
-Art. 7
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
 
-a. un président ou un juge du Tribunal des mineurs ;
-b. un président ou un juge représentant les Tribunaux d'arrondissement ;
-c. un juge représentant les autorités tutélaires ;
-d. le procureur cantonal ou la personne qu'il désigne ;
-e. un représentant de la brigade des mineurs et moeurs de la Police cantonale ;
-f. un représentant de la brigade jeunesse et des moeurs de la Police de Lausanne ;
-g. un représentant de l'UDES ;
-h. le médecin cantonal ou la personne qu'il désigne ;
-i. un représentant des instances cantonales de pédopsychiatrie.
+un président ou un juge du Tribunal des mineurs ;
+un président ou un juge représentant les Tribunaux d'arrondissement ;
+un juge représentant les autorités tutélaires ;
+le procureur cantonal ou la personne qu'il désigne ;
+un représentant de la brigade des mineurs et moeurs de la Police cantonale ;
+un représentant de la brigade jeunesse et des moeurs de la Police de Lausanne ;
+un représentant de l'UDES ;
+le médecin cantonal ou la personne qu'il désigne ;
+un représentant des instances cantonales de pédopsychiatrie.
+
 2
+
 Pour traiter de questions spécifiques, la Commission de coordination peut faire appel à des représentants d'autres autorités
 ou services.
 3
 
 La Commission de coordination est présidée par le chef du SPJ et s'organise elle-même.
 
-b) Missions
 Art. 8
+
+b) Missions
+
 1
+
 La Commission a pour tâche d'assurer la coordination opérationnelle en matière de protection des mineurs. Elle examine,
 notamment sur la base de situations déterminées, comment les procédures et actions peuvent être développées et
 améliorées.
@@ -166,13 +185,15 @@ améliorées.
 
 A cette fin, elle propose des règles ou des directives d'application aux instances représentatives.
 
-Commission consultative de protection des mineurs 2
-a) Composition, nomination
-1
-La Commission consultative de protection des mineurs est composée de 30 à 40 membres issus des milieux actifs dans le
-domaine de la prévention des facteurs de mise en danger et de la protection des mineurs.
 Art. 9
 
+Commission consultative de protection des mineurs 2
+a) Composition, nomination
+
+1
+
+La Commission consultative de protection des mineurs est composée de 30 à 40 membres issus des milieux actifs dans le
+domaine de la prévention des facteurs de mise en danger et de la protection des mineurs.
 2
 
 …
@@ -189,17 +210,19 @@ Ses membres sont désignés par le Conseil d'Etat pour un mandat de cinq ans ren
 
 La Commission consultative se réunit en principe deux fois par année et son secrétariat est assumé par le SPJ.
 
-b) Missions
-Art. 10 2
-1
-La Commission consultative peut proposer aux instances compétentes des sujets de recherche et des thèmes à développer
-en matière de formation de base et continue, notamment dans le domaine de la prévention des mauvais traitements. Elle
-peut créer des groupes de travail sur des thèmes particuliers.
-
 Protection et aide à la jeunesse
+
+Art. 10 2
 
 850.41.1
 
+b) Missions
+
+1
+
+La Commission consultative peut proposer aux instances compétentes des sujets de recherche et des thèmes à développer
+en matière de formation de base et continue, notamment dans le domaine de la prévention des mauvais traitements. Elle
+peut créer des groupes de travail sur des thèmes particuliers.
 2
 
 …
@@ -230,11 +253,9 @@ place du dispositif de prévention secondaire.
 A cet effet, il désigne les organismes ou institutions chargés de délivrer les prestations relevant de cette politique.
 
 Chapitre II
-
-Protection des mineurs en danger
-
 SECTION I
 
+Protection des mineurs en danger
 GÉNÉRALITÉS
 
 Art. 12b
@@ -298,6 +319,11 @@ Evaluation de la prolongation de l'action socio-éducative
 L'évaluation prévue à l'article 17, alinéa 1 de la loi Aporte sur la mise en danger du développement physique, psychique,
 affectif ou social du jeune adulte au sens des articles 13 ss de la loi et sur la pertinence du projet de vie et en particulier de
 formation qu'envisage le jeune adulte.
+
+850.41.1
+
+RLprotection des mineurs
+
 Art. 16
 Première formation
 1
@@ -307,11 +333,7 @@ Art. 17
 Convention jeune adulte
 1
 Le SPJ conclut avec le jeune adulte une convention intitulée Convention jeune adulte (ci-après : convention).
-
-850.41.1
 2
-
-RLprotection des mineurs
 
 Par cette convention, le jeune adulte s'engage notamment à :
 – mener à bien son projet de vie, de formation ou tout acte en vue de sa formation ou de son autonomie
@@ -342,13 +364,18 @@ Le soutien financier prévu à l'article 18, alinéa 1, de la loi Apeut être ac
 
 Il peut prendre la forme d'une participation au financement :
 a.
+b.
+c.
+d.
 
 d'activités favorisant l'instruction et la socialisation (notamment inscription dans des clubs sportifs, colonies de
 vacances, appui scolaire) ;
-b. de la prise en charge de jour ;
-c. d'une aide familiale relevant d'un organisme reconnu ;
-d. de l'acquisition de matériel permettant d'assurer la sécurité du mineur.
+de la prise en charge de jour ;
+d'une aide familiale relevant d'un organisme reconnu ;
+de l'acquisition de matériel permettant d'assurer la sécurité du mineur.
+
 3
+
 Sur la base du barème édicté par le SPJ et selon l'importance du soutien financier, le SPJ tient compte de la situation
 financière des parents et des éventuelles autres aides dont ceux-ci peuvent bénéficier. Les parents lui fournissent tous les
 documents nécessaires à l'évaluation de leur capacité financière.
@@ -380,11 +407,18 @@ Emoluments
 1
 Les émoluments perçus pour les mandats d'évaluation dans le cadre des procédures en divorce sont fixés dans le
 règlement fixant les émoluments en matière administrative A.
+
+Protection et aide à la jeunesse
+
 Art. 24
+
+850.41.1
 
 Curatelle de surveillance des relations personnelles
 a) principe, durée
+
 1
+
 Lorsque l'autorité judiciaire ou tutélaire confie au SPJ un mandat de curatelle de surveillance des relations personnelles au
 sens de l'article 308, alinéa 2 CC A, ce dernier a pour tâche d'aider les parents à organiser et planifier l'exercice du droit de
 visite.
@@ -393,30 +427,33 @@ visite.
 L'autorité judiciaire ou tutélaire précise au préalable l'étendue du droit de visite ainsi que le but et la durée du mandat
 confié au SPJ.
 3
-4
 
 La surveillance personnelle physique du droit de visite est exclue du mandat de curatelle de surveillance confié au SPJ.
 
+4
+
 Le mandat confié au SPJ n'excède pas une année. Toutefois, à titre exceptionnel et après évaluation des circonstances
 particulières ayant conduit à l'attribution du mandat, le SPJ peut proposer à l'autorité judiciaire ou tutélaire de le prolonger.
-
-Protection et aide à la jeunesse
-
-850.41.1
+Art. 25
 
 b) Critère de disponibilité
-Art. 25
+
 1
+
 Le SPJ ne peut accepter en moyenne qu'un mandat de curatelle de surveillance des relations personnelles par collaborateur
 travaillant à temps plein.
 2
 
 Lorsqu'il n'a momentanément plus les disponibilités nécessaires, il en avertit préventivement les autorités judiciaires ou
 tutélaires.
-c) Emoluments
 Art. 26
+
+c) Emoluments
+
 1
+
 L'autorité judiciaire ou tutélaire fixe la répartition du paiement de l'émolument entre les parents.
+
 2
 
 Les émoluments par mandat annuel sont fixés dans le règlement fixant les émoluments en matière administrative A.
@@ -469,17 +506,26 @@ Art. 27c 2
 Une institution au bénéfice d'un contrat de prestations peut refuser d'accueillir un mineur en invoquant l'une des
 conditions suivantes :
 a.
+b.
+
+c.
 
 elle n'a pas de place disponible ; une place qui fait l'objet d'une admission en cours n'étant pas considérée
 comme disponible;
-b. la place disponible et les prestations éducatives ou thérapeutiques offertes par l'institution, conformément au
+la place disponible et les prestations éducatives ou thérapeutiques offertes par l'institution, conformément au
 contrat de prestations, ne sont pas en adéquation avec le profil du mineur et les prestations recherchées par le
 SPJ ;
-c. l'équilibre et la dynamique internes de l'institution visant à permettre une prise en charge appropriée des
+l'équilibre et la dynamique internes de l'institution visant à permettre une prise en charge appropriée des
 mineurs confiés seraient gravement mis en danger par l'accueil sollicité ; sont à prendre en considération en
+
+850.41.1
+
+RLprotection des mineurs
+
 particulier la composition et les caractéristiques du groupe dans lequel l'intégration est prévue ainsi que la
 dynamique de l'équipe éducative en regard des circonstances au moment de la demande de placement.
 2
+
 Si le SPJ estime qu'aucune des trois conditions de l'alinéa 1 n'est vérifiée, il informe l'institution de son intention d'obliger
 celle-ci à accueillir le mineur, conformément à l'article 25c de la loi. La procédure prévue dans le contrat de prestations est
 réservée.
@@ -496,11 +542,6 @@ sa position par écrit au SPJ.
 
 Si une institution refuse régulièrement d'accueillir des mineurs en se basant sur l'article 27c, chiffre 3, le SPJ peut
 convoquer l'institution pour discuter de la situation et, le cas échéant, revoir les clauses du contrat de prestations.
-
-850.41.1
-
-RLprotection des mineurs
-
 Art. 27e
 Mesures d'accompagnement 2
 1
@@ -538,11 +579,9 @@ particulières, notamment en cas de difficultés répétées dans la mise en oeu
 ou l'impossibilité récurrrente de trouver une place pour un certain type de placement.
 
 Chapitre III
-
-Procédures d'intervention
-
 SECTION I
 
+Procédures d'intervention
 GÉNÉRALITÉS
 
 Art. 28
@@ -571,6 +610,11 @@ Conseil 2
 Toute personne visée par l'article 26 de la loi Apeut s'adresser au SPJ lorsqu'elle estime être confrontée à une situation de
 mise en danger du mineur dans son développement, notamment en cas de doute sur la démarche à entreprendre ou sur la
 nécessité de signaler.
+
+Protection et aide à la jeunesse
+
+850.41.1
+
 2
 
 …
@@ -599,22 +643,17 @@ situation, notamment auprès des professionnels concernés par la situation du m
 Si les conditions d'intervention au sens de l'article 13 de la loi Asont remplies, le SPJ propose aux parents ou au
 représentant légal et au mineur capable de discernement une action socio-éducative conforme à la loi, le cas échéant en
 recourant aux prestations relevant du dispositif de prévention secondaire, nécessaires à la protection du mineur concerné.
-
-Protection et aide à la jeunesse
-
-850.41.1
-
 3
 
 Si les conditions d'intervention ne sont pas remplies, le SPJ peut orienter les parents ou le représentant légal et le mineur
 capable de discernement vers toute prestation utile, notamment de prévention secondaire.
 
 SECTION III
-Sous-section I
 
 SIGNALEMENT
-Procédure générale
 
+Sous-section I
+Procédure générale
 Art. 31
 Modalités
 1
@@ -640,9 +679,7 @@ tenue secrète.
 Les exigences d'une enquête pénale sont réservées.
 
 Sous-section II
-
 Obligation de signaler
-
 Art. 33
 Situations visées par l'obligation de signaler
 1
@@ -673,7 +710,11 @@ d'une personne désignée par lui.
 
 En cas de désaccord sur la nécessité de signaler au SPJ entre le signalant et le directeur, ce dernier saisit le SPJ pour un
 conseil au sens de l'article 29.
+
+850.41.1
 3
+
+RLprotection des mineurs
 
 Les médecins indépendants peuvent transmettre leur signalement par l'intermédiaire du médecin cantonal.
 
@@ -709,11 +750,6 @@ Le chef du SPJ ou les personnes qu'il désigne renonce à informer les parents d
 lorsque cette communication est susceptible d'entraîner un risque important et immédiat de récidive ou compromettre
 l'action judiciaire pénale (préservation des preuves - altération du témoignage de l'enfant). Il en indique les motifs dans la
 dénonciation à l'attention de l'autorité pénale.
-
-850.41.1
-
-RLprotection des mineurs
-
 Art. 38
 Voies de fait
 1
@@ -745,10 +781,11 @@ Le chef du SPJ peut déléguer les compétences qui lui incombent en vertu de l'
 des fonctions dirigeantes au SPJ.
 
 TITRE III
+Art. 41
 
 PLACEMENT D'ENFANTS HORS DU MILIEU FAMILIAL
 
-Art. 41 2
+2
 
 …
 
@@ -776,7 +813,12 @@ Contenu et conditions de recevabilité de la demande
 1
 Les parents nourriciers adressent leur demande d'autorisation générale par écrit au SPJ et indiquent leur identité et
 profession, le nombre et l'âge des enfants vivant dans leur ménage.
+
+Protection et aide à la jeunesse
+
 2
+
+850.41.1
 
 De plus, les parents nourriciers doivent démontrer :
 a. résider ou être domiciliés dans le Canton de Vaud;
@@ -794,25 +836,27 @@ l'autorisation générale, en y joignant notamment les documents suivants :
 a.
 b.
 
+c.
+
+d.
+e.
+
 un extrait de leur casier judiciaire ;
 l'autorisation écrite donnée par les parents nourriciers et chaque personne vivant dans leur ménage, au chef du
 SPJ de requérir auprès du Commandant de la police cantonale ou de l'autorité compétente l'éventuel dossier de
 police déjà existant les concernant ;
-c. un certificat médical émanant de leur médecin-traitant ou un formulaire de déclaration de santé, attestant
+un certificat médical émanant de leur médecin-traitant ou un formulaire de déclaration de santé, attestant
 qu'eux-mêmes et chaque personne vivant dans leur ménage ne souffrent d'aucune affection physique ou
 psychique pouvant constituer des conditions défavorables à l'accueil de l'enfant ;
-d. une déclaration écrite par laquelle ils confirment que le projet d'accueillir un enfant en vue d'hébergement est
+une déclaration écrite par laquelle ils confirment que le projet d'accueillir un enfant en vue d'hébergement est
 partagé par toutes les personnes majeures et capables de discernement vivant dans leur ménage ;
-e. une attestation ou diplôme démontrant que l'un des parents est au bénéfice de la formation visée à l'article 35 de
+une attestation ou diplôme démontrant que l'un des parents est au bénéfice de la formation visée à l'article 35 de
 la loi Apour l'accueil familial renforcé d'enfants à difficultés particulières.
+
 2
+
 Le SPJ peut requérir d'autres documents s'il le juge nécessaire à l'examen de l'accomplissement des conditions posées par
 l'OPEE B.
-
-Protection et aide à la jeunesse
-
-850.41.1
-
 Art. 45
 Réserves médicales
 1
@@ -861,6 +905,11 @@ sont autorisés à accueillir.
 
 L'autorisation générale détermine dans quelle mesure les parents nourriciers sont astreints à suivre la formation de base et
 continue prévue à l'article 59 ci-dessous.
+
+850.41.1
+
+RLprotection des mineurs
+
 Art. 50
 Caducité
 1
@@ -891,18 +940,15 @@ Modalités 2
 1
 L'autorisation est donnée oralement au plus tard au moment du placement de l'enfant et confirmée par écrit dans un délai
 d'un mois. La confirmation écrite est accompagnée de la convention d'accueil, règlant notamment les questions financières.
-
-850.41.1
-
-RLprotection des mineurs
-
 Art. 53 2
 
 …
 
-Art. 54 2
+2
 
 …
+
+Art. 54
 
 SECTION III
 
@@ -948,7 +994,36 @@ DISPOSITIONS GÉNÉRALES
 
 Art. 58
 Convention 2
+1
+Le SPJ passe avec les parents nourriciers et pour chaque enfant qu'il place une convention définissant les modalités de
+leur collaboration, notamment :
+a.
+b.
+c.
+d.
+e.
+f.
+
+l'étendue des liens, le cas échéant, que peut entretenir l'enfant avec ses parents ;
+les droits et devoirs des parents nourriciers, respectivement des parents ou du représentant légal, à l'égard de
+l'enfant ;
+les prestations fournies par le SPJ, respectivement les parents nourriciers, en faveur de l'enfant ;
+le montant des indemnités versées aux parents nourriciers pour la prise en charge de l'enfant et les frais qu'il
+couvre ;
+le montant de la rémunération versée pour l'accueil familial renforcé d'un enfant à difficultés particulières en
+sus de celui mentionné à la lettre d ;
+...
+
+Protection et aide à la jeunesse
+
+g.
+
+850.41.1
+
+les conditions de révision de la convention.
+
 2
+
 Une telle convention est également passée avec les familles d'accueil dont l'activité n'est pas soumise à autorisation mais
 qui constituent un partenaire reconnu au sens de l'article 34, alinéa 2 de la loi A, en particulier celles qui n'accueillent des
 enfants que le week-end.
@@ -994,20 +1069,14 @@ Montant forfaitaire pour l'accueil familial renforcé 2
 1
 Le SPJ verse pour l'accueil familial renforcé d'un enfant à difficultés particulières un montant forfaitaire mensuel en sus
 de l'indemnisation ordinaire et des indemnités ponctuelles ou extraordinaires.
-
-Protection et aide à la jeunesse
 2
-
-850.41.1
 
 Il édicte un barème fixant ce montant.
 
 Chapitre II
-
-Placement en vue d'adoption
-
 SECTION I
 
+Placement en vue d'adoption
 CONDITIONS ET MODALITÉS D'OCTROI DE L'AUTORISATION PROVISOIRE D'ACCUEILLIR UN ENFANT
 EN VUE D'ADOPTION
 
@@ -1020,6 +1089,11 @@ a. domiciliés dans le Canton de Vaud ou y avoir leur résidence habituelle au s
 sur la protection des enfants et la coopération en matière d'adoption internationale (ci-après : LF-CLaH) A;
 b. mariés depuis 4 ans au moins ou âgés de 34 ans révolus, s'ils souhaitent adopter conjointement;
 c. d'au moins seize ans plus âgé que l'enfant à adopter, s'il est déjà connu.
+
+850.41.1
+
+RLprotection des mineurs
+
 Art. 64
 Dossier de candidature du futur parent adoptif
 1
@@ -1082,10 +1156,7 @@ conditions sont parvenus à sa connaissance.
 
 Le SPJ peut requérir à nouveau la production de l'intégralité des documents mentionnés à l'article 64.
 
-850.41.1
 3
-
-RLprotection des mineurs
 
 L'article 65 est applicable.
 
@@ -1095,6 +1166,11 @@ Enquête en vue du prononcé d'adoption
 Les dispositions du présent règlement sur l'évaluation en vue de l'octroi d'une autorisation d'accueil d'un enfant en vue de
 son adoption sont applicables, par analogie et dans la mesure du nécessaire, à l'enquête effectuée sur demande de l'autorité
 compétente et visant à déterminer si les conditions de l'article 268 a CC Asont remplies.
+
+Protection et aide à la jeunesse
+
+850.41.1
+
 2
 
 Dans les cas où le SPJ a octroyé une autorisation d'accueil au sens de l'article 11 g OPEE B, il peut renoncer à requérir des
@@ -1116,17 +1192,25 @@ Art. 70
 
 Autorisation provisoire
 a) ultimes documents nécessaires
+
 1
+
 Les futurs parents adoptifs doivent fournir les ultimes renseignements et documents nécessaires à la délivrance de
 l'autorisation provisoire au plus tard une année après l'émission du rapport. A défaut, le SPJ examine s'il y a lieu de
 procéder à un complément d'évaluation et d'établir un nouveau rapport.
-b) validité
 Art. 71
 1
+
+b) validité
+
 La validité de l'autorisation provisoire est limitée à deux ans dès son émission.
-c) charges et conditions
+
 Art. 72
+
+c) charges et conditions
+
 1
+
 L'autorisation provisoire n'est valable que pour le nombre d'enfants et le pays indiqué par les futurs parents adoptifs
 conformément à l'article 11g, alinéa 2 OPEE A, et que pour un ou des enfants dont le profil correspond à celui décrit par les
 futurs parents adoptifs.
@@ -1180,11 +1264,6 @@ et des besoins spécifiques d'un enfant adopté.
 
 Le SPJ définit le contenu, les modalités d'organisation du cours et le montant des frais d'inscription. Il peut en déléguer
 l'organisation à des organismes publics ou privés.
-
-Protection et aide à la jeunesse
-
-850.41.1
-
 3
 
 Les cours doivent être dispensés par des personnes au bénéfice d'un diplôme ou d'une expérience professionnelle dans le
@@ -1193,6 +1272,11 @@ Art. 77
 Dossiers / archives
 1
 Le SPJ veille à la conservation des dossiers d'adoption qu'il constitue.
+
+850.41.1
+
+RLprotection des mineurs
+
 Art. 78
 Emoluments 2
 1
@@ -1276,16 +1360,16 @@ Renouvellement 2
 1
 Si l'exploitant souhaite le renouvellement de l'autorisation parvenue à son échéance, sa demande est accompagnée de
 toutes les informations et tous les documents mentionnés à l'article 81 ci-dessus et à l'article 14 OPEE A.
-
-850.41.1
-
-RLprotection des mineurs
-
 2
 
 Si la cause du renouvellement est le changement de directeur, la demande de renouvellement est accompagnée des
 documents mentionnés à l'article 82 ci-dessus.
+
+Protection et aide à la jeunesse
+
 3
+
+850.41.1
 
 Le SPJ peut requérir d'autres informations ou pièces justificatives s'il le juge nécessaire.
 
@@ -1364,8 +1448,6 @@ b.
 c.
 d.
 
-2
-
 prix de pension, le montant destiné à couvrir notamment le gîte, le couvert, le blanchissage et les activités
 organisées par l'institution où le mineur est placé ;
 budget personnel, le montant destiné à couvrir les besoins personnels du mineur placé tels que notamment
@@ -1375,11 +1457,12 @@ frais liés à la mesure de protection, les frais liés, dans le cadre du placem
 frais de santé, le montant destiné à couvrire la prise en charge de la prime d'assurance-maladie et des frais
 médicaux et pharmaceutiques.
 
-Ces montants font l'objet d'un barème édicté par le SPJ.
-
-Protection et aide à la jeunesse
-
 850.41.1
+2
+
+RLprotection des mineurs
+
+Ces montants font l'objet d'un barème édicté par le SPJ.
 
 Art. 92
 Frais de placement du jeune adulte
@@ -1395,25 +1478,22 @@ vertu des législations fédérales, cantonales ou communales
 La participation financière du SPJ est subsidiaire et, le cas échéant, complémentaire.
 
 Art. 93
-Revenu
+Revenu 3
 1
-Les revenus pris en compte pour la fixation de la contribution d'entretien due par les parents du mineur placé
-comprennent :
-a.
-
-le revenu net provenant d'une activité lucrative dépendante, y compris notamment les allocations familiales, les
-revenus accessoires, les indemnités pour prestations spéciales, les primes, les gratifications, les pourboires et
-les autres avantages appréciables en argent ;
-b. le revenu net provenant d'une activité lucrative indépendante, déterminé conformément aux articles 21,
-22 et 23 de la loi sur les impôts directs cantonaux (LID) ;
-c. le rendement de la fortune mobilière et immobilière au sens des articles 24 et 25 LID ;
-d. les autres revenus au sens de l'article 27 LID, à l'exception de ceux mentionnés à la lettre b s'il s'agit d'un
-versement unique, et aux lettres d, e et f de cette disposition.
+Le calcul du revenu déterminant permettant de fixer la contribution due par les parents du mineur placé se fait selon les
+principes prévus à l’article 18 alinéa 4 de la loi A.
 2
+
 Ne sont pas prises en compte dans le revenu au sens de la présente disposition les rentes complémentaires pour enfants
 versées par des assurances sociales et institutions de prévoyance professionnelle ainsi que les contributions dues par un
 parent, en vertu d'un jugement de divorce, de séparation ou d'une convention alimentaire ratifiée par le juge, pour autant
 que l'Etat soit valablement subrogé dans le droit des parents ou des enfants et qu'il les perçoive lui-même.
+3
+
+En présence d’une situation financière réelle s’écartant de la dernière taxation définitive disponible ou des déclarations
+précédentes du requérant, le SPJ se fonde sur cette situation et calcule le revenu déterminant sur la base des pièces
+justificatives, conformément à l’article 6 du règlement d’application de la loi sur l’harmonisation et la coordination de
+l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises B.
 Art. 94
 Participation du conjoint (parâtre ou marâtre) ou du partenaire enregistré 1
 1
@@ -1450,24 +1530,24 @@ b. les frais d'orthodontie, de dentiste ou de traitement médicaux ou thérapies
 sont pas pris en charge par l'assurance maladie;
 c. les frais de transport occasionnés par l'exercice du droit aux relations personnelles.
 Art. 97
-Charges non prises en compte
+Charges non prises en compte 3
 1
 L'enfant vivant dans le ménage et qui perçoit un revenu dans le cadre de l'exercice d'une activité lucrative ou d'une
 formation lui permettant de subvenir intégralement à son entretien ne peut pas être pris en compte dans la détermination des
 charges du ménage.
 2
 
-Le SPJ édicte un barème déterminant la prise en compte dans les charges du ménage des enfants visés à l'alinéa 1, mais
-dont le revenu ne permet pas de couvrir tout l'entretien au sens de l'article 93, alinéa 1, lettres a et b du présent règlement.
+Le SPJ édicte un barème déterminant la prise en compte dans les charges du ménage des enfants ou jeunes adultes visés à
+l’alinéa 1, mais dont le revenu ne permet pas de couvrir tout l’entretien.
+
+Protection et aide à la jeunesse
+
+850.41.1
+
 3
 
 Il n'est pas non plus tenu compte des dettes qui ne constituent pas des charges au sens des articles 95 et 96 du présent
 règlement.
-
-850.41.1
-
-RLprotection des mineurs
-
 4
 
 Toutefois, il pourra être tenu compte des dettes en paiement d'arriérés de loyer si leur remboursement a fait l'objet d'une
@@ -1520,13 +1600,15 @@ Art. 102 2
 
 …
 
-Art. 103 2
+2
 
 …
 
 Art. 104 2
 
 …
+
+Art. 103
 
 Chapitre II
 Art. 105 2
@@ -1559,22 +1641,19 @@ Produit de la fortune
 1
 Les revenus provenant de la fortune d'une institution ou de celle des personnes morales dont elle dépend juridiquement ou
 économiquement, font partie des ressources propres de l'institution.
+
+850.41.1
+
+RLprotection des mineurs
+
 Art. 108
 Collaboration intercantonale
 1
 Le SPJ est l'office cantonal de liaison au sens de l'article 10 de la Convention intercantonale relative aux institutions
 sociales.
 
-Protection et aide à la jeunesse
-
 Chapitre III
-
-Modalités de financement
-
 SECTION I
-
-... 2
-
 Art. 109 2
 
 …
@@ -1583,7 +1662,7 @@ Art. 110 2
 
 …
 
-Art. 111 2
+2
 
 …
 
@@ -1595,6 +1674,8 @@ Art. 113 2
 
 …
 
+Art. 111
+
 SECTION II
 
 FINANCEMENT DES INSTITUTIONS OFFRANT DES PRESTATIONS RÉPONDANT AUX BESOINS DE LA
@@ -1604,33 +1685,40 @@ Art. 114 2
 
 …
 
-Art. 115 2
+2
 
 …
+
+Art. 115
+
+Critères quantitatifs et qualitatifs 2
 
 Art. 116
 1
 …
-
-Critères quantitatifs et qualitatifs 2
-
 2
 
-850.41.1
-
 Sont notamment des critères quantitatifs au sens de l'article 58d de la loi A :
+a.
+b.
+c.
+d.
 
-a. le nombre minimum et maximum de places autorisées ;
-b. le nombre minimum et maximum de journées de prise en charge par enfant ;
-c. le taux d'occupation par type de structure ;
-d. la capacité d'accueil d'urgence.
 3
+
+Modalités de financement
+... 2
+
+le nombre minimum et maximum de places autorisées ;
+le nombre minimum et maximum de journées de prise en charge par enfant ;
+le taux d'occupation par type de structure ;
+la capacité d'accueil d'urgence.
+
 Sont notamment des critères qualitatifs au sens de l'article 58d de la loi :
 a.
 b.
 c.
 d.
-e.
 
 la garantie des prestations socio-éducatives ;
 la garantie des prestations pédago-thérapeutiques, le cas échéant ;
@@ -1639,13 +1727,16 @@ le taux d'encadrement par du personnel au bénéfice d'une formation reconnue pa
 cadres de références ;
 les actions engagées pour développer l'autonomie, la responsabilité et la capacité socio-éducative des familles.
 
+e.
 Art. 117 2
 
 …
 
-Art. 118 2
+2
 
 …
+
+Art. 118
 
 Art. 118a 1, 2 …
 Art. 118b 1, 2 …
@@ -1667,17 +1758,11 @@ organismes relevant de la politique de prévention primaire ou secondaire ou de 
 
 Les subventions ainsi octroyées font l'objet d'une décision du SPJ.
 
-Art. 120
-Calcul des subventions octroyées par décision du SPJ 2
-1
-Les critères de calcul des subventions octroyées sur décision du SPJ font l'objet d'une directive édictée par ce dernier.
-2
+Protection et aide à la jeunesse
 
-L'article 116 est applicable aux subventions octroyées sur décision du SPJ.
+Art. 120 2
 
-850.41.1
-
-RLprotection des mineurs
+…
 
 ... 2
 
@@ -1686,9 +1771,11 @@ Art. 121 2
 
 …
 
-Art. 122 2
+2
 
 …
+
+Art. 122
 
 ... 2
 
@@ -1697,15 +1784,21 @@ Art. 123 2
 
 …
 
-Art. 124 2
+Art. 124
+
+2
 
 …
 
-Art. 125 2
+Art. 125
+
+2
 
 …
 
 TITRE VI
+
+850.41.1
 
 DISPOSITIONS FINALES
 
@@ -1715,12 +1808,12 @@ Entrée en vigueur
 Le Département de la formation et de la jeunesse est chargé de l'exécution du présent règlement qui entre en vigueur le
 1er février 2005.
 
+en vigueur
+Etat au 01.01.2013
+
 Tableau des modifications ( RLProMin )
 
 850.41.1
-
-en vigueur
-Etat au 01.01.2013
 
 Règlement d'application de la loi du 4 mai 2004 sur la protection des
 mineurs (RLProMin)
@@ -1747,14 +1840,52 @@ bloc le 21.03.2007
 Actes liés
 Art.
 91
-94
-118a
-118b
-118c
 
 Alinéa(s)
 1
+
+94
+
 t,1
+
+Etat
+Modification
+
+historique
+
+Modification
+
+historique
+
+118a
+
+Introduction
+
+historique
+
+118b
+
+Introduction
+
+historique
+
+118c
+
+Introduction
+
+historique
+
+118d
+
+Introduction
+
+historique
+
+118e
+
+Introduction
+
+historique
 
 850.41.1-02
 
@@ -1762,20 +1893,7 @@ En vigueur le
 
 modif. en
 
-Etat
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-
 (RA/FAO 21.01.2011)
-
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2011
 
@@ -1786,253 +1904,560 @@ Actes liés
 Art.
 Alinéa(s)
 T2bis, C1bis
-T2bis, C3bis,
-S2bis
-T5, C1
-T5, C3, S1
-T5, C3, S4
-T5, C3, S5
-1
-3
-2
-3
-t,1,3
-5
-4
-5
-1-3
-6
-1 d,g
-7
-2
-9
-2,3
-10
-11
-12
-12a
-12b
-12c
-13
-1
-14
-1-3
-20
-27a
-27b
-27c
-27d
-27e
-27f
-27g
-1,3
-28
-2
-29
-30a
-34
-37
-39
-39
-41
-42
-
-2
-4
-1,3
-2
-1
 
 En vigueur le
 
 Etat
 Introduction
+
+historique
+
+T2bis, C3bis,
+S2bis
+T5, C1
+
 Introduction
 
 historique
-historique
 
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
 Abrogation
 
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+T5, C3, S1
+
+Abrogation
+
 historique
 
-Introduction
-Introduction
-Modification
-Modification
+T5, C3, S4
+
 Abrogation
+
+historique
+
+T5, C3, S5
+
 Abrogation
+
+historique
+
+3
+
+1
+
 Modification
 
 historique
+
+3
+
+2
+
+Abrogation
+
 historique
+
+5
+
+t,1,3
+
+Modification
+
 historique
+
+5
+
+4
+
+Abrogation
+
 historique
+
+6
+
+1-3
+
+Modification
+
 historique
+
+7
+
+1 d,g
+
+Modification
+
 historique
+
+9
+
+2
+
+Abrogation
+
+historique
+
+10
+
+2,3
+
+Abrogation
+
+historique
+
+11
+
+Abrogation
+
+historique
+
+12
+
+Abrogation
+
+historique
+
+12a
+
+Introduction
+
+historique
+
+12b
+
+Introduction
+
+historique
+
+12c
+
+Introduction
+
+historique
+
+13
+
+Modification
+
+historique
+
+14
+
+1
+
+Modification
+
+historique
+
+20
+
+1-3
+
+Modification
+
+historique
+
+27a
+
+Introduction
+
+historique
+
+27b
+
+Introduction
+
+historique
+
+27c
+
+Introduction
+
+historique
+
+27d
+
+Introduction
+
+historique
+
+27e
+
+Introduction
+
+historique
+
+27f
+
+Introduction
+
+historique
+
+27g
+
+Introduction
+
+historique
+
+28
+
+1,3
+
+Modification
+
+historique
+
+29
+
+2
+
+Abrogation
+
+historique
+
+Introduction
+
+historique
+
+30a
+
+34
+
+2
+
+Introduction
+
+historique
+
+37
+
+4
+
+Modification
+
+historique
+
+39
+
+1,3
+
+Modification
+
+historique
+
+39
+
+2
+
+Abrogation
+
+historique
+
+Abrogation
+
+historique
+
+41
+42
+
+1
+
+Modification
+
 historique
 
 44
+
+1
+
+Modification
+
+historique
+
 47
-51
-52
-53
-54
-58
-58
-62
-65
-78
-79
-84
-85
-85
-91
-99
-100
-101
-102
-103
-104
-105
-109
-110
-111
-112
-113
-114
-115
-116
-117
-118
-118a
-118b
-118c
-118d
-118e
-119
-120
-121
-122
-123
-124
-125
 
-1
 3
+
+Modification
+
+historique
+
+51
+
 1bis
+
+Introduction
+
+historique
+
+52
+
 1
 
 Modification
-Modification
-Introduction
-Modification
+
+historique
+
+53
+
 Abrogation
+
+historique
+
+54
+
 Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
+
+historique
+
+58
 
 1e
+
+Modification
+
+historique
+
+58
+
 1f
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+62
+65
+
 1
+
+Modification
+
+historique
+
+78
+
 2a
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+79
+84
+
 1
+
+Modification
+
+historique
+
+85
+
 t,1
+
+Modification
+
+historique
+
+85
+
 2
+
+Introduction
+
+historique
+
+91
+
 1d
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+101
+
+Abrogation
+
+historique
+
+102
+
+Abrogation
+
+historique
+
+103
+
+Abrogation
+
+historique
+
+104
+
+Abrogation
+
+historique
+
+105
+
+Abrogation
+
+historique
+
+109
+
+Abrogation
+
+historique
+
+110
+
+Abrogation
+
+historique
+
+111
+
+Abrogation
+
+historique
+
+112
+
+Abrogation
+
+historique
+
+113
+
+Abrogation
+
+historique
+
+114
+
+Abrogation
+
+historique
+
+115
+
+Abrogation
+
+historique
+
+Abrogation
+
+historique
+
+117
+
+Abrogation
+
+historique
+
+118
+
+Abrogation
+
+historique
+
+118a
+
+Abrogation
+
+historique
+
+118b
+
+Abrogation
+
+historique
+
+118c
+
+Abrogation
+
+historique
+
+118d
+
+Abrogation
+
+historique
+
+118e
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+120
+
+Abrogation
+
+historique
+
+121
+
+Abrogation
+
+historique
+
+122
+
+Abrogation
+
+historique
+
+123
+
+Abrogation
+
+historique
+
+124
+
+Abrogation
+
+historique
+
+125
+
+Abrogation
+
+historique
+
+99
+100
+
+116
+
+119
+
 3
 
 1
@@ -2045,52 +2470,6 @@ modif. en
 
 (RA/FAO 19.06.2012)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
 ev le 01.01.2013
 
 (RA/FAO 19.06.2012)
@@ -2099,23 +2478,30 @@ bloc le 30.05.2012
 Actes liés
 Art.
 93
-93
-97
 
 Alinéa(s)
 1
-3
-2
+
+93
+97
 
 En vigueur le
 
 Etat
 Modification
-Introduction
-Modification
 
 historique
+
+3
+
+Introduction
+
 historique
+
+2
+
+Modification
+
 historique
 
 850.41.1
@@ -2129,68 +2515,69 @@ lien vers acte en vigueur
 Règlement d'application de la loi du 4 mai 2004 sur la protection des
 mineurs (RLProMin)
 du 02.02.2005
+
 Préambule
-Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+Comm. A : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
 vue d'adoption (RS 211.222.338)
 Comm. B : Ordonnance du 29.10.1986 sur les prestations de la Confédération dans le domaine de
 l’exécution des peines et des mesures (RS 341.1)
-Comm. C : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. C : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 1
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 5
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
-Comm. B : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
+Comm. B : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
 vue d'adoption (RS 211.222.338)
 
 Art. 6
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 12c
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 15
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 16
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 20
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 22
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 23
 
 lien vers article
 
-Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative ( RSV 172.55.1)
+Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative (RSV 172.55.1)
 
 Art. 24
 
@@ -2202,7 +2589,7 @@ Art. 26
 
 lien vers article
 
-Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative ( RSV 172.55.1)
+Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative (RSV 172.55.1)
 
 Art. 27
 
@@ -2214,43 +2601,43 @@ Art. 27a
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 27b
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 28
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 29
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 30a
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 31
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 33
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 38
 
@@ -2263,40 +2650,41 @@ Art. 39
 lien vers article
 
 Comm. A : Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( RSV 312.01)
+
 Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 40
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 42
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 44
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
-Comm. B : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
+Comm. B : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
 vue d'adoption (RS 211.222.338)
 
 Art. 46
 
 lien vers article
 
-Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+Comm. A : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
 vue d'adoption (RS 211.222.338)
 
 Art. 58
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 63
 
@@ -2311,7 +2699,7 @@ lien vers article
 
 Comm. A : Loi fédérale du 22.06.2001 relative à la Convention de La Haye sur l’adoption et aux mesures
 de protection de l’enfant en cas d’adoption internationale (RS 211.221.31)
-Comm. B : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+Comm. B : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
 vue d'adoption (RS 211.222.338)
 
 Art. 68
@@ -2319,14 +2707,14 @@ Art. 68
 lien vers article
 
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+Comm. B : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
 vue d'adoption (RS 211.222.338)
 
 Art. 72
 
 lien vers article
 
-Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+Comm. A : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
 vue d'adoption (RS 211.222.338)
 
 Art. 74
@@ -2340,43 +2728,43 @@ Art. 78
 
 lien vers article
 
-Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative ( RSV 172.55.1)
+Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative (RSV 172.55.1)
 
 Art. 80
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 81
 
 lien vers article
 
-Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+Comm. A : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
 vue d'adoption (RS 211.222.338)
 
 Art. 82
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
-Comm. B : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
+Comm. B : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
 vue d'adoption (RS 211.222.338)
 
 Art. 84
 
 lien vers article
 
-Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+Comm. A : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
 vue d'adoption (RS 211.222.338)
 
 Art. 85
 
 lien vers article
 
-Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+Comm. A : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
 vue d'adoption (RS 211.222.338)
-Comm. B : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. B : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 Comm. C : Loi fédérale du 05.10.1984 sur les prestations de la Confédération dans le domaine de
 l’exécution des peines et des mesures (RS 341)
 
@@ -2384,15 +2772,15 @@ Art. 91
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 93
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 Comm. B : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-d'aide à la formation et au logement cantonales vaudoises ( RSV 850.03)
+d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
 
 Art. 100
 
@@ -2404,7 +2792,7 @@ Art. 102
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 104
 
@@ -2417,4 +2805,4 @@ Art. 116
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
