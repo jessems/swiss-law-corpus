@@ -1,252 +1,264 @@
 ---
 jurisdiction: "GR"
 number: "548.310"
-title: "Ausführungsbestimmungen zum Gesetz über die Förderung der familienergänzenden Kinderbetreuung im Kanton Graubünden"
+title: "Verordnung über die Förderung der familienergänzenden Kinderbetreuung im Kanton Graubünden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/44147/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/245017/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8200"
 format: "pdf"
 ---
 
 548.310
 
-Ausführungsbestimmungen zum Gesetz über die
-Förderung der familienergänzenden Kinderbetreuung im Kanton Graubünden
-Gestützt auf Art. 10 des Gesetzes über die Förderung der familienergänzenden Kinderbetreuung vom 18. Mai 2003 1)
-von der Regierung erlassen am 11. November 2003
+Verordnung über die Förderung der familienergänzenden
+Kinderbetreuung im Kanton Graubünden
+Vom 15. Januar 2013 (Stand 1. Januar 2013)
 
-I.
-
-Allgemeine Bestimmungen
-
+Gestützt auf Art. 10 des Gesetzes über die Förderung der familienergänzenden Kinderbetreuung im Kanton Graubünden vom 18. Mai 20031)
+von der Regierung erlassen am 15. Januar 2013
 Art. 1
-1 2)
-In Kindertagesstätten werden Kinder während mindestens eines Begriffe
-Halb¬tages pro Woche betreut.
+Geltungsbereich
+1
+Diese Verordnung findet Anwendung auf die Angebote der familienergänzenden
+Kinderbetreuung.
 2
-In Tagespflege werden Kinder bei Tageseltern/Tagesmutter während des
-Tages oder über Nacht betreut.
-3
-Die Mittagsbetreuung beinhaltet die Betreuung von Kindern während der
-Mittagszeit durch anerkannte schulexterne Anbieter.
-Art. 2 3)
-Zuständiges Departement ist das Departement für Volkswirtschaft und Zuständiges
-Departement
-Soziales.
+Vom Geltungsbereich ausgenommen sind:
+a)
+Angebote im Rahmen der weiter gehenden Tagesstrukturen gemäss Schulgesetzgebung;
+b)
+die Betreuung während der Blockzeit gemäss Schulgesetzgebung.
+Art. 2
+Zuständigkeiten
+1
+Das Departement für Volkswirtschaft und Soziales ist zuständig für:
+a)
+die Anerkennung der Angebote samt Genehmigung der Tarife;
+b)
+die Festlegung der beitragsberechtigten Betreuungsplätze je Angebot;
+c)
+die Kürzung von Beiträgen.
+2
+Das Sozialamt ist zuständig für:
+a)
+die Beratung und Unterstützung der Gemeinden und Anbietenden, insbesondere bei der Angebotsplanung;
+b)
+die Koordination der Angebote;
+c)
+die Abrechnung und Auszahlung der Kantons- und Gemeindebeiträge;
+d)
+eine unterjährige Anpassung der beitragsberechtigten Betreuungsplätze im
+Rahmen des verfügbaren Kredites;
+e)
+die Festlegung des Kontenplans für die Berechnung der Normkosten.
 
-II.
+1)
 
-Aufgaben
+BR 548.300
 
-Art. 3
-Die Gemeinden reichen dem Kantonalen Sozialamt die Ergebnisse der Gemeinden
-Bedarfsplanung für das folgende Jahr bis am 31. Mai des Vorjahres ein.
-Art. 4
-Das Departement legt die beitragsberechtigten Betreuungsplätze pro Kanton
-1. Departement
-Angebot für das folgende Jahr bis am 31. Juli des Vorjahres fest.
-
-1) BR 548.300
-2) Fassung gemäss RB vom 3. Juli 2007: tritt am 1. Januar 2008 in Kraft.
-3) Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4298; am 1. Januar 2007 in
-
-Kraft getreten
-1.01.2008
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 548.310
-
-2. Sozialamt
-
-RABzG über die Förderung der familienergänzenden Kinderbetreuung
-
+Art. 3
+Begriffe
+1
+Die folgenden Angebote bedeuten:
+a)
+Kindertagesstätte: Kinder werden während mindestens eines Halbtages pro
+Woche betreut;
+b)
+Tagespflege: Kinder werden bei Tageseltern beziehungsweise einer Tagesmutter während des Tages oder über Nacht betreut;
+c)
+Mittagsbetreuung: Kinder werden während der Mittagszeit durch anerkannte
+Anbietende betreut.
+Art. 4
+Bedarfsfestlegung der Gemeinde
+1
+Die Gemeinde legt den Bedarf für das Folgejahr fest und meldet ihn jeweils bis
+31. August dem Sozialamt.
+2
+Der Bedarf richtet sich nach den im Vorjahr im Rahmen des festgelegten Bedarfs
+effektiv geleisteten Betreuungsstunden und nach der Entwicklung der Angebote.
+3
+Ein in einem Quartal nachträglich aufgekommener, durch die Gemeinde festgelegter Bedarf ist im Folgequartal zu melden.
 Art. 5
-Dem Kantonalen Sozialamt obliegt die Beratung und Unterstützung der
-Gemeinden sowie der Anbieter familienergänzender Kinderbetreuungsangebote, die Koordination der familienergänzenden Betreuungsangebote
-und die Abrechnung und Auszahlung der Kantons- und Gemeindebeiträge.
-
-III.
-Leistungseinheit
-
-Normkosten
-
-Festlegung von
-Normkosten und
-Beitragssatz
-
-Finanzierung
-
-Art. 6
+Leistungseinheit und Anrechnung
 1
 Eine Leistungseinheit umfasst eine Betreuungsstunde pro Kind.
 2
-Bei Kindertagesstätten und Tagespflege werden pro Platz höchstens 11
-Stunden pro Tag und 240 Tage pro Jahr angerechnet.
+Bei Kindertagesstätten und Tagespflege werden pro Platz und Tag höchstens elf
+Leistungseinheiten angerechnet.
 3
-Für die Mittagsbetreuung werden pro Platz höchstens 2.2 Stunden pro
-Tag und 240 Tage pro Jahr angerechnet.
-Art. 7
-1 1)
-Basis für die Berechnung der Normkosten bildet der von der
-Regierung vorgegebene Kontenplan.
-2 2)
-Nicht als Normkosten gelten:
-– Übriger Personalnebenaufwand
-– Lebensmittel und Getränke
-– Hauswirtschaftliche Fremdleistungen
-– Rückstellungen
-– Ausflüge / Besichtigungen / Lager
-– Aufwendungen Trägerschaft
-– Übriger Büro- und Verwaltungsaufwand
-– Auslagen für Betreute
-– Übriger Sachaufwand
-Art. 8
+Für die Mittagsbetreuung werden pro Platz und Tag höchstens 2,2 Leistungseinheiten angerechnet.
+Art. 6
+Normkosten und Beitragssatz
 1
-Die Normkosten und der vom Kanton zu entrichtende Beitragssatz werden von der Regierung bis 15. September des Vorjahres festgelegt. Vorbehalten bleibt die Genehmigung des erforderlichen Kredites durch den
-Grossen Rat.
+Die Höhe der Normkosten und des Beitragssatzes wird von der Regierung bis
+15. September des Vorjahres festgelegt. Vorbehalten bleibt die Genehmigung des erforderlichen Kredites durch den Grossen Rat.
 2
+Die Normkosten orientieren sich an den Aufwendungen der anerkannten Anbietenden aus den Vorjahren. Sie werden periodisch überprüft.
+3
 Die von der Regierung festgelegten Normkosten gelten für alle Angebote.
-
-1) Fassung gemäss RB vom 3. Juli 2007: tritt am 1. Januar 2008 in Kraft.
-2) Einfügung gemäss RB vom 3. Juli 2007: tritt am 1. Januar 2008 in Kraft.
+4
+Als Basis für die Berechnung der Normkosten dient der Kontenplan.
+Art. 7
+Wirtschaftliche Leistungsfähigkeit
+1
+Für die wirtschaftliche Leistungsfähigkeit der Erziehungsberechtigten ist das satzbestimmende steuerbare Einkommen zuzüglich zehn Prozent des satzbestimmenden
+steuerbaren Vermögens gemäss aktuellen Steuerdaten massgebend.
+2
+Das anrechenbare Einkommen von quellenbesteuerten Personen wird nach Artikel 99 des Steuergesetzes für den Kanton Graubünden vom 8. Juni 19862) berechnet.
+2)
 
 2
 
-1.01.2008
-
-RABzG über die Förderung der familienergänzenden Kinderbetreuung
+BR 720.000
 
 548.310
-
-Art. 9
-Die anerkannten Anbieter haben die Tarife für das Folgejahr dem Depar- Tarife
-tement jeweils bis 31. Oktober zur Genehmigung einzureichen.
-2
-... 1)
 3
-Der Entscheid betreffend die Genehmigung der Tarife erfolgt bis spätestens 15. Dezember.
+
+Konkubinatspaare sind für die Berechnung der wirtschaftlichen Leistungsfähigkeit
+als Einheit zu betrachten.
+4
+Entsprechen die verfügbaren Steuerdaten nicht der aktuellen wirtschaftlichen Leistungsfähigkeit, so wird das anrechenbare Einkommen aufgrund eines begründeten
+Antrages der Erziehungsberechtigten durch die Anbietenden nach pflichtgemässem
+Ermessen festgelegt.
+Art. 8
+Abrechnung
 1
+Die Anbietenden haben quartalsweise nach den Vorgaben des Sozialamts eine detaillierte Abrechnung zu erstellen. Auszuweisen sind insbesondere die den Erziehungsberechtigten verrechneten Leistungen pro Tag, aufgeschlüsselt nach Kind,
+Wohnsitzgemeinde, Angebotskategorie und Leistungseinheiten.
+2
+Die Abrechnung ist dem Sozialamt spätestens zehn Tage nach Ablauf des Quartals
+einzureichen. Bei Nichteinhalten dieser Frist können die Beiträge gekürzt werden.
+3
+Die Abrechnung des Kantons- und Gemeindebeitrags mit den Anbietenden erfolgt
+spätestens 30 Tage nach Ablauf des Quartals auf der Basis der effektiv geleisteten
+Betreuungsstunden. Die Anzahl abgerechneter Stunden darf die Anzahl der im Rahmen der beitragsberechtigen Betreuungsplätze festgelegten Betreuungsstunden nicht
+übersteigen.
+4
+Die Auszahlung des Beitrages der Wohnsitzgemeinde durch den Kanton erfolgt im
+Umfang des Kantonsbeitrages. Ist der Beitragssatz der Wohngemeinde höher als
+derjenige des Kantons, hat die Trägerschaft den entsprechenden Anteil bei der
+Wohnsitzgemeinde einzufordern.
+5
+Der Kanton stellt der Gemeinde jeweils bis 30. Juni eine Vorschusszahlung in der
+Höhe ihres voraussichtlichen Anteils für das laufende Jahr in Rechnung.
+Art. 9
+Anerkennungsgesuch
+1
+Dem Anerkennungsgesuch sind folgende Unterlagen beizulegen:
+a)
+Angaben über die Trägerschaft;
+b)
+Bedarfsplanung der Gemeinden;
+c)
+Nachweis über die Mitgliedschaft bei einer kantonalen Fachorganisation;
+d)
+Betreuungs- und Betriebskonzept;
+e)
+Kauf- oder Mietvertrag;
+f)
+Angaben über die Anzahl, Grösse und Ausstattung der Räumlichkeiten;
+g)
+Tarifordnung;
+h)
+Stellenplan und Qualifikation der Mitarbeitenden;
+i)
+Budget und Liquiditätsplanung;
+j)
+Auftrag an eine Revisionsstelle;
+k)
+Nachweis über einen ausreichenden Versicherungsschutz;
+
+3
+
+548.310
+l)
+
+Betriebsbewilligung gemäss Verordnung über die Aufnahme von Kindern zur
+Pflege und zur Adoption3) sowie gemäss Pflegekindergesetz4).
 
 Art. 10
+Befristung der Anerkennung
 1
-Für die wirtschaftliche Leistungsfähigkeit der Erziehungsberechtigten ist Wirtschaftliche
-das satzbestimmende steuerbare Einkommen zuzüglich 10 Prozent des Leistungsfähigkeit
-satzbestimmenden steuerbaren Vermögens gemäss den aktuell verfügbaren kantonalen Steuerdaten massgebend.
-2
-Das anrechenbare Einkommen von quellenbesteuerten Personen wird
-gemäss Artikel 99 des Steuergesetzes für den Kanton Graubünden berechnet.
-3
-Konkubinatspaare sind für die Berechnung der wirtschaftlichen Leistungsfähigkeit als Einheit zu betrachten.
-4
-Entsprechen die verfügbaren Steuerdaten nicht der aktuellen wirtschaftlichen Leistungsfähigkeit, so wird das anrechenbare Einkommen aufgrund
-eines begründeten Antrages der Erziehungsberechtigten durch den Anbieter nach pflichtgemässem Ermessen festgelegt.
+Die Anerkennung samt Genehmigung der Tarife wird für maximal vier Jahre erteilt.
 Art. 11
-Der Kanton leistet den Anbietern im Rahmen des bewilligten Kredites
-und der bewilligten Plätze Vorschusszahlungen bis zu 100 Prozent des
-voraussichtlichen Kantons- und Gemeindebeitrages für das laufende Jahr.
-2
-Die Vorschusszahlung erfolgt bis am 30. Juni.
-3
-Der Kanton stellt den Gemeinden auf den Zahlungstermin ihren Anteil
-an der Vorschusszahlung in Rechnung.
+Erneuerung der Anerkennung
 1
-
+Das Gesuch für eine Erneuerung der Anerkennung ist dem Sozialamt mindestens
+sechs Monate vor deren Ablauf einzureichen. Die seit der letzten Anerkennung eingetretenen Änderungen sind bekanntzugeben und durch aktuelle Unterlagen zu belegen.
 Art. 12
-1 2)
-Die Anbieter haben jährlich per 31. Dezember nach den Vorgaben des Abrechnung
-Sozialamtes eine detaillierte Abrechnung zu erstellen, welche die den Erziehungsberechtigten verrechneten Leistungen pro Tag, aufgeschlüsselt
-nach Kind, Wohnsitzgemeinde, Angebotskategorie und Leistungseinheiten, ausweist. Die Abrechnung ist bis spätestens 31. März des Folgejahres
-dem Kantonalen Sozialamt einzureichen.
-2
-Die Abrechnung des Kantonsbeitrages und die Restzahlung erfolgen im
-Rahmen der bewilligten Kredite und der bewilligten Betreuungsplätze bis
-1) Aufgehoben gemäss RB vom 3. Juli 2007: tritt am 1. Januar 2008 in Kraft.
-2) Fassung gemäss RB vom 3. Juli 2007: tritt am 1. Januar 2008 in Kraft.
-
-1.01.2008
-
-3
-
-548.310
-
-RABzG über die Förderung der familienergänzenden Kinderbetreuung
-spätestens 30. Juni des Folgejahres. Übersteigt die Vorschusszahlung den
-Kantons- und Gemeindebeitrag, hat der Anbieter die Differenz zurückzuerstatten.
-3
-Die Auszahlung des Beitrages der Wohnsitzgemeinde durch den Kanton
-erfolgt im Umfange des Kantonsbeitrages. Ist der Beitragssatz der Wohngemeinde höher als derjenige des Kantons, hat die Trägerschaft den entsprechenden Anteil bei der Wohnsitzgemeinde einzufordern.
-4
-Der Kanton stellt den Gemeinden auf den Zahlungstermin ihren Anteil
-an der Restzahlung in Rechnung.
-5
-Übersteigt die Vorschusszahlung den Kantons- und Gemeindebeitrag ist
-die Differenz zurückzuerstatten.
-
-IV.
-Unterlagen
-
-Dauer
-
-Erneuerung
-
-Anerkennung
-
+Gebühren
+1
+Für die Anerkennung und deren Erneuerung wird eine Gebühr von 250 bis 1000
+Franken erhoben.
 Art. 13
-Dem Anerkennungsgesuch sind folgende Unterlagen beizulegen:
-a) Angaben über die Trägerschaft;
-b) Bedarfsplanung der Gemeinden;
-c) Nachweis über die Mitgliedschaft bei einer kantonalen Fachorganisation;
-d) Betreuungs- und Betriebskonzept;
-e) Kauf- oder Mietvertrag;
-f) Angaben über die Anzahl, Grösse und Ausstattung der Räumlichkeiten;
-g) Tarifordnung;
-h) Stellenplan und Qualifikation der Mitarbeitenden;
-i) Budget und Liquiditätsplanung;
-j) Auftrag an eine Revisionsstelle;
-k) Nachweis über einen ausreichenden Versicherungsschutz;
-1)Betriebsbewilligung gemäss den bundesrechtlichen Bestimmungen
-l)
-der Verordnung über die Aufnahme von Kindern zur Pflege und zur
-Adoption sowie den kantonalen Bestimmungen des Pflegekindergesetzes.
+Übergangsbestimmung
+1
+Die Schlussabrechnung 2012 erfolgt bis spätestens 30. Juni 2013.
+2
+Die bestehenden Angebote werden bis zum Zeitpunkt der Inkraftsetzung des neuen
+Schulgesetzes über die vorliegenden Ausführungsbestimmungen finanziert.
 Art. 14
-Die Anerkennung wird für maximal drei Jahre ausgesprochen.
-Art. 15
-Das Gesuch für eine Erneuerung der Anerkennung ist dem Departement
-mindestens sechs Monate vor Ablauf einzureichen. Im Gesuch sind Ände-
+Aufhebung bisherigen Rechts, Inkrafttreten
+1
+Die Ausführungsbestimmungen zum Gesetz über die Förderung der familienergänzenden Kinderbetreuung im Kanton Graubünden vom 11. November 20035) werden
+aufgehoben.
+2
+Diese Verordnung tritt mit Ausnahme von Artikel 1 rückwirkend auf den 1. Januar
+2013 in Kraft.
+3
+Artikel 1 tritt am 1. August 2013 in Kraft.
 
-1) Fassung gemäss RB vom 3. Juli 2007: tritt am 1. Januar 2008 in Kraft.
+3)
+4)
+5)
 
 4
 
-1.01.2008
-
-RABzG über die Förderung der familienergänzenden Kinderbetreuung
+SR 211.222.338
+BR 219.050
+AGS 2003, KA 3606
 
 548.310
 
-rungen, die seit der Anerkennung eingetreten sind, bekannt zu geben und
-unter Beilage der aktualisierten Unterlagen zu belegen.
-Art. 16
-Für die Anerkennung und deren Erneuerung wird eine Gebühr von 250 bis Gebühren
-1 000 Franken erhoben.
+Änderungstabelle - Nach Beschluss
+Beschluss
+15.01.2013
 
-V.
+Inkrafttreten
+01.01.2013
 
-Schlussbestimmungen
+Element
+Erlass
 
-Art.
+Änderung
+Erstfassung
 
-17 1)
-
-Art. 18
-Diese Ausführungsbestimmungen treten am 15. November 2003 in Kraft.
-
-In-Kraft-Treten
-
-1) Aufgehoben gemäss RB vom 3. Juli 2007: tritt am 1. Januar 2008 in Kraft.
-
-1.01.2008
+AGS Fundstelle
+-
 
 5
+
+548.310
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+6
+
+Beschluss
+15.01.2013
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
