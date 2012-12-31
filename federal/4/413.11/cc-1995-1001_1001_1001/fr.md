@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1001_1001_1001"
 title: "Ordonnance du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale (ORM)"
 short: "ORM"
 lang: "fr"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1001_1001_1001/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1001_1001_1001-20070801-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1001_1001_1001/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1001_1001_1001-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de maturité gymnasiale
 413.11
 
 (ORM)
-du 15 février 1995 (Etat le 1er août 2007)
+du 15 février 1995 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 39, al. 2, de la loi fédérale du 4 octobre 19911
@@ -57,23 +57,26 @@ b.
 
 aux examens fédéraux des professions médicales conformément à l’ordonnance générale du 19 novembre 19803 concernant les examens fédéraux des
 professions médicales et aux examens fédéraux des chimistes en denrées
-alimentaires conformément à la loi fédérale du 9 octobre 1992 sur les denrées alimentaires4.
 
 RO 1995 1001
 1
 RS 414.110
 2
-RS 811.11
+[RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88.
+RO 2007 4031 art. 61]. Voir actuellement la loi du 23 juin 2006 sur les professions
+médicales (RS 811.11).
 3
-RS 811.112.1
-4
-RS 817.0
+[RO 1982 563, 1995 4367, 1996 208 art. 2 let. k, 1999 2643. RO 2008 6007 annexe 1
+ch. 1]. Voir actuellement l’O du 26 nov. 2008 concernant les examens LPMed (RS
+811.113.3).
 
 1
 
 413.11
 
 Ecole moyenne
+
+alimentaires conformément à la loi fédérale du 9 octobre 1992 sur les denrées alimentaires4.
 
 Section 2:
 
@@ -121,8 +124,11 @@ dont chaque langue est le vecteur.
 culturel où ils vivent, dans ses dimensions suisses et internationales, actuelles et
 historiques. Ils se préparent à y exercer leur responsabilité à l’égard d’eux-mêmes,
 d’autrui, de la société et de la nature.
+4
 
 2
+
+RS 817.0
 
 Certificats de maturité gymnasiale. Reconnaissance
 
@@ -299,7 +305,7 @@ Introduite par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août
 (RU 2007 3477).
 Introduite par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RU 2007 3477).
-Introduite par le ch. I de l’'O du 27 juin 2007, en vigueur depuis le 1er août 2007
+Introduite par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RU 2007 3477).
 Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RU 2007 3477).
@@ -579,12 +585,13 @@ de la Commission suisse de maturité pour les expériences pilotes;
 
 b.
 
-conjointement du Département fédéral de l’intérieur et du Comité de la
-CDIP pour les écoles suisses à l’étranger.
+conjointement du Département fédéral de l’économie, de la formation et de
+la recherche (DEFR)24 et du Comité de la CDIP pour les écoles suisses à
+l’étranger.
 
 Art. 20
 
-Certificat de maturité24
+Certificat de maturité25
 
 1 Le certificat de maturité comprend:
 
@@ -594,7 +601,7 @@ l’inscription «Confédération suisse» et le nom du canton;
 
 b.
 
-la mention «Certificat de maturité établi conformément à ...»;
+la mention «Certificat de maturité établi conformément à …»;
 
 c.
 
@@ -610,26 +617,26 @@ e.
 la période pendant laquelle le titulaire a fréquenté l’établissement qui délivre
 le certificat;
 
-f.25 les notes obtenues dans les disciplines de maturité;
-g.26 le titre du travail de maturité;
+f.26 les notes obtenues dans les disciplines de maturité;
+g.27 le titre du travail de maturité;
+h.
 
 23
 24
+
 25
 26
+27
 
 8
 
-h.
-
 le cas échéant, la mention «maturité bilingue» avec indication de la deuxième langue;
-
-i.
-
-les signatures des autorités cantonales et de la direction de l’école.
 
 Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RU 2007 3477).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RU 2007 3477).
 Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
@@ -639,7 +646,11 @@ Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1e
 
 Certificats de maturité gymnasiale. Reconnaissance
 
+i.
+
 413.11
+
+les signatures des autorités cantonales et de la direction de l’école.
 
 2 Les notes obtenues dans des disciplines prescrites par le canton ou d’autres disci-
 
@@ -651,7 +662,7 @@ Commission suisse de maturité
 
 Art. 21
 Les tâches et la composition de la Commission suisse de maturité sont réglées dans
-la Convention administrative du 16 janvier 1995/15 février 199527 passée entre le
+la Convention administrative du 16 janvier 1995/15 février 199528 passée entre le
 Conseil fédéral suisse et la Conférence suisse des directeurs de l’instruction publique.
 
 Section 5:
@@ -663,15 +674,14 @@ Art. 22
 Compétences
 
 1 Le canton concerné adresse les demandes à la Commission suisse de maturité.
-2 La Commission suisse de maturité donne son préavis au Département fédéral de
+2 La Commission suisse de maturité donne son préavis au DEFR qui décide.
 
-l’intérieur qui décide.
 Art. 23
 
 Recours
 
-Le gouvernement cantonal concerné peut recourir contre les décisions du Département fédéral de l’intérieur. La procédure est régie par les dispositions générales du
-droit de procédure administrative fédérale.
+Le gouvernement cantonal concerné peut recourir contre les décisions du DEFR. La
+procédure est régie par les dispositions générales du droit de procédure administrative fédérale.
 
 Section 6:
 
@@ -681,7 +691,7 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 22 mai 196828 sur la reconnaissance de certificats de maturité est
+L’ordonnance du 22 mai 196829 sur la reconnaissance de certificats de maturité est
 abrogée.
 Art. 25
 
@@ -690,8 +700,8 @@ Disposition transitoire
 Les reconnaissances accordées en vertu de l’ordonnance du 22 mai 1968 demeurent
 valables pendant huit ans à compter de l’entrée en vigueur de la présente ordonnance.
 
-27
 28
+29
 
 FF 1995 II 316
 [RO 1968 717, 1972 2899, 1973 92, 1974 196 art. 24 al. 2, 1982 2273, 1986 944 1964]
@@ -699,7 +709,7 @@ FF 1995 II 316
 9
 
 413.11
-Art. 25a29
+Art. 25a30
 
 Ecole moyenne
 
@@ -719,7 +729,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 1995.
 
-29
+30
 
 10
 

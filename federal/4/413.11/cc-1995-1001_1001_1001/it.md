@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1001_1001_1001"
 title: "Ordinanza del 15 febbraio 1995 concernente il riconoscimento degli attestati liceali di maturità (Ordinanza sulla maturità, ORM)"
 short: "ORM"
 lang: "it"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1001_1001_1001/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1001_1001_1001-20070801-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1001_1001_1001/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1001_1001_1001-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di maturità
 413.11
 
 (Ordinanza sulla maturità, ORM)
-del 15 febbraio 1995 (Stato 1° agosto 2007)
+del 15 febbraio 1995 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 39 capoverso 2 della legge federale del 4 ottobre 19911 sui PF;
@@ -59,9 +59,12 @@ RU 1995 1001
 1
 RS 414.110
 2
-RS 811.11. Ora: «LF del 19 dic. 1877 sulla libera circolazione del personale medico».
+[CS 4 295; RU 2000 III 1 1891, 2002 I 3 701, 2006 2197 all. n. 88. RU 2007 4031
+art. 61]. Vedi ora la LF del 23 giu. 2006 sulle professioni mediche universitarie
+(RS 811.11).
 3
-RS 811.112.1
+[RU 1982 563, 1995 4367, 1996 208 art. 2 lett. k, 1999 2643. RU 2008 6007 all. 1 n. 1].
+Vedi ora l'O del 26 nov. 2008 sugli esami LPMed (RS 811.113.3).
 4
 RS 817.0
 
@@ -125,7 +128,7 @@ il settore secondario I comporta un insegnamento a carattere preliceale.
 
 2
 
-Attestati di maturità – Riconoscimento
+Ordinanza sulla maturità
 
 413.11
 
@@ -282,7 +285,7 @@ d.
 applicazioni della matematica;
 
 dbis.14 informatica;
-e.
+
 7
 8
 9
@@ -294,25 +297,9 @@ e.
 
 4
 
-storia;
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
+e.
 
-Attestati di maturità – Riconoscimento
+storia;
 
 f.
 
@@ -321,6 +308,20 @@ geografia;
 g.
 
 filosofia;
+
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3477).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3477).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3477).
+Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3477).
+Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3477).
+Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3477).
+Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3477).
+Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3477).
+
+Ordinanza sulla maturità
 
 h.
 
@@ -371,12 +372,28 @@ Ripartizione percentuale delle materie16
 
 Il tempo complessivo consacrato all’insegnamento delle materie di maturità deve
 essere ripartito percentualmente nel modo seguente:17
+a.18 discipline fondamentali:
+1. lingue (lingua prima, seconda e terza lingua)
+2. matematica e scienze sperimentali
+(fisica, chimica e biologia)
+3. scienze umane (storia, geografia, introduzione
+all’economia e al diritto ed eventualmente filosofia)
+4. arti (arti visive e/o musica)
 
 15
 16
 17
+18
 
-Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+In per cento
+
+30–40
+25–35
+10–20
+5–10
+
+Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3477).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
 (RU 2007 3477).
 Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
 (RU 2007 3477).
@@ -387,23 +404,9 @@ Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 200
 
 413.11
 
-Scuole medie
-
-a.18 discipline fondamentali:
-1. lingue (lingua prima, seconda e terza lingua)
-2. matematica e scienze sperimentali
-(fisica, chimica e biologia)
-3. scienze umane (storia, geografia, introduzione
-all’economia e al diritto ed eventualmente filosofia)
-4. arti (arti visive e/o musica)
 b.
 
-In per cento
-
-30–40
-25–35
-10–20
-5–10
+Scuole medie
 
 opzioni: opzione specifica, opzione complementare e
 lavoro di maturità 15–25
@@ -434,11 +437,6 @@ Materie d’esame
 può essere completato da un esame orale.
 2 Si tratta delle materie seguenti:
 
-18
-19
-
-6
-
 a.
 
 la lingua prima;
@@ -459,16 +457,7 @@ e.
 
 un’altra materia secondo le disposizioni cantonali.
 
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-
-Attestati di maturità – Riconoscimento
-
 Art. 15
-
-413.11
 
 Note di maturità e valutazione del lavoro di maturità
 
@@ -482,11 +471,26 @@ b.
 
 nelle altre materie, sulla base dei risultati dell’ultimo anno d’insegnamento;
 
-c.20 per il lavoro di maturità, sulla base del processo di lavoro, del lavoro scritto
+c.20
+
+per il lavoro di maturità, sulla base del processo di lavoro, del lavoro scritto
 e della sua presentazione orale.
+
 2 Il lavoro di maturità è valutato in base alle prestazioni scritte e orali.
 
+19
+20
+
+6
+
+Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3477).
+Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3477).
+
+Ordinanza sulla maturità
+
 Art. 16
+
+413.11
 
 Criteri di riuscita
 
@@ -518,24 +522,6 @@ Menzione bilingue
 
 La menzione bilingue, attribuita da un Cantone secondo un proprio disciplinamento,
 può essere riconosciuta.
-
-20
-21
-22
-
-Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-
-7
-
-413.11
-
-Scuole medie
-
 Art. 1923
 
 Deroghe alle disposizioni della presente ordinanza
@@ -552,6 +538,11 @@ per le scuole svizzere all’estero se le deroghe sono dettate dal sistema scola
 
 2 Le deroghe sono autorizzate:
 
+21
+22
+23
+24
+
 a.
 
 per le esperienze pilota: dalla Commissione svizzera di maturità;
@@ -559,12 +550,28 @@ per le esperienze pilota: dalla Commissione svizzera di maturità;
 b.
 
 per le scuole svizzere all’estero: congiuntamente dal Dipartimento federale
-dell’interno e dal Comitato della Conferenza svizzera dei direttori cantonali
-della pubblica educazione.
+dell’economia, della formazione e della ricerca24 (DEFR) e dal Comitato
+della Conferenza svizzera dei direttori cantonali della pubblica educazione.
+
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3477).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3477).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3477).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+
+7
+
+413.11
+
+Scuole medie
 
 Art. 20
 
-Attestato di maturità24
+Attestato di maturità25
 
 1 L’attestato di maturità reca:
 
@@ -590,8 +597,8 @@ e.
 il periodo durante il quale il titolare ha frequentato la scuola che rilascia
 l’attestato;
 
-f.25 le note ottenute nelle materie di maturità;
-g.26 il titolo del lavoro di maturità;
+f.26 le note ottenute nelle materie di maturità;
+g.27 il titolo del lavoro di maturità;
 h.
 
 se è il caso, la menzione «maturità bilingue» con l’indicazione della seconda
@@ -605,30 +612,10 @@ le firme delle autorità cantonali e della direzione della scuola.
 
 rie prescritte nell’ambito cantonale o in altre materie seguite dall’allievo.
 
-23
-24
-25
-26
-
-8
-
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-
-Attestati di maturità – Riconoscimento
-
-413.11
-
 Sezione 4: Commissione svizzera di maturità
 Art. 21
 I compiti e la composizione della Commissione svizzera di maturità sono disciplinati
-dall’Accordo amministrativo del 16 gennaio 1995/15 febbraio 199527 tra il Consiglio
+dall’Accordo amministrativo del 16 gennaio 1995/15 febbraio 199528 tra il Consiglio
 federale svizzero e la Conferenza svizzera dei direttori cantonali della pubblica
 educazione.
 
@@ -640,30 +627,49 @@ Competenze
 1 Il Cantone interessato indirizza le domande di riconoscimento alla Commissione
 
 svizzera di maturità.
-2 In merito alle richieste decide il Dipartimento federale dell’interno, su proposta
+2 In merito alle richieste decide il DEFR, su proposta della Commissione svizzera di
 
-della Commissione svizzera di maturità.
+maturità.
+25
+26
+27
+28
+
+8
+
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3477).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3477).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3477).
+FF 1995 II 242
+
+Ordinanza sulla maturità
+
 Art. 23
+
+413.11
 
 Ricorsi
 
 Il Governo cantonale competente può interporre ricorso contro le decisioni del
-Dipartimento federale dell’interno. La procedura è retta dalle disposizioni generali
-relative alla giurisdizione amministrativa federale.
+DEFR. La procedura è retta dalle disposizioni generali relative alla giurisdizione
+amministrativa federale.
 
 Sezione 6: Disposizioni finali
 Art. 24
 
 Diritto previgente: abrogazione
 
-L’ordinanza del Consiglio federale del 22 maggio 196828 concernente il riconoscimento degli attestati di maturità è abrogata.
+L’ordinanza del Consiglio federale del 22 maggio 196829 concernente il riconoscimento degli attestati di maturità è abrogata.
 Art. 25
 
 Disposizione transitoria
 
 I riconoscimenti rilasciati giusta il diritto previgente rimangono validi per 8 anni a
 decorrere dall’entrata in vigore della presente ordinanza.
-Art. 25a29
+Art. 25a30
 
 Disposizioni transitorie della modifica del 27 giugno 2007
 
@@ -672,21 +678,6 @@ Disposizioni transitorie della modifica del 27 giugno 2007
 domande di riconoscimento presentate in base al diritto previgente prima
 dell’entrata in vigore della modifica del 27 giugno 2007 della presente ordinanza
 sono esaminate in base al diritto previgente.
-
-27
-28
-29
-
-FF 1995 II 242
-[RU 1968 713, 1972 2680, 1973 98, 1982 2273, 1986 944; RS 413.12 art. 24 cpv. 2]
-Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3477).
-
-9
-
-413.11
-
-Scuole medie
 
 2 Le formazioni, i cui diplomi sono riconosciuti in base al diritto previgente, devono
 
@@ -699,4 +690,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 1995.
 
+29
+30
+
+[RU 1968 713, 1972 2680, 1973 98, 1982 2273, 1986 944; RS 413.12 art. 24 cpv. 2]
+Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3477).
+
+9
+
+413.11
+
 10
+
+Scuole medie
