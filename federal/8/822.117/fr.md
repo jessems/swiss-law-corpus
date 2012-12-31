@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/412"
 title: "Ordonnance du 16 juin 2006 sur les émoluments relatifs à l'octroi des permis concernant la durée du travail prévus par la loi sur le travail (OEmol-LTr)"
 short: "OEmol-LTr"
 lang: "fr"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/412/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-412-20060801-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/412/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-412-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur les émoluments relatifs à l’octroi des permis concernant
 la durée du travail prévus par la loi sur le travail
 (OEmol-LTr)
-du 16 juin 2006 (Etat le 4 juillet 2006)
+du 16 juin 2006 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 49, al. 3, de la loi du 13 mars 1964 sur le travail1,
@@ -55,9 +55,9 @@ modifications, par permis, le temps consacré étant supérieur à 3 h
 50 fr.
 100 fr.
 
-3 Le Département fédéral de l’économie peut adapter le montant des émoluments au
+3 Le Département fédéral de l’économie, de la formation et de la recherche3 peut
 
-renchérissement.
+adapter le montant des émoluments au renchérissement.
 Art. 4
 
 Entrée en vigueur
@@ -69,6 +69,9 @@ RO 2006 2683
 RS 822.11
 2
 RS 172.041.1
+3
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 1
 
