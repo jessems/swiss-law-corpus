@@ -5,43 +5,42 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/247"
 title: "Ordonnance du DFJP du 19 mars 2006 sur les ensembles de mesurage et sur les instruments de mesure de liquides autres que l'eau (OILAE)"
 short: "OILAE"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/247/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-247-20110101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/247/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-247-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.212
 Ordonnance du DFJP
-sur les ensembles de mesurage de liquides autres que l’eau
-du 19 mars 2006 (Etat le 1er janvier 2011)
+sur les ensembles de mesurage et sur les instruments
+de mesure de liquides autres que l’eau1
+du 19 mars 2006 (Etat le 1er janvier 2013)
 
 Le Département fédéral de justice et police (DFJP),
-vu l’art. 9, al. 2, de la loi fédérale du 9 juin 1977 sur la métrologie1,
-vu les art. 5, al. 2, 7, al. 1, 11, al. 2, 24, al. 3, et 33 de l’ordonnance du
-15 février 2006 sur les instruments de mesure2 (ordonnance sur les instruments
-de mesure),
-vu l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté
-européenne relatif à la reconnaissance mutuelle en matière d’évaluations
-de la conformité3,
+vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 24, al. 3, et 33 de l’ordonnance du
+15 février 2006 sur les instruments de mesure (ordonnance sur les instruments
+de mesure)2,3
 arrête:
-Art. 1
+
+Art. 14
 
 Objet
 
 La présente ordonnance fixe:
 a.
 
-les exigences afférentes aux instruments de mesure de liquides autres que
-l’eau;
+les exigences afférentes aux ensembles de mesurage et aux instruments de
+mesure de liquides autres que l’eau;
 
 b.
 
-les procédures de mise sur le marché de ces instruments de mesure;
+les procédures de mise sur le marché de ces ensembles de mesurage et de ces
+instruments de mesure;
 
 c.
 
-les procédures destinées à maintenir la stabilité de mesure de ces instruments
-de mesure.
+les procédures destinées à maintenir la stabilité de mesure de ces ensembles
+de mesurage et de ces instruments de mesure.
 
 Art. 2
 
@@ -64,17 +63,22 @@ totale;
 
 RO 2006 1533
 1
-RS 941.20
+Nouvelle teneur selon le ch. I 7 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 2
 RS 941.210
 3
-RS 0.946.526.81
+Nouvelle teneur selon le ch. I 7 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+4
+Nouvelle teneur selon le ch. I 7 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 
 1
 
 941.212
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 b.
 
@@ -90,8 +94,7 @@ correction ou une conversion;
 
 d.
 
-dispositif de conversion: la partie du calculateur qui comprend des instruments de mesure associés et qui, en tenant compte des caractéristiques du
-liquide telles que la température ou la masse volumique mesurées à l’aide
+dispositif de conversion: la partie du calculateur qui comprend des instruments de mesure associés et qui, en tenant compte des caractéristiques du liquide telles que la température ou la masse volumique mesurées à l’aide
 d’instruments de mesure associés ou stockées dans une mémoire, convertit
 automatiquement:
 1. le volume du liquide mesuré aux conditions du mesurage en un volume
@@ -125,8 +128,9 @@ température
 
 c.
 
-masse volumique de
-référence des poids-étalons 8000 kg/m3.
+masse volumique de référence des poids-étalons
+
+8000 kg/m3.
 
 Art. 5
 
@@ -141,21 +145,21 @@ opérations de conversion.
 2 L’obligation de déclarer la quantité à 15 °C fixée à l’al. 1 ne s’applique pas lors de
 
 la vente de carburants aux consommateurs en quantités usuelles au moyen d’ensembles de mesurage routiers.
-
-2
-
-Ensembles de mesurage de liquides autres que l'eau
-
 Art. 6
-
-941.212
 
 Exigences essentielles
 
 Les ensembles de mesurage de liquides doivent répondre aux exigences essentielles
 fixées à l’annexe 1 de l’ordonnance sur les instruments de mesure et à l’annexe 2 de
 la présente ordonnance.
+2
+
+Ensembles de mesurage et instruments de mesure de liquides autres que l’eau.
+O du DFJP
+
 Art. 7
+
+941.212
 
 Procédures de mise sur le marché
 
@@ -171,8 +175,7 @@ type sur la base d’une vérification du produit (module F);
 b.
 
 examen de type (module B) complété par la déclaration de conformité au
-type sur la base d’une assurance de la qualité du procédé de fabrication
-(module D);
+type sur la base d’une assurance de la qualité du procédé de fabrication (module D);
 
 c.
 
@@ -211,7 +214,7 @@ d.
 
 de deux ans pour tous les autres ensembles de mesurage.
 
-3 L’Office fédéral de métrologie peut fixer une durée de validité plus longue ou plus
+3 l’Institut fédéral de métrologie5 peut fixer une durée de validité plus longue ou plus
 
 courte pour certains types d’instruments si les caractéristiques métrologiques des
 instruments de mesure utilisés le permettent ou l’exigent.
@@ -224,24 +227,25 @@ Obligations de l’utilisateur
 
 L’utilisateur assume la responsabilité précisée à l’art. 21, al. 1, de l’ordonnance sur
 les instruments de mesure, mais aussi celle:
-3
-
-941.212
-
-Commerce
-
 a.
+
+5
 
 de faire respecter les instructions du fabricant pour le montage et la mise en
 service de l’instrument de mesure;
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 
+3
+
+941.212
 b.
-
-de faire maintenir l’instrument de mesure en bon état et de faire réviser
-périodiquement les parties soumises à usure, vieillissement ou encrassement.
 
 Art. 10
 
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+de faire maintenir l’instrument de mesure en bon état et de faire réviser périodiquement les parties soumises à usure, vieillissement ou encrassement.
 Erreurs maximales tolérées lors des contrôles
 
 Les erreurs maximales tolérées applicables lors de la contestation de résultats de
@@ -253,14 +257,14 @@ Art. 11
 Abrogation du droit en vigueur
 
 L’ordonnance du 1er décembre 1986 sur les appareils mesureurs de liquides autres
-que l’eau4 est abrogée.
+que l’eau6 est abrogée.
 Art. 12
 
 Dispositions transitoires
 
-1 Les ensembles de mesurage de liquides qui ont été vérifiés avant l’entrée en
+1 Les ensembles de mesurage de liquides qui ont été vérifiés avant l’entrée en vi-
 
-vigueur de la présente ordonnance peuvent continuer à être soumis à la vérification
+gueur de la présente ordonnance peuvent continuer à être soumis à la vérification
 ultérieure.
 2 Les ensembles de mesurage de liquides qui ont été approuvés selon le droit anté-
 
@@ -274,52 +278,54 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 30 octobre 2006.
 
-4
+6
 
 4
 
 [RO 1987 216, 1997 2761 ch. II let. c]
 
-Ensembles de mesurage de liquides autres que l'eau
+Ensembles de mesurage et instruments de mesure de liquides autres que l’eau.
+O du DFJP
 
 941.212
+
 Annexe 1
 (art. 5, al. 1)
 
 Tables de conversion pour les combustibles
 et les carburants liquides
 
-5
+7
 
-6
+8
 
 –
 
-Recommandation Internationale OIML5 R 63: Tables de mesure du pétrole,
+Recommandation Internationale OIML7 R 63: Tables de mesure du pétrole,
 (1994);
 
 –
 
-Norme internationale ISO 91-1:19926: Tables de mesure du pétrole;
+Norme internationale ISO 91-1:19928: Tables de mesure du pétrole;
 Partie 1: Tables basées sur les températures de référence de 15 °C et 60 °F.
 
 OIML: Organisation Internationale de Métrologie Légale. Des renseignements sur les
-recommandations OIML peuvent être obtenus auprès de l’Office fédéral de métrologie
+recommandations OIML peuvent être obtenus auprès de l’Institut fédéral de métrologie
 (METAS), 3003 Berne-Wabern.
 Des renseignements sur les normes citées peuvent être obtenus auprès de l’Association
-suisse de normalisation (ASN), Bürglistrasse 29, 8400 Winterthour.
+suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 
 5
 
 941.212
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 27
+Annexe 29
 (art. 6)
 
-Exigences spécifiques afférentes aux ensembles
-de mesurage de liquides autres que l’eau
+Exigences spécifiques afférentes aux ensembles de mesurage de
+liquides autres que l’eau
 A
 
 Définitions
@@ -337,8 +343,7 @@ Dispositif de libre service
 Dispositif spécifique faisant partie d’une installation en libre service et qui permet à
 un ou plusieurs ensembles de mesurage de fonctionner dans cette installation.
 Quantité mesurée minimale (MMQ)
-Quantité de liquide minimale pour laquelle le mesurage est métrologiquement
-acceptable pour l’ensemble de mesurage.
+Quantité de liquide minimale pour laquelle le mesurage est métrologiquement acceptable pour l’ensemble de mesurage.
 Indication directe
 Indication, en volume ou en masse, correspondant au mesurande que le compteur est
 physiquement capable de mesurer.
@@ -349,23 +354,22 @@ Ensemble de mesurage qui permet d’arrêter le flux de liquide facilement et ra
 Etendue de débit
 Etendue entre le débit minimal (Qmin) et le débit maximal (Qmax).
 
-7
+9
 
 6
 
-Mise à jour selon l'art. 14 de l'O du 5 oct. 2010 sur la détermination d'alcool, en vigueur
+Mise à jour selon l’art. 14 de l’O du 5 oct. 2010 sur la détermination d’alcool, en vigueur
 depuis le 1er janv. 2011 (RO 2010 4595).
 
 941.212
 
-Ensembles de mesurage de liquides autres que l'eau
+Ensembles de mesurage et instruments de mesure de liquides autres que l’eau.
+O du DFJP
 
 B
-
-Exigences métrologiques
-
 1
 
+Exigences métrologiques
 Conditions de fonctionnement nominales
 
 1.1
@@ -398,11 +402,9 @@ liquides cryogéniques
 
 5:1
 
-Ensembles de mesurage
-sur pipeline et ensembles pour
-le chargement de navires
-
-tous liquides
+Ensembles de mesurage sur pipeline tous liquides
+et ensembles pour le chargement de
+navires
 
 selon l’usage
 
@@ -422,19 +424,12 @@ type de liquide ou ses caractéristiques pertinentes, par exemple:
 1.3
 
 Le fabricant doit indiquer les conditions de fonctionnement nominales pour
-l’alimentation électrique: valeurs nominales de l’alimentation en courant
-alternatif ou valeurs limites de l’alimentation en courant continu.
+l’alimentation électrique: valeurs nominales de l’alimentation en courant alternatif ou valeurs limites de l’alimentation en courant continu.
 
 1.4
 
 Le fabricant doit indiquer les conditions de base dans lesquelles est convertie
 la quantité de liquide mesurée.
-
-7
-
-941.212
-
-Commerce
 
 2
 
@@ -443,12 +438,18 @@ Erreurs maximales tolérées
 2.1
 
 Pour des quantités égales ou supérieures à 2 L, les erreurs maximales tolérées (EMT) sur les mesurages sont les suivantes:
+
+7
+
+941.212
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
 Tableau 2
 Classe d’exactitude
+0,3
 
 2.2
-
-0,3
 
 0,5
 
@@ -530,14 +531,8 @@ Emin est donné par la formule: Emin = (2MMQ)×(A/100), où:
 
 2.4.2
 
-8
-
 Pour des quantités mesurées minimales qui sont inférieures à 2 L, la condition 1 figurant au ch. 2.4.1 s’applique, et Emin est égal à deux fois la valeur
 indiquée au tableau 3 en fonction de la valeur indiquée au tableau 2, let. A.
-
-941.212
-
-Ensembles de mesurage de liquides autres que l'eau
 
 2.5
 
@@ -545,7 +540,14 @@ Indication convertie
 Dans le cas d’une indication convertie, les EMT sont celles du tableau 2,
 let. A.
 
+8
+
+Ensembles de mesurage et instruments de mesure de liquides autres que l’eau.
+O du DFJP
+
 2.6
+
+941.212
 
 Dispositifs de conversion
 Les EMT pour les indications converties par un dispositif de conversion sont
@@ -554,8 +556,7 @@ Parties de dispositifs de conversion pouvant faire l’objet d’essais séparé
 a.
 
 Calculateur
-L’EMT, positive ou négative, pour les indications de quantités de
-liquide applicable aux calculs est égale à un dixième de l’EMT indiquée
+L’EMT, positive ou négative, pour les indications de quantités de liquide applicable aux calculs est égale à un dixième de l’EMT indiquée
 au tableau 2, let. A.
 
 b.
@@ -603,11 +604,11 @@ Ces valeurs s’appliquent à l’indication des quantités caractéristiques du
 liquide affichées par le dispositif de conversion.
 c.
 
-2.7
-
 Exactitude pour la fonction de calcul
 L’EMT, positive ou négative, pour le calcul de chaque quantité caractéristique du liquide est égale à deux cinquièmes de la valeur déterminée
 sous la let. b.
+
+2.7
 
 L’exigence visée au ch. 2.6, let. a, s’applique pour tout calcul, et pas seulement pour la conversion.
 
@@ -620,23 +621,20 @@ Effet maximal toléré des perturbations
 L’effet d’une perturbation électromagnétique affectant un ensemble de
 mesurage n’est tolérée que:
 – si la variation du résultat du mesurage ne dépasse pas la valeur de variation critique définie au ch. 3.2;
+– si l’indication du résultat du mesurage présente une variation momentanée qui ne peut pas être interprétée, mémorisée ou transmise en tant que
+résultat de mesurage, ou
 
 9
 
 941.212
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 –
 
-si l’indication du résultat du mesurage présente une variation momentanée qui ne peut pas être interprétée, mémorisée ou transmise en tant que
-résultat de mesurage, ou
-si la variation du résultat du mesurage est supérieure à la valeur de
-variation critique, auquel cas l’ensemble de mesurage doit permettre de
+si la variation du résultat du mesurage est supérieure à la valeur de variation critique, auquel cas l’ensemble de mesurage doit permettre de
 retrouver le résultat du mesurage juste avant la survenue de la valeur de
 variation critique et d’interrompre le débit.
-
-–
 
 3.2
 
@@ -675,8 +673,7 @@ Il ne doit pas être possible de détourner la quantité mesurée dans des condi
 Toute proportion d’air ou de gaz dans le liquide ne peut pas conduire à une
 variation d’erreur supérieure à:
 – 0,5 % pour les liquides autres que les liquides potables et pour les liquides d’une viscosité ne dépassant pas 1 mPa·s, ou
-– 1 % pour les liquides potables et pour les liquides d’une viscosité
-dépassant 1 mPa·s.
+– 1 % pour les liquides potables et pour les liquides d’une viscosité dépassant 1 mPa·s.
 Il n’est toutefois pas nécessaire que cette variation soit inférieure à 1 % de la
 MMQ.
 
@@ -691,15 +688,15 @@ moyen de remise à zéro de l’affichage. Il ne doit pas être possible de dét
 
 10
 
-Ensembles de mesurage de liquides autres que l'eau
+Ensembles de mesurage et instruments de mesure de liquides autres que l’eau.
+O du DFJP
 
 941.212
 
 5.4.2
 
 L’affichage de la quantité qui sert de base à la transaction doit être maintenu
-jusqu’au moment où les parties à la transaction ont accepté le résultat du
-mesurage.
+jusqu’au moment où les parties à la transaction ont accepté le résultat du mesurage.
 
 5.4.3
 
@@ -739,16 +736,23 @@ dispositif de sauvegarde et d’affichage des données présentes, afin de perme
 permettant d’arrêter le débit au moment de la panne du dispositif principal
 d’alimentation électrique.
 
+11
+
+941.212
+
 7
 
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
 Mise en service
-Tableau 5
 Classe
 d’exactitude
 
-Types d’ensembles de mesurage
-
 0,3
+
+Tableau 5
+
+Types d’ensembles de mesurage
 
 Ensembles de mesurage sur pipeline;
 Ensembles de mesurage destinés à la détermination de la quantité d’alcool.
@@ -763,20 +767,9 @@ de faible viscosité (≤ 20 mPa·s),
 – ensembles de mesurage pour le (dé)chargement des citernes
 de navires, des wagons-citernes et des camions-citernesa,
 – ensembles de mesurage pour le lait,
+– ensembles de mesurage pour le ravitaillement d’aéronefs en
+carburant.
 
-11
-
-941.212
-
-Classe
-d’exactitude
-
-Commerce
-
-Types d’ensembles de mesurage
-
-– ensembles de mesurage pour le ravitaillement d’aéronefs
-en carburant.
 1,0
 
 Ensembles de mesurage de gaz liquéfiés sous pression mesurés
@@ -792,25 +785,36 @@ ou 0,5 mais utilisés pour des liquides:
 
 Ensembles de mesurage du dioxyde de carbone liquéfié;
 Ensembles de mesurage de gaz liquéfiés sous pression mesurés
-à une température inférieure à –10 °C
-(autres que liquides cryogéniques).
+à une température inférieure à –10 °C (autres que liquides
+cryogéniques).
 
 2,5
-
-Ensembles de mesurage de liquides cryogéniques
-(température inférieure à –153 °C).
-
 a
 
+Ensembles de mesurage de liquides cryogéniques (température
+inférieure à –153 °C).
 Les ensembles de mesurage utilisés pour le recouvrement des droits sur les huiles
 minérales lors du (dé)chargement des navires, des wagons-citernes et des camionsciternes peuvent appartenir aussi à la classe d’exactitude 0,3.
 Toutefois, le fabricant peut indiquer une exactitude meilleure pour certains types
 d’ensembles de mesurage.
 
+12
+
+Ensembles de mesurage et instruments de mesure de liquides autres que l’eau.
+O du DFJP
+
 8
+
+941.212
 
 Unités de mesure
 La quantité mesurée doit être indiquée en ml, en cm3, en L ou en l, en m3, en
 g, en kg ou en t.
 
-12
+13
+
+941.212
+
+14
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
