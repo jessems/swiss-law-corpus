@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/586/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/788/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2536"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-vom 25.11.2007 (Stand 01.01.2012)
+vom 25.11.2007 (Stand 01.01.2013)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 
@@ -273,7 +273,7 @@ beschliessen:
 
 ###### Art. 24 Einwilligung a) Urteilsfähige Personen
 
-<sup>1</sup> Medizinische und pflegerische Massnahmen dürfen nur vorgenommen werden, wenn die urteilsfähige Patientin oder der urteilsfähige Patient – ob mündig oder nicht – zugestimmt hat.
+<sup>1</sup> Medizinische und pflegerische Massnahmen dürfen nur vorgenommen werden, wenn die urteilsfähige Patientin oder der urteilsfähige Patient – ob volljährig oder nicht – zugestimmt hat. \*
 
 <sup>2</sup> Ist mit der Massnahme kein Eingriff in den Körper verbunden, genügt eine stillschweigende Zustimmung; Eingriffe sind nur zulässig, wenn die betroffene Person ausdrücklich zugestimmt hat.
 
@@ -299,7 +299,7 @@ beschliessen:
 
 <sup>5</sup> In dringenden Fällen ergreift die Ärztin oder der Arzt medizinische Massnahmen nach dem mutmasslichen Willen und den Interessen der urteilsunfähigen Person. \*
 
-<sup>6</sup> Der Arzt oder die Ärztin erstattet der Vormundschaftsbehörde Meldung, wenn: \*
+<sup>6</sup> Der Arzt oder die Ärztin erstattet der Kindes- und Erwachsenenschutzbehörde Meldung, wenn: \*
 
 - a) keine vertretungsberechtigte Person vorhanden ist oder das Vertretungsrecht ausüben will;
 - b) unklar ist, wer vertretungsberechtigt ist;
@@ -326,39 +326,7 @@ beschliessen:
 
 <sup>2</sup> Im Patientendossier ist festzuhalten, aus welchen Gründen der Patientenverfügung nicht entsprochen wird. \*
 
-###### Art. 29 Zwangsmassnahmen a) Grundsatz und zulässige Massnahmen
-
-<sup>1</sup> Zwangsmassnahmen gegenüber Patientinnen und Patienten sind nur zulässig,
-
-- a) wenn diese behördlich eingewiesen sind und
-- b) wenn ihnen die Fähigkeit fehlt, nach erfolgter Aufklärung der Behandlung zuzustimmen und
-- c) die Behandlung in ihrem überwiegenden Interesse liegt, mit dem Einweisungsgrund sachlich zusammenhängt und verhältnismässig ist.
-
-<sup>2</sup> Als Massnahmen kommen in Frage:
-
-- a) die Beschränkung des Aufenthaltes im Freien;
-- b) die Einschliessung;
-- c) die mehr als vorübergehende Fixierung;
-- d) die medikamentöse Behandlung.
-
-<sup>3</sup> Ausnahmsweise können die frei praktizierende Ärztin oder der frei praktizierende Arzt oder die ärztliche Leitung einer Institution Zwangsmassnahmen anordnen, wenn dies für die Betreuung einer Person unumgänglich ist und sofern
-
-- a) andere, die persönliche Freiheit weniger beeinträchtigende Massnahmen versagt haben oder nicht existieren und
-- b) das Verhalten der Person ihre eigene Sicherheit oder Gesundheit oder diejenige anderer Personen erheblich gefährdet oder die Pflege erheblich stört.
-
-###### Art. 30 b) Patientenschutz
-
-<sup>1</sup> Unter Vorbehalt von Notfällen ist die betroffene Person im Voraus über die Gründe von Zwangsmassnahmen zu informieren. Die Zwangsmassnahmen sind zu befristen, schriftlich zu dokumentieren und unverzüglich aufzuheben, wenn ihr Grund weggefallen ist. \*
-
-<sup>1<sup>bis</sup></sup> Die betroffene Person, nächste Angehörige, gegebenenfalls die gesetzliche Vertreterin oder der gesetzliche Vertreter und andere nahestehende Personen sowie die Ethikkommission können eine schriftliche Begründung der Zwangsmassnahme und eine Rechtsmittelbelehrung verlangen. \*
-
-<sup>2</sup> Während der Dauer einer Zwangsmassnahme ist die betroffene Person sorgfältig zu überwachen. \*
-
-<sup>3</sup> Die Anordnung von Zwangsmassnahmen nach Art. 29 Abs. 2 ist der Ethikkommission bekannt zu geben. \*
-
-<sup>4</sup> Die betroffene Person, nächste Angehörige, gegebenenfalls die gesetzliche Vertreterin oder der gesetzliche Vertreter und andere nahestehende Personen, das Betreuungs- und Pflegepersonal sowie Medizinalpersonen können die Ethikkommission ersuchen, eine Zwangsmassnahme zu überprüfen. \*
-
-<sup>5</sup> Erhebt die Ethikkommission Einspruch, ist die Zwangsmassnahme abzusetzen.
+###### Art. 29–30 \* …
 
 ###### Art. 31 Obduktion
 
@@ -374,7 +342,7 @@ beschliessen:
 
 <sup>1</sup> Die Entnahme von Organen, Geweben und Zellen zu Transplantationszwecken richtet sich nach dem eidgenössischen Transplantationsgesetz[^12].
 
-<sup>2</sup> Bei urteilsunfähigen oder unmündigen Personen ist vor der Entnahme die Zustimmung der Ethikkommission einzuholen[^13].
+<sup>2</sup> Bei urteilsunfähigen oder minderjährigen Personen ist vor der Entnahme die Zustimmung der Ethikkommission einzuholen[^13]. \*
 
 ###### Art. 33 Forschung
 
@@ -921,6 +889,11 @@ Lf. Nr. / Abl. 1037
 | 19.09.2011 | 01.01.2012 | Titel 15a. | eingefügt | 1198 / 2011, S. 1091 |
 | 19.09.2011 | 01.01.2012 | Art. 66a | eingefügt | 1198 / 2011, S. 1091 |
 | 19.09.2011 | 01.01.2012 | Art. 66b | eingefügt | 1198 / 2011, S. 1091 |
+| 20.02.2012 | 01.01.2013 | Art. 24 Abs. 1 | geändert | 1206 / 2012, S. 246 |
+| 20.02.2012 | 01.01.2013 | Art. 25 Abs. 6 | geändert | 1206 / 2012, S. 246 |
+| 20.02.2012 | 01.01.2013 | Art. 29 | aufgehoben | 1206 / 2012, S. 246 |
+| 20.02.2012 | 01.01.2013 | Art. 30 | aufgehoben | 1206 / 2012, S. 246 |
+| 20.02.2012 | 01.01.2013 | Art. 32 Abs. 2 | geändert | 1206 / 2012, S. 246 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -957,6 +930,7 @@ Lf. Nr. / Abl. 1037
 | Art. 12 Abs. 3 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 23 | 19.09.2011 | 01.01.2012 | Titel geändert | 1198 / 2011, S. 1091 |
 | Art. 23 Abs. 5 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 24 Abs. 1 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
 | Art. 25 Abs. 1 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 25 Abs. 2 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 25 Abs. 2, a) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
@@ -968,17 +942,21 @@ Lf. Nr. / Abl. 1037
 | Art. 25 Abs. 4 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 25 Abs. 5 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 25 Abs. 6 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 25 Abs. 6 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
 | Art. 27 Abs. 1 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 27 Abs. 2 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 27 Abs. 3 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 27 Abs. 4 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 28 Abs. 1 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 28 Abs. 2 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 29 | 20.02.2012 | 01.01.2013 | aufgehoben | 1206 / 2012, S. 246 |
+| Art. 30 | 20.02.2012 | 01.01.2013 | aufgehoben | 1206 / 2012, S. 246 |
 | Art. 30 Abs. 1 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 30 Abs. 1<sup>bis</sup> | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 30 Abs. 2 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 30 Abs. 3 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 30 Abs. 4 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 32 Abs. 2 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
 | Art. 33 Abs. 1 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 33 Abs. 2 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 51 | 19.09.2011 | 01.01.2012 | Titel geändert | 1198 / 2011, S. 1091 |
