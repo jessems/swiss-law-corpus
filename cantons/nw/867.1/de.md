@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "867.1"
 title: "Gesetz über die Nidwaldner Gebäude- und Mobiliarversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63241/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/63244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12046"
 format: "pdf"
 ---
 
 867.1 Gesetz über die Nidwaldner Gebäude- und Mobiliarversicherung
-(Sachversicherungsgesetz; NSVG 16 )
+(Sachversicherungsgesetz; NSVG) 16
 vom 27. April 1986 1
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung,
@@ -1411,9 +1411,8 @@ Neu- und Umbauten von zweckmässigen Feuerwehrlokalen, Lösch- und Materialdepot
 6.
 
 die Anschaffung löschtechnisch geprüfter Handfeuerlöscher und Feuerlöschposten.
+2 Der Landrat setzt die Beitragsansätze in der Vollziehungsverordnung fest. 17
 
-2 Der Landrat setzt die Beitragsansätze sowie die Bedingungen und Auflagen für die Beitragsausrichtung in der
-Vollziehungsverordnung fest.
 3 Er kann in der Vollziehungsverordnung zur Verbesserung des Brandschutzes in Gebäuden die Ausrichtung von
 Beiträgen vorsehen, wenn der Eigentümer freiwillig Brandschutzeinrichtungen installiert, die nicht feuerpolizeilich
 vorgeschrieben oder als Ersatz für eine andere Brandschutzmassnahme errichtet werden, und wenn die
@@ -1658,3 +1657,7 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 16
 
 Fassung gemäss Landratsbeschluss vom 9. Februar 2011, A 2011, 234, 754, in Kraft seit 1. Januar 2011
+
+17
+
+Fassung gemäss Landratsbeschluss vom 28. März 2012, A 2012, 529, 996; in Kraft seit 1. Januar 2013
