@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE)"
 short: "OREE"
 lang: "fr"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20120501-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Registre des entreprises et des établissements
 431.903
 
 (OREE)1
-du 30 juin 1993 (Etat le 1er mai 2012)
+du 30 juin 1993 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 10, al. 3, de la loi fédérale du 9 octobre 1992 sur la statistique fédérale
@@ -411,7 +411,7 @@ Nouvelle expression selon le ch. I de l’O du 18 août 2010, en vigueur depuis 
 1er oct. 2010 (RO 2010 3945). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er sept. 2009
 (RO 2009 4145).
-Abrogé par le ch. I de l’O du 29 juin 1994 (RO 1994 1585).
+Abrogé par le ch. I de l’O du 29 juin 1994, avec effet au 1er août 1994 (RO 1994 1585).
 Nouvelle teneur selon le ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
 
@@ -764,11 +764,12 @@ t.72 la Commission fédérale de coordination pour la sécurité au travail;
 u.73 les Offices d’assurance-invalidité cantonaux;
 v.74 l’office fédéral de la santé publique (OFSP);
 w.75 les caisses de chômage reconnues (CCh);
-x.76 l’Office fédéral de la formation professionnelle et de la technologie (OFFT);
-y.77 les RCCC;
-z.78 l’Office fédéral de l’aviation civile (OFAC);
-zbis.79 l’Office fédéral de la communication (OFCOM);
-zter.80 l’ARE.
+x.76 le Secrétariat d’Etat à la formation, à la recherche et à l’innovation
+(SEFRI)77;
+y.78 les RCCC;
+z.79 l’Office fédéral de l’aviation civile (OFAC);
+zbis.80 l’Office fédéral de la communication (OFCOM);
+zter.81 l’ARE.
 3 Les modalités d’accès et le droit de traiter les données sont réglés en détail dans
 
 l’annexe.
@@ -783,9 +784,11 @@ l’annexe.
 75
 76
 77
+
 78
 79
 80
+81
 
 10
 
@@ -807,6 +810,9 @@ Introduite par le ch. I de l’O du 2 juillet 2008 (RO 2008 3511). Nouvelle tene
 ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 19 août 2009 (RO 2009 4145). Nouvelle teneur selon le
 ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 Introduite par le ch. I de l’O du 19 août 2009 (RO 2009 4145). Nouvelle teneur selon le
 ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 19 août 2009 (RO 2009 4145). Nouvelle teneur selon le
@@ -818,7 +824,7 @@ ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779)
 
 Registre des entreprises et des établissements
 
-Art. 1281
+Art. 1282
 
 431.903
 
@@ -836,7 +842,7 @@ Emoluments
 services cantonaux ou communaux de statistique, ainsi qu’à d’autres services exécutant des tâches de la Confédération, est gratuite.
 3 Le calcul des émoluments se fonde sur les dispositions de l’ordonnance du 30 juin
 1993 sur les émoluments pour les prestations de services statistiques des unités
-administratives fédérales82.
+administratives fédérales83.
 
 Section 4
 
@@ -849,16 +855,16 @@ Droits des personnes concernées
 1 Les droits des personnes concernées, en particulier le droit d’accès aux données, de
 
 rectification et de destruction de celles-ci, sont réglés par les dispositions de la loi
-fédérale du 19 juin 1992 sur la protection des données83.
+fédérale du 19 juin 1992 sur la protection des données84.
 2 Les données inexactes doivent être rectifiées.
 
-Art. 1584
+Art. 1585
 
 Sécurité des données
 
 La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données85 et l’ordonnance du 26 septembre 2003 sur
-l’informatique dans l’administration fédérale86.
+fédérale sur la protection des données86 et l’ordonnance du 26 septembre 2003 sur
+l’informatique dans l’administration fédérale87.
 Art. 16
 
 Dispositions pénales
@@ -866,13 +872,13 @@ Dispositions pénales
 Les dispositions de la loi concernant la violation de l’obligation de renseigner, la
 violation du secret et la poursuite pénale sont applicables.
 
-81
 82
-
 83
+
 84
 85
 86
+87
 
 Nouvelle teneur selon le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1735).
@@ -882,7 +888,7 @@ les prestations de services statistiques des unités administratives de la Conf�
 (RS 431.09).
 RS 235.1
 Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 26 sept. 2003 sur l’informatique
-dans l’administration fédérale (RO 2003 3687).
+dans l’administration fédérale, en vigueur depuis le 1er oct. 2003 (RO 2003 3687).
 RS 235.11
 RS 172.010.58
 
@@ -900,14 +906,14 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 12 décembre 1988 sur la tenue d’un registre des entreprises et établissements87 est abrogée.
+L’ordonnance du 12 décembre 1988 sur la tenue d’un registre des entreprises et établissements88 est abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 1993.
 
-87
+88
 
 12
 
@@ -916,7 +922,7 @@ La présente ordonnance entre en vigueur le 1er août 1993.
 Registre des entreprises et des établissements
 
 431.903
-Annexe88
+Annexe89
 (art. 5, 9 et 10)
 
 Contenu du REE et accès au registre
@@ -973,16 +979,16 @@ OFEV
 Office fédéral de l’environnement
 OFEN
 Office fédéral de l’énergie
-OFFT
-Office fédéral de la formation professionnelle et de la technologie
 OFS
 Office fédéral de la statistique
 OFSP
 Office fédéral de la santé publique
 OVC
 Offices vétérinaires cantonaux
+OVF
+Office vétérinaire fédéral
 
-88
+89
 
 Nouvelle teneur selon le ch. II de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
@@ -993,17 +999,17 @@ Nouvelle teneur selon le ch. II de l’O du 4 avril 2012, en vigueur depuis le 1
 
 Statistique
 
-OVF
 RCCC
 RFA
 SECO
+SEFRI
 SPE
 UFAL
 
-Office vétérinaire fédéral
 Registres de la Confédération, des cantons et des communes
 Régie fédérale des alcools
 Secrétariat d’Etat à l’économie
+Secrétariat d’Etat à la formation, à la recherche et à l’innovation
 Services de protection de l’environnement des cantons
 Unité fédérale pour la filière alimentaire
 

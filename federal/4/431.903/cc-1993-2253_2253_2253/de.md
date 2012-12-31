@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Verordnung vom 30. Juni 1993 über das Betriebs- und Unternehmensregister (BURV)"
 short: "BURV"
 lang: "de"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20120501-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 431.903
 
 (BURV)1
-vom 30. Juni 1993 (Stand am 1. Mai 2012)
+vom 30. Juni 1993 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 10 Absatz 3 des Bundesstatistikgesetzes vom 9. Oktober 19922,
@@ -396,7 +396,8 @@ Ausdruck gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
 (AS 2010 3945). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Sept. 2009
 (AS 2009 4145).
-Aufgehoben durch Ziff. I der V vom 29. Juni 1994 (AS 1994 1585).
+Aufgehoben durch Ziff. I der V vom 29. Juni 1994, mit Wirkung seit 1. Aug. 1994
+(AS 1994 1585).
 Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 1779).
 
@@ -638,7 +639,8 @@ Fassung gemäss Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003
 (AS 2003 1989).
 Fassung gemäss Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003
 (AS 2003 1989).
-Eingefügt durch Ziff. I der V vom 29. Juni 1994 (AS 1994 1585).
+Eingefügt durch Ziff. I der V vom 29. Juni 1994, in Kraft seit 1. Aug. 1994
+(AS 1994 1585).
 Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 1779).
 Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
@@ -675,7 +677,7 @@ h.62 WAA;
 i.63 Bundesamt für Veterinärwesen (BVET);
 j.64 Institut für Viruskrankheiten und Immunprophylaxe (IVI);
 k.65 Bundeseinheit für die Lebensmittelkette (BLK);
-1.66 KLA;
+
 53
 54
 55
@@ -689,7 +691,6 @@ k.65 Bundeseinheit für die Lebensmittelkette (BLK);
 63
 64
 65
-66
 
 Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274). Fassung gemäss Ziff. I
 der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
@@ -710,12 +711,12 @@ Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 1779).
 Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 1779).
-Eingefügt durch Ziff. I der V vom 27. Juni 1995 (AS 1995 3502).
+Eingefügt durch Ziff. I der V vom 27. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3502).
 Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 1779).
 Eingefügt durch Ziff. I der V vom 27. Juni 1995 (AS 1995 3502). Fassung gemäss Ziff. I
 der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274).
 
 9
 
@@ -723,6 +724,7 @@ Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274).
 
 Statistik
 
+1.66 KLA;
 m.67 Kantonale Veterinärämter (KVA);
 n.68 EAV;
 o.69 EZV;
@@ -734,14 +736,10 @@ t.74 Eidgenössische Koordinationskommission für Arbeitssicherheit;
 u.75 kantonale IV-Stellen;
 v.76 Bundesamt für Gesundheit (BAG);
 w.77 anerkannte Arbeitslosenkassen (ALK);
-x.78 Bundesamt für Berufsbildung und Technologie (BBT);
-y.79 RBKG;
-z.80 Bundesamt für Zivilluftfahrt (BAZL);
-zbis.81 Bundesamt für Kommunikation (BAKOM);
-zter.82 ARE.
-3 Der Umfang des Zugriffs und der Berechtigung zur Datenbearbeitung im einzelnen
+x.78 Staatssekretariat für Bildung, Forschung und Innovation (SBFI)79;
+y.80 RBKG;
 
-wird im Anhang festgelegt.
+66
 67
 68
 69
@@ -755,17 +753,23 @@ wird im Anhang festgelegt.
 77
 78
 79
+
 80
-81
-82
 
 10
 
-Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274).
-Eingefügt durch Ziff. I der V vom 13. Juni 2000 (AS 2000 1735).
-Eingefügt durch Ziff. I der V vom 13. Juni 2000 (AS 2000 1735).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2274).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2274).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2274).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2274).
+Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
 Eingefügt durch Ziff. I der V vom 15. Juni 2001 (AS 2001 1703). Fassung gemäss Ziff. I
 der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
 Eingefügt durch Ziff. I der V vom 25. Juni 2003 (AS 2003 1989). Fassung gemäss Ziff. I
@@ -780,20 +784,22 @@ Eingefügt durch Ziff. I der V vom 2. Juli 2008 (AS 2008 3511). Fassung gemäss 
 der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
 Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I
 der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I
-der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I
-der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I
-der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-Eingefügt durch Ziff. I der V vom 18. Aug. 2010 (AS 2010 3945). Fassung gemäss Ziff. I
 der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
 
 Betriebs- und Unternehmensregister
 
-Art. 1283
-
 431.903
+
+z.81 Bundesamt für Zivilluftfahrt (BAZL);
+zbis.82 Bundesamt für Kommunikation (BAKOM);
+zter.83 ARE.
+3 Der Umfang des Zugriffs und der Berechtigung zur Datenbearbeitung im einzelnen
+
+wird im Anhang festgelegt.
+Art. 1284
 
 Veröffentlichung der Daten
 
@@ -811,7 +817,7 @@ Gebühr.
 
 Kantone und Gemeinden sowie an übrige Stellen, die Bundesaufgaben durchführen,
 ist kostenlos.
-3 Die Berechnung der Gebühr erfolgt nach der Verordnung vom 30. Juni 199384 über
+3 Die Berechnung der Gebühr erfolgt nach der Verordnung vom 30. Juni 199385 über
 
 die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 
@@ -824,16 +830,42 @@ Rechte der betroffenen Personen
 
 Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
 Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
-19. Juni 199285 über den Datenschutz.
+19. Juni 199286 über den Datenschutz.
 
 2 Unrichtige Daten sind zu berichtigen.
 
-Art. 1586
+81
+82
+83
+84
+85
+
+86
+
+Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I
+der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I
+der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+Eingefügt durch Ziff. I der V vom 18. Aug. 2010 (AS 2010 3945). Fassung gemäss Ziff. I
+der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+[AS 1993 2243, 1995 153 Anhang 1 Ziff. 3, 2000 667 1555 Art. 18. AS 2003 2197
+Art. 23]. Siehe heute die V vom 25. Juni 2003 über die Gebühren und Entschädigungen
+für statistische Dienstleistungen von Verwaltungseinheiten des Bundes (SR 431.09).
+SR 235.1
+
+11
+
+Statistik
+
+431.903
+Art. 1587
 
 Datensicherheit
 
 Für die Datensicherheit gelten die Bestimmungen der Verordnung vom 14. Juni
-199387 zum Bundesgesetz über den Datenschutz und der Bundesinformatikverordnung vom 26. September 200388.
+199388 zum Bundesgesetz über den Datenschutz und der Bundesinformatikverordnung vom 26. September 200389.
 Art. 16
 
 Strafbestimmungen
@@ -841,37 +873,12 @@ Strafbestimmungen
 Die Verletzung der Auskunftspflicht, des Datenschutzes und die Strafverfolgung
 sind im Bundesstatistikgesetz vom 9. Oktober 1992 geregelt.
 
-83
-84
-
-85
-86
-87
-88
-
-Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1735).
-[AS 1993 2243, 1995 153 Anhang 1 Ziff. 3, 2000 667 1555 Art. 18. AS 2003 2197
-Art. 23]. Siehe heute die V vom 25. Juni 2003 über die Gebühren und Entschädigungen
-für statistische Dienstleistungen von Verwaltungseinheiten des Bundes (SR 431.09).
-SR 235.1
-Fassung gemäss Anhang Ziff. II 4 der Bundesinformatikverordnung vom 26. Sept. 2003
-(AS 2003 3687).
-SR 235.11
-SR 172.010.58
-
-11
-
-Statistik
-
-431.903
-
 5. Abschnitt: Schlussbestimmungen
 Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. Dezember 198889 über die Führung eines Betriebs- und
+Die Verordnung vom 12. Dezember 198890 über die Führung eines Betriebs- und
 Unternehmensregisters wird aufgehoben.
 Art. 18
 
@@ -879,16 +886,23 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 1993 in Kraft.
 
+87
+88
 89
+90
 
 12
 
+Fassung gemäss Anhang Ziff. II 4 der Bundesinformatikverordnung vom 26. Sept. 2003,
+in Kraft seit 1. Okt. 2003 (AS 2003 3687).
+SR 235.11
+SR 172.010.58
 [AS 1988 2187, 1990 521]
 
 Betriebs- und Unternehmensregister
 
 431.903
-Anhang90
+Anhang91
 (Art. 5, 9 und 10)
 
 Inhalt und Zugriff zum BUR
@@ -906,8 +920,6 @@ BAKOM
 Bundesamt für Kommunikation
 BAZL
 Bundesamt für Zivilluftfahrt
-BBT
-Bundesamt für Berufsbildung und Technologie
 BFE
 Bundesamt für Energie
 BFM
@@ -954,7 +966,7 @@ kantonale Veterinärämter
 KWAA
 kantonale Wirtschafts- und Arbeitsämter
 
-90
+91
 
 Fassung gemäss Ziff. II der V vom 4. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 1779).
@@ -965,6 +977,7 @@ Statistik
 
 431.903
 RBKG
+SBFI
 SECO
 SNB
 SUVA
@@ -972,6 +985,7 @@ VAK
 WAA
 
 Register des Bundes, der Kantone und der Gemeinden
+Staatsekretariat für Bildung, Forschung und Innovation
 Staatssekretariat für Wirtschaft
 Schweizerische Nationalbank
 Schweizerische Unfallversicherungsanstalt
@@ -1115,10 +1129,9 @@ B
 8,9,10,11,12
 
 ARE,
-ALK, BAKOM, BAZL, BBT, BFE, BSV,
-BAFU, BFM, EAV, EKAS, ESTV, EZV,
-KAK,
-SECO IV, IVI, KWAA, RBKG, WAA
+ALK, BAKOM, BAZL, BFE, BFM, BSV,
+BAFU, EAV, EKAS, ESTV, EZV, IV, IVI, KAK,
+SECO KWAA, RBKG, SBFI, WAA
 VAK
 
 SUVA KAS
@@ -1295,10 +1308,9 @@ Benutzer
 BFS
 
 ARE,
-ALK, BAKOM, BAZL, BBT, BFE, BSV,
-BAFU, BFM, EAV, EKAS, ESTV, EZV,
-KAK,
-SECO IV, IVI, KWAA, RBKG, WAA
+ALK, BAKOM, BAZL, BFE, BFM, BSV,
+BAFU, EAV, EKAS, ESTV, EZV, IV, IVI, KAK,
+SECO KWAA, RBKG, SBFI, WAA
 VAK
 
 SUVA KAS
@@ -1511,10 +1523,9 @@ Benutzer
 BFS
 
 ARE,
-ALK, BAKOM, BAZL, BBT, BFE, BSV,
-BAFU, BFM, EAV, EKAS, ESTV, EZV,
-KAK,
-SECO IV, IVI, KWAA, RBKG, WAA
+ALK, BAKOM, BAZL, BFE, BFM, BSV,
+BAFU, EAV, EKAS, ESTV, EZV, IV, IVI, KAK,
+SECO KWAA, RBKG, SBFI, WAA
 VAK
 
 F
