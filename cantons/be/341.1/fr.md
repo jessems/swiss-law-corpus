@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/119342/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/119350/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -27,17 +27,18 @@ Champ d'application
 
 relevant du droit pénal et du travail d'intérêt général prononcés contre des adultes ainsi que la probation.
 [Teneur du 15. 3. 2010]
-2 Sauf disposition spéciale, la loi est également applicable
+2 Sauf disposition spéciale, la loi s'applique également [Teneur du 20. 3. 2013]
 
 a
 
-aux formes de privation de liberté citées à l'article 10, hormis la détention provisoire et la garde à
-vue;
+aux formes de privation de liberté citées à l'article 10, hormis la détention provisoire, la garde à
+vue ainsi que les mesures de contrainte relevant du droit des étrangers et requérant la privation
+de liberté; [Teneur du 20. 3. 2013]
 
 b
 
-à la privation de liberté à des fins d'assistance dans la mesure où elle a lieu dans les
-établissements d'exécution des peines et mesures.
+au placement [Teneur du 1. 2. 2012] à des fins d'assistance dans la mesure où il [Teneur du 1. 2.
+2012] a lieu dans les établissements d'exécution des peines et mesures.
 
 3 L'exécution de la détention provisoire, de la détention pour des motifs de sûreté et de la garde à vue est
 
@@ -45,6 +46,12 @@ régie par la présente loi dans la mesure où aucune règle du Code de procédu
 octobre 2007 (CPP) [RS 312.0; FF 2007 6583] ne s'y oppose. Les articles 21, 29, 30, et 32 à 38 ne
 s'appliquent pas aux établissements d'exécution au sens de l'article 10; les articles 39 à 70 s'appliquent
 par analogie. [Teneur du 15. 3. 2010]
+4 L'exécution des mesures de contrainte relevant du droit des étrangers et requérant la privation de liberté
+
+est régie par la présente loi dans la mesure où la loi du 20 janvier 2009 portant introduction de la loi
+fédérale sur l'asile et de la loi fédérale sur les étrangers (LiLFAE) [RSB 122.20] le prévoit. [Introduit le 20. 3.
+2013]
+
 Art. 2 [Teneur du 15. 3. 2010]
 Droit fédéral et intercantonal
 Les dispositions du droit fédéral sur l'exécution des peines et mesures ainsi que les prescriptions du
@@ -66,6 +73,7 @@ l’exécution des peines et mesures.
 
 Art. 4
 Direction de la police et des affaires militaires
+
 1 La Direction de la police et des affaires militaires est responsable de l’exécution des peines et mesures
 
 dans le canton de Berne.
@@ -143,7 +151,8 @@ adultes, ainsi qu'à d'éventuelles autres tâches d'exécution. Ils sont dirig�
 directrice.
 Art. 10
 Prisons
-Les prisons sont destinées à l'exécution des peines de détention suivantes: [Teneur du 11. 3. 2007]
+Les prisons sont destinées aux types de détention suivants: [Teneur du 20. 3. 2013]
+
 a
 
 les peines privatives de liberté de courte durée,
@@ -160,7 +169,8 @@ séparées,
 
 d
 
-les mesures de contrainte en matière de droit des étrangers,
+les mesures de contrainte relevant du droit des étrangers et requérant la privation de liberté,
+[Teneur du 20. 3. 2013]
 
 e
 
@@ -224,10 +234,10 @@ Le service compétent de la Direction de la police et des affaires militaires ti
 peines et mesures.
 Art. 14a [Introduit le 15. 3. 2010]
 Consultation
+
 1 Le service compétent de la Direction de la police et des affaires militaires peut permettre au juge pénal
 
 et au Ministère public du canton de Berne d'accéder par une procédure d'appel aux données du registre
-
 de l'exécution des peines et mesures, dans la mesure où ils en ont besoin pour effectuer des
 investigations sur le lieu de séjour ou pour des démarches en rapport avec une condamnation à un travail
 d'intérêt général.
@@ -288,7 +298,6 @@ la collectivité et pallie les conséquences négatives de la privation de liber
 
 pour une autre raison.
 Art. 18a [Introduit le 15. 3. 2010]
-
 Travail d'intérêt général
 Le travail d'intérêt général est accompli gratuitement au profit d'institutions sociales, d'oeuvres d'utilité
 publique, d'administrations publiques ou de personnes dans le besoin.
@@ -348,11 +357,11 @@ Transmission des jugements et des dossiers pénaux
 1 Le Ministère public [Teneur du 15. 3. 2010] et les tribunaux transmettent le dispositif de leurs décisions et
 
 jugements au service compétent de la Direction de la police et des affaires militaires, dans les dix jours
+
 suivant l'entrée en force.
 2 Ils transmettent immédiatement le dispositif de leurs décisions et jugements au service compétent de la
 
 Direction de la police et des affaires militaires, quelle que soit la date de l'entrée en force, [Teneur du 15. 3.
-
 2010]
 
 a
@@ -426,11 +435,11 @@ durée probable de l'exécution ainsi que d'un éventuel risque d'évasion ou de
 
 autorise et révoque l'ajournement de l'exécution.
 Art. 28 [Teneur du 15. 3. 2010]
+
 Prescription de la peine
 1 Un jugement ne peut pas être exécuté si la peine est prescrite. Le service compétent de la Direction de
 
 la police et des affaires militaires examine d'office la question de la prescription.
-
 2 La personne condamnée peut recourir devant la Cour suprême contre l'exécution d'une peine ou d'une
 
 mesure prescrite dont elle est menacée.
@@ -576,9 +585,9 @@ Art. 38
 Levée d'une mesure institutionnelle [Teneur du 15. 3. 2010]
 Lorsqu'une mesure institutionnelle [Teneur du 15. 3. 2010] est levée avant l'échéance de la peine
 suspendue pendant l'exécution, la personne détenue est transférée dans un établissement approprié en
+
 attendant que le tribunal décide si et dans quelle mesure la peine suspendue doit être exécutée ou
 remplacée par une mesure de sûreté.
-
 Art. 38a [Introduit le 15. 3. 2010]
 Détention pour des motifs de sûreté relevant de l'exécution des peines et mesures
 1 Le service compétent de la Direction de la police et des affaires militaires peut ordonner la mise en
@@ -634,6 +643,7 @@ Art. 43
 1 La personne détenue peut s’adresser au service d’assistance et d’aumônerie de l’établissement
 
 d’exécution pour résoudre ses problèmes personnels, financiers et spirituels. La direction de
+
 l’établissement peut à cet effet également s’adresser à des personnes externes ainsi qu’à des
 organisations publiques ou privées.
 2 Dans la mesure du possible, le service d’assistance élabore en collaboration avec la personne détenue
@@ -646,17 +656,17 @@ confiance dans la perspective de la libération.
 9.4 Travail, formation et perfectionnement, pécule
 Art. 44
 Travail
-1 La personne détenue est tenue d’accomplir le travail qui lui est attribué; la personne aux arrêts peut se
+1 La personne détenue est tenue d'accomplir le travail qui lui est attribué; la personne aux arrêts peut se
 
-procurer elle-même un travail approprié. Il n’y a pas d’obligation de travailler pendant la détention
-provisoire et la privation de liberté à des fins d’assistance.
-2 Pour l’attribution d’un travail, il est tenu compte de l’état de santé de la personne détenue ainsi que, si
+procurer elle-même un travail approprié. Il n'y a pas d'obligation de travailler pendant la détention
+provisoire et le placement [Teneur du 1. 2. 2012] à des fins d'assistance.
+2 Pour l'attribution d'un travail, il est tenu compte de l'état de santé de la personne détenue ainsi que, si
 
 possible, de ses aptitudes et souhaits.
-3 Si elles font leurs preuves, les personnes détenues peuvent également être occupées à l’extérieur,
+3 Si elles font leurs preuves, les personnes détenues peuvent également être occupées à l'extérieur,
 
 individuellement ou en groupe, dans la mesure où elles y consentent et ne présentent pas de danger
-d’évasion ou de récidive.
+d'évasion ou de récidive.
 Art. 45
 Formation et perfectionnement
 Si elles ont les aptitudes et la motivation voulues, les personnes détenues peuvent, en fonction des
@@ -695,7 +705,6 @@ Courrier, téléphone
 et les avocats et avocates peut être limitée ou interdite en cas d’abus. Le contrôle du contenu n’est pas
 admissible.
 2 La personne détenue doit être informée si une lettre n’est pas transmise à son destinataire.
-
 3 La personne détenue peut téléphoner à condition de respecter le règlement de l’établissement
 
 d’exécution. Les communications téléphoniques ne sont transmises que dans les cas urgents. L’alinéa 2
@@ -753,9 +762,9 @@ d'exécution.
 3 La personne détenue ne peut faire valoir de droit à une sortie ni à un congé.
 
 9.7 Ordre et sécurité
+
 Art. 55
 Dispositions de sécurité générales
-
 1 La direction de l’établissement d’exécution édicte les directives nécessaires au maintien de la sécurité.
 2 Pour maintenir la sécurité, l’établissement d’exécution dispose de son propre service de sécurité. Dans
 
@@ -835,9 +844,9 @@ Art. 59
 Situations extraordinaires
 Dans les situations extraordinaires, un état-major de crise décide des mesures et des moyens à engager.
 Sa composition et son cahier des charges sont définis par écrit par la direction de l’établissement
+
 d’exécution.
 9.8 Contrainte directe
-
 Art. 60
 Principe
 La contrainte directe est notamment admissible contre des personnes détenues violentes ou
@@ -909,7 +918,6 @@ avec celle de la collectivité.
 
 limitée au laps de temps requis par les conditions qui l’ont justifiée.
 Art. 65
-
 4. Information
 1 Avant la contrainte, et à moins d’un danger imminent, la personne concernée doit être informée de la
 
@@ -1029,9 +1037,9 @@ la situation personnelle de la personne assistée.
 3 L'obligation de dénoncer selon l'article 48 LiCPM [RSB 271.1] est réservée. [Teneur du 11. 6. 2009]
 
 11. Discipline
+
 Art. 75
 Infractions disciplinaires
-
 1 Les manquements à la présente loi, à ses dispositions d'exécution, au règlement de l'établissement, aux
 
 instructions complémentaires ou aux ordres de la direction de l'établissement d'exécution sont des
@@ -1132,7 +1140,6 @@ ont servi ou qui devaient être utilisés pour commettre une infraction discipli
 2 Ils peuvent être réalisés en faveur du canton, être rendus inutilisables ou détruits. Les droits légitimes de
 
 tiers sont réservés.
-
 Art. 78
 Compétence
 Le service compétent de la Direction de la police et des affaires militaires prononce des sanctions
@@ -1168,10 +1175,11 @@ concernées. [Teneur du 15. 3. 2010]
 
 pour autant que le service de la Direction de la police et des affaires militaires chargé de rendre la décision
 ou de mener l'instruction n'en dispose pas autrement pour de justes motifs. [Teneur du 15. 3. 2010]
-5 Le recours disciplinaire n'a pas d'effet suspensif, sauf si le service de la Direction de la police et des
+5 Le recours disciplinaire n'a pas d'effet suspensif, à moins que l'autorité d'instruction ou de décision de la
 
-affaires militaires chargé de rendre la décision ou de mener l'instruction l'accorde pour de justes motifs à la
-demande des personnes concernées. [Ancien alinéa 4]
+Direction de la police et des affaires militaires n'en décide autrement pour de justes motifs. [Teneur du 20.
+3. 2013]
+
 Art. 81
 Procédure de recours
 1 Les recours contre les décisions rendues par la direction de l’établissement d’exécution doivent être
@@ -1188,10 +1196,10 @@ Recours devant la Cour suprême
 Les décisions et décisions sur recours de la Direction de la police et des affaires militaires sont
 susceptibles de recours devant la Cour suprême [Teneur du 11. 6. 2009] .
 Art. 82
+
 Dispositions complémentaires
 La procédure est régie par la loi sur la procédure et la juridiction administratives.
 13. Frais
-
 13.1 Frais d'exécution
 Art. 83
 1 Les établissements d’exécution perçoivent pour couvrir les frais d’exécution ordinaires une indemnité
@@ -1283,12 +1291,12 @@ Frais d’exécution extraordinaires des jugements des tribunaux bernois
 
 canton en assure le financement préalable. La collectivité publique chargée de l’aide sociale examine les
 prétentions en remboursement pouvant être exigées de tiers conformément à la loi du 11 juin 2001 sur
+
 l’aide sociale (LASoc) [RSB 860.1] et procède à l’encaissement.
 2 Le canton supporte les frais d’exécution extraordinaires dans le cas des personnes étrangères sans
 
 domicile en Suisse, dans la mesure où ces personnes ne peuvent pas y subvenir elles-mêmes.
 Art. 86
-
 Frais d’exécution des jugements des tribunaux extracantonaux
 Les établissements d’exécution perçoivent auprès des autorités de placement extracantonales
 compétentes les frais d’exécution ordinaires et extraordinaires.
@@ -1332,11 +1340,11 @@ pénale applicable aux mineurs (LiCPM); RSB 271.1]:
 3. Loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges (LPFC)
 [RSB 631.1] :
 Art. 93
+
 Abrogation d’un acte législatif
 L’ordonnance du 28 mai 1986 concernant l’exécution des sanctions privatives de liberté ainsi que les
 prisons et établissements pénitentiaires du canton de Berne (ordonnance sur l’exécution des peines) (RSB
 341.11) est abrogée.
-
 Art. 94
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
@@ -1376,3 +1384,8 @@ ROB 10–74; en vigueur dès le 1. 1. 2011
 Disposition transitoire
 La présente modification s'applique également à l'exécution de peines privatives de liberté et de mesures
 qui ont été prononcées avant son entrée en vigueur et ne sont pas encore ou pas entièrement exécutées.
+1.2.2012 L
+ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
+20.3.2013 Li
+ROB 13–65 (II.); L portant introduction de la loi fédérale sur l'asile et de la loi fédérale sur les étrangers
+(LiLFAE); en vigueur dès le 1. 11. 2013
