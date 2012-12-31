@@ -4,18 +4,21 @@ sr: "0.672.915.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/564_584_576"
 title: "Echange de notes du 13 janvier 1950 entre la Suisse et l'Argentine concernant l'imposition des entreprises de navigation maritime ou aérienne"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/564_584_576/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-564_584_576-20010101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/564_584_576/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-564_584_576-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.672.915.45
+
 Echange de notes
 du 13 janvier 1950 entre la Suisse et l’Argentine
 concernant l’imposition des entreprises
-de navigation maritime ou aérienne
-Approuvé par l’Assemblée fédérale le 24 mars 19501
+de navigation maritime ou aérienne1
+Approuvé par l’Assemblée fédérale le 24 mars 19502
 Entré en vigueur avec effet le 1er janvier 1946
+
+(Etat le 1er janvier 2013)
 
 Note suisse
 Texte original
@@ -41,6 +44,10 @@ Argentine et un autre pays et qui sont obtenues par des entreprises constituées
 
 RO 1950 584; FF 1950 I 493
 1
+Cet échange de note a été suspendu et n’était pas applicable du 1er janv. 2001 au 31 déc.
+2012, durant l’application provisoire de la Convention du double imposition du 23 avril
+1997 [RO 2007 4345 4367 4369. RO 2013 4345].
+2
 RO 1950 583
 
 1
@@ -53,7 +60,7 @@ RO 1950 583
 5.
 6.
 
-Impôts
+Double imposition
 
 Par l’expression «exercice de la navigation maritime ou aérienne» on
 entend les opérations de transport de personnes ou choses effectuées par
@@ -101,7 +108,7 @@ Suisse, ainsi que les sociétés de capitaux ou de personnes constituées d’ap
 la législation de la République Argentine et dont le siège de la direction et de
 l’administration centrale se trouve sur le territoire de cet Etat. De même on
 
-Entreprises de navigation maritime ou aérienne –
+Imposition des entreprises de navigation maritime ou aérienne.
 Echange de notes avec l’Argentine
 
 0.672.915.45
@@ -134,4 +141,4 @@ Eduard A. Feer
 
 4
 
-Impôts
+Double imposition
