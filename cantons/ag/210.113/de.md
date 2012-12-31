@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.113"
 title: "Verordnung über die Stiftungsaufsicht"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/4247/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/4248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1217"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Stiftungsaufsicht
-Vom 25. März 1985 (Stand 1. Januar 2012)
+Vom 25. März 1985 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom
@@ -172,62 +172,9 @@ Rechtsmittel
 3
 
 210.113
-§ 15
-Gebühren
-1
-Die Gebühr für die Ermittlung der Aufsichtsbehörde beträgt Fr. 50.– bis Fr. 300.–
-.*
-2
-Die Aufsichtsbehörden erheben nach Massgabe des Aufwandes folgende Gebühren: *
-a) * eine jährliche Grundgebühr für die Ausübung der Aufsicht, bei einem Bruttovermögen
-1.
-bis Fr. 100'000.–
-Fr. 100.– bis Fr. 200.–
-2.
-bis Fr. 500'000.–
-Fr. 300.– bis Fr. 600.–
-3.
-bis Fr. 1'000'000.–
-Fr. 400.– bis Fr. 800.–
-4.
-bis Fr. 5'000'000.–
-Fr. 500.– bis Fr. 1'000.–
-5.
-über Fr. 5'000'000.–
-Fr. 750.– bis Fr. 1'500.–
-b)
-Übernahme der Aufsicht
-Fr. 50.– bis Fr. 300.–
-c)
-Genehmigung von Reglementsänderungen
-Fr. 50.– bis Fr. 300.–
-d) * …
-e)
-Genehmigung der Schlussabrechnung und Ermächtigung zur Löschung im Handelsregister
-Fr. 50.– bis Fr. 300.–
-f)
-Anordnung von Massnahmen zur Behebung von Mängeln
-Fr. 50.– bis Fr. 2'000.–
-3
-Die Änderungs- und Aufhebungsbehörden erheben folgende Gebühren: *
-a)
-Änderung der Stiftungsurkunde
-Fr. 100.– bis Fr. 500.–
-b)
-Aufhebung einer Stiftung
-Fr. 200.– bis Fr. 2'000.–
-4
-Im Beschwerdeverfahren gilt das Dekret vom 14. Oktober 1969 über die Gebühren
-und Entschädigungen in den Verfahren gemäss Gesetz über die Verwaltungsrechtspflege 1).
+§ 15 *
 
-1)
-
-4
-
-AGS Bd. 7 S. 350; heute: Dekret über die Verfahrenskosten (Verfahrenskostendekret,
-VKD) vom 24. November 1987, in Kraft seit 1. Januar 1988 (SAR 221.150).
-
-210.113
+…
 
 § 16
 Inkrafttreten
@@ -248,9 +195,9 @@ SIEBER
 
 1)
 
-AGS Bd. 2 S. 332
+4
 
-5
+AGS Bd. 2 S. 332
 
 210.113
 
@@ -279,8 +226,7 @@ Beschluss
 29.06.2011
 29.06.2011
 29.06.2011
-
-6
+27.06.2012
 
 Inkrafttreten
 01.09.1999
@@ -306,6 +252,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2013
 
 Element
 § 1a
@@ -331,6 +278,7 @@ Ingress
 § 1b Abs. 2
 § 2 Abs. 3
 § 14 Abs. 1
+§ 15
 
 Änderung
 eingefügt
@@ -355,6 +303,7 @@ geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
 aufgehoben
 
 AGS Fundstelle
@@ -381,6 +330,9 @@ AGS 2011/4-5
 AGS 2011/4-5
 AGS 2011/4-5
 AGS 2011/4-5
+AGS 2012/5-8
+
+5
 
 210.113
 
@@ -404,11 +356,14 @@ Ingress
 § 13 Abs. 2
 § 14
 § 14 Abs. 1
+§ 15
 § 15 Abs. 1
 § 15 Abs. 2
 § 15 Abs. 2, lit. a)
 § 15 Abs. 2, lit. d)
 § 15 Abs. 3
+
+6
 
 Beschluss
 25.09.2002
@@ -429,6 +384,7 @@ Beschluss
 25.09.2002
 25.09.2002
 29.06.2011
+27.06.2012
 25.09.2002
 14.07.1999
 14.07.1999
@@ -454,6 +410,7 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2012
+01.01.2013
 01.01.2003
 01.09.1999
 01.09.1999
@@ -478,6 +435,7 @@ totalrevidiert
 aufgehoben
 aufgehoben
 totalrevidiert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -504,10 +462,9 @@ AGS 2002 S. 405
 AGS 2002 S. 405
 AGS 2002 S. 405
 AGS 2011/4-5
+AGS 2012/5-8
 AGS 2002 S. 405
 AGS 1999 S. 173
 AGS 1999 S. 173
 AGS 2002 S. 405
 AGS 2002 S. 405
-
-7
