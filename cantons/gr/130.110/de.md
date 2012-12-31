@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.110"
 title: "Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/50498/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/50503/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9543"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ verordnung, BR 170.310; am 1. November 2012 in Kraft getreten.
 6) SR 141.0
 7) BR 130.100
 
-01.11.2012
+01.01.2013
 
 1
 
@@ -121,7 +121,7 @@ Mit den kantonalen und kommunalen Lebensgewohnheiten und Verhältnissen sowie ei
 
 2
 
-01.11.2012
+01.01.2013
 
 Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
 a)
@@ -172,13 +172,14 @@ unentgeltliche Rechtspflege müssen zurückbezahlt worden sein.
 1) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 2) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 
-01.11.2012
+01.01.2013
 
 3
 
 130.110
 
-Unmündige und
+Minderjährige
+Personen und
 Personen mit
 einer psychischen
 oder geistigen
@@ -187,7 +188,8 @@ Beeinträchtigung
 Anwesenheitsbewilligung
 
 Miteinbezug
-Unmündiger 2)
+minderjähriger
+Kinder 2)
 
 Anrechnung der
 Wohnsitzdauer
@@ -195,7 +197,9 @@ Wohnsitzdauer
 Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
 
 Art. 7a 1)
-Unmündige und Personen mit einer psychischen oder geistigen Beeinträchtigung haben die Eignungsvoraussetzungen entsprechend ihren Fähigkeiten zu erfüllen.
+Minderjährige Personen und Personen mit einer psychischen oder geistigen Beeinträchtigung haben die Eignungsvoraussetzungen entsprechend
+ihren Fähigkeiten zu erfüllen.
+
 Art. 8
 Als Anwesenheitsbewilligung zum dauernden Verbleib gelten die:
 a) Niederlassungsbewilligung (Ausweis C EG/EFTA; Ausweis C);
@@ -203,11 +207,14 @@ b) Aufenthaltsbewilligung ohne Schüler- und Studentenbewilligungen
 (Ausweis B EG/EFTA; Ausweis B);
 c) Kurzaufenthaltsbewilligungen, die im Rahmen eines ununterbrochenen Aufenthaltes erteilt wurden (Ausweis L EG/EFTA).
 Art. 9
-Unmündige, die das 10. Altersjahr vollendet haben, werden in die Einbürgerung der gesuchstellenden Eltern oder des gesuchstellenden Elternteils nur einbezogen, wenn sie seit mindestens zwei Jahren in der Gemeinde, deren Bürgerrecht erworben werden soll, tatsächlich gewohnt haben.
-2
-Unmündige, die zur vorübergehenden Ausbildung ortsabwesend sind,
-können auf Ersuchen der gesuchstellenden Eltern oder des gesuchstellenden Elternteils in die Einbürgerung miteinbezogen werden.
-3 3)
+3)Minderjährige Kinder, die das 10. Altersjahr vollendet haben, werden
+in die Einbürgerung der gesuchstellenden Eltern oder des gesuchstellenden Elternteils nur einbezogen, wenn sie seit mindestens zwei Jahren in
+der Gemeinde, deren Bürgerrecht erworben werden soll, tatsächlich
+gewohnt haben.
+2 4)
+Minderjährige Kinder, die zur vorübergehenden Ausbildung ortsabwesend sind, können auf Ersuchen der gesuchstellenden Eltern oder des
+gesuchstellenden Elternteils in die Einbürgerung miteinbezogen werden.
+3 5)
 Disziplinarische und strafrechtliche Vorkommnisse oder sonstiges
 negatives Verhalten schliessen einen Einbezug in der Regel aus.
 1
@@ -215,37 +222,42 @@ negatives Verhalten schliessen einen Einbezug in der Regel aus.
 Art. 10
 Die Bürgergemeinden können die Dauer des Wohnsitzes in anderen Gemeinden des Kantons nur soweit anrechnen, als sie die Mindestwohnsitzdauer von vier Jahren überschritten haben.
 
+1) Fassung gemäss Art. 39 der Verordnung zum Kindes- und Erwachsenenschutz,
+
+BR 215.010; am 1. Januar 2013 in Kraft getreten.
+2) Fassung gemäss Art. 39 der Verordnung zum Kindes- und Erwachsenenschutz,
+
+BR 215.010; am 1. Januar 2013 in Kraft getreten.
+3) Fassung gemäss Art. 39 der Verordnung zum Kindes- und Erwachsenenschutz,
+
+BR 215.010; am 1. Januar 2013 in Kraft getreten.
+4) Fassung gemäss Art. 39 der Verordnung zum Kindes- und Erwachsenenschutz,
+
+BR 215.010; am 1. Januar 2013 in Kraft getreten.
+5) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
+
+4
+
+01.01.2013
+
+Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
+
 2.
-Gesuch
-1. Beilagen
-allgemein
+
+130.110
 
 VERFAHREN
 
 Art. 11
 1
-Die erforderlichen Urkunden, Ausweise und Bescheinigungen sind dem
-Einbürgerungsgesuch im Original oder in amtlich beglaubigter Kopie beizulegen. Gesuchsbeilagen, die nicht in einer Landessprache abgefasst
+Die erforderlichen Urkunden, Ausweise und Bescheinigungen sind dem Gesuch
+Beilagen
+Einbürgerungsgesuch im Original oder in amtlich beglaubigter Kopie bei- 1.
+allgemein
+zulegen. Gesuchsbeilagen, die nicht in einer Landessprache abgefasst
 sind, müssen mit einer amtlich beglaubigten Übersetzung ergänzt werden.
-
-1) Einfügung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft ge-
-
-treten
-2) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
-3) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
-
-4
-
-01.11.2012
-
-Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
-
 2
-
-130.110
-
 Die Dokumente dürfen in der Regel nicht älter als sechs Monate sein.
-
 Art. 12
 Das Einbürgerungsgesuch ist auf dem amtlichen Formular zu stellen und 2. Schweizerinnen und
 mit folgenden Unterlagen bei der Bürgergemeinde einzureichen:
@@ -268,12 +280,7 @@ Art. 13
 Das Einbürgerungsgesuch ist auf dem amtlichen Formular zu stellen und 3. Ausländerinnen
 und Ausländer
 mit folgenden Unterlagen beim Amt einzureichen:
-7)Geburtsurkunden für sich, die Ehegattin oder den Ehegatten, die
-a)
-eingetragene Partnerin oder den eingetragenen Partner sowie die miteinbezogenen Kinder;
-b) 8)Nachweis über alle bisherigen Zivilstandsänderungen (Ehescheine,
-Partnerschaftsausweise, Urteile über Scheidung oder Auflösung der
-eingetragenen Partnerschaft, Ungültig- oder Verschollenenerklärung,
+
 1) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 2) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 3) Einfügung
@@ -285,15 +292,16 @@ in Kraft getreten.
 4) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 5) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 6) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
-7) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
-8) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
-01.11.2012
+01.01.2013
 
 5
 
 130.110
 
 Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
+
+a)
+b)
 
 c)
 d)
@@ -308,8 +316,11 @@ l)
 
 Eintreten
 
-Meldepflicht
-
+1)Geburtsurkunden für sich, die Ehegattin oder den Ehegatten, die
+eingetragene Partnerin oder den eingetragenen Partner sowie die miteinbezogenen Kinder;
+2)Nachweis über alle bisherigen Zivilstandsänderungen (Ehescheine,
+Partnerschaftsausweise, Urteile über Scheidung oder Auflösung der
+eingetragenen Partnerschaft, Ungültig- oder Verschollenenerklärung,
 Todesurkunden früherer Ehegattinnen oder Ehegatten, eingetragener
 Partnerinnen oder Partner sowie Urkunden über die Änderung des
 Namens);
@@ -317,17 +328,16 @@ Nachweis des Besitzes der elterlichen Sorge, sofern diese nicht durch
 die Eltern gemeinsam ausgeübt wird;
 Ausweis über die Staatsangehörigkeit sowie Ausländerausweis;
 Nachweis des Aufenthaltsstatus während der erforderlichen Wohnsitzdauer;
-1)Wohnsitzbescheinigungen für die gesetzlich vorgeschriebenen Fristen;
+3)Wohnsitzbescheinigungen für die gesetzlich vorgeschriebenen Fristen;
 Auszug aus dem Schweizerischen Zentralstrafregister;
-2)Auszug aus dem Betreibungsregister für die letzten fünf Jahre;
-3)Bescheinigung der aktuellen Steuerfaktoren und der Bezahlung der
+4)Auszug aus dem Betreibungsregister für die letzten fünf Jahre;
+5)Bescheinigung der aktuellen Steuerfaktoren und der Bezahlung der
 veranlagten Steuern;
 Angaben über allfällige Schulden;
 Lebenslauf;
 gültiger Arbeitsvertrag.
 
-Art. 14 4)
-1
+Art. 14 6)
 Auf das Gesuch kann eingetreten werden, wenn die Wohnsitzvoraussetzungen erfüllt sind, kein hängiges Strafverfahren oder ein Strafregistereintrag besteht und nicht mehrere Übertretungsstrafen innert der vergangenen fünf Jahre vorliegen.
 2
 Bei Jugendlichen dürfen überdies keine strafrechtlichen Verurteilungen
@@ -335,40 +345,39 @@ durch die Jugendanwaltschaft wegen eines Verbrechens beziehungsweise
 Vergehens innert der vergangenen fünf beziehungsweise drei Jahren vorliegen.
 3
 Bei Ausländerinnen und Ausländern dürfen zudem keine fremdenpolizeiliche Gründe gegen eine Einbürgerung sprechen.
-Art. 15
-1 5)
-Die Gesuchstellerin oder der Gesuchsteller ist nach Einreichung des
-Gesuchs verpflichtet, der Bürgergemeinde oder dem Amt unverzüglich zu
-melden:
+1
 
 1) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 2) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 3) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
-4) Fassung der Absätze 1 und 2 sowie Einfügung von Absatz 3 gemäss RB vom
+4) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
+5) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
+6) Fassung der Absätze 1 und 2 sowie Einfügung von Absatz 3 gemäss RB vom
 
 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
-5) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 
 6
 
-01.11.2012
+01.01.2013
 
 Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
 
 130.110
 
-1)Eingetretene Änderungen des Personen- und Familienstandes, des
+Art. 15
+1 1)
+Die Gesuchstellerin oder der Gesuchsteller ist nach Einreichung des Meldepflicht
+Gesuchs verpflichtet, der Bürgergemeinde oder dem Amt unverzüglich zu
+melden:
+a) 2)Eingetretene Änderungen des Personen- und Familienstandes, des
 Namens und der Wohnadresse sowie bei Geburten und Todesfällen;
-b) 2)Eingetretene Änderungen von Tatsachen, die für den Einbürgerungsentscheid erheblich sind.
+b) 3)Eingetretene Änderungen von Tatsachen, die für den Einbürgerungsentscheid erheblich sind.
 2
 Die Bürgergemeinde erstattet dem Amt bei Ausländerinnen und Ausländern sowie bei Personen, die das Kantonsbürgerrecht nicht besitzen, soweit erforderlich Meldung gemäss Absatz 1 litera a und b.
-
-a)
-
 Art. 16
 Die am Verfahren Beteiligten sind verpflichtet, den zuständigen Einbürge- Mitwirkungsrungsbehörden wahrheitsgemäss Auskünfte zu erteilen. Dies betrifft ins- pflicht
 besondere den bisherigen Lebenslauf, die Familienverhältnisse, die Einkommens- und Vermögensverhältnisse sowie allfällige Schulden und Vorstrafen.
-Art. 16a 3)
+Art. 16a 4)
 1
 Die kantonalen und kommunalen Behörden sowie die Stimmberech- Schutz der
 tigten der Bürgergemeindeversammlung haben die Privatsphäre der Ge- Privatsphäre
@@ -385,26 +394,29 @@ f) Feststellung und Begründung der Eignung oder fehlenden Eignung.
 3
 Besonders schützenswerte Personendaten sowie detaillierte Informationen über die Lebensverhältnisse dürfen den Stimmberechtigten der
 Bürgergemeindeversammlung nicht bekannt gegeben werden.
-Art. 17
-1
-Die Bürgergemeinde kann die Vornahme der Erhebungen dem Vorstand Gemeindebürgerrecht
-oder einer besonderen Kommission übertragen.
-
 1) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
-2) Fassung
+2) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
+3) Fassung
 
 gemäss Verordnung über die Anpassung von regierungsrätlichen
 Verordnungen an das Bundesgesetz über die eingetragene Partnerschaft
 gleichgeschlechtlicher Paare Art. 1, Ziff. 1, AGS 2007, 1030; am 1. April 2007
 in Kraft getreten.
-3) Einfügung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
-01.11.2012
+4) Einfügung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
+01.01.2013
 
 7
 
 130.110
 
+Gemeindebürgerrecht
+
 Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
+
+Art. 17
+1
+Die Bürgergemeinde kann die Vornahme der Erhebungen dem Vorstand
+oder einer besonderen Kommission übertragen.
 2
 Das zuständige Organ der Bürgergemeinde ist verpflichtet, die formellen
 und materiellen Einbürgerungsvoraussetzungen zu überprüfen. Ausländische Gesuchstellerinnen und Gesuchsteller sind persönlich anzuhören. In
@@ -417,7 +429,6 @@ Bei Einbürgerungsverfahren ausländischer Personen sind rechtskräftige
 Abschreibungsentscheide infolge eines Gesuchsrückzugs oder eines
 Wohnsitzwechsels sowie ablehnende Einbürgerungsentscheide dem Amt
 unter Rückerstattung der Akten mitzuteilen.
-
 Art. 18
 Nachdem die Bürgergemeinde die Zusicherung des Gemeindebürgerrechts mit den Akten übermittelt hat, tätigt das Amt nötigenfalls zusätzliche Abklärungen, holt wenn erforderlich die Einbürgerungsbewilligung
 des Bundes ein und bereitet die Verfügung zuhanden des Departements
@@ -454,16 +465,17 @@ Das Amt archiviert die Einbürgerungsakten von Ausländerinnen und
 Ausländern.
 3
 Einbürgerungsakten sind während mindestens 50 Jahren aufzubewahren.
-4
-Durch Mikroverfilmung oder elektronische Speicherung gesicherte Akten können nach zehn Jahren vernichtet werden.
 
-01.11.2012
+01.01.2013
 
 Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
 
-III.
-
 130.110
+
+Durch Mikroverfilmung oder elektronische Speicherung gesicherte Akten können nach zehn Jahren vernichtet werden.
+4
+
+III.
 
 Entlassung aus dem Bürgerrecht
 
@@ -494,7 +506,6 @@ Die Entlassung aus dem Schweizer Bürgerrecht hat den Verlust des Kantonsbürger
 Art. 23
 Der Verlust des Bürgerrechts tritt mit der Zustellung der Entlassungsur- Rechtswirksamkeit
 kunde ein.
-
 1) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 2) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 3) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
@@ -506,7 +517,7 @@ gleichgeschlechtlicher Paare Art. 1, Ziff. 1, AGS 2007, 1031; am 1. April 2007
 in Kraft getreten.
 5) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
 6) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
-01.11.2012
+01.01.2013
 
 9
 
@@ -536,7 +547,7 @@ Ehepaar und in eingetragener Partnerschaft leFr. 150.– bis 700.–
 bendes Paar mit Kindern
 Elternteil mit Kindern
 Fr. 100.– bis 500.–
-Unmündige Einzelperson
+Minderjährige Einzelperson
 Fr. 100.– bis 300.–
 Art. 25 2)
 Für Entscheide im Einbürgerungsverfahren von Ausländerinnen und Ausländern erhebt der Kanton je nach Arbeitsaufwand folgende Gebühren:
@@ -548,7 +559,7 @@ Ehepaar und in eingetragener Partnerschaft le- Fr. 150.– bis 1 600.–
 bendes Paar mit Kindern
 Elternteil mit Kindern
 Fr. 100.– bis 1 300.–
-Unmündige Einzelperson
+Minderjährige Einzelperson
 Fr. 100.– bis 900.–
 
 Entlassung aus
@@ -565,15 +576,16 @@ Die Gebühr kann bis auf den doppelten Betrag erhöht werden, wenn die
 Behandlung des Gesuchs einen überdurchschnittlichen Arbeitsaufwand
 erfordert.
 
-1) Fassung gemäss Verordnung über die Anpassung von regierungsrätlichen Ver-
+1) Fassung gemäss Art. 39 der Verordnung zum Kindes- und Erwachsenenschutz,
 
-ordnungen an das Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 1, AGS 2007, 1031; am 1. April 2007 in Kraft
-getreten.
-2) Fassung gemäss RB vom 15. Dezember 2009; am 1. Januar 2010 in Kraft getreten
+BR 215.010; am 1. Januar 2013 in Kraft getreten.
+2) Fassung gemäss Art. 39 der Verordnung zum Kindes- und Erwachsenenschutz,
+
+BR 215.010; am 1. Januar 2013 in Kraft getreten.
 
 10
 
-01.11.2012
+01.01.2013
 
 Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV)
 
@@ -605,7 +617,7 @@ In-Kraft-Treten
 Art. 31
 Die Verordnung tritt gleichzeitig mit dem Gesetz in Kraft.
 
-01.11.2012
+01.01.2013
 
 In-Kraft-Treten
 
