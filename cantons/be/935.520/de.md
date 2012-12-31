@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.520"
 title: "Lotterieverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/99563/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/99571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -352,27 +352,36 @@ an den Lotteriefonds.
 
 [Fassung vom 26. 4. 2006]
 
+Art. 29a [Eingefügt am 7. 11. 2012]
+Grundsatz
+1 Die dem Kanton zufliessenden Erträge aus Lotterien und Wetten werden nach Massgabe der
+
+Gesetzgebung über Lotterien und Wetten und über die Kulturförderung verwendet.
+2 Für den Kulturförderungsfonds gemäss Artikel 34 des Kantonalen Kulturförderungsgesetzes vom 12.
+
+Juni 2012 (KKFG [BSG 423.11]) gelten die Bestimmungen der Kulturförderungsgesetzgebung.
 2. Verwendung der dem Kanton zufliessenden Erträge aus Lotterien (Lotteriegelder)
 2.1 Allgemeine Bestimmungen
 Art. 30
-Anlage und Verwaltung der Fonds
-1 Die Guthaben des Lotteriefonds und des Fonds für kulturelle Aktionen werden gemäss dem für den
+Anlage und Verwaltung des Lotteriefonds [Fassung vom 7. 11. 2012]
 
-Kanton Bern gültigen Kontokorrentsatz der Berner Kantonalbank verzinst. Weist ein Fonds einen
-negativen Saldo aus, so sind Passivzinsen gemäss dem für den Kanton Bern gültigen KreditKontokorrentsatz der Berner Kantonalbank geschuldet.
+1 Die Guthaben des Lotteriefonds werden gemäss dem für den Kanton Bern gültigen Kontokorrentsatz der
+
+Berner Kantonalbank verzinst. Weist der Fonds einen negativen Saldo aus, so sind Passivzinsen gemäss
+dem für den Kanton Bern gültigen Kredit-Kontokorrentsatz der Berner Kantonalbank geschuldet. [Fassung
+vom 7. 11. 2012]
 2 Über die Mittel darf nur mit Doppelunterschrift verfügt werden. Die entsprechenden Bestimmungen der
 
 Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und Leistungen (FLV) [BSG 621.1]
 gelten sinngemäss.
-
 3 Die Geschäftsvorfälle sind auf geeignete Weise aufzuzeichnen. In der Staatsrechnung wird ein
 
-Kontokorrent-Konto für den Lotteriefonds und den Fonds für kulturelle Aktionen geführt.
+Kontokorrent-Konto für den Lotteriefonds geführt. [Fassung vom 7. 11. 2012]
 Art. 31
 Ausgabenbefugnisse
-1 Die Polizei- und Militärdirektion und die Erziehungsdirektion beschliessen über Ausgaben aus dem
+1 Die Polizei- und Militärdirektion beschliesst über Ausgaben aus dem Lotteriefonds nur bis 20 000
 
-Lotteriefonds bzw. dem Fonds für kulturelle Aktionen nur bis 20 000 Franken.
+Franken. [Fassung vom 7. 11. 2012]
 2 Beiträge über 20 000 Franken werden vom Regierungsrat bewilligt, bei Überschreitung seiner
 
 verfassungsmässigen Ausgabenbefugnisse vom Grossen Rat.
@@ -386,17 +395,15 @@ vom 13. September 2004 über das Sonderstatut des Berner Juras und über die fra
 Minderheit des zweisprachigen Amtsbezirks Biel [Sonderstatutsgesetz, SStG] [BSG 102.1]). [Eingefügt am
 2. 11. 2005]
 
-Art. 32
+Art. 32 [Fassung vom 7. 11. 2012]
 Verwaltungskosten
-Die Verwaltungskosten des Lotteriefonds und des Fonds für kulturelle Aktionen werden dem jeweiligen
-Fonds belastet.
+Die Verwaltungskosten des Lotteriefonds werden dem Fonds belastet.
 2.2 Grundsätze für die Beitragsgewährung
 Art. 33
 Beitragsgesuch
 1 Das Gesuch um einen Beitrag aus dem Lotteriefonds ist der Verwaltung des Lotteriefonds der Polizei-
 
-und Militärdirektion, das Gesuch um einen Beitrag aus dem Fonds für kulturelle Aktionen dem Amt für
-Kultur der Erziehungsdirektion einzureichen.
+und Militärdirektion einzureichen. [Fassung vom 7. 11. 2012]
 2 Dem Gesuch sind alle sachdienlichen Unterlagen, mindestens aber ein Kostenvoranschlag und ein
 
 Finanzierungsplan beizulegen. Es ist anzugeben, an welche Stellen ebenfalls Beitragsgesuche gerichtet
@@ -420,13 +427,13 @@ oder kantonaler Bedeutung sind und einer breiten Öffentlichkeit zugänglich sin
 4 Der Beitragssatz beträgt in der Regel maximal 40 Prozent der anrechenbaren Kosten. Bei Vorhaben von
 
 kantonaler Bedeutung kann der Beitragssatz erhöht werden.
+
 5 Eine Beitragszusicherung erlischt nach Ablauf von fünf Jahren ab dem Datum der Zusicherung. Die
 
 Verwaltung des Lotteriefonds kann die Frist auf Gesuch hin verlängern.
 6 Beiträge können mit Auflagen und Bedingungen versehen werden.
 
 Art. 36
-
 Beiträge für Bauten und Anlagen
 1 Beiträge für Bauten und Anlagen werden in der Regel gestützt auf den Kostenvoranschlag, der als
 
@@ -465,9 +472,7 @@ eine Rückerstattungspflicht gemäss Artikel 44 des Lotteriegesetzes [BSG 935.52
 2 Die Rückerstattungspflicht verjährt nach fünf Jahren.
 
 Art. 40
-Mitwirkung der Polizei- und Militärdirektion bei Beiträgen aus dem Fonds für kulturelle Aktionen
-Die Beschlussentwürfe für Beiträge aus dem Fonds für kulturelle Aktionen sind der Polizei- und
-Militärdirektion zum Mitbericht zu unterbreiten.
+... [Aufgehoben am 7. 11. 2012]
 2.3 Wiederkehrende Beiträge [Eingefügt am 2. 11. 2005]
 Art. 40a [Eingefügt am 2. 11. 2005]
 1 Wiederkehrende Beiträge aus dem Lotteriefonds gemäss Artikel 48a des Lotteriegesetzes vom 4. Mai
@@ -491,7 +496,6 @@ Der Zugang der Öffentlichkeit zu den Anlagen muss gewährleistet sein.
 finanzielle Notwendigkeit ausgewiesen ist.
 3. Schluss- und Übergangsbestimmungen
 Art. 41
-
 Hängige Gesuche
 Gesuche, die zum Zeitpunkt des Inkrafttretens dieser Verordnung hängig sind, werden nach den
 Bestimmungen dieser Verordnung behandelt.
@@ -519,3 +523,6 @@ BAG 06–54, in Kraft am 1. 1. 2007
 Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
 14.10.2009 V
 BAG 09–119, in Kraft am 1. 1. 2010
+7.11.2012 V
+über die Organisation der kantonalen Kulturförderung und die Kulturkommissionen, BAG 12–105 (Art. 35),
+in Kraft am 1. 1. 2013
