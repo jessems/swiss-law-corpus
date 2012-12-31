@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "922.31"
 title: "Reglement zum Ressourcenprojekt Ammoniak der Zentralschweizer Kantone Uri, Schwyz, Obwalden, Nidwalden und Zug"
 lang: "de"
-version: "2010-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/922.31/versions/846/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/922.31/versions/1111/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21253"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>zum Ressourcenprojekt Ammoniak der Zentralschweizer Kantone Uri, Schwyz, Obwalden, Nidwalden und Zug
 
-Vom 5. Februar 2010 (Stand 1. Januar 2010)
+Vom 5. Februar 2010 (Stand 1. Januar 2013)
 
 Das Landwirtschaftsamt des Kantons Zug,
 
@@ -27,8 +27,9 @@ verfügt:
 
 <sup>1</sup> Der Kanton fördert im Rahmen des jährlichen Voranschlags und des sogenannten Ressourcenprojekts Ammoniak der Kantone Uri, Schwyz, Obwalden, Nidwalden und Zug bis längstens 2015 die Verminderung der Ammoniakverluste aus der Landwirtschaft mit einzelbetrieblichen Beiträgen
 
-- a) beim Ausbringen der Hofdünger mit Schleppschlauchverteilern und
-- b) bei zusätzlichen baulichen Massnahmen bei Ställen und deren Einrichtungen.
+- a) \* mit Schleppschlauchverteilern,
+- b) \* deren Einrichtungen und
+- c) \* bei stickstoffoptimierter Milchvieh- und Schweinefütterung.
 
 <sup>2</sup> Die Förderung setzt eine finanzielle Leistung des Bundes voraus. Diese ist zeitlich befristet bis längstens Ende 2015.
 
@@ -87,6 +88,34 @@ verfügt:
 
 <sup>2</sup> Das Landwirtschaftsamt legt in Abstimmung mit den Empfehlungen der überkantonalen Begleitgruppe zum Ressourcenprojekt Ammoniak der Kantone Uri, Schwyz, Obwalden, Nidwalden und Zug die anrechenbaren Kosten fest.
 
+# 3.a. Förderung stickstoffoptimierte Fütterung \*
+
+###### § 8a \* Voraussetzungen
+
+<sup>1</sup> Beiträge für die stickstoffoptimierte Milchviehfütterung werden ausgerichtet, wenn dadurch die Ammoniakausscheidungen bei den Milchkühen verringert werden. Referenzwert ist der durchschnittliche Milchharnstoffwert des Jahres 2012. Für die Beitragsberechtigung muss der durchschnittliche Milchharnstoffwert eines Jahres gegenüber dem Referenzwert gemäss Absatz 3 verringert werden.
+
+<sup>2</sup> Beiträge für die stickstoffoptimierte Schweinefütterung werden ausgerichtet, wenn dadurch die Ammoniakausscheidungen bei den Schweinen verringert werden und das Futter die festgelegten Rohproteingehalte nicht überschreitet.
+
+<sup>3</sup> Das Landwirtschaftsamt legt für die stickstoffoptimierte Milchviehfütterung in Abstimmung mit den Empfehlungen der nationalen Arbeitsgruppe zum Ammoniak-Ressourcenprojekt die anerkannten Messmethoden für den Nachweis der Michharnstoffwerte, die Anzahl Milchharnstoffmessungen je Jahr und die minimale Verminderung der Milchharnstoffwerte je Jahr für die Beitragsberechtigung fest.
+
+<sup>4</sup> Das Landwirtschaftsamt legt für die stickstoffoptimierte Schweinefütterung in Abstimmung mit den Empfehlungen der nationalen Arbeitsgruppe zum Ammoniak-Ressourcenprojekt die Schweinekategorien, die maximalen Rohproteingehalte des Schweinefutters und die Methodik des Nachweises der Futtergehalte fest.
+
+###### § 8b \* Beiträge
+
+<sup>1</sup> Der Beitrag bei der Verminderung der Milchharnstoffwerte mit einer stickstoffoptimierten Milchviehfütterung beträgt höchstens Fr. 75.– je Jahr, massgebende Milchkuh-Grossvieheinheit und Milligramm Verminderung des Harnstoffwertes je Deziliter Milch.
+
+<sup>2</sup> Der Beitrag beim Einsatz der stickstoffoptimierten Fütterung bei den Schweinen beträgt höchstens Fr. 35.– je Jahr und massgebende Grossvieheinheit der betreffenden Schweinekategorie.
+
+###### § 8c \* Kürzung und Verweigerung von Beiträgen
+
+<sup>1</sup> Die Beiträge können nach § 4 gekürzt oder verweigert werden.
+
+###### § 8d \* Nachweispflicht
+
+<sup>1</sup> Für den Nachweis der Verminderung der Ammoniakverluste durch die stickstoffoptimierte Milchviehfütterung werden die notwendigen Daten zu den Milchharnstoffwerten mit Zustimmung des Gesuchstellers bzw. der Gesuchstellerin durch das Landwirtschaftsamt von den Datenbanken der anerkannten Organisationen bezogen.
+
+<sup>2</sup> Der Gesuchsteller bzw. die Gesuchstellerin hat unaufgefordert jährlich bis spätestens Ende Jahr den Nachweis des Einsatzes des stickstoffoptimierten Schweinefutters zu erbringen.
+
 # 4. Kontrollen und Verfahren
 
 ###### § 9 Kontrollen
@@ -97,7 +126,7 @@ verfügt:
 
 ###### § 10 Beitragsgesuche
 
-<sup>1</sup> Gesuche für Beiträge nach § 3 sind bis spätestens 15. März des ersten Beitragsjahres beim Landwirtschaftsamt einzureichen.
+<sup>1</sup> Gesuche für Beiträge nach § 3 und 8b sind bis spätestens 15. März des ersten Beitragsjahres beim Landwirtschaftsamt einzureichen. \*
 
 <sup>2</sup> Gesuche für Beiträge nach § 4 können laufend, aber zwingend vor Ausführung der baulichen Massnahmen, beim Landwirtschaftsamt eingereicht werden.
 
@@ -122,11 +151,29 @@ GS 30, 443
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 05.02.2010 | 01.01.2010 | Erlass | Erstfassung | GS 30, 443 |
+| 17.12.2012 | 01.01.2013 | § 1 Abs. 1, a) | geändert | GS 31, 701 |
+| 17.12.2012 | 01.01.2013 | § 1 Abs. 1, b) | geändert | GS 31, 701 |
+| 17.12.2012 | 01.01.2013 | § 1 Abs. 1, c) | eingefügt | GS 31, 701 |
+| 17.12.2012 | 01.01.2013 | Titel 3.a. | eingefügt | GS 31, 701 |
+| 17.12.2012 | 01.01.2013 | § 8a | eingefügt | GS 31, 701 |
+| 17.12.2012 | 01.01.2013 | § 8b | eingefügt | GS 31, 701 |
+| 17.12.2012 | 01.01.2013 | § 8c | eingefügt | GS 31, 701 |
+| 17.12.2012 | 01.01.2013 | § 8d | eingefügt | GS 31, 701 |
+| 17.12.2012 | 01.01.2013 | § 10 Abs. 1 | geändert | GS 31, 701 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.02.2010 | 01.01.2010 | Erstfassung | GS 30, 443 |
+| § 1 Abs. 1, a) | 17.12.2012 | 01.01.2013 | geändert | GS 31, 701 |
+| § 1 Abs. 1, b) | 17.12.2012 | 01.01.2013 | geändert | GS 31, 701 |
+| § 1 Abs. 1, c) | 17.12.2012 | 01.01.2013 | eingefügt | GS 31, 701 |
+| Titel 3.a. | 17.12.2012 | 01.01.2013 | eingefügt | GS 31, 701 |
+| § 8a | 17.12.2012 | 01.01.2013 | eingefügt | GS 31, 701 |
+| § 8b | 17.12.2012 | 01.01.2013 | eingefügt | GS 31, 701 |
+| § 8c | 17.12.2012 | 01.01.2013 | eingefügt | GS 31, 701 |
+| § 8d | 17.12.2012 | 01.01.2013 | eingefügt | GS 31, 701 |
+| § 10 Abs. 1 | 17.12.2012 | 01.01.2013 | geändert | GS 31, 701 |
 
 [^1]: BGS 921.1
