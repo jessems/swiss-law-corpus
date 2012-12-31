@@ -4,33 +4,357 @@ sr: "412.101.221.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/758"
 title: "Ordonnance du SEFRI du 16 octobre 2009 sur la formation professionnelle initiale d'assistante en traitement de surface/assistant en traitement de surface avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/758/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-758-20100101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/758/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-758-20130101-fr-xml.xml"
+format: "akn"
 ---
 
-Ordonnance
-
 412.101.221.20
 
-sur la formation professionnelle initiale d’assistante en traitement
-de surface/assistant en traitement de surface
-avec attestation fédérale de formation professionnelle (AFP)1
-du 16 octobre 2009 (Etat le 1er janvier 2010)
+Ordonnance du SEFRI**<sup>[^1]</sup>**<br>sur la formation professionnelle initiale <br>Assistante en traitement de surface/Assistant en traitement de surface <br>avec attestation fédérale de formation professionnelle (AFP)
 
-Entrée en vigueur le 1er janvier 2010
+du 16 octobre 2009 (Etat le 1<sup>er</sup> janvier 2013)
 
-RO 2009 6187
-1
-La présente ordonnance n’est publiée ni dans le RO, ni dans le RS. Elle peut être obtenue
-auprès de l’Office fédéral des constructions et de la logistique, Vente des publications
-fédérales, 3003 Berne, www.bundespublikationen.ch. Le texte paraît sur Internet à
-l’adresse http://www.bbt.admin.ch/themen/grundbildung/00470/index.html?lang=fr
+| 42004 | Assistante en traitement de surface AFP/ Assistant en traitement de surface AFP Oberflächenpraktikerin EBA/Oberflächenpraktiker EBA Assistente in trattamenti di superficie CFP |
+|---|---|
 
-1
+Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d'Etat à l'économie,
 
-412.101.221.20
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^4],
 
-2
+arrête:
 
-Formation professionnelle
+# Section 1 Objet, domaines spécifiques et durée
+
+###### Art. 1 Profil de la profession et domaines spécifiques
+
+<sup>1</sup>
+
+Les assistants en traitement de surface de niveau AFP maîtrisent notamment les activités suivantes et se distinguent par les comportements ci-après:
+
+- a. ils comprennent les processus en lien avec le traitement de différentes surfaces de matériaux;
+- b. ils exécutent des travaux de traitement de surfaces sur instructions et en fonction des spécifications du mandant;
+- c. ils effectuent leurs travaux dans les règles de l’art et selon des critères économiques et écologiques;
+- d. ils exécutent les travaux qui leur sont confiés de manière autonome et disposent des connaissances de base en physique et en chimie nécessaires à leurs activités ainsi que d’un savoir-faire pratique. Ils sont consciencieux et résistants;
+- e. ils travaillent en appliquant les prescriptions de sécurité et planifient les travaux de sorte à éviter les accidents et à protéger l’environnement;
+- f. ils utilisent les ressources avec soin.
+
+<sup>2</sup>
+
+Les assistants en traitement de surface de niveau AFP peuvent choisir entre les domaines spécifiques suivants:
+
+- a. zingage à chaud;
+- b. électroplastie;
+- c. oxydation anodique de l’aluminium.
+
+<sup>3</sup> Le domaine spécifique choisi est inscrit dans le contrat d’apprentissage avant le début de la formation professionnelle initiale.
+
+###### Art. 2 Durée et début
+
+<sup>1</sup> La formation professionnelle initiale dure 2 ans.
+
+<sup>2</sup> Le début de la formation professionnelle initiale est coordonné avec la formation dispensée par l’école professionnelle fréquentée.
+
+# Section 2 Objectifs et exigences
+
+###### Art. 3 Compétences opérationnelles
+
+<sup>1</sup> Les objectifs et les exigences de la formation professionnelle initiale sont présentés en termes de compétences opérationnelles aux art. 4 à 6.
+
+<sup>2</sup> Ils s’appliquent à tous les lieux de formation.
+
+###### Art. 4 Compétences professionnelles
+
+Les compétences professionnelles concernent les connaissances et les aptitudes relatives aux domaines suivants:
+
+- a. technologie;
+- b. connaissances de base en physique et chimie;
+- c. calcul professionnel;
+- d. sécurité au travail et protection de la santé;
+- e. assurance qualité et contrôle de la qualité;
+- f. protection de l’environnement.
+
+###### Art. 5 Compétences méthodologiques
+
+Les compétences méthodologiques concernent les connaissances et les aptitudes relatives aux domaines suivants:
+
+- a. techniques de travail et résolution de problèmes;
+- b. approche et action interdisciplinaires axées sur les processus;
+- c. stratégies d’apprentissage;
+- d. techniques de créativité;
+- e. approche systémique;
+- f. comportement écologique.
+
+###### Art. 6 Compétences sociales et personnelles
+
+Les compétences sociales et personnelles concernent les connaissances et les aptitudes relatives aux domaines suivants:
+
+- a. conscience professionnelle;
+- b. apprentissage tout au long de la vie;
+- c. capacité à communiquer;
+- d. capacité à gérer des conflits;
+- e. aptitude au travail en équipe;
+- f. civilité;
+- g. résistance au stress.
+
+# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+
+###### Art. 7
+
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+
+<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
+
+<sup>3</sup>
+
+En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
+
+- a.
+  travaux exposant les jeunes à des agents chimiques dangereux pour la santé signalés par une phrase R conformément à l’ordonnance du 18 mai 2005 sur les produits chimiques[^5]:
+  - 1. substances avec effets irréversibles (R39),
+  - 2. substances pouvant entraîner une sensibilisation par inhalation (R42),
+  - 3. substances pouvant entraîner une sensibilisation par contact avec la peau (R43),
+  - 4. substances pouvant provoquer le cancer (R40, R45),
+  - 5. substances pouvant provoquer des altérations génétiques héréditaires (R46),
+  - 6. substances risquant d’avoir des effets graves pour la santé en cas d’exposition prolongée (R48),
+  - 7. substances pouvant altérer la fertilité (R60),
+  - 8. substances pouvant entraîner pendant la grossesse des effets néfastes pour l’enfant (R61);
+- b. travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent en règle générale ni les identifier ni les prévenir.
+
+<sup>4</sup> Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés aux risques élevés, qui sont définis dans les objectifs évaluateurs du plan de formation en matière de sécurité au travail et de protection de la santé.
+
+# Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
+
+###### Art. 8 Parts assumées par les différents lieux de formation
+
+<sup>1</sup> La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
+
+<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 720 périodes d’enseignement. Parmi celles-ci, 80 périodes sont consacrées à l’enseignement du sport.
+
+<sup>3</sup> Les cours interentreprises comprennent au total 16 jours de cours au minimum et 20 au maximum, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
+
+###### Art. 9 Langue d’enseignement
+
+<sup>1</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
+
+<sup>2</sup> L’enseignement bilingue est recommandé dans la langue nationale du lieu d’implantation de l’école et dans une autre langue nationale ou l’anglais.
+
+<sup>3</sup> Les cantons peuvent admettre d’autres langues d’enseignement.
+
+# Section 5 Plan de formation et culture générale
+
+###### Art. 10 Plan de formation
+
+<sup>1</sup> Un plan de formation, élaboré par l’organisation compétente du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+
+<sup>2</sup>
+
+Le plan de formation détaille les compétences opérationnelles décrites aux art. 4 à 6 de la manière suivante:
+
+- a. il justifie l’importance de ces compétences pour la formation professionnelle initiale;
+- b. il détermine les comportements attendus sur le lieu de travail dans des situations données;
+- c. il spécifie ces compétences sous la forme d’objectifs évaluateurs concrets;
+- d. il établit un rapport direct entre ces compétences et les procédures de qualification et décrit les modalités de ces dernières.
+
+<sup>3</sup>
+
+En outre, le plan de formation fixe:
+
+- a. la structure curriculaire de la formation professionnelle initiale;
+- b. la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
+- c. les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+
+<sup>4</sup> Le plan de formation est assorti de la liste des documents relatifs à la mise en œuvre de la formation professionnelle initiale avec indication des titres, des dates et des organes de diffusion.
+
+###### Art. 11 Culture générale
+
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+
+# Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
+
+###### Art. 12 Exigences minimales posées aux formateurs
+
+Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr, sont remplies par:
+
+- a. les électroplastes CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
+- b. les électroplastes qualifiés justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
+- c. les zingueurs qualifiés justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
+- d. les personnes de professions apparentées titulaires d’un CFC et justifiant des connaissances professionnelles requises propres aux assistants en traitement de surface AFP et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
+- e. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure.
+
+###### Art. 13 Nombre maximal de personnes en formation
+
+<sup>1</sup>
+
+Une personne peut être formée dans une entreprise si:
+
+- a. un formateur qualifié à cette fin est occupé à 100 %, ou
+- b. deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
+
+<sup>2</sup> Lorsqu’une personne entre dans sa dernière année de formation professionnelle initiale, une seconde personne peut commencer sa formation.
+
+<sup>3</sup> Une autre personne peut être formée pour chaque professionnel occupé à 100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans l’entreprise.
+
+<sup>4</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité, d’une attestation fédérale de formation professionnelle ou d’une qualification équivalente dans le domaine de la personne en formation.
+
+<sup>5</sup> Dans des cas particuliers, les autorités cantonales peuvent autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
+
+# Section 7 Dossier de formation et dossier des prestations
+
+###### Art. 14 Entreprise formatrice
+
+<sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
+
+<sup>2</sup> Une fois par trimestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
+
+<sup>3</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation.
+
+###### Art. 15 Formation scolaire et formation initiale en école
+
+Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
+
+# Section 8 Procédures de qualification
+
+###### Art. 16 Admission
+
+Est admise aux procédures de qualification la personne qui a suivi la formation professionnelle initiale:
+
+- a. conformément à la présente ordonnance;
+- b. dans une institution de formation autorisée par le canton, ou
+- c.
+  dans un autre cadre que celui d’une filière de formation réglementée et qui:
+  - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
+  - 2. a effectué 2 ans au minimum de cette expérience professionnelle dans le domaine d’activité des assistants en traitement de surface AFP, et
+  - 3. rend crédible son aptitude à satisfaire aux exigences de l’examen final (art. 18).
+
+###### Art. 17 Objet des procédures de qualification
+
+Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites aux art. 4 à 6 ont été acquises.
+
+###### Art. 18 Etendue et organisation de la procédure de qualification <br>avec examen final
+
+<sup>1</sup>
+
+La procédure de qualification avec examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
+
+- a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 6 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
+- b. connaissances professionnelles d’une durée de 2 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum;
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+
+<sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
+
+###### Art. 19 Conditions de réussite, calcul et pondération des notes
+
+<sup>1</sup>
+
+La procédure de qualification avec examen final est réussie si:
+
+- a. la note du domaine de qualification «travail pratique» est supérieure ou égale à 4, et
+- b. la note globale est supérieure ou égale à 4.
+
+<sup>2</sup> La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final ainsi que de la note d’expérience pondérée.
+
+<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.
+
+<sup>4</sup>
+
+Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+- a. travail pratique: 50 %;
+- b. connaissances professionnelles: 15 %;
+- c. culture générale: 20 %;
+- d. note d’expérience: 15 %.
+
+###### Art. 20 Répétitions
+
+<sup>1</sup> La répétition de la procédure de qualification est régie par l’art. 33 OFPr. Si un domaine de qualification doit être répété, il doit l’être dans sa globalité.
+
+<sup>2</sup> Pour les personnes qui répètent l’examen final et qui ne fréquentent plus l’école professionnelle, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+
+###### Art. 21 Cas particulier
+
+<sup>1</sup> Pour les personnes qui ont suivi la formation préalable hors du cadre de la formation professionnelle initiale réglementée et subi l’examen final régi par la présente ordonnance, il n’y a pas de note d’expérience.
+
+<sup>2</sup>
+
+Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+- a. travail pratique: 50 %;
+- b. connaissances professionnelles: 30 %;
+- c. culture générale: 20 %.
+
+# Section 9 Certificat et titre
+
+###### Art. 22
+
+<sup>1</sup> La personne qui a réussi une procédure de qualification reçoit l’attestation fédérale de formation professionnelle (AFP).
+
+<sup>2</sup> L’attestation autorise ses titulaires à porter le titre légalement protégé d’«assistante en traitement de surface AFP»/«assistant en traitement de surface AFP».
+
+<sup>3</sup>
+
+Si l’attestation a été obtenue par le biais de la procédure de qualification avec examen final, le bulletin de notes mentionne:
+
+- a. la note globale;
+- b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 21, al. 1, la note d’expérience.
+
+# Section 10 Commission suisse pour le développement professionnel et la qualité
+
+###### Art. 23
+
+<sup>1</sup>
+
+La Commission suisse pour le développement professionnel et la qualité (commission) comprend:
+
+- a. sept représentants de la Fondation suisse pour les traitements de surface (FSTS);
+- b. un à deux représentants du corps des enseignants spécialisés;
+- c. au moins un représentant de la Confédération et au moins un représentant des cantons.
+
+<sup>2</sup> Les régions linguistiques sont représentées équitablement.
+
+<sup>3</sup> Tous les domaines spécifiques sont représentés.
+
+<sup>4</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^8]. Elle s’auto-constitue.
+
+<sup>5</sup>
+
+La commission est chargée des tâches suivantes:
+
+- a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 10 aux développements économiques, technologiques, écologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part, l’approbation du SEFRI;
+- b. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites aux art. 4 à 6.
+
+# Section 11 Dispositions finales
+
+###### Art. 24 Abrogation du droit en vigueur
+
+<sup>1</sup>
+
+Sont abrogés:
+
+- a. le règlement du 28 décembre 1990 concernant l’apprentissage et l’examen de fin d’apprentissage de zingueur[^9];
+- b. le programme d’enseignement professionnel du 28 décembre 1990 pour les zingueurs[^10].
+
+<sup>2</sup> L’approbation du règlement du 19 juin 1995 concernant les cours d’introduction pour les zingueurs est révoquée.
+
+###### Art. 25 Dispositions transitoires
+
+<sup>1</sup> Les personnes qui ont commencé leur formation de zingueur avant le 1<sup>er</sup> janvier 2010 l’achèvent selon l’ancien droit.
+
+<sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2014 l’examen de fin d’apprentissage de zingueur verront leurs prestations appréciées selon l’ancien droit.
+
+###### Art. 26 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2010.
+
+<sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 22) entrent en vigueur le 1<sup>er</sup> janvier 2012.
+
+[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: RS 813.11
+[^6]: RS 412.101.241
+[^7]: RS 412.101.241
+[^8]: RS 172.31
+[^9]: FF 1991 II 295
+[^10]: FF 1991 II 295
