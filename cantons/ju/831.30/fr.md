@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "831.30"
 title: "Loi portant introduction à la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/47748/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/47751/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8991"
 format: "pdf"
 ---
@@ -38,9 +38,10 @@ complémentaires à l'assurance-vieillesse, survivants et invalidité.9)
 
 Le séjour dans un home, un hôpital ou tout autre établissement ne
 fonde aucune nouvelle compétence; il en va de même du placement dans
-une famille d'une personne, interdite ou non, décidé par une autorité ou un
-organe de tutelle.10)
-2
+une famille d'une personne, au bénéfice ou non d'une mesure de
+protection du droit civil, décidé par l'autorité de protection de l'enfant et de
+l'adulte ou par une autre autorité.10)11)
+2 Les prestations n'ont pas un caractère d'aide sociale.
 
 Compétences
 cantonales
@@ -48,14 +49,11 @@ reconnues par la
 législation
 fédérale
 
-Les prestations n'ont pas un caractère d'aide sociale.
-
 Art. 39) Dans le cadre des compétences reconnues au Canton par la
 législation fédérale, le Gouvernement, par voie d'ordonnance :
 a) fixe le montant de la taxe journalière et le montant reconnu pour les
 dépenses personnelles selon l'article 10, alinéa 2, lettres a et b, de la
 loi fédérale;
-
 1
 
 831.30
@@ -81,16 +79,15 @@ fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants2).
 
 Les dispositions de la loi portant introduction de la loi fédérale sur
 l'assurance-vieillesse et survivants3) relatives à la responsabilité et à
-l'obligation de renseigner sont applicables par analogie.9)
+l'obligation de renseigner sont applicables par analogie. 9)
 3
 
 La Caisse de compensation établit des comptes séparés pour les
 versements des prestations complémentaires et pour les frais
 d'administration; il lui incombe de demander la participation fédérale et de
-procéder au décompte à la fin de chaque année comptable.9)
-4
+procéder au décompte à la fin de chaque année comptable. 9)
+4 Le Département des Finances fait les avances de fonds nécessaires à la
 
-Le Département des Finances fait les avances de fonds nécessaires à la
 Caisse de compensation en vue du versement des prestations
 complémentaires et de la couverture des frais d'administration; il encaisse
 la participation de la Confédération et des communes (art. 11).9)
@@ -104,13 +101,9 @@ complémentaires doit s'annoncer par écrit à l'agence communale de son
 lieu de domicile; elle donnera à cette agence les renseignements
 véridiques nécessaires à la détermination de son droit ou l'autorisera à
 prendre des renseignements.
-2
+2 Le requérant peut se faire représenter.
+3 L'agence communale attire l'attention du requérant sur les conséquences
 
-Le requérant peut se faire représenter.
-
-3
-
-L'agence communale attire l'attention du requérant sur les conséquences
 d'une inobservation de l'obligation de renseigner et de communiquer tout
 changement survenu dans les conditions ayant donné droit aux
 prestations.
@@ -134,9 +127,8 @@ propositions à la Caisse de compensation.
 c) Décision
 
 Art. 8 1 La Caisse de compensation complète le dossier s'il y a lieu.
-2
+2 Elle statue et notifie sa décision par écrit au requérant en la motivant et
 
-Elle statue et notifie sa décision par écrit au requérant en la motivant et
 en indiquant les voies de droit.9)
 3
 
@@ -148,7 +140,7 @@ recours
 Art. 99) La Chambre des assurances connaît des recours contre les
 décisions sur opposition de la Caisse de compensation concernant les
 prestations complémentaires. La procédure est soumise aux règles
-posées, à titre subsidiaire, par le Code de procédure administrative5).
+posées, à titre subsidiaire, par le Code de procédure administrative 5).
 
 e) Révision des
 prestations
@@ -164,9 +156,8 @@ annuelles non couvertes par la Confédération et celles en faveur du
 remboursement des frais de maladie et d'invalidité sont réparties entre
 l'Etat et les communes selon les dispositions de la loi concernant la
 péréquation financière6).7)9)
-2
+2 Les frais d'administration résultant pour la Caisse de compensation de
 
-Les frais d'administration résultant pour la Caisse de compensation de
 l'application de la présente loi sont à la charge de l'Etat; ceux des agences
 communales à la charge des communes.
 
@@ -174,9 +165,8 @@ communales à la charge des communes.
 
 831.30
 
-3
+3 Le Gouvernement est autorisé à se procurer, au besoin par la voie de
 
-Le Gouvernement est autorisé à se procurer, au besoin par la voie de
 l'emprunt, les ressources financières nécessaires à l'application de la
 présente loi.
 SECTION 5 : Dispositions finales
@@ -220,26 +210,25 @@ fédéral de l'intérieur le 30 janvier 2008
 
 RS 831.30
 RS 831.10
-3)
-RSJU 831.10
-4)
-RSJU 831.101
-5)
-RSJU 175.1
-6)
-RSJU 651
-7)
-Nouvelle teneur selon l'article 43, alinéa 11, de la loi du 20 octobre 2004 concernant la
-péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
-8)
-Nouvelle teneur du préambule selon le ch. l de la loi du 26 septembre 2007, en vigueur
+3) RSJU 831.10
+4) RSJU 831.101
+5) RSJU 175.1
+6) RSJU 651
+7) Nouvelle teneur selon l'article 43, alinéa 11, de la loi du 20 octobre 2004 concernant la
+péréquation financière, en vigueur depuis le 1er janvier 2005 (RSJU 651)
+8) Nouvelle teneur du préambule selon le ch. l de la loi du 26 septembre 2007, en vigueur
 depuis le 1er janvier 2008
-9)
-Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
+9) Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
 1er janvier 2008
-10)
-Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1er janvier
+10) Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1 er janvier
 2008
+11) Nouvelle teneur selon le ch. XXI de la loi du 23 mai 2012 portant modification des
+actes législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la
+protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 2)
 
 5
+
+831.30
+
+6
