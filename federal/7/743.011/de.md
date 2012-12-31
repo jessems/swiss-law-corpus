@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/14"
 title: "Verordnung vom 21. Dezember 2006 über Seilbahnen zur Personenbeförderung (Seilbahnverordnung, SebV)"
 short: "SebV"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-14-20100701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-14-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 743.011
 
 (Seilbahnverordnung, SebV)
-vom 21. Dezember 2006 (Stand am 1. Juli 2010)
+vom 21. Dezember 2006 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 26 des Bundesgesetzes vom 23. Juni 20061 über Seilbahnen
@@ -174,11 +174,9 @@ Art. 7
 
 Erschliessung neuer Gebiete
 
-1 Hochgebirge
+1 Hochgebirge und Gletscher dürfen nur erschlossen werden, wenn sie sich im Be-
 
-und Gletscher dürfen nur erschlossen werden, wenn sie sich im
-Bereich grösserer Tourismusorte befinden und überdurchschnittlich geeignet sind.
-
+reich grösserer Tourismusorte befinden und überdurchschnittlich geeignet sind.
 2 Neue
 
 Gebiete dürfen nur erschlossen werden, wenn sie überdurchschnittliche
@@ -796,11 +794,9 @@ Art. 40
 
 Aufhebung und Widerruf der Betriebsbewilligung
 
-1 Die
+1 Die Betriebsbewilligung kann auf Antrag ihres Inhabers oder ihrer Inhaberin auf-
 
-Betriebsbewilligung kann auf Antrag ihres Inhabers oder ihrer Inhaberin
-aufgehoben werden.
-
+gehoben werden.
 2 Sie kann unter der Voraussetzung von Artikel 60 Absatz 3 widerrufen werden.
 
 2. Abschnitt: Betriebsorganisation
@@ -916,9 +912,9 @@ Art. 47
 
 Anforderungen an die technische Leitung
 
-1 Die technischen Leiterinnen und Leiter und ihre Stellvertreterinnen und Stellvertre-
+1 Die technischen Leiterinnen und Leiter und ihre Stellvertreterinnen und Stellver-
 
-ter müssen die zur Bedienung und zur Instandhaltung der Bauten, Anlagen und
+treter müssen die zur Bedienung und zur Instandhaltung der Bauten, Anlagen und
 Fahrzeuge nötigen Kenntnisse und Betriebserfahrungen besitzen.
 2 Das
 
@@ -927,9 +923,9 @@ BAV, der technischen Kontrollstelle des IKSS und des Schweizerischen Verbandes
 der Seilbahnunternehmungen Vorschriften über die Ausbildung der technischen
 Leiterinnen und Leiter und ihrer Stellvertreterinnen und Stellvertreter.
 
-3 Die technischen Leiterinnen und Leiter und ihre Stellvertreterinnen und Stellvertre-
+3 Die technischen Leiterinnen und Leiter und ihre Stellvertreterinnen und Stellver-
 
-ter bedürfen der Anerkennung durch die Aufsichtsbehörde, bevor sie ihre Funktionen im Betrieb wahrnehmen können.
+treter bedürfen der Anerkennung durch die Aufsichtsbehörde, bevor sie ihre Funktionen im Betrieb wahrnehmen können.
 
 4. Abschnitt: Betrieb und Instandhaltung
 Art. 48
@@ -957,38 +953,38 @@ die Witterungsverhältnisse es erlauben.
 3 Reisende, die durch ihren Zustand oder ihr Benehmen den Betrieb oder andere
 
 Reisende gefährden könnten, dürfen nicht befördert werden.
-Art. 49
+Art. 4914
 
 Beförderung gefährlicher Güter
 
-1 Für die Beförderung gefährlicher Güter gelten die Bestimmungen der Verordnung
-
-vom 3. Dezember 199614 über die Beförderung gefährlicher Güter mit der Eisenbahn (RSD).
-2 Als zuständige Behörde im Sinne der Ordnung für die internationale Eisenbahn-
-
-beförderung gefährlicher Güter (RID)15 gilt die Bewilligungsbehörde.
+Für die Beförderung gefährlicher Güter gelten die Bestimmungen:
 
 14
-15
 
-SR 742.401.6
-Anlage I zum Übereink. vom 9. Mai 1980 über den internationalen Eisenbahnverkehr,
-COTIF (SR 0.742.403.1).
+15
+16
+
+a.
+
+der Gefahrgutumschliessungsverordnung vom 31. Oktober 201215; und
+
+b.
+
+der Verordnung vom 31. Oktober 201216 über die Beförderung gefährlicher
+Güter mit Eisenbahnen und Seilbahnen.
+
+Fassung gemäss Anhang 3 Ziff. II 2 der V vom 31. Okt. 2012 über die Beförderung
+gefährlicher Güter mit Eisenbahnen und Seilbahnen, in Kraft seit 1. Jan. 2013
+(AS 2012 6541).
+SR 930.111.4
+SR 742.412
 
 13
 
 743.011
+Art. 50
 
 Seilbahnen
-
-3 Sie kann Beförderungen gefährlicher Güter mit Umschliessungen nach Anlage A
-
-Teil 6 des Europäischen Übereinkommens vom 30. September 195716 über die
-internationale Beförderung gefährlicher Güter auf der Strasse (ADR) bewilligen.
-4 Das Eidgenössische Gefahrgutinspektorat ist zuständig für die Zulassungen sowie
-
-für die erstmaligen und die wiederkehrenden Prüfungen der Umschliessungen.
-Art. 50
 
 Aufzeichnungspflicht
 
@@ -1037,18 +1033,7 @@ Art. 53
 Prüfungen
 
 Das Seilbahnunternehmen sorgt dafür, dass die in den Betriebsvorschriften vorgeschriebenen Prüfungen termingerecht und fachmännisch durchgeführt werden.
-
-16
-
-14
-
-SR 0.741.621
-
-Seilbahnverordnung
-
 Art. 54
-
-743.011
 
 Beizug von Dritten
 
@@ -1065,6 +1050,12 @@ Aufsichtsbehörde den Beizug aussenstehender Dritter anordnen.
 4 Die Aufsichtsbehörde kann anordnen, dass eine von ihr anerkannte Seilprüfstelle
 
 zerstörungsfreie Seiluntersuchungen durchführt.
+
+14
+
+Seilbahnverordnung
+
+743.011
 
 5. Abschnitt: Beseitigung der Seilbahn
 Art. 55
@@ -1096,20 +1087,10 @@ bestimmt den Umfang der einzureichenden Aufzeichnungen.
 
 neue Erkenntnisse, die Einfluss auf die Sicherheit einer Seilbahn haben können,
 umgehend zu melden.
-4 Im Übrigen gilt für Seilbahnen mit Bundeskonzession die Unfalluntersuchungs-
+4 Im Übrigen gilt für Seilbahnen mit Bundeskonzession die Unfalluntersuchungsver-
 
-verordnung vom 28. Juni 200017.
-
-17
-
-SR 742.161
-
-15
-
-743.011
+ordnung vom 28. Juni 200017.
 Art. 57
-
-Seilbahnen
 
 Aufbewahrungspflicht
 
@@ -1134,6 +1115,8 @@ die Instandhaltungsdokumentation.
 
 2 Der Hersteller hat während mindestens 30 Jahren aufzubewahren:
 
+17
+
 a.
 
 die Unterlagen gemäss der EG-Seilbahnrichtlinie;
@@ -1141,6 +1124,14 @@ die Unterlagen gemäss der EG-Seilbahnrichtlinie;
 b.
 
 die Werkstoffatteste und Prüfprotokolle aus der Produktion der sicherheitsrelevanten Bauteile.
+
+SR 742.161
+
+15
+
+743.011
+
+Seilbahnen
 
 3 Die Unterlagen müssen so gestaltet sein, dass die sichere Zuordnung zum betref-
 
@@ -1181,19 +1172,6 @@ Aufsicht über Bau und Betrieb
 
 Bau, Betrieb und Instandhaltung der Seilbahnen im Rahmen der Plangenehmigung,
 der Betriebsbewilligung, der Anerkennung der technischen Leitung sowie der Auswertung der Meldungen.
-
-18
-19
-
-16
-
-SR 742.101
-SR 742.221
-
-Seilbahnverordnung
-
-743.011
-
 2 Sie kann bei den Seilbahnunternehmen Bau- und Betriebskontrollen sowie Audits
 
 durchführen, in begründeten Fällen Nachweise und Gutachten verlangen und selbst
@@ -1215,7 +1193,23 @@ Sie kann die Weiterführung des Betriebs mit sofortiger Wirkung untersagen, sofe
 die Sicherheit dies gebietet.
 2 Genügen die vom Seilbahnunternehmen vorgeschlagenen Massnahmen nicht, um
 
-die Sicherheit wiederherzustellen, so kann die Behörde verlangen, dass das Seilbahnunternehmen weitergehende Massnahmen vorschlägt, oder selbst die geeigneten Massnahmen treffen.
+die Sicherheit wiederherzustellen, so kann die Behörde verlangen, dass das Seil18
+19
+20
+
+16
+
+SR 742.101
+[AS 1996 458, 1999 1425. AS 2011 351 Art. 22]. Siehe heute die V vom 18. Jan. 2011
+(SR 742.221).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6001).
+
+Seilbahnverordnung
+
+743.011
+
+bahnunternehmen weitergehende Massnahmen vorschlägt, oder selbst die geeigneten Massnahmen treffen.
 3 Lässt
 
 sich die Sicherheit nicht wiederherstellen, so widerruft die Behörde die
@@ -1241,25 +1235,6 @@ Verkehr gebracht werden, kontrollieren und nötigenfalls Muster erheben.22
 Bundesgesetzes vom 12. Juni 200923 über die Produktesicherheit.24
 3 Die Aufsichtsbehörden unterrichten sich unverzüglich gegenseitig sowie das SECO.
 
-20
-21
-22
-23
-24
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6001).
-Fassung gemäss Ziff. I 5 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
-Fassung gemäss Ziff. I 5 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
-SR 930.11
-Fassung gemäss Ziff. I 5 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
-
-17
-
-743.011
-
-Seilbahnen
-
 2. Abschnitt: Gebühren
 Art. 62
 Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November
@@ -1274,6 +1249,24 @@ Art. 63
 Anforderungen
 
 1 Konformitätsbewertungsstellen müssen für den betreffenden Fachbereich:
+
+21
+22
+23
+24
+25
+
+Fassung gemäss Ziff. I 5 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
+Fassung gemäss Ziff. I 5 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
+SR 930.11
+Fassung gemäss Ziff. I 5 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
+SR 742.102
+
+17
+
+743.011
+
+Seilbahnen
 
 a.
 
@@ -1306,23 +1299,6 @@ Sicherheitsbauteile
 Die Konformitätsbewertung von Sicherheitsbauteilen ist nach Wahl des Herstellers
 nach einem der folgenden Verfahren gemäss Anhang V der EG-Seilbahnrichtlinie28
 durchzuführen:
-
-25
-26
-27
-28
-
-18
-
-SR 742.102
-SR 946.512
-ABl. L 106 vom 3.5.2000, S. 21–48.
-ABl. L 106 vom 3.5.2000, S. 21–48.
-
-Seilbahnverordnung
-
-743.011
-
 a.
 
 nach dem Verfahren der EG-Baumusterprüfung (Modul B) in Verbindung
@@ -1342,6 +1318,22 @@ Teilsysteme
 
 Die Konformitätsbewertung von Teilsystemen richtet sich nach Anhang VII der
 EG-Seilbahnrichtlinie29.
+
+26
+27
+28
+29
+
+18
+
+SR 946.512
+ABl. L 106 vom 3.5.2000, S. 21–48.
+ABl. L 106 vom 3.5.2000, S. 21–48.
+ABl. L 106 vom 3.5.2000, S. 21–48.
+
+Seilbahnverordnung
+
+743.011
 
 3. Abschnitt: Anforderungen an Sachverständige
 Art. 67
@@ -1369,9 +1361,6 @@ fasst sein.
 Art. 69
 Nach Artikel 25 Absatz 1 Buchstabe d des Seilbahngesetzes wird bestraft, wer
 vorsätzlich oder fahrlässig verstösst gegen:
-
-29
-
 a.
 
 Artikel 34;
@@ -1388,14 +1377,6 @@ d.
 
 Artikel 57.
 
-ABl. L 106 vom 3.5.2000, S. 21–48.
-
-19
-
-743.011
-
-Seilbahnen
-
 7. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 Art. 70
@@ -1403,6 +1384,10 @@ Art. 70
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
+
+30
+31
+
 a.
 
 Verordnung vom 10. März 198630 über den Bau und Betrieb der eidgenössisch konzessionierten Seilbahnen;
@@ -1410,6 +1395,17 @@ Verordnung vom 10. März 198630 über den Bau und Betrieb der eidgenössisch kon
 b.
 
 Verordnung vom 8. November 197831 über die Konzessionierung von Luftseilbahnen;
+
+[AS 1986 632, 1991 1476 Art. 34 Ziff. 4, 1994 1233 Art. 145, 1997 1008 Anhang Ziff. 6,
+1999 754 Anhang Ziff. 5, 2000 2103 Anhang Ziff. II 3 2538, 2005 4957]
+[AS 1978 1806, 1987 1052 Art. 52 Bst. e, 1989 342, 1996 146 Ziff. I 7, 1997 2779 Ziff. II
+50, 1999 704 Ziff. II 25 754 Anhang Ziff. 4]
+
+19
+
+743.011
+
+Seilbahnen
 
 c.
 
@@ -1444,30 +1440,7 @@ zum 31. Dezember 2027. Die Zuständigkeit der Aufsichtsbehörden gilt bis dahin
 fort.
 2 Für die Erneuerung der Betriebsbewilligung gilt Artikel 38.
 
-30
-31
-32
-33
-34
-35
-
-20
-
-[AS 1986 632, 1991 1476 Art. 34 Ziff. 4, 1994 1233 Art. 145, 1997 1008 Anhang Ziff. 6,
-1999 754 Anhang Ziff. 5, 2000 2103 Anhang Ziff. II 3 2538, 2005 4957]
-[AS 1978 1806, 1987 1052 Art. 52 Bst. e, 1989 342, 1996 146 Ziff. I 7, 1997 2779 Ziff. II
-50, 1999 704 Ziff. II 25 754 Anhang Ziff. 4]
-[AS 1972 664, 1974 1973, 1991 370 Anhang Ziff. 5, 1998 54 Anhang Ziff. 7, 1999 704
-Ziff. II 27]
-[AS 1961 921, 1972 2655]
-[AS 1957 143, 2002 3933]
-Die Änderungen können unter AS 2007 39 konsultiert werden.
-
-Seilbahnverordnung
-
 Art. 73
-
-743.011
 
 Periodische Prüfungen
 
@@ -1493,29 +1466,45 @@ Standseilbahnverordnung vom 17. Juni 199139.
 
 2 Für kantonal bewilligte Anlagen gelten die kantonalen Vorgaben.
 
+32
+33
+34
+35
+36
+37
+38
+39
+
+20
+
+[AS 1972 664, 1974 1973, 1991 370 Anhang Ziff. 5, 1998 54 Anhang Ziff. 7, 1999 704
+Ziff. II 27]
+[AS 1961 921, 1972 2655]
+[AS 1957 143, 2002 3933]
+Die Änderungen können unter AS 2007 39 konsultiert werden.
+SR 743.121.1
+SR 743.121.2
+SR 743.121.3
+SR 743.121.6
+
+Seilbahnverordnung
+
 Art. 7440
+
+743.011
 
 Konformität von Sicherheitsbauteilen und Teilsystemen
 
-Die Konformität von Sicherheitsbauteilen und Teilsystemen kann auch mit Sachverständigenberichten bescheinigt werden, bis ein Kapitel über Seilbahnen in Anhang 1 des Abkommens vom 21. Juni 199941 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die gegenseitige
-Anerkennung von Konformitätsbewertungen in Kraft getreten ist, längstens jedoch
-bis zum 31. Dezember 2010.
+Die Konformität von Sicherheitsbauteilen und Teilsystemen kann auch mit Sachverständigenberichten bescheinigt werden, bis ein Kapitel über Seilbahnen in Anhang 1 des Abkommens vom 21. Juni 199941 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die gegenseitige Anerkennung von Konformitätsbewertungen in Kraft getreten ist, längstens jedoch bis
+zum 31. Dezember 2010.
 
 3. Abschnitt: Inkrafttreten
 Art. 75
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-36
-37
-38
-39
 40
 41
 
-SR 743.121.1
-SR 743.121.2
-SR 743.121.3
-SR 743.121.6
 Fassung gemäss Ziff. I der V vom 19. Mai 2010, in Kraft seit 1. Jan. 2010
 (AS 2010 2173).
 SR 0.946.526.81
@@ -1548,8 +1537,7 @@ Strassen und elektrischen Leitungen,
 c. Übersichtspläne der Stationen und Stützen mit den Angaben zu den
 relevanten Bauabmessungen und Raumnutzungen, zur Anordnung der
 Teilsysteme sowie zur Anordnung von Leitern und Podesten,
-d. Übersichtspläne der Stützen oder der Fahrbahn mit den betroffenen
-Parzellen und deren Grenzabständen,
+d. Übersichtspläne der Stützen oder der Fahrbahn mit den betroffenen Parzellen und deren Grenzabständen,
 e. Lichtraumprofile mit Längs- und Querbewegungsfreiheiten in den Stationen und auf der Strecke mit den einzuhaltenden Boden- und Sicherheitsabständen;
 
 2.
@@ -1642,13 +1630,13 @@ h. Witterungsschutz;
 2.
 
 Ferner prüft die Bewilligungsbehörde:
-a. die Abstände bei Parallelführungen und Kreuzungen mit anderen
-Transportanlagen bzw. Strassen und elektrischen Leitungen, die Abstände zum Boden und gegenüber bahnfremden festen Gegenständen
-sowie die Freiheiten für die Längs- und die Querbewegung der Fahrzeuge auf der Strecke und in den Stationen;
+a. die Abstände bei Parallelführungen und Kreuzungen mit anderen Transportanlagen bzw. Strassen und elektrischen Leitungen, die Abstände
+zum Boden und gegenüber bahnfremden festen Gegenständen sowie die
+Freiheiten für die Längs- und die Querbewegung der Fahrzeuge auf der
+Strecke und in den Stationen;
 b. die Einhaltung der Maximalzeit beim Bergungskonzept;
-c. die Seilberechnung mit den Nachweisen über die minimalen und maximalen Seilkräfte, die Einhaltung der Seilsicherheiten, der Reibwerte
-an der Antriebsscheibe und der minimalen Seilauflagekräfte auf den
-Stützen und Seilrollen;
+c. die Seilberechnung mit den Nachweisen über die minimalen und maximalen Seilkräfte, die Einhaltung der Seilsicherheiten, der Reibwerte an
+der Antriebsscheibe und der minimalen Seilauflagekräfte auf den Stützen und Seilrollen;
 d. ob die Gutachten zu den Umwelteinflüssen in Nutzungsvereinbarung
 und Projektbasis berücksichtigt wurden;
 e. ob die Sachverständigen über ausreichende Fachkenntnisse und Erfahrung sowie eine ausreichende Haftpflichtversicherung verfügen;

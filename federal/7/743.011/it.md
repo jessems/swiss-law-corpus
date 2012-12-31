@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/14"
 title: "Ordinanza del 21 dicembre 2006 sugli impianti a fune adibiti al trasporto di persone (Ordinanza sugli impianti a fune; OIFT)"
 short: "OIFT"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-14-20100701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-14-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti a fune adibiti al trasporto di persone
 743.011
 
 (Ordinanza sugli impianti a fune; OIFT)
-del 21 dicembre 2006 (Stato 1° luglio 2010)
+del 21 dicembre 2006 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 26 della legge federale del 23 giugno 20061 sugli impianti a fune
@@ -139,7 +139,7 @@ II della direttiva CE sugli impianti a fune7.
 2
 
 GU L 106 del 3.5.2000, p. 21–48
-Abrogato dall'art. 83 dell'O del 4 nov. 2009 sul trasporto di viaggiatori, in vigore dal
+Abrogato dall'art. 83 dell'O del 4 nov. 2009 sul trasporto di viaggiatori, con effetto dal
 1° gen. 2010 (RU 2009 6027).
 GU L 106 del 3.5.2000, pagg. 21–48
 GU L 106 del 3.5.2000, pagg. 21–48
@@ -672,10 +672,11 @@ dell’autorizzazione
 
 1 L’autorità competente per il rilascio dell’autorizzazione controlla che siano stati
 
-presentati tutti i documenti necessari per l’ottenimento dell’attestato di sicurezza.
+presentati tutti i documenti necessari per l’attestato di sicurezza.14
 2 Controlla, per campionatura e in funzione dei rischi:
 
 13
+14
 
 a.
 
@@ -690,6 +691,7 @@ c.
 che l’impianto, così come è stato costruito, soddisfi i requisiti essenziali.
 
 GU L 106 del 3.5.2000, pagg. 21–48
+RU 2010 4011
 
 9
 
@@ -934,38 +936,39 @@ le condizioni meteorologiche lo consentono.
 3 I passeggeri che a causa del loro stato o del loro comportamento possono mettere
 
 in pericolo l’esercizio dell’impianto o gli altri passeggeri non sono trasportate.
-Art. 49
+Art. 4915
 
 Trasporto di merci pericolose
 
-1 Per il trasporto di merci pericolose si applicano le disposizioni dell’ordinanza del
+Per il trasporto di merci pericolose si applicano le disposizioni:
 
-3 dicembre 199614 concernente il trasporto di merci pericolose per ferrovia (RSD).
-2 Responsabile ai sensi del regolamento internazionale concernente il trasporto delle
-merci pericolose per ferrovia (RID)15 è l’autorità competente per il rilascio
-dell’autorizzazione.
-
-14
 15
 
-RS 742.401.6
-Allegato I alla Conv. del 9 mag. 1980 relativa ai trasporti internazionali per
-ferrovia, COTIF (RS 0.742.403.1).
+16
+17
+
+a.
+
+dell’ordinanza del 31 ottobre 201216 sui mezzi di contenimento per merci
+pericolose; e
+
+b.
+
+dell’ordinanza del 31 ottobre 201217 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune.
+
+Nuovo testo giusta il n. II 2 dell’all. 3 all’O del 31 ott. 2012 concernente il trasporto di
+merci pericolose per ferrovia e tramite impianti di trasporto a fune, in vigore dal 1° gen.
+2013 (RU 2012 6541).
+RS 930.111.4
+[RU 1996 458, 1999 1425. RU 2011 351 art. 22]. Vedi ora l’O del 18 gen. 2011
+(RS 742.221).
 
 13
 
 743.011
+Art. 50
 
 Impianti a fune
-
-3 Essa può autorizzare trasporti di merci pericolose con involucri di contenimento
-
-secondo l’allegato A, parte 6 dell’accordo europeo del 30 settembre 195716 relativo
-al trasporto internazionale su strada delle merci pericolose (ADR).
-4 L’Ispettorato federale delle merci pericolose è competente per il rilascio delle
-
-autorizzazioni e per i primi, e in seguito periodici, controlli degli involucri di contenimento.
-Art. 50
 
 Obbligo di registrare
 
@@ -1025,16 +1028,6 @@ Ricorso a terzi
 
 ture necessarie a eseguire determinate attività di manutenzione, delega queste ultime
 a terzi, la cui competenza professionale è stata comprovata.
-16
-
-14
-
-RS 0.741.621
-
-743.011
-
-Ordinanza
-
 2 Se l’impresa di trasporto a fune si rivolge a terzi, deve disporre anche delle infor-
 
 mazioni in mano a questi ultimi.
@@ -1044,6 +1037,12 @@ sufficiente, l’autorità di vigilanza può ordinare di ricorrere a terzi.
 4 L’autorità di vigilanza può ordinare che uno degli organi di controllo da essa
 
 riconosciuti esegua un controllo non distruttivo delle funi.
+
+14
+
+743.011
+
+Ordinanza
 
 Sezione 5: Smantellamento dell’impianto a fune
 Art. 55
@@ -1076,7 +1075,7 @@ lare.
 rità competente per il rilascio dell’autorizzazione nuove conoscenze che potrebbero
 influire sulla sicurezza di un impianto a fune.
 4 Per il resto, gli impianti a fune che necessitano di una concessione federale sono
-soggetti all’ordinanza del 28 giugno 200017 concernente le inchieste sugli infortuni.
+soggetti all’ordinanza del 28 giugno 200018 concernente le inchieste sugli infortuni.
 
 Art. 57
 
@@ -1085,17 +1084,6 @@ Obbligo di conservare
 1 Nel corso della durata di vita dell’impianto a fune, l’impresa che lo gestisce con-
 
 serva i seguenti documenti:
-
-17
-
-RS 742.161
-
-15
-
-743.011
-
-Impianti a fune
-
 a.
 
 l’analisi di sicurezza e il rapporto di sicurezza;
@@ -1114,6 +1102,8 @@ la documentazione concernente la manutenzione.
 
 2 Il fabbricante è tenuto a conservare, durante almeno 30 anni:
 
+18
+
 a.
 
 i documenti previsti dalla direttiva CE sugli impianti a fune;
@@ -1122,6 +1112,14 @@ b.
 
 i certificati concernenti i materiali e i protocolli dei controlli effettuati
 nell’ambito della produzione di componenti.
+
+RS 742.161
+
+15
+
+743.011
+
+Impianti a fune
 
 3 Nei documenti figura chiaramente a quale componente particolare ognuno di essi si
 
@@ -1152,9 +1150,9 @@ dell’autorizzazione i documenti di cui al capoverso 1 lettere b e c.
 3 Le
 
 imprese di trasporto a fune che beneficiano di indennizzi conformemente
-all’articolo 49 della legge federale del 20 dicembre 195718 sulle ferrovie (LFerr) o di
+all’articolo 49 della legge federale del 20 dicembre 195719 sulle ferrovie (LFerr) o di
 contributi conformemente all’articolo 56 LFerr tengono i libri contabili conformemente alle disposizioni del capo IX LFerr e dell’ordinanza del DATEC del
-18 dicembre 199519 sulla contabilità delle imprese di trasporto concessionarie
+18 dicembre 199520 sulla contabilità delle imprese di trasporto concessionarie
 (OCITC).
 Art. 59
 
@@ -1167,23 +1165,7 @@ nell’ambito dell’approvazione dei piani, dell’autorizzazione d’esercizio
 2 Presso le imprese di trasporto a fune essa può svolgere controlli concernenti la
 
 costruzione e l’esercizio ed eseguire audit; può inoltre chiedere, in casi fondati,
-prove e perizie, e può eseguire direttamente controlli per campionatura.20
-
-18
-19
-20
-
-16
-
-RS 742.101
-RS 742.221
-Nuovo testo giusta il n. I dell'O del 26 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6001).
-
-743.011
-
-Ordinanza
-
+prove e perizie, e può eseguire direttamente controlli per campionatura.21
 3 In caso di timori fondati, essa può verificare in qualsiasi momento il rispetto delle
 
 esigenze in materia di sicurezza per quanto concerne i componenti rilevanti ai fini
@@ -1196,6 +1178,22 @@ Misure
 
 l’incolumità di persone o di beni, oppure nutre timori fondati in merito, chiede di
 norma all’impresa di trasporto a fune di proporre misure adatte a ristabilire la sicurezza. Se la sicurezza lo impone, può vietare l’esercizio con effetto immediato.
+
+19
+20
+21
+
+16
+
+RS 742.101
+RS 742.221
+Nuovo testo giusta il n. I dell'O del 26 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6001).
+
+743.011
+
+Ordinanza
+
 2 Se le misure proposte dall’impresa di trasporto a fune non sono sufficienti a ristabi-
 
 lire la sicurezza, l’autorità chiede che l’impresa proponga misure di più ampia portata oppure prende direttamente i provvedimenti adeguati.
@@ -1212,22 +1210,28 @@ di vigilanza e alla Segreteria di Stato dell’economia (SECO).
 tate e i motivi, e informare l’opinione pubblica.
 Art. 61
 
-Sorveglianza del mercato21
+Sorveglianza del mercato22
 
 1 L’autorità di vigilanza può controllare i componenti rilevanti ai fini della sicurezza
 
-e i sottosistemi immessi sul mercato e, se necessario, prelevare campioni.22
+e i sottosistemi immessi sul mercato e, se necessario, prelevare campioni.23
 2 Le competenze dell’autorità di vigilanza sono disciplinate dall’articolo 10 capo-
 
-versi 2–5 della legge federale del 12 giugno 200923 sulla sicurezza dei prodotti.24
+versi 2–5 della legge federale del 12 giugno 200924 sulla sicurezza dei prodotti.25
 3 Le autorità di vigilanza e la SECO si tengono costantemente e reciprocamente
-
 informati.
 
-21
+Sezione 2: Emolumenti
+Art. 62
+Gli emolumenti sono disciplinati dall’ordinanza del 25 novembre 199826 sugli
+emolumenti relativi ai compiti dell’Ufficio federale dei trasporti e dalle disposizioni
+cantonali in merito.
+
 22
 23
 24
+25
+26
 
 Nuovo testo giusta il n. I 5 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in
 materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
@@ -1236,18 +1240,13 @@ materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
 RS 930.11
 Nuovo testo giusta il n. I 5 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in
 materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
+RS 742.102
 
 17
 
 743.011
 
 Impianti a fune
-
-Sezione 2: Emolumenti
-Art. 62
-Gli emolumenti sono disciplinati dall’ordinanza del 25 novembre 199825 sugli
-emolumenti relativi ai compiti dell’Ufficio federale dei trasporti e dalle disposizioni
-cantonali in merito.
 
 Capitolo 5:
 Organismi di valutazione della conformità, procedura di valutazione
@@ -1262,7 +1261,7 @@ Requisiti
 tà devono:
 a.
 
-essere titolari di un accreditamento ai sensi dell’ordinanza sull’accreditamento e sulla designazione del 17 giugno 199626 e di un’assicurazione di
+essere titolari di un accreditamento ai sensi dell’ordinanza sull’accreditamento e sulla designazione del 17 giugno 199627 e di un’assicurazione di
 responsabilità civile che garantisca loro una copertura in caso di sinistro di
 almeno 5 milioni di franchi; oppure
 
@@ -1282,21 +1281,7 @@ Art. 64
 Diritti e doveri
 
 Gli organismi di valutazione della conformità sono soggetti, per analogia, ai diritti e
-ai doveri stabiliti dagli allegati V e VII della direttiva CE sugli impianti a fune27.
-
-25
-26
-27
-
-18
-
-RS 742.102
-RS 946.512
-GU L 106 del 3.5.2000, pagg. 21–48
-
-743.011
-
-Ordinanza
+ai doveri stabiliti dagli allegati V e VII della direttiva CE sugli impianti a fune28.
 
 Sezione 2: Procedura di valutazione della conformità
 Art. 65
@@ -1305,7 +1290,14 @@ Componenti di sicurezza
 
 A scelta del fabbricante, la valutazione della conformità di componenti di sicurezza
 è eseguita secondo una delle procedure di cui all’allegato V della direttiva CE sugli
-impianti a fune28, ossia:
+impianti a fune29, ossia:
+
+27
+28
+29
+
+18
+
 a.
 
 «Esame CE del tipo» (Modulo B), in relazione a «Garanzia qualità di produzione» (Modulo D) oppure a «Verifica su prodotto» (Modulo F);
@@ -1318,12 +1310,20 @@ c.
 
 «Verifica dell’esemplare unico» (Modulo G).
 
+RS 946.512
+GU L 106 del 3.5.2000, pagg. 21–48
+GU L 106 del 3.5.2000, pagg. 21–48
+
+743.011
+
+Ordinanza
+
 Art. 66
 
 Sottosistemi
 
 La valutazione della conformità di sottosistemi si svolge come stabilito dall’allegato
-VII della direttiva CE sugli impianti a fune29.
+VII della direttiva CE sugli impianti a fune30.
 
 Sezione 3: Requisiti dei periti
 Art. 67
@@ -1352,19 +1352,7 @@ Conformemente all’articolo 25 capoverso 1 lettera d della legge sugli impianti
 fune è punito chi intenzionalmente o per negligenza infrange:
 a.
 
-28
-29
-
 l’articolo 34;
-
-GU L 106 del 3.5.2000, pagg. 21–48
-GU n. L 106 del 3/5/2000 pagg. 21–48
-
-19
-
-743.011
-
-Impianti a fune
 
 b.
 
@@ -1385,26 +1373,37 @@ Art. 70
 Abrogazione del diritto in vigore
 
 Sono abrogate le seguenti ordinanze:
+
+30
+
+GU n. L 106 del 3/5/2000 pagg. 21–48
+
+19
+
+743.011
+
+Impianti a fune
+
 a.
 
-ordinanza del 10 marzo 198630 sulla costruzione e sull’esercizio di funivie e
+ordinanza del 10 marzo 198631 sulla costruzione e sull’esercizio di funivie e
 funicolari con concessione federale;
 
 b.
 
-ordinanza dell’8 novembre 197831 sul rilascio della concessione agli impianti a fune;
+ordinanza dell’8 novembre 197832 sul rilascio della concessione agli impianti a fune;
 
 c.
 
-ordinanza del 22 marzo 197232 sulle funivie esenti dalla concessione federale e le sciovie;
+ordinanza del 22 marzo 197233 sulle funivie esenti dalla concessione federale e le sciovie;
 
 d.
 
-ordinanza del 24 ottobre 196133 sulle funivie sussidiate esenti dalla concessione federale;
+ordinanza del 24 ottobre 196134 sulle funivie sussidiate esenti dalla concessione federale;
 
 e.
 
-ordinanza del 15 febbraio 195734 concernente la prevenzione degli infortuni
+ordinanza del 15 febbraio 195735 concernente la prevenzione degli infortuni
 nella costruzione e nell’esercizio di teleferiche e di funicolari che servono al
 trasporto di persone sui cantieri e nelle imprese commerciali e industriali.
 
@@ -1413,7 +1412,7 @@ Art. 71
 Modifica di altre ordinanze
 
 Le seguenti ordinanze sono modificate come segue:
-…35
+…36
 
 Sezione 2: Disposizioni transitorie
 Art. 72
@@ -1422,31 +1421,7 @@ Impianti esistenti
 
 1 Le concessioni e autorizzazioni d’esercizio federali rilasciate conformemente al
 
-diritto anteriore e le autorizzazioni cantonali, rimangono valide fino alla loro sca-
-
-30
-31
-32
-33
-34
-35
-
-20
-
-[RU 1986 632, 1991 1476 art. 34 n. 4, 1994 1233 art. 145, 1997 1008 all. n. 6, 1999 754
-all. n. 5, 2000 2103 all. II 3 2538 2777, 2005 4957]
-[RU 1978 1806, 1987 1052 art. 52 lett. e, 1989 342, 1996 146 I 7, 1997 2779 II 50,
-1999 704 II 25 754 all n. 4]
-[RU 1972 596, 1974 1973, 1991 370 all. n. 5, 1999 704 II 27]
-[RU 1961 958, 1972 2489]
-[RU 1957 153, 2002 3933]
-Le modifiche possono essere consultate alla RU 2007 39.
-
-743.011
-
-Ordinanza
-
-denza, tuttavia non oltre il 31 dicembre 2027. L’autorità di vigilanza è competente
+diritto anteriore e le autorizzazioni cantonali, rimangono valide fino alla loro scadenza, tuttavia non oltre il 31 dicembre 2027. L’autorità di vigilanza è competente
 fino a quel momento.
 2 Per il rinnovo dell’autorizzazione d’esercizio si applica l’articolo 38.
 
@@ -1457,47 +1432,70 @@ Controlli periodici
 1 Per gli impianti esistenti rimangono applicabili le disposizioni concernenti i con-
 
 trolli periodici di cui al numero 94 e all’allegato 2 delle seguenti ordinanze:
+
+31
+32
+33
+34
+35
+36
+37
+38
+
+20
+
 a.
 
-ordinanza dell’11 aprile 198636 sulle teleferiche a movimento continuo;
+ordinanza dell’11 aprile 198637 sulle teleferiche a movimento continuo;
 
 b.
 
-ordinanza del 12 gennaio 198737 sulle seggiovie;
+ordinanza del 12 gennaio 198738 sulle seggiovie;
+
+[RU 1986 632, 1991 1476 art. 34 n. 4, 1994 1233 art. 145, 1997 1008 all. n. 6, 1999 754
+all. n. 5, 2000 2103 all. II 3 2538 2777, 2005 4957]
+[RU 1978 1806, 1987 1052 art. 52 lett. e, 1989 342, 1996 146 I 7, 1997 2779 II 50,
+1999 704 II 25 754 all n. 4]
+[RU 1972 596, 1974 1973, 1991 370 all. n. 5, 1999 704 II 27]
+[RU 1961 958, 1972 2489]
+[RU 1957 153, 2002 3933]
+Le modifiche possono essere consultate alla RU 2007 39.
+RS 743.121.1
+RS 743.121.2
+
+743.011
+
+Ordinanza
 
 c.
 
-ordinanza del 18 febbraio 198838 sulle funivie a va e vieni;
+ordinanza del 18 febbraio 198839 sulle funivie a va e vieni;
 
 d.
 
-ordinanza del 17 giugno 199139 sulle funivie.
+ordinanza del 17 giugno 199140 sulle funivie.
 
 2 Per gli impianti titolari di un’autorizzazione cantonale rimangono applicabili le
 
 direttive cantonali.
-Art. 7440
+Art. 7441
 
 Conformità di componenti di sicurezza e di sottosistemi
 
 La conformità di componenti di sicurezza e di sottosistemi può essere attestata anche
 mediante rapporti di periti fino all’entrata in vigore, ma non oltre il 31 dicembre
 2010, di un capitolo concernente gli impianti a fune dell’allegato 1 dell’accordo del
-21 giugno 199941 tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità.
+21 giugno 199942 tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità.
 
 Sezione 3: Entrata in vigore
 Art. 75
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-36
-37
-38
 39
 40
 41
+42
 
-RS 743.121.1
-RS 743.121.2
 RS 743.121.3
 RS 743.121.6
 Nuovo testo giusta il n. I dell'O del 19 mag. 2010, in vigore dal 1° gen. 2010
