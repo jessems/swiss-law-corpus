@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "91"
 title: "Verordnung über Vergütungen im Bildungswesen"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/57417/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/57419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10867"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 91
 Verordnung
 über Vergütungen im Bildungswesen
-vom 4. Dezember 2001* (Stand 1. Februar 2012)
+vom 4. Dezember 2001* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3 und 38 Absatz 1 des Personalgesetzes vom 26. Juni
@@ -22,9 +22,8 @@ beschliesst:
 
 I. Geltungsbereich
 § 13
-Die Verordnung regelt die Vergütungen an die Mitglieder des Universitätsrates und der
-Beiräte für Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz
-sowie die Entschädigungen bei Diplom- und Zertifikatsprüfungen und für Expertentätigkeit.
+Die Verordnung regelt die Vergütungen an die Mitglieder des Universitätsrates sowie
+die Entschädigungen bei Diplom- und Zertifikatsprüfungen und für Expertentätigkeit.
 
 II. Vergütungen
 § 24
@@ -36,7 +35,7 @@ SRL Nr. 51
 Fassung des Ingresses gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004
 (G 2003 408).
 3
-Fassung gemäss Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 6).
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 347).
 4
 Aufgehoben durch Änderung vom 1. Oktober 2010, in Kraft seit dem 1. Januar 2011 (G 2010 240).
 
@@ -51,12 +50,6 @@ Universitätsrat
 Die Mitglieder des Universitätsrates werden pro Kalenderjahr mit pauschal 5000 Franken inklusive Spesen entschädigt.
 
 § 45
-
-Beiräte
-
-Die Mitglieder von Beiräten haben Anspruch auf eine Entschädigung von 40 Franken
-pro Stunde.
-
 § 56
 
 Diplomprüfungen, Expertentätigkeit
@@ -89,22 +82,26 @@ ihre Mitarbeit an Aufnahme-, Diplom- und anderen Prüfungen ihrer Schule keine V
 §6
 
 Spesenersatz
+
 Der Spesenersatz richtet sich nach der Besoldungsverordnung für das Staatspersonal 9.
 
-§7
+§ 7 10
 
 Abrechnung
+Die Vergütungen sind dem Bildungs- und Kulturdepartement semesterweise in Rechnung zu stellen. Prüfungsentschädigungen nach § 5 sind nach Abschluss der Prüfung
+und nach Überweisung der Prüfungs- und Diplomgebühren geltend zu machen.
 
 1
 
-Die Präsidentin oder der Präsident der Kommission oder des Beirats stellt dem Bildungs- und Kulturdepartement 10 semesterweise Rechnung. Prüfungsentschädigungen
-gemäss § 5 hat sie oder er nach Abschluss der Prüfung und nach Überweisung der Prüfungs- und Diplomgebühren geltend zu machen.
+2
+
+Alle Guthaben aus zu vergütenden Tätigkeiten sind spätestens bis zum 20. Dezember
+des laufenden Jahres abzurechnen.
 
 5
 
+Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 347).
 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408).
-Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408).
-7
 Fassung gemäss Änderung vom 3. April 2012, rückwirkend in Kraft seit dem 1. Februar 2012
 (G 2012 97).
 8
@@ -112,19 +109,13 @@ Aufgehoben durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 201
 9
 SRL Nr. 73a
 10
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde die Bezeichnung «Bildungsdepartement» durch «Bildungs- und Kulturdepartement»
-ersetzt.
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 347).
 6
+7
 
 Nr. 91
 
 3
-
-2
-
-Alle Guthaben aus Kommissions- und Expertentätigkeiten sind spätestens bis zum
-20. Dezember des laufenden Kalenderjahrs abzurechnen.
 
 … 11
 §§ 8–9 12
@@ -133,11 +124,13 @@ IV. Schlussbestimmungen
 § 10
 
 Aufhebung bisherigen Rechts
+
 Die Verordnung über Vergütungen im Erziehungswesen vom 9. Mai 1986 13 wird aufgehoben.
 
 § 11
 
 Inkrafttreten
+
 Die Verordnung tritt rückwirkend auf den 1. Dezember 2000 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 4. Dezember 2001
