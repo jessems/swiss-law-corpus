@@ -4,407 +4,175 @@ sr: "0.973.221.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/740"
 title: "Rahmenabkommen vom 7. September 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Bulgarien betreffend die Durchführung des schweizerisch-bulgarischen Zusammenarbeitsprogramms zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten Europäischen Union (mit Anhängen)"
 lang: "de"
-version: "2010-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/740/20101025/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-740-20101025-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/740/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2010-740-20130101-de-xml-9.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
 0.973.221.41
 
-Rahmenabkommen
-zwischen dem Schweizerischen Bundesrat und
-der Regierung der Republik Bulgarien betreffend die Durchführung
-des schweizerisch-bulgarischen Zusammenarbeitsprogramms
-zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten
-innerhalb der erweiterten Europäischen Union
-Abgeschlossen am 7. September 2010
-In Kraft getreten durch Notenaustausch vom 25. Oktober 2010
+<sup></sup>AS **2010** 5133
 
-(Stand am 25. Oktober 2010)
+Übersetzung
 
-Der Schweizerische Bundesrat
-(nachfolgend als «Schweiz» bezeichnet)
-und
-die Regierung der Republik Bulgarien
-(nachfolgend als «Bulgarien» bezeichnet)
+Rahmenabkommen<br>zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Bulgarien betreffend die Durchführung des schweizerisch‑bulgarischen Zusammenarbeitsprogramms zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten Europäischen Union
+
+Abgeschlossen am 7. September 2010<br>In Kraft getreten durch Notenaustausch vom 25. Oktober 2010
+
+(Stand am 1. Januar 2013)
+
+Der Schweizerische Bundesrat<br>(nachfolgend als «Schweiz» bezeichnet)<br>und<br>die Regierung der Republik Bulgarien<br>(nachfolgend als «Bulgarien» bezeichnet)
+
 die nachfolgend kollektiv als «die Parteien» bezeichnet werden,
-im Bewusstsein, dass die Erweiterung der Europäischen Union (nachfolgend als
-«EU» bezeichnet) für die Stabilität und den Wohlstand in Europa von grosser Bedeutung ist;
+
+im Bewusstsein, dass die Erweiterung der Europäischen Union (nachfolgend als «EU» bezeichnet) für die Stabilität und den Wohlstand in Europa von grosser Bedeutung ist;
+
 in Anbetracht der Solidarität der Schweiz mit den Anstrengungen der EU zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der EU;
-auf der Grundlage der bisherigen erfolgreichen Zusammenarbeit zwischen den
-beiden Ländern;
+
+auf der Grundlage der bisherigen erfolgreichen Zusammenarbeit zwischen den beiden Ländern;
+
 mit Blick auf die freundschaftlichen Beziehungen zwischen den beiden Ländern;
-bestrebt, diese Beziehungen und die fruchtbare Zusammenarbeit zwischen den
-beiden Ländern zu stärken;
-mit der Absicht, die weitere soziale und wirtschaftliche Entwicklung in Bulgarien zu
-fördern;
-angesichts der Tatsache, dass der Schweizerische Bundesrat im Addendum vom
-25. Juni 2008 (nachfolgend als «Addendum» bezeichnet) zur Vereinbarung mit der
-Europäischen Gemeinschaft vom 27. Februar 20062 (nachfolgend als «Vereinbarung» bezeichnet) die Absicht äusserte, dass die Schweiz ihren Beitrag in Höhe von
-1 000 000 000 Franken (eine Milliarde Franken) zur Verringerung der wirtschaft-
 
-AS 2010 5133
-1
-Übersetzung des englischen Originaltextes.
-2
-In der AS nicht publiziert.
+bestrebt, diese Beziehungen und die fruchtbare Zusammenarbeit zwischen den beiden Ländern zu stärken;
 
-1
+mit der Absicht, die weitere soziale und wirtschaftliche Entwicklung in Bulgarien zu fördern;
 
-0.973.221.41
+angesichts der Tatsache, dass der Schweizerische Bundesrat im Addendum vom 25. Juni 2008 (nachfolgend als «Addendum» bezeichnet) zur Vereinbarung mit der Europäischen Gemeinschaft vom 27. Februar 2006[^1] (nachfolgend als «Vereinbarung» bezeichnet) die Absicht äusserte, dass die Schweiz ihren Beitrag in Höhe von 1 000 000 000 Franken (eine Milliarde Franken) zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU um einen zusätzlichen Beitrag in Höhe von bis zu 257 000 000 Franken (zweihundertsiebenundfünfzig Millionen Franken) an Bulgarien und Rumänien erhöhen will,
 
-Finanzhilfe an einzelne Länder
-
-lichen und sozialen Ungleichheiten innerhalb der erweiterten EU um einen zusätzlichen Beitrag in Höhe von bis zu 257 000 000 Franken (zweihundertsiebenundfünfzig Millionen Franken) an Bulgarien und Rumänien erhöhen will,
 sind wie folgt übereingekommen:
-Art. 1
 
-Begriffsbestimmungen
+###### Art. 1 Begriffsbestimmungen
 
 Für die Zwecke dieses Rahmenabkommens bezeichnet:
 
-2
+- – «Beitrag» den von der Schweiz an Bulgarien gewährten, nicht rückzahlbaren finanziellen Beitrag;
+- – «Schweizerisch-bulgarisches Zusammenarbeitsprogramm» das bilaterale Programm zur Umsetzung dieses Rahmenabkommens;
+- – «Unterstützungsmassnahme» ein Projekt, einen Themenfonds, die Projektvorbereitungsfazilität, den Fonds für technische Hilfe oder andere gemeinsame Aktivitäten;
+- – «Projekt» ein einzelnes Projekt oder Programm. Ein Programm besteht aus mehreren Projekten mit einem gemeinsamen Thema oder gemeinsamen Zielen;
+- – «Themenfonds» ein System zur Finanzierung von Aktivitäten, die sich spezifischen Themenbereichen widmen oder die sich an spezifische Empfängergruppen richten;
+- – «Aktivität» spezifische Hilfe, die unter anderem für Projekte, Stipendien, Partnerschaften und Wissenstransfers im Rahmen eines Themenfonds geleistet wird;
+- – «Verpflichtung» die Zuweisung einer bestimmten Teilsumme des Beitrags an eine Unterstützungsmassnahme, der die Parteien zugestimmt haben;
+- – «Projektabkommen» eine Vereinbarung zwischen den Parteien und gegebenenfalls weiteren Vertragsparteien zur Durchführung eines von den Parteien genehmigten Projekts;
+- – «Themenfondsabkommen» eine Vereinbarung zwischen den Parteien und gegebenenfalls weiteren Vertragsparteien zur Durchführung eines von den Parteien genehmigten Themenfonds;
+- – «Nationale Koordinationsstelle» (NKS) die bulgarische Einheit, die für die Koordination des schweizerisch-bulgarischen Zusammenarbeitsprogramms verantwortlich ist;
+- – «Zwischengeschaltete Stelle» jede öffentliche oder private rechtliche Einheit, die von der NKS ausgewählt wurde und die unter Aufsicht der NKS handelt oder im Auftrag der NKS Aufgaben im Zusammenhang mit der Durchführung von Projekten durch Projektträger übernimmt;
+- – «Zwischengeschaltete Stelle der Schweiz» jede öffentliche oder private rechtliche Einheit, die von der Schweiz mit der Leitung eines Themenfonds beauftragt wurde;
+- – «Zahlstelle» die im Finanzministerium geschaffene Stelle, die auf bulgarischer Seite für eine geeignete Finanzkontrolle im Rahmen des schweizerisch-bulgarisches Zusammenarbeitsprogramms sorgt;
+- – «Kontrollstelle» die im Finanzministerium geschaffene Stelle, die auf bulgarischer Seite für die Kontrolle über den Einsatz der finanziellen Mittel im Rahmen des schweizerisch-bulgarischen Zusammenarbeitsprogramms sorgt;
+- – «Projektträger» jede öffentliche oder private Einheit sowie jede Organisation, die von den Parteien anerkannt und befugt ist, Unterstützungsmassnahmen durchzuführen;
+- – «Durchführungsabkommen» eine Vereinbarung zwischen der NKS und/oder der zwischengeschalteten Stelle und dem Projektträger zur Durchführung eines Projekts;
+- – «Projektdurchführungsauftrag» eine Vereinbarung zwischen der Schweiz, der zwischengeschalteten Stelle der Schweiz und/oder allenfalls dem Projektträger zur Durchführung eines Themenfonds;
+- – «Projektvorbereitungsfazilität» die Fazilität zur finanziellen Unterstützung bei der Vorbereitung des definitiven Projektvorschlags;
+- – «Fonds für technische Hilfe» den Fonds zur Finanzierung von Aufgaben, die von den bulgarischen Behörden zusätzlich und ausschliesslich zur Verwaltung des Beitrags wahrgenommen werden;
+- – «Globalzuschuss» einen Fonds, der innerhalb eines Themenfonds für einen klar festgelegten Zweck geschaffen wird und der dazu dient, kleine Aktivitäten kosteneffizient zu finanzieren.
 
-–
+###### Art. 2 Ziele
 
-«Beitrag» den von der Schweiz an Bulgarien gewährten, nicht rückzahlbaren
-finanziellen Beitrag;
+<sup>1.</sup> Die Parteien fördern die Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU durch gemeinsam genehmigte Unterstützungsmassnahmen, die in Einklang mit der Vereinbarung und dem Addendum sowie mit dem Konzeptrahmen für das schweizerisch-bulgarische Zusammenarbeitsprogramm gemäss Anhang 1[^2] dieses Rahmenabkommens stehen.
 
-–
+<sup>2.</sup> Das Ziel dieses Rahmenabkommens besteht darin, einen Rahmen mit Regeln und Verfahren für die Planung und Durchführung der Zusammenarbeit zwischen den Parteien zu schaffen.
 
-«Schweizerisch-bulgarisches Zusammenarbeitsprogramm» das bilaterale
-Programm zur Umsetzung dieses Rahmenabkommens;
+###### Art. 3 Höhe des Beitrags
 
-–
+<sup>1.</sup> Die Schweiz gewährt Bulgarien einen nicht rückzahlbaren Beitrag zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU in Höhe von bis zu 76 000 000 Franken (sechsundsiebzig Millionen Franken), der für einen Verpflichtungszeitraum von fünf Jahren und einen Auszahlungszeitraum von bis zu zehn Jahren ab der Genehmigung des Beitrags durch das Schweizerische Parlament vom 7. Dezember 2009[^3] bereitgestellt wird.
 
-«Unterstützungsmassnahme» ein Projekt, einen Themenfonds, die Projektvorbereitungsfazilität, den Fonds für technische Hilfe oder andere gemeinsame Aktivitäten;
+<sup>2.</sup> Die Parteien akzeptieren definitive Vorschläge für Unterstützungsmassnahmen für die Verpflichtung von Mitteln bis zwei Monate vor Ablauf des Verpflichtungszeitraums.
 
-–
+<sup>3.</sup> Mittel, die nicht während des Verpflichtungszeitraums zugewiesen werden, sind für das schweizerisch-bulgarische Zusammenarbeitsprogramm nicht mehr verfügbar.
 
-«Projekt» ein einzelnes Projekt oder Programm. Ein Programm besteht aus
-mehreren Projekten mit einem gemeinsamen Thema oder gemeinsamen Zielen;
+###### Art. 4 Anwendungsbereich
 
-–
+Die Bestimmungen dieses Rahmenabkommens gelten für nationale und länderübergreifende Unterstützungsmassnahmen, die von der Schweiz finanziert oder von der Schweiz gemeinsam mit multilateralen Einrichtungen und anderen Gebern finanziert und von einem von beiden Parteien genehmigten Projektträger durchgeführt werden.
 
-«Themenfonds» ein System zur Finanzierung von Aktivitäten, die sich spezifischen Themenbereichen widmen oder die sich an spezifische Empfängergruppen richten;
+###### Art. 5 Verwendung des Beitrags
 
-–
+<sup>1.</sup>
 
-«Aktivität» spezifische Hilfe, die unter anderem für Projekte, Stipendien,
-Partnerschaften und Wissenstransfers im Rahmen eines Themenfonds geleistet wird;
+Der Beitrag wird zur Finanzierung von Unterstützungsmassnahmen verwendet und kann in folgender Form zugesprochen werden:
 
-–
+- a) Finanzhilfe einschliesslich Zuschüsse, Kreditlinien, Kreditgarantien, Kapitalbeteiligungen und Darlehen;
+- b) Technische Hilfe.
 
-«Verpflichtung» die Zuweisung einer bestimmten Teilsumme des Beitrags
-an eine Unterstützungsmassnahme, der die Parteien zugestimmt haben;
+<sup>2.</sup> Der Beitrag ist in Übereinstimmung mit den Zielen, Grundsätzen, Strategien und geografischen sowie thematischen Schwerpunkten einzusetzen, die im Konzeptrahmen in Anhang 1 festgelegt sind.
 
-–
+<sup>3.</sup> 5 Prozent des Beitrags werden von der Schweiz für ihren Verwaltungsaufwand im Zusammenhang mit diesem Rahmenabkommen verwendet. Darunter fallen unter anderem die Kosten für Personal und Berater sowie für die Verwaltungsinfrastruktur, Dienstreisen, Monitoring und Evaluationen.
 
-«Projektabkommen» eine Vereinbarung zwischen den Parteien und gegebenenfalls weiteren Vertragsparteien zur Durchführung eines von den Parteien
-genehmigten Projekts;
+<sup>4.</sup> Der in Form von Zuschüssen geleistete Beitrag beläuft sich auf höchstens 60 Prozent der zuschussfähigen Gesamtkosten einer Unterstützungsmassnahme; dies gilt nicht für Unterstützungsmassnahmen, die im Übrigen von öffentlichen Stellen auf nationaler, regionaler oder lokaler Ebene aus Haushaltsmitteln mitfinanziert werden; in diesem Fall kann der Beitrag bis zu 85 Prozent der zuschussfähigen Gesamtkosten betragen. Unterstützungsmassnahmen zur Stärkung von Institutionen und für technische Hilfe, von nichtstaatlichen Organisationen durchgeführte Unterstützungsmassnahmen sowie Finanzhilfe zugunsten des Privatsektors (Kreditlinien, Garantien, Kapital- und Schuldenbeteiligungen) können zu 100 Prozent aus dem Beitrag finanziert werden.
 
-–
+<sup>5.</sup> Für folgende Kosten werden keine Zuschüsse entrichtet: Ausgaben vor der Unterzeichnung des entsprechenden Abkommens für die Unterstützungsmassnahme durch alle Parteien, Schuldzinsen, Erwerb von Grundstücken und Immobilien und rückerstattungsfähige Mehrwertsteuer gemäss Artikel 7 dieses Rahmenabkommens.
 
-«Themenfondsabkommen» eine Vereinbarung zwischen den Parteien und
-gegebenenfalls weiteren Vertragsparteien zur Durchführung eines von den
-Parteien genehmigten Themenfonds;
+###### Art. 6 Koordination und Verfahren
 
-–
+<sup>1.</sup> Um sicherzustellen, dass die Unterstützungsmassnahmen die grösstmögliche Wirkung entfalten und um Doppelspurigkeiten und Überschneidungen mit Projekten zu vermeiden, die aus Struktur- und/oder Kohäsionsmitteln und anderen Unterstützungsmitteln finanziert werden, sorgen die Parteien für eine wirksame Koordination und den Austausch aller erforderlichen Informationen.
 
-«Nationale Koordinationsstelle» (NKS) die bulgarische Einheit, die für die
-Koordination des schweizerisch-bulgarischen Zusammenarbeitsprogramms
-verantwortlich ist;
+<sup>2.</sup> Der gesamte Schriftverkehr zwischen den Parteien, einschliesslich Berichte und Unterlagen im Zusammenhang mit den Unterstützungsmassnahmen, ist in Englisch zu verfassen.
 
-–
+<sup>3.</sup> Jede Unterstützungsmassnahme ist durch ein Abkommen (z.B. Projektabkommen, Themenfondsabkommen) zu regeln, in dem die Bedingungen für die Gewährung von Zuschüssen sowie die Rolle und Verantwortlichkeiten der Vertragsparteien festgelegt werden.
 
-«Zwischengeschaltete Stelle» jede öffentliche oder private rechtliche Einheit, die von der NKS ausgewählt wurde und die unter Aufsicht der NKS
-handelt oder im Auftrag der NKS Aufgaben im Zusammenhang mit der
-Durchführung von Projekten durch Projektträger übernimmt;
+<sup>4.</sup> Im Allgemeinen ist Bulgarien verantwortlich für die Bestimmung von Projekten, die mit dem Beitrag unterstützt werden sollen, während die Themenfonds von der Schweiz erarbeitet werden. Die Schweiz kann Bulgarien ebenfalls Projekte vorschlagen, die mit dem Beitrag unterstützt werden sollen, einschliesslich Projekte von multilateralen, nationalen oder transnationalen Institutionen. Die Regeln und Verfahren für die Auswahl und Durchführung von Unterstützungsmassnahmen sind in den Anhängen 1‒5 zu diesem Rahmenabkommen festgelegt.
 
-Durchführung des Zusammenarbeitsprogramms zur Verringerung der
-wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU.
-Rahmenabkommen mit Bulgarien
+<sup>5.</sup> Alle Unterstützungsmassnahmen müssen von Bulgarien und von der Schweiz genehmigt werden. Die Parteien messen dem Monitoring, der Evaluierung und der Rechnungsprüfung der Unterstützungsmassnahmen und des schweizerisch-bulgarischen Zusammenarbeitsprogramms als Ganzes eine hohe Bedeutung bei. Die Schweiz oder Drittparteien, die in ihrem Auftrag ein Mandat ausführen, können bei sämtlichen Aktivitäten und Verfahren im Zusammenhang mit der Durchführung von Unterstützungsmassnahmen, die mit dem Beitrag finanziert werden, Besuche durchführen, Monitoring-Aufgaben wahrnehmen oder Überprüfungen, Audits sowie Evaluationen vornehmen, wenn die Schweiz dies für erforderlich hält. Bulgarien liefert alle erforderlichen oder relevanten Informationen und trifft oder fordert alle Massnahmen zur erfolgreichen Durchführung solcher Mandate.
 
-0.973.221.41
+<sup>6.</sup> Nach dem Inkrafttreten dieses Rahmenabkommens eröffnet Bulgarien ein separates Bankkonto, auf das die Mittel im Rahmen des Beitrags der Schweiz überwiesen werden. Der kumulierte Nettozinsertrag ist einmal jährlich der Schweiz zu melden. Die Mittel für den Themenfonds, die direkt durch eine zwischengeschaltete Stelle der Schweiz oder einen Projektträger verwaltet werden, sowie die Kosten für den Verwaltungsaufwand der Schweiz gemäss Artikel 5 Absatz 3 dieses Rahmenabkommens werden nicht über dieses Konto verwaltet.
 
-–
+<sup>7.</sup> Das Zahlungsverfahren für die Projekte und den Themenfonds sind in den Anhängen 3 bzw. 4 festgelegt.
 
-«Zwischengeschaltete Stelle der Schweiz» jede öffentliche oder private
-rechtliche Einheit, die von der Schweiz mit der Leitung eines Themenfonds
-beauftragt wurde;
+<sup>8.</sup> Die NKS setzt einen Monitoring-Ausschuss ein, der die Umsetzung des schweizerisch-bulgarischen Zusammenarbeitsprogramms überwacht und umsetzt.
 
-–
+###### Art. 7 Mehrwertsteuer und andere Steuern und Abgaben
 
-«Zahlstelle» die im Finanzministerium geschaffene Stelle, die auf bulgarischer Seite für eine geeignete Finanzkontrolle im Rahmen des schweizerisch-bulgarisches Zusammenarbeitsprogramms sorgt;
+<sup>1.</sup> Die Mehrwertsteuer (MWST) gilt nur als vergütungsfähige Ausgabe, wenn sie tatsächlich und definitiv vom Projektträger übernommen wird. Jede auf irgendeine Art rückerstattungsfähige Mehrwertsteuer gilt nicht als vergütungsfähig, selbst wenn sie vom Projektträger oder von den Endbegünstigten nicht eingefordert wird.
 
-–
+<sup>2.</sup> Andere Gebühren, Steuern oder Abgaben, namentlich direkte Steuern und Sozialversicherungsbeiträge auf Löhnen und Gehältern, gelten nur als vergütungsfähig, wenn sie tatsächlich und definitiv vom Projektträger oder von der zwischengeschalteten Stelle übernommen werden.
 
-«Kontrollstelle» die im Finanzministerium geschaffene Stelle, die auf bulgarischer Seite für die Kontrolle über den Einsatz der finanziellen Mittel im
-Rahmen des schweizerisch-bulgarischen Zusammenarbeitsprogramms sorgt;
+###### Art. 8 Jährliche Treffen und Berichte
 
-–
+<sup>1.</sup> Zur Sicherstellung einer wirksamen Durchführung des schweizerisch-bulgarischen Zusammenarbeitsprogramms vereinbaren die Parteien jährliche Treffen. Das erste Treffen ist spätestens 18 Monate nach der Unterzeichnung dieses Rahmenabkommens abzuhalten.
 
-«Projektträger» jede öffentliche oder private Einheit sowie jede Organisation, die von den Parteien anerkannt und befugt ist, Unterstützungsmassnahmen durchzuführen;
+<sup>2.</sup> Bulgarien organisiert die Treffen in Zusammenarbeit mit der Schweiz. Die NKS legt einen Monat vor den Treffen einen konsolidierten Jahresbericht vor, der das gesamte schweizerisch-bulgarische Zusammenarbeitsprogramm abdeckt. Der Bericht behandelt mindestens die in Anhang 2 aufgelisteten Aspekte.
 
-–
+<sup>3.</sup> Innerhalb von drei Monaten nach der letzten Auszahlung im Rahmen dieses Rahmenabkommens legt Bulgarien der Schweiz einen Schlussbericht mit einer Auswertung zur Zielerreichung des schweizerisch-bulgarischen Zusammenarbeitsprogramms und einer abschliessenden Finanzaufstellung zur Verwendung des Beitrags vor, die auf den Rechnungsprüfungen der Unterstützungsmassnahmen basiert.
 
-«Durchführungsabkommen» eine Vereinbarung zwischen der NKS und/oder
-der zwischengeschalteten Stelle und dem Projektträger zur Durchführung eines Projekts;
+###### Art. 9 Zuständige Behörden
 
-–
+<sup>1.</sup> Bulgarien hat das Monitoring of EU Funds Directorate, Ministerrat, ermächtigt, in seinem Namen als NKS für das schweizerisch-bulgarische Zusammenarbeitsprogramm zu handeln. Die NKS trägt die Gesamtverantwortung für die Verwendung des Beitrags in Bulgarien. Bulgarien hat das Finanzministerium ermächtigt, in seinem Namen als Zahlstelle und als Kontrollstelle zu handeln.
 
-«Projektdurchführungsauftrag» eine Vereinbarung zwischen der Schweiz,
-der zwischengeschalteten Stelle der Schweiz und/oder allenfalls dem Projektträger zur Durchführung eines Themenfonds;
+<sup>2.</sup>
 
-–
+Die Schweiz ermächtigt:
 
-«Projektvorbereitungsfazilität» die Fazilität zur finanziellen Unterstützung
-bei der Vorbereitung des definitiven Projektvorschlags;
-
-–
-
-«Fonds für technische Hilfe» den Fonds zur Finanzierung von Aufgaben, die
-von den bulgarischen Behörden zusätzlich und ausschliesslich zur Verwaltung des Beitrags wahrgenommen werden;
-
-–
-
-«Globalzuschuss» einen Fonds, der innerhalb eines Themenfonds für einen
-klar festgelegten Zweck geschaffen wird und der dazu dient, kleine Aktivitäten kosteneffizient zu finanzieren.
-
-Art. 2
-
-Ziele
-
-1. Die Parteien fördern die Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU durch gemeinsam genehmigte Unterstützungsmassnahmen, die in Einklang mit der Vereinbarung und dem Addendum sowie
-mit dem Konzeptrahmen für das schweizerisch-bulgarische Zusammenarbeitsprogramm gemäss Anhang 13 dieses Rahmenabkommens stehen.
-2. Das Ziel dieses Rahmenabkommens besteht darin, einen Rahmen mit Regeln und
-Verfahren für die Planung und Durchführung der Zusammenarbeit zwischen den
-Parteien zu schaffen.
-
-3
-
-Die Anhänge 1‒5 sind in der AS nicht publiziert.
-
-3
-
-0.973.221.41
-Art. 3
-
-Finanzhilfe an einzelne Länder
-
-Höhe des Beitrags
-
-1. Die Schweiz gewährt Bulgarien einen nicht rückzahlbaren Beitrag zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU
-in Höhe von bis zu 76 000 000 Franken (sechsundsiebzig Millionen Franken), der
-für einen Verpflichtungszeitraum von fünf Jahren und einen Auszahlungszeitraum
-von bis zu zehn Jahren ab der Genehmigung des Beitrags durch das Schweizerische
-Parlament vom 7. Dezember 20094 bereitgestellt wird.
-2. Die Parteien akzeptieren definitive Vorschläge für Unterstützungsmassnahmen
-für die Verpflichtung von Mitteln bis zwei Monate vor Ablauf des Verpflichtungszeitraums.
-3. Mittel, die nicht während des Verpflichtungszeitraums zugewiesen werden, sind
-für das schweizerisch-bulgarische Zusammenarbeitsprogramm nicht mehr verfügbar.
-Art. 4
-
-Anwendungsbereich
-
-Die Bestimmungen dieses Rahmenabkommens gelten für nationale und länderübergreifende Unterstützungsmassnahmen, die von der Schweiz finanziert oder von der
-Schweiz gemeinsam mit multilateralen Einrichtungen und anderen Gebern finanziert
-und von einem von beiden Parteien genehmigten Projektträger durchgeführt werden.
-Art. 5
-
-Verwendung des Beitrags
-
-1. Der Beitrag wird zur Finanzierung von Unterstützungsmassnahmen verwendet
-und kann in folgender Form zugesprochen werden:
-a)
-
-Finanzhilfe einschliesslich Zuschüsse, Kreditlinien, Kreditgarantien, Kapitalbeteiligungen und Darlehen;
-
-b)
-
-Technische Hilfe.
-
-2. Der Beitrag ist in Übereinstimmung mit den Zielen, Grundsätzen, Strategien und
-geografischen sowie thematischen Schwerpunkten einzusetzen, die im Konzeptrahmen in Anhang 1 festgelegt sind.
-3. 5 Prozent des Beitrags werden von der Schweiz für ihren Verwaltungsaufwand
-im Zusammenhang mit diesem Rahmenabkommen verwendet. Darunter fallen unter
-anderem die Kosten für Personal und Berater sowie für die Verwaltungsinfrastruktur, Dienstreisen, Monitoring und Evaluationen.
-4. Der in Form von Zuschüssen geleistete Beitrag beläuft sich auf höchstens
-60 Prozent der zuschussfähigen Gesamtkosten einer Unterstützungsmassnahme; dies
-gilt nicht für Unterstützungsmassnahmen, die im Übrigen von öffentlichen Stellen
-auf nationaler, regionaler oder lokaler Ebene aus Haushaltsmitteln mitfinanziert
-werden; in diesem Fall kann der Beitrag bis zu 85 Prozent der zuschussfähigen
-Gesamtkosten betragen. Unterstützungsmassnahmen zur Stärkung von Institutionen
-und für technische Hilfe, von nichtstaatlichen Organisationen durchgeführte Unterstützungsmassnahmen sowie Finanzhilfe zugunsten des Privatsektors (Kreditlinien,
-4
-
-4
-
-BBl 2009 9131
-
-Durchführung des Zusammenarbeitsprogramms zur Verringerung der
-wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU.
-Rahmenabkommen mit Bulgarien
-
-0.973.221.41
-
-Garantien, Kapital- und Schuldenbeteiligungen) können zu 100 Prozent aus dem
-Beitrag finanziert werden.
-5. Für folgende Kosten werden keine Zuschüsse entrichtet: Ausgaben vor der Unterzeichnung des entsprechenden Abkommens für die Unterstützungsmassnahme durch
-alle Parteien, Schuldzinsen, Erwerb von Grundstücken und Immobilien und rückerstattungsfähige Mehrwertsteuer gemäss Artikel 7 dieses Rahmenabkommens.
-Art. 6
-
-Koordination und Verfahren
-
-1. Um sicherzustellen, dass die Unterstützungsmassnahmen die grösstmögliche
-Wirkung entfalten und um Doppelspurigkeiten und Überschneidungen mit Projekten
-zu vermeiden, die aus Struktur- und/oder Kohäsionsmitteln und anderen Unterstützungsmitteln finanziert werden, sorgen die Parteien für eine wirksame Koordination
-und den Austausch aller erforderlichen Informationen.
-2. Der gesamte Schriftverkehr zwischen den Parteien, einschliesslich Berichte und
-Unterlagen im Zusammenhang mit den Unterstützungsmassnahmen, ist in Englisch
-zu verfassen.
-3. Jede Unterstützungsmassnahme ist durch ein Abkommen (z.B. Projektabkommen, Themenfondsabkommen) zu regeln, in dem die Bedingungen für die Gewährung von Zuschüssen sowie die Rolle und Verantwortlichkeiten der Vertragsparteien
-festgelegt werden.
-4. Im Allgemeinen ist Bulgarien verantwortlich für die Bestimmung von Projekten,
-die mit dem Beitrag unterstützt werden sollen, während die Themenfonds von der
-Schweiz erarbeitet werden. Die Schweiz kann Bulgarien ebenfalls Projekte vorschlagen, die mit dem Beitrag unterstützt werden sollen, einschliesslich Projekte von
-multilateralen, nationalen oder transnationalen Institutionen. Die Regeln und Verfahren für die Auswahl und Durchführung von Unterstützungsmassnahmen sind in
-den Anhängen 1‒5 zu diesem Rahmenabkommen festgelegt.
-5. Alle Unterstützungsmassnahmen müssen von Bulgarien und von der Schweiz
-genehmigt werden. Die Parteien messen dem Monitoring, der Evaluierung und der
-Rechnungsprüfung der Unterstützungsmassnahmen und des schweizerisch-bulgarischen Zusammenarbeitsprogramms als Ganzes eine hohe Bedeutung bei. Die
-Schweiz oder Drittparteien, die in ihrem Auftrag ein Mandat ausführen, können bei
-sämtlichen Aktivitäten und Verfahren im Zusammenhang mit der Durchführung von
-Unterstützungsmassnahmen, die mit dem Beitrag finanziert werden, Besuche durchführen, Monitoring-Aufgaben wahrnehmen oder Überprüfungen, Audits sowie
-Evaluationen vornehmen, wenn die Schweiz dies für erforderlich hält. Bulgarien
-liefert alle erforderlichen oder relevanten Informationen und trifft oder fordert alle
-Massnahmen zur erfolgreichen Durchführung solcher Mandate.
-6. Nach dem Inkrafttreten dieses Rahmenabkommens eröffnet Bulgarien ein separates Bankkonto, auf das die Mittel im Rahmen des Beitrags der Schweiz überwiesen werden. Der kumulierte Nettozinsertrag ist einmal jährlich der Schweiz zu
-melden. Die Mittel für den Themenfonds, die direkt durch eine zwischengeschaltete
-5
-
-0.973.221.41
-
-Finanzhilfe an einzelne Länder
-
-Stelle der Schweiz oder einen Projektträger verwaltet werden, sowie die Kosten für
-den Verwaltungsaufwand der Schweiz gemäss Artikel 5 Absatz 3 dieses Rahmenabkommens werden nicht über dieses Konto verwaltet.
-7. Das Zahlungsverfahren für die Projekte und den Themenfonds sind in den Anhängen 3 bzw. 4 festgelegt.
-8. Die NKS setzt einen Monitoring-Ausschuss ein, der die Umsetzung des schweizerisch-bulgarischen Zusammenarbeitsprogramms überwacht und umsetzt.
-Art. 7
-
-Mehrwertsteuer und andere Steuern und Abgaben
-
-1. Die Mehrwertsteuer (MWST) gilt nur als vergütungsfähige Ausgabe, wenn sie
-tatsächlich und definitiv vom Projektträger übernommen wird. Jede auf irgendeine
-Art rückerstattungsfähige Mehrwertsteuer gilt nicht als vergütungsfähig, selbst wenn
-sie vom Projektträger oder von den Endbegünstigten nicht eingefordert wird.
-2. Andere Gebühren, Steuern oder Abgaben, namentlich direkte Steuern und Sozialversicherungsbeiträge auf Löhnen und Gehältern, gelten nur als vergütungsfähig,
-wenn sie tatsächlich und definitiv vom Projektträger oder von der zwischengeschalteten Stelle übernommen werden.
-Art. 8
-
-Jährliche Treffen und Berichte
-
-1. Zur Sicherstellung einer wirksamen Durchführung des schweizerisch-bulgarischen Zusammenarbeitsprogramms vereinbaren die Parteien jährliche Treffen. Das
-erste Treffen ist spätestens 18 Monate nach der Unterzeichnung dieses Rahmenabkommens abzuhalten.
-2. Bulgarien organisiert die Treffen in Zusammenarbeit mit der Schweiz. Die NKS
-legt einen Monat vor den Treffen einen konsolidierten Jahresbericht vor, der
-das gesamte schweizerisch-bulgarische Zusammenarbeitsprogramm abdeckt. Der
-Bericht behandelt mindestens die in Anhang 2 aufgelisteten Aspekte.
-3. Innerhalb von drei Monaten nach der letzten Auszahlung im Rahmen dieses
-Rahmenabkommens legt Bulgarien der Schweiz einen Schlussbericht mit einer
-Auswertung zur Zielerreichung des schweizerisch-bulgarischen Zusammenarbeitsprogramms und einer abschliessenden Finanzaufstellung zur Verwendung des Beitrags vor, die auf den Rechnungsprüfungen der Unterstützungsmassnahmen basiert.
-Art. 9
-
-Zuständige Behörden
-
-1. Bulgarien hat das Monitoring of EU Funds Directorate, Ministerrat, ermächtigt,
-in seinem Namen als NKS für das schweizerisch-bulgarische Zusammenarbeitsprogramm zu handeln. Die NKS trägt die Gesamtverantwortung für die Verwendung
-des Beitrags in Bulgarien. Bulgarien hat das Finanzministerium ermächtigt, in
-seinem Namen als Zahlstelle und als Kontrollstelle zu handeln.
-
-6
-
-Durchführung des Zusammenarbeitsprogramms zur Verringerung der
-wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU.
-Rahmenabkommen mit Bulgarien
-
-0.973.221.41
-
-2. Die Schweiz ermächtigt:
-–
-
-das Eidgenössische Departement für auswärtige Angelegenheiten, vertreten
-durch die Direktion für Entwicklung und Zusammenarbeit (DEZA);
-und
-
-–
-
-das Eidgenössische Volkswirtschaftsdepartement, vertreten durch das Staatssekretariat für Wirtschaft (SECO);
+- – das Eidgenössische Departement für auswärtige Angelegenheiten, vertreten durch die Direktion für Entwicklung und Zusammenarbeit (DEZA);
+- und
+- – das Eidgenössische Volkswirtschaftsdepartement[^4], vertreten durch das Staatssekretariat für Wirtschaft (SECO);
 
 im Rahmen der Durchführung des schweizerisch-bulgarischen Zusammenarbeitsprogramms in ihrem Namen zu handeln.
-Entsprechend den Zuständigkeitsbereichen werden die Unterstützungsmassnahmen
-einer dieser beiden Stellen zugewiesen.
-3. Die Schweizer Botschaft in Sofia fungiert als Anlaufstelle für die NKS für offizielle Informationen zum schweizerisch-bulgarischen Zusammenarbeitsprogramm.
-Die laufende Kommunikation zwischen den zuständigen Behörden kann direkt
-erfolgen.
-Art. 10
 
-Gemeinsames Anliegen
+Entsprechend den Zuständigkeitsbereichen werden die Unterstützungsmassnahmen einer dieser beiden Stellen zugewiesen.
 
-Zwischen den Vertragspartnern besteht Konsens betreffend der Bekämpfung von
-Korruption, da diese einer guten Regierungsführung im Wege steht, den zweckdienlichen Einsatz der für die Entwicklung notwendigen Ressourcen behindert und
-zudem den freien, auf Qualität und Preis basierenden Wettbewerb hemmt. Sie äussern deshalb ihre Absicht, die Korruption gemeinsam zu bekämpfen und erklären
-namentlich, dass sie es als rechtswidrig ansehen, wenn sich jemand für eine Handlung oder den Verzicht auf eine Handlung im Zusammenhang mit einem Auftrag
-oder Vertrag, der unter das vorliegende Rahmenabkommen fällt, einen Vorteil
-versprechen lässt oder annimmt. Jeder konkrete Fall, auf den dies zutrifft, ist hinreichender Grund zur Auflösung des vorliegenden Rahmenabkommens, des entsprechenden Abkommens zur Unterstützungsmassnahme, der Beschaffung und der
-erfolgreichen Auftragsvergabe oder zum Ergreifen anderer im anwendbaren Recht
-vorgesehenen Korrekturmassnahmen.
-Art. 11
+<sup>3.</sup> Die Schweizer Botschaft in Sofia fungiert als Anlaufstelle für die NKS für offizielle Informationen zum schweizerisch-bulgarischen Zusammenarbeitsprogramm. Die laufende Kommunikation zwischen den zuständigen Behörden kann direkt erfolgen.
 
-Schlussbestimmungen
+###### Art. 10 Gemeinsames Anliegen
 
-1. Die Anhänge 1–5 sind Bestandteil dieses Rahmenabkommens.
-2. Streitigkeiten im Zusammenhang mit der Anwendung dieses Rahmenabkommens
-sind auf diplomatischem Weg zu lösen.
-3. Dieses Rahmenabkommen tritt am Tag der zweiten Mitteilung in Kraft, die bestätigt, dass die jeweiligen Genehmigungsverfahren der beiden Parteien erfolgreich
-durchlaufen wurden. Dieses Rahmenabkommen gilt für einen Verpflichtungszeitraum von fünf Jahren und einen Auszahlungszeitraum von zehn Jahren. Es bleibt in
-Kraft, bis der Schlussbericht Bulgariens mit einer Auswertung zur Zielerreichung
-dieses Rahmenabkommens in Übereinstimmung mit Artikel 8 Absatz 3 eingereicht
+Zwischen den Vertragspartnern besteht Konsens betreffend der Bekämpfung von Korruption, da diese einer guten Regierungsführung im Wege steht, den zweckdienlichen Einsatz der für die Entwicklung notwendigen Ressourcen behindert und zudem den freien, auf Qualität und Preis basierenden Wettbewerb hemmt. Sie äussern deshalb ihre Absicht, die Korruption gemeinsam zu bekämpfen und erklären namentlich, dass sie es als rechtswidrig ansehen, wenn sich jemand für eine Handlung oder den Verzicht auf eine Handlung im Zusammenhang mit einem Auftrag oder Vertrag, der unter das vorliegende Rahmenabkommen fällt, einen Vorteil versprechen lässt oder annimmt. Jeder konkrete Fall, auf den dies zutrifft, ist hinreichender Grund zur Auflösung des vorliegenden Rahmenabkommens, des entsprechenden Abkommens zur Unterstützungsmassnahme, der Beschaffung und der erfolgreichen Auftragsvergabe oder zum Ergreifen anderer im anwendbaren Recht vorgesehenen Korrekturmassnahmen.
 
-7
+###### Art. 11 Schlussbestimmungen
 
-0.973.221.41
+<sup>1.</sup> Die Anhänge 1–5 sind Bestandteil dieses Rahmenabkommens.
 
-Finanzhilfe an einzelne Länder
+<sup>2.</sup> Streitigkeiten im Zusammenhang mit der Anwendung dieses Rahmenabkommens sind auf diplomatischem Weg zu lösen.
 
-wird. Der Verpflichtungszeitraum beginnt gemäss Artikel 3 Absatz 1. Die Parteien
-wenden dieses Rahmenabkommen ab dem Datum der Unterzeichnung vorläufig an.
-4. Jede Änderung an diesem Rahmenabkommen bedarf der schriftlichen Form und
-des beiderseitigen Einverständnisses der Parteien in Einklang mit ihren entsprechenden Verfahren. Jede Änderung an den Anhängen 1–5 dieses Rahmenabkommens
-bedarf der schriftlichen Form und setzt das beiderseitige Einverständnis der in
-Artikel 9 aufgeführten zuständigen Schweizer Behörden und einer durch die bulgarische Regierung bestimmten Behörde voraus.
-5. Dieses Rahmenabkommen kann jederzeit von einer der beiden Parteien mit einer
-sechs Monate vor der Auflösung verfassten schriftlichen Mitteilung beendet werden.
-Bevor eine solche Entscheidung getroffen wird, führen die Parteien Gespräche, die
-gewährleisten, dass die Entscheidung auf relevanten, korrekten Tatsachen beruht. Im
-Falle einer solchen Auflösung gelten die Bestimmungen dieses Rahmenabkommens
-weiterhin für die entsprechenden Unterstützungsmassnahmenabkommen, die vor der
-Beendigung dieses Rahmenabkommens abgeschlossen wurden. Die Parteien entscheiden in gegenseitigem Einvernehmen über weitere Folgen der Beendigung.
-Unterzeichnet in Bern am 7. September 2010, in zwei Ausfertigungen in englischer
-Sprache.
+<sup>3.</sup> Dieses Rahmenabkommen tritt am Tag der zweiten Mitteilung in Kraft, die bestätigt, dass die jeweiligen Genehmigungsverfahren der beiden Parteien erfolgreich durchlaufen wurden. Dieses Rahmenabkommen gilt für einen Verpflichtungszeitraum von fünf Jahren und einen Auszahlungszeitraum von zehn Jahren. Es bleibt in Kraft, bis der Schlussbericht Bulgariens mit einer Auswertung zur Zielerreichung dieses Rahmenabkommens in Übereinstimmung mit Artikel 8 Absatz 3 eingereicht wird. Der Verpflichtungszeitraum beginnt gemäss Artikel 3 Absatz 1. Die Parteien wenden dieses Rahmenabkommen ab dem Datum der Unterzeichnung vorläufig an.
 
-Für den
-Schweizerischen Bundesrat:
+<sup>4.</sup> Jede Änderung an diesem Rahmenabkommen bedarf der schriftlichen Form und des beiderseitigen Einverständnisses der Parteien in Einklang mit ihren entsprechenden Verfahren. Jede Änderung an den Anhängen 1–5 dieses Rahmenabkommens bedarf der schriftlichen Form und setzt das beiderseitige Einverständnis der in Artikel 9 aufgeführten zuständigen Schweizer Behörden und einer durch die bulgarische Regierung bestimmten Behörde voraus.
 
-Für die
-Regierung der Republik Bulgarien:
+<sup>5.</sup> Dieses Rahmenabkommen kann jederzeit von einer der beiden Parteien mit einer sechs Monate vor der Auflösung verfassten schriftlichen Mitteilung beendet werden. Bevor eine solche Entscheidung getroffen wird, führen die Parteien Gespräche, die gewährleisten, dass die Entscheidung auf relevanten, korrekten Tatsachen beruht. Im Falle einer solchen Auflösung gelten die Bestimmungen dieses Rahmenabkommens weiterhin für die entsprechenden Unterstützungsmassnahmenabkommen, die vor der Beendigung dieses Rahmenabkommens abgeschlossen wurden. Die Parteien entscheiden in gegenseitigem Einvernehmen über weitere Folgen der Beendigung.
 
-Doris Leuthard
-Micheline Calmy-Rey
+Unterzeichnet in Bern am 7. September 2010, in zwei Ausfertigungen in englischer Sprache.
 
-Tomislav Donchev
+| Für den<br>Schweizerischen Bundesrat: Doris Leuthard<br>Micheline Calmy-Rey | Für die <br>Regierung der Republik Bulgarien:<br> Tomislav Donchev |
+|---|---|
 
-8
+[^1]: In der AS nicht publiziert.
+[^2]: Die Anhänge 1‒5 sind in der AS nicht publiziert.
+[^3]: BBl 2009 9131
+[^4]: Heute: das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (siehe AS 2012 3631).
