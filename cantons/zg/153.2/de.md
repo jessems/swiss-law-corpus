@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/108342/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/108345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Ämterzuteilung
-Vom 9. Dezember 1998 (Stand 1. Januar 2012)
+Vom 9. Dezember 1998 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 19981),
@@ -37,6 +37,7 @@ Sozialamt
 Amt für Denkmalpflege und Archäologie
 7. * Amt für Wald und Wild
 8. * …
+9. * Amt für Kindes- und Erwachsenenschutz
 § 3*
 Direktion für Bildung und Kultur
 1
@@ -49,8 +50,6 @@ Amt für gemeindliche Schulen
 Amt für Mittelschulen
 4.
 Amt für Berufsberatung
-5.
-Amt für Sport
 1)
 
 BGS 153.1
@@ -60,8 +59,10 @@ GS 26, 251
 1
 
 153.2
+5.
 6.
 
+Amt für Sport
 Amt für Kultur
 
 § 4
@@ -119,10 +120,10 @@ Direktionssekretariat
 Amt für Feuerschutz
 7.
 Strassenverkehrsamt
-8. * Amt für Zivilschutz und Militär
 2
 
 153.2
+8. * Amt für Zivilschutz und Militär
 9. * …
 2
 Administrativ zugeteilt ist der Sicherheitsdirektion die kantonale Gebäudeversicherung.
@@ -204,6 +205,7 @@ Beschluss
 07.12.2010
 08.03.2011
 08.03.2011
+27.11.2012
 
 4
 
@@ -232,6 +234,7 @@ Inkrafttreten
 01.01.2011
 01.01.2012
 01.01.2012
+01.01.2013
 
 Element
 § 4 Abs. 1, 5.
@@ -258,6 +261,7 @@ Element
 § 6 Abs. 1, 4.
 § 2 Abs. 1, 7.
 § 2 Abs. 1, 8.
+§ 2 Abs. 1, 9.
 
 Änderung
 geändert
@@ -284,6 +288,7 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 27, 611
@@ -310,6 +315,7 @@ GS 29, 961
 GS 30, 795
 GS 31, 71
 GS 31, 71
+GS 31, 687
 
 153.2
 
@@ -320,6 +326,7 @@ Element
 § 2 Abs. 1, 4.
 § 2 Abs. 1, 7.
 § 2 Abs. 1, 8.
+§ 2 Abs. 1, 9.
 §3
 § 4 Abs. 1, 5.
 § 4 Abs. 1, 6.
@@ -346,6 +353,7 @@ Beschluss
 29.08.2006
 08.03.2011
 08.03.2011
+27.11.2012
 10.07.2007
 17.12.2002
 17.12.2002
@@ -372,6 +380,7 @@ Inkrafttreten
 01.01.2007
 01.01.2012
 01.01.2012
+01.01.2013
 01.08.2007
 01.01.2003
 01.01.2003
@@ -398,6 +407,7 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+eingefügt
 totalrevidiert
 geändert
 geändert
@@ -424,6 +434,7 @@ GS 28, 771
 GS 28, 771
 GS 31, 71
 GS 31, 71
+GS 31, 687
 GS 29, 279
 GS 27, 611
 GS 27, 611
