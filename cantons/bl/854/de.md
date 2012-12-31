@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "854"
 title: "Gesetz über die Betreuung und Pflege im Alter"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/14179/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/14181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3412"
 format: "pdf"
 ---
@@ -101,7 +101,7 @@ besonderen Spitalbehandlung im Alter bedürfen;
 GS 29.276, SGS 100
 Fassung vom 21. Juni 2007 (GS 36.272), in Kraft seit 1. Januar 2008.
 
-80 - 1.1.2008
+90 - 1.1.2013
 
 2
 
@@ -193,7 +193,7 @@ Die Alters- und Pflegeheime sowie die ihnen gleichgestellten Leistungserbringer
 
 GS 32.345, SGS 854.13
 
-80 - 1.1.2008
+90 - 1.1.2013
 
 Hilfestellung durch die stationären Alters- und
 Pflegeeinrichtungen
@@ -247,6 +247,11 @@ Gesundheitspolizeiliche Aufsicht
 Die stationären Alters- und Pflegeeinrichtungen stehen unter der gesundheitspolizeilichen Aufsicht des Kantons.
 2
 Diese beinhaltet insbesondere die Überprüfung, ob die bestehenden Einrichtungen und das vorgesehene Personal die Betreuung und Pflege der Bewohnerinnen und Bewohner im Sinne dieses Gesetzes gewährleisten können.
+2bis
+Im W eiteren umfasst sie die Überprüfung, ob die Betreuungsverträge im Sinne
+von Artikel 382 Absatz 1 ZGB und die Protokolle über die Einschränkung der
+Bewegungsfreiheit im Sinne von Artikel 384 Absatz 1 ZGB vorhanden sind und
+den gesetzlichen Vorgaben entsprechen.1
 3
 Die stationären Alters- und Pflegeeinrichtungen werden periodisch überprüft.
 Genügen sie den Anforderungen nicht, können Massnahmen bis hin zur Schliessung verfügt werden.
@@ -270,7 +275,15 @@ Die Leistungsvereinbarung führt zur Aufnahme in die Pflegeheimliste des
 Kantons.
 
 6
+II.
 
+854
+Investitionsbeiträge des Kantons
+
+§ 17
+Grundsatz
+Der Kanton gewährt - sofern die nachfolgenden Voraussetzungen erfüllt sind - an
+die stationären Alters- und Pflegeeinrichtungen abgestufte Investitionsbeiträge.
 § 18
 Voraussetzungen
 1
@@ -311,35 +324,39 @@ auf die Pflegeheimliste des Kantons.
 § 20
 Beitragshöhe
 Der Kanton gewährt Investitionsbeiträge in folgender Höhe:
-a. 200'000 Fr. pro neu geschaffenes Bett in einem bestehenden oder einem
-neuen Alters- und Pflegeheim;
-b. 220'000 Fr. pro neu geschaffenes Bett in einer Abteilung für Demenzkranke
-in einem bestehenden oder einem neuen Alters- und Pflegeheim;
-c. 30'000 Fr. pro neu geschaffenem Bett in einer bestehenden, einem Altersund Pflegeheim angegliederten Pflegewohnung, oder in einer eigenständig
-betriebenen Pflegewohnung einer gemeinnützigen Institution.
 
 1
 
-II.
+1
 
-Investitionsbeiträge des Kantons
+Ergänzung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
 
-§ 17
-Grundsatz
-Der Kanton gewährt - sofern die nachfolgenden Voraussetzungen erfüllt sind - an
-die stationären Alters- und Pflegeeinrichtungen abgestufte Investitionsbeiträge.
-
-80 - 1.1.2008
-
-854
+90 - 1.1.2013
 
 7
 
 854
 
+8
+
+a.
+
+200'000 Fr. pro neu geschaffenes Bett in einem bestehenden oder einem
+neuen Alters- und Pflegeheim;
+220'000 Fr. pro neu geschaffenes Bett in einer Abteilung für Demenzkranke
+in einem bestehenden oder einem neuen Alters- und Pflegeheim;
+30'000 Fr. pro neu geschaffenem Bett in einer bestehenden, einem Altersund Pflegeheim angegliederten Pflegewohnung, oder in einer eigenständig
+betriebenen Pflegewohnung einer gemeinnützigen Institution.
+
+4
+
+b.
+c.
+
 2
 
 Für Nachtstrukturen wird in Alters- und Pflegeheimen in Verbindung mit Tagesstrukturen pro Bett der entsprechende Investitionsbeitrag gewährt; für Tagesstrukturen in Verbindung mit Nachtstrukturen wird ein vom Regierungsrat festzulegender Beitrag pro m 3 gewährt.
+
 § 21
 Verfahren
 1
@@ -350,7 +367,6 @@ Die Beitragshöhe in Abhängigkeit der anerkannten Betten wird von der zuständi
 3
 Die Auszahlung wird entsprechend dem Baufortschritt getätigt, sofern die
 Ankündigung des Baubeginns im ersten Quartal des Vorjahres erfolgt ist.
-
 § 22
 Rückerstattungspflicht
 1
@@ -373,9 +389,18 @@ Der Regierungsrat legt die Pauschale fest.
 3
 Die Alters- und Pflegeeinrichtungen stellen der zuständigen kantonalen Behörde
 die zum Vollzug dieser Bestimmung erforderlichen Daten zur Verfügung.
-4
-Die Gemeinden können in den Leistungsvereinbarungen für allfällige Gemeindeinvestitionsbeiträge dieselbe Regelung zu Gunsten der Gemeinden vorsehen.
+
 1
+
+1
+
+Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
+
+90 - 1.1.2013
+
+854
+
+Die Gemeinden können in den Leistungsvereinbarungen für allfällige Gemeindeinvestitionsbeiträge dieselbe Regelung zu Gunsten der Gemeinden vorsehen.
 
 III.
 
@@ -383,18 +408,7 @@ Tarife
 
 § 24
 Kostendeckende Heim-Tarife
-1
 Die nicht kantonalen Alters- und Pflegeeinrichtungen, die in der Pflegeheimliste
-1
-
-Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
-
-80 - 1.1.2008
-
-8
-
-854
-
 aufgeführt sind, erheben zur Deckung ihrer Pensions-, Betreuungs- und Pflegekosten kostendeckende Tarife.
 2
 ...1
@@ -403,6 +417,8 @@ Die Tarife sind für mindestens ein Kalenderjahr festzulegen.
 4
 In den Pensionskosten ist der Finanzierungsbedarf für künftige Umbauten,
 Renovationen und Ersatzanschaffungen von Mobiliar vorzusehen.
+1
+
 § 25
 Abstufungen
 Die Pflegekosten werden nach den bundesrechtlichen Vorschriften, die für die
@@ -426,14 +442,6 @@ Sie können die Beiträge, die sie wegen eines Einkünfte- oder Vermögenswertev
 Umfang der Rückforderung nimmt in demjenigen Mass ab, wie die Bundesgesetzgebung über die Ergänzungsleistungen die Abnahme der Anrechnung von
 verzichteten Einkünften und Vermögenswerten regelt. Für nicht zurückerhaltene
 Beiträge hat die Gemeinde eine Forderung gegenüber dem Nachlass.
-§ 39
-Rückerstattungen
-1
-W iderrechtlich bezogene Gemeindebeiträge sind samt Zinsen von den Empfängerinnen und den Empfängern oder deren Erben zurückzuerstatten.
-2
-Zurückzuerstatten sind ferner Gemeindebeiträge, die ohne Berücksichtigung
-nachträglich ausgerichteter Leistungen wie beispielsweise Ergänzungsleistungen, Hilflosenentschädigungen und Pflegeleistungen der Krankenversicherung
-oder Privatversicherung bereits geleistet wurden.
 1
 2
 3
@@ -445,12 +453,43 @@ Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
 Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
 
 9
-3
 
 854
+
+§ 39
+Rückerstattungen
+W iderrechtlich bezogene Gemeindebeiträge sind samt Zinsen von den Empfängerinnen und den Empfängern oder deren Erben zurückzuerstatten.
+2
+Zurückzuerstatten sind ferner Gemeindebeiträge, die ohne Berücksichtigung
+nachträglich ausgerichteter Leistungen wie beispielsweise Ergänzungsleistungen, Hilflosenentschädigungen und Pflegeleistungen der Krankenversicherung
+oder Privatversicherung bereits geleistet wurden.
+3
 Die Rückerstattung wird von der beitragspflichtigen Gemeinde verfügt.1
 
-C. ...2
+1
+
+C. ...
+
+10
+§ 45
+Änderung des Spitalgesetzes
+Das Spitalgesetz vom 24. Juni 1976 1 wird wie folgt geändert: ...2
+§ 46
+
+Änderung des Gesetzes über die Staats- und Gemeindesteuern
+(Steuergesetz)
+Das Gesetz vom 7. Februar 1974 3 über die Staats- und Gemeindesteuern (Steuergesetz) wird wie folgt geändert: ...4
+§ 47
+Aufhebung bisherigen Rechts
+Das Alters- und Pflegeheimdekret vom 19. Februar 1990 5 wird aufgehoben.
+
+2
+
+§ 403
+
+§ 48
+Inkrafttreten
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 6 .
 
 § 41
 Strafen
@@ -462,21 +501,12 @@ Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches.
 3
 Die Busse fliesst in die Kasse der betroffenen Gemeinde(n).
 
-§ 46
-
-Änderung des Gesetzes über die Staats- und Gemeindesteuern
-(Steuergesetz)
-Das Gesetz vom 7. Februar 1974 1 über die Staats- und Gemeindesteuern (Steuergesetz) wird wie folgt geändert: ...2
-
-§ 48
-Inkrafttreten
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 4 .
+D.
 
 Schlussbestimmungen
 
 § 42
 Übergangsrecht
-1
 Der Regierungsrat regelt nach Anhören der Gemeinden den Übergang der
 Berechnung der finanziellen Leistungskraft und der Gemeindebeiträge von der
 Direktion auf die Gemeinden. Er sorgt für eine Instruktion des kommunalen
@@ -486,14 +516,12 @@ Die Investitionsbeiträge des Kantons werden für die Dauer von 5 Jahren ab
 Inkrafttreten dieses Gesetzes wahlweise auf W unsch des Heimträgers nach
 diesem Gesetz oder aber nach den bisher geltenden Bestimmungen der §§ 3-5
 des Alters- und Pflegeheimdekretes vom 19. Februar 1990 4 gewährt.
+1
+
 § 435
 § 44
 Änderung des Spitexgesetzes
 Das Spitexgesetz vom 19. September 1996 6 wird wie folgt geändert: ...7
-§ 45
-Änderung des Spitalgesetzes
-Das Spitalgesetz vom 24. Juni 1976 8 wird wie folgt geändert: ...9
-
 1
 2
 3
@@ -501,20 +529,8 @@ Das Spitalgesetz vom 24. Juni 1976 8 wird wie folgt geändert: ...9
 5
 6
 7
-8
-9
 
 854
-
-§ 47
-Aufhebung bisherigen Rechts
-Das Alters- und Pflegeheimdekret vom 19. Februar 1990 3 wird aufgehoben.
-
-§ 403
-
-D.
-
-10
 
 Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
 Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
@@ -523,16 +539,18 @@ GS 30.250, SGS 854.1
 Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
 GS 32.799, SGS 903
 GS 35.840
-GS 26.187, SGS 930
-GS 35.840
 
-80 - 1.1.2008
+90 - 1.1.2013
 
 1
 2
 3
 4
+5
+6
 
+GS 26.187, SGS 930
+GS 35.840
 GS 25.427, SGS 331
 GS 35.841
 GS 30.250, SGS 854.1
@@ -568,6 +586,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+08.03.2012
+
+37.893
+
+01.01.2013
+
+wg. Kindesschutz; EG ZGB
 
 21.06.2007
 
