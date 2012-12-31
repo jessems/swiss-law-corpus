@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/378"
 title: "Ordinanza del DEFR del 18 giugno 2010 concernente l'esecuzione della sorveglianza del mercato secondo la sezione 5 dell'ordinanza sulla sicurezza dei prodotti (OComp-OSPro)"
 short: "OComp-OSPro"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/378/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-378-20100701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/378/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-378-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 930.111.5
-Ordinanza del DFE
+Ordinanza del DEFR
 concernente l’esecuzione della sorveglianza del mercato
 secondo la sezione 5 dell’ordinanza sulla sicurezza
 dei prodotti
-del 18 giugno 2010 (Stato 1° luglio 2010)
+del 18 giugno 2010 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia (DFE),
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visti gli articoli 20 capoverso 2, 21 capoverso 3 e 26 dell’ordinanza
-del 19 maggio 20101 sulla sicurezza dei prodotti (OSPro);
-visto l’articolo 13b capoverso 1 dell’ordinanza del 23 giugno 19992 sugli ascensori,
+del 19 maggio 20102 sulla sicurezza dei prodotti (OSPro);
+visto l’articolo 13b capoverso 1 dell’ordinanza del 23 giugno 19993 sugli ascensori,
 ordina:
 Art. 1
 
@@ -61,7 +61,7 @@ Art. 2
 «Azienda»
 
 Nella presente ordinanza per «azienda» si intende un’azienda ai sensi dell’articolo 1
-capoverso 2 dell’ordinanza del 19 dicembre 19833 sulla prevenzione degli infortuni
+capoverso 2 dell’ordinanza del 19 dicembre 19834 sulla prevenzione degli infortuni
 (OPI).
 Art. 3
 
@@ -69,13 +69,16 @@ Competenze
 
 L’allegato definisce gli organi di controllo competenti per le singole categorie di
 prodotti.
-
 RU 2010 2867
 1
-RS 930.111
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
-RS 819.13
+RS 930.111
 3
+RS 819.13
+4
 RS 832.30
 
 1
@@ -109,10 +112,10 @@ Art. 7
 
 Finanziamento con il premio supplementare
 
-Gli organi d’esecuzione della legge federale del 20 marzo 19814 sull’assicurazione
+Gli organi d’esecuzione della legge federale del 20 marzo 19815 sull’assicurazione
 contro gli infortuni preposti alla sorveglianza del mercato nelle aziende secondo gli
 articoli 22–24 OSPro coprono le spese con il premio supplementare per la prevenzione degli infortuni e delle malattie professionali secondo l’articolo 91 lettera f
-OPI5, nella misura in cui i proventi degli emolumenti riscossi in virtù dell’OSPro
+OPI6, nella misura in cui i proventi degli emolumenti riscossi in virtù dell’OSPro
 non sono sufficienti a coprire le spese.
 Art. 8
 
@@ -128,13 +131,13 @@ Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFE del 23 agosto 20056 concernente le competenze in materia di
+L’ordinanza del DFE del 23 agosto 20057 concernente le competenze in materia di
 esecuzione della legislazione sulla sicurezza delle installazioni e degli apparecchi
 tecnici e il suo finanziamento è abrogata.
 
-4
 5
 6
+7
 
 2
 
@@ -167,7 +170,7 @@ Categorie di prodotti
 
 a. Macchine e quasi-macchine, in particolare
 secondo l’articolo 1 capoverso 3
-dell’ordinanza del 2 aprile 20087 sulle
+dell’ordinanza del 2 aprile 20088 sulle
 macchine:
 1. nelle aziende, ad eccezione dei prodotti
 di cui al numero 3,
@@ -199,7 +202,7 @@ tecnici e di gas per uso medico,
 3. alla saldatura, al taglio e a procedimenti
 affini in cui si utilizza il gas.
 
-7
+8
 
 4
 
@@ -241,11 +244,11 @@ ad eccezione dei prodotti di cui al
 numero 3,
 3. nell’agricoltura e nell’orticoltura.
 d. Recipienti a pressione e attrezzature a
-pressione, in particolare secondo l’ordinanza del 20 novembre 20028 sulle
+pressione, in particolare secondo l’ordinanza del 20 novembre 20029 sulle
 attrezzature a pressione e dell’ordinanza
-del 20 novembre 20029 sui recipienti a
+del 20 novembre 200210 sui recipienti a
 pressione.
-e. Ascensori secondo l’articolo 1 dell’ordinanza del 23 giugno 199910 sugli ascensori:
+e. Ascensori secondo l’articolo 1 dell’ordinanza del 23 giugno 199911 sugli ascensori:
 1. nelle aziende,
 2. al di fuori delle aziende.
 
@@ -285,9 +288,9 @@ lettere a-g del presente allegato:
 1. nelle aziende, ad eccezione dei prodotti
 di cui al numero 3,
 
-8
 9
 10
+11
 
 Istituto nazionale svizzero di assicurazione contro gli infortuni (Suva)
 

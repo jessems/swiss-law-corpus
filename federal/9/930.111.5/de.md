@@ -5,24 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/378"
 title: "Verordnung des WBF vom 18. Juni 2010 über den Vollzug der Marktüberwachung nach dem 5. Abschnitt der Verordnung über die Produktesicherheit (ZustV-PrSV)"
 short: "ZustV-PrSV"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/378/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-378-20100701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/378/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-378-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des EVD
+Verordnung des WBF
 über den Vollzug der Marktüberwachung
 nach dem 5. Abschnitt der Verordnung über
 die Produktesicherheit
 
 930.111.5
 
-vom 18. Juni 2010 (Stand am 1. Juli 2010)
+vom 18. Juni 2010 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement (EVD),
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf die Artikel 20 Absatz 2, 21 Absatz 3 und 26 der Verordnung
-vom 19. Mai 20101 über die Sicherheit von Produkten (PrSV)
-und auf Artikel 13b Absatz 1 der Aufzugsverordnung vom 23. Juni 19992,
+vom 19. Mai 20102 über die Sicherheit von Produkten (PrSV)
+und auf Artikel 13b Absatz 1 der Aufzugsverordnung vom 23. Juni 19993,
 verordnet:
 Art. 1
 
@@ -62,7 +62,7 @@ Art. 2
 «Betrieb»
 
 In dieser Verordnung bedeutet der Begriff «Betrieb» einen Betrieb im Sinne von
-Artikel 1 Absatz 2 der Verordnung vom 19. Dezember 19833 über die Unfallverhütung (VUV).
+Artikel 1 Absatz 2 der Verordnung vom 19. Dezember 19834 über die Unfallverhütung (VUV).
 Art. 3
 
 Zuständigkeiten
@@ -72,10 +72,13 @@ zuständig ist.
 
 AS 2010 2867
 1
-SR 930.111
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 2
-SR 819.13
+SR 930.111
 3
+SR 819.13
+4
 SR 832.30
 
 1
@@ -112,10 +115,10 @@ Art. 7
 
 Finanzierung aus Prämienzuschlag
 
-Die Durchführungsorgane nach dem Bundesgesetz vom 20. März 19814 über die
+Die Durchführungsorgane nach dem Bundesgesetz vom 20. März 19815 über die
 Unfallversicherung, welche die Marktüberwachung nach den Artikeln 22–24 PrSV
 in Betrieben vollziehen, finanzieren ihre Aufwendungen aus dem Prämienzuschlag
-für die Verhütung von Berufsunfällen und Berufskrankheiten nach Artikel 91 Buchstabe f VUV5, soweit die Einnahmen aus den Gebühren, die gestützt auf die PrSV
+für die Verhütung von Berufsunfällen und Berufskrankheiten nach Artikel 91 Buchstabe f VUV6, soweit die Einnahmen aus den Gebühren, die gestützt auf die PrSV
 erhoben werden, ihren Aufwand nicht decken.
 Art. 8
 
@@ -131,13 +134,16 @@ Art. 9
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. August 20056 über die Zuständigkeiten im Vollzug der
-Gesetzgebung über die Sicherheit von technischen Einrichtungen und Geräten und
-über dessen Finanzierung wird aufgehoben.
+Die Verordnung des EVD vom 23. August 20057 über die Zuständigkeiten im Vollzug der Gesetzgebung über die Sicherheit von technischen Einrichtungen und Geräten und über dessen Finanzierung wird aufgehoben.
+Art. 10
 
-4
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Juli 2010 in Kraft.
+
 5
 6
+7
 
 2
 
@@ -148,19 +154,7 @@ SR 832.30
 Vollzug der Marktüberwachung
 nach dem 5. Abschnitt der Verordnung über die Produktesicherheit
 
-Art. 10
-
 930.111.5
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Juli 2010 in Kraft.
-
-3
-
-930.111.5
-
-Produktesicherheit
 
 Anhang
 (Art. 3)
@@ -171,7 +165,7 @@ Produktekategorie
 a. Maschinen und unvollständige Maschinen,
 insbesondere gemäss Artikel 1 Absatz 3
 der Maschinenverordnung
-vom 2. April 20087:
+vom 2. April 20088:
 1. in Betrieben, mit Ausnahme von Produkten gemäss Ziffer 3,
 2. ausserhalb von Betrieben, insbesondere
 im Strassenverkehr, Sport und Haushalt,
@@ -196,11 +190,7 @@ Medizinalbereich,
 3. gasgestütztes Schweissen, Schneiden
 und verwandte Verfahren;
 
-7
-
-4
-
-SR 819.14
+8
 
 zuständiges Kontrollorgan
 
@@ -219,8 +209,11 @@ Schweisstechnik (SVS)
 Schweizerischer Verein für
 Schweisstechnik (SVS)
 
-Vollzug der Marktüberwachung
-nach dem 5. Abschnitt der Verordnung über die Produktesicherheit
+SR 819.14
+
+3
+
+930.111.5
 
 Produktekategorie
 
@@ -235,14 +228,14 @@ Ziffer 3,
 3. in der Landwirtschaft und im
 Gartenbau;
 d. Druckbehälter und Druckgeräte,
-insbesondere gemäss der Druckgeräteverordnung vom 20. November 20028
+insbesondere gemäss der Druckgeräteverordnung vom 20. November 20029
 und der Druckbehälterverordnung
-vom 20. November 20029;
-e. Aufzüge gemäss Artikel 1 der Aufzugsverordnung vom 23. Juni 199910:
+vom 20. November 200210;
+e. Aufzüge gemäss Artikel 1 der Aufzugsverordnung vom 23. Juni 199911:
 1. in Betrieben,
 2. ausserhalb von Betrieben;
 
-930.111.5
+Produktesicherheit
 
 zuständiges Kontrollorgan
 
@@ -278,9 +271,16 @@ mit Ausnahme von Produkten gemäss
 Ziffer 3,
 3. in der Landwirtschaft und im
 Gartenbau.
-8
+
 9
 10
+11
+
+4
+
+SR 819.121
+SR 819.122
+SR 819.13
 
 Schweizerische
 Unfallversicherungsanstalt (Suva)
@@ -288,32 +288,3 @@ Schweizerische Beratungsstelle für
 Unfallverhütung (bfu)
 agriss (Stiftung Agri-Sicherheit
 Schweiz)
-
-SR 819.121
-SR 819.122
-SR 819.13
-
-5
-
-930.111.5
-
-Produktekategorie
-
-6
-
-Produktesicherheit
-
-zuständiges Kontrollorgan
-
-Vollzug der Marktüberwachung
-nach dem 5. Abschnitt der Verordnung über die Produktesicherheit
-
-930.111.5
-
-7
-
-930.111.5
-
-8
-
-Produktesicherheit
