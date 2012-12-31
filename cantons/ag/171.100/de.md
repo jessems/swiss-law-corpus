@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/2439/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/2440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Einwohnergemeinden (Gemeindegesetz)
-Vom 19. Dezember 1978 (Stand 1. Mai 2012)
+Vom 19. Dezember 1978 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 49 der Staatsverfassung 1),
@@ -201,7 +201,7 @@ SAR 401.100
 VIII. Waldkorporationen usw.
 1
 Waldkorporationen, Gerechtigkeitsgenossenschaften und ähnliche Körperschaften
-unterstehen dem öffentlichen Recht, sofern nicht ihre privatrechtliche Natur nachgewiesen ist, worüber im Streitfall der Zivilrichter entscheidet.
+unterstehen dem Privatrecht. *
 
 2. Organisation
 2.1. Allgemeines
@@ -267,8 +267,7 @@ weitere Zuständigkeiten der Gemeindeorgane.
 Die Gemeindeordnung kann weiter namentlich bestimmen:
 a)
 die Einsetzung einer Geschäftsprüfungskommission und die Zahl ihrer Mitglieder;
-b)
-die Übertragung der Aufgaben im Vormundschaftswesen an eine selbstständige Vormundschaftskommission;
+b) * …
 c)
 die Organisation von Gemeindeanstalten;
 d)
@@ -306,13 +305,11 @@ g)
 die Beschlussfassung über die Beteiligung an privaten oder gemischtwirtschaftlichen Unternehmungen;
 h)
 die Genehmigung von Verträgen über die Übertragung von Aufgaben an Dritte und von Gemeindeverträgen, deren Folgen für die Gemeinden oder unmittelbar deren Einwohner von erheblicher finanzieller Bedeutung sind;
-
+i)
+der Erlass von Reglementen, in denen Gebühren und Beiträge festgelegt werden, und von Vorschriften in Ausführung kantonaler Erlasse;
 6
 
 171.100
-i)
-
-der Erlass von Reglementen, in denen Gebühren und Beiträge festgelegt werden, und von Vorschriften in Ausführung kantonaler Erlasse;
 k) * die Zusicherung des Gemeindebürgerrechts an Ausländer;
 l)
 der Erlass und die Änderung des Dienst- und Besoldungsreglementes für das
@@ -343,8 +340,7 @@ c)
 die Stimmenzähler und ihre Ersatzmitglieder;
 d)
 die Mitglieder und Ersatzmitglieder der Steuerkommission;
-e)
-die Mitglieder der Vormundschaftskommission.
+e) * …
 
 1
 
@@ -360,21 +356,20 @@ die Behandlung eines Gegenstandes in der Versammlung verlangen. Gleichzeitig
 kann die Einberufung einer ausserordentlichen Versammlung verlangt werden.
 3
 Die Gemeindeversammlung ist verhandlungsfähig, wenn sie ordnungsgemäss einberufen worden ist.
+
 § 23
 b) Aufbieten, Beschlussfassung
 Spätestens 14 Tage vor der Gemeindeversammlung sind die Stimmberechtigten
 vom Gemeinderat durch Zustellung der Stimmrechtsausweise und der Traktandenliste mit den Anträgen und allfälligen Erläuterungen aufzubieten. Die Akten sind
 öffentlich aufzulegen.
-
+2
+Nur über ordnungsgemäss angekündigte Verhandlungsgegenstände kann materiell
+Beschluss gefasst werden.
 1
 
 7
 
 171.100
-2
-
-Nur über ordnungsgemäss angekündigte Verhandlungsgegenstände kann materiell
-Beschluss gefasst werden.
 § 24
 c) Vorsitz
 1
@@ -414,23 +409,19 @@ der Stimmenden. Bei Stimmengleichheit gibt bei offenen Abstimmungen der Vorsitze
 g) Vorschlagsrecht
 Jeder Stimmberechtigte ist befugt, der Versammlung die Überweisung eines neuen
 Gegenstandes an den Gemeinderat zum Bericht und Antrag vorzuschlagen.
+2
+Der vom Gemeinderat zu prüfende Gegenstand ist auf die Traktandenliste der
+nächsten Versammlung zu setzen. Ist dies nicht möglich, so sind ihr die Gründe
+darzulegen.
 1
 
 8
 
 171.100
-2
-
-Der vom Gemeinderat zu prüfende Gegenstand ist auf die Traktandenliste der
-nächsten Versammlung zu setzen. Ist dies nicht möglich, so sind ihr die Gründe
-darzulegen.
-
 § 29
 h) Anfragerecht
-Jeder Stimmberechtigte kann zur Tätigkeit der Gemeindebehörden und der Gemeindeverwaltung Anfragen stellen. Diese sind sofort oder an der nächsten Versammlung zu beantworten. Daran kann sich eine allgemeine Aussprache anschliessen.
-
 1
-
+Jeder Stimmberechtigte kann zur Tätigkeit der Gemeindebehörden und der Gemeindeverwaltung Anfragen stellen. Diese sind sofort oder an der nächsten Versammlung zu beantworten. Daran kann sich eine allgemeine Aussprache anschliessen.
 § 30
 5. Abschliessende Beschlussfassung
 Die Gemeindeversammlung entscheidet über die zur Behandlung stehenden Sachgeschäfte abschliessend, wenn die beschliessende Mehrheit wenigstens einen Fünftel der Stimmberechtigten ausmacht.
@@ -458,6 +449,14 @@ II. Die Gesamtheit der Stimmberechtigten an der Urne
 2. Obligatorisches Referendum
 1
 Ist gegenüber einem Beschluss der Gemeindeversammlung das Begehren um Urnenabstimmung zu Stande gekommen, so entscheidet die Gesamtheit der Stimmberechtigten an der Urne nach den Bestimmungen des Gesetzes über Wahlen und Abstimmungen 1).
+2
+Der Urnenabstimmung unterliegen in allen Fällen:
+a)
+Erlass und Änderung der Gemeindeordnung;
+b)
+Beschlüsse über Änderungen im Bestand von Gemeinden;
+c)
+Beschlüsse auf Einführung der Organisation mit Einwohnerrat.
 
 1)
 
@@ -466,15 +465,6 @@ Heute: Gesetz über die politischen Rechte vom (GPR) 10. März 1992 (SAR 131.100
 9
 
 171.100
-2
-
-Der Urnenabstimmung unterliegen in allen Fällen:
-a)
-Erlass und Änderung der Gemeindeordnung;
-b)
-Beschlüsse über Änderungen im Bestand von Gemeinden;
-c)
-Beschlüsse auf Einführung der Organisation mit Einwohnerrat.
 § 34
 
 III. Der Gemeinderat
@@ -519,6 +509,13 @@ die unmittelbare Aufsicht über die Verwaltung und den Finanzhaushalt der
 Gemeinde, einschliesslich Gemeindeanstalten;
 c)
 die alljährliche Erstattung eines schriftlichen oder mündlichen Rechenschaftsberichtes über die Gemeindeverwaltung;
+d)
+die Aufnahme von Darlehen, Anleihen und Krediten, die der Finanzierung
+bereits beschlossener Aufgaben oder der Rückzahlung schon bestehender
+Schulden dienen;
+e)
+die Vertretung der Gemeinde in allen Rechtsstreitigkeiten, mit Einschluss
+notwendiger Enteignungsverfahren;
 1
 
 1)
@@ -528,15 +525,9 @@ die alljährliche Erstattung eines schriftlichen oder mündlichen Rechenschaftsb
 Heute: Departement Volkswirtschaft und Inneres
 
 171.100
-d)
+f) *
 
-die Aufnahme von Darlehen, Anleihen und Krediten, die der Finanzierung
-bereits beschlossener Aufgaben oder der Rückzahlung schon bestehender
-Schulden dienen;
-e)
-die Vertretung der Gemeinde in allen Rechtsstreitigkeiten, mit Einschluss
-notwendiger Enteignungsverfahren;
-f) * die Sorge für die lokale Sicherheit gemäss Gesetz über die Gewährleistung der
+die Sorge für die lokale Sicherheit gemäss Gesetz über die Gewährleistung der
 öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005 1) sowie
 der Erlass eines entsprechenden Reglementes;
 g)
@@ -1515,8 +1506,8 @@ dessen Verantwortung Anwendung. Sie werden von der durch sie verwalteten Körper
 6. Rechtsmittel
 § 105 I. Verwaltungsbeschwerde
 1
-Entscheide der Organe von Gemeinden, Gemeindeverbänden, öffentlichrechtlichen Waldkorporationen, Gerechtigkeitsgenossenschaften und ähnlichen Körperschaften können innert 30 Tagen seit Eröffnung mit Verwaltungsbeschwerde
-angefochten werden. *
+Entscheide der Organe von Gemeinden und Gemeindeverbänden können innert
+30 Tagen seit Eröffnung mit Verwaltungsbeschwerde angefochten werden. *
 2
 Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 1),
 insbesondere betreffend Legitimation, Beschwerdeschrift und Beschwerdegründe.
@@ -1536,7 +1527,8 @@ a)
 gegenüber Erlassen und Verwaltungsakten von Gemeinden und Gemeindeverbänden die Stimmberechtigten der betreffenden Gemeinden;
 b)
 gegenüber Erlassen und Verwaltungsakten anderer Körperschaften deren Mitglieder.
-
+2
+Gegenüber Erlassen der Organe von Gemeindeverbänden kann auch der Gemeinderat einer angeschlossenen Gemeinde Beschwerde führen. *
 1
 
 1)
@@ -1546,11 +1538,8 @@ SAR 271.200
 29
 
 171.100
-2
-
-Gegenüber Erlassen der Organe von Gemeindeverbänden kann auch der Gemeinderat einer angeschlossenen Gemeinde, gegenüber solchen von öffentlichrechtlichen Waldkorporationen, Gerechtigkeitsgenossenschaften oder ähnlichen
-Körperschaften der Gemeinderat der Sitzgemeinde Beschwerde führen.
 3
+
 Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege sind auf die
 Gemeindebeschwerde insoweit anwendbar, als dies mit deren besonderer Natur
 vereinbar ist.
@@ -1583,6 +1572,9 @@ Der Einsprecher ist zu einer Verhandlung vor den Gemeinderat oder ein von ihm
 bestimmtes Mitglied vorzuladen. Der Gemeinderat fällt einen begründeten Entscheid.
 3
 Der Strafentscheid kann innert 20 Tagen nach Eröffnung mit schriftlicher Beschwerde an den Bezirksgerichtspräsidenten als Einzelrichter weitergezogen werden. Dessen Entscheid ist mit Beschwerde beim Obergericht anfechtbar. *
+4
+Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches und
+des schweizerischen und kantonalen Strafprozessrechts. *
 1
 
 1)
@@ -1592,11 +1584,6 @@ Der Strafentscheid kann innert 20 Tagen nach Eröffnung mit schriftlicher Beschw
 Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR 131.100)
 
 171.100
-4
-
-Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches und
-des schweizerischen und kantonalen Strafprozessrechts. *
-
 7. Schluss- und Übergangsbestimmungen
 § 113 I. Inkrafttreten, Anpassung an neues Recht
 1
@@ -1635,13 +1622,20 @@ f)
 § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen und
 Abstimmungen und über die ausserordentliche Gemeindeorganisation an das
 Frauenstimmrecht vom 23. März 1971 6);
-
+g)
+§ 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom
+28. November 1919 7) sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz 7);
+h)
+§ 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über
+die Armenfürsorge vom 12. März 1936 8);
 1)
 2)
 3)
 4)
 5)
 6)
+7)
+8)
 
 AGS Bd. 1 S. 57
 AGS Bd. 5 S. 359
@@ -1649,39 +1643,35 @@ AGS Bd. 1 S. 232
 AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
 AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
 AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
+AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
+AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
 
 31
 
 171.100
-g)
-
-§ 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom
-28. November 1919 1) sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz 2);
-h)
-§ 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über
-die Armenfürsorge vom 12. März 1936 3);
 i)
+
 die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die
-ausserordentliche Gemeindeorganisation 4);
+ausserordentliche Gemeindeorganisation 1);
 k)
 die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes
-über Wahlen und Abstimmungen 5).
+über Wahlen und Abstimmungen 2).
 2
 Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz über die
 Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 und 26–36 des Gesetzes über die Organisation der Gemeinden und Gemeinderäte vom 26. November
 1841 für die Ortsbürgergemeinden weiter, sinngemäss auch die Vorschriften des
-vorliegenden Gesetzes über die Gemeinderäte den Finanzhaushalt und die Aufsicht. 6)
+vorliegenden Gesetzes über die Gemeinderäte den Finanzhaushalt und die Aufsicht. 3)
 § 115
 
 IV. Änderung bisherigen Rechts
 1. Einführungsgesetz zum Zivilgesetzbuch
 1
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. März
-1911 7) wird wie folgt geändert:
+1911 4) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 116 2. Bürgerrechtsgesetz
 1
-Das Gesetz über das Bürgerrecht vom 29. Oktober 1940 8) wird wie folgt geändert:
+Das Gesetz über das Bürgerrecht vom 29. Oktober 1940 5) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 117 3. Bestimmungen über gemeinderätliche Strafverfahren
 Die Bestimmungen dieses Gesetzes über das gemeinderätliche Strafverfahren gelten für alle dem Gemeinderat zur Erledigung zugewiesenen Straftatbestände. Anders
@@ -1689,53 +1679,44 @@ lautende Bestimmungen anderer Gesetze sind aufgehoben.
 
 1
 
+§ 117a *4. Finanzausgleichsgesetz
+Das Finanzausgleichsgesetz vom 29. Juni 1983 6) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+
+1
+
+§ 118 V. Vollzug
+Dem Regierungsrat obliegt der Vollzug dieses Gesetzes. Er erlässt die erforderlichen Vorschriften.
+
+1
+
 1)
 2)
 3)
+
 4)
 5)
 6)
 
-7)
-8)
-
 32
 
-AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
-AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
-AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
 AGS Bd. 6 S. 139
 AGS Bd. 6 S. 475
 Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden vom
 19. Dezember 1978 (SAR 171.200).
 SAR 210.100
 AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
+AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
 
 171.100
-
-§ 117a *4. Finanzausgleichsgesetz
-1
-Das Finanzausgleichsgesetz vom 29. Juni 1983 1) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-§ 118 V. Vollzug
-Dem Regierungsrat obliegt der Vollzug dieses Gesetzes. Er erlässt die erforderlichen Vorschriften.
-
-1
-
-§ 119 * VI. Übergangsbestimmung der Änderung vom 21. September 2010
-Kanton und Gemeinden erheben für bis am 31. Dezember 2012 erfolgte Umwandlungen von Waldkorporationen, Gerechtigkeitsgenossenschaften und ähnlichen
-Körperschaften in eine Körperschaft oder Stiftung des Bundesprivatrechts keine
-Abgaben.
-
-1
-
+§ 119 * …
 § 120 * VII. Übergangsbestimmung der Änderung vom 8. November 2011
+1
 § 8a Abs. 2 findet auf Gemeindezusammenschlüsse Anwendung, die am 1. Januar
 2012 oder später in Kraft treten.
 2
 § 8b findet auf Gemeindezusammenschlüsse Anwendung, die am 1. Januar 2012
 oder später in Kraft treten. *
-1
 
 Aarau, den 19. Dezember 1978
 
@@ -1745,12 +1726,10 @@ Staatsschreiber
 i.V. SALM
 
 Angenommen in der Volksabstimmung vom 2. März 1980.
-Inkrafttreten: 1. Juli 1981 2)
+Inkrafttreten: 1. Juli 1981 1)
 
 1)
-2)
 
-AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
 RRB vom 11. August 1980 (AGS Bd. 10 S. 216).
 
 33
@@ -1877,7 +1856,7 @@ Inkrafttreten
 01.01.2012
 01.01.2011
 01.01.2011
-01.07.2011
+01.01.2013
 01.07.2011
 01.07.2011
 01.07.2011
@@ -1941,6 +1920,7 @@ Titel 2.4.
 § 101 Abs. 2
 § 112 Abs. 3
 § 112 Abs. 4
+§ 14 Abs. 1
 § 16 Abs. 1, lit. e)
 § 16a Abs. 1
 § 24 Abs. 1
@@ -1950,7 +1930,6 @@ Titel 2.4.
 § 40
 § 40 Abs. 1
 § 40 Abs. 3
-§ 45 Abs. 1
 
 Änderung
 geändert
@@ -2011,8 +1990,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 
@@ -2069,7 +2048,7 @@ AGS 2010/5-3
 AGS 2010/5-3
 AGS 2010/5-3
 AGS 2010/5-3
-AGS 2011/3-8
+AGS 2011/3-5
 AGS 2011/3-8
 AGS 2011/3-8
 AGS 2011/3-8
@@ -2104,6 +2083,10 @@ Beschluss
 21.09.2010
 21.09.2010
 21.09.2010
+21.09.2010
+21.09.2010
+21.09.2010
+21.09.2010
 07.06.2011
 08.11.2011
 08.11.2011
@@ -2114,6 +2097,8 @@ Beschluss
 08.11.2011
 08.11.2011
 08.11.2011
+06.12.2011
+06.12.2011
 
 Inkrafttreten
 01.07.2011
@@ -2138,6 +2123,10 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.07.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.07.2011
 01.05.2012
 01.01.2012
 01.01.2012
@@ -2148,8 +2137,11 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2013
+01.01.2013
 
 Element
+§ 45 Abs. 1
 § 45 Abs. 2
 § 45 Abs. 2, lit. a)
 § 45 Abs. 2, lit. b)
@@ -2171,6 +2163,9 @@ Element
 § 96 Abs. 4
 § 98 Abs. 2
 § 98 Abs. 3
+§ 105 Abs. 1
+§ 107 Abs. 2
+§ 119
 § 119
 § 65 Abs. 4
 § 8a Abs. 1
@@ -2182,8 +2177,11 @@ Element
 § 8b
 § 120
 § 120 Abs. 2
+§ 18 Abs. 2, lit. b)
+§ 21 Abs. 1, lit. e)
 
 Änderung
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2205,6 +2203,9 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -2216,8 +2217,11 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
+AGS 2011/3-8
 AGS 2011/3-8
 AGS 2011/3-8
 AGS 2011/3-8
@@ -2240,6 +2244,9 @@ AGS 2011/3-7
 AGS 2011/3-7
 AGS 2011/3-7
 AGS 2011/3-5
+AGS 2011/3-5
+AGS 2011/3-5
+AGS 2011/3-5
 AGS 2012/2-2
 AGS 2012/3-1
 AGS 2012/3-1
@@ -2250,6 +2257,8 @@ AGS 2012/3-2
 AGS 2012/3-3
 AGS 2012/3-2
 AGS 2012/3-3
+AGS 2012/6-3
+AGS 2012/6-3
 
 35
 
@@ -2266,10 +2275,13 @@ Element
 § 8a Abs. 1, lit. d)
 § 8a Abs. 2
 § 8b
+§ 14 Abs. 1
 § 16 Abs. 1, lit. e)
 § 16a
 § 16a Abs. 1
+§ 18 Abs. 2, lit. b)
 § 20 Abs. 2, lit. k)
+§ 21 Abs. 1, lit. e)
 § 24 Abs. 1
 § 24 Abs. 2
 § 25 Abs. 1
@@ -2316,9 +2328,6 @@ Titel 2.4.
 § 71b
 § 71c
 § 71d
-§ 71e
-§ 77 Abs. 2, lit. a)
-§ 77a
 
 36
 
@@ -2333,9 +2342,12 @@ Beschluss
 08.11.2011
 08.11.2011
 21.09.2010
+21.09.2010
 02.07.2002
 21.09.2010
+06.12.2011
 22.12.1992
+06.12.2011
 21.09.2010
 21.09.2010
 20.03.2007
@@ -2382,9 +2394,6 @@ Beschluss
 18.01.2005
 18.01.2005
 18.01.2005
-18.01.2005
-21.09.2010
-21.09.2010
 
 Inkrafttreten
 01.01.2003
@@ -2396,10 +2405,13 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2013
 01.07.2011
 01.01.2003
 01.07.2011
+01.01.2013
 01.01.1994
+01.01.2013
 01.07.2011
 01.07.2011
 01.01.2008
@@ -2446,9 +2458,6 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2006
-01.01.2006
-01.07.2011
-01.07.2011
 
 Änderung
 eingefügt
@@ -2461,9 +2470,12 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
+aufgehoben
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -2509,9 +2521,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-aufgehoben
 eingefügt
 
 AGS Fundstelle
@@ -2524,10 +2533,13 @@ AGS 2012/3-1
 AGS 2012/3-1
 AGS 2012/3-2
 AGS 2012/3-3
+AGS 2011/3-5
 AGS 2011/3-8
 AGS 2002 S. 384
 AGS 2011/3-8
+AGS 2012/6-3
 AGS Bd. 14 S. 508
+AGS 2012/6-3
 AGS 2011/3-8
 AGS 2011/3-8
 AGS 2007 S. 318
@@ -2574,12 +2586,12 @@ AGS 2005 S. 690
 AGS 2005 S. 690
 AGS 2005 S. 690
 AGS 2005 S. 690
-AGS 2005 S. 690
-AGS 2011/3-6
-AGS 2011/3-6
 
 171.100
 Element
+§ 71e
+§ 77 Abs. 2, lit. a)
+§ 77a
 § 77b
 Titel 3.4.
 § 83a
@@ -2598,7 +2610,9 @@ Titel 3.4.
 § 101 Abs. 2
 § 104 Abs. 3
 § 105 Abs. 1
+§ 105 Abs. 1
 § 106 Abs. 1
+§ 107 Abs. 2
 § 108
 § 109
 § 109 Abs. 3
@@ -2610,10 +2624,14 @@ Titel 3.4.
 § 112 Abs. 4
 § 117a
 § 119
+§ 119
 § 120
 § 120 Abs. 2
 
 Beschluss
+18.01.2005
+21.09.2010
+21.09.2010
 21.09.2010
 02.07.2002
 02.07.2002
@@ -2632,7 +2650,9 @@ Beschluss
 16.03.2010
 02.07.2002
 04.12.2007
+21.09.2010
 04.12.2007
+21.09.2010
 20.05.2003
 04.12.2007
 04.12.2007
@@ -2644,10 +2664,14 @@ Beschluss
 16.03.2010
 20.05.2003
 21.09.2010
+21.09.2010
 08.11.2011
 08.11.2011
 
 Inkrafttreten
+01.01.2006
+01.07.2011
+01.07.2011
 01.07.2011
 01.01.2003
 01.01.2003
@@ -2666,7 +2690,9 @@ Inkrafttreten
 01.01.2012
 01.01.2003
 01.01.2009
+01.01.2013
 01.01.2009
+01.01.2013
 01.01.2004
 01.01.2009
 01.01.2009
@@ -2678,11 +2704,15 @@ Inkrafttreten
 01.01.2011
 01.01.2004
 01.07.2011
+01.01.2013
 01.01.2012
 01.01.2012
 
 Änderung
 eingefügt
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -2701,6 +2731,8 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 totalrevidiert
 aufgehoben
@@ -2712,10 +2744,14 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2005 S. 690
+AGS 2011/3-6
+AGS 2011/3-6
 AGS 2011/3-6
 AGS 2002 S. 400
 AGS 2002 S. 400
@@ -2734,7 +2770,9 @@ AGS 2010/5-3
 AGS 2010/5-3
 AGS 2002 S. 384
 AGS 2008 S. 359
+AGS 2011/3-5
 AGS 2008 S. 359
+AGS 2011/3-5
 AGS 2003 S. 301
 AGS 2008 S. 359
 AGS 2008 S. 359
@@ -2745,6 +2783,7 @@ AGS 2010/5-3
 AGS 2008 S. 415
 AGS 2010/5-3
 AGS 2003 S. 300
+AGS 2011/3-5
 AGS 2011/3-5
 AGS 2012/3-2
 AGS 2012/3-3
