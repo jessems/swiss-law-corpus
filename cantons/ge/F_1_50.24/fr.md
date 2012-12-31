@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.24"
 title: "Règlement du centre éducatif de détention et d'observation de la Clairière"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/173827/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/173829/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31277"
 format: "pdf"
 ---
@@ -31,12 +31,12 @@ arrête :
 Titre I Dispositions générales
 Art. 1 Affectation
 1 La Clairière est un centre éducatif, de détention et d'observation pour adolescents et adolescentes dans lequel s'exécutent :
-a) la détention préventive,
-b) les mandats d'observation en milieu fermé,
-c) les sanctions disciplinaires,
-d) les réintégrations après octroi d'une libération conditionnelle,
-e) les révocations de sursis,
-f) l'exécution des courtes peines de détention,
+a) la détention préventive;
+b) les mandats d'observation en milieu fermé;
+c) les sanctions disciplinaires;
+d) les réintégrations après octroi d'une libération conditionnelle;
+e) les révocations de sursis;
+f) l'exécution des courtes peines de détention;
 g) à titre exceptionnel, les placements civils ordonnés par le Tribunal tutélaire en matière de privation de liberté à des fins d'assistance.
 2 Il accueille également des enfants âgés de moins de 15 ans placés par le Tribunal des mineurs, pour une observation, conformément à l’article 9 de la loi fédérale régissant la
 condition pénale des mineurs, du 20 juin 2003.(3)
@@ -49,11 +49,11 @@ moins de 15 ans.
 Art. 4 Personnel
 1 Le personnel de l'établissement comprend du personnel éducatif et du personnel de surveillance.
 2 Le personnel éducatif est formé notamment d'éducateurs et de maîtres socio-professionnels.
-3 Le personnel de surveillance est formé d'un gardien responsable et de gardiens, respectivement surveillantes, détachés par la prison de Champ-Dollon, en accord avec le directeur de
-l'office pénitentiaire.
+3 Le personnel de surveillance est formé d'un gardien responsable et de gardiens, respectivement surveillantes, détachés par la prison de Champ‑Dollon, en accord avec le directeur
+général de l'office cantonal de la détention.(4)
 Art. 5 Organisation et fonctionnement
 1 L'établissement est placé sous l'autorité du directeur.
-2 La direction et le personnel de l'établissement sont subordonnés au service des établissements de détention et des peines alternatives (1) ainsi qu'au directeur de l'office pénitentiaire.
+2 La direction et le personnel de l'établissement sont subordonnés au directeur général de l'office cantonal de la détention. (4)
 3 Le personnel de surveillance est soumis à l'autorité du directeur de l'établissement dans le cadre de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984, et du
 règlement sur l’organisation et le personnel de la prison, du 30 septembre 1985.
 4 L'établissement dispose des structures et des moyens nécessaires à l'obtention de la subvention au sens de la loi fédérale sur les prestations de la Confédération dans le domaine
@@ -79,9 +79,8 @@ Art. 10 Modules
 L'établissement est organisé sous la forme de modules en vue d'assurer la séparation entre garçons et filles ainsi qu'en fonction de la nature du placement, lorsque cela s'avère
 nécessaire.
 Art. 11 Personnes étrangères à l'établissement et respect des règles en vigueur
-1 Sous réserve des visites officielles et des cas prévus par le présent règlement, l’accès à l’établissement est interdit aux personnes qui lui sont étrangères. Le directeur de l'office
-pénitentiaire, le directeur du service des établissements de détention et des peines alternatives(1) et le directeur de l'établissement peuvent autoriser une personne en mesure de
-justifier d’un intérêt légitime à visiter l’établissement.
+1 Sous réserve des visites officielles et des cas prévus par le présent règlement, l’accès à l’établissement est interdit aux personnes qui lui sont étrangères. Le directeur général de
+l'office cantonal de la détention et le directeur de l'établissement peuvent autoriser une personne en mesure de justifier d’un intérêt légitime à visiter l’établissement.(4)
 2 Toute personne admise à pénétrer dans l’établissement, notamment les avocats, les assistants sociaux et les visiteurs, doit justifier de son identité et se conformer aux prescriptions
 en vigueur dans l’établissement.
 Art. 12 Publicité des règles applicables
@@ -226,9 +225,8 @@ Art. 42 Correspondance
 1 Sous réserve de dispositions particulières de l’autorité de placement, la correspondance des mineurs n’est, en règle générale, pas limitée.
 2 L’utilisation de papier à lettre personnel est autorisée. L’établissement fournit papier et enveloppes aux mineurs qui en font la demande.
 3 Le courrier expédié et reçu par les mineurs est contrôlé par l'autorité de placement et par la direction. Le courrier partant doit être remis ouvert. Demeure réservé le droit du mineur de
-correspondre librement avec son avocat de même que de s’adresser au directeur de l'établissement, au directeur du service des établissements de détention et des peines
-alternatives(1), au directeur de l’office pénitentiaire, au magistrat dont il dépend, au conseil supérieur de la magistrature, au département ou à la commission des visiteurs officiels du
-Grand Conseil.
+correspondre librement avec son avocat de même que de s’adresser au directeur de l'établissement, au directeur général de l'office cantonal de la détention, au magistrat dont il
+dépend, au conseil supérieur de la magistrature, au département ou à la commission des visiteurs officiels du Grand Conseil.(4)
 4 Les lettres contenant des appréciations ou des indications inconvenantes sur l’établissement et le personnel ne sont ni expédiées, ni délivrées. Elles peuvent être transmises à
 l’autorité de placement.
 5 La correspondance entre mineurs détenus dans l'établissement n’est pas autorisée.
@@ -249,8 +247,8 @@ Art. 46 Attitude des mineurs
 En toute circonstance, les mineurs doivent observer une attitude correcte à l’égard du personnel de l'établissement, des autres personnes placées et des tiers.
 Art. 47 Respect de la tranquillité
 Il est strictement interdit de communiquer en criant à travers les fenêtres.
-
 Art. 48 Actes prohibés
+
 1 Peuvent faire l'objet de sanctions disciplinaires les infractions au règlement de l'établissement, aux directives complémentaires ou aux instructions de la direction lorsqu'elles
 compromettent l'ordre à l'intérieur de l'établissement ainsi que la tranquillité des alentours de l'établissement.
 2 Sont notamment des infractions au sens de l'alinéa 1 :
@@ -277,7 +275,7 @@ Art. 50 Principes
 3 Le châtiment corporel est interdit.
 Art. 51 Autorités compétentes
 1 Le directeur de l'établissement est compétent pour prononcer les sanctions prévues à l'article 53, alinéa 1, lettres a à e.
-2 Le directeur du service des établissements de détention et des peines alternatives (1) est compétent pour prononcer les sanctions prévues à l'article 53, alinéa 1, lettre f.
+2 Le directeur général de l'office cantonal de la détention est compétent pour prononcer les sanctions prévues à l'article 53, alinéa 1, lettre f. (4)
 3 Les compétences du Tribunal des mineurs sont réservées. (3)
 Art. 52 Procédure
 1 Les faits donnant lieu à une sanction disciplinaire font l'objet d'un rapport écrit adressé à la direction de l'établissement. Une copie du rapport est transmise à l'autorité de placement.
@@ -294,7 +292,7 @@ f) sur proposition du directeur de l’établissement, le confinement en cellule
 au plus.
 2 Demeure réservée l’application des lois pénales en cas de crime, délit ou contravention.
 3 Le confinement en cellule et la mise en cellule d'isolement peuvent être combinés. Leur cumul ne peut toutefois pas excéder 48 heures, ou 5 jours lorsque la décision a été prise par le
-directeur du service des établissements de détention et des peines alternatives(1).
+directeur général de l'office cantonal de la détention.(4)
 Art. 54 Registre des sanctions
 La direction tient un registre des sanctions disciplinaires.
 
@@ -320,14 +318,14 @@ Art. 59 Prescription de la sanction proprement dite
 L'exécution d'une sanction disciplinaire se prescrit par trois mois à compter de sa notification.
 
 Chapitre V Recours
-Art. 60(3) Droit de recours
+Art. 60(4) Droit de recours
 Les mineurs concernés peuvent former un recours auprès de la chambre administrative de la Cour de justice contre toute sanction prononcée par le directeur de l’établissement,
-respectivement par le directeur du service des établissements de détention et des peines alternatives dans les 30 jours suivant la notification.
+respectivement par le directeur général de l'office cantonal de la détention, dans les 30 jours suivant la notification.
 
 Titre IV Dispositions finales et transitoires
-Art. 61 Instructions complémentaires
-La direction du service des établissements de détention et des peines alternatives (1) et le directeur édictent, sur la base du présent règlement, les instructions complémentaires
-nécessaires. Les directives internes du directeur sont transmises à la direction de l’office pénitentiaire et au service des établissements de détention et des peines alternatives (1).
+Art. 61(4) Instructions complémentaires
+Le directeur édicte, sur la base du présent règlement, les instructions complémentaires nécessaires. Les directives internes du directeur sont transmises à la direction générale de
+l'office cantonal de la détention.
 Art. 62 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -350,12 +348,15 @@ Entrée en vigueur
 11.11.2008
 01.01.2011
 06.04.2011
+19.12.2012
 
 11.11.2008
 01.01.2011
 14.04.2011
+01.01.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5/2, 11/1, 42/3, 51/2, 53/3, 60, 61)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2, 6/1, 60)
 3. n.t. : cons., 1/2, 2, 6/1, 51/3, 60
+4. n.t. : 4/3, 5/2, 11/1, 42/3, 51/2, 53/3, 60, 61
