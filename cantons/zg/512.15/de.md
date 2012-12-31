@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.15"
 title: "Verordnung über Datenbearbeitungssysteme für die Polizei"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/512.15/versions/723/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/512.15/versions/1105/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21188"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Datenbearbeitungssysteme für die Polizei
 
-Vom 16. Dezember 2008 (Stand 1. Januar 2009)
+Vom 16. Dezember 2008 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -135,7 +135,7 @@ beschliesst:
 - a) Verschollene Personen: nach 120 Jahren;
 - b) aussergewöhnliche Todesfälle, Vermisstenereignisse, entwichene oder entlaufene Personen, Grossereignisse und Katastrophen: nach 20 Jahren;
 - c) Ausweisverluste: nach 15 Jahren;
-- d) Suizidversuche, fürsorgerische Freiheitsentziehungen, Aufenthaltsnachforschungen, Leumunds-, Informations- und Bürgerrechtsberichte, Berichte und Zuschriften und Hotelmeldedaten: nach 10 Jahren;
+- d) \* Suizidversuche, fürsorgerische Unterbringungen, Aufenthaltsnachforschungen, Leumunds-, Informations- und Bürgerrechtsberichte, Berichte und Zuschriften und Hotelmeldedaten: nach 10 Jahren;
 - e) Fundsachen ohne Delikt, Personen- und Fahrzeugmeldekarten, übrige Berichte und Arbeitskarteieinträge: nach 5 Jahren.
 
 # 3. Geschäftskontrolle, Journal
@@ -230,12 +230,14 @@ GS 29, 1045
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 16.12.2008 | 01.01.2009 | Erlass | Erstfassung | GS 29, 1045 |
+| 27.11.2012 | 01.01.2013 | § 14 Abs. 5, d) | geändert | GS 31, 687 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.12.2008 | 01.01.2009 | Erstfassung | GS 29, 1045 |
+| § 14 Abs. 5, d) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 
 [^1]: BGS 111.1
 [^2]: BGS 512.1
