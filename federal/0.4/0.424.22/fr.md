@@ -4,41 +4,42 @@ sr: "0.424.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/32"
 title: "Accord du 13 novembre 2008 entre le Conseil fédéral suisse et l'Institut Max von Laue-Paul Langevin (ILL) relatif à la participation scientifique de la Suisse (avec annexe)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/32/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-32-20090101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/32/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-32-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.424.22
 
-Traduction1
+Traduction
 
 Accord
-entre le Conseil fédéral suisse et l’Institut
-Max von Laue-Paul Langevin (ILL)
-relatif à la participation scientifique de la Suisse
+entre le Conseil fédéral suisse et l’Institut Max von
+Laue-Paul Langevin (ILL) relatif à la participation
+scientifique de la Suisse
 Conclu le 13 novembre 2008
 Entré en vigueur le 1er janvier 2009
 
-(Etat le 1er janvier 2009)
+(Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse
-représenté par le Secrétariat d’Etat à l’éducation et à la recherche, Berne, Suisse,
+représenté par le Secrétariat d’Etat à l’éducation et à la recherche1, Berne, Suisse,
 (ci-après «Partenaire suisse»)
 et
 l’Institut Max von Laue – Paul Langevin, ILL, Grenoble, France
 représenté par son Directeur, le Prof. Richard Wagner,
 et par son Chef de l’Administration, Amin Saidoun,
 (ci-après «l’ILL»),
-Reconnaissant le succès de la participation de la communauté suisse de diffusion
+reconnaissant le succès de la participation de la communauté suisse de diffusion
 neutronique à la vie scientifique de l’ILL, et dans le but d’étendre encore les possibilités des scientifiques suisses actifs dans le champ de la diffusion neutronique de
 travailler au Réacteur à Haut Flux de Grenoble;
-Considérant la collaboration fructueuse et les contributions apportées par la Suisse
+considérant la collaboration fructueuse et les contributions apportées par la Suisse
 depuis 1988 et le succès de la mise en œuvre de l’Accord du 13 mai 2004 sur la
 participation scientifique2, courant jusqu’au 31 décembre 2008;
-Désireux de prolonger la participation pour une nouvelle période de cinq ans,
-Ont conclu un Accord, reconnaissant mutuellement leur habilitation à le faire,
+désireux de prolonger la participation pour une nouvelle période de cinq ans,
+ont conclu un Accord, reconnaissant mutuellement leur habilitation à le faire,
 qui est régi par les dispositions suivantes:
+
 Premièrement
 
 Utilisation de l’ILL
@@ -58,7 +59,8 @@ scientifiques d’autres pays.
 
 RO 2009 197
 1
-Traduction du texte original anglais.
+Actuellement: Secrétariat d’Etat à la formation, à la recherche et à l’innovation
+(RO 2012 3631).
 2
 Non publié au RO.
 
@@ -122,6 +124,8 @@ par cas entre le Directeur et les Membres scientifiques.
 Modalités
 Au nom des Associés et des Membres scientifiques, l’ILL investira avec
 prudence les fonds dont il n’aura pas immédiatement besoin, de sorte à pouvoir faire face à ses obligations financières.
+Au terme de chaque trimestre, les intérêts perçus pour ce même trimestre
+seront répartis entre les Associés et les Membres scientifiques proportionnellement à leurs subventions/contributions versées à temps. La part des intérêts
 
 2
 
@@ -129,8 +133,6 @@ Participation scientifique de la Suisse. Ac. avec l’ILL
 
 0.424.22
 
-Au terme de chaque trimestre, les intérêts perçus pour ce même trimestre
-seront répartis entre les Associés et les Membres scientifiques proportionnellement à leurs subventions/contributions versées à temps. La part des intérêts
 revenant au Partenaire suisse sera établie annuellement, conformément à son
 système de paiement. Si le Partenaire suisse devait manquer de verser sa
 contribution à temps, il ne percevra pas d’intérêts pour l’année concernée.
@@ -144,8 +146,9 @@ La contribution du Partenaire suisse sera incluse dans le budget de l’ILL et
 soumise aux règles générales applicables à ce budget. Il ne sera pas établi de
 compte budgétaire spécifique ou séparé pour porter en compte ce montant.
 Pendant la durée de validité du présent Accord, le Partenaire suisse recevra
-les documents diffusés au Comité de pilotage de l’ILL, y compris les comptes annuels finals et le rapport de la Commission de vérification des comptes
-de l’ILL
+les documents diffusés au Comité de pilotage de l’ILL, y compris les
+comptes annuels finals et le rapport de la Commission de vérification des
+comptes de l’ILL
 Troisièmement
 
 Participation dans les comités
@@ -160,8 +163,10 @@ informera les membres du Comité de pilotage.
 3.2
 
 Le Partenaire suisse participera également à la vie scientifique de l’ILL au
-travers d’une représentation dans le Comité scientifique de l’ILL et ses souscomités. Le Partenaire suisse, en accord avec le Directeur de l’ILL, proposera un scientifique en qualité de membre du Conseil scientifique. Les membres sont nommés par le Comité de pilotage de l’ILL pour une période de
-deux ans. La qualité de membre est normalement perdue si un membre manque d’assister deux fois de suite aux réunions du Conseil scientifique.
+travers d’une représentation dans le Comité scientifique de l’ILL et ses souscomités. Le Partenaire suisse, en accord avec le Directeur de l’ILL, proposera un scientifique en qualité de membre du Conseil scientifique. Les
+membres sont nommés par le Comité de pilotage de l’ILL pour une période
+de deux ans. La qualité de membre est normalement perdue si un membre
+manque d’assister deux fois de suite aux réunions du Conseil scientifique.
 
 3.3
 
@@ -173,8 +178,13 @@ instruments.
 3.4
 
 Tous les membres scientifiques de l’ILL nomment conjointement:
-− un observateur au sous-comité pour les questions administratives; et
-− un observateur aux sessions ouvertes des réunions des Associés.
+ un observateur au sous-comité pour les questions administratives; et
+ un observateur aux sessions ouvertes des réunions des Associés.
+
+Quatrièmement Dépenses pour chercheurs visiteurs
+Les scientifiques de Suisse dont les propositions auront été retenues se
+verront rembourser leur frais de voyage et de subsistance, conformément aux
+règles en vigueur à l’ILL, pour conduire leurs expériences à Grenoble.
 
 3
 
@@ -182,10 +192,6 @@ Tous les membres scientifiques de l’ILL nomment conjointement:
 
 Science et recherche
 
-Quatrièmement Dépenses pour chercheurs visiteurs
-Les scientifiques de Suisse dont les propositions auront été retenues se
-verront rembourser leur frais de voyage et de subsistance, conformément aux
-règles en vigueur à l’ILL, pour conduire leurs expériences à Grenoble.
 Cinquièmement Eligibilité aux postes de l’ILL
 5.1
 
@@ -230,7 +236,8 @@ les appels d’offres de l’ILL de la même manière que les pays membres
 La direction de l’ILL informera le Partenaire suisse du type d’équipement
 dont l’ILL aura vraisemblablement besoin au cours des quelques années à
 venir. Pour sa part, le Partenaire suisse aidera l’ILL à tenir à jour une liste de
-fournisseurs potentiels suisses possédant vraisemblablement les compétences et l’expérience nécessaires pour œuvrer en lien avec des projets de l’ILL.
+fournisseurs potentiels suisses possédant vraisemblablement les compétences et l’expérience nécessaires pour œuvrer en lien avec des projets de
+l’ILL.
 
 7.3
 
@@ -238,23 +245,24 @@ La direction de l’ILL invitera les fournisseurs suisses à répondre à des
 appels d’offres si elle juge qu’ils possèdent la compétence technique et
 l’expérience suffisantes.
 
-4
-
-0.424.22
-
-Participation scientifique de la Suisse. Ac. avec l’ILL
-
 Huitièmement
 
 Echange d’information
 
 Les échanges de personnel et d’information entre les universités et/ou établissements de recherche suisses et l’ILL auront lieu sur la même base que
 celle régissant les échanges entre l’ILL et les quatre Associés de l’ILL. Par
+
+4
+
+0.424.22
+
+Participation scientifique de la Suisse. Ac. avec l’ILL
+
 conséquent, et d’une manière non limitative, cet échange d’information
 s’étend:
-− à la mise au concours des postes scientifiques permanents et de durée
+ à la mise au concours des postes scientifiques permanents et de durée
 déterminée et des postes d’ingénieurs et de techniciens; et
-− à la mise au concours de postes de scientifiques visiteurs à long ou à
+ à la mise au concours de postes de scientifiques visiteurs à long ou à
 court terme.
 Neuvièmement
 
@@ -285,8 +293,10 @@ Richard Wagner
 
 Science et recherche
 
-Annexe à l’Accord de participation scientifique de la Suisse
+Annexe
+à l’Accord de participation scientifique de la Suisse
 à l’ILL (2009 à 2013)
+
 Contribution
 Comme convenu entre les Partenaires scientifiques et l’ILL, la contribution annuelle
 inclut une contribution fixe comme compensation des investissements et des obligations futures des pays membres de l’ILL.
