@@ -1,0 +1,707 @@
+---
+jurisdiction: "SZ"
+number: "100.100"
+title: "Verfassung des Kantons Schwyz"
+lang: "de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/86155/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/17525"
+format: "pdf-layout"
+---
+
+# Verfassung des Kantons Schwyz[^1]
+
+(Vom 24. November 2010)[^2]
+
+Wir, Schwyzerinnen und Schwyzer,
+
+in Verantwortung gegenüber Gott, den Mitmenschen und der Natur,
+
+stolz auf unsere Tradition und offen für die Zukunft,
+
+geben uns folgende Verfassung:
+
+# I. Allgemeine Bestimmungen
+
+###### § 1 Kanton Schwyz
+
+<sup>1</sup> Der Kanton Schwyz ist ein souveräner Stand der Schweizerischen Eidgenossenschaft.
+
+<sup>2</sup> Er ist ein freiheitlicher, demokratischer und sozialer Rechtsstaat.
+
+<sup>3</sup> Die Staatsgewalt beruht auf dem Volk und wird nach dem Grundsatz der Gewaltenteilung ausgeübt.
+
+###### § 2 Mensch im Mittelpunkt
+
+<sup>1</sup> Staatliche Tätigkeit dient dem Gemeinwohl.
+
+<sup>2</sup> Der Staat achtet die Würde, die Persönlichkeit und die Eigenverantwortung des Menschen.
+
+<sup>3</sup> Er handelt volksnah und sorgt für einfache Verfahren.
+
+###### § 3 Rechtsstaatlichkeit
+
+<sup>1</sup> Grundlage staatlicher Tätigkeit ist das Recht.
+
+<sup>2</sup> Staatliche Tätigkeit muss im öffentlichen Interesse liegen und verhältnismässig sein.
+
+<sup>3</sup> Staat und Private handeln nach Treu und Glauben.
+
+###### § 4 Eigenverantwortung und Mitverantwortung
+
+<sup>1</sup> Jede Person trägt Verantwortung für sich selbst und Mitverantwortung für Gesellschaft und Staat.
+
+<sup>2</sup> Der Staat unterstützt die Initiative von Einzelpersonen und Organisationen zur Förderung des Gemeinwohls, das Vereinsleben und die Freiwilligenarbeit.
+
+###### § 5 Subsidiarität
+
+<sup>1</sup> Der Staat nimmt Tätigkeiten von öffentlichem Interesse wahr, soweit Private diese nicht angemessen erfüllen können.
+
+<sup>2</sup> Der Kanton übernimmt jene Tätigkeiten, welche die Kräfte der Bezirke und Gemeinden übersteigen oder einer einheitlichen Regelung bedürfen.
+
+###### § 6 Demokratische Mitwirkung
+
+Der Staat fördert das politische Engagement von Einzelnen und Parteien sowie die demokratische Auseinandersetzung.
+
+###### § 7 Achtung und Respekt
+
+Die verschiedenen Bevölkerungs- und Altersgruppen, religiöse, weltanschauliche und kulturelle Gemeinschaften sowie Behörden und Private begegnen einander mit Achtung und Respekt.
+
+###### § 8 Innovation und Nachhaltigkeit
+
+<sup>1</sup> Staat und Gesellschaft öffnen sich der Zukunft durch stete Erneuerung.
+
+<sup>2</sup> Sie setzen sich in allen Bereichen für nachhaltige Lösungen ein und vermeiden Entscheide, die kommende Generationen belasten.
+
+###### § 9 Zusammenarbeit und Zusammenhalt
+
+<sup>1</sup> Der Kanton arbeitet mit dem Bund, mit anderen Kantonen, den Bezirken und Gemeinden sowie Privaten zusammen.
+
+<sup>2</sup> Kanton, Bezirke und Gemeinden achten auf den Zusammenhalt aller Teile des Kantons.
+
+# II. Grundrechte
+
+###### § 10
+
+Der Kanton gewährleistet die Grundrechte, die in der Bundesverfassung und dem für die Schweiz verbindlichen Völkerrecht verankert sind.
+
+# III. Ausrichtung der Staatstätigkeit
+
+## A. Grundsätze
+
+###### § 11 Planung und Steuerung
+
+<sup>1</sup> Der Staat überprüft, plant und steuert laufend seine Tätigkeit.
+
+<sup>2</sup> Er berücksichtigt dabei die nachfolgenden Leitsätze für einzelne Staatstätigkeiten. Diese begründen keine Ansprüche auf staatliche Leistungen.
+
+###### § 12 Auslagerung und Übertragung staatlicher Tätigkeit
+
+<sup>1</sup> Der Staat kann Tätigkeiten durch Gesetz auslagern oder Privaten übertragen.
+
+<sup>2</sup> Ausgelagerte Bereiche und beauftragte Private unterstehen der Aufsicht und dem Rechtsschutz der Körperschaft, welche die staatliche Tätigkeit ausgelagert oder übertragen hat.
+
+## B. Einzelne Staatstätigkeiten
+
+###### § 13 Sicherheit und Ordnung
+
+<sup>1</sup> Der Staat gewährleistet die Sicherheit der Bevölkerung und die öffentliche Ordnung.
+
+<sup>2</sup> Er fördert die friedliche Lösung von Konflikten.
+
+###### § 14 Zusammenleben
+
+<sup>1</sup> Der Staat fördert das Zusammenleben der verschiedenen Bevölkerungs- und Altersgruppen.
+
+<sup>2</sup> Er unterstützt neu zugezogene Einwohnerinnen und Einwohner in ihren Bemühungen um Integration.
+
+###### § 15 Familie
+
+<sup>1</sup> Der Staat fördert die Familie als Gemeinschaft von Erwachsenen und Kindern.
+
+<sup>2</sup> Er schafft gute Voraussetzungen für die Betreuung der Kinder in und ausserhalb der Familie.
+
+###### § 16 Bildung
+
+Der Staat sorgt für ein vielfältiges Angebot von hoher Qualität, das es jeder Person erlaubt, sich schulisch und beruflich zu bilden und ihre Fähigkeiten zu entwickeln.
+
+###### § 17 Kultur
+
+Der Staat bewahrt und fördert die Kultur in ihrer Vielfalt.
+
+###### § 18 Wirtschaft und Arbeit
+
+<sup>1</sup> Der Staat schafft günstige Rahmenbedingungen für die Wirtschaft, die es Unternehmen und Erwerbstätigen ermöglichen, sich im Wettbewerb zu behaupten.
+
+<sup>2</sup> Er fördert die Vereinbarkeit von Erwerbstätigkeit und Familie.
+
+###### § 19 Soziale Sicherheit
+
+<sup>1</sup> Der Staat sorgt in Ergänzung zu persönlicher Verantwortung und privater Initiative für die soziale Sicherheit der Bevölkerung.
+
+<sup>2</sup> Er ist bestrebt, Menschen, die besonderer Hilfe bedürfen, gesellschaftlich und wirtschaftlich zu integrieren.
+
+###### § 20 Wohnen
+
+Der Staat schafft günstige Rahmenbedingungen, damit ausreichender Wohnraum zur Verfügung steht.
+
+###### § 21 Gesundheit
+
+<sup>1</sup> Der Staat setzt sich ein für eine ausreichende und für alle tragbare Gesundheitsversorgung.
+
+<sup>2</sup> Er trifft Massnahmen zu einer breit gefächerten Gesundheitsvorsorge.
+
+###### § 22 Umwelt
+
+<sup>1</sup> Der Staat schützt die Umwelt vor schädlichen und unerwünschten Einwirkungen.
+
+<sup>2</sup> Er setzt sich für eine haushälterische Nutzung der natürlichen Lebensgrundlagen ein.
+
+<sup>3</sup> Er trägt Sorge zum Kulturland und zu den wertvollen Landschaften.
+
+###### § 23 Wasser und Energie
+
+<sup>1</sup> Der Staat sorgt für eine sichere, wirtschaftliche und umweltgerechte Wasser- und Energieversorgung.
+
+<sup>2</sup> Er setzt sich für eine effiziente Nutzung ein.
+
+###### § 24 Verkehr
+
+<sup>1</sup> Der Staat erschliesst sein Gebiet mit bedarfsgerechten Infrastrukturen für den öffentlichen und den privaten Verkehr.
+
+<sup>2</sup> Er nimmt dabei Rücksicht auf die schwächeren Verkehrsteilnehmerinnen und Verkehrsteilnehmer.
+
+# IV. Volksrechte
+
+## A. Voraussetzungen
+
+###### § 25 Bürgerrecht
+
+Das Gesetz regelt Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts.
+
+###### § 26 Stimm- und Wahlrecht
+
+<sup>1</sup> Stimm- und wahlberechtigt sind Schweizer Bürgerinnen und Bürger mit Wohnsitz im Kanton, die das 18. Altersjahr zurückgelegt haben und in eidgenössischen Angelegenheiten stimm- und wahlberechtigt sind.
+
+<sup>2</sup> Wer stimm- und wahlberechtigt ist, kann in Kanton, Bezirk und Gemeinde an Wahlen und Abstimmungen teilnehmen sowie Initiativen und Referenden unterzeichnen.
+
+<sup>3</sup> Auslandschweizerinnen und Auslandschweizer, die in eidgenössischen Angelegenheiten stimm- und wahlberechtigt sind, sind dies auch in kantonalen Angelegenheiten.
+
+## B. Volkswahlen
+
+###### § 27
+
+Die Stimmberechtigten wählen:
+
+- a) die Mitglieder des Kantonsrates;
+- b) die Mitglieder des Regierungsrates;
+- c) die Schwyzer Mitglieder des National- und des Ständerates;
+- d) die Mitglieder der Bezirks- und Gemeindeparlamente;
+- e) die Mitglieder der Bezirks- und Gemeinderäte;
+- f) die Mitglieder der Bezirksgerichte;
+- g) die Mitglieder der weiteren der Volkswahl unterstellten Behörden.
+
+## C. Initiative in kantonalen Angelegenheiten
+
+###### § 28 Gegenstand
+
+2 000 Stimmberechtigte können mit einer Initiative jederzeit verlangen:
+
+- a) die Total- oder Teilrevision der Kantonsverfassung;
+- b) den Erlass, die Änderung oder die Aufhebung eines Gesetzes;
+- c) die Aufnahme von Verhandlungen über Abschluss oder Änderung einer internationalen oder interkantonalen Vereinbarung mit Verfassungs- oder Gesetzesrang oder die Kündigung einer solchen Vereinbarung.
+
+###### § 29 Form
+
+<sup>1</sup> Die Initiative kann als allgemeine Anregung oder als ausgearbeiteter Entwurf eingereicht werden.
+
+<sup>2</sup> Für die Initiative auf Totalrevision der Kantonsverfassung ist nur die Form der allgemeinen Anregung zulässig.
+
+<sup>3</sup> Kann einer allgemeinen Anregung nicht entnommen werden, in welcher Rechtsform sie umzusetzen ist, so entscheidet darüber der Kantonsrat.
+
+###### § 30 Zustandekommen und Gültigkeit
+
+<sup>1</sup> Der Regierungsrat stellt fest, ob eine Initiative zustande gekommen ist.
+
+<sup>2</sup> Der Kantonsrat prüft die Gültigkeit einer Initiative.
+
+<sup>3</sup> Eine Initiative ist gültig, wenn sie:
+
+- a) die Einheit der Form und der Materie wahrt;
+- b) nicht gegen übergeordnetes Recht verstösst;
+- c) nicht offensichtlich undurchführbar ist.
+
+###### § 31 Behandlung
+
+<sup>1</sup> Der Kantonsrat entscheidet über Annahme oder Ablehnung einer Initiative.
+
+<sup>2</sup> Stimmt der Kantonsrat einer Initiative zu, so wird der ausgearbeitete Entwurf oder der vom Kantonsrat aufgrund einer allgemeinen Anregung gefasste Beschluss dem obligatorischen oder dem fakultativen Referendum unterstellt.
+
+<sup>3</sup> Lehnt der Kantonsrat eine Initiative ab, so entscheidet das Volk über sie.
+
+###### § 32 Gegenvorschlag
+
+<sup>1</sup> Der Kantonsrat kann einem ausgearbeiteten Entwurf oder seinem Beschluss einen Gegenvorschlag gegenüberstellen.
+
+<sup>2</sup> Die Stimmberechtigten entscheiden gleichzeitig über beide Vorlagen.
+
+<sup>3</sup> Sie können beiden Vorlagen zustimmen und angeben, welche sie bevorzugen, falls beide angenommen werden.
+
+###### § 33 Fristen
+
+<sup>1</sup> Der Kantonsrat beschliesst innert 18 Monaten über Annahme oder Ablehnung einer Initiative.
+
+<sup>2</sup> Das Gesetz sieht weitere Fristen vor.
+
+## D. Referendum in kantonalen Angelegenheiten
+
+###### § 34 Obligatorisches Referendum
+
+<sup>1</sup> Der Volksabstimmung werden obligatorisch unterstellt:
+
+- a) Total- und Teilrevisionen der Kantonsverfassung;
+- b) internationale und interkantonale Vereinbarungen mit Verfassungsrang;
+- c) Initiativen, die der Kantonsrat ablehnt;
+- d) Initiativen und Vorlagen, denen ein Gegenvorschlag gegenübergestellt wird;
+- e) Änderungen des Kantonsgebietes, ausgenommen Grenzbereinigungen.
+
+<sup>2</sup> Stimmt der Kantonsrat in der Schlussabstimmung mit weniger als drei Viertel der an der Abstimmung teilnehmenden Mitglieder zu, so werden der Volksabstimmung zudem unterbreitet:
+
+- a) der Erlass, die Änderung und die Aufhebung von Gesetzen;
+- b) internationale und interkantonale Vereinbarungen mit Gesetzesrang;
+- c) Ausgabenbeschlüsse über neue einmalige Ausgaben von mehr als 5 Millionen Franken und neue jährlich wiederkehrende Ausgaben von mehr als 500 000 Franken.
+
+###### § 35 Fakultatives Referendum
+
+<sup>1</sup> Auf Begehren von 1 000 Stimmberechtigten werden der Volksabstimmung unterstellt, die nicht dem obligatorischen Referendum unterstehenden:
+
+- a) Gesetze sowie internationalen und interkantonalen Vereinbarungen;
+- b) Ausgabenbeschlüsse des Kantonsrates über neue einmalige Ausgaben von mehr als 5 Millionen Franken und neue jährlich wiederkehrende Ausgaben von mehr als 500 000 Franken.
+
+<sup>2</sup> Die Frist zur Einreichung des Begehrens beträgt 60 Tage seit der amtlichen Veröffentlichung des Beschlusses.
+
+## E. Volksrechte in kommunalen Angelegenheiten
+
+###### § 36 Ausübung
+
+Die politischen Rechte in Bezirk und Gemeinde werden am Wohnsitz ausgeübt.
+
+###### § 37 Initiativrecht
+
+<sup>1</sup> Stimmberechtigte können einzeln oder zusammen beim Bezirks- oder Gemeinderat eine Initiative einreichen.
+
+<sup>2</sup> Diese muss sich auf den Erlass, die Änderung oder die Aufhebung eines rechtsetzenden Erlasses oder eines Verwaltungsaktes beziehen, welche in die Zuständigkeit der Bezirksgemeinde oder der Gemeindeversammlung fallen.
+
+<sup>3</sup> Die Initiative ist schriftlich und in der Form der allgemeinen Anregung oder eines ausgearbeiteten Entwurfes einzureichen.
+
+###### § 38 Volksrechte in Bezirken und Gemeinden mit Parlament
+
+In Bezirken und Gemeinden mit Parlament regelt das Gesetz die Ausübung des Initiativ- und Referendumsrechts.
+
+## F. Volksrechte in Zweckverbänden
+
+###### § 39
+
+<sup>1</sup> Zweckverbände sind demokratisch zu organisieren und sehen ein Initiativ- und Referendumsrecht vor.
+
+<sup>2</sup> Über die Mitgliedschaft in einem Zweckverband entscheiden die Stimmberechtigten.
+
+## G. Vernehmlassungen
+
+###### § 40
+
+<sup>1</sup> Jede Person hat das Recht, im Rahmen von Vernehmlassungen zu kantonalen Verfassungs- und Gesetzesentwürfen Stellung zu nehmen.
+
+<sup>2</sup> Die Bezirke, die Gemeinden, die politischen Parteien und die interessierten Kreise werden zur Stellungnahme eingeladen.
+
+# V. Behörden
+
+## A. Grundsätze
+
+###### § 41 Wählbarkeit
+
+<sup>1</sup> In kantonale und kommunale Behörden sowie in den Ständerat ist wählbar, wer in kantonalen Angelegenheiten stimm- und wahlberechtigt ist.
+
+<sup>2</sup> Das Gesetz kann weitere Wählbarkeitsvoraussetzungen und Ausnahmen vorsehen.
+
+###### § 42 Unvereinbarkeit und Ausstand
+
+<sup>1</sup> Die Mitglieder des Kantonsrates, des Regierungsrates und der kantonalen Gerichte dürfen nur einer dieser Behörden angehören.
+
+<sup>2</sup> Das Gesetz regelt weitere Unvereinbarkeiten und den Ausstand.
+
+###### § 43 Amtsdauer
+
+<sup>1</sup> Die Mitglieder des Kantonsrates, des Regierungsrates, der kantonalen Gerichte und des Ständerates werden für vier Jahre gewählt.
+
+<sup>2</sup> Die Wahl des Kantonsrates und die Wahl des Regierungsrates finden gleichzeitig statt.
+
+###### § 44 Amtssprache
+
+Die Amtssprache ist Deutsch.
+
+###### § 45 Öffentlichkeit und Information
+
+<sup>1</sup> Die Verhandlungen des Kantonsrates und der Gerichte sind öffentlich. Ausnahmen bestimmt das Gesetz.
+
+<sup>2</sup> Die Behörden informieren die Öffentlichkeit über ihre Tätigkeit, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
+
+<sup>3</sup> Kanton, Bezirke und Gemeinden gewährleisten einen einfachen Zugang zu ihrer Verwaltung und halten sich an das Öffentlichkeitsprinzip.
+
+###### § 46 Staatshaftung
+
+<sup>1</sup> Kanton, Bezirke und Gemeinden sowie die weiteren öffentlich-rechtlichen Körperschaften und Anstalten haften für den Schaden, den ihre Organe oder Angestellten bei der Ausübung amtlicher Tätigkeit widerrechtlich verursachen.
+
+<sup>2</sup> Das Gesetz regelt die Haftung der mit staatlicher Tätigkeit betrauten Privaten und die Voraussetzungen der Haftung für rechtmässig verursachten Schaden.
+
+## B. Kantonsrat
+
+###### § 47 Stellung und Zusammensetzung
+
+<sup>1</sup> Der Kantonsrat ist die gesetzgebende und oberste aufsichtsführende Behörde des Kantons.
+
+<sup>2</sup> Er besteht aus 100 Mitgliedern.
+
+###### § 48[^3] Wahl
+
+<sup>1</sup> Der Kantonsrat wird in geheimer Abstimmung in den Gemeinden gewählt.
+
+<sup>2</sup> Jede Gemeinde bildet einen Wahlkreis. Die Sitze werden unter die Gemeinden im Verhältnis zu ihrer Wohnbevölkerung verteilt, wobei jede Gemeinde Anspruch auf mindestens einen Sitz hat.
+
+<sup>3</sup> …
+
+###### § 49 Rechtsetzung
+
+<sup>1</sup> Der Kantonsrat beschliesst unter Vorbehalt der Rechte des Volkes über:
+
+- a) Total- und Teilrevisionen der Kantonsverfassung;
+- b) den Erlass, die Änderung und die Aufhebung von Gesetzen;
+- c) die Genehmigung oder die Kündigung internationaler und interkantonaler Vereinbarungen mit Verfassungs- und Gesetzesrang.
+
+<sup>2</sup> Er erlässt Verordnungen, soweit er dazu durch Verfassung oder Gesetz ermächtigt ist.
+
+###### § 50 Gesetz
+
+In der Form des Gesetzes werden alle wichtigen Rechtssätze erlassen, insbesondere diejenigen, die:
+
+- a) Rechte und Pflichten von natürlichen und juristischen Personen begründen; oder
+- b) Grundzüge der Organisation von Kanton, Bezirken oder Gemeinden festlegen.
+
+###### § 51 Delegation
+
+<sup>1</sup> Durch Gesetz kann der Erlass weniger wichtiger Rechtssätze delegiert werden.
+
+<sup>2</sup> Gegenstand, Zweck und Ausmass der erteilten Ermächtigung müssen im Gesetz bestimmt sein.
+
+###### § 52 Planung
+
+Der Kantonsrat beteiligt sich an der Tätigkeits- und Finanzplanung sowie an der Erstellung des Gesetzgebungsprogramms.
+
+###### § 53 Finanzen
+
+<sup>1</sup> Der Kantonsrat beschliesst den Voranschlag und den Steuerfuss und genehmigt die Rechnung.
+
+<sup>2</sup> Er beschliesst unter Vorbehalt der Rechte des Volkes über neue Ausgaben.
+
+<sup>3</sup> Über neue einmalige Ausgaben bis 5 Millionen Franken und neue jährlich wiederkehrende Ausgaben bis 500 000 Franken entscheidet er abschliessend.
+
+###### § 54 Wahlen
+
+<sup>1</sup> Der Kantonsrat wählt:
+
+- a) die Ratspräsidentin oder den Ratspräsidenten, die Vizepräsidentin oder den Vizepräsidenten und die Stimmenzähler auf ein Jahr;
+- b) aus den Mitgliedern des Regierungsrates den Landammann und den Statthalter auf zwei Jahre;
+- c) die Präsidentin oder den Präsidenten sowie die weiteren vom Kantonsrat zu wählenden Mitglieder der kantonalen Gerichte;
+- d) die Oberstaatsanwältin oder den Oberstaatsanwalt;
+- e) die Staatsschreiberin oder den Staatsschreiber.
+
+<sup>2</sup> Er nimmt die weiteren Wahlen vor, die ihm durch die Rechtsordnung übertragen sind.
+
+###### § 55 Aufsicht und weitere Geschäfte
+
+<sup>1</sup> Der Kantonsrat übt die Oberaufsicht aus über die Regierung, die Verwaltung und den Geschäftsgang der kantonalen Gerichte.
+
+<sup>2</sup> Der Kantonsrat:
+
+- a) entscheidet über die Ergreifung des Kantonsreferendums oder die Einreichung einer Standesinitiative auf Bundesebene;
+- b) übt das Begnadigungsrecht aus;
+- c) entscheidet Kompetenzkonflikte zwischen den obersten Behörden;
+- d) erfüllt weitere Aufgaben, die ihm durch die Rechtsordnung übertragen sind.
+
+## C. Regierungsrat und Verwaltung
+
+###### § 56 Stellung und Wahl
+
+<sup>1</sup> Der Regierungsrat ist die oberste leitende und vollziehende Behörde des Kantons.
+
+<sup>2</sup> Er besteht aus sieben Mitgliedern.
+
+<sup>3</sup> Er wird nach dem Mehrheitswahlverfahren (Majorz) gewählt.
+
+###### § 57 Kollegialitätsprinzip
+
+Der Regierungsrat fasst und vertritt seine Beschlüsse als Kollegialbehörde.
+
+###### § 58 Regierungstätigkeit
+
+Der Regierungsrat:
+
+- a) legt die wesentlichen Ziele und die Mittel der staatlichen Tätigkeit fest;
+- b) erstellt eine Tätigkeits- und Finanzplanung sowie ein Gesetzgebungsprogramm;
+- c) koordiniert die staatlichen Tätigkeiten;
+- d) bereitet in der Regel die Geschäfte des Kantonsrates vor;
+- e) führt und beaufsichtigt die kantonale Verwaltung;
+- f) vertritt den Kanton nach innen und aussen;
+- g) erfüllt die weiteren ihm übertragenen Aufgaben.
+
+###### § 59 Verordnungen und Vereinbarungen
+
+<sup>1</sup> Der Regierungsrat erlässt Verordnungen, soweit ihn das Gesetz dazu ermächtigt.
+
+<sup>2</sup> Er schliesst und kündigt internationale und interkantonale Vereinbarungen, soweit nicht der Kantonsrat zuständig ist.
+
+<sup>3</sup> Er erlässt die Vollzugsverordnungen.
+
+###### § 60 Rechtsprechung
+
+Der Regierungsrat entscheidet über Wahlbeschwerden und Verwaltungsrechtsstreitigkeiten gemäss Gesetz.
+
+###### § 61 Aufsicht
+
+Der Regierungsrat übt die Aufsicht über die Bezirke und Gemeinden sowie die öffentlich-rechtlichen Körperschaften aus.
+
+###### § 62 Notrecht
+
+<sup>1</sup> Der Regierungsrat kann ohne gesetzliche Grundlage Verordnungen erlassen oder Massnahmen ergreifen, um eingetretenen oder unmittelbar drohenden schwerwiegenden Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen zu begegnen.
+
+<sup>2</sup> Notverordnungen müssen unverzüglich dem Kantonsrat zur Genehmigung unterbreitet werden. Sie fallen nach Ablauf eines Jahres dahin, wenn sie nicht ins ordentliche Recht überführt werden.
+
+###### § 63 Kantonale Verwaltung
+
+<sup>1</sup> Die kantonale Verwaltung:
+
+- a) wendet das Recht an;
+- b) bereitet die Geschäfte des Regierungsrates vor;
+- c) erfüllt weitere Aufgaben, die der Regierungsrat ihr überträgt.
+
+<sup>2</sup> Sie arbeitet nach anerkannten Grundsätzen der guten Verwaltungsführung.
+
+## D. Rechtspflege
+
+###### § 64 Grundsätze
+
+<sup>1</sup> Die Gerichte sprechen unabhängig, unparteiisch und verlässlich Recht.
+
+<sup>2</sup> Sie sorgen für rasche und kostengünstige Verfahren.
+
+<sup>3</sup> Sie streben die einvernehmliche Lösung von Konflikten an.
+
+###### § 65 Gerichtsbarkeit in Zivil- und Strafsachen
+
+<sup>1</sup> Das Kantonsgericht ist die oberste richterliche Behörde des Kantons in Zivil- und Strafsachen.
+
+<sup>2</sup> Die erstinstanzliche Gerichtsbarkeit wird durch Bezirksgerichte ausgeübt.
+
+###### § 66 Verwaltungsrechtspflege
+
+<sup>1</sup> Das Verwaltungsgericht ist die oberste richterliche Behörde des Kantons in Verwaltungssachen.
+
+<sup>2</sup> Für Anordnungen, die im Verwaltungsverfahren ergangen sind, gewährleistet das Gesetz mindestens eine Überprüfung durch eine unabhängige Beschwerdeinstanz.
+
+###### § 67 Justizaufsicht
+
+<sup>1</sup> Das Kantonsgericht und das Verwaltungsgericht üben die Aufsicht über die ihnen unterstellten Justizbehörden aus.
+
+<sup>2</sup> Die Aufsicht beschränkt sich auf den Geschäftsgang und die Justizverwaltung.
+
+###### § 68 Ausnahmen
+
+Das Gesetz kann für besondere Fälle weitere richterliche Behörden oder andere Zuständigkeiten vorsehen.
+
+# VI. Körperschaften
+
+## A. Bezirke und Gemeinden
+
+###### § 69 Allgemeines
+
+<sup>1</sup> Der Kanton gliedert sich in Bezirke und Gemeinden.
+
+<sup>2</sup> Die Bezirke und Gemeinden sind selbständige Körperschaften des öffentlichen Rechts und im Rahmen des übergeordneten Rechts autonom.
+
+<sup>3</sup> Das Gesetz bestimmt ihr Gebiet und ihren Namen.
+
+###### § 70 Bezirke
+
+<sup>1</sup> Die Bezirke umfassen das Gebiet einzelner oder mehrerer Gemeinden.
+
+<sup>2</sup> Sie üben die staatlichen Tätigkeiten aus, die ihnen das kantonale Recht überträgt.
+
+<sup>3</sup> Zur Bildung von Kreisen für die erstinstanzlichen Gerichte können die Bezirke unterteilt oder zusammengefasst werden.
+
+###### § 71 Gemeinden
+
+<sup>1</sup> Die Gemeinden üben die staatlichen Tätigkeiten aus, die ihnen das kantonale Recht überträgt.
+
+<sup>2</sup> Sie sind für die örtlichen Angelegenheiten zuständig, die keiner anderen Körperschaft zugewiesen sind.
+
+###### § 72 Organisation
+
+<sup>1</sup> Bezirke und Gemeinden sind demokratisch organisiert.
+
+<sup>2</sup> Sie können Parlamente einführen.
+
+###### § 73 Zusammenarbeit
+
+<sup>1</sup> Bezirke und Gemeinden arbeiten bei der Ausübung staatlicher Tätigkeit unter sich, mit dem Kanton und Gemeinden benachbarter Kantone zusammen.
+
+<sup>2</sup> Sie können sich zur Ausübung bestimmter Tätigkeiten in Zweckverbänden zusammenschliessen, eine gemeinsame Einrichtung betreiben oder übereinkommen, dass ein Bezirk oder eine Gemeinde bestimmte Tätigkeiten für alle Beteiligten wahrnimmt.
+
+<sup>3</sup> Bezirke und Gemeinden können durch Gesetz zur Zusammenarbeit verpflichtet werden, wenn wichtige öffentliche Interessen es erfordern und eine Tätigkeit nur so zweckmässig erfüllt werden kann.
+
+###### § 74 Bestandes- und Gebietsänderungen
+
+<sup>1</sup> Bestandes- und Gebietsänderungen der Bezirke und Gemeinden erfolgen auf dem Wege der Gesetzgebung.
+
+<sup>2</sup> Jede Gemeinde kann eine Gesetzesänderung verlangen, um ihren Bestand oder ihr Gebiet zu ändern.
+
+<sup>3</sup> Die Gesetzesänderung kommt nur zustande, wenn jede betroffene Gemeinde zustimmt.
+
+## B. Korporationen
+
+###### § 75
+
+<sup>1</sup> Korporationen sind selbständige Körperschaften des kantonalen öffentlichen Rechts.
+
+<sup>2</sup> Ihr Bestand und ihre Selbstverwaltung im Rahmen der Rechtsordnung bleiben gewährleistet.
+
+<sup>3</sup> Sie sorgen für die Werterhaltung ihrer Güter und verwalten und nutzen diese selbständig.
+
+# VII. Finanzen
+
+###### § 76 Beschaffung von Mitteln
+
+Kanton, Bezirke und Gemeinden beschaffen sich ihre Mittel insbesondere:
+
+- a) durch die Erhebung von Steuern und anderen Abgaben;
+- b) aus den Erträgnissen ihres Vermögens;
+- c) aus Leistungen des Bundes und Dritter;
+- d) durch die Aufnahme von Darlehen und Anleihen.
+
+###### § 77 Grundsätze der Steuererhebung
+
+<sup>1</sup> Kanton, Bezirke und Gemeinden erheben die zur Ausübung ihrer Tätigkeit notwendigen Steuern.
+
+<sup>2</sup> Bei der Ausgestaltung der Steuern beachten sie das Legalitätsprinzip, die Grundsätze der Allgemeinheit und Gleichmässigkeit der Besteuerung sowie die wirtschaftliche Leistungsfähigkeit.
+
+<sup>3</sup> Die Steuern sind so zu bemessen, dass der Leistungswille und die Wettbewerbsfähigkeit erhalten bleiben und die Selbstvorsorge gefördert wird.
+
+###### § 78 Finanzhaushalt
+
+<sup>1</sup> Der Finanzhaushalt des Kantons, der Bezirke und Gemeinden ist gesetzmässig, sparsam, wirtschaftlich sowie auf Dauer ausgeglichen zu führen.
+
+<sup>2</sup> Voranschlag und Rechnung richten sich nach den Grundsätzen der Transparenz, Vergleichbarkeit und Öffentlichkeit.
+
+###### § 79 Tätigkeits- und Finanzplanung
+
+<sup>1</sup> Kanton, Bezirke und Gemeinden erstellen eine Finanzplanung und verknüpfen sie mit der Tätigkeitsplanung.
+
+<sup>2</sup> Die Ausgaben sind laufend auf Notwendigkeit, Zweckmässigkeit und Tragbarkeit zu überprüfen.
+
+###### § 80 Finanzkontrolle
+
+Die Finanzhaushalte werden durch unabhängige Organe kontrolliert.
+
+###### § 81 Finanzausgleich
+
+<sup>1</sup> Der Kanton stellt den Finanzausgleich sicher.
+
+<sup>2</sup> Er strebt damit ausgewogene Verhältnisse in der Steuerbelastung und in den Leistungen der Bezirke und Gemeinden an.
+
+# VIII. Staat und Kirchen
+
+###### § 82 Kirchen und Klöster
+
+<sup>1</sup> Der Staat respektiert das Selbstbestimmungsrecht der römisch-katholischen und der evangelisch-reformierten Kirche sowie der übrigen Religionsgemeinschaften.
+
+<sup>2</sup> Die Religionsgemeinschaften unterstehen dem Privatrecht, soweit für sie keine staatskirchenrechtlichen Körperschaften bestehen.
+
+<sup>3</sup> Stellung und Bestand der bestehenden Klöster und Ordensgemeinschaften bleiben gewährleistet.
+
+###### § 83 Staatskirchenrechtliche Körperschaften
+
+<sup>1</sup> Zugunsten der römisch-katholischen und der evangelisch-reformierten Kirche bestehen Kantonalkirchen und Kirchgemeinden als selbständige Körperschaften des öffentlichen Rechts.
+
+<sup>2</sup> Die stimmberechtigten Mitglieder der jeweiligen Kantonalkirche erlassen je ein Organisationsstatut. Die Statute werden vom Kantonsrat genehmigt, wenn sie dem Bundesrecht und dem kantonalen Recht nicht widersprechen.
+
+<sup>3</sup> Die Kantonalkirchen unterstehen der Oberaufsicht des Kantons.
+
+###### § 84 Mitgliedschaft
+
+<sup>1</sup> Jede Person mit Wohnsitz im Kanton gehört den staatskirchenrechtlichen Körperschaften ihrer Konfession an, wenn sie die im jeweiligen Organisationsstatut genannten Voraussetzungen erfüllt.
+
+<sup>2</sup> Der Austritt kann der zuständigen Kirchgemeinde jederzeit schriftlich erklärt werden.
+
+###### § 85 Aufgaben und Pflichten
+
+<sup>1</sup> Staatskirchenrechtliche Körperschaften unterstützen die Kirchen in der Erfüllung ihrer Aufgaben. Sie können im Rahmen ihrer Rechtsordnungen weitere Aufgaben übernehmen.
+
+<sup>2</sup> Sie organisieren sich nach demokratischen Grundsätzen und regeln das Stimm- und Wahlrecht.
+
+<sup>3</sup> Sie verwalten ihr Vermögen und ihre Einkünfte nach den staatlichen Grundsätzen einer geordneten Haushaltsführung.
+
+###### § 86 Kantonalkirchen
+
+<sup>1</sup> Die Kantonalkirchen können zur Erfüllung ihrer Tätigkeiten von ihren Kirchgemeinden gleichmässige Beiträge erheben.
+
+<sup>2</sup> Sie sorgen für einen Finanzausgleich unter den Kirchgemeinden.
+
+###### § 87 Kirchgemeinden
+
+<sup>1</sup> In den Kirchgemeinden obliegen mindestens die Wahl der Organe, der Erlass von wichtigen Rechtssätzen, die Festsetzung des Voranschlages mit Steuerfuss und die Genehmigung der Rechnung den Stimmberechtigten.
+
+<sup>2</sup> Für die Erfüllung kirchlicher Tätigkeiten können die Kirchgemeinden Steuern erheben.
+
+<sup>3</sup> Die Steuerpflicht und -erhebung richten sich nach der staatlichen Steuergesetzgebung.
+
+###### § 88 Rechtsschutz
+
+<sup>1</sup> Die Kantonalkirchen sorgen für einen Rechtsschutz ihrer Mitglieder und der Kirchgemeinden.
+
+<sup>2</sup> Letztinstanzliche Entscheide der kantonalkirchlichen Behörden können nach Massgabe des kantonalen Rechts an das Verwaltungsgericht weitergezogen werden.
+
+<sup>3</sup> Das Verwaltungsgericht übt die Rechtskontrolle aus.
+
+# IX. Änderung der Kantonsverfassung
+
+###### § 89
+
+<sup>1</sup> Die Kantonsverfassung kann jederzeit ganz oder teilweise geändert werden.
+
+<sup>2</sup> Eine Teilrevision kann eine einzelne oder mehrere sachlich zusammenhängende Bestimmungen umfassen.
+
+# X. Schlussbestimmungen
+
+###### § 90 Weitergeltung und Anpassung bisherigen Rechts
+
+<sup>1</sup> Die nach der bisherigen Verfassung beschlossenen Erlasse und Anordnungen bleiben in Kraft. Für ihre Änderung gilt die neue Verfassung.
+
+<sup>2</sup> Muss nach der neuen Verfassung neues Recht erlassen oder bestehendes Recht geändert werden, so hat dies ohne Verzug zu geschehen.
+
+<sup>3</sup> Die Bestimmungen der bisherigen Verfassung über die Bezirke und Gemeinden gelten bis zum Erlass neuer gesetzlicher Bestimmungen weiter, sofern sie der neuen Verfassung nicht widersprechen.
+
+###### § 91 Politische Rechte
+
+Fasst der Kantonsrat vor dem Inkrafttreten der neuen Verfassung Beschlüsse, die dem Referendum unterstehen, so gilt für dieses die bisherige Verfassung.
+
+###### § 92 Inkrafttreten
+
+<sup>1</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens.[^4]
+
+<sup>2</sup> Die Verfassung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
+<sup>3</sup> Mit dem Inkrafttreten ist die Verfassung des eidgenössischen Standes Schwyz vom 23. Oktober 1898 aufgehoben.
+
+[^1]: GS 22-136.
+[^2]: Angenommen in der Volksabstimmung vom 15. Mai 2011 mit 18 706 Ja gegen 12 588 Nein (Abl 2011 994). Von der Bundesversammlung mit Beschluss vom 14. März 2013 gewährleistet (BBl 2013 2621).
+[^3]: Abs. 3: „Der Kantonsrat wird innerhalb der Wahlkreise nach dem Grundsatz der Verhältniswahlen bestellt.“ Dieser Absatz wurde von der Bundesversammlung nicht gewährleistet (BBl 2013 2621).
+[^4]: Am 1. Januar 2013 in Kraft getreten (Abl 2012 2962).
