@@ -4,15 +4,15 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordinanza del 25 maggio 2005 che istituisce provvedimenti nei confronti del Sudan"
 lang: "it"
-version: "2007-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20071023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20071023-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.18
 Ordinanza
 che istituisce provvedimenti nei confronti del Sudan
-del 25 maggio 2005 (Stato 23 ottobre 2007)
+del 25 maggio 2005 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -65,11 +65,11 @@ RU 2005 2223
 1
 RS 946.231
 2
-http://www.un.org./french/documents/scres.htm
+www.un.org./fr/documents/scres.shtml
 3
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è stato tenuto
+conto in tutto il presente testo.
 
 1
 
@@ -201,73 +201,67 @@ La presente ordinanza entra in vigore il 26 maggio 2005.
 
 Commercio con l'estero
 
-5
+946.231.18
+
+Provvedimenti nei confronti del Sudan
+
+Allegato6
+(art. 2 cpv. 1 e 4 cpv. 1)
+
+Persone fisiche, imprese e organizzazioni interessate dai provvedimenti di cui agli art. 2 e 4
 
 6
 
-Gaffar
-Mohammed
+5
 
-(Sheikh)
-Musa
+COGNOME
 
-Adam
-Yacub
+NOME
 
-Gabril
-Abdul
-Kareem
+ALIAS
+
+DATA/LUOGO DI
+NASCITA
 
 ELHASSAN
 
-HILAL
-
-SHANT
-
-BADRI
-
-General Gibril Abdul
-Kareem Barey
-
-Adam Yacub Sharif,
-Adam Yacoub
+Gaffar
+Mohammed
 
 Gaffar
 Mohmed
 Elhassan
 
-ALIAS
-
-Circa 1976
-
 24 June 1953
 
-DATA/LUOGO DI
-NASCITA
+HILAL
 
-Nuovo testo giusta il n. I dell’O del DFE del 16 ott. 2007 (RU 2007 4769).
+(Sheikh)
+Musa
 
-NOME
+SHANT
 
-COGNOME
+Adam
+Yacub
+
+Adam Yacub Sharif,
+Adam Yacoub
+
+BADRI
+
+Gabril
+Abdul
+Kareem
+
+General Gibril Abdul
+Kareem Barey
 
 NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
 L’IDENTIFICAZIONE
 
-Persone fisiche, imprese e organizzazioni interessate dai provvedimenti di cui agli art. 2 e 4
-
-Provvedimenti nei confronti del Sudan
-
-National Movement for
-Reform and Development
-(NMRD) Field Commander.
-
-Sudanese Liberation Army
-(SLA) Commander.
-
-Paramount Chief of the Jalul
-Tribe in North Darfur.
+FUNZIONE/
+GIUSTIFICAZIONE
 
 Major-General and Commander of the Western Military
 Region for the Sudanese
@@ -276,14 +270,18 @@ Elhassan held this position as
 Western Military Area
 Commander from November
 2004 (approx.) to early 2006.
+Paramount Chief of the Jalul
+Tribe in North Darfur.
 
-FUNZIONE/
-GIUSTIFICAZIONE
+Circa 1976
 
-Allegato6
-(art. 2 cpv. 1 e 4 cpv. 1)
+Nuovo testo giusta il n. I dell’O del DEFR del 16 ott. 2007, in vigore il 23 ott. 2007 (RU 2007 4769).
 
-946.231.18
+Sudanese Liberation Army
+(SLA) Commander.
+National Movement for
+Reform and Development
+(NMRD) Field Commander.
 
 946.231.18
 

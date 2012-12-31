@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordonnance du 25 mai 2005 instituant des mesures à l'encontre du Soudan"
 lang: "fr"
-version: "2007-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20071023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20071023-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Soudan
 
 946.231.18
 
-du 25 mai 2005 (Etat le 23 octobre 2007)
+du 25 mai 2005 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -68,7 +68,7 @@ RO 2005 2223
 1
 RS 946.231
 2
-http://www.un.org./french/documents/scres.htm
+www.un.org/fr/documents/scres.shtml
 
 1
 
@@ -206,84 +206,82 @@ La présente ordonnance entre en vigueur le 26 mai 2005.
 
 3
 
-4
+946.231.18
+
+Commerce extérieur
+
+Annexe5
+(art. 2, al. 1, et art. 4, al. 1)
+
+Personnes physiques, entreprises et entités soumises aux mesures de coercition prévues aux art. 2 et 4
 
 5
 
-Gaffar
-Mohammed
+4
 
-(Sheikh)
-Musa
+NOM
 
-Adam
-Yacub
+PRÉNOM
 
-Gabril
-Abdul
-Kareem
+ALIAS
+
+DATE/LIEU DE
+NAISSANCE
 
 ELHASSAN
 
-HILAL
-
-SHANT
-
-BADRI
-
-General Gibril Abdul
-Kareem Barey
-
-Adam Yacub Sharif,
-Adam Yacoub
+Gaffar
+Mohammed
 
 Gaffar
 Mohmed
 Elhassan
 
-ALIAS
-
-Circa 1976
-
 24 June 1953
 
-DATE/LIEU DE
-NAISSANCE
+HILAL
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 16 oct. 2007 (RO 2007 4769).
+(Sheikh)
+Musa
 
-PRÉNOM
+SHANT
 
-NOM
+Adam
+Yacub
+
+Adam Yacub Sharif,
+Adam Yacoub
+
+BADRI
+
+Gabril
+Abdul
+Kareem
+
+General Gibril Abdul
+Kareem Barey
 
 PASSEPORT/INFORMATIONS
 D’’IDENTIFICATION
 
-946.231.18
-Annexe5
-(art. 2, al. 1, et art. 4, al. 1)
+FONCTION/JUSTIFICATION
 
-National Movement for
-Reform and Development
-(NMRD) Field Commander.
-
-Sudanese Liberation Army
-(SLA) Commander.
-
-Paramount Chief of the Jalul
-Tribe in North Darfur.
-
-Major-General and Commander of the Western
-Military Region for the
-Sudanese Armed Forces
-(SAF).
+Major-General and Commander of the Western Military
+Region for the Sudanese
+Armed Forces (SAF).
 Elhassan held this position as
 Western Military Area
 Commander from November
 2004 (approx.) to early 2006.
+Paramount Chief of the Jalul
+Tribe in North Darfur.
 
-FONCTION/JUSTIFICATION
+Circa 1976
 
-Personnes physiques, entreprises et entités soumises aux mesures de coercition prévues aux art. 2 et 4
+Nouvelle teneur selon le ch. I de l’O du DEFR du 16 oct. 2007, en vigueur depuis le 23 oct. 2007 (RO 2007 4769).
 
-Commerce extérieur
+Sudanese Liberation Army
+(SLA) Commander.
+National Movement for
+Reform and Development
+(NMRD) Field Commander.
