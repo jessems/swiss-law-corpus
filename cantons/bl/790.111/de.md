@@ -3,51 +3,22 @@ jurisdiction: "BL"
 number: "790.111"
 title: "Verordnung über die kantonalen Naturschutzgebiete"
 lang: "de"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/14904/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/14906/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3541"
 format: "pdf"
 ---
 
-Erlasstitel
-
-Verordnung
-über die kantonalen Naturschutzgebiete
-
 1
 
-SGS-Nr.
-
 790.111
-
-GS-Nr.
-
-–
-Di
 
 Verordnung
 über die kantonalen Naturschutzgebiete
-
-Erlass-Datum
-
-12. März 2001
-
-In Kraft seit
-
-12. März 2001
-
-Inkrafttreten der
-letzten Änderung
-
-1. Oktober 2012
-
-790.111
-
 Vom 12. März 2001
 
 GS –
 
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Die detaillierten Bestimmungen zu den in der folgenden Liste aufgeführten
 Naturschutzgebieten werden nur in der Chronologischen Gesetzessammlung
 (GS) publiziert. In der online Version dieses Erlasses sind sie verlinkt.
@@ -69,15 +40,14 @@ GS 27.165 vom 18. September 1979
 Regierungsratsverordnung über den Naturschutzweiher Brunnmatt in Bubendorf
 GS 27.166 vom 18. September 1979
 Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil
-GS 27.460 vom 1. April 1980
-Regierungsratsverordnung über 2 Naturschutzgebiete in Buus
-
 90 - 1.1.2013
 
 2
 
 790.111
 
+GS 27.460 vom 1. April 1980
+Regierungsratsverordnung über 2 Naturschutzgebiete in Buus
 GS 27.658 vom 17. Februar 1981
 Regierungsratsverordnung über das Naturschutzgebiet Herzogenmatt in Binningen
 GS 30.746 vom 3. Dezember 1991
@@ -95,11 +65,25 @@ Verordnung über das Naturschutzgebiet "Schanz-W alten", Eptingen und Diegten
 GS 32.741 vom 14. Januar 1997
 Verordnung über das Naturschutzgebiet "Edlisberg-Meiersberg", Oberdorf und
 W aldenburg
+GS 32.805 vom 15. April 1997
+Verordnung über das Naturschutzgebiet "Wildenstein", Bubendorf
+GS 32.835 vom 27. Mai 1997
+Verordnung über das Naturschutzgebiet "Dürstelberg", Langenbruck
+GS 32.919 vom 9. September 1997
+Verordnung über das Naturschutzgebiet "Dübach", Rothenfluh
+GS 32.996 vom 2. Dezember 1997
+Verordnung über das Naturschutzgebiet "Oltme“, Liesberg
 
 3
 
 790.111
 
+GS 33.202 vom 16. Juni 1998
+Verordnung über das Naturschutzgebiet "Eichen“, Bretzwil
+GS 33.246 vom 15. September 1998
+Verordnung über das Naturschutzgebiet "Tenniker Fluh-Sangeten“, Tenniken
+GS 33.450 vom 8. Dezember 1998
+Verordnung über das Naturschutzgebiet "Stellihübel-Furtboden", Seltisberg
 GS 33.467 vom 15. Dezember 1998
 Verordnung über das Naturschutzgebiet "Dürrain", Muttenz
 GS 33.473 vom 15. Dezember 1998
@@ -109,7 +93,7 @@ Verordnung über das Naturschutzgebiet "W artenberg", Muttenz
 GS 33.480 vom 15. Dezember 1998
 Verordnung über das Naturschutzgebiet "Rütihard-Rothallen", Muttenz
 GS 33.558 vom 5. Januar 1999
-Verordnung über das Naturschutzgebiet "Richtiflue", W aldenburg und Oberdorf1
+Verordnung über das Naturschutzgebiet "Richtiflue", Waldenburg und Oberdorf1
 GS 33.562 vom 5. Januar 1999
 Verordnung über das Naturschutzgebiet "Esel", W aldenburg
 GS 33.569 vom 5. Januar 1999
@@ -117,43 +101,9 @@ Verordnung über das Naturschutzgebiet "Rehhag", W aldenburg, Oberdorf und
 Bennwil2
 GS 33.573 vom 5. Januar 1999
 Verordnung über das Naturschutzgebiet "Chapfflüeli", W aldenburg
-
-GS 32.805 vom 15. April 1997
-Verordnung über das Naturschutzgebiet "Wildenstein", Bubendorf
-
 GS 33.754 vom 17. August 1999
 Verordnung über das Naturschutzgebiet "W asserfalle - Roti Flue", Diegten und
 Eptingen
-
-GS 32.835 vom 27. Mai 1997
-Verordnung über das Naturschutzgebiet "Dürstelberg", Langenbruck
-
-GS 33.758 vom 17. August 1999
-Verordnung über das Naturschutzgebiet "Rutenrain", Diegten
-
-GS 32.919 vom 9. September 1997
-Verordnung über das Naturschutzgebiet "Dübach", Rothenfluh
-
-GS 33.761 vom 17. August 1999
-Verordnung über das Naturschutzgebiet "Ränggen", Diegten
-
-GS 32.996 vom 2. Dezember 1997
-Verordnung über das Naturschutzgebiet "Oltme“, Liesberg
-
-GS 33.768 vom 7. September 1999
-Verordnung über das Naturschutzgebiet "Rebhalde-Rehhag", Diepflingen und
-Gelterkinden
-
-GS 33.202 vom 16. Juni 1998
-Verordnung über das Naturschutzgebiet "Eichen“, Bretzwil
-
-GS 33.781 vom 21. September 1999
-Verordnung über das Naturschutzgebiet "Rüti", W ittinsburg
-
-GS 33.246 vom 15. September 1998
-Verordnung über das Naturschutzgebiet "Tenniker Fluh-Sangeten“, Tenniken
-GS 33.450 vom 8. Dezember 1998
-Verordnung über das Naturschutzgebiet "Stellihübel-Furtboden", Seltisberg
 
 1
 2
@@ -167,67 +117,38 @@ Fassung vom 12. Juni 2012 (GS 37.962), in Kraft seit 1. Juli 2012.
 
 790.111
 
+GS 33.758 vom 17. August 1999
+Verordnung über das Naturschutzgebiet "Rutenrain", Diegten
+GS 33.761 vom 17. August 1999
+Verordnung über das Naturschutzgebiet "Ränggen", Diegten
+GS 33.768 vom 7. September 1999
+Verordnung über das Naturschutzgebiet "Rebhalde-Rehhag", Diepflingen und
+Gelterkinden
+GS 33.781 vom 21. September 1999
+Verordnung über das Naturschutzgebiet "Rüti", W ittinsburg
+GS 33.922 vom 23. November 1999
+Verordnung über das Naturschutzgebiet "Chastelenflue", Arboldswil
+GS 33.1224 vom 9. Mai 2000
+Verordnung über das Naturschutzgebiet "Brocheni Flue", Waldenburg
+GS 33.1228 vom 9. Mai 2000
+Verordnung über das Naturschutzgebiet "Dürrenberg", W aldenburg
+GS 33.1236 vom 9. Mai 2000
+Verordnung über das Naturschutzgebiet "Oerlenberg", W aldenburg
+GS 33.1309 vom 8. August 2000
+Verordnung über das Naturschutzgebiet "Steingraben", Hemmiken
+GS 33.1313 vom 8. August 2000
+Verordnung über das Naturschutzgebiet "Meistelberg-Bohlberg", Liesberg
+GS 33.1321 vom 8. August 2000
+Verordnung über das Naturschutzgebiet "W isenberg", Häfelfingen
+GS 33.1325 vom 8. August 2000
+Verordnung über das Naturschutzgebiet "Teufleten", Häfelfingen
+GS 33.1417 vom 28. November 2000
+Verordnung über das Naturschutzgebiet "Schöntalfluh-Holznacht", Langenbruck
+
 5
 
 790.111
 
-GS 33.922 vom 23. November 1999
-Verordnung über das Naturschutzgebiet "Chastelenflue", Arboldswil
-
-GS 34.408 vom 15. Januar 2002
-Verordnung über das Naturschutzgebiet "Häxenblätz-Brangboden", Bretzwil
-
-GS 33.1224 vom 9. Mai 2000
-Verordnung über das Naturschutzgebiet "Brocheni Flue", Waldenburg
-
-GS 34.412 vom 15. Januar 2002
-Verordnung über das Naturschutzgebiet "Binzenberg-Schweini", Bretzwil
-
-GS 33.1228 vom 9. Mai 2000
-Verordnung über das Naturschutzgebiet "Dürrenberg", W aldenburg
-
-GS 34.416 vom 15. Januar 2002
-Verordnung über das Naturschutzgebiet "Balsberg", Bretzwil
-
-GS 33.1232 vom 9. Mai 2000
-Verordnung über das Naturschutzgebiet "Nünbrunnen", W aldenburg
-
-GS 34.420 vom 15. Januar 2002
-Verordnung über das Naturschutzgebiet "Ramstein-Aleten", Bretzwil und Lauwil
-
-GS 33.1236 vom 9. Mai 2000
-Verordnung über das Naturschutzgebiet "Oerlenberg", W aldenburg
-
-GS 34.424 vom 15. Januar 2002
-Verordnung über das Naturschutzgebiet "Riedberg-Stierenberg", Bretzwil
-
-GS 33.1309 vom 8. August 2000
-Verordnung über das Naturschutzgebiet "Steingraben", Hemmiken
-
-GS 34.428 vom 15. Januar 2002
-Verordnung über das Naturschutzgebiet "Ämmenegg-Ulmet", Bretzwil und Lauwil
-
-GS 33.1313 vom 8. August 2000
-Verordnung über das Naturschutzgebiet "Meistelberg-Bohlberg", Liesberg
-
-GS 34.593 vom 13. August 2002
-Verordnung über das Naturschutzgebiet "Grammel", Lausen
-
-GS 33.1321 vom 8. August 2000
-Verordnung über das Naturschutzgebiet "W isenberg", Häfelfingen
-
-GS 34.902 vom 9. Dezember 2002
-Verordnung über das Naturschutzgebiet "Widenhölzli", Gemeinde Reigoldswil
-
-GS 33.1325 vom 8. August 2000
-Verordnung über das Naturschutzgebiet "Teufleten", Häfelfingen
-
-GS 34.905 vom 9. Dezember 2002
-Verordnung über das Naturschutzgebiet "Rifenstein-Horniflue", Gemeinden
-Reigoldswil und Titterten
-
-GS 33.1417 vom 28. November 2000
-Verordnung über das Naturschutzgebiet "Schöntalfluh-Holznacht", Langenbruck
 GS 33.1441 vom 12. Dezember 2000
 Verordnung über das Naturschutzgebiet "Muniloch-Aletenfluh", Lauwil
 GS 33.1445 vom 12. Dezember 2000
@@ -238,7 +159,32 @@ GS 34.17 vom 23. Januar 2001
 Verordnung über das Naturschutzgebiet "W ischberg", Ormalingen und Rothenfluh
 GS 34.321 vom 16. Oktober 2001
 Verordnung über das Naturschutzgebiet "Zangenweidli", Gelterkinden
+GS 34.408 vom 15. Januar 2002
+Verordnung über das Naturschutzgebiet "Häxenblätz-Brangboden", Bretzwil
+GS 34.412 vom 15. Januar 2002
+Verordnung über das Naturschutzgebiet "Binzenberg-Schweini", Bretzwil
+GS 34.416 vom 15. Januar 2002
+Verordnung über das Naturschutzgebiet "Balsberg", Bretzwil
+GS 34.420 vom 15. Januar 2002
+Verordnung über das Naturschutzgebiet "Ramstein-Aleten", Bretzwil und Lauwil
+GS 34.424 vom 15. Januar 2002
+Verordnung über das Naturschutzgebiet "Riedberg-Stierenberg", Bretzwil
+GS 34.428 vom 15. Januar 2002
+Verordnung über das Naturschutzgebiet "Ämmenegg-Ulmet", Bretzwil und Lauwil
+GS 34.593 vom 13. August 2002
+Verordnung über das Naturschutzgebiet "Grammel", Lausen
+GS 34.902 vom 9. Dezember 2002
+Verordnung über das Naturschutzgebiet "Widenhölzli", Gemeinde Reigoldswil
 
+90 - 1.1.2013
+
+6
+
+790.111
+
+GS 34.905 vom 9. Dezember 2002
+Verordnung über das Naturschutzgebiet "Rifenstein-Horniflue", Gemeinden
+Reigoldswil und Titterten
 GS 34.909 vom 9. Dezember 2002
 Verordnung über das Naturschutzgebiet "Gillen", Reigoldswil
 GS 34.913 vom 9. Dezember 2002
@@ -252,43 +198,22 @@ GS 34.892 vom 25. März 2003
 Verordnung über das Naturschutzgebiet "Sonnenberg", Maisprach
 GS 34.896 vom 25. März 2003
 Verordnung über das Naturschutzgebiet "Allschwiler W ald", Allschwil
-90 - 1.1.2013
-
-6
-
-790.111
+GS 35.495 vom 15. März 2005
+Verordnung über das Naturschutzgebiet "Schleipfet", Gemeinde Oltingen
+GS 35.588 vom 5. Juli 2005
+Verordnung über das Naturschutzgebiet "Looch", Ramlinsburg
+GS 35.1016 vom 31. Oktober 2006
+Verordnung über das Naturschutzgebiet “Ermitage-Chilchholz”, Arlesheim
+GS 35.1031 vom 28. November 2006
+Verordnung über das Naturschutzgebiet "Chienberg", Böckten, Gelterkinden,
+Rickenbach, Sissach und Wintersingen
+GS 35.1036 vom 28. November 2006
+Verordnung über das Naturschutzgebiet "Farnsberg", Rickenbach und Ormalingen
 
 7
 
 790.111
 
-GS 35.495 vom 15. März 2005
-Verordnung über das Naturschutzgebiet "Schleipfet", Gemeinde Oltingen
-
-Verordnung über das Naturschutzgebiet "Dittinger W eide und Dittinger W ald",
-Dittingen
-
-GS 35.588 vom 5. Juli 2005
-Verordnung über das Naturschutzgebiet "Looch", Ramlinsburg
-
-GS 36.966 vom 10. März 2009
-Verordnung über das Naturschutzgebiet "Bogental-Gleitenberg", Lauwil
-
-GS 35.1016 vom 31. Oktober 2006
-Verordnung über das Naturschutzgebiet “Ermitage-Chilchholz”, Arlesheim
-
-GS 36.1133 vom 16. Juni 2009
-Verordnung über das Naturschutzgebiet "Neuligen", Anwil
-
-GS 35.1031 vom 28. November 2006
-Verordnung über das Naturschutzgebiet "Chienberg", Böckten, Gelterkinden,
-Rickenbach, Sissach und Wintersingen
-
-GS 36.1254 vom 24. November 2009
-Verordnung über das Naturschutzgebiet "Kleinfegg", Pfeffingen
-
-GS 35.1036 vom 28. November 2006
-Verordnung über das Naturschutzgebiet "Farnsberg", Rickenbach und Ormalingen
 GS 36.52 vom 20. März 2007
 Verordnung über das Naturschutzgebiet “Rumpel-Chlapfen”, Oltingen
 GS 36.436 vom 11. Dezember 2007
@@ -309,6 +234,19 @@ Verordnung über das Naturschutzgebiet "Allmetgraben", Buus
 GS 36.908 vom 20. Januar 2009
 Verordnung über das Naturschutzgebiet "Tannenboden-Allmet", Lampenberg
 GS 36.931 vom 27. Januar 2009
+Verordnung über das Naturschutzgebiet "Dittinger W eide und Dittinger W ald",
+Dittingen
+GS 36.966 vom 10. März 2009
+Verordnung über das Naturschutzgebiet "Bogental-Gleitenberg", Lauwil
+GS 36.1133 vom 16. Juni 2009
+Verordnung über das Naturschutzgebiet "Neuligen", Anwil
+GS 36.1254 vom 24. November 2009
+Verordnung über das Naturschutzgebiet "Kleinfegg", Pfeffingen
+90 - 1.1.2013
+
+8
+
+790.111
 
 GS 36.1260 vom 1. Dezember 2009
 Verordnung über das Naturschutzgebiet "Eital-Summerholden", Tecknau und
@@ -333,59 +271,25 @@ GS 37.423 vom 1. März 2011
 Verordnung über das Naturschutzgebiet "Löffelberg-Baanholz", Liesberg
 GS 37.428 vom 1. März 2011
 Verordnung über das Naturschutzgebiet "Falkeflue", Duggingen
-90 - 1.1.2013
-
-8
-
-790.111
-
-9
-
 GS 37.433 vom 1. März 2011
 Verordnung über das Naturschutzgebiet "Breiten", Läufelfingen
-
-GS 37.946 vom 12. Juni 2012
-Verordnung über das Naturschutzgebiet "Gugger", Niederdorf
-
 GS 37.441 vom 1. März 2011
 Verordnung über das Naturschutzgebiet "W asserfallen", Reigoldswil und W aldenburg
 
-GS 37.950 vom 12. Juni 2012
-Verordnung über das Naturschutzgebiet "Leisenberg", Oberdorf
-
-GS 37.581 vom 28. Juni 2011
-Verordnung über das Naturschutzgebiet "Gebstelli", Roggenburg
+9
 
 790.111
 
-GS 37.954 vom 12. Juni 2012
-Verordnung über das Naturschutzgebiet "Thommeten", Oberdorf
-
+GS 37.581 vom 28. Juni 2011
+Verordnung über das Naturschutzgebiet "Gebstelli", Roggenburg
 GS 37.585 vom 28. Juni 2011
 Verordnung über das Naturschutzgebiet "Berg", Roggenburg
-
-GS 37.958 vom 12. Juni 2012
-Verordnung über das Naturschutzgebiet "Dielenberg-Hangelimatt", Oberdorf und
-Niederdorf
-
 GS 37.589 vom 28. Juni 2011
 Verordnung über das Naturschutzgebiet "Chlini Asp", Roggenburg
-
-GS 37.1019 vom 21. August 2012
-Verordnung über das Naturschutzgebiet "Uf Geren", Laufen
-
 GS 37.593 vom 28. Juni 2011
 Verordnung über das Naturschutzgebiet "Ziegelei Oberwil", Oberwil
-
-GS 37.1023 vom 21. August 2012
-Verordnung über das Naturschutzgebiet "Mittler Stürmen", Laufen
-
 GS 37.728 vom 13. Dezember 2011
 Verordnung über das Naturschutzgebiet "Büttenenloch-Stapflen", Ettingen
-
-GS 37.1027 vom 21. August 2012
-Verordnung über das Naturschutzgebiet "Hüttenboden", Laufen
-
 GS 37.733 vom 13. Dezember 2011
 Verordnung über das Naturschutzgebiet "Amselfels", Ettingen
 GS 37.737 vom 13. Dezember 2011
@@ -402,4 +306,71 @@ GS 37.796 vom 20. Dezember 2011
 Verordnung über das Naturschutzgebiet "Forstweid", Röschenz
 GS 37.942 vom 12. Juni 2012
 Verordnung über das Naturschutzgebiet "Zwischenflüe", Niederdorf und Lampenberg
+
+90 - 1.1.2013
+
+10
+
+790.111
+
+GS 37.946 vom 12. Juni 2012
+Verordnung über das Naturschutzgebiet "Gugger", Niederdorf
+GS 37.950 vom 12. Juni 2012
+Verordnung über das Naturschutzgebiet "Leisenberg", Oberdorf
+GS 37.954 vom 12. Juni 2012
+Verordnung über das Naturschutzgebiet "Thommeten", Oberdorf
+GS 37.958 vom 12. Juni 2012
+Verordnung über das Naturschutzgebiet "Dielenberg-Hangelimatt", Oberdorf und
+Niederdorf
+GS 37.1019 vom 21. August 2012
+Verordnung über das Naturschutzgebiet "Uf Geren", Laufen
+GS 37.1023 vom 21. August 2012
+Verordnung über das Naturschutzgebiet "Mittler Stürmen", Laufen
+GS 37.1027 vom 21. August 2012
+Verordnung über das Naturschutzgebiet "Hüttenboden", Laufen
+GS 37.1122 vom 20. November 2012
+Verordnung über das Naturschutzgebiet "Schlossberg", Burg
+GS 37.1126 vom 20. November 2012
+Verordnung über das Naturschutzgebiet "Blüttenenchöpfli-Chaselboden", Burg
+GS 37.1201 vom 11. Dezember 2012
+Verordnung über das Naturschutzgebiet "Bilsteinflue-Nünbrunnen", Langenbruck
+und W aldenburg
+GS 37.1232 vom 18. Dezember 2012
+Verordnung über das Naturschutzgebiet "Bärelöcher", Laufen und Röschenz
+GS 37.1236 vom 18. Dezember 2012
+Verordnung über das Naturschutzgebiet "Strickhübel", Röschenz
+
+11
+
+790.111
+
+Erlasstitel
+
+Verordnung
+über die kantonalen Naturschutzgebiete
+
+SGS-Nr.
+
+790.111
+
+GS-Nr.
+
+–
+Di
+
+Erlass-Datum
+
+12. März 2001
+
+In Kraft seit
+
+12. März 2001
+
+Inkrafttreten der
+letzten Änderung
+
+1. Januar 2013
+
+> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
+
 90 - 1.1.2013
