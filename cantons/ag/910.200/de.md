@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.200"
 title: "Landwirtschaftsgesetz des Kantons Aargau"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/6018/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/6021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1584"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 910.200
 
 Landwirtschaftsgesetz des Kantons Aargau (LwG AG)
-Vom 13. Dezember 2011 (Stand 1. August 2012)
+Vom 13. Dezember 2011 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 178 des Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LwG) vom 29. April 1998 1) sowie auf § 51 Abs. 1 lit. a der Kantonsverfassung,
@@ -174,7 +174,7 @@ Landumlegungsverfahren
 Das landwirtschaftliche Landumlegungsverfahren richtet sich nach den Bestimmungen des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG)
 vom 19. Januar 1993 1).
 2
-In Abweichung von § 78 Abs. 2 BauG können Einspracheentscheide mit Beschwerde an die Landwirtschaftliche Rekurskommission weitergezogen werden.
+In Abweichung von § 78 Abs. 2 BauG können Einspracheentscheide mit Beschwerde an das Verwaltungsgericht weitergezogen werden. *
 
 1)
 
@@ -274,7 +274,7 @@ an den Gemeinderat zu richten.
 § 20
 b) Einleitungsbeschluss
 Gegen den Einleitungsbeschluss kann während einer Frist von 30 Tagen nach der
-Publikation oder innert 30 Tagen seit Zustellung bei der Landwirtschaftlichen Rekurskommission Beschwerde erhoben werden.
+Publikation oder innert 30 Tagen seit Zustellung beim Verwaltungsgericht Beschwerde erhoben werden. *
 1
 
 6
@@ -708,45 +708,31 @@ ein unrechtmässiger Zustand geschaffen, ordnet die zuständige Behörde dessen 
 Rechtsmittel
 1
 Gegen Verfügungen in Anwendung der Landwirtschaftsgesetzgebung kann innert
-30 Tagen seit Eröffnung bei der Landwirtschaftlichen Rekurskommission Beschwerde geführt werden.
+30 Tagen seit Eröffnung beim Verwaltungsgericht Beschwerde geführt werden. *
+1bis
+Mit der Beschwerde an das Verwaltungsgericht können unrichtige oder unvollständige Feststellungen des Sachverhalts und Rechtsverletzung geltend gemacht
+sowie die Handhabung des Ermessens gerügt werden. *
 2
 Im Übrigen gelten die Rechtsschutzbestimmungen der Lebensmittelgesetzgebung,
 soweit das dafür zuständige Departement mit dem Vollzug der Landwirtschaftsgesetzgebung betraut ist.
-§ 60
-Landwirtschaftliche Rekurskommission
-Der Grosse Rat wählt die Landwirtschaftliche Rekurskommission auf eine vierjährige Amtsdauer. Sie besteht aus einer Präsidentin oder einem Präsidenten, vier Mitgliedern und drei bis sechs Ersatzmitgliedern und verhandelt in folgender Besetzung:
-a)
-Präsidentin oder Präsident oder deren beziehungsweise dessen Stellvertretung
-als Vorsitzende beziehungsweise Vorsitzender,
-b)
-zwei oder vier Mitglieder, die von der Vorsitzenden beziehungsweise dem
-Vorsitzenden aus der Zahl der gewählten Mitglieder gemäss ihrer Eignung für
-den zur Beurteilung stehenden Fall bezeichnet werden.
-1
+§ 60 *
 
-15
-
-910.200
-2
-
-Für die Organisation und das Verfahren der Landwirtschaftlichen Rekurskommission sind die für das Verwaltungsgericht geltenden Vorschriften anwendbar, soweit
-keine anders lautende Regelung besteht.
-3
-Mit der Beschwerde an die Landwirtschaftliche Rekurskommission können unrichtige oder unvollständige Feststellungen des Sachverhalts und Rechtsverletzung geltend gemacht sowie die Handhabung des Ermessens gerügt werden.
-4
-Die Landwirtschaftliche Rekurskommission entscheidet als letzte kantonale gerichtliche Instanz.
+…
 
 10. Übergangs- und Schlussbestimmungen
 § 61
 Übergangsrecht
 1
 Für Verfahren, die im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits eingeleitet sind, gelten die Vorschriften des bisherigen Rechts.
+
+15
+
+910.200
 § 62
 Publikation und Inkrafttreten
+1
 Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
 nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
-1
 
 Aarau, 13. Dezember 2011
 
@@ -760,3 +746,83 @@ Ablauf der Referendumsfrist: 28. Juni 2012
 Inkrafttreten: 1. August 2012
 
 16
+
+910.200
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 11 Abs. 2
+§ 20 Abs. 1
+§ 59 Abs. 1
+§ 59 Abs. 1bis
+§ 60
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+
+AGS Fundstelle
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+
+17
+
+910.200
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 11 Abs. 2
+§ 20 Abs. 1
+§ 59 Abs. 1
+§ 59 Abs. 1bis
+§ 60
+
+18
+
+Beschluss
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+
+AGS Fundstelle
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
