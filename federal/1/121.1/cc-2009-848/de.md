@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/848"
 title: "Verordnung vom 4. Dezember 2009 über den Nachrichtendienst des Bundes (V-NDB)"
 short: "V-NDB"
 lang: "de"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20121101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 121.1
 
 (V-NDB)
-vom 4. Dezember 2009 (Stand am 1. November 2012)
+vom 4. Dezember 2009 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 2, 5a Absatz 1, 11 Absätze 1 und 6, 13a Absatz 3,
@@ -1336,14 +1336,6 @@ Gesuche, die nach Artikel 32 Absatz 1 der Verordnung vom 22. Oktober
 200823 über die Einreise und die Visumerteilung dem NDB zu unterbreiten
 sind.
 
-3.
-
-Eidgenössisches Departement des Innern
-
-3.1
-
-Bundesamt für Gesundheit:
-
 22
 23
 
@@ -1357,6 +1349,14 @@ SR 142.204
 
 Sicherheit der Eidgenossenschaft
 
+3.
+
+Eidgenössisches Departement des Innern
+
+3.1
+
+Bundesamt für Gesundheit:
+
 3.1.1
 
 Widerhandlungen gegen das Strahlenschutzgesetz vom 22. März 199124 mit
@@ -1369,8 +1369,9 @@ und chemische Substanzen;
 
 3.2
 
-Staatssekretariat für Bildung und Forschung: Meldungen über Kooperationsabkommen der Schweiz mit Drittstaaten im Bereich Bildung, Forschung und
-Entwicklung.
+Staatsekretariat für Bildung, Forschung und Innovation25: Meldungen über
+Kooperationsabkommen der Schweiz mit Drittstaaten im Bereich Bildung,
+Forschung und Entwicklung.
 
 4.
 
@@ -1388,12 +1389,12 @@ Bundesamt für Migration:
 4.2.1
 
 Einbürgerungsgesuche zur Stellungnahme nach Artikel 14 Buchstabe d des
-Bürgerrechtsgesetzes vom 29. September 195225;
+Bürgerrechtsgesetzes vom 29. September 195226;
 
 4.2.2
 
 Gesuche, die nach Artikel 32 Absatz 1 der Verordnung vom 22. Oktober
-200826 über die Einreise und die Visumerteilung dem NDB zu unterbreiten
+200827 über die Einreise und die Visumerteilung dem NDB zu unterbreiten
 sind;
 
 4.2.3
@@ -1406,7 +1407,7 @@ Länder- und Lageberichte sowie Länderbeurteilungen;
 
 4.2.5
 
-Asylgesuche zur Stellungnahme nach den Artikeln 53 und 73 des Asylgesetzes vom 26. Juni 199827; beschränkt auf vom NDB zu bezeichnende Herkunftsländer;
+Asylgesuche zur Stellungnahme nach den Artikeln 53 und 73 des Asylgesetzes vom 26. Juni 199828; beschränkt auf vom NDB zu bezeichnende Herkunftsländer;
 
 4.3
 
@@ -1417,7 +1418,7 @@ Bundesanwaltschaft:
 Mitteilung von Urteilen und Einstellungsbeschlüssen über Strafsachen,
 deren Verfolgung und Beurteilung der Bundesgerichtsbarkeit unterstehen
 oder die ihr in Anwendung der Mitteilungsverordnung vom 1. Dezember
-199928 mitgeteilt werden müssen, sofern sie den Aufgabenbereich des BWIS
+199929 mitgeteilt werden müssen, sofern sie den Aufgabenbereich des BWIS
 oder des ZNDG betreffen;
 
 4.3.2
@@ -1425,23 +1426,19 @@ oder des ZNDG betreffen;
 illegale Ein- und Ausfuhr sowie Transit von Gütern, die der Kriegsmaterial-,
 Atom- oder Güterkontrollgesetzgebung unterstellt sind;
 
-4.4
-
-Fedpol:
-
-4.4.1
-
-Erkenntnisse (Rapporte, Berichte, technische Berichte usw.) der Zentralstelle Waffen und der Zentralstelle Sprengstoff und Pyrotechnik zu Ereignissen mit extremistisch, politisch oder terroristisch motiviertem Hintergrund;
-
 24
 25
+
 26
 27
 28
+29
 
 20
 
 SR 814.50
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 SR 141.0
 SR 142.204
 SR 142.31
@@ -1451,6 +1448,14 @@ SR 142.31
 Nachrichtendienst des Bundes
 
 121.1
+
+4.4
+
+Fedpol:
+
+4.4.1
+
+Erkenntnisse (Rapporte, Berichte, technische Berichte usw.) der Zentralstelle Waffen und der Zentralstelle Sprengstoff und Pyrotechnik zu Ereignissen mit extremistisch, politisch oder terroristisch motiviertem Hintergrund;
 
 4.4.2
 
@@ -1521,22 +1526,21 @@ Abrüstungspolitik;
 5.1.3
 
 getroffene Massnahmen im Bereiche der ABC-Sicherheit;
-
-5.1.4
-
-Informationen und Erkenntnisse über Pandemien sowie in Umlauf gebrachte
-Krankheitserreger und chemische Substanzen;
-
 21
 
 121.1
 
 Sicherheit der Eidgenossenschaft
 
+5.1.4
+
+Informationen und Erkenntnisse über Pandemien sowie in Umlauf gebrachte
+Krankheitserreger und chemische Substanzen;
+
 5.1.5
 
 Erkenntnisse, die im Rahmen des Vollzugs der Verordnung vom 20. Januar
-199929 über die Personensicherheitsprüfungen gewonnen werden und für die
+199930 über die Personensicherheitsprüfungen gewonnen werden und für die
 innere und äussere Sicherheit der Schweiz bedeutsam sein können;
 
 5.1.6
@@ -1614,12 +1618,7 @@ Sicherstellungen von Material, das zu Propagandazwecken dienen kann und
 dessen Inhalt konkret und ernsthaft zur Gewalttätigkeit gegen Menschen
 oder Sachen aufruft;
 
-6.3
-
-Bundesamt für Informatik und Telekommunikation: Beeinträchtigung der
-Sicherheit von EDV-Systemen und -Datenbanken des Bundes durch Einwir-
-
-29
+30
 
 22
 
@@ -1629,10 +1628,14 @@ Nachrichtendienst des Bundes
 
 121.1
 
-kungen, bei denen ein terroristischer, nachrichtendienstlicher oder gewalttätig-extremistischer Bezug nicht ausgeschlossen werden kann.
+6.3
+
+Bundesamt für Informatik und Telekommunikation: Beeinträchtigung der
+Sicherheit von EDV-Systemen und -Datenbanken des Bundes durch Einwirkungen, bei denen ein terroristischer, nachrichtendienstlicher oder gewalttätig-extremistischer Bezug nicht ausgeschlossen werden kann.
+
 7.
 
-Eidgenössisches Volkswirtschaftsdepartement
+Eidgenössische Departement für Wirtschaft, Bildung und Forschung31
 
 7.1
 
@@ -1663,7 +1666,8 @@ sicherheitsrelevante Aspekte im Bereiche des Arbeitsmarktes;
 
 7.2
 
-Bundesamt für Berufsbildung und Technologie: Personalien der Sprengausweisinhaberinnen und -inhaber.
+Staatsekretariat für Bildung, Forschung und Innovation32: Personalien der
+Sprengausweisinhaberinnen und -inhaber.
 
 8.
 
@@ -1692,7 +1696,7 @@ Erkenntnisse und Berichte über die Bedrohungslage;
 
 8.2.2
 
-Widerhandlungen gegen das Strahlenschutzgesetz vom 22. März 199130 im
+Widerhandlungen gegen das Strahlenschutzgesetz vom 22. März 199133 im
 Bereich von Kernanlagen;
 
 8.2.3
@@ -1701,8 +1705,27 @@ Massnahmen im Bereiche der nuklearen Sicherheit;
 
 8.3
 
-Bundesamt für Umwelt: Störfälle gemäss Störfallverordnung vom
-27. Februar 199131 mit nationalem Gefährdungspotenzial.
+Bundesamt für Umwelt: Störfälle gemäss Störfallverordnung vom 27. Februar 199134 mit nationalem Gefährdungspotenzial.
+
+31
+
+32
+
+33
+34
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+SR 814.50
+SR 814.012
+
+23
+
+121.1
+
+Sicherheit der Eidgenossenschaft
 
 8a
 
@@ -1713,21 +1736,9 @@ Bundesanwaltschaft
 Mitteilung von Urteilen und Einstellungsbeschlüssen über Strafsachen,
 deren Verfolgung und Beurteilung der Bundesgerichtsbarkeit unterstehen
 oder die ihr in Anwendung der Mitteilungsverordnung vom 1. Dezember
-
-30
-31
-
-SR 814.50
-SR 814.012
-
-23
-
-121.1
-
-Sicherheit der Eidgenossenschaft
-
-199932 mitgeteilt werden müssen, sofern sie den Aufgabenbereich des BWIS
+199935 mitgeteilt werden müssen, sofern sie den Aufgabenbereich des BWIS
 oder des ZNDG betreffen;
+
 8a.2
 
 illegale Ein- und Ausfuhr sowie Transit von Gütern, die der Kriegsmaterial-,
@@ -1766,7 +1777,7 @@ Sicherstellungen von Material, das zu Propagandazwecken dienen kann und
 dessen Inhalt konkret und ernsthaft zur Gewalttätigkeit gegen Menschen
 oder Sachen aufruft.
 
-32
+35
 
 24
 
@@ -1777,13 +1788,13 @@ oder Sachen aufruft.
 
 Nachrichtendienst des Bundes
 
-Anhang 233
+Anhang 236
 (Art. 16 Abs. 2 und 17 Abs. 5)
 
 Mittel, Methoden und Schutzmassnahmen für Mitarbeiterinnen
 und Mitarbeiter des NDB
 
-33
+36
 
 Dieser Anhang und seine Änderungen werden in der AS nicht veröffentlicht.
 
@@ -1793,12 +1804,12 @@ Dieser Anhang und seine Änderungen werden in der AS nicht veröffentlicht.
 
 Sicherheit der Eidgenossenschaft
 
-Anhang 334
+Anhang 337
 (Art. 22 Abs. 1)
 
 Behörden und Amtsstellen, an welche Personendaten
 weitergegeben werden können
-Personendaten dürfen an die folgenden Behörden und Amtsstellen weitergegeben
+Personendaten können an die folgenden Behörden und Amtsstellen weitergegeben
 werden, zu den nachstehend aufgeführten Zwecken und unter den nachstehend
 aufgeführten Bedingungen:
 1.
@@ -1824,157 +1835,143 @@ Behörden der Kantone, die BWIS-Aufgaben erfüllen;
 schweizerische Strafverfolgungsbehörden: zur Verhütung und Verfolgung
 strafbarer Handlungen;
 
-5bis
-
-Bundeskanzlei
-
-5bis.1
-
-Fachstelle für Personensicherheitsprüfungen: für die Durchführung von
-Personensicherheitsprüfungen;
-
 6.
+
+Bundeskanzlei: Fachstelle für Personensicherheitsprüfungen: für die Durchführung von Personensicherheitsprüfungen;
+
+7.
 
 Eidgenössisches Departement für auswärtige Angelegenheiten:
 
-6.1
+7.1
 
 für die Beurteilung der Akkreditierungsgesuche oder Anwesenheitsrechte
-von Angehörigen ausländischer Staaten oder internationalen Organisationen;
+von Angehörigen ausländischer Staaten oder internationaler Organisationen;
 
-6.2
+7.2
 
 für die Wahrung völkerrechtlicher Schutzpflichten;
 
-6.3
+7.3
 
 im Rahmen seiner Mitwirkungsrechte auf dem Gebiet des Aussenwirtschaftsrechts;
 
-6.4
+7.4
 
 im Hinblick auf ein gerichtspolizeiliches Ermittlungs- oder Ermächtigungsverfahren sowie zur Durchführung solcher Verfahren;
 
-6.5
+7.5
 
-zur Feststellung und Beurteilung sicherheitsrelevanter Vorgänge, welche
+zur Feststellung und Beurteilung sicherheitsrelevanter Vorgänge, die
 schweizerische Vertretungen im Ausland betreffen;
 
-6.6
+7.6
 
 für die Beurteilung der Bedrohungslage und der sicherheitspolitischen
 Interessen der Schweiz;
 
-6.7
+7.7
 
 zur Umfeldabklärung von Entwicklungs- und Förderprogrammen sowie
 aussenpolitischen Initiativen;
 
-34
+37
 
 26
 
-Bereinigt gemäss Anhang 3 Ziff. 1 der V vom 4. März 2011 über die Personensicherheitsprüfungen, in Kraft seit 1. April 2011 (AS 2011 1031).
+Fassung gemäss Anhang Ziff. 1 der V vom 7. Nov. 2012 über den ausserprozessualen
+Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
 
 Nachrichtendienst des Bundes
 
 121.1
 
-7.
+8.
 
 Eidgenössisches Departement des Innern, Bundesamt für Gesundheit: im
 Zusammenhang mit dem Vollzug der Strahlenschutz-, der Gift-, der Epidemien- und der Betäubungsmittelgesetzgebung;
 
-8.
+9.
 
 Eidgenössisches Justiz- und Polizeidepartement:
 
-8.1
+9.1
 
 Bundesamt für Justiz: für die Behandlung von Ersuchen im Bereich der
 internationalen Rechtshilfe in Strafsachen;
 
-8.2
+9.2
 
 Bundesamt für Migration:
 
-8.2.1
+9.2.1
 
 zur Behandlung von Einbürgerungsgesuchen;
 
-8.2.2
+9.2.2
 
 für Massnahmen gegenüber Ausländerinnen und Ausländern, insbesondere
 zu deren Fernhaltung;
 
-8.2.3
+9.2.3
 
 zur Beurteilung von Asylgesuchen;
 
-8.2.4
+9.2.4
 
 zur Beurteilung der Lage in den Migrationsorten;
 
-8.3
+9.3
 
 Fedpol:
 
-8.3.1
+9.3.1
 
 zur Vorbereitung oder Durchführung gerichtspolizeilicher Verfahren;
 
-8.3.2
+9.3.2
 
 zur Bearbeitung von Aufgaben nach dem Bundesgesetz vom 7. Oktober
-199435 über kriminalpolizeiliche Zentralstellen des Bundes;
+199438 über kriminalpolizeiliche Zentralstellen des Bundes;
 
-8.3.3
+9.3.3
 
 im Rahmen einer internationalen Strafsache (INTERPOL);
 
-8.3.4
+9.3.4
 
 für die Behandlung polizeilicher Rechtshilfeersuchen;
 
-8.3.5
+9.3.5
 
 zur Aufnahme ins RIPOL;
 
-8.3.6
+9.3.6
 
 für die Sicherheit von Magistratinnen und Magistraten und gefährdeten
 Personen des Bundes;
 
-8.3.7
+9.3.7
 
 für die Wahrung völkerrechtlicher Schutzpflichten,
 
-8.3.8
+9.3.8
 
 zum Schutz schweizerischer Vertretungen im Ausland;
 
-8.3.9
+9.3.9
 
 zur Durchführung von Objekt-, Informations- und Wertschutzmassnahmen
 im In- und Ausland;
 
-8.3.10 der Zentralstelle Waffen und der Zentralstelle Sprengstoff und Pyrotechnik
+9.3.10 der Zentralstelle Waffen und der Zentralstelle Sprengstoff und Pyrotechnik
 zur Erfüllung ihrer gesetzlichen Aufgaben;
-8.3.11 zur Aussprechung von Fernhaltemassnahmen und Ausweisungen;
-8.3.12 zur Beschlagnahme von Propagandamaterial;
-9.
+9.3.11 zur Aussprechung von Fernhaltemassnahmen und Ausweisungen;
+9.3.12 zur Beschlagnahme von Propagandamaterial;
+9.3.13 für die Sicherheit von Personen im Zeugenschutzprogramm sowie von deren
+nahestehenden Angehörigen;
 
-Eidgenössisches Departement für Verteidigung Bevölkerungsschutz und
-Sport:
-
-9.1
-
-die Stäbe der Armee:
-
-9.1.1
-
-im Zusammenhang mit der Beurteilung der Bedrohungslage und sicherheitspolitisch bedeutsamer Informationen über das Ausland sowie im Zusammenhang mit den Einsatzgebieten der Armee im Ausland;
-
-35
+38
 
 SR 360
 
@@ -1984,165 +1981,155 @@ SR 360
 
 Sicherheit der Eidgenossenschaft
 
-9.1.2
-
-im Zusammenhang mit Assistenzdiensten im In- und Ausland;
-
-9.1.3
-
-zur Beurteilung von in Umlauf gebrachten Krankheitserregern und chemischen Substanzen;
-
-9.1.4
-
-zur Beurteilung der Sicherheit von EDV-Systemen und -Datenbanken des
-Bundes durch Einwirkungen, bei denen ein terroristischer, nachrichtendienstlicher oder gewalttätig-extremistischer Bezug nicht ausgeschlossen
-werden kann;
-
-9.2
-
-Generalsekretariat: für die Beurteilung der Bedrohungslage und die sicherheitspolitischen Interessen der Schweiz;
-
-9.3
-
-Organe für militärische Sicherheit:
-
-9.3.1
-
-zur Beurteilung der militärischen Sicherheitslage;
-
-9.3.2
-
-zum Schutz militärischer Informationen und Objekte;
-
-9.3.3
-
-zur Erfüllung kriminal- und sicherheitspolizeilicher Aufgaben im Armeebereich;
-
-9.3.4
-
-wenn die Angehörigen des Dienstes zu Aktivdienst aufgeboten sind: zudem
-zur präventiven Sicherung der Armee vor Spionage, Sabotage und anderen
-rechtswidrigen Handlungen, zur Beschaffung von Nachrichten sowie zum
-Schutz der Mitglieder des Bundesrates, der Bundeskanzlerin oder des Bundeskanzlers und weiterer Personen;
-
-9.4
-
-Bundesamt für Bevölkerungsschutz:
-
-9.4.1
-
-die Nationale Alarmzentrale im Hinblick auf Beschaffung, Analyse und
-Verbreitung von Informationen nach der Verordnung vom 17. Oktober
-200736 über die Nationale Alarmzentrale;
-
-9.4.2
-
-das Labor Spiez im Zusammenhang mit Informationen und Erkenntnissen
-zur ABC-Sicherheit;
-
-9.5
-
-Fachstelle für Personensicherheitsprüfungen: für die Durchführung von
-Personensicherheitsprüfungen;
-
 10.
 
-Eidgenössisches Finanzdepartement:
+Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und
+Sport:
 
 10.1
 
-Eidgenössische Finanzverwaltung:
+Stäbe der Armee:
 
-10.1.1 im Rahmen der Beurteilung von Finanz- und Wirtschaftsfragen sowie der
-Finanzkriminalität;
-10.1.2 zur Vorbereitung oder Durchführung eines gerichtspolizeilichen Ermittlungsverfahrens;
+10.1.1 im Zusammenhang mit der Beurteilung der Bedrohungslage und sicherheitspolitisch bedeutsamer Informationen über das Ausland sowie im Zusammenhang mit den Einsatzgebieten der Armee im Ausland;
+10.1.2 im Zusammenhang mit Assistenzdiensten im In- und Ausland;
+10.1.3 zur Beurteilung von in Umlauf gebrachten Krankheitserregern und chemischen Substanzen;
+10.1.4 zur Beurteilung der Sicherheit von EDV-Systemen und -Datenbanken des
+Bundes gegen Einwirkungen, bei denen ein terroristischer, nachrichtendienstlicher oder gewalttätig-extremistischer Bezug nicht ausgeschlossen
+werden kann;
 10.2
 
-Grenzwacht- und Zollorgane:
+Generalsekretariat: für die Beurteilung der Bedrohungslage und für die
+sicherheitspolitischen Interessen der Schweiz;
 
-10.2.1 zur Feststellung des Aufenthalts von Personen:
-10.2.2 zur Durchführung grenzpolizeilicher und zolldienstlicher Kontrollen sowie
-von Verwaltungsstrafverfahren;
-36
+10.3
+
+Organe für militärische Sicherheit:
+
+10.3.1 zur Beurteilung der militärischen Sicherheitslage;
+10.3.2 zum Schutz militärischer Informationen und Objekte;
+10.3.3 zur Erfüllung kriminal- und sicherheitspolizeilicher Aufgaben im Armeebereich;
+10.3.4 wenn die Angehörigen des Dienstes zu Aktivdienst aufgeboten sind: zudem
+zur präventiven Sicherung der Armee vor Spionage, Sabotage und anderen
+rechtswidrigen Handlungen, zur Beschaffung von Nachrichten sowie zum
+Schutz der Mitglieder des Bundesrates, der Bundeskanzlerin oder des Bundeskanzlers und weiterer Personen;
+10.4
+
+Bundesamt für Bevölkerungsschutz:
+
+10.4.1 Nationale Alarmzentrale im Hinblick auf Beschaffung, Analyse und
+Verbreitung von Informationen nach der Verordnung vom 17. Oktober
+200739 über die Nationale Alarmzentrale;
+10.4.2 Labor Spiez im Zusammenhang mit Informationen und Erkenntnissen zur
+ABC-Sicherheit;
+10.5
+
+39
 
 28
+
+Fachstelle für Personensicherheitsprüfungen: für die Durchführung von
+Personensicherheitsprüfungen;
 
 SR 520.18
 
 Nachrichtendienst des Bundes
 
-121.1
-
-10.3
-
-Bundesamt für Informatik und Telekommunikation: zur Beurteilung der
-Sicherheit von EDV-Systemen und -Datenbanken des Bundes durch Einwirkungen, bei denen ein terroristischer, nachrichtendienstlicher oder gewalttätig-extremistischer Bezug nicht ausgeschlossen werden kann;
-
 11.
 
-Eidgenössisches Volkswirtschaftsdepartement:
+Eidgenössisches Finanzdepartement:
 
 11.1
 
+Eidgenössische Finanzverwaltung:
+
+121.1
+
+11.1.1 im Rahmen der Beurteilung von Finanz- und Wirtschaftsfragen sowie der
+Finanzkriminalität;
+11.1.2 zur Vorbereitung oder Durchführung eines gerichtspolizeilichen Ermittlungsverfahrens;
+11.2
+
+Grenzwacht- und Zollorgane:
+
+11.2.1 zur Feststellung des Aufenthalts von Personen:
+11.2.2 zur Durchführung grenzpolizeilicher und zolldienstlicher Kontrollen sowie
+von Verwaltungsstrafverfahren;
+11.3
+
+Bundesamt für Informatik und Telekommunikation: zur Beurteilung der
+Sicherheit von EDV-Systemen und -Datenbanken des Bundes gegen Einwirkungen, bei denen ein terroristischer, nachrichtendienstlicher oder gewalttätig-extremistischer Bezug nicht ausgeschlossen werden kann;
+
+12.
+
+Eidgenössisches Volkswirtschaftsdepartement:
+
+12.1
+
 Staatssekretariat für Wirtschaft (SECO):
 
-11.1.1 zum Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 199637 und des
-Güterkontrollgesetzes vom 13. Dezember 199638;
-11.1.2 zur Ergreifung von Massnahmen auf dem Gebiet des Aussenwirtschaftsrechts;
-11.1.3 zur Vorbereitung oder Durchführung eines gerichtspolizeilichen Ermittlungsverfahrens;
-11.1.4 für die Beurteilung der wirtschaftlichen und wirtschaftspolitischen Lage in
+12.1.1 zum Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 199640 und des
+Güterkontrollgesetzes vom 13. Dezember 199641;
+12.1.2 zur Ergreifung von Massnahmen auf dem Gebiet des Aussenwirtschaftsrechts;
+12.1.3 zur Vorbereitung oder Durchführung eines gerichtspolizeilichen Ermittlungsverfahrens;
+12.1.4 für die Beurteilung der wirtschaftlichen und wirtschaftspolitischen Lage in
 den Interessensgebieten der Schweiz;
-11.2
+12.2
 
 Bundesamt für Berufsbildung und Technologie: für die Erteilung von
 Sprengausweisen;
 
-11.3
+12.3
 
 Bundesrat für Landwirtschaft und Bundesamt für Veterinärwesen: im Zusammenhang mit dem Vollzug der Strahlenschutz- und der Umweltschutzgesetzgebung;
 
-12.
+13.
 
 Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation:
 
-12.1
+13.1
 
 Bundesamt für Zivilluftfahrt, Bundesamt für Kommunikation und Schweizerische Bundesbahnen: für sicherheitspolizeiliche Massnahmen;
 
-12.2
-
-Bundesamt für Energie:
-
-12.2.1 im Zusammenhang mit dem Vollzug der Atom- und der Strahlenschutzgesetzgebung;
-12.2.2 im Rahmen seiner Mitwirkungsrechte auf dem Gebiet des Aussenwirtschaftsrechts;
-12.3
-
-Eidgenössisches Nuklearsicherheitsinspektorat: im Zusammenhang mit dem
-Vollzug der Aufgaben gemäss Artikel 2 Absatz 1 des Bundesgesetzes vom
-22. Juni 200739 über das Eidgenössische Nuklearsicherheitsinspektorat;
-
-12.4
-
-Bundesamt für Umwelt: im Zusammenhang mit dem Vollzug der Strahlenschutz- und der Umweltschutzgesetzgebung;
-
-12.5
-
-betroffene Amtsstelle, wenn es zu deren Sicherheit notwendig ist.
-
-37
-38
-39
+40
+41
 
 SR 514.51
 SR 946.202
-SR 732.2
 
 29
 
 121.1
+13.2
 
 Sicherheit der Eidgenossenschaft
 
+Bundesamt für Energie:
+
+13.2.1 im Zusammenhang mit dem Vollzug der Atom- und der Strahlenschutzgesetzgebung;
+13.2.2 im Rahmen seiner Mitwirkungsrechte auf dem Gebiet des Aussenwirtschaftsrechts;
+13.3
+
+Eidgenössisches Nuklearsicherheitsinspektorat: im Zusammenhang mit dem
+Vollzug der Aufgaben gemäss Artikel 2 Absatz 1 des Bundesgesetzes vom
+22. Juni 200742 über das Eidgenössische Nuklearsicherheitsinspektorat;
+
+13.4
+
+Bundesamt für Umwelt: im Zusammenhang mit dem Vollzug der Strahlenschutz- und der Umweltschutzgesetzgebung;
+
+13.5
+
+betroffene Amtsstelle, wenn es zu deren Sicherheit notwendig ist.
+
+42
+
+30
+
+SR 732.2
+
+Nachrichtendienst des Bundes
+
+121.1
 Anhang 4
 (Art. 36)
 
@@ -2151,22 +2138,20 @@ I
 Die folgenden Verordnungen werden aufgehoben:
 a.
 
-Verordnung vom 27. Juni 200140 über Massnahmen zur Wahrung der inneren Sicherheit;
+Verordnung vom 27. Juni 200143 über Massnahmen zur Wahrung der inneren Sicherheit;
 
 b.
 
-Nachrichtendienstverordnung VBS vom 26. September 200341.
+Nachrichtendienstverordnung VBS vom 26. September 200344.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…42
+…45
 
-40
+43
 
-41
-42
-
-30
+44
+45
 
 [AS 2001 1829, 2003 3971 Art. 20, 2004 4813 Anhang Ziff. 1, 2005 5601, 2006 919
 3711, 2008 4943 Ziff. I 1 5441 Art. 56 5747 Anhang Ziff. I 6305 Anhang Ziff. 2,
@@ -2174,17 +2159,21 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [AS 2003 4001, 2007 4307]
 Die Änderungen können unter AS 2009 6937 konsultiert werden.
 
+31
+
 121.1
 
-Nachrichtendienst des Bundes
+Sicherheit der Eidgenossenschaft
 
-Anhang 543
+Anhang 546
 (Art. 4 Abs. 3)
 Folgende Organisationen öffentlichen und privaten Rechts sind verpflichtet, dem
 NDB im Rahmen der besonderen Auskunftspflicht der Behörden Auskünfte zu
 erteilen:
 
-43
+46
+
+32
 
 1.
 
@@ -2217,11 +2206,3 @@ Schweizerische Erhebungsstelle für Radio- und Fernsehempfangsgebühren
 
 Eingefügt durch Ziff. II der V vom 15. Juni 2012, in Kraft seit 16. Juli 2012
 (AS 2012 3767).
-
-31
-
-121.1
-
-32
-
-Sicherheit der Eidgenossenschaft
