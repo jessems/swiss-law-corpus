@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/122918/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/122929/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -82,20 +82,186 @@ fédéral.
 Art. 4
 Existence, territoire et biens
 1 L'existence, le territoire et les biens des communes sont garantis.
-2 La commission compétente du Grand Conseil peut, par voie d'arrêté, créer une commune, la supprimer
+2 Le Conseil-exécutif peut, par voie d'arrêté, créer une commune, la supprimer ou en modifier le territoire.
 
-ou en modifier le territoire. Le droit d'évocation du Grand Conseil est réservé. Les communes concernées
-doivent être entendues. [Teneur du 23. 6. 2004]
-3 La suppression ou la modification du territoire d'une commune nécessitent son accord.
+Les communes concernées sont entendues au préalable. [Teneur du 23. 9. 2012]
+3 Le Grand Conseil tranche si le Conseil-exécutif n'approuve pas la création, la suppression ou la
 
-4 Le canton encourage la fusion de communes. Il peut en particulier y consacrer des ressources
+modification du territoire d'une commune. [Teneur du 23. 9. 2012]
+
+4 La suppression d'une commune ou la modification de son territoire requiert son approbation. La
+
+compétence d'ordonner une fusion de communes conférée au Grand Conseil à l'article 4i est réservée.
+[Teneur du 23. 9. 2012]
+
+Art. 4a [Teneur du 23. 9. 2012]
+Adaptation de la législation suite à la suppression ou à la modification du territoire de communes [Teneur
+du 23. 9. 2012]
+
+Le Conseil-exécutif est habilité à procéder aux adaptations formelles et rédactionnelles de lois, de décrets
+et d'arrêtés du Grand Conseil rendues nécessaires suite à la création, à la suppression, à la modification
+du territoire ou à la fusion de communes. La compétence du Grand Conseil est réservée concernant les
+adaptations dépassant ce cadre.
+1a. Fusion de communes [Introduit le 23. 9. 2012]
+Art. 4b [Introduit le 23. 9. 2012]
+Encouragement des fusions de communes
+1 Le canton encourage la fusion de communes. Il peut en particulier y consacrer des ressources
 
 financières.
-Art. 4a [Introduit le 24. 3. 2010]
-Adaptation de la législation suite à des fusions de communes
-Le Conseil-exécutif est habilité à procéder aux adaptations formelles et rédactionnelles de lois, de décrets
-et d'arrêtés du Grand Conseil rendues nécessaires par suite d'une fusion de communes. La compétence
-du Grand Conseil reste réservée concernant les adaptations dépassant ce cadre.
+2 Le service compétent de la Direction de la justice, des affaires communales et des affaires
+
+ecclésiastiques
+a
+
+soutient et conseille les communes qui souhaitent fusionner;
+
+b
+
+peut proposer des fusions de communes;
+
+c
+
+procède si nécessaire à des études en vue d'une fusion de communes.
+
+Art. 4c [Introduit le 23. 9. 2012]
+Types de fusions de communes
+1 Les communes de même type peuvent fusionner de deux façons:
+
+a
+
+une commune reprend une ou plusieurs autres communes (fusion par absorption);
+
+b
+
+deux communes ou plus se réunissent pour créer une nouvelle commune (fusion par
+combinaison).
+
+2 Les fusions de communes municipales et de communes mixtes sont admissibles.
+
+Art. 4d [Introduit le 23. 9. 2012]
+Effets de la fusion
+1 Suite à la fusion, les communes qui sont reprises par une autre ou qui se sont regroupées en une
+
+nouvelle commune sont supprimées.
+2 La commune agrandie ou la commune créée suite à la fusion (nouvelle commune) assure la succession
+
+juridique des communes supprimées et reprend leurs droits et leurs obligations tels qu'ils existaient avant
+la fusion (succession universelle). Les conventions ayant une autre teneur conclues avec des tiers sont
+réservées.
+Art. 4e [Introduit le 23. 9. 2012]
+Contrat de fusion
+1 Le corps électoral des communes concernées se prononce sur la fusion dans le cadre d'une votation sur
+
+le contrat de fusion.
+2 Le contrat de fusion contient les dispositions nécessaires à la mise en œuvre de la fusion. Il prévoit,
+
+notamment,
+a
+
+la date de la fusion,
+
+b
+
+le nom et les frontières de la nouvelle commune,
+
+c
+
+les grandes lignes de l'organisation de la nouvelle commune,
+
+d
+
+la prise de décision sur le premier budget de la nouvelle commune,
+
+e
+
+la prise de décision sur un éventuel règlement de fusion (art. 4f).
+
+3 En cas de fusion par combinaison, il règle en outre
+
+a
+
+la prise de décision sur le règlement d'organisation destiné à la nouvelle commune,
+
+b
+
+la constitution des organes de la nouvelle commune.
+
+Art. 4f [Introduit le 23. 9. 2012]
+Règlement de fusion
+L'éventuel maintien de la validité d'actes législatifs, de dispositions et de plans des communes
+supprimées doit être prévu dans un règlement de fusion.
+Art. 4g [Introduit le 23. 9. 2012]
+Règlement d'organisation
+1 En cas de fusion par combinaison, il convient d'arrêter le règlement d'organisation de la nouvelle
+
+commune avant la fusion.
+2 Si aucun règlement d'organisation de la nouvelle commune n'a été approuvé avant la fusion, le Conseil-
+
+exécutif en édicte un à titre supplétif.
+Art. 4h [Introduit le 23. 9. 2012]
+Approbation de fusions volontaires de communes
+1 Le Conseil-exécutif est compétent pour approuver les fusions de communes adoptées par les
+
+communes concernées (fusions volontaires).
+2 Il donne son approbation lorsque la fusion est conforme au droit et qu'aucun intérêt cantonal
+
+prépondérant ne s'y oppose. Il statue en qualité de dernière instance cantonale.
+3 Si le Conseil-exécutif n'approuve pas une fusion volontaire de communes, le Grand Conseil se prononce
+
+sur l'approbation. Les communes concernées sont entendues au préalable.
+Art. 4i [Introduit le 23. 9. 2012]
+Fusions de communes ordonnées par le Grand Conseil
+1. Conditions
+1 Sur proposition du Conseil-exécutif, le Grand Conseil peut ordonner une fusion de communes contre
+
+leur volonté lorsqu'une commune n'est plus en mesure d'accomplir durablement de manière autonome les
+tâches qui lui incombent parce qu'elle
+a
+
+présente un découvert du bilan de manière répétée et qu'aucune possibilité d'assainissement
+n'est envisageable à moyen terme;
+
+b
+
+ne peut plus garantir la capacité d'agir de ses organes suite à la vacance durable de fonctions ou
+de postes administratifs importants, ou
+
+c
+
+ne répond pas pendant une durée prolongée aux dispositions prévues par la Confédération, le
+canton ou les Eglises nationales pour l'exécution de tâches communales importantes.
+
+2 En ordonnant une fusion de communes au sens de l'alinéa 1, le Grand Conseil tient compte notamment
+
+des conditions géographiques, historiques, culturelles, économiques et financières, ainsi que des
+coopérations mises en place par les communes concernées.
+3 Sur proposition du Conseil-exécutif, il peut ordonner la fusion de plus de deux communes contre leur
+
+volonté lorsque la majorité des communes concernées et du corps électoral a approuvé la fusion lors
+d'une votation.
+4 Les communes concernées ainsi que les milieux désignés dans la législation spéciale doivent être
+
+entendus au préalable.
+Art. 4k [Introduit le 23. 9. 2012]
+2. Forme
+1 L'arrêté du Grand Conseil ordonnant une fusion de communes est soumis à la votation populaire
+
+facultative.
+2 Le Conseil-exécutif arrête les dispositions requises pour l'organisation de la nouvelle commune dans
+
+une ordonnance à durée de validité limitée.
+Art. 4l [Introduit le 23. 9. 2012]
+3. Contribution exceptionnelle
+1 Lorsqu'il ordonne une fusion conformément à l'article 4i, le Grand Conseil peut octroyer une contribution
+
+exceptionnelle à la nouvelle commune afin d'atténuer les charges financières supplémentaires.
+2 Pour l'octroi d'une contribution exceptionnelle, les compétences en matière d'autorisation de dépenses
+
+du peuple sont déléguées au Grand Conseil.
+3 L'éventuelle contribution exceptionnelle est octroyée en plus de l'aide financière au sens de la loi du 25
+
+novembre 2004 sur l'encouragement des fusions de communes (loi sur les fusions de communes, LFCo)
+[RSB 170.12] et est portée à la charge du compte de fonctionnement.
 2. Coopération intercommunale
 Art. 5
 Principe du libre choix
@@ -237,7 +403,6 @@ dans le règlement d'organisation.
 3 Il doit être déposé dans les 30 jours suivant la publication de la décision de l'organe communal, à moins
 
 que le règlement d'organisation ne prévoie un délai plus long.
-
 Art. 15
 Initiative 1. Conditions
 1 Un dixième du corps électoral ou une proportion inférieure fixée dans le règlement d'organisation peut
@@ -289,11 +454,11 @@ conditions que pour les votations cantonales.
 2 Les prescriptions cantonales relatives aux bureaux électoraux sont applicables par analogie.
 
 Art. 22a [Introduit le 31. 3. 2009]
+
 Vote électronique
 1 Les communes peuvent introduire le vote électronique pour les votations et élections aux urnes dès que
 
 la possibilité en est offerte au niveau cantonal et que les conditions techniques et organisationnelles sont
-
 réunies.
 2 La volonté des électeurs et électrices doit pouvoir être correctement établie et le secret du vote doit être
 
@@ -321,13 +486,13 @@ la modification de la quotité d'impôt,
 
 e
 
-l'introduction d'une procédure concernant la création ou la suppression d'une commune, ou la
-modification de son territoire,
+l'introduction d'une procédure concernant la création, la suppression, la modification du territoire
+ou la fusion de communes, et [Teneur du 23. 9. 2012]
 
 f
 
-le préavis de la commune prévu à l'article 4; les simples rectifications de frontières relèvent de la
-compétence du conseil communal.
+le préavis de la commune prévu aux articles 4 et 4i, les simples rectifications de frontières
+relevant de la compétence du conseil communal. [Teneur du 23. 9. 2012]
 
 2 Dans les communes dotées d'un parlement, ce dernier élit les membres des organes de vérification des
 
@@ -362,9 +527,9 @@ Le règlement d'organisation fixe les conditions auxquelles la commune peut acco
 individuels ou à des délégations du conseil communal le pouvoir de décider de manière autonome sur des
 affaires ou dans des domaines déterminés.
 3.5 Commissions
+
 Art. 28
 Commissions permanentes
-
 1 Les communes fixent dans un acte législatif les tâches, les compétences et l'organisation des
 
 commissions permanentes, pour autant qu'il n'existe pas de prescriptions supérieures en la matière.
@@ -510,11 +675,11 @@ Art. 38
 Principe
 Les minorités sont prises en considération lors de l'élection d'organes communaux au scrutin majoritaire.
 Art. 39
+
 Champ d'application
 1 La protection des minorités vaut pour l'élection au scrutin majoritaire du parlement communal, du conseil
 
 communal et des commissions.
-
 2 La protection des minorités ne s'applique pas
 
 a
@@ -595,7 +760,6 @@ correspond au nombre d'électeurs et d'électrices participant à l'élection.
 3 Si le résultat du calcul est situé entre
 
 la minorité a droit à
-
 1,40 et 2,80
 
 1 siège
@@ -656,16 +820,18 @@ Obligation de se récuser
 1 Quiconque possède un intérêt personnel direct dans une affaire a l'obligation de se récuser lorsqu'elle
 
 est traitée.
-2 Ont également l’obligation de se récuser ceux qui sont liés à une personne dont l’intérêt personnel direct
+2 A également l'obligation de se récuser quiconque est lié à une personne dont l'intérêt personnel direct
 
-dans une affaire est touché [Alinéa 2 selon teneur du 8. 9. 2005]
+dans une affaire est touché [Alinéa 2 selon teneur du 28. 3. 2012]
 a
 
-au sens de l’article 37, alinéa 1 ou
+du fait qu'il est son parent ou allié en ligne directe, ou jusqu'au troisième degré en ligne
+collatérale, qu'il lui est uni par mariage ou partenariat enregistré, ou qu'il mène de fait une vie de
+couple avec elle;
 
 b
 
-par leur mandat de représentants légaux, statutaires ou contractuels.
+par son mandat de représentant légal, statutaire ou contractuel.
 
 3 Il n'y a pas d'obligation de se récuser
 
@@ -682,6 +848,7 @@ c
 au parlement communal.
 
 Art. 48
+
 Obligation de signaler ses intérêts, droit de s'exprimer
 1 Les personnes obligées de se récuser doivent signaler d'elles-mêmes leurs intérêts.
 2 Avant de quitter la salle, elles peuvent s'exprimer sur l'affaire.
@@ -740,12 +907,12 @@ autorités des Eglises nationales ainsi que des autorités fédérales.
 3 Les organismes responsables des feuilles officielles d'avis règlent la question des frais de publication
 
 des communications officielles des communes.
+
 4 Les communications officielles des autorités des Eglises nationales, du canton et de la Confédération
 
 sont publiées à titre onéreux. Les réglementations dérogatoires des organismes responsables des feuilles
 officielles d'avis sont réservées.
 Art. 49f [Introduit le 24. 3. 2010]
-
 Partie non officielle
 1 Les feuilles officielles d'avis peuvent contenir une partie non officielle qui doit être clairement séparée de
 
@@ -806,7 +973,6 @@ appartient au corps électoral ou, le cas échéant, au parlement communal.
 
 le faire, le conseil communal peut arrêter lui-même la modification.
 Art. 53
-
 Délégation
 1 Le corps électoral peut déléguer de ses compétences législatives au parlement ou au conseil
 
@@ -861,12 +1027,12 @@ francs pour les infractions aux ordonnances.
 Art. 59
 2. Compétence
 1 Les amendes sont prononcées par les organes communaux que désignent les actes législatifs.
+
 2 Si la personne frappée de l'amende forme opposition dans les dix jours à compter de la notification de la
 
 décision, le service communal compétent transmet le dossier au ministère public compétent [Teneur du 11.
 6. 2009].
 Art. 60
-
 3. Procédure pénale
 1 L'autorité de jugement informe la commune de l'issue de la procédure pénale.
 2 Le montant de l'amende est versé à la caisse communale.
@@ -938,7 +1104,6 @@ les principes relatifs au financement.
 gestion financière des communes.
 Art. 67
 Participation à des institutions de droit privé
-
 Les communes peuvent faire partie d'institutions de droit privé.
 Art. 68
 Mandats à des tiers
@@ -969,7 +1134,10 @@ La gestion des archives est soumise à la législation cantonale sur l'archivage
 6. Finances
 Art. 70
 Principe
-1 La commune veille à assurer
+1 Le Conseil-exécutif édicte des dispositions sur la gestion financière des communes. Il se fonde sur le
+
+modèle comptable harmonisé 2 (MCH2). [Teneur du 28. 3. 2012]
+2 La commune veille à assurer [Anciens alinéas 1 à 3]
 
 a
 
@@ -983,8 +1151,8 @@ c
 
 la transparence et la comparabilité des comptabilités publiques.
 
-2 La commune se dote d'instruments de gestion adaptés à sa situation.
-3 Le Conseil-exécutif peut édicter des prescriptions minimales en la matière.
+3 La commune se dote d'instruments de gestion adaptés à sa situation. [Anciens alinéas 1 à 3]
+4 Le Conseil-exécutif peut édicter des prescriptions minimales en la matière. [Anciens alinéas 1 à 3]
 
 Art. 71
 Responsabilité
@@ -998,24 +1166,25 @@ bénéfice d'une habilitation.
 3 Les personnes chargées de la vérification des comptes répondent envers la commune des dommages
 
 résultant de la violation intentionnelle ou par négligence de leur devoir.
+
 Art. 73
 Equilibre des finances
 1 Le budget est établi de manière à ce que les finances de la commune soient équilibrées.
-2 Un excédent de charges peut être budgété s'il est couvert par la fortune nette, ou si le découvert qui en
+2 Un déficit du compte de résultats peut être budgété s'il est couvert par un excédent du bilan ou qu'il
 
-résulte peut vraisemblablement être compensé conformément à l'article 74.
-3 Le Conseil-exécutif édicte des prescriptions minimales concernant les dépréciations.
+puisse vraisemblablement être compensé conformément à l'article 74. [Teneur du 28. 3. 2012]
+3 Le Conseil-exécutif édicte des prescriptions concernant les amortissements. [Teneur du 28. 3. 2012]
 
 Art. 74
 Découvert du bilan
 1 Le découvert doit être amorti dans un délai de huit ans à compter de sa première inscription au bilan.
 2 Le découvert ne doit pas excéder un tiers du revenu annuel ordinaire des impôts.
-3 Si la commune budgète un excédent de charges qui ne peut pas être couvert par ses fonds propres, le
+3 Si la commune budgète un déficit du compte de résultats qui ne peut pas être couvert par un excédent
 
-conseil communal précise les modalités d'amortissement de cet excédent dans le plan financier. Ce
-dernier doit être préalablement porté à la connaissance de l'organe compétent pour approuver le budget et
-du service compétent de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques.
+du bilan, le conseil communal précise les modalités d'amortissement du découvert du bilan dans le plan
+financier. Ce dernier doit être préalablement porté à la connaissance de l'organe compétent pour
+approuver le budget et du service compétent de la Direction de la justice, des affaires communales et des
+affaires ecclésiastiques. [Teneur du 28. 3. 2012]
 Art. 75
 Mesures d'assainissement
 1 Lorsqu'un découvert existe depuis trois ans, la commune élabore un plan financier assorti de mesures
@@ -1064,6 +1233,7 @@ Compétences particulières des services cantonaux
 1 Le service cantonal compétent conseille et surveille les communes dans le domaine de la gestion
 
 financière.
+
 2 Il édicte un guide exposant les bases de la gestion financière des communes et en décrivant dans les
 
 détails l'application. [Teneur du 23. 6. 2004]
@@ -1071,11 +1241,11 @@ détails l'application. [Teneur du 23. 6. 2004]
 
 a
 
-les dérogations au taux minimal applicable au calcul des dépréciations,
+... [Abrogée le 28. 3. 2012]
 
 b
 
-les modifications de l'affectation de libéralités de tiers et
+les changements d'affectation [Teneur du 28. 3. 2012] de libéralités de tiers et
 
 c
 
@@ -1145,6 +1315,7 @@ que l'organe communal supérieur n'intervient pas efficacement.
 2 Le préfet ou la préfète dispose des compétences énoncées à l'article 81, alinéa 3 et du droit de
 
 proposition prévu à l'article 81, alinéa 4 dans le cas de membres d'autorité. Il ou elle est habilitée à ouvrir
+
 d'office une procédure de révocation contre une personne engagée pour une période de fonction. [Teneur
 du 24. 3. 2010]
 3 La révocation au sens de l'article 81, alinéa 4 ressortit [Introduit le 24. 3. 2010]
@@ -1285,12 +1456,12 @@ Notion
 La commune municipale comprend le territoire qui lui appartient par la tradition ou qui lui a été attribué par
 arrêté du Grand Conseil, ainsi que la population qui y réside.
 Art. 109
+
 Nom et armoiries
 1 Les communes conservent leurs noms et armoiries.
 2 Les noms et armoiries peuvent être modifiés avec l'approbation du Conseil-exécutif.
 
 Art. 110
-
 Tâches
 La commune municipale remplit toutes les tâches communales qui ne sont pas accomplies par une autre
 collectivité de droit communal en vertu de dispositions particulières.
@@ -1351,6 +1522,7 @@ commune municipale, avec l'accord de cette dernière.
 2 Ce transfert peut être révoqué en tout temps, de même que l'accord de la commune municipale.
 
 Art. 116
+
 5. Représentation de bourgeoisies non organisées
 1 Le conseil de la commune municipale représente la bourgeoisie là où il n'existe pas de commune
 
@@ -1359,7 +1531,6 @@ bourgeoise.
 3 Les arrêtés du conseil communal au sujet de l’utilisation des biens de bourgeoisie requièrent
 
 l’approbation du service cantonal compétent. Les décisions de ce dernier sont susceptibles de recours à la
-
 Direction de la justice, des affaires communales et des affaires ecclésiastiques. [Teneur du 10. 4. 2008]
 Art. 117
 Corporations bourgeoises
@@ -1372,6 +1543,9 @@ Notion
 
 communes bourgeoises existant sur son territoire.
 2 La création de nouvelles communes mixtes est interdite.
+3 Une commune municipale et une commune mixte existante peuvent fusionner en une commune mixte.
+
+[Introduit le 23. 9. 2012]
 
 Art. 119
 Statut juridique
@@ -1424,7 +1598,6 @@ l'approbation d'arrêtés de l'assemblée communale ou du conseil communal au se
 communal assiste à l'assemblée bourgeoise avec voix consultative.
 4. Sections de commune
 Art. 123
-
 Notion
 1 La section de commune est une collectivité territoriale de droit public à l'intérieur d'une commune
 
@@ -1495,7 +1668,6 @@ l'accomplissement des tâches par la paroisse générale.
 
 contraire du règlement d'organisation de cette dernière.
 Art. 129
-
 Ressources financières, responsabilité
 1 Les dispositions de la législation sur les Eglises sont applicables aux ressources financières des
 
@@ -1571,7 +1743,6 @@ g
 l'information des communes affiliées.
 
 Art. 135
-
 Responsabilité en cas de liquidation
 En cas de liquidation d'un syndicat de communes, les communes affiliées répondent solidairement des
 dettes syndicales existant au moment de la dissolution.
@@ -1634,7 +1805,6 @@ organisations extracantonales.
 
 conférences régionales ou à des communes voisines ou les consulter. Elles ne leur accordent toutefois
 pas le droit de vote.
-
 Art. 141 [Teneur du 17. 6. 2007]
 Tâches
 1. Tâches obligatoires [Teneur du 17. 6. 2007]
@@ -1695,6 +1865,7 @@ et 5]
 [Anciens alinéas 4 et 5]
 
 Art. 144 [Introduit le 17. 6. 2007]
+
 Organisation
 1 Les organes d'une conférence régionale sont
 
@@ -1799,6 +1970,7 @@ l'édiction, la modification ou l'abrogation des autres règlements.
 5 L'assemblée régionale arrête les décisions pour autant que cette compétence ne soit pas attribuée à un
 
 autre organe par des prescriptions de la Confédération, du canton ou de la conférence régionale. [Ancien
+
 alinéa 3]
 
 Art. 147 [Introduit le 17. 6. 2007]
@@ -1814,7 +1986,6 @@ commune située hors du périmètre de la conférence régionale. [Teneur du 24.
 4 Le transfert de compétences décisionnelles aux commissions requiert une base dans le règlement
 
 d'organisation. [Anciens alinéas 3 et 4]
-
 5 En cas de besoin, les commissions peuvent instituer des sections (sous-commissions) et faire appel à
 
 des tiers (représentations du canton et des régions voisines, spécialistes, etc.). Les tiers ne disposent pas
@@ -1905,7 +2076,6 @@ l'édiction ou la modification du règlement d'organisation.
 référendum des autorités.
 Art. 151 [Introduit le 17. 6. 2007]
 Initiative populaire et initiative des autorités
-
 1 Cinq pour cent du corps électoral ou vingt pour cent des communes peuvent exiger par le biais d'une
 
 initiative
@@ -1970,18 +2140,18 @@ manière détaillée, des projets d'importance régionale.
 communes et au besoin les autres collectivités de droit communal, les partis politiques organisés à
 l'échelle régionale ainsi que d'autres milieux intéressés. Elles consultent également les parlements
 communaux, le cas échéant.
+
 Art. 154 [Introduit le 17. 6. 2007]
 Finances
 1 Les conférences régionales gèrent leurs finances conformément aux dispositions applicables aux
 
-communes. Elles peuvent se constituer une fortune nette. [Teneur du 24. 3. 2010]
+communes. Elles peuvent dégager un excédent du bilan [Teneur du 28. 3. 2012] .
 2 Le directoire est responsable de la gestion financière.
 3 Les comptes sont vérifiés par un organe de contrôle indépendant. L'article 37, alinéa 2 est applicable
 
 par analogie. [Teneur du 24. 3. 2010]
 Art. 155 [Introduit le 17. 6. 2007]
 Financement et répartition des coûts
-
 1 Les frais administratifs liés à la gestion d'une conférence régionale sont répartis entre les communes
 
 membres en fonction de leur importance démographique.
@@ -2029,6 +2199,7 @@ Les articles 31, 32, 34, 36, 47 à 49a et 80 à 84 sont applicables par analogie
 9. Dispositions transitoires et dispositions finales [Introduit le 17. 6. 2007]
 Art. 159 [Anciens articles 137 à 142]
 Equilibre des finances
+
 1 Le délai d'amortissement du découvert au sens de l'article 74 commence à courir dès l'entrée en vigueur
 
 de la présente loi.
@@ -2042,7 +2213,6 @@ Adaptation des prescriptions communales
 
 l'entrée en vigueur de la réglementation. S'agissant des mandats au sein du conseil communal exercés à
 titre principal ou, s'ils occasionnent une charge de travail comparable, à titre accessoire, les communes
-
 adaptent leurs prescriptions dans un délai de trois ans. [Introduit le 23. 6. 2004]
 Art. 161 [Anciens articles 137 à 142]
 Prescriptions du Conseil-exécutif
@@ -2106,6 +2276,7 @@ sur les prestations complémentaires à l'AVS et à l'AI (LiLPC); RSB 841.31]
 9. Loi du 2 novembre 1993 sur l'information du public (Loi sur l'information; LIn) [RSB 107.1]
 Art. 163 [Anciens articles 137 à 142]
 Abrogation d'actes législatifs
+
 Les actes législatifs suivants sont abrogés:
 a
 
@@ -2132,7 +2303,6 @@ f
 décret du 9 janvier 1919 concernant le pouvoir répressif des communes.
 
 Art. 164 [Anciens articles 137 à 142]
-
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 16 mars 1998
@@ -2173,6 +2343,7 @@ Art. 141, alinéa 1, lettre c en vigueur dès le 1. 7. 2008
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 28.1.2009 L
 ROB 09–64 (II.); L sur les constructions (LC); en vigueur dès le 1. 9. 2009
+
 31.3.2009 L
 ROB 09–111 (II.); L sur les droits politiques (LDP); en vigueur dès le 1. 1. 2010
 31.3.2009 L
@@ -2183,5 +2354,8 @@ vigueur dès le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
 24.3.2010 L
 ROB 10–75; en vigueur dès le 1. 11. 2010
 15.5.2011 L
-
 ROB 11–91 (art. 73); L cantonale sur l'énergie (LCEn); en vigueur dès le 1. 1. 2012
+28.3.2012 L
+ROB 12–67; en vigueur dès le 1. 1. 2013
+23.9.2012 L
+ROB 12–83; en vigueur dès le 1. 1. 2013
