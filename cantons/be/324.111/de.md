@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/119557/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/119566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -235,7 +235,8 @@ mit Nachtruhestörung
 
 C
 
-Veterinärwesen
+Veterinär- und Hundewesen [Titel
+Fassung vom 19. 9. 2012]
 
 5.
 
@@ -245,28 +246,38 @@ Viehhändlerpatentes (Art. 20 und
 Viehhandelskonkordates vom 13.
 September 1943 [BSG 916.71])
 
-6. und 7
+6.
 
-... [Aufgehoben am 17. 5. 2006]
+Missachtung der Leinenpflicht
+(Art. 7 des Hundegesetzes vom
+27. März 2012 [BSG 916.31])
+
+100.-
+
+[Fassung vom 19. 9. 2012]
+
+7.
+
+Unbeaufsichtigtes Laufenlassen 100.eines Hundes im öffentlichen
+Raum (Art. 5 Abs. 2
+Hundegesetz) [Fassung vom 19. 9.
+2012]
 
 8.
 
-Nichtkennzeichnen eines
-Papageienvogels oder eines
-Hundes (Art. 9 der
-eidgenössischen
-Tierseuchenverordnung vom 27.
-Juni 1995 [TSV [SR 916.401]])
+Unwirksame Kontrolle eines
+Hundes (Art. 5 Abs. 2
+Hundegesetz)
 
-40.-
-
-[Fassung vom 17. 5. 2006]
+100.-
 
 9.
 
-... [Aufgehoben am 17. 5. 2006]
-
-40.-
+Unberechtigtes gleichzeitiges
+100.Ausführen von mehr als drei mehr
+als vier Monate alten Hunden
+(Art. 9 Hundegesetz) [Fassung
+vom 19. 9. 2012]
 
 10.
 
@@ -300,6 +311,8 @@ der Verkehrsregelverordnung
 vom 13. November 1962 [VRV
 [SR 741.11]] )
 
+40.-
+
 14.
 
 Zurücklassen, Wegwerfen oder
@@ -308,7 +321,9 @@ ausserhalb von Abfallanlagen
 oder Sammelstellen (Art. 37 Abs.
 1 Bst. a des Gesetzes vom 18.
 Juni 2003 über die Abfälle,
-Abfallgesetz [AbfG [BSG 822.1]]):
+Abfallgesetz [AbfG] [BSG 822.1],
+Art. 10 und 15 Hundegesetz):
+[Fassung vom 19. 9. 2012]
 
 14.1
 
@@ -327,8 +342,6 @@ Inhalt eines Aschenbechers
 Einzelne Kleinabfälle wie Dosen, 40.Flaschen, Papier, Verpackungen,
 Zigarettenstummel, Kaugummi,
 Essensreste
-
-40.-
 
 14.4
 
@@ -396,6 +409,8 @@ JaV) [Eingefügt am 13. 4. 2011]
 JaV i.V.m. Art. 31 Abs. 1 Bst. a
 JWG) um 11 bis 30%
 
+100.-
+
 18.
 
 Aufnahme der Jagd nach
@@ -410,10 +425,6 @@ Nichtanbringen der
 Fahrzeugvignette (Art. 21 Abs. 4
 JaV i.V.m. Art. 31 Abs. 1 Bst. a
 JWG)
-
-100.-
-
-20.-
 
 20.
 
@@ -462,6 +473,8 @@ b
 
 unter Missachtung von
 Bewilligungsauflagen
+
+20.-
 
 100.50.-
 
@@ -562,6 +575,7 @@ Anhang
 18.9.2002 V
 BAG 02–63, in Kraft am 1. 1. 2003
 Änderungen
+
 11.2.2004 V
 Abfallverordnung, BAG 04–21 (Art. 40), in Kraft am 1. 6. 2004
 19.5.2004 V
@@ -569,7 +583,6 @@ BAG 04–42, in Kraft am 1. 8. 2004
 17.5.2006 V
 BAG 06–64, in Kraft am 1. 8. 2006
 17.5.2006 V
-
 Strassenverkehrsverordnung, BAG 06–66 (II.), in Kraft am 1. 8. 2006
 17.10.2007 V
 Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
@@ -581,3 +594,5 @@ zum Schutz vor Passivrauchen, BAG 09–44 (Art. 6), in Kraft am 1. 7. 2009
 BAG 10–108, in Kraft am 1. 1. 2011
 13.4.2011 V
 Jagdverordnung , BAG 11–46 (II.), in Kraft am 1. 4. 2012
+19.9.2012 V
+über den Tierschutz und die Hunde, BAG 12–92 (II.), in Kraft am 1. 1. 2013

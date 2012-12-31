@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "fr"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/119557/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/119566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -213,7 +213,8 @@ c
 conduite inconvenante
 avec tapage nocturne
 
-Affaires vétérinaires
+Affaires vétérinaires et canines
+[Teneur du 19. 9. 2012]
 
 90.90.-
 
@@ -227,25 +228,34 @@ intercantonale du 13 septembre
 1943 sur le commerce du bétail
 [RSB 916.71])
 
-6. [Abrogé le 17. 5. 2006]
+6. [Teneur du 19. 9. 2012]
 
-...
+Infraction à l'obligation de tenir
+en laisse (art. 7 de la loi du 27
+mars 2012 sur les chiens)
 
-7. [Abrogé le 17. 5. 2006]
+7. [Teneur du 19. 9. 2012]
 
-...
+Défaut de surveillance d'un chien 100.–
+dans un espace public (art. 5, al.
+2, loi sur les chiens)
 
-8. [Teneur du 17. 5. 2006]
+8. [Teneur du 19. 9. 2012]
 
-Ne pas effectuer l'identification
-40.d'un perroquet ou d'un chien (art.
-9 de l'ordonnance fédérale du 27
-juin 1995 sur les épizooties
-[OFE] [RS 916.401])
+Défaut de maîtrise d'un chien
+(art. 5, al. 2, loi sur les chiens)
 
-9. [Abrogé le 17. 5. 2006]
+100.–
 
-...
+9. [Teneur du 19. 9. 2012]
+
+Infraction à l'interdiction de la
+promenade simultanée de plus
+de trois chiens âgés de plus de
+quatre mois (art. 9, loi sur les
+chiens)
+
+100.–
 
 10. [Teneur du 17. 5. 2006]
 
@@ -275,15 +285,16 @@ Jeter un objet depuis un véhicule 100.(art. 60, al. 6 de l'ordonnance du
 de la circulation routière [OCR]
 [RS 741.11])
 
-14.
+14. [Teneur du 19. 9. 2012]
 
 Abandonner, jeter ou stocker
-hors d'installations de traitement
-ou de centres de collecte les
-petits déchets suivants (art. 37,
-al. 1, lit. a de la loi du 18 juin
-2003 sur les déchets [LD] [RSB
-822.1]):
+hors installations de traitement
+des déchets ou centres de
+collecte les petits déchets
+suivants (art. 37, al. 1, let. a de la
+loi du 18 juin 2003 sur les
+déchets [LD] [RSB 822.1], art. 10
+et 15 de la loi sur les chiens):
 
 14.1
 
@@ -312,6 +323,8 @@ mégots, chewing-gums, restes
 de repas d'un volume égal ou
 inférieur à cinq litres
 
+100.–
+
 14.5
 
 déchets ménagers urbains de
@@ -320,8 +333,6 @@ suivantes:
 a
 
 de 5 à 17 litres
-
-100.-
 
 b
 
@@ -335,7 +346,7 @@ d
 
 de 60 à 110 litres
 
-150.220.300.-
+100.150.220.300.-
 
 F
 
@@ -393,6 +404,10 @@ véhicule (art. 21, al. 4 OCh en
 relation avec l'art. 31, al. 1, lit. a
 LCh)
 
+100.-
+
+20.-
+
 20.
 
 Ne pas être porteur des pièces
@@ -410,10 +425,6 @@ juin 1986 sur la chasse et la
 protection des mammifères et
 oiseaux sauvages [LChP] [RS
 922.0])
-
-100.-
-
-20.-
 
 21.
 
@@ -451,9 +462,7 @@ de l'autorisation
 
 50.-
 
-100.-
-
-50.-
+100.50.-
 
 24.
 
@@ -550,6 +559,7 @@ Modifications
 ROB 04–21 (art. 40); O sur les déchets (OD); en vigueur dès le 1. 6. 2004
 19.5.2004 O
 ROB 04–42; en vigueur dès le 1. 8. 2004
+
 17.5.2006 O
 ROB 06–64; en vigueur dès le 1. 8. 2006
 17.5.2006 O
@@ -564,5 +574,6 @@ ROB 09–44 (art. 6); O sur la protection contre le tabagisme passif (OPTP); en 
 ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
 tribunaux; en vigueur dès le 1. 1. 2011
 13.4.2011 O
-
 ROB 11–46 (II.); O sur la chasse (OCh); en vigueur dès le 1. 4. 2012
+19.9.2012 O
+ROB 12–92 (II.); O sur la protection des animaux et les chiens (OPAC); en vigueur dès le 1. 1. 2013
