@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.22.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über Betäubungsmittel"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25027/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/25030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5568"
 format: "pdf"
 ---
@@ -32,11 +32,16 @@ auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
 beschliesst:
 I. Allgemeine Bestimmungen
 Art. 1
+
 Zuständige kantonale Behörde
-1 Die Direktion für Gesundheit und Soziales (die Direktion) übt alle
+
+Die Direktion für Gesundheit und Soziales (die Direktion) übt alle
 Befugnisse aus, die durch die Bundesgesetzgebung in die Zuständigkeit der
 kantonalen Behörde übertragen sind.
+1
+
 2 Insbesondere ist die Direktion die zuständige Behörde:
+
 a) für die Gewährung der in den Artikeln 4 und 14 des Bundesgesetzes
 über die Betäubungsmittel (nachfolgend «Bundesgesetz» genannt)
 vorgesehenen Bewilligungen;
@@ -69,28 +74,30 @@ Art. 2
 
 Kantonale Kommission
 
-1
-
 Die Kommission für Gesundheitsförderung und Prävention ist das
 beratende Organ des Staatsrates und der Direktion auf dem Gebiet der
 Suchtbekämpfung.
 2 Sie sorgt für die Aufklärung über die Betäubungsmittel und die
 Rauschgiftsucht und gewährleistet die Koordination der in diesem Sinne
 unternommenen Anstrengungen (Art. 15a des Bundesgesetzes).
+1
+
 Art. 3
 
 Aufsichtsbehörde
 
 Der Staatsrat ist die Aufsichtsbehörde laut Artikel 34 Bst. e des
 Bundesgesetzes.
-II. Fürsorgerische Freiheitsentziehung und Behandlung von
+II. Fürsorgerische Unterbringung und Behandlung von
 betäubungsmittelabhängigen Personen
 Art. 4
-Fürsorgerische Freiheitsentziehung
-Die fürsorgerische Freiheitsentziehung, die ambulante Behandlung und die
+
+Fürsorgerische Unterbringung
+
+Die fürsorgerische Unterbringung, die ambulante Behandlung und die
 Nachkontrolle von betäubungsmittelabhängigen Personen richten sich nach
-den Bestimmungen des Gesetzes vom 26. November 1998 über die
-fürsorgerische Freiheitsentziehung.
+den Bestimmungen der Gesetzgebung über den Kindes- und
+Erwachsenenschutz.
 Art. 5–8
 ...
 Art. 9
@@ -162,18 +169,17 @@ Personen
 1
 Die Direktion erlässt Richtlinien über die Behandlung mit
 Betäubungsmitteln, die für abhängige Personen bestimmt sind.
-
 3
 
 Betäubungsmittel – B
 
 821.22.11
 
-2
-
 Der Kantonsarzt kann die Bewilligung zur Behandlung mit
 Betäubungsmitteln entziehen, wenn ein schwerer Verstoss gegen die
 gesetzlichen Bestimmungen oder die Richtlinien vorliegt.
+2
+
 Art. 9ter
 
 Verstoss gegen die Behandlungsvereinbarung
@@ -204,8 +210,6 @@ Art. 12
 
 Rezepte
 
-1
-
 Rezepte von Ärzten, Tierärzten sowie von Spitälern, Kliniken und
 Privatapotheken, die Betäubungsmittel vorsehen, müssen nach Substanzen
 in chronologischer Reihenfolge klassiert und während zehn Jahren
@@ -213,14 +217,14 @@ aufbewahrt werden.
 2
 Eine Kopie des Rezeptes kann auf Verlangen hin den
 Krankenversicherungskassen abgegeben werden.
+1
+
 Art. 13
 1 Arztrezepte, die Betäubungsmittel vorsehen, sind durch Rotstift mit dem
 
 Buchstaben S zu kennzeichnen.
-Das Gleiche gilt für die in das Rezeptregister aufgenommenen
+2 Das Gleiche gilt für die in das Rezeptregister aufgenommenen
 Abschriften.
-
-2
 
 4
 
@@ -230,10 +234,8 @@ Betäubungsmittel – B
 
 Art. 14
 1 Die Apotheker sind verpflichtet, alljährlich am 1. Januar den genauen
-
 Bestand an Betäubungsmitteln festzustellen.
 2 Sie müssen zu diesem Zweck die vom Kantonsapotheker ausgehändigten
-
 Inventarformulare, die auch über die Lagereingänge und -ausgänge
 Auskunft geben, ausfüllen, unterzeichnen und bis am 15. Februar dem
 Kantonsapotheker zurücksenden.
@@ -278,9 +280,7 @@ Betäubungsmittel – B
 Vierteljahres die im Artikel 17 Bst. a und c vorgesehenen Dokumente
 zukommen.
 Art. 19
-
 Wissenschaftliche Institute
-
 Die gemäss Artikel 14 Abs. 2 des Bundesgesetzes ermächtigten
 wissenschaftlichen Institute haben dem Kantonsapotheker am Ende jedes
 Jahres einen Bericht einzusenden betreffend:
@@ -291,8 +291,7 @@ Art. 20
 
 Gebühren
 
-1 Die Erteilung von Bewilligungen im Sinne von Artikel 4 und 14 des
-
+Die Erteilung von Bewilligungen im Sinne von Artikel 4 und 14 des
 Bundesgesetzes
 ist
 gebührenpflichtig
@@ -304,15 +303,15 @@ Staatsratsbeschlusses über den Tarif der Verwaltungsgebühren.
 ausgeführt bei Zweifel über das ordnungsgemässe Verfahren, unterstehen
 einer Gebühr von 30 Franken bis 400 Franken, falls die Untersuchung einen
 Fehler des Apothekers an den Tag bringt.
+1
+
 IV. Straf- und Schlussbestimmungen
 Art. 21
 Zuwiderhandlungen gegen diesen Beschluss, die in den Artikeln 19 bis 28
 des Bundesgesetzes nicht vorgesehen sind, werden mit Busse durch den
 ordentlichen Richter bestraft.
 Art. 22
-
 Aufhebungsbestimmung
-
 Die Ausführungsverordnung vom 6. Februar 1960 zum Bundesgesetz über
 die Betäubungsmittel und dessen Vollziehungsverordnung sind aufgehoben.
 Art. 23
@@ -321,16 +320,12 @@ Vollzug
 
 ...
 Art. 24
-
 Inkrafttreten
-
 1 Dieser Beschluss tritt nach dessen Genehmigung durch den Bundesrat in
-
 Kraft.
+2
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
-
-2
 
 6
 

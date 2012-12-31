@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.22.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über Betäubungsmittel"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25027/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/25030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5568"
 format: "pdf"
 ---
@@ -31,14 +31,12 @@ sociales,
 Arrête :
 I. Dispositions générales
 Art. 1
-
 Autorité cantonale compétente
-
 1 La Direction de la santé et des affaires sociales (ci-après : la Direction)
-
 exerce les attributions conférées par la législation fédérale à l’autorité
 cantonale.
 2 En particulier, la Direction est l’autorité compétente pour :
+
 a) accorder les autorisations prévues aux articles 4 et 14 de la loi fédérale
 sur les stupéfiants (ci-après : loi fédérale) ;
 b) retirer les autorisations conformément à l’article 12 de la loi fédérale ;
@@ -47,7 +45,6 @@ suite qu’ils appellent (art. 15 de la loi fédérale) ;
 d) procéder aux contrôles (art. 16 à 18 de la loi fédérale) et ordonner la
 confiscation prévue à l’article 124 de la loi du 16 novembre 1999 sur la
 santé ;
-
 1
 
 Stupéfiants – A
@@ -72,14 +69,13 @@ Art. 3
 Autorité de surveillance
 Le Conseil d’Etat est l’autorité de surveillance au sens de l’article 34 let. e
 de la loi fédérale.
-II. Privation de liberté à des fins d’assistance et traitement des
-personnes dépendantes
+II. Placement à des fins d’assistance et traitement des personnes
+dépendantes
 Art. 4
-Privation de liberté à des fins d’assistance
-La privation de liberté à des fins d’assistance, le traitement ambulatoire et
-le contrôle posthospitalier des personnes dépendantes sont réglés par les
-dispositions de la loi du 26 novembre 1998 concernant la privation de
-liberté à des fins d’assistance.
+Placement à des fins d’assistance
+Le placement à des fins d’assistance, le traitement ambulatoire et le
+contrôle posthospitalier des personnes dépendantes sont réglés par les
+dispositions de la législation sur la protection de l’enfant et de l’adulte.
 Art. 5 à 8
 ...
 Art. 9
@@ -153,7 +149,9 @@ distribution des doses au cours du mois précédent.
 III. Dispositions concernant la dispensation, l’acquisition et l’utilisation
 des stupéfiants
 Art. 10
+
 Médecins-dentistes, médecins-vétérinaires
+
 Les médecins-dentistes et les médecins-vétérinaires peuvent se procurer,
 détenir, utiliser et dispenser les stupéfiants figurant aux tableaux
 régulateurs établis à leur intention par la Direction.
@@ -163,23 +161,21 @@ Les pharmaciens sont tenus de conserver les bulletins de livraison pour
 stupéfiants pendant dix ans et de les classer par ordre de substances.
 Art. 12
 Ordonnances
-Les ordonnances prescrivant des stupéfiants, aussi bien celles des
+1 Les ordonnances prescrivant des stupéfiants, aussi bien celles des
 médecins et médecins-vétérinaires que celles des hôpitaux, des cliniques et
 des pharmacies privées, doivent être classées séparément par substance
 selon l’ordre chronologique. Elles sont conservées pendant dix ans.
 2 Une copie de l’ordonnance peut être remise, sur demande, aux caisses
 d’assurance-maladie.
-1
-
 Art. 13
 1 Les prescriptions médicales contenant des stupéfiants sont apostillées de
 
 la lettre S, marquée au crayon rouge.
+
 2 Il en est de même des copies insérées au registre des ordonnances.
 
 Art. 14
-1 Les pharmaciens sont tenus d’établir, au 1er janvier de chaque année, le
-
+1 Les pharmaciens sont tenus d’établir, au 1 er janvier de chaque année, le
 relevé exact des stocks de stupéfiants qu’ils détiennent.
 2 A cet effet, ils remplissent et signent les formules d’inventaires et de
 mouvements remises par le pharmacien cantonal et les lui renvoient
@@ -191,12 +187,10 @@ Art. 15
 
 Stupéfiants – A
 
-Art. 16
-
 821.22.11
 
+Art. 16
 Contrôles spéciaux
-
 Des contrôles spéciaux portant sur les livraisons faites en emballages dits
 « cliniques » pourront être exécutés.
 Art. 17
@@ -224,9 +218,7 @@ auxquelles ils dispensent des stupéfiants, en indiquant la quantité dispensée
 à chacune d’elles. Ils feront parvenir au pharmacien cantonal à la fin de
 chaque trimestre les documents cités à l’article 17 let. a et c.
 Art. 19
-
 Instituts scientifiques
-
 Les instituts scientifiques au bénéfice de l’autorisation selon la loi fédérale
 (art. 14 al. 2), doivent remettre, à la fin de l’année, au pharmacien cantonal
 un rapport précisant :
@@ -238,14 +230,11 @@ c) les quantités utilisées et dans quel but.
 
 Stupéfiants – A
 
-Art. 20
-
 821.22.11
 
+Art. 20
 Taxes
-
 1 L’octroi des autorisations prévues aux articles 4 et 14 de la loi fédérale est
-
 soumis au paiement d’une taxe, conformément à l’arrêté relatif au tarif des
 émoluments administratifs.
 2 Les contrôles périodiques sont gratuits. Les contrôles spéciaux, exécutés
@@ -268,14 +257,10 @@ Exécution
 
 ...
 Art. 24
-
 Entrée en vigueur
-
 1 Le présent arrêté entre en vigueur après son approbation par le Conseil
-
 fédéral.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-
 imprimé en livrets.
 
 Approbation
