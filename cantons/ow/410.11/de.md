@@ -3,625 +3,314 @@ jurisdiction: "OW"
 number: "410.11"
 title: "Bildungsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/69531/de"
+version: "2013-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.11/versions/118/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13608"
-format: "pdf"
+format: "lexwork"
 ---
 
 410.11
+
 Bildungsverordnung
-vom 16. März 20061
+
+vom 16.03.2006 (Stand 01.01.2013)
 
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 6, 16, 20, 23, 120 und 123 des Bildungsgesetzes vom
-16. März 20062,
+
+gestützt auf Artikel 6, 16, 20, 23, 120 und 123 des Bildungsgesetzes vom 16. März 2006[^1],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# 1. Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Diese Verordnung regelt in Ergänzung des Bildungsgesetzes die Aus- und
-Weiterbildung auf allen Stufen.
-Art. 2
+<sup>1</sup> Diese Verordnung regelt in Ergänzung des Bildungsgesetzes die Aus- und Weiterbildung auf allen Stufen.
 
-Bildungsdaten
+###### Art. 2 Bildungsdaten
 
-1
+<sup>1</sup> Das zuständige Departement erhebt für die Planung und Führung des Bildungsangebots die notwendigen Personendaten sowie die Verwaltungsdaten der Bildungsinstitutionen, die vom Bundesstatistikgesetz[^2] erfasst werden.
 
-Das zuständige Departement erhebt für die Planung und Führung des
-Bildungsangebots die notwendigen Personendaten sowie die Verwaltungsdaten der Bildungsinstitutionen, die vom Bundesstatistikgesetz3 erfasst
-werden.
-2
+<sup>2</sup> Der Regierungsrat kann mit dieser Aufgabe einen regionalen Dienst oder einen anderen Kanton beauftragen.
 
-Der Regierungsrat kann mit dieser Aufgabe einen regionalen Dienst oder
-einen anderen Kanton beauftragen.
-Art. 3
+###### Art. 3 Qualitätssicherung und -entwicklung, Evaluationen a. Allgemeines
 
-Qualitätssicherung und -entwicklung, Evaluationen
-a. Allgemeines
+<sup>1</sup> Zur Qualitätssicherung und -entwicklung an den einzelnen Schulen sowie im gesamten Bildungssystem werden periodisch interne und externe Evaluationen sowie Systemevaluationen durchgeführt.
 
-1
+<sup>2</sup> Externe Evaluationen und Systemevaluationen können in Zusammenarbeit mit anderen Kantonen erfolgen, an eine Fachstelle oder an einen anderen Kanton delegiert werden.
 
-Zur Qualitätssicherung und -entwicklung an den einzelnen Schulen sowie
-im gesamten Bildungssystem werden periodisch interne und externe
-Evaluationen sowie Systemevaluationen durchgeführt.
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen.
 
-2
+###### Art. 4 b. Interne Evaluation
 
-Externe Evaluationen und Systemevaluationen können in Zusammenarbeit
-mit anderen Kantonen erfolgen, an eine Fachstelle oder an einen anderen
-Kanton delegiert werden.
+<sup>1</sup> Die interne Evaluation dient der Überprüfung der Qualität einer Schule von innen (Innensicht).
 
-3
+<sup>2</sup> Für die interne Evaluation im Volksschulbereich sind die Schulleitungen und für die kantonalen Schulen die Rektorate zuständig.
 
-Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen.
+<sup>3</sup> Die Schulleitungen bzw. Rektorate erstatten den Schulbehörden bzw. dem zuständigen Departement Bericht.
 
-Art. 4
+<sup>4</sup> Werden Mängel festgestellt, so ordnet der Schulrat bzw. das zuständige Departement entsprechende Massnahmen an.
 
-b. Interne Evaluation
+###### Art. 5 c. Externe Evaluation
 
-1
+<sup>1</sup> Die externe Evaluation dient der systematischen Erfassung und Bewertung der Qualität einer Schule von aussen (Aussensicht).
 
-Die interne Evaluation dient der Überprüfung der Qualität einer Schule von
-innen (Innensicht).
+<sup>2</sup> Für die externe Evaluation ist zuständig:
 
-2
+- a. im Volksschulbereich das zuständige Departement;
+- b. in der Kantonsschule das zuständige Departement;
+- c. im Berufsbildungsbereich das zuständige Departement bzw. das zuständige Bundesamt.
 
-Für die interne Evaluation im Volksschulbereich sind die Schulleitungen
-und für die kantonalen Schulen die Rektorate zuständig.
+<sup>3</sup> Werden Mängel festgestellt, so sind angemessene Massnahmen zu ergreifen.
 
-3
+<sup>4</sup> Das zuständige Departement erstattet dem Regierungsrat Bericht.
 
-Die Schulleitungen bzw. Rektorate erstatten den Schulbehörden bzw. dem
-zuständigen Departement Bericht.
+###### Art. 6 d. Systemevaluation
 
-4
+<sup>1</sup> Der Kanton kann zur Erarbeitung von Steuerungswissen für das gesamte Bildungssystem Evaluationen durchführen.
 
-Werden Mängel festgestellt, so ordnet der Schulrat bzw. das zuständige
-Departement entsprechende Massnahmen an.
+###### Art. 7 Leistungsauftrag
 
-1
+<sup>1</sup> Der Leistungsauftrag umschreibt für die kommunalen und kantonalen Schulen die zu erbringenden Leistungen, die Kompetenzen und den Entscheidungsspielraum sowie die zur Verfügung stehenden Ressourcen. Im Weiteren enthält er die Verantwortlichkeiten, Mitwirkungs- und Kontrollrechte der Trägerschaft.
 
-2
-3
+<sup>2</sup> Die Erteilung eines Leistungsauftrags an die Gemeindeschulen erfolgt durch den Einwohnergemeinderat auf Antrag des Schulrats.
 
-ABl 2006, Anhang (Abstimmungsvorlage vom 21. Mai 2006, S. 77); geändert durch die
-Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege
-(Übergangsrechtliche Anpassung von
-Erlassen)
-vom
-25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987), und das Gesetz
-über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (ABl 2010,
-1030/1068 Ziff. III. 16. und 1327)
-GDB 410.1
-SR 431.01
+<sup>3</sup> Die Erteilung eines Leistungsauftrags an eine kantonale Schule erfolgt durch den Regierungsrat auf Antrag des zuständigen Departements.
 
-Bildungsverordnung
+###### Art. 8 Aktenaufbewahrung
 
-Art. 5
+<sup>1</sup> Zeugnisse und Promotionsentscheide sind während mindestens 20 Jahren an geeigneter Stelle aufzubewahren, alle übrigen Akten im Aus- und Weiterbildungsbereich während mindestens zehn Jahren.
 
-410.11
+# 2. Schulorganisatorische Bestimmungen
 
-c. Externe Evaluation
+###### Art. 9 Schuljahr und Schulbeginn
 
-1
+<sup>1</sup> Das Schuljahr beginnt am 1. August und endet am 31. Juli des folgenden Kalenderjahres.
 
-Die externe Evaluation dient der systematischen Erfassung und Bewertung
-der Qualität einer Schule von aussen (Aussensicht).
+<sup>2</sup> Der Schulbeginn erfolgt in der Regel am ersten Montag nach dem 15. August.
 
-2
+###### Art. 10 Schulferien und schulfreie Tage
 
-Für die externe Evaluation ist zuständig:
-a. im Volksschulbereich das zuständige Departement,
-b. in der Kantonsschule das zuständige Departement,
-c. im Berufsbildungsbereich das zuständige Departement bzw. das
-zuständige Bundesamt.
-3
+<sup>1</sup> Die Schulferien dauern für Schülerinnen und Schüler sowie Studierende pro Schuljahr höchstens 14 Wochen.
 
-Werden Mängel festgestellt, so sind angemessene Massnahmen zu
-ergreifen.
-4
+<sup>2</sup> Das zuständige Departement legt nach Rücksprache mit den Schulratspräsidien bzw. Rektoraten die Schulferien und, innerhalb eines Kontingents, weitere schulfreie Tage für alle Schulstufen und die kantonalen Schulen fest.
 
-Das zuständige Departement erstattet dem Regierungsrat Bericht.
+<sup>3</sup> Zusätzliche freie Tage, die über das Kontingent hinausgehen, werden vom Schulrat festgelegt. Sie sind vor- oder nachzuholen.
 
-Art. 6
+###### Art. 11 Unterricht und Betreuung
 
-d. Systemevaluation
+<sup>1</sup> Die Schulleitungen bzw. Rektorate stellen nach Möglichkeit einen lückenlosen Unterricht sicher.
 
-Der Kanton kann zur Erarbeitung von Steuerungswissen für das gesamte
-Bildungssystem Evaluationen durchführen.
-Art. 7
+<sup>2</sup> Bei Abwesenheiten der Lehrpersonen ist die Betreuung der Schülerinnen und Schüler sowie Studierenden sicherzustellen.
 
-Leistungsauftrag
+<sup>3</sup> Schulinterne Weiterbildung erfolgt, unter Vorbehalt von Art. 10 Abs. 2 und 3 dieser Verordnung, ausserhalb der Unterrichtszeit. Bei Hospitationen ist die Betreuung der Schulklassen intern zu regeln.
 
-1
+###### Art. 12 Schulbesuch und Dispensation
 
-Der Leistungsauftrag umschreibt für die kommunalen und kantonalen
-Schulen die zu erbringenden Leistungen, die Kompetenzen und den
-Entscheidungsspielraum sowie die zur Verfügung stehenden Ressourcen.
-Im Weiteren enthält er die Verantwortlichkeiten, Mitwirkungs- und
-Kontrollrechte der Trägerschaft.
+<sup>1</sup> Der Schulbesuch hat lückenlos zu erfolgen. Auf begründetes Gesuch der Erziehungsberechtigten können Schülerinnen und Schüler sowie Studierende vom Unterricht ganz oder teilweise dispensiert werden. Volljährige Studierende können ebenfalls Gesuche einreichen.
 
-2
+<sup>2</sup> Für Dispensationen vom Unterricht sind zuständig:
 
-Die Erteilung eines Leistungsauftrags an die Gemeindeschulen erfolgt
-durch den Einwohnergemeinderat auf Antrag des Schulrats.
+- a. für einen Tag die Klassenlehrperson;
+- b. bis zu zwei Wochen die Schulleitung bzw. das Rektorat;
+- c. für längere sowie generelle Dispensationen von einzelnen Fächern der Schulrat bzw. das zuständige Amt, das entsprechende Weisungen erlässt.
 
-3
+<sup>3</sup> Die Erziehungsberechtigten melden den Verzicht auf konfessionellen Religionsunterricht schriftlich dem zuständigen Pfarramt und der Schulleitung bzw. dem Rektorat.
 
-Die Erteilung eines Leistungsauftrags an eine kantonale Schule erfolgt
-durch den Regierungsrat auf Antrag des zuständigen Departements.
-Art. 8
+<sup>4</sup> Bei Zuzug in den Kanton haben die Schülerinnen und Schüler sowie Studierenden in der Regel spätestens nach drei Tagen die Schule zu besuchen. Die Einwohnergemeinde meldet der Schulleitung die schulpflichtigen Kinder der neu Zugezogenen.
 
-Aktenaufbewahrung
+###### Art. 13 Abwesenheiten vom Unterricht
 
-Zeugnisse und Promotionsentscheide sind während mindestens 20 Jahren
-an geeigneter Stelle aufzubewahren, alle übrigen Akten im Aus- und
-Weiterbildungsbereich während mindestens zehn Jahren.
+<sup>1</sup> Unvorhersehbare und unvermeidliche Abwesenheiten der Schülerinnen und Schüler sowie Studierenden unterstehen der Meldepflicht. Sie sind unter Berücksichtigung des jeweiligen Organisationsstatuts den zuständigen Stellen zu melden.
 
-II. Schulorganisatorische Bestimmungen
-Art. 9
+<sup>2</sup> Als unvermeidliche Abwesenheiten gelten Krankheiten und Notfälle, die den Schulbesuch verunmöglichen oder wesentlich erschweren.
 
-Schuljahr und Schulbeginn
+<sup>3</sup> Entschuldigte und unentschuldigte Abwesenheiten werden vermerkt und im Zeugnis ausgewiesen.
 
-1
+<sup>4</sup> Unentschuldigte Abwesenheiten werden gemäss dem jeweiligen Organisationsstatut der zuständigen Strafbehörde gemeldet.
 
-Das Schuljahr beginnt am 1. August und endet am 31. Juli des folgenden
-Kalenderjahres.
+###### Art. 14 Schliessung der Schule
 
-2
+<sup>1</sup> Über die Schliessung der Schule infolge ausserordentlicher Ereignisse entscheidet der Einwohnergemeinderat bzw. das zuständige Departement.
 
-Der Schulbeginn erfolgt in der Regel am ersten Montag nach dem
-15. August.
-Art. 10
+<sup>2</sup> Muss die Schule während mehr als zwei Schulwochen geschlossen werden, so sind die ausgefallenen Schultage soweit als möglich in den Schulferien nachzuholen.
 
-Schulferien und schulfreie Tage
+# 3. Bestimmungen zum Schulunterricht
 
-1
+###### Art. 15 Massnahmen zur Integration und Förderung von Fremdsprachigen
 
-Die Schulferien dauern für Schülerinnen und Schüler sowie Studierende
-pro Schuljahr höchstens 14 Wochen.
+<sup>1</sup> Die Koordination der Angebote zur Integration und Förderung Fremdsprachiger sowie das Bereitstellen entsprechender Beratungsmöglichkeiten für Lehrpersonen und Schulbehörden ist Aufgabe des zuständigen Departements.
 
-2
+<sup>2</sup> Für Angebote auf der Volksschulstufe ist die Einwohnergemeinde, für die Angebote auf der Sekundarstufe II und für Erwachsene das zuständige Departement verantwortlich.
 
-Das zuständige Departement legt nach Rücksprache mit den
-Schulratspräsidien bzw. Rektoraten die Schulferien und, innerhalb eines
-Kontingents, weitere schulfreie Tage für alle Schulstufen und die kantonalen
-Schulen fest.
+<sup>3</sup> Die Angebote sind grundsätzlich für Schülerinnen und Schüler sowie Studierende unentgeltlich. Für Erwachsene werden Beiträge erhoben.
 
-3
+<sup>4</sup> Der Regierungsrat kann weitere Einzelheiten in Ausführungsbestimmungen regeln.
 
-Zusätzliche freie Tage, die über das Kontingent hinausgehen, werden vom
-Schulrat festgelegt. Sie sind vor- oder nachzuholen.
+###### Art. 16 Unterrichtssprachen
 
-Bildungsverordnung
+<sup>1</sup> Unterrichtssprache ist auf allen Bildungsstufen grundsätzlich die Standardsprache.
 
-Art. 11
+<sup>2</sup> Die Lehrpläne enthalten Richtlinien über die Verwendung der Standardsprache im Kindergarten und auf der Volksschulstufe.
 
-410.11
+<sup>3</sup> Der Unterricht kann teilweise auch in einer Fremdsprache erteilt werden.
 
-Unterricht und Betreuung
+<sup>4</sup> Das zuständige Departement regelt weitere Einzelheiten.
 
-1
+###### Art. 17 Hausaufgaben
 
-Die Schulleitungen bzw. Rektorate stellen nach Möglichkeit einen
-lückenlosen Unterricht sicher.
+<sup>1</sup> Hausaufgaben können auf allen Stufen erteilt werden.
 
-2
+<sup>2</sup> Umfang, Inhalt, Schwierigkeitsgrad und Häufigkeit müssen den Lernvoraussetzungen auf der jeweiligen Schulstufe sowie dem individuellen Entwicklungsstand der Schülerinnen und Schüler sowie Studierenden angepasst sein.
 
-Bei Abwesenheiten der Lehrpersonen ist die Betreuung der Schülerinnen
-und Schüler sowie Studierenden sicherzustellen.
+<sup>3</sup> Das zuständige Departement kann weitere Einzelheiten regeln.
 
-3
+# 4. Bestimmungen zur Sicherheit und zum Disziplinarwesen
 
-Schulinterne Weiterbildung erfolgt, unter Vorbehalt von Art. 10 Abs. 2 und 3
-dieser Verordnung, ausserhalb der Unterrichtszeit. Bei Hospitationen ist die
-Betreuung der Schulklassen intern zu regeln.
-Art. 12
+###### Art. 18 Sicherheit
 
-Schulbesuch und Dispensation
+<sup>1</sup> Die Schulleitung bzw. das Rektorat ist während der Unterrichtszeit für die betriebliche Sicherheit innerhalb der Schulanlage verantwortlich.
 
-1
+<sup>2</sup> Die Verantwortlichen ergreifen Massnahmen zur Gewalt- und Suchtprävention und sorgen während den Schulzeiten für einen geordneten Betrieb.
 
-Der Schulbesuch hat lückenlos zu erfolgen. Auf begründetes Gesuch der
-Erziehungsberechtigten können Schülerinnen und Schüler sowie
-Studierende vom Unterricht ganz oder teilweise dispensiert werden.
-Volljährige Studierende können ebenfalls Gesuche einreichen.
+<sup>3</sup> Der Schulrat bzw. das zuständige Amt kann auf Antrag der Schulleitung bzw. des Rektorats ausserordentliche Sicherheitsmassnahmen anordnen.
 
-2
+###### Art. 19 Einzug von Gegenständen
 
-Für Dispensationen vom Unterricht sind zuständig:
-a. für einen Tag die Klassenlehrperson,
-b. bis zu zwei Wochen die Schulleitung bzw. das Rektorat,
-c. für längere sowie generelle Dispensationen von einzelnen Fächern der
-Schulrat bzw. das zuständige Amt, das entsprechende Weisungen
-erlässt.
-3
+<sup>1</sup> Lehrpersonen, die Schulleitung oder andere zuständige Organe ziehen Gegenstände ein, welche die körperliche, seelische oder geistige Gesundheit der Schülerinnen und Schüler sowie Studierenden gefährden, den Schulbetrieb stören oder als gefährlich eingestuft werden müssen.
 
-Die Erziehungsberechtigten melden den Verzicht auf konfessionellen
-Religionsunterricht schriftlich dem zuständigen Pfarramt und der
-Schulleitung bzw. dem Rektorat.
+<sup>2</sup> Eingezogene Gegenstände sind während längstens eines Jahres zur allfälligen Rückgabe an die Erziehungsberechtigten bereitzuhalten.
 
-4
+###### Art. 20 Disziplin a. Grundsatz
 
-Bei Zuzug in den Kanton haben die Schülerinnen und Schüler sowie
-Studierenden in der Regel spätestens nach drei Tagen die Schule zu
-besuchen. Die Einwohnergemeinde meldet der Schulleitung die schulpflichtigen Kinder der neu Zugezogenen.
-Art. 13
+<sup>1</sup> Gegen Schülerinnen und Schüler sowie Studierende werden Disziplinarmassnahmen verfügt, wenn sie den Schulbetrieb stören, mutwillig Sacheigentum zerstören oder beschädigen, Mobbing betreiben, gegen das Organisationsstatut oder Anordnungen der Lehrpersonen und weiterer zuständiger Organe verstossen.
 
-Abwesenheiten vom Unterricht
+###### Art. 21 b. Massnahmen
 
-1
+<sup>1</sup> Die Lehrpersonen können folgende Massnahmen ergreifen:
 
-Unvorhersehbare und unvermeidliche Abwesenheiten der Schülerinnen
-und Schüler sowie Studierenden unterstehen der Meldepflicht. Sie sind unter
-Berücksichtigung des jeweiligen Organisationsstatuts den zuständigen
-Stellen zu melden.
+- a. mündlicher Verweis;
+- b. kurzzeitiges Wegweisen vom Unterricht innerhalb des Schulhauses;
+- c. Erteilen zusätzlicher Hausaufgaben;
+- d. Verfügen von Arbeiten in der schulfreien Zeit.
 
-2
+<sup>2</sup> Die Schulleitung bzw. das Rektorat kann nach Anhörung der Betroffenen und deren Erziehungsberechtigten folgende weitergehende Massnahmen ergreifen:
 
-Als unvermeidliche Abwesenheiten gelten Krankheiten und Notfälle, die
-den Schulbesuch verunmöglichen oder wesentlich erschweren.
+- a. schriftlicher Verweis;
+- b. Versetzen in eine andere Klasse;
+- c. Ausschluss vom Unterricht für längstens vier Wochen;
+- d. Ausschluss aus der Schule für Schülerinnen und Schüler sowie Studierende, welche eine berufliche Grundbildung oder das Gymnasium besuchen.
 
-3
+<sup>3</sup> Der Schulrat bzw. das zuständige Amt kann nach Anhörung der Betroffenen und deren Erziehungsberechtigten auf Antrag der Schulleitung bzw. des Rektorats Schülerinnen und Schüler sowie Studierende in eine andere Schule versetzen. Er kann die teilweise oder vollumfängliche Entlassung aus der Schulpflicht anordnen, wenn alle der folgenden Bedingungen erfüllt sind:
 
-Entschuldigte und unentschuldigte Abwesenheiten werden vermerkt und im
-Zeugnis ausgewiesen.
+- a. die Schülerin oder der Schüler hat die zweite Klasse der Orientierungsschule oder das 15. Altersjahr beendet;
+- b. der ordentliche Schulbetrieb kann auf andere Weise nicht gewährleistet werden;
+- c. die Massnahme wurde unter Einräumung einer angemessenen Frist angedroht.
 
-4
+<sup>4</sup> Der Schulrat bzw. das zuständige Amt kann nach Anhörung der Betroffenen und deren Erziehungsberechtigten auf Antrag der Schulleitung bzw. des Rektorats, gestützt auf Art. 20 Abs. 3 des Bildungsgesetzes und unter Beachtung von Absatz 6, Schülerinnen und Schüler sowie Studierende ganz aus der Schule ausschliessen.
 
-Unentschuldigte Abwesenheiten werden gemäss dem
-Organisationsstatut der zuständigen Strafbehörde gemeldet.
-Art. 14
+<sup>5</sup> Untersagt sind:
 
-jeweiligen
+- a. Kollektivstrafen bei Vergehen Einzelner;
+- b. Geldstrafen;
+- c. schlechte Leistungsnoten als Disziplinarmassnahme;
+- d. Körperstrafen.
 
-Schliessung der Schule
+<sup>6</sup> Verhalten sich Schülerinnen und Schüler sowie Studierende in einer Weise, dass das eigene Wohl oder dasjenige von anderen Personen gefährdet oder der Schulbetrieb schwerwiegend beeinträchtigt wird, so beantragt der Schulrat bzw. das zuständige Amt bei der Kindes- und Erwachsenenschutzbehörde die Anordnung von Kindes- oder Jugendschutzmassnahmen. \*
 
-1
+<sup>7</sup> Disziplinarmassnahmen gemäss Absatz 2, 3 und 4 können beim zuständigen Departement angefochten werden. \*
 
-Über die Schliessung der Schule infolge ausserordentlicher Ereignisse
-entscheidet der Einwohnergemeinderat bzw. das zuständige Departement.
+# 5. Bildungskommission
 
-2
-Muss die Schule während mehr als zwei Schulwochen geschlossen
-werden, so sind die ausgefallenen Schultage soweit als möglich in den
-Schulferien nachzuholen.
+###### Art. 22 Aufgaben
 
-Bildungsverordnung
+<sup>1</sup> Die Bildungskommission ist zur grundlegenden Ausrichtung des Bildungswesens sowie zu den wesentlichen inhaltlichen und strukturellen Fragen anzuhören. Sie berät und unterstützt das zuständige Departement insbesondere bei:
 
-410.11
+- a. stufenübergreifenden Fragestellungen;
+- b. stufenspezifischen Fragen von allgemeiner Bedeutung;
+- c. Fragen der regionalen und nationalen Koordination;
+- d. der Weiterentwicklung aller Bildungsstufen und -bereiche;
+- e. der Umsetzung von umfassenden Schulreformen;
+- f. Fragen an den Nahtstellen von Gesellschafts- und Bildungspolitik.
 
-III. Bestimmungen zum Schulunterricht
-Art. 15
+<sup>2</sup> Die Bildungskommission kann dem zuständigen Departement Anträge unterbreiten.
 
-Massnahmen zur Integration und Förderung
-von Fremdsprachigen
+<sup>3</sup> Das zuständige Departement kann der Kommission Aufträge erteilen.
 
-1
+###### Art. 23 Wahl und Zusammensetzung
 
-Die Koordination der Angebote zur Integration und Förderung
-Fremdsprachiger sowie das Bereitstellen entsprechender Beratungsmöglichkeiten für Lehrpersonen und Schulbehörden ist Aufgabe des
-zuständigen Departements.
+<sup>1</sup> Die Bildungskommission besteht aus höchstens elf Mitgliedern. Sie wird vom Regierungsrat gewählt.
 
-2
+<sup>2</sup> Die Erziehungswissenschaft, die Unterrichtspraxis, die Erziehungsberechtigten, die politischen Behörden sowie die Wirtschaft und die Kultur sind in der Kommission vertreten.
 
-Für Angebote auf der Volksschulstufe ist die Einwohnergemeinde, für die
-Angebote auf der Sekundarstufe II und für Erwachsene das zuständige
-Departement verantwortlich.
+<sup>3</sup> Die Kommission arbeitet eng mit dem zuständigen Departement zusammen. Der Departementsvorsteher bzw. die Departementsvorsteherin und/oder der Departementssekretär bzw. die Departementssekretärin nehmen in der Regel an den Sitzungen der Kommission mit beratender Stimme teil.
 
-3
+<sup>4</sup> Der Regierungsrat bezeichnet das Präsidium der Kommission; im Übrigen konstituiert sich die Kommission selbst.
 
-Die Angebote sind grundsätzlich für Schülerinnen und Schüler sowie
-Studierende unentgeltlich. Für Erwachsene werden Beiträge erhoben.
+<sup>5</sup> Das Departementssekretariat besorgt die administrativen und organisatorischen Aufgaben.
 
-4
+# 6. Musikschule
 
-Der Regierungsrat kann weitere Einzelheiten in Ausführungsbestimmungen
-regeln.
-Art. 16
+###### Art. 24 Mindestangebot
 
-1
+<sup>1</sup> Das Mindestangebot der Musikschulen umfasst:
 
-Unterrichtssprachen
+- a. musikalische Grundschulung, welche als selbstständiges Angebot der Musikschulen oder als obligatorisch in den Musikunterricht der Volksschule integriertes Angebot geführt werden kann;
+- b. Instrumentalunterricht und Vokalunterricht;
+- c. Ensembleunterricht.
 
-Unterrichtssprache
-Standardsprache.
+# 7. Übergangs- und Schlussbestimmungen
 
-ist
+###### Art. 25 Übergangsbestimmungen
 
-auf
+<sup>1</sup> Art. 3 bis 6 dieser Verordnung müssen bis spätestens zu Beginn des Schuljahres 2008/09 umgesetzt werden.
 
-allen
+<sup>2</sup> Die nachfolgenden Verordnungen bleiben in Kraft, bis sie durch Ausführungsbestimmungen abgelöst und ausser Kraft gesetzt werden:
 
-Bildungsstufen
+- a. Verordnung über die Berufsbildung des Landwirts und der Bäuerin vom 30. Juni 1978[^3];
+- b. Verordnung über die hauswirtschaftliche Weiterbildung vom 13. November 1987[^4].
 
-grundsätzlich
+###### Art. 26 Aufhebung bisherigen Rechts
 
-die
+<sup>1</sup> ...[^5]
 
-Die Lehrpläne enthalten Richtlinien über die Verwendung
-Standardsprache im Kindergarten und auf der Volksschulstufe.
+###### Art. 27 Inkrafttreten
 
-der
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^6]
 
-2
+**Informationen zum Erlass**
 
-3
+Ursprüngliche Fundstelle: OGS 2006, 95
 
-Der Unterricht kann teilweise auch in einer Fremdsprache erteilt werden.
+geändert durch
 
-4
+- die Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 98),
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 16. und OGS 2010, 41),
+- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43)
 
-Das zuständige Departement regelt weitere Einzelheiten.
+OGS 2006, 95
 
-Art. 17
-1
+# Änderungstabelle - Nach Beschluss
 
-Hausaufgaben
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.03.2006 | 01.08.2006 | Erlass | Erstfassung | OGS 2006, 95 |
+| 25.11.2008 | 01.01.2009 | Art. 21 Abs. 7 | geändert | OGS 2008, 98 |
+| 21.05.2010 | 01.01.2011 | Art. 21 Abs. 7 | geändert | OGS 2010, 33 |
+| 03.05.2012 | 01.01.2013 | Art. 21 Abs. 6 | geändert | OGS 2012, 29 |
 
-Hausaufgaben können auf allen Stufen erteilt werden.
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.03.2006 | 01.08.2006 | Erstfassung | OGS 2006, 95 |
+| Art. 21 Abs. 6 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 21 Abs. 7 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
+| Art. 21 Abs. 7 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 
-Umfang, Inhalt, Schwierigkeitsgrad und Häufigkeit müssen den
-Lernvoraussetzungen auf der jeweiligen Schulstufe sowie dem individuellen
-Entwicklungsstand der Schülerinnen und Schüler sowie Studierenden
-angepasst sein.
-
-3
-
-Das zuständige Departement kann weitere Einzelheiten regeln.
-
-IV. Bestimmungen zur Sicherheit und zum Disziplinarwesen
-Art. 18
-
-Sicherheit
-
-1
-
-Die Schulleitung bzw. das Rektorat ist während der Unterrichtszeit für die
-betriebliche Sicherheit innerhalb der Schulanlage verantwortlich.
-
-2
-
-Die Verantwortlichen ergreifen Massnahmen zur Gewalt- und
-Suchtprävention und sorgen während den Schulzeiten für einen geordneten
-Betrieb.
-
-3
-
-Der Schulrat bzw. das zuständige Amt kann auf Antrag der Schulleitung
-bzw. des Rektorats ausserordentliche Sicherheitsmassnahmen anordnen.
-Art. 19
-
-Einzug von Gegenständen
-
-1
-
-Lehrpersonen, die Schulleitung oder andere zuständige Organe ziehen
-Gegenstände ein, welche die körperliche, seelische oder geistige
-Gesundheit der Schülerinnen und Schüler sowie Studierenden gefährden,
-den Schulbetrieb stören oder als gefährlich eingestuft werden müssen.
-
-2
-
-Eingezogene Gegenstände sind während längstens eines Jahres zur
-allfälligen Rückgabe an die Erziehungsberechtigten bereitzuhalten.
-
-Bildungsverordnung
-
-Art. 20
-
-410.11
-
-Disziplin
-a. Grundsatz
-
-Gegen Schülerinnen und Schüler sowie Studierende werden
-Disziplinarmassnahmen verfügt, wenn sie den Schulbetrieb stören, mutwillig
-Sacheigentum zerstören oder beschädigen, Mobbing betreiben, gegen das
-Organisationsstatut oder Anordnungen der Lehrpersonen und weiterer
-zuständiger Organe verstossen.
-Art. 21
-
-b. Massnahmen
-
-1
-
-Die Lehrpersonen können folgende Massnahmen ergreifen:
-a. mündlicher Verweis,
-b. kurzzeitiges Wegweisen vom Unterricht innerhalb des Schulhauses,
-c. Erteilen zusätzlicher Hausaufgaben,
-d. Verfügen von Arbeiten in der schulfreien Zeit.
-2
-
-Die Schulleitung bzw. das Rektorat kann nach Anhörung der Betroffenen
-und deren Erziehungsberechtigten folgende weitergehende Massnahmen
-ergreifen:
-a. schriftlicher Verweis,
-b. Versetzen in eine andere Klasse,
-c. Ausschluss vom Unterricht für längstens vier Wochen,
-d. Ausschluss aus der Schule für Schülerinnen und Schüler sowie
-Studierende, welche eine berufliche Grundbildung oder das Gymnasium
-besuchen.
-3
-
-Der Schulrat bzw. das zuständige Amt kann nach Anhörung der
-Betroffenen und deren Erziehungsberechtigten auf Antrag der Schulleitung
-bzw. des Rektorats Schülerinnen und Schüler sowie Studierende in eine
-andere Schule versetzen. Er kann die teilweise oder vollumfängliche
-Entlassung aus der Schulpflicht anordnen, wenn alle der folgenden
-Bedingungen erfüllt sind:
-a. die Schülerin oder der Schüler hat die zweite Klasse der
-Orientierungsschule oder das 15. Altersjahr beendet;
-b. der ordentliche Schulbetrieb kann auf andere Weise nicht gewährleistet
-werden;
-c. die Massnahme wurde unter Einräumung einer angemessenen Frist
-angedroht.
-
-4
-
-Der Schulrat bzw. das zuständige Amt kann nach Anhörung der
-Betroffenen und deren Erziehungsberechtigten auf Antrag der Schulleitung
-bzw. des Rektorats, gestützt auf Art. 20 Abs. 3 des Bildungsgesetzes und
-unter Beachtung von Absatz 6, Schülerinnen und Schüler sowie Studierende
-ganz aus der Schule ausschliessen.
-
-5
-
-Untersagt sind:
-a. Kollektivstrafen bei Vergehen Einzelner,
-b. Geldstrafen,
-c. schlechte Leistungsnoten als Disziplinarmassnahme,
-d. Körperstrafen.
-6
-
-Verhalten sich Schülerinnen und Schüler sowie Studierende in einer
-Weise, dass das eigene Wohl oder dasjenige von anderen Personen
-gefährdet oder der Schulbetrieb schwerwiegend beeinträchtigt wird, so
-beantragt der Schulrat bzw. das zuständige Amt bei der Vormundschaftsbehörde die Anordnung von Kindes- oder Jugendschutzmassnahmen.
-
-Bildungsverordnung
-
-410.11
-
-7
-
-Disziplinarmassnahmen gemäss Absatz 2, 3 und 4 können beim
-zuständigen Departement angefochten werden.4
-
-V. Bildungskommission
-Art. 22
-
-Aufgaben
-
-1
-
-Die Bildungskommission ist zur grundlegenden Ausrichtung des
-Bildungswesens sowie zu den wesentlichen inhaltlichen und strukturellen
-Fragen anzuhören. Sie berät und unterstützt das zuständige Departement
-insbesondere bei:
-a. stufenübergreifenden Fragestellungen,
-b. stufenspezifischen Fragen von allgemeiner Bedeutung,
-c. Fragen der regionalen und nationalen Koordination,
-d. der Weiterentwicklung aller Bildungsstufen und -bereiche,
-e. der Umsetzung von umfassenden Schulreformen,
-f. Fragen an den Nahtstellen von Gesellschafts- und Bildungspolitik.
-2
-
-Die Bildungskommission kann dem zuständigen Departement Anträge
-unterbreiten.
-
-3
-
-Das zuständige Departement kann der Kommission Aufträge erteilen.
-
-Art. 23
-
-Wahl und Zusammensetzung
-
-1
-
-Die Bildungskommission besteht aus höchstens elf Mitgliedern. Sie wird
-vom Regierungsrat gewählt.
-
-2
-
-Die Erziehungswissenschaft, die Unterrichtspraxis, die Erziehungsberechtigten, die politischen Behörden sowie die Wirtschaft und die Kultur
-sind in der Kommission vertreten.
-3
-
-Die Kommission arbeitet eng mit dem zuständigen Departement
-zusammen. Der Departementsvorsteher bzw. die Departementsvorsteherin
-und/oder der Departementssekretär bzw. die Departementssekretärin
-nehmen in der Regel an den Sitzungen der Kommission mit beratender
-Stimme teil.
-4
-
-Der Regierungsrat bezeichnet das Präsidium der Kommission; im Übrigen
-konstituiert sich die Kommission selbst.
-
-5
-
-Das
-Departementssekretariat
-organisatorischen Aufgaben.
-
-besorgt
-
-die
-
-administrativen
-
-und
-
-VI. Musikschule
-Art. 24
-
-Mindestangebot
-
-Das Mindestangebot der Musikschulen umfasst:
-a. musikalische Grundschulung, welche als selbstständiges Angebot der
-Musikschulen oder als obligatorisch in den Musikunterricht der
-Volksschule integriertes Angebot geführt werden kann,
-b. Instrumentalunterricht und Vokalunterricht,
-c. Ensembleunterricht.
-
-4
-
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (B. Verordnungen: Ziff. 6.), und das Gesetz über die Justizreform
-(Ziff. III. 16.)
-
-Bildungsverordnung
-
-410.11
-
-VII. Übergangs- und Schlussbestimmungen
-Art. 25
-
-Übergangsbestimmungen
-
-1
-
-Art. 3 bis 6 dieser Verordnung müssen bis spätestens zu Beginn des
-Schuljahres 2008/09 umgesetzt werden.
-2
-
-Die nachfolgenden Verordnungen bleiben in Kraft, bis sie durch
-Ausführungsbestimmungen abgelöst und ausser Kraft gesetzt werden:
-a. Verordnung über die Berufsbildung des Landwirts und der Bäuerin vom
-30. Juni 19785,
-b. Verordnung
-über
-die
-hauswirtschaftliche Weiterbildung
-vom
-13. November 19876.
-Art. 26
-
-Aufhebung bisherigen Rechts
-
-Die Art. 1, 3, 4, 5, 6, 7, 9, 57 und 58 der Verordnung über den Kindergarten
-und die Volksschule (Schulverordnung) vom 30. Juni 19787 werden
-aufgehoben.
-Art. 27
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.8
-
-5
-6
-7
-8
-
-GDB 416.41
-GDB 416.51
-LB XVI, 153
-Vom Regierungsrat auf 1. August 2006 in Kraft gesetzt (ABl 2006, 806)
+[^1]: GDB 410.1
+[^2]: SR 431.01
+[^3]: OGS 1978, 42, OGS 1993, 87, OGS 1999, 90, OGS 2001, 6; durch AB über die Berufsbildung und die Weiterbildung vom 27. März 2007 (GDB 416.111) abgelöst
+[^4]: OGS 1989, 40, OGS 1995, 92; durch AB über die Berufsbildung und die Weiterbildung vom 27. März 2007 (GDB 416.111) abgelöst
+[^5]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2006, 95 konsultiert werden
+[^6]: Vom Regierungsrat auf 1. August 2006 in Kraft gesetzt (OGS 2006, 46)
