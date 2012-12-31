@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "866.12"
 title: "Verordnung über Zuschüsse für minderbemittelte Personen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/101724/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/101732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19793"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ concernant les allocations spéciales en faveur des personnes de condition modes
 allocations, DAlloc [RSB 866.1]),
 sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
-Art. 1 [Teneur du 1. 12. 2010]
+Art. 1 [Teneur du 12. 12. 2012]
 Limites de revenu
 Les limites de revenu selon l'article 5, alinéa 1 du décret sur les allocations [RSB 866.1] sont fixées
 comme suit:
@@ -30,15 +30,15 @@ a
 
 personnes seules
 
-19 050 francs
+19 210 francs
 
 b
 
 couples
 
-28 575 francs
+28 815 francs
 
-Art. 2 [Teneur du 1. 12. 2010]
+Art. 2 [Teneur du 12. 12. 2012]
 Supplément pour enfants mineurs
 Le supplément pour enfants selon l'article 5, alinéa 1 du décret sur les allocations [RSB 866.1] est fixé
 comme suit:
@@ -47,20 +47,20 @@ a
 les deux premiers enfants,
 chacun
 
-9 945 francs
+10 035 francs
 
 b
 
 les troisième et quatrième
 enfants, chacun
 
-6 630 francs
+6 690 francs
 
 c
 
 les autres enfants, chacun
 
-3 315 francs
+3 345 francs
 
 Art. 3
 Montant de fortune librement disponible
@@ -124,3 +124,5 @@ ROB 09–30; en vigueur dès le 1. 1. 2009
 ROB 10–28; en vigueur dès le 1. 1. 2011
 1.12.2010 O
 ROB 11–1; en vigueur dès le 1. 1. 2011
+12.12.2012 O
+ROB 13–5; en vigueur dès le 1. 1. 2013

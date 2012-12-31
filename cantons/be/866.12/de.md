@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "866.12"
 title: "Verordnung über Zuschüsse für minderbemittelte Personen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/101724/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/101732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19793"
 format: "pdf"
 ---
@@ -20,41 +20,41 @@ gestützt auf Artikel 5 Absatz 1, Artikel 6 Absatz 1 Buchstabe b und Artikel 7 A
 Februar 1971 über Zuschüsse für minderbemittelte Personen (Zuschussdekret, ZuD [BSG 866.1]),
 auf Antrag der Gesundheits- und Fürsorgedirektion,
 beschliesst:
-Art. 1 [Fassung vom 1. 12. 2010]
+Art. 1 [Fassung vom 12. 12. 2012]
 Einkommensgrenzen
 Die Einkommensgrenzen gemäss Artikel 5 Absatz 1 des Zuschussdekrets [BSG 866.1] betragen für
 a
 
 Alleinstehende
 
-19 050 Franken
+19 210 Franken
 
 b
 
 Ehepaare
 
-28 575 Franken
+28 815 Franken
 
-Art. 2 [Fassung vom 1. 12. 2010]
+Art. 2 [Fassung vom 12. 12. 2012]
 Kinderzuschlag
-Der Kinderzuschlag gemäss Artikel 5 Absatz 1 des Zuschussdekrets [BSG 866.1] beträgt für
+Der Kinderzuschlag gemäss Artikel 5 Absatz 1 des Zuschussdekrets beträgt für
 a
 
 die ersten zwei Kinder je
 
-9 945 Franken
+10 035 Franken
 
 b
 
 zwei weitere Kinder je
 
-6 630 Franken
+6 690 Franken
 
 c
 
 die übrigen Kinder je
 
-3 315 Franken
+3 345 Franken
 
 Art. 3
 Vermögensfreibeträge
@@ -116,3 +116,5 @@ BAG 09–30, in Kraft am 1. 1. 2009
 BAG 10–28, in Kraft am 1. 1. 2011
 1.12.2010 V
 BAG 11–1, in Kraft am 1. 1. 2011
+12.12.2012 V
+BAG 13–5, in Kraft am 1. 1. 2013
