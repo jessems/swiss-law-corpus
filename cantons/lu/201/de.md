@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "201"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/56147/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/56148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10572"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 201
 Verordnung
 über das Zivilstandswesen
-vom 25. September 2001* (Stand 1. Januar 2010)
+vom 25. September 2001* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 98 Absatz 2a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 1,
@@ -143,7 +143,6 @@ Die Register werden in deutscher Sprache geführt.
 
 §§ 6–8 13
 §9
-
 Veröffentlichung von Zivilstandsfällen
 Zivilstandsfälle werden nur auf Verlangen und mit dem Einverständnis aller Betroffenen
 veröffentlicht.
@@ -196,9 +195,8 @@ Alle Gemeinden des Amtes Willisau, somit:
 Alberswil, Altbüron, Altishofen, Dagmersellen,
 Ebersecken, Egolzwil, Ettiswil, Fischbach,
 Gettnau, Grossdietwil, Hergiswil, Luthern,
-Menznau, Nebikon, Ohmstal, Pfaffnau, Reiden,
-Roggliswil, Schötz, Ufhusen, Wauwil, Wikon,
-Willisau, Zell 17
+Menznau, Nebikon, Pfaffnau, Reiden, Roggliswil,
+Schötz, Ufhusen, Wauwil, Wikon, Willisau, Zell 17
 
 Ebikon
 
@@ -252,27 +250,28 @@ Sursee
 Sursee
 
 Beromünster, Büron, Buttisholz, Geuensee,
-Grosswangen, Knutwil, Mauensee, Neudorf,
-Nottwil, Oberkirch, Pfeffikon, Rickenbach,
-Schenkon, Schlierbach, Sursee, Triengen 20
+Grosswangen, Knutwil, Mauensee, Nottwil,
+Oberkirch, Rickenbach, Schenkon, Schlierbach,
+Sursee, Triengen 20
 
 Wolhusen
 
 Wolhusen
 
-Doppleschwand, Entlebuch, Escholzmatt, Flühli,
-Hasle, Marbach, Romoos, Ruswil, Schüpfheim,
-Werthenstein, Wolhusen
+Doppleschwand, Entlebuch, EscholzmattMarbach, Flühli, Hasle, Romoos, Ruswil,
+Schüpfheim, Werthenstein, Wolhusen 21
 
 16
 
 Eingefügt durch Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 383).
-Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
+18
 Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).
 19
 Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
 Der Zivilstandskreis Luzerner Seegemeinden wurde aufgehoben.
 20
-Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
+21
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
 17
-18
