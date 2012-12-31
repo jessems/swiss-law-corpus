@@ -4,8 +4,8 @@ sr: "414.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/32"
 title: "Ordinanza del 5 dicembre 2003 sui contributi per le partecipazioni svizzere ai programmi dell'Unione europea in materia di educazione, formazione professionale e gioventù e per la Casa svizzera a Parigi"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/32/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-32-20080101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/32/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-32-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza
 sui contributi per le partecipazioni svizzere ai programmi dell’Unione
 europea in materia di educazione, formazione professionale e gioventù
 e per la Casa svizzera a Parigi1
-del 5 dicembre 2003 (Stato 1° gennaio 2008)
+del 5 dicembre 2003 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 capoverso 2 della legge federale dell’8 ottobre 19992 sulla
@@ -48,27 +48,28 @@ a.
 
 vi è un contratto vincolante tra la Commissione europea o l’agenzia nazionale e il coordinatore del progetto; e
 
-b.
-
-il coordinatore del progetto ha dato la sua approvazione scritta alla partecipazione.
-
 RU 2004 447
 1
-Nuovo testo giusta il n. I dell'O del 7 dic. 2007 (RU 2008 311).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
+(RU 2008 311).
 2
 RS 414.51
 3
-Introdotto dal n. I dell'O del 7 dic. 2007 (RU 2008 311).
+Introdotto dal n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008 (RU 2008 311).
 4
-Nuovo testo giusta il n. I dell'O del 7 dic. 2007 (RU 2008 311).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
+(RU 2008 311).
 
 1
 
 414.513
+b.
+
 Art. 3
 
 Scuola universitaria
 
+il coordinatore del progetto ha dato la sua approvazione scritta alla partecipazione.
 Progetti e programmi di scambio
 
 1 Le partecipazioni di scuole svizzere a progetti di scambi di classi del programma
@@ -184,11 +185,11 @@ limita ai costi del viaggio e del soggiorno.
 
 programma SOCRATES/COMENIUS è di 2 300 franchi; il contributo si limita ai
 costi del viaggio e del soggiorno, alle tasse dei corsi e ai costi del materiale.
-3 Il contributo massimo per la partecipazione a un corso di formazione continua del
 
-programma GIOVENTÙ è di 75 franchi per giorno di corso per i costi del sog5
+5
 
-Nuovo testo giusta il n. I dell'O del 7 dic. 2007 (RU 2008 311).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
+(RU 2008 311).
 
 3
 
@@ -196,7 +197,9 @@ Nuovo testo giusta il n. I dell'O del 7 dic. 2007 (RU 2008 311).
 
 Scuola universitaria
 
-giorno. I costi del viaggio sono rimborsati separatamente; il rimborso è effettuato
+3 Il contributo massimo per la partecipazione a un corso di formazione continua del
+
+programma GIOVENTÙ è di 75 franchi per giorno di corso per i costi del soggiorno. I costi del viaggio sono rimborsati separatamente; il rimborso è effettuato
 sulla base delle tariffe più vantaggiose dei trasporti pubblici.
 Art. 9
 
@@ -213,16 +216,16 @@ Domanda e decisione
 
 1 La domanda per l’ottenimento di un contributo è presentata alla Segreteria di Stato
 
-per l’educazione e la ricerca (Segreteria di Stato)7 mediante il relativo formulario.
-2 La Segreteria di Stato decide sull’assegnazione dei contributi.
+per la formazione, la ricerca e l’innovazione (SEFRI)7 mediante il relativo formulario.
+2 La SEFRI decide sull’assegnazione dei contributi.
 
 Art. 11
 
 Assegnazione
 
-1 I contributi sono assegnati dalla Segreteria di Stato mediante contratto; trattandosi
+1 I contributi sono assegnati dalla SEFRI mediante contratto; trattandosi delle parte-
 
-delle partecipazioni di cui agli articoli 3 capoverso 1 e 4 emana una decisione.
+cipazioni di cui agli articoli 3 capoverso 1 e 4 emana una decisione.
 2 Il contratto o la decisione stabiliscono:
 
 a.
@@ -255,16 +258,17 @@ Art. 13
 
 Controllo
 
-La Segreteria di Stato controlla l’utilizzo degli importi assegnati.
-
+La SEFRI controlla l’utilizzo degli importi assegnati.
 6
 7
 
 4
 
-Nuovo testo giusta il n. I dell'O del 7 dic. 2007 (RU 2008 311).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
+(RU 2008 311).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 Partecipazioni svizzere ai programmi dell’UE in materia di educazione,
 formazione professionale e gioventù. Contributi della Confederazione
@@ -300,7 +304,7 @@ Commissione di selezione
 
 1 La Commissione di selezione esamina le domande di ammissione alla Casa sviz-
 
-zera e sottopone le sue proposte alla Segreteria di Stato.
+zera e sottopone le sue proposte alla SEFRI .
 2 La Commissione è composta dei sei membri seguenti:
 
 a.
@@ -336,13 +340,11 @@ Procedura di ammissione
 1 Chi desidera soggiornare nella Casa svizzera deve presentare una domanda alla
 
 segreteria della Commissione di selezione presso la CRUS.
-2 La Segreteria di Stato decide sull’ammissione su proposta della Commissione di
-
-selezione.
+2 La SEFRI decide sull’ammissione su proposta della Commissione di selezione.
 3 Il soggiorno è limitato a un anno.
 8
 
-Introdotta dal n. I dell'O del 7 dic. 2007 (RU 2008 311).
+Introdotta dal n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008 (RU 2008 311).
 
 5
 
@@ -350,10 +352,11 @@ Introdotta dal n. I dell'O del 7 dic. 2007 (RU 2008 311).
 
 Scuola universitaria
 
-4 La Segreteria di Stato può prolungare il soggiorno di un anno, su proposta della
+4 La SEFRI
 
-Commissione di selezione. In casi eccezionali il soggiorno può essere prorogato una
-seconda volta di un anno.
+può prolungare il soggiorno di un anno, su proposta della Commissione
+di selezione. In casi eccezionali il soggiorno può essere prorogato una seconda volta
+di un anno.
 
 Sezione 6: Disposizioni finali9
 Art. 14
@@ -367,5 +370,6 @@ cembre 2007.
 
 6
 
-Nuovo testo giusta il n. I dell'O del 7 dic. 2007 (RU 2008 311).
-Introdotto dal n. I dell'O del 7 dic. 2007 (RU 2008 311).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
+(RU 2008 311).
+Introdotto dal n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008 (RU 2008 311).

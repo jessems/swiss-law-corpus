@@ -4,8 +4,8 @@ sr: "414.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/32"
 title: "Verordnung vom 5. Dezember 2003 über die Beiträge für Schweizer Teilnahmen an den Bildungs-, Berufsbildungs- und Jugendprogrammen der EU sowie für das Schweizer Haus in Paris"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/32/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-32-20080101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/32/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-32-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Beiträge für Schweizer Teilnahmen an den
 Bildungs-, Berufsbildungs- und Jugendprogrammen
 der EU sowie für das Schweizer Haus in Paris1
-vom 5. Dezember 2003 (Stand am 1. Januar 2008)
+vom 5. Dezember 2003 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 Absatz 2 des Bundesgesetzes vom 8. Oktober 19992
@@ -46,13 +46,13 @@ Es können Teilnahmen von Schweizer Institutionen, Organisationen und Unternehme
 
 AS 2004 447
 1
-Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2008 311).
 2
 SR 414.51
 3
-Eingefügt durch Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
+Eingefügt durch Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2008 311).
 4
-Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2008 311).
 
 1
 
@@ -192,7 +192,7 @@ beschränkt sich auf Reise- und Aufenthaltskosten.
 
 5
 
-Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2008 311).
 
 3
 
@@ -225,16 +225,16 @@ Beitragsgesuch und Entscheid
 
 1 Das Beitragsgesuch ist auf dem dafür bestimmten Formular beim Staatssekretariat
 
-für Bildung und Forschung (Staatssekretariat)7 einzureichen.
-2 Das Staatssekretariat entscheidet über die Beiträge.
+für Bildung, Forschung und Innovation (SBFI)7 einzureichen.
+2 Das SBFI entscheidet über die Beiträge.
 
 Art. 11
 
 Zusicherung
 
-1 Das Staatssekretariat sichert die Beiträge in einem Vertrag zu; für Teilnahmen
+1 Das SBFI sichert die Beiträge in einem Vertrag zu; für Teilnahmen nach den
 
-nach den Artikeln 3 Absatz 1 und 4 sichert es sie mit Verfügungen zu.
+Artikeln 3 Absatz 1 und 4 sichert es sie mit Verfügungen zu.
 2 In der Zusicherung wird festgehalten:
 
 a.
@@ -269,10 +269,9 @@ Stipendien nach Artikel 7 Absätze 2 Buchstabe a und 3 erfolgt pauschal.
 
 4
 
-Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2008 311).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 Gewährung von Bundesbeiträgen für Schweizer Teilnahmen an den Bildungs-,
 Berufsbildungs- und Jugendprogrammen der EU
@@ -283,7 +282,7 @@ Art. 13
 
 Überprüfung
 
-Das Staatssekretariat überprüft die Verwendung der Beiträge.
+Das SBFI überprüft die Verwendung der Beiträge.
 
 5. Abschnitt:8 Schweizer Haus in der CIUP
 Art. 13a
@@ -317,8 +316,10 @@ Auswahlkommission
 
 1 Die Auswahlkommission begutachtet Gesuche um Aufnahme in das Schweizer
 
-Haus und stellt dem Staatssekretariat Antrag.
+Haus und stellt dem SBFI Antrag.
 2 Sie besteht aus folgenden sechs Mitgliedern:
+
+8
 
 a.
 
@@ -342,11 +343,7 @@ e.
 
 einer Vertreterin oder einem Vertreter der schweizerischen Studierendenorganisationen.
 
-3 Eine Vertreterin oder ein Vertreter der CRUS präsidiert die Kommission.
-
-8
-
-Eingefügt durch Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
+Eingefügt durch Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2008 311).
 
 5
 
@@ -354,6 +351,7 @@ Eingefügt durch Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
 
 Hochschule
 
+3 Eine Vertreterin oder ein Vertreter der CRUS präsidiert die Kommission.
 4 Das Generalsekretariat der CRUS führt das Sekretariat der Kommission.
 
 Art. 13d
@@ -363,13 +361,11 @@ Aufnahmeverfahren
 1 Wer im Schweizer Haus wohnen möchte, muss ein Gesuch an das Sekretariat der
 
 Auswahlkommission bei der CRUS einreichen.
-2 Das Staatssekretariat entscheidet auf Antrag der Auswahlkommission über die
-
-Aufnahme.
+2 Das SBFI entscheidet auf Antrag der Auswahlkommission über die Aufnahme.
 3 Die Aufnahme ist auf ein Jahr befristet.
-4 Das Staatssekretariat kann die Aufnahme auf Antrag der Auswahlkommission um
-ein weiteres Jahr verlängern. In Ausnahmefällen kann es die Aufnahme nochmals
-um ein weiteres Jahr verlängern.
+4 Das SBFI kann die Aufnahme auf Antrag der Auswahlkommission um ein weiteres
+
+Jahr verlängern. In Ausnahmefällen kann es die Aufnahme nochmals um ein weiteres Jahr verlängern.
 
 6. Abschnitt: Schlussbestimmungen9
 Art. 14
@@ -383,5 +379,5 @@ Art. 14
 
 6
 
-Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
-Eingefügt durch Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2008 311).
+Eingefügt durch Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2008 311).
