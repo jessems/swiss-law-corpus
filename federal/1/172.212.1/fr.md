@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20110801-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral de l’intérieur
 (Org DFI)
-du 28 juin 2000 (Etat le 1er août 2011)
+du 28 juin 2000 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -45,9 +45,7 @@ leur santé et contre les risques sociaux;
 
 b.
 
-encourager l’excellence de la recherche et de l’enseignement en Suisse et
-renforcer leur compétitivité, en collaboration avec le Département fédéral de
-l’économie (DFE);
+…3
 
 c.
 
@@ -71,11 +69,18 @@ g.
 
 promouvoir le bien-être des enfants, des jeunes et des familles.
 
+h.4 garantir la santé et le bien-être des animaux.
 RO 2000 1837
 1
 RS 172.010
 2
 RS 172.010.1
+3
+Abrogée par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), avec
+effet au 1er janv. 2013 (RO 2012 3631).
+4
+Introduite par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), en
+vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 
 1
 
@@ -117,7 +122,7 @@ Section 1
 Secrétariat général
 Art. 3
 
-Fonctions3
+Fonctions5
 
 1 Le Secrétariat général exerce les fonctions définies à l’art. 42 LOGA et les fonc-
 
@@ -155,29 +160,29 @@ b.
 
 instruction des recours interjetés contre des offices du département;
 
-c.4 il dirige le Service de lutte contre le racisme et assure le secrétariat de la
+c.6 il dirige le Service de lutte contre le racisme et assure le secrétariat de la
 Commission fédérale contre le racisme;
-3
-4
+5
+6
 
 2
 
 Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour
 les handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
-Nouvelle teneur selon l'art. 13 al. 2 de l'O du 14 oct. 2009 sur les projets en faveur des
-droits de l'homme et de la lutte contre le racisme, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon l’art. 13 al. 2 de l’O du 14 oct. 2009 sur les projets en faveur des
+droits de l’homme et de la lutte contre le racisme, en vigueur depuis le 1er janv. 2010
 (RO 2009 5327).
 
 Organisation du Département fédéral de l’intérieur
 
-Art. 3a5
+Art. 3a7
 
 172.212.1
 
 Bureau fédéral de l’égalité pour les personnes handicapées
 
 Le Bureau fédéral de l’égalité pour les personnes handicapées accomplit les tâches
-qui lui incombent en vertu de la loi du 13 décembre 2002 sur l’égalité pour les handicapés6 et de l’ordonnance du 19 novembre 2003 sur l’égalité pour les handicapés7.
+qui lui incombent en vertu de la loi du 13 décembre 2002 sur l’égalité pour les handicapés8 et de l’ordonnance du 19 novembre 2003 sur l’égalité pour les handicapés9.
 
 Section 2
 
@@ -214,9 +219,9 @@ Bureau fédéral de l’égalité entre femmes et hommes
 pétente pour toutes les questions relevant de l’égalité entre les sexes.
 2 Il poursuit notamment les objectifs suivants:
 
-5
-6
 7
+8
+9
 
 a.
 
@@ -260,7 +265,7 @@ des publications et en gérant un centre de documentation;
 a.
 
 examiner les demandes d’aides financières prévues par la loi fédérale du
-24 mars 1995 sur l’égalité entre femmes et hommes8 et surveiller la mise en
+24 mars 1995 sur l’égalité entre femmes et hommes10 et surveiller la mise en
 œuvre des programmes d’encouragement;
 
 b.
@@ -291,7 +296,7 @@ conserver et entretenir le patrimoine culturel, encourager les échanges culture
 
 3 Dans ce cadre, l’OFC exerce les fonctions suivantes:
 
-8
+10
 
 4
 
@@ -317,7 +322,7 @@ Organisation du Département fédéral de l’intérieur
 
 172.212.1
 
-d.9 réglementer le transfert des biens culturels et gérer le service spécialisé;
+d.11 réglementer le transfert des biens culturels et gérer le service spécialisé;
 e.
 
 gérer et encourager les institutions qui ont pour mission de collecter, conserver, exploiter ou rendre accessibles les biens culturels.
@@ -326,7 +331,7 @@ gérer et encourager les institutions qui ont pour mission de collecter, conserv
 
 a.
 
-…10
+…12
 
 b.
 
@@ -340,7 +345,7 @@ Art. 7
 
 Archives fédérales suisses
 
-1 Les Archives fédérales suisses (AFS)11 sont l’autorité compétente pour l’archivage
+1 Les Archives fédérales suisses (AFS)13 sont l’autorité compétente pour l’archivage
 
 des documents de la Confédération.
 2 Elles poursuivent notamment les objectifs suivants:
@@ -392,16 +397,16 @@ Office fédéral de météorologie et de climatologie (MétéoSuisse)
 
 compétente pour les domaines météorologique et climatologique.
 
-9
-10
 11
+12
+13
 
 Nouvelle teneur selon l’art. 28 de l’O du 13 avril 2005 sur le transfert des biens culturels,
 en vigueur depuis le 1er juin 2005 (RO 2005 1883).
-Abrogée par le ch. I de l’O du 10 déc. 2004 (RO 2004 5255).
+Abrogée par le ch. I de l’O du 10 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5255).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
+de cette mod. dans tout le texte.
 
 5
 
@@ -455,7 +460,7 @@ Office fédéral de la santé publique
 
 de santé humaine et de politique nationale de la santé; il est en charge de la collaboration de la Suisse à la politique internationale de la santé, de la sécurité sociale dans
 le domaine de la maladie et des accidents et des domaines de la protection des
-consommateurs qui lui ont été délégués.12
+consommateurs qui lui ont été délégués.14
 2 Il poursuit notamment les objectifs suivants:
 
 a.
@@ -477,22 +482,23 @@ d.
 
 protéger les consommateurs contre les fraudes dans son domaine d’activité;
 
-e.13 garantir et développer durablement la sécurité sociale en ce qui concerne les
+e.15 garantir et développer durablement la sécurité sociale en ce qui concerne les
 conséquences de la maladie et des accidents;
-
-12
-13
+14
+15
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
-Introduite par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5009).
+Introduite par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5009).
 
 Organisation du Département fédéral de l’intérieur
 
 172.212.1
 
-f.14 garantir à l’ensemble de la population l’accès à des soins médicaux complets
+f.16 garantir à l’ensemble de la population l’accès à des soins médicaux complets
 et de bonne qualité, à des coûts qui restent supportables.
 3 Dans ce cadre, l’OFSP exerce les fonctions suivantes:
 
@@ -501,7 +507,7 @@ a.
 participer à la préparation et à l’élaboration des actes normatifs concernant la
 santé publique et la sécurité sociale pour ce qui est des conséquences de la
 maladie et des accidents; surveiller et coordonner leur exécution, notamment
-dans les domaines suivants:15
+dans les domaines suivants:17
 1. la lutte contre les maladies transmissibles, les maladies très répandues
 ou particulièrement dangereuses, et plus particulièrement la prévention
 des dépendances ainsi que les mesures de surveillance dans ce domaine,
@@ -511,16 +517,25 @@ des dépendances ainsi que les mesures de surveillance dans ce domaine,
 de constituer un danger pour la santé,
 5. la formation, la formation postgrade et la formation continue dans les
 filières médicales universitaires,
-6.16 l’assurance-maladie, l’assurance-accidents et l’assurance militaire;
+6.18 l’assurance-maladie, l’assurance-accidents et l’assurance militaire;
 
-b.17 piloter la recherche dans le domaine sanitaire, dans le domaine de l’assurance-maladie, de l’assurance-accidents et de l’assurance militaire, et dans
+b.19 piloter la recherche dans le domaine sanitaire, dans le domaine de l’assurance-maladie, de l’assurance-accidents et de l’assurance militaire, et dans
 les domaines de la formation, de la formation postgrade et de la formation
 continue dans les filières médicales universitaires;
-c.18 participer au pilotage de processus importants en matière de politique de la
+c.20 participer au pilotage de processus importants en matière de politique de la
 santé et de politique sociale et à l’élaboration des bases nécessaires à cet
 égard;
-d.19 fournir des informations sur la protection de la santé, des assurés et des
+d.21 fournir des informations sur la protection de la santé, des assurés et des
 consommateurs;
+
+16
+17
+18
+
+19
+20
+21
+
 e.
 
 étudier les effets des mesures législatives et autres sur la santé;
@@ -529,37 +544,32 @@ f.
 
 assurer une collaboration active sur le plan international.
 
+Introduite par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5009).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5009).
+Introduit par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009). Nouvelle teneur selon
+le ch. 3 de l’annexe à l’O du 27 avril 2005, en vigueur depuis le 1er juillet 2005
+(RO 2005 2885).
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 avril 2005, en vigueur depuis le
+1er juillet 2005 (RO 2005 2885).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5009).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5009).
+
+7
+
+172.212.1
 Art. 10
+
+Chancellerie fédérale et départements
 
 Office fédéral de la statistique
 
 1 L’Office fédéral de la statistique (OFS) est l’autorité compétente en matière de sta-
 
 tistique officielle suisse.
-14
-15
-16
-
-17
-18
-19
-
-Introduite par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
-Introduit par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009). Nouvelle teneur selon
-le ch. 3 de l’annexe à l’O du 27 avril 2005, en vigueur depuis le 1er juillet 2005
-(RO 2005 2885).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 avril 2005, en vigueur depuis le
-1er juillet 2005 (RO 2005 2885).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
-
-7
-
-172.212.1
-
-Chancellerie fédérale et départements
-
 2 Il poursuit notamment les objectifs suivants de manière indépendante sur le plan
 
 technique et selon des principes scientifiques:
@@ -618,19 +628,24 @@ matière de sécurité sociale.
 
 2 Il poursuit notamment les objectifs suivants:
 
-a.20 garantir la sécurité sociale en ce qui concerne les conséquences de la vieillesse, de l’invalidité et du décès du soutien de famille ainsi que la perte de
+a.22 garantir la sécurité sociale en ce qui concerne les conséquences de la vieillesse, de l’invalidité et du décès du soutien de famille ainsi que la perte de
 gain des personnes devant effectuer le service militaire, le service civil ou la
 protection civile.
+b.
 
-20
-21
+22
 
 8
 
-b.
-
 développer durablement les assurances sociales en tenant compte de la
 conjoncture économique et sociale et de son évolution;
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5009).
+
+Organisation du Département fédéral de l’intérieur
+
+172.212.1
 
 c.
 
@@ -639,16 +654,9 @@ jeunes et de la maternité;
 
 d.
 
-...21
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
-Abrogée par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
-
-Organisation du Département fédéral de l’intérieur
+…23
 
 e.
-
-172.212.1
 
 s’employer à réaliser un équilibre social entre les catégories ayant des capacités financières différentes;
 
@@ -676,46 +684,47 @@ assurances sociales; coordonner et harmoniser les différentes mesures tant au
 sein de son propre domaine de compétence qu’avec les autres mesures de
 politique sociale de la Confédération, des cantons et des communes.
 
-Art. 1222
+Art. 1224
 
-…23
-Art. 1324
+Office vétérinaire fédéral
 
-Secrétariat d’Etat à l’éducation et à la recherche (SER)
+1 L’Office vétérinaire fédéral (OVF) est le centre de compétences de la Confédéra-
 
-1 Le Secrétariat d’Etat à l’éducation et à la recherche (SER) est l’autorité compétente
+tion dans les domaines de la santé animale, de la protection des animaux et de la
+protection des espèces dans le commerce international.
+2 Se fondant sur les résultats de la recherche scientifique, il poursuit notamment les
 
-de la Confédération pour les questions nationales et internationales relevant de
-l’éducation en général et de la formation universitaire, de la recherche et du domaine
-spatial. Dans ses domaines de compétence, il coopère étroitement avec les autres
-services fédéraux, notamment l’Office fédéral de la formation professionnelle et de
-la technologie (OFFT).
-2 Le Secrétariat d’Etat est dirigé par le Secrétaire d’Etat.
-3 Le domaine des EPF (art. 16) est rattaché au SER.
-4 Le SER poursuit notamment les objectifs suivants:
-
-22
-23
-24
-
+objectifs suivants:
 a.
 
-promouvoir l’excellence et l’efficacité de la recherche, de l’enseignement et
-des prestations de services dans les hautes écoles universitaires suisses (y
-compris les EPF), la valorisation du savoir et le dialogue entre la science et
-la société;
+garantir que les animaux sont exempts d’épizooties transmissibles à d’autres
+animaux et à l’homme;
 
 b.
 
-renforcer la compétitivité du site suisse d’enseignement supérieur et de
-recherche;
+veiller à la protection des animaux contre les douleurs, les maux ou les
+dommages et à l’utilisation durable des animaux vivant à l’état sauvage;
 
-Abrogé par le ch. 3 de l’annexe à l’O du 27 avril 2005, avec effet au 1er juillet 2005
-(RO 2005 2885).
-Abrogé par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005
-(RO 2004 4123).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4123).
+c.
+
+veiller à la protection des consommateurs et à l’assurance de la qualité lors
+de la production, de l’importation et de l’exportation des denrées alimentaires d’origine animale;
+
+d.
+
+encourager l’ouverture des marchés aux animaux et aux produits animaux.
+
+3 L’Institut de virologie et d’immunoprophylaxie (IVI) est subordonné à l’OVF, en
+
+tant qu’institut de recherche. L’IVI est le centre de compétences de la Confédération
+en matière de lutte contre les épizooties. Il se consacre notamment au diagnostic, à la
+surveillance et au contrôle des épizooties hautement contagieuses dans le but
+d’empêcher les dommages sanitaires et économiques; il procède également à l’enregistrement des vaccins à usage vétérinaire.
+23
+24
+
+Abrogée par le ch. I de l’O du 15 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5009).
+Nouvelle teneur selon le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 
 9
 
@@ -723,119 +732,84 @@ Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le
 
 Chancellerie fédérale et départements
 
-c.
+4 Dans le domaine de la législation sur les denrées alimentaires, l’OVF accomplit les
+tâches liées à l’engraissement et à l’abattage du bétail ainsi qu’à la production de la
+viande, contrôle l’importation, le transit et l’exportation de la viande et des produits
+carnés et veille à l’assurance de la qualité du lait et des autres denrées alimentaires
+d’origine animale; pour le reste, le domaine des denrées alimentaires relève de
+l’OFSP.
+5 L’Unité fédérale pour la filière alimentaire (UFAL) est rattachée administrativement à l’OVF. Elle est dirigée conjointement par les directeurs de l’Office fédéral de
+l’agriculture, de l’OVF et de l’OFSP. Elle soutient ces offices dans la surveillance de
+l’exécution de la législation phytosanitaire et de la législation relative aux aliments
+pour animaux, à la santé animale, à la protection des animaux et aux denrées alimentaires, ainsi que dans l’élaboration du plan de contrôle national. Par sa fonction de
+coordination, elle contribue à garantir la sécurité alimentaire à toutes les étapes de la
+chaîne de production alimentaire.
 
-encourager la coopération scientifique à l’échelle internationale, notamment
-en intégrant les hautes écoles dans l’espace européen d’enseignement supérieur et de recherche;
-
-d.
-
-développer le secteur de l’enseignement supérieur et de la recherche en
-visant une répartition claire des tâches, le resserrement des liens entre les
-hautes écoles et une coopération étroite;
-
-e.
-
-accroître la mobilité des membres de la communauté des hautes écoles;
-
-f.
-
-coordonner et promouvoir la recherche et les applications spatiales, notamment dans le cadre de la coopération internationale.
-
-5 Dans le cadre de ces objectifs, le SER exerce les fonctions suivantes:
-
-10
-
-a.
-
-il dirige le secteur de la politique de la science, de la recherche, de l’enseignement universitaire et de la politique spatiale, coordonne les activités y
-afférentes au sein de l’administration fédérale et assure une prise en considération appropriée des positions de la Confédération au sein des organes de
-coordination ainsi que la coopération partenariale avec les cantons;
-
-b.
-
-il prépare et met en œuvre les politiques et les orientations stratégiques dans
-les secteurs relevant de sa compétence. Il prépare notamment les contrats et
-les mandats de prestations pour les institutions placées sous la responsabilité
-de la Confédération ou notablement subventionnées par elle, et en contrôle
-la mise en œuvre;
-
-c.
-
-il gère la coopération internationale et encourage les contacts avec les partenaires étrangers; dans son domaine de compétence, il défend en particulier
-les intérêts de la Suisse au sein des organisations internationales et des programmes de coopération internationaux et développe les relations internationales, notamment avec l’Union européenne;
-
-d.
-
-il assure le lien entre le département et le domaine des EPF et lui sert
-d’interlocuteur pour les affaires relevant de la politique suisse de la science
-et pour les questions concernant la gestion du domaine des EPF par le département et le Conseil fédéral;
-
-e.
-
-il sert d’interlocuteur aux institutions scientifiques nationales pour les questions relevant de sa compétence et entretient, notamment dans le domaine
-spatial, les contacts avec l’industrie et les utilisateurs;
-
-f.
-
-il soutient les universités cantonales, les instituts et les projets universitaires
-ainsi que les institutions chargées d’encourager la recherche, les établissements de recherche et les services scientifiques auxiliaires;
-
-g.
-
-il assure la reconnaissance des certificats de maturité gymnasiale cantonaux
-et étrangers, organise les examens fédéraux de maturité et octroie des subsides de formation.
-
-Organisation du Département fédéral de l’intérieur
-
-172.212.1
-
-Art. 14 et 1525
+…25
+Art. 1326
+Art. 14 et 1527
 
 Chapitre 3
 
 Unités de l’administration fédérale décentralisée
 
-Art. 1626
+Art. 1628
 
 Domaine des EPF
 
 Le domaine des EPF participe à la politique fédérale de l’enseignement supérieur, de
 la recherche et de la technologie.
-Art. 16a27
+Art. 16a29
 
 Domaine des écoles polytechniques fédérales
 
 Les tâches et l’organisation du domaine des écoles polytechniques fédérales
-(domaine des EPF) sont régies par la loi du 4 octobre 1991 sur les EPF28 et par
-l’ordonnance du 19 novembre 2003 sur le domaine des EPF29.
-Art. 16b30
+(domaine des EPF) sont régies par la loi du 4 octobre 1991 sur les EPF30 et par
+l’ordonnance du 19 novembre 2003 sur le domaine des EPF31.
+25
+26
+27
+28
+29
+
+30
+31
+
+10
+
+Abrogé par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005
+(RO 2004 4123).
+Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), avec
+effet au 1er janv. 2013 (RO 2012 3631).
+Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005
+(RO 2004 4123).
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 19 nov. 2003 sur le domaine des
+EPF, en vigueur depuis le 1er janv. 2004 (RO 2004 305).
+Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
+des produits thérapeutiques (RO 2001 3025). Nouvelle teneur selon le ch. 4 de l’annexe 3
+à l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+RS 414.110
+RS 414.110.3
+
+Organisation du Département fédéral de l’intérieur
+
+Art. 16b32
+
+172.212.1
 
 Ecole polytechnique fédérale de Zurich et
 Ecole polytechnique fédérale de Lausanne
 
 Les tâches et l’organisation de l’Ecole polytechnique fédérale de Zurich (EPFZ) et
 de l’Ecole polytechnique fédérale de Lausanne (EPFL) sont régies par la loi du
-4 octobre 1991 sur les EPF31 et par les ordonnances édictées par le Conseil des EPF
+4 octobre 1991 sur les EPF33 et par les ordonnances édictées par le Conseil des EPF
 en exécution de cette loi.
-Art. 16c32
+Art. 16c34
 
 Etablissements de recherche du domaine des EPF
 
 Les tâches et l’organisation des quatre établissements de recherche du domaine des
-EPF ci-après sont régies par la loi du 4 octobre 1991 sur les EPF33 et par les ordonnances édictées par le Conseil des EPF en exécution de cette loi:
-
-25
-26
-27
-
-28
-29
-30
-31
-32
-33
-
+EPF ci-après sont régies par la loi du 4 octobre 1991 sur les EPF35 et par les ordonnances édictées par le Conseil des EPF en exécution de cette loi:
 a.
 
 Institut Paul Scherrer (PSI);
@@ -843,28 +817,6 @@ Institut Paul Scherrer (PSI);
 b.
 
 Institut fédéral de recherches sur la forêt, la neige et le paysage (WSL);
-
-Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005
-(RO 2004 4123).
-Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 19 nov. 2003 sur le domaine des
-EPF, en vigueur depuis le 1er janv. 2004 (RO 2004 305).
-Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
-des produits thérapeutiques (RO 2001 3025). Nouvelle teneur selon le ch. 4 de l'annexe 3
-à l'O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-RS 414.110
-RS 414.110.3
-Introduit par le ch. 4 de l'annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
-2010 (RO 2010 3175).
-RS 414.110
-Introduit par le ch. 4 de l'annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
-2010 (RO 2010 3175).
-RS 414.110
-
-11
-
-172.212.1
-
-Chancellerie fédérale et départements
 
 c.
 
@@ -875,36 +827,25 @@ d.
 Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
 (EAWAG).
 
-Art. 16d34
+Art. 16d36
 
 Musée national suisse
 
 Les tâches et l’organisation du Musée national suisse (MNS) sont régies par la loi du
-12 juin 2009 sur les musées et les collections35.
-Art. 16e36
+12 juin 2009 sur les musées et les collections37.
+Art. 16e38
 
 Fondation Pro Helvetia
 
 1 Les tâches et l’organisation de la fondation Pro Helvetia sont régies par la loi
 
-fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia37.
+fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia39.
 2 Le personnel de la fondation Pro Helvetia est engagé sur la base d’un contrat
 
-soumis au code des obligations38.
-Art. 16f39
+soumis au code des obligations40.
 
-Swissmedic, Institut suisse des produits thérapeutiques
-
-Les tâches et l’organisation de Swissmedic, Institut suisse des produits thérapeutiques, sont régies par la loi du 15 décembre 2000 sur les produits thérapeutiques40 et
-par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des
-produits thérapeutiques41.
-Art. 16g42
-
-Commission de haute surveillance de la prévoyance professionnelle
-
-Les tâches et l’organisation de la Commission de haute surveillance de la prévoyance professionnelle sont régies par loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité43 et par le règlement
-d’organisation et de gestion édicté sur cette base.
-
+32
+33
 34
 35
 36
@@ -912,28 +853,39 @@ d’organisation et de gestion édicté sur cette base.
 38
 39
 40
-41
-42
-43
 
-12
-
-Introduit par le ch. 4 de l'annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
+Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
+2010 (RO 2010 3175).
+RS 414.110
+Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
+2010 (RO 2010 3175).
+RS 414.110
+Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
 2010 (RO 2010 3175).
 RS 432.30
-Introduit par le ch. 4 de l'annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
+Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
 2010 (RO 2010 3175).
 RS 447.1
 RS 220
-Introduit par le ch. 4 de l'annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
-2010 (RO 2010 3175).
-RS 812.21
-RS 812.216
-Introduit par le ch. I de l’O du 10 juin 2011, en vigueur depuis le 1er août 2011
-(RO 2011 3321).
-RS 831.40
 
-Organisation du Département fédéral de l’intérieur
+11
+
+172.212.1
+Art. 16f41
+
+Chancellerie fédérale et départements
+
+Swissmedic, Institut suisse des produits thérapeutiques
+
+Les tâches et l’organisation de Swissmedic, Institut suisse des produits thérapeutiques, sont régies par la loi du 15 décembre 2000 sur les produits thérapeutiques42 et
+par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des
+produits thérapeutiques43.
+Art. 16g44
+
+Commission de haute surveillance de la prévoyance professionnelle
+
+Les tâches et l’organisation de la Commission de haute surveillance de la prévoyance professionnelle sont régies par loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité45 et par le règlement
+d’organisation et de gestion édicté sur cette base.
 
 Chapitre 4
 
@@ -943,36 +895,40 @@ Art. 17
 
 Règlement d’organisation
 
-172.212.1
-
 Le département édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
 Art. 18
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et
-hommes44 est abrogée.
+hommes46 est abrogée.
 Art. 19
 
 Modification du droit en vigueur
 
-...45
+…47
 Art. 20
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2000.
 
+41
+42
+43
 44
 45
+46
+47
 
+12
+
+Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
+2010 (RO 2010 3175).
+RS 812.21
+RS 812.216
+Introduit par le ch. I de l’O du 10 juin 2011, en vigueur depuis le 1er août 2011
+(RO 2011 3321).
+RS 831.40
 [RO 1988 408]
-Les modifications peuvent être consultées au RO 2000 1837.
-
-13
-
-172.212.1
-
-14
-
-Chancellerie fédérale et départements
+Les mod. peuvent être consultées au RO 2000 1837.

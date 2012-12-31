@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI)"
 short: "OV-EDI"
 lang: "de"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20110801-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Departement des Innern
 172.212.1
 
 (OV-EDI)
-vom 28. Juni 2000 (Stand am 1. August 2011)
+vom 28. Juni 2000 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -44,9 +44,7 @@ ihre Gesundheit und vor sozialen Risiken geschützt sind;
 
 b.
 
-eine hohe Qualität von Forschung und Lehre in der Schweiz fördern und in
-Zusammenarbeit mit dem Eidgenössischen Volkswirtschaftsdepartement
-(EVD) deren Wettbewerbsfähigkeit stärken;
+…3
 
 c.
 
@@ -66,22 +64,26 @@ f.
 
 Diskriminierungen bekämpfen und die Chancengleichheit fördern;
 
-g.
-
-das Wohl der Kinder, der Jugendlichen und der Familien fördern.
-
 AS 2000 1837
 1
 SR 172.010
 2
 SR 172.010.1
+3
+Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
 
 1
 
 172.212.1
-Art. 2
+g.
 
 Bundeskanzlei und eidgenössische Departemente
+
+das Wohl der Kinder, der Jugendlichen und der Familien fördern;
+
+h.4 die Gesundheit und das Wohlergehen der Tiere gewährleisten.
+Art. 2
 
 Grundsätze der Departementstätigkeit
 
@@ -116,7 +118,7 @@ Bundesverwaltung
 1. Abschnitt: Das Generalsekretariat
 Art. 3
 
-Funktionen3
+Funktionen5
 
 1 Das Generalsekretariat übt die Funktionen nach Artikel 42 RVOG aus und nimmt
 
@@ -147,37 +149,39 @@ Es besorgt die Rechtsanwendung, Rechtsprechung und Rechtsberatung und
 begleitet die Rechtsetzungsarbeiten.
 
 2 Darüber hinaus erfüllt das Generalsekretariat folgende besonderen Aufgaben:
-
-a.
-
-3
+4
+5
 
 2
 
-Es übt die Aufsicht aus über die dem Bund unterstehenden gemeinnützigen
-Stiftungen.
-
+Eingefügt durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3631).
 Eingefügt durch Anhang 2 Ziff. 2 der Behindertengleichstellungsverordnung vom
 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4501).
 
 Organisationsverordnung für das EDI
 
-b.
-
 172.212.1
+
+a.
+
+Es übt die Aufsicht aus über die dem Bund unterstehenden gemeinnützigen
+Stiftungen.
+
+b.
 
 Es instruiert Beschwerden gegen Verfügungen von Ämtern des Departements.
 
-c.4 Es führt die Fachstelle für Rassismusbekämpfung und das Sekretariat der
+c.6 Es führt die Fachstelle für Rassismusbekämpfung und das Sekretariat der
 Eidgenössischen Kommission gegen Rassismus.
-Art. 3a5
+Art. 3a7
 
 Eidgenössisches Büro für die Gleichstellung der Menschen
 mit Behinderungen
 
 Das Eidgenössische Büro für die Gleichstellung von Menschen mit Behinderungen
 erfüllt die Aufgaben nach dem Behindertengleichstellungsgesetz vom 13. Dezember
-20026 und der Behindertengleichstellungsverordnung vom 19. November 20037.
+20028 und der Behindertengleichstellungsverordnung vom 19. November 20039.
 
 2. Abschnitt: Gemeinsame Bestimmungen für die Ämter
 Art. 4
@@ -199,18 +203,10 @@ Bereich ihrer Aufgaben und im Rahmen der aussenpolitischen Ziele der
 Schweiz vertreten die Ämter, in Absprache mit dem EDA, dem EVD (Aussenwirtschaft) und gegebenenfalls mit anderen Departementen und Bundesämtern, die
 Schweiz in internationalen Organisationen und wirken in nationalen und internationalen Fachgremien sowie bei der Erarbeitung und dem Vollzug von völkerrechtlichen Verträgen mit.
 
-3. Abschnitt: Die Ämter im Einzelnen
-Art. 5
-
-Eidgenössisches Büro für die Gleichstellung von Frau und Mann
-
-1 Das Eidgenössische Büro für die Gleichstellung von Frau und Mann (EBG) ist die
-
-Fachbehörde für die Gleichstellung der Geschlechter.
-4
-5
 6
 7
+8
+9
 
 Fassung gemäss Art. 13 Abs. 2 der V vom 14. Okt. 2009 über Menschenrechts- und
 Antirassismusprojekte, in Kraft seit 1. Jan. 2010 (AS 2009 5327).
@@ -225,6 +221,14 @@ SR 151.31
 
 Bundeskanzlei und eidgenössische Departemente
 
+3. Abschnitt: Die Ämter im Einzelnen
+Art. 5
+
+Eidgenössisches Büro für die Gleichstellung von Frau und Mann
+
+1 Das Eidgenössische Büro für die Gleichstellung von Frau und Mann (EBG) ist die
+
+Fachbehörde für die Gleichstellung der Geschlechter.
 2 Das EBG verfolgt insbesondere folgende Ziele:
 
 a.
@@ -250,15 +254,15 @@ Behörden und Private aus und kann Gutachten erstellen.
 
 c.
 
-Es informiert und sensibilisiert die Öffentlichkeit, indem es sich an Projekten von gesamtschweizerischer und internationaler Bedeutung beteiligt, Tagungen organisiert, Publikationen herausgibt und eine Dokumentationsstelle
-führt.
+Es informiert und sensibilisiert die Öffentlichkeit, indem es sich an Projekten von gesamtschweizerischer und internationaler Bedeutung beteiligt,
+Tagungen organisiert, Publikationen herausgibt und eine Dokumentationsstelle führt.
 
 4 Darüber hinaus erfüllt das EBG folgende besonderen Aufgaben:
 
 a.
 
 Es prüft Gesuche um Finanzhilfen nach dem Gleichstellungsgesetz vom
-24. März 19958 und überwacht die Durchführung der Förderungsprogramme.
+24. März 199510 und überwacht die Durchführung der Förderungsprogramme.
 
 b.
 
@@ -278,6 +282,10 @@ satzfragen, für Kulturförderung und für die Erhaltung und Vermittlung kulture
 Werte.
 2 Das BAK verfolgt insbesondere folgende Ziele:
 
+10
+
+4
+
 a.
 
 Rahmenbedingungen schaffen und sicherstellen, die ein unabhängiges Kulturschaffen und ein vielfältiges Kulturangebot ermöglichen;
@@ -288,21 +296,17 @@ das kulturelle Erbe erhalten und pflegen, den kulturellen Austausch in der
 Schweiz und mit dem Ausland unterstützen und die Verständigung zwischen
 den Sprach- und Kulturgemeinschaften fördern.
 
-3 Zur Verfolgung dieser Ziele nimmt das BAK folgende Funktionen wahr:
-
-a.
-
-8
-
-4
-
-Es gestaltet eine umfassende Kulturpolitik des Bundes und setzt sie um.
-
 SR 151.1
 
 Organisationsverordnung für das EDI
 
 172.212.1
+
+3 Zur Verfolgung dieser Ziele nimmt das BAK folgende Funktionen wahr:
+
+a.
+
+Es gestaltet eine umfassende Kulturpolitik des Bundes und setzt sie um.
 
 b.
 
@@ -314,7 +318,7 @@ c.
 Es ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse im
 Kulturbereich und beaufsichtigt und koordiniert ihren Vollzug.
 
-d.9 Es regelt den Kulturgütertransfer und führt die Fachstelle.
+d.11 Es regelt den Kulturgütertransfer und führt die Fachstelle.
 e.
 
 Es betreibt und fördert Institutionen, welche der Sammlung, Erhaltung, Erschliessung und Vermittlung von Kulturgut dienen.
@@ -323,7 +327,7 @@ Es betreibt und fördert Institutionen, welche der Sammlung, Erhaltung, Erschlie
 
 a.
 
-…10
+…12
 
 b.
 
@@ -358,8 +362,8 @@ das Archivwesen auf nationaler und internationaler Ebene fördern.
 
 3 Zur Verfolgung dieser Ziele nimmt das BAR folgende Funktionen wahr:
 
-9
-10
+11
+12
 
 a.
 
@@ -375,6 +379,17 @@ c.
 
 Es entwickelt und fördert die Informationsverwaltung in seinem Kompetenzbereich.
 
+Fassung gemäss Art. 28 der Kulturgütertransferverordnung vom 13. April 2005, in Kraft
+seit 1. Juni 2005 (AS 2005 1883).
+Aufgehoben durch Ziff. I der V vom 10. Dez. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 5255).
+
+5
+
+172.212.1
+
+Bundeskanzlei und eidgenössische Departemente
+
 d.
 
 Es entscheidet über die Archivwürdigkeit der Unterlagen des Bundes auf
@@ -384,16 +399,8 @@ e.
 
 Es erschliesst das Archivgut, wertet es aus und vermittelt den Benutzerinnen
 und Benutzern den Zugang zu den Archiven.
-Fassung gemäss Art. 28 der Kulturgütertransferverordnung vom 13. April 2005, in Kraft
-seit 1. Juni 2005 (AS 2005 1883).
-Aufgehoben durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5255).
 
-5
-
-172.212.1
 Art. 8
-
-Bundeskanzlei und eidgenössische Departemente
 
 Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz)
 
@@ -411,7 +418,8 @@ b.
 
 bei der Erbringung der Dienstleistungen die Bedürfnisse der Landesteile und
 Sprachregionen berücksichtigen und mit anderen Bundesstellen sowie nationalen und internationalen Institutionen, insbesondere mit den Kantonen,
-Gemeinden, Hochschulen, der Armee und der Nationalen Alarmzentrale zusammenarbeiten.
+Gemeinden, Hochschulen, der Armee und der Nationalen Alarmzentrale
+zusammenarbeiten.
 
 3 Zur Verfolgung dieser Ziele nimmt MeteoSchweiz folgende Funktionen wahr:
 
@@ -446,10 +454,10 @@ Bundesamt für Gesundheit
 
 Gesundheit, für die nationale Gesundheitspolitik, für die Mitarbeit der Schweiz in
 der internationalen Gesundheitspolitik, für die soziale Sicherheit in den Bereichen
-Krankheit und Unfall sowie für die ihm übertragenen Bereiche des Konsumentenschutzes.11
+Krankheit und Unfall sowie für die ihm übertragenen Bereiche des Konsumentenschutzes.13
 2 Das BAG verfolgt insbesondere folgende Ziele:
 
-11
+13
 
 6
 
@@ -462,6 +470,13 @@ b.
 neue Bedrohungen für die Gesundheit früh erkennen und zur wirksamen
 Bewältigung von Krisen jederzeit bereit sein;
 
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5009).
+
+Organisationsverordnung für das EDI
+
+172.212.1
+
 c.
 
 die Bevölkerung und die im Gesundheitsbereich tätigen Kreise mit den nötigen Informationen über Fragen der Gesundheit und der gesundheitlichen
@@ -472,21 +487,18 @@ d.
 die Konsumentinnen und Konsumenten in seinem Tätigkeitsbereich vor
 Täuschung schützen;
 
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
-
-Organisationsverordnung für das EDI
-
-172.212.1
-
-e.12 die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall gewährleisten und nachhaltig weiterentwickeln;
-f.13 den Zugang der gesamten Bevölkerung zu einer umfassenden medizinischen
+e.14 die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall
+gewährleisten und nachhaltig weiterentwickeln;
+f.15 den Zugang der gesamten Bevölkerung zu einer umfassenden medizinischen
 Betreuung und einer qualitativ guten Pflege bei weiterhin tragbaren Gesundheitskosten sicherstellen.
 3 Zur Verfolgung dieser Ziele nimmt das BAG folgende Funktionen wahr:
 
 a.
 
 Es ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse über
-das öffentliche Gesundheitswesen wie auch über die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall und beaufsichtigt und koordiniert ihren Vollzug, insbesondere in folgenden Bereichen:14
+das öffentliche Gesundheitswesen wie auch über die soziale Sicherheit
+gegenüber den Folgen von Krankheit und Unfall und beaufsichtigt und
+koordiniert ihren Vollzug, insbesondere in folgenden Bereichen:16
 1. Überwachung und Bekämpfung übertragbarer, stark verbreiteter oder
 bösartiger Krankheiten, namentlich auch Prävention von Suchtkrankheiten,
 2. Strahlenschutz,
@@ -494,21 +506,40 @@ bösartiger Krankheiten, namentlich auch Prävention von Suchtkrankheiten,
 4. Umgang mit Lebensmitteln unter Vorbehalt der Zuständigkeit des Bundesamtes für Veterinärwesen (BVET) sowie mit Heilmitteln, Betäubungsmitteln, Organismen, Chemikalien und Gegenständen, welche die
 Gesundheit gefährden können,
 5. Aus-, Weiter- und Fortbildung in den akademischen Medizinalberufen,
-6.15 Kranken-, Unfall- und Militärversicherung;
+6.17 Kranken-, Unfall- und Militärversicherung;
 
-b.16 Es steuert die Forschung auf dem Gebiet der Gesundheit, der Kranken-, Unfall- und Militärversicherung und der Aus-, Weiter- und Fortbildung in den
-akademischen Medizinalberufen.
-c.17 Es wirkt mit bei der Steuerung von wichtigen gesundheits- und sozialpolitischen Prozessen und bei der Erarbeitung der dafür notwendigen Grundlagen.
-d.18 Es informiert über den Gesundheits-, Konsumenten- und Versicherungsschutz.
+b.18 Es steuert die Forschung auf dem Gebiet der Gesundheit, der Kranken-,
+Unfall- und Militärversicherung und der Aus-, Weiter- und Fortbildung in
+den akademischen Medizinalberufen.
+c.19 Es wirkt mit bei der Steuerung von wichtigen gesundheits- und sozialpolitischen Prozessen und bei der Erarbeitung der dafür notwendigen Grundlagen.
 
-12
-13
 14
 15
 16
 17
 18
+19
 
+Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5009).
+Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5009).
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5009).
+Eingefügt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009). Fassung gemäss
+Anhang Ziff. 3 der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
+Fassung gemäss Anhang Ziff. 3 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2885).
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5009).
+
+7
+
+172.212.1
+
+Bundeskanzlei und eidgenössische Departemente
+
+d.20 Es informiert über den Gesundheits-, Konsumenten- und Versicherungsschutz.
 e.
 
 Es überprüft die Wirkung rechtsetzender und anderer Massnahmen auf die
@@ -518,22 +549,7 @@ f.
 
 Es stellt eine aktive internationale Zusammenarbeit sicher.
 
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009). Fassung gemäss
-Anhang Ziff. 3 der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
-Fassung gemäss Anhang Ziff. 3 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
-(AS 2005 2885).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
-
-7
-
-172.212.1
 Art. 10
-
-Bundeskanzlei und eidgenössische Departemente
 
 Bundesamt für Statistik
 
@@ -570,7 +586,8 @@ Kreise in statistischen Fragen.
 
 b.
 
-Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der öffentlichen Statistik vor und setzt sie um und erstellt das vierjährige statistische Mehrjahresprogramm.
+Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der
+öffentlichen Statistik vor und setzt sie um und erstellt das vierjährige statistische Mehrjahresprogramm.
 
 c.
 
@@ -589,34 +606,34 @@ Systeme, insbesondere in das statistische System der Europäischen Union.
 
 Art. 11
 
-Bundesamt für Sozialversicherungen19
+Bundesamt für Sozialversicherungen21
 
 1 Das Bundesamt für Sozialversicherungen (BSV) ist die Fachbehörde für die sozia-
 
 le Sicherheit.
-2 Das BSV verfolgt insbesondere folgende Ziele:
-
-a.20 die soziale Sicherheit gewährleisten gegenüber den Folgen von Alter, Invalidität und Verlust der versorgenden Person sowie bei Erwerbsausfall von
-Wehr-, Zivildienst- und Zivilschutzpflichtigen.
-b.
-
-19
-
 20
+21
 
 8
 
-die Sozialversicherungen unter Berücksichtigung der gesellschaftlichen und
-wirtschaftlichen Situation und deren Veränderungen nachhaltig weiterentwickeln;
-
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5009).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
 
 Organisationsverordnung für das EDI
 
 172.212.1
+
+2 Das BSV verfolgt insbesondere folgende Ziele:
+
+a.22 die soziale Sicherheit gewährleisten gegenüber den Folgen von Alter, Invalidität und Verlust der versorgenden Person sowie bei Erwerbsausfall von
+Wehr-, Zivildienst- und Zivilschutzpflichtigen.
+b.
+
+die Sozialversicherungen unter Berücksichtigung der gesellschaftlichen und
+wirtschaftlichen Situation und deren Veränderungen nachhaltig weiterentwickeln;
 
 c.
 
@@ -624,7 +641,7 @@ die Familien-, Jugend- und Kinderpolitik sowie die Mutterschaft unterstützen un
 
 d.
 
-…21
+…23
 
 e.
 
@@ -650,38 +667,35 @@ d.
 Es fördert im Bereich der Sozialversicherungen die Zusammenarbeit zwischen den interessierten Kreisen. Es koordiniert und harmonisiert die verschiedenen Massnahmen sowohl innerhalb seines Zuständigkeitsbereiches
 wie auch mit den weiteren sozialpolitischen Massnahmen von Bund, Kantonen und Gemeinden.
 
-Art. 1222
+Art. 1224 Bundesamt für Veterinärwesen
+1 Das Bundesamt für Veterinärwesen (BVET) ist das Kompetenzzentrum des Bun-
 
-…23
-Art. 1324
+des für die Bereiche Tiergesundheit, Tierschutz und Artenschutz im internationalen
+Handel.
+2 Das BVET verfolgt, gestützt auf die wissenschaftlichen Grundlagen, insbesondere
 
-Staatssekretariat für Bildung und Forschung (SBF)
+folgende Ziele:
 
-1 Das Staatssekretariat für Bildung und Forschung (SBF) ist die Fachbehörde des
-
-Bundes für national und international ausgerichtete Fragen der allgemeinen und der
-universitären Bildung, der Forschung sowie der Raumfahrt. In seinem Zuständigkeitsbereich arbeitet es dabei mit den anderen Bundesstellen, namentlich mit dem
-Bundesamt für Berufsbildung und Technologie (BBT) eng zusammen.
-2 Es wird durch die Staatssekretärin oder den Staatssekretär geleitet.
-3 Der ETH-Bereich (Art. 16) ist dem SBF zugeordnet.
-4 Das SBF verfolgt insbesondere folgende Ziele:
-
-a.
-
-21
 22
 23
 24
 
-eine qualitativ hoch stehende und effiziente Forschung, Lehre und Dienstleistung an den schweizerischen universitären Hochschulen (einschliesslich
-ETH), die Valorisierung des Wissens sowie den Dialog zwischen der Wissenschaft und der Gesellschaft fördern;
-Aufgehoben durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
-Aufgehoben durch Anhang Ziff. 3 der V vom 27. April 2005, mit Wirkung
-seit 1. Juli 2005 (AS 2005 2885).
-Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4123).
-Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4123).
+a.
+
+Es stellt sicher, dass die Tiere frei sind von Tierseuchen, die auf andere Tiere
+und auf den Menschen übertragbar sind.
+
+b.
+
+Es sorgt für den Schutz der Tiere vor Schmerzen, Leiden oder Schäden und
+für die nachhaltige Nutzung frei lebender Tiere.
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5009).
+Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 5009).
+Fassung gemäss Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3631).
 
 9
 
@@ -689,123 +703,115 @@ Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
 
 Bundeskanzlei und eidgenössische Departemente
 
-b.
-
-die Wettbewerbsfähigkeit des schweizerischen Hochschul- und Forschungsplatzes stärken;
-
 c.
 
-die internationale wissenschaftliche Zusammenarbeit fördern, namentlich
-durch Einbindung der Hochschulen in den europäischen Hochschul- und
-Forschungsraum;
+Es sorgt für den Konsumentenschutz und die Qualitätssicherung beim
+Gewinnen sowie beim Ein- und Ausführen von Lebensmitteln tierischer
+Herkunft.
 
 d.
 
-das Hochschul- und Forschungswesen weiterentwickeln in Richtung einer
-klaren Aufgabenteilung, starken Vernetzung und intensiven Zusammenarbeit;
+Es fördert die Öffnung der Märkte für Tiere und tierische Produkte.
 
-e.
+3 Dem
 
-die Mobilität der Hochschulangehörigen erhöhen;
+BVET ist als Forschungsanstalt das Institut für Viruskrankheiten und
+Immunprophylaxe (IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes
+im Bereich der Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung gesundheitlicher und wirtschaftlicher Schäden sowie mit der Registrierung von
+Impfstoffen für Tiere.
 
-f.
+4 Das BVET nimmt im Bereich der Lebensmittelgesetzgebung die Aufgaben im
 
-die Erforschung und die Nutzung des Weltraums, insbesondere im Rahmen
-der internationalen Zusammenarbeit, koordinieren und fördern.
+Zusammenhang mit der Mast, der Schlachtung und der Fleischgewinnung wahr,
+kontrolliert die Ein-, Durch- und Ausfuhr von Fleisch und Fleischerzeugnissen und
+sorgt für die Sicherung der Qualität der Milch und anderer Lebensmittel tierischer
+Herkunft; im Übrigen ist der Lebensmittelbereich Sache des BAG.
+5 Dem BVET ist die Bundeseinheit für die Lebensmittelkette (BLK) administrativ
 
-5 Zur Verfolgung dieser Ziele nimmt das SBF folgende Funktionen wahr:
+zugewiesen. Die BLK wird von den Direktorinnen und Direktoren des Bundesamtes
+für Landwirtschaft, des BVET und des BAG gemeinsam geführt. Sie unterstützt
+diese Ämter bei der Aufsicht über den Vollzug der Pflanzengesundheits-, Futtermittel-, Tierseuchen-, Tierschutz- und Lebensmittelgesetzgebung sowie bei der
+Erarbeitung des nationalen Kontrollplans. Als Koordinationsstelle trägt sie zur
+Gewährleistung der Lebensmittelsicherheit auf allen Produktionsstufen entlang der
+Lebensmittelkette bei.
+
+…25
+Art. 1326
+Art. 14–1527
+
+25
+26
+27
 
 10
 
-a.
-
-Es leitet den Bereich Wissenschafts-, Forschungs-, Hochschul- und Weltraumpolitik, koordiniert die entsprechenden Tätigkeiten innerhalb der Bundesverwaltung und stellt eine adäquate Berücksichtigung der Positionen des
-Bundes in den Koordinationsgremien sowie die partnerschaftliche Zusammenarbeit mit den Kantonen sicher.
-
-b.
-
-Es bereitet in seinem Zuständigkeitsbereich die Politik und die strategischen
-Entscheidungen vor und setzt diese um. Namentlich bereitet es für Institutionen, deren Träger der Bund ist oder die vom Bund massgeblich unterstützt werden, Leistungsvereinbarungen und Leistungsaufträge vor und kontrolliert deren Umsetzung.
-
-c.
-
-Es betreut die internationale Zusammenarbeit und fördert die Kontakte zu
-ausländischen Partnern; es vertritt insbesondere in seinem Zuständigkeitsbereich die schweizerischen Interessen in den internationalen Organisationen, Programmen und Kooperationen, und entwickelt die internationalen
-Beziehungen namentlich im EU-Rahmen weiter.
-
-d.
-
-Es stellt die Verbindung zwischen dem Departement und dem ETH-Bereich
-sicher und ist dessen Ansprechpartner für alle Geschäfte mit Bedeutung für
-die gesamtschweizerische Wissenschaftspolitik sowie für alle Belange, welche die Führung des ETH-Bereichs durch Departement und Bundesrat
-betreffen.
-
-e.
-
-Es ist Ansprechpartner der nationalen wissenschaftlichen Institutionen für
-alle Fragen aus seinem Zuständigkeitsbereich und pflegt, insbesondere im
-Weltraumbereich, die Kontakte zu Industrie und Nutzern.
-
-f.
-
-Es fördert die kantonalen Universitäten, die universitären Hochschulinstitutionen und Projekte, die Institutionen der Forschungsförderung, die Forschungsinstitutionen und die wissenschaftlichen Hilfsdienste.
-
-g.
-
-Es besorgt die Anerkennung kantonaler und ausländischer gymnasialer Maturitäten, führt die eidgenössischen Maturitätsprüfungen durch und gewährt
-Ausbildungsbeihilfen.
+Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4123).
+Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
+Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4123).
 
 Organisationsverordnung für das EDI
 
 172.212.1
 
-Art. 14–1525
-
 3. Kapitel:
 Verwaltungseinheiten der dezentralen Bundesverwaltung
-Art. 1626
+Art. 1628
 
 ETH-Bereich
 
 Der Bereich der Eidgenössischen Technischen Hochschulen (ETH-Bereich) wirkt
 bei der Vorbereitung der Hochschul-, Forschungs- und Technologiepolitik des Bundes mit.
-Art. 16a27
+Art. 16a29
 
 Bereich der Eidgenössischen Technischen Hochschulen
 
-Aufgaben und Organisation des Bereichs der Eidgenössischen Technischen Hochschulen (ETH-Bereich) sind im ETH-Gesetz vom 4. Oktober 199128 und in der
-Verordnung ETH-Bereich vom 19. November 200329 geregelt.
-Art. 16b30
+Aufgaben und Organisation des Bereichs der Eidgenössischen Technischen Hochschulen (ETH-Bereich) sind im ETH-Gesetz vom 4. Oktober 199130 und in der
+Verordnung ETH-Bereich vom 19. November 200331 geregelt.
+Art. 16b32
 
 Eidgenössische Technische Hochschule Zürich und
 Eidgenössische Technische Hochschule Lausanne
 
 Aufgaben und Organisation der Eidgenössischen Technischen Hochschule Zürich
 (ETHZ) und der Eidgenössischen Technischen Hochschule Lausanne (ETHL) sind
-im ETH-Gesetz vom 4. Oktober 199131 und in gestützt darauf erlassenen Verordnungen des ETH-Rates geregelt.
-Art. 16c32
+im ETH-Gesetz vom 4. Oktober 199133 und in gestützt darauf erlassenen Verordnungen des ETH-Rates geregelt.
+Art. 16c34
 
 Forschungsanstalten des ETH-Bereichs
 
-Aufgaben und Organisation der folgenden vier Forschungsanstalten des ETH-Bereichs sind im ETH-Gesetz vom 4. Oktober 199133 und in gestützt darauf erlassenen
+Aufgaben und Organisation der folgenden vier Forschungsanstalten des ETH-Bereichs sind im ETH-Gesetz vom 4. Oktober 199135 und in gestützt darauf erlassenen
 Verordnungen des ETH-Rates geregelt:
-a.
-
-25
-26
-27
 
 28
 29
+
 30
 31
 32
 33
+34
+35
+
+a.
 
 Paul-Scherrer-Institut (PSI);
 
-Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4123).
+b.
+
+Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft (WSL);
+
+c.
+
+Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA);
+
+d.
+
+Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und
+Gewässerschutz (EAWAG).
+
 Fassung gemäss Anhang Ziff. II 3 der V vom 19. Nov. 2003 über den Bereich der
 Eidgenössischen Technischen Hochschulen, in Kraft seit 1. Jan. 2004 (AS 2004 305).
 Eingefügt durch Art. 13 Ziff. 2 der Organisationsverordnung für das Schweizerische
@@ -823,50 +829,44 @@ SR 414.110
 11
 
 172.212.1
+Art. 16d36
 
 Bundeskanzlei und eidgenössische Departemente
-
-b.
-
-Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft (WSL);
-
-c.
-
-Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA);
-
-d.
-
-Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz (EAWAG).
-
-Art. 16d34
 
 Schweizerisches Nationalmuseum
 
 Aufgaben und Organisation des Schweizerischen Nationalmuseums (SNM) sind im
-Museums- und Sammlungsgesetz vom 12. Juni 200935 geregelt.
-Art. 16e36
+Museums- und Sammlungsgesetz vom 12. Juni 200937 geregelt.
+Art. 16e38
 
 Stiftung «Pro Helvetia»
 
 1 Aufgaben und Organisation der Stiftung «Pro Helvetia» sind im Bundesgesetz
 
-vom 17. Dezember 196537 betreffend die Stiftung «Pro Helvetia»geregelt.
-2 Das Personal der Pro Helvetia wird nach Obligationenrecht38 angestellt.
+vom 17. Dezember 196539 betreffend die Stiftung «Pro Helvetia»geregelt.
+2 Das Personal der Pro Helvetia wird nach Obligationenrecht40 angestellt.
 
-Art. 16f39
+Art. 16f41
 
 Swissmedic, Schweizerisches Heilmittelinstitut
 
-Aufgaben und Organisation von Swissmedic, dem Schweizerischen Heilmittelinstitut, sind im Heilmittelgesetz vom 15. Dezember 200040 und in der Organisationsverordnung vom 28. September 200141 für das Schweizerische Heilmittelinstitut geregelt.
-Art. 16g42
+Aufgaben und Organisation von Swissmedic, dem Schweizerischen Heilmittelinstitut, sind im Heilmittelgesetz vom 15. Dezember 200042 und in der Organisationsverordnung vom 28. September 200143 für das Schweizerische Heilmittelinstitut
+geregelt.
+Art. 16g44
 
 Oberaufsichtskommission Berufliche Vorsorge
 
 Aufgaben und Organisation der Oberaufsichtskommission Berufliche Vorsorge sind
-im Bundesgesetz vom 25. Juni 198243 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge und im gestützt darauf erlassenen Organisations- und Geschäftsreglement geregelt.
+im Bundesgesetz vom 25. Juni 198245 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge und im gestützt darauf erlassenen Organisations- und
+Geschäftsreglement geregelt.
 
-34
-35
+4. Kapitel: Schlussbestimmungen
+Art. 17
+
+Geschäftsordnung
+
+Das Departement erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
+
 36
 37
 38
@@ -875,6 +875,8 @@ im Bundesgesetz vom 25. Juni 198243 über die berufliche Alters-, Hinterlassenen
 41
 42
 43
+44
+45
 
 12
 
@@ -895,33 +897,27 @@ SR 831.40
 
 Organisationsverordnung für das EDI
 
-172.212.1
-
-4. Kapitel: Schlussbestimmungen
-Art. 17
-
-Geschäftsordnung
-
-Das Departement erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
 Art. 18
+
+172.212.1
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Februar 198844 über das Büro für die Gleichstellung von
+Die Verordnung vom 24. Februar 198846 über das Büro für die Gleichstellung von
 Frau und Mann wird aufgehoben.
 Art. 19
 
 Änderung bisherigen Rechts
 
-…45
+…47
 Art. 20
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2000 in Kraft.
 
-44
-45
+46
+47
 
 [AS 1988 408]
 Die Änderungen können unter AS 2000 1837 konsultiert werden.
