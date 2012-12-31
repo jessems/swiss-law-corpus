@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordinanza del 15 ottobre 2008 sul sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell'Ufficio federale di polizia (Ordinanza IPAS)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-700-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-700-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’Ufficio federale di polizia
 361.2
 
 (Ordinanza IPAS)
-del 15 ottobre 2008 (Stato 1° gennaio 2010)
+del 15 ottobre 2008 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 19 della legge federale del 13 giugno 20081 sui sistemi
@@ -781,155 +781,18 @@ Oggetti (numero, tipo, osservazioni)
 
 11
 
-12
+361.2
 
-22
+Coordinamento e prestazioni di servizio della polizia
 
-G
-A
-A
+Allegato 222
+(art. 6 cpv. 2)
 
-G
-
-A
-
-G
-
-G
-A
-
-G
-
-A
-
-G
-G
-G
-
-G
-G
-G
-
-G
-G
-
-G
-
-G
-
-G
-A
-A
-
-G
-G
-G
-
-G
-G
-G
-
-G
-G
-
-G
-
-G
-
-G
-A
-A
-
-G
-G
-G
-
-G
-G
-G
-
-G
-G
-
-G
-
-G
-
-G
-A
-A
-
-G
-G
-A
-
-G
-G
-A
-
-A
-
-G
-
-G
-
-G
-A
-A
-
-G
-G
-A
-
-G
-G
-A
-
-A
-
-PR CO
-
-DOC. D’IDENTITÀ
-PR CO D-B FA
-
-RICERCA
-SCOMPARSI
-
-PR CO D-B FA
-
-NSIS
-
-PR CO D-B FA
-
-EUROPOL
-
-PR CO D-B FA
-
-INTERPOL
-
-PR CO D-B FA
-
-G
-
-G
-A
-G
-
-D-B FA
-
+Diritti d’accesso a IPAS
+G = Get (visualizzare)
+A = Add (visualizzare, introdurre dati, modificare e cancellare i dati registrati dall’unità amministrativa)
+Servizi
 AFIS-DNA
-
-–
-
-–
-
-A
-A
-A
-
-GPA
-
-Nuovo testo giusta il n. II 16 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
 
 Divisione Sistemi nazionali di polizia
 Divisione AFIS-DNA
@@ -939,331 +802,555 @@ Ufficio centrale Armi
 Ufficio centrale Esplosivi e pirotecnica
 Settore Tifoseria violenta
 
-Servizi
+22
 
-Allegato 222
-(art. 6 cpv. 2)
+12
 
-Coordinamento e prestazioni di servizio della polizia
+INTERPOL
 
-G = Get (visualizzare)
-A = Add (visualizzare, introdurre dati, modificare e cancellare i dati registrati dall’unità amministrativa)
+EUROPOL
 
-Diritti d’accesso a IPAS
+NSIS
+
+RICERCA
+SCOMPARSI
+
+DOC.
+D’IDENTITÀ
+
+GPA
+
+D-B FA
+
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR
+
+CO D-B FA
+
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR CO
+
+G
+A
+G
+
+G
+A
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+
+G
+G
+G
+
+G
+G
+A
+
+G
+G
+A
+
+A
+
+A
+
+G
+A
+A
+
+G
+G
+G
+
+G
+G
+
+G
+A
+A
+
+G
+G
+G
+
+G
+A
+A
+
+G
+G
+G
+
+G
+G
+
+G
+A
+A
+
+G
+G
+A
+
+A
+
+G
+A
+A
+
+G
+G
+A
+
+A
+
+A
+A
+A
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+–
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+–
+
+Nuovo testo giusta il n. II 16 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione (RU 2009 6937). Aggiornato dal
+n. 8 dell’all. all’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
 
 361.2
+
+Ordinanza IPAS
+
+Polizia giudiziaria federale
+AFIS-DNA
+
+PGF
+Servizio di protezione dei testimoni
+Divisione Coordinazione
+Commissariato Controllo JANUS & IPAS
+Controllo IPAS
+
+INTERPOL
+
+EUROPOL
+
+NSIS
+
+RICERCA
+SCOMPARSI
+
+DOC.
+D’IDENTITÀ
+
+GPA
+
+D-B FA
+
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR CO
+
+G
+G
+G
+G
+A
+
+G
+G
+G
+G
+A
+
+G
+G
+A
+G
+A
+
+G
+G
+G
+G
+A
+
+G
+G
+G
+G
+A
+
+G
+G
+G
+G
+A
+
+G
+G
+G
+G
+A
+
+G
+G
+G
+G
+A
+
+G
+G
+G
+G
+A
+
+G
+G
+A
+G
+A
+
+G
+G
+A
+G
+A
+
+G
+G
+A
+G
+A
+
+G
+G
+A
+G
+A
+
+G
+G
+G
+G
+A
+
+G
+G
+G
+G
+A
+
+G
+G
+A
+G
+A
+
+G
+G
+G
+G
+A
+
+G
+G
+G
+G
+A
+
+G
+G
+A
+G
+A
+
+G
+G
+G
+G
+A
+
+A
+
+G
+G
+A
+G
+A
+
+G
+G
+G
+G
+A
+
+A
+
+A
+G
+A
+A
+A
+
+Cooperazione internazionale di polizia
+AFIS-DNA
 
 Divisione Interventi e ricerche
 Divisione Cooperazione operativa di polizia
 
-Cooperazione internazionale di polizia
+INTERPOL
 
-Centrale operativa – Commissariato con
-compiti segnaletici
-Commissariato Controllo JANUS & IPAS
-Controllo IPAS
-Divisione Coordinazione
-Divisioni Indagini, Osservazione e Comando
+EUROPOL
 
-Polizia giudiziaria federale
-
-Ordinanza IPAS
-
-G
-G
-
-G
-G
-
-D-B FA
-
-G
-A
-G
-G
-
-G
-A
-A
-G
-
-G
-G
-
-G
-G
-
-A
-A
-
-G
-A
-A
-G
-
-A
-
-A
-A
-
-G
-A
-A
-G
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-G
-A
-G
-G
-
-A
-
-A
-A
-
-G
-A
-G
-G
-
-A
-G
-A
-A
-G
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-G
-A
-G
-G
-
-A
-
-A
-A
-
-G
-A
-G
-G
-
-A
-G
-A
-A
-G
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-G
-A
-G
-G
-
-G
-
-G
-G
-
-A
-
-G
-A
-G
-G
-
-G
-
-G
-G
-
-G
-A
-G
-G
-
-G
-
-A
-
-A
-A
-
-G
-G
-
-G
-G
-
-PR CO
-
-DOC. D’IDENTITÀ
-
-G
-A
-A
-G
-
-A
-
-PR CO D-B FA
+NSIS
 
 RICERCA
 SCOMPARSI
 
-G
-A
-G
-G
+DOC.
+D’IDENTITÀ
 
-G
-
-PR CO D-B FA
-
-NSIS
-
-G
-A
-G
-G
-
-A
-
-PR CO D-B FA
-
-EUROPOL
-
-G
-A
-G
-G
-
-A
-
-PR CO D-B FA
-
-G
-A
-A
-G
-
-A
-
-PR CO
-
-DOC. D’IDENTITÀ
-
-PR CO D-B FA
-
-RICERCA
-SCOMPARSI
-
-PR CO D-B FA
-
-NSIS
-
-PR CO D-B FA
-
-EUROPOL
-
-PR CO D-B FA
-
-INTERPOL
-
-G
-A
-A
-G
-
-PR CO D-B FA
-
-AFIS-DNA
-
-G
-A
-G
-G
-
-G
-A
-G
-G
-
-A
-
-G
-A
-G
-G
-
-A
-
-G
-
-G
-
-G
-
-G
-
-PR CO D-B FA
-
-INTERPOL
+GPA
 
 D-B FA
 
-AFIS-DNA
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR CO
+
+G
+G
+
+G
+G
+
+A
+A
+
+A
+A
+
+A
+A
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+G
+G
+
+A
+A
+
+G
+G
+
+A
+A
 
 13
 
-A
-A
-
-GPA
-
-A
-A
-A
-A
-
-A
-
-GPA
-
 361.2
 
-14
+Coordinamento e prestazioni di servizio della polizia
+
+Stato maggiore
+AFIS-DNA
+
+Consulente per la protezione dei dati
+Servizio giuridico
+Ufficio di comunicazione in materia di
+riciclaggio di denaro
+
+INTERPOL
+
+EUROPOL
+
+NSIS
+
+RICERCA
+SCOMPARSI
+
+DOC.
+D’IDENTITÀ
+
+GPA
+
+D-B FA
+
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR CO D-B FA
+
+PR CO
+
+G
+G
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+G
+G
+
+G
+
+G
+
+G
+G
+G
+
+G
+
+G
+
+G
+G
+G
+
+G
+
+G
+
+G
+G
+G
+
+G
+
+G
+
+G
+G
+G
+
+G
+
+G
+
+G
+–
+A
+
+Servizio federale di sicurezza
+AFIS-DNA
+
+D-B FA
 
 Settore Analisi dei rischi
 Commissariato Sicurezza dei magistrati e
@@ -1271,197 +1358,160 @@ delle rappresentanze estere
 Commissariato Sicurezza dei visitatori
 stranieri
 
-Servizio federale di sicurezza
+14
 
-Consulente per la protezione dei dati
-Servizio giuridico
-Ufficio di comunicazione in materia di
-riciclaggio di denaro
+INTERPOL
 
-Stato maggiore
+PR CO D-B FA
+
+EUROPOL
+
+PR CO D-B FA
+
+NSIS
+
+PR CO D-B FA
+
+RICERCA
+SCOMPARSI
+PR CO D-B FA
+
+DOC.
+D’IDENTITÀ
+PR CO D-B FA
+
+GPA
+
+PR CO
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+–
+–
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+–
 
 361.2
 
-G
+Ordinanza IPAS
 
-G
-G
-G
+Fornitore di servizi informatici
+AFIS-DNA
 
-G
-G
-G
+Responsabile di progetto e amministratori
+del sistema
 
-G
-G
-G
+INTERPOL
 
-G
+EUROPOL
 
-G
-
-G
-G
-G
-
-G
-
-G
-G
-
-G
-
-G
-
-G
-G
-G
-
-G
-
-G
-G
-
-G
-
-G
-
-G
-G
-G
-
-G
-
-G
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-G
-
-PR CO
-
-DOC. D’IDENTITÀ
-
-G
-G
-G
-
-PR CO D-B FA
+NSIS
 
 RICERCA
 SCOMPARSI
 
-G
+DOC.
+D’IDENTITÀ
+
+GPA
+
+D-B FA
 
 PR CO D-B FA
 
-NSIS
-
-G
+PR CO D-B FA
 
 PR CO D-B FA
 
-EUROPOL
-
-G
-
 PR CO D-B FA
 
-INTERPOL
-
-G
-
 PR CO D-B FA
-
-G
 
 PR CO
 
-DOC. D’IDENTITÀ
+G
 
-PR CO D-B FA
+G
 
-RICERCA
-SCOMPARSI
+G
 
-PR CO D-B FA
+G
 
-NSIS
+G
 
-PR CO D-B FA
+G
 
-EUROPOL
+G
 
-PR CO D-B FA
+G
 
-INTERPOL
+G
 
-PR CO D-B FA
+G
 
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+Dipartimento federale della difesa, della protezione della popolazione e dello sport
+Servizio delle attività informative della Confederazione
 AFIS-DNA
 
-G
-
 D-B FA
-
-G
-G
-G
-
-D-B FA
-
-AFIS-DNA
-
-–
-
-–
-–
-
-GPA
-
-G
-–
-A
-
-GPA
-
-Coordinamento e prestazioni di servizio della polizia
-
-G
-
-G
-
-D-B FA
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
 
 Lotta contro il terrorismo
 Lotta contro l’estremismo
@@ -1474,7 +1524,6 @@ Sensori trasversali
 Rilevamento dei dati/smistamento
 OSINT
 Servizio degli stranieri
-analisi
 
 G
 G
@@ -1487,163 +1536,91 @@ G
 G
 G
 G
-G
-
-D-B FA
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-G
-
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-PR CO
-
-DOC. D’IDENTITÀ
-
-G
-
-PR CO D-B FA
-
-RICERCA
-SCOMPARSI
-
-G
-
-PR CO D-B FA
-
-NSIS
-
-G
-
-PR CO D-B FA
-
-EUROPOL
-
-PR CO D-B FA
 
 INTERPOL
 
 PR CO D-B FA
 
-AFIS-DNA
-
-Servizio delle attività informative della Confederazione
-
 G
-
-PR CO
-
-DOC. D’IDENTITÀ
-
-PR CO D-B FA
-
-RICERCA
-SCOMPARSI
-
-PR CO D-B FA
-
-NSIS
-
-PR CO D-B FA
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
 
 EUROPOL
 
 PR CO D-B FA
 
-INTERPOL
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+NSIS
 
 PR CO D-B FA
 
-AFIS-DNA
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
 
-Dipartimento federale della difesa, della protezione della popolazione e dello sport
+RICERCA
+SCOMPARSI
+PR CO D-B FA
 
-Responsabile di progetto e amministratori
-del sistema
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
 
-Fornitore di servizi informatici
+DOC.
+D’IDENTITÀ
+PR CO D-B FA
 
-Ordinanza IPAS
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
 
-–
+GPA
+
+PR CO
+
 –
 –
 –
@@ -1658,16 +1635,16 @@ Ordinanza IPAS
 
 15
 
-GPA
-
-G
-
-GPA
-
 361.2
 
-16
+Coordinamento e prestazioni di servizio della polizia
 
+AFIS-DNA
+
+D-B FA
+
+analisi
+ComCenter
 Legenda
 AFIS-DNA
 INTERPOL
@@ -1681,30 +1658,19 @@ PR
 CO
 GPA
 
-ComCenter
-
-361.2
+16
 
 G
+G
+
+INTERPOL
 
 PR CO D-B FA
 
 G
-
 G
 
-G
-
-G
-
-PR CO
-
-DOC. D’IDENTITÀ
-
-PR CO D-B FA
-
-RICERCA
-SCOMPARSI
+EUROPOL
 
 PR CO D-B FA
 
@@ -1712,11 +1678,8 @@ NSIS
 
 PR CO D-B FA
 
-EUROPOL
-
-PR CO D-B FA
-
-INTERPOL
+G
+G
 
 Categoria «AFIS-DNA»
 Categoria «Interpol»
@@ -1731,13 +1694,25 @@ Contenuto
 Sistema di gestione delle pratiche e degli atti di fedpol
 
 G
+G
 
-D-B FA
+RICERCA
+SCOMPARSI
+PR CO D-B FA
 
-AFIS-DNA
+G
+G
 
-–
+DOC.
+D’IDENTITÀ
+PR CO D-B FA
+
+G
+G
 
 GPA
 
-Coordinamento e prestazioni di servizio della polizia
+PR CO
+
+–
+–
