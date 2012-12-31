@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.111"
 title: "Verordnung zum Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2011-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.111/versions/1156/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.111/versions/2643/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1127"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Waldgesetz des Kantons Aargau
 
 (AWaV)
 
-Vom 16.12.1998 (Stand 01.09.2011)
+Vom 16.12.1998 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Die Aussenseite der äussersten Baumstämme und -strünke, die ein Mindestalter von 15 Jahren aufweisen, bestimmt den Verlauf der Stockgrenze. An die Stockgrenze schliesst ein Waldsaum von in der Regel 2 m Breite an, dessen Aussenrand die Waldgrenze bildet. Bei Sträuchern liegt die Waldgrenze in der Regel 1 m ausserhalb der äussersten Stockausschläge.
 
-<sup>2</sup> Innerhalb des Waldsaumes gelten die Pflege- und Bewirtschaftungsgrundsätze gemäss Waldgesetzgebung. Eine dauernde oder intensive landwirtschaftliche Nutzung ist ausgeschlossen.
+<sup>2</sup> Innerhalb des Waldsaums[^4] gelten die Pflege- und Bewirtschaftungsgrundsätze gemäss Waldgesetzgebung. Eine dauernde oder intensive landwirtschaftliche Nutzung ist ausgeschlossen.
 
 <sup>3</sup> Besteht innerhalb des Waldsaumes eine eindeutige, dauernde Abgrenzung, wie eine Mauer oder eine Strasse, so gilt diese als Waldgrenze. Wo Wald an eine Bauzone grenzt, gilt auch eine innerhalb des Waldsaumes gelegene Parzellengrenze als Waldgrenze.
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### § 3 Bei der Nutzungsplanung a) Waldgrenzenplan
 
-<sup>1</sup> Beim Erlass und bei der Revision von Nutzungsplänen nach der Gesetzgebung über die Raumplanung[^4] bezeichnet das Kreisforstamt vorgängig die Waldgrenze im Gelände in jenem Bereich, wo Bauzonen an den Wald grenzen oder in Zukunft grenzen sollen.
+<sup>1</sup> Beim Erlass und bei der Revision von Nutzungsplänen nach der Gesetzgebung über die Raumplanung[^5] bezeichnet das Kreisforstamt vorgängig die Waldgrenze im Gelände in jenem Bereich, wo Bauzonen an den Wald grenzen oder in Zukunft grenzen sollen.
 
 <sup>2</sup> Die Einwohnergemeinde veranlasst die notwendigen Einmessungen und die Erstellung des Waldgrenzenplanes im Massstab der Grundbuchpläne.
 
@@ -178,7 +178,7 @@ beschliesst:
 
 <sup>1</sup> Die Abteilung Wald des Departementes Bau, Verkehr und Umwelt ist zuständig für Bewilligungen zur Veräusserung von Wald im Eigentum von Gemeinden und Korporationen und zur Teilung von Wald. \*
 
-<sup>2</sup> Bedarf die Veräusserung oder Teilung zugleich einer Bewilligung nach der Gesetzgebung über das bäuerliche Bodenrecht[^5], so erfolgen beide Entscheide gleichzeitig und koordiniert.
+<sup>2</sup> Bedarf die Veräusserung oder Teilung zugleich einer Bewilligung nach der Gesetzgebung über das bäuerliche Bodenrecht[^6], so erfolgen beide Entscheide gleichzeitig und koordiniert.
 
 # 4. Forstliche Planung; Waldbewirtschaftung
 
@@ -281,13 +281,13 @@ beschliesst:
 
 <sup>2</sup> Einsprachen, Einwendungen und Erklärungen über eine Verfahrensbeteiligung sind schriftlich einzureichen und haben einen Antrag und eine Begründung zu enthalten. \*
 
-<sup>3</sup> Wer es unterlässt, Einsprache gegen den Waldgrenzenplan oder Einwendungen gegen das Rodungsgesuch zu erheben oder sich am Waldfeststellungsverfahren zu beteiligen, obwohl Anlass dazu bestanden hätte, kann den ergehenden Entscheid nicht anfechten. Vorbehalten bleiben die Bestimmungen des Verwaltungsrechtspflegegesetzes[^6] über die Wiederherstellung bei unverschuldeter Säumnis. \*
+<sup>3</sup> Wer es unterlässt, Einsprache gegen den Waldgrenzenplan oder Einwendungen gegen das Rodungsgesuch zu erheben oder sich am Waldfeststellungsverfahren zu beteiligen, obwohl Anlass dazu bestanden hätte, kann den ergehenden Entscheid nicht anfechten. Vorbehalten bleiben die Bestimmungen des Verwaltungsrechtspflegegesetzes[^7] über die Wiederherstellung bei unverschuldeter Säumnis. \*
 
 <sup>4</sup> Gegen Entscheide der Kreisforstämter über Waldgrenzenpläne und Waldfeststellungen kann beim Departement Bau, Verkehr und Umwelt Beschwerde geführt werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar. \*
 
 <sup>5</sup> Entscheide der Abteilung Wald des Departementes Bau, Verkehr und Umwelt über Rodungsgesuche können beim Regierungsrat durch Beschwerde angefochten werden. \*
 
-<sup>6</sup> Entscheide der Abteilung Wald des Departementes Bau, Verkehr und Umwelt über die Ausgleichsabgabe können bei der Schätzungskommission gemäss Baugesetzgebung durch Beschwerde angefochten werden. \*
+<sup>6</sup> Entscheide der Abteilung Wald des Departementes Bau, Verkehr und Umwelt über die Ausgleichsabgabe können beim Spezialverwaltungsgericht mit Beschwerde angefochten werden. \*
 
 ###### § 33 \* b) Veranstaltungen
 
@@ -299,13 +299,13 @@ beschliesst:
 
 ###### § 35 d) Beschwerdeberechtigte Organisationen
 
-<sup>1</sup> Die Einsprache- und Beschwerdeberechtigung von gesamtkantonalen und regionalen Organisationen richtet sich nach § 4 Abs. 3 des Baugesetzes[^7].
+<sup>1</sup> Die Einsprache- und Beschwerdeberechtigung von gesamtkantonalen und regionalen Organisationen richtet sich nach § 4 Abs. 3 des Baugesetzes[^8].
 
 ###### § 36 Publikation, Inkrafttreten
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren.
 
-<sup>2</sup> Sie tritt zusammen mit dem Waldgesetz des Kantons Aargau (AWaG) vom 1. Juli 1997[^8] und dem Dekret zum Waldgesetz des Kantons Aargau (Walddekret, AWaD) vom 3. November 1998[^9] am 1. März 1999 in Kraft.
+<sup>2</sup> Sie tritt zusammen mit dem Waldgesetz des Kantons Aargau (AWaG) vom 1. Juli 1997[^9] und dem Dekret zum Waldgesetz des Kantons Aargau (Walddekret, AWaD) vom 3. November 1998[^10] am 1. März 1999 in Kraft.
 
 <sup>3</sup> Für bewilligungspflichtige Veranstaltungen gemäss § 20, welche bis 31. Dezember 1999 durchgeführt werden sollen, gilt ein vereinfachtes Verfahren ohne Auflage und Publikation.
 
@@ -313,10 +313,10 @@ beschliesst:
 
 <sup>1</sup> Durch diese Verordnung werden aufgehoben:
 
-- a) die Verordnung über den Begriff des Waldes sowie die Verfahren betreffend Waldfeststellung und Rodungsbewilligung (Forstverordnung, FoV) vom 16. Februar 1994[^10];
-- b) die Verordnung über Beiträge an ausserordentliche Massnahmen bei Waldschäden vom 24. März 1986[^11];
-- c) die Dienstinstruktion für die Gemeinde-, Korporations- und Gerechtigkeitsförster vom 15. Juli 1950[^12];
-- d) die Verordnung über die Ausbildung von Waldarbeitern vom 18. März 1960[^13].
+- a) die Verordnung über den Begriff des Waldes sowie die Verfahren betreffend Waldfeststellung und Rodungsbewilligung (Forstverordnung, FoV) vom 16. Februar 1994[^11];
+- b) die Verordnung über Beiträge an ausserordentliche Massnahmen bei Waldschäden vom 24. März 1986[^12];
+- c) die Dienstinstruktion für die Gemeinde-, Korporations- und Gerechtigkeitsförster vom 15. Juli 1950[^13];
+- d) die Verordnung über die Ausbildung von Waldarbeitern vom 18. März 1960[^14].
 
 Aarau, 16. Dezember 1998
 
@@ -369,6 +369,7 @@ Pfirter
 | 25.05.2011 | 01.09.2011 | § 32 Abs. 2 | geändert | 2011/4-02 |
 | 25.05.2011 | 01.09.2011 | § 32 Abs. 3 | geändert | 2011/4-02 |
 | 25.05.2011 | 01.09.2011 | § 32 Abs. 4 | geändert | 2011/4-02 |
+| 27.06.2012 | 01.01.2013 | § 32 Abs. 6 | geändert | 2012/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -405,19 +406,21 @@ Pfirter
 | § 32 Abs. 4 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 32 Abs. 5 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 774 |
 | § 32 Abs. 6 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 774 |
+| § 32 Abs. 6 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 33 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 473 |
 | § 34 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 774 |
 
 [^1]: SAR 931.100
 [^2]: SAR 271.200
 [^3]: SAR 661.110
-[^4]: SR 700
-[^5]: SR 211.412.11
-[^6]: SAR 271.200
-[^7]: SAR 713.100
-[^8]: AGS 1999 S. 1 (SAR 931.100)
-[^9]: AGS 1999 S. 16 (SAR 931.110)
-[^10]: AGS Bd. 14 S. 557; 1996 S. 2
-[^11]: AGS Bd. 12 S. 33
-[^12]: AGS 1996 S. 308
-[^13]: AGS Bd. 5 S. 5
+[^4]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+[^5]: SR 700
+[^6]: SR 211.412.11
+[^7]: SAR 271.200
+[^8]: SAR 713.100
+[^9]: AGS 1999 S. 1 (SAR 931.100)
+[^10]: AGS 1999 S. 16 (SAR 931.110)
+[^11]: AGS Bd. 14 S. 557; 1996 S. 2
+[^12]: AGS Bd. 12 S. 33
+[^13]: AGS 1996 S. 308
+[^14]: AGS Bd. 5 S. 5
