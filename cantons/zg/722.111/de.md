@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.111"
 title: "Vollziehungsverordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/722.111/versions/791/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/722.111/versions/1112/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20626"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Gebäudeversicherung
 
-Vom 29. Januar 1980 (Stand 1. Januar 2012)
+Vom 29. Januar 1980 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -96,9 +96,9 @@ Für Wohnungen in derartigen Gebäuden gilt Bst. a sinngemäss.
 
 ###### § 8 \* Grundprämie mit Feuerschutzabgabe
 
-<sup>1</sup> Die einheitliche Grundprämie beträgt 0,55 Promille des jeweiligen auf tausend Franken aufgerundeten Versicherungswertes, im Minimum jedoch 10 Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet.
+<sup>1</sup> Die einheitliche Grundprämie beträgt 0,6 Promille des jeweiligen auf tausend Franken aufgerundeten Versicherungswertes, im Minimum jedoch 10 Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet. \*
 
-<sup>2</sup> Zehn Rappen der Grundprämie der Gebäudeversicherung sind für die Schadensverhütung und -bekämpfung bestimmt. \*
+<sup>2</sup> Von der Grundprämie sind 0.1 Promille des jeweiligen auf tausend Franken aufgerundeten Versicherungswertes für die Schadensverhütung und -bekämpfung bestimmt. \*
 
 ###### § 9 \* Bauversicherungsprämie mit Feuerschutzabgabe
 
@@ -108,9 +108,9 @@ Für Wohnungen in derartigen Gebäuden gilt Bst. a sinngemäss.
 
 ###### § 10 \* Prämie für die Zusatzversicherung mit Feuerschutzabgabe
 
-<sup>1</sup> Die Prämie für die Zusatzversicherung gemäss § 4 Abs. 2 dieser Verordnung beträgt 0,55 Promille des jeweiligen auf tausend Franken aufgerundeten Zusatzversicherungswertes, im Minimum jedoch 10 Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet.
+<sup>1</sup> Die Prämie für die Zusatzversicherung gemäss § 4 Abs. 2 dieser Verordnung beträgt 0,6 Promille des jeweiligen auf tausend Franken aufgerundeten Zusatzversicherungswertes, im Minimum jedoch 10 Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet. \*
 
-<sup>2</sup> Zehn Rappen für die Prämie der Zusatzversicherung sind für die Schadensverhütung und -bekämpfung bestimmt. \*
+<sup>2</sup> Von der Prämie für die Zusatzversicherung sind 0.1 Promille des jeweiligen auf tausend Franken aufgerundeten Zusatzversicherungswertes für die Schadensverhütung und -bekämpfung bestimmt. \*
 
 ###### § 11 Prämienbezug
 
@@ -190,6 +190,10 @@ GS 21, 393
 | 25.10.2011 | 01.01.2012 | § 8 Abs. 2 | geändert | GS 31, 273 |
 | 25.10.2011 | 01.01.2012 | § 9 Abs. 2 | geändert | GS 31, 273 |
 | 25.10.2011 | 01.01.2012 | § 10 Abs. 2 | geändert | GS 31, 273 |
+| 18.12.2012 | 01.01.2013 | § 8 Abs. 1 | geändert | GS 31, 705 |
+| 18.12.2012 | 01.01.2013 | § 8 Abs. 2 | geändert | GS 31, 705 |
+| 18.12.2012 | 01.01.2013 | § 10 Abs. 1 | geändert | GS 31, 705 |
+| 18.12.2012 | 01.01.2013 | § 10 Abs. 2 | geändert | GS 31, 705 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -200,11 +204,15 @@ GS 21, 393
 | § 5 Abs. 1 | 18.12.2001 | 01.01.2002 | geändert | GS 27, 293, Ziff. II |
 | § 7 Abs. 3 | 19.09.2007 | 01.01.2008 | eingefügt | GS 29, 339 |
 | § 8 | 19.09.2007 | 01.01.2008 | totalrevidiert | GS 29, 339 |
+| § 8 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 705 |
 | § 8 Abs. 2 | 25.10.2011 | 01.01.2012 | geändert | GS 31, 273 |
+| § 8 Abs. 2 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 705 |
 | § 9 | 19.09.2007 | 01.01.2008 | totalrevidiert | GS 29, 339 |
 | § 9 Abs. 2 | 25.10.2011 | 01.01.2012 | geändert | GS 31, 273 |
 | § 10 | 19.09.2007 | 01.01.2008 | totalrevidiert | GS 29, 339 |
+| § 10 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 705 |
 | § 10 Abs. 2 | 25.10.2011 | 01.01.2012 | geändert | GS 31, 273 |
+| § 10 Abs. 2 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 705 |
 | § 13 Abs. 1 | 22.06.2004 | 01.01.2005 | geändert | GS 28, 117 |
 | § 14 Abs. 1 | 22.06.2004 | 01.01.2005 | geändert | GS 28, 117 |
 
