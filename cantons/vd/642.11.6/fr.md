@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/130083/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/130088/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
@@ -38,14 +38,15 @@ Art. 2 3, 5, 7
 1
 
 L'intérêt rémunératoire sur les montants versés avant les échéances fixées par les règlements du Conseil d'Etat relatifs à la
-perception échelonnée des impôts des personnes physiques Aet des personnes morales B(art. 223, al. 2 LI C) est calculé au
+perception échelonnée des impôts des personnes physiques A et des personnes morales B (art. 223, al. 2 LI C) est calculé au
 taux de :
 – 1,5 % l'an dès le 1er janvier 2001 ;
 – 2 % l'an dès le 1er mars 2001 ;
 – 1,5 % l'an dès le 1er mars 2002 ;
 – 1 % l'an dès le 1er janvier 2004 ;
 – 1,5 % l'an dès le 1er janvier 2008 ;
-– 1 % l'an dès le 1er janvier 2010.
+– 1 % l'an dès le 1er janvier 2010 ;
+– 0,5 % l'an dès le 1er janvier 2013.
 2
 L'intérêt moratoire sur les tranches qui n'ont pas été acquittées à temps (art. 217, al. 1, 218, al. 2, 220, al. 1, 221,
 al. 2 et 223 LI) est calculé au taux de :
@@ -66,7 +67,8 @@ L'intérêt compensatoire (art. 217a, al. 3 LI A) en faveur du contribuable (per
 créancière est calculé au taux de :
 – 1 % l'an dès le 1er janvier 2004 ;
 – 1,5 % l'an dès le 1er janvier 2008 ;
-– 1 % l'an dès le 1er janvier 2010.
+– 1 % l'an dès le 1er janvier 2010 ;
+– 0,5 % l'an dès le 1er janvier 2013.
 2
 Pour chaque période fiscale, l'intérêt compensatoire au sens de l'alinéa 1 court depuis le terme général d'échéance fixé par
 la loi annuelle d'impôt.
@@ -79,21 +81,18 @@ Art. 4 3, 4, 5, 6
 
 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 60ème jour suivant l'aliénation d'un
 immeuble ou l'obtention d'une prestation en capital provenant de la prévoyance (art. 218, al. 3 LI A) au taux de :
-–
-–
-
-1 % l'an dès le 1er janvier 2004 ;
-1,5 % l'an dès le 1er janvier 2008 ;
 
 642.11.6
 
 R. perception des contributions
 
-– 1 % l'an dès le 1er janvier 2010.
+– 1 % l'an dès le 1er janvier 2004 ;
+– 1,5 % l'an dès le 1er janvier 2008 ;
+– 1 % l'an dès le 1er janvier 2010 ;
+– 0,5 % l'an dès le 1er janvier 2013.
+1bis
 L'alinéa 1 s'applique dès le 1er janvier 2011 à l'impôt sur les gains immobiliers des personnes morales (art. 221,
 al. 3 LI).
-1bis
-
 2
 
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs ne sont pas perçus.
@@ -105,7 +104,8 @@ L'intérêt compensatoire en faveur de la collectivité créancière se calcule 
 de la déclaration d'absence (art. 58b LMSD A) au taux de :
 – 1 % l'an dès le 1er janvier 2005 ;
 – 1,5 % l'an dès le 1er janvier 2008 ;
-– 1 % l'an dès le 1er janvier 2010.
+– 1 % l'an dès le 1er janvier 2010 ;
+– 0,5 % l'an dès le 1er janvier 2013.
 2
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs ne sont pas perçus.
 Art. 6
@@ -174,7 +174,16 @@ des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 
 Pour le calcul des tranches 2012, l'indexation se rapportant à la période fiscale 2012 est de 2% pour l'impôt sur le revenu
 des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+11
+
+Pour le calcul des tranches 2013, l'indexation se rapportant à la période fiscale 2013 est de 2 % pour l'impôt sur le revenu
+des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+
+Impôts cantonaux sur le revenu et la fortune
+
 Art. 11 1
+
+642.11.6
 
 …
 
@@ -182,10 +191,6 @@ Art. 12
 1
 
 Il n'est pas effectué de remboursement inférieur à 20 francs.
-
-Impôts cantonaux sur le revenu et la fortune
-
-642.11.6
 
 Art. 13
 1
@@ -549,10 +554,10 @@ lien vers acte en vigueur
 Règlement concernant la perception des contributions (RPerc)
 du 16.03.2005
 Préambule
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 Comm. B : Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
 les successions et donations ( RSV 648.11)
-Comm. C : Loi du 05.12.1956 sur les impôts communaux ( RSV 650.11)
+Comm. C : Loi du 05.12.1956 sur les impôts communaux (RSV 650.11)
 Comm. D : Publié au receuil annuel
 
 Art. 2
@@ -560,22 +565,22 @@ Art. 2
 lien vers article
 
 Comm. A : Règlement du 22.11.2006 relatif à la perception échelonnée des impôts des personnes
-physiques ( RSV 642.11.7)
+physiques (RSV 642.11.7)
 Comm. B : Règlement du 12.03.2003 relatif à la perception échelonnée des impôts des personnes
-morales ( RSV 642.11.8)
-Comm. C : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+morales (RSV 642.11.8)
+Comm. C : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 3
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 4
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 5
 
@@ -588,44 +593,44 @@ Art. 9
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 10
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 13
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 14
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 Comm. B : Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
 
 Art. 15
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 Comm. B : Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
 les successions et donations ( RSV 648.11)
-Comm. C : Loi du 05.12.1956 sur les impôts communaux ( RSV 650.11)
+Comm. C : Loi du 05.12.1956 sur les impôts communaux (RSV 650.11)
 
 Art. 16
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 17
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
