@@ -1,162 +1,194 @@
 ---
 jurisdiction: "SZ"
 number: "110.100"
-title: "Gesetz über Erwerb und Verlust des Kantons- und Gemeindebürgerrechts"
+title: "Bürgerrechtsgesetz"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/83347/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/83348/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16874"
 format: "pdf-layout"
 ---
 
-# Gesetz über Erwerb und Verlust des Kantons- und Gemeindebürgerrechts[^1]
+# Bürgerrechtsgesetz[^1]
 
-(Vom 19. Februar 1970)[^2]
+(Vom 20. April 2011)[^2]
 
 Der Kantonsrat des Kantons Schwyz,
 
-in Ausführung der §§ 35, 55 und 91 Buchstabe g der Kantonsverfassung,[^3]
+in Ausführung von §§ 35 und 55 der Kantonsverfassung,[^3]
 
 beschliesst:
 
-# I. Erwerb und Verlust von Gesetzes wegen
+# I. Allgemeine Bestimmungen
 
-###### § 1 Vorbehalt des Bundesrechts
+###### § 1 Geltungsbereich
 
-Erwerb und Verlust des Kantons- und Gemeindebürgerrechts durch Abstammung, Standesänderung und Heirat werden durch das Bundesrecht geordnet.
+Dieses Gesetz regelt Erwerb und Verlust des Kantons- und Gemeindebürgerrechts, soweit nicht das Bundesrecht eine Bestimmung enthält.
 
-###### § 2 Findelkind
+###### § 2 Sprachliche Gleichbehandlung
 
-Das Findelkind erwirbt das Bürgerrecht der Gemeinde, in welcher es ausgesetzt wurde.
+Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Männer.
 
-###### § 3 Kindesannahme (Adoption)
+# II. Erwerb des Bürgerrechts
 
-<sup>1</sup> Minderjährige Kinder, welche Schweizerbürger sind, erhalten bei Annahme an Kindesstatt durch einen Kantonsbürger das Gemeindebürgerrecht des Annehmenden und das Kantonsbürgerrecht.
+###### § 3 Ordentliche Einbürgerung – a) Wohnsitzerfordernis
 
-<sup>2</sup> Sie verlieren das bisherige Kantons- und Gemeindebürgerrecht, wenn sie durch die Adoption das Bürgerrecht eines anderen Kantons oder einer anderen schwyzerischen Gemeinde erwerben.
+<sup>1</sup> Wer das Einbürgerungsgesuch einreicht, muss im Besitz der Niederlassungsbewilligung sein und seit mindestens fünf Jahren ununterbrochenen Wohnsitz in der betreffenden Gemeinde haben.
 
-<sup>3</sup> Diese Bestimmungen gelten auch für minderjährige Ausländer, die an Kindes- statt angenommen werden, sofern das Bundesrecht für diese Fälle den Erwerb des Schweizerbürgerrechts ebenfalls vorsieht.
+<sup>2</sup> Bei einem Wohnsitzwechsel nach Gesuchseinreichung fällt die Zuständigkeit nicht dahin, ausser wenn der Wohnsitz ins Ausland verlegt wird.
 
-###### § 4 Ehefrauen und Kinder von Ausländern
+###### § 4 b) Eignung
 
-<sup>1</sup> Die Ehefrau und die unmündigen Kinder eines Ausländers verlieren das schwyzerische Kantons- und Gemeindebürgerrecht, wenn sie zusammen mit dem Ehemann oder Vater das Bürgerrecht eines anderen Kantons erwerben.
+<sup>1</sup> Wer sich um die Erteilung des Gemeinde- und Kantonsbürgerrechts bewirbt, muss:
 
-<sup>2</sup> Sie verlieren das bisherige Gemeindebürgerrecht, wenn sie zusammen mit dem Ehemann oder Vater das Bürgerrecht einer anderen schwyzerischen Gemeinde erwerben.
+- a) eine Charta unterzeichnen, mit der er bekundet die grundlegenden Werte der Verfassung zu akzeptieren;
+- b) aufgrund seiner persönlichen Verhältnisse für die Erteilung des Bürgerrechts geeignet sein.
 
-###### § 5 Verlust durch Erwerb eines anderen Kantons- oder Gemeindebürgerrechts
+<sup>2</sup> Geeignet ist, wer:
 
-<sup>1</sup> Kantonsbürger, die das Bürgerrecht eines anderen Kantons erwerben, verlieren das schwyzerische Kantons- und Gemeindebürgerrecht, ebenso Kantonsbürger, welche ein anderes schwyzerisches Gemeindebürgerrecht erwerben, ihr bisheriges Gemeindebürgerrecht, wenn sie auf Mitteilung der zuständigen Behörde hin nicht innert Monatsfrist schriftlich erklären, das bisherige Kantons- oder Gemeindebürgerrecht beibehalten zu wollen.
+- a) in die kommunalen, kantonalen und schweizerischen Verhältnisse eingegliedert ist;
+- b) mit den Lebensgewohnheiten, Sitten und Gebräuchen in der Schweiz, im Kanton und in der Gemeinde vertraut ist;
+- c) einen tadellosen Leumund besitzt, die schweizerische Rechtsordnung beachtet und die innere und äussere Sicherheit der Schweiz nicht gefährdet;
+- d) die mit dem Bürgerrecht verbundenen Rechte und Pflichten kennt;
+- e) ausreichende schriftliche und mündliche Deutschkenntnisse zur Verständigung mit Behörden und Mitbürgern besitzt;
+- f) geordnete persönliche und finanzielle Verhältnisse aufweist.
 
-<sup>2</sup> Für das Ehrenbürgerrecht gilt diese Bestimmung nicht.
+<sup>3</sup> Der Regierungsrat legt im Einzelnen den Inhalt der Charta und die zu erfüllenden Eignungsanforderungen fest, wofür die Gemeinden vorgängig anzuhören sind. Er kann das zuständige Departement ermächtigen, Weisungen zu erlassen oder bestehende Richtlinien verbindlich zu erklären.
 
-# Il. Erwerb und Verlust durch behördlichen Beschluss
+###### § 5 Ehrenbürgerrecht
 
-###### § 6 Erwerb des Kantons- und Gemeindebürgerrechts durch Ausländer
+Die Gemeindeversammlung kann das Ehrenbürgerrecht Personen verleihen, die sich um den Kanton oder ein öffentliches Gemeinwesen des Kantons Schwyz verdient gemacht haben.
 
-<sup>1</sup> Für die Erteilung des Kantons- und Gemeindebürgerrechts an Ausländer bleiben die Vorschriften der Bundesgesetzgebung vorbehalten.
+###### § 6 Findelkind
 
-<sup>2</sup> Die Einbürgerung setzt voraus, dass der Bewerber einen tadellosen Leumund besitzt und während fünf Jahren im letzten Jahrzehnt in einer schwyzerischen Gemeinde gewohnt hat.
+Das Findelkind erwirbt das Bürgerrecht der Gemeinde, in der es gefunden wurde.
 
-<sup>3</sup> Wo besondere Verhältnisse vorliegen, kann sich der Kantonsrat ausnahmsweise mit einem dreijährigen Wohnsitz des Bewerbers im Kanton Schwyz begnügen.
+# III. Einbürgerungsverfahren
 
-###### § 7 Erwerb des Kantons- und Gemeindebürgerrechts durch Schweizerbürger
+## A. Ordentliche Einbürgerung
 
-Schweizerbürger anderer Kantone oder Schwyzerbürgern einer anderen Gemeinde kann das Kantons- bzw. das Gemeindebürgerrecht erteilt werden, wenn sie mindestens fünf Jahre vor Einreichung des Gesuches in der Gemeinde, deren Bürgerrecht sie erwerben wollen, gewohnt haben.
+###### § 7 Gesuch
 
-###### § 8 Ehrenbürgerrecht
+<sup>1</sup> Das Einbürgerungsgesuch ist bei der Gemeinde einzureichen.
 
-Das Ehrenbürgerrecht kann nur Schweizerbürgern erteilt werden, die sich um den Kanton oder ein öffentliches Gemeinwesen des Kantons Schwyz besonders verdient gemacht haben.
+<sup>2</sup> Auf ein Gesuch wird nicht eingetreten, wenn:
 
-###### § 9[^4] Einbürgerungsgebühren
+- a) die Wohnsitzerfordernisse nicht erfüllt sind;
+- b) der Strafregisterauszug für Privatpersonen Einträge aufweist oder ein Strafverfahren hängig ist; oder
+- c) der Nachweis ausreichender Deutschkenntnisse nicht erbracht ist.
 
-<sup>1</sup> Für die Einbürgerung kann eine Gebühr verlangt werden, deren Höhe unter Berücksichtigung der Wohnsitzdauer, der persönlichen, familiären und finanziellen Verhältnisse des Bewerbers festzusetzen ist.
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten des Verfahrens, bestimmt die einzureichenden Unterlagen und kann Ausnahmen von Abs. 2 festlegen.
 
-<sup>2</sup> Gegenüber Ausländern beträgt die Gebühr für den Erwerb des Gemeindebürgerrechts höchstens Fr. 3000.-, für den Erwerb des Kantonsbürgerrechts in der Regel einen Drittel der Gebühr, welche von der Gemeinde verlangt wird, mindestens Fr. 500.-.
+###### § 8 Publikation
 
-<sup>3</sup> Gegenüber Schweizerbürgern beträgt die zulässige Höchstgebühr für den Erwerb des Gemeindebürgerrechts einen Zehntel der in Absatz 2 festgesetzten Ansätze.
+<sup>1</sup> Das Gesuch (Name, Vorname, Geburtsdatum, Adresse, Staatsangehörigkeit, Wohnsitzdauer in der Schweiz) wird durch die Gemeinde im Amtsblatt und in ortsüblicher Weise publiziert.
 
-<sup>4</sup> Für die Erteilung des Ehrenbürgerrechts wird keine Einbürgerungsgebühr erhoben.
+<sup>2</sup> Innert 20 Tagen kann jedermann zu den Einbürgerungsgesuchen Einwände oder Bemerkungen anbringen.
 
-# Ill. Verfahren
+<sup>3</sup> Personen, die Einwände oder Bemerkungen anbringen, haben im Einbürgerungsverfahren keine Parteistellung.
 
-### a) Gemeindebürgerrecht
+###### § 9 Anhörung der Gesuchsteller
 
-###### § 10 Zuständigkeit
+<sup>1</sup> Die Einbürgerungsbehörde oder eine Delegation hört die Gesuchsteller, insbesondere zu eingegangenen Einwänden und Bemerkungen, persönlich an.
 
-Für die Erteilung des Gemeindebürgerrechts ist die Gemeindeversammlung zuständig (§ 91 der Kantonsverfassung).[^5]
+<sup>2</sup> Sie berücksichtigt das Ergebnis der Prüfung und Anhörung in ihrem Entscheid oder Antrag.
 
-###### § 11 Rechtskraft
+###### § 10 Erteilung des Gemeindebürgerrechts – a) Einbürgerungsbehörde
 
-<sup>1</sup> Das Gemeindebürgerrecht tritt erst in Kraft, wenn die Einbürgerungsgebühr bezahlt und das Kantonsbürgerrecht erteilt ist.
+<sup>1</sup> Der Gemeinderat bestellt eine Einbürgerungsbehörde, die aus mindestens fünf Mitgliedern besteht und von einem Mitglied des Gemeinderates präsidiert wird.
 
-<sup>2</sup> Wird das Kantonsbürgerrecht nicht innert Jahresfrist anbegehrt oder wird es verweigert, so fällt das Gemeindebürgerrecht dahin.
+<sup>2</sup> Die Einbürgerungsbehörde entscheidet über die Erteilung des Gemeindebürgerrechts.
 
-<sup>3</sup> Diese Bestimmung findet keine Anwendung bei der Erteilung des Gemeindebürgerrechts an Bürger einer anderen schwyzerischen Gemeinde.
+<sup>3</sup> Ist die Gemeindeversammlung zur Erteilung des Gemeindebürgerrechts zuständig, so stellt sie als Einbürgerungskommission dem Gemeinderat Antrag.
 
-### b) Kantonsbürgerrecht
+###### § 11 b) Gemeindeversammlung
 
-###### § 12 Voraussetzung
+<sup>1</sup> Der Entscheid über die Erteilung des Gemeindebürgerrechts kann durch Beschluss der Gemeindeversammlung oder in der Gemeindeordnung der Gemeindeversammlung übertragen werden.
 
-Bürgern anderer Kantone und Ausländern kann das Kantonsbürgerrecht erteilt werden, wenn sie die Voraussetzungen nach den Bestimmungen dieses Gesetzes erfüllen und wenn ihnen das Bürgerrecht einer schwyzerischen Gemeinde erteilt worden ist.
+<sup>2</sup> Die Gemeindeversammlung entscheidet in offener Abstimmung über die Erteilung des Gemeindebürgerrechts, sofern nicht geheime Abstimmung beschlossen wird.
 
-###### § 13 Zuständigkeit
+<sup>3</sup> Der Antrag des Gemeinderates zu einem Einbürgerungsgesuch gilt als angenommen, wenn aus der Versammlungsmitte nicht ein begründeter Gegenantrag gestellt wird.
 
-Das Kantonsbürgerrecht wird vom Kantonsrat erteilt (§ 35 der Kantonsverfassung).
+###### § 12 Erteilung des Kantonsbürgerrechts
 
-###### § 14 Gesuch
+Der Kantonsrat entscheidet über die Erteilung des Kantonsbürgerrechts nach Erteilung des Gemeindebürgerrechts und Vorliegen der eidgenössischen Einbürgerungsbewilligung.
 
-<sup>1</sup> Das Gesuch um Erteilung des Kantonsbürgerrechts ist mit den erforderlichen Ausweisen, denen auch der Gemeindebeschluss über die Erteilung des Gemeindebürgerrechts beizulegen ist, durch den Bewerber beim Regierungsrat einzureichen.
+###### § 13 Rechtsschutz
 
-<sup>2</sup> Das Gesuch um Erteilung des Kantonsbürgerrechts an Ehrenbürger einer Gemeinde kann durch den zuständigen Gemeinderat eingereicht werden.
+<sup>1</sup> Ein ablehnender Entscheid der Einbürgerungsbehörde oder des Kantonsrates kann vom Gesuchsteller innert 20 Tagen beim Verwaltungsgericht angefochten werden.
 
-###### § 15 Prüfung der Gesuche
+<sup>2</sup> Entscheide der Gemeindeversammlung können nach den Bestimmungen des Gesetzes über die Organisation der Bezirke und Gemeinden[^4] innert 10 Tagen beim Verwaltungsgericht angefochten werden.
 
-<sup>1</sup> Der Regierungsrat prüft das Gesuch hinsichtlich der formellen und materiellen Voraussetzungen und leitet es mit seinem Bericht und Antrag an den Kantonsrat weiter.
+###### § 14 Rechtskraft
 
-<sup>2</sup> Der Kantonsrat bestellt eine zuständige Kommission, welche die Bürgerrechtsgesuche zu prüfen hat.
+Die Einbürgerung tritt mit Erteilung des Kantonsbürgerrechts und der Bezahlung aller Gebühren in Kraft.
 
-###### § 16 Entscheid
+## B. Wiedereinbürgerung und erleichterte Einbürgerung
 
-Der Entscheid über Erteilung oder Verweigerung des Kantonsbürgerrechts steht dem Kantonsrat in jedem Falle frei. Er ist nicht verpflichtet, die Abweisung eines Gesuches zu begründen.
+###### § 15
 
-###### § 17 Bürgerrechtsurkunde
+<sup>1</sup> Das zuständige Departement nimmt im Verfahren der Wiedereinbürgerung und der erleichterten Einbürgerung gegenüber dem Bund Stellung.
 
-<sup>1</sup> Der Regierungsrat stellt dem Neubürger eine Bürgerrechtsurkunde aus.
+<sup>2</sup> Es ordnet die Erhebung an und kann damit die örtliche Polizeistelle oder die Einbürgerungsbehörde der Gemeinde beauftragen.
 
-<sup>2</sup> Bei der Entgegennahme der Bürgerrechtsurkunde hat der bisher ausländische Neubürger vor dem Regierungsrat unter Eid oder Handgelübde zu versprechen, dass er alle Pflichten eines Kantons- und Schweizerbürgers treu und gewissenhaft erfüllen wolle.
+# IV. Verlust des Bürgerrechts
 
-<sup>3</sup> Für Neubürger, die das Schweizerbürgerrecht bereits besitzen, entfällt die Ablegung des Bürgereides.
+###### § 16
 
-###### § 18 Rechtskraft
+Wer ein anderes Kantons- oder Gemeindebürgerrecht besitzt oder zugesichert erhalten hat, kann vom zuständigen Departement auf schriftliches Begehren hin aus dem Kantons- oder Gemeindebürgerrecht entlassen werden.
 
-Die Einbürgerung tritt mit der Bezahlung der Einbürgerungsgebühr und mit der Übergabe der Bürgerrechtsurkunde in Kraft.
+# V. Datenschutz und Gebühren
 
-###### § 19 Beurkundung und Ausweisschriften
+###### § 17 Bearbeitung von Personendaten
 
-<sup>1</sup> Aufgrund der Bürgerrechtsurkunde und der Mitteilung des Regierungsrates über die rechtskräftige Einbürgerung wird der Neubürger in das Familienregister seiner Heimatgemeinde eingetragen.
+<sup>1</sup> Die zuständigen kantonalen und kommunalen Behörden sowie die von ihnen beauftragten Stellen können für die Erfüllung ihrer Aufgaben nach diesem Gesetz Daten bearbeiten, einschliesslich der Persönlichkeitsprofile und der besonders schützenswerten Personendaten. Dazu gehören Informationen über:
 
-<sup>2</sup> Die Heimatgemeinde stellt ihm Ausweisschriften aus.
+- a) religiöse und weltanschauliche Ansichten;
+- b) politische Tätigkeiten;
+- c) Gesundheit, soweit eine Ausnahme von den Einbürgerungsvoraussetzungen geltend gemacht wird;
+- d) Beachtung von familienrechtlichen Unterhaltspflichten;
+- e) Massnahmen der Sozialhilfe;
+- f) Betreibungs- und Konkursverfahren;
+- g) Steuerakten, insbesondere Steuerrückstände und Steuerstrafen;
+- h) administrative oder strafrechtliche Verfolgungen und Sanktionen;
+- i) schulisches Verhalten;
+- j) weitere personenbezogene Informationen, sofern diese zur Erfüllung der Aufgabe notwendig und geeignet sind.
 
-# IV. Schlussbestimmungen
+<sup>2</sup> Kantonale und kommunale Behörden sowie Amtsstellen sind ermächtigt und verpflichtet, die dafür erforderlichen Auskünfte unentgeltlich zu erteilen.
 
-###### § 20 Aufhebung bisherigen Rechts
+<sup>3</sup> Die kantonalen und kommunalen Behörden sowie beauftragte Stellen, die mit Bürgerrechtsangelegenheiten betraut sind, sind ermächtigt, sich gegenseitig und den zuständigen eidgenössischen Stellen alle Personendaten bekannt zu geben, die zur Erfüllung dieser Aufgabe notwendig und geeignet sind.
 
-Alle diesem Gesetz widersprechenden Vorschriften des kantonalen Rechts, namentlich das Gesetz über Erwerb und Verlust des Kantons- und Gemeindebürgerrechts vom 8. April 1953,[^6] werden auf den Zeitpunkt des Inkrafttretens dieses Gesetzes aufgehoben.
+###### § 18 Gebühren
 
-###### § 21 Volksabstimmung
+<sup>1</sup> Die kantonalen und kommunalen Behörden erheben für ihre Aufwendungen und Entscheide kostendeckende Gebühren.
+
+<sup>2</sup> Der Gemeinderat legt die Gebühren fest für den Erwerb des Gemeindebürgerrechts sowie weitere amtliche Tätigkeiten im Rahmen des kommunalen Einbürgerungsverfahrens.
+
+# VI. Schlussbestimmungen
+
+###### § 19 Übergangsbestimmung
+
+Die bei Inkrafttreten dieses Gesetzes hängigen Gesuche werden nach neuem Recht beurteilt.
+
+###### § 20 Aufhebung eines Erlasses
+
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über Erwerb und Verlust des Kantons- und Gemeindebürgerrechts vom 19. Februar 1970[^5] aufgehoben.
+
+###### § 21 Abänderung dieses Gesetzes
+
+Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechts anzupassen.
+
+###### § 22 Volksabstimmung, Vollzug, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-###### § 22 Inkrafttreten und Vollzug
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^6] und wird mit dem Vollzug beauftragt.
 
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^7] und erlässt die für den Vollzug erforderlichen Vorschriften.
-
-[^1]: GS 15-716 mit Änderung vom 27. Januar 1994 (GS 18-508); in Kraft getreten am 1. Januar 1996 (GS 18-509).
-[^2]: Angenommen in der Volksabstimmung vom 24. Mai 1970 mit 6030 Ja gegen 4186 Nein (AbI 1970 485).
-[^3]: GS 3-161.
-[^4]: Abs. 4 am 27. Januar 1994 aufgehoben; Abs. 5 wurde zu Abs. 4.
-[^5]: Nunmehr § 7 Buchstabe m des Gesetzes über die Organisation der Gemeinden und Bezirke, vom 29. Oktober 1969 (GS 15-683).
-[^6]: GS 13-458.
-[^7]: 1. Januar 1971 (GS 15-719).
+[^1]: GS 23-12.
+[^2]: Angenommen an der Volksabstimmung vom 27. November 2011 mit 29 384 Ja gegen 12 818 Nein (Abl 2011 2502).
+[^3]: SRSZ 100.000.
+[^4]: SRSZ 152.100.
+[^5]: GS 15-716.
+[^6]: § 11 Abs. 1 am 1. Juli 2012 und Rest am 1. Januar 2013 (Abl 2012 1379).
