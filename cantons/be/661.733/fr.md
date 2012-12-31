@@ -3,645 +3,925 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/109371/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/109389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
 
+1
+
 661.733
-18 octobre 2000
 
 Ordonnance
 sur la perception des redevances et autres créances transmises à
 l'encaissement, sur les facilités de paiement, sur la remise, sur les
 éliminations de créances irrécouvrables ainsi que sur les intérêts que
-portent les créances à recouvrer (Ordonnance sur la perception,
-OPER) [Teneur du 29. 10. 2003]
+portent les créances à recouvrer * (Ordonnance sur la perception, OPER)
+du 18.10.2000 (état au 01.01.2013)
+
 Le Conseil-exécutif du canton de Berne,
-vu l'article 246 de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11], [Teneur du 2. 6. 2010]
-sur proposition de la Direction des finances,
+vu l'article 246 de la loi du 21 mai 2000 sur les impôts (LI) 1),
+sur proposition de la Direction des finances, *
 arrête:
-1. Champ d'application
-Art. 1 [Teneur du 2. 6. 2010]
-1 La présente ordonnance s'applique à tous les impôts, émoluments, amendes et autres créances
 
-transmis au canton pour encaissement ainsi qu'aux facilités de paiement, à la remise d'impôt et aux
-éliminations de créances irrécouvrables dans la mesure où la législation fédérale ne comporte pas de
+1 Champ d'application
+Art. 1 *
+1
+La présente ordonnance s’applique à tous les impôts, émoluments, amendes
+et autres créances transmis au canton pour encaissement ainsi qu’aux facilités
+de paiement, à la remise d’impôt et aux éliminations de créances
+irrécouvrables dans la mesure où la législation fédérale ne comporte pas de
 dispositions propres.
-2 Elle assimile le partenariat enregistré au mariage.
+2
 
-2. Perception de l'impôt
-Art. 2 [Teneur du 2. 6. 2010]
+Elle assimile le partenariat enregistré au mariage.
+
+2 Perception de l'impôt
+Art. 2 *
+
 Echéance
 1. Tranches
-Les tranches des impôts périodiques cantonal, communal et paroissial des personnes physiques échoient
-au cours de l'année fiscale aux dates suivantes:
+1
+Les tranches des impôts périodiques cantonal, communal et paroissial des
+personnes physiques échoient au cours de l’année fiscale aux dates suivantes:
 a
-
-la première tranche, le 20 mai,
-
 b
-
-la deuxième tranche, le 20 août,
-
 c
 
+1)
+
+la première tranche, le 20 mai,
+la deuxième tranche, le 20 août,
 la troisième tranche, le 20 novembre.
+
+RSB 661.11
+* Tableaux des modifications à la fin du document
+00-101
+
+661.733
+
+2
 
 Art. 3
 Acomptes
-Les impôts périodiques cantonal, communal et paroissial des personnes morales échoient tous les quatre
-mois, le premier acompte échéant quatre mois après le début de l'exercice.
+1
+Les impôts périodiques cantonal, communal et paroissial des personnes
+morales échoient tous les quatre mois, le premier acompte échéant quatre
+mois après le début de l'exercice.
 Art. 4
 3. Exceptions
-Tout impôt inférieur au seuil de facturation fixé par la Direction des finances n'est pas perçu par tranches.
+1
+Tout impôt inférieur au seuil de facturation fixé par la Direction des finances
+n'est pas perçu par tranches.
 Art. 5
+
 Bordereaux d'impôt provisoires
 1. Impôts périodiques
-1 Les impôts périodiques sont perçus provisoirement en fonction des données les plus récentes.
-2 Le bordereau provisoire peut être établi sur la base du montant probable de l'impôt dû si la personne
+1
+Les impôts périodiques sont perçus provisoirement en fonction des données
+les plus récentes.
+2
 
-contribuable manque à ses obligations de coopération.
-3 Les montants facturés aux époux et payés conjointement par eux l’année de leur divorce ou de leur
+Le bordereau provisoire peut être établi sur la base du montant probable de
+l'impôt dû si la personne contribuable manque à ses obligations de
+coopération.
+3
 
-séparation sont répartis entre eux conformément à l’article 233, alinéa 3 LI [RSB 661.11], à moins que les
-
-époux demandent conjointement une autre répartition dans les 30 jours qui suivent la notification du
-décompte final. [Introduit le 17. 10. 2007]
+Les montants facturés aux époux et payés conjointement par eux l’année de
+leur divorce ou de leur séparation sont répartis entre eux conformément à
+l’article 233, alinéa 3 LI1), à moins que les époux demandent conjointement une
+autre répartition dans les 30 jours qui suivent la notification du décompte final. *
 Art. 6
 2. Impôt sur les gains immobiliers
-L'impôt sur les gains immobiliers est perçu provisoirement en fonction de la déclaration personnelle
-remise lors de la réquisition d'inscription au registre foncier ou sur la base du montant probable de l'impôt
-dû d'après l'avis du bureau du registre foncier.
+1
+L'impôt sur les gains immobiliers est perçu provisoirement en fonction de la
+déclaration personnelle remise lors de la réquisition d'inscription au registre
+foncier ou sur la base du montant probable de l'impôt dû d'après l'avis du
+bureau du registre foncier.
 Art. 7
 Restitution
-1 Tout montant d'impôt facturé et acquitté alors qu'il n'est pas dû d'après la taxation entrée en force est
+1
+Tout montant d’impôt facturé et acquitté alors qu’il n’est pas dû d’après la
+taxation entrée en force est restitué à la personne contribuable avec un intérêt
+rémunératoire. *
+2
 
-restitué à la personne contribuable avec un intérêt rémunératoire. [Teneur du 2. 6. 2010]
-2 Une restitution n'intervient que faute de possibilité de compensation.
-3 La Direction des finances arrête le seuil de restitution.
-4 Tout montant inférieur au seuil de restitution est abandonné s'il ne peut pas être compensé avec une
+Une restitution n'intervient que faute de possibilité de compensation.
 
-créance.
-5 Les montants facturés aux époux et payés conjointement par eux sont restitués aux époux qui ne vivent
+3
 
-plus en ménage commun à raison de la moitié chacun, à moins que les époux demandent conjointement
-une autre répartition dans les 30 jours qui suivent la notification du décompte final. [Introduit le 17. 10. 2007]
+La Direction des finances arrête le seuil de restitution.
+
+4
+
+Tout montant inférieur au seuil de restitution est abandonné s'il ne peut pas
+être compensé avec une créance.
+1)
+
+RSB 661.11
+
+3
+
+661.733
+
+5
+
+Les montants facturés aux époux et payés conjointement par eux sont
+restitués aux époux qui ne vivent plus en ménage commun à raison de la
+moitié chacun, à moins que les époux demandent conjointement une autre
+répartition dans les 30 jours qui suivent la notification du décompte final. *
 Art. 8
 Compensation
-1 L’impôt restituable peut être compensé avec toute créance dont la perception relève des autorités
+1
+L’impôt restituable peut être compensé avec toute créance dont la perception
+relève des autorités d’encaissement. Il en va de même des autres obligations
+de paiement qui résultent de créances non fiscales du canton et de ses
+établissements ayant été mises en recouvrement. *
+2
 
-d’encaissement. Il en va de même des autres obligations de paiement qui résultent de créances non
-fiscales du canton et de ses établissements ayant été mises en recouvrement. [Teneur du 10. 11. 2004]
-2 La compensation se fait en priorité avec des créances de même origine.
-3 L'excédent est imputé aux créances d'impôts directs du canton, de la commune ou de la paroisse.
-4 Les autres compensations se font en priorité avec des créances d'impôt fédéral direct avant toute autre
+La compensation se fait en priorité avec des créances de même origine.
 
-créance transmise pour perception à l'autorité d'encaissement.
-5 Les impôts restituables aux époux peuvent être compensés avec des obligations de paiement
+3
 
-communes. Sont réputés obligations de paiement des tranches, des bordereaux provisoires, des
-décomptes finals et toute autre créance mise en recouvrement. Les obligations de paiement d’un seul des
-époux ne peuvent être compensées qu’avec la moitié au plus des impôts restituables. [Introduit le 17. 10.
-2007]
+L'excédent est imputé aux créances d'impôts directs du canton, de la
+commune ou de la paroisse.
+4
 
-Art. 8a [Introduit le 2. 6. 2010]
+Les autres compensations se font en priorité avec des créances d'impôt
+fédéral direct avant toute autre créance transmise pour perception à l'autorité
+d'encaissement.
+5
+
+Les impôts restituables aux époux peuvent être compensés avec des
+obligations de paiement communes. Sont réputés obligations de paiement des
+tranches, des bordereaux provisoires, des décomptes finals et toute autre
+créance mise en recouvrement. Les obligations de paiement d’un seul des
+époux ne peuvent être compensées qu’avec la moitié au plus des impôts
+restituables. *
+Art. 8a *
 Paiement anticipé
-1 Les impôts périodiques cantonal, communal et paroissial peuvent être réglés par paiements anticipés.
-2 Un paiement d'impôt est anticipé s'il intervient avant l'échéance du bordereau de tranche.
-3 Tout paiement anticipé dont le montant est nettement supérieur à l'impôt probable dû pour l'année
+1
+Les impôts périodiques cantonal, communal et paroissial peuvent être réglés
+par paiements anticipés.
+2
 
-fiscale en cours est remboursé sans intérêt.
-4 La compensation des paiements anticipés avec des créances conformément à l'article 8 est réservée.
-5 Les paiements anticipés sont déduits des bordereaux de tranche à l'expiration du délai de paiement de
+Un paiement d’impôt est anticipé s’il intervient avant l’échéance du bordereau
+de tranche.
+3
 
-chaque bordereau de tranche.
-Art. 8b [Introduit le 2. 6. 2010]
+Tout paiement anticipé dont le montant est nettement supérieur à l’impôt
+probable dû pour l’année fiscale en cours est remboursé sans intérêt.
+4
+
+La compensation des paiements anticipés avec des créances conformément
+à l’article 8 est réservée.
+5
+
+Les paiements anticipés sont déduits des bordereaux de tranche à l’expiration
+du délai de paiement de chaque bordereau de tranche.
+
+661.733
+
+4
+
+Art. 8b *
 Rémunération des paiements anticipés
-1 Les paiements anticipés portent des intérêts jusqu'à ce qu'ils soient déduits des tranches. Tout paiement
+1
+Les paiements anticipés portent des intérêts jusqu’à ce qu’ils soient déduits
+des tranches. Tout paiement anticipé excédentaire porte des intérêts jusqu’à la
+fin de l’année fiscale.
+2
 
-anticipé excédentaire porte des intérêts jusqu'à la fin de l'année fiscale.
-2 Les intérêts dégagés par des paiements anticipés et les éventuels paiements anticipés excédentaires
+Les intérêts dégagés par des paiements anticipés et les éventuels paiements
+anticipés excédentaires sont considérés comme des paiements anticipés des
+impôts de l’année suivante et signifiés comme tels.
+Art. 9 *
 
-sont considérés comme des paiements anticipés des impôts de l'année suivante et signifiés comme tels.
-Art. 9 [Teneur du 2. 6. 2010]
+Intérêts moratoires, intérêts rémunératoires et intérêts dégagés
+par les paiements anticipés
+1. Champ d’application
+1
+La réglementation de l’assujettissement aux intérêts moratoires et aux
+intérêts rémunératoires, et du calcul des intérêts s’applique aux impôts
+cantonal, communal et paroissial, aux impôts retenus à la source, aux rappels
+d’impôts ainsi qu’aux amendes et frais prononcés en application du droit pénal
+fiscal.
+2
 
-Intérêts moratoires, intérêts rémunératoires et intérêts dégagés par les paiements anticipés
-1. Champ d'application [Teneur du 2. 6. 2010]
-1 La réglementation de l'assujettissement aux intérêts moratoires et aux intérêts rémunératoires, et du
-
-calcul des intérêts s'applique aux impôts cantonal, communal et paroissial, aux impôts retenus à la source,
-aux rappels d'impôts ainsi qu'aux amendes et frais prononcés en application du droit pénal fiscal.
-2 La réglementation des intérêts que portent les paiements anticipés s'applique aux paiements anticipés
-
-des impôts périodiques cantonal, communal et paroissial des personnes physiques.
+La réglementation des intérêts que portent les paiements anticipés s’applique
+aux paiements anticipés des impôts périodiques cantonal, communal et
+paroissial des personnes physiques.
 Art. 10
 2. Principes
-1 Les intérêts moratoires et les intérêts rémunératoires se calculent selon les mêmes règles.
-2 Les intérêts moratoires sont des intérêts passifs fiscalement déductibles, les intérêts rémunératoires et
+1
+Les intérêts moratoires et les intérêts rémunératoires se calculent selon les
+mêmes règles.
+2
 
-les intérêts que portent les paiements anticipés [Teneur du 2. 6. 2010] sont des rendements de fortune
-imposables.
-Art. 11 [Teneur du 2. 6. 2010]
+Les intérêts moratoires sont des intérêts passifs fiscalement déductibles, les
+intérêts rémunératoires et les intérêts que portent les paiements anticipés sont
+des rendements de fortune imposables. *
+Art. 11 *
 3. Assujettissement aux intérêts
-Les intérêts moratoires et les intérêts rémunératoires ne courent que sur les impôts facturés.
-Art. 12 [Teneur du 2. 6. 2010]
+1
+Les intérêts moratoires et les intérêts rémunératoires ne courent que sur les
+impôts facturés.
+Art. 12 *
 4. Fixation du taux d'intérêt
-1 Les taux de l'intérêt moratoire, de l'intérêt rémunératoire et de l'intérêt que portent les paiements
+1
+Les taux de l’intérêt moratoire, de l’intérêt rémunératoire et de l’intérêt que
+portent les paiements anticipés sont fixés pour chaque année fiscale en
+fonction du niveau des taux d’intérêt au moment considéré et des prévisions en
+la matière. Ils sont indiqués en annexe à la présente ordonnance.
+2
 
-anticipés sont fixés pour chaque année fiscale en fonction du niveau des taux d'intérêt au moment
-considéré et des prévisions en la matière. Ils sont indiqués en annexe à la présente ordonnance.
-2 Ces taux d'intérêt restent valables pour les années fiscales suivantes sous réserve de modification.
+Ces taux d’intérêt restent valables pour les années fiscales suivantes sous
+réserve de modification.
 
-Art. 13 [Teneur du 2. 6. 2010]
+5
+
+661.733
+
+Art. 13 *
 5. Année fiscale considérée
-Les taux de l'intérêt moratoire, de l'intérêt rémunératoire et de l'intérêt que portent les paiements anticipés
-que fixe le Conseil-exécutif restent inchangés durant toute l'année fiscale considérée.
+1
+Les taux de l’intérêt moratoire, de l’intérêt rémunératoire et de l’intérêt que
+portent les paiements anticipés que fixe le Conseil-exécutif restent inchangés
+durant toute l’année fiscale considérée.
 Art. 14
 6. Décision
-Par décision en relation avec le calcul des intérêts, il y a lieu d'entendre toute fixation et modification des
-données fiscales servant de base à la perception.
+1
+Par décision en relation avec le calcul des intérêts, il y a lieu d'entendre toute
+fixation et modification des données fiscales servant de base à la perception.
 Art. 15
+
 Calcul
 1. En général
-Les intérêts moratoires et les intérêts rémunératoires se calculent selon la méthode hambourgeoise
-[Teneur du 10. 11. 2004] ; toute variation du solde donne lieu à un nouveau calcul des intérêts.
-
-Art. 16 [Teneur du 29. 10. 2003]
+1
+Les intérêts moratoires et les intérêts rémunératoires se calculent selon la
+méthode hambourgeoise; toute variation du solde donne lieu à un nouveau
+calcul des intérêts.
+Art. 16 *
 2. Montants divergents
-1 Si le montant arrêté par le décompte final (décompte définitif) ne correspond pas à celui de la dernière
+1
+Si le montant arrêté par le décompte final (décompte définitif) ne correspond
+pas à celui de la dernière décision, les intérêts courant sur les tranches sont
+calculés sur la base du montant le plus faible.
+2
 
-décision, les intérêts courant sur les tranches sont calculés sur la base du montant le plus faible.
-2 Les intérêts courant après le décompte final (décompte définitif) sont calculés sur la base de la créance
-
-fiscale arrêtée par la dernière décision.
+Les intérêts courant après le décompte final (décompte définitif) sont calculés
+sur la base de la créance fiscale arrêtée par la dernière décision.
 Art. 17
 3. Variation du solde
-1 Toute variation du solde en faveur de la personne contribuable prend effet immédiatement. Le délai de
+1
+Toute variation du solde en faveur de la personne contribuable prend effet
+immédiatement. Le délai de restitution visé à l'article 22, alinéa 3 est réservé.
+2
 
-restitution visé à l'article 22, alinéa 3 est réservé.
-2 Toute variation en sa défaveur prend effet dès le trente et unième jour suivant l'échéance.
-
+Toute variation en sa défaveur prend effet dès le trente et unième jour suivant
+l'échéance.
 Art. 18
 4. Seuil
-La Direction des finances fixe les seuils au-dessous desquels les intérêts moratoires ne sont pas
-réclamés et les intérêts rémunératoires ne sont pas versés.
+1
+La Direction des finances fixe les seuils au-dessous desquels les intérêts
+moratoires ne sont pas réclamés et les intérêts rémunératoires ne sont pas
+versés.
 Art. 19
 5. Paiements tardifs
-Les intérêts moratoires commencent à courir sur les montants d'impôt non acquittés dans les délais dès le
-trente et unième jour suivant l'échéance.
-Art. 20 [Teneur du 29. 10. 2003]
+1
+Les intérêts moratoires commencent à courir sur les montants d'impôt non
+acquittés dans les délais dès le trente et unième jour suivant l'échéance.
+
+661.733
+
+6
+
+Art. 20 *
 6. Suspension des intérêts moratoires
-L'assujettissement aux intérêts moratoires est suspendu durant le délai de paiement fixé par le décompte
-final (décompte définitif) et la dernière décision.
+1
+L'assujettissement aux intérêts moratoires est suspendu durant le délai de
+paiement fixé par le décompte final (décompte définitif) et la dernière décision.
 Art. 21
 7. Acquittement de la dette fiscale
-Une dette fiscale est acquittée dès qu'elle est créditée au compte de l'autorité de perception.
+1
+Une dette fiscale est acquittée dès qu'elle est créditée au compte de l'autorité
+de perception.
 Art. 22
 8. Intérêts rémunératoires
-1 Les intérêts rémunératoires courent sans interruption à compter de la date de paiement de l'impôt, au
+1
+Les intérêts rémunératoires courent sans interruption à compter de la date de
+paiement de l'impôt, au plus tôt à compter de l'échéance de la première
+tranche, jusqu'à la date de la dernière décision.
+2
 
-plus tôt à compter de l'échéance de la première tranche, jusqu'à la date de la dernière décision.
-2 En cas de compensation, les intérêts rémunératoires se calculent à compter de sa réalisation.
-3 L'impôt qui n'est pas restitué dans les 30 jours suivant la notification de la décision porte intérêt à
+En cas de compensation, les intérêts rémunératoires se calculent à compter
+de sa réalisation.
+3
 
-compter de la notification de la décision jusqu'à la restitution.
-4 Si une décision fait état d'une dette fiscale, les intérêts rémunératoires courus antérieurement sont
+L'impôt qui n'est pas restitué dans les 30 jours suivant la notification de la
+décision porte intérêt à compter de la notification de la décision jusqu'à la
+restitution.
+4
 
-calculés jusqu'à l'expiration du délai de paiement fixé dans cette décision.
+Si une décision fait état d'une dette fiscale, les intérêts rémunératoires courus
+antérieurement sont calculés jusqu'à l'expiration du délai de paiement fixé dans
+cette décision.
 Art. 23
+
 Cas particuliers
 1. Impôt sur les successions et les donations
-Le taux d'intérêt applicable pour l'impôt sur les successions et sur les donations est celui de l'année de
-taxation de la succession ou de la donation.
-Art. 24 [Teneur du 29. 10. 2003]
+1
+Le taux d'intérêt applicable pour l'impôt sur les successions et sur les
+donations est celui de l'année de taxation de la succession ou de la donation.
+Art. 24 *
 2. Impôt anticipé
-Les avoirs en impôts anticipés ne portent pas d'intérêts jusqu'à leur imputation ou leur remboursement,
-même s'ils ne sont imputés qu'à l'occasion du décompte final (art. 31 de la loi fédérale du 13 octobre 1965
-sur l'impôt anticipé, LIA [RS 642.21]). L'article 22, alinéa 3 est réservé.
+1
+Les avoirs en impôts anticipés ne portent pas d'intérêts jusqu'à leur
+imputation ou leur remboursement, même s'ils ne sont imputés qu'à l'occasion
+du décompte final (art. 31 de la loi fédérale du 13 octobre 1965 sur l'impôt
+anticipé, LIA1)). L'article 22, alinéa 3 est réservé.
 Art. 25
-3. Amendes d'ordre, émoluments et frais [Teneur du 29. 10. 2003]
-1 Les amendes d'ordre, les émoluments, les frais de réclamation et de recours, les frais judiciaires ainsi
+3. Amendes d'ordre, émoluments et frais *
+1
+Les amendes d'ordre, les émoluments, les frais de réclamation et de recours,
+les frais judiciaires ainsi que les intérêts ne portent pas d'intérêts. *
 
-que les intérêts ne portent pas d'intérêts. [Teneur du 29. 10. 2003]
-2 A l'exception de l'impôt communal obligatoire, les taxes communales dont la perception est confiée au
+1)
 
-canton sont facturées sans intérêt.
+RS 642.21
+
+7
+
+661.733
+
+2
+
+A l'exception de l'impôt communal obligatoire, les taxes communales dont la
+perception est confiée au canton sont facturées sans intérêt.
 Art. 26
 4. Impôt à la source
-1 Les intérêts moratoires courent sur les impôts retenus à la source facturés au débiteur ou à la débitrice
+1
+Les intérêts moratoires courent sur les impôts retenus à la source facturés au
+débiteur ou à la débitrice de la prestation imposable dès le trente et unième
+jour suivant l'échéance (date de facturation).
+2
 
-de la prestation imposable dès le trente et unième jour suivant l'échéance (date de facturation).
-2 Le débiteur ou la débitrice de la prestation imposable ne peut pas répercuter ces intérêts sur la
+Le débiteur ou la débitrice de la prestation imposable ne peut pas répercuter
+ces intérêts sur la personne contribuable.
 
-personne contribuable.
-
-3. Facilités de paiement
+3 Facilités de paiement
 Art. 27
 But
-Les facilités de paiement visent à sauvegarder l'avenir économique de la personne contribuable
-passagèrement confrontée à des difficultés de paiement.
-Art. 28 [Teneur du 20. 2. 2008]
-Situation déterminante [Teneur du 20. 2. 2008]
-L’autorité compétente au sens de l’article 30 décide, sur la base d’une appréciation consciencieuse, en
-fonction de la situation économique à la date d’examen de la demande.
+1
+Les facilités de paiement visent à sauvegarder l'avenir économique de la
+personne contribuable passagèrement confrontée à des difficultés de
+paiement.
+Art. 28 *
+Situation déterminante
+1
+L’autorité compétente au sens de l’article 30 décide, sur la base d’une
+appréciation consciencieuse, en fonction de la situation économique à la date
+d’examen de la demande.
 Art. 29
 Demande
-1 Toute demande de facilités de paiement est déposée, dûment motivée (budget du ménage à fournir sur
+1
+Toute demande de facilités de paiement est déposée, dûment motivée
+(budget du ménage à fournir sur demande), auprès de l'office d'encaissement
+compétent.
+2
 
-demande), auprès de l'office d'encaissement compétent.
-2 Dans certains cas particuliers, l'autorité peut renoncer à la forme écrite.
+Dans certains cas particuliers, l'autorité peut renoncer à la forme écrite.
 
 Art. 30
 Instances compétentes
-1 L'Intendance cantonale des impôts est compétente en matière d'octroi de facilités de paiement. La
+1
+L'Intendance cantonale des impôts est compétente en matière d'octroi de
+facilités de paiement. La Direction de finances peut déléguer cette compétence
+aux offices d'encaissement en édictant les directives nécessaires.
+2
 
-Direction de finances peut déléguer cette compétence aux offices d'encaissement en édictant les
-directives nécessaires.
-2 Toute commune dont la part à l'impôt faisant l'objet d'une demande de facilités de paiement est
+Toute commune dont la part à l'impôt faisant l'objet d'une demande de
+facilités de paiement est supérieure à 20'000 francs par année fiscale est
+invitée à produire un préavis. La commune peut relever ce seuil.
+3
 
-supérieure à 20'000 francs par année fiscale est invitée à produire un préavis. La commune peut relever
-ce seuil.
-3 Toute décision relative à des facilités de paiement des impôts cantonal et communal est arrêtée à titre
+Toute décision relative à des facilités de paiement des impôts cantonal et
+communal est arrêtée à titre définitif.
 
-définitif.
+661.733
+
+8
+
 Art. 31
 Objet
-Une demande peut porter sur des créances fiscales, des intérêts, des émoluments ou des amendes
-exécutoires.
+1
+Une demande peut porter sur des créances fiscales, des intérêts, des
+émoluments ou des amendes exécutoires.
 Art. 32
 Motifs
+1
 Des facilités de paiement sont accordées à toute personne contribuable qui
 a
-
-ne peut acquitter l'impôt dû au moment de la perception sans compromettre son avenir
-économique ou restreindre ses moyens vitaux de subsistance ou
-
 b
 
-établit de façon plausible qu'elle pourra présenter une créance compensable dans un proche
-avenir ou qu'il existe un moyen de réduire l'impôt dû.
+ne peut acquitter l'impôt dû au moment de la perception sans
+compromettre son avenir économique ou restreindre ses moyens vitaux
+de subsistance ou
+établit de façon plausible qu'elle pourra présenter une créance
+compensable dans un proche avenir ou qu'il existe un moyen de réduire
+l'impôt dû.
 
 Art. 33
 Obligations
-1 En cas d'octroi d'un important délai de paiement, des acomptes sont versés en fonction des possibilités.
-2 Les facilités de paiement peuvent être subordonnées à l'obtention de garanties appropriées.
-3 Les facilités de paiement sont révoquées lorsque les conditions d'octroi ne sont plus réunies ou que les
+1
+En cas d'octroi d'un important délai de paiement, des acomptes sont versés
+en fonction des possibilités.
+2
 
-obligations auxquelles elles avaient été subordonnées ne sont pas respectées.
-4 L'examen de la demande de facilités de paiement d'une créance fiscale est en général subordonné au
+Les facilités de paiement peuvent être subordonnées à l'obtention de
+garanties appropriées.
+3
 
-retrait préalable, par le ou la justiciable, de l'opposition formée contre une poursuite introduite pour obtenir
-le règlement de cette créance.
-4. Remise d'impôt
+Les facilités de paiement sont révoquées lorsque les conditions d'octroi ne
+sont plus réunies ou que les obligations auxquelles elles avaient été
+subordonnées ne sont pas respectées.
+4
 
-Art. 34
-... [Abrogé le 2. 6. 2010]
+L'examen de la demande de facilités de paiement d'une créance fiscale est
+en général subordonné au retrait préalable, par le ou la justiciable, de
+l'opposition formée contre une poursuite introduite pour obtenir le règlement de
+cette créance.
+
+4 Remise d'impôt
+Art. 34 *
+
+…
+
 Art. 35
+1
+…*
+
 Droit à la remise
-1 ... [Abrogé le 2. 6. 2010]
-2 Sous réserve des motifs de rejet de l'article 240c LI [RSB 661.11] [Teneur du 2. 6. 2010] , la décision de
 
-remise d'impôt ne tient pas compte de la cause du dénuement invoqué par la personne contribuable.
-3 En cas d'imposition à la source, seule la personne imposée à la source ou la personne qu'elle a
+2
 
-désignée pour la représenter a qualité pour déposer une demande de remise d'impôt. Ce droit n'est pas
-accordé au débiteur ou à la débitrice de la prestation imposable.
+Sous réserve des motifs de rejet de l'article 240c LI 1), la décision de remise
+d'impôt ne tient pas compte de la cause du dénuement invoqué par la
+personne contribuable. *
+
+1)
+
+RSB 661.11
+
+9
+
+661.733
+
+3
+
+En cas d'imposition à la source, seule la personne imposée à la source ou la
+personne qu'elle a désignée pour la représenter a qualité pour déposer une
+demande de remise d'impôt. Ce droit n'est pas accordé au débiteur ou à la
+débitrice de la prestation imposable.
 Art. 36
 Fondement
-1 Pour apprécier la situation économique, la fortune est prise en compte à sa valeur vénale. [Teneur du 2.
+1
+Pour apprécier la situation économique, la fortune est prise en compte à sa
+valeur vénale. *
+2
 
-6. 2010]
-2 L'autorité examine en outre si la personne contribuable peut ou aurait pu restreindre son train de vie
+L'autorité examine en outre si la personne contribuable peut ou aurait pu
+restreindre son train de vie dans des conditions acceptables.
+3
 
-dans des conditions acceptables.
-3 De telles restrictions sont en principe acceptables si les dépenses d'entretien excèdent le minimum vital
+De telles restrictions sont en principe acceptables si les dépenses d'entretien
+excèdent le minimum vital au sens du droit des poursuites (art. 93 de la loi
+fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite; LP 1)).
+4
 
-au sens du droit des poursuites (art. 93 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
-faillite; LP [RS 281.1]).
-4 ... [Abrogé le 2. 6. 2010]
+…*
 
 Art. 37
+
 Compétence
 1. Impôts cantonaux
-1 La compétence en matière de remise des impôts cantonaux est définie à l'article 240, alinéa 3 LI [RSB
+1
+La compétence en matière de remise des impôts cantonaux est définie à
+l'article 240, alinéa 3 LI2).
+2
 
-661.11].
-2 La compétence se détermine en fonction du montant de l'impôt cantonal dû par année fiscale dont la
-
-remise est demandée.
+La compétence se détermine en fonction du montant de l'impôt cantonal dû
+par année fiscale dont la remise est demandée.
 Art. 38
 2. Impôts communaux
-1 La compétence en matière de remise des impôts communaux est définie à l'article 240, alinéa 4 LI [RSB
+1
+La compétence en matière de remise des impôts communaux est définie à
+l'article 240, alinéa 4 LI3).
+2
 
-661.11].
-2 La commune désigne l'organe compétent dans son règlement.
+La commune désigne l'organe compétent dans son règlement.
 
-Art. 39 [Teneur du 10. 11. 2004]
+Art. 39 *
 3. Intérêts moratoires
-1 L’Intendance cantonale des impôts statue sur toute demande de remise d’intérêts moratoires qui n’a pas
+1
+L’Intendance cantonale des impôts statue sur toute demande de remise
+d’intérêts moratoires qui n’a pas déjà été examinée en relation avec une
+créance fiscale, indépendamment de son montant. Toute commune dont la part
+à la créance totale est supérieure à 20 000 francs par année fiscale est invitée
+à produire un préavis. *
 
-déjà été examinée en relation avec une créance fiscale, indépendamment de son montant. Toute
-commune dont la part à la créance totale est supérieure à 20 000 francs par année fiscale est invitée à
-produire un préavis. [Teneur du 29. 10. 2008]
-2 L'Intendance cantonale des impôts peut déléguer tout ou partie de cette compétence aux autorités de
+1)
+2)
+3)
 
-remise d'impôt.
+RS 281.1
+RSB 661.11
+RSB 661.11
+
+661.733
+
+10
+
+2
+
+L'Intendance cantonale des impôts peut déléguer tout ou partie de cette
+compétence aux autorités de remise d'impôt.
 Art. 40
+1
+…*
+
 Objet
-1 ... [Abrogé le 2. 6. 2010]
-2 Les montants d'impôt acquittés ne sont remis que si leur paiement avait été subordonné à une réserve
 
-expresse ou implicite ou s'il s'agit d'un impôt retenu à la source. Tout paiement intervenu après le dépôt
-d'une demande de remise ou paiement de personnes recevant des prestations en vertu du décret du 16
-février 1971 concernant les allocations spéciales en faveur des personnes de condition modeste (décret
+2
 
-sur les allocations, DAlloc) [RSB 866.1] sont considérés comme ayant été subordonnés à une réserve.
-[Teneur du 10. 11. 2004]
-3 La remise porte également sur les intérêts courus sur les montants d'impôt remis.
-4 ... [Abrogé le 2. 6. 2010]
+Les montants d'impôt acquittés ne sont remis que si leur paiement avait été
+subordonné à une réserve expresse ou implicite ou s'il s'agit d'un impôt retenu
+à la source. Tout paiement intervenu après le dépôt d'une demande de remise
+ou paiement de personnes recevant des prestations en vertu du décret du 16
+février 1971 concernant les allocations spéciales en faveur des personnes de
+condition modeste (décret sur les allocations, DAlloc) 1) sont considérés comme
+ayant été subordonnés à une réserve. *
+3
+
+La remise porte également sur les intérêts courus sur les montants d'impôt
+remis.
+4
+
+…*
 
 Art. 41
 Lieu de dépôt, forme et effet
-1 La demande de remise, motivée par écrit et accompagnée des moyens de preuve nécessaires, tels que
+1
+La demande de remise, motivée par écrit et accompagnée des moyens de
+preuve nécessaires, tels que le budget du ménage, est adressée à la
+commune compétente. Les personnes domiciliées à l'étranger qui déposent
+une demande de remise sont tenues d'indiquer un représentant ou une
+adresse de notification en Suisse. *
+2
 
-le budget du ménage, est adressée à la commune compétente. Les personnes domiciliées à l'étranger qui
-déposent une demande de remise sont tenues d'indiquer un représentant ou une adresse de notification
-en Suisse. [Teneur du 29. 10. 2003]
-2 La commune veille à l'enregistrement de la demande de remise.
-3 Elle réclame le cas échéant un complément d'information et des justificatifs et
+La commune veille à l'enregistrement de la demande de remise.
+
+3
+
+Elle réclame le cas échéant un complément d'information et des justificatifs et
 
 a
 
-statue sur la demande de remise dans la limite de ses propres compétences et des compétences
-qui lui ont été déléguées,
-
+statue sur la demande de remise dans la limite de ses propres
+compétences et des compétences qui lui ont été déléguées,
 b
-
 invite les éventuelles communes ayant droit à produire leur préavis,
-
 c
+transmet la demande accompagnée des documents à l'Intendance
+cantonale des impôts, avec ou sans la décision relative à l'impôt
+communal selon qu'elle a délégué ou non ses compétences en matière de
+remise au canton.
+4
+La demande ne suspend la perception des impôts que sur ordre de l'office
+d'encaissement.
+Art. 42 *
+1)
 
-transmet la demande accompagnée des documents à l'Intendance cantonale des impôts, avec
-ou sans la décision relative à l'impôt communal selon qu'elle a délégué ou non ses compétences
-en matière de remise au canton.
+RSB 866.1
 
-4 La demande ne suspend la perception des impôts que sur ordre de l'office d'encaissement.
+…
 
-Art. 42
-... [Abrogé le 2. 6. 2010]
-Art. 42a [Introduit le 17. 10. 2007]
-Déduction spéciale selon l'article 41 LI
-1 Le revenu imposable de toute personne bénéficiaire de rentes vivant selon toute vraisemblance
+11
 
-durablement dans un home médicalisé, un établissement médico-social ou la division médicalisée d'une
-maison de retraite est fixé à zéro dans les conditions cumulatives suivantes: [Teneur du 6. 4. 2011]
+661.733
+
+Art. 42a * Déduction spéciale selon l’article 41 LI
+1
+Le revenu imposable de toute personne bénéficiaire de rentes vivant selon
+toute vraisemblance durablement dans un home médicalisé, un établissement
+médico-social ou la division médicalisée d’une maison de retraite est fixé à
+zéro dans les conditions cumulatives suivantes: *
 a
 
-la somme de ses revenus, déduction faite des frais socio-hôteliers, est inférieure au montant de
-couverture des dépenses personnelles fixé par le Conseil-exécutif;
-
+la somme de ses revenus, déduction faite des frais socio-hôteliers, est
+inférieure au montant de couverture des dépenses personnelles fixé par
+le Conseil-exécutif;
 b
-
-la personne allocataire de rentes n'est ni propriétaire, ni usufruitière de biens immobiliers;
-
+la personne allocataire de rentes n’est ni propriétaire, ni usufruitière de
+biens immobiliers;
 c
-
-la fortune qu'elle a déclarée dans sa déclaration d'impôt de l'année fiscale considérée ne
-dépasse pas les limites de fortune de l'article 11, alinéa 1, lettre c de la loi fédérale du 6 octobre
-2006 sur les prestations complémentaires à l'AVS et à l'AI (LPC) [RS 831.30].
-
-2 Le revenu imposable de toute autre personne est fixé à zéro dans les conditions cumulatives suivantes:
-
-[Teneur du 6. 4. 2011]
-
+la fortune qu’elle a déclarée dans sa déclaration d’impôt de l’année fiscale
+considérée ne dépasse pas les limites de fortune de l’article 11, alinéa 1,
+lettre c de la loi fédérale du 6 octobre 2006 sur les prestations
+complémentaires à l’AVS et à l’AI (LPC)1).
+2
+Le revenu imposable de toute autre personne est fixé à zéro dans les
+conditions cumulatives suivantes: *
 a
 
-la personne ne perçoit aucune aide sociale, et la somme de ses revenus est, selon toute
-vraisemblance, durablement inférieure ou égale au minimum vital selon le droit des poursuites;
-
+la personne ne perçoit aucune aide sociale, et la somme de ses revenus
+est, selon toute vraisemblance, durablement inférieure ou égale au
+minimum vital selon le droit des poursuites;
 b
-
-elle n'est ni propriétaire, ni usufruitière de biens immobiliers;
-
+elle n’est ni propriétaire, ni usufruitière de biens immobiliers;
 c
+elle n’a pas déclaré de fortune dans sa déclaration d’impôt de l’année
+fiscale considérée ou, si elle est allocataire de rentes, la fortune qu’elle a
+déclarée ne dépasse pas les limites de fortune visées à l’alinéa 1, lettre c.
+3
+Les revenus visés aux alinéas 1 et 2 incluent les revenus non imposables. *
+4
 
-elle n'a pas déclaré de fortune dans sa déclaration d'impôt de l'année fiscale considérée ou, si
-elle est allocataire de rentes, la fortune qu'elle a déclarée ne dépasse pas les limites de fortune
-visées à l'alinéa 1, lettre c.
+La commune compétente examine la légitimité de la déduction et dépose une
+demande auprès de l’Intendance cantonale des impôts.
+5
 
-3 Les revenus visés aux alinéas 1 et 2 incluent les revenus non imposables. [Teneur du 6. 4. 2011]
-4 La commune compétente examine la légitimité de la déduction et dépose une demande auprès de
+La déduction selon l’article 41, alinéa 1 LI 2) reste acquise les années
+suivantes si les revenus et la fortune déclarés chaque année sont inchangés.
+6
 
-l'Intendance cantonale des impôts.
-5 La déduction selon l'article 41, alinéa 1 LI [RSB 661.11] reste acquise les années suivantes si les
+En cas de refus de la déduction spéciale, l’examen des conditions de remise
+au cours d’une éventuelle procédure de remise est réservé. Toute contestation
+dans le cadre de la taxation est exclue.
 
-revenus et la fortune déclarés chaque année sont inchangés.
-6 En cas de refus de la déduction spéciale, l'examen des conditions de remise au cours d'une éventuelle
+1)
+2)
 
-procédure de remise est réservé. Toute contestation dans le cadre de la taxation est exclue.
+RS 831.30
+RSB 661.11
 
-Art. 43 [Teneur du 2. 6. 2010]
-Impôt sur les gains immobiliers, impôt sur les successions et donations
-Les conditions plus strictes de remise des impôts sur les gains immobiliers, sur les successions et sur les
-donations (Art. 240b, al. 2 LI [RSB 661.11]) peuvent être réunies en cas d'assainissement ou de donation
-équivalant à une prestation d'assistance visant à assurer la subsistance.
+661.733
+
+12
+
+Art. 43 *
+
+Impôt sur les gains immobiliers, impôt sur les successions et
+donations
+1
+Les conditions plus strictes de remise des impôts sur les gains immobiliers,
+sur les successions et sur les donations (Art. 240b, al. 2 LI 1)) peuvent être
+réunies en cas d’assainissement ou de donation équivalant à une prestation
+d’assistance visant à assurer la subsistance.
 Art. 44
 Obligations
-Les remises partielles d'impôt peuvent être assorties d'obligations concernant le paiement des montants
-restant dus.
-Art. 45
-... [Abrogé le 2. 6. 2010]
-5. Remise d'impôt dans les procédures de liquidation et d'exécution forcée
-Art. 46
-... [Abrogé le 2. 6. 2010]
+1
+Les remises partielles d'impôt peuvent être assorties d'obligations concernant
+le paiement des montants restant dus.
+Art. 45 *
+
+…
+
+5 Remise d'impôt dans les procédures de liquidation et
+d'exécution forcée
+Art. 46 *
+
+…
+
 Art. 47
+1
+…*
+
 Concordat, liquidation et faillite
-1 ... [Abrogé le 2. 6. 2010]
-2 Un sursis au paiement des créances fiscales peut être prévu pour permettre un assainissement dans le
 
-cadre d'une procédure de faillite. Sa durée est limitée (art. 293 ss LP [RS 281.1]).
-3 Si la personne contribuable obtient un concordat judiciaire, la part non couverte du montant d'impôt est
+2
 
-considérée comme remise.
+Un sursis au paiement des créances fiscales peut être prévu pour permettre
+un assainissement dans le cadre d'une procédure de faillite. Sa durée est
+limitée (art. 293 ss LP2)).
+3
+
+Si la personne contribuable obtient un concordat judiciaire, la part non
+couverte du montant d'impôt est considérée comme remise.
 Art. 48
 Concordat extrajudiciaire
-1 L'adhésion à un concordat extrajudiciaire n'est possible qu'en cas d'adhésion de la majorité des autres
+1
+L'adhésion à un concordat extrajudiciaire n'est possible qu'en cas d'adhésion
+de la majorité des autres créanciers et créancières de même rang et
+uniquement si la somme de leurs créances représente au moins la moitié des
+créances des autres créanciers et créancières de même rang de la troisième
+classe (art. 219 LP3)). La part non couverte du montant d'impôt est considérée
+comme remise. *
+2
 
-créanciers et créancières de même rang et uniquement si la somme de leurs créances représente au
-moins la moitié des créances des autres créanciers et créancières de même rang de la troisième classe
-[Teneur du 17. 10. 2007] (art. 219 LP [RS 281.1]). La part non couverte du montant d'impôt est considérée
-comme remise. [Teneur du 29. 10. 2003]
-2 Un règlement amiable (art. 333 LP [RS 281.1]) peut être approuvé dans les mêmes conditions que le
+Un règlement amiable (art. 333 LP 4)) peut être approuvé dans les mêmes
+conditions que le concordat extrajudiciaire.
+1)
+2)
+3)
+4)
 
-concordat extrajudiciaire.
-3 Le concordat extrajudiciaire doit pouvoir assainir durablement la situation économique de la personne
+RSB 661.11
+RS 281.1
+RS 281.1
+RS 281.1
 
-contribuable. [Introduit le 29. 10. 2003]
-4 Le dividende concordataire est en général versé dans les 30 jours qui suivent l'établissement du
+13
 
-concordat extrajudiciaire. [Introduuit le 17. 10. 2007]
+661.733
+
+3
+
+Le concordat extrajudiciaire doit pouvoir assainir durablement la situation
+économique de la personne contribuable. *
+4
+
+Le dividende concordataire est en général versé dans les 30 jours qui suivent
+l'établissement du concordat extrajudiciaire. *
 Art. 49
 Rachat d'actes de défaut de biens
-1 L'autorité de perception est compétente pour le rachat d'actes de défaut de biens. Les principes de la
+1
+L'autorité de perception est compétente pour le rachat d'actes de défaut de
+biens. Les principes de la remise ne s'appliquent pas en la matière.
+2
 
-remise ne s'appliquent pas en la matière.
-2 La commune est invitée à produire son préavis par analogie à l'article 30, alinéa 2 de la présente
+La commune est invitée à produire son préavis par analogie à l'article 30,
+alinéa 2 de la présente ordonnance.
 
-ordonnance.
-6. Procédure de remise d'impôt
+6 Procédure de remise d'impôt
 Art. 50
 Notification
-1 Les décisions relatives aux impôts cantonal, communal et paroissial font l'objet d'une notification unique.
+1
+Les décisions relatives aux impôts cantonal, communal et paroissial font
+l'objet d'une notification unique. L'Intendance cantonale des impôts édicte les
+instructions nécessaires.
+2
 
-L'Intendance cantonale des impôts édicte les instructions nécessaires.
+Lorsque les décisions de remise d'impôt concordent, les motifs valent pour
+l'impôt cantonal et l'impôt communal.
+3
 
-2 Lorsque les décisions de remise d'impôt concordent, les motifs valent pour l'impôt cantonal et l'impôt
+Si seule la commune rejette la demande de remise d'impôt, la personne
+contribuable peut exiger d'elle qu'elle lui en fournisse les motifs par écrit.
+Art. 51 *
+Réexamen de la demande de remise *
+1
+Toute modification a posteriori de la taxation fondant la remise d’impôt
+engendre un nouvel examen de la demande de remise.
 
-communal.
-3 Si seule la commune rejette la demande de remise d'impôt, la personne contribuable peut exiger d'elle
-
-qu'elle lui en fournisse les motifs par écrit.
-Art. 51 [Teneur du 20. 2. 2008]
-Réexamen de la demande de remise [Teneur du 20. 2. 2008]
-Toute modification a posteriori de la taxation fondant la remise d’impôt engendre un nouvel examen de la
-demande de remise.
-7. Eliminations de créances irrécouvrables
+7 Eliminations de créances irrécouvrables
 Art. 52
-1 Les offices d'encaissement identifient les impôts cantonaux qui sont irrécouvrables et les éliminent.
+1
+Les offices d'encaissement identifient les impôts cantonaux qui sont
+irrécouvrables et les éliminent. L'Intendance cantonale des impôts édicte les
+instructions nécessaires.
+2
 
-L'Intendance cantonale des impôts édicte les instructions nécessaires.
-2 Les impôts, les intérêts, les amendes, les frais ou les émoluments sont éliminés
-
+Les impôts, les intérêts, les amendes, les frais ou les émoluments sont
+éliminés
 a
-
-en cas d'acte de défaut de biens suite à une saisie,
-
 b
-
-en cas d'acte de défaut de biens suite à une faillite,
-
 c
-
-en cas d'extinction d'une créance par un concordat,
-
 d
 
+en cas d'acte de défaut de biens suite à une saisie,
+en cas d'acte de défaut de biens suite à une faillite,
+en cas d'extinction d'une créance par un concordat,
 en cas de répudiation de succession,
 
+661.733
+
+14
+
 e
-
-en cas de succession sans fortune,
-
 f
-
-en cas d'inefficacité vraisemblable de toute poursuite,
-
 g
-
-en cas de départ à l'étranger ou de lieu de séjour inconnu,
-
 h
-
-en cas de cession de la créance à la commune,
-
 i
-
-en cas d'extinction de la créance ou de la responsabilité,
-
 k
 
+en cas de succession sans fortune,
+en cas d'inefficacité vraisemblable de toute poursuite,
+en cas de départ à l'étranger ou de lieu de séjour inconnu,
+en cas de cession de la créance à la commune,
+en cas d'extinction de la créance ou de la responsabilité,
 en cas de conversion d'une amende.
-
-3 Sont également éliminés
-
+3
+Sont également éliminés
 a
-
-les différences d'intérêts non recouvrables,
-
 b
 
+les différences d'intérêts non recouvrables,
 les frais de poursuite qui ne peuvent pas être répercutés.
 
-8. Créances non fiscales
-Art. 53 [Teneur du 2. 6. 2010]
-1 Les dispositions ci-avant s'appliquent par analogie à la hauteur du taux d'intérêt, aux facilités de
+8 Créances non fiscales
+Art. 53 *
+1
+Les dispositions ci-avant s’appliquent par analogie à la hauteur du taux
+d’intérêt, aux facilités de paiement et aux éliminations concernant des créances
+du canton et de ses établissements transmises pour perception aux offices
+d’encaissement.
+2
 
-paiement et aux éliminations concernant des créances du canton et de ses établissements transmises
-pour perception aux offices d'encaissement.
-2 Les articles 240 et 240a à 240c LI [RSB 661.11] ainsi que les dispositions ci-avant s'appliquent par
+Les articles 240 et 240a à 240c LI1) ainsi que les dispositions ci-avant
+s’appliquent par analogie à la remise. Les normes particulières de la législation
+spéciale sont réservées.
 
-analogie à la remise. Les normes particulières de la législation spéciale sont réservées.
-9. Indemnité
+9 Indemnité
 Art. 54
-1 En cas d'exécution mutuelle de tâches de perception entre canton et communes, les charges sont
+1
+En cas d'exécution mutuelle de tâches de perception entre canton et
+communes, les charges sont indemnisées sous forme d'un montant forfaitaire
+variant selon les cas.
+2
 
-indemnisées sous forme d'un montant forfaitaire variant selon les cas.
-2 La Direction des finances arrête le montant forfaitaire.
+La Direction des finances arrête le montant forfaitaire.
 
-10. Dispositions finales
+10 Dispositions finales
 Art. 55
 Abrogation d'actes législatifs
+1
 Les actes législatifs suivants sont abrogés:
+1.
+2.
 
-1. ordonnance du 28 octobre 1981 sur le calcul de l'intérêt moratoire et de la bonification d'intérêt
-(OCI) (RSB 661.733),
-2. ordonnance du 19 octobre 1994 concernant la remise et le sursis des impôts (ORSI) (RSB
-661.741.1).
+1)
+
+ordonnance du 28 octobre 1981 sur le calcul de l'intérêt moratoire et de la
+bonification d'intérêt (OCI) (RSB 661.733),
+ordonnance du 19 octobre 1994 concernant la remise et le sursis des
+impôts (ORSI) (RSB 661.741.1).
+RSB 661.11
+
+15
+
+661.733
+
 Art. 56
 Entrée en vigueur
+1
 La présente ordonnance entre en vigueur le 1er janvier 2001.
-Berne, le 18 octobre 2000
-Au nom du Conseil-exécutif,
-la présidente: Andres
-le chancelier: Nuspliger
-Annexe [Teneur du 8. 12. 2010]
-(art. 12, al. 1)
-Les taux de l'intérêt moratoire, de l'intérêt rémunératoire et de l'intérêt que portent les paiements anticipés
-des années fiscales 1997 à 2011 sont indiqués dans le tableau ci-dessous:
+
+A1 Annexe 1: art. 12, al. 1
+Art. A1-1 *
+1
+Les taux de l'intérêt moratoire, de l'intérêt rémunératoire et de l'intérêt que
+portent les paiements anticipés des années fiscales 1997 à 2013 sont indiqués
+dans le tableau ci-dessous:
 Année fiscale
 
 Intérêt moratoire et intérêt
-rémunératoire (en pour cent)
-
 Intérêt que portent les
-paiements anticipés (en pour
+rémunératoire (en pour cent) paiements anticipés (en pour
 cent)
 
-2011
+2013
+
+3,00
+
+0,25
+
+2012
 
 3,00
 
 1,00
 
-2010 [Modification du 02.12.2009 3,25
+20111)
+
+3,00
+
+1,00
+
+20102)
+
+3,25
 
 –
 
-de l'annexe de l'ordonnance sur la
-perception]
+20093)
 
-2009 [Modification du 17.12.2008 3,50
-
-–
-
-de l'annexe de l'ordonnance sur la
-perception]
-
-2008 [Modification du 12.12.2007 4,00
+3,50
 
 –
 
-de l'annexe de l'ordonnance sur la
-perception]
+20084)
 
-2007 [Modification du 29.11.2006 3,50
+4,00
 
 –
 
-de l'annexe de l'ordonnance sur la
-perception]
+20075)
+
+3,50
+
+–
 
 2006
 
@@ -655,94 +935,692 @@ perception]
 
 –
 
-2004 [Modification du 29 octobre
+20046)
 
 3,25
 
 –
 
-2003 [Ordonnance du 27.11.2002 3,50
+20037)
+
+3,50
 
 –
 
-2003 de l'ordonnance sur la
-perception]
-
-sur les intérêts moratoires et les
-intérêts rémunératoires en matière
-d'impôts directs (RSB 661.738.2),
-valable pour l'année fiscale 2003]
-
-2002 [ACE du 19.12.2001 pour
+20028)
 
 3,75
 
 –
 
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+Modification du 08.12.2010 de l'annexe de l'ordonnance sur la perception
+Modification du 02.12.2009 de l'annexe de l'ordonnance sur la perception
+Modification du 17.12.2008 de l'annexe de l'ordonnance sur la perception
+Modification du 12.12.2007 de l'annexe de l'ordonnance sur la perception
+Modification du 29.11.2006 de l'annexe de l'ordonnance sur la perception
+Modification du 29 octobre 2003 de l'ordonnance sur la perception
+Ordonnance du 27.11.2002 sur les intérêts moratoires et les intérêts rémunératoires en matière
+d'impôts directs (RSB 661.738.2), valable pour l'année fiscale 2003
+
+661.733
+
+16
+
+Année fiscale
+
+Intérêt moratoire et intérêt
+Intérêt que portent les
+rémunératoire (en pour cent) paiements anticipés (en pour
+cent)
+
+20011)
+
 4,25
 
 –
 
-4,00
-
-–
+20002)
 
 4,00
 
 –
 
-l'année fiscale 2002]
-
-2001 [ACE du 20.12.2000 pour
-l'année fiscale 2001]
-
-2000 [ACE du 14.12.1999 pour
-l'année fiscale 2000]
-
-1999 [ACE du 20.12.1998 pour
-l'année fiscale 1999]
-
-1998 [ACE du 22.10.1997 pour
+19993)
 
 4,00
 
 –
+
+19984)
+
+4,00
+
+–
+
+19975)
 
 4,50
 
 –
 
-l'année fiscale 1998]
+Berne, le 18 octobre 2000
 
-1997 [ACE du 13.11.1996 pour
-l'année fiscale 1997]
+8)
+1)
+2)
+3)
+4)
+5)
 
-Appendice
-18.10.2000 O
-ROB 00–101; en vigueur dès le 1. 1. 2001
-Modifications
-29.10.2003 O
-ROB 03–107; en vigueur dès le 1. 1. 2004
-10.11.2004 O
-ROB 04–99; en vigueur dès le 1. 1. 2005
-29.11.2006 O
-ROB 07–15; en vigueur dès le 1. 1. 2007
-17.10.2007 O
-ROB 07–114; en vigueur dès le 1. 1. 2008
-12.12.2007 O
-ROB 08–5; en vigueur dès le 1. 1. 2008
-20.2.2008 O
-ROB 08–30; en vigueur dès le 1. 1. 2008
-29.10.2008 O
-ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
-administratives; en vigueur dès le 1. 1. 2009
-17.12.2008 O
-ROB 09–4; en vigueur dès le 1. 1. 2009
-2.12.2009 O
-ROB 10–2; en vigueur dès le 1. 1. 2010
-2.6.2010 O
-ROB 10–49; en vigueur dès le 1. 1. 2011
-8.12.2010 O
-ROB 11–2; en vigueur dès le 1. 1. 2011
-6.4.2011 O
-ROB 11–39; en vigueur dès le 1. 7. 2011
+Au nom du Conseil-exécutif,
+la présidente: Andres
+le chancelier: Nuspliger
+
+ACE du 19.12.2001 pour l'année fiscale 2002
+ACE du 20.12.2000 pour l'année fiscale 2001
+ACE du 14.12.1999 pour l'année fiscale 2000
+ACE du 20.12.1998 pour l'année fiscale 1999
+ACE du 22.10.1997 pour l'année fiscale 1998
+ACE du 13.11.1996 pour l'année fiscale 1997
+
+17
+
+661.733
+
+Tableau des modifications par date de décision
+Décision
+18.10.2000
+29.10.2003
+
+Entrée en
+vigueur
+01.01.2001
+01.01.2004
+
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+10.11.2004
+10.11.2004
+10.11.2004
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+20.02.2008
+20.02.2008
+29.10.2008
+29.10.2008
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+Titre de l'acte
+législatif
+Art. 16
+Art. 20
+Art. 24
+Art. 25
+Art. 25 al. 1
+Art. 41 al. 1
+Art. 48 al. 1
+Art. 48 al. 3
+Art. 8 al. 1
+Art. 39
+Art. 40 al. 2
+Art. 5 al. 3
+Art. 7 al. 5
+Art. 8 al. 5
+Art. 42a
+Art. 48 al. 1
+Art. 48 al. 4
+Art. 28
+Art. 51
+Art. 39 al. 1
+Art. 51
+Préambule
+Art. 1
+Art. 2
+Art. 7 al. 1
+Art. 8a
+Art. 8b
+Art. 9
+Art. 10 al. 2
+Art. 11
+Art. 12
+Art. 13
+Art. 34
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 36 al. 1
+Art. 36 al. 4
+Art. 40 al. 1
+
+première version
+modifié
+
+00-101
+03-107
+
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+
+03-107
+03-107
+03-107
+03-107
+03-107
+03-107
+03-107
+03-107
+04-99
+04-99
+04-99
+07-114
+07-114
+07-114
+07-114
+07-114
+07-114
+08-30
+08-30
+08-122
+08-122
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+
+661.733
+Décision
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+06.04.2011
+06.04.2011
+06.04.2011
+28.11.2012
+
+18
+Entrée en
+vigueur
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2013
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 40 al. 4
+Art. 42
+Art. 43
+Art. 45
+Art. 46
+Art. 47 al. 1
+Art. 53
+Art. 42a al. 1
+Art. 42a al. 2
+Art. 42a al. 3
+Art. A1-1
+
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+11-39
+11-39
+11-39
+12-109
+
+19
+
+661.733
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+18.10.2000
+29.10.2003
+
+Entrée en
+vigueur
+01.01.2001
+01.01.2004
+
+Texte législatif
+Titre de l'acte
+législatif
+Préambule
+Art. 1
+Art. 2
+Art. 5 al. 3
+Art. 7 al. 1
+Art. 7 al. 5
+Art. 8 al. 1
+Art. 8 al. 5
+Art. 8a
+Art. 8b
+Art. 9
+Art. 10 al. 2
+Art. 11
+Art. 12
+Art. 13
+Art. 16
+Art. 20
+Art. 24
+Art. 25
+Art. 25 al. 1
+Art. 28
+Art. 34
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 36 al. 1
+Art. 36 al. 4
+Art. 39
+Art. 39 al. 1
+Art. 40 al. 1
+Art. 40 al. 2
+Art. 40 al. 4
+Art. 41 al. 1
+Art. 42
+Art. 42a
+Art. 42a al. 1
+Art. 42a al. 2
+Art. 42a al. 3
+Art. 43
+
+première version
+modifié
+
+00-101
+03-107
+
+02.06.2010
+02.06.2010
+02.06.2010
+17.10.2007
+02.06.2010
+17.10.2007
+10.11.2004
+17.10.2007
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+20.02.2008
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+10.11.2004
+29.10.2008
+02.06.2010
+10.11.2004
+02.06.2010
+29.10.2003
+02.06.2010
+17.10.2007
+06.04.2011
+06.04.2011
+06.04.2011
+02.06.2010
+
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2008
+01.01.2011
+01.01.2008
+01.01.2005
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2005
+01.01.2009
+01.01.2011
+01.01.2005
+01.01.2011
+01.01.2004
+01.01.2011
+01.01.2008
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2011
+
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+
+10-49
+10-49
+10-49
+07-114
+10-49
+07-114
+04-99
+07-114
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+03-107
+03-107
+03-107
+03-107
+03-107
+08-30
+10-49
+10-49
+10-49
+10-49
+10-49
+04-99
+08-122
+10-49
+04-99
+10-49
+03-107
+10-49
+07-114
+11-39
+11-39
+11-39
+10-49
+
+661.733
+
+20
+
+Elément
+
+Décision
+
+Art. 45
+Art. 46
+Art. 47 al. 1
+Art. 48 al. 1
+Art. 48 al. 1
+Art. 48 al. 3
+Art. 48 al. 4
+Art. 51
+Art. 51
+Art. 53
+Art. A1-1
+
+02.06.2010
+02.06.2010
+02.06.2010
+29.10.2003
+17.10.2007
+29.10.2003
+17.10.2007
+20.02.2008
+29.10.2008
+02.06.2010
+28.11.2012
+
+Entrée en
+vigueur
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2004
+01.01.2008
+01.01.2004
+01.01.2008
+01.01.2008
+01.01.2009
+01.01.2011
+01.01.2013
+
+Modification
+
+Référence ROB
+
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+
+10-49
+10-49
+10-49
+03-107
+07-114
+03-107
+07-114
+08-30
+08-122
+10-49
+12-109
