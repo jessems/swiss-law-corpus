@@ -4,90 +4,56 @@ sr: "837.056.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/275"
 title: "Verordnung des WBF vom 18. Juni 2003 über die Ansätze der Arbeitslosenversicherung beim Ersatz der Auslagen für Kursbesuch"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/275/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-275-20030701-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/275/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2003-275-20130101-de-xml-5.xml"
+format: "akn"
 ---
 
 837.056.2
-Verordnung des EVD
-über die Ansätze der Arbeitslosenversicherung beim Ersatz
-der Auslagen für Kursbesuch
-vom 18. Juni 2003 (Stand am 1. Juli 2003)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 85 Absatz 3 der Arbeitslosenversicherungsverordnung
-vom 31. August 19831,
+Verordnung des WBF<br>über die Ansätze der Arbeitslosenversicherung beim Ersatz der Auslagen für Kursbesuch
+
+vom 18. Juni 2003 (Stand am 1. Januar 2013)
+
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^1],
+
+gestützt auf Artikel 85 Absatz 3 der Arbeitslosenversicherungsverordnung <br>vom 31. August 1983[^2],
+
 verordnet:
 
-Art. 1
+###### Art. 1 Ansätze für Verpflegung am Kursort
 
-Ansätze für Verpflegung am Kursort
+<sup>1</sup>
 
-1 Die Vergütung für die Verpflegung am Kursort beträgt:
+Die Vergütung für die Verpflegung am Kursort beträgt:
 
-a.
+- a. 5 Franken für ein auswärtiges Frühstück;
+- b. 15 Franken für eine auswärtige Hauptmahlzeit.
 
-5 Franken für ein auswärtiges Frühstück;
+<sup>2</sup> Kann sich der Teilnehmer oder die Teilnehmerin des Kurses zu kostendeckenden Preisen in einer Betriebskantine oder ähnlichen Anstalt verpflegen, so beträgt die Vergütung für die Hauptmahlzeit 10 Franken.
 
-b.
+###### Art. 2 Ansätze für Unterkunft am Kursort
 
-15 Franken für eine auswärtige Hauptmahlzeit.
+<sup>1</sup> Die Vergütung für die Unterkunft am Kursort beträgt monatlich 300 Franken.
 
-2 Kann sich der Teilnehmer oder die Teilnehmerin des Kurses zu kostendeckenden
+<sup>2</sup> Ist der Teilnehmer oder die Teilnehmerin wegen der kurzen Kursdauer oder aus anderen zwingenden Gründen auf eine Hotelunterkunft angewiesen, so werden ihm oder ihr 80 Prozent der nachgewiesenen Unterkunftskosten, höchstens aber 80 Franken pro Übernachtung, vergütet.
 
-Preisen in einer Betriebskantine oder ähnlichen Anstalt verpflegen, so beträgt die
-Vergütung für die Hauptmahlzeit 10 Franken.
-Art. 2
+<sup>3</sup> Absatz 2 gilt nicht für Wochenaufenthalter und Wochenaufenthalterinnen.
 
-Ansätze für Unterkunft am Kursort
+###### Art. 3 Ansätze für Reisekosten
 
-1 Die Vergütung für die Unterkunft am Kursort beträgt monatlich 300 Franken.
-2 Ist der Teilnehmer oder die Teilnehmerin wegen der kurzen Kursdauer oder aus
+Die Reisekostenvergütung bei der Benützung von Privatfahrzeugen beträgt pro Kilometer:
 
-anderen zwingenden Gründen auf eine Hotelunterkunft angewiesen, so werden ihm
-oder ihr 80 Prozent der nachgewiesenen Unterkunftskosten, höchstens aber 80 Franken pro Übernachtung, vergütet.
-3 Absatz 2 gilt nicht für Wochenaufenthalter und Wochenaufenthalterinnen.
+- a. 50 Rappen für Motorwagen;
+- b. 25 Rappen für Motorräder;
+- c. 10 Rappen für Motorfahrräder.
 
-Art. 3
+###### Art. 4 Aufhebung bisherigen Rechts und Inkrafttreten
 
-Ansätze für Reisekosten
+<sup>1</sup> Die Verordnung vom 3. Dezember 1990[^3] des EVD über die Ansätze für den Auslagenersatz bei Kursbesuch in der Arbeitslosenversicherung wird aufgehoben.
 
-Die Reisekostenvergütung bei der Benützung von Privatfahrzeugen beträgt pro
-Kilometer:
-a.
+<sup>2</sup> Diese Verordnung tritt am 1. Juli 2003 in Kraft.
 
-50 Rappen für Motorwagen;
-
-b.
-
-25 Rappen für Motorräder;
-
-c.
-
-10 Rappen für Motorfahrräder.
-
-AS 2003 1852
-1
-SR 837.02
-
-1
-
-837.056.2
-
-Art. 4
-
-Arbeitslosenversicherung
-
-Aufhebung bisherigen Rechts und Inkrafttreten
-
-1 Die Verordnung vom 3. Dezember 19902 des EVD über die Ansätze für den Aus-
-
-lagenersatz bei Kursbesuch in der Arbeitslosenversicherung wird aufgehoben.
-2 Diese Verordnung tritt am 1. Juli 2003 in Kraft.
-
-2
-
-2
-
-[AS 1990 2047]
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^2]: SR 837.02
+[^3]: [AS 1990 2047]
