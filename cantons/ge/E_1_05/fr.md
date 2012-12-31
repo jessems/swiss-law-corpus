@@ -1,124 +1,196 @@
 ---
 jurisdiction: "GE"
 number: "E 1 05"
-title: "Loi d'application du code civil suisse et autres lois fédérales en matière civile"
+title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/175905/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/175907/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
 
-Loi d'application du code civil suisse et autres
+Loi d'application du code civil suisse et d'autres
 lois fédérales en matière civile
 (LaCC)
 
 E 1 05
 
 Tableau historique
-du 28 novembre 2010
-(Entrée en vigueur : 1 er janvier 2011)
+du 11 octobre 2012
+(Entrée en vigueur : 1 er janvier 2013)
 
-Le GRAND CONSEIL de la République et canton de Genève décrète
-ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève
+décrète ce qui suit :
 
-Titre I Compétences et procédures
-Chapitre I Autorités judiciaires
+Titre I Généralités
+Chapitre I Compétences – Abréviations
 Art. 1 Clause générale de compétence
 Dans tous les cas prévus par le code civil, le code des obligations ou le code de procédure civile qui ne sont pas réglés par la présente loi, l’autorité compétente est celle qui est
 désignée par la loi d’organisation judiciaire.
+Art. 2 Abréviations – Droit fédéral
+Les abréviations utilisées dans la présente loi pour faire référence au droit fédéral ont la signification suivante :
+a) CC : code civil suisse, du 10 décembre 1907;
+b) CPC : code de procédure civile, du 19 décembre 2008.
 
+Chapitre II Autorités judiciaires
 Section 1 Code civil
-Art. 2 Juge de paix
+Sous-section 1 Justice de paix
+Art. 3 Juge de paix
 1 Le juge de paix est l’autorité compétente dans les cas suivants :
-a) inventaire en cas de substitution (art. 490, al. 1);
-b) dépôt facultatif du testament olographe (art. 505);
-c) procès-verbal du testament oral (art. 507);
-d) avis donné aux exécuteurs testamentaires (art. 517);
-e) dépôt de sûretés en cas de succession d’une personne déclarée absente (art. 546);
-f) mesures pour assurer la dévolution de l’hérédité et ouverture des testaments (art. 490, al. 3, 548, 551 à 559);
-g) déclaration de répudiation et mesures consécutives (art. 570 et 574 à 576);
-h) bénéfice d’inventaire (art. 580 à 592);
-i) liquidation officielle (art. 593 à 596);
-j) désignation d’un représentant de la communauté héréditaire (art. 602, al. 2 et 3);
-k) intervention au partage (art. 609, 611, 612, al. 3, et 613, al. 3).
+a) inventaire en cas de substitution (art. 490, al. 1, CC);
+b) dépôt facultatif du testament olographe (art. 505 CC);
+c) procès-verbal du testament oral (art. 507 CC);
+d) avis donné aux exécuteurs testamentaires (art. 517 CC);
+e) dépôt de sûretés en cas de succession d’une personne déclarée absente (art. 546 CC);
+f) mesures pour assurer la dévolution de l’hérédité et ouverture des testaments (art. 490, al. 3, 548, 551 à 559 CC);
+g) déclaration de répudiation et mesures consécutives (art. 570 et 574 à 576 CC);
+h) bénéfice d’inventaire (art. 580 à 592 CC);
+i) liquidation officielle (art. 593 à 596 CC);
+j) désignation d’un représentant de la communauté héréditaire (art. 602, al. 2 et 3, CC);
+k) intervention au partage (art. 609, 611, 612, al. 3, et 613, al. 3, CC).
 2 Le Tribunal de première instance communique au juge de paix l'ouverture des procédures et ses décisions relatives à des successions, dans la mesure où elles concernent la
 liquidation par voie de faillite, la révocation de faillite, l'annulation de dispositions pour cause de mort et l'annulation d'une répudiation.
-Art. 3 Tribunal tutélaire
-1 L’autorité tutélaire est exercée par le Tribunal tutélaire qui siège à huis clos.
-2 Indépendamment des attributions qui lui sont conférées par le code civil en tant qu’autorité tutélaire, il intervient en outre dans les cas suivants :
-a) pour recevoir les avis concernant la survenance d’un cas de tutelle (art. 368, al. 2, 369, al. 2, et 371, al. 2);
-b) pour prononcer l’interdiction (art. 373, al. 1);
-c) pour recevoir les avis de l’autorité tutélaire du lieu d’origine concernant les intérêts d’un de ses ressortissants (art. 378, al. 2);
-d) pour pourvoir un majeur d’une curatelle (art. 394) ou d’un conseil légal (art. 395);
-e) pour fixer le délai pour la ratification d’actes conclus par les pupilles (art. 410, al. 2);
-f) pour donner mainlevée de l’interdiction (art. 433), du conseil légal et de la curatelle (art. 439);
-g) pour requérir d’office la déclaration d’absence (art. 550);
-h) pour ordonner la privation de liberté à des fins d’assistance (art. 397a);
-i) pour statuer sur les contestations, présenter les demandes et avis à l’autorité tutélaire du domicile d’un ressortissant genevois (art. 378) et pour recourir en cas de contestation.
-3 Le Ministère public est toujours entendu sur les contestations visées à l’alinéa 2, lettre i.
-Art. 4 Cour de justice
-1 La compétence de la Cour de justice en matière d’adoption s’étend aux adoptions devant être prononcées en Suisse conformément à la Convention de la Haye sur la protection des
-enfants et la coopération en matière d’adoption internationale.
+
+Sous-section 2 Tribunal de protection de l’adulte et de l’enfant
+Art. 4 Huis clos
+Le Tribunal de protection de l'adulte et de l'enfant (ci-après : Tribunal de protection) siège à huis clos.
+Art. 5 Compétences du juge
+1 Dans les situations pouvant concerner des adultes ou des enfants, le juge du Tribunal de protection est compétent pour :
+a) approuver ou refuser des comptes qui lui sont soumis (art. 318, al. 3, 322, al. 2, et 324, al. 2, art. 327c, al. 2, 368, al. 2, 415 et 425, al. 2 à 4, CC);
+b) désigner la personne du curateur en cas de remplacement (art. 400, al. 1, CC) ou celle de son substitut (art. 403, al. 1, CC);
+c) veiller à ce que le curateur ou le tuteur reçoive les instructions, les conseils et le soutien dont il a besoin pour accomplir ses tâches (art. 400, al. 3, CC);
+d) accorder le consentement aux actes du curateur (art. 416 et 417 CC);
+e) procéder au changement de tuteur ou de curateur désigné au sein d’un service officiel;
+f) accorder des dispenses à des parents ou à des proches dans le cadre de la curatelle (ou de la tutelle d’un mineur) qui leur est confiée (art. 420 CC);
+g) constater ou prononcer la libération du curateur de ses fonctions (art. 421, 422 et 423 CC);
+h) dispenser le curateur professionnel de l’obligation d’établir un rapport final, le cas échéant les comptes finaux, en cas de fin des rapports de travail (art. 425, al. 1, CC);
+i) déléguer à l'institution la compétence de libérer la personne placée à des fins d'assistance (art. 428, al. 2, CC);
+j) intervenir pour demander toute information ou rapport en vue d’un examen périodique d’une mesure de placement à des fins d’assistance (art. 431 CC);
+k) procéder aux transferts de for (art. 442, al. 5, CC);
+l) recevoir et faire suite aux signalements et requêtes, ainsi que pour examiner la compétence du Tribunal de protection (art. 443 et 444 CC);
+m) prononcer des mesures provisionnelles ou superprovisionnelles (art. 445 CC);
+n) demander à l’autorité compétente la levée du secret professionnel (art. 448, al. 2, CC);
+o) désigner un curateur au sens de l’article 449a CC;
+p) requérir d’office la déclaration d’absence (art. 550, al. 1, CC);
+q) requérir l’établissement d'un inventaire dans le cadre d'une succession (art. 553, al. 1, ch. 3, CC);
+r) modifier le lieu de placement en matière de placement à des fins d’assistance (art. 426 et ss, art. 314b CC);
+s) statuer en matière de décisions d’instruction nécessaires (art. 124 CPC) et de décisions incidentes (art. 237 CPC);
+t) statuer en matière d’interprétation et de rectification des décisions (art. 334 CPC);
+u) proroger le délai de dépôt d’une expertise (art. 49, al. 2, de la présente loi);
+v) autoriser les sorties temporaires (art. 69, al. 2, de la présente loi).
+2 Dans les cas concernant des adultes, le juge est compétent pour :
+a) constater l’existence et la validité d'un mandat pour cause d'inaptitude, en assurer si nécessaire l'interprétation et le complètement (art. 363 et 364 CC);
+b) prendre des mesures en faveur du mandant, dans le cadre d’un mandat pour cause d’inaptitude (art. 366 et 368 CC);
+c) accorder ou refuser le consentement aux actes du conjoint ou du partenaire enregistré disposant du pouvoir légal de représentation (art. 374, al. 3, CC);
+d) statuer sur le pouvoir de représentation du conjoint ou du partenaire enregistré (376, al. 1, CC);
+e) assurer la représentation de la personne incapable de discernement lors de la conclusion, de la modification ou de la résiliation du contrat d’assistance (art. 382, al. 3, CC);
+f) autoriser le curateur à prendre connaissance de la correspondance ou à pénétrer dans le logement de la personne concernée (art. 391, al. 3, CC);
+g) assumer ou confier à un membre de l’autorité une tâche à accomplir, donner un mandat à un tiers ou désigner une personne ou office qualifié (art. 392 CC);
+h) instaurer ou lever une mesure de curatelle d’accompagnement (art. 393 CC);
+i) assumer ou confier à un membre de l’autorité une tâche à accomplir, donner un mandat à un tiers ou désigner une personne ou office qualifié (art. 392 CC);
+j) intervenir en cas d’empêchement du curateur ou de conflit d’intérêts (art. 403, al. 1, CC);
+k) assurer la collaboration à l'établissement de l'inventaire dressé à l'entrée en fonction du curateur et ordonner, au besoin, un inventaire public (art. 405, al. 2 et 3, CC);
+l) délivrer l'information selon laquelle une personne déterminée fait l'objet d'une mesure de protection (art. 451, al. 2, CC).
+3 Dans les cas concernant les enfants, le juge est compétent pour :
+a) déposer une requête en modification de l'attribution de l'autorité parentale auprès du juge matrimonial (art. 134, al. 1, CC);
+b) enregistrer le consentement donné à l'adoption par les père et mère de l'enfant (art. 265a, al. 2, CC) ou faire abstraction du consentement d’un des parents (art. 265d, al. 1,
+CC);
+c) rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs et leur donner des instructions (art. 273, al. 2, CC);
+d) prendre les mesures nécessaires concernant les relations personnelles (art. 275, al. 1, CC);
+e) approuver les conventions des parents relatives à l'entretien de l'enfant (art. 287, al. 1 et 2, 288, al. 2, ch. 1, et 134, al. 3, CC) ou à l'autorité parentale (art. 298, al. 3, 298a, al.
+1, et 134, al. 3, CC);
+f) désigner un curateur de représentation au mineur lorsque ses intérêts sont en opposition avec ceux de ses père et mère ou prendre les mesures nécessaires (art. 306, al. 2,
+CC);
+g) rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs et leur donner des instructions, désigner une personne ou un office qualifié qui aura un droit de
+regard et d’information (art. 307, al. 3, CC);
+h) désigner un curateur pour faire valoir la créance alimentaire de l’enfant, effectuer les démarches nécessaires à l’obtention de documents officiels ou gérer ses frais médicaux
+
+(art. 308, al. 2, CC);
+i) désigner un curateur à l’enfant né hors mariage (art. 309 CC);
+j) modifier le lieu de placement d’un enfant (art. 310, al. 1, CC);
+k) exhorter les parents à tenter une médiation (art. 314, al. 2, CC);
+l) désigner un curateur à l’enfant, au sens de l’article 314a bis CC;
+m) désigner un curateur, en exécution des décisions du juge civil (art. 315a, al. 1, CC);
+n) intervenir pour assurer la sauvegarde des biens de l'enfant (art. 318, 320, 322, 324 et 325 CC);
+o) donner ou refuser le consentement aux actes du tuteur (art. 416 et 417 CC);
+p) désigner un curateur à l’enfant conçu, si la sauvegarde de ses intérêts l’exige (art. 544, al. 1bis, CC);
+q) déclarer à l'office de l'état civil un enfant trouvé (art. 34, lettre d, et 38 de l’ordonnance fédérale sur l’état civil, du 28 avril 2004);
+r) désigner un curateur ou un tuteur aux enfants déplacés vers la Suisse en vue d’une adoption internationale (art. 17 et 18 de la loi fédérale relative à la Convention de La Haye
+sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, du 22 juin 2001);
+s) requérir la désignation d'un curateur à l'enfant dans le cadre d’une procédure matrimoniale (art. 299, al. 2, lettre b, CPC).
+4 Le juge peut renoncer à sa compétence exclusive au profit du tribunal.
+
+Sous-section 3 Cour de justice
+Art. 6 Cour de justice
+1 La compétence de la Cour de justice en matière d’adoption s’étend aux adoptions devant être prononcées en Suisse conformément à la Convention de La Haye sur la protection des
+enfants et la coopération en matière d’adoption internationale, du 29 mai 1993.
 2 De même, la Cour de justice est le tribunal compétent au sens de la loi fédérale sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et
 des adultes, du 21 décembre 2007.
-Art. 5 Ministère public
+
+Sous-section 4 Ministère public
+Art. 7 Ministère public
 1 Le Ministère public est l’autorité compétente pour intenter action dans les cas suivants :
-a) demande en dissolution d’une association (art. 78);
-b) action en annulation de mariage (art. 106);
-c) constatation de l’extinction d’un droit réel inscrit au registre foncier, à la requête du conservateur de ce registre (art. 976, al. 3);
-d) conversion de la propriété par étage en copropriété ordinaire à la requête du conservateur du registre foncier (art. 33c, al. 4, de l’ordonnance sur le registre foncier, du 22
-février 1910).
+a) demande en dissolution d’une association (art. 78 CC);
+b) action en annulation de mariage (art. 106 CC).
 2 Le Ministère public transmet d’office les avis de reconnaissance d’un enfant qu’il reçoit de l’état civil aux communes du canton compétentes pour attaquer la reconnaissance (art. 259,
-al. 2, chiffre 3, et 260a).
-3 Le Ministère public est l’autorité compétente pour défendre à l’action en paternité (art. 261, al. 2).
-4 Le Ministère public est l’autorité compétente pour requérir l’interdiction d’un majeur condamné (art. 371).
+al. 2, ch. 3, et 260a CC).
+3 Le Ministère public est l’autorité compétente pour défendre à l’action en paternité (art. 261, al. 2, CC).
 
 Section 2 Code des obligations
-Art. 6 Ministère public
-Le Ministère public est l’autorité compétente pour intenter l’action en exécution d’une charge imposée dans l’intérêt public (art. 246, al. 2).
+Art. 8 Ministère public
+Le Ministère public est l’autorité compétente pour intenter l’action en exécution d’une charge imposée dans l’intérêt public (art. 246, al. 2, CO).
 
 Section 3 Autres lois fédérales
-Art. 7 Accès aux données personnelles
+Art. 9 Accès aux données personnelles
 Le Tribunal de première instance, siégeant à huis clos, statue sur les actions en exécution du droit d’accès aux données personnelles (art. 15, al. 4, de la loi fédérale sur la protection
 des données, du 19 juin 1992).
-Art. 7A (3) Partenariat enregistré
-1 Le Tribunal tutélaire est l’autorité compétente pour accorder à un partenaire enregistré le droit d’entretenir des relations personnelles avec l’enfant d’un autre partenaire (art. 27, al. 2,
-de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004).
+Art. 10 Partenariat enregistré
+1 Le Tribunal de protection est l’autorité compétente pour accorder à un partenaire enregistré le droit d’entretenir des relations personnelles avec l’enfant d’un autre partenaire (art. 27,
+al. 2, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004).
 2 Le Ministère public est l’autorité compétente pour intenter l’action en annulation du partenariat enregistré (art. 9, al. 2, de la loi fédérale sur le partenariat enregistré entre personnes
 du même sexe, du 18 juin 2004).
 3 L’expression « partenariat enregistré » ou « partenaire enregistré » s’entend dans l’ensemble de la législation cantonale comme se rapportant à la loi fédérale, sauf si le texte légal en
 dispose autrement.
 4 Dans tous les domaines où le droit fédéral impose le traitement identique des partenaires enregistrés et des conjoints, les dispositions de la législation cantonale relatives aux
 personnes mariées s’appliquent par analogie aux partenaires enregistrés.
+Art. 11 Egalité entre femmes et hommes – Voies de droit
+Les litiges en matière d’égalité au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont régis par la loi sur le Tribunal des prud’hommes, du 11 février
+2010.
+Art. 12 Egalité entre femmes et hommes – Conciliation hors procédure
+1 Indépendamment de toute procédure, toute personne qui subit ou risque de subir une discrimination au sens des articles 3 et 4 de la loi fédérale sur l’égalité entre femmes et
+hommes, du 24 mars 1995, peut saisir l’autorité de conciliation instaurée par l’article 11, alinéa 3, de la loi sur le Tribunal des prud’hommes, du 11 février 2010.
+2 Les parties comparaissent en personne. Elles peuvent se faire assister par un avocat, un mandataire professionnellement qualifié ou une personne de confiance.
+3 L’autorité de conciliation s’efforce d’amener les parties à un accord. Elle peut proposer toute solution propre à prévenir ou à régler un litige.
+4 Lorsque la tentative de conciliation aboutit, l’autorité de conciliation consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des parties. Chaque partie en
+reçoit une copie. La transaction a les effets d’une décision entrée en force.
+5 La procédure est gratuite.
 
-Chapitre II Procédures
-Section 1 Procédures soumises au code de procédure civile
-Art. 8 Récusations
-1 Le Tribunal tutélaire statue sur les demandes de récusation dirigées contre l’un de ses juges ou l’un de ses fonctionnaires. La chambre de surveillance de la Cour de justice est
-
-compétente pour connaître des recours.(3)
+Titre II Application du code de procédure civile
+Art. 13 Récusations
+1 Le collège des juges du Tribunal de protection statue sur les demandes de récusation dirigées contre l’un de ses membres ou l’un de ses fonctionnaires. La chambre de surveillance
+de la Cour de justice est compétente pour connaître des recours.
 2 Les demandes de récusation visant un juge ou un fonctionnaire du Tribunal civil sont tranchées par une délégation de 5 juges, dont le président ou un vice-président et 4 juges
-titulaires. La chambre civile de la Cour de justice est compétente pour connaître des recours.(3)
+titulaires. La chambre civile de la Cour de justice est compétente pour connaître des recours.
 3 Les demandes de récusation visant un juge ou un fonctionnaire de la Cour de justice sont tranchées par une délégation de 5 juges, dont le président ou un vice-président et 4 juges
 titulaires.
-Art. 9 Publicité
+Art. 14 Publicité
 Les juridictions délibèrent à huis clos.
-Art. 10 Mandataires professionnellement qualifiés
+Art. 15 Mandataires professionnellement qualifiés
 Les mandataires professionnellement qualifiés peuvent assister ou représenter les parties devant la commission de conciliation en matière de baux et loyers, le Tribunal des baux et
 loyers et le Tribunal des prud’hommes, ainsi que devant la chambre des baux et loyers et la chambre des prud’hommes de la Cour de justice.
-Art. 11
-Art. 12 Langue de la procédure
+Art. 16 Langue de la procédure
 Les parties procèdent en langue française.
-Art. 13 Médiation
-L’autorité de conciliation et le tribunal informent les parties sur l’existence de la médiation au sens des articles 66 à 75 de la loi sur l’organisation judiciaire, du 26 septembre 2010, et
+Art. 17 Médiation
+1 L’autorité de conciliation et le tribunal informent les parties sur l’existence de la médiation au sens des articles 66 à 75 de la loi sur l’organisation judiciaire, du 26 septembre 2010, et
 peuvent les inciter à y recourir.
-Art. 14 Mesures provisionnelles
+2 Lorsque la médiation résulte d’une exhortation faite par le Tribunal de protection (art. 314, al. 2, CC), 3 séances de médiation sont à la charge du pouvoir judiciaire.
+Art. 18 Mesures provisionnelles
 1 La juridiction compétente pour statuer au fond l’est également pour ordonner les mesures provisionnelles.
-2 Lorsque cette juridiction est collégiale, elle peut déléguer cette compétence à l’un de ses magistrats, siégeant comme juge unique.
-Art. 15 Frais de justice
+2 Lorsque cette juridiction est collégiale, elle peut déléguer cette compétence à l’un de ses magistrats siégeant comme juge unique.
+Art. 19 Frais de justice
 1 Dans les procédures dont la gratuité n'est pas prévue par la loi, les juridictions prélèvent des frais de justice, lesquels comprennent des frais et des émoluments forfaitaires en
 couverture de leurs prestations. L'avance de ces frais de justice peut être exigée.
+
 2 Les frais correspondent aux coûts effectifs des actes concernés.
 3 Les émoluments forfaitaires sont calculés en fonction de la valeur litigieuse, s'il y a lieu, de l'ampleur et de la difficulté de la cause. Ils sont fixés en règle générale :
 a) entre 200 F et 5 000 F pour la juridiction gracieuse;
@@ -126,12 +198,12 @@ b) entre 100 F et 200 F pour l'émolument de conciliation;
 c) entre 200 F et 10 000 F pour l'émolument de décision dans les causes soumises à la juridiction des prud'hommes, lorsque la valeur litigieuse excède 75 000 F devant le
 Tribunal des prud’hommes et 50 000 F devant la chambre des prud’hommes de la Cour de justice;
 d) entre 200 F et 100 000 F pour l’émolument de décision dans les autres causes lorsque la valeur litigieuse n’excède pas 10 000 000 F, respectivement entre 100 000 F et
-200 000 F lorsque la valeur litigieuse excède ce montant.(3)
+200 000 F lorsque la valeur litigieuse excède ce montant.
 4 Si des motifs particuliers le justifient, ces émoluments peuvent être majorés, mais au plus jusqu'au double de leurs montants.
 5 Une fois calculés, ces émoluments peuvent être supprimés ou réduits pour tenir compte des efforts des parties de régler leur différend à l'amiable ou si d'autres motifs particuliers le
 justifient.
 6 Le Conseil d'Etat établit et publie un tarif des frais et émoluments perçus pour les opérations conduites devant les juridictions.
-Art. 16 Défraiement d'un représentant professionnel
+Art. 20 Défraiement d'un représentant professionnel
 1 Dans les contestations portant sur des affaires pécuniaires, le défraiement d'un représentant professionnel est, en règle générale, proportionnel à la valeur litigieuse. Il est fixé, dans
 les limites figurant dans un règlement du Conseil d'Etat, d'après l'importance de la cause, ses difficultés, l'ampleur du travail et le temps employé.
 2 Lorsque la valeur litigieuse ne peut pas être chiffrée, le défraiement est fixé librement d'après les autres éléments d'appréciation mentionnés à l'alinéa 1.
@@ -140,47 +212,50 @@ effectué.
 4 Le Conseil d'Etat prévoit un tarif réduit ou spécial pour les procédures ne conduisant pas au prononcé d'un jugement à caractère final, pour les affaires judiciaires relevant de la loi
 fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, pour les procédures d'appel ou de recours, ou pour les procédures de révision, d'interprétation et de rectification
 d'une décision.
-Art. 17 Gratuité
+Art. 21 Assistance judiciaire : compétence et procédure
+1 Le président du Tribunal civil est l’autorité compétente pour statuer en matière d’assistance judiciaire.
+2 Les dispositions sur l'assistance judiciaire s'appliquent par analogie au curateur désigné en vertu des articles 314a bis et 449a CC ou 299 CPC.
+3 Le président de la Cour de justice est l’autorité compétente pour connaître des recours.
+4 Les dispositions réglementaires édictées par le Conseil d’Etat en matière d’assistance juridique s’appliquent pour le surplus.
+Art. 22 Gratuité
 1 Il n’est pas prélevé de frais dans les causes soumises à la juridiction des baux et loyers.
 2 Il n’est pas alloué de dépens ni d’indemnité pour la représentation en justice dans les causes soumises à la juridiction des prud’hommes.
 3 Il n’est pas prélevé de frais judiciaires, ni alloué de dépens à la charge de l’assuré, dans les causes :
 a) portant sur les assurances complémentaires à l’assurance-accidents obligatoire prévue par la loi fédérale sur l’assurance-accidents, du 20 mai 1981, y compris celles servies
 par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004;
 b) portant sur les assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994, y compris celles servies
-par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004. (3)
-Art. 18 Cas spéciaux
+par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004.
+4 Il n’est pas prélevé de frais judiciaires ni alloué de dépens en matière de placement à des fins d’assistance. Les frais d’expertises peuvent être mis à la charge des parties dans
+l’aisance.
+Art. 23 Cas spéciaux
 1 Lorsqu'il y a une disproportion manifeste entre la valeur litigieuse et l'intérêt des parties au procès ou entre le taux applicable selon la présente loi et le travail effectif de l'avocat, la
-juridiction peut fixer un défraiementinférieur ou supérieur aux taux minimums et maximums prévus.
+juridiction peut fixer un défraiement inférieur ou supérieur aux taux minimums et maximums prévus.
 2 Lorsque le procès ne se termine pas par une décision au fond mais en particulier par un retrait du recours, un désistement, une transaction ou une décision d'irrecevabilité, le
-défraiementpeut être réduit en conséquence.
-Art. 19 Représentation par une autre personne que par un avocat et parties non représentées
+défraiement peut être réduit en conséquence.
+Art. 24 Représentation par une autre personne que par un avocat et parties non représentées
 Aux mandataires professionnellement qualifiés et aux autres personnes qui ne sont pas avocats, la juridiction alloue une indemnité pour la représentation en justice, dans la mesure où
 la qualité du travail effectué et les autres circonstances le justifient. Il en va de même pour les parties non représentées.
-Art. 20 Débours nécessaires
+Art. 25 Débours nécessaires
 Les débours nécessaires sont estimés, sauf éléments contraires, à 3% du défraiement et s'ajoutent à celui-ci.
-Art. 21 Fixation des dépens
+Art. 26 Fixation des dépens
 1 La juridiction fixe les dépens d'après le dossier en chiffres ronds incluant la taxe sur la valeur ajoutée. La décision est motivée.
 2 Un état de frais peut être déposé.
 3 La fixation des dépens est sans effet sur les rapports contractuels entre l’avocat et son client.
-Art. 22 Assistance judiciaire
-1 Le président du Tribunal civil est l'autorité compétente pour statuer en matière d'assistance judiciaire.
-2 Le président de la Cour de justice est l'autorité compétente pour connaître des recours.
-3 Les dispositions réglementaires édictées par le Conseil d’Etat en matière d’assistance juridique s’appliquent pour le surplus.
-Art. 23 Expédition des jugements
+Art. 27 Signature et expédition des jugements
 1 Toutes les juridictions ont des sceaux qui portent les armoiries de la République et dont la forme est déterminée par la commission de gestion du pouvoir judiciaire. Les sceaux
 portent pour légende la désignation de la juridiction.
-2 Les expéditions des jugements sont revêtues du sceau de la juridiction qui les a rendus.
-Art. 24 Notification des actes
+2 La signature du juge autorisé à signer selon le règlement de la juridiction vaut signature du tribunal selon l'article 238, lettre h, CPC.
+3 Les expéditions des jugements sont revêtues du sceau de la juridiction qui les a rendus.
+Art. 28 Notification des actes
 Les huissiers judiciaires peuvent être requis pour procéder à la notification des actes.
-Art. 25 Exécution des jugements
+Art. 29 Exécution des jugements
 1 L’autorité compétente pour exécuter les jugements peut recourir aux services d’un huissier judiciaire ou d’un notaire.
 2 Elle peut également ordonner le recours à la force publique.
-3 Lorsque l’évacuation porte sur un logement, l’exécution du jugement par la force publique est précédée de l’intervention d’un huissier judiciaire. (3)
-
-Art. 26 Procédure en cas d’évacuation d’un logement
-1 Lorsqu’il connaît d’une requête en évacuation d’un locataire, le Tribunal des baux et loyers ordonne, dans les limites de l’article 254 du code de procédure civile, du 19 décembre
-2008, la comparution personnelle des parties. Il entreprend toute démarche utile de conciliation, notamment pour favoriser la conclusion d’accords de rattrapage de l’arriéré et de mise à
-l’épreuve du locataire en vue du retrait du congé.
+3 Lorsque l’évacuation porte sur un logement, l’exécution du jugement par la force publique est précédée de l’intervention d’un huissier judiciaire.
+Art. 30 Procédure en cas d’évacuation d’un logement
+1 Lorsqu’il connaît d’une requête en évacuation d’un locataire, le Tribunal des baux et loyers ordonne, dans les limites de l’article 254 CPC, la comparution personnelle des parties. Il
+entreprend toute démarche utile de conciliation, notamment pour favoriser la conclusion d’accords de rattrapage de l’arriéré et de mise à l’épreuve du locataire en vue du retrait du
+congé.
 2 Il peut, avec l’accord des parties, les reconvoquer en présence de représentants du département chargé du logement et de représentants des services sociaux.
 3 Lorsqu’il est appelé à statuer sur l’exécution d’un jugement d’évacuation d’un logement, il siège en présence de ces représentants.
 4 Après leur audition et l’audition des parties, il peut, pour des motifs humanitaires, surseoir à l’exécution du jugement d’évacuation dans la mesure nécessaire pour permettre le
@@ -188,167 +263,363 @@ relogement du locataire ou du fermier.
 5 Dans ce dernier cas, la loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, est applicable. Est réservé le recours de l’Etat contre le locataire ou le fermier à raison
 des sommes qu’il a payées.
 
-Section 1A (3) Egalité entre femmes et hommes
-Art. 26A(3) Voie de droit
-Les litiges en matière d’égalité au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont régis par la loi sur le Tribunal des prud’hommes, du 11 février
-2010.
-Art. 26B(3) Conciliation hors procédure
-1 Indépendamment de toute procédure, toute personne qui subit ou risque de subir une discrimination au sens des articles 3 et 4 de la loi fédérale sur l’égalité entre femmes et
-hommes, du 24 mars 1995, peut saisir l’autorité de conciliation instaurée par l’article 11, alinéa 3, LTPH.
-2 Les parties comparaissent en personne. Elles peuvent se faire assister par un avocat, un mandataire professionnellement qualifié ou une personne de confiance.
-3 L’autorité de conciliation s’efforce d’amener les parties à un accord. Elle peut proposer toute solution propre à prévenir ou à régler un litige.
-4 Lorsque la tentative de conciliation aboutit, l’autorité de conciliation consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des parties. Chaque partie en
-reçoit une copie. La transaction a les effets d’une décision entrée en force.
-5 La procédure est gratuite.
+Titre III Procédure devant le Tribunal de protection de l’adulte et de l’enfant
+Chapitre I Principes – Règles de procédure
+Section 1 Droit applicable
+Art. 31 Droit fédéral et droit cantonal
+1 Sont applicables en matière de procédure devant le Tribunal de protection :
+a) les règles de procédure fixées par le code civil, notamment aux articles 443 à 450g CC;
+b) les dispositions de la présente loi;
+c) à titre complémentaire, les dispositions des articles 248 à 270 CPC relatives à la procédure sommaire;
+d) subsidiairement, les dispositions générales des articles 1 à 196 CPC, sous réserve des exceptions prévues à l’alinéa 2.
 
-Section 2 Relations personnelles et autorité parentale conjointe (art. 273, 274a et 298a du code civil)
-Art. 27 Requête
-Le Tribunal tutélaire est saisi de l’action concernant l’enfant mineur par une requête contenant l’exposé des faits et les conclusions, accompagnée des pièces justificatives et, le cas
-échéant, de la convention conclue entre les parents au sujet de la répartition des frais d’entretien de l’enfant.
-Art. 28 Etablissement des faits
-1 Le Tribunal tutélaire établit d’office les faits.
-2 Il peut procéder à toutes mesures probatoires utiles.
-3 Il entend les père et mère et le mineur intéressé, à moins que son âge ou d’autres motifs importants ne s’opposent à son audition.
-4 Le Tribunal tutélaire peut également charger le service de protection des mineurs d'établir un rapport d'évaluation comprenant les solutions envisagées par les parents à l'égard de
-l'enfant, ainsi que l'opinion de ce dernier à ce sujet.
-Art. 29 Recours
-1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à la chambre de surveillance de la Cour de justice dans les 10 jours dès la notification aux parties. (3)
-2 Le recours suspend l’exécution de la décision, à moins que le Tribunal tutélaire n’en ait ordonné l’exécution provisoire.
+2 L’application du code de procédure civile par le Tribunal de protection est exclue pour les dispositions suivantes :
+a) article 54, alinéas 1 et 3, principe de publicité;
+b) article 62, alinéa 2, attestation de dépôt;
+c) articles 73 à 77, intervention;
+d) article 134, délai de citation;
+e) article 145, suspension des délais;
+f) article 155, alinéas 1 et 2, administration des preuves;
+g) articles 165 et 166, refus de collaborer;
+h) articles 183 à 189, expertise;
+i) article 265, mesures superprovisionnelles.
 
-Section 3 Mesures de protection de l’enfant (art. 134, al. 3 et 4, 307 à 313 et 324 du code civil)
-Art. 30 Compétence
-1 Le Tribunal tutélaire prend d’office les mesures prévues aux articles 307 à 313 du code civil.
-2 Toute personne qui estime qu’il y a lieu à intervention de l’autorité pour la protection d’un enfant mineur ou interdit en informe le Tribunal tutélaire.
-Art. 31 Etablissement des faits et mesures éducatives
-1 Le Tribunal tutélaire établit d’office les faits. Il peut requérir tout rapport des organes administratifs ou de police. Les parties peuvent en prendre connaissance.
-2 Il peut ordonner les mesures utiles à l’observation éducative ou clinique de l’enfant, même si celle-ci doit comporter son hospitalisation ou son placement provisoire.
-Art. 32 Audition des père et mère et du mineur
-1 Le Tribunal tutélaire entend les père et mère et le mineur intéressé, à moins que son âge ou d’autres motifs importants ne s’opposent à son audition.
-2 S'ils ne comparaissent pas, sans justifier d'un empêchement légitime, ils peuvent être amenés par la force publique.
-Art. 33 Enquête par témoins
-Le Tribunal tutélaire convoque les témoins dont il estime la déposition nécessaire.
-Art. 34 Frais et indemnités
-1 La procédure est gratuite. Toutefois, les débours avancés par le greffe peuvent être mis à la charge de celui des parents qui succombe.
-2 Les autorités ayant qualité pour agir ne supportent pas de dépens. Toutefois, si les circonstances le justifient, une indemnité en faveur des parents ne dépassant pas 1 000 F peut
-être mise à la charge de l’Etat.
-Art. 35 Recours
-1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à la chambre de surveillance de la Cour de justice dans les 10 jours dès la notification aux parties. (3)
-2 Le recours suspend l’exécution de la décision, à moins que le Tribunal tutélaire n’en ait ordonné l’exécution provisoire.
-Art. 36 Mesures provisoires
-1 En cas d’urgence, le Tribunal tutélaire peut, sans instruction préalable, ordonner provisoirement les mesures prévues aux articles 307, 308 et 310 du code civil.
-2 La décision est immédiatement exécutoire.
-3 Le Tribunal tutélaire communique sans délai sa décision aux parents et aux tiers dont les droits sont atteints, les informant qu’opposition peut être formée par eux dans les 30 jours
-dès cette communication, par simple déclaration écrite. Les mêmes personnes sont également convoquées sans délai.
-4 En cas d’opposition, il est procédé conformément aux articles 31 à 35, la mesure provisoire restant en vigueur jusqu’à la fin de la procédure.
-5 En l’absence d’opposition, le Tribunal tutélaire confirme sa décision, sans être tenu de procéder à d’autres actes d’instruction.
-Art. 37 Procédure de réintégration
-Les parents qui demandent à être réintégrés dans leurs droits en font la demande au Tribunal tutélaire, qui procède conformément à la présente section.
-Art. 38 Modification du jugement de divorce et protection des biens de l’enfant
-Les dispositions de la présente section s’appliquent par analogie à l’exercice des compétences attribuées à l’autorité tutélaire en matière de modification du jugement de divorce (art.
-134, al. 3 et 4, du code civil) et de protection des biens de l’enfant (art. 324 du code civil).
+Section 2 Litispendance – Parties
+Art. 32 Début de la litispendance
+La procédure devant le Tribunal de protection est initiée d’office, ou à réception d’un signalement ou d’une requête.
+Art. 33 Requête et signalement de la situation d’un adulte ayant besoin d’aide
+1 Le droit et l’obligation d’aviser le Tribunal de protection de la situation d’un adulte ayant besoin d’aide sont définis à l’article 443 CC.
+2 Le signalement ou la requête doit être adressé au Tribunal de protection par écrit ou par voie électronique à l’adresse de la juridiction et comprendre le nom, le prénom et l’adresse
+de leur auteur.
+3 Le Tribunal de protection n’entre pas en matière sur les signalements et requêtes anonymes, abusifs ou manifestement mal fondés.
+Art. 34 Signalement d’un mineur en danger dans son développement
+1 Toute personne peut signaler au service de protection des mineurs la situation d’un enfant en danger dans son développement.
+2 Toute personne qui, dans le cadre de l’exercice d’une profession, d’une charge ou d’une fonction en relation avec les mineurs, qu’elle soit exercée à titre principal, accessoire ou
+auxiliaire, a connaissance d’une situation d’un mineur dont le développement est menacé, doit la signaler au service de protection des mineurs. Les obligations relatives à la levée du
+secret professionnel par l’instance compétente demeurent réservées.
+3 Sont notamment astreints à l’obligation de faire un signalement auprès du service de protection des mineurs, les membres des autorités scolaires et ecclésiastiques, les
+professionnels de la santé, les enseignants, les intervenants dans le domaine du sport et des activités de loisirs, les employés des communes, les fonctionnaires de police, les
+travailleurs sociaux, les éducateurs, les psychologues actifs en milieu scolaire et éducatif, les psychomotriciens et les logopédistes.
+4 Les personnes astreintes à l’obligation de signaler une situation de mineur sont réputées avoir satisfait à cette obligation par le signalement au service de protection des mineurs.
+5 Le signalement au service de protection des mineurs comprend le nom, le prénom et l’adresse du signalant. Les personnes astreintes à l’obligation de faire un signalement au sens
+des alinéas 2 et 3 l'adressent par voie écrite ou électronique.
+6 Le service de protection des mineurs n’entre pas en matière sur les signalements et requêtes anonymes, abusifs, ou manifestement mal fondés.
+7 Si des mesures de protection de l’enfant s’avèrent nécessaires, le service de protection des mineurs saisit le Tribunal de protection. Demeurent réservées ses interventions dans les
+cas de péril.
+8 L’application de l’article 78, alinéa 2, demeure réservée.
+Art. 35 Parties à la procédure
+Sont parties à la procédure devant le Tribunal de protection :
+a) dans les procédures instruites à l’égard d’un adulte, outre la personne concernée, son conjoint, son partenaire enregistré ou la personne faisant durablement ménage commun
+avec elle ou l’un de ses parents jusqu’au 4e degré, dans la mesure où ils interviennent comme requérants;
+b) dans les procédures instruites à l’égard d’un mineur, le mineur concerné, ses père et mère et le cas échéant son représentant légal, de même que les tiers au sens de l’article
+274a CC.
 
-Section 4 Interdiction et conseil légal (art. 368 à 378 du code civil)
-Art. 39 Requête et qualité pour agir
-1 La demande d’interdiction est formée par une requête qui contient l’exposé des faits et des moyens de droit ainsi que les conclusions. Elle indique, s’il y a lieu, les noms des témoins à
-entendre. Les pièces justificatives sont jointes.
-2 Peuvent requérir l’interdiction soit la personne à interdire, soit son conjoint, son partenaire enregistré, ou l’un de ses parents jusqu’au quatrième degré inclusivement, soit encore le
-Ministère public.
-Art. 40 Procédure
-1 Dans les cas des articles 371 (détention) et 372 (interdiction volontaire) du code civil, le Tribunal tutélaire, après avoir entendu la personne à interdire, prononce l’interdiction sans
-autres probatoires, s’il a constaté l’existence des faits qui la motivent.
+Section 3 Déroulement de la procédure
+Art. 36 Enquête – Etablissement des faits
+1 Le juge du Tribunal de protection dirige la procédure.
+2 Le Tribunal de protection procède à l’instruction complète du dossier. Il établit d’office les faits et procède à toutes mesures probatoires utiles, en particulier il auditionne la personne
+concernée et convoque les témoins dont il estime la déposition nécessaire. Il peut également requérir tout rapport des organes administratifs ou de police, pièces dont les parties
+peuvent prendre connaissance pour autant qu’aucun intérêt prépondérant ne s’y oppose.
+3 Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service de protection des mineurs ou du service des tutelles d’adultes.
+4 Les dépositions sont résumées au procès-verbal de l’audience dans ce qu’elles ont d’utile à retenir. Le procès-verbal est signé par le juge et par son greffier.
+5 L’instruction a lieu indépendamment de la présence des parties.
+6 Le Tribunal de protection peut en tout temps ordonner un complément d’enquête.
+Art. 37 Citation
+1 La citation à comparaître est expédiée 6 jours au moins avant la date de comparution.
+2 En cas de nécessité, ce délai peut être abrégé. Dans de tels cas, la réduction du délai est mentionnée dans la convocation qui peut être envoyée par télécopie, par courrier
+électronique ou par tout autre mode de communication.
+Art. 38 Audition des mineurs et des père et mère
+Dans les procédures concernant les mineurs, le Tribunal de protection :
+a) entend personnellement et de manière appropriée l’enfant concerné, conformément aux dispositions de l’article 314a CC, à moins que son âge ou d’autres motifs importants ne
+s’opposent à son audition. Il peut confier l’audition de l’enfant à une personne qu’il nomme à cet effet;
+b) entend les père et mère de l’enfant; s'ils ne comparaissent pas, bien que régulièrement convoqués, ils peuvent être amenés par la force publique;
+c) peut également charger le service de protection des mineurs d'établir un rapport d'évaluation comprenant les solutions envisagées par les parents à l'égard de l'enfant, ainsi
+que l'opinion de ce dernier à ce sujet;
+d) ordonne si nécessaire les mesures utiles à l’observation éducative ou clinique de l’enfant, même si celle-ci doit comporter son hospitalisation ou son placement provisoire.
+Art. 39 Organisation de l’audition et obligation de collaborer
+1 Le Tribunal de protection n’est pas tenu de procéder à l’exhortation des parties.
+2 Conformément à l’article 448 CC, les parties et tout tiers ont l’obligation de collaborer à la procédure devant le Tribunal de protection. Le refus et les restrictions à l’obligation de
+témoigner telles que prévues par les articles 165 et 166 CPC ne peuvent pas être invoqués devant le Tribunal de protection.
+3 Si, bien que régulièrement convoquée, la personne concernée ne comparaît pas, le Tribunal de protection peut la faire amener par la force publique lorsqu’une des mesures suivantes
+est instruite à son égard : curatelle de représentation, de coopération ou de portée générale, ou placement à des fins d’assistance.
+Art. 40 Représentant d'office
+1 Dans les procédures où une mesure restrictive de l’exercice des droits civils ou un placement à des fins d’assistance est instruit, le Tribunal de protection ordonne la représentation de
+la personne concernée dans la procédure et désigne un curateur conformément à l’article 449a CC.
+2 Lorsque le placement à des fins d’assistance est ordonné par un médecin, il n’y a pas lieu à une telle représentation, sauf lorsque la personne concernée en fait la demande. Elle est
+informée de ses droits à cet égard lors du prononcé du placement.
+3 Même si l’assistance juridique n’a pas été sollicitée ou accordée, l’Etat rembourse ses frais au représentant commis d’office et lui verse l’indemnité prévue par le règlement si
+l’intéressé refuse de l’en défrayer. L’Etat peut recouvrer auprès de l’intéressé le montant ainsi payé.
+4 La présente disposition s’applique en matière de mainlevée des mesures précitées.
+Art. 41 Suspension des délais
+1 La suspension des délais légaux ou fixés judiciairement ne s’applique pas aux procédures devant le Tribunal de protection.
+2 Les parties sont rendues attentives à cette disposition.
+Art. 42 Consultation du dossier
+1 En principe, la consultation du dossier a lieu au siège du Tribunal de protection.
+2 Les parties peuvent consulter le dossier, pour autant qu’aucun intérêt prépondérant ne s’y oppose.
+3 Le Tribunal de protection doit délivrer copie des pièces à la demande des parties. Il peut prélever un émolument.
+4 Lorsque les services chargés des mesures de protection sont concernés, le Tribunal de protection leur fait tenir une copie des pièces principales du dossier.
 
-2 Dans les autres cas, le greffier cite les parties, informe le cité qu’il peut se faire assister d’un avocat et lui remet copie de la requête. Si le cité ne constitue pas avocat, l’article 45
-s’applique par analogie.
-3 Le Tribunal tutélaire établit d’office les faits. Il procède à toutes les mesures probatoires nécessaires à fonder sa conviction, conformément à l’article 374 du code civil.
-4 Le Tribunal tutélaire peut faire appel à la force publique pour contraindre l'intéressé à comparaître devant lui ou à se soumettre à l'expertise.
-Art. 41 Appel
-1 Le délai d’appel est de 30 jours.
-2 Le greffier de la chambre de surveillance de la Cour de justice en informe le Tribunal tutélaire qui transmet d’office le dossier complet avec le jugement attaqué. (3)
-3 La procédure est la même que devant le Tribunal tutélaire.
-Art. 42 Mainlevée de l’interdiction
-1 Les dispositions de la présente section sont applicables à la demande de mainlevée de l’interdiction.
-2 Le tuteur est toujours entendu.
-3 Le jugement peut également être frappé d’appel par les personnes visées à l’article 39, alinéa 2, même si elles n’ont pas été parties en cause en première instance. Le délai d’appel
-est de 30 jours.
-Art. 43 Conseil légal
-Les dispositions de la présente section sont applicables en matière de dation d’un conseil légal.
+Section 4 Preuve – Expertise
+Art. 43 Administration des preuves
+L’administration des preuves est de la compétence du Tribunal de protection ou du juge.
+Art. 44 Expertise
+1 Pour s'éclairer sur une question de fait qui requiert l'avis d'un spécialiste, le Tribunal de protection peut ordonner une expertise confiée à un ou à plusieurs experts.
+2 L'expertise peut se limiter à un rapport verbal.
+Art. 45 Désignation et mission de l’expert
+1 Après avoir entendu les parties, le Tribunal de protection désigne l'expert et fixe l'objet de sa mission.
+2 Le Tribunal de protection peut prescrire à l'expert d'entendre les parties et de se faire remettre leur dossier.
+3 Dans le mandat de nomination qu’il lui communique par écrit, le Tribunal de protection :
+a) rappelle la mission de l’expert;
+b) précise si le rapport doit être fait en la forme orale ou écrite;
+c) fixe le délai dans lequel le rapport écrit doit être déposé;
+d) fait état de la teneur de l’article 48.
+4 Le Tribunal de protection peut faire appel à la force publique pour contraindre la personne concernée à se soumettre à l’expertise.
+Art. 46 Récusation de l’expert
+1 Pour les mêmes causes que pour les juges, la récusation d’un expert peut être sollicitée par requête motivée, adressée au Tribunal de protection, dans les 10 jours de sa nomination
+ou de la connaissance d'une cause de récusation.
+2 Le Tribunal de protection statue après avoir entendu les parties et, s’il l’estime utile, l’expert dont la récusation est demandée.
+Art. 47 Rapport et comparution de l’expert
+1 Si l'objet de l'expertise n'exige pas d'explications écrites, le rapport est donné verbalement à l'audience à laquelle l’expert est régulièrement convoqué.
+2 Si le Tribunal de protection ordonne un rapport écrit, le rapport énonce l'avis motivé de l'expert. Il est daté, signé et remis au greffe en 2 exemplaires.
+3 Si plusieurs experts ont été désignés et font un rapport commun, ils établissent leur rapport après en avoir conféré entre eux. En cas de diversité d'opinions, le rapport énonce l'avis
+de chacun d'eux.
+4 Le Tribunal de protection peut ordonner la comparution de l'expert à l'audience pour commenter son rapport. L’expert est exhorté à répondre conformément à la vérité.
+Art. 48 Délais et sanctions
+1 Le Tribunal de protection doit veiller à ce que le rapport soit dressé dans un délai approprié.
+2 En cas de refus infondé d'exécuter la mission, de négligence dans l'accomplissement de celle-ci ou de retard injustifié, le Tribunal de protection peut condamner l'expert à une
+amende jusqu'à 3 000 F.
+3 Le Tribunal de protection peut désigner un autre expert.
+Art. 49 Prolongation des délais – Extension de la mission – Nouveau rapport
+1 Si l'expert se heurte à des difficultés qui font obstacle à l'accomplissement de sa mission ou si une extension de celle-ci s'avère nécessaire, il en fait rapport au Tribunal de protection.
+2 Celui-ci peut proroger le délai dans lequel l'expert doit donner son avis; les parties sont informées de sa décision.
+3 Si le Tribunal de protection n'est pas suffisamment éclairé par le rapport de l'expert, il peut en ordonner un nouveau par le même ou par un autre expert.
+Art. 50 Honoraires
+1 En remettant son rapport au greffe, l'expert indique ses frais et honoraires dont le montant est arrêté par le Tribunal de protection.
+2 La répartition des frais d’expertise s’effectue conformément aux dispositions de l’article 52.
 
-Section 5 Privation de liberté à des fins d’assistance (art. 397a à 397f du code civil)
-Art. 44 Compétence
-1 Le Tribunal tutélaire prend d'office les mesures prévues par l'article 397a du code civil.
-2 Sont réservées les lois suivantes :
-a) la loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006;
-b) la loi fédérale sur la lutte contre les maladies transmissibles de l'homme (loi sur les épidémies), du 18 décembre 1970, et les dispositions cantonales d'application.
-Art. 45 Avocat d'office
-1 Le juge par-devant lequel la cause est pendante transmet sans délai le dossier au président de la juridiction pour la désignation d'un avocat.
-2 Si le juge est en même temps président du Tribunal tutélaire, il transmet le dossier au membre le plus ancien de cette juridiction, qui statue.
-Art. 46 Appui socio-médical
-Si les circonstances le permettent, le Tribunal tutélaire peut inviter l'intéressé à accepter les conseils d'un service social ou à se soumettre à un examen médical. Il s'efforce d'amener
-l'intéressé à suivre le traitement préconisé ou à prendre toutes les autres mesures préventives appropriées.
-Art. 47 Placement
-1 Un placement dans un établissement approprié ne peut être ordonné que lorsqu'il n'est pas possible de fournir l'assistance personnelle nécessaire d'une autre manière.
-2 Le Tribunal tutélaire doit au préalable entendre ou réentendre l'intéressé.
-Art. 48 Apport de dossiers et expertise
-1 Le Tribunal tutélaire peut réclamer tous rapports administratifs, médicaux ou de police qui lui paraissent nécessaires pour statuer.
-2 Il peut en outre commettre 1 ou 3 experts pour faire rapport sur l'état de l'intéressé.
-3 Le Tribunal tutélaire peut faire appel à la force publique pour contraindre l'intéressé à comparaître devant lui ou à se soumettre à l'expertise.
-4 Au surplus, la procédure est soumise aux articles 397e et 397f du code civil.
-Art. 49 Notification du jugement
-Le jugement complet est notifié à l'intéressé. Il porte en outre mention du délai de recours et de l'autorité de recours.
-Art. 50 Sursis, suspension ou révocation du placement d'office
-1 Le Tribunal tutélaire peut, en tout temps, mettre fin à une mesure ordonnée ou suspendre l'exécution.
-2 Il peut surseoir pendant 2 ans au plus à une mesure de placement et imposer des conditions. Le sursis est révoqué lorsque les conditions ne sont pas observées.
-3 Toute décision de placement non exécutée se prescrit par 2 ans dès son prononcé.
-Art. 51 Sur requête
-Les personnes pouvant saisir le Tribunal tutélaire d'une requête visant à mettre fin au placement sont définies à l'article 18 de la loi concernant la privation de liberté à des fins
-d'assistance, du 7 avril 2006.
-Art. 52 Recours
-La procédure de recours est décrite à l'article 19 de la loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006.
-Art. 53 Exécution des décisions
-1 L'exécution des décisions est assurée par le département de la sécurité (7).
-2 En cas de nécessité, le Tribunal tutélaire peut requérir l'assistance de la force publique.
-Art. 54 Examen périodique
-Le Tribunal tutélaire examine périodiquement le cas des personnes placées, au besoin en recourant aux services des institutions médico-sociales.
-Art. 55 Frais
-La procédure est gratuite. Toutefois, les frais d'expertise peuvent être mis à la charge de l'intéressé si sa situation financière le permet.
-Art. 56 Cas de curatelle
-Le Tribunal tutélaire, en prononçant le placement ou pendant la durée de celui-ci, peut prendre les mesures nécessaires à la sauvegarde des intérêts matériels de l'intéressé en
-application des articles 392 et 393 du code civil.
+Section 5 Dispositions relatives aux frais
+Art. 51 Avance des frais judiciaires
+Il n’est pas perçu d’avance de frais judiciaires devant le Tribunal de protection, sous réserve de l’article 77.
+Art. 52 Répartition des frais judiciaires
+1 Si le Tribunal de protection prononce une mesure ou rejette une demande de mainlevée, les frais judiciaires sont mis à la charge de la personne concernée, dans la mesure de ses
+moyens.
+2 Dans la mesure où ils ne sont pas couverts selon l’alinéa 1, les frais judiciaires restent à la charge de l’Etat ou sont mis à la charge de la personne qui a requis la mesure en cas de
+requête téméraire ou abusive.
+3 L’article 22, alinéa 4, demeure réservé.
 
-Section 6 Assistance juridique
-Art. 57 Compétence et procédure
-1 Le président du Tribunal civil accorde l’assistance juridique sur sa demande à toute personne physique dont la fortune ou les revenus ne sont pas suffisants pour couvrir les frais
-d’une procédure devant le Tribunal tutélaire, ou contre une décision de celui-ci, ou pour lui assurer l’aide et les conseils d’un avocat ou d’un avocat stagiaire lorsque ceux-ci sont
-nécessaires. L’assistance juridique peut être refusée si les prétentions ou les moyens sont manifestement mal fondés.
-2 En cas de refus ou de retrait de l’assistance juridique, la personne qui l’a sollicitée peut recourir par écrit dans les 30 jours dès la notification de la décision auprès du président de la
-Cour de justice. En règle générale, le recourant est entendu.
-3 Même si l’assistance juridique n’a pas été sollicitée ou accordée, l’Etat rembourse ses frais à l’avocat commis d’office et lui verse l’indemnité prévue par le règlement si l’intéressé
-refuse de l’en défrayer. Le montant ainsi payé est recouvré par l’Etat auprès de l’intéressé.
-4 Les dispositions réglementaires édictées par le Conseil d’Etat en matière d’assistance juridique s’appliquent pour le surplus.
+Section 6 Voies de droit
+Art. 53 Recours
+1 Les recours contre les décisions du Tribunal de protection sont de la compétence de la chambre de surveillance de la Cour de justice.
+2 Le recours est adressé à la chambre de surveillance de la Cour de justice, dans les 30 jours qui suivent la notification de la décision aux parties, sauf pour les mesures provisionnelles
+et superprovisionnelles, ainsi qu’en matière de placement à des fins d’assistance où il est de 10 jours.
+3 La chambre de surveillance de la Cour de justice en informe le Tribunal de protection qui transmet d’office le dossier complet avec le jugement attaqué et lui demande de prendre
+position.
+4 Le Tribunal de protection peut, au lieu de prendre position, reconsidérer sa décision.
+5 En principe, il n’y a pas de débats devant la chambre de surveillance de la Cour de justice, sauf en matière de placement à des fins d’assistance.
 
-Section 7 Scellés
-Sous-section 1 Apposition
-Art. 58 Autorités compétentes
+Chapitre II Procédure en matière de placement à des fins d’assistance (art. 426 à 439 CC)
+Section 1 Droit applicable – Compétence générale
+Art. 54 Compétences du Tribunal de protection
+1 Le Tribunal de protection prend les mesures prévues par les articles 426 et suivants CC et intervient conformément aux dispositions de la présente loi.
+2 Lorsqu’il se prononce sur la prolongation du placement ou dans les cas de recours, le Tribunal de protection a accès aux éléments pertinents du dossier médical de la personne
+concernée.
+Art. 55 Appui social ou médical
+Si les circonstances le permettent, le Tribunal de protection invite la personne concernée à accepter les conseils d'un service social ou à se soumettre à un examen médical. Il s'efforce
+de l'amener à suivre le traitement préconisé ou à prendre toutes les autres mesures préventives appropriées.
+Art. 56 Exécution des décisions
+1 L'exécution des décisions est assurée par le département de la sécurité.
+2 En cas de nécessité, le Tribunal de protection peut requérir l'assistance de la force publique.
+Art. 57 Sursis et prescription
+1 Le Tribunal de protection peut surseoir pendant 2 ans au plus à l’exécution d’une mesure de placement et imposer des conditions. Le sursis est révoqué lorsque les conditions ne
+sont pas observées.
+2 Toute décision de placement non exécutée se prescrit par 2 ans dès son prononcé ou à compter de sa suspension.
+Art. 58 Cas de curatelle
+Le Tribunal de protection, en prononçant le placement ou pendant la durée de celui-ci, peut prendre les mesures nécessaires à la sauvegarde des intérêts matériels de la personne
+concernée, en application des articles 393 à 398 CC.
+
+Art. 59 Prise en charge lors de la sortie de l’institution
+1 L’institution s’efforce d’organiser, avec la collaboration de la personne concernée, sa prise en charge lors de sa sortie et prévoit un éventuel traitement ambulatoire.
+2 L’institution est tenue d’informer sans délai le curateur de la sortie de personnes sous mandat de protection.
+
+Section 2 Placement sur décision d’un médecin
+Art. 60 Compétences des médecins
+1 Seul un médecin au bénéfice d'une formation post-graduée reconnue et inscrit au registre de sa profession, à l'exclusion des médecins du service où la prise en charge hospitalière
+aura lieu, peut ordonner le placement d’un patient, dans la mesure où il n'est ni parent ni allié.
+2 Le placement ordonné par un médecin prend fin au plus tard après 40 jours, sauf s’il est prolongé par une décision du Tribunal de protection.
+3 Le médecin responsable de l’unité présente au plus tard 30 jours après le début du placement une requête de prolongation du placement, accompagnée des éléments pertinents du
+dossier médical.
+Art. 61 Décision de placement
+1 La décision de placement du médecin est fondée sur l’article 426, alinéa 1, CC.
+2 Cette décision est établie en 2 exemplaires qui sont remis à la personne concernée et à l’institution de santé.
+3 La décision informe la personne concernée de ses droits, conformément aux articles 430 et 439 CC.
+Art. 62 Appel à la force publique
+S'il y a lieu, le médecin fait appel à des personnes qualifiées ou, s'il n'est pas possible de procéder autrement, à la force publique afin de faire exécuter le placement.
+Art. 63 Sortie
+1 Lorsque le placement à des fins d’assistance a été ordonné par un médecin, la décision de sortie est prise par le médecin responsable du service où la prise en charge a lieu, dès qu’il
+estime que l'état de santé de la personne concernée le permet.
+2 La personne concernée, ses proches, la personne habilitée à décider des soins en son nom peuvent demander en tout temps sa sortie au médecin responsable du service où la prise
+en charge a lieu. Le médecin doit se prononcer dans les 24 heures.
+3 En cas de refus, le médecin responsable du service soumet à la personne concernée un document à signer ayant valeur de recours au sens de l’article 439, alinéa 1, chiffre 3, CC. Le
+cas échéant, le recours est communiqué immédiatement au Tribunal de protection.
+Art. 64 Sorties temporaires
+1 En cas de placement ordonné par un médecin, le médecin responsable du service dans lequel la prise en charge a lieu peut accorder une sortie temporaire.
+2 Le cas échéant, il peut assortir celle-ci des conditions suivantes :
+a) confier le patient à la responsabilité d’une personne qualifiée prenant l’engagement de veiller sur lui, de lui prodiguer les soins prescrits et d’aviser le service dans lequel la
+prise en charge a lieu en cas d’aggravation de l’état du patient;
+b) ou le soumettre à l’obligation de se faire suivre par un médecin qui, en cas de non-respect de cette obligation, en avise le service dans lequel la prise en charge a lieu.
+Art. 65 Réhospitalisation
+1 Lorsqu’une personne placée par décision du médecin quitte sans autorisation une institution de santé située dans le canton, sa réhospitalisation peut s’accomplir sans formalités si elle
+a lieu dans le délai de 20 jours.
+2 Passé ce délai, la personne placée ne peut être réadmise dans une institution de santé que conformément aux dispositions de la présente loi.
+Art. 66 Maintien en institution d’une personne entrée de son plein gré
+Selon les conditions fixées par l’article 427 CC, le médecin-chef d’une institution peut retenir contre sa volonté une personne entrée de son plein gré pendant 3 jours au plus, sous
+réserve d’une décision exécutoire d’un médecin compétent selon l’article 60 de la présente loi ou du Tribunal de protection.
+Art. 67 Recours au Tribunal de protection
+1 La personne concernée, ses proches, la personne habilitée à décider des soins en son nom et la personne de confiance peuvent recourir dans les 10 jours dès sa réception contre la
+décision du médecin auprès du Tribunal de protection.
+2 Le recours n’a pas d’effet suspensif.
+3 La présente disposition est applicable aux décisions des médecins prescrivant un traitement sans consentement, conformément à l’article 434 CC.
+
+Section 3 Placement sur décision du Tribunal de protection
+Art. 68 Conditions
+Les placements à des fins d’assistance ordonnées par le Tribunal de protection en application de l’article 428 CC, pour l’une des causes énumérées à l’article 426, alinéas 1 et 2, CC,
+doivent être fondés sur un constat médical.
+Art. 69 Sorties temporaires
+1 Une sortie temporaire de la personne concernée est possible aux conditions de l’article 64, alinéa 2, de la présente loi.
+2 L’autorisation du Tribunal de protection est nécessaire et intervient à bref délai.
+Art. 70 Requête de fin de placement
+1 La personne concernée, ses proches, la personne habilitée à décider des soins en son nom, la personne de confiance choisie par la personne concernée ou le médecin responsable
+du service dans lequel la prise en charge a lieu peuvent en tout temps adresser une requête au Tribunal de protection visant à mettre fin au placement.
+2 Le Tribunal de protection doit statuer dans les 5 jours ouvrables.
+Art. 71 Information au Tribunal de protection
+Toute sortie sans autorisation, réhospitalisation, décès ou accident grave d’une personne placée par le Tribunal de protection doivent lui être signalés dans les 24 heures par la direction
+de l’institution de santé.
+Art. 72 Recours
+1 La personne concernée, ses proches, la personne habilitée à décider des soins en son nom ou la personne de confiance peuvent recourir contre les décisions du Tribunal de
+protection auprès de la chambre de surveillance de la Cour de justice dans les 10 jours dès la notification de la décision. La chambre de surveillance a accès aux éléments pertinents
+du dossier médical de la personne concernée.
+2 Elle doit convoquer les parties dans les 3 jours et statuer dans les 5 jours ouvrables suivant le dépôt du recours.
+3 Le recours n'a pas d'effet suspensif, sauf décision contraire de la chambre de surveillance de la Cour de justice. En cas de demande d'effet suspensif, elle doit statuer dans les
+3 jours ouvrables sur cette requête.
+Art. 73 Placement des mineurs
+1 Conformément à l’article 314b CC, les dispositions de la protection de l’adulte sur le placement à des fins d’assistance s’appliquent par analogie aux enfants placés dans une
+institution fermée ou dans un établissement psychiatrique.
+2 S’il a la capacité de discernement, l’enfant a la qualité pour recourir.
+
+Section 4 Conditions de placement
+Art. 74 Transfert
+La décision de placement reste applicable lorsque le patient est transféré momentanément pour des soins dans un autre service ou une autre institution de santé.
+Art. 75 Frais de placement
+Dans les limites de ses compétences, le Conseil d’Etat détermine par voie de règlement le mode de prise en charge du coût des placements à des fins d’assistance.
+
+Chapitre III Relations personnelles et autorité parentale (art. 273, 274a, 298 et 298a CC)
+Art. 76 Requête
+Le Tribunal de protection est saisi de l’action concernant l’enfant mineur par une requête contenant l’exposé des faits et les conclusions, accompagnée des pièces justificatives et, le
+cas échéant, de la convention conclue entre les parents au sujet de la répartition des frais d’entretien de l’enfant.
+Art. 77 Avance de frais
+
+L’avance de frais qui peut être demandée aux parents et aux tiers ne dépasse pas 400 F.
+
+Chapitre IV Mesures de protection de l’enfant (art. 134, al. 3 et 4, 306 à 314, 318 à 325 et 327a CC)
+Section 1 Généralités
+Art. 78 Compétence
+1 Le Tribunal de protection prend d’office toutes les mesures de protection des mineurs prévues par le code civil.
+2 Toute personne qui estime qu’une mesure au sens des articles 307 et suivants CC est nécessaire pour assurer la protection d’un mineur en informe le Tribunal de protection.
+Art. 79 Procédure de réintégration
+Les parents qui demandent à être réintégrés dans leurs droits en font la demande au Tribunal de protection, qui procède conformément aux dispositions du présent titre.
+Art. 80 Modification du jugement de divorce et protection des biens de l’enfant
+Les dispositions du présent titre s’appliquent par analogie à l’exercice des compétences attribuées au Tribunal de protection en matière de modification du jugement de divorce (art.
+134, al. 3 et 4, CC) et de protection des biens de l’enfant (art. 318 à 325 CC).
+Art. 81 Frais et indemnités
+1 La procédure est gratuite. Toutefois, les frais avancés par le greffe peuvent être mis à la charge de celui des parents qui succombe.
+2 En cas de placement, le Conseil d’Etat détermine par voie de règlement la part des frais à la charge des débiteurs de l’obligation d’entretien.
+3 Les autorités ayant qualité pour agir ne supportent pas de frais. Toutefois, si les circonstances le justifient, une indemnité en faveur des parents ne dépassant pas 1 000 F peut être
+mise à la charge de l’Etat.
+
+Section 2 Mise en œuvre des mandats de curatelle de surveillance des relations personnelles (art. 308, al. 2, CC)
+Art. 82 Principe
+Les autorités judiciaires peuvent charger le service de protection des mineurs d'un mandat de curatelle portant sur la surveillance des relations personnelles (art. 308, al. 2, CC).
+Art. 83 Mise en œuvre
+1 Lorsque les autorités judiciaires confient au service de protection des mineurs un mandat de curatelle de surveillance des relations personnelles au sens de l'article 308, alinéa 2, CC,
+ce dernier vise à aider les parents à organiser et planifier l'exercice du droit de visite.
+2 Les autorités judiciaires précisent l'étendue du droit de visite ainsi que le but et la durée du mandat confié au service de protection des mineurs.
+3 Le mandat confié au service de protection des mineurs n'excède pas deux ans. En cas de nécessité, il peut être prolongé. La durée de chaque prolongation ne peut excéder une
+année.
+Art. 84 Emoluments
+1 Un émolument peut être perçu auprès des parents. Les autorités judiciaires en fixent la répartition.
+2 Les émoluments, par mandat annuel, sont fixés dans le règlement sur les frais, émoluments et indemnités en procédure administrative, du 30 juillet 1986.
+
+Chapitre V Administration de la curatelle
+Art. 85 Désignation du curateur
+1 Dans la mesure du possible et en tenant compte des souhaits de la personne concernée ou de ses proches, le Tribunal de protection confie les mandats à des curateurs privés,
+notamment en ce qui concerne les mesures de protection de l'adulte.
+2 Dans les cas où la désignation d'un curateur privé ne peut pas être prévue, le Tribunal de protection interpelle les services chargés des mesures de protection, en leur transmettant
+les pièces essentielles du dossier et en indiquant la mesure envisagée.
+3 Ceux-ci désignent les collaborateurs qui peuvent être nommés comme curateurs et qui répondent chacun valablement de l'exécution du mandat.
+Art. 86 Inventaire
+1 L’inventaire prévu par l’article 405, alinéa 2, CC est dressé dans les 3 mois, conformément aux articles 106 à 109 de la présente loi.
+2 L’inventaire public prévu par l’article 405, alinéa 3, CC est dressé conformément aux dispositions régissant l’inventaire public du droit des successions (art. 580 et ss CC).
+Art. 87 Rapport d’activité et rémunération du curateur
+1 Lors de la remise de son compte de curatelle (art. 410 et 411 CC), le curateur doit présenter un rapport écrit concernant l'éducation, l'instruction et les soins donnés à la personne
+concernée, ainsi que son activité.
+2 Le curateur soumet au Tribunal de protection son décompte de rémunération et de frais.
+Art. 88 Comptes de curatelle
+1 Les comptes du curateur donnent, par doit et avoir, le détail de toutes les recettes et dépenses faites pendant la période comptable; les pièces justificatives doivent être
+communiquées à l'appui.
+2 Si une opération a eu lieu en vertu d'une décision du Tribunal de protection, la date de cette décision est indiquée.
+3 Le compte du curateur est suivi d'un état de la fortune actuelle de la personne concernée et certifié exact par la signature du curateur.
+Art. 89 Contrôle du rapport et des comptes
+1 Le Tribunal de protection examine le rapport et les comptes, ainsi que la légalité et l'opportunité des diverses opérations; il ordonne, s'il y a lieu, au curateur de compléter ou de
+rectifier le compte qui serait incomplet ou confus, et lui fixe un délai à cet effet.
+2 S’il approuve la gestion, le Tribunal de protection rend une décision et arrête la rémunération du curateur et le remboursement de ses frais justifiés. Il communique sa décision au
+curateur et à la personne concernée.
+3 Si le Tribunal de protection refuse son approbation, il en avise directement le curateur par décision écrite indiquant les motifs de son refus.
+Art. 90 Tarif de rémunération du curateur
+1 Le Tribunal de protection arrête la rémunération du curateur et le remboursement de ses frais, dans les limites fixées par le règlement du Conseil d’Etat.
+2 Le règlement du Conseil d’Etat définit également les principes de la rémunération et du remboursement des frais du curateur des personnes protégées indigentes.
+Art. 91 Conservation des documents
+Les inventaires, rapports et comptes de curatelle sont conservés par le Tribunal de protection.
+
+Chapitre VI Responsabilité
+Art. 92 Responsabilité
+1 La responsabilité envers toute personne lésée par un acte ou une omission illicite dans le cadre de mesures de protection prises par le Tribunal de protection incombe au canton.
+2 Lorsque le dommage a été causé intentionnellement ou par négligence grave par un curateur privé, l'Etat dispose d'une action récursoire au sens de l'article 454, alinéa 4, CC,
+laquelle est régie par loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, applicable par analogie.
+3 L'action récursoire au sens de l'article 454, alinéa 4, CC est régie par la loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, pour ce qui concerne les membres du
+Tribunal de protection et les curateurs professionnels employés au sein de l'administration cantonale.
+
+Titre IV Successions et mesures successorales
+Chapitre I Qualité d’héritier
+Art. 93 Certificat d'héritier
+1 Dans les successions ab intestat, la qualité d'héritier est attestée par un certificat d'héritier dressé par le notaire, soit sur la base des actes d'état civil pertinents, soit sous forme d'un
+acte signé par au moins 2 témoins majeurs ayant connu le de cujus et ne tombant pas, par rapport à ce dernier, sous le coup d'une incompatibilité prévue à l'article 503 CC.
+2 En cas d'existence de dispositions pour cause de mort, la qualité d'héritier est attestée, dans le cadre de l'article 559 CC, par un certificat d'héritier dressé selon les modalités prévues
+à l'alinéa 1, complété par la mention des dispositions pour cause de mort et l'attestation que le délai d'opposition au testament est échu. Le certificat d'héritier est homologué par la
+
+Justice de paix.
+
+Chapitre II Scellés
+Section 1 Apposition
+Art. 94 Autorités compétentes
 1 L'apposition des scellés est ordonnée par le juge de paix.
 2 En cas d'urgence, elle peut être ordonnée par un officier de police. Dans ce cas, l'officier de police doit transmettre immédiatement au juge de paix le procès-verbal de l'opération avec
 les pièces annexées.
 3 L'exécution peut être confiée à la police.
-Art. 59 Qualité pour agir
-
+Art. 95 Qualité pour agir
 1 L'apposition des scellés peut être requise :
 a) par tous ceux qui prétendent à un droit dans une succession ou des biens matrimoniaux ou de partenaires enregistrés, et par les exécuteurs testamentaires;
 b) par tous les créanciers du défunt porteurs d'un jugement exécutoire, d'un commandement de payer non frappé d'opposition ou d'un acte de défaut de biens.
 2 Sauf circonstances particulières, la requête doit être formée dans le mois qui suit le décès.
-Art. 60 Intervention d'office
+Art. 96 Intervention d'office
 1 Les scellés peuvent être apposés d'office :
 a) s'il y a, parmi les créanciers ou prétendants à un droit dans la succession, des mineurs ou des interdits non représentés légalement ou dont le représentant légal est absent;
-b) en cas d'absence du conjoint, du partenaire enregistré, oud'un autre héritier.
+b) en cas d'absence du conjoint, du partenaire enregistré, ou d’un autre héritier.
 2 Ils doivent être apposés si le Ministère public le requiert.
-Art. 61 Procès-verbal
+Art. 97 Procès-verbal
 Le procès-verbal d'apposition contient :
 a) la date et l'heure;
 b) les motifs de l'apposition;
-c) les nom, prénoms et demeure du requérant et son élection de domicile dans le canton s'il n'y demeure; s'il n'y a pas de partie requérante, le procès-verbal énonce que les
+c) les noms, prénoms et demeure du requérant et son élection de domicile dans le canton s'il n'y demeure; s'il n'y a pas de partie requérante, le procès-verbal énonce que les
 scellés ont été apposés d'office;
 d) l'ordonnance qui permet les scellés;
 e) les comparutions et dires des parties;
@@ -357,57 +628,58 @@ g) une description sommaire des effets qui ne sont pas mis sous scellés, si l'a
 h) le serment, lors de la clôture de l'apposition, par ceux qui demeurent dans le lieu qu'ils n'ont rien détourné ou vu ni su qu'il ait été rien détourné, directement, ni indirectement;
 i) cas échéant, l'établissement d'un gardien;
 j) l'inventaire des valeurs mises en sûreté.
-Art. 62 Effets
+Art. 98 Effets
 1 Les clefs des serrures sur lesquelles les scellés ont été apposés sont remises en main du greffier de la Justice de paix ou conservées par la police.
 2 Il ne peut être pénétré dans les locaux mis sous scellés sans l'autorisation du juge de paix.
 3 Si certains locaux ou effets doivent être laissés à la disposition des personnes faisant ménage commun avec le défunt, les scellés sont remplacés par un inventaire; il en est de même
 lorsque l'apposition des scellés a pour effet d'interrompre l'exercice d'un commerce ou d'une industrie.
 4 Il peut être renoncé à l'inventaire si un inventaire fiscal a été établi.
-Art. 63 Recherche et découverte d'un testament, d'un pli ou d'un paquet cachetés
+Art. 99 Recherche et découverte d'un testament, d'un pli ou d'un paquet cachetés
 1 Sur la réquisition de toute partie intéressée, l'autorité recherche, avant l'apposition des scellés, le testament dont l'existence est annoncée.
 2 S'il est trouvé un testament, un pli ou paquet cachetés, elle en constate la forme extérieure, le sceau ou la suscription, s'il y en a, et en paraphe l'enveloppe, avec les parties
 présentes.
 3 L'ouverture d'un pli ou d'un paquet cachetés se fait en présence du ou des destinataires éventuellement mentionnés.
-Art. 64 En cas d'inventaire civil
-1 Lorsqu'un inventaire ordonné en application des articles 490 ou 553 du code civil est clos, les scellés ne peuvent être apposés à moins que l'inventaire ne soit attaqué.
+Art. 100 En cas d'inventaire civil
+1 Lorsqu'un inventaire ordonné en application des articles 490 ou 553 CC est clos, les scellés ne peuvent être apposés à moins que l'inventaire ne soit attaqué.
 2 Si l'apposition des scellés est requise pendant le cours de l'inventaire, les scellés ne sont apposés que pour les objets non inventoriés.
 
-Sous-section 2 Levée
-Art. 65 Autorité compétente
+Section 2 Levée
+Art. 101 Autorité compétente
 Lorsqu'il y a lieu à la levée des scellés, il y est procédé par le juge de paix.
-Art. 66 Qualité pour agir
+Art. 102 Qualité pour agir
 Tous ceux qui ont droit de requérir l'apposition des scellés peuvent en solliciter la levée.
-Art. 67 Convocation des intéressés
+Art. 103 Convocation des intéressés
 Le juge de paix fixe le jour et l'heure de la levée des scellés. Il convoque les héritiers, les usufruitiers, l'exécuteur testamentaire, l'administrateur d'office, le représentant de la
 communauté héréditaire ainsi que toute personne qui invoque de justes motifs.
-Art. 68 Procès-verbal
+Art. 104 Procès-verbal
 Le procès-verbal de levée contient :
 a) la date;
-b) les nom, prénoms, demeure et élection de domicile du requérant;
+b) les noms, prénoms, demeure et élection de domicile du requérant;
 c) la date de l'envoi des convocations;
 d) les comparutions et dires des parties;
 e) l'état des scellés;
 f) le résultat des recherches d'éventuelles dispositions testamentaires;
 g) la mention de l'éventuel inventaire.
-Art. 69 Testament, pli ou paquet cachetés
-L'article 63 est applicable.
+Art. 105 Testament, pli ou paquet cachetés
+L'article 99 est applicable.
 
-Section 8 Inventaire (art. 553 du code civil)
-Art. 70 Compétence
-1 Le juge de paix procède à l'inventaire ou commet un notaire à cette fin.
+Chapitre III Inventaire
+Art. 106 Compétence
+1 Le juge de paix procède à l'inventaire prévu à l’article 553 CC ou commet un notaire à cette fin.
 2 Un ou plusieurs experts peuvent être désignés pour l'estimation des objets inventoriés.
 3 Si un inventaire fiscal a été établi, celui-ci peut tenir lieu d'inventaire civil.
-Art. 71 Qualité pour agir
+Art. 107 Qualité pour agir
 Tous ceux qui ont le droit de requérir l'apposition des scellés peuvent solliciter l'établissement de l'inventaire.
-Art. 72 Convocation des intéressés
-Les personnes mentionnées à l'article 67, ainsi que, à sa demande, un représentant de l'autorité fiscale, sont convoqués à l'ouverture et à la clôture de l'inventaire.
-Art. 73 Procès-verbal
+Art. 108 Convocation des intéressés
+Les personnes mentionnées à l'article 103, ainsi que, à sa demande, un représentant de l'autorité fiscale, sont convoqués à l'ouverture et à la clôture de l'inventaire.
+Art. 109 Procès-verbal
 1 L'inventaire comprend :
 a) le procès-verbal d'ouverture constatant l'indication des lieux où l'inventaire est fait;
 b) un procès-verbal renfermant :
 1° la description et l'estimation des objets de valeur,
 2° l'état des dettes connues,
 3° la déclaration solennelle des comparants et des personnes qui, au moment du décès, faisaient ménage commun avec le défunt qu'ils n'ont détourné, vu détourner, ni su
+
 qu'il ait été détourné aucun bien dépendant de la succession,
 4° la mention des personnes en mains desquelles se trouvent les biens inventoriés,
 5° les dires, réquisitions, observations et protestations des parties;
@@ -416,263 +688,55 @@ c) le procès-verbal comprend en outre :
 2° la signature des comparants et déclarants ou, à défaut, un constat de carence.
 2 Sur la base de l'inventaire, le juge de paix rend une ordonnance de clôture de la procédure d'inventaire.
 
-Section 9 Ventes ordonnées par le juge
-Sous-section 1 Vente mobilière
-Art. 74 Exécution
-La vente mobilière autorisée ou ordonnée par le juge a lieu par le ministère d'un notaire ou d'un huissier judiciaire commis à cet effet.
-
-Art. 75 Vente aux enchères
-1 La vente est faite aux enchères, au plus offrant. Elle est précédée de publications indiquant le lieu, le jour et l'heure de la vente. L'ordonnance indique le nombre et la nature des
-publications qui doivent être faites, ainsi que le lieu et la date de la vente.
-2 Si les enchères ne sont pas publiques, les publications sont remplacées par des notifications aux parties.
-Art. 76 Valeurs négociables en bourse
-1 Dans les cas où les biens à vendre consistent en valeurs négociables à la bourse, ils peuvent être vendus sans publication par le ministère d'un agent de change commis à cet effet
-par le juge.
-2 L'ordonnance peut prescrire que cette vente se fasse au cours du jour.
-Art. 77 Procès-verbal
-En cas de vente par le ministère d'un notaire ou d'un huissier judiciaire, il est dressé procès-verbal circonstancié des opérations de la vente.
-Art. 78 Contestations
-Les contestations qui peuvent s'élever sont tranchées par le juge ayant autorisé ou ordonné la vente, statuant par voie de procédure sommaire et à huis clos.
-
-Sous-section 2 Vente immobilière
-Art. 79 Exécution
-La vente immobilière autorisée ou ordonnée par le juge a lieu par le ministère d'un notaire commis à cet effet.
-Art. 80 Ventes aux enchères : cahier des charges
-1 La vente est faite aux enchères sauf dans le cas où la loi permet la vente de gré à gré.
-2 En cas de vente aux enchères, le notaire commis dresse un cahier des charges contenant :
-a) l'énonciation du jugement qui a autorisé ou ordonné la vente;
-b) la désignation des biens à vendre;
-c) l'indication des clauses et des conditions de la vente;
-d) l'indication des lots avec, cas échéant, la réserve d'une vente en bloc;
-e) le montant des mises à prix;
-f) les lieu, jour et heure de l'adjudication, qui ne peut avoir lieu à moins de 30 jours dès la date du cahier des charges.
-Art. 81 Sommation aux parties
-Dans les 5 jours dès la date du cahier des charges, il est fait sommation aux parties de venir en prendre connaissance dans les 10 jours, en l'étude du notaire. Par le même acte, les
-lieux, jour et heure de l'adjudication leur sont signifiés, avec avertissement qu'il sera procédé à la vente, tant en leur absence qu'en leur présence.
-Art. 82 Contestation
-Toute contestation qui s'élève au sujet du cahier des charges est portée devant le juge qui a autorisé ou ordonné la vente, dans les 30 jours dès la date du cahier des charges. Elle est
-jugée par voie de procédure sommaire et à huis clos.
-Art. 83 Publication dans la Feuille d'avis officielle
-La vente est annoncée par des avis insérés 3 fois dans la Feuille d'avis officielle, à une semaine d'intervalle, indiquant le jugement en vertu duquel elle a lieu, les qualités des parties, la
-désignation des biens à vendre, conformes au cahier des charges, les lots et mises à prix, les lieu, jour et heure de l'adjudication et la date du cahier des charges.
-Art. 84 Affiches
-1 Il est, en outre, imprimé des affiches contenant les mêmes indications et qui sont apposées 2 fois, à 10 jours au moins d'intervalle, dans la ville de Genève et dans les communes de
-la situation des fonds à vendre.
-2 Ces appositions d'affiches ont lieu sans frais, par les soins de l'autorité municipale et l'accomplissement de cette formalité est constatée par une déclaration de ladite autorité.
-Art. 85 Ouverture des enchères
-Avant l'ouverture des enchères, le notaire donne lecture du cahier des charges et, s'il y a lieu, du jugement autorisant ou ordonnant la vente au-dessous de l'estimation. Il fait mention
-des contestations qui ont pu s'élever incidemment et fait connaître quelle en a été l'issue.
-Art. 86 Capacité pour enchérir
-1 Toute personne ayant la capacité d'acquérir peut enchérir par elle-même ou par fondé de pouvoir spécial, si elle n'est notoirement insolvable.
-2 Toutefois, le cahier des charges peut obliger l'adjudicataire à fournir, s'il en est requis, une caution qui s'oblige, solidairement avec lui, au paiement de son prix en principal et intérêts,
-ainsi que les frais à sa charge. Cette disposition n'est pas applicable aux colicitants.
-Art. 87 Portée de l'enchère
-Tout enchérisseur cesse d'être obligé dès que son enchère est couverte par une autre, à moins que celle-ci ne soit immédiatement déclarée nulle.
-Art. 88 Accroissement des enchères
-Les enchères doivent croître au moins de 100 F en 100 F jusqu'à 10 000 F et de 1 000 F en 1 000 F au-delà.
-Art. 89 Adjudication
-1 L'adjudication est prononcée à l'extinction des feux en faveur du plus fort enchérisseur.
-2 Aucune adjudication ne peut être faite après l'extinction de 3 bougies.
-3 Si pendant la durée de l'une des 3 bougies, il est survenu des enchères, l'adjudication n'est faite qu'après l'extinction des 2 bougies sans nouvelle enchère.
-4 Le notaire est assisté d'un huissier judiciaire chargé du service des bougies.
-Art. 90 Vente à tout prix
-1 Dans le cas où faute d'enchérisseur il y a lieu à une vente au-dessous de l'estimation, il y est procédé sans nouveau cahier des charges, après les mesures de publicité prévues aux
-articles 83 et 84.
-2 La date fixée pour la vente est notifiée aux parties selon la procédure prévue à l'article 81.
-Art. 91 Demeure de l'adjudicataire
-1 Faute par l'adjudicataire de payer le prix au terme fixé ou 8 jours après une sommation demeurée infructueuse, la vente est purement et simplement résiliée et le notaire procède à de
-nouvelles enchères, dans un délai qui ne peut être inférieur à 15 jours.
-2 La date des nouvelles enchères est signifiée par écrit aux parties intéressées ou à leurs mandataires et la vente est annoncée, par des avis insérés à 5 jours au moins d'intervalle, 2
-fois au moins dans la Feuille d'avis officielle, renfermant les indications prévues à l'article 83, et par une apposition d'affiches.
-3 L'adjudicataire en demeure et les cautions qu'il a fournies sont tenues de la moins-value sur le prix de la première vente ainsi que de tout autre dommage.
-
-Section 10 Assurance immobilière
-Art. 92 Publication et contestation
-1 L'assureur peut notifier aux tiers intéressés, par 2 avis successifs insérés, à une semaine d'intervalle, dans la Feuille d'avis officielle, le montant de l'indemnité par lui offerte, les nom
-et qualités de l'assuré, la situation et le numéro du bâtiment endommagé, le domicile de l'assureur dans le canton. Cet avis indique si l'insertion est la première ou la seconde. A défaut
-de l'assureur, toute personne peut faire opérer cette insertion.
-2 Les créanciers inscrits sur le bâtiment assuré doivent, dans le délai de 30 jours dès la seconde insertion et s'ils y croient fondés, contester en justice le montant de l'indemnité offerte.
-Après ce délai, ils ne sont plus admis à le faire.
-Art. 93 Consignation
-Lorsque la créance résultant du contrat d'assurance est exigible, l'assureur, à la première réquisition de l'assuré ou de l'un de ses créanciers, est tenu de déposer à la caisse des
-consignations le montant de l'indemnité par lui offerte, sauf à parfaire ce dépôt si l'offre est reconnue insuffisante.
-
-Section 11 Disposition commune
-Art. 94 Renvois
-Dans la mesure nécessaire, les dispositions du code de procédure civile et les articles 8 à 25 de la présente loi s’appliquent par analogie aux procédures régies par les articles 27 à 93.
-
-Chapitre III Autres autorités
-Art. 95 Département de la sécurité (7) et département des affaires régionales, de l’économie et de la santé
-1 Le département de la sécurité (7) est compétent pour les avis concernant les enfants trouvés (art. 330 du code civil).
-2 Il est également compétent pour :
-a) la défense de pénétrer, de circuler ou de stationner sur le fonds d'autrui (art. 641 et 699 du code civil);
-b) les mesures concernant les choses trouvées (art. 720 à 722 du code civil).
-3 Le département des affaires régionales, de l’économie et de la santé est compétent, en collaboration avec le département de la sécurité (7), pour recevoir les déclarations relatives
-aux chiens errants (art. 720a du code civil).
-4 Le Conseil d'Etat fixe par règlement les modalités selon lesquelles s'effectue, entre les mains de la police, le dépôt des choses trouvées. Il peut notamment ordonner ce dépôt pour
-les choses dont la valeur excède manifestement 10 F, ainsi que régler la procédure à suivre à l'expiration du délai de 5 ans prévu à l'article 722 du code civil.
-Art. 96(4) Surveillance des fondations et des institutions de prévoyance
-L'autorité compétente en matière de surveillance des fondations et des institutions de prévoyance est désignée par la loi sur la surveillance des fondations de droit civil et des
-institutions de prévoyance, du 14 octobre 2011.
-Art. 97(4)
-Art. 98 Office de la jeunesse
-Le service compétent pour prendre les mesures de protection des mineurs est désigné par la loi sur l'office de la jeunesse, du 28 juin 1958.
-Art. 99 Service cantonal d'avance et de recouvrement des pensions alimentaires
-Le service cantonal d'avance et de recouvrement des pensions alimentaires est l'office prévu aux articles 131 et 290 du code civil.
-Art. 100 Département de l'instruction publique, de la culture et du sport
-1 Le département de l'instruction publique, de la culture et du sport est compétent pour délivrer l'autorisation et exercer la surveillance des lieux de placement d'enfants (art. 316, al. 1,
-du code civil).
-2 Le département de l'instruction publique,de la culture et du sport est l'autorité cantonale unique en matière de placement d'enfants en vue de leur adoption (art. 316, al. 1bis, du code
-civil).
-3 Le département est l'office approprié chargé de conseiller l'enfant à sa demande (art. 268c, al. 3, du code civil).
-Art. 101 Privation de liberté à des fins d'assistance
-Les autorités compétentes en vertu des articles 397a et suivants du code civil pour ordonner les privations de liberté à des fins d'assistance sont désignées par la loi concernant la
-privation de liberté à des fins d'assistance, du 7 avril 2006.
-Art. 102 Délégation du Conseil d'Etat
-Un conseiller d'Etat délégué est l'autorité compétente pour contrôler le tirage au sort des titres fonciers (art. 882 du code civil).
-Art. 103 Conseil d'Etat
-1 Le Conseil d'Etat est l'autorité compétente dans les cas suivants :
-a) autorisation de changer de nom (art. 30 du code civil);
-b) autorisation de pratiquer le prêt sur gages (art. 907 du code civil);
-c) autorisation pour la célébration du mariage d'un étranger (art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre 1987).
-2 La chambre civile de la Cour de justice est compétente pour connaître des recours contre les décisions visées à l'alinéa 1.
-3 Le Conseil d'Etat désigne l'autorité chargée d'autoriser et de surveiller l'activité professionnelle de mandataire en matière de conclusion d'un mariage ou d'établissement d'un
-partenariat pour des personnes venant de l'étranger (art. 406c, al. 1, du code des obligations).
-4 Le Conseil d'Etat édicte un règlement applicable à cette activité.
-Art. 104 Caisses de consignation
-1 La caisse de consignation est compétente pour recevoir les consignations (art. 861 du code civil).
-2 Le Conseil d'Etat édicte un règlement désignant le ou les offices compétents pour recevoir les loyers consignés conformément aux articles 259g à 259i du code des obligations, ainsi
-que les modalités de leur versement et de leur affectation.
-Art. 105 Notaires
-Seuls les notaires agréés au sens de la loi sur le notariat, du 25 novembre 1988, sont autorisés à exercer les tâches qui leur sont dévolues par la présente loi.
-
-Chapitre IV Registre du commerce
-Art. 106 Préposé
-1 La tenue du registre du commerce est assurée par un préposé, assisté de substituts ou d’adjoints.
-2 Le préposé est responsable de la conservation de l’ancien registre des régimes matrimoniaux.
-
-Titre II Autres dispositions de droit civil
-Chapitre I Dispositions générales
-Art. 107 Actes et titres authentiques
-1 Les actes et titres revêtant la forme authentique sont dressés par un notaire sous réserve des alinéas 2 et 3 du présent article.
-2 Dans les cas de l'article 195a du code civil, ils peuvent être dressés par un juge de paix.
-3 Sont également des actes authentiques :
-a) les actes spéciaux dressés selon les formes prévues par le droit fédéral;
-b) les actes qui, en vertu de la loi, peuvent être dressés par le conservateur du registre foncier ou par un agent autorisé désigné par lui;
-c) les actes qui, en vertu des articles 152, alinéa 5, 185 et 197, alinéa 1, lettre b, de la présente loi, peuvent être dressés par un ingénieur géomètre officiel, lorsque la valeur des
-prestations, contre-prestations et soultes relatives à ces actes ne dépasse pas le montant maximum arrêté par le Conseil d'Etat.
-4 L'acte authentique est dressé dans la forme et selon les conditions prescrites par la loi sur le notariat, du 25 novembre 1988, quel que soit l'auteur de l'acte.
-5 Si l'acte authentique a pour effet de créer, modifier ou supprimer une limite de propriété, il est accompagné d'un dossier de mutation.
-6 Les décisions officielles, déclarations et consentements des titulaires de droits réels ne nécessitant pas la forme authentique sont annexés à l'acte.
-Art. 108 Publications
-Les publications prévues par le code civil et le code des obligations sont faites dans la Feuille d'avis officielle; le juge ou l'autorité administrative compétente fixe le nombre des
-publications nécessaires, qui ne peut excéder 3.
-Art. 109 Formule officielle de majoration de loyer
-1 Tant que dure la pénurie, le bailleur d'habitation sis dans le canton de Genève doit faire usage, à l'occasion de la conclusion d'un nouveau bail, de la formule officielle prévue par
-l'article 270, alinéa 2, du code des obligations.
-2 La formule officielle agréée par le canton doit contenir le montant du loyer et l'état des charges dus par le précédent locataire, le montant du nouveau loyer et du nouvel état des
-charges, le motif précis d'une éventuelle augmentation, le droit de contestation du locataire au sens de l'article 270, alinéa 1, du code des obligations, le délai de contestation et
-l'adresse de la commission de conciliation en matière de baux et loyers.
-3 La formule officielle doit être notifiée au plus tard le jour de la remise de la chose louée au locataire.
-4 Le Conseil d'Etat précise par règlement la notion de pénurie et définit les modalités d'application de la présente disposition.
-
-Chapitre II Administration de la tutelle
-Art. 110 Inventaire
-1 L’inventaire prévu par l’article 398, alinéa 1, du code civil est dressé conformément aux articles 70 à 73 de la présente loi.
-2 L’inventaire public prévu par l’article 398, alinéa 3, du code civil est dressé conformément aux dispositions régissant l’inventaire public du droit des successions (art. 580 et suivants du
-
-code civil).
-Art. 111 Dépôt
-1 L'autorité tutélaire fait déposer en lieu sûr et sous son contrôle les titres, objets de prix, documents importants et autres choses semblables, s'il n'en résulte pas d'inconvénients pour
-l'administration des biens du pupille (art. 399 du code civil).
-2 L'argent comptant dont le tuteur n'a pas l'emploi est déposé dans une banque désignée par l'autorité tutélaire ou placé en titres sûrs agréés par ladite autorité (art. 401 du code civil).
-Art. 112 Vente aux enchères
-La vente aux enchères publiques (art. 400 du code civil) a lieu suivant les règles prévues aux articles 74 à 78 de la présente loi.
-Art. 113 Rapport du tuteur
-Lors de la reddition de son compte de tutelle (art. 413 du code civil), le tuteur doit présenter un rapport écrit concernant l'éducation, l'instruction et les soins donnés au pupille.
-Art. 114 Présentation des comptes
-1 Le compte du tuteur donne, par doit et avoir, le détail de toutes les recettes et dépenses faites pendant la période comptable; les pièces justificatives doivent être communiquées à
-l'appui.
-2 Si une opération a eu lieu en vertu d'une décision des autorités de tutelle, la date de cette décision est indiquée.
-3 Le compte du tuteur est suivi d'un état de la fortune actuelle du pupille et certifié exact par la signature du tuteur.
-Art. 115 Avis au pupille
-1 Le tuteur remet son compte de tutelle à l'autorité tutélaire. Celle-ci communique, toutes les fois que cela est possible, le compte au pupille, s'il est âgé de 16 ans au moins et capable
-de discernement.
-2 Elle peut citer à une séance de reddition des comptes le tuteur et le pupille.
-Art. 116 Contrôle des comptes
-1 L'autorité tutélaire examine le compte, ainsi que la légalité et l'opportunité des diverses opérations; elle vérifie l'existence de tous les biens appartenant au pupille; elle ordonne, s'il y a
-lieu, au tuteur de compléter ou de rectifier le compte qui serait incomplet ou confus, et lui fixe un délai à cet effet.
-2 Si elle approuve la gestion, l'autorité tutélaire en fait mention à la suite du compte et fixe, le cas échéant, la rémunération due au tuteur; elle communique sa décision au tuteur et au
-pupille s'il est âgé de 16 ans au moins et capable de discernement.
-Art. 117 Refus
-Si l'autorité tutélaire refuse son approbation, elle en avise directement le tuteur par écrit en indiquant les motifs de son refus; elle procède conformément aux articles 423, alinéa 2, et
-445 du code civil.
-Art. 118 (3) Recours
-Les intéressés peuvent adresser contre la décision de l'autorité tutélaire un recours à la chambre de surveillance de la Cour de justice, en conformité de l'article 420 du code civil.
-Art. 119 Conservation des documents
-Les inventaires, rapports et comptes de tutelle sont conservés par l'autorité tutélaire.
-
-Chapitre III Successions
-Section 1 Qualité d’héritier
-Art. 120 Certificat d'héritier
-1 Dans les successions ab intestat, la qualité d'héritier est attestée par un certificat d'héritier dressé par le notaire, soit sur la base des actes d'état civil pertinents, soit sous forme d'un
-acte signé par au moins 2 témoins majeurs ayant connu le de cujus et ne tombant pas, par rapport à ce dernier, sous le coup d'une incompatibilité prévue à l'article 503 du code civil.
-2 En cas d'existence de dispositions pour cause de mort, la qualité d'héritier est attestée, dans le cadre de l'article 559 du code civil, par un certificat d'héritier dressé selon les modalités
-prévues à l'alinéa 1, complété par la mention des dispositions pour cause de mort et l'attestation que le délai d'opposition au testament est échu. Le certificat d'héritier est homologué
-par la Justice de paix.
-
-Section 2 Mesures de sûreté
-Art. 121 Scellés
-Les scellés après décès sont apposés dans les cas et suivant les formes prévues aux articles 58 à 69 de la présente loi.
-Art. 122 Inventaire
-L’inventaire prévu à l’article 553 du code civil est dressé par les soins du juge de paix, conformément aux dispositions des articles 70 à 73 de la présente loi.
-Art. 123 Ouverture des testaments
-1 Tout testament découvert lors du décès est remis sans délai au juge de paix qui procède à son ouverture (art. 557 du code civil); lorsque le testament est public, le notaire qui en a la
-minute en remet une expédition au juge de paix (art. 556, al. 2, du code civil).
-2 Le juge de paix avise l'exécuteur testamentaire (art. 517, al. 2, du code civil), ordonne l'envoi en possession provisoire ou l'administration d'office (art. 556, al. 3, du code civil),
-procède à la communication aux ayants droit (art. 558 du code civil). Le certificat d'héritier est établi selon l'article 120.
-3 Le notaire procède lui-même aux communications prévues aux articles 517, alinéa 2, et 558 du code civil, pour les testaments déposés en ses mains; il remet au juge de paix une
-attestation des notifications faites, accompagnée des originaux des dispositions testamentaires.
+Chapitre IV Ouverture des testaments
+Art. 110 Procédure
+1 Tout testament découvert lors du décès est remis sans délai au juge de paix qui procède à son ouverture (art. 557 CC); lorsque le testament est public, le notaire qui en a la minute
+en remet une expédition au juge de paix (art. 556, al. 2, CC).
+2 Le juge de paix avise l'exécuteur testamentaire (art. 517, al. 2, CC), ordonne l'envoi en possession provisoire ou l'administration d'office (art. 556, al. 3, CC), procède à la
+communication aux ayants droit (art. 558 CC). Le certificat d'héritier est établi selon l'article 93 de la présente loi.
+3 Le notaire procède lui-même aux communications prévues aux articles 517, alinéa 2, et 558 CC, pour les testaments déposés en ses mains; il remet au juge de paix une attestation
+des notifications faites, accompagnée des originaux des dispositions testamentaires.
 4 Le juge de paix enregistre les renonciations aux mandats d'exécuteur testamentaire et les oppositions aux testaments.
 
-Section 3 Bénéfice d’inventaire
-Art. 124 Requête
+Chapitre V Bénéfice d’inventaire
+Art. 111 Requête
 1 Le bénéfice d'inventaire est requis par déclaration au greffe de la Justice de paix, qui en fait mention dans un registre.
 2 Le requérant doit faire l'avance des frais.
-Art. 125 Publication et inventaire
-1 Dès que le bénéfice d'inventaire est requis, le juge de paix fait procéder à la sommation publique et désigne un notaire aux fins d'établir l'inventaire (art. 581 à 588 du code civil).
-2 Au besoin, il nomme à la succession un curateur, dont les pouvoirs sont déterminés par les articles 419 et 585 du code civil.
+Art. 112 Publication et inventaire
+1 Dès que le bénéfice d'inventaire est requis, le juge de paix fait procéder à la sommation publique et désigne un notaire aux fins d'établir l'inventaire (art. 581 à 588 CC).
+2 Au besoin, il nomme à la succession un curateur, dont les pouvoirs sont déterminés par les articles 419 et 585 CC.
 3 Le juge de paix peut autoriser la continuation des affaires du défunt, sous la surveillance du curateur.
-Art. 126 Conservation des objets
+Art. 113 Conservation des objets
 1 Les objets qui sont exposés à être détournés sont gardés en lieu sûr.
 2 Ceux dont la conservation serait dispendieuse ou la détérioration imminente sont vendus aux enchères publiques ou, moyennant l'autorisation du juge de paix, de gré à gré.
-Art. 127 Reçu de la production
+Art. 114 Reçu de la production
 Tout créancier a le droit d'exiger du greffe un reçu de sa production.
-Art. 128 Clôture de l'inventaire
-1 A l'expiration du délai de production (art. 582, al. 3, du code civil), le notaire dresse l'inventaire sans retard, conformément aux dispositions des articles 72 et 73. L'inventaire peut être
-consulté par les intéressés pendant un mois (art. 584, al. 1, du code civil), puis il est remis au juge de paix.
+Art. 115 Clôture de l'inventaire
+1 A l'expiration du délai de production (art. 582, al. 3, CC), le notaire dresse l'inventaire sans retard, conformément aux dispositions des articles 108 et 109 de la présente loi.
+L'inventaire peut être consulté par les intéressés pendant un mois (art. 584, al. 1, CC), puis il est remis au juge de paix.
 2 A réception de cet inventaire, le juge de paix rend une ordonnance de clôture de la procédure de bénéfice d'inventaire et adresse à chacun des héritiers la sommation prévue à
-l'article 587, alinéa 1, du code civil.
-Art. 129 Emoluments
+l'article 587, alinéa 1, CC.
+Art. 116 Emoluments
 1 Les émoluments en matière de bénéfice d'inventaire sont fixés par le Conseil d'Etat.
 2 Le juge de paix fixe les honoraires du curateur.
 3 Sauf décision contraire du juge de paix, les émoluments et honoraires sont supportés par la succession.
 
-Section 4 Partage
-Art. 130 Experts
+Chapitre VI Partage
+Art. 117 Experts
 Les experts officiels, pour l'estimation des immeubles, sont désignés dans chaque cas particulier.
-Art. 131 Curateur
-Dans les cas prévus aux articles 548, alinéa 1, et 609, alinéas 1 et 2, du code civil, le juge de paix commet un curateur pour intervenir au partage en lieu et place de l'héritier.
+Art. 118 Curateur
+Dans les cas prévus aux articles 548, alinéa 1, et 609, alinéas 1 et 2, CC, le juge de paix commet un curateur pour intervenir au partage en lieu et place de l'héritier.
 
-Chapitre IV Droits réels
+Titre V Droits réels et registre foncier
+Chapitre I Droits réels
 Section 1 Mention
-Art. 132 Restrictions de droit public cantonal
-Les restrictions de droit public cantonal d'une durée indéterminée ou supérieure à une année, peuvent être mentionnées à titre déclaratif au registre foncier (art. 962 du code civil).
+Art. 119 Restrictions de droit public cantonal
+Le registre foncier établit la liste des cas de mentions n'entrant pas dans les catégories visées à l'article 129, alinéa 1, de l’ordonnance fédérale sur le registre foncier, du 23 septembre
+2011, et la communique à l'Office fédéral du registre foncier.
 
 Section 2 Accessoires
-Art. 133 Définition
-1 Sont considérées comme accessoires de l'immeuble auquel elles sont attachées les conduites d'eau, de gaz, d'électricité et autres; c'est sous réserve des dispositions de l'article 676
-du code civil.
+Art. 120 Définition
+1 Sont considérés comme accessoires de l'immeuble auquel elles sont attachées les conduites de desserte et d'évacuation. L'exception prévue à l'article 676 CC demeure réservée.
 2 Sont considérés comme accessoires d'un fonds les objets que le propriétaire y a placés pour le service et l'exploitation de ce fonds, notamment :
 a) les pressoirs, chaudières, alambics, cuves et tonnes;
 b) les échalas des vignes;
@@ -682,34 +746,34 @@ commerciaux.
 3 Cette énumération n'est pas limitative et tout autre usage local peut être prouvé.
 
 Section 3 Constructions
-Art. 134 Mur mitoyen
+Art. 121 Mur mitoyen
 Tout copropriétaire d'un mur mitoyen peut faire bâtir contre ce mur et y faire placer des poutres ou solives jusqu'à la moitié de son épaisseur.
-Art. 135 Indemnité
-Tout copropriétaire peut faire exhausser le mur mitoyen dans l'axe de celui‑ci; mais il doit payer seul la dépense de l'exhaussement, les réparations d'entretien au-dessus de la hauteur
+Art. 122 Indemnité
+Tout copropriétaire peut faire exhausser le mur mitoyen dans l'axe de celui-ci; mais il doit payer seul la dépense de l'exhaussement, les réparations d'entretien au-dessus de la hauteur
 de la clôture commune et, en outre, l'indemnité de la charge, en raison de l'exhaussement et suivant la valeur.
-Art. 136 Consolidation
+Art. 123 Consolidation
 Si le mur mitoyen n'est pas en état de supporter l'exhaussement, celui qui veut l'exhausser doit le faire reconstruire ou consolider à ses frais et l'excédent d'épaisseur, s'il y a lieu, doit se
 prendre de son côté.
-Art. 137 Contribution du voisin
+Art. 124 Contribution du voisin
 Le voisin qui n'a pas contribué à l'exhaussement peut en acquérir la mitoyenneté en payant la moitié de la dépense et la valeur de la moitié du sol fourni pour l'excédent d'épaisseur s'il
 y a lieu.
-Art. 138 Contribution du voisin joignant un mur
+Art. 125 Contribution du voisin joignant un mur
 Tout propriétaire joignant un mur a de même la faculté de le rendre mitoyen en tout ou en partie, en remboursant au maître du mur la moitié de la valeur de la portion qu'il veut rendre
-mitoyenne, et la moitié de la valeur du sol sur lequel le mur est bâti, sous réserve des dispositions de l'article 675 du code civil.
-Art. 139 Assentiment
+mitoyenne, et la moitié de la valeur du sol sur lequel le mur est bâti, sous réserve des dispositions de l'article 675 CC.
+
+Art. 126 Assentiment
 L'un des voisins ne peut pratiquer dans le corps d'un mur mitoyen aucun enfoncement, ni y appliquer ou appuyer aucun ouvrage sans le consentement de l'autre ou sans avoir, à son
 refus, fait régler par experts les moyens nécessaires pour que le nouvel ouvrage ne soit pas nuisible aux droits de l'autre.
-Art. 140 Ecoulement des eaux pluviales
+Art. 127 Ecoulement des eaux pluviales
 Tout propriétaire doit établir les toits de manière que les eaux pluviales s'écoulent sur son terrain ou sur la voie publique; il ne peut les faire verser sur le fonds de son voisin.
-Art. 141 Droit transitoire
+Art. 128 Droit transitoire
 Les jours et vues construits avant le 20 avril 1929 demeurent régis par l'ancien droit en vigueur au 1 er janvier 1998.
 
 Section 4 Plantations et clôtures
-A. Plantations
-I. Distances et hauteurs minimales
-Art. 142 Plantation des arbres et haies
+Sous-section 1 Plantations
+Art. 129 Plantation des arbres et haies
 1 Il ne peut être fait aucune plantation à souche ligneuse à moins de 50 centimètres de la limite parcellaire.
-a) principe
+Principe
 
 2 Entre la limite de propriété et 2 mètres de celle-ci, aucune plantation ne peut dépasser la hauteur de 2 mètres.
 3 A partir de 2 mètres de la limite de propriété, leur hauteur ne doit pas dépasser :
@@ -717,121 +781,123 @@ a) 6 mètres, si la plante pousse entre 2 et 5 mètres de la limite parcellaire;
 b) 12 mètres, si la plante pousse entre 5 et 10 mètres de cette limite.
 Demeurent réservées les dispositions relatives à la protection du patrimoine.
 4 Les conventions contraires sont réservées.
-5 En zone agricole, les prescriptions résultant des articles 142, 143, 144, 145 et 147 de la présente section ne s'appliquent pas si celui qui procède à des plantations obtient l'accord de
-tous les propriétaires des parcelles voisines.
-Art. 143 b) arbres fruitiers et plantes grimpantes
+5 En zone agricole, les prescriptions résultant des articles 129 à 134 ne s'appliquent pas si celui qui procède à des plantations obtient l'accord de tous les propriétaires des parcelles
+voisines.
+Art. 130 Cas particuliers
+Arbres fruitiers et plantes grimpantes
+
 1 Les arbres fruitiers et autres plantes grimpantes peuvent être plantés en treille ou en espaliers jusqu'à la limite de chaque propriété, mais sans qu'ils puissent dépasser la hauteur de
 2 mètres.
 2 S'ils sont appuyés à un mur plus élevé, leur hauteur a pour limite la crête du mur. Si le mur n'est pas mitoyen, son propriétaire a seul le droit d'y appuyer ces plantations.
-c) en cas de clôture
+En cas de clôture
 
 3 S'il existe une clôture entre 2 fonds contigus, la distance légale n'est applicable qu'aux plantations dépassant la hauteur de la clôture.
 4 Les conventions contraires sont réservées.
-II. Calcul
-Art. 144
+Art. 131 Calcul
 1 La distance se calcule du centre du pied de la plante perpendiculairement à la limite la plus rapprochée.
 2 La hauteur des plantations se calcule à la limite du fonds voisin, la hauteur légale autorisée étant calculée depuis le niveau du terrain naturel en limite.
-III. Actions
-Art. 145 a)suppression et écimage
+Art. 132 Actions
+Suppression et écimage
+
 1 Le propriétaire d'un fonds peut exiger :
-a) la suppression des plantations établies sur le fonds voisin à une distance inférieure à celles fixées à l'article 142;
-b) l'écimage des plantations qui ne respectent pas les prescriptions de hauteur fixées aux articles 142 et 143.
-b) déchéance du droit
+a) la suppression des plantations établies sur le fonds voisin à une distance inférieure à celles fixées à l'article 129;
+b) l'écimage des plantations qui ne respectent pas les prescriptions de hauteur fixées aux articles 129 et 130.
+Déchéance du droit
 
 2 Ces facultés cessent toutefois si le propriétaire a laissé s'écouler 30 ans après l'établissement des plantations, sous réserve des alinéas 4 et 5.
 3 Mention de la déchéance peut être faite au registre foncier sur le vu de la reconnaissance écrite du propriétaire ou d'un jugement définitif.
-c) précarité du droit
+Précarité du droit
 
 4 Celui qui tolère à bien plaire les plantations qui dérogent aux prescriptions de distance et de hauteur peut exiger du propriétaire voisin qu'il reconnaisse la précarité du droit.
 5 Mention de la précarité du droit peut être faite au registre foncier sur le vu de la reconnaissance écrite du propriétaire ou d'un jugement définitif.
-Art. 146 d)renonciation tacite
+Art. 133 Renonciation tacite
 1 Sauf acquisition par un tiers de bonne foi, chaque propriétaire est réputé avoir renoncé à se prévaloir des distances et hauteurs qui ne sont plus respectées en cas de modifications
 cadastrales volontaires.
 2 Le renoncement inséré dans l'acte de modification cadastrale et mentionné au registre foncier devient opposable à tout tiers acquéreur.
-IV. Disposition transitoire
-Art. 147
+Art. 134 Disposition transitoire
 1 Sous réserve de l'alinéa 2, les plantations existantes au 10 juillet 1999 demeurent régies par l'ancien droit dans sa teneur au 1 er janvier 1998.
-2 L'article 142, alinéa 3, est applicable aux plantations existantes situées à plus de 2 mètres de la limite parcellaire et dont la hauteur, au 10 juillet 1999, ne dépasse pas :
+2 L'article 129, alinéa 3, est applicable aux plantations existantes situées à plus de 2 mètres de la limite parcellaire et dont la hauteur, au 10 juillet 1999, ne dépasse pas :
 a) 8 mètres, entre 2 et 5 mètres de la limite parcellaire;
 b) 16 mètres, entre 5 et 10 mètres de cette limite.
-B. Clôtures
-Art. 148
-1 Tout propriétaire peut clore son fonds sous réserve du passage nécessaire prévu à l'article 694 du code civil.
+
+Sous-section 2 Clôtures
+Art. 135 Clôtures
+1 Tout propriétaire peut clore son fonds sous réserve du passage nécessaire prévu à l'article 694 CC.
 2 Chacun peut contraindre son voisin à contribuer aux constructions et réparations de la clôture faisant séparation de leurs maisons et cours; la hauteur et la nature de la clôture sont
 fixées d'accord entre les parties, sinon par le juge.
 
 Section 5 Droit de passage
-Art. 149 Utilisation du fonds voisin
+Art. 136 Utilisation du fonds voisin
 1 Le propriétaire d'une clôture ou d'une construction élevée à front de la ligne séparative peut, dans la mesure où cela est nécessaire pour l'édifier, la réparer ou la reconstruire,
 emprunter le fonds voisin pour ces constructions et réparations, moyennant avis préalable et indemnité pour le dommage causé. Il peut être tenu de fournir des sûretés avant le
-commencement des travaux (art. 695 du code civil).
+commencement des travaux (art. 695 CC).
 2 En cas de contestation au sujet des sûretés, il est statué par le tribunal jugeant en procédure sommaire.
-Art. 150 Emondage d'une haie vive
+Art. 137 Emondage d'une haie vive
 Le propriétaire d'une haie vive a le droit d'emprunter le fonds voisin pour émonder sa haie, s'il ne peut le faire en restant sur son terrain, moyennant avis préalable et indemnité pour le
 dommage causé.
 
 Section 6 Dérivation et utilisation des sources
-Art. 151 Sources
+Art. 138 Sources
 1 Le propriétaire d'une source ne peut en changer le cours, lorsqu'elle fournit aux habitants d'une commune, village ou hameau l'eau qui leur est nécessaire; mais, si les habitants n'en
-ont pas acquis ou prescrit l'usage, le propriétaire peut réclamer une indemnité, laquelle est réglée par experts (art. 709 du code civil).
+ont pas acquis ou prescrit l'usage, le propriétaire peut réclamer une indemnité, laquelle est réglée par experts (art. 709 CC).
 2 Ce droit des tiers à la source est inscrit au registre foncier.
 
 Section 7 Glissements de terrain, choses sans maître et domaine public
-Art. 152 Glissements de terrain
-1 Conformément à l'article 660a du code civil, le registre foncier est compétent pour désigner les territoires en mouvement permanent.
-2 Il dresse la carte des territoires en mouvement permanent qui peut être consultée au registre foncier. Cette carte a une portée indicative et son exhaustivité n'est pas garantie.
-3 Conformément à l'article 660a, alinéa 3, du code civil, l'indication qu'un immeuble appartient à un tel territoire est mentionnée au registre foncier avec avis au propriétaire concerné,
-conformément à l'article 187 de la présente loi.
+Art. 139 Glissements de terrain
+1 Conformément à l'article 660a CC, le registre foncier est compétent pour désigner les territoires en mouvement permanent.
+2 Le service de géologie, sols et déchets dresse la carte des territoires en mouvement permanent qui peut être consultée au registre foncier. Cette carte a une portée indicative et son
+exhaustivité n'est pas garantie.
+3 Conformément à l'article 660a, alinéa 3, CC, l'indication qu'un immeuble appartient à un tel territoire est mentionnée au registre foncier avec avis au propriétaire concerné,
+conformément à l'article 169 de la présente loi.
+
 4 Tout propriétaire d'un terrain qui subit un mouvement permanent et qui apporte la preuve d'une différence substantielle entre les limites de son immeuble figurées sur le plan cadastral
-et celles existant sur le terrain, peut exiger des propriétaires des immeubles concernés par ce glissement qu'ils prêtent concours à l'établissement des nouvelles limites.
-5 Les nouvelles limites sont établies par acte authentique, assorti d'un dossier de mutation, dressés par un ingénieur géomètre officiel, conformément aux dispositions de l'article 107
+et celles existant sur le terrain peut exiger des propriétaires des immeubles concernés par ce glissement qu'ils prêtent concours à l'établissement des nouvelles limites.
+5 Les nouvelles limites sont établies par acte authentique, assorti d'un dossier de mutation, dressés par un ingénieur géomètre officiel, conformément aux dispositions de l'article 205
 de la présente loi.
 6 Les litiges relatifs à la participation des propriétaires concernés, l'établissement des limites, la répartition des frais et celle des plus et moins-values relèvent de la compétence du
 Tribunal de première instance.
-Art. 153 Alluvion
-L'alluvion profite au propriétaire riverain, à la charge, s'il y a lieu, de laisser le marchepied, conformément aux règlements (art. 659 du code civil).
-Art. 154 Relais d'une rive à l'autre
+Art. 140 Alluvion
+L'alluvion profite au propriétaire riverain, à la charge, s'il y a lieu, de laisser le marchepied, conformément aux règlements (art. 659 CC).
+Art. 141 Relais d'une rive à l'autre
 Il en est de même des relais que forme l'eau courante qui se retire insensiblement de l'une de ses rives en se portant sur l'autre; le propriétaire de la rive découverte profite du relais,
 sans que le riverain du côté opposé y puisse venir réclamer le terrain qu'il a perdu.
-Art. 155 Lac et étang
+Art. 142 Lac et étang
 1 Le propriétaire d'un lac ou d'un étang conserve toujours le terrain que l'eau couvre quand elle est à la hauteur de la décharge du lac ou de l'étang, encore que le volume de l'eau
 vienne à diminuer.
 2 Réciproquement, il n'acquiert aucun droit sur les terres riveraines que l'eau de son lac ou de son étang vient à couvrir dans des crues extraordinaires.
-Art. 156 Iles et îlots
+Art. 143 Iles et îlots
 1 Les îles, îlots et atterrissements qui se forment dans les eaux du domaine public, au sens de la loi sur les eaux, du 5 juillet 1961, font partie du domaine public cantonal.
 2 Les îles et atterrissements qui se forment dans les autres cours d'eau appartiennent aux propriétaires riverains du côté où l'île s'est formée; si l'île n'est pas formée d'un seul côté, elle
 appartient aux propriétaires riverains des deux côtés à partir de la ligne que l'on suppose tracée au milieu du cours d'eau.
-Art. 157 Nouveaux cours d'eau
+Art. 144 Nouveaux cours d'eau
 1 Si un fleuve ou une rivière forme subitement un nouveau cours en abandonnant son lit, les propriétaires des fonds nouvellement occupés prennent, à titre d'indemnité, le lit
 abandonné, chacun dans la proportion du terrain qui lui a été enlevé.
 2 Toutefois, les propriétaires riverains de l'ancien lit acquièrent le lit abandonné en payant aux propriétaires des fonds nouvellement occupés une indemnité égale à la valeur du fonds
 abandonné.
-Art. 158 Inscription au registre foncier
-1 Les droits de propriété dérivant des articles 153 à 157 de la présente loi sont inscrits au registre foncier.
+Art. 145 Inscription au registre foncier
+1 Les droits de propriété dérivant des articles 139 à 144 sont inscrits au registre foncier.
 Limites naturelles fluctuantes
 
 2 Lorsque les limites d'un immeuble par rapport au domaine public font l'objet de modifications en raison des effets naturels du lac ou d'un cours d'eau, le service de la mensuration
-officielle peut requérir l'inscription au registre foncier de la mention « limite naturelle fluctuante » pour les parcelles concernées. Les propriétaires en sont avisés par lettre recommandée.
+officielle doit requérir l'inscription au registre foncier de la mention « limite naturelle fluctuante » pour les parcelles concernées. Les propriétaires en sont avisés par lettre recommandée.
 
 Section 8 Gages immobiliers
-§ 1 Purge hypothécaire
-Art. 159 Procédure
+Sous-section 1 Purge hypothécaire
+Art. 146 Procédure
 1 Lorsqu'un immeuble est grevé au-delà de sa valeur de dettes dont l'acquéreur n'est pas tenu personnellement, ce dernier a le droit de purger avant toute poursuite les hypothèques
-inscrites, en versant aux créanciers le prix d'achat ou, en cas d'acquisition à titre gratuit, la somme à laquelle il évalue l'immeuble (art. 828 et 829 du code civil).
+inscrites, en versant aux créanciers le prix d'achat ou, en cas d'acquisition à titre gratuit, la somme à laquelle il évalue l'immeuble (art. 828 et 829 CC).
 2 A cet effet, il fait dresser par un notaire l'ordre en vue de la distribution du prix; puis il notifie aux créanciers inscrits, par acte d'huissier et 6 mois d'avance, son offre de purger les
 hypothèques inscrites; cette notification doit contenir un extrait de l'acte d'acquisition indiquant la date et la nature dudit acte, les noms, qualités et domicile de l'aliénateur, la désignation
 de l'immeuble, le prix et les charges qui en font partie, ou l'évaluation de l'immeuble; elle doit contenir, en outre, la mise en demeure de prendre connaissance, dans le délai d'un mois,
 de l'ordre dressé par le notaire et l'offre par l'acquéreur de payer aux créanciers, en conformité dudit ordre, le prix de vente ou le montant de l'évaluation.
 3 Si un créancier exige, dans le mois à compter de l'offre de purge, la vente du gage aux enchères publiques contre l'avance des frais, cette vente est ordonnée, sur requête signifiée
-
 préalablement à l'acquéreur, par le Tribunal de première instance siégeant à huis clos. Les enchères ont lieu dans le deuxième mois à compter du jour où elles ont été requises, le tout
-suivant les formes prescrites par les articles 80 à 91 de la présente loi. Le montant des frais dont le créancier doit faire l'avance est arrêté provisoirement par le tribunal et déposé au
-greffe.
+suivant les formes prescrites par les articles 214 à 225. Le montant des frais dont le créancier doit faire l'avance est arrêté provisoirement par le tribunal et déposé au greffe.
 4 Si aucun créancier ne requiert la vente dans le délai légal, le notaire procède à la distribution du prix en conformité de l'ordre qu'il a dressé.
 
-§ 2 Hypothèques légales
-Art. 160 Enumération
-1 Sont au bénéfice d'une hypothèque légale au sens de l'article 836 du code civil :
+Sous-section 2 Hypothèques légales
+Art. 147 Enumération
+1 Sont au bénéfice d'une hypothèque légale au sens de l'article 836 CC :
 a) les impôts désignés à l'article 41 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008;
 b) les droits de timbre et d'enregistrement;
 c) les droits de succession;
@@ -847,40 +913,28 @@ d) les créances résultant, au profit de l'Etat, des communes et des particulie
 9° de la loi sur les améliorations foncières, du 5 juin 1987 (art. 82),
 10° de la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979,
 11° de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997 (art. 25),
-12° de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (6) (art. 12, al. 2 à 6),
-13° (1)
+12° de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6),
+13° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (art. 25),
 14° de la loi sur la gestion des déchets, du 20 mai 1999,
 15° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003,
-16° de la loi sur l'intégration des personnes handicapées du 16 mai 2003 (art. 24);
+16° de la loi sur l'intégration des personnes handicapées, du 16 mai 2003 (art. 24);
 e) les émoluments et débours du registre foncier et du service de la mensuration officielle;
 f) les frais résultant des travaux d'office ordonnés par le géomètre cantonal.
-2 Les hypothèques prévues à l'alinéa 1, lettres a à d, du présent article prennent naissance en même temps que la créance qu'elles garantissent. Elles sont privilégiées, en concours
-avec les autres hypothèques légales de droit public, et priment tout autre gage immobilier. Les intérêts, les frais de réalisation et autres accessoires de la créance sont garantis au
-même rang que le capital.
-3 Si des hypothèques légales dépassant 1000 F naissent sans inscription au registre foncier et qu’elles ne sont pas inscrites au registre foncier dans les 4 mois à compter de l’exigibilité
-de la créance sur laquelle elles se fondent ou au plus tard dans les 2 ans à compter de la naissance de la créance, elles ne peuvent être opposées, après le délai d’inscription, aux tiers
-qui se sont fondés de bonne foi sur le registre foncier.(5)
-4 Les hypothèques prévues à l'alinéa 1, lettres e et f, du présent article prennent naissance et rang à la date de leur inscription, qui doit avoir lieu, au plus tard, 1 an après la date
-d'émission de la facture définitive par le registre foncier ou le service de la mensuration officielle. Le chef du département chargé de la surveillance administrative du registre foncier et
-du service de la mensuration officielle en requiert l'inscription au registre foncier. L'officier public, respectivement l'ingénieur géomètre officiel ayant fait l'avance des montants susvisés,
-est subrogé aux droits et obligations de l'Etat.(5)
+2 Les hypothèques prévues à l'alinéa 1, lettres a à d, prennent naissance en même temps que la créance qu'elles garantissent. Elles sont privilégiées, en concours avec les autres
+hypothèques légales de droit public, et priment tout autre gage immobilier. Les intérêts, les frais de réalisation et autres accessoires de la créance sont garantis au même rang que le
+capital.
+3 Si des hypothèques légales dépassant 1 000 F naissent sans inscription au registre foncier et qu’elles ne sont pas inscrites au registre foncier dans les 4 mois à compter de
+l’exigibilité de la créance sur laquelle elles se fondent ou au plus tard dans les 2 ans à compter de la naissance de la créance, elles ne peuvent être opposées, après le délai
+d’inscription, aux tiers qui se sont fondés de bonne foi sur le registre foncier.
+4 Les hypothèques prévues à l'alinéa 1, lettres e et f, prennent naissance et rang à la date de leur inscription, qui doit avoir lieu, au plus tard, 1 an après la date d'émission de la facture
+définitive par le registre foncier ou le service de la mensuration officielle. Les chefs des départements respectivement chargés de la surveillance administrative de l'office du registre
+foncier et du service de la mensuration officielle, chacun dans son domaine de compétence, en requièrent l'inscription au registre foncier. L'officier public, respectivement l'ingénieur
+géomètre officiel ayant fait l'avance des montants susvisés, est subrogé aux droits et obligations de l'Etat.
 5 Les hypothèques légales grèvent l'immeuble à raison duquel la créance existe. En cas de pluralité d'immeubles à raison desquels la créance existe, le gage peut être collectif, pour
-autant que les immeubles grevés appartiennent au même propriétaire ou à des codébiteurs solidaires.(5)
+autant que les immeubles grevés appartiennent au même propriétaire ou à des codébiteurs solidaires.
 
-§ 3 Lettre de rente et cédule hypothécaire
-Art. 161 Expertise
-1 Les immeubles que leurs propriétaires veulent grever de lettres de rente doivent être estimés par une commission de 3 experts désignés, dans chaque cas, sur requête de l'intéressé,
-par le Tribunal de première instance, siégeant à huis clos (art. 843, 848 et 849 du code civil).
-2 Le tribunal statue sur les cas de récusation, fixe l'émolument dû aux experts et ordonne, s'il y a lieu, que le requérant en fasse l'avance.
-3 Le rapport des experts est déposé au greffe.
-Art. 162 Validité de l'expertise
-L'estimation est valable pour une année; si la lettre de rente n'est pas constituée dans ce délai, les immeubles doivent être estimés à nouveau.
-Art. 163 Dénonciation et remboursement
-Le créancier ne peut dénoncer en vue de remboursement une cédule hypothécaire et le débiteur n'en peut effectuer le remboursement, pour son échéance ou pour une date
-postérieure, que moyennant un avertissement donné au moins 6 mois d'avance et par écrit.
-
-§ 4 Assurance immobilière
-Art. 164 Droit du créancier gagiste
+Sous-section 3 Assurance immobilière
+Art. 148 Droit du créancier gagiste
 1 En aucun cas et nonobstant toute stipulation contraire, la résolution ou la résiliation même partielle de l'assurance ne peuvent être opposées aux titulaires de gages sur l'immeuble
 comportant le bâtiment assuré.
 Subrogation de l'assureur
@@ -889,35 +943,35 @@ Subrogation de l'assureur
 remboursement immédiat.
 
 Section 9 Gage mobilier
-Art. 165 Engagement du bétail
-1 Pour l'engagement du bétail, le canton forme un seul arrondissement (art. 885 du code civil).
+Art. 149 Engagement du bétail
+1 Pour l'engagement du bétail, le canton forme un seul arrondissement (art. 885 CC).
 2 Le registre est tenu par l'office des poursuites.
 
-Chapitre V Registre foncier et service de la mensuration officielle
+Chapitre II Registre foncier et service de la mensuration officielle
 Section 1 Registre foncier
 Sous-section 1 Dispositions générales
-Art. 166 Arrondissement
-Le territoire du canton de Genève forme un seul arrondissement du registre foncier (art. 953 à 957 du code civil).
-Art. 167 Organisation du registre foncier
-1 Le Conseil d'Etat désigne le département responsable de la gestion administrative du registre foncier et de sa surveillance administrative au sens de l'article 102 de l'ordonnance sur
-le registre foncier.
-2 Il arrête l'organisation du registre foncier et désigne les personnes autorisées à signer individuellement les extraits des registres, les décisions officielles, ainsi qu'à dresser les actes
-visant l'adaptation conventionnelle d'anciens droits dans la procédure d'introduction du registre foncier fédéral.
-3 Il nomme le conservateur.
-Art. 168 Structure du registre foncier
+Art. 150 Arrondissement
+Le territoire du canton de Genève forme un seul arrondissement du registre foncier (art. 953 CC).
+Art. 151 Organisation du registre foncier
+1 Le département chargé de l'office du registre foncier exerce la surveillance administrative sur ledit office.
+2 Le Conseil d'Etat arrête l'organisation de l'office du registre foncier et désigne les personnes autorisées à signer individuellement les extraits des registres, les décisions et attestations
+officielles, ainsi qu'à dresser les actes visant l'adaptation conventionnelle d'anciens droits dans la procédure d'introduction du registre foncier fédéral.
+3 Le Conseil d'Etat nomme le conservateur.
+Art. 152 Surveillance
+La chambre de surveillance de la Cour de justice instituée par la loi sur l'organisation judiciaire, du 26 septembre 2010, exerce la surveillance judiciaire. A ce titre elle statue sur les
+recours visés à l'article 956a CC; les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables.
+Art. 153 Structure du registre foncier
 Le registre foncier est établi par commune, sur la base de la numérotation parcellaire cadastrale.
-Art. 169 Tenue du registre foncier
-1 Le registre foncier est tenu dans des registres reliés, sur des fiches mobiles ou sur un support informatique admis par le droit fédéral.
-2 Le Conseil d'Etat arrête les règles de gestion de la documentation qui, selon les prescriptions fédérales, peuvent ou doivent être établies par le canton.
-Art. 170 Registres cantonaux
-
+Art. 154 Tenue du registre foncier
+1 Le registre foncier est tenu au moyen de l'informatique.
+2 Le Conseil d'Etat détermine les modalités de tenue et de gestion du registre foncier et arrête les prescriptions applicables aux registres accessoires. Il est habilité à faire usage de
+toutes les facultés réservées aux cantons par le droit fédéral.
+Art. 155 Registres cantonaux
 Les règles applicables à la tenue du registre foncier fédéral sont valables, par analogie, pour les registres du type cantonal.
-Art. 171 Publicité du registre foncier
-1 Conformément à l'article 970 du code civil, chacun a le droit d'apprendre qui est inscrit comme propriétaire d'un immeuble au registre foncier.
-2 En outre, celui qui justifie de son intérêt a le droit de consulter le registre foncier ou de s'en faire délivrer des extraits. Le conservateur détermine quels sont les renseignements qui
-peuvent être communiqués en fonction de l'intérêt invoqué.
-Art. 171A(2) Publication des transactions immobilières
-1 Les acquisitions de propriété immobilière sont publiées dans un délai approprié.
+Art. 156 Accès en ligne
+Le Conseil d'Etat détermine les modalités d'accès, en ligne, aux données du registre foncier. Il est habilité à faire usage de toutes les facultés réservées aux cantons par le droit fédéral.
+Art. 157 Publication des transactions immobilières
+1 Les acquisitions de propriété immobilière sont publiées, dans la Feuille d'avis officielle et sur le site Internet de l'office du registre foncier, dans un délai approprié.
 2 La publication porte sur :
 a) le numéro de l’immeuble, sa surface, sa nature et son lieu de situation ainsi que sur la nature des bâtiments mentionnés dans l’état descriptif;
 b) les noms et le domicile ou le siège des personnes morales qui aliènent la propriété et de celles qui l’acquièrent;
@@ -929,89 +983,64 @@ sans autres informations sur leur contenu.
 3 En cas de transfert de propriété entre époux, entre partenaires enregistrés ou entre parents en ligne directe ascendante ou descendante, de partage successoral, d’avancement
 d’hoirie, de contrat de mariage ou de liquidation de régime, la contre-prestation n’est pas publiée.
 4 Les requérants fournissent au registre foncier toutes les informations nécessaires à la publication des transactions immobilières.
-Art. 172 Réquisition pour le registre foncier
-1 Les notaires du canton peuvent requérir l'inscription des actes reçus par eux (art. 963, al. 3, du code civil).
+Art. 158 Réquisitions et actes authentiques
+1 Les notaires du canton peuvent requérir l'inscription des actes reçus par eux (art. 963, al. 3, CC).
 2 Les dispositions du droit fédéral demeurant réservées, le Conseil d'Etat arrête les normes fixant le contenu et la présentation des réquisitions donnant lieu à une inscription au registre
 foncier.
 3 Seules les requêtes figurant sur la réquisition sont exécutées au registre foncier.
+4 Les actes authentiques relatifs aux droits réels sur les immeubles sis dans le canton ne peuvent être instrumentés que par un notaire du canton.
+Art. 159 Communications et transactions électroniques
+1 L'office du registre foncier est autorisé à communiquer et à conduire des transactions par voie électronique. Le Conseil d'Etat règle les modalités de communication et de transaction.
+A cet effet, il est habilité à faire usage de toutes les facultés réservées aux cantons par le droit fédéral.
+2 Les notaires du canton sont autorisés à établir des expéditions électroniques des actes qu'ils instrumentent. Ils sont par ailleurs habilités à légaliser des signatures et à authentifier des
+copies de manière électronique.
 
 Sous-section 2 Introduction du feuillet fédéral
-Art. 173 Epuration des droits
+Art. 160 Epuration des droits
 1 L'opération d'introduction du feuillet fédéral est précédée d'une épuration des droits inscrits dans le registre foncier cantonal.
 2 Chaque droit est examiné et réinscrit d'office :
 a) s'il est compatible avec le droit civil;
 b) s'il n'est pas impossible à exercer par suite d'une modification de l'état des lieux;
 c) s'il n'est pas éteint par suite de l'échéance du terme convenu ou du décès du titulaire d'un droit viager;
-d) s'il n'a pas perdu tout intérêt par suite de division du bien-fonds sans application des articles 743 et 744 du code civil;
+d) s'il n'a pas perdu tout intérêt par suite de division du bien-fonds en application de l'article 743 CC;
 e) s'il ne fait pas double emploi avec un autre droit inscrit.
-Art. 174 Enquête publique
+Art. 161 Enquête publique
 1 Lorsque la procédure d'épuration est terminée, le conservateur reporte au registre foncier les droits admis à la réinscription, laquelle est soumise à une procédure d'enquête publique.
 2 Les propriétaires, créanciers et titulaires de droits réels et personnels sont invités, par un avis qui leur est adressé personnellement, à examiner si leurs droits sont réinscrits de
 manière exacte et complète et à présenter leurs réclamations éventuelles par écrit dans un délai de 30 jours.
 3 L'enquête publique fait en outre l'objet d'une publication dans la Feuille d'avis officielle.
 4 Faute de réclamation, les intéressés sont réputés avoir accepté les nouvelles inscriptions.
-5 La réinscription n'entre définitivement en vigueur qu'au terme de la procédure de réclamation prévue à l'article 177.
-Art. 175 Anciens droits
+5 La réinscription n'entre définitivement en vigueur qu'au terme de la procédure de réclamation prévue à l'article 164.
+Art. 162 Anciens droits
 1 Les droits réels nés sous l'empire de l'ancien droit cantonal et incompatibles avec le droit fédéral sont mentionnés au nouveau feuillet à moins que les intéressés n'adoptent durant le
 délai de réclamation et par convention écrite une forme juridique conforme au code civil.
 2 Conformément à l'article 44, alinéa 2, du titre final du code civil, le conservateur impartit un délai d'un an à tous les intéressés pour requérir l'inscription des droits réels qui ne l'ont
 jamais été; à défaut d'inscription dans le délai fixé, ces droits sont définitivement abolis, sous réserve de litispendance, au sens de l'alinéa 4 du présent article.
 3 Cette sommation est publiée à 3 reprises dans la Feuille d'avis officielle et affichée au pilier public de la commune intéressée.
 4 Les contestations qui peuvent surgir entre intéressés au sujet des anciens droits sont de la compétence du Tribunal de première instance.
-Art. 176 Copropriété divise de l'ancien droit
+Art. 163 Copropriété divise de l'ancien droit
 1 Les anciens droits genevois de copropriété sont adaptés au droit civil fédéral par acte authentique dressé par le conservateur ou un agent autorisé du registre foncier, dans le cadre
 de la procédure d'introduction du registre foncier fédéral.
 2 Si l'accord des propriétaires fait défaut, les anciens droits genevois de copropriété sont mentionnés au registre foncier conformément à l'article 45 du titre final du code civil.
-Art. 177 Réclamation
+
+Art. 164 Réclamation
 1 Après l'enquête, le conservateur instruit chaque réclamation, au besoin contradictoirement avec les tiers, et statue en notifiant sa décision à chaque intéressé.
-2 Cette décision est susceptible de recours auprès de la chambre de surveillance de la Cour de justice dans un délai de 30 jours. (3)
-Art. 178 Mise en vigueur
+2 Cette décision est susceptible de recours auprès de la chambre de surveillance de la Cour de justice dans un délai de 30 jours.
+Art. 165 Mise en vigueur
 1 A l'expiration du délai de recours, le conservateur adresse un rapport au Conseil d'Etat qui procède, par voie d'arrêté, à la clôture des anciens documents et à la mise en vigueur des
 nouveaux.
 2 Cet arrêté est publié dans la Feuille d'avis officielle.
 3 En cas de recours portant sur des droits déterminés, le Conseil d'Etat peut néanmoins mettre en vigueur les nouveaux registres. Les droits litigieux sont dans ce cas inscrits par le
 conservateur à titre provisoire, jusqu'à décision définitive et exécutoire. Lors de l'inscription définitive, ces droits prennent le rang que leur assignait l'inscription d'origine.
 
-Sous-section 3 Registre foncier informatisé
-Art. 179 Introduction
-1 Le conservateur peut transcrire sur système informatique les données concernant le grand livre, le journal, l'état descriptif de l'immeuble et les registres accessoires, par catégories de
-droits pour tout ou partie du canton. Ces informations sont mises en service par arrêté du Conseil d'Etat, publié dans la Feuille d'avis officielle.
-2 Le Conseil d'Etat arrête les normes de procédure de consultation et d'accès au registre foncier informatisé par connexion informatique.
-Art. 180 Réquisitions établies sur ordinateur
-1 Les réquisitions peuvent être établies par introduction directe des données au moyen du système informatique du registre foncier.
-2 Le conservateur édicte des directives sur le contenu et la forme de ces réquisitions, et les modalités de leur saisie.
-3 Les données d'une réquisition informatisée, introduites dans le système informatique du registre foncier, mais non encore immatriculées au journal, ne sont accessibles qu'à l'auteur
-de la réquisition.
-4 L'immatriculation au journal d'une réquisition informatisée ne peut avoir lieu que lors de la présentation à l'office du document imprimé, daté et signé par le requérant, reproduisant
-exactement les données introduites dans le système informatique du registre foncier.
-Art. 181 Accès direct aux données par connexion informatique
-1 Les notaires et les ingénieurs géomètres officiels exerçant leur activité dans le canton de Genève ont droit à l'accès direct aux données informatisées du registre foncier,
-indispensables à l'accomplissement des tâches de leur fonction. Il en va de même pour les administrations et établissements de droit public fédéraux, cantonaux et communaux pour
-l'exercice de leurs attributions.
-2 Le conservateur peut autoriser des personnes et établissements de droit privé justifiant d'un intérêt, au sens de l'article 970 du code civil, à accéder directement aux données
-informatisées du registre foncier, dans la stricte mesure nécessaire à la satisfaction de cet intérêt. Cet accès ne s'étend pas aux gages immobiliers, sauf accord du propriétaire de
-l'immeuble concerné.
-3 Le conservateur peut autoriser, en fixant des normes y relatives, l'accès direct du public aux informations de la base de données du registre foncier ayant fait l'objet d'une publication.
-Art. 182 Délégation de compétences en matière d'extraits
-
-1 Les communes sont autorisées à fournir au public, pour leur territoire, des données informatisées du registre foncier concernant la propriété, les servitudes foncières, la contenance et
-les limites des immeubles.
-2 Les informations fournies par les communes sont dépourvues de la foi publique attachée au registre foncier; cette indication doit figurer explicitement sur les documents.
-3 Le conservateur est l'autorité de surveillance des administrations municipales pour l'exercice de cette activité.
-Art. 183 Rediffusion des données informatisées
-1 La rediffusion à des tiers de documents de quelque nature que ce soit, comportant des informations obtenues par accès direct à la base de données du registre foncier, doit faire
-l'objet d'une autorisation délivrée par le conservateur.
-2 Le Conseil d'Etat arrête les conditions et la procédure d'obtention de l'autorisation prévue à l'alinéa 1 du présent article.
-
-Sous-section 4 Dispositions spéciales
-Art. 184 Epuration des droits en dehors de l'introduction du registre foncier fédéral
-1 Le Conseil d'Etat est l'autorité compétente pour ordonner l'épuration des droits réels inscrits au feuillet fédéral pour une commune ou fraction de commune, en cas de nouvelle
-mensuration.
-2 Il en va de même si le feuillet est surchargé de droits impossibles à exercer ou ayant perdu tout intérêt. La décision est prise sur préavis du conservateur.
-3 L'opération est effectuée conformément aux articles 173 à 178 de la présente loi.
-Art. 185 Réunion parcellaire volontaire
-1 Les mutations consécutives à une réunion parcellaire volontaire, au sens de la loi fédérale sur l'agriculture, du 3 octobre 1951, et aux améliorations de limites, au sens de l'article 57
-de la loi fédérale sur le droit foncier rural, du 4 octobre 1991, sont inscrites au registre foncier sans suite de frais, sur la base d'un acte authentique, dressé par un ingénieur géomètre
+Sous-section 3 Dispositions spéciales
+Art. 166 Epuration des droits en dehors de l'introduction du registre foncier fédéral
+1 L’épuration d’un grand nombre de servitudes, d’annotations ou de mentions qui sont devenues caduques en tout ou en grande partie ou dont la situation est devenue incertaine (art.
+976c CC) est ordonnée par le Conseil d'Etat à la demande de l'office du registre foncier.
+2 Le Conseil d'Etat règle les modalités et la procédure.
+Art. 167 Réunion parcellaire volontaire
+1 Les mutations consécutives à une réunion parcellaire volontaire, au sens de la loi fédérale sur l'agriculture, du 29 avril 1998, et aux améliorations de limites, au sens de l'article 57 de
+la loi fédérale sur le droit foncier rural, du 4 octobre 1991, sont inscrites au registre foncier sans suite de frais, sur la base d'un acte authentique, dressé par un ingénieur géomètre
 officiel, accompagné d'un dossier de mutation et d'une réquisition d'inscription.
 2 Le dossier de mutation comprend :
 a) le plan de l'état parcellaire avant l'opération;
@@ -1020,22 +1049,22 @@ c) le dossier des droits réels restreints, personnels annotés et des mentions 
 d) le tableau des estimations ancien état, nouvel état et des soultes;
 e) le tableau de répartition des frais;
 f) le dossier technique cadastral.
-Art. 186 Rectification judiciaire
-1 Le Tribunal de première instance est la juridiction compétente pour statuer sur les actions en libération judiciaire en matière de servitudes (art. 736 du code civil), en réinscription de
-droits radiés (art. 975 et 976 du code civil) et en rectification d'inscriptions inexactes (art. 977 du code civil).
-Procédure
-
-2 Le tribunal est saisi par requête écrite motivée émanant soit de l'un des intéressés (art. 736, 975, 976 et 977 du code civil), soit du conservateur du registre foncier (art. 977 du code
-civil).
-Art. 187 Avis aux propriétaires
+Art. 168 Rectifications et mesures judiciaires
+1 Le Tribunal de première instance est la juridiction compétente pour statuer sur les actions en libération judiciaire en matière de servitudes (art. 736 CC), en constatation de droit (art.
+976b CC) et en rectification du registre foncier (art. 975 et 977 CC).
+2 Les dispositions du code de procédure civile, du 19 décembre 2008, sont applicables (art. 29, al. 1, lettre a, CPC), à l'exception des cas de rectification judiciaire découlant de l'article
+977 CC, qui sont soumis à la loi sur la procédure administrative, du 12septembre 1985.
+3 Le Tribunal de première instance est la juridiction compétente pour la nomination d’un représentant au sens des articles 666a, 666b, 781a, 823 CC. Il statue en tant que juridiction
+gracieuse et applique les règles de la procédure sommaire du code de procédure civile, du 19 décembre 2008 (art. 29, al. 4, CPC).
+Art. 169 Avis aux propriétaires
 1 Lors de l'inscription de mentions, le conservateur en informe les propriétaires par avis personnel.
 2 Toutefois, lorsqu'une réquisition d'inscription d'une mention affecte une pluralité d'immeubles appartenant à des propriétaires différents, le conservateur peut informer ces derniers par
 publication dans la Feuille d'avis officielle et par affichage au pilier public de la commune de situation des immeubles.
 
 Section 2 Service de la mensuration officielle
 Sous-section 1 Dispositions générales
-Art. 188 Eléments de la mensuration officielle
-1 Outre les éléments énoncés à l'article 5 de l'ordonnance sur la mensuration officielle, du 18 novembre 1992, la mensuration officielle genevoise comprend :
+Art. 170 Eléments de la mensuration officielle
+1 Outre les éléments énoncés à l'article 5 de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, la mensuration officielle genevoise comprend :
 a) le plan d'ensemble;
 b) le plan de ville;
 c) le plan des adresses;
@@ -1043,10 +1072,10 @@ d) d'autres données de base nécessaires à la gestion du territoire.
 2 Le plan d'ensemble est un plan topographique d'échelle moyenne établi uniformément pour tout le territoire.
 3 Le plan de ville est un plan qui présente les voies de communication, les dénominations, les bâtiments publics et privés, les parcs et les places.
 4 Le plan des adresses est un plan de référence pour la nomenclature des artères et la numérotation municipale.
-Art. 189 Organisation du service de la mensuration officielle
+Art. 171 Organisation du service de la mensuration officielle
 1 Le Conseil d'Etat désigne le département responsable de la gestion administrative du service de la mensuration officielle.
 2 Il arrête son organisation et les dispositions d'exécution relatives à ses attributions. Il en nomme le directeur ainsi que le géomètre cantonal.
-Art. 190 Service de la mensuration officielle
+Art. 172 Service de la mensuration officielle
 1 Le service de la mensuration officielle (ci-après : service de la mensuration) est responsable de :
 a) l'établissement et la mise à jour des points fixes de la mensuration officielle;
 b) l'établissement et la mise à jour de l'abornement et de la mensuration officielle, dans le cadre de la législation fédérale ou cantonale;
@@ -1057,39 +1086,39 @@ f) l'établissement et la mise à jour du plan des adresses;
 g) l'élaboration des directives techniques d'exécution;
 h) l'exécution d'autres tâches qui lui incombent en vertu de la législation fédérale ou cantonale.
 2 Le service de la mensuration peut mandater des spécialistes en mensuration pour l'exécution de tout ou partie des tâches qui lui incombent.
-Art. 191 Géomètre cantonal
+Art. 173 Géomètre cantonal
 1 Le géomètre cantonal assure la direction technique du service de la mensuration.
 Réclamations
 
 2 Il statue sur les réclamations formulées lors des enquêtes publiques portant sur les premiers relevés et sur les renouvellements de mensuration, de même qu'en cas d'opérations
 effectuées d'office par les ingénieurs géomètres officiels.
-Art. 192 Ingénieurs géomètres officiels
-1 Les ingénieurs géomètres officiels sont porteurs du brevet fédéral, au sens de l'ordonnance concernant les ingénieurs géomètres, du 21 mai 2008.
-2 Ils sont seuls habilités à exécuter les tâches prévues à l'article 44, alinéa 2, de l'ordonnance sur la mensuration officielle, du 18 novembre 1992.
+Art. 174 Ingénieurs géomètres officiels
+1 Les ingénieurs géomètres officiels sont porteurs du brevet fédéral, au sens de l'ordonnance fédérale concernant les ingénieurs géomètres, du 21 mai 2008.
+2 Ils sont seuls habilités à exécuter les tâches prévues à l'article 44, alinéa 2, de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992.
 
 Sous-section 2 Points fixes
-Art. 193 Obligations
+Art. 175 Obligations
 1 Chacun est tenu de tolérer l'établissement de points fixes de mensuration sur son fonds.
 2 Les frais de rétablissement de points fixes enlevés, déplacés ou endommagés par le fait du propriétaire ou de ses auxiliaires ou ayants droit sont à la charge du propriétaire.
 3 Les points fixes enlevés, déplacés ou endommagés sis sur les immeubles du patrimoine administratif de l'Etat ou des communes sont rétablis aux frais de ces derniers.
 
 Sous-section 3 Abornement
-Art. 194 Définition de l'abornement
+Art. 176 Définition de l'abornement
 L'abornement consiste en la détermination et la matérialisation des limites. Il concerne :
 a) les biens-fonds;
 b) les droits distincts et permanents immatriculés comme immeubles au registre foncier, dans la mesure où ils sont localisables;
-c) les limites territoriales nationales, cantonales et communales.
 
-Art. 195 Détermination de limites
+c) les limites territoriales nationales, cantonales et communales.
+Art. 177 Détermination de limites
 1 Les ingénieurs géomètres officiels procèdent en vue de l'abornement à la détermination des limites :
 a) d'office avant un premier relevé;
 b) si nécessaire avant un renouvellement;
 c) obligatoirement lors d'une mutation aux limites;
-d) ensuite d'une mutation de projet, au sens de l'article 209 de la présente loi.
+d) ensuite d'une mutation de projet, au sens de l'article 191.
 2 L'action civile est réservée.
-Art. 196 Respect des limites cantonales et communales
+Art. 178 Respect des limites cantonales et communales
 Les limites des biens-fonds doivent coïncider avec celles du canton et celles des communes.
-Art. 197 Amélioration de limites
+Art. 179 Amélioration de limites
 1 Dans le cadre de l'abornement précédant un premier relevé ou un renouvellement, l'ingénieur géomètre officiel peut procéder à des améliorations de limites qui sont :
 a) les modifications de limites prévues par la législation sur les améliorations foncières et sur l'aménagement du territoire, ainsi que celles consécutives à des réunions parcellaires
 volontaires, au sens de la présente loi;
@@ -1097,11 +1126,11 @@ b) les modifications de limites destinées à adapter celles-ci à l'état des l
 c) les réunions de biens-fonds contigus, appartenant au même propriétaire.
 2 L'ingénieur géomètre officiel invite par écrit les propriétaires qui veulent procéder à des améliorations de limites à s'annoncer au début des travaux; il peut également leur proposer
 d'effectuer de telles opérations en cours de travaux.
-Art. 198 Prescriptions de forme
+Art. 180 Prescriptions de forme
 Sauf disposition légale contraire, l'amélioration de limites ne peut être effectuée qu'avec le consentement de tous les intéressés, lequel est assujetti aux exigences de forme suivantes :
 a) la forme écrite pour la réunion de biens-fonds appartenant au même propriétaire;
 b) la forme authentique dans les autres cas.
-Art. 199 Régularisation de limites
+Art. 181 Régularisation de limites
 1 Sont des régularisations les modifications de limites de peu d'importance, effectuées dans la marge de tolérance de la mensuration d'origine.
 2 L'ingénieur géomètre officiel procède d'office aux régularisations de limites.
 3 Si la régularisation de limites a lieu en dehors d'une procédure de premier relevé ou de renouvellement et qu'elle entraîne une modification de l'état descriptif des immeubles
@@ -1110,31 +1139,31 @@ concernés, les propriétaires en sont avisés par écrit. Toute réclamation do
 qu'il notifie aux intéressés.
 
 Sous-section 4 Premier relevé – Renouvellement
-Art. 200 Cas d'application
-1 Un premier relevé, selon l'article 18, chiffre 1, de l'ordonnance sur la mensuration officielle, du 18 novembre 1992, doit avoir lieu pour remplacer les plans et états descriptifs du
-cadastre cantonal, en vue de l'introduction du registre foncier fédéral.
-2 Un renouvellement, selon l'article 18, chiffre 2, de l'ordonnance sur la mensuration officielle, du 18 novembre 1992, est nécessaire :
+Art. 182 Cas d'application
+1 Un premier relevé, selon l'article 18, chiffre 1, de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, doit avoir lieu pour remplacer les plans et états descriptifs
+du cadastre cantonal, en vue de l'introduction du registre foncier fédéral.
+2 Un renouvellement, selon l'article 18, chiffre 2, de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, est nécessaire :
 a) si la qualité des données est devenue insuffisante pour satisfaire les besoins des usagers;
 b) pour constituer, mettre à jour et compléter les données relatives à la gestion du territoire.
-Art. 201 Mensuration simplifiée
+Art. 183 Mensuration simplifiée
 Une mensuration simplifiée peut être effectuée dans les périmètres qui ne sont pas destinés à la construction. Cette mensuration simplifiée comprend au moins :
 a) la révision générale des points fixes;
 b) la détermination des limites et des éléments devant figurer sur le plan du registre foncier, par une méthode simplifiée, le cas échéant sans opérations sur le terrain;
 c) la révision de l'état descriptif.
-Art. 202 Mise en service technique (caractère provisoire)
+Art. 184 Mise en service technique (caractère provisoire)
 1 Dès qu'il a procédé au contrôle technique du nouveau plan du registre foncier, le service de la mensuration met en service, à titre provisoire, les documents de la nouvelle
-mensuration, lesquels font foi jusqu'à l'aboutissement de la procédure de mise en vigueur prévue aux articles 203 et suivants de la présente loi.
+mensuration, lesquels font foi jusqu'à l'aboutissement de la procédure de mise en vigueur prévue aux articles 185 et suivants.
 2 Cette mise en service technique fait l'objet, à titre d'information, d'une publication dans la Feuille d'avis officielle, laquelle n'ouvre pas de voie de recours.
 3 La mise en service est mentionnée sur les plans, les extraits de plans et dans l'état descriptif; les anciens documents sont archivés.
-Art. 203 Enquête publique
+Art. 185 Enquête publique
 1 Le premier relevé est soumis, par le service de la mensuration, à une enquête publique de 30 jours.
 2 Un renouvellement de la couche d'information « biens-fonds » doit également être soumis à une enquête publique de 30 jours.
-Art. 204 Avis aux propriétaires
+Art. 186 Avis aux propriétaires
 1 L'ouverture de l'enquête publique est annoncée par publication dans la Feuille d'avis officielle. En outre, les propriétaires de biens-fonds et les titulaires de droits distincts et
 permanents immatriculés, sis dans le périmètre concerné, en sont avisés par courrier personnel.
 2 Les personnes dont les adresses exactes n'ont pu être obtenues auprès du registre foncier ou qui n'ont pas de domicile en Suisse sont réputées avisées par la publication faite dans
 la Feuille d'avis officielle.
-Art. 205 Objet de l'enquête
+Art. 187 Objet de l'enquête
 L'enquête porte sur :
 a) la conformité de la délimitation nouvelle avec les anciennes limites;
 b) la conformité des limites modifiées avec les conventions passées;
@@ -1142,7 +1171,7 @@ c) les régularisations de limites effectuées d'office par l'ingénieur géomè
 d) l'abornement;
 e) le rétablissement des limites du domaine public, en particulier celui des eaux;
 f) l'état descriptif.
-Art. 206 Réclamations
+Art. 188 Réclamations
 1 Les propriétaires de biens-fonds et les titulaires de droits distincts et permanents immatriculés peuvent former une réclamation écrite et motivée, adressée au géomètre cantonal,
 durant le délai de l'enquête publique.
 2 Sont irrecevables :
@@ -1151,21 +1180,21 @@ b) les réclamations portant sur des opérations qui ne sont pas l'objet de l'en
 3 A l'expiration du délai d'enquête, le géomètre cantonal instruit chaque réclamation, au besoin en faisant intervenir des tiers et en faisant procéder à des expertises; il rend une décision
 motivée, par pli recommandé qu'il notifie aux intéressés.
 4 Les procédures judiciaires sont réservées.
-Art. 207 Mise en vigueur
+Art. 189 Mise en vigueur
 1 Lorsque la procédure est terminée, les limites nouvellement déterminées et abornées sont définitives.
 2 Le Conseil d'Etat décide de la mise en vigueur des nouveaux documents, laquelle fait l'objet d'une publication dans la Feuille d'avis officielle.
 3 Le Conseil d'Etat peut décider la mise en vigueur partielle des nouveaux documents, les cas litigieux demeurant réservés.
 
 Sous-section 5 Foi publique
-Art. 208 Mensuration informatisée
-1 Les effets de l'inscription définis aux articles 971 à 974 du code civil s'appliquent également aux plans et extraits de plans établis par le service de la mensuration ou par un ingénieur
-géomètre officiel conformément aux articles 950 et 970 du code civil et 37 de l'ordonnance sur la mensuration officielle, du 18 novembre 1992, à partir des données de la mensuration
-enregistrée en base de données cadastrales informatique.
-2 Le plan du registre foncier au sens de l'article 950 du code civil est établi à partir de la base de données informatique existante.
+Art. 190 Mensuration informatisée
+1 Les effets de l'inscription définis aux articles 971 à 974 CC s'appliquent également aux plans et extraits de plans établis par le service de la mensuration ou par un ingénieur géomètre
+officiel conformément aux articles 950 et 970 CC et 37 de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, à partir des données de la mensuration enregistrée
+en base de données cadastrales informatique.
+2 Le plan du registre foncier au sens de l'article 950 CC est établi à partir de la base de données informatique existante.
 
 Sous-section 6 Mise à jour
-Art. 209 Tableau de mutation
 
+Art. 191 Tableau de mutation
 1 Les modifications de limites de biens-fonds ou de droits distincts et permanents figurés sur le plan du registre foncier ne peuvent être opérées que sur la base d'un dossier de
 mutation établi par un ingénieur géomètre officiel.
 2 Sauf dans les cas prévus par les instructions fédérales, la matérialisation des points limites doit avoir eu lieu au plus tard au moment de l'enregistrement de la mutation au service de
@@ -1174,55 +1203,55 @@ la mensuration.
 techniques du service de la mensuration.
 4 Lorsque la matérialisation ne peut avoir lieu avant l'enregistrement de la mutation au service de la mensuration, l'ingénieur géomètre officiel signale le fait et procède d'office à cette
 matérialisation dès que possible.
-Art. 210 Cas particuliers
+Art. 192 Cas particuliers
 1 L'ingénieur géomètre officiel peut établir un dossier de mutation sans matérialisation préalable de l'abornement, le cas échéant sans levé préalable :
 a) si les lieux sont inaccessibles pour effectuer ces opérations et s'il n'est pas possible d'enlever ces obstacles sans causer des dégâts importants;
 b) si des morcellements importants sont effectués en relation avec des constructions ou des équipements dont la réalisation est imminente.
 2 Lorsque les obstacles ont disparu ou que les constructions ou les équipements ont été réalisés, l'ingénieur géomètre officiel procède d'office à l'abornement et au levé.
 3 Le règlement d'exécution de la présente loi et les directives du service de la mensuration précisent les conditions techniques et financières d'exécution et d'inscription au registre
 foncier de telles mutations.
-Art. 211 Construction débordant une limite
+Art. 193 Construction débordant une limite
 1 Au cas où une construction, prévue en limite de parcelles, déborde la limite de parcelles, l'ingénieur géomètre officiel peut, lorsque ce débordement est de peu d'importance, procéder
 d'office aux régularisations de limites.
 2 A cette fin, il doit préalablement soumettre pour accord un projet de tableau de mutation aux propriétaires concernés. Dans la mesure du possible, la rectification de limites est établie
 de manière à ce que les surfaces restent identiques.
 3 Au cas où l'accord de l'ensemble des propriétaires concernés n'est pas acquis, le projet de mutation est soumis au géomètre cantonal pour approbation éventuelle. Sa décision est
 communiquée par courrier recommandé aux propriétaires concernés.
-Art. 212 Obligation de mise à jour
+Art. 194 Obligation de mise à jour
 1 Le propriétaire est tenu de faire mettre à jour à ses frais, par un ingénieur géomètre officiel ou toute autre personne autorisée, le plan du registre foncier après toute modification de
 l'état des lieux de sa parcelle.
 2 En cas de refus ou si le propriétaire n'obtempère pas après une sommation du géomètre cantonal, ce dernier fait procéder d'office à la mise à jour. Les frais sont garantis par une
-hypothèque légale au sens de l'article 160 de la présente loi.
-Art. 213 Rectifications
+hypothèque légale au sens de l'article 147.
+Art. 195 Rectifications
 Quiconque constate une erreur dans les documents de la mensuration officielle en informe d'office le service de la mensuration.
-Art. 214 Limites
+Art. 196 Limites
 1 Lorsque la rectification porte sur la limite d'un bien-fonds ou d'un droit distinct et permanent immatriculé, le géomètre cantonal ne peut y procéder sans le consentement des
 intéressés.
 2 A défaut de consentement, l'Etat est autorisé à ouvrir une action en rectification auprès du Tribunal de première instance.
-Art. 215 Responsabilité
-La responsabilité des ingénieurs géomètres officiels ainsi que de toute autre personne autorisée conformément à l'article 212 de la présente loi se prescrit par 10 ans dès
-l'enregistrement du dossier de mutation au service de la mensuration.
+Art. 197 Responsabilité
+La responsabilité des ingénieurs géomètres officiels ainsi que de toute autre personne autorisée conformément à l'article 194 se prescrit par 10 ans dès l'enregistrement du dossier de
+mutation au service de la mensuration.
 
 Sous-section 7 Extraits du catalogue des données
-Art. 216 Etat descriptif et plan du registre foncier
-1 Le fichier de l'état descriptif ainsi que le plan du registre foncier sont conservés par le service de la mensuration comme partie intégrante du registre foncier (titre final du code civil,
-art. 38).
+Art. 198 Etat descriptif et plan du registre foncier
+1 Le fichier de l'état descriptif ainsi que le plan du registre foncier sont conservés par le service de la mensuration comme partie intégrante du registre foncier (art. 38, titre final du code
+civil).
 2 Les surfaces mentionnées sur l'état descriptif ont une valeur indicative liée à la précision des mesures et peuvent être modifiées d'office lors de toute nouvelle mensuration de
 l'immeuble ou lors de l'application d'une transformation mathématique.
 3 Les éléments du plan du registre foncier et du fichier des états descriptifs laissés par le droit fédéral à la compétence des cantons sont déterminés par le règlement d'exécution de la
 loi et les directives techniques du service de la mensuration.
-Art. 217 Publicité
-a) consultation
+Art. 199 Publicité
+Consultation
 
 1 Toute personne a le droit de consulter les données et documents de la mensuration officielle au service de la mensuration, auprès d'un ingénieur géomètre officiel ou auprès de toute
 administration autorisée par le Conseil d'Etat et peut en demander des extraits.
-b) accès direct aux données par connexion informatique
+Accès direct aux données par connexion informatique
 
-2 Le directeur du service de la mensuration peut autoriser des personnes et établissements de droit privé, justifiant d'un intérêt, au sens de l'article 970 du code civil, à accéder
-directement aux données informatisées du cadastre, dans la stricte mesure nécessaire à la satisfaction de cet intérêt.
+2 Le directeur du service de la mensuration peut autoriser des personnes et établissements de droit privé, justifiant d'un intérêt, au sens de l'article 970 CC, à accéder directement aux
+données informatisées du cadastre, dans la stricte mesure nécessaire à la satisfaction de cet intérêt.
 3 Le directeur du service de la mensuration peut autoriser, en fixant des normes y relatives, l'accès direct du public aux informations de la base de données cadastrales.
 4 Demeurent réservées les dispositions applicables à la protection des données et au secret militaire.
-Art. 218 Extraits
+Art. 200 Extraits
 1 Sont des extraits de la mensuration officielle :
 a) les copies brutes identifiées et datées de documents établis sur support papier ou équivalent;
 b) les copies du plan du registre foncier authentifiées par leur numéro d'enregistrement dans le journal du service de la mensuration ou certifiées conformes par un ingénieur
@@ -1230,31 +1259,31 @@ géomètre officiel;
 c) les copies de la base de données de la mensuration informatisée sur support informatique.
 Foi publique
 
-2 Seuls bénéficient des effets du registre foncier, au sens de l'article 973 du code civil, les extraits établis conformément aux dispositions énoncées sous alinéa 1, lettre b, ci-dessus.
-Art. 219 Délégation de compétences en matière d'extraits
+2 Seuls bénéficient des effets du registre foncier, au sens de l'article 973 CC, les extraits établis conformément aux dispositions énoncées sous alinéa 1, lettre b, ci-dessus.
+Art. 201 Délégation de compétences en matière d'extraits
 1 Les communes sont autorisées à fournir au public, pour leur territoire, des données informatisées du service de la mensuration concernant la contenance et les limites des
 immeubles.
 2 Les informations fournies par les communes sont dépourvues de la foi publique; cette indication doit figurer explicitement sur les documents.
 3 Le directeur du service de la mensuration est l'autorité de surveillance des administrations municipales pour l'exercice de cette activité.
-Art. 220 Autorisation d'utilisation
+Art. 202 Autorisation d'utilisation
 1 L'utilisation directe ou indirecte de données provenant du service de la mensuration pour tous genres de publication est soumise à autorisation du directeur de la direction de la
 mensuration.
 Rediffusion des données informatisées
 
 2 La rediffusion à des tiers de documents de quelque nature que ce soit, comportant des informations obtenues par accès direct à la base de données cadastrales, doit faire l'objet
 d'une autorisation délivrée par le directeur du service de la mensuration.
-3 Le Conseil d'Etat arrête les conditions et la procédure d'obtention de l'autorisation prévue aux alinéas 1 et 2 du présent article.
+3 Le Conseil d'Etat arrête les conditions et la procédure d'obtention de l'autorisation prévue aux alinéas 1 et 2.
 
 Sous-section 8 Dispositions spéciales
-Art. 221 Accès aux immeubles
+Art. 203 Accès aux immeubles
 1 Les personnes chargées de la mensuration cadastrale doivent pouvoir accéder aux biens-fonds, pénétrer dans les bâtiments, déplacer temporairement ou enlever des plantes et
 autres objets, dans la mesure nécessaire à l'exécution de leur activité.
 2 Le propriétaire, le locataire ou l'occupant est avisé préalablement lorsque la mensuration est de nature à le gêner d'une manière notable, notamment lorsqu'il est nécessaire de
 pénétrer dans des bâtiments ou d'enlever des choses.
 3 Au besoin, à la demande du service de la mensuration, le Ministère public requiert l'intervention de la force publique.
-Art. 222 Respect des signes de démarcation
-1 Il est interdit d'enlever, de déplacer ou d'endommager sans droit :
+Art. 204 Respect des signes de démarcation
 
+1 Il est interdit d'enlever, de déplacer ou d'endommager sans droit :
 a) les piquets, marques ou signes de délimitation;
 b) les bornes, chevilles ou autres signes de démarcation;
 c) les signes de démarcation territoriaux;
@@ -1262,25 +1291,170 @@ d) les points fixes ou signaux de mensuration.
 2 Les frais de rétablissement sont à la charge des personnes responsables.
 3 Les dispositions des articles 256 et 257 du code pénal suisse sont réservées.
 
-Titre III Dispositions finales et transitoires
-Chapitre I Sanctions et voies de recours
-Section 1 Mesures administratives
-Art. 223 Mesures
-Dans les limites de l'article 224 de la présente loi, le chef du département chargé de la gestion administrative du registre foncier et du service de la mensuration peut ordonner les
-mesures suivantes :
-a) le retrait du droit d'accès par connexion directe aux bases de données du registre foncier et du service de la mensuration, tel que prévu aux articles 181 et 217 de la présente
-loi;
+Titre VI Autres dispositions de droit civil
+Chapitre I Dispositions générales
+Art. 205 Actes et titres authentiques
+1 Les actes et titres revêtant la forme authentique sont dressés par un notaire sous réserve des alinéas 2 et 3 du présent article.
+2 Dans les cas de l'article 195a CC, ils peuvent être dressés par un juge de paix.
+3 Sont également des actes authentiques :
+a) les actes spéciaux dressés selon les formes prévues par le droit fédéral;
+b) les actes qui, en vertu de la loi, peuvent être dressés par le conservateur du registre foncier ou par un agent autorisé désigné par lui;
+c) les actes qui, en vertu des articles 139, alinéa 5, 167 et 179, alinéa 1, lettre b, de la présente loi, peuvent être dressés par un ingénieur géomètre officiel, lorsque la valeur des
+prestations, contre-prestations et soultes relatives à ces actes ne dépasse pas le montant maximum arrêté par le Conseil d'Etat.
+4 L'acte authentique est dressé dans la forme et selon les conditions prescrites par la loi sur le notariat, du 25 novembre 1988, quel que soit l'auteur de l'acte.
+5 Si l'acte authentique a pour effet de créer, modifier ou supprimer une limite de propriété, il est accompagné d'un dossier de mutation.
+6 Les décisions officielles, déclarations et consentements des titulaires de droits réels ne nécessitant pas la forme authentique sont annexés à l'acte.
+Art. 206 Publications
+Les publications prévues par le code civil et le code des obligations sont faites dans la Feuille d'avis officielle; le juge ou l'autorité administrative compétente fixe le nombre des
+publications nécessaires, qui ne peut excéder 3.
+Art. 207 Formule officielle de majoration de loyer
+1 Tant que dure la pénurie, le bailleur d'habitation sis dans le canton de Genève doit faire usage, à l'occasion de la conclusion d'un nouveau bail, de la formule officielle prévue par
+l'article 270, alinéa 2, du code des obligations.
+2 La formule officielle agréée par le canton doit contenir le montant du loyer et l'état des charges dus par le précédent locataire, le montant du nouveau loyer et du nouvel état des
+charges, le motif précis d'une éventuelle augmentation, le droit de contestation du locataire au sens de l'article 270, alinéa 1, du code des obligations, le délai de contestation et
+l'adresse de la commission de conciliation en matière de baux et loyers.
+3 La formule officielle doit être notifiée au plus tard le jour de la remise de la chose louée au locataire.
+4 Le Conseil d'Etat précise par règlement la notion de pénurie et définit les modalités d'application de la présente disposition.
+
+Chapitre II Ventes ordonnées par le juge
+Section 1 Vente mobilière
+Art. 208 Exécution
+La vente mobilière autorisée ou ordonnée par le juge a lieu par le ministère d'un notaire ou d'un huissier judiciaire commis à cet effet.
+Art. 209 Vente aux enchères
+1 La vente est faite aux enchères, au plus offrant. Elle est précédée de publications indiquant le lieu, le jour et l'heure de la vente. L'ordonnance indique le nombre et la nature des
+publications qui doivent être faites, ainsi que le lieu et la date de la vente.
+2 Si les enchères ne sont pas publiques, les publications sont remplacées par des notifications aux parties.
+Art. 210 Valeurs négociables en bourse
+1 Dans les cas où les biens à vendre consistent en valeurs négociables à la bourse, ils peuvent être vendus sans publication par le ministère d'un agent de change commis à cet effet
+par le juge.
+2 L'ordonnance peut prescrire que cette vente se fasse au cours du jour.
+Art. 211 Procès-verbal
+En cas de vente par le ministère d'un notaire ou d'un huissier judiciaire, il est dressé procès-verbal circonstancié des opérations de la vente.
+Art. 212 Contestations
+Les contestations qui peuvent s'élever sont tranchées par le juge ayant autorisé ou ordonné la vente, statuant par voie de procédure sommaire et à huis clos.
+
+Section 2 Vente immobilière
+Art. 213 Exécution
+La vente immobilière autorisée ou ordonnée par le juge a lieu par le ministère d'un notaire commis à cet effet.
+Art. 214 Ventes aux enchères : cahier des charges
+1 La vente est faite aux enchères sauf dans le cas où la loi permet la vente de gré à gré.
+2 En cas de vente aux enchères, le notaire commis dresse un cahier des charges contenant :
+a) l'énonciation du jugement qui a autorisé ou ordonné la vente;
+b) la désignation des biens à vendre;
+c) l'indication des clauses et des conditions de la vente;
+d) l'indication des lots avec, cas échéant, la réserve d'une vente en bloc;
+e) le montant des mises à prix;
+f) les lieu, jour et heure de l'adjudication, qui ne peut avoir lieu à moins de 30 jours dès la date du cahier des charges.
+Art. 215 Sommation aux parties
+Dans les 5 jours dès la date du cahier des charges, il est fait sommation aux parties de venir en prendre connaissance dans les 10 jours, en l'étude du notaire. Par le même acte, les
+lieux, jour et heure de l'adjudication leur sont signifiés, avec avertissement qu'il sera procédé à la vente, tant en leur absence qu'en leur présence.
+Art. 216 Contestation
+Toute contestation qui s'élève au sujet du cahier des charges est portée devant le juge qui a autorisé ou ordonné la vente, dans les 30 jours dès la date du cahier des charges. Elle est
+jugée par voie de procédure sommaire et à huis clos.
+Art. 217 Publication dans la Feuille d'avis officielle
+La vente est annoncée par des avis insérés 3 fois dans la Feuille d'avis officielle, à une semaine d'intervalle, indiquant le jugement en vertu duquel elle a lieu, les qualités des parties, la
+désignation des biens à vendre, conformes au cahier des charges, les lots et mises à prix, les lieu, jour et heure de l'adjudication et la date du cahier des charges.
+Art. 218 Affiches
+1 Il est, en outre, imprimé des affiches contenant les mêmes indications et qui sont apposées 2 fois, à 10 jours au moins d'intervalle, dans la ville de Genève et dans les communes de
+la situation des fonds à vendre.
+2 Ces appositions d'affiches ont lieu sans frais, par les soins de l'autorité municipale et l'accomplissement de cette formalité est constaté par une déclaration de ladite autorité.
+Art. 219 Ouverture des enchères
+Avant l'ouverture des enchères, le notaire donne lecture du cahier des charges et, s'il y a lieu, du jugement autorisant ou ordonnant la vente au-dessous de l'estimation. Il fait mention
+des contestations qui ont pu s'élever incidemment et fait connaître qu’elle en a été l'issue.
+Art. 220 Capacité pour enchérir
+1 Toute personne ayant la capacité d'acquérir peut enchérir par elle-même ou par fondé de pouvoir spécial, si elle n'est notoirement insolvable.
+2 Toutefois, le cahier des charges peut obliger l'adjudicataire à fournir, s'il en est requis, une caution qui s'oblige, solidairement avec lui, au paiement de son prix en principal et intérêts,
+
+ainsi que les frais à sa charge. Cette disposition n'est pas applicable aux colicitants.
+Art. 221 Portée de l'enchère
+Tout enchérisseur cesse d'être obligé dès que son enchère est couverte par une autre, à moins que celle-ci ne soit immédiatement déclarée nulle.
+Art. 222 Accroissement des enchères
+Les enchères doivent croître au moins de 100 F en 100 F jusqu'à 10 000 F et de 1 000 F en 1 000 F au-delà.
+Art. 223 Adjudication
+1 L'adjudication est prononcée à l'extinction des feux en faveur du plus fort enchérisseur.
+2 Aucune adjudication ne peut être faite après l'extinction de 3 bougies.
+3 Si pendant la durée de l'une des 3 bougies, il est survenu des enchères, l'adjudication n'est faite qu'après l'extinction des 2 bougies sans nouvelle enchère.
+4 Le notaire est assisté d'un huissier judiciaire chargé du service des bougies.
+Art. 224 Vente à tout prix
+1 Dans le cas où faute d'enchérisseur il y a lieu à une vente au-dessous de l'estimation, il y est procédé sans nouveau cahier des charges, après les mesures de publicité prévues aux
+articles 217 et 218.
+2 La date fixée pour la vente est notifiée aux parties selon la procédure prévue à l'article 215.
+Art. 225 Demeure de l'adjudicataire
+1 Faute par l'adjudicataire de payer le prix au terme fixé ou 8 jours après une sommation demeurée infructueuse, la vente est purement et simplement résiliée et le notaire procède à de
+nouvelles enchères, dans un délai qui ne peut être inférieur à 15 jours.
+2 La date des nouvelles enchères est signifiée par écrit aux parties intéressées ou à leurs mandataires et la vente est annoncée, par des avis insérés à 5 jours au moins d'intervalle, 2
+fois au moins dans la Feuille d'avis officielle, renfermant les indications prévues à l'article 217, et par une apposition d'affiches.
+3 L'adjudicataire en demeure et les cautions qu'il a fournies sont tenues de la moins-value sur le prix de la première vente ainsi que de tout autre dommage.
+
+Chapitre III Assurance immobilière
+Art. 226 Publication et contestation
+1 L'assureur peut notifier aux tiers intéressés, par 2 avis successifs insérés, à une semaine d'intervalle, dans la Feuille d'avis officielle, le montant de l'indemnité par lui offerte, les nom
+et qualités de l'assuré, la situation et le numéro du bâtiment endommagé, le domicile de l'assureur dans le canton. Cet avis indique si l'insertion est la première ou la seconde. A défaut
+de l'assureur, toute personne peut faire opérer cette insertion.
+2 Les créanciers inscrits sur le bâtiment assuré doivent, dans le délai de 30 jours dès la seconde insertion et s'ils s’y croient fondés, contester en justice le montant de l'indemnité
+offerte. Après ce délai, ils ne sont plus admis à le faire.
+Art. 227 Consignation
+Lorsque la créance résultant du contrat d'assurance est exigible, l'assureur, à la première réquisition de l'assuré ou de l'un de ses créanciers, est tenu de déposer à la caisse des
+consignations le montant de l'indemnité par lui offerte, sauf à parfaire ce dépôt si l'offre est reconnue insuffisante.
+
+Titre VII Autres autorités
+Art. 228 Registre du commerce – Préposé
+1 La tenue du registre du commerce est assurée par un préposé, assisté de substituts ou d’adjoints.
+2 Le préposé est responsable de la conservation de l’ancien registre des régimes matrimoniaux.
+Art. 229 Département de la sécurité et département des affaires régionales, de l’économie et de la santé
+1 Le département de la sécurité est compétent pour les avis concernant les enfants trouvés (art. 330 CC).
+2 Il est également compétent pour :
+a) la défense de pénétrer, de circuler ou de stationner sur le fonds d'autrui (art. 641 et 699 CC);
+b) les mesures concernant les choses trouvées (art. 720 à 722 CC).
+3 Le département des affaires régionales, de l’économie et de la santé est compétent, en collaboration avec le département de la sécurité, pour recevoir les déclarations relatives aux
+chiens errants (art. 720a CC).
+4 Le Conseil d'Etat fixe par règlement les modalités selon lesquelles s'effectue, entre les mains de la police, le dépôt des choses trouvées. Il peut notamment ordonner ce dépôt pour
+les choses dont la valeur excède manifestement 10 F, ainsi que régler la procédure à suivre à l'expiration du délai de 5 ans prévu à l'article 722 CC.
+Art. 230 Surveillance des fondations et des institutions de prévoyance
+1 L'autorité de surveillance des fondations et des institutions de prévoyance dépend du département des finances.
+2 Le Conseil d'Etat fixe par règlement les modalités de cette surveillance.
+3 Le Conseil d'Etat est compétent pour modifier l'organisation ou le but des fondations de droit privé (art. 85, 86 et 86a CC), ainsi que pour prononcer leur dissolution (art. 88 CC). Il peut
+déléguer sa compétence au conseiller d'Etat chargé du département des finances.
+Art. 231 Office de la jeunesse
+Le service compétent pour prendre les mesures de protection des mineurs est désigné par la loi sur l'office de la jeunesse, du 28 juin 1958.
+Art. 232 Service cantonal d'avance et de recouvrement des pensions alimentaires
+Le service cantonal d'avance et de recouvrement des pensions alimentaires est l'office prévu aux articles 131 et 290 CC.
+Art. 233 Département de l'instruction publique, de la culture et du sport
+1 Le département de l'instruction publique, de la culture et du sport est compétent pour délivrer l'autorisation et exercer la surveillance des lieux de placement d'enfants (art. 316, al. 1,
+CC).
+2 Le département de l'instruction publique, de la culture et du sport est l'autorité cantonale unique en matière de placement d'enfants en vue de leur adoption (art. 316, al. 1bis, CC).
+3 Le département est l'office approprié chargé de conseiller l'enfant à sa demande (art. 268c, al. 3, CC).
+Art. 234 Conseil d'Etat
+1 Le Conseil d'Etat est l'autorité compétente dans les cas suivants :
+a) autorisation de changer de nom (art. 30 CC);
+b) autorisation de pratiquer le prêt sur gages (art. 907 CC);
+c) autorisation pour la célébration du mariage d'un étranger (art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre 1987).
+2 La chambre civile de la Cour de justice est compétente pour connaître des recours contre les décisions visées à l'alinéa 1.
+3 Le Conseil d'Etat désigne l'autorité chargée d'autoriser et de surveiller l'activité professionnelle de mandataire en matière de conclusion d'un mariage ou d'établissement d'un
+partenariat pour des personnes venant de l'étranger (art. 406c, al. 1, du code des obligations).
+4 Le Conseil d'Etat édicte un règlement applicable à cette activité.
+Art. 235 Caisse de consignation
+1 La caisse de consignation est compétente pour recevoir les consignations (art. 851 CC).
+2 Le Conseil d'Etat édicte un règlement désignant le ou les offices compétents pour recevoir les loyers consignés conformément aux articles 259g à 259i du code des obligations, ainsi
+que les modalités de leur versement et de leur affectation.
+Art. 236 Notaires
+Seuls les notaires agréés au sens de la loi sur le notariat, du 25 novembre 1988, sont autorisés à exercer les tâches qui leur sont dévolues par la présente loi.
+
+Titre VIII Mesures administratives et anciens droits
+Chapitre I Mesures administratives
+Art. 237 Mesures
+Dans les limites de l'article 238, le chef du département chargé de la gestion administrative du service de la mensuration peut ordonner les mesures suivantes :
+
+a) le retrait du droit d'accès par connexion directe à la base de données du service de la mensuration, tel que prévu à l'article 199;
 b) l'interdiction de faire usage de données obtenues sans autorisation.
-Art. 224 Cas d'application
+Art. 238 Cas d'application
 1 Cette mesure peut être ordonnée lorsque l'accès aux informations, leur utilisation et leur diffusion ne sont pas conformes aux prescriptions de la présente loi ou des autorisations
 délivrées en application de ces dispositions légales.
-2 Le chef du département concerné peut déclarer sa décision exécutoire nonobstant recours.
-Art. 225 Responsabilité civile et pénale
-Le retrait du droit d'accès par connexion directe aux bases de données du registre foncier et du service de la mensuration, ainsi que le non-respect de l'interdiction d'usage, ne dégagent
-en rien la responsabilité des contrevenants pour les dommages causés à des tiers, ni ne libèrent des conséquences civiles, pénales et administratives des infractions commises.
-
-Section 2 Amendes
-Art. 226 Amendes
+2 Le chef du département peut déclarer sa décision exécutoire nonobstant recours.
+Art. 239 Responsabilité civile et pénale
+Le retrait du droit d'accès par connexion directe à la base de données du service de la mensuration, ainsi que le non-respect de l'interdiction d'usage, ne dégagent en rien la
+responsabilité des contrevenants pour les dommages causés à des tiers, ni ne libèrent des conséquences civiles, pénales et administratives des infractions commises.
+Art. 240 Amendes
 1 Est passible d'une amende administrative de 200 F à 100 000 F tout contrevenant :
 a) à la présente loi;
 b) aux arrêtés édictés en vertu de la présente loi, aux autorisations délivrées et aux décisions prises en application de celle-ci.
@@ -1291,50 +1465,56 @@ responsables.
 3 L'action pénale se prescrit par 5 ans.
 4 Les amendes sont infligées par le chef du département concerné sans préjudice des sanctions prévues en cas de crimes ou de délits.
 
-Chapitre II Dispositions transitoires
-Art. 227 Droits de survie attribués à la veuve
+Chapitre II Anciens droits – Dispositions d’exécution
+Art. 241 Droits de survie attribués à la veuve
 Les droits de survie attribués à la veuve par les articles 1465, 1481 et 1570 du code civil genevois ne sont point considérés comme rentrant dans le régime matrimonial; en
 conséquence, ils ne peuvent plus être exercés dans les successions qui s'ouvrent après le 31 décembre 1911 (art. 9 et 10 du titre final du code civil).
-Art. 228 Droits du conjoint survivant
+Art. 242 Droits du conjoint survivant
 1 Les dispositions pour cause de mort contenues dans les contrats de mariage entrés en vigueur avant le code civil demeurent irrévocables, conformément aux articles 1083 et 1093 du
 code civil genevois, sauf les cas de caducité, de révocation ou de réduction prévus par la loi.
 2 Le conjoint survivant a le droit d'opter entre les droits successoraux que lui assure son contrat de mariage et ceux que lui confèrent les dispositions pour cause de mort du conjoint
-prédécédé ou, à défaut de celles-ci, les articles 462 et 463 du code civil.
-Art. 229 Inaliénabilité d'un immeuble dotal
+prédécédé ou, à défaut de celles-ci, les articles 462 et 463 CC.
+Art. 243 Inaliénabilité d'un immeuble dotal
 Peuvent être mentionnés au registre foncier l'inaliénabilité de l'immeuble dotal et l'obligation de remploi, si elles résultent d'un acte authentique antérieur à l'entrée en vigueur du code
 civil.
-Art. 230 Droits réels cantonaux
+Art. 244 Droits réels cantonaux
 Les droits réels existant en vertu du droit cantonal, mais dont la constitution n'est plus possible à teneur du code civil, tels qu'antichrèses, droit d'abergement, droits sur les arbres
 plantés sur un fonds d'autrui (art. 20 du titre final du code civil) sont maintenus, à titre provisoire, jusqu'à leur extinction et régis par les lois cantonales qui les concernent; tous ces droits
 doivent être mentionnés au registre foncier, soit d'office pour ceux qui sont inscrits au cadastre ou au bureau des hypothèques, soit, pour les autres, à la requête des ayants droit, à
 défaut de quoi ils ne sont plus opposables aux tiers de bonne foi.
-Art. 231 Hypothèques constituées avant l'introduction du registre foncier
+Art. 245 Hypothèques constituées avant l'introduction du registre foncier
 1 Les créanciers garantis par une hypothèque constituée avant l'introduction du registre foncier conservent le droit de profiter de l'extinction ou de la réduction des hypothèques qui la
-priment (titre final, art. 30 et 814 du code civil).
+priment (titre final, art. 30 et 814 CC).
 2 Ce droit fait l'objet d'une annotation d'office au registre foncier.
-Art. 232 Créances imprescriptibles
-Les inscriptions hypothécaires non périmées le 31 décembre 1911 rendent imprescriptibles, conformément à l'article 807 du code civil, les créances qu'elles garantissent et n'ont dès
-cette date plus besoin d'être renouvelées (art. 807 du code civil).
-Art. 233 Droits distincts et permanents
+Art. 246 Créances imprescriptibles
+Les inscriptions hypothécaires non périmées le 31 décembre 1911 rendent imprescriptibles, conformément à l'article 807 CC, les créances qu'elles garantissent et n'ont dès cette date
+plus besoin d'être renouvelées (art. 807 CC).
+Art. 247 Droits distincts et permanents
 Les droits distincts et permanents inscrits au registre foncier avant le 1 er janvier 1982, dont l'assiette est modifiée ou la durée étendue, doivent être figurés sur le plan du registre
-foncier, conformément aux dispositions de l'article 212 de la présente loi.
-Art. 234 Exemption de publication
+foncier, conformément aux dispositions de l'article 194 de la présente loi.
+Art. 248 Exemption de publication
 Les opérations immobilières, assujetties à l'article 42 de la loi sur l'imposition des personnes morales, du 23 septembre 1994, et à l'article 189 de la loi sur les droits d'enregistrement,
 du 9 octobre 1969, ne sont pas publiées.
+Art. 249 Saisie progressive de données non répertoriées dans le registre accessoire des servitudes
+1 La saisie dans la base de données des servitudes et charges foncières non répertoriées dans le registre accessoire des servitudes et relatives à des immeubles sis sur des
+communes dans lesquelles le registre foncier fédéral n'a pas encore été introduit, ainsi que dans la commune de Genève, sections Cité et Plainpalais, est effectuée et validée dans le
+cadre de la procédure d'introduction du, registre foncier fédéral, du traitement d'une réquisition ou par suite de leur inscription dans le registre des servitudes.
+2 Les inscriptions n'ayant plus de valeur juridique au sens de l'article 976 du code civil suisse ne sont pas reportées dans la base de données.
 
-Chapitre III Dispositions d'exécution
-Art. 235 Dispositions d'exécution
+Titre IX Dispositions finales et transitoires
+Art. 250 Dispositions d'exécution
 Le Conseil d'Etat édicte les dispositions d'exécution de la présente loi. Il fixe également les émoluments et taxes pour l'activité, la délivrance d'extraits ou l'utilisation de données
 informatiques des services mentionnés dans la présente loi.
-Art. 236 Clause abrogatoire
+Art. 251 Clause abrogatoire
 Sont abrogées :
-a) la loi d’application du code civil et du code des obligations, du 7 mai 1981;
-b) la loi de procédure civile, du 10 avril 1987;
-c) la loi d’application de la loi fédérale sur les fonds de placement, du 28 juin 1968;
-d) la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998;
-e) la loi d’application de la loi fédérale sur le partenariat enregistré, du 24 janvier 2008. (3)
-Art. 237 Entrée en vigueur
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
+a) la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010;
+b) la loi concernant la privation de liberté à des fins d’assistance, du 7 avril 2006.
+Art. 252 Disposition transitoire
+Les articles 15, 22, alinéa 1, et 30 de la présente loi succèdent et correspondent, inchangés, aux articles de la loi d’application du code civil suisse et autres lois fédérales en matière
+civile, du 28 novembre 2010, mentionnés à l'article 160F, lettre f, de la constitution de la République et canton de Genève, du 24 mai 1847. Toute modification de ceux-ci est soumise à
+référendum obligatoire en application de l'article 160F, lettre f, de la constitution de la République et canton de Genève, du 24 mai 1847.
+Art. 253 Entrée en vigueur
+La présente loi entre en vigueur le 1 er janvier 2013.
 
 RSG
 
@@ -1342,40 +1522,12 @@ Intitulé
 
 E 1 05
 
-L d'application du code civil suisse et autres lois fédérales en matière civile
+L d’application du code civil suisse et d’autres lois fédérales en matière civile
+
+Modification : néant
 
 Date d'adoption
+11.10.2012
 
 Entrée en vigueur
-
-28.11.2010
-
-01.01.2011
-
-11.02.2011
-27.05.2011
-27.05.2011
-
-01.02.2012
-04.08.2011
-27.09.2011
-
-14.10.2011
-18.11.2011
-21.02.2012
-03.09.2012
-
-01.01.2012
-01.01.2012
-21.02.2012
-03.09.2012
-
-Modifications :
-1. a. : 160/1d 13°
-2. n. : 171A
-3. n. : 7A, 17/3, 25/3, section 1A du chap. II du titre I, 26A, 26B, 236/e;
-n.t. : 8/1, 8/2, 15/3d, 29/1, 35/1, 41/2, 118, 177/2
-4. n.t. : 96; a. : 97
-5. n. : (d. : 160/3-4 >> 160/4-5) 160/3
-6. n.t. : rectification selon 7C/1, B 2 05 (160/1d 12°)
-7. n.t. : rectification selon 7C/1, B 2 05 (53/1, 95 (note), 95/1, 95/3)
+01.01.2013
