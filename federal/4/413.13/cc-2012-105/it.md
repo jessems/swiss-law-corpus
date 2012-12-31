@@ -4,8 +4,8 @@ sr: "413.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/105"
 title: "Ordinanza del 25 gennaio 2012 sull'abrogazione dell'ordinanza concernente il riconoscimento degli attestati di maturità esteri conseguiti da Svizzeri"
 lang: "it"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/105/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-105-20120301-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/105/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-105-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
