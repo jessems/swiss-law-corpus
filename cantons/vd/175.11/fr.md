@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "175.11"
 title: "LOI sur les communes"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/118149/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/118178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21448"
 format: "pdf"
 ---
@@ -31,12 +31,11 @@ Des autorités communales en général
 Art. 1
 Désignation 21
 1
-Les autorités communales sont:
-a. le conseil général ou communal;
-b. la municipalité;
+Les autorités communales sont :
+a. le conseil général ou communal ;
+b. la municipalité ;
 c. le syndic.
 2
-
 La loi sur l'exercice des droits politiques (LEDP) Arègle les élections communales et la repourvue des sièges en cours de
 législature.
 Art. 1a
@@ -60,16 +59,25 @@ Les autorités communales exercent les attributions et exécutent les tâches qu
 constitution et de la législation cantonales.
 2
 
-Ces attributions et tâches propres sont, notamment:
-a. l'organisation de l'administration communale;
-b. l'administration des biens de la commune et des fonds à destination spéciale;
-c. l'administration du domaine public, le service de la voirie et, dans les limites de la loi spéciale A, la police de la
-circulation;
-d. les mesures propres à assurer l'ordre et la tranquillité publics, ainsi que la salubrité publique;
-e. la lutte contre le feu;
-f. les tâches assumées par la commune à ses frais exclusifs, par exemple, les services industriels;
-g. l'octroi de la bourgeoisie;
-h. la fixation des contributions et taxes communales.
+Ces attributions et tâches propres sont, notamment :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+
+l'organisation de l'administration communale ;
+l'administration des biens de la commune et des fonds à destination spéciale ;
+l'administration du domaine public, le service de la voirie et, dans les limites de la loi spéciale A, la police de la
+circulation ;
+les mesures propres à assurer l'ordre et la tranquillité publics, ainsi que la salubrité publique ;
+la lutte contre le feu ;
+les tâches assumées par la commune à ses frais exclusifs, par exemple, les services industriels ;
+l'octroi de la bourgeoisie ;
+la fixation des contributions et taxes communales.
 
 Art. 3
 1
@@ -84,9 +92,10 @@ ou à une personne morale de droit privé ou de droit public moyennant l'autoris
 Conseil d'Etat.
 
 175.11
-Chapitre II
 
 L. communes
+
+Chapitre II
 
 Du conseil général et du conseil communal
 
@@ -160,13 +169,16 @@ municipalité, avec recours au Conseil d'Etat. Les dispositions de la LEDP Asont
 Art. 9
 Serment
 1
-Avant d'entrer en fonctions, les membres du conseil général prêtent le serment suivant:
-– «Vous promettez d'être fidèles à la constitution fédérale Aet à la constitution du canton de Vaud B, de maintenir
-et de défendre la liberté et l'indépendance du pays.»
-– «Vous promettez d'exercer votre charge avec conscience, diligence et fidélité, de contribuer au maintien de
+Avant d'entrer en fonctions, les membres du conseil général prêtent le serment suivant :
+–
+–
+
+"Vous promettez d'être fidèles à la constitution fédérale Aet à la constitution du canton de Vaud B, de maintenir
+et de défendre la liberté et l'indépendance du pays."
+"Vous promettez d'exercer votre charge avec conscience, diligence et fidélité, de contribuer au maintien de
 l'ordre, de la sûreté et de la tranquillité publics, d'avoir, dans tout ce qui sera discuté, la justice et la vérité
 devant les yeux, de veiller à la conservation des biens communaux et de remplir avec intégrité et exactitude les
-diverses fonctions que la loi vous attribue ou pourra vous attribuer.»
+diverses fonctions que la loi vous attribue ou pourra vous attribuer."
 
 175.11
 
@@ -175,17 +187,15 @@ Communes
 Art. 10
 Bureau 21
 1
-Le conseil général nomme chaque année dans son sein:
-a. un président;
-b. un ou deux vice-présidents;
+Le conseil général nomme chaque année dans son sein :
+a. un président ;
+b. un ou deux vice-présidents ;
 c. deux scrutateurs et deux suppléants.
 2
-
 Il nomme pour la durée de la législature son secrétaire, lequel peut être choisi en dehors du conseil.
-
 3
 
-Il définit la composition du bureau dont font parties au minimum le président et les deux scrutateurs.
+Il définit la composition du bureau dont font partie au minimum le président et les deux scrutateurs.
 
 Art. 11
 1
@@ -264,41 +274,42 @@ Cette décision est prise, en principe, une fois au moins par législature.
 
 SECTION II
 Art. 17
-1
 
 DU CONSEIL COMMUNAL
 
 9, 21
 
+1
+
 Le nombre des membres du conseil communal est fixé selon l'effectif de la population de la commune issu du
 recensement annuel.
+2
+
+Le barème suivant en fixe le nombre :
+
+Population
+Jusqu'à 1'000 habitants
+1'001 à 5'000
+
+Minimum
+25
+35
+
+Maximum
+45
+70
 
 175.11
 
 L. communes
 
-2
-
-Le barème suivant en fixe le nombre :
-Population
-Minimum
-Jusqu'à 1'000 habitants
-25
-1'001 à 5'000
-35
 5'001 à 10'000
 50
+85
 10'001 et plus
 70
-
-Maximum
-45
-70
-85
 100
-
 3
-
 Le conseil communal peut modifier le nombre de ses membres au plus tard le 30 juin de l'année précédant le
 renouvellement intégral des autorités communales.
 Art. 18 7, 17, 21 …
@@ -408,11 +419,15 @@ Art. 31 21
 1
 
 Chaque membre du conseil général ou communal peut exercer son droit d'initiative :
-a. en déposant un postulat, c'est-à-dire en invitant la municipalité à étudier l'opportunité de prendre une mesure ou
-de faire une proposition dans un domaine particulier et de dresser un rapport;
-b. en déposant une motion, c'est-à-dire en chargeant la municipalité de présenter une étude sur un objet déterminé
-ou un projet de décision du conseil général ou communal;
-c. en proposant lui-même un projet de règlement ou un projet de décision du conseil.
+a.
+b.
+c.
+
+en déposant un postulat, c'est-à-dire en invitant la municipalité à étudier l'opportunité de prendre une mesure ou
+de faire une proposition dans un domaine particulier et de dresser un rapport ;
+en déposant une motion, c'est-à-dire en chargeant la municipalité de présenter une étude sur un objet déterminé
+ou un projet de décision du conseil général ou communal ;
+en proposant lui-même un projet de règlement ou un projet de décision du conseil.
 
 Art. 32
 1
@@ -431,23 +446,27 @@ Après avoir entendu la municipalité sur la proposition, l'assemblée statue im
 2
 
 Elle peut soit :
-– renvoyer la proposition à l'examen d'une commission chargée de préaviser sur la prise en considération et le
+–
+
+renvoyer la proposition à l'examen d'une commission chargée de préaviser sur la prise en considération et le
 renvoi à la municipalité. Le règlement du conseil fixe le nombre de membres nécessaires pour demander le
-renvoi à une commission;
+renvoi à une commission ;
 – prendre en considération immédiatement la proposition et la renvoyer à la municipalité, éventuellement assortie
 d'un délai particulier.
-
 3
-
 L'auteur de la proposition peut la retirer jusqu'à ce que l'assemblée se prononce sur sa prise en considération.
-
 4
 
 Une fois prise en considération, la proposition est impérative pour la municipalité. La municipalité doit présenter au
 conseil général ou communal :
-– un rapport sur le postulat;
-– l'étude ou le projet de décision demandé dans le cadre de la motion; ou
-– un préavis sur le projet de règlement ou de décision proposé.
+–
+–
+–
+
+un rapport sur le postulat ;
+l'étude ou le projet de décision demandé dans le cadre de la motion ; ou
+un préavis sur le projet de règlement ou de décision proposé.
+
 Art. 34
 1
 
@@ -518,36 +537,42 @@ Art. 42
 1
 
 Les attributions des municipalités s'exercent dans les limites déterminées par les lois et par les règlements communaux.
-Elles concernent spécialement:
-1. l'administration des services publics, y compris celle des services industriels;
-2. l'administration des biens communaux (voir art. 44), l'administration du domaine public et des biens affectés
-aux services publics;
-3. la nomination des fonctionnaires et employés de la commune, la fixation de leur traitement et l'exercice du
-pouvoir disciplinaire (voir art. 4, ch. 9);
-4. les tâches qui leur sont directement attribuées par la législation cantonale.
+Elles concernent spécialement :
+1.
+2.
+3.
+4.
+
+l'administration des services publics, y compris celle des services industriels ;
+l'administration des biens communaux (voir art. 44), l'administration du domaine public et des biens affectés
+aux services publics ;
+la nomination des fonctionnaires et employés de la commune, la fixation de leur traitement et l'exercice du
+pouvoir disciplinaire (voir art. 4, ch. 9) ;
+les tâches qui leur sont directement attribuées par la législation cantonale.
+
 Art. 43 22
 1
 
 Dans les limites des compétences de la commune, la police a pour objet :
 1.
 
-la sécurité, l'ordre et le repos publics, savoir, entre autres:
+la sécurité, l'ordre et le repos publics, savoir, entre autres :
 a. la protection des personnes et des biens,
 b. la police des spectacles, divertissements et fêtes,
 c. la police des établissements publics et des débits de boissons alcooliques,
 d. la police de la circulation,
 e. les mesures relatives à la divagation des animaux ;
 2. le service du feu ;
-3. la salubrité, savoir, notamment:
+3. la salubrité, savoir, notamment :
 a. le contrôle des denrées alimentaires et des objets usuels ainsi que des abattoirs,
 b. les mesures générales relatives à l'hygiène et à la santé des hommes et des animaux,
 c. les mesures relatives à la propreté des voies et places publiques ;
 4. la police des inhumations, des incinérations et des cimetières ;
-5. la police des moeurs ;
+5. la police des moeurs :
 a. le contrôle de toutes les activités commerciales temporaires ou ambulantes,
 b. la police des foires et marchés,
 c. la protection du travail,
-d. l'ouverture et la fermeture des magasins,
+d. l'ouverture et la fermeture des magasins ;
 6. la police de l'exercice des activités économiques, soit notamment :
 a. les activités commerciales temporaires ou itinérantes,
 b. la police des foires et marchés,
@@ -576,17 +601,17 @@ Communes
 l'administration du domaine privé ; la municipalité a toutefois la compétence de statuer sur l'acquisition de
 servitudes ne comportant aucune charge pour la commune ; la perception de tout revenu, contribution et taxe ;
 le placement des capitaux (achats, ventes, remplois) ; la municipalité peut, sans autorisation spéciale du conseil,
-faire des placements:
-a. à la Caisse d'épargne cantonale vaudoise,
-b. en obligations de la Banque cantonale vaudoise,
-c. sous forme de dépôts auprès de la Banque cantonale vaudoise,
-d. en obligations de l'Etat de Vaud ou en obligations garanties par celui-ci,
-e. en obligations et bons de caisse de la Caisse fédérale et des CFF,
-f. en obligations des cantons suisses,
-g. en obligations des communes vaudoises,
-h. en toutes autres valeurs reconnues pupillaires par le Conseil d'Etat A,
-i. en actions de la Banque cantonale vaudoise ou de la Banque nationale suisse,
-j. en prêts hypothécaires en premier rang selon les normes pratiquées par la Banque cantonale vaudoise,
+faire des placements :
+a. à la Caisse d'épargne cantonale vaudoise ;
+b. en obligations de la Banque cantonale vaudoise ;
+c. sous forme de dépôts auprès de la Banque cantonale vaudoise ;
+d. en obligations de l'Etat de Vaud ou en obligations garanties par celui-ci ;
+e. en obligations et bons de caisse de la Caisse fédérale et des CFF ;
+f. en obligations des cantons suisses ;
+g. en obligations des communes vaudoises ;
+h. en toutes autres valeurs reconnues pupillaires par le Conseil d'Etat A;
+i. en actions de la Banque cantonale vaudoise ou de la Banque nationale suisse ;
+j. en prêts hypothécaires en premier rang selon les normes pratiquées par la Banque cantonale vaudoise :
 – la municipalité peut réaliser des valeurs mobilières provenant de legs, donations ou successions, sauf
 les titres d'entreprises dans lesquelles la commune a un intérêt public ;
 – la municipalité doit déposer les disponibilités de la commune auprès de la Banque cantonale
@@ -598,7 +623,6 @@ biens affectés aux services publics, dans le cadre du budget et des autres auto
 2.
 
 3.
-
 Art. 45 3, 27
 1
 
@@ -625,12 +649,17 @@ Art. 48
 Qualité 21, 25
 1
 Ne peuvent être simultanément membres d'une municipalité :
-a. les conjoints, les personnes liées par un partenariat enregistré ou menant de fait une vie commune, les parents et
-alliés en ligne ascendante ou descendante, ainsi que les frères et soeurs;
-b. les oncles, tantes, neveux et nièces de sang, cousins et cousines germains, dans les communes dont la
-population excède 1'000 habitants;
-c. une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de
+a.
+b.
+c.
+
+les conjoints, les personnes liées par un partenariat enregistré ou menant de fait une vie commune, les parents et
+alliés en ligne ascendante ou descendante, ainsi que les frères et soeurs ;
+les oncles, tantes, neveux et nièces de sang, cousins et cousines germains, dans les communes dont la
+population excède 1'000 habitants ;
+une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de
 fait une vie de couple avec elle, dans les communes dont la population excède 1'000 habitants.
+
 Art. 49 21
 1
 
@@ -700,11 +729,14 @@ Art. 61 7
 Art. 62
 Serment
 1
-Avant d'entrer en fonctions, les membres de la municipalité prêtent le serment prescrit à l'article 9, auquel on ajoute:
-– «Vous promettez également d'administrer avec fidélité et impartialité les biens communaux; de ne jamais taire
-les contraventions aux lois, ordonnances et règlements de police qui pourraient venir à votre connaissance; de
-nommer toujours le plus éclairé et le plus propre à l'emploi dont il s'agira; enfin de n'excéder jamais les
-attributions qui vous sont confiées.»
+Avant d'entrer en fonctions, les membres de la municipalité prêtent le serment prescrit à l'article 9, auquel on ajoute :
+–
+
+"Vous promettez également d'administrer avec fidélité et impartialité les biens communaux ; de ne jamais taire
+les contraventions aux lois, ordonnances et règlements de police qui pourraient venir à votre connaissance ; de
+nommer toujours le plus éclairé et le plus propre à l'emploi dont il s'agira ; enfin de n'excéder jamais les
+attributions qui vous sont confiées."
+
 Art. 63
 Vice-présidence 21
 1
@@ -773,8 +805,8 @@ Art. 67
 Actes de la municipalité
 1
 Pour être réguliers en la forme, les actes de la municipalité doivent être donnés sous la signature du syndic et du secrétaire
-ou de leur remplaçant désigné par la municipalité, et munis du sceau de cette autorité; s'ils sont pris en exécution d'une
-décision du conseil général ou communal, ils doivent mentionner cette décision, laquelle est jointe à l'acte; les actes pris en
+ou de leur remplaçant désigné par la municipalité, et munis du sceau de cette autorité ; s'ils sont pris en exécution d'une
+décision du conseil général ou communal, ils doivent mentionner cette décision, laquelle est jointe à l'acte ; les actes pris en
 vertu d'une délégation de pouvoirs doivent être donnés sous la signature du ou des membres de la municipalité ou de la
 personne au bénéfice de la délégation.
 Art. 68
@@ -935,7 +967,7 @@ Art. 88
 Assermentation
 1
 Le préfet donne ensuite lecture de la promesse prescrite par l'article 9, complétée pour la municipalité par l'article 62. A
-l'appel de son nom, chaque membre lève la main et dit: «Je le promets.»
+l'appel de son nom, chaque membre lève la main et dit : "Je le promets."
 Art. 89
 1
 
@@ -1195,13 +1227,14 @@ Art. 104d 6, 31
 1
 
 Des rectifications techniques et de minime importance peuvent être convenues par les municipalités des communes
-intéressées, moyennant approbation du Département des finances. Le département en charge des relations avec les
-communes en est informé.
+concernées, moyennant approbation du département en charge de la mensuration officielle A. Le département en charge des
+relations avec les communes Ben est informé.
 2
 
 Dans ce cas, il n'y a pas d'enquête publique, mais les nouvelles limites sont communiquées, par avis recommandé, aux
-propriétaires privés des parcelles touchées, lesquels ont un délai de dix jours pour adresser leurs objections éventuelles au
-Département des finances. Celui-ci surseoit à statuer jusqu'à l'expiration de ce délai.
+propriétaires privés des parcelles touchées, lesquels ont un délai de dix jours pour adresser leurs observations ou une
+opposition motivée éventuelles au département en charge de la mensuration officielle. Celui-ci sursoit à statuer jusqu'à
+l'expiration de ce délai.
 3
 
 Quand la rectification des limites territoriales est liée à une procédure d'expropriation, l'autorité cantonale qui ordonne
@@ -1210,21 +1243,30 @@ b) Modifications par décision de l'autorité cantonale 6
 Art. 104e
 1
 Aux conditions fixées à l'article 104f, une modification des limites territoriales peut exceptionnellement être imposée à
-deux ou plusieurs communes dans les cas suivants:
-1. quand cette modification est étroitement liée à la réalisation de travaux qui présentent un intérêt général;
-2. quand elle est indispensable pour prévenir ou pour faire cesser un conflit de compétence entre communes.
+deux ou plusieurs communes dans les cas suivants :
+1.
+2.
+
+quand cette modification est étroitement liée à la réalisation de travaux qui présentent un intérêt général ;
+quand elle est indispensable pour prévenir ou pour faire cesser un conflit de compétence entre communes.
+
 Art. 104f 6
 1
 
 Toutefois, une modification des limites territoriales conforme à l'article 104e ne peut avoir lieu qu'aux conditions
-suivantes:
-1. les communes doivent avoir été sollicitées d'adopter conventionnellement la modification proposée;
-2. dans le cas de l'article 104e, chiffre1, la modification doit être indispensable à la réalisation des travaux dont il
-s'agit ou en être la conséquence nécessaire;
-3. le ou les fragments de territoire qui passent d'une commune à une autre doivent être relativement minimes, tant
-en chiffres absolus que par rapport à la superficie totale de la commune cédante; on tiendra compte, le cas
-échéant, de diminutions territoriales imposées à la commune ou consenties par elle antérieurement;
-4. l'autorité compétente doit s'assurer que le ou les fragments de territoire dont il s'agit n'ont pas une valeur idéale
+suivantes :
+1.
+2.
+3.
+4.
+
+les communes doivent avoir été sollicitées d'adopter conventionnellement la modification proposée ;
+dans le cas de l'article 104e, chiffre 1, la modification doit être indispensable à la réalisation des travaux dont il
+s'agit ou en être la conséquence nécessaire ;
+le ou les fragments de territoire qui passent d'une commune à une autre doivent être relativement minimes, tant
+en chiffres absolus que par rapport à la superficie totale de la commune cédante ; on tiendra compte, le cas
+échéant, de diminutions territoriales imposées à la commune ou consenties par elle antérieurement ;
+l'autorité compétente doit s'assurer que le ou les fragments de territoire dont il s'agit n'ont pas une valeur idéale
 pour la commune cédante, notamment en tant que site historique.
 
 175.11
@@ -1299,17 +1341,15 @@ forme de collaboration la plus appropriée.
 2
 
 La collaboration intercommunale revêt en principe les formes suivantes :
-a. contrat de droit administratif;
-b. entente intercommunale;
-c. association de communes;
-d. fédération de communes;
-e. agglomération;
+
+a. contrat de droit administratif ;
+b. entente intercommunale ;
+c. association de communes ;
+d. fédération de communes ;
+e. agglomération ;
 f. personnes morales de droit privé.
-
 3
-
 L'article 3a est réservé.
-
 Art. 107b
 Contrat de droit administratif 14, 21
 1
@@ -1376,7 +1416,7 @@ conventions des articles 104c, 107, 107b, 110, par un tribunal arbitral nommé, 
 diligente, conformément au Code de procédure civile suisse A.
 2
 
-Cette règle s'applique par analogie aux actes découlant de la décision de l'article106, alinéa 2.
+Cette règle s'applique par analogie aux actes découlant de la décision de l'article 106, alinéa 2.
 
 Chapitre XI
 
@@ -1421,40 +1461,56 @@ L. communes
 Art. 115
 Statuts 6, 14, 21
 1
-Les statuts doivent déterminer:
-1. Les communes membres de l'association;
-2. Le nom de l'association, le but ou les buts poursuivis;
-3. Le lieu où l'association a son siège;
-4. La tâche ou les tâches principales assumées par l'ensemble des communes membres;
-5. La tâche ou les tâches optionnelles et l'énumération des communes qui y participent;
-6. La représentation des communes au conseil intercommunal et l'autorité de nomination des délégués et cas
-échéant de leurs suppléants (conseil général ou communal et/ou municipalité);
-7. Les règles relatives à la convocation des délégués;
-8. La composition du comité de direction et la qualité de ses membres;
-9. Les compétences respectives du conseil intercommunal et du comité de direction;
-10. La proportion dans laquelle les communes associées participent à la constitution du capital de dotation et au
-bénéfice ou déficit éventuel de l'association;
-11. Les ressources de l'association;
-12. Le mode de répartition des charges financières entre les communes membres, selon qu'il s'agit de tâches
-principales ou de tâches optionnelles;
-13. La possibilité pour l'association d'emprunter, le plafond des emprunts d'investissements devant toutefois être
-précisé;
-14. La possibilité pour l'association d'offrir des prestations à d'autres associations, fédérations, agglomérations ou à
-d'autres communes par contrat de droit administratif;
-15. Les conditions à observer pour l'admission de nouvelles communes et pour le retrait d'une commune, y compris
-les droits et obligations de la commune sortante;
-16. Lesrègles concernant la dissolution de l'association, le sort des biens et celui de ses dettes.
+Les statuts doivent déterminer :
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+
+Les communes membres de l'association ;
+Le nom de l'association, le but ou les buts poursuivis ;
+Le lieu où l'association a son siège ;
+La tâche ou les tâches principales assumées par l'ensemble des communes membres ;
+La tâche ou les tâches optionnelles et l'énumération des communes qui y participent ;
+La représentation des communes au conseil intercommunal et l'autorité de nomination des délégués et cas
+échéant de leurs suppléants (conseil général ou communal et/ou municipalité) ;
+Les règles relatives à la convocation des délégués ;
+La composition du comité de direction et la qualité de ses membres ;
+Les compétences respectives du conseil intercommunal et du comité de direction ;
+La proportion dans laquelle les communes associées participent à la constitution du capital de dotation et au
+bénéfice ou déficit éventuel de l'association ;
+Les ressources de l'association ;
+Le mode de répartition des charges financières entre les communes membres, selon qu'il s'agit de tâches
+principales ou de tâches optionnelles ;
+La possibilité pour l'association d'emprunter, le plafond des emprunts d'investissements devant toutefois être
+précisé ;
+La possibilité pour l'association d'offrir des prestations à d'autres associations, fédérations, agglomérations ou à
+d'autres communes par contrat de droit administratif ;
+Les conditions à observer pour l'admission de nouvelles communes et pour le retrait d'une commune, y compris
+les droits et obligations de la commune sortante ;
+Lesrègles concernant la dissolution de l'association, le sort des biens et celui de ses dettes.
+
 Art. 116
 Organes 14, 21
 1
-Les organes de l'association sont:
-a. le conseil intercommunal;
-b. le comité de direction;
+Les organes de l'association sont :
+a. le conseil intercommunal ;
+b. le comité de direction ;
 c. la commission de gestion.
 2
-
 Les membres de ces organes doivent être des électeurs des communes membres de l'association.
-
 Art. 117
 Conseil intercommunal 14
 1
@@ -1727,11 +1783,10 @@ Art. 128d
 Organes et composition 21
 1
 Les organes de la fédération sont :
-a. le conseil de fédération, qui est l'autorité délibérante;
-b. le comité de fédération, qui est l'autorité exécutive;
+a. le conseil de fédération, qui est l'autorité délibérante ;
+b. le comité de fédération, qui est l'autorité exécutive ;
 c. la commission de gestion.
 2
-
 Le conseil de fédération est composé de délégués des communes membres de la fédération. Ils sont élus par le conseil
 général ou communal de la commune qu'ils représentent. Ils doivent être membres de cette autorité ou conseillers
 municipaux.
@@ -1774,23 +1829,31 @@ communale, en particulier des tâches propres au milieu urbain.
 2
 
 L'agglomération est composée de communes urbaines contiguës qui :
-a. ont en commun une ville-centre au moins, et
-b. sont étroitement liées entre elles, notamment des points de vue urbanistique, économique et socio-culturel.
+a.
+b.
+
+ont en commun une ville-centre au moins, et
+sont étroitement liées entre elles, notamment des points de vue urbanistique, économique et socio-culturel.
 
 Art. 128h
 Organes 21
 1
 Les organes de l'agglomération sont :
-a. le conseil d'agglomération, qui est l'autorité délibérante;
-b. le comité d'agglomération, qui est l'autorité exécutive;
-c. la commission de gestion.
+a.
+b.
+c.
+
+le conseil d'agglomération, qui est l'autorité délibérante ;
+le comité d'agglomération, qui est l'autorité exécutive ;
+la commission de gestion.
+
 Art. 128i
 Droit applicable 21
 1
 Au surplus, les dispositions relatives aux fédérations de communes, y compris l'article 128b, s'appliquent par analogie aux
 agglomérations.
 
-Chapitre XIquaterAssociations et fondations de droit privé 21
+Chapitre XIquaterAssociations et fondations de droit privé21
 Art. 128j 21
 1
 
@@ -1857,11 +1920,10 @@ sur le territoire de la fraction de commune.
 Art. 134
 Organes
 1
-Les organes de la fraction de commune sont:
-a. un conseil de village ou conseil administratif, selon décision du Grand Conseil;
+Les organes de la fraction de commune sont :
+a. un conseil de village ou conseil administratif, selon décision du Grand Conseil ;
 b. un conseil exécutif.
 2
-
 Les dispositions légales et réglementaires relatives au conseil général s'appliquent par analogie au conseil de village,
 celles concernant le conseil communal au conseil administratif et celles sur la municipalité au conseil exécutif. Le président
 du conseil exécutif est assimilé au syndic.
@@ -1962,7 +2024,7 @@ Ils peuvent consulter en tout temps, et ils examinent une fois par an au moins l
 registres communaux, ainsi que les comptes des communes.
 4
 
-D'office ou à la requête du Conseil d'Etat ou du département en charge des realtions avec les communes, ils peuvent en
+D'office ou à la requête du Conseil d'Etat ou du département en charge des relations avec les communes, ils peuvent en
 tout temps procéder à des enquêtes administratives et demander aux autorités communales des rapports sur des objets
 déterminés.
 Art. 142
@@ -2064,17 +2126,17 @@ Le Conseil d'Etat, après enquête, met sous régie toute commune dont les autor
 2
 
 S'écartent notamment de leurs devoirs, les autorités qui, soit sciemment, soit par imprudence ou négligence graves, soit
-par des imprudences ou des négligences répétées ont, par acte ou par abstention:
-– contrevenu aux lois, aux règlements ou, dans les cas expressément prévus par la loi, aux ordres donnés par le
-Conseil d'Etat;
+par des imprudences ou des négligences répétées ont, par acte ou par abstention :
+–
+
+contrevenu aux lois, aux règlements ou, dans les cas expressément prévus par la loi, aux ordres donnés par le
+Conseil d'Etat ;
 – diminué dans une grave mesure l'actif de la caisse communale, de fondations, legs, caisses, etc., ou de tous
-autres biens administrés par les autorités communales;
+autres biens administrés par les autorités communales ;
 – ou mis en péril l'équilibre des finances communales, de fondations, legs, caisses, etc., ou de tous autres biens
 administrés par les autorités communales.
 3
-
 L'article 139a est réservé.
-
 Art. 151
 1
 
@@ -2349,12 +2411,10 @@ Les membres du conseil de régie et de la commission de contrôle sont assimilé
 la loi sur la responsabilité de l'Etat, des communes et de leurs agents Aet de la loi sur le personnel de l'Etat de Vaud B.
 
 Chapitre XV
-Art. 183
 
 Dispositions finales et transitoires
 
-32
-
+Art. 183
 1
 
 Les hameaux de Payerne et les confréries du district du Gros-de-Vaud sont traités par analogie comme des fractions de
@@ -2440,16 +2500,23 @@ municipalité ;
 Art. 187
 1
 
-Sont abrogées:
-1. La loi du 21 novembre 1850 sur les émoluments des municipalités;
-2. La loi du 18 mai 1876 sur les attributions et la compétence des autorités communales modifiée par les lois du
-27 août 1896, du 22 novembre 1899, du 14 mai 1907, du 23 avril 1923 et du 8 septembre 1954;
-3. La loi du 16 septembre 1885 sur l'organisation des autorités communales modifiée par les lois du 2 septembre
-1908, du 19 mai 1920, du 1er septembre 1941 et du 8 septembre 1954;
-4. La loi du 25 novembre 1936 concernant la mise sous régie et la mise sous contrôle des communes;
-5. La loi du 1er décembre 1919 donnant aux autorités communales les compétences nécessaires pour fixer l'heure
-de fermeture des magasins;
-6. Toutes dispositions contraires à la présente loi.
+Sont abrogées :
+1.
+2.
+3.
+4.
+5.
+6.
+
+la loi du 21 novembre 1850 sur les émoluments des municipalités ;
+la loi du 18 mai 1876 sur les attributions et la compétence des autorités communales modifiée par les lois
+du 27 août 1896, du 22 novembre 1899, du 14 mai 1907, du 23 avril 1923 et du 8 septembre 1954 ;
+la loi du 16 septembre 1885 sur l'organisation des autorités communales modifiée par les lois
+du 2 septembre 1908, du 19 mai 1920, du 1er septembre 1941 et du 8 septembre 1954 ;
+la loi du 25 novembre 1936 concernant la mise sous régie et la mise sous contrôle des communes ;
+la loi du 1er décembre 1919 donnant aux autorités communales les compétences nécessaires pour fixer l'heure
+de fermeture des magasins ;
+toutes dispositions contraires à la présente loi.
 
 Art. 188
 1
@@ -3810,7 +3877,7 @@ historique
 historique
 historique
 
-ev le 01.01.2006
+ev le 31.12.2005
 
 (RA/FAO 30.08.2005)
 
@@ -3819,11 +3886,8 @@ EMPL :
 17.05.2005 am 220
 
 1er débat :
-17.05.2005 am 326
-17.05.2005 pm 435
-
 2ème débat :
-24.05.2005 pm 494
+17.05.2005 am 326 17.05.2005 pm 435 24.05.2005 pm 494
 
 Art.
 43
@@ -3831,60 +3895,60 @@ Art.
 
 En vigueur le
 
-Etat
-Modification
-Introduction
-
-175.11-23
-
 Alinéa(s)
 1 ch.6 a
 1 ch.6 e-g
 
-modif. en
-bloc le 28.06.2005
+Etat
+Modification
+Introduction
 
 (RA/FAO 12.07.2005)
 
 historique
 historique
 
-ev le 01.01.2006
+175.11-23
 
-(RA/FAO 07.10.2005)
+modif. en
+
+ev le 01.01.2006
 
 EMPL :
 07.06.2005 pm 1217
 
 1er débat :
-07.06.2005 pm 1270
-21.06.2005 am 1542
-
 2ème débat :
-28.06.2005 pm 1974
+07.06.2005 pm 1270 21.06.2005 am 1542 28.06.2005 pm 1974
 
+bloc le 28.06.2005
+
+(RA/FAO 07.10.2005)
+
+Les modiﬁcations 22 et 23 entrent en vigueur au 1er janvier 2006. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
 140a
 140b
-
-En vigueur le
-
-Etat
-Abrogation
-Abrogation
 
 Alinéa(s)
 
 175.11-24
 
+En vigueur le
+
 modif. en
+
+Etat
+Abrogation
+Abrogation
 
 (RA/FAO 25.07.2006)
 
 historique
 historique
 
-ev le 01.01.2007
+ev le 31.12.2006
 
 (RA/FAO 10.10.2006)
 
@@ -3896,19 +3960,13 @@ Art.
 
 Alinéa(s)
 
+175.11-25
+
 1er débat :
 20.06.2006 am 1349, 1629, 27.06.2006 pm 1922
 En vigueur le
 
-175.11-25
-
 modif. en
-
-EMPL :
-13.12.2006 am 6638
-
-1er débat :
-13.12.2006 am 6794
 
 Etat
 Abrogation
@@ -3922,11 +3980,17 @@ ev le 01.01.2007
 (RA/FAO 20.02.2007)
 
 bloc le 19.12.2006
+EMPL :
+13.12.2006 am 6638
+
+1er débat :
+13.12.2006 am 6794
+
 2ème débat :
 19.12.2006 pm 7105
 
-Selon l'art. 2 la présente loi ne s'applique pas à la composition des autorités au moment de son entrée en vigueur, mais uniquement à partir du
-renouvellement complet ou partiel des fonctions ou organes communaux concernés, postérieur à l'entrée en vigueur de la loi.
+Les modiﬁcations 24 et 25 entrent en vigueur au 1er janvier 2007. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
 Alinéa(s)
 En vigueur le
@@ -3973,7 +4037,7 @@ Modification
 
 historique
 
-ev le 01.01.2011
+ev le 31.12.2010
 
 (RA/FAO 27.04.2010)
 
@@ -4022,24 +4086,22 @@ ev le 01.01.2011
 
 bloc le 16.12.2009
 Actes liés
+Les modiﬁcations 27 et 28 entrent en vigueur au 1er janvier 2011. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
-111
-
 Alinéa(s)
+En vigueur le
+Etat
 1
+Modification
+historique
+111
 
 175.11-29
 
-En vigueur le
-
 modif. en
 
-Etat
-Modification
-
 (RA/FAO 11.03.2011)
-
-historique
 
 ev le 01.03.2011
 
@@ -4127,11 +4189,347 @@ Art.
 Alinéa(s)
 1
 
+175.11-33
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 
+(RA/FAO 04.12.2012)
+
+historique
+
+ev le 01.07.2013
+
+(RA/FAO 05.03.2013)
+
+bloc le 20.11.2012
+Actes liés
+Art.
+C2, S3, Ss1
+C2, S3, Ss2
+C2, S3, Ss3
+C7
+3b
+4
+
+11
+15
+15
+15a
+27
+27
+31
+32
+33
+33
+34a
+34b
+34c
+34d
+34e
+35
+35
+35a
+35b
+40a
+40b
+40c
+40d
+40e
+40f
+40g
+40h
+40i
+40j
+42
+49
+
+Alinéa(s)
+
+1 ch.6bis,
+ch.7, ch. 9,
+ch.11, 2
+3
+t,1
+2,3
+1,2
+3,4
+1 b,c
+3,4
+1-4
+5,6
+
+1
+2-6
+
+1 ch.3
+2
+
+En vigueur le
+
+Etat
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+Modification
+
+historique
+historique
+historique
+historique
+historique
+historique
+
+Introduction
+Modification
+Abrogation
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+52a
+52b
+63
+63
+64
+64
+65a
+65b
+67
+67
+69
+70
+71a
+83
+90
+93c
+93c
+93d
+93e
+93e
+93i
+94
+97
+100a
+103
+109a
+110
+110
+110c
+113
+113
+114
+115
+116
+126
+127
+139b
+139b
+140c
+145
+145
+146
+149
+183ter
+184
+185
+186
+
+t,1
+2
+2
+3
+1
+1
+2-5
+1
+1
+1
+1,3
+1
+2
+1
+1
+2,3
+2
+t,1,2
+1,2
+1-3
+4-8
+1,2
+1bis-1sexies
+1
+1 ch.13
+3
+2,4
+1
+t,1
+2-5
+1
+1
+2
+1-2
+1
+
+Introduction
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Abrogation
+Abrogation
+Abrogation
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 historique
 
 Tableau des commentaires (LC)
@@ -4148,7 +4546,7 @@ Art. 1
 
 lien vers article
 
-Comm. A : Loi du 16.05.1989 sur l’exercice des droits politiques ( RSV 160.01)
+Comm. A : Loi du 16.05.1989 sur l’exercice des droits politiques (RSV 160.01)
 
 Art. 2
 
@@ -4162,28 +4560,28 @@ Art. 8
 
 lien vers article
 
-Comm. A : Loi du 16.05.1989 sur l’exercice des droits politiques ( RSV 160.01)
+Comm. A : Loi du 16.05.1989 sur l’exercice des droits politiques (RSV 160.01)
 
 Art. 9
 
 lien vers article
 
 Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Comm. B : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 
 Art. 44
 
 lien vers article
 
-Comm. A : Voir règlement du 04.02.1977 sur la liste des établissements bancaires agrées pour le dépôts
-des fonds pupillaires et des établissements bancaires et négociants en valeurs mobilières agrées
-comme conseillers ( RSV 211.255.3)
+Comm. A : Règlement du 04.02.1997 sur la liste des établissements bancaires agréés pour le dépôt des
+fonds pupillaires et des établissements bancaires et négociants en valeurs mobilières agréées
+comme conseillers (RSV 211.255.3). Abrogé par arrêté du 18.12.2012
 
 Art. 45
 
 lien vers article
 
-Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
 
 Art. 46
 
@@ -4204,17 +4602,16 @@ lien vers article
 Comm. A : Actuellement juge d’instruction
 
 Art. 93a lien vers article
-Comm. A : Actuellement règlement du 14.12.1979 sur la comptabilité des communes ( RSV 175.31.1)
+Comm. A : Actuellement règlement du 14.12.1979 sur la comptabilité des communes (RSV 175.31.1)
 
 Art. 93b lien vers article
-
-Comm. A : Actuellement règlement du 14.12.1979 sur la comptabilité des communes ( RSV 175.31.1)
+Comm. A : Actuellement règlement du 14.12.1979 sur la comptabilité des communes (RSV 175.31.1)
 
 Art. 95
 
 lien vers article
 
-Comm. A : Art. 43 loi du 16.05.1989 sur l’exercice des droits politiques ( RSV 160.01)
+Comm. A : Art. 43 loi du 16.05.1989 sur l’exercice des droits politiques (RSV 160.01)
 
 Art. 97
 
@@ -4223,19 +4620,21 @@ lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210) art. 23 ss
 
 Art. 100 lien vers article
-Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
-RSV 312.01)
+Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (RSV 312.01)
 
 Art. 104a lien vers article
 Comm. A : Actuellement Département de la sécurité et de l'environnement, Service des eaux, sols et
 assainissement
 
 Art. 104b lien vers article
-Comm. A : Loi du 23.05.1972 sur le registre foncier, le cadastre et le système d'information sur le territoire (
-RSV 211.61)
+Comm. A : Actuellement loi du 09.10.2012 sur le registre foncier ( RSV 211.61)
 
 Art. 104c lien vers article
 Comm. A : Actuellement Inspectorat du registre foncier
+
+Art. 104d lien vers article
+Comm. A : Actuellement Département des finances et des relations extérieures
+Comm. B : Actuellement Département de l'intérieur
 
 Art. 104i lien vers article
 Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
@@ -4245,11 +4644,11 @@ Art. 111 lien vers article
 Comm. A : Code de procédure civile suisse du 19.12.2008 (RS 272)
 
 Art. 120a lien vers article
-Comm. A : Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
+Comm. A : Loi du 16.05.1989 sur l'exercice des droits politiques (RSV 160.01)
 Comm. A : Voir l'ensemble de la section 160
 
 Art. 125 lien vers article
-Comm. A : Règlement du 14.12.1979 sur la comptabilité des communes ( RSV 175.31.1)
+Comm. A : Règlement du 14.12.1979 sur la comptabilité des communes (RSV 175.31.1)
 
 Art. 128j lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
@@ -4259,7 +4658,7 @@ Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 
 24.05.2005)
 
 Art. 139b lien vers article
-Comm. A : Loi du 16.05.1989 sur l’exercice des droits politiques ( RSV 160.01)
+Comm. A : Loi du 16.05.1989 sur l’exercice des droits politiques (RSV 160.01)
 
 Art. 140 lien vers article
 Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
@@ -4290,6 +4689,5 @@ Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 
 24.05.2005)
 
 Art. 182 lien vers article
-Comm. A : Loi du 16.05.1961 sur la responsabilité de l’Etat, des communes et de leurs agents ( RSV
-170.11)
-Comm. B : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 173.31)
+Comm. A : Loi du 16.05.1961 sur la responsabilité de l’Etat, des communes et de leurs agents ( RSV 170.11)
+Comm. B : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 173.31)
