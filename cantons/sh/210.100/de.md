@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "210.100"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/72931/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/72933/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14429"
 format: "pdf"
 ---
@@ -174,7 +174,7 @@ Anfechtung der Adoption.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2013
 
 3
 
@@ -209,7 +209,7 @@ Ehe.
 16)
 4. Art. 268 Aussprechung der Adoptionen.
 5. Art. 378 Entgegennahme und Prüfung der Beschwerden
-76)
+76) 105)
 heimatlicher Vormundschaftsbehörden.
 6. Art. 660a Bezeichnung der Gebiete mit dauernden Boden13)
 verschiebungen.
@@ -375,24 +375,36 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
 
-210.100
-
 Art. 522
+25)
+
+BGBB
+Art. 39
+
+86)
+
+BGBB
+Art. 48
+5.
+
+102)
+
+210.100
 
 Abschluss von Verpfründungsverträgen im Zusammenhang
 mit
 Rechtsgeschäften
 über
 Grundstücke.
-25)
-BGBB
-Art. 39 Vereinbarungen über den Anrechnungswert
-und die Aufhebung oder die Abänderung des
-Zuweisungsanspruchs.
-86)
-BGBB
-Art. 48 Erklärung des Pächters über den Verzicht auf
+Vereinbarungen über den Anrechnungswert und
+die Aufhebung oder die Abänderung des Zuweisungsanspruchs.
+Erklärung des Pächters über den Verzicht auf
 das gesetzliche Vorkaufsrecht vor Vertragsabschluss.
+
+die Kindes- und Erwachsenenschutzbehörde bei:
+ZGB
+Art. 361
+Errichtung eines Vorsorgeauftrages.
 Art. 22
 
 26)
@@ -404,7 +416,8 @@ Handelsregisteramt zuständig.
 2 Die amtliche Beglaubigung von Unterschriften, Buchauszügen,
 Abschriften und dergleichen geschieht nach der bestehenden Gesetzgebung durch den Gemeinderatspräsidenten oder den durch
 die Gemeindeverfassung hiezu ermächtigten Beamten.
-3 Das Recht zur amtlichen Beglaubigung nach Abs. 2 steht auch
+3
+Das Recht zur amtlichen Beglaubigung nach Abs. 2 steht auch
 27)
 dem Grundbuchverwalter und dessen Stellvertreter zu.
 28)
@@ -414,19 +427,15 @@ Die Gemeinden sind berechtigt, die Beurkundung der in Art. 21
 Ziff. 2 und die Beglaubigung der in Art. 23 Abs. 2 vorgesehenen
 Geschäfte mit Genehmigung des Regierungsrates einer besonderen Amtsstelle zu übertragen.
 Art. 25
-1
-Die zu beurkundenden Schriftstücke können von den Beteiligten
+1 Die zu beurkundenden Schriftstücke können von den Beteiligten
 selbst abgefasst oder ihre Abfassung kann dem Beamten übertragen werden.
 2
 Der Beamte hat namentlich darüber zu wachen, dass die Identität
 und Urteilsfähigkeit der vor ihm erscheinenden Personen oder ihrer Vertreter festgestellt ist.
-3 Bevollmächtigte haben eine Vollmacht vorzuweisen. Von der erfolgten Vorweisung ist in der Urkunde selbst Vormerkung zu nehmen.
-4 Die Willensmeinung soll in der Urkunde klar und vollständig niedergelegt sein.
-5 Der Urkundsbeamte ist für die Beobachtung der gesetzlichen
-Formen und für die wahrheitsgetreue Darstellung des von ihm beurkundeten Vorganges verantwortlich.
+
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 7
 
@@ -434,15 +443,19 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
 
+3
+Bevollmächtigte haben eine Vollmacht vorzuweisen. Von der erfolgten Vorweisung ist in der Urkunde selbst Vormerkung zu nehmen.
+4
+Die Willensmeinung soll in der Urkunde klar und vollständig niedergelegt sein.
+5 Der Urkundsbeamte ist für die Beobachtung der gesetzlichen
+Formen und für die wahrheitsgetreue Darstellung des von ihm beurkundeten Vorganges verantwortlich.
+
 Art. 26
-Die öffentliche Urkunde muss von den mitwirkenden Personen
+1 Die öffentliche Urkunde muss von den mitwirkenden Personen
 eigenhändig unterzeichnet werden.
-2
-Kann ein Mitwirkender nicht unterzeichnen, so hat der Urkundsbeamte diesen Umstand unter Angabe des Grundes in der Urkunde zu erwähnen und einen Zeugen beizuziehen.
+2 Kann ein Mitwirkender nicht unterzeichnen, so hat der Urkundsbeamte diesen Umstand unter Angabe des Grundes in der Urkunde zu erwähnen und einen Zeugen beizuziehen.
 3 Bei der Beurkundung von Verträgen auf Errichtung eines Grundpfandes genügt das Erscheinen des Schuldners oder seines Vertreters. Die Mitwirkung des Gläubigers kann durch eine schriftliche
 Erklärung ersetzt werden.
-1
-
 Art. 27
 1 Muss die öffentliche Urkunde in einer fremden Sprache errichtet
 werden oder versteht ein Mitwirkender die deutsche Sprache nicht,
@@ -453,33 +466,32 @@ bei.
 dass die Übersetzung gewissenhaft erfolgt sei.
 3 Der Übersetzer kann zugleich Zeuge sein.
 Art. 28
-1
-Der Beamte bescheinigt auf der Urkunde, dass sie den ihm mitgeteilten Parteiwillen enthalte und den Mitwirkenden zur Kenntnis
+1 Der Beamte bescheinigt auf der Urkunde, dass sie den ihm mitgeteilten Parteiwillen enthalte und den Mitwirkenden zur Kenntnis
 gebracht worden sei. Er bezeichnet auf der Urkunde Ort und Tag
 der Errichtung und setzt seiner Unterschrift sein Siegel oder seinen
 Stempel bei.
-2 Die Nichtbeobachtung der Vorschrift über Beisetzung von Siegel
+2
+Die Nichtbeobachtung der Vorschrift über Beisetzung von Siegel
 oder Stempel hat indessen die Ungültigkeit des beurkundeten
 Rechtsgeschäftes nicht zur Folge.
 3 Die besonderen Formvorschriften des Zivilgesetzbuches und ihre
 Bedeutung für die Gültigkeit bestimmter Rechtsgeschäfte bleiben
 vorbehalten.
-28)
-
-Art. 29
-1 Die Urkundsbeamten führen über die von ihnen gefertigten Urkunden genaue Register. Beurkundungen sind fortlaufend zu registrieren; Beglaubigungen sind in der Beglaubigungskontrolle vorzumerken.
-2
-Sofern die Urschrift nicht beim Urkundsbeamten verbleibt, merkt
-er den wesentlichen Inhalt der Urkunde im Register an.
 8
 
 Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
 
-Art. 30
-
 210.100
+
+28)
+
+Art. 29
+1 Die Urkundsbeamten führen über die von ihnen gefertigten Urkunden genaue Register. Beurkundungen sind fortlaufend zu registrieren; Beglaubigungen sind in der Beglaubigungskontrolle vorzumerken.
+2 Sofern die Urschrift nicht beim Urkundsbeamten verbleibt, merkt
+er den wesentlichen Inhalt der Urkunde im Register an.
+Art. 30
 
 29)
 
@@ -489,15 +501,19 @@ Art. 31
 2 Die durch das Zivilgesetzbuch vorgeschriebenen Veröffentlichungen, öffentlichen Aufforderungen und Auskündigungen erfolgen im
 kantonalen Amtsblatt und, wo das Gesetz es verlangt, im schwei76)
 zerischen Handelsamtsblatt.
-2bis Für freiwillige öffentliche Versteigerung von Grundstücken und
+bis
+2
+Für freiwillige öffentliche Versteigerung von Grundstücken und
 Fahrnissen genügt die Auskündung durch den Ortsweibel, durch
 92)
 öffentlichen Anschlag oder durch Publikation in Lokalblättern.
-2ter Die durch Art. 112c der eidgenössischen Verordnung über das
-Handelsregister vom 7. Juni 1937 vorgeschriebene Veröffentlichung der Eintragungen über die Gemeinschaftsvertreter (Art. 341
-92)
-ZGB) erfolgt durch das kantonale Amtsblatt.
-3 Die zuständige Behörde bestimmt, wie oft die Veröffentlichung
+2ter
+Die durch Art. 112c der eidgenössischen Verordnung über das
+Handelsregister vom 7. Juni 1937 vorgeschriebene Veröffentlichung der Eintragungen über die Gemeinderschaftsvertreter (Art.
+92), 106)
+341 ZGB) erfolgt durch das kantonale Amtsblatt.
+3
+Die zuständige Behörde bestimmt, wie oft die Veröffentlichung
 stattfinden und ob sie noch in andern Blättern erfolgen soll.
 
 Zweiter Abschnitt
@@ -511,23 +527,9 @@ Die Schaffhauser Polizei ist zuständig, im Krisenfall die sofortige
 Ausweisung der verletzenden Person aus der gemeinsamen Wohnung zu verfügen (Art. 28b Abs. 4 ZGB). Das Verfahren richtet sich
 nach Art. 24a ff. des Polizeiorganisationsgesetzes.
 
-B. Zivilstandswesen
-
-91)
-
-84)
-
-Art. 32
-1
-Der Kanton Schaffhausen bildet einen einzigen Zivilstandskreis.
-2
-Der Regierungsrat regelt die Führung des Zivilstandsamtes, die
-Wahl der Zivilstandsbeamten sowie die Gebühren.
-3
-Er kann die Führung des Zivilstandsamtes einer Gemeinde übertragen.
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2014
 
 9
 
@@ -535,8 +537,16 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
 
-4
-Die Finanzierung des Zivilstandswesens erfolgt durch den Kanton.
+B. Zivilstandswesen 91)
+84)
+
+Art. 32
+1
+Der Kanton Schaffhausen bildet einen einzigen Zivilstandskreis.
+2 Der Regierungsrat regelt die Führung des Zivilstandsamtes, die
+Wahl der Zivilstandsbeamten sowie die Gebühren.
+3 Er kann die Führung des Zivilstandsamtes einer Gemeinde übertragen.
+4 Die Finanzierung des Zivilstandswesens erfolgt durch den Kanton.
 
 C. Körperschaften des kantonalen Rechtes 91)
 Art. 33
@@ -553,16 +563,10 @@ Auf alle diese Körperschaften finden die Art. 53 bis 58 und 64 bis
 79 des Zivilgesetzbuches entsprechende Anwendung, sofern sich
 nicht aus den besondere Gesetzen, aus dem Bestehen von Teilrechten der Mitglieder oder aus den folgenden Bestimmungen Abweichungen ergeben.
 Art. 35
-1 In den Versammlungen von Körperschaften mit Teilrechten der
+1
+In den Versammlungen von Körperschaften mit Teilrechten der
 Mitglieder ist nicht nach Personen, sondern nach Teilrechten zu
 stimmen.
-2 Bei Wahlen und Beschlüssen entscheidet die Mehrheit der in der
-Versammlung vertretenen Teilrechte.
-3 Jedem vollen Teilrecht steht eine ganze Stimme zu. Bruchteile
-eines Teilrechtes haben ein ihrer Bruchzahl entsprechendes
-Stimmrecht.
-4
-Niemand darf, sofern die Statuten nicht etwas anderes festsetzen, bei einer Abstimmung mehr als einen Drittel sämtlicher Teilrechte vertreten.
 
 10
 
@@ -571,6 +575,15 @@ Schaffhauser Rechtsbuch 1997
 Einführungsgesetz zum ZGB
 
 210.100
+
+2
+Bei Wahlen und Beschlüssen entscheidet die Mehrheit der in der
+Versammlung vertretenen Teilrechte.
+3
+Jedem vollen Teilrecht steht eine ganze Stimme zu. Bruchteile
+eines Teilrechtes haben ein ihrer Bruchzahl entsprechendes
+Stimmrecht.
+4 Niemand darf, sofern die Statuten nicht etwas anderes festsetzen, bei einer Abstimmung mehr als einen Drittel sämtlicher Teilrechte vertreten.
 
 Art. 36
 Vertretung in der Versammlung einer Körperschaft mit Teilrechten
@@ -593,29 +606,28 @@ A. Eherecht
 
 76)
 
-74)
+104)
 
 Art. 39a
-Die Inkassohilfe gemäss Art. 131 Abs. 1 ZGB obliegt der Vormundschaftsbehörde. Der Gemeinderat ist befugt, diese Aufgabe
-einer anderen Gemeindebehörde oder einer privaten Inkassostelle
-zu übertragen.
-14)
-
-Art. 40
-Die Ehe- und Familienberatung (Art. 171 ZGB) erfolgt durch private
-Beratungsstellen. Nötigenfalls richte der Kanton eine Beratungsstelle ein.
+Die Inkassohilfe gemäss Art. 131 Abs. 1 ZGB obliegt dem Gemeinderat. Er kann diese Aufgabe einer anderen Stelle zuweisen
+oder einer privaten Inkassostelle übertragen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2013
 
 11
 
 210.100
 
 Einführungsgesetz zum ZGB
+14)
 
-B. Kindesrecht 6)
+Art. 40
+Die Ehe- und Familienberatung (Art. 171 ZGB) erfolgt durch private
+Beratungsstellen. Nötigenfalls richte der Kanton eine Beratungsstelle ein.
+
+B. Kindesrecht
 I.
 
 Unterhaltsanspruch
@@ -623,23 +635,20 @@ Unterhaltsanspruch
 a)
 
 Unterhaltsverträge
-76)
 
 Art. 41
-Die Genehmigung von Unterhaltsbeiträgen im Sinne von Art. 287
-Abs. 2 und Art. 288 Abs. 2 ZGB obliegt dem für die Aufsicht im
-Vormundschaftswesen zuständigen Departement.
 
 b)
 
+103)
+
 Inkassohilfe
-6)
+104)
 
 Art. 42
-Die Inkassohilfe gemäss Art. 290 ZGB obliegt der Vormundschaftsbehörde. Der Gemeinderat ist befugt, diese Aufgabe einer
-anderen Gemeindebehörde oder einer privaten Inkassostelle zu
-77)
-übertragen. ...
+Die Inkassohilfe gemäss Art. 290 ZGB obliegt dem Gemeinderat.
+Er kann diese Aufgabe einer anderen Stelle zuweisen oder einer
+privaten Inkassostelle übertragen.
 
 c)
 
@@ -649,8 +658,7 @@ Art. 42a
 1 Die Wohnsitzgemeinde leistet Kindern auf Gesuch hin Vorschüsse für den Unterhalt, wenn die Eltern ihrer Unterhaltspflicht nicht
 6)
 rechtzeitig nachkommen.
-2
-An die nicht eingebrachten Vorschüsse leistet der Kanton einen
+2 An die nicht eingebrachten Vorschüsse leistet der Kanton einen
 6)
 Beitrag von 30 Prozent.
 3
@@ -660,85 +668,91 @@ Verordnungsweg .
 
 II.
 
-Kindesschutz
+Pflegekinder und Jugendhilfe 104)
 
 a)
 
-Allgemeines
-6)
+Pflegekinder
+
+104)
+
+104)
 
 Art. 43
-1
-Der Vormundschaftsbehörde obliegen die ihr im Rahmen des
-Kindesschutzes zugewiesenen Aufgaben (Art. 307 bis 315b
-76)
-ZGB).
-2 Wer von einem Fall erfährt, der zu Kindesschutzmassnahmen
-Anlass geben kann, ist gehalten, ihn der Vormundschaftsbehörde
-zu melden.
+Der Regierungsrat bezeichnet die für die Bewilligung der Aufnahme von Pflegekindern zuständige Behörde und erlässt die entsprechenden Ausführungsbestimmungen.
+
 12
 
 Schaffhauser Rechtsbuch 1997
+
+210.100
 
 Einführungsgesetz zum ZGB
 
 b)
 
-210.100
+Jugendhilfe 104)
+104)
 
-Entziehung der elterlichen Sorge 76)
-12)
+Art. 44
+Der Regierungsrat bezeichnet die zur Sicherung der Zusammenarbeit in der Jugendhilfe zuständige Behörde und erlässt die entsprechenden Ausführungsbestimmungen.
 
-Art. 43a
-76)
-Die Entziehung der elterlichen Sorge
-gemäss Art. 311 ZGB und
-die Anordnung der entsprechenden Massnahmen bei Veränderung
-der Verhältnisse gemäss Art. 313 ZGB erfolgt durch das zuständige Departement auf Antrag der Vormundschaftsbehörde.
-Art. 43b
+C. Kindes- und Erwachsenenschutz 104)
+I.
 
-33)
+Organisation und Zuständigkeit 104)
+104)
 
-6)
+Art. 45
+1 Das Kindes- und Erwachsenenschutzrecht wird durch die Kindesund Erwachsenenschutzbehörde als erstinstanzliche Entscheidbehörde und das Obergericht als Beschwerde- und Aufsichtsinstanz
+vollzogen.
+2 Die Organisation und Zuständigkeit richtet sich nach dem Justizgesetz.
 
-Art. 43c
-Wo es notwendig ist, trifft die Vormundschaftsbehörde vor der
-endgültigen Erledigung des Entziehungsverfahrens die geeigneten
-Massnahmen (Art. 307 ff. ZGB).
-6)
+II.
 
-Art. 43d
-Die Kostenfolgen richten sich sinngemäss nach Art. 60 dieses Gesetzes.
-6)
+Verfahren 102)
 
-Art. 43e
-1 Die Entziehung der elterlichen Sorge 76) gemäss Art. 312 ZGB
-und die Anordnung der entsprechenden Massnahmen bei Veränderung der Verhältnisse gemäss Art. 313 ZGB erfolgt durch die
-Vormundschaftsbehörde.
-2 ... 33)
+a)
+
+Allgemeine Bestimmungen 102)
+104)
+
+Art. 46
+1 Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde
+richtet sich nach Art. 443 ff. ZGB und den nachfolgenden Bestimmungen.
+2 Das Beschwerdeverfahren vor dem Obergericht richtet sich nach
+Art. 450 ff. ZGB und den nachfolgenden Bestimmungen.
+3
+Im Übrigen sind die Bestimmungen der Zivilprozessordnung
+sinngemäss anwendbar.
+
+b)
+
+Beschleunigungsgebot
+
+102)
+
+104)
+
+Art. 47
+1 Die Verfahren sind beförderlich durchzuführen.
+2
+Es gibt keine Gerichtsferien.
 
 c)
 
-Pflegekinder
-83)
+Ausschluss der Öffentlichkeit
 
-Art. 43f
-Der Regierungsrat bezeichnet die für die Bewilligung der Aufnahme von Pflegekindern zuständige Behörde und erlässt die entsprechenden Ausführungsbestimmungen.
+102)
 
-d)
+104)
 
-Jugendhilfe
-35)
-
-Art. 43g
-Der Regierungsrat bezeichnet die zuständige kantonale Behörde
-zur Sicherung der Zusammenarbeit in der Jugendhilfe und erlässt
-36)
-eine entsprechende Verordnung .
-
+Art. 48
+1
+Die Verfahren sind nicht öffentlich.
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2013
 
 13
 
@@ -746,106 +760,114 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
 
-C. Heimstätten
-Art. 44
-1 Die Errichtung von Familienheimstätten ist gestattet.
-2 Die erforderlichen Vollziehungsvorschriften werden vom Regierungsrate aufgestellt.
-
-D. Vormundschaft
-I.
-
-Zuständigkeit und Verfahren 12)
-
-a)
-
-Allgemeine Bestimmungen 37)
-35)
-
-Art. 45
-1 Vormundschaftsbehörde ist in der Regel der Gemeinderat. Er
-kann aus seiner Mitte eine besondere Vormundschaftsbehörde mit
-wenigstens drei Mitgliedern bestellen.
 2
-Der Schreiber der Vormundschaftsbehörde und sein Stellvertreter
-werden vom Gemeinderat gewählt.
-12)
+Die Beratungen der Behörde finden unter Ausschluss der Verfahrensbeteiligten und der Öffentlichkeit statt.
 
-Art. 45a
-1 Das vom Regierungsrat bestimmte zuständige Departement ist
-Aufsichtsbehörde im Vormundschaftswesen.
-2
-Es obliegen ihm nebst den sich aus dem Schweizerischen Zivilgesetzbuch ergebenden Aufgaben die Erledigung der gegen Beschlüsse der Vormundschaftsbehörden erhobenen Beschwerden
-sowie die Nachprüfung und endgültige Genehmigung der Rechnungen und Berichte der Träger vormundschaftlicher Massnahmen.
-3 Es übt die administrative Aufsicht über die Vormundschaftsbehörden aus und erlässt die erforderlichen Weisungen.
-12)
+d)
 
-Art. 46
-Über die Geschäftsführung der Vormundschaftsbehörden erlässt
-38)
-der Regierungsrat eine Verordnung .
-12)
+Abklärungen
 
-Art. 47
+102)
+
+104)
+
+Art. 49
+1 Eine geeignete Stelle oder eine geeignete Person, die nicht Mitglied der Kindes- und Erwachsenenschutzbehörde sein muss,
+kann mit Abklärungen beauftragt werden.
+2 Sie erstattet der Behörde über ihre Abklärungen einen kurzen Bericht. Diese bestimmt dann, ob das Verfahren weiterzuführen oder
+einzustellen ist.
+3 Die Einstellung ist den Verfahrensbeteiligten mitzuteilen, soweit
+nicht wichtige Gründe dagegen sprechen.
+
+e)
+
+Verfahrensleitung und Instruktion
+
+102)
+
+104)
+
+Art. 50
+1 Die Vorsitzende bzw. der Vorsitzende der Gesamtbehörde oder
+der Kammer leitet das Verfahren. Sie oder er kann die Verfahrensleitung an ein anderes Mitglied der KESB delegieren.
+2 Die Mitglieder des Fachsekretariats unterstützen die Verfahrensleitung. Sie wirken bei der Instruktion der Fälle und bei der Entscheidfindung mit, haben beratende Stimme, erarbeiten unter der
+Verantwortung der Verfahrensleitung Referate, führen in der Regel
+das Verhandlungsprotokoll und redigieren die Entscheide.
+
+f)
+
+Anhörung und Zeugeneinvernahmen
+
+102)
+
+104)
+
+Art. 51
 1
-Die Vormundschaftsbehörde ernennt die Vormünder, Beiräte und
-Beistände und teilt diesen unverzüglich ihre Ernennung schriftlich
-mit.
-2 Sie gibt dem zuständigen Departement von der Ernennung
-Kenntnis.
+Die Verfahrensleitung kann auch die Mitglieder des Fachsekretariates oder andere geeignete Personen mit Anhörungen und Zeugeneinvernahmen beauftragen.
+2 Der wesentliche Inhalt ist in einem Protokoll festzuhalten. Bei
+Kindern sind nur die für den Entscheid wesentlichen Ergebnisse zu
+protokollieren. Zur Unterstützung der Protokollführung können
+Tonaufnahmegeräte verwendet werden.
+3 Das Protokoll wird durch die protokollführende Person unterzeichnet.
+
 14
 
 Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
 
-Art. 48
+g)
 
-33)
-
-Art. 49
-
-33)
+Mitteilungspflicht
 
 210.100
 
-12)
+102)
 
-Art. 50
-1 Das zuständige Departement entscheidet aufgrund eines Berichtes der Vormundschaftsbehörde über die Bewilligung zur Errichtung einer Familienvormundschaft.
-2 Es bestellt nach Anhörung dieser Behörde den Familienrat.
-Art. 51
-Unter Vorbehalt der Art. 380 und 381 des Zivilgesetzbuches können die Vormundschaftsbehörden das Amt eines Vormundes oder
-Beistandes einem ständigen Vormundschaftsbeamten übertragen.
-12)
+104)
 
 Art. 52
-Das Amt des Vormundes können ablehnen: Die Mitglieder des Regierungsrates sowie die Mitglieder und Schreiber des Obergerichtes und der Vormundschaftsbehörden.
+1
+Falls eine Anordnung der Kindes- und Erwachsenenschutzbehörde eine Änderung des Eintrags im Einwohnerregister zur Folge
+hat, informiert die Behörde die Register führende Gemeinde.
+2 Vor der Anordnung von kindes- und erwachsenenschutzrechtlichen Massnahmen mit voraussichtlich erheblicher Kostenfolge für
+die Gemeinden, insbesondere bei Fremdplatzierungen, wird die
+zuständige Berufsbeistandschaft sowie die betroffene Gemeinde in
+der Regel informiert. Vorsorgliche Massnahmen bleiben vorbehalten.
 
-b)
+h)
 
-Entmündigung 12)
-12)
+Begründung 102)
+104)
 
 Art. 53
-1 Die Vormundschaftsbehörde ist zuständig für die Anordnung und
-die Aufhebung der vormundschaftlichen Massnahmen, sofern das
-Gesetz keine andere Zuständigkeit vorsieht.
-2 Das Entmündigungsverfahren wird auf Anzeige von Verwandten,
-Behörden oder von Amtes wegen eingeleitet.
-3
-Die Vormundschaftsbehörde führt die notwendigen Erhebungen
-von Amtes wegen durch. Sie hört die zu entmündigende Person
-an.
-12)
+1 Der Entscheid des Obergerichts ist zu begründen und den am
+Verfahren Beteiligten schriftlich mitzuteilen. Vorher kann eine Eröffnung mündlich oder durch Zustellung des Dispositivs stattfinden.
+2 Wird der Entscheid ohne schriftliche Begründung eröffnet, weist
+das Obergericht die Verfahrensbeteiligten darauf hin, dass der
+Entscheid rechtskräftig wird, wenn innert 30 Tagen keine Partei eine schriftliche Begründung verlangt.
+
+III. Kosten und Entschädigung 102)
+a)
+
+Verfahrenskosten 102)
+104)
 
 Art. 54
-1 Der Entmündigung wegen Geisteskrankheit oder Geistesschwäche hat die Begutachtung durch einen Sachverständigen vorauszugehen. In der Regel erfolgt sie durch den Chefarzt oder einen
-Oberarzt der kantonalen Psychiatrischen Klinik Breitenau oder einen anderen im Kanton Schaffhausen zugelassenen Facharzt für
-Psychiatrie. Der Gutachter kann den behandelnden Arzt anhören.
+1 Die Kosten der Kindes- und Erwachsenenschutzbehörde bestehen aus den Gebühren für die amtliche Tätigkeit und allfälligen Barauslagen. Die Gebühr beträgt zwischen Fr. 100.-- und Fr. 10'000.- und richtet sich nach dem Aufwand und der Schwierigkeit des
+Geschäftes. Die Interessen der gebührenpflichtigen Person und ihre wirtschaftliche Leistungsfähigkeit können berücksichtigt werden.
+Kostenvorschüsse werden in der Regel nicht verlangt.
+2 Minderjährigen dürfen keine Kosten auferlegt werden. Den Eltern
+minderjähriger Betroffener dürfen Kosten auferlegt werden, sofern
+sie nicht bedürftig sind.
+3
+Aus zureichenden Gründen können die Gebühren ganz oder teilweise erlassen werden. Bei mutwilligem oder leichtfertigem Verhalten können eine Ordnungsbusse bis Fr. 1'000.-- sowie die Kosten
+auferlegt werden.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2013
 
 15
 
@@ -853,49 +875,51 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
 
-2
-Das Gutachten hat sich auch über die Zulässigkeit einer Anhörung des zu Entmündigenden durch die Vormundschaftsbehörde
-auszusprechen.
+4
+
+Das Obergericht regelt das Nähere.
+
+b)
+
+Parteientschädigung 102)
+104)
 
 Art. 55
+1 Für das Verfahren vor der Kindes- und Erwachsenenschutzbehörde werden in der Regel keine Parteientschädigungen zugesprochen.
+2 Im Beschwerdeverfahren vor dem Obergericht ist bei Obsiegen
+eine Parteientschädigung zuzusprechen.
 
-33)
+IV. Berufsbeistandschaften und private Beistände 102)
+a)
+
+Organisation 102)
+104)
 
 Art. 56
+1 Die Gemeinden führen Berufsbeistandschaften. Eine Zusammenarbeit zwischen den Gemeinden richtet sich nach dem Gemeindegesetz.
+2 Im Kanton Schaffhausen hat es höchstens vier Berufsbeistandschaften. Die fachliche Eignung der Mitarbeitenden muss durch
+Ausbildung oder Praxis nachgewiesen sein.
+3 Das Arbeitspensum der Berufsbeistände beträgt mindestens 40
+Stellenprozente. Die Kindes- und Erwachsenenschutzbehörde
+kann Ausnahmen bewilligen.
+4
+Im Übrigen ist die Organisation der Berufsbeistandschaft Sache
+der Gemeinden.
 
-33)
+b)
+
+Zuständigkeit 102)
+104)
 
 Art. 57
-Die Vormundschaftsbehörde trifft schon vor der Durchführung des
-Entmündigungsverfahrens die erforderlichen Sicherungsmassregeln und bestellt nötigenfalls vorläufig eine Vertretung.
-Art. 58
-
-33)
-
-Art. 59
-
-33)
-
-Art. 60
-Die durch die Entmündigung oder ihre Aufhebung verursachten
-Kosten fallen in der Regel zu Lasten des zu Entmündigenden, Bevormundeten oder Verbeiständeten. Sie können auch der Gemeinde sowie bei Verschulden ganz oder teilweise einem Antragsteller
-überbunden werden.
-
-c)
-
-Rechtsmittel 12)
-12)
-
-Art. 60a
-1 Gegen Beschlüsse der Vormundschaftsbehörde kann gemäss
-Art. 420 Abs. 2 ZGB Beschwerde beim zuständigen Departement
-erhoben werden.
-2 Gegen Verfügungen und Beschwerdeentscheide des Departements kann Verwaltungsgerichtsbeschwerde beim Obergericht erhoben werden.
-12)
-
-Art. 60b
-Zur Erhebung der Verwaltungsgerichtsbeschwerde ist berechtigt,
-wer an der Änderung oder Aufhebung der Anordnung ein schutzwürdiges eigenes Interesse hat.
+1
+Die Berufsbeistandschaften
+a) übernehmen die Betreuungs- und Verwaltungsmandate, welche die Kindes- und Erwachsenenschutzbehörde nicht einem
+privaten Mandatsträger überträgt;
+b) sorgen in Absprache mit der Kindes- und Erwachsenenschutzbehörde für eine regelmässige Weiterbildung der Berufsbeistände;
+c) weisen die Kindes- und Erwachsenenschutzbehörde auf hilfsbedürftige Personen hin;
+d) unterstützen die Kindes- und Erwachsenenschutzbehörde bei
+deren Vorabklärungen.
 
 16
 
@@ -905,48 +929,50 @@ Einführungsgesetz zum ZGB
 
 210.100
 
-12)
-
-Art. 60c
-Im übrigen finden auf das Beschwerdeverfahren die Bestimmungen über das Rekursverfahren (Art. 16–29 VRG) und auf das verwaltungsgerichtliche Beschwerdeverfahren die Vorschriften von
-Art. 34–50 VRG Anwendung, soweit sich nicht aus dem Bundesrecht und den Vorschriften dieses Gesetzes Abweichungen ergeben.
-12)
-
-Art. 60d
-Bei schwerwiegenden Eingriffen in die persönliche Freiheit und in
-die Elternrechte, insbesondere bei der Bestellung eines Beistands
-oder Beirats, bei der Entmündigung und der Entziehung der elterli76)
-chen Sorge
-oder Obhut sowie bei den entsprechenden Aufhebungsakten können alle Mängel des Verfahrens und der angefochtenen Anordnung gerügt werden.
-
-II.
-
-Die Führung der Vormundschaft 12)
-
-Art. 61
-1
-Das Inventar ist gemäss Art. 398 Abs. 1 und 2 ZGB und nach den
-35)
-steuerrechtlichen Vorschriften aufzunehmen.
 2
-Die zur Inventur zugezogenen Personen sind auf die Straffolgen
-der Vermögensverheimlichung und des Steuerbetruges ausdrück35)
-lich aufmerksam zu machen.
-3 Das Inventar ist unter Mitwirkung der zuständigen Vormundschaftsbehörde auch bei der Familienvormundschaft nach den
-Vorschriften dieses Gesetzes aufzunehmen.
-Art. 62
-Die Aufnahme eines öffentlichen Inventars mit Rechnungsruf (Art.
-398 ZGB) erfolgt nach den Vorschriften über das öffentliche Inventar des Erbrechtes.
-Art. 63
-Wertschriften, Kostbarkeiten, wichtige Dokumente und dergleichen
-sind, soweit es die Verwaltung des Mündelvermögens gestattet,
-der Vormundschaftsbehörde zu übergeben. Sie sorgt für die Ver39)
-wahrung in der waisenamtlichen Schirmlade
-oder bei der Kantonalbank, der Schweizerischen Nationalbank und erforderlichenfalls bei einem andern Gewähr bietenden Bankinstitut.
+Die Kindes- und Erwachsenenschutzbehörde kann bei Säumnis,
+insbesondere bei Fehlen eines geeigneten Berufsbeistandes, auf
+Kosten der Berufsbeistandschaften Ersatzmassnahmen ergreifen.
+
+c)
+
+Entschädigung der Beistände 102)
+33)
+
+Art. 58
+1 Die Entschädigung des Beistandes beträgt pro Jahr zwischen Fr.
+500.-- und Fr. 3’000.-- zuzüglich der notwendigen Spesen.
+2 Bei besonders schwierigen Verhältnissen, die ausserordentliche
+Mühe erfordern, kann eine höhere Entschädigung zugebilligt werden.
+3 Bei einem Reinvermögen von weniger als Fr. 25'000.-- erfolgt die
+Entschädigung des privaten Beistandes vorab aus der Staatskasse; die Kindes- und Erwachsenenschutzbehörde fordert die Beträge jährlich von den Berufsbeistandschaften zurück.
+4 Der Regierungsrat regelt das Nähere.
+
+V. Fürsorgerische Unterbringung 102)
+a)
+
+Ambulante Massnahmen 102)
+104)
+
+Art. 59
+1 Die Kindes- und Erwachsenenschutzbehörde kann jederzeit eine
+ambulante Massnahme anordnen, sofern diese als geeignet erscheint, eine Unterbringung, eine Zurückbehaltung oder einen
+Rückfall bei einer Entlassung zu vermeiden. Insbesondere ist dies
+die Auflage:
+a) sich bei einer Behörde oder Fachstelle zu melden und ihr Auskunft zu geben;
+b) regelmässig eine fachliche Beratung oder Begleitung in Anspruch zu nehmen oder sich einer Therapie oder einer Entziehungskur zu unterziehen;
+c) bestimmte Medikamente einzunehmen, sofern die Voraussetzungen von Art. 434 ZGB gegeben sind;
+d) ein bestimmtes Gebiet nicht zu verlassen oder zu meiden.
+2 Sie kann den Beistand oder andere von ihr Beauftragte ermächtigen, die Wohnung der betroffenen Person in deren Anwesenheit
+zu betreten sowie die Befolgung der ambulanten Massnahme zu
+kontrollieren.
+3
+Ambulante Massnahmen sind aufzuheben, wenn sie ihren Zweck
+erfüllt haben. Sie fallen bei einer fürsorgerischen Unterbringung in
 
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2013
 
 17
 
@@ -954,196 +980,82 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
 
-Art. 64
-Die Vormundschaftsbehörde lässt sich vom Vormund ordentlicherweise alljährlich, ausserordentlicherweise sooft es nötig ist,
-auf einen von ihr bestimmten Zeitpunkt Bericht erstatten über die
-persönlichen Verhältnisse des Bevormundeten, insbesondere über
-dessen Aufenthalt, Betätigung, geistiges und körperliches Befinden.
-2 In gleicher Weise hat der Vormund über die gesamte Vermögensverwaltung Rechnung abzulegen.
-3 Die Vormundschaftsbehörde übt besonders Kontrolle darüber,
-dass die Vormünder auf das leibliche und geistige Wohl Obacht
-geben.
+der Regel als gegenstandslos dahin, spätestens jedoch zwei Jahre
+nach ihrer Anordnung.
+
+b)
+
+Sanktionen 102)
+104)
+
+Art. 60
+1 Bei Nichtbefolgen der ambulanten Massnahme kann die Kindesund Erwachsenenschutzbehörde anordnen:
+a) eine Ordnungsbusse bis zu Fr. 1'000.--;
+b) die zwangsweise Vollstreckung.
+2 Sie muss der betroffenen Person die zwangsweise Vollstreckung
+unter Ansetzung einer angemessenen Frist zur Erfüllung vorher
+androhen. In dringlichen Fällen kann sie von einer Androhung absehen.
+
+c)
+
+Ärztliche Unterbringung 102)
+104)
+
+Art. 61
 1
+Neben der Kindes- und Erwachsenenschutzbehörde kann die
+fürsorgerische Unterbringung angeordnet werden für eine Dauer
+von bis zu sechs Wochen
+a) durch den Bezirksarzt oder seine Stellvertretung in den Fällen
+gemäss Art. 427 Abs. 2 und Art. 429 Abs. 1 ZGB;
+b) durch einen in der Schweiz zur selbständigen Berufsausübung
+zugelassenen Arzt in den Fällen gemäss Art. 429 Abs. 1 ZGB;
+2 Die ärztlichen Unterbringungsentscheide sind der Kindes- und
+Erwachsenenschutzbehörde mitzuteilen.
 
-Art. 65
-1 Die erste Vormundschaftsrechnung soll vom Vormund auf Grundlage der ihm übergebenen Abschrift des Inventars und jede folgende auf Grund der vorangegangenen erstellt werden. Die Rechnung muss klare Auskunft über die Veränderung des Vermögens
-während der Rechnungsperiode und den Vermögensbestand geben.
-2 Die Rechnung ist vom Vormund zu unterzeichnen und im Doppel
-mit allen Belegen der Vormundschaftsbehörde einzureichen.
-12)
+d)
 
-Art. 66
-Die Vormundschaftsbehörde prüft die Rechnungen und Berichte
-der Träger vormundschaftlicher Massnahmen, trägt das Ergebnis
-der Prüfung in Beschlussform ein und übermittelt sie dem zuständigen Departement zur Nachprüfung und endgültigen Genehmigung.
-12)
+Nachbetreuung 102)
+104)
 
-Art. 67
-Über die Berichterstattung und Rechnungsstellung des Beistands
-fasst die Vormundschaftsbehörde von Fall zu Fall die notwendigen
-Beschlüsse.
-Art. 68
-1 Für die Verwaltung erhält der Vormund aus dem Vermögen des
-Bevormundeten eine Entschädigung, die von der Vormundschaftsbehörde je nach der Mühe, welche die Verwaltung verursachte,
-und je nach dem Ertrage des Vermögens auf jährlich höchstens 2
-Fr. vom Tausend des reinen Vermögens festgesetzt wird.
+Art. 62
+1 Besteht Rückfallgefahr, so beantragt der behandelnde Arzt vor
+der Entlassung bei der Kindes- und Erwachsenenschutzbehörde
+eine geeignete Nachbetreuung.
+2
+Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig, so holt sie vor ihrem Entscheid die Meinung der
+ärztlichen Leitung zu einer allfälligen Nachbetreuung ein.
 
 18
 
 Schaffhauser Rechtsbuch 1997
 
-210.100
-
-Einführungsgesetz zum ZGB
-
-2
-Bei besonders schwierigen Verwaltungen, die ausserordentliche
-Mühe erfordern, kann eine höhere Entschädigung zugebilligt werden.
-3
-Die Entschädigung des Beistandes wird von Fall zu Fall bestimmt.
-
-Art. 69
-1 Wird der Schaden, für den der Vormund und die Mitglieder der
-Vormundschaftsbehörde verantwortlich sind, nicht gedeckt, so haftet für den Ausfall die beteiligte Gemeinde, nach ihr der Staat.
-2 Für Schaden, welcher den Aufsichtsbehörden zur Last fällt, haftet, wenn er ungedeckt bleibt, der Staat.
-3 Bei Bewilligung eines Familienrates ist die Haftbarkeit der Gemeinde ausgeschlossen.
-
-III. Fürsorgerische Freiheitsentziehung
-a)
-
-12)
-
-Das Verfahren vor Verwaltungsbehörden
-
-Art. 69a
-1 Über die Unterbringung oder Zurückhaltung einer mündigen oder
-entmündigten Person in einer geeigneten Anstalt entscheidet das
-zuständige Departement auf Antrag der Vormundschaftsbehörde
-12)
-(Art. 397 a und 397 b ZGB).
-2 Liegt Gefahr im Verzuge, so kann der Präsident der Vormundschaftsbehörde die Unterbringung bis zum Entscheid des zuständigen Departements anordnen. Er trifft in diesem Fall auch die erforderlichen Vorkehrungen bezüglich geistesschwacher oder geis12)
-teskranker Hausgenossen (Art. 333 ZGB).
-3 Bei psychisch Kranken kann auch ein in der Schweiz praxisberechtigter Arzt die Unterbringung in einer geeigneten Anstalt an40)
-ordnen, sofern Gefahr im Verzuge liegt.
-4
-Bei freiwillig eingetretenen oder durch einen Arzt eingewiesenen
-psychisch kranken Personen entscheidet die Anstaltsleitung über
-die Zurückbehaltung und die Entlassung, soweit der Freiheitsentzug nicht mehr als 30 Tage beträgt. Soll dieser gegen den Willen
-der betroffenen Person länger dauern, entscheidet das zuständige
-12)
-Departement auf Antrag der Anstaltsleitung.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2003
-
-19
-
-210.100
-
-Einführungsgesetz zum ZGB
-
-Art. 69b
-Die betroffene Person ist vor dem Entscheid – sofern möglich –
-über die Gründe der Freiheitsentziehung zu unterrichten und dazu
-mündlich anzuhören.
-2
-Bei psychisch Kranken darf nur unter Beizug von Sachverständigen – in der Regel des Chefarztes oder eines Oberarztes der Kantonalen Psychiatrischen Klinik Breitenau – entschieden werden.
-1
-
-Art. 69c
-1 Es ist in jedem Fall zu prüfen, ob der betroffenen Person die nötige persönliche Fürsorge nicht mit andern geeigneten, weniger einschneidenden Massnahmen wie Verwarnung oder Weisungen,
-insbesondere über Aufenthalt, Berufsausübung, ärztliche Untersuchung und Betreuung, Verzicht auf alkoholische Getränke und
-Wirtshausverbot, erwiesen werden kann.
-2 Den Entscheid über solche Vormassnahmen trifft die Vormundschaftsbehörde.
-Art. 69d
-1 Jeder Entscheid ist zu begründen und der betroffenen Person
-schriftlich mitzuteilen. Er hat eine Rechtsmittelbelehrung zu enthalten.
-2 Die Vormundschaftsbehörde am Wohnsitz der betroffenen Person ist über die angeordnete Massnahme schriftlich zu benachrichtigen.
-Art. 69e
-Wer in eine Anstalt eintritt, ist durch die Anstaltsleitung sofort
-schriftlich zu unterrichten, dass er bei Zurückbehaltung oder bei
-Abweisung eines Entlassungsgesuches das Obergericht anrufen
-kann.
-Art. 69f
-1 Die in eine Anstalt eingewiesene oder freiwillig eingetretene
-mündige oder entmündigte Person ist auf ihr Begehren oder auf
-schriftliches Ersuchen einer ihr nahestehenden Person zu entlassen, sobald ihr Zustand es erlaubt.
-2 Dabei ist insbesondere auch zu prüfen, ob nicht andere Massnahmen wie Weisungen, insbesondere über Aufenthalt, Berufsausübung, ärztliche Nachbehandlung und Nachkontrolle, Verzicht auf alkoholische Getränke, Wirtshausverbot oder eine Unterstellung unter Schutzaufsicht, die Entlassung rechtfertigen.
-20
-
-Schaffhauser Rechtsbuch 1997
-
 Einführungsgesetz zum ZGB
 
 210.100
 
-3
-Den Entscheid über die Nachmassnahmen trifft das zuständige
-12)
-Departement auf Antrag der Anstaltsleitung.
+VI. Verantwortlichkeit 102)
+104)
 
-12)
+Art. 63
+Der Rückgriff des Kantons auf die Schaden verursachende Person
+richtet sich nach dem Haftungsgesetz. Private Beistände sind dabei den Berufsbeiständen gleichgestellt.
+Art. 64-69l
 
-Art. 69g
-Auf das Rechtsmittelverfahren betreffend Entscheide über Vorund Nachmassnahmen finden die Bestimmungen von Art. 60a–
-60d dieses Gesetzes Anwendung.
-
-b)
-
-Das gerichtliche Verfahren
-
-Art. 69h
-1 Gegen den Entscheid über die Unterbringung oder Zurückbehaltung in einer Anstalt und die Abweisung eines Entlassungsgesuches kann die betroffene oder eine ihr nahestehende Person innert
-zehn Tagen seit der Mitteilung beim Obergericht schriftlich Verwal12)
-tungsgerichtsbeschwerde erheben.
-2 Das Obergericht entscheidet als einzige kantonale Instanz möglichst rasch über das Begehren. Die Stelle, welche die Einweisung
-angeordnet hat, oder der Obergerichtspräsident können der Ver12)
-waltungsgerichtsbeschwerde aufschiebende Wirkung erteilen.
-3 Anstelle der Freiheitsentziehung kann das Obergericht auch andere geeignete Massnahmen anordnen oder der dafür zuständigen
-Behörde beantragen.
-Art. 69i
-1 Die betroffene Person ist vom Obergericht mündlich anzuhören.
-In begründeten Fällen genügt die Anhörung durch den Referenten.
-2
-Das Obergericht oder sein Präsident bestellt wenn nötig einen
-Rechtsbeistand.
-3
-Bei psychisch Kranken darf nur unter Beizug von Sachverständigen entschieden werden.
-12)
-
-Art. 69k
-Das Beschwerdeverfahren ist unentgeltlich, sofern es nicht mutwillig eingeleitet worden ist.
-Art. 69l
-1 Im übrigen finden die Bestimmungen über das verwaltungsgerichtliche Verfahren gemäss dem Gesetz über den Rechtsschutz in
-41)
-Verwaltungssachen (Art. 38–50)
-entsprechende Anwendung,
-
-Schaffhauser Rechtsbuch 1997
-
-1/2003
-
-21
-
-210.100
-
-Einführungsgesetz zum ZGB
-
-soweit sich nicht aus dem Bundesrecht und den Vorschriften dieses Gesetzes Abweichungen ergeben.
-2
-Mit der Verwaltungsgerichtsbeschwerde können alle Mängel des
-37)
-Verfahrens und der angefochtenen Anordnung gerügt werden.
+103)
 
 Vierter Abschnitt 42)
 
 Erbrecht
 A. Zuständigkeit
 Art. 70
-1 Erbschaftsbehörde ist die Vormundschaftsbehörde am letzten
-Wohnsitz des Erblassers. Sie kann ihre gesetzlichen Funktionen
-entweder selber ausüben oder durch einen von ihr gewählten Vertreter besorgen lassen.
+1
+Erbschaftsbehörde ist in der Regel der Gemeinderat am letzten
+Wohnsitz des Erblassers. Er kann aus seiner Mitte eine besondere
+Erbschaftsbehörde mit wenigstens drei Mitgliedern bestellen. Sie
+kann ihre gesetzlichen Funktionen entweder selbst ausüben oder
+104)
+durch einen von ihr gewählten Vertreter besorgen lassen.
 2 Aufsichtsbehörde ist das vom Regierungsrat bestimmte zuständi12)
 ge Departement.
 3 Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmun38)
@@ -1157,6 +1069,16 @@ an den Kanton; die andere Hälfte fällt an die Einwohnergemeinde
 43)
 seines letzten Wohnsitzes .
 
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+19
+
+210.100
+
+Einführungsgesetz zum ZGB
+
 C. Erbgang
 I.
 
@@ -1166,23 +1088,14 @@ Sicherungsmassregeln
 Art. 72
 Der Zivilstandsbeamte hat der Erbschaftsbehörde der letzten
 Wohnsitzgemeinde des Erblassers und dem zuständigen Departement jeden Todesfall anzuzeigen.
-22
-
-Schaffhauser Rechtsbuch 1997
-
-Einführungsgesetz zum ZGB
-
-210.100
-
 Art. 73
-Die Erbschaftsbehörde hat in allen Fällen, auch bei Nacherbeneinsetzung, über die Erbschaft ein amtliches Inventar aufzunehmen und alle zur Sicherung des Erbganges nötigen Massnahmen
+1 Die Erbschaftsbehörde hat in allen Fällen, auch bei Nacherbeneinsetzung, über die Erbschaft ein amtliches Inventar aufzunehmen und alle zur Sicherung des Erbganges nötigen Massnahmen
 zu treffen.
 2 Die Inventuraufnahme ist in der Regel binnen zwei Monaten seit
 dem Tode des Erblassers durchzuführen.
-3 Die zur Inventur zugezogenen Personen sind auf die Straffolgen
+3
+Die zur Inventur zugezogenen Personen sind auf die Straffolgen
 der Vermögensverheimlichung und des Steuerbetruges ausdrücklich aufmerksam zu machen.
-1
-
 Art. 74
 Die amtliche Siegelung der Erbschaft ist vorzunehmen, wenn sie
 zur Sicherung der Rechte und Ansprüche der Erbe notwendig
@@ -1199,21 +1112,19 @@ Art. 77
 Die Eröffnung der Verfügungen von Todes wegen (Testamente
 und Erbverträge) und die Mitteilung an die Beteiligten erfolgen
 durch die Erbschaftsbehörde.
+20
+
+Schaffhauser Rechtsbuch 1997
+
+Einführungsgesetz zum ZGB
+
+210.100
+
 Art. 78
 Die Erbschaftsbehörde stellt die Erbenbescheinigung aus:
 a) für gesetzliche Erben als Ausweis zur Durchführung von
 Rechtsgeschäften;
 b) für eingesetzte Erben nach Art. 559 ZGB.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2003
-
-23
-
-210.100
-
-Einführungsgesetz zum ZGB
 
 II.
 
@@ -1228,11 +1139,11 @@ setzen.
 
 D. Öffentliches Inventar
 Art. 80
-1 Das Begehren um Anordnung des öffentlichen Inventars ist innert
+1
+Das Begehren um Anordnung des öffentlichen Inventars ist innert
 Monatsfrist bei der Erbschaftsbehörde einzureichen (Art. 580, 570
 und 567 Abs. 2 ZGB).
-2
-Der Rechnungsruf ist im kantonalen Amtsblatt und, soweit notwendig, in weiteren Publikationsorganen auszuschreiben.
+2 Der Rechnungsruf ist im kantonalen Amtsblatt und, soweit notwendig, in weiteren Publikationsorganen auszuschreiben.
 Art. 81
 Über die Fortsetzung des Geschäftes des Erblassers durch einen
 Erben sowie über Sicherstellungsbegehren der Miterben entscheidet die Erbschaftsbehörde.
@@ -1240,25 +1151,26 @@ Art. 82
 Die Kosten des öffentlichen Inventars werden von der Erbschaft
 und, wo diese nicht ausreicht, von den Erben getragen, die es verlangt haben.
 
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+21
+
+210.100
+
+Einführungsgesetz zum ZGB
+
 E. Amtliche Liquidation
 Art. 83
 Zur Durchführung der amtlichen Liquidation sind die Erbschaftsbehörde oder der von ihr beauftragte Erbschaftsverwalter zuständig.
 
-24
-
-Schaffhauser Rechtsbuch 1997
-
-Einführungsgesetz zum ZGB
-
 F.
-
-210.100
 
 Erbteilung
 
 Art. 84
-1
-Die Erbteilung erfolgt unter Mitwirkung der Erbschaftsbehörde,
+1 Die Erbteilung erfolgt unter Mitwirkung der Erbschaftsbehörde,
 falls die Erben nicht schriftlich darauf verzichten.
 2 Die Mitwirkung geschieht im Sinne der Vermittlung, mit dem Ziel,
 einen rechtsverbindlichen Teilungsvertrag zu erwirken.
@@ -1271,20 +1183,28 @@ Erbschaftsbehörde auf Verlangen eines Erbes Lose zu bilden.
 Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über
 12)
 das bäuerliche Bodenrecht.
-2 Die von einem Erben verlangte Versteigerung einer Erbschaftssache wird von der Erbschaftsbehörde angeordnet. Landwirtschaftliche Gewerbe und Grundstücke dürfen nicht freiwillig versteigert
+2
+Die von einem Erben verlangte Versteigerung einer Erbschaftssache wird von der Erbschaftsbehörde angeordnet. Landwirtschaftliche Gewerbe und Grundstücke dürfen nicht freiwillig versteigert
 werden (Art. 69 des Bundesgesetzes über das bäuerliche Boden45) 12)
 recht) .
 3
 Können sich die Erben über die Art und die Bedingungen der
 Versteigerung nicht einigen, so entscheidet die Erbschaftsbehörde.
-4
-Die Erbschaftsbehörde ist zuständig für Entscheide gemäss Art.
+4 Die Erbschaftsbehörde ist zuständig für Entscheide gemäss Art.
 613 ZGB.
 5 Die ordentlichen Gerichte sind zuständig für zivilrechtliche Klagen
 gemäss Art. 82 des Bundesgesetzes über das bäuerliche Boden45) 12)
 recht .
 Art. 86
 Kommt ein Teilungsvertrag nicht zustande und stellt keiner der Erben das Begehren um Losbildung, so wird das Erbteilungsverfahren eingestellt. In diesem Falle ist es Sache der Erben, die Teilungsklage einzureichen.
+22
+
+Schaffhauser Rechtsbuch 1997
+
+Einführungsgesetz zum ZGB
+
+210.100
+
 12)
 
 Art. 87
@@ -1293,22 +1213,12 @@ allgemeinen aufgestellt sind, gelten auch für die erbrechtliche Teilung.
 2
 Ein Grundstück, das nicht weiter geteilt werden darf, ist einem
 Erben auf Anrechnung zuzuweisen oder zu veräussern.
-Schaffhauser Rechtsbuch 1997
-
-1/2003
-
-25
-
-210.100
-
-Einführungsgesetz zum ZGB
 
 G. Rechtsmittel
 12)
 
 Art. 88
-1
-Wo das Gesetz nicht den Entscheid des Richters vorsieht, kann
+1 Wo das Gesetz nicht den Entscheid des Richters vorsieht, kann
 Beschwerde erhoben werden:
 a) bei der Erbschaftsbehörde gegen Verfügungen und Massnahmen des Erbschaftsverwalters (Art. 554 und 595 ZGB), des
 Willensvollstreckers (Art. 517 ff. ZGB) und des Vertreters der
@@ -1322,10 +1232,10 @@ Verwaltungssachen
 37)
 
 Art. 88a
-Gegen Beschwerdeentscheide des Departements kann Verwaltungsgerichtsbeschwerde beim Obergericht erhoben werden.
-2 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (Art. 34–50
+1 Gegen Beschwerdeentscheide des Departements kann Verwaltungsgerichtsbeschwerde beim Obergericht erhoben werden.
+2
+Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (Art. 34–50
 VRG).
-1
 
 Fünfter Abschnitt
 
@@ -1338,28 +1248,27 @@ Flussbette ist durch das Gesetz über den Strassenbau
 und das
 47)
 Gesetz über die Gewässer geregelt.
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+23
+
+210.100
+
+Einführungsgesetz zum ZGB
 
 B. Bergwerkregal
 Art. 90
-1 Das Bergwerksregal erstreckt sich auf alle metallischen Erze, die
+1
+Das Bergwerksregal erstreckt sich auf alle metallischen Erze, die
 48)
 Salzarten
 und Salzquellen und auf alle fossilen Brenn- und
 Leuchtstoffe, wie Schwefel, Stein-, Braun- und Schieferkohle.
-26
-
-Schaffhauser Rechtsbuch 1997
-
-Einführungsgesetz zum ZGB
-
-210.100
-
-2
-Unter das Regal fallen nicht: Steinbrüche, Erden, Salpeter, Heilquellen und Torf.
-
+2 Unter das Regal fallen nicht: Steinbrüche, Erden, Salpeter, Heilquellen und Torf.
 Art. 91
-1
-Werden auf einem Grundstück Stoffe gefunden, auf die sich das
+1 Werden auf einem Grundstück Stoffe gefunden, auf die sich das
 Bergwerkregal erstreckt, so kann der Staat dem Finder die Berggerechtigkeit verleihen.
 2 Die Verleihung erfolgt für einen oder mehrere Stoffe und in einer
 nach den Umständen zu bemessenden, zeitlich und örtlich bestimmten Ausdehnung, wobei auf Ermöglichung einer rationellen
@@ -1370,9 +1279,9 @@ und zeitlichen Ausdehnung der Verleihung zu bemessen ist.
 4 Der Staat kann die Ausbeutung selbst betreiben. In diesem Falle
 hat der Finder Anspruch auf Entschädigung für seine Bemühungen.
 Art. 92
-1 Der Grundeigentümer hat Anspruch auf Ersatz allen Schadens.
-2
-Die Festsetzung der Entschädigung erfolgt nach den Grundsät49)
+1
+Der Grundeigentümer hat Anspruch auf Ersatz allen Schadens.
+2 Die Festsetzung der Entschädigung erfolgt nach den Grundsät49)
 zen des Expropriationsrechtes .
 
 C. Beschränkungen des Grundeigentums
@@ -1386,6 +1295,14 @@ von der Grenze von 60 cm einzuhalten; der Erhöhung oder Tieferlegung ist eine B
 2 Werden geeignete Stabilisierungsmassnahmen getroffen, darf die
 Böschung, je nach Haltbarkeit des Bodens, eine Neigung bis zum
 Verhältnis 3:2 aufweisen.
+24
+
+Schaffhauser Rechtsbuch 1997
+
+Einführungsgesetz zum ZGB
+
+210.100
+
 51)
 
 Art. 93a
@@ -1394,36 +1311,24 @@ Art. 93a
 7,5 m
 2. grossen Zierbäumen
 7,5 m
-Schaffhauser Rechtsbuch 1997
-
-1/2003
-
-27
-
-210.100
-
-Einführungsgesetz zum ZGB
-
 3. Nussbäumen
-4. hochstämmigen Obstbäumen
-5. kleinen Zier- und Nutzbäumen, Sträuchern sowie Hecken
-
 7,5 m
+4. hochstämmigen Obstbäumen
 3,5 m
-die Hälfte ihrer Höhe,
+5. kleinen Zier- und Nutzbäumen, Sträu- die Hälfte ihrer Höhe,
+chern sowie Hecken
 mindestens aber 0,6 m
-
-Grenzt ein Flurgrundstück an die Rebzone, so betragen die Mindestabstände gemäss Abs. 1 Ziff. 1–4 7,5 m.
+2 Grenzt ein Flurgrundstück an die Rebzone, so betragen die Mindestabstände gemäss Abs. 1 Ziff. 1–4 7,5 m.
 3 Gegenüber Waldgrundstücken ist für Anpflanzungen nach Abs. 1
 kein Mindestabstand einzuhalten.
 4 Für neue Reb- und Intensivobstanlagen beträgt der Mindestabstand die Hälfte ihres Reihenabstandes, mindestens aber 60 cm
 für Reb- und 1 m für Intensivobstanlagen.
 5 Zur Gewährleistung einer naturnahen Uferbestockung eines Gewässers können die Mindestabstände gemäss Abs. 1 unterschritten werden, wenn die Besonnung der Nachbargrundstücke nicht
 übermässig beeinträchtigt wird.
-2
 
 Art. 94
-1 Für die bei Bauten zu beobachtenden Abstände sind die Bestim52)
+1
+Für die bei Bauten zu beobachtenden Abstände sind die Bestim52)
 53)
 mungen des Baugesetzes
 und des Forstgesetzes
@@ -1434,32 +1339,31 @@ vorbehalten.
 51)
 
 Art. 94a
-1
-Grenzvorrichtungen dürfen an die Grenze gesetzt werden, wenn
+1 Grenzvorrichtungen dürfen an die Grenze gesetzt werden, wenn
 sie die Höhe von 1,5 m nicht übersteigen. Für höhere Grenzvorrichtungen ist ein Abstand von der Hälfte der Höhe über 1,5 m einzuhalten.
 2 Für lebende Einfriedungen gelten die Mindestabstände für Sträucher und Hecken gemäss Art. 93 a Abs. 1 Ziff. 5. Sie sind regelmässig auf das nötige Mass zurückzuschneiden.
 3 Vorrichtungen auf der Grenze können nur im Einverständnis mit
 dem Nachbarn errichtet werden. An ihnen wird Miteigentum vermutet (Art. 670 ZGB).
+
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+25
+
+210.100
+
+Einführungsgesetz zum ZGB
 51)
 
 Art. 94b
 Im Einverständnis mit dem Nachbarn dürfen die gesetzlichen Mindestabstände bei Aufschüttungen oder Abgrabungen, Anpflanzungen sowie Grenzvorrichtungen unterschritten werden.
-
-28
-
-Schaffhauser Rechtsbuch 1997
-
-Einführungsgesetz zum ZGB
-
-210.100
-
 51)
 
 Art. 94c
 1 Ansprüche aus der Unterschreitung von gesetzlichen Mindestabständen verjähren fünf Jahre nach Anpflanzung eines Baumes
 gemäss Art. 93 a Abs. 1 Ziff. 1–4.
-2
-Der Anspruch auf das Zurückschneiden von kleinen Zier- und
+2 Der Anspruch auf das Zurückschneiden von kleinen Zier- und
 Nutzbäumen, Sträuchern sowie Hecken gemäss Art. 93 a Abs. 1
 Ziff. 5 und lebenden Einfriedungen (Art. 94 a Abs. 2) verjährt nicht.
 51)
@@ -1477,32 +1381,31 @@ angewiesen ist.
 51)
 
 Art. 95a
-1 Wo Streckrechte noch üblich sind, dürfen landwirtschaftliche Maschinen an der Stirnseite des Feldes bis auf 4 m des Nachbargrundstückes gewendet werden.
-2
-Entlang der Äcker kann ein Fahr- und Tretrecht beansprucht werden, wenn auf dem Nachbargrundstück weder Ackerfrüchte noch
+1
+Wo Streckrechte noch üblich sind, dürfen landwirtschaftliche Maschinen an der Stirnseite des Feldes bis auf 4 m des Nachbargrundstückes gewendet werden.
+2 Entlang der Äcker kann ein Fahr- und Tretrecht beansprucht werden, wenn auf dem Nachbargrundstück weder Ackerfrüchte noch
 Futterpflanzen wachsen.
 3 Streck-, Fahr- und Tretrechte sind nach rechtzeitiger Benachrichtigung des Nachbarn und mit möglichster Schonung auszuüben.
 Schaden ist zu ersetzen.
+
+26
+
+Schaffhauser Rechtsbuch 1997
+
+Einführungsgesetz zum ZGB
+
+210.100
+
 78)
 
 Art. 96
 1 Scheidemauern zwischen Bauten oder zwischen Höfen und Gärten stehen, wenn nichts anderes vereinbart ist, im Miteigentum.
-2 Wo das Anbaurecht besteht, hat jeder Grundeigentümer das
+2
+Wo das Anbaurecht besteht, hat jeder Grundeigentümer das
 Recht, eine Scheidemauer derart zu errichten, dass Mauermitte
-und Grenze zusammenfallen. Die Mauer ist nach aussen den veränderten Verhältnissen anzupassen, falls nicht gleichzeitig angeSchaffhauser Rechtsbuch 1997
-
-1/2003
-
-29
-
-210.100
-
-Einführungsgesetz zum ZGB
-
-baut wird. Sie ist auch anzupassen, wenn die Scheidemauer zufolge baulicher Veränderungen nur noch einem Grundeigentümer
+und Grenze zusammenfallen. Die Mauer ist nach aussen den veränderten Verhältnissen anzupassen, falls nicht gleichzeitig angebaut wird. Sie ist auch anzupassen, wenn die Scheidemauer zufolge baulicher Veränderungen nur noch einem Grundeigentümer
 dient, und es sind die Eigentumsverhältnisse neu zu regeln.
-3
-Der Miteigentümer einer gemeinschaftlichen Mauer ist berechtigt,
+3 Der Miteigentümer einer gemeinschaftlichen Mauer ist berechtigt,
 diese in ihrer ganzen Stärke zu unterfangen oder zu erhöhen, sofern dies ohne Gefahr für die Baute des Nachbarn möglich ist.
 4 Wird eine Mauer im Sinne von Abs. 3 ausgebaut, geht das neu
 erstellte Stück Mauer in das Miteigentum über. Der andere Miteigentümer hat sich an den Kosten des Ausbaus nur zu beteiligen,
@@ -1510,11 +1413,7 @@ wenn das neu erstellte Stück auch seiner Baute dient.
 5 Ohne Zustimmung des Miteigentümers darf der Nachbar eine
 gemeinschaftliche Mauer weder aufbrechen noch irgendein Werk
 daran anlehnen oder darauf stützen.
-Art. 97
-
-79)
-
-Art. 98
+Art. 97-98
 
 79)
 
@@ -1528,25 +1427,23 @@ Art. 100
 Streitigkeiten, die sich bei der Anlegung von Wasserleitungen zu
 Privatzwecken ergeben, werden unter Ausschluss des Enteignungsverfahrens im ordentlichen Prozessweg entschieden. (Art.
 691–693 ZGB)
-Art. 101
-
-54)
-
-Art. 102
+Art. 101-102
 
 54)
 
 Art. 103–111
 
-30
-
 55)
 
 Schaffhauser Rechtsbuch 1997
 
-Einführungsgesetz zum ZGB
+1/2013
+
+27
 
 210.100
+
+Einführungsgesetz zum ZGB
 
 D. Grunddienstbarkeiten
 Art. 112
@@ -1577,15 +1474,13 @@ Das Weiderecht ist von Seite des belasteten Grundeigentümers
 jederzeit ablösbar gegen volle Entschädigung des Berechtigten,
 sei es durch Bezahlungen oder einstweilige Versicherung und Ver-
 
+28
+
 Schaffhauser Rechtsbuch 1997
 
-1/2003
-
-31
+Einführungsgesetz zum ZGB
 
 210.100
-
-Einführungsgesetz zum ZGB
 
 zinsung einer dem schätzungsmässigen Werte des Rechtes entsprechenden Geldsumme, sei es durch eigentümliche Überlassung eines entsprechenden Teils des pflichtigen Grundstückes an
 den Berechtigten.
@@ -1622,15 +1517,17 @@ nach der Fälligkeit des Beitrages erfolgen. Es geht allen andern
 eingetragenen Belastungen vor.
 1
 
-32
-
 Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+29
+
+210.100
 
 Einführungsgesetz zum ZGB
 
 Art. 121
-
-210.100
 
 26)
 
@@ -1673,15 +1570,13 @@ Das Grundbuch kann mit elektronischer Datenverarbeitung geführt werden. Das Nä
 27)
 Verordnung.
 
+30
+
 Schaffhauser Rechtsbuch 1997
 
-1/2008
-
-33
+Einführungsgesetz zum ZGB
 
 210.100
-
-Einführungsgesetz zum ZGB
 
 Art. 129
 Für den Kanton besteht ein Grundbuchamt, dem die Führung der
@@ -1727,13 +1622,15 @@ des Steuer- oder Ertragswertes;
 Der Regierungsrat regelt in einer Verordnung:
 a) Mindestansätze für die Beurkundungs- und Eintragungsgebühren nach Abs. 3;
 b) die Gebühren für die übrigen Beurkundungen und Eintragungen sowie die weiteren Amtshandlungen des Grundbuchamtes;
-34
-
 Schaffhauser Rechtsbuch 1997
 
-Einführungsgesetz zum ZGB
+1/2013
+
+31
 
 210.100
+
+Einführungsgesetz zum ZGB
 
 c)
 
@@ -1772,15 +1669,13 @@ jeweils vor Beginn der Steigerung zu verlesen.
 3 Die unentgeltliche Verabreichung von Getränken und Speisen
 vor, während oder nach einer öffentlichen Steigerung ist verboten.
 
+32
+
 Schaffhauser Rechtsbuch 1997
 
-1/2008
-
-35
+Einführungsgesetz zum ZGB
 
 210.100
-
-Einführungsgesetz zum ZGB
 
 C. Konsumkreditwesen 65)
 85)
@@ -1824,13 +1719,15 @@ Art. 143
 2 Kantonale Aufsichtsbehörde über das Handelsregisteramt ist der
 Regierungsrat.
 
-36
-
 Schaffhauser Rechtsbuch 1997
 
-Einführungsgesetz zum ZGB
+1/2013
+
+33
 
 210.100
+
+Einführungsgesetz zum ZGB
 
 3
 Zuständig zur vorsorglichen Untersagung einer Eintragung ins
@@ -1867,15 +1764,13 @@ die Zinsbücher der Gläubiger für die Schuldner;
 die Geschäftsbücher der nicht im Handelsregister eingetragenen Gewerbetreibenden und Handwerker für ihre Kunden,
 Angestellten, Gesellen und Arbeiter.
 
+34
+
 Schaffhauser Rechtsbuch 1997
 
-1/2011
-
-37
+Einführungsgesetz zum ZGB
 
 210.100
-
-Einführungsgesetz zum ZGB
 
 Art. 146
 Wer ein Interesse an der Vorzeigung einer andern beweglichen
@@ -1907,15 +1802,17 @@ Art. 151–153
 B. Vormundschaftsrecht
 Art. 154
 
-38
-
 68)
 
 Schaffhauser Rechtsbuch 1997
 
-Einführungsgesetz zum ZGB
+1/2013
+
+35
 
 210.100
+
+Einführungsgesetz zum ZGB
 
 C. Sachenrecht
 Art. 155
@@ -1951,15 +1848,14 @@ mit dem 1. Januar 1912 beim Grundbuchamt eingeführt.
 2
 Vom gleichen Zeitpunkt an ist, soweit die bestehenden Einrichtungen es ermöglichen, die bundesrätliche Verordnung betreffend
 das Grundbuch in Anwendung zu bringen.
+36
+
 Schaffhauser Rechtsbuch 1997
 
-1/2008
-
-39
+Einführungsgesetz zum ZGB
 
 210.100
 
-Einführungsgesetz zum ZGB
 71)
 
 Art. 160
@@ -1998,14 +1894,15 @@ Nachführung, Erstellung des Übersichtsplanes und den Unterhalt der Bestandteil
 3 Der Kanton kann für Ersterhebung und Erneuerung mit den Unternehmen, die Grundstücke mit Leitungen für die Versorgung und
 Entsorgung sowie für Kommunikationsmedien erschliessen, Vereinbarungen über eine Kostenbeteiligung treffen.
 
-40
-
 Schaffhauser Rechtsbuch 1997
 
-Einführungsgesetz zum ZGB
+1/2013
+
+37
 
 210.100
 
+Einführungsgesetz zum ZGB
 72)
 
 Art. 161b
@@ -2044,15 +1941,13 @@ tens 150 Fr. und höchstens 5'000 Fr.
 
 Art. 163a
 1 Für die Errichtung einer Stiftung, die Gründung einer Aktiengesellschaft oder Gesellschaft mit beschränkter Haftung sowie die
-Erhöhung oder Herabsetzung des Grund- oder Stammkapitals beSchaffhauser Rechtsbuch 1997
+Erhöhung oder Herabsetzung des Grund- oder Stammkapitals be38
 
-1/2011
-
-41
-
-210.100
+Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
+
+210.100
 
 trägt die Gebühr 2 o/oo des Stiftungsvermögens beziehungsweise
 des Gesellschaftskapitals beziehungsweise des Betrages, um den
@@ -2086,13 +1981,15 @@ Art. 165
 Dieses Einführungsgesetz tritt mit der Annahme durch das Volk in
 Kraft und wird auf den 1. Januar 1912 in Vollzug gesetzt.
 
-42
-
 Schaffhauser Rechtsbuch 1997
 
-Einführungsgesetz zum ZGB
+1/2013
+
+39
 
 210.100
+
+Einführungsgesetz zum ZGB
 
 Fussnoten:
 1) SR 210.
@@ -2132,15 +2029,13 @@ die VV des BR hiezu, SR 211.423.41.
 Die durch den Gemeinderat als Urkundsbeamte im Grundbuchwesen gewählten und durch den Regierungsrat bestätigten Gemeinderatsschreiber bzw. Stellvertreter behalten ihre Befugnisse bis zum
 Ablauf der Amtsperiode 1993/96 oder ihrem vorzeitigen Ausscheiden aus dem Amt bei.
 
+40
+
 Schaffhauser Rechtsbuch 1997
 
-1/2009
-
-43
+Einführungsgesetz zum ZGB
 
 210.100
-
-Einführungsgesetz zum ZGB
 
 25) Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991
 (SR 211.412.11).
@@ -2153,13 +2048,8 @@ August 1995 (Amtsblatt 1995, S. 408 und 946).
 31) heute: das zuständige Departement.
 32) SHR 211.222.
 33) Aufgehoben durch G vom 21. März 1994, in Kraft getreten am 1. Januar 1995 (Amtsblatt 1994, S. 409, 1090).
-35) Fassung gemäss G vom 8. März 1976, in Kraft getreten am 1. Januar 1977 (Amtsblatt 1976, S. 2139).
-36) SHR 211.223.
 37) Eingefügt durch G vom 21. März 1994, in Kraft getreten am 1. Januar 1995 (Amtsblatt 1994, S. 409, 1090).
 38) SHR 211.231.
-39) Siehe SHR 211.231, § 3.
-40) Fassung gemäss G vom 21. September 1987, in Kraft getreten am
-1. Januar 1988 (Amtsblatt 1987, S. 857, 1139).
 41) SHR 172.200.
 42) Fassung gemäss G vom 8. März 1976; in Kraft getreten am 1. Januar 1977 (Amtsblatt 1976, S. 2139).
 43) Vgl. Art. 466 ZGB.
@@ -2179,21 +2069,23 @@ Januar 1996 (Amtsblatt 1995, S. 1213).
 Januar 1996 (Amtsblatt 1995, S. 1213).
 55) Aufgehoben durch Art. 36 lit. c des Meliorationsgesetzes, SHR
 913.100.
-
-44
-
-Schaffhauser Rechtsbuch 1997
-
-Einführungsgesetz zum ZGB
-
-210.100
-
 56) Vgl. Art. 836 ff. ZGB.
 57) Art. 108 ist aufgehoben. Vgl. Art. 28 des Meliorationsgesetzes, SHR
 913.100.
 58) Vgl. Art. 844 ZGB.
 59) Siehe SHR 914.120.
 60) SHR 952.001.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+41
+
+210.100
+
+Einführungsgesetz zum ZGB
+
 61) Fassung gemäss G vom 22. November 1993, in Kraft getreten auf
 den 1. Januar 1994 (Amtsblatt 1993, S. 1271; 1994, S. 302).
 62) Siehe SHR 211.434.
@@ -2216,7 +2108,6 @@ Januar 2000 (Amtsblatt 1999, S. 1341; 2000, S. 22).
 1. Januar 2000 (Amtsblatt 1999, S. 1341; 2000, S. 22).
 76) Fassung gemäss G vom 20. September 1999, in Kraft getreten am
 1. Januar 2000 (Amtsblatt 1999, S. 1341; 2000, S. 22).
-77) Satz 3 aufgehoben durch G vom 20. September 1999, in Kraft getreten am 1. Januar 2000 (Amtsblatt 1999, S. 1341; 2000, S. 22).
 78) Fassung gemäss G vom 1. Dezember 1997, in Kraft getreten am 1.
 Januar 1999 (Amtsblatt 1998, S. 1611).
 79) Aufgehoben durch G vom 1. Dezember 1997, in Kraft getreten am 1.
@@ -2224,22 +2115,9 @@ Januar 1999 (Amtsblatt 1998, S. 1611).
 80) Fassung gemäss G vom 20. März 2000, in Kraft getreten am 1. Januar 2001 (Amtsblatt 2000, S. 1242, 2000, S. 1243).
 82) Aufgehoben durch V vom 3. Januar 2001, in Kraft getreten am 1.
 Januar 2001 (Amtsblatt 2001, S. 68).
-83) Fassung gemäss G vom 1. Juli 2002, in Kraft getreten am 1. Januar
-2003 (Amtsblatt 2002, S. 1045, S. 1939).
 84) Fassung gemäss G vom 22. September 2003, in Kraft getreten am
 1. Januar 2004 (Amtsblatt 2003, S. 1387, 2004 S. 33).
 85) Fassung gemäss G vom 1. März 2004, in Kraft getreten am 1. August 2004 (Amtsblatt 2004, S. 302, S. 842).
-
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-45
-
-210.100
-
-Einführungsgesetz zum ZGB
-
 86) Eingefügt durch G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 723, S. 1263).
 87) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 723, S. 1263).
 88) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
@@ -2247,6 +2125,15 @@ Einführungsgesetz zum ZGB
 2007 (Amtsblatt 2006, S. 929, S. 1547).
 90) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar
 2007 (Amtsblatt 2006, S. 929, S. 1547).
+
+42
+
+Schaffhauser Rechtsbuch 1997
+
+Einführungsgesetz zum ZGB
+
+210.100
+
 91) Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1.
 Juli 2007 (Amtsblatt 2007, S. 145, S. 900).
 92) Eingefügt durch G vom 22. Januar 2007, in Kraft getreten am 1. Juli
@@ -2259,14 +2146,35 @@ Dezember 2002.
 96) Heute Oberaufsicht. Für die einzelnen Aufsichtsbefugnisse ist die
 Regelung des EG zum Berufsbildungsgesetz (SHR 412.100) und die
 dazugehörige Verordnung (SHR 412.101) masgeblich.
-97) Fassung gemäss G vom 9. November 2009, in Kraft getreten am 1.
-Januar 2011 (Amtsblatt S. 546, S. 549).
+97) Fassung gemäss G vom 9. November 2009, in Kraft getreten am
+1. Januar 2011 (Amtsblatt S. 546, S. 549).
 98) SR 220.
 99) SR 211.231.
 100) SR 221.411.
-101) Aufgehoben durch G vom 9. November 2009, in Kraft getreten am 1.
-Januar 2011 (Amtsblatt S. 546, S. 549).
+101) Aufgehoben durch G vom 9. November 2009, in Kraft getreten am
+1. Januar 2011 (Amtsblatt S. 546, S. 549).
+102) Eingefügt durch G vom 21. November 2011, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2011, S. 1591).
+103) Aufgehoben durch G vom 21. November 2011, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2011, S. 1591).
+104) Fassung gemäss G vom 21. November 2011, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2011, S. 1591).
+105) Gegenstandslos geworden infolge Aufhebung von Art. 378 ZGB
+(Neufassung des Kindes- und Erwachsenenschutzrechts; AS 2011,
+S. 725 ff.).
+106) Gegenstandslos geworden infolge Aufhebung von Art. 112c HRegV
+durch die HRegV vom 17. Oktober 2007, in Kraft getreten am 1. Januar 2008.
 
-46
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+43
+
+210.100
+
+44
+
+Einführungsgesetz zum ZGB
 
 Schaffhauser Rechtsbuch 1997
