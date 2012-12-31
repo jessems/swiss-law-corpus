@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "311.1"
 title: "Gesetz über das Bildungswesen"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/66699/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/66702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12969"
 format: "pdf"
 ---
 
-311.1 Gesetz über das Bildungswesen (Bildungsgesetz)
+311.1 Gesetz über das Bildungswesen (Bildungsgesetz, BiG 22 )
 vom 17. April 2002 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 und in Ausführung von Art. 14–20 und 24 der Kantonsverfassung,
@@ -26,8 +26,9 @@ Zweck
 Interessen.
 2 Die öffentlichen Schulen orientieren sich bei der Erziehung an christlichen, humanistischen und demokratischen
 Wertvorstellungen.
-3 Sie fördern die Entwicklung zur mündigen, verantwortungsbewussten und toleranten Persönlichkeit. Sie unterstützen
-die jungen Menschen beim Erwerb der Grundlagen für deren gesellschaftliche und wirtschaftliche Lebenstüchtigkeit.
+3 Sie fördern die Entwicklung zur eigenständigen, verantwortungsbewussten und toleranten Persönlichkeit. Sie
+unterstützen die jungen Menschen beim Erwerb der Grundlagen für deren gesellschaftliche und wirtschaftliche
+Lebenstüchtigkeit. 22
 
 Art. 2
 
@@ -53,8 +54,8 @@ Schulgemeinde;
 
 Eltern:
 
-Personen, denen die elterliche Sorge beziehungsweise die
-Erziehungsberechtigung zusteht.
+Personen, denen die elterliche Sorge
+beziehungsweise die Erziehungsberechtigung zusteht.
 
 Art. 4
 
@@ -85,8 +86,8 @@ Art. 6
 Datenerhebung
 
 1 Die Direktion erhebt die für die Planung und Führung des Bildungswesens notwendigen Personendaten sowie die
-Verwaltungsdaten der Bildungsinstitutionen, die vom Bundesstatistikgesetz 2 erfasst werden.
 
+Verwaltungsdaten der Bildungsinstitutionen, die vom Bundesstatistikgesetz 2 erfasst werden.
 2 Der Regierungsrat kann mit dieser Aufgabe einen regionalen Dienst oder einen anderen Kanton beauftragen.
 
 Art. 7
@@ -125,11 +126,11 @@ Volksschule
 1 Die Volksschule umfasst die Kindergartenstufe, die Primarstufe, die Sekundarstufe I ohne Untergymnasium
 (Orientierungsschule) sowie die Sonderschulung.
 2 Die Führung und Organisation der Volksschule richtet sich in Ergänzung zu diesem Gesetz nach der
-Volksschulgesetzgebung 3 .
 
+Volksschulgesetzgebung 3 .
 Art. 11
 
-... 20
+… 20
 
 Art. 12
 
@@ -166,6 +167,7 @@ berufliche Weiterbildung.
 der Erwachsenenbildung, sofern diese von gemeinnützigen Institutionen durchgeführt und durch die Veranstaltungen
 keine Gewinne erzielt werden.
 3 Die Direktion fördert die Zusammenarbeit zwischen den Trägern der Erwachsenenbildung.
+
 4 Die kantonalen Schulen und die Gemeindeschulen können Weiterbildungsveranstaltungen für Erwachsene anbieten.
 Die Schulleitung legt die Höhe der Kursbeiträge fest.
 
@@ -255,15 +257,14 @@ Anstellungsinstanz für Lehrpersonal der Gemeindeschulen
 
 1 Die Anstellungsinstanz für Lehrpersonen der Gemeindeschulen ist der Schulrat.
 2 Die Gemeinden können in der Gemeindeordnung für einzelne oder alle Kategorien von Lehrpersonen die
-
 Schulleitung oder eine Personalkommission als Anstellungsinstanz bezeichnen.
+
 Art. 21
 
 Anforderungen an Lehrpersonen
 
 1 Zur Erfüllung des Bildungs- und Erziehungsauftrages verfügt jede Lehrperson über die nötige Sach-, Sozial-, Selbstund Methodenkompetenz.
 2 Sie besitzt einen Ausbildungsabschluss, der gestützt auf die Interkantonale Vereinbarung über die Anerkennung von
-
 Ausbildungsabschlüssen 7 anerkannt ist. Der Regierungsrat kann die Ausbildungsabschlüsse weiterer
 Ausbildungsinstitutionen anerkennen.
 3 Die Direktion kann einen Lehrfähigkeitsausweis erteilen auch wenn kein anerkanntes Lehrdiplom vorliegt, jedoch der
@@ -336,9 +337,9 @@ Art. 26
 Weiterbildung
 
 1 Lehrpersonen sind verpflichtet, sich beruflich weiterzubilden.
+
 2 Der Kanton sorgt für ein ausreichendes Weiterbildungsangebot. Er arbeitet hierfür mit anderen Kantonen, geeigneten
 Institutionen und den Lehrerinnen- und Lehrerorganisationen zusammen.
-
 3 Der Regierungsrat regelt in einer Vollzugsverordnung insbesondere die minimale Weiterbildungsverpflichtung der
 Lehrpersonen, die Organisation des Weiterbildungsangebots, sowie die Aufteilung der Finanzierung zwischen Kanton,
 Arbeitgeber und Lehrpersonen.
@@ -429,6 +430,7 @@ Bildungskommission
 2 Die Bildungskommission besteht aus neun bis elf Mitgliedern mit Vertreterinnen und Vertretern aus der Wirtschaft,
 den Schulbehörden, den Eltern und Fachpersonen aus der Unterrichtspraxis; die Vorsteherin oder der Vorsteher der
 zuständigen Direktion gehört ihr von Amtes wegen als Präsidentin oder Präsident an.
+
 3 Sie hat folgende beratende Aufgaben:
 
 1.
@@ -452,7 +454,7 @@ Art. 31
 
 Verwaltungsbeschwerde
 
-1 ... 21
+1 … 21
 2 Verfügungen und Entscheide von kantonalen Amtsstellen, der Direktion, des Schulrates sowie der Schulleitung
 können binnen 20 Tagen nach erfolgter Zustellung beim Regierungsrat angefochten werden.
 
@@ -462,7 +464,7 @@ Verwaltungsgerichtsbeschwerde
 
 1 Verfügungen und Entscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung mit
 Beschwerde beim Verwaltungsgericht angefochten werden.
-2 ... 21
+2 … 21
 
 VII.
 
@@ -477,7 +479,7 @@ Vollzug
 
 1.
 
-... 21
+… 21
 
 2.
 
@@ -494,26 +496,26 @@ Art. 34
 
 1 Die Weiterbildungsschule wird auf den 1. August 2004 in die Zuständigkeit des Kantons überführt.
 2 Bis zu diesem Zeitpunkt wird die Weiterbildungsschule als regionale Gemeindeschule gemäss Art. 52a des Gesetzes
-
 vom 30. April 1972 über das Bildungswesen 10 geführt.
+
 Art. 35
 
 Änderung bisherigen Rechts
 1. Berufsbildungsverordnung
 
 Die Vollziehungsverordnung vom 5. Juli 1989 zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung
-11 wird wie folgt geändert: ...
+11 wird wie folgt geändert: …
 Art. 36
 
 2. Mittelschulgesetz
 
-Das Gesetz vom 26. April 1987 über die kantonale Mittelschule 12 wird wie folgt geändert: ...
+Das Gesetz vom 26. April 1987 über die kantonale Mittelschule 12 wird wie folgt geändert: …
 Art. 37
 
 3. Mittelschulverordnung
 
 Die Vollziehungsverordnung vom 28. Oktober 1987 zum Gesetz über die kantonale Mittelschule (Mittelschulverordnung)
-13 wird wie folgt geändert: ...
+13 wird wie folgt geändert: …
 Art. 38
 
 Aufhebung bisherigen Rechts
@@ -633,3 +635,7 @@ Fassung gemäss Landratsbeschluss vom 23. Januar 2008; A 2008, 165, 694; in Kraf
 21
 
 Fassung gemäss Landratsbeschluss vom 27. Mai 2009, A 2009, 939, 1524; in Kraft seit 1. August 2009
+
+22
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
