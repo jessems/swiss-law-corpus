@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.511.1"
 title: "Ordonnance concernant les unités de soins psychiatriques"
 lang: "fr"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/49238/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/49242/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9293"
 format: "pdf"
 ---
@@ -60,26 +60,22 @@ l’organisation générale des unités de soins psychiatriques, notamment la
 capacité d’accueil, les dotations en personnel et la localisation.
 Demeurent réservés les cas où l'exploitation d'une unité psychiatrique
 est confiée à un tiers.12)
-2
+2 …15)
 
 Centre médicopsychologique
 a) Principe
 
-…15)
-
 Art. 4 1 Le Centre médico-psychologique est un établissement cantonal
 sans personnalité juridique.
-2
+2 II organise et coordonne les deux unités de soins psychiatriques qui lui
 
-II organise et coordonne les deux unités de soins psychiatriques qui lui
 sont rattachées, soit l’unité de psychiatrie pour adultes et l’unité de
 psychiatrie et psychothérapie pour enfants et adolescents.
 b) Siège
 
 Art. 5 1 Le siège du Centre médico-psychologique est à Delémont.
-2
+2 Des consultations régulières sont données à Delémont, à Porrentruy et
 
-Des consultations régulières sont données à Delémont, à Porrentruy et
 à Saignelégier.
 c) Tâches
 
@@ -94,12 +90,9 @@ d)13) les secteurs particuliers de la psychiatrie tels que pédopsychiatrie,
 psychogériatrie, soins aux alcooliques, aux toxicomanes, aux
 épileptiques, etc.;
 e) la psychiatrie administrative et juridique;
-f)
-la formation postgraduée et continue spécifique, et l’encouragement
+f) la formation postgraduée et continue spécifique, et l’encouragement
 ou la collaboration à des projets de recherche.
-2
-
-II assume toute autre tâche que lui attribue la législation.
+2 II assume toute autre tâche que lui attribue la législation.
 
 2
 
@@ -111,9 +104,8 @@ les unités
 Art. 7 1 Dans le cadre de l’organisation arrêtée par le Département, le
 Centre médico-psychologique fixe les tâches des unités de soins
 psychiatriques et les adapte aux besoins.
-2
+2 II prépare les projets visant à créer, modifier ou supprimer des services
 
-II prépare les projets visant à créer, modifier ou supprimer des services
 ou autres structures rattachés aux unités de soins psychiatriques.
 Unités de soins
 psychiatriques
@@ -122,9 +114,8 @@ a) Tâches
 Art. 8 1 Les unités de soins psychiatriques assument, dans leurs
 secteurs d’activité, les tâches qui leur sont attribuées par le Département
 et le Centre médico-psychologique.
-2
+2 Les unités de soins psychiatriques sont des établissements hospitaliers
 
-Les unités de soins psychiatriques sont des établissements hospitaliers
 au sens de la loi sur les établissements hospitaliers5). Demeurent
 réservées les unités de vie de psychogériatrie soumises à la législation
 sur l'organisation gérontologique.13)16)
@@ -134,21 +125,21 @@ Art. 9 Pour accomplir leurs tâches, les unités de soins psychiatriques
 disposent :
 a)
 
-de services de soins ambulatoires, également capables d’assumer
-la psychiatrie de liaison;
-b) de structures dites intermédiaires telles que des hôpitaux de jour ou
-de nuit, des foyers, des appartements protégés ou des ateliers
+de services de soins ambulatoires, également capables
+d’assumer la psychiatrie de liaison;
+b)
+de structures dites intermédiaires telles que des hôpitaux de jour
+ou de nuit, des foyers, des appartements protégés ou des ateliers
 protégés;
-13)
-c) d'unités hospitalières de soins aigus et d'unités de vie de
-psychogériatrie permettant également d’accueillir des personnes au
-bénéfice d’une mesure de privation de liberté à des fins
-d’assistance.
+13)17)
+c)
+d'unités hospitalières de soins aigus et d'unités de vie de
+psychogériatrie permettant également d’accueillir des personnes
+au bénéfice d’une mesure de placement à des fins d’assistance.
 c) Collaboration
 
-1
+1 Les unités collaborent entre elles, ainsi qu’avec les
 Art. 10
-Les unités collaborent entre elles, ainsi qu’avec les
 professionnels et services du Canton, notamment avec les hôpitaux
 somatiques, les médecins et psychiatres privés, les services sociaux et
 médico-sociaux ainsi que les services pédagogiques.
@@ -173,14 +164,12 @@ direction de cette unité.
 Le médecin-chef du Centre médico-psychologique pour enfants et
 adolescents et de l'Unité pédopsychiatrique semi-stationnaire (hôpital de
 jour à Porrentruy) en assume la responsabilité médicale.
-3
+3 Le médecin-chef de l'unité de psychiatrie des adultes, comprenant le
 
-Le médecin-chef de l'unité de psychiatrie des adultes, comprenant le
 Centre médico-psychologique pour adultes, en assume la responsabilité
 médicale.12)
-4
+4 Un comité de coordination, présidé par le collaborateur du Service de la
 
-Un comité de coordination, présidé par le collaborateur du Service de la
 santé en charge de la haute direction, et formé en outre des médecinschefs des deux unités du Centre médico-psychologique et de
 l'administrateur des unités de soins psychiatriques, assume les tâches
 d'organisation et de coordination assignées au Centre médicopsychologique.
@@ -189,24 +178,20 @@ psychiatriques
 
 Art. 13 1 Le médecin-chef de chaque unité de soins psychiatriques en
 assume, de manière indépendante, la direction médicale.
-2
-
-…10)
-
+2 …10)
 3
 
 La comptabilité financière et analytique des unités de soins
 psychiatriques est tenue selon le modèle de l’Association suisse des
 établissements hospitaliers (VESKA).
-4
+4 Les
 
-Les unités de soins psychiatriques tiennent une statistique médicale
+unités de soins psychiatriques tiennent une statistique médicale
 conformément aux instructions du Service de la santé; les dispositions
 de la loi du 15 mai 1986 sur la protection des données à caractère
 personnel6) demeurent réservées.
-5
+5 Pour le surplus, les unités de soins psychiatriques se conforment aux
 
-Pour le surplus, les unités de soins psychiatriques se conforment aux
 dispositions de la législation hospitalière cantonale. Demeurent
 réservées les unités de vie de psychogériatrie soumises à la législation
 sur l'organisation gérontologique.13)
@@ -223,31 +208,25 @@ Bâtiments,
 Art. 14 1 L’Etat construit et entretient les bâtiments nécessaires à
 I’ensemble des tâches relevant de la psychiatrie du secteur public; il les
 dote de l’équipement nécessaire.13)
-2
+2 L’Etat peut louer des bâtiments pour autant que cette solution soit plus
 
-L’Etat peut louer des bâtiments pour autant que cette solution soit plus
 avantageuse sur le plan financier.
-3
+3 Demeure réservé le financement des unités confiées à des tiers.16)
 
 Personnel
 a) Médecinschefs,
 administrateur
 
-Demeure réservé le financement des unités confiées à des tiers.16)
-
 Art. 15 1 Le Gouvernement nomme l'administrateur et les médecinschefs des unités psychiatriques dont la gestion n'est pas confiée à des
 tiers.12)16)
-2
+2 Les rapports de service entre l'Etat et les médecins-chefs sont réglés
 
-Les rapports de service entre l'Etat et les médecins-chefs sont réglés
 par un contrat de droit administratif. Demeure réservé le statut du
 médecin-chef de l'Unité hospitalière médico-psychologique.12)
-3
+3 L’administrateur a le statut de fonctionnaire.
 
 b) Autres
 collaborateurs
-
-L’administrateur a le statut de fonctionnaire.
 
 Art. 16 1 Les autres collaborateurs sont engagés sur la base d’un contrat
 de droit administratif.
@@ -261,9 +240,8 @@ jurassiennes de soins et des services d’aide et de soins à domicile.
 Les chefs de clinique et médecins-assistants sont engagés par un
 contrat de droit administratif qui s’inspire du contrat-type de travail pour
 les médecins-assistants7).
-4
+4 Les temporaires, auxiliaires et stagiaires sont engagés sur la base d’un
 
-Les temporaires, auxiliaires et stagiaires sont engagés sur la base d’un
 contrat de travail relevant du Code des obligations8).
 5
 
@@ -284,9 +262,8 @@ de la procédure budgétaire.
 
 Les propositions de création de postes émanent de la direction du
 Centre médico-psychologique.
-3
+3 Demeurent réservés les cas des unités dont l'exploitation est confiée à
 
-Demeurent réservés les cas des unités dont l'exploitation est confiée à
 des tiers ainsi que les unités de vie de psychogériatrie soumises à la
 législation sur l'organisation gérontologique.11)13)
 SECTION 5 : Financement et gestion
@@ -297,9 +274,8 @@ d'exploitation
 Art. 1912) 1 L'Etat supporte les excédents de charges résultant de
 l’exploitation des structures psychiatriques dont la gestion n'est pas
 confiée à des tiers.16)
-2
+2 Le Gouvernement règle, dans le cadre du contrat de droit administratif
 
-Le Gouvernement règle, dans le cadre du contrat de droit administratif
 passé à cet effet, le financement des unités dont l'exploitation est confiée
 à des tiers.
 SECTION 6 : Rapport avec les usagers
@@ -336,36 +312,24 @@ Le chancelier : Sigismond Jacquod
 
 RSJU 172.111
 RSJU 213.32
-3)
-RSJU 410.11
-4)
-RSJU 810.01
-5)
-RSJU 810.11
-6)
-RSJU 170.41
-7)
-RS 221.215.328.1
-8)
-RS 220
-9)
-Nouvelle teneur selon le ch. l de l'ordonnance du 29 juin 2004, en vigueur depuis le
+3) RSJU 410.11
+4) RSJU 810.01
+5) RSJU 810.11
+6) RSJU 170.41
+7) RS 221.215.328.1
+8) RS 220
+9) Nouvelle teneur selon le ch. l de l'ordonnance du 29 juin 2004, en vigueur depuis le
 1er juillet 2004. Nouvelle teneur selon le ch. l de l'ordonnance du 29 novembre 2005,
 en vigueur depuis le 1er janvier 2006
-10)
-Abrogé par le ch. l de l'ordonnance du 29 juin 2004, en vigueur depuis le
+10) Abrogé par le ch. l de l'ordonnance du 29 juin 2004, en vigueur depuis le
 1er juillet 2004
-11)
-Introduit par le ch. l de l'ordonnance du 15 décembre 2009, en vigueur depuis le
+11) Introduit par le ch. l de l'ordonnance du 15 décembre 2009, en vigueur depuis le
 1er janvier 2010
-12)
-Nouvelle teneur selon le ch. l de l'ordonnance du 15 décembre 2009, en vigueur
+12) Nouvelle teneur selon le ch. l de l'ordonnance du 15 décembre 2009, en vigueur
 depuis le 1er janvier 2010
-13)
-Nouvelle teneur selon l'article 95 de l'ordonnance du 14 décembre 2010 sur
+13) Nouvelle teneur selon l'article 95 de l'ordonnance du 14 décembre 2010 sur
 l'organisation gérontologique, en vigueur depuis le 1er janvier 2011 (RSJU 810.411)
-14)
-Abrogé par le ch. l de l'ordonnance du 16 août 2011, en vigueur depuis le 1er août
+14) Abrogé par le ch. l de l'ordonnance du 16 août 2011, en vigueur depuis le 1 er août
 2011
 2)
 
@@ -373,12 +337,14 @@ Abrogé par le ch. l de l'ordonnance du 16 août 2011, en vigueur depuis le 1er 
 
 810.511.1
 
-15)
+15) Abrogé
 
-Abrogé par l'art. 62 de l'ordonnance du 20 mars 2012 sur les établissements
+par l'art. 62 de l'ordonnance du 20 mars 2012 sur les établissements
 hospitaliers, en vigueur depuis le 1er mai 2012 (RSJU 810.111.1)
-16)
-Nouvelle teneur selon l'art. 62 de l'ordonnance du 20 mars 2012 sur les
+16) Nouvelle teneur selon l'art. 62 de l'ordonnance du 20 mars 2012 sur les
 établissements hospitaliers, en vigueur depuis le 1er mai 2012 (RSJU 810.111.1)
+17) Nouvelle teneur selon l'article 32 de l'ordonnance du 11 décembre 2012 concernant
+la protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU
+213.11)
 
 8
