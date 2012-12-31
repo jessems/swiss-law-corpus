@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420"
 title: "Loi fédérale du 20 décembre 1985 sur la constitution de réserves de crise bénéficiant d'allégements fiscaux (LCRC)"
 short: "LCRC"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1420_1420_1420-20080701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1420_1420_1420-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de crise bénéficiant d’allégements fiscaux
 823.33
 
 (LCRC)
-du 20 décembre 1985 (Etat le 1er juillet 2008)
+du 20 décembre 1985 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 31quinquies, al. 1, 2 et 4 de la constitution1,
@@ -59,8 +59,8 @@ nomie ou des parties de celles-ci de la constitution de réserves.
 
 RO 1988 1420
 1
-[RS 1 3; RO 1978 485]. A la disposition mentionnée correspondent actuellement les
-art. 41, 100 et 101 de la Constitution du 18 avril 1999 (RS 101).
+[RS 1 3; RO 1978 485]. A la disp. mentionnée correspondent actuellement les art. 41, 100
+et 101 de la Cst. du 18 avril 1999 (RS 101).
 2
 FF 1984 I 1147
 
@@ -99,7 +99,8 @@ Art. 5
 Versement annuel et deuxième attribution au fonds de réserve légal
 (art. 671 CO)
 
-Le versement annuel aux réserves de crise peut être imputé sur la deuxième attribution au fonds de réserve légal au sens de l’art. 671, al. 2, ch. 3, du code des obligations3.
+Le versement annuel aux réserves de crise peut être imputé sur la deuxième attribution au fonds de réserve légal au sens de l’art. 671, al. 2, ch. 3, du code des
+obligations3.
 Art. 6
 
 Placement des réserves de crise
@@ -127,7 +128,7 @@ dans les droits et obligations découlant des dispositions de la présente loi.
 
 RS 220. Voir actuellement l’art. 671, dans la teneur du 4 oct. 1991.
 
-Constitution de réserves de crise bénéficiant d'allégements fiscaux – LF
+Constitution de réserves de crise bénéficiant d'allégements fiscaux. LF
 
 823.33
 
@@ -139,25 +140,24 @@ Libération générale
 
 1 Lorsque l’emploi est menacé ou s’est déjà détérioré, le Département fédéral de
 
-l’économie4 (Département) libère les placements existant au moment de la libération
-pour des régions intercantonales ou pour toute la Suisse, pour certaines branches
-économiques ou pour l’ensemble de l’économie afin de permettre aux entreprises de
-financer des mesures de relance. Les placements sont également libérés en cas d’un
-besoin extraordinaire d’adaptation à l’évolution technique ou à celle du marché.
-Auparavant, il consulte les cantons et les associations faîtières de l’économie.
-2 A la demande d’un canton, le Département peut libérer les placements pour son ter-
+l’économie, de la formation et de la recherche (DEFR)4 libère les placements
+existant au moment de la libération pour des régions intercantonales ou pour toute la
+Suisse, pour certaines branches économiques ou pour l’ensemble de l’économie afin
+de permettre aux entreprises de financer des mesures de relance. Les placements sont
+également libérés en cas d’un besoin extraordinaire d’adaptation à l’évolution
+technique ou à celle du marché. Auparavant, il consulte les cantons et les
+associations faîtières de l’économie.
+2 A la demande d’un canton, le DEFR peut libérer les placements pour son territoire.
 
-ritoire.
 Art. 9
 
 Libération individuelle
 
-1 Lorsque des difficultés menacent ou affectent une entreprise, l’Office fédéral des
+1 Lorsque des difficultés menacent ou affectent une entreprise, le Secrétariat d’Etat à
 
-questions conjoncturelles5 (Office fédéral) peut, à la requête de celle-ci, libérer le
-placement existant au moment de la libération afin de lui permettre de financer des
-mesures de relance.
-2 La requête doit être présentée à l’autorité cantonale compétente. Celle-ci la transmet immédiatement, accompagnée de sa proposition, à l’Office fédéral.
+l’économie (SECO)5 peut, à la requête de celle-ci, libérer le placement existant au
+moment de la libération afin de lui permettre de financer des mesures de relance.
+2 La requête doit être présentée à l’autorité cantonale compétente. Celle-ci la transmet immédiatement, accompagnée de sa proposition, au SECO.
 3 Peuvent en particulier être considérées comme indices de difficultés une importante
 
 diminution du carnet de commandes, une chute des recettes ou une détérioration de
@@ -194,12 +194,12 @@ e.
 
 le recyclage et le perfectionnement professionnels des travailleurs.
 
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette modification dans tout le présent texte.
-Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999 sur
-l’organisation du Département fédéral de l’économie - RS 172.216.1) (voir RO 2000 187
-art. 7).
+Nouvelle dénomination selon le ch. I 21 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
+de cette mod. dans tout le texte.
+Nouvelle dénomination selon le ch. I 21 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
+de cette mod. dans tout le texte.
 
 3
 
@@ -210,17 +210,18 @@ Marché du travail et possibilités de travail
 
 Délai pour la réalisation
 
-En libérant les placements, le Département ou l’Office fédéral fixe un délai pour la
-réalisation des mesures de relance.
+En libérant les placements, le DEFR ou le SECO fixe un délai pour la réalisation des
+mesures de relance.
 Art. 12
 
 Utilisation des montants libérés dans un groupe de sociétés
 
-1 Avec l’assentiment de l’Office fédéral, une entreprise peut affecter le montant libé-
+1 Avec l’assentiment du SECO, une entreprise peut affecter le montant libéré au
 
-ré au financement de mesures de relance dans une autre entreprise suisse relevant de
-la même direction. Avant de donner son accord, l’Office fédéral tiendra compte des
-disparités dans le développement économique des diverses régions du pays. Il consultera les cantons intéressés.
+financement de mesures de relance dans une autre entreprise suisse relevant de la
+même direction. Avant de donner son accord, le SECO tiendra compte des disparités
+dans le développement économique des diverses régions du pays. Il consultera les
+cantons intéressés.
 2 Les fonds à l’actif du bilan ne peuvent être transférés qu’avec le compte de réserve
 
 correspondant. Ce transfert n’a pas de conséquences directes pour l’impôt sur le rendement.
@@ -232,9 +233,9 @@ Preuve de l’utilisation des montants libérés
 
 libérés au financement des mesures de relance conformément aux dispositions en la
 matière.
-2 L’Office fédéral peut, au besoin, procéder à des enquêtes afin de vérifier si les
+2 Le SECO peut, au besoin, procéder à des enquêtes afin de vérifier si les moyens de
 
-moyens de preuve présentés sont exacts et complets.
+preuve présentés sont exacts et complets.
 3 Lorsque l’enquête montre que l’entreprise n’a pas utilisé les montants libérés con-
 
 formément aux dispositions en la matière, ou lorsque la preuve n’est pas administrée,
@@ -259,11 +260,12 @@ Art. 15
 Allégements fiscaux des cantons et communes
 
 La Confédération n’accorde les allégements fiscaux selon l’art. 14 que si les cantons
-et communes autorisent la constitution de réserves franches d’impôts et les assimilent sur le plan fiscal aux réserves ouvertes.
+et communes autorisent la constitution de réserves franches d’impôts et les
+assimilent sur le plan fiscal aux réserves ouvertes.
 
 4
 
-Constitution de réserves de crise bénéficiant d'allégements fiscaux – LF
+Constitution de réserves de crise bénéficiant d'allégements fiscaux. LF
 
 Art. 16
 
@@ -295,9 +297,7 @@ l’application de la présente loi.
 2 Les entreprises annoncent spontanément aux autorités fiscales, avec la déclaration
 
 d’impôts, les mouvements et l’état des réserves de crise.
-3 Le Département peut requérir d’autres renseignements, si l’application de la loi
-
-l’exige.
+3 Le DEFR peut requérir d’autres renseignements, si l’application de la loi l’exige.
 
 Section 6
 
@@ -308,9 +308,11 @@ Art. 20
 
 Protection juridique
 
-1 Les voies de droit sont régies par les dispositions générales de la procédure fédé-
+1 Les
 
-rale.7
+voies de droit sont régies par les dispositions générales de la procédure
+fédérale.7
+
 2 La procédure de recours contre les décisions des autorités fiscales relatives aux
 
 allégements fiscaux selon les art. 14 et 15 est régie par les législations fiscales de la
@@ -319,9 +321,10 @@ Confédération et des cantons.
 6
 7
 
-Abrogé par le ch. 36 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
-Nouvelle teneur selon le ch. 104 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Abrogé par le ch. 36 de l’annexe à la LF du 4 oct. 1991, avec effet au 15 fév. 1992
+(RO 1992 288; FF 1991 II 461).
+Nouvelle teneur selon le ch. 104 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 5
 
@@ -340,9 +343,9 @@ renoncer à infliger toute peine.
 2 Le Conseil fédéral peut prévoir les mêmes peines pour les infractions aux disposi-
 
 tions d’exécution.
-3 Les infractions seront poursuivies et jugées par le Département en vertu de la loi
+3 Les infractions seront poursuivies et jugées par le DEFR en vertu de la loi fédérale
 
-fédérale du 22 mars 1974 sur le droit pénal administratif8.
+du 22 mars 1974 sur le droit pénal administratif8.
 4 L’obtention illégale d’un allégement fiscal au sens des art. 14 et 15 tombe sous le
 
 coup des dispositions pénales du droit fiscal fédéral et cantonal.
@@ -367,52 +370,12 @@ par l’économie privée
 L’entreprise qui prend des mesures de relance au sens de l’art. 10 doit en premier
 lieu utiliser les réserves constituées conformément à la loi fédérale du 3 octobre
 19519 sur la constitution de réserves de crise par l’économie privée.
-Art. 24
+Art. 24 à 26
 
-Modification de la loi fédérale sur les droits de timbre
+Modifications de lois fédérales
 
-La loi fédérale du 27 juin 197310 sur les droits de timbre est modifiée comme il suit:
-Art. 6, al. 1, let. f
-...
-
-8
-9
-10
-
-6
-
-RS 313.0
-RS 823.32
-RS 641.10. La disposition mentionnée ci-dessous est insérée dans ladite loi.
-
-Constitution de réserves de crise bénéficiant d'allégements fiscaux – LF
-
-Art. 25
-
-823.33
-
-Modification de la loi fédérale sur l’impôt anticipé
-
-La loi fédérale du 13 octobre 196511 sur l’impôt anticipé est modifiée comme il suit:
-Art. 5, al. 1, let. e
-...
-Art. 26
-
-Modification de la loi fédérale sur la constitution de réserves de crise
-par l’économie privée
-
-La loi fédérale du 3 octobre 195112 sur la constitution de réserve de crise par l’économie privée est modifiée comme il suit:
-Art. 2, al. 2
-...
-Art. 4, al. 3
-...
-Art. 5
-...
-Art. 5a
-...
-Art. 12, titre médian et al. 113
-...
-Art. 26a14
+...10
+Art. 26a11
 
 Disposition transitoire
 
@@ -425,34 +388,40 @@ déroger à l’art. 13.
 3 Il est habilité à abroger la présente loi dès que les réserves au sens de la présente loi
 
 sont dissoutes.
-
+8
+9
+10
 11
-12
-13
-14
 
-RS 642.21. La disposition mentionnée ci-dessous est insérée dans ladite loi.
-RS 823.32. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
-Cet article est abrogé.
+6
+
+RS 313.0
+RS 823.32
+Les mod. peuvent être consultées au RO 1988 1420.
 Introduit par le ch. II 5 de la loi du 23 mars 2007 sur la réforme de l’imposition des
 entreprises II, en vigueur depuis le 1er juillet 2008 (RO 2008 2893 2901; FF 2005 4469).
 
-7
+Constitution de réserves de crise bénéficiant d'allégements fiscaux. LF
 
-823.33
 Art. 27
 
-Marché du travail et possibilités de travail
+823.33
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 198815
+Date de l’entrée en vigueur: 1er octobre 198812
 
-15
+12
+
+ACF du 9 août 1988
+
+7
+
+823.33
 
 8
 
-ACF du 9 août 1988 (RO 1988 1427)
+Marché du travail et possibilités de travail
