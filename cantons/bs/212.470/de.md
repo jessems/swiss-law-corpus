@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.470"
 title: "Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen in Heimen und Pflegefamilien"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/17020/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/17021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3920"
 format: "pdf"
 ---
@@ -16,14 +16,12 @@ Kinderbetreuung: Verordnung
 Verordnung über Beiträge an die Betreuung von Kindern und
 Jugendlichen in Heimen und Pflegefamilien
 (Kinderbetreuungsverordnung, VKB)
-Vom 25. November 2008 (Stand 1. Januar 2011)
+Vom 25. November 2008 (Stand 1. Januar 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf die §§ 8 und 11 des Subventionsgesetzes vom 18. Oktober 1984 1), auf § 19 des Gesetzes über die Vormundschaftsbehörde
-und den behördlichen Jugendschutz vom 13. April 1944 2), auf die §§
-19 und 22 des Gesetzes über den Vollzug von jugendstrafrechtlichen
-Sanktionen vom 15. Oktober 2010 3), das Gesetz betreffend kantonale
-Jugendhilfe vom 17. Oktober 1984 4), sowie das Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni
-2008 5), 6)
+gestützt auf die §§ 8 und 11 des Subventionsgesetzes vom 18. Oktober 1984 1), auf die §§ 19 und 22 des Gesetzes über den Vollzug von jugendstrafrechtlichen Sanktionen vom 15. Oktober 2010 2), das Gesetz
+betreffend kantonale Jugendhilfe vom 17. Oktober 1984 3) sowie das
+Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen,
+SoHaG) vom 25. Juni 2008 4), 5)
 beschliesst:
 
 I. Allgemeines
@@ -47,20 +45,23 @@ Allgemeine Voraussetzungen
 
 An die Kosten der Fremdbetreuung von Kindern werden nur Beiträge ausgerichtet, wenn und soweit die Eltern die Betreuung nicht
 selbst übernehmen können.
+2
+Diese Voraussetzung gilt als gegeben bei der Fremdbetreuung von
+Kindern, deren Unterbringung von der Kindes- und Erwachsenenschutzbehörde (KESB) verfügt wird oder aufgrund der Indikation einer vom zuständigen Departement bezeichneten Stelle erfolgt. 6)
 1
 
 SG 610.500.
-Dieses Gesetz ist aufgehoben. Massgebend ist nun das Kindes- und Erwachsenenschutzgesetz vom 12. 9. 2012 (SG 212.400).
-3)
 SG 258.400.
-4)
 SG 415.100.
-5)
+4)
 SG 890.700.
-6)
-Ingress in der Fassung von § 7 der Verordnung über die finanzielle Beteiligung von verurteilten Personen und Eltern an jugendstrafrechtlichen Sanktionen vom 21. 12. 2010 (wirksam seit 1. 1. 2011, SG 258.450).
+5)
+Ingress in der Fassung von § 40 Abs. 2 lit. e der Verordnung zum kantonalen
+Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4. 2013 (wirksam
+seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
 1)
 2)
+3)
 
 1
 
@@ -68,12 +69,9 @@ Ingress in der Fassung von § 7 der Verordnung über die finanzielle Beteiligung
 
 Personen- und Familienrecht
 
-Diese Voraussetzung gilt als gegeben bei der Fremdbetreuung von
-Kindern, deren Unterbringung von der Vormundschaftsbehörde verfügt wird oder aufgrund der Indikation einer vom zuständigen Departement bezeichneten Stelle erfolgt.
-3
 Beiträge werden nur ausgerichtet, wenn die gewählte Art der
 Fremdbetreuung den Erfordernissen angemessen ist.
-2
+3
 
 § 3.
 
@@ -124,13 +122,14 @@ Der Belegungstag wird durch Richtlinien des Erziehungsdepartementes definiert.
 Die weiteren Details gehen aus den einzelnen Vereinbarungen hervor.
 1
 
+§ 2 Abs. 2 in der Fassung von § 40 Abs. 2 lit. e der Verordnung zum kantona len Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4. 2013 (wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
 7)
-
-2
-
 § 4 in der Fassung von § 7 der Verordnung über die finanzielle Beteiligung
 von verurteilten Personen und Eltern an jugendstrafrechtlichen Sanktionen
 vom 21. 12. 2010 (wirksam seit 1. 1. 2011, SG 258.450).
+6)
+
+2
 
 Kinderbetreuung: Verordnung
 
@@ -298,9 +297,14 @@ Kindern und Eltern bilden das Harmonisierungsgesetz Sozialleitungen (SoHaG) vom 
 Beitragsverfügung
 
 Über die Festsetzung der Beiträge der Kinder und/oder der Eltern
-durch das zuständige Departement können die Eltern bzw. die Vormundschaftsbehörde jederzeit eine rekursfähige Beitragsverfügung
-verlangen.
+durch das zuständige Departement können die Eltern bzw. die KESB
+jederzeit eine rekursfähige Beitragsverfügung verlangen. 8)
 1
+
+8)
+
+§ 18 Abs. 1 in der Fassung von § 40 Abs. 2 lit. e der Verordnung zum kanto nalen Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4. 2013
+(wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
 
 5
 
