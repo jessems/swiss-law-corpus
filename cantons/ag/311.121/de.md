@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.121"
 title: "Verordnung über die Berufe, Organisationen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/5477/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1461"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ format: "pdf"
 Verordnung
 über die Berufe, Organisationen und Betriebe im
 Gesundheitswesen (VBOB)
-Vom 11. November 2009 (Stand 1. Januar 2010)
+Vom 11. November 2009 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 2 Abs. 1, 4 Abs. 3, 5 Abs. 2, 7 Abs. 5, 8 Abs. 2, 9 Abs. 5, 15 Abs.
-3, 18 Abs. 2, 21 Abs. 3, 26 Abs. 3 und 27 Abs. 2 des Gesundheitsgesetzes (GesG)
-vom 20. Januar 2009 1),
+gestützt auf die §§ 2 Abs. 1, 4 Abs. 3, 5 Abs. 2, 7 Abs. 5, 8 Abs. 2, 9 Abs. 5, 15
+Abs. 3, 18 Abs. 2, 21 Abs. 3, 26 Abs. 3 und 27 Abs. 2 des Gesundheitsgesetzes
+(GesG) vom 20. Januar 2009 1),
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -37,18 +37,17 @@ d)
 Berufsausübung und Berufspflichten.
 § 2
 Zuständige Behörde
-Das Departement Gesundheit und Soziales (Departement) ist für den Vollzug
-dieser Verordnung zuständig, soweit nicht eine andere Behörde bezeichnet ist.
+Das Departement Gesundheit und Soziales (Departement) ist für den Vollzug dieser Verordnung zuständig, soweit nicht eine andere Behörde bezeichnet ist.
 2
 Insbesondere ist es für das Bewilligungswesen gemäss den §§ 4–21 und 25–27, für
-Aufsicht, Verbot und Disziplinarmassnahmen gemäss den §§ 22–24 sowie für
-Aufsicht und Massnahmen gemäss den §§ 48 und 49 GesG zuständig.
+Aufsicht, Verbot und Disziplinarmassnahmen gemäss den §§ 22–24 sowie für Aufsicht und Massnahmen gemäss den §§ 48 und 49 GesG zuständig.
 1
 
 1)
 
 SAR 301.100
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2009 S. 421
 
 1
@@ -84,22 +83,20 @@ Das Departement ist im Rahmen der Gesuchsprüfung insbesondere berechtigt
 a)
 die Gesuchstellerin oder den Gesuchsteller vorzuladen,
 b)
-eine Inspektion der Ausrüstung, Einrichtung und Räumlichkeiten
-durchzuführen,
+eine Inspektion der Ausrüstung, Einrichtung und Räumlichkeiten durchzuführen,
 c)
 Fachexpertinnen und Fachexperten beizuziehen.
 2
-Gesuchstellerinnen und Gesuchsteller sind verpflichtet, dem Departement die
-erforderlichen Auskünfte zu erteilen.
+Gesuchstellerinnen und Gesuchsteller sind verpflichtet, dem Departement die erforderlichen Auskünfte zu erteilen.
 1
 
 § 5
 Bewilligung
-1
 Bewilligungen sind nicht übertragbar.
 2
 Die bewilligungspflichtige Tätigkeit darf erst aufgenommen werden, wenn die
 Bewilligung vorliegt.
+1
 
 1)
 
@@ -111,23 +108,18 @@ SR 811.11
 § 6
 Mutationen
 1
-Veränderungen in den Verhältnissen wie Beendigung oder Verlegung der
-Tätigkeit, Änderungen der Personalien, der Geschäfts- oder Privatadresse sowie
-Mutationen bei den Medizinalpersonen, die zur Stellvertretung oder Assistenz
-bewilligt sind, müssen dem Departement umgehend schriftlich gemeldet werden.
+Veränderungen in den Verhältnissen wie Beendigung oder Verlegung der Tätigkeit, Änderungen der Personalien, der Geschäfts- oder Privatadresse sowie Mutationen bei den Medizinalpersonen, die zur Stellvertretung oder Assistenz bewilligt
+sind, müssen dem Departement umgehend schriftlich gemeldet werden.
 2
-Inhaberinnen und Inhaber einer Betriebsbewilligung haben dem Departement
-zusätzlich bauliche Veränderungen, Änderung der Organisation, der Bezeichnung,
-des Leistungsangebots und des Tätigkeitsgebiets sowie Veränderungen bei der
-Leitung zu melden.
+Inhaberinnen und Inhaber einer Betriebsbewilligung haben dem Departement zusätzlich bauliche Veränderungen, Änderung der Organisation, der Bezeichnung, des
+Leistungsangebots und des Tätigkeitsgebiets sowie Veränderungen bei der Leitung
+zu melden.
 
 2.2. Meldungen gemäss § 6 GesG
 § 7
 Meldeverfahren
 1
-Meldungen für 90-Tage Dienstleistungserbringende sind dem Departement
-rechtzeitig schriftlich unter Beilage der erforderlichen Unterlagen und Angaben
-einzureichen. Der Meldung sind in Kopie insbesondere beizulegen
+Meldungen für 90-Tage Dienstleistungserbringende sind dem Departement rechtzeitig schriftlich unter Beilage der erforderlichen Unterlagen und Angaben einzureichen. Der Meldung sind in Kopie insbesondere beizulegen
 a)
 Diplom beziehungsweise Ausbildungsabschluss,
 b)
@@ -141,13 +133,11 @@ und
 e)
 tabellarischer Lebenslauf.
 2
-Ausländische Dienstleistungserbringende haben auf Verlangen zusätzlich
-insbesondere folgende Unterlagen einzureichen
+Ausländische Dienstleistungserbringende haben auf Verlangen zusätzlich insbesondere folgende Unterlagen einzureichen
 a)
 Nachweis über gute Kenntnisse der deutschen Sprache,
 b)
-beglaubigte Übersetzung der Dokumente, falls sie nicht in einer
-schweizerischen Amtssprache abgefasst sind.
+beglaubigte Übersetzung der Dokumente, falls sie nicht in einer schweizerischen Amtssprache abgefasst sind.
 3
 Das Departement kann zusätzliche Unterlagen einfordern.
 4
@@ -159,13 +149,11 @@ Nachfrist zur Verbesserung anzusetzen, unter Androhung des Nichteintretens.
 Die Meldung ist für jedes Kalenderjahr zu erneuern.
 7
 Veränderungen in den Verhältnissen wie Beendigung der Tätigkeit, Änderungen
-der Personalien sowie der Geschäftsadresse oder Privatadresse sind dem
-Departement umgehend schriftlich zu melden.
+der Personalien sowie der Geschäftsadresse oder Privatadresse sind dem Departement umgehend schriftlich zu melden.
 § 8
 Bestätigung
 1
-Das Departement teilt der meldepflichtigen Person schriftlich mit, ob sie die
-Tätigkeit aufnehmen kann.
+Das Departement teilt der meldepflichtigen Person schriftlich mit, ob sie die Tätigkeit aufnehmen kann.
 2
 Die Tätigkeit darf erst aufgenommen werden, wenn die Bestätigung vorliegt.
 3
@@ -180,9 +168,7 @@ Bewilligungsvoraussetzungen; Unterlagen und Angaben
 Mit dem Gesuch um Erteilung einer Bewilligung gemäss den §§ 4, 8, 9 und 27
 GesG sind folgende Unterlagen einzureichen:
 a)
-Nachweis der Erfüllung der fachlichen Voraussetzungen für den
-entsprechenden Beruf, insbesondere Diplome, Ausbildungsabschlüsse und
-Weiterbildungstitel,
+Nachweis der Erfüllung der fachlichen Voraussetzungen für den entsprechenden Beruf, insbesondere Diplome, Ausbildungsabschlüsse und Weiterbildungstitel,
 b)
 tabellarischer Lebenslauf,
 c)
@@ -201,24 +187,13 @@ Inhaberinnen und Inhaber eines ausländischen Diploms oder Ausbildungsabschlusse
 a)
 Nachweis über gute Kenntnisse der deutschen Sprache,
 b)
-beglaubigte Übersetzung der Dokumente, falls sie nicht in einer
-schweizerischen Landessprache abgefasst sind.
+beglaubigte Übersetzung der Dokumente, falls sie nicht in einer schweizerischen Landessprache abgefasst sind.
 3
-Die Bewilligungsbehörde kann bei Bedarf weitere Unterlagen und Angaben
-verlangen, insbesondere ein Arztzeugnis, das sich über den Gesundheitszustand der
+Die Bewilligungsbehörde kann bei Bedarf weitere Unterlagen und Angaben verlangen, insbesondere ein Arztzeugnis, das sich über den Gesundheitszustand der
 gesuchstellenden Person im Hinblick auf die Berufsausübung ausspricht.
 4
 Personen, welche die beantragte Tätigkeit bereits in einem andern Kanton oder
-Staat
-selbstständig
-ausgeübt
-haben,
-haben
-neben
-einer
-gültigen
-Berufsausübungsbewilligung eine Bescheinigung der zuständigen Aufsichtsbehörde
-über die Rechtmässigkeit und Unbedenklichkeit der dortigen Tätigkeit beizubringen.
+Staat selbstständig ausgeübt haben, haben neben einer gültigen Berufsausübungsbewilligung eine Bescheinigung der zuständigen Aufsichtsbehörde über die Rechtmässigkeit und Unbedenklichkeit der dortigen Tätigkeit beizubringen.
 5
 Bei Gesuchen, die diesen Anforderungen nicht genügen, ist eine angemessene
 Nachfrist zur Verbesserung anzusetzen, unter Androhung des Nichteintretens.
@@ -254,8 +229,7 @@ Medizinische Masseurinnen und Masseure,
 i)
 Osteopathinnen und Osteopathen,
 k)
-Optikerinnen und Optiker beziehungsweise Optometristinnen und
-Optometristen,
+Optikerinnen und Optiker beziehungsweise Optometristinnen und Optometristen,
 l)
 Pflegefachfrauen und Pflegefachmänner,
 m) Podologinnen und Podologen,
@@ -268,8 +242,7 @@ Die Berufsausübungsbewilligung ist für das ganze Kantonsgebiet gültig.
 3
 Sie berechtigt zur fachlich selbstständigen Tätigkeit unabhängig davon, ob der
 Beruf wirtschaftlich selbstständig ausgeübt wird. Die Bewilligungsinhaberin oder
-der Bewilligungsinhaber ist gegenüber der Aufsichtsbehörde für ihr oder sein
-Handeln verantwortlich.
+der Bewilligungsinhaber ist gegenüber der Aufsichtsbehörde für ihr oder sein Handeln verantwortlich.
 § 11
 Befreiung von der Bewilligungspflicht
 Die Akupunktur ist von der Bewilligungspflicht befreit.
@@ -285,15 +258,11 @@ ausschliesslich nach Bundesrecht.
 
 § 13
 Dentalhygiene
-Die Bewilligung zur selbstständigen Tätigkeit als Dentalhygienikerin oder
-Dentalhygieniker setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller
-ausweist über
+Die Bewilligung zur selbstständigen Tätigkeit als Dentalhygienikerin oder Dentalhygieniker setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller ausweist über
 a)
-ein eidgenössisches Diplom einer höheren Fachschule oder einen als
-gleichwertig anerkannten Ausbildungsabschluss und
+ein eidgenössisches Diplom einer höheren Fachschule oder einen als gleichwertig anerkannten Ausbildungsabschluss und
 b)
-nach Abschluss der Ausbildung eine zweijährige praktische Tätigkeit in
-unselbstständiger Stellung in der Schweiz.
+nach Abschluss der Ausbildung eine zweijährige praktische Tätigkeit in unselbstständiger Stellung in der Schweiz.
 
 1
 
@@ -303,33 +272,26 @@ unselbstständiger Stellung in der Schweiz.
 § 14
 Drogistin und Drogist
 1
-Die Bewilligung zur selbstständigen Tätigkeit als Drogistin oder Drogist setzt
-voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über ein
-eidgenössisches Diplom einer höheren Fachschule ausweist.
+Die Bewilligung zur selbstständigen Tätigkeit als Drogistin oder Drogist setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches
+Diplom einer höheren Fachschule ausweist.
 § 15
 Ergotherapie
-Die Bewilligung zur selbstständigen Tätigkeit als Ergotherapeutin oder
-Ergotherapeut setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über
-die Erfüllung der in Art. 48 der Verordnung über die Krankenversicherung (KVV)
-vom 27. Juni 1995 1) genannten Anforderungen ausweist.
-2
-Die Beschäftigung von Mitarbeitenden löst die Bewilligungspflicht als
-Organisation gemäss § 37 aus.
 1
-
+Die Bewilligung zur selbstständigen Tätigkeit als Ergotherapeutin oder Ergotherapeut setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über die Erfüllung der in Art. 48 der Verordnung über die Krankenversicherung (KVV) vom
+27. Juni 1995 1) genannten Anforderungen ausweist.
+2
+Die Beschäftigung von Mitarbeitenden löst die Bewilligungspflicht als Organisation gemäss § 37 aus.
 § 16
 Ernährungsberatung
-Die Bewilligung zur selbstständigen Tätigkeit als Ernährungsberaterin oder
-Ernährungsberater setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller
-über die Erfüllung der in Art. 50a der KVV genannten Anforderungen ausweist.
+Die Bewilligung zur selbstständigen Tätigkeit als Ernährungsberaterin oder Ernährungsberater setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über
+die Erfüllung der in Art. 50a der KVV genannten Anforderungen ausweist.
 
 1
 
 § 17
 Hebamme und Entbindungspfleger
 Die Bewilligung zur selbstständigen Tätigkeit als Hebamme oder Entbindungspfleger setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über
-die Erfüllung der in Art. 45 Abs. 1 lit. a und b KVV genannten Anforderungen
-ausweist.
+die Erfüllung der in Art. 45 Abs. 1 lit. a und b KVV genannten Anforderungen ausweist.
 
 1
 
@@ -344,8 +306,7 @@ in Art. 50 KVV genannten Anforderungen ausweist.
 § 19
 Medizinische Massage
 Die Bewilligung zur selbstständigen Tätigkeit als medizinische Masseurin oder
-medizinischer Masseur setzt voraus, dass sich die Gesuchstellerin oder der
-Gesuchsteller über ein eidgenössisches Diplom mit höherer Fachprüfung ausweist.
+medizinischer Masseur setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches Diplom mit höherer Fachprüfung ausweist.
 
 1
 
@@ -367,69 +328,53 @@ SR 832.102
 § 21
 Augenoptik bzw. Optometrie
 1
-Die Bewilligung zur selbstständigen Tätigkeit als Augenoptikerin oder
-Augenoptiker mit Berechtigung zur Beratung, Anpassung und zum Verkauf von
-Sehhilfen auf Verordnung einer berechtigten Fachperson hin setzt voraus, dass sich
-die Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches
-Fähigkeitszeugnis oder einen als gleichwertig anerkannten Ausbildungsabschluss
-ausweist.
+Die Bewilligung zur selbstständigen Tätigkeit als Augenoptikerin oder Augenoptiker mit Berechtigung zur Beratung, Anpassung und zum Verkauf von Sehhilfen auf
+Verordnung einer berechtigten Fachperson hin setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches Fähigkeitszeugnis oder
+einen als gleichwertig anerkannten Ausbildungsabschluss ausweist.
 2
-Die Bewilligung zur selbstständigen Tätigkeit als Augenoptikerin oder
-Augenoptiker mit umfassenden Befugnissen (Refraktionsbestimmungen, Anpassung
-und Abgabe von Kontaktlinsen, Durchführung von Funktionstests und
-optometrischen Messungen) setzt voraus, dass sich die Gesuchstellerin oder der
-Gesuchsteller über ein eidgenössisches Diplom mit höherer Fachprüfung oder als
-Bachelor of Science in Optometrie oder einen gleichwertigen ausländischen
-Ausbildungsabschluss ausweist.
+Die Bewilligung zur selbstständigen Tätigkeit als Augenoptikerin oder Augenoptiker mit umfassenden Befugnissen (Refraktionsbestimmungen, Anpassung und Abgabe von Kontaktlinsen, Durchführung von Funktionstests und optometrischen Messungen) setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über ein
+eidgenössisches Diplom mit höherer Fachprüfung oder als Bachelor of Science in
+Optometrie oder einen gleichwertigen ausländischen Ausbildungsabschluss ausweist.
 § 22
 Pflege
-Die Bewilligung zur selbstständigen Tätigkeit als Pflegefachfrau oder
-Pflegefachmann setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller
-über die Erfüllung der in Art. 49 KVV genannten Anforderungen ausweist.
+Die Bewilligung zur selbstständigen Tätigkeit als Pflegefachfrau oder Pflegefachmann setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über die
+Erfüllung der in Art. 49 KVV genannten Anforderungen ausweist.
 2
-Die Beschäftigung von Mitarbeitenden löst die Bewilligungspflicht als
-Organisation gemäss § 38 aus.
+Die Beschäftigung von Mitarbeitenden löst die Bewilligungspflicht als Organisation gemäss § 38 aus.
 1
 
 § 23
 Podologie
 Die Bewilligung zur selbstständigen Tätigkeit als Podologin oder Podologe setzt
-voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über ein
-eidgenössisches Diplom einer höheren Fachschule oder einen als gleichwertig
-anerkannten Ausbildungsabschluss ausweist.
+voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches Diplom einer höheren Fachschule oder einen als gleichwertig anerkannten
+Ausbildungsabschluss ausweist.
 
 1
 
 § 24
 Physiotherapie
-Die Bewilligung zur selbstständigen Tätigkeit als Physiotherapeutin oder
-Physiotherapeut setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller
-über die Erfüllung der in Art. 47 KVV genannten Anforderungen ausweist.
-
-1
-
-§ 25
-Psychotherapie
-Die Bewilligung zur selbstständigen Tätigkeit als Psychotherapeutin oder
-Psychotherapeut setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller
-ausweist über
-a)
-einen anerkannten Hochschulabschluss (Master) in Psychologie
-einschliesslich Psychopathologie,
+Die Bewilligung zur selbstständigen Tätigkeit als Physiotherapeutin oder Physiotherapeut setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über die
+Erfüllung der in Art. 47 KVV genannten Anforderungen ausweist.
 
 1
 
 7
 
 311.121
+
+§ 25
+Psychotherapie
+1
+Die Bewilligung zur selbstständigen Tätigkeit als Psychotherapeutin oder Psychotherapeut setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller ausweist
+über
+a)
+einen anerkannten Hochschulabschluss (Master) in Psychologie einschliesslich Psychopathologie,
 b)
-
-c)
-
 eine abgeschlossene psychotherapeutische Spezialausbildung, in mindestens
 einer bei der Behandlung von psychischen und psychosomatischen Störungen
 anerkannten und bewährten Psychotherapiemethode, umfassend Theorie,
 Selbsterfahrung und Supervision, und
+c)
 eine im Anschluss an die Spezialausbildung einjährige psychotherapeutische
 Tätigkeit in unselbstständiger Stellung entweder
 1.
@@ -438,8 +383,7 @@ Facharztes Psychiatrie und Psychotherapie oder einer psychologischen
 Psychotherapeutin oder eines psychologischen Psychotherapeuten mit
 einer Ausbildung gemäss lit. a und b, oder
 2.
-in der Praxis einer psychotherapeutischen Fachperson mit
-Berufsausübungsbewilligung.
+in der Praxis einer psychotherapeutischen Fachperson mit Berufsausübungsbewilligung.
 
 3.3. Unselbstständige Tätigkeit
 § 26
@@ -451,91 +395,58 @@ wenn sie in fachlicher Hinsicht die Bewilligungsvoraussetzungen nach Art. 15 und
 § 27
 Assistentenbewilligung
 Assistentenbewilligungen gemäss § 8 GesG werden einer Bewilligungsinhaberin
-oder einem Bewilligungsinhaber bei einem Vollzeitpensum im Umfang von
-höchstens 200 Stellenprozent erteilt.
+oder einem Bewilligungsinhaber bei einem Vollzeitpensum im Umfang von höchstens 200 Stellenprozent erteilt.
 2
-Bei Zahnärztinnen und Zahnärzten kann dieses Pensum auf maximal zwei
-Personen verteilt werden. Bei Ärztinnen und Ärzten, Tierärztinnen und Tierärzten
-sowie Chiropraktorinnen und Chiropraktoren kann dieses Pensum auf maximal vier
-Assistentinnen und Assistenten aufgeteilt werden.
+Bei Zahnärztinnen und Zahnärzten kann dieses Pensum auf maximal zwei Personen verteilt werden. Bei Ärztinnen und Ärzten, Tierärztinnen und Tierärzten sowie
+Chiropraktorinnen und Chiropraktoren kann dieses Pensum auf maximal vier Assistentinnen und Assistenten aufgeteilt werden.
 3
 Bei Apotheken erfolgt die Beurteilung der Anzahl Assistentinnen und Assistenten
-im Zusammenhang mit der Betriebsbewilligung. Auf die Festlegung einer
-Maximalzahl wird verzichtet.
+im Zusammenhang mit der Betriebsbewilligung. Auf die Festlegung einer Maximalzahl wird verzichtet.
 4
 Assistentenbewilligungen gemäss § 8 GesG können befristet erteilt werden.
-1
-
-§ 28
-Aufsicht und Anwesenheit
-Bei unselbstständiger Tätigkeit ist im Regelfall die gleichzeitige Anwesenheit der
-Bewilligungsinhaberin oder des Bewilligungsinhabers vorausgesetzt. Die
-Bewilligungsinhaberin oder der Bewilligungsinhaber kann sich pro Kalenderjahr
-maximal während 40 Arbeitstagen durch die fachlich unselbstständig tätige Person
-vertreten lassen.
-2
-Die fachlich unselbstständig tätige Person darf nur in der Praxis beziehungsweise
-dem Geschäft der Bewilligungsinhaberin oder des Bewilligungsinhabers eingesetzt
-werden.
 1
 
 8
 
 311.121
+§ 28
+Aufsicht und Anwesenheit
+1
+Bei unselbstständiger Tätigkeit ist im Regelfall die gleichzeitige Anwesenheit der
+Bewilligungsinhaberin oder des Bewilligungsinhabers vorausgesetzt. Die Bewilligungsinhaberin oder der Bewilligungsinhaber kann sich pro Kalenderjahr maximal
+während 40 Arbeitstagen durch die fachlich unselbstständig tätige Person vertreten
+lassen.
+2
+Die fachlich unselbstständig tätige Person darf nur in der Praxis beziehungsweise
+dem Geschäft der Bewilligungsinhaberin oder des Bewilligungsinhabers eingesetzt
+werden.
 § 29
 Registereintrag
-1
 Das Departement nimmt bei Assistenztätigkeiten gemäss § 8 GesG nach erfolgter
 Bewilligungserteilung einen Registereintrag gemäss Art. 7 Abs. 2 Verordnung über
 das Register der universitären Medizinalberufe (Registerverordnung MedBG) vom
 15. Oktober 2008 1) vor.
 
+1
+
 3.4. Stellvertretungen gemäss den §§ 9 und 27 GesG
 § 30
 Qualifikation
 1
-Die Stellvertretung gemäss den §§ 9 und 27 GesG hat in fachlicher Hinsicht
-grundsätzlich über sämtliche Voraussetzungen, welche für die Erteilung einer
-Berufsausübungsbewilligung nötig sind, zu verfügen.
+Die Stellvertretung gemäss den §§ 9 und 27 GesG hat in fachlicher Hinsicht grundsätzlich über sämtliche Voraussetzungen, welche für die Erteilung einer Berufsausübungsbewilligung nötig sind, zu verfügen.
 2
-Bei Ärztinnen und Ärzten kann bei genügender fachlicher Qualifikation der
-Stellvertretung sowie bei Aufsicht durch eine räumlich nahe tätige
-Bewilligungsinhaberin oder einen Bewilligungsinhaber oder bei Aufsicht durch ein
-nahe gelegenes Spital auf den Weiterbildungstitel verzichtet werden.
+Bei Ärztinnen und Ärzten kann bei genügender fachlicher Qualifikation der Stellvertretung sowie bei Aufsicht durch eine räumlich nahe tätige Bewilligungsinhaberin oder einen Bewilligungsinhaber oder bei Aufsicht durch ein nahe gelegenes Spital auf den Weiterbildungstitel verzichtet werden.
 3
-Die Verantwortung für Auswahl und Einsatz der Stellvertretung obliegt der
-Inhaberin oder dem Inhaber der Berufsausübungsbewilligung beziehungsweise
-Betriebsbewilligung.
+Die Verantwortung für Auswahl und Einsatz der Stellvertretung obliegt der Inhaberin oder dem Inhaber der Berufsausübungsbewilligung beziehungsweise Betriebsbewilligung.
 § 31
 Stellvertreterbewilligungen
-1
 Die Stellvertretung bei Abwesenheit von Medizinalpersonen ist unter Vorbehalt
 von § 28 Abs. 1 bewilligungspflichtig.
 2
-Bewilligungen für Stellvertretungen werden für längstens ein Jahr erteilt. Sie
-können aus wichtigen Gründen verlängert werden.
+Bewilligungen für Stellvertretungen werden für längstens ein Jahr erteilt. Sie können aus wichtigen Gründen verlängert werden.
 3
-Die Bewilligung kann auf zwei Personen aufgeteilt werden. Das Pensum darf
-gesamthaft nicht mehr als 100 Stellenprozent betragen.
-4
-Erfolgt die Stellvertretung durch eine Medizinalperson, die im Kanton bereits eine
-entsprechende Berufsausübungsbewilligung besitzt, genügt eine Meldung mit den
-Angaben über die Personalien, den Umfang und die Zeitdauer der Stellvertretung.
-5
-Erfolgt die Stellvertretung durch eine Medizinalperson, die in einem anderen
-Kanton eine gültige entsprechende Berufsausübungsbewilligung besitzt, sind
-zusätzlich
-jene
-Berufsausübungsbewilligung
-sowie
-eine
-Unbedenklichkeitsbestätigung einzureichen.
-6
-Stellvertreterinnen und Stellvertreter dürfen keine eigenen Assistentinnen oder
-Assistenten beschäftigen.
-7
-Vorbehalten bleiben die Bestimmungen für die Stellvertretung in Organisationen
-und Betrieben gemäss § 27 GesG.
+Die Bewilligung kann auf zwei Personen aufgeteilt werden. Das Pensum darf gesamthaft nicht mehr als 100 Stellenprozent betragen.
+1
 
 1)
 
@@ -544,12 +455,25 @@ SR 811.117.3
 9
 
 311.121
+4
+
+Erfolgt die Stellvertretung durch eine Medizinalperson, die im Kanton bereits eine
+entsprechende Berufsausübungsbewilligung besitzt, genügt eine Meldung mit den
+Angaben über die Personalien, den Umfang und die Zeitdauer der Stellvertretung.
+5
+Erfolgt die Stellvertretung durch eine Medizinalperson, die in einem anderen Kanton eine gültige entsprechende Berufsausübungsbewilligung besitzt, sind zusätzlich
+jene Berufsausübungsbewilligung sowie eine Unbedenklichkeitsbestätigung einzureichen.
+6
+Stellvertreterinnen und Stellvertreter dürfen keine eigenen Assistentinnen oder
+Assistenten beschäftigen.
+7
+Vorbehalten bleiben die Bestimmungen für die Stellvertretung in Organisationen
+und Betrieben gemäss § 27 GesG.
 § 32
 Registereintrag
+Das Departement nimmt bei Stellvertretertätigkeiten von Medizinalpersonen gemäss den §§ 9 und 27 GesG nach erfolgter Bewilligungserteilung einen Registereintrag gemäss Art. 7 Abs. 2 Registerverordnung MedBG vor.
+
 1
-Das Departement nimmt bei Stellvertretertätigkeiten von Medizinalpersonen
-gemäss den §§ 9 und 27 GesG nach erfolgter Bewilligungserteilung einen
-Registereintrag gemäss Art. 7 Abs. 2 Registerverordnung MedBG vor.
 
 4. Bewilligungen an Organisationen und Betriebe im
 Gesundheitswesen
@@ -560,27 +484,28 @@ Bewilligungsvoraussetzungen; Unterlagen und Angaben
 Mit dem Gesuch um Erteilung einer Bewilligung gemäss § 25 GesG sind folgende
 Unterlagen einzureichen:
 a)
-Nachweis der Erfüllung der fachlichen, strukturellen und personellen
-Voraussetzungen für den entsprechenden Betrieb oder die Organisation,
+Nachweis der Erfüllung der fachlichen, strukturellen und personellen Voraussetzungen für den entsprechenden Betrieb oder die Organisation,
 b)
 Angaben zu zweckmässigen Räumen, erforderlichen Geräten und Hilfsmitteln
 entsprechend den angebotenen Leistungen,
 c)
 Betriebs- und Leistungskonzept,
 d)
-Nachweis über eine zweckmässige Führungsorganisation, welche die
-Verantwortlichkeiten und Kompetenzen der gesamtverantwortlichen
-Leitungsperson aufzeigt,
+Nachweis über eine zweckmässige Führungsorganisation, welche die Verantwortlichkeiten und Kompetenzen der gesamtverantwortlichen Leitungsperson
+aufzeigt,
 e)
-Angaben zur Personalsituation (Stellenplan) inklusive Angaben zur
-Ausbildung,
+Angaben zur Personalsituation (Stellenplan) inklusive Angaben zur Ausbildung,
 f)
 Regelung der Stellvertretung und Angaben zu deren Qualifikationen,
 g)
 Angaben zu Öffnungs- und Geschäftszeiten.
+
+10
+
+311.121
 2
-Die fachverantwortliche Leitungsperson hat den Nachweis zu erbringen,
-dass sie
+
+Die fachverantwortliche Leitungsperson hat den Nachweis zu erbringen, dass sie
 a)
 den Betrieb hauptberuflich führt und mindestens 60% der allgemein üblichen
 Öffnungszeit mit ihrer Anwesenheit abdeckt,
@@ -597,19 +522,13 @@ der verlangten praktischen Tätigkeit abgesehen werden. Die Verantwortung für
 Auswahl und Einsatz der Stellvertretung obliegt der Inhaberin oder dem Inhaber der
 Betriebsbewilligung.
 4
-Die Bewilligungsbehörde kann bei Bedarf weitere Unterlagen und Angaben
-verlangen, insbesondere zum Hygiene- und Sicherheitskonzept sowie Angaben zum
+Die Bewilligungsbehörde kann bei Bedarf weitere Unterlagen und Angaben verlangen, insbesondere zum Hygiene- und Sicherheitskonzept sowie Angaben zum
 Qualitätsmanagement. Vorbehalten bleibt § 42 Abs. 2 lit. c GesG.
-10
-
-311.121
 5
-
 Bei Gesuchen, die diesen Anforderungen nicht genügen, ist eine angemessene
 Nachfrist zur Verbesserung anzusetzen, unter Androhung des Nichteintretens.
 6
-Das Departement kann für die einzelnen Betriebe und Organisationen
-vollzugserläuternde Richtlinien erlassen.
+Das Departement kann für die einzelnen Betriebe und Organisationen vollzugserläuternde Richtlinien erlassen.
 § 34
 Bewilligung
 Die Betriebsbewilligung wird auf die gesamtverantwortliche Leitungsperson und
@@ -618,6 +537,10 @@ auf den bezeichneten Betrieb oder die Organisation ausgestellt.
 Veränderte räumliche und betriebliche Verhältnisse wie örtliche Verlegung, Neuoder Umbau und Wechsel der gesamtverantwortlichen Leitungsperson erfordern
 eine neue Bewilligung.
 1
+
+11
+
+311.121
 
 4.2. Betriebsbewilligungen gemäss § 25 GesG
 § 35
@@ -648,29 +571,16 @@ Institutionen, die medizinische Forschung an Menschen betreiben.
 Das Departement kann insbesondere bei Neubauten und Umbauten von Apotheken
 oder Drogerien eine provisorische Betriebsbewilligung erteilen, auch wenn noch
 nicht alle Bewilligungsvoraussetzungen vollständig erfüllt sind, der Aufnahme der
-Geschäftstätigkeit jedoch keine wesentlichen Gründe entgegenstehen. Nach
-vollständiger Erfüllung der Bewilligungsvoraussetzungen wird die definitive
-Betriebsbewilligung erteilt.
+Geschäftstätigkeit jedoch keine wesentlichen Gründe entgegenstehen. Nach vollständiger Erfüllung der Bewilligungsvoraussetzungen wird die definitive Betriebsbewilligung erteilt.
 § 36
 Apotheken und Drogerien
-Die Betriebsbewilligung setzt voraus, dass der Nachweis einer geeigneten
-Qualitätssicherung vorliegt und die Inspektion positiv verlaufen ist.
+Die Betriebsbewilligung setzt voraus, dass der Nachweis einer geeigneten Qualitätssicherung vorliegt und die Inspektion positiv verlaufen ist.
 2
 Die gesamtverantwortliche Leitungsperson der Apotheke hat die in Art. 40 KVV
 genannten Anforderungen zu erfüllen.
-1
-
-1)
-
-SR 832.10
-
-11
-
-311.121
 3
-
-Wird zusammen mit der Apotheke eine Drogerie betrieben, lautet die
-Betriebsbewilligung auf beide Betriebe.
+Wird zusammen mit der Apotheke eine Drogerie betrieben, lautet die Betriebsbewilligung auf beide Betriebe.
+1
 
 § 37
 Organisationen der Ergotherapie
@@ -681,19 +591,25 @@ Das erforderliche Fachpersonal muss über eine Ausbildung gemäss Art. 48 Abs. 1
 lit. a KVV verfügen.
 1
 
+1)
+
+12
+
+SR 832.10
+
+311.121
 § 38
 Organisationen der Krankenpflege und Hilfe zu Hause
+1
 Die Betriebsbewilligung setzt voraus, dass die Organisation die in Art. 51 lit. b–e
 KVV genannten Anforderungen erfüllt. Dabei hat sie sich auszuweisen
 a)
 im Bereich der Krankenpflege über eine fachlich qualifizierte Leitung und
 b)
-über eine Anlaufstelle und Koordinationsstelle für ihre Dienste im
-Einzugsgebiet.
+über eine Anlaufstelle und Koordinationsstelle für ihre Dienste im Einzugsgebiet.
 2
 Das erforderliche Fachpersonal im Bereich der Krankenpflege gemäss Litera a–h
-hat sich über einen vom Bundesamt für Berufsbildung und Technologie (BBT)
-beziehungsweise vom Schweizerischen Roten Kreuz (SRK) anerkannten Abschluss
+hat sich über einen vom Bundesamt für Berufsbildung und Technologie (BBT) beziehungsweise vom Schweizerischen Roten Kreuz (SRK) anerkannten Abschluss
 wie folgt auszuweisen:
 a)
 Höhere Berufsbildung Pflege,
@@ -713,10 +629,7 @@ Ausbildung Betagtenbetreuerin oder Betagtenbetreuer
 h)
 Ausbildung Pflegeassistentin oder Pflegeassistent oder
 i)
-Kurs Pflegehelferin oder Pflegehelfer SRK (im Minimum 120 Stunden
-Theorie und 10 Tage Praktikum).
-1
-
+Kurs Pflegehelferin oder Pflegehelfer SRK (im Minimum 120 Stunden Theorie und 10 Tage Praktikum).
 § 39
 Laboratorien
 Die Betriebsbewilligung setzt voraus, dass das Laboratorium die in Art. 53 lit. a
@@ -724,58 +637,49 @@ und c–g sowie Art. 54 KVV genannten Anforderungen erfüllt. Dabei hat es sich
 über eine fachkundige Leitung und das erforderliche Fachpersonal auszuweisen.
 2
 Die Leitung muss die Voraussetzungen gemäss Art. 54 Abs. 3 KVV und Art. 42
-der Verordnung des EDI über Leistungen in der obligatorischen
-Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom
-29. September 1995 1) erfüllen.
-1
-
-1)
-
-12
-
-SR 832.112.31
-
-311.121
+der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995 1)
+erfüllen.
 3
-
 Auf das Erfordernis der Berufsausübungsbewilligung gemäss § 26 Abs. 1 lit. c
 GesG wird verzichtet.
+1
+
 § 40
 
 Abgabestellen für Mittel und Gegenstände gemäss Art. 35 Abs. 2 lit. g
 KVG
 1
-Die Betriebsbewilligung setzt voraus, dass die Abgabestelle für Mittel und
-Gegenstände über Personal verfügt, das Gewähr für eine korrekte Tätigkeit bietet,
-und die abzugebenden Mittel und Gegenstände den einschlägigen Vorschriften
-entsprechen.
+Die Betriebsbewilligung setzt voraus, dass die Abgabestelle für Mittel und Gegenstände über Personal verfügt, das Gewähr für eine korrekte Tätigkeit bietet, und die
+abzugebenden Mittel und Gegenstände den einschlägigen Vorschriften entsprechen.
 2
 Auf das Erfordernis der Berufsausübungsbewilligung gemäss § 26 Abs. 1 lit. c
 GesG wird verzichtet.
+1)
+
+SR 832.112.31
+
+13
+
+311.121
 § 41
 Transport- und Rettungsunternehmen
 1
 Die Betriebsbewilligung setzt voraus, dass das Transport- und Rettungsunternehmen vom Interverband für Rettungswesen anerkannt ist.
 2
-Auf die Anerkennung durch den Interverband für Rettungswesen kann bei
-Unternehmen, die keine Notfalltransporte durchführen, verzichtet werden. In diesem
-Fall hat das Transport- und Rettungsunternehmen den Nachweis zu erbringen, dass
-es
+Auf die Anerkennung durch den Interverband für Rettungswesen kann bei Unternehmen, die keine Notfalltransporte durchführen, verzichtet werden. In diesem Fall
+hat das Transport- und Rettungsunternehmen den Nachweis zu erbringen, dass es
 a)
-über qualifiziertes Personal in genügender Anzahl und die zum Betrieb
-notwendigen Transportmittel und Ausrüstungen verfügt und
+über qualifiziertes Personal in genügender Anzahl und die zum Betrieb notwendigen Transportmittel und Ausrüstungen verfügt und
 b)
 der kantonalen Einsatzleitstelle (ELS) angeschlossen ist.
 3
 Die in Absatz 2 lit. a genannten Kriterien orientieren sich an den vom Interverband
-für Rettungswesen herausgegebenen Richtlinien zur Anerkennung von
-Rettungsdiensten.
+für Rettungswesen herausgegebenen Richtlinien zur Anerkennung von Rettungsdiensten.
 4
 Auf das Erfordernis der Berufsausübungsbewilligung gemäss § 26 Abs. 1 lit. c
 GesG wird verzichtet.
 5
-Das Departement kann zu den Richtlinien des Interverbandes Rettungswesen
-vollzugserläuternde Ausführungen erlassen.
+Das Departement kann zu den Richtlinien des Interverbandes Rettungswesen vollzugserläuternde Ausführungen erlassen.
 6
 Es kann Transportunternehmen von der Bewilligungspflicht befreien, wenn sie
 generell keine vital gefährdeten Personen und keine Personen transportieren, bei
@@ -784,21 +688,16 @@ denen während des Transports eine vitale Gefährdung eintreten kann.
 Ambulante ärztliche Einrichtungen gemäss Art. 35 Abs. 2 lit. n KVG
 1
 Die Betriebsbewilligung setzt voraus, dass die Einrichtung über ein medizinisches
-Versorgungskonzept unter Angabe der verschiedenen Fachdisziplinen und das
-erforderliche Fachpersonal verfügt.
-
-13
-
-311.121
+Versorgungskonzept unter Angabe der verschiedenen Fachdisziplinen und das erforderliche Fachpersonal verfügt.
 § 43
 Institution, die medizinische Forschung an Menschen betreiben
-1
 Die Betriebsbewilligung setzt voraus, dass die Institution über eine fachkundige
 Leitung und genügend Personal verfügt, welche Gewähr für eine korrekte Tätigkeit
 bieten.
 2
 Auf das Erfordernis der Berufsausübungsbewilligung gemäss § 26 Abs. 1 lit. c
 GesG wird verzichtet.
+1
 
 4.3. Stellvertretungen gemäss § 27 GesG
 § 44
@@ -806,26 +705,26 @@ Befristung
 1
 Stellvertreterbewilligungen in Apotheken und Drogerien können insbesondere zur
 Abdeckung der Öffnungszeiten ohne Befristung erteilt werden.
+
+14
+
+311.121
 § 45
 Stellvertretung in Apotheken; Abdeckung Normalöffnungszeit
+1
 Die gesamtverantwortliche Leitungsperson hat mit ihrer Anwesenheit mindestens
 60% der allgemein üblichen Öffnungszeit (Normalöffnungszeit) von 44 Stunden pro
 Woche abzudecken.
 2
 Für die maximal 40%ige Abwesenheit innerhalb dieser Normalöffnungszeit kann
-sie sich durch eine gemäss § 27 bewilligte Assistentin oder einen Assistenten
-vertreten lassen.
-1
-
+sie sich durch eine gemäss § 27 bewilligte Assistentin oder einen Assistenten vertreten lassen.
 § 46
 Stellvertreterbewilligungen in Apotheken
 Die gesamtverantwortliche Leitungsperson kann sich bis zu 20 Tagen Abwesenheit
-pro Kalenderjahr durch eine gemäss § 27 bewilligte Assistentin oder einen
-Assistenten vertreten lassen.
+pro Kalenderjahr durch eine gemäss § 27 bewilligte Assistentin oder einen Assistenten vertreten lassen.
 2
 Bei Abwesenheiten, die länger als 20 Arbeitstage pro Kalenderjahr dauern oder die
-44 Stunden Normalöffnungszeit pro Woche überschreiten, muss eine separate
-Stellvertreterbewilligung eingeholt werden.
+44 Stunden Normalöffnungszeit pro Woche überschreiten, muss eine separate Stellvertreterbewilligung eingeholt werden.
 3
 Die Stellvertretung gemäss Absatz 2 hat die Voraussetzungen von § 30 zu erfüllen.
 1
@@ -839,26 +738,19 @@ Woche abzudecken.
 Für die maximal 40%ige Abwesenheit innerhalb dieser Normalöffnungszeit kann
 sie eine Stellvertretung bezeichnen. Diese hat die Voraussetzungen gemäss § 30 zu
 erfüllen.
-1
-
-14
-
-311.121
 3
-
-Für eine Öffnungszeit von über 44–60 Stunden pro Woche kann sich die
-gesamtverantwortliche Leitungsperson durch eine Drogistin oder einen Drogisten
-mit eidgenössischem Fähigkeitszeugnis und dem zusätzlichen Nachweis von zwei
-Jahren praktischer Tätigkeit vertreten lassen.
+Für eine Öffnungszeit von über 44–60 Stunden pro Woche kann sich die gesamtverantwortliche Leitungsperson durch eine Drogistin oder einen Drogisten mit eidgenössischem Fähigkeitszeugnis und dem zusätzlichen Nachweis von zwei Jahren
+praktischer Tätigkeit vertreten lassen.
 4
 Ab einer Öffnungszeit von über 60 Stunden pro Woche hat die Stellvertretung die
 Voraussetzungen gemäss § 30 zu erfüllen.
+1
+
 § 48
 Stellvertreterbewilligungen in Drogerien
 Stellvertretungen gemäss § 47 sind bewilligungspflichtig.
 2
-Die gesamtverantwortliche Leitungsperson kann sich bis zu 40 Tagen pro
-Kalenderjahr durch bewilligte Stellvertretungen gemäss Absatz 1 vertreten lassen.
+Die gesamtverantwortliche Leitungsperson kann sich bis zu 40 Tagen pro Kalenderjahr durch bewilligte Stellvertretungen gemäss Absatz 1 vertreten lassen.
 3
 Bei Abwesenheiten, die länger als 40 Arbeitstage pro Kalenderjahr dauern, muss
 eine separate Stellvertreterbewilligung eingeholt werden.
@@ -866,11 +758,14 @@ eine separate Stellvertreterbewilligung eingeholt werden.
 Die Stellvertretung gemäss Absatz 3 hat die Voraussetzungen von § 30 zu erfüllen.
 1
 
+15
+
+311.121
 § 49
 Stellvertretung in Einrichtungen gemäss Art. 35 Abs 2 lit. n KVG
-Die gesamtverantwortliche Leitungsperson kann sich bis zu 40 Tagen pro
-Kalenderjahr durch andere in dieser Einrichtung mit Berufsausübungsbewilligung
-tätige Ärztinnen oder Ärzte vertreten lassen.
+1
+Die gesamtverantwortliche Leitungsperson kann sich bis zu 40 Tagen pro Kalenderjahr durch andere in dieser Einrichtung mit Berufsausübungsbewilligung tätige
+Ärztinnen oder Ärzte vertreten lassen.
 2
 Bei Abwesenheiten, die länger als 40 Arbeitstage pro Kalenderjahr dauern, muss
 eine separate Stellvertreterbewilligung eingeholt werden.
@@ -880,52 +775,44 @@ erfüllen.
 4
 Bewilligungen für Stellvertretungen werden für längstens ein Jahr erteilt. Aus
 wichtigen Gründen ist eine Verlängerung möglich.
-1
 
 5. Berufausübung und Berufspflichten
 5.1. Berufsausübung und Berufspflichten allgemein
 § 50
 Berufsausübung
 1
-Art und Umfang der Berufstätigkeit beziehungsweise des Betriebes oder der
-Organisation richten sich nach der erhaltenen Bewilligung, nach der erworbenen
-Aus- und Weiterbildung und nach der beruflichen Sorgfaltspflicht.
+Art und Umfang der Berufstätigkeit beziehungsweise des Betriebes oder der Organisation richten sich nach der erhaltenen Bewilligung, nach der erworbenen Ausund Weiterbildung und nach der beruflichen Sorgfaltspflicht.
 2
 Dabei kann die Weiterbildung nur zur Festigung von Kompetenzen, welche bereits
-in der Grundausbildung enthalten sind, führen. Eine ausbildungsfremde
-Weiterbildung kann das erlaubte Tätigkeitsfeld nicht erweitern.
-
-15
-
-311.121
+in der Grundausbildung enthalten sind, führen. Eine ausbildungsfremde Weiterbildung kann das erlaubte Tätigkeitsfeld nicht erweitern.
 § 51
 Organisationen und Betriebe
+Die Berufspflichten haben auch für in Organisationen und Betrieben im Gesundheitswesen gemäss § 35 tätige Personen Gültigkeit.
 1
-Die Berufspflichten haben auch für in Organisationen und Betrieben im
-Gesundheitswesen gemäss § 35 tätige Personen Gültigkeit.
+
 § 52
 Infrastruktur
-Die Ausübung der Tätigkeit durch Umherziehen, auf Märkten oder Strassen
-beziehungsweise in mobiler Art und Weise ist nicht erlaubt.
+1
+Die Ausübung der Tätigkeit durch Umherziehen, auf Märkten oder Strassen beziehungsweise in mobiler Art und Weise ist nicht erlaubt.
 2
 Wenn es die Art der Tätigkeit zwingend erfordert und eine geeignete Infrastruktur
 vorliegt, ist die Berufsausübung an Ausstellungen oder in mobiler Art und Weise
 möglich.
-1
-
 § 53
 Berufsbezeichnung und Titel
 1
 Die Berufsbezeichnung richtet sich nach den einschlägigen Bestimmungen der
 Bundesgesetzgebung.
+
+16
+
+311.121
 2
-Titel und Spezialistenbezeichnungen sind so zu verwenden, wie sie verliehen
-wurden. Insbesondere dürfen ausländische Titel nur im Wortlaut und in der
-Landessprache unter Beifügung des Herkunftslands verwendet werden.
+
+Titel und Spezialistenbezeichnungen sind so zu verwenden, wie sie verliehen wurden. Insbesondere dürfen ausländische Titel nur im Wortlaut und in der Landessprache unter Beifügung des Herkunftslands verwendet werden.
 3
 Titel, die über die akademische Qualifikation täuschen können, dürfen nur unter
-Nennung des Namens oder des Orts der verleihenden Hochschule oder des
-Herkunftsstaats verwendet werden.
+Nennung des Namens oder des Orts der verleihenden Hochschule oder des Herkunftsstaats verwendet werden.
 § 54
 Auskündigung und Werbung
 Verboten ist jede Auskündigung oder Werbung, welche nicht wahrheitsgetreu oder
@@ -933,28 +820,20 @@ irreführend ist, insbesondere in Bezug auf die bewilligte beziehungsweise ausge
 Tätigkeit, die absolvierte Aus- und Weiterbildung, auf besondere Fähigkeiten oder
 zu erwartende Therapieerfolge.
 2
-Bei Bekanntmachungen sind die fachlich selbstständig tätigen Personen mit
-Berufsausübungsbewilligung namentlich unter Verwendung der Berufsbezeichnung
-zu nennen. Werden Stellvertretungen und fachlich unselbstständig tätige Personen
-aufgeführt, sind diese als solche zu bezeichnen.
+Bei Bekanntmachungen sind die fachlich selbstständig tätigen Personen mit Berufsausübungsbewilligung namentlich unter Verwendung der Berufsbezeichnung zu
+nennen. Werden Stellvertretungen und fachlich unselbstständig tätige Personen aufgeführt, sind diese als solche zu bezeichnen.
 3
 Erfolgt die Bekanntmachung unter dem Namen einer Firma, eines Betriebs, einer
-Organisation oder ähnliches sind zusätzlich Namen und Berufsbezeichnungen
-gemäss Absatz 2 gut erkennbar aufzuführen.
+Organisation oder ähnliches sind zusätzlich Namen und Berufsbezeichnungen gemäss Absatz 2 gut erkennbar aufzuführen.
 4
 Bezeichnungen oder Begriffsteile wie «Spital», «Klinik» und ähnliches sind den
 entsprechend bewilligten stationären Einrichtungen vorbehalten.
 5
 Hinweise auf besondere Fachkompetenzen und Schwerpunkttätigkeiten setzen den
-Nachweis überdurchschnittlicher theoretischer und praktischer Fähigkeiten in
-diesem Fachbereich voraus. Die Verwendung des Begriffs «Zentrum» und ähnliches
-setzt die entsprechenden Kenntnisse und Fähigkeiten von mindestens zwei
-entsprechend in Berufen des Gesundheitswesens ausgebildeten Personen voraus.
+Nachweis überdurchschnittlicher theoretischer und praktischer Fähigkeiten in diesem Fachbereich voraus. Die Verwendung des Begriffs «Zentrum» und ähnliches
+setzt die entsprechenden Kenntnisse und Fähigkeiten von mindestens zwei entsprechend in Berufen des Gesundheitswesens ausgebildeten Personen voraus.
 1
 
-16
-
-311.121
 5.2. Patientendokumentation
 § 55
 Inhalt
@@ -963,8 +842,7 @@ In der Patientendokumentation sind Vorgeschichte, Diagnostik, Therapie sowie
 Verlauf festzuhalten. Dabei ist insbesondere die Aufklärung der Patientinnen und
 Patienten zu dokumentieren.
 2
-Aufgrund berufsspezifischer Besonderheiten kann von Absatz 1 abgewichen
-werden.
+Aufgrund berufsspezifischer Besonderheiten kann von Absatz 1 abgewichen werden.
 § 56
 Form und Führung
 1
@@ -972,14 +850,19 @@ Der Inhalt der Patientendokumentation ist schriftlich oder elektronisch festzuha
 und laufend nachzuführen.
 2
 Die Eintragungen müssen datiert und die eintragende Person identifizierbar sein.
+
+17
+
+311.121
 3
+
 Bei Änderungen von Eintragungen ist der ursprünglichen Fassung ein Vermerk mit
 dem neuen Inhalt beizufügen.
+
 § 57
 Aufbewahrung
 Die öffentlichrechtliche Aufbewahrungspflicht kann von der weiterbehandelnden
-Person übernommen werden, wenn zwischen den Beteiligten Einigkeit darüber
-besteht.
+Person übernommen werden, wenn zwischen den Beteiligten Einigkeit darüber besteht.
 2
 Die Übergabe von Patientendokumentationen hat bei einer Praxisübergabe unter
 Wahrung des Patientengeheimnisses zu erfolgen.
@@ -990,8 +873,7 @@ Archivierung
 Besondere öffentliche Interessen gemäss § 15 Abs. 2 GesG stellen insbesondere
 die Dokumentation der Tätigkeit für die Öffentlichkeit oder die Forschung dar.
 2
-Archivierte Patientendokumentationen sind gesondert von den laufenden
-Patientendokumentationen aufzubewahren.
+Archivierte Patientendokumentationen sind gesondert von den laufenden Patientendokumentationen aufzubewahren.
 3
 Eine Person, die den für die laufenden Patientendokumentationen zuständigen
 Personen übergeordnet ist, hat die Zugriffsberechtigung restriktiv zu regeln und über
@@ -1007,34 +889,31 @@ Zuständige Behörden gemäss § 20 GesG sind die Strafverfolgungsbehörden.
 Melderechte; Ermächtigungsbehörde
 1
 Zuständige Behörde gemäss § 21 Abs. 1 GesG ist das Departement.
-17
+
+18
 
 311.121
+
 § 61
 Datenbekanntgabe
 1
 Zuständige Behörden gemäss § 21 Abs. 3 GesG sind für
-a)
-den Schutz des Kindeswohls die Vormundschaftsbehörden, die Anlaufstelle
-gegen häusliche Gewalt oder die Kinderschutzgruppen an den
-Kantonsspitälern Aarau und Baden,
-b)
-den Erwachsenenschutz die Vormundschaftsbehörden oder die Anlaufstelle
+a) * den Schutz des Kindeswohls die Kindes- und Erwachsenenschutzbehörde, die
+Abklärungsstellen gemäss § 63 Abs. 1 und 2 des Einführungsgesetzes zum
+Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom
+27. März 1911 1), die Anlaufstelle gegen häusliche Gewalt oder die Kinderschutzgruppen an den Kantonsspitälern Aarau und Baden,
+b) * den Erwachsenenschutz die Kindes- und Erwachsenenschutzbehörde, die
+Abklärungsstellen gemäss § 63 Abs. 1 und 2 EG ZGB oder die Anlaufstelle
 gegen häusliche Gewalt,
-c)
-die Prüfung einer Fürsorgerischen Freiheitsentziehung die im Rahmen der
-Gesetzgebung über die Fürsorgerische Freiheitsentziehung zur Unterbringung
-Berechtigten,
+c) * die Prüfung einer fürsorgerischen Unterbringung die im Rahmen der Gesetzgebung über die fürsorgerische Unterbringung zur Unterbringung Berechtigten,
 d)
-die Anzeigeerstattung für Wahrnehmungen, die auf Verbrechen oder
-Vergehen schliessen lassen, die Strafverfolgungsbehörden,
+die Anzeigeerstattung für Wahrnehmungen, die auf Verbrechen oder Vergehen schliessen lassen, die Strafverfolgungsbehörden,
 e)
 das Inkasso von Forderungen aus dem Behandlungsverhältnis die Organe des
 Schuldbetreibungsrechts,
 f)
 die Wahrung der Verfahrensrechte die Behörde, bei der die Patientin oder der
-Patient bzw. deren gesetzlichen Vertretung das Verfahren gegen die
-schweigepflichtige Person anhängig gemacht hat,
+Patient bzw. deren gesetzlichen Vertretung das Verfahren gegen die schweigepflichtige Person anhängig gemacht hat,
 g)
 die Leichenidentifikation die Strafverfolgungsbehörden.
 
@@ -1049,47 +928,44 @@ a)
 einen eidgenössischen Fachausweis oder einen als gleichwertig anerkannten
 Ausbildungsabschluss und
 b)
-eine im Anschluss an die Ausbildung zweijährige praktische Tätigkeit in
-unselbstständiger Stellung in der Schweiz.
+eine im Anschluss an die Ausbildung zweijährige praktische Tätigkeit in unselbstständiger Stellung in der Schweiz.
 2
 Während einer Übergangsfrist von drei Jahren ab Inkrafttreten dieser Verordnung
 genügt in fachlicher Hinsicht für die Bewilligung zur selbstständigen Tätigkeit als
 Pflegefachfrau oder Pflegefachmann auch der Nachweis einer abgeschlossenen
 Ausbildung Diplomniveau I.
+
+1)
+
+SAR 210.100
+
+19
+
+311.121
 3
+
 Während einer Übergangsfrist von fünf Jahren ab Inkrafttreten dieser Verordnung
 genügt in fachlicher Hinsicht für die Bewilligung zur selbstständigen Tätigkeit als
 Podologin oder Podologe der Nachweis über
 a)
-ein eidgenössisches Fähigkeitszeugnis oder einen als gleichwertig
-anerkannten Ausbildungsabschluss und
+ein eidgenössisches Fähigkeitszeugnis oder einen als gleichwertig anerkannten Ausbildungsabschluss und
 b)
-eine im Anschluss an die Ausbildung zweijährige praktische Tätigkeit in
-unselbstständiger Stellung in der Schweiz.
-
-18
-
-311.121
+eine im Anschluss an die Ausbildung zweijährige praktische Tätigkeit in unselbstständiger Stellung in der Schweiz.
 4
-
 Während einer Übergangsfrist von drei Jahren ab Inkrafttreten dieser Verordnung
 genügt in fachlicher Hinsicht für die Bewilligung zur selbstständigen Tätigkeit als
 Psychotherapeutin oder Psychotherapeut der Nachweis der Anforderungen gemäss
 § 25 lit. a und b.
 5
 Bereits tätige Transport- und Rettungsunternehmen haben innert zwei Jahren seit
-Inkrafttreten dieser Verordnung ein Gesuch um Erteilung einer Bewilligung
-einzureichen.
+Inkrafttreten dieser Verordnung ein Gesuch um Erteilung einer Bewilligung einzureichen.
 6
 Bereits tätige ambulante ärztliche Einrichtungen gemäss Art. 35 Abs. 2 lit. n KVG
-und Institutionen gemäss § 25 Abs. 1 lit. d GesG, haben innert einem Jahr seit
-Inkrafttreten dieser Verordnung ein Gesuch um Erteilung einer Bewilligung
-einzureichen.
+und Institutionen gemäss § 25 Abs. 1 lit. d GesG, haben innert einem Jahr seit Inkrafttreten dieser Verordnung ein Gesuch um Erteilung einer Bewilligung einzureichen.
 § 63
 Publikation und Inkrafttreten
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. Januar 2010 in Kraft.
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2010 in Kraft.
 
 Aarau, 11. November 2009
 
@@ -1099,4 +975,64 @@ BROGLI
 Staatsschreiber
 DR. GRÜNENFELDER
 
-19
+20
+
+311.121
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+30.05.2012
+30.05.2012
+30.05.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 61 Abs. 1, lit. a)
+§ 61 Abs. 1, lit. b)
+§ 61 Abs. 1, lit. c)
+
+Änderung
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+
+21
+
+311.121
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 61 Abs. 1, lit. a)
+§ 61 Abs. 1, lit. b)
+§ 61 Abs. 1, lit. c)
+
+22
+
+Beschluss
+30.05.2012
+30.05.2012
+30.05.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
