@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/178968/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/178969/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -110,8 +110,8 @@ Allocation de régime commandée par une affection médicale
 certificat médical.
 Aide ménagère et familiale
 
-3 Une participation aux frais d'aide ménagère et familiale pour 4 heures par semaines au maximum, à concurrence de 4 800 F par année civile, est accordée en cas de besoin attesté
-par certificat médical et sur présentation de la facture de la Fondation des services d’aide et de soins à domicile (FSASD), après déduction de la participation de l'assurance-maladie ou
+3 Une participation aux frais d'aide ménagère et familiale pour 4 heures par semaine au maximum, à concurrence de 4 800 F par année civile, est accordée en cas de besoin attesté
+par certificat médical et sur présentation de la facture de l’Institution de maintien, d’aide et de soins à domicile (IMAD)(14), après déduction de la participation de l'assurance-maladie ou
 accidents.
 Frais liés à une activité rémunérée
 
@@ -201,8 +201,8 @@ Autres primes d'assurance
 ou plus, sur présentation du contrat d’assurance et du décompte annuel de prime. Les franchises pour les sinistres reconnus par l’assurance peuvent être prises en charge, à
 concurrence de 300 F par an.(7)
 8 La prime d'assurance-vie à concurrence de 80 F par mois est prise en charge sur présentation du contrat, s’il est préjudiciable pour le bénéficiaire de résilier ce contrat ou s’il est
-impossible de suspendre les versements.
 
+impossible de suspendre les versements.
 9 La prime de l'assurance perte de gain en cas de maladie est prise en charge, sur présentation du contrat, lorsque le paiement de cette prime permet d'obtenir des prestations
 d'assurance.
 10 Les primes d’assurance-maladie complémentaire ne sont remboursées que s’il est préjudiciable de résilier le contrat pour des raisons médicales, en particulier pour éviter
@@ -303,8 +303,8 @@ Art. 14 Jeunes adultes sans formation qui ne suivent aucune formation
 suit aucune formation.
 2 L’aide financière exceptionnelle est accordée pour une période initiale de trois mois au maximum, durant laquelle l'Hospice général fait une évaluation et un bilan portant sur les
 compétences, aptitudes et souhaits professionnels du jeune adulte.
-3 Au terme de cette évaluation, l’aide financière en faveur du jeune adulte sans formation est maintenue s'il s’engage dans une démarche d’insertion ou dans la recherche d’un emploi.
 
+3 Au terme de cette évaluation, l’aide financière en faveur du jeune adulte sans formation est maintenue s'il s’engage dans une démarche d’insertion ou dans la recherche d’un emploi.
 Cette aide est complétée par un supplément d’intégration.
 4 L’aide financière est suspendue en cas de refus de collaborer, d’entrer dans une démarche d’insertion ou de recherche d’emploi.
 5 Elle est rétablie, sans effet rétroactif, dès que le jeune adulte accepte d’entrer dans une démarche d’insertion ou de recherche d’emploi.
@@ -392,8 +392,8 @@ versement dans le pays de retour de l'aide financière pour la réalisation du p
 Chapitre III Personnes séjournant dans un établissement
 Art. 20(3) Personnes majeures
 1 En application de l’article 12, alinéa 1, de la loi, les personnes majeures qui séjournent à des fins thérapeutiques, socio-éducatives ou d'hébergement social dans un établissement
-reconnu bénéficient d’une aide financière lorsque leurs ressources, après déduction de la franchise sur le revenu provenant d'une activité lucrative au sens de l'article 8 du présent
 
+reconnu bénéficient d’une aide financière lorsque leurs ressources, après déduction de la franchise sur le revenu provenant d'une activité lucrative au sens de l'article 8 du présent
 règlement, sont insuffisantes pour couvrir le prix de pension et les dépenses prévues à l’alinéa 4, lettres a, b et c.
 2 Le prix de pension fait l’objet d’une convention entre l’établissement de séjour et l’Hospice général. En cas de séjour dans un établissement situé en dehors du canton de Genève et
 soumis à la convention intercantonale relative aux institutions sociales, du 13 décembre 2002, le prix de pension est fixé dans la demande de garantie financière établie par le canton
@@ -745,6 +745,7 @@ a. : 21
 11. n. : 10/3; n.t. : 22/2 phr. 1
 12. n.t. : 23F/3
 13. n.t. : rectification selon 7C/1, B 2 05 (9/17)
+14. n.t. : rectification selon 7C/1, B 2 05 (5/3)
 
 10.12.2007 01.01.2008
 11.11.2008 11.11.2008
@@ -760,3 +761,4 @@ a. : 21
 27.06.2012 01.11.2012
 25.07.2012 01.08.2012
 03.09.2012 03.09.2012
+01.01.2013 01.01.2013
