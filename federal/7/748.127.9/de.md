@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/657"
 title: "Verordnung des UVEK vom 14. Oktober 2008 über den Betrieb von Helikoptern zur gewerbsmässigen Beförderung von Personen oder Gütern (VJAR-OPS 3)"
 short: "VJAR-OPS 3"
 lang: "de"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/657/20081101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-657-20081101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/657/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-657-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK
 über den Betrieb von Helikoptern zur gewerbsmässigen
 Beförderung von Personen oder Gütern
 (VJAR-OPS 3)
-vom 14. Oktober 2008 (Stand am 1. November 2008)
+vom 14. Oktober 2008 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -135,12 +135,12 @@ Helikopterbetriebe zulässig.
 2
 
 JAR-OPS 3 wird nicht in der AS publiziert und nicht übersetzt. Das Regelwerk kann beim
-Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern (www.bazl.ch) eingesehen oder bei der
-zuständigen Stelle der Joint Aviation Authorities gegen Entgelt bezogen werden.
+Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern (www.bazl.admin.ch) eingesehen oder
+bei der zuständigen Stelle der Joint Aviation Authorities gegen Entgelt bezogen werden.
 www.bazl.admin.ch
 
-Betrieb von Helikoptern zur gewerbsmässigen Beförderung
-von Personen und Gütern
+Betrieb von Helikoptern
+zur gewerbsmässigen Beförderung von Personen und Gütern
 
 Art. 7
 
@@ -284,8 +284,8 @@ werden. Dieses bedarf der Genehmigung durch das BAZL.
 
 HEMS-Einsätze = «Helicopter Emergency Medical Service»-Einsätze»
 
-Betrieb von Helikoptern zur gewerbsmässigen Beförderung
-von Personen und Gütern
+Betrieb von Helikoptern
+zur gewerbsmässigen Beförderung von Personen und Gütern
 
 Art. 13
 
@@ -306,8 +306,8 @@ Training) in den OM zu beschreiben.
 
 Ausbildung der Flughelfer richtet sich nach den anerkannten Regeln des
 Fachs. Als solche gelten insbesondere die Richtlinien des Flughelfer-Syllabus9
-sowie allfällige zusätzliche Richtlinien der Behörden (z.B. SUVA, Bundesamt für
-Berufsbildung und Technologie).
+sowie allfällige zusätzliche Richtlinien der Behörden (z.B. SUVA, Staatssekretariat
+für Bildung, Forschung und Innovation10).
 Art. 14
 
 Betriebshandbücher, Bordbücher und Aufzeichnungen
@@ -319,7 +319,7 @@ OPS 3, Subpart P, 3.1040 können Standardmanuals verwendet werden. Sie sind an
 die Bedürfnisse der Flugbetriebe anzupassen.
 2 Die Handbücher sind in einer Amtssprache oder in Englisch zu verfassen. Zif-
 
-fer 3.1.4 VBR I10 ist anwendbar.
+fer 3.1.4 VBR I11 ist anwendbar.
 Art. 15
 
 Übergangsbestimmungen
@@ -329,10 +329,7 @@ Art. 16
 
 Änderung bisherigen Rechts
 
-Die Verordnung des UVEK vom 23. November 197311 über die Betriebsregeln im
-gewerbsmässigen Luftverkehr wird folgt geändert:
-Ziff. 2.1.1.2
-…
+…12
 Art. 17
 
 Inkrafttreten
@@ -342,12 +339,16 @@ Diese Verordnung tritt am 1. November 2008 in Kraft.
 8
 9
 10
+
 11
+12
 
 SR 748.127.1
 Die Richtlinien des Flughelfer-Syllabus können beim BAZL bezogen werden.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 SR 748.127.1
-SR 748.127.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Die Änderung kann unter AS 2008 4699 konsultiert werden.
 
 5
 
@@ -414,8 +415,8 @@ Gelände ungeeignet ist,
 b. die Helikopterinsassen nicht ausreichend gegen Wetter- und andere
 Umwelteinflüsse geschützt werden können,
 
-Betrieb von Helikoptern zur gewerbsmässigen Beförderung
-von Personen und Gütern
+Betrieb von Helikoptern
+zur gewerbsmässigen Beförderung von Personen und Gütern
 
 c.
 d.
@@ -458,9 +459,9 @@ b. Flug vor, während oder nach einem Arbeitsflug, wenn der Flug in
 direktem Zusammenhang mit dem Arbeitsflug steht und ausser den
 Flugbesatzungsmitgliedern und Flughelfern höchstens 6 Personen transportiert werden;
 13. Flugbetriebshandbuch (Operating Manual, OM): Flugbetriebshandbuch
-gemäss der Begriffsbestimmung in VBR I12.
+gemäss der Begriffsbestimmung in VBR I13.
 
-12
+13
 
 SR 748.127.1
 
@@ -491,8 +492,7 @@ oder bei Nacht sind in der Flugleistungsklasse 1 oder 2 durchzuführen.
 2.3 Ist die Einhaltung der Flugleistungsklasse 1 oder 2 über Gebieten mit
 schwierigen Umgebungsbedingungen oder bei Nacht aufgrund der Leistung
 nicht möglich, aus operationellen Gründen nicht angemessen oder steht im
-Einsatzfall innert angemessener Frist kein Helikopter der Flugleistungsklasse 1 oder 2 zur Verfügung, können diese Einsätze im Einzelfall mit
-Helikoptern in der Flugleistungsklasse 3 (Kategorie A oder B) durchgeführt
+Einsatzfall innert angemessener Frist kein Helikopter der Flugleistungsklasse 1 oder 2 zur Verfügung, können diese Einsätze im Einzelfall mit Helikoptern in der Flugleistungsklasse 3 (Kategorie A oder B) durchgeführt
 werden. Die Kriterien für den Einsatz von Helikoptern in der Flugleistungsklasse 3 sind im OM zu beschreiben und müssen durch das Bundesamt für
 Zivilluftfahrt (BAZL) genehmigt sein. Die Flugbetriebsunternehmen führen
 eine Statistik über ihre Einsätze.
@@ -502,21 +502,20 @@ HEMS-Einsätze nicht angewendet werden.
 2.5 In Abweichung von Anhang 1 zu JAR-OPS 3, Subpart B, 3.005(d),
 Abschnitt (c)(4)(i) gelten für HEMS-Einsätze als Mindestwerte für Flugsicht
 und Abstand von den Wolken die Bestimmungen von Artikel 38 Absatz 1
-VVR13.
-
-13
+VVR14.
+2.6 Alternativ zu Anhang 1 zu JAR-OPS 3, Subpart B, 3.005(d), Abschnitt
+(c)(3)(ii) und (iii) kann ein HEMS-Ausbildungsprogramm im OM beschrieben sein. Dieses muss vom BAZL genehmigt werden.
+14
 
 8
 
 SR 748.121.11
 
-Betrieb von Helikoptern zur gewerbsmässigen Beförderung
-von Personen und Gütern
+Betrieb von Helikoptern
+zur gewerbsmässigen Beförderung von Personen und Gütern
 
 748.127.9
 
-2.6 Alternativ zu Anhang 1 zu JAR-OPS 3, Subpart B, 3.005(d), Abschnitt
-(c)(3)(ii) und (iii) kann ein HEMS-Ausbildungsprogramm im OM beschrieben sein. Dieses muss vom BAZL genehmigt werden.
 2.7 In Abweichung von Anhang 1 zu JAR-OPS 3, Subpart B, 3.005(d),
 Abschnitt (d)(2) können bei HEMS-Einsätzen die gebräuchlichen Kommunikationsgeräte weiter verwendet werden.
 
@@ -549,6 +548,7 @@ gelten für HEMS-Einsätze zusätzlich auch in der Nacht.
 4.3 In Abweichung von Anhang 1 zu JAR-OPS 3, Subpart B, 3.005(f) kann das
 BAZL nach Artikel 10 bewilligen, dass die Abschnitte (c)(2) und (c)(3) für
 HEMS-Einsätze nicht angewendet werden.
+
 9
 
 748.127.9
@@ -584,19 +584,20 @@ BAZL kann nach Artikel 10 Ausnahmen bewilligen.
 3.005(h), Abschnitt (d)(2)(iii) kann ein Trainingsprogramm im OM
 beschrieben werden. Dieses muss vom BAZL genehmigt werden.
 
-10
-
-Betrieb von Helikoptern zur gewerbsmässigen Beförderung
-von Personen und Gütern
-
-748.127.9
-
 7. Flugbetrieb zu und von Landeplätzen im öffentlichen Interesse,
 Anhang 1 zu JAR-OPS 3, Subpart B, 3.005(i)
 In Abweichung von Anhang 1 zu JAR OPS 3, Subpart B, 3.005(i) finden keine
 Anwendung:
 7.1 auf HEMS-Einsätze in den Flugleistungsklassen 2 und 3: die Abschnitte (c)
 und (d);
+
+10
+
+Betrieb von Helikoptern
+zur gewerbsmässigen Beförderung von Personen und Gütern
+
+748.127.9
+
 7.2 auf HEMS-Einsätze in der Flugleistungsklasse 1: die Abschnitte (c), (d) und
 (e).
 
