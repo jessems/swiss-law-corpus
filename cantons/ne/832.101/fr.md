@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.101"
 title: "Règlement d'exécution de la loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton"
 lang: "fr"
-version: "2011-09-21"
-source: "https://www.lexfind.ch/tolv/61086/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/61089/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11553"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ d'exécution de la loi sur l'aide financière aux
 canton
 
 Etat au
-21 septembre 2011
+er
+1 janvier 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
@@ -53,9 +54,9 @@ e) remplissent les autres conditions prévues par le présent règlement.
 
 Reconnaissance
 
-Art. 24) La décision de reconnaissance est rendue par le Conseil d'Etat, sur
-requête de l'établissement ou service, après enquête du service des
-institutions pour adultes et mineurs (ci-après: SIAM) et préavis:
+Art. 24) 1La décision de reconnaissance est rendue par le Conseil d'Etat sur
+requête de l'établissement après enquête du service des institutions pour
+adultes et mineurs (ci-après: SIAM) et préavis:
 
 RLN XIV 113
 1)
@@ -65,22 +66,33 @@ RLN VI 265
 3)
 RLN XIII 35
 4)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
 er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+er
+effet au 1 juillet 2011 et A du 17 octobre 2012 (FO 2012 N°42) avec effet au 1 janvier
+2013
 
 1
 
 832.101
-– de la commission cantonale des établissements spécialisés pour enfants et
-adolescents, pour les établissements spécialisés pour enfants et
-adolescents et les services d'action éducative en milieu ouvert;
-– de la commission cantonale de lutte contre la drogue, pour les centres de
+a) de la commission cantonale des établissements spécialisés pour enfants et
+adolescents pour les établissements spécialisés pour enfants et
+adolescents;
+b) de la commission cantonale de lutte contre la drogue pour les centres de
 traitement et d'information pour toxicomanes.
+2
+
+La décision de reconnaissance est rendue par le Conseil d'Etat sur requête
+du service d'action éducative en milieu ouvert après enquête du service de
+protection de l'adulte et de la jeunesse (ci-après: SPAJ) et préavis de la
+commission cantonale des établissements spécialisés pour enfants et
+adolescents.
+5)
+
 Chambre
 d'isolement
 
-Art. 2a5) Le Conseil d'Etat est compétent pour autoriser des chambres
+Art. 2a Le Conseil d'Etat est compétent pour autoriser des chambres
 d'isolement dans les établissements spécialisés pour enfants et adolescents.
 
 Aide financière
@@ -95,6 +107,14 @@ Département de la santé et des affaires sociales (ci-après: le département)
 et du SIAM, s'il s'agit de frais d'exploitation.
 2
 
+L'aide financière aux services d'action éducative en milieu ouvert est fixée:
+
+a) conformément à la loi et au présent règlement, s'il s'agit de frais de
+construction, d'agrandissement ou de rénovation;
+b) conformément à la loi, au présent règlement et aux directives du
+département et du SPAJ, s'il s'agit de frais d'exploitation.
+3
+
 L’aide financière s’étend également aux placements ordonnés par voie
 judiciaire.
 Ecoles
@@ -106,7 +126,7 @@ Malvilliers, le secteur «enfance et adolescence» du Centre régional
 d’apprentissages spécialisés Berne, Jura, Neuchâtel (CERAS) et le secteur
 «enfance et adolescence» de la fondation Les Perce-Neige, l’autorité de
 référence dans le cadre de l’application du présent règlement est l’office de
-l’enseignement spécialisé.
+l’enseignement spécialisé
 
 Promotion et
 soutien aux
@@ -115,9 +135,29 @@ domaine social
 
 Art. 3b8) Le département soutient financièrement, sous forme d'indemnités
 au sens de l'article 3, alinéa 1, lettre a de la loi sur les subventions (LSub), du
-er
+1er février 19999), l'organisation neuchâteloise du monde du travail santé-social
+
+5)
+6)
+
+7)
+8)
 9)
-1 février 1999 , l'organisation neuchâteloise du monde du travail santé-social
+
+2
+
+Introduit par A du 6 février 2008 (FO 2008 N° 12)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
+er
+er
+effet au 1 juillet 2011 et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier
+2013
+Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
+er
+Introduit par A du 20 avril 2011 (FO 2011 N° 17) avec effet rétroactif au 1 janvier 2011
+RSN 601.8
+
+832.101
 (OrTra santé-social), en vue de promouvoir et de soutenir les professions du
 domaine social.
 
@@ -127,35 +167,8 @@ A. Des établissements spécialisés pour enfants et adolescents et des
 services d'action éducative en milieu ouvert
 Directeur
 
-10)
-
-1
-
-Art. 4
-Le directeur doit posséder la formation, l'expérience et les aptitudes
+Art. 410) 1Le directeur doit posséder la formation, l'expérience et les aptitudes
 nécessaires à la bonne marche de l'établissement.
-5)
-
-Introduit par A du 6 février 2008 (FO 2008 N° 12)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-7)
-Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
-8)
-er
-Introduit par A du 20 avril 2011 (FO 2011 N° 17) avec effet rétroactif au 1 janvier 2011
-9)
-RSN 601.8
-10)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-6)
-
-2
-
-832.101
 2
 
 Il doit être muni:
@@ -170,10 +183,9 @@ d'instituteur,
 
 si
 
-3
+3En cas de nécessité, le SIAM et le SPAJ peuvent déroger exceptionnellement
 
-En cas de nécessité, le SIAM peut déroger exceptionnellement aux
-dispositions du présent article; il peut subordonner sa décision à
+aux dispositions du présent article; ils peuvent subordonner leur décision à
 l'accomplissement de certaines conditions, notamment à la fréquentation de
 cours.
 Enseignants
@@ -195,8 +207,8 @@ a) les porteurs d'un diplôme d'éducateur spécialisé;
 b) les porteurs d'un diplôme ou d'un certificat de pédagogie délivré par une
 école non spécialisée;
 c) les personnes dotées d'une formation d'éducateur spécialisé, de maître
-socioprofessionnel ou d'une formation reconnue équivalente par le SIAM,
-après consultation des organes paritaires compétents.
+socioprofessionnel ou d'une formation reconnue équivalente par le SIAM ou
+le SPAJ après consultation des organes paritaires compétents.
 Engagement
 a) personnel
 
@@ -205,6 +217,27 @@ Art. 712)
 b) stagiaires
 
 Art. 813)
+10)
+
+Teneur selon A du 15 août 2007 (FO 2007 N° 61) et A du 22 juin 2011 (FO 2011 N° 27)
+er
+er
+avec effet au 1 juillet 2011 et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1
+janvier 2013
+11)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 avec effet rétroactif au
+er
+er
+1 juillet 2011 (FO 2011 N° 27) et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1
+janvier 2013
+12)
+Abrogé par A du 20 février 2006 (FO 2006 N° 15)
+13)
+Abrogé par A du 20 février 2006 (FO 2006 N° 15)
+
+3
+
+832.101
 
 B. Des centres de traitement et d'information pour toxicomanes
 Personnel
@@ -230,27 +263,15 @@ psychologues,
 b) les porteurs d'un diplôme d'éducateur spécialisé ou d'assistant social;
 c) les porteurs d'une formation reconnue équivalente par le SIAM.
 
-11)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 avec effet rétroactif au 1 juillet 2011 (FO 2011 N° 27)
-12)
-Abrogé par A du 20 février 2006 (FO 2006 N° 15)
-13)
-Abrogé par A du 20 février 2006 (FO 2006 N° 15)
-14)
-Teneur selon A du 20 février 2006 (FO 2006 N° 15), A du 15 août 2007 (FO 2007 N° 61) et
-er
-A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-
-3
-
-832.101
 C. Dispositions communes
 Secret de fonction
 
-Art. 10 1Il est interdit aux personnes travaillant, à quelque titre que ce soit,
+15)
+
+1
+
+Art. 10
+Il est interdit aux personnes travaillant, à quelque titre que ce soit,
 dans un établissement ou service de divulguer des faits dont elles ont eu
 connaissance dans l'exercice de leurs fonctions et qui doivent rester secrets
 en raison de leur nature, des circonstances ou d'instructions spéciales.
@@ -260,10 +281,8 @@ Il est également interdit, dans les mêmes limites, de communiquer à un tiers
 ou de conserver des documents de service en original ou en copie.
 3
 
-Il ne peut être dérogé aux dispositions du présent article qu'en faveur de tiers
-justifiant d'un intérêt légitime et moyennant une autorisation réglementaire de
-l'établissement, au sens de la loi cantonale sur la protection de la personnalité
-(LCPP).
+La loi cantonale sur la protection des données (LCPD) s'applique pour le
+surplus.
 4
 
 Ces obligations subsistent après la cessation des fonctions.
@@ -272,12 +291,7 @@ TITRE III
 Pensionnaires ou personnes suivies
 Dossier
 
-15)
-
-1
-
-Art. 11
-Les établissements et services doivent constituer, pour chacun de
+Art. 1116) 1Les établissements et services doivent constituer, pour chacun de
 leurs pensionnaires ou personnes suivies, un dossier contenant les
 informations nécessaires sur la situation personnelle et familiale, et l'évolution
 de l'intéressé.
@@ -287,51 +301,60 @@ Il peut être dérogé à cette disposition pour les centres d'information pour
 toxicomanes.
 3
 
-Les demandes d’admission de pensionnaires ou de jeunes dans les
-établissements spécialisés pour enfants et adolescents doivent être soumises
-à l'office de protection de l'enfant, lorsqu'elles n'émanent pas d'un autre
-service officiel de placement tel que l'autorité tutélaire ou le service médicopsychologique pour enfants et adolescents.
+Abrogé.
+
+Admission
+
+Art. 11a17) 1Les demandes d’admission de pensionnaires ou de jeunes dans
+les établissements spécialisés pour enfants et adolescents doivent être
+soumises à l'office de protection de l'enfant, lorsqu'elles n'émanent pas d'un
+autre service officiel de placement tel que l'autorité de protection de l'enfant et
+l'adulte ou le centre neuchâtelois de psychiatrie de l'enfant et de l'adolescent.
+2
+
+Les demandes d'admission dans les services d'action éducative en milieu
+ouvert doivent être soumises à l'office de protection de l'enfant.
+14)
+
+Teneur selon A du 20 février 2006 (FO 2006 N° 15), A du 15 août 2007 (FO 2007 N° 61) et
+er
+A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+15)
+er
+Teneur selon A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
+16)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 21 septembre 2011 (FO 2011 N° 38)
+er
+avec effet immédiat et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
+17)
+er
+Introduit par A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
+
+4
+
+832.101
 
 TITRE IV
 Gestion
 Documents
+1. Etablissements
 
-16)
-
-Art. 12
+Art. 1218)
 
 1
 
-Les établissements et services doivent établir chaque année:
+Les établissements doivent établir chaque année:
 
 a) un budget, lequel fait l'objet d'un examen par le SIAM et est dûment
 approuvé par le département;
 b) des comptes, selon le plan comptable élaboré par le Conseil d'Etat pour les
 établissements spécialisés pour enfants et adolescents, et s'en inspirant
-largement pour les services d'action éducative en milieu ouvert et les
-centres de traitement et d'information pour toxicomanes;
-c) pour les établissements spécialisés pour enfants et adolescents et centres
-de traitement pour toxicomanes, la liste des enfants, adolescents et adultes
-qui ne sont pas des cas ambulatoires, mentionnant expressément les
+largement pour les centres de traitement et d'information pour toxicomanes;
+c) la liste des enfants, adolescents et adultes, mentionnant expressément les
 noms, prénoms, date de naissance, commune de domicile légal, période de
 placement et nombre de journées passées par chacun d'eux dans
 l'institution;
-15)
-
-Teneur selon A du 15 août 2007 (FO 2007 N° 61) et A du 21 septembre 2011 (FO 2011 N°
-38) avec effet immédiat
-16)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 avec effet rétroactif au 1 juillet 2011 (FO 2011 N° 27)
-
-4
-
-832.101
-d) pour les services d'action éducative en milieu ouvert, la liste des enfants et
-adolescents suivis, mentionnant les noms, prénoms, date de naissance,
-commune de domicile légal et période;
-e) un rapport d'activité.
+d) un rapport d'activité.
 2
 
 Un exemplaire de ces documents doit être adressé au SIAM.
@@ -339,24 +362,68 @@ Un exemplaire de ces documents doit être adressé au SIAM.
 3
 
 La comptabilité doit être tenue régulièrement à jour et adaptée à la nature et à
-l'importance de l'établissement ou service.
+l'importance de l'établissement.
+2. Services
+
+Art. 12a19) 1Les services d'action éducative en milieu ouvert doivent établir
+chaque année:
+a) un budget, lequel fait l'objet d'un examen par le SPAJ et est dûment
+approuvé par le département;
+b) des comptes, selon le plan comptable élaboré par le Conseil d'Etat pour les
+services d'action éducative en milieu ouvert;
+c) la liste des enfants et adolescents suivis, mentionnant les noms, prénoms,
+date de naissance, commune de domicile légal et période;
+d) un rapport d'activité.
+2
+
+Un exemplaire de ces documents doit être adressé au SPAJ.
+
+3
+
+La comptabilité doit être tenue régulièrement à jour et adaptée à la nature et à
+l'importance du service.
 Obligation de
 renseigner
 
-Art. 1317) 1Les établissements ou services sont tenus de fournir en tout temps
-au SIAM tous renseignements et tous documents sur leur activité, leur
-personnel et leurs pensionnaires.
+Art. 1320) 1Les établissements sont tenus de fournir en tout temps au SIAM
+tous renseignements et tous documents sur leur activité, leur personnel et
+leurs pensionnaires.
 2
 
-Ils doivent informer le SIAM de tout changement apporté à leurs statuts, à
-leur organisation ou à leur activité.
+Les services sont tenus de fournir en tout temps au SPAJ tous
+renseignements et tous documents sur leur activité, leur personnel et les
+enfants et adolescents suivis.
+3
+
+Ils doivent informer respectivement le SIAM ou le SPAJ de tout changement
+apporté à leurs statuts, à leur organisation ou à leur activité.
+18)
+
+Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 avec effet rétroactif au
+er
+er
+1 juillet 2011 (FO 2011 N° 27) et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1
+janvier 2013
+19)
+er
+Introduit par A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
+20)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
+er
+er
+effet au 1 juillet 2011 et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier
+2013
+
+5
+
+832.101
 
 TITRE V
 Participation aux frais d'exploitation
 A. Pour les établissements spécialisés pour enfants et adolescents
 Montant
 
-Art. 1418) 1Les frais d'exploitation pris en charge par l'Etat représentent la
+Art. 1421) 1Les frais d'exploitation pris en charge par l'Etat représentent la
 différence entre:
 – la part du prix de pension facturée aux parents, subsidiairement à
 l'assistance publique ou à d'autres répondants, fixée selon les directives du
@@ -369,7 +436,7 @@ présent règlement.
 Si une personne morale ou une corporation de droit public exploite plusieurs
 établissements, la participation de l'Etat fait l'objet d'un calcul spécial pour
 chacun d'eux.
-19)
+22)
 
 Aide au-delà de
 l'âge de 20 ans
@@ -383,32 +450,20 @@ que le pensionnaire poursuive notamment un apprentissage ou des études.
 Charges prises en
 considération
 
-Art. 1620) 1Sont prises en considération les charges réelles occasionnées par
+Art. 16
+Sont prises en considération les charges réelles occasionnées par
 une gestion judicieuse et économique et dûment comptabilisée, qu'elles soient
 couvertes par l'établissement lui-même ou par un fonds qui en dépend.
+
+23)
+
+1
+
 2
 
 Sont notamment pris en considération:
 
 a) les salaires versés au personnel:
-
-17)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-18)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-19)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-20)
-Teneur selon A du 3 septembre 1997 (FO 1997 N° 68), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-
-5
-
-832.101
 – en totalité, s'ils sont fixés par l'Etat ou en fonction d'une convention
 collective de travail dûment approuvée par lui;
 – jusqu'à concurrence de la rétribution accordée par l'Etat, à qualifications
@@ -424,6 +479,19 @@ préalablement admises par le SIAM;
 d) les rentes et allocations versées à d'anciens employés;
 e) la valeur des denrées fournies par une exploitation agricole annexe, mais
 au maximum jusqu'à concurrence des prix du marché;
+21)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+23)
+Teneur selon A du 3 septembre 1997 (FO 1997 N° 68), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+22)
+
+6
+
+832.101
 f) les frais d'acquisition du linge de maison et des vêtements professionnels, à
 l'exclusion des frais de linge et de vêtements personnels des pensionnaires;
 g) les frais de surveillance médicale et d'hygiène;
@@ -455,10 +523,6 @@ Demeurent réservés les cas spéciaux qui sont négociés avec le SIAM;
 l) l'amortissement des biens mobiliers autres que les véhicules à moteur
 jusqu'à concurrence de 10% de la valeur résiduelle au bilan, sous réserve
 des dispositions prévues à la lettre h, deuxième tiret;
-
-6
-
-832.101
 m) les frais d'acquisition de biens mobiliers autres que les véhicules à moteur,
 dans la mesure où ils n'ont pas entraîné une augmentation de la valeur au
 bilan;
@@ -477,6 +541,9 @@ qu'à des manifestations similaires;
 b) les sommes versées aux pensionnaires à titre d'argent de poche;
 c) la valeur des cadeaux faits au personnel, aux stagiaires ou à des
 pensionnaires;
+7
+
+832.101
 d) les frais de contribution à l'entretien d'anciens pensionnaires;
 e) les montants dont est débité le compte d'exploitation en contrepartie de
 denrées alimentaires ou d'autres bien reçus en cadeaux;
@@ -488,8 +555,7 @@ i) l'amortissement des immeubles non bâtis;
 j) les sommes dont est débité le compte d'exploitation pour la constitution de
 fonds de réserve, en dehors des cas prévus à l'article 19 du présent
 règlement.
-
-Recettes prises en Art. 1821)
+Recettes prises en Art. 1824)
 considération
 
 1
@@ -515,14 +581,6 @@ en cas d'accident, de maladie ou de service militaire.
 
 Demeure réservé l'article 19.
 
-21)
-
-Teneur selon A du 15 août 2007 (FO 2007 N° 61)
-
-7
-
-832.101
-
 Recettes non
 prises en
 considération
@@ -543,6 +601,13 @@ si ces exploitations servent principalement à l'approvisionnement de
 l'établissement ou si elles revêtent une grande importance pour l'application de
 mesures éducatives ou pédagogiques.
 
+24)
+
+8
+
+Teneur selon A du 15 août 2007 (FO 2007 N° 61)
+
+832.101
 Participation
 mensuelle
 
@@ -553,10 +618,16 @@ a) Services
 éducatifs en
 milieu ouvert
 
-Art. 2122) 1Les frais d'exploitation pris en charge par l'Etat sont basés sur une
+Art. 21
+Les frais d'exploitation pris en charge par l'Etat sont basés sur une
 participation mensuelle. Celle-ci se calcule en divisant les charges
 d'exploitation moins les recettes éventuelles par le nombre de mois
 d'intervention.
+
+25)
+
+1
+
 2
 
 Aucune participation financière n'est demandée aux parents ou répondants.
@@ -564,7 +635,12 @@ Aucune participation financière n'est demandée aux parents ou répondants.
 b) Maisons des
 Jeunes
 
-Art. 21a23) 1La subvention aux frais d'exploitation est calculée annuellement
+26)
+
+1
+
+Art. 21a
+La subvention aux frais d'exploitation est calculée annuellement
 sur la base des comptes approuvés par le Conseil d'Etat.
 2
 
@@ -581,37 +657,23 @@ spécialisées d'enfants, d'adolescents et d'adultes placés hors de leur canton
 de domicile.
 Durée
 
-Art. 2224) 1Le forfait est versé pour une durée limitée dont le maximum est
-fixé d'entente avec le service de protection de l'adulte et de la jeunesse, et en
-principe jusqu'à l'âge de 20 ans révolus.
+Art. 2227) 1La prise en charge est assurée pour une durée limitée dont le
+maximum est fixé par le SPAJ, et en principe jusqu'à l'âge de 18 ans révolus.
 2
 
 Sur demande dûment motivée, renouvelable selon les modalités définies par
-le SIAM, celui-ci peut accorder des prolongations.
+le SPAJ, celui-ci peut accorder des prolongations.
 Charges et
 recettes prises en
 considération
 
-Art. 23 Les articles 16 à 19 du présent règlement sont applicables par
-analogie.
+Art. 2328) Les articles 16 à 19 du présent règlement sont applicables par
+analogie, le SIAM étant remplacé par le SPAJ.
 
-22)
-
-Teneur selon A du 11 novembre 1992 (RLN XVI 584) et A du 15 août 2007 (FO 2007 N° 61)
-Teneur selon A du 11 novembre 1992 (RLN XVI 584) et A du 15 août 2007 (FO 2007 N° 61)
-24)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-23)
-
-8
-
-832.101
 C. Pour les centres de traitement et d'information pour toxicomanes
 Montant
 
-Art. 2425)
+Art. 2429)
 
 1
 
@@ -630,6 +692,27 @@ toxicomanes à leur frais de pension.
 Si une personne morale ou une corporation de droit public exploite plusieurs
 centres de traitement, la participation de l'Etat fait l'objet d'un calcul spécial
 pour chacun d'eux.
+
+25)
+
+Teneur selon A du 11 novembre 1992 (RLN XVI 584) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 11 novembre 1992 (RLN XVI 584) et A du 15 août 2007 (FO 2007 N° 61)
+27)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
+er
+er
+effet au 1 juillet 2011et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier
+2013
+28)
+er
+Teneur selon A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
+29)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+26)
+
+9
+
+832.101
 Charges et
 recettes
 d'exploitation
@@ -642,74 +725,83 @@ analogie.
 Demande
 a) ordinaire
 
-Art. 26
-Les établissements, services d'action éducative en milieu ouvert et
-centres de traitement ou d'information pour toxicomanes ne peuvent prétendre
-à une participation aux frais d'exploitation enregistrés pendant un exercice
-déterminé que s'ils adressent à cet effet une requête au SIAM dans les six
-mois qui suivent la clôture de cet exercice.
+Art. 2630) 1Les établissements et les centres de traitement ou d'information
+pour toxicomanes ne peuvent prétendre à une participation aux frais
+d'exploitation enregistrés pendant un exercice déterminé que s'ils adressent à
+cet effet une requête au SIAM dans les six mois qui suivent la clôture de cet
+exercice.
 
 TITRE VI
 Procédure
-26)
-
-1
 
 2
 
+Les services d'action éducative en milieu ouvert ne peuvent prétendre à une
+participation aux frais d'exploitation enregistrés pendant un exercice déterminé
+que s'ils adressent à cet effet une requête au SPAJ dans les six mois qui
+suivent la clôture de cet exercice.
+3
+
 La demande de participation doit être rédigée sur une formule spéciale
-délivrée par le SIAM et être accompagnées de toutes les pièces justificatives
-exigées.
+délivrée respectivement par le SIAM ou le SPAJ et être accompagnée de
+toutes les pièces justificatives exigées.
 b) extraordinaire
 
-Art. 2727) Si un établissement, service d'action éducative en milieu ouvert,
-centre de traitement ou d'information pour toxicomanes, éprouve des
-difficultés de trésorerie et qu'il est à même de l'établir, il peut obtenir du SIAM
-un ou des acomptes provisoires.
+Art. 2731) 1Si un établissement ou un centre de traitement ou d'information
+pour toxicomanes éprouve des difficultés de trésorerie et qu'il est à même de
+l'établir, il peut obtenir du SIAM un ou des acomptes provisoires.
+2
 
+Si un service d'action éducative en milieu ouvert éprouve des difficultés de
+trésorerie et qu'il est à même de l'établir, il peut obtenir du SPAJ un ou des
+acomptes provisoires.
 Recours
 
-Art. 2828) Les décisions du SIAM peuvent faire l'objet d'un recours au
-département, puis au Tribunal cantonal, conformément à la loi sur
+Art. 2832) Les décisions du SIAM et du SPAJ peuvent faire l'objet d'un
+recours au département, puis au Tribunal cantonal, conformément à la loi sur
 l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
-198329), et à la loi sur la procédure et la juridiction administratives, du 27 juin
-197930).
+198333) et à la loi sur la procédure et la juridiction administratives, du 27 juin
+197934).
 
-25)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-27)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-28)
-Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 décembre 2010 (FO 2010 N° 51)
-er
-er
-avec effet au 1 janvier 2011 et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet
-2011
-29)
-RSN 152.100
-30)
-RSN 152.130
-26)
-
-9
-
-832.101
 TITRE VII
 Octroi de subsides en cas de placement dans des établissements
 ou prise en charge par des services extérieurs au canton
-31)
-
-1
-
-Art. 29
-Les placements hors canton sont régis par la CIIS ainsi que par le
+Art. 2935) 1Les placements hors canton sont régis par la CIIS ainsi que par le
 concordat sur l’exécution de la détention pénale des personnes mineures des
+30)
+
+Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
+er
+er
+effet au 1 juillet 2011 et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier
+2013
+31)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
+er
+er
+effet au 1 juillet 2011 et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier
+2013
+32)
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011, A du
+er
+22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011 et A du 17 octobre 2012 (FO
+er
+2012 N° 42) avec effet au 1 janvier 2013
+33)
+RSN 152.100
+34)
+RSN 152.130
+35)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
+er
+er
+effet au 1 juillet 2011 et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier
+2013
+
+10
+
+832.101
 cantons romands (et partiellement du Tessin), du 24 mars 2005, (ci-après: le
 concordat) en cas de placement ordonné par voie judiciaire.
 2
@@ -721,15 +813,21 @@ se trouve l’établissement.
 
 Les dispositions des articles 14, 15, 21, 22 et 24 sont applicables.
 
-4
+4Le
 
-Le Conseil d’Etat peut reconnaître par voie d’arrêté des établissements
-spécialisés pour enfants et adolescents, des services d’action éducative en
-milieu ouvert ou des centres de traitement et d’information pour toxicomanes
-sis hors du canton qui ne font pas partie de la liste établie par la CIIS ou du
-concordat, mais pour lesquels un subside cantonal est versé en cas de
-placement d’enfants ou d’adolescents domiciliés dans le canton, ordonné par
-voie judiciaire ou, à défaut, agréé au préalable par le SIAM.
+Conseil d’Etat peut reconnaître par voie d’arrêté des établissements
+spécialisés pour enfants et adolescents ou des centres de traitement et
+d’information pour toxicomanes sis hors du canton qui ne font pas partie de la
+liste établie par la CIIS ou du concordat, mais pour lesquels un subside
+cantonal est versé en cas de placement d’enfants ou d’adolescents domiciliés
+dans le canton, ordonné par voie judiciaire ou, à défaut, agréé au préalable,
+selon le cas, par le SIAM.
+5
+
+Le Conseil d’Etat peut reconnaître par voie d’arrêté des services d’action
+éducative en milieu ouvert sis hors du canton pour lesquels un subside
+cantonal doit être versé en cas de prise en charge d’enfants ou d’adolescents
+domiciliés dans le canton, agréée au préalable par le SPAJ.
 
 TITRE VIII
 Frais de construction
@@ -755,31 +853,31 @@ fédérales concernant le calcul de la part du coût de construction à considé
 dans l'octroi des subventions fédérales.
 Procédure
 
-Art. 3132) 1Les demandes de subventions à la construction doivent parvenir
-au SIAM avant d'engager les dépenses.
+36)
 
-Documents
-accompagnant la
-demande
+1
 
+Art. 31
+Les demandes de subventions à la construction doivent parvenir,
+avant d'engager les dépenses:
+a) au SIAM pour les établissements spécialisés pour enfants et adolescents et
+les centres de traitement et d’information pour toxicomanes;
+b) au SPAJ pour les services d’action éducative en milieu ouvert.
 2
 
 L'institution doit, dans ce but, constituer un dossier complet comprenant:
 
 a) un rapport à l'appui des motifs justifiant la nécessité du projet;
 b) un descriptif détaillé du projet architectural et pédagogique;
+36)
 
-31)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
 er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-32)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
 er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+effet au 1 juillet 2011 et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier
+2013
 
-10
+11
 
 832.101
 c) un plan de situation (1:500 ou 1:1000) avec indication des constructions et
@@ -798,8 +896,11 @@ Octroi
 
 Art. 32 Les décisions de subventions sont rendues conformément à la loi et
 au présent règlement.
-Art. 33 1Les subventions doivent être restituées si l'institution s'écarte du but
-qui a justifié leur octroi ou interrompt son exploitation.
+
+Restitution
+
+Art. 3337) 1Les subventions doivent être restituées si l'institution s'écarte du
+but qui a justifié leur octroi ou interrompt son exploitation.
 2
 
 Le montant à restituer est toutefois diminué d'un vingtième par année
@@ -819,21 +920,25 @@ applicable aux demandes de subventions relatives à l'exercice 1988.
 
 Il abroge le règlement d'exécution de la loi sur l'aide financière aux
 établissements spécialisés pour enfants et adolescents du canton, du 1er
-33)
+38)
 novembre 1968 .
 Exécution
 
-Art. 3534) 1Le département est chargé de veiller à l'exécution du présent
+Art. 3539) 1Le département est chargé de veiller à l'exécution du présent
 règlement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-33)
-34)
+37)
 
+er
+
+Teneur selon A du 17 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
 RLN IV 108
+39)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+38)
 
-11
+12
