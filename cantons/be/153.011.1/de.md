@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/125883/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/125913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -71,8 +71,12 @@ Direktionen und der Staatskanzlei gegeben ist, ist sie es entsprechend für die 
 Wo im Nachfolgenden die Zuständigkeit der Amtsvorsteherinnen oder Amtsvorsteher gegeben ist, legt die
 Rektorin oder der Rektor durch Reglement fest, welche Leitungsfunktionen in der Pädagogischen
 Hochschule die entsprechenden Zuständigkeiten innehaben.
-Art. 3
+7 Wo im Nachfolgenden die Zuständigkeit der Direktionen, der Staatskanzlei oder der Amtsvorsteherinnen
 
+und Amtsvorsteher gegeben ist, gilt diese auch für die Beauftragte oder den Beauftragten für Datenschutz
+
+sowie für die Vorsteherin oder den Vorsteher der Finanzkontrolle. [Eingefügt am 17. 10. 2012]
+Art. 3
 Gleichstellung von Frauen und Männern
 1 Die Förderung der tatsächlichen Gleichstellung von Frauen und Männern hat insbesondere das Ziel,
 
@@ -95,21 +99,21 @@ wirken präventiv und ergreifen die nötigen Massnahmen gegen sexuelle Belästig
 2 Als sexuelle Belästigung gilt jede Verhaltensweise mit sexuellem Bezug, die von einer Seite
 
 unerwünscht ist und die Personen aufgrund ihres Geschlechts herabwürdigt.
-3 Die Direktionen und die Staatskanzlei bezeichnen eine oder mehrere Ansprechpersonen, welche den
+3 Das Personalamt bezeichnet eine externe Ansprechstelle, die allen Mitarbeiterinnen und Mitarbeitern
 
-von sexueller Belästigung betroffenen Personen oder Dritten als Anlaufstelle beratend und unterstützend
-zur Verfügung stehen.
-4 In jeder Direktion und in der Staatskanzlei müssen mindestens eine Frau und in der gesamten
-
-Kantonsverwaltung mindestens zwei Männer als Ansprechpersonen zur Verfügung stehen. Die
-Zweisprachigkeit ist zu gewährleisten.
+der Kantonsverwaltung bei sexueller Belästigung am Arbeitsplatz als Anlaufstelle beratend und
+unterstützend zur Verfügung steht. Die Zweisprachigkeit ist gewährleistet. Es stehen Ansprechpersonen
+beiderlei Geschlechts zur Verfügung. [Fassung vom 17. 10. 2012]
+4 ... [Aufgehoben am 17. 10. 2012]
 5 Der Regierungsrat ernennt einen Fachausschuss für Massnahmen gegen sexuelle Belästigung am
 
 Arbeitsplatz. Dieser setzt sich aus fünf Personen, aus mindestens drei Frauen und mindestens einem
 Mann, zusammen. Der Ausschuss konstituiert sich selbst.
-6 Die Ansprechpersonen und der Fachausschuss können mit der belästigten Person und mit anderen
+6 Die Beauftragten der externen Ansprechstelle und der Fachausschuss können in Absprache mit der
 
-Beteiligten, namentlich mit Vorgesetzten, Gespräche führen.
+belästigten Person mit anderen Beteiligten, namentlich mit Vorgesetzten, Gespräche führen. Die
+Beauftragten der externen Ansprechstelle und der Fachausschuss unterstehen dem Amtsgeheimnis.
+[Fassung vom 17. 10. 2012]
 7 Sexuell belästigte Personen können eine aufsichtsrechtliche Anzeige im Sinne von Artikel 106 PG
 
 einreichen. Der Fachausschuss wirkt bei der einzuleitenden Untersuchung mit und stellt der zuständigen
@@ -137,11 +141,14 @@ Leistung mit technischen Mitteln vorgängig zu informieren.
 
 Art. 8
 Arbeitsort
-
 1 Die Mitarbeiterinnen und Mitarbeiter leisten die Arbeit grundsätzlich am Arbeitsort.
 2 Im Übrigen legen die Direktionen, die Staatskanzlei oder die von ihnen ermächtigten
 
 Organisationseinheiten den Ort, an dem die Arbeit tatsächlich geleistet wird, nach Bedarf fest.
+3 Das Personalamt erlässt Richtlinien für die Telearbeit. Im Rahmen dieser Richtlinien regeln die
+
+Mitarbeiterinnen und Mitarbeiter und ihre Vorgesetzten die Einzelheiten der Arbeitsleistung in Telearbeit in
+einer schriftlichen Vereinbarung. [Eingefügt am 17. 10. 2012]
 Art. 9
 Stellenausschreibung
 1 Offene, wieder zu besetzende Stellen werden mindestens im Amtsblatt oder im elektronischen
@@ -178,10 +185,12 @@ Personalbestands.
 ausgestaltet und geführt.
 Art. 11
 Stellenschaffung
-1 Gegenüber dem Vorjahr zusätzlich geschaffene unbefristete Stellen sind zu begründen und müssen
+1 Gegenüber dem jeweiligen Vorjahr zusätzlich geschaffene unbefristete Stellen sind zu begründen und
 
-vom Regierungsrat im Rahmen der Genehmigung des Personalaufwands im Voranschlag bewilligt
-werden.
+müssen vom Regierungsrat im Rahmen der Genehmigung des Personalaufwands im Voranschlag
+bewilligt werden. Bewilligungspflichtig sind zudem ohne Unterbruch aneinandergereihte befristete
+Arbeitsverhältnisse, die zusammen über fünf Jahre dauern (Art. 16a Abs. 2 PG). [Fassung vom 17. 10.
+2012]
 2 Mit Bezug auf die Gerichtsbehörden und die Staatsanwaltschaft beschliesst die Justizleitung über die
 
 Schaffung neuer unbefristeter Stellen, soweit dies nicht neue Richterstellen oder neue Staatsanwalts- oder
@@ -189,8 +198,9 @@ Jugendanwaltsstellen betrifft. [Fassung vom 18. 8. 2010]
 3 Über den bewilligten Stellenplan hinaus dürfen im Rahmen der Produktgruppensaldi weitere Stellen nur
 
 befristet geschaffen werden. Ihre Befristung darf maximal zwölf Monate über die Periode hinaus reichen,
-für welche ein im Voranschlag vom Grossen Rat genehmigter Produktgruppensaldo gilt. [Absatz 3
-entspricht dem bisherigen Absatz 2]
+für die ein im Voranschlag vom Grossen Rat genehmigter Produktgruppensaldo gilt. Der Regierungsrat
+kann die Schaffung von befristeten Stellen einschränken, soweit nicht die Justizleitung betroffen ist.
+[Fassung vom 17. 10. 2012]
 4 Die Einreihung von neu geschaffenen Stellen wird durch das Personalamt überprüft. Artikel 196 bleibt
 
 vorbehalten. [Fassung vom 18. 8. 2010]
@@ -299,7 +309,6 @@ k
 allfällige Einschränkungen der Niederlassungsfreiheit (z. B. Dienstwohnung).
 
 Art. 16
-
 Beendigung durch Kündigung
 1 Kündigungen durch die Angestellten erfolgen schriftlich und sind bei der Anstellungsbehörde [Fassung
 
@@ -323,9 +332,9 @@ Befristete Vertragsdauer
 1 Im Vertrag kann eine Befristung vorgesehen werden, wenn es die Verhältnisse erfordern. Die Parteien
 
 können überdies eine Probezeit vereinbaren.
-2 Das befristete Arbeitsverhältnis endet mit Ablauf der vereinbarten Dauer. Aus wichtigen Gründen kann
+2 Das befristete Arbeitsverhältnis endet mit Ablauf der vereinbarten Dauer. Es kann gemäss Artikel 24 bis
 
-jede Partei jederzeit das Arbeitsverhältnis fristlos auflösen.
+26 PG gekündigt werden. [Fassung vom 17. 10. 2012]
 3 Die für die Anstellung zuständige Stelle teilt dem Personalamt die Vertragsauflösung mit. Die Universität,
 
 die Berner Fachhochschule und die Pädagogische Hochschule sind von der Mitteilungspflicht befreit.
@@ -345,6 +354,7 @@ Wahlorgane sind das Volk oder der Grosse Rat. [Fassung vom 19. 10. 2011]
 Art. 24
 Beendigung
 1 Das Arbeitsverhältnis endet mit Ablauf der Amtsdauer. Vorbehalten bleibt die Wiederwahl.
+
 2 Hauptamtliche Behördenmitglieder, die während der Amtsdauer zurücktreten wollen, haben mindestens
 
 drei Monate vor dem gewünschten Austrittstermin bei der Aufsichtsbehörde den Rücktritt einzureichen. Sie
@@ -378,7 +388,9 @@ einem schriftlich begründeten Gesuch bei ihrer Direktion oder bei der Staatskan
 Entschädigungen beantragen:
 a
 
-effektive Mehrkosten für den Transport mit öffentlichen Verkehrsmitteln,
+effektive Mehrkosten für den Transport mit öffentlichen Verkehrsmitteln oder in Ausnahmefällen
+eine angemessene Beteiligung an den effektiven Mehrkosten für die Benützung des
+Privatfahrzeugs [Fassung vom 17. 10. 2012] ,
 
 b
 
@@ -402,10 +414,21 @@ von ihnen ermächtigten Organisationseinheiten einen Teil des Arbeitswegs an die
 3.5 Freistellung während der Kündigungsfrist
 Art. 29
 Dauer
-1 Die Anstellungsbehörde [Fassung vom 15. 10. 2008] kann eine Mitarbeiterin oder einen Mitarbeiter
+1 Die Anstellungsbehörde kann eine Mitarbeiterin oder einen Mitarbeiter bis zur Beendigung des
 
-während der ordentlichen Kündigungsfrist bis zur Beendigung des Arbeitsverhältnisses beim Kanton
-freistellen.
+Arbeitsverhältnisses freistellen, sobald [Fassung vom 17. 10. 2012]
+a
+
+die betroffene Person formell Kenntnis von der bevorstehenden Kündigung hat,
+
+b
+
+eine Austrittsvereinbarung abgeschlossen ist oder
+
+c
+
+die betroffene Person selbst gekündigt hat.
+
 2 Allfällige Ferienguthaben und andere Zeitguthaben gelten als abgegolten, soweit sie zusammengezählt
 
 die Dauer der Freistellung nicht übersteigen.
@@ -418,30 +441,70 @@ Ablauf der Freistellungsdauer aufzunehmen.
 
 Anstellungsbehörde [Fassung vom 15. 10. 2008] kann in Ausnahmefällen auf die Anrechnung verzichten.
 3.6 Einvernehmliche Auflösung des Arbeitsverhältnisses [Eingefügt am 15. 10. 2008]
-Art. 30a [Eingefügt am 15. 10. 2008]
-1 Die Anstellungsbehörde kann das Arbeitsverhältnis mit der betroffenen Person einvernehmlich auflösen
+3.6.1 Auflösung nach Artikel 27a des PG [Eingefügt am 17. 10. 2012]
+Art. 30a [Fassung vom 17. 10. 2012]
+Voraussetzungen und Zuständigkeiten
+1 Die gemäss Absatz 3 zuständige Behörde kann mit der betroffenen Person die Auflösung ihres
 
-(Art. 27a PG).
+Arbeitsverhältnisses vereinbaren (Art. 27a PG), wenn die gedeihliche Zusammenarbeit nicht mehr
+gegeben ist und triftige Gründe nach Artikel 25 Absatz 2 PG nicht eindeutig nachweisbar sind.
+2 Zusammen mit dem Genehmigungsantrag erstattet sie der für die Zustimmung zuständigen Stelle vor
 
-2 Zuständig für den Abschluss der Austrittsvereinbarung sind
+dem Abschluss einer Austrittsvereinbarung Bericht über die Umstände der einvernehmlichen Auflösung
+des Arbeitsverhältnisses.
+3 Zuständig für den Abschluss der Austrittsvereinbarung sind
 
 a
 
-der Regierungsrat für die in den Organisationsverordnungen aufgeführten Kaderstellen der
+die Direktionen und die Staatskanzlei unter Vorbehalt der Genehmigung durch den
+Regierungsrat für die in den Organisationsverordnungen aufgeführten Kaderstellen der
 Direktionen und der Staatskanzlei und für die in der besonderen Gesetzgebung bezeichneten
 Stellen,
 
 b
 
 die Direktionen und die Staatskanzlei im Einvernehmen mit dem Personalamt für alle übrigen
-Stellen in ihrem Zuständigkeitsbereich, unter Vorbehalt von Buchstabe c, sowie
+Stellen in ihrem Zuständigkeitsbereich, unter Vorbehalt von Buchstabe d,
 
 c
 
+die Justizleitung, das Obergericht, das Verwaltungsgericht, die übrigen
+verwaltungsunabhängigen Verwaltungsjustizbehörden und die Generalstaatsanwaltschaft für
+ihren jeweiligen Bereich nach Anhörung des Personalamts sowie
+
+d
+
 die Finanzdirektion im Einvernehmen mit der Justiz-, Gemeinde- und Kirchendirektion für alle
-Stellen im Zuständigkeitsbereich der Finanzdirektion.
+Stellen gemäss Buchstabe b im Zuständigkeitsbereich der Finanzdirektion.
+
+Art. 30b [Eingefügt am 17. 10. 2012]
+Inhalt
+1 Die Austrittsvereinbarung regelt insbesondere
+
+a
+
+die allfällige Verlängerung der ordentlichen Kündigungsfrist gemäss Artikel 25 Absatz 1 PG bis
+zu maximal einem Jahr sowie
+
+b
+
+den allfälligen Beitrag an die nachgewiesenen Kosten für die externe Unterstützung bei der
+beruflichen Neuorientierung im Umfang von maximal zwei Monatsgehältern.
+
+2 Die Abgangsentschädigung im Rahmen von Austrittsvereinbarungen beträgt maximal 13
+
+Monatsgehälter.
+3.6.2 Auflösung ohne Zusicherung von Leistungen nach Artikel 27a des PG [Eingefügt am 17. 10.
+2012]
+
+Art. 30c [Eingefügt am 17. 10. 2012]
+1 Die Anstellungsbehörde und die Mitarbeiterin oder der Mitarbeiter können die Auflösung des
+
+Arbeitsverhältnisses schriftlich vereinbaren
+2 Die Artikel 30a und 30b sind nicht anwendbar.
 
 4. Gehalt
+
 4.1 Grundsätzliches
 Art. 31
 Gehaltsanspruch, Berechnungsregel
@@ -491,7 +554,6 @@ lassen. Diese Funktionen werden im Anhang I besonders hervorgehoben. [Fassung vo
 2 Die Einreihung von Stellen erfolgt ab der Gehaltsklasse 24 mit Zustimmung der Bewertungskommission;
 
 bei tieferen Gehaltsklassen ist die Zustimmung des Personalamts erforderlich. [Fassung vom 18. 8. 2010]
-
 3 Spätestens nach drei Jahren erstattet die Bewertungskommission dem Regierungsrat Bericht über die
 
 Erfahrungen mit den neuen Funktionen. Der Regierungsrat beschliesst über eine definitive Aufnahme in
@@ -503,6 +565,7 @@ Richtpositionsumschreibung
 
 Justizleitung [Fassung vom 18. 8. 2010] und aktualisiert sie nach Bedarf.
 Art. 36
+
 Unbefristete Stellvertretung
 1 Ein unbefristetes Stellvertretungsverhältnis liegt vor, wenn dauernd bedeutende Aufgaben und
 
@@ -573,7 +636,6 @@ hauptamtliche Mitglieder der Schlichtungsbehörden.
 von der Justiz-, Gemeinde- und Kirchendirektion nach den Grundsätzen von Artikel 39 und 40 festgelegt.
 Bei Abweichung von den in Anhang II festgelegten Werten ist die Zustimmung des Personalamts
 erforderlich. [Fassung vom 18. 8. 2010]
-
 4 Das Anfangsgehalt der oder des Beauftragten für Datenschutz wird von der Justiz-, Gemeinde- und
 
 Kirchendirektion nach Rücksprache mit dem Präsidium der Oberaufsichtskommission nach den
@@ -638,10 +700,10 @@ Mitarbeiter vorübergehend tiefer eingestuft werden, als aufgrund der Erfahrung 
 4.3 Veränderung der Einreihung
 Art. 42
 Höhereinreihung
-1 Eine Stelle wird im Einvernehmen mit dem Personalamt höher eingereiht, wenn die Anforderungen und
+1 Eine Stelle wird auf Antrag der Direktion, der Staatskanzlei oder der Justizleitung im Einvernehmen mit
 
-Belastungen wesentlich zugenommen haben. Für begleitet eingeführte Funktionen gelten ausserdem die
-Bestimmungen nach Artikel 34a. [Fassung vom 22. 2. 2006]
+dem Personalamt höher eingereiht, wenn die Anforderungen und Belastungen wesentlich zugenommen
+haben. Für begleitet eingeführte Funktionen gilt ausserdem Artikel 34a. [Fassung vom 17. 10. 2012]
 2 Die Gehaltsstufe wird nach den Grundsätzen von Artikel 40 festgelegt.
 3 Wird eine neue, höher eingereihte Stelle nur vorübergehend angenommen, darf bei späterer
 
@@ -649,10 +711,12 @@ Rückversetzung auf die frühere, tiefer eingereihte Stelle höchstens die durch
 bedingte Gehaltserhöhung rückgängig gemacht werden.
 Art. 43
 Tiefereinreihung
-1 Eine Stelle wird im Einvernehmen mit dem Personalamt tiefer eingereiht, wenn die Anforderungen und
+1 Eine Stelle wird auf Antrag der Direktion, der Staatskanzlei oder der Justizleitung nach Anhörung der
 
-Belastungen wesentlich kleiner geworden sind. Für begleitet eingeführte Funktionen gelten ausserdem die
-Bestimmungen nach Artikel 34a. Direktbetroffene sind anzuhören. [Fassung vom 22. 2. 2006]
+betroffenen Person im Einvernehmen mit dem Personalamt tiefer eingereiht, wenn die Anforderungen und
+
+Belastungen wesentlich kleiner geworden sind. Für begleitet eingeführte Funktionen gilt ausserdem Artikel
+34a. [Fassung vom 17. 10. 2012]
 2 Die Gehaltsstufe wird nach den Grundsätzen von Artikel 40 festgelegt.
 3 Ist mit der Übernahme einer tiefer eingereihten Stelle eine nominelle Gehaltseinbusse verbunden, ist
 
@@ -712,7 +776,6 @@ vom 18. 8. 2010]
 2 Der Aufstieg in eine höhere Gehaltsstufe erfolgt auf den 1. Januar des folgenden Jahres, sofern auf
 
 Grund der Art und Dauer des Arbeitsverhältnisses eine systematische Beurteilung von Leistung und
-
 Verhalten durchgeführt werden konnte.
 3 Der Regierungsrat kann den Aufstieg auf einen anderen Termin festsetzen.
 
@@ -790,12 +853,7 @@ jährlich fest. Er berücksichtigt dabei die Vorgaben, die für den individuelle
 mit Leistungs- und Verhaltensbeurteilung festgelegt werden in der Absicht, den Funktionen nach Absatz 1
 mittelfristig eine mit dem übrigen Personal vergleichbare Gehaltsentwicklung zu ermöglichen.
 Art. 48
-Gehaltsaufstieg bei befristet angestelltem Personal [Fassung vom 15. 10. 2008]
-1 Ist bei befristeten Anstellungen [Fassung vom 15. 10. 2008] keine Leistungs- und Verhaltensbeurteilung
-
-durchführbar, können pro Erfahrungsjahr bis zu drei Gehaltsstufen angerechnet werden.
-2 Artikel 47 Absatz 2 gilt sinngemäss. [Fassung vom 13. 9. 2006]
-
+... [Aufgehoben am 17. 10. 2012]
 Art. 49
 Reinigungspersonal
 1 Von der Leistungs- und Verhaltensbeurteilung ausgenommen ist das Reinigungspersonal, wenn
@@ -821,7 +879,6 @@ die Beurteilung aus sprachlichen Gründen nicht zweckmässig erscheint. [Eingef�
 
 angerechnet werden. Artikel 47 Absatz 2 gilt sinngemäss. [Fassung vom 13. 9. 2006]
 Art. 50
-
 Fort- und Weiterbildung
 1 Der Abschluss einer qualifizierten Zusatzausbildung kann mit deren Abschluss mit der Anrechnung von
 
@@ -836,6 +893,7 @@ Ausserordentlicher Gehaltsaufstieg bei besonderen Verhältnissen
 
 Verhältnisse einen ausserordentlichen Gehaltsaufstieg innerhalb der Gehaltsklasse gewähren, namentlich
 wenn
+
 a
 
 bei bestehenden Einstufungen strukturelle Verzerrungen offenkundig sind,
@@ -875,28 +933,44 @@ Krankheitsjahr ausgenommen.
 einen Monat dauert. [Fassung vom 28. 11. 2007]
 Art. 52a
 ... [Aufgehoben am 15. 10. 2008]
-Art. 52b [Eingefügt am 13. 9. 2006]
+Art. 52b [Fassung vom 17. 10. 2012]
 Lernende
-Lernende haben bei Arbeitsverhinderung wegen Krankheit oder Unfall für jedes geleistete und das
-laufende Lehrjahr Anspruch auf je ein volles Monatsgehalt.
-Art. 53
-Einschränkungen
-Das Gehalt bei Krankheit oder Unfall kann eingeschränkt oder eingestellt [Fassung vom 15. 10. 2008]
-werden, wenn eine Krankheit oder ein Unfall absichtlich oder grobfahrlässig herbeigeführt worden oder in
-Ausübung einer bezahlten Nebenbeschäftigung aufgetreten ist oder wenn sich die betroffene Person den
-erforderlichen Abklärungs- und Eingliederungsmassnahmen widersetzt.
+Lernende haben bei Arbeitsverhinderung wegen Krankheit oder Unfall Anspruch bis zu höchstens sechs
+vollen Monatsgehältern.
+Art. 53 [Fassung vom 17. 10. 2012]
+Kürzung oder Einstellung des Gehalts
+1 Das Gehalt bei Krankheit oder Unfall kann gekürzt oder eingestellt werden, wenn
+
+a
+
+eine Krankheit oder ein Unfall absichtlich oder grobfahrlässig herbeigeführt worden oder in
+Ausübung einer bezahlten Nebenbeschäftigung aufgetreten ist,
+
+b
+
+sich die betroffene Person den erforderlichen Abklärungs- und Eingliederungsmassnahmen
+widersetzt oder sich einer angeordneten ärztlichen Untersuchung nicht unterzieht,
+
+c
+
+bei ärztlich festgestellter Arbeitsfähigkeit die Wiederaufnahme der Arbeit verweigert wird.
+
+2 Das Personalamt verfügt die Kürzung oder Einstellung des Gehalts auf Antrag der Anstellungsbehörde.
+
+Diesbezügliche Beschwerden haben keine aufschiebende Wirkung, ausser die instruierende Behörde
+ordne sie an.
 Art. 54
 Entstehung eines neuen Anspruchs auf Gehalt bei Krankheit oder Unfall
 1 Mehrere Dienstabwesenheiten infolge Krankheit oder Unfalls, bei denen durch Arztzeugnis
 
 verschiedene Ursachen nachgewiesen werden, begründen jeweils einen neuen und vollständigen
-
 Anspruch auf Gehalt bei Krankheit oder Unfall nach Artikel 52.
 2 Bei mehreren Dienstabwesenheiten infolge Krankheit oder Unfalls mit gleicher Ursache entsteht ein
 
 neuer und vollständiger Anspruch nur, wenn zwischen den Dienstabwesenheiten mindestens drei Monate
 zum ursprünglichen Beschäftigungsgrad gearbeitet worden ist.
 Art. 55
+
 Teilweise Arbeitsfähigkeit
 Die teilweise Arbeitsfähigkeit verlängert den Gesamtanspruch auf Gehaltsfortzahlung nach Artikel 52 im
 Verhältnis zur geleisteten Arbeitszeit, höchstens jedoch um ein weiteres Jahr.
@@ -955,33 +1029,36 @@ verletzt sie die Mitwirkungspflicht nach Absatz 4, kann das Personalamt das Kran
 angemessen kürzen oder zurückfordern.
 Art. 59
 Kur- und Erholungsurlaub
-
 Für die Bewilligung eines bezahlten Urlaubs für eine ärztlich verordnete Bade- oder Erholungskur sind die
 Direktionen, die Staatskanzlei oder die von ihnen ermächtigten Organisationseinheiten zuständig.
 4.6 Gehaltsausrichtung bei Mutterschaft
-Art. 60
+Art. 60 [Fassung vom 17. 10. 2012]
 1 Anlässlich einer Geburt wird dem weiblichen Personal ein Urlaub von 16 Wochen gewährt. Das Gehalt
 
 wird zu 100 Prozent des durchschnittlichen Beschäftigungsgrads der fünf Monate vor Beginn des
 Anspruchs ausgerichtet.
 2 Der Anspruch nach Absatz 1 entsteht auch, wenn das Kind nicht lebensfähig geboren wird, die
 
-Schwangerschaft aber mindestens 23 Wochen gedauert hat. [Fassung vom 13. 9. 2006]
+Schwangerschaft aber mindestens 23 Wochen gedauert hat.
 3 Der Mutterschaftsurlaub beginnt spätestens am Tag der Geburt und frühestens zwei Wochen vor dem
 
-mutmasslichen Geburtstermin. [Die Absätze 3, 5 und 6 entsprechen den bisherigen Absätzen 2, 4 und 5]
-4 Krankheit und Unfall unterbrechen den Mutterschaftsurlaub nicht. Im Fall einer Frühgeburt beginnt der
+mutmasslichen Geburtstermin. Krankheit und Unfall unterbrechen den Mutterschaftsurlaub nicht.
+4 Muss ein Neugeborenes aus gesundheitlichen Gründen nach der Geburt im Spital bleiben oder muss es
 
-Mutterschaftsurlaub mit der Spitalentlassung des Kindes, jedoch spätestens zwei Wochen vor dem
-mutmasslichen Geburtstermin. [Fassung vom 15. 10. 2008]
-5 Mitarbeiterinnen und Mitarbeiter haben im Zusammenhang mit der Geburt eines Kindes oder Adoption
+wieder ins Spital gebracht werden, so kann die Mutter den Beginn des Mutterschaftsurlaubs bis zur
+Spitalentlassung des Kindes aufschieben. Der Aufschub kann nur erfolgen, wenn ein Neugeborenes
+mindestens drei Wochen im Spital bleiben muss.
+5 Wird die Arbeit während der Urlaubsdauer wieder aufgenommen, verfällt der Mutterschaftsurlaub, soweit
+
+er noch nicht bezogen ist.
+6 Mitarbeiterinnen und Mitarbeiter haben im Zusammenhang mit der Geburt eines Kindes oder Adoption
 
 auf Gesuch hin Anspruch auf unbezahlten Urlaub bis zu sechs Monaten, sofern der ordentliche
-Dienstbetrieb sichergestellt ist. [Die Absätze 3, 5 und 6 entsprechen den bisherigen Absätzen 2, 4 und 5]
-6 Die bundesrechtliche Mutterschaftsentschädigung fällt an den Kanton. Wird das entsprechende
+Dienstbetrieb sichergestellt ist.
+7 Die bundesrechtliche Mutterschaftsentschädigung fällt an den Kanton. Wird das entsprechende
 
 Formular nicht abgegeben, wird das Gehalt um die dem Kanton entgehende Mutterschaftsentschädigung
-gekürzt. [Die Absätze 3, 5 und 6 entsprechen den bisherigen Absätzen 2, 4 und 5]
+gekürzt.
 4.7 Gehaltsausrichtung während des Militär-, Zivilschutz- und Zivildienstes
 Art. 61
 Rekrutierungstage
@@ -1085,7 +1162,6 @@ Verurteilten Militärdienst-, Zivilschutzdienst- oder Zivildienstverweigerern wi
 Dauer der Arbeitsleistung bzw. der Strafverbüssung gewährt.
 Art. 71
 Krankheit oder Unfall im Dienst
-
 1 Bei Krankheit oder Unfall im Militär-, Zivilschutz- oder Zivildienst wird das Gehalt wie folgt ausgerichtet:
 
 a
@@ -1150,13 +1226,13 @@ längstens jedoch bis zum Ende des Monats, in dem es das 25. Altersjahr vollende
 3 Die Familienzulagen werden gemäss Artikel 1 Absatz 2 KFamZG der Teuerung angepasst.
 
 Art. 77 [Fassung vom 15. 10. 2008]
-
 Ausrichtung
 1 Die Familienzulagen werden in zwölf Monatsraten ausbezahlt.
 2 Es werden nur ganze Zulagen unabhängig vom Beschäftigungsgrad ausgerichtet.
 
 Art. 78 [Fassung vom 15. 10. 2008]
 Anspruchsberechtigung für Kinder
+
 1 Zum Anspruch auf Familienzulagen berechtigen
 
 a
@@ -1229,6 +1305,7 @@ Person Anspruch auf die Differenz, wenn der gesetzliche Mindestansatz in ihrem K
 anderen.
 5.1.1a Betreuungszulagen [Eingefügt am 15. 10. 2008]
 Art. 79a [Eingefügt am 15. 10. 2008]
+Bemessung [Fassung vom 17. 10. 2012]
 1 Die Betreuungszulage beträgt jährlich
 
 a
@@ -1262,13 +1339,21 @@ Kindern
 Franken
 
 2 Eltern von mehr als vier zulagenberechtigten Kindern erhalten keine Betreuungszulage.
-
 3 Für Teilzeitbeschäftigte wird die Betreuungszulage im Verhältnis zum Beschäftigungsgrad ausgerichtet
 
 (Art. 86 Abs. 4 PG).
 4 Betreuungszulagen werden in zwölf Monatsraten ausbezahlt. Sie werden der Teuerung angepasst (Art.
 
 86 Abs. 5 PG).
+Art. 79b [Eingefügt am 17. 10. 2012]
+
+Anpassung an die Teuerung
+1 Der Regierungsrat passt die Ansätze der Betreuungszulage gemäss Artikel 79a Absatz 1 jeweils auf den
+
+gleichen Zeitpunkt der Teuerung an, auf den die Familienzulagen durch den Bundesrat der Teuerung
+angepasst werden.
+2 Die Anpassung erfolgt im Umfang des auf den Grundgehältern gewährten Teuerungsausgleichs.
+
 5.1.2 Funktionsbezogene Zulagen
 Art. 80
 Übernahme von zusätzlichen Aufgaben
@@ -1338,6 +1423,7 @@ Regierungsrat auf Antrag der Finanzdirektion für die betroffenen Berufsgruppen 
 Arbeitsmarktzulage festlegen.
 Art. 84
 Grundsatz
+
 1 Die Arbeitsmarktzulage wird in der Regel auf zwei Jahre befristet. Der Regierungsrat kann sie vor Ablauf
 
 der Frist streichen, kürzen oder erhöhen, wenn sich die Verhältnisse wesentlich verändern.
@@ -1414,8 +1500,8 @@ Personalbudgets verteilt. [Fassung vom 18. 8. 2010]
 3 Die Auszahlung erfolgt durch das Personalamt gestützt auf die Meldung der Direktionen und der
 
 Staatskanzlei.
-5.2.2 Innovationsprämie
 
+5.2.2 Innovationsprämie
 Art. 89
 Grundsatz
 1 Die Mitarbeiterinnen und Mitarbeiter sind eingeladen, organisatorische, technische und wirtschaftliche
@@ -1466,23 +1552,23 @@ Ausrichtung
 fünf weiteren geleisteten Dienstjahren. Für die Berechnung ist der durchschnittliche Beschäftigungsgrad
 während der vorausgegangenen fünf Jahre massgebend.
 2 Die Treueprämie entspricht einem bezahlten Urlaub von elf Arbeitstagen.
-3 Eine ganze oder teilweise Umwandlung in das entsprechende Entgelt kann bewilligt werden. In diesem
+3 Eine ganze oder teilweise Umwandlung in das entsprechende Entgelt einschliesslich des
 
-Fall sind das anteilsmässige 13. Monatsgehalt und allfällige Zulagen nicht zu berücksichtigen.
+anteilsmässigen 13. Monatsgehalts kann bewilligt werden. In diesem Fall sind allfällige Zulagen nicht zu
+berücksichtigen. [Fassung vom 17. 10. 2012]
 Art. 96
+
 Bezug des bezahlten Urlaubs
 Der bezahlte Urlaub wird auf das Langzeitkonto übertragen (Art. 160b Abs. 1), soweit er nicht im Jahr
-
 seiner Fälligkeit bezogen wird. [Fassung vom 15. 10. 2008]
 Art. 97
 Anrechenbare Dienstzeit
 1 Als massgebend für die Berechnung der anrechenbaren Dienstzeit gilt die in der Kantonsverwaltung, im
 
-bernischen Kirchendienst oder an einer öffentlichen Schule im Kanton Bern insgesamt geleistete
-Dienstzeit.
-2 Zudem werden die vor dem Übertritt in den Dienst des Kantons bei der Verwaltungsstelle für
-
-Forschungs- und Drittkredite der Universität sowie beim Inselspital Bern geleisteten Dienste angerechnet.
+bernischen Kirchendienst, an einer öffentlichen Schule im Kanton Bern, an der Universität, an der Berner
+Fachhochschule oder an der Pädagogischen Hochschule insgesamt geleistete Dienstzeit. [Fassung vom
+17. 10. 2012]
+2 ... [Aufgehoben am 17. 10. 2012]
 3 Für die vor dem 1. Januar 1997 angerechneten Dienstjahre aus Tätigkeiten bei der Berner
 
 Kantonalbank, der Gebäudeversicherung des Kantons Bern, der BEDAG Informatik, der Ausgleichskasse
@@ -1528,11 +1614,11 @@ gemäss Artikel 103 bis 114 beansprucht werden. Dasselbe gilt, wenn Entschädigu
 öffentliche Institutionen oder privatwirtschaftliche Unternehmen ausgerichtet werden.
 Art. 102
 Abrechnung
+
 1 Die Spesenabrechnungen für Unterkunft, Verpflegung und Fahrkosten sind auf ihre materielle Richtigkeit
 
 zu prüfen und einer formellen und rechnerischen Prüfung zu unterziehen. Die Amtsvorsteherin oder der
 Amtsvorsteher oder die von ihnen ermächtigten Abteilungsvorsteherinnen oder Abteilungsvorsteher
-
 visieren die Abrechnung und nehmen sie in den Zahlungsvorschlag auf.
 2 Die Entschädigungen sind in der Regel auf das Ende eines Quartals abzurechnen. Wo es die
 
@@ -1575,17 +1661,18 @@ Sofern die gemäss Artikel 103 festgesetzten Entschädigungen nicht ausreichen, 
 Staatskanzlei oder die ermächtigte Organisationseinheit in begründeten Fällen ausnahmsweise höhere
 Leistungen bewilligen.
 Art. 108
+Pauschalen [Fassung vom 17. 10. 2012]
 Die gemäss Artikel 103 festgelegten Entschädigungen können bei regelmässiger dienstlicher
 Abwesenheit durch eine Pauschalentschädigung ersetzt werden. Diese ist nach Anhörung des
 Personalamts durch die Amtsvorsteherin oder den Amtsvorsteher festzusetzen.
 5.3.3 Fahrkosten
 Art. 109 [Fassung vom 18. 8. 2010]
+
 Grundsatz
 1 Für Dienstreisen sollen in erster Linie die öffentlichen Verkehrsmittel benützt werden.
 2 Die Benützung privater oder kantonaler Motorfahrzeuge kann bewilligt werden, wenn erheblich Zeit oder
 
 Kosten eingespart werden oder der Einsatz eines Motorfahrzeugs aus dienstlichen Gründen
-
 zweckmässiger ist.
 3 Soweit Flugreisen unvermeidlich sind, sind die CO2-Emissionen grundsätzlich mittels eines Klimatickets
 
@@ -1621,7 +1708,7 @@ Bewilligung zur dienstlichen Benützung von privaten Motorfahrzeugen.
 
 fest. Mit der Kilometerentschädigung sind alle Kosten für Betrieb und Unterhalt des privaten
 Motorfahrzeugs abgegolten.
-3 Parkgebühren werden gegen Beleg zusätzlich entschädigt.
+3 Parkgebühren werden zusätzlich entschädigt. [Fassung vom 17. 10. 2012]
 
 Art. 114
 Deckung von Sachschäden am Privatfahrzeug
@@ -1641,6 +1728,7 @@ beizuziehen.
 4 Anträge auf ganze oder teilweise Übernahme des Schadens sind dem Personalamt auf dem Dienstweg
 
 einzureichen.
+
 5.3.4 Infrastrukturkosten [Eingefügt am 28. 11.2007]
 Art. 114a [Eingefügt am 28. 11. 2007]
 1 Benutzen Mitarbeiterinnen und Mitarbeiter aufgrund zwingender dienstlicher Bedürfnisse ihre private
@@ -1654,8 +1742,13 @@ Interesses.
 Benutzungsgebühr zu leisten (Art. 53 Abs. 3 PG [BSG 153.01]).
 5.3.5 Besondere Spesenregelungen [Eingefügt am 28. 11.2007]
 Art. 114b [Eingefügt am 28. 11. 2007]
+Besondere Art des Dienstes [Fassung vom 17. 10. 2012]
 Die Direktionen regeln im Einvernehmen mit dem Personalamt den Ersatz von weiteren Auslagen für
 bestimmte Funktionen, deren besondere Art des Dienstes eine spezielle Regelung erfordert.
+Art. 114c [Eingefügt am 17. 10. 2012]
+Vorstellungskosten von Kandidatinnen und Kandidaten
+Eingeladenen Kandidatinnen und Kandidaten können erhebliche Reise- und Aufenthaltskosten für die
+persönliche Vorstellung nach Ermessen der Anstellungsbehörde ganz oder teilweise vergütet werden.
 5.4 Pikettdienst
 Art. 115
 Pikettdienst
@@ -1699,7 +1792,6 @@ ermächtigten Organisationseinheiten.
 5.5 Nacht- und Wochenendarbeit
 Art. 119
 Vergütung
-
 1 Für die Nacht- und Wochenendarbeit gemäss Artikel 130 der nicht höher als Gehaltsklasse 18
 
 eingereihten Mitarbeiterinnen und Mitarbeiter wird eine Zulage ausgerichtet. Der Regierungsrat kann die
@@ -1736,9 +1828,9 @@ jedoch höchstens entsprechend der bis zur ordentlichen Pensionierung der betrof
 verbleibenden Anzahl Monate. Das monatliche Bruttogehalt wird unter Berücksichtigung des gewogenen
 mittleren Beschäftigungsgrads während der vorausgegangenen fünf Jahre ermittelt. [Fassung vom 13. 9.
 2006]
-3 Der 13. Monatslohn und allfällige Kinder- und Betreuungszulagen sind in die Berechnung der
+3 Der 13. Monatslohn und allfällige Familien- und Betreuungszulagen [Fassung vom 17. 10. 2012] sind in
 
-Abgangsentschädigung nicht einzubeziehen.
+die Berechnung der Abgangsentschädigung nicht einzubeziehen.
 4 Steht im Zeitpunkt der Entlassung eine neue Anstellung beim Kanton konkret in Aussicht, wird die
 
 Abgangsentschädigung in Monatsraten höchstens entsprechend der bis zur Neuanstellung verbleibenden
@@ -1757,7 +1849,6 @@ fällig. [Eingefügt am 13. 9. 2006]
 Art. 124
 Normalarbeitszeit
 Die Arbeitszeit des gesamten Kantonspersonals beträgt bei einem Beschäftigungsgrad von 100 Prozent
-
 42 Stunden pro Woche.
 Art. 125
 Arbeitszeitrahmen
@@ -1811,44 +1902,44 @@ Jahresarbeitszeit
 wenn es die betrieblichen Verhältnisse erlauben, können die Direktionen, die Staatskanzlei sowie die von
 ihnen ermächtigten Organisationseinheiten andere Arbeitszeitmodelle als anwendbar erklären. Die
 Interessen der Mitarbeiterinnen und Mitarbeiter sind dabei angemessen zu berücksichtigen.
+
 3 Der Regierungsrat erlässt ein Reglement für das Arbeitszeitmodell der Jahresarbeitszeit.
 
-Art. 129
+Art. 129 [Fassung vom 17. 10. 2012]
 Jahresarbeitszeitsaldo
 1 Am Ende einer einjährigen Abrechnungsperiode darf ein Saldo von höchstens 100 Plus- oder
 
-Minusstunden auf die neue Abrechnungsperiode übertragen werden. Dieser Saldo kann von den
-Direktionen, der Staatskanzlei, der Justizleitung sowie den von ihnen ermächtigten Organisationseinheiten
-aus betrieblichen Gründen ausgedehnt oder eingeschränkt werden. [Fassung vom 18. 8. 2010]
-2 Zeitguthaben, die am Ende der Abrechnungsperiode die festgelegte Höchstzahl an Plusstunden
+Minusstunden auf die neue Abrechnungsperiode übertragen werden.
+2 Dieser Saldo kann von den Direktionen, der Staatskanzlei, der Justizleitung sowie den von ihnen
 
-überschreiten, dürfen nicht auf ein Langzeitkonto gemäss Artikel 160a ff. übertragen werden und verfallen.
-Ein am Ende einer Abrechnungsperiode die festgelegte Höchstzahl an Minusstunden überschreitender
-Saldo kann im Einverständnis zwischen Vorgesetzten und Mitarbeiterinnen und Mitarbeitern in Form eines
-Gehaltsabzugs verrechnet werden. [Fassung vom 13. 9. 2006]
-3–5 ... [Aufgehoben am 13. 9. 2006]
+ermächtigten Organisationseinheiten aus betrieblichen Gründen individuell und schriftlich für jeweils ein
+Jahr ausgedehnt oder eingeschränkt werden. Erteilte Bewilligungen sind dem betreffenden
+Regierungsmitglied, der Staatsschreiberin oder dem Staatsschreiber beziehungsweise der oder dem
+Vorsitzenden der Justizleitung zu melden.
+3 Zeitguthaben verfallen, wenn sie die festgelegte Höchstzahl an Plusstunden überschreiten und das
 
+Gesuch um Ausdehnung der zuständigen Stelle nicht vor dem Ende der Abrechnungsperiode schriftlich
+eingereicht worden ist. Die Bewilligung kann mit Auflagen verbunden werden.
+4 Überschreitet der Saldo am Ende einer Abrechnungsperiode die festgelegte Höchstzahl an
+
+Minusstunden, kann im Einverständnis zwischen Vorgesetzten und Mitarbeiterinnen und Mitarbeitern in
+Form eines Gehaltsabzugs verrechnet werden.
 Art. 129a [Eingefügt am 13. 9. 2006]
 Arbeitszeitsaldi bei Übertritt oder Beendigung des Arbeitsverhältnisses [Fassung vom 28. 11. 2007]
 1 Ein positiver oder negativer Arbeitszeitsaldo ist bis zum Übertritt in eine andere Organisationseinheit
 
 oder bis zum Austritt aus dem Kantonsdienst möglichst auszugleichen.
-2 Ein positiver Saldo wird finanziell auf der Basis des monatlichen Bruttogehalts, ohne Anteil 13.
+2 Ein positiver Saldo wird finanziell auf der Basis des aktuellen monatlichen Bruttogehalts einschliesslich
 
-Monatsgehalt und ohne allfällige Zulagen, abgegolten, wenn ein Abbau der Plusstunden aus dienstlichen
-Gründen, wegen Krankheit oder Unfall bis zum Übertritt oder bis zur Beendigung des Arbeitsverhältnisses
-[Fassung vom 28. 11. 2007] nicht möglich war.
+des Anteils des 13. Monatsgehalts und ohne allfällige Zulagen abgegolten, wenn ein Abbau der
+Plusstunden aus dienstlichen Gründen, wegen Krankheit, Unfall oder Tod bis zum Übertritt oder bis zur
+Beendigung des Arbeitsverhältnisses nicht möglich war. [Fassung vom 17. 10. 2012]
 3 Besteht beim Übertritt bzw. bei der Beendigung des Arbeitsverhältnisses ein negativer Saldo, wird das
 
 letzte Gehalt gekürzt. Das zu viel ausgerichtete Gehalt wird auf der Basis des monatlichen Bruttogehalts,
 zuzüglich Anteil 13. Monatsgehalt und allfällige Zulagen, zurückgefordert. [Fassung vom 28. 11. 2007]
-Art. 129b [Eingefügt am 13. 9. 2006]
-Ausnahmsweise finanzielle Abgeltung von Ferien- und Zeitguthaben
-1 Ferien- und Zeitguthaben können ausnahmsweise finanziell abgegolten werden, wenn verbreitet ein
-
-Überhang von Guthaben feststellbar ist und dieses nicht auf andere Weise abgetragen werden kann.
-2 Der Regierungsrat regelt die Voraussetzungen und Einzelheiten mit entsprechenden Beschlüssen.
-
+Art. 129b
+... [Aufgehoben am 17. 10. 2012]
 Art. 130
 Nacht- und Wochenendarbeit
 1 Als Nachtarbeit gilt die zwischen 20.00 Uhr und 6.00 Uhr geleistete Arbeit. Vorbehalten bleibt die Arbeit
@@ -1857,10 +1948,23 @@ bis 23.00 Uhr gemäss Artikel 125 Absatz 1.
 2 Als Wochenendarbeit gilt die am Sonntag und an öffentlichen Feiertagen zwischen 6.00 Uhr und 20.00
 
 Uhr sowie die am Samstag zwischen 12.00 Uhr und 20.00 Uhr geleistete Arbeit. [Fassung vom 13. 9. 2006]
-Art. 131 – 136
+Art. 131 [Fassung vom 17. 10. 2012]
+Schwangere Frauen, stillende Mütter
+1 Schwangere Frauen und stillende Mütter dürfen nicht über die Dauer der täglichen Normalarbeitszeit
+
+hinaus beschäftigt werden.
+2 Bei hauptsächlich stehend zu verrichtender Tätigkeit haben schwangere Frauen ab dem vierten
+
+Schwangerschaftsmonat Anspruch auf eine zusätzliche bezahlte Pause von je zehn Minuten während des
+Vormittags und des Nachmittags.
+3 Ab dem sechsten Schwangerschaftsmonat sind stehende Tätigkeiten auf insgesamt vier Stunden pro
+
+Tag zu beschränken.
+Art. 132 – 136
 ... [Aufgehoben am 13. 9. 2006]
 6.1.2 Teilzeitarbeit
 Art. 137
+
 Zuständigkeit; Grundsatz
 1 Die Anstellungsbehörde [Fassung vom 15. 10. 2008] kann bewilligte Stellen in Teilzeitstellen aufteilen,
 
@@ -1871,14 +1975,13 @@ beeinträchtigt wird.
 Art. 138
 Änderung des Beschäftigungsgrads
 Ein Anspruch auf Änderung des Beschäftigungsgrads besteht nicht.
-Art. 139
+Art. 139 [Fassung vom 17. 10. 2012]
 Höchstmöglicher Beschäftigungsgrad
-Teilzeitlich tätige Mitarbeiterinnen und Mitarbeiter können zusätzlich für bewilligte Aushilfenstellen oder
-unbesetzte Stellenanteile angestellt werden. Verschiedene Anstellungen dürfen gesamthaft einen
-Beschäftigungsgrad von 100 Prozent nicht überschreiten.
+Teilzeitlich tätige Mitarbeiterinnen und Mitarbeiter können zusätzlich für unbesetzte Stellenanteile
+angestellt werden. Verschiedene Anstellungen sollen gesamthaft einen Beschäftigungsgrad von 100
+Prozent in der Regel nicht überschreiten.
 6.1.3 Jobsharing
 Art. 140
-
 Grundsatz
 1 Beim Jobsharing wird eine Funktion bzw. ein Arbeitspensum auf zwei oder mehr Personen aufgeteilt.
 2 Die beteiligten Personen sind für die richtige Aufgabenerfüllung gemeinsam verantwortlich.
@@ -1911,35 +2014,35 @@ Art. 144 [Fassung vom 28. 11. 2007]
 Ferienanspruch
 1 Der Ferienanspruch beträgt für Mitarbeiterinnen und Mitarbeiter in den Gehaltsklassen 1 bis 18 pro
 
-Kalenderjahr:
+Kalenderjahr: [Fassung vom 17. 10. 2012]
 a
 
-23 Arbeitstage bis und mit dem Kalenderjahr, in dem das 49. Altersjahr vollendet wird,
+25 Arbeitstage bis und mit dem Kalenderjahr, in dem das 49. Altersjahr vollendet wird,
 
 b
 
-27 Arbeitstage vom Beginn des Kalenderjahrs an, in dem das 50. Altersjahr vollendet wird, sowie
-bis und mit dem Kalenderjahr, in dem das 20. Altersjahr vollendet wird,
+28 Arbeitstage ab Beginn des Kalenderjahrs, in dem das 50. Altersjahr vollendet wird, sowie bis
+und mit dem Kalenderjahr, in dem das 20. Altersjahr vollendet wird,
 
 c
 
-32 Arbeitstage vom Beginn des Kalenderjahrs an, in dem das 60. Altersjahr vollendet wird.
+33 Arbeitstage ab Beginn des Kalenderjahrs, in dem das 60. Altersjahr vollendet wird.
 
 2 Der Ferienanspruch beträgt für Mitarbeiterinnen und Mitarbeiter in den Gehaltsklassen 19 bis 30 pro
 
-Kalenderjahr:
+Kalenderjahr: [Fassung vom 17. 10. 2012]
 a
 
-23 Arbeitstage bis und mit dem Kalenderjahr, in dem das 44. Altersjahr vollendet wird,
+25 Arbeitstage bis und mit dem Kalenderjahr, in dem das 44. Altersjahr vollendet wird,
 
 b
 
-27 Arbeitstage vom Beginn des Kalenderjahrs an, in dem das 45. Altersjahr vollendet wird, sowie
-bis und mit dem Kalenderjahr, in dem das 20. Altersjahr vollendet wird,
+28 Arbeitstage ab Beginn des Kalenderjahrs, in dem das 45. Altersjahr vollendet wird, sowie bis
+und mit dem Kalenderjahr, in dem das 20. Altersjahr vollendet wird,
 
 c
 
-32 Arbeitstage vom Beginn des Kalenderjahrs an, in dem das 55. Altersjahr vollendet wird.
+33 Arbeitstage ab Beginn des Kalenderjahrs, in dem das 55. Altersjahr vollendet wird.
 
 3 Lernende haben einen Ferienanspruch von 32 Arbeitstagen.
 4 Mitarbeiterinnen und Mitarbeiter, die nicht während des ganzen Kalenderjahrs im Kantonsdienst stehen,
@@ -1950,7 +2053,6 @@ Teilzeitbeschäftigte
 Der Ferienanspruch der teilzeitlich tätigen Mitarbeiterinnen und Mitarbeiter besteht im gleichen Umfang
 wie für das übrige Personal, jedoch dem Beschäftigungsgrad entsprechend.
 Art. 146
-
 Kürzung der Ferien
 1 Sofern die Arbeit in einem Kalenderjahr während mehr als zwei Monaten ausgesetzt wird, ist der
 
@@ -1959,7 +2061,9 @@ in jedem Fall mindestens zur Hälfte erhalten.
 2 Bei Militärdienst, Zivilschutzdienst und Zivildienst wird für die Ermittlung des Umfangs der Ferienkürzung
 
 nach Absatz 1 nur auf die Arbeitsabwesenheit abgestellt, deren Dauer einen Monat übersteigt.
-3 Bezahlter Mutterschaftsurlaub ist für die Kürzung nicht anzurechnen.
+3 Bezahlter Mutterschaftsurlaub, Arbeitsverhinderung wegen eines dienstlich erlittenen Unfalls und
+
+Berufskrankheit sind für die Kürzung nicht anzurechnen. [Fassung vom 17. 10. 2012]
 4 Während der Dauer von unbezahlten Urlauben besteht kein Ferienanspruch.
 5 Werden während einer Teilarbeitsunfähigkeit Ferien bezogen, so sind sie voll anzurechnen.
 
@@ -1974,48 +2078,54 @@ Bei Krankheit oder Unfall während der Ferien gilt die Abwesenheit als Krankheit
 können im Einvernehmen mit der Amtsvorsteherin oder dem Amtsvorsteher um die Dauer dieses Urlaubs
 verlängert oder zu einem späteren Zeitpunkt nachbezogen werden. Es ist ein entsprechendes Arztzeugnis
 einzureichen.
-Art. 149 [Fassung vom 13. 9. 2006]
+Art. 149 [Fassung vom 17. 10. 2012]
 Bezug von freien Tagen
 1 Freie Tage können wahlweise bezogen werden aufgrund von
 
 a
 
-Zeitsaldi im Rahmen der Jahresarbeitszeit oder
+Zeitsaldi im Rahmen der Jahresarbeitszeit,
 
 b
 
-Ferienguthaben.
+Ferienguthaben oder
 
-2 In jedem Kalenderjahr sind freie Tage mindestens im Umfang der Ferientage nach Artikel 144 Absatz 1
+c
 
-Buchstabe a zu beziehen.
-3 ... [Aufgehoben am 15. 10. 2008]
+Langzeitkontoguthaben.
 
-Art. 149a [Eingefügt am 15. 10. 2008]
-Übertragbare Ferientage
-1 Ein am Ende des Kalenderjahrs verbleibendes Ferienguthaben wird im Rahmen von Artikel 160b Absatz
+2 In jedem Kalenderjahr sind mindestens 20 freie Tage zu beziehen.
+3 Von diesen 20 freien Tagen sind in jedem Kalenderjahr mindestens 10 Tage zu Lasten des
 
-1 vorbehältlich Absatz 2 auf das Langzeitkonto (Art. 160a ff.) übertragen.
-2 Soweit der Bezug gemäss Artikel 149 Absatz 2 nicht vollumfänglich erfolgt ist, sind die zu wenig
+Ferienguthabens zu beziehen.
 
-bezogenen freien Tage auf das Ferienguthaben des Folgejahrs zu übertragen. Eine Übertragung dieser
-Tage auf das Langzeitkonto ist nicht zulässig.
+Art. 149a [Fassung vom 17. 10. 2012]
+Übertrag auf das Langzeitkonto
+1 Ein am Ende des Kalenderjahrs verbleibendes Ferienguthaben wird unter Vorbehalt von Artikel 149
+
+Absatz 3 auf das Langzeitkonto gemäss Artikel 160b Absatz 1 übertragen.
+2 Soweit der Bezug gemäss Artikel 149 Absatz 2 nicht vollumfänglich erfolgt ist, verfallen die zu wenig
+
+bezogenen freien Tage zu Lasten des Ferienguthabens per Ende des betreffenden Kalenderjahres
+entschädigungslos.
+Soweit der Bezug gemäss Artikel 149 Absatz 3 nicht vollumfänglich erfolgt ist, verfallen die zu wenig
+bezogenen Ferientage am Ende des betreffenden Kalenderjahres entschädigungslos.
 Art. 150 [Fassung vom 28. 11. 2007]
 Ausgleich des Ferienanspruchs
 1 Ferienguthaben sind bis zum Übertritt in eine andere Organisationseinheit oder bis zur Beendigung des
 
 Arbeitsverhältnisses möglichst auszugleichen.
-2 Sie werden auf der Basis des aktuellen monatlichen Bruttogehalts, ohne Anteil 13. Monatsgehalt und
+2 Sie werden auf der Basis des aktuellen monatlichen Bruttogehalts, inkl. Anteil 13. Monatsgehalt und
 
 ohne allfällige Zulagen, abgegolten, wenn ein Abbau aus dienstlichen Gründen, wegen Krankheit, Unfall
-oder Tod bis zum Übertritt oder bis zur Beendigung des Arbeitsverhältnisses nicht möglich war.
+oder Tod bis zum Übertritt oder bis zur Beendigung des Arbeitsverhältnisses nicht möglich war. [Fassung
+vom 17. 10. 2012]
 3 Beim Übertritt oder bei der Beendigung des Arbeitsverhältnisses zu viel bezogene Ferien werden mit
 
-dem letzten Gehalt auf der Basis des monatlichen Bruttogehalts, ohne Anteil 13. Monatsgehalt und ohne
-allfällige Zulagen, verrechnet.
+dem letzten Gehalt auf der Basis des monatlichen Bruttogehalts, inkl. Anteil 13. Monatsgehalt und ohne
+allfällige Zulagen, verrechnet. [Fassung vom 17. 10. 2012]
 6.3 Arbeitsfreie Tage
 Art. 151
-
 Grundsatz
 1 Samstag und Sonntag sind arbeitsfrei. Arbeitsfrei sind ferner: Neujahrstag, 2. Januar, Karfreitag,
 
@@ -2050,6 +2160,7 @@ Konfessionelle und regionale Feiertage
 
 Regierungsrat eine besondere Regelung treffen.
 Art. 154
+
 Arbeitsausfall aus dienstlichen Gründen
 1 Müssen Räumlichkeiten während der Arbeitszeit geschlossen werden oder kann aus anderen,
 
@@ -2066,18 +2177,23 @@ Begriff
 Als Urlaub gilt jede auf Gesuch hin bewilligte bezahlte oder unbezahlte Dienstabwesenheit.
 Art. 156
 Bezahlter Kurzurlaub
-1 Die Amtsvorsteherinnen oder Amtsvorsteher oder die von ihnen ermächtigten Stellen können bezahlte
+1 Die Amtsvorsteherinnen und Amtsvorsteher oder die von ihnen ermächtigten Stellen bewilligen bezahlte
 
-Kurzurlaube im Einzelfall wie folgt bewilligen:
+Kurzurlaube im Einzelfall wie folgt: [Fassung vom 17. 10. 2012]
 a
 
-bis zu vier Arbeitstagen wegen Krankheit oder Todes einer oder eines nahen
-Familienangehörigen,
+bis zu vier Arbeitstagen wegen plötzlicher und schwerer Erkrankung oder Todes einer oder eines
+nahen Familienangehörigen,
 
 b
 
-bis zu zwei Arbeitstagen wegen Heirat, Geburt eigener Kinder, Adoption oder
-Wohnungswechsels.
+bis zu zwei Arbeitstagen wegen eigener Heirat, Geburt eigener Kinder, Eintragung der
+Partnerschaft gleichgeschlechtlicher Paare, Adoption oder Wohnungswechsels,
+
+c
+
+bis zu einem Arbeitstag wegen obligatorischen Orientierungstages für Wehrpflichtige oder
+Abgabe des persönlichen Materials bei Entlassung aus der Wehrpflicht.
 
 2 Der Regierungsrat kann in besonderen Fällen, insbesondere bei Naturereignissen, einem bestimmten
 
@@ -2086,11 +2202,10 @@ vom 13. 9. 2006]
 3 Bezahlte Kurzurlaube dürfen pro Kalenderjahr für gesamthaft nicht mehr als sechs Arbeitstage nach
 
 Massgabe des Beschäftigungsgrads bewilligt werden. [Entspricht dem bisherigen Absatz 2]
-4 Ohne Anrechnung an die Höchstzahl gemäss Absatz 3 können die Amtsvorsteherinnen und
+4 Ohne Anrechnung an die Höchstzahl gemäss Absatz 3 gewähren die Amtsvorsteherinnen und
 
-Amtsvorsteher oder die ermächtigten Stellen pro Kalenderjahr bezahlten Urlaub wie folgt gewähren:
-[Absatz 4 Fassung vom 15. 10. 2008]
-
+Amtsvorsteher oder die ermächtigten Stellen pro Kalenderjahr bezahlten Urlaub wie folgt [Fassung vom 17.
+10. 2012]:
 a
 
 bis zu zehn Arbeitstagen für Leiterausbildungs- und Fortbildungskurse sowie für die Tätigkeit als
@@ -2130,6 +2245,7 @@ ermächtigten unterstellten Organisationseinheiten zuständig.
 2 Dauert der Urlaub länger als einen Monat und sind Beiträge des Kantons an die Versicherungen zu
 
 leisten, ist die Zustimmung des Personalamts erforderlich.
+
 3 Krankheit oder Unfall während des unbezahlten Urlaubs begründet nicht den Abbruch des Urlaubs und
 
 die Ausrichtung von Krankengehalt.
@@ -2162,7 +2278,6 @@ Art. 160
 Meldung an das Personalamt
 Die Dauer jedes bewilligten unbezahlten Urlaubs sowie die Regelung der Versicherungen während
 desselben sind dem Personalamt umgehend zu melden.
-
 6.5 Langzeitkonti (LZK) [Eingefügt am 13. 9. 2006]
 Art. 160a [Eingefügt am 13. 9. 2006]
 Gegenstand und Zweck
@@ -2174,13 +2289,14 @@ Zeiterfassungssysteme separat durch die Organisationseinheiten geführt.
 
 Monatsgehalt angestellt sind. Mit ihren LZK-Guthaben können sie bezahlten Urlaub in einer der in Artikel
 160c vorgesehenen Formen beziehen.
-Art. 160b [Eingefügt am 13. 9. 2006]
+Art. 160b [Fassung vom 17. 10. 2012]
 Bildung der LZK-Guthaben
-1 Das LZK-Guthaben kann mit nicht bezogenen Ferientagen und allfälligen Treueprämien gebildet
+1 Das LZK-Guthaben wird mit nicht bezogenen Ferientagen und allfälligen Treueprämien gebildet. Der
 
-werden.
-2 Der vorgeschriebene Mindestbezug von freien Tagen gemäss Artikel 149 Absatz 2 bleibt vorbehalten.
+maximal zulässige Saldo beträgt 125 Tage.
+2 Der vorgeschriebene Mindestbezug von freien Tagen und Ferientagen gemäss Artikel 149 Absätze 2
 
+und 3 bleibt vorbehalten.
 Art. 160c [Eingefügt am 13. 9. 2006]
 Bezugsformen der LZK-Guthaben
 1 LZK-Guthaben können im Einvernehmen mit der Amtsvorsteherin oder dem Amtsvorsteher oder der
@@ -2198,10 +2314,21 @@ c
 
 Vorruhestandsurlaub.
 
-2 Der Mindestbezug beträgt in der Regel fünf aufeinanderfolgende Arbeitstage. [Fassung vom 15. 10. 2008]
-3 Sie werden bei Übertritt in eine andere Organisationseinheit, Austritt aus dem Kantonsdienst und
+2 Wird auf Ende eines Kalenderjahrs der zulässige LZK-Saldo gemäss Artikel 160b Absatz 1
 
-Invalidisierung auf der Basis des aktuellen Gehalts in Geld kompensiert.
+überschritten, erfolgt eine Kompensation in Geld im Umfang von mindestens zehn Tagen. [Fassung vom
+
+17. 10. 2012]
+3 LZK-Guthaben werden bei Übertritt in eine andere Organisationseinheit, Austritt aus dem Kantonsdienst,
+
+Vollinvalidisierung oder Tod in Geld kompensiert. Auf Wunsch der betroffenen Person und mit
+Einverständnis der neuen Anstellungsbehörde kann das Zeitguthaben mit der entsprechenden
+Rückstellung auch zur neuen Organisationseinheit transferiert werden. [Fassung vom 17. 10. 2012]
+4 Ein LZK-Saldo wird finanziell auf der Basis des aktuellen monatlichen Bruttogehalts einschliesslich des
+
+Anteils des 13. Monatsgehalts, jedoch ohne allfällige weitere Zulagen abgegolten. [Eingefügt am 17. 10.
+2012]
+
 Art. 160d [Eingefügt am 13. 9. 2006]
 Krankheit und Unfall
 Bei Krankheit oder Unfall während des Bezugs eines LZK-Guthabens ist Artikel 148 sinngemäss
@@ -2209,6 +2336,12 @@ anwendbar.
 Art. 160e [Eingefügt am 13. 9. 2006]
 Versicherung
 Die Versicherungsverhältnisse werden durch den Bezug eines LZK-Guthabens nicht berührt.
+Art. 160f [Eingefügt am 17. 10. 2012]
+Anweisung zum Bezug von LZK-Guthaben
+Mitarbeiterinnen und Mitarbeiter können von ihren Vorgesetzten angewiesen werden, ihre LZK-Guthaben
+aus betrieblichen Gründen angemessen abzubauen. Auf die Bedürfnisse der betroffenen Mitarbeiterin
+oder des Mitarbeiters ist soweit möglich Rücksicht zu nehmen. Die Anweisung hat mit einer
+angemessenen Ankündigungsfrist zu erfolgen.
 7. Mitarbeiterförderung
 7.1 Mitarbeitergespräch
 Art. 161
@@ -2226,10 +2359,11 @@ Instrumentarium
 1 Das Personalamt stellt den Direktionen und der Staatskanzlei ein Instrumentarium für die Vorbereitung
 
 und Durchführung der Mitarbeitergespräche zur Verfügung.
-2 Die Direktionen und die Staatskanzlei können dieses Instrumentarium unter Einhaltung der Vorgaben
+2 Das Instrumentarium des Personalamts ist in seinen Kernpunkten verbindlich. Im Übrigen können es die
 
-nach Artikel 161, 163 und 164 umgestalten und an die spezifischen Bedürfnisse einzelner Bereiche oder
-Funktionen anpassen.
+Direktionen und die Staatskanzlei unter Einhaltung der Vorgaben nach Artikel 161, 163 und 164
+umgestalten und an die spezifischen Bedürfnisse einzelner Bereiche oder Funktionen anpassen. [Fassung
+vom 17. 10. 2012]
 3 Sie informieren das Personalamt schriftlich über die vorgenommenen Anpassungen.
 
 Art. 163
@@ -2241,6 +2375,7 @@ Stellenbeschreibung festgelegten Hauptaufgaben.
 2 Die zusammenfassende, nicht rechnerisch ermittelte Gesamtbeurteilung erfolgt nach folgendem
 
 Beurteilungsschema:
+
 A++
 
 Zielvorgaben oder Leistungserwartungen deutlich
@@ -2295,7 +2430,6 @@ Mitarbeitergesprächs durchgeführt werden.
 7.2.1 Allgemeines
 Art. 167 [Fassung vom 18. 8. 2010]
 Grundsatz
-
 Die Weiterbildung der Mitarbeiterinnen und Mitarbeiter wird nach Massgabe des dienstlichen Interesses
 gefördert und unterstützt.
 Art. 168
@@ -2307,17 +2441,46 @@ Weise nach dem Beschäftigungsgrad.
 
 ein Jahr befristet ist, werden in der Regel keine Leistungen erbracht.
 7.2.2 Interne Weiterbildung
-Art. 169
+Art. 169 [Fassung vom 17. 10. 2012]
 Kurse des Personalamts
-Das Personalamt bietet für Mitarbeiterinnen und Mitarbeiter interne Weiterbildungskurse an.
+
+1 Das Personalamt bietet für Mitarbeiterinnen und Mitarbeiter interne Weiterbildungskurse an.
+2 Anmeldungen zu Weiterbildungsveranstaltungen sind für die Mitarbeiterinnen und Mitarbeiter
+
+verbindlich. Sie erfolgen im Einvernehmen mit der vorgesetzten Stelle.
+3 Bei Abmeldung bzw. Nichtteilnahme einer angemeldeten Mitarbeiterin oder eines angemeldeten
+
+Mitarbeiters stellt das Personalamt der betroffenen Organisationseinheit die folgenden
+Annullierungskosten in Rechnung,
+a
+
+Abmeldung bis vier Wochen vor Kursbeginn: keine Kosten,
+
+b
+
+Abmeldung bis zwei Wochen vor Kursbeginn: 50 Prozent der Kurskosten;
+
+c
+
+Abmeldung weniger als zwei Wochen vor Kursbeginn oder Nichtteilnahme am Kurs: 100 Prozent
+der Kurskosten.
+
+4 Die Organisationseinheiten sind befugt, Annullierungskosten gemäss Absatz 3 den betroffenen
+
+Mitarbeiterinnen und Mitarbeitern in Rechnung zu stellen.
 Art. 170
 Kurse der Direktionen und der Staatskanzlei
 Die Direktionen, die Staatskanzlei, Ämter und Anstalten können fachbezogene Veranstaltungen für
 Teilnehmerinnen und Teilnehmer aus der ganzen Kantonsverwaltung anbieten.
-Art. 171
+Art. 171 [Fassung vom 17. 10. 2012]
 Anrechnung als Arbeitszeit
-Die Teilnahme an internen Weiterbildungsveranstaltungen gilt grundsätzlich als Arbeitszeit und ist in der
-Regel nicht Gegenstand einer Rückerstattungsverpflichtung.
+1 Die Teilnahme an internen Weiterbildungsveranstaltungen gilt grundsätzlich als Arbeitszeit. Bei
+
+Veranstaltungen an Samstagen oder Sonntagen gilt dies nur, wenn die Weiterbildung vom Arbeitgeber
+angeordnet wurde.
+2 Interne Weiterbildungsveranstaltungen bilden in der Regel nicht Gegenstand einer
+
+Rückerstattungsverpflichtung.
 7.2.3 Externe Weiterbildung
 Art. 172
 Grundsatz
@@ -2350,7 +2513,6 @@ Urlaub
 
 dienstlichen Interesses als bezahlt, teilweise bezahlt oder unbezahlt gewährt werden. Die Dauer des
 Urlaubs ist in Arbeitstagen oder in Stunden festzusetzen.
-
 2 Zuständig für die Bewilligung sind:
 
 a
@@ -2367,21 +2529,16 @@ c
 
 ... [Aufgehoben am 13. 9. 2006]
 
-Art. 175a [Eingefügt am 13. 9. 2006]
+Art. 175a [Fassung vom 17. 10. 2012]
 Erfassung der Beiträge an die Aus- und Weiterbildung
-Die Organisationseinheiten erfassen die Beiträge an die Aus- und Weiterbildung individuell pro
-Kalenderjahr wie folgt:
-a
+1 Beiträge an externe Aus- und Weiterbildungen werden über PERSISKA direkt an die Mitarbeiterinnen
 
-Vergütungen, die einer Mitarbeiterin oder einem Mitarbeiter in Geldform ausbezahlt werden, sind
-vollständig und unabhängig von der Betragshöhe zu erfassen.
+und Mitarbeiter ausbezahlt. Die Beiträge werden dem Personalamt bzw. der zuständigen
+Gehaltsverarbeitungsstelle individuell gemäss den massgeblichen steuerrechtlichen Vorgaben gemeldet.
+2 Interne Weiterbildungen gemäss Kursangebot des Personalamts sind von der Meldepflicht gemäss
 
-b
-
-Beiträge, die an Dritte geleistet werden (z. B. Ausbildungsinstitute), sind zu erfassen, wenn sie
-für eine bestimmte Mitarbeiterin oder einen bestimmten Mitarbeiter geleistet werden und in einem
-Jahr pro Einzelereignis 12 000 Franken betragen oder übersteigen.
-
+Absatz 1 ausgenommen. Sie werden von der jeweiligen Organisationseinheit den Rechnungsstellerinnen
+und -stellern direkt bezahlt.
 7.2.4 Rückzahlungspflicht
 Art. 176
 Schriftliche Verpflichtung
@@ -2401,17 +2558,35 @@ Ausfertigung und Einreichung der Verpflichtung
 Die Antrag stellende Organisationseinheit fertigt den Vertrag über die Gewährung eines Beitrags und von
 Urlaub sowie über die Rückerstattungsverpflichtung aus und leitet eine unterzeichnete Kopie an das
 Personalamt weiter.
-Art. 178
+Art. 178 [Fassung vom 17. 10. 2012]
 Entstehen der Rückzahlungspflicht
 1 Die Rückzahlungspflicht entsteht, wenn die betroffene Person die Ausbildung aus privaten Gründen
 
-abbricht oder nach Abschluss der Ausbildung innerhalb einer bestimmten Frist aus dem Kantonsdienst
-austritt.
+abbricht oder während der Ausbildung oder nach deren Abschluss innerhalb einer bestimmten Frist aus
+dem Kantonsdienst austritt.
+2 Artikel 181 bleibt vorbehalten.
+
+Art. 178a [Eingefügt am 17. 10. 2012]
+Abgelöste Rückzahlungsverpflichtungen
+1 Für Rückzahlungsverpflichtungen gegenüber anderen Arbeitgeberinnen und Arbeitgebern, die der
+
+Kanton gemäss Artikel 93 Absatz 4 PG abgelöst hat, entsteht die Rückzahlungspflicht wie folgt:
+a
+
+Wird das Arbeitsverhältnis innerhalb der Probezeit beendet, ist der abgelöste
+Rückzahlungsbetrag vollumfänglich und ohne Freibetrag gemäss Artikel 179 Absatz 1 Buchstabe
+a zurückzubezahlen.
+
+b
+
+Bei Austritt nach Ablauf der Probezeit entsteht die Rückzahlungspflicht sinngemäss nach Artikel
+179 und Artikel 180 Buchstaben b und c.
+
 2 In Härtefällen kann von der Regelung in Absatz 1 abgewichen werden.
 
 Art. 179
 Berechnung des rückzahlungspflichtigen Betrags [Fassung vom 13. 9. 2006]
-1 Zurückzubezahlen ist [Absatz 1 Fassung vom 13. 9. 2006]
+1 Zurückzubezahlen ist
 
 a
 
@@ -2420,13 +2595,14 @@ die Summe aller Beiträge, soweit sie den Freibetrag von 3000 Franken [Fassung v
 
 b
 
-das während des bezahlten Urlaubs ausgerichtete Nettogehalt einschliesslich allfällige Kinderund Betreuungszulagen, soweit der gewährte bezahlte Urlaub zehn Arbeitstage übersteigt.
+das während des bezahlten Urlaubs ausgerichtete Nettogehalt einschliesslich allfällige Familien-,
+Betreuungs- und Funktionszulagen, soweit der gewährte bezahlte Urlaub zehn Arbeitstage
+übersteigt. [Fassung vom 17. 10. 2012]
 
 2 Als massgebendes Nettogehalt gilt das Gehalt, abzüglich AHV/IV/EO/ALV und
 
 Unfallversicherungsbeitrag. Alle anderen Abzüge, insbesondere Pensionskassenabzüge, sind nicht zu
 berücksichtigen.
-
 Art. 180
 Umfang der Rückzahlungspflicht
 Der rückzahlungspflichtige Betrag nach Artikel 179 ist wie folgt zu entrichten: [Fassung vom 15. 10. 2008]
@@ -2474,6 +2650,7 @@ Versicherung durch die Schweizerische Unfallversicherungsanstalt unterliegt.
 
 Zusatzversicherung ab.
 Art. 185 [Fassung vom 15. 10. 2008]
+
 Prämienfinanzierung
 1 Der Kanton übernimmt die ganze Prämie für die Berufsunfallversicherung sowie insgesamt die Hälfte
 
@@ -2489,7 +2666,6 @@ Berechnungsgrundlage
 1 Als massgebendes Gehalt zur Berechnung der vom Personal zu übernehmenden Prämie gilt für die
 
 Nichtberufsunfallversicherung das AHVpflichtige Gehalt, höchstens jedoch der UVG-Höchstlohn.
-
 2 Für die Zusatzversicherung gilt das AHV-pflichtige Gehalt, ungeachtet des UVG-Höchstlohns.
 
 Art. 187
@@ -2531,6 +2707,7 @@ und mit dessen Beendigung zu verlassen.
 
 Erfüllung der dienstlichen Funktion notwendig ist. Ferner wird zusammen mit der Dienstwohnung eine
 Garage, ein Ein- oder Abstellplatz zugewiesen, sofern eine Parkiergelegenheit besteht.
+
 3 Das Amt für Grundstücke und Gebäude bestimmt nach Anhörung der betroffenen Direktion oder der
 
 Staatskanzlei, welche Wohnungen, über die der Kanton verfügt, als Dienstwohnungen gelten.
@@ -2545,7 +2722,6 @@ Dienstwohnungsbenützenden auf der Grundlage eines vollen Beschäftigungsgrads n
 2 Der Wert der Dienstwohnungen wird vom Gehalt in Abzug gebracht.
 
 Art. 194
-
 Änderung des Dienstwohnungswertes
 1 Eine allgemeine Änderung der Dienstwohnungswerte erfolgt periodisch durch die Anpassung des
 
@@ -2585,10 +2761,10 @@ informieren.
 Rückvergütung noch eine Nachzahlung zur Folge.
 9. Bewertungskommission und Betriebskommissionen [Titel Fassung vom 15. 10. 2008]
 9.1 Bewertungskommission [Fassung vom 15. 10. 2008]
-Art. 195 [Fassung vom 15. 10. 2008]
+Art. 195 [Fassung vom 17. 10. 2012]
 Einsetzung
-Die aus Vertretungen der Direktionen, der Staatskanzlei und der Justizleitung [Fassung vom 18. 8. 2010]
-bestehende Bewertungskommission wird vom Regierungsrat eingesetzt.
+Die aus Vertretungen der Direktionen, der Staatskanzlei, der Justizleitung und der Universität bestehende
+Bewertungskommission wird vom Regierungsrat eingesetzt.
 Art. 196 [Fassung vom 15. 10. 2008]
 Aufgaben
 Der Bewertungskommission obliegen die folgenden Aufgaben:
@@ -2623,14 +2799,13 @@ und der Staatskanzlei, wenn es sich um Fragestellungen von grundlegender Bedeutu
 [Die Buchstaben e und f entsprechen den bisherigen Buchstaben c und d]
 
 Art. 197
-
 Gesuch um Neueinreihung
 1 Ist eine Mitarbeiterin oder ein Mitarbeiter der Ansicht, sie oder er sei unter Berücksichtigung der
 
 Anforderungen und der Belastungen nicht in der richtigen Gehaltsklasse eingereiht, kann sie oder er auf
 dem Dienstweg ein begründetes Gesuch [Fassung vom 18. 8. 2010] um Überprüfung der Stelleneinreihung
 an die zuständige Direktion oder an die Staatskanzlei richten.
-2 die Direktion, die Staatskanzlei oder die Justizleitung [Fassung vom 18. 8. 2010] leitet das Gesuch,
+2 Die Direktion, die Staatskanzlei oder die Justizleitung [Fassung vom 18. 8. 2010] leitet das Gesuch,
 
 ergänzt durch ihre Stellungnahme, an die Bewertungskommission [Fassung vom 15. 10. 2008] weiter.
 3 Die Bewertungskommission beurteilt das Neueinreihungsgesuch und teilt das kurz begründete Ergebnis
@@ -2667,6 +2842,7 @@ Erfüllung der dienstlichen Aufgaben beeinträchtigt wird oder das öffentliche 
 Stellung nicht vereinbar ist.
 Art. 201 [Fassung vom 18. 8. 2010]
 Umfang des bezahlten Urlaubs
+
 1 Die Amtsvorsteherinnen und Amtsvorsteher bewilligen die Anzahl Urlaubstage für die Ausübung eines
 
 öffentlichen Amts unter Berücksichtigung der konkreten Verhältnisse im Einzelfall und dem mit dem Amt
@@ -2683,7 +2859,6 @@ Abwesenheit, trifft der Regierungsrat eine Regelung im Einzelfall mittels öffen
 
 Amts bezogenen Entschädigung nach Massgabe der 15 Arbeitstage übersteigenden Abwesenheit
 festzulegen.
-
 10.2 Nebenbeschäftigung
 Art. 203
 Grundsatz
@@ -2757,7 +2932,6 @@ Dienstweg
 Wo nichts anderes bestimmt ist, hat der schriftliche oder elektronische Verkehr zwischen den
 Mitarbeiterinnen und Mitarbeitern, den Ämtern und den Direktionen und der Staatskanzlei auf dem
 Dienstweg zu erfolgen. In Personalfragen können sich die Mitarbeiterinnen und Mitarbeiter direkt an die
-
 Personaldienste der Direktionen, der Staatskanzlei, der selbstständigen Organisationseinheiten und der
 Ämter wenden.
 Art. 208
@@ -2817,6 +2991,7 @@ vorgesetzten Person.
 
 Art. 211
 Schlichtungsverfahren nach Gleichstellungsgesetz
+
 1 Die Anstellungsbehörde [Fassung vom 15. 10. 2008] vertritt den Kanton als Arbeitgeber im
 
 Schlichtungsverfahren nach dem Einführungsgesetz [Fassung vom 18. 8. 2010] vom 16. November 1998
@@ -2892,6 +3067,7 @@ vom 2. 11. 2005]
 bisherigen Absatz 3]
 
 Art. 215
+
 Mutterschaft
 Mitarbeiterinnen, deren Kind am 13. Mai 2005 oder später geboren wird, haben Anspruch auf sechzehn
 Wochen Mutterschaftsurlaub unabhängig von den geleisteten Dienstjahren.
@@ -2964,8 +3140,8 @@ aufgehoben.
 Art. 224
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-1. Verordnung vom 27. Mai 1998 über die Universität (Universitätsverordnung, UniV): [BSG
-436.111.1]
+1. Verordnung vom 27. Mai 1998 über die Universität (Universitätsverordnung, UniV): [Aufgehoben
+durch V vom 12. 9. 2012 über die Universität, BSG 436.111.1]
 
 2. Verordnung vom 22. März 2000 über die Anstellungsverhältnisse des ärztlichen Spitalpersonals:
 [Aufgehoben durch V vom 27. 1. 2010 über die Anstellung der Assistenzärztinnen und Assistenzärzte
@@ -2985,7 +3161,7 @@ Bern, 18. Mai 2005
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
-Anhang I [Fassung vom 18. 8. 2010]
+Anhang I [Fassung vom 17. 10. 2012]
 Einreihung der Stellen in die Gehaltsklassen
 Mit * ergänzte Funktionen werden nach Artikel 34a durch die Bewertungskommission begleitet.
 GK Stellenbezeichnung
@@ -2994,13 +3170,14 @@ GK Stellenbezeichnung
 30 Generalstaatsanwältin oder Generalstaatsanwalt
 30 Ordentliche(r) Professor(in)
 30 Polizeikommandant(in)
+30 Rektor(in) Berner Fachhochschule (BFH)
 30 Vorsteher(in) Finanzkontrolle
 29 Direktor(in) Psychiatriezentrum Münsingen
 29 Direktor(in) Psychiatrische Dienste Biel-Seeland-Berner Jura
 29 Generalstaatsanwältin-Stellvertreterin, Generalstaatsanwalt-Stellvertreter
-29 Rektor(in) Berner Fachhochschule (BFH)
 29 Rektor(in) Pädagogische Hochschule (PH)
 29 Verwaltungsdirektor(in) Universität
+
 29 Vizedirektor(in) Klinik I
 29 Vorsteher(in) Amt für Berner Wirtschaft
 29 Vorsteher(in) Amt für Freiheitsentzug und Betreuung
@@ -3013,7 +3190,6 @@ GK Stellenbezeichnung
 28 Chefarzt, -ärztin
 28 Gerichtspräsident(in)
 28 hauptamtliche Richterinnen und Richter der Steuerrekurskommission
-
 28 Leiter(in) Recht Direktion Ia
 28 Leiter(in) Ressourcen Direktion I
 28 Projektleiter(in) l
@@ -3025,12 +3201,14 @@ GK Stellenbezeichnung
 28 Vizedirektor(in) Klinik II
 28 Vizestaatsschreiber(in)
 28 Vorsitzende(r) der Schlichtungsbehörde
+28 Vorsteher(in) Alters- und Behindertenamt
 28 Vorsteher(in) Amt für Betriebswirtschaft und Aufsicht
 28 Vorsteher(in) Amt für Bevölkerungsschutz, Sport und Militär
 28 Vorsteher(in) Amt für Gemeinden und Raumordnung
 28 Vorsteher(in) Amt für Hochschulen
 28 Vorsteher(in) Amt für Informatik und Organisation
 28 Vorsteher(in) Amt für Kindergarten, Volksschule und Beratung
+28 Vorsteher(in) Amt für Kultur
 28 Vorsteher(in) Amt für Landwirtschaft und Natur
 28 Vorsteher(in) Amt für Migration und Personenstand
 28 Vorsteher(in) Amt für öffentlichen Verkehr
@@ -3042,6 +3220,7 @@ GK Stellenbezeichnung
 28 Vorsteher(in) Kantonsapothekeramt
 28 Vorsteher(in) Mittelschul- und Berufsbildungsamt
 28 Vorsteher(in) Sozialamt
+
 28 Vorsteher(in) Spitalamt
 28 Vorsteher(in) Strassenverkehrs- und Schifffahrtsamt
 27 Abteilungsleiter(in) Klinik
@@ -3055,17 +3234,15 @@ GK Stellenbezeichnung
 27 Generalsekretär(in) Ober-/Verwaltungsgericht
 27 Generalsekretär(in) Staatskanzlei
 27 Institutsleiter(in) I PH
-
 27 Leiter(in) Recht Direktion I
 27 Leiter(in) Ressourcen Direktion II
+27 Präsident(in) KESB
 27 Projektleiter(in) lI
 27 Ratssekretär(in)
 27 Staatsarchivar(in)
 27 Stv. Generalsekretär(in) II
 27 Ausserordentliche(r) Professor(in)
-27 Vorsteher(in) Alters- und Behindertenamt
 27 Vorsteher(in) Amt für Kommunikation [Fassung vom 2. 7. 2008]
-27 Vorsteher(in) Amt für Kultur
 27 Vorsteher(in) Amt für zentrale Dienste der Erziehungsdirektion
 27 Vorsteher(in) Amt für Umweltkoordination und Energie [Fassung vom 26. 10. 2005]
 27 Vorsteher(in) Amt für Geoinformationen
@@ -3081,9 +3258,11 @@ GK Stellenbezeichnung
 26 Leiter(in) Recht Direktion II
 26 Projektleiter(in) lII
 26 Vorsteher(in) Kantonale Sprachheilschule
+26 Vorsteher(in) regionales Betreibungs- und Konkursamt
 25 Abteilungsvorsteher(in) II
 25 Abteilungsvorsteher(in) II Polizei
 25 Bau-Projektmanager(in) l
+
 25 Direktor(in) Anstalt III
 25 Dozent(in) I
 25 Fachbereichsleiter(in) Inforama I
@@ -3097,8 +3276,7 @@ GK Stellenbezeichnung
 25 Naturschutzinspektor(in)
 25 Oberarzt, -ärztin I
 25 Projektleiter(in) lV
-25 Vorsteher(in) regionales Betreibungs- und Konkursamt I
-
+25 Stellvertreter(in) Regierungsstatthalter(in)
 25 Vorsteher(in) Schulheim
 24 Abteilungsvorsteher(in) III
 24 Abteilungsvorsteher(in) III Information Polizei
@@ -3108,6 +3286,7 @@ GK Stellenbezeichnung
 24 Dozent(in) II
 24 Fachbereichsleiter(in) Inforama II
 24 Fachspezialist(in) ll
+24 Gefängnisleiter(in) I
 24 HR-Leiter(in) II
 24 Leitende(r) Psychologe, Psychologin I
 24 Leitende(r) Revisor(in)
@@ -3120,19 +3299,20 @@ GK Stellenbezeichnung
 24 Schulinspektor(in)
 24 Spitalfacharzt, -ärztin
 24 Vorsteher(in) Kantonale Fachstelle für die Gleichstellung von Frauen und Männern
-24 Vorsteher(in) regionales Betreibungs- und Konkursamt II
 23 Abteilungsvorsteher(in) IV
 23 Abteilungsvorsteher(in) IV Polizei
 23 Abteilungsvorsteher(in) IV Spezialfahndung Polizei
 23 Architekt(in) I / Ingenieur(in) I
 23 Bereichsleiter I Anstalt
 23 Bereichsleiter(in) Fischerei I
+
 23 Bereichsleiter(in) Forstwirtschaft
 23 Bereichsleiter(in) Jagd
 23 Bereichsleiter(in) Naturschutz I
 23 Betreibungs- und Konkursbeamte, -beamtin I
 23 Dozent(in) III
 23 Fachbereichsleiter(in) Inforama III
+23 Gefängnisleiter(in) Il
 23 Gerichtsschreiber(in)
 23 Grundbuchverwalter(in)
 23 HR-Leiter(in) III
@@ -3141,7 +3321,6 @@ GK Stellenbezeichnung
 23 Leitende(r) Psychologe, Psychologin II
 23 Leitende(r) Sozialpädagoge, -pädagogin I
 23 Leiter(in) Pflegedienst II
-
 23 Leiter(in) Verkehrsprüfzentrum lI
 23 Oberförster(in)
 23 Pfarrer(in)
@@ -3164,10 +3343,12 @@ GK Stellenbezeichnung
 22 Direktions-/Bereichsrevisor(in) l
 22 Dozent(in) IV
 22 Fachsteuerexperten-Gruppenchef, -chefin
+22 Gefängnisleiter(in) Ill
 22 HR-Fachspezialist(in) l
 22 Informatiker(in) lI
 22 Lehrer(in) / Berater(in) Inforama l
 22 Leiter(in) Personaldienst l
+
 22 Leiter(in) Finanzen IV
 22 Leiter(in) Fischereiwirtschaft
 22 Oberassistent(in)
@@ -3184,7 +3365,6 @@ GK Stellenbezeichnung
 21 Assistenzarzt, -ärztin I
 21 Bereichsleiter III Anstalt
 21 Betreibungs- und Konkursbeamte, -beamtin III
-
 21 Controller(in) II
 21 Dienstchef(in) I Fahndung Polizei
 21 Dienstchef(in) I Stationierte / Mobile Polizei
@@ -3210,6 +3390,7 @@ GK Stellenbezeichnung
 20 Architekt(in) III / Ingenieur(in) III
 20 Assistent(in) I
 20 Assistenzarzt, -ärztin II
+
 20 Chef(in) Administration Polizei
 20 Dienstchef(in) Aus- und Weiterbildung Polizei
 20 Dienstchef(in) I
@@ -3226,7 +3407,6 @@ GK Stellenbezeichnung
 20 HR-Fachspezialist(in) lII
 20 Informatiker(in) lV
 20 Lehrer(in) / Berater(in) Inforama lII
-
 20 Leiter(in) Rechnungswesen l
 20 Leitende(r) Sozialpädagoge, -pädagogin II
 20 Leiter(in) geschützte Werkstätten I
@@ -3252,6 +3432,7 @@ GK Stellenbezeichnung
 19 Gruppenchef(in) Fahndung Polizei
 19 Höhere(r) Sachbearbeiter(in) II
 19 Informatiker(in) V
+
 19 Lehrer(in) / Berater(in) Inforama lV
 19 Leiter(in) geschützte Werkstätten II
 19 Leiter(in) Hotellerie II
@@ -3269,12 +3450,12 @@ GK Stellenbezeichnung
 19 Übersetzer(in)-Terminologe / -Terminologin II
 19 Verwalter(in) Schule III
 19 Wissenschaftliche(r) Mitarbeiter(in) BFH V
-
 18 Assistent(in) I BFH
 18 Assistent(in) III
 18 Assistenzarzt, -ärztin IV
 18 Betriebsleiter(in) Landwirtschaft I
 18 Dienstchef(in) III
+18 Dienstchef(in) III Anstalt
 18 Dienstchef(in) IV Stationierte / Mobile Polizei
 18 Dienstchef(in) Technik Polizei
 18 Dienstchef(in) Verkehr Polizei
@@ -3294,6 +3475,7 @@ GK Stellenbezeichnung
 18 Leiter(in) Physiotherapie
 18 Leiter(in) Teilbereich Hotellerie I
 18 Leiter(in) von Teilbereichen Schulverwaltung
+
 18 Milchwirtschaftliche(r) Inspektor(in)
 18 Mitarbeiter(in) I Fahndung Polizei
 18 Personalfachmann,-frau l
@@ -3312,7 +3494,7 @@ GK Stellenbezeichnung
 17 Betriebsleiter(in) Landwirtschaft II
 17 Buchhalter(in) l
 17 Dienstchef(in) IV
-
+17 Dienstchef(in) IV Anstalt
 17 Dienstchef(in) V Polizei
 17 Dienstchef(in) V Stationierte / Mobile Polizei
 17 Dipl. Gesundheitsschwester, -pfleger DN II
@@ -3330,11 +3512,13 @@ GK Stellenbezeichnung
 17 Küchenchef(in) I
 17 Laborleiter(in) IIa
 17 Lehrer(in) / Berater(in) Inforama Vl
+17 Leiter(in) Arbeit und Beschäftigung
 17 Leiter(in) Teilbereich Hotellerie II
 17 Mitarbeiter(in) II Fahndung Polizei
 17 Mitarbeiter(in) Regionale Einsatzzentrale Polizei
 17 Mitarbeiter(in) Unfalldienst Polizei
 17 Musiktherapeut(in)
+
 17 Naturschutzaufseher(in) I
 17 Personalfachmann, -frau II
 17 Physiotherapeut(in) I
@@ -3351,29 +3535,32 @@ GK Stellenbezeichnung
 17 Werkstattleiter(in) II
 17 Wildhüter(in) I
 16 Assistent(in) II BFH
+16 Betreuer(in) Ia
 16 Betreuer(in) Gruppenleiter(in)
 16 Bibliotheksleiter(in) I
 16 Buchhalter(in) II
-
 16 Chefpräparator(in)
 16 Dienstchef(in) V
 16 Dipl. Krankenschwester, -pfleger DN II, Gruppenleiter(in)
 16 Ergotherapeut(in) II
+16 Fachspezialist(in) I+D
 16 Fischereiaufseher(in) II
 16 Gruppenchef(in) Stationierte / Mobile Polizei
 16 Informatiker(in) VIII
 16 Küchenchef(in) II
 16 Laborleiter(in) II
 16 Lehrer(in) / Berater(in) Inforama VII
-16 Leitende(r) Radiologieassistent(in)
+16 Leitender Fachmann, Leitende Fachfrau für med.-technische Radiologie
 16 Leiter(in) Hotellerie III
 16 Leiter(in) Teilbereich Hotellerie III
 16 Maître socioprofessionnel
 16 Meister(in) I
+16 Mitarbeiter(in) Arbeit und Beschäftigung I
 16 Mitarbeiter(in) I Polizei mit besonderen Aufgaben
 16 Mitarbeiter(in) I Verkehr Polizei
 16 Naturschutzaufseher(in) II
 16 Personalfachmann, -frau III
+
 16 Physiotherapeut(in) II
 16 Sachbearbeiter(in) Ia
 16 Sachbearbeiter(in) Tax. Gruppenchef, -chefin II
@@ -3396,11 +3583,11 @@ GK Stellenbezeichnung
 15 Informatiker(in) IX
 15 Krippenleiter(in) I
 15 Küchenchef(in) III
-
 15 Laborant(in) Ia
 15 Leitende(r) Zahntechniker(in)
 15 Leiter(in) Schulsekretariat
 15 Meister(in) II
+15 Mitarbeiter(in) Arbeit und Beschäftigung Il
 15 Mitarbeiter(in) II Polizei mit besonderen Aufgaben
 15 Mitarbeiter(in) II Verkehr Polizei
 15 Mitarbeiter(in) Stationierte / Mobile Polizei
@@ -3416,11 +3603,13 @@ GK Stellenbezeichnung
 15 Verkehrsexperte, -expertin lV
 15 Werkführer(in) Landwirtschaft I
 14 Aktivierungstherapeut(in) I
+
 14 Betreuer(in) II
 14 Bibliotheksleiter(in) II
 14 Dipl. Krankenschwester, -pfleger DN I
 14 Dipl. Krankenschwester, -pfleger ohne Registrierung SRK
 14 EEG-Assistent(in) I
+14 Fachmann, -frau für med.-technische Radiologie l
 14 Forstwart(in)
 14 Gruppenchef(in) II
 14 Hausdienstleiter(in) I
@@ -3434,12 +3623,10 @@ GK Stellenbezeichnung
 14 Mitarbeiter(in) Rechnungswesen l
 14 Personalassistent(in) lI
 14 Pfleger(in) FA SRK I
-14 Radiologieassistent(in) I
 14 Sachbearbeiter(in) Ic
 14 Sachbearbeiter(in) Taxation II
 14 Sekretariatsleiter(in) II
 14 Spezialhandwerker(in) I
-
 14 Spezialhandwerker(in) Strassenunterhalt I
 14 Techniker(in) II
 14 Verkehrsexperte, -expertin V
@@ -3449,6 +3636,7 @@ GK Stellenbezeichnung
 13 Betreuer(in) III
 13 Bibliothekar(in)
 13 EEG-Assistent(in) II
+13 Fachmann, -frau für med.-technische Radiologie ll
 13 Gruppenchef(in) III
 13 Hausdienstleiter(in) II
 13 Laborant(in) II
@@ -3458,9 +3646,9 @@ GK Stellenbezeichnung
 13 Miterzieher(in) I
 13 Personalassistent(in) lII
 13 Pfleger(in) FA SRK II
+
 13 Pharma-Assistent(in) I
 13 Präparator(in)
-13 Radiologie-Assistent(in) II
 13 Sachbearbeiter(in) Id
 13 Sekretariatsleiter(in) III
 13 Spezialhandwerker(in) II
@@ -3477,12 +3665,10 @@ GK Stellenbezeichnung
 12 Hilfstherapeut(in)
 12 Laborant(in) III
 12 Landwirtschaftliche(r) Berufsmitarbeiter(in) I
+12 Leitende(r) Dentalassistent(in)
 12 Leitende(r) Telefonist(in) I
-12 Leitende(r) Zahnmedizinische(r) Assistent(in)
 12 Medizinische(r) Praxisassistent(in) I
-12 Mitarbeiter(in) Sicherheitsdienst II
 12 Miterzieher(in) II
-
 12 Sachbearbeiter(in) Ie
 12 Sachbearbeiter(in) Schulsekretariat
 12 Sachbearbeiter(in) Taxation III
@@ -3495,6 +3681,7 @@ GK Stellenbezeichnung
 12 Zeichner(in)
 11 Berufsarbeiter(in) Hotellerie III
 11 Berufsarbeiter(in) II
+11 Dentalassistent(in) l
 11 Fahrzeugexperte, -expertin
 11 Kleinkindererzieher(in)
 11 Leitende(r) Telefonist(in) II
@@ -3502,19 +3689,18 @@ GK Stellenbezeichnung
 11 Miterzieher(in) III
 11 Pharma-Assistent(in) II
 11 Sachbearbeiter(in) IIa
+
 11 Sekretär(in) II
 11 Strassenmeister(in) II
 11 Technische(r) Sachbearbeiter(in) IV
 11 Tiermedizinische(r) Assistent(in)
-11 Zahnmedizinische(r) Assistent(in)
 10 Berufsarbeiter(in) III
 10 Bibliotheksangestellte(r)
-10 Mitarbeiter(in) Sicherheitsdienst III
+10 Dentalassistent(in) ll
 10 Sachbearbeiter(in) IIb
 10 Sekretär(in) III
 10 Technische(r) Sachbearbeiter(in) V
 10 Tierpfleger(in) I
-10 Zahnmedizinische(r) Assistent(in) II
 9
 
 Handwerkliche(r) Mitarbeiter(in) IIa
@@ -3695,12 +3881,12 @@ Gehaltsstufen ausserhalb der folgenden Bandbreite liegen:
 Alter des Mitarbeiters, der
 Mitarbeiterin
 
-bis 20
-
 Gehaltsstufe
 von
 
 bis
+
+bis 20
 
 -12
 
@@ -4267,11 +4453,11 @@ bis 20
 40
 
 Anhang V
-
 18.5.2005 V
 BAG 05–42, in Kraft am 1. 7. 2005
 Änderungen
 2.11.2005 V
+
 BAG 05–132, in Kraft am 1. 7. 2005
 26.10.2005 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 05–129 (II.), in
@@ -4318,13 +4504,32 @@ Kraft am 1. 1. 2009
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 09–46 (II.), in Kraft am 1. 7. 2009
 12.5.2010 V
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 10–41 (II.), in Kraft am 1. 8. 2010
-
 18.8.2010 V
 BAG 10–65, in Kraft am 1. 1. 2011
 23.3.2011 V
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 11–33 (II.), in Kraft am 1. 6. 2011
 19.10.2011 V
+
 über das Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarr- und Hilfspfarrstellen, BAG 11–114 (Art.
 12), in Kraft am 1. 1. 2012
 26.10.2011 V
 BAG 11–129, in Kraft am 1. 1. 2012
+17.10.2012 V
+BAG 12–93, in Kraft am 1. 1. 2013 bzw. 1. 1. 2012
+Übergangsbestimmungen
+1. Die auf den Langzeitkonti 125 Tage übersteigenden Zeitguthaben sind innert drei Jahren durch
+Kompensation abzubauen oder finanziell abzugelten. Dasselbe gilt für die
+Jahresarbeitszeitguthaben, die am 1. Januar 2013 100 Stunden überschreiten. Die
+Kompensation wird mit der oder dem Vorgesetzten einvernehmlich geplant und erfordert deren
+bzw. dessen Zustimmung. Massgebend sind dabei auch die dienstlichen Bedürfnisse. Eine
+finanzielle Abgeltung kann auf Wunsch gestaffelt erfolgen. Ziffer 2 bleibt vorbehalten.
+2. Überdies können in einer Einmalaktion die per 1. Januar 2013 bestehenden LZK-Guthaben bis
+zu 125 Tagen auf Gesuch der Betroffenen innert drei Jahren ebenfalls finanziell bis zu einem
+Mindestsaldo von 25 Tagen abgegolten werden. Die finanzielle Abgeltung kann auf Wunsch
+gestaffelt erfolgen.
+3. Das Personalamt regelt die einheitliche administrative Abwicklung mit Weisung.
+Inkrafttreten
+1. Diese Änderung tritt unter Vorbehalt von Ziffer 2 am 1. Januar 2013 in Kraft.
+2. Die Änderung in Anhang I betreffend Rektor(in) Berner Fachhochschule (BFH), Vorsteher(in)
+Alters- und Behindertenamt, Vorsteher(in) Amt für Kultur und Fachspezialist(in) I+D tritt
+rückwirkend auf den 1. Januar 2012 in Kraft.
