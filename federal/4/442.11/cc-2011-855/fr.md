@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/855"
 title: "Ordonnance du 23 novembre 2011 sur l'encouragement de la culture (OLEC)"
 short: "OLEC"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-855-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-855-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’encouragement de la culture
 442.11
 
 (OEC)
-du 23 novembre 2011 (Etat le 1er janvier 2012)
+du 23 novembre 2011 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 46 de la loi du 11 décembre 2009 sur l’encouragement de la culture (LEC)1,
@@ -25,8 +25,7 @@ arrête:
 Section 1
 
 Coordination et collaboration
-
-(Art. 5 LEC)
+(art. 5 LEC)
 
 Art. 1
 La collaboration entre la Confédération et les cantons, les villes et les communes a
@@ -35,18 +34,65 @@ collectivités en règle les modalités. Les milieux intéressés, notamment les
 culturels non étatiques, sont associés au dialogue culturel sous une forme appropriée.
 
 Section 2
+
+Accès aux projets2
+(art. 7 LEC)
+
 Art. 2
 
-Encouragement de la culture
-Accès aux projets
-(Art. 7 LEC)
+...3
 
 Seuls bénéficient d’un soutien les projets qui ne subordonnent pas l’accès du public
 à l’appartenance à un groupe d’intérêts particulier.
+
+RO 2011 6143
+1
+RS 442.1
+2
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6079).
+3
+Abrogé par le ch. I de l’O du 7 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6079).
+
+1
+
+442.11
+
+Section 2a
+Art. 2a5
+
+Encouragement de la culture
+
+Mesures d’encouragement et de soutien4
+Sécurité sociale des acteurs culturels
+(art. 9 LEC)
+
+1 L’art. 9 LEC est applicable aux acteurs culturels assurés à l’assurance-vieillesse,
+
+survivants et invalidité fédérale (AVS).
+2 Les mesures visées à l’art. 9 LEC sont du ressort de l’Office fédéral de la culture
+
+(OFC) et de la fondation Pro Helvetia.
+3 La part de l’aide financière visée à l’art. 9, al. 1, LEC équivaut à 12 % des activités
+
+subventionnées. Les frais et autres dépenses n’entrent pas dans ce calcul. Si les frais
+et autres dépenses ne peuvent être établis qu’au prix d’un effort disproportionné, un
+forfait de 20 % est déduit des activités subventionnées. Les montants inférieurs à
+50 francs ne sont pas versés.
+4 Lors du dépôt de sa demande ou au plus tard 60 jours après réception de la notifi-
+
+cation de la décision positive, le requérant remet à la Confédération et à Pro Helvetia
+les informations requises pour l’exécution du versement de la part de l’aide financière dévolue à l’assurance. Aucun versement n’est effectué avant la remise de ces
+informations.
+5 Si ces informations ne parviennent pas à l’OFC dans les cinq ans suivant la notifi-
+
+cation de la décision positive, la part de l’aide financière est versée au fonds social
+de l’association Suisseculture Sociale. Les autres droits à des aides financières de
+l’OFC s’éteignent.
 Art. 3
 
 Mesures de sauvegarde du patrimoine culturel
-(Art. 10 LEC)
+(art. 10 LEC)
 
 1 Par
 
@@ -62,20 +108,24 @@ collection des prestations de tiers destinées à sauvegarder des biens culturel
 
 courante d’un musée, d’une collection ou d’un réseau de tiers.
 
-RO 2011 6143
-1
-RS 442.1
+4
+5
 
-1
+2
+
+Introduite par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6079).
+Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6079).
 
 442.11
 
-Encouragement de la culture
+Ordonnance
 
 Art. 4
 
 Promotion de la relève
-(Art. 11 LEC)
+(art. 11 LEC)
 
 Par relève, on entend les personnes de moins de 35 ans:
 a.
@@ -92,7 +142,7 @@ une formation professionnelle dans une autre discipline artistique, ont présent
 Art. 5
 
 Prix, distinctions et acquisitions
-(Art. 13 LEC)
+(art. 13 LEC)
 
 1 Les prix et les distinctions récompensent des réalisations culturelles achevées.
 2 Les prix sont attribués sur la base d’un concours. Ils sont alloués sous forme pécu-
@@ -107,7 +157,7 @@ Collection d’art de la Confédération et sont confiés à ses soins.
 Art. 6
 
 Soutien d’organisations culturelles
-(Art. 14 LEC)
+(art. 14 LEC)
 
 1 Peuvent bénéficier d’un soutien les organisations d’acteurs culturels professionnels
 
@@ -128,17 +178,17 @@ association faîtière d’organisations culturelles et à un membre de cette as
 Art. 7
 
 Manifestations culturelles et projets
-(Art. 16 LEC)
+(art. 16 LEC)
 
 1 Sont réputées ponctuelles les manifestations uniques dans leur conception.
 2 Les fêtes de culture populaire s’adressant à un large public sont aussi réputées
 
 ponctuelles.
-2
+3
 
 442.11
 
-Ordonnance
+Encouragement de la culture
 
 3 Un projet est réputé particulièrement novateur s’il comporte des éléments essen-
 
@@ -147,7 +197,7 @@ culturelle ou d’échanges culturels.
 Art. 8
 
 Encouragement de la médiation artistique
-(Art. 19 LEC)
+(art. 19 LEC)
 
 Par médiation artistique, on entend toute mesure visant à inciter le public à une
 réflexion autonome sur les arts et à le rapprocher ainsi d’œuvres et de productions
@@ -155,7 +205,7 @@ artistiques.
 Art. 9
 
 Création artistique
-(Art. 20 LEC)
+(art. 20 LEC)
 
 1 Les contributions à la création d’œuvres permettent la réalisation d’œuvres d’art.
 2 Les contributions à des projets encouragent la représentation, la diffusion ou la
@@ -177,9 +227,9 @@ Commission fédérale d’art et Commission fédérale du design
 
 Commission fédérale d’art (CFA) est responsable des acquisitions et de
 l’attribution des prix et des distinctions dans le domaine des arts visuels. Elle
-conseille l’Office fédéral de la culture (OFC) pour toutes les mesures d’encouragement dans les domaines de l’art contemporain et de l’architecture, ainsi que
-l’Office fédéral des constructions et de la logistique pour ce qui concerne l’art dans
-la construction.
+conseille l’OFC pour toutes les mesures d’encouragement dans les domaines de l’art
+contemporain et de l’architecture, ainsi que l’Office fédéral des constructions et de
+la logistique pour ce qui concerne l’art dans la construction.6
 
 2 La Commission fédérale du design (CFD) est responsable des acquisitions et de
 
@@ -187,22 +237,26 @@ l’attribution des prix et des distinctions dans le domaine du design.
 3 La CFA et la CFD sont des commissions extraparlementaires au sens de l’art. 8a,
 
 al. 2, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et
-de l’administration2.
+de l’administration7.
 4 Le Conseil fédéral nomme les présidents de la CFA et de la CFD, ainsi que les
 autres membres de ces deux commissions.
 5 La durée du mandat des membres de la CFA et de la CFD est limitée à huit ans.
 6 La CFA et la CFD s’organisent elles-mêmes.
 
-2
+6
+7
 
+4
+
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6079).
 RS 172.010.1
 
-3
-
 442.11
-Art. 11
 
-Encouragement de la culture
+Ordonnance
+
+Art. 11
 
 Jurys de littérature, de danse, de théâtre et de musique
 
@@ -211,7 +265,7 @@ Jurys de littérature, de danse, de théâtre et de musique
 discipline chargés d’attribuer les prix et les distinctions dans les domaines de la
 littérature, de la danse, du théâtre et de la musique; ces jurys ont le statut d’organes
 consultatifs au sens de l’art. 57 de la loi du 21 mars 1997 sur l’organisation du
-gouvernement et de l’administration3.
+gouvernement et de l’administration8.
 2 Le DFI nomme les membres des jurys, ainsi que leur président respectif. Il veille à
 
 une représentation équitable des domaines spécialisés, des sexes et des régions
@@ -236,7 +290,7 @@ tâches particulières.
 3 Les commissions et les jurys peuvent, au cas par cas, faire appel à d’autres experts
 
 avec l’accord de l’OFC.
-4 L’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative4
+4 L’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative9
 
 s’applique par analogie à la récusation des membres des commissions et des jurys
 ainsi que des experts auxquels les commissions et les jurys font appel.
@@ -257,17 +311,17 @@ motiver sa décision.
 4 L’OFC tient le secrétariat des commissions et des jurys. Un représentant de l’OFC
 
 prend part, sans droit de vote, aux séances des commissions et des jurys.
-3
-4
-
-4
+8
+9
 
 RS 172.010
 RS 172.021
 
+5
+
 442.11
 
-Ordonnance
+Encouragement de la culture
 
 5 Le responsable de la Collection d’art de la Confédération participe avec droit de
 
@@ -284,16 +338,16 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-l’ordonnance du 16 mars 2001 sur les bénéfices de frappe5;
+l’ordonnance du 16 mars 2001 sur les bénéfices de frappe10;
 
 2.
 
 l’ordonnance du 29 septembre 1924 sur la protection des beaux-arts par la
-Confédération6;
+Confédération11;
 
 3.
 
-l’ordonnance du 7 décembre 2007 sur l’encouragement du design7.
+l’ordonnance du 7 décembre 2007 sur l’encouragement du design12.
 
 Art. 15
 
@@ -301,18 +355,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-5
+10
+11
+12
+
 6
-7
 
 [RO 2001 1026, 2006 4705 ch. II 106]
 [RS 4 209; RO 1971 1164, 1979 219, 1994 1427, 2006 4705 ch. II 32]
 [RO 2007 7043]
-
-5
-
-442.11
-
-6
-
-Encouragement de la culture

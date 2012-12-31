@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/855"
 title: "Verordnung vom 23. November 2011 über die Förderung der Kultur (Kulturförderungsverordnung, KFV)"
 short: "KFV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-855-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-855-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 442.11
 
 (Kulturförderungsverordnung, KFV)
-vom 23. November 2011 (Stand am 1. Januar 2012)
+vom 23. November 2011 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46 des Kulturförderungsgesetzes vom 11. Dezember 20091
@@ -30,14 +30,59 @@ Art. 1
 Die Zusammenarbeit zwischen dem Bund und den Kantonen, Städten und Gemeinden erfolgt in der Form eines nationalen Kulturdialogs. Die Einzelheiten des Kulturdialogs werden in einer Vereinbarung zwischen diesen Gemeinwesen geregelt. Die
 interessierten Kreise, namentlich nicht staatliche Kulturakteure, werden in geeigneter Form in den Kulturdialog eingebunden.
 
-2. Abschnitt: Kulturförderung
+2. Abschnitt: Öffentlich zugängliche Projekte2
+(Art. 7 KFG)
+
 Art. 2
 
-Öffentlich zugängliche Projekte
-(Art. 7 KFG)
+…3
 
 Es werden nur Projekte unterstützt, die den Zugang des Publikums nicht von der
 Zugehörigkeit zu einer besonderen Interessengruppe abhängig machen.
+
+AS 2011 6143
+1
+SR 442.1
+2
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6079).
+3
+Aufgehoben durch Ziff. I der V vom 7. Nov. 2012, mit Wirkung seit 1. Jan. 2013
+(AS 2012 6079).
+
+1
+
+442.11
+
+Kulturförderung
+
+2a. Abschnitt: Förderungs- und Unterstützungsmassnahmen4
+Art. 2a5
+
+Soziale Sicherheit der Kulturschaffenden
+(Art. 9 KFG)
+
+1 Artikel 9 KFG ist anwendbar auf Kulturschaffende, die bei der eidgenössischen
+
+Alters- und Hinterlassenenversicherung (AHV) versichert sind.
+2 Für die Massnahmen nach Artikel 9 KFG sind das Bundesamt für Kultur (BAK)
+
+und die Stiftung Pro Helvetia zuständig.
+3 Der Anteil der Finanzhilfen nach Artikel 9 Absatz 1 KFG beträgt 12 Prozent der
+
+subventionierten Arbeitsleistungen. Bei der Berechnung werden Spesen und ähnliche Kosten nicht berücksichtigt. Lassen sich Spesen und ähnliche Kosten mit vertretbarem Aufwand nicht feststellen, so gilt für diese ein pauschaler Abzug von
+20 Prozent der Arbeitsleistungen. Anteile unter 50 Franken werden nicht überwiesen.
+4 Die Gesuchstellerinnen und Gesuchsteller teilen dem BAK und der Stiftung Pro
+
+Helvetia bei der Gesuchseinreichung, spätestens aber 60 Tage nach Eröffnung des
+positiven Finanzhilfeentscheides, die zur Überweisung des Anteils der Finanzhilfen
+notwendigen Angaben mit. Bevor diese Angaben vorliegen, wird keine Finanzhilfe
+ausgerichtet.
+5 Erhält das BAK die Angaben nicht innert fünf Jahren nach Eröffnung des Finanz-
+
+hilfeentscheides, so überweist es den Anteil der Finanzhilfen dem Sozialfonds des
+Vereins Suisseculture Sociale. Die übrigen Ansprüche auf Finanzhilfen des BAK
+erlöschen.
 Art. 3
 
 Massnahmen zur Bewahrung des kulturellen Erbes
@@ -53,22 +98,27 @@ durch Dienstleistungen Dritter zur Bewahrung von Kulturgütern entstehen.
 3 Als Betriebskosten gelten alle Aufwendungen für den laufenden Geschäftsbetrieb
 
 eines Museums, einer Sammlung oder eines Netzwerks Dritter.
-AS 2011 6143
-1
-SR 442.1
-
-1
-
-442.11
-
-Kulturförderung
-
 Art. 4
 
 Nachwuchsförderung
 (Art. 11 KFG)
 
 Als Nachwuchs gelten Personen unter 35 Jahren:
+
+4
+5
+
+2
+
+Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6079).
+Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6079).
+
+442.11
+
+Verordnung
+
 a.
 
 die zum Zeitpunkt der Einreichung des Förderungsgesuchs ihre künstlerische Berufsausbildung in der gleichen Kunstsparte nicht seit mehr als fünf
@@ -127,17 +177,15 @@ Kulturelle Anlässe und Projekte
 
 1 Anlässe gelten als einmalig, wenn sie einzigartig in der Konzeption sind.
 2 Als einmalig gelten auch an ein breites Publikum gerichtete Volkskulturfeste.
-
-2
-
-442.11
-
-Verordnung
-
 3 Ein Projekt gilt als besonders innovativ, wenn es in Bezug auf die Kunstvermitt-
 
 lung, das Kulturschaffen oder den Kulturaustausch wesentliche neue oder zukunftweisende Elemente enthält.
+3
+
+442.11
 Art. 8
+
+Kulturförderung
 
 Förderung der Kunstvermittlung
 (Art. 19 KFG)
@@ -165,39 +213,44 @@ Eidgenössische Designkommission
 1 Die Eidgenössische Kunstkommission (EKK) ist zuständig für die Verleihung von
 
 Preisen und Auszeichnungen und für Ankäufe im Bereich der bildenden Kunst. Sie
-berät das Bundesamt für Kultur (BAK) bei allen Fördermassnahmen im Bereich der
-Gegenwartskunst und der Architektur sowie das Bundesamt für Bauten und Logistik
-im Bereich der Kunst am Bau.
+berät das BAK bei allen Fördermassnahmen im Bereich der Gegenwartskunst und
+der Architektur sowie das Bundesamt für Bauten und Logistik im Bereich der Kunst
+am Bau.6
 2 Die Eidgenössische Designkommission (EDnK) ist zuständig für die Verleihung
 
 von Preisen und Auszeichnungen und für Ankäufe im Bereich des Designs.
 3 Die EKK und die EDnK sind ausserparlamentarische Kommissionen im Sinne von
 
 Artikel 8a Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom
-25. November 19982.
+25. November 19987.
 4 Der Bundesrat wählt die Präsidentin oder den Präsidenten und die übrigen Mitglie-
 
 der EKK und der EDnK.
 5 Die Amtszeit der Mitglieder der EKK und der EDnK ist auf acht Jahre beschränkt.
 6 Die EKK und die EDnK organisieren sich selbst.
 
-2
-
-SR 172.010.1
-
-3
-
-442.11
 Art. 11
-
-Kulturförderung
 
 Jurys für Literatur, Tanz, Theater und Musik
 
 1 Das Eidgenössische Departement des Innern (EDI) setzt für die Verleihung von
 
 Preisen und Auszeichnungen in den Bereichen Literatur, Tanz, Theater und Musik
-spartenspezifische Jurys als Beratungsgremien im Sinne von Artikel 57 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19973 ein.
+
+6
+7
+
+4
+
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6079).
+SR 172.010.1
+
+442.11
+
+Verordnung
+
+spartenspezifische Jurys als Beratungsgremien im Sinne von Artikel 57 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19978 ein.
 2 Es bestimmt die Präsidentin oder den Präsidenten und die übrigen Mitglieder der
 
 Jurys. Es sorgt für eine angemessene Vertretung der einzelnen Fachgebiete, der
@@ -225,7 +278,7 @@ Mitgliedern.
 hen.
 4 Für den Ausstand von Kommissions- und Jurymitgliedern sowie von beigezogenen
 
-Fachpersonen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 19684 über das
+Fachpersonen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 19689 über das
 Verwaltungsverfahren sinngemäss.
 Art. 13
 
@@ -245,22 +298,21 @@ chende Entscheide sind zu begründen.
 4 Das BAK führt das Sekretariat der Kommissionen und der Jurys. Eine Vertreterin
 
 oder ein Vertreter des BAK nimmt ohne Stimmrecht an den Sitzungen der Kommissionen und Jurys teil.
+5 Bei Ankäufen nimmt die Leiterin oder der Leiter der Bundeskunstsammlung mit
 
-3
-4
+Stimmrecht an den Sitzungen der Kommissionen teil.
 
-4
+8
+9
 
 SR 172.010
 SR 172.021
 
+5
+
 442.11
 
-Verordnung
-
-5 Bei Ankäufen nimmt die Leiterin oder der Leiter der Bundeskunstsammlung mit
-
-Stimmrecht an den Sitzungen der Kommissionen teil.
+Kulturförderung
 
 4. Abschnitt: Schlussbestimmungen
 Art. 14
@@ -270,15 +322,15 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Prägegewinnverordnung vom 16. März 20015;
+Prägegewinnverordnung vom 16. März 200110;
 
 2.
 
-Verordnung vom 29. September 19246 über die eidgenössische Kunstpflege;
+Verordnung vom 29. September 192411 über die eidgenössische Kunstpflege;
 
 3.
 
-Designförderungsverordnung vom 7. Dezember 20077.
+Designförderungsverordnung vom 7. Dezember 200712.
 
 Art. 15
 
@@ -286,18 +338,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-5
+10
+11
+12
+
 6
-7
 
 [AS 2001 1026, 2006 4705 Ziff. II 106]
 [BS 4 200; AS 1971 1164, 1979 219, 1994 1427, 2006 4705 Ziff. II 32]
 [AS 2007 7043]
-
-5
-
-442.11
-
-6
-
-Kulturförderung
