@@ -4,8 +4,8 @@ sr: "941.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/252"
 title: "Ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de l'énergie et de la puissance électriques"
 lang: "fr"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/252/20061030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-252-20061030-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/252/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-252-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,12 @@ et de la puissance électriques
 
 941.251
 
-du 19 mars 2006 (Etat le 2 mai 2006)
+du 19 mars 2006 (Etat le 1er janvier 2013)
 
-Le Département fédéral de justice et police,
-vu l’art. 9, al. 2, de la loi fédérale du 9 juin 1977 sur la métrologie1,
-vu les art. 5, al. 2, 7, al. 1, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33 de
-l’ordonnance du 15 février 2006 sur les instruments de mesure2 (ordonnance sur
-les instruments de mesure),
-vu l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté
-européenne relatif à la reconnaissance mutuelle en matière d’évaluations
-de la conformité3,
+Le Département fédéral de justice et police (DFJP),
+vu les art. 5, al. 2, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33 de l’ordonnance
+du 15 février 2006 sur les instruments de mesure (ordonnance sur les instruments
+de mesure)1,2
 arrête:
 
 Section 1
@@ -67,27 +63,26 @@ les compteurs d’énergie réactive et les compteurs combinés destinés à
 déterminer la consommation ou la production d’énergie électrique active ou
 réactive dans le réseau de courant alternatif;
 
-RO 2006 1613
-1
-RS 941.20
-2
-RS 941.210
-3
-RS 0.946.526.81
-
-1
-
-941.251
 c.
-
-Commerce
 
 les transformateurs de tension ou de courant avec une tension maximale de
 fonctionnement de 52 kV ainsi que les transformateurs de courant avec une
 intensité de courant maximale de 5 kA, installés à l’entrée des compteurs
 d’électricité placés sur le réseau à tension alternative.
 
+RO 2006 1613
+1
+RS 941.210
+2
+Nouvelle teneur selon le ch. I 15 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+
+1
+
+941.251
 Art. 3
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Définitions
 
@@ -119,8 +114,7 @@ des grandeurs de mesure qui peuvent être mesurées directement par le compteur 
 
 f.
 
-transformateur de courant: un transformateur de mesure à rapport de
-conversion fixe qui transforme l’intensité du courant en une grandeur standardisée;
+transformateur de courant: un transformateur de mesure à rapport de conversion fixe qui transforme l’intensité du courant en une grandeur standardisée;
 
 g.
 
@@ -147,10 +141,6 @@ mesure:
 
 2
 
-Instruments de mesure de l'énergie et de la puissance électriques
-
-941.251
-
 a.
 
 examen de type (module B) complété par la déclaration de conformité au
@@ -162,7 +152,11 @@ b.
 examen de type (module B) complété par la déclaration de conformité au
 type sur la base d’une vérification du produit (module F);
 
+Instruments de mesure de l’énergie et de la puissance électriques
+
 c.
+
+941.251
 
 déclaration de conformité sur la base d’une assurance complète de la qualité
 et d’un contrôle de la conception (module H1).
@@ -214,13 +208,7 @@ Procédures de mise sur le marché
 Les compteurs d’énergie réactive et les compteurs combinés sont soumis à une
 approbation ordinaire et à une vérification initiale selon l’annexe 5 de l’ordonnance
 sur les instruments de mesure.
-
-3
-
-941.251
 Art. 10
-
-Commerce
 
 Procédures de maintien de la stabilité de mesure
 
@@ -229,6 +217,11 @@ vérification ultérieure selon l’annexe 7, ch. 1, de l’ordonnance sur les i
 mesure, effectuée tous les dix ans par un laboratoire de vérification habilité. Pour les
 compteurs à dispositif mesureur électromécanique, le délai de vérification ultérieure
 s’étend à 15 ans.
+3
+
+941.251
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Section 4
 
@@ -269,9 +262,6 @@ Montage, mise en service et entretien des instruments de mesure
 
 L’utilisateur assume la responsabilité précisée à l’art. 21, al. 1, de l’ordonnance sur
 les instruments de mesure, mais aussi celle:
-
-4
-
 a.
 
 de faire respecter les instructions du fabricant pour le montage et la mise en
@@ -283,11 +273,7 @@ b.
 de faire entretenir l’instrument de mesure et de faire réviser périodiquement
 les parties soumises à usure et à vieillissement.
 
-Instruments de mesure de l'énergie et de la puissance électriques
-
 Art. 15
-
-941.251
 
 Groupes de mesure
 
@@ -302,7 +288,13 @@ consommation propre de l’installation de mesure ne doit pas conduire à une in
 
 transformateurs dans de groupes de mesure ne doit pas dépasser 20 % de l’erreur
 maximale tolérée du compteur.
+4
+
+Instruments de mesure de l’énergie et de la puissance électriques
+
 Art. 16
+
+941.251
 
 Transfert des valeurs de mesure, lecture à distance
 
@@ -349,17 +341,11 @@ présente ordonnance peuvent consulter le registre à tout moment.
 4 Les registres doivent être conservés pendant cinq années civiles après l’échéance
 
 de la validité de la dernière vérification.
-5 En cas de désaccord, l’office fédéral décide si les registres répondent aux exigen-
+5 En cas de désaccord, l’office fédéral décide si les registres répondent aux exi-
 
-ces.
-
-5
-
-941.251
+gences.
 
 Section 6
-
-Commerce
 
 Erreurs maximales tolérées lors des contrôles
 
@@ -376,7 +362,12 @@ b.
 pour les compteurs d’énergie réactive et les compteurs combinés, les erreurs
 maximales tolérées indiquées dans l’annexe 2, ch. 3, de la présente ordonnance;
 
+5
+
+941.251
 c.
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 pour les transformateurs de mesure, les erreurs maximales tolérées indiquées
 dans l’annexe 3, ch. 4, de la présente ordonnance.
@@ -389,7 +380,7 @@ Art. 19
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 4 août 1986 sur les appareils mesureurs pour l’énergie et la puissance électriques4 est abrogée.
+L’ordonnance du 4 août 1986 sur les appareils mesureurs pour l’énergie et la puissance électriques3 est abrogée.
 Art. 20
 
 Dispositions transitoires
@@ -414,13 +405,14 @@ Art. 21
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 30 octobre 2006.
-4
+
+3
 
 6
 
 [RO 1986 1496, 1997 2761 ch. II let. f]
 
-Instruments de mesure de l'énergie et de la puissance électriques
+Instruments de mesure de l’énergie et de la puissance électriques
 
 941.251
 Annexe 1
@@ -472,7 +464,10 @@ fn
 
 = fréquence de référence spécifiée;
 
-FP = facteur de puissance;
+FP
+
+= facteur de puissance;
+
 cosφ = cosinus de la différence de phase φ entre I et U.
 
 B
@@ -494,7 +489,7 @@ C
 
 2
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Conditions de fonctionnement nominales
 Le fabricant doit spécifier en particulier les conditions de fonctionnement
@@ -509,42 +504,42 @@ Classe B
 
 Classe C
 
-≤ 0,04 · Itr
-≤ 0,5 · Itr
-≥ 50 · Itr
+ 0,04 · Itr
+ 0,5 · Itr
+ 50 · Itr
 
-≤ 0,04 · Itr
-≤ 0,3 · Itr
-≥ 50 · Itr
+ 0,04 · Itr
+ 0,3 · Itr
+ 50 · Itr
 
 Compteurs sur transformateur de mesure
 Ist
-≤ 0,06 · Itr
-≤ 0,04 · Itr
+ 0,06 · Itr
+ 0,04 · Itr
 Imin
-≤ 0,4 · Itr
-≤ 0,2 · Itr*
+ 0,4 · Itr
+ 0,2 · Itr*
 In
 = 20 · Itr
 = 20 · Itr
 Imax
-≥ 1,2 · In
-≥ 1,2 · In
+ 1,2 · In
+ 1,2 · In
 
-≤ 0,02 · Itr
-≤ 0,2 · Itr
+ 0,02 · Itr
+ 0,2 · Itr
 = 20 · Itr
-≥ 1,2 · In
+ 1,2 · In
 
 Compteurs à branchement direct
 Ist
-≤ 0,05 · Itr
+ 0,05 · Itr
 Imin
-≤ 0,5 · Itr
+ 0,5 · Itr
 Imax
-≥ 50 · Itr
+ 50 · Itr
 
-* La valeur Imin ≤ 0,4 · Itr doit s’appliquer aux compteurs électromécaniques
+* La valeur Imin  0,4 · Itr doit s’appliquer aux compteurs électromécaniques
 de classe B.
 
 Il faut en outre indiquer les plages de tension, de fréquence et de facteur de
@@ -553,10 +548,11 @@ en matière d’erreur maximale tolérée spécifiées dans le tableau 2 de la p
 de l’électricité fournie par des systèmes de distribution publics.
 Les valeurs de tension et de fréquence doivent se situer dans les limites
 suivantes:
-0,9 · Un ≤ U ≤ 1,1 · Un;
-0,98 · fn ≤ f ≤ 1,02 · fn.
+0,9 · Un  U  1,1 · Un;
+0,98 · fn  f  1,02 · fn.
 Le facteur de puissance se situe dans les limites de cosφ = 0,5 (inductif) à
 cosφ = 0,8 (capacitif).
+
 3
 
 Erreurs maximales tolérées (EMT)
@@ -572,11 +568,11 @@ est calculé comme suit:
 
 8
 
-a 2 + b 2 + c 2 + .....
+a 2  b 2  c 2  .....
 
 941.251
 
-Instruments de mesure de l'énergie et de la puissance électriques
+Instruments de mesure de l’énergie et de la puissance électriques
 
 3.2
 
@@ -645,16 +641,15 @@ Itr ≤ I < Imax*
 3 1,3 7
 4 1,7 9 4,5 2
 * Exception: pour les compteurs polyphasés électromécaniques, la plage de courant
-pour la charge monophasée est limitée à 5 · Itr ≤ I ≤ Imax.
+pour la charge monophasée est limitée à 5 · Itr  I  Imax.
 
 Lorsqu’un compteur fonctionne dans plusieurs plages de température, les
 valeurs pertinentes des EMT sont applicables.
+
 4
-
-Effet toléré des perturbations
-
 4.1
 
+Effet toléré des perturbations
 Généralités
 Pour les compteurs d’énergie active, des conditions d’environnement électromagnétique particulières doivent être remplies:
 Les compteurs doivent satisfaire aux conditions d’environnement électromagnétique E2 et aux exigences supplémentaires prévues aux ch. 4.2 et 4.3.
@@ -670,7 +665,7 @@ prédominance des réseaux d’alimentation aériens, les caractéristiques mét
 941.251
 4.2
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Effet des perturbations de longue durée
 Valeurs limites pour les perturbations de longue durée
@@ -710,12 +705,13 @@ Harmoniques dans les circuits de courant*
 
 0,5
 
+Courant continu et harmoniques dans le circuit de 6
+courant*
+
 3
 
 1,5
 
-Courant continu et harmoniques dans le circuit de 6
-courant*
 Salves de transitoires rapides
 
 6
@@ -753,7 +749,7 @@ Dans un délai raisonnable après la perturbation, le compteur:
 recueillies immédiatement avant la perturbation;
 – ne doit pas indiquer de variation de l’énergie enregistrée supérieure à la
 valeur de variation critique.
-La valeur de variation critique exprimée en kWh est: m × Un × Imax × 10-6,
+La valeur de variation critique exprimée en kWh est: m  Un  Imax  10-6,
 où m est le nombre d’éléments de mesure du compteur; Un s’exprime en
 volts et Imax en ampères.
 
@@ -763,7 +759,7 @@ volts et Imax en ampères.
 
 Pour la surintensité de courant, la valeur limite est de 1,5 %.
 
-Instruments de mesure de l'énergie et de la puissance électriques
+Instruments de mesure de l’énergie et de la puissance électriques
 
 941.251
 
@@ -778,13 +774,15 @@ compteur ne doit pas dépasser 10 %.
 
 5.2
 
-L’affichage de l’énergie totale doit comporter un nombre suffisant de chiffres pour que l’indication ne revienne pas à sa valeur initiale lorsque le
+L’affichage de l’énergie totale doit comporter un nombre suffisant de
+chiffres pour que l’indication ne revienne pas à sa valeur initiale lorsque le
 compteur fonctionne pendant 4000 h à pleine charge (I = Imax, U = Un et
 FP = 1), et ne doit pas pouvoir être remis à zéro en cours d’utilisation.
 
 5.3
 
-En cas de coupure de courant dans le circuit, les quantités d’énergie électrique mesurées doivent pouvoir être lues pendant une période d’au moins quatre mois.
+En cas de coupure de courant dans le circuit, les quantités d’énergie électrique mesurées doivent pouvoir être lues pendant une période d’au moins
+quatre mois.
 
 5.4
 
@@ -808,7 +806,7 @@ L’énergie électrique mesurée doit être indiquée en kWh ou en MWh.
 
 941.251
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 2
 (art. 8)
@@ -864,19 +862,17 @@ fn
 
 = fréquence de référence spécifiée;
 
-FP = facteur de puissance;
-sinφ
+FP
 
-sinus de la différence de phase φ entre I et U;
+= facteur de puissance;
 
+sinφ = sinus de la différence de phase φ entre I et U;
 cosφ = cosinus de la différence de phase φ entre I et U.
 
 B
-
-Exigences métrologiques
-
 1
 
+Exigences métrologiques
 Classes d’exactitude
 
 1.1
@@ -895,7 +891,7 @@ mesurer l’énergie électrique active sont les suivantes:
 
 941.251
 
-Instruments de mesure de l'énergie et de la puissance électriques
+Instruments de mesure de l’énergie et de la puissance électriques
 
 1.2
 
@@ -938,21 +934,21 @@ Classes
 
 Compteurs à branchement direct
 Ist
-≤ 0,01 · Ib ≤ 0,005 · Ib
+ 0,01 · Ib  0,005 · Ib
 Imin
-≤ 0,1 · Ib
-≤ 0,1 · Ib
+ 0,1 · Ib
+ 0,1 · Ib
 Itr
 0,2 · Ib
 0,2 · Ib
 Imax
-≥ 4 · Ib
-≥ 4 · Ib
+ 4 · Ib
+ 4 · Ib
 
-≤ 0,004 · Ib
-≤ 0,1 · Ib
+ 0,004 · Ib
+ 0,1 · Ib
 0,2 · Ib
-≥ 4 · Ib
+ 4 · Ib
 
 –
 –
@@ -966,36 +962,35 @@ Imax
 
 Compteurs sur transformateur de mesure
 Ist
-≤ 0,005 · In ≤ 0,003 · In
+ 0,005 · In  0,003 · In
 Imin
-≤ 0,05 · In
-≤ 0,05 · In
+ 0,05 · In  0,05 · In
 Itr
 0,1 · In
 0,1 · In
 Imax
-≥ 1,2 · In
-≥ 1,2 · In
+ 1,2 · In
+ 1,2 · In
 
-≤ 0,002 · In
-≤ 0,05 · In
+ 0,002 · In
+ 0,05 · In
 0,1 · In
-≥ 1,2 · In
+ 1,2 · In
 
-≤ 0,001 · In ≤ 0,001 · In
-≤ 0,02· In ≤ 0,02 · In
+ 0,001 · In  0,001 · In
+ 0,02· In  0,02 · In
 0,1· In
 0,1 · In
-≥ 1,2 · In
-≥ 1,2 · In
+ 1,2 · In
+ 1,2 · In
 
 Il faut en outre indiquer les plages de tension, de fréquence et de facteur de
 puissance à l’intérieur desquelles le compteur doit satisfaire aux exigences
 en matière d’erreur maximale tolérée spécifiées dans le tableau 2.
 Les valeurs de tension et de fréquence doivent se situer dans les limites
 suivantes:
-0,9 · Un ≤ U ≤ 1,1 · Un;
-0,98 · fn ≤ f ≤ 1,02 · fn.
+0,9 · Un  U  1,1 · Un;
+0,98 · fn  f  1,02 · fn.
 Le facteur de puissance se situe dans les limites de cosφ = 0,5 inductif à
 cosφ = 0,8 capacitif (part d’énergie active), et de sinφ = 1 à sinφ = 0,5 inductif (énergie réactive).
 
@@ -1003,7 +998,7 @@ cosφ = 0,8 capacitif (part d’énergie active), et de sinφ = 1 à sinφ = 0,5
 
 941.251
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 3
 
@@ -1020,7 +1015,7 @@ est calculé comme suit:
 
 3.2
 
-a 2 + b 2 + c 2 + .....
+a 2  b 2  c 2  .....
 
 Lorsque le compteur fonctionne à des courants de charge variables, les
 erreurs en % ne doivent pas dépasser les limites indiquées dans le tableau 2.
@@ -1054,7 +1049,7 @@ Classe
 0,2S
 
 Compteur monophasé; compteur polyphasé s’il fonctionne à des charges équilibrées
-Imin ≤ I < Itr
+Imin  I  Itr
 6
 3,5
 2
@@ -1065,7 +1060,7 @@ Imin ≤ I < Itr
 3
 2
 0,8
-Itr ≤ I < Imax
+Itr  I  Imax
 5
 3,5
 2
@@ -1077,7 +1072,7 @@ Itr ≤ I < Imax
 1,8
 0,7
 Compteur polyphasé s’il fonctionne à une charge monophasée
-Itr ≤ I < Imax
+Itr  I  Imax
 6
 4
 2,5
@@ -1091,6 +1086,7 @@ Itr ≤ I < Imax
 
 Lorsqu’un compteur fonctionne dans plusieurs plages de température, les
 valeurs pertinentes des EMT sont applicables.
+
 4
 
 Effets tolérés des perturbations
@@ -1115,7 +1111,7 @@ en MVarh.
 
 14
 
-Instruments de mesure de l'énergie et de la puissance électriques
+Instruments de mesure de l’énergie et de la puissance électriques
 
 941.251
 
@@ -1157,7 +1153,7 @@ Part 23: Static meters for reactive energy (classes 2 and 3).
 
 941.251
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 3
 (art. 11)
@@ -1177,20 +1173,28 @@ désignation du transformateur et d’après laquelle sont déterminées ses con
 Fréquence assignée fn: valeur de la fréquence d’après laquelle sont déterminées les conditions de fonctionnement du transformateur.
 
 B
-
-Exigences métrologiques
-
 1
 
+Exigences métrologiques
 Classes d’exactitude
 
 1.1
 
 Les classes d’exactitude pour les transformateurs de courant sont définies
 comme suit:
-0,5
 
 1.2
+
+Les classes d’exactitude pour les transformateurs de tension sont définies
+comme suit:
+
+0,5
+
+0,5
+
+0,5S
+
+0,2
 
 0,2
 
@@ -1198,17 +1202,9 @@ comme suit:
 
 0,1
 
-Les classes d’exactitude pour les transformateurs de tension sont définies
-comme suit:
-0,5
+0,1
 
 1.3
-
-0,5S
-
-0,2
-
-0,1
 
 Le fabricant doit faire mention de la classe d’exactitude correspondante. Si
 le transformateur comporte plusieurs bobinages soumis à l’obligation de la
@@ -1224,20 +1220,13 @@ Valeurs de sortie standardisées
 Il convient d’utiliser si possible les valeurs de sortie standardisées mentionnées dans les documents normatifs selon le ch. 6. Il s’agit en particulier des
 valeurs mentionnées ci-après:
 
-16
-
-Instruments de mesure de l'énergie et de la puissance électriques
-
 2.2
-
-2.3
-
-3
-
-941.251
 
 Les valeurs nominales standardisées pour les transformateurs de courant
 sont:
+
+16
+
 Courant assigné In:
 
 1A
@@ -1247,6 +1236,14 @@ Fréquence assignée fn:
 50 Hz
 
 5A
+
+Instruments de mesure de l’énergie et de la puissance électriques
+
+2.3
+
+3
+
+941.251
 
 Les valeurs nominales standardisées pour les transformateurs de tension
 sont:
@@ -1300,13 +1297,6 @@ l’IEC énumérées ci-après:
 Transformateurs inductifs de courant
 – IEC 60044-1:1996 +A1:2000 + A2:2002 (E/F)
 Instrument transformers. Part 1: Current transformers
-
-17
-
-941.251
-
-Commerce
-
 Transformateurs inductifs de tension
 – IEC 60044-2:1997 +A1:2000 + A2:2002 (E/F)
 Instrument transformers. Part 2: Inductive voltage transformers
@@ -1314,11 +1304,12 @@ Transformateurs capacitifs de tension
 – IEC 60044-5:2004 (E/F)
 Instrument transformers. Part 5: Capacitive voltage transformers
 
-18
-
-Instruments de mesure de l'énergie et de la puissance électriques
+17
 
 941.251
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
 Annexe 4
 (art. 6, al. 2)
 
@@ -1378,13 +1369,13 @@ Un lot peut contenir des compteurs appartenant à plusieurs utilisateurs
 d’un lot sont concernés par le résultat du contrôle par échantillonnage et par
 toutes les mesures éventuelles.
 
-19
+18
 
-941.251
+Instruments de mesure de l’énergie et de la puissance électriques
 
 4
 
-Commerce
+941.251
 
 Exécution des contrôles par échantillonnage
 Les contrôles par échantillonnage ont lieu tous les cinq ans. Le premier
@@ -1422,8 +1413,8 @@ Exigences applicables aux échantillons
 
 6.1
 
-Dans un premier temps, les 40 compteurs du premier échantillon sont
-contrôlés. Les exigences sont remplies si au maximum un compteur ne satisfait pas aux EMT fixées au ch. 8.3.
+Dans un premier temps, les 40 compteurs du premier échantillon sont contrôlés. Les exigences sont remplies si au maximum un compteur ne satisfait
+pas aux EMT fixées au ch. 8.3.
 
 6.2
 
@@ -1457,11 +1448,11 @@ Exécution de l’examen de contrôle des échantillons
 Le contrôle des compteurs de l’échantillon à l’état plombé doit avoir lieu
 dans un laboratoire de vérification habilité par l’office fédéral.
 
-20
+19
 
 941.251
 
-Instruments de mesure de l'énergie et de la puissance électriques
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 7.2
 
@@ -1500,7 +1491,8 @@ approuvé par l’office fédéral.
 
 8
 
-Exigences applicables aux compteurs faisant partie de l’échantillon
+Exigences applicables aux compteurs faisant partie de
+l’échantillon
 
 8.1
 
@@ -1572,11 +1564,11 @@ Lorsque les échantillons satisfont aux exigences fixées aux ch. 6.1 à 6.4, la
 validité de la vérification des compteurs du lot concerné est prorogée de cinq
 années civiles.
 
-21
+20
+
+Instruments de mesure de l’énergie et de la puissance électriques
 
 941.251
-
-Commerce
 
 9.2
 
@@ -1594,10 +1586,16 @@ et leur vérification selon l’annexe 7, ch. 1, de l’ordonnance sur les instr
 Emoluments de contrôle et rétrocession à l’office fédéral
 Les émoluments de contrôle dus aux laboratoires de vérification concernés
 et la rétrocession à l’office fédéral sont perçus conformément à l’ordonnance
-du 23 novembre 2005 sur les émoluments de vérification5.
+du 23 novembre 2005 sur les émoluments de vérification4.
 
-5
+4
+
+RS 941.298.1
+
+21
+
+941.251
 
 22
 
-RS 941.298.1
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
