@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.52"
 title: "Verordnung über das Pilzreservat La Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/28835/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/28837/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6103"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 14. Dezember 2009
 
 über das Pilzreservat La Chanéaz, Gemeinde Montagny,
 Staatswald La Chanéaz
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 1. Juli 1966 über den Natur- und
 Heimatschutz;
@@ -72,8 +71,6 @@ Forstwirtschaft,
 
 beschliesst:
 Art. 1
-1
-
 Als «Pilzreservat La Chanéaz» wird das Gebiet von 3,6 ha Wald
 nordöstlich des Punktes 574 bezeichnet, dessen Aussengrenzen durch die
 Waldwege vorgegeben sind. Die Zentrumskoordinaten des Perimeters sind:
@@ -84,14 +81,15 @@ Waldwege vorgegeben sind. Die Zentrumskoordinaten des Perimeters sind:
 Wissen über die Lebensgemeinschaft zwischen dem Wald und den Pilzen
 errichtet. Es werden regelmässig Führungen durchgeführt, und während der
 Pilzsaison wird für einen Informationsbetrieb gesorgt.
-Art. 2
 1
 
+Art. 2
 Im Reservat ist das Sammeln, Ausreissen und Zerstören von Pilzen
 untersagt.
 2 Das gegenwärtige Reservat und die ehemaligen Versuchsflächen bleiben
 der Eidgenössischen Forschungsanstalt für Wald, Schnee und Landschaft
 (WSL) für Forschungsarbeiten jederzeit zugänglich.
+1
 
 2
 
@@ -99,24 +97,25 @@ Pilzreservat La Chanéaz – V
 
 721.1.52
 
-3
-
 Für andere Forschungsarbeiten, die von Organisationen oder
 Privatpersonen im Reservat oder auf den ehemaligen Versuchsflächen
 durchgeführt werden, ist eine Sonderbewilligung des Amts für Wald, Wild
 und Fischerei erforderlich.
+3
+
 Art. 3
-
 1 Das Forstpersonal und die Wildhüter-Fischereiaufseher sind von Amtes
-
 wegen verpflichtet, jede Übertretung dieser Verordnung anzuzeigen.
 2 Dieses Recht kann auf Personen übertragen werden, die im Reservat oder
-
 für den Pilzlehrpfad tätig sind und durch das Amt für Wald, Wild und
 Fischerei gebührend ausgewiesen sind.
 Art. 4
-1 Wer gegen ein Verbot nach Artikel 2 verstösst, wird mit Busse bestraft.
-2 Die Strafe wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
+Wer gegen ein Verbot nach Artikel 2 verstösst, wird nach den
+Bestimmungen des Bundesrechts mit Busse bestraft.
+
+1
+
+2 Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
 
 Art. 5
 Der Beschluss vom 12. Oktober 1999 über das Pilzreservat Chanéaz,
