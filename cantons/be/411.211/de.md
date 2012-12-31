@@ -1,169 +1,140 @@
 ---
 jurisdiction: "BE"
 number: "411.211"
-title: "Verordnung über die Zugehörigkeit zu einer evangelisch-reformierten Kirchgemeinde in Gegenden mit deutsch- und französischsprachigen Kirchgemeinden"
+title: "Verordnung über die Zugehörigkeit zu einer französischsprachigen evangelisch-reformierten Kirchgemeinde im deutschen Sprachgebiet"
 lang: "de"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/118486/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/118494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21506"
 format: "pdf"
 ---
 
+1
+
 411.211
-21. April 1982
 
 Verordnung
-über die Zugehörigkeit zu einer evangelisch-reformierten
-Kirchgemeinde in Gegenden mit deutsch- und französischsprachigen
-Kirchgemeinden
+über die Zugehörigkeit zu einer französischsprachigen evangelischreformierten Kirchgemeinde im deutschen Sprachgebiet
+vom 21.11.2012 (Stand 01.01.2013)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 2 des Dekrets vom 9. Februar 1982 betreffend die Umschreibung der evangelischreformierten Kirchgemeinden des Kantons Bern [Aufgehoben durch Dekret BAG 00-5] ,
-auf Antrag der Kirchendirektion,
+gestützt auf Artikel 1 des Grossratsbeschlusses vom 2. Dezember 1999 betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des
+Kantons Bern1),
+auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
-I. Allgemeine Bestimmungen
 Art. 1
 Grundsatz
-1 In Gegenden, wo sowohl deutschsprachige als auch französischsprachige evangelisch-reformierte
+1
+Französischsprachige Mitglieder der evangelisch-reformierten Landeskirche
+mit Wohnsitz im deutschsprachigen Kantonsgebiet und im Einzugsgebiet einer
+französischsprachigen Kirchgemeinde gemäss Grossratsbeschluss betreffend
+die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons
+Bern können entweder der Kirchgemeinde ihres Wohnsitzes oder der entsprechenden französischsprachigen Kirchgemeinde angehören.
+2
 
-Kirchgemeinden bestehen, gehört jedes Kirchenglied grundsätzlich der Kirchgemeinde seiner
-Muttersprache an. Vorbehalten bleibt Artikel 2.
-2 Niemand kann gleichzeitig mehr als einer Kirchgemeinde angehören.
+Das Wahlrecht gilt auch für die Ehegattin oder den Ehegatten und für die Kinder, sofern diese der gleichen Konfession angehören.
+3
+
+Niemand kann gleichzeitig mehr als einer Kirchgemeinde angehören.
 
 Art. 2
-Optionsrecht
-1 Angehörige der sprachlichen Minderheit können wählen, welcher Kirchgemeinde sie angehören wollen.
-2 Dieses Optionsrecht kann im Zeitpunkt der Anmeldung bei der Ortspolizeibehörde (Einwohnerkontrolle)
-
-oder durch spätern Übertritt ausgeübt werden. Zuziehende Konfessionsangehörige sind von der
-Ortspolizeibehörde (Einwohnerkontrolle) ausdrücklich auf die Wahlmöglichkeit aufmerksam zu machen.
-3 Gehört nur ein Ehegatte der sprachlichen Minderheit an, so steht das Optionsrecht beiden Ehegatten zu.
-
-Sie können sich für die gleiche Kirchgemeinde entscheiden.
+Meldung
+1
+Wer in eine Gemeinde zuzieht und ein Wahlrecht gemäss Artikel 1 hat, teilt
+der Einwohnerkontrolle mit, welcher Kirchgemeinde er angehören will.
 Art. 3
-Übertrittsrecht und -verfahren
-1 Übertritte von der einen in die andere Kirchgemeinde können jeweils auf den 1. Januar erfolgen.
-2 Die schriftliche Übertrittserklärung ist bis spätestens 31. Oktober dem Kirchgemeinderat jener
+Übertritt
+1
+Wünscht ein Kirchenmitglied gestützt auf sein Wahlrecht gemäss Artikel 1 zu
+einem späteren Zeitpunkt einen Wechsel in die andere Kirchgemeinde, stellt es
+bei dieser ein Übertrittsgesuch.
 
-Kirchgemeinde zuzustellen, welcher das Kirchenglied in diesem Zeitpunkt noch angehört. Ist diese
-Kirchgemeinde Teil einer Gesamtkirchgemeinde, so ist die Übertrittserklärung an die Verwaltung derselben
-zu richten.
-3 Der Empfänger der Übertrittserklärung gibt davon unverzüglich Kenntnis:
+1)
 
-–
+BSG 411.21
+* Änderungstabellen am Schluss des Erlasses
+12-108
 
-Der Ortspolizeibehörde (Einwohnerkontrolle) am Wohnort des übertretenden Kirchengliedes, für
-sich und zuhanden des Steuerbüros;
+411.211
 
-–
+2
 
-dem Kirchgemeinderat derjenigen Kirchgemeinde, in die der Übertritt erfolgt, gegebenenfalls der
-Verwaltung der entsprechenden Gesamtkirchgemeinde.
-
-Ist die Verwaltung einer Gesamtkirchgemeinde Empfängerin der Übertrittserklärung, so informiert sie beide
-vom Übertritt betroffenen Kirchgemeinden.
 Art. 4
-Stimmrecht
-1 Wer von einer Kirchgemeinde in die andere übertritt, ist wie folgt stimmberechtigt:
+Übertrittsverfahren
+1
+Übertrittsgesuche gemäss Artikel 3 sind schriftlich und unterzeichnet an den
+Kirchgemeinderat oder an eine von ihm bezeichnete Stelle zu richten.
+2
 
-–
-
-in Angelegenheiten der bisherigen Kirchgemeinde und gegebenenfalls der entsprechenden
-Gesamtkirchgemeinde bis am 31. Dezember des Jahres, in dem der Übertritt erklärt wurde;
-
-–
-
-in Angelegenheiten der neuen Kirchgemeinde und gegebenenfalls der entsprechenden
-Gesamtkirchgemeinde von dem auf den Übertritt folgenden 1. April an.
-
-2 Sind beide vom Übertritt betroffenen Kirchgemeinden Teil einer Gesamtkirchgemeinde, so erleidet die
-
-Stimmberechtigung in Angelegenheiten der Gesamtkirchgemeinde keinen Unterbruch.
-3 Bei Gesamterneuerungs- oder Ersatzwahlen in die Kirchensynode ist jeder kirchlich Stimmberechtigte in
-
-jenem Wahlkreis wahlberechtigt, dem seine Kirchgemeinde zugeteilt ist. Die Bestimmungen der Absätze 1
-und 2 gelten sinngemäss.
+Der Kirchgemeinderat oder die zuständige Stelle meldet den Übertritt innert
+30 Tagen der bisherigen Kirchgemeinde des betroffenen Kirchenmitglieds sowie der zuständigen Einwohnerkontrolle.
 Art. 5
-Kirchensteuerpflicht
-1 Der Anspruch auf die Kirchensteuern geht am 1. Januar, an dem der Übertritt rechtskräftig wird, an die
+Kirchensteuer
+1
+Jedes Kirchenmitglied ist in der Kirchgemeinde seines Wohnsitzes steuerpflichtig.
+2
 
-neue Kirchgemeinde oder gegebenenfalls an die betreffende Gesamtkirchgemeinde über.
-2 Sprachliche Mischehen sind kirchensteuerrechtlich wie konfessionelle Mischehen zu behandeln, wenn
+Die Gesamtkirchgemeinden mit französischsprachigen Kirchgemeinden sind
+berechtigt, die Kirchensteuern ihrer ausserhalb der Gesamtkirchgemeinde
+wohnhaften Mitglieder bei deren Kirchgemeinden am Wohnsitz einzufordern.
+3
 
-die Ehepartner nicht der gleichen Kirchgemeinde angehören und wenn in diesem Fall nicht beide
-Kirchgemeinden Teil einer Gesamtkirchgemeinde sind.
+Die Steuerverwaltung stellt einmal jährlich die für die Bestimmung des Anspruchs notwendigen Informationen (steuerbares Einkommen und steuerbares
+Vermögen) zur Verfügung.
+4
+
+Bei einem Übertritt während des Kalenderjahres wird der Anspruch der Gesamtkirchgemeinde anteilsmässig gekürzt.
 Art. 6
-Zu- und Wegzüge
-1 Zu- und Wegzüge von Gliedern einer Kirchgemeinde der sprachlichen Minderheit meldet die
-
-Ortspolizeibehörde (Einwohnerkontrolle) laufend dem betreffenden Kirchgemeinderat.
-2 Ist diese Kirchgemeinde Teil einer Gesamtkirchgemeinde, so sind die Meldungen der Verwaltung
-
-derselben, für sich und zuhanden der betreffenden Kirchgemeinden, zu erstatten.
+Aufhebung eines Erlasses
+1
+Die Verordnung vom 21. April 1982 über die Zugehörigkeit zu einer evangelisch-reformierten Kirchgemeinde in Gegenden mit deutsch- und französischsprachigen Kirchgemeinden (BSG 411.211) wird aufgehoben.
 Art. 7
-Zweifelsfälle
-Bestehen Zweifel über die Zugehörigkeit und die Stimmberechtigung einer Person, und kommt keine
-Einigung zwischen den Parteien zustande, so ist die Angelegenheit der Justiz-, Gemeinde- und
-Kirchendirektion [Fassung vom 10. 11. 1993] zum Entscheid zu unterbreiten.
-II. Übergangsbestimmungen für die Französischen Kirchgemeinden Bern und Thun
-Art. 8
-Konfessionsangehörige französischer Zunge mit Wohnsitz in jenem Gebiet, das durch Dekret vom 9.
-Februar 1982 betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons
-Bern [Aufgehoben durch Dekret BAG 00-5] neu in die Französische Kirchgemeinde Bern oder Thun
-einbezogen wurde, gelten ab 1. Juni 1982 als Glieder der betreffenden Französischen Kirchgemeinde und
-damit der entsprechenden Gesamtkirchgemeinde, sofern sie nicht ausdrücklich erklären, weiterhin der
-Ortskirchgemeinde angehören zu wollen.
-Art. 9
-Übergang Stimmrecht und Bereinigung der Stimmregister
-1 Die neuen Glieder der Französischen Kirchgemeinde Bern oder Thun sind ab 1. September 1982 in
-
-dieser Kirchgemeinde, in der entsprechenden Gesamtkirchgemeinde und im entsprechenden
-Synodewahlkreis stimm- und wahlberechtigt, wenn im übrigen die Voraussetzungen zur Ausübung des
-kirchlichen Stimmrechts gegeben sind. Das Stimmrecht in der Ortskirchgemeinde und in deren
-Synodewahlkreis erlischt am 31. Mai 1982.
-2 Die Stimmregister der Gesamtkirchgemeinden Bern und Thun und der von der Ausweitung der beiden
-
-Französischen Kirchgemeinden betroffenen Ortskirchgemeinden sind auf den 1. September 1982 zu
-bereinigen.
-Art. 10
-Übergang Kirchensteueranspruch
-1 Der Anspruch auf die Kirchensteuern der neuen Glieder der Französischen Kirchgemeinde Bern oder
-
-Thun geht am 1. Januar 1983 auf die entsprechende Gesamtkirchgemeinde über.
-
-2 Die Verwaltungen der Gesamtkirchgemeinden Bern und Thun geben den Ortspolizeibehörden am
-
-Wohnsitz der neu in eine Französische Kirchgemeinde aufgenommenen Personen von den Übertritten
-rechtzeitig Kenntnis.
-Art. 11
-Anpassung der Kirchgemeindereglemente
-Die Organisations- und Verwaltungsreglemente der Gesamtkirchgemeinden Bern und Thun, der
-Französischen Kirchgemeinden Bern und Thun und der von der Ausweitung der Französischen
-Kirchgemeinden betroffenen Ortskirchgemeinden sind bis Ende 1983 den neuen Verhältnissen
-anzupassen.
-III. Schlussbestimmungen
-Art. 12
 Inkrafttreten
-1 Diese Verordnung tritt sofort in Kraft.
-2 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+1
+Diese Verordnung tritt am 1.1.2013 in Kraft.
 
-–
+Bern, 21. November 2012
 
-Die Verordnung vom 17. März 1970 über die Mitgliedschaft bei der Französischen
-Kirchgemeinde Bern (evangelisch-reformiert);
-
-–
-
-§ 9 der Verordnung vom 2. April 1946 über die kirchlichen Stimmregister und das Verfahren bei
-kirchlichen Wahlen und Abstimmungen [Aufgehoben, jetzt V vom 19. 10. 2011 über das
-Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarr- und Hilfspfarrstellen, BSG 414.311].
-
-Bern, 21. April 1982
 Im Namen des Regierungsrates
-Der Präsident: Bürki
-Der Staatsschreiber: Josi
-Anhang
-21.4.1982 V
-GS 1982/158, in Kraft am 21. 4. 1982
-Änderungen
-10.11.1993 V
-GS 1993/682, in Kraft am 1. 1. 1994
+Der Präsident: Rickenbacher
+Der Staatsschreiber: Nuspliger
+
+3
+
+411.211
+
+Änderungstabelle - nach Beschluss
+Beschluss
+21.11.2012
+
+Inkrafttreten
+01.01.2013
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+12-108
+
+411.211
+
+4
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+21.11.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+12-108
