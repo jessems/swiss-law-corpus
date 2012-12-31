@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.7"
 title: "Verordnung über die Kosten in der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/161.7/versions/875/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.7/versions/1137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19833"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Kosten in der Zivil- und Strafrechtspflege
 
 (Kostenverordnung Obergericht, KoV OG)
 
-Vom 15. Dezember 2011 (Stand 1. Januar 2012)
+Vom 15. Dezember 2011 (Stand 1. Januar 2013)
 
 Das Obergericht des Kantons Zug,
 
@@ -132,13 +132,15 @@ beschliesst:
 
 <sup>2</sup> Für die Entgegennahme einer Schutzschrift beträgt die Gebühr Franken 500.– bis 2’000.–.
 
-###### § 13 Besondere eherechtliche Verfahren und Verfahren bei eingetragener Partnerschaft
+###### § 13 Eherechtliche Verfahren und Verfahren bei eingetragener Partnerschaft \*
 
 <sup>1</sup> Im Scheidungsverfahren nach den Art. 274 – 294 ZPO und im Verfahren betreffend Auflösung und Ungültigkeit der eingetragenen Partnerschaft nach Art. 307 ZPO beträgt die Entscheidgebühr Franken 1’600.– bis 10’000.–.
 
 <sup>2</sup> In summarischen Verfahren kann diese Gebühr bis zur Hälfte ermässigt werden.
 
 <sup>3</sup> Werden im Scheidungsverfahren güterrechtliche Ansprüche oder im Verfahren betreffend Auflösung und Ungültigkeit der eingetragenen Partnerschaft vermögensrechtliche Ansprüche über Franken 100’000.– geltend gemacht, kommen die Ansätze von § 11 Abs. 1 zur Anwendung.
+
+<sup>4</sup> Die Entschädigung an die Vertretung des Kindes in eherechtlichen Verfahren gemäss Art. 299 ZPO wird aufgrund des vereinbarten Stundenansatzes und des Zeitaufwandes festgesetzt. Ist die Vertretung eine Rechtsanwältin oder ein Rechtsanwalt, bemisst sich die Entschädigung nach der Verordnung des Obergerichts über den Anwaltstarif[^5]. \*
 
 ###### § 14 Besondere Entscheide im laufenden Verfahren
 
@@ -303,7 +305,7 @@ beschliesst:
 
 ###### § 34 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung betreffend Kosten und Entschädigungen in der Zivil- und Strafrechtspflege vom 28. November 1995[^5] sowie der Beschluss des Obergerichts vom 3. Dezember 2002 (Gebühren für die Amtshandlungen gemäss EG BGFA) werden aufgehoben.
+<sup>1</sup> Die Verordnung betreffend Kosten und Entschädigungen in der Zivil- und Strafrechtspflege vom 28. November 1995[^6] sowie der Beschluss des Obergerichts vom 3. Dezember 2002 (Gebühren für die Amtshandlungen gemäss EG BGFA) werden aufgehoben.
 
 GS 31, 349
 
@@ -312,15 +314,20 @@ GS 31, 349
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 15.12.2011 | 01.01.2012 | Erlass | Erstfassung | GS 31, 349 |
+| 18.12.2012 | 01.01.2013 | § 13 | Titel geändert | GS 31, 751 |
+| 18.12.2012 | 01.01.2013 | § 13 Abs. 4 | eingefügt | GS 31, 751 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.12.2011 | 01.01.2012 | Erstfassung | GS 31, 349 |
+| § 13 | 18.12.2012 | 01.01.2013 | Titel geändert | GS 31, 751 |
+| § 13 Abs. 4 | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 751 |
 
 [^1]: SR 272
 [^2]: SR 312
 [^3]: BGS 161.1
 [^4]: BGS 163.1
-[^5]: GS 25, 171
+[^5]: BGS 163.4
+[^6]: GS 25, 171
