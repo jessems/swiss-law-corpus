@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.10"
 title: "Règlement concernant les traitements de la fonction publique"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/56823/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/56825/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10761"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les traitements de la fonction publique (RTFP)
 
 Etat au
 er
-1 janvier 2010
+1 janvier 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -213,11 +213,14 @@ Fr.
 10 échelons d'écart égal
 13 échelons d'écart égal
 
-Art. 8 L'échelle des traitements des membres de la direction d'une école est
-fixée comme suit (base 2001):
+Art. 83) L'échelle des traitements des membres de la direction des
+établissements d'enseignement public cantonaux est fixée comme suit (base
+2012):
 Classe
 
 Classe
+
+3)
 
 2
 
@@ -232,9 +235,11 @@ en 38 échelons, répartis comme suit:
 –
 –
 
-Membres d'une
+Membres de
 direction d'école
-a) échelle
+1. échelle pour
+l'enseignement
+postobligatoire
 
 Début 2e
 quartile
@@ -246,9 +251,7 @@ D3
 D4
 D5
 D6
-D7
 
-.............................................
 .............................................
 .............................................
 .............................................
@@ -264,25 +267,64 @@ Fr.
 
 Fr.
 
-136.795.–
-125.915.–
-118.152.–
-111.933.–
-108.818.–
-105.702.–
-102.587.–
+154'944.–
+142'623.–
+133'831.–
+126'787.–
+123'258.–
+119'730.–
 
-158.553.–
-147.674.–
-139.910.–
-133.692.–
-130.576.–
-127.461.–
-124.345.–
+179'566.–
+167'245.–
+158'453.–
+151'409.–
+147'880.–
+144'352.–
+
+er
+
+Modifié par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
 
 152.511.10
+D7
+2. Echelle pour la
+scolarité
+obligatoire
+
+116'196.–
+
+140'819.–
+
+Art. 8a4) L'échelle des traitements des membres de direction des
+établissements d'enseignement public de la scolarité obligatoire créés par une
+ou plusieurs commune-s est fixée comme suit (base 2012):
+Classes de
+traitement
+
 b) changement de
 fonction
+
+.............................................
+
+Minimum
+
+Maximum
+
+Fr.
+
+Fr.
+
+S
+
+133'635.-
+
+167'000.-
+
+P
+
+123'077.-
+
+151'187.-
 
 Art. 9 1Le Conseil d'Etat prend, après consultation de l'autorité scolaire
 compétente, les mesures nécessaires pour atténuer la différence de traitement
@@ -372,6 +414,15 @@ Classe
 78.029.–
 75.230.–
 
+4)
+
+er
+
+Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+
+3
+
+152.511.10
 b) enseignement
 technique et
 professionnel
@@ -387,25 +438,19 @@ engagé par
 contrat de droit
 privé
 
-Art. 123) 1La rémunération du personnel engagé par contrat de droit privé
+Art. 125) 1La rémunération du personnel engagé par contrat de droit privé
 correspond en règle générale à celle du personnel nommé.
-2
 
-En l'absence des titres d'enseignement requis, la rétribution est toutefois
-réduite de 15%.
-
-3)
-
-Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
-
-3
-
-152.511.10
 Université
 a) professeur-es
 
 Art. 13 1L'échelle des traitements des professeur-es de l'Université est fixée
 comme suit (base 2001):
+
+2
+
+En l'absence des titres d'enseignement requis, la rétribution est toutefois
+réduite de 15%.
 
 Tarif A ........................................................
 Tarif B ........................................................
@@ -471,6 +516,14 @@ des renseignements obtenus lors de l'entretien d'embauche.
 
 Il ne peut être fixé dans le dernier quart de la rémunération prévue qu'avec
 l'accord du ou de la chef-fe du département.
+
+5)
+
+4
+
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+
+152.511.10
 b) traitement
 durant
 l'engagement
@@ -493,10 +546,6 @@ automatique
 Art. 19 1Le traitement des fonctionnaires nommé-es est augmenté d'un
 échelon par année jusqu'au troisième quartile de la rémunération prévue pour
 la fonction.
-
-4
-
-152.511.10
 2
 
 L'augmentation intervient à la fin de l'année civile. Si les rapports de service
@@ -560,6 +609,10 @@ duré 18 mois révolus.
 Cette durée accomplie, le traitement des personnes engagées par contrat de
 droit privé peut être augmenté selon les mêmes procédures que celles prévues
 pour le traitement des fonctionnaires.
+
+5
+
+152.511.10
 Changement de
 fonction
 
@@ -573,14 +626,70 @@ l'intéressé-e recevait dans sa fonction précédente.
 
 En cas de suppression de poste avec transfert dans une fonction équivalente,
 le traitement est maintenu.
+Membres de
+Art. 23a6) 1Le traitement initial des membres de direction de la scolarité
+direction de la
+obligatoire est fixé par le département de l'éducation, de la culture et des
+scolarité
+sports (ci-après: le DECS) sur la base du dossier de candidature et des
+obligatoire
+renseignements obtenus.
+1. Fixation du
+traitement initial 2
+
+Le traitement initial d'un membre de direction est déterminé comme suit:
+
+a) Si le salaire du ou de la candidat-e est inférieur au montant minimum de la
+classe de la fonction, le traitement initial est fixé à l'échelon trois de ladite
+classe.
+b) Si le salaire du ou de la candidat-e se situe entre le minimum et le
+maximum de la classe de la fonction, le traitement initial est fixé sur la base
+de ce salaire plus deux échelons, montant arrondi à l'échelon directement
+supérieur mais au maximum jusqu'au plafond de la classe (échelon 15).
+c) Pour un-e candidat-e ne venant pas de l'enseignement, le traitement initial
+peut exceptionnellement prévoir un nombre d'échelons supérieur à celui
+défini aux lettres a et b du présent article. Cette dérogation doit être justifiée
+par la formation, l'expérience et les qualités particulières de l'intéressé, en
+relation avec les missions et les responsabilités attendues de la fonction de
+membre de direction.
+d) Pour un-e candidat-e qui est enseignant-e dans une école publique hors du
+canton de Neuchâtel, le traitement initial est défini d'après les alinéas 1 ou 2
+du présent article. Le salaire de référence pour le calcul est déterminé par le
+traitement qui lui serait attribué, à fonction égale, dans l'enseignement
+neuchâtelois.
+e) La fixation d'un traitement initial d'un montant supérieur à l'échelon dix de la
+classe de la fonction est soumise à l'autorisation de l'autorité d'engagement
+et du ou de la chef-fe du DECS.
+2. Échelons
+
+Art. 23b7) 1La différence entre le minimum et le maximum d'une classe
+s'acquiert en quinze échelons égaux à partir du 1er janvier de l'année qui suit
+l'expiration d'un délai d'attente d'une année complète de service.
+2
+
+Lorsque l'absence d'un membre de direction n'excède pas une année,
+l'augmentation ordinaire de l'échelon intervient.
+3
+
+Lorsque l'absence dépasse une année, le nombre d'échelons est bloqué dès
+le début de la deuxième année et jusqu'à l'année au cours de laquelle les
+fonctions ont été reprises.
 Membres du
 Art. 24 Le traitement initial d'un membre du personnel enseignant correspond
 personnel
 en règle générale au traitement minimum de la classe inférieure prévue pour la
 enseignant
 a) traitement initial fonction.
+6)
+7)
 
-5
+6
+
+er
+
+Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
 
 152.511.10
 b) passage dans
@@ -611,7 +720,7 @@ fonctions ont été reprises.
 
 Les modalités de la haute-paie ne sont pas applicables aux personnes
 chargées de cours à titre temporaire dans les écoles professionnelles.
-Art. 26a4) Pour l'attribution des annuités de haute-paie au personnel
+Art. 26a8) Pour l'attribution des annuités de haute-paie au personnel
 enseignant porteur de titres légaux et ayant 30 ans révolus au moment de leur
 entrée en fonction, le barème des annuités de haute-paie est le suivant:
 –
@@ -626,7 +735,7 @@ entrée en fonction, le barème des annuités de haute-paie est le suivant:
 5 annuités à 45 ans révolus au 1er janvier;
 6 annuités à 50 ans révolus et plus.
 
-Art. 26b5) Pour les personnes en possession des titres légaux et ayant
+Art. 26b9) Pour les personnes en possession des titres légaux et ayant
 exercé leur activité d'enseignement ailleurs que dans les écoles publiques
 neuchâteloises, l'attribution de la haute-paie est réglée de la manière suivante:
 a) quand l'activité a été exercée dans une école officielle, le nombre des
@@ -637,24 +746,24 @@ annuités de haute-paie est égal à la moitié des années civiles complètes
 d'enseignement.
 Ces règles sont appliquées lorsqu'elles sont plus favorables au personnel
 enseignant que le barème de l'article 26a.
-Art. 26c6) Le même barème est appliqué au personnel enseignant ne
+Art. 26c10) Le même barème est appliqué au personnel enseignant ne
 possédant pas tous les titres légaux pour l'attribution et l'acquisition des
 annuités de haute-paie.
-Art. 26d7) Pour les maîtres entrant en fonction et ayant été préalablement
+Art. 26d11) Pour les maîtres entrant en fonction et ayant été préalablement
 assistants de l'Université de Neuchâtel, deux annuités de haute-paie
 d'assistant équivalent à une annuité de haute-paie d'enseignant.
-4)
-5)
-6)
-
-6
+8)
 
 Introduit par A du 27 août 2008 (FO 2008 N° 41)
 Introduit par A du 27 août 2008 (FO 2008 N° 41)
+10)
 Introduit par A du 27 août 2008 (FO 2008 N° 41)
+9)
+
+7
 
 152.511.10
-Art. 26e8) Des hautes-paies supplémentaires peuvent être attribuées aux
+Art. 26e12) Des hautes-paies supplémentaires peuvent être attribuées aux
 enseignants provenant de l'industrie, de l'artisanat ou du commerce pour tenir
 compte de l'expérience professionnelle des intéressés.
 d) changement de
@@ -709,7 +818,7 @@ En cas de maladie
 ou d'accident
 a) fonctionnaires
 
-Art. 299) 1En cas d’absence liée à la maladie et/ou aux suites d’accidents, les
+Art. 2913) 1En cas d’absence liée à la maladie et/ou aux suites d’accidents, les
 titulaires de fonctions publiques bénéficient de tout ou partie de leur traitement
 pendant:
 a) 180 jours durant l’engagement provisoire;
@@ -721,21 +830,21 @@ Aussi longtemps que 180 jours d’absence totale ou partielle par période de
 181e jour d’absence totale ou partielle, le traitement correspondant aux
 absences du/de la titulaire est servi à 80%.
 
-7)
-8)
-9)
+11)
 
 Introduit par A du 27 août 2008 (FO 2008 N° 41)
 Introduit par A du 27 août 2008 (FO 2008 N° 41)
+13)
 Teneur selon A du 2 mai 2007 (FO 2007 N° 33)
+12)
 
-7
+8
 
 152.511.10
 3
 
 Lorsque la maladie ou l'accident sont d'origine professionnelle au sens de la
-loi fédérale sur l'assurance-accidents (LAA), du 20 mars 198110), le traitement
+loi fédérale sur l'assurance-accidents (LAA), du 20 mars 198114), le traitement
 est servi à 100% durant 720 jours par période de 900 jours.
 4
 
@@ -750,11 +859,11 @@ b) membres du
 personnel
 enseignant
 
-Art. 3011) Les modalités et la durée du versement du traitement des membres
+Art. 3015) Les modalités et la durée du versement du traitement des membres
 du personnel enseignant empêchés de remplir leurs fonctions pour cause de
 maladie ou d’accident sont régies par l’article 5 du règlement d’exécution de la
 loi sur la Caisse cantonale de remplacement du personnel des établissements
-d’enseignement public, du 8 mai 198712).
+d’enseignement public, du 8 mai 198716).
 
 En cas de décès
 
@@ -807,15 +916,15 @@ Commet notamment une faute grave le ou la titulaire de fonction publique qui,
 sans excuse valable, ne se soumet pas à un traitement médical propre à lui
 faire recouvrer tout ou partie de sa capacité de travail ou ne prend pas les
 
-10)
+14)
 
 RS 832.20
 Teneur selon A du 21 novembre 2007 (FO 2007 N° 89)
-12)
+16)
 RSN 410.423.10
-11)
+15)
 
-8
+9
 
 152.511.10
 mesures de réadaptation professionnelle que l'on peut exiger raisonnablement
@@ -889,10 +998,10 @@ L'indemnité est versée si le remplacement a été ordonné ou approuvé par
 l'autorité de nomination.
 Travaux spéciaux
 
+10
+
 Art. 39 Les inconvénients consécutifs à l'accomplissement de travaux
 spéciaux sont indemnisés, conformément à l'article 60, lettre a, LSt.
-
-9
 
 152.511.10
 Rétribution
@@ -904,7 +1013,88 @@ publiques qui rendent à leur employeur des services remarquables.
 
 Service de piquet
 
-Art. 40a13) Le service de piquet est traité dans un arrêté séparé.
+Art. 40a17) Le service de piquet est traité dans un arrêté séparé.
+
+CHAPITRE 5A18)
+Dispositions transitoires
+Art. 40b19) 1Les traitements des membres de direction des établissements
+d'enseignement public communaux et intercommunaux de la scolarité
+obligatoire seront positionnés dans la nouvelle échelle dès le mois de janvier
+2013.
+2
+
+Le traitement déterminant sera le traitement auquel le membre de direction a
+effectivement droit au 1er janvier 2013, compte tenu des hautes-paies et des
+promotions acquises à cette date selon l'ancien droit.
+Art. 40c20) Pour les membres de direction entré-e-s en fonction avant le 1er
+janvier 2013, l'application de la nouvelle échelle des traitements aura en
+principe les conséquences suivantes:
+a) Si le traitement déterminant est compris entre le minimum et le maximum de
+la classe de traitement prévue pour la fonction, il sera adapté, lors du
+passage de l'ancienne à la nouvelle échelle, vers l'échelon immédiatement
+supérieur de la nouvelle classe de traitement considérée.
+b) Si le traitement déterminant est inférieur au minimum de la classe de
+traitement prévue pour la fonction, il sera adapté pour atteindre ce
+minimum.
+c) Si le traitement déterminant est supérieur au maximum de la classe de
+traitement prévue pour la fonction, il sera maintenu à son niveau de
+référence et adapté au renchérissement
+Art. 40d21) 1Une commission Classidir-EO, paritaire et neutre, est mise en
+place jusqu'au 1er juin 2013.
+2
+
+La commission Classidir-EO se compose:
+
+a) d'un-e représentant-e du syndicat des services publics (SSP);
+b) d'un-e représentant-e du syndicat autonome des enseignant-e-s
+neuchâtelois-e-s (SAEN);
+c) d'un-e spécialiste de l'évaluation de fonction du service des ressources
+humaines de l'Etat (SRHE) ;
+d) d'un-e représentant-e du service de l’enseignement obligatoire (SEO);
+e) d’un-e représentant-e des autorités scolaires communales ou
+intercommunales.
+
+17)
+
+er
+
+Introduit par A du 28 juin 2010 (FO 2010 N° 27) avec effet rétroactif au 1 janvier 2010
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+19)
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+20)
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+21)
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+18)
+
+11
+
+152.511.10
+3
+
+Chaque entité de l'alinéa 2 désigne son-sa représentant-e.
+
+4
+
+Le-la représentant-e du SEO convoque et préside la première séance de la
+commission Classidir-EO. Lors de sa première séance, la commission désigne
+son-sa président-e et détermine son fonctionnement et la procédure à suivre
+pour les membres de direction voulant l'actionner.
+5
+
+La commission Classidir-EO a pour mission d'étudier les demandes des
+membres de direction ayant des doutes sur les résultats de l'évaluation de leur
+fonction ou sur leur nouveau salaire. Elle reprend, en cas de besoin, l'analyse
+de l'évaluation de fonction à la lumière des nouveaux éléments présentés.
+6
+
+La commission Classidir-EO produit un résultat définitif sous réserve des
+droits de recours éventuels des personnes concernées.
 
 CHAPITRE 6
 Dispositions finales
@@ -912,18 +1102,18 @@ Abrogation
 
 Art. 41 Sont abrogés:
 a) le règlement concernant les traitements de la fonction publique, du
-18 décembre 199614);
-b) l'arrêté concernant l'office du personnel de l'Etat, du 14 juillet 198215);
+18 décembre 199622);
+b) l'arrêté concernant l'office du personnel de l'Etat, du 14 juillet 198223);
 c) l'arrêté relatif à l'allocation de ménage prévue par la loi concernant le
-personnel relevant du budget de l'Etat, du 25 juin 198416);
-d) l'arrêté relatif aux frais d'assurance casco, du 8 janvier 198617);
+personnel relevant du budget de l'Etat, du 25 juin 198424);
+d) l'arrêté relatif aux frais d'assurance casco, du 8 janvier 198625);
 e) l'arrêté fixant les valeurs des prestations en nature dont bénéficient certains
 membres du personnel des établissements et institutions dépendant de
-l'Etat, du 5 février 199218);
+l'Etat, du 5 février 199226);
 f) l'arrêté fixant le montant de l'indemnité kilométrique versée aux titulaires de
-fonctions publiques, du 20 décembre 200219);
+fonctions publiques, du 20 décembre 200227);
 g) l'arrêté fixant l'indemnité forfaitaire pour le service "piquet d'été", du 24 mai
-200020).
+200028).
 
 Entrée en vigueur
 et publication
@@ -935,24 +1125,20 @@ Art. 42 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-13)
+22)
 
-er
-
-Introduit par A du 28 juin 2010 (FO 2010 N° 27) avec effet rétroactif au 1 janvier 2010
 FO 1996 N° 97
-15)
 RLN VIII 340
-16)
+24)
 RLN X 277
-17)
+25)
 RLN XI 296
-18)
+26)
 RLN XVI 228
-19)
+27)
 FO 2002 N° 97
-20)
+28)
 FO 2000 N° 41
-14)
+23)
 
-10
+12
