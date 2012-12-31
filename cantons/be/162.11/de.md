@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.11"
 title: "Organisationsreglement des Obergerichts"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/123879/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/123884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22276"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Justizleitung und informiert über deren Beschlüsse,
 
 c
 
-beruft sie oder er die Sitzungen des Plenums, der Geschäftsleitung und der erweiterten
+beruft sie oder er die Sitzungen des Plenums, der Geschäftsleitung und der Erweiterten
 Geschäftsleitung ein und leitet diese,
 
 d
@@ -504,8 +504,8 @@ weitere Aufgaben.
 2 Die französischsprachigen Richterinnen und Richter werden beiden Abteilungen zugewiesen.
 
 Mindestens eine Richterin oder ein Richter gehört je auch dem Handelsgericht, der Aufsichtsbehörde in
-Betreibungs- und Konkurssachen sowie der Rekurskommission für fürsorgerische Freiheitsentziehungen
-an.
+Betreibungs- und Konkurssachen sowie dem Kindes- und Erwachsenenschutzgericht an. [Fassung vom 14.
+12. 2012]
 3 Bei der Bestellung der Abteilungen sind die fachlichen Kenntnisse der Richterinnen und Richter
 
 angemessen zu berücksichtigen. Die Anciennität begründet weder Wahl- noch Zuteilungsansprüche.
@@ -609,7 +609,7 @@ die Aufsichtsbehörde in Betreibungs- und Konkurssachen,
 
 d
 
-die Rekurskommission für fürsorgerische Freiheitsentziehungen.
+das Kindes- und Erwachsenenschutzgericht. [Fassung vom 14. 12. 2012]
 
 Art. 27
 Spruchbehörden der Strafabteilung
@@ -666,12 +666,11 @@ Konkurs (SchKG) [SR 281.1] (Art. 10 des Einführungsgesetzes vom 16. März 1995 
 
 über Schuldbetreibung und Konkurs [EG SchKG] [BSG 281.1] in der Fassung vom 11.6.2009) sämtliche
 ihr in diesem Gesetz und weiteren eidgenössischen und kantonalen Erlassen übertragenen Aufgaben.
-4 Die Rekurskommission für fürsorgerische Freiheitsentziehungen behandelt Rekurse gemäss Artikel 34
+4 Das Kindes- und Erwachsenenschutzgericht behandelt die Beschwerden, für deren Beurteilung es
 
-des Gesetzes vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere
-Massnahmen der persönlichen Fürsorge (FFEG) [Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und
-Erwachsenenschutz , BSG 213.316], Artikel 41d des Gesundheitsgesetzes vom 2. Dezember 1984 (GesG)
-[BSG 811.01] und 314a des Schweizerischen Zivilgesetzbuchs (ZGB) [SR 210].
+gemäss dem Gesetz vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches
+(EG ZGB) [BSG 211.1] und dem Gesetz vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz
+(KESG) [BSG 213.316] zuständig ist. [Fassung vom 14. 12. 2012]
 Art. 29
 Zuständigkeiten in der Strafabteilung
 1 Die erste und die zweite Strafkammer behandeln:
@@ -744,8 +743,8 @@ die an das Obergericht gewählten Ersatzrichterinnen und Ersatzrichter,
 
 c
 
-die an das Handelsgericht und die Rekurskommission für fürsorgerische Freiheitsentziehungen
-gewählten Fachrichterinnen und Fachrichter.
+die an das Handelsgericht und das Kindes- und Erwachsenenschutzgericht [Fassung vom 14. 12.
+2012] gewählten Fachrichterinnen und Fachrichter.
 
 Art. 33
 Aufgaben
@@ -898,7 +897,10 @@ Inkrafttreten und Publikation
 Bern, 23. Dezember 2010
 Im Namen des Obergerichts
 Der Präsident: Trenkel
-Der Generalsekretär:Kohler
+Der Generalsekretär: Kohler
 Anhang
 23.12.2010 R
 BAG 11–70, in Kraft am 1. 1. 2011
+Änderungen
+14.12.2012 R
+BAG 13–8, in Kraft am 1. 1. 2013

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.11"
 title: "Organisationsreglement des Obergerichts"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/123879/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/123884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22276"
 format: "pdf"
 ---
@@ -493,7 +493,7 @@ accomplissent d'autres tâches.
 2 Les juges francophones sont assignés aux deux sections. Un ou une juge au moins fait partie du
 
 Tribunal du commerce, de l'Autorité de surveillance en matière de poursuite pour dettes et de faillite ainsi
-que de la Commission de recours en matière de privation de liberté à des fins d'assistance.
+que du Tribunal de la protection de l'enfant et de l'adulte [Teneur du 14. 12. 2012] .
 3 Pour la composition des sections, les connaissances spécialisées doivent être prises en considération
 
 de manière appropriée. L'ancienneté ne donne aucun droit de choix ou d'affectation.
@@ -591,7 +591,7 @@ l'Autorité de surveillance en matière de poursuite pour dettes et de faillite,
 
 d
 
-la Commission de recours en matière de privation de liberté à des fins d'assistance.
+le Tribunal de la protection de l'enfant et de l'adulte. [Teneur du 14. 12. 2012]
 
 Art. 27
 Autorités de jugement de la Section pénale
@@ -646,12 +646,12 @@ cantonale de surveillance unique selon l'article 13 de la loi fédérale du 11 a
 dettes et la faillite (LP) [RS 281.1] (art. 10 de la loi du 16 mars 1995 portant introduction de la LP [LiLP]
 [RSB 281.1] , dans la version du 11.6.2009) toutes les tâches qui lui sont attribuées dans cette loi et dans
 d'autres actes législatifs fédéraux et cantonaux.
-4 La Commission de recours en matière de privation de liberté à des fins d'assistance statue sur les
+4 Le Tribunal de la protection de l'enfant et de l'adulte connaît des litiges pour lesquels la loi du 28 mai
 
-recours selon l'article 34 de la loi du 22 novembre 1989 sur la privation de liberté à des fins d'assistance et
-sur d'autres mesures de l'assistance personnelle (LPLA) [Abrogée par L du 1. 2. 2012 sur la protection de
-l'enfant et de l'adulte (LPEA), RSB 213.316], l'article 41d de la loi du 2 décembre 1984 sur la santé publique
-(LSP) [RSB 811.01] et l'article 314a du Code civil suisse (CC) [RS 210].
+1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1] et la loi du 1er février 2012 sur la
+protection de l'enfant et de l'adulte (LPEA) [RSB 213.316] prévoient sa compétence. [Teneur du 14. 12.
+2012]
+
 Art. 29
 Compétences dans la Section pénale
 1 La première et la deuxième Chambre pénale connaissent
@@ -720,8 +720,8 @@ les juges suppléants de la Cour suprême,
 
 c
 
-les juges spécialisés du Tribunal de commerce et de la Commission de recours en matière de
-privation de liberté à des fins d'assistance.
+les juges spécialisés du Tribunal de commerce et du Tribunal de la protection de l'enfant et de
+l'adulte [Teneur du 14. 12. 2012] .
 
 Art. 33
 Tâches
@@ -746,6 +746,7 @@ Activités annexes et charges publiques
 
 remise au directoire. Celui-ci transmet la requête à la Direction de la magistrature avec une proposition à
 l'intention de la Commission de justice.
+
 2 La demande contient les informations nécessaires concernant le type et l'ampleur de l'activité annexe ou
 
 de la charge publique, ainsi qu'une estimation du temps nécessaire à son exercice.
@@ -827,6 +828,7 @@ données [LPD] [RSB 152.04]). Afin de garantir la sécurité des données élect
 4 Au surplus, les dispositions relatives à la remise et à la consultation des dossiers sont applicables.
 
 Art. 40
+
 Secret de fonction
 1 Tous les agents et agentes sont tenus au secret concernant les faits dont ils ont eu connaissance dans
 
@@ -876,3 +878,7 @@ le secrétaire général: Kohler
 Appendice
 23.12.2010 R
 ROB 11–70; en vigueur dès le 1. 1. 2011
+Modification
+14.12.2012 R
+ROB 13–8; R sur l'organisation judiciaire liée à l'exécution du droit de la protection de l'enfant et de
+l'adulte; en vigueur dès le 1. 1. 2013
