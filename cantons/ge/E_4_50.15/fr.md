@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 50.15"
 title: "Règlement sur le service de probation et d'insertion"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/177347/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/177348/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31593"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Rattachement et organisation
-1 Le service de probation et d'insertion (ci-après : service) dépend de l'office pénitentiaire.
+1 Le service de probation et d'insertion (ci-après : service) dépend de l'office cantonal de la détention. (4)
 2 Le service est composé d'une direction, de travailleurs sociaux, de maîtres socioprofessionnels, de formateurs d'adultes et de personnel administratif en nombre suffisant.
 Art. 2 Missions
 Missions découlant du code pénal
@@ -102,8 +102,8 @@ Art. 11(2) Recours
 2 Les articles 379 à 397 du code de procédure pénale suisse, du 5 octobre 2007, sont applicables.
 
 Chapitre V Dispositions finales et transitoires
-Art. 12 Instructions complémentaires
-La direction générale de l'office pénitentiaire et la direction du service édictent, sur la base du présent règlement, les instructions complémentaires nécessaires.
+Art. 12(4) Instructions complémentaires
+La direction générale de l'office cantonal de la détention et la direction du service édictent, sur la base du présent règlement, les instructions complémentaires nécessaires.
 Art. 13 Clause abrogatoire
 Le règlement du service du patronage, du 13 mars 1964, est abrogé.
 Art. 14 Entrée en vigueur
@@ -128,12 +128,15 @@ Entrée en vigueur
 18.05.2010
 06.04.2011
 03.09.2012
+19.12.2012
 
 18.05.2010
 14.04.2011
 03.09.2012
+01.01.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4)
 2. n.t. : 2°cons., 7/3, 11; a. : 3°cons.
 3. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4)
+4. n.t. : 1/1, 12
