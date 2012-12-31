@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/805"
 title: "Verordnung des EDI vom 23. November 2005 über die Kennzeichnung und Anpreisung von Lebensmitteln (LKV)"
 short: "LKV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ von Lebensmitteln
 817.022.21
 
 (LKV)
-vom 23. November 2005 (Stand am 1. Januar 2012)
+vom 23. November 2005 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Departement des Innern (EDI),
 
-gestützt auf die Artikel 10 Absatz 3, 26 Absätze 2, 5 und 5bis, 27 Absatz 3, 29
-Absatz 2 sowie 80 Absatz 9 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20051 (LGV),2
+gestützt auf die Artikel 10 Absatz 3, 26 Absätze 2, 5 und 6, 27 Absatz 3, 29 Absatz 2
+sowie 80 Absatz 9 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
+23. November 20051 (LGV),2
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -51,21 +52,22 @@ b.
 
 Verzeichnis der Zutaten (Art. 5–7);
 
-c.
-
-Hinweis auf allergene und andere Stoffe, die unerwünschte Reaktionen auslösen können (Art. 8);
-
 AS 2005 6159
 1
 SR 817.02
 2
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1029).
+Fassung gemäss Ziff. I der V des EDI vom 26. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6811).
 
 1
 
 817.022.21
 
 Lebensmittel und Gebrauchsgegenstände
+
+c.
+
+Hinweis auf allergene und andere Stoffe, die unerwünschte Reaktionen auslösen können (Art. 8);
 
 d.
 
@@ -144,10 +146,7 @@ gegebenenfalls weitere Hinweise nach den Artikeln 33–35.
 2 Die Angaben müssen direkt auf der Verpackung, Umhüllung oder auf Etiketten,
 
 die auf der Verpackung angebracht werden, stehen.
-3 Bei Mehrfachpackungen (mehrere gleiche oder verschiedene Produkte, die in einer
 
-neuen Verpackung zusammengefasst sind) kann auf die geforderten Angaben auf
-der äusseren Verpackung verzichtet werden, wenn:
 3
 4
 5
@@ -166,6 +165,10 @@ Kennzeichnung und Anpreisung
 
 817.022.21
 
+3 Bei Mehrfachpackungen (mehrere gleiche oder verschiedene Produkte, die in einer
+
+neuen Verpackung zusammengefasst sind) kann auf die geforderten Angaben auf
+der äusseren Verpackung verzichtet werden, wenn:
 a.
 
 die Angaben auf den darin enthaltenen Einzelpackungen angebracht sind;
@@ -217,12 +220,7 @@ falls erforderlich, seiner Verwendung.
 5 Eine Hersteller- oder Handelsmarke oder ein Fantasiename kann die Sachbezeich-
 
 nung nicht ersetzen.
-6 Bezeichnungen wie «-Façon», «-Typ», «-Genre» im Zusammenhang mit der Sach-
 
-bezeichnung sind verboten.
-7 Die Sachbezeichnung kann unterbleiben, wenn die Natur, Art, Sorte, Gattung und
-
-Beschaffenheit des betreffenden Lebensmittels ohne weiteres erkennbar ist.
 7
 
 SR 941.281
@@ -230,9 +228,16 @@ SR 941.281
 3
 
 817.022.21
-Art. 4
 
 Lebensmittel und Gebrauchsgegenstände
+
+6 Bezeichnungen wie «-Façon», «-Typ», «-Genre» im Zusammenhang mit der Sach-
+
+bezeichnung sind verboten.
+7 Die Sachbezeichnung kann unterbleiben, wenn die Natur, Art, Sorte, Gattung und
+
+Beschaffenheit des betreffenden Lebensmittels ohne weiteres erkennbar ist.
+Art. 4
 
 Geschützte Bezeichnungen
 
@@ -294,6 +299,16 @@ b.
 Der bei der Herstellung zugefügte Wasseranteil muss nicht angegeben werden, wenn die Verwendung von Wasser lediglich dazu dient, eine Zutat in
 konzentrierter oder getrockneter Form in ihren ursprünglichen Zustand zurückzuführen, oder wenn es sich um Aufgussflüssigkeiten handelt.
 
+SR 910.12
+SR 817.022.108
+SR 817.022.110
+
+Kennzeichnung und Anpreisung
+
+11
+
+817.022.21
+
 c.
 
 Die in konzentrierter oder getrockneter Form verwendeten und bei der Herstellung in ihren ursprünglichen Zustand zurückgeführten Zutaten können
@@ -302,18 +317,9 @@ angegeben werden.
 
 d.
 
-Bei konzentrierten oder getrockneten Lebensmitteln, denen bei der Zubereitung Wasser zugefügt werden muss, können Zutaten nach ihrem Massenan-
-
-SR 910.12
-SR 817.022.108
-SR 817.022.110
-
-Kennzeichnung und Anpreisung
-
-817.022.21
-
-teil am genussfertigen Lebensmittel angegeben werden; in diesem Fall muss
+Bei konzentrierten oder getrockneten Lebensmitteln, denen bei der Zubereitung Wasser zugefügt werden muss, können Zutaten nach ihrem Massenanteil am genussfertigen Lebensmittel angegeben werden; in diesem Fall muss
 dem Verzeichnis der Zutaten ein Hinweis vorausgehen wie: «Zusammensetzung der genussfertigen Zubereitung: …».
+
 e.
 
 Obst, Gemüse oder Pilze, von denen keines nach seinem Massenanteil deutlich dominiert und die, wenn sie in einer Mischung als Zutat eingesetzt werden, mit potenziell veränderlichen Anteilen verwendet werden, können im
@@ -349,28 +355,24 @@ Artikel 8:
 1. übertragene Zusatzstoffe nach Artikel 3 der Zusatzstoffverordnung des
 EDI vom 23. November 200511 (ZuV), wenn sie im Endprodukt technologisch nicht mehr wirksam sind;
 2. die in Zusatzstoffpräparaten nach Artikel 4 ZuV mitverwendeten Trägerstoffe und Trägerlösungsmittel sowie die in Aromen zulässigen Antioxidantien und Konservierungsmittel;
-3. Packgase nach Anhang 3 Ziffer 16;
-4. Zusatzstoffe, die als Verarbeitungshilfsstoffe verwendet werden.
-
-Art. 5a12
-
-Ausnahmen von der Angabepflicht
-
-Die Angabe der Zutaten ist nicht erforderlich bei:
-
-11
-12
 
 [AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute: die V vom 22. Juni 2007
 (SR 817.022.31).
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1029).
 
 5
 
 817.022.21
+3.
+4.
+Art. 5a12
 
 Lebensmittel und Gebrauchsgegenstände
 
+Packgase nach Anhang 3 Ziffer 16;
+Zusatzstoffe, die als Verarbeitungshilfsstoffe verwendet werden.
+Ausnahmen von der Angabepflicht
+
+Die Angabe der Zutaten ist nicht erforderlich bei:
 a.
 
 frischem Obst und Gemüse, einschliesslich Kartoffeln, das nicht geschält,
@@ -429,23 +431,22 @@ von Artikel 8, nur mit der Einzelbezeichnung oder der E-Nummer aufzuführen.
 1442, 1450, 1451) muss die Gattungsbezeichnung «modifizierte Stärke» nicht mit
 der Einzelbezeichnung oder der E-Nummer ergänzt werden. Könnte die modifizierte
 Stärke Gluten enthalten, so ist die Gattungsbezeichnung mit der Angabe der spezifischen pflanzlichen Herkunft (z.B. «modifizierte Weizenstärke») zu ergänzen.
+12
+
+6
+
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1029).
+
+Kennzeichnung und Anpreisung
+
+817.022.21
+
 7 Zuckeraustauschstoffe, die zu Süssungszwecken zugesetzt werden, können auch
 
 ohne Angabe der Gattungsbezeichnung «Süssungsmittel» angegeben werden.
 7bis Ethanol (Alkohol oder Ethylalkohol), das zu Konservierungszwecken zugesetzt
 
 wird, kann auch ohne Angabe der Gattungsbezeichnung «Konservierungsmittel/Konservierungsstoff» angegeben werden.13
-13
-
-6
-
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4981).
-
-Kennzeichnung und Anpreisung
-
-817.022.21
-
 8 Aromen müssen, unter Vorbehalt von Artikel 8, entweder mit dem Wort «Aroma»
 
 oder mit einer genaueren Bezeichnung oder einer Beschreibung des Aromas angegeben werden. Zusätzlich gilt:
@@ -480,7 +481,22 @@ Kilogramm oder Liter müssen den Hinweis «kann bei übermässigem Verzehr abfü
 Hinweis wie «unter Schutzatmosphäre verpackt» angegeben werden.
 12 Phantasie- und Markennamen dürfen nicht verwendet werden.
 
+13
+14
+15
+
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1029). Siehe auch die
+UeB dieser Änd. am Schluss dieses Textes.
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1029).
+
+7
+
+817.022.21
 Art. 7
+
+Lebensmittel und Gebrauchsgegenstände
 
 Angabe der zusammengesetzten Zutaten
 
@@ -491,20 +507,6 @@ Kakaobutter, Kakaomasse usw. besteht) und ist sie in einer Verordnung umschriebe
 wenn unmittelbar danach die Zusammensetzung der Zutat angegeben wird. Von den
 Zusatzstoffen müssen dabei nur diejenigen angegeben werden, die im Endprodukt
 noch technologisch wirksam sind. Artikel 8 bleibt vorbehalten.
-
-14
-15
-
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1029). Siehe auch die
-UeB dieser Änd. am Schluss dieses Textes.
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1029).
-
-7
-
-817.022.21
-
-Lebensmittel und Gebrauchsgegenstände
-
 2 Beträgt der Anteil der zusammengesetzten Zutat weniger als 5 Massenprozent des
 
 Endproduktes, so müssen nur die Zusatzstoffe deklariert werden, die im Endprodukt
@@ -532,6 +534,8 @@ vorhanden bleiben, müssen in jedem Fall im Verzeichnis der Zutaten deutlich bez
 Erdnussaroma»).
 1bis Die Angabe nach Absatz 1 ist nicht erforderlich:
 
+8
+
 a.
 
 wenn die Sachbezeichnung des Lebensmittels einen deutlichen Hinweis auf
@@ -541,8 +545,12 @@ b.
 
 für Käse, Butter, fermentierte Milch und Rahm, sofern es sich bei den Zutaten ausschliesslich um für die Herstellung notwendige Milchinhaltsstoffe,
 Enzyme und Mikroorganismen-Kulturen oder um für die Herstellung von
-Käse – ausgenommen Frisch- oder Schmelzkäse – notwendiges Salz handelt.16
 
+Kennzeichnung und Anpreisung
+
+817.022.21
+
+Käse – ausgenommen Frisch- oder Schmelzkäse – notwendiges Salz handelt.16
 2 Absatz 1 gilt sinngemäss auch für Verarbeitungshilfsstoffe, Trägerstoffe, Träger-
 
 lösungsmittel, in Aromen zulässige Antioxidantien und Konservierungsmittel sowie
@@ -550,19 +558,6 @@ lösungsmittel, in Aromen zulässige Antioxidantien und Konservierungsmittel sow
 3 Auf Zutaten nach den Absätzen 1 und 2 muss auch dann hingewiesen werden,
 
 wenn sie nicht absichtlich zugesetzt werden, sondern unbeabsichtigt in ein anderes
-16
-
-8
-
-Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009 (AS 2009 2025). Fassung
-gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
-(AS 2010 4649). Siehe auch die UeB der Änd. vom 11. Mai 2009 am Schluss dieses
-Textes.
-
-Kennzeichnung und Anpreisung
-
-817.022.21
-
 Lebensmittel gelangt sind (unbeabsichtigte Vermischungen oder Kontaminationen),
 sofern ihr Anteil folgendes Mass übersteigt oder übersteigen könnte:
 a.
@@ -598,21 +593,16 @@ zent ist jede Zutat im Sinne von Absatz 2, die in Anhang 1 aufgeführt ist, in d
 Etikettierung anzugeben. Diese Angabe umfasst das Wort «Enthält», gefolgt von der
 Bezeichnung der betreffenden Zutaten.18
 
-5. Abschnitt: Mengenmässige Angabe von Zutaten
-Art. 9
-
-Grundsatz und Ausnahmen
-
-1 Die Menge einer Zutat muss angegeben werden, wenn die Zutat:
-
-a.
+16
 
 17
 
 18
 
-in der Sachbezeichnung genannt ist (z.B. «Erdbeer-Joghurt», «Früchtesorbet», «Pizza mit Schinken»);
-
+Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009 (AS 2009 2025). Fassung
+gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4649). Siehe auch die UeB der Änd. vom 11. Mai 2009 am Schluss dieses
+Textes.
 Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009 (AS 2009 2025).
 Fassung gemäss Ziff. I der V des EDI vom 17. März 2010, in Kraft seit 1. April 2010
 (AS 2010 975). Siehe auch die UeB der Änd. vom 11. Mai 2009 am Schluss dieses
@@ -625,6 +615,17 @@ Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2
 817.022.21
 
 Lebensmittel und Gebrauchsgegenstände
+
+5. Abschnitt: Mengenmässige Angabe von Zutaten
+Art. 9
+
+Grundsatz und Ausnahmen
+
+1 Die Menge einer Zutat muss angegeben werden, wenn die Zutat:
+
+a.
+
+in der Sachbezeichnung genannt ist (z.B. «Erdbeer-Joghurt», «Früchtesorbet», «Pizza mit Schinken»);
 
 b.
 
@@ -677,14 +678,18 @@ Ausgestaltung der Mengenangabe
 Zeitpunkt der Verarbeitung.
 2 Abweichend von Absatz 1 gilt:
 
-10
-
 a.
+
+10
 
 Bei Lebensmitteln, denen durch Hitzebehandlung oder in anderer Weise
 Wasser entzogen wurde, ist die Menge der verarbeiteten Zutaten in Massenprozent, bezogen auf das Endprodukt, anzugeben. Übersteigt die Menge einer
 solchen Zutat oder die in der Kennzeichnung anzugebende Gesamtmenge aller Zutaten 100 Massenprozent, so ist stattdessen das Gewicht der für die
 Herstellung von 100 g des Endproduktes verwendeten Zutaten anzugeben.
+
+Kennzeichnung und Anpreisung
+
+817.022.21
 
 b.
 
@@ -696,11 +701,7 @@ c.
 Die Menge der Zutaten, die in konzentrierter oder getrockneter Form verwendet und bei der Herstellung in ihren ursprünglichen Zustand zurückgeführt werden, kann nach ihrem Massenanteil vor dem Eindicken oder
 Trocknen angegeben werden.
 
-Kennzeichnung und Anpreisung
-
 d.
-
-817.022.21
 
 Bei konzentrierten oder getrockneten Lebensmitteln, denen bei der Zubereitung Wasser zugefügt werden muss, kann die Menge der Zutaten nach ihrem
 Massenanteil am genussfertigen Lebensmittel angegeben werden.
@@ -742,24 +743,11 @@ Samen und ähnlichen Erzeugnissen (Sprossen von Hülsenfrüchten usw.);
 
 abis.20 Wein, Likörwein, Schaumwein, aromatisiertem Wein und ähnlichen Erzeugnissen aus andern Früchten als Weintrauben sowie bei aus Weintrauben
 oder Traubenmost hergestellten alkoholischen Getränken;
-b.21 alkoholischen Getränken mit einem Alkoholgehalt von 10 oder mehr Volumenprozent;
-
 19
 20
-21
-
-c.
-
-Essig;
-
-d.
-
-Speisesalz;
 
 SR 817.024.1
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4981).
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4981).
 
 11
@@ -767,6 +755,15 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2
 817.022.21
 
 Lebensmittel und Gebrauchsgegenstände
+
+b.21 alkoholischen Getränken mit einem Alkoholgehalt von 10 oder mehr Volumenprozent;
+c.
+
+Essig;
+
+d.
+
+Speisesalz;
 
 e.
 
@@ -821,15 +818,28 @@ genannt wird; «da consumare preferibilmente entro fine …» in den übrigen F�
 2 In Verbindung mit dem Wortlaut von Absatz 1 ist das Datum selbst anzugeben
 
 oder die Stelle, wo es auf der Packung zu finden ist.
-3 Das Datum besteht aus der unverschlüsselten Angabe in der Reihenfolge Tag,
 
-Monat und Jahr.
-4 Folgende reduzierte Datumangaben sind möglich, wenn die Haltbarkeit beträgt:
-
+21
 22
 23
 
 12
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4981).
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+
+Kennzeichnung und Anpreisung
+
+817.022.21
+
+3 Das Datum besteht aus der unverschlüsselten Angabe in der Reihenfolge Tag,
+
+Monat und Jahr.
+4 Folgende reduzierte Datumangaben sind möglich, wenn die Haltbarkeit beträgt:
 
 a.
 
@@ -840,16 +850,7 @@ b.
 mehr als drei Monate, jedoch höchstens 18 Monate: Angabe von Monat und
 Jahr;
 
-Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4981).
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4981).
-
-Kennzeichnung und Anpreisung
-
 c.
-
-817.022.21
 
 mehr als 18 Monate: Angabe des Jahres.
 
@@ -912,6 +913,13 @@ charakteristischen Eigenschaften oder eine neue Sachbezeichnung erhalten hat.
 oder lässt sich das Land, aus dem die Rohstoffe oder Zutaten stammen, nicht eindeutig bestimmen, so ist der kleinste geografische Raum anzugeben, aus dem das
 Lebensmittel, die Rohstoffe oder die Zutaten stammen (z.B. «Schnittsalat aus der
 Europäischen Union», «Fisch aus der Ostsee»).
+
+13
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
 6 Auf die Angabe des Produktionslandes kann verzichtet werden, wenn dieses aus
 
 der Sachbezeichnung oder aus der Adresse nach Artikel 2 Absatz 1 Buchstabe f
@@ -924,13 +932,6 @@ Bei Rohstoffen
 
 Produktionsland von Rohstoffen in Lebensmitteln ist im Verzeichnis der
 Zutaten des Lebensmittels anzugeben, wenn:
-
-13
-
-817.022.21
-
-Lebensmittel und Gebrauchsgegenstände
-
 a.
 
 der Anteil des Rohstoffs am Enderzeugnis mehr als 50 Massenprozent beträgt;
@@ -1111,6 +1112,13 @@ d.27 Zucker: alle in Lebensmitteln vorhandenen Mono- und Disaccharide, ausgenomm
 
 16
 
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4981).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4649).
+
+Kennzeichnung und Anpreisung
+
 e.
 
 Fett: alle Lipide, einschliesslich Phospholipide;
@@ -1118,12 +1126,6 @@ Fett: alle Lipide, einschliesslich Phospholipide;
 f.
 
 gesättigte Fettsäuren: Fettsäuren ohne Doppelbindung;
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4981).
-Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
-(AS 2010 4649).
-
-Kennzeichnung und Anpreisung
 
 817.022.21
 
@@ -1173,14 +1175,10 @@ Erforderliche Angaben
 
 Reihenfolge und wo möglich in einer Tabelle zusammengefasst, folgende Angaben
 enthalten:
-a.
 
 28
 29
 30
-
-Energiewert (Brennwert) und Gehalt an Eiweiss, Kohlenhydraten und Fett;
-oder
 
 Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 2025).
@@ -1190,9 +1188,15 @@ Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1029).
 17
 
 817.022.21
-b.
 
 Lebensmittel und Gebrauchsgegenstände
+
+a.
+
+Energiewert (Brennwert) und Gehalt an Eiweiss, Kohlenhydraten und Fett;
+oder
+
+b.
 
 Energiewert (Brennwert) und Gehalt an Eiweiss, Kohlenhydraten, Zucker,
 Fett, gesättigten Fettsäuren, Nahrungsfasern und Natrium.
@@ -1379,13 +1383,6 @@ Nährstoff
 In diesem Abschnitt bedeutet Nährstoff ein Protein, ein Kohlenhydrat, ein Fett,
 einen Ballaststoff, Natrium, Vitamine und Mineralstoffe, sowie jeder Stoff, der zu
 einer dieser Kategorien gehört oder Bestandteil eines Stoffes aus einer dieser Kategorien ist.
-Art. 29c
-
-Nährwertbezogene Angaben: Allgemeine Bestimmungen
-
-1 Nährwertbezogene Angaben sind sprachliche oder bildliche Angaben, einschliess-
-
-lich grafische Elemente oder Symbole jeder Form, mit denen erklärt, suggeriert oder
 
 34
 35
@@ -1400,8 +1397,15 @@ SR 817.022.102
 
 Kennzeichnung und Anpreisung
 
+Art. 29c
+
 817.022.21
 
+Nährwertbezogene Angaben: Allgemeine Bestimmungen
+
+1 Nährwertbezogene Angaben sind sprachliche oder bildliche Angaben, einschliess-
+
+lich grafische Elemente oder Symbole jeder Form, mit denen erklärt, suggeriert oder
 auch nur mittelbar zum Ausdruck gebracht wird, dass ein Lebensmittel besondere
 positive Nährwerteigenschaften besitzt, und zwar:
 a.
@@ -1450,10 +1454,6 @@ Nährwertbezogene Angaben: Besondere Bestimmungen
 nur nährwertbezogene Angaben zulässig, die sich auf einen geringen Alkoholgehalt
 oder eine Reduzierung des Alkoholgehalts oder eine Reduzierung des Energiewerts
 (Brennwerts) beziehen.
-2 Vergleichende Angaben sind nur zwischen Lebensmitteln derselben Kategorie und
-
-unter Berücksichtigung einer Reihe von Lebensmitteln dieser Kategorie zulässig.
-Dabei ist der Unterschied in der Menge eines Nährstoffs oder im Energiewert
 
 37
 38
@@ -1469,6 +1469,10 @@ Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2
 
 Lebensmittel und Gebrauchsgegenstände
 
+2 Vergleichende Angaben sind nur zwischen Lebensmitteln derselben Kategorie und
+
+unter Berücksichtigung einer Reihe von Lebensmitteln dieser Kategorie zulässig.
+Dabei ist der Unterschied in der Menge eines Nährstoffs oder im Energiewert
 (Brennwert) anzugeben. Der Vergleich muss sich auf dieselbe Menge des Lebensmittels beziehen.
 3 Vergleichende
 
@@ -1529,14 +1533,14 @@ b.
 Informationen zur Menge des Lebensmittels und zum Verzehrsmuster, die
 erforderlich sind, um die behauptete positive Wirkung zu erzielen;
 
+Kennzeichnung und Anpreisung
+
+817.022.21
+
 c.
 
 gegebenenfalls einen Hinweis an Personen, die es vermeiden sollten, dieses
 Lebensmittel zu verzehren;
-
-Kennzeichnung und Anpreisung
-
-817.022.21
 
 d.
 
@@ -1611,18 +1615,19 @@ g.
 dürfen nicht zum übermässigen Verzehr des entsprechenden Lebensmittels
 ermutigen oder diesen wohlwollend darstellen;
 
+23
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
 h.
 
 dürfen nicht erklären, suggerieren oder auch nur mittelbar zum Ausdruck
 bringen, dass eine ausgewogene und abwechslungsreiche Ernährung generell
 nicht die erforderlichen Mengen an Nährstoffen liefern kann;
 
-23
-
-817.022.21
 i.
-
-Lebensmittel und Gebrauchsgegenstände
 
 dürfen nicht durch eine Textaussage oder durch Darstellungen in Form von
 Bildern, grafischen Elementen oder symbolischen Darstellungen auf Veränderungen bei Körperfunktionen Bezug nehmen, die bei den Konsumentinnen
@@ -1707,6 +1712,10 @@ bringen ist, auch Lebensmittel, für die das Identitätskennzeichen nicht vorges
 flüssige, granulat- oder pulverförmige Erzeugnisse tierischer Herkunft
 oder Fischereierzeugnisse als Massengut befördert, so ist keine Identitätskennzeichnung erforderlich, wenn die Begleitdokumente die Angaben des Identitätskennzeichens enthalten.
 
+5 Rohstoffen zur Herstellung von Gelatine und Kollagen muss beim Transport oder
+
+der Lieferung an eine Sammelstelle oder Gerberei sowie bei der Lieferung an einen
+Gelatine- oder Kollagenverarbeitungsbetrieb an Stelle des Identitätskennzeichens ein
 39
 40
 41
@@ -1739,10 +1748,6 @@ Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 
 
 Lebensmittel und Gebrauchsgegenstände
 
-5 Rohstoffen zur Herstellung von Gelatine und Kollagen muss beim Transport oder
-
-der Lieferung an eine Sammelstelle oder Gerberei sowie bei der Lieferung an einen
-Gelatine- oder Kollagenverarbeitungsbetrieb an Stelle des Identitätskennzeichens ein
 Dokument beigefügt sein, aus dem der Herkunftsbetrieb hervorgeht und das die
 Angaben nach Anhang 5 enthält.
 Art. 31
@@ -1788,6 +1793,7 @@ Betriebs enthalten, in dem diese Arbeitsgänge stattgefunden haben.
 5 Wird das Identitätskennzeichen direkt auf dem Erzeugnis selbst angebracht, so
 
 müssen die verwendeten Farbstoffe gemäss Anhang 7 ZuV50 zugelassen sein.51
+
 46
 47
 48
@@ -2154,6 +2160,7 @@ gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
 Lebensmittel und Gebrauchsgegenstände
 
 2ter Die Geltungsdauer von Absatz 2 wird bis zum 31. Dezember 2012 verlängert.69
+2quater Die Geltungsdauer von Absatz 2 wird bis zum 31. Dezember 2013 verlängert.70
 3 Produkte mit bereits vor dem 1. Januar 2005 bestehenden Handelsmarken oder
 
 Markennamen, die den Änderungen vom 7. März 2008 dieser Verordnung nicht
@@ -2163,36 +2170,48 @@ entsprechen, dürfen noch bis zum 19. Januar 2022 nach bisherigem Recht an Konsu
 betroffenen Lebensmittel nach Anhang 1 gilt eine Übergangsfrist bis zum 31. März
 2009.
 
-Übergangsbestimmung zur Änderung vom 11. Mai 200970
+Übergangsbestimmung zur Änderung vom 11. Mai 200971
 Lebensmittel, die Artikel 8 Absätze 1bis, 3 Buchstabe d und 8 sowie dem Anhang 1
 in der Fassung der Änderung vom 11. Mai 2009 dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. Oktober 2011, Lebensmittel, die den andern Bestimmungen dieser Änderung nicht entsprechen, noch bis zum 31. Oktober 2012 nach
 bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen
 noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten
 abgegeben werden.
 
-Übergangsbestimmung zur Änderung vom 13. Oktober 201071
+Übergangsbestimmung zur Änderung vom 13. Oktober 201072
 Lebensmittel, die der Änderung vom 13. Oktober 2010 dieser Verordnung nicht
 entsprechen, dürfen noch bis zum 31. Oktober 2011 (1 Jahr nach Inkrafttreten) nach
 bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen
 noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten
 abgegeben werden.
 
+Übergangsbestimmung zur Änderung vom 26. November 201273
+Gesundheitsbezogene Angaben nach Anhang 8, die den Bestimmungen gemäss der
+Änderung vom 26. November 2012 dieser Verordnung nicht entsprechen, dürfen
+noch bis zum 31. Dezember 2013 nach bisherigem Recht weiter verwendet werden.
+Entsprechend gekennzeichnete Lebensmittel dürfen noch bis zur Erschöpfung der
+Bestände an Konsumentinnen und Konsument abgegeben werden.
+
 69
 70
 71
+72
+73
 
 32
 
 Eingefügt durch Ziff. I der V des EDI vom 6. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6255).
+Eingefügt durch Ziff. I der V des EDI vom 26. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6811).
 AS 2009 2025. Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4649).
 AS 2010 4649
+AS 2012 6811
 
 Kennzeichnung und Anpreisung
 
 817.022.21
-Anhang 172
+Anhang 174
 (Art. 8 Abs. 1 und 8)
 
 Zutaten, die Allergien oder andere unerwünschte Reaktionen
@@ -2244,7 +2263,7 @@ Und daraus gewonnene Erzeugnisse, soweit das Verfahren, das sie durchlaufen habe
 Allergenität, die von der European Food Safety Authority (EFSA) für das entsprechende
 Erzeugnis ermittelt wurde, aus dem sie gewonnen wurden, wahrscheinlich nicht erhöht.
 
-72
+74
 
 Fassung gemäss Ziff. II der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 2025). Siehe auch die UeB dieser Änd. hiervor.
@@ -2284,7 +2303,7 @@ Sellerie und daraus gewonnene Erzeugnisse;
 
 Kennzeichnung und Anpreisung
 
-Anhang 273
+Anhang 275
 (Art. 6 Abs. 2)
 
 Klassen von Zutaten, die statt mit der Sachbezeichnung
@@ -2347,7 +2366,7 @@ ausmachen
 
 «Kräuter» oder «Kräutermischung»
 
-73
+75
 
 Fassung gemäss Ziff. II der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 2025).
@@ -2608,7 +2627,7 @@ Stoffe mit ausschliesslich süssem, saurem oder salzigem Geschmack.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 474
+Anhang 476
 (Art. 28)
 
 Umrechnungsfaktoren zur Berechnung des Energiewerts
@@ -2653,7 +2672,7 @@ Erythrit
 
 0 kJ/g entspricht 0 kcal/g
 
-74
+76
 
 40
 
@@ -2705,7 +2724,7 @@ Name und Adresse des Empfängers:
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 675
+Anhang 677
 (Art. 35a)
 
 Kennzeichnung von Lebensmitteln, die Süssholz (Lakritze)
@@ -2777,7 +2796,7 @@ Der Gehalt an Glycyrrhizinsäure, einem natürlichen Bestandteil von Süssholz o
 Lakritze, bezieht sich auf das konsumfertige oder gemäss Anweisungen des Herstellers
 rekonstituierte Erzeugnis.
 
-75
+77
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 15. Nov. 2006 (AS 2006 4981).
 Fassung gemäss Ziff. II der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
@@ -2789,7 +2808,7 @@ Fassung gemäss Ziff. II der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2
 
 Kennzeichnung und Anpreisung
 
-Anhang 776
+Anhang 778
 (Art. 29c Abs. 2 und 29d Abs. 1)
 
 Nährwertbezogene Angaben und Voraussetzungen
@@ -2830,7 +2849,7 @@ Fettarm
 Die Angabe, ein Lebensmittel sei fettarm, sowie jegliche Angabe, die für die Konsumentinnen und Konsumenten voraussichtlich dieselbe Bedeutung hat, ist nur
 zulässig, wenn das Produkt:
 
-76
+78
 
 a.
 
@@ -3081,7 +3100,7 @@ sowie jegliche Angabe, die für die Konsumentinnen und Konsumenten voraussichtli
 mindestens 30 % gegenüber einem vergleichbaren Produkt ausmacht.
 2 Für Mikronährstoffe ist ein 10-prozentiger Unterschied der empfohlenen Tages-
 
-dosen gemäss Anhang 1 der Verordnung des EDI vom 23. November 200577 über
+dosen gemäss Anhang 1 der Verordnung des EDI vom 23. November 200579 über
 den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln zulässig.
 3 Für Natrium oder den entsprechenden Gehalt an Salz ist ein 25-prozentiger Unter-
 
@@ -3092,7 +3111,7 @@ Leicht/Light
 Konsumentinnen und Konsumenten voraussichtlich dieselbe Bedeutung hat, muss
 dieselben Bedingungen erfüllen wie die Angabe «reduziert».
 
-77
+79
 
 48
 
@@ -3115,290 +3134,2437 @@ dieser Angabe der Ausdruck «von Natur aus/natürlich» vorangestellt werden.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 878
-(Art. 29f Abs. 2, 29g Abs. 1 und 29h Abs. 2)
+Anhang 880
+(Art. 29f Abs. 2 und 29h Abs. 2)
 
-Zulässige gesundheitsbezogene Angaben für Vitamine
-und Mineralstoffe, andere Nährstoffe und Inhaltsstoffe
-sowie die Voraussetzungen für ihre Verwendung
-A. Vitamine und Mineralstoffe
-Nährstoff
+Zulässige gesundheitsbezogene Angaben für Lebensmittel, Lebensmittelbestandteile, Lebensmittelinhaltsstoffe
+und Lebensmittelkategorien sowie die Voraussetzungen für ihre Verwendung
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
 
-Zulässige Angaben, falls mindestens 30 % der empfohlenen
-Tagesdosen für Erwachsene in der Tagesration enthalten sind
-(Anhänge 1 und 3 der V des EDI vom 23. Nov. 200579 über den
-Zusatz essenzieller oder physiologisch nützlicher Stoffe zu
-Lebensmitteln)
+Angabe
 
-Vitamin A
+Verwendungsbedingungen
 
-Ist für das normale Wachstum notwendig. Ist am Sehvorgang/an der Zelldifferenzierung beteiligt. Dient dem
-Unterhalt der Gewebe, der Hautoberfläche und der Schleimhäute.
+-Linolensäure
+(ALA)
 
-β-Carotin
-(Provitamin A)
+ALA trägt zur Aufrechterhaltung eines
+normalen Cholesterinspiegels im Blut bei
 
-Dient unter anderem dem Unterhalt der Gewebe, der Hautoberfläche und der Schleimhäute. Kann als Antioxidans
-Sauerstoffradikale abfangen.
+α-Linolensäure
+(ALA) und
+Linolsäure
 
-Vitamin B1
-(Thiamin)
+Essenzielle Fettsäuren werden für ein gesundes Wachstum und eine gesunde Entwicklung
+bei Kindern benötigt.
 
-Ist notwendig zur Erhaltung des Kohlenhydratstoffwechsels
-(Zucker, Stärke) sowie zur Bereitstellung/Freisetzung von
-Energie. Zur Erhaltung der normalen Funktion des Nervensystems.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine ALA-Quelle
+gemäss Anhang 7 dieser Verordnung erfüllen. Information an die Konsumentinnen und Konsumenten, dass
+sich die positive Wirkung bei einer täglichen Aufnahme
+von 2 g ALA einstellt.
+Information an die Konsumentinnen und Konsumenten,
+dass sich die positive Wirkung bei einer täglichen
+Aufnahme von Linolsäure in einer Menge von 1 % des
+gesamten Energiebedarfs und von α-Linolensäure in
+einer Menge von 0,2 % des gesamten Energiebedarfs
+einstellt.
 
-Vitamin B2
-(Riboflavin)
-
-Ist an den Stoffwechselvorgängen zur Energiegewinnung
-beteiligt. Ist notwendig für das normale Wachstum. Ist
-notwendig für die Blutbildung. Dient dem Unterhalt der
-Gewebe der Hautoberfläche und der Schleimhäute.
-
-Niacin (Vitamin PP)
-
-Ist notwendig für die normale Funktion der Haut, des
-Nervensystems und des Gesamtstoffwechsels.
-
-Vitamin B6
-
-Ist notwendig für den Stoffwechsel der Eiweisse und deren
-Bestandteile (Peptide und Aminosäuren).
-
-Vitamin B12
-
-Ist notwendig für die Blutbildung.
-
-B-Complex
-
-Dient der Erhaltung der Funktionen des Nervensystems.
-(Weitere Anpreisungen wie bei den einzelnen B-Vitaminen)
-
-Folsäure/Folacin
-
-Ist notwendig für die Blutbildung. Ist notwendig für die
-Entwicklung des Neuralrohres des ungeborenen Kindes.
-
-78
-79
+80
 
 50
 
-Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1029).
-SR 817.022.32
+Einschränkungen/Warnhinweise
 
-Kennzeichnung und Anpreisung
+Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1029). Fassung gemäss Ziff. II der V des EDI vom 26. Nov. 2012, in Kraft seit
+1. Jan. 2013 (AS 2012 6811). Siehe auch die UeB dieser Änd. hiervor.
 
 817.022.21
 
-Nährstoff
+Kennzeichnung und Anpreisung
 
-Zulässige Angaben, falls mindestens 30 % der empfohlenen
-Tagesdosen für Erwachsene in der Tagesration enthalten sind
-(Anhänge 1 und 3 der V des EDI vom 23. Nov. 2005 über den
-Zusatz essenzieller oder physiologisch nützlicher Stoffe zu
-Lebensmitteln)
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
 
-Vitamin C
+Angabe
 
-Ist notwendig für die Erhaltung von gesunden Knochen,
-Zähnen, Zahnfleisch und Blutgefässen. Ist an der Absorption
-von Eisen beteiligt. Hat die Funktion eines Antioxidans.
+Verwendungsbedingungen
 
-Vitamin D
+Arabinoxylan,
+hergestellt aus
+Weizenendosperm
 
-Dient der Erhaltung von gesunden Knochen, vor allem in
-Kindheit und Alter. Reguliert die Absorption von Calcium
-und Phosphat.
+Die Aufnahme von Arabinoxylan als
+Bestandteil einer Mahlzeit trägt dazu bei,
+dass der Blutzuckerspiegel nach der Mahlzeit
+weniger stark ansteigt
 
-Vitamin E
+Beta-Glucane
 
-Ist notwendig für die Erhaltung der Muskelfunktionen.
-Stabilisiert ungesättigte Fettsäuren und Zellmembrane. Kann
-als Antioxidans freie Radikale abfangen.
+Beta-Glucane tragen zur Aufrechterhaltung
+eines normalen Cholesterinspiegels im Blut
+bei
 
-Vitamin K
+Beta-Glucane aus
+Hafer und Gerste
 
-Erhält die normale Gerinnungsfähigkeit des Blutes.
+Die Aufnahme von Beta-Glucanen aus Hafer
+oder Gerste als Bestandteil einer Mahlzeit
+trägt dazu bei, dass der Blutzuckerspiegel
+nach der Mahlzeit weniger stark ansteigt
 
-Biotin
-
-Spielt eine Rolle im Stoffwechsel der Aminosäuren.
-
-Pantothensäure
-
-Ist an den Stoffwechselvorgängen zur Energiegewinnung
-beteiligt.
-
-Kalzium
-
-Ist ein wichtiger Bestandteil/Baustein von Knochen und
-Zähnen. Spielt eine wichtige Rolle bei der Reizübertragung
-im Nervensystem. Lebensnotwendiger Mineralstoff für den
-Aufbau von Knochen und Zähnen. Für gesunden Knochenbau und starke Zähne.
-
-Eisen
-
-Ist notwendig für die Blutbildung und den Transport von
-Sauerstoff in die Gewebe zur Energiegewinnung.
-
-Iod
-
-Ist notwendig für die normale Schilddrüsenfunktion.
-
-Phosphor
-
-Ist als Calciumsalz notwendiger Bestandteil der Knochen. Ist
-notwendig für die Zellfunktionen.
-
-Magnesium
-
-Ist Bestandteil von Knochen und Zähnen. Spielt wichtige
-Rolle im Energiestoffwechsel. Ist für eine normale Muskelfunktion und für den Energiestoffwechsel unerlässlich. Spielt
-eine Rolle im Skelettaufbau. Spielt eine wichtige Rolle bei
-der Reizübertragung im Nervensystem bei der Muskelkontraktion.
-
-Zink
-
-Ist notwendig für diverse Stoffwechselfunktionen. Ist an
-vielen Stoffwechselprozessen beteiligt. Ist notwendig für den
-Aufbau körpereigener Eiweisse. Ist notwendig zur Erhaltung
-des normalen Stoffwechsels der Eiweisse, der Kohlenhydrate, der Fette und zur Energiegewinnung.
-
-Selen
-
-Schützt den Organismus vor Oxidationsreaktionen. Hat
-antioxidative Eigenschaften.
+Die Angabe darf nur für Lebensmittel verwendet werden, die mindestens 8 g Arabinoxylan (AX)-reiche
+Fasern aus Weizenendosperm (mit einem Gewichtsanteil von mindestens 60 % AX) je 100 g verfügbare
+Kohlenhydrate in einer angegebenen Portion als
+Bestandteil der Mahlzeit enthalten. Damit die Angabe
+zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich die positive
+Wirkung einstellt, wenn Arabinoxylan (AX)-reiche
+Fasern aus Weizenendosperm als Bestandteil der
+Mahlzeit aufgenommen werden.
+Die Angabe darf nur für Lebensmittel verwendet werden, die mindestens 1 g Beta-Glucane aus Hafer, Haferkleie, Gerste oder Gerstenkleie bzw. aus Gemischen
+dieser Getreide je angegebene Portion enthalten. Damit
+die Angabe zulässig ist, sind die Konsumentinnen und
+Konsumenten darüber zu unterrichten, dass sich die
+positive Wirkung bei einer täglichen Aufnahme von 3 g
+Beta-Glucanen aus Hafer, Haferkleie, Gerste oder
+Gerstenkleie bzw. aus Gemischen dieser Getreide
+einstellt.
+Die Angabe darf nur für Lebensmittel verwendet werden, die mindestens 4 g Beta-Glucane aus Hafer oder
+Gerste je 30 g verfügbare Kohlenhydrate in einer
+angegebenen Portion als Bestandteil der Mahlzeit
+enthalten. Damit die Angabe zulässig ist, sind die
+Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich die positive Wirkung einstellt, wenn
+Beta-Glucane aus Hafer oder Gerste als Bestandteil der
+Mahlzeit aufgenommen werden.
 
 51
+
+Einschränkungen/Warnhinweise
 
 817.022.21
 
 Lebensmittel und Gebrauchsgegenstände
 
-Nährstoff
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
 
-Zulässige Angaben, falls mindestens 30 % der empfohlenen
-Tagesdosen für Erwachsene in der Tagesration enthalten sind
-(Anhänge 1 und 3 der V des EDI vom 23. Nov. 2005 über den
-Zusatz essenzieller oder physiologisch nützlicher Stoffe zu
-Lebensmitteln)
+Angabe
 
-Vitamine A, C, E
-und Selen
+Verwendungsbedingungen
 
-Haben antioxidative Eigenschaften. Können als Antioxidantien freie Radikale und hochreaktive Sauerstoffverbindungen
-abfangen. Sind wichtig zur Erhaltung und Funktion der
-Zelle. Helfen die Zellfunktionen zu erhalten.
+Einschränkungen/Warnhinweise
 
-Allg. Vitamine
-und Mineralstoffe
+Betain
 
-Vitamine sind lebensnotwendige Stoffe, die dem Körper mit
-der Nahrung zugeführt werden. Mineralstoffe sind für den
-Stoffwechsel unerlässlich.
+Betain trägt zu einem normalen
+Homocystein-Stoffwechsel bei
 
-B. Andere Nährstoffe
-Andere Nährstoffe
+Damit die Angabe zulässig ist, sind
+die Konsumentinnen und Konsumenten darüber zu unterrichten,
+dass eine tägliche Aufnahme von
+mehr als 4 g den Blut-Cholesterinspiegel erheblich erhöhen kann.
 
-Individuelle Voraussetzungen sowie zulässige Angaben
+Biotin
 
-Ballaststoffe/Nahrungsfasern
+Biotin trägt zu einem normalen Energiestoffwechsel bei
 
-Voraussetzungen für hohen Nahrungsfaser- beziehungsweise
-Ballaststoffgehalt gemäss Anhang 7; Nahrungsfaser- beziehungsweise ballaststoffreiche Lebensmittel können die
-Verdauung günstig beeinflussen.
+Biotin
 
-Oligofructose, Inulin
+Biotin trägt zu einer normalen Funktion
+des Nervensystems bei
 
-Stimulieren das Wachstum von Bifidobakterien im Darm.
-Sie haben einen bifidogenen Effekt. Beeinflussen die
-Darmflora positiv. Sie zählen zu den nichtverdaulichen
-Nahrungsfasern, welche das Wachstum der Bifidobakterien
-stimulieren. Mindestmenge 4 g Inulin pro Tagesration.
+Biotin
 
-Fettsäuren
-– Linolsäure (n-6)
-– AlphaLinolensäure (n-3)
-– Omega-3Fettsäuren
+Biotin trägt zu einem normalen Stoffwechsel
+von Makronährstoffen bei
 
-Unterstützen die Funktionen des menschlichen Körpers, um
-die Gesundheit zu erhalten. Tragen zur normalen
-Entwicklung und zum Wachstum des Organismus bei.
-Omega-3-Fettsäuren werden in die Zellmembran eingebaut
-und sind notwendig für deren Aufbau und deren Funktion.
-Omega-3-Fettsäuren haben einen Einfluss auf die Blutfettregulation. Sie leisten im Rahmen einer ausgewogenen
-Ernährung einen Beitrag für die Gesundheit.
-Es müssen mindestens 30 % der empfohlenen Tagesdosis in
-der Tagesration enthalten sein (Anhang 1 der Verordnung
-des EDI vom 23. November 2005 über den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln).
-Gehalt an Fett und Cholesterin: Für tierische Lebensmittel,
-ausser für Wassertiere, sowie für zusammengesetzte Lebensmittel, die tierische Anteile enthalten, gelten folgende
-Voraussetzungen, sofern sie in Form von konventionellen
-Lebensmitteln und nicht in Form von Kapseln oder Tabletten
-vertrieben werden: Sie müssen fettarm, arm an gesättigten
+Biotin
+
+Biotin trägt zur normalen psychischen
+Funktion bei
+
+Biotin
+
+Biotin trägt zur Erhaltung normaler Haare
+bei
+
+Biotin
+
+Biotin trägt zur Erhaltung normaler Schleimhäute bei
+
+Biotin
+
+Biotin trägt zur Erhaltung normaler Haut bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die mindestens 500 mg Betain je angegebene
+Portion enthalten. Damit die Angabe zulässig ist, sind
+die Konsumentinnen und Konsumenten darüber zu
+unterrichten, dass sich die positive Wirkung bei einer
+täglichen Aufnahme von 1,5 g Betain einstellt.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Biotinquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Biotinquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Biotinquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Biotinquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Biotinquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Biotinquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Biotinquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
 
 52
 
-Kennzeichnung und Anpreisung
-
-Andere Nährstoffe
-
 817.022.21
 
-Individuelle Voraussetzungen sowie zulässige Angaben
+Kennzeichnung und Anpreisung
 
-Fettsäuren sowie cholesterinfrei gemäss Anhang 7 sein.
-Höhere Gehalte an Tocopherolen als Antioxidantien sind
-notwendig: Die Produkte, die mehrfach ungesättigte Fettsäuren enthalten, müssen Tocopherole als Antioxidantien in
-ausreichender Menge enthalten. Das heisst mindestens
-0,4 mg Tocopherol pro Gramm Dienfettsäure-Äquivalent
-(z.B. bei 1 g Linolsäure (Dienfettsäure) muss mit 0,4 mg
-Tocopherol angereichert werden).
-Qualität der Fettsäuren: Die Qualität der eingesetzten Fettsäuren muss den Anforderungen des Codex Alimentarius
-entsprechen.
-Fettsäuren
-Eicosapentaensäure
-(EPA) +
-Doco-sahexaensäure
-(DHA) (n-3)
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
 
-EPA und DHA werden in die Zellmembran eingebaut und
-sind notwendig für deren Aufbau und deren Funktion. EPA
-und DHA haben einen Einfluss auf die Blutfettregulation.
-EPA und DHA leisten im Rahmen einer ausgewogenen
-Ernährung einen Beitrag für die Gesundheit. DHA ist ein
-wichtiger Bestandteil der Sehzellen sowie der reizleitenden
-Membranen des Gehirns, deshalb ist sie wichtig für deren
-Entwicklung und Funktion.
-Es müssen mindestens 30 % der empfohlenen Tagesdosis in
-der Tagesration enthalten sein (Anhang 1 der Verordnung
-des EDI vom 23. November 2005 über den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln).
-Gehalt an Fett und Cholesterin: Für tierische Lebensmittel,
-ausser für Wassertiere, sowie für zusammengesetzte Lebensmittel, die tierische Anteile enthalten, gelten folgende
-Voraussetzungen, sofern sie in Form von konventionellen
-Lebensmitteln und nicht in Form von Kapseln oder Tabletten
-vertrieben werden: Sie müssen fettarm, arm an gesättigten
-Fettsäuren sowie cholesterinfrei gemäss Anhang 7 sein.
-Höhere Gehalte an Tocopherolen als Antioxidantien sind
-notwendig: Die Produkte, die mehrfach ungesättigte Fettsäuren enthalten, müssen Tocopherole als Antioxidantien in
-ausreichender Menge enthalten. Das heisst mindestens
-0,4 mg Tocopherol pro Gramm Dienfettsäure-Äquivalent
-(z.B. bei 1 g Linolsäure (Dienfettsäure) muss mit 0,4 mg
-Tocopherol angereichert werden).
-Qualität der Fettsäuren: Die Qualität der eingesetzten Fettsäuren muss den Anforderungen des Codex Alimentarius
-entsprechen.
+Angabe
 
-Coenzym Q 10
+Verwendungsbedingungen
 
-Coenzym Q 10 spielt eine wichtige Rolle in der körpereigenen Energiegewinnung.
-Mindestmenge 9 mg Coenzym Q 10 pro Tagesration
+Calcium
+
+Calcium wird für ein gesundes Wachstum
+und eine gesunde Entwicklung der Knochen
+bei Kindern benötigt.
+Calcium trägt zu einer normalen Blutgerinnung bei
+
+Diese Angabe darf nur für Lebensmittel verwendet
+werden, die die Mindestanforderungen an eine Calciumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Calciumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Calciumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Calciumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Calciumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Calciumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Calciumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Calciumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Calciumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+
+Calcium
+Calcium
+
+Calcium trägt zu einem normalen Energiestoffwechsel bei
+
+Calcium
+
+Calcium trägt zu einer normalen Muskelfunktion bei
+
+Calcium
+
+Calcium trägt zu einer normalen Signalübertragung zwischen den Nervenzellen bei
+
+Calcium
+
+Calcium trägt zur normalen Funktion von
+Verdauungsenzymen bei
+
+Calcium
+
+Calcium hat eine Funktion bei der Zellteilung
+und -spezialisierung
+
+Calcium
+
+Calcium wird für die Erhaltung normaler
+Knochen benötigt
+
+Calcium
+
+Calcium wird für die Erhaltung normaler
+Zähne benötigt
 
 53
 
+Einschränkungen/Warnhinweise
+
 817.022.21
 
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Calcium und
+Vitamin D
+
+Calcium und Vitamin D werden für ein
+gesundes Wachstum und eine gesunde
+Entwicklung der Knochen bei Kindern
+benötigt.
+Chitosan trägt zur Aufrechterhaltung eines
+normalen Cholesterinspiegels im Blut bei
+
+Diese Angabe darf nur für Lebensmittel verwendet
+werden, die die Mindestanforderungen an eine Calciumund Vitaminquelle gemäss Anhang 7 dieser Verordnung
+erfüllen.
+Die Angabe darf nur für Lebensmittel ausser Nahrungsergänzungsmittel verwendet werden, deren Verzehr eine
+tägliche Aufnahme von 3 g Chitosan gewährleistet.
+Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich
+die positive Wirkung bei einer täglichen Aufnahme von
+3 g Chitosan einstellt.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Chloridquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet
+werden, die mindestens 82,5 mg Cholin je 100 g oder
+100 ml bzw. je Portion Lebensmittel enthalten.
+Die Angabe darf nur für Lebensmittel verwendet
+werden, die mindestens 82,5 mg Cholin je 100 g oder
+100 ml bzw. je Portion Lebensmittel enthalten.
+Die Angabe darf nur für Lebensmittel verwendet
+werden, die mindestens 82,5 mg Cholin je 100 g oder
+100 ml bzw. je Portion Lebensmittel enthalten.
+Die Angabe darf nur für Lebensmittel verwendet
+werden, die die Mindestanforderungen an eine Quelle
+von dreiwertigem Chrom gemäss Anhang 7 dieser
+Verordnung erfüllen.
+
+Chitosan
+
+Chlorid
+
+Chlorid trägt durch die Bildung von Magensäure zu einer normalen Verdauung bei
+
+Cholin
+
+Cholin trägt zu einem normalen Homocystein-Stoffwechsel bei
+
+Cholin
+
+Cholin trägt zu einem normalen Fettstoffwechsel bei
+
+Cholin
+
+Cholin trägt zur Erhaltung einer normalen
+Leberfunktion bei
+
+Chrom
+
+Chrom trägt zu einem normalen Stoffwechsel
+von Makronährstoffen bei
+
 54
+
+Einschränkungen/Warnhinweise
+
+Die Angabe darf nicht für Chlorid
+verwendet werden, das aus Natriumchlorid gewonnen wird.
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Chrom
+
+Chrom trägt zur Aufrechterhaltung eines
+normalen Blutzuckerspiegels bei
+
+Die Angabe darf nur für Lebensmittel verwendet
+werden, die die Mindestanforderungen an eine Quelle
+von dreiwertigem Chrom gemäss Anhang 7 dieser
+Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet
+werden, die mindestens 40 mg DHA je 100 g und je
+100 kcal enthalten. Damit die Angabe zulässig ist, sind
+die Konsumentinnen und Konsumenten darüber zu
+unterrichten, dass sich die positive Wirkung bei einer
+täglichen Aufnahme von 250 mg DHA einstellt.
+Die Angabe darf nur für Lebensmittel verwendet
+werden, die mindestens 40 mg DHA je 100 g und je
+100 kcal enthalten. Damit die Angabe zulässig ist, sind
+die Konsumentinnen und Konsumenten darüber zu
+unterrichten, dass sich die positive Wirkung bei einer
+täglichen Aufnahme von 250 mg DHA einstellt.
+Information der Konsumentinnen und Konsumenten,
+dass sich die positive Wirkung bei einer täglichen
+Aufnahme von 100 mg DHA einstellt. Die Angabe kann
+für Folgenahrung verwendet werden, deren DHAGehalt bezogen auf die Fettsäuren insgesamt mindestens
+0,3 % beträgt.
+Hinweis für Schwangere und stillende Frauen, dass sich
+die positive Wirkung einstellt, wenn zusätzlich zu der
+für Erwachsene empfohlenen Tagesdosis an Omega-3Fettsäuren (d. h. 250 mg DHA und Eicosapentaensäure
+[EPA]) täglich 200 mg DHA eingenommen werden.
+Die Angabe darf nur für Lebensmittel verwendet werden, deren Verzehr eine tägliche Aufnahme von mindestens 200 mg DHA gewährleistet.
+
+Docosahexaensäure DHA trägt zur Erhaltung einer normalen
+(DHA)
+Gehirnfunktion bei
+
+Docosahexaensäure
+(DHA)
+
+Docosahexaensäure Die Aufnahme von Docosahexaensäure
+(DHA)
+(DHA) trägt zur normalen Entwicklung der
+Sehkraft bei Säuglingen bis zum Alter von
+12 Monaten bei.
+Docosahexaensäure Die Aufnahme von Docosahexaensäure
+(DHA)
+(DHA) durch die Mutter trägt zur normalen
+Entwicklung der Augen beim Fötus und beim
+gestillten Säugling bei.
+
+55
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Docosahexaensäure DHA trägt zur Erhaltung einer normalen
+(DHA)
+Sehkraft bei
+
+Eicosapentaensäure EPA und DHA tragen zu einer normalen
+und Docosahexaen- Herzfunktion bei
+säure (EPA/DHA)
+
+Einfach ungesättigte Der Ersatz gesättigter Fettsäuren durch
+und/oder mehrfach einfach und/oder mehrfach ungesättigte
+ungesättigte FettFettsäuren in der Ernährung trägt zur Aufsäuren
+rechterhaltung eines normalen Cholesterinspiegels im Blut bei
+Eisen
+Eisen trägt zu einer normalen kognitiven
+Funktion bei
+Eisen
+
+Eisen trägt zu einem normalen Energiestoffwechsel bei
+
+Eisen
+
+Eisen trägt zur normalen Bildung von roten
+Blutkörperchen und Hämoglobin bei
+
+56
+
+Verwendungsbedingungen
+
+Die Angabe darf nur für Lebensmittel verwendet
+werden, die mindestens 40 mg DHA je 100 g und je
+100 kcal enthalten. Damit die Angabe zulässig ist, sind
+die Konsumentinnen und Konsumenten darüber zu
+unterrichten, dass sich die positive Wirkung bei einer
+täglichen Aufnahme von 250 mg DHA einstellt.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Quelle von
+Omega-3-Fettsäuren (EPA- bzw. DHA-Quelle) gemäss
+Anhang 7 dieser Verordnung erfüllen. Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich die positive
+Wirkung bei einer täglichen Aufnahme von 250 mg
+EPA und DHA einstellt.
+Die Angabe darf nur für Lebensmittel verwendet werden, die einen hohen Gehalt an ungesättigten Fettsäuren
+gemäss Anhang 7 dieser Verordnung aufweisen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Eisenquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Eisenquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Eisenquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Eisen
+
+Eisen trägt zu einem normalen Sauerstofftransport im Körper bei
+
+Eisen
+
+Eisen trägt zu einer normalen Funktion des
+Immunsystems bei
+
+Eisen
+
+Eisen trägt zur Verringerung von Müdigkeit
+und Ermüdung bei
+
+Eisen
+
+Eisen hat eine Funktion bei der Zellteilung
+
+Eisen
+
+Eisen trägt zur normalen kognitiven Entwicklung von Kindern bei.
+
+Eiweiss/Protein
+
+Eiweiss wird für ein gesundes Wachstum und
+eine gesunde Entwicklung der Knochen bei
+Kindern benötigt.
+Fleisch bzw. Fisch trägt bei Verzehr mit
+anderen eisenhaltigen Lebensmitteln zu einer
+verbesserten Eisenaufnahme bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Eisenquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Eisenquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Eisenquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Eisenquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Eisenquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Diese Angabe darf nur für Lebensmittel verwendet
+werden, die die Mindestanforderungen an eine Proteinquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die mindestens 50 g Fleisch oder Fisch je angegebene Einzelportion enthalten. Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten
+darüber zu unterrichten, dass sich die positive Wirkung
+einstellt, wenn 50 g Fleisch oder Fisch zusammen mit
+einem oder mehreren Lebensmitteln verzehrt werden,
+die Nicht-Häm-Eisen enthalten.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Fluoridquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+
+Fleisch und Fisch
+
+Fluorid
+
+57
+
+Fluorid trägt zur Erhaltung der Zahnmineralisierung bei
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Folat
+
+Folat trägt zum Wachstum des mütterlichen
+Gewebes während der Schwangerschaft bei
+
+Folat
+
+Folat trägt zu einer normalen Aminosäuresynthese bei
+
+Folat
+
+Folat trägt zu einer normalen Blutbildung bei
+
+Folat
+
+Folat trägt zu einem normalen HomocysteinStoffwechsel bei
+
+Folat
+
+Folat trägt zur normalen psychischen
+Funktion bei
+
+Folat
+
+Folat trägt zu einer normalen Funktion des
+Immunsystems bei
+
+Folat
+
+Folat trägt zur Verringerung von Müdigkeit
+und Ermüdung bei
+
+Folat
+
+Folat hat eine Funktion bei der Zellteilung
+
+Folat
+
+Folat wird für die Entwicklung des Neuralrohrs des ungeborenen Kindes benötigt
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Folatquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Folatquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Folatquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Folatquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Folatquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Folatquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Folatquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Folatquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Folatquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+
+58
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+GerstenkornBallaststoffe
+
+Gerstenkorn-Ballaststoffe tragen zur Erhöhung des Stuhlvolumens bei
+
+Glucomannan
+(Konjak Mannan)
+
+Glucomannan trägt zur Aufrechterhaltung
+eines normalen Cholesterinspiegels im Blut
+bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die einen hohen Gehalt an diesem Ballaststoff
+gemäss Anhang 7 dieser Verordnung aufweisen.
+Die Angabe darf nur für Lebensmittel verwendet werden, deren Verzehr eine tägliche Aufnahme von 4 g
+Glucomannan gewährleistet. Damit die Angabe zulässig
+ist, sind die Konsumentinnen und Konsumenten darüber
+zu unterrichten, dass sich die positive Wirkung bei einer
+täglichen Aufnahme von 4 g Glucomannan einstellt.
+
+Glucomannan
+(Konjak Mannan)
+
+Glucomannan trägt im Rahmen einer kalorienarmen Ernährung zu Gewichtsverlust bei
+
+Guarkernmehl
+
+Guarkernmehl trägt zur Aufrechterhaltung
+eines normalen Cholesterinspiegels im Blut
+bei
+
+59
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die 1 g Glucomannan je angegebene Portion
+enthalten. Damit die Angabe zulässig ist, sind die
+Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich die positive Wirkung bei einer täglichen Aufnahme von 3 g Glucomannan in drei Portionen
+à 1 g in Verbindung mit 1–2 Gläsern Wasser vor den
+Mahlzeiten und im Rahmen einer kalorienarmen Ernährung einstellt.
+Die Angabe darf nur für Lebensmittel verwendet werden, deren Verzehr eine tägliche Aufnahme
+von 10 g Guarkernmehl gewährleistet. Damit die
+Angabe zulässig ist, sind die Konsumentinnen und
+Konsumenten darüber zu unterrichten, dass sich
+die positive Wirkung bei einer täglichen
+Aufnahme von 10 g Guarkernmehl einstellt.
+
+Einschränkungen/Warnhinweise
+
+Warnung, dass bei Konsumentinnen und Konsumenten mit
+Schluckbeschwerden oder bei
+unzureichender Flüssigkeitszufuhr
+Erstickungsgefahr besteht –
+Empfehlung der Einnahme mit
+reichlich Wasser, damit Glucomannan in den Magen gelangt.
+Warnung, dass bei Konsumentinnen und Konsumenten mit
+Schluckbeschwerden oder bei
+unzureichender Flüssigkeitszufuhr
+Erstickungsgefahr besteht –
+Empfehlung der Einnahme mit
+reichlich Wasser, damit Glucomannan in den Magen
+gelangt.
+Warnung, dass bei Konsumentinnen und Konsumenten mit
+Schluckbeschwerden oder bei
+unzureichender Flüssigkeitszufuhr
+Erstickungsgefahr besteht –
+Empfehlung der Einnahme mit
+reichlich Wasser, damit Guarkernmehl in den Magen gelangt.
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Hafer-Beta-Glucan
+
+Hafer-Beta-Glucan verringert/reduziert
+nachweislich den Cholesteringehalt im Blut.
+Ein hoher Cholesterinwert gehört zu den
+Risikofaktoren für die koronare Herzerkrankung
+
+HaferkornBallaststoffe
+
+Haferkorn-Ballaststoffe tragen zur Erhöhung
+des Stuhlvolumens bei
+
+Hydroxypropylmethylcellulose
+(HPMC)
+
+Die Aufnahme von Hydroxypropylmethylcellulose im Rahmen einer Mahlzeit trägt dazu
+bei, dass der Blutzuckerspiegel nach der
+Mahlzeit weniger stark ansteigt
+
+Information an die Konsumentinnen und Konsumenten,
+dass sich die positive Wirkung bei einer täglichen
+Aufnahme von 3 g Hafer-Beta-Glucan einstellt. Die
+Angabe kann für Lebensmittel verwendet werden, die
+mindestens 1 g Hafer-Beta- Glucan je angegebene
+Portion enthalten.
+Die Angabe darf nur für Lebensmittel verwendet werden, die einen hohen Gehalt an diesem Ballaststoff
+gemäss Anhang 7 dieser Verordnung aufweisen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die 4 g HPMC je angegebene Portion im Rahmen
+einer Mahlzeit enthalten. Damit die Angabe zulässig ist,
+sind die Konsumentinnen und Konsumenten darüber zu
+unterrichten, dass sich die positive Wirkung einstellt,
+wenn 4 g HPMC im Rahmen der Mahlzeit aufgenommen werden.
+
+Hydroxypropylmethylcellulose
+(HPMC)
+
+Hydroxypropylmethylcellulose trägt zur
+Aufrechterhaltung eines normalen Cholesterinspiegels im Blut bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, deren Verzehr eine tägliche Aufnahme
+von 5 g HPMC gewährleistet. Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten
+darüber zu unterrichten, dass sich die positive Wirkung
+bei einer täglichen Aufnahme von 5 g HPMC einstellt.
+
+Jod
+
+Jod trägt zu einer normalen kognitiven
+Funktion bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Jodquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+
+60
+
+Einschränkungen/Warnhinweise
+
+Warnung, dass bei Konsumentinnen und Konsumenten mit
+Schluckbeschwerden oder bei
+unzureichender Flüssigkeitszufuhr
+Erstickungsgefahr besteht –
+Empfehlung der Einnahme mit
+reichlich Wasser, damit Hydroxypropylmethylcellulose in den
+Magen gelangt.
+Warnung, dass bei Konsumentinnen
+und Konsumenten mit Schluckbeschwerden oder bei unzureichender
+Flüssigkeitszufuhr Erstickungsgefahr besteht – Empfehlung der
+Einnahme mit reichlich Wasser,
+damit Hydroxypropylmethylcellulose in den Magen gelangt.
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Jod
+
+Jod trägt zu einem normalen Energiestoffwechsel bei
+
+Jod
+
+Jod trägt zu einer normalen Funktion des
+Nervensystems bei
+
+Jod
+
+Jod trägt zur Erhaltung normaler Haut bei
+
+Jod
+
+Jod trägt zu einer normalen Produktion von
+Schilddrüsenhormonen und zu einer normalen Schilddrüsenfunktion bei
+Jod trägt zum normalen Wachstum von
+Kindern bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Jodquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Jodquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Jodquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Jodquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Jodquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kaliumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kaliumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kaliumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Information an die Konsumentinnen und Konsumenten,
+dass sich die positive Wirkung einstellt, wenn mindestens dreimal täglich nach den Mahlzeiten 2–3 g Kaugummi zu 100 % mit Xylitol gesüsst gekaut werden.
+
+Jod
+Kalium
+
+Kalium trägt zu einer normalen Funktion des
+Nervensystems bei
+
+Kalium
+
+Kalium trägt zu einer normalen Muskelfunktion bei
+
+Kalium
+
+Kalium trägt zur Aufrechterhaltung eines
+normalen Blutdrucks bei
+
+Kaugummi, zu
+100 % mit Xylitol
+gesüsst
+
+Kaugummi, der zu 100 % mit Xylitol gesüsst
+ist, verringert nachweislich den Zahnbelag.
+Starker Zahnbelag ist ein Risikofaktor für die
+Entstehung von Karies bei Kindern.
+
+61
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+KohlenhydratElektrolytLösungen
+
+Kohlenhydrat-Elektrolyt-Lösungen tragen zur
+Aufrechterhaltung der Ausdauerleistung bei
+längerem Ausdauertraining bei
+
+KohlenhydratElektrolytLösungen
+
+Kohlenhydrat-Elektrolyt-Lösungen verbessern die Aufnahme von Wasser während
+der körperlichen Betätigung
+
+Kreatin
+
+Kreatin erhöht die körperliche Leistung bei
+Schnellkrafttraining im Rahmen kurzzeitiger
+intensiver körperlicher Betätigung
+
+Kupfer
+
+Kupfer trägt zur Erhaltung von normalem
+Bindegewebe bei
+
+Kupfer
+
+Kupfer trägt zu einem normalen
+Energiestoffwechsel bei
+
+Damit die Angabe zulässig ist, sollten KohlenhydratElektrolyt-Lösungen 80–350 kcal/l aus Kohlenhydraten
+enthalten und mindestens 75 % der Energie sollten aus
+Kohlenhydraten gewonnen werden, die eine deutliche
+blutzuckersteigernde Wirkung haben, wie Glucose,
+Glucosepolymere und Saccharose. Die Getränke sollten
+ferner zwischen 20 mmol/l (460 mg/l) und 50 mmol/l
+(1150 mg/l) Natrium enthalten und eine Osmolalität von
+200–330 mOsm/kg Wasser aufweisen.
+Damit die Angabe zulässig ist, sollten KohlenhydratElektrolyt-Lösungen 80–350 kcal/l aus Kohlenhydraten
+enthalten und mindestens 75 % der Energie sollten aus
+Kohlenhydraten gewonnen werden, die eine deutliche
+blutzuckersteigernde Wirkung haben, wie Glucose,
+Glucosepolymere und Saccharose. Die Getränke sollten
+ferner zwischen 20 mmol/l (460 mg/l) und 50 mmol/l
+(1150 mg/l) Natrium enthalten und eine Osmolalität von
+200–330 mOsm/kg Wasser aufweisen.
+Die Angabe darf nur für Lebensmittel verwendet werden, deren Verzehr eine tägliche Aufnahme von 3 g
+Kreatin gewährleistet. Damit die Angabe zulässig ist,
+sind die Konsumentinnen und Konsumenten darüber zu
+unterrichten, dass sich die positive Wirkung bei einer
+täglichen Aufnahme von 3 g Kreatin einstellt.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kupferquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kupferquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+
+62
+
+Einschränkungen/Warnhinweise
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die für
+Erwachsene bestimmt sind, die
+einer intensiven körperlichen
+Betätigung nachgehen.
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Kupfer
+
+Kupfer trägt zu einer normalen Funktion
+des Nervensystems bei
+
+Kupfer
+
+Kupfer trägt zu einer normalen
+Haarpigmentierung bei
+
+Kupfer
+
+Kupfer trägt zu einem normalen Eisentransport im Körper bei
+
+Kupfer
+
+Kupfer trägt zu einer normalen Hautpigmentierung bei
+
+Kupfer
+
+Kupfer trägt zu einer normalen Funktion
+des Immunsystems bei
+
+Kupfer
+
+Kupfer trägt dazu bei, die Zellen vor oxidativem Stress zu schützen
+
+Lactase
+
+Bei Personen, die Probleme mit der Verdauung von Lactose haben, verbessert Lactase
+die Lactoseverdauung
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kupferquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kupferquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kupferquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kupferquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kupferquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kupferquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur verwendet werden für Nahrungsergänzungsmittel mit einem Mindestgehalt von 4500
+FCC-Einheiten (Food Chemicals Codex) in Verbindung
+mit der an die Zielgruppe gerichteten Empfehlung der
+Einnahme bei jeder lactosehaltigen Mahlzeit.
+
+Lebende Joghurtkulturen
+
+Die Verdauung der im Produkt enthaltenen
+Lactose wird durch Lebendkulturen in
+Joghurt oder fermentierter Milch bei Personen, die Probleme mit der Lactoseverdauung
+haben, verbessert
+
+63
+
+Damit die Angabe zulässig ist, sollte der Joghurt bzw.
+die fermentierte Milch mindestens 108 koloniebildende
+Einheiten lebender Startermikroorganismen (Lactobacillus delbrueckii subsp. bulgaricus und Streptococcus
+thermophilus) je Gramm enthalten.
+
+Einschränkungen/Warnhinweise
+
+Die Zielgruppe ist ferner darüber
+zu unterrichten, dass es Unterschiede bei der Lactosetoleranz
+gibt und dass die Betroffenen sich
+Rat bei einer Fachperson bezüglich
+der Funktion des Stoffes bei ihrer
+Ernährung holen sollten.
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Lebensmittel mit
+geringem oder
+reduziertem
+Natriumgehalt
+
+Eine Reduzierung der Natrium-Aufnahme
+trägt zur Aufrechterhaltung eines normalen
+Blutdrucks bei
+
+Lebensmittel mit
+geringem oder
+reduziertem Gehalt
+an gesättigten
+Fettsäuren
+
+Eine Reduzierung der Aufnahme an gesättigten Fettsäuren trägt zur Aufrechterhaltung
+eines normalen Cholesterinspiegels im Blut
+bei
+
+Linolsäure
+
+Linolsäure trägt zur Aufrechterhaltung eines
+normalen Cholesterinspiegels im Blut bei
+
+Magnesium
+
+Magnesium trägt zur Verringerung von
+Müdigkeit und Ermüdung bei
+
+Magnesium
+
+Magnesium trägt zum Elektrolytgleichgewicht bei
+
+Magnesium
+
+Magnesium trägt zu einem normalen Energiestoffwechsel bei
+
+Magnesium
+
+Magnesium trägt zu einer normalen Funktion
+des Nervensystems bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an Natriumarm/kochsalzarm gemäss Anhang 7 dieser Verordnung
+oder an einen reduzierten Natrium-/Kochsalzgehalt
+gemäss Anhang 7 dieser Verordnung (reduzierter Anteil
+an einem Nährstoff) erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an einen geringen
+Gehalt an gesättigten Fettsäuren (arm an gesättigten
+Fettsäuren) gemäss Anhang 7 dieser Verordnung oder
+an einen reduzierten Gehalt an gesättigten Fettsäuren
+(reduzierter Gehalt an einem Nährstoff) gemäss Anhang
+7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die mindestens 1,5 g Linolsäure je 100 g und je 100
+kcal bereitstellen. Information an die Konsumentinnen
+und Konsumenten, dass sich die positive Wirkung bei
+einer täglichen Aufnahme von 10 g Linolsäure einstellt.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Magnesiumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Magnesiumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Magnesiumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Magnesiumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+
+64
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Magnesium
+
+Magnesium trägt zu einer normalen
+Muskelfunktion bei
+
+Magnesium
+
+Magnesium trägt zu einer normalen Eiweisssynthese bei
+
+Magnesium
+
+Magnesium trägt zur normalen psychischen
+Funktion bei
+
+Magnesium
+
+Magnesium trägt zur Erhaltung normaler
+Knochen bei
+
+Magnesium
+
+Magnesium trägt zur Erhaltung normaler
+Zähne bei
+
+Magnesium
+
+Magnesium hat eine Funktion bei der Zellteilung
+
+Mahlzeitersatz
+für eine
+gewichtskontrollierende Ernährung
+
+Das Ersetzen von einer der täglichen Mahlzeiten im Rahmen einer kalorienarmen
+Ernährung durch einen solchen Mahlzeitersatz trägt dazu bei, das Gewicht nach
+Gewichtsabnahme zu halten.
+
+Mahlzeitersatz
+für eine
+gewichtskontrollierende Ernährung
+
+Das Ersetzen von zwei der täglichen Mahlzeiten im Rahmen einer kalorienarmen
+Ernährung durch einen solchen Mahlzeitersatz trägt zu Gewichtsabnahme bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Magnesiumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Magnesiumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Magnesiumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Magnesiumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Magnesiumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Magnesiumquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Damit die Angabe zulässig ist, sollte das Lebensmittel
+den Anforderungen von Art. 16 Abs. 2 Bst. b der Verordnung des EDI vom 23. November 2005 über Speziallebensmittel (SR 817.022.104) entsprechen. Um die
+angegebene Wirkung zu erzielen, sollte täglich eine
+Mahlzeit durch einen solchen Mahlzeitersatz ersetzt
+werden.
+Damit die Angabe zulässig ist, sollte das Lebensmittel
+den Anforderungen von Art. 16 Abs. 2 Bst. b der
+Verordnung des EDI vom 23. November 2005 über
+Speziallebensmittel (SR 817.022.104) entsprechen. Um
+die angegebene Wirkung zu erzielen, sollten täglich
+
+65
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Mangan
+
+Mangan trägt zu einem normalen Energiestoffwechsel bei
+
+Mangan
+
+Mangan trägt zur Erhaltung normaler
+Knochen bei
+
+Mangan
+
+Mangan trägt zu einer normalen Bindegewebsbildung bei
+
+Mangan
+
+Mangan trägt dazu bei, die Zellen vor oxidativem Stress zu schützen
+
+Molybdän
+
+Molybdän trägt zu einer normalen Verstoffwechslung schwefelhaltiger Aminosäuren bei
+
+Niacin
+
+Niacin trägt zu einem normalen Energiestoffwechsel bei
+
+Niacin
+
+Niacin trägt zu einer normalen Funktion
+des Nervensystems bei
+
+Niacin
+
+Niacin trägt zur normalen psychischen
+Funktion bei
+
+Niacin
+
+Niacin trägt zur Erhaltung normaler Schleimhäute bei
+
+66
+
+Verwendungsbedingungen
+
+zwei Mahlzeiten durch einen solchen Mahlzeitersatz
+ersetzt werden.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Manganquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Manganquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Manganquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Manganquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Molybdänquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Niacinquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Niacinquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Niacinquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Niacinquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Niacin
+
+Niacin trägt zur Erhaltung normaler Haut bei
+
+Niacin
+
+Niacin trägt zur Verringerung von Müdigkeit
+und Ermüdung bei
+
+OlivenölPolyphenole
+
+Olivenöl-Polyphenole tragen dazu bei, die
+Blutfette vor oxidativem Stress zu schützen
+
+Ölsäure
+
+Der Ersatz von gesättigten Fettsäuren durch
+ungesättigte Fettsäuren in der Ernährung trägt
+zur Aufrechterhaltung eines normalen Cholesterinspiegels im Blut bei. Ölsäure ist eine
+ungesättigte Fettsäure
+Pantothensäure trägt zu einem normalen
+Energiestoffwechsel bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Niacinquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Niacinquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Olivenöl verwendet werden,
+das mindestens 5 mg Hydroxytyrosol und dessen
+Derivate (z. B. Oleuropein- Komplex und Tyrosol) je
+20 g Olivenöl enthält. Damit die Angabe zulässig ist,
+sind die Konsumentinnen und Konsumenten darüber zu
+unterrichten, dass sich die positive Wirkung bei einer
+täglichen Aufnahme von 20 g Olivenöl einstellt.
+Die Angabe darf nur für Lebensmittel verwendet werden, die einen hohen Gehalt an ungesättigten Fettsäuren
+gemäss Anhang 7 dieser Verordnung aufweisen.
+
+Pantothensäure
+
+Pantothensäure
+
+Pantothensäure
+
+67
+
+Pantothensäure trägt zu einer normalen
+Synthese und zu einem normalen Stoffwechsel von Steroidhormonen, Vitamin D und
+einigen Neurotransmittern bei
+Pantothensäure trägt zur Verringerung von
+Müdigkeit und Ermüdung bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Pantothensäurequelle gemäss Anhang 7 dieser Verordnung
+erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Pantothensäurequelle gemäss Anhang 7 dieser Verordnung
+erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Pantothensäurequelle gemäss Anhang 7 dieser Verordnung
+erfüllen.
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Pantothensäure
+
+Pantothensäure trägt zu einer normalen
+geistigen Leistung bei
+
+Pektine
+
+Pektine tragen zur Aufrechterhaltung eines
+normalen Cholesterinspiegels im Blut bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Pantothensäurequelle gemäss Anhang 7 dieser Verordnung
+erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, deren Verzehr eine tägliche Aufnahme von 6 g
+Pektinen gewährleistet. Damit die Angabe zulässig ist,
+sind die Konsumentinnen und Konsumenten darüber zu
+unterrichten, dass sich die positive Wirkung bei einer
+täglichen Aufnahme von 6 g Pektinen einstellt.
+
+Pektine
+
+Die Aufnahme von Pektinen im Rahmen
+einer Mahlzeit trägt dazu bei, dass der Blutzuckerspiegel nach der Mahlzeit weniger
+stark ansteigt
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die 10 g Pektine je angegebene Portion enthalten.
+Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich
+die positive Wirkung einstellt, wenn 10 g Pektine als
+Bestandteil der Mahlzeit aufgenommen werden.
+
+Pflanzenstanolester
+
+Pflanzenstanolester senken/reduzieren nachweislich den Cholesterinspiegel. Ein hoher
+Cholesterinwert gehört zu den Risikofaktoren
+der koronaren Herzerkrankung.
+
+Information an die Konsumentinnen und Konsumenten,
+dass sich die positive Wirkung bei einer täglichen
+Aufnahme von 1,5–2,4 g Pflanzenstanolen einstellt.
+Angaben zum Ausmass der Wirkung können nur für
+Lebensmittel der folgenden Kategorien verwendet
+werden: Streichfette, Milchprodukte, Mayonnaise und
+Salatdressings. Bei der Angabe zum Ausmass der
+Wirkung müssen für die Konsumentinnen und Konsumenten die Spannweite von «7 bis 10,5 %» und die
+Dauer, bis die Wirkung eintritt, d. h. «nach 2 bis 3
+Wochen», angegeben werden.
+
+68
+
+Einschränkungen/Warnhinweise
+
+Warnung, dass bei Konsumentinnen
+und Konsumenten mit Schluckbeschwerden oder bei unzureichender
+Flüssigkeitszufuhr Erstickungsgefahr besteht – Empfehlung der Einnahme mit reichlich Wasser, damit
+die Pektine in den Magen gelangen.
+Warnung, dass bei Konsumentinnen und Konsumenten mit
+Schluckbeschwerden oder bei
+unzureichender Flüssigkeitszufuhr
+Erstickungsgefahr besteht –
+Empfehlung der Einnahme mit
+reichlich Wasser, damit die Pektine in den Magen gelangen.
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Pflanzensterole:
+aus Pflanzen extrahierte Sterole, frei
+oder mit lebensmittelgeeigneten Fettsäuren verestert.
+
+Pflanzensterole/Pflanzensterolester senken/
+reduzieren nachweislich den Cholesterinspiegel. Ein hoher Cholesterinwert gehört
+zu den Risikofaktoren der koronaren Herzerkrankung.
+
+Phosphor
+
+Phosphor trägt zu einem normalen Energiestoffwechsel bei
+
+Phosphor
+
+Phosphor trägt zu einer normalen Funktion
+der Zellmembran bei
+
+Phosphor
+
+Phosphor trägt zur Erhaltung normaler
+Knochen bei
+
+Phosphor
+
+Phosphor wird für das normale Wachstum
+und die normale Entwicklung der Knochen
+bei Kindern benötigt
+Phosphor trägt zur Erhaltung normaler Zähne
+bei
+
+Information an die Konsumentinnen und Konsumenten,
+dass sich die positive Wirkung bei einer täglichen
+Aufnahme von 1,5–2,4 g Pflanzensterolen einstellt.
+Angaben zum Ausmass der Wirkung können nur für
+Lebensmittel der folgenden Kategorien verwendet
+werden: Streichfette, Milchprodukte, Mayonnaise und
+Salatdressings.
+Bei der Angabe zum Ausmass der Wirkung müssen für
+die Konsumentinnen und Konsumenten die Spannweite
+von («7 bis 10,5 %») und die Dauer, bis die Wirkung
+eintritt, d. h. («nach 2 bis 3 Wochen»), angegeben
+werden.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Phosphorquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Phosphorquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Phosphorquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Phosphorquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Phosphorquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+
+Phosphor
+
+69
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Phytosterine und
+Phytostanole
+
+Phytosterine/Phytostanole tragen zur Aufrechterhaltung eines normalen Cholesterinspiegels im Blut bei
+
+Proteine
+
+Proteine tragen zu einer Zunahme an
+Muskelmasse bei
+
+Proteine
+
+Proteine tragen zur Erhaltung von Muskelmasse bei
+
+Proteine
+
+Proteine tragen zur Erhaltung normaler
+Knochen bei
+
+Resistente Stärke
+
+Der Ersatz von verdaulicher Stärke durch
+resistente Stärke in einer Mahlzeit trägt dazu
+bei, dass der Blutzuckerspiegel nach der
+Mahlzeit weniger stark ansteigt
+
+Riboflavin
+(Vitamin B2)
+
+Riboflavin trägt zu einem normalen Energiestoffwechsel bei
+
+Riboflavin
+(Vitamin B2)
+
+Riboflavin trägt zu einer normalen Funktion
+des Nervensystems bei
+
+Riboflavin
+(Vitamin B2)
+
+Riboflavin trägt zur Erhaltung normaler
+Schleimhäute bei
+
+Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich
+die positive Wirkung bei einer täglichen Aufnahme von
+mindestens 0,8 g Phytosterinen/Phytostanolen einstellt.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Proteinquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Proteinquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Proteinquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, in denen die verdauliche Stärke durch resistente
+Stärke ersetzt wurde, wobei der Anteil der resistenten
+Stärke am Stärkegehalt insgesamt mindestens 14 %
+beträgt.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Riboflavinquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Riboflavinquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Riboflavinquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+
+70
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Riboflavin
+(Vitamin B2)
+
+Riboflavin trägt zur Erhaltung normaler roter
+Blutkörperchen bei
+
+Riboflavin
+(Vitamin B2)
+
+Riboflavin trägt zur Erhaltung normaler Haut
+bei
+
+Riboflavin
+(Vitamin B2)
+
+Riboflavin trägt zur Erhaltung normaler
+Sehkraft bei
+
+Riboflavin
+(Vitamin B2)
+
+Riboflavin trägt zu einem normalen Eisenstoffwechsel bei
+
+Riboflavin
+(Vitamin B2)
+
+Riboflavin trägt dazu bei, die Zellen vor
+oxidativem Stress zu schützen
+
+Riboflavin
+(Vitamin B2)
+
+Riboflavin trägt zur Verringerung von
+Müdigkeit und Ermüdung bei
+
+RoggenBallaststoffe
+
+Roggen-Ballaststoffe tragen zu einer normalen Darmfunktion bei
+
+Selen
+
+Selen trägt zu einer normalen Spermabildung
+bei
+
+Selen
+
+Selen trägt zur Erhaltung normaler Haare bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Riboflavinquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Riboflavinquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Riboflavinquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Riboflavinquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Riboflavinquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Riboflavinquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die einen hohen Gehalt an diesem Ballaststoff
+gemäss Anhang 7 dieser Verordnung haben.
+Diese Angabe darf nur für Lebensmittel verwendet
+werden, die die Mindestanforderungen an eine Selenquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Selenquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+
+71
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Selen
+
+Selen trägt zur Erhaltung normaler Nägel bei
+
+Selen
+
+Selen trägt zu einer normalen Funktion des
+Immunsystems bei
+
+Selen
+
+Selen trägt zu einer normalen Schilddrüsenfunktion bei
+
+Selen
+
+Selen trägt dazu bei, die Zellen vor oxidativem Stress zu schützen
+
+Thiamin
+
+Thiamin trägt zu einem normalen Energiestoffwechsel bei
+
+Thiamin
+
+Thiamin trägt zu einer normalen Funktion
+des Nervensystems bei
+
+Thiamin
+
+Thiamin trägt zur normalen psychischen
+Funktion bei
+
+Thiamin
+
+Thiamin trägt zu einer normalen Herzfunktion bei
+
+Tomatenkonzentrat
+wasserlöslich –
+WSTC I und II
+
+WSTC I und II (wasserlösliches Tomatenkonzentrat) fördert die normale Blutplättchenaggregation und trägt zu einem gesunden
+Blutfluss bei.
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Selenquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Selenquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Selenquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Selenquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Thiaminquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Thiaminquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Thiaminquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Thiaminquelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Hinweis an die Konsumentinnen und Konsumenten,
+dass die positive Wirkung erreicht wird, wenn täglich
+3 g WSTC I oder 150 mg WSTC II in bis zu 250 ml
+Fruchtsaft, aromatisierten Getränken oder Trinkjoghurts
+(sofern nicht stark pasteurisiert) oder 3 g WSTC I oder
+
+72
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Vitamin A
+
+Vitamin A trägt zu einem normalen Eisenstoffwechsel bei
+
+Vitamin A
+
+Vitamin A trägt zur Erhaltung normaler
+Schleimhäute bei
+
+Vitamin A
+
+Vitamin A trägt zur Erhaltung normaler Haut
+bei
+
+Vitamin A
+
+Vitamin A trägt zur Erhaltung normaler
+Sehkraft bei
+
+Vitamin A
+
+Vitamin A trägt zu einer normalen Funktion
+des Immunsystems bei
+
+Vitamin A
+
+Vitamin A hat eine Funktion bei der Zellspezialisierung
+
+Vitamin B12
+
+Vitamin B12 trägt zu einem normalen Energiestoffwechsel bei
+
+Vitamin B12
+
+Vitamin B12 trägt zu einer normalen
+Funktion des Nervensystems bei
+
+73
+
+Verwendungsbedingungen
+
+150 mg WSTC II in Nahrungsergänzungsmitteln,
+zusammen mit einem Glas Wasser oder einer anderen
+Flüssigkeit, eingenommen werden.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-AQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-AQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-AQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-AQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-AQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-AQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine VitaminB12-Quelle gemäss Anhang 7 dieser Verordnung
+erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine VitaminB12-Quelle gemäss Anhang 7 dieser Verordnung
+erfüllen.
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Vitamin B12
+
+Vitamin B12 trägt zu einem normalen
+Homocystein- Stoffwechsel bei
+
+Vitamin B12
+
+Vitamin B12 trägt zur normalen psychischen
+Funktion bei
+
+Vitamin B12
+
+Vitamin B12 trägt zu einer normalen Bildung
+roter Blutkörperchen bei
+
+Vitamin B12
+
+Vitamin B12 trägt zu einer normalen
+Funktion des Immunsystems bei
+
+Vitamin B12
+
+Vitamin B12 trägt zur Verringerung von
+Müdigkeit und Ermüdung bei
+
+Vitamin B12
+
+Vitamin B12 hat eine Funktion bei der
+Zellteilung
+
+Vitamin B6
+
+Vitamin B6 trägt zu einer normalen CysteinSynthese bei
+
+Vitamin B6
+
+Vitamin B6 trägt zu einem normalen Energiestoffwechsel bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine VitaminB12-Quelle gemäss Anhang 7 dieser Verordnung
+erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine VitaminB12-Quelle gemäss Anhang 7 dieser Verordnung
+erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine VitaminB12-Quelle gemäss Anhang 7 dieser Verordnung
+erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine VitaminB12-Quelle gemäss Anhang 7 dieser Verordnung
+erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine VitaminB12-Quelle gemäss Anhang 7 dieser Verordnung
+erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine VitaminB12-Quelle gemäss Anhang 7 dieser Verordnung
+erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-B6Quelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-B6Quelle gemäss Anhang 7 dieser Verordnung erfüllen.
+
+74
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Vitamin B6
+
+Vitamin B6 trägt zu einer normalen Funktion
+des Nervensystems bei
+
+Vitamin B6
+
+Vitamin B6 trägt zu einem normalen
+Homocystein-Stoffwechsel bei
+
+Vitamin B6
+
+Vitamin B6 trägt zu einem normalen Eiweissund Glycogenstoffwechsel bei
+
+Vitamin B6
+
+Vitamin B6 trägt zur normalen psychischen
+Funktion bei
+
+Vitamin B6
+
+Vitamin B6 trägt zur normalen Bildung roter
+Blutkörperchen bei
+
+Vitamin B6
+
+Vitamin B6 trägt zu einer normalen Funktion
+des Immunsystems bei
+
+Vitamin B6
+
+Vitamin B6 trägt zur Verringerung von
+Müdigkeit und Ermüdung bei
+
+Vitamin B6
+
+Vitamin B6 trägt zur Regulierung der Hormontätigkeit bei
+
+Vitamin C
+
+Vitamin C trägt zu einer normalen Funktion
+des Immunsystems während und nach intensiver körperlicher Betätigung bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-B6Quelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-B6Quelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-B6Quelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-B6Quelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-B6Quelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-B6Quelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-B6Quelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-B6Quelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, deren Verzehr eine tägliche Aufnahme von 200 mg
+Vitamin C gewährleistet. Damit die Angabe zulässig ist,
+sind die Konsumentinnen und Konsumenten darüber zu
+unterrichten, dass sich die positive Wirkung einstellt,
+
+75
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Vitamin C
+Vitamin C
+Vitamin C
+Vitamin C
+Vitamin C
+Vitamin C
+Vitamin C
+
+Angabe
+
+Vitamin C trägt zu einer normalen Kollagenbildung für eine normale Funktion der
+Blutgefässe bei
+Vitamin C trägt zu einer normalen Kollagenbildung für eine normale Funktion der
+Knochen bei
+Vitamin C trägt zu einer normalen Kollagenbildung für eine normale Knorpelfunktion bei
+Vitamin C trägt zu einer normalen Kollagenbildung für eine normale Funktion des
+Zahnfleisches bei
+Vitamin C trägt zu einer normalen Kollagenbildung für eine normale Funktion der Haut
+bei
+Vitamin C trägt zu einer normalen Kollagenbildung für eine normale Funktion der Zähne
+bei
+Vitamin C trägt zu einem normalen Energiestoffwechsel bei
+
+Vitamin C
+
+Vitamin C trägt zu einer normalen Funktion
+des Nervensystems bei
+
+Vitamin C
+
+Vitamin C trägt zur normalen psychischen
+Funktion bei
+
+76
+
+Verwendungsbedingungen
+
+wenn zusätzlich zu der empfohlenen Tagesdosis an
+Vitamin C täglich 200 mg eingenommen werden.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Vitamin C
+
+Vitamin C trägt zu einer normalen Funktion
+des Immunsystems bei
+
+Vitamin C
+
+Vitamin C trägt dazu bei, die Zellen vor
+oxidativem Stress zu schützen
+
+Vitamin C
+
+Vitamin C trägt zur Verringerung von
+Müdigkeit und Ermüdung bei
+
+Vitamin C
+
+Vitamin C trägt zur Regeneration der reduzierten Form von Vitamin E bei
+
+Vitamin C
+
+Vitamin C erhöht die Eisenaufnahme
+
+Vitamin D
+
+Vitamin D wird für ein gesundes Wachstum
+und eine gesunde Entwicklung der Knochen
+bei Kindern benötigt.
+Vitamin D trägt zu einer normalen Aufnahme/Verwertung von Calcium und Phosphor
+bei
+Vitamin D trägt zu einem normalen Calciumspiegel im Blut bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-CQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Diese Angabe darf nur für Lebensmittel verwendet
+werden, die die Mindestanforderungen an eine VitaminD-Quelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-DQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-DQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-DQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+
+Vitamin D
+Vitamin D
+Vitamin D
+
+77
+
+Vitamin D trägt zur Erhaltung normaler
+Knochen bei
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Vitamin D
+
+Vitamin D trägt zur Erhaltung einer normalen
+Muskelfunktion bei
+
+Vitamin D
+
+Vitamin D trägt zur Erhaltung normaler
+Zähne bei
+
+Vitamin D
+
+Vitamin D trägt zu einer normalen Funktion
+des Immunsystems bei
+
+Vitamin D
+
+Vitamin D hat eine Funktion bei der Zellteilung
+
+Vitamin E
+
+Vitamin E trägt dazu bei, die Zellen vor
+oxidativem Stress zu schützen
+
+Vitamin K
+
+Vitamin K trägt zu einer normalen Blutgerinnung bei
+
+Vitamin K
+
+Vitamin K trägt zur Erhaltung normaler
+Knochen bei
+
+Walnüsse
+
+Walnüsse tragen dazu bei, die Elastizität
+der Blutgefässe zu verbessern
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-DQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-DQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-DQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-DQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-EQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-KQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-KQuelle gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die eine tägliche Verzehrsmenge von 30 g Walnüssen gewährleisten. Damit die Angabe zulässig ist, sind
+die Konsumentinnen und Konsumenten darüber zu
+unterrichten, dass sich die positive Wirkung bei einem
+täglichen Verzehr von 30 g Walnüssen einstellt.
+
+78
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Einschränkungen/Warnhinweise
+
+Wasser
+
+Wasser trägt zur Erhaltung normaler
+körperlicher und kognitiver Funktionen bei
+
+Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass
+täglich mindestens 2,0 l Wasser (aus allen Quellen)
+verzehrt werden sollten, um die angegebene Wirkung zu
+erzielen.
+
+Wasser
+
+Wasser trägt zur Erhaltung einer normalen
+Regulierung der Körpertemperatur bei
+
+Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass
+täglich mindestens 2,0 l Wasser (aus allen Quellen)
+verzehrt werden sollten, um die angegebene Wirkung zu
+erzielen.
+
+Die Angabe darf nur für Wasser
+verwendet werden, das den Anforderungen der Verordnung des EDI
+vom 23. November 2005 über
+Trink-, Quell- und Mineralwasser
+(SR 817.022.102) entspricht.
+Die Angabe darf nur für Wasser
+verwendet werden, das den Anforderungen der Verordnung des EDI
+vom 23. November 2005 über
+Trink-, Quell- und Mineralwasser
+(SR 817.022.102) entspricht.
+
+Weizenkleie
+
+Weizenkleie trägt zur Beschleunigung der
+Darmpassage bei
+
+Weizenkleie
+
+Weizenkleie trägt zur Erhöhung des
+Stuhlvolumens bei
+
+Zink
+
+Zink trägt zu einem normalen Säure-BasenStoffwechsel bei
+
+Zink
+
+Zink trägt zu einem normalen KohlenhydratStoffwechsel bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die einen hohen Gehalt an diesem Ballaststoff
+gemäss Anhang 7 dieser Verordnung haben. Damit die
+Angabe zulässig ist, sind die Konsumentinnen und
+Konsumenten darüber zu unterrichten, dass sich die
+positive Wirkung bei einer täglichen Aufnahme von
+mindestens 10 g Weizenkleie einstellt.
+Die Angabe darf nur für Lebensmittel verwendet werden, die einen hohen Gehalt an diesem Ballaststoff
+gemäss Anhang 7 dieser Verordnung haben.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+
+79
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Zink
+
+Zink trägt zu einer normalen kognitiven
+Funktion bei
+
+Zink
+
+Zink trägt zu einer normalen DNA-Synthese
+bei
+
+Zink
+
+Zink trägt zu einer normalen Fruchtbarkeit
+und einer normalen Reproduktion bei
+
+Zink
+
+Zink trägt zu einem normalen Stoffwechsel
+von Makronährstoffen bei
+
+Zink
+
+Zink trägt zu einem normalen Fettsäurestoffwechsel bei
+
+Zink
+
+Zink trägt zu einem normalen Vitamin-AStoffwechsel bei
+
+Zink
+
+Zink trägt zu einer normalen Eiweisssynthese
+bei
+
+Zink
+
+Zink trägt zur Erhaltung normaler Knochen
+bei
+
+Zink
+
+Zink trägt zur Erhaltung normaler Haare bei
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+
+80
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Verwendungsbedingungen
+
+Zink
+
+Zink trägt zur Erhaltung normaler Nägel bei
+
+Zink
+
+Zink trägt zur Erhaltung normaler Haut bei
+
+Zink
+
+Zink trägt zur Erhaltung eines normalen
+Testosteronspiegels im Blut bei
+
+Zink
+
+Zink trägt zur Erhaltung normaler Sehkraft
+bei
+
+Zink
+
+Zink trägt zu einer normalen Funktion des
+Immunsystems bei
+
+Zink
+
+Zink trägt dazu bei, die Zellen vor oxidativem Stress zu schützen
+
+Zink
+
+Zink hat eine Funktion bei der Zellteilung
+
+Zuckerersatzstoffe,
+d. h. stark süssende
+Verbindungen;
+Xylit, Sorbit,
+Mannit, Maltit,
+Lactit, Isomalt,
+Erythrit, Sucralose
+und Polydextrose;
+D-Tagatose und
+
+Der Verzehr von Lebensmitteln/Getränken,
+die anstelle von Zucker den Zuckerersatzstoff X (Name des Zuckersatzstoffes) bzw.
+die anderen Zuckerarten D-Tagatose oder
+Isomaltulose enthalten, bewirkt, dass der
+Blutzuckerspiegel nach ihrem Verzehr
+weniger stark ansteigt als beim Verzehr von
+zuckerhaltigen Lebensmitteln/Getränken
+
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle
+gemäss Anhang 7 dieser Verordnung erfüllen.
+Damit die Angabe zulässig ist, sollten Zuckerarten im
+Lebensmittel/Getränk durch Zuckerersatzstoffe, d. h. stark
+süssende Verbindungen wie Xylit, Sorbit, Mannit, Maltit,
+Lactit, Isomalt, Erythrit, Sucralose oder Polydextrose
+bzw. durch eine Kombination dieser Stoffe ersetzt werden, sodass der Zuckergehalt des Lebensmittels/Getränks
+mindestens um den geforderten Anteil gemäss Anhang 7
+dieser Verordnung, welcher für einen reduzierten Anteil
+an einem Nährstoff gilt, reduziert ist. Mit D-Tagatose und
+
+81
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Angabe
+
+Isomaltulose
+
+Zuckerersatzstoffe,
+d. h. stark süssende
+Verbindungen;
+Xylit, Sorbit,
+Mannit, Maltit,
+Lactit, Isomalt,
+Erythrit, Sucralose
+und Polydextrose;
+D-Tagatose und
+Isomaltulose
+
+Der Verzehr von Lebensmitteln/Getränken,
+die anstelle von Zucker den Zuckerersatzstoff X (Name des Zuckerersatzstoffs) bzw.
+die anderen Zuckerarten D-Tagatose oder
+Isomaltulose enthalten, trägt zur Erhaltung
+der Zahnmineralisierung bei
+
+Zuckerfreier
+Kaugummi
+
+Zuckerfreier Kaugummi trägt zur Erhaltung
+der Zahnmineralisierung bei
+
+Zuckerfreier
+Kaugummi
+
+Zuckerfreier Kaugummi trägt zur Neutralisierung der Säuren des Zahnbelags bei
+
+Zuckerfreier
+Kaugummi
+
+Zuckerfreier Kaugummi trägt zur Verringerung von Mundtrockenheit bei
+
+82
+
+Verwendungsbedingungen
+
+Isomaltulose sollten vergleichbare Anteile anderer Zuckerarten im gleichen Verhältnis ersetzt werden, sodass
+der Zuckergehalt um mindestens den Anteil, welcher
+gemäss Anhang 7 dieser Verordnung für reduzierter
+Anteil an einem Nährstoff gefordert wird, reduziert ist.
+Damit die Angabe zulässig ist, sollten Zuckerarten in
+Lebensmitteln/Getränken (die den pH-Wert des Zahnbelags unter 5,7 absenken) durch Zuckerersatzstoffe, d. h.
+stark süssende Verbindungen, Xylit, Sorbit, Mannit,
+Maltit, Lactit, Isomalt, Erythrit, D-Tagatose, Isomaltulose, Sucralose oder Polydextrose bzw. durch eine
+Kombination aus diesen Stoffen ersetzt werden, und
+zwar in solchen Anteilen, dass der Verzehr dieser
+Lebensmittel/Getränke den pH-Wert des Zahnbelags
+während des Verzehrs und bis 30 Minuten nach dem
+Verzehr nicht unter 5,7 absenkt.
+Die Angabe darf nur für Kaugummi verwendet werden,
+der den Anforderungen für zuckerfrei gemäss Anhang 7
+dieser Verordnung entspricht. Information an die
+Konsumentinnen und Konsumenten, dass sich die
+positive Wirkung bei mindestens 20-minütigem Kauen
+nach dem Essen oder Trinken einstellt.
+Die Angabe darf nur für Kaugummi verwendet werden,
+der den Anforderungen für zuckerfrei gemäss Anhang 7
+dieser Verordnung entspricht. Information an die
+Konsumentinnen und Konsumenten, dass sich die
+positive Wirkung bei mindestens 20-minütigem Kauen
+nach dem Essen oder Trinken einstellt.
+Die Angabe darf nur für Kaugummi verwendet werden,
+der den Anforderungen an zuckerfrei gemäss Anhang 7
+dieser Verordnung entspricht. Information an die
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+Kennzeichnung und Anpreisung
+
+Nährstoff, Substanz,
+Lebensmittel oder
+Lebensmittelkategorie
+
+Zuckerfreier
+Kaugummi
+Zuckerfreier
+Kaugummi
+Zuckerfreier
+Kaugummi mit
+Carbamid
+
+83
+
+Angabe
+
+Verwendungsbedingungen
+
+Zuckerfreier Kaugummi hilft, die Zahndemineralisierung zu verringern. Die Zahndemineralisierung ist ein Risikofaktor bei der Entstehung von Zahnkaries
+Zuckerfreier Kaugummi unterstützt die
+Neutralisierung der Plaquesäuren. Plaquesäuren sind ein Risikofaktor bei der Entstehung
+von Zahnkaries.
+Zuckerfreier Kaugummi mit Carbamid
+neutralisiert die Säuren des Zahnbelags
+wirksamer als zuckerfreier Kaugummi ohne
+Carbamid
+
+Konsumentinnen und Konsumenten, dass sich die
+positive Wirkung einstellt, wenn der Kaugummi jedes
+Mal bei Trockenheitsgefühl im Mund verwendet wird.
+Information an die Konsumentinnen und Konsumenten,
+dass sich die positive Wirkung einstellt, wenn mindestens dreimal täglich nach den Mahlzeiten 20 Minuten
+lang 2–3 g zuckerfreier Kaugummi gekaut werden.
+Information an die Konsumentinnen und Konsumenten,
+dass sich die positive Wirkung einstellt, wenn mindestens dreimal täglich nach den Mahlzeiten 20 Minuten
+lang 2–3 g zuckerfreier Kaugummi gekaut werden.
+Die Angabe darf nur für Kaugummi verwendet werden,
+der den Anforderungen an zuckerfrei gemäss Anhang 7
+dieser Verordnung entspricht. Damit die Angabe zulässig ist, sollte jedes Stück zuckerfreier Kaugummi
+mindestens 20 mg Carbamid enthalten. Information an
+die Konsumentinnen und Konsumenten, dass der
+Kaugummi nach dem Essen oder Trinken mindestens 20
+Minuten lang gekaut werden sollte.
+
+Einschränkungen/Warnhinweise
+
+817.022.21
+
+84
 
 Lebensmittel und Gebrauchsgegenstände

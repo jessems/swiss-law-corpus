@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/805"
 title: "Ordonnance du DFI du 23 novembre 2005 sur l'étiquetage et la publicité des denrées alimentaires (OEDAl)"
 short: "OEDAl"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,12 @@ format: "pdf"
 Ordonnance du DFI
 sur l’étiquetage et la publicité des denrées alimentaires
 (OEDAl)
-du 23 novembre 2005 (Etat le 1er janvier 2012)
+du 23 novembre 2005 (Etat le 1er janvier 2013)
 
 Le Département fédéral de l’intérieur (DFI),
 
-vu les art. 10, al. 3, 26, al. 2, 5 et 5bis, 27, al. 3, 29, al. 2 et 80, al. 9, de l’ordonnance
-du 23 novembre 2005 sur les denrées alimentaires et les objets usuels (ODAlOUs)1,2
+vu les art. 10, al. 3, 26, al. 2, 5 et 6, 27, al. 3, 29, al. 2 et 80, al. 9, de l’ordonnance du
+23 novembre 2005 sur les denrées alimentaires et les objets usuels (ODAlOUs)1,2
 arrête:
 
 Chapitre 1
@@ -69,7 +69,8 @@ RO 2005 6159
 1
 RS 817.02
 2
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029).
+Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6811).
 
 1
 
@@ -91,9 +92,9 @@ g.
 
 le pays de production (art. 15 et 16);
 
-h.
+h.3
 
-...3
+…
 
 i.4
 
@@ -453,12 +454,12 @@ la denrée alimentaire concernée.
 5 Les additifs qui ne peuvent être classés dans aucune catégorie doivent être indi-
 
 qués, sous réserve de l’art. 8, par leur nom spécifique ou par leur numéro E.
-
 12
 
 6
 
-Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029).
+Introduit par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1029).
 
 Etiquetage et publicité
 
@@ -514,9 +515,10 @@ laxatifs en cas de consommation excessive».
 
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4981).
-Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029). Voir aussi les disp.
-trans. de cette modification à la fin du présent texte.
-Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029).
+Introduit par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1029). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+Introduit par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1029).
 
 7
 
@@ -628,12 +630,12 @@ l’annexe 1 ne déclenche aucune allergie ni autre réaction indésirable, on p
 
 17
 
-Introduit par le ch. I de l’O du DFI du 11 mai 2009 (RO 2009 2025). Nouvelle teneur
-selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
-(RO 2010 4649).Voir aussi la disp. trans. mod. 11 mai 2009 à la fin du présent texte.
-Introduite par le ch. I de l’O du DFI du 11 mai 2009 (RO 2009 2025). Nouvelle teneur
-selon le ch. I de l’O du DFI du 17 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 975). Voir aussi la disp. trans. mod. 11 mai 2009 à la fin du présent texte.
+Introduit par le ch. I de l’O du DFI du 11 mai 2009 (RO 2009 2025). Voir aussi la disp.
+trans. de cette mod. à la fin du texte. Nouvelle teneur selon le ch. I de l’O du DFI du
+13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4649).
+Introduite par le ch. I de l’O du DFI du 11 mai 2009 (RO 2009 2025). Voir aussi la disp.
+trans. de cette mod. à la fin du texte. Nouvelle teneur selon le ch. I de l’O du DFI du 17
+mars 2010, en vigueur depuis le 1er avril 2010 (RO 2010 975).
 
 9
 
@@ -645,7 +647,7 @@ Denrées alimentaires et objets usuels
 
 ingrédient visé à l’al. 2 et mentionné dans l’annexe 1 doit figurer sur
 l’étiquetage des boissons titrant plus de 1,2 % d’alcool en volume. Cette indication
-comporte le mot «contient» suivi de la dénomination des ingrédients concernés. 18
+comporte le mot «contient» suivi de la dénomination des ingrédients concernés.18
 
 Section 5
 
@@ -707,7 +709,7 @@ aux vitamines, aux sels minéraux et autres substances essentielles ou physiolog
 fait mention.
 
 Introduit par le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le 25 mai 2009
-(RO 2009 2025). Voir aussi la disp. trans. de cette mofication à la fin du présent texte.
+(RO 2009 2025). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 
 Etiquetage et publicité
 
@@ -813,10 +815,7 @@ f.
 les articles de confiserie composés presque exclusivement de sucres avec des
 arômes ou des colorants;
 
-g.
-
-...22
-
+g.22 …
 h.
 
 la gomme à mâcher et autres produits à mâcher;
@@ -1210,7 +1209,8 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depui
 Nouvelle teneur selon le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2025).
 RS 817.022.104
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 1029).
 
 17
 
@@ -1276,7 +1276,8 @@ dont
 – acides gras oméga-6 (le cas échéant)
 – cholestérol (le cas échéant).31
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 1029).
 
 Etiquetage et publicité
 
@@ -1448,41 +1449,45 @@ la forme, qui affirment, suggèrent ou impliquent qu’une denrée alimentaire p
 des propriétés nutritionnelles bénéfiques particulières et positives:
 a.
 
-de par l’énergie qu’elle fournit ou non, qui est réduite ou augmentée, ou
+de par l’énergie qu’elle fournit ou non, qui est réduite ou augmentée; ou
 
 b.38 de par les nutriments ou autres substances qu’elle:
 1. contient en quantité significative (art. 26, al. 2), ou
 2. en l’absence de règles en ce sens, contient en une quantité permettant
 de produire l’effet nutritionnel ou physiologique affirmé, tel qu’établi
-par des preuves scientifiques généralement admises, ou
+par des preuves scientifiques généralement admises; ou
 c.39 du fait qu’elle ne contient pas de nutriments spécifiques ou d’autres substances, ou que ceux-ci sont réduits ou augmentés.
 2 Les
 
 allégations nutritionnelles ne sont autorisées que si elles sont prévues à
-l’annexe 7 et qu’elles remplissent les exigences mentionnées dans la présente section. Les allégations nutritionnelles qui ne figurent pas à l’annexe 7 nécessitent une
-autorisation de l’OFSP.
+l’annexe 7 et qu’elles remplissent les exigences mentionnées dans la présente sec-
 
 35
+
 36
 37
 38
 39
 
-Introduite par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029). Pour les art. 29c à
-29i, Voir aussi les disp. trans. de cette modification à la fin du présent texte.
+Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1029). Pour les art. 29c à 29i, Voir aussi les disp. trans. de cette mod. à la fin
+du texte.
 RS 817.022.104
 RS 817.022.102
 Nouvelle teneur selon le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2025).
-Introduite par le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le
-25 mai 2009 (RO 2009 2025).
+Introduite par le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le 25 mai 2009
+(RO 2009 2025).
 
 21
 
 817.022.21
-Art. 29d
 
 Denrées alimentaires et objets usuels
+
+tion. Les allégations nutritionnelles qui ne figurent pas à l’annexe 7 nécessitent une
+autorisation de l’OFSP.
+Art. 29d
 
 Autorisation d’autres allégations nutritionnelles
 
@@ -1492,7 +1497,7 @@ que:
 a.
 
 des preuves scientifiques généralement admises établissent que le produit en
-question possède les propriétés indiquées, et que
+question possède les propriétés indiquées; et que
 
 b.
 
@@ -1540,21 +1545,21 @@ Autorisation d’autres allégations de santé
 
 1 L’OFSP autorise une allégation de santé qui ne figure pas à l’annexe 8, lorsque:
 
-22
-
 a.
 
+22
+
 des preuves scientifiques généralement admises établissent que l’allégation
-de santé remplit les critères de la présente section, et que
-
-b.
-
-l’allégation ne peut pas induire le consommateur en erreur quant aux les
-propriétés de la denrée alimentaire.
+de santé remplit les critères de la présente section; et que
 
 Etiquetage et publicité
 
+b.
+
 817.022.21
+
+l’allégation ne peut pas induire le consommateur en erreur quant aux les
+propriétés de la denrée alimentaire.
 
 2 Après entente avec le requérant, l’OFSP peut, aux frais de ce dernier, faire appel à
 
@@ -1630,16 +1635,15 @@ Dispositions communes
 a.
 
 doivent être facilement compréhensibles;
-
-b.
-
-doivent se fonder sur des preuves scientifiques reconnues;
-
 23
 
 817.022.21
 
 Denrées alimentaires et objets usuels
+
+b.
+
+doivent se fonder sur des preuves scientifiques reconnues;
 
 c.
 
@@ -1715,14 +1719,15 @@ il y lieu de mentionner les indications visées à l’art. 25, al. 1, let. b.
 5 Si une substance qui fait l’objet d’une allégation nutritionnelle ou de santé n’est
 
 pas mentionnée sur l’étiquetage nutritionnel, la quantité respective doit en outre être
-indiquée à proximité de l’étiquetage nutritionnel et dans le même champ visuel que
-ce dernier.
+
 24
 
 Etiquetage et publicité
 
 817.022.21
 
+indiquée à proximité de l’étiquetage nutritionnel et dans le même champ visuel que
+ce dernier.
 6 Les marques de fabrique, les noms commerciaux ou les dénominations de fantaisie
 
 qui apparaissent dans l’étiquetage ou la présentation d’une denrée alimentaire ou la
@@ -1744,7 +1749,7 @@ de l’art. 13 ODAlOUs40 et qui ne portent pas de marque de salubrité (art. 8 d
 DFE du 23 nov. 2005 sur l’hygiène lors de l’abattage d’animaux41).42
 1bis Aucune marque d’identification ne doit figurer sur les emballages d’œufs si le
 code d’un centre d’emballage conformément à l’annexe XIV, partie A, ch. III, du
-règlement (CE) no 1234/200743 y est apposé. 44
+règlement (CE) no 1234/200743 y est apposé.44
 2 Une marque de salubrité ne peut être retirée de la viande que si elle est découpée,
 
 transformée ou travaillée d’une autre manière.
@@ -1758,8 +1763,7 @@ l’emballage, ou être imprimée sur une étiquette apposée sur le produit, le
 3ter Si un établissement fabrique non seulement des denrées alimentaires nécessitant
 
 une marque d’identification, mais aussi des denrées alimentaires ne nécessitant pas
-de marque d’identification, il peut aussi apposer la marque d’identification à ce
-dernier type de denrées alimentaires. 46
+
 40
 41
 42
@@ -1768,21 +1772,18 @@ dernier type de denrées alimentaires. 46
 44
 45
 
-46
-
 RS 817.02
 RS 817.190.1
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4649).
-Règlement (CE) no 1234/2007 du Conseil du 22 oct. 2007 portant organisation commune
-des marchés dans le secteur agricole et dispositions spécifiques en ce qui concerne certains produits de ce secteur (règlement «OCM unique»), JO L 299 du 16.11.2007, p. 1;
-modifié en dernier lieu par le règlement (CE) no 491/2009, JO L 154 du 17.6.2009, p. 1.
+R (CE) no 1234/2007 du Conseil du 22 oct. 2007 portant organisation commune des
+marchés dans le secteur agricole et dispositions spécifiques en ce qui concerne certains
+produits de ce secteur (règlement «OCM unique»), JO L 299 du 16.11.2007, p. 1; modifié
+en dernier lieu par le R (CE) no 491/2009, JO L 154 du 17.6.2009, p. 1.
 Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
 (RO 2010 4649).
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006 (RO 2006 4981). Nouvelle teneur
 selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
-(RO 2010 4649).
-Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
 (RO 2010 4649).
 
 25
@@ -1791,6 +1792,8 @@ Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er
 
 Denrées alimentaires et objets usuels
 
+de marque d’identification, il peut aussi apposer la marque d’identification à ce
+dernier type de denrées alimentaires.46
 4 Dans le cas des produits d’origine animale présentés sous la forme de liquide, de
 
 granulés ou de poudre transportés en vrac et des produits de la pêche transportés en
@@ -1822,7 +1825,7 @@ Dispositions particulières
 1 La
 
 marque d’identification doit être apposée avant que le produit ne quitte
-l’établissement de production. 47
+l’établissement de production.47
 
 2 Elle doit être de forme ovale, bien lisible, indélébile et facile à déchiffrer. Elle doit
 
@@ -1833,32 +1836,32 @@ l’emballage contient des viandes découpées ou des abats, la marque
 d’identification doit être apposée sur une étiquette fixée ou imprimée sur
 l’emballage de telle sorte qu’elle soit détruite à l’ouverture. Cette mesure n’est pas
 nécessaire si l’ouverture a pour effet de détruire l’emballage. Lorsque le conditionnement apporte la même protection que l’emballage, la marque d’identification peut
-être apposée sur le conditionnement. 49
+être apposée sur le conditionnement.49
 3bis Lorsque les produits d’origine animale sont placés dans des conteneurs de transport ou dans de grands emballages et destinés à un traitement, une transformation,
 un conditionnement ou un emballage ultérieurs dans un autre établissement, la
-marque d’identification peut être apposée sur la surface externe du conteneur ou de
-l’emballage. 50
 
+46
 47
 48
 49
-50
 
 26
 
+Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4649).
 Nouvelle teneur selon le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2025).
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4649).
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4649).
-Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4649).
 
 Etiquetage et publicité
 
 817.022.21
 
+marque d’identification peut être apposée sur la surface externe du conteneur ou de
+l’emballage.50
 4 Si l’emballage ou le conditionnement d’une denrée alimentaire d’origine animale
 
 est retiré ou qu’elle est soumise à une transformation ultérieure dans une autre
@@ -1899,6 +1902,32 @@ animale.
 fabriqués en employant des auxiliaires technologiques d’origine animale peuvent
 porter l’indication visée à l’al. 1 s’ils sont séparés des composants protéiniques
 d’origine animale des auxiliaires technologiques et nettoyés.55
+
+50
+51
+52
+53
+54
+55
+
+Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4649).
+RS 817.022.31
+Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4649).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 1029).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 1029).
+Introduit par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1029).
+
+27
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
 Art. 3456
 Art. 35
 
@@ -1908,28 +1937,6 @@ Déclaration de la teneur totale en sel de cuisine
 
 sous une forme telle que «Teneur totale en sel de cuisine: x % ou x g par 100 g ou
 100 ml» est admise.
-51
-52
-53
-54
-55
-56
-
-RS 817.022.31
-Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4649).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029).
-Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029).
-Abrogé par le ch. I de l’O du DFI du 11 mai 2009, avec effet au 25 mai 2009
-(RO 2009 2025).
-
-27
-
-817.022.21
-
-Denrées alimentaires et objets usuels
-
 2 Si la teneur en sel de cuisine n’est pas mise en relief à des fins publicitaires et
 
 qu’elle est indiquée directement à la suite de la liste des ingrédients, il n’est pas
@@ -1971,16 +1978,19 @@ d’origine animale59, ainsi que pour les préparations et les produits fabriqu�
 restaurants, les hôpitaux, les cantines et l’établissement similaire, elles peuvent
 notamment figurer sur la carte des menus ou sur un écriteau.
 4 Le lot est indiqué sur le récipient ou sur les documents de livraison correspondants.
-
+56
 57
 58
 59
 
 28
 
+Abrogé par le ch. I de l’O du DFI du 11 mai 2009, avec effet au 25 mai 2009
+(RO 2009 2025).
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4981).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 1029).
 RS 817.022.108
 
 Etiquetage et publicité
@@ -2021,6 +2031,10 @@ tels aux consommateurs
 Lorsque les additifs ou les préparations d’additifs sont destinés à être remis en l’état
 au consommateur, les indications suivantes doivent figurer sur l’emballage ou sur
 l’étiquette:
+
+60
+61
+
 a.
 
 le nom de la catégorie selon l’annexe 3;
@@ -2051,25 +2065,23 @@ g.
 
 le poids net de conditionnement.
 
+Introduit par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1029).
+Introduit par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1029).
+
+29
+
+817.022.21
 Art. 39
+
+Denrées alimentaires et objets usuels
 
 Préparations d’édulcorants destinées à être remises comme telles
 aux consommateurs
 
 L’emballage ou l’étiquette des préparations d’édulcorants (édulcorants de table) doit
 porter les indications suivantes:
-60
-61
-
-Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029).
-Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029).
-
-29
-
-817.022.21
-
-Denrées alimentaires et objets usuels
-
 a.
 
 la dénomination spécifique «édulcorant (édulcorant de table) à base de …»,
@@ -2205,7 +2217,8 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 66
 
 JO L 12 du 18.1.2007, p. 3
-Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029).
+Introduit par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1029).
 [RO 2000 674]
 [RO 1995 3329, 1997 1482, 1998 294, 2002 777, 2004 1095 3043]
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
@@ -2232,25 +2245,23 @@ déclarées et prônées selon l’ancien droit jusqu’au 31 mars 2010. Elles p
 remises au consommateur jusqu’à épuisement des stocks.
 2bis La durée d’application de l’al. 2 est prolongée jusqu’au 31 décembre 2011.69
 2ter La durée d’application de l’al. 2 est prolongée jusqu’au 31 décembre 2012.70
+2quater La durée de validité de l’al. 2 est prolongée jusqu’au 31 décembre 2013.71
 3 Les produits possédant déjà, avant le 1er janvier 2005, des marques de fabrique ou
 
 des noms commerciaux qui ne correspondent pas aux modifications du 7 mars 2008
 de la présente ordonnance peuvent encore être remis au consommateur selon
-l’ancien droit jusqu’au 19 janvier 2022.71
+l’ancien droit jusqu’au 19 janvier 2022.72
 4 Pour la remise des denrées alimentaires de l’annexe 1 concernées par les modifi-
 
 cations du 7 mars 2008 de la présente ordonnance, un délai transitoire s’applique
 jusqu’au 31 mars 2009.
 
-Disposition transitoire de la modification du 11 mai 200972
+Disposition transitoire de la modification du 11 mai 200973
 Les denrées alimentaires non conformes à l’art. 8, al. 1bis, 3, let. d, et 8, ainsi qu’à
 l’annexe 1 de la présente ordonnance, dans la version de la modification du 11 mai
 2009, peuvent être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au
 31 octobre 2011, les denrées alimentaires non conformes aux autres dispositions de
 la présente ordonnance, dans la version de la modification du 11 mai 2009, jusqu’au
-31 octobre 2012. Elles peuvent être remises au consommateur jusqu’à épuisement
-des stocks.
-
 67
 68
 69
@@ -2258,6 +2269,7 @@ des stocks.
 70
 71
 72
+73
 
 32
 
@@ -2268,6 +2280,8 @@ selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 20
 (RO 2010 4649).
 Introduit par le ch. I de l’O du DFI du 6 déc. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 6255).
+Introduit par le ch. I de l’O du DFI du 26 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6811).
 RO 2010 1475
 RO 2009 2025. Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur
 depuis le 1er nov. 2010 (RO 2010 4649).
@@ -2276,15 +2290,27 @@ Etiquetage et publicité
 
 817.022.21
 
-Disposition transitoire de la modification du 13 octobre 201073
+31 octobre 2012. Elles peuvent être remises au consommateur jusqu’à épuisement
+des stocks.
+
+Disposition transitoire de la modification du 13 octobre 201074
 Les denrées alimentaires non conformes à la présente ordonnance, dans la version de
 la modification du 13 octobre 2010, peuvent être importées, fabriquées et étiquetées
 selon l’ancien droit jusqu’au 31 octobre 2011 (un an après l’entrée en vigueur). Elles
 peuvent être remises au consommateur jusqu’à épuisement des stocks.
 
-73
+Disposition transitoire de la modification du 26 novembre 201275
+Les allégations de santé selon l’annexe 8 qui ne correspondent pas aux dispositions
+figurant dans la modification du 26 novembre 2012 de la présente ordonnance,
+peuvent encore être utilisées jusqu’au 31 décembre 2013 selon l’ancien droit. Les
+denrées alimentaires sur lesquelles figurent lesdites allégations peuvent être remises
+au consommateur jusqu’à épuisement des stocks.
+
+74
+75
 
 RO 2010 4649
+RO 2012 6811
 
 33
 
@@ -2292,7 +2318,7 @@ RO 2010 4649
 
 Denrées alimentaires et objets usuels
 
-Annexe 174
+Annexe 176
 (art. 8, al. 1 et 8)
 
 Ingrédients allergènes et autres ingrédients susceptibles
@@ -2347,10 +2373,10 @@ Et les produits dérivés, dans la mesure où la transformation qu’ils ont sub
 susceptible d’élever le niveau d’allergénicité évalué par l’Autorité européenne de sécurité
 alimentaire (EFSA) pour le produit de base dont ils sont dérivés.
 
-74
+76
 
 Nouvelle teneur selon le ch. II de l’O du DFI du 11 mai 2009, en vigueur depuis le
-25 mai 2009 (RO 2009 2025). Voir aussi la disp. trans. de cette modification ci-devant.
+25 mai 2009 (RO 2009 2025). Voir aussi la disp. trans. de cette mod. ci-devant.
 
 34
 
@@ -2390,7 +2416,7 @@ céleri et produits à base de céleri;
 
 Denrées alimentaires et objets usuels
 
-Annexe 275
+Annexe 277
 
 (art. 6, al. 2)
 
@@ -2452,7 +2478,7 @@ de la denrée alimentaire
 
 «épice(s)» ou «mélange d’épices»
 
-75
+77
 
 36
 
@@ -2540,7 +2566,7 @@ de légumes»
 
 Denrées alimentaires et objets usuels
 
-Annexe 376
+Annexe 378
 (art. 5, al. 2, let. i, ch. 3, art. 6, al. 3, let. a, et al. 8, let. a et b, et art. 38, let. a)
 
 Catégories d’additifs
@@ -2609,7 +2635,7 @@ certaine consistance par la formation d’un gel.
 «Agent d’enrobage» (y compris agents de glisse): substance qui, appliquée à
 la surface d’une denrée alimentaire, lui confère un aspect brillant ou constitue une couche protectrice.
 
-76
+78
 
 38
 
@@ -2727,7 +2753,7 @@ substances végétales, le cacao, le café, le miel et les fruits;
 Etiquetage et publicité
 
 817.022.21
-Annexe 477
+Annexe 479
 
 (art. 28)
 
@@ -2773,7 +2799,7 @@ erythrite
 
 0 kJ/g ou 0 kcal/g
 
-77
+79
 
 Nouvelle teneur selon le ch. II de l’O du DFI du 11 mai 2009 (RO 2009 2025). Mise à
 jour selon selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010, en vigueur depuis le
@@ -2826,7 +2852,7 @@ Nom et adresse du destinataire:
 
 Etiquetage et publicité
 
-Annexe 678
+Annexe 680
 (art. 35a)
 
 Déclaration des denrées alimentaires contenant de la réglisse ou
@@ -2896,7 +2922,7 @@ a
 La teneur en acide glycyrrhizinique (composant naturel de la réglisse) s’applique aux
 produits prêts à consommer ou reconstitués conformément aux instructions des fabricants
 
-78
+80
 
 Introduite par le ch. II al. 2 de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4981).
@@ -2907,7 +2933,7 @@ Introduite par le ch. II al. 2 de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 Denrées alimentaires et objets usuels
 
-Annexe 779
+Annexe 781
 (art. 29c, al. 2 et 29d, al. 1)
 
 Allégations nutritionnelles et conditions d’utilisation
@@ -2943,7 +2969,7 @@ Faible teneur en matières grasses
 Une allégation selon laquelle une denrée alimentaire a une faible teneur en matières
 grasses, ou toute autre allégation susceptible d’avoir le même sens pour le consommateur, ne peut être faite que si le produit ne contient:
 
-79
+81
 
 44
 
@@ -3192,7 +3218,7 @@ un produit similaire.
 2 Pour les micronutriments, une différence de 10 % des rations journalières recom-
 
 mandées à l’annexe 1 de l’ordonnance du DFI du 23 novembre 2005 sur l’addition
-de substances essentielles ou physiologiquement utiles aux denrées alimentaires80
+de substances essentielles ou physiologiquement utiles aux denrées alimentaires82
 est admise.
 3 Pour le sodium ou la teneur correspondante en sel, une différence de 25 % est
 
@@ -3206,7 +3232,7 @@ conditions que celles applicables aux termes «réduit en».
 
 entraînant l’allégement de la denrée alimentaire.
 
-80
+82
 
 RS 817.022.32
 
@@ -3226,301 +3252,2835 @@ présente annexe pour l’utilisation d’une allégation nutritionnelle, le ter
 
 Etiquetage et publicité
 
-Annexe 881
-(art. 29f, al. 2, 29g, al. 1, et 29h, al. 2)
+Annexe 883
+(art. 29f, al. 2, et 29h, al. 2)
 
-Allégations de santé admises pour les vitamines,
-les sels minéraux ainsi que pour d’autres nutriments
-et composants, conditions d’utilisation
-A. Vitamines et sels minéraux
-Nutriment
+Allégations de santé admises pour les denrées alimentaires, les ingrédients et composants alimentaires,
+les catégories de denrées alimentaires, conditions d’utilisation
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
 
-Allégations admises, si la ration journalière contient au moins
-30 % de l’apport journalier recommandé pour les adultes
-(annexes 1 et 3 de l’O du DFI du 23 nov. 2005 sur l’addition de
-substances essentielles ou physiologiquement utiles aux denrées
-alimentaires82)
+Allégation
 
-Vitamine A
+Conditions d’utilisation
 
-Est nécessaire à la croissance. Participe à la fonction
-visuelle/à la différenciation cellulaire. Contribue au maintien
-des tissus, de l’épiderme et des muqueuses.
+Acide alphalinolénique (ALA)
 
-Carotène β
-(provitamine A)
+L’acide alpha-linolénique (ALA) contribue
+au maintien d’une cholestérolémie normale
 
-Contribue notamment au maintien des tissus, de l’épiderme
-et des muqueuses. En tant qu’antioxydant peut fixer
-l’oxygène radicalaire.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source d’ALA définie
+dans l’annexe 7 de cette ordonnance. Le consommateur
+doit être informé que l’effet bénéfique est obtenu par
+la consommation journalière de 2 g d’ALA.
+Le consommateur doit être informé que l’effet bénéfique n’est obtenu que par une consommation journalière
+d’acide linoléique et d’acide α-linolénique représentant
+respectivement 1 % et 0,2 % de l’apport calorique total.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire contenant au moins 40 mg d’acide docosahexaénoïque (DHA) pour 100 g et pour 100 kcal.
+L’allégation peut être utilisée si le consommateur est
+informé que l’effet bénéfique est obtenu par la
+consommation journalière de 250 mg de DHA.
 
-Vitamine B1
-(thiamine)
+Acide α-linolénique Les acides gras essentiels sont nécessaires
+et acide linoléique
+à une croissance et à un développement
+normaux des enfants
+Acide docosahexaé- L’acide docosahexaénoïque (DHA) contribue
+noïque (DHA)
+au fonctionnement normal du cerveau
 
-Est nécessaire au maintien du métabolisme des glucides
-(sucres, amidon) ainsi qu’à la mise à disposition/libération
-de l’énergie. Est nécessaire au bon fonctionnement du
-système nerveux.
-
-Vitamine B2
-(riboflavine)
-
-Intervient dans les processus du métabolisme énergétique.
-Est nécessaire à la croissance. Est nécessaire à
-l’hématopoïèse (formation du sang). Contribue au maintien
-des tissus, de l’épiderme et des muqueuses.
-
-Niacine
-(vitamine PP)
-
-Est nécessaire au bon fonctionnement de la peau, du système
-nerveux et du métabolisme de base.
-
-Vitamine B6
-
-Est nécessaire au métabolisme des protéines et de leurs
-composants (peptides et acides aminés).
-
-Vitamine B12
-
-Est nécessaire à l’hématopoïèse (formation du sang).
-
-Complexe B
-
-Sert au maintien des fonctions du système nerveux. Mêmes
-allégations que pour les vitamines du groupe B.
-
-Acide folique/folacine Est nécessaire à l’hématopoïèse (formation du sang). Est
-nécessaire au développement du tube neural chez le fœtus.
-
-81
-82
-
-Nouvelle teneur selon le ch. II de l’O du DFI du 11 mai 2009, en vigueur depuis le
-25 mai 2009 (RO 2009 2025).
-RS 817.022.32
+83
 
 51
 
+Nouvelle teneur selon le ch. II de l’O du DFI du 26 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6811).
+
+Restrictions/Avertissement
+
 817.022.21
 
 Denrées alimentaires et objets usuels
 
-Vitamine C
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
 
-Est nécessaire au maintien de l’ossature, de la dentition, des
-gencives et des vaisseaux sanguins sains. Intervient dans
-l’absorption du fer. A la fonction d’un antioxydant.
+Allégation
 
-Nutriment
+Acide docosahexaé- L’acide docosahexaénoïque (DHA) contribue
+noïque (DHA)
+au maintien d’une vision normale
 
-Allégations admises, si la ration journalière contient au moins
-30 % de l’apport journalier recommandé pour les adultes
-(annexes 1 et 3 de l’O du DFI du 23 nov. 2005 sur l’addition de
-substances essentielles ou physiologiquement utiles aux denrées
-alimentaires)
+Acide docosahexaé- La consommation d’acide docosahexaénoïnoïque (DHA)
+que (DHA) contribue au développement
+normal de la vue des nourrissons jusqu’à
+12 mois.
+Acide docosahexaé- La consommation d’acide docosahexaénoïnoïque (DHA)
+que (DHA) par la mère contribue au développement normal des yeux du fœtus et de
+l’enfant allaité.
 
-Vitamine D
-
-Sert au maintien d’une ossature saine, en particulier chez
-les enfants et les personnes âgées. Régule l’absorption du
-calcium et des phosphates.
-
-Vitamine E
-
-Est nécessaire au maintien des fonctions musculaires.
-Stabilise les acides gras insaturés et les membranes cellulaires. En tant qu’antioxydant peut fixer les radicaux libres.
-
-Vitamine K
-
-Nécessaire à la coagulation du sang.
-
-Biotine
-
-Intervient dans le métabolisme des acides aminés.
-
-Acide pantothénique
-
-Intervient dans les processus du métabolisme énergétique.
-
-Calcium
-
-Est un constituant important des os et des dents. Joue un rôle
-important dans la transmission nerveuse et la contraction
-musculaire. Minéral indispensable à la constitution des os et
-des dents. Pour une ossature et une dentition saines.
-
-Fer
-
-Est nécessaire à la synthèse de l’hémoglobine et au transport
-de l’oxygène dans les tissus en vue de la production
-d’énergie.
-
-Iode
-
-Est nécessaire au bon fonctionnement de la glande thyroïde.
-
-Phosphore
-
-Combiné au calcium, est un constituant important des os.
-Est nécessaire aux fonctions cellulaires.
-
-Magnésium
-
-Est un constituant des os et des dents. Joue un rôle important
-dans le métabolisme énergétique. Est indispensable au bon
-fonctionnement des muscles et au métabolisme énergétique.
-Joue un rôle dans la constitution du squelette. Joue un rôle
-important dans la transmission nerveuse et dans la
-contraction musculaire.
-
-Zinc
-
-Intervient dans différentes fonctions métaboliques. Intervient
-dans un grand nombre de processus métaboliques. Est
-nécessaire à la synthèse endogène des protéines. Est
-nécessaire aux métabolismes des protéines, des glucides,
-des lipides et de l’énergie.
+Acide eicosapentaé- L’acide eicosapentaénoïque (EPA) et l’acide
+noïque et acide
+docosahexaénoïque (DHA) contribuent à une
+docosahexaénoïque fonction cardiaque normale
+(EPA/DHA)
 
 52
 
+Conditions d’utilisation
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire contenant au moins 40 mg de DHA pour
+100 g et pour 100 kcal. L’allégation peut être utilisée si
+le consommateur est informé que l’effet bénéfique est
+obtenu par la consommation journalière de 250 mg de
+DHA.
+Le consommateur doit être informé que l’effet bénéfique est obtenu par la consommation journalière de
+100 mg de DHA. Lorsque l’allégation est utilisée sur
+une préparation de suite, la denrée alimentaire doit
+contenir au minimum 0,3 % du total des acides gras
+sous forme de DHA.
+Les femmes enceintes et allaitantes doivent être informées que l’effet bénéfique est obtenu par la consommation journalière de 200 mg de DHA, en plus de la consommation journalière d’acides gras oméga-3 recommandée pour les adultes, soit 250 mg de DHA et d’acide
+eicosapentaénoïque (EPA). L’allégation ne peut être
+utilisée que pour une denrée alimentaire qui garantit une
+consommation journalière d’au moins 200 mg de DHA
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source d’EPA et de
+DHA définie dans l’annexe 7 de cette ordonnance.
+L’allégation peut être utilisée si le consommateur est
+informé que l’effet bénéfique est obtenu par la consommation journalière de 250 mg d’EPA et de DHA.
+
+Restrictions/Avertissement
+
 817.022.21
 
 Etiquetage et publicité
 
-Sélénium
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
 
-Protège l’organisme des réactions d’oxydation. A un effet
-antioxydant.
+Allégation
 
-Vitamines A, C, E
-et sélénium
+Conditions d’utilisation
 
-Ont une action antioxydante. En tant qu’antioxydants
-peuvent fixer les radicaux libres et les composés oxygénés
-très réactifs. Sont importants pour le maintien et le
-fonctionnement cellulaires. Contribuent à maintenir les
-fonctions cellulaires.
+Acide linoléique
 
-Vitamines et sels
-minéraux en général
+L’acide linoléique contribue au maintien
+d’une cholestérolémie normale
 
-Les vitamines sont des nutriments indispensables à
-l’équilibre vital, qui doivent être apportés à l’organisme
-par les aliments. Certains minéraux sont indispensables
-au métabolisme.
+Acide oléique
 
-B. Autres nutriments
-Autres nutriments
+Le remplacement de graisses saturées par des
+graisses insaturées dans le régime alimentaire
+contribue au maintien d’une cholestérolémie
+normale. L’acide oléique est une graisse
+insaturée
+L’acide pantothénique contribue à un métabolisme énergétique normal
 
-Conditions individuelles et publicité
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire fournissant au moins 1,5 g d’acide linoléique pour 100 g et 100 kcal. Le consommateur doit être
+informé que l’effet bénéfique est obtenu par la
+consommation journalière de 10 g d’acide linoléique.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est riche en acides gras insaturés définie
+dans l’annexe 7 de cette ordonnance.
 
-Substances de lest
+Acide
+pantothénique
 
-Conditions applicables pour une teneur élevée en substances
-de lest conformément à l’annexe 7; les denrées alimentaires
-riches en substances de lest peuvent influencer favorablement la digestion.
+Acide
+pantothénique
 
-Oligofructose, inuline Stimulent la croissance de bactéries bifidus dans les intestins
-et ont un effet bifidogène. Ont une influence positive sur la
-flore intestinale et font partie des fibres alimentaires indigestibles qui favorisent la croissance de bactéries bifidus. Une
-ration journalière contient au moins 4 g d’inuline.
-Acides gras
-– acide linoléique
-(n-6)
-– acide alphalinolénique (n-3)
-– acides gras
-oméga 3
+L’acide pantothénique contribue à la synthèse
+normale et au métabolisme normal des
+hormones stéroïdes, de la vitamine D et de
+certains neurotransmetteurs
+L’acide pantothénique contribue à réduire
+la fatigue
 
-Favorisent les fonctions corporelles et aident à rester en
-bonne santé. Contribuent au développement normal et à la
-croissance de l’organisme. Les acides gras oméga 3
-s’intègrent dans les membranes cellulaires et sont
-nécessaires à la structure et au fonctionnement de ces
-dernières. Les acides gras oméga 3 ont une influence sur la
-régulation des lipides sanguins et contribuent, avec une
-alimentation équilibrée, au maintien d’une bonne santé.
-La ration journalière contient au moins 30 % de la dose
-journalière recommandée (annexe 1 de l’ordonnance du DFI
-du 23 novembre 2005 sur l’addition de substances
-essentielles ou physiologiques utiles aux denrées
-alimentaires).
-Teneur en lipides et en cholestérol: les conditions qui
-suivent s’appliquent aux denrées alimentaires d’origine
-animale (exceptées celles d’origine aquatique) et aux
-aliments composés qui contiennent des ingrédients d’origine
-animale et qui sont vendus sous une forme conventionnelle
+Acide
+pantothénique
+
+L’acide pantothénique contribue à des performances intellectuelles normales
+
+Acide
+pantothénique
+
+Acide α-linolénique Les acides gras essentiels sont nécessaires à
+et acide linoléique
+une croissance et à un développement normaux des enfants
+
 53
 
-817.022.21
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source d’acide pantothénique définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source d’acide pantothénique définie dans l’annexe 7 de cette ordonnance.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source d’acide pantothénique définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source d’acide pantothénique définie dans l’annexe 7 de cette ordonnance
+Le consommateur doit être informé que l’effet bénéfique n’est obtenu que par une consommation journalière
+d’acide linoléique et d’acide α-linolénique représentant
+respectivement 1 % et 0,2 % de l’apport calorique total.
 
-Autres nutriments
+Restrictions/Avertissement
+
+817.022.21
 
 Denrées alimentaires et objets usuels
 
-Conditions individuelles et publicité
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
 
-et non en capsules ou en comprimés: faible en matière graisse, faible teneur en acides gras saturé et sans cholestérol
-selon annexe 7.
-Teneur plus élevée nécessaire en tocophérols (antioxydants):
-les produits qui contiennent des acides gras poly-insaturés
-doivent avoir une teneur suffisante en tocophérols (antioxydants): au min. 0,4 mg de tocophérol par gramme d’un
-équivalent de diène (par ex., 0,4 mg de tocophérol doit être
-ajouté à 1 g d’acide linoléique[diène]).
-Qualité des acides gras: la qualité des acides gras utilisés
-doit satisfaire aux exigences du Codex Alimentarius.
-L’EPA et le DHA s’intègrent dans les membranes cellulaires
+Allégation
+
 Acides gras
-Acides eicosapentaé- et sont nécessaires à la structure et au fonctionnement de ces
-dernières. L’EPA et le DHA ont une influence sur la
-nique (EPA) +
-régulation des lipides sanguins. L’EPA et le DHA
-Acide Docosahéxaénoïque (DHA) contribuent, avec une alimentation équilibrée, au maintien
-d’une bonne santé. Le DHA est un composant essentiel des
-(n-3)
-cellules rétiniennes et des membranes neuronales du cerveau,
-et se révèle donc indispensable à leur développement et à
-leur fonctionnement.
-La ration journalière contient au moins 30 % de la dose
-journalière recommandée (annexe 1 de l’ordonnance du DFI
-du 23 novembre 2005 sur l’addition de substances
-essentielles ou physiologiques utiles aux denrées alimentaires).
-Teneur en lipides et en cholestérol: les conditions qui
-suivent s’appliquent aux denrées alimentaires d’origine
-animale (exceptées celles d’origine aquatique) et aux
-aliments composés qui contiennent des ingrédients d’origine
-animale et qui sont vendus sous une forme conventionnelle
-et non en capsules ou en comprimés: faible en matière graisse, faible teneur en acides gras saturé et sans cholestérol
-selon annexe 7.
-Teneur plus élevée nécessaire en tocophérols (antioxydants):
-les produits qui contiennent des acides gras poly-insaturés
-doivent avoir une teneur suffisante en tocophérols (antioxydants): au min. 0,4 mg de tocophéprol par gramme d’un
-équivalent de diène (par ex., 0,4 mg de tocophérol doit être
-ajouté à 1 g d’acide linoléique [diène]).
-Qualité des acides gras: la qualité des acides gras utilisés
-doit satisfaire aux exigences du Codex Alimentarius.
+Le remplacement de graisses saturées par des
+monoinsaturés et/ou graisses insaturées dans le régime alimentaire
+polyinsaturés
+contribue au maintien d’une cholestérolémie
+normale
+Amidon résistant
+Le remplacement d’amidon digestible par de
+l’amidon résistant dans un repas contribue à
+atténuer la hausse de la glycémie après ce
+repas
+Arabinoxylane
+produit à partir
+d’endosperme
+de blé
+
+La consommation d’arabinoxylane à
+l’occasion d’un repas contribue à atténuer
+la hausse de la glycémie après ce repas
+
+Bêta-glucanes
+
+Les bêta-glucanes contribuent au maintien
+d’une cholestérolémie normale
 
 54
+
+Conditions d’utilisation
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est riche en acides gras insaturés définie
+dans l’annexe 7 de cette ordonnance.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire dans laquelle l’amidon digestible a été
+remplacé par de l’amidon résistant de telle sorte que
+la teneur définitive en amidon résistant représente au
+moins 14 % de la teneur totale en amidon.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire contenant au moins 8 g de fibres riches en
+arabinoxylane produites à partir d’endosperme de blé
+(au moins 60 % d’arabinoxylane en poids) pour 100 g
+de glucides assimilables dans une portion quantifiée du
+repas. L’allégation peut être utilisée si le consommateur
+est informé que l’effet bénéfique est obtenu par la
+consommation de fibres riches en arabinoxylane
+produites à partir d’endosperme de blé au cours du
+repas.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire contenant au moins 1 g de bêta-glucanes
+provenant d’avoine, de son d’avoine, d’orge, de son
+d’orge, ou provenant de plusieurs de ces sources, par
+portion quantifiée. L’allégation peut être utilisée si le
+consommateur est informé que l’effet bénéfique est
+obtenu par la consommation journalière de 3 g
+de bêta-glucanes provenant d’avoine, de son d’avoine,
+d’orge, de son d’orge ou provenant de plusieurs de
+ces sources.
+
+Restrictions/Avertissement
 
 817.022.21
 
 Etiquetage et publicité
 
-Autres nutriments
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
 
-Conditions individuelles et publicité
+Allégation
 
-Coenzyme Q10
+Conditions d’utilisation
 
-Le coenzyme Q10 joue un rôle important dans la production
-naturelle d’énergie par l’organisme.
-Une ration journalière contient au moins 9 mg de coenzyme
-Q10.
+Bêta-glucanes
+provenant
+d’avoine et d’orge
+
+La consommation de bêta- glucanes provenant d’avoine ou d’orge à l’occasion d’un
+repas contribue à atténuer la hausse de la
+glycémie après ce repas
+
+Bêta-glucane
+d’avoine
+
+Il a été démontré que le bêta-glucane
+d’avoine abaissait/réduisait la cholestérolémie. Une cholestérolémie élevée constitue
+un facteur de risque de développement de
+maladie coronarienne
+La bétaïne contribue au métabolisme normal
+de l’homocystéine
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire contenant au moins 4 g de bêta-glucanes
+provenant d’avoine ou d’orge pour 30 g de glucides
+assimilables dans une portion quantifiée du repas.
+L’allégation peut être utilisée si le consommateur est
+informé que l’effet bénéfique est obtenu par la
+consommation des bêta-glucanes provenant d’avoine ou
+d’orge au cours du repas.
+Le consommateur doit être informé que l’effet bénéfique est obtenu par la consommation journalière de 3 g
+de bêta-glucane d’avoine. L’allégation peut être utilisée
+pour les denrées alimentaires qui fournissent au moins
+1 g de bêta-glucane d’avoine par portion quantifiée.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire contenant au moins 500 mg de bétaïne par
+portion quantifiée. L’allégation peut être utilisée si le
+consommateur est informé que l’effet bénéfique est
+obtenu par la consommation journalière de 1,5 g de
+bétaïne.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de biotine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de biotine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de biotine
+définie dans l’annexe 7 de cette ordonnance
+
+Bétaïne
+
+Biotine
+
+La biotine contribue à un métabolisme
+énergétique normal
+
+Biotine
+
+La biotine contribue au fonctionnement
+normal du système nerveux
+
+Biotine
+
+La biotine contribue au métabolisme normal
+des macronutriments
 
 55
 
+Restrictions/Avertissement
+
+L’allégation peut être utilisée si le
+consommateur est informé que la
+consommation journalière de plus
+de 4 g peut accroître sensiblement
+la cholestérolémie.
+
 817.022.21
 
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Biotine
+
+La biotine contribue à des fonctions psychologiques normales
+
+Biotine
+
+La biotine contribue au maintien de cheveux
+normaux
+
+Biotine
+
+La biotine contribue au maintien de muqueuses normales
+
+Biotine
+
+La biotine contribue au maintien d’une peau
+normale
+
+Calcium
+
+Le calcium est nécessaire à une croissance et
+à un développement osseux normaux des
+enfants
+Le calcium contribue à une coagulation
+sanguine normale
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de biotine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de biotine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de biotine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de biotine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de calcium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de calcium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de calcium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de calcium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de calcium
+définie dans l’annexe 7 de cette ordonnance
+
+Calcium
+Calcium
+
+Le calcium contribue à un métabolisme
+énergétique normal
+
+Calcium
+
+Le calcium contribue à une fonction musculaire normale
+
+Calcium
+
+Le calcium contribue à une neurotransmission normale
+
 56
+
+Restrictions/Avertissement
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Calcium
+
+Le calcium contribue au fonctionnement
+normal des enzymes digestives
+
+Calcium
+
+Le calcium joue un rôle dans les processus de
+division et de spécialisation cellulaires
+
+Calcium
+
+Le calcium est nécessaire au maintien
+d’une ossature normale
+
+Calcium
+
+Le calcium est nécessaire au maintien
+d’une dentition normale
+
+Calcium et
+vitamine D
+
+Le calcium et la vitamine D sont nécessaires
+à une croissance et à un développement
+osseux normaux des enfants
+
+Chitosane
+
+Le chitosane contribue au maintien
+d’une cholestérolémie normale
+
+Chlorure
+
+Le chlorure contribue à une digestion
+normale grâce à la production d’acide
+chlorhydrique dans l’estomac
+La choline contribue au métabolisme normal
+de l’homocystéine
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de calcium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de calcium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de calcium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de calcium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de calcium et
+de vitamine D au sens de l’allégation définie dans
+l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire sauf les compléments alimentaires qui
+garantit une consommation journalière de 3 g de chitosane. L’allégation peut être utilisée si le consommateur
+est informé que l’effet bénéfique est obtenu par la
+consommation journalière de 3 g de chitosane.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de chlorure
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire contenant au moins 82,5 mg de choline pour
+100 g ou 100 ml ou par portion de la denrée alimentaire.
+
+Choline
+
+57
+
+Restrictions/Avertissement
+
+L’allégation ne peut être utilisée
+pour du chlorure dont la source est
+du chlorure de sodium.
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Choline
+
+La choline contribue à un métabolisme
+lipidique normal
+
+Choline
+
+La choline contribue au maintien d’une
+fonction hépatique normale
+
+Chrome
+
+Le chrome contribue au métabolisme normal
+des macronutriments
+
+Chrome
+
+Le chrome contribue au maintien d’une
+glycémie normale
+
+Concentré de
+tomates
+hydrosoluble
+(WSTC I et II)
+
+Le concentré de tomates hydrosoluble
+(WSTC I et II) aide à maintenir une agrégation plaquettaire normale, contribuant ainsi
+à une bonne circulation sanguine
+
+Créatine
+
+La créatine améliore les capacités physiques
+en cas de séries successives d’exercices très
+intenses de courte durée
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire contenant au moins 82,5 mg de choline pour
+100 g ou 100 ml ou par portion de la denrée alimentaire.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire contenant au moins 82,5 mg de choline pour
+100 g ou 100 ml ou par portion de la denrée alimentaire.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de chrome
+trivalent définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de chrome
+trivalent définie dans l’annexe 7 de cette ordonnance
+Information du consommateur: les effets bénéfiques
+sont obtenus avec une consommation journalière de 3 g
+de WSTC I ou de 150 mg de WSTC II dilués dans un
+maximum de 250 ml de jus de fruits, de boissons
+aromatisées ou de boissons au yaourt (sauf si ultrapasteurisées), ou avec une consommation journalière
+de 3 g de WSTC I ou de 150 mg de WSTC II dans des
+compléments alimentaires lorsqu’ils sont ingérés avec
+un verre d’eau ou d’un autre liquide
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui garantit une consommation journalière
+de 3 g de créatine. L’allégation peut être utilisée si le
+consommateur est informé que l’effet bénéfique est
+obtenu par la consommation journalière de 3 g de
+créatine.
+
+58
+
+Restrictions/Avertissement
+
+L’allégation ne peut être utilisée
+que pour des denrées alimentaires
+réservées aux adultes effectuant
+des exercices physiques très
+intenses.
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Cuivre
+
+Le cuivre contribue au maintien de tissus
+conjonctifs normaux
+
+Cuivre
+
+Le cuivre contribue à un métabolisme énergétique normal
+
+Cuivre
+
+Le cuivre contribue au fonctionnement
+normal du système nerveux
+
+Cuivre
+
+Le cuivre contribue à la pigmentation
+normale des cheveux
+
+Cuivre
+
+Le cuivre contribue au transport normal
+du fer dans l’organisme
+
+Cuivre
+
+Le cuivre contribue à la pigmentation
+normale de la peau
+
+Cuivre
+
+Le cuivre contribue au fonctionnement
+normal du système immunitaire
+
+Cuivre
+
+Le cuivre contribue à protéger les cellules
+contre le stress oxydatif
+
+Cultures vivantes
+des yaourts
+
+Les cultures vivantes des yaourts ou des laits
+fermentés améliorent la digestion du lactose
+de ces produits chez les individus ayant des
+difficultés à le digérer
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de cuivre
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de cuivre
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de cuivre
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de cuivre
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de cuivre
+définie dans l’annexe 7 de cette ordonnance.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de cuivre
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de cuivre
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de cuivre
+définie dans l’annexe 7 de cette ordonnance
+Les yaourts ou les laits fermentés doivent contenir au
+moins 108 unités formant colonies de ferments (Lactobacillus delbrueckii subsp. bulgaricus et Streptococcus
+thermophilus) par gramme.
+
+59
+
+Restrictions/Avertissement
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Denrées alimentaires à teneur en
+acides gras saturés
+faible ou réduite
+Denrées alimentaires pauvres en
+sodium ou à teneur
+en sodium réduite
+Eau
+
+La réduction de la consommation de graisses
+saturées contribue au maintien d’une cholestérolémie normale
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire dont la teneur en acides gras saturés est au
+moins faible définie dans l’annexe 7 de cette ordonnance.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire dont la teneur en sodium ou en sel est au
+moins pauvre définie dans l’annexe 7 de cette ordonnance.
+L’allégation peut être utilisée si le consommateur est
+informé que l’effet bénéfique est obtenu par la
+consommation d’au moins deux litres d’eau par jour,
+toutes sources confondues.
+L’allégation peut être utilisée si le consommateur est
+informé que l’effet bénéfique est obtenu par la
+consommation d’au moins deux litres d’eau par jour,
+toutes sources confondues.
+Le consommateur doit être informé que l’effet bénéfique n’est obtenu que par la consommation journalière
+de 1,5 à 2,4 g de stanols végétaux. Il ne peut être fait
+référence à l’ampleur de l’effet que pour les denrées
+alimentaires appartenant aux catégories suivantes:
+matières grasses à tartiner, produits laitiers, mayonnaises et sauces pour salades. Lorsqu’il est fait référence à
+l’ampleur de l’effet, la fourchette complète («de 7 à
+10 %») et la durée nécessaire pour obtenir l’effet
+(«en 2 à 3 semaines») doivent être communiquées au
+consommateur.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de fer définie
+dans l’annexe 7 de cette ordonnance
+
+La réduction de la consommation de sodium
+contribue au maintien d’une pression
+sanguine normale
+L’eau contribue au maintien d’une fonction
+physique et d’une fonction cognitive
+normales
+
+Eau
+
+L’eau contribue au maintien de la régulation
+normale de la température du corps
+
+Esters de stanols
+végétaux
+
+Il a été démontré que les esters de stanols
+végétaux abaissent/réduisaient le taux de
+cholestérol sanguin. Une cholestérolémie
+élevée constitue un facteur de risque de
+développement d’une maladie cardiaque
+coronarienne.
+
+Fer
+
+Le fer contribue à une fonction cognitive
+normale
+
+60
+
+Restrictions/Avertissement
+
+L’allégation ne peut être utilisée
+que pour de l’eau conforme aux
+directives 2009/54/CE et/ou
+98/83/CE.
+L’allégation ne peut être utilisée
+que pour de l’eau conforme aux
+directives 2009/54/CE et/ou
+98/83/CE.
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Fer
+
+Le fer contribue à un métabolisme énergétique normal
+
+Fer
+
+Le fer contribue à la formation normale
+de globules rouges et d’hémoglobine
+
+Fer
+
+Le fer contribue au transport normal
+de l’oxygène dans l’organisme
+
+Fer
+
+Le fer contribue au fonctionnement normal
+du système immunitaire
+
+Fer
+
+Le fer contribue à réduire la fatigue
+
+Fer
+
+Le fer joue un rôle dans le processus
+de division cellulaire
+
+Fer
+
+Le fer contribue au développement cognitif
+normal des enfants.
+
+Fibres d’avoine
+
+Les fibres d’avoine contribuent à augmenter
+le volume des selles
+
+Fibres de grains
+d’orge
+
+Les fibres de grains d’orge contribuent
+à augmenter le volume des selles
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de fer définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de fer définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de fer définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de fer définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de fer définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de fer définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de fer définie
+dans l ?annexe 7 de cette ordonnance.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est riche en fibres de ce type définie
+dans l’annexe 7 de cette ordonnance.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est riche en fibres de ce type définie
+dans l’annexe 7 de cette ordonnance.
+
+61
+
+Restrictions/Avertissement
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Fibres de seigle
+
+Les fibres de seigle contribuent à une fonction intestinale normale
+
+Fibres de son
+de blé
+
+Les fibres de son de blé contribuent à accélérer le transit intestinal
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est riche en fibres de ce type définie
+dans l’annexe 7 de cette ordonnance.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est riche en fibres de ce type définie
+dans l’annexe 7 de cette ordonnance. Le consommateur
+doit être informé que l’effet bénéfique est obtenu par la
+consommation journalière d’au moins 10 g de fibres de
+son de blé.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est riche en fibres de ce type définie
+dans l’annexe 7 de cette ordonnance.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de fluorure
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de folates
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de folates
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de folates
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de folates
+définie dans l’annexe 7 de cette ordonnance
+
+Fibres de son de blé Les fibres de son de blé contribuent à augmenter le volume des selles
+Fluorure
+
+Le fluorure contribue au maintien de la
+minéralisation des dents
+
+Folates
+
+Est nécessaire au développement du tube
+neural chez le fœtus.
+
+Folates
+
+Les folates contribuent à la croissance des
+tissus maternels durant la grossesse
+
+Folates
+
+Les folates contribuent à la synthèse normale
+des acides aminés
+
+Folates
+
+Les folates contribuent à la formation
+normale du sang
+
+62
+
+Restrictions/Avertissement
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Folates
+
+Les folates contribuent au métabolisme
+normal de l’homocystéine
+
+Folates
+
+Les folates contribuent à des fonctions
+psychologiques normales
+
+Folates
+
+Les folates contribuent au fonctionnement
+normal du système immunitaire
+
+Folates
+
+Les folates contribuent à réduire la fatigue
+
+Folates
+
+Les folates jouent un rôle dans le processus
+de division cellulaire
+
+Glucomannane
+(mannane de
+konjac)
+
+Le glucomannane contribue au maintien
+d’une cholestérolémie normale
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de folates
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de folates
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de folates
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de folates
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de folates
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui garantit une consommation journalière
+de 4 g de glucomannane. L’allégation peut être utilisée
+si le consommateur est informé que l’effet bénéfique est
+obtenu par la consommation journalière de 4 g de
+glucomannane.
+
+63
+
+Restrictions/Avertissement
+
+Avertissement quant au risque de
+suffocation en cas de difficultés de
+déglutition ou en cas d’ingestion
+avec un fluide inadéquat – consommation avec beaucoup d’eau
+conseillée pour garantir l’ingestion
+de la substance jusqu’à l’estomac.
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Restrictions/Avertissement
+
+Glucomannane
+(mannane de
+konjac)
+
+Le glucomannane consommé dans le cadre
+d’un régime hypocalorique contribue
+à la perte de poids
+
+Avertissement quant au risque de
+suffocation en cas de difficultés de
+déglutition ou en cas d’ingestion
+avec un fluide inadéquat – consommation avec beaucoup d’eau
+conseillée pour garantir l’ingestion
+de la substance jusqu’à l’estomac.
+
+Gomme de guar
+
+La gomme de guar contribue au maintien
+d’une cholestérolémie normale
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire contenant 1 g de glucomannane par portion
+quantifiée. L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par
+la consommation journalière de 3 g de glucomannane en
+trois doses de 1 g chacune, prises avec 1 à 2 verres
+d’eau, avant les repas et dans le cadre d’un régime
+hypocalorique.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui garantit une consommation journalière
+de 10 g de gomme de guar. L’allégation peut être
+utilisée si le consommateur est informé que l’effet
+bénéfique est obtenu par la consommation journalière
+de 10 g de gomme de guar.
+
+Gommes à mâcher
+sans sucres
+
+Les gommes à mâcher sans sucres contribuent au maintien de la minéralisation des
+dents
+
+Gommes à mâcher
+sans sucres
+
+Les gommes à mâcher sans sucres contribuent à neutraliser les acides de la plaque
+dentaire
+
+64
+
+L’allégation ne peut être utilisée que pour des gommes à
+mâcher conformes aux conditions d’utilisation dont est
+assortie l’allégation nutritionnelle sans sucres définie
+dans l’annexe 7 de cette ordonnance. Le consommateur
+doit être informé que l’effet bénéfique est obtenu par la
+mastication de la gomme à mâcher pendant au moins
+20 minutes après avoir mangé ou bu.
+L’allégation ne peut être utilisée que pour des gommes à
+mâcher conformes aux conditions d’utilisation dont est
+assortie l’allégation nutritionnelle sans sucres définie
+dans l’annexe 7 de cette ordonnance. Le consommateur
+doit être informé que l’effet bénéfique est obtenu par la
+mastication de la gomme à mâcher pendant au moins
+20 minutes après avoir mangé ou bu.
+
+Avertissement quant au risque de
+suffocation en cas de difficultés de
+déglutition ou en cas d’ingestion
+avec un fluide inadéquat – consommation avec beaucoup d’eau
+conseillée pour garantir l’ingestion
+de la substance jusqu’à l’estomac.
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Gommes à mâcher
+sans sucres
+
+Les gommes à mâcher sans sucres contribuent à réduire la sécheresse buccale
+
+Gommes à mâcher
+sans sucre
+
+Les gommes à mâcher sans sucre aident à
+réduire la déminéralisation dentaire. La
+déminéralisation dentaire constitue un facteur
+de risque dans le développement des caries
+dentaires.
+Les gommes à mâcher sans sucre aident à
+neutraliser les acides de la plaque dentaire.
+Les acides de la plaque dentaire constituent
+un facteur de risque dans le développement
+des caries dentaires.
+Il a été démontré que les chewing-gums
+édulcorés avec 100 % de xylitol réduisaient la
+plaque dentaire. La plaque dentaire constitue
+un facteur de risque impliqué dans le développement de la carie chez les enfants
+
+L’allégation ne peut être utilisée que pour des gommes à
+mâcher conformes aux conditions d’utilisation dont est
+assortie l’allégation nutritionnelle sans sucres définie
+dans l’annexe 7 de cette ordonnance. Le consommateur
+doit être informé que l’effet bénéfique est obtenu par la
+mastication de la gomme à mâcher dès l’apparition de la
+sensation de sécheresse dans la bouche.
+Le consommateur doit être informé que l’effet bénéfique est obtenu par la mastication de 2 à 3 g de gommes
+à mâcher sans sucre pendant vingt minutes, au moins
+trois fois par jour, après les repas.
+
+Gommes à mâcher
+sans sucre
+
+Gommes à mâcher
+édulcoré avec
+100 % de xylitol
+
+65
+
+Le consommateur doit être informé que l’effet bénéfique est obtenu par la mastication de 2 à 3 g de gommes
+à mâcher sans sucre pendant vingt minutes, au moins
+trois fois par jour, après les repas.
+Le consommateur doit être informé que l’effet bénéfique n’est obtenu que par la consommation de 2–3 g de
+chewing-gum édulcoré avec 100 % de xylitol au moins
+trois fois par jour, après les repas.
+
+Restrictions/Avertissement
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Gommes à mâcher
+sans sucres et
+contenant de
+la carbamide
+
+Les gommes à mâcher sans sucres et contenant de la carbamide neutralisent les acides
+de la plaque dentaire plus efficacement que
+les gommes à mâcher sans sucres sans
+carbamide
+
+Hydroxypropyl
+méthylcellulose
+(HPMC)
+
+La consommation d’hydroxypropyl méthylcellulose à l’occasion d’un repas contribue
+à atténuer la hausse de la glycémie après ce
+repas
+
+L’allégation ne peut être utilisée que pour des gommes à
+mâcher conformes aux conditions d’utilisation dont est
+assortie l’allégation nutritionnelle sans sucres définie
+dans l’annexe 7 de cette ordonnance. Pour porter
+l’allégation, chaque gomme à mâcher sans sucres doit
+contenir au moins 20 mg de carbamide. Le consommateur doit être informé que l’effet bénéfique est obtenu
+par la mastication de la gomme à mâcher pendant au
+moins 20 minutes après avoir mangé ou bu.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire contenant 4 g de HPMC par portion quantifiée du repas. L’allégation peut être utilisée si le
+consommateur est informé que l’effet bénéfique est
+obtenu par la consommation de 4 g de HPMC au cours
+du repas.
+
+Hydroxypropyl
+méthylcellulose
+(HPMC)
+
+L’hydroxypropyl méthylcellulose contribue
+au maintien d’une cholestérolémie normale
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui garantit une consommation journalière
+de 5 g de HPMC. L’allégation peut être utilisée si le
+consommateur est informé que l’effet bénéfique est
+obtenu par la consommation journalière de 5 g de
+HPMC.
+
+Iode
+
+L’iode contribue à une fonction cognitive
+normale
+
+Iode
+
+L’iode contribue à un métabolisme énergétique normal
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source d’iode définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source d’iode définie
+dans l’annexe 7 de cette ordonnance
+
+66
+
+Restrictions/Avertissement
+
+Avertissement quant au risque de
+suffocation en cas de difficultés de
+déglutition ou en cas d’ingestion
+avec un fluide inadéquat – consommation avec beaucoup d’eau
+conseillée pour garantir l’ingestion
+de la substance jusqu’à l’estomac.
+Avertissement quant au risque de
+suffocation en cas de difficultés de
+déglutition ou en cas d’ingestion
+avec un fluide inadéquat – consommation avec beaucoup d’eau
+conseillée pour garantir l’ingestion
+de la substance jusqu’à l’estomac.
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Iode
+
+L’iode contribue au fonctionnement normal
+du système nerveux
+
+Iode
+
+L’iode contribue au maintien d’une peau
+normale
+
+Iode
+
+L’iode contribue à la production normale
+d’hormones thyroïdiennes et à une fonction
+thyroïdienne normale
+L’iode contribue à la croissance normale des
+enfants.
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source d’iode définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source d’iode définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source d’iode définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source d’iode définie
+dans l’annexe 7 de cette ordonnance.
+L’allégation ne peut être utilisée que pour des compléments alimentaires, à une dose minimale de 4500 unités
+de FCC (Codex des produits chimiques alimentaires), la
+population cible devant être invitée à en consommer
+avec chaque produit contenant du lactose.
+
+Iode
+Lactase
+
+La lactase améliore la digestion du lactose
+chez les individus ayant des difficultés à le
+digérer
+
+Magnésium
+
+Le magnésium contribue à réduire la fatigue
+
+Magnésium
+
+Le magnésium contribue à l’équilibre électrolytique
+
+Magnésium
+
+Le magnésium contribue à un métabolisme
+énergétique normal
+
+67
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de magnésium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de magnésium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de magnésium
+définie dans l’annexe 7 de cette ordonnance
+
+Restrictions/Avertissement
+
+La population cible doit également
+être informée que la tolérance au
+lactose varie d’une personne à
+l’autre et doit être invitée à se
+renseigner sur le rôle de cette
+substance dans son régime alimentaire.
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Magnésium
+
+Le magnésium contribue au fonctionnement
+normal du système nerveux
+
+Magnésium
+
+Le magnésium contribue à une fonction
+musculaire normale
+
+Magnésium
+
+Le magnésium contribue à une synthèse
+protéique normale
+
+Magnésium
+
+Le magnésium contribue à des fonctions
+psychologiques normales
+
+Magnésium
+
+Le magnésium contribue au maintien d’une
+ossature normale
+
+Magnésium
+
+Le magnésium contribue au maintien d’une
+dentition normale
+
+Magnésium
+
+Le magnésium joue un rôle dans le processus
+de division cellulaire
+
+Manganèse
+
+Le manganèse contribue à un métabolisme
+énergétique normal
+
+Manganèse
+
+Le manganèse contribue au maintien d’une
+ossature normale
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de magnésium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de magnésium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de magnésium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de magnésium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de magnésium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de magnésium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de magnésium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de manganèse
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de manganèse
+définie dans l’annexe 7 de cette ordonnance
+
+68
+
+Restrictions/Avertissement
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Manganèse
+
+Le manganèse contribue à la formation
+normale de tissus conjonctifs
+
+Manganèse
+
+Le manganèse contribue à protéger les
+cellules contre le stress oxydatif
+
+Molybdène
+
+Le molybdène contribue au métabolisme
+normal des acides aminés soufrés
+
+Niacine
+
+La niacine contribue à un métabolisme
+énergétique normal
+
+Niacine
+
+La niacine contribue au fonctionnement
+normal du système nerveux
+
+Niacine
+
+La niacine contribue à des fonctions psychologiques normales
+
+Niacine
+
+La niacine contribue au maintien de muqueuses normales
+
+Niacine
+
+La niacine contribue au maintien d’une peau
+normale
+
+Niacine
+
+La niacine contribue à réduire la fatigue
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de manganèse
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de manganèse
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de molybdène
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de niacine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de niacine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de niacine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de niacine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de niacine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de niacine
+définie dans l’annexe 7 de cette ordonnance
+
+69
+
+Restrictions/Avertissement
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Noix
+
+Les noix contribuent à améliorer l’élasticité
+des vaisseaux sanguins
+
+Pectines
+
+Les pectines contribuent au maintien
+d’une cholestérolémie normale
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui garantit une consommation journalière
+de 30 g de noix. L’allégation peut être utilisée si le
+consommateur est informé que l’effet bénéfique est
+obtenu par la consommation journalière de 30 g de noix.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui garantit une consommation journalière
+de 6 g de pectines. L’allégation peut être utilisée si le
+consommateur est informé que l’effet bénéfique est
+obtenu par la consommation journalière de 6 g de
+pectines.
+
+Pectines
+
+La consommation de pectines à l’occasion
+d’un repas contribue à atténuer la hausse de
+la glycémie après ce repas
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire contenant 10 g de pectines par portion
+quantifiée. L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par
+la consommation de 10 g de pectines à l’occasion du
+repas.
+
+Phosphore
+
+Le phosphore contribue à un métabolisme
+énergétique normal
+
+Phosphore
+
+Le phosphore contribue au fonctionnement
+normal des membranes cellulaires
+
+Phosphore
+
+Le phosphore contribue au maintien d’une
+ossature normale
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de phosphore
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de phosphore
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de phosphore
+définie dans l’annexe 7 de cette ordonnance
+
+70
+
+Restrictions/Avertissement
+
+Avertissement quant au risque de
+suffocation en cas de difficultés de
+déglutition ou en cas d’ingestion
+avec un fluide inadéquat – consommation avec beaucoup d’eau
+conseillée pour garantir l’ingestion
+de la substance jusqu’à l’estomac.
+Avertissement quant au risque de
+suffocation en cas de difficultés de
+déglutition ou en cas d’ingestion
+avec un fluide inadéquat – consommation avec beaucoup d’eau
+conseillée pour garantir l’ingestion
+de la substance jusqu’à l’estomac.
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Phosphore
+
+Le phosphore contribue au maintien d’une
+dentition normale
+
+Phosphore
+
+Le phosphore est nécessaire à la croissance et
+au développement osseux normal des enfants.
+
+Polyphénols
+présents dans
+l’huile d’olive
+
+Les polyphénols présents dans l’huile d’olive
+contribuent à protéger les lipides sanguins
+contre le stress oxydatif
+
+Potassium
+
+Le potassium contribue au fonctionnement
+normal du système nerveux
+
+Potassium
+
+Le potassium contribue à une fonction
+musculaire normale
+
+Potassium
+
+Le potassium contribue au maintien d’une
+pression sanguine normale
+
+Protéines
+
+Les protéines sont nécessaires à une croissance et à un développement osseux normaux
+des enfants
+Les protéines contribuent à augmenter la
+masse musculaire
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de phosphore
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins source de phosphore
+définie dans l’annexe 7 de cette ordonnance.
+L’allégation ne peut être utilisée que pour de l’huile
+d’olive contenant au moins 5 mg d’hydroxytyrosol et
+ses dérivés (comme le complexe oleuropéine et le
+tyrosol) pour 20 g d’huile d’olive. L’allégation peut être
+utilisée si le consommateur est informé que l’effet
+bénéfique est obtenu par la consommation journalière
+de 20 g d’huile d’olive.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de potassium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de potassium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de potassium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de protéines
+définie dans l’annexe 7 de cette ordonnance.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de protéines
+définie dans l’annexe 7 de cette ordonnance.
+
+Protéines
+
+71
+
+Restrictions/Avertissement
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Protéines
+
+Les protéines contribuent au maintien de la
+masse musculaire
+
+Protéines
+
+Les protéines contribuent au maintien
+d’une ossature normale
+
+Riboflavine
+(vitamine B2)
+
+La riboflavine contribue à un métabolisme
+énergétique normal
+
+Riboflavine
+(vitamine B2)
+
+La riboflavine contribue au fonctionnement
+normal du système nerveux
+
+Riboflavine
+(vitamine B2)
+
+La riboflavine contribue au maintien de
+muqueuses normales
+
+Riboflavine
+(vitamine B2)
+
+La riboflavine contribue au maintien de
+globules rouges normaux
+
+Riboflavine
+(vitamine B2)
+
+La riboflavine contribue au maintien d’une
+peau normale
+
+Riboflavine
+(vitamine B2)
+
+La riboflavine contribue au maintien d’une
+vision normale
+
+Riboflavine
+(vitamine B2)
+
+La riboflavine contribue au métabolisme
+normal du fer
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de protéines
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de protéines
+définie dans l’annexe 7 de cette ordonnance.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de riboflavine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de riboflavine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de riboflavine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de riboflavine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de riboflavine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de riboflavine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de riboflavine
+définie dans l’annexe 7 de cette ordonnance
+
+72
+
+Restrictions/Avertissement
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Riboflavine
+(vitamine B2)
+
+La riboflavine contribue à protéger les
+cellules contre le stress oxydatif
+
+Riboflavine
+(vitamine B2)
+
+La riboflavine contribue à réduire la fatigue
+
+Sélénium
+
+Le sélénium contribue à une spermatogénèse
+normale
+
+Sélénium
+
+Le sélénium contribue au maintien de
+cheveux normaux
+
+Sélénium
+
+Le sélénium contribue au maintien d’ongles
+normaux
+
+Sélénium
+
+Le sélénium contribue au fonctionnement
+normal du système immunitaire
+
+Sélénium
+
+Le sélénium contribue à une fonction thyroïdienne normale
+
+Sélénium
+
+Le sélénium contribue à protéger les cellules
+contre le stress oxydatif
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de riboflavine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de riboflavine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de sélénium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de sélénium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de sélénium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de sélénium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de sélénium
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de sélénium
+définie dans l’annexe 7 de cette ordonnance
+
+73
+
+Restrictions/Avertissement
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Solutions de
+glucides et
+d’électrolytes
+
+Les solutions de glucides et d’électrolytes
+contribuent à maintenir la performance au
+cours d’un exercice d’endurance prolongé
+
+Solutions de
+glucides et
+d’électrolytes
+
+Les solutions de glucides et d’électrolytes
+accroissent l’absorption d’eau durant un
+exercice physique
+
+Stérols végétaux et
+stanols végétaux
+
+Les stérols végétaux/stanols végétaux contribuent au maintien d’une cholestérolémie
+normale
+
+Pour porter l’allégation, les solutions de glucides et
+d’électrolytes doivent contenir 80 à 350 Kcal/l provenant de glucides, et au moins 75 % de l’énergie doit
+provenir de glucides entraînant une réponse glycémique
+élevée, tels que le glucose, les polymères du glucose et
+le saccharose. De plus, ces boissons doivent contenir
+entre 20 mmol/l (460 mg/l) et 50 mmol/l (1 150 mg/l)
+de sodium et avoir une osmolalité située entre 200 et
+330 mosm/kg d’eau.
+Pour porter l’allégation, les solutions de glucides et
+d’électrolytes doivent contenir 80 à 350 Kcal/l provenant de glucides, et au moins 75 % de l’énergie doit
+provenir des glucides entraînant une réponse glycémique élevée, tels que le glucose, les polymères du glucose et le saccharose. De plus, ces boissons doivent
+contenir entre 20 mmol/l (460 mg/l) et 50 mmol/l
+(1150 mg/l) de sodium et avoir une osmolalité située
+entre 200 et 330 mosm/kg d’eau.
+L’allégation peut être utilisée si le consommateur est
+informé que l’effet bénéfique est obtenu par la
+consommation journalière d’au moins 0,8 g de stérols
+végétaux/stanols végétaux.
+
+74
+
+Restrictions/Avertissement
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Stérols végétaux:
+stérols qui sont
+extraits de végétaux
+et se présentent
+sous la forme de
+stérols libres ou
+estérifiés avec des
+acides gras de
+qualité alimentaire
+
+Il a été démontré que les stérols végétaux
+abaissent/réduisaient le taux de cholestérol
+sanguin. Une cholestérolémie élevée constitue un facteur de risque de développement
+d’une maladie cardiaque coronarienne.
+
+Substitut de repas
+pour contrôle du
+poids
+
+Le remplacement d’un des repas constituant
+la ration journalière d’un régime hypocalorique par un substitut de repas contribue au
+maintien du poids après la perte de poids
+
+Substitut de repas
+pour contrôle du
+poids
+
+Le remplacement de deux des repas constituant la ration journalière d’un régime hypocalorique par des substituts de repas contribue à la perte de poids
+
+Le consommateur doit être informé que l’effet bénéfique n’est obtenu que par la consommation journalière
+d’au moins de 1,5 à 2,4 g de stérols végétaux.
+Le consommateur doit être informé que l’effet bénéfique est obtenu par la consommation journalière de 1,5 à
+2,4 g de stérols végétaux. Il ne peut être fait référence à
+l’ampleur de l’effet que pour les denrées alimentaires
+appartenant aux catégories suivantes: matières grasses à
+tartiner, produits laitiers, mayonnaises et sauces pour
+salades. Lorsqu’il est fait référence à l’ampleur de
+l’effet, la fourchette complète («de 7 à 10 %») et la
+durée nécessaire pour obtenir l’effet («en 2 à 3 semaines») doivent être communiquées au consommateur.
+La denrée alimentaire doit répondre aux spécifications
+de l’art. 16, al. 2, let. b, définie dans l’ordonnance sur
+les aliments spéciaux (SR 817.022.104). Pour que l’effet
+allégué soit obtenu, un repas de la journée doit être
+remplacé par un substitut de repas.
+La denrée alimentaire doit répondre aux spécifications
+de de l’art. 16, al. 2, let. b, définie dans l’ordonnance sur
+les aliments spéciaux (SR 817.022.104). Pour que l’effet
+allégué soit obtenu, deux repas de la journée doivent
+être remplacés par des substituts de repas.
+
+75
+
+Restrictions/Avertissement
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Succédanés du
+sucre, à savoir
+édulcorants
+intenses; xylitol,
+sorbitol, mannitol,
+maltitol, lactitol,
+isomalt, érythritol,
+sucralose et
+polydextrose;
+D-tagatose et
+isomaltulose
+
+La consommation de denrées alimentaires/boissons contenant x «nom du succédané
+du sucre» à la place de sucre entraîne une
+hausse de la glycémie inférieure à celle
+qu’entraîne la consommation de denrées
+alimentaires/boissons contenant du sucre
+
+Succédanés du
+sucre, à savoir
+édulcorants
+intenses; xylitol,
+sorbitol, mannitol,
+maltitol, lactitol,
+isomalt, érythritol,
+sucralose et
+polydextrose;
+D-tagatose et
+isomaltulose
+Thiamine
+
+La consommation de denrées alimentaires/boissons contenant x «nom du succédané
+du sucre» à la place de sucre contribue au
+maintien de la minéralisation des dents
+
+Les sucres dans les denrées alimentaires ou les boissons
+doivent être remplacés par des succédanés du sucre, à
+savoir des édulcorants intenses, du xylitol, du sorbitol,
+du mannitol, du maltitol, du lactitol, de l’isomalt, de
+l’érythritol, du sucralose ou du polydextrose, ou une
+combinaison de plusieurs d’entre eux, de telle sorte que
+les denrées alimentaires ou les boissons aient une teneur
+en sucre réduite d’au moins la proportion définie dans
+l’annexe 7 de cette ordonnance. Dans le cas du
+D-tagatose et de l’isomaltulose, ils doivent remplacer
+des teneurs équivalentes d’autres sucres dans la même
+proportion que celle indiquée dans l’allégation «réduit
+en» définie dans l’annexe 7 de cette ordonnance.
+L’allégation peut être utilisée si les sucres dans les
+denrées alimentaires ou les boissons (qui abaissent le
+pH de la plaque dentaire sous 5,7) sont remplacés par
+des succédanés du sucre, à savoir des édulcorants
+intenses, du xylitol, du sorbitol, du mannitol, du maltitol, du lactitol, de l’isomalt, de l’érythritol, du sucralose
+ou du polydextrose, ou une combinaison de plusieurs
+d’entre eux, dans une proportion telle que la consommation des denrées alimentaires ou boissons n’abaisse pas
+le pH de la plaque dentaire sous 5,7 dans les 30 minutes
+après la consommation de celles-ci.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de thiamine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de thiamine
+définie dans l’annexe 7 de cette ordonnance
+
+Thiamine
+
+76
+
+La thiamine contribue à un métabolisme
+énergétique normal
+La thiamine contribue au fonctionnement
+normal du système nerveux
+
+Restrictions/Avertissement
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Thiamine
+
+La thiamine contribue à des fonctions psychologiques normales
+
+Thiamine
+
+La thiamine contribue à une fonction cardiaque normale
+
+Viande et poisson
+
+La viande et le poisson contribuent à améliorer l’absorption de fer en cas de consommation avec d’autres denrées alimentaires
+contenant du fer
+
+Vitamine A
+
+La vitamine À contribue au métabolisme
+normal du fer
+
+Vitamine A
+
+La vitamine À contribue au maintien de
+muqueuses normales
+
+Vitamine A
+
+La vitamine À contribue au maintien d’une
+peau normale
+
+Vitamine A
+
+La vitamine À contribue au maintien d’une
+vision normale
+
+Vitamine A
+
+La vitamine À contribue au fonctionnement
+normal du système immunitaire
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de thiamine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de thiamine
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire contenant au moins 50 g de viande ou de
+poisson par portion quantifiée. L’allégation peut être
+utilisée si le consommateur est informé que l’effet
+bénéfique est obtenu par la consommation de 50 g de
+viande ou de poisson avec une ou des denrées alimentaires contenant du fer non héminique.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine A
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine A
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine A
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine A
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine A
+définie dans l’annexe 7 de cette ordonnance
+
+77
+
+Restrictions/Avertissement
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Vitamine A
+
+La vitamine A joue un rôle dans le processus
+de spécialisation cellulaire
+
+Vitamine B12
+
+La vitamine B12 contribue à un métabolisme
+énergétique normal
+
+Vitamine B12
+
+La vitamine B12 contribue au fonctionnement normal du système nerveux
+
+Vitamine B12
+
+La vitamine B12 contribue au métabolisme
+normal de l’homocystéine
+
+Vitamine B12
+
+La vitamine B12 contribue à des fonctions
+psychologiques normales
+
+Vitamine B12
+
+La vitamine B12 contribue à la formation
+normale de globules rouges
+
+Vitamine B12
+
+La vitamine B12 contribue au fonctionnement normal du système immunitaire
+
+Vitamine B12
+
+La vitamine B12 contribue à réduire la
+fatigue
+
+Vitamine B12
+
+La vitamine B12 joue un rôle dans le processus de division cellulaire
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine A
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine
+B12 définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine
+B12 définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine
+B12 définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine
+B12 définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine
+B12 définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine
+B12 définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine
+B12 définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine
+B12 définie dans l’annexe 7 de cette ordonnance
+
+78
+
+Restrictions/Avertissement
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Vitamine B6
+
+La vitamine B6 contribue à la synthèse
+normale de la cystéine
+
+Vitamine B6
+
+La vitamine B6 contribue à un métabolisme
+énergétique normal
+
+Vitamine B6
+
+La vitamine B6 contribue au fonctionnement
+normal du système nerveux
+
+Vitamine B6
+
+La vitamine B6 contribue au métabolisme
+normal de l’homocystéine
+
+Vitamine B6
+
+La vitamine B6 contribue au métabolisme
+normal des protéines et du glycogène
+
+Vitamine B6
+
+La vitamine B6 contribue à des fonctions
+psychologiques normales
+
+Vitamine B6
+
+La vitamine B6 contribue à la formation
+normale de globules rouges
+
+Vitamine B6
+
+La vitamine B6 contribue au fonctionnement
+normal du système immunitaire
+
+Vitamine B6
+
+La vitamine B6 contribue à réduire la fatigue
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine B6
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine B6
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine B6
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine B6
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine B6
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine B6
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine B6
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine B6
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine B6
+définie dans l’annexe 7 de cette ordonnance
+
+79
+
+Restrictions/Avertissement
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Vitamine B6
+
+La vitamine B6 contribue à réguler l’activité
+hormonale
+
+Vitamine C
+
+La vitamine C contribue à maintenir le
+fonctionnement normal du système immunitaire pendant et après un exercice physique
+intense
+
+Vitamine C
+
+La vitamine C contribue à la formation
+normale de collagène pour assurer le fonctionnement normal des vaisseaux sanguins
+La vitamine C contribue à la formation
+normale de collagène pour assurer la fonction
+normale des os
+La vitamine C contribue à la formation
+normale de collagène pour assurer la fonction
+normale des cartilages
+La vitamine C contribue à la formation
+normale de collagène pour assurer la fonction
+normale des gencives
+La vitamine C contribue à la formation
+normale de collagène pour assurer la fonction
+normale de la peau
+La vitamine C contribue à la formation
+normale de collagène pour assurer la fonction
+normale des dents
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine B6
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui garantit une consommation journalière
+de 200 mg de vitamine C. L’allégation peut être utilisée
+si le consommateur est informé que l’effet bénéfique est
+obtenu par la consommation journalière de 200 mg en
+plus de la dose journalière de vitamine C recommandée.
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+
+Vitamine C
+Vitamine C
+Vitamine C
+Vitamine C
+Vitamine C
+
+80
+
+Restrictions/Avertissement
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Vitamine C
+
+La vitamine C contribue à un métabolisme
+énergétique normal
+
+Vitamine C
+
+La vitamine C contribue au fonctionnement
+normal du système nerveux
+
+Vitamine C
+
+La vitamine C contribue à des fonctions
+psychologiques normales
+
+Vitamine C
+
+La vitamine C contribue au fonctionnement
+normal du système immunitaire
+
+Vitamine C
+
+La vitamine C contribue à protéger les
+cellules contre le stress oxydatif
+
+Vitamine C
+
+La vitamine C contribue à réduire la fatigue
+
+Vitamine C
+
+La vitamine C contribue à la régénération
+de la forme réduite de la vitamine E
+
+Vitamine C
+
+La vitamine C accroît l’absorption de fer
+
+Vitamine D
+
+La vitamine D est nécessaire à une croissance
+et un développement osseux normaux des
+enfants
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine C
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine D
+au sens de l’allégation définie dans l’annexe 7 de cette
+ordonnance
+
+81
+
+Restrictions/Avertissement
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Vitamine D
+
+La vitamine D contribue à l’absorption et à
+l’utilisation normale du calcium et du phosphore
+La vitamine D contribue à une calcémie
+normale
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine D
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine D
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine D
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine D
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine D
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine D
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine D
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine E
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine K
+définie dans l’annexe 7 de cette ordonnance
+
+Vitamine D
+Vitamine D
+
+La vitamine D contribue au maintien d’une
+ossature normale
+
+Vitamine D
+
+La vitamine D contribue au maintien d’une
+fonction musculaire normale
+
+Vitamine D
+
+La vitamine D contribue au maintien
+d’une dentition normale
+
+Vitamine D
+
+La vitamine D contribue au fonctionnement
+normal du système immunitaire
+
+Vitamine D
+
+La vitamine D joue un rôle dans le processus
+de division cellulaire
+
+Vitamine E
+
+La vitamine E contribue à protéger les
+cellules contre le stress oxydatif
+
+Vitamine K
+
+La vitamine K contribue à une coagulation
+sanguine normale
+
+82
+
+Restrictions/Avertissement
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Vitamine K
+
+La vitamine K contribue au maintien
+d’une ossature normale
+
+Zinc
+
+Le zinc contribue à un métabolisme acidobasique normal
+
+Zinc
+
+Le zinc contribue à un métabolisme glucidique normal
+
+Zinc
+
+Le zinc contribue à une fonction cognitive
+normale
+
+Zinc
+
+Le zinc contribue à la synthèse normale
+de l’ADN
+
+Zinc
+
+Le zinc contribue à une fertilité et une reproduction normales
+
+Zinc
+
+Le zinc contribue au métabolisme normal
+des macronutriments
+
+Zinc
+
+Le zinc contribue au métabolisme normal
+des acides gras
+
+Zinc
+
+Le zinc contribue au métabolisme normal
+de la vitamine A
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de vitamine K
+définie dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+
+83
+
+Restrictions/Avertissement
+
+817.022.21
+
+Denrées alimentaires et objets usuels
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Zinc
+
+Le zinc contribue à une synthèse protéique
+normale
+
+Zinc
+
+Le zinc contribue au maintien d’une ossature
+normale
+
+Zinc
+
+Le zinc contribue au maintien de cheveux
+normaux
+
+Zinc
+
+Le zinc contribue au maintien d’ongles
+normaux
+
+Zinc
+
+Le zinc contribue au maintien d’une peau
+normale
+
+Zinc
+
+Le zinc contribue au maintien d’un taux
+normal de testostérone dans le sang
+
+Zinc
+
+Le zinc contribue au maintien d’une vision
+normale
+
+Zinc
+
+Le zinc contribue au fonctionnement normal
+du système immunitaire
+
+Zinc
+
+Le zinc contribue à protéger les cellules
+contre le stress oxydatif
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+
+84
+
+Restrictions/Avertissement
+
+817.022.21
+
+Etiquetage et publicité
+
+Nutriment, substance,
+denrée alimentaire ou
+catégorie de denrées
+alimentaires
+
+Allégation
+
+Conditions d’utilisation
+
+Zinc
+
+Le zinc joue un rôle dans le processus
+de division cellulaire
+
+L’allégation ne peut être utilisée que pour une denrée
+alimentaire qui est au moins une source de zinc définie
+dans l’annexe 7 de cette ordonnance
+
+85
+
+Restrictions/Avertissement
+
+817.022.21
+
+86
 
 Denrées alimentaires et objets usuels
