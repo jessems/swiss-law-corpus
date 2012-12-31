@@ -4,19 +4,19 @@ sr: "412.101.241"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/510"
 title: "Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung"
 lang: "de"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20060501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-510-20060501-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-510-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 412.101.241
-Verordnung des BBT
+Verordnung des SBFI
 über Mindestvorschriften für die Allgemeinbildung
 in der beruflichen Grundbildung
-vom 27. April 2006 (Stand am 22. August 2006)
+vom 27. April 2006 (Stand am 1. Januar 2013)
 
-Das Bundesamt für Berufsbildung und Technologie (BBT),
-gestützt auf Artikel 19 der Berufsbildungsverordnung vom 19. November 20031
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI)1,
+gestützt auf Artikel 19 der Berufsbildungsverordnung vom 19. November 20032
 (BBV),
 verordnet:
 
@@ -58,27 +58,29 @@ die Förderung von Fähigkeiten zum Erlernen und Ausüben eines Berufs;
 d.
 
 die Förderung von wirtschaftlichen, ökologischen, sozialen und kulturellen
-Kenntnissen und Fähigkeiten, welche die Lernenden dazu befähigen, zu
-einer nachhaltigen Entwicklung beizutragen;
+Kenntnissen und Fähigkeiten, welche die Lernenden dazu befähigen, zu einer nachhaltigen Entwicklung beizutragen;
 
 e.
 
 die Verwirklichung der Chancengleichheit für Lernende beider Geschlechter, für Lernende mit unterschiedlichen Bildungsbiografien oder unterschiedlichen kulturellen Erfahrungen.
 
-3 Die Vertiefung und Anwendung der grundlegenden Kompetenzen ist Aufgabe aller
-
-Lernorte.
-
 AS 2006 3301
 1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+2
 SR 412.101
 
 1
 
 412.101.241
-Art. 3
 
 Spezialausbildung
+
+3 Die Vertiefung und Anwendung der grundlegenden Kompetenzen ist Aufgabe aller
+
+Lernorte.
+Art. 3
 
 Dauer und Stundendotation
 
@@ -118,11 +120,9 @@ Art. 5
 
 Schullehrplan
 
-1 Der
+1 Der Schullehrplan konkretisiert den Rahmenlehrplan. Er berücksichtigt die Be-
 
-Schullehrplan konkretisiert den Rahmenlehrplan. Er berücksichtigt die
-Bedürfnisse der verschiedenen Berufsfelder und der Region.
-
+dürfnisse der verschiedenen Berufsfelder und der Region.
 2 Er regelt die Themen und ihre zeitlichen Anteile für die zwei-, die drei- und die
 
 vierjährige berufliche Grundbildung.
@@ -142,15 +142,16 @@ Art. 6
 Gegenstand
 
 Im Qualifikationsverfahren weisen die Lernenden nach, dass sie die im Schullehrplan konkretisierten Bildungsziele erreicht haben.
+
+2
+
+Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung 412.101.241
+
 Art. 7
 
 Teilbereiche
 
 Der Qualifikationsbereich der Allgemeinbildung setzt sich aus folgenden Teilbereichen zusammen:
-2
-
-Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung 412.101.241
-
 a.
 
 bei der drei- und der vierjährigen beruflichen Grundbildung aus:
@@ -184,11 +185,9 @@ Art. 10
 Vertiefungsarbeit
 
 1 Die Vertiefungsarbeit wird im letzten Jahr der beruflichen Grundbildung erbracht.
-2 In
+2 In der Vertiefungsarbeit wenden die Lernenden die in der Allgemeinbildung er-
 
-der Vertiefungsarbeit wenden die Lernenden die in der Allgemeinbildung
-erworbenen Kompetenzen an.
-
+worbenen Kompetenzen an.
 3 Den besonderen Bedürfnissen der zweijährigen Grundbildung wird bei der Auf-
 
 gabenstellung und bei der Bewertung Rechnung getragen.
@@ -207,15 +206,14 @@ Schlussprüfung
 2 Sie stellt fest, ob die konkretisierten Bildungsziele des Schullehrplans erreicht
 
 wurden.
-3 Sie kann in mündlicher oder schriftlicher Form erfolgen.
-4 Der Schullehrplan regelt das Verfahren.
-
 3
 
 412.101.241
 
 Spezialausbildung
 
+3 Sie kann in mündlicher oder schriftlicher Form erfolgen.
+4 Der Schullehrplan regelt das Verfahren.
 5 Bleibt eine lernende Person der Schlussprüfung ohne begründete Entschuldigung
 
 fern oder ist sie nicht zur Prüfung zugelassen, so erfüllt sie die für den Abschluss der
@@ -280,7 +278,7 @@ Art. 15
 
 Einsetzung und Organisation
 
-1 Das BBT setzt eine Schweizerische Kommission für Entwicklung und Qualität der
+1 Das SBFI setzt eine Schweizerische Kommission für Entwicklung und Qualität der
 
 Allgemeinbildung in der beruflichen Grundbildung ein.
 2 Die Kommission setzt sich zusammen aus
@@ -315,7 +313,7 @@ Kommission angemessen berücksichtigt.
 4 Die Kommission konstituiert sich selbst und regelt ihre Organisation.
 5 Sie fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni
 
-19962.
+19963.
 Art. 16
 
 Aufgaben
@@ -323,30 +321,31 @@ Aufgaben
 1 Die Kommission prüft periodisch die Relevanz und Aktualität des Rahmenlehr-
 
 plans Allgemeinbildung.
-2 Sie stellt dem BBT Anträge zur Aktualisierung.
+2 Sie stellt dem SBFI Anträge zur Aktualisierung.
 
-4. Abschnitt: Schlussbestimmungen
+5. Abschnitt: Schlussbestimmungen
 Art. 17
 
 Aufhebung bisherigen Rechts
 
 Das Reglement vom 1. Januar 1997 über das Fach Allgemeinbildung an der Lehrabschlussprüfung in den gewerblich-industriellen Berufen wird aufgehoben.
+
+3
+
+[AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute: die
+Art. 8a ff. RVOV (SR 172.010.1).
+
+5
+
+412.101.241
 Art. 18
+
+Spezialausbildung
 
 Anpassung bestehender Schullehrpläne
 
 Die Schullehrpläne werden dieser Verordnung und dem Rahmenlehrplan bis zum
 31. Dezember 2008 angepasst.
-2
-
-SR 172.31
-
-5
-
-412.101.241
-
-Spezialausbildung
-
 Art. 19
 Übergangsbestimmung
 Die Bestimmungen zu den Qualifikationsverfahren sind erst mit Inkrafttreten der

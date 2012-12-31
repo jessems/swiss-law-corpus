@@ -4,19 +4,19 @@ sr: "412.101.241"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/510"
 title: "Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale"
 lang: "fr"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20060501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-510-20060501-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-510-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 412.101.241
-Ordonnance de l’OFFT
+Ordonnance du SEFRI
 concernant les conditions minimales relatives à la culture
 générale dans la formation professionnelle initiale
-du 27 avril 2006 (Etat le 22 août 2006)
+du 27 avril 2006 (Etat le 1er janvier 2013)
 
-L’Office fédéral de la formation professionnelle et de la technologie (OFFT),
-vu l’art. 19 de l’ordonnance du 19 novembre 20031 sur la formation professionnelle
+Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)1,
+vu l’art. 19 de l’ordonnance du 19 novembre 20032 sur la formation professionnelle
 (OFPr),
 arrête:
 
@@ -69,19 +69,24 @@ e.
 la concrétisation de l’égalité des chances pour les personnes en formation
 des deux sexes dont le parcours scolaire et le vécu culturel sont différents.
 
-3 Tous les lieux de formation ont pour tâche l’approfondissement et l’application des
-compétences de bases.
-
 RO 2006 3301
 1
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+2
 RS 412.101
 
 1
 
 412.101.241
-Art. 3
 
-Formation spéciale
+Formation professionnelle
+
+3 Tous les lieux de formation ont pour tâche l’approfondissement et l’application des
+compétences de bases.
+
+Art. 3
 
 Durée et dotation horaire
 
@@ -151,7 +156,6 @@ Objet
 
 La procédure de qualification sert à attester que les personnes en formation ont
 atteint les objectifs de la formation concrétisés dans le plan d’étude école.
-
 2
 
 Conditions minimales relatives à la culture générale dans la formation
@@ -227,7 +231,7 @@ de travail personnel d’approfondissement.
 412.101.241
 Art. 11
 
-Formation spéciale
+Formation professionnelle
 
 Examen final
 
@@ -307,7 +311,7 @@ Art. 15
 
 Institution et organisation
 
-1 L’OFFT institue une commission suisse pour le développement et la qualité de la
+1 Le SEFRI institue une commission suisse pour le développement et la qualité de la
 
 culture générale dans la formation professionnelle initiale.
 2 La commission est composée des membres suivants:
@@ -341,7 +345,7 @@ charge de la culture générale.
 
 commission.
 4 La commission s’auto-constitue et règle son organisation.
-5 Elle ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 19962 sur
+5 Elle ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 19963 sur
 les commissions.
 
 Art. 16
@@ -351,17 +355,18 @@ Tâches
 1 La commission examine régulièrement la pertinence et l’actualité du plan d’études
 
 cadre de l’enseignement de la culture générale.
-2 Elle dépose des demandes de mise à jour à l’OFFT.
+2 Elle dépose des demandes de mise à jour au SEFRI.
 
-2
+3
 
-RS 172.31
+[RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]. Voir actuellement:
+l’art. 8a ss. OLOGA (RS 172.010.1).
 
 5
 
 412.101.241
 
-Formation spéciale
+Formation professionnelle
 
 Section 5
 

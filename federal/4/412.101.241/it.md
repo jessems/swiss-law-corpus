@@ -4,19 +4,20 @@ sr: "412.101.241"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/510"
 title: "Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base"
 lang: "it"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20060501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-510-20060501-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-510-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 412.101.241
-Ordinanza dell’UFFT
+Ordinanza della SEFRI
 sulle prescrizioni minime in materia di cultura generale
 nella formazione professionale di base
-del 27 aprile 2006 (Stato 22 agosto 2006)
+del 27 aprile 2006 (Stato 1° gennaio 2013)
 
-L’Ufficio federale della formazione professionale e della tecnologia (UFFT),
-visto l’articolo 19 dell’ordinanza del 19 novembre 20031 sulla formazione
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione
+(SEFRI),1
+visto l’articolo 19 dell’ordinanza del 19 novembre 20032 sulla formazione
 professionale (OFPr);
 ordina:
 
@@ -66,19 +67,24 @@ la realizzazione delle pari opportunità per le persone in formazione di
 entrambi i sessi e per le persone in formazione con biografie formative o
 esperienze culturali diverse.
 
-3 Il compito di approfondire e applicare le competenze di base spetta a tutti i luoghi
-di formazione.
-
 RU 2006 3301
 1
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+2
 RS 412.101
 
 1
 
 412.101.241
-Art. 3
 
 Istruzione speciale
+
+3 Il compito di approfondire e applicare le competenze di base spetta a tutti i luoghi
+di formazione.
+
+Art. 3
 
 Durata e dotazione oraria
 
@@ -136,6 +142,13 @@ luoghi di formazione nel campo della cultura generale.
 
 qualità.
 
+2
+
+Prescrizioni minime in materia di cultura generale
+nella formazione professionale di base
+
+412.101.241
+
 Sezione 3: Procedura di qualificazione
 Art. 6
 
@@ -143,15 +156,7 @@ Oggetto
 
 In sede di procedura di qualificazione le persone in formazione dimostrano di aver
 raggiunto gli obiettivi della formazione concretati nel programma d’istituto.
-
-2
-
-Prescrizioni minime in materia di cultura generale
-nella formazione professionale di base
-
 Art. 7
-
-412.101.241
 
 Voci
 
@@ -206,16 +211,17 @@ esigenze della formazione professionale di base biennale.
 
 zione del lavoro d’approfondimento.
 5 Il programma d’istituto regola la procedura e i criteri della valutazione.
-6 La persona in formazione che non consegna il lavoro d’approfondimento non è
-
-ammessa all’esame finale.
 
 3
 
 412.101.241
-Art. 11
 
 Istruzione speciale
+
+6 La persona in formazione che non consegna il lavoro d’approfondimento non è
+
+ammessa all’esame finale.
+Art. 11
 
 Esame finale
 
@@ -270,7 +276,6 @@ Dispense
 zione professionale di base oppure chi dispone di una qualifica equivalente per la
 cultura generale con relativo certificato rilasciato da una scuola di cultura generale.
 La dispensa è iscritta nella pagella scolastica.
-
 4
 
 Prescrizioni minime in materia di cultura generale
@@ -297,7 +302,7 @@ Art. 15
 
 Nomina e organizzazione
 
-1 L’UFFT nomina una Commissione svizzera per lo sviluppo e la qualità dell’inse-
+1 La SEFRI nomina una Commissione svizzera per lo sviluppo e la qualità dell’inse-
 
 gnamento della cultura generale nella formazione professionale di base.
 2 La Commissione è composta di:
@@ -332,7 +337,7 @@ zione le regioni linguistiche e i sessi.
 4 La Commissione si autocostituisce e regola la propria organizzazione.
 5 La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno
 
-19962 sulle commissioni.
+19963 sulle commissioni.
 Art. 16
 
 Compiti
@@ -340,11 +345,13 @@ Compiti
 1 La Commissione verifica periodicamente l’importanza e l’attualità del programma
 
 quadro d’insegnamento di cultura generale.
-2 Sottopone all’UFFT proposte di aggiornamento.
+2 Sottopone alla SEFRI proposte di aggiornamento.
 
-2
+3
 
-RS 172.31
+[RU 1996 1651, 2000 1157, 2008 5949 n. II. RU 2009 6137 n. II 1]. Vedi ora gli art 8a e
+segg. dell’O del 25 nov. 1998 sull’organizzazione del Governo e dell’Amministrazione
+(RS 172.010.1).
 
 5
 
