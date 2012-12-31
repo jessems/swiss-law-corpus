@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/244"
 title: "Verordnung des EJPD vom 19. März 2006 über Längenmessmittel (LMmV)"
 short: "LMmV"
 lang: "de"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/244/20061030/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-244-20061030-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/244/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-244-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,17 +15,12 @@ Verordnung des EJPD
 
 941.201
 
-vom 19. März 2006 (Stand am 2. Mai 2006)
+vom 19. März 2006 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Justiz- und Polizeidepartement,
-gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771
-über das Messwesen
-und die Artikel 5 Absatz 2, 7 Absatz 1, 11 Absatz 2, 16 Absatz 2, 17 Absatz 2,
-24 Absatz 3 und 33 der Messmittelverordnung vom 15. Februar 20062
-(Messmittelverordnung)
-sowie in Ausführung des Abkommens vom 21. Juni 19993 zwischen
-der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die
-gegenseitige Anerkennung von Konformitätsbewertungen,
+Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
+gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 11 Absatz 2, 16 Absatz 2,
+17 Absatz 2, 24 Absatz 3 und 33 der Messmittelverordnung vom 15. Februar 20061
+(Messmittelverordnung),2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -40,11 +35,11 @@ die Anforderungen an Längenmessmittel;
 
 b.
 
-die Verfahren für das Inverkehrbringen dieser Messgeräte;
+die Verfahren für das Inverkehrbringen dieser Messmittel3;
 
 c.
 
-die Verfahren zur Erhaltung der Messbeständigkeit dieser Messgeräte.
+die Verfahren zur Erhaltung der Messbeständigkeit dieser Messmittel.
 
 Art. 2
 
@@ -57,11 +52,11 @@ verkörperte Längenmasse;
 
 b.
 
-Längenmessgeräte;
+Längenmessmittel;
 
 c.
 
-mehrdimensionale Messgeräte;
+mehrdimensionale Messmittel;
 
 d.
 
@@ -73,63 +68,67 @@ Rundholzmessanlagen;
 
 f.
 
-Füllstandsmessgeräte;
+Füllstandsmessmittel;
 
 g.
 
 Profilmessanlagen für Fahrzeuge und Fahrzeugkombinationen.
 
-AS 2006 1433
-1
-SR 941.20
-2
-SR 941.210
-3
-SR 0.946.526.81
-
-1
-
-941.201
 Art. 3
-
-Handel
 
 Begriffe
 
 In dieser Verordnung bedeuten:
+
+AS 2006 1433
+1
+SR 941.210
+2
+Fassung gemäss Ziff. I 1 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen
+im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+3
+Ausdruck gemäss Ziff. I 1 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen
+im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183). Die Anpassung wurde im
+ganzen Text vorgenommen
+
+1
+
+941.201
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 a.
 
-verkörpertes Längenmass: Messgerät mit Einteilungsmarken, deren Abstände
-in gesetzlichen Längenmasseinheiten angegeben sind;
+verkörpertes Längenmass: Messmittel mit Einteilungsmarken, deren Abstände in gesetzlichen Längenmasseinheiten angegeben sind;
 
 b.
 
-Längenmessgerät: Messgerät zur Bestimmung der Länge von Gebilden wie
+Längenmessmittel: Messmittel zur Bestimmung der Länge von Gebilden wie
 Stoffen, Bändern und Kabeln während einer Vorschubbewegung des Messguts;
 
 c.
 
-mehrdimensionales Messgerät: Messgerät zur Bestimmung der Kantenlänge
+mehrdimensionales Messmittel: Messmittel zur Bestimmung der Kantenlänge
 (Länge, Höhe, Breite) des kleinsten umhüllenden Quaders eines Messguts;
 
 d.
 
-Messkluppe: Messgerät zur Bestimmung des Durchmessers von Stämmen
+Messkluppe: Messmittel zur Bestimmung des Durchmessers von Stämmen
 und Stammteilen;
 
 e.
 
-Rundholzmessanlage: elektronisches Messgerät zur Bestimmung des Volumens von Rundholz oder Rundholzabschnitten durch Messung eines oder
+Rundholzmessanlage: elektronisches Messmittel zur Bestimmung des Volumens von Rundholz oder Rundholzabschnitten durch Messung eines oder
 mehrerer Durchmesser und, sofern sie nicht nur für die Messung von Rundholz vorgegebener Länge geeignet ist, der Länge während einer Vorschubbewegung des Messguts;
 
 f.
 
-Füllstandsmessgerät: Messgerät zur automatischen Bestimmung des Füllstands einer Flüssigkeit in einem Tank in Bezug auf eine vorgegebene Referenzhöhe;
+Füllstandsmessmittel: Messmittel zur automatischen Bestimmung des Füllstands einer Flüssigkeit in einem Tank in Bezug auf eine vorgegebene Referenzhöhe;
 
 g.
 
 Profilmessanlage für Fahrzeuge und Fahrzeugkombinationen: elektronisches
-Messgerät zur Bestimmung von Höhe, Breite und Länge von schweren
+Messmittel zur Bestimmung von Höhe, Breite und Länge von schweren
 Motorwagen während kontrollierter Durchfahrt.
 
 Art. 4
@@ -153,22 +152,23 @@ Verfahren für das Inverkehrbringen
 
 rungen nach Artikel 5 wird nach Wahl der Herstellerin nach einem der folgenden
 Verfahren nach Anhang 2 der Messmittelverordnung bewertet und bescheinigt:
-a.
 
 2
+
+a.
 
 Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität mit der
 Bauart auf der Grundlage der Qualitätssicherung für die Produktion
 (Modul D);
 
-Längenmessmittel
-
-941.201
-
 b.
 
 Konformitätserklärung auf der Grundlage der Qualitätssicherung für die
 Produktion (Modul D1);
+
+Längenmessmittel
+
+941.201
 
 c.
 
@@ -187,18 +187,18 @@ Konformitätserklärung auf der Grundlage einer umfassenden Qualitätssicherung 
 
 Konformitätserklärung ausreicht, so ist diese Bestimmung für verkörperte Längenmasse anwendbar.
 
-3. Abschnitt: Längenmessgeräte und mehrdimensionale Messgeräte
+3. Abschnitt: Längenmessmittel und mehrdimensionale Messmittel
 Art. 7
 
 Grundlegende Anforderungen
 
-1 Längenmessgeräte müssen die grundlegenden Anforderungen nach Anhang 1 der
+1 Längenmessmittel müssen die grundlegenden Anforderungen nach Anhang 1 der
 
 Messmittelverordnung und nach Anhang 2 Buchstaben A und B der vorliegenden
 Verordnung erfüllen.
 2 Mehrdimensionale
 
-Messgeräte müssen die grundlegenden Anforderungen nach
+Messmittel müssen die grundlegenden Anforderungen nach
 Anhang 1 der Messmittelverordnung und nach Anhang 2 Buchstaben A und C der
 vorliegenden Verordnung erfüllen.
 Art. 8
@@ -207,7 +207,7 @@ Verfahren für das Inverkehrbringen
 
 1 Die
 
-Konformität mechanischer oder elektromechanischer Messgeräte mit den
+Konformität mechanischer oder elektromechanischer Messmittel mit den
 grundlegenden Anforderungen nach Artikel 7 wird nach Wahl der Herstellerin nach
 einem der folgenden Verfahren nach Anhang 2 der Messmittelverordnung bewertet
 und bescheinigt:
@@ -245,21 +245,20 @@ Konformitätserklärung auf der Grundlage einer Prüfung der Produkte
 g.
 
 Konformitätserklärung auf der Grundlage einer Einzelprüfung (Modul G);
-3
-
-941.201
-
-Handel
 
 h.
 
 Konformitätserklärung auf der Grundlage einer umfassenden Qualitätssicherung (Modul H);
+3
 
+941.201
 i.
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Konformitätserklärung auf der Grundlage einer umfassenden Qualitätssicherung, ergänzt durch die Entwurfsprüfung (Modul H1).
 
-2 Die Konformität elektronischer Messgeräte oder von Geräten, die Software enthal-
+2 Die Konformität elektronischer Messmittel oder von Geräten, die Software enthal-
 
 ten, mit den grundlegenden Anforderungen nach Artikel 7 wird nach Wahl der
 Herstellerin nach einem der folgenden Verfahren nach Anhang 2 der Messmittelverordnung bewertet und bescheinigt:
@@ -286,10 +285,10 @@ Art. 9
 
 Verfahren zur Erhaltung der Messbeständigkeit
 
-1 Mechanische und elektromechanische Messgeräte müssen alle sechs Jahre nach
+1 Mechanische und elektromechanische Messmittel müssen alle sechs Jahre nach
 
 Anhang 7 Ziffer 1 der Messmittelverordnung durch ein kantonales Eichamt nachgeeicht werden.
-2 Für elektronische Messgeräte oder Geräte, die Software enthalten, kann die Ver-
+2 Für elektronische Messmittel oder Geräte, die Software enthalten, kann die Ver-
 
 wenderin zwischen folgenden Verfahren wählen:
 a.
@@ -309,14 +308,7 @@ Art. 10
 Grundlegende Anforderungen
 
 Messkluppen müssen die grundlegenden Anforderungen nach Anhang 1 der Messmittelverordnung und nach Anhang 3 der vorliegenden Verordnung erfüllen.
-
-4
-
-Längenmessmittel
-
 Art. 11
-
-941.201
 
 Verfahren für das Inverkehrbringen
 
@@ -327,7 +319,14 @@ eichung nach Anhang 5 der Messmittelverordnung.
 
 Messkluppen bedürfen einer ordentlichen Zulassung und einer
 Ersteichung nach Anhang 5 der Messmittelverordnung.
+
+4
+
+Längenmessmittel
+
 Art. 12
+
+941.201
 
 Verfahren zur Erhaltung der Messbeständigkeit
 
@@ -356,30 +355,24 @@ Verfahren zur Erhaltung der Messbeständigkeit
 Rundholzmessanlagen müssen alle zwei Jahre nach Anhang 7 Ziffer 1 der Messmittelverordnung durch ein kantonales Eichamt nachgeeicht werden. Die Verwenderin
 muss zusätzlich ein Kontrollverfahren nach Anhang 7 Ziffer 5 der Messmittelverordnung durchführen.
 
-6. Abschnitt: Füllstandsmessgeräte
+6. Abschnitt: Füllstandsmessmittel
 Art. 16
 
 Grundlegende Anforderungen
 
-Füllstandsmessgeräte müssen die grundlegenden Anforderungen nach Anhang 1 der
+Füllstandsmessmittel müssen die grundlegenden Anforderungen nach Anhang 1 der
 Messmittelverordnung und nach Anhang 5 der vorliegenden Verordnung erfüllen.
 Art. 17
 
 Verfahren für das Inverkehrbringen
 
-Füllstandsmessgeräte bedürfen einer ordentlichen Zulassung und einer Ersteichung
+Füllstandsmessmittel bedürfen einer ordentlichen Zulassung und einer Ersteichung
 nach Anhang 5 der Messmittelverordnung.
-
-5
-
-941.201
 Art. 18
-
-Handel
 
 Verfahren zur Erhaltung der Messbeständigkeit
 
-Für Füllstandsmessgeräte kann die Verwenderin zwischen folgenden Verfahren
+Für Füllstandsmessmittel kann die Verwenderin zwischen folgenden Verfahren
 wählen:
 a.
 
@@ -391,6 +384,11 @@ b.
 Nacheichung nach Anhang 7 Ziffer 1 der Messmittelverordnung alle vier
 Jahre durch ein kantonales Eichamt, ergänzt durch ein Kontrollverfahren
 durch die Verwenderin nach Anhang 7 Ziffer 5 der Messmittelverordnung.
+5
+
+941.201
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 7. Abschnitt:
 Profilmessanlagen für Fahrzeuge und Fahrzeugkombinationen
@@ -419,28 +417,24 @@ Anhang 7 Ziffer 5 der Messmittelverordnung durchführen.
 Art. 22
 Zusätzlich zur Verantwortung nach Artikel 21 Absatz 1 der Messmittelverordnung
 trägt die Verwenderin auch die Verantwortung dafür, dass:
-
-6
-
 a.
 
 die Anweisungen der Herstellerin zum Einbau und zur Inbetriebnahme des
-Messgeräts befolgt werden;
+Messmittels befolgt werden;
 
 b.
 
-die Messgeräte in Stand gehalten werden und die der Abnützung, Alterung
+die Messmittel in Stand gehalten werden und die der Abnützung, Alterung
 und Verschmutzung unterworfenen Teile periodisch revidiert werden.
-
-Längenmessmittel
-
-941.201
 
 9. Abschnitt: Fehlergrenzen bei Kontrollen
 Art. 23
 Bei Beanstandungen im Sinne von Artikel 29 Absatz 1 der Messmittelverordnung
 oder bei der amtlichen Kontrolle von Messmitteln ausserhalb der Eichung gelten als
 Fehlergrenzen:
+
+6
+
 a.
 
 für Längenmessmittel nach den Abschnitten 2, 3, 6 und 7 die in den Anhängen
@@ -451,7 +445,11 @@ b.
 für Messkluppen nach dem 4. Abschnitt das Doppelte der in Anhang 3 der
 vorliegenden Verordnung festgelegten Fehlergrenzen;
 
+Längenmessmittel
+
 c.
+
+941.201
 
 für Rundholzmessanlagen nach dem 5. Abschnitt das Anderthalbfache der in
 Anhang 4 der vorliegenden Verordnung festgelegten Fehlergrenzen.
@@ -491,7 +489,7 @@ Diese Verordnung tritt am 30. Oktober 2006 in Kraft.
 
 941.201
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 1
 (Art. 5)
@@ -579,23 +577,22 @@ Null
 
 Null
 
-(1)
-(2)
+(1) Gilt für Kombinationen aus Messband und Senkgewicht.
+(2) Bei einer Nennlänge des Messbandes von über 30 m dürfen die Fehlergrenzen für
+
+jeweils 30 m Bandlänge um 0,75 mm erhöht werden.
+
+2.2
 
 8
 
-Gilt für Kombinationen aus Messband und Senkgewicht.
-Bei einer Nennlänge des Messbandes von über 30 m dürfen die Fehlergrenzen für
-jeweils 30 m Bandlänge um 0,75 mm erhöht werden.
+Peilbänder der Klasse I oder II sind ebenfalls zulässig; in diesem Fall betragen
+die Fehlergrenzen für jede Länge zwischen zwei Teilungsmarken, von denen
 
 941.201
 
 Längenmessmittel
 
-2.2
-
-Peilbänder der Klasse I oder II sind ebenfalls zulässig; in diesem Fall betragen
-die Fehlergrenzen für jede Länge zwischen zwei Teilungsmarken, von denen
 sich die eine auf dem Senkgewicht und die andere auf dem Messband befindet, ± 0,6 mm, wenn sich aus der Berechnung der Formel ein Wert unter
 0,6 mm ergibt.
 Die Fehlergrenze (positiv oder negativ) für die Länge zwischen zwei aufeinander folgenden Teilungsmarken und die höchstzulässigen Unterschiede
@@ -632,6 +629,7 @@ i ≤ 1 mm
 Die Gelenke von Gliedermassstäben sind so auszulegen, dass zusätzlich zu
 den oben genannten Abweichungen keine Abweichungen über 0,3 mm bei
 Klasse II und über 0,5 mm bei Klasse III auftreten.
+
 3
 
 Werkstoffe
@@ -659,25 +657,23 @@ mit Teilungsschritt über 2 cm sind alle Teilungsmarken zu nummerieren.
 
 941.201
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 2
 (Art. 7)
 
 Spezifische Anforderungen an Längen- und
-mehrdimensionale Messgeräte
+mehrdimensionale Messmittel
 A
-
-Für alle Längen- und mehrdimensionalen Messgeräte
-geltende Anforderungen
-
 1
 
+Für alle Längen- und mehrdimensionalen Messmittel
+geltende Anforderungen
 Elektromagnetische Störfestigkeit
 
 1.1
 
-Eine elektromagnetische Störgrösse darf sich auf ein Messgerät zur Messung
+Eine elektromagnetische Störgrösse darf sich auf ein Messmittel zur Messung
 von Längen und ihrer Kombinationen nur so weit auswirken, dass:
 – die Veränderung des Messergebnisses nicht höher ausfällt als der in
 Ziffer 1.2 festgelegte Grenzwert;
@@ -695,7 +691,7 @@ Der Grenzwert entspricht einem Teilungswert.
 B
 1
 
-Längenmessgeräte
+Längenmessmittel
 Merkmale des Messguts
 Textile Flächengebilde sind durch den charakteristischen Faktor K gekennzeichnet. Dieser Faktor berücksichtigt die Dehnbarkeit und die Festigkeit des
 Messguts und bestimmt sich nach folgender Formel:
@@ -709,7 +705,7 @@ Betriebsbedingungen
 2.1
 
 Bereich: Abmessungen und gegebenenfalls K-Faktor innerhalb der von der
-Herstellerin für das Messgerät angegebenen Bereiche. Die Bereiche für den
+Herstellerin für das Messmittel angegebenen Bereiche. Die Bereiche für den
 K-Faktor sind in Tabelle 1 angegeben:
 
 10
@@ -751,8 +747,8 @@ sehr hohe Dehnbarkeit
 
 2.2
 
-Wird das Messgut nicht vom Messgerät vorwärts bewegt, so muss seine
-Geschwindigkeit in dem von der Herstellerin für das Messgerät festgelegten
+Wird das Messgut nicht vom Messmittel vorwärts bewegt, so muss seine
+Geschwindigkeit in dem von der Herstellerin für das Messmittel festgelegten
 Bereich liegen.
 
 2.3
@@ -764,7 +760,7 @@ muss die Herstellerin die entsprechenden Beschränkungen angeben.
 3
 
 Fehlergrenzen
-Messgerät
+Messmittel
 Tabelle 2
 Genauigkeitsklasse
 
@@ -782,38 +778,35 @@ III
 
 0,5 %, aber nicht weniger 0,02 Lm
 
-Hierbei ist Lm die kleinste messbare Länge, d.h. die geringste von der
-Herstellerin angegebene Länge, für deren Messung das Messgerät bestimmt
-ist.
+Hierbei ist Lm die kleinste messbare Länge, d.h. die geringste von der Herstellerin angegebene Länge, für deren Messung das Messmittel bestimmt ist.
 Für Prüf- und Kontrollzwecke ist die Länge der verschiedenen Arten von
-Materialien mit geeigneten Messgeräten wie Messbändern zu messen. Das
+Materialien mit geeigneten Messmitteln wie Messbändern zu messen. Das
 Messgut ist dabei gerade und ungedehnt auf einer geeigneten Unterlage wie
 einem geeigneten Tisch auszulegen.
+
 4
 
 Sonstige Anforderungen
-Die Messgeräte müssen gewährleisten, dass das Messgut entsprechend der
-vorgesehenen Dehnbarkeit, für die das Messgerät ausgelegt ist, ungedehnt
+Die Messmittel müssen gewährleisten, dass das Messgut entsprechend der
+vorgesehenen Dehnbarkeit, für die das Messmittel ausgelegt ist, ungedehnt
 vermessen wird.
 
 11
 
 941.201
 
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 C
-
-Handel
-
-Mehrdimensionale Messgeräte
-
 1
 
+Mehrdimensionale Messmittel
 Betriebsbedingungen
 
 1.1
 
 Bereich: Die Abmessungen müssen innerhalb des von der Herstellerin für das
-Messgerät angegebenen Bereichs liegen.
+Messmittel angegebenen Bereichs liegen.
 
 1.2
 
@@ -839,7 +832,7 @@ d ≤ 2 cm
 1.3
 
 Geschwindigkeit des Messguts: Die Geschwindigkeit muss innerhalb des von
-der Herstellerin für das Messgerät angegebenen Bereichs liegen.
+der Herstellerin für das Messmittel angegebenen Bereichs liegen.
 
 2
 
@@ -861,9 +854,10 @@ Messtechnische Eigenschaften
 
 1.1
 
-Messkluppen zur Bestimmung der Durchmesser von Stämmen und Stammteilen bestehen aus einem geraden Lineal, an dessen einem Ende ein zum
-Lineal senkrecht stehender fester Schenkel angebracht ist, während ein zweiter Schenkel auf dem Lineal gleiten kann. Auf der breiten Fläche des Lineals
-ist eine Zentimeterteilung angebracht.
+Messkluppen zur Bestimmung der Durchmesser von Stämmen und Stammteilen bestehen aus einem geraden Lineal, an dessen einem Ende ein zum Lineal
+senkrecht stehender fester Schenkel angebracht ist, während ein zweiter
+Schenkel auf dem Lineal gleiten kann. Auf der breiten Fläche des Lineals ist
+eine Zentimeterteilung angebracht.
 
 1.2
 
@@ -871,8 +865,7 @@ Die Länge der Schenkel soll wenigstens der halben Länge des Messbereichs
 des Lineals gleichkommen. Der bewegliche Schenkel soll unter allen
 Umständen spielfrei und ohne übermässige Reibung auf dem Lineal gleiten
 können. Er darf durch mässige, an der Spitze ansetzende Messkraft um nicht
-mehr als 5 mm aus seiner Parallelstellung zum festen Schenkel verstellt
-werden.
+mehr als 5 mm aus seiner Parallelstellung zum festen Schenkel verstellt werden.
 
 1.3
 
@@ -907,7 +900,7 @@ Spitzen und dem Abstand der Schenkel am Lineal betragen ± 2 mm.
 
 941.201
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 4
 (Art. 13)
@@ -919,8 +912,7 @@ Messtechnische Eigenschaften
 
 1.1
 
-Die Durchmesserbestimmung erfolgt entweder durch Ermittlung des Mittendurchmessers auf halber Länge des Messgutes oder mehrerer Mittendurchmesser auf halber Länge von Messgutabschnitten jeweils gleicher
-Länge.
+Die Durchmesserbestimmung erfolgt entweder durch Ermittlung des Mittendurchmessers auf halber Länge des Messgutes oder mehrerer Mittendurchmesser auf halber Länge von Messgutabschnitten jeweils gleicher Länge.
 
 1.2
 
@@ -1006,20 +998,20 @@ Die Fehlergrenzen für die gemessene Länge betragen ± 1 % der Messgutlänge, j
 
 941.201
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 5
 (Art. 16)
 
-Spezifische Anforderungen an Füllstandsmessgeräte
+Spezifische Anforderungen an Füllstandsmessmittel
 1
 
 Messtechnische Eigenschaften
 
 1.1
 
-Ein Füllstandsmessgerät besteht mindestens aus einer Vorrichtung zur Ortung
-des Flüssigkeitsniveaus, einer Übertragungseinheit und einer Anzeige.
+Ein Füllstandsmessmittel besteht mindestens aus einer Vorrichtung zur
+Ortung des Flüssigkeitsniveaus, einer Übertragungseinheit und einer Anzeige.
 
 1.2
 
@@ -1027,8 +1019,8 @@ Das Skalenteilungsintervall der Anzeige darf nicht grösser als 1 mm sein.
 
 1.3
 
-Ein Füllstandsmessgerät kann mehrere Anzeigen, auch eine Fernanzeige
-haben. Diese sind alle eindeutig zu den ihnen zugeordneten Messgeräten zu
+Ein Füllstandsmessmittel kann mehrere Anzeigen, auch eine Fernanzeige
+haben. Diese sind alle eindeutig zu den ihnen zugeordneten Messmitteln zu
 kennzeichnen.
 
 1.4
@@ -1048,7 +1040,7 @@ oberhalb der Flüssigkeit;
 – minimaler und maximaler Druck;
 – Eigenschaften der Flüssigkeit und des Mediums oberhalb der Flüssigkeit;
 – minimale und maximale Dichte der Flüssigkeit und des Mediums oberhalb der Flüssigkeit;
-– Messbereich des Füllstandsmessgerätes;
+– Messbereich des Füllstandsmessmittels;
 – Umgebungsbedingungen.
 
 2.2
@@ -1067,21 +1059,24 @@ Schwankungen der Versorgungsspannung von –15 % bis +10 % der Nennbetriebsspann
 
 Fehlergrenzen
 Die Fehlergrenzen für die angezeigte Peilhöhe betragen:
-– für das Messgerät vor Installation auf dem Lagerbehälter bei der Bauartprüfung und der – meist werksseitigen – Ersteichung: ± 1 mm;
-– für das auf dem Lagerbehälter installierte Messgerät bei der Erst- und
-Nacheichung im Betrieb: ± 4 mm.
+– für das Messmittel vor Installation auf dem Lagerbehälter bei der Bauartprüfung und der – meist werksseitigen – Ersteichung: ± 1 mm;
 
 16
 
 Längenmessmittel
 
+–
+
 4
 
 941.201
 
+für das auf dem Lagerbehälter installierte Messmittel bei der Erst- und
+Nacheichung im Betrieb: ± 4 mm.
+
 Normative Dokumente
 Die Vorschriften über den Aufbau und die messtechnischen Eigenschaften
-der Füllstandsmessgeräte gelten als erfüllt, wenn die Messgeräte den Anforderungen der nachfolgend aufgeführten Internationalen Empfehlung der
+der Füllstandsmessmittel gelten als erfüllt, wenn die Messmittel den Anforderungen der nachfolgend aufgeführten Internationalen Empfehlung der
 OIML5 genügen:
 – Recommandation Internationale OIML R 85:1998
 «Jaugeurs automatiques pour le mesurage des niveaux de liquide dans les
@@ -1090,14 +1085,14 @@ réservoirs de stockage»
 5
 
 OIML: Organisation Internationale de Métrologie Légale.
-Auskunft über OIML-Empfehlungen erteilt das Bundesamt für Metrologie,
+Auskunft über OIML-Empfehlungen erteilt das Eidgenössische Institut für Metrologie,
 3003 Bern-Wabern.
 
 17
 
 941.201
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 6
 (Art. 19)
@@ -1170,12 +1165,6 @@ Messergebnis verfälschen kann, geschützt sein.
 Die Abmessungen des Fahrzeugs müssen innerhalb des von der Herstellerin
 angegebenen Bereichs liegen.
 
-2.7
-
-Die Geschwindigkeit des durch die Messanlage fahrenden Fahrzeugs muss
-kleiner als die von der Herstellerin angegebene Maximalgeschwindigkeit
-sein.
-
 6
 
 18
@@ -1184,9 +1173,15 @@ SR 741.41
 
 Längenmessmittel
 
-3
-
 941.201
+
+2.7
+
+Die Geschwindigkeit des durch die Messanlage fahrenden Fahrzeugs muss
+kleiner als die von der Herstellerin angegebene Maximalgeschwindigkeit
+sein.
+
+3
 
 Fehlergrenzen
 Die Fehlergrenzen für die von der Profilmessanlage angezeigten Werte bei
@@ -1201,4 +1196,4 @@ Messung eines Prüfkörpers betragen:
 
 20
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
