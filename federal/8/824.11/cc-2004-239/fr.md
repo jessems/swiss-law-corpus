@@ -4,26 +4,26 @@ sr: "824.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/239"
 title: "Ordonnance du DEFR du 15 avril 2004 sur les prestations en espèces en faveur des personnes effectuant le service civil"
 lang: "fr"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20110201-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DFE
+Ordonnance du DEFR
 sur les prestations en espèces en faveur
 des personnes effectuant le service civil
 
 824.11
 
-du 15 avril 2004 (Etat le 1er février 2011)
+du 15 avril 2004 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie,
-vu l’art. 65, al. 1, de l’ordonnance du 11 septembre 1996 sur le service civil (OSCi)1,
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
+vu l’art. 65, al. 1, de l’ordonnance du 11 septembre 1996 sur le service civil (OSCi)2,
 arrête:
 Art. 1
 
 Argent de poche
-(art. 29, al. 1, let. a, LSC2)
+(art. 29, al. 1, let. a, LSC3)
 
 L’établissement d’affectation verse à la personne en service une somme de 5 francs
 par jour de service pris en compte.
@@ -35,7 +35,7 @@ Chaussures et vêtements de travail spéciaux
 Si la personne en service a besoin de chaussures et de vêtements de travail spéciaux,
 l’établissement d’affectation lui verse une indemnité de 60 francs pour 26 jours de
 service pris en compte, mais au maximum 240 francs par affectation.
-Art. 33
+Art. 34
 
 Nourriture
 (art. 29, al. 1, let. c, et 2, LSC)
@@ -63,20 +63,23 @@ civil.
 
 d’un jour, il prend en charge les frais du repas de midi. Il ne verse pas d’autres
 indemnités de repas à la personne en service ces jours-là.
-
 RO 2004 2083
 1
-RS 824.01
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 2
-LF du 6 oct. 1995 sur le service civil (RS 824.0).
+RS 824.01
 3
-Nouvelle teneur selon le ch. I de l'O du DFE du 14 déc. 2010, en vigueur depuis le
+LF du 6 oct. 1995 sur le service civil (RS 824.0).
+4
+Nouvelle teneur selon le ch. I de l’O du DEFR du 14 déc. 2010, en vigueur depuis le
 1er fév. 2011 (RO 2011 159).
 
 1
 
 824.11
-Art. 44
+Art. 45
 
 Travail d'intérêt général
 
@@ -96,9 +99,9 @@ lui rembourse les frais de ses déplacements quotidiens au pro rata du coût de
 l’abonnement (prix de revient de l’abonnement par jour multiplié par le nombre de
 jours de service pris en compte de l’affectation au service civil).
 2 Si la personne en service doit utiliser son véhicule à moteur pour se déplacer,
-l’établissement d’affectation lui verse une indemnité kilométrique de 65 centimes. 5
+l’établissement d’affectation lui verse une indemnité kilométrique de 65 centimes. 6
 
-Art. 66
+Art. 67
 
 Taux en corrélation avec des affectations à l’étranger
 (art. 29, al. 1, let. f, LSC, et art. 65 et 68 OSCi)
@@ -124,26 +127,27 @@ Art. 7
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DFE du 15 juillet 1992 sur l’exécution de l’astreinte au travail
-pour les objecteurs de conscience7 est abrogée.
+L’ordonnance du DEFR du 15 juillet 1992 sur l’exécution de l’astreinte au travail
+pour les objecteurs de conscience8 est abrogée.
 
-4
 5
 6
 7
+8
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 14 déc. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 14 déc. 2010, en vigueur depuis le
 1er fév. 2011 (RO 2011 159).
-Nouvelle teneur selon le ch. I de l'O du DFE du 6 mars 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 6 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2009 1127).
-Nouvelle teneur selon le ch. I de l’O du DFE du 2 août 2007 (RO 2007 3783).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 août 2007, en vigueur depuis le
+1er sept. 2007 (RO 2007 3783).
 [RO 1992 1537]
 
 Prestations en espèces en faveur des personnes effectuant le service civil
 
-Art. 7a8
+Art. 7a9
 
 824.11
 
@@ -159,9 +163,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2004.
 
-8
+9
 
-Introduit par le ch. I de l'O du DFE du 14 déc. 2010, en vigueur depuis le
+Introduit par le ch. I de l’O du DEFR du 14 déc. 2010, en vigueur depuis le
 1er fév. 2011 (RO 2011 159).
 
 3
