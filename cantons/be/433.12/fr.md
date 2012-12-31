@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/131517/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/131526/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -926,16 +926,10 @@ professionnelle (LFOP; RSB 435.11)
 6. Loi du 5 septembre 1996 sur l’Université (LUni; RSB 436.11)
 7. Loi du 8 septembre 2004 sur la Haute école pédagogique germanophone (LEHP; RSB 436.91)
 Art. 75
-Abrogation d’actes législatifs
+Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
-a
-
-loi du 12 septembre 1995 sur les écoles de maturité (LEMa) (RSB 433.11),
-
-b
-
-loi du 17 février 1986 sur l’Ecole du degré diplôme (RSB 433.51).
-
+1. loi du 12 septembre 1995 sur les écoles de maturité (LEMa) (RSB 433.11),
+2. loi du 17 février 1986 sur l'Ecole du degré diplôme (RSB 433.51).
 Art. 76
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d’entrée en vigueur [1. 8. 2008] de la présente loi.
