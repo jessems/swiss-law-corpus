@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.514"
 title: "Reglement über die Bemessung der Eigenleistung von betreuten Personen an die Kosten für den Aufenthalt in einer sozialen Einrichtung"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.514/versions/570/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.514/versions/1118/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21289"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Bemessung der Eigenleistung von betreuten Personen an die Kosten für den Aufenthalt in einer sozialen Einrichtung
 
-Vom 2. Februar 2011 (Stand 1. Januar 2011)
+Vom 2. Februar 2011 (Stand 1. Januar 2013)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -27,19 +27,23 @@ verfügt:
 
 - a) Erwachsenen mit Aufenthalt in einer Tages- oder Beschäftigungsstätte;
 - b) Erwachsenen mit einer Rente der Invalidenversicherung (IV) oder Alters- und Hinterlassenenversicherung (AHV) mit Aufenthalt in einer von der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE)[^3] anerkannten stationären Einrichtung;
-- c) Erwachsenen mit einer Rente der IV oder AHV mit Aufenthalt in einer von der IVSE nicht anerkannten stationären Einrichtung;
-- d) schulberechtigten Kindern und Jugendlichen mit Aufenthalt in einer stationären Einrichtung;
-- e) nicht mehr schulberechtigten Jugendlichen und Erwachsenen ohne eine Rente der IV oder AHV mit Aufenthalt in einer stationären Einrichtung in Form von Pauschalbeträgen.
+- c) \* Kleinkindern und Jugendlichen bis zum Ende der Schulberechtigung mit Aufenthalt in einer stationären Einrichtung;
+- d) \* nicht mehr schulberechtigten Jugendlichen und Erwachsenen ohne eine Rente der IV oder AHV mit Aufenthalt in einer stationären Einrichtung in Form von Pauschalbeträgen.
+- e) \* …
 
-<sup>2</sup> Für die Arbeit in Werkstätten wird keine Eigenleistung erhoben.
+<sup>2</sup> Für die Arbeit in Werkstätten sowie bei einer von zu Hause aus besuchter Ausbildung (sog. Attestausbildung bzw. -lehre) wird keine Eigenleistung erhoben. \*
 
 <sup>3</sup> Individuelle Nebenkosten, die im Rahmen eines Aufenthalts in einer stationären Einrichtung anfallen, werden der betreuten Person zusätzlich zur Eigenleistung in Rechnung gestellt.
 
+<sup>4</sup> Besteht für eine betreute Person eine Kostenübernahmegarantie (KÜG) sowohl für den Aufenthalt in einer stationären Einrichtung wie auch für den Aufenthalt in einer Tages- oder Beschäftigungsstätte, so werden die jeweiligen Aufenthaltskosten zusammengezählt und die Eigenleistung wird von diesem Gesamtbetrag erhoben. \*
+
 ###### § 2 Abwesenheit
 
-<sup>1</sup> Eine Herabsetzung der Eigenleistung bei geplanter Abwesenheit wird gewährt, sofern die Abwesenheit mindestens 24 Stunden dauert und zwei Tage im Voraus der sozialen Einrichtung angezeigt wurde.
+<sup>1</sup> Eine Herabsetzung der Eigenleistung bei geplanter Abwesenheit wird gewährt, sofern die betreute Person am Abwesenheitstag nicht in der stationären Einrichtung übernachtet und die Abwesenheit mindestens 24 Stunden dauert. Bei mehrtägigen Abwesenheiten ist die Anzahl der externen Übernachtungen massgebend und nicht die Anzahl auswärtig verbrachter Stunden. \*
 
 <sup>2</sup> Bei einem notfallmässigen Klinik- oder Spitalaufenthalt wird ebenfalls eine Herabsetzung der Eigenleistung gewährt.
+
+<sup>3</sup> Der Anspruch auf Hilflosenentschädigung (HE) steht während dem Abwesenheitstag oder den Abwesenheitstagen der betreuten Person zu. Die HE darf nicht von der stationären Einrichtung in Rechnung gestellt werden. \*
 
 ###### § 3 Erwachsene mit Aufenthalt in einer Tages- oder Beschäftigungsstätte
 
@@ -49,17 +53,13 @@ verfügt:
 
 ###### § 4 Erwachsene mit einer Rente der Invalidenversicherung (IV) oder Alters- und Hinterlassenenversicherung (AHV) mit Aufenthalt in einer von der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE)[^4] anerkannten stationären Einrichtung
 
-<sup>1</sup> Die Eigenleistung für den Aufenthalt in einer von der IVSE anerkannten stationären Einrichtung beträgt Fr. 144.– pro Kalendertag zuzüglich einer allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag.
+<sup>1</sup> Die Eigenleistung für den Aufenthalt in einer von der IVSE anerkannten stationären Einrichtung beträgt Fr. 180.50 pro Kalendertag zuzüglich einer allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag. \*
 
 <sup>2</sup> Die Herabsetzung der Eigenleistung bei Abwesenheit beträgt Fr. 30.– pro Tag.
 
-###### § 5 Erwachsene mit einer Rente der Invalidenversicherung (IV) oder Alters- und Hinterlassenenversicherung (AHV) mit Aufenthalt in einer von der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE)[^5] nicht anerkannten stationären Einrichtung
+###### § 5 \* …
 
-<sup>1</sup> Die Eigenleistung für den Aufenthalt in einer von der IVSE nicht anerkannten stationären Einrichtung beträgt Fr. 117.– pro Kalendertag zuzüglich einer allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag.
-
-<sup>2</sup> Die Herabsetzung der Eigenleistung bei Abwesenheit beträgt Fr. 30.– pro Tag.
-
-###### § 6 Schulberechtigte Kinder und Jugendliche mit Aufenthalt in einer stationären Einrichtung
+###### § 6 Kleinkinder und Jugendliche bis zum Ende der Schulberechtigung mit Aufenthalt in einer stationären Einrichtung \*
 
 <sup>1</sup> Die Eigenleistung für den Aufenthalt in einer stationären Einrichtung beträgt Fr. 2700.– pro Jahr bzw. Fr. 7.40 pro Kalendertag.
 
@@ -75,6 +75,10 @@ verfügt:
 
 <sup>1</sup> Dieses Reglement tritt rückwirkend am 1. Januar 2011 in Kraft.
 
+###### § 9 \* Übergangsbestimmung
+
+<sup>1</sup> Betreffend die am 1. Januar 2013 gültigen individuellen Kostenübernahmegarantien (KÜG) gelangen die Eigenleistungen und deren Herabsetzungen bei Abwesenheit gemäss diesem Reglement per 1. Januar 2013 zur Anwendung.
+
 GS 31, 49
 
 # Änderungstabelle - Nach Beschluss
@@ -82,15 +86,36 @@ GS 31, 49
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 02.02.2011 | 01.01.2011 | Erlass | Erstfassung | GS 31, 49 |
+| 19.12.2012 | 01.01.2013 | § 1 Abs. 1, c) | geändert | GS 2013/002 |
+| 19.12.2012 | 01.01.2013 | § 1 Abs. 1, d) | geändert | GS 2013/002 |
+| 19.12.2012 | 01.01.2013 | § 1 Abs. 1, e) | aufgehoben | GS 2013/002 |
+| 19.12.2012 | 01.01.2013 | § 1 Abs. 2 | geändert | GS 2013/002 |
+| 19.12.2012 | 01.01.2013 | § 1 Abs. 4 | eingefügt | GS 2013/002 |
+| 19.12.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | GS 2013/002 |
+| 19.12.2012 | 01.01.2013 | § 2 Abs. 3 | eingefügt | GS 2013/002 |
+| 19.12.2012 | 01.01.2013 | § 4 Abs. 1 | geändert | GS 2013/002 |
+| 19.12.2012 | 01.01.2013 | § 5 | aufgehoben | GS 2013/002 |
+| 19.12.2012 | 01.01.2013 | § 6 | Titel geändert | GS 2013/002 |
+| 19.12.2012 | 01.01.2013 | § 9 | eingefügt | GS 2013/002 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.02.2011 | 01.01.2011 | Erstfassung | GS 31, 49 |
+| § 1 Abs. 1, c) | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
+| § 1 Abs. 1, d) | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
+| § 1 Abs. 1, e) | 19.12.2012 | 01.01.2013 | aufgehoben | GS 2013/002 |
+| § 1 Abs. 2 | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
+| § 1 Abs. 4 | 19.12.2012 | 01.01.2013 | eingefügt | GS 2013/002 |
+| § 2 Abs. 1 | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
+| § 2 Abs. 3 | 19.12.2012 | 01.01.2013 | eingefügt | GS 2013/002 |
+| § 4 Abs. 1 | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
+| § 5 | 19.12.2012 | 01.01.2013 | aufgehoben | GS 2013/002 |
+| § 6 | 19.12.2012 | 01.01.2013 | Titel geändert | GS 2013/002 |
+| § 9 | 19.12.2012 | 01.01.2013 | eingefügt | GS 2013/002 |
 
 [^1]: BGS 861.5
 [^2]: BGS 861.512
 [^3]: BGS 861.52
 [^4]: BGS 861.52
-[^5]: BGS 861.52
