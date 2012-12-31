@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.01"
 title: "LOI instituant l'office de l'assurance-invalidité pour le Canton de Vaud"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d037e9f1-1b22-4f15-9e27-1c9f293624b0/html"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/831.01?id=a3ff73f1-6281-47b5-8700-ee2ab1f304d2"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18341"
 format: "portal-html"
 ---
@@ -43,15 +43,17 @@ décrète
 
 ###### Art. 3 Agences d'assurances sociales
 
-<sup>1</sup> Les agences communales ou régionales d'assurances sociales collaborent avec l'office AI à l'application des dispositions fédérales[^3] et cantonales[^4] en matière d'assurance-invalidité.
+<sup>1</sup> Les agences communales ou régionales d'assurances sociales collaborent avec l'office AI à l'application des dispositions fédérales[^1] et cantonales[^3] en matière d'assurance-invalidité.
 
 # Chapitre II Organisation
 
-###### Art. 4 Conseil[^5]
+###### Art. 4 Conseil[^4]
 
-<sup>1</sup> L'office AI est placé sous la haute surveillance d'un conseil de sept à neuf membres (ci-après : le conseil), présidé par le chef du Département de la prévoyance sociale et des assurances ; la vice-présidence est assumée par un représentant de l'Etat. Le secrétariat du conseil est confié à l'office AI. Un membre au moins représente les associations de handicapés.
+<sup>1</sup> L'office AI est placé sous la surveillance d'un conseil de sept à neuf membres (ci-après : le conseil), présidé par le chef du département en charge de l'action sociale[^5] ; la vice-présidence est assumée par un représentant de l'Etat. Le secrétariat du conseil est confié à l'office AI. Un membre au moins représente les associations de handicapés.
 
-<sup>2</sup> Les membres du conseil sont nommés pour cinq ans par le Conseil d'Etat et sont rééligibles. Avant de pourvoir à leur nomination, le Conseil d'Etat consulte les milieux concernés, en vue de leur représentation au sein du conseil, telle que définie par le règlement.
+<sup>2</sup> Les membres du conseil sont nommés par le Conseil d'Etat, dans l'année civile suivant la nouvelle législature pour une durée de cinq ans. Leur mandat est renouvelable, sans limite d'âge. Avant de pourvoir à leur nomination, le Conseil d'Etat consulte les milieux concernés, en vue de leur représentation au sein du conseil, telle que définie par le règlement[^3] .
+
+<sup>3</sup> En cas de remplacement d'un membre du conseil de surveillance avant l'échéance ordinaire du mandat en cours (en cas de décès ou de démission notamment), son remplaçant est nommé pour la durée restante.
 
 ###### Art. 5 Direction
 
@@ -99,12 +101,12 @@ décrète
 
 [^1]: Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
 [^2]: Historique: Modif. 1 du 12.05.1998 (Introduction Al. 3; entrée en vigueur au 01.01.1999)
-[^3]: Voir l'ensemble de la section 831.2 du RS
-[^4]: Règlement d'application du 03.12.1993 de la loi du 14.09.1993 instituant l'Office de l'assurance-invalidité pour le Canton de Vaud (BLV 831.01.1)
-[^5]: Historique: Modif. 3 du 21.03.2006 (Modification Al. 2; entrée en vigueur au 01.07.2006) / Modif. 5 du 22.01.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2013; Introduction Al. 3; entrée en vigueur au 01.01.2013)
+[^3]: Règlement d'application du 03.12.1993 de la loi du 14.09.1993 instituant l'Office de l'assurance-invalidité pour le Canton de Vaud (BLV 831.01.1)
+[^4]: Historique: Modif. 3 du 21.03.2006 (Modification Al. 2; entrée en vigueur au 01.07.2006) / Modif. 5 du 22.01.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2013; Introduction Al. 3; entrée en vigueur au 01.01.2013)
+[^5]: Voir l'organigramme de l'Etat de Vaud
 [^6]: Historique: Modif. 2 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.05.2005)
 [^7]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 [^8]: Historique: Modif. 1 du 12.05.1998 (Introduction Al. 2; entrée en vigueur au 01.01.1999)
 [^9]: Historique: Modif. 4 du 28.10.2008 (Modification Art. 11; entrée en vigueur au 01.01.2009)
 [^10]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^11]: Voir l'organigramme de l'Etat de Vaud
+[^11]: Voir l'ensemble de la section 831.2 du RS
