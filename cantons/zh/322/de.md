@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "322"
 title: "Verordnung über die Jugendstrafrechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/322-071.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/322-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22826"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -219,7 +219,7 @@ Die Oberjugendanwaltschaft regelt die Organisation sowie die Vorlagepflicht und 
 
 ###### § 24 Behörden des Zivilrechts
 
-Behörden des Zivilrechts im Sinne von Art. 20 JStG[^5] sind die Vormundschaftsbehörden.
+Behörden des Zivilrechts im Sinne von Art. 20 JStG[^5] sind die Kindes- und Erwachsenenschutzbehörden[^8].
 
 ###### § 25 Organe der Jugendhilfe
 
@@ -241,7 +241,7 @@ Behörden des Zivilrechts im Sinne von Art. 20 JStG[^5] sind die Vormundschaftsb
 
 Liegen bei Taten vor dem vollendeten 10. Altersjahr im Sinne von Art. 4 JStG[^5]
 
-Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, benachrichtigt die Jugendanwaltschaft oder die Polizei direkt die zuständige Vormundschaftsbehörde unter Beilage der Akten.
+Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, benachrichtigt die Jugendanwaltschaft oder die Polizei direkt die zuständige Kindes- und Erwachsenenschutzbehörde[^8] unter Beilage der Akten.
 
 ###### § 29 Übertretungen im Strassenverkehr vor dem vollendeten – 15. Altersjahr
 
@@ -277,19 +277,19 @@ Ziele des Vollzugs von Schutzmassnahmen und Strafen sind die Vermeidung von Rüc
 
 <sup>2</sup> Aufwendungen, die der Begleitperson bei der Ausübung ihrer Tätigkeit erwachsen, können vergütet werden.
 
-# 5. Abschnitt: Disziplinarrecht[^8]
+# 5. Abschnitt: Disziplinarrecht[^9]
 
-###### § 34a[^8] Zweck
+###### § 34a[^9] Zweck
 
 Das Disziplinarrecht gemäss §§ 35 b ff. StJVG[^3] dient der Aufrechterhaltung von Ordnung und Sicherheit in den Vollzugseinrichtungen und Jugendheimen.
 
-###### § 34b[^8] Anwendungsbereich
+###### § 34b[^9] Anwendungsbereich
 
-<sup>1</sup> Unter Vorbehalt der nachfolgenden Bestimmungen gelten die Bestimmungen der Justizvollzugsverordnung vom 6. Dezember 2006[^9] zum Disziplinarwesen sinngemäss.
+<sup>1</sup> Unter Vorbehalt der nachfolgenden Bestimmungen gelten die Bestimmungen der Justizvollzugsverordnung vom 6. Dezember 2006[^10] zum Disziplinarwesen sinngemäss.
 
 <sup>2</sup> Pädagogische Massnahmen gemäss § 35 b Abs. 3 StJVG[^3] knüpfen nicht an ein Disziplinarvergehen gemäss § 23 b Abs. 2 StJVG[^3] an und können ohne Disziplinarverfahren angeordnet werden.
 
-###### § 34c[^8] Disziplinarverfahren
+###### § 34c[^9] Disziplinarverfahren
 
 <sup>1</sup> Nach Abklärung des Sachverhalts wird der oder dem Jugendlichen Gelegenheit zur Stellungnahme gegeben. Sachverhalt und Stellungnahme werden schriftlich festgehalten.
 
@@ -299,7 +299,7 @@ Das Disziplinarrecht gemäss §§ 35 b ff. StJVG[^3] dient der Aufrechterhaltung
 
 <sup>4</sup> Die einweisende Behörde wird über Disziplinarvergehen informiert. Sie erhält unverzüglich eine Kopie des Disziplinarentscheids.
 
-###### § 34d[^8] Verjährung
+###### § 34d[^9] Verjährung
 
 <sup>1</sup> Die Verfolgung eines Disziplinarvergehens verjährt sechs Monate nach dessen Begehung. Die Verjährung ruht während einer Abwesenheit von der Vollzugseinrichtung oder dem Jugendheim.
 
@@ -321,7 +321,7 @@ Die Jugendanwaltschaften und die Oberjugendanwaltschaft überweisen rechtskräft
 
 ###### § 37[^4] Entschädigungen und Genugtuungen
 
-Die Jugendanwaltschaften entrichten Entschädigungen und Genugtuungen, die sie der beschuldigten Person gestützt auf Art. 429 StPO[^10] zusprechen.
+Die Jugendanwaltschaften entrichten Entschädigungen und Genugtuungen, die sie der beschuldigten Person gestützt auf Art. 429 StPO[^11] zusprechen.
 
 ## B. Vollzugskosten
 
@@ -384,6 +384,7 @@ Die Jugendanwaltschaften entrichten Entschädigungen und Genugtuungen, die sie d
 [^5]: SR 311.1.
 [^6]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 [^7]: SR 312.1.
-[^8]: Eingefügt durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^9]: LS 331.1.
-[^10]: SR 312.0.
+[^8]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 602; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^9]: Eingefügt durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^10]: LS 331.1.
+[^11]: SR 312.0.
