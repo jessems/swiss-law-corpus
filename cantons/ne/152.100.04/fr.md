@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.04"
 title: "Règlement d'organisation du Département de l'économie publique"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/54813/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/54816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10313"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 d'organisation du Département de l'économie
 
 Etat au
-er
-1 juillet 2012
+1er janvier 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -67,9 +66,8 @@ service de l'économie;
 service de statistique;
 service des poursuites et faillites;
 Evologia;
-o
 
-FO 2007 N 96
+FO 2007 No 96
 1)
 RSN 152.100
 2)
@@ -233,8 +231,7 @@ Art. 910)
 7)
 
 Teneur selon A du 28 mars 2011 (FO 2011 N 13) et A du 28 mars 2011 (FO 2011 N° 13) et
-er
-A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1er janvier 2012
 8)
 Introduit par A du 28 mars 2011 (FO 2011 N°13)
 9)
@@ -282,9 +279,7 @@ marché du travail;
 k) conseiller et gérer
 indépendants;
 
-l'octroi des prestations en faveur
-
-des futurs
+l'octroi des prestations en faveur des futurs
 
 l) assurer une prestation de conseil, de placement public et de réinsertion
 professionnelle en matière de marché du travail, d'assurance-chômage et
@@ -304,7 +299,6 @@ Art. 1415) 1Le Centre neuchâtelois d'intégration professionnelle (CNIP) est un
 établissement de droit public doté de la personnalité juridique qui a pour but la
 mise en place d'un outil d'aide à la réinsertion professionnelle destiné à des
 adultes peu pas qualifiés.
-
 11)
 
 Abrogé par A du 28 mars 2011 (FO 2011 N° 13)
@@ -434,8 +428,7 @@ Il est l'organe cantonal de coordination des inspections dans les exploitations
 agricoles.
 3
 
-Il est l'autorité d'application du concordat latin sur la culture et le commerce du
-chanvre.
+Abrogé
 
 CHAPITRE VI
 Secteur migrations
@@ -463,9 +456,11 @@ toute action favorisant la cohésion multiculturelle.
 
 17)
 
-Teneur selon A du 28 mars 2011 (FO 2011 N° 13) et A du 4 juillet 2012 (FO 2012 N° 27)
+Teneur selon A du 28 mars 2011 (FO 2011 N° 13), A du 4 juillet 2012 (FO 2012 N° 27) avec
 er
-avec effet rétroactif au 1 juillet 2012
+er
+effet rétroactif au 1 juillet 2012 et A du 12 décembre 2012 (FO 2012 N° 50) avec effet au 1
+janvier 2013
 18)
 Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
 
@@ -486,7 +481,7 @@ Art. 23
 
 1
 
-Le présent règlement entre en vigueur le 1er janvier 2008.
+Le présent règlement entre en vigueur le 1 er janvier 2008.
 
 2
 
