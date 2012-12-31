@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/128434/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/128448/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -392,13 +392,14 @@ Gesundheits- und Fürsorgedirektion
 Die Gesundheits- und Fürsorgedirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der
 Gesundheit und Sozialhilfe, der Opferhilfe, der Heilmittel-, Betäubungsmittel-, Lebensmittel- und
 Giftgesetzgebung sowie in Umweltbereichen.
-Art. 29 [Fassung vom 31. 3. 2008]
+Art. 29
 Justiz-, Gemeinde- und Kirchendirektion
 Die Justiz-, Gemeinde- und Kirchendirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der
-Verfassungsgebung, der Gesetzgebungskoordination, der kirchlichen Angelegenheiten, des
-Gemeindewesens, der Raumplanung, der Baupolizei, der Jugend- und Familienhilfe, der
-Verwaltungsrechtspflege, der beruflichen Vorsorge, der Stiftungsaufsicht und der kantonalen
-Sozialversicherung.
+Verfassungsgebung, der Gerichtsorganisation, der Gesetzgebungskoordination, der kirchlichen
+Angelegenheiten, des Gemeindewesens, der Raumplanung, der Baupolizei, des Kindes- und
+Erwachsenenschutzes, der Jugend- und Familienhilfe, der Verwaltungsrechtspflege, der beruflichen
+Vorsorge, des Notariats- und Anwaltswesens, der Stiftungsaufsicht und der kantonalen
+Sozialversicherung. [Fassung vom 1. 2. 2012]
 Art. 30
 Polizei- und Militärdirektion
 Die Polizei- und Militärdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der polizeilichen
@@ -416,8 +417,8 @@ Die Erziehungsdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet de
 [Fassung vom 14. 4. 2003]
 
 Art. 33 [Fassung vom 19. 4. 2004]
-Bau-, Verkehrs- und Energiedirektion
 
+Bau-, Verkehrs- und Energiedirektion
 Die Bau-, Verkehrs- und Energiedirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet des Bauund Liegenschaftswesens, der amtlichen Vermessung, des Strassen- und Wasserbaus, der
 Wassernutzung, des öffentlichen Verkehrs, der Energie, des Gewässerschutzes, des Abfalls, weiterer
 Umweltbereiche und der Umweltschutzkoordination.
@@ -475,10 +476,12 @@ Signau, Thun, Trachselwald, Wangen.
 3 Die Zugehörigkeit der Gemeinden zu einem Amtsbezirk wird in Anhang 1 umschrieben. [Fassung vom
 
 28. 3. 2006]
-4 Der Grosse Rat passt den Anhang an, wenn durch seinen Beschluss eine Gemeinde neu gebildet oder
+4 Der Regierungsrat nimmt die infolge der Bildung, der Aufhebung oder des Zusammenschlusses von
 
-aufgehoben wird.
-5 Der Regierungsrat passt den Anhang an, wenn er die Änderung eines Gemeindenamens genehmigt.
+Gemeinden nötigen Anpassungen im Anhang vor. Er passt den Anhang an, wenn er die Änderung eines
+
+Gemeindenamens genehmigt. [Fassung vom 23. 9. 2012]
+5 ... [Aufgehoben am 23. 9. 2012]
 
 Art. 39
 ... [Aufgehoben am 28. 3. 2006]
@@ -516,10 +519,11 @@ e
 Verwaltungsregion Oberland: Verwaltungskreise Thun, Obersimmental-Saanen, FrutigenNiedersimmental und Interlaken-Oberhasli.
 
 4 Die Zugehörigkeit der Gemeinden zu einem Verwaltungskreis wird in Anhang 2 umschrieben.
-5 Der Grosse Rat passt den Anhang an, wenn durch seinen Beschluss eine Gemeinde neu gebildet oder
+5 Der Regierungsrat nimmt die infolge der Bildung, der Aufhebung oder des Zusammenschlusses von
 
-aufgehoben wird.
-6 Der Regierungsrat passt den Anhang an, wenn er die Änderung eines Gemeindenamens genehmigt.
+Gemeinden nötigen Anpassungen im Anhang vor. Er passt den Anhang an, wenn er die Änderung eines
+Gemeindenamens genehmigt. [Fassung vom 23. 9. 2012]
+6 ... [Aufgehoben am 23. 9. 2012]
 
 Art. 39b [Eingefügt am 28. 3. 2006]
 Aufgaben der Verwaltungsregionen und -kreise
@@ -555,9 +559,9 @@ in Strafsachen die Sprache der oder des Angeschuldigten.
 IIa. Finanzkontrolle [Titel eingefügt am 1. 12. 1999]
 Art. 40a [Eingefügt am 1. 12. 1999]
 Die Finanzkontrolle ist ein selbstständiges Amt gemäss der besonderen Gesetzgebung über die
+
 Finanzkontrolle.
 III. Verschiedene Bestimmungen
-
 1. Vernehmlassungsverfahren und Rechtsetzung
 Art. 41
 Vernehmlassungsverfahren
@@ -645,11 +649,11 @@ die Geltungsdauer.
 
 Verfassungsrechts, interkantonaler Vereinbarungen und des Bundesrechts von kantonalen Gesetzen
 abweichen. Die für den Versuch ausser Kraft gesetzten Gesetzesbestimmungen sind in der Verordnung
+
 einzeln aufzuführen.
 4 Der Regierungsrat informiert und dokumentiert den Grossen Rat umgehend über den Erlass von
 
 Versuchsverordnungen.
-
 5 Der Grosse Rat kann auf Antrag des Regierungsrates eine Versuchsverordnung einmal um höchstens
 
 drei Jahre verlängern.
@@ -717,6 +721,7 @@ Grundsatz
 1 Die Direktionen stellen die Qualität der Verwaltungstätigkeit der ihnen unterstellten
 
 Organisationseinheiten sicher.
+
 2 Sie können Qualitätssicherungssysteme einrichten und in begründeten Fällen einzelne
 
 Organisationseinheiten oder Abläufe durch anerkannte Institutionen zertifizieren lassen.
@@ -791,9 +796,9 @@ Verordnungen und anderen Erlassen mit diesem Gesetz und seinen Ausführungsbesti
 Art. 52
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
+
 1. Gesetz vom 5. November 1992 über das öffentliche Dienstrecht [Aufgehoben durch
 Personalgesetz vom 16. 9. 2004; BSG 153.01] (Personalgesetz)
-
 2. Gesetz vom 7. Februar 1990 über die Stellenschaffung, -plafonierung und -bewirtschaftung [BSG
 153.02]
 
@@ -833,8 +838,8 @@ Der Staatsschreiber: Nuspliger
 RRB Nr. 3233 vom 29. November 1995:
 Inkraftsetzung auf den 1. Januar 1996. Artikel 53 Ziffer 15 OrG tritt erst auf den 1. Januar 1997 in Kraft.
 Anhang 1
-zu Artikel 38 Organisationsgesetz
-Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgende Gemeinden:
+zu Artikel 38
+Die in Artikel 38 umschriebenen Amtsbezirke umfassen folgende Gemeinden:
 
 1. Deutschsprachiger Amtsbezirk Aarberg mit Hauptort Aarberg:
 1. Einwohnergemeinde Aarberg,
@@ -844,7 +849,7 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 5. Einwohnergemeinde Kappelen,
 6. Einwohnergemeinde Lyss,
 7. Einwohnergemeinde Meikirch,
-8. Einwohnergemeinde Niederried bei Kallnach,
+8. ... [Aufgehoben am 7. 11. 2012]
 9. Einwohnergemeinde Radelfingen,
 10. Einwohnergemeinde Rapperswil (BE),
 11. Einwohnergemeinde Schüpfen,
@@ -987,7 +992,7 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 15. Einwohnergemeinde Mülchi,
 16. Einwohnergemeinde Münchenbuchsee,
 17. Einwohnergemeinde Münchringen,
-18. Einwohnergemeinde Ruppoldsried,
+18. ... [Aufgehoben am 7. 11. 2012]
 19. Einwohnergemeinde Schalunen,
 20. Einwohnergemeinde Scheunen,
 21. Einwohnergemeinde Urtenen-Schönbühl, [Fassung vom 12. 12. 2001]
@@ -1088,7 +1093,7 @@ Einwohnergemeinde Grosshöchstetten,
 25. Einwohnergemeinde Rubigen,
 26. Einwohnergemeinde Schlosswil,
 27. Einwohnergemeinde Tägertschi,
-28. Einwohnergemeinde Trimstein,
+28. ... [Aufgehoben am 7. 11. 2012]
 29. Einwohnergemeinde Walkringen,
 29a. Einwohnergemeinde Wichtrach, [Eingefügt am 26. 11. 2003]
 30. Einwohnergemeinde Worb,
@@ -1187,7 +1192,6 @@ und der Amtsgrenze Biel-Nidau.
 4. Einwohnergemeinde Innertkirchen, [Fassung vom 17. 2. 2003]
 5. Einwohnergemeinde Meiringen,
 6. Gemischte Gemeinde Schattenhalb.
-
 19. Deutschsprachiger Amtsbezirk Obersimmental mit Hauptort Blankenburg:
 1. Einwohnergemeinde Boltigen, [Fassung vom 5. 5. 2009]
 2. Einwohnergemeinde Lenk,
@@ -1300,6 +1304,7 @@ Einwohnergemeinde Kaufdorf,
 27. Einwohnergemeinde Zwieselberg.
 Dazu kommt das Gebiet des Thunersees zwischen den Grenzen der anliegenden
 Gemeinden.
+
 25. Deutschsprachiger Amtsbezirk Trachselwald mit Hauptort Trachselwald:
 1. Einwohnergemeinde Affoltern im Emmental,
 2. Einwohnergemeinde Dürrenroth,
@@ -1339,6 +1344,7 @@ Gemeinden.
 24. ... [Aufgehoben am 29. 4. 2008]
 25. Einwohnergemeinde Wiedlisbach,
 26. Gemischte Gemeinde Wolfisberg.
+
 Anhang 2 [Eingefügt am 28. 3. 2006]
 zu Artikel 39a Organisationsgesetz
 Die in Artikel 39a umschriebenen Verwaltungsregionen und Verwaltungskreise umfassen folgende
@@ -1353,8 +1359,8 @@ Verwaltungskreis Berner Jura
 6. Einwohnergemeinde Corgémont,
 7. Einwohnergemeinde Cormoret,
 8. Einwohnergemeinde Cortébert,
-9. Einwohnergemeinde Court,
 
+9. Einwohnergemeinde Court,
 10. Einwohnergemeinde Courtelary,
 11. Gemischte Gemeinde Crémines,
 12. Gemischte Gemeinde Diesse,
@@ -1450,11 +1456,11 @@ b) Verwaltungskreis Seeland [Fassung vom 11. 6. 2009]
 27. Einwohnergemeinde Meienried,
 28. Einwohnergemeinde Merzligen,
 29. Einwohnergemeinde Müntschemier,
-30. Einwohnergemeinde Niederried bei Kallnach,
+30. ... [Aufgehoben am 7. 11. 2012]
 31. Einwohnergemeinde Oberwil bei Büren,
 32. Einwohnergemeinde Radelfingen,
 33. Einwohnergemeinde Rapperswil (BE),
-34. Einwohnergemeinde Ruppoldsried,
+34. ... [Aufgehoben am 7. 11. 2012]
 35. Einwohnergemeinde Rüti bei Büren,
 36. Einwohnergemeinde Schüpfen,
 37. Einwohnergemeinde Seedorf (BE),
@@ -1472,8 +1478,8 @@ b) Verwaltungskreis Seeland [Fassung vom 11. 6. 2009]
 a) Verwaltungskreis Oberaargau
 1. Einwohnergemeinde Aarwangen,
 2. Einwohnergemeinde Attiswil,
-3. Einwohnergemeinde Auswil,
 
+3. Einwohnergemeinde Auswil,
 4. Einwohnergemeinde Bannwil,
 5. Einwohnergemeinde Berken,
 6. Einwohnergemeinde Bettenhausen,
@@ -1515,8 +1521,8 @@ a) Verwaltungskreis Oberaargau
 42. Einwohnergemeinde Thörigen,
 43. Einwohnergemeinde Thunstetten,
 44. ... [Aufgehoben am 13. 10. 2009]
-45. Einwohnergemeinde Ursenbach,
 
+45. Einwohnergemeinde Ursenbach,
 46. Einwohnergemeinde Walliswil bei Niederbipp,
 47. Einwohnergemeinde Walliswil bei Wangen,
 48. Einwohnergemeinde Walterswil (BE),
@@ -1670,8 +1676,8 @@ Einwohnergemeinde Bern,
 66. Einwohnergemeinde Niederhünigen,
 67. Einwohnergemeinde Niedermuhlern,
 68. Einwohnergemeinde Noflen,
-
 69. Einwohnergemeinde Oberbalm,
+
 70. Einwohnergemeinde Oberdiessbach,
 71. Einwohnergemeinde Oberhünigen,
 72. Einwohnergemeinde Oberthal,
@@ -1689,7 +1695,7 @@ Einwohnergemeinde Bern,
 84. Einwohnergemeinde Stettlen,
 85. Einwohnergemeinde Tägertschi,
 86. Einwohnergemeinde Toffen,
-87. Einwohnergemeinde Trimstein,
+87. ... [Aufgehoben am 7. 11. 2012]
 88. Einwohnergemeinde Urtenen-Schönbühl,
 89. Einwohnergemeinde Vechigen,
 90. Einwohnergemeinde Schwarzenburg, [Fassung vom 19. 10. 2010]
@@ -1809,8 +1815,8 @@ BAG 95–116, in Kraft am 1. 1. 1996
 Änderungen
 19.2.1997 V
 BAG 97–27, in Kraft am 1. 7. 1996
-
 1.12.1999 G
+
 über die Finanzkontrolle, BAG 00–29 (Art. 30), in Kraft am 1. 1. 2001
 30.1.2001 GRB
 BAG 01–54, in Kraft am 1. 10. 2001
@@ -1861,8 +1867,8 @@ BAG 07–139, in Kraft am 1. 1. 2008 bzw. 1. 1. 2009
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 29.4.2008 GRB
 BAG 08–59, in Kraft am 1. 1. 2009
-
 5.8.2008 GRB
+
 BAG 08–104, in Kraft am 1. 1. 2010
 5.8.2008 GRB
 BAG 08–105, in Kraft am 1. 1. 2009
@@ -1891,3 +1897,9 @@ BAG 10–111, in Kraft am 1. 1. 2011
 BAG 10–112, in Kraft am 1. 1. 2011
 14.12.2011 G
 BAG 12–7, in Kraft am 1. 1. 2012
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
+23.9.2012 G
+Gemeindegesetz, BAG 12–83 (II.), in Kraft am 1. 1. 2013
+7.11.2012 G
+BAG 12–103, in Kraft am 1. 1. 2013
