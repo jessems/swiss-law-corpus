@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/821"
 title: "Verordnung vom 23. November 2011 über die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten"
 lang: "de"
-version: "2012-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20120201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-821-20120201-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-821-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Industrieschutzelemente und
 die beweglichen Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
-vom 23. November 2011 (Stand am 1. Februar 2012)
+vom 23. November 2011 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 und 10 des Bundesgesetzes vom 13. Dezember 19741
@@ -40,8 +40,8 @@ Festlegung der beweglichen Teilbeträge
 1 Die
 
 beweglichen Teilbeträge werden vom Eidgenössischen Finanzdepartement
-(EFD) im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement
-(EVD) festgelegt.
+(EFD) im Einvernehmen mit dem Eidgenössische Departement für Wirtschaft,
+Bildung und Forschung (WBF)2 festgelegt.
 
 2 Sie werden jährlich überprüft und bei Bedarf neu festgelegt, es sei denn, wesent-
 
@@ -55,14 +55,15 @@ Einfuhren aus EU-Mitgliedstaaten
 1 Für präferenzberechtigte Einfuhren aus EU-Mitgliedstaaten wird der bewegliche
 
 Teilbetrag nach den Bestimmungen in der Tabelle IV des Protokolls Nr. 2 vom
-22. Juli 19722 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse berechnet.
-2 Das EFD kann im Einvernehmen mit dem EVD aufgrund des Unterschieds zwi-
+22. Juli 19723 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse berechnet.
 
-schen den inländischen Preisen und den EU-Marktpreisen oder aufgrund einer
-Änderung der Zollansätze der entsprechenden Grundstoffe die beweglichen TeilAS 2011 5927
+AS 2011 5927
 1
 SR 632.111.72
 2
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+3
 SR 0.632.401.2
 
 1
@@ -71,7 +72,10 @@ SR 0.632.401.2
 
 Schweizerischer Zolltarif
 
-beträge vorübergehend anpassen; dabei dürfen die Grundbeträge nach Tabelle IV
+2 Das EFD kann im Einvernehmen mit dem WBF aufgrund des Unterschieds zwi-
+
+schen den inländischen Preisen und den EU-Marktpreisen oder aufgrund einer
+Änderung der Zollansätze der entsprechenden Grundstoffe die beweglichen Teilbeträge vorübergehend anpassen; dabei dürfen die Grundbeträge nach Tabelle IV
 des Protokolls Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse nicht überschritten werden.
 Art. 5
 
@@ -97,7 +101,7 @@ Einfuhr angewandten Zollansätze für die entsprechenden Grundstoffe nicht über
 höhere bewegliche Teilbeträge.
 3 Das
 
-EVD erhebt die repräsentativen Grundstoffpreise für die Berechnung der
+WBF erhebt die repräsentativen Grundstoffpreise für die Berechnung der
 beweglichen Teilbeträge.
 
 4 Für die Berechnung des Weltmarktpreises von Weichweizenmehl ist der Welt-
@@ -117,23 +121,30 @@ Art. 7
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. Dezember 20043 über die Industrieschutzelemente und die
+Die Verordnung vom 22. Dezember 20044 über die Industrieschutzelemente und die
 beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten wird aufgehoben.
-Art. 8
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Februar 2012 in Kraft.
-3
+4
 
 2
 
 [AS 2005 523, 2006 2861, 2010 3543]
 
-632.111.722
-
 Industrieschutzelemente und beweglichen Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
+
+Art. 8
+
+632.111.722
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Februar 2012 in Kraft.
+
+3
+
+632.111.722
+
+Schweizerischer Zolltarif
 
 Anhang
 (Art. 2 und 5 Abs. 1)
@@ -170,6 +181,8 @@ brutto
 1704.9020
 1704.9031
 1704.9032
+
+4
 
 10.—
 10.—
@@ -306,10 +319,6 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 40
 10
 
-3
-
-632.111.722
-
 Fr. je
 100 kg
 brutto
@@ -346,9 +355,6 @@ brutto
 1806.3121
 1806.3129
 1806.3211
-1806.3212
-
-4
 
 53.—
 53.—
@@ -382,193 +388,6 @@ brutto
 10.—
 10.—
 10.—
-10.—
-
-Pflanzenfett
-
-Frischkartoffeln
-
-Eier
-
-Kristallzucker
-
-Butter
-
-Magermilchpulver
-
-Vollmilchpulver
-
-Weichweizenmehl
-
-Mais
-
-Gerste
-
-Roggen
-
-Hartweizen
-
-Weichweizen
-
-Industrieschutzelement
-
-Nummer
-des schweizerischen
-Zolltarifs
-
-Schweizerischer Zolltarif
-
-Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
-
-24
-56
-72
-61
-61
-
-80
-60
-37
-46
-45
-80
-60
-40
-90
-60
-
-11
-
-105
-85
-45
-70
-25
-70
-28
-20
-11
-
-6
-6
-6
-
-12
-6
-
-28
-17
-
-8
-8
-8
-
-2
-8
-
-15
-30
-10
-55
-10
-50
-50
-55
-55
-55
-45
-45
-45
-45
-45
-55
-40
-45
-45
-55
-50
-50
-
-10
-
-20
-8
-20
-8
-30
-10
-5
-15
-
-Fr. je
-100 kg
-brutto
-
-1806.3213
-1806.3290
-1806.9031
-1806.9032
-1806.9033
-1806.9049
-1806.9051
-1806.9052
-1806.9053
-1806.9069
-1901.1011
-1901.1014
-1901.1015
-1901.1016
-1901.1019
-1901.1021
-1901.1022
-1901.2011
-1901.2012
-1901.2018
-1901.2019
-1901.2081
-1901.2082
-1901.2084
-1901.2085
-1901.2089
-1901.2091
-1901.2092
-1901.2094
-1901.2095
-1901.2096
-1901.2098
-
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-20.—
-20.—
-5.—
-5.—
-5.—
-5.—
-10.—
-10.—
-10.—
-10.—
-10.—
-20.—
-20.—
-20.—
-20.—
-20.—
-20.—
 
 Pflanzenfett
 
@@ -609,6 +428,199 @@ von Erzeugnissen aus Landwirtschaftsprodukten
 
 Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 
+24
+56
+72
+61
+61
+
+80
+60
+37
+46
+45
+80
+60
+40
+90
+60
+
+11
+
+105
+85
+45
+70
+25
+70
+28
+20
+11
+
+6
+6
+6
+
+12
+6
+
+28
+
+8
+8
+8
+
+2
+8
+
+15
+30
+10
+55
+10
+50
+50
+55
+55
+55
+45
+45
+45
+45
+45
+55
+40
+45
+45
+55
+50
+
+10
+
+20
+8
+20
+8
+30
+10
+5
+15
+
+5
+
+632.111.722
+
+Fr. je
+100 kg
+brutto
+
+1806.3212
+1806.3213
+1806.3290
+1806.9031
+1806.9032
+1806.9033
+1806.9049
+1806.9051
+1806.9052
+1806.9053
+1806.9069
+1901.1011
+1901.1014
+1901.1015
+1901.1016
+1901.1019
+1901.1021
+1901.1022
+1901.2011
+1901.2012
+1901.2018
+1901.2019
+1901.2081
+1901.2082
+1901.2084
+1901.2085
+1901.2089
+1901.2091
+1901.2092
+1901.2094
+1901.2095
+1901.2096
+1901.2098
+
+6
+
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+20.—
+20.—
+5.—
+5.—
+5.—
+5.—
+10.—
+10.—
+10.—
+10.—
+10.—
+20.—
+20.—
+20.—
+20.—
+20.—
+20.—
+
+Pflanzenfett
+
+Frischkartoffeln
+
+Eier
+
+Kristallzucker
+
+Butter
+
+Magermilchpulver
+
+Vollmilchpulver
+
+Weichweizenmehl
+
+Mais
+
+Gerste
+
+Roggen
+
+Hartweizen
+
+Weichweizen
+
+Industrieschutzelement
+
+Nummer
+des schweizerischen
+Zolltarifs
+
+Schweizerischer Zolltarif
+
+Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
+
+17
 9
 6
 6
@@ -647,6 +659,7 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 10
 4
 
+50
 55
 55
 45
@@ -738,10 +751,6 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 10
 10
 
-5
-
-632.111.722
-
 Fr. je
 100 kg
 brutto
@@ -778,9 +787,6 @@ brutto
 1902.1110
 1902.1190
 1902.1910
-1902.1990
-
-6
 
 5.—
 5.—
@@ -814,13 +820,10 @@ brutto
 3.—
 3.—
 3.—
-3.—
 
 Pflanzenfett
 
 Frischkartoffeln
-
-Eier
 
 Kristallzucker
 
@@ -848,7 +851,12 @@ Nummer
 des schweizerischen
 Zolltarifs
 
-Schweizerischer Zolltarif
+Eier
+
+632.111.722
+
+Industrieschutzelemente und beweglichen Teilbeträge bei der Einfuhr
+von Erzeugnissen aus Landwirtschaftsprodukten
 
 Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 
@@ -915,7 +923,6 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 145
 30 115
 160
-30 130
 
 5
 15
@@ -968,10 +975,15 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 
 30
 
+7
+
+632.111.722
+
 Fr. je
 100 kg
 brutto
 
+1902.1990
 1902.2000
 1902.3000
 1902.4011
@@ -1005,6 +1017,9 @@ brutto
 1905.4029
 1905.9025
 
+8
+
+3.—
 44.—
 44.—
 3.—
@@ -1042,6 +1057,8 @@ Pflanzenfett
 
 Frischkartoffeln
 
+Eier
+
 Kristallzucker
 
 Butter
@@ -1068,15 +1085,11 @@ Nummer
 des schweizerischen
 Zolltarifs
 
-Eier
-
-632.111.722
-
-Industrieschutzelemente und beweglichen Teilbeträge bei der Einfuhr
-von Erzeugnissen aus Landwirtschaftsprodukten
+Schweizerischer Zolltarif
 
 Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 
+30 130
 60
 60
 160
@@ -1179,10 +1192,6 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 5
 15
 
-7
-
-632.111.722
-
 Fr. je
 100 kg
 brutto
@@ -1219,9 +1228,6 @@ brutto
 2008.9998
 2101.1211
 2101.1291
-2101.1299
-
-8
 
 1.—
 15.—
@@ -1255,13 +1261,10 @@ brutto
 10.—
 44.—
 44.—
-44.—
 
 Pflanzenfett
 
 Frischkartoffeln
-
-Eier
 
 Kristallzucker
 
@@ -1289,7 +1292,12 @@ Nummer
 des schweizerischen
 Zolltarifs
 
-Schweizerischer Zolltarif
+Eier
+
+632.111.722
+
+Industrieschutzelemente und beweglichen Teilbeträge bei der Einfuhr
+von Erzeugnissen aus Landwirtschaftsprodukten
 
 Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 
@@ -1374,36 +1382,22 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 100
 20
 10
-6
 
 45
 35
-5
 
 15
 10
-10
 
-Kristallzucker
+9
 
-Butter
+632.111.722
 
-Magermilchpulver
+Fr. je
+100 kg
+brutto
 
-Vollmilchpulver
-
-Weichweizenmehl
-
-Mais
-
-Gerste
-
-Roggen
-
-Hartweizen
-
-Pflanzenfett
-
+2101.1299 44.—
 2101.2011 44.—
 2101.2091 44.—
 2101.2099 44.—
@@ -1438,11 +1432,31 @@ Pflanzenfett
 2106.9074 44.—
 2106.9075 44.—
 
+10
+
+Pflanzenfett
+
 Frischkartoffeln
 
-Fr. je
-100 kg
-brutto
+Eier
+
+Kristallzucker
+
+Butter
+
+Magermilchpulver
+
+Vollmilchpulver
+
+Weichweizenmehl
+
+Mais
+
+Gerste
+
+Roggen
+
+Hartweizen
 
 Weichweizen
 
@@ -1452,30 +1466,27 @@ Nummer
 des schweizerischen
 Zolltarifs
 
-Eier
-
-632.111.722
-
-Industrieschutzelemente und beweglichen Teilbeträge bei der Einfuhr
-von Erzeugnissen aus Landwirtschaftsprodukten
-
-40
-
-3
+Schweizerischer Zolltarif
 
 Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 
+6
 20
 10
 6
 
+5
 55
 35
 5
 
+10
+
 5
 
 10
+
+40
 
 12
 
@@ -1504,6 +1515,8 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 75
 55
 45
+
+3
 
 13
 7
@@ -1568,10 +1581,6 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 18
 10
 
-9
-
-632.111.722
-
 Fr. je
 100 kg
 brutto
@@ -1586,8 +1595,6 @@ brutto
 3501.9019
 3501.9099
 
-10
-
 44.—
 44.—
 44.—
@@ -1601,8 +1608,6 @@ brutto
 Pflanzenfett
 
 Frischkartoffeln
-
-Eier
 
 Kristallzucker
 
@@ -1630,7 +1635,12 @@ Nummer
 des schweizerischen
 Zolltarifs
 
-Schweizerischer Zolltarif
+Eier
+
+632.111.722
+
+Industrieschutzelemente und beweglichen Teilbeträge bei der Einfuhr
+von Erzeugnissen aus Landwirtschaftsprodukten
 
 Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 
@@ -1651,3 +1661,11 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 301
 301
 301
+
+11
+
+632.111.722
+
+12
+
+Schweizerischer Zolltarif

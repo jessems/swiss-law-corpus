@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/821"
 title: "Ordinanza del 23 novembre 2011 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati"
 lang: "it"
-version: "2012-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20120201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-821-20120201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-821-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente gli elementi di protezione industriale
 e gli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
-del 23 novembre 2011 (Stato 1° febbraio 2012)
+del 23 novembre 2011 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 e 10 della legge federale del 13 dicembre 19741 su l’importazione
@@ -37,9 +37,12 @@ Art. 3
 
 Determinazione degli elementi mobili
 
-1 D’intesa con il Dipartimento federale dell’economia (DFE), il Dipartimento fede-
+1 D’intesa
 
-rale delle finanze (DFF) stabilisce l’importo degli elementi mobili.
+con il Dipartimento federale dell’economia, della formazione e della
+ricerca (DEFR)2, il Dipartimento federale delle finanze (DFF) stabilisce l’importo
+degli elementi mobili.
+
 2 L’importo degli elementi mobili è esaminato ogni anno e all’occorrenza ridefinito,
 
 salvo che variazioni di prezzo importanti o una modifica delle aliquote di dazio dei
@@ -52,25 +55,29 @@ preferenziale da Paesi membri dell’UE
 1 Per le importazioni in regime preferenziale da Paesi membri dell’UE, l’elemento
 
 mobile è calcolato secondo le disposizioni contenute nella tabella IV del Protocollo
-n. 2 del 22 luglio 19722 riguardante taluni prodotti agricoli trasformati.
-2 Il DFF, d’intesa con il DFE, può adattare temporaneamente gli elementi mobili, in
+n. 2 del 22 luglio 19723 riguardante taluni prodotti agricoli trasformati.
 
-base alla differenza tra i prezzi nazionali e i prezzi del mercato UE o a una modifica
-delle aliquote di dazio dei rispettivi prodotti di base. Gli importi di base secondo la
-tabella IV del Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli
-trasformati non devono essere superati.
 RU 2011 5927
 1
 RS 632.111.72
 2
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+3
 RS 0.632.401.2
 
 1
 
 632.111.722
-Art. 5
 
 Tariffa doganale svizzera
+
+2 Il DFF, d’intesa con il DEFR, può adattare temporaneamente gli elementi mobili,
+
+in base alla differenza tra i prezzi nazionali e i prezzi del mercato UE o a una modifica delle aliquote di dazio dei rispettivi prodotti di base. Gli importi di base secondo
+la tabella IV del Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati non devono essere superati.
+Art. 5
 
 Calcolo degli elementi mobili per importazioni in regime
 preferenziale da Paesi non membri dell’UE
@@ -90,7 +97,7 @@ alle quantità medie dei prodotti di base contenute nel prodotto trasformato
 2 La differenza tra i prezzi nazionali e i prezzi del mercato mondiale, determinante
 
 per il calcolo degli elementi mobili, non deve superare le aliquote di dazio applicabili all’importazione dei rispettivi prodotti di base, salvo che gli interessi dell’economia svizzera esigano elementi mobili più elevati.
-3 Il DFE rileva i prezzi rappresentativi dei prodotti di base per calcolare l’importo
+3 Il DEFR rileva i prezzi rappresentativi dei prodotti di base per calcolare l’importo
 degli elementi mobili.
 4 Per calcolare il prezzo della farina di grano tenero sul mercato mondiale è determi-
 
@@ -112,14 +119,14 @@ Art. 7
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 22 dicembre 20043 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all’importazione di prodotti agricoli trasformati è abrogata.
+L’ordinanza del 22 dicembre 20044 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all’importazione di prodotti agricoli trasformati è abrogata.
 Art. 8
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2012.
 
-3
+4
 
 2
 
