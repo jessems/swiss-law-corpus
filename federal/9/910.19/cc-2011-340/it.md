@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/340"
 title: "Ordinanza del 25 maggio 2011 concernente l'impiego delle designazioni «montagna» e «alpe» per i prodotti agricoli e le derrate alimentari da essi ottenute (Ordinanza sulle designazioni «montagna» e «alpe», ODMA)"
 short: "ODMA"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-340-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-340-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’impiego delle designazioni «montagna» e
 «alpe» per i prodotti agricoli e le derrate alimentari
 da essi ottenute
 (Ordinanza sulle designazioni «montagna» e «alpe», ODMA)
-del 25 maggio 2011 (Stato 1° gennaio 2012)
+del 25 maggio 2011 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 capoverso 1 lettera c e 177 capoverso 1 della legge
@@ -197,16 +197,18 @@ vengono dalla regione d’estivazione o dalla regione di montagna.
 2 Deve essere indicato il nome o il codice dell’ente di certificazione responsabile
 
 dell’azienda che procede al preimballaggio o all’etichettatura.
-3 Il Dipartimento federale dell’economia può definire contrassegni ufficiali giusta
 
-l’articolo 14 capoverso 4 della legge del 29 aprile 1998 sull’agricoltura per la desi3
+3
 
 910.19
 
 Agricoltura
 
-gnazione di prodotti che adempiono le disposizioni della presente ordinanza.
-L’utilizzo di tale contrassegno è facoltativo.
+3 Il
+
+Dipartimento federale dell’economia, della formazione e della ricerca5 può
+definire contrassegni ufficiali giusta l’articolo 14 capoverso 4 della legge del 29
+aprile 1998 sull’agricoltura per la designazione di prodotti che adempiono le disposizioni della presente ordinanza. L’utilizzo di tale contrassegno è facoltativo.
 
 Sezione 4: Certificazione e controllo
 Art. 10
@@ -231,7 +233,7 @@ Art. 11
 
 Enti di certificazione
 
-Conformemente all’ordinanza del 17 giugno 19965 sull’accreditamento e sulla
+Conformemente all’ordinanza del 17 giugno 19966 sull’accreditamento e sulla
 designazione, in vista delle attività secondo la presente ordinanza gli enti di certificazione devono essere:
 a.
 
@@ -258,22 +260,27 @@ ente di ispezione incaricato dallo stesso ente di certificazione.
 controllo del rispetto delle esigenze della presente ordinanza deve essere effettuato
 almeno una volta ogni quattro anni da un ente di certificazione incaricato
 dall’azienda oppure da un ente di ispezione incaricato dallo stesso ente di certificazione. Le aziende d’estivazione possono unirsi dal profilo organizzativo.
-3 L’ente di certificazione garantisce che il rispetto delle esigenze della presente
-
-ordinanza venga controllato almeno una volta ogni quattro anni nelle aziende di cui
-all’articolo 10 capoverso 2 lettera a e almeno una volta ogni dodici anni nelle
-aziende d’estivazione.
 
 5
 
+6
+
 4
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 RS 946.512
 
 O sulle designazioni «montagna» e «alpe»
 
 910.19
 
+3 L’ente di certificazione garantisce che il rispetto delle esigenze della presente
+
+ordinanza venga controllato almeno una volta ogni quattro anni nelle aziende di cui
+all’articolo 10 capoverso 2 lettera a e almeno una volta ogni dodici anni nelle
+aziende d’estivazione.
 4 Nel quadro della certificazione dei prodotti nelle aziende lungo l’intera filiera del
 
 valore aggiunto, il controllo del rispetto delle esigenze della presente ordinanza deve
@@ -325,26 +332,24 @@ Art. 15
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’8 novembre 20066 sulle designazioni «montagna» e «alpe» è abrogata.
-Art. 16
+L’ordinanza dell’8 novembre 20067 sulle designazioni «montagna» e «alpe» è abrogata.
 
-Disposizioni transitorie
-
-1 I prodotti contenenti la designazione «montagna» o «alpe» possono recare desi-
-
-gnazioni in virtù dell’articolo 6 dell’ordinanza dell’8 novembre 20067 sulle designazioni «montagna» e «alpe» fino al 31 dicembre 2013.
-6
 7
 
-[RU 2006 4833, 2008 5835]
 [RU 2006 4833, 2008 5835]
 
 5
 
 910.19
+Art. 16
 
 Agricoltura
 
+Disposizioni transitorie
+
+1 I prodotti contenenti la designazione «montagna» o «alpe» possono recare desi-
+
+gnazioni in virtù dell’articolo 6 dell’ordinanza dell’8 novembre 20068 sulle designazioni «montagna» e «alpe» fino al 31 dicembre 2013.
 2 Le scorte esistenti il 1° gennaio 2014, designate secondo il capoverso 1, possono
 
 essere consegnate fino al 31 dicembre 2014.
@@ -373,4 +378,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
+8
+
 6
+
+[RU 2006 4833, 2008 5835]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/340"
 title: "Ordonnance du 25 mai 2011 sur l'utilisation des dénominations «montagne» et «alpage» pour les produits agricoles et les denrées alimentaires qui en sont issues (Ordonnance sur les dénominations «montagne» et «alpage», ODMA)"
 short: "ODMA"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-340-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-340-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’utilisation des dénominations «montagne» et «alpage»
 pour les produits agricoles et les denrées alimentaires
 qui en sont issues
 (Ordonnance sur les dénominations «montagne» et «alpage», ODMA)
-du 25 mai 2011 (Etat le 1er janvier 2012)
+du 25 mai 2011 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 14, al. 1, let. c, et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture1,
@@ -211,11 +211,10 @@ pour l’exploitation, qui effectue le préemballage ou l’étiquetage, doit ê
 
 Agriculture
 
-3 Le Département fédéral de l’économie peut définir des signes officiels au sens de
+3 Le Département fédéral de l’économie, de la formation et de la recherche5 peut
 
-l’art. 14, al. 4, de la loi du 29 avril 1998 sur l’agriculture pour l’étiquetage des
-produits qui satisfont aux dispositions de la présente ordonnance. L’utilisation de ces
-signes est facultative.
+définir des signes officiels au sens de l’art. 14, al. 4, de la loi du 29 avril 1998 sur
+l’agriculture pour l’étiquetage des produits qui satisfont aux dispositions de la présente ordonnance. L’utilisation de ces signes est facultative.
 
 Section 4
 
@@ -246,7 +245,7 @@ Art. 11
 
 Organismes de certification
 
-Conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation5,
+Conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation6,
 les organismes de certification doivent, en vue des activités relevant de la présente
 ordonnance:
 a.
@@ -276,18 +275,21 @@ certification.
 ordonnance, le contrôle du respect des exigences de la présente ordonnance doit être
 effectué au minimum une fois tous les quatre ans par un organisme de certification
 désigné par l’exploitation ou un service d’inspection mandaté par cet organisme de
-certification. Les exploitations d’estivage peuvent se regrouper du point de vue
-organisationnel.
 5
+6
 
 4
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 946.512
 
 Dénominations «montagne» et «alpage»
 
 910.19
 
+certification. Les exploitations d’estivage peuvent se regrouper du point de vue
+organisationnel.
 3 L’organisme de certification s’assure que le respect des exigences de la présente
 
 ordonnance est contrôlé au moins une fois tous les quatre ans dans les exploitations
@@ -346,10 +348,10 @@ Art. 15
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 8 novembre 2006 sur les désignations «montagne» et «alpage»6 est
+L’ordonnance du 8 novembre 2006 sur les désignations «montagne» et «alpage»7 est
 abrogée.
 
-6
+7
 
 [RO 2006 4833, 2008 5835]
 
@@ -365,7 +367,7 @@ Dispositions transitoires
 1 Les produits comprenant la dénomination «montagne» ou «alpage» peuvent être
 
 étiquetés selon l’ordonnance du 8 novembre 2006 sur les désignations «montagne»
-et «alpage»7 jusqu’au 31 décembre 2013.
+et «alpage»8 jusqu’au 31 décembre 2013.
 2 Les stocks de produits étiquetés selon l’al. 1, existants le 1er janvier 2014, peuvent
 
 être remis jusqu’au 31 décembre 2014.
@@ -396,7 +398,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur 1er janvier 2012.
 
-7
+8
 
 6
 

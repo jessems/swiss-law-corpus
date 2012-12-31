@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/340"
 title: "Verordnung vom 25. Mai 2011 über die Verwendung der Bezeichnungen «Berg» und «Alp» für landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel (Berg- und Alp-Verordnung, BAlV)"
 short: "BAlV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-340-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-340-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 «Berg» und «Alp» für landwirtschaftliche Erzeugnisse
 und daraus hergestellte Lebensmittel
 (Berg- und Alp-Verordnung, BAlV)
-vom 25. Mai 2011 (Stand am 1. Januar 2012)
+vom 25. Mai 2011 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 Absatz 1 Buchstabe c und 177 Absatz 1
@@ -197,10 +197,11 @@ zuständig ist, der die Vorverpackung oder die Etikettierung vornimmt, muss ange
 
 Landwirtschaft
 
-3 Das
+3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung5 kann
 
-Eidgenössische Volkswirtschaftsdepartement kann offizielle Zeichen nach
-Artikel 14 Absatz 4 des Landwirtschaftsgesetzes vom 29. April 1998 für die Kennzeichnung von Erzeugnissen, die den Bestimmungen dieser Verordnung entsprechen, festlegen. Die Verwendung dieser Zeichen ist freiwillig.
+offizielle Zeichen nach Artikel 14 Absatz 4 des Landwirtschaftsgesetzes vom 29.
+April 1998 für die Kennzeichnung von Erzeugnissen, die den Bestimmungen dieser
+Verordnung entsprechen, festlegen. Die Verwendung dieser Zeichen ist freiwillig.
 
 4. Abschnitt: Zertifizierung und Kontrolle
 Art. 10
@@ -230,7 +231,7 @@ Art. 11
 
 Zertifizierungsstellen
 
-Die Zertifizierungsstellen müssen nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19965 für ihre Tätigkeit nach dieser Verordnung:
+Die Zertifizierungsstellen müssen nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19966 für ihre Tätigkeit nach dieser Verordnung:
 a.
 
 in der Schweiz akkreditiert sein;
@@ -258,19 +259,22 @@ Inspektionsstelle zu kontrollieren.
 
 die Einhaltung der Anforderungen dieser Verordnung mindestens einmal alle vier
 Jahre durch eine vom Betrieb beauftragte Zertifizierungsstelle oder eine von dieser
-beauftragten Inspektionsstelle zu kontrollieren. Sömmerungsbetriebe können sich
-organisatorisch zusammenschliessen.
-
 5
+
+6
 
 4
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 SR 946.512
 
 Berg- und Alp-Verordnung
 
 910.19
 
+beauftragten Inspektionsstelle zu kontrollieren. Sömmerungsbetriebe können sich
+organisatorisch zusammenschliessen.
 3 Die
 
 Zertifizierungsstelle stellt sicher, dass die Einhaltung der Anforderungen
@@ -327,15 +331,16 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Berg- und Alp-Verordnung vom 8. November 20066 wird aufgehoben.
+Die Berg- und Alp-Verordnung vom 8. November 20067 wird aufgehoben.
 
-6
+7
 
 [AS 2006 4833, 2008 5835]
 
 5
 
 910.19
+
 Art. 16
 
 Landwirtschaft
@@ -344,7 +349,7 @@ Landwirtschaft
 
 1 Erzeugnisse, die die Bezeichnung «Berg» oder «Alp» enthalten, dürfen bis zum
 
-31. Dezember 2013 nach Artikel 6 der Berg- und Alp-Verordnung vom 8. November 20067 gekennzeichnet werden.
+31. Dezember 2013 nach Artikel 6 der Berg- und Alp-Verordnung vom 8. November 20068 gekennzeichnet werden.
 2 Am 1. Januar 2014 vorhandene Bestände, die nach Absatz 1 gekennzeichnet sind,
 
 dürfen noch bis zum 31. Dezember 2014 abgegeben werden.
@@ -375,7 +380,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-7
+8
 
 6
 
