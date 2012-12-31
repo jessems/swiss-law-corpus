@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2012-11-01"
-source: "https://zh.odat.ch/cc/172.11-078.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/172.11-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -492,7 +492,8 @@ Die Staatskanzlei nimmt insbesondere folgende Aufgaben wahr:
 - d. Unterstützung des Regierungsrates bei dessen Repräsentationsaufgaben, insbesondere Organisation von Anlässen,
 - e. Postdienst und Weibeldienst,
 - f. Beglaubigungen,
-- g. weitere Aufgaben gemäss dieser Verordnung.
+- g. [^6] Entgegennahme von Betreibungsurkunden, insbesondere Zahlungsbefehlen, und Erhebung des Rechtsvorschlags,
+- h. weitere Aufgaben gemäss dieser Verordnung.
 
 ###### § 54 Ausserordentliche Stellvertretung
 
@@ -694,7 +695,7 @@ Das Generalsekretariat führt eine Geschäftskontrolle über die Direktionsgesch
 
 ###### § 76 Kantonales IT-Team
 
-Das Kantonale IT-Team (KITT) setzt sich aus je einer Vertretung der Direktionen und der Staatskanzlei zusammen. Es erfüllt die Aufgaben gemäss Verordnung über die direktionsübergreifende Informatik vom 14. Dezember 2005[^6].
+Das Kantonale IT-Team (KITT) setzt sich aus je einer Vertretung der Direktionen und der Staatskanzlei zusammen. Es erfüllt die Aufgaben gemäss Verordnung über die direktionsübergreifende Informatik vom 14. Dezember 2005[^7].
 
 # 4. Teil: Schlussbestimmung
 
@@ -706,7 +707,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 (§ 58)
 
-## A. Direktion der Justiz und des Innern[^7][^8][^9][^10]
+## A. Direktion der Justiz und des Innern[^8][^9][^10][^11]
 
 - 1. Justizvollzug einschliesslich Begnadigungen
 - 2. Strafverfolgung Erwachsene einschliesslich Rechtshilfe und Auslieferungen
@@ -733,7 +734,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 23. Rechtsetzungstechnik
 - 24. Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
-## B. Sicherheitsdirektion[^7][^8][^11]
+## B. Sicherheitsdirektion[^8][^9][^12]
 
 - 1. Polizei (Kriminal-, Sicherheits-, Verkehrs-, Regional-, Flughafenpolizei)
 - 2. Sozialwesen
@@ -765,7 +766,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 11. Zentrale Beschaffung von Drucksachen und Material
 - 12. Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-## D. Volkswirtschaftsdirektion[^12]
+## D. Volkswirtschaftsdirektion[^13]
 
 - 1. Politische und strategische Steuerung Verkehr, einschliesslich Bewirtschaftung Verkehrsfonds und Strassenfonds (ohne Liegenschaften)
 - 2. Öffentlicher Verkehr
@@ -814,11 +815,11 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 ## G. Baudirektion
 
-- 1. [^12] Strasseninfrastruktur (Projektierung und Realisierung; Werterhaltung; Betrieb und Unterhalt)
-- 2. [^7] Öffentlicher Grund einschliesslich Bewilligungen und Konzessionen, ausgenommen strategische Vorentscheide im Bereich der Strassen
+- 1. [^13] Strasseninfrastruktur (Projektierung und Realisierung; Werterhaltung; Betrieb und Unterhalt)
+- 2. [^8] Öffentlicher Grund einschliesslich Bewilligungen und Konzessionen, ausgenommen strategische Vorentscheide im Bereich der Strassen
 - 3. Planung, Bau und Unterhalt von Hochbauten und technischen Anlagen, Planung und Steuerung des Bestandes und der Nutzung der Betriebsliegenschaften des Kantons sowie der Spezialfonds
 - 4. Bewirtschaftung der Betriebsliegenschaften des Kantons
-- 5. [^7] Liegenschaftengeschäfte
+- 5. [^8] Liegenschaftengeschäfte
 - 6. Formelle und materielle Enteignungsrechte (einschliesslich Prozessvertretung bei Fluglärmentschädigungsforderungen) und Landerwerbsgeschäfte
 - 7. Öffentliches Baurecht
 - 8. Begutachtungen (zu baulichen Aspekten im Bereich Staats- und weiterer Beiträge)
@@ -827,7 +828,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 11. Raumplanung
 - 12. Vermessungswesen und Kantonsgrenzen
 - 13. Geographisches Informationssystem (GIS)
-- 14. [^7] Datenlogistik
+- 14. [^8] Datenlogistik
 - 15. Energie und Lufthygiene
 - 16. Wasserbau, Gewässernutzung, Gewässerschutz
 - 17. Abfallwirtschaft
@@ -849,23 +850,23 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 - 1.1 Verwaltungseinheiten mit Amtsstruktur
   - a. Amt für Justizvollzug
-  - b. [^12] Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung Erwachsene)
-  - c. [^7] Oberjugendanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege)
+  - b. [^13] Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung Erwachsene)
+  - c. [^8] Oberjugendanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege)
   - d. Gemeindeamt
   - e. Handelsregisteramt
   - f. Amt für berufliche Vorsorge und Stiftungen
   - g. Statistisches Amt
   - h. Staatsarchiv
 - 1.2 Weitere Verwaltungseinheiten
-  - a. [^12] Fachstelle für Gleichstellung von Frau und Mann
+  - a. [^13] Fachstelle für Gleichstellung von Frau und Mann
   - b. Fachstelle für Integrationsfragen
   - c. Fachstelle Kultur
   - d. Kantonale Opferhilfestelle
-- 1.3 Administrativ angegliederte Einheiten[^7]
+- 1.3 Administrativ angegliederte Einheiten[^8]
   - a. Bezirksratskanzleien
-  - b. [^9] Statthalterämter
+  - b. [^10] Statthalterämter
 
-### 2. Sicherheitsdirektion[^11]
+### 2. Sicherheitsdirektion[^12]
 
 - 2.1 Verwaltungseinheiten mit Amtsstruktur
   - a. Kantonspolizei
@@ -873,12 +874,12 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
   - c. Migrationsamt
   - d. Amt für Militär und Zivilschutz
   - e. Sozialamt
-- 2.2 Weitere Verwaltungseinheiten
+  - f. [^14] Sportamt
+- 2.2 Weitere Verwaltungseinheiten[^15]
   - a. Passbüro
-  - b. Fachstelle Sport
-  - c. [^12] Eichämter
-  - d. Gewerbebewilligungen und Beglaubigungen
-  - e. [^3] Rekursabteilung
+  - b. [^13] Eichämter
+  - c. Gewerbebewilligungen und Beglaubigungen
+  - d. [^3] Rekursabteilung
 
 ### 3. Finanzdirektion
 
@@ -896,13 +897,13 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 ### 4. Volkswirtschaftsdirektion
 
-- 4.1 Verwaltungseinheiten mit Amtsstruktur[^12]
+- 4.1 Verwaltungseinheiten mit Amtsstruktur[^13]
   - a. Amt für Wirtschaft und Arbeit
   - b. Amt für Verkehr
 - 4.2 Administrativ angegliederte Einheiten
   - a. Zürcher Verkehrsverbund ZVV
 
-### 5. Gesundheitsdirektion[^12][^13]
+### 5. Gesundheitsdirektion[^13][^16]
 
 - 5.1 Verwaltungseinheiten mit Amtsstruktur
   - a. Psychiatrische Universitätsklinik Zürich
@@ -912,7 +913,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
   - e. Kantonale Heilmittelkontrolle
   - f. Kantonales Laboratorium
   - g. Veterinäramt
-- 5.2 Weitere Verwaltungseinheiten[^14]
+- 5.2 Weitere Verwaltungseinheiten[^17]
   - a. Kantonsärztlicher Dienst
   - b. Kantonszahnärztlicher Dienst
 
@@ -931,7 +932,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
   - a. Hochbauamt
   - b. Tiefbauamt
   - c. Immobilienamt
-  - d. [^7] Amt für Raumentwicklung
+  - d. [^8] Amt für Raumentwicklung
   - e. Amt für Abfall, Wasser, Energie und Luft
   - f. Amt für Landschaft und Natur
 - 7.2 Weitere Verwaltungseinheiten
@@ -943,12 +944,12 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 | Verwaltungseinheit | Sachbereiche mit Entscheidungskompetenz im eigenen Namen |
 |---|---|
-| 1. Direktion der Justiz und des Innern<sup>[^12]</sup> |  |
+| 1. Direktion der Justiz und des Innern<sup>[^13]</sup> |  |
 | 1.1 Gemeindeamt | a. Bürgerrechtswesen, soweit der Kanton zuständig ist, b. Erteilung der Ermächtigung an Banken zur Entgegennahme von Mündelvermögen gemäss § 1 der Verordnung über die Aufbewahrung von Mündelvermögen bei Banken vom 16. Dezember 1911, c. Namensänderungen gemäss Art. 30 ZGB, d. Anordnungen gegenüber Gemeinden gestützt auf das Finanzausgleichsgesetz, e. Aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden. |
 | 1.2 Handelsregisteramt | Ordnungsbussen gemäss Art. 943 OR. |
-| 2. Sicherheitsdirektion<sup>[^14]</sup> |  |
-| 2.1 Kantonspolizei, Strassenverkehrsamt, Migrationsamt, Amt für Militär und Zivilschutz, Sozialamt 2.2 Passbüro, Fachstelle Sport, Eichämter | Gesamter Aufgabenbereich, unter Vorbehalt abweichender Regelungen in anderen Verordnungen. Gesamter Aufgabenbereich, unter Vorbehalt abweichender Regelungen in anderen Verordnungen. |
-| 4. Volkswirtschaftsdirektion<sup>[^12]</sup> |  |
+| 2. Sicherheitsdirektion<sup>[^15]</sup> |  |
+| 2.1 Kantonspolizei, Strassenverkehrsamt, Migrationsamt, Amt für Militär und Zivilschutz, Sozialamt, Sportamt 2.2 Passbüro, Eichämter | Gesamter Aufgabenbereich, unter Vorbehalt abweichender Regelungen in anderen Verordnungen Gesamter Aufgabenbereich, unter Vorbehalt abweichender Regelungen in anderen Verordnungen |
+| 4. Volkswirtschaftsdirektion<sup>[^13]</sup> |  |
 | 4.1 Amt für Wirtschaft und Arbeit | Gesamter Aufgabenbereich, einschliesslich Anordnungen betreffend die Erwerbstätigkeit kontrollpflichtiger Ausländerinnen und Ausländer. |
 | 4.2 Amt für Verkehr | a. Alle Aufgaben der Volkswirtschaftsdirektion beim Vollzug des Strassengesetzes, b. Alle Aufgaben der Volkswirtschaftsdirektion im Bereich Flughafen und Luftverkehr. |
 
@@ -956,24 +957,24 @@ Verwaltungseinheit
 
 Sachbereiche mit Entscheidungskompetenz im eigenen Namen
 
-### 5. Gesundheitsdirektion[^15][^13]
+### 5. Gesundheitsdirektion[^18][^16]
 
-| 5.1<sup>[^12]</sup> | Veterinäramt | Gesamter Aufgabenbereich. |
+| 5.1<sup>[^13]</sup> | Veterinäramt | Gesamter Aufgabenbereich. |
 |---|---|---|
 | 5.2 | Kantonales Laboratorium | Gesamter Aufgabenbereich. |
 | 5.3 | Kantonsapotheke | Gesamter Aufgabenbereich. |
-| 5.4<sup>[^12]</sup> | Heilmittelkontrolle | Gesamter Aufgabenbereich. |
+| 5.4<sup>[^13]</sup> | Heilmittelkontrolle | Gesamter Aufgabenbereich. |
 | 5.5 | Psychiatrische Universitätsklinik Zürich | Gesamter Aufgabenbereich. |
 | 5.6 | Integrierte Psychiatrie Winterthur | Gesamter Aufgabenbereich. |
 | 5.7 | Kinder- und Jugendpsychiatrischer Dienst | Gesamter Aufgabenbereich. |
-| 5.8<sup>[^12]</sup> | Kantonsärztlicher Dienst | Gesamter Aufgabenbereich. |
-| 5.9<sup>[^14]</sup> | Kantonszahnärztlicher Dienst | Gesamter Aufgabenbereich. |
+| 5.8<sup>[^13]</sup> | Kantonsärztlicher Dienst | Gesamter Aufgabenbereich. |
+| 5.9<sup>[^17]</sup> | Kantonszahnärztlicher Dienst | Gesamter Aufgabenbereich. |
 
-### 6. Bildungsdirektion[^16]
+### 6. Bildungsdirektion[^19]
 
 | 6.1 Hochschulamt | Anordnungen im Vollzug des Fachhochschulgesetzes. |
 |---|---|
-| 6.2 Mittelschul- und Berufsbildungsamt | Gesamter Aufgabenbereich der Mittelschulen und der Berufsbildung, soweit das Verordnungsrecht nichts anderes regelt.<sup>[^7]</sup> |
+| 6.2 Mittelschul- und Berufsbildungsamt | Gesamter Aufgabenbereich der Mittelschulen und der Berufsbildung, soweit das Verordnungsrecht nichts anderes regelt.<sup>[^8]</sup> |
 | 6.3 Volksschulamt | a. Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999, ausgenommen Anordnungen gemäss §§ 3 Abs. 1, 10, 14 Abs. 2 und 20, b. Anordnungen beim Vollzug von § 12 des Gesetzes über die Pädagogische Hochschule Zürich vom 25. Oktober 1999, c. Bewilligungen gestützt auf § 68 des Volksschulgesetzes (VSG) vom 7. Februar 2005, d. Anordnungen im Zusammenhang mit der Aufsicht über die Privatschulen und den Privatunterricht gestützt auf § 70 VSG, e. Anerkennung von Kursen in heimatlicher Sprache und Kultur gestützt auf § 15 VSG, f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestützt auf § 62 Abs. 3 VSG, g. Ausrichtung von Staatsbeiträgen an Sonderschulen gestützt auf § 65 Abs. 1 VSG. |
 
 | Verwaltungseinheit | Sachbereiche mit Entscheidungskompetenz im eigenen Namen |
@@ -984,7 +985,7 @@ Sachbereiche mit Entscheidungskompetenz im eigenen Namen
 
 - 7.
 
-<sup>1</sup>[^17][^18] Amt für Landschaft und Natur
+<sup>1</sup>[^20][^21] Amt für Landschaft und Natur
 
 - a. Anordnungen im Bereich Bodenschutz,
 - b. Anordnungen im Bereich Direktzahlungen,
@@ -995,16 +996,19 @@ Sachbereiche mit Entscheidungskompetenz im eigenen Namen
 [^3]: Eingefügt durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
 [^4]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 332; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
 [^5]: LS 170.4.
-[^6]: LS 170.7.
-[^7]: Fassung gemäss RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
-[^8]: Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft seit 1. August 2011.
-[^9]: Eingefügt durch RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft seit 1. Januar 2012.
-[^10]: Fassung gemäss RRB vom 28. September 2011 (OS 66, 864; ABl 2011, 2945). In Kraft seit 1. Januar 2012.
-[^11]: Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft seit 1. Januar 2012.
-[^12]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
-[^13]: Fassung gemäss RRB vom 13. Juli 2011 (OS 66, 576; ABl 2011, 2065). In Kraft seit 1. Juli 2011.
-[^14]: Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
-[^15]: Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In Kraft seit 1. Januar 2010.
-[^16]: Fassung gemäss RRB vom 4. November 2009 (OS 64, 651; ABl 2009, 2266). In Kraft seit 1. Januar 2010.
-[^17]: Aufgehoben durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
-[^18]: Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In Kraft seit 1. November 2012.
+[^6]: Eingefügt durch RRB vom 24. Oktober 2012 (OS 67, 588; ABl 2012-11-02). In Kraft seit 1. Januar 2013.
+[^7]: LS 170.7.
+[^8]: Fassung gemäss RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
+[^9]: Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft seit 1. August 2011.
+[^10]: Eingefügt durch RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft seit 1. Januar 2012.
+[^11]: Fassung gemäss RRB vom 28. September 2011 (OS 66, 864; ABl 2011, 2945). In Kraft seit 1. Januar 2012.
+[^12]: Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft seit 1. Januar 2012.
+[^13]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
+[^14]: Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
+[^15]: Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
+[^16]: Fassung gemäss RRB vom 13. Juli 2011 (OS 66, 576; ABl 2011, 2065). In Kraft seit 1. Juli 2011.
+[^17]: Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
+[^18]: Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In Kraft seit 1. Januar 2010.
+[^19]: Fassung gemäss RRB vom 4. November 2009 (OS 64, 651; ABl 2009, 2266). In Kraft seit 1. Januar 2010.
+[^20]: Aufgehoben durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
+[^21]: Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In Kraft seit 1. November 2012.
