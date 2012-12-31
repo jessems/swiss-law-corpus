@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.111.1"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/106957/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/106968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20286"
 format: "pdf"
 ---
@@ -1171,102 +1171,102 @@ Im Siedlungs- und Erholungsgebiet, wo der Unterhalt spezielle Anforderungen stel
 wird die Anstosslänge verdreifacht.
 
 Für die Kostenanteile der einzelnen Gemeinden gilt die nachfolgende Tabelle B.
-Tabelle A [Fassung vom 14. 1. 2004]
+Tabelle A [Fassung vom 7. 11. 2012]
 Gemeinde
 
 Anteil in ‰
 
 Bargen
 
-6,94
+6,78
 
 Bellmund
 
-5,05
+5,67
 
 Brüttelen
 
-99,89
+97,57
 
 Bühl
 
-15,99
+16,77
 
 Erlach
 
-1,35
+1,33
 
 Finsterhennen
 
-66,79
+65,23
 
 Gals
 
-65,31
+63,78
 
 Gampelen
 
-52,26
+51,04
 
 Hagneck
 
-14,49
+14,17
 
 Hermrigen
 
-9,57
+10,26
 
 Ins
 
-164,86
+161,02
 
 Jens
 
-25,38
+28,69
 
 Kallnach
 
-117,80
+130,87
 
 Lüscherz
 
-25,14
+24,55
 
 Merzligen
 
-15,42
+16,78
 
 Müntschemier
 
-76,65
+74,86
 
-Niederried b.K.
+Schwadernau
 
-16.20
+5.76
 
 Siselen
 
-97,79
+95,52
 
 Studen
 
-8,36
+11,38
 
 Treiten
 
-66,04
+64,51
 
 Tschugg
 
-1,74
+1,71
 
 Walperswil
 
-6,53
+6,84
 
 Worben
 
-20,45
+24,88
 
 Kanton Bern
 
@@ -1525,3 +1525,5 @@ Kraft am 1. 1. 2009
 Bauverordnung, BAG 09–71 (II.), in Kraft am 1. 9. 2009
 14.10.2009 V
 BAG 09–119, in Kraft am 1. 1. 2010
+7.11.2012 V
+über die Regionalkonferenzen, BAG 12–104 (II.), in Kraft am 1. 1. 2013
