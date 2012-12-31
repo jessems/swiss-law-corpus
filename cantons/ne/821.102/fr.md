@@ -1,23 +1,23 @@
 ---
 jurisdiction: "NE"
 number: "821.102"
-title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2012"
+title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2013"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/54743/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/54747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10298"
 format: "pdf"
 ---
 
 821.102
-14
+19
 décembre
-2011
+2012
 
 Arrêté
 fixant les normes de classification et le montant des
 subsides en matière d'assurance-maladie obligatoire des
-soins pour l'année 2012
+soins pour l'année 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941);
@@ -36,8 +36,8 @@ de référence
 
 Article premier Les personnes soumises à l'assurance-maladie obligatoire,
 affiliées auprès d’un assureur autorisé au sens de la législation fédérale, sont
-classifiées dans le courant de l'année 2012 sur la base des données
-disponibles résultant de leur déclaration fiscale 2011.
+classifiées dans le courant de l'année 2013 sur la base des données
+disponibles résultant de leur déclaration fiscale 2012.
 
 Cercle des
 bénéficiaires
@@ -50,13 +50,13 @@ pour le paiement de leurs primes, au sens des articles 9 et 10.
 2
 
 Les limites de revenu déterminant par enfant mineur à charge sont identiques
-à l’année 2011 soit :
-– 10.240 francs pour le premier enfant
-– 9.000 francs pour second
-– 8.600 francs pour le troisième
-– 7.000 francs pour le quatrième
-– 6.000 francs pour le cinquième
-– 5.000 francs dès le sixième
+à l’année 2012 soit:
+– 10.240 francs pour le premier enfant;
+– 9.000 francs pour second;
+– 8.600 francs pour le troisième;
+– 7.000 francs pour le quatrième;
+– 6.000 francs pour le cinquième;
+– 5.000 francs dès le sixième.
 b) autres revenus
 
 Art. 3 L’enfant mineur ou le jeune adulte en formation initiale issu d’une
@@ -66,14 +66,14 @@ famille dont le revenu déterminant est au maximum de 11.300 francs plus
 
 o
 
-FO 2011 N 51
-1)
-RS 832.10
-2)
+FO 2013 N 4
+1
+RS 831.10
+2
 RSN 821.10
-3)
+3
 RSN 821.101
-4)
+4
 RSN 631.0
 
 1
@@ -81,13 +81,8 @@ RSN 631.0
 821.102
 c) enfant mineur
 
-Art. 4
-ans.
-
-1
-
-Est considéré comme "enfant mineur" l'enfant à charge âgé de 0 à 18
-
+Art. 4 1Est considéré comme "enfant mineur" l'enfant à charge âgé de 0 à 18
+ans (fin de l'année civile des 18 ans).
 2
 
 La catégorie de classification correspond à celle obtenue par le ou les parents
@@ -162,7 +157,7 @@ classification
 
 2
 
-Art. 8 1Sous réserve des personnes bénéficiaires de l'aide sociale matérielle
+Art. 8 1Sous réserve des personnes bénéficiaires de l'aide sociale matérielle,
 ou de prestations complémentaires à l'AVS/AI (PC AVS/AI), les bénéficiaires
 de subsides sont répartis en fonction de leur revenu déterminant dans l'une
 des catégories de classification.
@@ -205,7 +200,7 @@ Catégorie 2
 Catégorie 3
 Catégorie 4
 Catégorie 5
-c) catégorie OSL
+c) Catégorie OSL
 
 égal ou inf. à Fr. 25.900.–
 égal ou inf. à Fr. 28.900.–
@@ -276,25 +271,25 @@ Fr.
 105.440.–
 110.440.–
 
-55.–
-55.–
-55.–
-55.–
-55.–
-55.–
-55.–
-55.–
-55.–
+60.–
+60.–
+60.–
+60.–
+60.–
+60.–
+60.–
+60.–
+60.–
 
-225.–
-225.–
-225.–
-225.–
-225.–
-225.–
-225.–
-225.–
-225.–
+250.–
+250.–
+250.–
+250.–
+250.–
+250.–
+250.–
+250.–
+250.–
 
 Limites de revenu déterminant
 
@@ -355,25 +350,25 @@ Fr.
 124.540.–
 129.540.–
 
-55.–
-55.–
-55.–
-55.–
-55.–
-55.–
-55.–
-55.–
-55.–
+60.–
+60.–
+60.–
+60.–
+60.–
+60.–
+60.–
+60.–
+60.–
 
-225.–
-225.–
-225.–
-225.–
-225.–
-225.–
-225.–
-225.–
-225.–
+250.–
+250.–
+250.–
+250.–
+250.–
+250.–
+250.–
+250.–
+250.–
 
 Limites de revenu déterminant
 
@@ -426,55 +421,55 @@ Fr.
 OSL
 Aide sociale
 
-55.–
-55.–
-55.–
-55.–
-55.–
-55.–
-89.–
+60.–
+60.–
+60.–
+60.–
+60.–
+60.–
+87.–
 
-225.–
-225.–
-225.–
-225.–
-225.–
-225.–
-375.–
+250.–
+250.–
+250.–
+250.–
+250.–
+250.–
+381.–
 
-228.–
-171.–
-101.–
-53.–
-27.–
--.375.–
+240.–
+180.–
+108.–
+56.–
+29.–
+-.381.–
 
-238.–
-238.–
-238.–
-238.–
-238.–
-238.–
-396.–
+250.–
+250.–
+250.–
+250.–
+250.–
+250.–
+398.–
 
-262.–
-198.–
-114.–
-61.–
-30.–
--.396.–
+276.–
+208.–
+120.–
+65.–
+32.–
+-.398.–
 
 PC AVS/AI
 
-89.–
+87.–
 
-375.–
+381.–
 
-375.–
+381.–
 
-396.–
+398.–
 
-396.–
+398.–
 
 Catégories
 
@@ -497,22 +492,22 @@ Revenu
 déterminant
 
 Art. 13 1Le revenu déterminant se fonde sur les données disponibles
-résultant de la déclaration fiscale 2011 et se compose:
+résultant de la déclaration fiscale 2012 et se compose:
 a) du revenu effectif tel qu'il ressort du chiffre 5.5 (colonne revenu) de la
 déclaration fiscale, à l'exclusion des valeurs locatives privées (chiffres 4.1 et
 4.2), et sous seules déductions des cotisations AVS/AI/APG/AC versées par
 des assurés sans activité lucrative (chiffre 6.7), des dépenses
 professionnelles liées au revenu d'une activité dépendante principale
-(chiffre 6.4), des frais pour activité dépendante accessoire (chiffre 6.5) et
 
 4
 
 821.102
+(chiffre 6.4), des frais pour activité dépendante accessoire (chiffre 6.5) et
 des pensions alimentaires versées au conjoint divorcé et/ou pour enfants
 (chiffre 6.10). Les alinéas 3, 4 et 5 du présent article sont réservés;
 b) du dixième de la fortune effective selon le chiffre 6.13 (colonne fortune)
-après déduction de 6000 francs pour une personne seule, 9000 francs pour
-un couple et 5000 francs par enfant mineur à charge.
+après déduction de 6.000 francs pour une personne seule, 9.000 francs
+pour un couple et 5.000 francs par enfant mineur à charge.
 2
 
 Le revenu effectif des assurés bénéficiant de rentes de vieillesse, de retraite,
@@ -577,39 +572,38 @@ situation personnelle ou familiale, ils peuvent demander une révision de leur
 classification selon la procédure prévue à l’article 22.
 3
 
-La limite fixée à l'alinéa 1 est augmentée de 3000 francs par enfant mineur à
+La limite fixée à l'alinéa 1 est augmentée de 3.000 francs par enfant mineur à
 charge.
 Dates d'effet de la
 classification
 
-Art. 17 1Lorsque la déclaration fiscale 2011 a été déposée par l'assuré dans
+Art. 17 1Lorsque la déclaration fiscale 2012 a été déposée par l'assuré dans
 le délai ordinaire prescrit par le service des contributions, la classification
-
 5
 
 821.102
-prend effet au 1er janvier 2012 si elle est en sa faveur, au 1er du mois suivant si
+prend effet au 1er janvier 2013 si elle est en sa faveur, au 1er du mois suivant si
 elle est en sa défaveur.
 2
 
 Lorsqu'un délai supplémentaire a été accordé par le service des contributions
-pour le dépôt de la déclaration fiscale 2011, la classification prend effet au 1er
-janvier 2012 si elle est en faveur de l'assuré, au 1er avril 2012 si elle est en sa
+pour le dépôt de la déclaration fiscale 2012, la classification prend effet au 1er
+janvier 2013 si elle est en faveur de l'assuré, au 1er avril 2013 si elle est en sa
 défaveur.
 3
 
-Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2011 dans
+Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2012 dans
 le délai ordinaire imparti par le service des contributions sans avoir obtenu de
 ce service un délai supplémentaire, il est classifié d'office dans la catégorie des
-personnes non bénéficiaires avec effet au 1er avril 2012. L'assuré peut
+personnes non bénéficiaires avec effet au 1er avril 2013. L'assuré peut
 demander à bénéficier d'une classification intermédiaire au sens de l'article 18,
 alinéa 3, LILAMal.
 4
 
-Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2011 dans
+Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2012 dans
 le délai supplémentaire accordé par le service des contributions, il est classifié
-d'office dans la catégorie des personnes non bénéficiaires avec effet au 1er
-avril 2012. L'assuré peut demander à bénéficier d'une classification
+d'office dans la catégorie des personnes non bénéficiaires avec effet au
+1er avril 2013. L'assuré peut demander à bénéficier d'une classification
 intermédiaire au sens de l'article 18, alinéa 3, LILAMal.
 Communication de Art. 18 1L'office
 cantonal de l’assurance-maladie (ci-après: OCAM)
@@ -625,16 +619,16 @@ de
 bénéficiaires
 potentiels dès que les données
 a) assurés
-déterminantes résultant de leur déclaration fiscale 2011 sont établies.
+déterminantes résultant de leur déclaration fiscale 2012 sont établies.
 indépendants
 2
 
 Une liste de mutations est adressée à l’assureur conventionné dès que la
-demande prévue à l’article 33a, alinéa 3, RALILAMal est déposée.
+demande prévue à l’article 33a alinéa 3 RALILAMal est déposée.
 b) autres assurés
 
 Art. 19 1L'OCAM communique aux assurés bénéficiaires leur classification
-dès que les données déterminantes résultant de leur déclaration fiscale 2011
+dès que les données déterminantes résultant de leur déclaration fiscale 2012
 sont établies.
 2
 
@@ -645,10 +639,10 @@ restitution de
 subside
 
 Art. 20 1L'OCAM procède, sur la base des données de la taxation définitive
-2011 rendue par le service des contributions dès l'année 2012, à une
+2012 rendue par le service des contributions dès l'année 2013, à une
 comparaison entre le droit au subside fondé sur la classification résultant des
-données de la déclaration fiscale remplie en 2011 (déclaration 2010) et le droit
-résultant des données de la taxation définitive valable pour l'année 2011.
+données de la déclaration fiscale remplie en 2012 (déclaration 2011) et le droit
+résultant des données de la taxation définitive valable pour l'année 2012.
 2
 
 Lorsque la différence de revenu déterminant résultant de la comparaison
@@ -675,8 +669,8 @@ accompagnée de toutes pièces justificatives utiles.
 Abrogation
 
 Art. 23 L'arrêté fixant les normes de classification et le montant des subsides
-en matière d'assurance-maladie obligatoire des soins, du 22 décembre 2010
-est abrogé5).
+en matière d'assurance-maladie obligatoire des soins, du 14 décembre 20115)
+est abrogé.
 
 Entrée en vigueur
 et publication
@@ -685,15 +679,15 @@ Art. 24
 
 1
 
-Le présent arrêté entre en vigueur avec effet au 1er janvier 2012.
+Le présent arrêté entre en vigueur avec effet au 1er janvier 2013.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+5
 
-FO 2011 N° 3
+RSN 821.102
 
 7
