@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/851.11-075.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/851.11-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -132,9 +132,9 @@ Personen, die Hilfesuchende beraten und betreuen, müssen aufgrund ihrer Ausbild
 
 <sup>3</sup> Von der Verwendung des Vermögens kann abgesehen werden, soweit dadurch für die hilfesuchende Person und ihre Angehörigen eine Härte entstünde.
 
-<sup>4</sup> Führt eine hilfesuchende Person den Haushalt für nicht mit wirtschaftlicher Hilfe unterstützte Personen, wird ihr eine angemessene Entschädigung für die Haushaltsführung als Einkommen angerechnet. Bei der Bemessung der Entschädigung ist die finanzielle Leistungsfähigkeit der nicht unterstützten Personen zu berücksichtigen. Bei nicht unterstützten unmündigen Kindern wird nur deren Erwerbseinkommen berücksichtigt.[^11]
+<sup>4</sup> Führt eine hilfesuchende Person den Haushalt für nicht mit wirtschaftlicher Hilfe unterstützte Personen, wird ihr eine angemessene Entschädigung für die Haushaltsführung als Einkommen angerechnet. Bei der Bemessung der Entschädigung ist die finanzielle Leistungsfähigkeit der nicht unterstützten Personen zu berücksichtigen. Bei nicht unterstützten minderjährigen[^11] Kindern wird nur deren Erwerbseinkommen berücksichtigt.[^12]
 
-###### § 17[^12] Soziales Existenzminimum
+###### § 17[^13] Soziales Existenzminimum
 
 <sup>1</sup> Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) in der Fassung der 4. überarbeiteten Ausgabe April 2005 mit den Ergänzungen 12/05, 12/07, 12/08 und 12/10 (einschliesslich der in den Ergänzungen 12/10\* vorgesehenen Teuerungsanpassung für den Grundbedarf für den Lebensunterhalt auf den 1. Januar 2011). Vorbehalten bleiben begründete Abweichungen im Einzelfall.
 
@@ -160,7 +160,7 @@ Bietet ein Hilfesuchender keine Gewähr für die zweckentsprechende Verwendung v
 
 <sup>2</sup> Sie bezeichnen allfällige Garanten und enthalten Angaben über Notwendigkeit, Art, Umfang und Dauer der Leistungen.
 
-###### § 21[^13] c. Gesuche für Krankheitskosten
+###### § 21[^14] c. Gesuche für Krankheitskosten
 
 <sup>1</sup> Gesuche um Übernahme von medizinischen Behandlungskosten sind innert folgender Fristen zu stellen:
 
@@ -182,7 +182,7 @@ Mit der wirtschaftlichen Hilfe können insbesondere folgende Auflagen und Weisun
 - c. Verwaltung der Einkünfte durch eine geeignete Person oder Stelle,
 - d. Bestimmungen über die Verwendung der wirtschaftlichen Hilfe, die Aufnahme einer zumutbaren Arbeit oder ähnliche Verhaltensmassregeln, die nach den Umständen angebracht erscheinen.
 
-###### § 24[^13] Kürzung von Leistungen
+###### § 24[^14] Kürzung von Leistungen
 
 Werden Anordnungen nicht befolgt und wurde vorgängig oder wird in der Folge schriftlich auf die Möglichkeit einer Leistungskürzung hingewiesen, können die Leistungen so weit gekürzt werden, als dadurch der Lebensunterhalt des Hilfeempfängers und seiner Angehörigen nicht gefährdet wird.
 
@@ -216,7 +216,7 @@ Werden Anordnungen nicht befolgt und wurde vorgängig oder wird in der Folge sch
 
 ###### § 29 Zusammenarbeit mit andern Stellen
 
-<sup>1</sup> Besteht gegenüber dem Hilfesuchenden oder seinen Familienangehörigen eine vormundschaftliche Massnahme, setzt sich die Fürsorgebehörde mit dem zuständigen vormundschaftlichen Organ in Verbindung.
+<sup>1</sup> Besteht gegenüber dem Hilfesuchenden oder seinen Familienangehörigen eine Massnahme des Kindes- und Erwachsenenschutzrechts, setzt sich die Fürsorgebehörde mit der zuständigen Kindes- und Erwachsenenschutzbehörde in Verbindung.[^11]
 
 <sup>2</sup> Leisten dem Hilfesuchenden bereits andere soziale Institutionen Hilfe, ist mit diesen nach Möglichkeit zusammenzuarbeiten.
 
@@ -232,7 +232,7 @@ Werden Anordnungen nicht befolgt und wurde vorgängig oder wird in der Folge sch
 
 ###### § 31 Entscheid
 
-<sup>1</sup> Sind die Verhältnisse hinreichend geklärt, trifft die Fürsorgebehörde ihren Entscheid. Für die Mitteilung gilt § 10 des Verwaltungsrechtspflegegesetzes[^14].
+<sup>1</sup> Sind die Verhältnisse hinreichend geklärt, trifft die Fürsorgebehörde ihren Entscheid. Für die Mitteilung gilt § 10 des Verwaltungsrechtspflegegesetzes[^15].
 
 <sup>2</sup> In dringenden Fällen wird die Hilfe sofort geleistet.
 
@@ -258,9 +258,9 @@ Die Fürsorgebehörde überprüft periodisch, mindestens einmal jährlich, alle 
 
 ###### § 35 b. Einsprache nach Bundesrecht
 
-<sup>1</sup> Erachtet eine Gemeinde die Voraussetzungen zur Einsprache im Sinne von Art. 33 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^15] für gegeben, teilt sie dies dem Kantonalen Sozialamt[^8] innert zehn Tagen seit Empfang der Anzeige, der Abrechnung oder des Begehrens auf Richtigstellung unter Angabe der Gründe schriftlich mit.
+<sup>1</sup> Erachtet eine Gemeinde die Voraussetzungen zur Einsprache im Sinne von Art. 33 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^16] für gegeben, teilt sie dies dem Kantonalen Sozialamt[^8] innert zehn Tagen seit Empfang der Anzeige, der Abrechnung oder des Begehrens auf Richtigstellung unter Angabe der Gründe schriftlich mit.
 
-<sup>2</sup> Das gleiche gilt sinngemäss für Abweisungsbeschluss und Beschwerde nach Art. 34 des Bundesgesetzes[^15].
+<sup>2</sup> Das gleiche gilt sinngemäss für Abweisungsbeschluss und Beschwerde nach Art. 34 des Bundesgesetzes[^16].
 
 ###### § 36 c. Ersatzpflicht des Staates
 
@@ -268,7 +268,7 @@ Die Fürsorgebehörde überprüft periodisch, mindestens einmal jährlich, alle 
 
 <sup>2</sup> Es kann die Kosten von Hilfeleistungen direkt vergüten, wenn die Wohngemeinde des Hilfesuchenden nicht feststeht oder er über keinen Wohnsitz verfügt und die Hilfe ohne Mitwirkung der Aufenthaltsgemeinde geleistet worden ist.[^5]
 
-###### § 37[^16] Staatsbeiträge – a. Zuständigkeit
+###### § 37[^17] Staatsbeiträge – a. Zuständigkeit
 
 Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden werden durch das Kantonale Sozialamt[^8] festgesetzt und ausgerichtet.
 
@@ -280,7 +280,7 @@ Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden werden durch das Ka
 
 <sup>3</sup> Nicht angerechnet werden Kosten, die Asylsuchende betreffen oder welche die Gemeinde wegen Nichtbeachtung von Bestimmungen über den Kostenersatz tragen muss.[^5]
 
-###### § 39[^17]
+###### § 39[^18]
 
 ###### § 40 c. Beitragsgesuch
 
@@ -300,7 +300,7 @@ Bestreitet eine Gemeinde, dass die Hilfepflicht oder Kostentragung für wirtscha
 
 ###### § 43 Bisherige Unterstützungen; anwendbares Recht
 
-<sup>1</sup> Die Rückerstattung von Unterstützungen, die aufgrund des Gesetzes über die Armenfürsorge[^18] ausgerichtet worden sind, erfolgt nach neuem Recht, sofern das bisherige Recht für den Betroffenen nicht günstiger ist.
+<sup>1</sup> Die Rückerstattung von Unterstützungen, die aufgrund des Gesetzes über die Armenfürsorge[^19] ausgerichtet worden sind, erfolgt nach neuem Recht, sofern das bisherige Recht für den Betroffenen nicht günstiger ist.
 
 <sup>2</sup> Dasselbe gilt im Rekursverfahren für die Beurteilung von Art und Mass der Unterstützungen, die noch nach bisherigem Recht festgelegt worden sind.
 
@@ -347,12 +347,13 @@ Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden für das Jahr 2011 
 [^8]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
 [^9]: Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
 [^10]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 499; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
-[^11]: Eingefügt durch RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft seit 1. September 2008.
-[^12]: Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 495; ABl 2011, 1728). In Kraft seit 1. August 2011.
-[^13]: Fassung gemäss RRB vom 2. März 2005 (OS 60, 74). In Kraft seit 1. April 2005.
-[^14]: LS 175.2.
-[^15]: SR 851.1.
-[^16]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit 1. Januar 1991.
-[^17]: Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
-[^18]: OS 33, 511; heute aufgehoben.
-[^19]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^11]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 619; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^12]: Eingefügt durch RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft seit 1. September 2008.
+[^13]: Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 495; ABl 2011, 1728). In Kraft seit 1. August 2011.
+[^14]: Fassung gemäss RRB vom 2. März 2005 (OS 60, 74). In Kraft seit 1. April 2005.
+[^15]: LS 175.2.
+[^16]: SR 851.1.
+[^17]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit 1. Januar 1991.
+[^18]: Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^19]: OS 33, 511; heute aufgehoben.
+[^20]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
