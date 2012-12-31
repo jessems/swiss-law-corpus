@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2012-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120901-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° settembre 2012)
+del 16 marzo 2007 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -64,7 +64,7 @@ RS 632.10
 RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del
 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 4
-Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigoe dal 1° gennaio 2008
+Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
 (RU 2007 7053).
 5
 Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009
@@ -78,12 +78,13 @@ Ordinamento tariffale a favore dei Paesi in sviluppo
 
 2 In caso di approvvigionamento insufficiente del mercato nazionale, il Dipartimento
 
-federale dell’economia (DFE) può aumentare temporaneamente i contingenti per le
-merci delle voci di tariffa 1701.1300/14006 dopo aver sentito gli ambienti interessati.
-3 Dopo aver sentito gli ambienti interessati, il DFE può aumentare o ridurre i contin-
+federale dell’economia, della formazione e della ricerca (DEFR)6 può aumentare
+temporaneamente i contingenti per le merci delle voci di tariffa 1701.1300/14007
+dopo aver sentito gli ambienti interessati.
+3 Dopo aver sentito gli ambienti interessati, il DEFR può aumentare o ridurre i
 
-genti doganali per le merci della voce di tariffa 1701.9999 se i prezzi interni non
-corrispondono ai prezzi di mercato nell’Unione europea.
+contingenti doganali per le merci della voce di tariffa 1701.9999 se i prezzi interni
+non corrispondono ai prezzi di mercato nell’Unione europea.
 4 La dichiarazione doganale di merci che fanno parte di contingenti doganali deve
 
 essere effettuata per via elettronica.
@@ -108,7 +109,7 @@ provenienti da altri Paesi in sviluppo.
 2 Condizione per la sospensione di preferenze tariffali è la competitività sul mercato
 
 internazionale del Paese in questione in una sezione della nomenclatura dell’allegato
-alla convenzione internazionale del 14 giugno 19837 sul Sistema armonizzato di
+alla convenzione internazionale del 14 giugno 19838 sul Sistema armonizzato di
 designazione e di codificazione delle merci (SA) (nomenclatura). Un Paese è
 considerato competitivo sul mercato internazionale quando la sua quota delle
 esportazioni mondiali nella sezione corrispondente supera il 3,25 per cento; è
@@ -126,16 +127,16 @@ Regime speciale per i Paesi in sviluppo meno progrediti
 1 L’importazione di prodotti originari dai Paesi in sviluppo meno progrediti (LDC,
 
 Least Developed Countries) (allegato 1 colonna C) è esente da dazio.
-2I
-
-Paesi che hanno aderito ad un’iniziativa internazionale per la riduzione del
-debito, condivisa dalla Svizzera, e che non sono ancora sdebitati (allegato 1 colonna
-
 6
+
 7
+8
 
 2
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuove voci di tariffa giusta il n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la
 modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
 RS 0.632.11
@@ -144,6 +145,10 @@ O sulle preferenze tariffali
 
 632.911
 
+2I
+
+Paesi che hanno aderito ad un’iniziativa internazionale per la riduzione del
+debito, condivisa dalla Svizzera, e che non sono ancora sdebitati (allegato 1 colonna
 D), sono equiparati ai Paesi in sviluppo meno progrediti. Questa equiparazione
 temporanea termina dopo lo sdebitamento.
 Art. 7
@@ -153,17 +158,18 @@ Cooperazione amministrativa
 1 L’assistenza
 
 amministrativa e la cooperazione amministrativa sono rette dagli
-articoli 38–45 dell’ordinanza del 30 marzo 20118 sulle regole d’origine.
+articoli 38–45 dell’ordinanza del 30 marzo 20119 sulle regole d’origine.
 
-2 Il DFE può sospendere tutte le preferenze tariffali concesse a un Paese beneficiario
-se tale Paese non fornisce la collaborazione amministrativa in materia di controllo
-delle prove dell’origine o di lotta contro le pratiche fraudolente.
+2 Il
 
+DEFR può sospendere tutte le preferenze tariffali concesse a un Paese
+beneficiario se tale Paese non fornisce la collaborazione amministrativa in materia di
+controllo delle prove dell’origine o di lotta contro le pratiche fraudolente.
 Art. 8
 
 Ricorso alla clausola preferenziale
 
-1 Il DFE può prendere, per tre mesi al massimo, le misure previste dall’articolo 2
+1 Il DEFR può prendere, per tre mesi al massimo, le misure previste dall’articolo 2
 
 capoverso 2 della legge del 9 ottobre 1981 sulle preferenze tariffali per i prodotti
 agricoli dei capitoli 1, 2, 4–8, 10–12 e 15–17 della tariffa doganale. A tale scopo
@@ -183,19 +189,19 @@ di cui all’allegato 2 sono applicabili per la durata della sospensione, per qu
 concerne le linee tariffali interessate, a tutti i Paesi beneficiari di preferenze speciali
 ai sensi dell’articolo 6.
 4 Conformemente all’articolo 10 capoverso 4 della legge federale del 25 giugno
-19829 sulle misure economiche esterne, il Consiglio federale presenta un rapporto
+198210 sulle misure economiche esterne, il Consiglio federale presenta un rapporto
 all’Assemblea federale sulle misure adottate secondo il capoverso 1.
 
 Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 gennaio 199710 concernente le aliquote di dazio preferenziali a
+L’ordinanza del 29 gennaio 199711 concernente le aliquote di dazio preferenziali a
 favore dei Paesi in sviluppo è abrogata.
 
-8
 9
 10
+11
 
 RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17
 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
@@ -209,14 +215,14 @@ RS 946.201
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Art. 1011
+Art. 1012
 Art. 11
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
-11
+12
 
 4
 
@@ -227,7 +233,7 @@ doganale, con effetto dal 1° gen. 2012 (RU 2011 3331).
 
 O sulle preferenze tariffali
 
-Allegato 112
+Allegato 113
 (art. 2, 5 cpv. 4, 6 cpv. 1 e 2)
 
 Elenco dei Paesi e territori in sviluppo
@@ -299,7 +305,7 @@ Belize
 Repubblica Democratica
 del Congo
 
-12
+13
 
 D E
 
@@ -727,11 +733,11 @@ X
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Allegato 213
+Allegato 214
 (art. 3 e 4)
 
 Elenco delle preferenze
-Voce di tariffa14
+Voce di tariffa15
 
 Aliquota di dazio preferenziale
 
@@ -762,9 +768,9 @@ esente
 esente
 esente
 
-13
-
 14
+
+15
 
 10
 
@@ -836,7 +842,7 @@ Nuovo testo giusta il n. II cpv. 1 dell’O del 25 mar. 2009 (RU 2009 1149). Agg
 dal n. I cpv. 2 dell’O del 10 giu. 2011 (RU 2011 2541) e dal n. 11 dell’all. 3 all’O del
 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012
 (RU 2011 3331).
-RS 632.10, all.
+RS 632.10, allegato
 
 632.911
 
@@ -1036,7 +1042,7 @@ esente
 esente
 esente
 
-15
+16
 
 12
 
@@ -1046,7 +1052,7 @@ Fr./pezzo
 
 25.—
 5.—
-em15
+em16
 em
 em
 em
@@ -2339,9 +2345,9 @@ Fr./pezzo
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Allegato 2a16
+Allegato 2a17
 
-16
+17
 
 24
 
