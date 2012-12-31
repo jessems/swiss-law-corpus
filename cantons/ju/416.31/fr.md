@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "416.31"
 title: "Loi sur les bourses et prêts d’études"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48141/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/48143/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9064"
 format: "pdf"
 ---
@@ -43,8 +43,8 @@ Art. 2 1 Les bourses et prêts d’études ne sont octroyés que si les
 moyens financiers du requérant ou de ses parents sont insuffisants.2)
 2
 
-Ils ne sont alloués aux réfugiés que subsidiairement aux prestations de
-la Confédération.
+Ils ne sont alloués aux réfugiés que subsidiairement aux prestations
+de la Confédération.
 3
 
 Les écolages d’établissements de formation sis hors du Canton sont
@@ -62,8 +62,8 @@ b) Formation
 
 Art. 4 La fréquentation d’écoles ou de cours de formation, après
 I’achèvement de la scolarité obligatoire, donne droit à des subsides si
-elle est indispensable à l’obtention du certificat professionnel visé et si la
-formation et l’établissement fréquenté sont reconnus par la
+elle est indispensable à l’obtention du certificat professionnel visé et si
+la formation et l’établissement fréquenté sont reconnus par la
 Confédération ou le Canton.
 
 1
@@ -83,8 +83,8 @@ Art. 5a3) 1 Des subsides peuvent être alloués pour une deuxième
 formation après obtention d’un premier certificat professionnel reconnu.
 2
 
-Le requérant doit être âgé de moins de cinquante ans avant le début de
-la seconde formation.
+Le requérant doit être âgé de moins de cinquante ans avant le début
+de la seconde formation.
 Reconversion
 professionnelle
 
@@ -96,8 +96,8 @@ couverts par les prestations d’une assurance sociale.
 Scolarité
 obligatoire
 
-Art. 7 Le Gouvernement peut prévoir l’octroi de subsides aux élèves de
-la scolarité obligatoire et à ceux qui effectuent une dixième année
+Art. 7 Le Gouvernement peut prévoir l’octroi de subsides aux élèves
+de la scolarité obligatoire et à ceux qui effectuent une dixième année
 scolaire.
 
 Frais pris en
@@ -105,8 +105,8 @@ compte
 
 Art. 8 1 Si la formation s’acquiert hors du Canton ou dans une école
 privée reconnue, les frais d’études pris en compte ne peuvent dépasser
-ceux qu’entraînerait la fréquentation de l’établissement public équivalent
-le plus proche du domicile de l’étudiant.
+ceux qu’entraînerait la fréquentation de l’établissement public
+équivalent le plus proche du domicile de l’étudiant.
 2
 
 Le Gouvernement précise les conditions de prise en charge des
@@ -120,9 +120,9 @@ réglementaire des études, exceptionnellement pour une durée
 supplémentaire d’un an au maximum.
 2
 
-Si, sans raison de force majeure, le bénéficiaire change l’orientation de
-ses études avant de les avoir terminées, le temps de formation utilisé
-sera déduit de la durée de la nouvelle formation.
+Si, sans raison de force majeure, le bénéficiaire change l’orientation
+de ses études avant de les avoir terminées, le temps de formation
+utilisé sera déduit de la durée de la nouvelle formation.
 3
 
 En règle générale, les subsides ne sont pas alloués avec effet
@@ -135,20 +135,15 @@ rétroactif.
 SECTION 2 : Types de subsides
 Bourses
 
-Art. 10
+Art. 10 1 Les subsides sont alloués en principe sous forme de bourses
 pour :
-
-1
-
-Les subsides sont alloués en principe sous forme de bourses
-
 a) une formation initiale conduisant à l’exercice d’une profession
 reconnue;
 b) un perfectionnement professionnel;
 c) une deuxième formation conduisant à l’exercice d’une profession
 reconnue;
-d) une reconversion professionnelle imposée au sens de l’article 6 pour
-une formation initiale ou une deuxième formation.2)
+d) une reconversion professionnelle imposée au sens de l’article 6
+pour une formation initiale ou une deuxième formation.2)
 2
 
 Les bourses sont des allocations en espèces, uniques ou périodiques,
@@ -166,9 +161,9 @@ Le Gouvernement fixe les montants minimaux et maximaux du
 remboursement d’écolages.
 3
 
-Par écolage, il faut entendre les taxes d’immatriculation ou d’inscription
-facturées par l’école aux étudiants, à l’exclusion des frais de matériel
-scolaire et des taxes d’examen.
+Par écolage, il faut entendre les taxes d’immatriculation ou
+d’inscription facturées par l’école aux étudiants, à l’exclusion des frais
+de matériel scolaire et des taxes d’examen.
 Prêts
 
 Art. 11 1 Les subsides peuvent également être alloués sous forme de
@@ -179,27 +174,25 @@ II existe deux genres de prêts :
 
 a) les prêts transformables en bourses;
 b) les prêts remboursables.
-
-Prêts
-transformables
-en bourses
-
 3
 
-Les prêts sont exempts d’intérêts durant toute la durée de la formation.
-
+Les prêts sont exempts d’intérêts durant toute la durée de la
+formation.
 4
 
 Ils sont alloués sans l’exigence d’une garantie personnelle ou réelle,
-
-Art. 12 1 Dans des cas particuliers, les subsides sont alloués sous forme
-de prêts transformables en bourses lorsque les conditions requises sont
-remplies.
 
 3
 
 416.31
 
+Prêts
+transformables
+en bourses
+
+Art. 12 1 Dans des cas particuliers, les subsides sont alloués sous
+forme de prêts transformables en bourses lorsque les conditions
+requises sont remplies.
 2
 
 De tels prêts sont alloués notamment :
@@ -211,8 +204,10 @@ c) lorsque le montant de la bourse est calculé provisoirement.
 Prêts
 remboursables
 
-Art. 13 1 Des prêts remboursables peuvent être alloués en complément
-ou en remplacement d’une bourse.
+1
+Art. 13
+Des prêts remboursables peuvent être alloués en
+complément ou en remplacement d’une bourse.
 2
 
 De tels prêts peuvent être notamment alloués :
@@ -227,8 +222,9 @@ certaines formations;
 e) ...4)
 Limites
 
-Art. 14 L’allocation de subsides ne doit pas excéder les frais annuels de
-formation et d’entretien reconnus par le Département de I’Education5).
+Art. 14 L’allocation de subsides ne doit pas excéder les frais annuels
+de formation et d’entretien reconnus par le Département de
+I’Education5).
 SECTION 3 : Cercle des bénéficiaires et conditions personnelles
 
 Cercle des
@@ -240,21 +236,21 @@ a) les citoyens suisses, y compris les Suisses de l’étranger, qui
 remplissent les conditions requises quant au domicile juridique en
 matière de bourses;
 b) les étrangers titulaires d’un permis d’établissement et les étrangers
-qui bénéficient d’une autorisation de séjour (permis B) depuis plus de
-trois ans;2)
+qui bénéficient d’une autorisation de séjour (permis B) depuis plus
+de trois ans;2)
 c) les réfugiés et les apatrides qui sont au bénéfice du droit d’asile en
 Suisse.
-
-Domicile
-
-Art. 16 1 Est considéré comme domicile juridique en matière de bourses
-le domicile civil des parents du requérant ou celui des autorités tutélaires
-compétentes.
 
 4
 
 416.31
 
+Domicile
+
+Art. 16 1 Est considéré comme domicile juridique en matière de
+bourses le domicile civil des parents du requérant ou celui de l'autorité
+de protection de l'enfant et de l'adulte lorsque le requérant est au
+bénéfice d'une tutelle ou d'une curatelle de portée générale.15)
 2
 
 Pour les citoyens suisses dont les parents ne sont pas domiciliés en
@@ -263,8 +259,8 @@ I’étranger), le domicile juridique en matière de bourses est celui de leur
 canton d’origine.
 3
 
-Pour les réfugiés et les apatrides majeurs au bénéfice du droit d’asile et
-dont les parents sont domiciliés à l’étranger, le domicile juridique en
+Pour les réfugiés et les apatrides majeurs au bénéfice du droit d’asile
+et dont les parents sont domiciliés à l’étranger, le domicile juridique en
 matière de bourses est assimilé au domicile civil.
 4
 
@@ -275,8 +271,8 @@ indépendance financière en exerçant une activité rémunérée régulière
 avant d’entamer la formation pour laquelle ils demandent une bourse.
 5
 
-Une fois acquis, le domicile juridique en matière de bourses le demeure
-tant qu’un nouveau n’a pas été constitué.
+Une fois acquis, le domicile juridique en matière de bourses le
+demeure tant qu’un nouveau n’a pas été constitué.
 SECTION 4 : Conditions financières pour l’octroi des bourses et
 prêts d’études6)
 Généralités
@@ -299,6 +295,11 @@ vertu de I’article 10a.2)
 Lorsque le détenteur de l’autorité parentale doit assumer
 simultanément les charges découlant de la formation de plusieurs
 enfants, il en est tenu compte dans une mesure appropriée.
+
+5
+
+416.31
+
 3
 
 Les subsides sont calculés selon le même système pour toutes les
@@ -306,14 +307,9 @@ voies de formation.
 Situations
 particulières
 
-Art. 1814) 1 Pour le requérant marié, lié par un partenariat enregistré ou,
-s'il est âgé de plus de 25 ans, célibataire, la situation financière des
+Art. 1814) 1 Pour le requérant marié, lié par un partenariat enregistré
+ou, s'il est âgé de plus de 25 ans, célibataire, la situation financière des
 parents n’est que partiellement prise en considération.
-
-5
-
-416.31
-
 2
 
 Pour le requérant marié ou lié par un partenariat enregistré, il est
@@ -346,8 +342,8 @@ Les subsides librement restitués ou dont la restitution a été ordonnée
 par décision de l'autorité sont imputés comme recettes.11)
 Cas de rigueur
 
-Art. 2012) Une rubrique budgétaire est à disposition pour atténuer les cas
-de rigueur.
+Art. 2012) Une rubrique budgétaire est à disposition pour atténuer les
+cas de rigueur.
 SECTION 6 : Voies de droit
 
 Voies de droit
@@ -355,26 +351,27 @@ Voies de droit
 Art. 21 1 Le requérant ou son représentant légal peut former opposition
 auprès du Service financier de l’enseignement5) dans les trente jours
 contre toute décision de refus, d’octroi ou de restitution de subsides.
-2
-
-Le requérant ou son représentant légal peut recourir contre la décision
-rendue sur opposition par le Service financier de l’enseignement auprès
-de la Cour administrative.
-3
-
-En outre sont applicables les dispositions du Code de procédure
-administrative7).
 
 6
 
 416.31
 
+2
+
+Le requérant ou son représentant légal peut recourir contre la
+décision rendue sur opposition par le Service financier de
+l’enseignement auprès de la Cour administrative.
+3
+
+En outre sont applicables les dispositions du Code de procédure
+administrative7).
 SECTION 7 : Dispositions d’exécution et finales
 Autorité
 compétente
 
-Art. 22 Le Service financier de l’enseignement applique les dispositions
-concernant l’octroi des subsides.
+Art. 22
+Le Service financier de l’enseignement applique les
+dispositions concernant l’octroi des subsides.
 
 Participation des
 communes
@@ -388,12 +385,9 @@ formation est abrogée.
 
 Exécution
 
-1
-Art. 24
-Le Gouvernement prend, par voie d’ordonnance, les
+Art. 24 1 Le Gouvernement prend, par voie d’ordonnance, les
 dispositions d’exécution de la présente loi relatives, notamment, aux
 points suivants :
-
 les conditions requises pour bénéficier d’un subside;
 l’énumération des formations reconnues qui permettent d’être mis au
 bénéfice des subsides;
@@ -401,20 +395,20 @@ la procédure relative à la présentation des demandes;
 les bases de calcul;
 le système de calcul;
 le montant des subsides;
-les conditions relatives à l’octroi de prêts et à leur conversion éventuelle
-en bourses;
+les conditions relatives à l’octroi de prêts et à leur conversion
+éventuelle en bourses;
 les conditions de remboursement et d’intérêt des prêts;
 les conditions de la restitution;
-les règles d’utilisation de la rubrique budgétaire destinée à atténuer les
-cas de rigueur;13)
+les règles d’utilisation de la rubrique budgétaire destinée à atténuer
+les cas de rigueur;13)
 l’information sur les possibilités d’octroi de bourses et de prêts;
 les principes relatifs à la collaboration avec d’autres organes (écoles,
 orientation professionnelle, etc.).
 2
 
-Le Gouvernement peut déléguer au Département de I’Education, dans
-le cadre de l’ordonnance portant application de la présente loi, la fixation
-de certains détails et directives.
+Le Gouvernement peut déléguer au Département de I’Education,
+dans le cadre de l’ordonnance portant application de la présente loi, la
+fixation de certains détails et directives.
 
 7
 
@@ -468,12 +462,16 @@ Nouvelle teneur selon le ch. I de la loi du 21 juin 1990, en vigueur depuis le 1
 1990. Nouvelle teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur
 depuis le 1er mars 2005
 13)
-Nouvelle teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1er
-mars 2005
+Nouvelle teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur depuis le
+1er mars 2005
 14)
 Nouvelle teneur selon le ch. XXlll de l'annexe à la loi du 22 novembre 2006 portant
 application de la loi fédérale sur le partenariat enregistré entre personnes du même
-sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
+sexe, en vigueur depuis le 1er janvier 2007 (RSJU 211.2)
+15)
+Nouvelle teneur selon le ch. XV de la loi du 23 mai 2012 portant modification des
+actes législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la
+protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 2)
 
 8
