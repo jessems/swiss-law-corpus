@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/351"
 title: "Ordonnance du 18 avril 2007 sur la conservation des espèces (OCE)"
 short: "OCE"
 lang: "fr"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/351/20110301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-351-20110301-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/351/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-351-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la conservation des espèces
 453
 
 (OCE)
-du 18 avril 2007 (Etat le 1er mars 2011)
+du 18 avril 2007 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 14, al. 1, de la loi fédérale du 16 décembre 2005 sur la protection
@@ -76,7 +76,7 @@ Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1
 (RO 2011 553).
 8
 Nouvelle expression selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars
-2011 (RO 2011 553). Il a été tenu compte de cette modification dans tout le présent texte.
+2011 (RO 2011 553). Il a été tenu compte de cette mod. dans tout le texte.
 
 1
 
@@ -104,9 +104,9 @@ g.
 d’hybrides jusqu’à la quatrième génération de descendants (F4) d’animaux
 figurant aux annexes I à III de la CITES.
 
-2 Le Département fédéral de l’économie (DFE) établit la liste des animaux, plantes
+2 Le Département fédéral de l’intérieur (DFI)9 établit la liste des animaux, plantes et
 
-et produits visés à l’al. 1.
+produits visés à l’al. 1.
 Art. 2
 
 Restrictions du champ d’application
@@ -124,7 +124,7 @@ b.
 
 si les spécimens sont pourvus d’une étiquette émise par l’autorité compétente.
 
-2 Le DFE détermine à quelles conditions les savants et les institutions scientifiques
+2 Le DFI détermine à quelles conditions les savants et les institutions scientifiques
 
 sont considérés comme agréés selon l’al. 1, let. a.
 Art. 3
@@ -135,12 +135,14 @@ Définitions
 
 9
 
+10
+
 2
 
 a.
 
 Service phytosanitaire: le Service phytosanitaire fédéral (art. 43 de l’O du
-28 fév. 2001 sur la protection des végétaux9);
+28 fév. 2001 sur la protection des végétaux10);
 
 b.
 
@@ -152,12 +154,9 @@ c.
 Commission technique: l’autorité scientifique au sens de l’art. IX, par. 1,
 let. b, de la CITES;
 
-d.
-
-Centre de protection: une institution désignée par l’OVF, où des animaux
-vivants ou des plantes séquestrés ou confisqués sont gardés provisoirement
-ou durablement;
-
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 [RO 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201, 2005 1103 1443 2603
 art. 8 ch. 2, 2006 2531, 2007 1469 annexe 4 ch. 55 2369 4477 4723 5823 ch. I 20, 2008
 4377 annexe 5 ch. 13 5865 ch. I à III, 2009 2593 5435, 2010 1057. RO 2010 6167 art. 60
@@ -167,11 +166,17 @@ Conservation des espèces
 
 453
 
+d.
+
+Centre de protection: une institution désignée par l’OVF, où des animaux
+vivants ou des plantes séquestrés ou confisqués sont gardés provisoirement
+ou durablement;
+
 e.
 
 Personne assujettie à l’obligation de déclarer: toute personne qui a
 l’obligation de déclarer au sens de l’art. 26 de la loi du 18 mars 2005 sur les
-douanes10;
+douanes11;
 
 f.
 
@@ -207,6 +212,8 @@ Devoirs de la personne assujettie à l’obligation de déclarer
 
 1 La personne assujettie à l’obligation de déclarer:
 
+11
+
 a.
 
 répond de la déclaration au bureau de douane des animaux, des plantes et
@@ -238,13 +245,6 @@ communique aux organes de contrôle qui en font la demande:
 2. la désignation scientifique des animaux et des plantes utilisés pour la
 fabrication des produits, et
 3. le pays d’origine.
-
-2 Les services postaux et les services de courrier rapide sont considérés comme des
-
-personnes assujetties à l’obligation de déclarer.
-
-10
-
 RS 631.0
 
 3
@@ -253,6 +253,9 @@ RS 631.0
 
 Protection de la nature et du paysage
 
+2 Les services postaux et les services de courrier rapide sont considérés comme des
+
+personnes assujetties à l’obligation de déclarer.
 Art. 6
 
 Entreprises commerciales
@@ -312,11 +315,15 @@ Régime des permis
 
 1 Un permis de l’OVF est requis pour:
 
-4
-
 a.
 
+4
+
 importer, faire transiter et exporter des spécimens des espèces animales inscrites aux annexes I à III de la CITES;
+
+Conservation des espèces
+
+453
 
 b.
 
@@ -326,10 +333,6 @@ c.
 
 exporter des spécimens des espèces végétales inscrites aux annexes II et III
 de la CITES;
-
-Conservation des espèces
-
-453
 
 d.
 
@@ -345,9 +348,9 @@ f.
 importer des poissons et des écrevisses, y compris leurs oeufs, considérés
 comme étrangers au pays ou étrangers à la région au sens de l’art. 6 de
 l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche
-(OLFP)11, à moins que l’art. 8 OLFP ne prévoie une exemption d’autorisation.
+(OLFP)12, à moins que l’art. 8 OLFP ne prévoie une exemption d’autorisation.
 
-2 Le DFE peut:
+2 Le DFI peut:
 
 a.
 
@@ -385,31 +388,32 @@ II de la CITES.
 
 2 Sur recommandation de la Conférence des Parties visée à l’art. XI de la CITES, le
 
-DFE peut renoncer à exiger le document visé à l’art. 7, les permis visés à l’art. 8 ou
+DFI peut renoncer à exiger le document visé à l’art. 7, les permis visés à l’art. 8 ou
 la déclaration visée à l’art. 22 pour certains spécimens non vivants importés en trafic
-voyageurs à usage personnel. Le DFE fixe les quantités maximales.
+voyageurs à usage personnel. Le DFI fixe les quantités maximales.
 Art. 10
 
 Demandes
 
 Les demandes de permis doivent être adressées à l’OVF.
-Art. 11
 
-Conditions générales d’obtention d’un permis
-
-Les permis requis en vertu de l’art. 8, al. 1, let. a à d, et 2, let. a, sont délivrés si les
-conditions fixées aux art. III à VI de la CITES sont remplies et si les dispositions des
-art. 18 et 19 sont respectées.
-11
+12
 
 RS 923.01
 
 5
 
 453
-Art. 12
+Art. 11
 
 Protection de la nature et du paysage
+
+Conditions générales d’obtention d’un permis
+
+Les permis requis en vertu de l’art. 8, al. 1, let. a à d, et 2, let. a, sont délivrés si les
+conditions fixées aux art. III à VI de la CITES sont remplies et si les dispositions des
+art. 18 et 19 sont respectées.
+Art. 12
 
 Permis d’importation
 
@@ -465,7 +469,14 @@ certificat pré-CITES émis par l’autorité compétente du pays de provenance.
 
 rant apporte une preuve suffisante que les spécimens ont été acquis avant que les
 dispositions de la CITES ne leur soient applicables.
+
+6
+
+Conservation des espèces
+
 Art. 16
+
+453
 
 Permis de longue durée
 
@@ -473,8 +484,6 @@ Permis de longue durée
 
 catégories de spécimens.
 2 Les requérants doivent:
-
-6
 
 a.
 
@@ -484,11 +493,7 @@ b.
 
 offrir toutes les garanties quant au respect des dispositions de la CITES.
 
-Conservation des espèces
-
 Art. 17
-
-453
 
 Certificats spéciaux
 
@@ -527,20 +532,27 @@ pays d’origine attestant leur acquisition légale.
 3 L’importation d’animaux vivants qui ne peuvent être détenus que moyennant une
 
 autorisation selon l’art. 7, al. 3, de la loi fédérale du 16 décembre 2005 sur la protection des animaux ou l’art. 10 de la loi du 20 juin 1986 sur la chasse, n’est autorisée
-que si ladite autorisation de détention est présentée.12
+que si ladite autorisation de détention est présentée.13
 Art. 19
 
 Importation de gibier en vue de son lâcher
 
 L’OVF autorise l’importation, en vue de leur lâcher, d’animaux pouvant être chassés
 si l’Office fédéral de l’environnement confirme:
-
-12
-
 a.
+
+13
 
 l’accord des autorités compétentes pour la chasse et la protection de la
 nature et du paysage dans le canton auquel ils sont destinés;
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 4619).
+
+7
+
+453
+
+Protection de la nature et du paysage
 
 b.
 
@@ -551,15 +563,6 @@ c.
 
 le fait que les animaux sont capturés, détenus, transportés et préparés au
 lâcher de manière à pouvoir survivre sur un territoire de chasse non clôturé;
-
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008
-(RO 2008 4619).
-
-7
-
-453
-
-Protection de la nature et du paysage
 
 d.
 
@@ -583,7 +586,7 @@ auprès de l’OVF.
 2 Les récipients du caviar doivent être pourvus d’une étiquette à usage unique per-
 
 mettant une traçabilité sans faille du caviar.
-3 Le DFE peut définir sous quelle forme l’étiquette et l’inscription doivent se présen-
+3 Le DFI peut définir sous quelle forme l’étiquette et l’inscription doivent se présen-
 
 ter.
 4 Les dispositions de la législation alimentaire sont réservées.
@@ -595,12 +598,12 @@ Art. 21
 
 Restrictions ou interdictions d’importation
 
-1 Le DFE peut limiter l’importation d’animaux vivants à certaines classes d’âge et à
+1 Le DFI peut limiter l’importation d’animaux vivants à certaines classes d’âge et à
 
 certaines saisons si ces restrictions contribuent au maintien de l’espèce.
 2 Sur recommandation du Comité permanent de la CITES et au motif de violations
 
-avérées de la CITES, le DFE peut interdire provisoirement l’importation:
+avérées de la CITES, le DFI peut interdire provisoirement l’importation:
 a.
 
 de spécimens de certaines espèces en provenance de certains pays;
@@ -617,7 +620,7 @@ Art. 22
 
 Déclaration au bureau de douane
 
-1 Quiconque importe ou exporte des spécimens figurant sur la liste du DFE (art. 1,
+1 Quiconque importe ou exporte des spécimens figurant sur la liste du DFI (art. 1,
 
 al. 2) doit les déclarer au bureau de douane.
 2 Lors de la déclaration au bureau de douane, les documents requis à l’art. 7 doivent
@@ -629,7 +632,6 @@ al. 2.
 4 La déclaration n’est pas obligatoire pour les poissons, les écrevisses et leurs oeufs,
 
 s’il ne sont pas protégés par une inscription aux annexes I à III de la CITES.
-
 8
 
 Conservation des espèces
@@ -638,13 +640,13 @@ Section 3
 
 Organisation de l’exécution
 
-Art. 22a13
+Art. 22a14
 
-DFE
+DFI
 
 453
 
-1 Le DFE statue sur les amendements des annexes I et II de la CITES et sur le dépôt,
+1 Le DFI statue sur les amendements des annexes I et II de la CITES et sur le dépôt,
 
 le retrait ou la modification des réserves relatives aux annexes I et II de la CITES.
 2 Il statue sur les modifications et sur le dépôt ou le retrait d’objections relatives aux
@@ -658,7 +660,7 @@ OVF
 1 L’organe de gestion au sens de l’art. IX, par. 1, let. a, de la CITES est l’OVF.
 2 L’OVF:
 
-a.14 traite avec les autres Etats contractants et avec le Secrétariat de la CITES
+a.15 traite avec les autres Etats contractants et avec le Secrétariat de la CITES
 (art. IX, par. 2, CITES);
 b.
 
@@ -691,8 +693,8 @@ contrôle physique,
 
 fédéral de l’agriculture.
 
-13
 14
+15
 
 Introduit par le ch. I de l’O du 26 sept. 2008 (RO 2008 4619). Nouvelle teneur selon le
 ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011 (RO 2011 553).
@@ -711,10 +713,10 @@ Organes de contrôle
 
 1 Les organes de contrôle sont:
 
-a.15 l’OVF;
+a.16 l’OVF;
 b.
 
-…16
+…17
 
 c.
 
@@ -760,8 +762,8 @@ Contrôles
 
 1 Les types de contrôle sont:
 
-15
 16
+17
 
 10
 
@@ -829,7 +831,7 @@ Art. 29
 
 Contrôle des lots à l’importation
 
-1 Le DFE détermine les animaux, les plantes et les produits qui sont soumis systéma-
+1 Le DFI détermine les animaux, les plantes et les produits qui sont soumis systéma-
 
 tiquement au contrôle documentaire, au contrôle d’identité et au contrôle physique.
 Dans tous les autres cas, l’OVF ou l’un des organes de contrôle mandaté par lui
@@ -864,8 +866,8 @@ service. Les lots ne doivent pas être modifiés avant le contrôle.
 Protection de la nature et du paysage
 
 5 L’OVF peut convenir d’un lieu de contrôle dans un accord avec les destinataires
-agréés au sens de l’art. 101 de l’ordonnance du 1er novembre 2006 sur les douanes17
-et avec un entreposeur au sens de l’art. 52 de la loi du 18 mars 2005 sur les douanes18. L’accord doit préciser les modalités du stockage des spécimens jusqu’au
+agréés au sens de l’art. 101 de l’ordonnance du 1er novembre 2006 sur les douanes18
+et avec un entreposeur au sens de l’art. 52 de la loi du 18 mars 2005 sur les douanes19. L’accord doit préciser les modalités du stockage des spécimens jusqu’au
 contrôle et spécifier les inscriptions requises.
 6 D’entente avec l’Administration des douanes, l’OVF peut déléguer le contrôle des
 
@@ -913,8 +915,8 @@ Contestation de lots
 
 1 Les organes de contrôle contestent les lots:
 
-17
 18
+19
 
 12
 
@@ -1023,7 +1025,7 @@ b.
 si les documents manquants ne sont pas présentés dans le délai imparti par
 les organes de contrôle;
 
-c.19 s’il s’agit d’un bien sans maître.
+c.20 s’il s’agit d’un bien sans maître.
 2 Les spécimens confisqués sont renvoyés au pays exportateur après l’avoir consulté
 
 et aux frais de celui-ci ou transportés dans un centre de protection ou dans un autre
@@ -1031,7 +1033,7 @@ endroit que l’OVF juge approprié et conforme aux buts visés par la CITES.
 3 Lorsque
 
 l’élimination de spécimens confisqués s’impose, les dispositions de
-l’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux20
+l’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux21
 sont applicables.
 Art. 37
 
@@ -1067,7 +1069,23 @@ des effectifs.
 
 locaux et installations hébergeant des animaux ou contenant des plantes et des
 produits.
+
+20
+21
+
+14
+
+Introduite par le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 4619).
+[RO 2004 3079, 2005 4199 annexe 3 ch. II 9, 2006 5217 annexe ch. 6, 2007 2711 ch. II 2,
+2008 1189. RO 2011 2699 annexe 8 ch. I]. Voir actuellement l’O du 25 mai 2011 (RS
+916.441.22).
+
+Conservation des espèces
+
 Art. 39
+
+453
 
 Mesures suite aux contrôles
 
@@ -1075,20 +1093,6 @@ Mesures suite aux contrôles
 
 leur acquisition n’est pas apportée, les spécimens figurant aux annexes I à III sont
 séquestrés par les organes de contrôle.
-
-19
-20
-
-14
-
-Introduite par le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008
-(RO 2008 4619).
-RS 916.441.22
-
-Conservation des espèces
-
-453
-
 2 Un délai d’un mois peut être accordé au propriétaire des spécimens séquestrés pour
 
 présenter les documents manquants ou apporter la preuve de la légalité de leur
@@ -1106,7 +1110,7 @@ Art. 40
 1 Les émoluments perçus pour les décisions et prestations de l’OVF sont fixés par
 
 l’ordonnance du 30 octobre 1985 concernant les émoluments perçus par l’Office
-vétérinaire fédéral21.
+vétérinaire fédéral22.
 2 Les coûts afférents aux mesures prises suite à des contestations doivent être sup-
 
 portés par la personne assujettie à l’obligation de déclarer.
@@ -1131,18 +1135,10 @@ Art. 42
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 19 août 1981 sur la conservation des espèces est abrogée22.
-Art. 43
+L’ordonnance du 19 août 1981 sur la conservation des espèces est abrogée23.
 
-Dispositions transitoires
-
-1 Les spécimens visés à l’art. 8, al. 1, let. a à d, qui se trouvent dans des entrepôts
-
-ouverts ou dans des dépôts francs sous douane, peuvent être exportés jusqu’au
-31 décembre 2007 sans permis.
-
-21
 22
+23
 
 RS 916.472
 [RO 1981 1248 2072, 1987 1480, 1988 517 art. 20 ch. 1, 1990 867, 1991 1635,
@@ -1152,9 +1148,16 @@ RS 916.472
 15
 
 453
+Art. 43
 
 Protection de la nature et du paysage
 
+Dispositions transitoires
+
+1 Les spécimens visés à l’art. 8, al. 1, let. a à d, qui se trouvent dans des entrepôts
+
+ouverts ou dans des dépôts francs sous douane, peuvent être exportés jusqu’au
+31 décembre 2007 sans permis.
 2 Pour les spécimens visés à l’art. 8, al. 1, let. a à d stockés avant mais restant après
 
 le 31 décembre 2007 dans des entrepôts ouverts ou des dépôts francs sous douane,
