@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SH"
 number: "810.102"
-title: "Verordnung über die Rechte und Pflichten der Patientinnen und Patienten"
+title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/73146/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/73147/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14468"
 format: "pdf"
 ---
@@ -12,635 +12,793 @@ format: "pdf"
 810.102
 
 Verordnung
-über die Rechte und Pflichten der Patientinnen
-und Patienten (Patientenrechtsverordnung;
-PatV)
-vom 8. Mai 2001
+zum Gesundheitsgesetz (GesV)
+vom 26. Februar 2013
 
 Der Regierungsrat des Kantons Schaffhausen,
-in Ausführung von Art. 30d, Art. 30k und Art. 46 des Gesundheits1)
-gesetzes vom 19. Oktober 1970 ,
+in Ausführung von Art. 51 des Gesundheitsgesetzes vom 21. Mai
+1)
+2012 (GesG) ,
 verordnet:
 
 I.
 
-Allgemeine Bestimmungen
+Organe und Zuständigkeiten
 
-§ 1
-1
-Diese Verordnung regelt die Rechtsstellung der Patientinnen und Zweck und
-Patienten bei Behandlungen in den Institutionen des Gesundheits- Geltungsbereich
-wesens mit öffentlicher Trägerschaft.
+§1
+1 Das Departement des Innern nimmt alle Aufsichts- und VollZuständiges
+zugsaufgaben des Kantons gemäss GesG wahr, soweit im Rah- Departement
+men dieser Verordnung oder anderer Erlasse keine abweichenden
+Regelungen bestehen.
 2
-Für die kommunalen Alters- und Pflegeheime und für die spitalexterne Krankenpflege gelten die nachfolgenden Bestimmungen, soweit auf jene Rechtsverhältnisse kein Privatrecht anwendbar ist.
-3
-Bei öffentlich subventionierten privaten Einrichtungen und Dienstleistungen des Gesundheitswesens kann der jeweilige Subventionsgeber die Bestimmungen über die Patientenrechte anwendbar
-erklären.
-§ 2
-1
-Den Regelungen über die Patientenrechte des Gesundheitsge- Vorbehaltenes
-setzes und dieser Verordnung sind insbesondere nachfolgende Recht
-Bestimmungen vorbehalten:
-a) des Strafgesetzbuches inkl. des Nebenstrafrechts und der
-Strafprozessordnung,
-Amtsblatt 2001, S.773
+Es erteilt Bewilligungen an Personen, die in Berufen gemäss
+2)
+Bundesgesetz über die universitären Medizinalberufe (MedBG)
+selbständig tätig sind, sowie Betriebsbewilligungen an Institutionen
+im Sinne von Art. 19 ff. GesG. Es entzieht die Bewilligungen, wenn
+die Voraussetzungen im Sinne des Gesetzes nicht mehr gegeben
+sind.
+3 Es schliesst Verträge mit privaten Organisationen und ausserkantonalen Stellen ab für Leistungen, die zum Vollzug dieses Gesetzes
+notwendig sind, soweit sie nicht in die Zuständigkeit des Regierungsrates fallen.
+4
+Es ordnet die erforderlichen Massnamen an bei Organisationen
+und Personen, die im Gesundheitswesen tätig sind, kontrolliert im
+Rahmen seiner Zuständigkeit Räumlichkeiten und Einrichtungen
+und ist berechtigt, Unterlagen und Aufzeichnungen einzusehen,
+Kopien zu erstellen und Proben zu ziehen.
+
+Amtsblatt 2013, S. 331
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2014
 
 1
 
 810.102
 
-Patientenrechtsverordnung
+Organe
 
-b) des Zivilgesetzbuches betreffend die fürsorgerische Freiheitsentziehung und des Einführungsgesetzes zum Zivilgesetzbuch,
-c) der Gesundheitsgesetzgebung betreffend übertragbare Krankheiten.
-2
-Soweit Ärzte in Institutionen des Gesundheitswesens mit öffentlicher Trägerschaft befugt sind, in den Räumlichkeiten dieser Einrichtungen Personen auf eigene Rechnung zu behandeln, gilt in
-Bezug auf die Rechtsstellung der Patientinnen und Patienten öffentliches Recht, in Bezug auf die Forderungen aus ihren persönlichen Bemühungen Privatrecht.
-3
-Kann den öffentlich-rechtlichen Erlassen keine Vorschrift entnommen werden, so gelten die Vorschriften des Schweizerischen
-Zivilgesetzbuches und des Obligationenrechtes sinngemäss.
+Verordnung zum Gesundheitsgesetz (GesV)
 
-Nächste
-Angehörige
-
-§ 3
-1
-Nächste Angehörige im Sinne des Gesundheitsgesetzes und dieser Verordnung sind die von der urteilsfähigen Patientin oder dem
-urteilsfähigen Patienten bezeichneten Personen.
-2
-Ist die Patientin oder der Patient nicht urteilsfähig oder wurde keine Person bezeichnet, gelten als nächste Angehörige in nachfolgender Reihenfolge:
-a) der Ehegatte, sofern die Ehegatten nicht getrennt sind,
-b) der eheähnliche Lebenspartner oder die eheähnliche Lebenspartnerin,
-c) die handlungsfähigen direkten Nachkommen,
-d) die Eltern,
-e) die Geschwister,
-f) andere nahe Bezugspersonen.
-
-II.
-
-Freiwilliger
-Eintritt
-
-2
-
-Eintritt, allgemeine Rechte und Pflichten,
-Entlassung
-
-§ 4
-1
-Der Eintritt von Patientinnen und Patienten erfolgt im Kantonsspital und im Psychiatriezentrum in der Regel auf ärztliche Einweisung
-hin. Dies geschieht durch ein ärztliches Einweisungszeugnis, welches aufgrund einer persönlichen Untersuchung ausgestellt ist, die
-in der Regel innert 14 Tagen vor dem Eintritt stattgefunden hat. In
-Notfällen kann die ärztliche Einweisung telefonisch stattfinden.
-2
-Das ärztliche Eintrittsgesuch bzw. ein Gesuch um Eintritt ohne
-ärztliches Zeugnis ist an die verantwortliche Ärztin bzw. den verSchaffhauser Rechtsbuch 1997
-
-810.102
-
-Patientenrechtsverordnung
-
-antwortlichen Arzt der zuständigen Abteilung zu richten. Diese entscheiden aufgrund der medizinischen Dringlichkeit und der vorhandenen Plätze über Reihenfolge und Zeitpunkt der Aufnahme.
-§ 5
-Die Voraussetzungen und das Verfahren für die behördliche Ein- Behördliche
-weisung bzw. Zurückhaltung einer Person in eine Kranken- und Einweisung
-Pflegeinstitution richten sich nach den Bestimmungen des Zivilge2)
-setzbuches über die fürsorgerische Freiheitsentziehung und dem
-Einführungsgesetz zum Zivilgesetzbuch 3) bzw. nach dem Strafge4)
-5)
-setzbuch und der Strafprozessordnung .
-§ 6
-Die Patientinnen und Patienten und soweit möglich und notwen- Eintrittsdig auch ihre gesetzlichen Vertreter und nächsten Angehörigen orientierung
-werden insbesondere bei einem stationären Aufenthalt in verständlicher Weise in die Organisation und die Abläufe der sie betreuenden Institution eingeführt und über ihre Rechte und Pflichten mittels
-einer Wegleitung orientiert.
-2
-Die Namen und Funktionen der sie unmittelbar behandelnden und
-betreuenden Personen sind angemessen mitzuteilen.
+§2
+Organe des Departements des Innern sind:
+a) Gesundheitsamt;
+b) Kantonsärztlicher Dienst;
+c) Kantonale Heilmittelkontrolle;
+d) Veterinäramt.
+2 Folgende mandatierte Vertragspartner nehmen Aufgaben der
+Kantonsverwaltung wahr:
+a) Fachstelle für Gesundheitsförderung und Prävention;
+b) Ethikkommission.
 1
 
-§ 7
-1
-Die behandelnden und betreuenden Personen sind verpflichtet, Persönliche
-die Patientinnen und Patienten so wenig wie nötig einzuschränken. Freiheit,
-PersönlichkeitsSie haben deren Privatsphäre soweit zu respektieren und zu schüt- schutz,
-zen, als es mit ihrer eigenen und der öffentlichen Sicherheit, dem Datenschutz
-betrieblichen Ablauf sowie mit dem Wohlbefinden der Mitpatienten
-vereinbar ist. Sie unterstehen dem Amts- bzw. Berufsgeheimnis.
+§3
+Gesundheitsamt
+
+Kantonsärztlicher Dienst
+
+1 Das Gesundheitsamt ist die zuständige Stelle des Departementes
+in allen Belangen des Gesundheitswesens, die nicht in die Zuständigkeit anderer Organe gemäss § 2 dieser Verordnung fallen. Es
+bereitet die Geschäfte zuhanden des Departementes vor und erfüllt
+die von diesem zugewiesenen Aufgaben.
+2 Es unterstützt die übrigen Organe des Departements des Innern
+gemäss § 2 Abs. 1 in administrativer Hinsicht und stellt bei Bedarf
+die Koordination sicher.
+3 Es erteilt und entzieht die Berufsausübungs- und Praxisbewilligungen im Sinne von Art. 6 ff. GesG in allen Fällen, die nicht in die
+Zuständigkeit des Departementes gemäss § 1 Abs. 2 oder des Veterinäramtes gemäss § 23 und § 25 fallen.
+
+§4
+1 Der Kantonsärztliche Dienst umfasst
+a) die Kantonsärztin bzw. den Kantonsarzt und die Stellvertretung;
+b) fünf bis acht weitere Amtsärztinnen bzw. -ärzte;
+c) die Schulärztinnen bzw. -ärzte.
+2 Die Ärztinnen und Ärzte gemäss Abs. 1 werden vom Regierungsrat gewählt. Ihre Entschädigung wird in einem Reglement des Regierungsrates geregelt.
+3 Die Wahl der Schulärztinnen und -ärzte erfolgt nach Anhörung der
+zuständigen Schulbehörden.
+§5
+
+Aufgaben der
+Kantonsärztin
+bzw. des Kantonsarztes
+
 2
-Im Übrigen ist das Datenschutzgesetz 6) anwendbar, soweit das
-Gesundheitsgesetz und diese Verordnung keine besonderen Bestimmungen enthalten.
-§ 8
-1
-Die behandelnden und betreuenden Personen nehmen im Rah- Besondere
-der
-men der betrieblichen Möglichkeiten auf die Wünsche der Patien- Anliegen
-Patientinnen
-tinnen und Patienten Rücksicht.
-und Patienten,
-Beratung und
-2
-Die Patientinnen und Patienten können sich bei sozialen und an- Seelsorge
-derweitigen Problemen beraten lassen und haben zudem das
-Recht, eine Seelsorgerin oder einen Seelsorger beizuziehen.
+
+1 Die Kantonsärztin bzw. der Kantonsarzt berät das Departement
+des Innern und seine Organe sowie bei Bedarf die übrigen Departemente in Fragen der Gesundheitsvorsorge, der Bekämpfung
 
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+Verordnung zum Gesundheitsgesetz (GesV)
+
+810.102
+
+übertragbarer Krankheiten, der Aufsicht über die Leistungserbringer des öffentlichen Gesundheitswesens sowie der Versorgungssicherung.
+2 Im Übrigen nimmt die Kantonsärztin bzw. der Kantonsarzt zusammen mit der Stellvertretung insbesondere folgende Aufgaben
+wahr:
+a) Sicherstellung des Meldewesens und Einleitung nötiger Massnahmen zur Bekämpfung ansteckender Krankheiten im Sinne
+der Epidemiengesetzgebung des Bundes;
+b) Antragstellung an den Regierungsrat bezüglich Art und Umfang
+öffentlicher Impfungen;
+c) Regelung der Mitarbeit der Ärzteschaft bei öffentlichen Impfungen und anderen präventivmedizinischen Aufgaben;
+d) Überwachung des ärztlichen Notfalldienstes und Wahrung der
+diesbezüglich nötigen Kontakte mit der Ärzteschaft;
+e) Koordination und Beaufsichtigung des amtsärztlichen Bereitschaftsdienstes gemäss § 6;
+f) fachliche Aufsicht und Koordination der Tätigkeit der Schulärztinnen und -ärzte.
+§6
+Die folgenden Aufgaben sind durch die Amtsärztinnen bzw. -ärzte Aufgaben der
+des kantonsärztlichen Dienstes im Rahmen eines zeitlich und ört- Amtsärztinnen
+und -ärzte
+lich umfassenden Bereitschaftsdienstes wahrzunehmen:
+a) Leichenschau bei aussergewöhnlichen Todesfällen;
+b) Entscheide betreffend die fürsorgerische Unterbringung von
+Personen in Institutionen des Gesundheitswesens nach den
+3)
+Bestimmungen des Schweizerischen Zivilgesetzbuches (ZGB)
+und des Gesetzes über die Einführung des Schweizerischen Zi4)
+vilgesetzbuches (EG ZGB) , soweit keine anderen dazu berechtigten Personen verfügbar sind.
+c) Beurteilung medizinischer Fragen im Auftrag von Polizeibehörden und Gerichten sowie von Vollzugsorganen der Gesetzgebung zum Kindes- und Erwachsenenschutz.
+§7
+Die Schulärztinnen und -ärzte betreuen alle öffentlichen und pri- Aufgaben der
+vaten Kindergärten und Schulen der Primar- und Sekundarstufe I. Schulärztinnen
+und -ärzte
+2
+Sie überwachen den Gesundheitszustand sowie den Impfstatus
+der Schülerinnen und Schüler nach den Vorgaben eines Reglementes, das von der Kantonsärztin bzw. vom Kantonsarzt in Absprache mit dem Erziehungsdepartement erlassen wird.
+1
+
+Schaffhauser Rechtsbuch 1997
+
+1/2014
 
 3
 
 810.102
 
-Besuche
+Verordnung zum Gesundheitsgesetz (GesV)
 
-Pflicht zur
-Mitwirkung und
-Rücksichtnahme
+3 Sie nehmen bei Bedarf bzw. auf Anfrage der Betroffenen folgende
+weitere Aufgaben wahr:
+a) Abgabe von Empfehlungen, Erteilung von Weisungen und Einleitung der nötigen Massnahmen beim Auftreten ansteckender
+Krankheiten in den von ihnen betreuten Schulhäusern bzw.
+Klassen;
+b) Unterstützung und Beratung der Schulbehörden, der Schulleitungen und der Lehrpersonen in Fragen der Gesundheitsförderung und Prävention;
+c) Abgabe von Empfehlungen für vertiefte haus- bzw. fachärztliche
+Abklärungen zuhanden der Erziehungsberechtigten;
+d) Dispensation kranker Schülerinnen und Schüler vom Schulbesuch oder von einzelnen Fächern.
+4 Die Schuluntersuchungen können während oder ausserhalb der
+Unterrichtszeit in den Praxisräumlichkeiten der Ärztin bzw. des Arztes oder in der Schule, mit oder ohne Hilfe der Lehrerschaft, durchgeführt werden.
+5
+Die Schulärztinnen und -ärzte dokumentieren erhobene Befunde
+schriftlich zuhanden der Erziehungsberechtigten auf einem Mitteilungsblatt bzw. in einem Gesundheitsheft, das von den Erziehungsberechtigten aufzubewahren ist.
 
-Entlassung bei
-freiwilligem
-Eintritt
+§8
+Kantonale
+Heilmittelkontrolle
+
+1
+Die Kantonale Heilmittelkontrolle berät und unterstützt das Departement des Innern in allen Fragen des Heilmittelverkehrs, der Heilmittelkunde, der Heilmittelversorgung und der Tätigkeit von Heilmit5)
+telbetrieben im Sinne der Heilmittelverordnung (HMV) .
+2 Sie überwacht und vollzieht die Heilmittel-, Betäubungsmittel- und
+Chemikaliengesetzgebung, soweit nicht andere Organe damit betraut sind. Sie kontrolliert insbesondere die öffentlichen Apotheken,
+die Praxis-, Versand-, Spital- und Heimapotheken sowie die Drogerien.
+
+§9
+Veterinäramt
 
 4
 
-Patientenrechtsverordnung
-
-§ 9
-1
-Die Patientinnen und Patienten haben das Recht, innerhalb der
-allgemeinen oder im Einzelfall von der Institution festgesetzten Zeiten Besuche zu empfangen. Sie können Besuche auch ablehnen.
-Aus medizinischen Gründen kann ein Besuchsverbot angeordnet
-werden.
+1 Das Veterinäramt nimmt die bundesrechtlichen Aufgaben des
+Kantonstierarztes bzw. der Kantonstierärztin wahr. Es leitet die Bekämpfung aller tierischen Krankheiten, die staatlichen Massnahmen unterstellt sind.
 2
-Sofern die Möglichkeit besteht, sollen gehfähige Patientinnen und
-Patienten auf Wunsch ihre Besucher ausserhalb des Krankenzimmers empfangen können.
-3
-Vorbehalten bleiben abweichende Anordnungen, insbesondere
-bei Sucht- und Haftpatientinnen und -patienten sowie bei Verdacht
-auf übertragbare Krankheiten.
+Dem Veterinäramt obliegen zudem die Kontrolle der tierärztlichen
+Praxisapotheken und Abgabestellen für Tierarzneimittel sowie die
+Überwachung und der Vollzug der Tierschutz-, Lebensmittel-,
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Gesundheitsgesetz (GesV)
+
+810.102
+
+Chemikalien- und Heilmittelgesetzgebung in seinem Zuständigkeitsbereich.
 § 10
-1
-Die Patientinnen und Patienten haben die Hausordnung und Anordnungen des Personals zu befolgen und dieses bei der Untersuchung, Behandlung und Pflege soweit möglich zu unterstützen.
-2
-Sie haben auf die Mitpatientinnen und Mitpatienten Rücksicht zu
-nehmen.
+1 Die Aufgaben der Fachstelle Gesundheitsförderung und PräventiGesundheitson im Sinne von Art. 30 Abs. 2 GesG werden mit Leistungsauftrag förderung und
+des Kantons dem Verein für Jugendfragen, Prävention und Sucht- Prävention
+hilfe, Schaffhausen, übertragen.
+2 Das Departement des Innern schliesst den entsprechenden Leistungsauftrag ab. Es kann im Rahmen der verfügbaren Mittel weitere Leistungsaufträge im Sinne von Art. 30 Abs. 1 GesG an andere
+Organisationen übertragen.
+3 Die Leistungsaufträge werden unter Berücksichtigung der veränderten Bedürfnisse und der verfügbaren Mittel periodisch aktualisiert.
+
 § 11
-1
-Der Zeitpunkt der Entlassung wird von den zuständigen Ärztinnen
-und Ärzten in Absprache mit den Patientinnen und Patienten festgelegt. In der Regel werden auch die Leitung des Pflegedienstes
-bzw. des Sozialdienstes, die nachbehandelnden Ärztinnen und Ärzte und die nächsten Angehörigen konsultiert. Nötigenfalls wird eine
-Nachbetreuung vermittelt.
-2
-Urteilsfähige Patientinnen und Patienten können die Institution jederzeit verlassen. Bestehen sie entgegen dem ärztlichen Rat und
-nach erfolgter Information über Risiken und mögliche Folgen auf
-der vorzeitigen Entlassung, ist eine Erklärung zu unterzeichnen,
-dass der Austritt auf eigene Verantwortung erfolgt.
-3
-Die Entlassung entgegen dem ärztlichen Rat von nicht urteilsfähigen Patientinnen und Patienten bedarf nach entsprechender Information über Risiken und mögliche Folgen der vorzeitigen Entlassung der schriftlichen Zustimmung des gesetzlichen Vertreters.
-Fehlt ein solcher, braucht es die schriftliche Zustimmung der
-nächsten Angehörigen. In jedem Fall ist eine Erklärung zu unterzeichnen, dass der Austritt auf eigene Verantwortung erfolgt.
-4
-Die zuständigen Ärztinnen und Ärzte können urteilsfähige Patientinnen und Patienten in eine andere Abteilung der Kranken- oder
-Pflegeinstitution verlegen oder vorzeitig entlassen, wenn diese
-
-Schaffhauser Rechtsbuch 1997
-
-810.102
-
-Patientenrechtsverordnung
-
-a) die ärztlichen, therapeutischen oder pflegerischen Anordnungen wiederholt oder grob missachten oder
-b) den Betrieb in schwerwiegender Weise vorsätzlich stören und
-c) dadurch die Gesundheit der Patientin oder des Patienten nicht
-gefährdet wird.
+Die Aufgaben der Ethikkommission im Sinne von Art. 5 GesG wer- Ethikkommisden auf der Basis der vom Regierungsrat mit der Gesundheitsdi- sion
+6)
+rektion des Kantons Zürich abgeschlossenen Vereinbarung von
+der Ethikkommission des Kantons Zürich wahrgenommen.
 § 12
-Die Entlassung behördlich eingewiesener oder zurückbehaltener Entlassung
-Patientinnen und Patienten erfolgt in jedem Fall durch die Einwei- nach
-behördlicher
-sungsbehörde.
-Einweisung
-§ 13 14)
-Für den Eintritt und die Behandlung von Personen, die sich in Haft Personen in
-oder
-oder Justizvollzug befinden, treffen die einweisenden Behörden im Haft
-Justizvollzug 14)
-Einvernehmen mit der Kranken- und Pflegeinstitution die erforderlichen Sicherheitsmassnahmen.
-
-III. Information, Zustimmung, Behandlung
-§ 14
-Die Patientinnen und Patienten haben im Rahmen ihrer Möglichkei- Mitwirkungsten wahrheitsgemäss die für die Diagnose und Behandlung not- pflicht
-wendigen und nützlichen Auskünfte über ihre Person, ihren Gesundheitszustand, ihre familiären Verhältnisse und ihre Lebensumstände zu erteilen.
-§ 15
-1
-Die Informationspflicht der behandelnden Personen richtet nach Information
-Art. 30b Gesundheitsgesetz.
-2
-Die Information ist in geeigneter, verständlicher und schonender
-Weise vorzunehmen. Die Patientin oder der Patient kann diesbezügliche Besprechungen ausserhalb der Hörweite Dritter verlangen.
+Die Tätigkeit der kantonalen Organe ist grundsätzlich auf das Ge- Räumliche Zuständigkeit
+biet des Kantons Schaffhausen beschränkt.
+2 Das Departement des Innern kann ausserkantonale Stellen mit
+Aufträgen betrauen.
 3
-Wird die Information ausnahmsweise nach Art. 30b Abs. 2 Gesundheitsgesetz eingeschränkt, so ist dieser Umstand unter Angabe der Gründe in der Krankengeschichte festzuhalten.
-4
-Ist die Patientin oder der Patient urteilsfähig, jedoch unmündig
-oder entmündigt, ist auch die gesetzliche Vertretung zu informieren, wenn dies die Patientin oder der Patient wünscht oder der
-Entmündigungsgrund in direktem Zusammenhang mit der Behandlung steht.
+Die Organe des Kantons können mit Zustimmung des Departementes Aufträge anderer Kantone wahrnehmen, wenn die Erfüllung
+der innerkantonalen Aufgaben dadurch nicht beeinträchtigt wird
+und eine kostendeckende Finanzierung gesichert ist.
+4 Die Wahrnehmung von Aufgaben für die Gemeinde Büsingen
+richtet sich nach den Bestimmungen des Vertrages vom 23. November 1964 zwischen der Schweizerischen Eidgenossenschaft
+und der Bundesrepublik Deutschland über die Einbeziehung der
+Gemeinde Büsingen am Hochrhein in das schweizerische Zollge7)
+biet .
+1
+
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2014
 
 5
 
 810.102
 
-Zustimmung
+Verordnung zum Gesundheitsgesetz (GesV)
 
-Ausdehnung
-von
-Operationen
+II.
 
-Patientenverfügung
+Bewilligungen
+
+§ 13
+Bewilligungspflichtige Berufe
+
+Einer Bewilligungspflicht im Sinne von Art. 6 ff. GesG untersteht die
+Tätigkeit in den folgenden Berufen:
+1. alle universitären Medizinalberufe im Sinne des MedBG;
+2. Psychotherapeutinnen und Psychotherapeuten nach den Bestimmungen des Bundesgesetzes über die Psychologieberufe
+8)
+(PsyG) ;
+3. folgende Berufe mit landesweit anerkannten Diplomen der Tertiärstufe:
+a) Augenoptikerin bzw. Augenoptiker;
+b) Dentalhygienikerin bzw. Dentalhygieniker;
+c) Drogistin bzw. Drogist;
+d) Ergotherapeutin bzw. Ergotherapeut;
+e) Ernährungsberaterin bzw. Ernährungsberater;
+f) Hebamme bzw. Entbindungspfleger;
+g) Logopädin bzw. Logopäde;
+h) Orthoptistin bzw. Orthoptist;
+i) Pflegefachfrau bzw. Pflegefachmann;
+j) Physiotherapeutin bzw. Physiotherapeut;
+k) Zahntechnikerin bzw. Zahntechniker;
+l) Rettungssanitäterin bzw. Rettungssanitäter;
+m) Osteopathin bzw. Osteopath;
+4. folgende Berufe mit landesweit anerkannten Fähigkeitsausweisen der Sekundarstufe II:
+a) Medizinische Masseurin bzw. Medizinischer Masseur;
+b) Podologin bzw. Podologe;
+5. Naturheilpraktikerinnen bzw. Naturheilpraktikern gemäss §§
+43 ff.
+§ 14
+
+Umfang der
+Bewilligung
 
 6
 
-Patientenrechtsverordnung
-
-§ 16
-1
-Die behandelnde Ärztin oder der behandelnde Arzt kann insbesondere vor grösseren oder mit erheblichen Risiken verbundenen
-Behandlungen verlangen, dass die Zustimmung nach Art. 30c Abs.
-1 und 2 Gesundheitsgesetz schriftlich erteilt wird.
-2
-Wird die Zustimmung zu einer Behandlung nach erfolgter Information und entgegen dem ärztlichen Rat von der Patientin oder vom
-Patienten, von der gesetzlichen Vertretung oder von der durch die
-Vormundschaftsbehörde bezeichneten Person verweigert, ist dies
-unterschriftlich zu bestätigen. Kann die Unterschrift nicht beigebracht werden, hat die zuständige Ärztin oder der zuständige Arzt
-dies schriftlich unter Angabe der Gründe festzuhalten.
-3
-Eine von der betroffenen Person in urteilsfähigem Zustand zum
-voraus geäusserte Zustimmung oder andere Willensäusserung ist
-zu befolgen, wenn diese klar dokumentiert ist und keine Anhaltspunkte dafür bestehen, dass diese sich seit der Äusserung geändert hat.
-§ 17
-Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen
-über das der Patientin oder dem Patienten bekanntgegebene Mass
-hinaus ausgedehnt werden muss, damit eine ernsthafte Gesundheitsgefährdung oder ein nicht wieder gut zu machender Nachteil
-vermieden werden kann, sind die operierenden Ärztinnen und Ärzte
-zur Ausweitung berechtigt, wenn damit im Interesse und mit mutmasslicher Zustimmung der Patientin oder des Patienten gehandelt
-wird.
-§ 18
-1
-Von urteilsfähigen Patientinnen und Patienten schriftlich verfasste
-Verfügungen, worin sie gewisse Behandlungsmethoden und Eingriffe erlauben oder ablehnen, insbesondere die Ergreifung lebensverlängernder Massnahmen oder im Falle des Todes die Vornahme einer Obduktion oder die Entnahme eines Organs, sind zu befolgen.
-2
-Schriftliche Patientenverfügungen sind in folgenden Fällen unbeachtlich:
-a) wenn die Patientin oder der Patient im Zeitpunkt der beabsichtigten Massnahme urteilsfähig ist und die Patientenverfügung
-nicht mehr bestätigt,
-b) wenn Anhaltspunkte dafür bestehen, dass die Patientin oder
-der Patient vor Eintritt der Urteilsunfähigkeit den Willen geändert hat,
+Die Bewilligung umfasst diejenigen Tätigkeiten, zu denen die betroffene Person gemäss dem für die Zulassung massgeblichen Fähigkeitsausweis bzw. der zugrunde liegenden Aus- und Weiterbildung befähigt ist.
 
 Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Gesundheitsgesetz (GesV)
 
 810.102
 
-Patientenrechtsverordnung
-
-c) soweit sie gegen gesetzliche Vorschriften verstossen.
-3
-Wenn eine Klarstellung mit der Patientin oder dem Patienten nicht
-möglich ist, sind die nächsten Angehörigen anzuhören.
-4
-Im Übrigen sind die entsprechenden Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften massgebend.
-§ 19
-1
-Der Behandlungsauftrag zwischen der Patientin oder dem Patien- Behandlungsten und der behandelnden Institution umfasst alle Vorkehren, die auftrag
-nach den Erkenntnissen der medizinischen Wissenschaft zur Besserung des Gesundheitszustandes nötig sind.
+§ 15
+Für folgende Verrichtungen ist keine Bewilligung erforderlich:
+Bewilligungsa) Anwendungen bei gesunden Personen, um das Wohlbefinden freie Bereiche
+oder die Leistungsfähigkeit zu steigern;
+b) ungefährliche hautverletzende Eingriffe wie z.B. kapilläre Blutentnahmen;
+c) einfache Hand- und Fusspflege;
+d) Schulung und Beschäftigung von Personen mit Behinderungen;
+e) Ernährungsberatung gesunder Personen;
+f) Anfertigen und Anpassen von äusseren Hilfsgeräten wie Armund Beinprothesen, Stützapparaten und Hörgeräten;
+g) Verkauf von Fertig-Lesebrillen;
+h) psychologische Beratung gesunder Personen.
+§ 16
+1 Eine Bewilligung wird erteilt, wenn die Voraussetzungen gemäss
+VoraussetzunArt. 7 GesG erfüllt sind, eine anerkannte Ausbildung im Sinne von gen
+§ 13 nachgewiesen ist und die Anforderungen bezüglich Weiterbildung bzw. Berufserfahrung gemäss § 17 erfüllt sind.
 2
-Die Patientin oder der Patient kann jederzeit die Vornahme einzelner Behandlungen ablehnen oder den Behandlungsauftrag
-gänzlich widerrufen. Wird entgegen dem ärztlichen Rat auf dem
-Abbruch der Behandlung bestanden, so ist dies auf Verlangen der
-behandelnden Ärztin oder des behandelnden Arztes unterschriftlich
-zu bestätigen.
+Das Gesundheitsamt kann weitere Fähigkeitsausweise anerkennen, wenn der Nachweis einer ausreichenden fachlichen Ausbildung in einem klar definierten Bereich erbracht wird.
 3
-Ärztinnen und Ärzte sowie Pflegepersonen sind nicht verpflichtet,
-verlangte Behandlungen durchzuführen, wenn sie dies aus medizinischer, therapeutischer und pflegerischer Sicht oder aus ethischen
-Gründen nicht verantworten können.
-§ 20
-1
-Im Einvernehmen mit den betroffenen Patientinnen und Patienten Nachbesind die einweisenden oder nachbehandelnden Ärztinnen und Ärz- handlung
-te und in geeigneter Weise auch andere sie weiterbetreuende Personen über die Diagnose und den Gesundheitszustand sowie über
-die weiteren erforderlichen Massnahmen zu orientieren.
-2
-Die betroffenen Patientinnen und Patienten und gegebenenfalls
-ihre nächsten Angehörigen sind über die Pflege und Behandlung
-nach der Entlassung zu unterrichten. Nach Möglichkeit sollen sie
-zur Selbsthilfe angeleitet oder auf geeignete Hilfsdienste aufmerksam gemacht werden.
+Bestehen Zweifel, ob ein Fähigkeitsausweis anerkannt werden
+kann, so hat sich die Gesuchstellerin bzw. der Gesuchsteller einer
+Prüfung zu unterziehen. Diese wird von einer durch das Gesundheitsamt zu bestimmenden Instanz abgenommen, welche das Prüfungsprogramm festlegt.
 
-IV. Krankengeschichte
-§ 21
-1
-Über die Patientin oder den Patienten wird eine Krankengeschich- Krankente geführt. Sie kann schriftlich oder elektronisch geführt werden. geschichte
-Die Authentizität der Eintragungen und der Dokumente muss jederzeit gewährleistet sein.
+§ 17
+1 In den Berufen gemäss MedBG und PsyG (§ 13 Ziff. 1 und 2)
+Weiterbildung,
+müssen die bundesrechtlichen Weiterbildungs-Anforderungen er- Berufserfahrung
+füllt sein.
+2
+Die eigenverantwortliche Ausübung anderer Berufe setzt eine
+zumindest zweijährige praktische Berufserfahrung nach abgeschlossener Grundausbildung voraus.
+
+§ 18
+1 Personen, die über die Berufsausübungsbewilligung eines andeKantonswechsel
+ren Kantons verfügen, können ihre Tätigkeit nach den Regeln des
+9)
+Bundesgesetzes über den Binnenmarkt (BGBM) in den Kanton
+Schaffhausen verlegen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2014
 
 7
 
 810.102
 
-Patientenrechtsverordnung
+Verordnung zum Gesundheitsgesetz (GesV)
 
-2
-Zur Krankengeschichte gehören sämtliche Aufzeichnungen und
-Berichte aus dem Behandlungsverhältnis, insbesondere über
-a) die eigenen anamnestischen Angaben,
-b) die Ergebnisse apparativer Untersuchungen wie namentlich
-Röntgenbilder, Laborbefunde, EKG- und EEG-Befunde,
-c) die Diagnose,
-d) die medizinischen, therapeutischen und pflegerischen Massnahmen,
-e) den klinischen Status,
-f) die Operationen,
-g) die Ergebnisse von Tests,
-h) allfällige Eingriffe nach dem Tod des Patienten.
-3
-Die Krankengeschichte muss durch angemessene organisatorische und technische Massnahmen gegen unbefugte Einsicht, unbefugtes Bearbeiten und gegen Verlust geschützt werden.
+2 Bei Personen, die in einem nach Schaffhauser Recht nicht geregelten Beruf tätig sind, wird eine Bewilligung nur erteilt, wenn die im
+anderen Kanton bewilligte Tätigkeit dort während mindestens drei
+Jahren faktisch ausgeübt wurde.
 
-Aufbewahrung
-und
-Herausgabe
+§ 19
+Personen mit
+ausländischem
+Fähigkeitsausweis
 
-§ 22
-1
-Die Krankengeschichte einschliesslich der entsprechenden Datenträger bleibt im Eigentum der Kranken- oder Pflegeinstitution
-und wird während mindestens 10 Jahren nach Abschluss der letzten Behandlung aufbewahrt.
-2
-Nach Ablauf der Mindestaufbewahrungsfrist können Patientinnen
-und Patienten die Vernichtung oder die Herausgabe der Krankengeschichte verlangen, wenn für deren weitere Aufbewahrung durch
-die Institution im Interesse der Patientin oder des Patienten oder
-der öffentlichen Gesundheit kein Bedarf mehr besteht.
-3
-Während der gesamten Aufbewahrungsdauer bleibt das Einsichtsrecht in die Krankengeschichte gewahrt.
+1 Bewilligungen an Personen, die über einen Fähigkeitsausweis
+bzw. Weiterbildungstitel aus einem Mitgliedstaat der EU oder der
+EFTA verfügen, werden erteilt, wenn eine Bestätigung der zuständigen Stelle des Bundes betreffend die Gleichwertigkeit vorliegt
+und die übrigen Voraussetzungen gemäss § 16 erfüllt sind.
+2 Bewilligungen an Personen mit einem Fähigkeitsausweis bzw.
+Weiterbildungstitel aus den übrigen Ländern können erteilt werden,
+wenn die genügende Versorgung der Bevölkerung anderweitig
+nicht gewährleistet werden kann und eine ausreichende Qualifikation vorliegt.
 
-§ 23
-Einsichtsrecht in 1 Den Patientinnen und der Patienten wird unter Vorbehalt von Art.
-die Kranken30d Abs. 2 Gesundheitsgesetz Einsicht in sämtliche zur Krankengeschichte
-geschichte gehörenden Unterlagen gewährt oder Kopien davon erstellt. Auf Wunsch erläutern die behandelnden Ärztinnen und Ärzte
-die Aufzeichnungen und Unterlagen.
-2
-In Streitfällen betreffend das Einsichtsrecht sind den für die Erledigung zuständigen Behörden sämtliche für die Beurteilung des
-Streitfalles notwendigen Dokumente der Krankengeschichte herauszugeben.
+§ 20
+Bewilligungen
+mit Auflagen
+und Einschränkungen
+
+Bewilligungen können insbesondere in den folgenden Fällen mit
+Auflagen und Einschränkungen verbunden werden:
+a) Personen, die in einem Anstellungsverhältnis tätig sind;
+b) Personen, die in reduziertem Umfang im Kanton Schaffhausen
+tätig sind;
+c) Personen mit ausländischen Fähigkeitsausweisen;
+d) Personen mit übergangsrechtlicher Zulassung im Sinne von §§
+43 ff.
+§ 21
+
+Befristung der
+Bewilligung
 
 8
 
+1
+Bewilligungen gemäss Art. 7 GesG werden in der Regel bis zum
+Eintritt der Inhaberin bzw. des Inhabers ins ordentliche Rentenalter
+befristet. Sind die Bewilligungsvoraussetzungen weiterhin erfüllt,
+kann die Bewilligung auf Gesuch hin befristet erneuert werden.
+2
+In besonderen Fällen, insbesondere bei den in § 20 benannten
+Personen, kann die Bewilligung auf eine kürzere Zeit befristet werden.
+3
+Eingeschränkte Bewilligungen im Sinne von Art. 10 GesG werden
+für die Dauer von längstens fünf Jahren erteilt. Sie können mehrmals verlängert werden.
+
 Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Gesundheitsgesetz (GesV)
 
 810.102
 
-Patientenrechtsverordnung
+§ 22
+Eine Bewilligung erlischt im Sinne von Art. 9 lit. a und b GesG, Erlöschen nicht
+wenn die bewilligte Tätigkeit nicht innerhalb von 12 Monaten nach genutzter BewilEintritt der Rechtskraft aufgenommen oder während 12 Monaten ligungen
+nicht ausgeübt wird. In begründeten Fällen kann diese Frist verlängert werden.
+§ 23
+1 Angehörige ausländischer Staaten, die auf Grund staatsvertragliTätigkeit an
+cher Bestimmungen einen reglementierten Gesundheitsberuf in der mehreren
+Schweiz ohne Bewilligung während längstens 90 Tagen pro Jahr Standorten
+selbstständig ausüben dürfen, haben sich vor Erbringung der
+Dienstleistung beim Staatssekretariat für Bildung, Forschung und
+Innovation (SBFI) zu melden. Bei Beibehaltung der Leistungserbringung ist die Meldung jährlich zu wiederholen.
+2 Personen mit Berufszulassung in einem anderen Kanton, die
+während längstens 90 Tagen pro Kalenderjahr im Kanton Schaffhausen tätig sein können, haben sich beim Gesundheitsamt (Humanmedizin) bzw. beim Veterinäramt (Tiermedizin) jährlich zu melden. Einschränkungen und Auflagen des hauptzuständigen Kantons gelten auch für die Tätigkeit im Kanton Schaffhausen.
+3 Die Tätigkeit kann aufgenommen werden, wenn die zuständigen
+Stellen die Erfüllung der entsprechenden Voraussetzungen bestätigt haben und der Eintrag der betroffenen Personen ins entsprechende Register erfolgt ist.
 
 § 24
-1
-Die Einsicht wird auf mündliches oder schriftliches Gesuch hin Ausübung des
-Einsichtsrechts
-gewährt.
-2
-Die Kranken- oder Pflegeinstitution kann die Einsicht durch
-Vertreterinnen und Vertreter von Patientinnen und Patienten vom
-schriftlichen Nachweis ihrer Berechtigung abhängig machen.
+1 Personen, die in einem bewilligungspflichtigen Beruf im AnstelPersonen im
+lungsverhältnis fachlich eigenverantwortlich tätig sind, benötigen Anstellungsverhältnis
+grundsätzlich eine eigene Bewilligung.
+2 Personen mit Bewilligung in einem Beruf gemäss MedBG sind berechtigt, Personen mit Berufen gemäss § 13 Ziff. 3 und 4 bewilligungsfrei anzustellen, soweit deren Tätigkeit hauptsächlich auf die
+Behandlung von Patientinnen und Patienten der Arbeitgeberin bzw.
+des Arbeitgebers ausgerichtet ist.
 3
-Die Einsicht erfolgt in der Regel unentgeltlich. Verursacht die Einsichtnahme einen erheblichen Verwaltungsaufwand oder wird in
-derselben Angelegenheit wiederholt Einsicht verlangt, so kann eine
-kostendeckende Gebühr erhoben werden.
-4
-Die Anfertigung von Kopien erfolgt in der Regel gegen eine kostendeckende Gebühr.
-§ 25
-1
-Die Einsicht in die Krankengeschichte durch Dritte und die Ertei- Einsicht durch
-und
-lung von Auskünften an Dritte richtet sich nach Art. 30d Abs. 3 Ge- Dritte
-Auskünfte an
-sundheitsgesetz.
-Dritte
-2
-Bei unmündigen oder entmündigten Patientinnen und Patienten
-steht das Recht auf Einsicht und Auskunft auch der gesetzlichen
-Vertretung zu, es sei denn, die urteilsfähige Patientin oder der urteilsfähige Patient bestimme etwas anderes oder es sind daraus für
-die Patientin oder den Patienten erhebliche Nachteile zu erwarten.
-3
-Die nächsten Angehörigen einer verstorbenen Patientin oder eines verstorbenen Patienten können Einsicht in die Krankengeschichte nehmen, soweit sie dafür ein besonders schützenswertes
-Interesse glaubhaft machen können.
-4
-Im Übrigen gelten die §§ 23 und 24 sinngemäss.
-
-V. Behandlung und Betreuung Sterbender,
-Todesfeststellung
-§ 26
-1
-Sterbende haben Anspruch auf eine angepasste Betreuung, Pfle- Behandlung und
-ge und Begleitung sowie auf grösstmögliche Linderung ihrer Leiden Betreuung
-Sterbender
-und Schmerzen im Sinne der Palliativmedizin und -pflege.
-2
-Die nächsten Angehörigen und Bezugspersonen werden in der
-Sterbebegleitung unterstützt und betreut.
+Inhaberinnen und Inhaber von Bewilligungen in Berufen gemäss §
+13 Ziff. 3 und 4 können eine Person mit analoger Berufsqualifikation bewilligungsfrei anstellen, solange das Arbeitspensum der angestellten Person das eigene Pensum nicht übersteigt.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2014
 
 9
 
 810.102
 
-Patientenrechtsverordnung
+Verordnung zum Gesundheitsgesetz (GesV)
 
-Todesfeststellung
+Stellvertretung
+
+Sind Personen in der Ausübung ihrer Tätigkeit vorübergehend
+verhindert, können sie sich vertreten lassen.
+2 Stellvertreterin bzw. Stellvertreter kann sein, wer die Grundausbildung des betroffenen Berufs abgeschlossen hat und in der erforderlichen Weiterbildung weit fortgeschritten ist.
+3 Stellvertretungen durch Personen ohne eigene Berufszulassung
+unterstehen der Bewilligungspflicht durch das Gesundheitsamt
+(Humanmedizin) bzw. des Verterinäramtes (Tiermedizin).
+4 Stellvertretungen sind im Regelfall auf 90 Tage pro Kalenderjahr
+befristet. Verlängerungen in begründeten Fällen sind möglich.
+
+§ 25
+1
+
+§ 26
+Tätigkeit im
+Rahmen der
+Aus-, Weiterund Fortbildung
+
+1 Pro Person mit eigener Berufszulassung kann in der Regel nur
+eine Assistentin bzw. ein Assistent gemäss Art. 12 GesG bewilligungsfrei angestellt werden. Die Aufteilung auf zwei Personen ist
+zulässig, wenn der Gesamtrahmen von 100 Stellenprozent nicht
+überschritten wird.
+2 Bei längerer Abwesenheit der Inhaberin bzw. des Inhabers der
+Bewilligung ist für die Assistentin bzw. den Assistenten eine Bewilligung im Sinne von § 24 Abs. 1 oder eine Stellvertreter-Bewilligung
+gemäss § 25 Abs. 3 einzuholen.
 
 § 27
-Für die Todesfeststellung sind die entsprechenden Richtlinien der
-Schweizerischen Akademie der Medizinischen Wissenschaften
-massgebend.
+Mitteilungspflicht bei Veränderungen
 
-VI. Obduktion
+Wesentliche Änderungen, die eine Bewilligung betreffen, wie Modifikationen in Art und Umfang der bewilligten Tätigkeit oder Änderungen der Praxisadresse, sowie Tatsachen, die das Erlöschen einer Bewilligung zur Folge haben, müssen dem Gesundheitsamt
+unaufgefordert und unverzüglich gemeldet werden.
 
-Obduktion
-
-Einsicht in den
-Obduktionsbefund
-
+III. Tätigkeit in Institutionen des Gesundheitswesens
 § 28
-1
-Die Durchführung einer Obduktion ist nur unter den Voraussetzungen von Art. 30j Gesundheitsgesetz zulässig.
-2
-Ist eine Obduktion aus medizinischer Sicht angezeigt und hat sich
-die verstorbene Person zu Lebzeiten zur Frage einer allfälligen
-Obduktion nicht geäussert, so sind die nächsten Angehörigen umgehend über den Todeseintritt zu informieren, damit diese einer allfälligen Obduktion widersprechen können.
-3
-Das zuständige Departement hat das im Gesundheitsgesetz verankerte Widerspruchsmodell auf geeignete Weise der Schaffhauser Bevölkerung zur Kenntnis zu bringen.
-§ 29
-Die nächsten Angehörigen und die gesetzliche Vertretung können
-Einsicht in den Obduktionsbefund verlangen. Ein besonders schützenswertes Interesse ist dafür nicht nötig.
-
-VII. Besondere Bestimmungen für psychisch
-kranke, süchtige und zwangseingewiesene
-Personen
-
-Eintritt
+Betriebsbewilligung
 
 10
 
-§ 30
+Gesuche um Betriebsbewilligungen für Institutionen des Gesundheitswesens im Sinne von Art. 19 GesG sind beim Departement
+des Innern nach den Weisungen des Gesundheitsamtes einzureichen.
+2 Bestehende Bewilligungen werden periodisch, zumindest alle
+zehn Jahre, überprüft und den aktuellen Verhältnissen angepasst.
 1
-Die Patientinnen und Patienten haben den Eintritt auf eigenes
-Begehren durch Unterzeichnung eines Aufnahmegesuches zu bestätigen. Wenn sie dazu nicht in der Lage sind, sind die Umstände
-der Aufnahme zu protokollieren.
-2
-Bei Notfallpatienten ohne ärztliches Zeugnis hat der Chefarzt dafür zu sorgen, dass der Bezirksarzt die Patientin oder den Patienten innert dreier Tage untersucht und gegebenenfalls das Einweisungszeugnis ausstellt.
 
 Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Gesundheitsgesetz (GesV)
 
 810.102
 
-Patientenrechtsverordnung
+3 Die Institutionen sind verpflichtet, Massnahmen zur Qualitätssicherung nach landesüblichen Normen nachzuweisen.
 
+§ 29
+1 Personen, welche medizinische Abteilungen von Institutionen des
+HauptverantGesundheitswesens verantwortlich leiten, bedürfen einer auf die wortliches
+entsprechende Funktion bezogenen Berufsausübungsbewilligung. Fachpersonal
+2 Die Bewilligung wird erteilt, wenn die Person in leitender Stellung
+die Zulassungsvoraussetzungen für die ausgeübte Tätigkeit erfüllt.
+Eine ausreichende persönliche Präsenzzeit sowie eine qualifizierte
+Stellvertretung bei Abwesenheit sind sicherzustellen.
+3 Berufszulassungen, die auf die Tätigkeit in einer Institution bezogen sind, erlöschen beim Austritt aus der Institution.
+
+§ 30
+1 Die Anstellung weiterer Fachpersonen ist bewilligungsfrei zuläsWeiteres Persig, wenn die Leitung der entsprechenden Abteilung sowie deren sonal
+Stellvertretung durch hauptamtlich angestellte Personen mit Berufsausübungsbewilligung im entsprechenden Fachbereich wahrgenommen werden und die übrigen in der Betriebsbewilligung der
+Institution festgehaltenen Rahmenvorgaben gewahrt bleiben.
+2 Die Beschäftigung von Assistentinnen und Assistenten ist ohne
+Bewilligung zulässig, wenn eine angemessene Beaufsichtigung
+durch eine zugelassene Medizinalperson gewährleistet ist.
+
+IV. Berufspflichten
 § 31
-Die zuständigen Ärztinnen und Ärzte können Patientinnen und Pa- Beschäftigung
-tienten aus therapeutischen Gründen beschäftigen. Ein Rechtsanspruch auf Beschäftigung oder Entschädigung derselben besteht
-nicht.
-§ 32
-Die verantwortlichen Ärztinnen und Ärzte gewähren Patientinnen Ausgang,
-und
-und Patienten Ausgang oder Urlaub oder gestatten die Aufnahme Urlaub
-auswärtige
-von Arbeit ausserhalb der Kranken- oder Pflegeinstitution, wenn Arbeit
-der Zustand der Patientinnen und Patienten es erlaubt.
-§ 33
 1
-Die Anordnung von freiheitsbeschränkenden Massnahmen richtet Freiheitssich nach Art. 30e - 30i Gesundheitsgesetz. Massnahmen nach Art. beschränkende
-Massnahmen
-30e und Art. 30f Gesundheitsgesetz dürfen nur von der verantwortlichen Ärztin oder vom verantwortlichen Arzt angeordnet werden.
-2
-Freiheitsbeschränkende Massnahmen dürfen nur so lange angewendet werden, wie die Situation dauert, die sie verursacht hat. Die
-Anwendung von Zwang hat unter grösstmöglicher Schonung der
-betroffenen Person zu erfolgen.
-3
-Die verantwortliche Ärztin oder der verantwortliche Arzt hat für eine geeignete Sicherung, Betreuung und Überwachung der Patientin oder des Patienten zu sorgen. Die Verantwortlichen überprüfen
-die Notwendigkeit der Fortführung der Massnahme in angemessenen Abständen. Sie orientieren die ärztliche Leitung der Institution
-regelmässig über den Zustand der betroffenen Person.
-4
-Die behandelnden Institutionen können über die Durchführung
-freiheitsbeschränkender Massnahmen Richtlinien erlassen. Diese
-bedürfen für ihre Gültigkeit der Genehmigung durch das zuständige
-Departement.
-
-VIII. Besondere Bestimmungen für Heilversuche
-und wissenschaftliche Versuche
-§ 34
-1
-Heilversuch ist die Behandlung mit neuartigen, wissenschaftlich Begriffe
-noch nicht abgesicherten Methoden und Mitteln, um eine Heilung
-oder Besserung des Gesundheitszustandes von Patientinnen oder
-Patienten zu erreichen.
+Die Beistandspflicht gemäss Art. 13 Abs. 1 lit. g GesG bezieht Beistandspflicht
+sich auf die spezifischen fachlichen Qualifikationen der einzelnen
+Berufe. Sie gilt auch, wenn die hilfesuchende Person der zum Beistand aufgerufenen Person nicht bekannt ist.
+2 Die Beistandspflicht von Personen in Medizinalberufen gemäss
+MedBG gilt als erfüllt, wenn sich die Medizinalperson persönlich
+des Falles angenommen oder dafür gesorgt hat, dass eine qualifizierte Stellvertretung für sie einspringt.
+3 Die angerufene Person entscheidet verantwortlich, ob ihre persönliche Anwesenheit notwendig ist oder ob sie sich mit einer telefonischen Beratung oder einer Beratung durch eine Drittperson begnügen kann.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2014
 
 11
 
 810.102
 
-Patientenrechtsverordnung
+Verordnung zum Gesundheitsgesetz (GesV)
 
-2
-Wissenschaftlicher Versuch ist die Behandlung von Personen mit
-neuartigen, wissenschaftlich noch nicht abgesicherten Methoden
-und Mitteln zu ausschliesslich oder vorwiegend wissenschaftlichen
-Zwecken.
+Überweisungsund Meldepflicht
 
-3
+Wenn der Zustand einer Patientin bzw. eines Patienten eine Abklärung oder Behandlung erfordert, welche die eigenen Kompetenzen übersteigt (Art. 13 Abs. 1 lit. a GesG), so muss die Patientin
+bzw. der Patient an eine Medizinalperson bzw. eine Institution mit
+entsprechenden Spezialkenntnissen überwiesen werden.
+2 In allen Fällen, in denen Anzeichen für eine anzeigepflichtige
+Krankheit bestehen, ist der Kantonsärztliche Dienst zu benachrichtigen.
 
-Versuche dieser Art dürfen nur durchgeführt werden, wenn sie
-nach den Bestimmungen der Verordnung über Heilversuche und
-wissenschaftliche Versuche am Menschen 7) zugelassen bzw. bewilligt sind. 12)
-
-§ 35 13)
-§ 36 13)
-
-IX. Rechtsschutz und Haftung
-
-Rechtsschutz
-und Haftung
-
-§ 37
+§ 32
 1
-Patientinnen und Patienten, ihnen nahestehende Personen und
-die nächsten Angehörigen sowie gegebenenfalls die gesetzliche
-Vertretung, können sich bei der Leitung der Kranken- oder Pflegeinstitution wegen Verletzung ihrer Rechte beschweren.
+
+§ 33
+Notfalldienst
+
+1 Die Organisation und die Koordination des Notfalldienstes der dazu verpflichteten humanmedizinischen Berufe gemäss Art. 24
+GesG wird den entsprechenden Standesorganisationen übertragen:
+a) der Kantonalen Ärztegesellschaft Schaffhausen;
+b) der Kantonalen Zahnärztegesellschaft Schaffhausen;
+c) dem Apothekerverein Schaffhausen.
 2
-Die Leitung der Institution versucht die Beschwerde im Einvernehmen mit der Beschwerdeführerin oder dem Beschwerdeführer
-direkt zu erledigen. Kann keine gütliche Einigung erzielt werden,
-trifft sie beförderlich einen schriftlichen Entscheid.
+Die genannten Organisationen legen die Einzelheiten des Notfalldienstes in Reglementen fest, die dem Departement des Innern zur
+Kenntnis zu bringen sind.
 3
-Für das weitere Verfahren ist das Verwaltungsrechtspflegegesetz 8) anwendbar.
+Die Tierärztinnen und Tierärzte organisieren den Notfalldienst in
+gegenseitiger Absprache, unter Mitteilung an das Veterinäramt.
 4
-Vorbehalten bleiben die besonderen Bestimmungen bei der Anordnung einer Zwangsbehandlung nach Art. 30e des Gesundheitsgesetzes 9) sowie die Bestimmungen des Haftungsgesetzes 10)
-über die Geltendmachung von Ansprüchen gegen den Staat aufgrund rechtswidriger Schädigungen von Patientinnen und Patienten.
+Der Notfalldienst ist rund um die Uhr zu gewährleisten und so zu
+organisieren, dass er innert nützlicher Zeit beansprucht werden
+kann.
 
-X. Schlussbestimmung
+§ 34
+Ersatzabgabe
 
-Inkrafttreten
+1 Ist eine zum Notfalldienst verpflichtete Person aus objektiven
+Gründen verhindert, Notfalldienst zu leisten, kann sie die zuständige Standesorganisation auf Gesuch hin von der Pflicht zur Notfalldienstleistung befreien.
+2
+Die Einzelheiten betreffend die Ersatzabgabe sind in den Reglementen gemäss § 33 Abs. 2 zu regeln.
+3 Die Abgabe bleibt auf höchstens Fr. 3'000.- pro Person und Jahr
+begrenzt. Für Personen, die nur teilzeitlich im Kanton Schaffhausen
+tätig sind, sind reduzierte Sätze festzulegen.
+
+§ 35
+Aufzeichnungen
 
 12
 
-§ 38
-1
-Diese Verordnung tritt am 1. Juli 2001 in Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen 11) und in die kantonale
-Gesetzessammlung aufzunehmen.
+1 Die Aufzeichnungen über die Berufsausübung im Sinne von Art.
+14 GesG können schriftlich oder elektronisch geführt werden. Die
 
 Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Gesundheitsgesetz (GesV)
 
 810.102
 
-Patientenrechtsverordnung
+Authentizität der Eintragungen und der Dokumente muss jederzeit
+gewährleistet sein.
+2 Die Aufzeichnungen von Personen in Medizinalberufen gemäss
+MedBG (Krankengeschichten) umfassen alle Erkenntnisse, Aktivitäten und Berichte aus dem Behandlungsverhältnis.
+3 Die Aufzeichnungspflicht von Angehörigen anderer Gesundheitsberufe beschränkt sich auf Tätigkeiten, die sie aufgrund von ärztlichen Anweisungen bzw. Rezepten erfüllen, sowie auf ihre weiteren
+bewilligungspflichtigen Tätigkeiten zugunsten von kranken bzw.
+beeinträchtigten Personen.
+§ 36
+Die Aufzeichnungen müssen durch angemessene organisatori- Aufbewahsche und technische Massnahmen gegen unbefugte Einsicht, un- rungspflicht
+befugtes Bearbeiten und gegen Verlust geschützt werden.
+2 Die Aufzeichnungen einschliesslich der entsprechenden Datenträger bleiben im Eigentum der verantwortlichen Leistungserbringer.
+3 Krankengeschichten im Sinne von § 35 Abs. 2 sind während mindestens zehn Jahren nach Abschluss der letzten Behandlung aufzubewahren. Für andere Aufzeichnungen gilt eine Aufbewahrungspflicht von fünf Jahren.
+1
 
-Fussnoten:
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-
-SHR 810.100.
-SR 210; Art. 397a ff.
-SHR 210.100; Art. 69a ff.
-SR 311.0; Art. 43 ff.
-SHR 320.100.
-SHR 174.100.
-SHR 812.112.
-SHR 172.200.
-Art. 30i Gesundheitsgesetz.
-SHR 170.300.
-Amtsblatt 2001, S. 773.
-Eingefügt durch RRB vom 25. Juni 2002, in Kraft getreten am 1. Januar 2003 (Amtsblatt 2002, S. 980).
-13) Aufgehoben durch RRB vom 25. Juni 2002, in Kraft getreten am 1.
-Januar 2003 (Amtsblatt 2002, S. 980).
-14 Fassung gemäss V vom 19. Dezember 2006. in Kraft getreten am 1.
-Januar 2007 (Amtsblatt 2006, S. 1851).
+§ 37
+1 Geben Personen in Medizinalberufen gemäss MedBG ihre BeUmgang mit
+rufstätigkeit auf, so sind die Krankengeschichten einer von der Pa- Krankengetientin bzw. vom Patienten durch schriftliche Zustimmung bezeich- schichten bei
+Aufgabe der
+neten Medizinalperson, die weiterhin beruflich aktiv ist, zu überge- Berufstätigkeit
+ben. Die Berufsaufgabe ist zu publizieren. Personen, deren letzte
+Behandlung weniger als fünf Jahre zurückliegt, sind persönlich zu
+informieren, soweit die aktuellen Adressen bekannt sind.
+2 Aufzeichnungen, für die eine Übergabe im Sinne von Abs. 1 nicht
+zustande kommt, sind von der Leistungserbringerin bzw. vom Leistungserbringer selbst unter Beachtung der Sorgfaltspflichten und
+Fristen gemäss § 36 zu archivieren und zugänglich zu halten.
+3
+Ist eine private Archivierung nicht möglich, sind die Aufzeichnungen einer geeigneten Institution zu übergeben, welche die Zugänglichkeit der Aufzeichnungen unter Wahrung des Patientengeheimnisses für die Dauer der Aufbewahrungspflicht sicherstellen kann.
+Die Kosten einer derartigen Archivierung gehen zu Lasten der Leistungserbringerin bzw. des Leistungserbringers.
+4 Aktenübergaben im Sinne von Abs. 3 sind dem Kantonsärztlichen
+Dienst zu melden. Dieser kann eine anderweitige Aufbewahrung
 
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2014
 
 13
+
+810.102
+
+Verordnung zum Gesundheitsgesetz (GesV)
+
+anordnen, wenn die gewählte Institution den Anforderungen nicht
+genügt.
+§ 38
+Schweigepflicht
+
+Alle in bewilligungspflichtigen Bereichen des Gesundheitswesens
+tätigen Personen unterliegen dem Berufsgeheimnis gemäss Art. 13
+Abs. 1 lit. f und Art. 15 GesG.
+2 Die in Art. 321 Ziff. 1 des Schweizerischen Strafgesetzbuches
+10)
+(StGB) genannten Personen unterliegen der Schweigepflicht.
+3 Die Entbindung von der Schweigepflicht verpflichtet die entbundene Person nicht, ein Geheimnis zu offenbaren.
+4 Über die Entbindung von der Schweigepflicht entscheidet das
+Departement des Innern aufgrund eines schriftlichen Gesuches der
+zu entbindenden Person.
+1
+
+V. Patientenrechte
+§ 39
+Vertretungsberechtigte Personen
+
+Die Vertretungsberechtigung zur Wahrung der Patientenrechte von
+urteilsunfähigen Personen richtet sich nach Art. 378 ZGB. Die vertretungsberechtigten Personen gelten als nächste Angehörige im
+Sinne des GesG.
+§ 40
+
+Einsichtsrecht in
+die Krankengeschichte
+
+1
+Den Patientinnen und Patienten wird unter Vorbehalt von Art. 41
+Abs. 2 GesG Einsicht in sämtliche zur Krankengeschichte gehörenden Unterlagen gewährt. Auf Wunsch erläutern die behandelnden Ärztinnen und Ärzte die Aufzeichnungen und Unterlagen.
+2 Die Einsicht erfolgt in der Regel unentgeltlich. Für die Anfertigung
+von Kopien, für Abklärungen, die einen erheblichen Verwaltungsaufwand auslösen, sowie bei wiederholter Einsichtnahme in derselben Angelegenheit können kostendeckende Gebühren erhoben
+werden.
+
+§ 41
+Herausgabe
+und Vernichtung
+der Krankengeschichte
+
+14
+
+Nach Ablauf der Mindestaufbewahrungsfrist können Patientinnen
+und Patienten die Vernichtung oder die Herausgabe der Aufzeichnungen verlangen, wenn für deren weitere Aufbewahrung im Interesse der Patientin oder des Patienten oder der öffentlichen Gesundheit kein Bedarf mehr besteht.
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Gesundheitsgesetz (GesV)
+
+810.102
+
+§ 42
+1
+Die Einsicht in die Krankengeschichte durch Dritte und die Ertei- Einsichtsrecht
+lung von Auskünften an Dritte richtet sich nach Art. 41 Abs. 3 und Auskünfte
+an Dritte
+GesG.
+2
+Die Institution kann die Einsicht durch Vertreterinnen und Vertreter von Patientinnen und Patienten vom schriftlichen Nachweis ihrer Berechtigung abhängig machen.
+3 Bei urteilsunfähigen Patientinnen und Patienten steht das Recht
+auf Einsicht und Auskunft der Vertretung gemäss § 39 zu.
+4 Bei verstorbenen Patientinnen und Patienten können die in Art.
+378 Abs. 1 ZGB aufgezählten Personen Einsicht in die Krankengeschichte nehmen, soweit sie dafür ein besonders schützenswertes
+Interesse glaubhaft machen können.
+
+VI. Naturheilpraktikerinnen und -praktiker
+§ 43
+Einer übergangsrechtlichen Bewilligung im Sinne von Art. 53 GesG Tätigkeitsbereibedarf, wer sich im Bereich der Traditionellen Europäischen Natur- che
+heilkunde, der Homöopathie oder der Traditionellen Chinesischen
+Medizin betätigt.
+§ 44
+1 Die nachfolgenden Prüfungsabschlüsse werden als Nachweis eiFachliche Voraussetzungen
+ner hinlänglichen fachlichen Qualifikation anerkannt:
+a) Traditionelle Europäische Naturheilkunde: Qualitätslabel der
+NVS / Schulprüfungs- und Anerkennungskommission SPAK;
+b) Homöopathie: Prüfung des Vereins Schweizerische Homöopathie Prüfung (shp);
+c) Traditionelle Chinesische Medizin und Akupunktur: Prüfung der
+Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin (SBO-TCM).
+2 Das Gesundheitsamt kann Prüfungen oder Zulassungen anderer
+landesweit anerkannter Organisationen anerkennen, insbesondere
+den Eintrag ins Erfahrungsmedizinische Register (EMR) oder die
+Anerkennung durch die Schweizerische Stiftung für Komplementärmedizin (ASCA) in einzelnen Methoden bzw. Methodengruppen.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+15
+
+810.102
+
+Verordnung zum Gesundheitsgesetz (GesV)
+
+Befugnisse der
+Naturheilpraktikerinnen und praktiker
+
+Die Naturheilpraktikerin bzw. der Naturheilpraktiker berät und behandelt Personen mit Gesundheitsstörungen im Rahmen der in ihrer bzw. seiner Ausbildung erworbenen Qualifikationen namentlich
+auf der Grundlage folgender Verfahren:
+a) Phytotherapie;
+b) physikalische Anwendungen;
+c) Diäten;
+d) Homöopathie.
+2 Die Verwendung und Abgabe von Heilmitteln richtet sich nach
+den Bestimmungen der eidgenössischen Heilmittelgesetzgebung
+und der kantonalen Heilmittelverordnung.
+
+§ 45
+1
+
+§ 46
+Verbote für Naturheilpraktikerinnen und praktiker
+
+1 Der Naturheilpraktikerin bzw. dem Naturheilpraktiker sind insbesondere untersagt:
+a) chirurgische Eingriffe;
+b) geburtshilfliche Verrichtungen;
+c) Manipulationen an der Wirbelsäule und am Bewegungsapparat;
+d) Injektionen, Blutentnahmen und andere die Haut oder Schleimhaut verletzende Massnahmen;
+e) Behandlung von übertragbaren Krankheiten.
+2 Die Verwendung des Titels Naturärztin bzw. Naturarzt oder sonstiger irreführender Berufsbezeichnungen ist untersagt.
+
+VII. Übergangs- und Schlussbestimmungen
+§ 47
+Übergangsbestimmungen
+
+16
+
+1 Die nach altem Recht gewählten Bezirksärzte wirken als Amtsärzte im Sinne des neuen Rechts. Sie nehmen ihre Aufgaben zu den
+bisherigen Konditionen wahr, so lange keine abweichenden Regelungen getroffen bzw. vereinbart werden.
+2 Die nach altem Recht gewählten Schulärztinnen und -ärzte behalten ihre Funktionen zu den bisherigen Konditionen bei, so lange
+keine abweichenden Regelungen getroffen bzw. vereinbart werden.
+3 Bis zum Inkrafttreten des Bundesgesetzes über die Meldepflicht
+und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen
+11)
+ist das Gesundheitsamt (Humanmedizin) bzw. das Ve(BGMD)
+terinäramt (Tiermedizin) für die Meldung gemäss § 23 Abs. 1 zuständig.
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Gesundheitsgesetz (GesV)
+
+810.102
+
+§ 48
+Die folgenden Erlasse werden aufgehoben:
+Aufhebung bisherigen Rechts
+a) Verordnung über die schulärztliche Tätigkeit (SHR 410.611);
+b) Patientenrechtsverordnung (SHR 810.102);
+c) Medizinalverordnung (SHR 811.001);
+d) Verordnung über die Zulassung zur nichtärztlichen psychotherapeutischen und psychologischen Berufstätigkeit (PsychV,
+SHR 811.005);
+e) Verordnung über Heilversuche und wissenschaftliche Versuche
+am Menschen (SHR 812.112).
+§ 49
+1 Diese Verordnung tritt rückwirkend auf den 1. Januar 2013 in
+Inkrafttreten
+Kraft.
+2 Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlung aufzunehmen.
+
+Fussnoten:
+1) SHR 810.100.
+2) SR 811.11.
+3) SR 210.
+4) SHR 210.100.
+5) SHR 812.201.
+6) SHR 812.113.
+7) SR 0.631.112.136.
+8) SR 935.81.
+9) SR 943.02.
+10) SR 311.0.
+11) BBl 2012 9733.
+12) Amtsblatt 2013, S. 331.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+17
+
+810.102
+
+18
+
+Verordnung zum Gesundheitsgesetz (GesV)
+
+Schaffhauser Rechtsbuch 1997
