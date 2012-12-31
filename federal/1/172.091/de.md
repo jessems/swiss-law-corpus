@@ -5,271 +5,151 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/18"
 title: "Verordnung vom 8. Dezember 2006 über die Koordination der Politik des Bundes zugunsten der kleinen und mittleren Unternehmen (VKP-KMU)"
 short: "VKP-KMU"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-18-20120101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2007-18-20130101-de-xml-1.xml"
+format: "akn"
 ---
-
-Verordnung
-über die Koordination der Politik des Bundes
-zugunsten der kleinen und mittleren Unternehmen
 
 172.091
 
+Verordnung<br>über die Koordination der Politik des Bundes <br>zugunsten der kleinen und mittleren Unternehmen
+
 (VKP-KMU)
-vom 8. Dezember 2006 (Stand am 1. Januar 2012)
+
+vom 8. Dezember 2006 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 8, 55 und 57 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19971,
+
+gestützt auf die Artikel 8, 55 und 57 des Regierungs- und <br>Verwaltungsorganisationsgesetzes vom 21. März 1997[^1],
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
 Mit dieser Verordnung soll:
-a.
 
-die Koordination der Politik des Bundes zugunsten der kleinen und mittleren
-Unternehmen (KMU) verbessert werden; und
+- a. die Koordination der Politik des Bundes zugunsten der kleinen und mittleren Unternehmen (KMU) verbessert werden; und
+- b. die Verabschiedung und die Umsetzung von Massnahmen zur Reduktion der administrativen Belastung der Unternehmen erleichtert werden.
 
-b.
+###### Art. 2 Information
 
-die Verabschiedung und die Umsetzung von Massnahmen zur Reduktion der
-administrativen Belastung der Unternehmen erleichtert werden.
+Die Departemente, die Ämter und die Dienststellen des Bundes (Verwaltungseinheiten) informieren die zuständigen Dienste des Staatssekretariats für Wirtschaft (SECO), wenn Projekte oder Aufgaben ihres Ressorts beträchtliche Auswirkungen auf die KMU oder auf die administrative Belastung der Unternehmen im Allgemeinen haben können.
 
-Art. 2
+# 2. Abschnitt: Koordinationsorgan für die KMU-Politik des Bundes
 
-Information
-
-Die Departemente, die Ämter und die Dienststellen des Bundes (Verwaltungseinheiten) informieren die zuständigen Dienste des Staatssekretariats für Wirtschaft
-(SECO), wenn Projekte oder Aufgaben ihres Ressorts beträchtliche Auswirkungen
-auf die KMU oder auf die administrative Belastung der Unternehmen im Allgemeinen haben können.
-
-2. Abschnitt: Koordinationsorgan für die KMU-Politik des Bundes
-Art. 3
-
-Einsetzung
+###### Art. 3 Einsetzung
 
 Der Bundesrat setzt ein Organ ein zur Koordination der Politik des Bundes zugunsten kleinerer und mittlerer Unternehmen (KP-KMU).
 
-AS 2007 73
-1
-SR 172.010
-
-1
-
-172.091
-Art. 4
-
-Koordination der Politik des Bundes
-
-Aufgaben
+###### Art. 4 Aufgaben
 
 Das KP-KMU hat folgende Aufgaben:
-a.
 
-Es koordiniert frühzeitig die Aktivitäten des Bundes in allen Bereichen, welche die KMU betreffen.
+- a. Es koordiniert frühzeitig die Aktivitäten des Bundes in allen Bereichen, welche die KMU betreffen.
+- b. Es überwacht die Umsetzung der vom Bundesrat beschlossenen Massnahmen zur administrativen Entlastung der Unternehmen.
+- c. Es formuliert Empfehlungen an die zuständigen Verwaltungseinheiten.
 
-b.
+###### Art. 5 Zusammensetzung
 
-Es überwacht die Umsetzung der vom Bundesrat beschlossenen Massnahmen zur administrativen Entlastung der Unternehmen.
+Das KP-KMU setzt sich aus dem Direktor, der Direktorin oder einem Mitglied der Geschäftsleitung folgender Bundesstellen zusammen:
 
-c.
+- a. Bundesamt für Statistik (BFS);
+- b. Bundesamt für Sozialversicherung (BSV);
+- c. Bundesamt für Justiz (BJ);
+- d. Eidgenössisches Institut für Geistiges Eigentum (IGE);
+- e. Eidgenössische Steuerverwaltung (ESTV);
+- f. Eidgenössische Zollverwaltung (EZV);
+- g. SECO;
+- h. Bundesamt für Landwirtschaft (BLW);
+- i. Staatssekretariat für Bildung, Forschung und Innovation (SBFI)[^2];
+- j. Bundesamt für Umwelt (BAFU).
 
-Es formuliert Empfehlungen an die zuständigen Verwaltungseinheiten.
+###### Art. 6 Sitzungen und Vorsitz
 
-Art. 5
+<sup>1</sup> Das KP-KMU tritt mindestens zwei Mal pro Jahr zusammen.
 
-Zusammensetzung
+<sup>2</sup> Der Vertreter oder die Vertreterin des SECO führt den Vorsitz.
 
-Das KP-KMU setzt sich aus dem Direktor, der Direktorin oder einem Mitglied der
-Geschäftsleitung folgender Bundesstellen zusammen:
-a.
+<sup>3</sup> Je nach behandelten Themen können Vertreter und Vertreterinnen anderer Verwaltungseinheiten als der in Artikel 5 aufgezählten aufgefordert werden, an den Sitzungen des KP-KMU teilzunehmen.
 
-Bundesamt für Statistik (BFS);
+###### Art. 7 Beschlussfassung
 
-b.
+<sup>1</sup> Die im KP-KMU vertretenen Verwaltungseinheiten beschliessen im gegenseitigen Einvernehmen und einstimmig die notwendigen Massnahmen für eine effiziente Zusammenarbeit und Koordination und setzen diese um. Dossiers, über die keine Einigung erzielt werden kann, unterbreiten sie unverzüglich dem Bundesrat.
 
-Bundesamt für Sozialversicherung (BSV);
+<sup>2</sup> Über nicht verbindliche Empfehlungen an die Verwaltungseinheiten entscheidet die Stimmenmehrheit der permanenten Mitglieder des KP-KMU. Stimmenthaltung ist zulässig. Bei Stimmengleichheit zählt die Stimme des oder der Vorsitzenden doppelt.
 
-c.
+###### Art. 8 Sekretariat
 
-Bundesamt für Justiz (BJ);
+<sup>1</sup> Das SECO führt das Sekretariat des KP-KMU.
 
-d.
+<sup>2</sup> Das Sekretariat erstellt die Traktandenlisten der Sitzungen gestützt auf vorhergehende Konsultationen und auf die Vorschläge der im KP-KMU vertretenen Verwaltungseinheiten.
 
-Eidgenössisches Institut für Geistiges Eigentum (IGE);
+# 3. Abschnitt: KMU-Forum
 
-e.
-
-Eidgenössische Steuerverwaltung (ESTV);
-
-f.
-
-Eidgenössische Zollverwaltung (EZV);
-
-g.
-
-SECO;
-
-h.
-
-Bundesamt für Landwirtschaft (BLW);
-
-i.
-
-Bundesamt für Berufsbildung und Technologie (BBT);
-
-j.
-
-Bundesamt für Umwelt (BAFU).
-
-Art. 6
-
-Sitzungen und Vorsitz
-
-1 Das KP-KMU tritt mindestens zwei Mal pro Jahr zusammen.
-2 Der Vertreter oder die Vertreterin des SECO führt den Vorsitz.
-3 Je nach behandelten Themen können Vertreter und Vertreterinnen anderer Verwal-
-
-tungseinheiten als der in Artikel 5 aufgezählten aufgefordert werden, an den Sitzungen des KP-KMU teilzunehmen.
-Art. 7
-
-Beschlussfassung
-
-1 Die im KP-KMU vertretenen Verwaltungseinheiten beschliessen im gegenseitigen
-
-Einvernehmen und einstimmig die notwendigen Massnahmen für eine effiziente
-Zusammenarbeit und Koordination und setzen diese um. Dossiers, über die keine
-Einigung erzielt werden kann, unterbreiten sie unverzüglich dem Bundesrat.
-2 Über nicht verbindliche Empfehlungen an die Verwaltungseinheiten entscheidet
-
-die Stimmenmehrheit der permanenten Mitglieder des KP-KMU. Stimmenthaltung
-ist zulässig. Bei Stimmengleichheit zählt die Stimme des oder der Vorsitzenden
-doppelt.
-2
-
-Zugunsten der kleinen und mittleren Unternehmen
-
-Art. 8
-
-172.091
-
-Sekretariat
-
-1 Das SECO führt das Sekretariat des KP-KMU.
-2 Das Sekretariat erstellt die Traktandenlisten der Sitzungen gestützt auf vorherge-
-
-hende Konsultationen und auf die Vorschläge der im KP-KMU vertretenen Verwaltungseinheiten.
-
-3. Abschnitt: KMU-Forum
-Art. 9
-
-Aufgaben
+###### Art. 9 Aufgaben
 
 Das KMU-Forum hat folgende Aufgaben:
-a.
 
-Es nimmt im Rahmen von Vernehmlassungen Stellung aus Sicht der KMU.
+- a. Es nimmt im Rahmen von Vernehmlassungen Stellung aus Sicht der KMU.
+- b. Es analysiert die bestehenden Regulierungen, die eine erhebliche administrative Belastung für die Unternehmen verursachen.
+- c. Es schlägt den zuständigen Verwaltungseinheiten Vereinfachungen und alternative Regelungen vor.
 
-b.
+###### Art. 10 Zusammensetzung
 
-Es analysiert die bestehenden Regulierungen, die eine erhebliche administrative Belastung für die Unternehmen verursachen.
+<sup>1</sup>
 
-c.
+Das KMU-Forum setzt sich zusammen aus:
 
-Es schlägt den zuständigen Verwaltungseinheiten Vereinfachungen und
-alternative Regelungen vor.
+- a. einem Mitglied der Direktion des SECO;
+- b. mindestens sieben Unternehmern und Unternehmerinnen aus verschiedenen Wirtschaftszweigen;
+- c. einem Vertreter oder einer Vertreterin der Konferenz der kantonalen Volkswirtschaftsdirektoren;
+- d. einem Vertreter oder einer Vertreterin der Gründerzentren für Unternehmen.
 
-Art. 10
+<sup>2</sup> Der Bundesrat ernennt die Mitglieder des KMU-Forums und das Präsidium.[^3]
 
-Zusammensetzung
+###### Art. 11 Sitzungen und Ko-Präsidium
 
-1 Das KMU-Forum setzt sich zusammen aus:
+<sup>1</sup> Das Forum tritt in der Regel sechs Mal pro Jahr zusammen.
 
-a.
+<sup>2</sup> Es wird gemeinsam von einem Mitglied aus dem Kreis der Unternehmer und Unternehmerinnen sowie dem Direktionsmitglied des SECO präsidiert.
 
-einem Mitglied der Direktion des SECO;
+<sup>3</sup> Je nach behandelten Themen können Vertreter und Vertreterinnen anderer Verwaltungseinheiten sowie der Wirtschaftsorganisationen aufgefordert werden, an den Sitzungen des KMU-Forums teilzunehmen.
 
-b.
+###### Art. 12 Aufgaben des SECO
 
-mindestens sieben Unternehmern und Unternehmerinnen aus verschiedenen
-Wirtschaftszweigen;
+<sup>1</sup> Das SECO führt das Sekretariat des KMU-Forums.
 
-c.
+<sup>2</sup> Es führt KMU-Verträglichkeitstests und Analysen der verschiedenen Regulierungen durch, mit deren Überprüfung das KMU-Forum beauftragt ist. Es koordiniert in der Regel die KMU-Verträglichkeitstests mit den Regulierungsfolgenabschätzungen.
 
-einem Vertreter oder einer Vertreterin der Konferenz der kantonalen Volkswirtschaftsdirektoren;
+###### Art. 13 Information der parlamentarischen Kommissionen
 
-d.
+<sup>1</sup> Das KMU-Forum stellt den interessierten parlamentarischen Kommissionen eine Kopie seiner Stellungnahmen zu.
 
-einem Vertreter oder einer Vertreterin der Gründerzentren für Unternehmen.
+<sup>2</sup> Seine Mitglieder stehen den Kommissionen zur Verfügung, um die Resultate ihrer Arbeiten zu präsentieren.
 
-2 Der Bundesrat ernennt die Mitglieder des KMU-Forums und das Präsidium.2
+# 4. Abschnitt: Evaluation und Bericht
 
-Art. 11
+###### Art. 14
 
-Sitzungen und Ko-Präsidium
+<sup>1</sup> Das KP-KMU und das KMU-Forum führen periodische Evaluationen ihrer Aktivitäten durch.
 
-1 Das Forum tritt in der Regel sechs Mal pro Jahr zusammen.
-2 Es wird gemeinsam von einem Mitglied aus dem Kreis der Unternehmer und
+<sup>2</sup> Einmal pro Legislatur erstellen sie einen Bericht zuhanden des Bundesrates und des Parlaments.
 
-Unternehmerinnen sowie dem Direktionsmitglied des SECO präsidiert.
-3 Je nach behandelten Themen können Vertreter und Vertreterinnen anderer Verwal-
+# 5. Abschnitt: Änderungen des geltenden Rechts
 
-tungseinheiten sowie der Wirtschaftsorganisationen aufgefordert werden, an den
-Sitzungen des KMU-Forums teilzunehmen.
+###### Art. 15
 
-2
+…[^4]
 
-Fassung gemäss Ziff. I 6.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+# 6. Abschnitt: Inkrafttreten
 
-3
+###### Art. 16
 
-172.091
-Art. 12
-
-Koordination der Politik des Bundes
-
-Aufgaben des SECO
-
-1 Das SECO führt das Sekretariat des KMU-Forums.
-2 Es führt KMU-Verträglichkeitstests und Analysen der verschiedenen Regulierun-
-
-gen durch, mit deren Überprüfung das KMU-Forum beauftragt ist. Es koordiniert in
-der Regel die KMU-Verträglichkeitstests mit den Regulierungsfolgenabschätzungen.
-Art. 13
-
-Information der parlamentarischen Kommissionen
-
-1 Das KMU-Forum stellt den interessierten parlamentarischen Kommissionen eine
-
-Kopie seiner Stellungnahmen zu.
-2 Seine Mitglieder stehen den Kommissionen zur Verfügung, um die Resultate ihrer
-
-Arbeiten zu präsentieren.
-
-4. Abschnitt: Evaluation und Bericht
-Art. 14
-1 Das KP-KMU und das KMU-Forum führen periodische Evaluationen ihrer Aktivi-
-
-täten durch.
-2 Einmal pro Legislatur erstellen sie einen Bericht zuhanden des Bundesrates und
-
-des Parlaments.
-
-5. Abschnitt: Änderungen des geltenden Rechts
-Art. 15
-…3
-
-6. Abschnitt: Inkrafttreten
-Art. 16
 Diese Verordnung tritt am 1. Februar 2007 in Kraft.
 
-3
-
-4
-
-Die Änderung kann unter AS 2007 73 konsultiert werden.
+[^1]: SR 172.010
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+[^3]: Fassung gemäss Ziff. I 6.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^4]: Die Änderung kann unter AS 2007 73 konsultiert werden.
