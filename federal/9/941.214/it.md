@@ -4,25 +4,20 @@ sr: "941.214"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/248"
 title: "Ordinanza del DFGP del 19 marzo 2006 sugli strumenti per pesare a funzionamento automatico (OSPA)"
 lang: "it"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/248/20061030/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-248-20061030-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/248/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-248-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.214
 Ordinanza del DFGP
 sugli strumenti per pesare a funzionamento automatico
-del 19 marzo 2006 (Stato 2 maggio 2006)
+del 19 marzo 2006 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale di giustizia e polizia,
-visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771
-sulla metrologia;
-visti gli articoli 5 capoverso 2, 7 capoverso 1, 11 capoverso 2, 16 capoverso 2,
-17 capoverso 2, 24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20062
-sugli strumenti di misurazione (ordinanza sugli strumenti di misurazione);
-in esecuzione dell’Accordo del 21 giugno 19993 tra la Confederazione Svizzera
-e la Comunità europea sul reciproco riconoscimento in materia di valutazione
-della conformità,
+Il Dipartimento federale di giustizia e polizia (DFGP),
+visti gli articoli 5 capoverso 2, 8 capoverso 2, 11 capoverso 2, 16 capoverso 2,
+17 capoverso 2, 24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20061 sugli
+strumenti di misurazione (ordinanza sugli strumenti di misurazione),2
 ordina:
 Art. 1
 
@@ -68,20 +63,7 @@ alle pese a ponte a funzionamento automatico per veicoli stradali per pesare
 il carico totale in movimento, a condizione che le pese siano installate su
 un’area sorvegliata nella quale la velocità del veicolo è controllata.
 
-RU 2006 1545
-1
-RS 941.20
-2
-RS 941.210
-3
-RS 0.946.526.81
-
-1
-
-941.214
 Art. 3
-
-Commercio
 
 Unità
 
@@ -99,12 +81,22 @@ c.
 
 chilogrammo (kg);
 
+RU 2006 1545
+1
+RS 941.210
+2
+Nuovo testo giusta il n. I 9 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
+
+1
+
+941.214
 d.
-
-tonnellata (t).
-
 Art. 4
 
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+tonnellata (t).
 Condizioni di riferimento, pesi campione
 
 1 Per la determinazione dei risultati di misurazione al momento della valutazione
@@ -170,10 +162,6 @@ e.
 etichettatrice di peso: selezionatrice ponderale a funzionamento automatico
 che appone ai singoli articoli l’etichetta con l’indicazione del peso;
 
-Strumenti per pesare a funzionamento automatico
-
-941.214
-
 f.
 
 etichettatrice di peso/prezzo: selezionatrice ponderale a funzionamento
@@ -184,6 +172,10 @@ g.
 totalizzatore a funzionamento discontinuo (totalizzatore a tramoggia): strumento per pesare a funzionamento automatico che determina la massa di un
 prodotto sfuso dividendolo in carichi discreti. Le masse di ciascun carico
 discreto sono determinate l’una dopo l’altra, i risultati della pesatura sommati e ciascun carico discreto è poi aggiunto alla quantità già pesata;
+
+Strumenti per pesare a funzionamento automatico
+
+941.214
 
 h.
 
@@ -234,15 +226,6 @@ Procedure per l’immissione sul mercato
 La conformità degli strumenti per pesare a funzionamento automatico ai requisiti
 essenziali secondo l’articolo 6 è valutata e attestata, a scelta del fabbricante, secondo
 una delle seguenti procedure che figurano nell’allegato 2 dell’ordinanza sugli strumenti di misurazione:
-
-3
-
-941.214
-
-4
-
-Commercio
-
 a.
 
 per gli strumenti per pesare a funzionamento automatico meccanici:
@@ -252,11 +235,21 @@ tipo basata sulla garanzia di qualità del processo di produzione (modulo D);
 tipo basata sulla garanzia di qualità dell’ispezione e delle prove effettuate sul prodotto finale (modulo E);
 3. l’esame del tipo (modulo B) seguito dalla dichiarazione di conformità al
 tipo basata sulla verifica del prodotto (modulo F);
-4. la dichiarazione di conformità basata sulla garanzia di qualità del processo di produzione (modulo D1);
-5. la dichiarazione di conformità basata sulla verifica del prodotto (modulo F1);
-6. la dichiarazione di conformità basata sulla verifica di un unico prodotto
+3
+
+941.214
+4.
+5.
+6.
+7.
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+la dichiarazione di conformità basata sulla garanzia di qualità del processo di produzione (modulo D1);
+la dichiarazione di conformità basata sulla verifica del prodotto (modulo F1);
+la dichiarazione di conformità basata sulla verifica di un unico prodotto
 (modulo G);
-7. la dichiarazione di conformità basata sulla garanzia di qualità totale e
+la dichiarazione di conformità basata sulla garanzia di qualità totale e
 sull’esame del progetto (modulo H1);
 
 b.
@@ -285,10 +278,6 @@ tipo basata sulla verifica del prodotto (modulo F);
 4. la dichiarazione di conformità basata sulla garanzia di qualità totale e
 sull’esame del progetto (modulo H1);
 
-Strumenti per pesare a funzionamento automatico
-
-941.214
-
 d.
 
 per pese a ponte a funzionamento automatico per veicoli stradali: ammissione ordinaria e verificazione iniziale conformemente all’allegato 5 dell’ordinanza sugli strumenti di misurazione.
@@ -304,6 +293,12 @@ all’allegato 7 numero 1 dell’ordinanza sugli strumenti di misurazione.
 2 La verificazione successiva degli strumenti per pesare a funzionamento automatico
 
 deve avvenire:
+4
+
+Strumenti per pesare a funzionamento automatico
+
+941.214
+
 a.
 
 ogni sei mesi per le etichettatrici di peso e le etichettatrici di peso/prezzo;
@@ -355,17 +350,11 @@ Errori massimi tollerati in caso di controlli
 In caso di contestazione ai sensi dell’articolo 29 capoverso 1 dell’ordinanza sugli
 strumenti di misurazione o in occasione dei controlli ufficiali fuori della verificazione, gli errori massimi tollerati corrispondono al doppio di quelli definiti per gli
 strumenti per pesare negli allegati 2–6 della presente ordinanza.
-
-5
-
-941.214
 Art. 11
-
-Commercio
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFGP del 15 agosto 19864 sugli strumenti per pesare è abrogata.
+L’ordinanza del DFGP del 15 agosto 19863 sugli strumenti per pesare è abrogata.
 Art. 12
 
 Disposizioni transitorie
@@ -378,11 +367,21 @@ sottoposti alla verificazione successiva.
 
 strumenti per pesare a funzionamento automatico che sono stati ammessi
 secondo il diritto previgente possono ancora essere immessi sul mercato e sottoposti
+
+3
+
+[RU 1986 2013, 2002 2136, 2004 2119]
+
+5
+
+941.214
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 alla verificazione iniziale conformemente all’allegato 5 numero 2 dell’ordinanza
 sugli strumenti di misurazione per dieci anni a decorrere dell’entrata in vigore della
 presente ordinanza. Possono essere sottoposti alla verificazione successiva anche
 dopo che sono trascorsi i dieci anni.
-
 3 Gli strumenti per pesare a funzionamento automatico che sono stati immessi sul
 mercato senza verificazione prima dell’entrata in vigore della presente ordinanza
 possono ancora essere utilizzati per cinque anni a decorrere della messa in servizio o
@@ -395,11 +394,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 30 ottobre 2006.
 
-4
-
 6
-
-[RU 1986 2013, 2002 2136, 2004 2119]
 
 941.214
 
@@ -468,7 +463,7 @@ lo strumento rispetti, nel corso del normale funzionamento, gli errori massimi t
 
 941.214
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 3.3
 
@@ -535,10 +530,10 @@ Strumenti della categoria X
 2.1
 
 La categoria X si applica agli strumenti impiegati per verificare gli imballaggi preconfezionati realizzati conformemente ai requisiti della Direttiva
-75/106/CEE del Consiglio del 19 dicembre 19745 per il riavvicinamento
+75/106/CEE del Consiglio del 19 dicembre 19744 per il riavvicinamento
 delle legislazioni degli Stati membri relative al precondizionamento in
 volume di alcuni liquidi in imballaggi preconfezionati e della Direttiva
-76/211/ CEE del Consiglio del 20 gennaio 19766 per il riavvicinamento delle
+76/211/ CEE del Consiglio del 20 gennaio 19765 per il riavvicinamento delle
 legislazioni degli Stati membri relative al precondizionamento in massa o in
 volume di alcuni prodotti in imballaggi preconfezionati.
 
@@ -546,7 +541,7 @@ volume di alcuni prodotti in imballaggi preconfezionati.
 
 Le classi di precisione sono integrate da un fattore (x) che quantifica lo
 scarto tipo massimo tollerato, come specificato al numero 4.2.
-Il fabbricante specifica il fattore (x) che deve essere ≤ 2 e corrispondere alla
+Il fabbricante specifica il fattore (x) che deve essere  2 e corrispondere alla
 formula 1 × 10k, 2 × 10k o 5 × 10k, dove k è un numero intero negativo
 oppure zero.
 
@@ -555,8 +550,8 @@ oppure zero.
 Strumenti della categoria Y
 La categoria Y si applica a tutte le altre selezionatrici ponderali a funzionamento automatico.
 
+4
 5
-6
 
 GU L 42 del 15.02.1975, pag. 1. Direttiva modificata da ultimo dalla Direttiva
 89/676/CEE (GU L 398 del 30.12.1989, pag. 18).
@@ -564,93 +559,91 @@ GU L 46 del 21.02.1976, pag. 1. Direttiva modificata da ultimo dall’Accordo SE
 
 9
 
+941.214
+
+Commercio
+
+4
+
+Errori massimi tollerati
+
+4.1
+
+Errore medio degli strumenti della categoria X ed errori massimi tollerati degli strumenti della categoria Y
+Tabella 1
+Carico netto (m)
+per divisione di verifica (e)
+XI
+
+Y(I)
+
+0 < m  50 000
+
 10
 
-2 000 < m ≤ 10 000
+XII
 
-20 000 < m ≤ 100 000
+Y(II)
 
-500
+0<m
 
-200 000 < m
-
-0<m≤
-500 < m ≤ 2 000
+XIII
 
 5 000
 
 Y(a)
 
-5 000 < m ≤ 20 000
-
-0<m≤
-
-XIII
-
-50 000 < m ≤ 200 000
-
-0 < m ≤ 50 000
-
-Y(II)
-
-Y(b)
-
-200
-
-50
-
-200 < m ≤ 1 000
-
-50 < m ≤
-
-0<m≤
+0<m
 
 XIV
 
-± 1,5 e
-
-± 1,0 e
-
-± 0,5 e
-
-X
-
-XII
-
-XI
-
-Y(I)
+Y(b)
 
 Errori massimi
 tollerati (medi)
 
-Errore medio degli strumenti della categoria X ed errori massimi tollerati degli strumenti della categoria Y
-
-4.1
-
-Carico netto (m)
-per divisione di verifica (e)
-
-Errori massimi tollerati
-
-4
-
-Commercio
-
-± 2,0 e
-
-± 1,5 e
-
-± 1,0 e
-
-Y
-
 Errori massimi
 tollerati
 
-Tabella 1
+X
 
-941.214
+Y
+
+500
+
+0<m
+
+50
+
+± 0,5 e
+
+± 1,0 e
+
+50 < m 
+
+200
+
+± 1,0 e
+
+± 1,5 e
+
+200 < m  1 000
+
+± 1,5 e
+
+± 2,0 e
+
+50 000 < m  200 000
+
+5 000 < m  20 000
+
+500 < m  2 000
+
+200 000 < m
+
+20 000 < m  100 000
+
+2 000 < m  10 000
 
 941.214
 
@@ -666,45 +659,45 @@ Carico netto (m)
 
 Scarto tipo massimo tollerato per la classe X(1)
 
-m≤
+m
 
 50 g
 
 0,48 %
 
-50 g < m ≤
+50 g < m 
 
 100 g
 
 0,24 g
 
-100 g < m ≤
+100 g < m 
 
 200 g
 
 0,24 %
 
-200 g < m ≤
+200 g < m 
 
 300 g
 
 0,48 g
 
-300 g < m ≤
+300 g < m 
 
 500 g
 
 0,16 %
 
-500 g < m ≤ 1 000 g
+500 g < m  1 000 g
 
 0,8 g
 
-1 000 g < m ≤ 10 000 g
+1 000 g < m  10 000 g
 
 0,08 %
 
-10 000 g < m ≤ 15 000 g
+10 000 g < m  15 000 g
 
 8g
 
@@ -733,7 +726,7 @@ XI
 
 Y(I)
 
-0,001 g ≤ e
+0,001 g  e
 
 50 000
 
@@ -743,8 +736,8 @@ XII
 
 Y(II)
 
-0,001 g ≤ e ≤ 0,05 g
-0,1 g ≤ e
+0,001 g  e  0,05 g
+0,1 g  e
 
 100
 5 000
@@ -756,8 +749,8 @@ XIII
 
 Y(a)
 
-0,1 g ≤ e ≤ 2 g
-5g≤e
+0,1 g  e  2 g
+5ge
 
 100
 500
@@ -773,7 +766,7 @@ Y(b)
 
 1 000
 
-5g≤e
+5ge
 
 11
 
@@ -788,7 +781,7 @@ Classe di accuratezza
 
 Numero delle divisioni di verifica
 n = Max/e
-Valore minimo7
+Valore minimo6
 n = Maxi/e(i+1)
 
 Valore massimo
@@ -798,7 +791,7 @@ XI
 
 Y(I)
 
-0,001 g ≤ ei
+0,001 g  ei
 
 50 000
 
@@ -808,8 +801,8 @@ XII
 
 Y(II)
 
-0,001 g ≤ ei ≤ 0,05 g
-0,1 g ≤ ei
+0,001 g  ei  0,05 g
+0,1 g  ei
 
 100
 5 000
@@ -821,7 +814,7 @@ XIII
 
 Y(a)
 
-0,1 g ≤ ei
+0,1 g  ei
 
 100
 500
@@ -833,7 +826,7 @@ XIV
 
 Y(b)
 
-5 g ≤ ei
+5 g  ei
 
 100
 
@@ -860,8 +853,8 @@ classe Y(I):
 classe Y(II):
 e
 
-20 e per 0,001 g ≤ e ≤ 0,05 g,
-50 e per 0,1 g ≤ e
+20 e per 0,001 g  e  0,05 g,
+50 e per 0,1 g  e
 
 classe Y(a):
 
@@ -891,7 +884,7 @@ Una volta installato, il dispositivo di regolazione dinamica che compensa gli
 effetti dinamici del carico in movimento non deve poter funzionare fuori del
 campo di carico e deve poter essere protetto.
 
-7
+6
 
 12
 
@@ -980,7 +973,7 @@ Errori massimi tollerati del carico totalizzato
 
 Divisione di totalizzazione
 La divisione di totalizzazione (dt) deve essere dell’ordine di:
-0,01 % Max ≤ dt ≤ 0,2 % Max.
+0,01 % Max  dt  0,2 % Max.
 
 4
 
@@ -1002,12 +995,12 @@ varia di:
 
 1 dt
 
+sugli strumenti con dispositivo di azzeramento automatico;
+
 –
 
 0,5 dt sugli strumenti con dispositivo di azzeramento semiautomatico
 o non automatico.
-
-sugli strumenti con dispositivo di azzeramento automatico;
 
 Interfaccia con l’operatore
 Le regolazioni e la funzione di reinizializzazione da parte dell’operatore
@@ -1043,10 +1036,10 @@ per divisione di totalizzazione (dt)
 
 Errori massimi tollerati
 
-0<m≤
+0<m
 500
-500 < m ≤ 2 000
-2 000 < m ≤ 10 000
+500 < m  2 000
+2 000 < m  10 000
 
 ± 0,5 dt
 ± 1,0 dt
@@ -1240,10 +1233,10 @@ Divisione (d)
 1
 2
 
-d ≤ 50 kg
-d ≤ 100 kg
-d ≤ 200 kg
-d ≤ 500 kg
+d  50 kg
+d  100 kg
+d  200 kg
+d  500 kg
 
 4
 
@@ -1276,10 +1269,10 @@ Carico (m) per divisioni di totalizzatore (d)
 
 Errori massimi tollerati
 
-0<m≤
+0<m
 500
-500 < m ≤ 2 000
-2 000 < m ≤ 10 000
+500 < m  2 000
+2 000 < m  10 000
 
 ± 0,5 d
 ± 1,0 d
@@ -1369,9 +1362,9 @@ Errori massimi tollerati
 
 1
 
-0 < m ≤ 500
-500 < m ≤ 2000
-2 000 < m ≤ 5000
+0 < m  500
+500 < m  2000
+2 000 < m  5000
 
 ± 0,5 d
 ± 1,0 d
@@ -1383,9 +1376,9 @@ Errori massimi tollerati
 
 10
 
-0 < m ≤ 50
-50 < m ≤ 200
-200 < m ≤ 1000
+0 < m  50
+50 < m  200
+200 < m  1000
 
 ± 0,5 d
 ± 1,0 d
@@ -1418,9 +1411,9 @@ Massimo
 0,5
 1
 
-≤ 5
-≤ 10
-≤ 20
+ 5
+ 10
+ 20
 
 500
 
@@ -1430,9 +1423,9 @@ Massimo
 5
 10
 
-≤ 50
-≤ 100
-≤ 200
+ 50
+ 100
+ 200
 
 50
 
@@ -1498,7 +1491,8 @@ Prolungamento del termine per la verificazione successiva
 
 Quando due verificazioni successive di una pesa a ponte a funzionamento
 automatico per veicoli ferroviari mostrano che tale pesa rispetta gli errori
-massimi tollerati, l’Ufficio federale di metrologia e accreditamento può prolungare di tre anni al massimo il termine per la verificazione successiva.
+massimi tollerati, l’Istituto federale di metrologia7 può prolungare di tre anni
+al massimo il termine per la verificazione successiva.
 
 2
 
@@ -1520,6 +1514,11 @@ all’organo esecutivo per la verificazione.
 
 Se risulta troppo lungo, il termine per la verificazione successiva può essere
 ridotto fino al termine minimo di un anno.
+
+7
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 23
 

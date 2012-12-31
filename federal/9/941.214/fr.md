@@ -4,8 +4,8 @@ sr: "941.214"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/248"
 title: "Ordonnance du DFJP du 19 mars 2006 sur les instruments de pesage à fonctionnement automatique (OIPA)"
 lang: "fr"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/248/20061030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-248-20061030-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/248/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-248-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,12 @@ automatique
 
 941.214
 
-du 19 mars 2006 (Etat le 2 mai 2006)
+du 19 mars 2006 (Etat le 1er janvier 2013)
 
-Le Département fédéral de justice et police,
-vu l’art. 9, al. 2, de la loi fédérale du 9 juin 1977 sur la métrologie1,
-vu les art. 5, al. 2, 7, al. 1, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33 de
-l’ordonnance du 15 février 2006 sur les instruments de mesure2 (ordonnance sur
-les instruments de mesure),
-vu l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté
-européenne relatif à la reconnaissance mutuelle en matière d’évaluations
-de la conformité3,
+Le Département fédéral de justice et police (DFJP),
+vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33
+de l’ordonnance du 15 février 2006 sur les instruments de mesure (ordonnance
+sur les instruments de mesure)1,2
 arrête:
 Art. 1
 
@@ -73,18 +69,17 @@ installés dans une aire de pesage surveillée dans laquelle la vitesse du véhi
 
 RO 2006 1545
 1
-RS 941.20
-2
 RS 941.210
-3
-RS 0.946.526.81
+2
+Nouvelle teneur selon le ch. I 9 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 
 1
 
 941.214
 Art. 3
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Unités
 
@@ -146,10 +141,9 @@ Au sens de la présente ordonnance, on entend par:
 
 a.
 
-instrument de pesage: un instrument de mesure servant à déterminer la
-masse d’un corps en utilisant l’action de la pesanteur sur ce corps ou servant
-à déterminer d’autres grandeurs, valeurs, paramètres ou caractéristiques liés
-à la masse;
+instrument de pesage: un instrument de mesure servant à déterminer la masse d’un corps en utilisant l’action de la pesanteur sur ce corps ou servant à
+déterminer d’autres grandeurs, valeurs, paramètres ou caractéristiques liés à
+la masse;
 
 b.
 
@@ -235,7 +229,7 @@ de la présente ordonnance.
 941.214
 Art. 7
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Procédures de mise sur le marché
 
@@ -362,7 +356,7 @@ b.
 
 Art. 10
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 de faire maintenir l’instrument de pesage en bon état et de faire réviser
 périodiquement les parties soumises à usure, vieillissement ou encrassement.
@@ -376,7 +370,7 @@ Art. 11
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 15 août 1986 sur les instruments de pesage4 est abrogée.
+L’ordonnance du 15 août 1986 sur les instruments de pesage3 est abrogée.
 Art. 12
 
 Dispositions transitoires
@@ -402,7 +396,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 30 octobre 2006.
 
-4
+3
 
 6
 
@@ -477,7 +471,7 @@ fournies pour permettre à l’instrument de respecter les EMT pendant le foncti
 
 941.214
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 3.3
 
@@ -542,15 +536,15 @@ Instruments de la catégorie X
 La catégorie X s’applique aux instruments utilisés pour vérifier le préemballage effectué conformément aux dispositions des directives 75/106/CEE du
 Conseil, du 19 décembre 1974, concernant le rapprochement des législations
 des Etats membres relatives au préconditionnement en volume de certains
-liquides en préemballages5 et 76/211/CEE du Conseil, du 20 janvier 1976,
+liquides en préemballages4 et 76/211/CEE du Conseil, du 20 janvier 1976,
 concernant le rapprochement des législations des Etats membres relatives au
-préconditionnement en masse ou en volume de certains produits en préemballages6.
+préconditionnement en masse ou en volume de certains produits en préemballages5.
 
 2.2
 
 Les classes d’exactitude sont complétées d’un facteur (x), qui quantifie
 l’écart maximal toléré tel que spécifié au ch. 4.2.
-Le fabricant doit spécifier le facteur (x), (x) étant ≤ 2 et ayant la forme
+Le fabricant doit spécifier le facteur (x), (x) étant  2 et ayant la forme
 1 × 10k, 2 × 10k ou 5 × 10k, où k est un nombre entier négatif ou égal à zéro.
 
 3
@@ -558,8 +552,8 @@ Le fabricant doit spécifier le facteur (x), (x) étant ≤ 2 et ayant la forme
 Instruments de la catégorie Y
 La catégorie Y s’applique à tous les autres trieurs-étiqueteurs à fonctionnement automatique.
 
+4
 5
-6
 
 JO L 42 du 15.2.1975, p. 1. Directive modifiée en dernier lieu par la directive
 89/676/CEE (JO L 398 du 30.12.1989, p. 18).
@@ -567,96 +561,95 @@ JO L 46 du 21.2.1976, p. 1. Directive modifiée en dernier lieu par l’accord E
 
 9
 
+941.214
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+4
+
+Erreur maximale tolérée (EMT)
+
+4.1
+
+Erreur moyenne pour les instruments de pesage de la catégorie X ou bien EMT pour les instruments de la catégorie Y
+Tableau 1
+Charge nette (m)
+en échelons de vérification (e)
+
+XI
+
+Y(I)
+
+0 < m  50 000
+
 10
 
-2 000 < m ≤ 10 000
+XII
 
-20 000 < m ≤ 100 000
+Y(II)
 
-500
+0<m
 
-200 000 < m
-
-0<m≤
-500 < m ≤ 2 000
+XIII
 
 5 000
 
 Y(a)
 
-5 000 < m ≤ 20 000
-
-0<m≤
-
-XIII
-
-50 000 < m ≤ 200 000
-
-0 < m ≤ 50 000
-
-Y(II)
-
-Y(b)
-
-200
-
-50
-
-200 < m ≤ 1 000
-
-50 < m ≤
-
-0<m≤
+0<m
 
 XIV
 
-± 1,5 e
-
-± 1,0 e
-
-± 0,5 e
-
-X
-
-XII
-
-XI
-
-Y(I)
+Y(b)
 
 Erreur
 moyenne
 maximale
 tolérée
 
-Erreur moyenne pour les instruments de pesage de la catégorie X ou bien EMT pour les instruments de la catégorie Y
-
-4.1
-
-Charge nette (m)
-en échelons de vérification (e)
-
-Erreur maximale tolérée (EMT)
-
-4
-
-Commerce
-
-± 2,0 e
-
-± 1,5 e
-
-± 1,0 e
-
-Y
-
 Erreur
 maximale
 tolérée
 
-Tableau 1
+X
 
-941.214
+Y
+
+500
+
+0<m
+
+50
+
+± 0,5 e
+
+± 1,0 e
+
+50 < m 
+
+200
+
+± 1,0 e
+
+± 1,5 e
+
+200 < m  1 000
+
+± 1,5 e
+
+± 2,0 e
+
+50 000 < m  200 000
+
+5 000 < m  20 000
+
+500 < m  2 000
+
+200 000 < m
+
+20 000 < m  100 000
+
+2 000 < m  10 000
 
 941.214
 
@@ -673,45 +666,45 @@ Charge nette (m)
 
 Ecart-type maximal toléré pour la classe X (1)
 
-m≤
+m
 
 50 g
 
 0,48 %
 
-50 g < m ≤
+50 g < m 
 
 100 g
 
 0,24 g
 
-100 g < m ≤
+100 g < m 
 
 200 g
 
 0,24 %
 
-200 g < m ≤
+200 g < m 
 
 300 g
 
 0,48 g
 
-300 g < m ≤
+300 g < m 
 
 500 g
 
 0,16 %
 
-500 g < m ≤ 1 000 g
+500 g < m  1 000 g
 
 0,8 g
 
-1 000 g < m ≤ 10 000 g
+1 000 g < m  10 000 g
 
 0,08 %
 
-10 000 g < m ≤ 15 000 g
+10 000 g < m  15 000 g
 
 8g
 
@@ -740,7 +733,7 @@ XI
 
 Y(I)
 
-0,001 g ≤ e
+0,001 g  e
 
 50 000
 
@@ -750,8 +743,8 @@ XII
 
 Y(II)
 
-0,001 g ≤ e ≤ 0,05 g
-0,1 g ≤ e
+0,001 g  e  0,05 g
+0,1 g  e
 
 100
 5 000
@@ -763,8 +756,8 @@ XIII
 
 Y(a)
 
-0,1 g ≤ e ≤ 2 g
-5g≤e
+0,1 g  e  2 g
+5ge
 
 100
 500
@@ -780,14 +773,14 @@ Y(b)
 
 1 000
 
-5g≤e
+5ge
 
 11
 
 941.214
 4.4
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Echelon de vérification – instruments à échelons multiples
 Tableau 4
@@ -795,7 +788,7 @@ Classes d’exactitude
 
 Nombre d’échelons de vérification,
 n = Max/e
-Valeur minimale7
+Valeur minimale6
 n = Maxi/e(i+1)
 
 Valeur maximale
@@ -805,7 +798,7 @@ XI
 
 Y(I)
 
-0,001 g ≤ ei
+0,001 g  ei
 
 50 000
 
@@ -815,8 +808,8 @@ XII
 
 Y(II)
 
-0,001 g ≤ ei ≤ 0,05 g
-0,1 g ≤ ei
+0,001 g  ei  0,05 g
+0,1 g  ei
 
 100
 5 000
@@ -828,7 +821,7 @@ XIII
 
 Y(a)
 
-0,1 g ≤ ei
+0,1 g  ei
 
 100
 500
@@ -840,7 +833,7 @@ XIV
 
 Y(b)
 
-5 g ≤ ei
+5 g  ei
 
 100
 
@@ -864,8 +857,8 @@ classe Y(I):
 classe Y(II):
 
 100 e
-20 e pour 0,001 g ≤ e ≤ 0,05 g,
-et 50 e pour 0,1 g ≤ e
+20 e pour 0,001 g  e  0,05 g,
+et 50 e pour 0,1 g  e
 
 classe Y(a):
 
@@ -896,7 +889,7 @@ qui compense les effets dynamiques de la charge en mouvement, celui-ci
 doit être neutralisé pour le fonctionnement en dehors de l’étendue de charge
 et doit pouvoir être protégé.
 
-7
+6
 
 12
 
@@ -945,7 +938,7 @@ Plage de température:
 
 941.214
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 3
 (art. 6, al. 3)
@@ -1009,11 +1002,11 @@ doivent être équipés d’un dispositif de mise à zéro. Leur fonctionnement 
 
 1 dt
 
+sur les instruments équipés d’un dispositif de mise à zéro automatique;
+
 –
 
 0,5 dt sur les instruments équipés d’un dispositif de mise à zéro semiautomatique ou non automatique.
-
-sur les instruments équipés d’un dispositif de mise à zéro automatique;
 
 Interface avec l’opérateur
 Les ajustages effectués par l’opérateur et la fonction de réinitialisation
@@ -1051,10 +1044,10 @@ en échelons de totalisation (dt)
 
 EMT
 
-0<m≤
+0<m
 500
-500 < m ≤ 2 000
-2 000 < m ≤ 10 000
+500 < m  2 000
+2 000 < m  10 000
 
 ± 0,5 dt
 ± 1,0 dt
@@ -1067,7 +1060,7 @@ totalisation pour toute indication de poids et tout total mis en mémoire.
 
 941.214
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 4
 (art. 6, al. 4)
@@ -1160,7 +1153,7 @@ pour la classe désignée de la peseuse sur bande, arrondie à l’échelon de t
 
 941.214
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 5
 (art. 6, al. 5)
@@ -1250,10 +1243,10 @@ Echelon (d)
 1
 2
 
-d ≤ 50 kg
-d ≤ 100 kg
-d ≤ 200 kg
-d ≤ 500 kg
+d  50 kg
+d  100 kg
+d  200 kg
+d  500 kg
 
 4
 
@@ -1284,10 +1277,10 @@ Charge (m) en échelons de vérification (d)
 
 EMT
 
-0<m≤
+0<m
 500
-500 < m ≤ 2 000
-2 000 < m ≤ 10 000
+500 < m  2 000
+2 000 < m  10 000
 
 ± 0,5 d
 ± 1,0 d
@@ -1299,7 +1292,7 @@ La valeur de variation critique due à une perturbation est d’un échelon.
 
 941.214
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 6
 (art. 6, al. 6)
@@ -1313,29 +1306,26 @@ Classes d’exactitude
 Les instruments de pesage sont répartis en six classes d’exactitude:
 0,2
 
+2
+2.1
+
 0,5
 
 1
 
 2
 
-2
-
-Erreurs maximales tolérées (EMT)
-
-2.1
-
-Pesage en mouvement
-
 5
 
 10
 
+Erreurs maximales tolérées (EMT)
+Pesage en mouvement
 L’EMT pour le pesage du véhicule doit être la plus grande des valeurs
 suivantes:
 a. valeur calculée d’après le tableau 1, arrondie à l’échelon le plus proche;
-b. 1 d × le nombre de pesées dans la totalisation en cas de vérification initiale,
-2 d × le nombre de pesées dans la totalisation en cas d’inspection en
+b. 1 d  le nombre de pesées dans la totalisation en cas de vérification initiale,
+2 d  le nombre de pesées dans la totalisation en cas d’inspection en
 service.
 Tableau 1
 
@@ -1385,9 +1375,9 @@ EMT
 
 1
 
-0 < m ≤ 500
-500 < m ≤ 2000
-2 000 < m ≤ 5000
+0 < m  500
+500 < m  2000
+2 000 < m  5000
 
 ± 0,5 d
 ± 1,0 d
@@ -1399,9 +1389,9 @@ EMT
 
 10
 
-0 < m ≤ 50
-50 < m ≤ 200
-200 < m ≤ 1000
+0 < m  50
+50 < m  200
+200 < m  1000
 
 ± 0,5 d
 ± 1,0 d
@@ -1430,9 +1420,9 @@ Maximum
 0,5
 1
 
-≤ 5
-≤ 10
-≤ 20
+ 5
+ 10
+ 20
 
 500
 
@@ -1442,9 +1432,9 @@ Maximum
 5
 10
 
-≤ 50
-≤ 100
-≤ 200
+ 50
+ 100
+ 200
 
 50
 
@@ -1459,7 +1449,7 @@ forme 1 × 10k, 2 × 10k ou 5 × 10k, où k est un nombre entier positif ou nég
 
 4
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Portée minimale
 La portée minimale ne doit pas être inférieure à la charge, exprimée en
@@ -1517,9 +1507,9 @@ Prolongation de la période de vérification ultérieure
 1
 
 Si les vérifications ultérieures d’un pont-bascule à fonctionnement automatique prouvent, lors de deux vérifications successives, qu’il respecte les
-erreurs maximales tolérées, l’Office fédéral de métrologie peut accorder une
-prolongation de la période de vérification ultérieure jusqu’à concurrence de
-trois ans au maximum.
+erreurs maximales tolérées, l’Institut fédéral de métrologie7 peut accorder
+une prolongation de la période de vérification ultérieure jusqu’à concurrence
+de trois ans au maximum.
 
 2
 
@@ -1543,10 +1533,15 @@ l’organe d’exécution.
 S’il se révèle que la période de vérification est trop longue, elle peut être
 réduite jusqu’à concurrence de la période minimale d’une année.
 
+7
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
 23
 
 941.214
 
 24
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
