@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/609"
 title: "Verordnung des EDI vom 5. September 2008 über Ausbildungen in der Tierhaltung und im Umgang mit Tieren (Tierschutz-Ausbildungsverordnung, TSchAV)"
 short: "TSchAV"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-609-20081001-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-609-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des EVD
+Verordnung des EDI
 über Ausbildungen in der Tierhaltung und
 im Umgang mit Tieren
 
 455.109.1
 
-vom 5. September 2008 (Stand am 1. Oktober 2008)
+vom 5. September 2008 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
+Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 190 Absätze 3 und 4, 197 Absatz 3, 198 Absatz 3,
-202 Absatz 2 und 203 Absatz 1 der Tierschutzverordnung vom 23. April 20081
+202 Absatz 2 und 203 Absatz 1 der Tierschutzverordnung vom 23. April 20082
 (TSchV),
 verordnet:
 
@@ -74,11 +74,11 @@ e.
 die Enthornung und die Kastration von Lämmern, Zicklein, Kälbern und
 Ferkeln.
 
-4 Sie enthält die Anerkennungskriterien für die Weiterbildung der Detailhandels-
-
-fachleute im Zoofachhandel.
 AS 2008 4303
 1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+2
 SR 455.1
 
 1
@@ -87,6 +87,9 @@ SR 455.1
 
 Natur- und Heimatschutz
 
+4 Sie enthält die Anerkennungskriterien für die Weiterbildung der Detailhandels-
+
+fachleute im Zoofachhandel.
 5 Sie regelt die Form der Fortbildung und das Verfahren zur Durchführung der Aus-,
 
 Weiter- und Fortbildungen.
@@ -107,7 +110,7 @@ Ausbilderinnen und Ausbilder von Tierhalterinnen und Tierhaltern.
 7 Sie gilt nicht für die Ausbildung mit Sachkundenachweis für den Umgang mit
 
 Fischen und Panzerkrebsen nach Artikel 5a der Verordnung vom 24. November
-19932 zum Bundesgesetz über die Fischerei.
+19933 zum Bundesgesetz über die Fischerei.
 
 2. Kapitel: Fachspezifische berufsunabhängige Ausbildung
 1. Abschnitt:
@@ -144,24 +147,22 @@ Inhalt des theoretischen Teils
 1 Der theoretische Teil vermittelt Grundkenntnisse über die betreuten Tiere in fol-
 
 genden Bereichen:
-
-2
-
-2
-
 a.
 
+3
+
+2
+
 Tierschutzgesetzgebung sowie andere fachspezifisch relevante Gesetzgebungen;
-
-b.
-
-schonender Umgang mit Tieren;
-
 SR 923.01
 
 Ausbildungen in der Tierhaltung und im Umgang mit Tieren
 
 455.109.1
+
+b.
+
+schonender Umgang mit Tieren;
 
 c.
 
@@ -243,7 +244,6 @@ b.
 
 für Geflügeltransportpersonal mindestens zwei Arbeitstage, die für Geflügel
 aufzuwenden sind.
-
 3
 
 455.109.1
@@ -421,16 +421,17 @@ d.
 Verantwortung, Pflichten und Zuständigkeiten der Personen, die mit der
 Betäubung und dem Entbluten der Tiere in Schlachtanlagen betraut sind.
 
-5
-
-455.109.1
 Art. 13
-
-Natur- und Heimatschutz
 
 Inhalt des praktischen Teils
 
 Der praktische Teil beinhaltet:
+5
+
+455.109.1
+
+Natur- und Heimatschutz
+
 a.
 
 für die Ausbildung nach Artikel 177 Absatz 2 Buchstabe a TSchV: Übungen
@@ -492,18 +493,17 @@ Administration des Kurswesens.
 2 Er vermittelt vertiefte Kenntnisse in den Bereichen der entsprechenden Ausbildun-
 
 gen nach den Artikeln 197 und 198 TSchV.
+Art. 17
+
+Inhalt des praktischen Teils
+
+Der praktische Teil vermittelt praktische Fähigkeiten in den Bereichen nach Artikel 16.
 
 6
 
 Ausbildungen in der Tierhaltung und im Umgang mit Tieren
 
-Art. 17
-
 455.109.1
-
-Inhalt des praktischen Teils
-
-Der praktische Teil vermittelt praktische Fähigkeiten in den Bereichen nach Artikel 16.
 
 3. Kapitel: Ausbildung des Fachpersonals Tierversuche
 1. Abschnitt:
@@ -551,13 +551,6 @@ Lernziele
 
 durchführende Person verantwortungsbewusst und schonend mit Versuchstieren
 umgeht.
-
-7
-
-455.109.1
-
-Natur- und Heimatschutz
-
 2 Die Ausbildung hat das 3R-Prinzip (replace-reduce-refine) zu vermitteln, wonach:
 
 a.
@@ -573,7 +566,12 @@ c.
 die Belastung der Versuchstiere so gering wie möglich zu halten ist
 («refine»).
 
+7
+
+455.109.1
 Art. 23
+
+Natur- und Heimatschutz
 
 Umfang
 
@@ -646,10 +644,6 @@ c.
 
 Fütterung, insbesondere von kranken oder operierten Versuchstieren;
 
-Ausbildungen in der Tierhaltung und im Umgang mit Tieren
-
-455.109.1
-
 d.
 
 Haltungsansprüche und Gestaltung einer Haltungsumwelt, die ein arttypisches Verhalten ermöglicht;
@@ -670,6 +664,10 @@ schonende Anästhesiemethoden und Überprüfung ihrer Wirksamkeit;
 h.
 
 fachgerechte Analgesie;
+
+Ausbildungen in der Tierhaltung und im Umgang mit Tieren
+
+455.109.1
 
 i.
 
@@ -728,13 +726,7 @@ Art. 27
 Form und Umfang
 
 Die Weiterbildung besteht aus einem theoretischen und einem versuchszielorientierten Teil von je mindestens 20 Stunden Dauer.
-
-9
-
-455.109.1
 Art. 28
-
-Natur- und Heimatschutz
 
 Inhalt des theoretischen Teils
 
@@ -747,6 +739,12 @@ b.
 
 nationale Vorschriften über die Registrierung von Arzneimitteln, Biologika
 und Chemikalien sowie Grundzüge entsprechender internationaler Abkommen;
+
+9
+
+455.109.1
+
+Natur- und Heimatschutz
 
 c.
 
@@ -800,12 +798,6 @@ Inhalt des versuchszielorientierten Teils
 Der versuchszielorientierte Teil vermittelt in geeigneter Form die methoden- und die
 tierartspezifischen Kenntnisse, die erforderlich sind, damit eine fachgerechte Durchführung der vorgesehenen Tierversuche gewährleistet ist.
 
-10
-
-Ausbildungen in der Tierhaltung und im Umgang mit Tieren
-
-455.109.1
-
 4. Kapitel: Ausbildung mit Sachkundenachweis
 1. Abschnitt:
 Haltung und Betreuung von Haustieren und private Haltung und
@@ -816,7 +808,14 @@ Lernziel
 
 Das Ziel der Ausbildung nach Artikel 31 Absatz 4 oder 85 Absatz 3 TSchV muss
 sein, dass die Tierhalterin oder der Tierhalter beziehungsweise die für die Tierbetreuung verantwortliche Person die Grundsätze der tiergerechten Haltung kennt.
+
+10
+
+Ausbildungen in der Tierhaltung und im Umgang mit Tieren
+
 Art. 31
+
+455.109.1
 
 Form und Umfang
 
@@ -858,13 +857,7 @@ mindestens vier Stunden Dauer.
 gen von in der Regel mindestens vier Einheiten von höchstens einer Stunde Dauer.
 Die für die Betreuung des Hundes verantwortliche Person muss den Kurs zusammen
 mit ihrem Hund absolvieren.
-
-11
-
-455.109.1
 Art. 35
-
-Natur- und Heimatschutz
 
 Inhalt
 
@@ -883,7 +876,13 @@ b.
 
 Kenntnisse über den tiergerechten Umgang mit und die methodisch korrekte
 Erziehung von Hunden, über das Erkennen von Körpersignalen, die Drohen,
-Angreifen, Unsicherheit oder Unterwerfung anzeigen, sowie über die Konsultation von Spezialistinnen oder Spezialisten im Fall von problematischen
+Angreifen, Unsicherheit oder Unterwerfung anzeigen, sowie über die Kon11
+
+455.109.1
+
+Natur- und Heimatschutz
+
+sultation von Spezialistinnen oder Spezialisten im Fall von problematischen
 Verhaltensweisen eines Hundes.
 
 3. Abschnitt: Umgang mit Fischen und Panzerkrebsen
@@ -905,9 +904,6 @@ Art. 38
 Inhalt der Ausbildung
 
 Die Ausbildung vermittelt:
-
-12
-
 a.
 
 Grundkenntnisse in den Bereichen Rechtsgrundlagen, Bau und Funktionsweise des Körpers von Fischen und Panzerkrebsen sowie Überwachung der
@@ -921,10 +917,6 @@ Besatzdichte, und über die Belastung durch Markierungsmethoden;
 c.
 
 die Fähigkeit zur schonenden Durchführung von Fang, Markierung, Hälterung und Tötung.
-
-Ausbildungen in der Tierhaltung und im Umgang mit Tieren
-
-455.109.1
 
 4. Abschnitt:
 Betreuung von Tieren an Ausstellungen, Tierbörsen und
@@ -943,7 +935,14 @@ Form und Umfang
 Die Ausbildung erfolgt in Form eines Kurses von mindestens drei Stunden Dauer
 oder eines Praktikums während mindestens drei Anlässen auf einem Betrieb nach
 Artikel 206 TSchV unter der Leitung einer Person mit entsprechendem Sachkundenachweis.
+
+12
+
+Ausbildungen in der Tierhaltung und im Umgang mit Tieren
+
 Art. 41
+
+455.109.1
 
 Inhalt der Ausbildung
 
@@ -975,13 +974,6 @@ Inhalt der Ausbildung
 1 Die Ausbildung vermittelt Grundkenntnisse der Rechtsgrundlagen und Anatomie
 
 sowie vertiefte Kenntnisse in den Bereichen Belastung, Schmerz, Schmerzausschaltung und Chirurgie.
-
-13
-
-455.109.1
-
-Natur- und Heimatschutz
-
 2 Das praktische Üben auf dem eigenen Betrieb muss Übungen betreffend Vorbe-
 
 reitung des Tieres auf den Eingriff, korrektes Dosieren und Verabreichen von Tierarzneimitteln sowie die korrekte Vornahme des Eingriffs und die Überwachung des
@@ -996,7 +988,13 @@ Lernziel
 Das Ziel der Weiterbildung nach Artikel 103 Buchstabe b TSchV muss sein, dass
 Detailhandelsfachleute die Tiere tiergerecht halten und sie gesund erhalten, ihre
 Kenntnisse kundengerecht weitergeben und wissen, worauf es bei der verantwortungsvollen Zucht und Aufzucht gesunder Tiere ankommt.
+
+13
+
+455.109.1
 Art. 46
+
+Natur- und Heimatschutz
 
 Form und Umfang
 
@@ -1040,9 +1038,6 @@ Stress und Leiden.
 
 vermittelt vertiefte Kenntnisse hinsichtlich häufig gehandelter Tierarten in
 folgenden Bereichen:
-
-14
-
 a.
 
 Tierbetreuung sowie Pflege von kranken und verletzten Tieren;
@@ -1054,8 +1049,6 @@ Fütterung, insbesondere Futterzusammensetzung, physiologischer Futterbedarf, Be
 c.
 
 Haltungsansprüche und Gestaltung einer Haltungsumwelt, die ein arttypisches Verhalten ermöglicht;
-
-Ausbildungen in der Tierhaltung und im Umgang mit Tieren
 
 d.
 
@@ -1069,9 +1062,9 @@ Art. 48
 
 Inhalt des Praktikums
 
-455.109.1
-
 1 Das Praktikum wird nach folgenden Tiergruppen absolviert:
+
+14
 
 a.
 
@@ -1096,6 +1089,10 @@ Teichfische;
 f.
 
 Reptilien, insbesondere Schildkröten, und Amphibien, insbesondere Xenopusfrösche.
+
+Ausbildungen in der Tierhaltung und im Umgang mit Tieren
+
+455.109.1
 
 2 Es muss Übungen betreffend Umgang mit Tieren, Pflege, Verhaltensbeobachtun-
 
@@ -1133,13 +1130,7 @@ Art. 51
 Kursunterlagen
 
 Wer Aus- und Weiterbildungen durchführt, muss den Teilnehmerinnen und Teilnehmern schriftliche Unterlagen zum Lernstoff abgeben.
-
-15
-
-455.109.1
 Art. 52
-
-Natur- und Heimatschutz
 
 Ausbildungskontrolle
 
@@ -1152,6 +1143,12 @@ Praktisches Üben im Rahmen von Ausbildungen
 Das praktische Üben im Rahmen einer Ausbildung erfolgt unter Aufsicht anhand der
 täglich anfallenden Arbeit in einer Tierhaltung. Nur zu Übungszwecken dürfen keine
 Eingriffe an Tieren vorgenommen werden, ausser wenn ein Eingriff nach Artikel 141 TSchV als Tierversuch bewilligt worden ist.
+
+15
+
+455.109.1
+
+Natur- und Heimatschutz
 
 2. Abschnitt: Nachweis von Aus-, Weiter- und Fortbildungen
 Art. 54
@@ -1184,9 +1181,6 @@ Nachweis eines Praktikums
 
 Der Sachkundenachweis eines Praktikums nach Artikel 198 Absatz 2 TSchV muss
 mindestens folgende Angaben enthalten:
-
-16
-
 a.
 
 Name, Adresse, Ausbildung und praktische Erfahrung der für die Betreuung
@@ -1208,16 +1202,15 @@ e.
 
 Ort, Datum, Name und Unterschrift der Betriebsleiterin oder des Betriebsleiters.
 
-Ausbildungen in der Tierhaltung und im Umgang mit Tieren
-
 Art. 56
-
-455.109.1
 
 Amtliche Bestätigung der langjährigen Erfahrung
 
 Die Behörde bestätigt die langjährige Erfahrung nach Artikel 193 Absatz 3 TSchV
 einer Person im Umgang mit einer Tierart unter Angabe folgender Inhalte:
+
+16
+
 a.
 
 Name, Vorname, Geburtsdatum, Heimatort oder Herkunftsland und Wohnort der Person;
@@ -1232,7 +1225,11 @@ c.
 Ort, Datum, Stempel, Name und Unterschrift der von der zuständigen
 Behörde dazu ermächtigten Person.
 
+Ausbildungen in der Tierhaltung und im Umgang mit Tieren
+
 Art. 57
+
+455.109.1
 
 Bestätigung einer Fortbildung
 
@@ -1278,13 +1275,7 @@ fungsaufsicht.
 
 Anforderungen an die Prüfungsexpertinnen und Prüfungsexperten nach Artikel 60
 erfüllen.
-
-17
-
-455.109.1
 Art. 60
-
-Natur- und Heimatschutz
 
 Prüfungsexpertinnen und Prüfungsexperten
 
@@ -1299,7 +1290,13 @@ Beisitzer anwesend.
 3 Die Resultate sowie besondere Beobachtungen während der Prüfung, einschliess-
 
 lich der Einwände der Kandidatinnen und Kandidaten, werden schriftlich festgehalten und von der prüfenden und der beisitzenden Person unterzeichnet.
+
+17
+
+455.109.1
 Art. 61
+
+Natur- und Heimatschutz
 
 Prüfungsentscheid
 
@@ -1343,19 +1340,15 @@ möglich.
 2 Ausbilderinnen und Ausbilder von Tierhalterinnen und Tierhaltern müssen Prü-
 
 fungsteile, die mindestens mit der Note 4 abgeschlossen wurden, nicht wiederholen.
-
-18
-
-Ausbildungen in der Tierhaltung und im Umgang mit Tieren
-
 Art. 65
-
-455.109.1
 
 Prüfungsausweis
 
 Wer die Prüfung bestanden hat, erhält von der für die Prüfung zuständigen Organisation einen Ausweis ausgestellt, der den Erfolg der absolvierten Prüfung festhält
 und mindestens folgende Angaben enthält:
+
+18
+
 a.
 
 Logo mit Namen und Adresse der für die Prüfung zuständigen Organisatorin
@@ -1376,6 +1369,10 @@ Bezeichnung der mit der Prüfung bestandenen Ausbildung;
 e.
 
 Ort, Datum, Name und Unterschrift der Prüfungsorganisatorin oder des Prüfungsorganisators.
+
+Ausbildungen in der Tierhaltung und im Umgang mit Tieren
+
+455.109.1
 
 2. Abschnitt:
 Form, Inhalt und Dauer der Prüfung für das Tiertransport- und
@@ -1411,29 +1408,35 @@ Inhalt der Prüfung
 Die schriftliche und die mündliche Prüfung decken zusammen alle Stoffgebiete der
 Ausbildung ab.
 
+9. Kapitel: Schlussbestimmungen
+Art. 70
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 22. August 19864 über den Erwerb des Fähigkeitsausweises
+für Tierpfleger (VTpf) wird aufgehoben.
+Art. 71
+
+Übergangsbestimmungen
+
+1 Ausbildungen zur Erlangung des Fähigkeitsausweises nach Artikel 13 VTpf5, die
+
+vor dem 1. Oktober 2008 begonnen wurden, werden nach bisherigem Recht durchgeführt.
+2 Ausbildungen zur Ausbilderin oder zum Ausbilder von Tierhalterinnen und Tier-
+
+haltern, die vor dem 1. Oktober 2008 absolviert wurden, sowie langjährige einschlä4
+5
+
+[AS 1986 1511]
+[AS 1986 1511]
+
 19
 
 455.109.1
 
 Natur- und Heimatschutz
 
-9. Kapitel: Schlussbestimmungen
-Art. 70
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 22. August 19863 über den Erwerb des Fähigkeitsausweises
-für Tierpfleger (VTpf) wird aufgehoben.
-Art. 71
-
-Übergangsbestimmungen
-
-1 Ausbildungen zur Erlangung des Fähigkeitsausweises nach Artikel 13 VTpf4, die
-
-vor dem 1. Oktober 2008 begonnen wurden, werden nach bisherigem Recht durchgeführt.
-2 Ausbildungen zur Ausbilderin oder zum Ausbilder von Tierhalterinnen und Tier-
-
-haltern, die vor dem 1. Oktober 2008 absolviert wurden, sowie langjährige einschlägige Erfahrung werden von der Ausbildungsstätte nach Artikel 205 TSchV an eine
+gige Erfahrung werden von der Ausbildungsstätte nach Artikel 205 TSchV an eine
 entsprechende Ausbildung nach dieser Verordnung angemessen angerechnet.
 Art. 72
 
@@ -1441,10 +1444,4 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
 
-3
-4
-
 20
-
-[AS 1986 1511]
-[AS 1986 1511]
