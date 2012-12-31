@@ -4,8 +4,8 @@ sr: "916.151.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/79"
 title: "Ordinanza dell'UFAG del 17 gennaio 2007 concernente il catalogo delle varietà di viti per la certificazione e la produzione di materiale standard nonché l'elenco dei vitigni (Ordinanza sulle varietà di viti)"
 lang: "it"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20110601-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente il catalogo delle varietà di viti per
 la certificazione e la produzione di materiale standard
 nonché l’elenco dei vitigni
 (Ordinanza sulle varietà di viti)
-del 17 gennaio 2007 (Stato 1° giugno 2011)
+del 17 gennaio 2007 (Stato 1° gennaio 2013)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 9 capoverso 3 dell’ordinanza del 7 dicembre 19981 sulle sementi;
@@ -52,10 +52,10 @@ RS 916.151
 2
 RS 916.140
 3
-Nuovo testo del comma giusta il n. I dell'O dell'UFAG del 3 dic. 2008, in vigore dal
+Nuovo testo del comma giusta il n. I dell’O dell’UFAG del 3 dic. 2008, in vigore dal
 1° gen. 2009 (RU 2008 6151).
 4
-Nuovo testo giusta il n. I dell'O dell'UFAG del 6 mag. 2011, in vigore dal 1° giu. 2011
+Nuovo testo giusta il n. I dell’O dell’UFAG del 6 mag. 2011, in vigore dal 1° giu. 2011
 (RU 2011 2169).
 
 1
@@ -177,7 +177,7 @@ ENTAV 264
 762
 FR 78
 
-Aggiornato dal n. II cpv. 1 dell'O dell'UFAG del 6 mag. 2011, in vigore dal 1° giu. 2011
+Aggiornato dal n. II cpv. 1 dell’O dell’UFAG del 6 mag. 2011, in vigore dal 1° giu. 2011
 (RU 2011 2169).
 Le varietà del presente catalogo sono ammesse anche alla produzione di materiale
 standard.
@@ -304,8 +304,25 @@ Rheinriesling B
 
 Savagnin blanc B
 Solaris B
+Sylvaner B
+8
 
+Inserimento provvisorio ai sensi dell’art. 9 cpv. 6
+dell’ordinanza del DEFR8 del 2 novembre 2006
+sulle piante di vite (RS 916.151.3)
 Ermitage/Hermitage/Marsanne blanche
+
+ENTAV 181
+RAC 19
+RAC 20
+RAC 21
+RMW 97-34
+
+Pinot noir N
+
+Pinotage N
+
+Sinonimo/Osservazioni
 
 Rivaner
 
@@ -325,39 +342,38 @@ Weisser Riesling
 Heida/Païen/Weisser Traminer
 
 FR 240-75
-
-Sylvaner B
-RAC 39
-Syrah N
-
-Inserimento provvisorio ai sensi dell’art. 9 cpv. 6
-dell’ordinanza del DFE del 2 novembre 2006 sulle
-piante di vite (RS 916.151.3)
-
-ENTAV 181
-RAC 19
-RAC 20
-RAC 21
-RMW 97-34
-
-Pinot noir N
-
-Pinotage N
-
-Sinonimo/Osservazioni
-
 Gros Rhin/Grüner Sylvaner/
-Johannisberg/Rhin /Silvaner
 
-ENTAV 470
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 
 5
 
 916.151.7
 
+Varietà
+
 Agricoltura
 
-Allegato 28
+Clone
+
+RAC 39
+Syrah N
+
+6
+
+ENTAV 470
+
+Sinonimo/Osservazioni
+
+Johannisberg/Rhin /Silvaner
+
+916.151.7
+
+O sulle varietà di viti
+
+Allegato 29
 (art. 2)
 
 Catalogo delle varietà ammesse alla produzione
@@ -408,9 +424,8 @@ Gf Ga 48-12 N
 Gouais B
 Himbertscha B
 Isabella N
-8
-
-6
+Kerner B
+9
 
 Sinonimo
 
@@ -426,17 +441,15 @@ Färbertraube/Gamay teinturier
 Färbertraube/Gamay teinturier
 Gwäss
 
-Nuovo testo giusta il n. II cpv. 2 dell'O dell'UFAG del 6 mag. 2011, in vigore dal
-1° giu. 2011
-(RU 2011 2169).
+Nuovo testo giusta il n. II cpv. 2 dell’O dell’UFAG del 6 mag. 2011, in vigore dal
+1° giu. 2011 (RU 2011 2169).
+
+7
 
 916.151.7
 
-O sulle varietà di viti
-
 Varietà
 
-Kerner B
 Königliche Magdalenen B
 Lafnetscha B
 Limberger N
@@ -480,6 +493,10 @@ Viognier B
 Zalagyöngye B
 Zweigelt N
 
+8
+
+Agricoltura
+
 Sinonimo
 
 Blauer Lemberger/Blaufränkisch/Lemberger
@@ -498,13 +515,11 @@ Blauer Trollinger/Schiava/Vernatsch
 Petit Viognier/Vionnier
 Zweigeltrebe
 
-7
-
 916.151.7
 
-Agricoltura
+O sulle varietà di viti
 
-Allegato 39
+Allegato 310
 (art. 3)
 
 Elenco dei vitigni
@@ -620,9 +635,15 @@ Freisa
 Gamaret
 Gamay
 
-9
+10
 
-Nuovo testo giusta il n. II dell'O dell'UFAG del 3 dic. 2008, in vigore dal 1° gen. 2009
+Nuovo testo giusta il n. II dell’O dell’UFAG del 3 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6151).
 
-8
+9
+
+916.151.7
+
+10
+
+Agricoltura

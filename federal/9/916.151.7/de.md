@@ -4,8 +4,8 @@ sr: "916.151.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/79"
 title: "Verordnung des BLW vom 17. Januar 2007 über die Liste von Rebsorten zur Anerkennung und zur Produktion von Standardmaterial und das Rebsortenverzeichnis (Rebsortenverordnung)"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20110601-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und das Rebsortenverzeichnis
 916.151.7
 
 (Rebsortenverordnung)
-vom 17. Januar 2007 (Stand am 1. Juni 2011)
+vom 17. Januar 2007 (Stand am 1. Januar 2013)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 9 Absatz 3 der Saatgutverordnung vom 7. Dezember 19981,
@@ -306,7 +306,24 @@ Rheinriesling B
 Savagnin blanc B
 Solaris B
 
+8
+
+Provisorische Aufnahme nach Artikel 9 Absatz 6 der
+Rebenpflanzgutverordnung des WBF8 (SR
+916.151.3)
 Ermitage/Hermitage/Marsanne blanche
+
+ENTAV 181
+RAC 19
+RAC 20
+RAC 21
+RMW 97-34
+
+Pinot noir N
+
+Pinotage N
+
+Synonym/Bemerkungen
 
 Rivaner
 
@@ -326,37 +343,37 @@ Heida/Païen/Weisser Traminer
 
 FR 240-75
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+
+5
+
+916.151.7
+
+Sorte
+
+Landwirtschaft
+
+Klon
+
 Sylvaner B
 RAC 39
 Syrah N
 
-Provisorische Aufnahme nach Artikel 9 Absatz 6 der
-Rebenpflanzgutverordnung des EVD (SR 916.151.3)
+6
 
-ENTAV 181
-RAC 19
-RAC 20
-RAC 21
-RMW 97-34
-
-Pinot noir N
-
-Pinotage N
+ENTAV 470
 
 Synonym/Bemerkungen
 
 Gros Rhin/Grüner Sylvaner/
 Johannisberg/Rhin/Silvaner
 
-ENTAV 470
-
-5
-
 916.151.7
 
-Landwirtschaft
+Rebsortenverordnung
 
-Anhang 28
+Anhang 29
 (Art. 2)
 
 Liste der zur Produktion von Standardmaterial
@@ -410,9 +427,7 @@ Gouais B
 Himbertscha B
 Isabella N
 Kerner B
-8
-
-6
+9
 
 VB 91-26-01
 
@@ -429,9 +444,9 @@ Gwäss
 Fassung gemäss Ziff. II Abs. 2 der V des BLW vom 6. Mai 2011, in Kraft seit 1. Juni
 2011 (AS 2011 2169).
 
-916.151.7
+7
 
-Rebsortenverordnung
+916.151.7
 
 Sorte
 
@@ -478,6 +493,10 @@ Viognier B
 Zalagyöngye B
 Zweigelt N
 
+8
+
+Landwirtschaft
+
 Synonym
 
 Blauer Lemberger/Blaufränkisch/Lemberger
@@ -496,13 +515,11 @@ Blauer Trollinger/Schiava/Vernatsch
 Petit Viognier/Vionnier
 Zweigeltrebe
 
-7
-
 916.151.7
 
-Landwirtschaft
+Rebsortenverordnung
 
-Anhang 39
+Anhang 310
 (Art. 3)
 
 Rebsortenverzeichnis
@@ -618,9 +635,15 @@ Freisa
 Gamaret
 Gamay
 
-9
+10
 
 Fassung gemäss Ziff. II der V des BLW vom 3. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6151).
 
-8
+9
+
+916.151.7
+
+10
+
+Landwirtschaft
