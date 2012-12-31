@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "671.611"
 title: "Vollziehungsverordnung zum Gesetz über die Ausübung des Salzregals"
 lang: "de"
-version: "2005-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/671.611/versions/768/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/671.611/versions/1647/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/994"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung zum Gesetz über die Ausübung des Salzregals
 
-Vom 14.05.1919 (Stand 01.09.2005)
+Vom 14.05.1919 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau
 
@@ -47,9 +47,7 @@ beschliesst:
 
 <sup>3</sup> Die Salzauswäger sind verpflichtet, stets den benötigten Salzvorrat zur Verfügung zu halten und die erforderlichen Waagen und Gewichte, letztere bis auf 100 kg, gehörig geeicht, auf eigene Kosten anzuschaffen und in gutem und reinlichem Zustande zu erhalten.
 
-###### § 6 \*
-
-<sup>1</sup> Die Salzauswäger werden vom Departement Finanzen und Ressourcen nach vorheriger Ausschreibung auf je vier Jahre ernannt und sind durch das betreffende Bezirksamt in Pflicht zu nehmen.
+###### § 6 \* …
 
 ###### § 7
 
@@ -120,6 +118,7 @@ Bd. 2 S. 189
 | 10.08.2005 | 01.09.2005 | § 6 | totalrevidiert | 2005 S. 424 |
 | 10.08.2005 | 01.09.2005 | § 7 Abs. 2 | geändert | 2005 S. 424 |
 | 10.08.2005 | 01.09.2005 | § 7 Abs. 3 | geändert | 2005 S. 424 |
+| 29.08.2012 | 01.01.2013 | § 6 | aufgehoben | 2012/6-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -128,6 +127,7 @@ Bd. 2 S. 189
 | Erlass | 14.05.1919 | 14.05.1919 | Erstfassung | Bd. 2 S. 189 |
 | § 3 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 424 |
 | § 6 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 424 |
+| § 6 | 29.08.2012 | 01.01.2013 | aufgehoben | 2012/6-12 |
 | § 7 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 424 |
 | § 7 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 424 |
 
