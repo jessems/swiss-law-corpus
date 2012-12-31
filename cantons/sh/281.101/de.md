@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "281.101"
 title: "Verordnung über die Betreibungskreise"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/70867/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/70868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14033"
 format: "pdf"
 ---
@@ -34,21 +34,22 @@ am Rheinfall und Rüdlingen;
 Buch, Hemishofen und Ramsen;
 3. Betreibungskreis Reiat mit Thayngen als Hauptort sowie Büttenhardt, Dörflingen, Lohn und Stetten;
 4. Betreibungskreis Klettgau mit Neunkirch als Hauptort sowie
-Beggingen, Gächlingen, Guntmadingen, Hallau, Löhningen,
-Oberhallau, Schleitheim, Siblingen, Trasadingen und Wilchingen.
+5)
+Beggingen, Gächlingen, … , Hallau, Löhningen, Oberhallau,
+Schleitheim, Siblingen, Trasadingen und Wilchingen.
 1
 
 §2
-1 Diese Verordnung ersetzt die Verordnung über die Einteilung der Inkrafttreten
+Diese Verordnung ersetzt die Verordnung über die Einteilung der Inkrafttreten
 Betreibungskreise vom 12. November 1996.
-2
-Sie tritt unter Vorbehalt der Genehmigung durch den Bund am
+2 Sie tritt unter Vorbehalt der Genehmigung durch den Bund am
 1. Juni 2009 in Kraft.
+1
 
 Amtsblatt 2009, S. 635
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 1
 
@@ -71,6 +72,8 @@ Fussnoten:
 1) SR 281.1.
 3) Amtsblatt 2009, S. 635.
 4) Fassung gemäss RRB vom 21. Dezember 2010, in Kraft getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
+5) Aufgehoben durch RRB vom 20. November 2012, in Kraft
+getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1729).
 
 2
 
