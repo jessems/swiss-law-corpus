@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Reglement über die Stipendien und Studiendarlehen"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/19581/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/19583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Reglement
 vom 8. Juli 2008
 
 über die Stipendien und Studiendarlehen (StiR)
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 14. Februar 2008 über die Stipendien und
 Studiendarlehen (StiG);
@@ -45,11 +44,13 @@ und
 
 Anerkannte Ausbildungen (Art. 3 StiG)
 
-1
-
 Ausbildungsbeiträge (Stipendien und Studiendarlehen) können nur für
 anerkannte Ausbildungen im Sinne von Artikel 3 StiG gewährt werden.
+
+1
+
 2 Die Ausbildungen müssen zudem folgende Bedingungen erfüllen:
+
 a) Sie werden gemäss einem reglementierten Kursprogramm erteilt.
 b) Sie werden entweder in Vollzeit während mindestens sechs Monaten
 oder in Teilzeit bzw. in Ausbildungsmodulen absolviert und umfassen
@@ -82,8 +83,11 @@ Für eine Ausbildung, deren Kosten eine Drittstelle wie die
 Invalidenversicherung oder die Öffentliche Arbeitslosenkasse übernimmt,
 können keine Beiträge gewährt werden.
 Art. 5
+
 Anerkannte Ausbildungskosten (Art. 5 und 11 StiG)
+
 1 Die Schulkosten umfassen:
+
 a) die Studiengebühren gemäss den Höchstsätzen im Anhang;
 b) weitere Kosten, insbesondere die Kosten für das benötigte
 Lehrmaterial,
@@ -98,6 +102,7 @@ festgesetzten Ansätzen bemisst. Nicht berücksichtigt werden die Kosten
 für fakultative Kurse sowie die Ausgaben für die Miete oder den Kauf
 von Werkzeugen, Instrumenten oder Geräten aller Art.
 2 Die Unterhaltskosten umfassen:
+
 a) die eigentlichen Unterhaltskosten, berechnet auf der Grundlage der
 Verordnung über die Richtsätze für die Bemessung der materiellen
 Hilfe nach dem Sozialhilfegesetz; die Höchstsätze werden im Anhang
@@ -126,14 +131,16 @@ Stipendien und Studiendarlehen – R
 Bedingungen und Verfahren für die Gewährung von
 Ausbildungsbeiträgen
 Art. 6
+
 Stipendienrechtlicher Wohnsitz (Art. 10 StiG)
+
 1 Der stipendienrechtliche Wohnsitz einer Person befindet sich im Kanton
+
 Freiburg, wenn hier ihre Eltern den zivilrechtlichen Wohnsitz haben oder
-die zuletzt zuständige Vormundschaftsbehörde ihren Sitz hat. Vorbehalten
-bleibt Absatz 4. Bei Personen mit ausländischem Bürgerrecht muss
-ausserdem der Vater oder die Mutter die Niederlassungs- oder
-Aufenthaltsbewilligung im Kanton haben. Vorbehalten bleiben die Absätze
-4 und 5.
+die zuletzt zuständige Kindes- und Erwachsenenschutzbehörde ihren Sitz
+hat. Vorbehalten bleibt Absatz 4. Bei Personen mit ausländischem
+Bürgerrecht muss ausserdem der Vater oder die Mutter die Niederlassungsoder Aufenthaltsbewilligung im Kanton haben. Vorbehalten bleiben die
+Absätze 4 und 5.
 2 Sind die Eltern getrennt oder geschieden, so befindet sich der
 stipendienrechtliche Wohnsitz im Kanton, wenn der Elternteil, der das
 Sorgerecht hat oder dieses bis zum Erreichen der Volljährigkeit der Person
@@ -180,6 +187,7 @@ Dauer der Ausbildungsbeiträge (Art. 9 StiG)
 
 Dauer der betreffenden Ausbildung gewährt. Diese kann wie folgt
 verlängert werden:
+
 a) für eine Ausbildung auf Sekundarstufe II um zwei Semester;
 b) für eine Ausbildung auf Tertiärstufe um zwei Semester bis zur
 Erlangung des Masters oder des Diploms;
@@ -199,9 +207,12 @@ hinaus können keine Stipendien mehr gewährt werden.
 3. KAPITEL
 Stipendien
 Art. 9
+
 Beträge (Art. 13 StiG)
+
 1 Der jährliche Mindestbetrag eines Stipendiums beträgt 600 Franken.
 2 Der jährliche Höchstbetrag eines Stipendiums beträgt:
+
 a) 12 000 Franken für eine Person in Ausbildung auf Sekundarstufe II;
 b) 16 000 Franken für eine Person in Ausbildung auf Tertiärstufe.
 3 Für jedes Kind, für das die Person in Ausbildung unterhaltspflichtig ist,
@@ -211,15 +222,11 @@ werden die Ansätze um 4000 Franken angehoben.
 
 Stipendien und Studiendarlehen – R
 
-Art. 10
-
 44.11
 
+Art. 10
 Einreichen der Gesuche
-
-1
-
-Das Stipendiengesuch ist jährlich während des ersten Semesters des
+1 Das Stipendiengesuch ist jährlich während des ersten Semesters des
 Ausbildungsjahres mit dem amtlichen Formular einzureichen.
 2 Wird ein Gesuch im zweiten Semester eingereicht, so wird das
 Stipendium nur für das betreffende Semester ausgerichtet.
@@ -227,6 +234,7 @@ Stipendium nur für das betreffende Semester ausgerichtet.
 letzten zwei Monate vor Ende des Ausbildungsjahres oder der Ausbildung
 eingereicht wird.
 4 Dem Gesuch sind beizulegen:
+
 a) die
 Immatrikulationsbestätigung
 (Zulassungsoder
@@ -247,20 +255,18 @@ Aufenthaltsbewilligung für die Schweiz.
 5 Das Amt für Ausbildungsbeiträge (das Amt) kann bei Bedarf weitere
 Unterlagen verlangen.
 Art. 11
-
 Pflichten der Person in Ausbildung (Art. 14 StiG)
-
-1
-
 Das Gesuch muss von der Person in Ausbildung und, wenn diese
-minderjährig oder bevormundet ist, von ihrer gesetzlichen Vertretung
+minderjährig ist, unter umfassender Beistandschaft steht oder durch eine
+vorsorgebeauftrage Person vertreten wird, von ihrem gesetzlichen Vertreter
 unterschrieben werden.
 2 Mit ihrer Unterschrift bescheinigen die Person in Ausbildung und
-gegebenenfalls ihre gesetzliche Vertretung:
+gegebenenfalls ihr gesetzlicher Vertreter:
 a) dass die Angaben in den Unterlagen vollständig sind und der Wahrheit
 entsprechen;
 b) dass sie darüber informiert sind, dass jede Änderung ihrer persönlichen
 oder finanziellen Situation dem Amt mitzuteilen ist;
+1
 
 5
 
@@ -276,8 +282,8 @@ Art. 12
 Entscheid (Art. 20 StiG)
 
 Das Amt entscheidet über die Gewährung von Ausbildungsbeiträgen und
-teilt seinen Entscheid der Person in Ausbildung oder ihrer gesetzlichen
-Vertretung mit.
+teilt seinen Entscheid der Person in Ausbildung oder ihrem gesetzlichen
+Vertreter mit.
 Art. 13
 Auszahlung des Stipendiums
 Der Stipendienbetrag wird vom Amt grundsätzlich in zwei Tranchen
@@ -294,9 +300,12 @@ Rückerstattung (Art. 15 StiG)
 1 Die Rückerstattung von bezogenen Ausbildungsbeiträgen hat innert 30
 
 Tagen ab Zustellung des Rückforderungsentscheids des Amtes zu erfolgen.
-2 Wird diese Frist nicht eingehalten und wird ein neuer Beitrag für ein
+wird ein neuer Beitrag für ein
 weiteres Ausbildungsjahr gewährt, so wird der geschuldete Betrag vom
 neuen Ausbildungsbeitrag abgezogen.
+
+2 Wird diese Frist nicht eingehalten und
+
 4. KAPITEL
 Berechnung der Stipendien
 1. Berechnung des festgestellten Fehlbetrags (Art. 12 und 13 StiG)
@@ -318,8 +327,10 @@ Stipendien und Studiendarlehen – R
 
 2. Familienbudget
 Art. 16
+
 Allgemeine Bestimmungen
-1 Das Familienbudget (siehe Anhang) dient dazu, die finanziellen
+
+Das Familienbudget (siehe Anhang) dient dazu, die finanziellen
 Verhältnisse der Eltern der Person in Ausbildung und gegebenenfalls
 weiterer unterhaltspflichtiger Personen zu erfassen.
 2 Sind die Eltern verheiratet oder leben sie unverheiratet im gleichen
@@ -331,11 +342,11 @@ separates Budget erstellt.
 angemessen festgesetzt.
 5 Leistet ein Elternteil gerichtlich festgelegte Unterhaltsbeiträge an die
 Person in Ausbildung, so wird für diesen Elternteil kein Budget erstellt.
+1
+
 Art. 17
 
 Einkommen
-
-1
 
 Die finanzielle Beteiligung, die von den Eltern und anderen
 unterhaltspflichtigen Personen verlangt werden kann, wird aufgrund der
@@ -346,26 +357,47 @@ Zum
 Reineinkommen
 werden
 hinzugerechnet:
+
+1
+
 a) für Steuerpflichtige mit unselbstständiger Erwerbstätigkeit:
-– andere Prämien und Beiträge (Säule 3b) gemäss Steuerveranlagung
-– Beiträge an anerkannte Formen der gebundenen Selbstvorsorge
+–
+–
+
+andere Prämien und Beiträge (Säule 3b) gemäss Steuerveranlagung
+Beiträge an anerkannte Formen der gebundenen Selbstvorsorge
 (Säule 3a)
-– Einkauf von Beitragsjahren (2. Säule, Pensionskasse)
-– private Schuldzinsen, soweit sie 30 000 Franken übersteigen
-– Liegenschaftsunterhaltskosten, soweit sie 15 000 Franken
+
+–
+
+Einkauf von Beitragsjahren (2. Säule, Pensionskasse)
+
+–
+–
+
+private Schuldzinsen, soweit sie 30 000 Franken übersteigen
+Liegenschaftsunterhaltskosten, soweit sie 15 000 Franken
 übersteigen;
+
 b) für Steuerpflichtige mit selbstständiger Erwerbstätigkeit:
-– andere Prämien und Beiträge (Säule 3b) gemäss Steuerveranlagung
-– Einkauf von Beitragsjahren (2. Säule, Pensionskasse), soweit der
+–
+–
+
+andere Prämien und Beiträge (Säule 3b) gemäss Steuerveranlagung
+Einkauf von Beitragsjahren (2. Säule, Pensionskasse), soweit der
 entsprechende Betrag 15 000 Franken übersteigt
-– private Schuldzinsen, soweit sie 30 000 Franken übersteigen
-– Liegenschaftsunterhaltskosten, soweit sie 15 000 Franken
+
+–
+–
+
+private Schuldzinsen, soweit sie 30 000 Franken übersteigen
+Liegenschaftsunterhaltskosten, soweit sie 15 000 Franken
 übersteigen.
 7
 
-44.11
-
 Stipendien und Studiendarlehen – R
+
+44.11
 
 2 Zum Reineinkommen werden ferner allfällige nicht steuerbare Einkünfte
 
@@ -403,17 +435,10 @@ massgebend ist, kann je nach den verfügbaren Mitteln des Staates und der
 Anzahl Begünstigter ein Pauschalabzug gewährt werden, der bis zu 2000
 Franken pro Kind in Ausbildung beträgt.
 Art. 18
-
 Vermögen
-
 1 Im Familienbudget werden 5 % des steuerbaren Vermögens gemäss der
-
-dem Ausbildungsjahr vorangehenden Steuerveranlagung
+dem Ausbildungsjahr vorangehenden Steuerveranlagung zu den
 anrechenbaren Einkommen hinzugerechnet.
-
-zu
-
-den
 
 8
 
@@ -434,7 +459,6 @@ werden gemäss der Verordnung über die Richtsätze für die Bemessung der
 materiellen Hilfe nach dem Sozialhilfegesetz berechnet; sie können je nach
 den verfügbaren Mitteln des Staates und je nach Anzahl Begünstigter um
 bis zu 20 % erhöht werden.
-
 Art. 20
 Integrationszulage
 Jedem Mitglied der Familie wird voraussetzungslos eine Integrationszulage
@@ -445,9 +469,7 @@ Alleinerziehenden mit einem oder mehreren Kindern unter 16 Jahren wird
 eine Integrationszulage im Sinne der Sozialhilfegesetzgebung von 200
 Franken pro Monat gewährt.
 Art. 22
-
 Wohnkosten der Familie
-
 Die Wohnkosten, deren Höchstsätze im Anhang festgelegt sind,
 entsprechen dem vom Bundesamt für Statistik veröffentlichten
 durchschnittlichen Mietpreis für den Kanton Freiburg; sie können je nach
@@ -468,7 +490,6 @@ wohnenden Kindern zugesprochen wird.
 2 Das Ergebnis wird im Budget der Person in Ausbildung als Einnahme
 angerechnet. Für über 25-jährige Personen in Ausbildung werden für das
 Ausbildungsjahr, das nach dem vollendeten 25. Altersjahr beginnt,
-
 9
 
 Stipendien und Studiendarlehen – R
@@ -484,7 +505,9 @@ angerechnet. Werden jedoch Wohnkosten gewährt, so wird der
 Negativsaldo nicht übertragen.
 3. Budget der Person in Ausbildung
 Art. 25
+
 Allgemeine Bestimmung
+
 Das Budget der Person in Ausbildung (das persönliche Budget, siehe
 Anhang) dient dazu, ihre finanzielle Situation und gegebenenfalls die ihrer
 Ehegattin oder ihres Ehegatten oder der eingetragenen Partnerin oder des
@@ -529,22 +552,21 @@ eingetragenen Partnerin oder des eingetragenen Partners.
 
 Stipendien und Studiendarlehen – R
 
-Art. 27
-
 44.11
 
+Art. 27
 Vermögen
-
-1
-
-10 % des steuerbaren Vermögens gemäss der dem Ausbildungsjahr
+1 10 % des steuerbaren Vermögens gemäss der dem Ausbildungsjahr
 vorangehenden Steuerveranlagung werden den im Budget der Person in
 Ausbildung berücksichtigten Einkommen hinzugerechnet.
 2 Fehlt die Veranlagungsanzeige, so wird nach Artikel 17 Abs. 5
 vorgegangen.
 Art. 28
+
 Kosten der Person in Ausbildung
+
 1 Die anerkannten Kosten werden nach Artikel 5 berechnet. Hinzugefügt
+
 wird der allfällige Anteil des Negativsaldos im Familienbudget gemäss
 Artikel 24 Abs. 3.
 2 Wohnkosten werden gewährt, wenn eine Person in Ausbildung aus
@@ -563,7 +585,9 @@ und/oder eines oder mehrere unterhaltspflichtige Kinder hat.
 5. KAPITEL
 Darlehen
 Art. 30
+
 Gewährung eines Darlehens (Art. 8 StiG)
+
 Gemäss Artikel 8 Abs. 2 StiG wird der Ausbildungsbeitrag in folgenden
 Fällen in Form eines Darlehens gewährt:
 a) für eine nicht innerhalb der regulären Dauer gemäss den Artikeln 7 und
@@ -575,7 +599,7 @@ Art. 31
 
 Alter der Person in Ausbildung
 
-Darlehen werden nur mündigen Personen in Ausbildung gewährt.
+Darlehen werden nur volljährigen Personen in Ausbildung gewährt.
 11
 
 Stipendien und Studiendarlehen – R
@@ -588,21 +612,22 @@ Darlehensbeträge
 
 1 Der Mindestbetrag für ein Darlehen beträgt 1500 Franken.
 2 Der Gesamtbetrag der einer Person in Ausbildung gewährten Darlehen
+
 darf 30 000 Franken nicht übersteigen.
 
 Art. 33
-
 Einreichen der Gesuche
-
-1
-
 Das Darlehensgesuch ist jährlich mit dem amtlichen Formular
 einzureichen.
 2 Es wird kein Darlehen gewährt, wenn das Gesuch während der letzten
 zwei Monate vor Ende des Ausbildungsjahres oder der Ausbildung
 eingereicht wird.
+1
+
 Art. 34
+
 Pflichten der Person in Ausbildung (Art. 14 StiG)
+
 Mit ihrer Unterschrift bescheinigt die Person in Ausbildung:
 a) dass die Angaben in den Unterlagen vollständig sind und der Wahrheit
 entsprechen;
@@ -634,6 +659,7 @@ sein.
 2 Die Rückzahlung erfolgt in Monatsraten.
 3 Werden die Fristen im Rückzahlungsplan nicht eingehalten, so wird der
 gesamte restliche Darlehensbetrag sofort fällig.
+
 12
 
 Stipendien und Studiendarlehen – R
@@ -651,19 +677,21 @@ Zinsen
 2 Werden die festgelegten Rückzahlungsfristen nicht eingehalten, so kann
 
 ein Verzugszins von 5 % verlangt werden.
+
 6. KAPITEL
 Kommission für Ausbildungsbeiträge
 Art. 39
 
 Zusammensetzung (Art. 18 StiG)
 
-1 Die Kommission für Ausbildungsbeiträge (die Kommission) setzt sich
-
+Die Kommission für Ausbildungsbeiträge (die Kommission) setzt sich
 zusammen aus einer Präsidentin oder einem Präsidenten, einer
 Vizepräsidentin oder einem Vizepräsidenten und neun Mitgliedern. Die
 Kommissionsmitglieder werden vom Staatsrat ernannt.
 2 Der Kommission gehören Vertreterinnen und Vertreter folgender
 Bereiche oder Einrichtungen an:
+1
+
 a) Berufsbildung;
 b) Sekundarstufe II;
 c) Universität;
@@ -701,16 +729,24 @@ Unterkommissionen bilden. Die Unterkommissionen üben die ihnen
 2 Die Unterkommissionen treten nach Bedarf auf Einberufung durch ihren
 Präsidenten zusammen, der von der Kommission ernannt wird.
 3 Über die Beratungen der Unterkommissionen wird Protokoll geführt.
+
 7. KAPITEL
 Schlussbestimmungen
 Art. 42
+
 Aufhebung bisherigen Rechts
+
 1 Das Ausführungsreglement vom 27. Oktober 1992 zum Gesetz über die
+
 Stipendien und Studiendarlehen (SGF 44.11) wird aufgehoben.
+
 2 Die Gemeindereglemente über die Gewährung von Ausbildungsbeiträgen
+
 werden aufgehoben.
 Art. 43
+
 Inkrafttreten
+
 Dieses Reglement tritt am 1. September 2008 in Kraft.
 
 14
@@ -731,39 +767,61 @@ Monatliche Unterhaltskosten der Familie
 (pro Monat) (Art. 19)
 
 1 Person:
-2 Personen:
-3 Personen:
-4 Personen:
-5 Personen:
-6 Personen:
-7 Personen:
-Je weitere Person:
 
 960.–
-1 469.–
-1 786.–
-2 054.–
-2 323.–
-2 592.–
-2 862.–
-269.–
 
 11 520.–
-17 628.–
-21 432.–
-24 648.–
-27 876.–
-31 104.–
-34 332.–
-3 228.–
-1 200.–
 
+2 Personen:
+
+1 469.–
+
+17 628.–
+
+3 Personen:
+
+1 786.–
+
+21 432.–
+
+4 Personen:
+
+2 054.–
+
+24 648.–
+
+5 Personen:
+
+2 323.–
+
+27 876.–
+
+6 Personen:
+
+2 592.–
+
+31 104.–
+
+7 Personen:
+
+2 862.–
+
+34 332.–
+
+269.–
+
+3 228.–
+
+Je weitere Person:
 Integrationszulage
-(pro Familienmitglied) (Art. 20)
+
+1 200.–
 
 Integrationszulage für Alleinerziehende
 
 2 400.–
+
+(pro Familienmitglied) (Art. 20)
 
 (mit einem oder mehreren Kindern unter 16 Jahren) (Art. 21)
 
@@ -771,31 +829,46 @@ Wohnkosten der Familie
 (pro Monat) (Art. 22)
 
 1 Person/3 Zimmer:
-2 Personen/3 Zimmer:
-3 Personen/4 Zimmer:
-4 Personen/5 Zimmer:
-5 Personen/6 Zimmer:
-Je weitere Person:
 
 950.–
+
+11 400.–
+
+2 Personen/3 Zimmer:
+
 950.–
+
+11 400.–
+
+3 Personen/4 Zimmer:
+
 1 163.–
+
+13 956.–
+
+4 Personen/5 Zimmer:
+
 1 432.–
+
+17 184.–
+
+5 Personen/6 Zimmer:
+
 1 667.–
+
+20 004.–
+
 100.–
 
-11 400.–
-11 400.–
-13 956.–
-17 184.–
-20 004.–
 1 200.–
+
+Je weitere Person:
 
 15
 
-Stipendien und Studiendarlehen – R
-
 44.11
+
+Stipendien und Studiendarlehen – R
 
 2. PERSÖNLICHES BUDGET (Art. 25 ff.)
 Jährlicher
@@ -811,66 +884,104 @@ der Ausbildungsstätte
 (Art. 5 Abs. 1 Bst. a)
 
 Andere Kosten
+
 (benötigtes Lehrmaterial, Einschreibe- und
 Prüfungsgebühren, Spezialkurse) (Art. 5 Abs. 1 Bst. b)
 
+Vorbereitungskurs
+
 800.–
+
+Sekundarstufe II
+
 800.–
 1 000.–
 
-Vorbereitungskurs
-Sekundarstufe II
 Tertiärstufe
 
 Unterhaltskosten
+
 (pro Monat) (Art. 5 Abs. 2 Bst. a und Abs. 3)
 
 1 Person:
-2 Personen:
-3 Personen:
-4 Personen:
-5 Personen:
-6 Personen:
-7 Personen:
-Je weitere Person:
 
 960.–
-1 469.–
-1 786.–
-2 054.–
-2 323.–
-2 592.–
-2 862.–
-269.–
 
 11 520.–
+
+2 Personen:
+
+1 469.–
+
 17 628.–
+
+3 Personen:
+
+1 786.–
+
 21 432.–
+
+4 Personen:
+
+2 054.–
+
 24 648.–
+
+5 Personen:
+
+2 323.–
+
 27 876.–
+
+6 Personen:
+
+2 592.–
+
 31 104.–
+
+7 Personen:
+
+2 862.–
+
 34 332.–
+
+269.–
+
 3 228.–
 
+Je weitere Person:
 Wohnkosten
+
 (pro Monat) (Art. 5 Abs. 2 Bst. b und Abs. 3)
 
 1 Person/1 Zimmer:
-2 Personen/2 Zimmer:
-3 Personen/3 Zimmer:
-4 Personen/4 Zimmer:
-5 Personen/5 Zimmer:
 
 570.–
-764.–
-950.–
-1 163.–
-1 432.–
 
 6 840.–
+
+2 Personen/2 Zimmer:
+
+764.–
+
 9 168.–
+
+3 Personen/3 Zimmer:
+
+950.–
+
 11 400.–
+
+4 Personen/4 Zimmer:
+
+1 163.–
+
 13 956.–
+
+5 Personen/5 Zimmer:
+
+1 432.–
+
 17 184.–
 
 16
@@ -879,6 +990,7 @@ Stipendien und Studiendarlehen – R
 
 Pauschalbeträge
 Kosten für die öffentlichen Verkehrsmittel
+(Art. 5 Abs. 2 Bst. c)
 
 44.11
 Jährlicher
@@ -887,7 +999,6 @@ Fr.
 
 3 100.–
 
-(Art. 5 Abs. 2 Bst. c)
 Preis des Abonnements des öffentlichen Verkehrs vom
 Wohnort bis zum Ausbildungsort für den Zeitraum der
 Ausbildung
@@ -901,17 +1012,18 @@ obligatorische Praktika
 
 Kosten für auswärtige Mahlzeiten
 
+(falls Unterkunft bei den Eltern) (Art. 5 Abs. 3)
+
 8.–
 
-(falls Unterkunft bei den Eltern) (Art. 5 Abs. 3)
 Betrag pro Tag (38 Wochen für Studierende; 47 Wochen für
 Lehrlinge/Lehrtöchter)
 
 Integrationszulage pro Person
 
-1 200.–
-
 (wenn die Person verheiratet ist und/oder Kinder hat)
 (Art. 29)
+
+1 200.–
 
 17
