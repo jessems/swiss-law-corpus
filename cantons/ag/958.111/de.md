@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "958.111"
 title: "Verordnung über den Betrieb von Geschicklichkeitsspielautomaten und die Kursaalabgabe"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/934/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/286"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Betrieb von Geschicklichkeitsspielautomaten und
 die Kursaalabgabe (Spielbetriebsverordnung, SpBV)
-Vom 22. November 2000 (Stand 1. September 2005)
+Vom 22. November 2000 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 2, 7 Abs. 3, 12 Abs. 1 und 13 Abs. 1 des Gesetzes über
@@ -86,9 +86,9 @@ Spiellokale müssen während der Öffnungszeiten durch die Betreiberin oder den
 Betreiber oder durch eine von diesen beauftragte Person beaufsichtigt werden.
 § 6
 Öffnungszeiten
-Spiellokale sind von Montag bis Freitag in der Zeit zwischen 00.15 Uhr und
-12.00 Uhr, am Samstag sowie an Sonn- und allgemeinen Feiertagen zwischen
-02.00 Uhr und 12.00 Uhr geschlossen zu halten.
+Spiellokale sind von Montag bis Freitag in der Zeit zwischen 00.15 Uhr und 12.00
+Uhr, am Samstag sowie an Sonn- und allgemeinen Feiertagen zwischen 02.00 Uhr
+und 12.00 Uhr geschlossen zu halten.
 2
 An Karfreitag, Ostersonntag, Pfingstsonntag, am Eidg. Dank-, Buss- und Bettag,
 am Weihnachtstag sowie am jeweils darauf folgenden Tag sind die Spiellokale von
@@ -147,29 +147,25 @@ festgestellt werden kann.
 Aufhebung geltenden Rechts
 1
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung zum Wirtschaftsgesetz vom 16. August 1976 1) aufgehoben.
-§ 13
-Publikation und Inkrafttreten
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt zusammen
-mit den §§ 1–17 und 19 des Gesetzes über den Betrieb von Geschicklichkeitsspielautomaten und die Kursaalabgabe (Spielbetriebsgesetz, SpBG) vom 20. Juni 2000 2)
-am 1. Januar 2001 in Kraft.
-
-1
 
 1)
 
-2)
-
 AGS Bd. 9 S. 314, 653; Bd. 10 S. 111, 112, 293, 747; Bd. 11 S. 88; Bd. 12 S. 491; Bd. 14
 S. 115; 1995 S. 65; 1996 S. 396; 1998 S. 118; 1999 S. 43
-SAR 958.100
 
 3
 
 958.111
-§ 14
-Altrechliche Geldspielautomaten
+
+§ 13
+Publikation und Inkrafttreten
 1
-Die Bezirksämter beaufsichtigen die altrechtlichen Geldspielautomaten in Gaststätten und Spiellokalen gemäss § 19 des Spielbetriebsgesetzes und erheben die Abgaben.
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt zusammen
+mit den §§ 1–17 und 19 des Gesetzes über den Betrieb von Geschicklichkeitsspielautomaten und die Kursaalabgabe (Spielbetriebsgesetz, SpBG) vom 20. Juni 2000 1)
+am 1. Januar 2001 in Kraft.
+§ 14 *
+
+…
 
 Aarau, 22. November 2000
 
@@ -179,7 +175,11 @@ WERTLI
 Staatsschreiber
 PFIRTER
 
+1)
+
 4
+
+SAR 958.100
 
 958.111
 
@@ -188,26 +188,31 @@ Beschluss
 10.08.2005
 10.08.2005
 10.08.2005
+29.08.2012
 
 Inkrafttreten
 01.09.2005
 01.09.2005
 01.09.2005
+01.01.2013
 
 Element
 §3
 §8
 § 11 Abs. 1
+§ 14
 
 Änderung
 totalrevidiert
 totalrevidiert
 geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2005 S. 456
 AGS 2005 S. 456
 AGS 2005 S. 456
+AGS 2012/6-12
 
 5
 
@@ -218,6 +223,7 @@ Element
 §3
 §8
 § 11 Abs. 1
+§ 14
 
 6
 
@@ -225,18 +231,22 @@ Beschluss
 10.08.2005
 10.08.2005
 10.08.2005
+29.08.2012
 
 Inkrafttreten
 01.09.2005
 01.09.2005
 01.09.2005
+01.01.2013
 
 Änderung
 totalrevidiert
 totalrevidiert
 geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2005 S. 456
 AGS 2005 S. 456
 AGS 2005 S. 456
+AGS 2012/6-12
