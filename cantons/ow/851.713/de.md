@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.713"
 title: "Regierungsratsbeschluss zum Vertrag über den Taxpunktwert zu TARMED für das Kantonsspital"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/67251/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/67252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13104"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regierungsratsbeschluss
 zum Vertrag über den Taxpunktwert zu TARMED
 für das Kantonsspital
-vom 6. März 2007 (Stand 1. Januar 2012)
+vom 6. März 2007 (Stand 1. Januar 2013)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 46 Absatz 4 des Bundesgesetzes über die Kranken versicherung (KVG) vom 18. März 19941),
 beschliesst:
@@ -30,9 +30,9 @@ wird mit Gültigkeit ab 1. Januar 2007 genehmigt.
 2
 
 Der Anhang A zum Vertrag über den Taxpunktwert zu TARMED zwi schen den Kantonsspitälern Uri, Nidwalden und Obwalden (UNO-Spitäler)
-und santésuisse, Helsana, Sanitas und KPT mit einem Taxpunktwert von
-Fr. 0.86 für die zwischen dem 1. Januar 2012 und dem 31. Dezember
-2012 erbrachten ambulanten Leistungen wird genehmigt. *
+und santésuisse, Helsana, Sanitas, KPT, Assura und SUPRA mit einem
+Taxpunktwert von Fr. 0.86 für die zwischen dem 1. Januar 2013 und dem
+31. Dezember 2013 erbrachten ambulanten Leistungen wird genehmigt. *
 Art. 2
 1
 
@@ -49,8 +49,8 @@ Aufhebung bisherigen Rechts
 Der Regierungsratsbeschluss zum Vertrag über den Taxpunktwert zu
 TARMED für das Kantonsspital vom 31. Januar 20062) wird aufgehoben.
 
-1
-2
+1)
+2)
 
 SR 832.10
 OGS 2006, 10
@@ -89,9 +89,11 @@ geändert durch
 - Nachtrag vom 28. Februar 2012, in Kraft rückwirkend seit 1. Januar
 2012 (OGS 2012, 14),
 - Nachtrag vom 26. Juni 2012, in Kraft rückwirkend seit 1. Januar 2012
-(OGS 2012, 50)
+(OGS 2012, 50),
+- Nachtrag vom 20. August 2013, in Kraft rückwirkend seit 1. Januar 2013
+(OGS 2013, 41)
 
-3
+3)
 
 2
 
@@ -117,6 +119,7 @@ Fundstelle
 18.01.2011
 28.02.2012
 26.06.2012
+20.08.2013
 
 01.01.2007
 01.01.2008
@@ -125,8 +128,10 @@ Fundstelle
 01.01.2011
 01.01.2012
 01.01.2012
+01.01.2013
 
 Erlass
+Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
@@ -141,6 +146,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 OGS 2007, 12
 OGS 2007, 89
@@ -149,6 +155,7 @@ OGS 2010, 11
 OGS 2011, 7
 OGS 2012, 14
 OGS 2012, 50
+OGS 2013, 41
 
 3
 
@@ -172,6 +179,7 @@ Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
+Art. 1 Abs. 2
 
 06.03.2007
 18.12.2007
@@ -180,6 +188,7 @@ Art. 1 Abs. 2
 18.01.2011
 28.02.2012
 26.06.2012
+20.08.2013
 
 01.01.2007
 01.01.2008
@@ -188,8 +197,10 @@ Art. 1 Abs. 2
 01.01.2011
 01.01.2012
 01.01.2012
+01.01.2013
 
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -204,5 +215,6 @@ OGS 2010, 11
 OGS 2011, 7
 OGS 2012, 14
 OGS 2012, 50
+OGS 2013, 41
 
 4
