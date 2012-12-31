@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.231.01"
 title: "Règlement d'organisation du Centre neuchâtelois d'intégration professionnelle (CNIP)"
 lang: "fr"
-version: "2012-08-29"
-source: "https://www.lexfind.ch/tolv/57331/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/57332/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10846"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'organisation du Centre neuchâtelois d'intégration
 professionnelle (CNIP)
 
 Etat au
-29 août 2012
+1er janvier 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Centre neuchâtelois d’intégration professionnelle (LCNIP), du
@@ -94,7 +94,7 @@ Conseil d'Etat pour exercer la surveillance du CNIP.
 Directeur
 
 Art. 5 Le directeur exerce les compétences qui sont dévolues au Conseil
-d’Etat par la loi sur le statut de la fonction publique (LSt), du 28 juin 19953), et
+d’Etat par la loi sur le statut de la fonction publique (LSt), du 28 juin 1995 3), et
 par ses dispositions d’exécution, sous réserve des compétences du Conseil.
 
 CHAPITRE 4
@@ -178,20 +178,31 @@ des renseignements sur la marche du CNIP et, avec l’autorisation du
 président, sur des affaires déterminées.
 Indemnités
 
-Art. 12 Pour leur activité, les membres du Conseil ont droit à une indemnité
+Art. 125) Pour leur activité, les membres du Conseil ont droit à une indemnité
 fixée par le Conseil d’Etat sur la base des articles 127, alinéa 1 et 129, alinéa 1
-et 2 de la loi d'organisation du Grand Conseil (OGC)5).
+et 2 de la loi d'organisation du Grand Conseil (OGC) 6).
+2
+
+Le président et le vice-président reçoivent un supplément annuel fixe
+déterminé comme suit:
+- Supplément annuel fixe du ou de la président-e
+
+3000.-
+
+- Supplément annuel fixe du ou de la vice-président-e
+
+1000.-
 
 CHAPITRE 5
 Dispositions transitoires et finales
 Art. 13 Le règlement du Centre neuchâtelois d'intégration professionnelle
-(CNIP), du 4 juillet 19946) est abrogé.
+(CNIP), du 4 juillet 19947) est abrogé.
 Voies de recours
 
-Art. 147) Toute décision prise par le directeur en application du présent
+Art. 148) Toute décision prise par le directeur en application du présent
 règlement concernant la situation d’un collaborateur peut faire l’objet d’un
 recours au Conseil, puis au Tribunal cantonal, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19798).
+procédure et la juridiction administratives (LPJA), du 27 juin 19799).
 
 Dispositions
 transitoires
@@ -207,18 +218,21 @@ Art. 16
 
 1
 
-Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
+Le présent arrêté entre en vigueur avec effet rétroactif au 1 er janvier
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
 5)
 6)
 7)
 8)
+9)
 
+er
+
+Modifié par A du 12 décembre (FO 2012 N° 50) avec effet au 1 janvier 2013
 RSN 151.10
 FO 1994 N° 52
 er
