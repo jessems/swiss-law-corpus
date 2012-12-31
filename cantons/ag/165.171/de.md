@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.171"
 title: "Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/666/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/156"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über Spesen, Sitzungsgelder und übrige Entschädigungen
-Vom 31. Januar 2001 (Stand 1. Januar 2012)
+Vom 31. Januar 2001 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 1 Abs. 3, 2 und 7 des Dekretes über Spesen, Sitzungsgelder und
@@ -23,38 +23,37 @@ beschliesst:
 1. Spesen
 § 1
 Vergütung für Verpflegung
-1
 Verpflegungen werden nach folgenden Ansätzen vergütet:
-a) 2) Fr. 25.– für eine Hauptmahlzeit, sofern die Abreise vor 12.30 Uhr beziehungsweise 18.30 Uhr und die Rückkehr nach 13.30 Uhr beziehungsweise
+a) * Fr. 25.– für eine Hauptmahlzeit, sofern die Abreise vor 12.30 Uhr beziehungsweise 18.30 Uhr und die Rückkehr nach 13.30 Uhr beziehungsweise
 19.30 Uhr erfolgt;
 b)
 Fr. 20.– für acht oder mehr Stunden Nachtdienst, sofern dieser ausserhalb des
 Arbeitsortes geleistet wird.
 2
 Mahlzeiten am Arbeitsort werden nur vergütet, wenn damit dienstliche Verpflichtungen verbunden sind.
+1
+
 § 2
 Vergütung für Übernachtung
+1
 Für Übernachtung mit Frühstück werden die tatsächlichen Auslagen in einem Mittelklasshotel bis maximal Fr. 200.– vergütet.
-
+§ 3
+Auslagenersatz in besonderen Fällen
+Für Sitzungen, Veranstaltungen und Reisen, bei denen die Höhe der Auslagen
+nicht selbst bestimmt werden kann, werden sämtliche Auslagen ersetzt, sofern die
+Teilnahme von der vorgesetzten Stelle bewilligt bzw. angeordnet wurde.
 1
 
 1)
-2)
 
 SAR 165.170
-Fassung vom 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-26)
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2001 S. 16
 
 1
 
 165.171
-§ 3
-Auslagenersatz in besonderen Fällen
-1
-Für Sitzungen, Veranstaltungen und Reisen, bei denen die Höhe der Auslagen
-nicht selbst bestimmt werden kann, werden sämtliche Auslagen ersetzt, sofern die
-Teilnahme von der vorgesetzten Stelle bewilligt bzw. angeordnet wurde.
 § 4
 
 Vergütung für Reisen
@@ -64,29 +63,28 @@ Für Dienstfahrten sind grundsätzlich öffentliche Verkehrsmittel, das Carshari
 oder Dienstfahrzeuge zu benützen. Die Benützung privater Motorfahrzeuge bedarf
 der Bewilligung eines anweisungsberechtigten Vorgesetzten. Die Bewilligung ist zu
 erteilen, wenn die Benützung des privaten Motorfahrzeuges aus Sicht des Kantons
-zu einer Kostenersparnis führt. 1)
+zu einer Kostenersparnis führt. *
 2
 Dienstfahrten mit privaten Motorfahrzeugen sind, wenn möglich, gemeinsam auszuführen.
 § 5
 b) Dienstfahrten mit öffentlichen Verkehrsmitteln
+1
 Für Dienstfahrten mit öffentlichen Verkehrsmitteln innerhalb des Kantons werden
 die Auslagen für das Billett 2. Klasse und für Dienstfahrten über die Kantonsgrenze
 hinaus die Auslagen für das Billett 1. Klasse vergütet.
 2
 Bahn- und Busspesen, die im Rechnungsjahr den doppelten Betrag der Kosten
 eines einjährigen Halbtaxabonnementes übersteigen, werden zur Hälfte vergütet.
-1
-
 § 6
 c) Dienstfahrten mit privaten Motorfahrzeugen
 Die Kilometerentschädigungen betragen:
 a)
 Personenwagen aller Kategorien:
+1. * für die ersten 15'000 km
 70 Rappen
-1. 1) für die ersten 15'000 km
-2. 1) ab 15'001 km
+2. * ab 15'001 km
 50 Rappen
-3. 2) …
+3. * …
 b)
 Motorräder und Roller:
 1.
@@ -101,38 +99,31 @@ privater Motorfahrzeuge anlässlich von Dienstfahrten sind durch eine vom Arbeit
 Selbstbehalt übernommen, sofern keine grobe Fahrlässigkeit vorliegt.
 3
 Mitarbeitende, die ihren Personenwagen vertraglich dauernd für dienstliche Zwecke zur Verfügung stellen müssen, haben für diese Stellungspflicht Anspruch auf
-eine Entschädigung von Fr. 1'000.– pro Jahr. 1)
-1
-
-1)
-2)
-
-2
-
-Fassung vom 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-26)
-Aufgehoben am 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-26)
-
-165.171
+eine Entschädigung von Fr. 1'000.– pro Jahr. *
 4
-
 Angehörigen des Polizeikorps, Vollzugsangestellten der Justizvollzugsanstalt
 Lenzburg und der Bezirksgefängnisse sowie Betreuungspersonen des Jugendheims
 Aarburg wird auf der Kilometerentschädigung gemäss Absatz 1 lit. a ein Zuschlag
-von 5 Rappen entschädigt. Für dienstlich bedingte Kurzstreckenfahrten werden minimal 10 km angerechnet. 1)
+von 5 Rappen entschädigt. Für dienstlich bedingte Kurzstreckenfahrten werden minimal 10 km angerechnet. *
+1
 
 § 7
 d) Bemessung der Reisespesen
 1
 Für die Bemessung der Reisespesen ist in der Regel der Arbeitsort massgebend.
+
 2
+
+165.171
+2
+
 Nimmt die Dienstreise ihren Anfang am Wohnsitz oder führt sie dorthin zurück,
 tritt, sofern dieser näher am Reiseziel liegt, für die Bemessung der Wohnsitz an die
 Stelle des Arbeitsortes.
 § 8
 Pauschale Reiseentschädigungen
-Die für besondere Gruppen von Mitarbeitenden festgelegten pauschalen Reiseentschädigungen richten sich nach Anhang 1 dieser Verordnung.
 1
-
+Die für besondere Gruppen von Mitarbeitenden festgelegten pauschalen Reiseentschädigungen richten sich nach Anhang 1 dieser Verordnung.
 § 9
 Spesenpauschalen
 1
@@ -142,22 +133,14 @@ Verordnung enthalten.
 Im Einzelfall kann die Anstellungsbehörde im Rahmen der Anstellungsverträge
 Spesenpauschalen für Mitarbeitende mit häufigen Auslagen im Zusammenhang mit
 dienstlicher Tätigkeit festlegen. Spesenpauschalen über Fr. 2'000.– sind vorgängig
-vom Regierungsrat beziehungsweise vom Leitungsorgan der Gerichte zu genehmigen. 1)
+vom Regierungsrat beziehungsweise vom Leitungsorgan der Gerichte zu genehmigen. *
 § 10
 Auslandreisen
 1
-Auslandreisen benötigen die Zustimmung der Departementsleitung bzw. der Präsidentin oder des Präsidenten des Obergerichts bzw. der Staatsschreiberin oder des
-Staatsschreibers.
+Auslandreisen benötigen die Zustimmung der Departementsleitung, der Justizleitung beziehungsweise der Staatsschreiberin oder des Staatsschreibers. *
 2
 Ausgenommen von der Zustimmung gemäss Absatz 1 sind Dienstreisen im grenzüberschreitenden Verkehr bis 300 km ab Landesgrenze, solche von Untersuchungsbehörden im Zusammenhang mit Ermittlungshandlungen und solche von Rechtsprechungsorganen.
 
-1)
-
-Fassung vom 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-26)
-
-3
-
-165.171
 2. Übrige Entschädigungen
 § 11
 Büroentschädigung
@@ -167,28 +150,31 @@ Fr. 2'400.– ausgerichtet. Die Entschädigung wird um die Hälfte gekürzt, wen
 Tätigkeit mehrheitlich mit Aussendienst verbunden ist.
 § 12
 Kleiderentschädigung
+1
 Entschädigungen für vorgeschriebene Kleider und Schutzausrüstungen bemessen
 sich nach den Richtlinien der jeweiligen Branche.
 2
 Polizistinnen und Polizisten, die ihren Dienst in Zivil ausüben, erhalten eine jährliche Kleiderentschädigung von Fr. 220.–.
-1
 
+3
+
+165.171
 § 13
 Maschinen und Geräte Staatswald
 Für Maschinen, Geräte und Werkzeuge, die für die Bewirtschaftung des Staatswaldes eingesetzt und von den Mitarbeitenden gestellt werden, bemessen sich die Entschädigungen nach den Richtlinien des Schweizerischen Waldwirtschaftsverbandes
 bzw. des Verbandes Schweizerischer Forstunternehmungen.
-
 1
 
 § 14
 Diensthunde
-Die Entschädigung für Diensthunde beträgt pauschal Fr. 3'500.– beziehungsweise
-für Junghunde in Ausbildung pauschal Fr. 2'500.– pro Jahr. 1)
-
 1
+Die Entschädigung für Diensthunde beträgt pauschal Fr. 3'500.– beziehungsweise
+für Junghunde in Ausbildung pauschal Fr. 2'500.– pro Jahr. *
+§ 15 *
 
-§ 15 2) …
-§ 15a 3) Wahlbüro
+…
+
+§ 15a * Wahlbüro
 1
 Die Pauschalentschädigung für Mitglieder des Auslandschweizerwahlbüros und
 Hilfspersonen des Kantonalen Wahlbüros, die nicht Angestellte der Staatskanzlei
@@ -203,17 +189,6 @@ Fr. 100.–
 Neben der Pauschalentschädigung wird die Wahlbüroarbeit mit Fr. 30.– pro Stunde
 abgegolten.
 
-1)
-2)
-3)
-
-4
-
-Fassung vom 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-26)
-Aufgehoben am 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-26)
-Eingefügt am 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-26)
-
-165.171
 3. Schluss- und Übergangsbestimmungen
 § 16
 Aufhebung geltenden Rechts
@@ -231,67 +206,81 @@ die Verordnung über die Reiseentschädigungen für Lehrkräfte der Volksschule 
 d)
 der Regierungsbeschluss über die Errichtung einer kantonalen Zentralstelle für
 Obstbau vom 23. November 1934 4).
-§ 17
-Änderung geltenden Rechts
-1
-Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom
-8. November 1982 5) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-2
-Die Vollziehungsverordnung zum Bundesgesetz über die Änderung des Obligationenrechts (Miete und Pacht) vom 25. Juni 1990 6) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-3
-Die Vollziehungsverordnung zum Ausführungsgesetz zum Bundesgesetz über
-Schuldbetreibung und Konkurs vom 1. Oktober 1965 7) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-4
-Die Verordnung über die Entschädigung des Lehr-, Lern- und Praktikumpersonals
-an den Kantonsspitälern vom 4. September 1972 8) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-5
-Die Verordnung über die Entschädigung der Schulräte der Bezirke vom 4. Juli
-1988 9) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
 
 1)
 2)
 3)
 4)
-5)
 
-6)
-7)
-8)
-9)
+4
 
 AGS Bd. 7 S. 632; Bd. 9 S. 40; Bd. 12 S. 616
 AGS Bd. 8 S. 414, 725; Bd. 9 S. 561; Bd. 10 S. 260, 476
 AGS 1997 S. 177
 AGS Bd. 2 S. 539
+
+165.171
+§ 17
+Änderung geltenden Rechts
+Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom
+8. November 1982 1) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+2
+Die Vollziehungsverordnung zum Bundesgesetz über die Änderung des Obligationenrechts (Miete und Pacht) vom 25. Juni 1990 2) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+3
+Die Vollziehungsverordnung zum Ausführungsgesetz zum Bundesgesetz über
+Schuldbetreibung und Konkurs vom 1. Oktober 1965 3) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+4
+Die Verordnung über die Entschädigung des Lehr-, Lern- und Praktikumpersonals
+an den Kantonsspitälern vom 4. September 1972 4) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+5
+Die Verordnung über die Entschädigung der Schulräte der Bezirke vom 4. Juli
+1988 5) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+6
+Die Verordnung über Katastrophenhilfe und Bevölkerungsschutz (KBV) vom
+5. Dezember 1983 6) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+7
+Die Vollziehungsverordnung zum Bundesgesetz über Jagd und Vogelschutz sowie
+zum kantonalen Gesetz über Wildschutz, Vogelschutz und Jagd (Jagdverordnung)
+vom 28. August 1969 7) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+8
+Die Vollziehungsverordnung zur Bundesgesetzgebung über Mass und Gewicht
+vom 10. Juli 1913 8) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+1
+
+1)
+
+2)
+3)
+4)
+5)
+6)
+7)
+
+8)
+
 AGS Bd. 10 S. 734; Bd. 11 S. 412; 1995 S. 75, 109; 1996 S. 79; 1997 S. 69; 1998 S. 118,
 161; 1999 S. 42, 77; 2000 S. 73, 273 (SAR 153.111)
 AGS Bd. 13 S. 297; Bd. 14 S. 373 (SAR 210.221)
 AGS Bd. 6 S. 278; aufgehoben (AGS 2005 S. 637)
 AGS Bd. 8 S. 309; aufgehoben (AGS 2001 S. 225)
 AGS Bd. 12 S. 651; aufgehoben (AGS 2003 S. 369)
+AGS Bd. 11 S. 110; aufgehoben (AGS 2006 S. 283)
+AGS Bd. 7 S. 326; Bd. 8 S. 718; Bd. 10 S. 421, 451, 516; Bd. 11 S. 533; Bd. 12 S. 219, 641
+(SAR 933.111)
+AGS Bd. 2 S. 43; Bd. 6 S. 535; 1999 S. 43 (SAR 957.110)
 
 5
 
 165.171
-6
 
-Die Verordnung über Katastrophenhilfe und Bevölkerungsschutz (KBV) vom
-5. Dezember 1983 1) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-7
-Die Vollziehungsverordnung zum Bundesgesetz über Jagd und Vogelschutz sowie
-zum kantonalen Gesetz über Wildschutz, Vogelschutz und Jagd (Jagdverordnung)
-vom 28. August 1969 2) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-8
-Die Vollziehungsverordnung zur Bundesgesetzgebung über Mass und Gewicht
-vom 10. Juli 1913 3) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
 § 18
 Publikation und Inkrafttreten
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. April
@@ -306,17 +295,177 @@ WERTLI
 Staatsschreiber
 PFIRTER
 
-1)
-2)
-
-3)
-
 6
 
-AGS Bd. 11 S. 110; aufgehoben (AGS 2006 S. 283)
-AGS Bd. 7 S. 326; Bd. 8 S. 718; Bd. 10 S. 421, 451, 516; Bd. 11 S. 533; Bd. 12 S. 219, 641
-(SAR 933.111)
-AGS Bd. 2 S. 43; Bd. 6 S. 535; 1999 S. 43 (SAR 957.110)
+165.171
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+23.01.2002
+09.06.2010
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+27.06.2012
+
+Inkrafttreten
+01.03.2002
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+
+Element
+§ 9 Abs. 2
+Anhang II
+§ 1 Abs. 1, lit. a)
+§ 4 Abs. 1
+§ 6 Abs. 1, lit. a), 1.
+§ 6 Abs. 1, lit. a), 2.
+§ 6 Abs. 1, lit. a), 3.
+§ 6 Abs. 3
+§ 6 Abs. 4
+§ 9 Abs. 2
+§ 14 Abs. 1
+§ 15
+§ 15a
+§ 10 Abs. 1
+
+Änderung
+geändert
+Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+
+AGS Fundstelle
+AGS 2002 S. 43
+AGS 2010 S. 205
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2012/5-9
+
+7
+
+165.171
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 1 Abs. 1, lit. a)
+§ 4 Abs. 1
+§ 6 Abs. 1, lit. a), 1.
+§ 6 Abs. 1, lit. a), 2.
+§ 6 Abs. 1, lit. a), 3.
+§ 6 Abs. 3
+§ 6 Abs. 4
+§ 9 Abs. 2
+§ 9 Abs. 2
+§ 10 Abs. 1
+§ 14 Abs. 1
+§ 15
+§ 15a
+Anhang II
+
+8
+
+Beschluss
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+23.01.2002
+16.11.2011
+27.06.2012
+16.11.2011
+16.11.2011
+16.11.2011
+09.06.2010
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.03.2002
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2002 S. 43
+AGS 2011/6-26
+AGS 2012/5-9
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2011/6-26
+AGS 2010 S. 205
 
 Anhang I
 
@@ -400,8 +549,7 @@ Abteilungsleiterin/Abteilungsleiter:
 
 b)
 
-für Bezirksamtmann:
-– Spesenpauschale Fr. 3'000.–;
+aufgehoben 1
 
 c)
 
@@ -416,6 +564,10 @@ können separat in Rechnung gestellt werden.
 Mit der Fahndungspauschale gemäss Abs. 1 lit. c werden dienstlich bedingte
 Kleinauslagen sowie die Telefonabonnementsgebühren abgegolten.
 2
+
+1
+
+AGS 2010 S. 205
 
 1
 
