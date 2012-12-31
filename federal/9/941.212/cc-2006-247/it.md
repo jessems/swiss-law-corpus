@@ -5,48 +5,49 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/247"
 title: "Ordinanza del DFGP del 19 marzo 2006 sugli impianti di misurazione e gli strumenti di misurazione di liquidi diversi dall'acqua (OLDDA)"
 short: "OLDDA"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/247/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-247-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/247/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-247-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-941.212
 Ordinanza del DFGP
-sugli impianti di misurazione di liquidi diversi dall’acqua
-del 19 marzo 2006 (Stato 1° gennaio 2011)
+sugli impianti di misurazione e gli strumenti
+di misurazione di liquidi diversi dall’acqua1
 
-Il Dipartimento federale di giustizia e polizia,
-visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771
-sulla metrologia;
-visti gli articoli 5 capoverso 2, 7 capoverso 1, 11 capoverso 2, 24 capoverso 3 e 33
+941.212
+
+del 19 marzo 2006 (Stato 1° gennaio 2013)
+
+Il Dipartimento federale di giustizia e polizia (DFGP),
+visti gli articoli 5 capoverso 2, 8 capoverso 2, 11 capoverso 2, 24 capoverso 3 e 33
 dell’ordinanza del 15 febbraio 20062 sugli strumenti di misurazione (ordinanza sugli
-strumenti di misurazione);
-in esecuzione dell’Accordo del 21 giugno 19993 tra la Confederazione Svizzera e la
-Comunità europea sul reciproco riconoscimento in materia di valutazione della
-conformità,
+strumenti di misurazione),3
 ordina:
-Art. 1
+
+Art. 14
 
 Oggetto
 
 La presente ordinanza disciplina:
 a.
 
-i requisiti degli apparecchi di misurazione di liquidi diversi dall’acqua;
+i requisiti degli impianti di misurazione e degli strumenti di misurazione di
+liquidi diversi dall’acqua;
 
 b.
 
-le procedure per l’immissione di tali apparecchi sul mercato;
+le procedure per l’immissione di tali impianti e di tali strumenti sul mercato;
 
 c.
 
-le procedure per il mantenimento della stabilità di misurazione di tali apparecchi.
+le procedure per il mantenimento della stabilità di misurazione di tali
+impianti e di tali strumenti.
 
 Art. 2
 
 Campo d’applicazione
 
-La presente ordinanza si applica agli apparecchi e agli impianti destinati alla misurazione continua e dinamica di quantità (volumi o masse) di liquidi diversi dall’acqua.
+La presente ordinanza si applica agli strumenti5 e agli impianti destinati alla misurazione continua e dinamica di quantità (volumi o masse) di liquidi diversi dall’acqua.
 Art. 3
 
 Definizioni
@@ -54,40 +55,47 @@ Definizioni
 Ai sensi della presente ordinanza s’intende per:
 a.
 
-contatore: apparecchio inteso a misurare in modo continuato, a memorizzare
-e a visualizzare la quantità del liquido che passa, in condizioni d’esercizio,
-attraverso il trasduttore di misurazione in un condotto chiuso e a pieno
-carico;
-
-b.
-
-calcolatore: la parte del contatore che riceve i segnali in uscita dal o dai trasduttori di misurazione e da eventuali apparecchi di misurazione associati e
-indica i risultati della misurazione;
+contatore: strumento inteso a misurare in modo continuato, a memorizzare e
+a visualizzare la quantità del liquido che passa, in condizioni d’esercizio, attraverso il trasduttore di misurazione in un condotto chiuso e a pieno carico;
 
 RU 2006 1533
 1
-RS 941.20
+Nuovo testo giusta il n. I 7 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 2
 RS 941.210
 3
-RS 0.946.526.81
+Nuovo testo giusta il n. I 7 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
+4
+Nuovo testo giusta il n. I 7 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
+5
+Nuovo termine giusta il n. I 7 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in
+materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183). Di detta mod. è tenuto
+conto in tutto il presente testo.
 
 1
 
 941.212
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+b.
+
+calcolatore: la parte del contatore che riceve i segnali in uscita dal o dai trasduttori di misurazione e da eventuali strumenti di misurazione associati e
+indica i risultati della misurazione;
 
 c.
 
-apparecchio di misurazione associato: apparecchio che è collegato al calcolatore e misura determinate grandezze caratteristiche del liquido allo scopo
-di operare una correzione o una conversione;
+strumento di misurazione associato: strumento che è collegato al calcolatore
+e misura determinate grandezze caratteristiche del liquido allo scopo di operare una correzione o una conversione;
 
 d.
 
-dispositivo di conversione: la parte del calcolatore, composta di apparecchi
-di misurazione associati, che, tenendo conto delle caratteristiche del liquido,
-per esempio temperatura o densità, determinate mediante apparecchi di
+dispositivo di conversione: la parte del calcolatore, composta di strumenti di
+misurazione associati, che, tenendo conto delle caratteristiche del liquido,
+per esempio temperatura o densità, determinate mediante strumenti di
 misurazione associati o immagazzinate in una memoria, converte automaticamente:
 1. il volume del liquido determinato in condizioni di misurazione in un
 volume in condizioni di base o in una massa; oppure
@@ -122,10 +130,9 @@ c.
 
 massa volumetrica di riferimento
 dei pesi campione
+8000 kg/m3.
 
 Art. 5
-
-8000 kg/m3.
 
 Obbligo d’indicazione del volume alla temperatura di riferimento
 
@@ -144,10 +151,9 @@ Requisiti essenziali
 
 Gli impianti di misurazione di liquidi devono soddisfare i requisiti essenziali di cui
 all’allegato 1 dell’ordinanza sugli strumenti di misurazione e all’allegato 2 della presente ordinanza.
-
 2
 
-Impianti di misurazione di liquidi diversi dall’acqua
+Impianti di misurazione di liquidi diversi dall’acqua. O del DFGP
 
 Art. 7
 
@@ -204,9 +210,9 @@ d.
 
 due anni, per tutti gli altri impianti.
 
-3 L’Ufficio federale di metrologia può, per singoli tipi, prolungare o abbreviare tali
+3 L’Istituto federale di metrologia6 può, per singoli tipi, prolungare o abbreviare tali
 
-termini, se le caratteristiche metrologiche degli apparecchi utilizzati lo consentono o
+termini, se le caratteristiche metrologiche degli strumenti utilizzati lo consentono o
 lo esigono.
 4 Fuori del campo di misurazione prestabilito, gli impianti di misurazione sono con-
 
@@ -218,20 +224,25 @@ Obblighi dell’utilizzatore
 Oltre alla responsabilità di cui all’articolo 21 capoverso 1 dell’ordinanza sugli strumenti di misurazione, l’utilizzatore è responsabile:
 a.
 
+6
+
 di far osservare le istruzioni del fabbricante relative all’installazione e alla
-messa in servizio dell’apparecchio di misurazione;
+messa in servizio del strumento di misurazione;
 
-b.
-
-della manutenzione degli apparecchi di misurazione e della revisione periodica delle loro parti sottoposte a usura, a invecchiamento e a insudiciamento.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta
+mod. è tenuto conto in tutto il presente testo.
 
 3
 
 941.212
+b.
+
 Art. 10
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
+della manutenzione degli strumenti di misurazione e della revisione periodica delle loro parti sottoposte a usura, a invecchiamento e a insudiciamento.
 Errori massimi tollerati in caso di controlli
 
 In caso di contestazione ai sensi dell’articolo 29 capoverso 1 dell’ordinanza sugli
@@ -241,7 +252,7 @@ Art. 11
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 1° dicembre 19864 sugli apparecchi di misurazione per liquidi altri
+L’ordinanza del 1° dicembre 19867 sugli apparecchi di misurazione per liquidi altri
 che l’acqua è abrogata.
 Art. 12
 
@@ -263,13 +274,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 30 ottobre 2006.
 
-4
+7
 
 4
 
 [RU 1987 216, 1997 2761 n. II lett. c]
 
-Impianti di misurazione di liquidi diversi dall’acqua
+Impianti di misurazione di liquidi diversi dall’acqua. O del DFGP
 
 941.212
 Allegato 1
@@ -277,33 +288,33 @@ Allegato 1
 
 Tabelle di conversione dei combustibili e carburanti liquidi
 
-5
+8
 
-6
+9
 
 –
 
-Recommandation Internationale OIML5 R 63: Tables de mesure du pétrole,
+Recommandation Internationale OIML8 R 63: Tables de mesure du pétrole,
 (1994);
 
 –
 
-Internationale Norm ISO 91-1:19926: Mineralölmesstafeln;
+Internationale Norm ISO 91-1:19929: Mineralölmesstafeln;
 Teil 1: Auf Bezugstemperatur von 15 °C und 60 °F basierende Tafeln.
 
-OIML: Organisation Internationale de Métrologie Légale. L’Ufficio federale di
+OIML: Organisation Internationale de Métrologie Légale. L’Istituto federale di
 metrologia (METAS), 3003 Berna-Wabern, fornisce informazioni sulle raccomandazioni
 dell’OIML.
-L’Associazione Svizzera di Normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur,
-fornisce informazioni sulle norme menzionate nel presente all..
+L’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch, fornisce informazioni sulle norme menzionate nel presente all.
 
 5
 
 941.212
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 27
+Allegato 210
 (art. 6)
 
 Requisiti specifici degli impianti destinati alla misurazione
@@ -324,7 +335,7 @@ impianti di misurazione di funzionare in tale impianto self-service.
 Quantità minima misurata (QMM)
 La più piccola quantità di liquido per la quale la misurazione dell’impianto è accettabile sotto il profilo metrologico.
 Indicazione diretta
-Indicazione del volume o della massa corrispondente al misurando che l’apparecchio
+Indicazione del volume o della massa corrispondente al misurando che lo strumento
 è in grado di misurare fisicamente.
 L’indicazione diretta può essere convertita nell’indicazione in un’altra grandezza
 mediante un dispositivo di conversione.
@@ -333,23 +344,21 @@ Impianto di misurazione nel quale il flusso del liquido può essere interrotto f
 Campo di portata
 Il campo tra la portata minima Qmin e la portata massima Qmax.
 
-7
+10
 
 6
 
-Aggiornato dall'art. 14 dell'O del DFGP del 5 ott. 2010 sulla determinazione del tenore
+Aggiornato dall’art. 14 dell’O del DFGP del 5 ott. 2010 sulla determinazione del tenore
 alcolico, in vigore dal 1° gen. 2011 (RU 2010 4595).
 
 941.212
 
-Impianti di misurazione di liquidi diversi dall’acqua
+Impianti di misurazione di liquidi diversi dall’acqua. O del DFGP
 
 B
-
-Requisiti metrologici
-
 1
 
+Requisiti metrologici
 Condizioni di funzionamento nominali
 
 1.1
@@ -365,9 +374,6 @@ Tipo di impianto di misurazione
 
 Tipo di liquido
 
-Rapporto minimo
-Qmax/Qmin
-
 Distributore di carburante
 
 diverso da gas liquefatto 10:1
@@ -378,27 +384,27 @@ Impianto di misurazione
 
 liquidi criogenici
 
-5:1
-
 Impianto di misurazione su
 tutti i liquidi
 condotta e impianto di misurazione
 per il carico di navi
+Tutti gli altri impianti di
+misurazione
 
+Rapporto minimo
+Qmax/Qmin
+
+5:1
 appropriato
 alle necessità
 
-Tutti gli altri impianti
-di misurazione
-
-4:1
-
 tutti i liquidi
+4:1
 
 1.2
 
 Il fabbricante deve specificare nelle condizioni di funzionamento nominali le
-proprietà del liquido da misurare con l’apparecchio, indicando la denominazione o il tipo del liquido o le sue caratteristiche peculiari, per esempio:
+proprietà del liquido da misurare con lo strumento, indicando la denominazione o il tipo del liquido o le sue caratteristiche peculiari, per esempio:
 – il campo della temperatura;
 – il campo della pressione;
 – il campo della densità;
@@ -412,12 +418,6 @@ Il fabbricante deve specificare le condizioni di funzionamento nominali relative
 
 Il fabbricante deve specificare le condizioni di base per le quantità convertite.
 
-7
-
-941.212
-
-Commercio
-
 2
 
 Errori massimi tollerati
@@ -426,12 +426,18 @@ Errori massimi tollerati
 
 Per le quantità di almeno 2 L, gli errori massimi tollerati nell’indicazione
 sono i seguenti:
+
+7
+
+941.212
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 Tabella 2
 Classe di accuratezza
+0,3
 
 2.2
-
-0,3
 
 0,5
 
@@ -465,8 +471,9 @@ B Contatori
 
 1,5 %
 
-Per le quantità inferiori a 2 L, gli errori massimi tollerati nell’indicazione
-sono i seguenti:
+Per le quantità inferiori a 2 L, gli errori massimi tollerati nell’indicazio
+
+ne sono i seguenti:
 Tabella 3
 Volume misurato V
 
@@ -513,12 +520,6 @@ Emin è dato dall’equazione: Emin = (2QMM)×(A/100), dove:
 – QMM è la quantità minima misurata;
 – A è il valore numerico specificato nella tabella 2 lettera A.
 
-8
-
-941.212
-
-Impianti di misurazione di liquidi diversi dall’acqua
-
 2.4.2
 
 Per le quantità minime misurate inferiori a 2 L, vale la condizione 1 del
@@ -531,7 +532,13 @@ Conversione dell’indicazione
 In caso di conversione dell’indicazione, gli errori massimi tollerati sono
 quelli riportati nella tabella 2 lettera A.
 
+8
+
+Impianti di misurazione di liquidi diversi dall’acqua. O del DFGP
+
 2.6
+
+941.212
 
 Dispositivo di conversione
 In caso di conversione dell’indicazione mediante un dispositivo di conversione, gli errori massimi tollerati sono pari a ± (A–B), dove A e B sono i
@@ -545,36 +552,30 @@ b. Strumenti di misurazione associati
 Gli strumenti di misurazione associati devono avere un’accuratezza
 almeno pari a quella dei valori riportati nella tabella 4:
 Tabella 4
-Errori massimi tollerati
-per la misurazione della
+Errori massimi tollerati per la Classe di accuratezza dell’impianto di misurazione
+misurazione della
+0,3
+0,5
+1,0
+1,5
 
-Classe di accuratezza dell’impianto di misurazione
+2,5
 
 temperatura
 
-± 0,3 °C
+± 1,0 °C
 
-0,3
+± 0,3 °C
 
 pressione
 
 densità
 
-0,5
-
-1,0
-
-1,5
-
 ± 0,5 °C
-
-2,5
-
-± 1,0 °C
-
 meno di 1 MPa: ± 50 kPa
 da 1 a 4 MPa: ± 5 %
 più di 4 MPa: ± 200 kPa
+
 ± 1 kg/m3
 
 ± 2 kg/m3
@@ -592,12 +593,6 @@ secondo la lettera b.
 Il requisito di cui al numero 2.6 lettera a si applica a qualsiasi calcolo, non
 solo alla conversione.
 
-9
-
-941.212
-
-Commercio
-
 3
 
 Immunità elettromagnetica
@@ -611,9 +606,14 @@ variazione critico secondo il numero 3.2;
 momentanea che non può essere interpretata, memorizzata o trasmessa
 come un risultato valido della misurazione; oppure
 – se la variazione del risultato della misurazione supera il valore di variazione critico, l’impianto di misurazione debba consentire di ricuperare
+9
+
+941.212
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 il risultato della misurazione immediatamente antecedente al superamento del valore di variazione critico e di interrompere il flusso del
 liquido.
-
 3.2
 
 Il valore di variazione critico è il maggiore dei due valori seguenti: un quinto
@@ -656,15 +656,9 @@ scarto superiore ai valori seguenti:
 viscosità di 1 mPa·s al massimo; oppure
 – 1 % per i liquidi potabili e per i liquidi con una viscosità superiore a
 1 mPa·s.
-
-10
-
-Impianti di misurazione di liquidi diversi dall’acqua
-
-941.212
-
 Non è tuttavia necessario che lo scarto ammissibile sia inferiore all’1 %
 della quantità minima misurata.
+
 5.4
 
 Strumenti destinati alle transazioni commerciali di vendita diretta
@@ -683,6 +677,12 @@ fino al momento in cui tutte le parti della transazione hanno accettato il risul
 
 Gli impianti di misurazione destinati alle transazioni commerciali di vendita
 diretta devono essere interrompibili.
+
+10
+
+Impianti di misurazione di liquidi diversi dall’acqua. O del DFGP
+
+941.212
 
 5.4.4
 
@@ -718,16 +718,9 @@ caso d’interruzione della fonte principale d’alimentazione elettrica o di
 dispositivi atti a memorizzare e indicare i dati presenti per consentire la conclusione della transazione in corso, e di dispositivi atti ad arrestare il flusso
 del liquido nel momento in cui s’interrompe la fonte principale d’alimentazione elettrica.
 
-11
-
-941.212
-
 7
 
-Commercio
-
 Messa in servizio
-Tabella 5
 Classe di
 accuratezza
 
@@ -736,16 +729,18 @@ Tipo di impianto di misurazione
 0,3
 
 Impianti di misurazione su condotta
-Impianti di misurazione per determinare la quantità di alcol
 
+Tabella 5
+
+Impianti di misurazione per determinare la quantità di alcol
 0,5
 
 Tutti gli impianti di misurazione non indicati specificamente in
 altra parte della presente tabella, in particolare:
 – distributori di carburante (tranne gas liquefatti);
-– impianti di misurazione su autobotti per liquidi a bassa viscosità (≤ 20 mPa·s);
-– impianti di misurazione per caricare o scaricare navi cisterna,
-autocisterne e vagone cisterna a;
+– impianti di misurazione su autobotti per liquidi a bassa
+viscosità (≤ 20 mPa·s);
+– impianti di misurazione per caricare o scaricare navi cisterna, autocisterne e vagone cisterna a;
 – impianti di misurazione per il latte;
 – impianti di misurazione per il rifornimento di aeromobili.
 
@@ -756,9 +751,19 @@ temperature ≥ –10 °C;
 Impianti di misurazione di norma classificati nella classe 0,3 o
 0,5, ma utilizzati per liquidi :
 – la cui temperatura è inferiore a –10 °C o superiore a +50 °C;
+11
+
+941.212
+
+Classe di
+accuratezza
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+Tipo di impianto di misurazione
+
 – la cui viscosità è superiore a 1000 mPa·s;
 – la cui portata volumetrica massima non è superiore a 20 L/h.
-
 1,5
 
 Impianti di misurazione per biossido di carbonio liquefatto;
