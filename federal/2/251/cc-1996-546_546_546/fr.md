@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Loi fédérale du 6 octobre 1995 sur les cartels et autres restrictions à la concurrence (Loi sur les cartels, LCart)"
 short: "LCart"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20110101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les cartels et autres restrictions à la concurrence
 251
 
 (Loi sur les cartels, LCart)
-du 6 octobre 1995 (Etat le 1er janvier 2011)
+du 6 octobre 1995 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 27, al. 1, 961, 97, al. 2, et 1222 de la Constitution3,4
@@ -50,9 +50,9 @@ même s’ils se sont produits à l’étranger.
 
 RO 1996 546
 1
-Cette disposition correspond à l’art. 31bis de la Constitution du 29 mai 1874 (RS 1 3).
+Cette disp. correspond à l’art. 31bis de la Constitution du 29 mai 1874 (RS 1 3).
 2
-Cette disposition correspond à l’art. 64 de la Constitution du 29 mai 1874 (RS 1 3).
+Cette disp. correspond à l’art. 64 de la Constitution du 29 mai 1874 (RS 1 3).
 3
 RS 101
 4
@@ -129,7 +129,7 @@ Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1e
 
 251
 
-Cartels – LF
+Cartels. LF
 
 Chapitre 2
 Section 1
@@ -278,7 +278,7 @@ Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril
 
 251
 
-Cartels – LF
+Cartels. LF
 
 Section 2
 
@@ -427,7 +427,7 @@ RS 220
 
 251
 
-Cartels – LF
+Cartels. LF
 
 a.
 
@@ -502,9 +502,11 @@ Organisation
 
 ser de chambres dotées chacune du pouvoir de décision. Elle peut, dans des cas particuliers, charger un membre de sa présidence de régler des affaires urgentes ou
 d’importance mineure.
-2 La commission est rattachée administrativement au Département fédéral de l’éco-
+2 La
 
-nomie22 (ci-après «le département»).
+commission est rattachée administrativement au Département fédéral de
+l’économie, de la formation et de la recherche (DEFR)22.
+
 Art. 20
 
 Règlement interne
@@ -551,18 +553,20 @@ tiers et les autorités.
 2 Le secrétariat établit des préavis (art. 46, al. 1) et conseille les services officiels et
 
 les entreprises sur des questions se rapportant à l’application de la loi.
-
 22
+
 23
 
 8
 
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Nouvelle expression selon le ch. I 6 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
+de cette mod. dans tout le texte.
 RS 172.021
 
 251
 
-Cartels – LF
+Cartels. LF
 
 Art. 24
 
@@ -612,7 +616,7 @@ Ouverture d’une enquête
 1 S’il existe des indices d’une restriction illicite à la concurrence, le secrétariat ouvre
 
 une enquête, d’entente avec un membre de la présidence de la commission. Il le fait
-dans tous les cas s’il y est invité par la commission ou par le département.
+dans tous les cas s’il y est invité par la commission ou par le DEFR.
 2 La commission arrête l’ordre dans lequel les enquêtes qui ont été ouvertes doivent
 
 être traitées.
@@ -664,9 +668,10 @@ Autorisation exceptionnelle
 1 Lorsque la commission a rendu une décision reconnaissant le caractère illicite
 
 d’une restriction à la concurrence, les intéressés peuvent présenter dans les 30 jours
-au département une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le
-délai pour former un recours devant le Tribunal administratif fédéral ne commence à
-courir qu’après la notification de la décision du Conseil fédéral.24
+au DEFR une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur
+des intérêts publics prépondérants. Si une telle demande est présentée, le délai pour
+former un recours devant le Tribunal administratif fédéral ne commence à courir
+qu’après la notification de la décision du Conseil fédéral.24
 2 La demande d’autorisation exceptionnelle du Conseil fédéral peut également être
 
 présentée dans les 30 jours à compter de l’entrée en force d’une décision du Tribunal
@@ -703,7 +708,7 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2
 
 251
 
-Cartels – LF
+Cartels. LF
 
 La commission communique, dans le délai d’un mois à compter de la notification de
 l’opération de concentration, l’ouverture de l’examen de la concentration aux entreprises participantes. Faute de communication dans ce délai, la concentration peut
@@ -748,9 +753,10 @@ Procédure d’autorisation exceptionnelle
 
 1 Si la commission a interdit la concentration, les entreprises participantes peuvent
 
-présenter dans les 30 jours au département une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle
-demande est présentée, le délai pour former un recours devant le Tribunal administratif fédéral ne commence à courir qu’après la notification de la décision du Conseil
-fédéral.26
+présenter dans les 30 jours au DEFR une demande d’autorisation exceptionnelle du
+Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande
+est présentée, le délai pour former un recours devant le Tribunal administratif fédéral
+ne commence à courir qu’après la notification de la décision du Conseil fédéral.26
 
 26
 
@@ -829,12 +835,11 @@ motifs.
 
 12
 
-Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 251
 
-Cartels – LF
+Cartels. LF
 
 Section 4
 
@@ -953,12 +958,12 @@ des prescriptions de droit économique.
 14
 
 RS 172.021
-Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 251
 
-Cartels – LF
+Cartels. LF
 
 Art. 46
 
@@ -1021,8 +1026,8 @@ Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er avril 2004
 (RO 2004 1385; FF 2002 1911 5128).
 Anciennement avant art. 50.
 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004
-(RO 2004 1385; FF 2002 1911 5128).Voir aussi les disp. fin. de cette modification, à la
-fin du présent texte.
+(RO 2004 1385; FF 2002 1911 5128).Voir aussi les disp. fin. de cette mod., à la fin du
+texte.
 
 15
 
@@ -1084,7 +1089,7 @@ Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 
 251
 
-Cartels – LF
+Cartels. LF
 
 Art. 52
 
@@ -1143,10 +1148,9 @@ plus.
 43
 44
 
-Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au 1er
+janv. 2007 (RO 2006 2197; FF 2001 4000).
 Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004
 (RO 2004 1385; FF 2002 1911 5128).
 
@@ -1195,25 +1199,24 @@ Etablissement des faits
 
 1 Lorsqu’une partie à un accord international fait valoir qu’une restriction à la con-
 
-currence est incompatible avec l’accord, le département peut charger le secrétariat
-de procéder à une enquête préalable.
-2 Sur proposition du secrétariat, le département décide de la suite à donner à l’af-
+currence est incompatible avec l’accord, le DEFR peut charger le secrétariat de
+procéder à une enquête préalable.
+2 Sur proposition du secrétariat, le DEFR décide de la suite à donner à l’affaire. Il
 
-faire. Il entend auparavant les intéressés.
+entend auparavant les intéressés.
 Art. 59
 
 Suppression des incompatibilités
 
 1 Si, dans l’exécution d’un accord international, il est constaté qu’une restriction à la
 
-concurrence est incompatible avec l’accord, le département peut, d’entente avec le
-Département fédéral des affaires étrangères, proposer aux parties concernées un
-accord amiable en vue de la suppression de l’incompatibilité.
+concurrence est incompatible avec l’accord, le DEFR peut, d’entente avec le Département fédéral des affaires étrangères, proposer aux parties concernées un accord
+amiable en vue de la suppression de l’incompatibilité.
 2 Si un accord amiable ne peut être réalisé à temps et qu’une partie à l’accord inter-
 
-national menace de prendre des mesures à l’encontre de la Suisse, le département
-peut, d’entente avec le Département fédéral des affaires étrangères, ordonner les
-mesures nécessaires à la suppression de la restriction à la concurrence.
+national menace de prendre des mesures à l’encontre de la Suisse, le DEFR peut,
+d’entente avec le Département fédéral des affaires étrangères, ordonner les mesures
+nécessaires à la suppression de la restriction à la concurrence.
 
 45
 
@@ -1223,7 +1226,7 @@ RS 313.0
 
 251
 
-Cartels – LF
+Cartels. LF
 
 Chapitre 6a46
 
@@ -1308,7 +1311,7 @@ O du 17 juin 1996 (RO 1996 1805)
 ACF du 26 janv. 1996
 RO 2004 1385; FF 2002 1911 5128
 
-Cartels – LF
+Cartels. LF
 
 251
 Annexe
@@ -1318,7 +1321,7 @@ Modification du droit en vigueur
 
 52
 
-Les modifications peuvent être consultées au RO 1996 546.
+Les mod. peuvent être consultées au RO 1996 546.
 
 21
 
