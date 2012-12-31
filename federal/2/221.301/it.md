@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/320"
 title: "Legge federale del 3 ottobre 2003 sulla fusione, la scissione, la trasformazione e il trasferimento di patrimonio (Legge sulla fusione, LFus)"
 short: "LFus"
 lang: "it"
-version: "2012-09-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20120911/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20120911-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e il trasferimento di patrimonio
 221.301
 
 (Legge sulla fusione; LFus)
-del 3 ottobre 2003 (Stato 11 settembre 2012)
+del 3 ottobre 2003 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 122 capoverso 1 della Costituzione federale1,
@@ -73,6 +73,7 @@ diritto pubblico;
 
 5
 6
+7
 
 2
 
@@ -94,12 +95,12 @@ comunali iscritti nel registro di commercio e dotati di autonomia organizzativa,
 
 e.
 
-piccole e medie imprese: le società che non sono debitrici di un prestito
-obbligazionario, che non sono quotate in borsa e che, nel corso dei due
-ultimi esercizi precedenti la decisione di fusione, di scissione o di trasformazione, non superano due dei valori seguenti:
+piccole e medie imprese: le società che non sono debitrici di un prestito obbligazionario, che non sono quotate in borsa e che, nel corso dei due ultimi
+esercizi precedenti la decisione di fusione, di scissione o di trasformazione,
+non superano due dei valori seguenti:
 1. bilancio complessivo di 20 milioni di franchi,
 2. cifra d’affari di 40 milioni di franchi,
-3. media annua di 200 posti in organico a tempo pieno;
+3.6 media annua di 250 posti in organico a tempo pieno;
 
 f.
 
@@ -118,10 +119,12 @@ di una società a garanzia limitata; l’assemblea dei membri di un’associazio
 
 i.
 
-istituti di previdenza: gli istituti sottoposti alla vigilanza di cui agli articoli 61 segg. della legge federale del 25 giugno 19826 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, dotati di personalità giuridica.
+istituti di previdenza: gli istituti sottoposti alla vigilanza di cui agli articoli 61 segg. della legge federale del 25 giugno 19827 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, dotati di personalità giuridica.
 
 Nuovo testo giusta il n. II 1 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
 in vigore dal 1° gen. 2007 (RS 951.31).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 23 dic. 2011 (Diritto contabile), in vigore
+dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 RS 831.40
 
 Disposizioni di complemento e d’applicazione del CO
@@ -256,7 +259,7 @@ gli altri creditori.
 2 L’organo superiore di direzione o di amministrazione deve presentare all’ufficio
 
 del registro di commercio un’attestazione in cui un perito revisore abilitato accerti
-l’adempimento delle condizioni di cui al capoverso 1.7
+l’adempimento delle condizioni di cui al capoverso 1.8
 
 Sezione 2: Quote sociali e diritti societari
 Art. 7
@@ -275,7 +278,7 @@ attribuite.
 3 In caso di assunzione della loro società da parte di una società di capitali, i soci
 senza quote hanno diritto almeno a una quota.
 
-7
+8
 
 4
 
@@ -321,7 +324,7 @@ Aumento del capitale in caso di fusione mediante incorporazione
 
 capitale nella misura necessaria alla salvaguardia dei diritti dei soci della società
 trasferente.
-2 Le disposizioni del Codice delle obbligazioni8 relative ai conferimenti in natura e
+2 Le disposizioni del Codice delle obbligazioni9 relative ai conferimenti in natura e
 
 l’articolo 651 capoverso 2 del Codice delle obbligazioni non si applicano alla
 fusione.
@@ -330,7 +333,7 @@ Art. 10
 Costituzione di una nuova società in caso di fusione mediante
 combinazione
 
-Le disposizioni del Codice civile9 e del Codice delle obbligazioni10 relative alla
+Le disposizioni del Codice civile10 e del Codice delle obbligazioni11 relative alla
 costituzione di una società si applicano alla costituzione di una nuova società
 nell’ambito della fusione mediante combinazione. Le disposizioni sul numero dei
 promotori di società di capitali e sui conferimenti in natura non sono applicabili.
@@ -343,9 +346,9 @@ Bilancio intermedio
 sione del contratto di fusione o se si sono verificate importanti modifiche patrimoniali posteriormente alla chiusura del bilancio, le società partecipanti alla fusione
 devono stilare un bilancio intermedio.
 
-8
 9
 10
+11
 
 RS 220
 RS 210
@@ -512,8 +515,8 @@ Verifica del contratto di fusione e del rapporto di fusione
 
 quote sociali, le società partecipanti alla fusione devono far verificare da un perito
 revisore abilitato il contratto di fusione, il rapporto di fusione e il bilancio su cui
-poggia la fusione. Esse possono designare un perito revisore comune.11
-11
+poggia la fusione. Esse possono designare un perito revisore comune.12
+12
 
 Nuovo testo giusta il n. 2 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
 limitata; adeguamento del diritto della società anonima, della società cooperativa, del
@@ -531,8 +534,8 @@ Legge sulla fusione
 tutti i soci.
 3 Le società partecipanti alla fusione devono fornire al perito revisore tutte le infor-
 
-mazioni e i documenti utili.12
-4 Nella relazione scritta di revisione, il perito revisore indica:13
+mazioni e i documenti utili.13
+4 Nella relazione scritta di revisione, il perito revisore indica:14
 
 a.
 
@@ -592,9 +595,9 @@ enumerati nel capoverso 1. Tali copie vanno messe gratuitamente a loro disposizi
 
 riato i soci circa il diritto di consultazione.
 
-12
-
 13
+
+14
 
 8
 
@@ -634,7 +637,7 @@ Decisione di fusione
 1 L’organo superiore di direzione o di amministrazione delle società di capitali, delle
 
 società cooperative e delle associazioni deve sottoporre il contratto di fusione
-all’assemblea generale per decisione. Occorrono le seguenti maggioranze:14
+all’assemblea generale per decisione. Occorrono le seguenti maggioranze:15
 a.
 
 per le società anonime e le società in accomandita per azioni, almeno due
@@ -647,13 +650,13 @@ per la società di capitali assunta da una società cooperativa, l’approvazion
 di tutti gli azionisti, rispettivamente di tutti i soci nel caso di una società a
 garanzia limitata;
 
-c.15 per le società a garanzia limitata, almeno due terzi dei voti rappresentati
+c.16 per le società a garanzia limitata, almeno due terzi dei voti rappresentati
 all’assemblea generale e la maggioranza assoluta del capitale sociale per il
 quale può essere esercitato il diritto di voto;
 
-14
-
 15
+
+16
 
 d.
 
@@ -730,14 +733,14 @@ devono chiedere l’iscrizione della fusione all’ufficio del registro di comme
 2 Se la società assuntrice deve aumentare il suo capitale a causa della fusione, vanno
 
 parimenti sottoposti all’ufficio del registro di commercio lo statuto modificato e i
-necessari accertamenti relativi all’aumento del capitale (art. 652g CO16).
+necessari accertamenti relativi all’aumento del capitale (art. 652g CO17).
 3 La società trasferente è cancellata dal registro di commercio all’atto dell’iscrizione
 
 della fusione.
 4 Il presente articolo non si applica alle associazioni che non sono iscritte nel registro
 
 di commercio.
-16
+17
 
 10
 
@@ -754,7 +757,7 @@ Validità giuridica
 1 La fusione acquisisce validità giuridica con l’iscrizione nel registro di commercio.
 
 A tale data, tutti gli attivi e i passivi della società trasferente sono trasferiti per legge
-alla società assuntrice. È fatto salvo l’articolo 34 della legge del 6 ottobre 199517 sui
+alla società assuntrice. È fatto salvo l’articolo 34 della legge del 6 ottobre 199518 sui
 cartelli.
 2 La fusione di associazioni che non sono iscritte nel registro di commercio acquisi-
 
@@ -808,7 +811,7 @@ generale per decisione (art. 18).
 
 verso 2 devono indicare nel contratto di fusione soltanto gli elementi di cui
 all’articolo 13 capoverso 1 lettere a, b e f–i. Esse non devono né elaborare un rapporto di fusione (art. 14), né sottoporre il contratto di fusione all’assemblea generale
-17
+18
 
 RS 251
 
@@ -836,7 +839,7 @@ la fusione acquisisce validità giuridica.
 Foglio ufficiale svizzero di commercio, informare i creditori circa i loro diritti.
 Possono rinunciare a tale pubblicazione se un perito revisore abilitato attesta che
 tutti i crediti noti o prevedibili possono essere soddisfatti mediante il patrimonio a
-disposizione delle società partecipanti alla fusione.18
+disposizione delle società partecipanti alla fusione.19
 3 L’obbligo di prestare garanzia si estingue se la società prova che la fusione non
 
 compromette la soddisfazione del credito.
@@ -862,11 +865,11 @@ assumono una responsabilità personale per i debiti della società assuntrice.
 
 responsabilità sussiste finché siano stati rimborsati, salvo che il prospetto preveda
 altrimenti. Sono fatte salve le disposizioni sulla comunione degli obbligazionisti per
-i prestiti obbligazionari di cui agli articoli 1157 e seguenti del Codice delle obbligazioni19.
-
-18
+i prestiti obbligazionari di cui agli articoli 1157 e seguenti del Codice delle obbligazioni20.
 
 19
+
+20
 
 12
 
@@ -887,7 +890,7 @@ personale
 
 1 Il
 
-trasferimento dei rapporti di lavoro alla società assuntrice è retto dall’articolo 333 del Codice delle obbligazioni20.
+trasferimento dei rapporti di lavoro alla società assuntrice è retto dall’articolo 333 del Codice delle obbligazioni21.
 
 2 I lavoratori delle società partecipanti alla fusione possono chiedere, conformemen-
 
@@ -903,7 +906,7 @@ Consultazione dei rappresentanti dei lavoratori
 
 1 La consultazione dei rappresentanti dei lavoratori è retta, per la società trasferente
 
-e la società assuntrice, dall’articolo 333a del Codice delle obbligazioni21.
+e la società assuntrice, dall’articolo 333a del Codice delle obbligazioni22.
 2 La consultazione deve avvenire prima della decisione di cui all’articolo 18. L’orga-
 
 no superiore di direzione o di amministrazione deve riferire sull’esito della consultazione all’assemblea generale, prima della decisione.
@@ -921,8 +924,8 @@ Principio
 
 La scissione di una società può avvenire:
 
-20
 21
+22
 
 a.
 
@@ -973,7 +976,7 @@ Art. 32
 
 Riduzione del capitale in caso di separazione
 
-Gli articoli 733, 734, 788 capoverso 2 e 874 capoverso 2 del Codice delle obbligazioni22 non si applicano se la società trasferente riduce il suo capitale a seguito della
+Gli articoli 733, 734, 788 capoverso 2 e 874 capoverso 2 del Codice delle obbligazioni23 non si applicano se la società trasferente riduce il suo capitale a seguito della
 separazione.
 Art. 33
 
@@ -982,7 +985,7 @@ Aumento del capitale
 1 La società assuntrice deve aumentare il capitale nella misura necessaria alla salva-
 
 guardia dei diritti dei soci della società trasferente.
-2 Le disposizioni del Codice delle obbligazioni23 sui conferimenti in natura e l’arti-
+2 Le disposizioni del Codice delle obbligazioni24 sui conferimenti in natura e l’arti-
 
 colo 651 capoverso 2 del Codice delle obbligazioni non si applicano alla scissione.
 Art. 34
@@ -990,11 +993,11 @@ Art. 34
 Costituzione di una nuova società
 
 Alla costituzione di una nuova società nell’ambito di una scissione si applicano le
-disposizioni del Codice delle obbligazioni24 relative alla costituzione di una società.
+disposizioni del Codice delle obbligazioni25 relative alla costituzione di una società.
 Le disposizioni relative al numero dei promotori di società di capitali e ai conferimenti in natura non si applicano.
-22
 23
 24
+25
 
 14
 
@@ -1330,7 +1333,7 @@ personale
 
 1 Il trasferimento dei rapporti di lavoro è retto dall’articolo 333 del Codice delle
 
-obbligazioni25.
+obbligazioni26.
 2 I lavoratori delle società partecipanti alla scissione possono esigere, conforme-
 
 mente all’articolo 46, la garanzia dei crediti derivanti dal contratto di lavoro divenuti
@@ -1359,7 +1362,7 @@ sottoposto all’ufficio del registro di commercio anche lo statuto modificato.
 
 all’atto dell’iscrizione della scissione.
 
-25
+26
 
 RS 220
 
@@ -1374,7 +1377,7 @@ Validità giuridica
 
 La scissione acquisisce validità giuridica con l’iscrizione nel registro di commercio.
 A tale data, tutti gli attivi e i passivi figuranti nell’inventario sono trasferiti per legge
-alla società assuntrice. È fatto salvo l’articolo 34 della legge del 6 ottobre 199526 sui
+alla società assuntrice. È fatto salvo l’articolo 34 della legge del 6 ottobre 199527 sui
 cartelli.
 
 Capitolo 4: Trasformazione di società
@@ -1442,7 +1445,7 @@ sociale.
 
 di capitali o in una società cooperativa.
 
-26
+27
 
 20
 
@@ -1478,7 +1481,7 @@ b.
 tutti gli accomandanti divengono soci illimitatamente responsabili.
 
 3 È fatta salva la continuazione di una società in nome collettivo o in accomandita
-come impresa individuale ai sensi dell’articolo 579 del Codice delle obbligazioni27.28
+come impresa individuale ai sensi dell’articolo 579 del Codice delle obbligazioni28.29
 4 Le disposizioni del presente capitolo non si applicano alle trasformazioni previste
 
 dal presente articolo.
@@ -1501,8 +1504,8 @@ buire quote equivalenti o un’indennità adeguata.
 
 tarli al loro valore reale al momento dell’elaborazione del rapporto di trasformazione.
 
-27
 28
+29
 
 RS 220
 Nuovo testo giusta il n. 2 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
@@ -1521,8 +1524,8 @@ Art. 57
 
 Disposizioni sulla costituzione
 
-Alla trasformazione si applicano le disposizioni del Codice civile29 e del Codice
-delle obbligazioni30 concernenti la costituzione di una società di forma corrispondente. Non sono applicabili le disposizioni sul numero dei promotori di società di
+Alla trasformazione si applicano le disposizioni del Codice civile30 e del Codice
+delle obbligazioni31 concernenti la costituzione di una società di forma corrispondente. Non sono applicabili le disposizioni sul numero dei promotori di società di
 capitali e sui conferimenti in natura.
 Art. 58
 
@@ -1565,8 +1568,8 @@ Contenuto del progetto di trasformazione
 
 Il progetto di trasformazione contiene:
 
-29
 30
+31
 
 22
 
@@ -1636,15 +1639,15 @@ Verifica del progetto e del rapporto di trasformazione
 
 1 La società deve far verificare il progetto di trasformazione, il rapporto di trasfor-
 
-mazione e il bilancio su cui poggia la trasformazione da un perito revisore abilitato.31
+mazione e il bilancio su cui poggia la trasformazione da un perito revisore abilitato.32
 2 Le piccole e medie imprese possono rinunciare alla verifica previo consenso di
 
 tutti i soci.
-3 La società deve fornire al perito revisore tutte le informazioni e i documenti utili.32
-
-31
+3 La società deve fornire al perito revisore tutte le informazioni e i documenti utili.33
 
 32
+
+33
 
 Nuovo testo giusta il n. 2 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
 limitata; adeguamento del diritto della società anonima, della società cooperativa, del
@@ -1664,7 +1667,7 @@ Legge sulla fusione
 4 Il perito revisore deve verificare se le condizioni di trasformazione sono adem-
 
 piute, in particolare se, a trasformazione avvenuta, risulta salvaguardato lo statuto
-giuridico dei soci.33
+giuridico dei soci.34
 Art. 63
 
 Diritto di consultazione
@@ -1710,7 +1713,7 @@ Decisione di trasformazione
 società cooperative e delle associazioni deve sottoporre il progetto di trasformazione
 all’assemblea generale per decisione. Occorrono le seguenti maggioranze:
 
-33
+34
 
 24
 
@@ -1736,7 +1739,7 @@ Disposizioni di complemento e d’applicazione del CO
 
 221.301
 
-c.34 per le società a garanzia limitata, almeno due terzi dei voti rappresentati
+c.35 per le società a garanzia limitata, almeno due terzi dei voti rappresentati
 all’assemblea generale e la maggioranza assoluta del capitale sociale per il
 quale può essere esercitato il diritto di voto;
 d.
@@ -1779,7 +1782,7 @@ Art. 68
 
 derivanti dal contratto di lavoro.
 
-34
+35
 
 Nuovo testo giusta il n. 2 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
 limitata; adeguamento del diritto della società anonima, della società cooperativa, del
@@ -1796,7 +1799,7 @@ Capitolo 5: Trasferimento di patrimonio
 Sezione 1: Disposizioni generali
 Art. 69
 1 Le società iscritte nel registro di commercio, le società in accomandita per investimenti collettivi di capitale, le società di investimento a capitale variabile e le imprese individuali iscritte nel registro di commercio possono trasferire l’intero patrimonio o parte di esso, con attivi e passivi, a un altro soggetto giuridico di diritto
-privato.35 Il capitolo 3 (Scissione di società) si applica se ai soci della società trasferente sono attribuiti quote sociali o diritti societari della società assuntrice.
+privato.36 Il capitolo 3 (Scissione di società) si applica se ai soci della società trasferente sono attribuiti quote sociali o diritti societari della società assuntrice.
 2 Sono fatte salve le disposizioni legali e statutarie relative alla protezione del capi-
 
 tale e alla liquidazione.
@@ -1847,7 +1850,7 @@ patrimonio.
 
 denza di attivi.
 
-35
+36
 
 26
 
@@ -1874,7 +1877,7 @@ rente deve chiedere l’iscrizione del trasferimento di patrimonio all’ufficio
 
 registro di commercio. A tale data, tutti gli attivi e i passivi elencati nell’inventario
 sono trasferiti per legge al soggetto giuridico assuntore. È fatto salvo l’articolo 34
-della legge del 6 ottobre 199536 sui cartelli.
+della legge del 6 ottobre 199537 sui cartelli.
 
 Sezione 4: Informazione dei soci
 Art. 74
@@ -1906,7 +1909,7 @@ sul contenuto di un eventuale piano sociale.
 
 cento del bilancio complessivo della società trasferente.
 
-36
+37
 
 RS 251
 
@@ -1951,7 +1954,7 @@ Trasferimento dei rapporti di lavoro e responsabilità solidale
 
 1 Il trasferimento dei rapporti di lavoro è retto dall’articolo 333 del Codice delle
 
-obbligazioni37.
+obbligazioni38.
 2 L’articolo 75 si applica a tutti i debiti derivanti dal contratto di lavoro divenuti
 
 esigibili entro il termine in cui il rapporto di lavoro può essere sciolto normalmente
@@ -1963,7 +1966,7 @@ Consultazione dei rappresentanti dei lavoratori
 1 La consultazioni della rappresentanza dei lavoratori è retta, sia per il soggetto
 
 giuridico trasferente, sia per il soggetto giuridico assuntore, dall’articolo 333a del
-Codice delle obbligazioni38.
+Codice delle obbligazioni39.
 2 In caso di inosservanza delle disposizioni di cui al capoverso 1, la rappresentanza
 
 dei lavoratori può chiedere al giudice che vieti l’iscrizione del trasferimento di
@@ -1973,8 +1976,8 @@ patrimonio nel registro di commercio.
 presente articolo si applica anche ai soggetti giuridici assuntori con sede
 all’estero.
 
-37
 38
+39
 
 28
 
@@ -1995,7 +1998,7 @@ Principio
 2 La fusione è permessa soltanto se è oggettivamente giustificata e, in particolare,
 
 favorisce la salvaguardia e la realizzazione dello scopo della fondazione. Le eventuali pretese giuridiche dei destinatari delle fondazioni partecipanti vanno salvaguardate. Se, in vista della fusione, è necessaria una modifica dello scopo, si applica
-l’articolo 86 del Codice civile39.
+l’articolo 86 del Codice civile40.
 Art. 79
 
 Contratto di fusione
@@ -2033,11 +2036,11 @@ Verifica del contratto di fusione
 
 1 Le fondazioni devono far verificare il contratto di fusione e i bilanci da un revisore
 
-abilitato.40
+abilitato.41
 2 Esse devono fornire al revisore tutte le informazioni e i documenti utili.
 
-39
 40
+41
 
 RS 210
 Nuovo testo giusta il n. 2 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
@@ -2073,7 +2076,7 @@ Approvazione ed esecuzione della fusione
 devono chiedere l’approvazione della fusione all’autorità competente. La domanda
 scritta deve attestare l’adempimento delle condizioni della fusione. Vanno allegati
 alla domanda i bilanci delle fondazioni verificati dal revisore abilitato e la relazione
-di revisione.41
+di revisione.42
 2 È competente l’autorità di vigilanza della fondazione trasferente. Se vi sono più
 
 fondazioni trasferenti, la fusione dev’essere approvata da ogni autorità di vigilanza.
@@ -2100,7 +2103,7 @@ pubblico, è applicabile per analogia l’articolo 83.
 fondazione che non hanno approvato la decisione di fusione possono, se le condizioni della fusione non sono adempiute, impugnarla dinanzi al giudice entro tre
 mesi.
 
-41
+42
 
 30
 
@@ -2126,7 +2129,7 @@ costituzione di garanzie.
 2 L’autorità di vigilanza o, per le fondazioni di famiglia e le fondazioni ecclesia-
 
 stiche, l’organo superiore della fondazione può rinunciare alla diffida ai creditori se
-il revisore abilitato attesta che tutti i crediti noti o prevedibili possono essere soddisfatti mediante il patrimonio delle fondazioni partecipanti alla fusione.42
+il revisore abilitato attesta che tutti i crediti noti o prevedibili possono essere soddisfatti mediante il patrimonio delle fondazioni partecipanti alla fusione.43
 3 L’eventuale diffida ai creditori è retta dall’articolo 25.
 4 La protezione dei lavoratori è retta dagli articoli 27 e 28.
 
@@ -2157,7 +2160,7 @@ l’iscrizione del trasferimento di patrimonio all’ufficio del registro di com
 
 rette dall’articolo 73.
 
-42
+43
 
 Nuovo testo giusta il n. 2 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
 limitata; adeguamento del diritto della società anonima, della società cooperativa, del
@@ -2182,9 +2185,9 @@ Principio
 2 La fusione di istituti di previdenza è permessa soltanto se sono salvaguardati lo
 
 scopo di previdenza nonché i diritti e le pretese degli assicurati.
-3 Rimangono salve le disposizioni del diritto delle fondazioni (art. 80 segg. CC43) e
+3 Rimangono salve le disposizioni del diritto delle fondazioni (art. 80 segg. CC44) e
 
-della legge federale del 25 giugno 198244 sulla previdenza professionale per la
+della legge federale del 25 giugno 198245 sulla previdenza professionale per la
 vecchiaia, i superstiti e l’invalidità.
 Art. 89
 
@@ -2226,8 +2229,8 @@ Rapporto di fusione
 scritto sulla fusione. Essi possono anche redigerlo insieme.
 2 Il rapporto spiega e giustifica:
 
-43
 44
+45
 
 32
 
@@ -2391,10 +2394,10 @@ Diritto applicabile
 1 Le disposizioni della presente legge si applicano per analogia alla fusione di sog-
 
 getti giuridici di diritto privato con istituti di diritto pubblico, alla trasformazione di
-tali istituti in soggetti giuridici di diritto privato e a qualsiasi trasferimento di patrimonio cui partecipa un soggetto giuridico di diritto pubblico.45 In caso di fusione e
+tali istituti in soggetti giuridici di diritto privato e a qualsiasi trasferimento di patrimonio cui partecipa un soggetto giuridico di diritto pubblico.46 In caso di fusione e
 di trasformazione secondo l’articolo 99 capoverso 1, il diritto pubblico può prevedere disposizioni derogatorie per gli istituti di diritto pubblico partecipanti. Si applicano tuttavia in ogni caso gli articoli 99–101, tranne che alle imprese di trasporto e
 d’infrastruttura titolari di una concessione, nella misura in cui il diritto pubblico
-preveda una regolamentazione derogatoria.46
+preveda una regolamentazione derogatoria.47
 2 Gli istituti di diritto pubblico devono stilare un inventario che designi chiaramente
 
 e valuti le componenti attive e passive del patrimonio interessate dalla fusione, dalla
@@ -2402,14 +2405,14 @@ trasformazione o dal trasferimento di patrimonio. I fondi, i titoli di credito e
 immateriali vanno menzionati singolarmente. L’inventario dev’essere verificato da
 un perito revisore abilitato, se non è garantito altrimenti che l’allestimento e la
 valutazione dell’inventario sono conformi ai principi riconosciuti in materia di
-rendiconto.47
+rendiconto.48
 3 La decisione del soggetto giuridico di diritto pubblico relativa alla fusione, alla
 trasformazione o al trasferimento di patrimonio è disciplinata dalle disposizioni e dai
 principi di diritto pubblico della Confederazione, dei Cantoni e dei Comuni.
 
-45
 46
 47
+48
 
 RU 2012 4617
 Nuovo testo del per. giusta il n. II 4 della LF del 20 mar. 2009 sulla Riforma delle
@@ -2452,7 +2455,7 @@ produrre.
 Sezione 2: Tasse di mutazione
 Art. 103
 È esclusa la riscossione di tasse di mutazione cantonali e comunali in caso di ristrutturazioni ai sensi degli articoli 8 capoverso 3 e 24 capoversi 3 e 3quater della legge
-federale del 14 dicembre 199048 sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni. Rimangono salvi gli emolumenti a copertura delle spese.
+federale del 14 dicembre 199049 sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni. Rimangono salvi gli emolumenti a copertura delle spese.
 
 Sezione 3: Domanda d’iscrizione nel registro fondiario
 Art. 104
@@ -2466,7 +2469,7 @@ le modifiche derivanti da tali operazioni.
 
 del trapasso di proprietà di un fondo non appena l’operazione acquisisce validità
 giuridica se:
-48
+49
 
 36
 
@@ -2560,7 +2563,7 @@ fatta salva la responsabilità dei promotori.
 trasformazione o del trasferimento di patrimonio rispondono, sia nei confronti dei
 soggetti giuridici, sia nei confronti dei singoli soci e creditori, del danno loro causato
 mediante la violazione, intenzionale o colposa, degli obblighi loro incombenti.
-3 Si applicano gli articoli 756, 759 e 760 del Codice delle obbligazioni49. In caso di
+3 Si applicano gli articoli 756, 759 e 760 del Codice delle obbligazioni50. In caso di
 fallimento di una società di capitali o di una società cooperativa, sono applicabili per
 analogia gli articoli 757, 764 capoverso 2, 827 e 920 del Codice delle obbligazioni.
 4 La responsabilità delle persone che agiscono per conto di un istituto di diritto
@@ -2579,7 +2582,7 @@ Disposizione transitoria
 La presente legge si applica alle fusioni, alle scissioni, alle trasformazioni e ai trasferimenti di patrimonio che sono notificati per iscrizione al registro di commercio
 dopo la sua entrata in vigore.
 
-49
+50
 
 38
 
@@ -2598,10 +2601,10 @@ Referendum ed entrata in vigore
 3 L’articolo 103 entra in vigore cinque anni dopo le altre disposizioni della presente
 
 legge.
-Data dell’entrata in vigore: 1° luglio 200450
+Data dell’entrata in vigore: 1° luglio 200451
 L’art. 103 entra in vigore il 1° luglio 2009
 
-50
+51
 
 DCF del 21 apr. 2004 (RU 2004 2653).
 
@@ -2615,9 +2618,9 @@ Allegato
 (art. 109)
 
 Modifica del diritto vigente
-…51
+…52
 
-51
+52
 
 40
 
