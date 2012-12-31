@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "141.111"
 title: "Verordnung zum Bürgerrechtsgesetz"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/72724/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/72726/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14394"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Ehe oder Partnerschaft)
 - Kopie des Ausländerausweises
 
 Amtsblatt 2006, S. 1731
-1/2007
+1/2013
 
 1
 
@@ -50,17 +50,19 @@ V zum Bürgerrechtsgesetz
 - Bescheinigung der Steuerverwaltung, dass keine Steuerausstände bestehen
 - Personen, welche in der Schweiz die obligatorische Schulpflicht erfüllt haben: Angabe über die Erfüllung der obligatorischen Schulpflicht während mindestens acht Jahren
 - Angabe von Referenzpersonen
-c) unmündige oder entmündigte Personen zudem
-- Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters sowie bei Bevormundeten Zustimmung der
-vormundschaftlichen Behörden
-- Zustimmung des nicht in die Einbürgerung einbezogenen Elternteils zur Einbürgerung eines unmündigen Kindes bei gemeinsamer elterlichen Sorge
+3)
+c)
+minderjährige Personen zudem
+- Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters
+- Zustimmung des nicht in die Einbürgerung einbezogenen Elternteils zur Einbürgerung eines minderjährigen Kindes bei
+gemeinsamer elterlichen Sorge
 2 Dokumente in fremder Sprache, die nicht verstanden werden,
 sind mit einer beglaubigten Übersetzung einzureichen.
 § 2
 Veränderung
 der Verhältnisse
 
-Wer sich um das Bürgerrecht bewirbt, ist während der Hängigkeit
+1 Wer sich um das Bürgerrecht bewirbt, ist während der Hängigkeit
 des Verfahrens verpflichtet, wesentliche Veränderungen in den
 persönlichen und finanziellen Verhältnissen insbesondere Änderungen im Familienstand, Geburt eines Kindes, Auflösung der Ehe
 oder Partnerschaft, Tod einer Person, die in die Einbürgerung einbezogen worden wäre, Aufnahme oder Aufgabe der Berufstätigkeit
@@ -68,7 +70,6 @@ etc. der Einbürgerungsbehörde unverzüglich zu melden.
 2 Ebenso sind mitzuteilen die Eröffnung eines Strafverfahrens, eine
 strafrechtliche Verurteilung, neue Betreibungen oder die Änderung
 des Wohnsitzes.
-1
 
 § 3
 Untersuchungsgrundsatz und
@@ -76,17 +77,16 @@ Aktenführung
 
 2
 
-1
-Die zuständige Behörde untersucht den Sachverhalt von Amtes
+1 Die zuständige Behörde untersucht den Sachverhalt von Amtes
 wegen und prüft, ob die Einbürgungsvoraussetzungen im Zeitpunkt
 des Entscheides erfüllt sind.
 2 Anhörungen der gesuchstellenden Personen sind zu protokollieren und zu den Akten zu nehmen. Ebenso sind die eigenen Erhebungen und Abklärungen zu dokumentieren und zu den Akten zu
 nehmen.
 3 Die gesuchstellenden Personen sind verpflichtet, bei der Ermittlung des Sachverhaltes mitzuwirken.
 
-141.111
-
 V zum Bürgerrechtsgesetz
+
+141.111
 
 § 4
 1
@@ -126,7 +126,7 @@ a) Erteilung des
 2 Die Erteilung des Gemeindebürgerrechts setzt voraus, dass die Gemeindebürgerrechts
 eidgenössische Einbürgerungsbewilligung vorliegt, und erfolgt un-
 
-1/2011
+1/2013
 
 3
 
@@ -168,5 +168,6 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 Fussnoten:
 1) Amtsblatt 2006, S. 1731.
 2) Fassung gemäss RRB vom 2. September 2009, in Kraft getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
+3) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1817).
 
 4
