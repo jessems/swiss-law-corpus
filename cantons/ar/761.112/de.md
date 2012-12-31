@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "761.112"
 title: "Verordnung über die teilweise Steuerbefreiung emissionsarmer Personenwagen"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/761.112/versions/438/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/761.112/versions/776/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2658"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die teilweise Steuerbefreiung emissionsarmer Personenwagen
 
-vom 14.09.2010 (Stand 01.01.2011)
+vom 14.09.2010 (Stand 01.01.2013)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -23,7 +23,7 @@ verordnet:
 
 ###### Art. 1 Ermässigung der Strassenverkehrssteuer
 
-<sup>1</sup> Die ordentliche Steuer gemäss Art. 3 Abs. 1 Ziff. 1 der Verordnung zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr[^2] wird für Personenwagen mit einem maximalen CO2-Ausstoss von 130g/km um 50 Prozent ermässigt.
+<sup>1</sup> Die ordentliche Steuer gemäss Art. 3 Abs. 1 Ziff. 1 der Verordnung zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr[^2] wird für Personenwagen mit einem maximalen CO2-Ausstoss von 120g/km um 50 Prozent ermässigt. \*
 
 <sup>2</sup> Fahrzeuge mit Dieselmotoren dürfen überdies einen Feinstaubausstoss von 0.01g/km nicht überschreiten.
 
@@ -50,12 +50,14 @@ Lf. Nr. / Abl. 1171
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 14.09.2010 | 01.01.2011 | Erlass | Erstfassung | 1171 |
+| 27.11.2012 | 01.01.2013 | Art. 1 Abs. 1 | geändert | 1245 / 2012, S. 1443 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 14.09.2010 | 01.01.2011 | Erstfassung | 1171 |
+| Art. 1 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | 1245 / 2012, S. 1443 |
 
 [^1]: EG SVG (bGS 761.11)
 [^2]: bGS 761.111
