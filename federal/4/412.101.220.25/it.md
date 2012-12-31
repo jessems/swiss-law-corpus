@@ -1,0 +1,301 @@
+---
+jurisdiction: "CH"
+sr: "412.101.220.25"
+eli: "https://fedlex.data.admin.ch/eli/cc/2006/42"
+title: "Ordinanza della SEFRI del 6 dicembre 2005 sulla formazione professionale di base Addetta del pneumatico/Addetto del pneumatico"
+lang: "it"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/42/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2006-42-20130101-it-xml.xml"
+format: "akn"
+---
+
+412.101.220.25
+
+Ordinanza della SEFRI**[^1]**<br>sulla formazione professionale di base<br>Addetta del pneumatico/Addetto del pneumatico
+
+del 6 dicembre 2005 (Stato 1° gennaio 2013) (Stato 1° gennaio 2013)
+
+| 46320 | Addetta/Addetto del pneumatico |
+|---|---|
+|  | Reifenpraktikerin/Reifenpraktiker |
+|  | Praticienne en pneumatiques/Praticien en pneumatiques |
+
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
+
+visto l’articolo 19 della legge federale del 13 dicembre 2002[^2] sulla formazione professionale (LFPr);<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr);<br>visto l’articolo 50 dell’ordinanza 1 del 10 maggio 2000[^4] concernente la legge <br>sul lavoro (OLL 1),
+
+ordina:
+
+# Sezione 1: Oggetto e durata
+
+###### Art. 1 Denominazione e profilo professionale
+
+<sup>1</sup> La denominazione professionale è addetta/addetto del pneumatico.
+
+<sup>2</sup>
+
+Il profilo professionale dell’addetto del pneumatico implica in particolare i seguenti comportamenti e attività:
+
+- a. montaggio e smontaggio di ruote e pneumatici, esecuzione di lavori di bilanciatura e tecniche di riparazione;
+- b. corretto svolgimento dei lavori di servizio fondamentali sui veicoli;
+- c. padronanza dei compiti aziendali di carattere generale;
+- d. durante il lavoro con ruote e pneumatici, rispetto della sicurezza sul lavoro e della protezione della salute e dell’ambiente;
+- e. pianificazione del proprio lavoro in funzione degli obiettivi, svolgimento del lavoro in modo pulito e sicuro e, nei confronti di clienti e collaboratori, comportamento incentrato sulla fornitura di una prestazione.
+
+###### Art. 2 Durata e inizio
+
+<sup>1</sup> La formazione professionale di base dura due anni.
+
+<sup>2</sup> È ammesso alla formazione professionale di base chi ha compiuto 15 anni d’età e ha concluso la scuola dell’obbligo.
+
+<sup>3</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
+
+# Sezione 2: Obiettivi ed esigenze
+
+###### Art. 3 Competenze
+
+<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative secondo gli articoli da 4 a 6.
+
+<sup>2</sup> Essi valgono per tutti i luoghi di formazione.
+
+###### Art. 4 Competenza professionale
+
+La competenza professionale comprende conoscenze e capacità nei seguenti campi:
+
+- a. padroneggiare funzioni e compiti aziendali di carattere generale;
+- b. eseguire lavori di servizio fondamentali;
+- c. rispettare le prescrizioni durante il lavoro con ruote e pneumatici;
+- d. eseguire smontaggio e montaggio di ruote e pneumatici;
+- e. padroneggiare la tecnica di riparazione;
+- f. garantire la sicurezza sul lavoro, la protezione della salute e dell’ambiente.
+
+###### Art. 5 Competenza metodologica
+
+La competenza metodologica comprende:
+
+- a. tecniche di lavoro e risoluzione di problemi;
+- b. approccio reticolare, orientato al processo, a livello teorico e operativo;
+- c. modo di pensare ed agire improntato alla qualità;
+- d. strategie d’informazione e di comunicazione;
+- e. strategie d’apprendimento;
+- f. tecniche creative;
+- g. comportamento ecologico.
+
+###### Art. 6 Competenza sociale e personale
+
+La competenza sociale e personale comprende:
+
+- a. senso di responsabilità;
+- b. apprendimento continuo;
+- c. capacità di comunicazione;
+- d. capacità di gestire i conflitti;
+- e. capacità di lavorare in gruppo;
+- f. forme comportamentali;
+- g. capacità di lavorare sotto pressione.
+
+# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+
+###### Art. 7
+
+<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+
+<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+
+<sup>3</sup> Nel programma di formazione di cui all’articolo 4 sono incluse attività vietate ai giovani a norma dell’articolo 47 lettera a OLL 1. L’esercizio di queste attività nell’ambito della formazione professionale è tuttavia autorizzato in virtù dell’articolo 50 capoverso 1 OLL 1.
+
+Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio, le quali devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute (per es. misure di protezione da adottare).
+
+# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
+
+###### Art. 8 Parti svolte dai luoghi di formazione
+
+<sup>1</sup> La formazione professionale pratica si svolge in media su quattro giorni alla settimana per tutta la durata della formazione professionale di base.
+
+<sup>2</sup>
+
+L’insegnamento scolastico obbligatorio comprende 640 lezioni. La ripartizione è la seguente:
+
+- a. insegnamento professionale: 320 lezioni;
+- b. insegnamenti di cultura generale: 240 lezioni;
+- c. insegnamento dello sport: 80 lezioni.
+
+<sup>3</sup> I corsi interaziendali hanno una durata complessiva di quattro giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+
+###### Art. 9 Lingua d’insegnamento
+
+La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
+
+# Sezione 5: Piano di formazione e cultura generale
+
+###### Art. 10 Piano di formazione
+
+<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione, redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+
+<sup>2</sup>
+
+Esso specifica le competenze operative di cui agli articoli da 4 a 6 come segue:
+
+- a. spiega la loro rilevanza per la formazione professionale di base;
+- b. definisce il tipo di comportamento atteso in determinate situazioni di lavoro;
+- c. precisa le competenze operative mediante obiettivi di valutazione concreti;
+- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+
+<sup>3</sup>
+
+Il piano di formazione stabilisce inoltre:
+
+- a. la struttura curricolare della formazione professionale di base;
+- b. l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
+- c. i campi di qualificazione menzionati nel certificato delle note di cui all’articolo 18 capoverso 3 e rilevanti per le ripetizioni di cui all’articolo 19;
+- d. le prescrizioni e raccomandazioni relative alla sicurezza sul lavoro, alla protezione della salute e dell’ambiente.
+
+<sup>4</sup> Al piano di formazione è allegato l’elenco della documentazione concernente la realizzazione della formazione professionale di base per addetti del pneumatico con indicazione di titolo, data, autore e centro di distribuzione.
+
+###### Art. 11 Cultura generale
+
+Per gli insegnamenti di cultura generale fa stato il programma quadro d’insegnamento emanato dalla SEFRI.
+
+# Sezione 6: Requisiti per gli operatori della formazione nell’azienda di tirocinio
+
+###### Art. 12 Requisiti professionali minimi richiesti ai formatori
+
+I requisiti professionali minimi sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+
+- a. diploma di formazione professionale superiore di livello terziario in un ambito pertinente;
+- b. attestato federale di capacità o qualifica equivalente e almeno due anni di esperienza professionale nel campo del pneumatico;
+- c. professionisti con almeno cinque anni di esperienza professionale nel campo del pneumatico.
+
+###### Art. 13 Numero massimo di persone in formazione
+
+<sup>1</sup> In un’azienda in cui è occupato al 100 per cento un formatore qualificato può svolgere il tirocinio una persona in formazione.
+
+<sup>2</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento, può svolgere il tirocinio una persona in formazione in più.
+
+<sup>3</sup> È considerato specialista chi dispone di almeno due anni di esperienza professionale nel campo automobilistico.
+
+<sup>4</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
+
+<sup>5</sup> In casi particolari, l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione per le aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+
+# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+
+###### Art. 14 Rapporto di formazione
+
+Il formatore rileva in un rapporto scritto il livello raggiunto dalla persona in formazione e lo discute con quest’ultima almeno una volta al semestre.
+
+###### Art. 15 Documentazione delle prestazioni nella formazione scolastica
+
+Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
+
+# Sezione 8: Procedura di qualificazione
+
+###### Art. 16 Ammissione
+
+<sup>1</sup>
+
+È ammesso alla procedura di qualificazione chi ha assolto la formazione professionale di base:
+
+- a. secondo le disposizioni della presente ordinanza;
+- b. in un istituto di formazione autorizzato dal Cantone; oppure
+- c. al di fuori di un ciclo di formazione regolare e dimostra di soddisfare i requisiti per l’esame finale.
+
+<sup>2</sup> Dell’esperienza professionale richiesta per l’ammissione ad una procedura di qualificazione di cui all’articolo 32 OFPr devono essere stati svolti almeno due anni nel campo del pneumatico.
+
+###### Art. 17 Oggetto, durata e svolgimento
+
+<sup>1</sup> Nella procedura di qualificazione si deve dimostrare di aver acquisito le competenze di cui agli articoli da 4 a 6.
+
+<sup>2</sup>
+
+Nella procedura di qualificazione vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
+
+- a. lavori pratici
+- L’esame in questo campo dura da quattro a cinque ore e si svolge in sedi appropriate. È ammessa, come ausilio, la consultazione della letteratura specializzata;
+- b. conoscenze professionali
+-
+  L’esame in questo campo dura due ore, di cui circa un’ora e mezzo dedicata all’esame scritto e mezz’ora circa all’esame orale; esso è valutato nel modo seguente:
+  - – scritto,
+  - – orale,
+  - – nota scolastica (media di tutte le note semestrali dell’insegnamento professionale);
+- c. cultura generale
+- Per l’esame finale nel campo di qualificazione «cultura generale» fa stato il relativo programma quadro d’insegnamento emanato dalla SEFRI.
+
+###### Art. 18 Superamento
+
+<sup>1</sup>
+
+L’esame finale è superato se:
+
+- a. per il campo di qualificazione «lavori pratici» viene attribuito il 4 o una nota superiore; e
+- b. la nota complessiva raggiunge o supera il 4.
+
+<sup>2</sup> La nota complessiva è data dalla media delle note ponderate dei singoli campi di qualificazione ed è arrotondata a un decimale.
+
+<sup>3</sup>
+
+Per il calcolo della nota complessiva valgono i campi di qualificazione con la seguente ponderazione:
+
+- a. lavori pratici: conta doppio;
+- b. conoscenze professionali: conta una volta sola;
+- c. cultura generale: conta una volta sola.
+
+###### Art. 19 Ripetizioni
+
+<sup>1</sup> La ripetizione delle procedure di qualificazione è disciplinata dall’articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto interamente.
+
+<sup>2</sup> Qualora si ripeta la procedura di qualificazione senza frequentare nuovamente la scuola professionale, per il campo di qualificazione «conoscenze professionali» resta valida la nota scolastica dell’insegnamento professionale conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, fa stato la nuova nota scolastica.
+
+###### Art. 20 Casi particolari
+
+Per le persone che hanno assolto la formazione precedente diversamente da quanto disciplinato dalla presente ordinanza si terrà in considerazione il campo di qualificazione «conoscenze professionali» senza la nota scolastica.
+
+# Sezione 9: Attestazioni e titolo
+
+###### Art. 21 Certificato federale di formazione pratica
+
+<sup>1</sup> Chi ha superato la procedura di qualificazione, riceve il certificato federale di formazione pratica (CFP).
+
+<sup>2</sup> Il certificato federale di formazione pratica conferisce al titolare il diritto di avvalersi della designazione legalmente protetta di «addetta del pneumatico CFP/addetto del pneumatico CFP».
+
+<sup>3</sup> Nel certificato delle note figurano la nota complessiva e la nota di ogni campo di qualificazione.
+
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>per addetti del pneumatico
+
+###### Art. 22
+
+<sup>1</sup>
+
+La Commissione svizzera per lo sviluppo professionale e la qualità per addetti del pneumatico ha la seguente composizione:
+
+- a. da tre a sei rappresentanti dell’Associazione svizzera del pneumatico (ASP);
+- b. da uno a tre rappresentanti dei docenti di materie professionali;
+- c. un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+
+<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^5] sulle commissioni. Essa si autocostituisce.
+
+<sup>4</sup>
+
+La Commissione ha i seguenti compiti:
+
+- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Le modifiche devono essere approvate dai rappresentanti di cui al capoverso 1 lettera c;
+- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze di cui agli articoli da 4 a 6.
+
+# Sezione 11: Disposizioni finali
+
+###### Art. 23 Disposizioni transitorie
+
+L’autorità cantonale competente decide in merito al riconoscimento dell’equipollenza di formazioni pilota o di titoli che si collocano al livello del certificato federale di formazione pratica (CFP).
+
+###### Art. 24 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2006.
+
+<sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. da 16 a 21) entrano in vigore il 1° gennaio 2008.
+
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.111
+[^5]: RS 172.31
