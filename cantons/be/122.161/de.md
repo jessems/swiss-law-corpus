@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.161"
 title: "Verordnung über Niederlassung und Aufenthalt der Schweizer"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/129475/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/129481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23044"
 format: "pdf"
 ---
@@ -46,16 +46,16 @@ des ausgestellten Ausweises; [Fassung vom 1. 7. 2009]
 
 c
 
-die Personalien der unmündigen Kinder, deren Eltern miteinander verheiratet sind, gemäss
-Familienausweis oder Familienbüchlein der Eltern; [Die Buchstaben c bis e entsprechen den
-bisherigen Buchstaben b bis d]
+die Personalien der minderjährigen [Fassung vom 24. 10. 2012] Kinder, deren Eltern miteinander
+verheiratet sind, gemäss Familienausweis oder Familienbüchlein der Eltern; [Die Buchstaben c bis
+e entsprechen den bisherigen Buchstaben b bis d]
 
 d
 
-von Personen, die unter Vormundschaft, Beiratschaft oder Beistandschaft stehen, Daten und
-Gründe der Massnahmen und ihrer allfälligen Aufhebung, die zuständige Behörde, Name und
-Adresse des Vormundes, Beirates oder Beistandes; [Die Buchstaben c bis e entsprechen den
-bisherigen Buchstaben b bis d]
+von Personen, die unter umfassender Beistandschaft stehen, sowie von Minderjährigen, die unter
+Vormundschaft stehen, Daten und Gründe der Massnahme und ihrer allfälligen Aufhebung, die
+zuständige Kindes- und Erwachsenenschutzbehörde, Name und Adresse der Beiständin oder
+des Beistandes bzw. der Vormundin oder des Vormunds, [Fassung vom 24. 10. 2012]
 
 e
 
@@ -91,7 +91,8 @@ bei der Wohngemeinde einen Heimatschein zu hinterlegen. Dieser ist für die Erfa
 Personendaten verbindlich.
 2 Kinder, die im gemeinsamen Haushalt ihrer miteinander verheirateten Eltern leben, können gestützt auf
 
-den Familienausweis oder das Familienbüchlein der Eltern erfasst werden, solange sie unmündig sind.
+den Familienausweis oder das Familienbüchlein der Eltern erfasst werden, solange sie minderjährig
+[Fassung vom 24. 10. 2012] sind.
 3 Kinder, deren Eltern nicht miteinander verheiratet sind oder die nicht im gemeinsamen Haushalt ihrer
 
 Eltern leben, hinterlegen einen Heimatschein.
@@ -100,9 +101,9 @@ Eltern leben, hinterlegen einen Heimatschein.
 missbräuchliche Verwendung eines Heimatscheins ist wegen Falschbeurkundung strafbar.
 Art. 5a [Eingefügt am 27. 10. 2004]
 Änderungen im Stand, Namen und Bürgerrecht
-1 Tritt eine Änderung im Stand, Namen oder Bürgerrecht ein, haben sowohl mündige als auch unmündige
+1 Tritt eine Änderung im Stand, Namen oder Bürgerrecht ein, haben sowohl volljährige als auch
 
-Personen einen neuen Heimatschein zu hinterlegen.
+minderjährige Personen [Fassung vom 24. 10. 2012] einen neuen Heimatschein zu hinterlegen.
 2 Der ungültig gewordene Heimatschein ist von der Dienststelle, bei der er hinterlegt ist, zu vernichten.
 
 Art. 5b [Eingefügt am 27. 10. 2004]
@@ -125,16 +126,16 @@ Art. 6
 Personen in Ausbildung
 Schüler, Kursbesucher, Volontäre, Lehrlinge, Studenten, die sich ausserhalb des Ortes ihrer
 Niederlassung aufhalten, melden sich ungeachtet ihres Alters mit einem Heimatausweis an.
-Art. 7
-Personen unter Vormundschaft
-Bevormundete legen am neuen Wohnort einen Heimatausweis ein, bis die Vormundschaft übertragen ist.
+Art. 7 [Fassung vom 24. 10. 2012]
+Personen unter umfassender Beistandschaft
+Personen, die unter umfassender Beistandschaft stehen, deponieren am neuen Wohnort einen
+Heimatausweis, bis die umfassende Beistandschaft übertragen ist.
 Art. 8
 Insassen von Heimen und Anstalten
 1 Kranke, Erholungsbedürftige und Gebrechliche, die sich in Sanatorien, Kliniken oder ähnlichen Anstalten
 
 oder Heimen aufhalten, sind ungeachtet der Dauer ihres Aufenthaltes gemäss Artikel 2 GNA [BSG 122.11]
 von der Anmeldepflicht befreit.
-
 2 Wer beabsichtigt, das Heim oder die Anstalt, wohin er sich begibt, zu seinem Lebensmittelpunkt zu
 
 machen, legt dort den Heimatschein ein.
@@ -224,8 +225,8 @@ Bescheinigungen
 
 Art. 13
 Inkrafttreten, Übergangsbestimmungen
-1 Diese Verordnung tritt auf den 1. Juli 1986 in Kraft.
 
+1 Diese Verordnung tritt auf den 1. Juli 1986 in Kraft.
 2 Die Verordnung vom 21. Dezember 1977 über Niederlassung und Aufenthalt der Schweizer Bürger
 
 (Gebührentarif) wird aufgehoben.
@@ -238,7 +239,7 @@ Der Präsident: Bärtschi
 Der Staatsschreiber: Nuspliger
 Anhang
 18.6.1986 V
-GS1986/228, in Kraft am 1. 7. 1986
+GS1986/226, in Kraft am 1. 7. 1986
 Änderungen
 26.4.1995 V
 BAG 95–28, in Kraft am 1. 7. 1995
@@ -252,3 +253,5 @@ zum BG über die eidgenössische Volkszählung, BAG 99–93 (Art. 4), in Kraft a
 über die Harmonisierung amtlicher Register, BAG 08–40 (Art. 36), in Kraft am 1. 6. 2008
 1.7.2009 V
 über die Harmonisierung amtlicher Register, BAG 09–81 (II.), in Kraft am 1. 10. 2009
+24.10.2012 V
+über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
