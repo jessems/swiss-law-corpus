@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.1"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/162.1/versions/388/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/162.1/versions/1138/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21054"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Rechtsschutz in Verwaltungssachen
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 1. April 1976 (Stand 1. Januar 2011)
+Vom 1. April 1976 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -613,41 +613,23 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 ###### § 79 \* …
 
-### 4.3.4. Beschwerden gegen die fürsorgerische Freiheitsentziehung oder gegen die Abweisung eines Gesuches um Entlassung aus einer Anstalt (Art. 397a ff. ZGB) \*
+### 4.3.4. … \*
 
-###### § 79a \* Zuständigkeit
+###### § 79a \* …
 
-<sup>1</sup> Das Verwaltungsgericht beurteilt als einzige kantonale Instanz Beschwerden gegen eine fürsorgerische Freiheitsentziehung oder gegen die Abweisung eines Entlassungsgesuches (Art. 397 d ZGB).
+###### § 79b \* …
 
-###### § 79b \* Beschwerdegründe
+###### § 79c \* …
 
-<sup>1</sup> Mit der Beschwerde können alle Mängel des Verfahrens und des angefochtenen Entscheides gerügt werden.
+###### § 79d \* …
 
-###### § 79c \* Beschwerdeschrift
+###### § 79e \* …
 
-<sup>1</sup> Aus der Beschwerdeschrift muss hervorgehen, dass die betroffene Person gerichtliche Beurteilung der Freiheitsentziehung verlangt.
+###### § 79f \* …
 
-###### § 79d \* Rechtsbeistand
+###### § 79g \* …
 
-<sup>1</sup> Als Rechtsbeistand (Art. 397 f Abs. 2 ZGB) können im Kanton Zug zugelassene Rechtsanwälte, Sachverständige oder Personen, die in öffentlichen oder privaten Sozialdiensten tätig sind, beigezogen oder bestellt werden.
-
-###### § 79e \* Einvernahme
-
-<sup>1</sup> Die betroffene Person wird vom Gericht mündlich einvernommen (Art. 397 f Abs. 3 ZGB). \*
-
-###### § 79f \* Überprüfungsbefugnis
-
-<sup>1</sup> Das Gericht ist an die Parteianträge nicht gebunden.
-
-###### § 79g \* Kosten
-
-<sup>1</sup> Auf die Erhebung von Verfahrenskosten wird ganz oder teilweise verzichtet, wenn die Beschwerde nicht mutwillig erfolgte.
-
-<sup>2</sup> Ein Kostenvorschuss darf nicht verlangt werden.
-
-###### § 79h \* Ergänzende Vorschriften
-
-<sup>1</sup> Im Übrigen sind die Vorschriften über die Verwaltungsgerichtsbeschwerde sinngemäss anzuwenden. Vorbehalten bleiben die Art. 397 d–f ZGB.
+###### § 79h \* …
 
 ## 4.4. Die verwaltungsgerichtliche Klage
 
@@ -857,6 +839,15 @@ GS 20, 693
 | 28.08.2008 | 01.01.2009 | § 79e Abs. 1 | geändert | GS 29, 933 |
 | 26.08.2010 | 01.01.2011 | § 9 | totalrevidiert | GS 30, 619 |
 | 26.08.2010 | 01.01.2011 | § 55 Abs. 1 | geändert | GS 30, 619 |
+| 26.01.2012 | 01.01.2013 | Titel 4.3.4. | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 79a | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 79b | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 79c | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 79d | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 79e | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 79f | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 79g | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 79h | aufgehoben | GS 31, 441 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -902,15 +893,24 @@ GS 20, 693
 | § 78 | 01.09.1994 | 01.01.1995 | aufgehoben | GS 24, 535 |
 | § 79 | 01.09.1994 | 01.01.1995 | aufgehoben | GS 24, 535 |
 | Titel 4.3.4. | 28.06.1982 | 01.07.1982 | eingefügt | GS 22, 211 |
+| Titel 4.3.4. | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
 | § 79a | 28.06.1982 | 01.07.1982 | eingefügt | GS 22, 211 |
+| § 79a | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
 | § 79b | 28.06.1982 | 01.07.1982 | eingefügt | GS 22, 211 |
+| § 79b | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
 | § 79c | 28.06.1982 | 01.07.1982 | eingefügt | GS 22, 211 |
+| § 79c | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
 | § 79d | 28.06.1982 | 01.07.1982 | eingefügt | GS 22, 211 |
+| § 79d | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
 | § 79e | 28.06.1982 | 01.07.1982 | eingefügt | GS 22, 211 |
+| § 79e | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
 | § 79e Abs. 1 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
 | § 79f | 28.06.1982 | 01.07.1982 | eingefügt | GS 22, 211 |
+| § 79f | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
 | § 79g | 28.06.1982 | 01.07.1982 | eingefügt | GS 22, 211 |
+| § 79g | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
 | § 79h | 28.06.1982 | 01.07.1982 | eingefügt | GS 22, 211 |
+| § 79h | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
 | § 81 Abs. 1, 2. | 01.09.1994 | 01.01.1995 | aufgehoben | GS 24, 535 |
 | § 96 Abs. 2 | 22.12.2006 | 01.01.2007 | geändert | GS 28, 635 |
 
