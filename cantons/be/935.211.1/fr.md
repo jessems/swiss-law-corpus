@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.211.1"
 title: "Tourismusentwicklungsverordnung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/99750/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/99752/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19499"
 format: "pdf"
 ---
@@ -19,82 +19,67 @@ vu l'article 29 de la loi du 20 juin 2005 sur le développement du tourisme (LDT
 sur proposition de la Direction de l'économie publique,
 arrête:
 1. Aides financières
-Art. 1
+Art. 1 [Teneur du 24. 10. 2012]
 Conditions pour la reconnaissance en tant que destination
 1 Pour être reconnu en tant que destination, le groupement de plusieurs lieux doit
 
 a
 
-être susceptible de développer à long terme son potentiel touristique,
+couvrir un espace géographique perçu comme une destination de vacances par la clientèle;
 
 b
 
-couvrir un espace géographique perçu comme une destination de vacances par la clientèle,
+dépasser le chiffre de 1 000 000 de nuitées par an;
 
 c
 
-avoir pour objectif d'augmenter la durée moyenne de séjour de la clientèle,
+disposer de moyens librement disponibles et destinés au marketing d'au moins un million de
+francs par an;
 
 d
 
-axer le conditionnement du marché sur des groupes de clientèle bien précis à qui il offre des
-prestations complètes,
+réaliser au moins 20 pour cent de son revenu au moyen de prestations ne provenant pas du
+secteur public;
 
 e
 
-dépasser en général le chiffre de 500 000 nuitées,
+développer et commercialiser des nouveaux produits avec les prestataires touristiques;
 
 f
 
-exploiter les possibilités de collaboration, par exemple en regroupant les activités administratives
-ou en coopérant au sein d’un organe de coordination,
+collaborer de manière thématique autour de réseaux flexibles;
 
 g
 
-être conçu en tant que personne morale,
+être conçu en tant que personne morale dont les structures sont axées sur les principes d'une
+conduite responsable d'entreprise.
 
-h
+2 Les aides financières selon l'article 5 LDT doivent être utilisées pour le conditionnement, en veillant
 
-ne favoriser aucune entreprise unilatéralement avec ses prestations.
-
-2 Les aides financières selon l’article 5 LDT [RSB 935.211] doivent être utilisées pour le conditionnement
-
-du marché sans toutefois augmenter la part des frais d’organisation.
-Art. 2 [Teneur du 21. 10. 2009]
-Destinations reconnues
-Sont reconnues comme destinations au sens de l’article 5, alinéa 3 LDT [RSB 935.211]:
+toutefois
 a
 
-Haslital,
+à ce que la part des frais d'organisation n'augmente pas et que
 
 b
 
-Interlaken,
+une part définie dans les objectifs de prestation en vertu de l'article 17 LDT soit transférée à la
+société anonyme, conformément à l'article 4a LDT.
 
-c
+Art. 2 [Teneur du 21. 10. 2009]
+Destinations reconnues
+Sont reconnues comme destinations au sens de l'article 5, alinéa 3 LDT [RSB 935.211]:
+a
 
-Jungfrau Region,
+Interlaken-Jungfrau-Haslital, [Teneur du 24. 10. 2012]
 
-d
+b
 
-Adelboden-Frutigen,
+Berner Oberland Mitte, [Teneur du 24. 10. 2012]
 
-e
-
-Lenk-Simmental,
-
-f
-
-Lötschberg,
-
+c à ... [Abrogées le 24. 10. 2012]
 g
-
-Thunersee Tourismus,
-
-h
-
-Gstaad Saanenland,
-
+h Gstaad Saanenland,
 i
 
 Berne,
@@ -103,11 +88,15 @@ k
 
 Jura/Pays des Trois-Lacs.
 
-Art. 3
-Communes ne faisant pas partie d’une destination
-Lorsqu’une commune n’est rattachée à aucune destination, le produit de la taxe d’hébergement perçue
-sur son territoire est versée au canton.
+Art. 3 [Teneur du 24. 10. 2012]
+Régions ne faisant pas partie d'une destination [Teneur du 24. 10. 2012]
+1 Lorsqu'une commune n'est rattachée à aucune destination, le produit de la taxe d'hébergement perçue
 
+sur son territoire est versé au canton.
+2 Lorsqu'une organisation suprarégionale qui était reconnue comme destination jusqu'au 31 décembre
+
+2012 a conclu un contrat de coopération avec une destination au sens de l'article 2, l'aide financière est
+versée à cette destination, conformément à l'article 5 LDT.
 Art. 4
 Régions à faible tourisme de séjour
 1 Le Mittelland (sans la ville de Berne) et le Jura bernois sont considérés comme des régions à faible
@@ -200,8 +189,8 @@ le programme de la manifestation.
 
 2. Taxes d'hébergement
 Art. 8
-Hébergement de groupes
 
+Hébergement de groupes
 1 L’hébergement de groupe comprend notamment les établissements qui proposent les vacances à la
 
 ferme ou la formule «dormir sur la paille».
@@ -255,69 +244,9 @@ base de données statistiques relatives au nombre de nuitées.
 2 En cas de perception commune (art. 24 LDT [RSB 935.11] ), le nombre de nuitées utilisé pour calculer le
 
 forfait de la taxe de séjour est déterminant.
-3. Collège du tourisme
-Art. 13
-Tâches
-1 Le collège du tourisme assiste le service compétent dans l’exécution de ses tâches.
-2 Il le conseille notamment dans les questions de fond en matière
-
-a
-
-politique de tourisme cantonale,
-
-b
-
-limite et calcul d’aides financières,
-
-c
-
-contrôle de gestion et des résultats.
-
-3 Il ne traite pas d’affaires particulières.
-
-Art. 14 [Teneur du 13. 9. 2006]
-Nomination, éligibilité [Teneur du 13. 9. 2006]
-1 Le Conseil-exécutif nomme les membres du collège du tourisme pour une durée de quatre ans sur
-
-proposition de la Direction de l’économie publique.
-
-2 Les membres du Grand Conseil ne sont pas éligibles; il en va de même des agents et des agentes de
-
-l’administration cantonale.
-Art. 15
-Composition
-1 Le collège du tourisme comprend cinq à neuf membres.
-2 Il réunit en son sein des spécialistes, notamment dans les domaines
-
-a
-
-du financement,
-
-b
-
-du conditionnement du marché,
-
-c
-
-de l’offre touristique,
-
-d
-
-des sciences.
-
-3 ... [Abrogé le 13. 9. 2006]
-
-Art. 16
-Organisation
-1 Le collège du tourisme se constitue lui-même, à moins que le Conseil-exécutif n’en décide autrement.
-2 Le service compétent gère le secrétariat.
-3 Des agents et des agentes de l’administration cantonale [Teneur du 13. 9. 2006] et des spécialistes
-
-externes peuvent également être appelés à participer aux séances.
-Art. 17
-Indemnités
-Les indemnités sont fixées conformément à l’ordonnance du 2 juillet 1980 concernant les indemnités
-journalières et de déplacement des membres de commissions cantonales [RSB 152.256].
+3. ... [Abrogé le 24. 10. 2012]
+Art. 13 à 17
+... [Abrogés le 24. 10. 2012]
 4. Service compétent
 Art. 18
 Le service compétent au sens de la LDT et de la présente ordonnance est l’Office de l’économie bernoise
@@ -327,6 +256,7 @@ Art. 19
 Abrogation d’un texte législatif
 L’ordonnance du 26 septembre 1990 sur l’encouragement du tourisme (OTou) (ROB 935.211.1) est
 abrogée.
+
 Art. 20
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2006.
@@ -338,11 +268,17 @@ Appendice
 19.10.2005 O
 ROB 05–118; en vigueur dès le 1. 1. 2006
 Modifications
-
 13.9.2006 O
 ROB 06–102; en vigueur dès le 1. 1. 2007
 21.10.2009 O
 ROB 09–126; en vigueur dès le 1. 1. 2010
 Disposition transitoire
-Les destinations de Berne et de Jura/Pays des Trois-Lacs, en voie de création, ont jusqu’au 31 décembre
+Les destinations de Berne et de Jura/Pays des Trois-Lacs, en voie de création, ont jusqu'au 31 décembre
 2011 pour achever leur processus de création.
+24.10.2012 O
+ROB 12–100; en vigueur dès le 1. 1. 2013
+Dispositions transitoires
+1. Les destinations d'Interlaken-Jungfrau-Haslital et de Berner Oberland Mitte, en voie de création,
+ont jusqu'au 31 décembre 2015 pour achever leur processus de création.
+2. Les contrats de coopération selon l'article 3, alinéa 2 de la présente ordonnance doivent être
+conclus jusqu'au 30 juin 2013.

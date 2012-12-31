@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.211.1"
 title: "Tourismusentwicklungsverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/99750/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/99752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19499"
 format: "pdf"
 ---
@@ -18,78 +18,63 @@ gestützt auf Artikel 29 des Tourismusentwicklungsgesetzes vom 20. Juni 2005 (TE
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
 1. Finanzhilfen
-Art. 1
+Art. 1 [Fassung vom 24. 10. 2012]
 Voraussetzungen der Anerkennung als Destination
 1 Damit ein Zusammenschluss mehrerer Orte als Destination anerkannt wird, muss er
 
 a
 
-sich dazu eignen, sein touristisches Potenzial längerfristig zu entwickeln,
+einen von den Gästen als Ferienziel wahrgenommenen, geographischen Raum abdecken,
 
 b
 
-einen von den Gästen als Ferienziel wahrgenommenen, geographischen Raum abdecken,
+mehr als 1 000 000 Übernachtungen im Jahr erzielen,
 
 c
 
-eine Erhöhung der durchschnittlichen Aufenthaltsdauer der Gäste zum Ziel haben,
+über frei verfügbare Marketingmittel von mindestens einer Million Franken im Jahr verfügen,
 
 d
 
-die Marktbearbeitung auf klar definierte Kernzielgruppen ausrichten und für diese umfassende
-Leistungen anbieten,
+mindestens 20 Prozent der Erträge mit Leistungen erarbeiten, die nicht von der öffentlichen Hand
+stammen,
 
 e
 
-in der Regel mehr als 500 000 Übernachtungen im Jahr erzielen,
+neue Produkte gemeinsam mit touristischen Leistungsträgern entwickeln und vermarkten,
 
 f
 
-die Möglichkeiten der Zusammenarbeit nutzen, beispielsweise durch das Zusammenlegen
-administrativer Tätigkeiten oder durch die Mitarbeit in einem Koordinationsgremium,
+themenorientiert in flexiblen Netzwerkstrukturen zusammenarbeiten,
 
 g
 
-als juristische Person ausgestaltet sein,
+als juristische Person ausgestaltet sein, deren Strukturen auf die Grundsätze einer
+verantwortungsvollen Unternehmensführung ausgerichtet sind.
 
-h
+2 Die Finanzhilfen gemäss Artikel 5 TEG sind für die Marktbearbeitung zu verwenden, wobei
 
-mit seinen Leistungen keine einzelnen Unternehmen bevorzugen.
+a
 
-2 Die Finanzhilfen gemäss Artikel 5 TEG [BSG 935.211] sind für die Marktbearbeitung zu verwenden,
+der Anteil der Organisationskosten nicht erhöht werden soll und
 
-wobei der Anteil der Organisationskosten nicht erhöht werden soll.
-Art. 2 [Fassung vom 21. 10. 2009]
+b
+
+ein in den Leistungszielen gemäss Artikel 17 TEG bestimmter Anteil an die Aktiengesellschaft
+gemäss Artikel 4a TEG weiterzuleiten ist.
+
+Art. 2 [Fassung vom 24. 10. 2012]
 Anerkannte Destinationen
 Als Destinationen im Sinne von Artikel 5 Absatz 3 TEG werden anerkannt:
 a
 
-Haslital,
+Interlaken-Jungfrau-Haslital,
 
 b
 
-Interlaken,
+Berner Oberland Mitte,
 
-c
-
-Jungfrau Region,
-
-d
-
-Adelboden-Frutigen,
-
-e
-
-Lenk-Simmental,
-
-f
-
-Lötschberg,
-
-g
-
-Thunersee Tourismus,
-
+c-g ... [Aufgehoben am 24. 10. 2012]
 h
 
 Gstaad Saanenland,
@@ -102,10 +87,15 @@ k
 
 Jura/Drei-Seen-Land.
 
-Art. 3
+Art. 3 [Fassung vom 24. 10. 2012]
 Gemeinden ausserhalb von Destinationen
-Ist eine Gemeinde keiner Destination angeschlossen, so geht der Ertrag der Beherbergungsabgabe aus
+1 Ist eine Gemeinde keiner Destination angeschlossen, so geht der Ertrag der Beherbergungsabgabe aus
+
 ihrem Gebiet an den Kanton.
+2 Bei überörtlichen Organisationen, die bis zum 31. Dezember 2012 als Destinationen anerkannt waren
+
+und die mit einer Destination gemäss Artikel 2 einen Zusammenarbeitsvertrag abgeschlossen haben,
+fliesst die Finanzhilfe gemäss Artikel 5 TEG dieser Destination zu.
 Art. 4
 
 Gebiete mit geringem Aufenthaltstourismus
@@ -252,70 +242,9 @@ Angaben zur Anzahl Übernachtungen abstützt.
 2 Beim gemeinsamen Bezug (Art. 24 TEG [BSG 935.211]) wird auf die Anzahl Übernachtungen abgestellt,
 
 die für die Kurtaxenpauschale zur Anwendung kommt.
-3. Tourismusbeirat
-Art. 13
-Aufgaben
-1 Der Tourismusbeirat unterstützt die zuständige Stelle bei der Erfüllung ihrer Aufgaben.
-2 Er berät sie insbesondere in Grundsatzfragen
-
-a
-
-der kantonalen Tourismuspolitik,
-
-b
-
-der Abgrenzung und der Bemessung von Finanzhilfen,
-
-c
-
-des Controllings und der Erfolgskontrollen.
-
-3 Er behandelt keine Einzelgeschäfte.
-
-Art. 14 [Fassung vom 13. 9. 2006]
-Wahl, Wählbarkeit
-1 Der Regierungsrat wählt die Mitglieder des Tourismusbeirats auf Antrag der Volkswirtschaftsdirektion für
-
-vier Jahre.
-2 Nicht wählbar sind Mitglieder des Grossen Rates sowie Mitarbeiterinnen und Mitarbeiter der
-
-Kantonsverwaltung.
-Art. 15
-
-Zusammensetzung
-1 Der Tourismusbeirat besteht aus fünf bis neun Mitgliedern.
-2 Er setzt sich zusammen aus Personen, die Fachwissen insbesondere aus folgenden Bereichen
-
-mitbringen:
-a
-
-Finanzierung,
-
-b
-
-Marktbearbeitung,
-
-c
-
-touristisches Angebot,
-
-d
-
-Wissenschaft.
-
-3 ... [Aufgehoben am 13. 9. 2006]
-
-Art. 16
-Organisation
-1 Soweit nicht vom Regierungsrat bestimmt, konstituiert sich der Tourismusbeirat selbst.
-2 Die zuständige Stelle führt das Sekretariat.
-3 Zu den Sitzungen können Mitarbeiterinnen und Mitarbeiter der Kantonsverwaltung sowie
-
-aussenstehende Fachleute beigezogen werden. [Fassung vom 13. 9. 2006]
-Art. 17
-Entschädigung
-Die Entschädigung richtet sich nach der Verordnung vom 2. Juli 1980 über die Taggelder und die
-Reiseentschädigung der Mitglieder staatlicher Kommissionen [BSG 152.256].
+3. ... [Aufgehoben am 24. 10. 2012]
+Art. 13 bis 17
+... [Aufgehoben am 24. 10. 2012]
 4. Zuständige Stelle
 Art. 18
 Zuständige Stelle gemäss TEG [BSG 935.211] und dieser Verordnung ist das Amt für Berner Wirtschaft
@@ -328,6 +257,7 @@ aufgehoben.
 Art. 20
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
+
 Bern, 19. Oktober 2005
 Im Namen des Regierungsrates
 Der Präsident: Annoni
@@ -340,7 +270,13 @@ BAG 05–118, in Kraft am 1. 1. 2006
 BAG 06–102, in Kraft am 1. 1. 2007
 21.10.2009 V
 BAG 09–126, in Kraft am 1. 1. 2010
-
 Übergangsbestimmungen
 Die in Bildung begriffenen Destinationen Bern und Jura/Drei-Seen-Land haben den Prozess ihrer Bildung
 bis zum 31. Dezember 2011 abzuschliessen.
+24.10.2012 V
+BAG 12–100, in Kraft am 1. 1. 2013
+Übergangsbestimmungen
+1. Die in Bildung begriffenen Destinationen Interlaken-Jungfrau-Haslital und Berner Oberland Mitte
+haben den Prozess ihrer Bildung bis zum 31. Dezember 2015 abzuschliessen.
+2. Zusammenarbeitsverträge gemäss Artikel 3 Absatz 2 dieser Verordnung sind bis zum 30. Juni
+2013 abzuschliessen.
