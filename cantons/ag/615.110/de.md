@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "615.110"
 title: "Dekret über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/177/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über den Finanz- und Lastenausgleich *
 (Finanzausgleichsdekret, FLAD)
-Vom 29. Mai 1984 (Stand 1. Januar 2012)
+Vom 29. Mai 1984 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 7 Abs. 2 lit. a, § 10 Abs. 3 und 7, § 11, § 13 Abs. 2 und § 13a Abs. 2
@@ -32,23 +32,21 @@ a)
 Gemeindebeteiligung am Personalaufwand der Volksschulen und Kindergärten;
 b)
 Gemeindebeteiligung an den ungedeckten Kosten der Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen;
-c)
-Gemeindebeiträge an Berufsschulen.
+c) * Gemeindebeiträge an Berufsschulen;
+d) * Gemeindebeiträge gemäss § 14c Abs. 2 des Pflegegesetzes (PflG) vom
+26. Juni 2007 2).
 1
 
 § 2a * Ausgleichsabgaben
 1
 Der für die Berechnung der Ausgleichsabgaben in den Finanzausgleichsfonds
 massgebende Prozentsatz beträgt 8 %.
-§ 2b * Ertragskraft
-Der für die Berechnung der Ertragskraft massgebende Sollsteuerbetrag wird auf
-einen Steuerfuss umgerechnet, der 10 Prozentpunkte über dem Kantonsmittel liegt.
-
-1
 
 1)
+2)
 
 SAR 615.100
+SAR 301.200
 
 * Änderungstabellen am Schluss des Erlasses
 AGS Bd. 11 S. 218
@@ -56,8 +54,11 @@ AGS Bd. 11 S. 218
 1
 
 615.110
+§ 2b * Ertragskraft
+1
+Der für die Berechnung der Ertragskraft massgebende Sollsteuerbetrag wird auf
+einen Steuerfuss umgerechnet, der 10 Prozentpunkte über dem Kantonsmittel liegt.
 2
-
 Das Kantonsmittel entspricht dem gewogenen Mittel der Gemeindesteuerfüsse, auf
 das nächste Prozent aufgerundet.
 3
@@ -98,19 +99,19 @@ an die Mindestfinanzierung, die Festlegung des Steuerfusses und die Rückzahlung
 § 4a * Beiträge bei Gemeindezusammenschlüssen *
 Die Zusammenschlusspauschale gemäss § 13a Abs. 2 FLAG beträgt pro Gemeinde
 Fr. 400'000.–. *
-2
-Gemeinden mit einer relativen Steuerkraft unter dem kantonalen Durchschnitt
-werden Zusammenschlussbeiträge gewährt. Die Höhe des Beitrags berechnet sich
-aus der Multiplikation des Faktors 3,5 mit dem Ergebnis der Multiplikation folgender Faktoren: *
-a) * Differenz zwischen der durchschnittlichen relativen Steuerkraft aller Gemeinden und jener der betreffenden Gemeinde,
-b) * nach Grösse gewichtete Bevölkerungszahl der betreffenden Gemeinde.
 1
 
 2
 
 615.110
-3
+2
 
+Gemeinden mit einer relativen Steuerkraft unter dem kantonalen Durchschnitt
+werden Zusammenschlussbeiträge gewährt. Die Höhe des Beitrags berechnet sich
+aus der Multiplikation des Faktors 3,5 mit dem Ergebnis der Multiplikation folgender Faktoren: *
+a) * Differenz zwischen der durchschnittlichen relativen Steuerkraft aller Gemeinden und jener der betreffenden Gemeinde,
+b) * nach Grösse gewichtete Bevölkerungszahl der betreffenden Gemeinde.
+3
 Für die Bevölkerungszahl und die relative Steuerkraft gemäss Absatz 2 sind die
 Durchschnittswerte der letzten drei Jahre vor dem Gemeindezusammenschluss
 massgebend. Die resultierende Bevölkerungszahl wird wie folgt berücksichtigt: *
@@ -192,6 +193,8 @@ Beschluss
 21.09.2010
 21.09.2010
 21.09.2010
+28.06.2011
+28.06.2011
 08.11.2011
 08.11.2011
 08.11.2011
@@ -224,6 +227,8 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2013
+01.01.2013
 01.01.2012
 01.01.2012
 01.01.2012
@@ -256,6 +261,8 @@ Ingress
 § 4a Abs. 3, lit. c)
 §9
 § 9 Abs. 2
+§ 2 Abs. 1, lit. c)
+§ 2 Abs. 1, lit. d)
 Ingress
 § 4a
 § 4a Abs. 1
@@ -289,6 +296,8 @@ geändert
 Titel geändert
 eingefügt
 geändert
+eingefügt
+geändert
 Titel geändert
 geändert
 geändert
@@ -320,6 +329,8 @@ AGS 2007 S. 542
 AGS 2010/5-21
 AGS 2010/5-21
 AGS 2010/5-21
+AGS 2012/7-41
+AGS 2012/7-41
 AGS 2012/3-4
 AGS 2012/3-4
 AGS 2012/3-4
@@ -345,6 +356,8 @@ Erlasstitel
 Ingress
 Ingress
 §2
+§ 2 Abs. 1, lit. c)
+§ 2 Abs. 1, lit. d)
 § 2a
 § 2b
 §4
@@ -379,6 +392,8 @@ Beschluss
 22.02.2005
 08.11.2011
 22.02.2005
+28.06.2011
+28.06.2011
 20.11.2007
 22.02.2005
 22.02.2005
@@ -411,6 +426,8 @@ Inkrafttreten
 01.01.2006
 01.01.2012
 01.01.2006
+01.01.2013
+01.01.2013
 01.01.2008
 01.01.2006
 01.01.2006
@@ -443,6 +460,8 @@ geändert
 geändert
 geändert
 totalrevidiert
+geändert
+eingefügt
 totalrevidiert
 eingefügt
 totalrevidiert
@@ -475,6 +494,8 @@ AGS 2005 S. 586
 AGS 2005 S. 586
 AGS 2012/3-4
 AGS 2005 S. 586
+AGS 2012/7-41
+AGS 2012/7-41
 AGS 2007 S. 542
 AGS 2005 S. 587
 AGS 2005 S. 587
