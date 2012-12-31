@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.100"
 title: "Gesetz betreffend Wahl und Organisation der Gerichte sowie der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft"
 lang: "de"
-version: "2011-02-03"
-source: "https://www.lexfind.ch/tolv/13466/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/13468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3257"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gerichtsorganisationsgesetz
 Gesetz betreffend Wahl und Organisation der Gerichte sowie
 der Arbeitsverhältnisse des Gerichtspersonals und der
 Staatsanwaltschaft 1) (Gerichtsorganisationsgesetz, GOG)
-Vom 27. Juni 1895 (Stand 3. Februar 2011)
+Vom 27. Juni 1895 (Stand 1. Januar 2013)
 Der Grosse Rat des Kantons Basel-Stadt
 beschliesst in Ausführung der Bestimmungen der §§ 27 und 51 der
 Kantonsverfassung 2), was folgt
@@ -28,19 +28,21 @@ A. Bestand und Anstellungsverhältnis der Gerichte 3)
 Bestand der untern Gerichte erster Instanz
 
 Untere Gerichte erster Instanz des Kantons Basel-Stadt sind:
-1. 4) in Zivilsachen: Das Zivilgericht bestehend aus den Kammern,
+1. 4)
+in Zivilsachen: Das Zivilgericht bestehend aus den Kammern,
 dem Dreiergericht und den Einzelgerichten sowie dem Arbeitsgericht;
-2. 5) in Strafsachen: das Zwangsmassnahmengericht, das Strafgericht, das Dreiergericht und das Einzelgericht;
+2. 5)
+in Strafsachen: das Zwangsmassnahmengericht, das Strafgericht, das Dreiergericht und das Einzelgericht;
 3. 6)
 2
 In den nachfolgenden Vorschriften sind unter der Bezeichnung «Zivilgericht» die unter Ziff. 1 aufgeführten Instanzen, unter der Bezeichnung «Gericht für Strafsachen» die unter Ziff. 2 aufgeführten Instanzen verstanden.
 1
 
 Titel in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100). Text in der vom RR am 25. 1. 1966 ver öffentlichten Fassung mit den seither ergangenen Abänderungen und Ergänzungen. Die Neuveröffentlichung von 1966 stützt sich auf Abschn. II Ziff. 18
-des G betreffend Abänderung und Ergänzung der Strafprozessordnung, des
-G betreffend Wahl und Organisation der Gerichte und der richterlichen Beamtungen vom 18. 11. 1965. Eine Übersicht über die frühere und die neue
-Paragraphierung findet sich im Anhang des vorliegenden Textes.
+(wirksam seit 1. 7. 2000, SG 162.100). Text in der vom RR am 25. 1. 1966 veröffentlichten Fassung mit den seither ergangenen Abänderungen und Ergänzungen. Die Neuveröffentlichung von 1966 stützt sich auf Abschn. II Ziff. 18
+des Gesetzes betreffend Abänderung und Ergänzung der Strafprozessordnung, des Gesetzes betreffend Wahl und Organisation der Gerichte und der
+richterlichen Beamtungen vom 18. 11. 1965. Eine Übersicht über die frühere
+und die neue Paragraphierung findet sich im Anhang des vorliegenden Textes.
 2)
 Die hier zitierte Kantonsverfassung ist aufgehoben. Massgebend ist jetzt die
 Verfassung vom 23. 3. 2005, §§ 44 und 117 (SG 111.100).
@@ -404,8 +406,8 @@ einem Richter oder Ersatzrichter des Gerichts für Strafsachen. 39)
 4
 Die Funktionen der Gerichtspräsidenten und der Statthalter des Gerichts für Strafsachen können in Ausnahmefällen auf Antrag des Gerichts für Strafsachen und auf Vorschlag des Appellationsgerichts
 durch den Grossen Rat für längstens zwölf Monate einem Präsidenten
-oder Statthalter des Zivilgerichts übertragen werden, im Fall der Verhinderung oder grosser Geschäftslast auch einem Richter oder Ersatzrichter des Gerichts für Strafsachen, einem Präsidenten, Statthalter, Richter oder Ersatzrichter des Appellationsgerichts oder einem
-Richter oder Ersatzrichter des Zivilgerichts. 40)
+oder Statthalter des Zivilgerichts übertragen werden, im Fall der Verhinderung oder grosser Geschäftslast auch einem Richter oder
+Ersatzrichter des Gerichts für Strafsachen, einem Präsidenten, Statthalter, Richter oder Ersatzrichter des Appellationsgerichts oder einem Richter oder Ersatzrichter des Zivilgerichts. 40)
 5
 Zur Inanspruchnahme von Mitgliedern eines andern Gerichts bedarf
 es der Zustimmung des Angegangenen und der Behörde, der er angehört. 41)
@@ -962,7 +964,7 @@ seit 13. 7. 2006, publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissi
 § 40 in der Fassung von § 205 der Strafprozessordnung vom 8. 1. 1997 (wirk sam seit 1. 1. 1998).
 96)
 § 42 Abs. 1 geändert durch § 44 lit. d des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 200, SG 162.100).
+(wirksam seit 1. 7. 2000, SG 162.100).
 91)
 
 92)
@@ -970,26 +972,35 @@ seit 13. 7. 2006, publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissi
 15
 
 154.100
+3. 97)
+
+4. 98)
+
+5. 99)
+6.
+7.
 
 Gericht / Staatsanwaltschaft
 
-3. 97) bei Beteiligung von Personen, mit welchen seine Ehefrau, seine Verlobte, sein eingetragener Partner oder die mit ihm in
-faktischer Lebensgemeinschaft Lebende, oder mit deren Ehegatten, Verlobten, eingetragenen Partnern oder mit ihnen in
-faktischer Lebensgemeinschaft Lebenden er nach Ziff. 2 verwandt ist, auch wenn die betreffende Ehe durch Tod oder
-Scheidung oder die eingetragene Partnerschaft aufgelöst ist;
-4. 98) bei Beteiligung seiner (auch der geschiedenen) Ehefrau, seiner Verlobten, seines eingetragenen Partners (auch nach Auflösung der Partnerschaft) oder der mit ihm eine faktische
+bei Beteiligung von Personen, mit welchen seine Ehefrau,
+seine Verlobte, sein eingetragener Partner oder die mit ihm
+in faktischer Lebensgemeinschaft Lebende, oder mit deren
+Ehegatten, Verlobten, eingetragenen Partnern oder mit ihnen in faktischer Lebensgemeinschaft Lebenden er nach Ziff.
+2 verwandt ist, auch wenn die betreffende Ehe durch Tod
+oder Scheidung oder die eingetragene Partnerschaft aufgelöst
+ist;
+bei Beteiligung seiner (auch der geschiedenen) Ehefrau, seiner Verlobten, seines eingetragenen Partners (auch nach
+Auflösung der Partnerschaft) oder der mit ihm eine faktische
 Lebensgemeinschaft führenden Person;
-5.
-bei Beteiligung einer Person, deren Vormund er ist;
-6.
+bei Beteiligung einer Person, deren umfassender Beistand
+oder Vormund er ist;
 bei Beteiligung einer Person, mit welcher er gemeinschaftlich
-ein Geschäft betreibt oder in deren Lohn oder Dienst er steht;
-7.
+ein Geschäft betreibt oder in deren Lohn oder Dienst er
+steht;
 bei Beteiligung einer Korporation, Stiftung oder Anstalt, sofern er Mitglied ihrer Vorsteherschaft ist; ausserdem bei Beteiligung des Staats oder einer Staatsverwaltung, einer Gemeinde oder einer Gemeindeverwaltung, sofern er Mitglied
 der betreffenden Gemeindebehörde oder Verwaltungsbehörde ist.
-2
-… 99)
-3
+
+… 100)
 Bei Beteiligung einer Konkursmasse wird der Austritt der Gläubiger
 derselben in den Fällen der Ziff. 2 und 3 beschränkt auf Verwandte in
 der geraden Linie und auf Geschwister; im Fall von Ziff. 7 findet kein
@@ -1001,29 +1012,29 @@ nicht aber deren Verwandte im Austritt. Das gleiche gilt von den Mitgliedern der
 genannten Genossenschaften.
 5
 Die Parteien sind indessen befugt, im gegenseitigen Einverständnis
-auf den Austritt eines Gerichtspräsidenten, Richters oder Mitarbeiters des Zivilgerichts zu verzichten. 100)
+auf den Austritt eines Gerichtspräsidenten, Richters oder Mitarbeiters des Zivilgerichts zu verzichten. 101)
 6
 Mitglieder des Gerichts dürfen nicht als Anwälte vor dem Gerichte,
 welchem sie angehören, auftreten.
 Ablehnung
-7
-Eine Partei kann einen Gerichtspräsidenten, Richter, Ersatzrichter
-oder Mitarbeiter ablehnen, wenn diese Person mit einem in der Streitsache auftretenden Anwalte in ausschliessendem Grade (Abs. 1 Ziff.
-2, 3 und 4) verwandt ist oder wenn andere Gründe gegen dessen Unbefangenheit vorhanden sind. 101)
+2
+3
 
 § 42 Abs. 1 Ziff. 3 in der Fassung von Abschn. II., 5., des GRB vom 18. 10.
 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
+98)
 § 42 Abs. 1 Ziff. 4 in der Fassung von Abschn. II., 5., des GRB vom 18. 10.
 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01)
 99)
+§ 42 Abs. 1 Ziff. 5 in der Fassung von § 27 Abs. 2 lit. d des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
+214.400; Geschäftsnr. 11.8011).
+100)
 § 42 Abs. 2 aufgehoben durch § 47 des EG StPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 257.100; Geschäftsnr. 09.1110).
-100)
+101)
 § 42 Abs. 5 geändert durch § 44 lit. d des Personalgesetzes vom 17. 11. 1999
 (wirksam seit 1. 7. 2000).
 97)
-
-98)
 
 16
 
@@ -1031,15 +1042,19 @@ Gerichtsorganisationsgesetz
 
 154.100
 
-Die Kammern des Gerichtes als solche können nicht abgelehnt werden.
+Eine Partei kann einen Gerichtspräsidenten, Richter, Ersatzrichter
+oder Mitarbeiter ablehnen, wenn diese Person mit einem in der Streitsache auftretenden Anwalte in ausschliessendem Grade (Abs. 1 Ziff.
+2, 3 und 4) verwandt ist oder wenn andere Gründe gegen dessen Unbefangenheit vorhanden sind. 102)
 8
+Die Kammern des Gerichtes als solche können nicht abgelehnt werden.
+7
 
 § 43.
 Über streitige Austrittsfragen und über Ablehnungen entscheidet, in
 Abwesenheit des Betreffenden, die Gerichtskammer, wobei die Anwesenheit von drei Mitgliedern genügt.
 1
 
-§ 43a. 102)
+§ 43a. 103)
 In Verfahren, auf welche die Schweizerische Zivilprozessordnung
 (Zivilprozessordnung, ZPO) zur Anwendung gelangt, gelten deren
 Bestimmungen über den Ausstand (Art. 47 ff. ZPO).
@@ -1051,7 +1066,7 @@ In Verfahren, auf welche die Schweizerische Strafprozessordnung
 zur Anwendung gelangt, gelten deren Bestimmungen über den Ausstand und die Zuständigkeit zum Entscheid (Art. 56 ff. StPO).
 1
 
-D. Gerichtssitzungen 103)
+D. Gerichtssitzungen 104)
 § 44.
 
 Gerichtssitzungen
@@ -1063,28 +1078,19 @@ nach Bedürfnis angesetzt.
 Die Mitglieder der Gerichte werden zu jeder Sitzung besonders eingeladen. Können sie wegen Krankheit oder sonstiger Verhinderung
 der Sitzung nicht beiwohnen, so haben sie dies der Gerichtskanzlei
 anzuzeigen.
-3
-Die Mitglieder des Gerichts und die Gerichtsbeamten erscheinen zu
-den Sitzungen in dunkler Kleidung. Der stellvertretende Gerichtspräsident hat seinen Platz rechts vom vorsitzenden Gerichtspräsidenten;
-die übrigen Mitglieder folgen links und rechts nach ihrem Dienstalter,
-eventuell nach ihrem Lebensalter.
-4
-... 104)
 1
 
 § 42 Abs. 7 (eingefügt durch GRB vom 22. 4. 1992, gestrichen durch GRB
 vom 8. 1. 1997, wodurch die bisherigen Abs. 8 und 9 zu Abs. 7 und 8 wurden)
 in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11. 1999 (wirksam
 seit 1. 7. 2000, SG 162.100).
-102)
+103)
 § 43a eingefügt durch § 15 Ziff. 2 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-103)
+104)
 Titel D in der Fassung von Abschn. II des GRB vom 26. 6. 1996 (wirksam
 seit 1. 1. 1997).
-104)
-§ 44 Abs. 4 aufgehoben durch GRB vom 17. 1. 1990 (wirksam seit 4. 3. 1990).
-101)
+102)
 
 17
 
@@ -1092,7 +1098,15 @@ seit 1. 1. 1997).
 
 Gericht / Staatsanwaltschaft
 
-§ 45. 105)
+Die Mitglieder des Gerichts und die Gerichtsbeamten erscheinen zu
+den Sitzungen in dunkler Kleidung. Der stellvertretende Gerichtspräsident hat seinen Platz rechts vom vorsitzenden Gerichtspräsidenten;
+die übrigen Mitglieder folgen links und rechts nach ihrem Dienstalter,
+eventuell nach ihrem Lebensalter.
+4
+... 105)
+3
+
+§ 45. 106)
 
 E. Öffentlichkeit und Polizei der Gerichte
 § 46.
@@ -1106,7 +1120,7 @@ Der Gebrauch der französischen Sprache kann ausnahmsweise
 durch den Präsidenten mit Zustimmung der Kammer gestattet werden.
 3
 Das Gericht kann den Ausschluss der Öffentlichkeit im Interesse der
-Sittlichkeit oder aus anderen wichtigen Gründen beschliessen; besondere bundesrechtliche Bestimmungen bleiben vorbehalten. 106)
+Sittlichkeit oder aus anderen wichtigen Gründen beschliessen; besondere bundesrechtliche Bestimmungen bleiben vorbehalten. 107)
 1
 
 § 47.
@@ -1129,23 +1143,16 @@ Gerichtspolizei
 
 Der vorsitzende Gerichtspräsident beziehungsweise der Einzelrichter handhabt in den Sitzungen die Ruhe und Ordnung. Parteien, Anwälten, Zeugen und andern Personen, die sich ungebührlich
 aufführen, kann er das Wort entziehen, oder sie aus dem Gerichtslokal wegweisen, nötigenfalls mit Anwendung von Gewalt.
-2
-Ausserdem können die Kammern des Gerichts gegen solche, welche
-die Ruhe und Ordnung stören, eine Geldbusse bis zu CHF 500 oder
-Gefängnis bis zu fünf Tagen endgültig aussprechen. Die Gerichtspräsidenten können in ihren Sitzungen und Audienzen eine solche Busse
-bis zu CHF 100 oder einen Tag Gefängnis endgültig aussprechen. 107)
 1
 
+§ 44 Abs. 4 aufgehoben durch GRB vom 17. 1. 1990 (wirksam seit 4. 3. 1990).
 § 45 samt Titel aufgehoben durch Abschn. II des GRB vom 26. 6. 1996
 (wirksam seit 1. 1. 1997).
+107)
 § 46 Abs. 3 in der Fassung von § 15 Ziff. 2 des EG ZPO vom 13. 10. 2010
 (wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915) sowie von § 47
 des EG StPO vom 13. 10. 2010 (wirksam seit 1. 1. 2011, SG 257.100; Geschäftsnr. 09.1110).
-107)
-§ 48 Abs. 2: Bussenbeträge erhöht durch GRB vom 21. 4. 1983 (wirksam seit
-5. 6. 1983).
 105)
-
 106)
 
 18
@@ -1154,10 +1161,15 @@ Gerichtsorganisationsgesetz
 
 154.100
 
+Ausserdem können die Kammern des Gerichts gegen solche, welche
+die Ruhe und Ordnung stören, eine Geldbusse bis zu CHF 500 oder
+Gefängnis bis zu fünf Tagen endgültig aussprechen. Die Gerichtspräsidenten können in ihren Sitzungen und Audienzen eine solche Busse
+bis zu CHF 100 oder einen Tag Gefängnis endgültig aussprechen. 108)
+3
 Nicht berufsmässige Parteivertreterinnen oder Parteivertreter können wegen Pflichtverletzung von den Kammern und Ausschüssen des
 Appellationsgerichts und den Kammern und Dreiergerichten des Gerichts für Strafsachen und, wenn die Pflichtverletzung vor einer Präsidentin, einem Präsidenten, einer Statthalterin oder einem Statthalter
 stattgefunden hat, von dem Präsidentenkollegium des betreffenden
-Gerichts mit Verweis oder Geldbusse bis zu CHF 500 bestraft werden. 108)
+Gerichts mit Verweis oder Geldbusse bis zu CHF 500 bestraft werden. 109)
 4
 Wegen böswilliger oder mutwilliger Prozessführung können die
 Kammern und Ausschüsse der vorgenannten Gerichte sowie die
@@ -1165,13 +1177,13 @@ Dreiergerichte des Strafgerichts Parteien und nicht berufsmässige
 Parteivertreterinnen oder Parteivertreter mit Geldbusse bis zu CHF
 500 bestrafen.
 4bis
-In Verfahren, auf welche die ZPO Anwendung findet, gilt betreffend Verfahrensdisziplin und Gerichtspolizei Art. 128 ZPO. 109)
+In Verfahren, auf welche die ZPO Anwendung findet, gilt betreffend Verfahrensdisziplin und Gerichtspolizei Art. 128 ZPO. 110)
 5
 Für die Bestrafung von Anwältinnen und Anwälten wegen Pflichtverletzungen sind das Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000 sowie das Advokaturgesetz
-vom 15. Mai 2002 massgebend. 110)
+vom 15. Mai 2002 massgebend. 111)
 6
 Eingaben von ungebührlichem Inhalt sind an die Partei mit Ansetzung einer Frist zur Umänderung zurückzuweisen.
-3
+2
 
 II. Staatsanwaltschaft
 § 49.
@@ -1192,16 +1204,16 @@ Aufsicht
 Die Staatsanwaltschaft steht unter der Aufsicht des Regierungsrates.
 Sie hat diesem jährlich und überdies, wenn erforderlich, in einzelnen
 Fällen Bericht über ihre Tätigkeit zu erstatten.
-2
-Der Regierungsrat kann ihr die Weisung erteilen, eine Strafverfolgung nach Vorschrift des Gesetzes an die Hand zu nehmen, nicht aber
-die Weisung, sie zu unterlassen.
 1
 
+§ 48 Abs. 2: Bussenbeträge erhöht durch GRB vom 21. 4. 1983 (wirksam seit
+5. 6. 1983).
 § 48 Abs. 3 in der Fassung von § 15 Ziff. 2 des EG ZPO vom 13. 10. 2010
 (wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
+110)
 § 48 Abs. 4bis eingefügt durch § 15 Ziff. 2 des EG ZPO vom 13. 10. 2010
 (wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-110)
+111)
 § 48 Abs. 5 in der Fassung von § 29 des Advokaturgesetzes vom 15. 5. 2002
 (wirksam seit 30. 6. 2002, SG 291.100).
 108)
@@ -1214,29 +1226,32 @@ die Weisung, sie zu unterlassen.
 
 Gericht / Staatsanwaltschaft
 
+Der Regierungsrat kann ihr die Weisung erteilen, eine Strafverfolgung nach Vorschrift des Gesetzes an die Hand zu nehmen, nicht aber
+die Weisung, sie zu unterlassen.
+3
 Der Verkehr zwischen dem Regierungsrate und der Staatsanwaltschaft wird durch das zuständige Departement vermittelt, soweit der
 Regierungsrat nicht für bestimmte Geschäfte etwas anderes anordnet.
 Bei der Beaufsichtigung der Staatsanwaltschaft wirkt die Justizkommission nach einem vom Regierungsrat aufzustellenden Reglemente
-mit. 111)
-3
+mit. 112)
+2
 
 § 51.
 
 Bestand der Staatsanwaltschaft
 
 Die Staatsanwaltschaft wird durch den Ersten Staatsanwalt geleitet;
-ihm sind die Leitenden Staatsanwälte, die Staatsanwälte und das übrige erforderliche Personal unterstellt. 112)
+ihm sind die Leitenden Staatsanwälte, die Staatsanwälte und das übrige erforderliche Personal unterstellt. 113)
 2
 Der Erste Staatsanwalt kann einzelne seiner Aufgaben und Befugnisse an die Leitenden Staatsanwälte delegieren. Das Nähere regelt
 die Amtsordnung.
 3
 Die Zahl der Stellen wird vom Regierungsrat auf den Vorschlag der
-Geschäftsleitung der Staatsanwaltschaft festgesetzt. 113)
+Geschäftsleitung der Staatsanwaltschaft festgesetzt. 114)
 4
-Der Staatsanwaltschaft wird aufgrund der Beschlüsse des Regierungsrates durch das zuständige Departement das erforderliche Detektivpersonal zugeteilt. 114)
+Der Staatsanwaltschaft wird aufgrund der Beschlüsse des Regierungsrates durch das zuständige Departement das erforderliche Detektivpersonal zugeteilt. 115)
 1
 
-§ 52. 115)
+§ 52. 116)
 
 Geschäftsleitung
 
@@ -1251,33 +1266,33 @@ Regierungsrates.
 
 § 53.
 
-Wahl- und Anstellungsbehörde 116)
+Wahl- und Anstellungsbehörde 117)
 
 Der Erste Staatsanwalt, die Leitenden Staatsanwälte und der Jugendanwalt werden nach Ausschreibung der Stelle vom Grossen Rat
-auf eine Amtsdauer von sechs Jahren gewählt. Die Wahl wird vorbereitet durch die Wahlvorbereitungskommission des Grossen Rates. 117)
+auf eine Amtsdauer von sechs Jahren gewählt. Die Wahl wird vorbereitet durch die Wahlvorbereitungskommission des Grossen Rates. 118)
 1
 
 § 50 Abs. 3 erster Satz in der Fassung von Abschn. II.2. des GRB vom 10. 12.
 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 § 51 Abs. 1 in der Fassung von § 37 Ziff. 9 des Lohngesetzes vom 12. 11.
 1970.
-113)
+114)
 § 51 Abs. 3 in der Fassung von § 205 der Strafprozessordnung vom 8. 1. 1997
 (wirksam seit 1. 1. 1998, SG 257.100).
-114)
+115)
 § 51 Abs. 4 in der Fassung von Abschn. II.2. des GRB vom 10. 12. 2008
 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-115)
+116)
 § 52 samt Titel in der Fassung von § 205 der Strafprozessordnung vom 8. 1.
 1997 (wirksam seit 1. 1. 1998, SG 257.100).
-116)
+117)
 § 53 Titel in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11. 1999
 (wirksam seit 1. 7. 2000, SG 162.100).
-117)
+118)
 § 53 Abs. 1 in der Fassung von Abschn. II des GRB vom 14. 5. 2003 (wirksam seit 29. 6. 2003).
-111)
-
 112)
+
+113)
 
 20
 
@@ -1285,23 +1300,23 @@ Gerichtsorganisationsgesetz
 
 154.100
 
-Die übrigen Staatsanwälte, die akademischen Mitarbeiter, die Kriminalkommissäre und die Untersuchungsbeamten werden vom Regierungsrat auf den Vorschlag der Geschäftsleitung der Staatsanwaltschaft angestellt. Es gelten die Bestimmungen des Personalgesetzes. 118)
+Die übrigen Staatsanwälte, die akademischen Mitarbeiter, die Kriminalkommissäre und die Untersuchungsbeamten werden vom Regierungsrat auf den Vorschlag der Geschäftsleitung der Staatsanwaltschaft angestellt. Es gelten die Bestimmungen des Personalgesetzes. 119)
 3
-Die übrigen Stellen werden von der Geschäftsleitung der Staatsanwaltschaft besetzt. Die Beschlüsse der Geschäftsleitung über die Anstellung unterliegen der Genehmigung des zuständigen Departements. 119)
+Die übrigen Stellen werden von der Geschäftsleitung der Staatsanwaltschaft besetzt. Die Beschlüsse der Geschäftsleitung über die Anstellung unterliegen der Genehmigung des zuständigen Departements. 120)
 4
 Für die Einreihung der Stellen und die Einweisung der Mitarbeiter
 in die zutreffende Stufe gelten die einschlägigen Bestimmungen des
-Lohngesetzes. 120)
+Lohngesetzes. 121)
 2
 
-§ 53a. 121)
+§ 53a. 122)
 
 Wiederwahl der vom Grossen Rat gewählten Staatsanwälte
 
 Alle vom Grossen Rat gewählten Staatsanwälte werden gleichzeitig
 auf den Beginn desselben Jahres wiedergewählt wie die vom Regierungsrat gewählten Staatsanwälte. Erreicht ein Staatsanwalt während
 der Amtsdauer die Altersgrenze, so gilt die Wiederwahl ohne gegenteiligen Beschluss nur bis zum Ende des der Erreichung der Altersgrenze nachfolgenden sechsten Monats. Die Wiederwahl wird
-vorbereitet durch die Wahlvorbereitungskommission des Grossen Rates. 122)
+vorbereitet durch die Wahlvorbereitungskommission des Grossen Rates. 123)
 2
 Scheidet ein vom Grossen Rat gewähltes Mitglied der Staatsanwaltschaft aus, so findet die Ersatzwahl für den Rest der Amtsperiode
 statt.
@@ -1314,32 +1329,32 @@ Stellvertretung
 Die Stellvertretung des Ersten Staatsanwalts wird durch die Amtsordnung geregelt.
 2
 Der Regierungsrat kann für besondere Aufgaben oder bei aussergewöhnlich starkem Geschäftsandrang ausserordentliche Staatsanwälte
-oder akademische Mitarbeiter anstellen. 123)
+oder akademische Mitarbeiter anstellen. 124)
 1
 
 § 53 Abs. 2 in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11.
 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 § 53 Abs. 3 in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11.
 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-120)
+121)
 § 53 Abs. 4 in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11.
 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-121)
+122)
 § 53a eingefügt durch GRB vom 5. 1. 1994 (wirksam seit 20. 2. 1994). Ziff. II
 enthält folgende Übergangsbestimmung: Siehe Anhang 2.
-122)
-§ 53a Abs. 1 in der Fassung von Abschn. II des GRB vom 14. 5. 2003 (wirk sam seit 29. 6. 2003).
 123)
+§ 53a Abs. 1 in der Fassung von Abschn. II des GRB vom 14. 5. 2003 (wirk sam seit 29. 6. 2003).
+124)
 § 54 Abs. 2 in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11.
 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-118)
-
 119)
+
+120)
 
 21
 
 154.100
-§ 55. 124)
+§ 55. 125)
 
 Gericht / Staatsanwaltschaft
 
@@ -1354,14 +1369,14 @@ Die Kriminalkommissäre besorgen unter der Leitung eines Staatsanwaltes insbeson
 Schuldigen.
 1
 
-§ 56. 125)
+§ 56. 126)
 Die Amtsordnung für die Staatsanwaltschaft und ein allgemeines
 Reglement für ihre Geschäftserledigung werden auf den Vorschlag
 der Geschäftsleitung der Staatsanwaltschaft durch den Regierungsrat
 erlassen.
 2
 Die Zuteilung der Geschäfte ist Sache des Ersten Staatsanwaltes. Er
-überwacht den Fortgang der Erledigung und kann für die Geschäftsbehandlung Weisungen erteilen sowie Verfügungen der ihm unterstellten Mitarbeiter aufheben oder sich deren Genehmigung vorbehalten. 126)
+überwacht den Fortgang der Erledigung und kann für die Geschäftsbehandlung Weisungen erteilen sowie Verfügungen der ihm unterstellten Mitarbeiter aufheben oder sich deren Genehmigung vorbehalten. 127)
 1
 
 § 55 in der Fassung von § 37 Ziff. 9 des Lohngesetzes vom 12. 11. 1970.
@@ -1370,11 +1385,11 @@ Die Zuteilung der Geschäfte ist Sache des Ersten Staatsanwaltes. Er
 allgemeines Geschäftsreglement) vom 6. 6. 2000 der Staatsanwaltschaft ist
 aufgehoben. Massgebend ist jetzt die Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft vom 22. 11. 2011
 (SG 257.120).
-126)
+127)
 § 56 Abs. 2 in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11.
 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-124)
 125)
+126)
 
 22
 
@@ -1382,63 +1397,63 @@ Gerichtsorganisationsgesetz
 
 154.100
 
-II.bis Das Sozialversicherungsgericht 127)
-§ 56a. 128)
+II.bis Das Sozialversicherungsgericht 128)
+§ 56a. 129)
 
 Entscheidungsgegenstände
 
 Das Sozialversicherungsgericht entscheidet über Streitigkeiten, die
 sich bei der Anwen
 a)
-des Bundesrechts: 129)
+des Bundesrechts: 130)
 1.
-des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 130)
-(Beschwerden gemäss Art. 56 des Bundesgesetzes
-über den Allgemeinen Teil des Sozialversicherungsrechts [ATSG] vom 6. Oktober 2000 131)), 132)
+des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember
+1946 131) (Beschwerden gemäss Art. 56 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts [ATSG] vom 6. Oktober 2000 132)), 133)
 2.
 des Bundesgesetzes über die Invalidenversicherung
-(IVG) vom 19. Juni 1959 133)(Beschwerden gegen Verfügungen gemäss Art. 69 Abs. 1 lit. a IVG), 134)
+(IVG) vom 19. Juni 1959 134)(Beschwerden gegen
+Verfügungen gemäss Art. 69 Abs. 1 lit. a IVG), 135)
 3.
 des Bundesgesetzes über die Ergänzungsleistungen
-zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 19. März 1965 135) (Beschwerden gemäss Art. 56 ATSG 136)), 137)
+zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 19. März 1965 136) (Beschwerden gemäss Art. 56 ATSG 137)), 138)
 4.
 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25.
-Juni 1982 138) (Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Anspruchsberechtigten gemäss Art. 73 BVG, Art. 89 bis Abs. 6 ZGB),
+Juni 1982 139) (Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Anspruchsberechtigten gemäss Art. 73 BVG, Art. 89 bis Abs. 6 ZGB),
 5.
-des Bundesgesetzes über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (FZG) vom 17. Dezember 1993 139) (Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern
+des Bundesgesetzes über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (FZG) vom 17. Dezember 1993 140) (Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern
 und Anspruchsberechtigten gemäss Art. 25 FZG),
 1
 
 Abschn. II.bis eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
 § 56a samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
-129)
+130)
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
 -ziffern.
-130)
-SR 831.10.
 131)
-SR 830.1.
+SR 831.10.
 132)
-§ 56a Abs. 1 lit. a Ziff. 1.: Klammerhinweis redaktionell an das revidierte Sozialversicherungsrecht des Bundes angepasst.
+SR 830.1.
 133)
-SR 831.20.
+§ 56a Abs. 1 lit. a Ziff. 1.: Klammerhinweis redaktionell an das revidierte Sozialversicherungsrecht des Bundes angepasst.
 134)
+SR 831.20.
+135)
 § 56a Abs. 1 lit. a Ziff. 2: Klammerhinweis redaktionell angepasst an das
 IVG in der Fassung gemäss BG vom 16. 12. 2005.
-135)
+136)
 Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Bundesgesetz über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. 10. 2006 (SR 831.30).
-136)
-SR 830.1.
 137)
-§ 56a Abs. 1 lit. a Ziff. 3: Klammerhinweis redaktionell an das Sozialversi cherungsrecht des Bundes angepasst.
+SR 830.1.
 138)
-SR 831.40.
+§ 56a Abs. 1 lit. a Ziff. 3: Klammerhinweis redaktionell an das Sozialversi cherungsrecht des Bundes angepasst.
 139)
+SR 831.40.
+140)
 SR 831.42.
-127)
-
 128)
+
+129)
 
 23
 
@@ -1447,7 +1462,7 @@ SR 831.42.
 Gericht / Staatsanwaltschaft
 
 6.
-7. 143)
+7. 144)
 8.
 9.
 
@@ -1456,65 +1471,65 @@ Gericht / Staatsanwaltschaft
 12.
 
 des Bundesgesetzes über die Militärversicherung
-(MVG) vom 19. Juni 1992 140) (Beschwerden gemäss
-Art. 56 ATSG) 141)), 142)
+(MVG) vom 19. Juni 1992 141) (Beschwerden gemäss
+Art. 56 ATSG) 142)), 143)
 des Bundesgesetzes über die Krankenversicherung
-(KVG) vom 18. März 1994 144) (Beschwerden gemäss
-Art. 56 ATSG 145)), 146)
+(KVG) vom 18. März 1994 145) (Beschwerden gemäss
+Art. 56 ATSG 146)), 147)
 des Bundesgesetzes über die Unfallversicherung
-(UVG) vom 20. März 1981 147) (Beschwerden gemäss
-Art. 56 ATSG 148)), 149)
+(UVG) vom 20. März 1981 148) (Beschwerden gemäss
+Art. 56 ATSG 149)), 150)
 des Bundesgesetzes über den Erwerbsersatz für
-Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952 150) (Beschwerden gemäss Art. 56 ATSG 151)), 152)
-des Bundesgesetzes über die Familienzulagen (Familienzulagengesetz, FamZG) vom 24. März 2006 (Beschwerden gemäss Art. 56 ATSG) 153)
+Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952 151) (Beschwerden gemäss Art. 56 ATSG 152)), 153)
+des Bundesgesetzes über die Familienzulagen (Familienzulagengesetz, FamZG) vom 24. März 2006 (Beschwerden gemäss Art. 56 ATSG) 154)
 des Bundesgesetzes über die Familienzulagen in der
-Landwirtschaft (FLG) vom 20. Juni 1952 154) (Beschwerden gemäss Art. 56 ATSG 155)), 156)
+Landwirtschaft (FLG) vom 20. Juni 1952 155) (Beschwerden gemäss Art. 56 ATSG 156)), 157)
 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
-(AVIG) vom 25. Juni 1982 157) (Beschwerden gemäss
-Art. 56 ATSG 158)), 159)
+(AVIG) vom 25. Juni 1982 158) (Beschwerden gemäss
+Art. 56 ATSG 159)), 160)
 
 SR 833.1.
 SR 830.1.
 § 56a Abs. 1 lit. a Ziff. 6: Klammerhinweis redaktionell an das Sozialversi cherungsrecht des Bundes angepasst.
-143)
+144)
 § 56a Abs. 1 lit. a, Ziff. 7. in der Fassung von Abschn. II des GRB vom 19.
 11. 2003 (wirksam seit 4. 1. 2004).
-144)
-SR 832.10.
 145)
-SR 830.1.
+SR 832.10.
 146)
-§ 56a Abs. 1 lit. a Ziff. 7: Klammerhinweis redaktionell an das Sozialversi cherungsrecht des Bundes angepasst.
+SR 830.1.
 147)
-SR 832.20.
+§ 56a Abs. 1 lit. a Ziff. 7: Klammerhinweis redaktionell an das Sozialversi cherungsrecht des Bundes angepasst.
 148)
-SR 830.1.
+SR 832.20.
 149)
-§ 56a Abs. 1 lit. a Ziff. 8: Klammerhinweis redaktionell an das Sozialversi cherungsrecht des Bundes angepasst.
-150)
-SR 834.1. Titel geändert durch BG vom 3. 10. 2003 (bisher: BG über die Erwerbsersatzordnung für Dienstleistende in Armee und Zivilschutz).
-151)
 SR 830.1.
+150)
+§ 56a Abs. 1 lit. a Ziff. 8: Klammerhinweis redaktionell an das Sozialversi cherungsrecht des Bundes angepasst.
+151)
+SR 834.1. Titel geändert durch BG vom 3. 10. 2003 (bisher: BG über die Erwerbsersatzordnung für Dienstleistende in Armee und Zivilschutz).
 152)
-§ 56a Abs. 1 lit. a Ziff. 9: Klammerhinweis redaktionell an das Sozialversi cherungsrecht des Bundes angepasst.
+SR 830.1.
 153)
+§ 56a Abs. 1 lit. a Ziff. 9: Klammerhinweis redaktionell an das Sozialversi cherungsrecht des Bundes angepasst.
+154)
 § 56a lit. a Ziff. 10 beigefügt durch § 36 Ziff. 2 des Familienzulagengesetzes
 4. 6. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.0324.01).
-154)
-SR 836.1.
 155)
-SR 830.1.
+SR 836.1.
 156)
-§ 56a Abs. 1 lit. a Ziff. 11: Klammerhinweis redaktionell an das Sozialver sicherungsrecht des Bundes angepasst.
-157)
-SR 837.0.
-158)
 SR 830.1.
+157)
+§ 56a Abs. 1 lit. a Ziff. 11: Klammerhinweis redaktionell an das Sozialver sicherungsrecht des Bundes angepasst.
+158)
+SR 837.0.
 159)
+SR 830.1.
+160)
 § 56a Abs. 1 lit. a Ziff. 12: Klammerhinweis redaktionell an das Sozialver sicherungsrecht des Bundes angepasst.
-140)
 141)
 142)
+143)
 
 24
 
@@ -1527,63 +1542,56 @@ Gerichtsorganisationsgesetz
 b)
 
 des Bundesgesetzes betreffend die Aufsicht über die
-privaten Versicherungseinrichtungen (VAG) vom 23.
-Juni 1978 160) (Streitigkeiten aus Zusatzversicherungen
-zur sozialen Krankenversicherung gemäss Art. 47 Abs.
-2 und 3 VAG),
+privaten Versicherungseinrichtungen (VAG) vom
+23. Juni 1978 161) (Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung gemäss
+Art. 47 Abs. 2 und 3 VAG),
 14.
-Art. 7 ZPO (Zusatzversicherungen zur sozialen Krankenversicherung 161)) und
+Art. 7 ZPO (Zusatzversicherungen zur sozialen
+Krankenversicherung 162)) und
 des kantonalen Rechts:
-1.
+1. 163)
 des Gesetzes betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
-bei Unfall und Krankheit vom 29. April 1992 162) (Beschwerden gegen Entscheide gemäss § 16 des Gesetzes),
+bei Unfall und Krankheit vom 29. April 1992 164) (Beschwerden gegen Entscheide gemäss § 15 des Gesetzes),
 2.
 das Gesetz betreffend die Pensionskasse Basel-Stadt
-(Pensionskassengesetz) vom 28. Juni 2007 163) (Klagen
-gemäss § 54 Abs. 2 Pensionskassengesetz), 164)
+(Pensionskassengesetz) vom 28. Juni 2007 165) (Klagen gemäss § 54 Abs. 2 Pensionskassengesetz), 166)
 3.
-des Gesetzes über die Auflösung der kantonalen Alters- und Hinterlassenenversicherung im Kanton Basel-Stadt von 1930 (Auflösungsgesetz KAHV) vom 9.
-Mai 2007, 165)
-4. 166) des Gesetzes über die Einführung des Bundesgesetzes
-über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherungsowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11.
-November 1987 167)(Beschwerden gegen Einspracheentscheide gemäss § 24a EG/ELG), 168)
-5. 169) des Gesetzes über die Krankenversicherung im
-Kanton Basel-Stadt (GKV) vom 15. November
-1989 170) (Streitigkeiten gemäss § 54 Abs. 1, insoweit es
-sich um Streitigkeiten betreffend die Ausrichtung oder
-Bemessung von Prämienbeiträgengemäss §§ 17–22
-handelt),
+des Gesetzes über die Auflösung der kantonalen Alters- und Hinterlassenenversicherung im Kanton Basel-Stadt von 1930 (Auflösungsgesetz KAHV) vom
+9. Mai 2007, 167)
+4. 168)
+des Gesetzes über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherungsowie über
+die Ausrichtung von kantonalen Beihilfen
+(EG/ELG) vom 11. November 1987 169)(Beschwerden
+gegen Einspracheentscheide gemäss § 24a
+EG/ELG), 170)
 
 Dieses BG ist aufgehoben. Massgebend ist jetzt das BG betreffend die Aufsicht über Versicherungsunternehmen (Versicherungsaufsichtsgesetz, VAG)
 vom 17. 12. 2004, und zwar bezüglich Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung Art. 85 Abs. 2 und 3 VAG (SR
 961.01).
-161)
+162)
 § 56a Abs. 1 lit. a Ziff. 14 (vormals Ziff. 12) beigefügt durch § 15 Ziff. 2 des
 EG ZPO vom 13. 10. 2010 (wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr.
 09.0915).
-162)
-SG 165.100.
 163)
-SG 166.100.
+§ 56a lit. b Ziff. 1 in der Fassung von Ziff. II des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Geschäftsnr. 11.0667).
 164)
+SG 165.100.
+165)
+SG 166.100.
+166)
 § 56a Abs. 1 lit. b Ziff. 2: Gesetzestitel und Klammerhinweis redaktionell ans
 neue Pensionskassengesetz angepasst.
-165)
+167)
 SG 832.150.
-166)
+168)
 § 56 Abs. 1lit. b. Ziff. 4 in der Fassung von § 30 Ziff. 2 des Auflösungsgesetzes KAHV vom 9. 5. 2007 (wirksam seit 10. 7. 2007, SG 832.150; Ratschlag
 Nr. 05.1927.02, Kommissionsbericht Nr. 05.1927.03).
-167)
+169)
 SG 832.700.
-168)
+170)
 § 56a Abs. 1 lit. b Ziff. 4: Klammerhinweis redaktionell angepasst an das
 EG/ELG in der Fassung des GRB vom 22. 1. 2003.
-169)
-§ 56a Abs. 1 lit. b Ziff. 5 , in der Fassung von Abschn. II des GRB vom 19.
-11. 2003 (wirksam seit 4. 1. 2004).
-170)
-SG 834.400.
-160)
+161)
 
 25
 
@@ -1591,13 +1599,21 @@ SG 834.400.
 
 Gericht / Staatsanwaltschaft
 
-6. 171)
+5. 171)
 
+6. 173)
+
+des Gesetzes über die Krankenversicherung im
+Kanton Basel-Stadt (GKV) vom 15. November
+1989 172) (Streitigkeiten gemäss § 54 Abs. 1, insoweit
+es sich um Streitigkeiten betreffend die Ausrichtung
+oder Bemessung von Prämienbeiträgengemäss §§
+17–22 handelt),
 des Einführungsgesetzes zum Bundesgesetz über die
 Familienzulagen (EG FamZG) vom 4. Juni 2008
 
 ergeben.
-§ 56b. 172)
+§ 56b. 174)
 
 Zusammensetzung des Gerichts
 
@@ -1610,7 +1626,7 @@ Die Gerichtspräsidentinnen und Gerichtspräsidenten und die 8
 Richterinnen oder Richter bilden das Gesamtgericht.
 1
 
-§ 56c. 173)
+§ 56c. 175)
 
 Gerichtspräsidentinnen und Gerichtspräsidenten
 
@@ -1623,7 +1639,7 @@ Auf Antrag der Gerichtspräsidentinnen und Gerichtspräsidenten
 kann der Grosse Rat das Gesamtpensum auf 300 Stellenprozente erhöhen; dabei ist eine vierte Gerichtspräsidiumsstelle einzurichten.
 1
 
-§ 56d. 174)
+§ 56d. 176)
 
 Ersatzrichterinnen und Ersatzrichter
 
@@ -1632,7 +1648,27 @@ Ersatzrichter kann auf Antrag des Appellationsgerichts dauernd oder
 vorübergehend vermehrt werden.
 1
 
-§ 56e. 175)
+§ 56a Abs. 1 lit. b Ziff. 5 , in der Fassung von Abschn. II des GRB vom 19.
+11. 2003 (wirksam seit 4. 1. 2004).
+172)
+SG 834.400.
+173)
+§ 56a Abs. 1 lit. b Ziff. 6 beigefügt durch § 36 Ziff. 2 des Familienzulagengesetzes vom 4. 6. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.0324.01).
+174)
+§ 56b samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
+175)
+§ 56c samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
+176)
+§ 56d samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
+171)
+
+26
+
+Gerichtsorganisationsgesetz
+
+§ 56e. 177)
+
+154.100
 
 Wählbarkeit, Wahlart und Amtsdauer
 
@@ -1640,24 +1676,7 @@ Für die Wählbarkeit, Wahlart und Amtsdauer der Gerichtspräsidentinnen und Ger
 und 2, §§ 6 und 7 dieses Gesetzes.
 1
 
-§ 56a Abs. 1 lit. b Ziff. 6 beigefügt durch § 36 Ziff. 2 des Familienzulagengesetzes vom 4. 6. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.0324.01).
-172)
-§ 56b samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
-173)
-§ 56c samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
-174)
-§ 56d samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
-175)
-§ 56e samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
-171)
-
-26
-
-Gerichtsorganisationsgesetz
-
-§ 56f. 176)
-
-154.100
+§ 56f. 178)
 
 Reglement des Sozialversicherungsgerichts
 
@@ -1667,14 +1686,14 @@ den Geschäftsgang des Gerichts sowie die Aufgaben der Gerichtsschreiberinnen un
 Dieses Reglement unterliegt der Genehmigung des Appellationsgerichts.
 1
 
-§ 56g. 177)
+§ 56g. 179)
 
 Aufsicht des Appellationsgerichts
 
 Das Sozialversicherungsgericht untersteht der Aufsicht des Appellationsgerichts gemäss § 71 Abs. 1 Ziff. 4 und Abs. 2 dieses Gesetzes.
 1
 
-§ 56h. 178)
+§ 56h. 180)
 
 Besetzung des Sozialversicherungsgerichts
 
@@ -1687,7 +1706,7 @@ Einfache Fälle entscheidet eine Gerichtspräsidentin oder ein Gerichtspräsiden
 In schwierigen Fällen kann die Instruktionsrichterin oder der Instruktionsrichter anordnen, dass das Gericht um zwei weitere Richterinnen oder Richter erweitert wird.
 1
 
-§ 56i. 179)
+§ 56i. 181)
 
 Spruchzahl
 
@@ -1696,30 +1715,29 @@ Das Sozialversicherungsgericht als Gesamtgericht ist bei Anwesenheit von wenigst
 Die vorsitzende Gerichtspräsidentin oder der vorsitzende Gerichtspräsident hat Stimmrecht und gibt bei Stimmengleichheit den Ausschlag.
 1
 
-§ 56k. 180)
+§ 56e samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
+178)
+§ 56f samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
+179)
+§ 56g samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
+180)
+§ 56h samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
+181)
+§ 56i samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
+177)
+
+27
+
+154.100
+§ 56k. 182)
 1
+
+Gericht / Staatsanwaltschaft
 
 Sinngemässe Anwendung weiterer Bestimmungen dieses
 Gesetzes
 
 Die §§ 17, 19–26, 42–48 sind sinngemäss anwendbar.
-
-§ 56f samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
-177)
-§ 56g samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
-178)
-§ 56h samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
-179)
-§ 56i samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
-180)
-§ 56k samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
-176)
-
-27
-
-154.100
-
-Gericht / Staatsanwaltschaft
 
 III. Das Appellationsgericht
 § 57.
@@ -1728,14 +1746,14 @@ Bestand des Appellationsgerichtes
 
 Das Appellationsgericht besteht aus vier Präsidentinnen bzw. Präsidenten mit einem vollen Pensum, einer Präsidentin bzw. einem Präsidenten mit 70 Prozent eines vollen Pensums, zwei Präsidentinnen
 bzw. Präsidenten mit einem halben Pensum und sechs Richterinnen
-bzw. Richtern. 181)
+bzw. Richtern. 183)
 1bis
 Eine Präsidentin bzw. ein Präsident mit einem Teilpensum darf
 einen Teil des Pensums einer Präsidentin bzw. eines Präsidenten mit
 einem vollen Pensum mit deren bzw. dessen Einverständnis und mit
-Zustimmung der Präsidentenkonferenz für eine Amtsdauer übernehmen. 182)
+Zustimmung der Präsidentenkonferenz für eine Amtsdauer übernehmen. 184)
 2
-Der Grosse Rat kann die Wahl eines Statthalters für das Appellationsgericht anordnen. Er bestimmt dessen Amtsdauer. 183)
+Der Grosse Rat kann die Wahl eines Statthalters für das Appellationsgericht anordnen. Er bestimmt dessen Amtsdauer. 185)
 1
 
 § 58.
@@ -1759,31 +1777,23 @@ wählbar ist.
 2
 Zur Wählbarkeit als Präsident und als Statthalter ist ausserdem eines
 der folgenden Requisiten erforderlich: Lizentiat der Rechte oder
-Master of Law; Juristischer Doktorgrad; Ablegung der baselstädtischen Notariatsprüfung oder eines kantonalen Anwaltsexamens; Betätigung als Mitglied des Bundesgerichts. 184)
-3
-Die Richter müssen entweder eines dieser Erfordernisse besitzen
-oder bei einer schweizerischen richterlichen Behörde wenigstens drei
-Jahre lang eine Stelle als Richter oder Gerichtsschreiber versehen haben.
-4
-Wer eine Anstellung bei der eidgenössischen oder der kantonalen
-Verwaltung hat, kann nicht gleichzeitig Mitglied des Appellationsgerichts sein. 185)
+Master of Law; Juristischer Doktorgrad; Ablegung der baselstädtischen Notariatsprüfung oder eines kantonalen Anwaltsexamens; Betätigung als Mitglied des Bundesgerichts. 186)
 1
 
+§ 56k samt Titel eingefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
+183)
 § 57 Abs. 1 in der Fassung des GRB vom 16. 12. 2010 (wirksam seit 3. 2.
 2011; Geschäftsnr. 10.0850).
-182)
+184)
 § 57 Abs. 1bis eingefügt durch GRB vom 16. 12. 2010 (wirksam seit 3. 2.
 2011; Geschäftsnr. 10.0850).
-183)
+185)
 § 57 Abs. 2: Die Wahl eines Statthalters wurde erstmals durch GRB vom 11.
 4. 1946 angeordnet und seither immer wieder für jeweils sechs Jahre erneu ert.
-184)
+186)
 § 59: Abs. 2 in der Fassung des GRB vom 17. 10. 2007 (wirksam seit 3. 2.
 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
-185)
-§ 59 Abs. 4 in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11.
-1999 (wirksam seit 1. 7. 2000, SG 162.100).
-181)
+182)
 
 28
 
@@ -1791,18 +1801,25 @@ Gerichtsorganisationsgesetz
 
 154.100
 
+Die Richter müssen entweder eines dieser Erfordernisse besitzen
+oder bei einer schweizerischen richterlichen Behörde wenigstens drei
+Jahre lang eine Stelle als Richter oder Gerichtsschreiber versehen haben.
+4
+Wer eine Anstellung bei der eidgenössischen oder der kantonalen
+Verwaltung hat, kann nicht gleichzeitig Mitglied des Appellationsgerichts sein. 187)
+5
 Die ordentlichen und die ausserordentlichen Professoren der Juristischen Fakultät der Universität Basel können zu Richtern gewählt
 werden, auch wenn sie eine Besoldung beziehen und nicht Schweizer
 Bürger sind.
-5
+3
 
 § 60.
 
 Ersatzrichter
 
-Der Grosse Rat wählt auf die Dauer von sechs 186) Jahren aus den
+Der Grosse Rat wählt auf die Dauer von sechs 188) Jahren aus den
 nach § 7 Wählbaren vier Ersatzrichter. Ihre Zahl kann auf Antrag des
-Appellationsgerichts dauernd oder vorübergehend vermehrt werden. 187)
+Appellationsgerichts dauernd oder vorübergehend vermehrt werden. 189)
 2
 Die ordentlichen und die ausserordentlichen Professoren der Juristischen Fakultät der Universität Basel können zu Ersatzrichtern
 gewählt werden, auch wenn sie nicht Schweizer Bürger sind.
@@ -1829,16 +1846,13 @@ Appellationsgerichtspräsidenten den Vorsitzenden des Gesamtgerichtes sowie dess
 2
 Der Statthalter hat die Präsidenten für den Fall ihrer Verhinderung
 oder grosser Geschäftslast zu vertreten.
-3
-Die Funktionen der Gerichtspräsidenten und des Statthalters können für den Fall ihrer Verhinderung oder grosser Geschäftslast durch
-Beschluss des Appellationsgerichts ausnahmsweise und vorübergehend einem Präsidenten der Gerichte erster Instanz oder einem Richter oder Ersatzrichter des Appellationsgerichts übertragen werden.
-Zur Inanspruchnahme eines Präsidenten der Gerichte erster Instanz
-bedarf es der Zustimmung des Angegangenen.
 1
 
+§ 59 Abs. 4 in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11.
+1999 (wirksam seit 1. 7. 2000, SG 162.100).
 § 60 Abs. 1: Das Wort «sechs» gemäss GRB vom 14. 1. 1988 (wirksam seit
 28. 2. 1988).
-187)
+189)
 § 60 Abs. 1: Durch GRB vom 6. 12. 2000 (wirksam seit 10. 12. 2000) wurde
 die Zahl der Ersatzrichter des Appellationsgerichts von acht auf neun erhöht. Diese Erhöhung wurde mit GRB vom 18. 10. 2006 um eine weitere
 Amtszeit (1. 1. 2007 – 31. 12. 2012) verlängert. Durch GRB vom 29. 6. 2011
@@ -1846,25 +1860,34 @@ wurde die Zahl für die Zeit vom 1. 7. 2011 bis 30. 6. 2012 von neun auf zehn
 erhöht. Diese Erhöhung wurde mit GRB vom 9. 5. 2012 für die Zeit vom 1.
 7. 2012 bis 30. 6. 2012 verlängert. Diese Erhöhung wurde mit GRB vom 27.
 6. 2012 bis zum 30. 6. 2013 verlängert.
-186)
+187)
+
+188)
 
 29
 
 154.100
-§ 63.
 
 Gericht / Staatsanwaltschaft
 
-Kammern, Ausschüsse und Einzelrichter 188)
+Die Funktionen der Gerichtspräsidenten und des Statthalters können für den Fall ihrer Verhinderung oder grosser Geschäftslast durch
+Beschluss des Appellationsgerichts ausnahmsweise und vorübergehend einem Präsidenten der Gerichte erster Instanz oder einem Richter oder Ersatzrichter des Appellationsgerichts übertragen werden.
+Zur Inanspruchnahme eines Präsidenten der Gerichte erster Instanz
+bedarf es der Zustimmung des Angegangenen.
+3
+
+§ 63.
+
+Kammern, Ausschüsse und Einzelrichter 190)
 
 Das Appellationsgericht zerfällt in Kammern, in Ausschüsse und in
 Einzelrichter. Ihre Zahl und die Verteilung der Geschäfte unter ihnen
 bestimmt ein Reglement, das vom Appellationsgericht zu erlassen
-und zu veröffentlichen ist. 189)
+und zu veröffentlichen ist. 191)
 2
 Jede Kammer besteht aus fünf Mitgliedern, worunter in der Regel
 zwei Gerichtspräsidenten; jeder Ausschuss besteht aus drei Mitgliedern, worunter wenigstens ein Gerichtspräsident. Der Statthalter des
-Appellationsgerichts ist einem Gerichtspräsidenten gleichgestellt. 190)
+Appellationsgerichts ist einem Gerichtspräsidenten gleichgestellt. 192)
 3
 Die Zuteilung in die Kammern und in die Ausschüsse erfolgt durch
 das Gesamtgericht. Dasselbe bezeichnet für jede Kammer und für jeden Ausschuss auf drei Jahre aus den Präsidenten einen Vorsitzenden
@@ -1872,10 +1895,10 @@ und einen Stellvertreter desselben.
 3bis
 Die besondere zivilrechtliche Abteilung des Appellationsgerichts
 setzt sich aus den Präsidentinnen und Präsidenten, der Statthalterin
-oder dem Statthalter und den Richterinnen und Richtern des Appellationsgerichts zusammen. 191)
+oder dem Statthalter und den Richterinnen und Richtern des Appellationsgerichts zusammen. 193)
 4
 Einzelrichter ist ein Mitglied des Appellationsgerichts (Präsident,
-Statthalter, Richter) oder ein Ersatzrichter. 192)
+Statthalter, Richter) oder ein Ersatzrichter. 194)
 1
 
 § 64.
@@ -1886,14 +1909,38 @@ Das Appellationsgericht ist in den Plenarsitzungen beschlussfähig
 bei Anwesenheit von sechs Mitgliedern.
 2
 In Strafsachen sind die Kammern bei Anwesenheit von fünf Mitgliedern beschlussfähig; in anderen Sachen bei Anwesenheit von vier
-Mitgliedern; in Zivilsachen können sie auch in minderer Zahl ein Urteil sprechen, wenn die Parteien es bestimmt verlangen. 193)
+Mitgliedern; in Zivilsachen können sie auch in minderer Zahl ein Urteil sprechen, wenn die Parteien es bestimmt verlangen. 195)
 3
 Zur Beschlussfähigkeit der Ausschüsse ist die Anwesenheit aller drei
 Mitglieder erforderlich.
-4
+1
+
+§ 63 Titel in der Fassung des GRB vom 22. 4. 1992 (Änderung der Strafprozessordnung) (wirksam seit 7. 6. 1992).
+§ 63 Abs. 1 in der Fassung des GRB vom 22. 4. 1992 (Änderung der Straf prozessordnung) (wirksam seit 7. 6. 1992).
+192)
+§ 63 Abs. 2 in der Fassung von § 205 der Strafprozessordnung vom 8. 1. 1997
+(wirksam seit 1. 1. 1998, SG 257.100).
+193)
+§ 63 Abs. 3bis eingefügt durch § 15 Ziff. 2 des EG ZPO vom 13. 10. 2010
+(wirksam seit 1. 1. 2011, SG; Geschäftsnr. 09.0915).
+194)
+§ 63 Abs. 4 in der Fassung des GRB vom 22. 4. 1992 (Änderung der Straf prozessordnung) (wirksam seit 7. 6. 1992).
+195)
+§ 64 Abs. 2 in der Fassung von § 47 des EG StPO vom 13. 10. 2010 (wirksam
+seit 1. 1. 2011, SG 257.100; Geschäftsnr. 09.1110).
+190)
+
+191)
+
+30
+
+Gerichtsorganisationsgesetz
+
+154.100
+
 Der Vorsitzende hat Stimmrecht und gibt bei Stimmengleichheit den
 Ausschlag.
-1
+4
 
 § 65.
 
@@ -1902,31 +1949,7 @@ Stellvertretung
 An die Stelle der am Erscheinen in den Sitzungen der Kammern und
 der Ausschüsse verhinderten Mitglieder treten in erster Linie die andern Mitglieder, und zwar in den Ausschüssen vorab der ihnen nicht
 angehörige Präsident, in zweiter Linie die Ersatzrichter.
-1
-
-§ 63 Titel in der Fassung des GRB vom 22. 4. 1992 (Änderung der Strafprozessordnung) (wirksam seit 7. 6. 1992).
-§ 63 Abs. 1 in der Fassung des GRB vom 22. 4. 1992 (Änderung der Straf prozessordnung) (wirksam seit 7. 6. 1992).
-190)
-§ 63 Abs. 2 in der Fassung von § 205 der Strafprozessordnung vom 8. 1. 1997
-(wirksam seit 1. 1. 1998, SG 257.100).
-191)
-§ 63 Abs. 3bis eingefügt durch § 15 Ziff. 2 des EG ZPO vom 13. 10. 2010
-(wirksam seit 1. 1. 2011, SG; Geschäftsnr. 09.0915).
-192)
-§ 63 Abs. 4 in der Fassung des GRB vom 22. 4. 1992 (Änderung der Straf prozessordnung) (wirksam seit 7. 6. 1992).
-193)
-§ 64 Abs. 2 in der Fassung von § 47 des EG StPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 257.100; Geschäftsnr. 09.1110).
-188)
-
-189)
-
-30
-
-Gerichtsorganisationsgesetz
-
-154.100
-
+2
 Die Stellvertreter der Vorsitzenden der Kammern und der Ausschüsse vertritt nötigenfalls derjenige Präsident, der nicht den regelmässigen Vorsitz oder dessen Vertretung führt.
 3
 Im Bedürfnisfalle bezeichnet der Vorsitzende des Gesamtgerichts
@@ -1934,7 +1957,7 @@ vorübergehend einen Richter oder einen Ersatzrichter als Stellvertreter.
 4
 Zu den Plenarsitzungen werden Ersatzrichter nur zur Ergänzung der
 Beschlussfähigkeit zugezogen.
-2
+1
 
 § 66.
 
@@ -1953,24 +1976,19 @@ die Akten dem Vorsitzenden des Gesamtgerichtes zur weiteren Verfügung auszuhän
 Kanzlei des Appellationsgerichts
 
 Die Appellationsgerichtskanzlei besteht aus dem 1. Appellationsgerichtsschreiber, den notwendigen weiteren Gerichtsschreibern
-und dem erforderlichen Personal. Im Bedürfnisfall kann das Appellationsgericht eine ausserordentliche Vertretung oder Aushilfe für einzelne Mitarbeiter anordnen. 194)
+und dem erforderlichen Personal. Im Bedürfnisfall kann das Appellationsgericht eine ausserordentliche Vertretung oder Aushilfe für einzelne Mitarbeiter anordnen. 196)
 2
 Den Gerichtsschreibern liegt namentlich ob: die Führung der Protokolle des Appellationsgerichts, das Abmehren in den Gerichtssitzungen, die Abfassung von Urteilen und Beschlüssen, das Entwerfen der
-notwendigen Berichte und Schreiben, die Ausführung der vom Gerichte, vom Vorsitzenden des Gesamtgerichts und von den Vorsitzenden der Kammern und Ausschüsse erteilten Aufträge, die Registrierung und Verwahrung der Akten, Protokolle und Schriften. 195)
-1
-
-§ 68.
-Die Verteilung der Geschäfte und die Amtsordnung des Personals
-der Appellationsgerichtskanzlei wird durch ein vom Gericht zu erlassendes Reglement bestimmt.
+notwendigen Berichte und Schreiben, die Ausführung der vom Gerichte, vom Vorsitzenden des Gesamtgerichts und von den Vorsitzenden der Kammern und Ausschüsse erteilten Aufträge, die Registrierung und Verwahrung der Akten, Protokolle und Schriften. 197)
 1
 
 § 67 Abs. 1 in der Fassung von § 37 Ziff. 9 des Lohngesetzes vom 12. 11.
 1970; erneut geändert durch § 44 lit. d des Personalgesetzes vom 17. 11. 1999
 (wirksam seit 1. 7. 2000, SG 162.100).
-195)
+197)
 § 67 Abs. 2 Eingangssatz in der Fassung von § 37 Ziff. 9 des Lohngesetzes
 vom 12. 11. 1970.
-194)
+196)
 
 31
 
@@ -1978,9 +1996,13 @@ vom 12. 11. 1970.
 
 Gericht / Staatsanwaltschaft
 
-Den Plenarsitzungen des Gerichts sowie den Sitzungen der Kammern und der Ausschüsse wohnt ein Gerichtsschreiber mit beratender
-Stimme bei. 196)
+§ 68.
+Die Verteilung der Geschäfte und die Amtsordnung des Personals
+der Appellationsgerichtskanzlei wird durch ein vom Gericht zu erlassendes Reglement bestimmt.
 2
+Den Plenarsitzungen des Gerichts sowie den Sitzungen der Kammern und der Ausschüsse wohnt ein Gerichtsschreiber mit beratender
+Stimme bei. 198)
+1
 
 § 69.
 
@@ -1989,7 +2011,7 @@ Appellationsgerichtsweibel
 Die Bedienung des Appellationsgerichts versehen die Appellationsgerichtsweibel. Ihre Zahl wird durch Gerichtsbeschluss festgestellt.
 1
 
-§ 70. 197)
+§ 70. 199)
 
 Anstellung der Mitarbeiter
 
@@ -2008,7 +2030,7 @@ Es trifft die ihm durch das Gesetz übertragenen Wahlen.
 Es erlässt die ihm gesetzlich zugewiesenen Reglemente.
 3.
 Es regelt seine innern Angelegenheiten.
-4. 198) Es beaufsichtigt die untern Gerichtsstellen und das Sozialversicherungsgericht. Als Organ der laufenden Aufsicht kann es
+4. 200) Es beaufsichtigt die untern Gerichtsstellen und das Sozialversicherungsgericht. Als Organ der laufenden Aufsicht kann es
 einen oder mehrere Ausschüsse bezeichnen. Diese Aufsicht
 erfolgt unbeschadet der Unabhängigkeit der Urteilssprüche
 nötigenfalls durch Beschlüsse und Weisungen.
@@ -2017,88 +2039,75 @@ Das Appellationsgericht ordnet periodische Visitationen der Kanzleien der ihm un
 Rate jährlich Bericht über seine Tätigkeit und diejenige der ihm unterstellten Behörden.
 1
 
-§ 72.
-1
-
-Kompetenz der Kammern
-
-Das Appellationsgericht urteilt in Kammern:
-1. 199) als Berufungsgericht über Urteile des Strafgerichts, gegen die
-die Berufung gemäss Art. 398 Abs. 1 StPO zulässig ist. Vorbehalten bleiben die durch einen Ausschuss zu erledigenden Fälle sowie die Zuständigkeit der Kammern gemäss dem Gesetz
-über die Einführung der Schweizerischen Zivilprozessordnung
-(EG ZPO);
-
 § 68 Abs. 2 in der Fassung von § 37 Ziff. 9 des Lohngesetzes vom 12. 11.
 1970.
-197)
 § 70 samt Titel in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11.
 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-198)
+200)
 § 71 Abs. 1 Ziff. 4 in der Fassung von Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
+198)
+
 199)
-§ 72 Ziff. 1 in der Fassung von § 15 Ziff. 2 des EG ZPO vom 13. 10. 2010
-(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915) sowie von § 47
-des EG StPO vom 13. 10. 2010 (wirksam seit 1. 1. 2011, SG 257.100; Geschäftsnr. 09.1110).
-196)
 
 32
 
 Gerichtsorganisationsgesetz
 
+§ 72.
+1
+
 154.100
 
-1.bis 200) als Berufungsgericht über Revisionsgesuche betreffend Urteile einer Kammer des Strafgerichts oder des Appellationsgerichts (Art. 410ff. StPO); vorbehalten bleibt die durch einen
-Ausschuss vorzunehmende Vorprüfung gemäss Art. 412
-StPO;
-2. 201) als Verfassungsgericht über die Zulässigkeit von Volksinitiativen;
-3. 202) als Verwaltungsgericht in den ihm durch die Gesetzgebung
+Kompetenz der Kammern
+
+Das Appellationsgericht urteilt in Kammern:
+1. 201) als Berufungsgericht über Urteile des Strafgerichts, gegen die
+die Berufung gemäss Art. 398 Abs. 1 StPO zulässig ist. Vorbehalten bleiben die durch einen Ausschuss zu erledigenden
+Fälle sowie die Zuständigkeit der Kammern gemäss dem Gesetz über die Einführung der Schweizerischen Zivilprozessordnung (EG ZPO);
+1.bis 202) als Berufungsgericht über Revisionsgesuche betreffend Urteile einer Kammer des Strafgerichts oder des Appellationsgerichts (Art. 410ff. StPO); vorbehalten bleibt die durch
+einen Ausschuss vorzunehmende Vorprüfung gemäss Art.
+412 StPO;
+2. 203) als Verfassungsgericht über die Zulässigkeit von Volksinitiativen;
+3. 204) als Verwaltungsgericht in den ihm durch die Gesetzgebung
 zugewiesenen Verwaltungsrekursen;
-4. 203) als Beschwerdeinstanz in den ihm durch die Gesetzgebung zugewiesenen Beschwerden. Vorbehalten bleiben die durch
+4. 205) als Beschwerdeinstanz in den ihm durch die Gesetzgebung
+zugewiesenen Beschwerden. Vorbehalten bleiben die durch
 einen Ausschuss oder einen Einzelrichter des Appellationsgerichts zu erledigenden Fälle;
-5. 204) als einzige kantonale Gerichtsinstanz in den ihm durch Gesetz
-übertragenen Fällen.
+5. 206) als einzige kantonale Gerichtsinstanz in den ihm durch Gesetz übertragenen Fällen.
+
 § 73.
 
 Kompetenz der Ausschüsse
 
 Das Appellationsgericht urteilt in Ausschüssen in folgenden Streitsachen, soweit sie nach den einschlägigen Gesetzen vor das Appellationsgericht gebracht werden können:
-1. 205) Berufungen gegen Urteile der Dreiergerichte für Strafsachen
+1. 207) Berufungen gegen Urteile der Dreiergerichte für Strafsachen
 und des Einzelgerichts in Strafsachen;
-1.bis 206) Vorprüfung der Revisionsgesuche betreffend Urteile einer
+1.bis 208) Vorprüfung der Revisionsgesuche betreffend Urteile einer
 Kammer des Strafgerichts oder des Appellationsgerichts gemäss Art. 412 Abs. 1 StPO;
-1.ter 207) Revisionsgesuche betreffend Urteile eines Ausschusses beziehungsweise eines Dreiergerichts oder eines Einzelgerichts des
-Strafgerichts oder des Appellationsgerichts;
-2. 208) In Verfahren gemäss der ZPO richtet sich die Zuständigkeit
-der Ausschüsse nach dem Gesetz über die Einführung der
-Schweizerischen Zivilprozessordnung (EG ZPO);
 1
 
+§ 72 Ziff. 1 in der Fassung von § 15 Ziff. 2 des EG ZPO vom 13. 10. 2010
+(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915) sowie von § 47
+des EG StPO vom 13. 10. 2010 (wirksam seit 1. 1. 2011, SG 257.100; Geschäftsnr. 09.1110).
+202)
 § 72 Ziff. 1bis eingefügt durch § 47 des EG StPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 257.100; Geschäftsnr. 09.1110).
-201)
-§ 72 Ziff. 2 in der Fassung von § 40 des G betreffend Initiative und Referendum vom 16. 1. 1991 (wirksam seit 21. 7. 1991).
-202)
-§ 72 Ziff. 3 in der Fassung von § 40 des G betreffend Initiative und Referendum vom 16. 1. 1991 (wirksam seit 21. 7. 1991).
 203)
+§ 72 Ziff. 2 in der Fassung von § 40 des G betreffend Initiative und Referendum vom 16. 1. 1991 (wirksam seit 21. 7. 1991).
+204)
+§ 72 Ziff. 3 in der Fassung von § 40 des G betreffend Initiative und Referendum vom 16. 1. 1991 (wirksam seit 21. 7. 1991).
+205)
 § 72 Ziff. 4 in der Fassung von § 205 der Strafprozessordnung vom 8. 1. 1997
 (wirksam seit 1. 1. 1998).
-204)
+206)
 § 72 Ziff. 5 in der Fassung von § 40 des G betreffend Initiative und Referendum vom 16. 1. 1991 (wirksam seit 21. 7. 1991).
-205)
+207)
 § 73 Ziff. 1 in der Fassung von § 47 des EG StPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 257.100; Geschäftsnr. 09.1110).
-206)
+208)
 § 73 Ziff. 1bis eingefügt durch § 47 des EG StPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 257.100; Geschäftsnr. 09.1110).
-207)
-§ 73 Ziff. 1ter eingefügt durch § 47 des EG StPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 257.100; Geschäftsnr. 09.1110).
-208)
-§ 73 Ziff. 2 in der Fassung von § 15 Ziff. 2 des EG ZPO vom 13. 10. 2010
-(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915) sowie § 47 des
-EG StPO vom 13. 10. 2010 (wirksam seit 1. 1. 2011, SG 257.100; Geschäftsnr.
-09.1110).
-200)
+201)
 
 33
 
@@ -2106,20 +2115,27 @@ EG StPO vom 13. 10. 2010 (wirksam seit 1. 1. 2011, SG 257.100; Geschäftsnr.
 
 Gericht / Staatsanwaltschaft
 
-3. 209) über Begehren betreffend Moderation oder Tarifierung von
+1.ter 209) Revisionsgesuche betreffend Urteile eines Ausschusses beziehungsweise eines Dreiergerichts oder eines Einzelgerichts
+des Strafgerichts oder des Appellationsgerichts;
+2. 210) In Verfahren gemäss der ZPO richtet sich die Zuständigkeit
+der Ausschüsse nach dem Gesetz über die Einführung der
+Schweizerischen Zivilprozessordnung (EG ZPO);
+3. 211) über Begehren betreffend Moderation oder Tarifierung von
 Anwaltsrechnungen in Angelegenheiten, die vor dem Appellationsgericht verhandelt worden sind, und von gleichzeitig
 geltend gemachten Anwaltsrechnungen für das Untergericht,
 entscheidet der Ausschuss des Appellationsgerichtes;
-4. 210)
-5. 211) über Nichtigkeitsbeschwerden und Revisionsgesuche gemäss
+4. 212)
+5. 213) über Nichtigkeitsbeschwerden und Revisionsgesuche gemäss
 Art. 3 lit. f des Konkordates über die Schiedsgerichtsbarkeit
 vom 27. März 1969 (vom Bundesrat genehmigt am 27. August
-1969) und über Beschwerden gemäss Art. 191 Abs. 2 des Bundesgesetzes über das Internationale Privatrecht vom 18. Dezember 1987;
+1969) und über Beschwerden gemäss Art. 191 Abs. 2 des
+Bundesgesetzes über das Internationale Privatrecht vom 18.
+Dezember 1987;
 6.
 Appellationen gegen Urteile des Zivilgerichtspräsidenten gemäss § 220 Abs. 2 und 3 der Zivilprozessordnung vom 8. Februar 1875.
-§ 73a. 212)
+§ 73a. 214)
 
-Kompetenz des Einzelrichters 213)
+Kompetenz des Einzelrichters 215)
 
 Das Appellationsgericht urteilt als Einzelgericht über Beschwerden
 gegen
@@ -2131,35 +2147,44 @@ Verfügungen, Verfahrenshandlungen und nicht der Berufung
 unterliegende Entscheide des Strafgerichts sowie Entscheide
 des Zwangsmassnahmengerichts in den in der StPO vorgesehenen Fällen (Art. 20 Abs. 1 lit. a und c sowie Art. 393 Abs. 1
 lit. b und c StPO).
-2
-Ist ein Revisionsgesuch in Strafsachen offensichtlich unzulässig oder
-unbegründet oder wurde es mit den gleichen Vorbringen schon früher
-gestellt und abgelehnt (Art. 412 Abs. 2 StPO), so ist das Einzelgericht
-für den Nichteintretensentscheid zuständig.
 1
 
+§ 73 Ziff. 1ter eingefügt durch § 47 des EG StPO vom 13. 10. 2010 (wirksam
+seit 1. 1. 2011, SG 257.100; Geschäftsnr. 09.1110).
+210)
+§ 73 Ziff. 2 in der Fassung von § 15 Ziff. 2 des EG ZPO vom 13. 10. 2010
+(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915) sowie § 47 des
+EG StPO vom 13. 10. 2010 (wirksam seit 1. 1. 2011, SG 257.100; Geschäftsnr.
+09.1110).
+211)
 § 73: Formulierung von Ziff. 3. gemäss G vom 28. 2. 1957.
+212)
 § 73 Ziff. 4 gestrichen durch GRB vom 15. 11. 2006 (wirksam seit 1. 1. 2007;
 Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
-211)
+213)
 § 73 Ziff. 5 in der Fassung des GRB vom 20. 9. 1989 (wirksam seit 5. 1. 1989).
-212)
+214)
 § 73a (eingefügt durch § 205 der Strafprozessordnung vom 8. 1. 1997) in der
 Fassung von § 47 des EG StPO vom 13. 10. 2010 (wirksam seit 1. 1. 2011, SG
 257.100; Geschäftsnr. 09.1110).
-213)
+215)
 § 73a Titel eingefügt durch § 205 der Strafprozessordnung vom 8. 1. 1997
 (wirksam seit 1. 1. 1998).
 209)
-210)
 
 34
 
 Gerichtsorganisationsgesetz
 
-§ 74.
-
 154.100
+
+Ist ein Revisionsgesuch in Strafsachen offensichtlich unzulässig oder
+unbegründet oder wurde es mit den gleichen Vorbringen schon früher
+gestellt und abgelehnt (Art. 412 Abs. 2 StPO), so ist das Einzelgericht
+für den Nichteintretensentscheid zuständig.
+2
+
+§ 74.
 
 Austritt, Ablehnung, Gerichtssitzungen und Ferien, Öffentlichkeit und Polizei des Gerichts
 
@@ -2172,38 +2197,38 @@ Sonderbestimmungen des Gesetzes über die Verwaltungsrechtspflege
 vom 14. Juni 1928 vorbehalten.
 2
 Die Mitglieder des Appellationsgerichts und dessen Gerichtsschreiber sind für ihre in der öffentlichen Gerichtsberatung abgegebenen
-Voten nur dem Gerichte selbst verantwortlich. 214)
+Voten nur dem Gerichte selbst verantwortlich. 216)
 1
 
 IV. Allgemeine Bestimmungen
-§ 75. 215)
+§ 75. 217)
 
 Ausschreibung
 
-§ 76. 216)
-§ 77. 217)
+§ 76. 218)
+§ 77. 219)
 Das Appellationsgericht als Gesamtbehörde ist befugt, zu bestimmen, dass in diesem Gesetz vorgesehene Stellen, deren Besetzung
 einem Gerichte zusteht, unbesetzt bleiben, wenn zu ihrer Besetzung
 zeitweilig kein Bedürfnis vorliegt. Es kann hierüber bei Erledigung einer Stelle Bericht von der Anstellungsbehörde verlangen und anordnen, dass bis zu seinem Entscheide keine Ausschreibung vorzunehmen sei.
 1
 
 § 74 Abs. 2 beigefügt durch § 67 des Beamtengesetzes vom 25. 4. 1968; abge ändert durch § 37 Ziff. 9 des Lohngesetzes vom 12. 11. 1970.
-215)
+217)
 § 75 aufgehoben durch § 44 lit. d des Personalgesetzes vom 17. 11. 1999
 (wirksam seit 1. 7. 2000, SG 162.100).
-216)
+218)
 § 76 aufgehoben durch § 44 lit. d des Personalgesetzes vom 17. 11. 1999
 (wirksam seit 1. 7. 2000, SG 162.100).
-217)
+219)
 § 77 geändert durch § 205 der Strafprozessordnung vom 8. 1. 1997 (wirksam
 seit 1. 1. 1998, SG 257.100) und durch § 44 lit. d des Personalgesetzes vom 17.
 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-214)
+216)
 
 35
 
 154.100
-§ 78. 218)
+§ 78. 220)
 
 Gericht / Staatsanwaltschaft
 
@@ -2220,19 +2245,19 @@ Bürger sind.
 
 Handgelübde
 
-Vor dem Amtsantritt haben für getreue Pflichterfüllung ein Handgelübde abzulegen: 219)
+Vor dem Amtsantritt haben für getreue Pflichterfüllung ein Handgelübde abzulegen: 221)
 1.
 in der Sitzung des betreffenden Gerichts: die Präsidenten,
 Richter, Ersatzrichter, Vorsteher und Gerichtsschreiber;
-2. 220) dem Regierungspräsidenten: die Staatsanwälte, die akademischen Mitarbeiter, die Kriminalkommissäre und die Untersuchungsbeamten.
+2. 222) dem Regierungspräsidenten: die Staatsanwälte, die akademischen Mitarbeiter, die Kriminalkommissäre und die Untersuchungsbeamten.
 2
 Der Inhalt des Handgelübdes sowie die Art und Weise der Leistung
 desselben wird für Präsident, Richter und Ersatzrichter, Vorsteher
 und Gerichtsschreiber durch das Appellationsgericht bestimmt. Die
 übrigen Mitarbeiter des Gerichts haben vor dem Stellenantritt ihrem
-Vorgesetzten ein Handgelübde für getreue Pflichterfüllung abzulegen. 221)
+Vorgesetzten ein Handgelübde für getreue Pflichterfüllung abzulegen. 223)
 3
-… 222)
+… 224)
 1
 
 § 80.
@@ -2242,27 +2267,27 @@ Amtspflicht
 Die Gerichtspräsidenten beider Instanzen, die Vorsteher, die Gerichtsschreiber, die Kassiere, der Erbteilungsbeamte, die Staatsanwälte und die akademischen Mitarbeiter haben sich ihrem Amt ganz
 zu widmen; sie dürfen keinen Nebenberuf betreiben, nicht bei Erwerbsgesellschaften die Stellung von Direktoren oder Mitgliedern der
 Verwaltung, des Vorstandes oder des Aufsichtsrates einnehmen und
-nicht Mitglieder der Eidgenössischen Räte sein. 223)
+nicht Mitglieder der Eidgenössischen Räte sein. 225)
 1
 
 § 78 samt Titel in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11.
 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 § 79 Abs. 1 in der Fassung von § 37 Ziff. 9 des Lohngesetzes vom 12. 11.
 1970.
-220)
+222)
 § 79 Abs. 1 Ziff. 2 geändert durch GRB vom 15. 11. 2006 (wirksam seit 13. 7.
 2006, publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
-221)
+223)
 § 79 Abs. 2 in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11.
 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-222)
+224)
 § 79 Abs. 3 aufgehoben durch GRB vom 15. 11. 2006 (wirksam seit 13. 7.
 2006, publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
-223)
+225)
 § 80 Abs. 1 in der Fassung von Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
-218)
+220)
 
-219)
+221)
 
 36
 
@@ -2273,16 +2298,16 @@ Gerichtsorganisationsgesetz
 Teilzeitpräsidentinnen und Teilzeitpräsidenten dürfen mit Ausnahme der Mitgliedschaft in den Eidgenössischen Räten die in Abs. 1
 genannten Tätigkeiten ausüben. Sie haben solche Tätigkeiten vorgängig dem Appellationsgericht bekannt zu geben. Dieses kann beim
 Vorliegen wichtiger Gründe eine solche Tätigkeit untersagen. Es erstattet dem Grossen Rat jährlich Bericht über die ausgeübten und von
-ihm untersagten Tätigkeiten der Teilzeitpräsidentinnen und Teilzeitpräsidenten. 224)
+ihm untersagten Tätigkeiten der Teilzeitpräsidentinnen und Teilzeitpräsidenten. 226)
 2
 
-§ 81. 225)
+§ 81. 227)
 
 Offenlegung der Interessenbindungen
 
-Beim Amtsantritt unterrichtet jedes Mitglied und Ersatzmitglied sowie jeder 226) Strafbefehlsrichter unter Vorbehalt des Berufsgeheimnisses das Gericht schriftlich über seine Interessenbindungen. 227)
+Beim Amtsantritt unterrichtet jedes Mitglied und Ersatzmitglied sowie jeder 228) Strafbefehlsrichter unter Vorbehalt des Berufsgeheimnisses das Gericht schriftlich über seine Interessenbindungen. 229)
 2
-Bekannt zu geben sind: 228)
+Bekannt zu geben sind: 230)
 a)
 berufliche Nebenbeschäftigungen oder die berufliche Haupttätigkeit unter Angabe von Arbeitgeber und Branche;
 b)
@@ -2293,43 +2318,43 @@ c)
 die Mitgliedschaft in Kommissionen und anderen Organen
 der Eidgenossenschaft, von Kantonen und Gemeinden.
 3
-Änderungen der Interessenbindungen sind zu Beginn jedes Amtsjahres bekanntzugeben. 229)
+Änderungen der Interessenbindungen sind zu Beginn jedes Amtsjahres bekanntzugeben. 231)
 4
-Das Gericht erstellt ein Register über die Angaben der Gerichtsmitglieder, welches zu Beginn jedes Amtsjahres durch das Appellationsgericht im Kantonsblatt veröffentlicht wird. 230)
+Das Gericht erstellt ein Register über die Angaben der Gerichtsmitglieder, welches zu Beginn jedes Amtsjahres durch das Appellationsgericht im Kantonsblatt veröffentlicht wird. 232)
 5
 Das Gericht wacht über die Einhaltung der Offenlegungspflichten;
 es entscheidet endgültig. Es kann Gerichtsmitglieder dazu auffordern,
-Interessenbindungen anzugeben. 231)
+Interessenbindungen anzugeben. 233)
 1
 
 § 80 Abs. 2 in der Fassung des GRB vom 16. 12. 2010 (wirksam seit 3. 2.
 2011; Geschäftsnr. 10.0850).
 § 81 Titel in der Fassung des GRB vom 24. 1. 2001 (wirksam seit 11. 3. 2001).
-226)
+228)
 § 81 Abs. 1 redaktionell berichtigt.
-227)
+229)
 § 81 Abs. 1 in der Fassung des GRB vom 24. 1. 2001 (wirksam seit 11. 3.
 2001).
-228)
+230)
 § 81 Abs. 2 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7.
 2006, publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
-229)
+231)
 § 81 Abs. 3 in der Fassung des GRB vom 24. 1. 2001 (wirksam seit 11. 3.
 2001).
-230)
+232)
 § 81 Abs. 4 in der Fassung des GRB vom 24. 1. 2001 (wirksam seit 11. 3.
 2001).
-231)
+233)
 § 81 Abs. 5 in der Fassung des GRB vom 24. 1. 2001 (wirksam seit 11. 3.
 2001).
-224)
+226)
 
-225)
+227)
 
 37
 
 154.100
-§ 81a. 232)
+§ 81a. 234)
 
 Gericht / Staatsanwaltschaft
 
@@ -2344,7 +2369,7 @@ Der Grosse Rat kann auf entsprechendes Begehren die Beendigung
 des Amtes auf eine kürzere Frist oder per sofort gewähren.
 1
 
-§ 81b. 233)
+§ 81b. 235)
 
 Amtsenthebung
 
@@ -2353,8 +2378,7 @@ Statthalter, Richter und Ersatzrichter sowie die von ihm gewählten
 Staatsanwälte unter Einhaltung einer Frist von sechs Monaten des
 Amtes entheben, wenn
 a)
-die in diesem Gesetz genannten Wählbarkeitsvoraussetzungen
-nicht mehr erfüllt sind;
+die in diesem Gesetz genannten Wählbarkeitsvoraussetzungen nicht mehr erfüllt sind;
 b)
 der Gewählte aus medizinischen Gründen dauernd an der
 Aufgabenerfüllung verhindert ist;
@@ -2368,7 +2392,7 @@ der Gewählte wegen eines Verbrechens rechtskräftig verurteilt worden ist.
 Ausschluss der von der Massnahme betroffenen Person.
 1
 
-§ 81c. 234)
+§ 81c. 236)
 
 Zuständigkeiten
 
@@ -2377,7 +2401,7 @@ Grosse Rat zuständig. Er wählt dazu eine aus neun Mitgliedern bestehende stän
 ein und stellt daraufhin dem Grossen Rat Antrag.
 1
 
-§ 81d. 235)
+§ 81d. 237)
 
 Lohnanspruch
 
@@ -2388,19 +2412,19 @@ Ausrichtung einer Abfindung gemäss Personalgesetz bleibt vorbehalten.
 § 81a samt Titel (eingefügt durch § 67 des Beamtengesetzes vom 25. 4. 1968)
 in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11. 1999 (wirksam
 seit 1. 7. 2000, SG 162.100).
-233)
+235)
 § 81b samt Titel (eingefügt durch § 67 des Beamtengesetzes vom 25. 4. 1968)
 in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11. 1999 (wirksam
 seit 1. 7. 2000, SG 162.100).
-234)
+236)
 § 81c samt Titel (eingefügt durch § 67 des Beamtengesetzes vom 25. 4. 1968)
 in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11. 1999 (wirksam
 seit 1. 7. 2000, SG 162.100).
-235)
+237)
 § 81d samt Titel (eingefügt durch § 67 des Beamtengesetzes vom 25. 4. 1968)
 in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11. 1999 (wirksam
 seit 1. 7. 2000, SG 162.100).
-232)
+234)
 
 38
 
@@ -2408,7 +2432,7 @@ Gerichtsorganisationsgesetz
 
 154.100
 
-V. Löhne und Richterentschädigungen 236)
+V. Löhne und Richterentschädigungen 238)
 § 82.
 
 Löhne
@@ -2417,13 +2441,13 @@ Auf die in diesem Gesetz vorgesehenen Mitarbeiter findet das Gesetz betreffend d
 Kantons Basel-Stadt (Lohngesetz) Anwendung.
 1
 
-Richterentschädigungen 237)
+Richterentschädigungen 239)
 2
-Die Entschädigungen für die Richter und Ersatzrichter des Appellationsgerichts, des Zivilgerichts, des Strafgerichts sowie des Arbeitsgerichts 238) werden durch den Regierungsrat im Einvernehmen mit dem
-Appellationsgericht auf dem Verordnungswege festgesetzt. 239)
+Die Entschädigungen für die Richter und Ersatzrichter des Appellationsgerichts, des Zivilgerichts, des Strafgerichts sowie des Arbeitsgerichts 240) werden durch den Regierungsrat im Einvernehmen mit dem
+Appellationsgericht auf dem Verordnungswege festgesetzt. 241)
 3
 Werden Richter oder Ersatzrichter mit besonderen Funktionen beauftragt oder werden sie über das übliche Mass in Anspruch genommen, so kann das Gericht eine besondere Entschädigung festsetzen.
-§ 82a. 240)
+§ 82a. 242)
 
 Gerichtspräsidentinnen und Gerichtspräsidenten
 
@@ -2445,24 +2469,24 @@ Dieses Gesetz tritt in Kraft den 1. Januar 1896.
 Abschn. V in der Fassung des G vom 14. 12. 1972 und geändert durch § 44
 lit. d des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG
 162.100).
-237)
+239)
 § 82 Abs. 1 in der Fassung des G vom 14. 12. 1972 und geändert durch § 44
 lit. d des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG
 162.100).
-238)
+240)
 § 82 Abs. 2: Begriff «Gewerbliche Schiedsgerichte» geändert in «Arbeitsgericht» durch § 15 Ziff. 2 des EG ZPO vom 13. 10. 2010 (wirksam seit 1. 1.
 2011, SG 221.100; Geschäftsnr. 09.0915).
-239)
+241)
 § 82 Abs. 2 in der Fassung von Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
-240)
+242)
 § 82a samt Titel beigefügt durch § 32 des Lohngesetzes vom 18. 1. 1995
 (wirksam seit 1. 7. 1995).
-236)
+238)
 
 39
 
 154.100
-§ 84. 241)
+§ 84. 243)
 1
 
 Gericht / Staatsanwaltschaft
@@ -2473,7 +2497,7 @@ Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
 1.
 Das Gesetz über Gerichtsorganisation vom 1. Februar 1875.
 
-§ 85. 242)
+§ 85. 244)
 
 Erste Amtsdauer des Sozialversicherungsgerichts
 
@@ -2486,17 +2510,17 @@ Die erste Amtsdauer der Gerichtspräsidentinnen und Gerichtspräsidenten, der Ri
 Angleichung der Amtsdauer der Ersatzrichterinnen und
 Ersatzrichter des Sozialversicherungsgerichts
 
-Die Amtsdauer der Ersatzrichterinnen und Ersatzrichter des Sozialversicherungsgerichts, die am 1. Januar 2016 beginnt, dauert drei Jahre. 243)
+Die Amtsdauer der Ersatzrichterinnen und Ersatzrichter des Sozialversicherungsgerichts, die am 1. Januar 2016 beginnt, dauert drei Jahre. 245)
 1
 
 § 84: Abgedruckt wird nur Ziff. 1; der übrige Inhalt von § 84 ist heute bedeutungslos.
 § 85 samt Titel beigefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
-243)
+245)
 § 85a samt Titel beigefügt durch § 15 Ziff. 2 des EG ZPO vom 13. 10. 2010
 (wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-241)
+243)
 
-242)
+244)
 
 40
 
