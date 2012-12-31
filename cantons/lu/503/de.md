@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "503"
 title: "Verordnung über die Benützung kantonaler Schulanlagen durch Dritte"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/53340/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/53342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10032"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 503
 Verordnung
 über die Benützung kantonaler Schulanlagen
 durch Dritte
-vom 24. November 1995* (Stand 1. März 2012)
+vom 24. November 1995* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1,
@@ -87,7 +87,6 @@ Bewilligung
 
 Die zuständige Schulleitung entscheidet schriftlich über die Benützung von Schulanlagen durch Dritte und legt die Gebühren fest.
 2
-
 Mit dem zustimmenden Entscheid sind der gesuchstellenden Person Weisungen und
 Bedingungen für die Benützung der kantonalen Schulanlagen in schriftlicher Form
 abzugeben.
@@ -211,7 +210,6 @@ Rechtsmittel
 
 Entscheide der Schulleitung über die Benützung von Schulanlagen durch Dritte können
 beim Finanzdepartement nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege 8 angefochten werden. 9
-
 2
 
 Entscheide über die Gebührenfestsetzung sind gemäss den § 22 und 27 des Gebührengesetzes 10 anfechtbar.
@@ -465,189 +463,30 @@ Nr. 503
 9
 Anhang 3 14
 
-Gebührentarif für die Benützung der Räume
-der HSW Luzern
-Fr.
-
-1.
-
-Räume
-Auditorium
-EDV-Raum
-Plenum
-Forum
-Gruppenraum
-Sitzungsraum
-Kommunikationsraum
-
-2.
-
-Zusätzliche Geräte, Betriebsunterstützung
-Beamer im Auditorium
-Mobiler Beamer
-Video-/Daten-Rückprojektor (gross)
-Diaprojektor
-Dia-Überblendprojektor im Auditorium
-TV-/Video-Anlage
-Tonband
-zusätzlicher Hellraumprojektor
-Techniker/Betriebsdienst
-Techniker/Installation Informatik
-
-200
-25
-27
-50
-bis 15
-25
-28
-
-Plätze
-Plätze
-Plätze
-Plätze
-Plätze
-Plätze
-Plätze
-
-pro Lektion
-250.–
-80.–
-40.–
-80.–
-30.–
-35.–
-35.–
-
-pauschal
-pauschal
-pro Stunde
-pro Stunde
-
-pro Lektion 15
-80.–
-50.–
-50.–
-20.–
-80.–
-20.–
-20.–
-20.–
-90.–
-150.–
-
-Eine Lektion dauert 45 Minuten. Für die Benützung der Räume und zusätzlicher Geräte
-während mehrerer Lektionen sowie ausserhalb der Unterrichtszeiten können reduzierte
-Ansätze vereinbart werden.
-
 14
-15
 
-Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
-plus 7,6 % MwSt
+Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013
+(G 2012 368).
 
 10
 
 Nr. 503
-Anhang 4 16
+Anhang 4 15
 
-Gebührentarif für die Benützung der Räume
-der HTA Luzern
-Fr.
+15
 
-1.
-
-2.
-
-16
-
-Räume
-Besprechungsraum klein
-Besprechungsraum gross
-Auditorium klein
-Auditorium gross
-Hörsaal klein
-Hörsaal gross
-Unterrichtszimmer
-Unterrichtszimmer/Hörsaal mit
-Videoanschluss und Beamer
-PC-Raum
-Informatikraum
-Medienraum
-
-14
-50
-72
-172
-52
-72
-20 bis 36
-
-Plätze
-Plätze
-Plätze
-Plätze
-Plätze
-Plätze
-Plätze
-
-pro Halbtag
-40.–
-140.–
-200.–
-440.–
-145.–
-200.–
-75.– bis 100.–
-
-24 bis 40
-18 bis 37
-8 bis 16
-30
-
-Plätze
-Plätze
-Plätze
-Plätze
-
-130.– bis 200.–
-135.– bis 280.–
-80.– bis 200.–
-300.–
-
-Zusätzliche Geräte, Betriebsunterstützung
-zusätzlicher Hellraumprojektor
-Diaprojektor
-Beamer (Dr.-Josef-Mäder-Saal)
-Mobiler Beamer
-TV-/Video-Anlage
-Techniker Informatik
-Übrige Techniker/Hausdienst
-
-pro Stunde
-pro Stunde
-
-pro Halbtag
-15.–
-15.–
-300.–
-50.–
-50.–
-80.–
-60.–
-
-Eingefügt durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
+Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 368).
 
 Nr. 503
 
 11
-Anhang 5 17
+Anhang 5 16
 
 Gebührentarif für die Benützung der Räume
 der PHZ Luzern
 Fr.
 
-17
+16
 
 1.
 
