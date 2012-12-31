@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.12"
 title: "Tarif der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/29427/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/29431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6190"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 17. Dezember 1991
 
 der Verfahrenskosten und Entschädigungen in der
 Verwaltungsjustiz
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 127-148 des Gesetzes vom 23. Mai 1991 über die
 Verwaltungsrechtspflege (VRG);
@@ -28,14 +27,14 @@ Art. 1
 
 Gebühren
 a) Grenzbeträge
-1 Die Verwaltungsjustizgebühr beträgt 50 bis 20 000 Franken.
+
+1 Die Verwaltungsjustizgebühr beträgt 50 bis 50 000 Franken.
 2
 Bei besonders umfangreichen oder besonders komplizierten
-Angelegenheiten liegt der Höchstbetrag der Gebühr bei 40 000 Franken.
+Angelegenheiten liegt der Höchstbetrag der Gebühr bei 100 000 Franken.
+
 Art. 2
-
 b) Festsetzung des Betrages
-
 Die Höhe der Gebühr wird nach dem erforderlichen Zeit- und
 Arbeitsaufwand, der Wichtigkeit der Angelegenheit und bei
 vermögensrechtlichen Sachen nach dem betreffenden Streitwert festgesetzt.
@@ -46,8 +45,22 @@ a) Gegenstand
 1 Die Barauslagen sind die Kosten, die der Behörde aus der Instruktion und
 der Beurteilung einer Angelegenheit entstehen.
 2 Sie umfassen insbesondere:
-a) die Honorare der Sachverständigen, der Übersetzer und der
+
+a) die Honorare
 Dolmetscher;
+
+der
+
+Sachverständigen,
+
+der
+
+Übersetzer
+
+und
+
+der
+
 b) die Zeugenentschädigungen;
 1
 
@@ -62,9 +75,7 @@ Die Honorare der Sachverständigen, der Übersetzer und der Dolmetscher
 werden aufgrund der eingereichten Rechnung und der berufsüblichen
 Normen festgesetzt.
 Art. 5
-
 c) Zeugenentschädigungen
-
 Die Zeugenentschädigungen werden von der Behörde angemessen
 festgesetzt. Sie umfassen insbesondere die Reisekosten und den Ersatz
 eines allfälligen Erwerbsausfalls.
@@ -76,7 +87,6 @@ d) Reiseentschädigungen
 
 für die Mitglieder der betreffenden Behörde berechnet.
 2 Die Reiseentschädigungen der Mitglieder des Kantonsgerichts werden zu
-
 74 Rappen pro Kilometer der kürzesten Strecke berechnet, wenn der
 Berechtigte sein Privatauto benützt, oder nach den tatsächlichen Kosten,
 wenn er ein anderes Verkehrsmittel benützt.
@@ -107,15 +117,11 @@ Justizregelements festgesetzt.
 
 Verwaltungsjustiz, Verfahrenskosten und Entschädigungen – T
 
-Art. 9
-
 150.12
 
+Art. 9
 b) Barauslagen
-
-1
-
-Die zur Führung der Angelegenheit notwendigen Barauslagen werden
+1 Die zur Führung der Angelegenheit notwendigen Barauslagen werden
 unter Vorbehalt der Absätze 2 und 3 zu den Selbstkosten zurückerstattet.
 2 Für die vom Vertreter oder Beistand angefertigten Fotokopien wird pro
 Einzelkopie (A4-Format) 40 Rappen berechnet; konnten zahlreiche
@@ -130,11 +136,7 @@ Die Entschädigung für die übrigen Auslagen der Partei wird von der
 Behörde angemessen festgesetzt. Sie umfasst insbesondere die Reisekosten
 und den Ersatz eines allfälligen Erwerbsausfalls.
 Art. 11
-
 Festsetzung
-
-1
-
 Wer eine Parteientschädigung verlangt, muss der Behörde eine
 Zusammenstellung der ausgeführten Verrichtungen und wenn nötig die
 Belege für die Barauslagen zukommen lassen. Erhält die Behörde diese
@@ -143,10 +145,11 @@ die Entschädigung von Amtes wegen und nach freiem Ermessen fest.
 2 Die Höhe des Honorars wird nach dem erforderlichen Zeit- und
 Arbeitsaufwand, der Wichtigkeit der Angelegenheit und bei
 vermögensrechtlichen Sachen nach dem betreffenden Streitwert festgesetzt.
+1
+
 III. Entschädigung des zugewiesenen Rechtsbeistands
 Art. 12
 1 Der zugewiesene Rechtsbeistand hat Anspruch auf eine Entschädigung,
-
 die 75 % des Betrages entspricht, der in Anwendung von Artikel 8 als
 Honorar festgesetzt würde. Er hat zudem Anspruch auf die Vergütung
 seiner Barauslagen.
@@ -162,7 +165,9 @@ Verwaltungsjustiz, Verfahrenskosten und Entschädigungen – T
 
 IV. Schlussbestimmungen
 Art. 13
+
 Spezialtarife
+
 Vorbehalten bleiben die Spezialtarife, insbesondere diejenigen für die
 Enteignungskommission
 und
@@ -178,9 +183,7 @@ Der Tarif der Verwaltungsgebühren vom 9. Januar 1968 wird wie folgt
 geändert:
 …
 Art. 15
-
 b) des Tarifs der Parteikosten in Zivilsachen
-
 Der Tarif der als Parteikosten in Zivilsachen geschuldeten Anwaltshonorare
 und -auslagen vom 28. Juni 1988 wird wie folgt geändert:
 …

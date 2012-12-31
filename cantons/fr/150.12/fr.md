@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.12"
 title: "Tarif der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/29427/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/29431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6190"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 17 décembre 1991
 
 des frais de procédure et des indemnités en matière de
 juridiction administrative
-
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 127 à 148 du code du 23 mai 1991 de procédure et de
 juridiction administrative (CPJA) ;
@@ -28,12 +27,14 @@ Art. 1
 
 Emoluments
 a) Limites
-1 L’émolument de juridiction administrative est compris entre 50 et 20 000
+1 L’émolument de juridiction administrative est compris entre 50 et 50 000
 francs.
 2 Dans les affaires d’une ampleur ou d’une complexité particulière, le
-maximum de l’émolument est de 40 000 francs.
+maximum de l’émolument est de 100 000 francs.
 Art. 2
+
 b) Fixation du montant
+
 Le montant de l’émolument est fixé compte tenu du temps et du travail
 requis, de l’importance de l’affaire ainsi que, dans les affaires de nature
 pécuniaire, de la valeur litigieuse en cause.
@@ -44,6 +45,7 @@ a) Contenu
 1 Les débours sont les frais occasionnés à l’autorité pour instruire et statuer
 sur une affaire.
 2 Ils comprennent, notamment :
+
 a) les honoraires des experts, des traducteurs et des interprètes ;
 b) les indemnités de témoins ;
 1
@@ -59,9 +61,7 @@ Les honoraires des experts, des traducteurs et des interprètes sont fixés par
 l’autorité, sur la base de la facture présentée et des normes usuellement
 admises pour la profession.
 Art. 5
-
 c) Indemnités de témoins
-
 Les indemnités de témoins sont fixées de manière équitable par l’autorité.
 Elles comprennent notamment les frais de déplacement et la compensation
 d’une éventuelle perte de gain.
@@ -69,14 +69,14 @@ Art. 6
 
 d) Indemnités de déplacement
 
-1
-
 Les indemnités de déplacement sont calculées conformément aux
 dispositions applicables en la matière aux membres de l’autorité concernée.
 2 Pour les membres du Tribunal cantonal, les indemnités de déplacement
 sont calculées à raison de 74 centimes par kilomètre parcouru par le trajet le
 plus direct si l’intéressé utilise sa voiture privée ou selon les frais effectifs
 s’il utilise un autre moyen de transport.
+1
+
 Art. 7
 
 Frais de chancellerie
@@ -105,13 +105,12 @@ b) Débours
 1 Les débours nécessaires à la conduite de l’affaire sont remboursés au prix
 
 coûtant, sous réserve des alinéas 2 et 3.
+
 2
 
 Juridiction administrative, frais de procédure et indemnités – T
 
 150.12
-
-2
 
 Pour les photocopies effectuées par le mandataire, il est calculé 40
 centimes par copie isolée (format A4) ; lorsque de nombreuses photocopies
@@ -120,6 +119,8 @@ copie.
 3 Les indemnités de déplacement, englobant tous les frais (transport, repas,
 etc.) ainsi que le temps consacré au déplacement, sont fixées conformément
 aux articles 76 et suivants du règlement sur la justice.
+2
+
 Art. 10
 
 Autres frais de la partie
@@ -129,7 +130,7 @@ par l’autorité. Elle comprend notamment les frais de déplacement et la
 compensation d’une éventuelle perte de gain.
 Art. 11
 Fixation
-Celui qui demande une indemnité doit faire parvenir à l’autorité un
+1 Celui qui demande une indemnité doit faire parvenir à l’autorité un
 récapitulatif des opérations effectuées et, au besoin, les pièces justificatives
 des débours engagés. Si l’autorité ne reçoit pas ce récapitulatif avant le
 prononcé de la décision, elle fixe l’indemnité d’office et selon sa libre
@@ -137,8 +138,6 @@ appréciation.
 2 Le montant des honoraires est fixé compte tenu du temps et du travail
 requis, de l’importance de l’affaire ainsi que, dans les affaires de nature
 pécuniaire, de la valeur litigieuse en cause.
-1
-
 III. Indemnité du défenseur désigné
 Art. 12
 1 Le défenseur désigné a droit à une indemnité qui correspond à 75 % du
@@ -148,6 +147,7 @@ a droit en outre au remboursement de ses débours.
 1bis En cas de fixation sur la base d’une liste de frais détaillée, l’indemnité
 horaire est de 180 francs.
 2 Pour le surplus, les articles 9 et 11 sont applicables.
+
 IV. Dispositions finales
 Art. 13
 
@@ -183,11 +183,8 @@ Droit transitoire
 
 …
 Art. 17
-
 Entrée en vigueur
-
 1 Le présent tarif entre en vigueur à la même date que le code du 23 mai
-
 1991 de procédure et de juridiction administrative (CPJA). 1)
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.
