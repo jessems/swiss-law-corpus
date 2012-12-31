@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2012-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20120921/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20120921-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 21 septembre 2012)
+du 30 mars 2011 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -602,7 +602,7 @@ nationale. Fils de Mouammar
 KADHAFI. Association
 étroite avec le régime.
 
-Nouvelle teneur selon le ch. I al. 1 de l’O du DFE du 19 sept. 2012, en vigueur depuis le
+Nouvelle teneur selon le ch. I al. 1 de l’O du DEFR du 19 sept. 2012, en vigueur depuis le
 21 sept. 2012 (RO 2012 5323).
 
 9
@@ -936,8 +936,8 @@ Les comités révolutionnaires
 sont impliqués dans la
 violence contre les manifestants.
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 21 sept. 2011 (RO 2011 4473). Mise à
-jour selon le ch. I al. 2 de l’O du DFE du 19 sept. 2012, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 21 sept. 2011 (RO 2011 4473). Mise à
+jour selon le ch. I al. 2 de l’O du DEFR du 19 sept. 2012, en vigueur depuis le
 21 sept. 2012 (RO 2012 5323).
 
 13
@@ -1618,7 +1618,7 @@ On pense qu’il aurait été
 impliqué aussi dans l’achat
 d’armements.
 
-Nouvelle teneur selon le ch. I al. 1 de l’O du DFE du 19 sept. 2012, en vigueur depuis le
+Nouvelle teneur selon le ch. I al. 1 de l’O du DEFR du 19 sept. 2012, en vigueur depuis le
 21 sept. 2012 (RO 2012 5323).
 
 19
@@ -1984,8 +1984,8 @@ libyens à l’étranger et a pris
 part directement à des
 activités terroristes.
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 22 juin 2011 (RO 2011 3163). Mise à
-jour selon le ch. I al. 2 de l’O du DFE du 19 sept. 2012, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 22 juin 2011 (RO 2011 3163). Mise à
+jour selon le ch. I al. 2 de l’O du DEFR du 19 sept. 2012, en vigueur depuis le
 21 sept. 2012 (RO 2012 5323).
 
 23
