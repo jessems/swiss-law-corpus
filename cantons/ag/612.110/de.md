@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.110"
 title: "Dekret über die Rechnungslegung und Vermögensverwaltung"
 lang: "de"
-version: "2008-11-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.110/versions/1131/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.110/versions/1616/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Rechnungslegung und Vermögensverwaltung
 
 (DRV)
 
-Vom 11.01.2005 (Stand 01.11.2008)
+Vom 11.01.2005 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -199,7 +199,7 @@ beschliesst:
 
 <sup>2</sup> Für nicht erfüllte Verpflichtungen, welche mit hoher Wahrscheinlichkeit im laufenden Rechnungsjahr entstanden sind und deren Höhe bestimmbar ist, sind Rückstellungen zu bilden.
 
-<sup>3</sup> Der Regierungsrat weist die Rückstellungen sowie die zugesicherten Investitionsbeiträge im Anhang seines Jahresberichts aus. Der Rückstellungsspiegel im jeweiligen Aufgabenbereich wird vom Regierungsrat, dem Büro des Grossen Rats beziehungsweise dem Leitungsorgan der Gerichte genehmigt.
+<sup>3</sup> Der Regierungsrat weist die Rückstellungen sowie die zugesicherten Investitionsbeiträge im Anhang seines Jahresberichts aus. Der Rückstellungsspiegel im jeweiligen Aufgabenbereich wird vom Regierungsrat, dem Büro des Grossen Rats beziehungsweise der Justizleitung genehmigt. \*
 
 ###### § 24 Erträge
 
@@ -257,9 +257,9 @@ beschliesst:
 
 ###### § 30 Genehmigung der Schlussabrechnung
 
-<sup>1</sup> Die Schlussabrechnungen von Kleinkrediten sind im jeweiligen Aufgabenbereich dem mit dem Vollzug beauftragten Departement, der Staatskanzlei, dem Leitungsorgan der Gerichte beziehungsweise dem Büro des Grossen Rats zur Genehmigung zu unterbreiten. Der Finanzkontrolle ist die Genehmigung der Abrechnung anzuzeigen. Sämtliche Unterlagen sind für eine nachträgliche Kontrolle ein Jahr lang zur Verfügung zu halten.
+<sup>1</sup> Die Schlussabrechnungen von Kleinkrediten sind im jeweiligen Aufgabenbereich dem mit dem Vollzug beauftragten Departement, der Staatskanzlei, der Justizleitung beziehungsweise dem Büro des Grossen Rats zur Genehmigung zu unterbreiten. Der Finanzkontrolle ist die Genehmigung der Abrechnung anzuzeigen. Sämtliche Unterlagen sind für eine nachträgliche Kontrolle ein Jahr lang zur Verfügung zu halten. \*
 
-<sup>2</sup> Schlussabrechnungen von Grosskrediten sind im jeweiligen Aufgabenbereich vom Regierungsrat, vom Büro des Grossen Rats beziehungsweise vom Leitungsorgan der Gerichte zu genehmigen und werden von der Finanzkontrolle vorgängig geprüft.
+<sup>2</sup> Schlussabrechnungen von Grosskrediten sind im jeweiligen Aufgabenbereich vom Regierungsrat, vom Büro des Grossen Rats beziehungsweise von der Justizleitung zu genehmigen und werden von der Finanzkontrolle vorgängig geprüft. \*
 
 <sup>3</sup> Die beauftragte Person für Öffentlichkeit und Datenschutz genehmigt die Schlussabrechnungen der Globalkredite des Aufgabenbereichs «Öffentlichkeit und Datenschutz», die Leiterin oder der Leiter der Finanzkontrolle diejenigen des Aufgabenbereichs «Finanzaufsicht». Absatz 1 und 2 gelten sinngemäss. Im Aufgabenbereich «Finanzaufsicht» prüft die externe Revisionsstelle gemäss § 5 des Gesetzes über die Finanzkontrolle (GFK) vom 11. Januar 2005[^3] die Schlussabrechnungen. \*
 
@@ -338,6 +338,9 @@ i.V. Meier
 | 24.06.2008 | 01.11.2008 | § 23 Abs. 1, lit. l) | geändert | 2008 S. 324 |
 | 24.06.2008 | 01.11.2008 | § 24 Abs. 1, lit. k) | aufgehoben | 2008 S. 324 |
 | 24.06.2008 | 01.11.2008 | § 30 Abs. 3 | eingefügt | 2008 S. 324 |
+| 06.12.2011 | 01.01.2013 | § 23 Abs. 3 | geändert | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 30 Abs. 1 | geändert | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 30 Abs. 2 | geändert | 2012/6-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -349,7 +352,10 @@ i.V. Meier
 | § 4 Abs. 1<sup>bis</sup> | 24.06.2008 | 01.12.2007 | eingefügt | 2008 S. 324 |
 | § 6 Abs. 2 | 24.06.2008 | 01.11.2008 | geändert | 2008 S. 324 |
 | § 23 Abs. 1, lit. l) | 24.06.2008 | 01.11.2008 | geändert | 2008 S. 324 |
+| § 23 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
 | § 24 Abs. 1, lit. k) | 24.06.2008 | 01.11.2008 | aufgehoben | 2008 S. 324 |
+| § 30 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
+| § 30 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
 | § 30 Abs. 3 | 24.06.2008 | 01.11.2008 | eingefügt | 2008 S. 324 |
 
 [^1]: SAR 612.100
