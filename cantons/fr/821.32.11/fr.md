@@ -1,93 +1,99 @@
 ---
 jurisdiction: "FR"
 number: "821.32.11"
-title: "Ausführungsreglement zum Gesetz vom 30. November 1979 über das Trinkwasser"
+title: "Reglement über das Trinkwasser"
 lang: "fr"
-version: "1982-01-01"
-source: "https://www.lexfind.ch/tolv/27802/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27807/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5957"
 format: "pdf"
 ---
 
 821.32.11
 Règlement
-du 13 octobre 1981
+du 18 décembre 2012
 
-d’exécution de la loi du 30 novembre 1979 sur l’eau potable
-
+sur l’eau potable (REP)
 Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 30 novembre 1979 sur l’eau potable ;
-Sur la proposition de la Direction de la santé publique et des affaires
-sociales,
+Vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les
+objets usuels et ses ordonnances d’exécution ;
+Vu la loi fédérale du 8 octobre 1982 sur l’approvisionnement économique
+du pays ;
+Vu l’ordonnance fédérale du 20 novembre 1991 sur la garantie de
+l’approvisionnement en eau potable en temps de crise ;
+Vu la loi du 6 octobre 2011 sur l’eau potable (LEP) ;
+Vu la loi du 13 juin 2007 sur la sécurité alimentaire (LSAl) ;
+Sur la proposition de la Direction des institutions, de l’agriculture et des
+forêts,
 
 Arrête :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
-Définition (LEP art. 1 et 2)
-L’eau potable (eau de boisson) est une denrée alimentaire au sens de la
-législation fédérale.
+
+Définition
+
+L’eau potable est une denrée alimentaire au sens de la législation fédérale.
+Elle doit répondre aux exigences de cette législation.
 Art. 2
-Ouvrages (LEP art. 1 let. b)
-Sont des ouvrages, en particulier :
-a) les captages ;
-b) les chambres d’eau ;
-c) les chambres de réception ou de répartition et les chambres
-intermédiaires ;
-d) les puits de pompage ;
-e) les ouvrages de traitement physique tels que les ouvrages servant à la
-décantation ou à la filtration ;
-f) les ouvrages de traitement chimique tels que les ouvrages de
-déferrisation, précipitation, désinfection, chloration, ozonisation ;
-g) les conduites d’eau et les équipements auxiliaires ;
-h) les réservoirs.
+
+Directives
+
+Pour l’établissement des directives prévues par le présent règlement, le
+Service de la sécurité alimentaire et des affaires vétérinaires, par le ou la
+chimiste cantonal-e (ci-après : le Service), se coordonne et collabore avec
+les autres organes concernés.
 
 1
 
 Eau potable – R
 
-Art. 3
-
 821.32.11
 
-Installations intérieures (LEP art. 1 let. c)
+Art. 3
 
-Sont des installations intérieures, en particulier :
-a) les adoucisseurs, les appareils de déminéralisation ;
-b) les appareils pour la vaccination aux silicates, aux phosphates ou à
-d’autres produits autorisés ;
-c) les filtres ;
-d) les appareils de désinfection ;
-e) les appareils pour traitements physico-chimiques.
+Planification cantonale (plan sectoriel des infrastructures d’eau
+potable, PSIEau) (art. 7 LEP)
+a) Coordination des infrastructures d’eau potable existantes
+Le Service peut édicter des directives afin d’assurer un emploi judicieux et
+rationnel des ressources disponibles et une coordination entre les
+communes et/ou les distributeurs.
 Art. 4
-
-Exigences pour l’eau potable dans un réseau de distribution
-(LEP art. 2)
-1 L’eau potable d’un réseau de distribution, traitée ou non traitée, doit
-répondre aux exigences suivantes :
-a) être claire, incolore, sans odeur et sans saveur ;
-b) avoir une oxydabilité inférieure à 6 mg de permanganate par litre,
-calculée comme KMnO4 ;
-c) ne pas contenir d’ammoniaque ou de nitrites décelables ;
-d) avoir une teneur en nitrates inférieure à 40 mg NO3 par litre ;
-e) avoir une turbidité inférieure à 0,5 de silice calculée en unité SiO2 ;
-f) avoir une teneur en germes totaux inférieure à 300 germes par ml ;
-g) ne pas contenir de coliformes et d’entérocoques décelables dans 100
-ml ;
-h) être exempte de germes pathogènes.
-2 En outre, les directives du Manuel suisse des denrées alimentaires sont
-applicables pour les critères tels que : pH, température, agressivité,
-oxygène, fer manganèse, zinc et autres matériaux, chlorures, sulfates,
-phosphates, phénols, hydrocarbures, détergents, ozone ou autres
-substances.
-3 La teneur en chlore dans une eau de réseau chlorée doit être inférieure à
-0,1 mg de chlore actif par litre.
+b) Mesures en temps de crise
+Les mesures à mettre en œuvre en vue d’assurer l’alimentation en eau
+potable en temps de crise sont définies dans l’ordonnance fédérale y
+relative.
 Art. 5
-Eau potable conditionnée (LEP art. 2)
-L’eau potable conditionnée doit répondre, en plus, aux exigences
-suivantes :
-a) l’eau potable adoucie doit avoir une dureté résiduaire d’au moins 8°
-français. Son pH ne doit pas dépasser 9,2 ;
+
+c) Modifications
+
+Lors de modifications du PSIEau, la procédure prévue pour son
+établissement est applicable.
+2 Pour les modifications mineures, en particulier les mises à jour et les
+adaptations formelles à une nouvelle législation, la procédure prévue par la
+loi sur l’aménagement du territoire et les constructions est applicable.
+1
+
+Art. 6
+
+Planification communale (plan des infrastructures d’eau
+potable, PIEP) (art. 8 LEP)
+a) Coordination avec l’aménagement du territoire
+Le PIEP doit faire l’objet des adaptations nécessaires lorsqu’une
+modification du plan d’aménagement local a une incidence sur la
+distribution de l’eau potable.
+Art. 7
+b) Mesures en temps de crise
+Afin d’assurer l’approvisionnement en eau potable en temps de crise, la
+commune et les distributeurs planifient les mesures à prendre
+conformément aux dispositions de l’ordonnance fédérale y relative.
+Art. 8
+
+c) Contenu du PIEP et transmission
+
+Le Service édicte des directives qui précisent les données et les documents
+que doit contenir le PIEP, ainsi que leur présentation, leur forme et leur
+mode de transmission.
 
 2
 
@@ -95,46 +101,43 @@ Eau potable – R
 
 821.32.11
 
-b) l’adjonction de silicates pour des raisons de corrosion est autorisée
-jusqu’à une concentration maximale de 20 mg de silicates par litre,
-calculée comme Na2SiO3 ;
-c) l’adjonction de phosphates (à l’exception de phosphates condensés
-cycliques) pour l’eau destinée à la préparation d’eau chaude, est
-autorisée jusqu’à une concentration maximale de 3 mg de phosphates
-par litre, calculée comme PO43–.
-Art. 6
+CHAPITRE 2
+Organes d’exécution et attributions
+Art. 9
 
-Exigences pour les ouvrages et installations intérieures (LEP
-art. 3)
-1 Les ouvrages doivent répondre aux normes techniques fixées par les
-directives de la Société suisse des ingénieurs de gaz et des eaux (SSIGE),
-soit :
-a) directives pour l’établissement d’installations d’eau W 3 ;
-b) directives pour la construction des conduites d’eau potable W 4 ;
-c) directives pour l’étude, la construction et l’exploitation des réservoirs
-d’eau W 6 ;
-d) directives pour l’étude, l’établissement et l’exploitation de captages de
-source W 10.
-2 Pour les stations de traitement des eaux des lacs ou de rivières, les
-ouvrages doivent être choisis de telle sorte que l’eau traitée réponde dans le
-réseau de distribution aux exigences d’une eau potable.
-3 Les installations intérieures doivent répondre aux exigences de
-l’ordonnance sur le traitement ou conditionnement de l’eau de boisson.
-Art. 7
-Approbation et autorisation (LEP art. 4)
-Les demandes d’approbation pour les ouvrages et d’autorisation pour les
-installations intérieures sont faites sur des formules officielles délivrées par
-le Laboratoire cantonal.
-Art. 8
-
-Contrôle et entretien des ouvrages et des installations
-intérieures (LEP art. 5)
-Le propriétaire d’ouvrages et d’installations intérieures a le devoir de les
-contrôler et de les maintenir en parfait état de fonctionnement, selon les
-directives suivantes de la SSIGE :
-a) directives pour la surveillance sanitaire des distributions d’eau W 1 ;
-b) directives pour l’établissement d’un cahier des charges pour fontainier
-W 11 ;
+Le Service et le ou la chimiste cantonal-e (art. 11 LEP et art. 6
+et 7 LSAl)
+a) En général
+Le ou la chimiste cantonal-e exécute les tâches qui lui sont confiées
+directement par les législations fédérale et cantonale.
+Art. 10
+b) Attributions
+1 Le Service peut être consulté par les communes pour l’établissement du
+PIEP et du dossier des eaux potables.
+2 Le ou la chimiste cantonal-e préavise les projets de construction et de
+transformation, d’une part, des infrastructures d’eau potable (notamment
+ouvrages de captage, de traitement, de pompage, de turbinage, de stockage,
+d’adduction) et, d’autre part, des installations techniques jusqu’à la prise sur
+la conduite principale. Il ou elle assure la coordination avec l’Etablissement
+cantonal d’assurance des bâtiments (ECAB) lorsque les réseaux d’eau
+potable sont également utilisés pour la défense contre l’incendie.
+3 Avant la mise en service de nouveaux ouvrages de captage, de traitement,
+de pompage, de stockage ou de nouvelles installations de traitement, le
+Service procède à une inspection officielle. S’agissant de nouveaux
+captages, il s’assure notamment que les zones de protection ont été établies
+et légalisées.
+4 Le Service peut aussi procéder à des analyses d’eau à la demande de
+particuliers, de distributeurs ou de bureaux d’ingénieurs ou
+d’hydrogéologues.
+Art. 11
+Formation et information
+1 Le Service forme les personnes désignées par les communes et/ou les
+distributeurs pour le prélèvement d’eau potable. Il assure l’information des
+personnes chargées de l’établissement du PIEP et du dossier des eaux
+potables ainsi que celle des personnes chargées du contrôle périodique et de
+l’entretien des infrastructures.
+2 Pour ces tâches, il peut avoir recours à des associations professionnelles
+ou à d’autres spécialistes.
 
 3
 
@@ -142,149 +145,208 @@ Eau potable – R
 
 821.32.11
 
-c) directives pour la surveillance et l’entretien d’installations de
-distribution d’eau W 12.
-CHAPITRE II
-Les communes : compétences et tâches
-Art. 9
+CHAPITRE 3
+Communes
+SECTION 1
+Distribution de l’eau potable et approvisionnement
+Art. 12
 
 Restriction de distribution de l’eau et obligation de se relier à
-un réseau public (LEP art. 8)
+un autre réseau (art. 13 LEP)
 1 Les communes peuvent, pour assurer un approvisionnement suffisant,
-restreindre la distribution d’eau potable ou, si elles ont confié cette tâche à
-un tiers, exiger de lui l’application d’une telle mesure.
-2 Elles peuvent obliger les propriétaires d’habitations louées à des tiers à se
-relier à un réseau public de distribution lorsque l’eau livrée aux locataires
-n’est pas conforme aux exigences pour l’eau potable et qu’une autre
-solution se révèle impossible.
-Art. 10
+imposer des restrictions de distribution ou d’utilisation de l’eau potable ou,
+si elles ont confié cette tâche à un tiers, exiger de lui l’application d’une
+telle mesure.
+2 Elles peuvent obliger les distributeurs actifs sur leur territoire compris
+dans le périmètre défini par le PIEP à se relier à un autre réseau de
+distribution lorsque l’eau livrée n’est pas conforme aux exigences pour
+l’eau potable et qu’une autre solution se révèle impossible.
+3 Les mesures nécessaires en temps de crise demeurent réservées.
 
-Prélèvements pour analyses (LEP art. 10)
+SECTION 2
+Infrastructures d’eau potable, installations techniques et qualité de
+l’eau distribuée
+Art. 13
 
-1 Les communes désignent les personnes qui font les prélèvements d’eau
+Exigences pour les infrastructures d’eau potable et installations
+techniques (art. 20 et 21 LEP)
+1 Les infrastructures d’eau potable et les installations techniques doivent
+répondre aux règles reconnues de la technique. Le Service établit la liste de
+ces règles.
+2 Les infrastructures et les installations techniques doivent être protégées
+contre toute contamination.
+Art. 14
 
-potable.
-2 Elles peuvent requérir le concours du Laboratoire cantonal pour faire les
-
-prélèvements.
-Art. 11
-
-Fréquence des prélèvements et des analyses (LEP art. 10)
-
-1 La fréquence des prélèvements et des analyses est fixée en fonction de
-
-l’importance des ouvrages, de la qualité de l’eau, d’un traitement éventuel
-ou d’autres situations particulières, ainsi que du nombre de consommateurs.
-2 L’eau potable distribuée par des communes ou des sociétés de distribution
-doit être prélevée et analysée au moins à la fréquence suivante :
-a) deux prélèvements annuels jusqu’à 5000 consommateurs ;
-b) six prélèvements annuels dès 5000 consommateurs.
-Chaque prélèvement comprend, en règle générale, deux échantillons
-prélevés dans le réseau, chacun à deux endroits différents.
-3 L’eau potable, distribuée à des tiers par des particuliers, est prélevée et
-analysée au moins une fois tous les cinq ans. Dans ce cas, le prélèvement se
-fait au robinet de l’utilisateur.
-4 Le Laboratoire cantonal peut fixer plus de prélèvements et d’analyses
-lorsque les circonstances ou la protection de la santé l’exigent.
+Conformité des infrastructures d’eau potable et des installations
+techniques
+1 Un dossier conforme à l’exécution doit être remis à la commune et au
+Service à l’achèvement des travaux.
+2 La commune s’assure de la conformité de la construction des
+infrastructures d’eau potable et des installations techniques.
 
 4
 
 Eau potable – R
 
-Art. 12
-
 821.32.11
 
-Eau souillée (LEP art. 11)
+Art. 15
 
-Si l’eau potable est souillée, la commune prend notamment les mesures
-suivantes :
-a) elle fait rechercher par le distributeur la cause de la pollution et la fait
-supprimer aussi rapidement que possible ;
-b) elle avise immédiatement le Laboratoire cantonal ;
-c) si nécessaire, elle coupe l’eau ;
-d) si nécessaire, elle avise les consommateurs sur les mesures adéquates à
-prendre (par exemple cuire l’eau) ;
-e) elle veille à ce que les distributeurs prennent les mesures adaptées au
-genre de pollution ;
-f) elle se conforme aux directives du Laboratoire cantonal.
-Art. 13
+Contrôle et entretien des infrastructures d’eau potable et des
+installations techniques
+Les propriétaires d’infrastructures d’eau potable et d’installations
+techniques ont le devoir de les contrôler et de les maintenir en parfait état
+de fonctionnement.
+Art. 16
+Eau potable distribuée à des tiers (art. 22 al. 1 LEP)
+1 Quiconque distribue de l’eau potable à des tiers sur le territoire communal
+doit s’annoncer à la commune. En outre, dans le cadre des obligations
+d’autocontrôle, il doit régulièrement fournir au Service des échantillons aux
+fins d’analyse.
+2 L’eau potable distribuée à des tiers, traitée ou non traitée, doit répondre
+aux exigences du droit alimentaire.
+3 Les directives du Manuel suisse des denrées alimentaires sont également
+applicables.
+Art. 17
+Fontaines et autres dispositifs situés sur le domaine public
+1 L’eau délivrée par des fontaines et d’autres dispositifs situés sur le domaine
+public doit répondre aux exigences d’une eau potable. Si tel n’est pas le cas,
+elle doit être signalée comme « eau non potable ».
+2 Il incombe à la commune de faire procéder au contrôle de la qualité de
+l’eau alimentant les fontaines et autres dispositifs situés sur le domaine
+public.
+Art. 18
+Prélèvements pour analyses (art. 22 al. 2 LEP)
+Les communes et/ou les distributeurs désignent les personnes qui font les
+prélèvements d’eau potable. Celles-ci doivent avoir été formées par le
+Service.
+Art. 19
 
-Casier des eaux potables (LEP art. 12)
+Fréquence des prélèvements et des analyses (art. 22 al. 2 LEP)
 
-1 Le casier communal des eaux, établi selon schéma suivant, comprend :
+1 La fréquence des prélèvements et des analyses est fixée en fonction de
 
-a) un plan cadastral ou topographique détaillé au 1/5000, sur lequel sont
-dessinés et numérotés : les captages, les chambres d’eau, les chambres
-de réception, de répartition et les chambres intermédiaires, les
-pompages, les réservoirs, le réseau entier avec hydrants et vannes,
-d’autres ouvrages ;
-b) un répertoire des ouvrages avec leurs numéros et noms correspondants,
-y compris les caractéristiques des réservoirs et chambres d’eau ;
-c) les données exactes et les prescriptions pour les installations de
-traitement ;
-d) les données concernant les débits et la température des sources, les
-niveaux des nappes, etc. ;
-e) les rapports d’analyses ;
-f) les protocoles des observations de surveillance ;
-g) les rapports hydrogéologiques et techniques pour autant qu’ils soient
-reconnus nécessaires par le Laboratoire cantonal ou qu’ils existent déjà.
-2 Tout fait susceptible de modifier le casier des eaux potables est
-communiqué au Laboratoire cantonal.
-Art. 14
-Règlement communal (LEP art. 13)
-Le règlement communal relatif à la distribution d’eau potable doit définir
-avec précision l’étendue du réseau de distribution, les conditions de
-raccordement, les droits et obligations des propriétaires des immeubles
+l’importance des infrastructures, de la qualité de l’eau, d’un traitement
+éventuel, de l’analyse et de l’évaluation des risques ou d’autres éléments
+particuliers. Le Service émet des directives à ce sujet.
+2 Le Service peut ordonner plus de prélèvements et d’analyses lorsque les
+circonstances ou la protection de la santé l’exigent.
+Art. 20
+
+Mesures à prendre en présence d’eau souillée (art. 24 LEP)
+a) par le distributeur
+1 Si l’eau potable est souillée ou présente des anomalies, le distributeur
+prend notamment les mesures suivantes :
 5
 
 Eau potable – R
 
 821.32.11
 
-raccordés, ainsi que l’étendue de leur participation aux frais de
-raccordement.
-CHAPITRE III
-Laboratoire cantonal : compétences et tâches
-Art. 15
+a) il fait rechercher la cause de la pollution et la fait supprimer aussi
+rapidement que possible ;
+b) il avise immédiatement le Service et la ou les communes concernées ;
+c) si nécessaire, il met ou fait mettre hors service la ressource contaminée.
+2 Dans tous les cas, il est tenu de se conformer aux instructions du Service.
 
-Assistance du Laboratoire cantonal (LEP art. 14)
+Art. 21
+b) par la commune
+A la suite de la communication du distributeur, ou directement si elle
+distribue l’eau potable elle-même, la commune prend notamment les
+mesures suivantes :
+a) elle informe la population concernée des mesures adéquates à prendre ;
+b) elle veille à ce que les distributeurs prennent les mesures adaptées au
+genre de pollution ;
+c) elle coupe ou fait couper l’eau des fontaines et des autres dispositifs
+situés sur le domaine public, à moins que ceux-ci ne soient déjà munis
+de la mention « eau non potable » ;
+d) une fois la situation redevenue normale, elle informe la population
+concernée de la levée des mesures ordonnées.
+Art. 22
 
-Le Laboratoire cantonal assiste les communes dans l’établissement du
-casier des eaux et les conseille lors de l’examen de projets de construction
-d’ouvrages.
-Art. 16
+Dossier des eaux potables (art. 26 LEP)
 
-Cours d’instruction (LEP art. 15)
+1 Le dossier communal des eaux potables comprend :
 
-1
+a) les documents d’autocontrôle ;
+b) le PIEP ;
+c) le règlement communal de distribution de l’eau potable ;
+d) une liste des distributeurs situés sur le territoire communal et des
+habitations alimentées à la fois par l’eau publique et par l’eau privée ;
+e) le cas échéant, un exemplaire du règlement ou des contrats de
+distribution passés avec un tiers ;
+f) les rapports hydrogéologiques et techniques, à la condition qu’ils soient
+reconnus nécessaires par le Service ou qu’ils existent déjà.
+2 Les données sont transmises au Service selon les directives en la matière.
+3 Le dossier des eaux potables doit être en permanence à la disposition des
 
-Le Laboratoire cantonal organise des cours d’instruction pour les
-personnes désignées par les communes pour le prélèvement d’eau potable,
-pour les personnes chargées de l’établissement du casier des eaux ainsi que
-pour les personnes chargées du contrôle périodique et de l’entretien des
-ouvrages.
-2 Il peut confier l’organisation de tels cours à des associations
-professionnelles ou à d’autres spécialistes.
-CHAPITRE IV
+responsables de la distribution et du Service.
+
+Art. 23
+
+Documents d’autocontrôle
+
+1 Les documents d’autocontrôle sont établis conformément aux exigences
+
+de la législation fédérale sur les denrées alimentaires. Ils contiennent :
+
+6
+
+Eau potable – R
+
+821.32.11
+
+a) une description des responsabilités et de l’organisation de la distribution
+de l’eau potable, avec les cahiers des charges correspondants ;
+b) un schéma hydraulique de l’ensemble du réseau ;
+c) une liste relative à la recherche et à l’identification des dangers ;
+d) l’estimation des risques ;
+e) une liste des points critiques ;
+f) les mesures de maîtrise ;
+g) les instructions de maintenance ;
+h) les instructions pour le contrôle des points critiques ;
+i) les résultats des contrôles et travaux de maintenance ;
+j) les données permettant d’assurer la traçabilité de l’eau fournie ou reçue
+d’autres distributeurs ;
+k) les procédures à suivre en cas de pollution ;
+l) un plan d’échantillonnage (points de prélèvement, ressources
+contrôlées, fréquence, critères d’analyse adaptés à l’analyse des
+dangers) et les résultats des analyses ;
+m) une évaluation annuelle des infrastructures et installations techniques,
+de l’eau, des processus et de l’organisation ainsi que les propositions
+d’amélioration qui en résultent et leur mise en œuvre.
+2 Toutes les mesures prises dans le cadre de l’autocontrôle doivent être
+consignées par écrit ou sous toute autre forme équivalente.
+CHAPITRE 4
 Dispositions finales
-Art. 17
-Abrogations
-Sont abrogés :
-a) les articles 115 à 119 du règlement du 16 mars 1948 d’exécution de la
-loi du 6 mai 1943 sur la police de santé ;
-b) l’article 2 let. b de l’arrêté du 10 avril 1964 organisant le contrôle des
-officines, commerces, locaux et matières placés sous la surveillance de
-l’Etat ;
-c) les articles 10 et 13 de l’arrêté du 15 janvier 1965 d’exécution des lois
-et ordonnances fédérales sur le contrôle des denrées alimentaires.
-Art. 18
+Art. 24
+
+Abrogation
+
+Le règlement du 13 octobre 1981 d’exécution de la loi du 30 novembre
+1979 sur l’eau potable (RSF 821.32.11) est abrogé.
+Art. 25
+Modification
+Le règlement du 28 décembre 1981 d’exécution de la loi sur les communes
+(RSF 140.11) est modifié comme il suit :
+...
+
+7
+
+Eau potable – R
+
+821.32.11
+
+Art. 26
+Adaptation terminologique
+Les organes chargés des publications officielles procèdent, conformément à
+l’article 24 de la loi du 16 octobre 2001 sur la publication des actes
+législatifs (LPAL), à l’adaptation terminologique suivante :
+...
+Art. 27
 
 Entrée en vigueur
 
-1 Le présent règlement entre en vigueur le 1er janvier 1982.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+Le présent règlement entre en vigueur le 1er janvier 2013.
 
-imprimé en livrets.
-
-6
+8
