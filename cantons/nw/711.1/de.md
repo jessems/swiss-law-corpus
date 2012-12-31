@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.1"
 title: "Gesetz zur Erhaltung und Förderung der Gesundheit"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/180973/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/180976/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32114"
 format: "pdf"
 ---
@@ -785,11 +785,10 @@ Inkassostelle und den zuständigen Behörden.
 3 Sofern die Patientin oder der Patient nicht andere Anweisungen gegeben hat oder aus den Umständen nicht auf
 einen Geheimhaltungswillen geschlossen werden muss, wird die Einwilligung vermutet für:
 
-1.
-
-Auskünfte an die nächsten Angehörigen;
-
+1. 21
 2.
+
+Auskünfte an die nächsten Angehörigen und die vertretungsberechtigten Personen gemäss Art. 378 ZGB 11 ;
 
 medizinisch notwendige Auskünfte an Gesundheitsfachpersonen, die zuweisen, mitbehandeln, nachbehandeln oder
 an der Therapie beteiligt sind.
@@ -861,25 +860,20 @@ des Patienten gehandelt wird.
 
 Art. 51
 
-Nicht urteilsfähige Patientinnen und Patienten
+Urteilsunfähige Patientinnen und Patienten 21
 
-1 Sind Patientinnen oder Patienten nicht urteilsfähig, bedürfen medizinische Massnahmen der Zustimmung der
-gesetzlichen Vertretung. Wird die Zustimmung verweigert, kann die behandelnde Person an die Vormundschaftsbehörde
-gelangen, die darüber entscheidet.
-2 Auf die Zustimmung kann verzichtet werden, wenn Gefahr droht und die Zustimmungsberechtigten nicht rechtzeitig
-erreichbar sind oder deren Entscheid nicht rechtzeitig eintrifft.
-3 Fehlt eine gesetzliche Vertretung, sind das Interesse der Patientin oder des Patienten und deren mutmasslicher Wille
-massgebend. Die Meinung der nächsten Angehörigen ist zu berücksichtigen.
-4 Ein in urteilsfähigem Zustand zum Voraus geäusserter Wille ist zu respektieren.
+1 Bei urteilsunfähigen Patientinnen und Patienten richtet sich die Reihenfolge der vertretungsberechtigten Personen,
+die Behandlung in dringlichen Fällen, die Behandlung einer psychischen Störung und das Einschreiten der Kindes- und
+Erwachsenenschutzbehörde nach den Art. 378–381 ZGB 11 .
 
 Art. 52
 
-Urteilsfähige, nicht handlungsfähige Patientinnen und Patienten
+Urteilsfähige, nicht handlungsfähige Patientinnen und Patienten 21
 
-1 Sind Patientinnen oder Patienten urteilsfähig, aber unmündig oder entmündigt, ist bei grösseren oder mit erheblichem
-Risiko verbundenen Eingriffen auch ihre gesetzliche Vertretung zu informieren.
+1 Sind Patientinnen oder Patienten urteilsfähig, aber minderjährig oder umfassend verbeiständet, ist bei grösseren oder
+mit erheblichem Risiko verbundenen Eingriffen auch deren gesetzliche Vertretung zu informieren.
 2 Diese Information kann unterbleiben, wenn die Patientin oder der Patient dies aus wichtigen Gründen verlangt oder
-der Entmündigungsgrund in keinem Zusammenhang mit dem medizinischen Eingriff steht.
+der Verbeiständungsgrund in keinem Zusammenhang mit dem medizinischen Eingriff steht.
 
 Art. 53
 
@@ -893,48 +887,29 @@ durchzuführen, die sie aus medizinischen, pflegerischen oder ethischen Gründen
 
 Art. 54
 
-Patientenverfügung, Sterbehilfe
+Sterbehilfe 21
 
-1 Eine urteilsfähige Person kann schriftlich in einer Patientenverfügung festlegen, welche medizinische Behandlung sie
-im Falle ihrer Urteilsunfähigkeit wünscht oder ablehnt.
-2 Eine von der Patientin oder dem Patienten verfasste Verfügung, in der lebensverlängernde Massnahmen abgelehnt
-werden, ist verbindlich.
-3 Die Patientenverfügung ist unbeachtlich:
-
-1.
-
-soweit eine gewünschte Massnahme gegen eine gesetzliche Vorschrift verstösst;
-
-2.
-
-wenn konkrete Anhaltspunkte dafür bestehen, dass die Patientin oder der Patient in der Zwischenzeit den Willen
-geändert hat.
-
-4 Bei Fragen der Sterbehilfe sind die Richtlinien und Empfehlungen der Schweizerischen Akademie der Medizinischen
-Wissenschaften 10 zu beachten.
-
+Bei Fragen der Sterbehilfe sind die Richtlinien und Empfehlungen der Schweizerischen Akademie der Medizinischen
+Wissenschaften zu beachten.
 Art. 55
 
-Zwangsweise Behandlung
+… 21
 
-Untersuchung, Behandlung und Pflege gegen den erklärten Willen urteilsfähiger Patientinnen oder Patienten
-beziehungsweise der gesetzlichen Vertretung urteilsunfähiger Patientinnen oder Patienten sind nur zulässig, wenn eine
-unmittelbare, akute Lebensgefahr nicht anders abgewendet werden kann.
 Art. 56
 
 Vorzeitige Entlassung auf Antrag
 
 1 Urteilsfähige Patientinnen und Patienten sind auf Antrag vorzeitig zu entlassen, wenn nicht anzunehmen ist, dass sie
 sich oder andere gefährden.
-2 Die vorzeitige Entlassung entmündigter oder urteilsunfähiger unmündiger Patientinnen oder Patienten bedarf der
-Zustimmung der gesetzlichen Vertretung.
+2 Die vorzeitige Entlassung umfassend verbeiständeter oder urteilsunfähiger minderjähriger Patientinnen oder
+Patienten bedarf der Zustimmung der vertretungsberechtigten Person gemäss Art. 378 ZGB 11 . 21
 3 Die vorzeitige Entlassung von Patientinnen oder Patienten, die von einer Behörde eingewiesen wurden, ist nur mit
 deren Zustimmung zulässig.
 4 Die Patientin oder der Patient, die gesetzliche Vertretung oder die einweisende Behörde haben schriftlich die
 Übernahme der Verantwortung für die vorzeitige Entlassung zu erklären.
-5 Vorschriften anderer Erlasse, insbesondere diejenigen über die fürsorgerische Freiheitsentziehung und über die
-übertragbaren Krankheiten bleiben vorbehalten.
+5 Vorschriften anderer Erlasse, insbesondere diejenigen über die fürsorgerische Unterbringung und über die
 
+übertragbaren Krankheiten bleiben vorbehalten. 21
 Art. 57
 
 Vorzeitige Entlassung auf Anordnung
@@ -960,28 +935,21 @@ Freiwilliger Eintritt und Austritt psychisch kranker und suchtkranker Personen
 
 1 Psychisch kranke oder suchtkranke Patientinnen und Patienten, die auf eigenen Wunsch in stationäre Einrichtungen
 eintreten, haben ihren Willen, sich untersuchen, behandeln und pflegen zu lassen, schriftlich zu erklären.
-2 Sie können jederzeit ihren Austritt verlangen.
+2 Die Zurückbehaltung freiwillig eingetretener Personen richtet sich nach Art. 427 ZGB 11 . 21
 
 Art. 59
 
-Zwangsweise Einweisung und Entlassung
+Zwangsweise Einweisung und Entlassung 21
 
 Für die zwangsweise Einweisung sowie die Entlassung zwangsweise eingewiesener Patientinnen oder Patienten gelten
-die Bestimmungen über die fürsorgerische Freiheitsentziehung gemäss dem Zivilgesetzbuch 11 und die Bestimmungen
-des Strafgesetzbuches 9 .
+die Bestimmungen des ZGB 11 über die fürsorgerische Unterbringung.
 Art. 60
 
-Einschränkung der Freiheit
+Einschränkung der Freiheit 21
 
-1 Die Freiheit der Patientinnen und Patienten darf nur eingeschränkt werden, sofern und soweit dies zum Schutz der
-Gesundheit oder Sicherheit der Betroffenen oder von Dritten erforderlich ist.
-2 Zwangsmassnahmen wie physischer Zwang, Fixation, Isolation und Zwangsmedikation dürfen nur angewendet
-werden, um eine unmittelbare, akute Gefahr für Leib und Leben der Patientin oder des Patienten sowie Dritter
-abzuwenden oder eine schwerwiegende, akute Störung des Zusammenlebens zu beseitigen.
-3 Zwangsmassnahmen dürfen nur so lange angewendet werden, als die Notsituation andauert. Sie sind in den
-Krankenunterlagen festzuhalten. Dabei sind insbesondere Art und Dauer der Massnahme, Gründe und verantwortliche
-Person aufzuzeichnen.
-4 Der mündliche und schriftliche Verkehr der Patientin oder des Patienten mit ihren Angehörigen und Dritten kann
+1 Die Voraussetzungen für die Einschränkung der Bewegungsfreiheit, die Protokollierung der Einschränkung sowie die
+Information darüber richten sich nach Art. 383 f. ZGB 11 .
+2 Der mündliche und schriftliche Verkehr der Patientin oder des Patienten mit ihren Angehörigen und Dritten kann
 ärztlicher Kontrolle unterstellt und eingeschränkt werden, sofern es zum Schutz der Patientin oder des Patienten sowie
 von Drittpersonen notwendig ist. Davon ausgenommen ist der Verkehr mit Behörden und Rechtsvertreterinnen oder
 Rechtsvertretern.
@@ -991,7 +959,8 @@ Art. 61
 Rechtsschutz
 
 1 Die Anordnung einer Massnahme gemäss Art. 60 kann mittels Beschwerde bei der für die gerichtliche Beurteilung
-von fürsorgerischen Freiheitsentziehungen zuständige Instanz angefochten werden.
+
+von fürsorgerischen Unterbringungen zuständigen Instanz angefochten werden. 21
 2 Bei Zwangsmassnahmen kann die Patientin oder der Patient eine nachträgliche gerichtliche Überprüfung verlangen.
 
 C.
@@ -1003,7 +972,6 @@ Art. 62
 Transplantation
 
 1 Die Transplantation von Organen, Geweben oder Zellen richtet sich nach den Bestimmungen des
-
 Transplantationsgesetzes 4 .
 2 Der Regierungsrat regelt die Zuständigkeiten sowie die Organisation und Koordination im Zusammenhang mit
 Transplantationen.
@@ -1040,6 +1008,7 @@ Gesundheitszustandes der Einzelpersonen und der Gesamtbevölkerung insbesondere 
 Sexualpädagogik, psychische Gesundheit, Ernährung, Bewegung und Entspannung.
 2 Die Gesundheitsförderung bezweckt, die Potentiale der Gesundheit zu erfassen und zu stärken. Sie setzt sowohl bei
 den Verhaltensweisen als auch bei den Verhältnissen an, in denen Einzelpersonen und die Gesamtbevölkerung leben.
+
 3 Die Prävention hat zum Ziel, Gesundheitsgefährdungen frühzeitig zu erkennen, das Eintreten von Erkrankungen und
 Unfällen zu verhindern sowie das Ausmass von deren Folgen zu vermindern.
 
@@ -1175,9 +1144,9 @@ Massnahmen gegen übertragbare Krankheiten
 1 Die Kantonsärztin oder der Kantonsarzt leitet die Massnahmen gegen übertragbare Krankheiten.
 2 Die Direktion kann die Durchführung von Massnahmen zur Verhütung und Bekämpfung übertragbarer Krankheiten
 den Gesundheitsbehörden der Gemeinden, den Ärztinnen und Ärzten sowie Apothekerinnen und Apothekern übertragen
-
 sowie andere Organisationen damit beauftragen. Der Kanton leistet Beiträge an die Kosten, die den Beauftragten
 dadurch entstehen.
+
 Art. 75
 
 2. Zwangsmassnahmen
@@ -1268,7 +1237,6 @@ Herstellungsbewilligung, Meldepflicht
 1 Die Bewilligungspflicht richtet sich nach dem Heilmittelgesetz 3 .
 2 Bewilligungen zur Herstellung von Arzneimitteln nach Formula magistralis, Formula officinalis oder nach eigener
 Formel werden auf Antrag der Kantonsapothekerin oder des Kantonsapothekers vom Amt erteilt.
-
 3 Nach eigener Formel (Hausspezialitäten) in kleinen Mengen hergestellte Arzneimittel sind der Kantonsapothekerin
 oder dem Kantonsapotheker zu melden. Dabei sind die Inhaltstoffe der Arzneimittel qualitativ und quantitativ zu
 deklarieren.
@@ -1328,8 +1296,8 @@ Abgabe nicht verschreibungspflichtiger Arzneimittel
 Amtes Arzneimittel der Kategorie C abgeben, wenn die nächste öffentliche Apotheke mit einem öffentlichen
 Verkehrsmittel nicht mit einem angemessenen Zeitaufwand erreichbar ist.
 2 Weitere Personen gestützt auf Art. 25 HMG 3 dürfen nicht verschreibungspflichtige Arzneimittel gemäss der Liste
-
 des Schweizerischen Heilmittelinstituts abgeben.
+
 Art. 86
 
 Abgabebeschränkung
@@ -1522,3 +1490,7 @@ Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575, in Kraft
 20
 
 NG 742.1
+
+21
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
