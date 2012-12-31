@@ -1,342 +1,286 @@
 ---
 jurisdiction: "SG"
 number: "216.11"
-title: "Personalverordnung der Pädagogischen Hochschule des Kantons St.Gallen"
+title: "Personalverordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/74740/de"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.11/versions/1131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14818"
-format: "pdf"
+format: "lexwork"
 ---
 
 216.11
 
-Personalverordnung der Pädagogischen Hochschule des Kantons
-St.Gallen1
-vom 28. Juni 20052
+Personalverordnung der Pädagogischen Hochschule St.Gallen\*
+
+vom 28.06.2005 (Stand 01.01.2013)
+
 Die Regierung des Kantons St.Gallen
+
 erlässt
-als Verordnung:
 
-I. Grundlagen
-Geltungsbereich
-Art. 1.3
-1 Dieser Erlass regelt das Arbeitsverhältnis des Personals der Pädagogischen
-Hochschule St.Gallen.
-Art. 2.4
+als Verordnung:[^1]
 
-II. Arbeitsverhältnis5
-1. Allgemeines
-Rechtsnatur
-Art. 3.6
-1 Das Arbeitsverhältnis ist öffentlich-rechtlich und wird durch schriftlichen
-Arbeitsvertrag begründet.
-Zuständigkeit
-Art. 4.7
-1 Für das Arbeitsverhältnis der Rektoratsmitglieder und der Dozierenden mit
-unbefristetem Arbeitsverhältnis ist der Hochschulrat zuständig.
-2 Für das Arbeitsverhältnis des übrigen Personals ist die Rektorin oder der
-Rektor zuständig.
-Beendigung
-Art. 5.8
-1 Das Arbeitsverhältnis kann mit einer Frist von drei Monaten auf das Ende
-des Semesters gekündigt werden.
-2 Der Altersrücktritt erfolgt auf das Ende des Semesters.
-Semester- und Schuljahresbeginn
-Art. 6.9
-1
-In personalrechtlicher Hinsicht beginnen das Schuljahr und das
-Wintersemester am 1. September, das Sommersemester am 1. März.
-Versicherungskasse
-Art. 7.
-1 Das Personal wird bei der Versicherungskasse für das Staatspersonal
-versichert.
-Tätigkeiten ausserhalb des Arbeitsverhältnisses
-Art. 7a.10
-1 Die Mitarbeitenden üben keine Tätigkeiten ausserhalb des
-Arbeitsverhältnisses aus, welche die Erfüllung ihrer Aufgaben oder die
-Unabhängigkeit von Lehre und Forschung beeinträchtigen oder
-beeinträchtigen könnten.
-2
-Sie melden der Rektorin oder dem Rektor vorgängig:
-a) Organfunktionen in Organisationen, die einen wirtschaftlichen Zweck
-verfolgen;
-b) Funktionen und Nebenbeschäftigungen in Non-Profit-Organisationen;
-c) entgeltliche Nebenbeschäftigungen;
-d) Ausübung von öffentlichen Ämtern.
-3 Die Rektorin oder der Rektor kann die Ausübung der Tätigkeit untersagen
-oder Auflagen festlegen, wenn sich diese nachteilig auf die Erfüllung der
-Aufgaben auswirkt oder auswirken könnte oder sich mit den Interessen der
-Hochschule nicht verträgt.
+# (1.) I. Grundlagen
 
-4 Zeitintensive Tätigkeiten von Rektoratsmitgliedern und Dozierenden mit
+###### Art. 1\* Geltungsbereich
 
-unbefristetem Arbeitsverhältnis bedürfen der Genehmigung des
-Hochschulrates. Die Rektorin oder der Rektor stellt Antrag.
+<sup>1</sup> Dieser Erlass regelt das Arbeitsverhältnis des Personals der Pädagogischen Hochschule St.Gallen.
 
-2. Rektorat
-Lohn
-Art. 8.11
-1
-Der Lohn des Rektorats mit Ausnahme der Konventsvertretung wird vom
-Hochschulrat festgelegt.
+###### Art. 2\* …
 
-3. Dozierende
-Anforderungen
-Art. 9.12
-1 Dozierende in Studiengängen für Lehrpersonen des Kindergartens und der
-Primarschule verfügen über einen Hochschulabschluss im zu unterrichtenden
-Fachgebiet, über hochschuldidaktische Qualifikationen sowie in der Regel
-über ein Lehrdiplom und Unterrichtserfahrung. Vom Hochschulabschluss
-kann im Einzelfall, insbesondere in den Bereichen Stufen- und Fachdidaktik,
-abgewichen werden, wenn die fachliche Eignung auf andere Art
-nachgewiesen wird.13
-2 Dozierende in Studiengängen für Lehrpersonen der Sekundarstufe I
-verfügen über einen Hochschulabschluss im zu unterrichtenden Fachgebiet
-sowie über hochschuldidaktische Qualifikationen. Dozierende für die
-fachdidaktische Ausbildung verfügen darüber hinaus über eine Promotion in
-Fachdidaktik oder über ein Lehrdiplom und Unterrichtserfahrung.14
-Jahresarbeitszeit
-Art. 10.15
-1
-Die Jahresarbeitszeit der Dozierenden beträgt bei einem Beschäftigungsgrad
-von 100 Prozent nach Abzug von Feiertagen und Ferien 1921 Stunden.
-2 Ab Beginn des Kalenderjahres, in dem das 50. Altersjahr vollendet wird,
-reduziert sich die Jahresarbeitszeit auf 1879 Stunden, ab Beginn des
-Kalenderjahres, in dem das 60. Altersjahr vollendet wird, auf 1862 Stunden.
-3
-Bei Teilzeitbeschäftigten wird die Jahresarbeitszeit aufgrund des reduzierten
-Beschäftigungsgrades ermittelt.
-Hauptamtliche Dozierende
-Art. 11.16
-1
-Dozierende mit einem Beschäftigungsgrad von wenigstens 50 Prozent
-können zu hauptamtlichen Dozierenden gewählt werden.
-2 Das Arbeitsverhältnis ist in der Regel unbefristet.
-Nebenamtliche Dozierende
-Art. 12.17
-1
-Nebenamtliche Dozierende sind:
-a) nebenamtliche Dozierende mit unbefristetem Arbeitsverhältnis;
-b) nebenamtliche Dozierende mit befristetem Arbeitsverhältnis.
-2
-Das Arbeitsverhältnis ist befristet, wenn:
-1. Dozierende ihre Ausbildung noch nicht abgeschlossen haben;
-2. das Ende bereits bei der Begründung feststeht;
-3. der Umfang des Pensums nicht auf Dauer gesichert ist.
-Einstufung
-Art. 13.18
-1
-Die Einstufung erfolgt nach den bezeichneten Lohnklassen des
-Staatspersonals.
-2
-Bei der Einstufung werden berücksichtigt:
-a) Ausbildung;
-b) Berufserfahrung;
-c) Leistungsauftrag;
-d) Leistung und
-e) Verantwortlichkeit.
-3 Der Hochschulrat kann Ausnahmen bewilligen.
-4
-Die Voraussetzung zur Beförderung der Dozierenden in eine höhere
-Lohnstufe bzw. Lohnklasse ist wenigstens das Prädikat «gute Leistungen» in
-der Gesamtbeurteilung.
-5
-Hauptamtliche Dozierende können in die Lohnklassen 23 bis 31 eingestuft
-werden, nebenamtliche Dozierende in die Lohnklassen 22 bis 30.
+# (2.) II. Arbeitsverhältnis\*
 
-Ausnahmsweise können hauptamtliche Dozierende, deren Leistungen sowohl
-in der Lehre als auch in der Forschung und Entwicklung mit dem Prädikat
-«sehr gute Leistungen» beurteilt werden, in die Lohnklasse 32 eingestuft
-werden.
-6 Einstufung und Beförderung in eine höhere Lohnklasse werden von der
-Rektorin oder vom Rektor beantragt und vom Hochschulrat beschlossen.
+## (2.1.) 1. Allgemeines
 
-Funktionszulage
-Art. 14.
-1
-Der Hochschulrat regelt die ständige Funktionszulage für Mitglieder der
-Schulleitung und für weitere Organisationseinheiten.
-Weiterbildungsurlaub
-Art. 14a.19
-1
-Dozierende mit unbefristetem Arbeitsverhältnis haben nach dem zehnten
-Arbeitsjahr Anspruch auf einen bezahlten Weiterbildungsurlaub von sechs
-Monaten. Die Rektorin oder der Rektor erteilt die Bewilligung gestützt auf
-ein Programm.
-2 Die Rektorin oder der Rektor kann im Ausnahmefall einer Dozentin oder
-einem Dozenten vor Ende des zehnten Arbeitsjahres einen bezahlten
-Weiterbildungsurlaub bewilligen. Endet das Arbeitsverhältnis vor Ablauf des
-zehnten Arbeitsjahres, wird eine anteilmässige Rückzahlung geleistet.
-3
-Der Weiterbildungsurlaub wird längstens bis zum Erreichen des
-58. Altersjahres gewährt.
-4 Die Rektorin oder der Rektor kann für Dozierende mit unbefristetem
-Arbeitsverhältnis einen Weiterbildungsurlaub anordnen. Die Rektorin oder der
-Rektor bestimmt das Programm in Absprache mit der Dozentin oder dem
-Dozenten.
-Forschungssemester
-Art. 14b.20
-1
-Dozierende, die in Erfüllung ihres Leistungsauftrags regelmässig mit einem
-massgeblichen Anteil in der Forschung tätig sind, können durch die Rektorin
-oder den Rektor in der Regel alle acht Jahre für ein Forschungssemester von
-der Lehre befreit werden.
-2
-Die Freistellung wird längstens bis zum Erreichen des 58. Altersjahres
-gewährt.
-Urheberrechtlich geschützte Werke
-Art. 14c.21
-1
-Die Rechte an urheberrechtlich geschützten Werken stehen der Urheberin
-oder dem Urheber zu, soweit keine anderslautende Vereinbarung getroffen ist
-oder soweit sie nicht im Arbeitsvertrag an die Hochschule übertragen worden
-sind. Die Hochschule kann eine angemessene Beteiligung an einem
-erheblichen Gewinn verlangen.
-2
-Die Rechte an Computerprogrammen, die in Erfüllung des Arbeitsvertrags
-geschaffen wurden, stehen der Hochschule zu. Die Urheberin oder der
-Urheber kann angemessen am Gewinn beteiligt werden.
-3
-Die Rektorin oder der Rektor legt die angemessene Abgeltung der
-Inanspruchnahme von Personal und Infrastruktur fest.
+###### Art. 3\* Rechtsnatur
 
-4. Wissenschaftliche Mitarbeitende
-Anforderung
-Art. 15.
-1
-Wissenschaftliche Mitarbeitende verfügen über eine abgeschlossene
-Hochschulbildung.
-2
-Mit tutoriellen Aufgaben können Studierende und Lehrpersonen der
-Zielstufe beauftragt werden.
-Einstufung
-Art. 16.
-1 Die Einstufung der wissenschaftlichen Mitarbeitenden erfolgt durch die
-Rektorin oder den Rektor. Wissenschaftliche Mitarbeitende können in die
-Lohnklassen 17 bis 28 eingestuft werden. Im Übrigen wird Art. 13 dieses
-Erlasses sinngemäss angewendet.
-Urheberrechtlich geschützte Werke
-Art. 16a.22
-1
-Für wissenschaftliche Mitarbeitende wird Art. 14c dieses Erlasses
-sachgemäss angewendet.
+<sup>1</sup> Das Arbeitsverhältnis ist öffentlich-rechtlich und wird durch schriftlichen Arbeitsvertrag begründet.
 
-5. Praktikumslehrpersonen
-Anforderung
-Art. 17.
-1
-Praktikumslehrpersonen sind Lehrende auf der Zielstufe, die für die
-Betreuung von Studierenden der Praktika in den berufspraktischen Studien
-verantwortlich und für ihre Aufgabe als Praktikumslehrperson qualifiziert
-worden sind.
-Lohn
-Art. 18.23
-1
-Die Praktikumslehrpersonen werden nach den durch den Hochschulrat
-festgelegten Ansätzen je Praktikum entschädigt.
+###### Art. 4\* Zuständigkeit
 
-6. Weiteres Personal
-Weiteres Personal
-Art. 19.24
-1
-Volksschul-Lehrpersonen, die an der Pädagogischen Hochschule St.Gallen
-tätig sind, werden nach dem Gesetz über die Besoldung der Volksschullehrer
-vom 30. November 197125 eingestuft. Sie können Funktionszulagen erhalten.
-2
-Administrative und technische Mitarbeitende werden nach der
-Personalverordnung vom 13. Dezember 201126 eingestuft.
-3
-In der Personalverordnung der Pädagogischen Hochschule des Kantons
-St.Gallen vom 28. Juni 2005 27 wird mit Ausnahme der Schlussbestimmungen
-unter Anpassung an den Text ersetzt:
-a) «Anstellung» und «Anstellungsverhältnis» durch «Arbeitsverhältnis»;
-b) «Besoldung» durch «Lohn».
+<sup>1</sup> Für das Arbeitsverhältnis der Rektoratsmitglieder und der Dozierenden mit unbefristetem Arbeitsverhältnis ist der Hochschulrat zuständig.
 
-III. Schlussbestimmungen
-Reglement
-Art. 20.
-1
-Der Hochschulrat erlässt ein Reglement zur Umsetzung dieses Erlasses.
-Aufhebung bisherigen Rechts
-Art. 21.
-1 Aufgehoben werden:
-a) Vollzugsverordnung zum Gesetz über die Pädagogische Hochschule vom
-17. März 198128;
-b) Ergänzende Dienst- und Besoldungsverordnung für die Inhaber von
-Schulämtern und die Dozenten der Pädagogischen Hochschule vom
-29. März 198329;
-c) Personalverordnung der Pädagogischen Hochschule Rorschach vom
-18. März 200330.
-Übergangsbestimmung
-Art. 22.
-1
-Das Personal der bisherigen Pädagogischen Hochschule für die Ausbildung
-der Oberstufenlehrkräfte, das ab 1. September 2007 in einem Dienstverhältnis
-zur Pädagogischen Hochschule des Kantons St.Gallen steht, wird auf
-1. September 2007 nach der Personalverordnung der Pädagogischen
-Hochschule des Kantons St.Gallen eingestuft.
-2
-Soweit sich eine tiefere Besoldung als die bisherige Besoldung samt
-unbefristeter Zulagen ergibt, wird in der Höhe der Differenz eine
-Korrekturzulage ausgerichtet. Die Korrekturzulage vermindert sich im
-Folgenden um Erhöhungen der neuen Besoldung und entfällt, wenn die neue
-Besoldung die bisherige Besoldung erreicht.
-Vollzugsbeginn
-Art. 23.
-1 Dieser Erlass wird nach Genehmigung durch den Kantonsrat 31 ab
-1. September 2007 angewendet.
-Im Namen der Regierung,
-Der Präsident:
-Willi Haag
-Der Staatssekretär:
-lic. iur. Martin Gehrer
+<sup>2</sup> Für das Arbeitsverhältnis des übrigen Personals ist die Rektorin oder der Rektor zuständig.
 
-Der Kantonsrat des Kantons St.Gallen
-beschliesst:
-1. Die Personalverordnung der Pädagogischen Hochschule des Kantons
-St.Gallen vom 28. Juni 2005 wird genehmigt.
-2. Dieser Erlass wird mit dem Gesetz über die Pädagogische Hochschule des
-Kantons St.Gallen vom 19. April 200632 angewendet.
-Der Präsident des Kantonsrates:
-Prof. Dr. Silvano Möckli
-Der Staatssekretär:
-lic. iur. Martin Gehrer
+###### Art. 5\* Beendigung
 
-1 Fassung gemäss Nachtrag.
-2 Vom Kantonsrat genehmigt am 22. Februar 2006; in Vollzug ab
-1. September 2007. Geändert durch Nachtrag vom 28. August 2012, nGS 47119.
-3 Fassung gemäss Nachtrag.
-4 Aufgehoben durch Nachtrag.
-5 Fassung gemäss Nachtrag.
-6 Fassung gemäss Nachtrag.
-7 Fassung gemäss Nachtrag.
-8 Fassung gemäss Nachtrag.
-9 Fassung gemäss Nachtrag.
-10 Eingefügt durch Nachtrag.
-11 Fassung gemäss Nachtrag.
-12 Fassung gemäss Nachtrag.
-13 Art. 6 des Reglementes über die Anerkennung von Hochschuldiplomen
-für Lehrkräfte der Vorschulstufe und der Primarstufe der Schweizerischen
-Konferenz der kantonalen Erziehungsdirektoren, sGS 230.323.
-14 Art. 7 des Reglementes über die Anerkennung von Hochschuldiplomen
-für Lehrkräfte der Sekundarstufe I der Schweizerischen Konferenz der
-kantonalen Erziehungsdirektoren, sGS 230.324.
-15 Fassung gemäss Nachtrag.
-16 Fassung gemäss Nachtrag.
-17 Fassung gemäss Nachtrag.
-18 Fassung gemäss Nachtrag.
-19 Eingefügt durch Nachtrag.
-20 Eingefügt durch Nachtrag.
-21 Eingefügt durch Nachtrag.
-22 Eingefügt durch Nachtrag.
-23 Fassung gemäss Nachtrag.
-24 Fassung gemäss Nachtrag.
-25 sGS 213.51.
-26 sGS 143.11.
-27 sGS 216.11.
-28 nGS 16-24 und 31-31 (sGS 215.21).
-29 nGS 18-28, 24-28, 31-31, 38-40, 39-67 (sGS 143.5).
-30 sGS 216.11.
-31 Art. 7 Abs. 2 Bst. d Ziff. 2 GPHSG.
-32 sGS 216.0.
+<sup>1</sup> Das Arbeitsverhältnis kann mit einer Frist von drei Monaten auf das Ende des Semesters gekündigt werden.
+
+<sup>2</sup> Der Altersrücktritt erfolgt auf das Ende des Semesters.
+
+###### Art. 6\* Semester- und Schuljahresbeginn
+
+<sup>1</sup> In personalrechtlicher Hinsicht beginnen das Schuljahr und das Wintersemester am 1. September, das Sommersemester am 1. März.
+
+###### Art. 7 Versicherungskasse
+
+<sup>1</sup> Das Personal wird bei der Versicherungskasse für das Staatspersonal versichert.
+
+###### Art. 7a\* Tätigkeiten ausserhalb des Arbeitsverhältnisses
+
+<sup>1</sup> Die Mitarbeitenden üben keine Tätigkeiten ausserhalb des Arbeitsverhältnisses aus, welche die Erfüllung ihrer Aufgaben oder die Unabhängigkeit von Lehre und Forschung beeinträchtigen oder beeinträchtigen könnten.
+
+<sup>2</sup> Sie melden der Rektorin oder dem Rektor vorgängig:
+
+- a) Organfunktionen in Organisationen, die einen wirtschaftlichen Zweck verfolgen;
+- b) Funktionen und Nebenbeschäftigungen in Non-Profit-Organisationen;
+- c) entgeltliche Nebenbeschäftigungen;
+- d) Ausübung von öffentlichen Ämtern.
+
+<sup>3</sup> Die Rektorin oder der Rektor kann die Ausübung der Tätigkeit untersagen oder Auflagen festlegen, wenn sich diese nachteilig auf die Erfüllung der Aufgaben auswirkt oder auswirken könnte oder sich mit den Interessen der Hochschule nicht verträgt.
+
+<sup>4</sup> Zeitintensive Tätigkeiten von Rektoratsmitgliedern und Dozierenden mit unbefristetem Arbeitsverhältnis bedürfen der Genehmigung des Hochschulrates. Die Rektorin oder der Rektor stellt Antrag.
+
+## (2.2.) 2. Rektorat
+
+###### Art. 8\* Lohn
+
+<sup>1</sup> Der Lohn des Rektorats mit Ausnahme der Konventsvertretung wird vom Hochschulrat festgelegt.
+
+## (2.3.) 3. Dozierende
+
+###### Art. 9\* Anforderungen
+
+<sup>1</sup> Dozierende in Studiengängen für Lehrpersonen des Kindergartens und der Primarschule verfügen über einen Hochschulabschluss im zu unterrichtenden Fachgebiet, über hochschuldidaktische Qualifikationen sowie in der Regel über ein Lehrdiplom und Unterrichtserfahrung. Vom Hochschulabschluss kann im Einzelfall, insbesondere in den Bereichen Stufen- und Fachdidaktik, abgewichen werden, wenn die fachliche Eignung auf andere Art nachgewiesen wird.[^2]
+
+<sup>2</sup> Dozierende in Studiengängen für Lehrpersonen der Sekundarstufe I verfügen über einen Hochschulabschluss im zu unterrichtenden Fachgebiet sowie über hochschuldidaktische Qualifikationen. Dozierende für die fachdidaktische Ausbildung verfügen darüber hinaus über eine Promotion in Fachdidaktik oder über ein Lehrdiplom und Unterrichtserfahrung.[^3]
+
+###### Art. 10\* Jahresarbeitszeit
+
+<sup>1</sup> Die Jahresarbeitszeit der Dozierenden beträgt bei einem Beschäftigungsgrad von 100 Prozent nach Abzug von Feiertagen und Ferien 1921 Stunden.
+
+<sup>2</sup> Ab Beginn des Kalenderjahres, in dem das 50. Altersjahr vollendet wird, reduziert sich die Jahresarbeitszeit auf 1879 Stunden, ab Beginn des Kalenderjahres, in dem das 60. Altersjahr vollendet wird, auf 1862 Stunden.
+
+<sup>3</sup> Bei Teilzeitbeschäftigten wird die Jahresarbeitszeit aufgrund des reduzierten Beschäftigungsgrades ermittelt.
+
+###### Art. 11\* Hauptamtliche Dozierende
+
+<sup>1</sup> Dozierende mit einem Beschäftigungsgrad von wenigstens 50 Prozent können zu hauptamtlichen Dozierenden gewählt werden.
+
+<sup>2</sup> Das Arbeitsverhältnis ist in der Regel unbefristet.
+
+###### Art. 12\* Nebenamtliche Dozierende
+
+<sup>1</sup> Nebenamtliche Dozierende sind:
+
+- a) nebenamtliche Dozierende mit unbefristetem Arbeitsverhältnis;
+- b) nebenamtliche Dozierende mit befristetem Arbeitsverhältnis.
+
+<sup>2</sup> Das Arbeitsverhältnis ist befristet, wenn:
+
+- 1. Dozierende ihre Ausbildung noch nicht abgeschlossen haben;
+- 2. das Ende bereits bei der Begründung feststeht;
+- 3. der Umfang des Pensums nicht auf Dauer gesichert ist.
+
+###### Art. 13\* Einstufung
+
+<sup>1</sup> Die Einstufung erfolgt nach den bezeichneten Lohnklassen des Staatspersonals.
+
+<sup>2</sup> Bei der Einstufung werden berücksichtigt:
+
+- a) Ausbildung;
+- b) Berufserfahrung;
+- c) Leistungsauftrag;
+- d) Leistung und
+- e) Verantwortlichkeit.
+
+<sup>3</sup> Der Hochschulrat kann Ausnahmen bewilligen.
+
+<sup>4</sup> Die Voraussetzung zur Beförderung der Dozierenden in eine höhere Lohnstufe bzw. Lohnklasse ist wenigstens das Prädikat «gute Leistungen» in der Gesamtbeurteilung.
+
+<sup>5</sup> Hauptamtliche Dozierende können in die Lohnklassen 23 bis 31 eingestuft werden, nebenamtliche Dozierende in die Lohnklassen 22 bis 30. Ausnahmsweise können hauptamtliche Dozierende, deren Leistungen sowohl in der Lehre als auch in der Forschung und Entwicklung mit dem Prädikat «sehr gute Leistungen» beurteilt werden, in die Lohnklasse 32 eingestuft werden.
+
+<sup>6</sup> Einstufung und Beförderung in eine höhere Lohnklasse werden von der Rektorin oder vom Rektor beantragt und vom Hochschulrat beschlossen.
+
+###### Art. 14 Funktionszulage
+
+<sup>1</sup> Der Hochschulrat regelt die ständige Funktionszulage für Mitglieder der Schulleitung und für weitere Organisationseinheiten.
+
+###### Art. 14a\* Weiterbildungsurlaub
+
+<sup>1</sup> Dozierende mit unbefristetem Arbeitsverhältnis haben nach dem zehnten Arbeitsjahr Anspruch auf einen bezahlten Weiterbildungsurlaub von sechs Monaten. Die Rektorin oder der Rektor erteilt die Bewilligung gestützt auf ein Programm.
+
+<sup>2</sup> Die Rektorin oder der Rektor kann im Ausnahmefall einer Dozentin oder einem Dozenten vor Ende des zehnten Arbeitsjahres einen bezahlten Weiterbildungsurlaub bewilligen. Endet das Arbeitsverhältnis vor Ablauf des zehnten Arbeitsjahres, wird eine anteilmässige Rückzahlung geleistet.
+
+<sup>3</sup> Der Weiterbildungsurlaub wird längstens bis zum Erreichen des 58. Altersjahres gewährt.
+
+<sup>4</sup> Die Rektorin oder der Rektor kann für Dozierende mit unbefristetem Arbeitsverhältnis einen Weiterbildungsurlaub anordnen. Die Rektorin oder der Rektor bestimmt das Programm in Absprache mit der Dozentin oder dem Dozenten.
+
+###### Art. 14b\* Forschungssemester
+
+<sup>1</sup> Dozierende, die in Erfüllung ihres Leistungsauftrags regelmässig mit einem massgeblichen Anteil in der Forschung tätig sind, können durch die Rektorin oder den Rektor in der Regel alle acht Jahre für ein Forschungssemester von der Lehre befreit werden.
+
+<sup>2</sup> Die Freistellung wird längstens bis zum Erreichen des 58. Altersjahres gewährt.
+
+###### Art. 14c\* Urheberrechtlich geschützte Werke
+
+<sup>1</sup> Die Rechte an urheberrechtlich geschützten Werken stehen der Urheberin oder dem Urheber zu, soweit keine anderslautende Vereinbarung getroffen ist oder soweit sie nicht im Arbeitsvertrag an die Hochschule übertragen worden sind. Die Hochschule kann eine angemessene Beteiligung an einem erheblichen Gewinn verlangen.
+
+<sup>2</sup> Die Rechte an Computerprogrammen, die in Erfüllung des Arbeitsvertrags geschaffen wurden, stehen der Hochschule zu. Die Urheberin oder der Urheber kann angemessen am Gewinn beteiligt werden.
+
+<sup>3</sup> Die Rektorin oder der Rektor legt die angemessene Abgeltung der Inanspruchnahme von Personal und Infrastruktur fest.
+
+## (2.4.) 4. Wissenschaftliche Mitarbeitende
+
+###### Art. 15 Anforderung
+
+<sup>1</sup> Wissenschaftliche Mitarbeitende verfügen über eine abgeschlossene Hochschulbildung.
+
+<sup>2</sup> Mit tutoriellen Aufgaben können Studierende und Lehrpersonen der Zielstufe beauftragt werden.
+
+###### Art. 16 Einstufung
+
+<sup>1</sup> Die Einstufung der wissenschaftlichen Mitarbeitenden erfolgt durch die Rektorin oder den Rektor. Wissenschaftliche Mitarbeitende können in die Lohnklassen 17 bis 28 eingestuft werden. Im Übrigen wird Art. 13 dieses Erlasses sinngemäss angewendet.
+
+###### Art. 16a\* Urheberrechtlich geschützte Werke
+
+<sup>1</sup> Für wissenschaftliche Mitarbeitende wird Art. 14c dieses Erlasses sachgemäss angewendet.
+
+## (2.5.) 5. Praktikumslehrpersonen
+
+###### Art. 17 Anforderung
+
+<sup>1</sup> Praktikumslehrpersonen sind Lehrende auf der Zielstufe, die für die Betreuung von Studierenden der Praktika in den berufspraktischen Studien verantwortlich und für ihre Aufgabe als Praktikumslehrperson qualifiziert worden sind.
+
+###### Art. 18\* Lohn
+
+<sup>1</sup> Die Praktikumslehrpersonen werden nach den durch den Hochschulrat festgelegten Ansätzen je Praktikum entschädigt.
+
+## (2.6.) 6. Weiteres Personal
+
+###### Art. 19\* Weiteres Personal
+
+<sup>1</sup> Volksschul-Lehrpersonen, die an der Pädagogischen Hochschule St.Gallen tätig sind, werden nach dem Gesetz über die Besoldung der Volksschullehrer vom 30. November 1971[^4] eingestuft. Sie können Funktionszulagen erhalten.
+
+<sup>2</sup> Administrative und technische Mitarbeitende werden nach der Personalverordnung vom 13. Dezember 2011[^5] eingestuft.
+
+# (3.) III. Schlussbestimmungen
+
+###### Art. 20 Reglement
+
+<sup>1</sup> Der Hochschulrat erlässt ein Reglement zur Umsetzung dieses Erlasses.
+
+###### Art. 21 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Aufgehoben werden:
+
+- a) Vollzugsverordnung zum Gesetz über die Pädagogische Hochschule vom 17. März 1981;[^6]
+- b) Ergänzende Dienst- und Besoldungsverordnung für die Inhaber von Schulämtern und die Dozenten der Pädagogischen Hochschule vom 29. März 1983;[^7]
+- c) Personalverordnung der Pädagogischen Hochschule Rorschach vom 18. März 2003.[^8]
+
+###### Art. 22 Übergangsbestimmung
+
+<sup>1</sup> Das Personal der bisherigen Pädagogischen Hochschule für die Ausbildung der Oberstufenlehrkräfte, das ab 1. September 2007 in einem Dienstverhältnis zur Pädagogischen Hochschule des Kantons St.Gallen steht, wird auf 1. September 2007 nach der Personalverordnung der Pädagogischen Hochschule des Kantons St.Gallen eingestuft.
+
+<sup>2</sup> Soweit sich eine tiefere Besoldung als die bisherige Besoldung samt unbefristeter Zulagen ergibt, wird in der Höhe der Differenz eine Korrekturzulage ausgerichtet. Die Korrekturzulage vermindert sich im Folgenden um Erhöhungen der neuen Besoldung und entfällt, wenn die neue Besoldung die bisherige Besoldung erreicht.
+
+###### Art. 23 Vollzugsbeginn
+
+<sup>1</sup> Dieser Erlass wird nach Genehmigung durch den Kantonsrat[^9] ab 1. September 2007 angewendet.
+
+nGS 41–40
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 41–40 | 28.06.2005 | 01.09.2007 |
+| Erlasstitel | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 1 | geändert | 47–119 | 28.08.2012 | 28.08.2012 |
+| Art. 2 | aufgehoben | 47–119 | 28.08.2012 | 01.09.2012 |
+| Gliederungstitel 2. | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 3 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 4 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 5 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 6 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 7a | eingefügt | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 8 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 9 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 10 | geändert | 47–119 | 28.08.2012 | 01.01.2013 |
+| Art. 11 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 12 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 13 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 14a | eingefügt | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 14b | eingefügt | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 14c | eingefügt | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 16a | eingefügt | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 18 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 19 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 28.06.2005 | 01.09.2007 | Erlass | Grunderlass | 41–40 |
+| 28.08.2012 | 01.09.2012 | Erlasstitel | geändert | 47–119 |
+| 28.08.2012 | 28.08.2012 | Art. 1 | geändert | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 2 | aufgehoben | 47–119 |
+| 28.08.2012 | 01.09.2012 | Gliederungstitel 2. | geändert | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 3 | geändert | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 4 | geändert | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 5 | geändert | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 6 | geändert | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 7a | eingefügt | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 8 | geändert | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 9 | geändert | 47–119 |
+| 28.08.2012 | 01.01.2013 | Art. 10 | geändert | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 11 | geändert | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 12 | geändert | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 13 | geändert | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 14a | eingefügt | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 14b | eingefügt | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 14c | eingefügt | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 16a | eingefügt | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 18 | geändert | 47–119 |
+| 28.08.2012 | 01.09.2012 | Art. 19 | geändert | 47–119 |
+
+[^1]: Vom Kantonsrat genehmigt am 22. Februar 2006; in Vollzug ab 1. September 2007.
+[^2]: Art. 6 des Reglementes über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren, sGS 230.323.
+[^3]: Art. 7 des Reglementes über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren, sGS 230.324.
+[^4]: sGS 213.51
+[^5]: sGS 143.11.
+[^6]: nGS 16–24 (sGS 215.21).
+[^7]: nGS 18–28 (sGS 143.5).
+[^8]: nGS 38–95 (sGS 216.11).
+[^9]: Art. 7 Abs. 2 Bst. d Ziff. 2 GPHSG.
