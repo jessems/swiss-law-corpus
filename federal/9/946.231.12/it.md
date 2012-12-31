@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2012-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20121219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20121219-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Repubblica democratica del Congo
 
 946.231.12
 
-del 22 giugno 2005 (Stato 19 dicembre 2012)
+del 22 giugno 2005 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -94,7 +94,8 @@ Blocco degli averi e delle risorse economiche
 fisiche, delle imprese e delle organizzazioni menzionate nell’allegato sono bloccati.
 2 È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che
 
-sottostanno al blocco, oppure mettere a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
+sottostanno al blocco, oppure mettere a loro disposizione, direttamente o
+indirettamente, averi e risorse economiche.
 3 D’intesa con gli uffici competenti del Dipartimento federale degli affari esteri e del
 
 Dipartimento federale delle finanze, la SECO può eccezionalmente autorizzare
@@ -290,7 +291,7 @@ responsible for trafficking of
 arms, in violation of the arms
 embargo.
 
-Nuovo testo giusta il n. I dell’O del DFE del 4 mag. 2012 (RU 2012 2587). Aggiornato dai n. I delle O del DFE del 22 nov. 2012 (RU 2012 6633) e del
+Nuovo testo giusta il n. I dell’O del DEFR del 4 mag. 2012 (RU 2012 2587). Aggiornato dai n. I delle O del DEFR del 22 nov. 2012 (RU 2012 6633) e del
 17 dic. 2012, in vigore dal 19 dic. 2012 (RU 2012 7447).
 
 946.231.12
@@ -509,13 +510,13 @@ Conflict, he was responsible
 for recruitment and use of
 children in Ituri in 2002.
 One of five senior FARDC
-officers who had been
-accused of serious crimes
-involving sexual violence and
-whose cases the Security
-Council had brought to the
-Government’s attention
-during its visit in 2009.
+officers who had been accused
+of serious crimes involving
+sexual violence and whose
+cases the Security Council had
+brought to the Government’s
+attention during its visit in
+2009.
 FRPI chief. Involved in
 weapons transfers, in violation of the arms embargo.
 According to the Office of the
@@ -594,9 +595,8 @@ responsible for violations of
 international law related to
 M23’s actions in recruiting or
 using children in armed
-conflict in the DRC. Under
-the command of Sultani
-Makenga, M23 has carried out
+conflict in the DRC. Under the
+command of Sultani Makenga, M23 has carried out
 extensive atrocities against
 the civilian population of the
 DRC.
@@ -623,8 +623,7 @@ L’IDENTIFICAZIONE
 FUNZIONE / GIUSTIFICAZIONE
 
 ting under the command of
-Sultani Makenga have
-conducted rapes throughout
+Sultani Makenga have conducted rapes throughout
 Rutshuru territory against
 women and children, some of
 whom have been as young as
@@ -634,26 +633,26 @@ Rutshuru territory. Under
 Makenga’s command, M23
 has conducted extensive
 forced recruitment campaigns
-of children in the DRC and
-in the region, as well as
-killing, maiming, and
-injuring scores of children.
-Many of the forced child
-recruits have been under the
-age of 15. Makenga has also
-been reported to be the
-recipient of arms and related
-materiel in violation of
-measures taken by the DRC to
-implement the arms embargo,
-including domestic ordinances on the importing and
-possession of arms and related
-materiel. Makenga’s actions
-as the leader of M23 have
-included serious violations of
-international law and atrocities against the civilian
-population of the DRC, and
-have aggravated the conditi-
+of children in the DRC and in
+the region, as well as killing,
+maiming, and injuring scores
+of children. Many of the
+forced child recruits have
+been under the age of 15.
+Makenga has also been
+reported to be the recipient of
+arms and related materiel in
+violation of measures taken by
+the DRC to implement the
+arms embargo, including
+domestic ordinances on the
+importing and possession of
+arms and related materiel.
+Makenga’s actions as the
+leader of M23 have included
+serious violations of international law and atrocities
+against the civilian population
+of the DRC, and have aggravated the conditions of
 
 10
 
@@ -665,6 +664,19 @@ COGNOME
 
 NOME
 
+ALIAS
+
+DATA / LUOGO
+DI NASCITA
+
+NUMERO DI PASSAPORTO /
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
+
+FUNZIONE / GIUSTIFICAZIONE
+
+insecurity, displacement, and
+conflict in the region.
 MANDRO
 
 Khawa Panga
@@ -674,8 +686,6 @@ MBARUSHIMANA
 Callixte
 
 11
-
-ALIAS
 
 Kawa Panga
 Kawa Panga Mandro
@@ -687,19 +697,12 @@ Mandro
 Chief Kahwa
 Kawa
 
-DATA / LUOGO
-DI NASCITA
-
 20 August 1973,
 Bunia
 
 24 July 1963,
 Ndusu/Ruhengeri
 Northern Province, Rwanda
-
-NUMERO DI PASSAPORTO /
-INFORMAZIONI PER
-L’IDENTIFICAZIONE
 
 Congolese
 Placed in prison in Bunia in
@@ -724,10 +727,6 @@ troops in the Kivus in 2009 and
 transferred to The Hague on 25
 January 2011.
 
-FUNZIONE / GIUSTIFICAZIONE
-
-ons of insecurity, displacement, and conflict in the
-region.
 Ex-President of PUSIC, one
 of the armed groups and
 militias referred to in
@@ -749,7 +748,8 @@ Political/Military leader of a
 foreign armed group operating in the Democratic Republic of the Congo, impeding the
 disarmament and the voluntary repatriation and resettlement of combatants, per
 Security Council resolution
-1857 (2008) OP 4 (b).
+1857 (2008)
+OP 4 (b).
 
 946.231.12
 
@@ -825,9 +825,9 @@ referred to in paragraph 20 of
 Res. 1493 (2003), involved in
 trafficking of arms, in
 violation of the arms embargo.
-Mudacumura (or staff)
-was in telephone communication with FDLR leader
-Murwanashyaka in Germany,
+Mudacumura (or staff) was in
+telephone communication
+with FDLR leader Murwanashyaka in Germany,
 including at the time of the
 Busurungi Massacre May
 2009, and military commander Major Guillaume
@@ -837,8 +837,8 @@ during Umoja Wetu and
 
 Rwandan
 Military commander of
-FDLR-FOCA, also political
-1st Vice-President and head of
+FDLR-FOCA, also political 1st
+Vice-President and head of
 FOCA High Command, thus
 combining overall military and
 political command functions
@@ -992,8 +992,8 @@ of Mwenga, South Kivu).
 FUNZIONE / GIUSTIFICAZIONE
 
 repatriation or resettlement of
-ADF combatants, as described in paragraph 4 (b) of
-resolution 1857 (2008).
+ADF combatants, as described
+in paragraph 4 (b) of resolution 1857 (2008).
 The UNSC DRC Sanction
 Committee’s Group of
 Experts has reported that
@@ -1014,8 +1014,7 @@ the field, including overseeing
 links with international
 terrorist networks.
 Commander of the Second
-Division of FOCA/the
-Reserve Brigades (an FDLR
+Division of FOCA/the Reserve Brigades (an FDLR
 armed branch). Military
 leader of a foreign armed
 group operating in the
@@ -1083,8 +1082,9 @@ from the age of 10 years. The
 youngest are then used as
 escorts, and older children are
 deployed as soldiers on the
-frontline, per Security Council resolution 1857 (2008)
-OP4 (d) and (e).
+frontline, per Security Council
+resolution 1857 (2008) OP4
+(d) and (e).
 President of FDLR, and
 supreme commander of the
 FDLR armed forces exercising influence over policies,
@@ -1241,8 +1241,7 @@ structures and provision of
 supplies to armed groups and
 militia mentioned in paragraph 20 of Res. 1493 (2003),
 in
-violation of the arms
-embargo.
+violation of the arms embargo.
 In April 2012, Ngaruye
 commanded the ex-CNDP
 mutiny, known as the Mouvement du 23 Mars (M23),
@@ -1251,12 +1250,12 @@ Ntaganda. He is currently the
 third highest ranking military
 commander within the M23.
 The Group of experts on the
-DRC previously recommended him for designation
-in 2008 and 2009. He is
-responsible for and has
-committed severe violations
-of human rights and international law. He recruited and
-trained hundreds of children
+DRC previously recommended him for designation in
+2008 and 2009. He is responsible for and has committed
+severe violations of human
+rights and international law.
+He recruited and trained
+hundreds of children between
 
 946.231.12
 
@@ -1292,17 +1291,16 @@ Criminal Court on 7 February
 
 FUNZIONE / GIUSTIFICAZIONE
 
-between 2008 and 2009 and
-then towards the end of 2010
-for the M23. He has committed killing, maiming and
-abductions, often targeting
-women. He is responsible for
-executions and torture of
-deserters within the M23. In
-2009 within the FARDC, he
-gave the orders to kill all men
-in Shalio village of Walikale.
-He also provided weapons,
+2008 and 2009 and then
+towards the end of 2010 for
+the M23. He has committed
+killing, maiming and abductions, often targeting women.
+He is responsible for executions and torture of deserters
+within the M23. In 2009
+within the FARDC, he gave
+the orders to kill all men in
+Shalio village of Walikale. He
+also provided weapons,
 munitions and salaries in
 Masisi and Walikale under the
 direct orders from Ntaganda.
@@ -1907,7 +1905,7 @@ area.
 In July 2009, Zimurinda was
 promoted to full Colonel and
 became FARDC Sector commaner in Ngungu and subsequently in Kitchanga in FARDC
-Kimia II and Amani Leo
+Kimia II and Amani Leo Opera-
 
 946.231.12
 
@@ -1930,7 +1928,7 @@ L’IDENTIFICAZIONE
 
 FUNZIONE / GIUSTIFICAZIONE
 
-Operations.
+tions.
 Whereas Zimurinda did not
 appear in the 31 December 2010
 DRC Presidential ordinance
@@ -1968,13 +1966,13 @@ eastern DRC alleged that
 Zimurinda was responsible
 for multiple human rights
 abuses involving the murder
-of numerous civilians, including women and children,
-between February 2007 and
-August 2007. Zimurinda was
-accused in the same complaint
-of responsibility for the rape
-of a large number of women
-and girls.
+of numerous civilians,
+including women and children, between February 2007
+and August 2007. Zimurinda
+was accused in the same
+complaint of responsibility
+for the rape of a large number
+of women and girls.
 According to a May 21, 2010,
 statement by the Special
 Representative of the Secre-
@@ -2005,23 +2003,17 @@ in the arbitrary execution of
 child soldiers, including
 during operation Kimia II.
 According to the same
-statement, he denied access by
-the UN Mission in the DRC
-(MONUC) to screen troops
-for minors. According to the
-UNSC DRC Sanctions
+statement, he denied access
+by the UN Mission in the
+DRC (MONUC) to screen
+troops for minors. According
+to the UNSC DRC Sanctions
 Committee’s Group of
 Experts, Lt Col Zimurinda
 holds direct and command
 responsibility for child
 recruitment and for maintaining children within troops
 under his command.
-
-27
-
-946.231.12
-
-Commercio con l'estero
 
 B. Imprese e organizzazioni
 NOME
@@ -2043,21 +2035,58 @@ Since December 2008, BAL no longer
 holds an aircraft operating license in
 the DRC.
 
+Kisoni Kambale (deceased on 5 July
+2007 and subsequently de-listed on 24
+April 2008 by the Security Council
+Committee established pursuant to
+resolution 1533 (2004)) used his
+airline to transport FNI gold, rations
+and weapons between Mongbwalu
+
+27
+
+946.231.12
+
+NOME
+
+Commercio con l'estero
+
+INDIRIZZO
+
 Congomet Trading House
 (formerly listed as Congocom)
 
 Butembo, North Kivu
 
+COMPAGNIE AERIENNE DES
+GRANDS LACS (CAGL)
+
+CAGL, Avenue Président Mobutu,
+Goma, DRC (CAGL also has an
+office in Gisenyi, Rwanda)
+
+GREAT LAKES BUSINESS
+COMPANY (GLBC)
+
+GLBC, PO Box 315, Goma, DRC
+(GLBC also has an office in Gisenyi,
+Rwanda)
+
+28
+
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
+
 No longer exists as a gold trading
 house in Butembo, North Kivu.
 
-Kisoni Kambale (deceased on 5 July
-2007 and subsequently de-listed on
-24 April 2008 by the Security Council
-Committee established pursuant to
-resolution 1533 (2004)) used his
-airline to transport FNI gold, rations
-and weapons between Mongbwalu
+As of December 2008, GLBC no
+longer had any operational aircraft,
+although several aircraft continued
+flying in 2008 despite UN sanctions
+
+GIUSTIFICAZIONE
+
 and Butembo. This constitutes
 «provision of assistance» to illegal
 armed groups in breach of the arms
@@ -2078,8 +2107,18 @@ This constitutes «provision of assistance» to illegal armed groups in
 breach of the arms embargo of
 resolutions 1493 (2003) and 1596
 (2005).
-
-28
+CAGL is a company owned by
+Douglas Mpamo (CAGL was used to
+transport arms and ammunition in
+violation of the arms embargo of
+resolutions 1493 (2003) and 1596
+(2005).
+GLBC is a company owned by
+Douglas Mpamo. GLBC was used to
+transport arms and ammunition in
+violation of the arms embargo of
+resolutions 1493 (2003) and 1596
+(2005).
 
 946.231.12
 
@@ -2089,28 +2128,23 @@ NOME
 
 INDIRIZZO
 
-COMPAGNIE AERIENNE DES
-GRANDS LACS (CAGL)
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
 
-CAGL, Avenue Président Mobutu,
-Goma, DRC (CAGL also has an
-office in Gisenyi, Rwanda)
-
-GREAT LAKES BUSINESS
-COMPANY (GLBC)
-
-GLBC, PO Box 315, Goma, DRC
-(GLBC also has an office in Gisenyi,
-Rwanda)
-
-As of December 2008, GLBC no
-longer had any operational aircraft,
-although several aircraft continued
-flying in 2008 despite UN sanctions
+GIUSTIFICAZIONE
 
 MACHANGA LTD
 
 Kampala, Uganda
+
+Machanga bought gold through a
+regular commercial relationship with
+traders in the DRC tightly linked to
+militias. This constitutes «provision of
+assistance» to illegal armed groups in
+breach of the arms embargo of
+resolutions 1493 (2003) and 1596
+(2005).
 
 TOUS POUR LA PAIX ET LE
 DEVELOPPEMENT (TPD)
@@ -2134,67 +2168,10 @@ Oriental and Maniema.
 Officially suspended all activities
 since 2008.
 In practice, as of June 2011 TPD
-offices are open and involved in
-cases related to returns of IDPs,
-community reconciliation initiatives,
-
-29
-
-INFORMAZIONI PER
-L’IDENTIFICAZIONE
-
-GIUSTIFICAZIONE
-
-CAGL is a company owned by
-Douglas Mpamo (CAGL was used to
-transport arms and ammunition in
-violation of the arms embargo of
-resolutions 1493 (2003) and 1596
-(2005).
-GLBC is a company owned by
-Douglas Mpamo. GLBC was used to
-transport arms and ammunition in
-violation of the arms embargo of
-resolutions 1493 (2003) and 1596
-(2005).
-Machanga bought gold through a
-regular commercial relationship with
-traders in the DRC tightly linked to
-militias. This constitutes «provision of
-assistance» to illegal armed groups in
-breach of the arms embargo of
-resolutions 1493 (2003) and 1596
-(2005).
-
-Implicated in violation of the arms
-embargo, by providing assistance
-to RCD-G, particularly in supplying
-trucks to transport arms and troops,
-and also by transporting weapons
-for distribution to parts of the
-population in Masisi and Rutshuru,
-North Kivu, in early 2005.
-
-946.231.12
-
-NOME
-
-UGANDA COMMERCIAL IMPEX
-(UCI) LTD
-
-Commercio con l'estero
-
-INDIRIZZO
-
-Kajoka Street, Kisemente, Kampala,
-Uganda; Tel.: +256 41 533 578/9
-Alternative address: PO Box 22709,
-Kampala, Uganda
-
-INFORMAZIONI PER
-L’IDENTIFICAZIONE
-
-land conflict settlements, etc.
+offices are open and involved in cases
+related to returns of IDPs, community
+reconciliation initiatives, land conflict
+settlements, etc.
 The TPD President is Eugene Serufuli
 and Vice-President is Saverina
 Karomba. Important members include
@@ -2205,6 +2182,45 @@ Directors Mr. J.V. LODHIA – known
 as «Chuni» – and his son Mr. Kunal
 LODHIA)
 In January 2011, Ugandan authorities
+
+UGANDA COMMERCIAL IMPEX
+(UCI) LTD
+
+29
+
+Kajoka Street, Kisemente, Kampala,
+Uganda; Tel.: +256 41 533 578/9
+Alternative address: PO Box 22709,
+Kampala, Uganda
+
+Implicated in violation of the arms
+embargo, by providing assistance
+to RCD-G, particularly in supplying
+trucks to transport arms and troops,
+and also by transporting weapons
+for distribution to parts of the
+population in Masisi and Rutshuru,
+North Kivu, in early 2005.
+
+UCI bought gold through a regular
+commercial relationship with traders
+in the DRC tightly linked to militias.
+This constitutes «provision of assistance» to illegal armed groups in
+breach of the arms embargo of
+
+946.231.12
+
+Commercio con l'estero
+
+NOME
+
+INDIRIZZO
+
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
+
+GIUSTIFICAZIONE
+
 notified the Committee that following
 an exemption on its financial holdings, Emirates Gold repaid UCI’s dept
 to Crane Bank in Kampala, leading to
@@ -2214,19 +2230,8 @@ Lodhia and his son Kumal Lodhia
 have remained involved in purchasing
 gold from eastern DRC.
 
-30
-
-GIUSTIFICAZIONE
-
-UCI bought gold through a regular
-commercial relationship with traders
-in the DRC tightly linked to militias.
-This constitutes «provision of assistance» to illegal armed groups in
-breach of the arms embargo of
 resolutions 1493 (2003) and 1596
 (2005).
-
-Provvedimenti nei confronti del Congo
 
 Abbreviazioni:
 CAGL
@@ -2247,13 +2252,7 @@ RCD-G
 RCD-ML
 RPF
 SRSG
-TPD
-UCD
-UCI
-UNSC
-UPC/L
-
-31
+30
 
 Compagnie aérienne des Grands Lacs
 Democratic Republic of the Congo
@@ -2273,6 +2272,17 @@ Rassemblement congolais pour la démocratie-Goma
 Rassemblement congolais pour la démocratie-Mouvement de libération
 Rwandan Patriotic Front
 Special Representative of the Secretary-General
+
+Provvedimenti nei confronti del Congo
+
+TPD
+UCD
+UCI
+UNSC
+UPC/L
+
+31
+
 Tous pour la paix et le développements
 Union des Congolais pour la démocratie
 Uganda Commercial Impex
