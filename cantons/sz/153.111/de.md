@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "153.111"
 title: "Vollzugsverordnung zum Gesetz über den Finanzhaushalt der Bezirke und Gemeinden"
 lang: "de"
-version: "2011-12-01"
-source: "https://www.lexfind.ch/tolv/82369/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/82371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16707"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gemeinden 1
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 46 Abs. 2 des Gesetzes über den Finanzhaushalt der Bezirke und
-Gemeinden vom 27. Januar 1994,2
+Gemeinden vom 27. Januar 1994, 2
 
 beschliesst:
 I. Bilanz
@@ -60,12 +60,13 @@ c) dem Eigenkapital:
 2. Bewertung
 a) Finanzvermögen
 
-1
 Das Finanzvermögen wird wie folgt bewertet:
 a) Flüssige Mittel und Guthaben:
 Nominalwert.
 
-SRSZ 1.2.2012
+1
+
+SRSZ 1.2.2013
 
 1
 
@@ -98,13 +99,12 @@ Ertrag erzielt, werden sie auf den Erinnerungsfranken abgeschrieben.
 c) Passiven
 
 Die Passiven werden zum Nominalwert bewertet.
-§5
+§53
 
 3. Spezialfinanzierungen
 
-1
 Als Spezialfinanzierungen sind zu führen:
-a) Schadenwehr,
+a) Feuerschutzwesen,
 b) Abwasserbeseitigung,
 c) Abfallbeseitigung,
 d) Schutzraumabgeltung,
@@ -116,16 +116,17 @@ i) Gemeinschaftsantenne, Kabelfernsehen,
 k) weitere, durch Rechtssatz des Bezirkes oder der Gemeinde errichtete Spezialfinanzierungen.
 2
 Vorübergehend bis zur Errichtung selbständiger Kirchgemeinden ist in Einheitsgemeinden für das Kirchenwesen eine Spezialfinanzierung zu führen.
+1
 
 §6
 
 4. Bilanzfehlbetrag
 
-1
 Solange ein Bilanzfehlbetrag besteht, darf kein Eigenkapital gebildet und
 dürfen keine zusätzlichen Abschreibungen vorgenommen werden.
 2
 Ein Bilanzfehlbetrag ist innert fünf Jahren abzuschreiben.
+1
 
 2
 
@@ -150,7 +151,6 @@ Voranschlag und Rechnung sind nach folgenden Aufgaben zu gliedern:
 
 2. Laufende Rechnung
 
-1
 Die Laufende Rechnung erfasst den Aufwand und den Ertrag des Rechnungsjahres.
 2
 Der Aufwand setzt sich zusammen aus:
@@ -176,14 +176,15 @@ Der Ertrag setzt sich zusammen aus:
 47 Durchlaufenden Beiträgen,
 48 Entnahmen aus Spezialfinanzierungen,
 49 Internen Verrechnungen.
+1
 
-§93
+§94
 
 3. Interne Zinsen
 
 Verpflichtungen und Vorschüsse der Spezialfinanzierungen sowie Guthaben von
 Sonderrechnungen sind intern mit 2.5% zu verzinsen.
-SRSZ 1.2.2012
+SRSZ 1.2.2013
 
 3
 
@@ -236,11 +237,11 @@ Die Einnahmen setzen sich zusammen aus:
 
 6. Abgrenzung
 
-1
 Investitionen bis Fr. 75 000.- werden im Einzelfall der Laufenden Rechnung,
 darüber liegende der Investitionsrechnung belastet.
 2
 Investitionsbeiträge sind in jedem Fall der Investitionsrechnung zu belasten.
+1
 
 § 13
 
@@ -278,21 +279,22 @@ Ausstattung. Nicht dazu gehören die Bauzinsen.
 3. Kontrolle
 
 Der Bezirks- oder Gemeinderat bezeichnet das für die Ausführung des Vorhabens
-zuständige Organ. Dieses führt über die bereits eingegangenen und die künftigen Verpflichtungen im Rahmen eines bewilligten Verpflichtungskredites Kontrolle. Es erstellt regelmässig Endkostenschätzungen, um die Einhaltung des
-Verpflichtungskredites sicherzustellen und um nötigenfalls frühzeitig einen
-Zusatzkredit anzufordern.
+zuständige Organ. Dieses führt über die bereits eingegangenen und die künftigen
+Verpflichtungen im Rahmen eines bewilligten Verpflichtungskredites Kontrolle.
+Es erstellt regelmässig Endkostenschätzungen, um die Einhaltung des Verpflichtungskredites sicherzustellen und um nötigenfalls frühzeitig einen Zusatzkredit
+anzufordern.
 § 17
 
 4. Teuerung
 
-1
-Im Rahmen der Kontrolle sind die teuerungsbedingten Mehrkosten während
-der Ausführung des Vorhabens genau zu ermitteln. Für teuerungsbedingte Mehrkosten ist kein Zusatzkredit anzufordern.
+Im Rahmen der Kontrolle sind die teuerungsbedingten Mehrkosten während der
+Ausführung des Vorhabens genau zu ermitteln. Für teuerungsbedingte Mehrkosten ist kein Zusatzkredit anzufordern.
 2
 Die Teuerungsberechnung erfolgt für die Zeitspanne zwischen dem Zeitpunkt
 der Kostenberechnung (Preisbasis des Verpflichtungskredites) und der Arbeitsvergebung aufgrund des Baukosten- oder Grosshandelspreisindexes. Für die Zeit
 zwischen der Arbeitsvergebung und der Abrechnung werden mit den Unternehmern oder Lieferanten im Rahmen der Auftragserteilung vertragliche Abmachungen für die Übernahme allfälliger Lohn-, Transport- und Materialteuerungen
 getroffen und in die Berechnung übernommen.
+1
 
 § 18
 
@@ -305,7 +307,7 @@ Rechnung zur Genehmigung unterbreitet.
 1
 2
 
-SRSZ 1.2.2012
+SRSZ 1.2.2013
 
 5
 
@@ -320,7 +322,6 @@ Für die Buchführung sind die Regeln der doppelten Buchhaltung massgebend.
 
 2. Buchhaltung
 
-1
 Die Buchhaltung besteht aus:
 a) den Belegen,
 b) den Kontenblättern,
@@ -332,6 +333,7 @@ Auf Bild- oder Datenträger aufgezeichnete Buchhaltungsunterlagen müssen
 jederzeit zu Papier gebracht werden können.
 3
 Buchhaltungsunterlagen müssen während zehn Jahren aufbewahrt werden.
+1
 
 § 21
 1
@@ -353,6 +355,7 @@ b) Aussteller,
 c) Leistungsempfänger,
 d) Sachverhalt,
 e) Betrag.
+
 1
 2
 
@@ -407,23 +410,26 @@ b) eine genaue und zuverlässige Buchführung zu gewährleisten,
 c) sicherzustellen, dass die Vorschriften eingehalten werden.
 V. Schlussbestimmung
 § 28
-1
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt am 1. Januar 1996 in Kraft.4
-
+Sie tritt am 1. Januar 1996 in Kraft. 5
 1
 
-GS 19-84 mit Änderung vom 22. November 2011 (GS 23-17).
+1
+GS 19-84 mit Änderung vom 22. November 2011 (GS 23-17) und vom 26. März 2013 (VV zur
+Verordnung über den Feuerschutz, GS 23-69c).
+2
 SRSZ 153.100.
 3
-Fassung vom 22. November 2011.
-4
-Abl 1995 1843. Änderung vom 22. November 2011 ist am 1. Dezember 2011(Abl 2011
-2434) in Kraft getreten
-2
 
-SRSZ 1.2.2012
+Abs. 1 Bst. a in der Fassung vom 26. März 2013.
+Fassung vom 22. November 2011.
+5
+Abl 1995 1843. Änderung vom 22. November 2011 ist am 1. Dezember 2011 (Abl 2011 2434)
+und vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812) in Kraft getreten.
+4
+
+SRSZ 1.2.2013
 
 7
