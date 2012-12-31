@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "521.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/7646/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/7648/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2096"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 521.1
 
 Polizeigesetz
-vom 13. Mai 2002 (Stand 1. Oktober 2011)
+vom 13. Mai 2002 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 28 Abs. 1 und Art. 74 Abs. 2 der Verfassung des Kantons
@@ -60,7 +60,7 @@ Strafprozessordnung (StPO; SR 312.0)
 3)
 Jugendstrafprozessordnung (JStPO; SR 312.1)
 * vgl. Änderungstabelle am Schluss des Erlasses
-774
+Lf. Nr. / Abl. 774
 2)
 
 1
@@ -311,7 +311,8 @@ hat insbesondere das Recht, eine Person ihres Vertrauens benachrichtigen
 zu lassen.
 3
 
-Jugendliche können anstelle von Polizeigewahrsam den Erziehungsberechtigten am Wohnort übergeben werden, unter Auferlegung der verursachten Kosten. Der zuständigen Vormundschaftsbehörde kann vom Vorfall Mitteilung gemacht werden. *
+Jugendliche können anstelle von Polizeigewahrsam den Erziehungsberechtigten am Wohnort übergeben werden, unter Auferlegung der verursachten Kosten. Der Kindes- und Erwachsenenschutzbehörde kann vom Vorfall
+Mittteilung gemacht werden. *
 4
 
 Vorbehalten bleibt der Polizeigewahrsam nach Art. 8 f. des Konkordates
@@ -379,8 +380,9 @@ der angeordneten Massnahmen. Sie informiert die Gewaltbetroffenen namentlich üb
 Beratungs- und Therapieangebote.
 2
 
-Kommen vormundschaftliche Massnahmen in Betracht, meldet die
-Kantonspolizei die Wegweisung so bald als möglich der Vormundschaftsbehörde des Wohnortes oder bei Dringlichkeit des Aufenthaltsortes der betroffenen Person.
+Kommen kindes- oder erwachsenenschutzrechtliche Massnahmen in
+Betracht, meldet die Kantonspolizei die Wegweisung so bald als möglich der
+Kindes- und Erwachsenenschutzbehörde. *
 Art. 20
 
 Rechtsschutz
@@ -401,29 +403,27 @@ Ausschreibung
 
 Die Kantonspolizei kann zusätzlich zu den Bestimmungen des Gesetzes
 über den Strafprozess1) eine Person, deren Aufenthaltsort nicht bekannt ist,
-ausschreiben, wenn
+ausschreiben, wenn *
 a)
 
 1)
 
 die Voraussetzungen für den polizeilichen Gewahrsam gegeben sind,
 
-Art. 99 Abs. 2 Strafprozessordnung (bGS 321.1)
+heute: Art. 210 der Schweizerischen Strafprozessordnung (StPO; 312.0)
 
 7
 
 521.1
-b)
-
-c)
-2
 
 Ausserrhodische Gesetzessammlung
 
-sie aus einer Anstalt entwichen ist, in der sie sich aus strafrechtlichen,
-vormundschaftlichen oder fürsorgerischen Gründen aufzuhalten hat,
-oder
+b) * sie aus einer Anstalt entwichen ist, in der sie sich aus strafrechtlichen,
+kindes- oder erwachsenenschutzrechtlichen oder fürsorgerischen
+Gründen aufzuhalten hat, oder
+c)
 sie vermisst ist.
+2
 
 Die Ausschreibung wird widerrufen, sobald der Grund entfällt.
 
@@ -571,10 +571,10 @@ technische und organisatorische Massnahmen auszuschliessen. Einzelheiten regelt 
 Art. 25
 1
 
-Zuführung unmündiger, entmündigter und eingewiesener Personen
+Zuführung *
 
-Die Kantonspolizei ist berechtigt, unmündige, entmündigte oder in eine Anstalt eingewiesene Personen, die sich der elterlichen oder der behördlichen
-Aufsicht entzogen haben, den Erziehungsberechtigten, der zuständigen Behörde oder Anstalt zuzuführen.
+Die Kantonspolizei ist berechtigt, minderjährige, unter umfassender Beistandschaft stehende oder in einer Anstalt eingewiesene Personen, die sich
+der elterlichen oder der behördlichen Aufsicht entzogen haben, den Erziehungsberechtigten, der zuständigen Behörde oder Anstalt zuzuführen. *
 
 10
 
@@ -1130,667 +1130,409 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 24.10.2005
-
-Inkrafttreten
-01.01.2008
-
-Element
-Art. 40 Abs. 1
-
-Änderung
-geändert
-
 14.09.2009
-
-15.03.2010
-
-Art. 10 Abs. 1
-
-geändert
-
 14.09.2009
-
-15.03.2010
-
-Art. 13 Abs. 1bis eingefügt
-
 14.09.2009
-
-15.03.2010
-
-Art. 15a
-
-eingefügt
-
 14.09.2009
-
-15.03.2010
-
-geändert
-
 14.09.2009
-
-15.03.2010
-
-Art. 16 Abs. 1,
-d)
-Art. 16 Abs. 3
-
 14.09.2009
-
-15.03.2010
-
-Art. 16 Abs. 4
-
-eingefügt
-
 14.09.2009
-
-15.03.2010
-
-Art. 17
-
-Titel geändert
-
 14.09.2009
-
-15.03.2010
-
-Art. 17 Abs. 1
-
-geändert
-
 14.09.2009
-
-15.03.2010
-
-Art. 17 Abs. 1bis eingefügt
-
 14.09.2009
-
-15.03.2010
-
-Art. 17a
-
-eingefügt
-
 14.09.2009
-
-15.03.2010
-
-Art. 18 Abs. 1
-
-geändert
-
 14.09.2009
-
-15.03.2010
-
-Art. 18 Abs. 2
-
-geändert
-
 14.09.2009
-
-15.03.2010
-
-Art. 20 Abs. 1
-
-geändert
-
 14.09.2009
-
-15.03.2010
-
-eingefügt
-
 14.09.2009
-
-15.03.2010
-
-Art. 22 Abs. 1,
-d)
-Art. 22 Abs. 3
-
 14.09.2009
-
-15.03.2010
-
-Art. 22a
-
-eingefügt
-
 14.09.2009
-
-15.03.2010
-
-Art. 22b
-
-eingefügt
-
 14.09.2009
-
-15.03.2010
-
-Art. 24a
-
-eingefügt
-
 14.09.2009
-
-15.03.2010
-
-Art. 28a
-
-eingefügt
-
 14.09.2009
-
-15.03.2010
-
-Art. 37 Abs. 1
-
-geändert
+14.09.2009
+14.09.2009
+14.09.2009
+14.09.2009
+14.09.2009
+13.09.2010
+06.06.2011
+06.06.2011
+06.06.2011
+06.06.2011
+06.06.2011
+20.02.2012
+20.02.2012
+20.02.2012
+20.02.2012
+20.02.2012
+20.02.2012
 
 20
 
-eingefügt
-
-eingefügt
-
-Lf. Nr. / Abl.
-1034 / Abl.
-2005, S. 1016
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-
-Ausserrhodische Gesetzessammlung
-
-Beschluss
-14.09.2009
-
 Inkrafttreten
+01.01.2008
 15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+01.01.2011
+01.10.2011
+01.10.2011
+01.10.2011
+01.10.2011
+01.10.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
+Art. 40 Abs. 1
+Art. 10 Abs. 1
+Art. 13 Abs. 1bis
+Art. 15a
+Art. 16 Abs. 1, d)
+Art. 16 Abs. 3
+Art. 16 Abs. 4
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 1bis
+Art. 17a
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 20 Abs. 1
+Art. 22 Abs. 1, d)
+Art. 22 Abs. 3
+Art. 22a
+Art. 22b
+Art. 24a
+Art. 28a
+Art. 37 Abs. 1
 Art. 37 Abs. 4
+Art. 40 Abs. 1bis
+Art. 41
+Art. 41 Abs. 1
+Art. 42a
+Art. 2 Abs. 1, c)
+Art. 17 Abs. 2
+Art. 17a Abs. 2
+Art. 20 Abs. 1
+Art. 22b Abs. 2
+Art. 31a
+Art. 16 Abs. 3
+Art. 19 Abs. 2
+Art. 21 Abs. 1
+Art. 21 Abs. 1, b)
+Art. 25
+Art. 25 Abs. 1
 
 Änderung
+geändert
+geändert
 eingefügt
-
-14.09.2009
-
-15.03.2010
-
-Art. 40 Abs. 1bis eingefügt
-
-14.09.2009
-
-15.03.2010
-
-Art. 41
-
+eingefügt
+geändert
+eingefügt
+eingefügt
 Titel geändert
-
-14.09.2009
-
-15.03.2010
-
-Art. 41 Abs. 1
-
 geändert
-
-14.09.2009
-
-15.03.2010
-
-Art. 42a
-
 eingefügt
-
-13.09.2010
-
-01.01.2011
-
-Art. 2 Abs. 1, c) geändert
-
-06.06.2011
-
-01.10.2011
-
-Art. 17 Abs. 2
-
-geändert
-
-06.06.2011
-
-01.10.2011
-
-Art. 17a Abs. 2
-
-geändert
-
-06.06.2011
-
-01.10.2011
-
-Art. 20 Abs. 1
-
-geändert
-
-06.06.2011
-
-01.10.2011
-
-Art. 22b Abs. 2
-
-geändert
-
-06.06.2011
-
-01.10.2011
-
-Art. 31a
-
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 
-521.1
 Lf. Nr. / Abl.
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1173 / Abl.
-2010, S. 1124
-1191/ Abl.
-2011, S. 238
-1191/ Abl.
-2011, S. 238
-1191/ Abl.
-2011, S. 238
-1191/ Abl.
-2011, S. 238
-1191/ Abl.
-2011, S. 238
-
-21
-
-521.1
+1034 / 2005, S. 1016
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1173 / 2010, S. 1124
+1191/ 2011, S. 238
+1191/ 2011, S. 238
+1191/ 2011, S. 238
+1191/ 2011, S. 238
+1191/ 2011, S. 238
+1206 / 2012, S. 246
+1206 / 2012, S. 246
+1206 / 2012, S. 246
+1206 / 2012, S. 246
+1206 / 2012, S. 246
+1206 / 2012, S. 246
 
 Ausserrhodische Gesetzessammlung
+
+521.1
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 2 Abs. 1, c)
+Art. 10 Abs. 1
+Art. 13 Abs. 1bis
+Art. 15a
+Art. 16 Abs. 1, d)
+Art. 16 Abs. 3
+Art. 16 Abs. 3
+Art. 16 Abs. 4
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 1bis
+Art. 17 Abs. 2
+Art. 17a
+Art. 17a Abs. 2
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 19 Abs. 2
+Art. 20 Abs. 1
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 21 Abs. 1, b)
+Art. 22 Abs. 1, d)
+Art. 22 Abs. 3
+Art. 22a
+Art. 22b
+Art. 22b Abs. 2
+Art. 24a
+Art. 25
+Art. 25 Abs. 1
+Art. 28a
+Art. 31a
+Art. 37 Abs. 1
+Art. 37 Abs. 4
+Art. 40 Abs. 1
+Art. 40 Abs. 1bis
+Art. 41
+Art. 41 Abs. 1
+Art. 42a
+
 Beschluss
-Art. 2 Abs. 1, c) 13.09.2010
+13.09.2010
+14.09.2009
+14.09.2009
+14.09.2009
+14.09.2009
+14.09.2009
+20.02.2012
+14.09.2009
+14.09.2009
+14.09.2009
+14.09.2009
+06.06.2011
+14.09.2009
+06.06.2011
+14.09.2009
+14.09.2009
+20.02.2012
+14.09.2009
+06.06.2011
+20.02.2012
+20.02.2012
+14.09.2009
+14.09.2009
+14.09.2009
+14.09.2009
+06.06.2011
+14.09.2009
+20.02.2012
+20.02.2012
+14.09.2009
+06.06.2011
+14.09.2009
+14.09.2009
+24.10.2005
+14.09.2009
+14.09.2009
+14.09.2009
+14.09.2009
 
 Inkrafttreten
 01.01.2011
-
-Änderung
-geändert
-
-Art. 10 Abs. 1
-
-14.09.2009
-
 15.03.2010
-
-geändert
-
-Art. 13 Abs. 1bis 14.09.2009
-
 15.03.2010
-
-eingefügt
-
-Art. 15a
-
-14.09.2009
-
 15.03.2010
-
-eingefügt
-
-Art. 16 Abs. 1,
-d)
-Art. 16 Abs. 3
-
-14.09.2009
-
 15.03.2010
-
-geändert
-
-14.09.2009
-
 15.03.2010
-
-eingefügt
-
-Art. 16 Abs. 4
-
-14.09.2009
-
+01.01.2013
 15.03.2010
-
-eingefügt
-
-Art. 17
-
-14.09.2009
-
 15.03.2010
-
-Titel geändert
-
-Art. 17 Abs. 1
-
-14.09.2009
-
 15.03.2010
-
-geändert
-
-Art. 17 Abs. 1bis 14.09.2009
-
 15.03.2010
-
-eingefügt
-
-Art. 17 Abs. 2
-
-06.06.2011
-
 01.10.2011
-
-geändert
-
-Art. 17a
-
-14.09.2009
-
 15.03.2010
-
-eingefügt
-
-Art. 17a Abs. 2
-
-06.06.2011
-
 01.10.2011
-
-geändert
-
-Art. 18 Abs. 1
-
-14.09.2009
-
 15.03.2010
-
-geändert
-
-Art. 18 Abs. 2
-
-14.09.2009
-
 15.03.2010
-
-geändert
-
-Art. 20 Abs. 1
-
-14.09.2009
-
+01.01.2013
 15.03.2010
-
-geändert
-
-Art. 20 Abs. 1
-
-06.06.2011
-
 01.10.2011
-
-geändert
-
-Art. 22 Abs. 1,
-d)
-Art. 22 Abs. 3
-
-14.09.2009
-
+01.01.2013
+01.01.2013
 15.03.2010
-
-eingefügt
-
-14.09.2009
-
 15.03.2010
-
-eingefügt
-
-Art. 22a
-
-14.09.2009
-
 15.03.2010
-
-eingefügt
-
-Art. 22b
-
-14.09.2009
-
 15.03.2010
-
-eingefügt
-
-22
-
-Lf. Nr. / Abl.
-1173 / Abl.
-2010, S. 1124
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1191/ Abl.
-2011, S. 238
-1144 / Abl.
-2009, S. 1226
-1191/ Abl.
-2011, S. 238
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1191/ Abl.
-2011, S. 238
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-
-Ausserrhodische Gesetzessammlung
-
-Element
-Art. 22b Abs. 2
-
-Beschluss
-06.06.2011
-
-Inkrafttreten
 01.10.2011
-
-Änderung
-geändert
-
-Art. 24a
-
-14.09.2009
-
 15.03.2010
-
-eingefügt
-
-Art. 28a
-
-14.09.2009
-
+01.01.2013
+01.01.2013
 15.03.2010
-
-eingefügt
-
-Art. 31a
-
-06.06.2011
-
 01.10.2011
-
-eingefügt
-
-Art. 37 Abs. 1
-
-14.09.2009
-
 15.03.2010
-
-geändert
-
-Art. 37 Abs. 4
-
-14.09.2009
-
 15.03.2010
-
-eingefügt
-
-Art. 40 Abs. 1
-
-24.10.2005
-
 01.01.2008
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
 
+Änderung
 geändert
-
-Art. 40 Abs. 1bis 14.09.2009
-
-15.03.2010
-
+geändert
 eingefügt
-
-Art. 41
-
-14.09.2009
-
-15.03.2010
-
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
 Titel geändert
-
-Art. 41 Abs. 1
-
-14.09.2009
-
-15.03.2010
-
 geändert
-
-Art. 42a
-
-14.09.2009
-
-15.03.2010
-
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
 eingefügt
 
-521.1
 Lf. Nr. / Abl.
-1191/ Abl.
-2011, S. 238
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1191/ Abl.
-2011, S. 238
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1034 / Abl.
-2005, S. 1016
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
+1173 / 2010, S. 1124
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1206 / 2012, S. 246
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1191/ 2011, S. 238
+1144 / 2009, S. 1226
+1191/ 2011, S. 238
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1206 / 2012, S. 246
+1144 / 2009, S. 1226
+1191/ 2011, S. 238
+1206 / 2012, S. 246
+1206 / 2012, S. 246
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1191/ 2011, S. 238
+1144 / 2009, S. 1226
+1206 / 2012, S. 246
+1206 / 2012, S. 246
+1144 / 2009, S. 1226
+1191/ 2011, S. 238
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1034 / 2005, S. 1016
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
+1144 / 2009, S. 1226
 
-23
+21
