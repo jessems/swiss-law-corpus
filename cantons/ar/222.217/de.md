@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "222.217"
 title: "Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer"
 lang: "de"
-version: "1987-01-01"
-source: "https://www.lexfind.ch/tolv/8155/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/8157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2243"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Normalarbeitsvertrag
 für hauswirtschaftliche Arbeitnehmer
-vom 8. Dezember 1986 (Stand 1. Januar 1987)
+vom 8. Dezember 1986 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 359 Abs. 2 des Schweizerischen Obligationenrechts1) und
@@ -42,24 +42,23 @@ a)
 b)
 c)
 
+1)
+
 für landwirtschaftliche Arbeitsverhältnisse, die einem besonderen NAV
 unterstellt sind3),
 für amtlich anerkannte Haushaltlehrverhältnisse,
 für hauswirtschaftliche Arbeitnehmer, die dem öffentlichen Recht des
 Bundes, des Kantons, der Gemeinde oder einem besonderen NAV unterstellt sind.
 
-1)
-
 OR (SR 220))
 bGS 111.1
 3)
-Normalarbeitsvertrag für Betriebs- und Hausangestellte in der Landwirtschaft
-(bGS 222.216)
-2)
-
-238
-
+Normalarbeitsvertrag für Betriebs- und Hausangestellte in der Landwirtschaft (bGS
+222.216)
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 238
 1
+2)
 
 222.217
 Art. 2
@@ -423,8 +422,7 @@ Ausserrhodische Gesetzessammlung
 
 Die fristlose Auflösung des Arbeitsverhältnisses nach Art. 337 und 337a
 OR bleibt vorbehalten. Die fristlose Entlassung eines minderjährigen oder
-bevormundeten Arbeitnehmers ist seinem gesetzlichen Vertreter vorgängig
-anzuzeigen.
+unter umfassender Beistandschaft stehenden Arbeitnehmers ist seinem gesetzlichen Vertreter vorgängig anzuzeigen. *
 Art. 19
 
 Kündigung zur Unzeit
@@ -476,8 +474,8 @@ Art. 21
 
 222.217
 
-Ungerechtfertigtes Verlassen der Arbeitsstelle, Nichtantritt (Art.
-337d OR)
+Ungerechtfertigtes Verlassen der Arbeitsstelle, Nichtantritt
+(Art. 337d OR)
 
 1
 
@@ -680,3 +678,47 @@ Dieser NAV tritt am 1. Januar 1987 in Kraft. Er ersetzt den NAV vom 4. Dezember 
 12
 
 aGS IV/610
+
+Ausserrhodische Gesetzessammlung
+
+222.217
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+20.02.2012
+
+Inkrafttreten
+01.01.2013
+
+Element
+Art. 18 Abs. 2
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1207 / 2012, S. 262
+
+13
+
+222.217
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 18 Abs. 2
+
+14
+
+Beschluss
+20.02.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1207 / 2012, S. 262
