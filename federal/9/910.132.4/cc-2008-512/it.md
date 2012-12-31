@@ -4,22 +4,22 @@ sr: "910.132.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/512"
 title: "Ordinanza del DEFR del 25 giugno 2008 concernente i programmi etologici (Ordinanza sui programmi etologici)"
 lang: "it"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/512/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-512-20110801-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/512/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-512-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza del DFE
+Ordinanza del DEFR
 concernente i programmi etologici
 
 910.132.4
 
 (Ordinanza sui programmi etologici)
-del 25 giugno 2008 (Stato 1° agosto 2011)
+del 25 giugno 2008 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia (DFE),
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visti gli articoli 59 capoverso 4, 60 capoversi 2 e 3 e 61 capoversi 3–6 dell’ordinanza
-del 7 dicembre 19981 sui pagamenti diretti (OPD),
+del 7 dicembre 19982 sui pagamenti diretti (OPD),
 ordina:
 Art. 1
 
@@ -63,6 +63,10 @@ animali della specie equina:
 
 RU 2008 3785
 1
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+2
 RS 910.13
 
 1
@@ -71,10 +75,10 @@ RS 910.13
 
 Agricoltura
 
-c.2 animali della specie caprina:
+c.3 animali della specie caprina:
 1. animali di sesso femminile, di oltre un anno,
 2. animali di sesso maschile, di oltre un anno;
-d.3 animali della specie ovina:
+d.4 animali della specie ovina:
 1. animali di sesso femminile, di oltre un anno,
 2. animali di sesso maschile, di oltre un anno,
 3. agnelli magri;
@@ -87,7 +91,7 @@ animali della specie suina:
 4. suinetti svezzati,
 5. suini da rimonta fino a 6 mesi e suini da ingrasso;
 
-f.4
+f.5
 
 conigli:
 1. coniglie da riproduzione (madri con almeno 4 figliate all’anno), a partire dalla prima figliata, inclusi gli animali giovani fino all’inizio
@@ -116,17 +120,17 @@ scrizioni SSRA giusta i capoversi 3–6.
 prescrizioni SSRA per gli animali di cui all’articolo 2 lettere a–c non è imperativamente indispensabile se essi sono tenuti permanentemente al pascolo. In caso di
 condizioni atmosferiche estreme gli animali devono disporre di un ricovero accessibile. Se il percorso per raggiungere un ricovero conforme alle prescrizioni SSRA è
 
-2
 3
 4
+5
 
 2
 
-Nuovo testo giusta il n. I dell’O del DFE del 18 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del DEFR del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6293).
-Nuovo testo giusta il n. I dell’O del DFE del 18 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del DEFR del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6293).
-Nuovo testo giusta il n. I dell'O del DFE del 25 mag. 2011, in vigore dal 1° ago. 2011
+Nuovo testo giusta il n. I dell’O del DEFR del 25 mag. 2011, in vigore dal 1° ago. 2011
 (RU 2011 2363).
 
 Ordinanza sui programmi etologici
@@ -179,7 +183,7 @@ stato idoneo ad adempiere il suo scopo.
 3
 
 910.132.4
-Art. 4a5
+Art. 4a6
 
 Agricoltura
 
@@ -217,14 +221,14 @@ Diritto previgente: abrogazione
 Sono abrogate le ordinanze seguenti:
 1.
 
-ordinanza del DFE del 7 dicembre 19986 concernente i sistemi di stabulazione particolarmente rispettosi degli animali;
+ordinanza del DEFR del 7 dicembre 19987 concernente i sistemi di stabulazione particolarmente rispettosi degli animali;
 
 2.
 
-ordinanza del DFE del 7 dicembre 19987 concernente l’uscita regolare
+ordinanza del DEFR del 7 dicembre 19988 concernente l’uscita regolare
 all’aperto degli animali da reddito.
 
-Art. 5a8
+Art. 5a9
 
 Disposizione transitoria della modifica del 25 maggio 2011
 
@@ -235,24 +239,24 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2008.
 
-5
 6
 7
 8
+9
 
 4
 
-Introdotto dal n. I dell'O del DFE del 25 mag. 2011, in vigore dal 1° ago. 2011
+Introdotto dal n. I dell’O del DEFR del 25 mag. 2011, in vigore dal 1° ago. 2011
 (RU 2011 2363).
 [RU 1999 266, 2001 237, 2004 5445, 2005 5523]
 [RU 1999 273, 2001 242, 2004 5457]
-Introdotto dal n. I dell'O del DFE del 25 mag. 2011, in vigore dal 1° ago. 2011
+Introdotto dal n. I dell’O del DEFR del 25 mag. 2011, in vigore dal 1° ago. 2011
 (RU 2011 2363).
 
 Ordinanza sui programmi etologici
 
 910.132.4
-Allegato 19
+Allegato 110
 (art. 3 cpv. 5)
 
 Esigenze specifiche del programma SSRA concernenti
@@ -303,10 +307,10 @@ unica con lettiera; essi possono restarvi assieme ai loro piccoli fino a
 dieci giorni al massimo dopo il parto; gli animali non possono essere
 fissati;
 
-9
+10
 
-Nuovo testo giusta il n. II dell’O del DFE del 18 nov. 2009 (RU 2009 6293). Aggiornato
-dal n. II dell'O del DFE del 25 mag. 2011, in vigore dal 1° ago. 2011 (RU 2011 2363).
+Nuovo testo giusta il n. II dell’O del DEFR del 18 nov. 2009 (RU 2009 6293). Aggiornato
+dal n. II dell’O del DEFR del 25 mag. 2011, in vigore dal 1° ago. 2011 (RU 2011 2363).
 
 5
 
@@ -543,7 +547,7 @@ Ordinanza sui programmi etologici
 4.3
 
 Nei sistemi di composta gli animali devono disporre di una superficie di
-riposo conformemente all’allegato 1 dell’ordinanza del 23 aprile 200810 sulla protezione degli animali, situata al di fuori dell’area di composta. Tale esigenza non deve essere soddisfatta se, nelle poste in cui sono tenuti suinetti
+riposo conformemente all’allegato 1 dell’ordinanza del 23 aprile 200811 sulla protezione degli animali, situata al di fuori dell’area di composta. Tale esigenza non deve essere soddisfatta se, nelle poste in cui sono tenuti suinetti
 svezzati, la superficie della posta all’interno della stalla è di almeno 0,6 m2
 per animale.
 
@@ -599,7 +603,7 @@ Gli animali giovani devono essere tenuti in gruppi.
 Ogni box che ospita un gruppo di animali giovani deve avere una superficie
 di almeno 2 m2.
 
-10
+11
 
 RS 455.1
 
@@ -802,7 +806,7 @@ numero di posatoi indicato sullo schizzo.
 Ordinanza sui programmi etologici
 
 910.132.4
-Allegato 211
+Allegato 212
 (art. 3 cpv. 5 e 4 cpv. 2)
 
 Esigenze concernenti l’area con clima esterno per il pollame
@@ -870,9 +874,9 @@ la distanza più lunga da percorrere
 fino alla prossima apertura non superi
 20 m.
 
-11
+12
 
-Nuovo testo giusta il n. II dell’O del DFE del 18 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. II dell’O del DEFR del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6293).
 
 13
@@ -1012,7 +1016,7 @@ Equivalenza rispetto ai pagliericci
 
 Per gli animali di sesso femminile è considerato equivalente a un pagliericcio un modello di stuoia per il quale un organismo di controllo accreditato
 per il settore di applicazione corrispondente secondo la norma DIN EN
-ISO/IEC 1702512 dimostra mediante un rapporto di controllo:
+ISO/IEC 1702513 dimostra mediante un rapporto di controllo:
 a. di avere esaminato complessivamente almeno 100 animali di sesso
 femminile, detenuti in almeno tre aziende, rispettando le disposizioni di
 cui ai numeri 1.4–1.6;
@@ -1048,13 +1052,13 @@ rispettando le disposizioni di cui ai numeri 1.4–1.6;
 b. che le esigenze di cui al numero 1.7 sono soddisfatte, tenuto conto di
 tutti i risultati dei controlli.
 
-12
+13
 
 16
 
 Fonte di riferimento:
-Associazione Svizzera di Normalizzazione (ASN), Bürglistrasse 29, 8400 Winterthur
-oppure www.snv.ch
+Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur;
+www.snv.ch
 
 Ordinanza sui programmi etologici
 
@@ -1121,7 +1125,7 @@ ditta che fornisce le stuoie in cui è indicato il nome e il numero di autorizza
 
 Agricoltura
 
-Allegato 413
+Allegato 414
 (art. 4 cpv. 2 e 4)
 
 Esigenze specifiche del programma URA concernenti le singole
@@ -1164,12 +1168,12 @@ d’uscita che tenga conto della struttura dell’azienda,
 – durante i primi dieci giorni del periodo dell’asciutta
 (riduzione del foraggio per la messa all’asciutta);
 
-13
+14
 
 18
 
-Nuovo testo giusta il n. II dell’O del DFE del 18 nov. 2009 (RU 2009 6293). Aggiornato
-dal n. II dell'O del DFE del 25 mag. 2011, in vigore dal 1° ago. 2011 (RU 2011 2363).
+Nuovo testo giusta il n. II dell’O del DEFR del 18 nov. 2009 (RU 2009 6293). Aggiornato
+dal n. II dell’O del DEFR del 25 mag. 2011, in vigore dal 1° ago. 2011 (RU 2011 2363).
 
 Ordinanza sui programmi etologici
 
@@ -1372,7 +1376,7 @@ sufficiente.
 Ordinanza sui programmi etologici
 
 910.132.4
-Allegato 514
+Allegato 515
 (art. 4 cpv. 5)
 
 Esigenze concernenti la corte e il pascolo nel programma URA
@@ -1443,10 +1447,10 @@ animali consentito secondo lo schizzo; nel caso delle corti destinate agli
 animali delle specie ovina e caprina nonché ai conigli, il numero di animali
 non deve essere verificato.
 
-14
+15
 
-Nuovo testo giusta il n. I dell’O del DFE del 18 nov. 2009 (RU 2009 6293). Aggiornato
-dal n. II dell'O del DFE del 25 mag. 2011, in vigore dal 1° ago. 2011 (RU 2011 2363).
+Nuovo testo giusta il n. I dell’O del DEFR del 18 nov. 2009 (RU 2009 6293). Aggiornato
+dal n. II dell’O del DEFR del 25 mag. 2011, in vigore dal 1° ago. 2011 (RU 2011 2363).
 
 23
 

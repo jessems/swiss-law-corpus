@@ -4,22 +4,22 @@ sr: "910.132.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/512"
 title: "Ordonnance du DEFR du 25 juin 2008 sur les programmes éthologiques (Ordonnance sur les éthoprogrammes)"
 lang: "fr"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/512/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-512-20110801-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/512/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-512-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DFE
+Ordonnance du DEFR
 sur les programmes éthologiques
 
 910.132.4
 
 (Ordonnance sur les éthoprogrammes)
-du 25 juin 2008 (Etat le 1er août 2011)
+du 25 juin 2008 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie (DFE),
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu les art. 59, al. 4, 60, al. 2 et 3, et 61, al. 3 à 6, de l’ordonnance du
-7 décembre 1998 sur les paiements directs (OPD)1,
+7 décembre 1998 sur les paiements directs (OPD)2,
 arrête:
 Art. 1
 
@@ -62,6 +62,10 @@ catégories concernant les équidés:
 
 RO 2008 3785
 1
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+2
 RS 910.13
 
 1
@@ -70,10 +74,10 @@ RS 910.13
 
 Agriculture
 
-c.2 catégories concernant les caprins:
+c.3 catégories concernant les caprins:
 1. animaux femelles, de plus d’un an,
 2. animaux mâles, de plus d’un an;
-d.3 catégories concernant les ovins:
+d.4 catégories concernant les ovins:
 1. animaux femelles, de plus d’un an,
 2. animaux mâles, de plus d’un an,
 3. agneaux de pâturage;
@@ -86,10 +90,10 @@ catégories concernant les porcins:
 4. porcelets sevrés,
 5. porcs de renouvellement, jusqu’à 6 mois, et porcs à l’engrais,
 
-f.4
+f.5
 
 lapins:
-1.5 lapines reproductrices (lapines avec 4 mises bas par an, au moins) dès
+1.6 lapines reproductrices (lapines avec 4 mises bas par an, au moins) dès
 la première mise bas, y compris les jeunes lapins jusqu’au début de
 l’engraissement ou jusqu’au moment où ils sont utilisés pour le renouvellement (âge: 35 jours, environ),
 2. jeunes animaux (engraissement ou renouvellement), âge: 35 à 100
@@ -116,18 +120,18 @@ des al. 3 à 6.
 
 n’est pas impérativement obligatoire concernant les animaux visés à l’art. 2, let. a à
 c, lorsqu’ils sont gardés en permanence sur un pâturage. Lorsque les conditions
-2
 3
 4
 5
+6
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 18 nov. 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6293).
-Nouvelle teneur selon le ch. I de l'O du DFE du 18 nov. 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6293).
-Nouvelle teneur selon le ch. I de l'O du DFE du 25 mai 2011, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 25 mai 2011, en vigueur depuis le
 1er août 2011 (RO 2011 2363).
 RO 2011 3857
 
@@ -189,7 +193,7 @@ La litière doit être maintenue dans l’état qui lui permet de remplir sa fon
 3
 
 910.132.4
-Art. 4a6
+Art. 4a7
 
 Agriculture
 
@@ -228,14 +232,14 @@ Les ordonnances suivantes sont abrogées:
 1.
 
 ordonnance du DFE du 7 décembre 1998 sur les systèmes de stabulation
-particulièrement respectueux des animaux7;
+particulièrement respectueux des animaux8;
 
 2.
 
 ordonnance du DFE du 7 décembre 1998 sur les sorties régulières en plein
-air d’animaux de rente8.
+air d’animaux de rente9.
 
-Art. 5a9
+Art. 5a10
 
 Disposition transitoire de la modification du 25 mai 2011
 
@@ -247,24 +251,24 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
-6
 7
 8
 9
+10
 
 4
 
-Introduit par le ch. I de l'O du DFE du 25 mai 2011, en vigueur depuis le 1er août 2011
+Introduit par le ch. I de l’O du DEFR du 25 mai 2011, en vigueur depuis le 1er août 2011
 (RO 2011 2363).
 [RO 1999 266, 2001 237, 2004 5445, 2005 5523]
 [RO 1999 273, 2001 242, 2004 5457]
-Introduit par le ch. I de l'O du DFE du 25 mai 2011, en vigueur depuis le 1er août 2011
+Introduit par le ch. I de l’O du DEFR du 25 mai 2011, en vigueur depuis le 1er août 2011
 (RO 2011 2363).
 
 Ordonnance sur les éthoprogrammes
 
 910.132.4
-Annexe 110
+Annexe 111
 (art. 3, al. 5)
 
 Exigences SST spécifiques aux différentes catégories
@@ -314,10 +318,10 @@ exceptions qui ont un lien direct avec la maladie ou la blessure de
 l’animal; au besoin, ils doivent être isolés; les box à aire unique sont
 admis s’ils sont équipés de litière en quantité suffisante;
 
-10
+11
 
-Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009 (RO 2009 6293). Mise
-à jour selon le ch. II de l'O du DFE du 25 mai 2011, en vigueur depuis le 1er août 2011
+Nouvelle teneur selon le ch. II de l’O du DEFR du 18 nov. 2009 (RO 2009 6293). Mise à
+jour selon le ch. II de l’O du DEFR du 25 mai 2011, en vigueur depuis le 1er août 2011
 (RO 2011 2363)
 
 5
@@ -539,9 +543,9 @@ animaux n’aient pas accès à la nourriture pendant une période ininterrompue
 4.3
 
 Dans les systèmes à compost, les animaux doivent disposer d’une aire de
-repos au sens de l’annexe 1 de l’ordonnance du 23 avril 2008 sur la protection des animaux11, située en dehors de l’aire à compost. Cette exigence ne
+repos au sens de l’annexe 1 de l’ordonnance du 23 avril 2008 sur la protection des animaux12, située en dehors de l’aire à compost. Cette exigence ne
 
-11
+12
 
 8
 
@@ -806,7 +810,7 @@ de perchoirs inscrit sur le croquis.
 Ordonnance sur les éthoprogrammes
 
 910.132.4
-Annexe 212
+Annexe 213
 (art. 3, al. 5, et 4, al. 2)
 
 Exigences auxquelles doivent satisfaire l’aire à climat extérieur
@@ -862,7 +866,7 @@ par 1000 animaux,
 
 Poulets de chair
 
-12
+13
 
 – Au moins 20 % de – Au total, 2 m au moins par 100 m2 de
 la surface du sol
@@ -876,15 +880,26 @@ distance la plus longue à parcourir par
 les animaux jusqu’à la prochaine
 ouverture ne dépasse pas 20 m.
 
-Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. II de l’O du DEFR du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6293).
 
 13
 
 910.132.4
-Dindes
 
 Agriculture
+
+Animaux
+
+Surface de l’ACE
+(la surface entière est
+recouverte de litière)
+
+Pour les effectifs de plus de 100 animaux: largeur des
+ouvertures du poulailler donnant sur l’ACE et (pour ce qui
+est des SRPA) des ouvertures donnant sur l’extérieur
+
+Dindes
 
 – Au moins 20 % de – Au total, 2 m au moins par 100 m2 de
 la surface du sol
@@ -956,8 +971,6 @@ Lors du contrôle, l’agriculteur doit pouvoir présenter un croquis à jour de
 l’ACE. Sur le croquis doivent figurer les dimensions (y compris celles des
 ouvertures) et les surfaces pertinentes. En outre, pour les poulets de chair et
 les dindes, la surface intérieure du poulailler disponible pour les animaux
-ainsi que pour les autres catégories de volaille de rente, le nombre maximum
-d’animaux admis, doivent être indiqués.
 
 14
 
@@ -965,6 +978,8 @@ Ordonnance sur les éthoprogrammes
 
 910.132.4
 
+ainsi que pour les autres catégories de volaille de rente, le nombre maximum
+d’animaux admis, doivent être indiqués.
 4.4
 
 Lors du premier contrôle effectué après le 1er janvier 2005, les indications
@@ -999,7 +1014,7 @@ Equivalence par rapport aux matelas de paille
 Pour les animaux femelles, est considérée comme équivalant à un matelas de
 paille, la marque de couche pour laquelle un institut de recherche accrédité
 pour le domaine d’application correspondant selon la norme DIN EN
-ISO/IEC 1702513 prouve, au moyen d’un rapport d’essai:
+ISO/IEC 1702514 prouve, au moyen d’un rapport d’essai:
 a. qu’il a examiné 100 vaches au moins, gardées dans trois exploitations
 au moins, en respectant les dispositions visées aux ch. 1.4 à 1.6;
 b. que les exigences visées au ch. 1.7 sont remplies compte tenu de tous
@@ -1031,12 +1046,12 @@ question, en respectant les dispositions visées aux ch. 1.4 à 1.6;
 b. que les exigences visées au ch. 1.7 sont remplies compte tenu de tous
 les résultats d’essai.
 
-13
+14
 
 16
 
-Source: Association suisse de normalisation, Bürglistrasse 29, 8400 Winterthour ou
-www.snv.ch
+Le texte de cette norme peut être commandé auprès du l’Association Suisse de
+Normalisation (SNV), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 
 Ordonnance sur les éthoprogrammes
 
@@ -1106,7 +1121,7 @@ ainsi que la date de l’installation.
 
 Agriculture
 
-Annexe 414
+Annexe 415
 (art. 4, al. 2 et 4)
 
 Exigences SRPA spécifiques aux différentes catégories animales
@@ -1148,12 +1163,12 @@ sortir les animaux, le canton peut prescrire pour cette
 période une réglementation spéciale pour les sorties,
 tenant compte de l’infrastructure de l’exploitation,
 
-14
+15
 
 18
 
-Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009 (RO 2009 6293). Mise
-à jour selon le ch. II de l'O du DFE du 25 mai 2011, en vigueur depuis le 1er août 2011
+Nouvelle teneur selon le ch. II de l’O du DEFR du 18 nov. 2009 (RO 2009 6293). Mise à
+jour selon le ch. II de l’O du DEFR du 25 mai 2011, en vigueur depuis le 1er août 2011
 (RO 2011 2363).
 
 Ordonnance sur les éthoprogrammes
@@ -1366,7 +1381,7 @@ quantité suffisante.
 Ordonnance sur les éthoprogrammes
 
 910.132.4
-Annexe 515
+Annexe 516
 (art. 4, al. 5)
 
 Exigences SRPA auxquelles doivent satisfaire l’aire d’exercice
@@ -1430,10 +1445,10 @@ d’exercice, mais aussi le bâtiment abritant les animaux.
 Lors du premier contrôle effectué après le 1er janvier 2005, les indications
 figurant sur le croquis selon les ch. 2.1 à 2.3 doivent être vérifiées. La personne qui effectue le contrôle confirme le respect des prescriptions en apposant sa signature sur le croquis, ainsi que la date du contrôle.
 
-15
+16
 
-Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009 (RO 2009 6293). Mise
-à jour selon le ch. II de l'O du DFE du 25 mai 2011, en vigueur depuis le 1er août 2011
+Nouvelle teneur selon le ch. II de l’O du DEFR du 18 nov. 2009 (RO 2009 6293). Mise à
+jour selon le ch. II de l’O du DEFR du 25 mai 2011, en vigueur depuis le 1er août 2011
 (RO 2011 2363).
 
 23
