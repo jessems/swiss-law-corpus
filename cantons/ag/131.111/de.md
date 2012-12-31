@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.111"
 title: "Verordnung zum Gesetz über die politischen Rechte"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.111/versions/1206/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.111/versions/1622/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/564"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die politischen Rechte
 
 (VGPR)
 
-Vom 25.11.1992 (Stand 01.01.2012)
+Vom 25.11.1992 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Einen politischen Wohnsitz im Sinne von § 4 des Gesetzes über die politischen Rechte, der nicht dem zivilrechtlichen entspricht, können insbesondere haben:
 
-- a) Bevormundete;
+- a) \* unter umfassender Beistandschaft stehende Personen;
 - b) Wochenaufenthalter, namentlich Studenten;
 - c) \* Ehegatten oder Personen in eingetragener Partnerschaft, die sich mit dem Einverständnis ihres Partners, auf richterliche Anordnung hin oder auf Grund unmittelbar gesetzlicher Befugnis mit der Absicht dauernden Verbleibens ausserhalb des gemeinsamen Haushaltes aufhalten.
 
@@ -352,7 +352,7 @@ beschliesst:
 
 ###### § 33 Weiterleitung, Mitteilung \*
 
-<sup>1</sup> Bei eidgenössichen und kantonalen Wahlen und Abstimmungen übermittelt das Wahlbüro das Protokoll nach dessen Erstellung umgehend an die Staatskanzlei. \*
+<sup>1</sup> Bei eidgenössischen und kantonalen Wahlen und Abstimmungen übermittelt das Wahlbüro das Protokoll nach dessen Erstellung umgehend an die Staatskanzlei. \*
 
 <sup>2</sup> Die Staatskanzlei teilt anderen Verwaltungsstellen diejenigen Daten zu den gewählten Personen mit, welche von diesen zur Erfüllung ihrer Aufgaben benötigt werden. \*
 
@@ -558,6 +558,7 @@ Bd. 14 S. 191
 | 28.09.2011 | 01.01.2012 | § 34 Abs. 3 | aufgehoben | 2011/6-14 |
 | 28.09.2011 | 01.01.2012 | § 34 Abs. 4 | aufgehoben | 2011/6-14 |
 | 28.09.2011 | 01.01.2012 | § 37 Abs. 1 | geändert | 2011/6-14 |
+| 30.05.2012 | 01.01.2013 | § 1 Abs. 1, lit. a) | geändert | 2012/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -566,6 +567,7 @@ Bd. 14 S. 191
 | Erlass | 25.11.1992 | 01.01.1993 | Erstfassung | Bd. 14 S. 191 |
 | § 1 | 12.11.1997 | 01.01.1998 | totalrevidiert | 1997 S. 378 |
 | § 1 | 17.05.2000 | 01.07.2000 | Titel geändert | 2000 S. 91 |
+| § 1 Abs. 1, lit. a) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 1 Abs. 1, lit. c) | 19.11.2008 | 01.01.2009 | geändert | 2008 S. 520 |
 | § 1 Abs. 3 | 17.05.2000 | 01.07.2000 | eingefügt | 2000 S. 91 |
 | § 1a | 12.11.1997 | 01.01.1998 | eingefügt | 1997 S. 378 |
