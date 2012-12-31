@@ -4,8 +4,8 @@ sr: "531.215.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/228"
 title: "Ordonnance du 9 mai 2003 sur le stockage obligatoire de gaz naturel"
 lang: "fr"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/228/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-228-20030701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/228/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-228-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ sur le stockage obligatoire de gaz naturel
 
 531.215.42
 
-du 9 mai 2003 (Etat le 3 juin 2003)
+du 9 mai 2003 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 52, 53, 55 et 57 de la loi du 8 octobre 1982 sur l’approvisionnement
 du pays (LAP)1,
 arrête:
-
 Art. 1
 
 Stockage obligatoire proprement dit
@@ -35,9 +34,10 @@ naturel en circulation
 
 en circulation) sur le territoire national suisse, à savoir commercialise ce type de
 marchandises en libre pratique douanière selon l’art. 4, al. 1, de la loi du 21 juin
-1996 sur l’imposition des huiles minérales2, est tenu de conclure avec l’Office fédéral pour l’approvisionnement économique du pays (OFAE) un contrat de stockage
-obligatoire proprement dit (art. 8, al. 5, LAP).
+1996 sur l’imposition des huiles minérales2, est tenu de conclure avec l’Office
+fédéral pour l’approvisionnement économique du pays (OFAE) un contrat de stockage obligatoire proprement dit (art. 8, al. 5, LAP).
 2 Les enclaves douanières étrangères sont assimilées au territoire national suisse,
+
 mais pas les enclaves douanières suisses.
 3 Toute personne astreinte au stockage doit constituer, sur le territoire douanier
 
@@ -61,7 +61,6 @@ RS 641.61
 1
 
 531.215.42
-
 Art. 4
 
 Défense économique
@@ -69,14 +68,15 @@ Défense économique
 Volume et qualité des réserves obligatoires
 
 Après avoir consulté les milieux économiques intéressés, le Département fédéral de
-l’économie (DFE) détermine:
+l’économie, de la formation et de la recherche (DEFR)3 détermine:
 a.
 
 les marchandises visées en annexe qui doivent faire l’objet de réserves obligatoires;
 
 b.
 
-le volume et la qualité des réserves obligatoires ainsi que les éléments permettant de calculer l’ampleur des réserves obligatoires de chaque propriétaire.
+le volume et la qualité des réserves obligatoires ainsi que les éléments
+permettant de calculer l’ampleur des réserves obligatoires de chaque propriétaire.
 
 Art. 5
 
@@ -91,19 +91,21 @@ Stockage obligatoire à titre supplétif, sous forme d’huile
 de chauffage ultra-légère
 
 1 Quiconque met pour la première fois en circulation du gaz naturel peut remplir, à
-titre supplétif, l’obligation de souscrire un contrat de stockage obligatoire proprement dit (pour le gaz naturel) en s’engageant, par écrit:
 
+titre supplétif, l’obligation de souscrire un contrat de stockage obligatoire proprement dit (pour le gaz naturel) en s’engageant, par écrit:
 a.
 
-à contribuer financièrement au stockage obligatoire déjà pratiqué à titre supplétif et garantissant l’approvisionnement des consommateurs dotés d’équipements mixtes (fonctionnant aussi bien au gaz naturel qu’à l’huile de
-chauffage) ou
+à contribuer financièrement au stockage obligatoire déjà pratiqué à titre
+supplétif et garantissant l’approvisionnement des consommateurs dotés
+d’équipements mixtes (fonctionnant aussi bien au gaz naturel qu’à l’huile de
+chauffage); ou
 
 b.
 
 à constituer lui-même, à titre supplétif, une réserve obligatoire d’huile de
 chauffage ultra-légère ou à la faire constituer par un tiers qualifié.
 
-2 Après avoir consulté les milieux économiques intéressés, le DFE détermine:
+2 Après avoir consulté les milieux économiques intéressés, le DEFR détermine:
 
 a.
 
@@ -121,15 +123,22 @@ Coopération des autorités; règlement des litiges
 1 L’Administration fédérale des douanes (AFD) communique à l’OFAE les données
 
 relatives aux taxes douanières et à l’impôt sur les huiles minérales pour les marchandises visées à l’art. 2, al. 1.
-2 En cas de litige, l’OFAE, s’appuyant sur les déclarations de l’AFD, fixe dans une
-décision destinée à la personne mettant pour la première fois du gaz en circulation:
+
+3
 
 2
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 Stockage obligatoire de gaz naturel
 
 531.215.42
 
+2 En cas de litige, l’OFAE, s’appuyant sur les déclarations de l’AFD, fixe dans une
+
+décision destinée à la personne mettant pour la première fois du gaz en circulation:
 a.
 
 l’obligation ou non pour elle de conclure un contrat de stockage obligatoire
@@ -152,9 +161,9 @@ Art. 9
 Exécution
 
 1 L’OFAE et l’AFD sont chargés de l’exécution de la présente ordonnance.
-2 Le DFE peut modifier l’annexe après avoir consulté les milieux économiques inté-
+2 Le DEFR peut modifier l’annexe après avoir consulté les milieux économiques
 
-ressés.
+intéressés.
 Art. 10
 
 Disposition transitoire
