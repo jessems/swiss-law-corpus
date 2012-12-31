@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "818.11"
-title: "Vollziehungsbeschluss zum Bundesgesetz über den Verkehr mit Giften (Giftgesetz)"
+title: "Vollziehungsbeschluss zum Bundesgesetz vom 21. März 1969 über den Verkehr mit Giften (Giftgesetz)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/27773/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5948"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 4 juin 1973
 
 d’exécution de la loi fédérale du 21 mars 1969 sur le
 commerce des toxiques (loi sur les toxiques)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 21 mars 1969 sur le commerce des toxiques (loi sur
 les toxiques) et ses dispositions d’exécution ;
@@ -27,11 +26,16 @@ sociales,
 
 Arrête :
 Art. 1
+
 Autorités d’exécution
-1 La Direction de la santé et des affaires sociales (ci-après : la Direction) est
-l’autorité compétente pour l’exécution de la loi sur les toxiques.
-2 Le Laboratoire cantonal est chargé de délivrer les autorisations
-nécessaires et de contrôler les mesures de protection.
+
+1 La Direction des institutions, de l’agriculture et des forêts (ci-après : la
+
+Direction) est l’autorité compétente pour l’exécution de la loi sur les
+toxiques.
+2 Le Service de la sécurité alimentaire et des affaires vétérinaires, par le
+chimiste cantonal, est chargé de délivrer les autorisations nécessaires et de
+contrôler les mesures de protection.
 3 D’autres instances cantonales peuvent être appelées à l’exécution du
 présent arrêté, notamment :
 a) le Service public de l’emploi, par sa structure chargée de la protection
@@ -40,40 +44,44 @@ b) le Service de l’environnement ;
 c) l’Institut agricole de l’Etat de Fribourg, en tant que service
 phytosanitaire cantonal ;
 d) le pharmacien cantonal.
-Art. 2
-
-Autorisations
 
 1
-
-Le Laboratoire cantonal délivre les autorisations générales de faire le
-commerce des toxiques (autorisation A, B, C et D), ainsi que les
-1
-
-818.11
 
 Commerce des toxiques – A
 
-autorisations spéciales pour lutter contre les insectes nuisibles au moyen de
-gaz ou de brouillards très toxiques.
+818.11
+
+Art. 2
+Autorisations
+1 Le Service de la sécurité alimentaire et des affaires vétérinaires, par le
+chimiste cantonal, délivre les autorisations générales de faire le commerce
+des toxiques (autorisation A, B, C et D), ainsi que les autorisations
+spéciales pour lutter contre les insectes nuisibles au moyen de gaz ou de
+brouillards très toxiques.
 2 Il délivre les livrets de toxiques et les fiches de toxiques.
 3 Les communes sont compétentes pour délivrer les fiches de toxiques pour
+
 les toxiques de la classe 2, conformément aux directives de la Direction.
-4 Le Laboratoire cantonal règle la délivrance des formules aux communes
-(fiches de toxiques), aux exploitations et aux personnes physiques
-(demandes, quittances).
+4 Le Service de la sécurité alimentaire et des affaires vétérinaires, par le
+chimiste cantonal, règle la délivrance des formules aux communes (fiches
+de toxiques), aux exploitations et aux personnes physiques (demandes,
+quittances).
 Art. 3
 
 Mesures propres à rendre les toxiques inoffensifs
 
-1 Le Laboratoire cantonal pourvoit à ce que les toxiques que le possesseur
+1 Le Service de la sécurité alimentaire et des affaires vétérinaires, par le
 
-ne veut plus détenir ou qu’il ne peut plus détenir conformément aux
-prescriptions, soient rendus inoffensifs, pour autant que ce dernier ne puisse
-lui-même les rendre inoffensifs.
+chimiste cantonal, pourvoit à ce que les toxiques que le possesseur ne veut
+plus détenir ou qu’il ne peut plus détenir conformément aux prescriptions,
+soient rendus inoffensifs, pour autant que ce dernier ne puisse lui-même les
+rendre inoffensifs.
 2 Il désigne lui-même les centres de ramassage des toxiques.
+
 3 Le possesseur de toxiques acquis dans le commerce de détail doit les
+
 rendre au fournisseur.
+
 Art. 4
 
 Emoluments
@@ -82,36 +90,69 @@ Emoluments
 
 pour les toxiques au sens de l’article 3 al. 3 du présent arrêté. Ils doivent
 couvrir les frais effectifs.
+
 2 Les émoluments pour les autorisations sont fixés à :
+
 Fr.
 
 A) Autorisations
-– Délivrance d’une autorisation A
-– Délivrance d’une autorisation B
-– Délivrance d’une autorisation C
-– Délivrance d’une autorisation D
-– Délivrance d’une autorisation E
-– Délivrance d’un livret de toxiques
-– Délivrance d’une fiche de toxiques
-– Mutation
-B) Contrôles
-– Contrôles spéciaux
+–
+
+Délivrance d’une autorisation A
 
 300.– à 600.–
-300.– à 600.–
-250.– à 600.–
-250.– à 600.–
-60.– à 100.–
-60.– à 100.–
-5.–
-50.– à 100.–
-de 105.– à 600.–
 
+–
+
+Délivrance d’une autorisation B
+
+300.– à 600.–
+
+–
+
+Délivrance d’une autorisation C
+
+250.– à 600.–
+
+–
+
+Délivrance d’une autorisation D
+
+250.– à 600.–
+
+–
+
+Délivrance d’une autorisation E
+
+60.– à 100.–
+
+–
+
+Délivrance d’un livret de toxiques
+
+60.– à 100.–
 2
 
 Commerce des toxiques – A
 
+–
+
+Délivrance d’une fiche de toxiques
+
+–
+
+Mutation
+
 818.11
+5.–
+50.– à 100.–
+
+B) Contrôles
+–
+
+Contrôles spéciaux
+
+de 105.– à 600.–
 
 3 Les autres émoluments sont fixés conformément à l’article 2 al. 2, 3 et 4
 
@@ -137,7 +178,9 @@ Le présent arrêté entre en vigueur le 1er avril 1973. Il sera publié dans la
 Feuille officielle, inséré dans le Bulletin des lois et en vigueur imprimé en
 livrets.
 Art. 8
+
 Dispositions abrogées
+
 Dès l’entrée en vigueur du présent arrêté sont abrogés :
 – l’arrêté du Conseil d’Etat du 14 octobre 1949 concernant la vente de
 produits toxiques destinés exclusivement à l’agriculture, l’arboriculture,
