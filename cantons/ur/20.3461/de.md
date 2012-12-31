@@ -1,195 +1,137 @@
 ---
 jurisdiction: "UR"
 number: "20.3461"
-title: "GESETZ über die Bevorschussung von Unterhaltsbeiträgen"
+title: "Gesetz über die Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/86565/de"
+version: "2013-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.3461/versions/970/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17600"
-format: "pdf"
+format: "lexwork"
 ---
 
 20.3461
-GESETZ
-über die Bevorschussung von Unterhaltsbeiträgen
+
+Gesetz<br>über die Bevorschussung von Unterhaltsbeiträgen
+
 (Alimentenbevorschussungsgesetz)
-(vom 6. Dezember 1987; Stand am 1. Januar 2007)
+
+Vom 06.12.1987 (Stand 01.01.2013)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 293 des Zivilgesetzbuches1 und Artikel 90 der Kantonsverfassung2,
+
+gestützt auf Artikel 293 des Zivilgesetzbuches (SR 210) und Artikel 90 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
 
-Zweck
+# 1 Zweck
 
-Artikel 1
-1 Dieses Gesetz verpflichtet die Einwohnergemeinden, unterhaltsberechtig-
+###### Artikel 1
 
-ten Kindern Unterhaltsbeiträge zu bevorschussen, wenn die Eltern ihrer Unterhaltspflicht nicht nachkommen.
-2 Die gesetzliche Pflicht der Gemeinden, Inkassohilfe nach Artikel 290 ZGB3
-sowie Sozialhilfe4 zu leisten, bleibt vorbehalten.
-2. Abschnitt:
+<sup>1</sup> Dieses Gesetz verpflichtet die Einwohnergemeinden, unterhaltsberechtigten Kindern Unterhaltsbeiträge zu bevorschussen, wenn die Eltern ihrer Unterhaltspflicht nicht nachkommen.
 
-Anspruch
+<sup>2</sup> Die gesetzliche Pflicht der Gemeinden, Inkassohilfe nach Artikel 290 ZGB sowie Sozialhilfe (RB 20.3421) zu leisten, bleibt vorbehalten.
 
-Artikel 25
+# 2 Anspruch
 
-Grundsatz
+###### Artikel 2 \* Grundsatz
 
-Das unterhaltsberechtigte Kind hat bis zur Vollendung des 20. Altersjahres
-Anspruch auf Bevorschussung der elterlichen Unterhaltsbeiträge, wenn diese trotz angemessener Inkassoversuche nicht eingehen.
-Artikel 3
+<sup>1</sup> Das unterhaltsberechtigte Kind hat bis zur Vollendung des 20. Altersjahres Anspruch auf Bevorschussung der elterlichen Unterhaltsbeiträge, wenn diese trotz angemessener Inkassoversuche nicht eingehen.
 
-Gegenstand
+###### Artikel 3 Gegenstand
 
-Zu bevorschussen sind Unterhaltsbeiträge, die
-a) in einem vollstreckbaren schweizerischen oder ausländischen Gerichtsurteil oder in einem von der Vormundschaftsbehörde genehmigten Vertrag festgelegt und
-___________
-1
+<sup>1</sup> Zu bevorschussen sind Unterhaltsbeiträge, die:
 
-SR 210
-RB 1.1101
-3
-SR 210
-4
-RB 20.3421
-5
-Fassung gemäss VA vom 22. September 1996, in Kraft seit 1. Januar 1996
-2
+- a) \* in einem vollstreckbaren schweizerischen oder ausländischen Gerichtsurteil oder in einem von der Kindes- und Erwachsenenschutzbehörde genehmigten Vertrag festgelegt
+- b) längstens drei Monate vor der Geltendmachung des Bevorschussungsanspruches fällig geworden sind
 
-1
+###### Artikel 4 Ausschluss
 
-20.3461
-b) längstens drei Monate vor der Geltendmachung des Bevorschussungsanspruches fällig geworden sind.
-Artikel 4
+<sup>1</sup> Kein Anspruch auf Bevorschussung besteht, wenn:
 
-Ausschluss
+- a) die Eltern zusammenwohnen
+- b) das Kind sich dauernd im Ausland aufhält
+- c) die Einnahmen des Kindes für dessen Fortsetzung der gewohnten Lebensweise ausreichen
+- d) die erforderlichen Auskünfte vorenthalten werden
+- e) der Elternteil, in dessen Obhut das Kind ist, sich in günstigen finanziellen Verhältnissen befindet
 
-1 Kein Anspruch auf Bevorschussung besteht, wenn
+<sup>2</sup> Die finanziellen Verhältnisse sind als günstig im Sinne von Buchstabe e zu betrachten, wenn das Einkommen des obhutsberechtigten Elternteils die Einkommensgrenze, die für die Ausrichtung von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^1] massgebend ist, übersteigt. Das anrechenbare Einkommen wird aufgrund der Gesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^2] ermittelt.
 
-a) die Eltern zusammenwohnen;
-b) das Kind sich dauernd im Ausland aufhält;
-c) die Einnahmen des Kindes für dessen Fortsetzung der gewohnten Lebensweise ausreichen;
-d) die erforderlichen Auskünfte vorenthalten werden;
-e) der Elternteil, in dessen Obhut das Kind ist, sich in günstigen finanziellen
-Verhältnissen befindet.
-2 Die finanziellen Verhältnisse sind als günstig im Sinne von Buchstabe e zu
-betrachten, wenn das Einkommen des obhutsberechtigten Elternteils die
-Einkommensgrenze, die für die Ausrichtung von Ergänzungsleistungen zur
-Alters-, Hinterlassenen- und Invalidenversicherung6 massgebend ist, übersteigt. Das anrechenbare Einkommen wird aufgrund der Gesetzgebung
-über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung7 ermittelt.
-Artikel 5
+###### Artikel 5 Höhe des Vorschusses
 
-Höhe des Vorschusses
+<sup>1</sup> Die Höhe des Vorschusses entspricht dem im Gerichtsurteil oder im Vertrag festgelegten Unterhaltsbeitrag. Der Vorschuss darf den Betrag der höchsten einfachen Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherung (SR 831.10) jedoch nicht übersteigen.
 
-1 Die Höhe des Vorschusses entspricht dem im Gerichtsurteil oder im Ver-
+<sup>2</sup> Entstehen aus einer notwendigen Fremdplazierung des Kindes zusätzliche Kosten, so kann der Vorschuss angemessen erhöht werden.
 
-trag festgelegten Unterhaltsbeitrag. Der Vorschuss darf den Betrag der
-höchsten einfachen Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherung8 jedoch nicht übersteigen.
-2 Entstehen aus einer notwendigen Fremdplazierung des Kindes zusätzliche
-Kosten, so kann der Vorschuss angemessen erhöht werden.
-3. Abschnitt:
+# 3 Geltendmachung des Anspruches
 
-Geltendmachung des Anspruches
+###### Artikel 6
 
-Artikel 6
-1 Es sind berechtigt, den Anspruch geltend zu machen:
+<sup>1</sup> Es sind berechtigt, den Anspruch geltend zu machen:
 
-a) das unterhaltsberechtigte Kind beziehungsweise der gesetzliche Vertreter des Kindes;
-b) der Elternteil, in dessen Obhut das Kind ist.
+- a) das unterhaltsberechtigte Kind beziehungsweise der gesetzliche Vertreter des Kindes
+- b) der Elternteil, in dessen Obhut das Kind ist
 
-___________
-6
-7
-8
+<sup>2</sup> Wer den Anspruch geltend machen will, hat eine Abtretungserklärung zu unterzeichnen, welche die Einwohnergemeinde ermächtigt, die bevorschussten Unterhaltsbeiträge für sich einzufordern.
 
-SR 831.30; 831.301; RB 20.2421; 20.2422
-SR 831.30; 831.301; RB 20.2421; 20.2422
-SR 831.10
+# 4 Rückzahlungspflicht
 
-2
+###### Artikel 7
 
-20.3461
-2 Wer den Anspruch geltend machen will, hat eine Abtretungserklärung zu
+<sup>1</sup> Unrechtmässig bezogene Vorschüsse müssen rückerstattet werden, wenn die Zahlung durch schuldhaft falsche Angaben herbeigeführt wurde.
 
-unterzeichnen, welche die Einwohnergemeinde ermächtigt, die bevorschussten Unterhaltsbeiträge für sich einzufordern.
-4. Abschnitt:
+<sup>2</sup> Eine Rückzahlungspflicht besteht auch dann, wenn der zahlungspflichtige Elternteil seine Unterhaltspflicht nachträglich erfüllt.
 
-Rückzahlungspflicht
+# 5 Organisation, Verfahren
 
-Artikel 7
-1 Unrechtmässig bezogene Vorschüsse müssen rückerstattet werden, wenn
+###### Artikel 8 Bevorschussungsstelle
 
-die Zahlung durch schuldhaft falsche Angaben herbeigeführt wurde.
+<sup>1</sup> Der Gemeinderat am Wohnsitz des Kindes ist Bevorschussungsstelle, soweit die Gemeindesatzung nichts anderes bestimmt.
 
-2 Eine Rückzahlungspflicht besteht auch dann, wenn der zahlungspflichtige
+<sup>2</sup> Die Bevorschussungsstelle erfüllt die mit der Bevorschussung der Unterhaltsbeiträge verbundenen Aufgaben. Insbesondere hat sie:
 
-Elternteil seine Unterhaltspflicht nachträglich erfüllt.
-5. Abschnitt:
+- a) die Anmeldung zur Bevorschussung von Unterhaltsbeiträgen entgegenzunehmen
+- b) die Höhe und Dauer der Bevorschussung festzulegen
+- c) die Auszahlung der Vorschüsse anzuordnen
+- d) die bevorschussten Unterhaltsbeiträge zurückzufordern
 
-Organisation, Verfahren
+###### Artikel 9 Amtshilfe
 
-Artikel 8
+<sup>1</sup> Die kantonale AHV-Ausgleichskasse und die AHV-Zweigstellen leisten der Bevorschussungsstelle bei der Ermittlung des anrechenbaren Einkommens, das für die Beurteilung der finanziellen Verhältnisse des obhutsberechtigten Elternteils massgebend ist, Amtshilfe.
 
-Bevorschussungsstelle
+###### Artikel 10 Rechtsmittel
 
-1 Der Gemeinderat am Wohnsitz des Kindes ist Bevorschussungsstelle, so-
+<sup>1</sup> Soweit die Gemeindesatzung die Alimentenbevorschussung einer andern Stelle als dem Gemeinderat überträgt, regelt sie den Rechtsmittelweg.
 
-weit die Gemeindesatzung nichts anderes bestimmt.
+<sup>2</sup> Im übrigen gilt für das Rechtsmittelverfahren die Verordnung über die Verwaltungsrechtspflege (RB 2.2345). \*
 
-2 Die Bevorschussungsstelle erfüllt die mit der Bevorschussung der Unter-
+# 6 Inkrafttreten
 
-haltsbeiträge verbundenen Aufgaben. Insbesondere hat sie:
-a) die Anmeldung zur Bevorschussung von Unterhaltsbeiträgen entgegenzunehmen;
-b) die Höhe und Dauer der Bevorschussung festzulegen;
-c) die Auszahlung der Vorschüsse anzuordnen;
-d) die bevorschussten Unterhaltsbeiträge zurückzufordern.
-Artikel 9
+###### Artikel 11
 
-Amtshilfe
+<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung.
 
-Die kantonale AHV-Ausgleichskasse und die AHV-Zweigstellen leisten der
-Bevorschussungsstelle bei der Ermittlung des anrechenbaren Einkommens,
-das für die Beurteilung der finanziellen Verhältnisse des obhutsberechtigten
-Elternteils massgebend ist, Amtshilfe.
-Artikel 10
+<sup>2</sup> Der Regierungsrat bestimmt, wann es in Kraft tritt[^3].
 
-Rechtsmittel
+AB 30.10.1987
 
-1 Soweit die Gemeindesatzung die Alimentenbevorschussung einer andern
+# Änderungstabelle - Nach Beschluss
 
-Stelle als dem Gemeinderat überträgt, regelt sie den Rechtsmittelweg.
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 06.12.1987 | 01.05.1988 | Erlass | Erstfassung | AB 30.10.1987 |
+| 23.03.1994 | 01.06.1995 | Artikel 10 Abs. 2 | geändert | AB 08.04.1994 |
+| 22.09.1996 | 01.01.1996 | Artikel 2 | totalrevidiert | AB 16.08.1996 |
+| 23.10.2011 | 01.01.2013 | Artikel 3 Abs. 1, a) | geändert | AB 09.09.2011 |
 
-2 Im übrigen gilt für das Rechtsmittelverfahren die Verordnung über die Ver-
+# Änderungstabelle - Nach Artikel
 
-waltungsrechtspflege9.10
-___________
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.12.1987 | 01.05.1988 | Erstfassung | AB 30.10.1987 |
+| Artikel 2 | 22.09.1996 | 01.01.1996 | totalrevidiert | AB 16.08.1996 |
+| Artikel 3 Abs. 1, a) | 23.10.2011 | 01.01.2013 | geändert | AB 09.09.2011 |
+| Artikel 10 Abs. 2 | 23.03.1994 | 01.06.1995 | geändert | AB 08.04.1994 |
 
-9
-
-RB 2.2345
-Fassung gemäss LRB vom 23. März 1994, in Kraft seit 1. Juni 1995
-
-10
-
-3
-
-20.3461
-6. Abschnitt:
-
-Inkrafttreten
-
-Artikel 11
-1 Dieses Gesetz unterliegt der Volksabstimmung.
-2 Der Regierungsrat bestimmt, wann es in Kraft tritt11.
-
-Im Namen des Volkes
-Der Landammann: Hans Zurfluh
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-11
-
-4
-
-Vom Regierungsrat in Kraft gesetzt am 1. Mai 1988, AB vom 15. April 1988
+[^1]: SR 831.30, SR 831.301; RB 20.2421, RB 20.2422.
+[^2]: SR 831.30, SR 831.301; RB 20.2421, RB 20.2422.
+[^3]: Vom Regierungsrat in Kraft gesetzt auf den 1. Mai 1988 (AB vom 15. April 1988).
