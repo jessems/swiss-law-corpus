@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.2.31"
 title: "Reglement betreffend das Naturschutzgebiet des Pérolles-Sees"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20556/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/20560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4708"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Reglement
 vom 31. Mai 1983
 
 betreffend das Naturschutzgebiet des Pérolles-Sees
-
 Einleitung
 Die Gegend des Pérolles-Sees ist wegen ihrer landschaftlichen Schönheit
 und wegen ihrer sehr reichen Fauna und Flora ästhetisch und
@@ -24,7 +23,10 @@ Seit 1961 ist diese Gegend ein Vogelschutzgebiet; sie ist also zum Teil
 geschützt. Die Schifffahrt mit Motorbooten ist auf dem See seit 1981
 verboten.
 Pro Natura Freiburg, der Ornithologische Verein Freiburg und die Sektion
-Freiburg des WWF haben vorgeschlagen, die bestehenden
+Freiburg des WWF haben
+vorgeschlagen,
+die
+bestehenden
 Schutzbestimmungen
 durch
 die
@@ -100,6 +102,7 @@ Naturschutzgebiet des Pérolles-Sees – R
 
 h) Kehricht oder anderes Material zu deponieren.
 2 Die bestehenden wilden Bauten aller Art sind wegzuräumen.
+
 Art. 6
 Bauliche Eingriffe, die mit einem rationellen Betrieb der hydraulischen
 Anlage zusammenhängen, wie Ausweitung und Veränderung der
@@ -121,8 +124,8 @@ Pflanzenwelt geregelt.
 Art. 9
 1 Wer gegen ein Verbot nach den Artikeln 2–5 verstösst, wird mit Busse
 
-bestraft. Die Strafe wird vom Oberamtmann nach dem Justizgesetz
-ausgesprochen.
+bestraft. Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und
+beurteilt.
 2 Die Strafbestimmungen des Bundesgesetzes über den Natur- und
 Heimatschutz bleiben vorbehalten.
 Art. 10
@@ -132,9 +135,3 @@ Amtsblatt zu veröffentlichen.
 Genehmigung
 Dieses Reglement ist vom Staatsrat am 31.5.1983 genehmigt worden.
 3
-
-Naturschutzgebiet des Pérolles-Sees – R
-
-721.2.31
-
-4
