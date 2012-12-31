@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordinanza del 23 novembre 2005 concernente la produzione primaria (OPPrim)"
 short: "OPPrim"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la produzione primaria
 916.020
 
 (OPPrim)
-del 23 novembre 2005 (Stato 1° gennaio 2012)
+del 23 novembre 2005 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoverso 3 e 37 della legge del 9 ottobre 19921
@@ -155,9 +155,9 @@ Produzione primaria
 
 916.020
 
-4 Il Dipartimento federale dell’economia (Dipartimento) fissa le esigenze in mate-
+4 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)8
 
-ria di:
+fissa le esigenze in materia di:
 a.
 
 produzione di prodotti primari;
@@ -166,9 +166,9 @@ b.
 
 tracciabilità.
 
-5 Il Dipartimento può prescrivere che le aziende tengano un registro relativo alla loro
+5 Il DEFR può prescrivere che le aziende tengano un registro relativo alla loro pro-
 
-produzione.
+duzione.
 Art. 5
 
 Tracciabilità
@@ -177,7 +177,7 @@ Tracciabilità
 
 qualsiasi momento agli organismi di controllo, sulla scorta di documenti scritti, i
 destinatari dei loro prodotti primari e i fornitori dei mezzi di produzione impiegati. Il
-Dipartimento designa tali mezzi di produzione.
+DEFR designa tali mezzi di produzione.
 2 La tracciabilità non si applica alle forniture dirette ai consumatori o agli esercizi di
 
 commercio al dettaglio locali.
@@ -216,15 +216,18 @@ sull’agricoltura, sulle epizoozie e sugli agenti terapeutici.
 3 I Cantoni possono coinvolgere nell’esecuzione dei controlli organismi che siano
 
 accreditati conformemente alla norma europea ISO/IEC 17020 «Criteri generali per
-il funzionamento di vari tipi di organismi che effettuano attività di ispezione»8 o a
+il funzionamento di vari tipi di organismi che effettuano attività di ispezione»9 o a
 un’altra norma più pertinente ai fini dei compiti delegati in materia e che diano
-garanzie di competenza e d’indipendenza; l’attività di controllo degli organismi
-coinvolti è sorvegliata per campionatura.
 
 8
 
-Il testo della presente norma può essere ottenuto presso il Centro svizzero d’informazione
-sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
+9
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+Il testo della norma può essere ottenuto presso l’Associazione svizzera di normalizzazione
+(snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 3
 
@@ -232,21 +235,23 @@ sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
 
 Agricoltura
 
+garanzie di competenza e d’indipendenza; l’attività di controllo degli organismi
+coinvolti è sorvegliata per campionatura.
 4 I Cantoni organizzano audit o ispezioni di tali organismi. Se da un audit o da
 
 un’ispezione emerge che tali organismi non svolgono in modo regolare i compiti
 loro delegati, la delega può essere revocata. La delega è revocata immediatamente,
 se l’organismo di controllo non adotta per tempo misure correttive adeguate.
-Art. 89
+Art. 810
 
 Esigenze relative ai controlli
 
 1 La frequenza e il coordinamento dei controlli e la registrazione dei dati di controllo
 
-sono retti dall’ordinanza del 26 ottobre 201110 sul coordinamento dei controlli.
+sono retti dall’ordinanza del 26 ottobre 201111 sul coordinamento dei controlli.
 2 I controllori devono essere indipendenti dalle aziende che controllano. Nei casi di
 
-cui all’articolo 10 della legge federale del 20 dicembre 196811 sulla procedura
+cui all’articolo 10 della legge federale del 20 dicembre 196812 sulla procedura
 amministrativa devono ricusarsi.
 3 I servizi cantonali competenti ordinano misure adeguate in caso di inosservanza
 
@@ -261,8 +266,8 @@ federale dell’agricoltura, in collaborazione con l’Ufficio federale di
 veterinaria e con l’Ufficio federale della sanità pubblica, vigila sull’esecuzione delle
 prescrizioni relative alla produzione primaria nei Cantoni. Può emanare istruzioni
 sul controllo dopo aver consultato le competenti autorità cantonali. Sono fatte salve
-le disposizioni dell’articolo 16 dell’ordinanza del 20 ottobre 201012 sul controllo del
-latte.13
+le disposizioni dell’articolo 16 dell’ordinanza del 20 ottobre 201013 sul controllo del
+latte.14
 
 2 L’Ufficio federale dell’agricoltura, dopo aver sentito le competenti autorità canto-
 
@@ -277,11 +282,11 @@ Piani d’emergenza
 tonali e la Direzione generale delle dogane e d’intesa con l’Ufficio federale di veterinaria e con l’Ufficio federale della sanità pubblica, allestisce piani d’emergenza
 per la gestione delle situazioni di crisi. Questi piani contengono in particolare informazioni riguardanti:
 
-9
 10
 11
 12
 13
+14
 
 4
 
@@ -293,11 +298,6 @@ b.
 
 i rispettivi compiti in situazioni di crisi;
 
-c.
-
-le procedure per lo scambio delle informazioni tra i servizi ufficiali e le
-organizzazioni coinvolti.
-
 Nuovo testo giusta il n. 6 dell’all. 2 all’O del 26 ott. 2011 sul coordinamento dei controlli,
 in vigore dal 1° gen. 2012 (RU 2011 5297).
 RS 910.15
@@ -308,20 +308,25 @@ dal 1° gen. 2011 (RU 2010 5019).
 
 Produzione primaria
 
+c.
+
 916.020
+
+le procedure per lo scambio delle informazioni tra i servizi ufficiali e le
+organizzazioni coinvolti.
 
 2 I piani d’emergenza devono essere se necessario adeguati, in particolare in caso di
 
 riorganizzazione delle competenti autorità o sulla base delle conoscenze acquisite fra
 l’altro nell’ambito di esercitazioni in preparazione a situazioni di crisi.
-Art. 1114
+Art. 1115
 Art. 12
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-14
+15
 
 Abrogato dal n. IV 63 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Verordnung vom 23. November 2005 über die Primärproduktion (VPrP)"
 short: "VPrP"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.020
 
 (VPrP)
-vom 23. November 2005 (Stand am 1. Januar 2012)
+vom 23. November 2005 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 des Lebensmittelgesetzes
@@ -157,8 +157,9 @@ Primärproduktion
 
 916.020
 
-4 Das Eidgenössische Volkswirtschaftsdepartement legt Anforderungen fest an:
+4 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)8
 
+legt Anforderungen fest an:
 a.
 
 die Produktion von einzelnen Primärprodukten;
@@ -177,8 +178,7 @@ Rückverfolgbarkeit
 
 der Primärproduktion müssen anhand von schriftlichen Dokumenten
 jederzeit den Kontrollorganen darüber Auskunft geben können, an wen sie ihre
-Primärprodukte geliefert haben sowie von wem sie die verwendeten Produktionsmittel bezogen haben. Das Eidgenössische Volkswirtschaftsdepartement bestimmt diese
-Produktionsmittel.
+Primärprodukte geliefert haben sowie von wem sie die verwendeten Produktionsmittel bezogen haben. Das WBF bestimmt diese Produktionsmittel.
 
 2 Die Rückverfolgbarkeit gilt nicht für direkte Lieferungen an die Konsumentinnen
 
@@ -218,14 +218,17 @@ nung in die Kontrollen nach der Landwirtschafts-, Tierseuchen- und Heilmittelges
 
 können zur Kontrolle Stellen beiziehen, die nach der europäischen Norm
 ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen von
-Stellen, die Inspektionen durchführen»8 oder gemäss einer anderen Norm mit einem
-engeren Bezug zu den betreffenden übertragenen Aufgaben akkreditiert sind und die
-für eine sachgemässe und unabhängige Kontrolle Gewähr bieten; die Kontrolltätigkeit beigezogener Stellen wird stichprobenweise überprüft.
+Stellen, die Inspektionen durchführen»9 oder gemäss einer anderen Norm mit einem
 
 8
 
-Der Text dieser Norm kann bezogen werden beim Schweiz. Informationszentrum für
-technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.
+9
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Der Text dieser Norm kann bezogen werden Der Text dieser Norm kann bezogen werden
+bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur;
+www.snv.ch.
 
 3
 
@@ -233,6 +236,8 @@ technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.
 
 Landwirtschaft
 
+engeren Bezug zu den betreffenden übertragenen Aufgaben akkreditiert sind und die
+für eine sachgemässe und unabhängige Kontrolle Gewähr bieten; die Kontrolltätigkeit beigezogener Stellen wird stichprobenweise überprüft.
 4 Die
 
 Kantone veranlassen Audits oder Inspektionen dieser Stellen. Ergibt eine
@@ -240,7 +245,7 @@ Kantone veranlassen Audits oder Inspektionen dieser Stellen. Ergibt eine
 nicht ordnungsgemäss ausführen, kann die Übertragung entzogen werden. Dies
 geschieht unverzüglich, wenn die Kontrollstelle nicht rechtzeitig angemessene
 Abhilfemassnahmen trifft.
-Art. 89
+Art. 810
 
 Anforderungen an die Kontrollen
 
@@ -248,12 +253,12 @@ Anforderungen an die Kontrollen
 
 Kontrollfrequenz, die Koordination der Kontrollen und die Erfassung der
 Kontrolldaten richten sich nach der Kontrollkoordinationsverordnung vom
-26. Oktober 201110.
+26. Oktober 201111.
 
 2 Die Kontrolleurinnen und Kontrolleure müssen von den Betrieben, die sie kontrol-
 
 lieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom
-20. Dezember 196811 über was Verwaltungsstrafverfahren müssen sie in den Ausstand treten.
+20. Dezember 196812 über was Verwaltungsstrafverfahren müssen sie in den Ausstand treten.
 3 Die zuständigen kantonalen Stellen ordnen angemessene Massnahmen an, wenn
 
 die Bestimmungen dieser Verordnung nicht beachtet werden.
@@ -267,7 +272,7 @@ desamt für Veterinärwesen und dem Bundesamt für Gesundheit den Vollzug der
 Vorschriften über die Primärproduktion in den Kantonen. Es kann nach Anhören der
 zuständigen kantonalen Behörden Weisungen betreffend die Kontrolle erlassen.
 Vorbehalten bleibt Artikel 16 der Milchprüfungsverordnung vom 20. Oktober
-201012.13
+201013.14
 2 Das Bundesamt für Landwirtschaft erstellt gemeinsam mit den Bundesämtern für
 
 Veterinärwesen und für Gesundheit und nach Anhörung der zuständigen kantonalen
@@ -281,22 +286,13 @@ Notfallpläne
 Veterinärwesen und für Gesundheit und nach Anhörung der zuständigen kantonalen
 Behörden sowie der Oberzolldirektion Notfallpläne für das Krisenmanagement.
 Diese enthalten insbesondere Informationen über:
-
-9
 10
 11
 12
 13
+14
 
 4
-
-a.
-
-die Amtsstellen und Organisationen, die zu beteiligen sind;
-
-b.
-
-ihre Aufgaben im Krisenfall;
 
 Fassung gemäss Anhang 2 Ziff. 5 der Kontrollkoordinationsverordnung vom
 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
@@ -308,9 +304,17 @@ seit 1. Jan. 2011 (AS 2010 5019).
 
 Primärproduktion
 
-c.
-
 916.020
+
+a.
+
+die Amtsstellen und Organisationen, die zu beteiligen sind;
+
+b.
+
+ihre Aufgaben im Krisenfall;
+
+c.
 
 die Verfahren des Informationsaustauschs zwischen den beteiligten Amtsstellen und Organisationen.
 
@@ -318,14 +322,14 @@ die Verfahren des Informationsaustauschs zwischen den beteiligten Amtsstellen un
 
 rischen Änderungen in der zuständigen Behörde und anhand von Erkenntnissen, die
 unter anderem aus Übungen für den Krisenfall gewonnen werden.
-Art. 1114
+Art. 1115
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-14
+15
 
 Aufgehoben durch Ziff. IV 63 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
