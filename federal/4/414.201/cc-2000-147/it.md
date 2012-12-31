@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/147"
 title: "Ordinanza del 13 marzo 2000 relativa alla legge sull'aiuto alle università (OAU)"
 short: "OAU"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge sull’aiuto alle università
 414.201
 
 (OAU)
-del 13 marzo 2000 (Stato 1° gennaio 2010)
+del 13 marzo 2000 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16 capoverso 1, 19 capoversi 1 e 2, 21 capoverso 3 e 23 della legge
@@ -59,26 +59,27 @@ disponga stabilmente di personale scientifico proprio.
 2 Una nuova università è considerata istituto fino al completamento di un primo ciclo
 
 di studi completo.
+
+RU 2000 958
+1
+RS 414.20
+2
+Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° lug. 2005
+(RU 2005 2599).
+
+1
+
+414.201
 Art. 3
+
+Scuola universitaria
 
 Procedure di riconoscimento del diritto ai sussidi
 (art. 12 LAU)
 
 1 I responsabili delle università o degli istituti presentano al Dipartimento federale
 
-dell’interno (Dipartimento) le domande di riconoscimento del diritto ai sussidi.
-RU 2000 958
-1
-RS 414.20
-2
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005 (RU 2005 2599).
-
-1
-
-414.201
-
-Scuola universitaria
-
+dell'economia, della formazione e della ricerca3 (DEFR) le domande di riconoscimento del diritto ai sussidi.
 2 La domanda deve contenere indicazioni su:
 
 a.
@@ -99,10 +100,11 @@ Consiglio federale consulta la Conferenza universitaria svizzera (CUS) e il
 Cantone in cui ha sede l’università o l’istituto se il richiedente non è un Cantone. Se
 del caso può ordinare una seconda consultazione.
 
-4 Il Dipartimento prende, d’intesa con la Conferenza universitaria svizzera, le dispo-
+4 Il DEFR prende, d’intesa con la Conferenza universitaria svizzera, le disposizioni
 
-sizioni necessarie affinché l’organo di accreditamento e di garanzia della qualità
-verifichi che le condizioni per il riconoscimento di cui all’articolo 11 LAU e all’articolo 2 della presente ordinanza sono adempiute.
+necessarie affinché l’organo di accreditamento e di garanzia della qualità verifichi che
+le condizioni per il riconoscimento di cui all’articolo 11 LAU e all’articolo 2 della
+presente ordinanza sono adempiute.
 5 A un istituto possono essere versati sussidi, in via eccezionale e per una durata
 
 determinata, anche prima del completamento della procedura di riconoscimento di cui
@@ -113,8 +115,9 @@ Art. 4
 Controllo periodico
 (art. 11 LAU)
 
-1 Il Dipartimento esamina ogni quattro anni se i beneficiari dei sussidi adempiono le
-condizioni di cui all’articolo 11 capoverso 3 LAU.
+1 Il DEFR esamina ogni quattro anni se i beneficiari dei sussidi adempiono le condi-
+
+zioni di cui all’articolo 11 capoverso 3 LAU.
 2 Le università e gli istituti aventi diritto ai sussidi sono tenuti a partecipare a detto
 
 controllo.
@@ -123,24 +126,29 @@ Art. 5
 Provvedimenti in caso di mancato rispetto delle condizioni
 (art. 11 cpv. 3 LAU)
 
-1 Se le condizioni per l’assegnazione dei sussidi non sono adempiute, il Dipartimento
-
-diffida gli interessati e ordina un nuovo controllo entro 12 mesi.
+1 Se le condizioni per l’assegnazione dei sussidi non sono adempiute, il DEFR diffida
+gli interessati e ordina un nuovo controllo entro dodici mesi.
 2 Se dal secondo controllo risulta che le condizioni di cui all’articolo 11 LAU non
 
-sono ancora adempiute, il Dipartimento può proporre al Consiglio federale, dopo aver
-sentito la Conferenza universitaria svizzera, di ridurre i sussidi di base in funzione dei
-cicli di studio che non soddisfano le condizioni e del numero degli studenti.
-3 Se le condizioni non sono adempiute in più della metà dei cicli di studio, il Dipar-
+sono ancora adempiute, il DEFR può proporre al Consiglio federale, dopo aver sentito
+la Conferenza universitaria svizzera, di ridurre i sussidi di base in funzione dei cicli di
+studio che non soddisfano le condizioni e del numero degli studenti.
 
-timento propone al Consiglio federale di ritirare all’università o all’istituto il diritto ai
-sussidi.
+3
 
 2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen.
+2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 Aiuto alle università. O
 
 414.201
+
+3 Se le condizioni non sono adempiute in più della metà dei cicli di studio, il DEFR
+
+propone al Consiglio federale di ritirare all’università o all’istituto il diritto ai sussidi.
 
 Titolo secondo: Sussidi di base
 Capitolo 1: Calcolo
@@ -184,12 +192,22 @@ semestri nelle altre discipline. Il conteggio dei semestri riparte da zero per g
 che intraprendono nuovi studi dopo aver ottenuto una licenza o un diploma universitario.
 5 Il coefficiente attribuito ad ogni disciplina corrisponde a quello previsto dall’Ac-
 
-cordo intercantonale sulle università del 20 febbraio 19973. Il Consiglio federale può
+cordo intercantonale sulle università del 20 febbraio 19974. Il Consiglio federale può
 adattare i coefficienti in funzione dei dati relativi al calcolo dei costi, previa consultazione della Conferenza universitaria svizzera.
 6 Per studenti stranieri si intendono gli studenti che al momento dell’ottenimento del
 
 certificato d’ammissibilità all’Università avevano il domicilio legale all’estero.
+
+4
+
+[RU 1999 1503]
+
+3
+
+414.201
 Art. 8
+
+Scuola universitaria
 
 Ripartizione dei sussidi versati per la ricerca
 (art. 15 cpv. 3 LAU)
@@ -198,17 +216,6 @@ Ripartizione dei sussidi versati per la ricerca
 
 destinatari ricevono dal Fondo nazionale svizzero, dalla Commissione della tecnologia e dell’innovazione, nell’ambito di progetti dell’Unione europea o da terzi, privati
 o pubblici.
-
-3
-
-[RU 1999 1503]
-
-3
-
-414.201
-
-Scuola universitaria
-
 2 I fondi per la ricerca sono presi in considerazione nelle seguenti proporzioni:
 
 a.
@@ -273,28 +280,27 @@ subiscono una perdita rispetto al valore di riferimento. Il valore di riferiment
 2 I contributi di coesione vengono concessi alle piccole e medie università propor-
 
 zionalmente alle perdite subite.
-3 Il Dipartimento determina, sulla base del piano finanziario e delle perdite di sussidi
-
-di ciascuna università, il tasso percentuale annuo conformemente all’articolo 15
-capoverso 5 LAU. Consulta previamente la Conferenza universitaria svizzera.
-4 Il contributo di coesione accordato a un’università non deve superare le perdite da
-
-essa subite.
 
 4
 
 Aiuto alle università. O
 
-Art. 10
-
 414.201
+
+3 Il DEFR determina, sulla base del piano finanziario e delle perdite di sussidi di
+
+ciascuna università, il tasso percentuale annuo conformemente all’articolo 15
+capoverso 5 LAU. Consulta previamente la Conferenza universitaria svizzera.
+4 Il contributo di coesione accordato a un’università non deve superare le perdite da
+
+essa subite.
+Art. 10
 
 Sussidi destinati agli istituti
 (art. 15 e 17 LAU)
 
-1 Al momento del riconoscimento del diritto al sussidio, il Consiglio federale deter-
+1 Al momento del riconoscimento del diritto al sussidio, il Consiglio federale determina se l’istituto viene sussidiato:
 
-mina se l’istituto viene sussidiato:
 a.
 
 conformemente alle regole applicabili alle università o
@@ -311,16 +317,15 @@ Art. 11
 Sussidi fissi
 (art. 17 LAU)
 
-1 Il Dipartimento può, sulla base del piano pluriennale dell’istituto interessato, fissare
-
-importi annui massimi per l’intero periodo di sussidio.
+1 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)5 può,
+sulla base del piano pluriennale dell’istituto interessato, fissare importi annui massimi
+per l’intero periodo di sussidio.6
 2 Il contributo della Confederazione non deve superare il 45 per cento delle spese di
-
 gestione effettive. Determinanti a tal fine sono i compiti per i quali il Consiglio federale ha riconosciuto l’istituto.
-3 Il Dipartimento può concludere con il beneficiario del contributo un contratto di
+3 La SEFRI può concludere con il beneficiario del contributo un contratto di presta-
 
-prestazioni che fissi le prestazioni da fornire e disciplini in particolare il modo in cui si
-deve rendere conto dell’utilizzazione del contributo della Confederazione.
+zioni che fissi le prestazioni da fornire e disciplini in particolare il modo in cui si deve
+rendere conto dell’utilizzazione del contributo della Confederazione.7
 
 Capitolo 2: Calcolo e versamento del sussidio
 Art. 12
@@ -333,26 +338,18 @@ Dati determinanti ai fini del calcolo
 l’insegnamento e la ricerca si fonda sulla media degli ultimi due anni.
 2 Il Fondo nazionale svizzero e la Commissione della tecnologia e dell’innovazione
 
-fanno pervenire alla Segreteria di Stato per l’educazione e la ricerca (Segreteria di
-Stato)4 ogni anno entro il 30 giugno, i dati necessari per il calcolo dei sussidi di base.
-3 I Cantoni universitari e gli istituti sovvenzionati conformemente all’articolo 15 LAU
+fanno pervenire alla SEFRI ogni anno entro il 30 giugno, i dati necessari per il calcolo
+dei sussidi di base.
+5
 
-fanno pervenire alla Segreteria di Stato, ogni anno entro il 30 giugno, i dati relativi ai
-fondi che essi ricevono nell’ambito di progetti dell’Unione europea, nonché il numero
-dei progetti/mese così finanziati sulla base di equivalenti in tempo pieno.
-Art. 13
+6
+7
 
-Fissazione e versamento dei sussidi di base
-(art. 14 e 15 LAU)
-
-1 La Segreteria di Stato stabilisce, sulla scorta delle informazioni raccolte e dei dati
-
-statistici degli ultimi due anni, i sussidi di base destinati ai singoli aventi diritto.
-4
-
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
-tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen.
+2013. Di detta mod. è tenuto conto in tutto il presente testo.
+RU 2012 3407
+RU 2012 3407
 
 5
 
@@ -360,7 +357,20 @@ tenuto conto in tutto il presente testo.
 
 Scuola universitaria
 
-2 Il Dipartimento fissa i sussidi di base per via di decisione.
+3 I Cantoni universitari e gli istituti sovvenzionati conformemente all’articolo 15 LAU
+
+fanno pervenire alla SEFRI, ogni anno entro il 30 giugno, i dati relativi ai fondi che
+essi ricevono nell’ambito di progetti dell’Unione europea, nonché il numero dei
+progetti/mese così finanziati sulla base di equivalenti in tempo pieno.
+Art. 13
+
+Fissazione e versamento dei sussidi di base
+(art. 14 e 15 LAU)
+
+1 La SEFRI stabilisce, sulla scorta delle informazioni raccolte e dei dati statistici degli
+
+ultimi due anni, i sussidi di base destinati ai singoli aventi diritto.
+2 Il DEFR fissa i sussidi di base per via di decisione.
 3 L’80 per cento dell’importo annuo viene versato all’inizio dell’anno in funzione
 
 della chiave di ripartizione dell’anno precedente.
@@ -408,7 +418,14 @@ sono comprese anche le installazioni destinate alle attività sportive e ai serv
 2 Delle spese riservate all’amministrazione dell’università fanno parte gli investi-
 
 menti di cui all’articolo 14 della presente ordinanza destinati ai compiti amministrativi autonomi dell’università, ai servizi centrali e ai servizi generali dell’università.
+
+6
+
+Aiuto alle università. O
+
 Art. 16
+
+414.201
 
 Singolo caso
 (art. 18 cpv. 1 e 2 LAU)
@@ -421,13 +438,6 @@ spazio.
 
 acquistare. Più oggetti acquistati contemporaneamente possono essere sovvenzionati
 soltanto se è data:
-
-6
-
-Aiuto alle università. O
-
-414.201
-
 a.
 
 un’unità materiale tra un oggetto principale, le sue componenti e i suoi
@@ -452,11 +462,8 @@ dell’università, sulla scorta di un contratto concluso con la corporazione ch
 l’onere principale.
 2 Sono deducibili dalle spese proprie:
 
-a.
-
-gli importi per i quali la Confederazione o un istituto da essa finanziato ha già
-versato un sussidio a un titolo diverso;
-
+a.8 i sussidi versati a un titolo diverso dalla Confederazione o da un istituto da
+essa finanziato;
 b.
 
 gli introiti regolari netti o i redditi commerciali, da capitalizzare, provenienti
@@ -471,8 +478,18 @@ cantonale del Cantone universitario applica alle ipoteche di primo rango.
 
 costruzione di alloggi, valevole al momento della concessione del sussidio, o un
 indice nazionale riconosciuto dagli organi federali incaricati delle costruzioni. Il
-Dipartimento determina l’indice di riferimento; questo è applicato in modo uniforme.
-Art. 185
+DEFR determina l’indice di riferimento; questo è applicato in modo uniforme.
+
+8
+
+RU 2011 1629
+
+7
+
+414.201
+Art. 189
+
+Scuola universitaria
 
 Tassi dei sussidi
 (art. 18 cpv. 4 LAU)
@@ -484,18 +501,6 @@ l’articolo 10 capoverso 1 lettera a della presente ordinanza ammonta al 30 per
 
 finanziaria. Esso non deve superare il 45 per cento delle spese che danno diritto al
 sussidio.
-
-5
-
-Nuovo testo giusta il n. I 2 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-
-7
-
-414.201
-
-Scuola universitaria
 
 Capitolo 2: Sussidi per costruzioni
 Sezione 1: Diritto ai sussidi
@@ -520,8 +525,8 @@ Spese che danno diritto ai sussidi
 propriamente detto. Le spese connesse ai lavori supplementari di pianificazione e di
 elaborazione di varianti nonché quelle dei concorsi di architettura, nella misura in cui
 siano appropriati, possono dare diritto ai sussidi contemporaneamente al progetto di
-costruzione a condizione che siano stati iniziati dopo che la Segreteria di Stato ha dato
-il suo preavviso favorevole o su sua iniziativa.
+costruzione a condizione che siano stati iniziati dopo che la SEFRI ha dato il suo
+preavviso favorevole o su sua iniziativa.
 2 Degli impianti polivalenti, danno diritto ai sussidi soltanto le parti che rispondono a
 
 necessità dell’università.
@@ -534,13 +539,22 @@ Spese che non danno diritto ai sussidi
 (art. 18 cpv. 5 LAU)
 
 Non danno diritto ai sussidi:
+a.
+
+9
 
 8
 
-a.
-
 le misure destinate all’allacciamento di un edificio mediante impianti di traffico e condotte d’alimentazione e di spurgo fuori dell’area edificata
 (allacciamento del terreno);
+
+Nuovo testo giusta il n. I 2 dell’O del 7 nov. 2007 sulla nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+
+Aiuto alle università. O
+
+414.201
 
 b.
 
@@ -558,10 +572,6 @@ d.
 le spese edili accessorie. Ne fanno parte segnatamente permessi e tasse, premi
 assicurativi, interessi di crediti di costruzione, prestazioni del committente,
 accantonamenti e riserve che superino un minimo indispensabile.
-
-Aiuto alle università. O
-
-414.201
 
 Sezione 2: Criteri di calcolo
 Art. 22
@@ -596,7 +606,7 @@ Art. 24
 
 Calcolo delle spese forfettarie
 
-1 Il Dipartimento disciplina definitivamente:
+1 Il DEFR disciplina definitivamente:
 
 a.
 
@@ -613,6 +623,13 @@ gli importi fissi per unità di superficie.
 2 Consulta preliminarmente il Dipartimento federale delle finanze e la Conferenza
 
 universitaria svizzera.
+
+9
+
+414.201
+
+Scuola universitaria
+
 3 Le spese forfettarie sono periodicamente ricalcolate e determinate in base a dati
 
 empirici. Nel frattempo sono adattate, almeno ogni anno, all’evoluzione dei costi
@@ -630,12 +647,7 @@ a.
 in base al preventivo corretto, tenuto conto dei limiti dei costi; questi devono
 tener conto in maniera adeguata del genere di costruzione e dell’economicità;
 
-9
-
-414.201
 b.
-
-Scuola universitaria
 
 in base a un esame semplificato del conteggio finale, fatto salvo il calcolo
 definitivo.
@@ -686,6 +698,12 @@ Diritto ai sussidi
 la loro installazione, come pure di mobilio, per quanto tali acquisti adempiano le
 esigenze di cui all’articolo 16 capoverso 2 della presente ordinanza e non siano
 semplicemente destinati a sostituire gli equipaggiamenti precedenti.
+10
+
+Aiuto alle università. O
+
+414.201
+
 2 Nel caso di investimenti polivalenti non immobiliari, dà diritto ai sussidi soltanto la
 
 parte dei costi dovuta all’università.
@@ -693,12 +711,6 @@ parte dei costi dovuta all’università.
 4 Se l’avente diritto sceglie un’altra forma al posto del pagamento unico, il sussidio è
 
 calcolato in base al prezzo d’acquisto più conveniente al momento dell’installazione.
-
-10
-
-Aiuto alle università. O
-
-414.201
 
 Sezione 2: Mezzi informatici
 Art. 28
@@ -794,7 +806,7 @@ Presentazione della domanda
 
 1 I responsabili delle università o degli istituti riconosciuti aventi diritto ai sussidi
 
-presentano la domanda alla Segreteria di Stato. Questa contiene le seguenti informazioni:
+presentano la domanda alla SEFRI. Questa contiene le seguenti informazioni:
 a.
 
 scopo e caratteristiche del progetto d’investimento;
@@ -817,12 +829,11 @@ spese previste e finanziamento.
 
 2 Se i costi complessivi previsti raggiungono o superano i 10 milioni di franchi, il
 
-richiedente presenta alla Segreteria di Stato l’avamprogetto per un esame preliminare.
+richiedente presenta alla SEFRI l’avamprogetto per un esame preliminare.
 3 Non appena dispone di un progetto di costruzione che è stato adottato, almeno
 
 provvisoriamente, da un’autorità politica responsabile, il richiedente presenta la
-domanda alla Segreteria di Stato. Calcola le spese totali secondo l’indice dei costi più
-recente.
+domanda alla SEFRI. Calcola le spese totali secondo l’indice dei costi più recente.
 
 12
 
@@ -839,11 +850,9 @@ Assegnazione del sussidio
 
 diritto si è definitivamente deciso a realizzare il progetto, in ogni caso però prima
 dell’inizio della costruzione o prima della realizzazione dell’investimento.
-2 La Segreteria di Stato può rilasciare l’autorizzazione per iniziare la costruzione o per
+2 La SEFRI può rilasciare l’autorizzazione per iniziare la costruzione o per procedere
 
-procedere a acquisti se il richiedente dovesse subire un pregiudizio importante
-dovendo attendere il risultato dell’esame della sua domanda. L’autorizzazione non dà
-diritto a sussidi.
+a acquisti se il richiedente dovesse subire un pregiudizio importante dovendo attendere il risultato dell’esame della sua domanda. L’autorizzazione non dà diritto a sussidi.
 3 Se il richiedente inizia a costruire o effettua acquisti senza che sia stata presa una
 
 decisione di assegnazione di sussidi o sia stata rilasciata un’autorizzazione, non gli
@@ -853,12 +862,11 @@ Art. 34
 Competenze per l’assegnazione di sussidi
 (art. 19 cpv. 3 LAU)
 
-1 Il Dipartimento decide in merito all’assegnazione di sussidi pari o superiori a
+1 Il DEFR decide in merito all’assegnazione di sussidi pari o superiori a 5 milioni di
 
-5 milioni di franchi.
-2 La Segreteria di Stato decide in merito alla concessione dei sussidi di importo
+franchi.
+2 La SEFRI decide in merito alla concessione dei sussidi di importo inferiore.
 
-inferiore.
 Art. 35
 
 Consultazione della Conferenza universitaria svizzera
@@ -881,8 +889,8 @@ Approvazione di modifiche dei progetti
 
 1 Le modifiche importanti di progetti o quelle che determinano importanti spese
 
-supplementari per quanto concerne i sussidi, necessitano l’approvazione della
-Segreteria di Stato prima di essere attuate.
+supplementari per quanto concerne i sussidi, necessitano l’approvazione della SEFRI
+prima di essere attuate.
 2 Una modifica di progetto è importante se:
 
 a.
@@ -911,8 +919,8 @@ Obblighi particolari di informare nel caso di costruzioni
 (art. 19 cpv. 1 LAU)
 
 Quando la procedura di versamento si svolge secondo l’articolo 42 della presente
-ordinanza, l’avente diritto fornisce alla Segreteria di Stato, per l’adattamento periodico degli elementi forfettari, per la definizione dei tassi massimi e per la statistica dei
-sussidi:
+ordinanza, l’avente diritto fornisce alla SEFRI, per l’adattamento periodico degli
+elementi forfettari, per la definizione dei tassi massimi e per la statistica dei sussidi:
 a.
 
 una tabella dei costi definitivi previsti e i piani d’esecuzione, insieme alla
@@ -1002,10 +1010,10 @@ Art. 40
 Pagamenti parziali
 (art. 19 cpv. 2 LAU)
 
-1 Nel caso di lavori di durata superiore a un anno, la Segreteria di Stato versa, su
+1 Nel caso di lavori di durata superiore a un anno, la SEFRI versa, su domanda e nei
 
-domanda e nei limiti del credito di pagamento autorizzato, sussidi fino a concorrenza
-dell’80 per cento dell’importo assegnato.
+limiti del credito di pagamento autorizzato, sussidi fino a concorrenza dell’80 per
+cento dell’importo assegnato.
 2 Se la decisione di assegnazione dei sussidi concerne un progetto di costruzione
 
 eseguito in più tappe o composto da più oggetti distinti, l’importo parziale può essere
@@ -1019,29 +1027,28 @@ sono stati assegnati definitivamente
 
 1 L’avente diritto avvia la procedura di versamento (domanda di pagamento finale)
 
-annunciando alla Segreteria di Stato la messa in esercizio del nuovo stabile, trasformato o rinnovato; alla notifica vanno allegati i documenti necessari ai fini del
-controllo. Per messa in esercizio si intende il momento a partire dal quale lo stabile è
-utilizzato completamente per i fini indicati nella domanda.
-2 La Segreteria di Stato verifica se lo stabile realizzato corrisponde al progetto e a
+annunciando alla SEFRI la messa in esercizio del nuovo stabile, trasformato o rinnovato; alla notifica vanno allegati i documenti necessari ai fini del controllo. Per messa
+in esercizio si intende il momento a partire dal quale lo stabile è utilizzato completamente per i fini indicati nella domanda.
+2 La SEFRI verifica se lo stabile realizzato corrisponde al progetto e a eventuali mo-
 
-eventuali modifiche di progetto approvate e se è utilizzato ai fini indicati nella
-domanda. Se il risultato dell’esame è positivo, il sussidio viene versato conformemente agli articoli 26 e 43 della presente ordinanza.
+difiche di progetto approvate e se è utilizzato ai fini indicati nella domanda. Se il
+risultato dell’esame è positivo, il sussidio viene versato conformemente agli articoli
+26 e 43 della presente ordinanza.
 Art. 42
 
 Pagamenti finali per le costruzioni per le quali i sussidi sono stati
 assegnati provvisoriamente e per gli investimenti non immobiliari
 (art. 19 cpv. 2 LAU)
 
-1 L’avente diritto avvia la procedura di versamento presentando alla Segreteria di
+1 L’avente diritto avvia la procedura di versamento presentando alla SEFRI il con-
 
-Stato il conteggio finale; nel caso di costruzioni allega i piani di esecuzione.
-2 La Segreteria di Stato verifica se il conteggio finale è completo e esatto e versa il
+teggio finale; nel caso di costruzioni allega i piani di esecuzione.
+2 La SEFRI verifica se il conteggio finale è completo e esatto e versa il corrispondente
 
-corrispondente importo.
-3 La
+importo.
+3 La SEFRI disciplina nelle sue direttive le modalità dell’esame in collaborazione con
 
-Segreteria di Stato disciplina nelle sue direttive le modalità dell’esame in
-collaborazione con l’organo della Confederazione responsabile delle costruzioni.
+l’organo della Confederazione responsabile delle costruzioni.
 
 15
 
@@ -1055,8 +1062,8 @@ Scadenza del versamento dei sussidi agli investimenti
 1 Per quanto la decisione non disponga altrimenti, i sussidi agli investimenti non
 
 immobiliari sono versati tre mesi, quelli per le costruzioni dodici mesi a decorrere dal
-giorno in cui l’avente diritto ha presentato alla Segreteria di Stato una domanda di
-pagamento finale corredata dei documenti completi.
+giorno in cui l’avente diritto ha presentato alla SEFRI una domanda di pagamento
+finale corredata dei documenti completi.
 2 La data della decisione di assegnazione che fissa l’importo definitivo dei sussidi
 
 determina la scadenza di pagamento più vicina.
@@ -1077,9 +1084,7 @@ costruzioni provvisorie volte a garantire l’esercizio dell’università in si
 
 c.
 
-altre costruzioni: trent’anni. Il Dipartimento può eccezionalmente ridurre la
-destinazione a vent’anni a condizione che le costruzioni continuino ad essere
-utilizzate per compiti universitari.
+altre costruzioni: trent’anni. Il DEFR può eccezionalmente ridurre la destinazione a vent’anni a condizione che le costruzioni continuino ad essere utilizzate per compiti universitari.
 
 Titolo quarto: Sussidi subordinati a progetti
 Art. 45
@@ -1171,9 +1176,7 @@ h.
 la durata del progetto e la durata del sussidiamento (periodo durante il quale il
 sussidio viene versato).
 
-3 La Segreteria di Stato è responsabile della gestione del credito, della revisione e del
-
-controlling.
+3 La SEFRI è responsabile della gestione del credito, della revisione e del controlling.
 4 Emana le decisioni di pagamento sulla scorta delle decisioni della Conferenza uni-
 
 versitaria svizzera.
@@ -1185,7 +1188,7 @@ Art. 47
 
 Competenze
 
-Il Dipartimento disciplina i dettagli dell’esecuzione in un’ordinanza.
+Il DEFR disciplina i dettagli dell’esecuzione in un’ordinanza.
 
 Titolo quinto: Sussidi agli istituti comuni delle scuole universitarie
 (art. 1, 8 e 13 cpv. 2 LAU)
@@ -1201,19 +1204,16 @@ b.
 
 la Conferenza svizzera dei rettori e dei presidenti.
 
-2 Il Dipartimento concede a detti istituti sussidi pari al massimo al 50 per cento delle
+2 Il DEFR concede a detti istituti sussidi pari al massimo al 50 per cento delle loro
 
-loro spese d’esercizio.
+spese d’esercizio.
+3 Il budget, i conti e il rapporto d’attività devono essere presentati ogni anno al DEFR.
 
 17
 
 414.201
 
 Scuola universitaria
-
-3 Il budget, i conti e il rapporto d’attività devono essere presentati ogni anno al
-
-Dipartimento.
 
 Titolo sesto: Pianificazione, coordinamento e informazione
 Art. 49
@@ -1233,7 +1233,7 @@ riennale nazionale. Questo si fonda sui piani strategici delle università, dei 
 federali e degli istituti riconosciuti.
 2 Il piano pluriennale tiene conto degli obiettivi del Consiglio federale conforme-
 
-mente all’articolo 20 della legge del 7 ottobre 19836 sulla ricerca.
+mente all’articolo 20 della legge del 7 ottobre 198310 sulla ricerca.
 3 Il piano pluriennale presenta gli orientamenti e gli obiettivi cui mirano le scuole
 
 universitarie e gli istituti riconosciuti e calcola i contributi federali necessari.
@@ -1241,8 +1241,8 @@ Art. 51
 
 Coordinamento di grandi progetti d’investimento
 
-Il Dipartimento determina, d’intesa con la Conferenza universitaria svizzera, i settori
-universitari nei quali i progetti d’investimento superiori a 10 milioni di franchi previsti per il periodo di sussidio successivo devono essere coordinati dal profilo della
+Il DEFR determina, d’intesa con la Conferenza universitaria svizzera, i settori universitari nei quali i progetti d’investimento superiori a 10 milioni di franchi previsti
+per il periodo di sussidio successivo devono essere coordinati dal profilo della
 suddivisione dei compiti.
 Art. 52
 
@@ -1250,17 +1250,17 @@ Dati e informazione
 
 1 I Cantoni universitari, gli istituti riconosciuti e i politecnici federali forniscono al
 
-Dipartimento o agli uffici e agli organi da esso indicati tutti i documenti e i dati
-necessari all’esecuzione della legge.
+DEFR o agli uffici e agli organi da esso indicati tutti i documenti e i dati necessari
+all’esecuzione della legge.
 2 Informano la Conferenza universitaria svizzera in merito a tutti i progetti e i prov-
 
 vedimenti importanti in materia di politica universitaria.
-3 Il Dipartimento informa la Conferenza universitaria svizzera e la Conferenza sviz-
+3 Il DEFR informa la Conferenza universitaria svizzera e la Conferenza svizzera dei
 
-zera dei rettori e dei presidenti in merito alle decisioni e ai progetti importanti che
-concernono il loro mandato di coordinamento.
+rettori e dei presidenti in merito alle decisioni e ai progetti importanti che concernono
+il loro mandato di coordinamento.
 
-6
+10
 
 18
 
@@ -1280,11 +1280,10 @@ Istituti universitari aventi diritto ai sussidi
 1 Gli istituti seguenti, riconosciuti conformemente al diritto previgente, sono consi-
 
 derati aventi diritto ai sussidi conformemente all’articolo 11 LAU fino al primo esame
-effettuato dal Dipartimento conformemente all’articolo 4 capoverso 1 della presente
-ordinanza:
+effettuato dal DEFR conformemente all’articolo 4 capoverso 1 della presente ordinanza:
 a.
 
-…7
+…11
 
 b.
 
@@ -1293,15 +1292,15 @@ secondario (CPS), a Lucerna;
 
 c.
 
-…8
+…12
 
 d.
 
-…9
+…13
 
 e.
 
-…10
+…14
 
 f.
 
@@ -1312,7 +1311,7 @@ g.
 l’Istituto di studi superiori in amministrazione pubblica (IDHEAP), a
 Losanna.
 
-2 …11
+2 …15
 
 Art. 54
 
@@ -1324,8 +1323,8 @@ conformemente al diritto previgente
 
 assegnazione dei sussidi interviene soltanto dopo l’entrata in vigore della nuova LAU
 sono trattate conformemente alle disposizioni della legge federale del 22 marzo
-199112 sull’aiuto alle università e della relativa ordinanza d’esecuzione del 29 aprile
-199213.
+199116 sull’aiuto alle università e della relativa ordinanza d’esecuzione del 29 aprile
+199217.
 2 Nel caso di investimenti immobiliari che non si fondano su un decreto di un par-
 
 lamento cantonale, il capoverso 1 si applica soltanto se i lavori avanzano in modo tale
@@ -1333,17 +1332,17 @@ che almeno il 20 per cento dei costi previsti giungono a scadenza prima della fi
 2000. Se detta percentuale non è raggiunta, la decisione viene presa in virtù della
 presente ordinanza.
 
-7
-8
-9
-10
 11
 12
 13
+14
+15
+16
+17
 
 Abrogata dal n. I dell’O del 28 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5555).
-Abrogata dal n. I dell’O del 22 giu. 2005 (RU 2005 2599).
-Abrogata dal n. I dell’O del 1° nov. 2000 (RU 2000 2730).
+Abrogata dal n. I dell’O del 22 giu. 2005, con effetto dal 1° lug. 2005 (RU 2005 2599).
+Abrogata dal n. I dell’O del 1° nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2730).
 Abrogata dal n. I dell’O del 28 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5555).
 Abrogato dal n. I dell’O del 28 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5555).
 [RU 1992 1027, 1993 2080 all. n. 8, 1994 1634 I 2, 1996 565. RU 2000 948 art. 24]
@@ -1371,10 +1370,9 @@ Art. 56
 
 Rilevamento dei fondi di terzi per il calcolo dei sussidi di base
 
-Per quanto non siano disponibili dati relativi alla contabilità analitica, l’Ufficio federale di statistica emana, d’intesa con la Segreteria di Stato, istruzioni relative al
-rilevamento dei fondi di terzi. Queste si fondano sui lavori preparatori in previsione
-dell’introduzione del calcolo dei costi. Sono segnatamente considerati fondi di terzi
-privati o pubblici:
+Per quanto non siano disponibili dati relativi alla contabilità analitica, l’Ufficio federale di statistica emana, d’intesa con la SEFRI, istruzioni relative al rilevamento dei
+fondi di terzi. Queste si fondano sui lavori preparatori in previsione dell’introduzione
+del calcolo dei costi. Sono segnatamente considerati fondi di terzi privati o pubblici:
 a.
 
 i fondi destinati ai mandati di ricerca e di sviluppo (ricerca fondamentale,
@@ -1396,8 +1394,8 @@ Conferenza universitaria svizzera
 1 Fintanto che la Conferenza universitaria svizzera non può adempiere i suoi compiti,
 
 la Conferenza universitaria svizzera di cui all’articolo 13 della legge federale del
-22 marzo 199114 sull’aiuto alle università e della relativa ordinanza di esecuzione del
-29 aprile 199215 continua ad esercitare le sue funzioni.
+22 marzo 199118 sull’aiuto alle università e della relativa ordinanza di esecuzione del
+29 aprile 199219 continua ad esercitare le sue funzioni.
 2 Il Consiglio della Conferenza universitaria svizzera, ampliato del presidente del
 
 Consiglio dei PF nonché di due direttori dell’istruzione di Cantoni non universitari
@@ -1407,12 +1405,16 @@ Conferenza universitaria svizzera. Il presidente della Conferenza dei rettori e 
 presidenti partecipa alle sedute con voto consultivo.
 3 L’organizzazione e l’esecuzione dei programmi conformemente al decreto federale
 
-del 27 settembre 199916 relativo ai sussidi subordinati a progetti destinati alle università e agli istituti negli anni 2000-2003 spettano al Consiglio ampliato della
+del 27 settembre 199920 relativo ai sussidi subordinati a progetti destinati alle università e agli istituti negli anni 2000-2003 spettano al Consiglio ampliato della
 Conferenza universitaria svizzera.
+4 Il DEFR decide in merito alla concessione di sussidi subordinati a progetti. Consulta
 
-14
-15
-16
+previamente il Consiglio ampliato della Conferenza universitaria svizzera. Può
+delegare questa decisione alla SEFRI.
+
+18
+19
+20
 
 20
 
@@ -1424,10 +1426,6 @@ Aiuto alle università. O
 
 414.201
 
-4 Il Dipartimento decide in merito alla concessione di sussidi subordinati a progetti.
-
-Consulta previamente il Consiglio ampliato della Conferenza universitaria svizzera.
-Può delegare questa decisione alla Segreteria di Stato17.
 5 Le spese d’esercizio del Segretariato della Conferenza universitaria svizzera sono
 
 sussidiate dalla Confederazione fino al 50 per cento al massimo e conformemente alla
@@ -1440,18 +1438,15 @@ Art. 58
 Abrogazione del diritto previgente
 (art. 24 e 29 LAU)
 
-L’ordinanza del 29 aprile 199218 relativa alla legge sull’aiuto alle università è abrogata.
+L’ordinanza del 29 aprile 199221 relativa alla legge sull’aiuto alle università è abrogata.
 Art. 59
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2000.
 
-17
-18
+21
 
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 [RU 1992 1035, 1993 2911, 1996 569]
 
 21
