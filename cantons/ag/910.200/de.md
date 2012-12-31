@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.200"
 title: "Landwirtschaftsgesetz des Kantons Aargau"
 lang: "de"
-version: "2012-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.200/versions/1465/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.200/versions/1523/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1584"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landwirtschaftsgesetz des Kantons Aargau
 
 (LwG AG)
 
-Vom 13.12.2011 (Stand 01.08.2012)
+Vom 13.12.2011 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -121,7 +121,7 @@ beschliesst:
 
 <sup>1</sup> Das landwirtschaftliche Landumlegungsverfahren richtet sich nach den Bestimmungen des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^4].
 
-<sup>2</sup> In Abweichung von § 78 Abs. 2 BauG können Einspracheentscheide mit Beschwerde an die Landwirtschaftliche Rekurskommission weitergezogen werden.
+<sup>2</sup> In Abweichung von § 78 Abs. 2 BauG können Einspracheentscheide mit Beschwerde an das Verwaltungsgericht weitergezogen werden. \*
 
 #### 3.2.1.2. Übrige Bodenverbesserungen
 
@@ -187,7 +187,7 @@ beschliesst:
 
 ###### § 20 b) Einleitungsbeschluss
 
-<sup>1</sup> Gegen den Einleitungsbeschluss kann während einer Frist von 30 Tagen nach der Publikation oder innert 30 Tagen seit Zustellung bei der Landwirtschaftlichen Rekurskommission Beschwerde erhoben werden.
+<sup>1</sup> Gegen den Einleitungsbeschluss kann während einer Frist von 30 Tagen nach der Publikation oder innert 30 Tagen seit Zustellung beim Verwaltungsgericht Beschwerde erhoben werden. \*
 
 ###### § 21 c) übrige öffentliche Auflagen
 
@@ -462,22 +462,13 @@ beschliesst:
 
 ###### § 59 Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen in Anwendung der Landwirtschaftsgesetzgebung kann innert 30 Tagen seit Eröffnung bei der Landwirtschaftlichen Rekurskommission Beschwerde geführt werden.
+<sup>1</sup> Gegen Verfügungen in Anwendung der Landwirtschaftsgesetzgebung kann innert 30 Tagen seit Eröffnung beim Verwaltungsgericht Beschwerde geführt werden. \*
+
+<sup>1<sup>bis</sup></sup> Mit der Beschwerde an das Verwaltungsgericht können unrichtige oder unvollständige Feststellungen des Sachverhalts und Rechtsverletzung geltend gemacht sowie die Handhabung des Ermessens gerügt werden. \*
 
 <sup>2</sup> Im Übrigen gelten die Rechtsschutzbestimmungen der Lebensmittelgesetzgebung, soweit das dafür zuständige Departement mit dem Vollzug der Landwirtschaftsgesetzgebung betraut ist.
 
-###### § 60 Landwirtschaftliche Rekurskommission
-
-<sup>1</sup> Der Grosse Rat wählt die Landwirtschaftliche Rekurskommission auf eine vierjährige Amtsdauer. Sie besteht aus einer Präsidentin oder einem Präsidenten, vier Mitgliedern und drei bis sechs Ersatzmitgliedern und verhandelt in folgender Besetzung:
-
-- a) Präsidentin oder Präsident oder deren beziehungsweise dessen Stellvertretung als Vorsitzende beziehungsweise Vorsitzender,
-- b) zwei oder vier Mitglieder, die von der Vorsitzenden beziehungsweise dem Vorsitzenden aus der Zahl der gewählten Mitglieder gemäss ihrer Eignung für den zur Beurteilung stehenden Fall bezeichnet werden.
-
-<sup>2</sup> Für die Organisation und das Verfahren der Landwirtschaftlichen Rekurskommission sind die für das Verwaltungsgericht geltenden Vorschriften anwendbar, soweit keine anders lautende Regelung besteht.
-
-<sup>3</sup> Mit der Beschwerde an die Landwirtschaftliche Rekurskommission können unrichtige oder unvollständige Feststellungen des Sachverhalts und Rechtsverletzung geltend gemacht sowie die Handhabung des Ermessens gerügt werden.
-
-<sup>4</sup> Die Landwirtschaftliche Rekurskommission entscheidet als letzte kantonale gerichtliche Instanz.
+###### § 60 \* …
 
 # 10. Übergangs- und Schlussbestimmungen
 
@@ -512,12 +503,22 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 13.12.2011 | 01.08.2012 | Erlass | Erstfassung | 2012/4-03 |
+| 06.12.2011 | 01.01.2013 | § 11 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 20 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 59 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 59 Abs. 1<sup>bis</sup> | eingefügt | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 60 | aufgehoben | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.12.2011 | 01.08.2012 | Erstfassung | 2012/4-03 |
+| § 11 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 20 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 59 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 59 Abs. 1<sup>bis</sup> | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 60 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 
 [^1]: SR 910.1
 [^2]: SAR 422.200
