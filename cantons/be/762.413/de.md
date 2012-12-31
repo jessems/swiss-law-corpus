@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/131126/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/131128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -159,7 +159,7 @@ RVK Bern- Mittelland]
 
 6. Bellmund
 
-64. Niederried bei Kallnach
+64. ... [Aufgehoben am 7. 11. 2012]
 
 7. Belprahon
 
@@ -236,7 +236,7 @@ RVK Bern- Mittelland]
 
 25. Diessbach bei Büren
 
-83. Ruppoldsried
+83. ... [Aufgehoben am 7. 11. 2012]
 
 26. Diesse
 
@@ -781,7 +781,7 @@ RVK Emmental]
 
 41. Kaufdorf
 
-94. Trimstein
+94. ... [Aufgehoben am 7. 11. 2012]
 
 42. Kehrsatz
 
@@ -1026,3 +1026,5 @@ Kraft am 1. 1. 2009 bzw. 1. 1. 2010
 über die Regionalkonferenzen, BAG 11–6 (II.), in Kraft am 1. 1. 2011
 14.12.2011 V
 über die Regionalkonferenzen, BAG 12–8 (II.), in Kraft am 1. 1. 2012
+7.11.2012 V
+über die Regionalkonferenzen, BAG 12–104 (II.), in Kraft am 1. 1. 2013
