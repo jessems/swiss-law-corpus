@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.100"
 title: "Gesetz über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2005-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.100/versions/1047/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.100/versions/1517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/162"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die wirkungsorientierte Steuerung von Aufgaben und Finanzen
 
 (GAF)
 
-Vom 11.01.2005 (Stand 01.08.2005)
+Vom 11.01.2005 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -91,9 +91,9 @@ beschliesst:
 
 ###### § 8 Steuerung durch den Grossen Rat
 
-<sup>1</sup> Der Grosse Rat steuert die Aufgabenbereiche auf Antrag des Büros des Grossen Rats, des Regierungsrats und des Leitungsorgans der Gerichte mit den in diesem Gesetz vorgesehenen Steuerungsinstrumenten.
+<sup>1</sup> Der Grosse Rat steuert die Aufgabenbereiche auf Antrag des Büros des Grossen Rats, des Regierungsrats und der Justizleitung mit den in diesem Gesetz vorgesehenen Steuerungsinstrumenten. \*
 
-<sup>2</sup> Der Grosse Rat legt durch Dekret die Aufgabenbereiche fest und weist sie dem Büro des Grossen Rats, dem Regierungsrat beziehungsweise dem Leitungsorgan der Gerichte zum Vollzug zu. Die Finanzkontrolle bildet einen eigenen Aufgabenbereich.
+<sup>2</sup> Der Grosse Rat legt durch Dekret die Aufgabenbereiche fest und weist sie dem Büro des Grossen Rats, dem Regierungsrat beziehungsweise der Justizleitung zum Vollzug zu. Die Finanzkontrolle bildet einen eigenen Aufgabenbereich. \*
 
 <sup>3</sup> Im parlamentarischen Aufgabenbereich legt er gleichzeitig die Produktegruppen fest, die das Büro des Grossen Rats steuert.
 
@@ -101,11 +101,11 @@ beschliesst:
 
 <sup>5</sup> In den Aufgabenbereichen der Gerichte darf die Wirkungssteuerung beziehungsweise die Leistungssteuerung die richterliche Unabhängigkeit nicht beeinträchtigen.
 
-###### § 9 Steuerung durch den Regierungsrat und das Leitungsorgan der Gerichte
+###### § 9 Steuerung durch den Regierungsrat und die Justizleitung \*
 
-<sup>1</sup> In den ihnen zugewiesenen Aufgabenbereichen legen der Regierungsrat durch Verordnung beziehungsweise das Leitungsorgan der Gerichte durch Reglement die Produktegruppen und die mit deren Vollzug beauftragten Stellen fest.
+<sup>1</sup> In den ihnen zugewiesenen Aufgabenbereichen legen der Regierungsrat durch Verordnung beziehungsweise die Justizleitung durch Reglement die Produktegruppen und die mit deren Vollzug beauftragten Stellen fest. \*
 
-<sup>2</sup> Der Regierungsrat beziehungsweise das Leitungsorgan der Gerichte können den Vollzug der ihnen zugewiesenen Aufgabenbereiche einer oder mehreren Stellen übertragen; sie teilen den Aufgabenbereich in diesem Fall durch Verordnung beziehungsweise Reglement in zwei oder mehr durch sie selbst gesteuerte Produktegruppen.
+<sup>2</sup> Der Regierungsrat beziehungsweise die Justizleitung können den Vollzug der ihnen zugewiesenen Aufgabenbereiche einer oder mehreren Stellen übertragen; sie teilen den Aufgabenbereich in diesem Fall durch Verordnung beziehungsweise Reglement in zwei oder mehr durch sie selbst gesteuerte Produktegruppen. \*
 
 ## 2.2. Planung
 
@@ -120,7 +120,7 @@ beschliesst:
 
 ###### § 11 Aufgaben- und Finanzplan; weitere Pläne
 
-<sup>1</sup> Der Regierungsrat, das Leitungsorgan der Gerichte und das Büro des Grossen Rats erstellen für die ihnen zugewiesenen Aufgabenbereiche den Aufgaben- und Finanzplan und unterbreiten ihn jährlich dem Grossen Rat gemeinsam zur Genehmigung; dieser kann für die nächsten Planungsschritte Änderungen verlangen und eigene Vorstellungen formulieren, die in Aufgaben- und Finanzplan, Budget und Jahresbericht zu dokumentieren sind.
+<sup>1</sup> Der Regierungsrat, die Justizleitung und das Büro des Grossen Rats erstellen für die ihnen zugewiesenen Aufgabenbereiche den Aufgaben- und Finanzplan und unterbreiten ihn jährlich dem Grossen Rat gemeinsam zur Genehmigung; dieser kann für die nächsten Planungsschritte Änderungen verlangen und eigene Vorstellungen formulieren, die in Aufgaben- und Finanzplan, Budget und Jahresbericht zu dokumentieren sind. \*
 
 <sup>2</sup> Der Aufgaben- und Finanzplan umfasst die nächsten vier Kalenderjahre. Er beinhaltet als Gegenstand der Genehmigung pro Aufgabenbereich
 
@@ -136,7 +136,7 @@ beschliesst:
 
 <sup>4</sup> Für das Verfahren kommt sinngemäss § 17 dieses Gesetzes zur Anwendung.
 
-<sup>5</sup> Der Regierungsrat, das Leitungsorgan der Gerichte und das Büro des Grossen Rats können den von ihnen mit dem Vollzug der Aufgabenbereiche beauftragten Stellen weitere, untergeordnete Ziele vorgeben.
+<sup>5</sup> Der Regierungsrat, die Justizleitung und das Büro des Grossen Rats können den von ihnen mit dem Vollzug der Aufgabenbereiche beauftragten Stellen weitere, untergeordnete Ziele vorgeben. \*
 
 <sup>6</sup> Die Steuerungsinstanzen der Produktegruppen erstellen für ihre eigenen Steuerungsbereiche nach Massgabe des Aufgaben- und Finanzplans und der Zielvorgaben nach Absatz 5 eigene mittelfristig ausgerichtete Pläne.
 
@@ -163,7 +163,7 @@ beschliesst:
 
 ###### § 13 Gegenstand
 
-<sup>1</sup> Der Regierungsrat, das Leitungsorgan der Gerichte und das Büro des Grossen Rats erstellen für die ihnen zugewiesenen Aufgabenbereiche den Entwurf des Budgets unter Berücksichtigung des Aufgaben- und Finanzplans und unterbreiten ihn dem Grossen Rat gemeinsam zum Beschluss.
+<sup>1</sup> Der Regierungsrat, die Justizleitung und das Büro des Grossen Rats erstellen für die ihnen zugewiesenen Aufgabenbereiche den Entwurf des Budgets unter Berücksichtigung des Aufgaben- und Finanzplans und unterbreiten ihn dem Grossen Rat gemeinsam zum Beschluss. \*
 
 <sup>2</sup> Der Budgetentwurf enthält Hinweise auf ausserordentlichen Aufwand und Ertrag.
 
@@ -181,7 +181,7 @@ beschliesst:
 
 <sup>5</sup> Werden im Budget Bilanzfehlbeträge abgeschrieben, kann der Grosse Rat einen allfälligen Aufwandüberschuss nur mit der absoluten Mehrheit aller Mitglieder beschliessen.
 
-<sup>6</sup> Der Regierungsrat und das Leitungsorgan der Gerichte können den mit dem Vollzug der Aufgabenbereiche beauftragten Stellen weitere, untergeordnete Ziele vorgeben.
+<sup>6</sup> Der Regierungsrat und die Justizleitung können den mit dem Vollzug der Aufgabenbereiche beauftragten Stellen weitere, untergeordnete Ziele vorgeben. \*
 
 <sup>7</sup> Die Steuerungsinstanzen der Produktegruppen legen nach Massgabe des Budgets und der Zielvorgaben nach Absatz 6 für ihre eigenen Steuerungsbereiche die Produktegruppenbudgets fest.
 
@@ -203,11 +203,11 @@ beschliesst:
 
 ###### § 16 Fehlen des Budgetbeschlusses
 
-<sup>1</sup> Solange der Grosse Rat das Budget nicht beschlossen hat, können das Büro des Grossen Rats, der Regierungsrat beziehungsweise das Leitungsorgan der Gerichte unter Vorbehalt von § 21 Abs. 2 dieses Gesetzes in ihren Aufgabenbereichen die für die Leistungserbringung unerlässlichen Ausgaben tätigen.
+<sup>1</sup> Solange der Grosse Rat das Budget nicht beschlossen hat, können das Büro des Grossen Rats, der Regierungsrat beziehungsweise die Justizleitung unter Vorbehalt von § 21 Abs. 2 in ihren Aufgabenbereichen die für die Leistungserbringung unerlässlichen Ausgaben tätigen. \*
 
 ###### § 17 Verfahren
 
-<sup>1</sup> Das Büro des Grossen Rats und das Leitungsorgan der Gerichte übermitteln dem Regierungsrat die Entwürfe der Budgets der ihnen zugewiesenen Aufgabenbereiche rechtzeitig vor dem nächsten Kalenderjahr (Budgetjahr).
+<sup>1</sup> Das Büro des Grossen Rats und die Justizleitung übermitteln dem Regierungsrat die Entwürfe der Budgets der ihnen zugewiesenen Aufgabenbereiche rechtzeitig vor dem nächsten Kalenderjahr (Budgetjahr). \*
 
 <sup>2</sup> Der Regierungsrat leitet diese Entwürfe zusammen mit den Entwürfen der Budgets der ihm zugewiesenen Aufgabenbereiche unverändert dem Grossen Rat weiter.
 
@@ -229,11 +229,11 @@ beschliesst:
 
 <sup>1</sup> Kleinkredite sind für Vorhaben gemäss § 18 Abs. 1 dieses Gesetzes anzufordern, bei denen der geplante Nettoaufwand je einmalig zwischen 50'000 und 5 Millionen Franken beziehungsweise jährlich wiederkehrend zwischen 20'000 und 500'000 Franken beträgt; der Kredit darf nur bewilligt werden, wenn das Vorhaben in einer mittelfristigen Kreditplanung enthalten ist.
 
-<sup>2</sup> Das Büro des Grossen Rats beziehungsweise das Leitungsorgan der Gerichte beschliessen in ihren Aufgabenbereichen über Kleinkredite mit einmaligen Beträgen zwischen 50'000 und 100'000 Franken beziehungsweise mit jährlich wiederkehrenden Beträgen zwischen 20'000 und 50'000 Franken.
+<sup>2</sup> Das Büro des Grossen Rats beziehungsweise die Justizleitung beschliessen in ihren Aufgabenbereichen über Kleinkredite mit einmaligen Beträgen zwischen 50'000 und 100'000 Franken beziehungsweise mit jährlich wiederkehrenden Beträgen zwischen 20'000 und 50'000 Franken. \*
 
 <sup>3</sup> Der Regierungsrat beschliesst in seinen Aufgabenbereichen über Kleinkredite mit einmaligen Beträgen zwischen 50'000 und 1 Million Franken beziehungsweise mit jährlich wiederkehrenden Beträgen zwischen 20'000 und 100'000 Franken.
 
-<sup>4</sup> Die übrigen Kleinkredite beschliesst der Grosse Rat. Er kann durch Dekret seine Kompetenz teilweise dem Büro des Grossen Rats, dem Regierungsrat oder dem Leitungsorgan der Gerichte delegieren.
+<sup>4</sup> Die übrigen Kleinkredite beschliesst der Grosse Rat. Er kann durch Dekret seine Kompetenz teilweise dem Büro des Grossen Rats, dem Regierungsrat oder der Justizleitung delegieren. \*
 
 ###### § 20 Grosskredite
 
@@ -249,7 +249,7 @@ beschliesst:
 
 <sup>1</sup> Beschlüsse des Grossen Rats über die Aufnahme fremder Gelder unterliegen nach § 63 Abs. 3 der Kantonsverfassung der Volksabstimmung, soweit diese Mittel nicht für langfristige verzinsliche oder anderweitig Ertrag abwerfende Anlagen des Finanzvermögens bestimmt sind. Bei Auflösung solcher Anlagen sind die Mittel zur Rückzahlung von Schulden zu verwenden.
 
-<sup>2</sup> Bis zum Inkrafttreten des Anleihensbeschlusses sind das Büro des Grossen Rats, der Regierungsrat und das Leitungsorgan der Gerichte ermächtigt, diejenigen Ausgaben zu tätigen und diejenigen Verpflichtungen einzugehen, die ohne zusätzliche Fremdgeldaufnahme finanziert werden können.
+<sup>2</sup> Bis zum Inkrafttreten des Anleihensbeschlusses sind das Büro des Grossen Rats, der Regierungsrat und die Justizleitung ermächtigt, diejenigen Ausgaben zu tätigen und diejenigen Verpflichtungen einzugehen, die ohne zusätzliche Fremdgeldaufnahme finanziert werden können. \*
 
 <sup>3</sup> Lehnt das Volk eine Aufnahme fremder Gelder ab, ist ein Budget aufzustellen, welches ohne die Aufnahme fremder Mittel finanziert werden kann.
 
@@ -285,7 +285,7 @@ beschliesst:
 
 ###### § 25 Jahresberichte
 
-<sup>1</sup> Der Regierungsrat, das Leitungsorgan der Gerichte und das Büro des Grossen Rats erstellen für die ihnen zugewiesenen Aufgabenbereiche den Jahresbericht und unterbreiten ihn dem Grossen Rat gemeinsam zur Genehmigung.
+<sup>1</sup> Der Regierungsrat, die Justizleitung und das Büro des Grossen Rats erstellen für die ihnen zugewiesenen Aufgabenbereiche den Jahresbericht und unterbreiten ihn dem Grossen Rat gemeinsam zur Genehmigung. \*
 
 <sup>2</sup> Die Jahresberichte enthalten pro Aufgabenbereich:
 
@@ -500,12 +500,42 @@ i.V. Meier
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 11.01.2005 | 01.08.2005 | Erlass | Erstfassung | 2005 S. 212 |
+| 06.12.2011 | 01.01.2013 | § 8 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 8 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 9 | Titel geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 9 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 9 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 11 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 11 Abs. 5 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 13 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 13 Abs. 6 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 16 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 17 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 19 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 19 Abs. 4 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 21 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 25 Abs. 1 | geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.01.2005 | 01.08.2005 | Erstfassung | 2005 S. 212 |
+| § 8 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 8 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 9 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
+| § 9 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 9 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 11 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 11 Abs. 5 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 13 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 13 Abs. 6 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 16 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 17 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 19 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 19 Abs. 4 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 21 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 25 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 
 [^1]: Noch nicht in Kraft, Inkraftsetzung erfolgt zu einem späteren Zeitpunkt (AGS 2005 S. 232)
 [^2]: AGS Bd. 14 S. 397; 1997 S. 348; 2002 S. 340; 2003 S. 249; 2004 S. 154, 169
