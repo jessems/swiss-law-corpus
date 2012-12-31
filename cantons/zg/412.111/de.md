@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2011-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/515/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/1110/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Schulgesetz \*
 
-Vom 7. Juli 1992 (Stand 1. August 2011)
+Vom 7. Juli 1992 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>1</sup> Soweit in diesem Erlass nur weibliche oder männliche Bezeichnungen gebraucht werden, gelten sie auch für das andere Geschlecht.
 
-<sup>2</sup> Unter dem Begriff Eltern sind die oder der Inhaber der elterlichen Gewalt oder auch Pflegeeltern zu verstehen, soweit die Vertretung der Eltern zur Erfüllung ihrer Aufgabe angezeigt ist und keine abweichenden Anordnungen der Inhaber der elterlichen Gewalt vorliegen (Art. 300 ZGB).
+<sup>2</sup> Unter dem Begriff Eltern sind die oder der Inhaber der elterlichen Sorge oder auch Pflegeeltern zu verstehen, soweit die Vertretung der Eltern zur Erfüllung ihrer Aufgabe angezeigt ist und keine abweichenden Anordnungen der Inhaber der elterlichen Sorge vorliegen (Art. 300 ZGB[^2]). \*
 
 <sup>3</sup> Unter dem Begriff Schule sind die Vorschulstufe, die Primarstufe und die Sekundarstufe I zu verstehen, sofern nicht ausdrücklich eine Stufe oder eine Schulart ausgenommen ist.
 
@@ -193,7 +193,7 @@ beschliesst:
 
 ###### § 11<sup>ter</sup> \* Zuständige Instanzen
 
-<sup>1</sup> Die Direktion für Bildung und Kultur bezeichnet jene Sonderschulen, für die aufgrund von Art. 31 ff. der Interkantonalen Vereinbarung für Soziale Einrichtungen IVSE[^2] Kostenübernahmegarantien beantragt und Vergütungen beansprucht werden können. Die Aufnahme einer Schule in eine entsprechende Liste setzt voraus, dass die Schulen einen pädagogisch, therapeutisch und wirtschaftlich einwandfreien Betrieb gewährleisten.
+<sup>1</sup> Die Direktion für Bildung und Kultur bezeichnet jene Sonderschulen, für die aufgrund von Art. 31 ff. der Interkantonalen Vereinbarung für Soziale Einrichtungen IVSE[^3] Kostenübernahmegarantien beantragt und Vergütungen beansprucht werden können. Die Aufnahme einer Schule in eine entsprechende Liste setzt voraus, dass die Schulen einen pädagogisch, therapeutisch und wirtschaftlich einwandfreien Betrieb gewährleisten.
 
 <sup>2</sup> … \*
 
@@ -223,7 +223,7 @@ beschliesst:
 - a) er berät die Schulbehörden und die Lehrerschaft in allen die Schule belangenden Fragen der Gesundheitspflege und der Präventivmedizin;
 - b) er überwacht den Gesundheitszustand aller Schüler und untersucht zu diesem Zweck die Kindergartenschüler unmittelbar vor der Einschulung und die übrigen Schüler im 4. und 9. Schuljahr. Das Untersuchungsergebnis ist in die ärztliche Schülerkarte einzutragen. Die Gemeinden regeln deren Aufbewahrung. Beim Schulaustritt ist die Karte auf Verlangen dem gesetzlichen Vertreter zuzustellen oder zu vernichten;
 - c) er orientiert die Eltern über festgestellte Mängel oder Krankheiten, die eine ärztliche Behandlung, Überwachung oder weitere Abklärung als notwendig erscheinen lassen;
-- d) in besonderen Fällen untersucht er auf Antrag des Schulpsychologischen Dienstes, eines Psychiaters, der Vormundschaftsbehörde, einer Fürsorgeinstitution oder einer Lehrperson einzelne Schüler auch ausserhalb der ordentlichen generellen Kontrolle;
+- d) \* in besonderen Fällen untersucht er auf Antrag des Schulpsychologischen Dienstes, eines Psychiaters, der Kindes- und Erwachsenenschutzbehörde (KESB), einer Fürsorgeinstitution oder einer Lehrperson einzelne Schüler auch ausserhalb der ordentlichen generellen Kontrolle;
 - e) er führt Impfungen und ausserordentliche Untersuchungen nach Weisungen der Gesundheitsdirektion durch.
 
 <sup>2</sup> Der Schularzt erstattet nach Ende eines Schuljahres der gemeindlichen Schulbehörde und dem Kantonsarzt zuhanden der Direktion für Bildung und Kultur einen Tätigkeitsbericht. \*
@@ -272,7 +272,7 @@ beschliesst:
 <sup>2</sup> Die Anmeldung beim Schulpsychologischen Dienst erfolgt: \*
 
 - a) \* bei schulischen Fragestellungen während der obligatorischen Schulzeit durch den zuständigen Rektor auf Antrag der Lehrperson nach Rücksprache mit den Erziehungsberechtigten;
-- b) \* bei schulischen Fragestellungen auf der Sekundarstufe II durch den zuständigen Rektor oder Schulleiter auf Antrag der Lehrperson, den Ausbildungs- oder Berufsberater, den Geschäftsführer oder den Case Manager des Bildungsnetzes Zug jeweils nach Rücksprache mit den Erziehungsberechtigten bzw. dem mündigen Schüler oder Lernenden;
+- b) \* bei schulischen Fragestellungen auf der Sekundarstufe II durch den zuständigen Rektor oder Schulleiter auf Antrag der Lehrperson, den Ausbildungs- oder Berufsberater, den Geschäftsführer oder den Case Manager des Bildungsnetzes Zug jeweils nach Rücksprache mit den Erziehungsberechtigten bzw. dem volljährigen Schüler oder Lernenden;
 - c) \* bei erzieherischen Fragestellungen durch die Erziehungsberechtigten.
 
 <sup>3</sup> … \*
@@ -323,7 +323,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden können bei Vorliegen entsprechender Gründe der Direktion für Bildung und Kultur beantragen, einer Lehrperson die Lehrberechtigung für den Unterricht im Kanton Zug zu entziehen.
 
-<sup>2</sup> Diese entscheidet über einen allfälligen Entzug und gibt nach Rechtskraft ihres Entscheides im Sinne von Art. 12<sup>bis</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^3] dem Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren dazu folgende Personendaten bekannt:
+<sup>2</sup> Diese entscheidet über einen allfälligen Entzug und gibt nach Rechtskraft ihres Entscheides im Sinne von Art. 12<sup>bis</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^4] dem Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren dazu folgende Personendaten bekannt:
 
 - a) Name der Lehrperson
 - b) Datum des Lehrdiploms
@@ -358,7 +358,7 @@ beschliesst:
 
 <sup>2</sup> Die Intensivweiterbildung wird in erster Linie als institutionalisierter Kurs mit Mitgestaltungsmöglichkeit der Teilnehmer angeboten. In zweiter Linie kann sie auch für ein individuell zusammengestelltes Programm gewährt werden.
 
-<sup>3</sup> Die Einzelheiten sind in einem separaten Reglement[^4] festgelegt.
+<sup>3</sup> Die Einzelheiten sind in einem separaten Reglement[^5] festgelegt.
 
 # 6. Kommissionen und Beauftragte
 
@@ -368,7 +368,7 @@ beschliesst:
 
 <sup>2</sup> Die Schulkommission hat eine Disziplinarordnung zu erlassen, worin die möglichen Verstösse, die zuständigen Disziplinarorgane, die Disziplinarmassnahmen, das Disziplinarverfahren sowie die Beschwerdemöglichkeiten abschliessend bestimmt sind.
 
-<sup>3</sup> Die Schulordnung und die Disziplinarordnung bedürfen im Sinne von § 36 Abs. 1 Ziffer 2 des Gemeindegesetzes[^5] der Genehmigung der Direktion für Bildung und Kultur. \*
+<sup>3</sup> Die Schulordnung und die Disziplinarordnung bedürfen im Sinne von § 36 Abs. 1 Ziffer 2 des Gemeindegesetzes[^6] der Genehmigung der Direktion für Bildung und Kultur. \*
 
 ###### § 28 Fachkommissionen
 
@@ -425,7 +425,7 @@ beschliesst:
 
 ###### § 35 Kantonsbeiträge
 
-<sup>1</sup> Der Kantonsbeitrag an die Kosten für Kinder, die von der Gemeinde zur Erfüllung der Schulpflicht einer Privatschule zugewiesen werden, richtet sich nach den Ansätzen in den regierungsrätlichen Ausführungsbestimmungen zur Einweisung von Kindern und Jugendlichen in Sonderschulen vom 23. Juni 1998[^6].
+<sup>1</sup> Der Kantonsbeitrag an die Kosten für Kinder, die von der Gemeinde zur Erfüllung der Schulpflicht einer Privatschule zugewiesen werden, richtet sich nach den Ansätzen in den regierungsrätlichen Ausführungsbestimmungen zur Einweisung von Kindern und Jugendlichen in Sonderschulen vom 23. Juni 1998[^7].
 
 <sup>2</sup> Privatschulen, die einen Kantonsbeitrag gemäss § 78 Abs. 2 SchulG anbegehren, haben der Direktion für Bildung und Kultur bei Beginn des Schuljahres die Namen der Zuger Schüler mit Angabe ihres Wohnortes bekanntzugeben und die Auswirkungen des Kantonsbeitrages auf das Schulgeld nachzuweisen.
 
@@ -477,11 +477,11 @@ beschliesst:
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden folgende Erlasse aufgehoben:
 
-- a) die Verordnung II zum Schulgesetz (Schulanlagen und Schulmobiliar) vom 28. April 1970[^7];
-- b) die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August 1979[^8];
-- c) das Reglement über den schulärztlichen Dienst an den Schulen im Kanton Zug vom 29. März 1966[^9];
-- d) die Verordnung über die Schulzahnpflege und den Schulzahnarzt-Dienst vom 8. Juli 1986[^10];
-- e) die Vollziehungsverordnung betreffend Beiträge an ausserkantonale höhere Schulen vom 29. August 1978[^11].
+- a) die Verordnung II zum Schulgesetz (Schulanlagen und Schulmobiliar) vom 28. April 1970[^8];
+- b) die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August 1979[^9];
+- c) das Reglement über den schulärztlichen Dienst an den Schulen im Kanton Zug vom 29. März 1966[^10];
+- d) die Verordnung über die Schulzahnpflege und den Schulzahnarzt-Dienst vom 8. Juli 1986[^11];
+- e) die Vollziehungsverordnung betreffend Beiträge an ausserkantonale höhere Schulen vom 29. August 1978[^12].
 
 ###### § 40 Übergangsbestimmungen
 
@@ -574,6 +574,9 @@ GS 24, 55
 | 12.07.2011 | 01.08.2011 | § 18 Abs. 2, b) | eingefügt | GS 31, 197 |
 | 12.07.2011 | 01.08.2011 | § 18 Abs. 2, c) | eingefügt | GS 31, 197 |
 | 12.07.2011 | 01.08.2011 | § 18 Abs. 3 | aufgehoben | GS 31, 197 |
+| 27.11.2012 | 01.01.2013 | § 2 Abs. 2 | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 13 Abs. 1, d) | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 18 Abs. 2, b) | geändert | GS 31, 687 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -582,6 +585,7 @@ GS 24, 55
 | Erlass | 07.07.1992 | 01.08.1992 | Erstfassung | GS 24, 55 |
 | Erlasstitel | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 1 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
+| § 2 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 3 Abs. 3 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 4 Abs. 1 | 21.08.2007 | 01.08.2007 | aufgehoben | GS 29, 309 |
 | § 4 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
@@ -609,6 +613,7 @@ GS 24, 55
 | § 11<sup>bis</sup> | 15.01.2008 | 01.01.2008 | eingefügt | GS 29, 623 |
 | § 11<sup>ter</sup> | 15.01.2008 | 01.01.2008 | eingefügt | GS 29, 623 |
 | § 11<sup>ter</sup> Abs. 2 | 16.11.2010 | 01.01.2011 | aufgehoben | GS 30, 691 |
+| § 13 Abs. 1, d) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 13 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 14 Abs. 3 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 15 | 18.09.2001 | 22.09.2001 | totalrevidiert | GS 27, 201 |
@@ -624,6 +629,7 @@ GS 24, 55
 | § 18 Abs. 2 | 12.07.2011 | 01.08.2011 | geändert | GS 31, 197 |
 | § 18 Abs. 2, a) | 12.07.2011 | 01.08.2011 | eingefügt | GS 31, 197 |
 | § 18 Abs. 2, b) | 12.07.2011 | 01.08.2011 | eingefügt | GS 31, 197 |
+| § 18 Abs. 2, b) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 18 Abs. 2, c) | 12.07.2011 | 01.08.2011 | eingefügt | GS 31, 197 |
 | § 18 Abs. 3 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 18 Abs. 3 | 12.07.2011 | 01.08.2011 | aufgehoben | GS 31, 197 |
@@ -658,13 +664,14 @@ GS 24, 55
 | § 38 | 08.04.1997 | 01.01.1998 | totalrevidiert | GS 25, 563 |
 
 [^1]: GS 412.11
-[^2]: BGS 861.52
-[^3]: BGS 411.2
-[^4]: BGS 412.35
-[^5]: BGS 171.1
-[^6]: BGS 412.117
-[^7]: GS 19, 739
-[^8]: GS 21, 315
-[^9]: GS 19, 145
-[^10]: GS 22, 773
-[^11]: GS 21, 151
+[^2]: SR 210
+[^3]: BGS 861.52
+[^4]: BGS 411.2
+[^5]: BGS 412.35
+[^6]: BGS 171.1
+[^7]: BGS 412.117
+[^8]: GS 19, 739
+[^9]: GS 21, 315
+[^10]: GS 19, 145
+[^11]: GS 22, 773
+[^12]: GS 21, 151
