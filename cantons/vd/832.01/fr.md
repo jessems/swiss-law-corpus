@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "832.01"
 title: "LOI d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/131559/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/131566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23389"
 format: "pdf"
 ---
@@ -45,12 +45,12 @@ Champ d'application
 En conformité à la LAMal A, sont soumis à la présente loi les personnes domiciliées dans le canton et les ressortissants
 étrangers assujettis à l'assurance obligatoire des soins ainsi que les assureurs et les fournisseurs de prestations.
 
-Office vaudois de l'assurance-maladie (OVAM) 10
-
 Chapitre II
 
+Office vaudois de l'assurance-maladie (OVAM)
+
 Art. 3
-Tâches 10
+Tâches
 1
 L'OVAM est chargé du contrôle de l'obligation de s'assurer, en collaboration avec les agences d'assurances sociales, les
 assureurs, les employeurs, les assurés, les services administratifs cantonaux et communaux, en conformité aux dispositions
@@ -67,7 +67,7 @@ de l'octroi des subsides, ainsi qu'aux vérifications nécessaires en cas de non
 arriérées. La caisse cantonale de compensation, les services de l'administration cantonale, les services communaux, les
 employeurs, les assureurs et les assurés sont tenus de collaborer avec l'OVAM, notamment en lui fournissant gratuitement
 tous les renseignements utiles à l'exécution de ses tâches.
-Art. 4 5, 10
+Art. 4 5
 1
 
 L'OVAM est rattaché au département en charge de l'assurance-maladie (ci-après : le département) A. Le règlement Bfixe
@@ -85,7 +85,7 @@ Chapitre III
 Affiliation et données statistiques
 
 Art. 6
-Affiliation 1, 10
+Affiliation 1
 1
 L'assureur auquel l'assuré est affilié doit spontanément fournir à l'OVAM la preuve de cette affiliation.
 2
@@ -103,7 +103,7 @@ l'affiliation.
 L. d'applic. LAMal
 
 Art. 6a
-Communication des données 10
+Communication des données
 1
 Sur demande de l'OVAM, les assurances communiquent gratuitement à celui-ci pour l'année en cours les données
 personnelles au sens de l'article 105 g) de l'Ordonnance fédérale du 27 juin 1995 sur l'assurance-maladie (OAMal) Aet
@@ -128,7 +128,7 @@ Les assureurs fournissent les données statistiques nécessaires au département
 
 TITRE II
 
-SUBSIDES ET10NON-PAIEMENT DES ARRIÉRÉS DE PRIMES ET DE PARTICIPATIONS
+SUBSIDES ET NON-PAIEMENT DES ARRIÉRÉS DE PRIMES ET DE PARTICIPATIONS
 AUX COÛTS
 
 Chapitre I
@@ -136,7 +136,7 @@ Chapitre I
 Principes généraux
 
 Art. 9
-Bénéficiaires 10
+Bénéficiaires
 1
 Les assurés de condition économique modeste assujettis à la présente loi au sens de l'article 2 peuvent bénéficier d'un
 subside pour le paiement de tout ou partie de leurs primes de l'assurance obligatoire des soins.
@@ -153,15 +153,16 @@ financières insuffisantes en raison d'un choix délibéré de sa part.
 Le règlement Aprécise les cas dans lesquels les assurés ne peuvent manifestement pas être considérés comme étant de
 condition économique modeste.
 Art. 10
-Information périodique 10
+Information périodique
 1
 Le Conseil d'Etat, en collaboration avec l'Administration cantonale des impôts, veille à informer périodiquement les
 personnes susceptibles de bénéficier d'un subside.
 Art. 11
-Revenu déterminant 1, 4, 9, 10
+Revenu déterminant 1, 4, 9
 1
-Le revenu déterminant le droit au subside est le revenu net au sens de la loi sur les impôts directs cantonaux (revenu brut
-diminué des déductions générales, à l'exclusion des déductions sociales).
+La loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement
+cantonales vaudoises A est applicable en ce qui concerne le calcul du revenu déterminant, la composition de l'unité
+économique de référence et la hiérarchisation des prestations sociales.
 2
 
 Le Conseil d'Etat fixe, par voie d'arrêté, le montant à déduire du revenu net pour chaque enfant à charge du requérant,
@@ -169,15 +170,14 @@ jusqu'à la fin de l'année des 18 ans de l'enfant ou, si celui-ci est en appren
 l'année de ses 25 ans. Il règle de même la déduction prise en compte en cas de garde partagée.
 3
 
-Le revenu net est augmenté d'un montant équivalant à 5 % de la fortune imposable supérieure au montant fixé par le
-Conseil d'Etat.
+…
+
 4
 
 Le Conseil d'Etat fixe, par voie d'arrêté, la période fiscale de référence prise en compte dans le calcul du revenu
-déterminant. En présence d'une taxation non entrée en force ou d'office, ainsi qu'en l'absence de données fiscales, le revenu
-déterminant est calculé par l'OVAM conformément à l'article 12.
+déterminant.
 Art. 12
-Situation économique réelle du requérant 1, 9, 10
+Situation économique réelle du requérant 1, 9
 1
 Lorsque le calcul fondé sur la situation économique réelle du requérant aboutit à un revenu déterminant qui diffère
 de 20% ou plus du revenu déterminant au sens de l'article 11, l'OVAM se fonde, pour des motifs d'équité, sur le revenu
@@ -193,21 +193,21 @@ du requérant sont définies dans le règlement.
 Les apprentis et étudiants, dès le début de leur 19ème année, lorsque leurs parents n'ont pas droit au subside, bénéficient
 par analogie de la même procédure, qui prend en compte leur situation financière ainsi que celle de leurs parents (art. 277,
 al. 2 CC A).
-
-832.01
-
-Assurance-maladie
 3
 
 Les étudiants étrangers qui vivent seuls en Suisse, devant disposer des moyens financiers nécessaires au sens de la loi
 fédérale du 16 décembre 2005 sur les étrangers (LEtr) B, n'ont en principe pas droit au subside, sous réserve du cas de
 rigueur prévu à l'article 13.
+
+832.01
+
+Assurance-maladie
 4
 
-Pour les personnes qui ne disposent pas d'une taxation fiscale, notamment les contribuables imposés à la source, l'OVAM
-se fonde sur le revenu brut diminué des déductions générales prévues par la loi sur les impôts directs cantonaux.
+…
+
 Art. 13
-Cas de rigueur 10
+Cas de rigueur
 1
 Indépendamment du revenu déterminant, l'OVAM peut accorder un subside pour cas de rigueur, de durée limitée, dans
 des situations particulièrement pénibles.
@@ -216,7 +216,7 @@ des situations particulièrement pénibles.
 La requête doit être motivée et adressée par écrit à l'OVAM, qui communique sa décision à l'assuré ou à son représentant
 légal ainsi qu'à l'assureur.
 Art. 14
-Exclusion du subside par d'autres régimes sociaux 1, 10
+Exclusion du subside par d'autres régimes sociaux 1
 1
 Le subside pour le paiement de tout ou partie des primes de l'assurance obligatoire des soins ainsi que la prise en charge
 d'arriérés de primes et de participation aux coûts ne sont octroyés qu'au titre de la présente loi, à l'exclusion de tout autre
@@ -232,7 +232,7 @@ Chapitre II
 Subsides
 
 Art. 15
-Demande de subside 10
+Demande de subside
 1
 Le requérant présente sa demande de subside à l'agence d'assurances sociales de sa région de domicile, qui en vérifie
 l'exactitude, l'atteste et l'envoie pour décision à l'OVAM.
@@ -258,7 +258,7 @@ après comparaison des primes facturées dans le canton et de celles présumées
 La différence entre le subside déterminé et la prime effective facturée par l'assureur est à la charge de l'assuré.
 
 Art. 18
-Catégories particulières de subsides 10
+Catégories particulières de subsides
 1
 Les primes des personnes suivantes sont subsidiées jusqu'à concurrence de la prime cantonale de référence prévue à
 l'article 17 :
@@ -293,18 +293,19 @@ Le subside octroyé en faveur des ayants droit est intégralement déduit du mon
 
 Le subside est payé par l'Etat à l'assureur de l'ayant droit.
 
-832.01
 3
-
-L. d'applic. LAMal
 
 Les assureurs accomplissent gratuitement les tâches qui leur sont dévolues au sens de la présente loi et de son règlement A.
 
 Art. 21
-Décision et opposition 1, 7, 10
+Décision et opposition 1, 7
 1
 L'OVAM calcule le revenu déterminant, se prononce sur le principe du droit à un subside et en fixe le montant.
+
+832.01
 2
+
+L. d'applic. LAMal
 
 L'OVAM notifie sa décision à l'assureur, à l'agence d'assurances sociales et à l'assuré.
 
@@ -325,7 +326,7 @@ L'opposition n'a pas d'effet suspensif.
 La loi sur la procédure administrative Aest applicable.
 
 Art. 21a
-Obligation de renseigner 10
+Obligation de renseigner
 1
 Les bénéficiaires sont tenus de porter immédiatement à la connaissance de l'OVAM toute modification de leur situation
 familiale et/ou de revenu et de fortune susceptible d'influencer leur droit au subside.
@@ -342,7 +343,7 @@ Renouvellement périodique
 1
 La décision d'octroi du subside est renouvelée périodiquement selon les modalités fixées par le règlement A.
 Art. 23
-Non-paiement des primes et des participations aux coûts arriérées 1, 10
+Non-paiement des primes et des participations aux coûts arriérées 1
 1
 L'OVAM peut exiger des assureurs qu'ils lui annoncent sans retard les assurés en demeure pour le paiement de primes ou
 de participations aux coûts échues et à l'encontre desquels la procédure de poursuite va être engagée.
@@ -367,7 +368,7 @@ Afin d'éviter tout retard dans le traitement des dossiers, l'assureur veille à
 l'OVAM dans les meilleurs délais, dans le respect des dispositions de droit fédéral. L'OVAM peut émettre des directives en
 ce sens à l'intention des assureurs.
 Art. 23a
-Prise en charge des créances par le canton 1, 10
+Prise en charge des créances par le canton 1
 1
 Conformément à la législation fédérale sur l'assurance-maladie, le canton prend forfaitairement en charge les créances
 ayant fait l'objet des annonces requises en matière de poursuites et d'actes de défaut de biens. Les modalités administratives
@@ -386,7 +387,7 @@ Les créances irrécouvrables remboursées aux assureurs sont imputées sur les 
 ...
 
 Art. 23b
-Rétrocession de l'assureur au canton 10
+Rétrocession de l'assureur au canton
 1
 Conformément à la législation fédérale sur l'assurance-maladie, l'assureur rétrocède au canton 50% du montant recouvré
 de la dette de l'assuré dès le paiement de tout ou partie de celle-ci à l'assureur.
@@ -407,17 +408,16 @@ Art. 24
 Couverture financière
 1
 Les charges financières qui incombent à l'Etat en vertu de la présente loi sont inscrites à son budget.
-
-832.01
-
-Assurance-maladie
-
 Art. 25
 Participation des communes 2, 3, 8
 1
 La répartition entre l'Etat et les communes des dépenses et des revenus engagés en vertu de la présente loi, à l'exception
 des subsides aux primes de l'assurance obligatoire des soins pour les bénéficiaires des prestations complémentaires de
 l'AVS et de l'AI, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale.
+
+832.01
+
+Assurance-maladie
 2
 
 …
@@ -443,7 +443,7 @@ TITRE IV
 VOIES DE DROIT ET RESTITUTION
 
 Art. 28
-Recours 1, 6, 10
+Recours 1, 6
 1
 Les décisions de l'OVAM peuvent faire l'objet d'un recours au Tribunal cantonal.
 2
@@ -461,7 +461,7 @@ Tribunal arbitral des assurances 6
 Le Tribunal arbitral des assurances statue sur les litiges entre assureurs et fournisseurs de prestations en application de
 l'article 89 LAMal A.
 Art. 31
-Restitution des subsides indûment perçus 10
+Restitution des subsides indûment perçus
 1
 Les subsides indûment perçus, sur la base d'indications sciemment inexactes de l'assuré ou en violation de la présente loi
 et de son règlement, doivent être restitués à l'Etat.
@@ -474,12 +474,12 @@ acte punissable, pour lequel la loi pénale prévoit un délai de prescription p
 Les subsides indûment perçus sont restitués à l'OVAM par l'assuré fautif ou l'assureur fautif.
 
 Art. 31a
-Prise en compte des réductions des primes déjà versées 10
+Prise en compte des réductions des primes déjà versées
 1
 Lorsqu'un versement des prestations complémentaires AVS/AI a lieu avec effet rétroactif, l'OVAM tient compte de la
 réduction des primes déjà versée durant cette période.
 Art. 32
-Remise de l'obligation de restituer 1, 10
+Remise de l'obligation de restituer 1
 1
 Lorsqu'une personne tenue à restituer, ou son représentant légal, a cru de bonne foi avoir le droit de toucher le subside, il
 peut lui être fait remise de l'obligation de restituer tout ou partie de celui-ci, si cette restitution est de nature à la mettre dans
@@ -503,11 +503,7 @@ Art. 35
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'article 34 ci-dessus.
 
-832.01
-
 TITRE V
-
-L. d'applic. LAMal
 
 DISPOSITIONS TRANSITOIRES DE LA LOI DU 13 DÉCEMBRE 2011
 
@@ -518,7 +514,11 @@ S'agissant des créances arriérées échues lors de l'entrée en vigueur de la 
 suspension du droit aux prestations, le canton peut prendre en charge les primeset participations aux coûts pour lesquelles
 un acte de défaut de biens ou un titre équivalent a été délivré, ainsi que les intérêts moratoires et frais de poursuite. Les
 modalités relatives à la prise en charge desdites créances sont réglées conventionnellement entre l'OVAM et les assureurs.
+
+832.01
 2
+
+L. d'applic. LAMal
 
 Dans un délai de trois mois à compter de l'entrée en vigueur de la présente modification, les assureurs communiquent à
 l'OVAM, par assuré débiteur concerné par des arriérés de créances relatives à l'assurance obligatoire des soins échues lors
@@ -809,7 +809,7 @@ historique
 historique
 historique
 
-ev le 01.01.2009
+ev le 31.12.2008
 
 (RA/FAO 12.09.2008)
 
@@ -826,13 +826,16 @@ Alinéa(s)
 832.01-07
 
 En vigueur le
-
-modif. en
+01.01.2009
+01.01.2009
+01.01.2009
 
 Etat
 Modification
 Modification
 Modification
+
+modif. en
 
 (RA/FAO 11.11.2008)
 
@@ -846,32 +849,30 @@ ev le 01.01.2009
 
 bloc le 28.10.2008
 Actes liés
+Les modiﬁcations 6 et 7 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
-21
-21
-21
-
 Alinéa(s)
+En vigueur le
+Etat
 2
+Modification
+historique
+21
 2bis,5
+Introduction
+historique
+21
 3
+Abrogation
+historique
+21
 
 832.01-08
 
-En vigueur le
-
 modif. en
 
-Etat
-Modification
-Introduction
-Abrogation
-
 (RA/FAO 22.06.2010)
-
-historique
-historique
-historique
 
 ev le 01.01.2011
 
@@ -941,7 +942,6 @@ Art.
 T1, C2
 T2
 3
-4
 
 Alinéa(s)
 
@@ -956,10 +956,7 @@ historique
 historique
 historique
 
-Modification
-
-historique
-
+4
 6
 6a
 9
@@ -1003,6 +1000,7 @@ t,1,2
 2
 
 Modification
+Modification
 Introduction
 Introduction
 Modification
@@ -1026,6 +1024,7 @@ Modification
 Introduction
 Modification
 
+historique
 historique
 historique
 historique
@@ -1080,7 +1079,7 @@ Art. 3
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 4
 
@@ -1088,7 +1087,7 @@ lien vers article
 
 Comm. A : Département de la santé et de l'action sociale
 Comm. B : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 4
 
@@ -1096,21 +1095,21 @@ lien vers article
 
 Comm. A : Département de la santé et de l'action sociale
 Comm. B : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 5
 
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 5
 
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 6
 
@@ -1130,37 +1129,37 @@ Art. 7
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 8
 
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 9
 
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 11
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-d'aide à la formation et au logement cantonales vaudoises ( RSV 850.03)
+d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
 
 Art. 11
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-d'aide à la formation et au logement cantonales vaudoises ( RSV 850.03)
+d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
 
 Art. 12
 
@@ -1168,7 +1167,7 @@ lien vers article
 
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 Comm. B : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
-Comm. C : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. C : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 12
 
@@ -1176,35 +1175,35 @@ lien vers article
 
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 Comm. B : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
-Comm. C : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. C : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 18
 
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 18
 
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 20
 
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 20
 
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 21
 
@@ -1223,27 +1222,27 @@ Art. 22
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 Art. 22
 
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 23
 
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 23
 
 lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie ( RSV 832.01.1)
+fédérale sur l'assurance-maladie (RSV 832.01.1)
 
 Art. 25
 
