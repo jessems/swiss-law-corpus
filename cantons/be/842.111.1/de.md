@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/103219/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/103225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -267,7 +267,7 @@ richtet sich die Höhe der Prämienverbilligung nach der Zuzugsgemeinde.
 5 Die Gemeinden werden den Prämienregionen zugeteilt, die vom Bundesamt für Gesundheit gestützt auf
 
 Artikel 61 Absatz 2 KVG festgelegt werden.
-Art. 10a [Fassung vom 14. 9. 2011]
+Art. 10a [Fassung vom 12. 9. 2012]
 2. Erwachsene
 1 Erwachsene erhalten monatlich folgende Prämienverbilligungen:
 
@@ -292,30 +292,30 @@ a unter 9000 Franken
 
 160.–
 
-bzwischen 9001 und 17 155.–
+bzwischen 9001 und 17 150.–
 000 Franken
 
-135.–
+130.–
 
-120.–
+115.–
 
 c zwischen 17 001 und
 25 000 Franken
 
-115.–
+107.–
 
-100.–
+92.–
 
-90.–
+82.–
 
 d zwischen 25 001 und
 35 000 Franken
 
-75.–
+67.–
 
-65.–
+57.–
 
-60.–
+52.–
 
 2 Erwachsene mit nach Artikel 5 zur Familie zählenden jungen Erwachsenen oder Kindern erhalten
 
@@ -327,7 +327,7 @@ jährliches Einkommen
 Prämienregion 1:
 in CHF
 
-zwischen 35 001 und 42 25.–
+zwischen 35 001 und 38 20.–
 000 Franken
 
 Prämienregion 2:
@@ -336,11 +336,11 @@ in CHF
 Prämienregion 3:
 in CHF
 
-20.–
+15.–
 
-20.–
+15.–
 
-Art. 10b [Fassung vom 14. 9. 2011]
+Art. 10b [Fassung vom 12. 9. 2012]
 3. Junge Erwachsene, die nicht zur Familie ihrer Eltern zählen
 1 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen und die sich nicht in
 
@@ -369,29 +369,29 @@ a unter 9000 Franken
 bzwischen 9001 und17
 000 Franken
 
-130.–
+125.–
 
-110.–
+105.–
 
-100.–
+95.–
 
 c zwischen 17 001 und
 25 000 Franken
 
-100.–
+92.–
 
-80.–
+72.–
 
-75.–
+67.–
 
 d zwischen 25 001 und
 35 000 Franken
 
-70.–
+62.–
 
-55.–
+47.–
 
-50.–
+42.–
 
 2 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen, erhalten monatlich die
 
@@ -403,7 +403,7 @@ sie eigene, nach Artikel 5 zur Familie zählende Kinder haben und
 
 b
 
-ihr massgebendes Familieneinkommen zwischen 35 001 und 42 000 Franken liegt:
+ihr massgebendes Familieneinkommen zwischen 35 001 und 38 000 Franken liegt:
 Prämienregion 1:
 in CHF
 
@@ -413,11 +413,11 @@ in CHF
 Prämienregion 3:
 in CHF
 
-25.–
-
 20.–
 
 15.–
+
+10.–
 
 3 Sie erhalten 50 Prozent der Prämie verbilligt, wenn
 
@@ -456,9 +456,9 @@ Art. 10c [Fassung vom 14. 9. 2011]
 1 Zählen junge Erwachsene nach Artikel 5 zur Familie ihrer Eltern, erhalten sie 50 Prozent der Prämie
 
 verbilligt, wenn das massgebende Familieneinkommen 35 000 Franken nicht übersteigt.
-2 Sie erhalten 30 Prozent der Prämie verbilligt, wenn das massgebende Familieneinkommen zwischen 35
+2 Sie erhalten 25 Prozent der Prämie verbilligt, wenn das massgebende Familieneinkommen zwischen 35
 
-001 und 42 000 Franken liegt.
+001 und 38 000 Franken liegt. [Fassung vom 12. 9. 2012]
 3 Massgebende Prämie für die Verbilligung ist die durchschnittliche Vorjahresprämie für junge
 
 Erwachsene der 20 günstigsten Krankenversicherer der Region, in welcher die oder der junge
@@ -468,15 +468,15 @@ Art. 10d [Eingefügt am 24. 6. 2009]
 1 Kinder erhalten 50 Prozent der Prämie verbilligt, wenn das massgebende jährliche Familieneinkommen
 
 35 000 [Fassung vom 14. 9. 2011] nicht übersteigt.
-2 Sie erhalten 30 Prozent der Prämie verbilligt, wenn das massgebende Familieneinkommen zwischen 35
+2 Sie erhalten 25 Prozent der Prämie verbilligt, wenn das massgebende Familieneinkommen zwischen 35
 
-001 und 42 000 Franken liegt. [Fassung vom 14. 9. 2011]
+001 und 38 000 Franken liegt. [Fassung vom 12. 9. 2012]
 3 Massgebende Prämie für die Verbilligung ist die durchschnittliche Vorjahresprämie für Kinder der 20
 
 günstigsten Krankenversicherer der Region, in welcher das Kind den Wohnsitz nach Artikel 10 hat.
 [Eingefügt am 14. 9. 2011]
 
-Art. 10e [Fassung vom 14. 9. 2011]
+Art. 10e [Fassung vom 12. 9. 2012]
 6. Erwachsene mit Wohnsitz im Ausland
 1 Erwachsene, die ihren Wohnsitz im Ausland haben und in der Schweiz versicherungspflichtig sind,
 
@@ -491,17 +491,17 @@ a unter 9000 Franken
 
 bzwischen 9001 und 17 000 Franken
 
-40 Prozent
+38 Prozent
 
 c zwischen 17 001 und 25 000 Franken
 
-27,5 Prozent
+25,5 Prozent
 
 d zwischen 25 001 und 35 000 Franken
 
-15 Prozent
+13 Prozent
 
-2 Sie erhalten fünf Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
+2 Sie erhalten vier Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
 
 a
 
@@ -509,7 +509,7 @@ sie Kinder haben, die nach Artikel 5 zur Familie zählen und
 
 b
 
-das massgebende Familieneinkommen zwischen 35 001 und 42 000 Franken liegt.
+das massgebende Familieneinkommen zwischen 35 001 und 38 000 Franken liegt.
 
 Art. 10f [Eingefügt am 14. 9. 2011]
 7. Kinder und junge Erwachsene mit Wohnsitz im Ausland, die zur Familie ihrer Eltern zählen
@@ -528,7 +528,9 @@ c
 
 das massgebende Familieneinkommen 35 000 Franken nicht übersteigt.
 
-2 Sie erhalten 30 Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
+2 Sie erhalten 25 Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
+
+[Fassung vom 12. 9. 2012]
 
 a
 
@@ -540,9 +542,9 @@ sie in der Schweiz versicherungspflichtig sind und
 
 c
 
-das massgebende Familieneinkommen zwischen 35 001 und 42 000 Franken liegt.
+das massgebende Familieneinkommen zwischen 35 001 und 38 000 Franken liegt.
 
-Art. 10g [Eingefügt am 14. 9. 2011]
+Art. 10g [Fassung vom 12. 9. 2012]
 8. Junge Erwachsene mit Wohnsitz im Ausland, die nicht zur Familie ihrer Eltern zählen
 1 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen, die ihren Wohnsitz im
 
@@ -558,19 +560,19 @@ a unter 9000 Franken
 
 bzwischen 9001 und 17 000 Franken
 
-40 Prozent
+38 Prozent
 
 czwischen 17 001 und 25 000 Franken
 
-27,5 Prozent
+25,5 Prozent
 
 d zwischen 25 001 und 35 000 Franken
 
-15 Prozent
+13 Prozent
 
 2 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen, ihren Wohnsitz im Ausland
 
-haben und in der Schweiz versicherungspflichtig sind, erhalten monatlich fünf Prozent der
+haben und in der Schweiz versicherungspflichtig sind, erhalten monatlich vier Prozent der
 Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
 a
 
@@ -578,7 +580,7 @@ sie eigene, nach Artikel 5 zur Familie zählende Kinder haben und
 
 b
 
-ihr massgebendes Familieneinkommen zwischen 35 001 und 42 000 Franken liegt.
+ihr massgebendes Familieneinkommen zwischen 35 001 und 38 000 Franken liegt.
 
 3 Sie erhalten 50 Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
 
@@ -610,8 +612,8 @@ ihr massgebendes Familieneinkommen 35 000 Franken nicht übersteigt.
 
 Art. 11
 Personen, die Sozialhilfeleistungen, Zuschüsse nach Dekret oder Unterstützungen im Rahmen der
-Jugendstrafrechtspflege beziehen [Fassung vom 14. 9. 2011]
 
+Jugendstrafrechtspflege beziehen [Fassung vom 14. 9. 2011]
 1 Personen, die im Kanton Bern Sozialhilfeleistungen, Zuschüsse nach dem Dekret vom 16. Februar 1971
 
 über Zuschüsse für minderbemittelte Personen (Zuschussdekret, ZuD [BSG 866.1]) oder Unterstützungen
@@ -890,6 +892,7 @@ zur IV.
 Verfügung zu stellen.
 Art. 22
 Krankenversicherer
+1. Datenaustausch [Fassung vom 12. 9. 2012]
 1 Das ASV [Fassung vom 26. 10. 2011] kann zur Durchführung der Versicherungspflicht und der
 
 Verbilligung von Prämien in der obligatorischen Krankenpflegeversicherung mit den Krankenversicherern
@@ -899,17 +902,67 @@ Zusammenarbeitsverträge abschliessen.
 Versicherungspflicht kostenlos die folgenden Daten aller ihrer im Kanton versicherten Mitglieder zur
 Verfügung:
 Name, Vorname, Adresse, Versichertennummer, Datum des Versicherungsbeginns und des Austritts.
-3 Die Krankenversicherer stellen dem ASV [Fassung vom 26. 10. 2011] für den Vollzug der
+3 Sie sind verpflichtet, dem ASV im Rahmen des Datenaustauschs nach Artikel 65 Absatz 2 KVG
 
-Prämienverbilligung kostenlos zusätzlich die folgenden Daten aller ihrer im Kanton versicherten Mitglieder
-zur Verfügung:
-Höhe der Prämie in der obligatorischen Krankenpflegeversicherung und Angaben darüber, ob die
-versicherte Person offene Prämienrechnungen hat.
-4 Die Krankenversicherer haben die Abrechnungen über die Prämienverbilligungen, die sie im Vorjahr an
+folgende Daten mitzuteilen: [Fassung vom 12. 9. 2012]
+a
 
-die Versicherten ausgerichtet haben, bis zum 31. März beim ASV [Fassung vom 26. 10. 2011] einzureichen.
-[Fassung vom 14. 9. 2011]
+die Daten nach Artikel 105g KVV,
 
+b
+
+die monatliche Tarifprämie,
+
+c
+
+die Information, ob das Versicherungsverhältnis eine Unfalldeckung beinhaltet,
+
+d
+
+den Beginn des Versicherungsverhältnisses und
+
+e
+
+das Ende des Versicherungsverhältnisses, falls es beendet worden ist.
+
+4 Sie teilen die Daten nach Absatz 3 von all ihren Versicherten dem ASV auf Anfrage mit. [Fassung vom
+
+12. 9. 2012]
+5 Sie teilen dem ASV auf Anfrage mit, ob und in welchem Zeitraum eine bestimmte Person bei ihnen
+
+versichert ist oder war. Das ASV kann eine solche Anfrage an alle Versicherer gleichzeitig stellen.
+[Eingefügt am 12. 9. 2012]
+
+Art. 22a [Eingefügt am 12. 9. 2012]
+2. Jahresrechnung
+
+Die Krankenversicherer haben dem ASV die Jahresrechnung nach Artikel 106c Absatz 3 KVV bis zum 31.
+März des Folgejahres einzureichen.
+Art. 22b [Eingefügt am 12. 9. 2012]
+3. Gleichwertige Rechtstitel
+1 Als gleichwertige Rechtstitel im Sinne von Artikel 105i KVV gelten:
+
+a
+
+die Pfändungsurkunde nach Artikel 115 Absatz 1 des Bundesgesetzes vom 11. April 1889 über
+die Schuldbetreibung und Konkurs (SchKG) [SR 281.1] und
+
+b
+
+die rechtskräftige Verfügung betreffend die Einstellung des Konkursverfahrens mangels Aktiven
+nach Artikel 230 Absatz 1 SchKG.
+
+2 Wurde einem Krankenversicherer aufgrund eines Verlustscheins oder eines gleichwertigen Rechtstitels
+
+eine unbezahlte Forderung nach Artikel 64a Absatz 4 KVG vergütet und meldet der Krankenversicherer zu
+einem späteren Zeitpunkt für die gleiche Forderung einen weiteren Verlustschein oder einen weiteren
+gleichwertigen Rechtstitel, so erhält er höchstens eine Vergütung für die neu entstandenen
+Betreibungskosten und Verzugszinsen.
+Art. 22c [Eingefügt am 12. 9. 2012]
+4. Revisionsstelle
+Die Revisionsstelle nach Artikel 64a Absatz 3 KVG ist in der Regel die externe Revisionsstelle des
+Krankenversicherers nach Artikel 86 KVV. Liegen besondere Umstände vor, so kann eine andere
+Revisionsstelle bestimmt werden.
 V. Persönlichkeitsschutz
 Art. 23
 Schutz der Persönlichkeit
@@ -978,7 +1031,6 @@ BAG 02–79, in Kraft am 1. 1. 2003
 BAG 03–105, in Kraft am 1. 1. 2004
 30.8.2006 V
 BAG 06–92, in Kraft am 1. 1. 2007
-
 17.10.2007 V
 BAG 07–106, in Kraft am 1. 1. 2008
 24.6.2009 V
@@ -997,3 +1049,5 @@ Dezember 2011 fällige, uneinbringliche Prämien und Kostenbeteiligungen verlang
 Versicherten zur Zeit der Entstehung der Schuld im Kanton Bern wohnhaft waren.
 26.10.2011 V
 BAG 11–129, in Kraft am 1. 1. 2012
+12.9.2012 V
+BAG 12–70, in Kraft am 1. 1. 2013
