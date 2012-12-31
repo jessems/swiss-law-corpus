@@ -4,33 +4,282 @@ sr: "412.101.221.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/820"
 title: "Verordnung des SBFI vom 30. Oktober 2009 über die berufliche Grundbildung Formenpraktikerin/Formenpraktiker mit eidgenössischem Berufstattest (EBA)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/820/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-820-20100101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/820/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2009-820-20130101-de-xml.xml"
+format: "akn"
 ---
 
-Verordnung
-über die berufliche Grundbildung
-Formenpraktikerin/Formenpraktiker
-mit eidgenössischem Berufstattest (EBA)1
-
 412.101.221.24
 
-vom 30. Oktober 2009 (Stand am 1. Januar 2010)
+Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Formenpraktikerin/Formenpraktiker <br>mit eidgenössischem Berufstattest (EBA)
 
-Inkrafttreten: 1. Januar 2010
+vom 30. Oktober 2009 (Stand am 1. Januar 2013)
 
-AS 2009 6603
-1
-Diese Verordnung wird weder in der AS noch in der SR veröffentlicht.
-Sie kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen,
-3003 Bern, www.bundespublikationen.ch, bezogen werden. Der Text erscheint im
-Internet unter http://www.bbt.admin.ch/themen/grundbildung/00470/index.html?lang=de
+| 30906 | Formenpraktikerin EBA/Formenpraktiker EBA Aide-mouleuse AFP/Aide-mouleur AFP Aiuto costruttrice di modelli e stampi CFP/ Aiuto costruttore di modelli e stampi CFP |
+|---|---|
 
-1
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
 
-412.101.221.24
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG), auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007[^4] (ArGV 5),
 
-2
+verordnet:
 
-Berufsbildung
+# 1. Abschnitt: Gegenstand und Dauer
+
+###### Art. 1 Berufsbild
+
+Formenpraktikerinnen auf Stufe EBA/Formenpraktiker auf Stufe EBA beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+
+- a. Sie stellen Formen und Modelle für verschiedene Verfahren und Anwendungen her;
+- b. Sie konstruieren Formen und Modelle und fertigen sie manuell oder maschinell an. Dabei setzen sie ihre handwerklichen Fähigkeiten und Fertigkeiten gezielt und gemäss Vorgaben ein;
+- c. Sie erarbeiten funktionale Lösungen; dabei denken und handeln sie kundenorientiert und wirtschaftlich. Sie realisieren ihre Aufträge und Projekte systematisch;
+- d. Sie beachten bei ihrer Tätigkeit die Grundsätze der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes.
+
+###### Art. 2 Dauer und Beginn
+
+<sup>1</sup> Die berufliche Grundbildung dauert 2 Jahre.
+
+<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
+
+# 2. Abschnitt: Ziele und Anforderungen
+
+###### Art. 3 Kompetenzenprofil
+
+<sup>1</sup> Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form eines Kompetenzenprofils beschrieben.
+
+<sup>2</sup> Das Kompetenzenprofil gilt für alle Lernorte.
+
+<sup>3</sup>
+
+Das Kompetenzenprofil setzt sich aus den folgenden Kompetenzen zusammen:
+
+- a. Konstruktion von Werkstücken;
+- b. manuelle Fertigung von Werkstücken;
+- c. konventionelle maschinelle Fertigung von Werkstücken.
+
+# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+
+###### Art. 4
+
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+
+<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+
+<sup>3</sup>
+
+In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
+
+- a. Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie normalerweise wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
+- b. Bedienung und Unterhalt von Druckbehältern mit gesundheitsschädlichem, brand- oder explosionsgefährlichem Inhalt.
+
+<sup>4</sup> Voraussetzung ist eine den erhöhten Gefährdungen angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese müssen sich bei der Vermittlung der Kenntnisse und Fähigkeiten zur Arbeitssicherheit und zum Gesundheitsschutz niederschlagen.
+
+# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+
+###### Art. 5 Anteile der Lernorte
+
+<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+
+<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 720 Lektionen. Davon entfallen auf den Sportunterricht 80 Lektionen.
+
+<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 18 und höchstens 22 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
+
+###### Art. 6 Unterrichtssprache
+
+<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+
+<sup>2</sup> Die Kantone können andere Unterrichtssprachen zulassen.
+
+# 5. Abschnitt: Bildungsplan und Allgemeinbildung
+
+###### Art. 7 Bildungsplan
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt ist.
+
+<sup>2</sup>
+
+Der Bildungsplan führt die Kompetenzen nach Artikel 3 Absatz 3 wie folgt näher aus:
+
+- a. Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
+- b. Er bestimmt, welche Kompetenzen in bestimmten Situationen am Arbeitsplatz erwartet werden.
+- c. Er bestimmt das Kompetenzenprofil, welches für den Aufbau der Kompetenzen bestimmend ist.
+- d. Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+
+<sup>3</sup>
+
+Der Bildungsplan legt überdies fest:
+
+- a. die curriculare Gliederung der beruflichen Grundbildung;
+- b. die Aufteilung der Verantwortung für die Vermittlung der einzelnen Bildungsziele und den Aufbau der Kompetenzen auf die drei Lernorte;
+- c. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
+- d. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+
+<sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung mit Titel, Datum und Bezugsquelle.
+
+###### Art. 8 Allgemeinbildung
+
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+
+# 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
+
+###### Art. 9 Fachliche Mindestanforderungen an Berufsbildnerinnen und <br>Berufsbildner
+
+Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+
+- a. Formenbauerin EFZ/Formenbauer EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
+- b. gelernte technische Modellbauerin/gelernter technischer Modellbauer mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
+- c. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Formenbauerin EFZ/des Formenbauers EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
+- d. einschlägiger Abschluss der höheren Berufsbildung;
+- e. einschlägiger Abschluss einer Fachhochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet.
+
+###### Art. 10 Höchstzahl der Lernenden
+
+<sup>1</sup>
+
+In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+
+- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
+- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+
+<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
+
+<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+
+<sup>4</sup> Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis oder über ein eidgenössisches Berufsattest im Fachbereich der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
+
+<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+
+# 7. Abschnitt: Lern- und Leistungsdokumentation
+
+###### Art. 11 Im Betrieb
+
+<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+
+<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
+
+###### Art. 12 In der schulischen Bildung und in der schulisch organisierten Grundbildung
+
+Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+
+# 8. Abschnitt: Qualifikationsverfahren
+
+###### Art. 13 Zulassung
+
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erworben hat:
+
+- a. nach den Bestimmungen dieser Verordnung;
+- b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
+- c.
+  ausserhalb eines geregelten Bildungsganges und:
+  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+  - 2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der Formenpraktikerin EBA/des Formenpraktikers EBA erworben hat, und
+  - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Art. 15) gewachsen zu sein.
+
+###### Art. 14 Gegenstand der Qualifikationsverfahren
+
+In den Qualifikationsverfahren ist nachzuweisen, dass die Kompetenzen nach Artikel 3 Absatz 3 erworben worden sind.
+
+###### Art. 15 Umfang und Durchführung des Qualifikationsverfahrens <br>mit Abschlussprüfung
+
+<sup>1</sup>
+
+Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
+
+- a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 8–12 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+- b. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+
+<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
+
+###### Art. 16 Bestehen, Notenberechnung, Notengewichtung
+
+<sup>1</sup>
+
+Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+
+- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
+- b. die Gesamtnote 4 oder höher erreicht wird.
+
+<sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote.
+
+<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+
+<sup>4</sup>
+
+Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
+
+- a. Praktische Arbeit: 60 %;
+- b. Allgemeinbildung: 20 %;
+- c. Erfahrungsnote: 20 %.
+
+###### Art. 17 Wiederholungen
+
+<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
+
+<sup>2</sup> Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+
+###### Art. 18 Spezialfall
+
+<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+
+<sup>2</sup>
+
+Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
+
+- a. praktische Arbeit: 80 %;
+- b. Allgemeinbildung: 20 %.
+
+# 9. Abschnitt: Ausweise und Titel
+
+###### Art. 19
+
+<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Berufsattest EBA.
+
+<sup>2</sup> Das Berufsattest berechtigt, den gesetzlich geschützten Titel «Formenpraktikerin EBA/Formenpraktiker EBA» zu führen.
+
+<sup>3</sup>
+
+Ist das Berufsattest mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:
+
+- a. die Gesamtnote;
+- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 18 Absatz 1, die Erfahrungsnote.
+
+# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität
+
+###### Art. 20
+
+<sup>1</sup>
+
+Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zusammen aus:
+
+- a. 4–6 Vertreterinnen oder Vertretern der SWISS FORM;
+- b. 1 Vertreterin oder Vertreter der Fachlehrerschaft;
+- c. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+
+<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
+
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^7]. Sie konstituiert sich selbst.
+
+<sup>4</sup>
+
+Die Kommission hat folgende Aufgaben:
+
+- a. Sie passt den Bildungsplan nach Artikel 7 den wirtschaftlichen, technologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
+- b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die Kompetenzen nach Artikel 3, betreffen.
+
+# 11. Abschnitt: Schlussbestimmungen
+
+###### Art. 21 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2010 in Kraft.
+
+<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 13–19) treten am 1. Januar 2012 in Kraft.
+
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+[^2]: SR 412.10
+[^3]: SR 412.101
+[^4]: SR 822.115
+[^5]: SR 412.101.241
+[^6]: SR 412.101.241
+[^7]: SR 172.31
