@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.121"
 title: "Verordnung über das Zivilstandswesen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/122027/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/122034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22030"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 Ordonnance
 sur l'état civil (OCEC)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 19 de la loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS) [RSB 211.1] et
-l’ordonnance fédérale du 28 avril 2004 sur l’état civil (OEC) [RS 211.112.2],
+vu l'article 19 de la loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1] et
+l'ordonnance fédérale du 28 avril 2004 sur l'état civil (OEC) [RS 211.112.2],
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 1. Dispositions générales
@@ -108,7 +108,7 @@ circulaires et directives de l’Office fédéral de l’état civil et de l’O
 2 Les offices de l’état civil sont soumis à l’OPM (SECN). Les prescriptions et directives de celui-ci ont
 
 force obligatoire pour les offices de l’état civil.
-2. Procédure d’enregistrement
+2. Procédure d'enregistrement
 Art. 8
 Traduction et examen de l’authenticité de décisions et d’actes étrangers
 1 Les décisions et les actes étrangers rédigés dans une langue étrangère qui sont présentés afin qu’un
@@ -129,29 +129,30 @@ de surveillance.
 2 L’OPM (SECN) édicte les directives nécessaires à cet effet.
 
 Art. 10
-Compétences pour l’enregistrement
-1 Les jugements des tribunaux du canton de Berne ainsi que la reconnaissance d’enfant devant le juge
+Compétences pour l'enregistrement
+1 Les jugements des tribunaux du canton de Berne ainsi que la reconnaissance d'enfant devant le juge
 
-bernois sont enregistrés par l’office de l’état civil dont relève le siège du tribunal. Les jugements rendus par
-la Cour suprême et le Tribunal fédéral sont enregistrés par l’office de l’état civil dont relève le siège de la
+bernois sont enregistrés par l'office de l'état civil dont relève le siège du tribunal. Les jugements rendus par
+la Cour suprême et le Tribunal fédéral sont enregistrés par l'office de l'état civil dont relève le siège de la
 première instance.
-2 Les reconnaissances d’enfant par disposition de dernière volonté sont enregistrées par l’office de l’état
+2 Les reconnaissances d'enfant par disposition de dernière volonté sont enregistrées par l'office de l'état
 
-civil dont relève le lieu d’ouverture du testament.
-3 Les prescriptions relatives à l’état civil contenues dans les décisions, les décisions sur recours ou les
+civil dont relève le lieu d'ouverture du testament.
+3 Les prescriptions relatives à l'état civil contenues dans les décisions, les décisions sur recours ou les
 
-jugements prononcés par les autorités cantonales sont enregistrées par l’Office de l’état civil de
-l’arrondissement de Berne. Les décisions relatives aux affaires tutélaires prononcées par les préfectures
-sont enregistrées par l’office de l’état civil dont relève le lieu d’origine de la personne concernée.
-4 L’office de l’état civil dont relève le lieu d’origine de la personne concernée enregistre les décisions
+jugements prononcés par les autorités cantonales sont enregistrées par l'Office de l'état civil de
+l'arrondissement de Berne. Les décisions des autorités de protection de l'enfant et de l'adulte sont
+adressées pour être enregistrées à l'office de l'état civil du siège de l'autorité de protection de l'enfant et de
+l'adulte. [Teneur du 24. 10. 2012]
+4 L'office de l'état civil dont relève le lieu d'origine de la personne concernée enregistre les décisions
 
-administratives prononcées par la Confédération, les décisions et actes d’état civil étrangers faisant suite à
-une décision de l’autorité de surveillance bernoise ainsi que les naturalisations de citoyens et citoyennes
+administratives prononcées par la Confédération, les décisions et actes d'état civil étrangers faisant suite à
 
+une décision de l'autorité de surveillance bernoise ainsi que les naturalisations de citoyens et citoyennes
 du canton de Berne.
-5 L’enregistrement de toutes les décisions mentionnées aux alinéas 1 à 4, ou de certaines d’entre elles,
+5 L'enregistrement de toutes les décisions mentionnées aux alinéas 1 à 4, ou de certaines d'entre elles,
 
-peut être délégué à un office de l’état civil spécialisé.
+peut être délégué à un office de l'état civil spécialisé.
 3. Conservation des registres et pièces justificatives
 Art. 11
 Registres
@@ -161,15 +162,15 @@ Art. 12
 Pièces justificatives
 L’OPM (SECN) édicte des directives pour veiller à la conservation adéquate des pièces justificatives qui
 ont servi à l’enregistrement de données de l’état civil.
-4. Devoirs d’annoncer relatifs à un enfant trouvé
+4. Devoirs d'annoncer relatifs à un enfant trouvé
 Art. 13
 1 La personne qui trouve un enfant dont la filiation est inconnue doit en informer immédiatement la
 
 commune où ce dernier a été abandonné.
-2 Le président ou la présidente du Conseil communal ou l’autorité désignée à cet effet par la commune
+2 L'autorité de protection de l'enfant et de l'adulte compétente [Teneur du 24. 10. 2012] donne à l'enfant un
 
-donne à l’enfant un nom de famille et un ou plusieurs prénoms, et fait dans les trois jours la déclaration
-prescrite à l’office de l’état civil compétent.
+nom de famille et un ou plusieurs prénoms, et fait dans les trois jours la déclaration prescrite à l'office de
+l'état civil compétent.
 5. Communications officielles
 Art. 14
 Les tribunaux et les autorités administratives communiquent leurs décisions directement à l’office de l’état
@@ -202,8 +203,8 @@ Anciens registres de la commune d’origine
 1 Les événements de l’état civil concernant des personnes nées avant le 1er janvier 1929 mais non
 
 inscrites au registre des familles sont annoncés d’office à la commune d’origine pour la mise à jour du
-registre des bourgeois ou du rôle des bourgeois.
 
+registre des bourgeois ou du rôle des bourgeois.
 2 Si une commune remet le registre des bourgeois ou le rôle des bourgeois à l’office de l’état civil, ce
 
 registre est tenu à jour gratuitement pour la période qui précède le 1er janvier 1929; il fait définitivement
@@ -279,7 +280,6 @@ informatiques soient gardés en lieu sûr et protégés contre des accès illici
 2 Il veille à ce que les registres de l’état civil soient conservés définitivement, en tant que patrimoine
 
 culturel, conformément aux prescriptions fédérales et depuis leur création.
-
 9. Surveillance
 Art. 22
 Autorité de surveillance
@@ -325,15 +325,15 @@ le président: Käser
 le chancelier: Nuspliger
 Approuvée par le Département fédéral de justice et police le 19 octobre 2009
 Annexe
-Arrondissements de l’état civil et sièges des offices (art. 1)
+Arrondissements de l'état civil et sièges des offices (art. 1)
 No
 
-Nom de l’arrondissement
+Nom de l'arrondissement
 
 Etendue de
-l’arrondissement
+l'arrondissement
 
-Siège de l’office de l’état
+Siège de l'office de l'état
 civil
 
 1.
@@ -342,7 +342,7 @@ Jura bernois
 
 Toutes les communes
 politiques de
-l’arrondissement
+l'arrondissement
 administratif du Jura
 bernois
 
@@ -363,9 +363,9 @@ Emmental
 
 Toutes les communes
 politiques de
-l’arrondissement
+l'arrondissement
 administratif de
-l’Emmental
+l'Emmental
 
 Langnau
 
@@ -375,7 +375,7 @@ Haute-Argovie
 
 Toutes les communes
 politiques de
-l’arrondissement
+l'arrondissement
 administratif de HauteArgovie
 
 Langenthal
@@ -386,7 +386,7 @@ Berne-Mittelland [Teneur
 
 Toutes les communes
 politiques de
-l’arrondissement
+l'arrondissement
 administratif de BerneMittelland
 
 Berne
@@ -415,15 +415,17 @@ Oberland est
 
 Toutes les communes
 politiques de
-l’arrondissement
-administratif d’InterlakenOberhasli
+l'arrondissement
+administratif d'InterlakenOberhasli
 
 Interlaken
 
 Appendice
 3.6.2009 O
 ROB 09–68; en vigueur dès le 1. 1. 2010
-Modification
+Modifications
 14.10.2009 O
 ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
 en vigueur dès le 1. 1. 2010
+24.10.2012 O
+ROB 12–97 (art. 15); O sur la protection de l'enfant et de l'adulte (OPEA); en vigueur dès le 1. 1. 2013
