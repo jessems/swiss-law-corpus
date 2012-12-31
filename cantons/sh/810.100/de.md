@@ -3,18 +3,18 @@ jurisdiction: "SH"
 number: "810.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/70775/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/70776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14017"
 format: "pdf"
 ---
 
 810.100
 
-Gesundheitsgesetz
-vom 19. Oktober 1970
+Gesundheitsgesetz (GesG)
+vom 21. Mai 2012
 
-Der Grosse Rat des Kantons Schaffhausen
+Der Kantonsrat Schaffhausen
 beschliesst als Gesetz:
 
 I.
@@ -22,720 +22,841 @@ I.
 Allgemeine Bestimmungen
 
 Art. 1
-Das öffentliche Gesundheitswesen steht unter der Aufsicht des Re- Aufsicht
-gierungsrates.
+1 Dieses Gesetz regelt das öffentliche Gesundheitswesen sowie die
+Geltungsbereich
+Tätigkeit privater Leistungsanbieter im Gesundheitswesen auf dem und Zweck
+Gebiet des Kantons Schaffhausen in Ergänzung zur speziellen Gesetzgebung über die Spitäler sowie die Altersbetreuung und Pflege.
+2
+Es bezweckt, unter Berücksichtigung der Eigenverantwortung und
+der Wirtschaftlichkeit, sowie der Würde, der Integrität und der
+Gleichheit der Menschen die Förderung, den Schutz, die Erhaltung
+und die Wiederherstellung der Gesundheit der Bevölkerung.
+
 Art. 2
-Das Departement des Innern leitet und überwacht das Gesund- Vollzug
-heitswesen nach den eidgenössischen und kantonalen Bestimmungen. 1) Es trifft die notwendigen gesundheitspolizeilichen Massnahmen, soweit diese Aufgabe nicht ausdrücklich anderen Organen
-übertragen ist.
+Der Kanton nimmt alle nötigen öffentlichen Aufgaben im Bereich Zuständigkeit
+des Gesundheitswesens wahr, soweit nach eidgenössischem und des Kantons
+kantonalem Recht keine anderen Zuständigkeiten festgelegt sind.
 Art. 3
-Der Regierungsrat legt die Medizinalbezirke fest. Er wählt für je- Medizinalden Bezirk einen Bezirksarzt und einen Adjunkten. Diese Ärzte ü- bezirke,
-Bezirksärzte
-ben ihre Amtstätigkeit nebenamtlich aus.
-und Adjunkte
-2
-Die Bezirksärzte besorgen unter der Aufsicht des Departements
-des Innern 1) die amts- und gerichtsärztlichen Geschäfte in ihrem
-Medizinalbezirk und beraten die Gesundheitsbehörden der Gemeinden.
 1
+Der Regierungsrat übt die Aufsicht über das öffentliche Gesund- Zuständigkeit
+des Regieheitswesen aus.
+rungsrates
+2 Er bezeichnet das für das Gesundheitswesen zuständige Departement und die kantonalen Organe des Gesundheitswesens und
+legt deren Aufgaben fest.
+3 Er bezeichnet die Fachstellen, die von Bundesrechts wegen vorgeschrieben und zur Umsetzung der Bundesgesetzgebung notwendig sind.
 
-Art. 4
-Der Regierungsrat wählt einen Kantonsarzt und einen Adjunkten. Kantonsarzt
-Beide Ärzte üben ihre Amtstätigkeit nebenamtlich aus.
-2
-Der Kantonsarzt oder sein Stellvertreter können gleichzeitig Bezirksarzt sein.
-1
-
-Amtsblatt 1970, S. 1798; Rechtsbuch 1964, Nr. 113.
+Amtsblatt 2012, S. 1929
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2013
 
 1
 
 810.100
 
-Gesundheitsgesetz
-Der Kantonsarzt überwacht die öffentliche Gesundheitspflege und
-besorgt die amtsärztlichen Geschäfte des Kantons.
+Gesundheitsgesetz (GesG)
 
-3
-
-Kantonsapotheker
-
-Kantonstierarzt
-
-Aufgaben
+Zuständigkeit
 der Gemeinden
-Schutz vor
-Immissionen
+
+Die Gemeinden unterstützen den Kanton in geeigneter Weise bei
+der Erfüllung der Aufgaben im Gesundheitswesen.
+2 Das Bestattungs- und Friedhofwesen ist Sache der Gemeinden.
+Diese sorgen insbesondere für die Leichenschau und die Bestattung.
+
+Art. 4
+1
 
 Art. 5
-Der Regierungsrat wählt einen Kantonsapotheker, der seine
-Amtstätigkeit nebenamtlich ausübt.
-2
-Der Kantonsapotheker kontrolliert die öffentlichen Apotheken, die
-Privatapotheken der Ärzte und Tierärzte sowie die Drogerien. Er
-berät das Departement des Innern 1) in allen Fragen der Heilmittelkunde und der Heilmittelversorgung.
-1
+Ethikkommission
 
-Art. 6
-Der Regierungsrat wählt einen Kantonstierarzt, der seine Amtstätigkeit nebenamtlich ausübt.
-2
-Der Kantonstierarzt überwacht das Veterinärwesen und den Verkehr mit Fleisch und Fleischwaren. Er berät das Departement des
-Innern 1) in allen Fragen der Tierseuchenpolizei.
-1
-
-Art. 7
-1
-Die Gemeinden treffen die gesundheitspolizeilichen Massnahmen
-im Rahmen ihrer Obliegenheiten und vollziehen die Anordnungen
-des Regierungsrates und des Departements des Innern. 1) Insbesondere sorgen sie für einwandfreies Trinkwasser, für die Strassenhygiene sowie die Abfall- und Abwasserbeseitigung. Sie verfügen die notwendigen Massnahmen, um störende oder gesundheitsschädliche Einflüsse zu beseitigen, und überwachen die Wohnungshygiene.
-2
-Erweisen sich einheitliche Massnahmen als notwendig, so kann
-der Regierungsrat sie verfügen.
-3
-Die Gemeinden wählen eine Gesundheitskommission zur Überwachung des öffentlichen Gesundheitswesens und legen ihre Aufgaben fest.
+1 Der Kanton bestellt für ethische Fragen eine Ethikkommission,
+wobei er diese Aufgaben auch delegieren kann.
+2 Entscheide ausserkantonaler Ethikkommissionen können anerkannt werden.
 
 II.
 
-Bewilligung zur
-Berufsausübun
-g
+Gesundheitsberufe
+
+Art. 6
+Bewilligungspflicht
 
 2
 
-Medizinische und pharmazeutische Berufe
-und Hilfsberufe
+1 Eine Bewilligung des zuständigen Departements benötigt, wer
+fachlich eigenverantwortlich und berufsmässig oder im Einzelfall
+gegen Entgelt
+a) Krankheiten, Verletzungen, sonstige gesundheitliche Beeinträchtigungen oder Schwangerschaften nach den Erkenntnissen der anerkannten Wissenschaften oder im Rahmen wissenschaftlicher Forschung feststellt oder behandelt,
+b) sich in einem Beruf betätigt, den die Krankenversicherungsgesetzgebung zur Gruppe der Leistungserbringer zählt,
+c) Verrichtungen zur Veränderung der Empfängnis- und Zeugungsfähigkeit vornimmt,
+d) an Kranken, Verletzten, gesundheitlich anderweitig Beeinträchtigten oder Schwangeren oder im Rahmen der Gesundheitsförderung und Prävention instrumentale Eingriffe in den Körperöffnungen oder körperverletzend unter der Haut oder Manipulationen an der Wirbelsäule vornimmt,
+e) Heilmittel abgibt, deren Abgabe nach Bundesrecht bewilligungspflichtig ist,
+f) eine Tätigkeit ausübt, welche unter einem eidgenössisch anerkannten Diplom der Komplementär- und Alternativmedizin geregelt ist,
+g) eine nichtärztliche psychotherapeutische Tätigkeit ausübt.
+2 Der Regierungsrat kann Personen, die als Angestellte von Medi1)
+zinalpersonen im Sinne des Medizinalberufegesetzes oder in einer Institution des Gesundheitswesens gemäss Art. 19 dieses Ge-
+
+Schaffhauser Rechtsbuch 1997
+
+Gesundheitsgesetz (GesG)
+
+810.100
+
+setzes tätig sind, von der Bewilligungspflicht ausnehmen, wenn eine angemessene Überwachung der Tätigkeit durch eine vorgesetzte Person mit entsprechender Berufszulassung gesichert ist.
+3 Für ungefährliche Eingriffsarten kann der Regierungsrat die Bewilligungspflicht nach lit. d aufheben.
+Art. 7
+1 Das zuständige Departement erteilt die Bewilligung, wenn die geErteilung der
+Bewilligung
+suchstellende Person
+a) die von der Gesetzgebung verlangten fachlichen Anforderungen erfüllt,
+b) handlungsfähig und vertrauenswürdig ist,
+c) physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet und
+d) die erforderlichen Räumlichkeiten und die nötige Infrastruktur
+vorhanden sind.
+2 Bewilligungen können mit Auflagen und Einschränkungen verbunden werden.
+3 Bewilligungen werden befristet erteilt.
 
 Art. 8
-1
-Die Ausübung der Heilkunde bedarf der Bewilligung des Departements des Innern. 1)
+1 Die Bewilligung wird entzogen,
+Entzug der Bea) wenn die Voraussetzungen für deren Erteilung weggefallen willigung
+sind,
+b) wenn nachträglich Tatsachen bekannt werden, aufgrund derer
+die Bewilligung hätte verweigert werden müssen,
+c) wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber
+wiederholt oder schwerwiegend gegen Vorschriften dieses Gesetzes oder der darauf gestützten Ausführungsbestimmungen
+verstossen hat, insbesondere Berufspflichten verletzt hat.
 2
-Keiner besonderen Bewilligung bedürfen:
-
-Schaffhauser Rechtsbuch 1997
-
-810.100
-
-Gesundheitsgesetz
-a) Ärzte und Tierärzte, die in besonderen Einzelfällen vom behandelnden Arzt oder Tierarzt zugezogen werden;
-b) Medizinalpersonen, die im Grenzgebiet benachbarter Kantone
-niedergelassen und zur Berufstätigkeit zugelassen sind;
-c) Medizinalpersonen, die im Grenzgebiet gemäss zwischenstaatlicher Übereinkunft berufstätig sein dürfen.
-3
-Es ist allen unter lit. a bis c genannten Personen verboten, auf
-dem Gebiet des Kantons Schaffhausen Sprechstunden abzuhalten.
-
+Der Entzug kann für die ganze oder einen Teil der Berufstätigkeit
+und auf bestimmte oder unbestimmte Zeit verfügt werden.
 Art. 9
-Die Bewilligung, den Beruf als Arzt, Zahnarzt, Apotheker oder FähigkeitsTierarzt auszuüben, wird den Inhabern des entsprechenden eidge- ausweis
-nössischen Fähigkeitsausweises erteilt.
-2
-Das Departement des Innern 1) kann die Bewilligung auch Inhabern eines gleichwertigen ausländischen Fähigkeitsausweises erteilen, wenn die genügende Versorgung der Bevölkerung durch
-eidgenössisch diplomierte Medizinalpersonen nicht gewährleistet
-ist. Die Bewilligung kann mit Bedingungen verbunden werden.
-3
-Chiropraktoren erhalten die Bewilligung aufgrund eines Fähigkeitsausweises, der vom Departement des Innern 1) anerkannt sein
-muss.
-1
-
-Art. 10
-1
-Die Bewilligung, in einem medizinischen Hilfsberuf selbständig tä- Bewilligungsfür
-tig zu sein, wird den Inhabern eines Fähigkeitsausweises erteilt, der pflicht
-medizinische
-vom Gesundheitsamt 1) anerkannt sein muss.
-Hilfsberufe
-2
-Das Gesundheitsamt 1) kann die Bewilligung ausserdem vom
-Nachweis über praktische Tätigkeit, über Ergänzungskurse oder
-von zusätzlichen Prüfungen abhängig machen. Das Prüfungsorgan
-wird gegebenenfalls vom Regierungsrat bestimmt.
-Art. 11
-1
-Assistenten und Stellvertreter von in Heilberufen selbständig täti- Assistenten und
-gen Personen bedürfen der Bewilligung des Gesundheitsamtes. 1) Stellvertreter
-Sie haben die Voraussetzungen gemäss Art. 10 zu erfüllen.
-2
-Assistenten und übriges Fachpersonal an den medizinischen Anstalten brauchen diese Bewilligung nicht.
-3
-Das Gesundheitsamt 1) kann Stellvertreter auch ohne Abschlussdiplom zulassen.
-
+Die Bewilligung erlischt:
+Erlöschen der
+a) wenn die Praxis nicht innert einer bestimmten Zeit nach der Bewilligung
+Bewilligungserteilung eröffnet wird,
+b) wenn die bewilligte Tätigkeit während einer bestimmten Zeit
+nicht ausgeübt wird,
+c) mit dem Tod der Bewilligungsinhaberin oder des Bewilligungsinhabers,
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2013
 
 3
 
 810.100
 
-Entzug der
+Gesundheitsgesetz (GesG)
+
+d) mit der Aufgabe der Berufstätigkeit oder der Aufgabe der Leitungsfunktion in einer Organisation,
+e) mit der schriftlichen Verzichtserklärung gegenüber dem zuständigen Departement,
+f) mit dem Ablauf einer Befristung,
+g) wenn eine Bewilligung in einem anderen Kanton wegen wiederholter oder schwerwiegender Verstösse gegen die Berufspflichten widerrufen worden ist.
+Art. 10
+Eingeschränkte
 Bewilligung
 
-Beistandspflicht
+Personen, die mehrere Jahre in einem bewilligungspflichtigen Gesundheitsberuf eigenverantwortlich tätig waren, können nach Aufgabe der Berufstätigkeit eine eingeschränkte Berufsausübungsbewilligung beantragen. Diese berechtigt insbesondere zu folgenden
+Tätigkeiten im angestammten Bereich:
+a) Stellvertretung
+b) unentgeltliche Behandlung von Angehörigen und nahestehenden Personen.
 
-Meldepflicht
-
-Ankündigung
-
+Persönliche Berufsausübung /
 Stellvertretung
-von Amtsärzten
 
-Privatapotheken
+Die Bewilligungsinhaberin oder der Bewilligungsinhaber hat die
+bewilligte Tätigkeit persönlich auszuüben.
+2 Ist die Bewilligungsinhaberin oder der Bewilligungsinhaber vorübergehend an der persönlichen Berufsausübung verhindert, kann
+das zuständige Departement eine Vertretung mit ausreichender
+Ausbildung bewilligen.
+
+Art. 11
+1
+
+Art. 12
+Tätigkeit unter
+Aufsicht im
+Rahmen der
+Aus-, Weiterund Fortbildung
 
 4
 
-Gesundheitsgesetz
-Art. 12
-Die Sanitätsdirektion 2) kann die Bewilligung, einen Heilberuf auszuüben, verweigern oder entziehen, wenn die Voraussetzungen für
-eine ordentliche Berufstätigkeit nicht oder nicht mehr vorhanden
-sind oder wenn schwerwiegende Verstösse gegen die Berufspflichten vorliegen.
-Art. 13
-Ärzte, Zahnärzte, Apotheker und Tierärzte sind im Rahmen ihres
-Berufes verpflichtet, in dringenden Fällen Hilfe zu leisten. Sie organisieren den Notfalldienst.
-Art. 14
-Die Ärzte haben aussergewöhnliche Todesfälle sofort dem zuständigen Bezirksarzt anzuzeigen.
-2
-Sie haben ansteckende Krankheiten und ausserordentliche Vorkommnisse auf dem Gebiet des Gesundheitswesens dem Kantonsarzt zu melden.
 1
-
-Art. 15
-Personen, die einen Heilberuf ausüben, haben in ihren Ankündigungen zurückhaltend zu sein und jede Aufdringlichkeit zu unterlassen.
-Art. 16
-Das Departement des Innern 1) kann jeden Arzt verpflichten, eine
-amtliche Funktion zu übernehmen.
-Art. 17
-Die Ärzte in Gemeinden mit weniger als zwei öffentlichen Apotheken sind berechtigt, eine den Vorschriften entsprechende Privatapotheke zu führen, unter Anzeige an das Departement des Innern. 1)
+Die befristete Tätigkeit von Personen in Leistungsbereichen gemäss Art. 6 dieses Gesetzes zum Zwecke der Aus-, Weiter- und
+Fortbildung und zum Sammeln von Praxiserfahrung ist im Rahmen
+eines Anstellungsverhältnisses zulässig, wenn eine angemessene
+Beaufsichtigung durch eine Person mit einer entsprechenden Berufszulassung gewährleistet und die nötige Infrastruktur vorhanden
+ist.
 2
-In Gemeinden mit wenigstens zwei öffentlichen Apotheken ist für
-die Führung einer Privatapotheke die Bewilligung des Departements des Innern erforderlich. Sie wird erteilt aufgrund einer verbindlichen Empfehlung der paritätischen Kommission der im Kanton tätigen Ärzte und Apotheker. 1) Das Departement 1) kann Weisungen für die Bestellung dieser Kommission erlassen. Die Kommission entscheidet, ob die Bewilligung für die ärztliche Betreuung
-der Bevölkerung notwendig ist.
-1
+Anstellungen im Sinne von Abs. 1 bedürfen in der Regel keiner
+Bewilligung. Der Regierungsrat kann abweichende Bestimmungen
+erlassen und insbesondere Meldepflichten festlegen.
 
 Schaffhauser Rechtsbuch 1997
+
+Gesundheitsgesetz (GesG)
 
 810.100
 
-Gesundheitsgesetz
-
-Art. 18
-Tierärzte sind berechtigt, eine Privatapotheke für tierärztliche Heil- Tierärztliche
-Privatapotheke
-mittel zu führen.
-Art. 19
-Die Apotheker führen die von Ärzten, Zahnärzten und Tierärzten Apotheker
-verordneten Rezepte aus. Sie sind berechtigt, im Rahmen der Landespharmakopöe sowie der einschlägigen eidgenössischen und
-kantonalen Bestimmungen Heilmittel, pharmazeutische Spezialitäten und Gifte herzustellen, zu lagern und zu verkaufen.
-Art. 20
-Filialapotheken müssen von einem Apotheker geleitet werden.
-
-Filialen
-
-Art. 21
-Apotheker sind zur gleichzeitigen Führung einer Drogerie berech- Führung einer
-Drogerie
-tigt, sofern diese räumlich mit der Apotheke verbunden ist.
-Art. 22
+Art. 13
 1
-Chiropraktoren sind berechtigt, die Handgriffe und besonderen Chiropraktoren
-Anwendungen auszuführen, die der Behandlung von schmerzhaften Zuständen und Funktionsstörungen der Wirbelsäule und des
-Beckens sowie deren Auswirkungen dienen, sofern ihr Zusammenhang mit dem Grundleiden am Stützorgan wissenschaftlich vertretbar ist.
-2
-Es ist ihnen gestattet, die zur Diagnose notwendigen Untersuchungen vorzunehmen.
-Art. 23
+Personen, die in einem bewilligungspflichtigen Bereich tätig sind, Berufspflichten
+halten sich an folgende Berufspflichten:
+a) Sie üben ihren Beruf sorgfältig und gewissenhaft aus und halten sich an die Kompetenzen, die sie im Rahmen ihrer Aus-,
+Weiter- und Fortbildung erworben haben.
+b) Sie vertiefen, erweitern und verbessern ihre beruflichen Kenntnisse, Fähigkeiten und Fertigkeiten durch regelmässige Fortbildung.
+c) Sie wahren die Rechte der Patientinnen und Patienten.
+d) Sie machen nur Werbung, die objektiv und weder irreführend
+noch aufdringlich ist.
+e) Sie wahren bei der Zusammenarbeit mit Angehörigen anderer
+Gesundheitsberufe die Interessen der Patientinnen und Patienten und handeln unabhängig von eigenen finanziellen Vorteilen.
+f) Sie wahren das Berufsgeheimnis nach Massgabe der einschlägigen Vorschriften.
+g) Sie leisten in dringenden Fällen Beistand und wirken nach
+Massgabe von Art. 24 dieses Gesetzes beim Notfalldienst mit.
+h) Sie schliessen eine Berufshaftpflichtversicherung nach Massgabe der Art und des Umfanges der mit ihrer Tätigkeit verbundenen Risiken ab oder erbringen eine andere gleichwertige Sicherheit.
+2 Vorbehalten sind weitere, nach der Bundesgesetzgebung auferlegte Berufspflichten.
+
+Art. 14
+Bewilligungsinhaberinnen und Bewilligungsinhaber haben über Aufzeichnungen
+die Berufsausübung Aufzeichnungen zu machen.
+2 Die Aufzeichnungen geben insbesondere Auskunft über Untersuchungen, Diagnose, Therapie, Pflege und Behandlungsmassnahmen.
+3 Der Regierungsrat legt fest, wie lange die Aufzeichnungen aufbewahrt werden müssen.
 1
-Als medizinische Hilfspersonen gelten: Drogisten, Fusspflegerin- Medizinische
-nen, Gemeindepflegerinnen, Hebammen, Krankenschwestern und Hilfsberufe
-Krankenpfleger, Leiter medizinischer Laboratorien, Physiotherapeuten, Zahntechniker und alle Personen, die sich auf einem weitern
-Teilgebiet der Heilkunde betätigen.
-2
-Diesen medizinischen Hilfspersonen ist jede Betätigung an Patienten, welche über den Rahmen ihrer Berufsbewilligung hinausgeht, untersagt.
+
+Art. 15
+Personen, die einen Gesundheitsberuf ausüben, und ihre Hilfs- Berufspersonen sind über alles, was ihnen infolge ihres Berufes anver- geheimnis
+traut worden ist oder das sie in dessen Ausübung wahrgenommen
+haben, zur Verschwiegenheit verpflichtet.
+1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2013
 
 5
 
 810.100
 
-Gesundheitsgesetz
+Gesundheitsgesetz (GesG)
 
-Zahntechniker
+2 Personen, die zur Verschwiegenheit verpflichtet sind, sind von der
+Schweigepflicht befreit:
+a) mit Einwilligung der oder des Berechtigten,
+b) mit schriftlicher Bewilligung des zuständigen Departements,
+c) in Bezug auf Wahrnehmungen, die auf ein verübtes oder drohendes Verbrechen oder Vergehen gegen die öffentliche Gesundheit, gegen Leib und Leben oder gegen die sexuelle Integrität schliessen lassen, gegenüber den Strafverfolgungsbehörden,
+d) soweit sie aufgrund einer gesetzlichen Bestimmung zu einer
+Anzeige oder Meldung verpflichtet sind;
+e) in Bezug auf Angaben, die der Durchsetzung von Forderungen
+aus dem Behandlungsverhältnis dienen, gegenüber einer zur
+Eintreibung der Forderungen beauftragten Stelle und gegenüber den gesetzlich vorgesehenen Instanzen.
 
-Art. 24
-Zahntechniker sind zu den technischen Laboratoriumsarbeiten befugt. Jede selbständige Betätigung an Patienten ist ihnen untersagt.
+Art. 16
+Anzeigepflicht
 
-Hebammen
+1 Personen, die in einem bewilligungspflichtigen Bereich tätig sind,
+haben aussergewöhnliche Vorkommnisse in ihrem Bereich im Gesundheitswesen umgehend dem zuständigen Departement zu melden.
+2
+Die Meldung aussergewöhnlicher Todesfälle wird auf dem Verordnungsweg geregelt.
+3
+Vorbehalten bleiben weitere Anzeigen oder Meldungen aufgrund
+der Spezialgesetzgebung.
 
-Art. 25
-Hebammen sind befugt, normale Geburten zu leiten. Sie stehen unter der Aufsicht des Bezirksarztes.
-
-Drogisten
-
-Art. 26
-Drogisten sind berechtigt, Chemikalien, Gifte und einfache Heilmittel herzustellen sowie Chemikalien, Gifte und Heilmittel zu lagern
-und zu verkaufen.
-Art. 27
-Drogerien und Filialdrogerien müssen von einem Drogisten geleitet
-werden, der im Besitz eines Fähigkeitsausweises gemäss Art. 10
-ist.
-
-III.
-
-Medizinische Anstalten und Schulen
-
-Art. 28 15)
-Art. 29 15)
-Art. 30 17)
+Art. 17
+Verbot der Heiltätigkeit
 
 6
 
+Entsteht im Bereich von bewilligungsfreien Heiltätigkeiten eine
+allgemeine Gesundheitsgefährdung, kann das zuständige Departement den tätigen Personen verbieten, diese Heiltätigkeiten auszuüben oder weiterhin im Gesundheitswesen tätig zu sein.
+2 Verbote betreffend Heiltätigkeit können auch gegenüber Personen ausgesprochen werden, die nach diesem Gesetz oder den
+darauf gestützten Ausführungsvorschriften von der Bewilligungspflicht befreit sind.
+3 Verbote betreffend Heiltätigkeit können veröffentlicht werden.
+4 Strafuntersuchungsbehörden, Verwaltungsbehörden und Gerichte
+haben Wahrnehmungen, die für ein Tätigkeitsverbot erheblich sein
+können, dem zuständigen Departement mitzuteilen.
+1
+
 Schaffhauser Rechtsbuch 1997
+
+Gesundheitsgesetz (GesG)
 
 810.100
 
-Gesundheitsgesetz
+Art. 18
+Der Regierungsrat kann durch Verordnung festlegen, dass die Be- Einschränkung
+handlung bestimmter Krankheiten, insbesondere Infektionskrank- der Heiltätigkeit
+heiten, bestimmten Berufsgruppen vorbehalten bleibt.
 
-IIIa. Rechtsstellung der Patienten in Institutionen
-des Gesundheitswesens mit öffentlicher
-Trägerschaft
-Art. 30a 7)
+III. Institutionen des Gesundheitswesens
+Art. 19
+Der Betrieb von Institutionen des Gesundheitswesens, welche Bewilligungsbewilligungspflichtige Leistungen gemäss Art. 6 dieses Gesetzes pflicht
+erbringen, bedarf einer Bewilligung des zuständigen Departements.
+2 Als Institutionen gelten juristische Personen sowie Personengesellschaften und Einzelfirmen, bei denen die bewilligungspflichtigen
+Leistungen mehrheitlich durch angestelltes Personal erbracht werden.
 1
-Die Bestimmungen dieses Titels gelten in den Institutionen des Geltungsbereic
-und
-Gesundheitswesens mit öffentlicher Trägerschaft. Für die kommu- hBehandlungsnalen Alters- und Pflegeheime und für die spitalexterne Kranken- grundsätze
-pflege gelten sie nur, soweit kein Privatrecht anwendbar ist. Bei öffentlich subventionierten privaten Institutionen und Dienstleistungen
-des Gesundheitswesens kann der jeweilige Subventionsgeber die
-Bestimmungen über die Patientenrechte anwendbar erklären.
+
+Art. 20
+1 Die Bewilligung wird erteilt, wenn
+Erteilung und
+a) der Tätigkeitsbereich in örtlicher, zeitlicher, sachlicher und per- Entzug der Bewilligung
+soneller Hinsicht festgelegt ist,
+b) zweckentsprechende Räumlichkeiten und Einrichtungen vorhanden sind,
+c) das erforderliche Fachpersonal verfügbar ist,
+d) eine einwandfreie Betriebsführung mit geklärten Verantwortlichkeiten für alle relevanten Leistungsbereiche gewährleistet ist,
+e) das mit der Geschäftsführung betraute Personal über die nötigen fachlichen und persönlichen Qualifikationen verfügt und
+f) die für die Tätigkeiten im Sinne von Art. 6 dieses Gesetzes verantwortlichen Personen über eine Berufsausübungsbewilligung
+im Sinne von Art. 7 dieses Gesetzes verfügen.
 2
-Behandlungen im Sinne dieses Gesetzes sind die ambulant oder
-stationär durchgeführten ärztlichen, ärztlich angeordneten, diagnostischen, therapeutischen und pflegerischen Eingriffe und Massnahmen.
-3
-Jede zu behandelnde Person hat unabhängig von ihrer wirtschaftlichen und sozialen Lage in den erwähnten Institutionen im
-Rahmen des dort verfügbaren Behandlungsangebots und der betrieblichen Möglichkeiten Anspruch
-a) auf jene Behandlung, die aufgrund ihres Gesundheitszustandes
-nach den anerkannten medizinischen Grundsätzen angezeigt,
-verhältnismässig und ethisch vertretbar ist,
-b) auf angemessene, die Menschenwürde und das Selbstbestimmungsrecht achtende Information, Beratung, Betreuung und
-Fürsorge,
-c) auf Rücksichtnahme und Schutz der Persönlichkeit.
-4
-Kann eine medizinisch indizierte Leistung mit dem verfügbaren
-Behandlungsangebot nicht erbracht werden, ist die zu behandelnde
-Person in eine geeignete Behandlungsinstitution zu verlegen.
-Art. 30b 7)
-1
-Der Patient ist in geeigneter und verständlicher Weise über die Vorausfür
-Diagnose und die geplanten Behandlungen mit den jeweiligen Vor- setzungen
-Behandlungen;
-und Nachteilen, den normalerweise damit verbundenen Risiken und 1. Information
-Folgen, über mögliche Alternativen und über das Ergebnis der
-durchgeführten Behandlungen zu informieren. Die Information darf
-nur in Notfällen unterbleiben und ist baldmöglichst nachzuholen.
-Der Patient hat im Rahmen seiner Möglichkeiten den behandelnden Personen die für die Diagnose und Behandlung notwendigen
-und nützlichen Auskünfte zu erteilen.
+Für den Entzug und das Erlöschen der Bewilligung gelten die Bestimmungen über die Gesundheitsberufe sinngemäss.
+3 Für Spitäler und Heime gelten die Bestimmungen des Spitalge2)
+3)
+setzes bzw. des Altersbetreuungs- und Pflegegesetzes .
 
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2013
 
 7
 
 810.100
 
-Gesundheitsgesetz
-2
-Die Information kann ausnahmsweise eingeschränkt werden,
-wenn vorauszusehen ist, dass sie den Patienten übermässig belastet oder den Krankheitsverlauf ungünstig beeinflusst. Wird dagegen ausdrücklich auf einer umfassenden Information bestanden, ist
-diese zu erteilen.
-3
-Die Information darf ganz unterbleiben, wenn der Patient sich
-schriftlich dagegen ausspricht.
+Gesundheitsgesetz (GesG)
 
-2. Zustimmung
+IV. Heilmittel
+Art. 21
+Umgang mit
+Heilmitteln
 
-Krankengeschichte und
-Einsichtsrecht
+1
+Der Umgang mit Heilmitteln richtet sich nach der eidgenössischen
+Heilmittelgesetzgebung.
+2 Der Regierungsrat kann Bestimmungen erlassen über die Berechtigung zur Herstellung, Abgabe und Anwendung von Heilmitteln in
+der Komplementär- und Alternativmedizin.
+
+Art. 22
+Direkte Abgabe
+von Heilmitteln
+
+Medizinalpersonen im Sinne des Medizinalberufegesetzes sind
+berechtigt, mit Bewilligung des zuständigen Departements Heilmittel abzugeben.
+2 Das zuständige Departement erteilt die Bewilligung, wenn die
+fachgerechte Lagerung, Überwachung und Abgabe der Heilmittel
+gewährleistet ist.
+3 Nicht unter die Bewilligungspflicht fallen die unmittelbare Anwendung von Heilmitteln sowie die Abgabe in Notfällen und bei Hausbesuchen.
+4 Die direkte Abgabe von Heilmitteln ist lediglich für den eigenen
+Praxisbedarf gestattet. Der Handverkauf sowie die Belieferung von
+Dritten zum Zwecke des Wiederverkaufs sind verboten.
+5
+Den Patientinnen und Patienten ist auf deren Wunsch ein Rezept
+auszustellen, das den Bezug der Heilmittel in einer Apotheke ermöglicht. Sie sind darüber in geeigneter Weise zu informieren.
+1
+
+V. Versorgungssicherung
+Art. 23
+Grundsatz
 
 8
 
-Art. 30c 7)
 1
-Behandlungen an urteilsfähigen Patienten dürfen nur mit deren
-Zustimmung vorgenommen werden.
-2
-Behandlungen an nicht urteilsfähigen Unmündigen oder Entmündigten dürfen nur mit Zustimmung der gesetzlichen Vertretung vorgenommen werden. Verweigert diese die Zustimmung, können sich
-die behandelnden Personen an die Vormundschaftsbehörde wenden.
+Die ambulante Gesundheitsversorgung der Bevölkerung wird prioritär durch private Leistungsanbieter sichergestellt. Öffentliche Leistungsanbieter nehmen im Rahmen ihrer Leistungsaufträge und gesetzlichen Rahmenvorgaben ergänzende Funktionen wahr.
+2 Die Spitalversorgung, die stationäre Heimpflege sowie die ambulante Pflege zu Hause (Spitex) erfolgen nach den Grundsätzen des
+Spitalgesetzes bzw. des Altersbetreuungs- und Pflegegesetzes.
 3
-Nicht urteilsfähige mündige Patienten sind nach pflichtgemässem
-Ermessen zu behandeln, wobei die objektiven Umstände und der
-mutmassliche Wille des Patienten zu berücksichtigen sind. Sofern
-es zur Ermittlung des mutmasslichen Willens dienlich erscheint,
-werden hierzu die nächsten Angehörigen angehört.
-4
-In Notfällen wird die Zustimmung des Patienten vermutet, wenn
-die Behandlung dringlich und unerlässlich ist, um eine unmittelbare
-Gefährdung des Lebens oder der Gesundheit des Patienten oder
-Dritter abzuwenden.
-5
-Vorbehalten bleiben Behandlungen ohne Zustimmung gestützt auf
-eine entsprechende Rechtsgrundlage.
-Art. 30d 7)
-1
-Über den Patienten wird eine Krankengeschichte geführt. Diese
-muss Auskunft über die Patienteninformation und sämtliche Behandlungen geben.
-2
-Dem Patienten ist auf Wunsch Einsicht in seine Krankengeschichte zu gewähren. Das Einsichtsrecht kann ausnahmsweise eingeschränkt oder verweigert werden, wenn besonders schützenswerte
-Interessen Dritter dies erfordern.
-3
-Drittpersonen darf nur mit Zustimmung des Patienten Einsicht in
-die Krankengeschichte oder Auskunft über seinen Gesundheitszustand gewährt werden. Diese Zustimmung wird beim Ehegatten,
-beim eingetragenen Partner oder Lebenspartner und in Notfällen
-auch bei den nächsten Angehörigen vermutet, wenn sich der Pati-
+In Bereichen, in denen eine bedarfsgerechte Versorgung der Bevölkerung anderweitig nicht gewährleistet ist, können der Kanton
+und die Gemeinden den Aufbau und Betrieb von ambulanten Einrichtungen mit finanziellen Beiträgen und anderen geeigneten Mitteln unterstützen.
 
 Schaffhauser Rechtsbuch 1997
+
+Gesundheitsgesetz (GesG)
 
 810.100
 
-Gesundheitsgesetz
-ent nicht anderweitig geäussert hat oder sich aus den Umständen
-etwas anderes ergibt. 16)
-4
-Einzelheiten, namentlich über den Inhalt, die Aufbewahrung und
-Herausgabe der Krankengeschichte und die Ausübung des Einsichtsrechts regelt der Regierungsrat durch Verordnung.
+Art. 24
+1
+Für Apothekerinnen und Apotheker, Ärztinnen und Ärzte, Tierärz- Notfalldienst
+tinnen und Tierärzte und Zahnärztinnen und Zahnärzte besteht eine Pflicht zur Leistung von Notfalldienst.
+2
+Der Regierungsrat regelt die Mindestanforderungen des Notfalldienstes. Er kann die Standesorganisationen der betroffenen Berufsgruppen mit der Organisation und Koordination des Notfalldienstes betrauen.
+3 Der Kanton kann Beiträge an die Infrastruktur-Kosten und Vorhalteleistungen sowie an die übrigen nicht anderweitig finanzierbaren
+Kosten des Notfalldienstes leisten.
+4 Wer keinen Notfalldienst leistet, kann zur Zahlung einer Ersatzabgabe herangezogen werden. Die Abgabe beträgt höchstens 5 %
+des aus der bewilligungspflichtigen Tätigkeit erzielten Einkommens.
+Sie wird für Beiträge an Vorhalteleistungen gemäss Abs. 3 verwendet.
 
-Art. 30e 7)
+Art. 25
+Der Kanton stellt durch Leistungsauftrag an die Spitäler Schaffhau- Rettungsdienst
+sen oder an Dritte einen bedarfsgerechten sanitätsdienstlichen Rettungsdienst sicher.
+Art. 26
 1
-Behandlungen gegen den Willen von Patienten sind ausnahms- Freiheitsbeweise zulässig, sofern diese behördlich in eine Behandlungseinrich- schränkende
-Massnahmen;
-tung, insbesondere nach den Bestimmungen des Zivilgesetzbu- 1. Zwangsbe1)
-ches über die fürsorgerische Freiheitsentziehung oder des Straf- handlung
-gesetzbuches 2) über Massnahmen, eingewiesen worden sind, die
-Behandlung im überwiegenden Interesse des Patienten oder Dritter
-liegt und verhältnismässig ist.
-2
-Ein überwiegendes Interesse des Patienten oder Dritter liegt vor,
-wenn die Behandlung notwendig ist, um eine unmittelbare Gefährdung des Lebens oder der Gesundheit des Patienten oder Dritter
-abzuwenden oder um eine andere schwerwiegende Störung des
-Zusammenlebens zu beseitigen.
-3
-Die Verhältnismässigkeit ist gegeben, wenn die Behandlung mit
-dem Einweisungsgrund sachlich zusammenhängt und zur Erreichung des Behandlungsziels geeignet, erforderlich und zumutbar
-ist.
-4
-Verweigert ein Patient auch im weiteren Verlauf des Aufenthaltes
-jegliche Behandlung, ist die einweisende Behörde zu informieren.
-Diese überprüft den Einweisungsentscheid.
-5
-Sind die Voraussetzungen für die Einweisung und die Zurückhaltung des Patienten nicht mehr erfüllt, ist unter den Voraussetzungen der Absätze 2 und 3 eine ambulante Behandlung gegen den
-Willen des Patienten als Nachmassnahme zulässig.
-Art. 30f 7)
+Der Kanton stellt selbst oder durch Leistungsauftrag an Dritte den Notrufzentrale
+Betrieb einer sanitätsdienstlichen Notrufzentrale sicher.
+2 Alle Personen und Institutionen mit Notfalldienstpflicht sind zur
+Zusammenarbeit mit der Notrufzentrale verpflichtet. Sie stellen der
+Zentrale insbesondere alle Informationen zur Verfügung, die diese
+zur Sicherstellung einer optimierten Patienteninformation und
+Einsatzplanung benötigt.
+
+Art. 27
+Für die Vorbereitung und Sicherstellung der Gesundheitsversor- Sanitätsdienst
+gung bei ausserordentlichen Ereignissen gelten die spezialgesetz- bei ausserorlichen Regelungen des Bundes und des Kantons, insbesondere dentlichen Ereignissen
+4)
+des kantonalen Katastrophen- und Nothilfegesetzes .
+Art. 28
+Der Kanton richtet für alle Schulen einen schulärztlichen Dienst Schulärztlicher
+und eine Schulzahnklinik ein. Der Anspruch auf Behandlung in der Dienst,
+Schulzahnklinik besteht während der Dauer des Kindergartens und Schulzahnklinik
+der Schulpflicht.
 1
-Die Anwendung von physischem Zwang ist ausnahmsweise zu- 2. Physischer
-lässig zur Durchführung einer Behandlung nach Art. 30e oder wenn Zwang
-sie unerlässlich ist, um eine unmittelbare schwere Gefährdung des
-Lebens oder der Gesundheit des Patienten oder Dritter abzuwenden.
-2
-Die Anwendung von physischem Zwang hat zu unterbleiben, sofern sich dies durch andere geeignete Massnahmen vermeiden
-lässt und darf jedenfalls nur so lange andauern, wie die Notsituation
-besteht, die sie veranlasst.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2013
 
 9
 
 810.100
 
-3. Andere
-Freiheitsbeschränkungen
+Gesundheitsgesetz (GesG)
 
-4. Therapeutische
-Begleitung
+2 Der Regierungsrat regelt die Aufgaben und die Organisation des
+schulärztlichen Dienstes und der Schulzahnklinik.
 
-5. Rechtsschutz
+VI. Gesundheitsförderung und Prävention
+Art. 29
+Grundsatz
 
-Obduktion
+Der Kanton initiiert und unterstützt in Zusammenarbeit mit den
+Gemeinden Massnahmen zur Verbesserung der Gesundheit der
+Bevölkerung (Gesundheitsförderung) und zur Verhütung, Früherkennung und Früherfassung von Krankheiten und Störungen im
+physischen, psychischen und sozialen Bereich (Prävention).
+2 Er trifft eigene Massnahmen oder leistet Beiträge an die Kosten
+von Massnahmen Dritter. Der Kantonsrat legt die Beiträge fest.
+3 Er legt Strategien und Schwerpunkte zur Prävention und Gesundheitsförderung fest. Er orientiert sich dabei an den nationalen Zielen des Bundes.
+4 Soweit zur Durchführung von Massnahmen gemäss Abs. 1 Daten
+benötigt werden, stellen die Gemeinden diese unentgeltlich zur
+Verfügung.
+1
+
+Art. 30
+Informationsund Beratungsangebote
+
+Der Kanton stellt selbst oder durch Leistungsaufträge an Dritte
+bedarfsgerechte Informations- und Beratungsangebote zur Gesundheitsförderung und Prävention zur Verfügung. Er kann weitere
+Aktivitäten unterstützen.
+2
+Er sorgt für die Koordination der Gesundheitsförderung und Prävention. Er bezeichnet eine dafür zuständige Fachstelle.
+1
+
+Art. 31
+Jugendschutz
 
 10
 
-Gesundheitsgesetz
-Art. 30g 7)
-1
-Andere wesentliche Beschränkungen der persönlichen Freiheit
-der Patienten, insbesondere ihrer Bewegungsfreiheit, sind nur zulässig, wenn dies zum Schutze des Patienten beziehungsweise
-Dritter oder zur Sicherstellung des geordneten Betriebs der Behandlungseinrichtung notwendig und unvermeidlich ist.
+1 Der Verkauf von Tabakwaren an Personen unter 18 Jahren ist
+verboten.
 2
-Vorbehalten bleiben die Bestimmungen der Gesundheitsgesetzgebung betreffend übertragbare Krankheiten.
-Art. 30h 7)
-Der Patient hat, sofern und sobald es sein Zustand erlaubt, Anspruch auf Besprechung und Nachbesprechung der angeordneten
-freiheitsbeschränkenden Massnahmen.
-Art. 30i 7)
-1
-Die Gründe, Art und Dauer sowie der Verlauf der angeordneten
-freiheitsbeschränkenden Massnahmen und die für deren Anordnung Verantwortlichen sind in der Krankengeschichte festzuhalten.
-2
-Eine Zwangsbehandlung im Sinne von Art. 30e ist zu begründen
-und der betroffenen Person so bald als möglich schriftlich mit einer
-Rechtsmittelbelehrung mitzuteilen.
-3
-Der betroffenen oder einer ihr nahestehenden Person steht das
-Recht auf richterliche Überprüfung der Zwangsbehandlung im Sinne von Art. 30e zu. Das Verfahren richtet sich nach den Art. 69h ff.
-des Einführungsgesetzes zum Zivilgesetzbuch 3) über den Rechtsschutz bei der fürsorgerischen Freiheitsentziehung.
-4
-Der Rechtsschutz für die übrigen freiheitsbeschränkenden Massnahmen richtet sich nach dem Verwaltungsrechtspflegegesetz 4) .
-Art. 30j 7)
-An verstorbenen Patienten kann eine Obduktion ausgeführt werden, sofern dies im Interesse der Sicherung oder der Mehrung des
-ärztlichen Wissens angezeigt ist und die verstorbene Person zu
-Lebzeiten oder nach ihrem Tod an ihrer Stelle die nächsten Angehörigen nach entsprechender Information nicht widersprochen haben.
-2
-Der zu Lebzeiten geäusserte Wille der verstorbenen Person hat
-Vorrang vor demjenigen der nächsten Angehörigen.
-3
-Vorbehalten bleiben insbesondere die Anordnungen der Strafverfolgungs- und Gesundheitsbehörden gestützt auf die entsprechenden Rechtsgrundlagen.
-1
+Der Verkauf von Tabakwaren über Automaten ist verboten. Ausgenommen ist der Verkauf über Automaten, bei denen sichergestellt ist, dass der Bezug von Tabakwaren durch Personen unter 18
+Jahren verunmöglicht wird.
+3 Der Verkauf von alkoholischen Getränken an Jugendliche sowie
+die Werbung für Tabak und Alkohol richten sich nach dem Bundesrecht.
 
 Schaffhauser Rechtsbuch 1997
+
+Gesundheitsgesetz (GesG)
 
 810.100
 
-Gesundheitsgesetz
-7)
-
-Art. 30k
-Der Regierungsrat erlässt die näheren Bestimmungen, insbesonde- Ausführungsbestimmungen
-re über:
-a) den Eintritt, die allgemeinen Rechte und Pflichten und die Entlassung der Patienten,
-b) das Recht auf Selbstbestimmung der Patienten und dessen Beschränkungen,
-c) die Führung von Krankengeschichten und das Einsichtsrecht,
-d) Heilversuche und wissenschaftliche Versuche,
-e) den Rechtsschutz und die Haftung.
-
-IV.
-
-Massnahmen gegen übertragbare und andere
-Krankheiten des Menschen
-
-Art. 31 1)
-1
-Das Departement des Innern trifft die notwendigen Anordnungen Bekämpfung
-übertragbarer
-zur Bekämpfung übertragbarer Krankheiten.
-Krankheiten
-2
-Als besondere Massnahmen kann es ansteckungsfähige Personen absondern oder in Krankenanstalten einweisen, Desinfektionen
-und Entwesungen anordnen, Schulen und Betriebe zeitweise
-schliessen, verseuchte Lebensmittel beschlagnahmen oder vernichten lassen.
-3
-In dringenden Fällen handelt der Kantonsarzt selbständig und
-meldet seine Anordnungen dem Gesundheitsamt.
 Art. 32
-Das Departement des Innern 1) ordnet wenn nötig öffentliche Imp- Impfungen
-fungen an. Die Impfungen sind freiwillig und unentgeltlich.
+Der Schutz vor Passivrauchen richtet sich nach den Bestimmungen Schutz vor Passivrauchen
+des Bundesrechts.
+
+VII. Bekämpfung übertragbarer Krankheiten
 Art. 33
-Das Departement des Innern 1) kann Massnahmen zur Bekämpfung Andere
-Krankheiten
-nicht übertragbarer Krankheiten anordnen oder fördern.
-Art. 33a 18)
-Der Kanton sorgt für die Beratung der Eltern von Säuglingen und Mütter- und
-Väterberatung
-Kleinkindern in Belangen der Gesundheitsvorsorge.
+1 Der Kanton trifft die notwendigen Massnahmen zur Bekämpfung
+Massnahmen
+gegen überübertragbarer Krankheiten.
+tragbare Krank2 Er sorgt für die nötigen Erhebungen und Abklärungen und organiheiten
+siert das Meldewesen nach den Bestimmungen der Bundesgesetzgebung über die Bekämpfung übertragbarer Krankheiten (Epidemiengesetzgebung).
+3 Er erlässt die zur Verhütung von Gesundheitsgefährdungen erforderlichen Vorschriften über Bau, Unterhalt und Benutzung öffentlicher Bäder und anderer Anlagen mit vergleichbaren hygienischen
+Risiken.
+4
+Er kann Massnahmen zum Schutz besonders gefährdeter Berufsgruppen treffen.
+
+Art. 34
+1 Der Kanton sorgt für die Durchführung der vom Bund empfohleÖffentliche
+Impfungen
+nen oder angeordneten öffentlichen Impfungen.
+2 Er kann zusätzliche öffentliche Impfungen anbieten.
+3 Öffentliche Impfungen sind unentgeltlich, soweit keine abweichenden bundesrechtlichen Regelungen zum Tragen kommen
+(insbesondere Finanzierung im Rahmen der sozialen Krankenversicherung).
+
+VIII. Patientenrechte
+Art. 35
+1 Die Bestimmungen über die Patientenrechte gelten in allen InstiGeltungsbereich
+tutionen des Gesundheitswesens mit öffentlicher Trägerschaft sowie in andern Institutionen mit öffentlichem Leistungsauftrag in den
+vom Leistungsauftrag betroffenen Leistungsbereichen.
+2 Die Bestimmungen von Art. 36 bis Art. 42 gelten auch für andere
+Anbieter, die bewilligungspflichtige Leistungen im Sinne des Gesundheitsgesetzes, des Spitalgesetzes oder des Altersbetreuungsund Pflegegesetzes erbringen. Eine Behandlungspflicht gemäss
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2013
 
 11
 
 810.100
 
-Gesundheitsgesetz
-Art. 33b 17)
+Gesundheitsgesetz (GesG)
 
-V.
-
-Begriff
-
-Heilmittel
-
-Abgrenzung der
-Abgabeberechtigung
-
-Besondere
-Anordnungen
-
-Anpreisungen
-von Heilmitteln
-
-Heilmittel
-
-Art. 34
-Als Heilmittel gelten die pharmazeutischen Produkte, medizinischen Apparate und Vorrichtungen, welche nach den Bestimmungen der Landespharmakopöe oder den Richtlinien der Interkantonalen Kontrollstelle für Heilmittel (IKS) kontrollpflichtig oder zugelassen sind.
-Art. 35
-Heilmittel dürfen nur mit Bewilligung des Departements des Innern 1) hergestellt, gelagert und abgegeben werden.
+Art. 36 Abs. 1 gilt für diese Anbieter nur in dringlichen Fällen im
+Sinne der Beistandspflicht.
 Art. 36
-Für die Abgabe und die Verkaufsart der Heilmittel gelten die Bestimmungen und Abgrenzungslisten der IKS.
-Art. 37
-Das Departement des Innern 1) kann allgemein und unabhängig von
-der IKS die Verwendung und den Vertrieb von Heilmitteln oder
-Heilmittel- Rohstoffen, von denen Schädigungen der Gesundheit zu
-befürchten sind, verbieten oder unter Rezeptpflicht stellen.
-Art. 38
-Die öffentliche Anpreisung von Heilmitteln bedarf der Bewilligung
-des Gesundheitsamts. 1) Für die Bewilligungen sind als Mindestvorschriften diejenigen der IKS massgebend.
+Behandlungsanspruch
 
-VI.
-
-Gifte
-
-Art. 39
+Jede Person hat unabhängig von ihrer wirtschaftlichen und sozialen Lage im Rahmen des Leistungsangebots und der betrieblichen
+Möglichkeiten des betreffenden Leistungsanbieters Anspruch
+a) auf jene Behandlung, die aufgrund des Gesundheitszustandes
+nach den anerkannten medizinischen Grundsätzen angezeigt,
+verhältnismässig und ethisch vertretbar ist, unter Einschluss einer bedarfsgerechten palliativen Pflege in der letzten Lebensphase,
+b) auf angemessene, die Menschenwürde und das Selbstbestimmungsrecht achtende Information, Beratung, Betreuung und
+Fürsorge,
+c) auf Rücksichtnahme und Schutz der Persönlichkeit.
+2 Kann eine medizinisch indizierte Leistung mit den verfügbaren
+Mitteln nicht bzw. nicht in der erforderlichen Qualität erbracht werden, ist die zu behandelnde Person in eine geeignete Institution zu
+verlegen bzw. einem geeigneten Leistungserbringer zuzuführen.
 1
-Gifte dürfen nur von den dazu ermächtigten Personen abgegeben
-werden.
+
+Art. 37
+Voraussetzungen für Behandlung
+
+1 Eine Behandlung darf nur vorgenommen werden, wenn die Patientin oder der Patient gemäss Art. 38 dieses Gesetzes über die
+Behandlung informiert worden ist und der Behandlung gemäss Art.
+39 oder Art. 40 dieses Gesetzes zugestimmt wird.
 2
-Für den Verkehr mit Giften sind die Entscheide des Eidg. Gesundheitsamtes massgebend.
+Vorbehalten bleiben besondere Bestimmungen über Information
+und Zustimmung aufgrund der Spezialgesetzgebung.
+
+Art. 38
+Patienteninformation
 
 12
 
+1 Die behandelnde Ärztin oder der behandelnde Arzt informiert die
+betroffene Person und bei einer fürsorgerischen Unterbringung
+auch die Vertrauensperson über alle Umstände, die im Hinblick auf
+die in Aussicht genommenen medizinischen Massnahmen wesentlich sind, insbesondere über deren Gründe, Zweck, Art, Modalitäten, Risiken und Nebenwirkungen, über Folgen des Unterlassens
+der Behandlung, über allfällige alternative Behandlungsmöglichkeiten sowie über die finanziellen Konsequenzen. Bei urteilsunfähigen
+Personen sind auch die vertretungsberechtigten Personen zu in5)
+formieren (Art. 377 ZGB ).
+2 Die Information kann ausnahmsweise eingeschränkt werden,
+wenn vorauszusehen ist, dass sie die Patientin oder den Patienten
+
 Schaffhauser Rechtsbuch 1997
+
+Gesundheitsgesetz (GesG)
 
 810.100
 
-Gesundheitsgesetz
-
-VII.
-
-Bestattungswesen
+übermässig belastet oder den Krankheitsverlauf ungünstig beeinflusst. Besteht die Patientin oder der Patient hingegen auf einer
+umfassenden Information, ist diese zu erteilen.
+3 Die Information darf ganz unterbleiben, wenn der Verzicht dokumentiert ist.
+Art. 39
+1 Behandlungen an urteilsfähigen Personen dürfen nur mit deren
+Zustimmung
+urteilsfähiger
+Zustimmung vorgenommen werden.
+Personen
+2 In dringlichen Fällen ergreift die behandelnde Ärztin oder der behandelnde Arzt die medizinischen Massnahmen nach dem mutmasslichen Willen und den Interessen der Patientin oder des Patienten.
+3 Vorbehalten bleiben Behandlungen ohne Zustimmung gestützt
+auf eine entsprechende Rechtsgrundlage.
 
 Art. 40
-Die Gemeinden sorgen für die Leichenschau und die Bestattung.
-
-Aufgaben
-der Gemeinden
+1 Hat die Patientin oder der Patient in einer Patientenverfügung
+Zustimmung bei
+festgelegt, welchen medizinischen Massnahmen sie oder er im Fal- Urteilsunfähigle der Urteilsunfähigkeit zustimmt oder nicht zustimmt, gelten die keit
+Bestimmungen des Zivilgesetzbuches über die Patientenverfügung
+(Art. 370 und Art. 372 Abs. 2 und 3 ZGB).
+2 Hat sich die urteilsunfähige Patientin oder der urteilsunfähige Patient nicht in einer Patientenverfügung geäussert, richtet sich die
+Behandlung nach Art. 377 ff. ZGB.
+3 In dringlichen Fällen ergreift die behandelnde Ärztin oder der behandelnde Arzt die medizinischen Massnahmen nach dem mutmasslichen Willen und den Interessen der Patientin oder des Patienten (Art. 379 ZGB).
+4 Vorbehalten bleiben Behandlungen ohne Zustimmung gestützt
+auf eine entsprechende Rechtsgrundlage.
 
 Art. 41
-1
-Die Leichenschau wird durch den behandelnden oder beauftrag- Leichenschau
-ten Arzt, in aussergewöhnlichen Todesfällen durch den Bezirksarzt
-vorgenommen. 8)
-2
-Die für die Bestattung verantwortliche Person 13) erledigt die Verwaltungsarbeiten, die infolge eines Todesfalles notwendig werden.
-Art. 42 9)
-Art. 43
-Vor Ablauf von 25 Jahren nach der Bestattung darf ein Grab nur mit Graböffnungen
-Bewilligung des Gesundheitsamtes 1) geöffnet werden. Vorbehalten
-bleibt eine richterliche Anordnung.
-
-VIII. Vollzug von Bundesvorschriften
-Art. 44
-Der Regierungsrat sorgt für den Vollzug der Bundesgesetzgebung
-über den Strahlenschutz, über das Veterinärwesen und über die
-Lebensmittel und Gebrauchsgegenstände.
-
-IX.
-
-Strafbestimmungen
-
-Art. 45
-Widerhandlungen gegen dieses Gesetz und die darauf gestützten
-Verordnungen werden mit Busse bestraft. Die Gemeindeorgane
-sind befugt, die Bussenbestimmungen des Schweizerischen Strafgesetzbuches für die Übertretungen anzuwenden.
+1 Über jede Patientin und jeden Patienten wird eine KrankengeKrankengeschichte geführt. Diese muss über die Patienteninformation und schichte und
+Einsichtsrecht
+sämtliche Behandlungen Auskunft geben.
+2 Der Patientin oder dem Patienten ist auf Wunsch Einsicht in die
+eigene Krankengeschichte zu gewähren. Das Einsichtsrecht kann
+ausnahmsweise eingeschränkt oder verweigert werden, wenn besonders schützenswerte Interessen Dritter dies erfordern.
+3
+Drittpersonen darf nur mit Zustimmung der Patientin oder des Patienten Einsicht in die Krankengeschichte gewährt oder Auskunft
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2013
 
 13
 
 810.100
 
-Gesundheitsgesetz
+Gesundheitsgesetz (GesG)
 
-X.
+über den Gesundheitszustand erteilt werden. Bei der Ehegattin
+oder beim Ehegatten, der eingetragenen Partnerin oder dem eingetragenen Partner, der Lebenspartnerin oder dem Lebenspartner
+und in Notfällen bei den nächsten Angehörigen wird die Zustimmung vermutet, wenn sich die Patientin oder der Patient nicht anderweitig geäussert hat oder sich aus den Umständen nichts anderes ergibt.
+Art. 42
+Obduktion
 
-Ausführungsbestimmungen
-
-Gebühren
-
-Übergangsbestimmung
-
-Inkrafttreten
-
-Schluss- und Übergangsbestimmungen
-
-Art. 46
-Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen zu diesem Gesetz.
-Art. 47
-Der Kanton 1) und die Gemeinden sind befugt, für Bewilligungen,
-Kontrollen und andere mit diesem Gesetz verbundene Bemühungen eine Gebühr zu verlangen.
-Art. 48
-Bewilligungen, die vor dem Inkrafttreten dieses Gesetzes erteilt
-wurden, bleiben gültig.
-Art. 49
+An verstorbenen Personen kann eine Obduktion ausgeführt werden, sofern dies im Interesse der Sicherung oder Mehrung des
+medizinischen Wissens angezeigt ist und die verstorbene Person
+zu Lebzeiten oder nach deren Tod an ihrer Stelle die nächsten Angehörigen nach entsprechender Information zugestimmt haben.
+2 Der zu Lebzeiten geäusserte Wille der verstorbenen Person hat
+Vorrang vor demjenigen der nächsten Angehörigen.
+3 Vorbehalten bleiben Anordnungen der Strafverfolgungs- und Gesundheitsbehörden gestützt auf die entsprechenden Rechtsgrundlagen.
 1
-Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft gesetzt 6) und ist in die kantonale Gesetzessammlung aufzunehmen.
-2
-Es ersetzt das Medizinalgesetz vom 20. Mai 1856. Das Gesetz
-über die Organisation der Irrenanstalt vom 15. September 1890
-wird aufgehoben.
-3
-Es werden folgende Bestimmungen aufgehoben: 7)
-a) §§ 18 - 25 des Dekretes des Grossen Rates des Kantons
-Schaffhausen über die Organisation des Kantonsspitals 10) ;
-b) §§ 17 - 27 des Dekretes des Grossen Rates des Kantons
-Schaffhausen über die Organisation der Kantonalen Psychiatrischen Klinik Breitenau 11) ;
-c) §§ 16 - 23 des Dekretes des Grossen Rates des Kantons
-Schaffhausen über die Organisation des Kantonalen Pflegeheims 12) .
 
-Fussnoten:
-1) Fassung gemäss V vom 9. Dezember 1986, in Kraft getreten am 1.
-Januar 1987 (Amtsblatt 1986, S. 1043).
-2) Heute Departement des Innern.
-3) Fassung gemäss G vom 30. Januar 1984, in Kraft getreten am 1.
-Januar 1985 (Amtsblatt 1984, S. 589).
-4) SHR 813.110, 813.120, 813.210, 813.220, 813.310, 813.320.
+Art. 43
+Behandlungen
+ohne Zustimmung der betroffenen Person
+
+Anwendung
+physischen
+Zwangs
 
 14
 
+Behandlungen ohne Zustimmung der betroffenen Personen, die in
+eine Behandlungseinrichtung eingewiesen worden sind, insbesondere nach den Bestimmungen des Zivilgesetzbuches über die fürsorgerische Unterbringung oder nach den Bestimmungen des
+6)
+Strafgesetzbuches über Massnahmen, richten sich nach den Bestimmungen des ZGB (Art. 433 ff.) und den Bestimmungen des EG
+7)
+ZGB .
+2 Verweigert eine Patientin oder ein Patient im weiteren Verlauf des
+Aufenthaltes jegliche Behandlung, ist die einweisende Behörde zu
+informieren.
+1
+
+Art. 44
+1
+Die Anwendung physischen Zwangs ist ausnahmsweise zulässig
+a) zur Durchführung einer Behandlung ohne Zustimmung der betroffenen Person nach Art. 43 dieses Gesetzes oder
+b) wenn die Anwendung physischen Zwangs unerlässlich ist, um
+eine unmittelbare schwere Gefährdung des Lebens oder der
+Gesundheit von Patientinnen und Patienten oder von Dritten
+abzuwenden.
+2 Die Anwendung physischen Zwangs hat zu unterbleiben, sofern
+sich dies durch geeignete Massnahmen vermeiden lässt.
 Schaffhauser Rechtsbuch 1997
+
+Gesundheitsgesetz (GesG)
 
 810.100
 
-Gesundheitsgesetz
-6) In Kraft getreten am 1. Januar 1971 (Amtsblatt 1970, S. 1798).
-7) Eingefügt durch G vom 27. November 2000, in Kraft getreten am 1.
-Juli 2001 (Amtsblatt 2001, S. 766, 767).
-8) Fassung gemäss G vom 27. November 2000, in Kraft getreten am 1.
-Juli 2001 (Amtsblatt 2001, S. 766, 767).
-9) Aufgehoben durch G vom 27. November 2000, in Kraft getreten am
-1. Juli 2001 (Amtsblatt 2001, S. 766, 767).
-10) SHR 813.110.
-11) SHR 813.210.
-12) SHR 813.310.
-13) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar
-2005 (Amtsblatt 2004, S. 1825, S. 1875).
-14) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
-15) Aufgehoben durch G vom 22. November 2004, in Kraft getreten am
-1. Januar 2006 (Amtsblatt 2005, S. 1763, S. 1775).
-16) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar
-2007 (Amtsblatt 2006, S. 929, S. 1547).
-17) Aufgehoben durch G vom 2. Juli 2007, in Kraft getreten am 1. Januar
-2008 (Amtsblatt 2007, S. 969. S. 1872).
-18) Fassung gemäss G vom 2. Juli 2007, in Kraft getreten am 1. Januar
-2008 (Amtsblatt 2007, S. 969. S. 1872).
+3 Die Anwendung physischen Zwangs darf nur so lange andauern,
+wie die Notsituation besteht, die sie veranlasst.
+
+Art. 45
+1 Andere wesentliche Beschränkungen der persönlichen Freiheit,
+Andere Freiinsbesondere der Bewegungsfreiheit, sind zulässig, wenn dies heitsbeschränkungen
+notwendig und unvermeidlich ist,
+a) um eine ernsthafte Gefahr für Leib und Leben oder die körperliche Integrität der betroffenen Person oder Dritter abzuwenden
+oder
+b) um eine schwerwiegende Störung des Gemeinschaftslebens zu
+beseitigen bzw. einen geordneten Betrieb der Behandlungseinrichtung sicherzustellen.
+2 Vorbehalten bleiben die Bestimmungen der Epidemiengesetzgebung.
+
+Art. 46
+Sofern und sobald es der Zustand der Patientinnen und Patienten Therapeutische
+erlaubt, haben diese Anspruch auf Besprechung und Nachbespre- Begleitung
+chung der angeordneten freiheitsbeschränkenden Massnahmen.
+Art. 47
+1 Die Anordnung einer Zwangsbehandlung wird der betroffenen
+Rechtsschutz
+Person und ihrer Vertrauensperson verbunden mit einer Rechtsmittelbelehrung schriftlich mitgeteilt (Art. 434 Abs. 2 ZGB). Eine Kopie
+der Anordnung wird in der Krankengeschichte aufbewahrt.
+2 Die richterliche Überprüfung von Behandlungen ohne Zustimmung und anderen Freiheitsbeschränkungen richtet sich nach den
+Bestimmungen über den Erwachsenenschutz (Art. 439 ZGB).
+
+IX. Gebühren, Rechtsschutz, Strafbestimmungen
+Art. 48
+Für behördliche Verrichtungen wie Erteilung von Bewilligungen, In- Gebühren
+spektionen, Kontrollen und weitere Dienstleistungen können die
+Vollzugsorgane nach Aufwand zu bemessende Gebühren erheben,
+sofern keine festen Ansätze vorgesehen sind.
+Art. 49
+Rechtsschutz
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2013
 
 15
 
 810.100
 
+Gesundheitsgesetz (GesG)
+
+1 Der Rechtsschutz richtet sich nach dem Gesetz über den Rechts8)
+schutz in Verwaltungssachen (VRG) , sofern dieses Gesetz oder
+andere Erlasse des kantonalen Rechts nichts Abweichendes festlegen.
+2
+Gegen Verfügungen der zuständigen Vollzugsorgane über die
+Beanstandung von Proben oder die Beschlagnahmung von Proben
+kann beim Departement des Innern innert 20 Tagen Einsprache
+erhoben werden. Der weitere Rechtsschutz richtet sich nach dem
+Gesetz über den Rechtsschutz in Verwaltungssachen (VRG).
+
+Art. 50
+Strafbestimmungen
+
+Mit Busse bis Fr. 10'000.- wird bestraft,
+a) wer ohne Bewilligung eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt oder Personen im Anstellungsverhältnis beschäftigt,
+b) wer als Bewilligungsinhaberin oder Bewilligungsinhaber ihre
+oder seine Befugnisse überschreitet,
+c) wer als Bewilligungsinhaberin oder Bewilligungsinhaber die Berufspflichten verletzt,
+d) wer ohne Bewilligung eine nach diesem Gesetz bewilligungspflichtige Institution des Gesundheitswesens betreibt,
+e) wer das Verkaufsverbot für Tabak missachtet,
+f) wer ohne Bewilligung Heilmittel direkt abgibt,
+g) wer anderen Vorschriften dieses Gesetzes oder der darauf gestützten Verordnungen zuwiderhandelt.
+2 Versuch und Gehilfenschaft sind strafbar.
+3
+Strafuntersuchungsbehörden, Verwaltungsbehörden und Gerichte
+haben die rechtskräftigen Strafentscheide gegen Bewilligungsinhaberinnen und Bewilligungsinhaber dem für das Gesundheitswesen
+zuständigen Departement mitzuteilen.
+4
+Die Schaffhauser Polizei steht den Vollzugsorganen zur Ermittlung von Straftaten und zur Durchsetzung rechtskräftiger Anordnungen zur Verfügung.
+1
+
+X. Übergangs- und Schlussbestimmungen
+Art. 51
+Vollziehungsverordnung
+
 16
 
-Gesundheitsgesetz
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
+
+Schaffhauser Rechtsbuch 1997
+
+Gesundheitsgesetz (GesG)
+
+810.100
+
+Art. 52
+1
+Nach bisherigem Recht erteilte Bewilligungen bleiben gültig, so- Übergangsbefern die Tätigkeit nach diesem Gesetz weiterhin bewilligungspflich- stimmungen
+a) Gesundtig ist.
+heitsberufe im
+2
+Änderung, Entzug und Erlöschen der nach bisherigem Recht er- Allgemeinen
+teilten Bewilligungen richten sich nach neuem Recht.
+3 Hängige Bewilligungsgesuche werden nach neuem Recht beurteilt.
+4 Die Rechte und Pflichten der Bewilligungsinhaberinnen und Bewilligungsinhaber richten sich nach neuem Recht.
+5 Personen und Institutionen, die beim Inkrafttreten dieses Gesetzes noch nicht über eine Bewilligung verfügen, haben innert sechs
+Monaten nach Inkrafttreten dieses Gesetzes um eine Bewilligung
+nachzusuchen. Andernfalls ist die weitere Ausübung der bewilligungspflichtigen Tätigkeit untersagt.
+6 Personen und Institutionen, die beim Inkrafttreten dieses Gesetzes über eine Bewilligung verfügen, müssen innert drei Monaten
+nach Inkrafttreten des Gesetzes eine Haftpflichtversicherung abschliessen oder den Nachweis über eine andere gleichwertige Sicherheit erbringen.
+7 Nach bisherigem Recht erteilte Bewilligungen sind innert zehn
+Jahren nach Inkrafttreten dieses Gesetzes oder bei Erreichen des
+70. Altersjahres der Bewilligungsinhaberin oder des Bewilligungsinhabers an die gestützt auf Art. 7 Abs. 3 dieses Gesetzes festzulegenden Befristungen anzupassen.
+
+Art. 53
+Bis zur Schaffung eidgenössisch anerkannter Diplome der Kom- b) Komplemenplementär- und Alternativmedizin kann der Regierungsrat Tätigkei- tär- und Alternaten der Komplementär- und Alternativmedizin der Bewilligungs- tivmedizin
+pflicht unterstellen und die Bewilligungsvoraussetzungen festlegen.
+Art. 54
+Für Ärztinnen und Ärzte in den Gemeinden Schaffhausen und c) PrivatapotheNeuhausen am Rheinfall gilt die altrechtliche Bestimmung von Art. ken
+17 Abs. 2 des Gesundheitsgesetzes vom 19. Oktober 1970 während einer Übergangsfrist von fünf Jahren nach Inkraftsetzung dieses Gesetzes.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+17
+
+810.100
+
+Gesundheitsgesetz (GesG)
+
+Art. 55
+d) Verkauf von
+Tabakwaren
+über Automaten
+
+Bereits aufgestellte Automaten für den Verkauf von Tabakwaren,
+die den Anforderungen von Art. 31 Abs. 2 dieses Gesetzes nicht
+genügen, sind innert 12 Monaten ab Inkrafttreten dieses Gesetzes
+ausser Betrieb zu setzen.
+
+Aufhebung bisherigen Rechts
+
+Art. 56
+Mit dem Inkrafttreten dieses Gesetzes wird aufgehoben:
+- Gesundheitsgesetz vom 19. Oktober 1970
+
+Änderung bisherigen Rechts
+
+Das Spitalgesetz vom 22. November 2004 (SHR 813.100) wird
+wie folgt geändert:
+
+Art. 57
+1
+
+Art. 3 Abs. 2 lit. f (neu)
+2 Die Bewilligung wird erteilt, wenn
+f) die für die Tätigkeiten nach Art. 6 des Gesundheitsgesetzes verantwortlichen Personen über eine Berufsausübungsbewilligung im Sinne von Art. 7 des Gesundheitsgesetzes verfügen.
+Art. 29
+In Bezug auf die Rechte der Patienten gelten die Bestimmungen gemäss Art. 35 ff. des Gesundheitsgesetzes.
+2
+Das Schulgesetz vom 27. April 1982 (SHR 410.100) wird wie folgt
+geändert:
+
+Art. 11
+Aufgehoben
+3 Das Gastgewerbegesetz vom 13. Dezember 2004 (SHR 935.100)
+wird wie folgt geändert:
+
+Art. 8 Abs. 2
+2 In Gastwirtschaftsbetrieben richtet sich das Rauchen nach
+den Bestimmungen des Bundesgesetzes über den Schutz vor
+Passivrauchen.
+
+18
+
+Schaffhauser Rechtsbuch 1997
+
+Gesundheitsgesetz (GesG)
+
+810.100
+
+Art. 58
+1 Dieses Gesetz untersteht dem Referendum.
+Inkrafttreten
+2 Der Regierungsrat bestimmt das Inkrafttreten 9).
+3 Dieses Gesetz ist im Amtsblatt zu veröffentlichen 10) und in die
+kantonale Gesetzessammlung aufzunehmen.
+
+Fussnoten:
+1) SR 811.11.
+2) SHR 813.100.
+3) SHR 813.500.
+4) SHR 500.100.
+5) SR 210.
+6) SR 311.0.
+7) SHR 210.100.
+8) SHR 172.200.
+9) In Kraft getreten am 1. Januar 2013, (Amtsblatt 2012, S.
+1948).
+10) Amtsblatt 2012, S. 1929.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+19
+
+810.100
+
+20
+
+Gesundheitsgesetz (GesG)
 
 Schaffhauser Rechtsbuch 1997
