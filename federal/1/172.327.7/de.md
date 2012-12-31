@@ -4,21 +4,21 @@ sr: "172.327.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/860"
 title: "Verordnung des WBF vom 7. Dezember 2010 über die Entschädigung der Mitglieder der KTI"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/860/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-860-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/860/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-860-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des EVD
+Verordnung des WBF
 über die Entschädigung der Mitglieder der KTI
 
 172.327.7
 
-vom 7. Dezember 2010 (Stand am 1. Januar 2011)
+vom 7. Dezember 2010 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement (EVD),
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf Artikel 8q Absatz 2 zweiter Satz der Regierungs- und
-Verwaltungsorganisationsverordnung vom 25. November 19981 (RVOV),
+Verwaltungsorganisationsverordnung vom 25. November 19982 (RVOV),
 verordnet:
 Art. 1
 
@@ -60,10 +60,13 @@ tungseinheit festgelegt und abgerechnet.
 5 Die Summe der Fixpauschalen und der Fallpauschalen darf pro Mitglied höchstens
 
 40 Prozent der Entschädigung entsprechen, die nach Artikel 8q und Anhang 2 Ziffer 2 RVOV für ein Vollzeitpensum zu entrichten wäre. Das Präsidium kann in
-begründeten Fällen eine Überschreitung dieser Begrenzung bewilligen; der Entscheid bedarf der vorgängigen Zustimmung des EVD.
+begründeten Fällen eine Überschreitung dieser Begrenzung bewilligen; der Entscheid bedarf der vorgängigen Zustimmung des WBF.
 
 AS 2010 5989
 1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+2
 SR 172.010.1
 
 1
