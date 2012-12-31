@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Ordinanza del 6 ottobre 1997 concernente gli elementi d'indirizzo nel settore delle telecomunicazioni (ORAT)"
 short: "ORAT"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel settore delle telecomunicazioni
 784.104
 
 (ORAT)
-del 6 ottobre 1997 (Stato 1° gennaio 2010)
+del 6 ottobre 1997 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12b, 28 capoverso 2 e 2bis, 59 capoverso 3, 62 e 64 capoverso 2 della
@@ -46,14 +46,15 @@ d’indirizzo. Sottopone la modifica dei piani nazionali di numerazione all’ap
 3 L’UFCOM informa i titolari degli elementi d’indirizzo almeno 24 mesi prima di
 
 una modifica importante dei piani di numerazione e almeno sei mesi prima di una
-modifica importante delle prescrizioni sulla gestione dei parametri di comuRU 1997 2879
+RU 1997 2879
 1
 RS 784.10
 2
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
 3
 Nuova espr. giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5845). Di detta modifica è tenuto conto in tutto il presente testo,
+(RU 2009 5845). Di detta mod. è tenuto conto in tutto il presente testo.
 
 1
 
@@ -61,7 +62,7 @@ Nuova espr. giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 
 Telecomunicazioni
 
-nicazione. In casi urgenti o per modifiche d’importanza minore, sono ammessi termini più brevi.
+modifica importante delle prescrizioni sulla gestione dei parametri di comunicazione. In casi urgenti o per modifiche d’importanza minore, sono ammessi termini più brevi.
 4 Prima di fissare o di modificare sostanzialmente i piani di numerazione, l’UFCOM
 
 consulta le cerchie interessate.
@@ -115,7 +116,6 @@ Diritto all’attribuzione di un determinato elemento d’indirizzo
 1 In linea di principio, non sussiste alcun diritto all’attribuzione di un determinato
 
 elemento d’indirizzo.
-
 4
 5
 6
@@ -125,13 +125,14 @@ elemento d’indirizzo.
 
 2
 
-Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-Introdotta dal n. I dell’O del 19 feb. 2003 (RU 2003 397).
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
+Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+Introdotta dal n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005
+(RU 2005 691).
 Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Abrogato dal n. I dell’O
-del 9 mar. 2007 (RU 2007 1039).
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
 
 Elementi d’indirizzo
 
@@ -201,7 +202,7 @@ nonché, se quest’ultimo risiede o ha sede all’estero, sull’indirizzo post
 
 10
 
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
 
 3
 
@@ -255,35 +256,38 @@ Art. 12
 Conseguenze della revoca
 
 1 La revoca degli elementi d’indirizzo è immediatamente efficace.16
-1bis L’UFCOM può decidere di posticipare l’efficacia della revoca se questa tocca
-utenti di elementi d’indirizzo in servizio o se lo esigono importanti ragioni tecniche
-o economiche.17
-2 La revoca degli elementi d’indirizzo comporta automaticamente la revoca degli
 
-elementi d’indirizzo subordinati.
 11
 12
 13
 14
 15
 16
-17
 
 4
 
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005
+(RU 2005 691).
 Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Nuovo testo giusta il n. I dell’O
 del 19 feb. 2003, in vigore dal 1° apr. 2003 (RU 2003 397).
 Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002
 (RU 2002 273).
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005
+(RU 2005 691).
+Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
 
 Elementi d’indirizzo
 
 784.104
+
+1bis L’UFCOM può decidere di posticipare l’efficacia della revoca se questa tocca
+utenti di elementi d’indirizzo in servizio o se lo esigono importanti ragioni tecniche
+o economiche.17
+2 La revoca degli elementi d’indirizzo comporta automaticamente la revoca degli
+
+elementi d’indirizzo subordinati.
 
 Capitolo 1a:18
 Delega della gestione e dell’attribuzione di elementi d’indirizzo a terzi
@@ -332,24 +336,24 @@ Modifica dell’autorizzazione e del contratto
 
 zioni dell’autorizzazione o del contratto alle mutate condizioni di fatto o di diritto, se
 tale modifica è necessaria per tutelare interessi pubblici preponderanti.
-2 Il delegato riceve un indennizzo adeguato se la modifica dell’autorizzazione o del
-
-contratto gli causa un danno finanziario in relazione ai compiti di gestione e attribuzione di elementi d’indirizzo a lui delegati. Questo indennizzo non comprende la
-compensazione del mancato guadagno.19
-
+17
 18
-19
 
+Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
 Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002
 (RU 2002 273).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
 
 5
 
 784.104
-Art. 13e
 
 Telecomunicazioni
+
+2 Il delegato riceve un indennizzo adeguato se la modifica dell’autorizzazione o del
+
+contratto gli causa un danno finanziario in relazione ai compiti di gestione e attribuzione di elementi d’indirizzo a lui delegati. Questo indennizzo non comprende la
+compensazione del mancato guadagno.19
+Art. 13e
 
 Gestione e attribuzione di elementi d’indirizzo da parte dei delegati
 
@@ -392,7 +396,27 @@ Prezzo
 Fatto salvo l’articolo 40 capoversi 3 e 4 LTC, i delegati fissano liberamente il prezzo
 dei loro servizi di gestione e di attribuzione di elementi d’indirizzo purché esista una
 concorrenza efficace sul mercato interessato.
+
+19
+20
+21
+22
+
+6
+
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+RS 784.101.1
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+
+Elementi d’indirizzo
+
 Art. 13i
+
+784.104
 
 Vigilanza
 
@@ -403,21 +427,6 @@ di diritto privato e collaborare con esse.
 2 Di regola esso controlla una volta l’anno il modo in cui i delegati gestiscono gli
 
 elementi d’indirizzo.
-
-20
-21
-22
-
-6
-
-RS 784.101.1
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-
-Elementi d’indirizzo
-
-784.104
-
 3 Se vi è motivo di supporre che un delegato non rispetti più gli obblighi derivanti
 
 dalla presente ordinanza, dalle sue disposizioni d’esecuzione oppure dall’autorizzazione o dal contratto, l’UFCOM effettua una verifica. Il delegato deve garantire
@@ -461,7 +470,23 @@ cessa ogni attività o va in fallimento.
 2 Può revocare l’autorizzazione o disdire il contratto versando un indennizzo appro-
 
 priato al delegato se le condizioni di fatto o di diritto sono cambiate e se la revoca o
-la disdetta è necessaria per tutelare interessi pubblici preponderanti. Questo indennizzo non comprende la compensazione del mancato guadagno. Tiene conto dell’importo ricevuto da parte del delegato secondo il capoverso 5 lettera b per l’assistenza
+la disdetta è necessaria per tutelare interessi pubblici preponderanti. Questo indennizzo non comprende la compensazione del mancato guadagno. Tiene conto dell’im-
+
+23
+24
+
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+
+7
+
+784.104
+
+Telecomunicazioni
+
+porto ricevuto da parte del delegato secondo il capoverso 5 lettera b per l’assistenza
 fornita.
 3 L’UFCOM può assumere il compito della gestione e dell’attribuzione degli ele-
 
@@ -471,19 +496,6 @@ svolgimento dell’attività delegata.
 4 I titolari mantengono nei confronti del nuovo delegato o dell’UFCOM le loro
 
 pretese sugli elementi d’indirizzo che sono stati loro attribuiti.
-
-23
-24
-
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-
-7
-
-784.104
-
-Telecomunicazioni
-
 5 Il delegato, o in caso di fallimento la massa fallimentare, è tenuto a collaborare e a
 
 fornire al nuovo delegato o all’UFCOM tutto l’aiuto e l’assistenza tecnica e organizzativa necessaria a garantire la continuità e la sicurezza della gestione degli elementi
@@ -528,6 +540,15 @@ di gestione di parametri di comunicazione oppure a collaborare alla loro elabora
 2 Esso stabilisce i piani di numerazione ed emana le prescrizioni di gestione dei
 
 parametri di comunicazione proposte dai delegati. Li rende pubblici.
+25
+
+8
+
+RS 235.1
+
+Elementi d’indirizzo
+
+784.104
 
 Sezione 2: Nomi di dominio che dipendono dal dominio «.ch»
 Art. 14
@@ -538,17 +559,7 @@ Le presenti disposizioni sui nomi di dominio disciplinano la gestione e l’attr
 dei domini Internet di secondo livello che dipendono dal dominio «.ch» (domini
 «.ch»). L’UFCOM può, se necessario, estendere l’applicazione di determinate regole
 a livelli inferiori.
-25
-
-8
-
-RS 235.1
-
-Elementi d’indirizzo
-
 Art. 14a
-
-784.104
 
 Gestore del registro
 
@@ -609,6 +620,13 @@ tura sufficiente delle sue attività di gestione e di attribuzione di nomi di do
 3 Fatti salvi i casi di mancato pagamento e di solvibilità dubbia, il gestore del regi-
 
 stro è tenuto a offrire i suoi servizi a tutti gli utenti ai sensi dell’articolo 1 lettera a
+
+9
+
+784.104
+
+Telecomunicazioni
+
 dell’ordinanza del 9 marzo 200726 sui servizi di telecomunicazione.27 In caso di
 mancato pagamento o di solvibilità dubbia, può esigere delle garanzie rimunerate al
 tasso d’interesse applicato ai conti di risparmio. L’importo di queste garanzie non
@@ -618,18 +636,6 @@ registro.
 
 dente con una stabile organizzazione sul territorio svizzero un contratto volto alla
 conservazione, a beneficio dell’UFCOM, del sistema di registrazione e di gestione
-26
-27
-
-RS 784.101.1
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-
-9
-
-784.104
-
-Telecomunicazioni
-
 dei nomi di dominio con tutti i dati e le informazioni relativi ai titolari dei nomi di
 dominio e le caratteristiche soprattutto tecniche dei nomi di dominio attribuiti.
 L’UFCOM è autorizzato a dare istruzioni al mandatario, esercitare o far esercitare il
@@ -669,6 +675,32 @@ Relazioni giuridiche e approvazione delle condizioni generali
 
 ri di dominio sono disciplinate dalle disposizioni di diritto privato. Nelle sue relazioni contrattuali con i richiedenti e i titolari dei nomi di dominio, il gestore del
 registro, rispetta i principi e gli obblighi di diritto pubblico.
+26
+27
+28
+29
+30
+31
+32
+
+10
+
+RS 784.101.1
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+RS 291
+[RU 1991 2435 2436, 1993 2058, 1998 1469, 2005 3567, 2007 1339). Vedi ora la
+conv. del 30 ott. 2007 (RS 0.275.12).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+
+Elementi d’indirizzo
+
+784.104
+
 2 Il gestore del registro stabilisce le condizioni generali della sua offerta di servizi,
 
 specialmente i prezzi, e le sottopone all’UFCOM per approvazione. Quest’ultimo
@@ -679,25 +711,7 @@ dall’UFCOM.
 non sottostanno ad approvazione. L’UFCOM disciplina le modalità amministrative.
 4 Il gestore del registro pubblica le condizioni generali della sua offerta di servizi.
 
-28
-29
-30
-31
-32
-
-10
-
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-RS 291
-RS 0.275.11
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-
-Elementi d’indirizzo
-
 Art. 14cbis 33
-
-784.104
 
 Prezzi dei servizi
 
@@ -742,24 +756,15 @@ progetti designati con gli importi accordati e i nomi dei beneficiari.
 4 Al termine del periodo di delega il restante importo in eccesso è interamente versa-
 
 to all’UFCOM entro un mese.
-Art. 14cquater 35 Offerta di servizi all’ingrosso
-1 Il gestore del registro è tenuto a fornire un’offerta di servizi all’ingrosso a coloro
-
-che intendono attribuire nomi di dominio a terzi e gestirli per conto di questi ultimi
-se soddisfano le condizioni tecniche e amministrative previste a tale scopo. Questa
-offerta deve essere attrattiva sia sotto il profilo dei prezzi che dei servizi offerti.
 
 33
 
 34
-35
 
 Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039). Nuovo testo giusta il
 n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845). I cpv. 1–3
 sono in vigore dal 1° gen. 2010 sino al 31 marzo 2015.
 Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
-Originario art. 14cter. Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
-(RU 2007 1039). I cpv. 2 e 3 sono in vigore dal 1° gen. 2008.
 
 11
 
@@ -767,6 +772,12 @@ Originario art. 14cter. Introdotto dal n. I dell’O del 9 mar. 2007, in vigore 
 
 Telecomunicazioni
 
+Art. 14cquater 35 Offerta di servizi all’ingrosso
+1 Il gestore del registro è tenuto a fornire un’offerta di servizi all’ingrosso a coloro
+
+che intendono attribuire nomi di dominio a terzi e gestirli per conto di questi ultimi
+se soddisfano le condizioni tecniche e amministrative previste a tale scopo. Questa
+offerta deve essere attrattiva sia sotto il profilo dei prezzi che dei servizi offerti.
 2 Il gestore del registro non può subordinare il trasferimento da parte di un titolare
 
 del suo nome di dominio a un terzo che beneficia di un’offerta di servizi all’ingrosso
@@ -809,7 +820,27 @@ stato della tecnica (art. 14i).
 
 accessibile mediante procedura di richiamo o pubblicarlo in un altro modo. Le
 clausole e gli allegati contenenti segreti commerciali non sono comunicati.38
+
+35
+36
+37
+38
+
+12
+
+Originario art. 14cter. Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039). I cpv. 2 e 3 sono in vigore dal 1° gen. 2008.
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+
+Elementi d’indirizzo
+
 Art. 14f
+
+784.104
 
 Gestione e attribuzione di nomi di dominio
 
@@ -821,23 +852,6 @@ dell’ordine delle richieste.
 del nome di dominio. Le controversie relative ai diritti privati che terzi detengono
 sull’indicazione alfanumerica di un nome di dominio sono disciplinate dal diritto
 civile.39
-
-36
-37
-38
-39
-
-12
-
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-
-Elementi d’indirizzo
-
-784.104
-
 3 L’articolo 4 capoversi 2, 3 lettere a, abis, c e 4, nonché gli articoli 5, 7 capoverso 2,
 
 8, 9 e 11 capoversi 1 lettera c e 3 non si applicano alla gestione e all’attribuzione dei
@@ -870,28 +884,18 @@ Blocco di un nome di dominio in caso di sospetto abuso
 l’attribuzione a un server di nomi se:
 a.
 
-sussiste il sospetto fondato che questo nome di dominio sia utilizzato per:
-1. appropriarsi di dati degni di protezione tramite metodi illegali, o
-2. diffondere software dannosi; e
-
-b.
-
-un ente per la lotta contro la cibercriminalità riconosciuto dall’UFCOM ha
-presentato una richiesta di blocco del nome di dominio.
-
-2 Il gestore del registro può bloccare un nome di dominio e sopprimere la sua attri-
-
-buzione a un server di nomi per un massimo di cinque giorni lavorativi se, pur
-essendo adempiute le condizioni del capoverso 1 lettera a, manca la richiesta di
-blocco da parte di un ente conformemente al capoverso 1 lettera b. Al termine dei
-cinque giorni, esso sospende ogni misura non confermata da una richiesta di un ente
-ai sensi del capoverso 1 lettera b.
-
+39
 40
 41
 42
 43
 
+sussiste il sospetto fondato che questo nome di dominio sia utilizzato per:
+1. appropriarsi di dati degni di protezione tramite metodi illegali, o
+2. diffondere software dannosi; e
+
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5845).
 Introdotto dal n. I dell’all. all’O del 4 nov. 2009, in vigore dal 1° gen. 2010
@@ -903,9 +907,20 @@ Introdotto dal n. I dell’all. all’O del 4 nov. 2009, in vigore dal 1° gen. 
 13
 
 784.104
+b.
 
 Telecomunicazioni
 
+un ente per la lotta contro la cibercriminalità riconosciuto dall’UFCOM ha
+presentato una richiesta di blocco del nome di dominio.
+
+2 Il gestore del registro può bloccare un nome di dominio e sopprimere la sua attri-
+
+buzione a un server di nomi per un massimo di cinque giorni lavorativi se, pur
+essendo adempiute le condizioni del capoverso 1 lettera a, manca la richiesta di
+blocco da parte di un ente conformemente al capoverso 1 lettera b. Al termine dei
+cinque giorni, esso sospende ogni misura non confermata da una richiesta di un ente
+ai sensi del capoverso 1 lettera b.
 3 Esso informa immediatamente il titolare, per via elettronica, dell’avvenuto blocco.
 Chiede nel contempo al titolare di indicare, se necessario, un indirizzo postale valido
 in Svizzera e di identificarsi entro 30 giorni. Il gestore del registro revoca il nome di
@@ -950,6 +965,13 @@ controversie, le regole procedurali e la nomina dei membri chiamati a decidere
 devono essere approvate dall’UFCOM. Quest’ultimo si consulta previamente
 l’Istituto federale della proprietà intellettuale e l’Ufficio federale di giustizia.
 4 È fatta salva un’azione legale dinanzi al giudice civile.
+
+14
+
+Elementi d’indirizzo
+
+784.104
+
 5 Il gestore del registro è autorizzato a pubblicare o a far pubblicare le decisioni
 
 pronunciate dal servizio per la composizione delle controversie. La pubblicazione
@@ -963,19 +985,6 @@ Dati messi a disposizione del pubblico
 seguenti dati devono figurare nella banca dati pubblica centralizzata di cui
 all’articolo 14a capoverso 2 lettera d:
 a.45 l’indicazione del nome di dominio attribuito e del corrispondente ACEstring;
-
-44
-45
-
-14
-
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
-
-Elementi d’indirizzo
-
-784.104
-
 b.
 
 il nome completo del titolare del nome di dominio in questione;
@@ -1005,6 +1014,29 @@ Art. 14i
 Verifica
 
 L’UFCOM verifica periodicamente se il sistema del gestore del registro unico previsto agli articoli 14 e seguenti è adatto alle esigenze della società, del mondo economico e allo stato della tecnica.
+
+44
+45
+46
+47
+48
+
+Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005
+(RU 2005 691).
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° ago. 2005
+(RU 2005 691).
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° ago. 2005
+(RU 2005 691).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5845).
+
+15
+
+784.104
+
+Telecomunicazioni
+
 Art. 15
 Abrogato
 
@@ -1017,26 +1049,6 @@ Campo d’applicazione
 
 d’indirizzo utilizzati per i servizi di contenuto SMS e MMS (numeri brevi per servizi
 SMS e MMS).
-
-46
-47
-48
-49
-
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° ago. 2005
-(RU 2005 691).
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° ago. 2005
-(RU 2005 691).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5845).
-Introdotta dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-
-15
-
-784.104
-
-Telecomunicazioni
-
 2 L’UFCOM
 
 può emanare disposizioni d’esecuzione in merito agli elementi
@@ -1070,6 +1082,13 @@ Obblighi
 1 I titolari di un’autorizzazione per la gestione e l’attribuzione di numeri brevi per i
 
 servizi SMS e MMS sono tenuti a:
+
+49
+50
+51
+
+16
+
 a.
 
 mettere a punto procedure di gestione e d’attribuzione trasparenti, non
@@ -1081,7 +1100,16 @@ b.
 raccogliere e mantenere aggiornati i dati relativi ai titolari dei numeri brevi
 da loro attribuiti per i servizi SMS e MMS;
 
+Introdotta dal n. I dell’O del 19 gen. 2005, in vigore dal 1° ott. 2005 (RU 2005 691).
+Introdotto dal n. I dell’all. all’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5845).
+Entrato in vigore il 1° ott. 2005.
+
+Elementi d’indirizzo
+
 c.
+
+784.104
 
 garantire una gestione efficiente dei numeri brevi per i servizi SMS e MMS,
 in particolare prevedendo un dispositivo di riciclaggio dei numeri non utilizzati o non più utilizzati.
@@ -1090,24 +1118,7 @@ in particolare prevedendo un dispositivo di riciclaggio dei numeri non utilizzat
 a contenuto erotico o pornografico e si assicurano che tali servizi siano offerti unicamente tramite i numeri di questo gruppo.52
 3 …53
 
-50
-51
-52
-53
-
-16
-
-Introdotto dal n. I dell’all. all’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5845).
-Entrato in vigore il 1° ott. 2005.
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Abrogato dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-
-Elementi d’indirizzo
-
 Art. 15e54
-
-784.104
 
 Attribuzione
 
@@ -1151,6 +1162,23 @@ in caso di offerte di servizi che esigono una previa accettazione e che possono 
 
 2 Questi dati devono essere accessibili mediante una procedura di richiamo.
 
+52
+53
+54
+55
+
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+Entrato in vigore il 1° ott. 2005.
+Entrato in vigore il 1° ott. 2005.
+
+17
+
+784.104
+
+Telecomunicazioni
+
 Capitolo 2:
 Elementi d’indirizzo del piano di numerazione E.16456
 Sezione 1: Indicativi
@@ -1166,31 +1194,12 @@ Attribuzione
 
 1 L’UFCOM può attribuire indicativi ai fornitori di servizi di telecomunicazione per:
 
-54
-55
-56
-57
-
 a.
 
 consentire il passaggio da una rete di telecomunicazione a un’altra;
 
-b.57
-
-consentire l’accesso a servizi speciali;
-
-Entrato in vigore il 1° ott. 2005.
-Entrato in vigore il 1° ott. 2005.
-Raccomandazione dell’UIT-T, che può essere ottenuta presso l’Unione internazionale
-delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-
-17
-
-784.104
+b.57 consentire l’accesso a servizi speciali;
 c.
-
-Telecomunicazioni
 
 assicurare l’esercizio interno della rete da parte del fornitore di servizi;
 
@@ -1209,6 +1218,30 @@ possono o devono utilizzare senza attribuzione formale.59
 
 zione formale.60
 3 L’UFCOM emana le relative prescrizioni tecniche e amministrative.61
+
+56
+57
+58
+59
+60
+61
+
+18
+
+Raccomandazione dell’UIT-T, che può essere ottenuta presso l’Unione internazionale
+delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+Introdotta dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+Nuovo testo giusta il n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001
+(RU 2001 2726).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+
+Elementi d’indirizzo
+
+784.104
 
 Sezione 2:
 Numeri di chiamata attribuiti sotto forma di blocchi di numeri62
@@ -1242,27 +1275,7 @@ lo giustificano importanti motivi tecnici o economici.
 
 3 L’UFCOM stabilisce le condizioni per l’attribuzione.
 
-58
-59
-60
-61
-62
-63
-
-18
-
-Introdotta dal n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2726).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Nuovo testo giusta il n. I dell’O del 19 ott. 2005 (RU 2005 691).
-Abrogato dal n. I dell’O del 22 giu. 2005, con effetto dal 1° ago. 2005 (RU 2005 3383).
-
-Elementi d’indirizzo
-
 Art. 21
-
-784.104
 
 Contenuto della domanda
 
@@ -1295,6 +1308,10 @@ Obbligo d’informare
 1 Il titolare di serie di numeri deve fornire all’UFCOM, per la fine di ogni anno
 
 civile, le seguenti informazioni su ogni serie di numeri:
+
+62
+63
+
 a.
 
 la quantità di numeri attribuiti ai propri utenti;
@@ -1310,6 +1327,16 @@ la quantità di numeri portati;
 d.
 
 la quantità di numeri liberi.
+
+Nuovo testo giusta il n. I dell’O del 19 ott. 2005, in vigore dal 1° feb. 2005
+(RU 2005 691).
+Abrogato dal n. I dell’O del 22 giu. 2005, con effetto dal 1° ago. 2005 (RU 2005 3383).
+
+19
+
+784.104
+
+Telecomunicazioni
 
 1bis L’UFCOM può richiedere ulteriori informazioni oltre a quelle menzionate nel
 capoverso 1.64
@@ -1340,19 +1367,7 @@ gli forniscano le informazioni di cui all’articolo 22.
 numeri ai servizi prepagati, deve sorvegliare che tali numeri siano utilizzati. Se
 durante 24 mesi non vengono stabilite comunicazioni da e verso uno di questi numeri, il titolare deve mettere tale numero fuori servizio e, al più tardi dodici mesi dopo,
 metterlo a disposizione per l’attribuzione a un nuovo cliente.65
-
-64
-65
-
-Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-Introdotto dal n. I dell’O del 19 feb. 2003 (RU 2003 397).
-
-19
-
-784.104
 Art. 24
-
-Telecomunicazioni
 
 Revoca
 
@@ -1371,6 +1386,24 @@ senza attribuzione formale ed emana le relative prescrizioni tecniche e amminist
 2 Non viene riscossa alcuna tassa per la gestione dei numeri di chiamata senza attri-
 
 buzione formale.
+
+64
+65
+66
+67
+68
+
+20
+
+Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+Introdotto dal n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
+Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+Abrogato dal n. I dell’O del 19 gen. 2005, con effetto dal 1° feb. 2005 (RU 2005 691).
+
+Elementi d’indirizzo
+
+784.104
 
 Sezione 2b: Numeri di chiamata attribuiti individualmente69
 Art. 24b70
@@ -1396,34 +1429,6 @@ Numeri gratuiti
 
 dono utilizzarli per il servizio corrispondente. Le domande di attribuzione sono
 trattate nell’ordine cronologico d’inoltro all’UFCOM.
-66
-67
-68
-69
-70
-71
-72
-73
-74
-
-20
-
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-Abrogato dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Nuovo testo giusta il n. I
-dell’O del 19 gen. 2005 (RU 2005 691).
-Abrogato dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726). Nuovo testo giusta il n. I
-dell’O del 19 gen. 2005 (RU 2005 691).
-
-Elementi d’indirizzo
-
-784.104
-
 2 La domanda di attribuzione deve contenere almeno le seguenti indicazioni:
 
 a.
@@ -1446,7 +1451,35 @@ dell’UFCOM e le disposizioni della decisione d’attribuzione.75
 3 Il titolare di un numero attribuito individualmente deve, su domanda, indicare
 
 all’UFCOM quali prestazioni forniva in un determinato momento.76
+
+69
+70
+71
+72
+73
+74
+75
+76
+
+Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Nuovo testo giusta il n. I
+dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726). Nuovo testo giusta il n. I
+dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+Introdotto dal n. I dell’all. all’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5845).
+Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+
+21
+
+784.104
 Art. 24d77
+
+Telecomunicazioni
 
 Indicazione alfanumerica
 
@@ -1476,29 +1509,6 @@ connessione Internet allo scopo di fatturare beni e prestazioni.80
 tipo 00800 devono essere gratuite per chi chiama. Sono fatte salve le eventuali tasse
 riscosse per l’utilizzo di un collegamento senza contratto d’abbonamento, per esempio di un telefono pubblico o di un collegamento mobile con costi di comunicazione
 prepagati.
-75
-76
-77
-78
-79
-80
-
-Introdotto dal n. I dell’all. all’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5845).
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra.
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
-(RU 2005 3383).
-
-21
-
-784.104
-
-Telecomunicazioni
-
 3 L’UFCOM
 
 determina le altre condizioni d’utilizzazione dei numeri attribuiti
@@ -1516,7 +1526,27 @@ proroga di tale termine.
 2 Il fornitore di servizi di telecomunicazione presso il quale un numero attribuito
 
 individualmente è messo fuori servizio, deve annunciare all’UFCOM la data della
-messa fuori servizio. Se non è rimesso in servizio da un fornitore di servizi di telecomunicazione entro 30 giorni dalla messa fuori servizio, il numero attribuito individualmente viene considerato revocato e può essere riattribuito dall’UFCOM.
+messa fuori servizio. Se non è rimesso in servizio da un fornitore di servizi di telecomunicazione entro 30 giorni dalla messa fuori servizio, il numero attribuito indi77
+78
+79
+80
+81
+
+22
+
+Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra.
+Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
+(RU 2005 3383).
+Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+
+Elementi d’indirizzo
+
+784.104
+
+vidualmente viene considerato revocato e può essere riattribuito dall’UFCOM.
 Questa disposizione non si applica alla messa fuori servizio di cui all’articolo 11
 capoverso 2.
 Art. 24g82
@@ -1543,25 +1573,7 @@ L’UFCOM emana le prescrizioni tecniche e amministrative necessarie.
 2 I fornitori di servizi di telecomunicazione possono parimenti bloccare l’accesso ai
 
 numeri internazionali composti automaticamente per il tramite di PC-dialer o webdialer. Essi devono verificare almeno ogni 30 giorni se il bloccaggio è ancora giustificato.
-
-81
-82
-83
-84
-
-22
-
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
-(RU 2005 3383).
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-
-Elementi d’indirizzo
-
 Art. 24i85
-
-784.104
 
 Riattribuzione
 
@@ -1580,6 +1592,26 @@ momento in tutta la Svizzera e nelle tre lingue ufficiali.86
 2 Più fornitori di servizi devono utilizzare lo stesso numero breve se intendono
 
 offrire un servizio analogo.
+82
+83
+84
+85
+86
+
+Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
+(RU 2005 3383).
+Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5845).
+
+23
+
+784.104
+
+Telecomunicazioni
+
 3 L’Ufficio
 
 può concedere eccezioni se l’obbligo di fornire il servizio in ogni
@@ -1611,13 +1643,6 @@ Servizi d’emergenza
 1 I seguenti numeri brevi sono a disposizione dei servizi d’emergenza; devono essere
 
 gestiti da organizzazioni riconosciute dalle autorità competenti89:
-
-85
-86
-87
-88
-89
-
 a.
 
 112: servizio d’emergenza europeo;
@@ -1625,18 +1650,6 @@ a.
 b
 
 117: polizia, chiamata di soccorso;
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5845).
-Introdotto dal n. I dell’O del 19 feb. 2003 (RU 2003 397).
-Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
-Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-
-23
-
-784.104
-
-Telecomunicazioni
 
 c.
 
@@ -1661,7 +1674,28 @@ Servizi di salvataggio e di soccorso stradale
 L’UFCOM può attribuire un numero breve a chiunque intende fornire servizi di
 pubblica utilità nell’ambito delle attività di salvataggio e di soccorso stradale che
 richiedono l’intervento immediato di specialisti sul posto.
+87
+88
+89
+90
+91
+
+24
+
+Introdotto dal n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
+Nuovo testo giusta il n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003
+(RU 2003 397).
+Nuovo testo giusta il n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000
+(RU 2000 1093).
+Introdotta dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5845).
+
+Elementi d’indirizzo
+
 Art. 30
+
+784.104
 
 Servizi d’informazione in materia di sicurezza
 
@@ -1692,29 +1726,6 @@ d’informazione sugli elenchi svizzeri degli abbonati al servizio telefonico pu
 1bis Il numero attribuito può essere utilizzato per la messa a disposizione di servizi
 d’informazione basati sui servizi a valore aggiunto (servizi connessi). L’UFCOM
 determina i servizi connessi autorizzati.95
-
-90
-91
-92
-93
-94
-95
-
-24
-
-Introdotta dal n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5845).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5845).
-Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 4775).
-Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726).
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-
-Elementi d’indirizzo
-
-784.104
-
 2 Presentando la domanda, il fornitore deve dimostrare in modo credibile che la
 quantità di chiamate nell’ambito del servizio che intende fornire ogni anno ammonterà almeno all’1 per cento del totale delle chiamate annue effettuate verso i numeri
 brevi dei servizi d’informazione sugli elenchi.96
@@ -1724,7 +1735,32 @@ breve può essere revocato.97
 L’UFCOM può prevedere eccezioni.98
 4 L’UFCOM emana le necessarie prescrizioni tecniche e amministrative.
 
+92
+93
+94
+95
+96
+97
+98
+
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5845).
+Abrogato dal n. I dell’O del 5 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 4775).
+Introdotto dal n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001
+(RU 2001 2726).
+Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5845).
+Nuovo testo giusta il n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003
+(RU 2003 397).
+Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+
+25
+
+784.104
 Art. 31b99
+
+Telecomunicazioni
 
 Numeri brevi per i servizi armonizzati a livello europeo
 
@@ -1755,28 +1791,7 @@ numero breve 1145.
 2 Per l’attribuzione e la gestione del numero breve 1145 non sono riscosse tasse
 
 amministrative.
-
-96
-
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5845).
-97
-Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
-98
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-99
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-100 Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
-101 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5845).
-102 RS 784.101.1
-
-25
-
-784.104
 Art. 33
-
-Telecomunicazioni
 
 Libera scelta dei fornitori per le comunicazioni nazionali
 e internazionali
@@ -1792,6 +1807,25 @@ Obbligo d’informare
 
 fornitore (codici di selezione), devono comunicare all’UFCOM, per la fine di ogni
 anno civile, il numero annuo di chiamate ricevute.103
+
+99
+100
+101
+
+Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5845).
+102 RS 784.101.1
+103 Nuovo testo giusta il n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003
+(RU 2003 397).
+
+26
+
+Elementi d’indirizzo
+
+784.104
+
 2 L’UFCOM può esigere dal fornitore di servizi di telecomunicazione, grazie al cui
 
 supporto il titolare di un numero breve offre il proprio servizio, di certificare la
@@ -1836,22 +1870,7 @@ momento in cui il 75 per cento dei DNIC attribuiti alla Svizzera è occupato.
 5 L’UFCOM esamina le domande di attribuzione di un decimo di DNIC nell’ordine
 
 cronologico di inoltro all’Ufficio e fintanto che vi sono DNIC attribuiti alla Svizzera.105
-
-103
-104
-
-Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
-Raccomandazione dell’UIT-T, che può essere ottenuta presso l’Unione internazionale
-delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-105 Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-
-26
-
-Elementi d’indirizzo
-
 Art. 36
-
-784.104
 
 Riattribuzione
 
@@ -1866,6 +1885,19 @@ Attribuzione di un nome ADMD
 1 L’UFCOM attribuisce al richiedente il nome ADMD richiesto, a condizione che
 
 questo nome non sia stato attribuito a nessun altro fornitore di servizi di telecomunicazione in Svizzera.
+104
+
+Raccomandazione dell’UIT-T, che può essere ottenuta presso l’Unione internazionale
+delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+105 Nuovo testo giusta il n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000
+(RU 2000 1093).
+
+27
+
+784.104
+
+Telecomunicazioni
+
 2 Non verifica se il richiedente ha il diritto di utilizzare il nome richiesto.
 3 Il titolare di un nome ADMD deve verificare, prima di collegare un PRMD, se
 
@@ -1914,12 +1946,7 @@ d.
 fare in modo che si possa accedere in ogni momento in modo online ai dati
 relativi agli indirizzi aggiornati dei gestori di second level DSA.
 
-27
-
-784.104
 Art. 40
-
-Telecomunicazioni
 
 Attribuzione di indirizzi NSAP
 
@@ -1933,7 +1960,22 @@ svizzera SN 074 020108.
 3 L’attribuzione degli indirizzi NSAP nel formato ISO-ICD si basa sulle prescrizioni
 
 tecniche e amministrative dell’UFCOM.
+106
+
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+107 Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
+internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
+108 Questa norma può essere ottenuta presso l’Associazione svizzera di normalizzazione
+(snv), Mühlebachstrasse 54, 8008 Zurigo; www.snv.ch
+
+28
+
+Elementi d’indirizzo
+
 Art. 41
+
+784.104
 
 Impiego e cessione di settori di indirizzi NSAP
 
@@ -1965,38 +2007,6 @@ Attribuzione di un object identifier
 1 L’UFCOM attribuisce al richiedente un object identifier, che dipende dai nodi
 
 attribuiti alla Svizzera, se:
-106
-107
-108
-109
-110
-111
-112
-113
-
-28
-
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
-internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
-Questa norma può essere ottenuta presso l’Associazione svizzera di normalizzazione,
-Mühlebachstrasse 54, 8008 Zurigo.
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
-internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 378).
-Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
-internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 378).
-
-Elementi d’indirizzo
-
-784.104
-
 a.
 
 esso è utilizzato conformemente alle norme internazionali;
@@ -2009,6 +2019,36 @@ delle stesso tipo.114
 2 Definisce la struttura degli object identifier che dipendono dai nodi attribuiti alla
 
 Svizzera.115
+
+109
+110
+111
+112
+113
+114
+115
+
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
+internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 378).
+Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
+internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 378).
+Nuovo testo giusta il n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001
+(RU 2001 2726).
+Nuovo testo giusta il n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001
+(RU 2001 2726).
+
+29
+
+784.104
+
+Telecomunicazioni
+
 3 L’attribuzione
 
 degli object identifier si basa sulla raccomandazione UIT-T
@@ -2047,8 +2087,11 @@ Attribuzione di un NSPC
 1 L’UFCOM gestisce e attribuisce i codici dei punti di segnalazione nazionali della
 
 rete intermedia (NI=11).
-114
-115
+2 Il gestore di un impianto di telecomunicazione gestisce i punti di segnalazione
+
+della propria
+dell’UIT-T124.
+
 116
 117
 118
@@ -2057,34 +2100,9 @@ rete intermedia (NI=11).
 121
 122
 123
+124
 
-Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2726).
-Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2726).
-Questa raccomandazione è ottenibile presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Questa norma è ottenibile presso il Segretariato dell’Organizzazione internazionale
-di normalizzazione, 1, Rue de Varembé, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 378).
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 378).
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-
-29
-
-784.104
-
-Telecomunicazioni
-
-2 Il gestore di un impianto di telecomunicazione gestisce i punti di segnalazione
-
-della propria
-dell’UIT-T124.
+30
 
 rete
 
@@ -2092,15 +2110,37 @@ rete
 
 conformemente
 
-Art. 47125
-
-Attribuzione di un MNC
-
 alla
 
 raccomandazione
 
 Q.705
+
+Questa raccomandazione è ottenibile presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa norma è ottenibile presso il Segretariato dell’Organizzazione internazionale
+di normalizzazione, 1, Rue de Varembé, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005
+(RU 2005 691).
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 378).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 378).
+Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+
+Elementi d’indirizzo
+
+Art. 47125
+
+784.104
+
+Attribuzione di un MNC
 
 1 Su richiesta, l’UFCOM attribuisce a un fornitore di servizi di telecomunicazione un
 
@@ -2138,37 +2178,7 @@ Q.763131 dell’UIT-T.
 
 lock CUG in base alla successione in cui sono state ricevute e fintanto che vi sono
 codici Interlock CUG attribuiti alla Svizzera.
-
-124
-125
-126
-127
-128
-129
-130
-131
-
-30
-
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 378).
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5845).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4775).
-Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 4775).
-Introdotto dal n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-
-Elementi d’indirizzo
-
 Art. 47b132
-
-784.104
 
 Attribuzione di un T-MNC per le reti di radiocomunicazione
 PMR/PAMR
@@ -2177,23 +2187,64 @@ PMR/PAMR
 
 Tetra Mobile Network Code conformemente alla norma ETS 300 392-1
 dell’ETSI133.
+
+125
+126
+127
+128
+129
+130
+131
+132
+133
+
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 378).
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5845).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4775).
+Introdotto dal n. I dell’O del 5 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 4775).
+Introdotto dal n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Introdotto dal n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
+Questa norma è ottenibile presso l’Istituto europeo delle norme di telecomunicazione,
+650 route des Lucioles, 06921 Sophia Antipolis, Francia.
+
+31
+
+784.104
+
+Telecomunicazioni
+
 2 L’UFCOM esamina le domande d’attribuzione di un T-MNC in base all’ordine
 
 cronologico in cui sono pervenute e fintanto che vi sono T-MNC attribuiti alla
 Svizzera.
+Art. 47c134
+
+Attribuzione di un indicativo di chiamata per la trasmissione dati
+sulle frequenze di radiocomunicazione ad uso generale
+
+Su richiesta, l’UFCOM attribuisce un indicativo di chiamata secondo l’appendice 42
+del Regolamento delle radiocomunicazioni del 17 novembre 1995135 per la trasmissione dati sulle frequenze di radiocomunicazione ad uso generale conformemente al
+protocollo di trasmissione dati a pacchetto (packet radio).
 Art. 48
 
 Attribuzione di un codice del fabbricante
 
 Su richiesta, l’UFCOM attribuisce un codice del fabbricante conformemente alla
-raccomandazione T.35 dell’UIT-T134.
-Art. 49135
+raccomandazione T.35 dell’UIT-T136.
+Art. 49137
 
 Attribuzione di un codice di esercente
 
 1 Chiunque intende utilizzare un codice di esercente secondo la raccomandazione
 
-UIT-T M.1400136, deve inoltrare una domanda all’UFCOM.
+UIT-T M.1400138, deve inoltrare una domanda all’UFCOM.
 2 Se la domanda adempie le condizioni richieste, l’UFCOM la trasmette all’orga-
 
 nismo internazionale competente per l’attribuzione.
@@ -2214,23 +2265,24 @@ immediatamente l’UFCOM.
 
 nanti per l’attribuzione.
 
-132
-133
+134
+135
+136
 
-Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726).
-Questa norma è ottenibile presso l’Istituto europeo delle norme di telecomunicazione,
-650 route des Lucioles, 06921 Sophia Antipolis, Francia.
-134 Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6581).
+RS 0.784.403.1
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
 telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-135 Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-136 Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+137 Nuovo testo giusta il n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000
+(RU 2000 1093).
+138 Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
 telecomunicazioni, Place des Nations, 1211 Ginevra 20.
 
-31
+32
+
+Elementi d’indirizzo
 
 784.104
-
-Telecomunicazioni
 
 Capitolo 5: Disposizioni finali
 Sezione 1: Esecuzione
@@ -2242,10 +2294,10 @@ presente ordinanza si applica in Svizzera.
 2 Può concludere accordi internazionali di natura tecnica o amministrativa che rien-
 
 trano nel campo di applicazione della presente ordinanza.
-3 …137
+3 …139
 
 Sezione 2: Disposizioni transitorie
-Art. 53138
+Art. 53140
 
 Adeguamento delle condizioni generali del gestore del registro
 dei nomi di dominio che dipendono dal dominio «.ch»
@@ -2253,7 +2305,7 @@ dei nomi di dominio che dipendono dal dominio «.ch»
 Il gestore del registro adegua le condizioni generali della sua offerta di servizi e le
 sottopone all’UFCOM per approvazione (art. 14c cpv. 2) entro tre mesi a decorrere
 dall’entrata in vigore degli articoli 14f capoverso 3bis e 14fbis.
-Art. 54139
+Art. 54141
 
 Numeri brevi
 
@@ -2264,39 +2316,14 @@ civile non è raggiunto il numero di 500 000 chiamate, il numero in questione è
 messo definitivamente fuori servizio entro un anno. Non è consentito rilevare i
 numeri né assegnarli ad altri titolari.
 
-137
-138
-
-Abrogato dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5845).
-139 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5845).
-
-32
-
-Elementi d’indirizzo
-
-784.104
-
-Art. 54a140
-Art. 55 e 56141
-Art. 56a142
-Art. 56b e 56c 143
-
-Sezione 3: Entrata in vigore
-Art. 57
-La presente ordinanza entra in vigore il 1° gennaio 1998.
-
+139
 140
 
-Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Abrogato dal n. I dell’O
-del 9 mar. 2007 (RU 2007 1039).
-141 Abrogati dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
-142 Introdotto dal n. I dell’O del 19 dic. 2001 (RU 2002 273). Abrogato dal n. I dell’O
-del 9 mar. 2007 (RU 2007 1039).
-143 Introdotti dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Abrogati dal n. I dell’O
-del 9 mar. 2007 (RU 2007 1039).
+Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5845).
+141 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5845).
 
 33
 
@@ -2304,7 +2331,31 @@ del 9 mar. 2007 (RU 2007 1039).
 
 Telecomunicazioni
 
-Allegato144
+Art. 54a142
+Art. 55 e 56143
+Art. 56a144
+Art. 56b e 56c 145
+
+Sezione 3: Entrata in vigore
+Art. 57
+La presente ordinanza entra in vigore il 1° gennaio 1998.
+
+142
+
+Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Abrogato dal n. I dell’O
+del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+143 Abrogati dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+144 Introdotto dal n. I dell’O del 19 dic. 2001 (RU 2002 273). Abrogato dal n. I dell’O
+del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+145 Introdotti dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Abrogati dal n. I dell’O
+del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+
+34
+
+Elementi d’indirizzo
+
+784.104
+Allegato146
 (art. 1)
 
 Termini e abbreviazioni
@@ -2344,17 +2395,17 @@ ETSI (European Telecommunications Standard Institute): Istituto europeo delle
 norme di telecomunicazione;
 fuori servizio: nell’ambito dei numeri attribuiti individualmente, quest’espressione
 significa che il numero non è attivo nella rete svizzera di telecomunicazione;
-144
-
-34
+146
 
 Nuovo testo giusta il n. II delle O del 19 feb. 2003 (RU 2003 397). Aggiornato dal n. II
 delle O del 5 dic. 2003 (RU 2003 4775), del 19 gen. 2005 (RU 2005 691) e del
 4 nov. 2009, in vigore del 1° gen. 2010 (RU 2009 5845).
 
-Elementi d’indirizzo
+35
 
 784.104
+
+Telecomunicazioni
 
 gestore del registro: organo incaricato di garantire la gestione del servizio del sistema di nomi di dominio e di allestire l’infrastruttura, l’organizzazione, l’amministrazione e la gestione di domini «.ch»;
 GSM-R (Global System for Mobile Communication Railway): sistema di radiocomunicazione mobile privato basato sulla norma GSM, utilizzato dalle imprese ferroviarie;
@@ -2383,11 +2434,11 @@ NSAP (Network Service Access Point). Indirizzo NSAP: l’informazione che serve 
 identificare un punto di accesso a una rete OSI;
 NSPC (National Signalling Point Code): il codice di punto di segnalazione nazionale;
 
-35
+36
+
+Elementi d’indirizzo
 
 784.104
-
-Telecomunicazioni
 
 object identifier (identificateur d’objet, Objektbezeichner): il valore numerico che
 permette di identificare chiaramente un elemento informativo in un processo comunicativo;
@@ -2407,9 +2458,15 @@ UIT-T: settore della standardizzazione dell’Unione internazionale delle teleco
 a
 b
 
-36
-
 Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
 telecomunicazioni, Place des Nations, 1211 Ginevra 20.
 Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
 internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
+
+37
+
+784.104
+
+38
+
+Telecomunicazioni
