@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.700"
 title: "Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen"
 lang: "de"
-version: "2012-02-26"
-source: "https://www.lexfind.ch/tolv/20411/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/20413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4685"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Harmonisierung von Sozialleistungen: Gesetz
 Gesetz über die Harmonisierung und Koordination von
 bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz
 Sozialleistungen, SoHaG)
-Vom 25. Juni 2008 (Stand 26. Februar 2012)
+Vom 25. Juni 2008 (Stand 1. Januar 2013)
 Der Grosse Rat des Kantons Basel-Stadt,
 in Ausführung der Verfassung des Kantons Basel-Stadt vom 23.
 März 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 07.1592.01 vom 16. Oktober 2007 sowie in den Bericht der Gesundheits- und Sozialkommission Nr. 07.1592.02 vom 21. Mai 2008,
@@ -41,8 +41,8 @@ Kindern und Jugendlichen in Heimen und Pflegefamilien 7) ;
 f)
 Leistungen, für welche einkommensabhängige Vergünstigungen gewährt werden.
 2
-Die Sozialleistungen gemäss Abs. 1 lit. a bis e werden nachfolgend
-als Leistungen, jene nach Abs. 1 lit. f als Verbilligungen bezeichnet.
+Die Sozialleistungen gemäss Abs. 1 lit. a bis e werden nachfolgend als
+Leistungen, jene nach Abs. 1 lit. f als Verbilligungen bezeichnet.
 1
 
 SG 111.100.
@@ -60,9 +60,10 @@ Gesetz über die Krankenversicherung im Kanton Basel-Stadt vom 15. November 1989
 Gesetz betreffend die Tagesbetreuung von Kindern vom 17. September 2003
 (SG 815.100).
 7)
-Gesetz über die Vormundschaftsbehörde und den behördlichen Jugendschutz vom 13. April 1944 (SG 212.400) in Verbindung mit der Verordnung
-über Beiträge an die Betreuung von Kindern und Jugendlichen in Heimen
-und Pflegefamilien vom 25. Oktober 1988 (SG 212.470).
+Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen
+in Heimen und Pflegefamilien vom 25. Oktober 1988 (SG 212.470; Fussnote
+in der Fassung von § 27 Abs. 2 lit. q des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr.
+11.0811).
 1)
 2)
 
@@ -136,8 +137,9 @@ Harmonisierung von Sozialleistungen: Gesetz
 
 890.700
 
-Ist die antragstellende Person minderjährig oder volljährig, in Erstausbildung und unter 25 Jahren, bestimmt sich deren Haushaltseinheit gemäss der Haushaltseinheit der Eltern. Der Regierungsrat regelt
-die Einzelheiten.
+Ist die antragstellende Person minderjährig oder volljährig, in Erstausbildung und unter 25 Jahren, bestimmt sich deren Haushaltseinheit
+gemäss der Haushaltseinheit der Eltern. Der Regierungsrat regelt die
+Einzelheiten.
 4
 Der Regierungsrat regelt
 a)
@@ -171,8 +173,11 @@ Ausbildungsbeiträge nach dem Gesetz betreffend
 Ausbildungsbeiträge vom 12. Oktober 1967 (nachfolgend Ausbildungsbeiträge).
 cd)
 Gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006 bezogene Ergänzungsleistungen (nachfolgend Ergänzungsleistungen) und
-gemäss dem Gesetz über die Einführung des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die
-Ausrichtung von kantonalen Beihilfen vom 11. November l987 bezogene Beihilfen (nachfolgend Beihilfen).
+gemäss dem Gesetz über die Einführung des Bundesgesetzes über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung sowie
+über die Ausrichtung von kantonalen Beihilfen vom
+11. November l987 bezogene Beihilfen (nachfolgend
+Beihilfen).
 1
 
 § 6: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und
@@ -302,7 +307,7 @@ Sie enthält für die Haushaltseinheit in ihrer Gesamtheit sowie die
 einzelnen darunter fallenden Personen mindestens die Daten zu den
 folgenden Identifikatoren und Merkmalen:
 a)
-Versichertennummer gemäss Art. 92a des Bundesgesetzes
+Versichertennummer gemäss Art. 92a 13) des Bundesgesetzes
 über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946;
 b)
 Name und Vorname;
@@ -325,18 +330,23 @@ j)
 beantragten bzw. gewährten Leistungen;
 1
 
+13)
+
+§ 10 Abs. 1 lit. a: Dieser Artikel ist aufgehoben. Massgeblich ist jetzt Art. 50c.
+
 5
 
 890.700
 
 Sozialhilfe / Sozialbeiträge
 
-jbis) 13) Angaben über den Bezug von Ausbildungsbeiträgen;
+jbis) 14) Angaben über den Bezug von Ausbildungsbeiträgen;
 k)
 Angaben über den Bezug von Ergänzungsleistungen und Beihilfen;
 l)
 Angaben über den Bezug von Mietzinsbeiträgen des Bundes;
-m) Angaben über die Inanspruchnahme von Sozialhilfeleistungen.
+m)
+Angaben über die Inanspruchnahme von Sozialhilfeleistungen.
 3
 Des Weiteren enthält die zentrale Datenbank alle zur Berechnung
 des massgeblichen Einkommens der Haushaltseinheit gemäss den
@@ -350,12 +360,11 @@ Zugriffsrechte
 Die Durchführungsorgane von Leistungen gemäss § 1 Abs. 1 lit. a bis
 e dieses Gesetzes haben Zugriff auf die zentrale Datenbank gemäss
 § 9 dieses Gesetzes sowie auf weitere zur Erfüllung ihrer Aufgaben
-notwendigen Daten wie Steuer-, Personen- und Ereignisdaten. Vorbehalten bleibt § 10 Abs. 2 des Gesetzes über den Schutz von Personendaten im Kanton Basel-Stadt vom 18. März 1992 (nachfolgend
-DSG BS).
+notwendigen Daten wie Steuer-, Personen- und Ereignisdaten. Vorbehalten bleibt § 10 Abs. 2 des Gesetzes über den Schutz von Personendaten im Kanton Basel-Stadt vom 18. März 1992 (nachfolgend DSG
+BS).
 2
-Die Durchführungsorgane von Verbilligungen gemäss § 1 Abs. 1 lit.
-f dieses Gesetzes haben Zugriff auf einzelne zur Erfüllung ihrer Aufgaben notwendigen Daten aus der zentralen Datenbank gemäss § 9
-dieses Gesetzes.
+Die Durchführungsorgane von Verbilligungen gemäss § 1 Abs. 1 lit. f
+dieses Gesetzes haben Zugriff auf einzelne zur Erfüllung ihrer Aufgaben notwendigen Daten aus der zentralen Datenbank gemäss § 9 dieses Gesetzes.
 3
 Der Regierungsrat regelt die Einzelheiten und legt fest, welche weiteren Behörden oder Dienststellen gestützt auf ihren Aufgabenbereich Zugriff auf Daten aus der zentralen Datenbank gemäss § 9 dieses Gesetzes haben.
 1
@@ -378,7 +387,7 @@ Der Regierungsrat bestimmt ein Organ, das für die Verwaltung der
 zentralen Datenbank gemäss § 9 dieses Gesetzes sowie den Datenschutz verantwortlich ist.
 1
 
-13)
+14)
 
 6
 
@@ -405,41 +414,36 @@ an die Anmeldung geknüpften Rechtswirkungen trotzdem der Zeitpunkt massgebend, 
 
 Mitwirkung beim Vollzug
 
-Wer Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes beansprucht, muss beim Vollzug unentgeltlich mitwirken und alle Auskünfte erteilen, die zur Abklärung des Anspruchs und zur Festsetzung
-der Leistungen erforderlich sind.
+Wer Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes beansprucht, muss beim Vollzug unentgeltlich mitwirken und alle Auskünfte erteilen, die zur Abklärung des Anspruchs und zur Festsetzung der
+Leistungen erforderlich sind.
 1
 
 § 16.
 
 Meldung bei veränderten Verhältnissen
 
-Jede wesentliche Änderung in den für die Beanspruchung einer
-Leistung gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes massgebenden
-Verhältnissen ist von der berechtigten Person oder ihrer Vertretung
-dem jeweils zuständigen Durchführungsorgan unverzüglich zu melden. Der Regierungsrat regelt die Einzelheiten.
+Jede wesentliche Änderung in den für die Beanspruchung einer Leistung gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes massgebenden Verhältnissen ist von der berechtigten Person oder ihrer Vertretung dem
+jeweils zuständigen Durchführungsorgan unverzüglich zu melden. Der
+Regierungsrat regelt die Einzelheiten.
 2
 Bezieht eine anspruchsberechtigte Person mehrere Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes, so gilt eine Meldung als erfolgt, wenn diese an mindestens eines der zuständigen Durchführungsorgane erfolgte.
 3
-Für den Fall, dass eine berechtigte Person oder ihre Vertretung dieser Meldepflicht nicht unverzüglich nachkommt, kann eine Gebühr
-wegen Meldepflichtverletzung erhoben und mit offenen Ansprüchen
-der betroffenen Person gegenüber Leistungen gemäss § 1 Abs. 1 lit. a
-bis e dieses Gesetzes verrechnet werden. Der Regierungsrat regelt die
-Einzelheiten und legt einen Gebührenrahmen fest.
+Für den Fall, dass eine berechtigte Person oder ihre Vertretung dieser
+Meldepflicht nicht unverzüglich nachkommt, kann eine Gebühr wegen Meldepflichtverletzung erhoben und mit offenen Ansprüchen der
+betroffenen Person gegenüber Leistungen gemäss § 1 Abs. 1 lit. a bis e
+dieses Gesetzes verrechnet werden. Der Regierungsrat regelt die Einzelheiten und legt einen Gebührenrahmen fest.
 1
 
 § 17.
 
 Rückerstattung
 
-Unrechtmässig bezogene Leistungen gemäss § 1 Abs. 1 lit. a bis e
-dieses Gesetzes sind zurückzuerstatten. Wer Leistungen in gutem
-Glauben empfangen hat, muss sie nicht zurückerstatten, wenn eine
-grosse Härte vorliegt.
+Unrechtmässig bezogene Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes sind zurückzuerstatten. Wer Leistungen in gutem Glauben empfangen hat, muss sie nicht zurückerstatten, wenn eine grosse
+Härte vorliegt.
 2
-Unrechtmässig bezogene Leistungen gemäss § 1 Abs. 1 lit. a bis e
-dieses Gesetzes können mit offenen Ansprüchen der berechtigten
-Person gegenüber der selben Leistung und/oder anderen Leistungen
-gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes verrechnet werden.
+Unrechtmässig bezogene Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes können mit offenen Ansprüchen der berechtigten Person
+gegenüber der selben Leistung und/oder anderen Leistungen gemäss
+§ 1 Abs. 1 lit. a bis e dieses Gesetzes verrechnet werden.
 1
 
 7
@@ -449,9 +453,9 @@ gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes verrechnet werden.
 Sozialhilfe / Sozialbeiträge
 
 Der Rückforderungsanspruch erlischt mit dem Ablauf eines Jahres,
-nachdem das Durchführungsorgan davon Kenntnis erhalten hat, spätestens aber mit dem Ablauf von fünf Jahren nach der Entrichtung
-der einzelnen Leistungen. Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergeleitet, für welche das Strafrecht eine
-längere Verjährungsfrist vorsieht, so ist diese Frist massgebend.
+nachdem das Durchführungsorgan davon Kenntnis erhalten hat, spätestens aber mit dem Ablauf von fünf Jahren nach der Entrichtung der
+einzelnen Leistungen. Wird der Rückerstattungsanspruch aus einer
+strafbaren Handlung hergeleitet, für welche das Strafrecht eine längere Verjährungsfrist vorsieht, so ist diese Frist massgebend.
 3
 
 § 18.
@@ -460,7 +464,8 @@ Akteneinsicht
 
 Sofern überwiegende Privatinteressen gewahrt bleiben, steht die Akteneinsicht zu:
 a)
-der anspruchsberechtigten Person für die sie betreffenden Daten;
+der anspruchsberechtigten Person für die sie betreffenden
+Daten;
 b)
 Rechtsmittelinstanzen für die Beurteilung von Verfügungen
 und Entscheidungen im Zusammenhang mit Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes.
@@ -482,8 +487,8 @@ Bearbeiten von Personendaten
 Die mit der Durchführung und Kontrolle oder der Beaufsichtigung
 der Durchführung dieses Gesetzes betrauten Organe sind befugt, die
 Personendaten, einschliesslich besonders schützenswerter Daten und
-Persönlichkeitsprofile, zu bearbeiten oder bearbeiten zu lassen, die
-sie benötigen um namentlich:
+Persönlichkeitsprofile, zu bearbeiten oder bearbeiten zu lassen, die sie
+benötigen um namentlich:
 a)
 Leistungs- und Verbilligungsansprüche zu beurteilen sowie
 Leistungen und Verbilligungen gemäss § 1 Abs. 1 lit. a bis f zu
@@ -537,7 +542,8 @@ zentralen Datenbank
 Der Regierungsrat erlässt die im Zusammenhang mit der zentralen
 Datenbank gemäss § 9 dieses Gesetzes notwendigen datenschutzrechtlichen Ausführungsbestimmungen. Er regelt dabei insbesondere,
 a)
-die technischen und organisatorischen Schutzmassnahmen gegen unbefugte Zugriffe und unbefugtes Bearbeiten;
+die technischen und organisatorischen Schutzmassnahmen
+gegen unbefugte Zugriffe und unbefugtes Bearbeiten;
 b)
 die Dauer der Aufbewahrung der Daten;
 c)
@@ -554,11 +560,11 @@ Verwenden der Daten für statistische Zwecke
 Um dem statistischen Amt sowie weiteren Ämtern und Institutionen
 des Kantons Basel-Stadt sowie den statistischen Ämtern des Bundes,
 der anderen Kantone und der Gemeinden die Durchführung statistischer Auswertungen zu ermöglichen, kann das gemäss § 13 dieses Gesetzes zuständige Organ auf Anfrage die Daten ohne Personenbezeichnung und ohne Versichertennummer weitergeben oder durch
-Abrufverfahren einen Zugriff auf diese Daten erlauben. Ein abweichendes Vorgehen bei der Datenweitergabe ist durch den Regierungsrat in Absprache mit dem kantonalen Datenschutzbeauftragten
-zu genehmigen.
+Abrufverfahren einen Zugriff auf diese Daten erlauben. Ein abweichendes Vorgehen bei der Datenweitergabe ist durch den Regierungsrat in Absprache mit dem kantonalen Datenschutzbeauftragten zu genehmigen.
 2
 Das gemäss § 13 dieses Gesetzes zuständige Organ kann die Daten
-auf Anfrage ohne Personenbezeichnungen und ohne Versichertennummer anderen Organen des Bundes, der Kantone und der Gemeinden sowie Privaten für Zwecke der Statistik, Forschung und Planung zur Verfügung stellen.
+auf Anfrage ohne Personenbezeichnungen und ohne Versichertennummer anderen Organen des Bundes, der Kantone und der Gemeinden sowie Privaten für Zwecke der Statistik, Forschung und Planung
+zur Verfügung stellen.
 1
 
 9
@@ -567,9 +573,8 @@ auf Anfrage ohne Personenbezeichnungen und ohne Versichertennummer anderen Organ
 
 Sozialhilfe / Sozialbeiträge
 
-Die Empfängerinnen und Empfänger nach Abs. 2 müssen die erhaltenen Daten nach Abschluss der Arbeiten dem zuständigen Organ zurückgeben oder diesem die Vernichtung der Daten schriftlich bestätigen. Eine Weitergabe der Daten durch die Empfängerinnen und
-Empfänger nach Abs. 2 an Dritte ist nur mit schriftlicher Zustimmung
-des zuständigen Organs gemäss § 13 dieses Gesetzes zulässig.
+Die Empfängerinnen und Empfänger nach Abs. 2 müssen die erhaltenen Daten nach Abschluss der Arbeiten dem zuständigen Organ zurückgeben oder diesem die Vernichtung der Daten schriftlich bestätigen. Eine Weitergabe der Daten durch die Empfängerinnen und Empfänger nach Abs. 2 an Dritte ist nur mit schriftlicher Zustimmung des
+zuständigen Organs gemäss § 13 dieses Gesetzes zulässig.
 4
 Das zuständige Organ gemäss § 13 dieses Gesetzes gibt die Daten
 nur weiter, wenn der Datenschutz sichergestellt ist und die notwendigen vertraglichen Vereinbarungen getroffen worden sind.
@@ -596,11 +601,13 @@ Er erlässt die notwendigen Ausführungsbestimmungen.
 
 Übergangsbestimmungen
 
-Beim Wirksamwerden dieses Gesetzes hängige Gesuche um Leistungen und/oder Verbilligungen gemäss § 1 Abs. 1 lit. a bis f dieses Gesetzes werden nach neuem Recht beurteilt.
+Beim Wirksamwerden dieses Gesetzes hängige Gesuche um Leistungen und/oder Verbilligungen gemäss § 1 Abs. 1 lit. a bis f dieses Geset zes werden nach neuem Recht beurteilt.
 2
 Ansprüche auf Leistungen und/oder Verbilligungen gemäss § 1 Abs.
 1 lit. a bis f dieses Gesetzes, die im Zeitpunkt des Wirksamwerdens
-dieses Gesetzes bereits bestanden haben, sind innerhalb von zwei Jahren nach Wirksamwerden dieses Gesetzes den Regelungen dieses Gesetzes anzupassen.
+dieses Gesetzes bereits bestanden haben, sind innerhalb von zwei
+Jahren nach Wirksamwerden dieses Gesetzes den Regelungen dieses
+Gesetzes anzupassen.
 1
 
 § 29.
@@ -608,19 +615,19 @@ dieses Gesetzes bereits bestanden haben, sind innerhalb von zwei Jahren nach Wir
 
 Änderung anderer Erlasse
 
-Die nachfolgenden Erlasse werden wie folgt geändert: 14)
+Die nachfolgenden Erlasse werden wie folgt geändert: 15)
 1.
 Das Gesetz über die Ausrichtung von Mietzinsbeiträgen an
-Familien mit Kindern sowie an Bezüger von Alters- und Invalidenrenten (Mietbeitragsgesetz, MBG) 15) wird wie folgt geändert:
+Familien mit Kindern sowie an Bezüger von Alters- und Invalidenrenten (Mietbeitragsgesetz, MBG) 16) wird wie folgt geändert:
 2.
-Das Gesetz über die Krankenversicherung im Kanton BaselStadt (GKV) vom 15. November 1989 16) wird wie folgt geändert:
+Das Gesetz über die Krankenversicherung im Kanton BaselStadt (GKV) vom 15. November 1989 17) wird wie folgt geändert:
 
 § 29: Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
 SG 890.500.
-16)
+17)
 SG 834.400.
-14)
 15)
+16)
 
 10
 
@@ -633,7 +640,7 @@ Harmonisierung von Sozialleistungen: Gesetz
 
 890.700
 
-Das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom 17. September 2003 17) wird wie
+Das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom 17. September 2003 18) wird wie
 folgt geändert:
 Das Gesetz zur Förderung des Baus und der Erneuerung von
 Wohnungen (Wohnförderungsgesetz, WFG) vom 21. November 1990 wird aufgehoben
@@ -641,14 +648,14 @@ Referendum und Wirksamkeit
 
 Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum.
 2
-Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 18) Er kann die Ausbildungsbeiträge vorläufig
+Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 19) Er kann die Ausbildungsbeiträge vorläufig
 vollständig oder teilweise von der Anwendung dieses Gesetzes ausnehmen. Bei einer definitiven Unterstellung der Ausbildungsbeiträge
-unter dieses Gesetz kann der Regierungsrat diese von § 5 Abs. 3 ausnehmen. 19)
+unter dieses Gesetz kann der Regierungsrat diese von § 5 Abs. 3 ausnehmen. 20)
 1
 
-17)
 18)
 19)
+20)
 
 SG 815.100.
 Wirksam seit 1. 1. 2009.
