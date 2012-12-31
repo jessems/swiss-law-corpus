@@ -3,453 +3,345 @@ jurisdiction: "AI"
 number: "814.310"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2004-10-25"
-source: "https://www.lexfind.ch/tolv/187750/de"
+version: "2013-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/814.310/versions/1587/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1016"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-1
+814.310
 
-722
+Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer \*
 
-Verordnung
-zum Einführungsgesetz zum Bundesgesetz über den
-Schutz der Gewässer (VEG GSchG)
-vom 25. Oktober 19931
+(VEG GSchG)
+
+vom 25.10.1993 (Stand 01.01.2013)
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und
-Art. 26 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 25. April 1993 (EG GSchG),2
+
+gestützt auf Art. 26 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 25. April 1993 (EG GSchG), \*
+
 beschliesst:
-l. Behörden
-Art. 1
-1
 
-Die Standeskommission hat die Aufsicht über den Vollzug der Gewässerschutzgesetzgebung.
+# l. Behörden
 
-Standeskommission
+###### Art. 1 Standeskommission
 
-2
+<sup>1</sup> Die Standeskommission hat die Aufsicht über den Vollzug der Gewässerschutzgesetzgebung.
 
-Sie erlässt Richtlinien für den Vollzug der Gewässerschutzvorschriften in der
-Landwirtschaft (Art. 14 GSchG).
-3
+<sup>2</sup> Sie erlässt Richtlinien für den Vollzug der Gewässerschutzvorschriften in der Landwirtschaft (Art. 14 GSchG).
 
-Sie regelt den Zuständigkeitsbereich und die Zusammenarbeit der Departemente
-näher und legt das Pflichtenheft der Fachstelle fest.
-Art. 23
-1
+<sup>3</sup> Sie regelt den Zuständigkeitsbereich und die Zusammenarbeit der Departemente näher und legt das Pflichtenheft der Fachstelle fest.
 
-Das Departement vollzieht die ihm durch Gesetz oder Verordnung zugewiesenen
-Aufgaben.
-2
+###### Art. 2 Departement
 
-Es kann für den Vollzug der zugewiesenen Aufgaben Weisungen und Richtlinien
-erlassen.
+<sup>1</sup> Das Departement vollzieht die ihm durch Gesetz oder Verordnung zugewiesenen Aufgaben.
 
-1 Mit Revisionen vom 23. September 1996, 28. Oktober 1996, 19. November 2001 und 25. Oktober
-2004.
-2 Titel und Ingress abgeändert durch GrRB vom 25. Oktober 2004.
-3 Abgeändert (Abs. 2) durch GrRB vom 25. Oktober 2004.
+<sup>2</sup> Es kann für den Vollzug der zugewiesenen Aufgaben Weisungen und Richtlinien erlassen. \*
 
-Departement
+###### Art. 3 \* …
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+###### Art. 4 \* …
 
-722
+# II. Übertragung von Vollzugsaufgaben
 
-2
+###### Art. 5 \* …
 
-Art. 3 und Art. 41
-II. Übertragung von Vollzugsaufgaben
-Art. 52
-Art. 6
-Vollzug durch
-Dritte
+###### Art. 6 Vollzug durch Dritte
 
-1
+<sup>1</sup> Werden Vollzugsaufgaben dauernd an andere öffentlich-rechtliche Körperschaften oder Private übertragen, ist dies von der Behörde vertraglich zu regeln. Im Vertrag sind namentlich die übertragenen Befugnisse sowie die Abgeltung von Kosten festzulegen.
 
-Werden Vollzugsaufgaben dauernd an andere öffentlich-rechtliche Körperschaften
-oder Private übertragen, ist dies von der Behörde vertraglich zu regeln. Im Vertrag
-sind namentlich die übertragenen Befugnisse sowie die Abgeltung von Kosten festzulegen.
-2
+<sup>2</sup> Der Vertrag bedarf der Zustimmung durch die Standeskommission.
 
-Der Vertrag bedarf der Zustimmung durch die Standeskommission.
-III. Ableitung und Behandlung des Abwassers
-Art. 73
+# III. Ableitung und Behandlung des Abwassers
 
-Generelle Entwässerungspläne
+###### Art. 7 Generelle Entwässerungspläne
 
-1
+<sup>1</sup> Die Generellen Entwässerungspläne (GEP) sind nach den Grundsätzen der eidgenössischen Gewässerschutzverordnung zu erstellen. \*
 
-Die Generellen Entwässerungspläne (GEP) sind nach den Grundsätzen der eidgenössischen Gewässerschutzverordnung zu erstellen.
-2
+<sup>2</sup> In der Bearbeitungstiefe sind die örtlichen Verhältnisse und Bedürfnisse angemessen zu berücksichtigen.
 
-In der Bearbeitungstiefe sind die örtlichen Verhältnisse und Bedürfnisse angemessen zu berücksichtigen.
-3
+<sup>3</sup> In den Plänen sind verbindlich festzulegen: \*
 
-In den Plänen sind verbindlich festzulegen:
-a) Die öffentlichen Schmutzwasser- und Meteorwasseranlagen;
-b) Die privaten Reinigungsanlagen;
-c) Die wichtigeren oberirdischen Gewässer (auch eingedolte Bäche).
-4
+- a) Die öffentlichen Schmutzwasser- und Meteorwasseranlagen;
+- b) Die privaten Reinigungsanlagen;
+- c) Die wichtigeren oberirdischen Gewässer (auch eingedolte Bäche).
 
-Meteorwasserleitungen, welche zur Hauptsache der Entwässerung von öffentlichen
-Strassen dienen, sind als solche zu bezeichnen und bleiben Bestandteil der Strasse. Für den Unterhalt und die Mitbenützung gilt die Strassengesetzgebung.
-Art. 84
-Verfahren
+<sup>4</sup> Meteorwasserleitungen, welche zur Hauptsache der Entwässerung von öffentlichen Strassen dienen, sind als solche zu bezeichnen und bleiben Bestandteil der Strasse. Für den Unterhalt und die Mitbenützung gilt die Strassengesetzgebung.
 
-1
+###### Art. 8 \* Verfahren
 
-Die Generellen Entwässerungspläne (GEP) sind der Standeskommission im Entwurf zur Vorprüfung vorzulegen.
+<sup>1</sup> Die Generellen Entwässerungspläne (GEP) sind der Standeskommission im Entwurf zur Vorprüfung vorzulegen. \*
 
-1 Aufgehoben durch GrRB vom 28. Oktober 1996 (Inkrafttreten: 1. Januar 1997).
-2 Aufgehoben durch GrRB vom 28. Oktober 1996 (Inkrafttreten: 1. Januar 1997).
-3 Abgeändert (Abs. 1 und 3) durch GrRB vom 28. Oktober 1996 (Inkrafttreten: 1. Januar 1997). Abgeändert (Abs. 1) durch GrRB vom 19. November 2001 (Inkrafttreten: 1. Januar 2002).
-4 Abgeändert durch GrRB vom 28. Oktober 1996 (Inkrafttreten: 1. Januar 1997) und GrRB vom
-19. November 2001 (Abs. 1; Inkrafttreten: 1. Januar 2002). Abgeändert (Abs. 2) durch GrRB vom
-25. Oktober 2004.
+<sup>2</sup> Vor dem Erlass sind die Pläne einem Einwendungsverfahren im Sinne von Art. 10 des Baugesetzes vom 29. April 2012 (BauG) zu unterziehen. \*
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-3
+###### Art. 9 Sanierung von Entwässerungen im Mischsystem
 
-722
+<sup>1</sup> Wenn der vorschriftsgemässe Betrieb einer Abwasserreinigungsanlage nicht mehr gewährleistet ist, weil verschmutztes und unverschmutztes Abwasser vermischt eingeleitet werden, verfügt das Departement die erforderlichen Sanierungsmassnahmen.
 
-2
+# IV. Anschlusspflicht und Bewilligungsverfahren
 
-Vor dem Erlass sind die Pläne einem Einwendungsverfahren im Sinne von Art. 10
-des Baugesetzes vom 28. April 1985 (BauG) zu unterziehen.
-Art. 9
-Wenn der vorschriftsgemässe Betrieb einer Abwasserreinigungsanlage nicht mehr
-gewährleistet ist, weil verschmutztes und unverschmutztes Abwasser vermischt
-eingeleitet werden, verfügt das Departement die erforderlichen Sanierungsmassnahmen.
+###### Art. 10 Anschlusspflicht
 
-Sanierung von
-Entwässerungen
-im Mischsystem
+<sup>1</sup> Im Bereich von öffentlichen sowie öffentlichen Zwecken dienenden privaten Abwasseranlagen sind alle verschmutzten Abwasser anzuschliessen.
 
-IV. Anschlusspflicht und Bewilligungsverfahren
-Art. 101
-1
+<sup>2</sup> Das Departement verfügt den Anschluss und setzt dazu Frist. \*
 
-Im Bereich von öffentlichen sowie öffentlichen Zwecken dienenden privaten Abwasseranlagen sind alle verschmutzten Abwasser anzuschliessen.
+<sup>3</sup> … \*
 
-Anschlusspflicht
+###### Art. 11 Kosten der Hausanschlüsse
 
-2
+<sup>1</sup> Die Kosten für die Erstellung oder die Anpassung der Hausanschlussleitung bis zum öffentlichen Kanal gehen zu Lasten des Grundeigentümers[^1].
 
-Das Departement verfügt den Anschluss und setzt dazu Frist.
-Art. 11
+###### Art. 12 Einreichung der Gesuche
 
-Die Kosten für die Erstellung oder die Anpassung der Hausanschlussleitung bis zum
-öffentlichen Kanal gehen zu Lasten des Grundeigentümers.
+<sup>1</sup> Gesuche für die Erteilung einer Gewässerschutzbewilligung sind bei den Baubewilligungsbehörden der Bezirke einzureichen, welche sie an die zuständigen Gewässerschutzbehörden weiterleiten.
 
-Kosten der
-Hausanschlüsse
+<sup>2</sup> Die zu entrichtenden Bewilligungsgebühren werden in der Verordnung über die Gebühren der kantonalen Verwaltung vom 26. März 2001 (GebV) festgelegt. \*
 
-Art. 122
-1
+###### Art. 13 Inhalt der Gesuche
 
-Gesuche für die Erteilung einer Gewässerschutzbewilligung sind bei den Baubewilligungsbehörden der Bezirke einzureichen, welche sie an die zuständigen Gewässerschutzbehörden weiterleiten.
+<sup>1</sup> Die Gesuche haben alle für die Beurteilung der Abwasserbeseitigung und für den übrigen Gewässerschutz massgeblichen Angaben zu enthalten. Dazu gehören insbesondere die Pläne mit den eingezeichneten Anlagen.
 
-Einreichung der
-Gesuche
+# V. Erhebung von Beiträgen und Gebühren
 
-2
+## V.A. Erschliessungsbeiträge
 
-Die zu entrichtenden Bewilligungsgebühren werden in der Verordnung über die Gebühren der kantonalen Verwaltung vom 26. März 2001 (GebV) festgelegt.
-Art. 13
-Die Gesuche haben alle für die Beurteilung der Abwasserbeseitigung und für den
-übrigen Gewässerschutz massgeblichen Angaben zu enthalten. Dazu gehören insbesondere die Pläne mit den eingezeichneten Anlagen.
+###### Art. 14 \* Sondervorteil
 
-1 Abgeändert (Abs. 2) und aufgehoben (Abs. 3) durch GrRB vom 28. Oktober 1996 (Inkrafttreten:
-1. Januar 1997).
-2 Abgeändert (Abs. 2) durch GrRB vom 25. Oktober 2004.
+<sup>1</sup> An die Anlagen der Grob- und Feinerschliessung sind durch die Grundeigentümer Erschliessungsbeiträge nach Massgabe des Sondervorteiles zu leisten.
 
-Inhalt der
-Gesuche
+<sup>2</sup> Ein Sondervorteil entsteht, wenn die wirtschaftlichen Nutzungsmöglichkeiten durch den Neubau oder Ausbau von öffentlichen Abwasseranlagen erhöht werden. Reine Unterhaltsarbeiten an bestehenden Anlagen bewirken keinen Sondervorteil.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+<sup>3</sup> Die Pflicht zur Leistung eines Erschliessungsbeitrages entsteht auch dann, wenn die mit dem Neu- und Ausbau der Abwasseranlagen geschaffenen Nutzungsmöglichkeiten noch nicht ausgeschöpft werden.
 
-722
+###### Art. 15 Massgebende Kosten
 
-4
+<sup>1</sup> Als massgebende Kosten für die Berechnung der Erschliessungsbeiträge gelten alle mit der Erstellung der Anlagen verbundenen Kosten abzüglich allfälliger Beiträge Dritter. Als Erstellungskosten gelten namentlich die Aufwendungen für: \*
 
-V. Erhebung von Beiträgen und Gebühren
-A. Erschliessungsbeiträge
-Art. 141
-Sondervorteil
+- a) Projektierung und Bauleitung;
+- b) Bauleistungen;
+- c) Erwerb von Grundeigentum und anderen dinglichen Rechten;
+- d) Inkonvenienzentschädigungen, Vermarkung und Vermessung;
+- e) Bauzinsen.
 
-1
+<sup>2</sup> Im Perimeterverfahren werden von den massgebenden Kosten auf die Grundeigentümer höchstens verlegt: \*
 
-An die Anlagen der Grob- und Feinerschliessung sind durch die Grundeigentümer
-Erschliessungsbeiträge nach Massgabe des Sondervorteiles zu leisten.
-2
+- a) bei Feinerschliessungsanlagen in unüberbauten Gebieten 100 Prozent und in überbauten Gebieten 50 Prozent;
+- b) bei Groberschliessungsanlagen in unüberbauten Gebieten 50 Prozent und in überbauten Gebieten 25 Prozent;
+- c) \* bei öffentlichen Kanalisationen ausserhalb von Bauzonen bis 50 Prozent.
 
-Ein Sondervorteil entsteht, wenn die wirtschaftlichen Nutzungsmöglichkeiten durch
-den Neubau oder Ausbau von öffentlichen Abwasseranlagen erhöht werden. Reine
-Unterhaltsarbeiten an bestehenden Anlagen bewirken keinen Sondervorteil.
-3
+###### Art. 16 Anrechenbare Grundstücksfläche
 
-Die Pflicht zur Leistung eines Erschliessungsbeitrages entsteht auch dann, wenn
-die mit dem Neu- und Ausbau der Abwasseranlagen geschaffenen Nutzungsmöglichkeiten noch nicht ausgeschöpft werden.
-Art. 152
-Massgebende
-Kosten
+<sup>1</sup> Als anrechenbare Grundstücksfläche gilt die gesamte Fläche eines neu oder besser erschlossenen Grundstückes abzüglich der mit Wald, öffentlichen Gewässern (inkl. Ufergehölzflächen) oder öffentlichen Strassen belegten Flächen. \*
 
-1
+<sup>2</sup> Bestehen auf den beitragspflichtigen Grundstücken unterschiedliche Nutzungsmöglichkeiten, so sind die nach Abs. 1 dieses Artikels berechneten Flächen mit den tatsächlichen Nutzungsmöglichkeiten zu gewichten.
 
-Als massgebende Kosten für die Berechnung der Erschliessungsbeiträge gelten
-alle mit der Erstellung der Anlagen verbundenen Kosten abzüglich allfälliger Beiträge
-Dritter. Als Erstellungskosten gelten namentlich die Aufwendungen für:
-a) Projektierung und Bauleitung;
-b) Bauleistungen;
-c) Erwerb von Grundeigentum und anderen dinglichen Rechten;
-d) Inkonvenienzentschädigungen, Vermarkung und Vermessung;
-e) Bauzinsen.
-2
+###### Art. 17 \* Perimeterplan Kostenverteiler Baubeginn
 
-Im Perimeterverfahren werden von den massgebenden Kosten auf die Grundeigentümer höchstens verlegt:
-a) bei Feinerschliessungsanlagen in unüberbauten Gebieten 100 Prozent und in
-überbauten Gebieten 50 Prozent;
-b) bei Groberschliessungsanlagen in unüberbauten Gebieten 50 Prozent und in
-überbauten Gebieten 25 Prozent;
-c) bei öffentlichen Kanalisationen ausserhalb von Bauzonen bis 50 Prozent.
-Art. 163
-Anrechenbare
-Grundstücksfläche
+<sup>1</sup> Vor Beginn der Bauarbeiten erstellt das Departement einen Perimeterplan, welcher mindestens folgende Angaben enthält:
 
-1
+- a) Die neu oder besser erschlossenen Grundstücke mit der anrechenbaren Fläche;
+- b) die beitragspflichtigen Grundeigentümer;
+- c) die einbezogenen Abwasseranlagen und die gemäss Kostenvoranschlag zu erwartenden Kosten;
+- d) die prozentualen Perimeterquoten der einzelnen beteiligten Grundstücke und die auf die Pflichtigen voraussichtlich entfallenden Beiträge.
 
-Als anrechenbare Grundstücksfläche gilt die gesamte Fläche eines neu oder besser erschlossenen Grundstückes abzüglich der mit Wald, öffentlichen Gewässern
-(inkl. Ufergehölzflächen) oder öffentlichen Strassen belegten Flächen.
+<sup>2</sup> Der Perimeterplan und die prozentualen Perimeterquoten sind während 30 Tagen zur Einsichtnahme der Beteiligten aufzulegen. Die Auflage ist den betroffenen Grundeigentümern schriftlich anzuzeigen.
 
-1 Eingefügt (Abs. 1) durch GrRB vom 23. September 1996 (Inkrafttreten: 1. Januar 1997).
-2 Abgeändert (Abs. 1) und Abs. 2 angefügt durch GrRB vom 23. September 1996 (Inkrafttreten:
-1. Januar 1997). Abgeändert (Abs. 1 erster Satz) und ergänzt (Abs. 2 lit. c) durch GrRB vom 19. November 2001 (Inkrafttreten: 1. Januar 2002).
-3 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
+<sup>3</sup> Innert der Auflagefrist kann jeder betroffene Grundeigentümer beim Departement Einsprache erheben. Im Perimeterverfahren können die Beitragspflicht als solche sowie die einbezogenen Abwasseranlagen und die prozentualen Perimeterquoten angefochten werden.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-5
+<sup>4</sup> Der Baubeginn darf erfolgen, wenn die Einsprachen rechtskräftig erledigt sind. Über Ausnahmen entscheidet die Standeskommission.
 
-722
+###### Art. 18 \* Bezahlung Stundung Zinssatz
 
-2
+<sup>1</sup> Das Departement kann nach Massgabe des Baufortschrittes angemessene Teilzahlungen bis zu 80 Prozent der mutmasslich auf die Grundeigentümer entfallenden Beiträge einfordern.
 
-Bestehen auf den beitragspflichtigen Grundstücken unterschiedliche Nutzungsmöglichkeiten, so sind die nach Abs. 1 dieses Artikels berechneten Flächen mit den tatsächlichen Nutzungsmöglichkeiten zu gewichten.
-Art. 171
-1
+<sup>2</sup> In Härtefällen können auf Gesuch hin Ratenzahlungen gewährt und Beitragsleistungen gestundet werden. Die Stundung darf in der Regel fünf Jahre nicht überschreiten.
 
-Vor Beginn der Bauarbeiten erstellt das Departement einen Perimeterplan, welcher
-mindestens folgende Angaben enthält:
-a) Die neu oder besser erschlossenen Grundstücke mit der anrechenbaren Fläche;
-b) die beitragspflichtigen Grundeigentümer;
-c) die einbezogenen Abwasseranlagen und die gemäss Kostenvoranschlag zu
-erwartenden Kosten;
-d) die prozentualen Perimeterquoten der einzelnen beteiligten Grundstücke und die
-auf die Pflichtigen voraussichtlich entfallenden Beiträge.
+<sup>3</sup> Verzugszinsen bei verspäteter Zahlung und die Verzinsung von gestundeten Beiträgen werden zum Satz der 1. Hypothek der Appenzeller Kantonalbank berechnet.
 
-Perimeterplan
-Kostenverteiler
-Baubeginn
+###### Art. 18a \* Abrechnung definitiver Kostenverteiler
 
-2
+<sup>1</sup> Nach Abschluss der Bauarbeiten sind die Abrechnung und der definitive Kostenverteiler während 30 Tagen zur Einsichtnahme der Beteiligten aufzulegen. Die Auflage ist den betroffenen Grundeigentümern schriftlich aufzuzeigen.
 
-Der Perimeterplan und die prozentualen Perimeterquoten sind während 30 Tagen
-zur Einsichtnahme der Beteiligten aufzulegen. Die Auflage ist den betroffenen
-Grundeigentümern schriftlich anzuzeigen.
-3
+<sup>2</sup> Innert der Auflagefrist kann jeder betroffene Grundeigentümer beim Departement Einsprache erheben, wobei die Abrechnung und der definitive Kostenverteiler, nicht jedoch die prozentuale Perimeterquote angefochten werden können.
 
-Innert der Auflagefrist kann jeder betroffene Grundeigentümer beim Departement
-Einsprache erheben. Im Perimeterverfahren können die Beitragspflicht als solche
-sowie die einbezogenen Abwasseranlagen und die prozentualen Perimeterquoten
-angefochten werden.
-4
+<sup>3</sup> Der Art. 18 Abs. 2 und 3 dieser Verordnung gilt sinngemäss.
 
-Der Baubeginn darf erfolgen, wenn die Einsprachen rechtskräftig erledigt sind. Über
-Ausnahmen entscheidet die Standeskommission.
-Art. 182
-1
+## V. B. Anschlussgebühren
 
-Das Departement kann nach Massgabe des Baufortschrittes angemessene Teilzahlungen bis zu 80 Prozent der mutmasslich auf die Grundeigentümer entfallenden
-Beiträge einfordern.
-2
+###### Art. 19 \* Bemessungsgrundlage a) Bauzonen
 
-In Härtefällen können auf Gesuch hin Ratenzahlungen gewährt und Beitragsleistungen gestundet werden. Die Stundung darf in der Regel fünf Jahre nicht überschreiten.
-3
+<sup>1</sup> Bei Liegenschaften innerhalb der Bauzonen wird zur Ermittlung der Anschlussgebühr die nach Art. 16 dieser Verordnung berechnete Grundstücksfläche in Abhängigkeit von der jeweiligen Zonenzugehörigkeit mit folgenden Faktoren gewichtet:
 
-Verzugszinsen bei verspäteter Zahlung und die Verzinsung von gestundeten Beiträgen werden zum Satz der 1. Hypothek der Appenzeller Kantonalbank berechnet.
+- a) Wohnzonen W2, Wohn- und Gewerbezonen WG2 sowie Weilerzonen: Gewicht 1.0
+- b) Wohnzonen W3, Wohn- und Gewerbezonen WG3, Kernzonen sowie Gewerbe- und Industriezonen: Gewicht 1.5
 
-1 Abgeändert (Abs. 1, 4 und 5) durch GrRB vom 28. Oktober 1996 (Inkrafttreten: 1. Januar 1997).
-Neue Fassung durch GrRB vom 25. Oktober 2004.
-2 Abgeändert (Abs. 2) durch GrRB vom 28. Oktober 1996 (Inkrafttreten: 1. Januar 1997). Neue Fassung durch GrRB vom 25. Oktober 2004.
+<sup>2</sup> Für ausparzellierte Strassen- und andere Hartbelagsflächen, welche über eine Abwasserreinigungsanlage entwässert werden, beträgt der Gewichtsfaktor 1.0.
 
-Bezahlung
-Stundung
-Zinssatz
+<sup>3</sup> Bei Liegenschaften in der Zone für öffentliche Bauten, in Sport- oder in Freihaltezonen, die an die Siedlungsentwässerung angeschlossen werden, wird der Gewichtsfaktor von Fall zu Fall unter Berücksichtigung des Schmutz- und Meteorwasseranfalls festgelegt.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+###### Art. 19<sup>bis</sup> \* b) ausserhalb Bauzonen
 
-722
+<sup>1</sup> Bei Liegenschaften ausserhalb der Bauzonen erfolgt die Bemessung der Anschlussgebühren aufgrund der Raumkubatur gemäss amtlichem Schatzungsprotokoll. Diese werden in Abhängigkeit von der tatsächlichen Nutzung mit folgenden Faktoren gewichtet: \*
 
-6
+- a) reine nicht landwirtschaftliche oder landwirtschaftliche Wohnbauten: Gewicht 0.5
+- b) nicht landwirtschaftliche Wohn- und Gewerbe- oder reine Gewerbebauten: Gewicht 0.75
 
-Art. 18a1
-Abrechnung definitiver Kostenverteiler
+<sup>2</sup> Bei Liegenschaften in Campingzonen wird die massgebliche Grundstücksfläche nach den für Bauzonen geltenden Bestimmungen festgelegt. Der Gewichtsfaktor beträgt 1.0.
 
-1
+###### Art. 19<sup>ter</sup> \* c) Höhe der Anschlussgebühr
 
-Nach Abschluss der Bauarbeiten sind die Abrechnung und der definitive Kostenverteiler während 30 Tagen zur Einsichtnahme der Beteiligten aufzulegen. Die Auflage
-ist den betroffenen Grundeigentümern schriftlich aufzuzeigen.
-2
+<sup>1</sup> Die Anschlussgebühr beträgt bis zum 31. Dezember 2004 Fr. 15.--, ab 1. Januar 2005 Fr. 18.-- je m² gewichtete Grundstücksfläche bzw. je m³ umbauten Raumes. Die Gebühr wird wieder angepasst, wenn dies zur Sicherstellung der Vollkostenrechnung erforderlich ist.
 
-Innert der Auflagefrist kann jeder betroffene Grundeigentümer beim Departement
-Einsprache erheben, wobei die Abrechnung und der definitive Kostenverteiler, nicht
-jedoch die prozentuale Perimeterquote angefochten werden können.
-3
+###### Art. 19<sup>quater</sup> \* d) Verfügung
 
-Der Art. 18 Abs. 2 und 3 dieser Verordnung gilt sinngemäss.
-B. Anschlussgebühren
-Art. 192
+<sup>1</sup> Gebührenpflicht und Höhe der Anschlussgebühr werden zusammen mit der Baubewilligung oder einer allfälligen Anschlussverfügung eröffnet.
 
-Bemessungsgrundlage
-a) Bauzonen
+###### Art. 20 Fälligkeit, Bezahlung und Stundung
 
-1
+<sup>1</sup> Die Anschlussgebühren werden innert 60 Tagen nach Zustellung der Veranlagung zur Zahlung fällig. Im Übrigen ist Art. 18 dieser Verordnung sinngemäss anzuwenden. \*
 
-Bei Liegenschaften innerhalb der Bauzonen wird zur Ermittlung der Anschlussgebühr die nach Art. 16 dieser Verordnung berechnete Grundstücksfläche in Abhängigkeit von der jeweiligen Zonenzugehörigkeit mit folgenden Faktoren gewichtet:
--
+<sup>2</sup> … \*
 
-Wohnzonen W2, Wohn- und Gewerbezonen WG2 sowie Weilerzonen
-Gewicht 1.0
-Wohnzonen W3, Wohn- und Gewerbezonen WG3, Kernzonen
-sowie Gewerbe- und Industriezonen
-Gewicht 1.5
+###### Art. 21 Gebührenpflicht
 
-2
+<sup>1</sup> Zahlungspflichtig für die Beiträge und Gebühren sind der Eigentümer, Baurechtsnehmer oder die Gemeinschaft der Grundeigentümer oder Stockwerkeigentümer im Zeitpunkt der Rechnungsstellung.
 
-Für ausparzellierte Strassen- und andere Hartbelagsflächen, welche über eine Abwasserreinigungsanlage entwässert werden, beträgt der Gewichtsfaktor 1.0.
-3
+<sup>2</sup> Bei einer Handänderung schuldet überdies auch der Rechtsnachfolger die vom Zahlungspflichtigen noch nicht eingegangenen Beträge.
 
-Bei Liegenschaften in der Zone für öffentliche Bauten, in Sport- oder in Freihaltezonen, die an die Siedlungsentwässerung angeschlossen werden, wird der Gewichtsfaktor von Fall zu Fall unter Berücksichtigung des Schmutz- und Meteorwasseranfalls festgelegt.
-Art. 19bis 3
-b) ausserhalb
-Bauzonen
+<sup>3</sup> Für Beiträge und Gebühren besteht ein allen eingetragenen Belastungen vorgehendes Grundpfandrecht. \*
 
-1
+###### Art. 22 \* …
 
-Bei Liegenschaften ausserhalb der Bauzonen erfolgt die Bemessung der Anschlussgebühren aufgrund der Raumkubatur gemäss amtlichem Schatzungsprotokoll. Diese werden in Abhängigkeit von der tatsächlichen Nutzung mit folgenden
-Faktoren gewichtet:
--
+# VI. Verschiedene Bestimmungen
 
-reine nicht landwirtschaftliche oder landwirtschaftliche Wohnbauten
+###### Art. 23 Beiträge
 
--
+<sup>1</sup> Sind die Erstellungskosten einer privaten Abwasseranlage unverhältnismässig hoch und für den Ersteller nicht zumutbar oder muss die Anlage im öffentlichen Interesse grösser dimensioniert werden, können Beiträge gemäss Art. 19 Abs. 2 EG GSchG ausgerichtet werden.
 
-Gewicht 0.5
-nicht landwirtschaftliche Wohn- und Gewerbe- oder reine Gewerbebauten
+<sup>2</sup> Entsprechende Gesuche sind schriftlich und begründet beim Departement einzureichen. \*
 
-1 Eingefügt durch GrRB vom 25. Oktober 2004.
-2 Abgeändert (Abs. 7) durch GrRB vom 28. Oktober 1996 (Inkrafttreten: 1. Januar 1997). Abgeändert
-und ergänzt durch GrRB vom 19. November 2001 (Inkrafttreten: 1. Januar 2002).
-3 Ergänzt durch GrRB vom 19. November 2001 (Inkrafttreten: 1. Januar 2002). Abgeändert (Abs. 1)
-durch GrRB vom 25. Oktober 2004.
+<sup>3</sup> Das Departement stellt der Standeskommission Antrag, welche über den Kantonsbeitrag abschliessend entscheidet. \*
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-7
+###### Art. 24 Technische Richtlinien
 
-722
+<sup>1</sup> Für die technische Ausführung der Abwasseranlagen inkl. Hausanschlussleitungen gelten grundsätzlich die jeweiligen Richtlinien des Verbandes Schweiz. Abwasserfachleute (VSA).
 
-Gewicht 0.75
-2
+###### Art. 25 \* …
 
-Bei Liegenschaften in Campingzonen wird die massgebliche Grundstücksfläche
-nach den für Bauzonen geltenden Bestimmungen festgelegt. Der Gewichtsfaktor
-beträgt 1.0.
-Art. 19ter1
-Die Anschlussgebühr beträgt bis zum 31. Dezember 2004 Fr. 15.—, ab 1. Januar
-2005 Fr. 18.— je m2 gewichtete Grundstücksfläche bzw. je m3 umbauten Raumes.
-Die Gebühr wird wieder angepasst, wenn dies zur Sicherstellung der Vollkostenrechnung erforderlich ist.
+###### Art. 26 \* …
 
-c) Höhe der Anschlussgebühr
+###### Art. 27 Übergangsbestimmung Erschliessungsbeiträge
 
-Art. 19quater2
-Gebührenpflicht und Höhe der Anschlussgebühr werden zusammen mit der Baubewilligung oder einer allfälligen Anschlussverfügung eröffnet.
+<sup>1</sup> Vor dem Inkrafttreten dieser Verordnung an die Landesteile bezahlte Erschliessungs- und Baubeiträge sind von der Anschlussgebühr abzuziehen.
 
-d) Verfügung
+###### Art. 28 \* …
 
-Art. 203
-Die Anschlussgebühren werden innert 60 Tagen nach Zustellung der Veranlagung
-zur Zahlung fällig. Im Übrigen ist Art. 18 dieser Verordnung sinngemäss anzuwenden.
+###### Art. 29 Inkrafttreten
 
-Fälligkeit, Bezahlung und Stundung
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 1994 in Kraft.
 
-Art. 214
-1
+cGS -
 
-Zahlungspflichtig für die Beiträge und Gebühren sind der Eigentümer, Baurechtsnehmer oder die Gemeinschaft der Grundeigentümer oder Stockwerkeigentümer im
-Zeitpunkt der Rechnungsstellung.
-2
+# Änderungstabelle – Nach Beschluss
 
-Bei einer Handänderung schuldet überdies auch der Rechtsnachfolger die vom
-Zahlungspflichtigen noch nicht eingegangenen Beträge.
-3
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 25.10.1993 | 01.01.1994 | Erlass | Erstfassung | - |
+| 23.09.1996 | 01.01.1997 | Art. 14 | geändert | - |
+| 23.09.1996 | 01.01.1997 | Art. 15 Abs. 1 | geändert | - |
+| 23.09.1996 | 01.01.1997 | Art. 15 Abs. 2 | eingefügt | - |
+| 28.10.1996 | 01.01.1997 | Art. 3 | aufgehoben | - |
+| 28.10.1996 | 01.01.1997 | Art. 4 | aufgehoben | - |
+| 28.10.1996 | 01.01.1997 | Art. 5 | aufgehoben | - |
+| 28.10.1996 | 01.01.1997 | Art. 7 Abs. 1 | geändert | - |
+| 28.10.1996 | 01.01.1997 | Art. 7 Abs. 3 | geändert | - |
+| 28.10.1996 | 01.01.1997 | Art. 8 | geändert | - |
+| 28.10.1996 | 01.01.1997 | Art. 10 Abs. 2 | geändert | - |
+| 28.10.1996 | 01.01.1997 | Art. 10 Abs. 3 | aufgehoben | - |
+| 28.10.1996 | 01.01.1997 | Art. 17 | geändert | - |
+| 28.10.1996 | 01.01.1997 | Art. 18 | geändert | - |
+| 28.10.1996 | 01.01.1997 | Art. 19 | geändert | - |
+| 28.10.1996 | 01.01.1997 | Art. 22 | aufgehoben | - |
+| 28.10.1996 | 01.01.1997 | Art. 23 Abs. 2 | geändert | - |
+| 28.10.1996 | 01.01.1997 | Art. 23 Abs. 3 | geändert | - |
+| 19.11.2001 | 01.01.2002 | Art. 7 Abs. 1 | geändert | - |
+| 19.11.2001 | 01.01.2002 | Art. 8 Abs. 1 | geändert | - |
+| 19.11.2001 | 01.01.2002 | Art. 15 Abs. 1 | geändert | - |
+| 19.11.2001 | 01.01.2002 | Art. 15 Abs. 2, c) | eingefügt | - |
+| 19.11.2001 | 01.01.2002 | Art. 19 | geändert | - |
+| 19.11.2001 | 01.01.2002 | Art. 19<sup>bis</sup> | eingefügt | - |
+| 19.11.2001 | 01.01.2002 | Art. 19<sup>ter</sup> | eingefügt | - |
+| 19.11.2001 | 01.01.2002 | Art. 19<sup>quater</sup> | eingefügt | - |
+| 19.11.2001 | 01.01.2002 | Art. 25 | aufgehoben | - |
+| 19.11.2001 | 01.01.2002 | Art. 26 | aufgehoben | - |
+| 25.10.2004 | 25.10.2004 | Erlasstitel | geändert | - |
+| 25.10.2004 | 25.10.2004 | Ingress | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 2 Abs. 2 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 8 Abs. 2 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 12 Abs. 2 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 16 Abs. 1 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 17 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 18 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 18a | eingefügt | - |
+| 25.10.2004 | 25.10.2004 | Art. 19<sup>bis</sup> Abs. 1 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 19<sup>ter</sup> | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 20 Abs. 1 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 20 Abs. 2 | aufgehoben | - |
+| 25.10.2004 | 25.10.2004 | Art. 21 Abs. 3 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 28 | aufgehoben | - |
+| 22.10.2012 | 01.01.2013 | Art. 8 Abs. 2 | geändert | - |
+| 22.10.2012 | 01.01.2013 | Art. 21 Abs. 3 | geändert | - |
 
-Für Beiträge und Gebühren besteht ein allen eingetragenen Belastungen vorgehendes Grundpfandrecht (Art. 39 Abs. 3 BauG).
+# Änderungstabelle – Nach Artikel
 
-1 Ergänzt durch GrRB vom 19. November 2001 (Inkrafttreten: 1. Januar 2002). Abgeändert durch
-GrRB vom 25. Oktober 2004.
-2 Ergänzt durch GrRB vom 19. November 2001 (Inkrafttreten: 1. Januar 2002).
-3 Abgeändert (Abs. 1) und aufgehoben (Abs. 2) durch GrRB vom 25. Oktober 2004.
-4 Abgeändert (Abs. 3) durch GrRB vom 25. Oktober 2004.
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 25.10.1993 | 01.01.1994 | Erstfassung | - |
+| Erlasstitel | 25.10.2004 | 25.10.2004 | geändert | - |
+| Ingress | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 2 Abs. 2 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 3 | 28.10.1996 | 01.01.1997 | aufgehoben | - |
+| Art. 4 | 28.10.1996 | 01.01.1997 | aufgehoben | - |
+| Art. 5 | 28.10.1996 | 01.01.1997 | aufgehoben | - |
+| Art. 7 Abs. 1 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 7 Abs. 1 | 19.11.2001 | 01.01.2002 | geändert | - |
+| Art. 7 Abs. 3 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 8 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 8 Abs. 1 | 19.11.2001 | 01.01.2002 | geändert | - |
+| Art. 8 Abs. 2 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 8 Abs. 2 | 22.10.2012 | 01.01.2013 | geändert | - |
+| Art. 10 Abs. 2 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 10 Abs. 3 | 28.10.1996 | 01.01.1997 | aufgehoben | - |
+| Art. 12 Abs. 2 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 14 | 23.09.1996 | 01.01.1997 | geändert | - |
+| Art. 15 Abs. 1 | 23.09.1996 | 01.01.1997 | geändert | - |
+| Art. 15 Abs. 1 | 19.11.2001 | 01.01.2002 | geändert | - |
+| Art. 15 Abs. 2 | 23.09.1996 | 01.01.1997 | eingefügt | - |
+| Art. 15 Abs. 2, c) | 19.11.2001 | 01.01.2002 | eingefügt | - |
+| Art. 16 Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 17 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 17 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 18 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 18 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 18a | 25.10.2004 | 25.10.2004 | eingefügt | - |
+| Art. 19 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 19 | 19.11.2001 | 01.01.2002 | geändert | - |
+| Art. 19<sup>bis</sup> | 19.11.2001 | 01.01.2002 | eingefügt | - |
+| Art. 19<sup>bis</sup> Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 19<sup>ter</sup> | 19.11.2001 | 01.01.2002 | eingefügt | - |
+| Art. 19<sup>ter</sup> | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 19<sup>quater</sup> | 19.11.2001 | 01.01.2002 | eingefügt | - |
+| Art. 20 Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 20 Abs. 2 | 25.10.2004 | 25.10.2004 | aufgehoben | - |
+| Art. 21 Abs. 3 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 21 Abs. 3 | 22.10.2012 | 01.01.2013 | geändert | - |
+| Art. 22 | 28.10.1996 | 01.01.1997 | aufgehoben | - |
+| Art. 23 Abs. 2 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 23 Abs. 3 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 25 | 19.11.2001 | 01.01.2002 | aufgehoben | - |
+| Art. 26 | 19.11.2001 | 01.01.2002 | aufgehoben | - |
+| Art. 28 | 25.10.2004 | 25.10.2004 | aufgehoben | - |
 
-Gebührenpflicht
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-722
-
-8
-
-Art. 221
-VI. Verschiedene Bestimmungen
-Art. 232
-Beiträge
-
-1
-
-Sind die Erstellungskosten einer privaten Abwasseranlage unverhältnismässig
-hoch und für den Ersteller nicht zumutbar oder muss die Anlage im öffentlichen Interesse grösser dimensioniert werden, können Beiträge gemäss Art. 19 Abs. 2 EG
-GSchG ausgerichtet werden.
-2
-
-Entsprechende Gesuche sind schriftlich und begründet beim Departement einzureichen.
-3
-
-Das Departement stellt der Standeskommission Antrag, welche über den Kantonsbeitrag abschliessend entscheidet.
-Art. 24
-Technische
-Richtlinien
-
-Für die technische Ausführung der Abwasseranlagen inkl. Hausanschlussleitungen
-gelten grundsätzlich die jeweiligen Richtlinien des Verbandes Schweiz. Abwasserfachleute (VSA).
-Art. 25 und Art. 263
-Art. 27
-
-Übergangsbestimmung
-Erschliessungsbeiträge
-
-Vor dem Inkrafttreten dieser Verordnung an die Landesteile bezahlte Erschliessungs- und Baubeiträge sind von der Anschlussgebühr abzuziehen.
-Art. 284
-Art. 29
-
-Inkrafttreten
-
-Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 1994 in
-Kraft.
-
-1 Aufgehoben durch GrRB vom 28. Oktober 1996 (Inkrafttreten: 1. Januar 1997).
-2 Abgeändert (Abs. 2 und 3) durch GrRB vom 28. Oktober 1996 (Inkrafttreten: 1. Januar 1997).
-3 Aufgehoben durch GrRB vom 19. November 2001 (Inkrafttreten: 1. Januar 2002).
-4 Aufgehoben durch GrRB vom 25. Oktober 2004.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
