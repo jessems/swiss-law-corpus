@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "129.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2012-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/129.11/versions/4018/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/129.11/versions/4061/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15638"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Notariatsverordnung
 
-Vom 21.08.1959 (Stand 01.05.2012)
+Vom 21.08.1959 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -49,9 +49,13 @@ beschliesst:
 - d) die bürgerliche Ehrenfähigkeit besitzt und nicht zahlungsunfähig ist;
 - e) voll handlungsfähig ist;
 - f) gut beleumdet ist;
-- g) im Kanton Solothurn Wohnsitz oder Geschäftsdomizil hat.
+- g)\* im Kanton Solothurn ein Geschäftsdomizil hat.
 
 <sup>3</sup> …\*
+
+###### § 4<sup>bis</sup>\* IV<sup>bis</sup>. Geschäftsdomizil
+
+<sup>1</sup> Das Geschäftsdomizil des Notars muss über geeignete Büroräume verfügen und von aussen als solches erkennbar sein.
 
 ###### § 5 V. Beeidigung
 
@@ -313,6 +317,12 @@ beschliesst:
 
 <sup>3</sup> Erbverträge dürfen den Parteien nicht herausgegeben werden.
 
+###### § 45<sup>bis</sup>\* 2<sup>bis</sup>. Vorsorgeaufträge
+
+<sup>1</sup> Die Originale der Vorsorgeaufträge sind gesondert aufzubewahren. Hierüber ist eine besondere Kontrolle zu führen. Dem zuständigen Zivilstandsamt ist auf Verlangen des Auftraggebers eine Mitteilung des Inhalts zukommen zu lassen, dass ein Vorsorgeauftrag errichtet wurde. Der Notar hat bei Eintritt des Vorsorgefalls der Erwachsenenschutzbehörde auf deren Verlangen eine beglaubigte Kopie zu übergeben.
+
+<sup>2</sup> Der Auftraggeber hat jederzeit das Recht, die Originalurkunde über den Vorsorgeauftrag vom Notar gegen Quittung heraus zu verlangen. In diesem Falle ist die Empfangsbestätigung anstelle der Originalurkunde zu versorgen. Dadurch wird der Notar von der Pflicht entbunden, bei Eintritt des Vorsorgefalls eine Kopie der Urkunde der Erwachsenenschutzbehörde auszuhändigen.
+
 ###### § 46 3. Wechselproteste
 
 <sup>1</sup> Abschriften von Wechselprotesten im Sinne von Artikel 1040 des Bundesgesetzes über das Obligationenrecht vom 30. März 1911[^4] sind mit einer besonderen Ordnungsnummer zu versehen; sie sind in angemessenen Zeiträumen einbinden zu lassen.
@@ -353,7 +363,7 @@ beschliesst:
 - d) Datum der Beurkundung;
 - e) Datum der Herausgabe der Ausfertigung.
 
-###### § 51\* 2. Spezielle Register 1. Kontrolle der Verfügungen von Todes wegen
+###### § 51\* 2. Spezielle Register a) Kontrolle der Verfügungen von Todes wegen\*
 
 <sup>1</sup> Die öffentlich beurkundeten Verfügungen von Todes wegen sind besonders zu nummerieren und in die Kontrolle der Verfügungen von Todes wegen einzutragen.
 
@@ -366,6 +376,19 @@ beschliesst:
 - e) Datum der Aushändigung der Abschrift;
 - f) Datum der Zustellung der Abschrift an den zuständigen Amtschreiber oder der Aushändigung des Originals der letztwilligen Verfügung an den Testator;
 - g) Vermerk über Einband des Originals.
+
+###### § 51<sup>bis</sup>\* a<sup>bis</sup>) Kontrolle der Vorsorgeaufträge
+
+<sup>1</sup> Die öffentlich beurkundeten Vorsorgeaufträge sind besonders zu nummerieren und in die Kontrolle der Vorsorgeaufträge einzutragen.
+
+<sup>2</sup> Die Kontrolle der Vorsorgeaufträge muss enthalten:
+
+- a) Ordnungsnummer;
+- b) Name, Wohnort und Heimat des Auftraggebers;
+- c) Datum der Beurkundung;
+- d) Datum der Mitteilung an das zuständige Zivilstandsamt;
+- e) Datum der Aushändigung der Kopie an den Auftraggeber;
+- f) Datum der Zustellung der Kopie an die Erwachsenenschutzbehörde oder der Aushändigung des Originals an den Auftraggeber.
 
 ###### § 52 b) Bürgschaftsregister
 
@@ -552,6 +575,11 @@ GS 81, 168
 | 09.11.2010 | 01.02.2011 | § 51 | totalrevidiert | - |
 | 23.01.2012 | 01.05.2012 | § 25 Abs. 2, a) | geändert | GS 2012, 3 |
 | 23.01.2012 | 01.05.2012 | § 25 Abs. 2, b) | geändert | GS 2012, 3 |
+| 25.09.2012 | 01.01.2013 | § 4 Abs. 2, g) | geändert | GS 2012, 69 |
+| 25.09.2012 | 01.01.2013 | § 4<sup>bis</sup> | eingefügt | GS 2012, 69 |
+| 25.09.2012 | 01.01.2013 | § 45<sup>bis</sup> | eingefügt | GS 2012, 69 |
+| 25.09.2012 | 01.01.2013 | § 51 | Sachüberschrift geändert | GS 2012, 69 |
+| 25.09.2012 | 01.01.2013 | § 51<sup>bis</sup> | eingefügt | GS 2012, 69 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -559,7 +587,9 @@ GS 81, 168
 |---|---|---|---|---|
 | Erlass | 21.08.1959 | 06.11.1959 | Erstfassung | GS 81, 168 |
 | § 1 Abs. 1 | 27.11.1979 | 01.01.1980 | geändert | - |
+| § 4 Abs. 2, g) | 25.09.2012 | 01.01.2013 | geändert | GS 2012, 69 |
 | § 4 Abs. 3 | 09.11.2010 | 01.02.2011 | aufgehoben | - |
+| § 4<sup>bis</sup> | 25.09.2012 | 01.01.2013 | eingefügt | GS 2012, 69 |
 | § 8 | 09.11.2010 | 01.02.2011 | aufgehoben | - |
 | § 9 Abs. 1, a) | 09.11.2010 | 01.02.2011 | geändert | - |
 | § 13 | 27.11.1979 | 01.01.1980 | totalrevidiert | - |
@@ -580,9 +610,12 @@ GS 81, 168
 | § 35 Abs. 2 | 09.11.2010 | 01.02.2011 | geändert | - |
 | § 37<sup>bis</sup> | 31.01.1964 | *keine Angabe* | eingefügt | - |
 | § 39 Abs. 1, b) | 23.10.2006 | 01.01.2007 | geändert | - |
+| § 45<sup>bis</sup> | 25.09.2012 | 01.01.2013 | eingefügt | GS 2012, 69 |
 | § 47 Abs. 2 | 09.11.2010 | 01.02.2011 | aufgehoben | - |
 | § 49 Abs. 3 | 09.11.2010 | 01.02.2011 | aufgehoben | - |
 | § 51 | 09.11.2010 | 01.02.2011 | totalrevidiert | - |
+| § 51 | 25.09.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 69 |
+| § 51<sup>bis</sup> | 25.09.2012 | 01.01.2013 | eingefügt | GS 2012, 69 |
 | § 52 Abs. 2, f) | 23.10.2006 | 01.01.2007 | geändert | - |
 | § 56 | 11.09.1966 | 01.01.1967 | aufgehoben | - |
 | § 57 | 11.09.1966 | 01.01.1967 | aufgehoben | - |
