@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.151"
 title: "Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/759/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/195"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren in den Bereichen Gesundheit, Soziales
 und Zivilschutz *
-Vom 10. Juni 1991 (Stand 1. Mai 2012)
+Vom 10. Juni 1991 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom
@@ -35,9 +35,9 @@ Fr. 100.–
 Assistentenbewilligung
 Fr. 100.–
 4.
-Bewilligung zur Weiterführung der Praxis
-nach dem Tode des Bewilligungsinhabers
-bis zu deren Liquidation oder Verkauf
+Bewilligung zur Weiterführung der Praxis nach
+dem Tode des Bewilligungsinhabers bis zu deren
+Liquidation oder Verkauf
 Fr. 250.–
 b)
 Apotheker
@@ -51,8 +51,8 @@ Assistentenbewilligung
 Fr. 100.–
 4.
 Bewilligung zur Weiterführung der Apotheke
-nach dem Tode des Bewilligungsinhabers
-bis zu deren Liquidation oder Verkauf
+nach dem Tode des Bewilligungsinhabers bis zu
+deren Liquidation oder Verkauf
 Fr. 250.–
 
 1
@@ -79,9 +79,9 @@ Fr. 100.–
 Assistentenbewilligung
 Fr. 100.–
 4.
-Bewilligung zur Weiterführung der Praxis
-nach dem Tode des Bewilligungsinhabers
-bis zu deren Liquidation oder Verkauf
+Bewilligung zur Weiterführung der Praxis nach
+dem Tode des Bewilligungsinhabers bis zu deren
+Liquidation oder Verkauf
 Fr. 250.–
 d)
 Zahnärzte
@@ -94,9 +94,9 @@ Fr. 100.–
 Assistentenbewilligung
 Fr. 100.–
 4.
-Bewilligung zur Weiterführung der Praxis
-nach dem Tode des Bewilligungsinhabers
-bis zu deren Liquidation oder Verkauf
+Bewilligung zur Weiterführung der Praxis nach
+dem Tode des Bewilligungsinhabers bis zu deren
+Liquidation oder Verkauf
 Fr. 250.–
 5.
 Filialpraxisbewilligung
@@ -113,9 +113,9 @@ Fr. 100.–
 Assistentenbewilligung
 Fr. 100.–
 4.
-Bewilligung zur Weiterführung der Praxis
-nach dem Tode des Bewilligungsinhabers
-bis zu deren Liquidation oder Verkauf
+Bewilligung zur Weiterführung der Praxis nach
+dem Tode des Bewilligungsinhabers bis zu deren
+Liquidation oder Verkauf
 Fr. 250.–
 2
 Die Gebühr für die Erstellung einer Unbedenklichkeitsbestätigung beträgt Fr. 50.–
@@ -289,7 +289,13 @@ Fr. 200.–
 c)
 Versandhandelsbewilligung für Arzneimittel
 Fr. 500.– bis Fr. 2'000.–
+1
+
+4
+
+301.151
 d)
+
 Bewilligung zur Abgabe von Tierarzneimitteln durch Tierärzte
 1.
 Erstmalige Erteilung
@@ -297,13 +303,7 @@ Fr. 100.–
 2.
 Erneuerung
 Fr. 50.–
-1
-
-4
-
-301.151
 e)
-
 Bewilligung zur Abgabe von Tierarzneimitteln durch Zoo- und Imkerfachgeschäfte
 1.
 Erstmalige Erteilung
@@ -381,14 +381,14 @@ Fr. 250.– pro Stunde
 Die Gebühren für Kontrollen im Zusammenhang mit dem Verkehr mit Vorläuferchemikalien und anderen Chemikalien, die zur Herstellung von Betäubungsmitteln
 und psychotropen Stoffen verwendet werden, betragen Fr. 250.– pro Stunde. *
 3
-Die Gebühren für die Entsorgung von Betäubungsmitteln betragen nachMassgabe
+Die Gebühren für die Entsorgung von Betäubungsmitteln betragen nach Massgabe
 des Aufwandes Fr. 150.– pro Stunde. *
 § 7a * Stationäre Einrichtungen im Sozialbereich
 Die Gebühr für die Behandlung von Gesuchen um Erteilung von Bewilligungen an
 Therapieeinrichtungen im Suchtmittelbereich beträgt Fr. 500.– bis Fr. 2'000.–.
 2
 Die Gebühr für die Behandlung von Gesuchen um Erteilung von Bewilligungen an
-stationäre Pflegeeinrichtungen beträgt nach Massgabe des Aufwands Fr. 500.– bis
+stationäre Pflegeeinrichtungen beträgt nach Massgabe des Aufwands Fr. 100.– bis
 Fr. 5'000.–. *
 3
 Die Gebühr für Inspektionen von stationären Pflegeeinrichtungen beträgt Fr. 250.–
@@ -489,7 +489,23 @@ Anlage und Umfang der Schlachttätigkeit Fr. 200.– bis Fr. 2'000.–.
 Die Gebühren für Kontrollen und Dienstleistungen nach Art. 45 Abs. 2 lit. c und d
 LMG im Bereich Tierhaltung und Tierschlachtung richten sich nach Aufwand und
 betragen Fr. 50.– bis Fr. 1'500.–. *
+1
+
+1)
+2)
+3)
+4)
+
+8
+
+SR 814.012
+SR 814.912
+AS 1999 2748; aufgehoben (AS 2008 4377)
+SR 942.211
+
+301.151
 3
+
 Die Gebühren für die Schlachttier- und Fleischuntersuchung in Grossbetrieben
 durch tierärztliche Fleischkontrolleurinnen und Fleischkontrolleure betragen: *
 a)
@@ -509,21 +525,6 @@ Fr. 5.60
 f)
 Hausgeflügel, Hauskaninchen je Tier
 Fr. 0.08
-1
-
-1)
-2)
-3)
-4)
-
-8
-
-SR 814.012
-SR 814.912
-AS 1999 2748; aufgehoben (AS 2008 4377)
-SR 942.211
-
-301.151
 g) * Gehegewild je Tier
 Fr. 5.60
 h)
@@ -580,30 +581,24 @@ Bei Schlachttier- und Fleischuntersuchungen ausserhalb der ordentlichen Arbeitsz
 Die Gebühren für die Schlachttier- und Fleischuntersuchung, die ausserhalb der
 vereinbarten Termine stattfinden, richten sich nach Aufwand und betragen Fr. 150.–
 pro Stunde. *
+
+9
+
+301.151
 § 11a * Vollzug der Tierseuchengesetzgebung
+1
 Die Gebühren für Dienstleistungen zum Vollzug der Verordnung über die Ein-,
 Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) vom 18. April 2007 1)
 betragen nach Massgabe des Zeitaufwandes Fr. 150.– pro Stunde.
 2
 Die Gebühr für die Erstellung einer Ausfuhrbescheinigung beträgt Fr. 80.–.
-1
-
-1)
-
-SR 916.443.10
-
-9
-
-301.151
 3
-
 Die Gebühren für Dienstleistungen und Massnahmen beim Vollzug der Tierseuchenverordnung (TSV) vom 27. Juni 1995 betragen: *
 a)
 Bewilligung gemäss Art. 27 Abs. 1 TSV
 Fr. 50.– bis Fr. 100.–
 b)
-Ausfuhrkontrollen für Märkte, Ausstellungen und ähnlichem
-(Art. 27 Abs. 1 TSV) pro Stunde
+Ausfuhrkontrollen für Märkte, Ausstellungen und ähnlichem (Art. 27 Abs. 1 TSV) pro Stunde
 Fr. 150.–
 c)
 Kontrolle von Viehhändlerstallungen (Art. 36 Abs. 2
@@ -633,7 +628,7 @@ Art. 59 Abs. 2 TSV nach Massgabe des verursachten
 Zeitaufwands
 Fr. 50.– bis Fr. 3'000.–
 4
-... 1)
+... 2)
 § 11b * Vollzug der Hundegesetzgebung
 1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung der Halteberechtigung betragen je nach Aufwand Fr. 100.– bis Fr. 150.–.
@@ -643,11 +638,7 @@ an Ausbildende der Erziehungskurse betragen je nach Aufwand Fr. 250.– bis Fr.
 750.–.
 3
 Die Gebühren für die Abklärungen gemäss § 9 Abs. 3 des Hundegesetzes (HuG)
-vom 15. März 2011 2) richten sich nach Aufwand und betragen Fr. 150.– pro Stunde.
-§ 12 * Projektgenehmigungen Schwimmbäder
-1
-Die Gebühren für Projektgenehmigungen gemäss den Bestimmungen der Verordnung über die öffentlichen Bäder (Bäderverordnung, BäV) vom 21. März 2001 3)
-betragen Fr. 200.– bis Fr. 800.–.
+vom 15. März 2011 3) richten sich nach Aufwand und betragen Fr. 150.– pro Stunde.
 
 1)
 2)
@@ -655,13 +646,16 @@ betragen Fr. 200.– bis Fr. 800.–.
 
 10
 
+SR 916.443.10
 Befristet bis 31. Dezember 2010 (AGS 2010 S. 33)
 SAR 393.400
-SAR 325.211
 
 301.151
-§ 13 * Projektgenehmigungen Zivilschutz
+§ 12 * Projektgenehmigungen Schwimmbäder
 1
+Die Gebühren für Projektgenehmigungen gemäss den Bestimmungen der Verordnung über die öffentlichen Bäder (Bäderverordnung, BäV) vom 21. März 2001 1)
+betragen Fr. 200.– bis Fr. 800.–.
+§ 13 * Projektgenehmigungen Zivilschutz
 Für die Prüfung und Genehmigung von Schutzraumprojekten durch die Abteilung
 Militär und Bevölkerungsschutz wird eine nach der Grösse des Bauprojekts abgestufte Gebühr erhoben.
 2
@@ -697,6 +691,8 @@ nach Aufwand und betragen Fr. 200.– bis Fr. 2'500.–.
 4
 Die Gebühr für den Entscheid der Abteilung Militär und Bevölkerungsschutz über
 die Befreiung vom Schutzraumbau sowie für die Neubeurteilung aufgrund von Projektänderungen beträgt pro Baugesuch Fr. 225.–.
+1
+
 § 13a * Schutz vor Passivrauchen
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
 als Raucherbetriebe gemäss der eidgenössischen Gesetzgebung zum Schutz vor
@@ -711,10 +707,13 @@ Verzicht auf Gebühren
 Bei Rückzug eines Bewilligungsgesuches kann auf die Erhebung einer Gebühr
 verzichtet werden.
 
+1)
+
+SAR 325.211
+
 11
 
 301.151
-
 § 15
 Inkrafttreten
 1
@@ -1088,6 +1087,7 @@ Beschluss
 17.11.2010
 17.11.2010
 07.03.2012
+21.11.2012
 
 14
 
@@ -1115,6 +1115,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.05.2012
+01.01.2013
 
 Element
 § 2 Abs. 1, lit. a)
@@ -1140,6 +1141,7 @@ Element
 § 11 Abs. 4, lit. c)
 § 11 Abs. 4, lit. i)
 § 11b
+§ 7a Abs. 2
 
 Änderung
 geändert
@@ -1165,6 +1167,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 AGS2009 S. 442
@@ -1190,6 +1193,7 @@ AGS 2010/5-31
 AGS 2010/5-31
 AGS 2010/5-31
 AGS 2012/2-6
+AGS 2012/7-36
 
 301.151
 
@@ -1246,6 +1250,7 @@ Erlasstitel
 § 7 Abs. 3
 § 7a
 § 7a Abs. 2
+§ 7a Abs. 2
 § 7a Abs. 3
 §8
 §8
@@ -1256,7 +1261,6 @@ Erlasstitel
 § 9 Abs. 2
 § 10
 § 10 Abs. 1
-§ 10 Abs. 3
 
 Beschluss
 28.08.2002
@@ -1310,6 +1314,7 @@ Beschluss
 04.07.2007
 28.08.2002
 14.11.2007
+21.11.2012
 14.11.2007
 20.11.1996
 04.07.2007
@@ -1320,7 +1325,6 @@ Beschluss
 04.07.2007
 20.11.1996
 04.07.2007
-23.11.2005
 
 Inkrafttreten
 01.01.2003
@@ -1374,6 +1378,7 @@ Inkrafttreten
 01.09.2007
 01.01.2003
 01.01.2008
+01.01.2013
 01.01.2008
 01.01.1997
 01.09.2007
@@ -1384,7 +1389,6 @@ Inkrafttreten
 01.09.2007
 01.01.1997
 01.09.2007
-01.01.2006
 
 Änderung
 geändert
@@ -1439,6 +1443,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 totalrevidiert
 Titel geändert
 geändert
@@ -1447,7 +1452,6 @@ eingefügt
 totalrevidiert
 geändert
 totalrevidiert
-geändert
 geändert
 
 AGS Fundstelle
@@ -1502,6 +1506,7 @@ AGS 2007 S. 129
 AGS 2007 S. 129
 AGS 2002 S. 294
 AGS 2007 S. 510
+AGS 2012/7-36
 AGS 2007 S. 510
 AGS 1996 S. 381
 AGS 2007 S. 129
@@ -1512,12 +1517,12 @@ AGS 2005 S. 723
 AGS 2007 S. 129
 AGS 1996 S. 381
 AGS 2007 S. 129
-AGS 2005 S. 747
 
 15
 
 301.151
 Element
+§ 10 Abs. 3
 § 10a
 § 11
 § 11 Abs. 2
@@ -1545,6 +1550,7 @@ Element
 16
 
 Beschluss
+23.11.2005
 04.07.2007
 26.02.1997
 04.07.2007
@@ -1570,6 +1576,7 @@ Beschluss
 11.11.2009
 
 Inkrafttreten
+01.01.2006
 01.09.2007
 01.04.1997
 01.09.2007
@@ -1595,6 +1602,7 @@ Inkrafttreten
 01.01.2010
 
 Änderung
+geändert
 totalrevidiert
 totalrevidiert
 geändert
@@ -1620,6 +1628,7 @@ totalrevidiert
 eingefügt
 
 AGS Fundstelle
+AGS 2005 S. 747
 AGS 2007 S. 129
 AGS 1997 S. 70
 AGS 2007 S. 129
