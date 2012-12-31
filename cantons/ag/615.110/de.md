@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "615.110"
 title: "Dekret über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.110/versions/1434/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.110/versions/1716/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über den Finanz- und Lastenausgleich \*
 
 (Finanzausgleichsdekret, FLAD)
 
-Vom 29.05.1984 (Stand 01.01.2012)
+Vom 29.05.1984 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -33,7 +33,8 @@ beschliesst:
 
 - a) Gemeindebeteiligung am Personalaufwand der Volksschulen und Kindergärten;
 - b) Gemeindebeteiligung an den ungedeckten Kosten der Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen;
-- c) Gemeindebeiträge an Berufsschulen.
+- c) \* Gemeindebeiträge an Berufsschulen;
+- d) \* Gemeindebeiträge gemäss § 14c Abs. 2 des Pflegegesetzes (PflG) vom 26. Juni 2007[^2].
 
 ###### § 2a \* Ausgleichsabgaben
 
@@ -144,6 +145,8 @@ Bd. 11 S. 218
 | 21.09.2010 | 01.01.2011 | § 4a Abs. 3, lit. c) | geändert | 2010/5-21 |
 | 21.09.2010 | 01.01.2011 | § 9 | Titel geändert | 2010/5-21 |
 | 21.09.2010 | 01.01.2011 | § 9 Abs. 2 | eingefügt | 2010/5-21 |
+| 28.06.2011 | 01.01.2013 | § 2 Abs. 1, lit. c) | geändert | 2012/7-41 |
+| 28.06.2011 | 01.01.2013 | § 2 Abs. 1, lit. d) | eingefügt | 2012/7-41 |
 | 08.11.2011 | 01.01.2012 | Ingress | geändert | 2012/3-04 |
 | 08.11.2011 | 01.01.2012 | § 4a | Titel geändert | 2012/3-04 |
 | 08.11.2011 | 01.01.2012 | § 4a Abs. 1 | geändert | 2012/3-04 |
@@ -168,6 +171,8 @@ Bd. 11 S. 218
 | Ingress | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 586 |
 | Ingress | 08.11.2011 | 01.01.2012 | geändert | 2012/3-04 |
 | § 2 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 586 |
+| § 2 Abs. 1, lit. c) | 28.06.2011 | 01.01.2013 | geändert | 2012/7-41 |
+| § 2 Abs. 1, lit. d) | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-41 |
 | § 2a | 20.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 542 |
 | § 2b | 22.02.2005 | 01.01.2006 | eingefügt | 2005 S. 587 |
 | § 4 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 587 |
@@ -196,3 +201,4 @@ Bd. 11 S. 218
 | § 9 Abs. 2 | 21.09.2010 | 01.01.2011 | eingefügt | 2010/5-21 |
 
 [^1]: SAR 615.100
+[^2]: SAR 301.200
