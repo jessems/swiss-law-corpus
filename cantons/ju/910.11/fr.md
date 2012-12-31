@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "910.11"
 title: "Décret sur le développement rural"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/47016/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/47018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8838"
 format: "pdf"
 ---
@@ -348,8 +348,21 @@ biologique
 
 Art. 30 L'Etat peut octroyer un prêt ou une subvention en cas de conversion
 d'une exploitation agricole à la pratique de l'agriculture biologique.
-SECTION 8 : Mesures de politique agricole fédérale
 
+Utilisation
+durable des
+ressources
+naturelles
+
+Art. 30a13) 1 L'Etat peut, en complément à celles octroyées par le
+Confédération, octroyer des contributions pour des projets régionaux ou
+propres à une branche qui visent à améliorer l'utilisation durable des
+ressources naturelles.
+2
+
+Le montant de ces contributions s'élève à 20 % au plus des coûts pris en
+compte pour la réalisation des projets et des mesures.
+SECTION 8 : Mesures de politique agricole fédérale
 Service de
 l'économie
 rurale
@@ -385,6 +398,11 @@ Art. 33 1 Les préposés à l'agriculture sont notamment chargés d'informer les
 autorités communales et les agriculteurs, de collecter les données
 nécessaires à l'application de la politique agricole fédérale et de procéder aux
 contrôles qui y sont liés.
+
+7
+
+910.11
+
 2
 
 Les préposés à l'agriculture sont nommés par le Département de l'Economie
@@ -395,11 +413,6 @@ leurs fonctions.
 Les préposés à l'agriculture doivent être au bénéficie d'un certificat fédéral
 de capacité en agriculture et, en principe, d'une maîtrise fédérale
 d'agriculteur.
-
-7
-
-910.11
-
 4
 
 Les frais inhérents à l'activité des préposés à l'agriculture sont couverts à
@@ -440,6 +453,10 @@ Abrogation
 Art. 38 Le décret du 30 novembre 1994 sur le développement rural est
 abrogé.
 
+8
+
+910.11
+
 Entrée en
 vigueur
 
@@ -450,10 +467,6 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Marcel Hubleur
 Le vice-chancelier : Jean-Claude Montavon
-
-8
-
-910.11
 
 1)
 
@@ -484,6 +497,8 @@ Abrogé(e)(s) par le ch. l du décret du 17 décembre 2004, en vigueur depuis le
 12)
 Nouvelle teneur selon le ch. XXVI de la loi du 1er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+13)
+Introduit par le ch. I du décret du 21 novembre 2012, en vigueur depuis le 1er janvier 2013
 2)
 
 9
