@@ -3,96 +3,83 @@ jurisdiction: "SG"
 number: "511.31"
 title: "Vollzugsverordnung zur Bundesgesetzgebung über die Heimarbeit"
 lang: "de"
-version: "1999-07-01"
-source: "https://www.lexfind.ch/tolv/75921/de"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/511.31/versions/1141/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15159"
-format: "pdf"
+format: "lexwork"
 ---
 
 511.31
 
-Vollzugsverordnung
-zur Bundesgesetzgebung über die Heimarbeit
-vom 6. September 1983 1
+Vollzugsverordnung<br>zur Bundesgesetzgebung über die Heimarbeit
+
+vom 06.09.1983 (Stand 01.01.2013)
+
 Landammann und Regierungsrat des Kantons St.Gallen
+
 erlassen
-in Ausführung der Bundesgesetzgebung über die Heimarbeit 2
-als Verordnung:
 
-Volkswirtschaftsdepartement
-Art. 1.
-1 Das Volkswirtschaftsdepartement beaufsichtigt den Vollzug der
-Bundesgesetzgebung über die Heimarbeit3.
-Amt für Wirtschaft4
-Art. 2.
-1 Das Amt für Wirtschaft 5 vollzieht die Bundesgesetzgebung über die
-Heimarbeit6.
-2 Es hat insbesondere folgende Aufgaben:
-a) Führung und Überprüfung des Arbeitgeberregisters;
-b) Ausstellen von Bescheinigungen über die Eintragung im
-Arbeitgeberregister. Das Eidgenössische Arbeitsinspektorat und die
-Gemeinde, in welcher der Arbeitgeber seinen Wohnsitz oder der Betrieb
-seinen Sitz hat, erhalten eine Kopie der Bescheinigung;
-c) Kontrolle und Beratung von Arbeitgebern und Heimarbeitnehmern;
-d) Entscheid über die Anwendbarkeit der Bundesgesetzgebung über die
-Heimarbeit7 in Zweifelsfällen;
-e) Bewilligung von Ausnahmen von der zeitlichen Begrenzung der Ausgabe
-und der Abnahme von Heimarbeit;
-f) jährliche Berichterstattung an das Bundesamt für Industrie, Gewerbe und
-Arbeit;
-g) Koordination von Vollzugsmassnahmen mit Vollzugsbehörden anderer
-Kantone bei Ausgabe von Heimarbeit über die Kantonsgrenze hinaus.
-Gemeinderat
-Art. 3.
-1 Der Gemeinderat oder das von ihm beauftragte Organ:
-a) unterstützt das Amt für Wirtschaft 8 beim Vollzug;
-b) meldet Gesetzesübertretungen dem Amt für Wirtschaft 9.
-Änderung bisherigen Rechts
-Art. 4.
-Der Gebührentarif für das kantonale Amt für Industrie, Gewerbe und Arbeit
-vom 15. Juni 197610 wird wie folgt geändert:
+in Ausführung der Bundesgesetzgebung über die Heimarbeit[^1]
 
-Nach Nr. 14 wird die Überschrift «Vollzugsverordnung zur
-Bundesgesetzgebung über die Heimarbeit vom 6. September
-1983» eingefügt.
-Nr.
+als Verordnung:[^2]
 
-15 (neu) Entscheid über die Anwendbarkeit der
-Bundesgesetzgebung über die Heimarbeit11 in
+###### Art. 1 Volkswirtschaftsdepartement
 
-Fr.
+<sup>1</sup> Das Volkswirtschaftsdepartement beaufsichtigt den Vollzug der Bundesgesetzgebung über die Heimarbeit.[^3]
 
-20.- bis
-250.-
+###### Art. 2\* Amt für Wirtschaft und Arbeit
 
-Zweifelsfällen
-16 (neu) Bewilligung von Ausnahmen von der zeitlichen
-20.- bis
-Begrenzung der Ausgabe und der Abnahme von Heimarbeit
-100.17 (neu) Kontrollen und Entnahme von Proben
-20.- bis
-1250.-
+<sup>1</sup> Amt für Wirtschaft und Arbeit vollzieht die Bundesgesetzgebung über die Heimarbeit.[^4]
 
-Aufhebung bisherigen Rechts
-Art. 5.
-1 Die Vollzugsverordnung zum Bundesgesetz über die Heimarbeit vom 16.
-Januar 196212 wird aufgehoben.
-Vollzugsbeginn
+<sup>2</sup> Es hat insbesondere folgende Aufgaben:
 
-Art. 6.
-1 Diese Verordnung wird ab 1. November 1983 angewendet.
+- a) Führung und Überprüfung des Arbeitgeberregisters;
+- b) Ausstellen von Bescheinigungen über die Eintragung im Arbeitgeberregister. Das Eidgenössische Arbeitsinspektorat und die Gemeinde, in welcher der Arbeitgeber seinen Wohnsitz oder der Betrieb seinen Sitz hat, erhalten eine Kopie der Bescheinigung;
+- c) Kontrolle und Beratung von Arbeitgebern und Heimarbeitnehmern;
+- d) Entscheid über die Anwendbarkeit der Bundesgesetzgebung über die Heimarbeit[^5] in Zweifelsfällen;
+- e) Bewilligung von Ausnahmen von der zeitlichen Begrenzung der Ausgabe und der Abnahme von Heimarbeit;
+- f) jährliche Berichterstattung an das Bundesamt für Industrie, Gewerbe und Arbeit;
+- g) Koordination von Vollzugsmassnahmen mit Vollzugsbehörden anderer Kantone bei Ausgabe von Heimarbeit über die Kantonsgrenze hinaus.
 
-1 nGS 18-88. In Vollzug ab 1. November 1983. Geändert durch Abschnitt II
-Ziff. 4 des Nachtrags zur V zum ALVG vom 8. Juni 1999, nGS 34-62 (sGS
-361.11).
-2 Heimarbeit, SR 822.3.
-3 Heimarbeit, SR 822.3.
-4 Geändert durch Nachtrag zur V zum ALVG.
-5 Geändert durch Nachtrag zur V zum ALVG.
-6 Heimarbeit, SR 822.3.
-7 Heimarbeit, SR 822.3.
-8 Geändert durch Nachtrag zur V zum ALVG.
-9 Geändert durch Nachtrag zur V zum ALVG.
-10 sGS 511.7.
-11 Heimarbeit, SR 822.3.
-12 nGS 12-31 (sGS 511.31).
+###### Art. 3\* Gemeinderat
+
+<sup>1</sup> Der Gemeinderat oder das von ihm beauftragte Organ:
+
+- a) unterstützt das Amt für Wirtschaft und Arbeit beim Vollzug;
+- b) meldet Gesetzesübertretungen dem Amt für Wirtschaft und Arbeit.
+
+###### Art. 4 [^6]
+
+###### Art. 5 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Vollzugsverordnung zum Bundesgesetz über die Heimarbeit vom 16. Januar 1962[^7] wird aufgehoben.
+
+###### Art. 6 Vollzugsbeginn
+
+<sup>1</sup> Diese Verordnung wird ab 1. November 1983 angewendet.
+
+nGS 18–88
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 18–88 | 06.09.1983 | 01.11.1983 |
+| Art. 2 | geändert | 48–60 | 22.01.2013 | 01.01.2013 |
+| Art. 3 | geändert | 48–60 | 22.01.2013 | 01.01.2013 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 06.09.1983 | 01.11.1983 | Erlass | Grunderlass | 18–88 |
+| 22.01.2013 | 01.01.2013 | Art. 2 | geändert | 48–60 |
+| 22.01.2013 | 01.01.2013 | Art. 3 | geändert | 48–60 |
+
+[^1]: SR 822.3.
+[^2]: nGS 18–88. In Vollzug ab 1. November 1983.
+[^3]: SR SR 822.3.
+[^4]: SR 822.3.
+[^5]: SR 822.3.
+[^6]: Überholt durch Abschnitt II Ziff. 1 Bst. a GebT vom 2. Mai 2000, nGS 35–25 (sGS 821.5).
+[^7]: nGS 12–31 (sGS 511.31).
