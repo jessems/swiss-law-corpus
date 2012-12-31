@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.21"
 title: "Personalgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.21/versions/422/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.21/versions/766/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2481"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalgesetz
 
 (PG)
 
-vom 24.10.2005 (Stand 01.01.2008)
+vom 24.10.2005 (Stand 01.01.2013)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### Art. 2 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz gilt für alle Angestellten des Kantons einschliesslich seiner Anstalten und Betriebe, soweit nicht übergeordnetes Recht etwas anderes vorsieht.
+<sup>1</sup> Dieses Gesetz gilt für alle Angestellten des Kantons einschliesslich seiner Anstalten und Betriebe sowie der AR Informatik AG, soweit nicht übergeordnetes Recht etwas anderes vorsieht. \*
 
 <sup>2</sup> Es gilt nicht für:
 
@@ -765,12 +765,14 @@ Lf. Nr. / Abl. 936
 |---|---|---|---|---|
 | 24.10.2005 | 01.01.2008 | Erlass | Erstfassung | 936 |
 | 20.08.2007 | 01.01.2008 | Art. 48 Abs. 1, a<sup>bis</sup>) | eingefügt | 999 / 2007, S. 837 |
+| 04.06.2012 | 01.01.2013 | Art. 2 Abs. 1 | geändert | 1223 / 2012, S. 724 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 24.10.2005 | 01.01.2008 | Erstfassung | 936 |
+| Art. 2 Abs. 1 | 04.06.2012 | 01.01.2013 | geändert | 1223 / 2012, S. 724 |
 | Art. 48 Abs. 1, a<sup>bis</sup>) | 20.08.2007 | 01.01.2008 | eingefügt | 999 / 2007, S. 837 |
 
 [^1]: KV (bGS 111.1)
