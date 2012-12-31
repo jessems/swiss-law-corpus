@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "230.900"
 title: "Gesetz betreffend das Gantwesen"
 lang: "de"
-version: "2005-06-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/230.900/versions/2318/show_as_json"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/230.900/versions/2366/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3581"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz betreffend das Gantwesen
 
-Vom 8. Oktober 1936 (Stand 26. Juni 2005)
+Vom 8. Oktober 1936 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -97,7 +97,7 @@ auf den Antrag des Regierungsrates, erlässt in Anwendung von Art. 236 des Schwe
 - d) den Namen des Erwerbers;
 - e) den Kaufpreis mit Angabe der Namen der Bürgen.
 
-<sup>3</sup> Bei der Versteigerung von Liegenschaften Bevormundeter (ZGB Art. 404) ist auch die Genehmigung des Zuschlages durch die Vormundschaftsbehörde im Protokoll zu verzeichnen. Das Protokoll ist vom Protokollführer und vom Gantleiter zu unterzeichnen. Bei Liegenschaftsganten ist ferner die Unterschrift des Erwerbers erforderlich. Hat der Erwerber Bürgen zu stellen, so ist bei allen Ganten auch deren Unterschrift beizubringen.
+<sup>3</sup> Bei der Versteigerung von Liegenschaften, für die die Zustimmung der Kindes- und Erwachsenenschutzbehörde (KESB) erforderlich ist (Art. 416 f. ZGB), ist auch die Genehmigung des Zuschlags durch die KESB im Protokoll zu verzeichnen. \*
 
 ###### § 10 Einzug des Ganterlöses
 
@@ -185,6 +185,7 @@ KB 10.10.1936
 | 13.10.1993 | 28.11.1993 | § 12 Abs. 1, lit. B. | geändert | - |
 | 13.10.1993 | 28.11.1993 | § 12 Abs. 1, lit. C. | geändert | - |
 | 11.05.2005 | 26.06.2005 | § 1 Abs. 1 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 9 Abs. 3 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -192,6 +193,7 @@ KB 10.10.1936
 |---|---|---|---|---|
 | Erlass | 08.10.1936 | 01.01.1937 | Erstfassung | KB 10.10.1936 |
 | § 1 Abs. 1 | 11.05.2005 | 26.06.2005 | geändert | - |
+| § 9 Abs. 3 | 12.09.2012 | 01.01.2013 | geändert | - |
 | § 12 Abs. 1, lit. A. | 13.10.1993 | 28.11.1993 | geändert | - |
 | § 12 Abs. 1, lit. B. | 13.10.1993 | 28.11.1993 | geändert | - |
 | § 12 Abs. 1, lit. C. | 13.10.1993 | 28.11.1993 | geändert | - |
