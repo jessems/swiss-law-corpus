@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.3"
 title: "Gesetz über die Hundehaltung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/30099/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/30104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6275"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Gesetz
 vom 2. November 2006
 
 über die Hundehaltung (HHG)
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Tierschutzgesetz des Bundes vom 9. März 1978 (TSchG);
 gestützt auf das Tierseuchengesetz vom 1. Juli 1966 (TSG);
@@ -25,7 +24,9 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Gegenstand
+
 Dieses Gesetz regelt:
 a) die Pflichten im Zusammenhang mit der Zucht, dem Handel und der
 Haltung von Hunden;
@@ -63,9 +64,7 @@ Der Staatsrat erlässt die Vollzugsbestimmungen zu diesem Gesetz und
 nimmt die übrigen Aufgaben wahr, die ihm vom Gesetz ausdrücklich
 übertragen werden.
 Art. 4
-
 Die für das Veterinärwesen zuständige Direktion
-
 Die für das Veterinärwesen zuständige Direktion 1) (die Direktion) übt die
 Aufsicht über den Vollzug dieses Gesetzes und alle Befugnisse aus, die
 nicht einer anderen Behörde oder Verwaltungseinheit übertragen sind.
@@ -83,18 +82,14 @@ die
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 Art. 6
-
 Die für den Staatshaushalt zuständige Direktion
-
 Die für den Staatshaushalt zuständige Direktion 1) ist für die Besteuerung
 der Hunde auf kantonaler Ebene zuständig.
 1) Heute: Finanzdirektion.
 
 Art. 7
 
-Veterinäramt
-
-1
+Für das Veterinärwesen zuständiges Amt
 
 Das für das Veterinärwesen zuständige Amt 1) (das Amt) ist die
 Verwaltungseinheit, die für Fragen im Zusammenhang mit der
@@ -105,6 +100,7 @@ sowie Opfern und Gemeinden für Beratungen zur Verfügung. Es nimmt
 Beschwerden und Meldungen über Bissverletzungen oder über
 möglicherweise aggressive Hunde entgegen und ergreift die im Gesetz
 vorgesehenen Schutzmassnahmen.
+1
 
 2
 
@@ -112,11 +108,10 @@ Hundehaltung – G
 
 725.3
 
-3
-
 Das Amt nimmt die Meldungen über gefundene Tiere im Sinne von
 Artikel 720a des Schweizerischen Zivilgesetzbuches entgegen.
-1) Heute: Veterinäramt.
+1) Heute: Amt für Lebensmittelsicherheit und Veterinärwesen
+3
 
 Art. 8
 
@@ -127,7 +122,9 @@ diesem Gesetz übertragen werden.
 3. KAPITEL
 Begriffe
 Art. 9
+
 Zucht
+
 Als Zucht gilt jegliches Erzeugen von Hunden, ob dies mit Absicht
 geschieht oder nicht, gewinnorientiert ist oder nicht oder durch
 Privatpersonen oder professionelle Züchterinnen oder Züchter erfolgt.
@@ -167,14 +164,11 @@ oder ihres Halters entziehen.
 
 Hundehaltung – G
 
-Art. 15
-
 725.3
 
+Art. 15
 Verlorene und gefundene Hunde
-
 1 Als verloren gelten Hunde, die ihren Eigentümerinnen oder Eigentümern
-
 gegen deren Willen abhanden gekommen sind und die sich gegenwärtig in
 niemandes Besitz befinden.
 2 Als gefunden gilt ein verlorener Hund, wenn er im Besitz der Person ist,
@@ -241,6 +235,7 @@ unabhängig von deren Rasse eine Bewilligung.
 Tätigkeit nach Absatz 1 oder 2 oder der Geburt des Hundes eingereicht
 werden.
 4 Das Amt erteilt die Bewilligung, wenn:
+
 a) die Gesuchstellerin oder der Gesuchsteller mindestens 18 Jahre alt ist,
 den Nachweis erbringt, dass sie oder er die erforderlichen Kenntnisse
 über die Haltung dieser Hunde und den Umgang mit ihnen hat und über
@@ -254,16 +249,12 @@ knüpfen und Anforderungen an die Haltung festlegen.
 6 Das Amt kann Abweichungen von Absatz 4 Bst. b genehmigen, wenn ein
 Hund im Rahmen einer Übersiedlung in den Kanton eingeführt wird.
 Art. 20
-
 Verbot bestimmter Hunde
-
 1 Das Züchten, Halten, Verwenden und Abgeben, das Weitergeben und das
-
 Verbringen von Hunden in das Kantonsgebiet sowie der Handel mit
 Hunden der folgenden Gruppen ist verboten:
 a) Hunde des Typs Pitbull;
 b) Hunde aus der Kreuzung mit Hunden des Typs Pitbull;
-
 5
 
 Hundehaltung – G
@@ -316,7 +307,6 @@ b) Massnahmen des Amts
 lässt es den streunenden Hund einfangen und sucht nach dessen Halterin
 oder Halter. Gegebenenfalls ordnet es die Platzierung im Tierheim an.
 Stellt das Einfangen oder die Platzierung im Tierheim eine ernsthafte
-
 6
 
 Hundehaltung – G
@@ -327,6 +317,7 @@ Gefahr für die betroffenen Personen dar oder erweist sich dies als
 unmöglich, so kann es die Tötung des Hundes anordnen.
 2 Das Amt kann die Hilfe der Polizei anfordern.
 3 Die Hundehalterin oder der Hundehalter trägt die Kosten für das Eingreifen
+
 des Amts oder der öffentlichen Gewalt sowie die Kosten für das Einfangen
 und die Platzierung im Tierheim.
 Art. 24
@@ -338,6 +329,7 @@ ergreift sie gegen die in ihrer Gemeinde wohnhafte ordentliche Halterin
 oder den in ihrer Gemeinde wohnhaften ordentlichen Halter die
 erforderlichen vorbeugenden Massnahmen.
 2 Sie kann namentlich:
+
 a) die Personen anhören, die Opfer des Verhaltens des Hundes geworden
 sind;
 b) die Halterinnen und Halter anhören und mit ihnen überprüfen, ob
@@ -358,9 +350,12 @@ die Hundeausbildnerinnen und -ausbildner melden dem Amt jeden Hund,
 der:
 a) eine Person verletzt hat;
 b) ein Tier erheblich verletzt hat;
+
 c) Anzeichen eines überdurchschnittlichen Aggressionsverhaltens zeigt.
-2 Das Amt nimmt auch Klagen der Bevölkerung sowie von Personen
+Das Amt nimmt auch Klagen der Bevölkerung sowie von Personen
 entgegen, die Opfer von aggressiven Hunden geworden sind.
+2
+
 Art. 26
 
 c) Untersuchung und Gutachten
@@ -394,6 +389,7 @@ namentlich:
 a) auch während der Untersuchung die Beschlagnahmung eines
 gefährlichen Hundes und dessen Platzierung in einem Hundeheim
 anordnen;
+
 b) eine Überprüfung des Hundes auf Verhaltensstörungen anordnen;
 c) die Halterin oder den Halter dazu verpflichten, einen
 Hundeerziehungskurs zu besuchen;
@@ -408,17 +404,17 @@ i) die Sterilisation oder Kastration des Hundes anordnen;
 j) die Tötung des Hundes anordnen.
 2 Das Amt kann die Hilfe der Polizei anfordern.
 3 Die Kosten für den Vollzug der vom Amt ergriffenen Massnahmen gehen
+
 zu Lasten der Hundehalterin oder des Hundehalters.
 Art. 28
 
 Liste gefährlicher Hunde
 
-1
-
 Das Amt führt eine Liste von Hunden, für die eine Meldung nach
 Artikel 25 vorliegt.
 2 Die ordentliche Halterin oder der ordentliche Halter eines gefährlichen
 Hundes meldet dem Amt jeden Wurf dieses Hundes innert 10 Tagen.
+1
 
 8
 
@@ -426,25 +422,27 @@ Hundehaltung – G
 
 725.3
 
-3
-
 Der Staatsrat regelt den Zugriff auf die Daten dieser Liste und ihre
 Verwendung.
+
+3
+
 4. Vorbeugende Massnahmen
 Art. 29
 
 Sensibilisierung und Information
 
-1
-
 Das Amt organisiert auf Anfrage der für die Erziehung zuständigen
 Direktion 1) Sensibilisierungskurse in den Primarschulen zu folgenden
 Themen:
+1
+
 a) Verhalten gegenüber einem Hund;
 b) Zeichen von Aggressivität beim Hund;
 c) Aggressivität vorbeugen und Verhalten bei einem Angriff.
 2 Es kann die Organisation dieser Kurse Institutionen übertragen.
 3 Das Amt fördert ausserdem die Information der Hundehalterinnen und
+
 -halter sowie der Bevölkerung, insbesondere älterer Personen und Kinder,
 zu diesen Themen.
 1) Heute: Direktion für Erziehung, Kultur und Sport.
@@ -465,6 +463,7 @@ Sicherheitsunternehmen verfügen, verwendet werden.
 3 Eine Gemeinde darf den Leinenzwang nicht für das ganze
 Gemeindegebiet vorschreiben.
 4 Die Gesetzgebung über die Jagd bleibt vorbehalten.
+
 5. Pflichten im Zusammenhang mit der Zucht, dem Handel und der
 Erziehung von Hunden
 Art. 31
@@ -487,9 +486,7 @@ Art. 32
 
 b) Zucht und Sozialisierung
 
-1 Die Selektion und die Aufzucht der Welpen
-
-sowie die Erziehung der
+Die Selektion und die Aufzucht der Welpen sowie die Erziehung der
 Hunde sind darauf auszurichten, Hunde mit ausgeglichenem Charakter und
 guter Sozialisierbarkeit sowie geringer Aggressionsbereitschaft gegenüber
 Menschen und Tieren zu erhalten. Die Aggressionsbereitschaft darf bei den
@@ -501,10 +498,10 @@ werden.
 Vorschriften der Tierschutzgesetzgebung des Bundes richten.
 3 Das Amt kontrolliert die Zucht oder lässt sie durch einen anerkannten
 schweizerischen Rassehunde-Klub kontrollieren.
+1
+
 Art. 33
-
 c) Hundehandelspatent
-
 Händlerinnen und Händler müssen bei der Direktion ein Patent beantragen;
 dieses ist gebührenpflichtig.
 Art. 34 Ausbildung der Ausbildnerinnen und Ausbildner
@@ -512,7 +509,9 @@ Art. 34 Ausbildung der Ausbildnerinnen und Ausbildner
 
 vom Kanton anerkannte Ausbildung vorweisen können; der Staatsrat legt
 die Kriterien für die Anerkennung fest.
+
 2 Das Amt führt eine Liste der Ausbildnerinnen und Ausbildner.
+
 6. Pflichten von Halterinnen und Haltern
 Art. 35
 
@@ -574,6 +573,7 @@ Kulturen, Nutztieren sowie freilebenden Tieren und Pflanzen fest. Er erlässt
 auch die Einschränkungen, denen Hundehalterinnen und Hundehalter in
 Kulturen und Naturräumen unterstehen.
 3 Die Gesetzgebung über die Jagd bleibt vorbehalten.
+
 5. KAPITEL
 Haftpflichtversicherung
 Art. 39
@@ -624,8 +624,6 @@ Art. 42
 
 Streunende oder nicht versicherte Hunde
 
-1
-
 Der Kanton deckt im Rahmen der vom Staatsrat festgelegten Beträge
 Personenschäden, die innerhalb des Kantons durch streunende Hunde
 entstanden sind, deren Halterin oder Halter nicht ermittelt werden konnte
@@ -634,10 +632,13 @@ vorsehen.
 2 Der Staat kommt nur insofern für erlittene Schäden auf, als die
 geschädigten Personen nicht über eine genügende Versicherungsdeckung
 verfügen (Eventualgarantie).
+1
+
 3 Der Staat kann auf die Halterin oder den Halter Rückgriff nehmen.
 4 Der Staatsrat ist berechtigt, eine Haftpflichtversicherung abzuschliessen,
 deren Prämie auf alle im Kanton steuerpflichtigen Hundehalterinnen und
 -halter verteilt wird.
+
 Art. 43
 Versicherungsunternehmen
 Die Haftpflichtversicherung muss bei Versicherungsunternehmen, die
@@ -655,10 +656,11 @@ Hundehaltung – G
 Strafbestimmungen
 Art. 44
 1 Wer absichtlich gegen die Bestimmungen in den Artikeln 16, 19 Abs. 1, 2
+
 und 3, 20 Abs. 1 und 2, 21 Abs. 1, 25 Abs. 1, 26 Abs. 3, 31, 34 Abs. 1, 35,
 36 Abs. 1, 38 Abs. 1 und 39 verstösst, wird mit Busse bestraft.
 2 Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
-3
+
 Der
 Staatsrat
 kann
@@ -667,6 +669,8 @@ dass
 Übertretungen
 der
 Vollzugsbestimmungen dieses Gesetzes strafrechtlich verfolgt werden.
+3
+
 7. KAPITEL
 Gebühren
 1. Kantonale Steuer
@@ -674,33 +678,25 @@ Art. 45
 
 Grundsatz
 
-1
-
 Die auf dem Gebiet des Kantons Freiburg wohnhaften ordentlichen
 Hundehalterinnen und -halter müssen pro Hund eine kantonale Steuer
 entrichten, die vom Staatsrat festgelegt wird. Diese Steuer darf 200 Franken
 jedoch nicht übersteigen.
 2 Der Staat verrechnet eine Gebühr, in der die Prämie für die nach Artikel
 40 und 42 abgeschlossene Haftpflichtversicherung enthalten sein kann.
-Art. 46
-
-Händlerinnen und Händler
-
 1
 
-Personen mit einem Hundehandelspatent entrichten eine einmalige
+Art. 46
+Händlerinnen und Händler
+1 Personen mit einem Hundehandelspatent entrichten eine einmalige
 kantonale Steuer pro Jahr, unabhängig von der Anzahl Hunde, die sie
 halten.
 2 Die Steuer wird nach den in der Interkantonalen Übereinkunft vom
 13. September 1943 über den Viehhandel festgelegten Modalitäten
 berechnet.
 Art. 47
-
 Steuerbefreiung
-
-1
-
-Hilfs-, Armee-, Polizei- und Lawinenhunde sowie die Hunde der
+1 Hilfs-, Armee-, Polizei- und Lawinenhunde sowie die Hunde der
 Wildhüter-Fischereiaufseher und die Hunde für die Nachsuche von
 verletzten oder toten Tieren sind von der Steuer befreit.
 2 Der Staatsrat kann weitere Fälle vorsehen, in denen eine Befreiung von
@@ -713,15 +709,11 @@ der Hundesteuer durch das öffentliche Interesse gerechtfertigt ist.
 Hundehaltung – G
 
 Art. 48
-
 Kennzeichen oder Beleg
-
 Die Entrichtung der Steuer wird durch ein Kennzeichen oder einen Beleg
 festgestellt.
 Art. 49
-
 Strafrechtliche Massnahmen
-
 Bei Widerhandlung gegen die Besteuerung der Hunde wird zusätzlich zur
 Steuer eine Busse von bis zu 400 Franken pro Hund erhoben.
 2. Gemeindesteuer
@@ -732,9 +724,11 @@ Grundsatz
 1 Die Gemeinden sind berechtigt, von den auf ihrem Gebiet wohnhaften
 
 ordentlichen Hundehalterinnen und -haltern eine Hundesteuer zu erheben.
+
 2 Diese Steuer darf 200 Franken pro Tier und Jahr nicht übersteigen. Sie
 
 darf weder progressiv noch degressiv sein.
+
 Art. 51
 
 Händlerinnen und Händler
@@ -746,7 +740,6 @@ Die Steuer wird nach den in der Interkantonalen Übereinkunft vom
 13. September 1943 über den Viehhandel festgelegten Modalitäten
 berechnet. Im Übrigen legt der Staatsrat die Berechnungsmodalitäten der
 Steuer fest.
-
 2
 
 Art. 52
@@ -777,11 +770,12 @@ die
 8. KAPITEL
 Rechtsmittel
 Art. 54
+
 Im Allgemeinen
+
 Die in Anwendung dieses Gesetzes erlassenen Verfügungen können
 gemäss dem Gesetz über die Verwaltungsrechtspflege mit Beschwerde
 angefochten werden.
-
 1
 
 14
@@ -798,8 +792,6 @@ Art. 55
 
 Im Steuerbereich
 
-1
-
 Gegen Verfügungen, die die kantonale Steuer festsetzen, kann innert
 30 Tagen bei der Behörde, die die angefochtene Verfügung getroffen hat,
 Einsprache erhoben werden.
@@ -807,6 +799,8 @@ Einsprache erhoben werden.
 anfechtbar.
 3 Verfügungen, die die Gemeindesteuer festsetzen, können gemäss dem
 Gesetz über die Gemeindesteuer angefochten werden.
+1
+
 9. KAPITEL
 Schlussbestimmungen
 Art. 56
@@ -840,12 +834,10 @@ geändert:
 
 Hundehaltung – G
 
-Art. 58
-
 725.3
 
+Art. 58
 b) Einführungsgesetz zum Strafgesetzbuch
-
 Das Einführungsgesetz vom 9. Mai 1974 zum Strafgesetzbuch (SGF 31.1)
 wird wie folgt geändert:
 …
