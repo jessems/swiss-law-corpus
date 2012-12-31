@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "251.12"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/251.12/versions/917/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/251.12/versions/1101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21205"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung d
 
 (Verordnung zum EG RHG)
 
-Vom 3. März 2009 (Stand 1. Januar 2009)
+Vom 3. März 2009 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -92,17 +92,17 @@ beschliesst:
 - a) bei Änderungen des Zivilstands;
 - b) bei Änderungen des Bürgerrechts;
 - c) bei Namensänderungen;
-- d) beim Eintreten der Mündigkeit;
-- e) bei unmündigen Kindern von geschiedenen Eltern;
-- f) bei unmündigen Kindern im Falle der Wiederverheiratung des verwitweten oder geschiedenen Elternteils;
-- g) bei unmündigen Kindern ab dem Zeitpunkt, ab welchem sie nicht mehr in der Familiengemeinschaft leben;
+- d) \* beim Eintreten der Volljährigkeit;
+- e) \* bei minderjährigen Kindern von geschiedenen Eltern;
+- f) \* bei minderjährigen Kindern im Falle der Wiederverheiratung des verwitweten oder geschiedenen Elternteils;
+- g) \* bei minderjährigen Kindern ab dem Zeitpunkt, ab welchem sie nicht mehr in der Familiengemeinschaft leben;
 - h) bei der verweigerten Hinterlegung des Heimatscheins im Falle einer Anmeldung.
 
 <sup>2</sup> Die Einwohnerkontrollen sind berechtigt, die von den zuständigen Zivilstandsämtern für das Ausstellen der Heimatscheine erhobenen Gebühren bei den betroffenen Personen oder deren gesetzlichen Vertreterinnen oder Vertretern in Rechnung zu stellen. Diese Gebühren richten sich nach dem Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen[^5].
 
-###### § 10 Unmündige und bevormundete Personen
+###### § 10 Minderjährige und unter umfassender Beistandschaft stehende Personen \*
 
-<sup>1</sup> Die Meldepflicht für unmündige und bevormundete Personen ist vom gesetzlichen Vertreter oder der gesetzlichen Vertreterin wahrzunehmen. Unmündige sind bei der Einwohnerkontrolle am Wohnsitz ihrer gesetzlichen Vertretung, Bevormundete am Sitz der zuständigen Vormundschaftsbehörde anzumelden.
+<sup>1</sup> Die Meldepflicht für minderjährige und unter umfassender Beistandschaft stehende Personen ist von der gesetzlichen Vertreterin oder vom gesetzlichen Vertreter wahrzunehmen. Minderjährige sind bei der Einwohnerkontrolle am Wohnsitz ihrer gesetzlichen Vertretung, unter umfassender Beistandschaft stehende Personen am Sitz der Kindes- und Erwachsenenschutzbehörde (KESB) gemäss § 30a des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug (EG ZGB)[^6] anzumelden. \*
 
 ###### § 11 Auslandaufenthalt zu Sonderzwecken
 
@@ -133,15 +133,28 @@ GS 30, 81
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 03.03.2009 | 01.01.2009 | Erlass | Erstfassung | GS 30, 81 |
+| 27.11.2012 | 01.01.2013 | § 9 Abs. 1, d) | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 9 Abs. 1, e) | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 9 Abs. 1, f) | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 9 Abs. 1, g) | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 10 | Titel geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 10 Abs. 1 | geändert | GS 31, 687 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.03.2009 | 01.01.2009 | Erstfassung | GS 30, 81 |
+| § 9 Abs. 1, d) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 9 Abs. 1, e) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 9 Abs. 1, f) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 9 Abs. 1, g) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 10 | 27.11.2012 | 01.01.2013 | Titel geändert | GS 31, 687 |
+| § 10 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 
 [^1]: BGS 251.1
 [^2]: BGS 171.1
 [^3]: SR 431.021
 [^4]: BGS 157.22
 [^5]: Verwaltungsgebührentarif; BGS 641.1
+[^6]: BGS 211.1
