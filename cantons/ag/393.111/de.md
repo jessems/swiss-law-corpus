@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "393.111"
 title: "Verordnung über den Vollzug der eidgenössischen Tierschutzgesetzgebung"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/3280/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/3282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1004"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Vollzug der eidgenössischen
 Tierschutzgesetzgebung
-Vom 7. Juni 1982 (Stand 1. Mai 2012)
+Vom 7. Juni 1982 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 36 des eidgenössischen Tierschutzgesetzes vom 9. März 1978 1)
@@ -27,8 +27,8 @@ beschliesst:
 Geltungsbereich
 1
 Diese Verordnung regelt den Vollzug des eidgenössischen Tierschutzgesetzes
-(TSchG) vom 9. März 1978 3) und der bundesrätlichen Tierschutzverordnung
-(TSchV) vom 27. Mai 1981 4), soweit er durch die Kantone zu ordnen ist.
+(TSchG) vom 9. März 1978 1) und der bundesrätlichen Tierschutzverordnung
+(TSchV) vom 27. Mai 1981 3), soweit er durch die Kantone zu ordnen ist.
 § 1a * Berufs- und Funktionsbezeichnungen
 Alle Berufs- und Funktionsbezeichnungen in dieser Verordnung beziehen sich auf
 beide Geschlechter.
@@ -44,11 +44,9 @@ bestimmt, der kantonale Veterinärdienst, die kantonale Kommission für Tiervers
 1)
 2)
 3)
-4)
 
 AS 1981 562; aufgehoben (AS 2008 2965)
 SAR 661.110
-AS 1981 562; aufgehoben (AS 2008 2965)
 AS 1981 572; aufgehoben (AS 2008 2985)
 
 * Änderungstabellen am Schluss des Erlasses
@@ -80,40 +78,50 @@ Es kann in Fällen, die eine besondere Sachkenntnis erfordern, auf Kosten des Ti
 2
 …*
 3
-Das Departement Gesundheit und Soziales kann mit dem Aargauischen Tierschutzverein bezüglich dessen Beratung von Privaten in Tierschutzfragen eine Leistungsvereinbarung abschliessen. *
+Das Departement Gesundheit und Soziales (DGS) betreibt die Meldestelle für Tierfunde gemäss Art. 720a Abs. 2 des Schweizerischen Zivilgesetzbuches (ZGB) vom
+10. Dezember 1907 1). *
+4
+Das DGS kann mit dem Aargauischen Tierschutzverein oder anderen geeigneten
+Dritten für Leistungen zugunsten des Tierschutzes Leistungsvereinbarungen abschliessen. Die Leistungsvereinbarungen regeln insbesondere Aufnahme, Pflege und
+Betreuung von vom Kanton beschlagnahmten Tieren, das Führen der Meldestelle für
+Tierfunde gemäss Art. 720a Abs. 2 ZGB, die Beratung von Privaten in Tierschutzfragen, die Aktion «Katzen kastrieren statt töten» und die Finanzierung. *
 1
 
 § 4*
 Koordination des Verfahrens
+1
 Dem kantonalen Veterinärdienst obliegt die Koordination unter den im Tierschutz
 tätigen Vollzugsorganen.
-1
-
 § 4a * Meldepflicht
 1
 Die Strafverfolgungsbehörden bzw. die strafrichterlichen Behörden orientieren den
 kantonalen Veterinärdienst über Strafanzeigen bzw. Urteile betreffend Verletzung
 tierschutzrechtlicher Vorschriften.
+
+1)
+
+2
+
+SR 210
+
+393.111
 § 5*
 Bezirkstierärzte
-Die Bezirkstierärzte erfüllen die ihnen vom kantonalen Veterinärdienst zugewiesenen Aufgaben.
-
 1
-
+Die Bezirkstierärzte erfüllen die ihnen vom kantonalen Veterinärdienst zugewiesenen Aufgaben.
 § 6*
 Fleischkontrolleure
 Die Fleischkontrolleure vollziehen die Tierschutzgesetzgebung in Schlachtbetrieben im Sinne von Art. 64c bis 64i TSchV.
 
 1
 
-2
-
-393.111
 § 7*
 Gemeinderäte
-1
 Der kantonale Veterinärdienst kann den Gemeinderäten einzelne Aufgaben des
 Tierschutzes übertragen.
+
+1
+
 § 8
 Kantonale Kommission für Tierversuche
 Das Departement Gesundheit und Soziales kann eine kantonale Kommission für
@@ -146,6 +154,9 @@ Abs. 3 TSchV).
 Der kantonale Veterinärdienst erteilt den Fähigkeitsausweis für Tierpfleger (Art. 9
 Abs. 3 TSchV). *
 
+3
+
+393.111
 3. Ausbildung von Jagdhunden (Art. 33 TSchV) *
 § 10 * Kunstbaue
 1
@@ -156,9 +167,6 @@ Veterinärdienstes, die Kunstbaue zum Abrichten und Prüfen von Bodenhunden
 Der kantonalen Jagdverwaltung ist spätestens 4 Wochen vor Durchführung jede
 Veranstaltung zu melden, bei der Bodenhunde am Bau abgerichtet oder geprüft werden (Art. 33 Abs. 3 TSchV).
 
-3
-
-393.111
 4. Bewilligung von Wildtierhaltungen (Art. 38–44 TSchV)
 § 11
 Gesuche, Meldung von Änderungen, Überprüfung von Betrieben *
@@ -194,18 +202,21 @@ Herkunft und Abnehmer der Tiere,
 e)
 Todesursache, wenn bekannt.
 Über Süsswasserfische und Futtertiere muss keine Kontrolle geführt werden.
+
+1
+
+4
+
+393.111
 2
+
 Die Tierbestandeskontrolle ist zwei Jahre über das Datum der Abgabe oder des
 Todes der darin aufgeführten Tiere hinaus aufzubewahren. Die Aufsichtsorgane
 können jederzeit Einsicht nehmen.
 3
 Der kantonale Veterinärdienst kann Weisungen für die Führung der Tierbestandeskontrolle erteilen. Er kann insbesondere anordnen, dass Tiere markiert und
 die Kennzeichen in der Tierbestandeskontrolle aufgeführt werden. *
-1
 
-4
-
-393.111
 5. Handel und Werbung mit Tieren (Art. 45–51 TSchV)
 § 13
 Gesuche, Anerkennung, Überprüfung von Betrieben
@@ -237,6 +248,13 @@ wenn sich dafür auf Grund des Umfangs ihrer Geschäftstätigkeit im Tierhandel,
 insbesondere im internationalen Tierhandel, ein Bedarf ergibt. *
 1
 
+1)
+
+SR 916.401
+
+5
+
+393.111
 6. Tierversuche (Art. 58–64 TSchV)
 § 15
 Meldung, Gesuche
@@ -246,17 +264,8 @@ Versuche schriftlich mitzuteilen. *
 2
 Gesuche für die Bewilligung von Tierversuchen, die dem Versuchstier Schmerzen
 bereiten, es in schwere Angst versetzen oder sein Allgemeinbefinden erheblich beeinträchtigen, sind auf besonderem Formular einzureichen.
-
-1)
-
-SR 916.401
-
-5
-
-393.111
 § 16
 Bewilligung, Abschluss der Versuche
-1
 Der kantonale Veterinärdienst prüft die eingegangenen Gesuche und entscheidet
 über die Bewilligung. *
 2
@@ -267,6 +276,8 @@ Jede Bewilligung ist zeitlich auf das unerlässliche Mass zu beschränken.
 4
 Der kantonale Veterinärdienst erstattet dem Bundesamt die in Art. 63a Abs. 2
 TSchV vorgesehenen Meldungen. *
+1
+
 § 17
 Aufgaben der kantonalen Kommission für Tierversuche
 Die kantonale Kommission für Tierversuche berät den kantonalen Veterinärdienst
@@ -289,7 +300,12 @@ von Tierversuchen unabhängig von der kantonalen Kommission auch selbst kontroll
 1
 Die kantonale Kommission kontrolliert mindestens einmal im Jahr jene Betriebe,
 die bewilligte Tierversuche durchführen (Art. 63 Abs. 3 TSchV). *
+
+6
+
+393.111
 2
+
 Sie überprüft insbesondere, ob:
 a)
 die Versuchstiere gemäss den Vorschriften der Tierschutzgesetzgebung gehalten werden (Art. 15 Abs. 3 TSchG, Art. 58 und 59 TSchV);
@@ -303,11 +319,7 @@ die Tierbestandeskontrolle (Art. 63 Abs. 1 TSchV und § 20 dieser Verordnung) un
 3
 Sie erstellt über jede Kontrolle zuhanden des kantonalen Veterinärdiensts ein Protokoll. Beanstandungen, die Massnahmen oder den Widerruf von Bewilligungen
 nach sich ziehen könnten, werden dem betreffenden Betrieb vom kantonalen Veterinärdienst mitgeteilt. *
-6
-
-393.111
 4
-
 Die kantonale Kommission erstattet dem kantonalen Veterinärdienst zuhanden des
 Departements Gesundheit und Soziales jährlich Bericht über ihre Tätigkeit. *
 § 19
@@ -334,7 +346,11 @@ Berücksichtigung des Aufwandes; Höhe
 1
 Die Vollzugsorgane erheben für die Prüfung von Bewilligungsgesuchen, für Augenscheine sowie für andere Verfügungen und für die Durchführung der vorgeschriebenen Kontrollen eine Gebühr. Bei ausserordentlichem Aufwand kann die
 Gebühr bis auf das Dreifache der ordentlichen Maximalhöhe erhöht werden.
+7
+
+393.111
 2
+
 Die Gebühren des kantonalen Veterinärdienstes betragen: *
 a)
 Tierversuche
@@ -354,23 +370,15 @@ Fr. 50.– bis 100.–
 c) * Bewilligung von Wildtierhaltungen; Durchführung von
 Kontrollen bei privaten und gewerbsmässigen Wildtierhaltungen
 Fr. 50.– bis 300.–
-
-7
-
-393.111
 d)
-
 Anerkennung eines zoologischen Gartens oder Tierparks für den Handel mit Affen und Halbaffen und
 Raubkatzen
-
 Fr. 50.– bis 500.–
-
 e)
 1.
-2.
-
 Bewilligung für den Betrieb einer Zoohandlung
 Fr. 50.– bis 500.–
+2.
 Bewilligung des übrigen Handels und der Werbung mit Tieren
 Fr. 30.– bis 300.–
 3.
@@ -399,26 +407,23 @@ Gegen Entscheide des für die Jagd zuständigen Departements und des kantonalen
 Veterinärdiensts kann innert 30 Tagen beim Regierungsrat Beschwerde geführt werden. *
 2
 …*
+
+8
+
+393.111
 § 24
 Zutritt der Vollzugsorgane
+1
 Die Vollzugsorgane haben den erforderlichen Zutritt zu den Räumen, Einrichtungen, Fahrzeugen, Gegenständen und Tieren (Art. 39 TSchG). *
 2
 Wird der Zutritt nicht gewährt, finden die Bestimmungen der Schweizerischen
 Strafprozessordnung 1) über die Hausdurchsuchung Anwendung. *
-1
 
-1)
-
-8
-
-SR 312.0
-
-393.111
 10. Übergangs- und Schlussbestimmungen
 § 24a * Übergangsrecht zur Änderung vom 5. Juli 2006
 1
 Die im Zeitpunkt des Inkrafttretens dieser Änderung gestützt auf die Vollziehungsverordnung zum Gesetz über das Halten und Besteuern der Hunde vom
-19. März 1915 1) bei den Gemeinden hängigen Verfahren werden dem kantonalen
+19. März 1915 2) bei den Gemeinden hängigen Verfahren werden dem kantonalen
 Veterinärdienst zur weiteren Bearbeitung nach neuem Recht überwiesen.
 2
 Zuständig für die Vollstreckung von Verfügungen, die gestützt auf die Vollziehungsverordnung zum Gesetz über das Halten und Besteuern der Hunde vom
@@ -436,12 +441,22 @@ b)
 das Gesuch um Abgabe eines Fähigkeitsausweises nach Art. 75 Abs. 2 TSchV
 an Inhaber eines Zoofachgeschäftes, einer gewerbsmässigen Wildtierhaltung
 oder an Personen, die seit mehr als fünf Jahren als Tierpfleger tätig sind.
+
+1)
+2)
+
+SR 312.0
+SAR 393.311
+
+9
+
+393.111
+
 § 26
 Inkrafttreten
+1
 Diese Verordnung tritt nach erfolgter Genehmigung durch den Bundesrat 8 Tage
 nach der Veröffentlichung in der Gesetzessammlung in Kraft.
-
-1
 
 Aarau, den 7. Juni 1982
 
@@ -454,11 +469,7 @@ SIEBER
 Vom Bundesrat genehmigt am 14. September 1982.
 Veröffentlichung: 6. November 1982
 
-1)
-
-SAR 393.311
-
-9
+10
 
 393.111
 
@@ -527,8 +538,6 @@ Beschluss
 23.11.2005
 05.07.2006
 
-10
-
 Inkrafttreten
 29.11.1990
 01.08.1993
@@ -785,6 +794,8 @@ AGS 2005 S. 757
 AGS 2005 S. 758
 AGS 2006 S. 47
 
+11
+
 393.111
 Beschluss
 05.07.2006
@@ -796,6 +807,10 @@ Beschluss
 23.06.2010
 07.03.2012
 07.03.2012
+07.11.2012
+07.11.2012
+
+12
 
 Inkrafttreten
 01.07.2006
@@ -807,6 +822,8 @@ Inkrafttreten
 01.01.2011
 01.05.2012
 01.05.2012
+01.01.2013
+01.01.2013
 
 Element
 § 22 Abs. 2, lit. g)
@@ -818,6 +835,8 @@ Element
 § 24 Abs. 2
 § 8a
 § 22 Abs. 2, lit. i)
+§ 3a Abs. 3
+§ 3a Abs. 4
 
 Änderung
 geändert
@@ -829,6 +848,8 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2006 S. 47
@@ -840,8 +861,8 @@ AGS 2010/5-12
 AGS 2010/5-12
 AGS 2012/2-6
 AGS 2012/2-6
-
-11
+AGS 2012/7-28
+AGS 2012/7-28
 
 393.111
 
@@ -862,6 +883,8 @@ Element
 § 3a Abs. 1
 § 3a Abs. 2
 § 3a Abs. 3
+§ 3a Abs. 3
+§ 3a Abs. 4
 §4
 § 4a
 §5
@@ -907,10 +930,6 @@ Titel 3.
 § 22 Abs. 2, lit. g)
 § 22 Abs. 2, lit. h)
 § 22 Abs. 2, lit. i)
-§ 22 Abs. 2, lit. i)
-§ 22 Abs. 3
-
-12
 
 Beschluss
 25.03.1998
@@ -928,6 +947,8 @@ Beschluss
 26.02.2003
 26.02.2003
 10.08.2005
+07.11.2012
+07.11.2012
 23.11.2005
 23.11.2005
 23.11.2005
@@ -973,8 +994,6 @@ Beschluss
 05.07.2006
 26.02.2003
 05.07.2006
-07.03.2012
-30.06.1993
 
 Inkrafttreten
 01.05.1998
@@ -992,6 +1011,8 @@ Inkrafttreten
 27.04.2003
 27.04.2003
 01.09.2005
+01.01.2013
+01.01.2013
 01.01.2006
 01.01.2006
 01.01.2006
@@ -1037,8 +1058,6 @@ Inkrafttreten
 01.07.2006
 27.04.2003
 01.07.2006
-01.05.2012
-01.08.1993
 
 Änderung
 eingefügt
@@ -1056,6 +1075,8 @@ Titel geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+eingefügt
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -1101,8 +1122,6 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-aufgehoben
-geändert
 
 AGS Fundstelle
 AGS 1998 S. 151
@@ -1120,6 +1139,8 @@ AGS 2005 S. 404
 AGS 2003 S. 98
 AGS 2003 S. 98
 AGS 2005 S. 404
+AGS 2012/7-28
+AGS 2012/7-28
 AGS 2005 S. 755
 AGS 2005 S. 755
 AGS 2005 S. 755
@@ -1165,11 +1186,13 @@ AGS 2003 S. 98
 AGS 2006 S. 47
 AGS 2003 S. 98
 AGS 2006 S. 47
-AGS 2012/2-6
-AGS Bd. 14 S. 378
+
+13
 
 393.111
 Element
+§ 22 Abs. 2, lit. i)
+§ 22 Abs. 3
 § 22 Abs. 3, lit. a)
 § 22 Abs. 3, lit. b)
 § 22 Abs. 3, lit. c)
@@ -1180,7 +1203,11 @@ Element
 § 24a
 § 25 Abs. 1
 
+14
+
 Beschluss
+07.03.2012
+30.06.1993
 25.03.1998
 26.02.2003
 26.02.2003
@@ -1192,6 +1219,8 @@ Beschluss
 23.11.2005
 
 Inkrafttreten
+01.05.2012
+01.08.1993
 01.05.1998
 27.04.2003
 27.04.2003
@@ -1209,11 +1238,15 @@ aufgehoben
 geändert
 aufgehoben
 geändert
+aufgehoben
+geändert
 geändert
 eingefügt
 geändert
 
 AGS Fundstelle
+AGS 2012/2-6
+AGS Bd. 14 S. 378
 AGS 1998 S. 151
 AGS 2003 S. 98
 AGS 2003 S. 98
@@ -1223,5 +1256,3 @@ AGS 2010/5-12
 AGS 2010/5-12
 AGS 2006 S. 47
 AGS 2005 S. 758
-
-13
